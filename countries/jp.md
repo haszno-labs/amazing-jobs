@@ -16,7 +16,7 @@ Haszno Score: **81**/100
 
 ## Akamai Technologies (9)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Account Executive](https://haszno.com/hu/allasok/kulso/573554) – Japan · **72**
 - [Solutions Architect - Remote](https://haszno.com/hu/allasok/kulso/573552) – Japan · **72**
@@ -26,7 +26,7 @@ Haszno Score: **73**/100
 - [Senior Security Architect - Remote](https://haszno.com/hu/allasok/kulso/573527) – Japan · **72**
 - [Support Delivery Manager](https://haszno.com/hu/allasok/kulso/573508) – Japan · **72**
 - [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Japan · **72**
-- [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **77**
+- [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **72**
 
 ## Bjak (1)
 

@@ -73,7 +73,7 @@
 ## Babolna (5)
 
 - [Labormérnök](https://haszno.com/hu/allasok/kulso/660599) – Alphavet Zrt. – Babolna · **78**
-- [Vezetői és ügyvezetői asszisztens / Management and Executive Assistant](https://haszno.com/hu/allasok/kulso/507719) – Melon Hr Technology Kft. – Babolna · **88**
+- [Vezetői és ügyvezetői asszisztens / Management and Executive Assistant](https://haszno.com/hu/allasok/kulso/507719) – Melon Hr Technology Kft. – Babolna · **86**
 - [Export sales manager](https://haszno.com/hu/allasok/kulso/507763) – Holland Unio Kft. – Babolna · **71**
 - [Management &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/581932) – IKR Agrár Kft. – Bábolna, Magyarország · **76**
 - [Jogász](https://haszno.com/hu/allasok/kulso/157188) – Melon Hr Technology Kft. – Babolna · **74**
@@ -91,7 +91,7 @@
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/532424) – Bajaviz Baja és Tersege Viz és Csatornamu Kft. – Baja · **73**
 - [Gazdasági ügyintéző - Bajai SZC](https://haszno.com/hu/allasok/kulso/515959) – Bajai Szakkepzesi Centrum – Baja · **73**
 - [Területi fiókegység vezető - Baja](https://haszno.com/hu/allasok/kulso/475722) – Mbh Bank Nyrt. – Baja · **83**
-- [HR generalista](https://haszno.com/hu/allasok/kulso/400878) – Sugo Food Kft. – Baja · **78**
+- [HR generalista](https://haszno.com/hu/allasok/kulso/400878) – Sugo Food Kft. – Baja · **75**
 - [Műszaki vezető (Épületgépész / Gépészmérnök)](https://haszno.com/hu/allasok/kulso/349564) – Baja Energetika Kft. – Baja · **70**
 - [Termékmenedzser](https://haszno.com/hu/allasok/kulso/324387) – Biokopri Kft. – Baja · **70**
 
@@ -714,7 +714,7 @@
 
 - [Tűzőlakatos](https://haszno.com/hu/allasok/kulso/601384) – Prohuman Zrt. – Gödöllő · **84**
 - [Jelzálog specialista - Gödöllő](https://haszno.com/hu/allasok/kulso/589152) – Mbh Bank Nyrt. – Gödöllő · **85**
-- [Planning Supervisor](https://haszno.com/hu/allasok/kulso/644127) – GSK – Gödöllő · **80**
+- [Planning Supervisor](https://haszno.com/hu/allasok/kulso/644127) – GSK – Gödöllő · **82**
 - [Szervizkoordinátor – épületgépészet](https://haszno.com/hu/allasok/kulso/507780) – Wagner Solar Hungaria Kft. – Gödöllő · **73**
 - [KISVÁLLALATI TANÁCSADÓ - GÖDÖLLŐ](https://haszno.com/hu/allasok/kulso/499247) – Raiffeisen Bank Zrt. – Gödöllő · **86**
 - [Vérvételi asszisztens (Gödöllő)](https://haszno.com/hu/allasok/kulso/475749) – Medicare Zrt. – Gödöllő · **86**
@@ -760,7 +760,7 @@
 - [Gyorséttermi munkatárs - Gyöngyös DT - Diákmunka](https://haszno.com/hu/allasok/kulso/467484) – Mads Marton Aron Iskolaszövetkezet – Gyöngyös · **78**
 - [Gazdasági-pénzügy számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/467461) – Loda Kert Szolgáltató Kft. – Gyöngyös · **73**
 - [Vevői minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/392331) – Stanley Electric Hungary Kft. – Gyöngyös · **78**
-- [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - GYÖNGYÖS](https://haszno.com/hu/allasok/kulso/157098) – Raiffeisen Bank Zrt. – Gyöngyös · **78**
+- [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - GYÖNGYÖS](https://haszno.com/hu/allasok/kulso/157098) – Raiffeisen Bank Zrt. – Gyöngyös · **74**
 
 ## Gyula (9)
 
@@ -1079,8 +1079,8 @@
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/641875) – Aero Space Power Kft. – Kisvarda · **78**
 - [Főigazgató](https://haszno.com/hu/allasok/kulso/650842) – Kisvardai Szakkepzesi Centrum – Kisvarda · **78**
 - [Bér- és tb ügyintéző](https://haszno.com/hu/allasok/kulso/546279) – Master Good Kft. – Kisvarda · **73**
-- [prémium banki tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/507727) – K H Bank Zrt. – Kisvarda · **80**
-- [ügyfélponti tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/507728) – K H Bank Zrt. – Kisvarda · **80**
+- [prémium banki tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/507727) – K H Bank Zrt. – Kisvarda · **78**
+- [ügyfélponti tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/507728) – K H Bank Zrt. – Kisvarda · **78**
 - [Urológus szakorvos](https://haszno.com/hu/allasok/kulso/499271) – Szent Damjan Gorogkatolikus Kórház – Kisvarda · **76**
 - [Belgyógyász szakorvos endokrinológiai jártassággal](https://haszno.com/hu/allasok/kulso/499274) – Szent Damjan Gorogkatolikus Kórház – Kisvarda · **76**
 - [ügyfélponti tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/575322) – K H Bank Zrt. – Kisvárda · **81**
@@ -1148,7 +1148,7 @@
 
 ## Kunsziget (1)
 
-- [Buyer](https://haszno.com/hu/allasok/kulso/583504) – Tenneco – Kunsziget · **73**
+- [Buyer](https://haszno.com/hu/allasok/kulso/583504) – Tenneco – Kunsziget · **68**
 
 ## Labatlan (1)
 
@@ -1355,13 +1355,13 @@
 - [Értékesítési képviselő – Zala megye](https://haszno.com/hu/allasok/kulso/491055) – Dreher Sorgyarak Zrt. – Nagykanizsa · **76**
 - [Technológiai szerelő](https://haszno.com/hu/allasok/kulso/467446) – Montazs Szolgáltató és Kereskedelmi Kft. – Nagykanizsa · **73**
 - [Minőségellenőr](https://haszno.com/hu/allasok/kulso/442475) – Warema Pt Hungary Kft. – Nagykanizsa · **73**
-- [Konyhatervező-értékesítő](https://haszno.com/hu/allasok/kulso/392452) – Momax – Nagykanizsa · **73**
+- [Konyhatervező-értékesítő](https://haszno.com/hu/allasok/kulso/392452) – Momax – Nagykanizsa · **70**
 - [Eladó-raktáros](https://haszno.com/hu/allasok/kulso/392454) – Momax – Nagykanizsa · **70**
 
 ## Nagykanizsa District (2)
 
 - [Sales Engineer Szombathely - Zalaegerszeg - Nagykanizsa](https://haszno.com/hu/allasok/kulso/655426) – KEYENCE CORPORATION – Nagykanizsa District · **78**
-- [Független Értékesítő - Nagykanizsa](https://haszno.com/hu/allasok/kulso/583511) – Teya – Nagykanizsa District · **85**
+- [Független Értékesítő - Nagykanizsa](https://haszno.com/hu/allasok/kulso/583511) – Teya – Nagykanizsa District · **80**
 
 ## Nagykoros (1)
 
@@ -1422,7 +1422,7 @@
 
 ## O (2)
 
-- [Telefonos értékesítő](https://haszno.com/hu/allasok/kulso/515976) – European Learning Agency Sp Z O – O · **73**
+- [Telefonos értékesítő](https://haszno.com/hu/allasok/kulso/515976) – European Learning Agency Sp Z O – O · **71**
 - [E-commerce és marketing szakember - magyar piac](https://haszno.com/hu/allasok/kulso/475830) – Kodano Optyk Sp Z O – O · **78**
 
 ## OR (2)
@@ -1845,7 +1845,7 @@
 ## Szerencs (3)
 
 - [főigazgató](https://haszno.com/hu/allasok/kulso/575280) – OKTATÁSI ÉS GYERMEKÜGYI MINISZTÉRIUM – Szerencs · **76**
-- [Számviteli beszámolási munkatárs](https://haszno.com/hu/allasok/kulso/548154) – Opus Cégcsoport – Szerencs · **80**
+- [Számviteli beszámolási munkatárs](https://haszno.com/hu/allasok/kulso/548154) – Opus Cégcsoport – Szerencs · **75**
 - [Folyamatfejlesztési Specialista](https://haszno.com/hu/allasok/kulso/193045) – Nestle Hungaria Kft. – Szerencs · **75**
 
 ## Szigetvár (2)

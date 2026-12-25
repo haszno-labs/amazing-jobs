@@ -1,16 +1,14 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-221 open jobs · 152 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+223 open jobs · 153 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Vat Vakuumventile AG – Hungary · **75** · 🆕
 - [Project Engineer – Mechanical Engineering](https://haszno.com/hu/allasok/kulso/660545) – Helbling Technik AG – Hungary · **73** · 🆕
-- [TESZTAUTOMATIZÁLÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/669252) – Raiffeisen Bank Zrt. – Budapest · **88** · 🆕
-- [Pályakezdő tájépítész mérnök](https://haszno.com/hu/allasok/kulso/660550) – Mav Palyamukodtetesi Zrt. – Budapest · **85** · 🆕
 
 ## Accelleron (1)
 
@@ -124,16 +122,23 @@ Haszno Score: **61**/100
 
 - [Termékminőségi mérnök (Product Quality Engineer)](https://haszno.com/hu/allasok/kulso/500500) – Hungary · **61**
 
+## Canonical (1)
+
+Haszno Score: **83**/100
+
+- [Senior Site Reliability / Gitops Engineer](https://haszno.com/hu/allasok/kulso/676263) – Budapest · **83**
+
 ## Cégcsoport\: Bonafarm Csoport (1)
 
 Haszno Score: **80**/100
 
 - [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Marcali · **80**
 
-## CEVA SANTE ANIMALE (1)
+## Ceva Santé Animale (2)
 
-Haszno Score: **65**/100
+Haszno Score: **71**/100
 
+- [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/676281) – Budapest · **77**
 - [Szervíztechnikus, nemzetközi utazással](https://haszno.com/hu/allasok/kulso/464360) – Hungary · **65**
 
 ## Cloud Network Technology Kft. (3)
@@ -232,9 +237,9 @@ Haszno Score: **80**/100
 
 ## Emerson Process Management Mo Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **83**
+- [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **81**
 
 ## Eurofins Environment Testing Hungary Kft. (1)
 
@@ -280,10 +285,10 @@ Haszno Score: **85**/100
 
 ## Fovarosi Vizmuvek Zrt. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Biológus](https://haszno.com/hu/allasok/kulso/575338) – Budapest · **70**
-- [Biológus](https://haszno.com/hu/allasok/kulso/507611) – Budapest · **83**
+- [Biológus](https://haszno.com/hu/allasok/kulso/507611) – Budapest · **81**
 - [Üzemmérnökség vezető-helyettes](https://haszno.com/hu/allasok/kulso/484090) – Tahitotfalu · **81**
 
 ## Foxpost Kft. (1)
@@ -484,9 +489,9 @@ Haszno Score: **67**/100
 
 ## Magyar Képzőművészeti Egyetem (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Főmérnök / ügyvivő szakértő](https://haszno.com/hu/allasok/kulso/507654) – Budapest · **73**
+- [Főmérnök / ügyvivő szakértő](https://haszno.com/hu/allasok/kulso/507654) – Budapest · **71**
 
 ## Magyar Nemzeti Vagyonkezelo Zrt. (1)
 
@@ -516,7 +521,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **82**/100
 
-- [Pályakezdő tájépítész mérnök](https://haszno.com/hu/allasok/kulso/660550) – Budapest · **85** · 🆕
+- [Pályakezdő tájépítész mérnök](https://haszno.com/hu/allasok/kulso/660550) – Budapest · **85**
 - [Pályafenntartási technikus](https://haszno.com/hu/allasok/kulso/641856) – Fonyod · **85**
 - [Beruházási mérnök](https://haszno.com/hu/allasok/kulso/459011) – Budapest · **78**
 - [Lebonyolító mérnök – árszakértés és költségelemzés](https://haszno.com/hu/allasok/kulso/459010) – Budapest · **78**
@@ -687,7 +692,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **88**/100
 
-- [TESZTAUTOMATIZÁLÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/669252) – Budapest · **88** · 🆕
+- [TESZTAUTOMATIZÁLÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/669252) – Budapest · **88**
 
 ## Reed Magyarország Kft. (1)
 

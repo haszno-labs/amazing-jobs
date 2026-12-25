@@ -1,11 +1,14 @@
 # Colombia – Kolumbia
 
-59 open jobs · 41 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+62 open jobs · 44 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Mercy Corps – Colombia · **70** · 🆕
+- [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – First Line Software – Colombia · **70** · 🆕
+- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Abbott – Colombia · **77** · 🆕
 - [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – The Ward Law Group – Colombia · **75** · 🆕
 - [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Sweetcarolinatravels – Colombia · **75** · 🆕
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Sweetcarolinatravels – Colombia · **75** · 🆕
@@ -20,6 +23,12 @@
 Haszno Score: **85**/100
 
 - [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – Colombia · **85**
+
+## Abbott (1)
+
+Haszno Score: **77**/100
+
+- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Colombia · **77** · 🆕
 
 ## AffiniPay (1)
 
@@ -69,6 +78,12 @@ Haszno Score: **65**/100
 
 - [SAT Tutor – Math and Verbal](https://haszno.com/hu/allasok/kulso/538158) – Colombia · **65**
 
+## First Line Software (1)
+
+Haszno Score: **70**/100
+
+- [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – Colombia · **70** · 🆕
+
 ## Five9 (1)
 
 Haszno Score: **72**/100
@@ -77,9 +92,9 @@ Haszno Score: **72**/100
 
 ## Fortive (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Regional Business Intelligence Analyst (Bogota, Colombia)](https://haszno.com/hu/allasok/kulso/573460) – Colombia · **80**
+- [Regional Business Intelligence Analyst (Bogota, Colombia)](https://haszno.com/hu/allasok/kulso/573460) – Colombia · **75**
 
 ## Fortrea (1)
 
@@ -149,6 +164,12 @@ Haszno Score: **73**/100
 Haszno Score: **69**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Bogotá, Capital District, Colombia · **69**
+
+## Mercy Corps (1)
+
+Haszno Score: **70**/100
+
+- [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Colombia · **70** · 🆕
 
 ## Mindrift (3)
 

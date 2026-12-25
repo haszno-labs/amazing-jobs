@@ -213,7 +213,7 @@ Haszno Score: **70**/100
 
 - [QC Analitika technikus](https://haszno.com/hu/allasok/kulso/178459) – Budapest · **70**
 
-## CEVA SANTE ANIMALE (3)
+## Ceva Santé Animale (3)
 
 Haszno Score: **82**/100
 

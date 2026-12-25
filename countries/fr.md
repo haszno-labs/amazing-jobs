@@ -1,11 +1,12 @@
 # France – Franciaország
 
-664 open jobs · 81 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+665 open jobs · 82 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – Hubency – France · **60** · 🆕
 - [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – DSM – France · **70** · 🆕
 - [Superviseur EAS / MD2G F/H](https://haszno.com/hu/allasok/kulso/670593) – Orange S.A. France – Franta · **74** · 🆕
 - [Consultant Exploitation et support – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670594) – Orange S.A. France – Franta · **74** · 🆕
@@ -301,6 +302,12 @@ Haszno Score: **76**/100
 Haszno Score: **75**/100
 
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/438909) – France · remote · **75**
+
+## Hubency (1)
+
+Haszno Score: **60**/100
+
+- [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – France · **60** · 🆕
 
 ## Inato (2)
 

@@ -7699,11 +7699,11 @@ Haszno Score: **61**/100
 
 ## EY (3)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Junior Consultant - Statistical Modeling &amp; Credit Risk](https://haszno.com/hu/allasok/kulso/544121) – Praha · **69**
-- [Senior konzultant / konzultantka – Cyber Security Governance](https://haszno.com/hu/allasok/kulso/543504) – Praha · **69**
-- [SAP HCM Konzultant/Konzultantka](https://haszno.com/hu/allasok/kulso/543285) – Praha · **69**
+- [Junior Consultant - Statistical Modeling &amp; Credit Risk](https://haszno.com/hu/allasok/kulso/544121) – Praha · **71**
+- [Senior konzultant / konzultantka – Cyber Security Governance](https://haszno.com/hu/allasok/kulso/543504) – Praha · **71**
+- [SAP HCM Konzultant/Konzultantka](https://haszno.com/hu/allasok/kulso/543285) – Praha · **71**
 
 ## Eyüp Ergin (2)
 

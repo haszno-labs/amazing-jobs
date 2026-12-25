@@ -1,18 +1,19 @@
 # Singapore – Szingapúr
 
-63 open jobs · 43 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+65 open jobs · 43 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Strategic Advisory Services Senior Consultant (Remote, SGP)](https://haszno.com/hu/allasok/kulso/675574) – Crowdstrike – Singapore · **77** · 🆕
+- [Senior Threat Emulation &amp; Exposure Consultant](https://haszno.com/hu/allasok/kulso/675641) – Crowdstrike – Singapore · **77** · 🆕
 - [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Bjak – Singapore · remote · **76** · 🆕
 - [Senior Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/670289) – Reddit – Singapore · remote · **84** · 🆕
 - [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Quadmark – Singapore · **73** · 🆕
 - [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Sea – Singapore · **66** · 🆕
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Changi Airport Group – Singapore · **65** · 🆕
 - [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – TikTok – Singapore · **68** · 🆕
-- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – TikTok – Singapore · **68** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -69,10 +70,12 @@ Haszno Score: **65**/100
 
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Singapore · **65** · 🆕
 
-## Crowdstrike (2)
+## Crowdstrike (4)
 
 Haszno Score: **77**/100
 
+- [Senior Threat Emulation &amp; Exposure Consultant](https://haszno.com/hu/allasok/kulso/675641) – Singapore · **77** · 🆕
+- [Strategic Advisory Services Senior Consultant (Remote, SGP)](https://haszno.com/hu/allasok/kulso/675574) – Singapore · **77** · 🆕
 - [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Singapore · **77**
 - [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Singapore · **77**
 
@@ -90,9 +93,9 @@ Haszno Score: **65**/100
 
 ## EY (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – Singapore · **67**
+- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – Singapore · **69**
 
 ## Filigran (1)
 
@@ -255,7 +258,7 @@ Haszno Score: **75**/100
 Haszno Score: **68**/100
 
 - [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – Singapore · **68** · 🆕
-- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – Singapore · **68** · 🆕
+- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – Singapore · **68**
 - [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – Singapore · **68**
 
 ## Twilio (3)

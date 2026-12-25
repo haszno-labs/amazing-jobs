@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-59 open jobs · 43 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+58 open jobs · 42 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -222,12 +222,6 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [Senior Growth Product Manager](https://haszno.com/hu/allasok/kulso/485571) – Portugal · **65**
-
-## Nimber (1)
-
-Haszno Score: **65**/100
-
-- [Junior DevOps](https://haszno.com/hu/allasok/kulso/456404) – Portugal · **65**
 
 ## NOS (1)
 

@@ -1,6 +1,6 @@
 # Üllő · Hungary – Magyarország
 
-16 open jobs · 7 companies · Haszno Score 83/100 · 🆕 1 new in 24 h
+16 open jobs · 7 companies · Haszno Score 82/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,9 +28,9 @@ Haszno Score: **72**/100
 
 ## Human Bioplazma Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Plazmakezelő és raktári operátor](https://haszno.com/hu/allasok/kulso/507743) – Üllő · **78**
+- [Plazmakezelő és raktári operátor](https://haszno.com/hu/allasok/kulso/507743) – Üllő · **76**
 
 ## Rossmann HU (3)
 

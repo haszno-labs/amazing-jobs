@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-158 open jobs · 103 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+159 open jobs · 104 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -128,6 +128,12 @@ Haszno Score: **76**/100
 
 - [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/499276) – Cegléd · **76**
 - [Oxyológus szakorvos](https://haszno.com/hu/allasok/kulso/499270) – Cegléd · **76**
+
+## Ceva Santé Animale (1)
+
+Haszno Score: **79**/100
+
+- [GID Laboráns](https://haszno.com/hu/allasok/kulso/676280) – Budapest · **79**
 
 ## Civil Ertek Egyesulet (1)
 
@@ -538,12 +544,12 @@ Haszno Score: **73**/100
 
 ## Richter Gedeon Nyrt. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Gyógyszercsomagoló, gépkezelő](https://haszno.com/hu/allasok/kulso/671775) – Budapest · **80**
 - [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Dorog · **80**
 - [Orvoslátogató (Tolna megye, bajai, kalocsai, dunaújvárosi kistérség)](https://haszno.com/hu/allasok/kulso/218888) – Hungary · **72**
-- [Orvoslátogató (Budapest)](https://haszno.com/hu/allasok/kulso/157130) – Budapest · **75**
+- [Orvoslátogató (Budapest)](https://haszno.com/hu/allasok/kulso/157130) – Budapest · **71**
 
 ## Santen (1)
 

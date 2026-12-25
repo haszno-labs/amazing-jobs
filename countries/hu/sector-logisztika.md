@@ -1,15 +1,14 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-369 open jobs · 232 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+369 open jobs · 232 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Raktáros – operátor](https://haszno.com/hu/allasok/kulso/669300) – Conductive Kft. – Nagytarcsa · **78** · 🆕
 - [Raktári segédmunkás](https://haszno.com/hu/allasok/kulso/669302) – Kozbeszerzesi és Ellatasi Foigazgatosag – Budapest · **75** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Novotransz Kft. – Vecsés · **78** · 🆕
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Melon Hr Technology Kft. – Debrecen · **88** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -334,9 +333,9 @@ Haszno Score: **71**/100
 
 ## Diatron Medicinai Instrumentumok Zrt. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Operatív beszerző](https://haszno.com/hu/allasok/kulso/507744) – Budapest · **78**
+- [Operatív beszerző](https://haszno.com/hu/allasok/kulso/507744) – Budapest · **76**
 - [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/307919) – Hungary · **65**
 
 ## DPD (2)
@@ -402,9 +401,9 @@ Haszno Score: **73**/100
 
 ## EWOR (1)
 
-Haszno Score: **89**/100
+Haszno Score: **87**/100
 
-- [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/535627) – Budapest, Hungary · remote · **89**
+- [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/535627) – Budapest, Hungary · remote · **87**
 
 ## Exelect Hungary Kft. (1)
 
@@ -594,9 +593,9 @@ Haszno Score: **81**/100
 
 ## Human Bioplazma Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Plazmakezelő és raktári operátor](https://haszno.com/hu/allasok/kulso/507743) – Üllő · **78**
+- [Plazmakezelő és raktári operátor](https://haszno.com/hu/allasok/kulso/507743) – Üllő · **76**
 
 ## Humán Centrum Kft. (9)
 
@@ -913,7 +912,7 @@ Haszno Score: **81**/100
 Haszno Score: **88**/100
 
 - [Senior fuvarszervező](https://haszno.com/hu/allasok/kulso/660583) – Szeged · **88**
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Debrecen · **88** · 🆕
+- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Debrecen · **88**
 
 ## Menton Jobs Kft. (2)
 
@@ -1332,9 +1331,9 @@ Haszno Score: **86**/100
 
 ## Tenneco (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Buyer](https://haszno.com/hu/allasok/kulso/583504) – Kunsziget · **73**
+- [Buyer](https://haszno.com/hu/allasok/kulso/583504) – Kunsziget · **68**
 
 ## Természet Varázs Kft (1)
 
@@ -1430,9 +1429,9 @@ Haszno Score: **62**/100
 
 ## Vitra Factory Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Operational Buyer / Material Manager f/m/d](https://haszno.com/hu/allasok/kulso/392433) – Szombathely · **78**
+- [Operational Buyer / Material Manager f/m/d](https://haszno.com/hu/allasok/kulso/392433) – Szombathely · **75**
 
 ## Volare Vitae ApS (1)
 

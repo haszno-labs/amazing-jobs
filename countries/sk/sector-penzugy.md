@@ -280,9 +280,9 @@ Haszno Score: **68**/100
 
 ## EY (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **73**
+- [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **75**
 
 ## EYKON s.r.o. (1)
 

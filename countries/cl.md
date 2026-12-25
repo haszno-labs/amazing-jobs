@@ -1,11 +1,12 @@
 # Chile
 
-19 open jobs · 13 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+20 open jobs · 14 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Asesor de ventas / Trabaja desde casa/ Turno Mañana/ Gana hasta s/2500 - Postula](https://haszno.com/hu/allasok/kulso/675626) – GEA Internacional – Chile · **77** · 🆕
 - [HR Specialist](https://haszno.com/hu/allasok/kulso/662116) – Learntastic – Chile · **75** · 🆕
 - [Delivery Manager (Datacenter Field Services) - Chile](https://haszno.com/hu/allasok/kulso/662143) – Rebootmonkey – Chile · **75** · 🆕
 
@@ -34,6 +35,12 @@ Haszno Score: **72**/100
 Haszno Score: **61**/100
 
 - [Desarrolladores/as Full Stack - Python/CodeGPT](https://haszno.com/hu/allasok/kulso/523519) – Chile · **61**
+
+## GEA Internacional (1)
+
+Haszno Score: **77**/100
+
+- [Asesor de ventas / Trabaja desde casa/ Turno Mañana/ Gana hasta s/2500 - Postula](https://haszno.com/hu/allasok/kulso/675626) – Chile · **77** · 🆕
 
 ## Getaway Travel Agency (1)
 

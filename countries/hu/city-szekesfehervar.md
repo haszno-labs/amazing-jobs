@@ -1,12 +1,8 @@
 # Székesfehérvár · Hungary – Magyarország
 
-76 open jobs · 52 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+76 open jobs · 52 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Emerson Process Management Mo Kft. – Székesfehérvár · **83** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -65,11 +61,11 @@ Haszno Score: **73**/100
 
 ## Emerson Process Management Mo Kft. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **83** · 🆕
-- [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **83**
-- [Senior Project Scheduler](https://haszno.com/hu/allasok/kulso/507704) – Székesfehérvár · **78**
+- [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **83**
+- [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **81**
+- [Senior Project Scheduler](https://haszno.com/hu/allasok/kulso/507704) – Székesfehérvár · **76**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/170968) – Székesfehérvár · **73**
 
 ## Fabian Kft. (1)
@@ -339,7 +335,7 @@ Haszno Score: **63**/100
 
 ## Wk Hu Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Ékszerüzlet-vezető - Alba Plaza](https://haszno.com/hu/allasok/kulso/392294) – Székesfehérvár · **81**
-- [Eladó/ Ékszertanácsadó - Alba Plaza](https://haszno.com/hu/allasok/kulso/392293) – Székesfehérvár · **81**
+- [Ékszerüzlet-vezető - Alba Plaza](https://haszno.com/hu/allasok/kulso/392294) – Székesfehérvár · **78**
+- [Eladó/ Ékszertanácsadó - Alba Plaza](https://haszno.com/hu/allasok/kulso/392293) – Székesfehérvár · **78**

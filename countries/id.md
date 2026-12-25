@@ -61,9 +61,9 @@ Haszno Score: **75**/100
 
 ## PT.Bina Kompetisi Indonesia (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Front End Developer](https://haszno.com/hu/allasok/kulso/573464) – Indonesia · **70**
+- [Front End Developer](https://haszno.com/hu/allasok/kulso/573464) – Indonesia · **65**
 
 ## Rebootmonkey (1)
 

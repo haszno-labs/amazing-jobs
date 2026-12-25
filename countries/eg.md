@@ -1,11 +1,12 @@
 # Egypt – Egyiptom
 
-12 open jobs · 10 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+13 open jobs · 11 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Full Stack Engineer (Frontend-Leaning)](https://haszno.com/hu/allasok/kulso/675610) – RE Partners – Egypt · **70** · 🆕
 - [Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672400) – Deloitte – Cairo, Egypt · **80** · 🆕
 - [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/661998) – webook.com – Egypt · **70** · 🆕
 - [IT Hardware Purchaser](https://haszno.com/hu/allasok/kulso/662150) – Rebootmonkey – Egypt · **75** · 🆕
@@ -53,6 +54,12 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [IT Service desk support](https://haszno.com/hu/allasok/kulso/647894) – Egypt · **70**
+
+## RE Partners (1)
+
+Haszno Score: **70**/100
+
+- [Full Stack Engineer (Frontend-Leaning)](https://haszno.com/hu/allasok/kulso/675610) – Egypt · **70** · 🆕
 
 ## Rebootmonkey (1)
 

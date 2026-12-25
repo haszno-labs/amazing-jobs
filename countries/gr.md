@@ -1,12 +1,13 @@
 # Greece – Görögország
 
-15 open jobs · 11 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+15 open jobs · 11 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – iKnowHow S.A. – Greece · **70** · 🆕
+- [Cybersecurity Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/675697) – iKnowHow S.A. – Greece · **73** · 🆕
+- [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – iKnowHow S.A. – Greece · **73** · 🆕
 
 ## 3Y Health (1)
 
@@ -33,18 +34,18 @@ Haszno Score: **79**/100
 - [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – Greece · remote · **82**
 - [Affiliate Manager (Remote - Greece)](https://haszno.com/hu/allasok/kulso/455574) – Greece · remote · **75**
 
-## iKnowHow S.A. (1)
+## iKnowHow S.A. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – Greece · **70** · 🆕
+- [Cybersecurity Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/675697) – Greece · **73** · 🆕
+- [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – Greece · **73** · 🆕
 
-## IQVIA (2)
+## IQVIA (1)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
 - [Software Engineer - LLM (Large Language Models)](https://haszno.com/hu/allasok/kulso/567318) – Athens, Attiki, Greece · **80**
-- [Experienced Clinical Research Associate - Multi-Sponsored Model](https://haszno.com/hu/allasok/kulso/456348) – Greece · **70**
 
 ## Mindrift (2)
 

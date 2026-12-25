@@ -1,11 +1,12 @@
 # Spain – Spanyolország
 
-206 open jobs · 88 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+206 open jobs · 88 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Sr. Threat Emulation &amp; Exposure Consultant (Remote, GBR)](https://haszno.com/hu/allasok/kulso/675713) – Crowdstrike – Spain · **77** · 🆕
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Sweetcarolinatravels – Spain · **75** · 🆕
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Sweetcarolinatravels – Spain · **75** · 🆕
 - [Exploration Advisor](https://haszno.com/hu/allasok/kulso/671098) – Sweetcarolinatravels – Spain · **75** · 🆕
@@ -107,6 +108,12 @@ Haszno Score: **69**/100
 Haszno Score: **73**/100
 
 - [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/516719) – Spain · remote · **73**
+
+## Crowdstrike (1)
+
+Haszno Score: **77**/100
+
+- [Sr. Threat Emulation &amp; Exposure Consultant (Remote, GBR)](https://haszno.com/hu/allasok/kulso/675713) – Spain · **77** · 🆕
 
 ## dentsu (1)
 
@@ -426,12 +433,6 @@ Haszno Score: **75**/100
 - [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Spain · **77**
 - [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **77**
 - [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Spain · **72**
-
-## Prodware Netherlands (1)
-
-Haszno Score: **65**/100
-
-- [Azure Infrastructure &amp; Cloud Administrator](https://haszno.com/hu/allasok/kulso/456371) – Spain · **65**
 
 ## Remote Labs SRL (10)
 

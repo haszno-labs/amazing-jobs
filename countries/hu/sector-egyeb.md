@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-132 open jobs · 82 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+133 open jobs · 83 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/676266) – Canonical – Budapest · remote · **79** · 🆕
 - [Ausbildung zum Kunststoff- und Kautschuktechnologen (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/672935) – Schmitt + Meissner GmbH – Dömös · **77** · 🆕
 
 ## ABACUS MEDICINE (1)
@@ -28,10 +29,10 @@ Haszno Score: **55**/100
 
 ## Adecco Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/644151) – Budapest · **82**
-- [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/507684) – Budapest · **80**
+- [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/507684) – Budapest · **78**
 
 ## BABY DIREKT s.r.o. (2)
 
@@ -124,17 +125,23 @@ Haszno Score: **68**/100
 
 - [General Specialist](https://haszno.com/hu/allasok/kulso/540862) – Hungary · **68**
 
+## Canonical (1)
+
+Haszno Score: **79**/100
+
+- [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/676266) – Budapest · remote · **79** · 🆕
+
 ## Cégcsoport\: Bonafarm Csoport (1)
 
 Haszno Score: **78**/100
 
 - [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/614850) – Szentes · **78**
 
-## CEVA SANTE ANIMALE (1)
+## Ceva Santé Animale (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [- copy](https://haszno.com/hu/allasok/kulso/490364) – Hungary · **64**
+- [- copy](https://haszno.com/hu/allasok/kulso/490364) – Hungary · **66**
 
 ## Commsignia (1)
 

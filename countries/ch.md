@@ -64,12 +64,6 @@ Haszno Score: **76**/100
 
 - [Führungskraft / Quereinsteiger](https://haszno.com/hu/allasok/kulso/473131) – Switzerland · **76**
 
-## Bundesamt für Bauten und Logistik BBL (1)
-
-Haszno Score: **65**/100
-
-- [System-Architekt (Zollikofen, mobiles Arbeiten, CH)](https://haszno.com/hu/allasok/kulso/456306) – Switzerland · **65**
-
 ## Cloudflare (1)
 
 Haszno Score: **68**/100
@@ -130,6 +124,12 @@ Haszno Score: **65**/100
 Haszno Score: **76**/100
 
 - [Compliance Officer / MLRO Switzerland &amp; Liechtenstein](https://haszno.com/hu/allasok/kulso/438907) – Switzerland · remote · **76**
+
+## Luware (1)
+
+Haszno Score: **73**/100
+
+- [Senior Software Engineer (f/m/d) AI Services](https://haszno.com/hu/allasok/kulso/676290) – Zurich, Switzerland · **73**
 
 ## Nestlé (35)
 

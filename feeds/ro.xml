@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T11:02:09.156Z</updated>
+  <updated>2026-12-25T14:11:34.708Z</updated>
+  <entry>
+    <title>AI Developer – Eviden</title>
+    <id>https://haszno.com/hu/allasok/kulso/676293</id>
+    <link href="https://haszno.com/hu/allasok/kulso/676293"/>
+    <published>2026-12-25T13:42:22.436Z</published>
+    <updated>2026-12-25T13:42:22.436Z</updated>
+    <summary>Braşov, Romania · Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>Talent-Acquisition-Specialist-II – Plexus</title>
     <id>https://haszno.com/hu/allasok/kulso/663961</id>
@@ -397,13 +405,5 @@
     <published>2026-12-23T07:17:18.000Z</published>
     <updated>2026-12-23T07:17:18.000Z</updated>
     <summary>București · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Operator productie - Fabrica lactate Sector 2 – TEAMLAND SRL</title>
-    <id>https://haszno.com/hu/allasok/kulso/633341</id>
-    <link href="https://haszno.com/hu/allasok/kulso/633341"/>
-    <published>2026-12-23T07:14:49.000Z</published>
-    <updated>2026-12-23T07:14:49.000Z</updated>
-    <summary>București · Haszno Score 82/100</summary>
   </entry>
 </feed>

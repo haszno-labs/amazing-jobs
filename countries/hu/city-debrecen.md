@@ -1,16 +1,15 @@
 # Debrecen · Hungary – Magyarország
 
-110 open jobs · 72 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+110 open jobs · 72 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Trenkwalder – Debrecen · **77** · 🆕
 - [Kereskedelmi manager (Debrecen)](https://haszno.com/hu/allasok/kulso/660604) – Auchan Mh Magyarország Kft. – Debrecen · **83** · 🆕
 - [Diákmunka - Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/669248) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Melon Hr Technology Kft. – Debrecen · **88** · 🆕
 
 ## ALDI (1)
 
@@ -281,9 +280,9 @@ Haszno Score: **81**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Univerzális tanácsadó - Debrecen, Vár fiók](https://haszno.com/hu/allasok/kulso/157104) – Debrecen · **75**
+- [Univerzális tanácsadó - Debrecen, Vár fiók](https://haszno.com/hu/allasok/kulso/157104) – Debrecen · **71**
 
 ## Medicare Zrt. (3)
 
@@ -297,7 +296,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **88**/100
 
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Debrecen · **88** · 🆕
+- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/660580) – Debrecen · **88**
 
 ## Menton Jobs Kft. (2)
 

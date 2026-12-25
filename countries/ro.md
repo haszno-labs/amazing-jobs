@@ -1,11 +1,12 @@
 # Romania – Románia
 
-1,912 open jobs · 506 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+1,912 open jobs · 506 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [AI Developer](https://haszno.com/hu/allasok/kulso/676293) – Eviden – Braşov, Romania · **73** · 🆕
 - [Talent-Acquisition-Specialist-II](https://haszno.com/hu/allasok/kulso/663961) – Plexus – Oradea · **76** · 🆕
 - [Quality Technician I](https://haszno.com/hu/allasok/kulso/663962) – Plexus – Oradea · **78** · 🆕
 - [Record to Report Senior Analyst](https://haszno.com/hu/allasok/kulso/662718) – Alstom – Cluj-Napoca · **74** · 🆕
@@ -75,7 +76,7 @@ Haszno Score: **81**/100
 - [Customer Support Service Assistant - Dutch](https://haszno.com/hu/allasok/kulso/616239) – București · **79**
 - [Data entry specialist](https://haszno.com/hu/allasok/kulso/613981) – București · **77**
 - [Operator alocare plăți](https://haszno.com/hu/allasok/kulso/613974) – București · **77**
-- [Tehnician electromecanic](https://haszno.com/hu/allasok/kulso/613912) – Brașov · **80**
+- [Tehnician electromecanic](https://haszno.com/hu/allasok/kulso/613912) – Brașov · **77**
 - [Accounts Payable Senior Clerk](https://haszno.com/hu/allasok/kulso/612551) – București · **82**
 - [Contabil Junior](https://haszno.com/hu/allasok/kulso/612541) – Bistrița (Bistrița-Năsăud) · **82**
 - [Quality assurance manager](https://haszno.com/hu/allasok/kulso/612537) – Bistrița (Bistrița-Năsăud) · **86**
@@ -1585,6 +1586,12 @@ Haszno Score: **75**/100
 - [Affiliate Manager (Remote - Romania)](https://haszno.com/hu/allasok/kulso/455577) – Romania · remote · **75**
 - [Mid/Senior Talent Acquisition Specialist (Remote - Romania)](https://haszno.com/hu/allasok/kulso/405802) – Romania · remote · **71**
 
+## Eviden (1)
+
+Haszno Score: **73**/100
+
+- [AI Developer](https://haszno.com/hu/allasok/kulso/676293) – Braşov, Romania · **73** · 🆕
+
 ## EVNOA TECH S.R.L. (1)
 
 Haszno Score: **67**/100
@@ -1760,9 +1767,9 @@ Haszno Score: **54**/100
 
 ## G.L. PHARMA GMBH - REPREZENTANTA (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Reprezentant Medical](https://haszno.com/hu/allasok/kulso/613915) – Bacău · **75**
+- [Reprezentant Medical](https://haszno.com/hu/allasok/kulso/613915) – Bacău · **72**
 
 ## GALILEO TOPO S.R.L. (1)
 
@@ -2933,12 +2940,6 @@ Haszno Score: **77**/100
 
 - [Technical Support/ Field Service Specialist](https://haszno.com/hu/allasok/kulso/608763) – Bistrița (Bistrița-Năsăud) · **77**
 
-## NTT DATA (1)
-
-Haszno Score: **70**/100
-
-- [Service Desk Agent with German (part-time, remote) (Bucuresti, B, RO)](https://haszno.com/hu/allasok/kulso/456397) – Romania · **70**
-
 ## NX CARGO-PARTNER ROMANIA S.R.L. (1)
 
 Haszno Score: **71**/100
@@ -3873,7 +3874,7 @@ Haszno Score: **60**/100
 - [Maintenance Planning/ SAP PM Engineer](https://haszno.com/hu/allasok/kulso/618858) – Brașov · **59**
 - [Warehouse Manager](https://haszno.com/hu/allasok/kulso/618857) – Brașov · **59**
 - [HR Controlling Specialist](https://haszno.com/hu/allasok/kulso/618345) – București · **59**
-- [Executive &amp; Office Operations Specialist](https://haszno.com/hu/allasok/kulso/613913) – București · **57**
+- [Executive &amp; Office Operations Specialist](https://haszno.com/hu/allasok/kulso/613913) – București · **54**
 - [Tehnician de Mentenanță](https://haszno.com/hu/allasok/kulso/608689) – București · **67**
 
 ## SMARTEMP S.A. (1)
@@ -4129,12 +4130,12 @@ Haszno Score: **72**/100
 
 ## TRANSILVANIA HR CONSULTANT S.R.L. (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Junior Accountant (German speaker)](https://haszno.com/hu/allasok/kulso/621689) – Arad · **77**
 - [Manager Clinică Timișoara](https://haszno.com/hu/allasok/kulso/621688) – Timișoara · **69**
 - [Specialist Vamal Import cu Limba Germană / (German-Speaking Customs Specialist)](https://haszno.com/hu/allasok/kulso/618490) – Timișoara · **75**
-- [Agent de vânzări (Sales Agent)](https://haszno.com/hu/allasok/kulso/613914) – Timișoara · **72**
+- [Agent de vânzări (Sales Agent)](https://haszno.com/hu/allasok/kulso/613914) – Timișoara · **69**
 - [Senior Accountant – Retail / HoReCa](https://haszno.com/hu/allasok/kulso/613910) – București · **76**
 - [Accountant (AP) - German speaker](https://haszno.com/hu/allasok/kulso/556424) – Timișoara · **74**
 

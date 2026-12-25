@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-379 open jobs · 220 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+381 open jobs · 222 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Norsk Hydro – Budapest · **80** · 🆕
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/673593) – SEON – Budapest · **79** · 🆕
@@ -16,7 +16,6 @@
 - [Senior Fullstack Engineer](https://haszno.com/hu/allasok/kulso/669244) – Greehill Europe Kft. – Hungary · **73** · 🆕
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/669245) – Accenture Korlátolt Felelősségű Tarsasag – Hungary · **81** · 🆕
 - [ERP support JUNIOR készletgazdálkodási tapasztalattal](https://haszno.com/hu/allasok/kulso/669398) – Bmd Rendszerhaz Kft. – Budapest · **78** · 🆕
-- [RENDSZERSZERVEZŐ (BEFEKTETÉSI RENDSZEREK)](https://haszno.com/hu/allasok/kulso/669253) – Raiffeisen Bank Zrt. – Budapest · **88** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -213,7 +212,7 @@ Haszno Score: **91**/100
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/599199) – Maklár · **92**
 - [Data Engineer gyakornok](https://haszno.com/hu/allasok/kulso/599195) – Budapest · **90**
 - [Backend development és QA support gyakornok](https://haszno.com/hu/allasok/kulso/599186) – Budapest · **92**
-- [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/599174) – Maklár · **95**
+- [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/599174) – Maklár · **92**
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/599171) – Maklár · **93**
 - [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/599170) – Maklár · **93**
 - [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/599167) – Maklár · **95**
@@ -228,7 +227,7 @@ Haszno Score: **71**/100
 - [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/546200) – Hungary · **72**
 - [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/546199) – Hungary · **72**
 - [Linux Szerver gyakornok](https://haszno.com/hu/allasok/kulso/517787) – Budapest, , Hungary · **64**
-- [Szoftverfejlesztő \| Software Developer](https://haszno.com/hu/allasok/kulso/507686) – Hungary · **77**
+- [Szoftverfejlesztő \| Software Developer](https://haszno.com/hu/allasok/kulso/507686) – Hungary · **75**
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/501432) – Hatvan, , Hungary · **64**
 - [Senior / Medior Fullstack (Java) Developer](https://haszno.com/hu/allasok/kulso/469553) – Budapest, , Hungary · **64**
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/392328) – Hungary · **75**
@@ -248,6 +247,12 @@ Haszno Score: **70**/100
 Haszno Score: **74**/100
 
 - [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Budapest Metropolitan Area · remote · **74**
+
+## Canonical (1)
+
+Haszno Score: **81**/100
+
+- [Senior Software Engineer - Python/Golang - Kubernetes](https://haszno.com/hu/allasok/kulso/676262) – Budapest · remote · **81**
 
 ## Capgemini Magyarország Kft. (2)
 
@@ -342,9 +347,9 @@ Haszno Score: **83**/100
 
 ## Deloitte AG (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Manager - IT Infrastructure Technology Strategy &amp; Transformation](https://haszno.com/hu/allasok/kulso/507650) – Hungary · **70**
+- [Manager - IT Infrastructure Technology Strategy &amp; Transformation](https://haszno.com/hu/allasok/kulso/507650) – Hungary · **68**
 
 ## DEPT® (1)
 
@@ -478,9 +483,9 @@ Haszno Score: **78**/100
 
 ## EY (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [IT Audit Manager](https://haszno.com/hu/allasok/kulso/654120) – Budapest · **82**
+- [IT Audit Manager](https://haszno.com/hu/allasok/kulso/654120) – Budapest · **84**
 
 ## Fachhochschule Nordwestschweiz (1)
 
@@ -632,9 +637,9 @@ Haszno Score: **70**/100
 
 ## Indotek Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [IT Business Analyst](https://haszno.com/hu/allasok/kulso/157170) – Budapest · **65**
+- [IT Business Analyst](https://haszno.com/hu/allasok/kulso/157170) – Budapest · **61**
 
 ## Instructure (1)
 
@@ -722,9 +727,9 @@ Haszno Score: **71**/100
 
 ## KOSTAL Group (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior IT SAP EWM Specialist](https://haszno.com/hu/allasok/kulso/583507) – Budapest · remote · **78**
+- [Senior IT SAP EWM Specialist](https://haszno.com/hu/allasok/kulso/583507) – Budapest · remote · **73**
 - [Senior Solution Architect - E-Mobility (m/f/d)](https://haszno.com/hu/allasok/kulso/411927) – Hungary · remote · **78**
 
 ## KPMG Global Services Hungary (1)
@@ -747,9 +752,9 @@ Haszno Score: **81**/100
 
 ## Larkin Lane Films Budapest Kft. (3)
 
-Haszno Score: **90**/100
+Haszno Score: **88**/100
 
-- [Junior IT System Specialist](https://haszno.com/hu/allasok/kulso/583629) – Budapest · **89**
+- [Junior IT System Specialist](https://haszno.com/hu/allasok/kulso/583629) – Budapest · **84**
 - [IT Lead](https://haszno.com/hu/allasok/kulso/583628) – Budapest · **89**
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/583627) – Budapest, Hungary · **91**
 
@@ -1081,7 +1086,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **85**/100
 
-- [RENDSZERSZERVEZŐ (BEFEKTETÉSI RENDSZEREK)](https://haszno.com/hu/allasok/kulso/669253) – Budapest · **88** · 🆕
+- [RENDSZERSZERVEZŐ (BEFEKTETÉSI RENDSZEREK)](https://haszno.com/hu/allasok/kulso/669253) – Budapest · **88**
 - [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/499329) – Budapest · **81**
 
 ## Randstad Hungary (2)
@@ -1121,6 +1126,12 @@ Haszno Score: **84**/100
 Haszno Score: **73**/100
 
 - [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/551269) – Budapest · **73**
+
+## SaaS Global (1)
+
+Haszno Score: **86**/100
+
+- [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/676347) – Budapest, Hungary · **86**
 
 ## SAP (1)
 

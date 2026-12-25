@@ -2439,9 +2439,9 @@ Haszno Score: **72**/100
 
 ## Konektor Digital s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Senior Content Manager](https://haszno.com/hu/allasok/kulso/543271) – Praha · **75**
+- [Senior Content Manager](https://haszno.com/hu/allasok/kulso/543271) – Praha · **72**
 
 ## KONICK EXIM TRADING, s.r.o. (2)
 

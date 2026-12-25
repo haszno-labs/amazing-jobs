@@ -249,7 +249,7 @@ Haszno Score: **73**/100
 
 - [Fürdőüzemi gépész](https://haszno.com/hu/allasok/kulso/467527) – Bukkszek · **73**
 
-## CEVA SANTE ANIMALE (1)
+## Ceva Santé Animale (1)
 
 Haszno Score: **82**/100
 

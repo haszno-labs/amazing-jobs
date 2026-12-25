@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,573 open jobs · 1,067 companies · Haszno Score 77/100 · 🆕 75 new in 24 h
+4,578 open jobs · 1,068 companies · Haszno Score 77/100 · 🆕 83 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1209,10 +1209,12 @@ Haszno Score: **75**/100
 
 - [Project Delivery Manager](https://haszno.com/hu/allasok/kulso/626895) – United Kingdom · **75**
 
-## Sweetcarolinatravels (5)
+## Sweetcarolinatravels (7)
 
 Haszno Score: **75**/100
 
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **75** · 🆕
+- [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **75** · 🆕
 - [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **75** · 🆕
 - [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **75** · 🆕
 - [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **75** · 🆕
@@ -1735,10 +1737,11 @@ Haszno Score: **84**/100
 - [Group Head of HR Operations &amp; Reward](https://haszno.com/hu/allasok/kulso/651007) – Bristol · **84**
 - [HR Operations Administrator](https://haszno.com/hu/allasok/kulso/651006) – Bristol · **84**
 
-## TJX (3)
+## TJX (4)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **77** · 🆕
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **77**
 - [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **72**
 - [Senior Finance Analyst](https://haszno.com/hu/allasok/kulso/464615) – United Kingdom · **70**
@@ -2308,6 +2311,12 @@ Haszno Score: **75**/100
 Haszno Score: **79**/100
 
 - [Accountant](https://haszno.com/hu/allasok/kulso/544056) – Northampton · **79**
+
+## watchTowr (1)
+
+Haszno Score: **75**/100
+
+- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/675576) – United Kingdom · **75** · 🆕
 
 ## Waterworks (1)
 

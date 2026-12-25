@@ -1,12 +1,25 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,658 open jobs · 1,297 companies · Haszno Score 74/100 · 🆕 70 new in 24 h
+3,661 open jobs · 1,297 companies · Haszno Score 74/100 · 🆕 66 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Super Dispatch (2)
+
+Haszno Score: **78**/100
+
+- [Product Manager](https://haszno.com/hu/allasok/kulso/536624) – remote · **78**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/535035) – Europe · remote · **78**
+
+## Superside (1)
+
+Haszno Score: **74**/100
+
+- [AI Creative Technologist](https://haszno.com/hu/allasok/kulso/1986) – remote · **74**
 
 ## Supersub (1)
 
@@ -685,12 +698,12 @@ Haszno Score: **64**/100
 
 ## TRM Labs (5)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Instructional Designer, OSINT Training – TRM Academy](https://haszno.com/hu/allasok/kulso/620783) – remote · **76**
 - [Business Development Executive, Financial Institutions (EMEA)](https://haszno.com/hu/allasok/kulso/422478) – remote · **73**
 - [Blockchain Intelligence Analyst, Transnational Crime Organizations](https://haszno.com/hu/allasok/kulso/405602) – remote · **69**
-- [Customer Success Manager, Public Sector (German Speaking)](https://haszno.com/hu/allasok/kulso/392964) – remote · **69**
+- [Customer Success Manager, Public Sector (German Speaking)](https://haszno.com/hu/allasok/kulso/392964) – remote · **66**
 - [Senior / Staff Threat Intelligence Analyst, Hacks](https://haszno.com/hu/allasok/kulso/354382) – remote · **68**
 
 ## TrueCommerce (1)
@@ -772,7 +785,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Senior Data Expert position (remote, EU-based) – International client](https://haszno.com/hu/allasok/kulso/507805) – remote · **83**
+- [Senior Data Expert position (remote, EU-based) – International client](https://haszno.com/hu/allasok/kulso/507805) – remote · **81**
 - [Horizontal activities, tooling, documentation and support Architect, remote (EU)](https://haszno.com/hu/allasok/kulso/2646) – remote · **74**
 - [Senior BI Developer/Architect - Europe- International client](https://haszno.com/hu/allasok/kulso/2629) – remote · **72**
 - [EU - Architect / Analyst (AA) - Ayesa - 1896](https://haszno.com/hu/allasok/kulso/2628) – remote · **72**
@@ -1180,7 +1193,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **71**/100
 
-- [AI Language Specialist \| Danish L2 Expertise](https://haszno.com/hu/allasok/kulso/394066) – remote · **82**
+- [AI Language Specialist \| Danish L2 Expertise](https://haszno.com/hu/allasok/kulso/394066) – remote · **79**
 - [AI Language Specialist \| Spanish L2 Expertise](https://haszno.com/hu/allasok/kulso/369434) – remote · **79**
 - [Professional &amp; Technical SME \| AI Evaluator \| T1](https://haszno.com/hu/allasok/kulso/286929) – remote · **75**
 - [AI Evaluators, T1 \| Real Estate SME - Real Estate Agent/Broker](https://haszno.com/hu/allasok/kulso/279976) – remote · **77**
@@ -1677,10 +1690,10 @@ Haszno Score: **72**/100
 
 ## Zabota LLC (2)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [Creative Strategist](https://haszno.com/hu/allasok/kulso/266759) – remote · **83**
-- [Creative Graphic Designer](https://haszno.com/hu/allasok/kulso/208509) – remote · **78**
+- [Creative Strategist](https://haszno.com/hu/allasok/kulso/266759) – remote · **86**
+- [Creative Graphic Designer](https://haszno.com/hu/allasok/kulso/208509) – remote · **81**
 
 ## Zact (2)
 

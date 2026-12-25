@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T13:11:29.141Z</updated>
+  <updated>2026-12-25T14:11:34.708Z</updated>
+  <entry>
+    <title>Strategic Advisory Services Senior Consultant (Remote, SGP) – Crowdstrike</title>
+    <id>https://haszno.com/hu/allasok/kulso/675574</id>
+    <link href="https://haszno.com/hu/allasok/kulso/675574"/>
+    <published>2026-12-25T12:51:45.000Z</published>
+    <updated>2026-12-25T12:51:45.000Z</updated>
+    <summary>Singapore · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Threat Emulation &amp; Exposure Consultant – Crowdstrike</title>
+    <id>https://haszno.com/hu/allasok/kulso/675641</id>
+    <link href="https://haszno.com/hu/allasok/kulso/675641"/>
+    <published>2026-12-25T11:41:47.000Z</published>
+    <updated>2026-12-25T11:41:47.000Z</updated>
+    <summary>Singapore · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>Performance Marketing Lead (User Acquisition) – Bjak</title>
     <id>https://haszno.com/hu/allasok/kulso/675132</id>
@@ -275,8 +291,8 @@
     <id>https://haszno.com/hu/allasok/kulso/539289</id>
     <link href="https://haszno.com/hu/allasok/kulso/539289"/>
     <published>2026-12-20T14:42:22.131Z</published>
-    <updated>2026-12-24T15:11:31.370Z</updated>
-    <summary>Haszno Score 67/100</summary>
+    <updated>2026-12-25T14:11:34.708Z</updated>
+    <summary>Haszno Score 69/100</summary>
   </entry>
   <entry>
     <title>Senior Institutional Business Development – Nethermind</title>
@@ -389,21 +405,5 @@
     <published>2026-12-18T00:00:00.000Z</published>
     <updated>2026-12-25T00:11:33.562Z</updated>
     <summary>remote · Haszno Score 67/100</summary>
-  </entry>
-  <entry>
-    <title>Strategic Channel Manager | Asia Coverage | Singapore Based – Grafana Labs</title>
-    <id>https://haszno.com/hu/allasok/kulso/491978</id>
-    <link href="https://haszno.com/hu/allasok/kulso/491978"/>
-    <published>2026-12-17T11:06:34.000Z</published>
-    <updated>2026-12-24T12:11:44.834Z</updated>
-    <summary>remote · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Strategic Channel Manager | Asia Coverage | Singapore Based – Grafana Labs</title>
-    <id>https://haszno.com/hu/allasok/kulso/485441</id>
-    <link href="https://haszno.com/hu/allasok/kulso/485441"/>
-    <published>2026-12-17T04:52:09.000Z</published>
-    <updated>2026-12-17T04:52:09.000Z</updated>
-    <summary>Singapore · Haszno Score 70/100</summary>
   </entry>
 </feed>

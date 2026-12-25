@@ -1,11 +1,16 @@
 # Mexico – Mexikó
 
-127 open jobs · 78 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+127 open jobs · 82 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Insurance Sales Representative](https://haszno.com/hu/allasok/kulso/675607) – CEO Lawyer Personal Injury Law Firm – Mexico · **70** · 🆕
+- [Virtual Sales Representative – Inbound &amp; Virtual Estimates](https://haszno.com/hu/allasok/kulso/675628) – Hyre – Mexico · **73** · 🆕
+- [Education &amp; Training - Technical &amp; Clinical Training](https://haszno.com/hu/allasok/kulso/675639) – Elekta – Mexico · **73** · 🆕
+- [Marketplaces Assistant](https://haszno.com/hu/allasok/kulso/675651) – Zulay Kitchen – Mexico · **70** · 🆕
+- [Ingeniero/a de datos AWS - Remoto](https://haszno.com/hu/allasok/kulso/675652) – SOL SER SISTEM – Mexico · **70** · 🆕
 - [Inside Sales](https://haszno.com/hu/allasok/kulso/675113) – HomeLight – Mexico · remote · **75** · 🆕
 - [Accounting Assistant (Construction) - Bilingual (Spanish and English)](https://haszno.com/hu/allasok/kulso/670972) – Virtual Construction Assistants – Mexico · **73** · 🆕
 - [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Welo Global – Mexico · remote · **83** · 🆕
@@ -100,15 +105,11 @@ Haszno Score: **68**/100
 
 - [Training Solutions Specialist](https://haszno.com/hu/allasok/kulso/464689) – Mexico · **68**
 
-## Capgemini Technology Services (5)
+## Capgemini Technology Services (1)
 
 Haszno Score: **70**/100
 
 - [Senior Full Stack Mobile Developer, Remote in México (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/485567) – Mexico · **70**
-- [Junior Supplier Quality Engineer (Remote, México) (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/456379) – Mexico · **70**
-- [Stress Engineer DTA - Remote (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/456367) – Mexico · **70**
-- [AWS Security Engineer - Remote in México (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/456334) – Mexico · **70**
-- [Senior Full Stack Developer Angular + .Net (Remote, México) (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/456315) – Mexico · **70**
 
 ## Caylent (3)
 
@@ -117,6 +118,12 @@ Haszno Score: **70**/100
 - [Web Automation Test Engineer](https://haszno.com/hu/allasok/kulso/491972) – Mexico · remote · **71**
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/443402) – Mexico · remote · **69**
 - [Principal Cloud Software Architect](https://haszno.com/hu/allasok/kulso/443400) – Mexico · remote · **71**
+
+## CEO Lawyer Personal Injury Law Firm (1)
+
+Haszno Score: **70**/100
+
+- [Insurance Sales Representative](https://haszno.com/hu/allasok/kulso/675607) – Mexico · **70** · 🆕
 
 ## Consultec-TI (2)
 
@@ -158,6 +165,12 @@ Haszno Score: **70**/100
 
 - [Service Desk Level 1 Analyst](https://haszno.com/hu/allasok/kulso/622424) – Mexico · **70**
 
+## Elekta (1)
+
+Haszno Score: **73**/100
+
+- [Education &amp; Training - Technical &amp; Clinical Training](https://haszno.com/hu/allasok/kulso/675639) – Mexico · **73** · 🆕
+
 ## Elevenlabs (1)
 
 Haszno Score: **77**/100
@@ -182,9 +195,9 @@ Haszno Score: **80**/100
 
 ## Fortive (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Analista de Licitaciones](https://haszno.com/hu/allasok/kulso/573438) – Mexico · **80**
+- [Analista de Licitaciones](https://haszno.com/hu/allasok/kulso/573438) – Mexico · **75**
 
 ## Getaway Travel Agency (1)
 
@@ -221,6 +234,12 @@ Haszno Score: **80**/100
 Haszno Score: **65**/100
 
 - [Research Analyst \| Mexico](https://haszno.com/hu/allasok/kulso/485561) – Mexico · **65**
+
+## Hyre (1)
+
+Haszno Score: **73**/100
+
+- [Virtual Sales Representative – Inbound &amp; Virtual Estimates](https://haszno.com/hu/allasok/kulso/675628) – Mexico · **73** · 🆕
 
 ## ICON (1)
 
@@ -339,12 +358,6 @@ Haszno Score: **65**/100
 
 - [Weekend Platform Support Engineer](https://haszno.com/hu/allasok/kulso/569188) – Mexico · **65**
 
-## Össur (1)
-
-Haszno Score: **68**/100
-
-- [International Sales Manager LATAM](https://haszno.com/hu/allasok/kulso/456374) – Mexico · **68**
-
 ## Palmstreet (2)
 
 Haszno Score: **79**/100
@@ -417,6 +430,12 @@ Haszno Score: **75**/100
 - [Software Engineer Web Microsoft Sr](https://haszno.com/hu/allasok/kulso/622481) – Mexico · **75**
 - [Project Manager App Development Sr](https://haszno.com/hu/allasok/kulso/622478) – Mexico · **75**
 - [Software Engineer FullStack Azure Sr](https://haszno.com/hu/allasok/kulso/622474) – Mexico · **75**
+
+## SOL SER SISTEM (1)
+
+Haszno Score: **70**/100
+
+- [Ingeniero/a de datos AWS - Remoto](https://haszno.com/hu/allasok/kulso/675652) – Mexico · **70** · 🆕
 
 ## Solenis (1)
 
@@ -527,6 +546,12 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Senior Front-End Developer](https://haszno.com/hu/allasok/kulso/626860) – Mexico · **70**
+
+## Zulay Kitchen (1)
+
+Haszno Score: **70**/100
+
+- [Marketplaces Assistant](https://haszno.com/hu/allasok/kulso/675651) – Mexico · **70** · 🆕
 
 ## Zscaler (1)
 

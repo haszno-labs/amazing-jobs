@@ -1,15 +1,18 @@
 # Nigeria – Nigéria
 
-7 open jobs · 5 companies · Haszno Score 69/100
+6 open jobs · 5 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## Cvunlocked (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-Haszno Score: **68**/100
+- [Get Paid to Record Everyday Activities \| English or Spanish](https://haszno.com/hu/allasok/kulso/675668) – Mindrift – Nigeria · **77** · 🆕
 
-- [IT &amp; Systems Intern](https://haszno.com/hu/allasok/kulso/456364) – Nigeria · **68**
-- [Business Operations Intern](https://haszno.com/hu/allasok/kulso/456300) – Nigeria · **68**
+## Mindrift (1)
+
+Haszno Score: **77**/100
+
+- [Get Paid to Record Everyday Activities \| English or Spanish](https://haszno.com/hu/allasok/kulso/675668) – Nigeria · **77** · 🆕
 
 ## Moniepoint (1)
 
@@ -32,6 +35,6 @@ Haszno Score: **68**/100
 
 ## RMI (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Senior Associate, Electricity Planning &amp; DER Expert – Africa Energy Program (Nig](https://haszno.com/hu/allasok/kulso/472967) – Nigeria · **65**
+- [Senior Associate, Electricity Planning &amp; DER Expert – Africa Energy Program (Nig](https://haszno.com/hu/allasok/kulso/472967) – Nigeria · **68**

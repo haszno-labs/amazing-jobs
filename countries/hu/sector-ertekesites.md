@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-474 open jobs · 279 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+476 open jobs · 280 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Eladó Budapest RESERVED (rész és teljes munkaidő)](https://haszno.com/hu/allasok/kulso/669385) – Lpp Hungary Kft. – Budapest · **85** · 🆕
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/669392) – Shell Hungary Kereskedelmi Zrt. – Nagykoros · **85** · 🆕
@@ -16,7 +16,6 @@
 - [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/660639) – Veeva Systems – Hungary · remote · **85** · 🆕
 - [Kereskedelmi manager (Debrecen)](https://haszno.com/hu/allasok/kulso/660604) – Auchan Mh Magyarország Kft. – Debrecen · **83** · 🆕
 - [Telesales - Call Center specialista](https://haszno.com/hu/allasok/kulso/660569) – Unicredit Bank Zrt. – Budapest · **85** · 🆕
-- [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Emerson Process Management Mo Kft. – Székesfehérvár · **83** · 🆕
 
 ## ABB (2)
 
@@ -51,9 +50,9 @@ Haszno Score: **58**/100
 
 ## Airmax Cargo Budapest Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **78**
+- [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **76**
 
 ## ALDI (4)
 
@@ -250,6 +249,13 @@ Haszno Score: **66**/100
 
 - [Junior Account Manager](https://haszno.com/hu/allasok/kulso/569865) – Budapest · **66**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/569863) – Budapest · **66**
+
+## Canonical (2)
+
+Haszno Score: **77**/100
+
+- [Manager of Enterprise Open Source Sales Team](https://haszno.com/hu/allasok/kulso/676265) – Budapest · **75**
+- [Senior Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/676261) – Budapest · remote · **79**
 
 ## Carbide Tools Kft. (1)
 
@@ -496,7 +502,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **83**/100
 
-- [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **83** · 🆕
+- [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **83**
 
 ## Envirotis Holding Zrt. (1)
 
@@ -542,9 +548,9 @@ Haszno Score: **83**/100
 
 ## European Learning Agency Sp Z O (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Telefonos értékesítő](https://haszno.com/hu/allasok/kulso/515976) – O · **73**
+- [Telefonos értékesítő](https://haszno.com/hu/allasok/kulso/515976) – O · **71**
 
 ## Eventus Sopron Kft. (1)
 
@@ -1181,9 +1187,9 @@ Haszno Score: **76**/100
 
 ## Momax (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Konyhatervező-értékesítő](https://haszno.com/hu/allasok/kulso/392452) – Nagykanizsa · **73**
+- [Konyhatervező-értékesítő](https://haszno.com/hu/allasok/kulso/392452) – Nagykanizsa · **70**
 
 ## MŰISZ Iskolaszövetkezet (3)
 
@@ -1704,7 +1710,7 @@ Haszno Score: **68**/100
 Haszno Score: **86**/100
 
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/583566) – Budapest · remote · **98**
-- [Független Értékesítő - Nagykanizsa](https://haszno.com/hu/allasok/kulso/583511) – Nagykanizsa District · **85**
+- [Független Értékesítő - Nagykanizsa](https://haszno.com/hu/allasok/kulso/583511) – Nagykanizsa District · **80**
 - [Területi Értékesítő - Tatabánya](https://haszno.com/hu/allasok/kulso/183932) – Győr · **93**
 - [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/44077) – Székesfehérvár · **86**
 - [Független Értékesítő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/44076) – Zalaegerszeg · **81**
@@ -1850,9 +1856,9 @@ Haszno Score: **78**/100
 
 ## Wk Hu Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Eladó/ Ékszertanácsadó - Alba Plaza](https://haszno.com/hu/allasok/kulso/392293) – Székesfehérvár · **81**
+- [Eladó/ Ékszertanácsadó - Alba Plaza](https://haszno.com/hu/allasok/kulso/392293) – Székesfehérvár · **78**
 
 ## Wolt (3)
 

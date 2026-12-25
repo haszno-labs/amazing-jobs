@@ -7,7 +7,7 @@
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – KONE – Bratislava · **80** · 🆕
-- [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – EY – Bratislava · remote · **80** · 🆕
+- [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – EY – Bratislava · remote · **82** · 🆕
 
 ## 3 Energy SK, s.r.o. (2)
 
@@ -1080,9 +1080,9 @@ Haszno Score: **81**/100
 
 ## EY (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **80** · 🆕
+- [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **82** · 🆕
 
 ## EY – Ernst &amp; Young (1)
 

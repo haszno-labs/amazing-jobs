@@ -1,11 +1,13 @@
 # Pakistan – Pakisztán
 
-20 open jobs · 14 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+21 open jobs · 15 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Lux Decor Collection – Pakistan · **73** · 🆕
+- [POV Video Recording at Home - Flexible Hours](https://haszno.com/hu/allasok/kulso/675689) – Mindrift – Pakistan · **77** · 🆕
 - [Marketing Onboarding Manager](https://haszno.com/hu/allasok/kulso/671084) – AutoLeap – Pakistan · **70** · 🆕
 - [Telemedicine Associate Doctor (MBBS) - Remote](https://haszno.com/hu/allasok/kulso/666478) – Mohsyn – Pakistan · **70** · 🆕
 
@@ -53,11 +55,11 @@ Haszno Score: **81**/100
 
 - [Amazon Account Health and Case Management Specialist (Remote, Pakistan)](https://haszno.com/hu/allasok/kulso/582877) – Pakistan · **81**
 
-## Lime Software Logics (1)
+## Lux Decor Collection (1)
 
-Haszno Score: **65**/100
+Haszno Score: **73**/100
 
-- [Short Form Video Editor (100% Remote)](https://haszno.com/hu/allasok/kulso/456313) – Pakistan · **65**
+- [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Pakistan · **73** · 🆕
 
 ## Mashreq (3)
 
@@ -66,6 +68,12 @@ Haszno Score: **73**/100
 - [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Pakistan · **77**
 - [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **72**
 - [AVP - NeoCorp Cash Technical (OBDX).MGN Pak - CIBG Technology.MIT - PAKCOE](https://haszno.com/hu/allasok/kulso/464732) – Pakistan · **70**
+
+## Mindrift (1)
+
+Haszno Score: **77**/100
+
+- [POV Video Recording at Home - Flexible Hours](https://haszno.com/hu/allasok/kulso/675689) – Pakistan · **77** · 🆕
 
 ## Mohsyn (1)
 

@@ -1,14 +1,8 @@
 # Armenia – Örményország
 
-8 open jobs · 6 companies · Haszno Score 71/100
+7 open jobs · 5 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## Aether (1)
-
-Haszno Score: **68**/100
-
-- [React Native Engineer](https://haszno.com/hu/allasok/kulso/456329) – Armenia · **68**
 
 ## Codeex (1)
 

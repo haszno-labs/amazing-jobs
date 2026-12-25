@@ -1,14 +1,21 @@
 # Ukraine – Ukrajna
 
-32 open jobs · 23 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+33 open jobs · 24 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Alcor – Ukraine · **73** · 🆕
 - [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/671706) – Tieto – Lviv, Ukraine · **78** · 🆕
 - [Technical Onboarding Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/670066) – Nextiva – Ukraine · remote · **84** · 🆕
 - [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Tieto – Kyiv, Kyiv City, Ukraine · **78** · 🆕
+
+## Alcor (1)
+
+Haszno Score: **73**/100
+
+- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **73** · 🆕
 
 ## Binance (2)
 

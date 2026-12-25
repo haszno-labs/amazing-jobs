@@ -1,12 +1,8 @@
 # Komárom · Hungary – Magyarország
 
-16 open jobs · 8 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
+16 open jobs · 8 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Kfc – Komárom · **77** · 🆕
 
 ## Civil Zrt. (1)
 
@@ -36,7 +32,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Komárom · **77** · 🆕
+- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Komárom · **77**
 
 ## Menton Jobs Kft. (2)
 

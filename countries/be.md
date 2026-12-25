@@ -1,11 +1,12 @@
 # Belgium
 
-232 open jobs · 35 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
+233 open jobs · 36 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Belgium)](https://haszno.com/hu/allasok/kulso/675619) – Flosum – Belgium · **77** · 🆕
 - [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Altia – Belgium · **73** · 🆕
 - [Projectlead data platform delivery - dienst IT &amp; data](https://haszno.com/hu/allasok/kulso/670606) – UZ Leuven – Belgia · **74** · 🆕
 - [IT-helpdeskmedewerker front end team - dienst IT](https://haszno.com/hu/allasok/kulso/670607) – UZ Leuven – Belgia · **74** · 🆕
@@ -166,6 +167,12 @@ Haszno Score: **78**/100
 Haszno Score: **77**/100
 
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/638054) – Belgium · **77**
+
+## Flosum (1)
+
+Haszno Score: **77**/100
+
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Belgium)](https://haszno.com/hu/allasok/kulso/675619) – Belgium · **77** · 🆕
 
 ## Fusion Consulting (1)
 
