@@ -131,10 +131,10 @@ Haszno Score: **79**/100
 
 ## Beck And Partners Kft. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/589140) – Alsónémedi · **85**
-- [Raktáros - Gépkocsivezető (Budapest XXII.kerület)](https://haszno.com/hu/allasok/kulso/507739) – Kalocsa · **80**
+- [Raktáros - Gépkocsivezető (Budapest XXII.kerület)](https://haszno.com/hu/allasok/kulso/507739) – Kalocsa · **78**
 - [Belföldi speditőr - Hatvan (Hibrid)](https://haszno.com/hu/allasok/kulso/459141) – Hatvan · **78**
 
 ## Bio-Rad Laboratories, Inc. (1)
@@ -293,9 +293,9 @@ Haszno Score: **78**/100
 
 ## Delut Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Logisztikai ügyintéző](https://haszno.com/hu/allasok/kulso/164114) – Algyo · **73**
+- [Logisztikai ügyintéző](https://haszno.com/hu/allasok/kulso/164114) – Algyo · **69**
 
 ## DEPT® (3)
 
@@ -530,9 +530,9 @@ Haszno Score: **77**/100
 
 ## Granit Bank Nyrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Beszerzési munkatárs](https://haszno.com/hu/allasok/kulso/507716) – Budapest · **78**
+- [Beszerzési munkatárs](https://haszno.com/hu/allasok/kulso/507716) – Budapest · **76**
 
 ## Grantool Kft. (1)
 
@@ -613,16 +613,16 @@ Haszno Score: **76**/100
 
 ## Humanfield Kft. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Nemzetközi beszerzési specialista](https://haszno.com/hu/allasok/kulso/571939) – Hungary · **72**
-- [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/392302) – Hungary · **70**
+- [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/392302) – Hungary · **67**
 
 ## HunGast (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Rakodómunkás-sofőr](https://haszno.com/hu/allasok/kulso/526798) – Ajka · **73**
+- [Rakodómunkás-sofőr](https://haszno.com/hu/allasok/kulso/526798) – Ajka · **68**
 
 ## Huniroyal Kft. (1)
 
@@ -650,15 +650,15 @@ Haszno Score: **78**/100
 
 ## IKEA (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Raktáros munkatárs (éjszakai munkavégzés 40% műszakpótlékkal) - Budapest (Soroksár)](https://haszno.com/hu/allasok/kulso/523528) – Budapest · **78**
+- [Raktáros munkatárs (éjszakai munkavégzés 40% műszakpótlékkal) - Budapest (Soroksár)](https://haszno.com/hu/allasok/kulso/523528) – Budapest · **73**
 
 ## Ikea Lakberendezesi Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Logisztikai műszakvezető - Budapest (Soroksár)](https://haszno.com/hu/allasok/kulso/516075) – Budapest · **73**
+- [Logisztikai műszakvezető - Budapest (Soroksár)](https://haszno.com/hu/allasok/kulso/516075) – Budapest · **71**
 
 ## Incon Logistic Nemzetkozi Logisztikai Tanacsado és Szolgáltató Kft. (1)
 
@@ -744,9 +744,9 @@ Haszno Score: **76**/100
 
 ## Korostej Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Logisztikai szakértő](https://haszno.com/hu/allasok/kulso/507742) – Budapest · **73**
+- [Logisztikai szakértő](https://haszno.com/hu/allasok/kulso/507742) – Budapest · **71**
 
 ## Kostal Global Business Services Center Kft. (1)
 

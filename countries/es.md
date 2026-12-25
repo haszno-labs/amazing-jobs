@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-206 open jobs · 88 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+206 open jobs · 88 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Sr. Threat Emulation &amp; Exposure Consultant (Remote, GBR)](https://haszno.com/hu/allasok/kulso/675713) – Crowdstrike – Spain · **77** · 🆕
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Sweetcarolinatravels – Spain · **75** · 🆕
@@ -14,7 +14,6 @@
 - [Product Manager, Procure-to-Pay](https://haszno.com/hu/allasok/kulso/670068) – Zone &amp;\#038; Co – Spain · remote · **78** · 🆕
 - [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Arsys – Spain · **70** · 🆕
 - [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Nombre – Spain · **75** · 🆕
-- [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Lifebit – Barcelona, Catalonia, Spain · remote · **71** · 🆕
 
 ## 1NCE (1)
 
@@ -319,7 +318,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **71**/100
 
-- [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Barcelona, Catalonia, Spain · remote · **71** · 🆕
+- [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Barcelona, Catalonia, Spain · remote · **71**
 
 ## Lightspeed Commerce (2)
 

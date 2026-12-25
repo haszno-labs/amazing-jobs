@@ -2914,9 +2914,9 @@ Haszno Score: **79**/100
 
 ## Sala kommun (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Miljösamordnare till Bygg- och miljöenheten i Sala](https://haszno.com/hu/allasok/kulso/542270) – Sala · **69**
+- [Miljösamordnare till Bygg- och miljöenheten i Sala](https://haszno.com/hu/allasok/kulso/542270) – Sala · **67**
 
 ## Šalátovo Hormi s. r. o. (1)
 
@@ -4580,10 +4580,10 @@ Haszno Score: **79**/100
 
 ## Tatry mountain resorts, a.s. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Kuchár / kuchárka pre Grandhotel Starý Smokovec](https://haszno.com/hu/allasok/kulso/588495) – Starý Smokovec, Vysoké Tatry-Starý Smokovec · **77**
-- [HĽADÁME POSILU DO TÍMU TATRY MOTION - Predaj/Obsluha požičovne](https://haszno.com/hu/allasok/kulso/585636) – Tatry Motion - CHopok JUH, Brezno · **77**
+- [HĽADÁME POSILU DO TÍMU TATRY MOTION - Predaj/Obsluha požičovne](https://haszno.com/hu/allasok/kulso/585636) – Tatry Motion - CHopok JUH, Brezno · **72**
 - [Barman/Barmanka pre Grandhotel Starý Smokovec](https://haszno.com/hu/allasok/kulso/567298) – Grandhotel Starý Smokovec, Starý Smokovec, Vysoké Tatry-Starý Smokovec · **82**
 - [Čašník / čašníčka pre Grandhotel Starý Smokovec](https://haszno.com/hu/allasok/kulso/567297) – Starý Smokovec, Vysoké Tatry-Starý Smokovec · **82**
 

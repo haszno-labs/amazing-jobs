@@ -60,13 +60,13 @@ Haszno Score: **65**/100
 
 ## Tatry mountain resorts, a.s. (7)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Recepčná/ný hotel SKI](https://haszno.com/hu/allasok/kulso/633287) – Demänovská dolina, Demänovská Dolina · **82**
 - [Brigáda – starostlivosť o hotel a izby Hotela Pošta v Jasnej](https://haszno.com/hu/allasok/kulso/592291) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **79**
 - [Zimná brigáda - Čašník/čka - Barman/ka Hotel Pošta Jasná](https://haszno.com/hu/allasok/kulso/588227) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **75**
 - [Hľadáme recepčnú / recepčného – výpomoc pre Hotel Pošta\|4\* v Jasnej](https://haszno.com/hu/allasok/kulso/585588) – Hotel Pošta, Demänovská Dolina · **77**
-- [Pracovná príležitosť v Jasnej – Pomocný Kuchár/Ka](https://haszno.com/hu/allasok/kulso/585167) – Hotel Liptov, Demänovská Dolina · **77**
+- [Pracovná príležitosť v Jasnej – Pomocný Kuchár/Ka](https://haszno.com/hu/allasok/kulso/585167) – Hotel Liptov, Demänovská Dolina · **72**
 - [Pomocná sila do kuchyne (m/ž) Hotel Pošta 4\*](https://haszno.com/hu/allasok/kulso/574595) – Hotel Pošta, Demänovská Dolina · **80**
 - [Recepcia – Hotel Pošta, Jasná](https://haszno.com/hu/allasok/kulso/554062) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **80**
 

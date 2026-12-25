@@ -108,9 +108,9 @@ Haszno Score: **81**/100
 
 ## Sinbon Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Senior accountant](https://haszno.com/hu/allasok/kulso/392353) – Tatabánya · **78**
+- [Senior accountant](https://haszno.com/hu/allasok/kulso/392353) – Tatabánya · **75**
 
 ## Teya Hungary Zrt. (1)
 

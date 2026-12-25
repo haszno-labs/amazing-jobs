@@ -1,12 +1,13 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,388 open jobs · 935 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+2,388 open jobs · 935 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – KONE – Bratislava · **80** · 🆕
+- [SAP HCM / SAP S/4HANA Expert/ -ka pre HR procesy](https://haszno.com/hu/allasok/kulso/676380) – VOLKSWAGEN SLOVAKIA, a.s. – Bratislava · **73** · 🆕
 - [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – EY – Bratislava · remote · **82** · 🆕
 - [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Lenovo – Bratislava · **76** · 🆕
 - [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – SLOVNAFT, a.s. – Bratislava · **78** · 🆕
@@ -1237,13 +1238,13 @@ Haszno Score: **79**/100
 
 ## Clarios (12)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Business Continuity Manager](https://haszno.com/hu/allasok/kulso/593888) – Bratislava · **59**
 - [Data and AI Cloud Architect](https://haszno.com/hu/allasok/kulso/592709) – Bratislava · **59**
 - [Identity Security Architect](https://haszno.com/hu/allasok/kulso/592706) – Bratislava · **59**
 - [Power Platform / Copilot Studio Platform Architect](https://haszno.com/hu/allasok/kulso/592693) – Bratislava · **59**
-- [Accountant](https://haszno.com/hu/allasok/kulso/585139) – Bratislava · **59**
+- [Accountant](https://haszno.com/hu/allasok/kulso/585139) – Bratislava · **54**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/576498) – Bratislava · **59**
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/576492) – Bratislava · **59**
 - [Accounting Specialist](https://haszno.com/hu/allasok/kulso/576491) – Bratislava · **59**
@@ -6742,9 +6743,9 @@ Haszno Score: **79**/100
 
 ## VOLKSWAGEN SLOVAKIA, a.s. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **73**/100
 
-- [SAP HCM / SAP S/4HANA Expert/ -ka pre HR procesy](https://haszno.com/hu/allasok/kulso/594541) – Bratislava · **61**
+- [SAP HCM / SAP S/4HANA Expert/ -ka pre HR procesy](https://haszno.com/hu/allasok/kulso/676380) – Bratislava · **73** · 🆕
 
 ## Vortech s.r.o. (1)
 

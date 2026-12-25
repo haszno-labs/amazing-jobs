@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-4,042 open jobs · 1,992 companies · Haszno Score 73/100 · 🆕 486 new in 24 h
+4,042 open jobs · 1,992 companies · Haszno Score 73/100 · 🆕 468 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -627,9 +627,9 @@ Haszno Score: **70**/100
 Haszno Score: **74**/100
 
 - [Enterprise Account Executive - Healthcare Providers (Central)](https://haszno.com/hu/allasok/kulso/661486) – United States · remote · **74**
-- [Enterprise Account Executive - Healthcare Providers (East)](https://haszno.com/hu/allasok/kulso/661482) – United States · remote · **74** · 🆕
-- [Enterprise Account Executive - Healthcare Providers (West)](https://haszno.com/hu/allasok/kulso/661479) – United States · remote · **74** · 🆕
-- [Enterprise Account Executive - K-12](https://haszno.com/hu/allasok/kulso/661477) – United States · remote · **74** · 🆕
+- [Enterprise Account Executive - Healthcare Providers (East)](https://haszno.com/hu/allasok/kulso/661482) – United States · remote · **74**
+- [Enterprise Account Executive - Healthcare Providers (West)](https://haszno.com/hu/allasok/kulso/661479) – United States · remote · **74**
+- [Enterprise Account Executive - K-12](https://haszno.com/hu/allasok/kulso/661477) – United States · remote · **74**
 
 ## Quantum Health (2)
 

@@ -1,10 +1,10 @@
 # India
 
-257 open jobs · 176 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+257 open jobs · 176 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [Account Manager - Strategic Sales](https://haszno.com/hu/allasok/kulso/675613) – BrowserStack – India · **75** · 🆕
 - [Quality Assurance and User Acceptance Testing Analyst](https://haszno.com/hu/allasok/kulso/675655) – Citibank (Switzerland) AG – India · **78** · 🆕
@@ -33,7 +33,6 @@
 - [HyperCare Consultant - Intune (India)](https://haszno.com/hu/allasok/kulso/662051) – CrucialLogics – India · **73** · 🆕
 - [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – Fortrea – India · **80** · 🆕
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659233) – LiveRamp – Serilingampalli, Telangana, India · **75** · 🆕
-- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Infosys – Hyderabad, Telangana, India · **72** · 🆕
 
 ## 30 Sundays (1)
 
@@ -560,7 +559,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **65**/100
 
-- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Hyderabad, Telangana, India · **72** · 🆕
+- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Hyderabad, Telangana, India · **72**
 - [Generative AI &amp; RAG Engineer](https://haszno.com/hu/allasok/kulso/536146) – India · **57**
 
 ## InfraCloud (3)

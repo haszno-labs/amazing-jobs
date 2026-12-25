@@ -1,16 +1,15 @@
 # Legal – Jog · Hungary – Magyarország
 
-67 open jobs · 59 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+67 open jobs · 59 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [AI Governance Expert](https://haszno.com/hu/allasok/kulso/673590) – MOL Group – Budapest · **82** · 🆕
 - [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Abacus Medicine Group – Budapest · **78** · 🆕
 - [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – ABBYY – Budapest · remote · **80** · 🆕
 - [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
-- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – WHC Ltd – Hungary · **75** · 🆕
 
 ## Abacus Medicine Group (2)
 
@@ -156,9 +155,9 @@ Haszno Score: **70**/100
 
 ## Integritas Hatosag (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Junior elemző jogász](https://haszno.com/hu/allasok/kulso/157184) – Budapest · **70**
+- [Junior elemző jogász](https://haszno.com/hu/allasok/kulso/157184) – Budapest · **66**
 
 ## Kav Nonprofit Kft. (1)
 
@@ -360,7 +359,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **75** · 🆕
+- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **75**
 
 ## Yadimen Consulting Limited (1)
 

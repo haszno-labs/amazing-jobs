@@ -44,10 +44,10 @@ Haszno Score: **78**/100
 
 ## Beck And Partners Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Vezetői asszisztens - HR feladatokkal](https://haszno.com/hu/allasok/kulso/507714) – Győr · **80**
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/507599) – Győr · **80**
+- [Vezetői asszisztens - HR feladatokkal](https://haszno.com/hu/allasok/kulso/507714) – Győr · **78**
+- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/507599) – Győr · **78**
 
 ## Bennovum Kft. (1)
 
@@ -88,9 +88,9 @@ Haszno Score: **81**/100
 
 ## Eto Futball Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Vezetői Back Office és projektmenedzser](https://haszno.com/hu/allasok/kulso/392299) – Győr · **78**
+- [Vezetői Back Office és projektmenedzser](https://haszno.com/hu/allasok/kulso/392299) – Győr · **75**
 
 ## Flowtrio Kft. (2)
 
@@ -263,9 +263,9 @@ Haszno Score: **86**/100
 
 ## Pannon Viz Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Energetikus](https://haszno.com/hu/allasok/kulso/392308) – Győr · **78**
+- [Energetikus](https://haszno.com/hu/allasok/kulso/392308) – Győr · **75**
 
 ## Pannon Work Iskolaszövetkezet (1)
 

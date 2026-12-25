@@ -1247,9 +1247,9 @@ Haszno Score: **58**/100
 
 ## Avonova Hälsa AB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Avonova Hälsa söker Läkare i Sala/Västerås](https://haszno.com/hu/allasok/kulso/542470) – Sala · **75**
+- [Avonova Hälsa söker Läkare i Sala/Västerås](https://haszno.com/hu/allasok/kulso/542470) – Sala · **73**
 
 ## AXEL GROUP s.r.o. (2)
 

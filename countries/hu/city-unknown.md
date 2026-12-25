@@ -447,9 +447,9 @@ Haszno Score: **73**/100
 
 ## Brandwatch (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Sales Business Analyst](https://haszno.com/hu/allasok/kulso/551266) – Hungary · **61**
+- [Sales Business Analyst](https://haszno.com/hu/allasok/kulso/551266) – Hungary · **56**
 
 ## BT Group (1)
 
@@ -530,10 +530,10 @@ Haszno Score: **64**/100
 
 ## Ceh Zrt. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Projektgazdálkodási koordinátor](https://haszno.com/hu/allasok/kulso/524146) – Hungary · **73**
-- [Tervezési projektvezető](https://haszno.com/hu/allasok/kulso/507777) – Hungary · **68**
+- [Tervezési projektvezető](https://haszno.com/hu/allasok/kulso/507777) – Hungary · **66**
 
 ## Cellcomp Kft. (1)
 
@@ -930,9 +930,9 @@ Haszno Score: **60**/100
 
 ## Epredia (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Channel Manager - Eastern Europe](https://haszno.com/hu/allasok/kulso/585815) – Hungary · **61**
+- [Channel Manager - Eastern Europe](https://haszno.com/hu/allasok/kulso/585815) – Hungary · **56**
 
 ## Erste Bank Hungary Zrt. (3)
 
@@ -1452,7 +1452,7 @@ Haszno Score: **70**/100
 - [Area Sales Manager (Nyugat-Magyarország)](https://haszno.com/hu/allasok/kulso/571969) – Hungary · **72**
 - [Nemzetközi beszerzési specialista](https://haszno.com/hu/allasok/kulso/571939) – Hungary · **72**
 - [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **75**
-- [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/392302) – Hungary · **70**
+- [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/392302) – Hungary · **67**
 - [NPI projektmenedzser](https://haszno.com/hu/allasok/kulso/324261) – Hungary · **67**
 - [NPI Mérnök](https://haszno.com/hu/allasok/kulso/276507) – Hungary · **72**
 - [Egészségügyi Szolgáltatásvezető](https://haszno.com/hu/allasok/kulso/248653) – Hungary · **67**
@@ -1811,7 +1811,7 @@ Haszno Score: **66**/100
 - [Director - Internal Audit and Controls](https://haszno.com/hu/allasok/kulso/619772) – Hungary · **69**
 - [Senior Manager / Director - Procurement Transformation](https://haszno.com/hu/allasok/kulso/589107) – Hungary · **69**
 - [Graduate - Audit Insurance](https://haszno.com/hu/allasok/kulso/515965) – Hungary · **64**
-- [Banking Sector Coordinator &amp; Key Account Manager - FS Markets](https://haszno.com/hu/allasok/kulso/507721) – Hungary · **64**
+- [Banking Sector Coordinator &amp; Key Account Manager - FS Markets](https://haszno.com/hu/allasok/kulso/507721) – Hungary · **62**
 - [Senior Manager - Financial Services Risk Consulting](https://haszno.com/hu/allasok/kulso/459073) – Hungary · **62**
 
 ## Kpmg Hungaria Kft. (1)
@@ -2102,10 +2102,10 @@ Haszno Score: **75**/100
 
 ## Medicare Zrt. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Fogászati asszisztens](https://haszno.com/hu/allasok/kulso/218898) – Hungary · **75**
-- [Diagnosztikai képalkotó (Teljes vagy részmunkaidő)](https://haszno.com/hu/allasok/kulso/157126) – Hungary · **70**
+- [Diagnosztikai képalkotó (Teljes vagy részmunkaidő)](https://haszno.com/hu/allasok/kulso/157126) – Hungary · **66**
 
 ## Melinda Steel Kft. (1)
 
@@ -2174,7 +2174,7 @@ Haszno Score: **71**/100
 - [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **72**
 - [Recepciós - diákmunka](https://haszno.com/hu/allasok/kulso/515927) – Hungary · **70**
 - [HR Advisor gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507790) – Hungary · **70**
-- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507785) – Hungary · **72**
+- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507785) – Hungary · **70**
 - [Logisztikai gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507734) – Hungary · **72**
 - [Üzemeltetési koordinátor gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507712) – Hungary · **72**
 - [Sales Excellence Intern - Italian Speaker - diákmunka](https://haszno.com/hu/allasok/kulso/499393) – Hungary · **70**
@@ -3672,7 +3672,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **75** · 🆕
+- [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – Hungary · **75**
 
 ## WHC PERSONAL KFT. (1)
 

@@ -120,9 +120,9 @@ Haszno Score: **65**/100
 
 ## Clarios (5)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [Accountant](https://haszno.com/hu/allasok/kulso/585139) – Bratislava · **59**
+- [Accountant](https://haszno.com/hu/allasok/kulso/585139) – Bratislava · **54**
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/576492) – Bratislava · **59**
 - [Accounting Specialist](https://haszno.com/hu/allasok/kulso/576491) – Bratislava · **59**
 - [Accountant PTP - 50% part-time contract](https://haszno.com/hu/allasok/kulso/567166) – Bratislava · **62**

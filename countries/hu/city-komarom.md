@@ -12,12 +12,12 @@ Haszno Score: **78**/100
 
 ## Cloud Network Technology Kft. (7)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **81**
 - [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **81**
-- [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **86**
-- [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **86**
+- [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **83**
+- [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **83**
 - [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **78**
 - [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **83**
 - [Teszt karbantartó technikus](https://haszno.com/hu/allasok/kulso/143085) – Komárom · **74**

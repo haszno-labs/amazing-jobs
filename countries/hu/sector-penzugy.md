@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-370 open jobs · 216 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+370 open jobs · 216 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Junior bérszámfejtő - Budapest](https://haszno.com/hu/allasok/kulso/673591) – EY – Budapest · **82** · 🆕
 - [Energetikai auditor / energetikai szakértő kolléga](https://haszno.com/hu/allasok/kulso/669369) – Planet Energy Magyarország Mernoki Tanacsado és Szolgáltató Kft. – Hungary · **70** · 🆕
@@ -21,8 +21,6 @@
 - [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Raiffeisen Bank Zrt. – Pécs · **88** · 🆕
 - [Diákmunka - Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/660555) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Diákmunka - Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/669248) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
-- [Bankfióki hitelezési tanácsadó - Gyöngyös](https://haszno.com/hu/allasok/kulso/660573) – Erste Bank Hungary Zrt. – Gyöngyös · **85** · 🆕
-- [Bérszámfejtő, tb-ügyintéző](https://haszno.com/hu/allasok/kulso/660617) – Thalia Szinhaz Nonprofit Kft. – Budapest · **78** · 🆕
 
 ## ABBYY (15)
 
@@ -413,7 +411,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Bankfióki hitelezési tanácsadó - Gyöngyös](https://haszno.com/hu/allasok/kulso/660573) – Gyöngyös · **85** · 🆕
+- [Bankfióki hitelezési tanácsadó - Gyöngyös](https://haszno.com/hu/allasok/kulso/660573) – Gyöngyös · **85**
 - [Szenior operációs szakértő - Trade finance](https://haszno.com/hu/allasok/kulso/507730) – Hungary · **70**
 - [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/490999) – Nyíregyháza · **78**
 - [Telebankár - távmunkában is végezhető, teljes vagy részmunkaidős](https://haszno.com/hu/allasok/kulso/171029) – Hungary · **67**
@@ -996,9 +994,9 @@ Haszno Score: **65**/100
 
 ## MVM (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Proprietary trader – balkan markets](https://haszno.com/hu/allasok/kulso/640589) – Budapest · **76**
+- [Proprietary trader – balkan markets](https://haszno.com/hu/allasok/kulso/640589) – Budapest · **78**
 
 ## Mvm Informatika Zrt. (2)
 
@@ -1063,9 +1061,9 @@ Haszno Score: **78**/100
 
 ## OTP Bank (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Ügyfélforgalmi munkatárs - valutapénztári fókusszal](https://haszno.com/hu/allasok/kulso/157096) – Budapest · **75**
+- [Ügyfélforgalmi munkatárs - valutapénztári fókusszal](https://haszno.com/hu/allasok/kulso/157096) – Budapest · **71**
 
 ## Pannonjob Kft. (1)
 
@@ -1227,9 +1225,9 @@ Haszno Score: **73**/100
 
 ## Sinbon Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Senior accountant](https://haszno.com/hu/allasok/kulso/392353) – Tatabánya · **78**
+- [Senior accountant](https://haszno.com/hu/allasok/kulso/392353) – Tatabánya · **75**
 
 ## Specitec SA (1)
 
@@ -1314,7 +1312,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Bérszámfejtő, tb-ügyintéző](https://haszno.com/hu/allasok/kulso/660617) – Budapest · **78** · 🆕
+- [Bérszámfejtő, tb-ügyintéző](https://haszno.com/hu/allasok/kulso/660617) – Budapest · **78**
 
 ## Thyssenkrupp Components Technology Hungary Kft. (1)
 
@@ -1355,9 +1353,9 @@ Haszno Score: **82**/100
 
 ## UniCredit Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/575349) – Békéscsaba · **75**
+- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/575349) – Békéscsaba · **70**
 
 ## Vaci Varosfejleszto Kft. (1)
 
@@ -1414,9 +1412,9 @@ Haszno Score: **73**/100
 
 ## VÖRÖSKŐ Kft. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/524251) – Kecskemét · **88**
+- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/524251) – Kecskemét · **83**
 - [Hitelügyintéző-pénztáros ( Soroksár)](https://haszno.com/hu/allasok/kulso/502988) – Hungary · **80**
 - [Hitelügyintéző-pénztáros ( World Mall)](https://haszno.com/hu/allasok/kulso/502987) – Hungary · **72**
 - [HITELÜGYINTÉZŐ-PÉNZTÁROS (PEST MEGYE)](https://haszno.com/hu/allasok/kulso/502986) – Pest · **72**

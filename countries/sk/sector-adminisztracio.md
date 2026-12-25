@@ -1,8 +1,12 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-520 open jobs · 400 companies · Haszno Score 73/100
+520 open jobs · 400 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [SAP HCM / SAP S/4HANA Expert/ -ka pre HR procesy](https://haszno.com/hu/allasok/kulso/676380) – VOLKSWAGEN SLOVAKIA, a.s. – Bratislava · **73** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -1368,10 +1372,10 @@ Haszno Score: **67**/100
 
 ## METRO Cash &amp; Carry SR s. r. o. (2)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
 - [Asistent predaja - oddelenie koloniál (m/ž)](https://haszno.com/hu/allasok/kulso/594816) – Nitra · **55**
-- [Administrátor distribúcie (m/ž)](https://haszno.com/hu/allasok/kulso/585641) – Zvolen · **59**
+- [Administrátor distribúcie (m/ž)](https://haszno.com/hu/allasok/kulso/585641) – Zvolen · **54**
 
 ## Mgr. Katarína Muchová (1)
 
@@ -2424,9 +2428,9 @@ Haszno Score: **77**/100
 
 ## VOLKSWAGEN SLOVAKIA, a.s. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **73**/100
 
-- [SAP HCM / SAP S/4HANA Expert/ -ka pre HR procesy](https://haszno.com/hu/allasok/kulso/594541) – Bratislava · **61**
+- [SAP HCM / SAP S/4HANA Expert/ -ka pre HR procesy](https://haszno.com/hu/allasok/kulso/676380) – Bratislava · **73** · 🆕
 
 ## VÝVOJ Martin a.s. (1)
 

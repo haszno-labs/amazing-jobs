@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-159 open jobs · 104 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+160 open jobs · 104 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,9 +35,9 @@ Haszno Score: **65**/100
 
 ## Atotal Insurtech Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **78**
+- [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **76**
 
 ## AWO-Sozialdienst Rostock gGmbH (1)
 
@@ -129,10 +129,11 @@ Haszno Score: **76**/100
 - [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/499276) – Cegléd · **76**
 - [Oxyológus szakorvos](https://haszno.com/hu/allasok/kulso/499270) – Cegléd · **76**
 
-## Ceva Santé Animale (1)
+## Ceva Santé Animale (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
+- [GID Laboráns](https://haszno.com/hu/allasok/kulso/676920) – Budapest · **75**
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/676280) – Budapest · **79**
 
 ## Civil Ertek Egyesulet (1)
@@ -191,9 +192,9 @@ Haszno Score: **78**/100
 
 ## Dovex Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Orvoslátogató, Dermokozmetikai üzletág – Budapest](https://haszno.com/hu/allasok/kulso/507755) – Budapest · **83**
+- [Orvoslátogató, Dermokozmetikai üzletág – Budapest](https://haszno.com/hu/allasok/kulso/507755) – Budapest · **81**
 - [Orvoslátogató – Kelet-Magyarországi területre](https://haszno.com/hu/allasok/kulso/276555) – Hungary · **70**
 
 ## Egis Pharmaceuticals PLC (1)
@@ -431,10 +432,10 @@ Haszno Score: **84**/100
 - [Gyógyszerész (Tatabánya)](https://haszno.com/hu/allasok/kulso/490944) – Tatabánya · **86**
 - [Gyógyszerész (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/490875) – Székesfehérvár · **86**
 - [Vérvételi asszisztens (Gödöllő)](https://haszno.com/hu/allasok/kulso/475749) – Gödöllő · **86**
-- [Dentálhigiénikus (Debrecen)](https://haszno.com/hu/allasok/kulso/392316) – Debrecen · **86**
+- [Dentálhigiénikus (Debrecen)](https://haszno.com/hu/allasok/kulso/392316) – Debrecen · **83**
 - [Egészségügyi asszisztens (Paks)](https://haszno.com/hu/allasok/kulso/171092) – Paks · **78**
 - [Fizioterápiás szakasszisztens (Paks\])](https://haszno.com/hu/allasok/kulso/171091) – Paks · **78**
-- [Diagnosztikai képalkotó (Teljes vagy részmunkaidő)](https://haszno.com/hu/allasok/kulso/157126) – Hungary · **70**
+- [Diagnosztikai képalkotó (Teljes vagy részmunkaidő)](https://haszno.com/hu/allasok/kulso/157126) – Hungary · **66**
 
 ## Melon Hr Technology Kft. (1)
 

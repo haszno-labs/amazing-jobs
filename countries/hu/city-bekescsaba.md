@@ -70,9 +70,9 @@ Haszno Score: **85**/100
 
 ## UniCredit Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/575349) – Békéscsaba · **75**
+- [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/575349) – Békéscsaba · **70**
 
 ## Villmotorok Drive Kereskedelmi és Szolgáltató Kft. (2)
 

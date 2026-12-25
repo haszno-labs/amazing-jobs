@@ -2876,9 +2876,9 @@ Haszno Score: **82**/100
 
 ## Tatry mountain resorts, a.s. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Pracovná príležitosť v Jasnej – Pomocný Kuchár/Ka](https://haszno.com/hu/allasok/kulso/585167) – Hotel Liptov, Demänovská Dolina · **77**
+- [Pracovná príležitosť v Jasnej – Pomocný Kuchár/Ka](https://haszno.com/hu/allasok/kulso/585167) – Hotel Liptov, Demänovská Dolina · **72**
 - [Zimná brigáda vo Vysokých Tatrách pracovník/pracovníčka v gastre\: práca, hory, zážitky!](https://haszno.com/hu/allasok/kulso/554348) – Vysoké Tatry · **80**
 
 ## TDI - Kompleting, spol. s r.o. (2)

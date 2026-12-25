@@ -20,9 +20,9 @@ Haszno Score: **89**/100
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/599199) – Maklár · **92**
 - [Karbantartási csoportvezető \| Maintenance Group Leader](https://haszno.com/hu/allasok/kulso/599197) – Maklár · **92**
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/599174) – Maklár · **92**
-- [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/599171) – Maklár · **93**
-- [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/599170) – Maklár · **93**
-- [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/599167) – Maklár · **95**
+- [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/599171) – Maklár · **90**
+- [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/599170) – Maklár · **90**
+- [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/599167) – Maklár · **92**
 
 ## Humán Centrum Kft. (2)
 

@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-78 open jobs · 61 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+79 open jobs · 62 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -227,6 +227,12 @@ Haszno Score: **70**/100
 
 - [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **75**
 - [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **65**
+
+## Kecskeméti Tankerületi Központ (1)
+
+Haszno Score: **77**/100
+
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/676918) – Kecskemét · **77**
 
 ## KESZTHELYI ÉLETFA ÓVODA ÉS BÖLCSŐDE (1)
 

@@ -43,9 +43,9 @@ Haszno Score: **73**/100
 
 ## IQVIA (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Software Engineer - LLM (Large Language Models)](https://haszno.com/hu/allasok/kulso/567318) – Athens, Attiki, Greece · **80**
+- [Software Engineer - LLM (Large Language Models)](https://haszno.com/hu/allasok/kulso/567318) – Athens, Attiki, Greece · **75**
 
 ## Mindrift (2)
 

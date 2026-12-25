@@ -1,17 +1,16 @@
 # Romania – Románia
 
-1,912 open jobs · 506 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+1,912 open jobs · 506 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [AI Developer](https://haszno.com/hu/allasok/kulso/676293) – Eviden – Braşov, Romania · **73** · 🆕
 - [Talent-Acquisition-Specialist-II](https://haszno.com/hu/allasok/kulso/663961) – Plexus – Oradea · **76** · 🆕
 - [Quality Technician I](https://haszno.com/hu/allasok/kulso/663962) – Plexus – Oradea · **78** · 🆕
 - [Record to Report Senior Analyst](https://haszno.com/hu/allasok/kulso/662718) – Alstom – Cluj-Napoca · **74** · 🆕
 - [Freelance Paid Media Specialist](https://haszno.com/hu/allasok/kulso/661983) – CommIT – Romania · **77** · 🆕
-- [Inginer constructii](https://haszno.com/hu/allasok/kulso/662726) – BRIDGENG CONSTRUCTION S.R.L. – Oradea · **69** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -584,9 +583,9 @@ Haszno Score: **74**/100
 
 ## BIGE HOLDING KERESKEDELMI ÉS TERMELŐ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Manager Regional](https://haszno.com/hu/allasok/kulso/613911) – Arad · **75**
+- [Manager Regional](https://haszno.com/hu/allasok/kulso/613911) – Arad · **72**
 
 ## BIPA ROMANIA DROGHERIE SRL (4)
 
@@ -633,7 +632,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **69**/100
 
-- [Inginer constructii](https://haszno.com/hu/allasok/kulso/662726) – Oradea · **69** · 🆕
+- [Inginer constructii](https://haszno.com/hu/allasok/kulso/662726) – Oradea · **69**
 
 ## BRITISH AMERICAN TOBACCO (ROMANIA) TRADING SRL (2)
 
@@ -1334,9 +1333,9 @@ Haszno Score: **67**/100
 
 ## ECOVENT EXPERT S.R.L. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Special Projects Sales AHU ( Specialist Vanzari CTA)](https://haszno.com/hu/allasok/kulso/613909) – București · **67**
+- [Special Projects Sales AHU ( Specialist Vanzari CTA)](https://haszno.com/hu/allasok/kulso/613909) – București · **64**
 
 ## EDISTAR SMART HOME SRL (2)
 
@@ -4136,7 +4135,7 @@ Haszno Score: **73**/100
 - [Manager Clinică Timișoara](https://haszno.com/hu/allasok/kulso/621688) – Timișoara · **69**
 - [Specialist Vamal Import cu Limba Germană / (German-Speaking Customs Specialist)](https://haszno.com/hu/allasok/kulso/618490) – Timișoara · **75**
 - [Agent de vânzări (Sales Agent)](https://haszno.com/hu/allasok/kulso/613914) – Timișoara · **69**
-- [Senior Accountant – Retail / HoReCa](https://haszno.com/hu/allasok/kulso/613910) – București · **76**
+- [Senior Accountant – Retail / HoReCa](https://haszno.com/hu/allasok/kulso/613910) – București · **73**
 - [Accountant (AP) - German speaker](https://haszno.com/hu/allasok/kulso/556424) – Timișoara · **74**
 
 ## TREI BRUTARI S.A. (1)
@@ -4168,7 +4167,7 @@ Haszno Score: **78**/100
 - [Operator Procesare Cereale – Pantelimon](https://haszno.com/hu/allasok/kulso/617198) – București · **79**
 - [Export Sales Manager – EMEA](https://haszno.com/hu/allasok/kulso/616389) – București · **77**
 - [Project Manager - Energy](https://haszno.com/hu/allasok/kulso/613986) – București · **81**
-- [Inginer ofertare piese schimb](https://haszno.com/hu/allasok/kulso/613908) – Cluj-Napoca · **80**
+- [Inginer ofertare piese schimb](https://haszno.com/hu/allasok/kulso/613908) – Cluj-Napoca · **77**
 - [Mecanic Întreținere Utilaje Industriale](https://haszno.com/hu/allasok/kulso/548060) – București · **80**
 
 ## U.S. Embassy Bucharest (1)

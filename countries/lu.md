@@ -1,10 +1,10 @@
 # Luxembourg – Luxemburg
 
-160 open jobs · 15 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+160 open jobs · 15 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Cactus – Luxemburg · **74** · 🆕
 - [Stagiaire - Energy Monitoring et Performance énergétique…](https://haszno.com/hu/allasok/kulso/670662) – Post Luxembourg – Luxemburg · **74** · 🆕
@@ -13,7 +13,6 @@
 - [Head Of Advanced Robotics](https://haszno.com/hu/allasok/kulso/670695) – R3 Robotics – Luxemburg · **74** · 🆕
 - [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/662723) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662724) – ClimateCamp – Luxemburg · **78** · 🆕
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/662725) – ClimateCamp – Luxemburg · **78** · 🆕
 
 ## Amazon (22)
 
@@ -88,7 +87,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/662725) – Luxemburg · **78** · 🆕
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/662725) – Luxemburg · **78**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662724) – Luxemburg · **78** · 🆕
 
 ## Deloitte (1)

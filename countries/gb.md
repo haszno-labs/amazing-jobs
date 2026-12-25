@@ -2611,10 +2611,10 @@ Haszno Score: **76**/100
 - [Academy Talent &amp; Partnership Lead - Quilter](https://haszno.com/hu/allasok/kulso/550064) – London · **72**
 - [Associate Regional Director - Quilter](https://haszno.com/hu/allasok/kulso/550063) – London · **72**
 - [Academy Training &amp; Development Consultant - Quilter](https://haszno.com/hu/allasok/kulso/550062) – London · **72**
-- [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549308) – Birmingham · **78**
-- [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549307) – London · **78**
-- [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549306) – Edinburgh · **78**
-- [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549305) – Manchester · **78**
+- [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549308) – Birmingham · **76**
+- [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549307) – London · **76**
+- [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549306) – Edinburgh · **76**
+- [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549305) – Manchester · **76**
 - [Associate Director, IRO Trading - ANZ](https://haszno.com/hu/allasok/kulso/549112) – London · **76**
 - [AI Engineer - Hedgefund - Huxley](https://haszno.com/hu/allasok/kulso/544283) – London · **76**
 - [Production Support Engineer - Huxley](https://haszno.com/hu/allasok/kulso/544280) – London · **78**

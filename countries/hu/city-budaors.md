@@ -6,9 +6,9 @@
 
 ## Adecco Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [HR Service Advisor](https://haszno.com/hu/allasok/kulso/507784) – Budaörs · **80**
+- [HR Service Advisor](https://haszno.com/hu/allasok/kulso/507784) – Budaörs · **78**
 
 ## Auchan Mh Magyarország Kft. (1)
 
@@ -141,10 +141,10 @@ Haszno Score: **78**/100
 
 ## MŰISZ Iskolaszövetkezet (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **85**
-- [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/507702) – Budaörs · **80**
+- [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/507702) – Budaörs · **78**
 
 ## New Work Offices Zartkoruen Mukodo Reszvenytarsasag (1)
 

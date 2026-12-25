@@ -221,9 +221,9 @@ Haszno Score: **75**/100
 
 ## Brandwatch (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Sales Business Analyst](https://haszno.com/hu/allasok/kulso/551266) – Hungary · **61**
+- [Sales Business Analyst](https://haszno.com/hu/allasok/kulso/551266) – Hungary · **56**
 
 ## Bravosincord Kft. (1)
 
@@ -690,9 +690,9 @@ Haszno Score: **77**/100
 
 ## Growmodo (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Strategic Account Manager (AI Specialist)](https://haszno.com/hu/allasok/kulso/551271) – Budapest · remote · **73**
+- [Strategic Account Manager (AI Specialist)](https://haszno.com/hu/allasok/kulso/551271) – Budapest · remote · **68**
 
 ## Guess Hungary Kft. (2)
 
@@ -703,9 +703,9 @@ Haszno Score: **78**/100
 
 ## GYSEV Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Értékesítő](https://haszno.com/hu/allasok/kulso/524249) – Budapest · **81**
+- [Értékesítő](https://haszno.com/hu/allasok/kulso/524249) – Budapest · **76**
 
 ## HÁDA (1)
 
@@ -965,9 +965,9 @@ Haszno Score: **78**/100
 
 ## Kpmg (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Banking Sector Coordinator &amp; Key Account Manager - FS Markets](https://haszno.com/hu/allasok/kulso/507721) – Hungary · **64**
+- [Banking Sector Coordinator &amp; Key Account Manager - FS Markets](https://haszno.com/hu/allasok/kulso/507721) – Hungary · **62**
 
 ## Kramp (1)
 
@@ -1496,9 +1496,9 @@ Haszno Score: **77**/100
 
 ## Roche (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Sales Representative - Diagnostics](https://haszno.com/hu/allasok/kulso/551281) – Budapest · **72**
+- [Sales Representative - Diagnostics](https://haszno.com/hu/allasok/kulso/551281) – Budapest · **67**
 
 ## Rohlik Group (1)
 
@@ -1529,10 +1529,10 @@ Haszno Score: **79**/100
 
 ## Sanofi (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Sales Order Management Team Lead (German Speaking)](https://haszno.com/hu/allasok/kulso/551280) – Budapest · **78**
-- [Sales Order Management Senior Analyst (German speaking)](https://haszno.com/hu/allasok/kulso/551277) – Budapest · **78**
+- [Sales Order Management Team Lead (German Speaking)](https://haszno.com/hu/allasok/kulso/551280) – Budapest · **73**
+- [Sales Order Management Senior Analyst (German speaking)](https://haszno.com/hu/allasok/kulso/551277) – Budapest · **73**
 
 ## Schneider Electric (1)
 
@@ -1729,9 +1729,9 @@ Haszno Score: **81**/100
 
 ## thyssenkrupp (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Head of Sales Eastern Europe – Automotive Aftermarket](https://haszno.com/hu/allasok/kulso/551282) – Budapest · **76**
+- [Head of Sales Eastern Europe – Automotive Aftermarket](https://haszno.com/hu/allasok/kulso/551282) – Budapest · **71**
 
 ## Trend Phone Kft. (1)
 
@@ -1830,9 +1830,9 @@ Haszno Score: **65**/100
 
 ## VÖRÖSKŐ Kft. (3)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
-- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/585227) – Kecskemét · **88**
+- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/585227) – Kecskemét · **83**
 - [ÁRUHÁZVEZETŐ-HELYETTES (MOSONMAGYARÓVÁR)](https://haszno.com/hu/allasok/kulso/575351) – Mosonmagyaróvár · **88**
 - [ÉRTÉKESÍTŐ (Szekszárd)](https://haszno.com/hu/allasok/kulso/502984) – Szekszárd · **80**
 

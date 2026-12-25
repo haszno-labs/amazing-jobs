@@ -893,7 +893,7 @@ Haszno Score: **73**/100
 Haszno Score: **83**/100
 
 - [Diákmunka - Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/660542) – Budapest · **85** · 🆕
-- [Diákmunka - Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/507701) – Debrecen · **80**
+- [Diákmunka - Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/507701) – Debrecen · **78**
 - [Diákmunka - Karbantartó mérnök gyakornok](https://haszno.com/hu/allasok/kulso/507699) – Budapest · **80**
 - [Diákmunka - Közmű Szakirányos Építőmérnök gyakornok](https://haszno.com/hu/allasok/kulso/459003) – Budapest · **78**
 - [Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/371025) – Budapest 2. ker. · **87**
@@ -1021,9 +1021,9 @@ Haszno Score: **81**/100
 
 ## Rack Auto Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Szerviztanácsadó](https://haszno.com/hu/allasok/kulso/507638) – Székesfehérvár · **73**
+- [Szerviztanácsadó](https://haszno.com/hu/allasok/kulso/507638) – Székesfehérvár · **71**
 
 ## Randstad Hungary (1)
 
@@ -1064,9 +1064,9 @@ Haszno Score: **67**/100
 
 ## Rohlik Group (1)
 
-Haszno Score: **90**/100
+Haszno Score: **86**/100
 
-- [Karbantartó](https://haszno.com/hu/allasok/kulso/577412) – Budapest FC · **90**
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/577412) – Budapest FC · **86**
 
 ## Rossmann Magyarország Kft. (1)
 
@@ -1157,9 +1157,9 @@ Haszno Score: **78**/100
 
 ## Stadler Szolnok Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Festő](https://haszno.com/hu/allasok/kulso/392338) – Szolnok · **81**
+- [Festő](https://haszno.com/hu/allasok/kulso/392338) – Szolnok · **78**
 
 ## STRABAG (1)
 
@@ -1383,9 +1383,9 @@ Haszno Score: **78**/100
 
 ## Wagner Solar Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Szervizkoordinátor – épületgépészet](https://haszno.com/hu/allasok/kulso/507780) – Gödöllő · **73**
+- [Szervizkoordinátor – épületgépészet](https://haszno.com/hu/allasok/kulso/507780) – Gödöllő · **71**
 
 ## Weinberg '93 Építő Kft. (1)
 

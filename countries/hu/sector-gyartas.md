@@ -74,10 +74,10 @@ Haszno Score: **81**/100
 
 ## Beck And Partners Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Termelésvezető](https://haszno.com/hu/allasok/kulso/629799) – Hungary · **77**
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/507599) – Győr · **80**
+- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/507599) – Győr · **78**
 
 ## Belotti General Kft. (1)
 
@@ -130,9 +130,9 @@ Haszno Score: **82**/100
 
 ## Bluebird International Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Alkalmazás üzemeltető állás](https://haszno.com/hu/allasok/kulso/585222) – Budapest · **81**
+- [Alkalmazás üzemeltető állás](https://haszno.com/hu/allasok/kulso/585222) – Budapest · **76**
 
 ## BorgWarner (1)
 
@@ -230,9 +230,9 @@ Haszno Score: **81**/100
 
 ## Cloud Network Technology Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **86**
+- [Gyártástámogató technikus](https://haszno.com/hu/allasok/kulso/392355) – Komárom · **83**
 - [Automatizálási technikus (autóipari gyártás)](https://haszno.com/hu/allasok/kulso/341172) – Komárom · **78**
 
 ## Cnc Partner Kft. (1)
@@ -441,9 +441,9 @@ Haszno Score: **73**/100
 
 ## Festo Am Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Operátor](https://haszno.com/hu/allasok/kulso/507778) – Budapest · **78**
+- [Operátor](https://haszno.com/hu/allasok/kulso/507778) – Budapest · **76**
 
 ## Filmex Kft. (1)
 
@@ -803,7 +803,7 @@ Haszno Score: **78**/100
 Haszno Score: **83**/100
 
 - [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **88**
-- [Termelési operátor](https://haszno.com/hu/allasok/kulso/507775) – Kisber · **88**
+- [Termelési operátor](https://haszno.com/hu/allasok/kulso/507775) – Kisber · **86**
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/129152) – Uri · **74**
 
 ## Mercedes-Benz Group (2)
@@ -1225,9 +1225,9 @@ Haszno Score: **74**/100
 
 ## Tutti Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Keverőgép-kezelő](https://haszno.com/hu/allasok/kulso/392306) – Rabapatona · **78**
+- [Keverőgép-kezelő](https://haszno.com/hu/allasok/kulso/392306) – Rabapatona · **75**
 
 ## Tuttnauer Kft. (1)
 

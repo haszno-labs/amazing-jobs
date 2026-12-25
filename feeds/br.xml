@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/br.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T14:11:34.708Z</updated>
+  <updated>2026-12-25T15:11:41.641Z</updated>
   <entry>
     <title>Senior Software Engineer – Hand Talk</title>
     <id>https://haszno.com/hu/allasok/kulso/675614</id>
@@ -383,6 +383,14 @@
     <summary>São Paulo, Brazil · remote · Haszno Score 77/100</summary>
   </entry>
   <entry>
+    <title>Machine Learning Engineer – Docusign</title>
+    <id>https://haszno.com/hu/allasok/kulso/676906</id>
+    <link href="https://haszno.com/hu/allasok/kulso/676906"/>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <summary>São Paulo, Brazil · remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
     <title>AI Engineer - Brazil – Bizmoni Corp.</title>
     <id>https://haszno.com/hu/allasok/kulso/647872</id>
     <link href="https://haszno.com/hu/allasok/kulso/647872"/>
@@ -397,13 +405,5 @@
     <published>2026-12-23T21:30:55.000Z</published>
     <updated>2026-12-24T20:11:41.258Z</updated>
     <summary>Brazil · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>AI Outcomes Principal (AI Frontier Consultant) – Sedona Digital</title>
-    <id>https://haszno.com/hu/allasok/kulso/647901</id>
-    <link href="https://haszno.com/hu/allasok/kulso/647901"/>
-    <published>2026-12-23T21:28:11.000Z</published>
-    <updated>2026-12-23T21:28:11.000Z</updated>
-    <summary>Brazil · Haszno Score 70/100</summary>
   </entry>
 </feed>

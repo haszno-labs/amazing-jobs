@@ -1,11 +1,12 @@
 # Canada – Kanada
 
-356 open jobs · 202 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
+358 open jobs · 204 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/676914) – EvenUp – Toronto, Ontario, Canada · **75** · 🆕
 - [Health Provider Relations Representative – Contact Centre](https://haszno.com/hu/allasok/kulso/675599) – Medavie Blue Cross – Canada · **70** · 🆕
 - [Communications &amp; Engagement Lead](https://haszno.com/hu/allasok/kulso/675604) – CBI Home Health – Canada · **70** · 🆕
 - [Digital Literacy Instructor](https://haszno.com/hu/allasok/kulso/675648) – Geseron Employment Consulting Ltd. – Canada · **78** · 🆕
@@ -400,6 +401,12 @@ Haszno Score: **73**/100
 
 - [Sr. Manager of Veterinary Nursing Operations, Canada](https://haszno.com/hu/allasok/kulso/675739) – Canada · **73** · 🆕
 
+## EvenUp (1)
+
+Haszno Score: **75**/100
+
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/676914) – Toronto, Ontario, Canada · **75** · 🆕
+
 ## EXL (3)
 
 Haszno Score: **72**/100
@@ -559,6 +566,12 @@ Haszno Score: **80**/100
 
 - [Gestionnaire de projet](https://haszno.com/hu/allasok/kulso/671050) – Canada · **83** · 🆕
 - [Spécialiste du support](https://haszno.com/hu/allasok/kulso/464752) – Canada · **76**
+
+## HDEnergy (1)
+
+Haszno Score: **75**/100
+
+- [Applied AI Engineer / Ingénieur en IA Appliquée](https://haszno.com/hu/allasok/kulso/676912) – Mirabel, Quebec, Canada · **75**
 
 ## Healthcare Excellence Canada (1)
 

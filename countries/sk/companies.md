@@ -2295,9 +2295,9 @@ Haszno Score: **58**/100
 
 ## Avonova Hälsa AB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Avonova Hälsa söker Läkare i Sala/Västerås](https://haszno.com/hu/allasok/kulso/542470) – Sala · **75**
+- [Avonova Hälsa söker Läkare i Sala/Västerås](https://haszno.com/hu/allasok/kulso/542470) – Sala · **73**
 
 ## AVOS auto (1)
 
@@ -4500,13 +4500,13 @@ Haszno Score: **80**/100
 
 ## Clarios (12)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Business Continuity Manager](https://haszno.com/hu/allasok/kulso/593888) – Bratislava · **59**
 - [Data and AI Cloud Architect](https://haszno.com/hu/allasok/kulso/592709) – Bratislava · **59**
 - [Identity Security Architect](https://haszno.com/hu/allasok/kulso/592706) – Bratislava · **59**
 - [Power Platform / Copilot Studio Platform Architect](https://haszno.com/hu/allasok/kulso/592693) – Bratislava · **59**
-- [Accountant](https://haszno.com/hu/allasok/kulso/585139) – Bratislava · **59**
+- [Accountant](https://haszno.com/hu/allasok/kulso/585139) – Bratislava · **54**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/576498) – Bratislava · **59**
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/576492) – Bratislava · **59**
 - [Accounting Specialist](https://haszno.com/hu/allasok/kulso/576491) – Bratislava · **59**

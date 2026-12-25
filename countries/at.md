@@ -184,9 +184,9 @@ Haszno Score: **78**/100
 
 ## JOB 4U INTERNATIONAL s.r.o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/585311) – Rakúsko · **71**
+- [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/585311) – Rakúsko · **66**
 - [Chyžná do hotela v Rakúsku](https://haszno.com/hu/allasok/kulso/548207) – Rakúsko · **71**
 
 ## JuiceFactory - JuiceBars GmbH (1)

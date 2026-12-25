@@ -1562,10 +1562,10 @@ Haszno Score: **62**/100
 
 ## Shoptet (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Inbound Sales Consultant](https://haszno.com/hu/allasok/kulso/545243) – Praha · **67**
-- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/544640) – Praha · **69**
+- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/544640) – Praha · **65**
 - [Senior Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/543795) – Czechia · remote · **69**
 - [AI Staff UX Designer](https://haszno.com/hu/allasok/kulso/543279) – Praha · **69**
 

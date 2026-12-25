@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,378 open jobs · 1,664 companies · Haszno Score 73/100 · 🆕 125 new in 24 h
+5,380 open jobs · 1,664 companies · Haszno Score 73/100 · 🆕 124 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (125)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (124)
 
 - [Associate Site Payment Lead/SPL - WRITTEN FRENCH FLUENCY](https://haszno.com/hu/allasok/kulso/675758) – Parexel – Hungary, Poland, Serbia · remote · **85** · 🆕
 - [Financial Business Partner](https://haszno.com/hu/allasok/kulso/675759) – SEARADAR – remote · **78** · 🆕
@@ -48,7 +48,7 @@
 - [Software Engineer, Medical Devices (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668307) – G2i Inc. – remote · **91** · 🆕
 - [Growth Manager (Contract)](https://haszno.com/hu/allasok/kulso/670055) – Reddit – United Kingdom, United States · remote · **80** · 🆕
 - [Software Engineer, Data, Databases and Storage (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668308) – G2i Inc. – remote · **91** · 🆕
-- … 85 more, marked 🆕 in the company list (all parts)
+- … 84 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (1)
 
@@ -1785,9 +1785,9 @@ Haszno Score: **85**/100
 
 ## C Teleport (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Recruiter (Based in Europe, Remote)](https://haszno.com/hu/allasok/kulso/509311) – remote · **78**
+- [Recruiter (Based in Europe, Remote)](https://haszno.com/hu/allasok/kulso/509311) – remote · **76**
 - [Sales Development Representative – Maritime &amp; Aviation (Remote, EU)](https://haszno.com/hu/allasok/kulso/452976) – remote · **78**
 - [Senior Partnership Manager (Remote, Europe)](https://haszno.com/hu/allasok/kulso/450278) – remote · **71**
 - [German-speaking Sales Executive – Maritime (German market)](https://haszno.com/hu/allasok/kulso/433342) – remote · **80**
@@ -1817,7 +1817,7 @@ Haszno Score: **80**/100
 
 - [Commercial Risk Manager, EPC &amp; Contracts](https://haszno.com/hu/allasok/kulso/243456) – remote · **80**
 
-## Canonical (157)
+## Canonical (158)
 
 Haszno Score: **75**/100
 
@@ -1977,6 +1977,7 @@ Haszno Score: **75**/100
 - [Staff Security Operations Engineer](https://haszno.com/hu/allasok/kulso/67135) – remote · **74**
 - [Product Manager - AI](https://haszno.com/hu/allasok/kulso/67134) – remote · **70**
 - [Junior Ads Specialist](https://haszno.com/hu/allasok/kulso/67129) – remote · **72**
+- [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/2194) – remote · **72**
 - [Tax Associate](https://haszno.com/hu/allasok/kulso/2126) – remote · **72**
 
 ## Cantina Labs (5)
@@ -2523,9 +2524,9 @@ Haszno Score: **70**/100
 
 ## Colonist (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/214228) – remote · **72**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/214228) – remote · **67**
 
 ## Comextrans, s.r.o. (1)
 
@@ -3448,9 +3449,9 @@ Haszno Score: **73**/100
 
 ## easybill GmbH (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior People Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/508946) – Berlin, Remote · **77**
+- [Senior People Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/508946) – Berlin, Remote · **75**
 
 ## Easyship (2)
 
@@ -4084,10 +4085,10 @@ Haszno Score: **74**/100
 
 ## Famedly GmbH (2)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
 - [Technical Product Owner Matrix (m/f/d)](https://haszno.com/hu/allasok/kulso/394063) – remote · **85**
-- [Rust Product Engineer – MLS (m/f/d)](https://haszno.com/hu/allasok/kulso/394060) – remote · **86**
+- [Rust Product Engineer – MLS (m/f/d)](https://haszno.com/hu/allasok/kulso/394060) – remote · **83**
 
 ## Fanatee (2)
 
@@ -4505,10 +4506,11 @@ Haszno Score: **71**/100
 
 - [Payment Partnerships Manager (CIS)](https://haszno.com/hu/allasok/kulso/42) – remote · **71**
 
-## FYUL (4)
+## FYUL (5)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Staff Full Stack Engineer – Production team (remote within Europe)](https://haszno.com/hu/allasok/kulso/676645) – remote · **87** · 🆕
 - [Principal Engineering Manager (remote within EMEA)](https://haszno.com/hu/allasok/kulso/442634) – remote · **71**
 - [Principal Engineer (remote within EMEA)](https://haszno.com/hu/allasok/kulso/442610) – remote · **76**
 - [Staff Data Scientist ( Remote in Europe)](https://haszno.com/hu/allasok/kulso/86598) – remote · **72**
@@ -5222,9 +5224,9 @@ Haszno Score: **69**/100
 
 ## Hrmony GmbH (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Werkstudent User Support (m/w/d), 15 bis 20 Std./Woche, deutschlandweit im Home Office](https://haszno.com/hu/allasok/kulso/508938) – Berlin, Remote · **76**
+- [Werkstudent User Support (m/w/d), 15 bis 20 Std./Woche, deutschlandweit im Home Office](https://haszno.com/hu/allasok/kulso/508938) – Berlin, Remote · **74**
 
 ## HRS (1)
 

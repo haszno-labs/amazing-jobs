@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-72 open jobs · 59 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+72 open jobs · 59 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – FICO – Australia · **75** · 🆕
 - [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Harris – Australia · **77** · 🆕
@@ -17,7 +17,6 @@
 - [Sales Manager, APAC](https://haszno.com/hu/allasok/kulso/670308) – Zone &amp;\#038; Co – Australia · remote · **74** · 🆕
 - [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Spill – Australia · **70** · 🆕
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/665894) – Dropbox – Australia · remote · **80** · 🆕
-- [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – IAG – Brisbane, Queensland, Australia · remote · **75** · 🆕
 
 ## Actian (1)
 
@@ -216,7 +215,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – Brisbane, Queensland, Australia · remote · **75** · 🆕
+- [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – Brisbane, Queensland, Australia · remote · **75**
 
 ## infisical (1)
 

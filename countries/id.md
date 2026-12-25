@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-18 open jobs · 15 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+19 open jobs · 16 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,6 +14,12 @@
 Haszno Score: **65**/100
 
 - [Indonesia marketing executive/junior media buyer](https://haszno.com/hu/allasok/kulso/464687) – Indonesia · **65**
+
+## AXA Mandiri Financial Services (1)
+
+Haszno Score: **75**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/676907) – Jakarta, Indonesia · remote · **75**
 
 ## Bjak (3)
 

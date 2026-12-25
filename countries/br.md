@@ -1,6 +1,6 @@
 # Brazil – Brazília
 
-278 open jobs · 179 companies · Haszno Score 72/100 · 🆕 40 new in 24 h
+279 open jobs · 180 companies · Haszno Score 72/100 · 🆕 40 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -380,6 +380,12 @@ Haszno Score: **73**/100
 Haszno Score: **65**/100
 
 - [Pessoa Coordenadora de Segurança da Informação](https://haszno.com/hu/allasok/kulso/533889) – Brazil · **65**
+
+## Docusign (1)
+
+Haszno Score: **76**/100
+
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/676906) – São Paulo, Brazil · remote · **76**
 
 ## Domvs IT (1)
 

@@ -1,6 +1,6 @@
 # Szolnok · Hungary – Magyarország
 
-29 open jobs · 24 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+29 open jobs · 24 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -116,10 +116,10 @@ Haszno Score: **76**/100
 
 ## Stadler Szolnok Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [IT System adminisztrátor](https://haszno.com/hu/allasok/kulso/490929) – Szolnok · **81**
-- [Festő](https://haszno.com/hu/allasok/kulso/392338) – Szolnok · **81**
+- [Festő](https://haszno.com/hu/allasok/kulso/392338) – Szolnok · **78**
 
 ## Szollak Kft. (1)
 

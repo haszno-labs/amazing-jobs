@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-133 open jobs · 83 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+134 open jobs · 83 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -375,9 +375,9 @@ Haszno Score: **85**/100
 
 ## MVM (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Originator (Renewables &amp; Flexibility Markets)](https://haszno.com/hu/allasok/kulso/610147) – Budapest · **76**
+- [Originator (Renewables &amp; Flexibility Markets)](https://haszno.com/hu/allasok/kulso/610147) – Budapest · **78**
 
 ## Nestlé (1)
 
@@ -435,10 +435,11 @@ Haszno Score: **70**/100
 
 - [Veľký Meder a okolie\: opravár nákladných vagónov (so zaškolením)](https://haszno.com/hu/allasok/kulso/596084) – Trnavský kraj, Maďarsko · **70**
 
-## Randstad Hungary (1)
+## Randstad Hungary (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Consumer Market Insights Specialist](https://haszno.com/hu/allasok/kulso/676895) – Budapest · **82**
 - [Consumer Market Insights Analysist](https://haszno.com/hu/allasok/kulso/663797) – Budapest · **80**
 
 ## Rheinmetall (1)
@@ -528,9 +529,9 @@ Haszno Score: **85**/100
 
 ## VÖRÖSKŐ Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [SZAKÉRTÉKESÍTŐ (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/575320) – Kecskemét · **88**
+- [SZAKÉRTÉKESÍTŐ (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/575320) – Kecskemét · **83**
 
 ## WHC PERSONAL KFT. (1)
 

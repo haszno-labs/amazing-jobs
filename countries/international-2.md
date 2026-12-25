@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,378 open jobs · 1,664 companies · Haszno Score 73/100 · 🆕 125 new in 24 h
+5,380 open jobs · 1,664 companies · Haszno Score 73/100 · 🆕 124 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -684,7 +684,7 @@ Haszno Score: **74**/100
 - [Community Manager](https://haszno.com/hu/allasok/kulso/396626) – remote · **81**
 - [Legal Expert (Public International Law)](https://haszno.com/hu/allasok/kulso/394065) – remote · **78**
 - [Legal Expert (Legal Ethics)](https://haszno.com/hu/allasok/kulso/394064) – remote · **78**
-- [Legal Expert (Local Public Agency)](https://haszno.com/hu/allasok/kulso/394061) – remote · **79**
+- [Legal Expert (Local Public Agency)](https://haszno.com/hu/allasok/kulso/394061) – remote · **76**
 - [Aerospace Design Lead - Machined Parts and GD&amp;T](https://haszno.com/hu/allasok/kulso/394054) – remote · **79**
 - [Senior Mechanical Design Engineer, Robotics Machined Components](https://haszno.com/hu/allasok/kulso/394053) – remote · **79**
 - [Senior Mechanical Design Engineer - Consumer Hardware](https://haszno.com/hu/allasok/kulso/394052) – remote · **79**
@@ -788,9 +788,9 @@ Haszno Score: **74**/100
 - [Member of Technical Staff, Legal Research](https://haszno.com/hu/allasok/kulso/156614) – remote · **76**
 - [Member of Technical Staff, Medical Research](https://haszno.com/hu/allasok/kulso/156609) – remote · **76**
 - [Research Scientist - Computer Science &amp; Computational Physics](https://haszno.com/hu/allasok/kulso/156209) – remote · **62**
-- [Mechanical Design Engineer — Robotics CNC Parts](https://haszno.com/hu/allasok/kulso/156206) – remote · **76**
-- [Mechanical Design Engineer — Semiconductor &amp; Vacuum Hardware](https://haszno.com/hu/allasok/kulso/156205) – remote · **76**
-- [Optomechanical Design Engineer — Precision CNC Parts](https://haszno.com/hu/allasok/kulso/156204) – remote · **71**
+- [Mechanical Design Engineer — Robotics CNC Parts](https://haszno.com/hu/allasok/kulso/156206) – remote · **72**
+- [Mechanical Design Engineer — Semiconductor &amp; Vacuum Hardware](https://haszno.com/hu/allasok/kulso/156205) – remote · **72**
+- [Optomechanical Design Engineer — Precision CNC Parts](https://haszno.com/hu/allasok/kulso/156204) – remote · **67**
 - [Manufacturing Specialist (Fusion360 CAM)](https://haszno.com/hu/allasok/kulso/148325) – remote · **72**
 - [Distinguished Researcher, Research Program](https://haszno.com/hu/allasok/kulso/145778) – remote · **74**
 - [Statistician](https://haszno.com/hu/allasok/kulso/143004) – remote · **67**
@@ -916,7 +916,7 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Software Developer in Test](https://haszno.com/hu/allasok/kulso/671175) – remote · **78** · 🆕
-- [Front End Engineer](https://haszno.com/hu/allasok/kulso/660643) – remote · **74** · 🆕
+- [Front End Engineer](https://haszno.com/hu/allasok/kulso/660643) – remote · **74**
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/657571) – remote · **74**
 - [Full Stack Engineer (FX)](https://haszno.com/hu/allasok/kulso/656031) – remote · **74**
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/656026) – remote · **74**
@@ -2525,7 +2525,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Product Manager (EU)](https://haszno.com/hu/allasok/kulso/660642) – remote · **74** · 🆕
+- [Product Manager (EU)](https://haszno.com/hu/allasok/kulso/660642) – remote · **74**
 - [Senior Data Engineer (AI-Native) — Data Layer](https://haszno.com/hu/allasok/kulso/603644) – remote · **76**
 
 ## ProudZone (1)
@@ -6279,8 +6279,8 @@ Haszno Score: **73**/100
 - [Venmo Specialist, Remote- Contract](https://haszno.com/hu/allasok/kulso/185873) – remote · **76**
 - [Mechanical Design Engineer — Semiconductor &amp; Vacuum Hardware, Remote - Contract](https://haszno.com/hu/allasok/kulso/183574) – remote · **76**
 - [Math Programmer (Lean 4) \| Remote - Contract](https://haszno.com/hu/allasok/kulso/159625) – remote · **78**
-- [Mathlib Contributor \| Remote Contract](https://haszno.com/hu/allasok/kulso/156203) – remote · **78**
-- [Applied Scientists — Machine Learning ,Remote- Contract](https://haszno.com/hu/allasok/kulso/156202) – remote · **76**
+- [Mathlib Contributor \| Remote Contract](https://haszno.com/hu/allasok/kulso/156203) – remote · **74**
+- [Applied Scientists — Machine Learning ,Remote- Contract](https://haszno.com/hu/allasok/kulso/156202) – remote · **72**
 - [Lean 4 Developer \| Remote - Contract](https://haszno.com/hu/allasok/kulso/152593) – remote · **74**
 - [Machine Learning Researcher, Remote- Contract](https://haszno.com/hu/allasok/kulso/152592) – remote · **74**
 - [Mathematics Expert \| Remote - Contract](https://haszno.com/hu/allasok/kulso/152055) – remote · **74**

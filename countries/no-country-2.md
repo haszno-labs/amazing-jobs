@@ -90,9 +90,9 @@ Haszno Score: **65**/100
 
 ## Scale Virtually (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Executive Assistant &amp; Client Success Operations Manager](https://haszno.com/hu/allasok/kulso/509268) – Philippines · **65**
+- [Senior Executive Assistant &amp; Client Success Operations Manager](https://haszno.com/hu/allasok/kulso/509268) – Philippines · **63**
 
 ## Scalian (1)
 
@@ -150,9 +150,9 @@ Haszno Score: **73**/100
 
 ## Section (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Strategic Accounts Sales Lead](https://haszno.com/hu/allasok/kulso/509276) – United States · **65**
+- [Strategic Accounts Sales Lead](https://haszno.com/hu/allasok/kulso/509276) – United States · **63**
 
 ## secupay AG (2)
 
@@ -172,7 +172,7 @@ Haszno Score: **65**/100
 Haszno Score: **71**/100
 
 - [Intermediate Property Adjuster](https://haszno.com/hu/allasok/kulso/513177) – Canada · **72**
-- [Claims Representative, Auto \| Property Damage](https://haszno.com/hu/allasok/kulso/509274) – United States · **72**
+- [Claims Representative, Auto \| Property Damage](https://haszno.com/hu/allasok/kulso/509274) – United States · **70**
 - [RN Consultant Sr - Professional Liability](https://haszno.com/hu/allasok/kulso/500864) – United States · **70**
 - [Claims Examiner Workers Compensation I Remote](https://haszno.com/hu/allasok/kulso/500823) – United States · **70**
 
@@ -184,9 +184,9 @@ Haszno Score: **65**/100
 
 ## Seeking Alpha (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Python AI Engineer (RAG &amp; LLM Search)](https://haszno.com/hu/allasok/kulso/509233) – Poland · **65**
+- [Senior Python AI Engineer (RAG &amp; LLM Search)](https://haszno.com/hu/allasok/kulso/509233) – Poland · **63**
 
 ## SEIDOR (5)
 
@@ -858,9 +858,9 @@ Haszno Score: **70**/100
 
 ## State Street (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Vice President – Product Manager, Fund Accounting and Fund Administration APAC (](https://haszno.com/hu/allasok/kulso/509226) – Singapore · **65**
+- [Vice President – Product Manager, Fund Accounting and Fund Administration APAC (](https://haszno.com/hu/allasok/kulso/509226) – Singapore · **63**
 
 ## Statista (2)
 
@@ -1315,10 +1315,10 @@ Haszno Score: **70**/100
 
 ## Tekkie Award (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Sales Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/521350) – Germany · **68**
-- [Key Account Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/509228) – Germany · **68**
+- [Key Account Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/509228) – Germany · **66**
 
 ## Tekkr (1)
 
@@ -1883,10 +1883,10 @@ Haszno Score: **82**/100
 
 ## Tufin (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Channel Marketing Manager - Canada](https://haszno.com/hu/allasok/kulso/533872) – Canada, United States · **70**
-- [Inside Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/509267) – Italy · **70**
+- [Inside Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/509267) – Italy · **68**
 
 ## Turing (1)
 
@@ -1902,10 +1902,10 @@ Haszno Score: **72**/100
 
 ## Tutored by Teachers (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Lesson Writers](https://haszno.com/hu/allasok/kulso/517281) – United States · **68**
-- [Module Designer and Grade Band Captain, Math 3-5](https://haszno.com/hu/allasok/kulso/509265) – United States · **68**
+- [Module Designer and Grade Band Captain, Math 3-5](https://haszno.com/hu/allasok/kulso/509265) – United States · **66**
 
 ## TutorSpace GmbH (2)
 
@@ -1916,16 +1916,16 @@ Haszno Score: **76**/100
 
 ## TÜV TRUST IT Unternehmensgruppe TÜV AUSTRIA (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Consultant für Informationssicherheit (gn\*)](https://haszno.com/hu/allasok/kulso/508953) – Cologne · **69**
+- [Consultant für Informationssicherheit (gn\*)](https://haszno.com/hu/allasok/kulso/508953) – Cologne · **67**
 - [(Senior) Consultant für Business Continuity Management (gn\*)](https://haszno.com/hu/allasok/kulso/504587) – Cologne · **67**
 
 ## Twenty20 Systems (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/509256) – United States · **65**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/509256) – United States · **63**
 
 ## Twilio (5)
 
@@ -2022,9 +2022,9 @@ Haszno Score: **80**/100
 
 ## Uniti (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Wholesale Sales Director](https://haszno.com/hu/allasok/kulso/509277) – United States · **65**
+- [Wholesale Sales Director](https://haszno.com/hu/allasok/kulso/509277) – United States · **63**
 
 ## University of Miami (2)
 
@@ -2248,10 +2248,10 @@ Haszno Score: **65**/100
 
 ## Vertex Inc. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Tax Processing Associate](https://haszno.com/hu/allasok/kulso/513284) – India · **80**
-- [Business Development Representative-UK](https://haszno.com/hu/allasok/kulso/509258) – United Kingdom · **80**
+- [Business Development Representative-UK](https://haszno.com/hu/allasok/kulso/509258) – United Kingdom · **78**
 
 ## Verve (5)
 
@@ -2284,9 +2284,9 @@ Haszno Score: **68**/100
 
 ## VF Nutrition GmbH (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Paid Media / Performance Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/508937) – Berlin · **77**
+- [Paid Media / Performance Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/508937) – Berlin · **75**
 - [Creative Strategist – Performance Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/508930) – Berlin · **77**
 
 ## VGW EU (1)
@@ -2442,10 +2442,10 @@ Haszno Score: **65**/100
 
 ## VosCours (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Professeur d'Anglais (FCE) - Travail Online Sans Expérience Requise](https://haszno.com/hu/allasok/kulso/513315) – France · **72**
-- [Job Étudiant - Professeur de Yoga - Emploi Saisonnier](https://haszno.com/hu/allasok/kulso/509269) – France · **72**
+- [Job Étudiant - Professeur de Yoga - Emploi Saisonnier](https://haszno.com/hu/allasok/kulso/509269) – France · **70**
 - [Biologiste pour Donner des Cours Particuliers de Sciences](https://haszno.com/hu/allasok/kulso/509098) – France · **72**
 
 ## Voy (1)
@@ -2567,9 +2567,9 @@ Haszno Score: **65**/100
 
 ## WeVote (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Product Marketing Lead](https://haszno.com/hu/allasok/kulso/509252) – United States · **70**
+- [Product Marketing Lead](https://haszno.com/hu/allasok/kulso/509252) – United States · **68**
 - [.NET Software Developer](https://haszno.com/hu/allasok/kulso/489172) – United States · **68**
 
 ## Weyerhaeuser (1)
@@ -2762,10 +2762,10 @@ Haszno Score: **62**/100
 
 ## Xsolla (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Developer Evangelist - Community](https://haszno.com/hu/allasok/kulso/509251) – United States · **68**
-- [Senior Database Administrator](https://haszno.com/hu/allasok/kulso/509243) – Germany · **68**
+- [Developer Evangelist - Community](https://haszno.com/hu/allasok/kulso/509251) – United States · **66**
+- [Senior Database Administrator](https://haszno.com/hu/allasok/kulso/509243) – Germany · **66**
 
 ## Yelp, Inc (6)
 
@@ -2916,9 +2916,9 @@ Haszno Score: **76**/100
 
 ## Zotec Partners (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [AR Specialist](https://haszno.com/hu/allasok/kulso/509272) – United States · **65**
+- [AR Specialist](https://haszno.com/hu/allasok/kulso/509272) – United States · **63**
 
 ## Zscaler (1)
 

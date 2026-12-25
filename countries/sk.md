@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,181 open jobs · 3,536 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+10,181 open jobs · 3,536 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,435)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,437)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,388 | 4 |
+| [Bratislava](sk/city-bratislava.md) | 2,388 | 5 |
 | [Košice](sk/city-kosice.md) | 512 | 1 |
 | [Nitra](sk/city-nitra.md) | 351 |  |
 | [Trnava](sk/city-trnava.md) | 270 |  |
@@ -113,7 +113,7 @@
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,044 | 2 |
 | [Marketing](sk/sector-marketing.md) | 842 | 4 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 708 | 1 |
-| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 520 |  |
+| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 520 | 1 |
 | [IT](sk/sector-it.md) | 516 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 462 | 2 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 457 | 2 |
@@ -131,11 +131,12 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – HORNBACH BAUMARKT CS – Ružinov · **61** · 🆕
 - [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – KONE – Bratislava · **80** · 🆕
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Welo Global – Slovakia · remote · **83** · 🆕
+- [SAP HCM / SAP S/4HANA Expert/ -ka pre HR procesy](https://haszno.com/hu/allasok/kulso/676380) – VOLKSWAGEN SLOVAKIA, a.s. – Bratislava · **73** · 🆕
 - [Obsluha CNC stroja vo výrobe nábytku](https://haszno.com/hu/allasok/kulso/674246) – Ľubomír Kočiš - výroba nábytku – K cintorínu 13, Bánovce nad Bebravou-Dolné Ozorovce · **67** · 🆕
 - [Technológ / technologička biotechnologickej výroby - príležitosť pre absolventov aj seniorov](https://haszno.com/hu/allasok/kulso/674245) – AuJob s.r.o., Personálna agentúra – Banská Bystrica · **82** · 🆕
 - [Skladník / VZV-čkár\: 4 dni robíš, 4 dni máš voľno! Nástup priamo pod kmeň (m,ž).](https://haszno.com/hu/allasok/kulso/673028) – INDEX NOSLUŠ s.r.o. – Kechnec · **82** · 🆕

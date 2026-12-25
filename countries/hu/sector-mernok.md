@@ -130,9 +130,9 @@ Haszno Score: **83**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Marcali · **80**
+- [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Marcali · **75**
 
 ## Ceva Santé Animale (2)
 
@@ -143,10 +143,10 @@ Haszno Score: **71**/100
 
 ## Cloud Network Technology Kft. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **81**
-- [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **86**
+- [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **83**
 - [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **83**
 
 ## Continental Dohanyipari Zrt. (1)
@@ -243,9 +243,9 @@ Haszno Score: **81**/100
 
 ## Eurofins Environment Testing Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Mintaátvételi technikus](https://haszno.com/hu/allasok/kulso/507681) – Budapest · **73**
+- [Mintaátvételi technikus](https://haszno.com/hu/allasok/kulso/507681) – Budapest · **71**
 
 ## Eve Power Hungary Kft. (1)
 
@@ -580,10 +580,10 @@ Haszno Score: **78**/100
 
 ## MŰISZ Iskolaszövetkezet (5)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – Budapest · **85** · 🆕
-- [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/507702) – Budaörs · **80**
+- [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/507702) – Budaörs · **78**
 - [Energy Cost Forecasting Intern](https://haszno.com/hu/allasok/kulso/471667) – Budapest XIII. kerület · **90**
 - [Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/371030) – Budapest 9. ker. · **83**
 - [Műszaki munkatárs](https://haszno.com/hu/allasok/kulso/357059) – Dunakeszi · **85**
@@ -614,9 +614,9 @@ Haszno Score: **65**/100
 
 ## Pannon Viz Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Energetikus](https://haszno.com/hu/allasok/kulso/392308) – Győr · **78**
+- [Energetikus](https://haszno.com/hu/allasok/kulso/392308) – Győr · **75**
 
 ## Pc Trade Systems Kft. (1)
 

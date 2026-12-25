@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-49 open jobs · 33 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+50 open jobs · 34 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -109,6 +109,12 @@ Haszno Score: **70**/100
 
 - [Piacfelügyelő](https://haszno.com/hu/allasok/kulso/575284) – Kecskemét · **70**
 
+## Kecskeméti Tankerületi Központ (1)
+
+Haszno Score: **77**/100
+
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/676918) – Kecskemét · **77**
+
 ## Kesz Ipari Technologiak Kft. (1)
 
 Haszno Score: **73**/100
@@ -208,11 +214,11 @@ Haszno Score: **76**/100
 
 ## VÖRÖSKŐ Kft. (3)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/585227) – Kecskemét · **88**
-- [SZAKÉRTÉKESÍTŐ (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/575320) – Kecskemét · **88**
-- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/524251) – Kecskemét · **88**
+- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/585227) – Kecskemét · **83**
+- [SZAKÉRTÉKESÍTŐ (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/575320) – Kecskemét · **83**
+- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/524251) – Kecskemét · **83**
 
 ## WHC Diák Iskolaszövetkezet (1)
 
