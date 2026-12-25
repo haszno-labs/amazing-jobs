@@ -1824,12 +1824,12 @@ Haszno Score: **73**/100
 
 ## ClickHouse (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Strategic Account Executive - United Kingdom](https://haszno.com/hu/allasok/kulso/535037) – UK Only · remote · **80**
 - [Enterprise Account Executive - United Kingdom](https://haszno.com/hu/allasok/kulso/535036) – UK Only · remote · **80**
-- [Commercial Solutions Architect - United Kingdom](https://haszno.com/hu/allasok/kulso/518297) – UK Only · remote · **80**
-- [Solutions Architect - United Kingdom](https://haszno.com/hu/allasok/kulso/518296) – UK Only · remote · **80**
+- [Commercial Solutions Architect - United Kingdom](https://haszno.com/hu/allasok/kulso/518297) – UK Only · remote · **78**
+- [Solutions Architect - United Kingdom](https://haszno.com/hu/allasok/kulso/518296) – UK Only · remote · **78**
 
 ## CMA Recruitment Group (2)
 

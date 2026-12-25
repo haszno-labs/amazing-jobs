@@ -1424,9 +1424,9 @@ Haszno Score: **75**/100
 
 ## Huber Suhner AG (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Senior Test Engineer](https://haszno.com/hu/allasok/kulso/499294) – Hungary · **70**
+- [Senior Test Engineer](https://haszno.com/hu/allasok/kulso/499294) – Hungary · **68**
 - [Project Engineer R&amp;D](https://haszno.com/hu/allasok/kulso/450678) – Hungary · **68**
 
 ## Humán Centrum Kft. (2)
@@ -3432,7 +3432,7 @@ Haszno Score: **67**/100
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/619671) – Hungary · **69**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/601379) – Hungary · **69**
 - [Toborzó Diák](https://haszno.com/hu/allasok/kulso/571990) – Hungary · **69**
-- [Csomagoló](https://haszno.com/hu/allasok/kulso/499377) – Hungary · **64**
+- [Csomagoló](https://haszno.com/hu/allasok/kulso/499377) – Hungary · **62**
 - [Hegesztő üzemvezető](https://haszno.com/hu/allasok/kulso/490921) – Hungary · **62**
 - [Pénzügyi Kontroller](https://haszno.com/hu/allasok/kulso/490913) – Hungary · **62**
 - [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450686) – Hungary · **62**

@@ -1,18 +1,16 @@
 # Poland – Lengyelország
 
-580 open jobs · 73 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+580 open jobs · 73 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Technical Partneship Manager](https://haszno.com/hu/allasok/kulso/666472) – myPOS – Poland · **70** · 🆕
 - [Księgowy / Księgowa GL](https://haszno.com/hu/allasok/kulso/663960) – LPP – Polonia · **74** · 🆕
 - [Key Account Manager E-commerce &amp; Marketplace (Poland)](https://haszno.com/hu/allasok/kulso/662070) – tesa – Poland · **73** · 🆕
 - [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Description Ciklum – Poland · **75** · 🆕
 - [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – RubyPlay – Poland · **70** · 🆕
-- [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Allegro – Polonia · **78** · 🆕
-- [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Allegro – Polonia · **76** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -50,8 +48,8 @@ Haszno Score: **79**/100
 Haszno Score: **74**/100
 
 - [UX Designer](https://haszno.com/hu/allasok/kulso/652396) – Polonia · **74**
-- [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Polonia · **76** · 🆕
-- [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Polonia · **78** · 🆕
+- [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Polonia · **76**
+- [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Polonia · **78**
 - [Product Manager - AdTech (Promoted Offers)](https://haszno.com/hu/allasok/kulso/633434) – Polonia · **74**
 - [Communication Specialist with Czech and English](https://haszno.com/hu/allasok/kulso/633432) – Polonia · **76**
 - [Senior Machine Learning Engineer - Data Platform](https://haszno.com/hu/allasok/kulso/622134) – Polonia · **75**
@@ -940,10 +938,10 @@ Haszno Score: **78**/100
 
 ## Vonage (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Instructional Designer, Learning &amp; Development](https://haszno.com/hu/allasok/kulso/476570) – Poland · remote · **73**
-- [Senior Creative Director](https://haszno.com/hu/allasok/kulso/388938) – Poland · remote · **69**
+- [Senior Creative Director](https://haszno.com/hu/allasok/kulso/388938) – Poland · remote · **66**
 
 ## Welo Global (3)
 

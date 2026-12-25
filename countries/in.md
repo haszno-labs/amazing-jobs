@@ -1,10 +1,10 @@
 # India
 
-243 open jobs · 163 companies · Haszno Score 73/100 · 🆕 33 new in 24 h
+243 open jobs · 163 companies · Haszno Score 73/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
 - [Managing Technology and Innovation (4CR)- Online Facilitation](https://haszno.com/hu/allasok/kulso/666369) – LINC Education – India · **73** · 🆕
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/664512) – Solvative – Ahmedabad, Gujarat, India · remote · **73** · 🆕
@@ -38,7 +38,6 @@
 - [Senior AI Engineer - Enterprise Agentic Systems](https://haszno.com/hu/allasok/kulso/655976) – Rubrik – Bengaluru, Karnataka, India · **80** · 🆕
 - [Sales Executive – Bank Partnerships &amp; Corporate Travel (India)](https://haszno.com/hu/allasok/kulso/652678) – Zact – India · **75** · 🆕
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/652681) – Alimentiv – India · **80** · 🆕
-- [Infrastructure IT Database Engineer](https://haszno.com/hu/allasok/kulso/652689) – Eurofins – India · **77** · 🆕
 
 ## 30 Sundays (1)
 
@@ -350,7 +349,7 @@ Haszno Score: **62**/100
 Haszno Score: **77**/100
 
 - [Infrastructure Windows IT System Engineer](https://haszno.com/hu/allasok/kulso/662049) – India · **77** · 🆕
-- [Infrastructure IT Database Engineer](https://haszno.com/hu/allasok/kulso/652689) – India · **77** · 🆕
+- [Infrastructure IT Database Engineer](https://haszno.com/hu/allasok/kulso/652689) – India · **77**
 
 ## EXL (7)
 

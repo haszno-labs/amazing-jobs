@@ -1,13 +1,12 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-52 open jobs · 39 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+52 open jobs · 39 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Létesítménygazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/663238) – Festo – Budapest · **78** · 🆕
-- [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Prohuman Zrt. – Budapest · **88** · 🆕
 
 ## Accor (1)
 
@@ -206,7 +205,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **83**/100
 
-- [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Budapest · **88** · 🆕
+- [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Budapest · **88**
 - [Vagyonőr](https://haszno.com/hu/allasok/kulso/341144) – Fuzesabony · **78**
 
 ## Samsung Sdi Magyarország Zrt. (1)

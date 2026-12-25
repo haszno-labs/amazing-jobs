@@ -35,10 +35,10 @@ Haszno Score: **80**/100
 
 ## Cabtec Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Operatív beszerző](https://haszno.com/hu/allasok/kulso/571948) – Kecskemét · **81**
-- [Kábelfeldolgozó](https://haszno.com/hu/allasok/kulso/499376) – Kecskemét · **76**
+- [Kábelfeldolgozó](https://haszno.com/hu/allasok/kulso/499376) – Kecskemét · **74**
 
 ## D B Z Vill Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -203,7 +203,7 @@ Haszno Score: **75**/100
 
 - [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **77**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Kecskemét · **77**
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/499293) – Kecskemét · **72**
+- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/499293) – Kecskemét · **70**
 
 ## VÖRÖSKŐ Kft. (3)
 

@@ -812,9 +812,9 @@ Haszno Score: **77**/100
 
 ## Interspar (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Áruházvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/499280) – Szekszárd · **75**
+- [Áruházvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/499280) – Szekszárd · **73**
 - [Áruházi működési vezető (Diósd)](https://haszno.com/hu/allasok/kulso/375316) – Diosd · **70**
 
 ## Intrafashion Group SA (Pink Woman - Bodytalk - Mira Mira) (1)
@@ -1043,9 +1043,9 @@ Haszno Score: **60**/100
 
 ## Luxury Experts S (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Store Manager - Premium Fashion &amp; Accessories](https://haszno.com/hu/allasok/kulso/499278) – Rl · **68**
+- [Store Manager - Premium Fashion &amp; Accessories](https://haszno.com/hu/allasok/kulso/499278) – Rl · **66**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 

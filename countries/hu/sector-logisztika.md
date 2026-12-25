@@ -1263,7 +1263,7 @@ Haszno Score: **83**/100
 
 - [Beszerzési asszisztens](https://haszno.com/hu/allasok/kulso/641771) – Bicske · **85**
 - [Göngyöleg raktári munkatárs (Üllő)](https://haszno.com/hu/allasok/kulso/546254) – Üllő · **85**
-- [Húsüzemi áruátvevő](https://haszno.com/hu/allasok/kulso/499254) – Bicske · **85**
+- [Húsüzemi áruátvevő](https://haszno.com/hu/allasok/kulso/499254) – Bicske · **83**
 - [Beszerzési belső tréner](https://haszno.com/hu/allasok/kulso/276642) – Bicske · **80**
 - [Áru-összekészítő/komissiózó (Üllő)](https://haszno.com/hu/allasok/kulso/268335) – Üllő · **80**
 

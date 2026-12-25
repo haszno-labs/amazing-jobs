@@ -1,13 +1,25 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,459 open jobs · 1,694 companies · Haszno Score 73/100 · 🆕 117 new in 24 h
+5,468 open jobs · 1,694 companies · Haszno Score 73/100 · 🆕 128 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (117)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (128)
 
+- [Software Engineer, Medical Devices (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668307) – G2i Inc. – remote · **91** · 🆕
+- [Software Engineer, Data, Databases and Storage (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668308) – G2i Inc. – remote · **91** · 🆕
+- [Software Engineer, Bioinformatics (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668309) – G2i Inc. – remote · **91** · 🆕
+- [Software Engineer, Navigation and Positioning (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668310) – G2i Inc. – remote · **91** · 🆕
+- [Software Engineer, Quantum Computing (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668311) – G2i Inc. – remote · **91** · 🆕
+- [Software Engineer, Physics (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668312) – G2i Inc. – remote · **91** · 🆕
+- [Software Engineer, Machine Learning and Accelerators (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668313) – G2i Inc. – remote · **91** · 🆕
+- [Software Engineer, Networks, Product and Enterprise Systems (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668314) – G2i Inc. – remote · **91** · 🆕
+- [Fractional Head of Finance](https://haszno.com/hu/allasok/kulso/668315) – RevenueBase Inc – remote · **86** · 🆕
+- [DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschlandweit in Vol](https://haszno.com/hu/allasok/kulso/668316) – Digitalagentur1 GmbH – remote · **86** · 🆕
+- [Software Engineer, Robotics and Manufacturing (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668317) – G2i Inc. – remote · **91** · 🆕
+- [Senior Animator with gameplay focus](https://haszno.com/hu/allasok/kulso/668319) – People Can Fly – remote · **81** · 🆕
 - [Software Engineer, Aerospace (AI Task Creation)](https://haszno.com/hu/allasok/kulso/667700) – G2i Inc. – remote · **91** · 🆕
 - [Senior Treasury Staff Manager - Treasury Infrastructure](https://haszno.com/hu/allasok/kulso/667701) – GE Vernova – Hungary, India, Mexico · remote · **80** · 🆕
 - [Software Engineer, Systems, Compilers and Runtimes (AI Task Creation)](https://haszno.com/hu/allasok/kulso/667702) – G2i Inc. – remote · **91** · 🆕
@@ -36,19 +48,7 @@
 - [Part-Time E-Commerce Website Manager (Print / Photo Products)](https://haszno.com/hu/allasok/kulso/664534) – LIEL ALBUMS INC. – remote · **83** · 🆕
 - [AI Safety Evaluator – Spanish (Remote)](https://haszno.com/hu/allasok/kulso/664537) – Deccan AI – remote · **80** · 🆕
 - [AI Safety Evaluator – Portuguese](https://haszno.com/hu/allasok/kulso/664536) – Deccan AI – remote · **80** · 🆕
-- [Instrumental Musicians &amp; Music Creators – Remote Recording Opportunity](https://haszno.com/hu/allasok/kulso/664538) – Deccan AI – remote · **78** · 🆕
-- [Slovenian L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/664629) – Volga Partners – remote · **84** · 🆕
-- [Financial Translator (Slovenian &lt;-&gt; English)](https://haszno.com/hu/allasok/kulso/664539) – TransPerfect – Austria, Hungary, Italy · remote · **81** · 🆕
-- [Senior Account Executive (m/f/d) in Berlin or Remote EU](https://haszno.com/hu/allasok/kulso/663539) – KNIME AG – remote · **81** · 🆕
-- [Legal Counsel, Commercial](https://haszno.com/hu/allasok/kulso/665654) – GitLab – Ireland, United Kingdom · remote · **83** · 🆕
-- [Source to Pay (S2P) Workstream Lead](https://haszno.com/hu/allasok/kulso/663478) – Meta Resources Group – remote · **75** · 🆕
-- [Embedded Devices Software Solution Sales Manager (APAC)](https://haszno.com/hu/allasok/kulso/665892) – Canonical – remote · **81** · 🆕
-- [C++/Rust Graphics and Windowing System Software Engineer - Mir](https://haszno.com/hu/allasok/kulso/665545) – Canonical – remote · **83** · 🆕
-- [Lead Creative](https://haszno.com/hu/allasok/kulso/665893) – Superside – remote · **81** · 🆕
-- [Cloud Alliances Business Development Lead](https://haszno.com/hu/allasok/kulso/665895) – Canonical – remote · **83** · 🆕
-- [APJ Communications Lead](https://haszno.com/hu/allasok/kulso/665897) – Dropbox – Australia, Japan · remote · **80** · 🆕
-- [LiveOps &amp; Feature Economy Manager (all genders)](https://haszno.com/hu/allasok/kulso/665546) – JustPlay GmbH – remote · **84** · 🆕
-- … 77 more, marked 🆕 in the company list (all parts)
+- … 88 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (1)
 
@@ -243,9 +243,9 @@ Haszno Score: **75**/100
 
 ## Ad-Shield (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Partnerships Lead, Europe](https://haszno.com/hu/allasok/kulso/511386) – remote · **76**
+- [Partnerships Lead, Europe](https://haszno.com/hu/allasok/kulso/511386) – remote · **71**
 
 ## Adaptive Teams (4)
 
@@ -460,13 +460,12 @@ Haszno Score: **62**/100
 
 - [Teamleitung Personalführung (m/w/d), 100% remote - Minijob, Teilzeit oder Vollzeit](https://haszno.com/hu/allasok/kulso/492219) – Berlin, Remote · **62**
 
-## Aktiia SA (3)
+## Aktiia SA (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
 - [Performance Marketing Manager - Paid Social (m/f/d)](https://haszno.com/hu/allasok/kulso/600773) – remote · **88**
 - [Lead Product Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/356868) – remote · **76**
-- [Senior Product Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/356864) – remote · **76**
 
 ## AKTOR Group (1)
 
@@ -1472,9 +1471,9 @@ Haszno Score: **76**/100
 
 ## Biomapas (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Medical Information/Pharmacovigilance Project Manager](https://haszno.com/hu/allasok/kulso/17837) – remote · **74**
+- [Medical Information/Pharmacovigilance Project Manager](https://haszno.com/hu/allasok/kulso/17837) – remote · **71**
 
 ## Bioptimus (1)
 
@@ -1844,9 +1843,9 @@ Haszno Score: **74**/100
 
 ## C1 Green Chemicals AG (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Masterarbeit / Praktikum – Automatisierte Prozesssynthese (m/w/d)](https://haszno.com/hu/allasok/kulso/385548) – remote · **77**
+- [Masterarbeit / Praktikum – Automatisierte Prozesssynthese (m/w/d)](https://haszno.com/hu/allasok/kulso/385548) – remote · **74**
 
 ## Caliza (2)
 
@@ -1880,7 +1879,7 @@ Haszno Score: **75**/100
 - [Software Engineer - Python - Container Images](https://haszno.com/hu/allasok/kulso/654650) – remote · **76**
 - [Americas Sales Director, ISV Embedded Solutions](https://haszno.com/hu/allasok/kulso/654638) – remote · **74**
 - [Software Alliances Director, EMEA](https://haszno.com/hu/allasok/kulso/654637) – remote · **78**
-- [Software Alliance Ecosystem Manager](https://haszno.com/hu/allasok/kulso/654618) – remote · **78**
+- [Software Alliance Ecosystem Manager](https://haszno.com/hu/allasok/kulso/654618) – remote · **74**
 - [Lead Python Software Engineer, Commercial Systems](https://haszno.com/hu/allasok/kulso/654617) – remote · **72**
 - [Juju Software Engineer (Go)](https://haszno.com/hu/allasok/kulso/654610) – remote · **72**
 - [Revenue Operations Manager](https://haszno.com/hu/allasok/kulso/654607) – remote · **76**
@@ -3272,11 +3271,11 @@ Haszno Score: **72**/100
 
 ## Digitalagentur1 GmbH (3)
 
-Haszno Score: **87**/100
+Haszno Score: **85**/100
 
-- [Steuerfachangestellte/r (m/w/d) ohne Fristendruck \[100% Homeoffice\] – DATEV-Schu](https://haszno.com/hu/allasok/kulso/597449) – remote · **88**
-- [DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschlandweit in Tei](https://haszno.com/hu/allasok/kulso/597448) – remote · **86**
-- [DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschlandweit in Vol](https://haszno.com/hu/allasok/kulso/597447) – remote · **88**
+- [DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschlandweit in Vol](https://haszno.com/hu/allasok/kulso/668316) – remote · **86** · 🆕
+- [Steuerfachangestellte/r (m/w/d) ohne Fristendruck \[100% Homeoffice\] – DATEV-Schu](https://haszno.com/hu/allasok/kulso/597449) – remote · **86**
+- [DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschlandweit in Tei](https://haszno.com/hu/allasok/kulso/597448) – remote · **84**
 
 ## DigitalGenius (1)
 
@@ -4236,10 +4235,10 @@ Haszno Score: **73**/100
 
 ## Featherless AI (3)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [AI Researcher — AI Architecture Research](https://haszno.com/hu/allasok/kulso/177052) – remote · **74**
-- [AI Researcher – Multilingual Data](https://haszno.com/hu/allasok/kulso/135617) – remote · **70**
+- [AI Researcher — AI Architecture Research](https://haszno.com/hu/allasok/kulso/177052) – remote · **69**
+- [AI Researcher – Multilingual Data](https://haszno.com/hu/allasok/kulso/135617) – remote · **65**
 - [AI Researcher — Distillation](https://haszno.com/hu/allasok/kulso/50228) – remote · **68**
 
 ## Fever (1)
@@ -4458,9 +4457,9 @@ Haszno Score: **69**/100
 
 ## Fool's Theory (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Lead Cinematic Designer](https://haszno.com/hu/allasok/kulso/433328) – remote · **80**
+- [Lead Cinematic Designer](https://haszno.com/hu/allasok/kulso/433328) – remote · **77**
 
 ## Fora (1)
 
@@ -4641,10 +4640,19 @@ Haszno Score: **74**/100
 - [Staff Data Scientist ( Remote in Europe)](https://haszno.com/hu/allasok/kulso/86598) – remote · **72**
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/53225) – remote · **76**
 
-## G2i Inc. (12)
+## G2i Inc. (21)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
+- [Software Engineer, Robotics and Manufacturing (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668317) – remote · **91** · 🆕
+- [Software Engineer, Networks, Product and Enterprise Systems (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668314) – remote · **91** · 🆕
+- [Software Engineer, Machine Learning and Accelerators (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668313) – remote · **91** · 🆕
+- [Software Engineer, Physics (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668312) – remote · **91** · 🆕
+- [Software Engineer, Quantum Computing (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668311) – remote · **91** · 🆕
+- [Software Engineer, Navigation and Positioning (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668310) – remote · **91** · 🆕
+- [Software Engineer, Bioinformatics (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668309) – remote · **91** · 🆕
+- [Software Engineer, Data, Databases and Storage (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668308) – remote · **91** · 🆕
+- [Software Engineer, Medical Devices (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668307) – remote · **91** · 🆕
 - [Software Engineer, Embedded Systems (AI Task Creation)](https://haszno.com/hu/allasok/kulso/667709) – remote · **91** · 🆕
 - [Software Engineer, Chemistry and Materials Science (AI Task Creation)](https://haszno.com/hu/allasok/kulso/667707) – remote · **91** · 🆕
 - [Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)](https://haszno.com/hu/allasok/kulso/667706) – remote · **91** · 🆕

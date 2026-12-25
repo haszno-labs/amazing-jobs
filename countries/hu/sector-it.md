@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-380 open jobs · 221 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+380 open jobs · 221 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Senior Security Analyst - Security Operations Center](https://haszno.com/hu/allasok/kulso/660496) – Swissquote Bank SA – Hungary · **70** · 🆕
 - [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Kontron Hungary – Budaörs · **77** · 🆕
@@ -12,7 +12,6 @@
 - [IT Audit Manager](https://haszno.com/hu/allasok/kulso/654120) – EY – Budapest · **82** · 🆕
 - [Neptun rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/660501) – Magyar Testnevelesi és Sporttudomanyi Egyetem – Budapest · **78** · 🆕
 - [Senior SAP BW Support Specialist](https://haszno.com/hu/allasok/kulso/660502) – Richter Gedeon Nyrt. – Budapest · **85** · 🆕
-- [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/650796) – Fachhochschule Nordwestschweiz – Fhnw · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -482,7 +481,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **77**/100
 
-- [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/650796) – Fhnw · **77** · 🆕
+- [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/650796) – Fhnw · **77**
 
 ## Fivesky (1)
 
@@ -595,9 +594,9 @@ Haszno Score: **77**/100
 
 ## Huber Suhner AG (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Test Engineer](https://haszno.com/hu/allasok/kulso/499294) – Hungary · **70**
+- [Senior Test Engineer](https://haszno.com/hu/allasok/kulso/499294) – Hungary · **68**
 
 ## Hungarocontrol Zrt. (3)
 

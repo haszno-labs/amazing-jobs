@@ -187,9 +187,9 @@ Haszno Score: **59**/100
 
 ## Cabtec Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Kábelfeldolgozó](https://haszno.com/hu/allasok/kulso/499376) – Kecskemét · **76**
+- [Kábelfeldolgozó](https://haszno.com/hu/allasok/kulso/499376) – Kecskemét · **74**
 
 ## Caip Hungary Intelligent Cockpit System Kft. (1)
 
@@ -1204,7 +1204,7 @@ Haszno Score: **74**/100
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/601379) – Hungary · **69**
 - [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/532520) – Komlo · **72**
 - [Termelési csapatvezető](https://haszno.com/hu/allasok/kulso/507622) – Celldomolk · **72**
-- [Csomagoló](https://haszno.com/hu/allasok/kulso/499377) – Hungary · **64**
+- [Csomagoló](https://haszno.com/hu/allasok/kulso/499377) – Hungary · **62**
 - [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/490933) – Szolnok · **70**
 - [SMT Technológus](https://haszno.com/hu/allasok/kulso/490922) – Felsotarkany · **70**
 

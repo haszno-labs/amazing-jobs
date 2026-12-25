@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-3,718 open jobs · 1,828 companies · Haszno Score 73/100 · 🆕 408 new in 24 h
+3,718 open jobs · 1,828 companies · Haszno Score 73/100 · 🆕 398 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (408)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (398)
 
 - [Sr. Azure DevOps Engineer](https://haszno.com/hu/allasok/kulso/666345) – CPSI – United States · **70** · 🆕
 - [STRATEGIC PRICING SOLUTIONS DIRECTOR - REMOTE (Chesterbrook, PA, US, 19087-5564](https://haszno.com/hu/allasok/kulso/666346) – Compass Group – United States · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Senior Director of Program Operations](https://haszno.com/hu/allasok/kulso/666419) – Community Catalyst – United States · **70** · 🆕
 - [North America Remote Service Engineer III (Dual Beam) US Remote](https://haszno.com/hu/allasok/kulso/666422) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – United States · **85** · 🆕
 - [Talent Acquisition Sourcer](https://haszno.com/hu/allasok/kulso/666423) – Mercer Advisors – United States · **77** · 🆕
-- … 368 more, marked 🆕 in the company list (all parts)
+- … 358 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -6570,7 +6570,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [Cyber Security Intern (contract)](https://haszno.com/hu/allasok/kulso/656899) – United States · remote · **76** · 🆕
+- [Cyber Security Intern (contract)](https://haszno.com/hu/allasok/kulso/656899) – United States · remote · **76**
 
 ## Lakeshore Learning Materials, LLC (1)
 
@@ -9368,7 +9368,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Experience Marketing Coordinator/Specialist](https://haszno.com/hu/allasok/kulso/656898) – United States · remote · **82** · 🆕
+- [Experience Marketing Coordinator/Specialist](https://haszno.com/hu/allasok/kulso/656898) – United States · remote · **82**
 - [Solutions Engineer - US](https://haszno.com/hu/allasok/kulso/500355) – United States · remote · **73**
 - [GTM AI &amp; Technology Adoption Manager](https://haszno.com/hu/allasok/kulso/492007) – United States · remote · **73**
 

@@ -857,7 +857,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **80**/100
 
-- [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Budapest · **88** · 🆕
+- [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Budapest · **88**
 - [FM területi vezető](https://haszno.com/hu/allasok/kulso/629724) – Hungary · **80**
 - [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/601386) – Budapest · **84**
 - [CNC Gépkezelő](https://haszno.com/hu/allasok/kulso/601385) – Budapest · **84**
@@ -2073,7 +2073,7 @@ Haszno Score: **81**/100
 - [Beszerzési asszisztens](https://haszno.com/hu/allasok/kulso/641771) – Bicske · **85**
 - [Data és AI specialista](https://haszno.com/hu/allasok/kulso/619704) – Bicske · **85**
 - [Göngyöleg raktári munkatárs (Üllő)](https://haszno.com/hu/allasok/kulso/546254) – Üllő · **85**
-- [Húsüzemi áruátvevő](https://haszno.com/hu/allasok/kulso/499254) – Bicske · **85**
+- [Húsüzemi áruátvevő](https://haszno.com/hu/allasok/kulso/499254) – Bicske · **83**
 - [Boltvezető (Somogy megye)](https://haszno.com/hu/allasok/kulso/450661) – Bicske · **83**
 - [Beszerzési belső tréner](https://haszno.com/hu/allasok/kulso/276642) – Bicske · **80**
 - [Áru-összekészítő/komissiózó (Üllő)](https://haszno.com/hu/allasok/kulso/268335) – Üllő · **80**
@@ -3188,8 +3188,8 @@ Haszno Score: **73**/100
 - [Villanyszerelői munkakör](https://haszno.com/hu/allasok/kulso/516023) – Lenti · **72**
 - [Termelési csapatvezető](https://haszno.com/hu/allasok/kulso/507622) – Celldomolk · **72**
 - [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **70**
-- [Csomagoló](https://haszno.com/hu/allasok/kulso/499377) – Hungary · **64**
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/499293) – Kecskemét · **72**
+- [Csomagoló](https://haszno.com/hu/allasok/kulso/499377) – Hungary · **62**
+- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/499293) – Kecskemét · **70**
 - [Logisztikai vezető](https://haszno.com/hu/allasok/kulso/490960) – Kallo · **70**
 - [Product Development Engineer](https://haszno.com/hu/allasok/kulso/490959) – Balassagyarmat · **70**
 - [Hr Manager](https://haszno.com/hu/allasok/kulso/490958) – Rétság · **70**

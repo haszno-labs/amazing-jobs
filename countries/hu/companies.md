@@ -1953,10 +1953,10 @@ Haszno Score: **71**/100
 
 ## Cabtec Kft. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Operatív beszerző](https://haszno.com/hu/allasok/kulso/571948) – Kecskemét · **81**
-- [Kábelfeldolgozó](https://haszno.com/hu/allasok/kulso/499376) – Kecskemét · **76**
+- [Kábelfeldolgozó](https://haszno.com/hu/allasok/kulso/499376) – Kecskemét · **74**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/491013) – Szekszárd · **74**
 
 ## Cafe Communications Kft. (1)
@@ -4091,7 +4091,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **77**/100
 
-- [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/650796) – Fhnw · **77** · 🆕
+- [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/650796) – Fhnw · **77**
 
 ## Faedra Group Kft. (2)
 
@@ -5591,9 +5591,9 @@ Haszno Score: **80**/100
 
 ## Huber Suhner AG (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Senior Test Engineer](https://haszno.com/hu/allasok/kulso/499294) – Hungary · **70**
+- [Senior Test Engineer](https://haszno.com/hu/allasok/kulso/499294) – Hungary · **68**
 - [Project Engineer R&amp;D](https://haszno.com/hu/allasok/kulso/450678) – Hungary · **68**
 
 ## Hubner H Kft. (1)
@@ -6039,9 +6039,9 @@ Haszno Score: **80**/100
 
 ## Interspar (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Áruházvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/499280) – Szekszárd · **75**
+- [Áruházvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/499280) – Szekszárd · **73**
 - [Vevőszolgálati vezető-helyettes (Debrecen) (Debrecen)](https://haszno.com/hu/allasok/kulso/375418) – Debrecen · **65**
 - [Áruházi működési vezető (Diósd)](https://haszno.com/hu/allasok/kulso/375316) – Diosd · **70**
 
@@ -6370,7 +6370,7 @@ Haszno Score: **84**/100
 
 - [ügyfélszerzési specialista - Budapest, XIV., AJTÓSI DÜRER SOR](https://haszno.com/hu/allasok/kulso/660574) – Budapest · **88** · 🆕
 - [KKV Akvizítor - Kazincbarcika és Ózd](https://haszno.com/hu/allasok/kulso/660564) – Ózd · **88** · 🆕
-- [ügyfélponti tanácsadó - KAPUVÁR](https://haszno.com/hu/allasok/kulso/650718) – Kapuvar · **88** · 🆕
+- [ügyfélponti tanácsadó - KAPUVÁR](https://haszno.com/hu/allasok/kulso/650718) – Kapuvar · **88**
 - [telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/644077) – Budapest · **90**
 - [univerzális tanácsadó - Orosháza](https://haszno.com/hu/allasok/kulso/619616) – Orosháza · **88**
 - [helyi működési kockázatkezelő (LORM) - vállalati és kkv hitelezés](https://haszno.com/hu/allasok/kulso/619610) – Budapest · **88**
@@ -7472,9 +7472,9 @@ Haszno Score: **60**/100
 
 ## Luxury Experts S (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Store Manager - Premium Fashion &amp; Accessories](https://haszno.com/hu/allasok/kulso/499278) – Rl · **68**
+- [Store Manager - Premium Fashion &amp; Accessories](https://haszno.com/hu/allasok/kulso/499278) – Rl · **66**
 
 ## Lvc Diamond Kft. (2)
 

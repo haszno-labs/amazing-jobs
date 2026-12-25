@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,250 open jobs · 932 companies · Haszno Score 75/100 · 🆕 112 new in 24 h
+2,250 open jobs · 932 companies · Haszno Score 75/100 · 🆕 105 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (112)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (105)
 
 - [Marketing Manager (EMEA) - 6 Month Contract](https://haszno.com/hu/allasok/kulso/666389) – AIRS Medical – Germany · **75** · 🆕
 - [Techniker (m/w/d) als 2nd Level &amp; Remote Support Automation &amp; Software (Markt Sc](https://haszno.com/hu/allasok/kulso/666397) – Körber – Germany · **75** · 🆕
@@ -46,7 +46,7 @@
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/661763) – Resonance – Berlin · **78** · 🆕
 - [Business Travel Consultant (Germany-Remote)](https://haszno.com/hu/allasok/kulso/661242) – TripActions – Germany · remote · **78** · 🆕
 - [Immobilienverwalter (m/w/d) – Quereinstieg in die Softwareberatung &amp; den Vertrie](https://haszno.com/hu/allasok/kulso/657371) – etg24 GmbH – Germany · **83** · 🆕
-- … 72 more, marked 🆕 in the company list (all parts)
+- … 65 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (7)
 
@@ -292,13 +292,13 @@ Haszno Score: **73**/100
 
 - [Intern or Working Student Technical Program Management - AI…](https://haszno.com/hu/allasok/kulso/652374) – Germania · **76**
 - [Werkstudent in der Fachberatung Kranken Vertrag (m/w/d)](https://haszno.com/hu/allasok/kulso/652373) – Germania · **74**
-- [Werkstudent Kundenservice &amp; Fachberatung Lebensversicherung…](https://haszno.com/hu/allasok/kulso/652324) – Germania · **74** · 🆕
-- [Working Student for (Gen/Agentic) AI/Data Solutions (m/f/d)](https://haszno.com/hu/allasok/kulso/652323) – Germania · **78** · 🆕
-- [Working Student (m/f/d) Agile Program Management](https://haszno.com/hu/allasok/kulso/652320) – Germania · **76** · 🆕
-- [Werkstudent im Bereich Privatkunden der Allianz Privaten…](https://haszno.com/hu/allasok/kulso/651188) – Germania · **74** · 🆕
-- [Working Student/Intern - AI Transformation Team (m/f/d)](https://haszno.com/hu/allasok/kulso/651186) – Germania · **76** · 🆕
-- [Intern in IT Compliance, Privacy &amp; AI (m/f/d)](https://haszno.com/hu/allasok/kulso/651185) – Germania · **78** · 🆕
-- [Intern in Global Brand &amp; Partnerships at Allianz SE (m/f/d)](https://haszno.com/hu/allasok/kulso/651066) – Germania · **74** · 🆕
+- [Werkstudent Kundenservice &amp; Fachberatung Lebensversicherung…](https://haszno.com/hu/allasok/kulso/652324) – Germania · **74**
+- [Working Student for (Gen/Agentic) AI/Data Solutions (m/f/d)](https://haszno.com/hu/allasok/kulso/652323) – Germania · **78**
+- [Working Student (m/f/d) Agile Program Management](https://haszno.com/hu/allasok/kulso/652320) – Germania · **76**
+- [Werkstudent im Bereich Privatkunden der Allianz Privaten…](https://haszno.com/hu/allasok/kulso/651188) – Germania · **74**
+- [Working Student/Intern - AI Transformation Team (m/f/d)](https://haszno.com/hu/allasok/kulso/651186) – Germania · **76**
+- [Intern in IT Compliance, Privacy &amp; AI (m/f/d)](https://haszno.com/hu/allasok/kulso/651185) – Germania · **78**
+- [Intern in Global Brand &amp; Partnerships at Allianz SE (m/f/d)](https://haszno.com/hu/allasok/kulso/651066) – Germania · **74**
 - [Werkstudent Corporate Accounting &amp; Controlling (m/w/d)](https://haszno.com/hu/allasok/kulso/622046) – Germania · **69**
 - [Werkstudent im Bereich Rechtsschutz Schaden (m/w/d)](https://haszno.com/hu/allasok/kulso/622045) – Germania · **69**
 - [Praktikant - Anerkennungsjahr für den Betriebswirt für EVM…](https://haszno.com/hu/allasok/kulso/622044) – Germania · **69**
@@ -1626,13 +1626,13 @@ Haszno Score: **70**/100
 
 ## Digitalagentur1 GmbH (5)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Junior Projektkoordinator Digitalisierung – für Berufseinsteiger &amp; Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/643120) – Aichach, Bayern, Deutschland · **84**
-- [Umschulung zum Fachinformatiker für Systemintegration (m/w/d) mit Fokus auf die betriebliche Lernphase/Praxispraktikum](https://haszno.com/hu/allasok/kulso/643119) – Aichach, Bayern, Deutschland · **84**
-- [IT-Administrator / Fachinformatiker Systemintegration m/w/d](https://haszno.com/hu/allasok/kulso/643118) – Aichach, Bayern, Deutschland · **84**
-- [Werkstudent/Praktikant/in – Digitalisierung, Projektmanagement &amp; kaufmännischer Bereich (m/w/d)](https://haszno.com/hu/allasok/kulso/643117) – Aichach, Bayern, Deutschland · **84**
-- [Junior Consultant Digitalisierung – für Berufseinsteiger &amp; Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/643116) – Aichach, Bayern, Deutschland · **84**
+- [Junior Projektkoordinator Digitalisierung – für Berufseinsteiger &amp; Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/643120) – Aichach, Bayern, Deutschland · **82**
+- [Umschulung zum Fachinformatiker für Systemintegration (m/w/d) mit Fokus auf die betriebliche Lernphase/Praxispraktikum](https://haszno.com/hu/allasok/kulso/643119) – Aichach, Bayern, Deutschland · **82**
+- [IT-Administrator / Fachinformatiker Systemintegration m/w/d](https://haszno.com/hu/allasok/kulso/643118) – Aichach, Bayern, Deutschland · **82**
+- [Werkstudent/Praktikant/in – Digitalisierung, Projektmanagement &amp; kaufmännischer Bereich (m/w/d)](https://haszno.com/hu/allasok/kulso/643117) – Aichach, Bayern, Deutschland · **82**
+- [Junior Consultant Digitalisierung – für Berufseinsteiger &amp; Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/643116) – Aichach, Bayern, Deutschland · **82**
 
 ## DIHAG Holding GmbH (1)
 
@@ -2700,12 +2700,12 @@ Haszno Score: **69**/100
 
 ## Harvey (4)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Head of Legal Engineering, Central Europe](https://haszno.com/hu/allasok/kulso/626661) – Munich · **80**
-- [Legal Engineer Manager, Germany](https://haszno.com/hu/allasok/kulso/388937) – Germany · remote · **73**
-- [Customer Success Manager, Enterprise, Frankfurt](https://haszno.com/hu/allasok/kulso/388936) – Germany · remote · **73**
-- [Customer Success Manager, Enterprise, Dusseldorf](https://haszno.com/hu/allasok/kulso/388935) – Germany · remote · **73**
+- [Legal Engineer Manager, Germany](https://haszno.com/hu/allasok/kulso/388937) – Germany · remote · **70**
+- [Customer Success Manager, Enterprise, Frankfurt](https://haszno.com/hu/allasok/kulso/388936) – Germany · remote · **70**
+- [Customer Success Manager, Enterprise, Dusseldorf](https://haszno.com/hu/allasok/kulso/388935) – Germany · remote · **70**
 
 ## Hawk (1)
 

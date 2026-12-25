@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-140 open jobs · 88 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+140 open jobs · 88 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [New Patient Specialist (Global Contractor)](https://haszno.com/hu/allasok/kulso/666381) – Simplex Health – Philippines · **70** · 🆕
 - [Senior Bookkeeper](https://haszno.com/hu/allasok/kulso/666387) – Keystone Bookkeepers – Philippines · **70** · 🆕
@@ -20,7 +20,6 @@
 - [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652645) – Evernest – Philippines · **75** · 🆕
 - [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652658) – Evernest – Philippines · **75** · 🆕
 - [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652669) – Evernest – Philippines · **75** · 🆕
-- [Vendor Coordinator, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/652687) – Satellite Office – Philippines · **75** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -458,7 +457,7 @@ Haszno Score: **47**/100
 Haszno Score: **73**/100
 
 - [Project Manager - Sales Operations &amp; Fulfillment](https://haszno.com/hu/allasok/kulso/652718) – Philippines · **75**
-- [Vendor Coordinator, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/652687) – Philippines · **75** · 🆕
+- [Vendor Coordinator, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/652687) – Philippines · **75**
 - [Dispatcher, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/647853) – Philippines · **75**
 - [L1 Service Desk Agent](https://haszno.com/hu/allasok/kulso/551546) – Philippines · **70**
 - [Client Payments and Reconciliation Coordinator](https://haszno.com/hu/allasok/kulso/538108) – Philippines · **70**

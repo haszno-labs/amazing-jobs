@@ -30,9 +30,9 @@ Haszno Score: **74**/100
 
 ## Interspar (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Áruházvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/499280) – Szekszárd · **75**
+- [Áruházvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/499280) – Szekszárd · **73**
 
 ## Kek Madar Alapítvány (1)
 

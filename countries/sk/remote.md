@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,444 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 60 new in 24 h
+3,443 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 62 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -8,8 +8,10 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 **1** · [2](remote-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (60)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (62)
 
+- [DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschlandweit in Vol](https://haszno.com/hu/allasok/kulso/668316) – Digitalagentur1 GmbH – remote · **86** · 🆕
+- [Senior Animator with gameplay focus](https://haszno.com/hu/allasok/kulso/668319) – People Can Fly – remote · **81** · 🆕
 - [EMEA I Analytics Engineer](https://haszno.com/hu/allasok/kulso/667705) – Infinite Lambda – remote · **80** · 🆕
 - [SAP Finance Consultant – General Ledger &amp; Process Automation](https://haszno.com/hu/allasok/kulso/667708) – Yopeso – remote · **78** · 🆕
 - [Sales / Systems Engineer (Virtual, Other, United Kingdom)](https://haszno.com/hu/allasok/kulso/667710) – CommScope – remote · **73** · 🆕
@@ -48,9 +50,7 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 - [Berater/in Risiko- und Qualitätsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/662962) – argus-Riskmanagement GmbH – remote · **82** · 🆕
 - [Strategic consulting Manager – Customer Operations &amp; Sales](https://haszno.com/hu/allasok/kulso/657751) – Customer Analytics International – remote · **76** · 🆕
 - [Lead Software Engineer, Platform (m/f/d)](https://haszno.com/hu/allasok/kulso/657570) – RhymeQ Technologies GmbH – remote · **88** · 🆕
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/657571) – MillTech – remote · **74** · 🆕
-- [Associate Product Manager](https://haszno.com/hu/allasok/kulso/661139) – AVIDA – remote · **78** · 🆕
-- … 20 more, marked 🆕 in the company list (all parts)
+- … 22 more, marked 🆕 in the company list (all parts)
 
 ## 2trde (1)
 
@@ -339,13 +339,12 @@ Haszno Score: **74**/100
 - [Regional Vice President, Cloud Compute Sales - Remote EMEA](https://haszno.com/hu/allasok/kulso/604571) – remote · **78**
 - [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/442689) – remote · **69**
 
-## Aktiia SA (3)
+## Aktiia SA (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
 - [Performance Marketing Manager - Paid Social (m/f/d)](https://haszno.com/hu/allasok/kulso/600773) – remote · **88**
 - [Lead Product Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/356868) – remote · **76**
-- [Senior Product Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/356864) – remote · **76**
 
 ## AKTOR Group (1)
 
@@ -1090,9 +1089,9 @@ Haszno Score: **80**/100
 
 ## Biomapas (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Medical Information/Pharmacovigilance Project Manager](https://haszno.com/hu/allasok/kulso/17837) – remote · **74**
+- [Medical Information/Pharmacovigilance Project Manager](https://haszno.com/hu/allasok/kulso/17837) – remote · **71**
 
 ## Bioptimus (1)
 
@@ -1364,9 +1363,9 @@ Haszno Score: **77**/100
 
 ## C1 Green Chemicals AG (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Masterarbeit / Praktikum – Automatisierte Prozesssynthese (m/w/d)](https://haszno.com/hu/allasok/kulso/385548) – remote · **77**
+- [Masterarbeit / Praktikum – Automatisierte Prozesssynthese (m/w/d)](https://haszno.com/hu/allasok/kulso/385548) – remote · **74**
 
 ## Caliza (2)
 
@@ -1390,7 +1389,7 @@ Haszno Score: **75**/100
 - [Software Engineer - Python - Container Images](https://haszno.com/hu/allasok/kulso/654650) – remote · **76**
 - [Americas Sales Director, ISV Embedded Solutions](https://haszno.com/hu/allasok/kulso/654638) – remote · **74**
 - [Software Alliances Director, EMEA](https://haszno.com/hu/allasok/kulso/654637) – remote · **78**
-- [Software Alliance Ecosystem Manager](https://haszno.com/hu/allasok/kulso/654618) – remote · **78**
+- [Software Alliance Ecosystem Manager](https://haszno.com/hu/allasok/kulso/654618) – remote · **74**
 - [Lead Python Software Engineer, Commercial Systems](https://haszno.com/hu/allasok/kulso/654617) – remote · **72**
 - [Juju Software Engineer (Go)](https://haszno.com/hu/allasok/kulso/654610) – remote · **72**
 - [UX Designer - Infrastructure](https://haszno.com/hu/allasok/kulso/643982) – remote · **72**
@@ -2376,11 +2375,11 @@ Haszno Score: **72**/100
 
 ## Digitalagentur1 GmbH (3)
 
-Haszno Score: **87**/100
+Haszno Score: **85**/100
 
-- [Steuerfachangestellte/r (m/w/d) ohne Fristendruck \[100% Homeoffice\] – DATEV-Schu](https://haszno.com/hu/allasok/kulso/597449) – remote · **88**
-- [DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschlandweit in Tei](https://haszno.com/hu/allasok/kulso/597448) – remote · **86**
-- [DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschlandweit in Vol](https://haszno.com/hu/allasok/kulso/597447) – remote · **88**
+- [DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschlandweit in Vol](https://haszno.com/hu/allasok/kulso/668316) – remote · **86** · 🆕
+- [Steuerfachangestellte/r (m/w/d) ohne Fristendruck \[100% Homeoffice\] – DATEV-Schu](https://haszno.com/hu/allasok/kulso/597449) – remote · **86**
+- [DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschlandweit in Tei](https://haszno.com/hu/allasok/kulso/597448) – remote · **84**
 
 ## DigitalGenius (1)
 
@@ -3232,9 +3231,9 @@ Haszno Score: **69**/100
 
 ## Fool's Theory (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Lead Cinematic Designer](https://haszno.com/hu/allasok/kulso/433328) – remote · **80**
+- [Lead Cinematic Designer](https://haszno.com/hu/allasok/kulso/433328) – remote · **77**
 
 ## Fora (1)
 
@@ -6248,9 +6247,9 @@ Haszno Score: **77**/100
 
 ## nVent (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Field Service Specialist - Liquid Cooling](https://haszno.com/hu/allasok/kulso/2142) – remote · **74**
+- [Field Service Specialist - Liquid Cooling](https://haszno.com/hu/allasok/kulso/2142) – remote · **71**
 
 ## NVIDIA (5)
 
@@ -6638,10 +6637,11 @@ Haszno Score: **74**/100
 
 - [Projektmanager\:in Kanzlei-Digitalisierung &amp; Software-Einführung (m/w/d)](https://haszno.com/hu/allasok/kulso/461599) – remote · **74**
 
-## People Can Fly (2)
+## People Can Fly (3)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Senior Animator with gameplay focus](https://haszno.com/hu/allasok/kulso/668319) – remote · **81** · 🆕
 - [Senior Gameplay Animator](https://haszno.com/hu/allasok/kulso/639662) – remote · **81**
 - [Senior UI Artist](https://haszno.com/hu/allasok/kulso/75318) – remote · **74**
 
@@ -7430,12 +7430,12 @@ Haszno Score: **73**/100
 
 ## RootstockLabs Ltd. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Director of Sales](https://haszno.com/hu/allasok/kulso/498921) – remote · **76**
 - [Institutional Sales Lead (Europe)](https://haszno.com/hu/allasok/kulso/483712) – remote · **76**
-- [Capital Formation Manager](https://haszno.com/hu/allasok/kulso/388692) – remote · **79**
-- [Director of Sales](https://haszno.com/hu/allasok/kulso/388691) – remote · **79**
+- [Capital Formation Manager](https://haszno.com/hu/allasok/kulso/388692) – remote · **76**
+- [Director of Sales](https://haszno.com/hu/allasok/kulso/388691) – remote · **76**
 
 ## Roundtrip (1)
 
@@ -8545,13 +8545,12 @@ Haszno Score: **69**/100
 
 - [Principal Software Architect](https://haszno.com/hu/allasok/kulso/537207) – remote · **69**
 
-## Tether Operations Limited (4)
+## Tether Operations Limited (3)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
 - [Regulatory Affairs and Licensing- Francophone Africa Lead](https://haszno.com/hu/allasok/kulso/334856) – remote · **86**
 - [Head of Regulatory Affairs-Europe ( Digital Assets &amp; Fintech exposure)](https://haszno.com/hu/allasok/kulso/2678) – remote · **82**
-- [Corporate offsites and travel manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/2455) – remote · **79**
 - [Technical Content Creator - Pear/ Bare/ P2P (Remote / Europe)](https://haszno.com/hu/allasok/kulso/2447) – remote · **82**
 
 ## tetrapy GmbH (1)
