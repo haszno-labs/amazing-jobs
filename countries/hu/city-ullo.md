@@ -1,8 +1,12 @@
 # Üllő · Hungary – Magyarország
 
-16 open jobs · 7 companies · Haszno Score 82/100
+17 open jobs · 7 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/669240) – Rossmann Magyarország Kft. – Üllő · **84** · 🆕
 
 ## Civil Ertek Egyesulet (1)
 
@@ -36,21 +40,22 @@ Haszno Score: **83**/100
 - [Kontroller, Pénzügy](https://haszno.com/hu/allasok/kulso/614858) – Üllő · **82**
 - [Karbantartási csoportvezető, Logisztikai iroda](https://haszno.com/hu/allasok/kulso/593755) – Üllő · **84**
 
-## Rossmann Magyarország Kft. (7)
+## Rossmann Magyarország Kft. (8)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
+- [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/669240) – Üllő · **84** · 🆕
 - [Kontroller](https://haszno.com/hu/allasok/kulso/601400) – Üllő · **88**
 - [CRM vezető](https://haszno.com/hu/allasok/kulso/601354) – Üllő · **88**
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Üllő · **88**
-- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **88**
+- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **83**
 - [Árazási koordinátor](https://haszno.com/hu/allasok/kulso/459130) – Üllő · **86**
-- [HR Business Partner](https://haszno.com/hu/allasok/kulso/450695) – Üllő · **86**
+- [HR Business Partner](https://haszno.com/hu/allasok/kulso/450695) – Üllő · **81**
 - [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/122111) – Üllő · **74**
 
 ## Spar Magyarország Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Göngyöleg raktári munkatárs (Üllő)](https://haszno.com/hu/allasok/kulso/546254) – Üllő · **85**
+- [Göngyöleg raktári munkatárs (Üllő)](https://haszno.com/hu/allasok/kulso/546254) – Üllő · **80**
 - [Áru-összekészítő/komissiózó (Üllő)](https://haszno.com/hu/allasok/kulso/268335) – Üllő · **80**

@@ -1,15 +1,16 @@
 # Legal – Jog · Hungary – Magyarország
 
-67 open jobs · 58 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+68 open jobs · 59 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Abacus Medicine Group – Budapest · **78** · 🆕
 - [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – ABBYY – Budapest · remote · **80** · 🆕
 - [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [Compliance and Administration Specialist](https://haszno.com/hu/allasok/kulso/658696) – WHC Ltd – Hungary · **75** · 🆕
+- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/669265) – Merkbau Zrt. – Hungary · **70** · 🆕
 
 ## Abacus Medicine Group (2)
 
@@ -45,10 +46,10 @@ Haszno Score: **70**/100
 
 ## Beck And Partners Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/475811) – Debrecen · **78**
-- [JOGI TANÁCSADÓ](https://haszno.com/hu/allasok/kulso/450721) – Hungary · **70**
+- [JOGI TANÁCSADÓ](https://haszno.com/hu/allasok/kulso/450721) – Hungary · **65**
 
 ## Bkk Zrt. (2)
 
@@ -78,9 +79,9 @@ Haszno Score: **83**/100
 
 ## Budapest Iii Ker Obuda Bekasmegyer Onkormanyzata Koltsegvetesi Szerveket Ki (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/349606) – Budapest · **75**
+- [Jogász](https://haszno.com/hu/allasok/kulso/349606) – Budapest · **70**
 
 ## Byborg Enterprises (1)
 
@@ -156,9 +157,9 @@ Haszno Score: **70**/100
 
 ## Integritas Hatosag (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Junior elemző jogász](https://haszno.com/hu/allasok/kulso/157184) – Budapest · **75**
+- [Junior elemző jogász](https://haszno.com/hu/allasok/kulso/157184) – Budapest · **70**
 
 ## Kav Nonprofit Kft. (1)
 
@@ -168,9 +169,9 @@ Haszno Score: **66**/100
 
 ## Kozlekedesi és Beruhazasi Miniszterium (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Közbeszerzési jogi munkatárs](https://haszno.com/hu/allasok/kulso/499336) – Budapest · **79**
+- [Közbeszerzési jogi munkatárs](https://haszno.com/hu/allasok/kulso/499336) – Budapest · **81**
 
 ## L'Oréal (1)
 
@@ -205,15 +206,15 @@ Haszno Score: **78**/100
 
 ## Magyar Nemzeti Vagyonkezelo Zrt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/499340) – Budapest · **74**
+- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/499340) – Budapest · **76**
 
 ## Magyar Posta Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Jogtanácsos (Munkajogi terület)](https://haszno.com/hu/allasok/kulso/450720) – Budapest · **83**
+- [Jogtanácsos (Munkajogi terület)](https://haszno.com/hu/allasok/kulso/450720) – Budapest · **78**
 
 ## Magyar Turisztikai Ugynokseg Zrt. (1)
 
@@ -223,9 +224,15 @@ Haszno Score: **70**/100
 
 ## Melon Hr Technology Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/157188) – Babolna · **83**
+- [Jogász](https://haszno.com/hu/allasok/kulso/157188) – Babolna · **78**
+
+## Merkbau Zrt. (1)
+
+Haszno Score: **70**/100
+
+- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/669265) – Hungary · **70** · 🆕
 
 ## Metro Kereskedelmi Kft. (1)
 
@@ -235,9 +242,9 @@ Haszno Score: **78**/100
 
 ## Millenaris Nonprofit Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Közbeszerzési munkatárs](https://haszno.com/hu/allasok/kulso/72663) – Budapest · **69**
+- [Közbeszerzési munkatárs](https://haszno.com/hu/allasok/kulso/72663) – Budapest · **64**
 
 ## Mol Nyrt. (1)
 
@@ -267,9 +274,9 @@ Haszno Score: **80**/100
 
 ## Predl Ugyvedi Iroda (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Ügyvédjelölt](https://haszno.com/hu/allasok/kulso/324377) – Budapest · **75**
+- [Ügyvédjelölt](https://haszno.com/hu/allasok/kulso/324377) – Budapest · **70**
 
 ## Randstad Hungary (1)
 
@@ -303,16 +310,16 @@ Haszno Score: **63**/100
 
 ## Tmf Magyarország Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Senior Legal and Entity Management Officer](https://haszno.com/hu/allasok/kulso/450714) – Budapest · **81**
+- [Senior Legal and Entity Management Officer](https://haszno.com/hu/allasok/kulso/450714) – Budapest · **76**
 - [Legal and Entity Management Officer - GEM](https://haszno.com/hu/allasok/kulso/375354) – Budapest · **78**
 
 ## Unicredit Bank Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Junior Compliance munkatárs](https://haszno.com/hu/allasok/kulso/226395) – Budapest · **75**
+- [Junior Compliance munkatárs](https://haszno.com/hu/allasok/kulso/226395) – Budapest · **80**
 
 ## Vbu Zrt. (1)
 
@@ -334,9 +341,9 @@ Haszno Score: **65**/100
 
 ## Veolia Energia Magyarország Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **78**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **83**
 
 ## Vodafone (1)
 

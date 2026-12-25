@@ -1,6 +1,6 @@
 # Kisvarda · Hungary – Magyarország
 
-16 open jobs · 5 companies · Haszno Score 79/100
+16 open jobs · 5 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,15 +32,15 @@ Haszno Score: **73**/100
 
 ## Szent Damjan Gorogkatolikus Kórház (10)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Belgyógyász szakorvos endokrinológiai jártassággal](https://haszno.com/hu/allasok/kulso/499274) – Kisvarda · **78**
 - [Urológus szakorvos](https://haszno.com/hu/allasok/kulso/499271) – Kisvarda · **78**
-- [Kardiológus szakorvos](https://haszno.com/hu/allasok/kulso/450656) – Kisvarda · **78**
+- [Kardiológus szakorvos](https://haszno.com/hu/allasok/kulso/450656) – Kisvarda · **73**
 - [Rezidens](https://haszno.com/hu/allasok/kulso/450654) – Kisvarda · **78**
-- [Ápoló](https://haszno.com/hu/allasok/kulso/450652) – Kisvarda · **78**
-- [Szakorvos](https://haszno.com/hu/allasok/kulso/450651) – Kisvarda · **78**
-- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/450648) – Kisvarda · **78**
-- [Oxiológia és sürgősségi orvostan szakorvos](https://haszno.com/hu/allasok/kulso/450647) – Kisvarda · **78**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/450652) – Kisvarda · **73**
+- [Szakorvos](https://haszno.com/hu/allasok/kulso/450651) – Kisvarda · **73**
+- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/450648) – Kisvarda · **73**
+- [Oxiológia és sürgősségi orvostan szakorvos](https://haszno.com/hu/allasok/kulso/450647) – Kisvarda · **73**
 - [Szakorvos jelölt, rezidens](https://haszno.com/hu/allasok/kulso/450646) – Kisvarda · **78**
-- [Belgyógyász szakorvos endokrinológiai jártassággal](https://haszno.com/hu/allasok/kulso/450645) – Kisvarda · **78**
+- [Belgyógyász szakorvos endokrinológiai jártassággal](https://haszno.com/hu/allasok/kulso/450645) – Kisvarda · **73**

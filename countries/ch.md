@@ -1,12 +1,8 @@
 # Switzerland – Svájc
 
-226 open jobs · 30 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+226 open jobs · 30 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Development Engineer Position](https://haszno.com/hu/allasok/kulso/650769) – Universit T – Bern · **70** · 🆕
 
 ## ABB (20)
 
@@ -111,9 +107,9 @@ Haszno Score: **76**/100
 
 ## Nemensis AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Process Engineer Cleaning Validation](https://haszno.com/hu/allasok/kulso/450644) – Switzerland · **65**
+- [Process Engineer Cleaning Validation](https://haszno.com/hu/allasok/kulso/450644) – Switzerland · **60**
 
 ## Nestlé (33)
 
@@ -363,7 +359,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Development Engineer Position](https://haszno.com/hu/allasok/kulso/650769) – Bern · **70** · 🆕
+- [Development Engineer Position](https://haszno.com/hu/allasok/kulso/650769) – Bern · **70**
 
 ## Veeam Software (1)
 

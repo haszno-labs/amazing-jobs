@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,908 open jobs · 503 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+1,908 open jobs · 503 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Talent-Acquisition-Specialist-II](https://haszno.com/hu/allasok/kulso/663961) – Plexus – Oradea · **76** · 🆕
 - [Quality Technician I](https://haszno.com/hu/allasok/kulso/663962) – Plexus – Oradea · **78** · 🆕
@@ -13,7 +13,6 @@
 - [Inginer constructii](https://haszno.com/hu/allasok/kulso/662726) – BRIDGENG CONSTRUCTION S.R.L. – Oradea · **69** · 🆕
 - [Junior Software Developer (SAP ABAP) - German speaker](https://haszno.com/hu/allasok/kulso/657559) – SAP Fioneer – Romania · **73** · 🆕
 - [Curier livrare mâncare – scuter și telefon asigurate](https://haszno.com/hu/allasok/kulso/654916) – QUICK BITE EXPRESS S.R.L. – Cluj-Napoca · **65** · 🆕
-- [Medic oftalmolog](https://haszno.com/hu/allasok/kulso/651054) – SUPERDIET CLINIC SRL – București · **73** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -3947,7 +3946,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Medic oftalmolog](https://haszno.com/hu/allasok/kulso/651054) – București · **73** · 🆕
+- [Medic oftalmolog](https://haszno.com/hu/allasok/kulso/651054) – București · **73**
 
 ## TARŢA DARIS-MARK PERSOANĂ FIZICĂ AUTORIZATĂ (1)
 

@@ -1,11 +1,13 @@
 # Veszprém · Hungary – Magyarország
 
-35 open jobs · 31 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+37 open jobs · 33 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Bps Tanulok Egyesulete – Veszprém · **83** · 🆕
+- [Pénzügyi főmunkatárs](https://haszno.com/hu/allasok/kulso/669320) – Bakonykarszt Zrt. – Veszprém · **78** · 🆕
 - [Területi vezető](https://haszno.com/hu/allasok/kulso/660567) – Finance Sales Hungary Kft. – Veszprém · **83** · 🆕
 
 ## AmRest Holdings SE (1)
@@ -14,11 +16,23 @@ Haszno Score: **74**/100
 
 - [Étteremvezető-helyettes - Veszprém Tesco](https://haszno.com/hu/allasok/kulso/659332) – Veszprém · **74**
 
+## Bakonykarszt Zrt. (1)
+
+Haszno Score: **78**/100
+
+- [Pénzügyi főmunkatárs](https://haszno.com/hu/allasok/kulso/669320) – Veszprém · **78** · 🆕
+
 ## Balluff Elektronika Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [HR business partner](https://haszno.com/hu/allasok/kulso/248703) – Veszprém · **75**
+- [HR business partner](https://haszno.com/hu/allasok/kulso/248703) – Veszprém · **70**
+
+## Bps Tanulok Egyesulete (1)
+
+Haszno Score: **83**/100
+
+- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **83** · 🆕
 
 ## Calippo Szallitmanyozasi Szolgáltató Kft. (1)
 
@@ -65,9 +79,9 @@ Haszno Score: **75**/100
 
 ## Kfc (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **70**
+- [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **75**
 
 ## Komfort Bazis Kft. (1)
 

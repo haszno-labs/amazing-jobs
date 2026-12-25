@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,505 open jobs · 1,044 companies · Haszno Score 77/100 · 🆕 34 new in 24 h
+4,505 open jobs · 1,044 companies · Haszno Score 77/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
 - [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – Runware – United Kingdom · **75** · 🆕
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/666400) – Anaconda – United Kingdom · **78** · 🆕
@@ -41,7 +41,6 @@
 - [Data-driven Digital Consultant (mid to senior level) - UK](https://haszno.com/hu/allasok/kulso/661244) – Laminar Projects – United Kingdom · remote · **76** · 🆕
 - [Geotechnical Engineer](https://haszno.com/hu/allasok/kulso/654676) – Caralex Recruitment Limited – Exeter, England, UK · **77** · 🆕
 - [Marketing Campaigns Manager (Remote, GB, REMOTE)](https://haszno.com/hu/allasok/kulso/652632) – Amey – United Kingdom · **70** · 🆕
-- [SR SPECIALIZED SALES-ALKIRA (HOME, GB)](https://haszno.com/hu/allasok/kulso/652637) – CenturyLink – United Kingdom · **67** · 🆕
 
 ## 1st Central (1)
 
@@ -372,9 +371,9 @@ Haszno Score: **81**/100
 
 ## Airbus S.A.S. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Commercial Manager](https://haszno.com/hu/allasok/kulso/549520) – Shrewsbury · **79**
+- [Commercial Manager](https://haszno.com/hu/allasok/kulso/549520) – Shrewsbury · **77**
 
 ## AJ Bell (2)
 
@@ -566,9 +565,9 @@ Haszno Score: **88**/100
 
 ## Amentum (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [CS&amp;A Responsible Engineer](https://haszno.com/hu/allasok/kulso/549315) – Derby · **76**
+- [CS&amp;A Responsible Engineer](https://haszno.com/hu/allasok/kulso/549315) – Derby · **74**
 - [building manager](https://haszno.com/hu/allasok/kulso/544673) – Derby · **76**
 
 ## Amey (1)
@@ -1420,11 +1419,11 @@ Haszno Score: **69**/100
 
 ## Buckinghamshire Council (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Operations Manager](https://haszno.com/hu/allasok/kulso/552466) – Aylesbury · remote · **70**
 - [Assistant Chief Finance Officer-Revenues, Assessments and Payments](https://haszno.com/hu/allasok/kulso/552464) – Aylesbury · **70**
-- [Marketing Officer](https://haszno.com/hu/allasok/kulso/549505) – Great Missenden · **74**
+- [Marketing Officer](https://haszno.com/hu/allasok/kulso/549505) – Great Missenden · **72**
 - [Member Liaison Officers](https://haszno.com/hu/allasok/kulso/544917) – Aylesbury · **76**
 
 ## Bucks and Berks Recruitment (2)
@@ -1506,7 +1505,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **75**/100
 
-- [Senior Endpoint Privilege Management Engineer](https://haszno.com/hu/allasok/kulso/549735) – Inverness · **76**
+- [Senior Endpoint Privilege Management Engineer](https://haszno.com/hu/allasok/kulso/549735) – Inverness · **74**
 - [Atlassian Application Engineer](https://haszno.com/hu/allasok/kulso/545804) – Birmingham · **74**
 - [Senior Consultant, Financial Modelling &amp; Business Case Development](https://haszno.com/hu/allasok/kulso/545800) – Glasgow · **74**
 - [ServiceNow ESM Consultant](https://haszno.com/hu/allasok/kulso/545593) – Birmingham · **78**
@@ -1645,7 +1644,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **67**/100
 
-- [SR SPECIALIZED SALES-ALKIRA (HOME, GB)](https://haszno.com/hu/allasok/kulso/652637) – United Kingdom · **67** · 🆕
+- [SR SPECIALIZED SALES-ALKIRA (HOME, GB)](https://haszno.com/hu/allasok/kulso/652637) – United Kingdom · **67**
 
 ## cer Financial Ltd (2)
 
@@ -1755,10 +1754,10 @@ Haszno Score: **79**/100
 
 ## CIPS (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Commercial Manager](https://haszno.com/hu/allasok/kulso/549522) – Omagh · remote · **76**
-- [Field Marketing Experts](https://haszno.com/hu/allasok/kulso/549521) – Pewsey · **74**
+- [Commercial Manager](https://haszno.com/hu/allasok/kulso/549522) – Omagh · remote · **74**
+- [Field Marketing Experts](https://haszno.com/hu/allasok/kulso/549521) – Pewsey · **72**
 - [Field Marketing Experts](https://haszno.com/hu/allasok/kulso/545596) – Bridgend · **74**
 
 ## Circle Recruitment (1)
@@ -1874,8 +1873,8 @@ Haszno Score: **78**/100
 - [Funeral Arrangers](https://haszno.com/hu/allasok/kulso/552487) – Livingston · **76**
 - [Funeral Arrangers](https://haszno.com/hu/allasok/kulso/552483) – Bury · **76**
 - [Funeral Arrangers](https://haszno.com/hu/allasok/kulso/552479) – Congleton · **76**
-- [Level 2 Funeral Team Member](https://haszno.com/hu/allasok/kulso/549519) – Thetford · **78**
-- [Funeral Arrangers](https://haszno.com/hu/allasok/kulso/549518) – Hull · **78**
+- [Level 2 Funeral Team Member](https://haszno.com/hu/allasok/kulso/549519) – Thetford · **76**
+- [Funeral Arrangers](https://haszno.com/hu/allasok/kulso/549518) – Hull · **76**
 - [Funeral Arrangers](https://haszno.com/hu/allasok/kulso/545352) – Weymouth · **78**
 - [Funeral Service Crew](https://haszno.com/hu/allasok/kulso/545348) – Bideford · **78**
 - [Funeral Service Crew](https://haszno.com/hu/allasok/kulso/545344) – Scarborough · **80**
@@ -1945,10 +1944,10 @@ Haszno Score: **81**/100
 
 ## Community integrated care (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Support Worker (Bank)](https://haszno.com/hu/allasok/kulso/550057) – Alva · **76**
-- [Support Worker](https://haszno.com/hu/allasok/kulso/550056) – Durham · **76**
+- [Support Worker (Bank)](https://haszno.com/hu/allasok/kulso/550057) – Alva · **74**
+- [Support Worker](https://haszno.com/hu/allasok/kulso/550056) – Durham · **74**
 
 ## Compass Group UK &amp; Ireland Ltd (2)
 
@@ -2434,15 +2433,15 @@ Haszno Score: **69**/100
 
 ## East Lancashire Hospitals NHS Trust (8)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [nurse](https://haszno.com/hu/allasok/kulso/553733) – Rossendale · **74**
 - [Materials Management Assistant](https://haszno.com/hu/allasok/kulso/552683) – Barrow-in-Furness · **72**
 - [Rotational Band 5 Occupational Therapist](https://haszno.com/hu/allasok/kulso/552682) – Darwen · **74**
 - [Retinal Admin Clerk](https://haszno.com/hu/allasok/kulso/552681) – Blackburn · **74**
 - [Materials Management Assistant](https://haszno.com/hu/allasok/kulso/552680) – Lancaster · **74**
-- [Assistant Divisional Finance Advisor](https://haszno.com/hu/allasok/kulso/549730) – Blackburn · **74**
-- [Head of Service, Analytics and Systems](https://haszno.com/hu/allasok/kulso/549524) – Blackburn · **74**
+- [Assistant Divisional Finance Advisor](https://haszno.com/hu/allasok/kulso/549730) – Blackburn · **72**
+- [Head of Service, Analytics and Systems](https://haszno.com/hu/allasok/kulso/549524) – Blackburn · **72**
 - [OneLSC Director of Technology &amp; Service Delivery](https://haszno.com/hu/allasok/kulso/545798) – United Kingdom · **74**
 
 ## Eaton Syalon (1)
@@ -2875,7 +2874,7 @@ Haszno Score: **76**/100
 
 - [Assistant Store Manager](https://haszno.com/hu/allasok/kulso/553515) – Feltham · **76**
 - [Retail Assistant - Part Time, Evenings &amp; Weekends](https://haszno.com/hu/allasok/kulso/553514) – Gloucester · **74**
-- [Retail Assistant - Part Time, Evenings &amp; Weekends](https://haszno.com/hu/allasok/kulso/550059) – Montrose · **76**
+- [Retail Assistant - Part Time, Evenings &amp; Weekends](https://haszno.com/hu/allasok/kulso/550059) – Montrose · **74**
 - [Retail Supervisor - Full Time](https://haszno.com/hu/allasok/kulso/548626) – Bury · **78**
 
 ## Farrer Barnes Limited (1)
@@ -3239,12 +3238,12 @@ Haszno Score: **75**/100
 
 ## Genuine Parts Company (4)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Warehouse Operative](https://haszno.com/hu/allasok/kulso/549739) – Rhyl · **74**
-- [Assistant Branch Manager](https://haszno.com/hu/allasok/kulso/549738) – Rhyl · **74**
-- [Driver](https://haszno.com/hu/allasok/kulso/549737) – Rhyl · **74**
-- [Parts Advisor](https://haszno.com/hu/allasok/kulso/549736) – Rhyl · **74**
+- [Warehouse Operative](https://haszno.com/hu/allasok/kulso/549739) – Rhyl · **72**
+- [Assistant Branch Manager](https://haszno.com/hu/allasok/kulso/549738) – Rhyl · **72**
+- [Driver](https://haszno.com/hu/allasok/kulso/549737) – Rhyl · **72**
+- [Parts Advisor](https://haszno.com/hu/allasok/kulso/549736) – Rhyl · **72**
 
 ## Get Staffed Online Recruitment Limited (2)
 
@@ -3702,11 +3701,11 @@ Haszno Score: **81**/100
 
 ## HC-One Ltd. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Head Chef Head Chef](https://haszno.com/hu/allasok/kulso/549734) – West Lothian · **84**
-- [Care Assistant Care Assistant](https://haszno.com/hu/allasok/kulso/549733) – Cannock · **84**
-- [Area Director Area Director](https://haszno.com/hu/allasok/kulso/549732) – Inverurie · **80**
+- [Head Chef Head Chef](https://haszno.com/hu/allasok/kulso/549734) – West Lothian · **82**
+- [Care Assistant Care Assistant](https://haszno.com/hu/allasok/kulso/549733) – Cannock · **82**
+- [Area Director Area Director](https://haszno.com/hu/allasok/kulso/549732) – Inverurie · **78**
 
 ## HCL (3)
 
@@ -3782,16 +3781,16 @@ Haszno Score: **75**/100
 
 ## Hertfordshire Partnership University NHS Foundation Trust (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Information Rights Officer](https://haszno.com/hu/allasok/kulso/552679) – St. Albans · **74**
-- [CYPMHS DBT Administrator](https://haszno.com/hu/allasok/kulso/549523) – Radlett · **74**
+- [CYPMHS DBT Administrator](https://haszno.com/hu/allasok/kulso/549523) – Radlett · **72**
 
 ## Hewlett Packard Enterprise (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Global Partner Marketing Internship](https://haszno.com/hu/allasok/kulso/549895) – Wokingham · **78**
+- [Global Partner Marketing Internship](https://haszno.com/hu/allasok/kulso/549895) – Wokingham · **76**
 
 ## Hexadex Group Ltd (1)
 
@@ -4467,9 +4466,9 @@ Haszno Score: **79**/100
 
 ## Kent County Council (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Prison Library Development Manager](https://haszno.com/hu/allasok/kulso/549508) – Maidstone · **76**
+- [Prison Library Development Manager](https://haszno.com/hu/allasok/kulso/549508) – Maidstone · **74**
 - [Independent Reviewing Officer](https://haszno.com/hu/allasok/kulso/545107) – Canterbury · **76**
 
 ## Keoghs LLP (2)
@@ -4509,10 +4508,10 @@ Haszno Score: **73**/100
 - [Team Member](https://haszno.com/hu/allasok/kulso/553518) – Sheerness · **72**
 - [Team Member](https://haszno.com/hu/allasok/kulso/553517) – Lichfield · **72**
 - [Team Member](https://haszno.com/hu/allasok/kulso/553516) – Paignton · **72**
-- [Team Member](https://haszno.com/hu/allasok/kulso/550055) – Norwich · **74**
-- [Team Member](https://haszno.com/hu/allasok/kulso/550054) – Coalville · **74**
-- [Team Member](https://haszno.com/hu/allasok/kulso/550053) – Thornton Heath · **74**
-- [Team Member](https://haszno.com/hu/allasok/kulso/550052) – Bristol · **74**
+- [Team Member](https://haszno.com/hu/allasok/kulso/550055) – Norwich · **72**
+- [Team Member](https://haszno.com/hu/allasok/kulso/550054) – Coalville · **72**
+- [Team Member](https://haszno.com/hu/allasok/kulso/550053) – Thornton Heath · **72**
+- [Team Member](https://haszno.com/hu/allasok/kulso/550052) – Bristol · **72**
 - [Team Member](https://haszno.com/hu/allasok/kulso/548815) – Lisburn · **74**
 - [Team Member](https://haszno.com/hu/allasok/kulso/548813) – Dundee · **74**
 - [Team Member](https://haszno.com/hu/allasok/kulso/548811) – Basildon · **76**
@@ -4598,10 +4597,10 @@ Haszno Score: **76**/100
 
 ## Lancaster University (6)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Research Associate\: School and Community Connections Study\: Co-Design Lead](https://haszno.com/hu/allasok/kulso/552685) – Lancaster · remote · **72**
-- [Post Award Administrator](https://haszno.com/hu/allasok/kulso/549731) – Lancaster · **74**
+- [Post Award Administrator](https://haszno.com/hu/allasok/kulso/549731) – Lancaster · **72**
 - [Digital Media Engineers](https://haszno.com/hu/allasok/kulso/545799) – Lancaster · remote · **76**
 - [Admissions Operations Officer](https://haszno.com/hu/allasok/kulso/545582) – Lancaster · **78**
 - [Administrator - Student Mental Health Service](https://haszno.com/hu/allasok/kulso/545578) – Lancaster · **72**
@@ -4747,9 +4746,9 @@ Haszno Score: **78**/100
 
 ## Lincolnshire County Council (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Family Help Workers](https://haszno.com/hu/allasok/kulso/549325) – Grantham · **71**
+- [Family Help Workers](https://haszno.com/hu/allasok/kulso/549325) – Grantham · **69**
 
 ## LINKIN LTD T/A Sheridan Parker (2)
 
@@ -4929,37 +4928,37 @@ Haszno Score: **79**/100
 - [Part-time Domestic Cleaner](https://haszno.com/hu/allasok/kulso/552684) – Dundee · **76**
 - [Flexible Cleaner](https://haszno.com/hu/allasok/kulso/552677) – Stoke-on-Trent · **78**
 - [Part-time House Cleaner](https://haszno.com/hu/allasok/kulso/552674) – Cottingham · **80**
-- [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/549894) – Solihull · **86**
-- [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/549893) – Nuneaton · **80**
-- [Local Cleaner](https://haszno.com/hu/allasok/kulso/549892) – Penzance · **82**
-- [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/549891) – Ramsgate · **80**
-- [Cleaner](https://haszno.com/hu/allasok/kulso/549890) – Clevedon · **80**
-- [Part-time Cleaner](https://haszno.com/hu/allasok/kulso/549889) – Worthing · **80**
-- [Local Cleaner](https://haszno.com/hu/allasok/kulso/549888) – Amersham · **80**
-- [Local Cleaner](https://haszno.com/hu/allasok/kulso/549887) – Southampton · **86**
-- [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/549886) – Chesterfield · **84**
-- [Part-time House Cleaner](https://haszno.com/hu/allasok/kulso/549885) – Whitby · **82**
-- [Cleaners](https://haszno.com/hu/allasok/kulso/549884) – Manchester · **80**
-- [Part-time Domestic Cleaner](https://haszno.com/hu/allasok/kulso/549883) – Bognor Regis · **78**
-- [Part-time Cleaner](https://haszno.com/hu/allasok/kulso/549882) – London · **82**
-- [Local Cleaner](https://haszno.com/hu/allasok/kulso/549881) – Yateley · **78**
-- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/549880) – Melksham · **80**
-- [Part-time Domestic Cleaner](https://haszno.com/hu/allasok/kulso/549879) – Calne · **78**
-- [Cleaner - Part-time - Scarborough, North Yorkshire](https://haszno.com/hu/allasok/kulso/549754) – Scarborough · **78**
-- [Part-time Cleaner](https://haszno.com/hu/allasok/kulso/549753) – Bristol · **78**
-- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/549752) – Atherstone · **86**
-- [House Cleaner](https://haszno.com/hu/allasok/kulso/549751) – Leicester · **78**
-- [House Cleaners](https://haszno.com/hu/allasok/kulso/549750) – Frimley · **80**
-- [Part-time Cleaner](https://haszno.com/hu/allasok/kulso/549749) – Kenilworth · **78**
-- [Domestic Cleaner](https://haszno.com/hu/allasok/kulso/549748) – Kingston Upon Thames · **78**
-- [Part-time House Cleaner](https://haszno.com/hu/allasok/kulso/549747) – Bedworth · **82**
-- [House Cleaner](https://haszno.com/hu/allasok/kulso/549746) – Gravesend · **78**
-- [Cleaners](https://haszno.com/hu/allasok/kulso/549745) – London · **80**
-- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/549744) – Corsham · **82**
-- [Cleaner - Part-time - Chiswick, Greater London](https://haszno.com/hu/allasok/kulso/549743) – London · **80**
-- [Cleaner](https://haszno.com/hu/allasok/kulso/549742) – Sandhurst · **80**
-- [Part-time Domestic Cleaner](https://haszno.com/hu/allasok/kulso/549741) – Selsey · **82**
-- [House Cleaner](https://haszno.com/hu/allasok/kulso/549740) – Leominster · **78**
+- [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/549894) – Solihull · **84**
+- [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/549893) – Nuneaton · **78**
+- [Local Cleaner](https://haszno.com/hu/allasok/kulso/549892) – Penzance · **80**
+- [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/549891) – Ramsgate · **78**
+- [Cleaner](https://haszno.com/hu/allasok/kulso/549890) – Clevedon · **78**
+- [Part-time Cleaner](https://haszno.com/hu/allasok/kulso/549889) – Worthing · **78**
+- [Local Cleaner](https://haszno.com/hu/allasok/kulso/549888) – Amersham · **78**
+- [Local Cleaner](https://haszno.com/hu/allasok/kulso/549887) – Southampton · **84**
+- [Part-time Cleaners](https://haszno.com/hu/allasok/kulso/549886) – Chesterfield · **82**
+- [Part-time House Cleaner](https://haszno.com/hu/allasok/kulso/549885) – Whitby · **80**
+- [Cleaners](https://haszno.com/hu/allasok/kulso/549884) – Manchester · **78**
+- [Part-time Domestic Cleaner](https://haszno.com/hu/allasok/kulso/549883) – Bognor Regis · **76**
+- [Part-time Cleaner](https://haszno.com/hu/allasok/kulso/549882) – London · **80**
+- [Local Cleaner](https://haszno.com/hu/allasok/kulso/549881) – Yateley · **76**
+- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/549880) – Melksham · **78**
+- [Part-time Domestic Cleaner](https://haszno.com/hu/allasok/kulso/549879) – Calne · **76**
+- [Cleaner - Part-time - Scarborough, North Yorkshire](https://haszno.com/hu/allasok/kulso/549754) – Scarborough · **76**
+- [Part-time Cleaner](https://haszno.com/hu/allasok/kulso/549753) – Bristol · **76**
+- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/549752) – Atherstone · **84**
+- [House Cleaner](https://haszno.com/hu/allasok/kulso/549751) – Leicester · **76**
+- [House Cleaners](https://haszno.com/hu/allasok/kulso/549750) – Frimley · **78**
+- [Part-time Cleaner](https://haszno.com/hu/allasok/kulso/549749) – Kenilworth · **76**
+- [Domestic Cleaner](https://haszno.com/hu/allasok/kulso/549748) – Kingston Upon Thames · **76**
+- [Part-time House Cleaner](https://haszno.com/hu/allasok/kulso/549747) – Bedworth · **80**
+- [House Cleaner](https://haszno.com/hu/allasok/kulso/549746) – Gravesend · **76**
+- [Cleaners](https://haszno.com/hu/allasok/kulso/549745) – London · **78**
+- [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/549744) – Corsham · **80**
+- [Cleaner - Part-time - Chiswick, Greater London](https://haszno.com/hu/allasok/kulso/549743) – London · **78**
+- [Cleaner](https://haszno.com/hu/allasok/kulso/549742) – Sandhurst · **78**
+- [Part-time Domestic Cleaner](https://haszno.com/hu/allasok/kulso/549741) – Selsey · **80**
+- [House Cleaner](https://haszno.com/hu/allasok/kulso/549740) – Leominster · **76**
 - [House Cleaner](https://haszno.com/hu/allasok/kulso/546799) – Glastonbury · **80**
 - [Cleaner - Part-time - Saltash, Cornwall](https://haszno.com/hu/allasok/kulso/546796) – Saltash · **82**
 - [Cleaner Wanted](https://haszno.com/hu/allasok/kulso/546793) – Shepton Mallet · **78**
@@ -6033,11 +6032,11 @@ Haszno Score: **82**/100
 
 ## Oxford University Hospitals NHS Foundation Trust (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Orthotist Band 6](https://haszno.com/hu/allasok/kulso/552295) – Oxford · **72**
-- [Level 3 Healthcare Engineering Specialist Technician Apprentice](https://haszno.com/hu/allasok/kulso/549326) – Oxford · **74**
-- [Enhanced Practice Reporting Radiographer](https://haszno.com/hu/allasok/kulso/549324) – Oxford · **74**
+- [Level 3 Healthcare Engineering Specialist Technician Apprentice](https://haszno.com/hu/allasok/kulso/549326) – Oxford · **72**
+- [Enhanced Practice Reporting Radiographer](https://haszno.com/hu/allasok/kulso/549324) – Oxford · **72**
 - [Assistant Pathway Co-ordinator](https://haszno.com/hu/allasok/kulso/544674) – Oxford · **74**
 
 ## PA Consulting (1)
@@ -6615,7 +6614,7 @@ Haszno Score: **78**/100
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/553717) – Scunthorpe · **76**
 - [Admin Assistant - 19.25 hours per week](https://haszno.com/hu/allasok/kulso/552305) – Solihull · **78**
 - [Full time Night Care Assistant](https://haszno.com/hu/allasok/kulso/552303) – Boston · **78**
-- [Admin Assistant](https://haszno.com/hu/allasok/kulso/549323) – Sutton-in-Ashfield · **80**
+- [Admin Assistant](https://haszno.com/hu/allasok/kulso/549323) – Sutton-in-Ashfield · **78**
 - [Sleeper - Support Worker](https://haszno.com/hu/allasok/kulso/544671) – Loughborough · **78**
 - [Care Assistant - FT Time Days](https://haszno.com/hu/allasok/kulso/544670) – Lincoln · **80**
 

@@ -1,11 +1,14 @@
 # Kecskemét · Hungary – Magyarország
 
-46 open jobs · 34 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+49 open jobs · 34 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/669382) – Cabtec Kft. – Kecskemét · **83** · 🆕
+- [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Trenkwalder – Kecskemét · **77** · 🆕
+- [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Trenkwalder – Kecskemét · **77** · 🆕
 - [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Euronics Vorosko Kft. – Kecskemét · **83** · 🆕
 - [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Euronics Vorosko Kft. – Kecskemét · **83** · 🆕
 
@@ -29,16 +32,17 @@ Haszno Score: **85**/100
 
 ## Bardi Auto Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Értékesítő(Kecskemét)](https://haszno.com/hu/allasok/kulso/254372) – Kecskemét · **80**
+- [Értékesítő(Kecskemét)](https://haszno.com/hu/allasok/kulso/254372) – Kecskemét · **75**
 
-## Cabtec Kft. (2)
+## Cabtec Kft. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Operatív beszerző](https://haszno.com/hu/allasok/kulso/571948) – Kecskemét · **81**
-- [Kábelfeldolgozó](https://haszno.com/hu/allasok/kulso/499376) – Kecskemét · **74**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/669382) – Kecskemét · **83** · 🆕
+- [Operatív beszerző](https://haszno.com/hu/allasok/kulso/571948) – Kecskemét · **78**
+- [Kábelfeldolgozó](https://haszno.com/hu/allasok/kulso/499376) – Kecskemét · **81**
 
 ## D B Z Vill Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -48,9 +52,9 @@ Haszno Score: **78**/100
 
 ## Duvenbeck Immo Kft. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/450611) – Kecskemét · **81**
+- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/450611) – Kecskemét · **76**
 - [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/218915) – Kecskemét · **78**
 - [Termelési műszakvezető](https://haszno.com/hu/allasok/kulso/200232) – Kecskemét · **73**
 
@@ -81,9 +85,9 @@ Haszno Score: **69**/100
 
 ## Furge Diak Iskolaszövetkezet (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/450778) – Kecskemét · **78**
+- [Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/450778) – Kecskemét · **73**
 
 ## Fuyao Glass Eastern Europe Kft. (2)
 
@@ -169,9 +173,9 @@ Haszno Score: **76**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [PARTNER JELZÁLOGHITELEZÉSI SZAKÉRTŐ - KECSKEMÉT](https://haszno.com/hu/allasok/kulso/178423) – Kecskemét · **83**
+- [PARTNER JELZÁLOGHITELEZÉSI SZAKÉRTŐ - KECSKEMÉT](https://haszno.com/hu/allasok/kulso/178423) – Kecskemét · **78**
 
 ## Royal Traktor Zrt. (1)
 
@@ -187,9 +191,9 @@ Haszno Score: **80**/100
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **79**
+- [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **81**
 
 ## Szucs Pal (1)
 
@@ -197,10 +201,12 @@ Haszno Score: **65**/100
 
 - [Eladó (Kecskemét)](https://haszno.com/hu/allasok/kulso/484114) – Kecskemét · **65**
 
-## Trenkwalder (3)
+## Trenkwalder (5)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Kecskemét · **77** · 🆕
+- [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Kecskemét · **77** · 🆕
 - [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **77**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Kecskemét · **77**
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/499293) – Kecskemét · **70**

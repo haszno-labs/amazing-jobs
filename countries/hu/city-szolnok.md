@@ -1,6 +1,6 @@
 # Szolnok · Hungary – Magyarország
 
-30 open jobs · 24 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+30 open jobs · 24 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -96,10 +96,10 @@ Haszno Score: **77**/100
 
 ## Obsitos Clean Team Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/450762) – Szolnok · **76**
-- [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **76**
+- [Takarító](https://haszno.com/hu/allasok/kulso/450762) – Szolnok · **71**
+- [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **71**
 
 ## OTP Bank (1)
 
@@ -115,11 +115,11 @@ Haszno Score: **73**/100
 
 ## Stadler Magyarország Kft. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [QHSE vezető](https://haszno.com/hu/allasok/kulso/546215) – Szolnok · **78**
 - [Vasúti járműszerelő](https://haszno.com/hu/allasok/kulso/546209) – Szolnok · **78**
-- [Sales Projekt Manager](https://haszno.com/hu/allasok/kulso/292382) – Szolnok · **78**
+- [Sales Projekt Manager](https://haszno.com/hu/allasok/kulso/292382) – Szolnok · **73**
 
 ## Stadler Szolnok Kft. (2)
 
@@ -130,9 +130,9 @@ Haszno Score: **81**/100
 
 ## Szollak Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Jogi ügyintéző](https://haszno.com/hu/allasok/kulso/324374) – Szolnok · **75**
+- [Jogi ügyintéző](https://haszno.com/hu/allasok/kulso/324374) – Szolnok · **70**
 
 ## Szolnok Megyei Jogu Varos Onkormanyzata (1)
 

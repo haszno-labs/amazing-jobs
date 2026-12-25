@@ -25,9 +25,9 @@ Haszno Score: **84**/100
 
 ## Ecopro Bm Hungary Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **85**/100
 
-- [Koreai-Magyar tolmács](https://haszno.com/hu/allasok/kulso/515940) – Debrecen · **80**
+- [Koreai-Magyar tolmács](https://haszno.com/hu/allasok/kulso/515940) – Debrecen · **85**
 
 ## foodora (2)
 
@@ -98,9 +98,9 @@ Haszno Score: **78**/100
 
 ## Sanofi (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Global Translation Manager](https://haszno.com/hu/allasok/kulso/93692) – Budapest · **66**
+- [Global Translation Manager](https://haszno.com/hu/allasok/kulso/93692) – Budapest · **61**
 
 ## SME Careers (1)
 

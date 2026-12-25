@@ -65,9 +65,9 @@ Haszno Score: **73**/100
 
 ## E Hungary Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/572087) – Szeged · **83**
+- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/572087) – Szeged · **78**
 
 ## Furge Diak Iskolaszövetkezet (1)
 
@@ -101,9 +101,9 @@ Haszno Score: **73**/100
 
 ## Lpp Hungary Kft. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **85**
+- [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **80**
 - [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **83**
 
 ## Magyarországi Kis- és Középvállalkozások Egyesülete (1)
@@ -190,9 +190,9 @@ Haszno Score: **78**/100
 
 ## Rackhost Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Képzés és Fejlesztési (L&amp;D) Koordinátor](https://haszno.com/hu/allasok/kulso/178491) – Szeged · **75**
+- [Képzés és Fejlesztési (L&amp;D) Koordinátor](https://haszno.com/hu/allasok/kulso/178491) – Szeged · **70**
 
 ## Rheinmetall (1)
 
@@ -226,9 +226,9 @@ Haszno Score: **73**/100
 
 ## Szeged Megyei Jogu Varos Polgarmesteri Hivatala (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **83**
+- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **78**
 - [Szent-Györgyi Albert Agóra - igazgató](https://haszno.com/hu/allasok/kulso/484059) – Szeged · **76**
 
 ## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)

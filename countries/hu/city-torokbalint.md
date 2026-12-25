@@ -30,9 +30,9 @@ Haszno Score: **78**/100
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Marketing adminisztrátor - diákmunka](https://haszno.com/hu/allasok/kulso/572031) – Törökbálint · **85**
+- [Marketing adminisztrátor - diákmunka](https://haszno.com/hu/allasok/kulso/572031) – Törökbálint · **80**
 - [Marketing adminisztrátor](https://haszno.com/hu/allasok/kulso/565140) – Törökbálint · **78**
 
 ## Pest Varmegyei és Erdi Kereskedelmi és Iparkamara (1)
@@ -65,13 +65,13 @@ Haszno Score: **78**/100
 
 ## Yettel Hungary (9)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [People &amp; Organizational Transformation Senior Expert](https://haszno.com/hu/allasok/kulso/660396) – Törökbálint · **76**
 - [Senior Segment Manager](https://haszno.com/hu/allasok/kulso/657114) – Törökbálint · **78**
 - [Customer Value Management Group Manager](https://haszno.com/hu/allasok/kulso/587241) – Törökbálint · **80**
 - [TV Product Development Manager](https://haszno.com/hu/allasok/kulso/587238) – Törökbálint · **76**
-- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/572012) – Törökbálint · **77**
+- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/572012) – Törökbálint · **72**
 - [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/490981) – Törökbálint · **75**
 - [Senior Paid Media Analyst](https://haszno.com/hu/allasok/kulso/475832) – Törökbálint · **75**
 - [Data Scientist Expert](https://haszno.com/hu/allasok/kulso/475797) – Törökbálint · **75**

@@ -61,18 +61,18 @@ Haszno Score: **70**/100
 
 ## Denso Gyártó Magyarország Korlátolt Felelősségű Társaság (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **78**
+- [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **73**
 
 ## Emerson Process Management Mo Kft. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **83** · 🆕
 - [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **83**
 - [Senior Project Scheduler](https://haszno.com/hu/allasok/kulso/507704) – Székesfehérvár · **78**
-- [Raktáros](https://haszno.com/hu/allasok/kulso/170968) – Székesfehérvár · **78**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/170968) – Székesfehérvár · **73**
 
 ## Fabian Kft. (1)
 
@@ -119,9 +119,9 @@ Haszno Score: **74**/100
 
 ## Howmet Kofem Kft. Kerektermekgyar (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/450680) – Székesfehérvár · **73**
+- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/450680) – Székesfehérvár · **68**
 
 ## Howmet Kofem Kft. Shared Services (3)
 
@@ -157,9 +157,9 @@ Haszno Score: **88**/100
 
 ## Kfc (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Éttermi munkatárs - Székesfehérvár](https://haszno.com/hu/allasok/kulso/442295) – Székesfehérvár · **70**
+- [Éttermi munkatárs - Székesfehérvár](https://haszno.com/hu/allasok/kulso/442295) – Székesfehérvár · **75**
 
 ## Ki Takarit Kft. (1)
 
@@ -259,9 +259,9 @@ Haszno Score: **73**/100
 
 ## Raiffeisen Bank Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/546156) – Székesfehérvár · **88**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/546156) – Székesfehérvár · **83**
 - [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/129051) – Székesfehérvár · **74**
 
 ## Rapko Door Kft. (1)

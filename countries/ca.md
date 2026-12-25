@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-331 open jobs · 186 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
+331 open jobs · 186 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Altra\: Sales Coordinator (Canada)](https://haszno.com/hu/allasok/kulso/666376) – Altra – Canada · **70** · 🆕
 - [Power BI Architect](https://haszno.com/hu/allasok/kulso/666468) – Tiger Analytics – Canada · **70** · 🆕
@@ -30,7 +30,6 @@
 - [(Canada) Learning Designer](https://haszno.com/hu/allasok/kulso/661514) – PointClickCare – Canada · remote · **78** · 🆕
 - [Commercial Counsel](https://haszno.com/hu/allasok/kulso/656863) – D2L – Canada · remote · **80** · 🆕
 - [Commercial Contracts Specialist](https://haszno.com/hu/allasok/kulso/656868) – D2L – Canada · remote · **80** · 🆕
-- [Global Sales Productivity Lead](https://haszno.com/hu/allasok/kulso/652664) – Dropbox – Canada · **77** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -318,7 +317,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Global Sales Productivity Lead](https://haszno.com/hu/allasok/kulso/652664) – Canada · **77** · 🆕
+- [Global Sales Productivity Lead](https://haszno.com/hu/allasok/kulso/652664) – Canada · **77**
 - [Customer Success Business Operations Manager](https://haszno.com/hu/allasok/kulso/602942) – Canada · **77**
 
 ## Ecofor Consulting Ltd. BC (1)

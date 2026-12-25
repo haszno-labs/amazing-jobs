@@ -1,8 +1,12 @@
 # Komárom · Hungary – Magyarország
 
-16 open jobs · 8 companies · Haszno Score 79/100
+17 open jobs · 9 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Kfc – Komárom · **77** · 🆕
 
 ## Civil Zrt. (1)
 
@@ -28,6 +32,12 @@ Haszno Score: **68**/100
 
 - [Könyvelő - Tatabánya](https://haszno.com/hu/allasok/kulso/490953) – Komárom · **68**
 
+## Kfc (1)
+
+Haszno Score: **77**/100
+
+- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Komárom · **77** · 🆕
+
 ## Menton Jobs Kft. (2)
 
 Haszno Score: **83**/100
@@ -37,9 +47,9 @@ Haszno Score: **83**/100
 
 ## Pannon Work Iskolaszövetkezet (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/450660) – Komárom · **78**
+- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/450660) – Komárom · **73**
 
 ## Profession Hu Kft. (1)
 

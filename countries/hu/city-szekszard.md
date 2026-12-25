@@ -1,6 +1,6 @@
 # Szekszárd · Hungary – Magyarország
 
-18 open jobs · 16 companies · Haszno Score 78/100
+18 open jobs · 16 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **78**/100
 
 ## Cabtec Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/491013) – Szekszárd · **74**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/491013) – Szekszárd · **76**
 
 ## Interspar (1)
 
@@ -60,10 +60,10 @@ Haszno Score: **85**/100
 
 ## Mbh Bank Nyrt. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Mikro- és kisvállalati specialista - Szekszárd](https://haszno.com/hu/allasok/kulso/341225) – Szekszárd · **75**
-- [Jelzálog tanácsadó - Szekszárd, Arany fiók](https://haszno.com/hu/allasok/kulso/171086) – Szekszárd · **75**
+- [Jelzálog tanácsadó - Szekszárd, Arany fiók](https://haszno.com/hu/allasok/kulso/171086) – Szekszárd · **70**
 
 ## Mikro Roll Kft. (1)
 

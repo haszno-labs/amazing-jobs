@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-3,718 open jobs · 1,828 companies · Haszno Score 73/100 · 🆕 398 new in 24 h
+3,720 open jobs · 1,828 companies · Haszno Score 73/100 · 🆕 364 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -158,8 +158,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/652663) – United States · **73** · 🆕
-- [Head of Content Partnerships and Premium Supply](https://haszno.com/hu/allasok/kulso/652655) – United States · **73** · 🆕
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/652663) – United States · **73**
+- [Head of Content Partnerships and Premium Supply](https://haszno.com/hu/allasok/kulso/652655) – United States · **73**
 
 ## Remedy (1)
 
@@ -507,7 +507,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Sr. Manager, Core Operations](https://haszno.com/hu/allasok/kulso/652684) – United States · **77** · 🆕
+- [Sr. Manager, Core Operations](https://haszno.com/hu/allasok/kulso/652684) – United States · **77**
 - [Specialist Seller, Smart Trailers (Enterprise Core)](https://haszno.com/hu/allasok/kulso/622443) – United States · **77**
 - [Account Executive, Commercial ( West)](https://haszno.com/hu/allasok/kulso/491958) – United States · remote · **73**
 - [Core Enterprise Account Executive Midwest](https://haszno.com/hu/allasok/kulso/460626) – United States · **70**
@@ -1189,7 +1189,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/652685) – United States · **70** · 🆕
+- [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/652685) – United States · **70**
 
 ## St. Jude Children's Research Hospital (1)
 
@@ -1344,8 +1344,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **82**/100
 
-- [Account Executive Product - Fraud &amp; Risk](https://haszno.com/hu/allasok/kulso/656887) – United States · remote · **82** · 🆕
-- [Account Executive, Product Sales (Terminal), Enterprise](https://haszno.com/hu/allasok/kulso/656885) – United States · remote · **82** · 🆕
+- [Account Executive Product - Fraud &amp; Risk](https://haszno.com/hu/allasok/kulso/656887) – United States · remote · **82**
+- [Account Executive, Product Sales (Terminal), Enterprise](https://haszno.com/hu/allasok/kulso/656885) – United States · remote · **82**
 
 ## Stryker (1)
 
@@ -1457,9 +1457,9 @@ Haszno Score: **65**/100
 
 ## Sword Health (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [PhD/PsyD - Mental Health Specialist](https://haszno.com/hu/allasok/kulso/464786) – United States · **71**
+- [PhD/PsyD - Mental Health Specialist](https://haszno.com/hu/allasok/kulso/464786) – United States · **68**
 
 ## Syllo (1)
 
@@ -1620,7 +1620,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [INFORMATION SECURITY &amp; COMPLIANCE LEAD (Wayne, PA, US, 19087)](https://haszno.com/hu/allasok/kulso/652639) – United States · **80** · 🆕
+- [INFORMATION SECURITY &amp; COMPLIANCE LEAD (Wayne, PA, US, 19087)](https://haszno.com/hu/allasok/kulso/652639) – United States · **80**
 - [STAFF R&amp;D/PRODUCT DVL ENGINEER SIGNAL INTEGRITY (MIDDLETOWN, PA, US, 17057)](https://haszno.com/hu/allasok/kulso/602803) – United States · **70**
 - [STAFF R&amp;D/PRODUCT DVL ENGINEER - Remote (Harrisburg, PA, US, 17025)](https://haszno.com/hu/allasok/kulso/598502) – United States · **80**
 - [Technical Problem Solver Expert - Red X](https://haszno.com/hu/allasok/kulso/455868) – United States · remote · **76**
@@ -3070,8 +3070,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Growth Marketing Specialist (100% Remote - Chicago Area Preferred)](https://haszno.com/hu/allasok/kulso/656890) – United States · remote · **76** · 🆕
-- [Performance Marketing Specialist (100% Remote - Chicago Area Preferred)](https://haszno.com/hu/allasok/kulso/656884) – United States · remote · **76** · 🆕
+- [Growth Marketing Specialist (100% Remote - Chicago Area Preferred)](https://haszno.com/hu/allasok/kulso/656890) – United States · remote · **76**
+- [Performance Marketing Specialist (100% Remote - Chicago Area Preferred)](https://haszno.com/hu/allasok/kulso/656884) – United States · remote · **76**
 
 ## Windham Brannon (1)
 
@@ -3083,7 +3083,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Spring 2027 Part Time Intern](https://haszno.com/hu/allasok/kulso/652643) – United States · **70** · 🆕
+- [Spring 2027 Part Time Intern](https://haszno.com/hu/allasok/kulso/652643) – United States · **70**
 
 ## Wipfli (1)
 

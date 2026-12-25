@@ -1,13 +1,12 @@
 # Greece – Görögország
 
-12 open jobs · 9 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+12 open jobs · 9 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Netcompany – Thessaloniki, Central Macedonia, Greece · **78** · 🆕
-- [Dissertation Supervisors \| Επόπτες Πτυχιακών και Διπλωματικών Εργασιών](https://haszno.com/hu/allasok/kulso/652650) – Μητροπολιτικό Κολλέγιο – Greece · **70** · 🆕
 
 ## 3Y Health (1)
 
@@ -64,4 +63,4 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Dissertation Supervisors \| Επόπτες Πτυχιακών και Διπλωματικών Εργασιών](https://haszno.com/hu/allasok/kulso/652650) – Greece · **70** · 🆕
+- [Dissertation Supervisors \| Επόπτες Πτυχιακών και Διπλωματικών Εργασιών](https://haszno.com/hu/allasok/kulso/652650) – Greece · **70**

@@ -1,14 +1,18 @@
 # Vecsés · Hungary – Magyarország
 
-25 open jobs · 17 companies · Haszno Score 77/100
+26 open jobs · 18 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Novotransz Kft. – Vecsés · **78** · 🆕
+
 ## Airmax Cargo Budapest Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **73**
+- [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **78**
 
 ## BMW Group (1)
 
@@ -60,9 +64,9 @@ Haszno Score: **76**/100
 
 ## Kfc (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Éttermi munkatárs - Vecsés Market Central](https://haszno.com/hu/allasok/kulso/442390) – Vecsés · **70**
+- [Éttermi munkatárs - Vecsés Market Central](https://haszno.com/hu/allasok/kulso/442390) – Vecsés · **75**
 
 ## Lidl (1)
 
@@ -72,9 +76,9 @@ Haszno Score: **84**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Gyorséttermi munkatárs - Vecsés, Market Central - Diákmunka](https://haszno.com/hu/allasok/kulso/450793) – Vecsés · **78**
+- [Gyorséttermi munkatárs - Vecsés, Market Central - Diákmunka](https://haszno.com/hu/allasok/kulso/450793) – Vecsés · **73**
 
 ## Menzies Aviation Hungary Kft. (1)
 
@@ -93,6 +97,12 @@ Haszno Score: **73**/100
 Haszno Score: **87**/100
 
 - [Légi szállítmányozási gyakornok](https://haszno.com/hu/allasok/kulso/371034) – Vecsés · **87**
+
+## Novotransz Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **78** · 🆕
 
 ## Prohuman Zrt. (1)
 

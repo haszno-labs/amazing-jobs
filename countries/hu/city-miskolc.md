@@ -1,11 +1,14 @@
 # Miskolc · Hungary – Magyarország
 
-68 open jobs · 32 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
+71 open jobs · 33 companies · Haszno Score 80/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
+- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
+- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
 - [Termékazonosító és nyomon követő rendszer /T&amp;T / technikus](https://haszno.com/hu/allasok/kulso/660495) – Continental Dohanyipari Zrt. – Miskolc · **83** · 🆕
 
 ## Alarm Elektronika Biztonsagtechnikai Tervezo és Telepito Kft. (1)
@@ -110,6 +113,14 @@ Haszno Score: **53**/100
 
 - [Vagyonőr Miskolc Plaza](https://haszno.com/hu/allasok/kulso/471150) – Miskolc · **53**
 
+## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (3)
+
+Haszno Score: **81**/100
+
+- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **81** · 🆕
+- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **81** · 🆕
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **81** · 🆕
+
 ## Hell Energy Magyarország Kft. (1)
 
 Haszno Score: **83**/100
@@ -164,9 +175,9 @@ Haszno Score: **78**/100
 
 ## Nivokerites Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Miskolc értékesítő](https://haszno.com/hu/allasok/kulso/450666) – Miskolc · **73**
+- [Miskolc értékesítő](https://haszno.com/hu/allasok/kulso/450666) – Miskolc · **68**
 
 ## Pepco Hungary Kft. (1)
 
@@ -213,10 +224,10 @@ Haszno Score: **73**/100
 
 ## Trenkwalder (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **70**
-- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450687) – Miskolc · **70**
+- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450687) – Miskolc · **65**
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 

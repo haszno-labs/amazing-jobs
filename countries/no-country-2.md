@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-4,302 open jobs · 2,273 companies · Haszno Score 71/100 · 🆕 102 new in 24 h
+4,302 open jobs · 2,273 companies · Haszno Score 71/100 · 🆕 101 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -84,10 +84,10 @@ Haszno Score: **65**/100
 
 ## One World Global Services (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Spanish Graveyard OPI Interpreters](https://haszno.com/hu/allasok/kulso/666371) – Guatemala · **77** · 🆕
-- [Guatemala\: English - Spanish Interpreter](https://haszno.com/hu/allasok/kulso/500741) – Guatemala · **72**
+- [Guatemala\: English - Spanish Interpreter](https://haszno.com/hu/allasok/kulso/500741) – Guatemala · **70**
 
 ## OneDigital (1)
 
@@ -392,7 +392,7 @@ Haszno Score: **74**/100
 
 - [Director, Business Value Consulting](https://haszno.com/hu/allasok/kulso/513348) – United States · **75**
 - [Regional Sales Manager- Public Sector](https://haszno.com/hu/allasok/kulso/509092) – Switzerland · **75**
-- [Customer Success Architect](https://haszno.com/hu/allasok/kulso/500758) – United Kingdom · **75**
+- [Customer Success Architect](https://haszno.com/hu/allasok/kulso/500758) – United Kingdom · **73**
 - [Domain Consultant SecOps Transformation](https://haszno.com/hu/allasok/kulso/496588) – Spain · **73**
 - [Principal Consultant, AI Assessments, Proactive Services (Unit 42) - Remote](https://haszno.com/hu/allasok/kulso/496483) – Canada · **73**
 - [Regional Sales Manager - Albania &amp; Kosovo](https://haszno.com/hu/allasok/kulso/492407) – Albania, Kosovo · **73**
@@ -620,9 +620,9 @@ Haszno Score: **68**/100
 
 ## People First Consult (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Chief Supply Chain Officer (CSCO)](https://haszno.com/hu/allasok/kulso/500755) – Ethiopia · **65**
+- [Chief Supply Chain Officer (CSCO)](https://haszno.com/hu/allasok/kulso/500755) – Ethiopia · **63**
 
 ## PeopleGrove (1)
 
@@ -896,14 +896,14 @@ Haszno Score: **66**/100
 
 ## Power Digital Marketing (10)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Lifecycle Marketing Account Director](https://haszno.com/hu/allasok/kulso/652670) – Argentina, Brazil, Chile, Costa Rica, Ecuador, Honduras, Mexico, Nicaragua, Peru · **77** · 🆕
+- [Lifecycle Marketing Account Director](https://haszno.com/hu/allasok/kulso/652670) – Argentina, Brazil, Chile, Costa Rica, Ecuador, Honduras, Mexico, Nicaragua, Peru · **77**
 - [Design Content Producer, Healthcare](https://haszno.com/hu/allasok/kulso/643375) – Argentina, Brazil, Chile, Costa Rica, Ecuador, Honduras, Mexico, Nicaragua, Peru · **77**
 - [Content Producer](https://haszno.com/hu/allasok/kulso/622522) – Argentina, Brazil, Chile, Costa Rica, Ecuador, Honduras, Mexico, Nicaragua, Peru · **77**
 - [Programmatic Media Strategist](https://haszno.com/hu/allasok/kulso/504951) – Brazil · **72**
 - [Paid Advertising Strategist](https://haszno.com/hu/allasok/kulso/500773) – Argentina · **70**
-- [Programmatic Senior Media Manager, Healthcare](https://haszno.com/hu/allasok/kulso/500752) – Argentina, Brazil, Mexico · **72**
+- [Programmatic Senior Media Manager, Healthcare](https://haszno.com/hu/allasok/kulso/500752) – Argentina, Brazil, Mexico · **70**
 - [Email Strategist](https://haszno.com/hu/allasok/kulso/496598) – Brazil · **70**
 - [Email Strategist](https://haszno.com/hu/allasok/kulso/496481) – Mexico · **70**
 - [Email Strategist](https://haszno.com/hu/allasok/kulso/492523) – Argentina · **70**
@@ -2200,9 +2200,9 @@ Haszno Score: **63**/100
 
 ## SailPoint (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Data Platform Engineer](https://haszno.com/hu/allasok/kulso/500756) – United States · **68**
+- [Data Platform Engineer](https://haszno.com/hu/allasok/kulso/500756) – United States · **66**
 - [RVP, Public Sector Sales](https://haszno.com/hu/allasok/kulso/496500) – United Kingdom · **66**
 
 ## Saks OFF 5TH (1)
@@ -2289,9 +2289,9 @@ Haszno Score: **63**/100
 
 ## Sana (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [BI Consultant (m/w/d) Power BI &amp; Data Warehouse](https://haszno.com/hu/allasok/kulso/500760) – Germany · **70**
+- [BI Consultant (m/w/d) Power BI &amp; Data Warehouse](https://haszno.com/hu/allasok/kulso/500760) – Germany · **68**
 
 ## Sanofi (1)
 
@@ -3325,10 +3325,10 @@ Haszno Score: **76**/100
 
 ## Stryker (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/500780) – Canada · **66**
-- [IP Manager](https://haszno.com/hu/allasok/kulso/500759) – United States · **68**
+- [IP Manager](https://haszno.com/hu/allasok/kulso/500759) – United States · **66**
 - [Senior Executive Administrative Assistant](https://haszno.com/hu/allasok/kulso/496589) – United States · **66**
 
 ## Studio Wildcard (1)
@@ -3522,8 +3522,8 @@ Haszno Score: **83**/100
 - [Site Contracts Lead, FSP APAC](https://haszno.com/hu/allasok/kulso/513182) – China, Malaysia · **83**
 - [Site Identification Specialist](https://haszno.com/hu/allasok/kulso/509095) – Australia, New Zealand · **83**
 - [Contracts Coordinator](https://haszno.com/hu/allasok/kulso/504985) – Greece · **83**
-- [SSU &amp; Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or](https://haszno.com/hu/allasok/kulso/500737) – Serbia · **83**
-- [Sr CRA Romania (home based)](https://haszno.com/hu/allasok/kulso/500736) – Romania · **83**
+- [SSU &amp; Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or](https://haszno.com/hu/allasok/kulso/500737) – Serbia · **81**
+- [Sr CRA Romania (home based)](https://haszno.com/hu/allasok/kulso/500736) – Romania · **81**
 
 ## Syneron Candela (1)
 
@@ -4446,7 +4446,7 @@ Haszno Score: **72**/100
 - [Presales Engineer (German speaker)](https://haszno.com/hu/allasok/kulso/622496) – Ireland, Spain, United Kingdom · **77**
 - [Presales Architect](https://haszno.com/hu/allasok/kulso/513267) – Singapore · **72**
 - [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/509107) – Spain · **72**
-- [Sr Architect, Machine Learning – Identity, Fraud &amp; Risk](https://haszno.com/hu/allasok/kulso/500754) – United States · **72**
+- [Sr Architect, Machine Learning – Identity, Fraud &amp; Risk](https://haszno.com/hu/allasok/kulso/500754) – United States · **70**
 - [Strategic Account Executive 3 - ISV](https://haszno.com/hu/allasok/kulso/492392) – United States · **70**
 - [Staff Product Designer](https://haszno.com/hu/allasok/kulso/477233) – United States · **70**
 
@@ -4550,9 +4550,9 @@ Haszno Score: **70**/100
 
 ## UnitedLex (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Contracts Analyst - US Contracts Management](https://haszno.com/hu/allasok/kulso/500761) – United States · **68**
+- [Contracts Analyst - US Contracts Management](https://haszno.com/hu/allasok/kulso/500761) – United States · **66**
 
 ## unitex GmbH (2)
 
@@ -5079,7 +5079,7 @@ Haszno Score: **70**/100
 - [Russian Language \| Labor &amp; Payroll HR Compliance Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/500822) – Serbia · **70**
 - [French Language \| Legal Subject Matter Expert (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/500813) – Switzerland · **70**
 - [AI Evaluator - Musicologists, Music Theorists, Research (3-7 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/500778) – Pakistan · **70**
-- [Japanese Language, Labor &amp; Payroll HR Compliance Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/500762) – Malaysia · **72**
+- [Japanese Language, Labor &amp; Payroll HR Compliance Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/500762) – Malaysia · **70**
 - [Chinese Language \| Legal Subject Matter Expert (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/496630) – China · **70**
 - [Indonesian Language \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/496517) – Indonesia · **70**
 - [Russian Language \| Labor &amp; Payroll HR Compliance Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/496491) – Kazakhstan · **70**
@@ -5580,10 +5580,10 @@ Haszno Score: **76**/100
 
 ## Zaden Technologies (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Systems Modeling Engineer (SysML)](https://haszno.com/hu/allasok/kulso/517254) – United States · **68**
-- [Simulation and Optimization Engineer](https://haszno.com/hu/allasok/kulso/500746) – United States · **68**
+- [Simulation and Optimization Engineer](https://haszno.com/hu/allasok/kulso/500746) – United States · **66**
 
 ## ZAUBAR (2)
 

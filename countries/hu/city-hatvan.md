@@ -72,9 +72,9 @@ Haszno Score: **83**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Toborzó](https://haszno.com/hu/allasok/kulso/178489) – Hatvan · **83**
+- [Toborzó](https://haszno.com/hu/allasok/kulso/178489) – Hatvan · **78**
 
 ## wherewework Jobs (1)
 

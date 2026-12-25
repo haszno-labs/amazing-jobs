@@ -6,9 +6,9 @@
 
 ## Apex Tool Group Hungaria Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/349551) – Győr · **78**
+- [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/349551) – Győr · **73**
 - [Junior Product Manager (Weller)](https://haszno.com/hu/allasok/kulso/316031) – Győr · **73**
 
 ## Arrabona Burger Kft. (1)
@@ -25,9 +25,9 @@ Haszno Score: **69**/100
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/226423) – Győr · **70**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/226423) – Győr · **75**
 
 ## Bardi Auto Zrt. (2)
 
@@ -57,10 +57,10 @@ Haszno Score: **70**/100
 
 ## Borondy Zsuzsanna Erzsebet (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **73**
-- [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Győr · **73**
+- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **68**
+- [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Győr · **68**
 
 ## Dana Hungary Gyártó Kft. Pt (1)
 
@@ -70,9 +70,9 @@ Haszno Score: **73**/100
 
 ## Dana Limited (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Digital/SEO/SEA &amp; AI Specialist - EU](https://haszno.com/hu/allasok/kulso/341116) – Győr · **75**
+- [Digital/SEO/SEA &amp; AI Specialist - EU](https://haszno.com/hu/allasok/kulso/341116) – Győr · **70**
 
 ## Deutsche Bahn (1)
 
@@ -167,9 +167,9 @@ Haszno Score: **78**/100
 
 ## Kfc (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Éttermi munkatárs - Győr](https://haszno.com/hu/allasok/kulso/442309) – Győr · **70**
+- [Éttermi munkatárs - Győr](https://haszno.com/hu/allasok/kulso/442309) – Győr · **75**
 
 ## Kodano Kft. (1)
 

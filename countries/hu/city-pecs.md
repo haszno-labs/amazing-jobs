@@ -1,13 +1,14 @@
 # Pécs · Hungary – Magyarország
 
-44 open jobs · 33 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+46 open jobs · 35 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Lpp Hungary Kft. – Pécs · **85** · 🆕
 - [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Raiffeisen Bank Zrt. – Pécs · **88** · 🆕
+- [Vagyonvédelmi diszpécser](https://haszno.com/hu/allasok/kulso/669336) – Multi Alarm Zrt. – Pécs · **78** · 🆕
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 
@@ -120,6 +121,18 @@ Haszno Score: **88**/100
 
 - [Felülvizsgálati és ellenőrzési referens (Pécs)](https://haszno.com/hu/allasok/kulso/650715) – Pécs · **88**
 
+## Mossbau Építőipari Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/467448) – Pécs · **78**
+
+## Multi Alarm Zrt. (1)
+
+Haszno Score: **78**/100
+
+- [Vagyonvédelmi diszpécser](https://haszno.com/hu/allasok/kulso/669336) – Pécs · **78** · 🆕
+
 ## Novochem Agro Kft. (1)
 
 Haszno Score: **75**/100
@@ -166,9 +179,9 @@ Haszno Score: **88**/100
 
 ## Schneider Autohaz Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Vevőszolgálati vezető - Mazda, Volvo](https://haszno.com/hu/allasok/kulso/93727) – Pécs · **72**
+- [Vevőszolgálati vezető - Mazda, Volvo](https://haszno.com/hu/allasok/kulso/93727) – Pécs · **67**
 
 ## Seiren Hungary Kft. (1)
 
@@ -208,9 +221,9 @@ Haszno Score: **78**/100
 
 ## Tundental Fogaszati Bt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Fogorvos](https://haszno.com/hu/allasok/kulso/450650) – Pécs · **73**
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/450650) – Pécs · **68**
 
 ## Veolia (1)
 

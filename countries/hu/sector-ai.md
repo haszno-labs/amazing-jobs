@@ -216,9 +216,9 @@ Haszno Score: **65**/100
 
 ## Vat Vakuumventile AG (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/450702) – Hungary · **70**
+- [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/450702) – Hungary · **65**
 
 ## Veeva Systems (1)
 

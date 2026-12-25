@@ -85,9 +85,9 @@ Haszno Score: **75**/100
 
 ## Elmu Halozati Eloszto Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Létesítés támogató munkatárs (Dél-Pest)](https://haszno.com/hu/allasok/kulso/450604) – Budapest · **81**
+- [Létesítés támogató munkatárs (Dél-Pest)](https://haszno.com/hu/allasok/kulso/450604) – Budapest · **76**
 
 ## Festo (1)
 
@@ -109,9 +109,9 @@ Haszno Score: **88**/100
 
 ## Garazs Varazs Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Budapest · **78**
+- [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Budapest · **73**
 
 ## Green Shield Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -127,9 +127,9 @@ Haszno Score: **53**/100
 
 ## Hp Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Ház takarító](https://haszno.com/hu/allasok/kulso/450760) – Budapest · **73**
+- [Ház takarító](https://haszno.com/hu/allasok/kulso/450760) – Budapest · **68**
 
 ## Hungarocontrol Zrt. (1)
 
@@ -196,10 +196,10 @@ Haszno Score: **85**/100
 
 ## Obsitos Clean Team Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/450762) – Szolnok · **76**
-- [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **76**
+- [Takarító](https://haszno.com/hu/allasok/kulso/450762) – Szolnok · **71**
+- [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **71**
 
 ## Prohuman Zrt. (2)
 
@@ -245,9 +245,9 @@ Haszno Score: **69**/100
 
 ## Tovabb Elni Egyesulet (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/515946) – Perbal · **81**
+- [Takarító](https://haszno.com/hu/allasok/kulso/515946) – Perbal · **76**
 
 ## Vm Car Mobility Kft. (1)
 

@@ -1,20 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,673 open jobs · 1,304 companies · Haszno Score 73/100 · 🆕 70 new in 24 h
+3,671 open jobs · 1,303 companies · Haszno Score 73/100 · 🆕 70 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Storyblok (3)
-
-Haszno Score: **80**/100
-
-- [Talent Management Manager - USA, Europe (m/w/d)](https://haszno.com/hu/allasok/kulso/406639) – remote · **79**
-- [Senior QA Engineer - Europe (m/w/d)](https://haszno.com/hu/allasok/kulso/159622) – remote · **82**
-- [Senior Legal Counsel (EMEA)](https://haszno.com/hu/allasok/kulso/10554) – remote · **78**
 
 ## Strada (5)
 
@@ -85,9 +77,9 @@ Haszno Score: **72**/100
 
 ## SupportYourApp (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [(fluent Ukrainian) DevOps Engineer (EU, remote)](https://haszno.com/hu/allasok/kulso/385545) – remote · **74**
+- [(fluent Ukrainian) DevOps Engineer (EU, remote)](https://haszno.com/hu/allasok/kulso/385545) – remote · **71**
 
 ## Surfe (2)
 
@@ -124,9 +116,9 @@ Haszno Score: **72**/100
 
 ## Sword Health (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Director Commercial Ops](https://haszno.com/hu/allasok/kulso/232617) – remote · **72**
+- [Director Commercial Ops](https://haszno.com/hu/allasok/kulso/232617) – remote · **69**
 
 ## Sybilla Technologies (1)
 
@@ -1659,11 +1651,11 @@ Haszno Score: **73**/100
 
 ## Xperteez Technology (7)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [🌎 Math Expert (PhD), Remote - Contract](https://haszno.com/hu/allasok/kulso/385812) – remote · **76**
 - [Humanitarian Aid Representative, Remote - Contract](https://haszno.com/hu/allasok/kulso/215202) – remote · **76**
-- [AI Agent Tester, Remote - Contract](https://haszno.com/hu/allasok/kulso/152054) – remote · **74**
+- [AI Agent Tester, Remote - Contract](https://haszno.com/hu/allasok/kulso/152054) – remote · **70**
 - [UX/UI Designer \| Remote - Contact](https://haszno.com/hu/allasok/kulso/6553) – remote · **72**
 - [Chemical Safety Expert for AI Model Safety Audit](https://haszno.com/hu/allasok/kulso/2339) – remote · **72**
 - [Senior Video Editor](https://haszno.com/hu/allasok/kulso/2311) – remote · **74**

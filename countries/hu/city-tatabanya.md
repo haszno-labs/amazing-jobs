@@ -1,12 +1,13 @@
 # Tatabánya · Hungary – Magyarország
 
-21 open jobs · 20 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
+22 open jobs · 21 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Sales Engineer - Tatabánya](https://haszno.com/hu/allasok/kulso/655425) – KEYENCE CORPORATION – Tatabánya · **78** · 🆕
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Lipoti Sutoipari Kft. – Tatabánya · **78** · 🆕
 
 ## Bardi Auto Zrt. (1)
 
@@ -22,9 +23,9 @@ Haszno Score: **78**/100
 
 ## Delego Szemelyzeti Szolgáltató Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/572069) – Tatabánya · **78**
+- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/572069) – Tatabánya · **73**
 
 ## Graboplast Zrt. (1)
 
@@ -56,6 +57,12 @@ Haszno Score: **78**/100
 
 - [Sales Engineer - Tatabánya](https://haszno.com/hu/allasok/kulso/655425) – Tatabánya · **78** · 🆕
 
+## Lipoti Sutoipari Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Tatabánya · **78** · 🆕
+
 ## Magyar Allamkincstar (1)
 
 Haszno Score: **81**/100
@@ -70,9 +77,9 @@ Haszno Score: **83**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **80**
+- [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **75**
 
 ## Nhsz Tatabanya Zrt. (1)
 
@@ -82,9 +89,9 @@ Haszno Score: **73**/100
 
 ## Pannon Work Iskolaszövetkezet (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Tatabánya · **85**
+- [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Tatabánya · **80**
 
 ## Pepco Hungary Kft. (1)
 
@@ -106,9 +113,9 @@ Haszno Score: **81**/100
 
 ## Rubix Magyarország Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Raktári csoporvezető - Insite](https://haszno.com/hu/allasok/kulso/178590) – Tatabánya · **70**
+- [Raktári csoporvezető - Insite](https://haszno.com/hu/allasok/kulso/178590) – Tatabánya · **65**
 
 ## Sinbon Hungary Kft. (1)
 

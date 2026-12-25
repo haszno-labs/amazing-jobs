@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-140 open jobs · 88 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+140 open jobs · 88 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [New Patient Specialist (Global Contractor)](https://haszno.com/hu/allasok/kulso/666381) – Simplex Health – Philippines · **70** · 🆕
 - [Senior Bookkeeper](https://haszno.com/hu/allasok/kulso/666387) – Keystone Bookkeepers – Philippines · **70** · 🆕
@@ -17,9 +17,6 @@
 - [Patient Relations Coordinator - Orthodontics](https://haszno.com/hu/allasok/kulso/657526) – Staffing for Doctors – Philippines · **77** · 🆕
 - [Air Freight Documentation Specialist](https://haszno.com/hu/allasok/kulso/657530) – Expedock – Philippines · **75** · 🆕
 - [MedSpa Front Receptionist &amp; Social Media Support - Zenoti Experience required](https://haszno.com/hu/allasok/kulso/657540) – Staffing for Doctors – Philippines · **77** · 🆕
-- [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652645) – Evernest – Philippines · **75** · 🆕
-- [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652658) – Evernest – Philippines · **75** · 🆕
-- [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652669) – Evernest – Philippines · **75** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -166,9 +163,9 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652669) – Philippines · **75** · 🆕
-- [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652658) – Philippines · **75** · 🆕
-- [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652645) – Philippines · **75** · 🆕
+- [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652669) – Philippines · **75**
+- [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652658) – Philippines · **75**
+- [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652645) – Philippines · **75**
 
 ## Exclusive Movers Removals &amp;\#038; Storage (1)
 

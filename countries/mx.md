@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-126 open jobs · 76 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+126 open jobs · 76 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Volga Partners – Mexico · **77** · 🆕
 - [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Palmstreet – Mexico · remote · **82** · 🆕
@@ -15,11 +15,6 @@
 - [Media Buyer (Lead Generation)](https://haszno.com/hu/allasok/kulso/657455) – We Clone You – Mexico · **73** · 🆕
 - [Virtual Assistant - Group Product Manager (Consumer Fintech)](https://haszno.com/hu/allasok/kulso/657456) – We Clone You – Mexico · **73** · 🆕
 - [Customer Success Associate (Technical Implementation) - Mexico or Colombia](https://haszno.com/hu/allasok/kulso/656870) – Workera AI – Mexico · remote · **76** · 🆕
-- [ITM Turn Coordinator](https://haszno.com/hu/allasok/kulso/652641) – Evernest – Mexico · **75** · 🆕
-- [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652648) – Evernest – Mexico · **75** · 🆕
-- [Director of Property Accounting](https://haszno.com/hu/allasok/kulso/652651) – Evernest – Mexico · **75** · 🆕
-- [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652654) – Evernest – Mexico · **75** · 🆕
-- [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652662) – Evernest – Mexico · **75** · 🆕
 
 ## Accendra Health, Inc. (1)
 
@@ -182,11 +177,11 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652662) – Mexico · **75** · 🆕
-- [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652654) – Mexico · **75** · 🆕
-- [Director of Property Accounting](https://haszno.com/hu/allasok/kulso/652651) – Mexico · **75** · 🆕
-- [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652648) – Mexico · **75** · 🆕
-- [ITM Turn Coordinator](https://haszno.com/hu/allasok/kulso/652641) – Mexico · **75** · 🆕
+- [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652662) – Mexico · **75**
+- [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652654) – Mexico · **75**
+- [Director of Property Accounting](https://haszno.com/hu/allasok/kulso/652651) – Mexico · **75**
+- [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652648) – Mexico · **75**
+- [ITM Turn Coordinator](https://haszno.com/hu/allasok/kulso/652641) – Mexico · **75**
 
 ## Five9 (1)
 

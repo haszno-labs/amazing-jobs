@@ -1,10 +1,10 @@
 # India
 
-243 open jobs · 163 companies · Haszno Score 73/100 · 🆕 32 new in 24 h
+243 open jobs · 163 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
 - [Managing Technology and Innovation (4CR)- Online Facilitation](https://haszno.com/hu/allasok/kulso/666369) – LINC Education – India · **73** · 🆕
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/664512) – Solvative – Ahmedabad, Gujarat, India · remote · **73** · 🆕
@@ -36,8 +36,6 @@
 - [IT Business Analyst II](https://haszno.com/hu/allasok/kulso/657517) – Arista Networks – India · **80** · 🆕
 - [Compliance Auditing &amp; Monitoring Analyst](https://haszno.com/hu/allasok/kulso/657548) – Danaher – India · **77** · 🆕
 - [Senior AI Engineer - Enterprise Agentic Systems](https://haszno.com/hu/allasok/kulso/655976) – Rubrik – Bengaluru, Karnataka, India · **80** · 🆕
-- [Sales Executive – Bank Partnerships &amp; Corporate Travel (India)](https://haszno.com/hu/allasok/kulso/652678) – Zact – India · **75** · 🆕
-- [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/652681) – Alimentiv – India · **80** · 🆕
 
 ## 30 Sundays (1)
 
@@ -99,7 +97,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/652681) – India · **80** · 🆕
+- [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/652681) – India · **80**
 
 ## AlphaSense (2)
 
@@ -1095,4 +1093,4 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Sales Executive – Bank Partnerships &amp; Corporate Travel (India)](https://haszno.com/hu/allasok/kulso/652678) – India · **75** · 🆕
+- [Sales Executive – Bank Partnerships &amp; Corporate Travel (India)](https://haszno.com/hu/allasok/kulso/652678) – India · **75**
