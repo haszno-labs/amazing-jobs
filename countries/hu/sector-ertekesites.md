@@ -336,9 +336,9 @@ Haszno Score: **67**/100
 
 ## Culinaris Retail Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Delikátesz boltvezető helyettes - Hegyvidék Bevásárlóközpont](https://haszno.com/hu/allasok/kulso/507762) – Budapest · **73**
+- [Delikátesz boltvezető helyettes - Hegyvidék Bevásárlóközpont](https://haszno.com/hu/allasok/kulso/507762) – Budapest · **71**
 
 ## Culligan Hungary Kft. (3)
 
@@ -476,9 +476,9 @@ Haszno Score: **78**/100
 
 ## Ekszer Webaruhaz Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Ékszerbolti Értékesítő](https://haszno.com/hu/allasok/kulso/507764) – Budapest · **73**
+- [Ékszerbolti Értékesítő](https://haszno.com/hu/allasok/kulso/507764) – Budapest · **71**
 
 ## Emauzer Kft. (1)
 
@@ -728,9 +728,9 @@ Haszno Score: **66**/100
 
 ## Holland Unio Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Export sales manager](https://haszno.com/hu/allasok/kulso/507763) – Babolna · **73**
+- [Export sales manager](https://haszno.com/hu/allasok/kulso/507763) – Babolna · **71**
 
 ## Hora Hungary Kft. (1)
 
@@ -983,9 +983,9 @@ Haszno Score: **70**/100
 
 ## Legal Human Control Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Kereskedelmi asszisztens (részmunkaidős)](https://haszno.com/hu/allasok/kulso/507759) – Budapest · **73**
+- [Kereskedelmi asszisztens (részmunkaidős)](https://haszno.com/hu/allasok/kulso/507759) – Budapest · **71**
 
 ## Libri (1)
 
@@ -1331,9 +1331,9 @@ Haszno Score: **78**/100
 
 ## Pgc Group Zrt. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Sales manager](https://haszno.com/hu/allasok/kulso/507766) – Hungary · **68**
+- [Sales manager](https://haszno.com/hu/allasok/kulso/507766) – Hungary · **66**
 
 ## Phoenix Pharma Zrt. (1)
 
@@ -1799,9 +1799,9 @@ Haszno Score: **70**/100
 
 ## Vents Hungary Bodorvent Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Kereskedelmi vezető](https://haszno.com/hu/allasok/kulso/507758) – Tata · **73**
+- [Kereskedelmi vezető](https://haszno.com/hu/allasok/kulso/507758) – Tata · **71**
 
 ## Veolia (2)
 

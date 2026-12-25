@@ -1,13 +1,12 @@
 # Székesfehérvár · Hungary – Magyarország
 
-76 open jobs · 52 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+76 open jobs · 52 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Emerson Process Management Mo Kft. – Székesfehérvár · **83** · 🆕
-- [HR specialist](https://haszno.com/hu/allasok/kulso/660621) – Inovance Technology Hungary Kft. – Székesfehérvár · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -134,7 +133,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [HR specialist](https://haszno.com/hu/allasok/kulso/660621) – Székesfehérvár · **78** · 🆕
+- [HR specialist](https://haszno.com/hu/allasok/kulso/660621) – Székesfehérvár · **78**
 
 ## Intrafashion Group SA (Pink Woman - Bodytalk - Mira Mira) (1)
 

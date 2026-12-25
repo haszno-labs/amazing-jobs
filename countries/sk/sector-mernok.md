@@ -1097,10 +1097,10 @@ Haszno Score: **68**/100
 
 ## Lear Corporation (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/591857) – Trnava region · **73**
-- [Technik / Technička Industriálneho Inžinieringu od 2 676, EUR](https://haszno.com/hu/allasok/kulso/582530) – Plavecký Štvrtok · **69**
+- [Technik / Technička Industriálneho Inžinieringu od 2 676, EUR](https://haszno.com/hu/allasok/kulso/582530) – Plavecký Štvrtok · **64**
 
 ## Leitech s. r. o. (1)
 
@@ -1216,11 +1216,11 @@ Haszno Score: **63**/100
 
 ## Magna (10)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Inžinier kvality pre Dodávateľov](https://haszno.com/hu/allasok/kulso/588367) – Kechnec · **71**
 - [Technik nastavovania lisov](https://haszno.com/hu/allasok/kulso/582547) – Nové Mesto nad Váhom · **71**
-- [Inžinier/ka pre analýzy - laboratórium analýzy a diagnostiky PCBA doskiek a elektronických produktov v automotive výrobe](https://haszno.com/hu/allasok/kulso/582458) – Kechnec · **69**
+- [Inžinier/ka pre analýzy - laboratórium analýzy a diagnostiky PCBA doskiek a elektronických produktov v automotive výrobe](https://haszno.com/hu/allasok/kulso/582458) – Kechnec · **64**
 - [Technik/technička kvality vo výrobe](https://haszno.com/hu/allasok/kulso/576287) – Kechnec · **67**
 - [Procesný/á technik/technička (12-hodinové zmeny) - oddelenie údržby výrobných zariadení v spoločnosti Magna Electronics Slovakia s.r.o.](https://haszno.com/hu/allasok/kulso/574774) – Kechnec 265, Kechnec · **71**
 - [Technik/technička preventívnej údržby (denné zmeny) pre spoločnosť Magna Electronics Slovakia s.r.o.](https://haszno.com/hu/allasok/kulso/574773) – Kechnec · **71**
@@ -1957,9 +1957,9 @@ Haszno Score: **67**/100
 
 ## SLOVENSKÉ CUKROVARY, s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Technik údržby automatizovaných baliacich liniek (m/ž)](https://haszno.com/hu/allasok/kulso/567220) – Sereď · **78**
+- [Technik údržby automatizovaných baliacich liniek (m/ž)](https://haszno.com/hu/allasok/kulso/567220) – Sereď · **73**
 
 ## Slovenské elektrárne, a.s. (12)
 

@@ -420,9 +420,9 @@ Haszno Score: **69**/100
 
 ## Ptáček - veľkoobchod, a. s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Administratívny pracovník/pracovníčka skladu - Trenčín](https://haszno.com/hu/allasok/kulso/567205) – Trenčín · **65**
+- [Administratívny pracovník/pracovníčka skladu - Trenčín](https://haszno.com/hu/allasok/kulso/567205) – Trenčín · **60**
 
 ## Reiwag Facility Service Sk s.r.o. (1)
 

@@ -1,19 +1,19 @@
 # Argentina – Argentína
 
-55 open jobs · 34 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+56 open jobs · 35 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Sweetcarolinatravels – Argentina · **75** · 🆕
+- [Operations Analyst](https://haszno.com/hu/allasok/kulso/675133) – Caylent – Argentina · remote · **78** · 🆕
 - [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Halter – Argentina · remote · **76** · 🆕
 - [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Softtek – Argentina · **75** · 🆕
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Spyrosoft Ltd – Argentina · **88** · 🆕
 - [Creative Director / Associate Creative Director](https://haszno.com/hu/allasok/kulso/665896) – Superside – Argentina · remote · **81** · 🆕
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Sweetcarolinatravels – Argentina · **75** · 🆕
 - [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/662016) – R/GA Careers Page – Argentina · **70** · 🆕
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Sweetcarolinatravels – Argentina · **75** · 🆕
 
 ## Anyone AI (1)
 
@@ -39,6 +39,12 @@ Haszno Score: **71**/100
 Haszno Score: **70**/100
 
 - [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/305243) – Argentina · **70**
+
+## Caylent (1)
+
+Haszno Score: **78**/100
+
+- [Operations Analyst](https://haszno.com/hu/allasok/kulso/675133) – Argentina · remote · **78** · 🆕
 
 ## Consultec-TI (1)
 
@@ -155,10 +161,10 @@ Haszno Score: **69**/100
 
 ## R/GA (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – Argentina · remote · **76**
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **76**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **71**
 
 ## R/GA Careers Page (1)
 
@@ -206,7 +212,7 @@ Haszno Score: **75**/100
 
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Argentina · **75** · 🆕
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **75** · 🆕
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **75** · 🆕
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **75**
 
 ## The Ward Law Group (1)
 
@@ -222,9 +228,9 @@ Haszno Score: **68**/100
 
 ## Welo Global (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Life Sciences Project Manager](https://haszno.com/hu/allasok/kulso/508677) – Argentina · remote · **80**
+- [Life Sciences Project Manager](https://haszno.com/hu/allasok/kulso/508677) – Argentina · remote · **78**
 - [Hydrus - Voice Contributor - Spanish (Latin America) - Argentina](https://haszno.com/hu/allasok/kulso/500315) – Argentina · remote · **74**
 - [Bellatrix\: Korean &gt; Spanish (MX) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491976) – Argentina · remote · **74**
 

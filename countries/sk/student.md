@@ -1,14 +1,14 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-355 open jobs · 218 companies · Haszno Score 72/100
+355 open jobs · 218 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Brigáda - Asistent/ka predaja, Senec](https://haszno.com/hu/allasok/kulso/567240) – Senec · **75**
+- [Brigáda - Asistent/ka predaja, Senec](https://haszno.com/hu/allasok/kulso/567240) – Senec · **70**
 
 ## A. MAMUT, s. r. o. (1)
 
@@ -315,9 +315,9 @@ Haszno Score: **75**/100
 
 ## Decathlon SK s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Decathlon Trnava\: Športová Poradkyňa / Športový Poradca \| Skrátený úväzok, DoBPŠ](https://haszno.com/hu/allasok/kulso/566451) – Trnava · **72**
+- [Decathlon Trnava\: Športová Poradkyňa / Športový Poradca \| Skrátený úväzok, DoBPŠ](https://haszno.com/hu/allasok/kulso/566451) – Trnava · **67**
 
 ## DEICHMANN-OBUV SK s.r.o. (2)
 
@@ -582,12 +582,12 @@ Haszno Score: **66**/100
 
 ## INDEX NOSLUŠ s.r.o. (12)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Balíky sa samé neroztriedia! Hľadáme práve Teba do Levoče!](https://haszno.com/hu/allasok/kulso/608450) – Levoča · **80**
-- [Ponúkame skvelú brigádu v Doľanoch. Týždenné vyplácanie.](https://haszno.com/hu/allasok/kulso/581863) – Pezinok · **70**
-- [Super brigáda vo Zvolene! Sklad plný balíkov hľadá práve teba! Pridaj sa!](https://haszno.com/hu/allasok/kulso/581779) – Zvolen · **73**
-- [Poď na brigádu - nočné triedenie balíkov v Nitre!](https://haszno.com/hu/allasok/kulso/580668) – Nitra · **73**
+- [Ponúkame skvelú brigádu v Doľanoch. Týždenné vyplácanie.](https://haszno.com/hu/allasok/kulso/581863) – Pezinok · **65**
+- [Super brigáda vo Zvolene! Sklad plný balíkov hľadá práve teba! Pridaj sa!](https://haszno.com/hu/allasok/kulso/581779) – Zvolen · **68**
+- [Poď na brigádu - nočné triedenie balíkov v Nitre!](https://haszno.com/hu/allasok/kulso/580668) – Nitra · **68**
 - [Super ponuka v Hamuliakove (obec) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/578983) – Hamuliakovo, Most pri Bratislave · **73**
 - [Chceš si privyrobiť brigádne pri Trnave? Vyber si zmenu, ktorá ti vyhovuje!](https://haszno.com/hu/allasok/kulso/576649) – Zavar · **75**
 - [Picker e-shopových objednávok v Nitre na 1 zmenu](https://haszno.com/hu/allasok/kulso/575245) – Nitra · **73**
@@ -991,9 +991,9 @@ Haszno Score: **62**/100
 
 ## PLANEO (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Brigáda - PLANEO Zvolen (práca v sklade a na predajni) za 6€hod.](https://haszno.com/hu/allasok/kulso/582128) – PLANEO Elektro, Obchodné centrum EUROPA, Námestie SNP, Zvolen · **65**
+- [Brigáda - PLANEO Zvolen (práca v sklade a na predajni) za 6€hod.](https://haszno.com/hu/allasok/kulso/582128) – PLANEO Elektro, Obchodné centrum EUROPA, Námestie SNP, Zvolen · **60**
 
 ## Porsche Werkzeugbau s. r. o. (1)
 

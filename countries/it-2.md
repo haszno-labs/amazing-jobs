@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,176 open jobs · 1,093 companies · Haszno Score 66/100 · 🆕 8 new in 24 h
+4,176 open jobs · 1,093 companies · Haszno Score 66/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1483,9 +1483,9 @@ Haszno Score: **59**/100
 
 ## Relizont Filiale di Bologna (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [TUTOR](https://haszno.com/hu/allasok/kulso/580002) – Rimini (RN) · **69**
+- [TUTOR](https://haszno.com/hu/allasok/kulso/580002) – Rimini (RN) · **64**
 
 ## Relizont Filiale di Brescia (6)
 
@@ -1702,7 +1702,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/661243) – Italy · remote · **76** · 🆕
+- [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/661243) – Italy · remote · **76**
 - [Performance Marketing Specialist (12-month Contract)](https://haszno.com/hu/allasok/kulso/537339) – Italy · remote · **80**
 
 ## Sicuritalia (4)

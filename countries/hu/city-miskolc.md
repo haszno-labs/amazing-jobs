@@ -1,15 +1,14 @@
 # Miskolc · Hungary – Magyarország
 
-69 open jobs · 32 companies · Haszno Score 81/100 · 🆕 4 new in 24 h
+69 open jobs · 32 companies · Haszno Score 81/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
 - [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
 - [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
-- [Termékazonosító és nyomon követő rendszer /T&amp;T / technikus](https://haszno.com/hu/allasok/kulso/660495) – Continental Dohanyipari Zrt. – Miskolc · **83** · 🆕
 
 ## Alarm Elektronika Biztonsagtechnikai Tervezo és Telepito Kft. (1)
 
@@ -75,7 +74,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Termékazonosító és nyomon követő rendszer /T&amp;T / technikus](https://haszno.com/hu/allasok/kulso/660495) – Miskolc · **83** · 🆕
+- [Termékazonosító és nyomon követő rendszer /T&amp;T / technikus](https://haszno.com/hu/allasok/kulso/660495) – Miskolc · **83**
 
 ## Dauch (1)
 

@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-456 open jobs · 267 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+457 open jobs · 268 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Obsluha CNC stroja vo výrobe nábytku](https://haszno.com/hu/allasok/kulso/674246) – Ľubomír Kočiš - výroba nábytku – K cintorínu 13, Bánovce nad Bebravou-Dolné Ozorovce · **67** · 🆕
 - [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/671807) – Manuvia, a. s. – Dubnica nad Váhom, okres Ilava · **74** · 🆕
 
 ## A. MAMUT, s. r. o. (1)
@@ -824,6 +825,12 @@ Haszno Score: **78**/100
 Haszno Score: **74**/100
 
 - [Hľadáme operátorov výroby – Košice a Košice-okolie \| Mzda až 1 550 € brutto + bonusy](https://haszno.com/hu/allasok/kulso/608463) – Košice · **74**
+
+## Ľubomír Kočiš - výroba nábytku (1)
+
+Haszno Score: **67**/100
+
+- [Obsluha CNC stroja vo výrobe nábytku](https://haszno.com/hu/allasok/kulso/674246) – K cintorínu 13, Bánovce nad Bebravou-Dolné Ozorovce · **67** · 🆕
 
 ## Lugera &amp; Maklér spol.s r.o. (3)
 

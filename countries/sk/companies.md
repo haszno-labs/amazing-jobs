@@ -96,9 +96,9 @@ Haszno Score: **74**/100
 
 ## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Brigáda - Asistent/ka predaja, Senec](https://haszno.com/hu/allasok/kulso/567240) – Senec · **75**
+- [Brigáda - Asistent/ka predaja, Senec](https://haszno.com/hu/allasok/kulso/567240) – Senec · **70**
 
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
@@ -1970,11 +1970,12 @@ Haszno Score: **79**/100
 
 - [Plánovač / plánovačka výroby](https://haszno.com/hu/allasok/kulso/633587) – Voderady pri Trnave, Voderady · **79**
 
-## AuJob s.r.o., Personálna agentúra (1)
+## AuJob s.r.o., Personálna agentúra (2)
 
-Haszno Score: **74**/100
+Haszno Score: **80**/100
 
-- [IT koordinátor/ka](https://haszno.com/hu/allasok/kulso/588135) – Bratislava · **74**
+- [Technológ / technologička biotechnologickej výroby - príležitosť pre absolventov aj seniorov](https://haszno.com/hu/allasok/kulso/674245) – Banská Bystrica · **82** · 🆕
+- [IT koordinátor/ka](https://haszno.com/hu/allasok/kulso/588135) – Bratislava · **77**
 
 ## AUMOVIO Slovakia s. r. o. (6)
 
@@ -2598,9 +2599,9 @@ Haszno Score: **68**/100
 
 ## BAUHAUS odborné centrum pre dielňu, dom a záhradu k. s. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Pokladník / Pokladníčka (2x ročne hodnotiace prémie)](https://haszno.com/hu/allasok/kulso/582221) – Bratislava II, Bratislava · **66**
+- [Pokladník / Pokladníčka (2x ročne hodnotiace prémie)](https://haszno.com/hu/allasok/kulso/582221) – Bratislava II, Bratislava · **61**
 
 ## Baumit, spol. s r.o. (3)
 
@@ -3782,9 +3783,9 @@ Haszno Score: **64**/100
 
 ## Cacaofé s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Obchodný manažér / obchodná manažérka KakawCo+](https://haszno.com/hu/allasok/kulso/582351) – Hattalova 12, Bratislava · **72**
+- [Obchodný manažér / obchodná manažérka KakawCo+](https://haszno.com/hu/allasok/kulso/582351) – Hattalova 12, Bratislava · **67**
 
 ## cafe de france s. r. o. (2)
 
@@ -3807,12 +3808,12 @@ Haszno Score: **74**/100
 
 ## CALZEDONIA SLOVAK s.r.o. (8)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [INTIMISSIMI \| Asistent/ka predaja - Mlyny Nitra \| Plný úväzok alebo Skrátený úväzok 30/20 hodín týždenne!](https://haszno.com/hu/allasok/kulso/588313) – Mlyny, Štefánikova trieda, Nitra · **75**
 - [TEZENIS \| Asistent/ka predaja -Avion \| Plný úväzok](https://haszno.com/hu/allasok/kulso/588120) – AVION Shopping Park, Ivanská cesta, Bratislava · **79**
 - [Sales Asistent/ka s ambíciou posunúť sa na manažérsku rolu - Bratislava \| Plný úväzok](https://haszno.com/hu/allasok/kulso/585421) – Bratislava · **77**
-- [CALZEDONIA \| Sales asistent/ka - Avion Bratislava \| Skrátený úväzok 20 hodín týždenne !](https://haszno.com/hu/allasok/kulso/581754) – AVION Shopping Park, Ivanská cesta, Bratislava · **79**
+- [CALZEDONIA \| Sales asistent/ka - Avion Bratislava \| Skrátený úväzok 20 hodín týždenne !](https://haszno.com/hu/allasok/kulso/581754) – AVION Shopping Park, Ivanská cesta, Bratislava · **74**
 - [TEZENIS \| Asistent/ka predaja - Nivy Bratislava \| Plný úväzok](https://haszno.com/hu/allasok/kulso/575431) – Nivy, Ružinov · **79**
 - [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/557514) – Bratislava · **80**
 - [Vedúci/a predajne v cool TEZENIS Prešov!](https://haszno.com/hu/allasok/kulso/553424) – Novum Prešov, Námestie legionárov, Prešov · **80**
@@ -4220,11 +4221,11 @@ Haszno Score: **68**/100
 
 ## Čerpacie stanice OMV Slovensko (8)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [Obsluha ČS](https://haszno.com/hu/allasok/kulso/633611) – Galanta · **64**
 - [Pracovník v obsluhe čerpacej stanice OMV Lučenec](https://haszno.com/hu/allasok/kulso/609153) – Lučenec · **64**
-- [obsluha čerpacej stanice](https://haszno.com/hu/allasok/kulso/582198) – Bratislava · **59**
+- [obsluha čerpacej stanice](https://haszno.com/hu/allasok/kulso/582198) – Bratislava · **54**
 - [Obsluha predaja čerpacej stanice OMV Košťany nad Turcom pridaj sa k nášmu tímu](https://haszno.com/hu/allasok/kulso/574917) – Košťany nad Turcom · **62**
 - [Pracovník ČS](https://haszno.com/hu/allasok/kulso/574869) – Poprad · **62**
 - [Obsuhla čerpacej stanice OMV Novozámocka 4 Nitra](https://haszno.com/hu/allasok/kulso/556930) – Nitra · **62**
@@ -4544,7 +4545,7 @@ Haszno Score: **72**/100
 - [Redaktor/Redaktorka denníka Hospodárske noviny - sekcia HN Style](https://haszno.com/hu/allasok/kulso/578914) – Bratislava · **71**
 - [Redaktor/Redaktorka denníka Hospodárske noviny - spravodajstvo](https://haszno.com/hu/allasok/kulso/576558) – Bratislava · **71**
 - [Údržbár - elektrikár / údržbárka - elektrikárka PENAM SLOVAKIA, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/576305) – Mikušovská, Lučenec · **71**
-- [Hasič / hasička, Duslo, a.s., prac. Šaľa](https://haszno.com/hu/allasok/kulso/567033) – Administr. budova, ev.č. 1236, okres Šaľa · **72**
+- [Hasič / hasička, Duslo, a.s., prac. Šaľa](https://haszno.com/hu/allasok/kulso/567033) – Administr. budova, ev.č. 1236, okres Šaľa · **67**
 - [Hyza Spracovateľ/ka mäsa, kostí - navešovanie, 1.800 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565414) – Odbojárov 2279/37, Topoľčany · **72**
 - [Hyza Obsluha ESPERY - obsluha vážiacich a etiketovacích zariadení - 1.500 Eur pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565413) – Odbojárov 2279/37, Topoľčany · **74**
 - [Hyza Spracovateľ/ka mäsa, kostí - Ukrajina - 1.500 Eur - pracovisko Topoľčany](https://haszno.com/hu/allasok/kulso/565412) – Hyza a.s., Odbojárov, Topoľčany · **74**
@@ -4634,9 +4635,9 @@ Haszno Score: **74**/100
 
 ## COFIDIS SA, pobočka zahraničnej banky (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Marketingový špecialista/marketingová špecialistka](https://haszno.com/hu/allasok/kulso/582093) – Bratislava · **75**
+- [Marketingový špecialista/marketingová špecialistka](https://haszno.com/hu/allasok/kulso/582093) – Bratislava · **70**
 - [Brigádnik/Brigádnička na recepcii](https://haszno.com/hu/allasok/kulso/552584) – Bratislava · **80**
 
 ## COLAS Slovakia, a.s. (1)
@@ -4754,9 +4755,9 @@ Haszno Score: **62**/100
 
 ## Continental (1)
 
-Haszno Score: **46**/100
+Haszno Score: **44**/100
 
-- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **46**
+- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **44**
 
 ## Continental Tires Slovakia, s.r.o. (7)
 
@@ -5528,14 +5529,14 @@ Haszno Score: **62**/100
 
 ## Decathlon SK s. r. o. (9)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [DECATHLON Bory\: Líder/ka oddelenia!](https://haszno.com/hu/allasok/kulso/595114) – Decathlon - Bory, Devínska Nová Ves · **65**
 - [Decathlon Košice\: Špecialista servisu športového vybavenia (Servisný Technik)](https://haszno.com/hu/allasok/kulso/574954) – Decathlon Košice, Juh · **72**
 - [Decathlon Košice\: Športová poradkyňa / Športový poradca](https://haszno.com/hu/allasok/kulso/574894) – Decathlon, Košice · **72**
 - [Decathlon Košice\: Líder/ka oddelenia](https://haszno.com/hu/allasok/kulso/574893) – Decathlon, Košice · **72**
-- [Decathlon Trnava\: Športová Poradkyňa / Športový Poradca \| Plný úväzok](https://haszno.com/hu/allasok/kulso/567010) – Trnava · **72**
-- [Decathlon Trnava\: Športová Poradkyňa / Športový Poradca \| Skrátený úväzok, DoBPŠ](https://haszno.com/hu/allasok/kulso/566451) – Trnava · **72**
+- [Decathlon Trnava\: Športová Poradkyňa / Športový Poradca \| Plný úväzok](https://haszno.com/hu/allasok/kulso/567010) – Trnava · **67**
+- [Decathlon Trnava\: Športová Poradkyňa / Športový Poradca \| Skrátený úväzok, DoBPŠ](https://haszno.com/hu/allasok/kulso/566451) – Trnava · **67**
 - [Decathlon Nitra\: Športová poradkyňa / Športový poradca RYBOLOV](https://haszno.com/hu/allasok/kulso/557167) – Decathlon, Štefánikova trieda, Nitra · **72**
 - [Decathlon Poprad\: Športová poradkyňa / Športový poradca](https://haszno.com/hu/allasok/kulso/556345) – Decathlon Poprad, Dlhé Hony, Poprad · **72**
 - [Decathlon Eurovea\: Špecialista servisu športového vybavenia (Servisný Technik)](https://haszno.com/hu/allasok/kulso/545789) – Decathlon Eurovea, Pribinova, Ružinov · **74**
@@ -6028,9 +6029,9 @@ Haszno Score: **75**/100
 
 ## Direct Parcel Distribution SK s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Koordinátor KE v kuriérskej spoločnosti DPD](https://haszno.com/hu/allasok/kulso/582456) – Bahýľova, Barca · **74**
+- [Koordinátor KE v kuriérskej spoločnosti DPD](https://haszno.com/hu/allasok/kulso/582456) – Bahýľova, Barca · **69**
 
 ## Dirks Consumer Slovakia GmbH, organizačná zložka (1)
 
@@ -6327,10 +6328,10 @@ Haszno Score: **60**/100
 
 ## Dopravný podnik mesta Košice, akciová spoločnosť (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [Elektromechanik m/ž (údržba autobusov)](https://haszno.com/hu/allasok/kulso/582208) – Hornádska, Košice · **67**
-- [Automechanik m/ž](https://haszno.com/hu/allasok/kulso/582206) – Hornádska, Košice · **67**
+- [Automechanik m/ž](https://haszno.com/hu/allasok/kulso/582206) – Hornádska, Košice · **62**
 
 ## Dopravný podnik mesta Žiliny s.r.o. (2)
 

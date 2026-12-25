@@ -12,9 +12,9 @@ Haszno Score: **69**/100
 
 ## Direct Parcel Distribution SK s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Koordinátor KE v kuriérskej spoločnosti DPD](https://haszno.com/hu/allasok/kulso/582456) – Bahýľova, Barca · **74**
+- [Koordinátor KE v kuriérskej spoločnosti DPD](https://haszno.com/hu/allasok/kulso/582456) – Bahýľova, Barca · **69**
 
 ## FENEGA east, s. r. o. (1)
 

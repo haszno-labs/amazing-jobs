@@ -879,10 +879,10 @@ Haszno Score: **73**/100
 
 ## MŰISZ Iskolaszövetkezet (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Diákmunka - Műszaki előkészítő gyakornok (energiamenedzsment, energiaminőség, e-mobilitás)](https://haszno.com/hu/allasok/kulso/507765) – Budapest · **80**
-- [Diákmunka - Műszaki előkészítő gyakornok (intelligens energiaelosztás, épületautomatizálás)](https://haszno.com/hu/allasok/kulso/507690) – Budapest · **80**
+- [Diákmunka - Műszaki előkészítő gyakornok (energiamenedzsment, energiaminőség, e-mobilitás)](https://haszno.com/hu/allasok/kulso/507765) – Budapest · **78**
+- [Diákmunka - Műszaki előkészítő gyakornok (intelligens energiaelosztás, épületautomatizálás)](https://haszno.com/hu/allasok/kulso/507690) – Budapest · **78**
 - [Quality Intern](https://haszno.com/hu/allasok/kulso/353874) – Budapest 13. ker. · **80**
 - [QA Gyakornok, Aszeptikus Csoport](https://haszno.com/hu/allasok/kulso/353872) – Budapest X. kerület · **87**
 
@@ -1057,9 +1057,9 @@ Haszno Score: **76**/100
 
 ## Richter Gedeon Nyrt. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [Minőségellenőrző szakértő](https://haszno.com/hu/allasok/kulso/507757) – Dorog · **85**
+- [Minőségellenőrző szakértő](https://haszno.com/hu/allasok/kulso/507757) – Dorog · **83**
 - [Üzemi technológus](https://haszno.com/hu/allasok/kulso/375298) – Budapest · **80**
 
 ## Rosenberger Magyarország Kft. (2)

@@ -73,9 +73,9 @@ Haszno Score: **83**/100
 
 ## Antker Bau Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Területi képviselő – Kelet-Magyarország (Építőipari nagykereskedelem)](https://haszno.com/hu/allasok/kulso/507761) – Hungary · **65**
+- [Területi képviselő – Kelet-Magyarország (Építőipari nagykereskedelem)](https://haszno.com/hu/allasok/kulso/507761) – Hungary · **63**
 
 ## Aqua Filt Viz és Uszodatechnikai Kft. (2)
 
@@ -490,9 +490,9 @@ Haszno Score: **78**/100
 
 ## Gewiss Hungaria Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Területi képviselő – villamossági partnerhálózat fejlesztése](https://haszno.com/hu/allasok/kulso/507760) – Hungary · **65**
+- [Területi képviselő – villamossági partnerhálózat fejlesztése](https://haszno.com/hu/allasok/kulso/507760) – Hungary · **63**
 
 ## Gloria Ingatlan Kft. (1)
 

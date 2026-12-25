@@ -1,15 +1,14 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-174 open jobs · 120 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+174 open jobs · 120 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Diákmunka - Projektelőkészítő és Ügyfélkapcsolati Gyakornok](https://haszno.com/hu/allasok/kulso/660554) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Ügyfélforgalmi munkatárs Tapolca](https://haszno.com/hu/allasok/kulso/660571) – OTP Bank – Tapolca · **85** · 🆕
 - [Dutch-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/658081) – VELUX – Budapest · **80** · 🆕
-- [Értékesítési és vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/669328) – Rekord Nyilaszaro Centrum Kft. – Százhalombatta · **78** · 🆕
 
 ## Abm Trade Europe Kft. (1)
 
@@ -313,9 +312,9 @@ Haszno Score: **76**/100
 
 ## INFUSE (2)
 
-Haszno Score: **41**/100
+Haszno Score: **39**/100
 
-- [Client Success Representative (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628153) – Hungary · **43**
+- [Client Success Representative (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628153) – Hungary · **39**
 - [Client Success, Content Solutions (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628152) – Hungary · **39**
 
 ## Instructure (1)
@@ -402,10 +401,10 @@ Haszno Score: **89**/100
 
 ## Mbh Bank Nyrt. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [CC E-csatorna munkatárs](https://haszno.com/hu/allasok/kulso/459116) – Hungary · **70**
-- [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **75**
+- [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **71**
 
 ## Menton Jobs Kft. (1)
 
@@ -607,7 +606,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **78**/100
 
-- [Értékesítési és vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/669328) – Százhalombatta · **78** · 🆕
+- [Értékesítési és vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/669328) – Százhalombatta · **78**
 
 ## Rockwool Hungary Kft. (1)
 

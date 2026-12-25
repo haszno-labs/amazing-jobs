@@ -830,9 +830,9 @@ Haszno Score: **72**/100
 
 ## Direct Parcel Distribution SK s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Koordinátor KE v kuriérskej spoločnosti DPD](https://haszno.com/hu/allasok/kulso/582456) – Bahýľova, Barca · **74**
+- [Koordinátor KE v kuriérskej spoločnosti DPD](https://haszno.com/hu/allasok/kulso/582456) – Bahýľova, Barca · **69**
 
 ## DITEC, a.s. (1)
 
@@ -1032,9 +1032,9 @@ Haszno Score: **80**/100
 
 ## Etops SK, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Office Manager](https://haszno.com/hu/allasok/kulso/582408) – Tomášikova 64a, Bratislava · **74**
+- [Office Manager](https://haszno.com/hu/allasok/kulso/582408) – Tomášikova 64a, Bratislava · **69**
 
 ## EU Poultry s.r.o. (1)
 
@@ -2410,14 +2410,14 @@ Haszno Score: **75**/100
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (12)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Špecialista / Špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Stará Ľubovňa](https://haszno.com/hu/allasok/kulso/633609) – Stará Ľubovňa · **64**
 - [Špecialista / Špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Prešov (Novum)](https://haszno.com/hu/allasok/kulso/633608) – Prešov · **64**
 - [Špecialista / Špecialistka starostlivosti zákazníka - Partnerské Telekom centrum Zvolen](https://haszno.com/hu/allasok/kulso/608891) – Zvolen · **64**
 - [Špecialista/špecialistka starostlivosti o zákazníka - Partnerská Telekom centrum Rimavská Sobota](https://haszno.com/hu/allasok/kulso/585738) – Rimavská Sobota · **59**
 - [Špecialista / Špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Lučenec](https://haszno.com/hu/allasok/kulso/585726) – Lučenec · **59**
-- [Špecialista/špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Žilina](https://haszno.com/hu/allasok/kulso/582277) – Žilina · **59**
+- [Špecialista/špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Žilina](https://haszno.com/hu/allasok/kulso/582277) – Žilina · **54**
 - [Špecialista/ špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Trenčín (OC Laugaricio)](https://haszno.com/hu/allasok/kulso/579328) – Trenčín · **59**
 - [Špecialista/ špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Nitra (OC Galéria)](https://haszno.com/hu/allasok/kulso/579317) – Nitra · **59**
 - [Špecialista/ špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Trenčín (OC MAX)](https://haszno.com/hu/allasok/kulso/579258) – Trenčín · **59**
@@ -2472,10 +2472,10 @@ Haszno Score: **80**/100
 
 ## Persona Grata HR s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
 - [Senior strojný projektant/projektantka (M/Ž)](https://haszno.com/hu/allasok/kulso/609044) – Bratislava II · **84**
-- [Elektroprojektant/ka MaR (M/Ž)](https://haszno.com/hu/allasok/kulso/582307) – Bratislava II · **79**
+- [Elektroprojektant/ka MaR (M/Ž)](https://haszno.com/hu/allasok/kulso/582307) – Bratislava II · **74**
 
 ## Personal service, s.r.o. (1)
 
@@ -2575,9 +2575,9 @@ Haszno Score: **77**/100
 
 ## Prima banka Slovensko, a.s. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Špecialista daní (M/Ž)](https://haszno.com/hu/allasok/kulso/582181) – Žilina · **79**
+- [Špecialista daní (M/Ž)](https://haszno.com/hu/allasok/kulso/582181) – Žilina · **74**
 - [Programátor (M/Ž)](https://haszno.com/hu/allasok/kulso/576443) – Žilina · **79**
 - [Skúsený programátor (M/Ž)](https://haszno.com/hu/allasok/kulso/576439) – Žilina · **79**
 - [MS SQL databázový programátor (M/Ž)](https://haszno.com/hu/allasok/kulso/552565) – Žilina · **82**

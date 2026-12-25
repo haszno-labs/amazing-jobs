@@ -1,14 +1,13 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-158 open jobs · 103 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+158 open jobs · 103 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Szülésznő](https://haszno.com/hu/allasok/kulso/669390) – Dombovari Szent Lukacs Kórház – Dombovar · **78** · 🆕
 - [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/669391) – Vakok Allami Intezete – Budapest · **75** · 🆕
-- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Melon Hr Technology Kft. – Budaörs · **88** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -91,11 +90,11 @@ Haszno Score: **69**/100
 
 ## Bosch (3)
 
-Haszno Score: **95**/100
+Haszno Score: **92**/100
 
-- [Foglalkozás-egészségügyi szakápoló ( 2 év határozott idős kismama pótlás)](https://haszno.com/hu/allasok/kulso/599175) – Budapest · **95**
-- [Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/599173) – Budapest · **95**
-- [Részmunkaidős (4 órás) Foglalkozás-egészségügyi szakápoló](https://haszno.com/hu/allasok/kulso/599172) – Budapest · **95**
+- [Foglalkozás-egészségügyi szakápoló ( 2 év határozott idős kismama pótlás)](https://haszno.com/hu/allasok/kulso/599175) – Budapest · **92**
+- [Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/599173) – Budapest · **92**
+- [Részmunkaidős (4 órás) Foglalkozás-egészségügyi szakápoló](https://haszno.com/hu/allasok/kulso/599172) – Budapest · **92**
 
 ## Budapest Fovaros Kormanyhivatala (2)
 
@@ -435,7 +434,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **88**/100
 
-- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Budaörs · **88** · 🆕
+- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Budaörs · **88**
 
 ## Mélykút Város Önkormányzat Gondozási Központja (1)
 

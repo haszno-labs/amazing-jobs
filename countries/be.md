@@ -1,10 +1,10 @@
 # Belgium
 
-232 open jobs · 35 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+232 open jobs · 35 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Altia – Belgium · **73** · 🆕
 - [Projectlead data platform delivery - dienst IT &amp; data](https://haszno.com/hu/allasok/kulso/670606) – UZ Leuven – Belgia · **74** · 🆕
@@ -33,7 +33,6 @@
 - [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Altia – Belgium · **73** · 🆕
 - [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Plasmidsaurus – Belgium · remote · **76** · 🆕
 - [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Altia – Belgium · **73** · 🆕
-- [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – EMW, Inc. – Belgium · **78** · 🆕
 
 ## AB InBev (11)
 
@@ -160,7 +159,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – Belgium · **78** · 🆕
+- [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – Belgium · **78**
 
 ## Esko (1)
 

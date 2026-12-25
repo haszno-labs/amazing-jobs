@@ -129,9 +129,9 @@ Haszno Score: **66**/100
 
 ## Antker Bau Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Területi képviselő – Kelet-Magyarország (Építőipari nagykereskedelem)](https://haszno.com/hu/allasok/kulso/507761) – Hungary · **65**
+- [Területi képviselő – Kelet-Magyarország (Építőipari nagykereskedelem)](https://haszno.com/hu/allasok/kulso/507761) – Hungary · **63**
 
 ## Arista Networks (3)
 
@@ -387,9 +387,9 @@ Haszno Score: **70**/100
 
 ## BlackBelt Technology (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Senior Python Developer](https://haszno.com/hu/allasok/kulso/97285) – Hungary · remote · **74**
+- [Senior Python Developer](https://haszno.com/hu/allasok/kulso/97285) – Hungary · remote · **69**
 - [Java Software Developer](https://haszno.com/hu/allasok/kulso/96) – Hungary · remote · **74**
 
 ## BlackRock (1)
@@ -729,7 +729,7 @@ Haszno Score: **69**/100
 - [Manager, Audit &amp; Assurance Insurance](https://haszno.com/hu/allasok/kulso/507679) – Hungary · **68**
 - [Senior / Assistant Manager, Large &amp; Complex Audit - Geneva](https://haszno.com/hu/allasok/kulso/507678) – Hungary · **68**
 - [Senior Consultant / Manager Banking Solutions, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/507677) – Hungary · **68**
-- [Crisis &amp; Resilience Manager, Cyber Risk Services](https://haszno.com/hu/allasok/kulso/507676) – Hungary · **70**
+- [Crisis &amp; Resilience Manager, Cyber Risk Services](https://haszno.com/hu/allasok/kulso/507676) – Hungary · **68**
 - [Manager, Deal Transformation – Operational Due Diligence &amp; M&amp;A Value Creation](https://haszno.com/hu/allasok/kulso/507675) – Hungary · **70**
 - [Manager – Business Tax Advisory – Tax &amp; Legal](https://haszno.com/hu/allasok/kulso/507673) – Hungary · **70**
 - [Manager, FSI Deal Transformation and Post-Merger Integration Advisory](https://haszno.com/hu/allasok/kulso/507672) – Hungary · **70**
@@ -938,7 +938,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **70**/100
 
-- [Szenior operációs szakértő - Trade finance](https://haszno.com/hu/allasok/kulso/507730) – Hungary · **72**
+- [Szenior operációs szakértő - Trade finance](https://haszno.com/hu/allasok/kulso/507730) – Hungary · **70**
 - [Hálózatüzemeltető rendszermérnök (Cisco)](https://haszno.com/hu/allasok/kulso/178509) – Hungary · **72**
 - [Telebankár - távmunkában is végezhető, teljes vagy részmunkaidős](https://haszno.com/hu/allasok/kulso/171029) – Hungary · **67**
 
@@ -1204,9 +1204,9 @@ Haszno Score: **65**/100
 
 ## Gewiss Hungaria Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Területi képviselő – villamossági partnerhálózat fejlesztése](https://haszno.com/hu/allasok/kulso/507760) – Hungary · **65**
+- [Területi képviselő – villamossági partnerhálózat fejlesztése](https://haszno.com/hu/allasok/kulso/507760) – Hungary · **63**
 
 ## Gitmax It Services Zrt. (2)
 
@@ -1288,9 +1288,9 @@ Haszno Score: **68**/100
 
 ## Groupama Biztosito Zrt. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Hálózattámogatási specialista (Nyugat-Magyarország)](https://haszno.com/hu/allasok/kulso/507688) – Hungary · **77**
+- [Hálózattámogatási specialista (Nyugat-Magyarország)](https://haszno.com/hu/allasok/kulso/507688) – Hungary · **75**
 - [NEXT Tanácsadó](https://haszno.com/hu/allasok/kulso/499240) – Hungary · **70**
 - [Lakossági vagyon kárszakértő (Alkalmazott)-Észak-Nyugat Magyarország](https://haszno.com/hu/allasok/kulso/261353) – Hungary · **72**
 
@@ -1529,7 +1529,7 @@ Haszno Score: **41**/100
 - [Proofreader (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628156) – Hungary · **46**
 - [Middle+ Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628155) – Hungary · **46**
 - [Middle Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628154) – Hungary · **44**
-- [Client Success Representative (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628153) – Hungary · **43**
+- [Client Success Representative (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628153) – Hungary · **39**
 - [Client Success, Content Solutions (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628152) – Hungary · **39**
 - [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628151) – Hungary · **44**
 
@@ -2172,7 +2172,7 @@ Haszno Score: **71**/100
 
 - [Adminisztrátor könyvelési területen - diákmunka](https://haszno.com/hu/allasok/kulso/619599) – Hungary · **77**
 - [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **72**
-- [Recepciós - diákmunka](https://haszno.com/hu/allasok/kulso/515927) – Hungary · **72**
+- [Recepciós - diákmunka](https://haszno.com/hu/allasok/kulso/515927) – Hungary · **70**
 - [HR Advisor gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507790) – Hungary · **72**
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507785) – Hungary · **72**
 - [Logisztikai gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507734) – Hungary · **72**
@@ -2522,9 +2522,9 @@ Haszno Score: **75**/100
 
 ## Pgc Group Zrt. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Sales manager](https://haszno.com/hu/allasok/kulso/507766) – Hungary · **68**
+- [Sales manager](https://haszno.com/hu/allasok/kulso/507766) – Hungary · **66**
 
 ## Phiaro Technologies Kft. (1)
 
@@ -3136,7 +3136,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Senior Security Analyst - Security Operations Center](https://haszno.com/hu/allasok/kulso/660496) – Hungary · **70** · 🆕
+- [Senior Security Analyst - Security Operations Center](https://haszno.com/hu/allasok/kulso/660496) – Hungary · **70**
 
 ## Syneos Health India Private Limited (1)
 

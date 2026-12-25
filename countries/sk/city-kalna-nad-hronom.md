@@ -1,6 +1,6 @@
 # Kalná nad Hronom · Slovakia – Szlovákia
 
-22 open jobs · 3 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+22 open jobs · 3 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,7 +29,7 @@ Haszno Score: **79**/100
 - [Zámočník I Zvárač (m/ž)](https://haszno.com/hu/allasok/kulso/633296) – Kalná nad Hronom · **84**
 - [Špecialista digitálnej transformácie procesov – Engineering &amp; AI (m/ž) \| JE EMO](https://haszno.com/hu/allasok/kulso/590402) – Kalná nad Hronom · **79**
 - [ICT Architekt - SAP (m/ž) \| JE Mochovce](https://haszno.com/hu/allasok/kulso/585527) – Kalná nad Hronom · **77**
-- [Mechanik SKR (m/ž) \| JE Mochovce](https://haszno.com/hu/allasok/kulso/582290) – Kalná nad Hronom · **77**
+- [Mechanik SKR (m/ž) \| JE Mochovce](https://haszno.com/hu/allasok/kulso/582290) – Kalná nad Hronom · **72**
 - [Špecialista pre psychickú pracovnú spôsobilosť (m/ž) \| JE Mochovce](https://haszno.com/hu/allasok/kulso/579102) – Kalná nad Hronom · **77**
 - [Manažér inžinieringu (Manažér inžinierskeho kompetenčného centra) \| JE Mochovce (m/ž)](https://haszno.com/hu/allasok/kulso/575447) – Kalná nad Hronom · **77**
 - [Manažér pre bezpečnosť prevádzkových technológií (m/ž) \| JE Mochovce](https://haszno.com/hu/allasok/kulso/575205) – Kalná nad Hronom · **77**

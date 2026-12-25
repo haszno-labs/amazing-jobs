@@ -1,11 +1,12 @@
 # Bulgaria – Bulgária
 
-1,247 open jobs · 449 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
+1,248 open jobs · 449 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Product Readiness Manager (Remote eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/674875) – Smartsheet – Bulgaria · remote · **78** · 🆕
 - [Sales Development Representative II](https://haszno.com/hu/allasok/kulso/665663) – GoDaddy – Bulgaria · remote · **80** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
@@ -409,10 +410,11 @@ Haszno Score: **65**/100
 
 - [Сервизен техник за поддръжка на модерни влакове](https://haszno.com/hu/allasok/kulso/547548) – София · **65**
 
-## Smartsheet (1)
+## Smartsheet (2)
 
 Haszno Score: **78**/100
 
+- [Product Readiness Manager (Remote eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/674875) – Bulgaria · remote · **78** · 🆕
 - [Manager, Engineering (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/516727) – Bulgaria · remote · **78**
 
 ## SportsDirect.com Bulgaria EOOD (1)

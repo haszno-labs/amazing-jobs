@@ -1,17 +1,16 @@
 # Romania – Románia
 
-1,912 open jobs · 506 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+1,912 open jobs · 506 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Talent-Acquisition-Specialist-II](https://haszno.com/hu/allasok/kulso/663961) – Plexus – Oradea · **76** · 🆕
 - [Quality Technician I](https://haszno.com/hu/allasok/kulso/663962) – Plexus – Oradea · **78** · 🆕
 - [Record to Report Senior Analyst](https://haszno.com/hu/allasok/kulso/662718) – Alstom – Cluj-Napoca · **74** · 🆕
 - [Freelance Paid Media Specialist](https://haszno.com/hu/allasok/kulso/661983) – CommIT – Romania · **77** · 🆕
 - [Inginer constructii](https://haszno.com/hu/allasok/kulso/662726) – BRIDGENG CONSTRUCTION S.R.L. – Oradea · **69** · 🆕
-- [Junior Software Developer (SAP ABAP) - German speaker](https://haszno.com/hu/allasok/kulso/657559) – SAP Fioneer – Romania · **73** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -1149,11 +1148,11 @@ Haszno Score: **71**/100
 
 ## DM DROGERIE MARKT SRL (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Responsabil Magazin Adjunct București Brătianu](https://haszno.com/hu/allasok/kulso/621696) – București · **75**
-- [Asistent de vânzări Râmnicu Sărat Value Centre](https://haszno.com/hu/allasok/kulso/613919) – Râmnicu Sărat · **78**
-- [Manipulant marfă Râmnicu Sărat Value Centre](https://haszno.com/hu/allasok/kulso/613918) – Râmnicu Sărat · **78**
+- [Asistent de vânzări Râmnicu Sărat Value Centre](https://haszno.com/hu/allasok/kulso/613919) – Râmnicu Sărat · **75**
+- [Manipulant marfă Râmnicu Sărat Value Centre](https://haszno.com/hu/allasok/kulso/613918) – Râmnicu Sărat · **75**
 
 ## DOMAREX 94 SRL (1)
 
@@ -2214,10 +2213,10 @@ Haszno Score: **79**/100
 
 ## Iuvare Academy (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Asistent medical generalist în Germania](https://haszno.com/hu/allasok/kulso/613917) – Romania · **72**
-- [Montator Carglass Germania (lăcătuși, electricieni, mecanici, tâmplari, sudori, etc)](https://haszno.com/hu/allasok/kulso/613916) – Romania · **72**
+- [Asistent medical generalist în Germania](https://haszno.com/hu/allasok/kulso/613917) – Romania · **69**
+- [Montator Carglass Germania (lăcătuși, electricieni, mecanici, tâmplari, sudori, etc)](https://haszno.com/hu/allasok/kulso/613916) – Romania · **69**
 
 ## J.T. INTERNATIONAL (ROMANIA) SRL (1)
 
@@ -3389,9 +3388,9 @@ Haszno Score: **73**/100
 
 ## RIVIERA BIKE SRL (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [E-commerce Manager – Magazin online Popesti Leordeni](https://haszno.com/hu/allasok/kulso/613920) – București · **75**
+- [E-commerce Manager – Magazin online Popesti Leordeni](https://haszno.com/hu/allasok/kulso/613920) – București · **72**
 
 ## RMT Labs (22)
 
@@ -3536,7 +3535,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Junior Software Developer (SAP ABAP) - German speaker](https://haszno.com/hu/allasok/kulso/657559) – Romania · **73** · 🆕
+- [Junior Software Developer (SAP ABAP) - German speaker](https://haszno.com/hu/allasok/kulso/657559) – Romania · **73**
 
 ## SARKKROM TRADING SRL (1)
 

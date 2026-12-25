@@ -238,10 +238,10 @@ Haszno Score: **79**/100
 
 ## CALZEDONIA SLOVAK s.r.o. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Sales Asistent/ka s ambíciou posunúť sa na manažérsku rolu - Bratislava \| Plný úväzok](https://haszno.com/hu/allasok/kulso/585421) – Bratislava · **77**
-- [CALZEDONIA \| Sales asistent/ka - Avion Bratislava \| Skrátený úväzok 20 hodín týždenne !](https://haszno.com/hu/allasok/kulso/581754) – AVION Shopping Park, Ivanská cesta, Bratislava · **79**
+- [CALZEDONIA \| Sales asistent/ka - Avion Bratislava \| Skrátený úväzok 20 hodín týždenne !](https://haszno.com/hu/allasok/kulso/581754) – AVION Shopping Park, Ivanská cesta, Bratislava · **74**
 - [Vedúci/a predajne v cool TEZENIS Prešov!](https://haszno.com/hu/allasok/kulso/553424) – Novum Prešov, Námestie legionárov, Prešov · **80**
 - [CALZEDONIA \| Sales asistent/ka - City Arena Trnava \| Skrátený úväzok 20 hod.týždenne!](https://haszno.com/hu/allasok/kulso/547701) – City Aréna, Kollárova, Trnava · **82**
 
@@ -564,9 +564,9 @@ Haszno Score: **69**/100
 
 ## GQsystems, a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Business Development Manager – IT Services](https://haszno.com/hu/allasok/kulso/582471) – Bratislava · **75**
+- [Business Development Manager – IT Services](https://haszno.com/hu/allasok/kulso/582471) – Bratislava · **70**
 
 ## Grafton Slovakia s.r.o. (1)
 
@@ -597,9 +597,9 @@ Haszno Score: **72**/100
 
 ## H &amp; M Hennes &amp; Mauritz SK s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Predajný poradca/Predajná poradkyňa, skrátený pracovný pomer 20h týždenne, Galéria Lučenec](https://haszno.com/hu/allasok/kulso/582127) – Lučenec · **75**
+- [Predajný poradca/Predajná poradkyňa, skrátený pracovný pomer 20h týždenne, Galéria Lučenec](https://haszno.com/hu/allasok/kulso/582127) – Lučenec · **70**
 - [Predajný poradca/Predajná poradkyňa, skrátený pracovný pomer 30h týždenne, Bratislava Avion](https://haszno.com/hu/allasok/kulso/553412) – Bratislava · **78**
 - [Predajný poradca/Predajná poradkyňa, hlavný pracovný pomer 38,75h týždenne, Bratislava Aupark](https://haszno.com/hu/allasok/kulso/552760) – Bratislava · **78**
 
@@ -998,7 +998,7 @@ Haszno Score: **67**/100
 
 ## Modivo Slovakia, s. r. o. (19)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Brigáda v predajni Worldbox Lučenec (m/ž)](https://haszno.com/hu/allasok/kulso/650964) – Lučenec · **72**
 - [Asistent/ka predaja v predajni Worldbox Bory Bratislava 20 hodín týždenne (m/ž)](https://haszno.com/hu/allasok/kulso/633384) – Bratislava · **74**
@@ -1012,7 +1012,7 @@ Haszno Score: **71**/100
 - [Brigáda v predajni Worldbox Rimavská Sobota (m/ž)](https://haszno.com/hu/allasok/kulso/582115) – Rimavská Sobota · **67**
 - [Brigáda v predajni obuvi E-OBUV BRATISLAVA EUROVEA](https://haszno.com/hu/allasok/kulso/574678) – Bratislava · **72**
 - [Predavač (M/Ž) na skrátený úväzok 10h týždenne v predajni obuvi E-OBUV BRATISLAVA EUROVEA](https://haszno.com/hu/allasok/kulso/574677) – Bratislava · **72**
-- [Predavač (M/Ž) na skrátený úväzok 20h týždenne v predajni obuvi CCC Nitra Centro](https://haszno.com/hu/allasok/kulso/567154) – Nitra · **72**
+- [Predavač (M/Ž) na skrátený úväzok 20h týždenne v predajni obuvi CCC Nitra Centro](https://haszno.com/hu/allasok/kulso/567154) – Nitra · **67**
 - [Asistent/ka predaja v predajni BOARDRIDERS (30.hod. - Bratislava Eurovea (m/ž)](https://haszno.com/hu/allasok/kulso/566309) – Bratislava · **72**
 - [Predavač (M/Ž) na skrátený úväzok 30h týždenne v predajni obuvi CCC Bratislava NIVY](https://haszno.com/hu/allasok/kulso/557279) – Bratislava · **72**
 - [Predavač (M/Ž) na skrátený úväzok 20 hod. týždenne v predajni obuvi CCC Prešov Novum](https://haszno.com/hu/allasok/kulso/556485) – Prešov · **72**
@@ -1159,10 +1159,10 @@ Haszno Score: **79**/100
 
 ## PLANEO (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Zástupca/ zástupkyňa vedúceho predajne s elektrospotrebičmi PLANEO Zvolen](https://haszno.com/hu/allasok/kulso/609123) – Zvolen · **74**
-- [Zástupca/zástupkyňa vedúceho predajne v PLANEO Bratislava Rača](https://haszno.com/hu/allasok/kulso/582215) – PLANEO Elektro, Púchovská, Rača · **69**
+- [Zástupca/zástupkyňa vedúceho predajne v PLANEO Bratislava Rača](https://haszno.com/hu/allasok/kulso/582215) – PLANEO Elektro, Púchovská, Rača · **64**
 - [Zástupca/ zástupkyňa vedúceho predajne s elektrospotrebičmi v PLANEO Prievidza](https://haszno.com/hu/allasok/kulso/566170) – PLANEO, Hornonitrianska cesta, Močidlá, Prievidza · **72**
 - [Zástupca/zástupkyňa vedúceho predajne PLANEO Nitra - nástupný bonus 600€](https://haszno.com/hu/allasok/kulso/557387) – PLANEO, Napervillská, Chrenová, Nitra · **74**
 - [Skladník/skladníčka na predajni v PLANEO Prievidza](https://haszno.com/hu/allasok/kulso/554783) – PLANEO, Hornonitrianska cesta, Močidlá, Prievidza · **70**

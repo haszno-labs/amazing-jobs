@@ -320,9 +320,9 @@ Haszno Score: **62**/100
 
 ## Continental (1)
 
-Haszno Score: **46**/100
+Haszno Score: **44**/100
 
-- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **46**
+- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **44**
 
 ## Convatec (1)
 
@@ -1539,9 +1539,9 @@ Haszno Score: **69**/100
 
 ## Unilabs Slovensko, s. r. o. (1)
 
-Haszno Score: **56**/100
+Haszno Score: **54**/100
 
-- [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/504572) – Slovakia · **56**
+- [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/504572) – Slovakia · **54**
 
 ## UNIQA Group Services (10)
 

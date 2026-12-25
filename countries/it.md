@@ -1,12 +1,12 @@
 # Italy – Olaszország
 
-4,176 open jobs · 1,093 companies · Haszno Score 66/100 · 🆕 8 new in 24 h
+4,176 open jobs · 1,093 companies · Haszno Score 66/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Insegnante Privato di Excel - Part Time](https://haszno.com/hu/allasok/kulso/671078) – LeTueLezioni – Italy · **77** · 🆕
 - [Copy of Traduttore per Lezioni di Inglese - Preparazione FCE](https://haszno.com/hu/allasok/kulso/671096) – LeTueLezioni – Italy · **77** · 🆕
@@ -15,7 +15,6 @@
 - [Senior Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/670074) – Veeam Software – Italy · remote · **80** · 🆕
 - [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Dedalus – Italy · **73** · 🆕
 - [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – It's Prodigy – Italy · **60** · 🆕
-- [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/661243) – ShopFully – Italy · remote · **76** · 🆕
 
 ## AB Lavoro (12)
 

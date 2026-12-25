@@ -1,11 +1,12 @@
 # Serbia – Szerbia
 
-1,953 open jobs · 1,185 companies · Haszno Score 59/100 · 🆕 9 new in 24 h
+1,954 open jobs · 1,185 companies · Haszno Score 59/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/674878) – Precision Medicine Group – Serbia · remote · **79** · 🆕
 - [Software Developer](https://haszno.com/hu/allasok/kulso/670739) – Institut BioSens – Novi Sad · **59** · 🆕
 - [Operater/-ka na uplatnom mestu](https://haszno.com/hu/allasok/kulso/670737) – Mozzart d.o.o. – Ada · **59** · 🆕
 - [Prodavac/Korisnička podrška](https://haszno.com/hu/allasok/kulso/670734) – Kapital RS INC a.d. – Kragujevac · **60** · 🆕
@@ -5557,10 +5558,11 @@ Haszno Score: **57**/100
 
 - [Vozač B i C kategorije za međunarodni...](https://haszno.com/hu/allasok/kulso/549592) – Ada · **57**
 
-## Precision Medicine Group (2)
+## Precision Medicine Group (3)
 
 Haszno Score: **78**/100
 
+- [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/674878) – Serbia · remote · **79** · 🆕
 - [Senior Clinical Data Manager (Mexico)](https://haszno.com/hu/allasok/kulso/529638) – Serbia · **75**
 - [Technical Data Specialist](https://haszno.com/hu/allasok/kulso/512522) – Serbia · remote · **81**
 

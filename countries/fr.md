@@ -1,10 +1,10 @@
 # France – Franciaország
 
-664 open jobs · 81 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+664 open jobs · 81 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – DSM – France · **70** · 🆕
 - [Superviseur EAS / MD2G F/H](https://haszno.com/hu/allasok/kulso/670593) – Orange S.A. France – Franta · **74** · 🆕
@@ -21,7 +21,6 @@
 - [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
 - [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
 - [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – Mozilla – France · remote · **78** · 🆕
-- [Liveuse TikTok Shop – Bijoux (freelance, télétravail)](https://haszno.com/hu/allasok/kulso/657422) – Les Bijoux de Paloma – France · **70** · 🆕
 
 ## 360Learning (1)
 
@@ -279,11 +278,11 @@ Haszno Score: **70**/100
 
 ## Grafana Labs (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – France · remote · **80**
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – France · **77**
-- [Observability Architect \| France \| Remote](https://haszno.com/hu/allasok/kulso/491748) – France · remote · **76**
+- [Observability Architect \| France \| Remote](https://haszno.com/hu/allasok/kulso/491748) – France · remote · **71**
 
 ## Groupe BBL (1)
 
@@ -344,7 +343,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Liveuse TikTok Shop – Bijoux (freelance, télétravail)](https://haszno.com/hu/allasok/kulso/657422) – France · **70** · 🆕
+- [Liveuse TikTok Shop – Bijoux (freelance, télétravail)](https://haszno.com/hu/allasok/kulso/657422) – France · **70**
 
 ## Liberkeys par Crédit Mutuel Arkéa (2)
 
@@ -1069,10 +1068,10 @@ Haszno Score: **65**/100
 
 ## Welo Global (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – France · remote · **63**
-- [MSR Project - French (France) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508433) – France · remote · **81**
+- [MSR Project - French (France) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508433) – France · remote · **79**
 
 ## Welocalize (1)
 

@@ -529,9 +529,9 @@ Haszno Score: **64**/100
 
 ## AuJob s.r.o., Personálna agentúra (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [IT koordinátor/ka](https://haszno.com/hu/allasok/kulso/588135) – Bratislava · **74**
+- [IT koordinátor/ka](https://haszno.com/hu/allasok/kulso/588135) – Bratislava · **77**
 
 ## AUTO POLA, s. r. o. (1)
 
@@ -680,9 +680,9 @@ Haszno Score: **68**/100
 
 ## BAUHAUS odborné centrum pre dielňu, dom a záhradu k. s. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Pokladník / Pokladníčka (2x ročne hodnotiace prémie)](https://haszno.com/hu/allasok/kulso/582221) – Bratislava II, Bratislava · **66**
+- [Pokladník / Pokladníčka (2x ročne hodnotiace prémie)](https://haszno.com/hu/allasok/kulso/582221) – Bratislava II, Bratislava · **61**
 
 ## Baumit, spol. s r.o. (1)
 
@@ -1031,17 +1031,17 @@ Haszno Score: **79**/100
 
 ## Cacaofé s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Obchodný manažér / obchodná manažérka KakawCo+](https://haszno.com/hu/allasok/kulso/582351) – Hattalova 12, Bratislava · **72**
+- [Obchodný manažér / obchodná manažérka KakawCo+](https://haszno.com/hu/allasok/kulso/582351) – Hattalova 12, Bratislava · **67**
 
 ## CALZEDONIA SLOVAK s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [TEZENIS \| Asistent/ka predaja -Avion \| Plný úväzok](https://haszno.com/hu/allasok/kulso/588120) – AVION Shopping Park, Ivanská cesta, Bratislava · **79**
 - [Sales Asistent/ka s ambíciou posunúť sa na manažérsku rolu - Bratislava \| Plný úväzok](https://haszno.com/hu/allasok/kulso/585421) – Bratislava · **77**
-- [CALZEDONIA \| Sales asistent/ka - Avion Bratislava \| Skrátený úväzok 20 hodín týždenne !](https://haszno.com/hu/allasok/kulso/581754) – AVION Shopping Park, Ivanská cesta, Bratislava · **79**
+- [CALZEDONIA \| Sales asistent/ka - Avion Bratislava \| Skrátený úväzok 20 hodín týždenne !](https://haszno.com/hu/allasok/kulso/581754) – AVION Shopping Park, Ivanská cesta, Bratislava · **74**
 - [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/557514) – Bratislava · **80**
 
 ## Cambridge International School (2)
@@ -1150,9 +1150,9 @@ Haszno Score: **66**/100
 
 ## Čerpacie stanice OMV Slovensko (2)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [obsluha čerpacej stanice](https://haszno.com/hu/allasok/kulso/582198) – Bratislava · **59**
+- [obsluha čerpacej stanice](https://haszno.com/hu/allasok/kulso/582198) – Bratislava · **54**
 - [Student Internship - Credit &amp; Collection](https://haszno.com/hu/allasok/kulso/549528) – Bratislava · **65**
 
 ## Cesta von (1)
@@ -1277,9 +1277,9 @@ Haszno Score: **75**/100
 
 ## COFIDIS SA, pobočka zahraničnej banky (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Marketingový špecialista/marketingová špecialistka](https://haszno.com/hu/allasok/kulso/582093) – Bratislava · **75**
+- [Marketingový špecialista/marketingová špecialistka](https://haszno.com/hu/allasok/kulso/582093) – Bratislava · **70**
 - [Brigádnik/Brigádnička na recepcii](https://haszno.com/hu/allasok/kulso/552584) – Bratislava · **80**
 
 ## Colette Boutique s. r. o. (1)
@@ -2016,9 +2016,9 @@ Haszno Score: **74**/100
 
 ## Etops SK, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Office Manager](https://haszno.com/hu/allasok/kulso/582408) – Tomášikova 64a, Bratislava · **74**
+- [Office Manager](https://haszno.com/hu/allasok/kulso/582408) – Tomášikova 64a, Bratislava · **69**
 
 ## EURO-ŠTUKONZ, a.s. (3)
 
@@ -2484,9 +2484,9 @@ Haszno Score: **70**/100
 
 ## GQsystems, a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Business Development Manager – IT Services](https://haszno.com/hu/allasok/kulso/582471) – Bratislava · **75**
+- [Business Development Manager – IT Services](https://haszno.com/hu/allasok/kulso/582471) – Bratislava · **70**
 
 ## Grafton Slovakia s.r.o. (16)
 
@@ -2632,7 +2632,7 @@ Haszno Score: **76**/100
 
 ## HENKEL SLOVENSKO, spol. s r.o. (29)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Accounts payable Specialist with German language (m/f)](https://haszno.com/hu/allasok/kulso/609171) – Bratislava · **80**
 - [Senior Payroll specialist\: in-house payroll -Hungary (m/f)](https://haszno.com/hu/allasok/kulso/609022) – Bratislava · **78**
@@ -2642,7 +2642,7 @@ Haszno Score: **76**/100
 - [Expert Data Engineer (m/f)](https://haszno.com/hu/allasok/kulso/567093) – Bratislava · **72**
 - [SAP FI consultant (m/f)](https://haszno.com/hu/allasok/kulso/567007) – Bratislava · **76**
 - [Packaging Designer for Laundry and Home Care (m/f)](https://haszno.com/hu/allasok/kulso/566480) – Bratislava · **76**
-- [Invoice Price Variance Specialist (m/f)](https://haszno.com/hu/allasok/kulso/566452) – Bratislava · **76**
+- [Invoice Price Variance Specialist (m/f)](https://haszno.com/hu/allasok/kulso/566452) – Bratislava · **71**
 - [Jr Specialist Regulatory (m/f)](https://haszno.com/hu/allasok/kulso/565170) – Bratislava · **76**
 - [Senior Pricing Data Analyst (m/f)](https://haszno.com/hu/allasok/kulso/562252) – Bratislava · **74**
 - [Specialist GBS HR with German language (1-year contract) m/f](https://haszno.com/hu/allasok/kulso/557748) – Bratislava · **72**
@@ -6086,7 +6086,7 @@ Haszno Score: **74**/100
 
 ## Swiss Re (29)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Cloud Engineer](https://haszno.com/hu/allasok/kulso/594864) – Twin City B, Mlynské nivy, Bratislava · **67**
 - [Senior Digital Risk Advisor for Finance IT Risks (Hybrid)](https://haszno.com/hu/allasok/kulso/594596) – Mlynské nivy 12, Bratislava · **71**
@@ -6111,7 +6111,7 @@ Haszno Score: **73**/100
 - [Kubernetes Platform Engineer](https://haszno.com/hu/allasok/kulso/576486) – Twin City B, Mlynské nivy, Bratislava · **71**
 - [Data &amp; Analytics Expert (hybrid)](https://haszno.com/hu/allasok/kulso/574530) – Mlynské nivy, Bratislava · **80**
 - [Cloud Engineer - Managed Application Platform](https://haszno.com/hu/allasok/kulso/567046) – Twin City B, Mlynské nivy, Bratislava · **75**
-- [Executive Assistant &amp; Operations Associate (Temporary role - Maternity Cover)](https://haszno.com/hu/allasok/kulso/566450) – Mlynské nivy, Bratislava · **74**
+- [Executive Assistant &amp; Operations Associate (Temporary role - Maternity Cover)](https://haszno.com/hu/allasok/kulso/566450) – Mlynské nivy, Bratislava · **69**
 - [Senior Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/562263) – Twin City B, Mlynské nivy, Bratislava · **76**
 - [IT Resilience Technical Engineer (Hybrid option)](https://haszno.com/hu/allasok/kulso/557846) – Mlynské nivy 12, Bratislava · **75**
 - [Back Office Administrator with German](https://haszno.com/hu/allasok/kulso/556172) – Mlynské nivy 12, Bratislava · **74**
@@ -6925,9 +6925,9 @@ Haszno Score: **69**/100
 
 ## Yanfeng International Automotive Technology Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Senior Professional, HR - all genders (maternity leave cover)](https://haszno.com/hu/allasok/kulso/580661) – Bratislava · **79**
+- [Senior Professional, HR - all genders (maternity leave cover)](https://haszno.com/hu/allasok/kulso/580661) – Bratislava · **74**
 
 ## Yeme (8)
 

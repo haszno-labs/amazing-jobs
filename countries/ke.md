@@ -1,25 +1,20 @@
 # Kenya
 
-4 open jobs · 4 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+4 open jobs · 4 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Request for Proposals (RFP)\: UPGI Business Process Analysis and Process Documen](https://haszno.com/hu/allasok/kulso/657414) – BRAC INTERNATIONAL – Kenya · **70** · 🆕
-- [Board Member for Enterprise Risk, Internal Audit and Legal](https://haszno.com/hu/allasok/kulso/657418) – Aiducation International – Kenya · **70** · 🆕
 
 ## Aiducation International (1)
 
 Haszno Score: **70**/100
 
-- [Board Member for Enterprise Risk, Internal Audit and Legal](https://haszno.com/hu/allasok/kulso/657418) – Kenya · **70** · 🆕
+- [Board Member for Enterprise Risk, Internal Audit and Legal](https://haszno.com/hu/allasok/kulso/657418) – Kenya · **70**
 
 ## BRAC INTERNATIONAL (1)
 
 Haszno Score: **70**/100
 
-- [Request for Proposals (RFP)\: UPGI Business Process Analysis and Process Documen](https://haszno.com/hu/allasok/kulso/657414) – Kenya · **70** · 🆕
+- [Request for Proposals (RFP)\: UPGI Business Process Analysis and Process Documen](https://haszno.com/hu/allasok/kulso/657414) – Kenya · **70**
 
 ## Career Directions Limited (CDL) (1)
 

@@ -9976,7 +9976,7 @@ Haszno Score: **69**/100
 - [Influencer Marketing Specialist](https://haszno.com/hu/allasok/kulso/545249) – Praha · **65**
 - [Content Specialist](https://haszno.com/hu/allasok/kulso/544140) – Praha · **69**
 - [Senior Media Strategist](https://haszno.com/hu/allasok/kulso/540876) – Praha · **72**
-- [Data Engineer \| Azure &amp; Databricks \| Medior / Senior](https://haszno.com/hu/allasok/kulso/540875) – Praha · **74**
+- [Data Engineer \| Azure &amp; Databricks \| Medior / Senior](https://haszno.com/hu/allasok/kulso/540875) – Praha · **72**
 
 ## Půjčovna MARENT s. r. o. (1)
 

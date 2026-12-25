@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,663 open jobs
+1,664 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -14,7 +14,7 @@
 
 ## Administr. budova (1)
 
-- [Hasič / hasička, Duslo, a.s., prac. Šaľa](https://haszno.com/hu/allasok/kulso/567033) – Člen koncernu AGROFERT – Administr. budova, ev.č. 1236, okres Šaľa · **72**
+- [Hasič / hasička, Duslo, a.s., prac. Šaľa](https://haszno.com/hu/allasok/kulso/567033) – Člen koncernu AGROFERT – Administr. budova, ev.č. 1236, okres Šaľa · **67**
 
 ## Administratívna budova (1)
 
@@ -40,6 +40,10 @@
 ## Baka (1)
 
 - [Hľadáme spoľahlivých pracovníkov / pracovníčky na farme pre náš tím](https://haszno.com/hu/allasok/kulso/591913) – Personálna agentúra WORK s.r.o. – Baka · **79**
+
+## Bánovce nad Bebravou-Dolné Ozorovce (1)
+
+- [Obsluha CNC stroja vo výrobe nábytku](https://haszno.com/hu/allasok/kulso/674246) – Ľubomír Kočiš - výroba nábytku – K cintorínu 13, Bánovce nad Bebravou-Dolné Ozorovce · **67** · 🆕
 
 ## Bánovce nad Bebravou-Horné Ozorovce (5)
 
@@ -178,7 +182,7 @@
 - [Senior strojný projektant/projektantka (M/Ž)](https://haszno.com/hu/allasok/kulso/609044) – Persona Grata HR s.r.o. – Bratislava II · **84**
 - [Zdravotnícky asistent / Praktická sestra na súkromnej klinike](https://haszno.com/hu/allasok/kulso/609020) – Mazreku Medical s. r. o. – Bratislava II · **71**
 - [Sestra / zdravotnícky asistent / zubný asistent](https://haszno.com/hu/allasok/kulso/566501) – Mdent, s.r.o. – Bratislava II · **80**
-- [Elektroprojektant/ka MaR (M/Ž)](https://haszno.com/hu/allasok/kulso/582307) – Persona Grata HR s.r.o. – Bratislava II · **79**
+- [Elektroprojektant/ka MaR (M/Ž)](https://haszno.com/hu/allasok/kulso/582307) – Persona Grata HR s.r.o. – Bratislava II · **74**
 - [Senior strojný konštruktér/konštruktérka (M/Ž)](https://haszno.com/hu/allasok/kulso/582296) – Persona Grata HR s.r.o. – Bratislava II · **79**
 - [Sales Trainee](https://haszno.com/hu/allasok/kulso/585145) – Hilti Slovakia spol. s r.o. – Bratislava II · **71**
 
@@ -451,7 +455,7 @@
 ## Cífer (9)
 
 - [Operátor výroby nalievanie polyuretánu](https://haszno.com/hu/allasok/kulso/584440) – ADELE s.r.o. – Trnavská 41, Cífer · **77**
-- [Technológ v čokoládovom svete, Valeo food factory v Cíferi.](https://haszno.com/hu/allasok/kulso/582563) – I.D.C. Holding, a.s. – Cífer · **79**
+- [Technológ v čokoládovom svete, Valeo food factory v Cíferi.](https://haszno.com/hu/allasok/kulso/582563) – I.D.C. Holding, a.s. – Cífer · **74**
 - [Koordinátor/ka technického oddelenia - buď srdcom nášho technického tímu! GOLEMTECH s.r.o.](https://haszno.com/hu/allasok/kulso/587839) – GOLEM TECH,s.r.o. – Trnavská 20, Cífer · **79**
 - [Administratívny pracovník/čka - správa zmlúv a starostlivosť o existujúcich zákazníkov - GOLEMTECH](https://haszno.com/hu/allasok/kulso/587838) – GOLEM TECH,s.r.o. – Trnavská 20, Cífer · **79**
 - [Administratívno-technický asistent/ka - fakturácia, pokladničné systémy a platobné terminály - PEGAPROX](https://haszno.com/hu/allasok/kulso/587832) – GOLEM TECH,s.r.o. – Trnavská 20, Cífer · **79**
@@ -2103,9 +2107,9 @@
 
 - [IT Specialist](https://haszno.com/hu/allasok/kulso/575441) – Lear Corporation – Plavecký Štvrtok · **69**
 - [Skladník / Vodič retraku s praxou od 1648€ mesačne](https://haszno.com/hu/allasok/kulso/581965) – Lear Corporation – Plavecký Štvrtok · **69**
-- [Technik / Technička Industriálneho Inžinieringu od 2 676, EUR](https://haszno.com/hu/allasok/kulso/582530) – Lear Corporation – Plavecký Štvrtok · **69**
+- [Technik / Technička Industriálneho Inžinieringu od 2 676, EUR](https://haszno.com/hu/allasok/kulso/582530) – Lear Corporation – Plavecký Štvrtok · **64**
 - [Senior Material Analyst - Automotive](https://haszno.com/hu/allasok/kulso/582490) – Lear Corporation – Plavecký Štvrtok · **71**
-- [JIT System Administrator m/ž](https://haszno.com/hu/allasok/kulso/582468) – Lear Corporation – Plavecký Štvrtok · **69**
+- [JIT System Administrator m/ž](https://haszno.com/hu/allasok/kulso/582468) – Lear Corporation – Plavecký Štvrtok · **64**
 - [Inžinier technického rozvoja so zameraním na technologické systémy (m/ž)](https://haszno.com/hu/allasok/kulso/587156) – NAFTA a.s. – Plavecký Štvrtok · **71**
 - [Operátor/operátorka výroby v Plaveckom Štvrtku – montáž autosedačiek](https://haszno.com/hu/allasok/kulso/595070) – Lear Corporation – Plavecký Štvrtok · **67**
 
@@ -2314,7 +2318,7 @@
 
 - [TOP ponuka. Skladník s obsluhou VZV v BA. Mzda 1400€/mesiac](https://haszno.com/hu/allasok/kulso/578258) – INDEX NOSLUŠ s.r.o. – Na Pántoch, Rača · **82**
 - [Pracovník v sklade archívu Bratislava - Rača/Šajby. Mzda 1250€/mesiac](https://haszno.com/hu/allasok/kulso/578240) – INDEX NOSLUŠ s.r.o. – Rača · **82**
-- [Zástupca/zástupkyňa vedúceho predajne v PLANEO Bratislava Rača](https://haszno.com/hu/allasok/kulso/582215) – PLANEO – PLANEO Elektro, Púchovská, Rača · **69**
+- [Zástupca/zástupkyňa vedúceho predajne v PLANEO Bratislava Rača](https://haszno.com/hu/allasok/kulso/582215) – PLANEO – PLANEO Elektro, Púchovská, Rača · **64**
 - [Možnosť plánovania zmien - Hľadáme šikovných brigádnikov/brigádničky do knižného skladu v Bratislave – brigáda vhodná aj pre študentov](https://haszno.com/hu/allasok/kulso/587160) – A. MAMUT, s. r. o. – Rača · **67**
 - [Referent ekonomických činností rozpočtových organizácií](https://haszno.com/hu/allasok/kulso/592203) – Mestská časť Bratislava - Rača – Rača · **64**
 
@@ -2878,7 +2882,7 @@
 ## Trenčianske Stankovce (4)
 
 - [CNC ohýbanie (m/ž) - privítací bonus 500 EUR](https://haszno.com/hu/allasok/kulso/566246) – KMF (Precision Sheet Metal) s.r.o. – Trenčianske Stankovce · **80**
-- [Mechanik (m/ž) - nastavovač, mzda až 2000 eur](https://haszno.com/hu/allasok/kulso/567281) – Jecture Slovakia, s.r.o. – Johanna Vaillanta 3000/1, Trenčianske Stankovce · **75**
+- [Mechanik (m/ž) - nastavovač, mzda až 2000 eur](https://haszno.com/hu/allasok/kulso/567281) – Jecture Slovakia, s.r.o. – Johanna Vaillanta 3000/1, Trenčianske Stankovce · **70**
 - [Pracovná príležitosť pre manuálne zručných operátorov/operátorky výroby](https://haszno.com/hu/allasok/kulso/555336) – KMF (Precision Sheet Metal) s.r.o. – KMF Precision Sheet Metal s.r.o., Trenčianske Stankovce · **77**
 - [Senior Group Production Engineer - temporary contract](https://haszno.com/hu/allasok/kulso/592630) – Vaillant Industrial Slovakia s.r.o. – Trenčianske Stankovce · **81**
 
@@ -3182,7 +3186,7 @@
 
 - [Vodič/ka skupiny "C" - Rozvoz potravín v BB kraji](https://haszno.com/hu/allasok/kulso/609172) – Bidfood Slovakia s. r. o. – Vígľaš · **76**
 - [Čašník / čašníčka - rezort Masarykov Dvor](https://haszno.com/hu/allasok/kulso/556181) – AGROSEV, spol. s r.o. – Pstruša, Vígľaš · **72**
-- [Plánovač výroby / Plánovačka výroby](https://haszno.com/hu/allasok/kulso/582477) – PPS Group a.s. – PPS GROUP, a.s., Pstruša, Vígľaš · **77**
+- [Plánovač výroby / Plánovačka výroby](https://haszno.com/hu/allasok/kulso/582477) – PPS Group a.s. – PPS GROUP, a.s., Pstruša, Vígľaš · **72**
 
 ## Vígľaš-Pstruša (2)
 

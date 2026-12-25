@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-20 open jobs · 13 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+19 open jobs · 13 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,13 +30,12 @@ Haszno Score: **75**/100
 - [Sales Executive (WFH - Ubon Ratchathani)](https://haszno.com/hu/allasok/kulso/593032) – Thailand · **75**
 - [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Thailand · **75**
 
-## Cloudbeds (3)
+## Cloudbeds (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Advanced Support Coach - Thailand](https://haszno.com/hu/allasok/kulso/630855) – Thailand · remote · **76**
 - [Advanced Support Specialist - Payments, Thailand](https://haszno.com/hu/allasok/kulso/630832) – Thailand · remote · **78**
-- [Customer Support Coach – Integrations](https://haszno.com/hu/allasok/kulso/439148) – Thailand · remote · **69**
 
 ## Datadog (2)
 
@@ -89,6 +88,6 @@ Haszno Score: **73**/100
 
 ## Welo Global (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Bellatrix\: English &gt; Thai Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508682) – Thailand · remote · **76**
+- [Bellatrix\: English &gt; Thai Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508682) – Thailand · remote · **74**

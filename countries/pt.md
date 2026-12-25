@@ -87,9 +87,9 @@ Haszno Score: **77**/100
 
 ## Codurance (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Finance Manager - Portugal](https://haszno.com/hu/allasok/kulso/389576) – Portugal · **65**
+- [Finance Manager - Portugal](https://haszno.com/hu/allasok/kulso/389576) – Portugal · **62**
 
 ## Connexall (1)
 

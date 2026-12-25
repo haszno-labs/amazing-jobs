@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-206 open jobs · 88 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+206 open jobs · 88 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Sweetcarolinatravels – Spain · **75** · 🆕
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Sweetcarolinatravels – Spain · **75** · 🆕
@@ -14,7 +14,6 @@
 - [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Arsys – Spain · **70** · 🆕
 - [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Nombre – Spain · **75** · 🆕
 - [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Lifebit – Barcelona, Catalonia, Spain · remote · **71** · 🆕
-- [Consultor/a Senior de Negocio (Teletrabajo)](https://haszno.com/hu/allasok/kulso/657521) – Grupo NS – Spain · **73** · 🆕
 
 ## 1NCE (1)
 
@@ -231,7 +230,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Consultor/a Senior de Negocio (Teletrabajo)](https://haszno.com/hu/allasok/kulso/657521) – Spain · **73** · 🆕
+- [Consultor/a Senior de Negocio (Teletrabajo)](https://haszno.com/hu/allasok/kulso/657521) – Spain · **73**
 
 ## Hopper (1)
 
@@ -646,7 +645,7 @@ Haszno Score: **79**/100
 - [Alpheratz Project - Catalan (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572730) – Spain · remote · **81**
 - [Alpheratz Project - Galician (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572729) – Spain · remote · **81**
 - [Alpheratz Project - Valencia (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572727) – Spain · remote · **81**
-- [MSR Project - Spanish (Spain) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508430) – Spain · remote · **81**
+- [MSR Project - Spanish (Spain) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508430) – Spain · remote · **79**
 - [Andromeda Delta - Audio Transcription Adjudicator V2 - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/435182) – Spain · remote · **74**
 - [Andromeda Delta - Audio Transcription Rater V2 - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/422661) – Spain · remote · **74**
 

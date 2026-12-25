@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/gb.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T11:02:09.156Z</updated>
+  <updated>2026-12-25T13:11:29.141Z</updated>
   <entry>
     <title>Agentic Engineer | Belfast | Graduate to Mid-Level (0-5 years experience) – Vantage Point Global</title>
     <id>https://haszno.com/hu/allasok/kulso/673604</id>
@@ -45,6 +45,14 @@
     <published>2026-12-25T06:28:28.000Z</published>
     <updated>2026-12-25T06:28:28.000Z</updated>
     <summary>United Kingdom · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Regulatory and Start Up Specialist – Precision Medicine Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/674880</id>
+    <link href="https://haszno.com/hu/allasok/kulso/674880"/>
+    <published>2026-12-25T06:15:56.000Z</published>
+    <updated>2026-12-25T06:15:56.000Z</updated>
+    <summary>remote · Haszno Score 83/100</summary>
   </entry>
   <entry>
     <title>Account Partner – Veeva Systems</title>
@@ -93,6 +101,14 @@
     <published>2026-12-25T05:32:12.000Z</published>
     <updated>2026-12-25T05:32:12.000Z</updated>
     <summary>United Kingdom · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Supervising Psychotherapist (UK) – Limbic</title>
+    <id>https://haszno.com/hu/allasok/kulso/674885</id>
+    <link href="https://haszno.com/hu/allasok/kulso/674885"/>
+    <published>2026-12-25T05:13:16.000Z</published>
+    <updated>2026-12-25T05:13:16.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Talent Acquisition Partner – Keyfactor, Inc.</title>
@@ -247,14 +263,6 @@
     <summary>Belfast, Northern Ireland, UK · remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
-    <title>Senior AI Engineer – NewDay</title>
-    <id>https://haszno.com/hu/allasok/kulso/663277</id>
-    <link href="https://haszno.com/hu/allasok/kulso/663277"/>
-    <published>2026-12-24T20:41:54.861Z</published>
-    <updated>2026-12-24T20:41:54.861Z</updated>
-    <summary>London Area, United Kingdom · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
     <title>Procurement Relationship Manager – FindCore</title>
     <id>https://haszno.com/hu/allasok/kulso/671817</id>
     <link href="https://haszno.com/hu/allasok/kulso/671817"/>
@@ -397,13 +405,5 @@
     <published>2026-12-24T20:19:05.540Z</published>
     <updated>2026-12-24T20:19:05.540Z</updated>
     <summary>Luton · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Automotive Sales Executive (Motor / Car) – FindCore</title>
-    <id>https://haszno.com/hu/allasok/kulso/671835</id>
-    <link href="https://haszno.com/hu/allasok/kulso/671835"/>
-    <published>2026-12-24T20:17:34.613Z</published>
-    <updated>2026-12-24T20:17:34.613Z</updated>
-    <summary>Gateshead · Haszno Score 78/100</summary>
   </entry>
 </feed>

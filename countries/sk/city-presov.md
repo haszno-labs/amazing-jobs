@@ -670,9 +670,9 @@ Haszno Score: **68**/100
 
 ## TWF Consulting, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Údržba budovy - §21 nutný, Prešov](https://haszno.com/hu/allasok/kulso/582366) – Prešov · **77**
+- [Údržba budovy - §21 nutný, Prešov](https://haszno.com/hu/allasok/kulso/582366) – Prešov · **72**
 
 ## UNIQA Group Services (2)
 

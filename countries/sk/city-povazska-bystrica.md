@@ -155,9 +155,9 @@ Haszno Score: **75**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Pracovník/čka výroby na vstrekolisy – stabilná práca v trojzmennom režime v Považskej Bystrici](https://haszno.com/hu/allasok/kulso/567186) – Považská Bystrica · **72**
+- [Pracovník/čka výroby na vstrekolisy – stabilná práca v trojzmennom režime v Považskej Bystrici](https://haszno.com/hu/allasok/kulso/567186) – Považská Bystrica · **67**
 
 ## Mateso s. r. o. (2)
 

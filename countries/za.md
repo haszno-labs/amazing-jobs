@@ -1,12 +1,8 @@
 # South Africa – Dél-afrikai Köztársaság
 
-23 open jobs · 21 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+23 open jobs · 21 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – Job Mobz – South Africa · **75** · 🆕
 
 ## 1Nebula (1)
 
@@ -72,7 +68,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – South Africa · **75** · 🆕
+- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – South Africa · **75**
 
 ## JWC Distribution Inc. (1)
 

@@ -1,16 +1,13 @@
 # Chile
 
-19 open jobs · 13 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
+19 open jobs · 13 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [HR Specialist](https://haszno.com/hu/allasok/kulso/662116) – Learntastic – Chile · **75** · 🆕
 - [Delivery Manager (Datacenter Field Services) - Chile](https://haszno.com/hu/allasok/kulso/662143) – Rebootmonkey – Chile · **75** · 🆕
-- [Senior - Backend Java - Chile](https://haszno.com/hu/allasok/kulso/657429) – Imagemaker – Chile · **73** · 🆕
-- [Desarrollador FullStack Java/React - CL](https://haszno.com/hu/allasok/kulso/657430) – Imagemaker – Chile · **73** · 🆕
-- [Desarrollador FullStack Java / React - Senior - CL](https://haszno.com/hu/allasok/kulso/657432) – Imagemaker – Chile · **73** · 🆕
 
 ## BairesDev (1)
 
@@ -48,9 +45,9 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Desarrollador FullStack Java / React - Senior - CL](https://haszno.com/hu/allasok/kulso/657432) – Chile · **73** · 🆕
-- [Desarrollador FullStack Java/React - CL](https://haszno.com/hu/allasok/kulso/657430) – Chile · **73** · 🆕
-- [Senior - Backend Java - Chile](https://haszno.com/hu/allasok/kulso/657429) – Chile · **73** · 🆕
+- [Desarrollador FullStack Java / React - Senior - CL](https://haszno.com/hu/allasok/kulso/657432) – Chile · **73**
+- [Desarrollador FullStack Java/React - CL](https://haszno.com/hu/allasok/kulso/657430) – Chile · **73**
+- [Senior - Backend Java - Chile](https://haszno.com/hu/allasok/kulso/657429) – Chile · **73**
 
 ## Learntastic (1)
 

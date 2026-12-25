@@ -1,14 +1,19 @@
 # China – Kína
 
-48 open jobs · 37 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+55 open jobs · 37 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Airbnb – Beijing, China · **74** · 🆕
+- [Senior Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675125) – Bjak – China · remote · **78** · 🆕
+- [Recruiter (Global Hiring)](https://haszno.com/hu/allasok/kulso/675126) – Bjak – China · remote · **76** · 🆕
+- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/675127) – Bjak – China · remote · **76** · 🆕
+- [Global Recruiter](https://haszno.com/hu/allasok/kulso/675128) – Bjak – China · remote · **76** · 🆕
+- [Senior Technical Recruiter (Global)](https://haszno.com/hu/allasok/kulso/675129) – Bjak – China · remote · **78** · 🆕
+- [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – Bjak – China · remote · **78** · 🆕
 - [County One sales](https://haszno.com/hu/allasok/kulso/666388) – GE HealthCare – China · **80** · 🆕
-- [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Airbnb – Beijing, China · **74** · 🆕
-- [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – Syneos Health India Private Limited – China · **88** · 🆕
 
 ## ABB (1)
 
@@ -35,11 +40,12 @@ Haszno Score: **77**/100
 
 - [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – China · **77**
 
-## Airbnb (1)
+## Airbnb (2)
 
 Haszno Score: **74**/100
 
-- [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Beijing, China · **74** · 🆕
+- [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Beijing, China · **74** · 🆕
+- [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Beijing, China · **74**
 
 ## Amgen (2)
 
@@ -54,10 +60,16 @@ Haszno Score: **75**/100
 
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75**
 
-## Bjak (3)
+## Bjak (9)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
+- [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – China · remote · **78** · 🆕
+- [Senior Technical Recruiter (Global)](https://haszno.com/hu/allasok/kulso/675129) – China · remote · **78** · 🆕
+- [Global Recruiter](https://haszno.com/hu/allasok/kulso/675128) – China · remote · **76** · 🆕
+- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/675127) – China · remote · **76** · 🆕
+- [Recruiter (Global Hiring)](https://haszno.com/hu/allasok/kulso/675126) – China · remote · **76** · 🆕
+- [Senior Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675125) – China · remote · **78** · 🆕
 - [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/485547) – China · **73**
 - [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/485523) – China · **73**
 - [Engineering Manager - AI-Native Email App](https://haszno.com/hu/allasok/kulso/485478) – China · **73**
@@ -191,7 +203,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **88**/100
 
-- [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – China · **88** · 🆕
+- [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – China · **88**
 
 ## TCL.Online Services Incorporated (1)
 
@@ -213,11 +225,11 @@ Haszno Score: **75**/100
 
 ## Welo Global (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – China · **80**
-- [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508680) – China · remote · **76**
-- [Bellatrix\: Japanese &gt; Simplified Chinese Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508679) – China · remote · **76**
+- [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508680) – China · remote · **74**
+- [Bellatrix\: Japanese &gt; Simplified Chinese Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508679) – China · remote · **74**
 
 ## Z1 Tech (1)
 

@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-317 open jobs · 47 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+318 open jobs · 47 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Bjak – Austria · remote · **74** · 🆕
 - [Account Executive Österreich (d/w/m)](https://haszno.com/hu/allasok/kulso/671068) – hello again GmbH – Austria · **78** · 🆕
 - [Mitarbeiter Kassa (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663954) – SPAR Österreich – Austria · **76** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/663955) – SPAR Österreich – Austria · **76** · 🆕
@@ -58,10 +59,11 @@ Haszno Score: **72**/100
 - [Hydraulic Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/548296) – Austria · **74**
 - [Werkstudent (m/f/d) im Bereich Material Science für 6h/Woche](https://haszno.com/hu/allasok/kulso/544526) – Austria · **74**
 
-## Bjak (4)
+## Bjak (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
+- [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Austria · remote · **74** · 🆕
 - [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **74**
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **74**
 - [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **76**

@@ -133,9 +133,9 @@ Haszno Score: **68**/100
 
 ## AuJob s.r.o., Personálna agentúra (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [IT koordinátor/ka](https://haszno.com/hu/allasok/kulso/588135) – Bratislava · **74**
+- [IT koordinátor/ka](https://haszno.com/hu/allasok/kulso/588135) – Bratislava · **77**
 
 ## AUMOVIO Slovakia s. r. o. (1)
 
@@ -307,9 +307,9 @@ Haszno Score: **74**/100
 
 ## Continental (1)
 
-Haszno Score: **46**/100
+Haszno Score: **44**/100
 
-- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **46**
+- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **44**
 
 ## Continental Tires Slovakia, s.r.o. (2)
 
@@ -822,9 +822,9 @@ Haszno Score: **82**/100
 
 ## Lear Corporation (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [JIT System Administrator m/ž](https://haszno.com/hu/allasok/kulso/582468) – Plavecký Štvrtok · **69**
+- [JIT System Administrator m/ž](https://haszno.com/hu/allasok/kulso/582468) – Plavecký Štvrtok · **64**
 - [IT Specialist](https://haszno.com/hu/allasok/kulso/575441) – Plavecký Štvrtok · **69**
 
 ## LEKOS - Internet a televízia (1)

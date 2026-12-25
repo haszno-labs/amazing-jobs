@@ -1,6 +1,6 @@
 # Poland – Lengyelország
 
-594 open jobs · 80 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+596 open jobs · 81 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,14 +9,14 @@
 - [Customer Service Representative with German and English](https://haszno.com/hu/allasok/kulso/670962) – WNS Global Services – Poland · **75** · 🆕
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Poland)](https://haszno.com/hu/allasok/kulso/671003) – Flosum – Poland · **77** · 🆕
 - [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/671097) – Össur – Poland · **75** · 🆕
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/674881) – Nearform – Poland · remote · **80** · 🆕
+- [Senior Products Portfolio &amp; Program Lead - T&amp;W](https://haszno.com/hu/allasok/kulso/674882) – Lingaro – Poland · remote · **80** · 🆕
 - [Specjalistka/Specjalista ds. weryfikacji i analiz transakcji](https://haszno.com/hu/allasok/kulso/670666) – PKO Bank Polski – Polonia · **82** · 🆕
 - [Senior Internal Communication Specialist](https://haszno.com/hu/allasok/kulso/670667) – Allegro – Polonia · **78** · 🆕
 - [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/670693) – PKO Bank Polski – Polonia · **84** · 🆕
 - [Technical Partneship Manager](https://haszno.com/hu/allasok/kulso/666472) – myPOS – Poland · **70** · 🆕
 - [Księgowy / Księgowa GL](https://haszno.com/hu/allasok/kulso/663960) – LPP – Polonia · **74** · 🆕
 - [Key Account Manager E-commerce &amp; Marketplace (Poland)](https://haszno.com/hu/allasok/kulso/662070) – tesa – Poland · **73** · 🆕
-- [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Description Ciklum – Poland · **77** · 🆕
-- [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – RubyPlay – Poland · **70** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -201,7 +201,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **77**/100
 
-- [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Poland · **77** · 🆕
+- [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Poland · **77**
 
 ## DIB Travel (1)
 
@@ -393,10 +393,11 @@ Haszno Score: **75**/100
 
 - [Underwriting Excellence Associate](https://haszno.com/hu/allasok/kulso/622506) – Poland · **75**
 
-## Lingaro (16)
+## Lingaro (17)
 
 Haszno Score: **74**/100
 
+- [Senior Products Portfolio &amp; Program Lead - T&amp;W](https://haszno.com/hu/allasok/kulso/674882) – Poland · remote · **80** · 🆕
 - [Data Engineering Tech Lead - freelance](https://haszno.com/hu/allasok/kulso/591147) – Poland · remote · **80**
 - [Azure Data Architect - freelance](https://haszno.com/hu/allasok/kulso/455568) – Poland · remote · **73**
 - [Fullstack Java Developer](https://haszno.com/hu/allasok/kulso/410103) – Poland · remote · **75**
@@ -699,6 +700,12 @@ Haszno Score: **77**/100
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Poland · **80**
 - [Senior SAP FICA Developer with German](https://haszno.com/hu/allasok/kulso/464600) – Poland · **73**
 
+## Nearform (1)
+
+Haszno Score: **80**/100
+
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/674881) – Poland · remote · **80** · 🆕
+
 ## OpenAI (1)
 
 Haszno Score: **82**/100
@@ -864,7 +871,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – Poland · **70** · 🆕
+- [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – Poland · **70**
 
 ## Samsara (2)
 

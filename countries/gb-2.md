@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,575 open jobs · 1,065 companies · Haszno Score 77/100 · 🆕 86 new in 24 h
+4,573 open jobs · 1,067 companies · Haszno Score 77/100 · 🆕 75 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -428,13 +428,12 @@ Haszno Score: **84**/100
 - [Specification Sales Manager](https://haszno.com/hu/allasok/kulso/554967) – London · **84**
 - [Trainee Recruitment Consultant - US Team - Fast Progression](https://haszno.com/hu/allasok/kulso/541690) – Bristol · **84**
 
-## Rithum (3)
+## Rithum (2)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Product Manager, Technical](https://haszno.com/hu/allasok/kulso/500083) – United Kingdom · remote · **78**
 - [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/491726) – United Kingdom · remote · **76**
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/393212) – United Kingdom · remote · **73**
 
 ## Ritz Recruitment Ltd (2)
 
@@ -651,9 +650,9 @@ Haszno Score: **77**/100
 Haszno Score: **76**/100
 
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – United Kingdom · **77** · 🆕
-- [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **77** · 🆕
-- [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **77** · 🆕
-- [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – United Kingdom · **77** · 🆕
+- [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **77**
+- [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **77**
+- [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – United Kingdom · **77**
 - [Enterprise Core Account Executive, UK](https://haszno.com/hu/allasok/kulso/491725) – United Kingdom · remote · **78**
 - [Installation Manager](https://haszno.com/hu/allasok/kulso/491722) – United Kingdom · remote · **76**
 - [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/491719) – United Kingdom · remote · **76**
@@ -1218,7 +1217,7 @@ Haszno Score: **75**/100
 - [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **75** · 🆕
 - [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **75** · 🆕
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – United Kingdom · **75** · 🆕
-- [Global Itinerary Specialist](https://haszno.com/hu/allasok/kulso/657516) – United Kingdom · **75** · 🆕
+- [Global Itinerary Specialist](https://haszno.com/hu/allasok/kulso/657516) – United Kingdom · **75**
 
 ## Swoogo (2)
 
@@ -1297,9 +1296,9 @@ Haszno Score: **73**/100
 
 ## Taxandadvise (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Client Manager / Accountant](https://haszno.com/hu/allasok/kulso/549309) – London · **61**
+- [Client Manager / Accountant](https://haszno.com/hu/allasok/kulso/549309) – London · **59**
 
 ## Taylor Rose Recruitment Ltd (4)
 
@@ -1362,13 +1361,13 @@ Haszno Score: **78**/100
 
 ## Temporal Technologies (8)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Senior Platform Architect, EMEA](https://haszno.com/hu/allasok/kulso/524900) – United Kingdom · remote · **80**
 - [Account Executive, Commercial New Logo](https://haszno.com/hu/allasok/kulso/484784) – United Kingdom · remote · **73**
-- [Sales Director, Commercial](https://haszno.com/hu/allasok/kulso/484778) – United Kingdom · remote · **76**
-- [Manager, Developer Advocacy (EMEA)](https://haszno.com/hu/allasok/kulso/484777) – United Kingdom · remote · **78**
-- [Senior Account Executive, Growth](https://haszno.com/hu/allasok/kulso/484776) – United Kingdom · remote · **78**
+- [Sales Director, Commercial](https://haszno.com/hu/allasok/kulso/484778) – United Kingdom · remote · **71**
+- [Manager, Developer Advocacy (EMEA)](https://haszno.com/hu/allasok/kulso/484777) – United Kingdom · remote · **73**
+- [Senior Account Executive, Growth](https://haszno.com/hu/allasok/kulso/484776) – United Kingdom · remote · **73**
 - [Business Development Representative, EMEA](https://haszno.com/hu/allasok/kulso/468220) – United Kingdom · remote · **75**
 - [Senior Solutions Architect, Commercial](https://haszno.com/hu/allasok/kulso/426958) – United Kingdom · remote · **73**
 - [Senior Account Executive, FSI](https://haszno.com/hu/allasok/kulso/426954) – United Kingdom · remote · **73**
@@ -1397,9 +1396,9 @@ Haszno Score: **81**/100
 
 ## Tether Operations Limited (2)
 
-Haszno Score: **91**/100
+Haszno Score: **90**/100
 
-- [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **91**
+- [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **89**
 - [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/518304) – UK Only · remote · **91**
 
 ## Thames Water Utilities Limited (21)
@@ -1438,7 +1437,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Digital Product Specialist](https://haszno.com/hu/allasok/kulso/657535) – United Kingdom · **75** · 🆕
+- [Digital Product Specialist](https://haszno.com/hu/allasok/kulso/657535) – United Kingdom · **75**
 - [Senior Network Lead](https://haszno.com/hu/allasok/kulso/593025) – United Kingdom · **75**
 - [Placement Support Executive -Remote](https://haszno.com/hu/allasok/kulso/481316) – United Kingdom · **68**
 
@@ -2358,10 +2357,10 @@ Haszno Score: **74**/100
 
 ## Welo Global (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [MSR Project - English (United Kingdom) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508435) – United Kingdom · remote · **81**
-- [MSR Project - English (United Kingdom) Quality Control](https://haszno.com/hu/allasok/kulso/508434) – United Kingdom · remote · **81**
+- [MSR Project - English (United Kingdom) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508435) – United Kingdom · remote · **79**
+- [MSR Project - English (United Kingdom) Quality Control](https://haszno.com/hu/allasok/kulso/508434) – United Kingdom · remote · **79**
 
 ## Wesleyan (2)
 

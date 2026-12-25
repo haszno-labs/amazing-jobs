@@ -1,11 +1,12 @@
 # Mexico – Mexikó
 
-126 open jobs · 77 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+127 open jobs · 78 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Inside Sales](https://haszno.com/hu/allasok/kulso/675113) – HomeLight – Mexico · remote · **75** · 🆕
 - [Accounting Assistant (Construction) - Bilingual (Spanish and English)](https://haszno.com/hu/allasok/kulso/670972) – Virtual Construction Assistants – Mexico · **73** · 🆕
 - [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Welo Global – Mexico · remote · **83** · 🆕
 - [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Dandy – Mexico · remote · **84** · 🆕
@@ -15,8 +16,6 @@
 - [Shield Operations Manager](https://haszno.com/hu/allasok/kulso/662115) – Guesty – Mexico · **73** · 🆕
 - [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – GSB Solutions – Mexico · **75** · 🆕
 - [Field Service Technician - Overnight Travel Required 5 Days per Week](https://haszno.com/hu/allasok/kulso/662168) – Veralto – Mexico · **70** · 🆕
-- [Media Buyer (Lead Generation)](https://haszno.com/hu/allasok/kulso/657455) – We Clone You – Mexico · **73** · 🆕
-- [Virtual Assistant - Group Product Manager (Consumer Fintech)](https://haszno.com/hu/allasok/kulso/657456) – We Clone You – Mexico · **73** · 🆕
 
 ## Accendra Health, Inc. (1)
 
@@ -204,6 +203,12 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Shield Operations Manager](https://haszno.com/hu/allasok/kulso/662115) – Mexico · **73** · 🆕
+
+## HomeLight (1)
+
+Haszno Score: **75**/100
+
+- [Inside Sales](https://haszno.com/hu/allasok/kulso/675113) – Mexico · remote · **75** · 🆕
 
 ## Horizon3.ai (1)
 
@@ -497,8 +502,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Virtual Assistant - Group Product Manager (Consumer Fintech)](https://haszno.com/hu/allasok/kulso/657456) – Mexico · **73** · 🆕
-- [Media Buyer (Lead Generation)](https://haszno.com/hu/allasok/kulso/657455) – Mexico · **73** · 🆕
+- [Virtual Assistant - Group Product Manager (Consumer Fintech)](https://haszno.com/hu/allasok/kulso/657456) – Mexico · **73**
+- [Media Buyer (Lead Generation)](https://haszno.com/hu/allasok/kulso/657455) – Mexico · **73**
 
 ## Welo Global (6)
 
@@ -506,7 +511,7 @@ Haszno Score: **78**/100
 
 - [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Mexico · remote · **83** · 🆕
 - [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **81**
-- [AIS Operations Specialist](https://haszno.com/hu/allasok/kulso/508683) – Mexico · remote · **80**
+- [AIS Operations Specialist](https://haszno.com/hu/allasok/kulso/508683) – Mexico · remote · **78**
 - [Hydrus - Voice Contributor - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/500319) – Mexico · remote · **74**
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/500314) – Mexico · remote · **76**
 - [Associate Quality Analyst - Generative AI Data Quality](https://haszno.com/hu/allasok/kulso/491980) – Mexico · remote · **76**

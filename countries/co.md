@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-59 open jobs · 41 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
+59 open jobs · 41 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – The Ward Law Group – Colombia · **75** · 🆕
 - [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Sweetcarolinatravels – Colombia · **75** · 🆕
@@ -14,14 +14,12 @@
 - [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – TeamTalent – Colombia · **60** · 🆕
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Sweetcarolinatravels – Colombia · **75** · 🆕
 - [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – The Ward Law Group – Colombia · **75** · 🆕
-- [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – The Intern Group – Colombia · **70** · 🆕
-- [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Colombia · **85** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
 Haszno Score: **85**/100
 
-- [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – Colombia · **85** · 🆕
+- [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – Colombia · **85**
 
 ## AffiniPay (1)
 
@@ -248,7 +246,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – Colombia · **70** · 🆕
+- [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – Colombia · **70**
 
 ## The Ward Law Group (2)
 

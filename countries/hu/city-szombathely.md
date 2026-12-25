@@ -6,9 +6,9 @@
 
 ## Aladdin Medical Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/392435) – Szombathely · **78**
+- [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/392435) – Szombathely · **75**
 
 ## Alpok Audit Bt. (1)
 

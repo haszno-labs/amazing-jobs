@@ -62,6 +62,6 @@ Haszno Score: **81**/100
 
 ## Welo Global (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Bellatrix\: English &gt; Turkish Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508681) – Türkiye · remote · **76**
+- [Bellatrix\: English &gt; Turkish Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508681) – Türkiye · remote · **74**

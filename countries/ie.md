@@ -1,12 +1,13 @@
 # Ireland – Írország
 
-50 open jobs · 35 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+51 open jobs · 36 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Action1 – Ireland · **78** · 🆕
+- [Trust &amp; Safety Policy - User Rights Policy Senior Specialist (IE)](https://haszno.com/hu/allasok/kulso/674886) – Reddit – Ireland · remote · **82** · 🆕
 - [Financial Crime Compliance Analyst](https://haszno.com/hu/allasok/kulso/665660) – Trolley – Ireland · remote · **74** · 🆕
 - [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Action1 – Ireland · **78** · 🆕
 
@@ -111,10 +112,10 @@ Haszno Score: **91**/100
 
 ## Grafana Labs (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **78**
-- [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **80**
+- [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **75**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/491733) – Ireland · remote · **71**
 - [Product Marketing Operations Manager \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/405823) – Ireland · remote · **73**
 - [Senior Product Manager, App o11y \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/405818) – Ireland · remote · **73**
@@ -178,6 +179,12 @@ Haszno Score: **72**/100
 Haszno Score: **68**/100
 
 - [Senior Technical Product Specialist - Ireland](https://haszno.com/hu/allasok/kulso/472991) – Ireland · **68**
+
+## Reddit (1)
+
+Haszno Score: **82**/100
+
+- [Trust &amp; Safety Policy - User Rights Policy Senior Specialist (IE)](https://haszno.com/hu/allasok/kulso/674886) – Ireland · remote · **82** · 🆕
 
 ## Rise Technical Recruitment Limited (1)
 

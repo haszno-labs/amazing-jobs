@@ -1546,9 +1546,9 @@ Haszno Score: **57**/100
 
 ## Antal International s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Production manager / FMCG – Brno](https://haszno.com/hu/allasok/kulso/581898) – Brno · **77**
+- [Production manager / FMCG – Brno](https://haszno.com/hu/allasok/kulso/581898) – Brno · **72**
 
 ## ANTALON s.r.o. (1)
 

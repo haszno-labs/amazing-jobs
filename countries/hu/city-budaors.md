@@ -1,12 +1,8 @@
 # Budaörs · Hungary – Magyarország
 
-51 open jobs · 29 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+51 open jobs · 29 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Melon Hr Technology Kft. – Budaörs · **88** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -22,9 +18,9 @@ Haszno Score: **78**/100
 
 ## Auchan Retail Magyarország (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Buying Director](https://haszno.com/hu/allasok/kulso/581800) – Budaörs · **75**
+- [Buying Director](https://haszno.com/hu/allasok/kulso/581800) – Budaörs · **70**
 
 ## Bbox Solutions Kft. (1)
 
@@ -113,7 +109,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **88**/100
 
-- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Budaörs · **88** · 🆕
+- [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Budaörs · **88**
 - [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **88**
 
 ## Mercarius Kft. (1)
@@ -175,10 +171,10 @@ Haszno Score: **81**/100
 
 ## Tesco Magyarország (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [CE Demand Planning Assistant](https://haszno.com/hu/allasok/kulso/643067) – Budaörs · remote · **78**
-- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **76**
+- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **71**
 
 ## UPS (3)
 

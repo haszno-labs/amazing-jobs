@@ -48,9 +48,9 @@ Haszno Score: **77**/100
 
 ## Magyar Allamkincstar (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Felülvizsgálati és ellenőrzési referens (Szekszárd)](https://haszno.com/hu/allasok/kulso/507655) – Szekszárd · **83**
+- [Felülvizsgálati és ellenőrzési referens (Szekszárd)](https://haszno.com/hu/allasok/kulso/507655) – Szekszárd · **81**
 
 ## Magyar Posta Zrt. (1)
 

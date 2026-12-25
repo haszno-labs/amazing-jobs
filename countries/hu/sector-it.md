@@ -1,11 +1,12 @@
 # IT · Hungary – Magyarország
 
-378 open jobs · 219 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+379 open jobs · 220 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Norsk Hydro – Budapest · **80** · 🆕
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/673593) – SEON – Budapest · **79** · 🆕
 - [IT System Engineer](https://haszno.com/hu/allasok/kulso/669397) – Spacetek Technology AG – Hungary · **70** · 🆕
 - [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/669239) – Fachhochschule Nordwestschweiz – Fhnw · **77** · 🆕
@@ -16,7 +17,6 @@
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/669245) – Accenture Korlátolt Felelősségű Tarsasag – Hungary · **81** · 🆕
 - [ERP support JUNIOR készletgazdálkodási tapasztalattal](https://haszno.com/hu/allasok/kulso/669398) – Bmd Rendszerhaz Kft. – Budapest · **78** · 🆕
 - [RENDSZERSZERVEZŐ (BEFEKTETÉSI RENDSZEREK)](https://haszno.com/hu/allasok/kulso/669253) – Raiffeisen Bank Zrt. – Budapest · **88** · 🆕
-- [Senior Security Analyst - Security Operations Center](https://haszno.com/hu/allasok/kulso/660496) – Swissquote Bank SA – Hungary · **70** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -97,9 +97,9 @@ Haszno Score: **77**/100
 
 ## Arriva Hungary Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [IT &amp; Digital Lead](https://haszno.com/hu/allasok/kulso/507651) – Budapest · **73**
+- [IT &amp; Digital Lead](https://haszno.com/hu/allasok/kulso/507651) – Budapest · **71**
 
 ## Asahi Ce Europe Services S R O (1)
 
@@ -175,9 +175,9 @@ Haszno Score: **80**/100
 
 ## BlackBelt Technology (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Senior Python Developer](https://haszno.com/hu/allasok/kulso/97285) – Hungary · remote · **74**
+- [Senior Python Developer](https://haszno.com/hu/allasok/kulso/97285) – Hungary · remote · **69**
 - [Java Software Developer](https://haszno.com/hu/allasok/kulso/96) – Hungary · remote · **74**
 
 ## Blackrock Hungary Kft. (2)
@@ -575,9 +575,9 @@ Haszno Score: **78**/100
 
 ## Groupama Biztosito Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/507652) – Budapest · **80**
+- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/507652) – Budapest · **78**
 
 ## Harman Becker Kft. (1)
 
@@ -713,9 +713,9 @@ Haszno Score: **77**/100
 
 ## Kostal Global Business Services Center Kft. (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Senior IT SAP PP Application Consultant](https://haszno.com/hu/allasok/kulso/581797) – Budapest · remote · **74**
+- [Senior IT SAP PP Application Consultant](https://haszno.com/hu/allasok/kulso/581797) – Budapest · remote · **69**
 - [Senior IT SAP PP Application Consultant](https://haszno.com/hu/allasok/kulso/515890) – Hungary · **72**
 - [Senior IT SAP EWM Specialist](https://haszno.com/hu/allasok/kulso/515888) – Hungary · **72**
 - [Senior IT PLM Master Data Specialist](https://haszno.com/hu/allasok/kulso/484072) – Hungary · **70**
@@ -1005,6 +1005,12 @@ Haszno Score: **65**/100
 
 - [AWS Cloud Developer](https://haszno.com/hu/allasok/kulso/475792) – Hungary · **65**
 
+## Norsk Hydro (1)
+
+Haszno Score: **80**/100
+
+- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **80** · 🆕
+
 ## Nufarm Hungaria Kft. (1)
 
 Haszno Score: **73**/100
@@ -1262,7 +1268,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Senior Security Analyst - Security Operations Center](https://haszno.com/hu/allasok/kulso/660496) – Hungary · **70** · 🆕
+- [Senior Security Analyst - Security Operations Center](https://haszno.com/hu/allasok/kulso/660496) – Hungary · **70**
 
 ## TAKKT Group (1)
 

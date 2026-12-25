@@ -136,10 +136,10 @@ Haszno Score: **88**/100
 
 ## Mercedes-Benz Group (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/663279) – Kecskemét · **80**
-- [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Kecskemét · **80**
+- [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Kecskemét · **75**
 
 ## Meta Hungary Kft. (2)
 

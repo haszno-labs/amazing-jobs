@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-30 open jobs · 26 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+29 open jobs · 25 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -53,12 +53,6 @@ Haszno Score: **75**/100
 Haszno Score: **74**/100
 
 - [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74**
-
-## Collibra (1)
-
-Haszno Score: **77**/100
-
-- [Staff Customer Engineer](https://haszno.com/hu/allasok/kulso/439102) – United Arab Emirates · remote · **77**
 
 ## Core42 (1)
 
