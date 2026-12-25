@@ -1,10 +1,16 @@
 # United States – Egyesült Államok
 
-3,715 open jobs · 1,828 companies · Haszno Score 73/100 · 🆕 419 new in 24 h
+3,718 open jobs · 1,828 companies · Haszno Score 73/100 · 🆕 408 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
+
+## Radish Lab (1)
+
+Haszno Score: **65**/100
+
+- [Senior UI/UX Designer at Social Impact-Focused Design Agency](https://haszno.com/hu/allasok/kulso/551548) – United States · **65**
 
 ## Rain (4)
 
@@ -2853,7 +2859,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **76**/100
 
-- [Sr. Human Resources Business Partner](https://haszno.com/hu/allasok/kulso/656907) – United States · remote · **80** · 🆕
+- [Sr. Human Resources Business Partner](https://haszno.com/hu/allasok/kulso/656907) – United States · remote · **80**
 - [Case Manager](https://haszno.com/hu/allasok/kulso/520852) – United States · remote · **77**
 - [Clinical Intake Specialist](https://haszno.com/hu/allasok/kulso/455819) – United States · remote · **75**
 - [Clinical Manager (RN)](https://haszno.com/hu/allasok/kulso/427177) – United States · remote · **75**

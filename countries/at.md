@@ -45,7 +45,7 @@ Haszno Score: **72**/100
 - [Installation Project Coordinator Sales (m/w/d)](https://haszno.com/hu/allasok/kulso/619019) – Austria · **69**
 - [Schichtleiter\:in Stabfertigung (m/w/d)](https://haszno.com/hu/allasok/kulso/617701) – Austria · **69**
 - [Customer Service Clerk/Sachbearbeiter\:in Customer Service](https://haszno.com/hu/allasok/kulso/617547) – Austria · **69**
-- [Aktivteilkonstrukteur Generator (m/w/d)](https://haszno.com/hu/allasok/kulso/614126) – Austria · **72**
+- [Aktivteilkonstrukteur Generator (m/w/d)](https://haszno.com/hu/allasok/kulso/614126) – Austria · **69**
 - [Supervisor / Obermonteur für die Montage von Generatoren…](https://haszno.com/hu/allasok/kulso/612352) – Austria · **74**
 - [Chief Engineer - Electrical Engineering](https://haszno.com/hu/allasok/kulso/612348) – Austria · **74**
 - [Instandhaltungstechniker - Infrastruktur (m/w/d)](https://haszno.com/hu/allasok/kulso/612346) – Austria · **74**
@@ -82,7 +82,7 @@ Haszno Score: **80**/100
 
 ## Erste Group (36)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Summer Analyst 2027 - Investment Division (all genders)](https://haszno.com/hu/allasok/kulso/623154) – Austria · **76**
 - [PrivatkundenberaterIn](https://haszno.com/hu/allasok/kulso/622029) – Austria · **69**
@@ -94,8 +94,8 @@ Haszno Score: **73**/100
 - [Betreuer\:in Freie Berufe](https://haszno.com/hu/allasok/kulso/619004) – Austria · **69**
 - [Teamleiter\:in Freie Berufe](https://haszno.com/hu/allasok/kulso/619003) – Austria · **69**
 - [Summer Analyst 2027 Risk Management - Operational &amp;…](https://haszno.com/hu/allasok/kulso/614131) – Austria · **69**
-- [Summer Analyst 2027 - Communications &amp; Digital Marketing…](https://haszno.com/hu/allasok/kulso/614129) – Austria · **72**
-- [Spezialist\:in ICT Security Operations](https://haszno.com/hu/allasok/kulso/614128) – Austria · **72**
+- [Summer Analyst 2027 - Communications &amp; Digital Marketing…](https://haszno.com/hu/allasok/kulso/614129) – Austria · **69**
+- [Spezialist\:in ICT Security Operations](https://haszno.com/hu/allasok/kulso/614128) – Austria · **69**
 - [Spezialist\:in Operatives Accounting &amp; Jahresabschluss](https://haszno.com/hu/allasok/kulso/612355) – Austria · **74**
 - [Digital Corporate Officer (all genders)](https://haszno.com/hu/allasok/kulso/612354) – Austria · **74**
 - [KundenberaterIn Kommerz &amp; Freie Berufe](https://haszno.com/hu/allasok/kulso/611058) – Austria · **74**
@@ -309,7 +309,7 @@ Haszno Score: **75**/100
 
 ## Red Bull GmbH (21)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/645458) – Austria · **84**
 - [IT Security Manager – Global Infrastructure](https://haszno.com/hu/allasok/kulso/645448) – Austria · **86**
@@ -317,8 +317,8 @@ Haszno Score: **82**/100
 - [Internship International Category](https://haszno.com/hu/allasok/kulso/619001) – Austria · **79**
 - [HR Data &amp; Planning Specialist](https://haszno.com/hu/allasok/kulso/618089) – Austria · **77**
 - [Logistics Sustainability Specialist](https://haszno.com/hu/allasok/kulso/616159) – Austria · **79**
-- [Shop Assistant - 30 Stunden](https://haszno.com/hu/allasok/kulso/614091) – Austria · **80**
-- [Legal Counsel Brand Enforcement Europe](https://haszno.com/hu/allasok/kulso/614090) – Austria · **82**
+- [Shop Assistant - 30 Stunden](https://haszno.com/hu/allasok/kulso/614091) – Austria · **77**
+- [Legal Counsel Brand Enforcement Europe](https://haszno.com/hu/allasok/kulso/614090) – Austria · **79**
 - [Praktikum Kommunikation Red Bull Österreich](https://haszno.com/hu/allasok/kulso/612334) – Austria · **80**
 - [Raw Material and Trims Specialist - AlphaTauri](https://haszno.com/hu/allasok/kulso/612333) – Austria · **86**
 - [International Key Account Manager - Discount](https://haszno.com/hu/allasok/kulso/612227) – Austria · **84**

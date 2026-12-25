@@ -31,8 +31,8 @@ Haszno Score: **74**/100
 - [Senior VFX Artist](https://haszno.com/hu/allasok/kulso/476572) – Cyprus · remote · **73**
 - [Senior Community Сoordinator](https://haszno.com/hu/allasok/kulso/476563) – Cyprus · remote · **71**
 - [Live Ops Game Designer](https://haszno.com/hu/allasok/kulso/405804) – Cyprus · remote · **73**
-- [3D Environment &amp; Prop Artist](https://haszno.com/hu/allasok/kulso/388950) – Cyprus · remote · **73**
-- [Support Agent](https://haszno.com/hu/allasok/kulso/388943) – Cyprus · remote · **73**
+- [3D Environment &amp; Prop Artist](https://haszno.com/hu/allasok/kulso/388950) – Cyprus · remote · **70**
+- [Support Agent](https://haszno.com/hu/allasok/kulso/388943) – Cyprus · remote · **70**
 
 ## Mayflower (1)
 

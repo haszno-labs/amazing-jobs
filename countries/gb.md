@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,505 open jobs · 1,044 companies · Haszno Score 77/100 · 🆕 35 new in 24 h
+4,505 open jobs · 1,044 companies · Haszno Score 77/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – Runware – United Kingdom · **75** · 🆕
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/666400) – Anaconda – United Kingdom · **78** · 🆕
@@ -42,7 +42,6 @@
 - [Geotechnical Engineer](https://haszno.com/hu/allasok/kulso/654676) – Caralex Recruitment Limited – Exeter, England, UK · **77** · 🆕
 - [Marketing Campaigns Manager (Remote, GB, REMOTE)](https://haszno.com/hu/allasok/kulso/652632) – Amey – United Kingdom · **70** · 🆕
 - [SR SPECIALIZED SALES-ALKIRA (HOME, GB)](https://haszno.com/hu/allasok/kulso/652637) – CenturyLink – United Kingdom · **67** · 🆕
-- [Freelance Drupal Developers (m/f/d), remote\: multilingual website for an interna](https://haszno.com/hu/allasok/kulso/652696) – B-works – United Kingdom · **77** · 🆕
 
 ## 1st Central (1)
 
@@ -925,7 +924,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **77**/100
 
-- [Freelance Drupal Developers (m/f/d), remote\: multilingual website for an interna](https://haszno.com/hu/allasok/kulso/652696) – United Kingdom · **77** · 🆕
+- [Freelance Drupal Developers (m/f/d), remote\: multilingual website for an interna](https://haszno.com/hu/allasok/kulso/652696) – United Kingdom · **77**
 
 ## Bailey Partnership (1)
 
@@ -1681,7 +1680,7 @@ Haszno Score: **78**/100
 - [Senior Manager, Professional Services - EMEA](https://haszno.com/hu/allasok/kulso/642618) – United Kingdom · remote · **80**
 - [Enterprise Account Executive, UK](https://haszno.com/hu/allasok/kulso/637298) – United Kingdom · remote · **80**
 - [Public Sector Account Executive - UK](https://haszno.com/hu/allasok/kulso/491724) – United Kingdom · remote · **76**
-- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/388945) – United Kingdom · remote · **73**
+- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/388945) – United Kingdom · remote · **70**
 
 ## Chambers and Partners (2)
 
@@ -2685,9 +2684,9 @@ Haszno Score: **69**/100
 
 ## Enable (1)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [Senior Customer Success Manager, Enterprise](https://haszno.com/hu/allasok/kulso/388940) – United Kingdom · remote · **66**
+- [Senior Customer Success Manager, Enterprise](https://haszno.com/hu/allasok/kulso/388940) – United Kingdom · remote · **63**
 
 ## Energy Exemplar (1)
 
@@ -6175,9 +6174,9 @@ Haszno Score: **67**/100
 
 ## Pear VC (1)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [Customer Support Engineer (UK) — Phaselaw](https://haszno.com/hu/allasok/kulso/388948) – United Kingdom · remote · **66**
+- [Customer Support Engineer (UK) — Phaselaw](https://haszno.com/hu/allasok/kulso/388948) – United Kingdom · remote · **63**
 
 ## Pearson Whiffin Recruitment Ltd (3)
 

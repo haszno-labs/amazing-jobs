@@ -12,11 +12,11 @@ Haszno Score: **69**/100
 
 ## Ge Vernova Hungary Kft. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Termeléstámogató mérnök (villamosmérnök)](https://haszno.com/hu/allasok/kulso/641848) – Veresegyhaz · **85**
 - [Termeléstámogató mérnök](https://haszno.com/hu/allasok/kulso/641847) – Veresegyhaz · **85**
-- [hegesztő-lakatos](https://haszno.com/hu/allasok/kulso/383845) – Veresegyhaz · **78**
+- [hegesztő-lakatos](https://haszno.com/hu/allasok/kulso/383845) – Veresegyhaz · **75**
 
 ## Humán Centrum Kft. (2)
 

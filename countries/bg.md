@@ -405,10 +405,10 @@ Haszno Score: **65**/100
 
 ## Smartsheet (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Manager, Engineering (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/516727) – Bulgaria · remote · **78**
-- [Sr. Technical Program Manager (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/388953) – Bulgaria · remote · **71**
+- [Sr. Technical Program Manager (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/388953) – Bulgaria · remote · **68**
 
 ## SportsDirect.com Bulgaria EOOD (1)
 

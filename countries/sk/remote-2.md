@@ -1,12 +1,37 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,437 open jobs · 1,261 companies · Haszno Score 73/100 · 🆕 54 new in 24 h
+3,444 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 60 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Toptal (7)
+
+Haszno Score: **77**/100
+
+- [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/499931) – remote · **75**
+- [SVP, Product](https://haszno.com/hu/allasok/kulso/499930) – remote · **75**
+- [Enterprise Sales Executive, AI Solutions](https://haszno.com/hu/allasok/kulso/438733) – remote · **78**
+- [SVP, Product](https://haszno.com/hu/allasok/kulso/67245) – remote · **72**
+- [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/67174) – remote · **72**
+- [Vice President, International Enterprise](https://haszno.com/hu/allasok/kulso/44096) – Europe, Middle East, Africa, Asia Pacific · remote · **89**
+- [Vice President, International](https://haszno.com/hu/allasok/kulso/2389) – remote · **76**
+
+## TraceLink (2)
+
+Haszno Score: **72**/100
+
+- [Senior Solutions Consultant (Supply Chain Business Process Architect)](https://haszno.com/hu/allasok/kulso/385766) – remote · **71**
+- [Sales Executive, Senior](https://haszno.com/hu/allasok/kulso/351664) – remote · **73**
+
+## TrackMan (1)
+
+Haszno Score: **80**/100
+
+- [Junior B&amp;P sales representative](https://haszno.com/hu/allasok/kulso/493243) – remote · **80**
 
 ## Translated Srl (2)
 
@@ -947,9 +972,9 @@ Haszno Score: **73**/100
 
 ## XBOW (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Software Engineer - Console](https://haszno.com/hu/allasok/kulso/388700) – remote · **65**
+- [Software Engineer - Console](https://haszno.com/hu/allasok/kulso/388700) – remote · **62**
 
 ## Xenon7 (1)
 
@@ -1012,10 +1037,11 @@ Haszno Score: **63**/100
 
 - [Open job application](https://haszno.com/hu/allasok/kulso/1623) – remote · **63**
 
-## Yopeso (2)
+## Yopeso (3)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
+- [SAP Finance Consultant – General Ledger &amp; Process Automation](https://haszno.com/hu/allasok/kulso/667708) – remote · **78** · 🆕
 - [Senior Commercial &amp; AI Solutions Partner](https://haszno.com/hu/allasok/kulso/368745) – remote · **70**
 - [Senior SAP Finance Consultant](https://haszno.com/hu/allasok/kulso/295371) – remote · **73**
 

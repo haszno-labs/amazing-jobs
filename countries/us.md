@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-3,715 open jobs · 1,828 companies · Haszno Score 73/100 · 🆕 419 new in 24 h
+3,718 open jobs · 1,828 companies · Haszno Score 73/100 · 🆕 408 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (419)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (408)
 
 - [Sr. Azure DevOps Engineer](https://haszno.com/hu/allasok/kulso/666345) – CPSI – United States · **70** · 🆕
 - [STRATEGIC PRICING SOLUTIONS DIRECTOR - REMOTE (Chesterbrook, PA, US, 19087-5564](https://haszno.com/hu/allasok/kulso/666346) – Compass Group – United States · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Senior Director of Program Operations](https://haszno.com/hu/allasok/kulso/666419) – Community Catalyst – United States · **70** · 🆕
 - [North America Remote Service Engineer III (Dual Beam) US Remote](https://haszno.com/hu/allasok/kulso/666422) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – United States · **85** · 🆕
 - [Talent Acquisition Sourcer](https://haszno.com/hu/allasok/kulso/666423) – Mercer Advisors – United States · **77** · 🆕
-- … 379 more, marked 🆕 in the company list (all parts)
+- … 368 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -413,8 +413,8 @@ Haszno Score: **70**/100
 Haszno Score: **81**/100
 
 - [llinois \| Addiction Counselor \| Telehealth](https://haszno.com/hu/allasok/kulso/665882) – United States · remote · **80** · 🆕
-- [Alaska \| Full Time Mental Health Therapist \| Telehealth](https://haszno.com/hu/allasok/kulso/656908) – United States · remote · **82** · 🆕
-- [Alaska \| Part Time Mental Health Therapist \| Telehealth](https://haszno.com/hu/allasok/kulso/656903) – United States · remote · **80** · 🆕
+- [Alaska \| Full Time Mental Health Therapist \| Telehealth](https://haszno.com/hu/allasok/kulso/656908) – United States · remote · **82**
+- [Alaska \| Part Time Mental Health Therapist \| Telehealth](https://haszno.com/hu/allasok/kulso/656903) – United States · remote · **80**
 - [Arizona \| Addiction Counselor \| Telehealth](https://haszno.com/hu/allasok/kulso/656882) – United States · remote · **80** · 🆕
 - [Illinois \| Full-Time - Psychiatric Mental Health Nurse Practitioner – PMHNP – Telehealth Addiction &amp; Mental Health Care](https://haszno.com/hu/allasok/kulso/656878) – United States · remote · **82** · 🆕
 - [Iowa \| Mental Health Therapist \| Telehealth](https://haszno.com/hu/allasok/kulso/656874) – United States · remote · **82** · 🆕
@@ -2055,7 +2055,7 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Commercial Producer - Aviation](https://haszno.com/hu/allasok/kulso/652705) – United States · **73**
-- [Sales Executive](https://haszno.com/hu/allasok/kulso/652695) – United States · **73** · 🆕
+- [Sales Executive](https://haszno.com/hu/allasok/kulso/652695) – United States · **73**
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/638068) – United States · **73**
 
 ## CareerTEAM, LLC (1)
@@ -2867,7 +2867,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **85**/100
 
-- [VIP Relationship Manager](https://haszno.com/hu/allasok/kulso/656906) – United States · remote · **85** · 🆕
+- [VIP Relationship Manager](https://haszno.com/hu/allasok/kulso/656906) – United States · remote · **85**
 
 ## Consilio LLC (1)
 
@@ -3361,9 +3361,9 @@ Haszno Score: **77**/100
 
 - [Research Staff, Voice AI Foundations](https://haszno.com/hu/allasok/kulso/665924) – United States · remote · **76** · 🆕
 - [Strategic Partner Director](https://haszno.com/hu/allasok/kulso/665918) – United States · remote · **78** · 🆕
-- [Staff Product Manager, Billing, Identity &amp; Marketplace](https://haszno.com/hu/allasok/kulso/656909) – United States · remote · **80** · 🆕
-- [Senior Manager, Deal Desk](https://haszno.com/hu/allasok/kulso/656904) – United States · remote · **78** · 🆕
-- [New Media &amp; Social Lead](https://haszno.com/hu/allasok/kulso/656901) – United States · remote · **78** · 🆕
+- [Staff Product Manager, Billing, Identity &amp; Marketplace](https://haszno.com/hu/allasok/kulso/656909) – United States · remote · **80**
+- [Senior Manager, Deal Desk](https://haszno.com/hu/allasok/kulso/656904) – United States · remote · **78**
+- [New Media &amp; Social Lead](https://haszno.com/hu/allasok/kulso/656901) – United States · remote · **78**
 - [Senior/Staff Software Engineer, Frontier Research](https://haszno.com/hu/allasok/kulso/591384) – United States · remote · **76**
 - [Federal Partner Director](https://haszno.com/hu/allasok/kulso/591381) – United States · remote · **78**
 - [SDET, Agentic AI (Desktop Apps)](https://haszno.com/hu/allasok/kulso/591379) – United States · remote · **78**
@@ -6998,7 +6998,7 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Lead Policy Analytics &amp; AI Product Analyst](https://haszno.com/hu/allasok/kulso/666360) – United States · **77** · 🆕
-- [Senior Finance Analyst, DataFin AI Transformation](https://haszno.com/hu/allasok/kulso/652697) – United States · **77** · 🆕
+- [Senior Finance Analyst, DataFin AI Transformation](https://haszno.com/hu/allasok/kulso/652697) – United States · **77**
 - [Rentention Strategist - West](https://haszno.com/hu/allasok/kulso/464623) – United States · **70**
 
 ## Luminare Health (1)
@@ -7399,7 +7399,7 @@ Haszno Score: **77**/100
 - [Elektrotechnik/Elektrotechnička automatizovanej výroby junior](https://haszno.com/hu/allasok/kulso/585346) – Nemecko, USA · **77**
 - [Elektrotechnik/Elektrotechnička automatizovanej výroby](https://haszno.com/hu/allasok/kulso/585335) – Nemecko, USA · **77**
 
-## micro1 (19)
+## micro1 (22)
 
 Haszno Score: **78**/100
 
@@ -7420,6 +7420,9 @@ Haszno Score: **78**/100
 - [Nurse Practitioner/Physician Assistant](https://haszno.com/hu/allasok/kulso/513219) – United States · **80**
 - [Primary Care Physician](https://haszno.com/hu/allasok/kulso/485499) – United States · **78**
 - [Registered Nurse (US)](https://haszno.com/hu/allasok/kulso/464742) – United States · **73**
+- [Obstetrics and Gynecology (OB/GYN) Physician](https://haszno.com/hu/allasok/kulso/456230) – United States · **78**
+- [Internal Medicine Physician](https://haszno.com/hu/allasok/kulso/456229) – United States · **78**
+- [Oncologist](https://haszno.com/hu/allasok/kulso/456228) – United States · **78**
 - [General Physician](https://haszno.com/hu/allasok/kulso/452139) – United States · **73**
 - [CDI Specialist](https://haszno.com/hu/allasok/kulso/452138) – United States · **78**
 
@@ -7999,8 +8002,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **76**/100
 
-- [Program Manager](https://haszno.com/hu/allasok/kulso/656905) – United States · remote · **78** · 🆕
-- [Regional Vice President, Sales – Enterprise AI &amp; Agentic Solutions \| US](https://haszno.com/hu/allasok/kulso/656902) – United States · remote · **74** · 🆕
+- [Program Manager](https://haszno.com/hu/allasok/kulso/656905) – United States · remote · **78**
+- [Regional Vice President, Sales – Enterprise AI &amp; Agentic Solutions \| US](https://haszno.com/hu/allasok/kulso/656902) – United States · remote · **74**
 
 ## Neuroscale AI (2)
 
@@ -9462,9 +9465,3 @@ Haszno Score: **77**/100
 Haszno Score: **83**/100
 
 - [Sales Executive VI - US](https://haszno.com/hu/allasok/kulso/598581) – United States · **83**
-
-## Radish Lab (1)
-
-Haszno Score: **65**/100
-
-- [Senior UI/UX Designer at Social Impact-Focused Design Agency](https://haszno.com/hu/allasok/kulso/551548) – United States · **65**

@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-580 open jobs · 73 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+580 open jobs · 73 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Technical Partneship Manager](https://haszno.com/hu/allasok/kulso/666472) – myPOS – Poland · **70** · 🆕
 - [Księgowy / Księgowa GL](https://haszno.com/hu/allasok/kulso/663960) – LPP – Polonia · **74** · 🆕
@@ -13,7 +13,6 @@
 - [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – RubyPlay – Poland · **70** · 🆕
 - [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Allegro – Polonia · **78** · 🆕
 - [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Allegro – Polonia · **76** · 🆕
-- [UX Designer](https://haszno.com/hu/allasok/kulso/652396) – Allegro – Polonia · **74** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -50,7 +49,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **74**/100
 
-- [UX Designer](https://haszno.com/hu/allasok/kulso/652396) – Polonia · **74** · 🆕
+- [UX Designer](https://haszno.com/hu/allasok/kulso/652396) – Polonia · **74**
 - [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Polonia · **76** · 🆕
 - [Operations Process Leader](https://haszno.com/hu/allasok/kulso/652312) – Polonia · **78** · 🆕
 - [Product Manager - AdTech (Promoted Offers)](https://haszno.com/hu/allasok/kulso/633434) – Polonia · **74**
@@ -573,14 +572,14 @@ Haszno Score: **71**/100
 - [Pielęgniarz / Pielęgniarka Pediatryczna](https://haszno.com/hu/allasok/kulso/617394) – Polonia · **67**
 - [Pielęgniarz / Pielęgniarka Medycyny Pracy](https://haszno.com/hu/allasok/kulso/617297) – Polonia · **67**
 - [Higienista / Higienistka Stomatologiczna (Ortodoncja)](https://haszno.com/hu/allasok/kulso/617295) – Polonia · **71**
-- [Engineering Manager – Mobile Platform](https://haszno.com/hu/allasok/kulso/614127) – Polonia · **72**
-- [Engineering Manager - Engineering Platform](https://haszno.com/hu/allasok/kulso/614098) – Polonia · **72**
-- [Engineering Manager - Software Delivery Platform](https://haszno.com/hu/allasok/kulso/614097) – Polonia · **72**
-- [Cybersecurity Platform Engineer](https://haszno.com/hu/allasok/kulso/614096) – Polonia · **74**
-- [Pielęgniarz / Pielęgniarka](https://haszno.com/hu/allasok/kulso/614095) – Polonia · **70**
-- [Specjalista / Specjalistka ds. Remontów](https://haszno.com/hu/allasok/kulso/614094) – Polonia · **72**
-- [Pracownik / Pracowniczka Serwisu Sprzątającego](https://haszno.com/hu/allasok/kulso/614093) – Polonia · **68**
-- [Administrator / Administratorka ds. Systemów i Platform…](https://haszno.com/hu/allasok/kulso/614092) – Polonia · **72**
+- [Engineering Manager – Mobile Platform](https://haszno.com/hu/allasok/kulso/614127) – Polonia · **69**
+- [Engineering Manager - Engineering Platform](https://haszno.com/hu/allasok/kulso/614098) – Polonia · **69**
+- [Engineering Manager - Software Delivery Platform](https://haszno.com/hu/allasok/kulso/614097) – Polonia · **69**
+- [Cybersecurity Platform Engineer](https://haszno.com/hu/allasok/kulso/614096) – Polonia · **71**
+- [Pielęgniarz / Pielęgniarka](https://haszno.com/hu/allasok/kulso/614095) – Polonia · **67**
+- [Specjalista / Specjalistka ds. Remontów](https://haszno.com/hu/allasok/kulso/614094) – Polonia · **69**
+- [Pracownik / Pracowniczka Serwisu Sprzątającego](https://haszno.com/hu/allasok/kulso/614093) – Polonia · **65**
+- [Administrator / Administratorka ds. Systemów i Platform…](https://haszno.com/hu/allasok/kulso/614092) – Polonia · **69**
 - [Lekarz/Lekarka Dermatolog](https://haszno.com/hu/allasok/kulso/612351) – Polonia · **74**
 - [Asystent/Asystentka stomatologiczna](https://haszno.com/hu/allasok/kulso/612349) – Polonia · **76**
 - [Elektroradiolog / Elektroradiolożka](https://haszno.com/hu/allasok/kulso/612347) – Polonia · **74**
@@ -792,11 +791,11 @@ Haszno Score: **81**/100
 
 ## PubNub (3)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Developer Onboarding &amp; Activation Manager](https://haszno.com/hu/allasok/kulso/388955) – Poland · remote · **71**
-- [Developer Content Marketing Manager](https://haszno.com/hu/allasok/kulso/388954) – Poland · remote · **73**
-- [Senior GTM Engineer](https://haszno.com/hu/allasok/kulso/388949) – Poland · remote · **71**
+- [Developer Onboarding &amp; Activation Manager](https://haszno.com/hu/allasok/kulso/388955) – Poland · remote · **68**
+- [Developer Content Marketing Manager](https://haszno.com/hu/allasok/kulso/388954) – Poland · remote · **70**
+- [Senior GTM Engineer](https://haszno.com/hu/allasok/kulso/388949) – Poland · remote · **68**
 
 ## Remote Labs SRL (10)
 

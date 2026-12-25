@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-126 open jobs · 76 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+126 open jobs · 76 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Volga Partners – Mexico · **77** · 🆕
 - [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Palmstreet – Mexico · remote · **82** · 🆕
@@ -20,7 +20,6 @@
 - [Director of Property Accounting](https://haszno.com/hu/allasok/kulso/652651) – Evernest – Mexico · **75** · 🆕
 - [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652654) – Evernest – Mexico · **75** · 🆕
 - [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652662) – Evernest – Mexico · **75** · 🆕
-- [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Virtual Construction Assistants – Mexico · **70** · 🆕
 
 ## Accendra Health, Inc. (1)
 
@@ -485,7 +484,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Mexico · **70** · 🆕
+- [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Mexico · **70**
 
 ## Volga Partners (1)
 

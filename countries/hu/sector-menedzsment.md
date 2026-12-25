@@ -402,9 +402,9 @@ Haszno Score: **79**/100
 
 ## Civil Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Kirendeltségvezető (Százhalombatta)](https://haszno.com/hu/allasok/kulso/383846) – Százhalombatta · **81**
+- [Kirendeltségvezető (Százhalombatta)](https://haszno.com/hu/allasok/kulso/383846) – Százhalombatta · **78**
 
 ## Coca Cola Hbc Magyarország Kft. (1)
 
@@ -2123,9 +2123,9 @@ Haszno Score: **83**/100
 
 ## Vision Recruitment Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Laboratóriumi Vezető](https://haszno.com/hu/allasok/kulso/499267) – Hungary · **77**
+- [Laboratóriumi Vezető](https://haszno.com/hu/allasok/kulso/499267) – Hungary · **75**
 
 ## VOIS (1)
 

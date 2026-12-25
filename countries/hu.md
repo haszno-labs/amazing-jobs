@@ -1,17 +1,17 @@
 # Hungary – Magyarország
 
-4,469 open jobs · 1,844 companies · Haszno Score 77/100 · 🆕 118 new in 24 h
+4,469 open jobs · 1,844 companies · Haszno Score 77/100 · 🆕 117 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,666)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,674)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,442 | 59 |
+| [Budapest](hu/city-budapest.md) | 1,442 | 58 |
 | [Debrecen](hu/city-debrecen.md) | 108 | 5 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 74 | 3 |
 | [Miskolc](hu/city-miskolc.md) | 68 | 1 |
@@ -59,7 +59,7 @@
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 300 | 6 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 226 | 9 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 202 | 1 |
-| [Marketing](hu/sector-marketing.md) | 194 | 2 |
+| [Marketing](hu/sector-marketing.md) | 194 | 1 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 171 | 6 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 166 | 2 |
 | [Other – Egyéb](hu/sector-egyeb.md) | 124 |  |
@@ -71,7 +71,7 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 25 |  |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 7 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (118)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (117)
 
 - [Manager, Business Systems](https://haszno.com/hu/allasok/kulso/664477) – ABBYY – Budapest · remote · **78** · 🆕
 - [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Abacus Medicine Group – Budapest · **78** · 🆕
@@ -113,4 +113,4 @@
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/660447) – Trenkwalder – Hungary · **69** · 🆕
 - [SME Account Referent](https://haszno.com/hu/allasok/kulso/660605) – Leaseplan Hungaria Zrt. – Budapest · **78** · 🆕
 - [Régióvezető](https://haszno.com/hu/allasok/kulso/660606) – Saga Foods Zrt. – Hungary · **70** · 🆕
-- … 78 more, marked 🆕 in [the company list](hu/companies.md)
+- … 77 more, marked 🆕 in [the company list](hu/companies.md)

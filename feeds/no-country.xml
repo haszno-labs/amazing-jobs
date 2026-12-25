@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T02:11:35.644Z</updated>
+  <updated>2026-12-25T04:11:32.018Z</updated>
   <entry>
     <title>Principal Software Engineer (Strategy) – CloudPay</title>
     <id>https://haszno.com/hu/allasok/kulso/666347</id>
@@ -71,14 +71,6 @@
     <summary>Honolulu, HI · remote · Haszno Score 74/100</summary>
   </entry>
   <entry>
-    <title>Security Researcher - Rapid Response – Censys</title>
-    <id>https://haszno.com/hu/allasok/kulso/666395</id>
-    <link href="https://haszno.com/hu/allasok/kulso/666395"/>
-    <published>2026-12-24T22:40:59.000Z</published>
-    <updated>2026-12-24T22:40:59.000Z</updated>
-    <summary>Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Bur · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
     <title>Product Manager, Global Stocks Product Manager, Global Stocks (APAC) – Alpaca</title>
     <id>https://haszno.com/hu/allasok/kulso/666405</id>
     <link href="https://haszno.com/hu/allasok/kulso/666405"/>
@@ -101,14 +93,6 @@
     <published>2026-12-24T22:30:08.000Z</published>
     <updated>2026-12-24T22:30:08.000Z</updated>
     <summary>Saint Lucia · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Evangelist – Asana</title>
-    <id>https://haszno.com/hu/allasok/kulso/666411</id>
-    <link href="https://haszno.com/hu/allasok/kulso/666411"/>
-    <published>2026-12-24T22:30:08.000Z</published>
-    <updated>2026-12-24T22:30:08.000Z</updated>
-    <summary>Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Bur · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Remote Travel Specialist – Sweetcarolinatravels</title>
@@ -319,14 +303,6 @@
     <summary>France, Germany, Italy, Spain · Haszno Score 70/100</summary>
   </entry>
   <entry>
-    <title>Business Development Engineer - Packaging Innovation - Europe – tesa</title>
-    <id>https://haszno.com/hu/allasok/kulso/662055</id>
-    <link href="https://haszno.com/hu/allasok/kulso/662055"/>
-    <published>2026-12-24T18:37:01.000Z</published>
-    <updated>2026-12-24T18:37:01.000Z</updated>
-    <summary>Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
     <title>Java Backend Engineer - Frameworks – PayPal</title>
     <id>https://haszno.com/hu/allasok/kulso/662054</id>
     <link href="https://haszno.com/hu/allasok/kulso/662054"/>
@@ -405,5 +381,29 @@
     <published>2026-12-24T18:18:52.000Z</published>
     <updated>2026-12-24T18:18:52.000Z</updated>
     <summary>Argentina, Brazil, Bulgaria, Colombia, Georgia, Mexico, Morocco, Philippines, Poland, Romania, Serbia, Tunisia, Ukraine · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Technical Project Manager — Datacenter Services (24/7 Remote) – Rebootmonkey</title>
+    <id>https://haszno.com/hu/allasok/kulso/662131</id>
+    <link href="https://haszno.com/hu/allasok/kulso/662131"/>
+    <published>2026-12-24T18:18:46.000Z</published>
+    <updated>2026-12-24T18:18:46.000Z</updated>
+    <summary>Argentina, Brazil, Bulgaria, Colombia, Georgia, Mexico, Morocco, Philippines, Poland, Romania, Serbia, Tunisia, Ukraine · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Technical Project Manager - Data Center – Rebootmonkey</title>
+    <id>https://haszno.com/hu/allasok/kulso/662132</id>
+    <link href="https://haszno.com/hu/allasok/kulso/662132"/>
+    <published>2026-12-24T18:18:45.000Z</published>
+    <updated>2026-12-24T18:18:45.000Z</updated>
+    <summary>Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Armenia, Australia, Belgium, Costa Rica, Cyprus, Côte d'Ivoire, Denmark, Egypt, Ethiopia, France, Germany, Ghana, Hong Kong, Iceland, India, I · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Sales Development Representative — Datacenter Services (DACH/Benelux) – Rebootmonkey</title>
+    <id>https://haszno.com/hu/allasok/kulso/662135</id>
+    <link href="https://haszno.com/hu/allasok/kulso/662135"/>
+    <published>2026-12-24T18:18:34.000Z</published>
+    <updated>2026-12-24T18:18:34.000Z</updated>
+    <summary>Bangladesh, Germany, Netherlands, Poland, Portugal, Romania, Tunisia, United Kingdom · Haszno Score 75/100</summary>
   </entry>
 </feed>
