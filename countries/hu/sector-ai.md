@@ -1,15 +1,14 @@
 # AI – MI · Hungary – Magyarország
 
-47 open jobs · 35 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+47 open jobs · 35 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – SAP – Budapest · **76** · 🆕
 - [Junior AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/675329) – SAP – Budapest · **76** · 🆕
 - [AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/663240) – SAP – Budapest · **76** · 🆕
-- [Software Delivery Analyst - Orchestro](https://haszno.com/hu/allasok/kulso/661747) – McKinsey &amp; Company – Budapest · remote · **75** · 🆕
 
 ## Axelera AI (1)
 
@@ -135,7 +134,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Software Delivery Analyst - Orchestro](https://haszno.com/hu/allasok/kulso/661747) – Budapest · remote · **75** · 🆕
+- [Software Delivery Analyst - Orchestro](https://haszno.com/hu/allasok/kulso/661747) – Budapest · remote · **75**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 

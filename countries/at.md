@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-320 open jobs · 49 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+320 open jobs · 49 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – ENGEL Österreich - Wir sind ENGEL – Rankweil, Vorarlberg, Austria · **71** · 🆕
 - [Online-Nachhilfelehrer\:in für die Grundschule (m/w/d) \| Remote &amp; flexible Zeitei](https://haszno.com/hu/allasok/kulso/675597) – Nachhilfeunterricht – Austria · **75** · 🆕
@@ -15,7 +15,6 @@
 - [Mitarbeiter Verkauf (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663956) – SPAR Österreich – Austria · **76** · 🆕
 - [Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d) -…](https://haszno.com/hu/allasok/kulso/663957) – SPAR Österreich – Austria · **74** · 🆕
 - [Stv. Filialleitung (m/w/d) 38,5 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663958) – SPAR Österreich – Austria · **74** · 🆕
-- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Dedalus – Austria · **73** · 🆕
 
 ## A1 Telekom Austria (10)
 
@@ -75,7 +74,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Austria · **73** · 🆕
+- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Austria · **73**
 
 ## ecosio (2)
 

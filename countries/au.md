@@ -1,13 +1,15 @@
 # Australia – Ausztrália
 
-72 open jobs · 59 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+74 open jobs · 60 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – FICO – Australia · **75** · 🆕
+- [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Zscaler – Australia · remote · **85** · 🆕
 - [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Harris – Australia · **77** · 🆕
+- [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Welo Global – Australia · remote · **81** · 🆕
 - [Marketing Specialist](https://haszno.com/hu/allasok/kulso/670976) – Merit Medical Systems, Inc. – Australia · **78** · 🆕
 - [Lead IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/671128) – Permhunt – Australia · **73** · 🆕
 - [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – CAI – Australia · remote · **78** · 🆕
@@ -361,6 +363,12 @@ Haszno Score: **73**/100
 
 - [IT Operations Analyst](https://haszno.com/hu/allasok/kulso/476838) – Australia · remote · **73**
 
+## Welo Global (1)
+
+Haszno Score: **81**/100
+
+- [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Australia · remote · **81** · 🆕
+
 ## Work With Us - UP Education (1)
 
 Haszno Score: **65**/100
@@ -379,8 +387,9 @@ Haszno Score: **74**/100
 
 - [Sales Manager, APAC](https://haszno.com/hu/allasok/kulso/670308) – Australia · remote · **74** · 🆕
 
-## Zscaler (1)
+## Zscaler (2)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
+- [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Australia · remote · **85** · 🆕
 - [Account Executive](https://haszno.com/hu/allasok/kulso/520851) – Australia · remote · **80**

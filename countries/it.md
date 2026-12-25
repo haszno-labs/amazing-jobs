@@ -1,21 +1,22 @@
 # Italy – Olaszország
 
-4,177 open jobs · 1,093 companies · Haszno Score 66/100 · 🆕 8 new in 24 h
+4,180 open jobs · 1,093 companies · Haszno Score 66/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Pre-Sales Engineer (Sicilia)](https://haszno.com/hu/allasok/kulso/679330) – Ajax Systems – Italy · remote · **82** · 🆕
+- [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Ajax Systems – Italy · remote · **82** · 🆕
+- [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Ajax Systems – Italy · remote · **82** · 🆕
 - [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – LeTueLezioni – Italy · **77** · 🆕
 - [Insegnante Privato di Excel - Part Time](https://haszno.com/hu/allasok/kulso/671078) – LeTueLezioni – Italy · **77** · 🆕
 - [Copy of Traduttore per Lezioni di Inglese - Preparazione FCE](https://haszno.com/hu/allasok/kulso/671096) – LeTueLezioni – Italy · **77** · 🆕
 - [Addetto mensa](https://haszno.com/hu/allasok/kulso/670537) – Iziwork SpA – San Mauro Pascoli (FC) · **76** · 🆕
 - [Copy of Insegnante per lezioni private di Pianoforte e Solfeggio](https://haszno.com/hu/allasok/kulso/666443) – LeTueLezioni – Italy · **77** · 🆕
 - [Senior Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/670074) – Veeam Software – Italy · remote · **80** · 🆕
-- [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Dedalus – Italy · **73** · 🆕
-- [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – It's Prodigy – Italy · **60** · 🆕
 
 ## AB Lavoro (12)
 
@@ -1106,10 +1107,13 @@ Haszno Score: **60**/100
 - [IMPIEGATO/A ADDETTO/A BACK OFFICE CON INGLESE](https://haszno.com/hu/allasok/kulso/616441) – Isola Vicentina (VI) · **60**
 - [FRESATORE CNC](https://haszno.com/hu/allasok/kulso/544763) – Monticello Conte Otto (VI) · **60**
 
-## Ajax Systems (4)
+## Ajax Systems (7)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
+- [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Italy · remote · **82** · 🆕
+- [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Italy · remote · **82** · 🆕
+- [Pre-Sales Engineer (Sicilia)](https://haszno.com/hu/allasok/kulso/679330) – Italy · remote · **82** · 🆕
 - [Area Sales Manager Central Italy (Lazio and Abruzzo)](https://haszno.com/hu/allasok/kulso/516741) – Italy · remote · **82**
 - [Area Sales Manager (Toscana,Umbria and Marche)](https://haszno.com/hu/allasok/kulso/455605) – Italy · remote · **75**
 - [Area Sales Manager (Veneto and Sardinia)](https://haszno.com/hu/allasok/kulso/455603) – Italy · remote · **75**
@@ -1970,7 +1974,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Italy · **73** · 🆕
+- [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Italy · **73**
 
 ## Deloitte (1)
 
@@ -4233,7 +4237,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **60**/100
 
-- [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – Italy · **60** · 🆕
+- [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – Italy · **60**
 
 ## Iziwork SpA (46)
 

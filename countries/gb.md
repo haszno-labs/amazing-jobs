@@ -1,14 +1,15 @@
 # United Kingdom – Egyesült Királyság
 
-4,578 open jobs · 1,068 companies · Haszno Score 77/100 · 🆕 82 new in 24 h
+4,579 open jobs · 1,069 companies · Haszno Score 77/100 · 🆕 77 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (82)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (77)
 
 - [Developer (Python)](https://haszno.com/hu/allasok/kulso/676292) – Morgan Stanley – London, England, UK · **80** · 🆕
+- [Senior Field Engineer - UK](https://haszno.com/hu/allasok/kulso/679333) – Teleport – United Kingdom · remote · **80** · 🆕
 - [Technical Account Manager](https://haszno.com/hu/allasok/kulso/675576) – watchTowr – United Kingdom · **75** · 🆕
 - [Delivery Manager (Healthcare)](https://haszno.com/hu/allasok/kulso/675617) – Kainos – United Kingdom · **77** · 🆕
 - [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – TJX – United Kingdom · **77** · 🆕
@@ -31,10 +32,10 @@
 - [Supervising Psychotherapist (UK)](https://haszno.com/hu/allasok/kulso/674885) – Limbic – United Kingdom · remote · **78** · 🆕
 - [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/670058) – Keyfactor, Inc. – United Kingdom · remote · **90** · 🆕
 - [Paid Media Specialist](https://haszno.com/hu/allasok/kulso/670060) – Kinsta – United Kingdom · remote · **76** · 🆕
-- [Strategic Account Manager - UK](https://haszno.com/hu/allasok/kulso/670062) – SeatGeek – United Kingdom · remote · **78** · 🆕
+- [Strategic Account Manager - UK](https://haszno.com/hu/allasok/kulso/670062) – SeatGeek – United Kingdom · remote · **80** · 🆕
 - [VP, Sales](https://haszno.com/hu/allasok/kulso/670063) – Five9 – United Kingdom · remote · **76** · 🆕
-- [Account Manager - UK](https://haszno.com/hu/allasok/kulso/670064) – SeatGeek – United Kingdom · remote · **78** · 🆕
-- [Senior Sales Development Representative -](https://haszno.com/hu/allasok/kulso/670065) – Vendavo – United Kingdom · remote · **71** · 🆕
+- [Account Manager - UK](https://haszno.com/hu/allasok/kulso/670064) – SeatGeek – United Kingdom · remote · **80** · 🆕
+- [Senior Sales Development Representative -](https://haszno.com/hu/allasok/kulso/670065) – Vendavo – United Kingdom · remote · **74** · 🆕
 - [Senior Solutions Analyst - Performance](https://haszno.com/hu/allasok/kulso/670071) – StackAdapt – United Kingdom · remote · **76** · 🆕
 - [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/670073) – Synthesia – United Kingdom · remote · **76** · 🆕
 - [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – Runware – United Kingdom · **75** · 🆕
@@ -47,8 +48,7 @@
 - [Senior Staff Engineer, Android](https://haszno.com/hu/allasok/kulso/670080) – AlphaSense – United Kingdom · remote · **83** · 🆕
 - [Application Support Analyst](https://haszno.com/hu/allasok/kulso/666491) – MRI Software – United Kingdom · **75** · 🆕
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/663832) – Esko – Bristol, England, UK · remote · **78** · 🆕
-- [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/663831) – Esko – Belfast, Northern Ireland, UK · remote · **78** · 🆕
-- … 42 more, marked 🆕 in the company list (all parts)
+- … 37 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -951,8 +951,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Care Assistant - Care Home](https://haszno.com/hu/allasok/kulso/673024) – Yeovil · **76** · 🆕
-- [Night Care Assistant](https://haszno.com/hu/allasok/kulso/671847) – Yeovil · **76** · 🆕
+- [Care Assistant - Care Home](https://haszno.com/hu/allasok/kulso/673024) – Yeovil · **76**
+- [Night Care Assistant](https://haszno.com/hu/allasok/kulso/671847) – Yeovil · **76**
 - [Chef - Bank](https://haszno.com/hu/allasok/kulso/651118) – London · **76**
 - [Care Assistant - Care Home](https://haszno.com/hu/allasok/kulso/651116) – Brentwood · **76**
 - [Night Nurse RGN](https://haszno.com/hu/allasok/kulso/633265) – Uckfield · **78**
@@ -2166,7 +2166,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [UK Oxbridge Former Admissions Officer](https://haszno.com/hu/allasok/kulso/661995) – United Kingdom · **78** · 🆕
+- [UK Oxbridge Former Admissions Officer](https://haszno.com/hu/allasok/kulso/661995) – United Kingdom · **78**
 
 ## CrispyVoice GmbH (1)
 
@@ -3303,7 +3303,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Global C&amp;I Lead, Digital Learning Solutions (12-month Fixed-term/Remote)](https://haszno.com/hu/allasok/kulso/662077) – United Kingdom · **77** · 🆕
+- [Global C&amp;I Lead, Digital Learning Solutions (12-month Fixed-term/Remote)](https://haszno.com/hu/allasok/kulso/662077) – United Kingdom · **77**
 
 ## Genuine Parts Company (4)
 
@@ -3967,9 +3967,9 @@ Haszno Score: **75**/100
 
 ## Hopper (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Staff Machine Learning Engineer, Pricing and Customization](https://haszno.com/hu/allasok/kulso/508444) – United Kingdom · remote · **74**
+- [Staff Machine Learning Engineer, Pricing and Customization](https://haszno.com/hu/allasok/kulso/508444) – United Kingdom · remote · **76**
 
 ## Howdens Joinery (29)
 
@@ -4111,9 +4111,9 @@ Haszno Score: **81**/100
 
 ## Immunocore (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/592320) – Oxford, England, UK · **73**
+- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/592320) – Oxford, England, UK · **68**
 
 ## Impact Food Group (10)
 
@@ -4680,9 +4680,9 @@ Haszno Score: **67**/100
 
 ## Laminar Projects (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Data-driven Digital Consultant (mid to senior level) - UK](https://haszno.com/hu/allasok/kulso/661244) – United Kingdom · remote · **76**
+- [Data-driven Digital Consultant (mid to senior level) - UK](https://haszno.com/hu/allasok/kulso/661244) – United Kingdom · remote · **78**
 
 ## Lancaster University (6)
 

@@ -245,9 +245,9 @@ Haszno Score: **73**/100
 
 ## 立邦中国 (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **69**
+- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **64**
 
 ## 纬创软件有限公司 (1)
 

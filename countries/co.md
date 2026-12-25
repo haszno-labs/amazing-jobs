@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-62 open jobs · 44 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
+62 open jobs · 44 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Mercy Corps – Colombia · **70** · 🆕
 - [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – First Line Software – Colombia · **70** · 🆕
@@ -14,9 +14,6 @@
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Sweetcarolinatravels – Colombia · **75** · 🆕
 - [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Siigo – Colombia · **73** · 🆕
 - [Technical Support Expert 2](https://haszno.com/hu/allasok/kulso/666511) – Twilio – Colombia · **77** · 🆕
-- [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – TeamTalent – Colombia · **60** · 🆕
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Sweetcarolinatravels – Colombia · **75** · 🆕
-- [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – The Ward Law Group – Colombia · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -243,13 +240,13 @@ Haszno Score: **75**/100
 
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Colombia · **75** · 🆕
 - [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Colombia · **75** · 🆕
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Colombia · **75** · 🆕
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Colombia · **75**
 
 ## TeamTalent (1)
 
 Haszno Score: **60**/100
 
-- [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – Colombia · **60** · 🆕
+- [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – Colombia · **60**
 
 ## Teamwork Corporate (1)
 
@@ -274,7 +271,7 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **75** · 🆕
-- [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **75** · 🆕
+- [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **75**
 
 ## TripleTen (1)
 

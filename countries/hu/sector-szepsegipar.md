@@ -1,6 +1,6 @@
 # Beauty – Szépségipar · Hungary – Magyarország
 
-7 open jobs · 6 companies · Haszno Score 68/100
+7 open jobs · 6 companies · Haszno Score 67/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,6 +37,6 @@ Haszno Score: **72**/100
 
 ## Kempinski Hotels (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Spa Manager](https://haszno.com/hu/allasok/kulso/591643) – Budapest · **69**
+- [Spa Manager](https://haszno.com/hu/allasok/kulso/591643) – Budapest · **64**

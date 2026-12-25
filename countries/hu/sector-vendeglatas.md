@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-199 open jobs · 88 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+196 open jobs · 86 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -185,12 +185,6 @@ Haszno Score: **76**/100
 - [Szakács(nő), Konyhai munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442395) – Vecsés · **76**
 - [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **76**
 - [Éttermi munkatárs - Mosonmagyaróvár](https://haszno.com/hu/allasok/kulso/442312) – Mosonmagyaróvár · **76**
-
-## Game Over Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Játékmester](https://haszno.com/hu/allasok/kulso/459040) – Budapest · **68**
 
 ## Ganz Transzformator és Villamos Forgogepgyarto Zrt. (1)
 
@@ -405,12 +399,11 @@ Haszno Score: **81**/100
 
 - [Magánklinikai Recepciós](https://haszno.com/hu/allasok/kulso/459107) – Budapest · **81**
 
-## Mega Logistic Zrt. (2)
+## Mega Logistic Zrt. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **83**/100
 
 - [Felszolgáló](https://haszno.com/hu/allasok/kulso/641867) – Hajmas · **83**
-- [Recepciós](https://haszno.com/hu/allasok/kulso/459109) – Kaposvár · **71**
 
 ## MEININGER Hotels (1)
 
@@ -478,12 +471,6 @@ Haszno Score: **75**/100
 Haszno Score: **65**/100
 
 - [Deputy Housekeeping Manager](https://haszno.com/hu/allasok/kulso/483982) – Budapest · **65**
-
-## Old Eye Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Recepciós - Bükfürdő](https://haszno.com/hu/allasok/kulso/459108) – Buk · **68**
 
 ## Onobar Kft. (1)
 

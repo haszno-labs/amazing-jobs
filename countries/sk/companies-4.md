@@ -1170,10 +1170,10 @@ Haszno Score: **77**/100
 
 ## SMARTSHOP 4ka (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Špecialista/ka predaja pre predajňu Nitra (OC Galéria - Shopland)](https://haszno.com/hu/allasok/kulso/592621) – Nitra · **69**
-- [Špecialista/ka predaja pre predajňu Hlohovec](https://haszno.com/hu/allasok/kulso/592503) – Hlohovec · **67**
+- [Špecialista/ka predaja pre predajňu Hlohovec](https://haszno.com/hu/allasok/kulso/592503) – Hlohovec · **62**
 - [Špecialista/ka predaja pre predajňu Myjava](https://haszno.com/hu/allasok/kulso/592200) – Myjava · **67**
 
 ## Smarty CZ a.s. (1)
@@ -1969,10 +1969,10 @@ Haszno Score: **76**/100
 
 ## STEELTEC s.r.o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Lakovač](https://haszno.com/hu/allasok/kulso/596020) – Komárno · **71**
-- [Technický kalkulant – priemyselné regálové systémy (podmienka NJ alebo AJ)](https://haszno.com/hu/allasok/kulso/592501) – Nitra · **71**
+- [Technický kalkulant – priemyselné regálové systémy (podmienka NJ alebo AJ)](https://haszno.com/hu/allasok/kulso/592501) – Nitra · **66**
 
 ## Štefan Kudoláni s. r. o. (1)
 
@@ -4294,12 +4294,12 @@ Haszno Score: **68**/100
 
 ## Unilabs Slovensko, s. r. o. (10)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Laboratórny diagnostik - klinická biochémia a hematológia CL Stropkov](https://haszno.com/hu/allasok/kulso/608456) – Stropkov · **74**
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/592742) – Bratislava · **71**
 - [Zdravotnícky laborant/ka - laboratórium patologickej anatómie BA](https://haszno.com/hu/allasok/kulso/592647) – Bratislava · **69**
-- [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/592198) – Partizánske · **69**
+- [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/592198) – Partizánske · **64**
 - [Zdravotnícky laborant/ka - CL Stropkov mikrobiológia, hematológia, serológia](https://haszno.com/hu/allasok/kulso/587873) – Stropkov · **69**
 - [Zdravotnícky laborant/ka - Centrálne laboratórium BA (biochémia,hematológia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/587861) – Bratislava-Dúbravka 1187/, Bratislava · **67**
 - [Zdravotnícky laborant / ka - klinická biochémia Trebišov](https://haszno.com/hu/allasok/kulso/581752) – Trebišov · **69**
@@ -5573,10 +5573,11 @@ Haszno Score: **72**/100
 
 - [CNC operátor/operátorka (zaučíme)](https://haszno.com/hu/allasok/kulso/592651) – Obec Pruské, Pruské · **72**
 
-## Welo Global (4)
+## Welo Global (5)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Slovakia · remote · **83** · 🆕
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83** · 🆕
 - [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **63**

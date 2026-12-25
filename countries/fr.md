@@ -1,12 +1,13 @@
 # France – Franciaország
 
-665 open jobs · 82 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+666 open jobs · 82 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – Hubency – France · **60** · 🆕
+- [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – Welo Global – France · remote · **81** · 🆕
 - [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – DSM – France · **70** · 🆕
 - [Superviseur EAS / MD2G F/H](https://haszno.com/hu/allasok/kulso/670593) – Orange S.A. France – Franta · **74** · 🆕
 - [Consultant Exploitation et support – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670594) – Orange S.A. France – Franta · **74** · 🆕
@@ -18,9 +19,6 @@
 - [Chargé d'analyse de données F/H](https://haszno.com/hu/allasok/kulso/670603) – Orange S.A. France – Franta · **74** · 🆕
 - [Consultant junior Ingénieur Messaging SMS/MMS (XMS) F/H](https://haszno.com/hu/allasok/kulso/670604) – Orange S.A. France – Franta · **74** · 🆕
 - [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – Semperis – France · remote · **76** · 🆕
-- [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – Eduneo – France · **70** · 🆕
-- [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
-- [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
 
 ## 360Learning (1)
 
@@ -215,7 +213,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **70**/100
 
-- [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – France · **70** · 🆕
+- [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – France · **70**
 
 ## Elevenlabs (1)
 
@@ -355,8 +353,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – France · **73** · 🆕
-- [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – France · **73** · 🆕
+- [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – France · **73**
+- [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – France · **73**
 
 ## Lightspeed Commerce (2)
 
@@ -1072,10 +1070,11 @@ Haszno Score: **65**/100
 
 - [Pricing Actuary (Motor)](https://haszno.com/hu/allasok/kulso/477356) – France · **65**
 
-## Welo Global (2)
+## Welo Global (3)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – France · remote · **81** · 🆕
 - [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – France · remote · **63**
 - [MSR Project - French (France) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508433) – France · remote · **79**
 

@@ -1,26 +1,24 @@
 # Mexico – Mexikó
 
-127 open jobs · 82 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+129 open jobs · 83 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Insurance Sales Representative](https://haszno.com/hu/allasok/kulso/675607) – CEO Lawyer Personal Injury Law Firm – Mexico · **70** · 🆕
 - [Virtual Sales Representative – Inbound &amp; Virtual Estimates](https://haszno.com/hu/allasok/kulso/675628) – Hyre – Mexico · **73** · 🆕
 - [Education &amp; Training - Technical &amp; Clinical Training](https://haszno.com/hu/allasok/kulso/675639) – Elekta – Mexico · **73** · 🆕
 - [Marketplaces Assistant](https://haszno.com/hu/allasok/kulso/675651) – Zulay Kitchen – Mexico · **70** · 🆕
 - [Ingeniero/a de datos AWS - Remoto](https://haszno.com/hu/allasok/kulso/675652) – SOL SER SISTEM – Mexico · **70** · 🆕
+- [Senior SecOps Engineer](https://haszno.com/hu/allasok/kulso/679572) – Tala – Mexico · remote · **80** · 🆕
+- [Lead Product Analyst](https://haszno.com/hu/allasok/kulso/679573) – Tala – Mexico · remote · **80** · 🆕
 - [Inside Sales](https://haszno.com/hu/allasok/kulso/675113) – HomeLight – Mexico · remote · **75** · 🆕
 - [Accounting Assistant (Construction) - Bilingual (Spanish and English)](https://haszno.com/hu/allasok/kulso/670972) – Virtual Construction Assistants – Mexico · **73** · 🆕
 - [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Welo Global – Mexico · remote · **83** · 🆕
 - [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Dandy – Mexico · remote · **84** · 🆕
 - [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Volga Partners – Mexico · **77** · 🆕
 - [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Palmstreet – Mexico · remote · **82** · 🆕
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/661997) – Sweetcarolinatravels – Mexico · **75** · 🆕
-- [Shield Operations Manager](https://haszno.com/hu/allasok/kulso/662115) – Guesty – Mexico · **73** · 🆕
-- [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – GSB Solutions – Mexico · **75** · 🆕
-- [Field Service Technician - Overnight Travel Required 5 Days per Week](https://haszno.com/hu/allasok/kulso/662168) – Veralto – Mexico · **70** · 🆕
 
 ## Accendra Health, Inc. (1)
 
@@ -209,13 +207,13 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – Mexico · **75** · 🆕
+- [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – Mexico · **75**
 
 ## Guesty (1)
 
 Haszno Score: **73**/100
 
-- [Shield Operations Manager](https://haszno.com/hu/allasok/kulso/662115) – Mexico · **73** · 🆕
+- [Shield Operations Manager](https://haszno.com/hu/allasok/kulso/662115) – Mexico · **73**
 
 ## HomeLight (1)
 
@@ -460,7 +458,14 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/661997) – Mexico · **75** · 🆕
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/661997) – Mexico · **75**
+
+## Tala (2)
+
+Haszno Score: **80**/100
+
+- [Lead Product Analyst](https://haszno.com/hu/allasok/kulso/679573) – Mexico · remote · **80** · 🆕
+- [Senior SecOps Engineer](https://haszno.com/hu/allasok/kulso/679572) – Mexico · remote · **80** · 🆕
 
 ## Tech9 (1)
 
@@ -502,7 +507,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Field Service Technician - Overnight Travel Required 5 Days per Week](https://haszno.com/hu/allasok/kulso/662168) – Mexico · **70** · 🆕
+- [Field Service Technician - Overnight Travel Required 5 Days per Week](https://haszno.com/hu/allasok/kulso/662168) – Mexico · **70**
 
 ## Virtual Construction Assistants (2)
 

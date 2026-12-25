@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ie.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T13:11:29.141Z</updated>
+  <updated>2026-12-25T19:11:38.646Z</updated>
+  <entry>
+    <title>Project Manager II – Tines</title>
+    <id>https://haszno.com/hu/allasok/kulso/679328</id>
+    <link href="https://haszno.com/hu/allasok/kulso/679328"/>
+    <published>2026-12-25T15:21:34.000Z</published>
+    <updated>2026-12-25T15:21:34.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Technical Account Manager - Strategic Services (EMEA) – ClickUp</title>
+    <id>https://haszno.com/hu/allasok/kulso/679338</id>
+    <link href="https://haszno.com/hu/allasok/kulso/679338"/>
+    <published>2026-12-25T11:12:12.000Z</published>
+    <updated>2026-12-25T11:12:12.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
   <entry>
     <title>Senior Software Engineer – Action1</title>
     <id>https://haszno.com/hu/allasok/kulso/671038</id>
@@ -389,21 +405,5 @@
     <published>2026-12-13T03:28:18.000Z</published>
     <updated>2026-12-21T16:26:16.064Z</updated>
     <summary>remote · Haszno Score 69/100</summary>
-  </entry>
-  <entry>
-    <title>Software Engineer (L2) Supernetwork – Twilio</title>
-    <id>https://haszno.com/hu/allasok/kulso/405799</id>
-    <link href="https://haszno.com/hu/allasok/kulso/405799"/>
-    <published>2026-12-12T03:49:19.000Z</published>
-    <updated>2026-12-12T03:49:19.000Z</updated>
-    <summary>remote · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Product Manager, App o11y | Ireland | Remote – Grafana Labs</title>
-    <id>https://haszno.com/hu/allasok/kulso/405818</id>
-    <link href="https://haszno.com/hu/allasok/kulso/405818"/>
-    <published>2026-12-12T03:46:07.000Z</published>
-    <updated>2026-12-12T03:46:07.000Z</updated>
-    <summary>remote · Haszno Score 73/100</summary>
   </entry>
 </feed>

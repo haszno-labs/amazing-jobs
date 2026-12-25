@@ -1,12 +1,8 @@
 # Ecuador
 
-6 open jobs · 5 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+6 open jobs · 5 companies · Haszno Score 77/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Delivery Manager (Datacenter Field Services) - Ecuador](https://haszno.com/hu/allasok/kulso/662145) – Rebootmonkey – Ecuador · **75** · 🆕
 
 ## BairesDev (1)
 
@@ -37,4 +33,4 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Delivery Manager (Datacenter Field Services) - Ecuador](https://haszno.com/hu/allasok/kulso/662145) – Ecuador · **75** · 🆕
+- [Delivery Manager (Datacenter Field Services) - Ecuador](https://haszno.com/hu/allasok/kulso/662145) – Ecuador · **75**

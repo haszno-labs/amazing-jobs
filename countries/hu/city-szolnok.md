@@ -1,6 +1,6 @@
 # Szolnok · Hungary – Magyarország
 
-29 open jobs · 24 companies · Haszno Score 76/100
+25 open jobs · 21 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,12 +15,6 @@ Haszno Score: **76**/100
 Haszno Score: **86**/100
 
 - [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **86**
-
-## Cib Bank Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [Lakossági banki tanácsadó, pénzkezelő (Szolnok)](https://haszno.com/hu/allasok/kulso/459122) – Szolnok · **73**
 
 ## Daniella Kft. (2)
 
@@ -83,11 +77,10 @@ Haszno Score: **75**/100
 
 - [IT Infrastruktúra Üzemeltető](https://haszno.com/hu/allasok/kulso/218795) – Szolnok · **75**
 
-## Magyar Vagon Vasuti Kft. (2)
+## Magyar Vagon Vasuti Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Integrált irányítási szakértő](https://haszno.com/hu/allasok/kulso/459115) – Szolnok · **71**
 - [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **78**
 
 ## OTP Bank (1)
@@ -135,20 +128,8 @@ Haszno Score: **75**/100
 
 - [műszaki dolgozó - oktatástechnikai feladatok ellátására](https://haszno.com/hu/allasok/kulso/671719) – Szolnok · **75**
 
-## Tpa Hu Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Betonlaboráns](https://haszno.com/hu/allasok/kulso/261231) – Szolnok · **68**
-
 ## Trenkwalder (1)
 
 Haszno Score: **70**/100
 
 - [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/490933) – Szolnok · **70**
-
-## World Express Freight Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Indoor sales](https://haszno.com/hu/allasok/kulso/261322) – Szolnok · **65**

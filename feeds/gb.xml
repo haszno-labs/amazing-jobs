@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/gb.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T14:11:34.708Z</updated>
+  <updated>2026-12-25T19:11:38.646Z</updated>
   <entry>
     <title>Developer (Python) – Morgan Stanley</title>
     <id>https://haszno.com/hu/allasok/kulso/676292</id>
@@ -13,6 +13,14 @@
     <published>2026-12-25T13:42:22.423Z</published>
     <updated>2026-12-25T13:42:22.423Z</updated>
     <summary>London, England, UK · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Field Engineer - UK – Teleport</title>
+    <id>https://haszno.com/hu/allasok/kulso/679333</id>
+    <link href="https://haszno.com/hu/allasok/kulso/679333"/>
+    <published>2026-12-25T13:16:43.000Z</published>
+    <updated>2026-12-25T13:16:43.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Technical Account Manager – watchTowr</title>
@@ -195,8 +203,8 @@
     <id>https://haszno.com/hu/allasok/kulso/670062</id>
     <link href="https://haszno.com/hu/allasok/kulso/670062"/>
     <published>2026-12-25T01:15:12.000Z</published>
-    <updated>2026-12-25T01:15:12.000Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
+    <updated>2026-12-25T19:11:38.646Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>VP, Sales – Five9</title>
@@ -211,16 +219,16 @@
     <id>https://haszno.com/hu/allasok/kulso/670064</id>
     <link href="https://haszno.com/hu/allasok/kulso/670064"/>
     <published>2026-12-25T01:12:44.000Z</published>
-    <updated>2026-12-25T01:12:44.000Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
+    <updated>2026-12-25T19:11:38.646Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Senior Sales Development Representative - – Vendavo</title>
     <id>https://haszno.com/hu/allasok/kulso/670065</id>
     <link href="https://haszno.com/hu/allasok/kulso/670065"/>
     <published>2026-12-25T01:12:41.000Z</published>
-    <updated>2026-12-25T01:12:41.000Z</updated>
-    <summary>remote · Haszno Score 71/100</summary>
+    <updated>2026-12-25T19:11:38.646Z</updated>
+    <summary>remote · Haszno Score 74/100</summary>
   </entry>
   <entry>
     <title>Senior Solutions Analyst - Performance – StackAdapt</title>
@@ -397,13 +405,5 @@
     <published>2026-12-24T20:24:00.617Z</published>
     <updated>2026-12-24T20:24:00.617Z</updated>
     <summary>Tamworth · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Business Development Manager (Field Sales) – FindCore</title>
-    <id>https://haszno.com/hu/allasok/kulso/671826</id>
-    <link href="https://haszno.com/hu/allasok/kulso/671826"/>
-    <published>2026-12-24T20:23:30.663Z</published>
-    <updated>2026-12-24T20:23:30.663Z</updated>
-    <summary>Derry · Haszno Score 80/100</summary>
   </entry>
 </feed>

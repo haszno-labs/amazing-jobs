@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-41 open jobs · 29 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+35 open jobs · 26 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,12 +26,6 @@ Haszno Score: **69**/100
 Haszno Score: **85**/100
 
 - [Szerviztechnikus / Gépszerelő](https://haszno.com/hu/allasok/kulso/660483) – Nyíregyháza · **85**
-
-## Bonduelle (1)
-
-Haszno Score: **60**/100
-
-- [Karbantartási csoportvezető (Nyíregyháza-Nyírszőlős)](https://haszno.com/hu/allasok/kulso/459180) – Nyíregyháza · **60**
 
 ## Caip Hungary Intelligent Cockpit System Kft. (2)
 
@@ -64,15 +58,6 @@ Haszno Score: **77**/100
 
 - [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/442427) – Nyíregyháza · **81**
 - [Létesítmény- és flottaüzemeltető](https://haszno.com/hu/allasok/kulso/292455) – Nyíregyháza · **73**
-
-## Lanzs Kft. (4)
-
-Haszno Score: **73**/100
-
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/459037) – Nyíregyháza · **73**
-- [Autófényező](https://haszno.com/hu/allasok/kulso/459036) – Nyíregyháza · **73**
-- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/459034) – Nyíregyháza · **73**
-- [Műszaki vizsgabiztos](https://haszno.com/hu/allasok/kulso/459033) – Nyíregyháza · **73**
 
 ## Magyar Allamkincstar (1)
 
@@ -175,12 +160,6 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Projektvezető](https://haszno.com/hu/allasok/kulso/491002) – Nyíregyháza · **78**
-
-## Tpa Hu Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Laboráns](https://haszno.com/hu/allasok/kulso/459170) – Nyíregyháza · **71**
 
 ## Veolia Energia Magyarország Zrt. (1)
 

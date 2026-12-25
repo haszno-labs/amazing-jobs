@@ -1,13 +1,12 @@
 # Indonesia – Indonézia
 
-19 open jobs · 16 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+19 open jobs · 16 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Designer](https://haszno.com/hu/allasok/kulso/666428) – Maker Lab – Indonesia · **75** · 🆕
-- [Delivery Manager (Datacenter Field Services) - Indonesia](https://haszno.com/hu/allasok/kulso/662142) – Rebootmonkey – Indonesia · **75** · 🆕
 
 ## Alpha Iota BPO (1)
 
@@ -75,7 +74,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Delivery Manager (Datacenter Field Services) - Indonesia](https://haszno.com/hu/allasok/kulso/662142) – Indonesia · **75** · 🆕
+- [Delivery Manager (Datacenter Field Services) - Indonesia](https://haszno.com/hu/allasok/kulso/662142) – Indonesia · **75**
 
 ## Shippit (2)
 

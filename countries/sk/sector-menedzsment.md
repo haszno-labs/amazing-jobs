@@ -2988,10 +2988,10 @@ Haszno Score: **70**/100
 
 ## SMARTSHOP 4ka (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Špecialista/ka predaja pre predajňu Nitra (OC Galéria - Shopland)](https://haszno.com/hu/allasok/kulso/592621) – Nitra · **69**
-- [Špecialista/ka predaja pre predajňu Hlohovec](https://haszno.com/hu/allasok/kulso/592503) – Hlohovec · **67**
+- [Špecialista/ka predaja pre predajňu Hlohovec](https://haszno.com/hu/allasok/kulso/592503) – Hlohovec · **62**
 - [Špecialista/ka predaja pre predajňu Myjava](https://haszno.com/hu/allasok/kulso/592200) – Myjava · **67**
 
 ## Smollan s. r. o. (1)

@@ -1,14 +1,12 @@
 # Chile
 
-20 open jobs · 14 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+20 open jobs · 14 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Asesor de ventas / Trabaja desde casa/ Turno Mañana/ Gana hasta s/2500 - Postula](https://haszno.com/hu/allasok/kulso/675626) – GEA Internacional – Chile · **77** · 🆕
-- [HR Specialist](https://haszno.com/hu/allasok/kulso/662116) – Learntastic – Chile · **75** · 🆕
-- [Delivery Manager (Datacenter Field Services) - Chile](https://haszno.com/hu/allasok/kulso/662143) – Rebootmonkey – Chile · **75** · 🆕
 
 ## BairesDev (1)
 
@@ -60,7 +58,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [HR Specialist](https://haszno.com/hu/allasok/kulso/662116) – Chile · **75** · 🆕
+- [HR Specialist](https://haszno.com/hu/allasok/kulso/662116) – Chile · **75**
 
 ## Mindrift (3)
 
@@ -86,7 +84,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Delivery Manager (Datacenter Field Services) - Chile](https://haszno.com/hu/allasok/kulso/662143) – Chile · **75** · 🆕
+- [Delivery Manager (Datacenter Field Services) - Chile](https://haszno.com/hu/allasok/kulso/662143) – Chile · **75**
 
 ## Salfa Rent (1)
 

@@ -1,10 +1,10 @@
 # India
 
-257 open jobs · 176 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
+257 open jobs · 176 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Account Manager - Strategic Sales](https://haszno.com/hu/allasok/kulso/675613) – BrowserStack – India · **75** · 🆕
 - [Quality Assurance and User Acceptance Testing Analyst](https://haszno.com/hu/allasok/kulso/675655) – Citibank (Switzerland) AG – India · **78** · 🆕
@@ -27,11 +27,6 @@
 - [Backend Developer](https://haszno.com/hu/allasok/kulso/666543) – Lingaro – India · **77** · 🆕
 - [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/663276) – Accenture in India – Hyderabad, Telangana, India · **76** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662692) – Solytics Partners – Pune Division, Maharashtra, India · **73** · 🆕
-- [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – Lux Decor Collection – India · **73** · 🆕
-- [Consumer Disputes Specialist](https://haszno.com/hu/allasok/kulso/662030) – First Advantage – India · **75** · 🆕
-- [Infrastructure Windows IT System Engineer](https://haszno.com/hu/allasok/kulso/662049) – Eurofins – India · **77** · 🆕
-- [HyperCare Consultant - Intune (India)](https://haszno.com/hu/allasok/kulso/662051) – CrucialLogics – India · **73** · 🆕
-- [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – Fortrea – India · **80** · 🆕
 
 ## 30 Sundays (1)
 
@@ -270,7 +265,7 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [HyperCare Consultant - M365](https://haszno.com/hu/allasok/kulso/675748) – India · **73** · 🆕
-- [HyperCare Consultant - Intune (India)](https://haszno.com/hu/allasok/kulso/662051) – India · **73** · 🆕
+- [HyperCare Consultant - Intune (India)](https://haszno.com/hu/allasok/kulso/662051) – India · **73**
 
 ## Danaher (2)
 
@@ -360,7 +355,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **77**/100
 
-- [Infrastructure Windows IT System Engineer](https://haszno.com/hu/allasok/kulso/662049) – India · **77** · 🆕
+- [Infrastructure Windows IT System Engineer](https://haszno.com/hu/allasok/kulso/662049) – India · **77**
 - [Infrastructure IT Database Engineer](https://haszno.com/hu/allasok/kulso/652689) – India · **77**
 
 ## EVERSANA (1)
@@ -393,7 +388,7 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Customer Success Analyst (Mumbai/Bangalore)](https://haszno.com/hu/allasok/kulso/675720) – India · **75** · 🆕
-- [Consumer Disputes Specialist](https://haszno.com/hu/allasok/kulso/662030) – India · **75** · 🆕
+- [Consumer Disputes Specialist](https://haszno.com/hu/allasok/kulso/662030) – India · **75**
 
 ## Flexiple (1)
 
@@ -427,7 +422,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **80**/100
 
-- [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – India · **80** · 🆕
+- [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – India · **80**
 
 ## Fresh Prints (1)
 
@@ -635,7 +630,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – India · **73** · 🆕
+- [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – India · **73**
 
 ## Mactores (2)
 
@@ -916,9 +911,9 @@ Haszno Score: **78**/100
 
 ## SCIKIQ (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/592325) – Gurugram, Haryana, India · **71**
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/592325) – Gurugram, Haryana, India · **66**
 
 ## Selector (1)
 

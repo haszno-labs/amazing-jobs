@@ -1,10 +1,10 @@
 # Belgium
 
-234 open jobs · 36 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+234 open jobs · 36 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Belgium)](https://haszno.com/hu/allasok/kulso/675619) – Flosum – Belgium · **77** · 🆕
 - [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Altia – Belgium · **73** · 🆕
@@ -33,7 +33,6 @@
 - [Chauffeur C Machelen](https://haszno.com/hu/allasok/kulso/670663) – Colruyt Group – Belgia · **74** · 🆕
 - [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Altia – Belgium · **73** · 🆕
 - [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Plasmidsaurus – Belgium · remote · **76** · 🆕
-- [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Altia – Belgium · **73** · 🆕
 
 ## AB InBev (11)
 
@@ -65,7 +64,7 @@ Haszno Score: **73**/100
 
 - [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Belgium · **73** · 🆕
 - [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Belgium · **73** · 🆕
-- [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Belgium · **73** · 🆕
+- [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Belgium · **73**
 
 ## ATENA (1)
 

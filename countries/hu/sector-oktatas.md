@@ -272,9 +272,9 @@ Haszno Score: **71**/100
 
 ## Laura Vicuna Romai Katolikus Ovoda (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/515934) – Mogyorod · **78**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/515934) – Mogyorod · **76**
 
 ## Magyar Képzőművészeti Egyetem (1)
 

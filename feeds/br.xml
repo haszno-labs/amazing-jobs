@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/br.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T15:11:41.641Z</updated>
+  <updated>2026-12-25T19:11:38.646Z</updated>
   <entry>
     <title>Senior Software Engineer – Hand Talk</title>
     <id>https://haszno.com/hu/allasok/kulso/675614</id>
@@ -45,6 +45,22 @@
     <published>2026-12-25T10:56:59.000Z</published>
     <updated>2026-12-25T10:56:59.000Z</updated>
     <summary>Brazil · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Full Stack Engineer - Nest.JS/Vue.JS (Remote Brazil) – Loadsmart</title>
+    <id>https://haszno.com/hu/allasok/kulso/679570</id>
+    <link href="https://haszno.com/hu/allasok/kulso/679570"/>
+    <published>2026-12-25T10:16:25.000Z</published>
+    <updated>2026-12-25T10:16:25.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil) – Loadsmart</title>
+    <id>https://haszno.com/hu/allasok/kulso/679571</id>
+    <link href="https://haszno.com/hu/allasok/kulso/679571"/>
+    <published>2026-12-25T10:16:04.000Z</published>
+    <updated>2026-12-25T10:16:04.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>FBS - Learning &amp; Development Delivery Lead – Capgemini Technology Services</title>
@@ -179,8 +195,8 @@
     <id>https://haszno.com/hu/allasok/kulso/670323</id>
     <link href="https://haszno.com/hu/allasok/kulso/670323"/>
     <published>2026-12-24T22:12:54.000Z</published>
-    <updated>2026-12-24T22:12:54.000Z</updated>
-    <summary>remote · Haszno Score 76/100</summary>
+    <updated>2026-12-25T19:11:38.646Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Analista de Implantação – Onboarding de Clientes - Jr. (Remoto) – VExpenses</title>
@@ -389,21 +405,5 @@
     <published>2026-12-24T00:00:00.000Z</published>
     <updated>2026-12-24T00:00:00.000Z</updated>
     <summary>São Paulo, Brazil · remote · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>AI Engineer - Brazil – Bizmoni Corp.</title>
-    <id>https://haszno.com/hu/allasok/kulso/647872</id>
-    <link href="https://haszno.com/hu/allasok/kulso/647872"/>
-    <published>2026-12-23T21:32:19.000Z</published>
-    <updated>2026-12-23T21:32:19.000Z</updated>
-    <summary>Brazil · Haszno Score 81/100</summary>
-  </entry>
-  <entry>
-    <title>Profissional de Engenharia de Instrumentação – Radix</title>
-    <id>https://haszno.com/hu/allasok/kulso/647874</id>
-    <link href="https://haszno.com/hu/allasok/kulso/647874"/>
-    <published>2026-12-23T21:30:55.000Z</published>
-    <updated>2026-12-24T20:11:41.258Z</updated>
-    <summary>Brazil · Haszno Score 75/100</summary>
   </entry>
 </feed>

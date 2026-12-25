@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-358 open jobs · 204 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
+358 open jobs · 204 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/676914) – EvenUp – Toronto, Ontario, Canada · **75** · 🆕
 - [Health Provider Relations Representative – Contact Centre](https://haszno.com/hu/allasok/kulso/675599) – Medavie Blue Cross – Canada · **70** · 🆕
@@ -28,9 +28,6 @@
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Thomson Reuters – Toronto, Ontario, Canada · **78** · 🆕
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Thomson Reuters – Toronto, Ontario, Canada · **80** · 🆕
 - [Senior Applied AI Engineer - Artificial Intelligence](https://haszno.com/hu/allasok/kulso/662695) – Bloomberg – Toronto, Ontario, Canada · **71** · 🆕
-- [Technical Product Manager (AI) - PromoMats - Commercial Content](https://haszno.com/hu/allasok/kulso/662005) – Veeva Systems – Canada · **80** · 🆕
-- [Oracle Cloud Financials Functional Lead](https://haszno.com/hu/allasok/kulso/662067) – M&amp;S Consulting – Canada · **70** · 🆕
-- [Product Analyst](https://haszno.com/hu/allasok/kulso/662080) – PLATO – Canada · **70** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -581,9 +578,9 @@ Haszno Score: **70**/100
 
 ## Hopper (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Growth Product Manager, HTS Media](https://haszno.com/hu/allasok/kulso/630798) – Canada · remote · **76**
+- [Growth Product Manager, HTS Media](https://haszno.com/hu/allasok/kulso/630798) – Canada · remote · **78**
 
 ## IG Wealth Management (1)
 
@@ -778,7 +775,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Oracle Cloud Financials Functional Lead](https://haszno.com/hu/allasok/kulso/662067) – Canada · **70** · 🆕
+- [Oracle Cloud Financials Functional Lead](https://haszno.com/hu/allasok/kulso/662067) – Canada · **70**
 
 ## MaintainX (3)
 
@@ -1007,7 +1004,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Product Analyst](https://haszno.com/hu/allasok/kulso/662080) – Canada · **70** · 🆕
+- [Product Analyst](https://haszno.com/hu/allasok/kulso/662080) – Canada · **70**
 
 ## PointClickCare (4)
 
@@ -1296,7 +1293,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **80**/100
 
-- [Technical Product Manager (AI) - PromoMats - Commercial Content](https://haszno.com/hu/allasok/kulso/662005) – Canada · **80** · 🆕
+- [Technical Product Manager (AI) - PromoMats - Commercial Content](https://haszno.com/hu/allasok/kulso/662005) – Canada · **80**
 
 ## Verndale (1)
 

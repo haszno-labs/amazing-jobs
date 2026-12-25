@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-112 open jobs · 73 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+110 open jobs · 71 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -214,12 +214,6 @@ Haszno Score: **85**/100
 
 - [Nemzetközi ügyféltámogató gyakornok](https://haszno.com/hu/allasok/kulso/641787) – Debrecen · **85**
 
-## Gt Service Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/341124) – Debrecen · **65**
-
 ## Gws Szolgáltató Iskolaszövetkezet (1)
 
 Haszno Score: **83**/100
@@ -370,12 +364,6 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Irodavezető](https://haszno.com/hu/allasok/kulso/261346) – Debrecen · **70**
-
-## Pizza D Oro Foods Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Minőségügyi munkatárs](https://haszno.com/hu/allasok/kulso/459177) – Debrecen · **68**
 
 ## Postaflotta Kft. (2)
 

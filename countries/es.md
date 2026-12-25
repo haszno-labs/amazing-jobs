@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-206 open jobs · 88 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+206 open jobs · 88 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Sr. Threat Emulation &amp; Exposure Consultant (Remote, GBR)](https://haszno.com/hu/allasok/kulso/675713) – Crowdstrike – Spain · **77** · 🆕
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Sweetcarolinatravels – Spain · **75** · 🆕
@@ -12,8 +12,6 @@
 - [Exploration Advisor](https://haszno.com/hu/allasok/kulso/671098) – Sweetcarolinatravels – Spain · **75** · 🆕
 - [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Sierra – Spain · remote · **76** · 🆕
 - [Product Manager, Procure-to-Pay](https://haszno.com/hu/allasok/kulso/670068) – Zone &amp;\#038; Co – Spain · remote · **78** · 🆕
-- [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Arsys – Spain · **70** · 🆕
-- [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Nombre – Spain · **75** · 🆕
 
 ## 1NCE (1)
 
@@ -69,7 +67,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Spain · **70** · 🆕
+- [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Spain · **70**
 
 ## Baufest (1)
 
@@ -240,9 +238,9 @@ Haszno Score: **73**/100
 
 ## Hopper (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior Machine Learning Engineer, Pricing &amp; Customization](https://haszno.com/hu/allasok/kulso/620936) – Spain · remote · **76**
+- [Senior Machine Learning Engineer, Pricing &amp; Customization](https://haszno.com/hu/allasok/kulso/620936) – Spain · remote · **78**
 
 ## Humaneva Group (1)
 
@@ -373,7 +371,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Spain · **75** · 🆕
+- [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Spain · **75**
 - [Máster en Deporte y Discapacidad](https://haszno.com/hu/allasok/kulso/464636) – Spain · **68**
 
 ## OCX (1)
@@ -409,9 +407,9 @@ Haszno Score: **76**/100
 
 ## Parsec Automation Corp. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **78**/100
 
-- [Pre-Sales Solutions Engineer (EU)](https://haszno.com/hu/allasok/kulso/583528) – Remote (Europe) · **82**
+- [Pre-Sales Solutions Engineer (EU)](https://haszno.com/hu/allasok/kulso/583528) – Remote (Europe) · **78**
 
 ## Phished (1)
 

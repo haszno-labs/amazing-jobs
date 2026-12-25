@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,192 open jobs · 3,538 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+10,193 open jobs · 3,538 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,441)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,452)
 
 ## By city – Települések szerint
 
@@ -102,7 +102,7 @@
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,664 | 1 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 378 | 1 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 379 | 2 |
 
 ## By sector – Szakterület szerint
 
@@ -111,7 +111,7 @@
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 355 |  |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,499 | 5 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,045 | 2 |
-| [Marketing](sk/sector-marketing.md) | 842 | 4 |
+| [Marketing](sk/sector-marketing.md) | 843 | 5 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 713 | 4 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 520 | 1 |
 | [IT](sk/sector-it.md) | 517 | 2 |
@@ -131,7 +131,7 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – DXC Technology – Banská Bystrica · **80** · 🆕
 - [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Vertiv – Nové Mesto nad Váhom · **76** · 🆕
@@ -140,6 +140,7 @@
 - [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – The British International School Bratislava – Bratislava · **69** · 🆕
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – HORNBACH BAUMARKT CS – Ružinov · **61** · 🆕
 - [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – KONE – Bratislava · **80** · 🆕
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Welo Global – Slovakia · remote · **83** · 🆕
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Welo Global – Slovakia · remote · **83** · 🆕
 - [Kontrolný technik / technička STK, EK, KO a tachografov](https://haszno.com/hu/allasok/kulso/677952) – Easy Check, s.r.o. – STK Trnava Global Partner Service, Technická, Trnava · **82** · 🆕
 - [SAP HCM / SAP S/4HANA Expert/ -ka pre HR procesy](https://haszno.com/hu/allasok/kulso/676380) – VOLKSWAGEN SLOVAKIA, a.s. – Bratislava · **73** · 🆕

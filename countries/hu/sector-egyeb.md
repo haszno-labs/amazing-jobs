@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-134 open jobs · 83 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+135 open jobs · 84 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -219,6 +219,12 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [főnővér](https://haszno.com/hu/allasok/kulso/655439) – Farkasgyepü · **77**
+
+## Formlabs (1)
+
+Haszno Score: **79**/100
+
+- [Trade Show Specialist](https://haszno.com/hu/allasok/kulso/679759) – Budapest · **79**
 
 ## FrieslandCampina (1)
 

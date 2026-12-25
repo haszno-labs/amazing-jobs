@@ -1,16 +1,18 @@
 # Romania – Románia
 
-1,912 open jobs · 506 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+1,915 open jobs · 508 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [AI Developer](https://haszno.com/hu/allasok/kulso/676293) – Eviden – Braşov, Romania · **73** · 🆕
+- [Pre-Sales Engineer Romania](https://haszno.com/hu/allasok/kulso/679329) – Ajax Systems – Romania · remote · **82** · 🆕
+- [Software Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/679334) – Masabi – Romania · remote · **76** · 🆕
+- [English to Romanian Automotive Linguist](https://haszno.com/hu/allasok/kulso/679342) – Welo Global – Romania · remote · **81** · 🆕
 - [Talent-Acquisition-Specialist-II](https://haszno.com/hu/allasok/kulso/663961) – Plexus – Oradea · **76** · 🆕
 - [Quality Technician I](https://haszno.com/hu/allasok/kulso/663962) – Plexus – Oradea · **78** · 🆕
 - [Record to Report Senior Analyst](https://haszno.com/hu/allasok/kulso/662718) – Alstom – Cluj-Napoca · **74** · 🆕
-- [Freelance Paid Media Specialist](https://haszno.com/hu/allasok/kulso/661983) – CommIT – Romania · **77** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -32,9 +34,9 @@ Haszno Score: **77**/100
 
 ## Accesa (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Talent Performance &amp; Development Manager](https://haszno.com/hu/allasok/kulso/613901) – Cluj-Napoca · **69**
+- [Talent Performance &amp; Development Manager](https://haszno.com/hu/allasok/kulso/613901) – Cluj-Napoca · **66**
 
 ## ACE RECRUIT S.R.L. (1)
 
@@ -96,16 +98,16 @@ Haszno Score: **77**/100
 
 ## ADP (11)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Payroll Specialist](https://haszno.com/hu/allasok/kulso/623134) – București · **76**
-- [RFP Coordination Manager](https://haszno.com/hu/allasok/kulso/613904) – București · **76**
-- [HR Administrator (Fixed Term Contract)](https://haszno.com/hu/allasok/kulso/613903) – București · **78**
-- [Finance Transformation Project Manager](https://haszno.com/hu/allasok/kulso/613900) – București · **74**
-- [IT Support Trainee (6 months contract)](https://haszno.com/hu/allasok/kulso/613899) – București · **76**
-- [Lyric HR Implementation Consultant](https://haszno.com/hu/allasok/kulso/613847) – București · **76**
-- [HRI Solution Engineer](https://haszno.com/hu/allasok/kulso/613845) – București · **74**
-- [HR Admin Specialist with German](https://haszno.com/hu/allasok/kulso/613843) – București · **76**
+- [RFP Coordination Manager](https://haszno.com/hu/allasok/kulso/613904) – București · **73**
+- [HR Administrator (Fixed Term Contract)](https://haszno.com/hu/allasok/kulso/613903) – București · **75**
+- [Finance Transformation Project Manager](https://haszno.com/hu/allasok/kulso/613900) – București · **71**
+- [IT Support Trainee (6 months contract)](https://haszno.com/hu/allasok/kulso/613899) – București · **73**
+- [Lyric HR Implementation Consultant](https://haszno.com/hu/allasok/kulso/613847) – București · **73**
+- [HRI Solution Engineer](https://haszno.com/hu/allasok/kulso/613845) – București · **71**
+- [HR Admin Specialist with German](https://haszno.com/hu/allasok/kulso/613843) – București · **73**
 - [Senior Client Account Manager](https://haszno.com/hu/allasok/kulso/613839) – București · **74**
 - [Lyric Sr HR Implementation Consultant](https://haszno.com/hu/allasok/kulso/613832) – București · **76**
 - [Digital Implementation Consultant with French (2 year…](https://haszno.com/hu/allasok/kulso/613830) – București · **74**
@@ -119,13 +121,13 @@ Haszno Score: **57**/100
 
 ## Aerostar (14)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
-- [MECANIC AVIAȚIE](https://haszno.com/hu/allasok/kulso/613905) – Bacău · **64**
-- [ELECTRICIAN](https://haszno.com/hu/allasok/kulso/613848) – Bacău · **72**
-- [OPERATOR CNC](https://haszno.com/hu/allasok/kulso/613846) – Bacău · **64**
-- [LĂCĂTUȘ MECANIC](https://haszno.com/hu/allasok/kulso/613844) – Bacău · **64**
-- [PRELUCRĂTOR PRIN AȘCHIERE](https://haszno.com/hu/allasok/kulso/613842) – Bacău · **64**
+- [MECANIC AVIAȚIE](https://haszno.com/hu/allasok/kulso/613905) – Bacău · **61**
+- [ELECTRICIAN](https://haszno.com/hu/allasok/kulso/613848) – Bacău · **69**
+- [OPERATOR CNC](https://haszno.com/hu/allasok/kulso/613846) – Bacău · **61**
+- [LĂCĂTUȘ MECANIC](https://haszno.com/hu/allasok/kulso/613844) – Bacău · **61**
+- [PRELUCRĂTOR PRIN AȘCHIERE](https://haszno.com/hu/allasok/kulso/613842) – Bacău · **61**
 - [GALVANIZATOR](https://haszno.com/hu/allasok/kulso/613841) – Bacău · **62**
 - [Personal licențiat EASA Part 66 categoriile B1 și/sau B2](https://haszno.com/hu/allasok/kulso/613837) – Bacău · **72**
 - [INGINER MECANIC](https://haszno.com/hu/allasok/kulso/613836) – Bacău · **64**
@@ -206,6 +208,12 @@ Haszno Score: **67**/100
 Haszno Score: **69**/100
 
 - [Medic specialist/ Medic primar- Sector 5](https://haszno.com/hu/allasok/kulso/612834) – București · **69**
+
+## Ajax Systems (1)
+
+Haszno Score: **82**/100
+
+- [Pre-Sales Engineer Romania](https://haszno.com/hu/allasok/kulso/679329) – Romania · remote · **82** · 🆕
 
 ## ALPIN SUN SRL (5)
 
@@ -834,7 +842,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Freelance Paid Media Specialist](https://haszno.com/hu/allasok/kulso/661983) – Romania · **77** · 🆕
+- [Freelance Paid Media Specialist](https://haszno.com/hu/allasok/kulso/661983) – Romania · **77**
 
 ## COMPANIA NATIONALA ROMARM SA (1)
 
@@ -1661,9 +1669,9 @@ Haszno Score: **69**/100
 
 ## FIRSTSOURCE SOLUTIONS ROMANIA S.R.L. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [FRENCH/GERMAN/ITALIAN/POLISH &amp; ENGLISH CUSTOMER SUPPORT ANALYST (REMOTE)](https://haszno.com/hu/allasok/kulso/613906) – București · remote · **65**
+- [FRENCH/GERMAN/ITALIAN/POLISH &amp; ENGLISH CUSTOMER SUPPORT ANALYST (REMOTE)](https://haszno.com/hu/allasok/kulso/613906) – București · remote · **62**
 
 ## FIVE COFFEE ROASTERS SRL (1)
 
@@ -2626,10 +2634,11 @@ Haszno Score: **73**/100
 - [Accident Prevention Regulations - Operational support (F/M)](https://haszno.com/hu/allasok/kulso/552773) – Sibiu · **76**
 - [Senior Critical Parts Specialist- Global Supply Chain](https://haszno.com/hu/allasok/kulso/552772) – Sibiu · **76**
 
-## Masabi (1)
+## Masabi (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Software Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/679334) – Romania · remote · **76** · 🆕
 - [Security Compliance Analyst](https://haszno.com/hu/allasok/kulso/484783) – Romania · remote · **71**
 
 ## MATECO S.R.L. (1)
@@ -4314,6 +4323,12 @@ Haszno Score: **70**/100
 
 - [Proiectant inginer electric](https://haszno.com/hu/allasok/kulso/633325) – Baia Mare · **70**
 - [Electrician montator](https://haszno.com/hu/allasok/kulso/633324) – Baia Mare · **70**
+
+## Welo Global (1)
+
+Haszno Score: **81**/100
+
+- [English to Romanian Automotive Linguist](https://haszno.com/hu/allasok/kulso/679342) – Romania · remote · **81** · 🆕
 
 ## Wipro (59)
 

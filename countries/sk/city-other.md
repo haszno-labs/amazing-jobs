@@ -2069,7 +2069,7 @@
 - [Klientsky poradca/poradkyňa, Partizánske](https://haszno.com/hu/allasok/kulso/557378) – Generali Poisťovňa, pobočka poisťovne z iného členského štátu – Partizánske · **62**
 - [Zástupca/-kyňa vedúceho predajne - Action Partizánske](https://haszno.com/hu/allasok/kulso/575253) – Action Slovakia s.r.o. – Partizánske · **67**
 - [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/578332) – Mesto Partizánske – Mestský úrad Partizánske, Námestie Slovenského národného povstania, Partizánske · **65**
-- [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/592198) – Unilabs Slovensko, s. r. o. – Partizánske · **69**
+- [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/592198) – Unilabs Slovensko, s. r. o. – Partizánske · **64**
 - [Údržbár/ka výrobných strojov - Elektrikár/ka](https://haszno.com/hu/allasok/kulso/545775) – Manuvia, a. s. – Partizánske · **62**
 - [opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/596026) – Mesto Partizánske – Družstevná 833, Partizánske · **61**
 

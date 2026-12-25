@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-592 open jobs · 79 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+592 open jobs · 79 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Design Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/675612) – Booksy – Poland · **73** · 🆕
 - [Pricing &amp; Monetisation Strategy Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/675701) – Booksy – Poland · **73** · 🆕
@@ -18,7 +18,6 @@
 - [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/670693) – PKO Bank Polski – Polonia · **84** · 🆕
 - [Technical Partneship Manager](https://haszno.com/hu/allasok/kulso/666472) – myPOS – Poland · **70** · 🆕
 - [Księgowy / Księgowa GL](https://haszno.com/hu/allasok/kulso/663960) – LPP – Polonia · **74** · 🆕
-- [Key Account Manager E-commerce &amp; Marketplace (Poland)](https://haszno.com/hu/allasok/kulso/662070) – tesa – Poland · **73** · 🆕
 
 ## Akamai Technologies (19)
 
@@ -973,7 +972,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **73**/100
 
-- [Key Account Manager E-commerce &amp; Marketplace (Poland)](https://haszno.com/hu/allasok/kulso/662070) – Poland · **73** · 🆕
+- [Key Account Manager E-commerce &amp; Marketplace (Poland)](https://haszno.com/hu/allasok/kulso/662070) – Poland · **73**
 
 ## Veeam Software (1)
 

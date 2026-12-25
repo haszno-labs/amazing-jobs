@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-47 open jobs · 41 companies · Haszno Score 77/100
+46 open jobs · 40 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -106,12 +106,6 @@ Haszno Score: **82**/100
 Haszno Score: **85**/100
 
 - [Főkönyvelő](https://haszno.com/hu/allasok/kulso/654123) – Szeged · **85**
-
-## Mbh Bank Nyrt. (1)
-
-Haszno Score: **73**/100
-
-- [Jelzálog tanácsadó - Szeged (Széchenyi Fiók)](https://haszno.com/hu/allasok/kulso/459127) – Szeged · **73**
 
 ## Melon Hr Technology Kft. (1)
 

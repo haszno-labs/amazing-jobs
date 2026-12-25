@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-357 open jobs · 248 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+350 open jobs · 244 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -634,13 +634,6 @@ Haszno Score: **62**/100
 
 - [HR GENERALIST (SOST. MATERNITA') - IMOLA (BO)](https://haszno.com/hu/allasok/kulso/548042) – Imola (BO) · **62**
 
-## Ict Europa Finance Zrt. (2)
-
-Haszno Score: **71**/100
-
-- [Junior bérszámfejtő](https://haszno.com/hu/allasok/kulso/459185) – Budapest · **71**
-- [Bérszámfejtési csoportvezető](https://haszno.com/hu/allasok/kulso/459184) – Budapest · **71**
-
 ## IFF (2)
 
 Haszno Score: **73**/100
@@ -842,7 +835,7 @@ Haszno Score: **88**/100
 - [Két fő gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/575279) – Heréd · **88**
 - [gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/575273) – Lőrinci · **88**
 
-## Magyar Allamkincstar (14)
+## Magyar Allamkincstar (13)
 
 Haszno Score: **83**/100
 
@@ -858,7 +851,6 @@ Haszno Score: **83**/100
 - [MFP pályázati referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475710) – Kaposvár · **81**
 - [RFP elszámolás ellenőrzési referens (Salgótarján)](https://haszno.com/hu/allasok/kulso/475708) – Salgótarján · **81**
 - [Koordinációs referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475701) – Kaposvár · **81**
-- [RFP közbeszerzés ellenőrzési referens (Budapest)](https://haszno.com/hu/allasok/kulso/459113) – Budapest · **76**
 - [Államháztartási hatósági referens](https://haszno.com/hu/allasok/kulso/459054) – Budapest · **86**
 
 ## Magyar Kereskedelmi és Iparkamara (1)
@@ -1025,14 +1017,13 @@ Haszno Score: **88**/100
 
 - [Senior Employee Relations &amp; HR Operations Expert](https://haszno.com/hu/allasok/kulso/660631) – Budapest · **88**
 
-## MŰISZ Iskolaszövetkezet (10)
+## MŰISZ Iskolaszövetkezet (9)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
 - [Diákmunka - Quality Intern](https://haszno.com/hu/allasok/kulso/524083) – Budapest · **80**
 - [Diákmunka - QA Gyakornok, Aszeptikus Csoport](https://haszno.com/hu/allasok/kulso/507711) – Budapest · **78**
 - [Diákmunka - Office Leasing asszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/507607) – Budapest · **78**
-- [Diákmunka - MŰISZ Toborzó/ HR adminisztrátor](https://haszno.com/hu/allasok/kulso/459181) – Budapest · **73**
 - [Irodai adminisztráció](https://haszno.com/hu/allasok/kulso/405080) – Budapest 11. ker. · **76**
 - [HR intern in the Learning and Development team](https://haszno.com/hu/allasok/kulso/360404) – Budapest XI. kerület · **87**
 - [MŰISZ Toborzó/ HR adminisztrátor](https://haszno.com/hu/allasok/kulso/357064) – Budapest 8. ker. · **81**
@@ -1120,12 +1111,6 @@ Haszno Score: **80**/100
 
 - [Adminisztratív diákmunka](https://haszno.com/hu/allasok/kulso/571910) – Kornye · **80**
 - [Adminisztrációs diákmunka](https://haszno.com/hu/allasok/kulso/571909) – Kornye · **80**
-
-## Pannondiak Iskolaszövetkezet (1)
-
-Haszno Score: **68**/100
-
-- [Oracle adminisztrációs gyakornok - Székesfehérvár - Diákmunka](https://haszno.com/hu/allasok/kulso/459052) – Székesfehérvár · **68**
 
 ## Papai Vizmu Zrt. (1)
 
@@ -1328,12 +1313,6 @@ Haszno Score: **67**/100
 - [Administrative Assistant](https://haszno.com/hu/allasok/kulso/522979) – Budapest · **73**
 - [HR Services Senior Analyst - German Speaker](https://haszno.com/hu/allasok/kulso/464358) – Hungary · **61**
 
-## Synlab Hungary Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Vérvevő asszisztens (Árkád)](https://haszno.com/hu/allasok/kulso/459154) – Budapest · **71**
-
 ## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
 
 Haszno Score: **78**/100
@@ -1377,12 +1356,6 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [Műszaki asszisztens, épületüzemeltetés](https://haszno.com/hu/allasok/kulso/459105) – Budapest · **78**
-
-## Tempus Kozalapitvany (1)
-
-Haszno Score: **68**/100
-
-- [Fejlesztési és hálózatépítési koordinációs csoportvezető](https://haszno.com/hu/allasok/kulso/459188) – Budapest · **68**
 
 ## Tesco Global Zrt. (1)
 

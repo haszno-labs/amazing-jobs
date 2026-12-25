@@ -1,15 +1,13 @@
 # Portugal – Portugália
 
-58 open jobs · 42 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+58 open jobs · 42 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Bain &amp; Company – Lisbon, Portugal · **76** · 🆕
 - [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/670602) – TAP Air Portugal – Portugalia · **64** · 🆕
-- [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/662007) – Guesty – Portugal · **73** · 🆕
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Flosum – Portugal · **77** · 🆕
 
 ## Accenture (1)
 
@@ -157,7 +155,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Portugal · **77** · 🆕
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Portugal · **77**
 
 ## Fusion Consulting (3)
 
@@ -178,7 +176,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/662007) – Portugal · **73** · 🆕
+- [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/662007) – Portugal · **73**
 
 ## HAVI (1)
 

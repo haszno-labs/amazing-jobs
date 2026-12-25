@@ -1,6 +1,6 @@
 # Szombathely · Hungary – Magyarország
 
-25 open jobs · 19 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
+24 open jobs · 18 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -67,12 +67,6 @@ Haszno Score: **73**/100
 Haszno Score: **84**/100
 
 - [Üzletvezető - Szombathely és környéke 80 km-es körzetben (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644121) – Szombathely · **84**
-
-## Mads Marton Aron Iskolaszövetkezet (1)
-
-Haszno Score: **73**/100
-
-- [Wolt futár diákmunka Szombathely – suli mellett, rugalmasan te osztod be!](https://haszno.com/hu/allasok/kulso/459140) – Szombathely · **73**
 
 ## Meh Zrt. (1)
 

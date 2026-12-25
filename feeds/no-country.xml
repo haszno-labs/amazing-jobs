@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T17:11:32.379Z</updated>
+  <updated>2026-12-25T19:11:38.646Z</updated>
   <entry>
     <title>Lead Software Engineer - Remote – Optum</title>
     <id>https://haszno.com/hu/allasok/kulso/677999</id>
@@ -37,6 +37,22 @@
     <published>2026-12-25T14:45:56.208Z</published>
     <updated>2026-12-25T14:45:56.208Z</updated>
     <summary>Washington, DC · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Director, Global Customer Support (Remote Eligible - Costa Rica) – Smartsheet</title>
+    <id>https://haszno.com/hu/allasok/kulso/679550</id>
+    <link href="https://haszno.com/hu/allasok/kulso/679550"/>
+    <published>2026-12-25T14:21:57.000Z</published>
+    <updated>2026-12-25T14:21:57.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Commercial Account Executive (Remote Eligible - Costa Rica) – Smartsheet</title>
+    <id>https://haszno.com/hu/allasok/kulso/679556</id>
+    <link href="https://haszno.com/hu/allasok/kulso/679556"/>
+    <published>2026-12-25T14:21:12.000Z</published>
+    <updated>2026-12-25T14:21:12.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Software Engineer (AI Agentic Solutions) - Finance transformation - EY Mauritius – EY</title>
@@ -165,14 +181,6 @@
     <published>2026-12-25T10:44:26.694Z</published>
     <updated>2026-12-25T14:11:34.708Z</updated>
     <summary>Dallas, TX · Haszno Score 80/100</summary>
-  </entry>
-  <entry>
-    <title>AI Developer/ AI Engineer – Citi</title>
-    <id>https://haszno.com/hu/allasok/kulso/673605</id>
-    <link href="https://haszno.com/hu/allasok/kulso/673605"/>
-    <published>2026-12-25T10:44:26.693Z</published>
-    <updated>2026-12-25T13:11:29.141Z</updated>
-    <summary>Irving, TX · remote · Haszno Score 82/100</summary>
   </entry>
   <entry>
     <title>Lead AI Engineer – Vanguard</title>
@@ -397,13 +405,5 @@
     <published>2026-12-25T05:59:56.000Z</published>
     <updated>2026-12-25T05:59:56.000Z</updated>
     <summary>Saint Lucia · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Remote Electrical Support Specialist _ Italian &amp; Spanish Speaking – 200510503Z Thermo Fisher Scientific Pte. Ltd.</title>
-    <id>https://haszno.com/hu/allasok/kulso/671127</id>
-    <link href="https://haszno.com/hu/allasok/kulso/671127"/>
-    <published>2026-12-25T05:36:02.000Z</published>
-    <updated>2026-12-25T05:36:02.000Z</updated>
-    <summary>Belgium, France, Italy, Portugal, Spain, United Kingdom · Haszno Score 85/100</summary>
   </entry>
 </feed>

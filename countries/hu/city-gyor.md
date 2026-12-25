@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-68 open jobs · 50 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+67 open jobs · 49 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -313,12 +313,6 @@ Haszno Score: **91**/100
 Haszno Score: **81**/100
 
 - [Területi értékesítő - Győr](https://haszno.com/hu/allasok/kulso/490896) – Győr · **81**
-
-## Tk Accelis Materials Hungary Zrt. (1)
-
-Haszno Score: **65**/100
-
-- [Supply chain team leader](https://haszno.com/hu/allasok/kulso/358211) – Győr · **65**
 
 ## Unix Auto Kft. (1)
 

@@ -883,13 +883,13 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90000024332 (5)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Apkopējs](https://haszno.com/hu/allasok/kulso/614935) – Olaine · **64**
 - [Metodiķis](https://haszno.com/hu/allasok/kulso/589872) – Olaine · **59**
 - [Metodiķis](https://haszno.com/hu/allasok/kulso/589548) – Olaine · **59**
 - [Ceļu būvinženieris](https://haszno.com/hu/allasok/kulso/589345) – Olaine · **62**
-- [Apkopējs](https://haszno.com/hu/allasok/kulso/589289) – Olaine · **62**
+- [Apkopējs](https://haszno.com/hu/allasok/kulso/589289) – Olaine · **57**
 
 ## Reģ. Nr. 90000024455 (15)
 
@@ -1785,12 +1785,12 @@ Haszno Score: **57**/100
 
 ## Reģ. Nr. 90002065000 (4)
 
-Haszno Score: **58**/100
+Haszno Score: **57**/100
 
 - [Ģeodēzists](https://haszno.com/hu/allasok/kulso/589805) – Rīga · **57**
 - [Ģeodēzijas inženieris](https://haszno.com/hu/allasok/kulso/589804) – Rīga · **57**
 - [Ģeodēzijas inženieris](https://haszno.com/hu/allasok/kulso/589803) – Rīga · **57**
-- [Arhīvists](https://haszno.com/hu/allasok/kulso/589226) – Rīga · **60**
+- [Arhīvists](https://haszno.com/hu/allasok/kulso/589226) – Rīga · **55**
 
 ## Reģ. Nr. 90002124925 (1)
 
@@ -2060,7 +2060,7 @@ Haszno Score: **58**/100
 - [Sociālais darbinieks](https://haszno.com/hu/allasok/kulso/589985) – Rīga · **55**
 - [Aprūpētājs](https://haszno.com/hu/allasok/kulso/589945) – Rīga · **59**
 - [MĀSA/ vispārējās aprūpes MĀSA](https://haszno.com/hu/allasok/kulso/589944) – Rīga · **59**
-- [Sētnieks](https://haszno.com/hu/allasok/kulso/589943) – Rīga · **59**
+- [Sētnieks](https://haszno.com/hu/allasok/kulso/589943) – Rīga · **54**
 - [Pamatdarbības struktūrvienības vadītājs /direktors (bērnu sociālās aprūpes un sociālās rehabilitācijas jomā)](https://haszno.com/hu/allasok/kulso/589942) – Rīga · **59**
 - [Sociālais darbinieks](https://haszno.com/hu/allasok/kulso/589941) – Rīga · **59**
 - [Logopēds](https://haszno.com/hu/allasok/kulso/589940) – Rīga · **59**

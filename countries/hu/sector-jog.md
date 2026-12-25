@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-67 open jobs · 59 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+66 open jobs · 58 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -114,12 +114,6 @@ Haszno Score: **81**/100
 Haszno Score: **71**/100
 
 - [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **71**
-
-## Elektronika Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Dokumentációs munkatárs (Product Compliance Specialist)](https://haszno.com/hu/allasok/kulso/459169) – Budapest · **68**
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 

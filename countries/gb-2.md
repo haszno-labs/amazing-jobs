@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,578 open jobs · 1,068 companies · Haszno Score 77/100 · 🆕 82 new in 24 h
+4,579 open jobs · 1,069 companies · Haszno Score 77/100 · 🆕 77 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -712,10 +712,10 @@ Haszno Score: **79**/100
 
 ## SeatGeek (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Account Manager - UK](https://haszno.com/hu/allasok/kulso/670064) – United Kingdom · remote · **78** · 🆕
-- [Strategic Account Manager - UK](https://haszno.com/hu/allasok/kulso/670062) – United Kingdom · remote · **78** · 🆕
+- [Account Manager - UK](https://haszno.com/hu/allasok/kulso/670064) – United Kingdom · remote · **80** · 🆕
+- [Strategic Account Manager - UK](https://haszno.com/hu/allasok/kulso/670062) – United Kingdom · remote · **80** · 🆕
 
 ## Sectigo (1)
 
@@ -1168,9 +1168,9 @@ Haszno Score: **77**/100
 
 ## Summit &amp; Shore Recruitment Ltd (2)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
-- [Personal Assistant / Broking Assistant](https://haszno.com/hu/allasok/kulso/549304) – Shrewsbury · **84**
+- [Personal Assistant / Broking Assistant](https://haszno.com/hu/allasok/kulso/549304) – Shrewsbury · **82**
 - [Insurance Reconciliation Accountant – CASS 5](https://haszno.com/hu/allasok/kulso/541692) – Shrewsbury · **86**
 
 ## Supabase (1)
@@ -1217,8 +1217,8 @@ Haszno Score: **75**/100
 - [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **75** · 🆕
 - [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **75** · 🆕
 - [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **75** · 🆕
-- [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **75** · 🆕
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – United Kingdom · **75** · 🆕
+- [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **75**
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – United Kingdom · **75**
 - [Global Itinerary Specialist](https://haszno.com/hu/allasok/kulso/657516) – United Kingdom · **75**
 
 ## Swoogo (2)
@@ -1349,6 +1349,12 @@ Haszno Score: **71**/100
 Haszno Score: **75**/100
 
 - [Customer service - NHSBT - Outbound](https://haszno.com/hu/allasok/kulso/553710) – Newtownards · **75**
+
+## Teleport (1)
+
+Haszno Score: **80**/100
+
+- [Senior Field Engineer - UK](https://haszno.com/hu/allasok/kulso/679333) – United Kingdom · remote · **80** · 🆕
 
 ## Telespazio (6)
 
@@ -2092,9 +2098,9 @@ Haszno Score: **80**/100
 
 ## Vendavo (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Senior Sales Development Representative -](https://haszno.com/hu/allasok/kulso/670065) – United Kingdom · remote · **71** · 🆕
+- [Senior Sales Development Representative -](https://haszno.com/hu/allasok/kulso/670065) – United Kingdom · remote · **74** · 🆕
 
 ## Venn Group (4)
 

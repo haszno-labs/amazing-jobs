@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-51 open jobs · 29 companies · Haszno Score 79/100
+49 open jobs · 28 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -98,12 +98,11 @@ Haszno Score: **76**/100
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/515999) – Budaörs · **76**
 - [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/515998) – Budaörs · **76**
 
-## Medi Radiopharma Kft. (2)
+## Medi Radiopharma Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **86**/100
 
 - [Szenior analitikus](https://haszno.com/hu/allasok/kulso/459101) – Budaörs · **86**
-- [Laboratóriumi asszisztens](https://haszno.com/hu/allasok/kulso/93604) – Budaörs · **69**
 
 ## Melon Hr Technology Kft. (2)
 
@@ -145,12 +144,6 @@ Haszno Score: **82**/100
 
 - [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **85**
 - [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/507702) – Budaörs · **78**
-
-## New Work Offices Zartkoruen Mukodo Reszvenytarsasag (1)
-
-Haszno Score: **68**/100
-
-- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/459080) – Budaörs · **68**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 

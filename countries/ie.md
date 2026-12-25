@@ -1,15 +1,16 @@
 # Ireland – Írország
 
-51 open jobs · 36 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+53 open jobs · 37 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Tines – Ireland · remote · **76** · 🆕
+- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – ClickUp – Ireland · remote · **82** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Action1 – Ireland · **78** · 🆕
 - [Trust &amp; Safety Policy - User Rights Policy Senior Specialist (IE)](https://haszno.com/hu/allasok/kulso/674886) – Reddit – Ireland · remote · **82** · 🆕
 - [Financial Crime Compliance Analyst](https://haszno.com/hu/allasok/kulso/665660) – Trolley – Ireland · remote · **74** · 🆕
-- [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Action1 – Ireland · **78** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -22,7 +23,7 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Ireland · **78** · 🆕
-- [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Ireland · **78** · 🆕
+- [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Ireland · **78**
 
 ## Ajax Systems (1)
 
@@ -60,10 +61,11 @@ Haszno Score: **74**/100
 
 - [Mobile Engineer](https://haszno.com/hu/allasok/kulso/516718) – Ireland · remote · **74**
 
-## ClickUp (2)
+## ClickUp (3)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – Ireland · remote · **82** · 🆕
 - [Enterprise Account Executive - DACH- Germany Based](https://haszno.com/hu/allasok/kulso/620927) – Ireland · remote · **78**
 - [Enterprise Account Executive - DACH](https://haszno.com/hu/allasok/kulso/620921) – Ireland · remote · **78**
 
@@ -215,6 +217,12 @@ Haszno Score: **75**/100
 Haszno Score: **76**/100
 
 - [Senior Customer Service Agent](https://haszno.com/hu/allasok/kulso/611993) – Dublin · **76**
+
+## Tines (1)
+
+Haszno Score: **76**/100
+
+- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Ireland · remote · **76** · 🆕
 
 ## Trolley (1)
 

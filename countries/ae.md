@@ -1,14 +1,13 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-29 open jobs · 25 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+29 open jobs · 25 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dalil Information Technology \| UAE – Dubai, United Arab Emirates · **71** · 🆕
 - [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Bain &amp; Company – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74** · 🆕
-- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/662107) – BlackStone eIT – United Arab Emirates · **75** · 🆕
 
 ## 115 Ventures (2)
 
@@ -46,7 +45,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/662107) – United Arab Emirates · **75** · 🆕
+- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/662107) – United Arab Emirates · **75**
 
 ## Brain Co. (1)
 

@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-165 open jobs · 105 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+161 open jobs · 103 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,12 +68,11 @@ Haszno Score: **65**/100
 
 - [Barber](https://haszno.com/hu/allasok/kulso/571951) – Hungary · **65**
 
-## Beck And Partners Kft. (2)
+## Beck And Partners Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **77**/100
 
 - [Szakorvoslátogató](https://haszno.com/hu/allasok/kulso/660597) – Hungary · **77**
-- [Patika- és orvoslátogató](https://haszno.com/hu/allasok/kulso/459144) – Hungary · **65**
 
 ## Bg Distribution Hungary Kft. (1)
 
@@ -426,12 +425,6 @@ Haszno Score: **70**/100
 
 - [Segítő (támogató szolgálat)](https://haszno.com/hu/allasok/kulso/536685) – Szolnok · **70**
 
-## Medi Radiopharma Kft. (1)
-
-Haszno Score: **69**/100
-
-- [Laboratóriumi asszisztens](https://haszno.com/hu/allasok/kulso/93604) – Budaörs · **69**
-
 ## Medicare Zrt. (14)
 
 Haszno Score: **84**/100
@@ -657,13 +650,6 @@ Haszno Score: **76**/100
 
 - [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Perbal · **76**
 - [Ápoló](https://haszno.com/hu/allasok/kulso/516026) – Perbal · **76**
-
-## Tpa Hu Kft. (2)
-
-Haszno Score: **70**/100
-
-- [Laboráns](https://haszno.com/hu/allasok/kulso/459170) – Nyíregyháza · **71**
-- [Betonlaboráns](https://haszno.com/hu/allasok/kulso/261231) – Szolnok · **68**
 
 ## University of Debrecen (1)
 

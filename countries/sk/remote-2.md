@@ -1,12 +1,34 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,441 open jobs · 1,268 companies · Haszno Score 73/100 · 🆕 64 new in 24 h
+3,452 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 79 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## TrafficGuard (1)
+
+Haszno Score: **71**/100
+
+- [Sales Development Representative - Remote from Eastern Europe](https://haszno.com/hu/allasok/kulso/678446) – remote · **71** · 🆕
+
+## Translated Srl (2)
+
+Haszno Score: **81**/100
+
+- [Project Manager - Interpreting](https://haszno.com/hu/allasok/kulso/499691) – remote · **89**
+- [Localization Project Manager - EMEA](https://haszno.com/hu/allasok/kulso/111696) – remote · **73**
+
+## TransPerfect (4)
+
+Haszno Score: **76**/100
+
+- [Language Champion - French](https://haszno.com/hu/allasok/kulso/293834) – remote · **76**
+- [Language Champion - Spanish](https://haszno.com/hu/allasok/kulso/289997) – remote · **76**
+- [Technical and Marketing MTPE EN&gt;NL-BE](https://haszno.com/hu/allasok/kulso/256441) – remote · **76**
+- [Linguist](https://haszno.com/hu/allasok/kulso/248843) – remote · **76**
 
 ## Travel Diaries (1)
 
@@ -318,6 +340,12 @@ Haszno Score: **75**/100
 Haszno Score: **67**/100
 
 - [Developer Advocate / Wizard](https://haszno.com/hu/allasok/kulso/2207) – remote · **67**
+
+## Vantage Point (1)
+
+Haszno Score: **69**/100
+
+- [Business Development Representative - Central &amp; Eastern Europe](https://haszno.com/hu/allasok/kulso/679094) – remote · **69** · 🆕
 
 ## Vantive Health LLC (1)
 

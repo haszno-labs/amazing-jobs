@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-313 open jobs · 208 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
+303 open jobs · 201 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Faerch Hungary Kft. – Szombathely · **83** · 🆕
 - [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Faerch Hungary Kft. – Szombathely · **83** · 🆕
@@ -19,7 +19,6 @@
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/669382) – Cabtec Kft. – Kecskemét · **83** · 🆕
 - [Lapszabász gépkezelő](https://haszno.com/hu/allasok/kulso/669298) – Komandor Lux Kereskedelmi és Szolgáltató Kft. – Cegléd · **83** · 🆕
 - [QC Team Lead – Budapest](https://haszno.com/hu/allasok/kulso/669242) – Greehill Europe Kft. – Budapest · **81** · 🆕
-- [CNC gépkezelő (3 műszakos munkarend) - XV.kerület](https://haszno.com/hu/allasok/kulso/661746) – Omterra – Budapest · **80** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -227,12 +226,6 @@ Haszno Score: **78**/100
 
 - [Termelési elemző](https://haszno.com/hu/allasok/kulso/678597) – Győr · **78** · 🆕
 
-## Ceva Phylaxia Zrt. Ceva Sante Animale (1)
-
-Haszno Score: **65**/100
-
-- [QC Analitika technikus](https://haszno.com/hu/allasok/kulso/178459) – Budapest · **65**
-
 ## Ceva Santé Animale (3)
 
 Haszno Score: **82**/100
@@ -383,12 +376,6 @@ Haszno Score: **75**/100
 
 - [AP Operátor](https://haszno.com/hu/allasok/kulso/375404) – Debrecen · **75**
 
-## Ecseri Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Minőségügyi vezető](https://haszno.com/hu/allasok/kulso/459174) – Cegléd · **68**
-
 ## Egis Gyogyszergyar Zrt. (3)
 
 Haszno Score: **77**/100
@@ -442,9 +429,9 @@ Haszno Score: **78**/100
 
 ## Express Luck Europe Electric Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Operátor](https://haszno.com/hu/allasok/kulso/400946) – Szigetszentmiklós · **76**
+- [Operátor](https://haszno.com/hu/allasok/kulso/400946) – Szigetszentmiklós · **73**
 
 ## Faerch Group (1)
 
@@ -664,13 +651,12 @@ Haszno Score: **76**/100
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/559967) – Szada · **79**
 - [Betanított tartálybevonó munkatárs](https://haszno.com/hu/allasok/kulso/559961) – Budapest 9.kerület · **75**
 
-## Humanfield Kft. (3)
+## Humanfield Kft. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
 - [Gyártástámogató mérnök](https://haszno.com/hu/allasok/kulso/571980) – Hungary · **72**
 - [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/571979) – Hungary · **72**
-- [Minőségügyi Mérnök](https://haszno.com/hu/allasok/kulso/185783) – Hungary · **62**
 
 ## Interakcio Produkcio Kft. (1)
 
@@ -751,12 +737,6 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Dohányipari betanított operátor](https://haszno.com/hu/allasok/kulso/522998) – Hungary · **75**
-
-## Lanzs Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Autófényező](https://haszno.com/hu/allasok/kulso/459036) – Nyíregyháza · **73**
 
 ## Leier Hungaria Kft. (1)
 
@@ -864,7 +844,7 @@ Haszno Score: **73**/100
 
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/491007) – Nyíregyháza · **73**
 
-## Mind-Diák Iskolaszövetkezet (11)
+## Mind-Diák Iskolaszövetkezet (10)
 
 Haszno Score: **77**/100
 
@@ -878,7 +858,6 @@ Haszno Score: **77**/100
 - [Gyártási és összeszerelési diák munkatárs](https://haszno.com/hu/allasok/kulso/562066) – Szeged · **75**
 - [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/559949) – Budapest X. · **76**
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475750) – Hungary · **70**
-- [QC gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/459150) – Veresegyhaz · **73**
 
 ## Mirelite Mirsa Zrt. (1)
 
@@ -925,12 +904,6 @@ Haszno Score: **76**/100
 
 - [Üzemirányító - Szeged](https://haszno.com/hu/allasok/kulso/434504) – Szeged · **76**
 
-## Mvm Onenergy Zrt. (1)
-
-Haszno Score: **57**/100
-
-- [LNG ship operator](https://haszno.com/hu/allasok/kulso/261400) – Hungary · **57**
-
 ## Napfeny Paplan Kft. (1)
 
 Haszno Score: **73**/100
@@ -949,12 +922,6 @@ Haszno Score: **80**/100
 
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **80**
 
-## Nova Human Resources Kft. (1)
-
-Haszno Score: **69**/100
-
-- [Tejipari Technológus](https://haszno.com/hu/allasok/kulso/72721) – Tiszafüred · **69**
-
 ## Obi Hungary Retail Kft. (1)
 
 Haszno Score: **73**/100
@@ -965,7 +932,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [CNC gépkezelő (3 műszakos munkarend) - XV.kerület](https://haszno.com/hu/allasok/kulso/661746) – Budapest · **80** · 🆕
+- [CNC gépkezelő (3 műszakos munkarend) - XV.kerület](https://haszno.com/hu/allasok/kulso/661746) – Budapest · **80**
 
 ## Opus Cégcsoport (2)
 
@@ -1021,12 +988,6 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [Termelési PLC technikus](https://haszno.com/hu/allasok/kulso/678599) – Szigetszentmiklós · **78** · 🆕
-
-## Pizza D Oro Foods Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Minőségügyi munkatárs](https://haszno.com/hu/allasok/kulso/459177) – Debrecen · **68**
 
 ## Poppe Potthoff Hungaria Kft. (1)
 
@@ -1100,13 +1061,6 @@ Haszno Score: **82**/100
 
 - [Minőségellenőrző szakértő](https://haszno.com/hu/allasok/kulso/507757) – Dorog · **83**
 - [Üzemi technológus](https://haszno.com/hu/allasok/kulso/375298) – Budapest · **80**
-
-## Rosenberger Magyarország Kft. (2)
-
-Haszno Score: **73**/100
-
-- [Ellenőr](https://haszno.com/hu/allasok/kulso/459168) – Nyirbator · **73**
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/459167) – Nyirbator · **73**
 
 ## Saint Gobain Hungary Kft. (1)
 
@@ -1182,6 +1136,12 @@ Haszno Score: **83**/100
 Haszno Score: **78**/100
 
 - [Vevői minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/392331) – Gyöngyös · **78**
+
+## Stranger Soccer (1)
+
+Haszno Score: **74**/100
+
+- [License Owner / Operator, Budapest](https://haszno.com/hu/allasok/kulso/679763) – Budapest · **74**
 
 ## Supratec Membrane Kft. (1)
 
@@ -1305,12 +1265,6 @@ Haszno Score: **65**/100
 Haszno Score: **78**/100
 
 - [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/515948) – Veszprém · **78**
-
-## Varga Vasuti és Kozuti Jarmujavito és Gyártó Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Autófényező munkatárs](https://haszno.com/hu/allasok/kulso/341126) – Nyiradony · **65**
 
 ## Vasalat Depo Kft. (1)
 

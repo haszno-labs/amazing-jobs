@@ -1,17 +1,17 @@
 # Philippines – Fülöp-szigetek
 
-137 open jobs · 87 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+137 open jobs · 87 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Localization Coordinator, Subtitling](https://haszno.com/hu/allasok/kulso/675657) – Deluxe – Philippines · **70** · 🆕
 - [Accounts Receivable Specialist (Remote;full-time)](https://haszno.com/hu/allasok/kulso/675714) – Quality Home Care\: Michigan Private Duty Aides – Philippines · **70** · 🆕
 - [Salesforce Practice Lead](https://haszno.com/hu/allasok/kulso/670966) – ESC Corporation – Philippines · **73** · 🆕
 - [Senior Manager, Revenue Operations Systems](https://haszno.com/hu/allasok/kulso/675130) – Karbon – Philippines · remote · **69** · 🆕
 - [Salesforce Data 360 &amp; Marketing Cloud Architect](https://haszno.com/hu/allasok/kulso/671099) – ESC Corporation – Philippines · **73** · 🆕
-- [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Who Gives A Crap – Philippines · remote · **78** · 🆕
+- [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Who Gives A Crap – Philippines · remote · **74** · 🆕
 - [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Fresh Prints – Philippines · remote · **80** · 🆕
 - [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Fresh Prints – Philippines · remote · **78** · 🆕
 - [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Fresh Prints – Philippines · remote · **80** · 🆕
@@ -19,7 +19,6 @@
 - [Senior Bookkeeper](https://haszno.com/hu/allasok/kulso/666387) – Keystone Bookkeepers – Philippines · **70** · 🆕
 - [Real Estate Dispositions Specialist](https://haszno.com/hu/allasok/kulso/666429) – LEVEL – Philippines · **70** · 🆕
 - [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/666459) – Hireframe – Philippines · **70** · 🆕
-- [Telemarketer (PH)](https://haszno.com/hu/allasok/kulso/662088) – Staff Outsource Solutions – Philippines · **78** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -495,7 +494,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Telemarketer (PH)](https://haszno.com/hu/allasok/kulso/662088) – Philippines · **78** · 🆕
+- [Telemarketer (PH)](https://haszno.com/hu/allasok/kulso/662088) – Philippines · **78**
 
 ## Staffing for Doctors (4)
 
@@ -568,11 +567,11 @@ Haszno Score: **70**/100
 
 ## Who Gives A Crap (3)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Philippines · remote · **78** · 🆕
-- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/529704) – Philippines · **72**
-- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/520828) – Philippines · remote · **75**
+- [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Philippines · remote · **74** · 🆕
+- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/529704) – Philippines · **68**
+- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/520828) – Philippines · remote · **71**
 
 ## Winning Assistants (1)
 

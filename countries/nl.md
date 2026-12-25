@@ -1,17 +1,13 @@
 # Netherlands – Hollandia
 
-163 open jobs · 55 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+165 open jobs · 55 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Netherlands)](https://haszno.com/hu/allasok/kulso/662014) – Flosum – Netherlands · **77** · 🆕
-- [(Afstudeer)Stage Voertuigdata &amp; Predictive Maintenance](https://haszno.com/hu/allasok/kulso/662095) – Keolis Nederland B.V. – Netherlands · **70** · 🆕
-- [Test automation engineer met 4+ jaar ervaring (32-40 uur)](https://haszno.com/hu/allasok/kulso/662125) – Alfa1 Group – Netherlands · **73** · 🆕
-- [Sales Development Representative — Datacenter Services (Americas Timezone)](https://haszno.com/hu/allasok/kulso/662126) – Rebootmonkey – Netherlands · **75** · 🆕
-- [group9 Pipeline](https://haszno.com/hu/allasok/kulso/662140) – Alfa1 Group – Netherlands · **73** · 🆕
-- [DCT Recruitment Specialist (EMEA Timezone)](https://haszno.com/hu/allasok/kulso/662163) – Rebootmonkey – Netherlands · **75** · 🆕
+- [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Zscaler – Netherlands · remote · **85** · 🆕
+- [Principal AI Security Specialist, BeNeLux &amp; Nordics](https://haszno.com/hu/allasok/kulso/679339) – Zscaler – Netherlands · remote · **81** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -44,8 +40,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [group9 Pipeline](https://haszno.com/hu/allasok/kulso/662140) – Netherlands · **73** · 🆕
-- [Test automation engineer met 4+ jaar ervaring (32-40 uur)](https://haszno.com/hu/allasok/kulso/662125) – Netherlands · **73** · 🆕
+- [group9 Pipeline](https://haszno.com/hu/allasok/kulso/662140) – Netherlands · **73**
+- [Test automation engineer met 4+ jaar ervaring (32-40 uur)](https://haszno.com/hu/allasok/kulso/662125) – Netherlands · **73**
 
 ## Arkipel (1)
 
@@ -153,7 +149,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Netherlands)](https://haszno.com/hu/allasok/kulso/662014) – Netherlands · **77** · 🆕
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Netherlands)](https://haszno.com/hu/allasok/kulso/662014) – Netherlands · **77**
 
 ## GitLab (6)
 
@@ -242,7 +238,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **70**/100
 
-- [(Afstudeer)Stage Voertuigdata &amp; Predictive Maintenance](https://haszno.com/hu/allasok/kulso/662095) – Netherlands · **70** · 🆕
+- [(Afstudeer)Stage Voertuigdata &amp; Predictive Maintenance](https://haszno.com/hu/allasok/kulso/662095) – Netherlands · **70**
 
 ## LogIQ (4)
 
@@ -316,8 +312,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [DCT Recruitment Specialist (EMEA Timezone)](https://haszno.com/hu/allasok/kulso/662163) – Netherlands · **75** · 🆕
-- [Sales Development Representative — Datacenter Services (Americas Timezone)](https://haszno.com/hu/allasok/kulso/662126) – Netherlands · **75** · 🆕
+- [DCT Recruitment Specialist (EMEA Timezone)](https://haszno.com/hu/allasok/kulso/662163) – Netherlands · **75**
+- [Sales Development Representative — Datacenter Services (Americas Timezone)](https://haszno.com/hu/allasok/kulso/662126) – Netherlands · **75**
 
 ## Reddit (1)
 
@@ -444,9 +440,11 @@ Haszno Score: **65**/100
 
 - [Regisseur VPT](https://haszno.com/hu/allasok/kulso/529703) – Netherlands · **65**
 
-## Zscaler (2)
+## Zscaler (4)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Principal AI Security Specialist, BeNeLux &amp; Nordics](https://haszno.com/hu/allasok/kulso/679339) – Netherlands · remote · **81** · 🆕
+- [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Netherlands · remote · **85** · 🆕
 - [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **83**
 - [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/484792) – Netherlands · remote · **78**

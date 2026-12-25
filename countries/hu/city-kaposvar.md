@@ -1,6 +1,6 @@
 # Kaposvár · Hungary – Magyarország
 
-20 open jobs · 17 companies · Haszno Score 77/100
+19 open jobs · 16 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -84,12 +84,6 @@ Haszno Score: **81**/100
 
 - [MFP pályázati referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475710) – Kaposvár · **81**
 - [Koordinációs referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475701) – Kaposvár · **81**
-
-## Mega Logistic Zrt. (1)
-
-Haszno Score: **71**/100
-
-- [Recepciós](https://haszno.com/hu/allasok/kulso/459109) – Kaposvár · **71**
 
 ## Pannon Work Iskolaszövetkezet (1)
 

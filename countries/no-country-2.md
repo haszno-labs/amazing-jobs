@@ -1,26 +1,10 @@
 # Country not given – Ország nincs megadva
 
-3,446 open jobs · 1,830 companies · Haszno Score 71/100 · 🆕 115 new in 24 h
+3,447 open jobs · 1,830 companies · Haszno Score 71/100 · 🆕 85 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2**
-
-## Salesforce (5)
-
-Haszno Score: **74**/100
-
-- [Principal Member of Technical Staff (PMTS) / Staff Software Engineer – Agentic Operations](https://haszno.com/hu/allasok/kulso/662691) – Atlanta, GA · **78**
-- [Senior / Lead / Principal Software Engineer, AI – Qualified](https://haszno.com/hu/allasok/kulso/662689) – Atlanta, GA · **80**
-- [Commercial Account Executive, Agentforce](https://haszno.com/hu/allasok/kulso/504957) – United States · **70**
-- [Operations Manager](https://haszno.com/hu/allasok/kulso/504920) – Japan · **70**
-- [Named Account Executive](https://haszno.com/hu/allasok/kulso/504896) – Taiwan · **70**
-
-## Saleshead Recruiting (1)
-
-Haszno Score: **66**/100
-
-- [Senior Manager Customer Service &amp; Process Excellence \| B2C \| KVP (m/w/d)](https://haszno.com/hu/allasok/kulso/492223) – Montabaur · **66**
 
 ## SalesViewer GmbH (1)
 
@@ -132,9 +116,9 @@ Haszno Score: **71**/100
 
 ## Se3 (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [UAV / Robotics Integration Field Engineer - Hardware](https://haszno.com/hu/allasok/kulso/513001) – Undisclosed test site 35km from Munich · **69**
+- [UAV / Robotics Integration Field Engineer - Hardware](https://haszno.com/hu/allasok/kulso/513001) – Undisclosed test site 35km from Munich · **67**
 
 ## Second Sight Systems (1)
 
@@ -538,6 +522,13 @@ Haszno Score: **70**/100
 
 - [Chief Technology Officer - iGaming - Remote, Asia](https://haszno.com/hu/allasok/kulso/675742) – Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzst · **70** · 🆕
 
+## Smartsheet (2)
+
+Haszno Score: **80**/100
+
+- [Commercial Account Executive (Remote Eligible - Costa Rica)](https://haszno.com/hu/allasok/kulso/679556) – remote · **80** · 🆕
+- [Director, Global Customer Support (Remote Eligible - Costa Rica)](https://haszno.com/hu/allasok/kulso/679550) – remote · **80** · 🆕
+
 ## SMX (1)
 
 Haszno Score: **65**/100
@@ -802,7 +793,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **83**/100
 
-- [Robotics Simulation &amp; Offline Programming Engineer](https://haszno.com/hu/allasok/kulso/662029) – Croatia, Poland, Romania · **88** · 🆕
+- [Robotics Simulation &amp; Offline Programming Engineer](https://haszno.com/hu/allasok/kulso/662029) – Croatia, Poland, Romania · **88**
 - [Senior BI Developer (Looker / GCP)](https://haszno.com/hu/allasok/kulso/504903) – Poland · **81**
 - [Senior Data Engineer (BigQuery/GCP)](https://haszno.com/hu/allasok/kulso/504847) – Poland · **81**
 
@@ -1043,7 +1034,7 @@ Haszno Score: **75**/100
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/666412) – Saint Lucia · **75** · 🆕
 - [Remote Destination Specialist](https://haszno.com/hu/allasok/kulso/666406) – Bermuda · **75** · 🆕
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/666351) – Bermuda · **75** · 🆕
-- [Remote Destination Specialist](https://haszno.com/hu/allasok/kulso/662083) – Bahamas · **75** · 🆕
+- [Remote Destination Specialist](https://haszno.com/hu/allasok/kulso/662083) – Bahamas · **75**
 
 ## SwingDev (1)
 
@@ -1587,7 +1578,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Paid Acquisition Manager](https://haszno.com/hu/allasok/kulso/662064) – Angola, Argentina, Bolivia, Bosnia and Herzegovina, Brazil, Chile, Colombia, Croatia, Ecuador, El Salvador, Estonia, Guatemala, Honduras, Malta, Mexico, Netherlands, Nigeria, Peru, Philippines, Poland · **75** · 🆕
+- [Paid Acquisition Manager](https://haszno.com/hu/allasok/kulso/662064) – Angola, Argentina, Bolivia, Bosnia and Herzegovina, Brazil, Chile, Colombia, Croatia, Ecuador, El Salvador, Estonia, Guatemala, Honduras, Malta, Mexico, Netherlands, Nigeria, Peru, Philippines, Poland · **75**
 
 ## The Ward Law Group (1)
 
@@ -2159,10 +2150,11 @@ Haszno Score: **75**/100
 - [Business Development Representative (BDR)](https://haszno.com/hu/allasok/kulso/513203) – United States · **75**
 - [Senior Tax Manager](https://haszno.com/hu/allasok/kulso/513199) – Ireland · **75**
 
-## Vanguard (2)
+## Vanguard (3)
 
 Haszno Score: **74**/100
 
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/679756) – Charlotte, NC · **76**
 - [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/673603) – Malvern, PA · **76** · 🆕
 - [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/579184) – Charlotte, NC · **71**
 
@@ -2338,7 +2330,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [B2B Sales Manager – DACH \| Food &amp; Nutrition](https://haszno.com/hu/allasok/kulso/662011) – Czechia, Germany · **73** · 🆕
+- [B2B Sales Manager – DACH \| Food &amp; Nutrition](https://haszno.com/hu/allasok/kulso/662011) – Czechia, Germany · **73**
 
 ## Village Capital (1)
 

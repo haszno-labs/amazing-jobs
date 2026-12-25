@@ -1,11 +1,12 @@
 # Serbia – Szerbia
 
-1,954 open jobs · 1,185 companies · Haszno Score 59/100 · 🆕 10 new in 24 h
+1,955 open jobs · 1,186 companies · Haszno Score 59/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [English to Serbian (Cyrillic) UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679341) – Welo Global – Serbia · remote · **83** · 🆕
 - [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/674878) – Precision Medicine Group – Serbia · remote · **79** · 🆕
 - [Software Developer](https://haszno.com/hu/allasok/kulso/670739) – Institut BioSens – Novi Sad · **59** · 🆕
 - [Operater/-ka na uplatnom mestu](https://haszno.com/hu/allasok/kulso/670737) – Mozzart d.o.o. – Ada · **59** · 🆕
@@ -14,8 +15,6 @@
 - [Diplomirani farmaceut](https://haszno.com/hu/allasok/kulso/670732) – Apotekarska ustanova Lilly drogerie – Aranđelovac · **62** · 🆕
 - [Operaterka/Operater Slot Kluba (nepuno...](https://haszno.com/hu/allasok/kulso/670685) – Grand Slot d.o.o. – Beograd · **64** · 🆕
 - [Track &amp; Trace Support 24/7](https://haszno.com/hu/allasok/kulso/670568) – DHS Logistics Solution NS – Novi Sad · **59** · 🆕
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Serbia)](https://haszno.com/hu/allasok/kulso/662038) – Flosum – Serbia · **77** · 🆕
-- [Patient Reimbursement Coordinator - Serbia](https://haszno.com/hu/allasok/kulso/662069) – Syneos Health India Private Limited – Serbia · **88** · 🆕
 
 ## 3M STR (1)
 
@@ -2448,7 +2447,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **77**/100
 
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Serbia)](https://haszno.com/hu/allasok/kulso/662038) – Serbia · **77** · 🆕
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Serbia)](https://haszno.com/hu/allasok/kulso/662038) – Serbia · **77**
 
 ## Flying Cargo YU d.o.o. (1)
 
@@ -6854,7 +6853,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **88**/100
 
-- [Patient Reimbursement Coordinator - Serbia](https://haszno.com/hu/allasok/kulso/662069) – Serbia · **88** · 🆕
+- [Patient Reimbursement Coordinator - Serbia](https://haszno.com/hu/allasok/kulso/662069) – Serbia · **88**
 - [Clinical Trial Manager II or Senior - Regional or Global - Serbia](https://haszno.com/hu/allasok/kulso/626915) – Serbia · **88**
 
 ## SZ Student Novi Sad (5)
@@ -7652,6 +7651,12 @@ Haszno Score: **60**/100
 - [Pomoćni radnik u kuhinji](https://haszno.com/hu/allasok/kulso/548850) – Aranđelovac · **60**
 - [Konobar/Konobarica](https://haszno.com/hu/allasok/kulso/545203) – Aranđelovac · **60**
 - [Šanker/Šankerica](https://haszno.com/hu/allasok/kulso/544545) – Aranđelovac · **60**
+
+## Welo Global (1)
+
+Haszno Score: **83**/100
+
+- [English to Serbian (Cyrillic) UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679341) – Serbia · remote · **83** · 🆕
 
 ## Wersirius Robotics d.o.o. (2)
 

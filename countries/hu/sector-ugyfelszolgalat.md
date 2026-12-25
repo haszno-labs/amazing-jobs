@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-179 open jobs · 122 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+175 open jobs · 119 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -73,9 +73,9 @@ Haszno Score: **70**/100
 
 ## Bio-Rad Laboratories, Inc. (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Budapest · **73**
+- [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Budapest · **68**
 - [Customer Service Representative – Customer Relationship Management - English-speaking](https://haszno.com/hu/allasok/kulso/490346) – Hungary · **73**
 - [Customer Service Supervisor - French-speaking - Order Management](https://haszno.com/hu/allasok/kulso/462763) – Hungary · **73**
 - [Customer Service Representative - Portuguese-speaking](https://haszno.com/hu/allasok/kulso/462760) – Hungary · **73**
@@ -375,12 +375,6 @@ Haszno Score: **68**/100
 
 - [Karrier - Vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/467466) – Hungary · **68**
 
-## Lanzs Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Munkafelvevő](https://haszno.com/hu/allasok/kulso/459039) – Budapest · **73**
-
 ## Leadec Kft. (1)
 
 Haszno Score: **83**/100
@@ -414,11 +408,10 @@ Haszno Score: **88**/100
 - [Claims Customer Service Specialist](https://haszno.com/hu/allasok/kulso/407148) – Budapest · **86**
 - [Customer Care Executive](https://haszno.com/hu/allasok/kulso/364574) – Budapest · remote · **88**
 
-## Mbh Bank Nyrt. (2)
+## Mbh Bank Nyrt. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [CC E-csatorna munkatárs](https://haszno.com/hu/allasok/kulso/459116) – Hungary · **65**
 - [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **71**
 
 ## Menton Jobs Kft. (1)
@@ -454,9 +447,9 @@ Haszno Score: **76**/100
 
 ## MOL Group (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/540860) – Budapest · **82**
+- [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/540860) – Budapest · **77**
 - [Kirendeltségi diszpécser](https://haszno.com/hu/allasok/kulso/471152) – Hungary · **67**
 
 ## Mol Nyrt. (1)
@@ -482,12 +475,6 @@ Haszno Score: **72**/100
 Haszno Score: **78**/100
 
 - [Vagyonvédelmi diszpécser](https://haszno.com/hu/allasok/kulso/669336) – Pécs · **78**
-
-## Multicom Contact Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/459086) – Budapest · **68**
 
 ## MŰISZ Iskolaszövetkezet (4)
 
@@ -521,12 +508,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Energetikai tanácsadó és ügyfélkapcsolati munkatársak](https://haszno.com/hu/allasok/kulso/650873) – Hungary · **70**
-
-## New Work Offices Zartkoruen Mukodo Reszvenytarsasag (1)
-
-Haszno Score: **68**/100
-
-- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/459080) – Budaörs · **68**
 
 ## Nisz Nemzeti Infokommunikacios Szolgáltató Zartkoruen Mukodo Reszvenyta (1)
 
@@ -697,12 +678,12 @@ Haszno Score: **75**/100
 
 ## Thermo Fisher Scientific (4)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Sr Customer Service Representative - Spanish Speaker](https://haszno.com/hu/allasok/kulso/624268) – Budapest · **82**
 - [Customer Service Representative – English Speaker](https://haszno.com/hu/allasok/kulso/575343) – Budapest · **73**
 - [Customer Service Representative – Italian Speaker](https://haszno.com/hu/allasok/kulso/537761) – Hungary · **67**
-- [Customer Service Representative – French Speaker](https://haszno.com/hu/allasok/kulso/537760) – Budapest · **80**
+- [Customer Service Representative – French Speaker](https://haszno.com/hu/allasok/kulso/537760) – Budapest · **75**
 
 ## Theseus Solutions (1)
 
@@ -752,12 +733,12 @@ Haszno Score: **76**/100
 
 ## VELUX (4)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Dutch-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/658081) – Budapest · **80**
 - [Vevőszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/624261) – Budapest · **80**
-- [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/591639) – Budapest · **76**
-- [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/540339) – Sopron · **76**
+- [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/591639) – Budapest · **71**
+- [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/540339) – Sopron · **71**
 
 ## Veolia (1)
 

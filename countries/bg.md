@@ -231,9 +231,9 @@ Haszno Score: **70**/100
 
 ## Hopper (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Bulgaria · remote · **74**
+- [Senior IT Operations Specialist](https://haszno.com/hu/allasok/kulso/630526) – Bulgaria · remote · **76**
 
 ## HUMAN POWER BG LTD (15)
 
@@ -3453,9 +3453,9 @@ Haszno Score: **54**/100
 
 ## ЦЕНТЪР ЗА СПЕЦИАЛНА ОБРАЗОВАТЕЛНА ПОДКРЕПА "Проф. Димитър Кацаров" (3)
 
-Haszno Score: **56**/100
+Haszno Score: **55**/100
 
-- [Учител на деца с умствена изостаналост](https://haszno.com/hu/allasok/kulso/590111) – София · **62**
+- [Учител на деца с умствена изостаналост](https://haszno.com/hu/allasok/kulso/590111) – София · **57**
 - [Помощник-възпитател - непедагогически персонал](https://haszno.com/hu/allasok/kulso/554587) – София · **55**
 - [Работник поддръжка](https://haszno.com/hu/allasok/kulso/553479) – София · **52**
 
