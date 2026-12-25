@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-227 open jobs · 153 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+218 open jobs · 149 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,12 +51,6 @@ Haszno Score: **74**/100
 Haszno Score: **78**/100
 
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/641830) – Labatlan · **78**
-
-## Ball Corporation (1)
-
-Haszno Score: **57**/100
-
-- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/349565) – Makó · **57**
 
 ## Bardi Auto Zrt. (1)
 
@@ -364,23 +358,11 @@ Haszno Score: **78**/100
 
 - [Engineering Leadership Development Program](https://haszno.com/hu/allasok/kulso/261297) – Budapest · **78**
 
-## Howmet Kofem Kft. Kerektermekgyar (1)
-
-Haszno Score: **68**/100
-
-- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/450680) – Székesfehérvár · **68**
-
 ## Huawei Technologies Hungary Kft. (1)
 
 Haszno Score: **75**/100
 
 - [Manufacture Industrial Engineer](https://haszno.com/hu/allasok/kulso/619593) – Hungary · **75**
-
-## Huber Suhner AG (1)
-
-Haszno Score: **63**/100
-
-- [Project Engineer R&amp;D](https://haszno.com/hu/allasok/kulso/450678) – Hungary · **63**
 
 ## HumanField Executive and Specialist Search (1)
 
@@ -606,12 +588,6 @@ Haszno Score: **83**/100
 
 - [Műszaki menedzser](https://haszno.com/hu/allasok/kulso/660460) – Budapest · **83** · 🆕
 
-## Nvidia Hungary Kft. (1)
-
-Haszno Score: **60**/100
-
-- [Formal Verification Engineer - New College Graduate](https://haszno.com/hu/allasok/kulso/450711) – Hungary · **60**
-
 ## Orszagos Nepegeszsegugyi Intézet (1)
 
 Haszno Score: **70**/100
@@ -689,10 +665,10 @@ Haszno Score: **63**/100
 
 ## Quantum Machines (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **74**
-- [Logic Design Engineer](https://haszno.com/hu/allasok/kulso/550181) – Budapest · **75**
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **77**
+- [Logic Design Engineer](https://haszno.com/hu/allasok/kulso/550181) – Budapest · **78**
 
 ## Rába Automotive Holding Plc. (1)
 
@@ -901,17 +877,12 @@ Haszno Score: **75**/100
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Veszprém · **76**
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/491042) – Veszprém · **74**
 
-## Vat Vakuumventile AG (7)
+## Vat Vakuumventile AG (2)
 
-Haszno Score: **68**/100
+Haszno Score: **77**/100
 
 - [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **77** · 🆕
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **77**
-- [ML/AI Validation Engineer](https://haszno.com/hu/allasok/kulso/450705) – Hungary · **65**
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/450681) – Hungary · **65**
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/450674) – Hungary · **65**
-- [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/450673) – Hungary · **65**
-- [Product Quality Engineer](https://haszno.com/hu/allasok/kulso/450672) – Hungary · **65**
 
 ## Veolia (8)
 

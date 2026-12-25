@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,505 open jobs · 1,044 companies · Haszno Score 77/100 · 🆕 33 new in 24 h
+4,512 open jobs · 1,044 companies · Haszno Score 77/100 · 🆕 45 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -696,6 +696,13 @@ Haszno Score: **79**/100
 - [Head Chef](https://haszno.com/hu/allasok/kulso/618221) – London · **80**
 - [Deputy General Manager](https://haszno.com/hu/allasok/kulso/606229) – London · **76**
 
+## SeatGeek (2)
+
+Haszno Score: **78**/100
+
+- [Account Manager - UK](https://haszno.com/hu/allasok/kulso/670064) – United Kingdom · remote · **78** · 🆕
+- [Strategic Account Manager - UK](https://haszno.com/hu/allasok/kulso/670062) – United Kingdom · remote · **78** · 🆕
+
 ## Sectigo (1)
 
 Haszno Score: **73**/100
@@ -783,9 +790,9 @@ Haszno Score: **71**/100
 
 ## Side (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Account Manager - Speech &amp; AI Technologies](https://haszno.com/hu/allasok/kulso/602157) – United Kingdom · remote · **78**
+- [Account Manager - Speech &amp; AI Technologies](https://haszno.com/hu/allasok/kulso/602157) – United Kingdom · remote · **80**
 
 ## Signature Recruitment (1)
 
@@ -893,12 +900,6 @@ Haszno Score: **73**/100
 
 - [Asbestos Technical Report Approver](https://haszno.com/hu/allasok/kulso/468982) – United Kingdom · **73**
 
-## Sonatype (1)
-
-Haszno Score: **71**/100
-
-- [Sales Engineer (Spanish Speaking)](https://haszno.com/hu/allasok/kulso/388932) – United Kingdom · remote · **71**
-
 ## Source4 Personnel Solutions (2)
 
 Haszno Score: **75**/100
@@ -994,10 +995,11 @@ Haszno Score: **73**/100
 - [Senior SOC Analyst](https://haszno.com/hu/allasok/kulso/618446) – London · **72**
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/557021) – County Durham · **74**
 
-## StackAdapt (1)
+## StackAdapt (2)
 
-Haszno Score: **84**/100
+Haszno Score: **80**/100
 
+- [Senior Solutions Analyst - Performance](https://haszno.com/hu/allasok/kulso/670071) – United Kingdom · remote · **76** · 🆕
 - [Director of Agency Development](https://haszno.com/hu/allasok/kulso/572732) – United Kingdom · remote · **84**
 
 ## Staffline Recruitment Limited (2)
@@ -1202,10 +1204,11 @@ Haszno Score: **83**/100
 
 - [Curtain Seamstress](https://haszno.com/hu/allasok/kulso/618673) – Milton Keynes · **83**
 
-## Synthesia (1)
+## Synthesia (2)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/670073) – United Kingdom · remote · **76** · 🆕
 - [Engineering Director](https://haszno.com/hu/allasok/kulso/620900) – United Kingdom · remote · **74**
 
 ## Sytner Group (9)
@@ -2037,6 +2040,12 @@ Haszno Score: **75**/100
 - [Director, Public Sector – UK&amp;I](https://haszno.com/hu/allasok/kulso/504145) – United Kingdom · remote · **78**
 - [Senior Counsel, EMEA Employment](https://haszno.com/hu/allasok/kulso/468243) – United Kingdom · remote · **71**
 
+## Vendavo (1)
+
+Haszno Score: **71**/100
+
+- [Senior Sales Development Representative -](https://haszno.com/hu/allasok/kulso/670065) – United Kingdom · remote · **71** · 🆕
+
 ## Venn Group (4)
 
 Haszno Score: **77**/100
@@ -2413,10 +2422,11 @@ Haszno Score: **76**/100
 - [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/606224) – Tadworth · **76**
 - [Designated Safeguarding Lead](https://haszno.com/hu/allasok/kulso/555128) – Bristol · **78**
 
-## WM Morrisons (20)
+## WM Morrisons (21)
 
 Haszno Score: **75**/100
 
+- [Manufacturing Line Leader - Production](https://haszno.com/hu/allasok/kulso/670538) – Northwich · **74**
 - [Store Colleague](https://haszno.com/hu/allasok/kulso/621661) – Cirencester · **76**
 - [Store Colleague](https://haszno.com/hu/allasok/kulso/621657) – Aberdeen · **76**
 - [Driver - Home Delivery](https://haszno.com/hu/allasok/kulso/618686) – Preston · **76**
@@ -2631,9 +2641,9 @@ Haszno Score: **80**/100
 
 ## Zone &amp;\#038; Co (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/602139) – United Kingdom · remote · **73**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/602139) – United Kingdom · remote · **76**
 
 ## Zscaler (3)
 

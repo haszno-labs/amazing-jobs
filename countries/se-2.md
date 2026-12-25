@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-10,903 open jobs · 2,423 companies · Haszno Score 77/100 · 🆕 69 new in 24 h
+10,928 open jobs · 2,430 companies · Haszno Score 77/100 · 🆕 93 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1217,6 +1217,12 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Maskinställare - A-Plast/A-Extrusion](https://haszno.com/hu/allasok/kulso/634404) – Uppvidinge · **77**
+
+## Human Talent North AB (1)
+
+Haszno Score: **77**/100
+
+- [Servicetekniker till Bilbolaget i Luleå - för dig med tekniskt kunnande!](https://haszno.com/hu/allasok/kulso/670554) – Luleå · **77** · 🆕
 
 ## Humana AB (10)
 
@@ -3530,6 +3536,13 @@ Haszno Score: **75**/100
 
 - [Kock](https://haszno.com/hu/allasok/kulso/580447) – Göteborg · **75**
 
+## La Linnea Pizza AB (2)
+
+Haszno Score: **76**/100
+
+- [La Pizza söker studenter!](https://haszno.com/hu/allasok/kulso/670546) – Helsingborg · **78** · 🆕
+- [Pizzabagare sökes](https://haszno.com/hu/allasok/kulso/670545) – Helsingborg · **73** · 🆕
+
 ## Laglappen AB (3)
 
 Haszno Score: **80**/100
@@ -3593,6 +3606,12 @@ Haszno Score: **72**/100
 - [Säkerhetsstrateg inom säkerhetsskydd och verksamhetsskydd](https://haszno.com/hu/allasok/kulso/607738) – Uppsala · **72**
 - [Cybersäkerhetsspecialist](https://haszno.com/hu/allasok/kulso/583890) – Uppsala · **72**
 - [Tillsynsutredare, tidsbegränsad](https://haszno.com/hu/allasok/kulso/541952) – Uppsala · **72**
+
+## Lalo La Gondola AB (1)
+
+Haszno Score: **73**/100
+
+- [Köksbiträde sökes till pizzeria i Umeå](https://haszno.com/hu/allasok/kulso/670551) – Umeå · **73** · 🆕
 
 ## Lambertsson Sverige AB (6)
 
@@ -6537,6 +6556,12 @@ Haszno Score: **82**/100
 - [NPF-barnvakter sökes till Bromma](https://haszno.com/hu/allasok/kulso/610617) – Stockholm · **82**
 - [NPF-barnvakter sökes till Stockholm](https://haszno.com/hu/allasok/kulso/610606) – Stockholm · **82**
 
+## NPTM Drift AB (1)
+
+Haszno Score: **77**/100
+
+- [Restaurangchef / Delägare](https://haszno.com/hu/allasok/kulso/670567) – Västerås · **77** · 🆕
+
 ## Nr. 2 personalpartner AB (2)
 
 Haszno Score: **80**/100
@@ -6873,19 +6898,3 @@ Haszno Score: **83**/100
 - [3D Model responsible](https://haszno.com/hu/allasok/kulso/606365) – Finspång · **84**
 - [Sales Engineer](https://haszno.com/hu/allasok/kulso/578001) – Finspång · **82**
 - [Elmontör](https://haszno.com/hu/allasok/kulso/575580) – Finspång · **82**
-
-## OneCo Networks AB (4)
-
-Haszno Score: **80**/100
-
-- [Operativ Projektledare Järnväg och Telekom Infrastruktur](https://haszno.com/hu/allasok/kulso/586673) – Göteborg · **80**
-- [Projektledare – Mark, schakt och infrastruktur](https://haszno.com/hu/allasok/kulso/586603) – Timrå · **80**
-- [Projektör inom radio och sambandssystem för samhällsviktig infrastruktur](https://haszno.com/hu/allasok/kulso/584367) – Huddinge · **80**
-- [Projektledare – materiel och byggtekniska installationer](https://haszno.com/hu/allasok/kulso/580205) – Huddinge · **80**
-
-## OnePartnerGroup GGVV AB (2)
-
-Haszno Score: **80**/100
-
-- [Maskinoperatör](https://haszno.com/hu/allasok/kulso/584193) – Gislaved · **80**
-- [Processtekniker till ITW](https://haszno.com/hu/allasok/kulso/575492) – Gislaved · **80**

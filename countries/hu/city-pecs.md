@@ -1,6 +1,6 @@
 # Pécs · Hungary – Magyarország
 
-46 open jobs · 35 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+44 open jobs · 33 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -177,12 +177,6 @@ Haszno Score: **88**/100
 
 - [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Pécs · **88** · 🆕
 
-## Schneider Autohaz Kft. (1)
-
-Haszno Score: **67**/100
-
-- [Vevőszolgálati vezető - Mazda, Volvo](https://haszno.com/hu/allasok/kulso/93727) – Pécs · **67**
-
 ## Seiren Hungary Kft. (1)
 
 Haszno Score: **81**/100
@@ -218,12 +212,6 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **78**
-
-## Tundental Fogaszati Bt. (1)
-
-Haszno Score: **68**/100
-
-- [Fogorvos](https://haszno.com/hu/allasok/kulso/450650) – Pécs · **68**
 
 ## Veolia (1)
 

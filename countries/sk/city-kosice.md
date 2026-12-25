@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-511 open jobs · 243 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+512 open jobs · 244 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1216,6 +1216,12 @@ Haszno Score: **62**/100
 Haszno Score: **50**/100
 
 - [Telefonický operátor / operátorka Inovačného tímu](https://haszno.com/hu/allasok/kulso/594951) – Košice · **50**
+
+## Pastri Slovakia s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Cukrár / Cukrárka](https://haszno.com/hu/allasok/kulso/670541) – Hlavná, Košice · **69**
 
 ## Performia s. r. o. (1)
 

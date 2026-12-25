@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-372 open jobs · 235 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+366 open jobs · 231 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -726,12 +726,6 @@ Haszno Score: **62**/100
 
 - [raktáros](https://haszno.com/hu/allasok/kulso/474167) – Hungary · **62**
 
-## Kgb Group Kft. (1)
-
-Haszno Score: **60**/100
-
-- [Összekészítő](https://haszno.com/hu/allasok/kulso/450764) – Hungary · **60**
-
 ## Kifli.hu (1)
 
 Haszno Score: **69**/100
@@ -839,17 +833,15 @@ Haszno Score: **70**/100
 
 - [Szállítmányozási specialista](https://haszno.com/hu/allasok/kulso/324308) – Kornye · **70**
 
-## Mads Marton Aron Iskolaszövetkezet (7)
+## Mads Marton Aron Iskolaszövetkezet (5)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
 - [Wolt futár diákmunka – Mosónmagyaróváron, suli mellett](https://haszno.com/hu/allasok/kulso/601390) – Hungary · **85**
 - [Wolt futár diákmunka – Suli mellett, Sopronba](https://haszno.com/hu/allasok/kulso/601389) – Hungary · **85**
 - [Wolt futár diákmunka – Suli mellett, Tata](https://haszno.com/hu/allasok/kulso/601388) – Tata · **85**
 - [Wolt futár diákmunka Szombathely – suli mellett, rugalmasan te osztod be!](https://haszno.com/hu/allasok/kulso/459140) – Szombathely · **78**
 - [Wolt futár diákmunka - Gödöllőn, suli mellett](https://haszno.com/hu/allasok/kulso/459139) – Budapest · **78**
-- [Wolt - Futár diákmunka – Eger](https://haszno.com/hu/allasok/kulso/450632) – Eger · **73**
-- [Wolt Courier Student Job – Eger - Diákmunka](https://haszno.com/hu/allasok/kulso/450631) – Eger · **73**
 
 ## Magyar Posta Zrt. (3)
 
@@ -1085,12 +1077,6 @@ Haszno Score: **78**/100
 
 - [Media Buyer (iGaming) - EU](https://haszno.com/hu/allasok/kulso/419878) – Hungary · remote · **78**
 
-## Pannon Work Iskolaszövetkezet (1)
-
-Haszno Score: **73**/100
-
-- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/450660) – Komárom · **73**
-
 ## Pannonjob Kft. (5)
 
 Haszno Score: **74**/100
@@ -1211,12 +1197,6 @@ Haszno Score: **74**/100
 - [Karbantartó technikus, Logisztika](https://haszno.com/hu/allasok/kulso/500495) – Hungary · **69**
 - [Éjszakai Raktári csoportvezető, Logisztika](https://haszno.com/hu/allasok/kulso/446032) – Hungary · **69**
 
-## Rubix Magyarország Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Raktári csoporvezető - Insite](https://haszno.com/hu/allasok/kulso/178590) – Tatabánya · **65**
-
 ## Rudi Transport Kft. (1)
 
 Haszno Score: **63**/100
@@ -1330,12 +1310,6 @@ Haszno Score: **74**/100
 Haszno Score: **78**/100
 
 - [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – Budapest · **78**
-
-## Tata Consultancy Services Limited Magyarországi Fioktelepe (1)
-
-Haszno Score: **67**/100
-
-- [Dutch Speaking Junior Procurement Sourcing Buyer](https://haszno.com/hu/allasok/kulso/72689) – Budapest · **67**
 
 ## Tatabányai Tankerületi Központ (1)
 

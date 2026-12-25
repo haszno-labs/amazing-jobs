@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-49 open jobs · 34 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+48 open jobs · 33 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -82,12 +82,6 @@ Haszno Score: **83**/100
 Haszno Score: **69**/100
 
 - [Felületbevonó operátor](https://haszno.com/hu/allasok/kulso/107867) – Kecskemét · **69**
-
-## Furge Diak Iskolaszövetkezet (1)
-
-Haszno Score: **73**/100
-
-- [Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/450778) – Kecskemét · **73**
 
 ## Fuyao Glass Eastern Europe Kft. (2)
 

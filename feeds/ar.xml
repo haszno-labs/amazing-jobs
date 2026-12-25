@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ar.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T03:11:38.087Z</updated>
+  <updated>2026-12-25T07:11:52.785Z</updated>
+  <entry>
+    <title>Regional Sales Manager (Sur) – Halter</title>
+    <id>https://haszno.com/hu/allasok/kulso/670304</id>
+    <link href="https://haszno.com/hu/allasok/kulso/670304"/>
+    <published>2026-12-25T01:15:24.000Z</published>
+    <updated>2026-12-25T01:15:24.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>Desarrollador Java/Quarkus Junior – Softtek</title>
     <id>https://haszno.com/hu/allasok/kulso/666349</id>
@@ -397,13 +405,5 @@
     <published>2026-12-14T12:12:06.000Z</published>
     <updated>2026-12-21T16:26:16.064Z</updated>
     <summary>remote · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Stardex - Full Stack Engineer – Silver.dev</title>
-    <id>https://haszno.com/hu/allasok/kulso/443383</id>
-    <link href="https://haszno.com/hu/allasok/kulso/443383"/>
-    <published>2026-12-14T12:11:57.000Z</published>
-    <updated>2026-12-14T12:11:57.000Z</updated>
-    <summary>remote · Haszno Score 75/100</summary>
   </entry>
 </feed>

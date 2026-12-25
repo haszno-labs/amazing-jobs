@@ -19,7 +19,7 @@
 - [Sr. Specialist, AI Engineering](https://haszno.com/hu/allasok/kulso/661757) – MSD – Hyderabad, Telangana, India · **76** · 🆕
 - [Infrastructure Windows IT System Engineer](https://haszno.com/hu/allasok/kulso/662049) – Eurofins – India · **77** · 🆕
 - [HyperCare Consultant - Intune (India)](https://haszno.com/hu/allasok/kulso/662051) – CrucialLogics – India · **73** · 🆕
-- [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – Fortrea – India · **77** · 🆕
+- [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – Fortrea – India · **80** · 🆕
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659233) – LiveRamp – Serilingampalli, Telangana, India · **75** · 🆕
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Infosys – Hyderabad, Telangana, India · **72** · 🆕
 - [Territory Business Manager - Mumbai](https://haszno.com/hu/allasok/kulso/657471) – Abbott – India · **77** · 🆕
@@ -403,9 +403,9 @@ Haszno Score: **78**/100
 
 ## Fortrea (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – India · **77** · 🆕
+- [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – India · **80** · 🆕
 
 ## Fresh Prints (1)
 

@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-475 open jobs · 281 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
+470 open jobs · 277 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Eladó Budapest RESERVED (rész és teljes munkaidő)](https://haszno.com/hu/allasok/kulso/669385) – Lpp Hungary Kft. – Budapest · **85** · 🆕
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/669392) – Shell Hungary Kereskedelmi Zrt. – Nagykoros · **85** · 🆕
@@ -20,7 +20,6 @@
 - [Sales Engineer Szombathely - Zalaegerszeg - Nagykanizsa](https://haszno.com/hu/allasok/kulso/655426) – KEYENCE CORPORATION – Nagykanizsa District · **78** · 🆕
 - [Sales Engineer - Tatabánya](https://haszno.com/hu/allasok/kulso/655425) – KEYENCE CORPORATION – Tatabánya · **78** · 🆕
 - [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Job Force Iskolaszövetkezet – Kaposvár · **81** · 🆕
-- [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Intrafashion Group SA (Pink Woman - Bodytalk - Mira Mira) – Székesfehérvár · **81** · 🆕
 
 ## ABB (2)
 
@@ -300,9 +299,9 @@ Haszno Score: **75**/100
 
 ## Coca-Cola HBC (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Üzletfejlesztési képviselő - Dél-Dunántúli régió - HoReCa](https://haszno.com/hu/allasok/kulso/490354) – Hungary · **67**
+- [Üzletfejlesztési képviselő - Dél-Dunántúli régió - HoReCa](https://haszno.com/hu/allasok/kulso/490354) – Hungary · **69**
 
 ## Colibri Kft. (1)
 
@@ -450,12 +449,6 @@ Haszno Score: **70**/100
 Haszno Score: **76**/100
 
 - [Senior Client Partner](https://haszno.com/hu/allasok/kulso/594529) – Budapest · **76**
-
-## Dziugas Hungary Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Key account manager](https://haszno.com/hu/allasok/kulso/450668) – Budapest · **68**
 
 ## Eaton (1)
 
@@ -636,12 +629,11 @@ Haszno Score: **78**/100
 
 - [Eladó-pénztáros (Újkígyós)](https://haszno.com/hu/allasok/kulso/629865) – Ujkigyos · **78**
 
-## Fressnapf Hungaria Kft. (3)
+## Fressnapf Hungaria Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Boltvezető helyettes - Szolnok](https://haszno.com/hu/allasok/kulso/641817) – Szolnok · **83**
-- [Eladó-pénztáros - Budapest, Pólus Center](https://haszno.com/hu/allasok/kulso/450662) – Budapest · **71**
 - [Boltvezető helyettes - Budapest, Váci út](https://haszno.com/hu/allasok/kulso/426134) – Budapest · **76**
 
 ## Fusion Consulting (1)
@@ -824,7 +816,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **81**/100
 
-- [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Székesfehérvár · **81** · 🆕
+- [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Székesfehérvár · **81**
 
 ## Intrum Zrt. (1)
 
@@ -837,12 +829,6 @@ Haszno Score: **62**/100
 Haszno Score: **73**/100
 
 - [Területi képviselő Észak-Nyugat Magyarország](https://haszno.com/hu/allasok/kulso/450671) – Hungary · **73**
-
-## J H Ziegler Magyarország Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Értékesítési asszisztens (vevői rendelések)](https://haszno.com/hu/allasok/kulso/87572) – Babolna · **64**
 
 ## Jh Janser Kft. (1)
 
@@ -1221,12 +1207,6 @@ Haszno Score: **73**/100
 
 - [Értékesítő-adminisztrátor](https://haszno.com/hu/allasok/kulso/467494) – Dunakeszi · **73**
 
-## Nivokerites Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Miskolc értékesítő](https://haszno.com/hu/allasok/kulso/450666) – Miskolc · **68**
-
 ## Nova Human Resources Kft. (1)
 
 Haszno Score: **88**/100
@@ -1268,12 +1248,6 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [Üzletvezető](https://haszno.com/hu/allasok/kulso/171012) – Eger · **70**
-
-## Pannon Work Iskolaszövetkezet (1)
-
-Haszno Score: **73**/100
-
-- [Pénztáros diákmunka](https://haszno.com/hu/allasok/kulso/450659) – Sopron · **73**
 
 ## Pappas Auto Magyarország Kft. (1)
 
@@ -1459,9 +1433,9 @@ Haszno Score: **63**/100
 
 ## Quantum Machines (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/150622) – Hungary · remote · **69**
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/150622) – Hungary · remote · **72**
 
 ## Quickborn Consulting Hungary Kft. (1)
 

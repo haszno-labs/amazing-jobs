@@ -1,11 +1,12 @@
 # Argentina – Argentína
 
-53 open jobs · 35 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+53 open jobs · 34 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Halter – Argentina · remote · **76** · 🆕
 - [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Softtek – Argentina · **75** · 🆕
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Spyrosoft Ltd – Argentina · **88** · 🆕
 - [Creative Director / Associate Creative Director](https://haszno.com/hu/allasok/kulso/665896) – Superside – Argentina · remote · **81** · 🆕
@@ -86,10 +87,11 @@ Haszno Score: **68**/100
 
 - [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **68**
 
-## Halter (4)
+## Halter (5)
 
 Haszno Score: **78**/100
 
+- [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Argentina · remote · **76** · 🆕
 - [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Argentina · remote · **78**
 - [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Argentina · remote · **78**
 - [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Argentina · remote · **78**
@@ -126,12 +128,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **70**
-
-## Mural (1)
-
-Haszno Score: **73**/100
-
-- [Senior Software Engineer, Admin &amp; IAM](https://haszno.com/hu/allasok/kulso/435410) – Argentina · remote · **73**
 
 ## Newsweek (5)
 

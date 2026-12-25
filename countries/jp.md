@@ -1,6 +1,6 @@
 # Japan – Japán
 
-35 open jobs · 21 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+32 open jobs · 21 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -115,14 +115,11 @@ Haszno Score: **70**/100
 
 - [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/468942) – Japan · **70**
 
-## Twilio (4)
+## Twilio (1)
 
 Haszno Score: **75**/100
 
 - [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/512765) – Japan · remote · **75**
-- [Senior Partner Development Manager](https://haszno.com/hu/allasok/kulso/427165) – Japan · remote · **73**
-- [Senior Strategic Account Executive](https://haszno.com/hu/allasok/kulso/427162) – Japan · remote · **73**
-- [Technical Support engineer 2](https://haszno.com/hu/allasok/kulso/427161) – Japan · remote · **77**
 
 ## Vercel (1)
 

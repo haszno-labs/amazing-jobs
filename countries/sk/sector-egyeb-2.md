@@ -1,10 +1,20 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,490 open jobs · 2,078 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+4,494 open jobs · 2,081 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
+
+## Mestská časť Bratislava-Petržalka (5)
+
+Haszno Score: **72**/100
+
+- [Terénny sociálny pracovník (m/ž)](https://haszno.com/hu/allasok/kulso/609148) – Petržalka · **74**
+- [Učiteľ/ka Materská škola Lietavská 1 alebo Lachova 31](https://haszno.com/hu/allasok/kulso/581920) – Petržalka · **69**
+- [Učiteľ/ka Materská škola Ševčenkova 35 - zástup počas MD/RD](https://haszno.com/hu/allasok/kulso/567162) – Petržalka · **72**
+- [Učiteľ/ka Materská škola Ševčenkova 35](https://haszno.com/hu/allasok/kulso/567160) – Petržalka · **72**
+- [Špeciálny pedagóg (m/ž) MŠ Iľjušinova - zástup počas MD/RD](https://haszno.com/hu/allasok/kulso/554767) – Petržalka · **74**
 
 ## Mestský súd Bratislava IV (1)
 
@@ -1380,6 +1390,12 @@ Haszno Score: **62**/100
 Haszno Score: **64**/100
 
 - [Hlavný kuchár s vášňou pre gastronomiu - Pridajte sa k nášmu tímu a vytvárajte nezabudnuteľné jedlá!](https://haszno.com/hu/allasok/kulso/587953) – Chata Tále - Dom Horskej služby, Horná Lehota-Tále · **64**
+
+## Pastri Slovakia s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Cukrár / Cukrárka](https://haszno.com/hu/allasok/kulso/670541) – Hlavná, Košice · **69**
 
 ## PATTY SKI s.r.o. (1)
 

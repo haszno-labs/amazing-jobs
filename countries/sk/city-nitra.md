@@ -566,9 +566,9 @@ Haszno Score: **67**/100
 
 ## Komunita Kráľovnej pokoja (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Vychovávateľ/-ka pedagogický/-á a pomocný/-á v Centre pre deti a rodiny](https://haszno.com/hu/allasok/kulso/566022) – Nitra · **67**
+- [Vychovávateľ/-ka pedagogický/-á a pomocný/-á v Centre pre deti a rodiny](https://haszno.com/hu/allasok/kulso/566022) – Nitra · **70**
 
 ## KOSIT WEST s. r. o. (1)
 

@@ -1,11 +1,13 @@
 # Spain – Spanyolország
 
-182 open jobs · 76 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+185 open jobs · 79 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Sierra – Spain · remote · **80** · 🆕
+- [Product Manager, Procure-to-Pay](https://haszno.com/hu/allasok/kulso/670068) – Zone &amp;\#038; Co – Spain · remote · **78** · 🆕
 - [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Arsys – Spain · **70** · 🆕
 - [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Nombre – Spain · **75** · 🆕
 - [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Lifebit – Barcelona, Catalonia, Spain · remote · **71** · 🆕
@@ -105,6 +107,12 @@ Haszno Score: **69**/100
 Haszno Score: **73**/100
 
 - [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/516719) – Spain · remote · **73**
+
+## dentsu (1)
+
+Haszno Score: **69**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/670533) – Madrid, Community of Madrid, Spain · **69**
 
 ## Description Ciklum (1)
 
@@ -432,6 +440,12 @@ Haszno Score: **67**/100
 
 - [Data Architect](https://haszno.com/hu/allasok/kulso/334226) – Spain · **67**
 
+## Sierra (1)
+
+Haszno Score: **80**/100
+
+- [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Spain · remote · **80** · 🆕
+
 ## Sika AG (1)
 
 Haszno Score: **83**/100
@@ -574,3 +588,9 @@ Haszno Score: **79**/100
 - [MSR Project - Spanish (Spain) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508430) – Spain · remote · **81**
 - [Andromeda Delta - Audio Transcription Adjudicator V2 - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/435182) – Spain · remote · **74**
 - [Andromeda Delta - Audio Transcription Rater V2 - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/422661) – Spain · remote · **74**
+
+## Zone &amp;\#038; Co (1)
+
+Haszno Score: **78**/100
+
+- [Product Manager, Procure-to-Pay](https://haszno.com/hu/allasok/kulso/670068) – Spain · remote · **78** · 🆕

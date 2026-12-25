@@ -1,16 +1,18 @@
 # Brazil – Brazília
 
-258 open jobs · 152 companies · Haszno Score 72/100 · 🆕 30 new in 24 h
+254 open jobs · 153 companies · Haszno Score 72/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
+- [\*Scout Junior Quality Coordinator - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/670291) – Welo Global – Brazil · remote · **83** · 🆕
 - [ANALISTA DE QUALIDADE DE SOFTWARE (QA) SÊNIOR](https://haszno.com/hu/allasok/kulso/666348) – Quality Digital – Brazil · **63** · 🆕
 - [Pessoa Desenvolvedora .NET e React Sênior com Inglês Fluente](https://haszno.com/hu/allasok/kulso/666368) – AMcom – Brazil · **70** · 🆕
 - [Pessoa Desenvolvedora Fullstack Java/Kotlin e React - Especialista I](https://haszno.com/hu/allasok/kulso/666375) – Grupo Boticário – Brazil · **75** · 🆕
 - [Consultor SAP PY](https://haszno.com/hu/allasok/kulso/666386) – HRin Gestão de Pessoas – Brazil · **70** · 🆕
 - [Senior Analytics Engineer - Lending](https://haszno.com/hu/allasok/kulso/666461) – Nuvemshop – Brazil · **75** · 🆕
+- [Principal Product Manager, HTS API Marketplace](https://haszno.com/hu/allasok/kulso/670323) – Hopper – Brazil · remote · **76** · 🆕
 - [Analista de Implantação – Onboarding de Clientes - Jr. (Remoto)](https://haszno.com/hu/allasok/kulso/666482) – VExpenses – Brazil · **75** · 🆕
 - [Cientista de Dados Sênior](https://haszno.com/hu/allasok/kulso/666484) – Montreal \| Tecnologia e Inovação – Brazil · **73** · 🆕
 - [Pessoa Gerente de Contas - Óleo e Gás (ANP) - Pleno](https://haszno.com/hu/allasok/kulso/666512) – Instituto Atlântico – Brazil · **70** · 🆕
@@ -473,16 +475,14 @@ Haszno Score: **70**/100
 
 - [Red Team Engagement Manager, Information Security](https://haszno.com/hu/allasok/kulso/525733) – Brazil · **70**
 
-## GitLab (6)
+## GitLab (4)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/602399) – Brazil · remote · **81**
 - [Strategic Account Executive, Financial Services - Brazil](https://haszno.com/hu/allasok/kulso/602398) – Brazil · remote · **81**
 - [Public Sector Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/520896) – Brazil · remote · **76**
 - [Renewals Manager - LATAM](https://haszno.com/hu/allasok/kulso/520832) – Brazil · remote · **76**
-- [Manager, Solutions Architects LATAM](https://haszno.com/hu/allasok/kulso/427160) – Brazil · remote · **78**
-- [Solutions Architect, LATAM](https://haszno.com/hu/allasok/kulso/427158) – Brazil · remote · **78**
 
 ## Grupo Boticário (2)
 
@@ -525,11 +525,11 @@ Haszno Score: **82**/100
 
 - [Customer Success Manager, Mid-Market (Portugese Speaking)](https://haszno.com/hu/allasok/kulso/665913) – Brazil · remote · **82** · 🆕
 
-## Horizon3.ai (1)
+## Hopper (1)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
-- [Mid-Enterprise Account Executive, Sao Paolo](https://haszno.com/hu/allasok/kulso/439155) – Brazil · remote · **75**
+- [Principal Product Manager, HTS API Marketplace](https://haszno.com/hu/allasok/kulso/670323) – Brazil · remote · **76** · 🆕
 
 ## Housecall Pro (1)
 
@@ -619,6 +619,12 @@ Haszno Score: **89**/100
 Haszno Score: **65**/100
 
 - [Advogado(a) de Controladoria Jurídica e Indicadores](https://haszno.com/hu/allasok/kulso/533836) – Brazil · **65**
+
+## Leaf Consulting (1)
+
+Haszno Score: **69**/100
+
+- [Engenheiro de IA (IA Engineer)](https://haszno.com/hu/allasok/kulso/670532) – Vitória, Espírito Santo, Brazil · **69**
 
 ## Lefosse (1)
 
@@ -749,17 +755,15 @@ Haszno Score: **65**/100
 
 - [Arquiteto de Soluções - Sênior](https://haszno.com/hu/allasok/kulso/456259) – Brazil · **65**
 
-## Oowlish Technology (7)
+## Oowlish Technology (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [AWS Cloud Engineer](https://haszno.com/hu/allasok/kulso/476769) – Brazil · remote · **75**
 - [Azure Cloud Engineer](https://haszno.com/hu/allasok/kulso/476767) – Brazil · remote · **75**
 - [Senior Java Engineer (AWS &amp; Microservices)](https://haszno.com/hu/allasok/kulso/476765) – Brazil · remote · **75**
 - [Azure Cloud Engineer](https://haszno.com/hu/allasok/kulso/468971) – Brazil · **70**
 - [Senior IBM Business Automation Workflow (BAW) Developer](https://haszno.com/hu/allasok/kulso/455804) – Brazil · remote · **75**
-- [Senior IBM BPM Developer](https://haszno.com/hu/allasok/kulso/439159) – Brazil · remote · **75**
-- [Senior Software Engineer (Full Stack \| Node.js &amp; React \| AI Focus)](https://haszno.com/hu/allasok/kulso/435398) – Brazil · remote · **77**
 
 ## Pantheon (1)
 
@@ -1038,16 +1042,15 @@ Haszno Score: **74**/100
 - [Technical Manager - Platform Services Mobile Foundations](https://haszno.com/hu/allasok/kulso/525132) – Brazil · remote · **73**
 - [Senior Salesforce Engineer \| Resellers Team](https://haszno.com/hu/allasok/kulso/500313) – Brazil · remote · **71**
 
-## Welo Global (6)
+## Welo Global (5)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [\*Scout Junior Quality Coordinator - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/670291) – Brazil · remote · **83** · 🆕
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/582842) – Brazil · **80**
 - [Bellatrix\: English &gt; Portuguese (BR) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491979) – Brazil · remote · **74**
 - [Bellatrix\: Spanish &gt; Portuguese (BR) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491971) – Brazil · remote · **74**
 - [Brazilian Subject Matter Expert in Sports](https://haszno.com/hu/allasok/kulso/491969) – Brazil · remote · **78**
-- [Andromeda Delta - Audio Transcription Adjudicator V2 - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/439158) – Brazil · remote · **74**
-- [English to Portuguese (Brazil) Linguist for Patent](https://haszno.com/hu/allasok/kulso/439156) – Brazil · remote · **76**
 
 ## Zeitview (1)
 

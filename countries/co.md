@@ -78,9 +78,9 @@ Haszno Score: **80**/100
 
 ## Fortrea (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Clinical Data Specialist- Colombia (Home Based)](https://haszno.com/hu/allasok/kulso/468989) – Colombia · **70**
+- [Clinical Data Specialist- Colombia (Home Based)](https://haszno.com/hu/allasok/kulso/468989) – Colombia · **73**
 
 ## Foundever (1)
 

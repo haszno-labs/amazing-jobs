@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-535 open jobs · 334 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
+529 open jobs · 332 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -443,14 +443,13 @@ Haszno Score: **65**/100
 
 - [Product Business Manager](https://haszno.com/hu/allasok/kulso/507669) – Hungary · **65**
 
-## Cushman Wakefield Kft. (4)
+## Cushman Wakefield Kft. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Data &amp; Transformation Project Manager, EMEA (French Language)](https://haszno.com/hu/allasok/kulso/650705) – Hungary · **77**
 - [AP/AR Analyst (Junior to Senior) - (1 day per week in the office)](https://haszno.com/hu/allasok/kulso/575346) – Budapest · **80**
 - [Workplace Analyst - Client Delivery](https://haszno.com/hu/allasok/kulso/515917) – Hungary · **72**
-- [Transaction Management Analyst](https://haszno.com/hu/allasok/kulso/450769) – Hungary · **65**
 
 ## Dalmand Zrt. (1)
 
@@ -729,12 +728,6 @@ Haszno Score: **91**/100
 
 - [Head of Services, EMEA &amp; APAC](https://haszno.com/hu/allasok/kulso/253255) – Budapest, Hungary · **91**
 
-## Fotexnet Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Fitness operatív vezető](https://haszno.com/hu/allasok/kulso/178549) – Budapest · **65**
-
 ## Foundever (2)
 
 Haszno Score: **77**/100
@@ -774,12 +767,6 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Projektcsoport vezető – Export projektek (belsőépítészeti terület)](https://haszno.com/hu/allasok/kulso/284205) – Székesfehérvár · **75**
-
-## Ge Vernova Hungary Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Lead Production Control Specialist](https://haszno.com/hu/allasok/kulso/442396) – Százhalombatta · **73**
 
 ## General Building Ingatlanforgalmazo Építőipari Szolgáltató és Kereskedelmi Kft. (1)
 
@@ -1016,7 +1003,7 @@ Haszno Score: **76**/100
 - [Telephelyvezető](https://haszno.com/hu/allasok/kulso/483998) – Budapest · **76**
 - [Vagyonhasznosítási Igazgató](https://haszno.com/hu/allasok/kulso/459074) – Budapest · **76**
 
-## K H Bank Zrt. (13)
+## K H Bank Zrt. (12)
 
 Haszno Score: **84**/100
 
@@ -1030,7 +1017,6 @@ Haszno Score: **84**/100
 - [univerzális tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/490989) – Kaposvár · **81**
 - [ügyfélponti tanácsadó - Gyömrő](https://haszno.com/hu/allasok/kulso/450626) – Gyömrő · **86**
 - [univerzális tanácsadó - Hódmezővásárhely](https://haszno.com/hu/allasok/kulso/450624) – Hódmezővásárhely · **81**
-- [ügyfélponti tanácsadó - Lenti](https://haszno.com/hu/allasok/kulso/442467) – Lenti · **76**
 - [univerzális tanácsadó - Mátészalka](https://haszno.com/hu/allasok/kulso/442426) – Mateszalka · **81**
 - [ügyfélszerzési specialista - Pécs](https://haszno.com/hu/allasok/kulso/383946) – Pécs · **78**
 
@@ -1773,15 +1759,14 @@ Haszno Score: **72**/100
 
 - [Maintenance manager](https://haszno.com/hu/allasok/kulso/129116) – Jászberény · **72**
 
-## Sanofi (5)
+## Sanofi (4)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Customer Contact Management Senior Analyst (German Speaking)](https://haszno.com/hu/allasok/kulso/585814) – Budapest · **83**
 - [Senior CMC Material &amp; Documentation Flow Manager](https://haszno.com/hu/allasok/kulso/551285) – Hungary · **67**
 - [Trial Disclosure Manager](https://haszno.com/hu/allasok/kulso/551284) – Hungary · **69**
 - [Customer Contact Management Team Lead (German Speaking)](https://haszno.com/hu/allasok/kulso/551279) – Budapest · **81**
-- [Regional Quality Documentation Manager](https://haszno.com/hu/allasok/kulso/450610) – Budapest · **68**
 
 ## SAP (1)
 
@@ -2096,12 +2081,11 @@ Haszno Score: **70**/100
 
 - [Gazdasági vezető](https://haszno.com/hu/allasok/kulso/178576) – Pacsony · **70**
 
-## Vat Vakuumventile AG (2)
+## Vat Vakuumventile AG (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
 - [Team Coordinator Product Management](https://haszno.com/hu/allasok/kulso/484065) – Hungary · **70**
-- [Product Manager](https://haszno.com/hu/allasok/kulso/450658) – Hungary · **65**
 
 ## Veeva Systems (4)
 

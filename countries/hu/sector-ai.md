@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-46 open jobs · 36 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+45 open jobs · 35 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -213,12 +213,6 @@ Haszno Score: **69**/100
 Haszno Score: **65**/100
 
 - [AI megoldásfejlesztő](https://haszno.com/hu/allasok/kulso/475805) – Budapest · **65**
-
-## Vat Vakuumventile AG (1)
-
-Haszno Score: **65**/100
-
-- [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/450702) – Hungary · **65**
 
 ## Veeva Systems (1)
 

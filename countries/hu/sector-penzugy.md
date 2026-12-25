@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-370 open jobs · 215 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
+364 open jobs · 213 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -332,11 +332,11 @@ Haszno Score: **79**/100
 
 ## Delivery Hero (3)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/610258) – Budapest · **97**
-- [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/563864) – Budapest · **92**
-- [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/517791) – Budapest, , Hungary · **66**
+- [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/563864) – Budapest · **90**
+- [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/517791) – Budapest, , Hungary · **64**
 
 ## Deloitte AG (5)
 
@@ -359,12 +359,6 @@ Haszno Score: **69**/100
 Haszno Score: **70**/100
 
 - [GAZDASÁGI HALLGATÓ VAGY? CSATLAKOZZ PÉNZÜGY-SZÁMVITELI CSAPATUNKHOZ!](https://haszno.com/hu/allasok/kulso/639228) – Budapest · **70**
-
-## Dometic Zrt. (1)
-
-Haszno Score: **71**/100
-
-- [Senior könyvelő](https://haszno.com/hu/allasok/kulso/442355) – Jászberény · **71**
 
 ## DS Smith (1)
 
@@ -416,14 +410,13 @@ Haszno Score: **70**/100
 
 - [Business Finance Analyst](https://haszno.com/hu/allasok/kulso/650858) – Hungary · **70**
 
-## Erste Bank Hungary Zrt. (5)
+## Erste Bank Hungary Zrt. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Bankfióki hitelezési tanácsadó - Gyöngyös](https://haszno.com/hu/allasok/kulso/660573) – Gyöngyös · **85** · 🆕
 - [Szenior operációs szakértő - Trade finance](https://haszno.com/hu/allasok/kulso/507730) – Hungary · **72**
 - [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/490999) – Nyíregyháza · **78**
-- [Bankfióki tanácsadó - Mosonmagyaróvár( határozott időre)](https://haszno.com/hu/allasok/kulso/442317) – Mosonmagyaróvár · **73**
 - [Telebankár - távmunkában is végezhető, teljes vagy részmunkaidős](https://haszno.com/hu/allasok/kulso/171029) – Hungary · **67**
 
 ## Erste Magyarország (1)
@@ -516,12 +509,6 @@ Haszno Score: **80**/100
 Haszno Score: **69**/100
 
 - [Bérszámfejtő és bejövő számla ellenőr](https://haszno.com/hu/allasok/kulso/93638) – Békéscsaba · **69**
-
-## Furge Diak Iskolaszövetkezet (1)
-
-Haszno Score: **73**/100
-
-- [Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/450778) – Kecskemét · **73**
 
 ## Ge Vernova Hungary Kft. (1)
 
@@ -665,12 +652,11 @@ Haszno Score: **76**/100
 
 - [Advisory \| Accounting \| Audit \| Tax \| Payroll](https://haszno.com/hu/allasok/kulso/540026) – Hungary · remote · **76**
 
-## Itech Consult AG (2)
+## Itech Consult AG (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
 - [Projektleiter Operational Risk](https://haszno.com/hu/allasok/kulso/499251) – Hungary · **70**
-- [Data Scientist Retail Banking](https://haszno.com/hu/allasok/kulso/450630) – Hungary · **65**
 
 ## Itk Holding Zrt. (1)
 
@@ -762,14 +748,13 @@ Haszno Score: **81**/100
 
 - [Accounting Manager (German Speaking)](https://haszno.com/hu/allasok/kulso/82890) – Hungary · remote · **81**
 
-## Kpmg (4)
+## Kpmg (3)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
 - [SAP Finance Manager - Business Transformation](https://haszno.com/hu/allasok/kulso/629801) – Hungary · **69**
 - [Graduate - Audit Insurance](https://haszno.com/hu/allasok/kulso/515965) – Hungary · **64**
 - [Senior Manager - Financial Services Risk Consulting](https://haszno.com/hu/allasok/kulso/459073) – Hungary · **62**
-- [Manager/Senior Manager for Microsoft Dynamics Finance](https://haszno.com/hu/allasok/kulso/450774) – Hungary · **57**
 
 ## Kpmg Hungaria Kft. (1)
 
@@ -883,9 +868,9 @@ Haszno Score: **70**/100
 
 - [Head of Finance, HR &amp; IT](https://haszno.com/hu/allasok/kulso/629805) – Hungary · **70**
 
-## Mbh Bank Nyrt. (10)
+## Mbh Bank Nyrt. (9)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Bankfióki gyakornok - 7. kerület](https://haszno.com/hu/allasok/kulso/645362) – Budapest · **83**
 - [Jelzálog specialista - Gödöllő](https://haszno.com/hu/allasok/kulso/589152) – Gödöllő · **85**
@@ -895,7 +880,6 @@ Haszno Score: **78**/100
 - [Pénzügyi tanácsadó - Vác](https://haszno.com/hu/allasok/kulso/571936) – Vác · **80**
 - [Jelzálog tanácsadó - Szeged (Széchenyi Fiók)](https://haszno.com/hu/allasok/kulso/459127) – Szeged · **78**
 - [Pénzügyi tanácsadó - Salgótarján](https://haszno.com/hu/allasok/kulso/341178) – Salgótarján · **75**
-- [Jelzálog tanácsadó - Szekszárd, Arany fiók](https://haszno.com/hu/allasok/kulso/171086) – Szekszárd · **70**
 - [CC Hitel munkatárs](https://haszno.com/hu/allasok/kulso/157105) – Békéscsaba · **75**
 
 ## Menzies Aviation Hungary Kft. (1)
@@ -910,10 +894,11 @@ Haszno Score: **70**/100
 
 - [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/171082) – Nyíregyháza · **70**
 
-## Mind-Diák Iskolaszövetkezet (11)
+## Mind-Diák Iskolaszövetkezet (12)
 
 Haszno Score: **80**/100
 
+- [Könyvelő gyakornok](https://haszno.com/hu/allasok/kulso/670536) – Budapest · **80**
 - [Pénzügyi gyakornok német nyelvtudással (OTC)](https://haszno.com/hu/allasok/kulso/605823) – Budapest XI. · **82**
 - [Könyvelő gyakornok](https://haszno.com/hu/allasok/kulso/577477) – Budapest XI. · **82**
 - [Értékesítés-kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/565146) – Budapest XIII. · **75**
@@ -1272,12 +1257,11 @@ Haszno Score: **61**/100
 
 - [General Ledger Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/524050) – Hungary · **61**
 
-## Tata Consultancy Services Limited Magyarországi Fioktelepe (2)
+## Tata Consultancy Services Limited Magyarországi Fióktelepe (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
 - [French Speaker Senior Financial Accountant](https://haszno.com/hu/allasok/kulso/426237) – Budapest · **73**
-- [Hebrew-speaking Financial Accountant / BPS](https://haszno.com/hu/allasok/kulso/72818) – Budapest · **67**
 
 ## Tech People Hungary Kft. (1)
 

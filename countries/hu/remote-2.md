@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,671 open jobs · 1,303 companies · Haszno Score 73/100 · 🆕 70 new in 24 h
+3,668 open jobs · 1,300 companies · Haszno Score 74/100 · 🆕 72 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -1581,12 +1581,6 @@ Haszno Score: **74**/100
 Haszno Score: **76**/100
 
 - [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **76**
-
-## World Council of Churches (1)
-
-Haszno Score: **63**/100
-
-- [Call for proposal for Advocacy and Strategic Lobbying Consultant](https://haszno.com/hu/allasok/kulso/368721) – remote · **63**
 
 ## World Organization of the Scout Movement (1)
 

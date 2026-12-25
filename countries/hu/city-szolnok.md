@@ -1,6 +1,6 @@
 # Szolnok · Hungary – Magyarország
 
-30 open jobs · 24 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+28 open jobs · 23 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -93,13 +93,6 @@ Haszno Score: **77**/100
 
 - [Integrált irányítási szakértő](https://haszno.com/hu/allasok/kulso/459115) – Szolnok · **76**
 - [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **78**
-
-## Obsitos Clean Team Kft. (2)
-
-Haszno Score: **71**/100
-
-- [Takarító](https://haszno.com/hu/allasok/kulso/450762) – Szolnok · **71**
-- [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **71**
 
 ## OTP Bank (1)
 

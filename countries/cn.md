@@ -1,6 +1,6 @@
 # China – Kína
 
-45 open jobs · 36 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+44 open jobs · 35 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -53,12 +53,6 @@ Haszno Score: **74**/100
 Haszno Score: **75**/100
 
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75**
-
-## Binance (1)
-
-Haszno Score: **77**/100
-
-- [Binance Accelerator Program - Affiliate BD (Greater China)](https://haszno.com/hu/allasok/kulso/435408) – China · remote · **77**
 
 ## Chainlink Labs (1)
 

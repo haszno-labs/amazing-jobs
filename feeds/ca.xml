@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T02:11:35.644Z</updated>
+  <updated>2026-12-25T07:11:52.785Z</updated>
+  <entry>
+    <title>Machine Learning Engineer – Zurich Canada</title>
+    <id>https://haszno.com/hu/allasok/kulso/670535</id>
+    <link href="https://haszno.com/hu/allasok/kulso/670535"/>
+    <published>2026-12-25T06:40:53.729Z</published>
+    <updated>2026-12-25T06:40:53.729Z</updated>
+    <summary>Toronto, Ontario, Canada · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Machine Learning Engineer – Zurich Canada</title>
+    <id>https://haszno.com/hu/allasok/kulso/670534</id>
+    <link href="https://haszno.com/hu/allasok/kulso/670534"/>
+    <published>2026-12-25T06:40:53.728Z</published>
+    <updated>2026-12-25T06:40:53.728Z</updated>
+    <summary>Waterloo, Ontario, Canada · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Altra: Sales Coordinator (Canada) – Altra</title>
     <id>https://haszno.com/hu/allasok/kulso/666376</id>
@@ -389,21 +405,5 @@
     <published>2026-12-23T13:06:59.000Z</published>
     <updated>2026-12-24T07:11:32.319Z</updated>
     <summary>remote · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Payroll Manager - United States and Canada – Sonatype</title>
-    <id>https://haszno.com/hu/allasok/kulso/642852</id>
-    <link href="https://haszno.com/hu/allasok/kulso/642852"/>
-    <published>2026-12-23T13:06:55.000Z</published>
-    <updated>2026-12-23T13:06:55.000Z</updated>
-    <summary>remote · Haszno Score 80/100</summary>
-  </entry>
-  <entry>
-    <title>Cloud Resilience Architect – Commvault</title>
-    <id>https://haszno.com/hu/allasok/kulso/642853</id>
-    <link href="https://haszno.com/hu/allasok/kulso/642853"/>
-    <published>2026-12-23T13:06:53.000Z</published>
-    <updated>2026-12-23T13:06:53.000Z</updated>
-    <summary>remote · Haszno Score 75/100</summary>
   </entry>
 </feed>

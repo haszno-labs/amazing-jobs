@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-308 open jobs · 217 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
+305 open jobs · 215 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -381,13 +381,6 @@ Haszno Score: **83**/100
 Haszno Score: **77**/100
 
 - [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **77**
-
-## Elmu Halozati Eloszto Kft. (2)
-
-Haszno Score: **71**/100
-
-- [Létesítési szerelő (Dél-Pest)](https://haszno.com/hu/allasok/kulso/450766) – Budapest · **71**
-- [Villanyszerelő (Péterfy terület)](https://haszno.com/hu/allasok/kulso/450765) – Budapest · **71**
 
 ## Enloyd Kft. (1)
 
@@ -1001,12 +994,6 @@ Haszno Score: **76**/100
 - [Tűzőlakatos](https://haszno.com/hu/allasok/kulso/601384) – Gödöllő · **84**
 - [Szárazépítő](https://haszno.com/hu/allasok/kulso/426218) – Hungary · **73**
 - [Burkoló](https://haszno.com/hu/allasok/kulso/157231) – Hungary · **70**
-
-## Propx Hungary Kft. (1)
-
-Haszno Score: **60**/100
-
-- [Gépész karbantartó / Gépész technikus](https://haszno.com/hu/allasok/kulso/450679) – Hungary · **60**
 
 ## Prysmian Mkm Magyar Kabel Muvek Kft. (1)
 

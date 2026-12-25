@@ -1,14 +1,13 @@
 # Székesfehérvár · Hungary – Magyarország
 
-74 open jobs · 52 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+73 open jobs · 51 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Emerson Process Management Mo Kft. – Székesfehérvár · **83** · 🆕
 - [HR specialist](https://haszno.com/hu/allasok/kulso/660621) – Inovance Technology Hungary Kft. – Székesfehérvár · **78** · 🆕
-- [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Intrafashion Group SA (Pink Woman - Bodytalk - Mira Mira) – Székesfehérvár · **81** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -117,12 +116,6 @@ Haszno Score: **74**/100
 
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **74**
 
-## Howmet Kofem Kft. Kerektermekgyar (1)
-
-Haszno Score: **68**/100
-
-- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/450680) – Székesfehérvár · **68**
-
 ## Howmet Kofem Kft. Shared Services (3)
 
 Haszno Score: **69**/100
@@ -147,7 +140,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Székesfehérvár · **81** · 🆕
+- [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Székesfehérvár · **81**
 
 ## K H Bank Zrt. (1)
 

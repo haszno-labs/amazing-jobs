@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T02:11:35.644Z</updated>
+  <updated>2026-12-25T07:11:52.785Z</updated>
+  <entry>
+    <title>Support Engineer - EMEA - FTC – Kinsta</title>
+    <id>https://haszno.com/hu/allasok/kulso/670057</id>
+    <link href="https://haszno.com/hu/allasok/kulso/670057"/>
+    <published>2026-12-25T03:12:48.000Z</published>
+    <updated>2026-12-25T03:12:48.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Product Director – Zone &amp;#038; Co</title>
+    <id>https://haszno.com/hu/allasok/kulso/670072</id>
+    <link href="https://haszno.com/hu/allasok/kulso/670072"/>
+    <published>2026-12-25T00:12:34.000Z</published>
+    <updated>2026-12-25T00:12:34.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>Senior Data Analyst - Brno, Czech Republic - Remote – 200510503Z Thermo Fisher Scientific Pte. Ltd.</title>
     <id>https://haszno.com/hu/allasok/kulso/666420</id>
@@ -13,6 +29,14 @@
     <published>2026-12-24T22:26:50.000Z</published>
     <updated>2026-12-24T22:26:50.000Z</updated>
     <summary>Czechia · Haszno Score 85/100</summary>
+  </entry>
+  <entry>
+    <title>MuleSoft Development Engineer – Veeam Software</title>
+    <id>https://haszno.com/hu/allasok/kulso/670078</id>
+    <link href="https://haszno.com/hu/allasok/kulso/670078"/>
+    <published>2026-12-24T22:12:57.000Z</published>
+    <updated>2026-12-24T22:12:57.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
   </entry>
   <entry>
     <title>ZKUŠEBNÍ TECHNIK / COP TECHNIK (m/ž) – HOFMANN WIZARD s.r.o.</title>
@@ -381,29 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Domažlice · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>ZAHRADNÍK (m/ž) – Fajnpark s.r.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/653480</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653480"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Chlumec nad Cidlinou · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Pomocné síly v kuchyni – Městský ústav sociálních služeb Jirkov, příspěvková organizace</title>
-    <id>https://haszno.com/hu/allasok/kulso/653479</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653479"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Jirkov · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Dělníci v oblasti výstavby a údržby budov – Visul - Construction s.r.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/653478</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653478"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Haszno Score 59/100</summary>
   </entry>
 </feed>

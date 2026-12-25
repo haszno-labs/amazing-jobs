@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-307 open jobs · 203 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+302 open jobs · 201 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -314,12 +314,11 @@ Haszno Score: **73**/100
 
 - [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **73**
 
-## Diehl Aviation Hungary Kft. (2)
+## Diehl Aviation Hungary Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Műszaki Csoportvezető (Nyírbátor)](https://haszno.com/hu/allasok/kulso/499297) – Nyirbator · **76**
-- [Szenior Gyártástervező (Nyírbátor)](https://haszno.com/hu/allasok/kulso/450675) – Nyirbator · **71**
 
 ## Divian Mega Kft. (1)
 
@@ -549,13 +548,6 @@ Haszno Score: **76**/100
 Haszno Score: **85**/100
 
 - [növényvédelmi szakügyintéző/zöldség -gyümölcs minőség ellenőr](https://haszno.com/hu/allasok/kulso/659250) – Győr · **85**
-
-## H I X Ipari Gyártó és Szolgáltató Kft. (2)
-
-Haszno Score: **71**/100
-
-- [Betanított CNC gépkezelő](https://haszno.com/hu/allasok/kulso/450758) – Almasfuzito · **71**
-- [CNC gépkezelő megmunkáló gépre](https://haszno.com/hu/allasok/kulso/450676) – Almasfuzito · **71**
 
 ## H Penta Kft. (1)
 
@@ -1184,18 +1176,11 @@ Haszno Score: **78**/100
 
 - [Varrónő](https://haszno.com/hu/allasok/kulso/629755) – Nyirabrany · **78**
 
-## Timar Vaskereskedelmi Kft. (1)
+## Top Service Hungaria Kft. (1)
 
-Haszno Score: **68**/100
-
-- [Kovácsológép-kezelő](https://haszno.com/hu/allasok/kulso/450757) – Budakeszi · **68**
-
-## Top Service Hungaria Kft. (2)
-
-Haszno Score: **72**/100
+Haszno Score: **83**/100
 
 - [Betanított vegytisztító/ mosodai dolgozó](https://haszno.com/hu/allasok/kulso/515954) – Budapest · **83**
-- [Betanított Kulcsmásoló](https://haszno.com/hu/allasok/kulso/324412) – Hungary · **60**
 
 ## Trenkwalder (19)
 

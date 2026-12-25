@@ -1,6 +1,6 @@
 # Komárom · Hungary – Magyarország
 
-17 open jobs · 9 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+16 open jobs · 8 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -44,12 +44,6 @@ Haszno Score: **83**/100
 
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/589193) – Komárom · **85**
 - [Tesztmérnök](https://haszno.com/hu/allasok/kulso/546223) – Komárom · **80**
-
-## Pannon Work Iskolaszövetkezet (1)
-
-Haszno Score: **73**/100
-
-- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/450660) – Komárom · **73**
 
 ## Profession Hu Kft. (1)
 

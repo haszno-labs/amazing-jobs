@@ -1,11 +1,21 @@
 # France – Franciaország
 
-645 open jobs · 75 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+655 open jobs · 75 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Superviseur EAS / MD2G F/H](https://haszno.com/hu/allasok/kulso/670593) – Orange S.A. France – Franta · **74** · 🆕
+- [Consultant Exploitation et support – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670594) – Orange S.A. France – Franta · **74** · 🆕
+- [Consultant Intégrateur développeur de solutions digitales…](https://haszno.com/hu/allasok/kulso/670595) – Orange S.A. France – Franta · **74** · 🆕
+- [Consultant.e junior Ingénieur.e validation RAN/OSS F/H](https://haszno.com/hu/allasok/kulso/670598) – Orange S.A. France – Franta · **74** · 🆕
+- [Consultant junior Ingénieur télécom E2E F/H](https://haszno.com/hu/allasok/kulso/670599) – Orange S.A. France – Franta · **76** · 🆕
+- [Consultant Référent architecture et ingénierie – Sondes et…](https://haszno.com/hu/allasok/kulso/670600) – Orange S.A. France – Franta · **74** · 🆕
+- [Consultant Chef de projet technique – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670601) – Orange S.A. France – Franta · **76** · 🆕
+- [Chargé d'analyse de données F/H](https://haszno.com/hu/allasok/kulso/670603) – Orange S.A. France – Franta · **74** · 🆕
+- [Consultant junior Ingénieur Messaging SMS/MMS (XMS) F/H](https://haszno.com/hu/allasok/kulso/670604) – Orange S.A. France – Franta · **74** · 🆕
+- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – Semperis – France · remote · **78** · 🆕
 - [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – Eduneo – France · **70** · 🆕
 - [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
 - [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – Liberkeys par Crédit Mutuel Arkéa – France · **73** · 🆕
@@ -586,10 +596,19 @@ Haszno Score: **72**/100
 - [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – France · **72**
 - [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – France · **72**
 
-## Orange S.A. France (245)
+## Orange S.A. France (254)
 
 Haszno Score: **72**/100
 
+- [Consultant junior Ingénieur Messaging SMS/MMS (XMS) F/H](https://haszno.com/hu/allasok/kulso/670604) – Franta · **74** · 🆕
+- [Chargé d'analyse de données F/H](https://haszno.com/hu/allasok/kulso/670603) – Franta · **74** · 🆕
+- [Consultant Chef de projet technique – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670601) – Franta · **76** · 🆕
+- [Consultant Référent architecture et ingénierie – Sondes et…](https://haszno.com/hu/allasok/kulso/670600) – Franta · **74** · 🆕
+- [Consultant junior Ingénieur télécom E2E F/H](https://haszno.com/hu/allasok/kulso/670599) – Franta · **76** · 🆕
+- [Consultant.e junior Ingénieur.e validation RAN/OSS F/H](https://haszno.com/hu/allasok/kulso/670598) – Franta · **74** · 🆕
+- [Consultant Intégrateur développeur de solutions digitales…](https://haszno.com/hu/allasok/kulso/670595) – Franta · **74** · 🆕
+- [Consultant Exploitation et support – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670594) – Franta · **74** · 🆕
+- [Superviseur EAS / MD2G F/H](https://haszno.com/hu/allasok/kulso/670593) – Franta · **74** · 🆕
 - [Ingénieur Infrastructures Data Center F/H](https://haszno.com/hu/allasok/kulso/652398) – Franta · **74**
 - [Project Manager Officer GEO (LLM/IAO) – Orange et Sosh F/H](https://haszno.com/hu/allasok/kulso/652397) – Franta · **74**
 - [Stage - Designer Graphique - Supports Visuels…](https://haszno.com/hu/allasok/kulso/652395) – Franta · **74**
@@ -940,10 +959,11 @@ Haszno Score: **74**/100
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **76**
 - [Customer Success Account Manager, Mid-Market](https://haszno.com/hu/allasok/kulso/455566) – France · remote · **71**
 
-## Semperis (1)
+## Semperis (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – France · remote · **78** · 🆕
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602141) – France · remote · **74**
 
 ## Septeo (1)

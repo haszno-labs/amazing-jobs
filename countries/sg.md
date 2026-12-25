@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-58 open jobs · 43 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+56 open jobs · 43 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Senior Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/670289) – Reddit – Singapore · remote · **84** · 🆕
 - [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Quadmark – Singapore · **70** · 🆕
 - [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Sea – Singapore · **66** · 🆕
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/658708) – Changi Airport Group – Singapore · **65** · 🆕
@@ -217,13 +218,11 @@ Haszno Score: **70**/100
 
 - [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Singapore · **70** · 🆕
 
-## Reddit (3)
+## Reddit (1)
 
-Haszno Score: **77**/100
+Haszno Score: **84**/100
 
-- [Senior Account Executive App Dev, APAC](https://haszno.com/hu/allasok/kulso/427157) – Singapore · remote · **77**
-- [Senior Client Account Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/427156) – Singapore · remote · **77**
-- [Senior Client Partner App Dev, APAC](https://haszno.com/hu/allasok/kulso/427155) – Singapore · remote · **77**
+- [Senior Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/670289) – Singapore · remote · **84** · 🆕
 
 ## Relativity (1)
 

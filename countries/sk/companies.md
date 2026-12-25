@@ -2676,6 +2676,12 @@ Haszno Score: **69**/100
 
 - [Advokát/Advokátka - Advokátsky koncipient/Advokátska koncipientka s praxou](https://haszno.com/hu/allasok/kulso/608872) – Bratislava · **69**
 
+## BCI-S&amp;T, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Automechanik/automechanička vozidiel MAN, Mercedes-Benz](https://haszno.com/hu/allasok/kulso/670543) – Bytčianska, Žilina-Považský Chlmec · **79**
+
 ## BDO, spol. s r. o. (4)
 
 Haszno Score: **63**/100
@@ -2886,10 +2892,11 @@ Haszno Score: **74**/100
 
 - [Hľadáme zručného elektroúdržbára/ku do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/588412) – Priemyselná 5471 · **74**
 
-## BENU / PHOENIX (30)
+## BENU / PHOENIX (31)
 
 Haszno Score: **73**/100
 
+- [Farmaceut/Farmaceutka (M/Ž) - Poprad](https://haszno.com/hu/allasok/kulso/670540) – Poprad · **76** · 🆕
 - [Odborný zástupca/Odborná zástupkyňa lekárne (M/Ž) - Levice](https://haszno.com/hu/allasok/kulso/608788) – Levice · **76**
 - [Farmaceut / farmaceutka - Topoľčany](https://haszno.com/hu/allasok/kulso/587836) – Topoľčany · **71**
 - [Farmaceutický laborant/Farmaceutická laborantka - OD Kaufland Galanta](https://haszno.com/hu/allasok/kulso/587060) – Trnavský kraj · **76**

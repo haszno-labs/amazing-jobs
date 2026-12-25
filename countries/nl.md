@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-161 open jobs · 55 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+160 open jobs · 54 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -117,12 +117,6 @@ Haszno Score: **69**/100
 - [Práca v holandských skladoch/skleníkoch!Výhodné ubytovanie a cesta do práce zadarmo! AJ - úroveň B1!](https://haszno.com/hu/allasok/kulso/582404) – Holandsko · **69**
 - [Práca v holandských skladoch/skleníkoch!Výhodné ubytovanie a cesta do práce zadarmo! AJ - úroveň B1!](https://haszno.com/hu/allasok/kulso/548190) – Holandsko · **69**
 
-## Elevenlabs (1)
-
-Haszno Score: **75**/100
-
-- [Strategic Account Executive - Netherlands](https://haszno.com/hu/allasok/kulso/393216) – Netherlands · remote · **75**
-
 ## Eming BV (8)
 
 Haszno Score: **85**/100
@@ -176,9 +170,9 @@ Haszno Score: **78**/100
 
 ## Heineken (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Internship - Strategic Business Control](https://haszno.com/hu/allasok/kulso/618019) – Netherlands · **59**
+- [Internship - Strategic Business Control](https://haszno.com/hu/allasok/kulso/618019) – Netherlands · **61**
 
 ## Horizon3.ai (4)
 

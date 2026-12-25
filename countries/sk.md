@@ -1,18 +1,18 @@
 # Slovakia – Szlovákia
 
-10,162 open jobs · 3,531 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+10,167 open jobs · 3,533 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,441)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,439)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [Bratislava](sk/city-bratislava.md) | 2,386 | 7 |
-| [Košice](sk/city-kosice.md) | 511 | 1 |
+| [Košice](sk/city-kosice.md) | 512 | 1 |
 | [Nitra](sk/city-nitra.md) | 350 |  |
 | [Trnava](sk/city-trnava.md) | 270 |  |
 | [Žilina](sk/city-zilina.md) | 254 | 1 |
@@ -24,7 +24,7 @@
 | [Petržalka](sk/city-petrzalka.md) | 126 |  |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 122 |  |
 | [Považská Bystrica](sk/city-povazska-bystrica.md) | 113 |  |
-| [Poprad](sk/city-poprad.md) | 99 |  |
+| [Poprad](sk/city-poprad.md) | 100 | 1 |
 | [Zvolen](sk/city-zvolen.md) | 99 |  |
 | [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 98 |  |
 | [Piešťany](sk/city-piestany.md) | 96 |  |
@@ -82,10 +82,10 @@
 | [Šurany](sk/city-surany.md) | 24 |  |
 | [Detva](sk/city-detva.md) | 23 |  |
 | [Ilava](sk/city-ilava.md) | 23 |  |
+| [Kalná nad Hronom](sk/city-kalna-nad-hronom.md) | 23 | 1 |
 | [Stará Turá](sk/city-stara-tura.md) | 23 |  |
 | [Voderady](sk/city-voderady.md) | 23 |  |
 | [Jaslovské Bohunice](sk/city-jaslovske-bohunice.md) | 22 |  |
-| [Kalná nad Hronom](sk/city-kalna-nad-hronom.md) | 22 |  |
 | [Kysucké Nové Mesto](sk/city-kysucke-nove-mesto.md) | 22 |  |
 | [Humenné](sk/city-humenne.md) | 21 |  |
 | [Námestovo](sk/city-namestovo.md) | 21 |  |
@@ -101,7 +101,7 @@
 | [Brezno](sk/city-brezno.md) | 15 |  |
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,660 |  |
+| [Other places – Többi település](sk/city-other.md) | 1,662 |  |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 377 | 2 |
 
 ## By sector – Szakterület szerint
@@ -109,10 +109,10 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 354 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,490 | 1 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,494 | 2 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,043 | 4 |
 | [Marketing](sk/sector-marketing.md) | 837 | 2 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 708 |  |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 709 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 519 |  |
 | [IT](sk/sector-it.md) | 516 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 460 | 2 |
@@ -131,8 +131,10 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Farmaceut/Farmaceutka (M/Ž) - Poprad](https://haszno.com/hu/allasok/kulso/670540) – BENU / PHOENIX – Poprad · **76** · 🆕
+- [Technik správy zariadení (m/ž) - správa elektroinštalácií a osvetlenia JE Mochovce 34](https://haszno.com/hu/allasok/kulso/670539) – Slovenské elektrárne, a.s. – Kalná nad Hronom · **82** · 🆕
 - [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – EY – Bratislava · remote · **80** · 🆕
 - [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Lenovo – Bratislava · **76** · 🆕
 - [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Volga Partners – Slovakia · remote · **84** · 🆕

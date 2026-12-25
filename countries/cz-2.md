@@ -1,10 +1,23 @@
 # Czechia – Csehország
 
-7,602 open jobs · 4,438 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
+7,605 open jobs · 4,441 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## Ildrit Bajrami (1)
+
+Haszno Score: **54**/100
+
+- [pracovník/pracovnice pro přípravu rychlého občerstvení](https://haszno.com/hu/allasok/kulso/561046) – Hodonín · **54**
+
+## ILGO Trade s.r.o. (2)
+
+Haszno Score: **76**/100
+
+- [Manipulační technik/technička](https://haszno.com/hu/allasok/kulso/559092) – Olomouc · **76**
+- [Manipulační technik/technička](https://haszno.com/hu/allasok/kulso/559091) – Olomouc · **76**
 
 ## iLikeToMoveit s.r.o. (1)
 
@@ -2074,6 +2087,12 @@ Haszno Score: **68**/100
 Haszno Score: **62**/100
 
 - [Recepční](https://haszno.com/hu/allasok/kulso/560056) – Praha · **62**
+
+## Kinsta (1)
+
+Haszno Score: **80**/100
+
+- [Support Engineer - EMEA - FTC](https://haszno.com/hu/allasok/kulso/670057) – Czechia · remote · **80** · 🆕
 
 ## kitikate s.r.o. (1)
 
@@ -10380,16 +10399,3 @@ Haszno Score: **60**/100
 Haszno Score: **65**/100
 
 - [Praktická sestra nebo Všeobecná sestra](https://haszno.com/hu/allasok/kulso/562542) – Havířov · **65**
-
-## REDTRANS CZ s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Dispečer mezinárodní dopravy -Spediter (m/ž)](https://haszno.com/hu/allasok/kulso/560834) – Teplice · **62**
-
-## Refael Taragan Chech Republic s.r.o. (2)
-
-Haszno Score: **65**/100
-
-- [Kuchaři (kromě šéfkuchařů), pomocní kuchaři](https://haszno.com/hu/allasok/kulso/563139) – Praha · **65**
-- [Provozní manažer / Operations Manager – VIP Catering &amp; Kitchen Management - úvazek 0,5](https://haszno.com/hu/allasok/kulso/563138) – Praha · **65**

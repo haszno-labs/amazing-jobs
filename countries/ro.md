@@ -905,9 +905,9 @@ Haszno Score: **58**/100
 
 ## CONTAKT EXPRESS LOGISTIK S.A. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **56**/100
 
-- [CONSULTANT VANZARI GSM](https://haszno.com/hu/allasok/kulso/614078) – București · **59**
+- [CONSULTANT VANZARI GSM](https://haszno.com/hu/allasok/kulso/614078) – București · **56**
 
 ## Continental AG (1)
 

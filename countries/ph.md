@@ -1,11 +1,15 @@
 # Philippines – Fülöp-szigetek
 
-140 open jobs · 88 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+139 open jobs · 87 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Who Gives A Crap – Philippines · remote · **78** · 🆕
+- [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Fresh Prints – Philippines · remote · **80** · 🆕
+- [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Fresh Prints – Philippines · remote · **78** · 🆕
+- [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Fresh Prints – Philippines · remote · **80** · 🆕
 - [New Patient Specialist (Global Contractor)](https://haszno.com/hu/allasok/kulso/666381) – Simplex Health – Philippines · **70** · 🆕
 - [Senior Bookkeeper](https://haszno.com/hu/allasok/kulso/666387) – Keystone Bookkeepers – Philippines · **70** · 🆕
 - [Real Estate Dispositions Specialist](https://haszno.com/hu/allasok/kulso/666429) – LEVEL – Philippines · **70** · 🆕
@@ -61,13 +65,12 @@ Haszno Score: **70**/100
 
 - [Outbound Sales Rep (Cold Caller) - Work from Home](https://haszno.com/hu/allasok/kulso/598554) – Philippines · **70**
 
-## Binance (3)
+## Binance (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Growth &amp; Campaign Manager - SEA](https://haszno.com/hu/allasok/kulso/572979) – Philippines · remote · **82**
 - [Binance Accelerator Program - Social &amp; Content](https://haszno.com/hu/allasok/kulso/443396) – Philippines · remote · **75**
-- [Binance Accelerator Program - Global Affiliate BD](https://haszno.com/hu/allasok/kulso/435407) – Philippines · remote · **73**
 
 ## BioCatch (1)
 
@@ -131,14 +134,11 @@ Haszno Score: **65**/100
 
 - [Helpdesk Administrator](https://haszno.com/hu/allasok/kulso/456345) – Philippines · **65**
 
-## CrossCountry Consulting (4)
+## CrossCountry Consulting (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
 - [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – Philippines · remote · **78**
-- [Netsuite Functional Senior Consultant](https://haszno.com/hu/allasok/kulso/439183) – Philippines · remote · **73**
-- [Netsuite Support &amp; Optimization (PPS) Senior Consultant](https://haszno.com/hu/allasok/kulso/439181) – Philippines · remote · **71**
-- [Coupa Technical Integration Consultant](https://haszno.com/hu/allasok/kulso/439177) – Philippines · remote · **71**
 
 ## Cube Care (2)
 
@@ -211,10 +211,13 @@ Haszno Score: **73**/100
 - [Marketing Specialist](https://haszno.com/hu/allasok/kulso/491942) – Philippines · remote · **73**
 - [Website Developer and Designer](https://haszno.com/hu/allasok/kulso/491941) – Philippines · remote · **73**
 
-## Fresh Prints (2)
+## Fresh Prints (5)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
+- [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Philippines · remote · **80** · 🆕
+- [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Philippines · remote · **78** · 🆕
+- [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Philippines · remote · **80** · 🆕
 - [Accounts Payable Associate](https://haszno.com/hu/allasok/kulso/443403) – Philippines · remote · **75**
 - [Sourcing Analyst](https://haszno.com/hu/allasok/kulso/443399) – Philippines · remote · **73**
 
@@ -315,12 +318,6 @@ Haszno Score: **80**/100
 Haszno Score: **78**/100
 
 - [Rates and Availability Agent](https://haszno.com/hu/allasok/kulso/626974) – Philippines · **78**
-
-## Luxury Presence (1)
-
-Haszno Score: **73**/100
-
-- [Junior Media Specialist](https://haszno.com/hu/allasok/kulso/439174) – Philippines · remote · **73**
 
 ## Mirapath (1)
 
@@ -571,13 +568,14 @@ Haszno Score: **70**/100
 
 - [Client Services Representative - Philippines](https://haszno.com/hu/allasok/kulso/622362) – Philippines · **70**
 
-## Who Gives A Crap (3)
+## Who Gives A Crap (4)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/529704) – Philippines · **70**
-- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/520828) – Philippines · remote · **73**
-- [Payroll Coordinator (6 Months FTC)](https://haszno.com/hu/allasok/kulso/439145) – Philippines · remote · **69**
+- [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Philippines · remote · **78** · 🆕
+- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/529704) – Philippines · **72**
+- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/520828) – Philippines · remote · **75**
+- [Payroll Coordinator (6 Months FTC)](https://haszno.com/hu/allasok/kulso/439145) – Philippines · remote · **71**
 
 ## Winning Assistants (1)
 

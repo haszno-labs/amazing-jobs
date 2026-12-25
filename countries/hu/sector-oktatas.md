@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-83 open jobs · 64 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+78 open jobs · 61 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -228,12 +228,6 @@ Haszno Score: **73**/100
 - [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **80**
 - [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **65**
 
-## Kecskemeti Szakkepzesi Centrum (1)
-
-Haszno Score: **68**/100
-
-- [Matematikatanár](https://haszno.com/hu/allasok/kulso/450744) – Kunszentmiklos · **68**
-
 ## KESZTHELYI ÉLETFA ÓVODA ÉS BÖLCSŐDE (1)
 
 Haszno Score: **73**/100
@@ -259,12 +253,6 @@ Haszno Score: **71**/100
 
 - [Óvópedagógus](https://haszno.com/hu/allasok/kulso/601365) – Maganovoda · **73**
 - [Óvópedagógus](https://haszno.com/hu/allasok/kulso/572046) – Maganovoda · **68**
-
-## Kurt Alternativ Gimnazium (1)
-
-Haszno Score: **64**/100
-
-- [Angol nyelvtanár](https://haszno.com/hu/allasok/kulso/93695) – Budapest · **64**
 
 ## Laura Vicuna Romai Katolikus Ovoda (1)
 
@@ -347,12 +335,6 @@ Haszno Score: **83**/100
 
 - [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **83**
 
-## Semmelweis Egyetem Szak és Tovabbkepzesi Központ (1)
-
-Haszno Score: **68**/100
-
-- [Oktatásszervező (e-learning és digitális rendszerek)](https://haszno.com/hu/allasok/kulso/450746) – Budapest · **68**
-
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 
 Haszno Score: **81**/100
@@ -395,13 +377,11 @@ Haszno Score: **75**/100
 
 - [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598214) – Hungary · **75**
 
-## Uj Suli Alapitvanyi Altalanos (3)
+## Uj Suli Alapitvanyi Altalanos (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/572056) – Iskola · **78**
-- [Gyógypedagógust](https://haszno.com/hu/allasok/kulso/450756) – Iskola · **71**
-- [Digitális kultúra tanár/digitális kultúra műveltségterülettel rendelkező tanító](https://haszno.com/hu/allasok/kulso/450755) – Iskola · **71**
 
 ## Váci Tankerületi Központ (1)
 

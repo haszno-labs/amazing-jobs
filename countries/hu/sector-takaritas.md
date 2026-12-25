@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-52 open jobs · 39 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+49 open jobs · 37 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -125,12 +125,6 @@ Haszno Score: **53**/100
 
 - [Vagyonőr Miskolc Plaza](https://haszno.com/hu/allasok/kulso/471150) – Miskolc · **53**
 
-## Hp Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Ház takarító](https://haszno.com/hu/allasok/kulso/450760) – Budapest · **68**
-
 ## Hungarocontrol Zrt. (1)
 
 Haszno Score: **77**/100
@@ -193,13 +187,6 @@ Haszno Score: **76**/100
 Haszno Score: **85**/100
 
 - [takarító](https://haszno.com/hu/allasok/kulso/638749) – Nyergesújfalu · **85**
-
-## Obsitos Clean Team Kft. (2)
-
-Haszno Score: **71**/100
-
-- [Takarító](https://haszno.com/hu/allasok/kulso/450762) – Szolnok · **71**
-- [Takarító](https://haszno.com/hu/allasok/kulso/450761) – Szolnok · **71**
 
 ## Prohuman Zrt. (2)
 

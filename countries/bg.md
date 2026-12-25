@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,247 open jobs · 448 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
+1,246 open jobs · 448 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -403,12 +403,11 @@ Haszno Score: **65**/100
 
 - [Сервизен техник за поддръжка на модерни влакове](https://haszno.com/hu/allasok/kulso/547548) – София · **65**
 
-## Smartsheet (2)
+## Smartsheet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
 - [Manager, Engineering (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/516727) – Bulgaria · remote · **78**
-- [Sr. Technical Program Manager (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/388953) – Bulgaria · remote · **68**
 
 ## SportsDirect.com Bulgaria EOOD (1)
 

@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-26 open jobs · 18 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+25 open jobs · 17 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -73,12 +73,6 @@ Haszno Score: **75**/100
 Haszno Score: **84**/100
 
 - [Bolti dolgozó- Vecsés, Fő u. 244. (7,6,4 órás munkaidőben)](https://haszno.com/hu/allasok/kulso/644063) – Vecsés · **84**
-
-## Mads Marton Aron Iskolaszövetkezet (1)
-
-Haszno Score: **73**/100
-
-- [Gyorséttermi munkatárs - Vecsés, Market Central - Diákmunka](https://haszno.com/hu/allasok/kulso/450793) – Vecsés · **73**
 
 ## Menzies Aviation Hungary Kft. (1)
 

@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-177 open jobs · 122 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+174 open jobs · 120 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -387,13 +387,6 @@ Haszno Score: **83**/100
 
 - [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **83**
 
-## Mads Marton Aron Iskolaszövetkezet (2)
-
-Haszno Score: **73**/100
-
-- [Technical Customer Support Intern(German) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/450782) – Budapest · **73**
-- [Technical Customer Support gyakornok (német) - Eaton](https://haszno.com/hu/allasok/kulso/450781) – Budapest · **73**
-
 ## Magyar Posta Zrt. (2)
 
 Haszno Score: **80**/100
@@ -647,12 +640,6 @@ Haszno Score: **72**/100
 Haszno Score: **64**/100
 
 - [Customer Support Representative with Hungarian](https://haszno.com/hu/allasok/kulso/441724) – Hungary · remote · **64**
-
-## Schneider Autohaz Kft. (1)
-
-Haszno Score: **67**/100
-
-- [Vevőszolgálati vezető - Mazda, Volvo](https://haszno.com/hu/allasok/kulso/93727) – Pécs · **67**
 
 ## ShopFully (1)
 

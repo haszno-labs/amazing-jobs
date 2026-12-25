@@ -1,10 +1,30 @@
 # Sweden – Svédország
 
-10,903 open jobs · 2,423 companies · Haszno Score 77/100 · 🆕 69 new in 24 h
+10,928 open jobs · 2,430 companies · Haszno Score 77/100 · 🆕 93 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
+
+## Svenska Teknikingenjörer Sting AB (3)
+
+Haszno Score: **80**/100
+
+- [Beräkningsingenjör](https://haszno.com/hu/allasok/kulso/552227) – Trollhättan · **80**
+- [Senior PLC Programmerare](https://haszno.com/hu/allasok/kulso/552226) – Trollhättan · **80**
+- [Erfaren Elkraftskonstruktör](https://haszno.com/hu/allasok/kulso/552225) – Trollhättan · **80**
+
+## Svenska Trygghetslösningar AB (1)
+
+Haszno Score: **77**/100
+
+- [Inhouse Säljare till Malmö - Heltid](https://haszno.com/hu/allasok/kulso/541231) – Malmö · **77**
+
+## Sverige &amp; Co Handelsbolag (1)
+
+Haszno Score: **65**/100
+
+- [Lokalvård / Städare (B-körkort)](https://haszno.com/hu/allasok/kulso/574457) – Göteborg · **65**
 
 ## Sveriges Domstolar (16)
 
@@ -976,10 +996,12 @@ Haszno Score: **75**/100
 
 - [Kreativ marknadskommunikatör](https://haszno.com/hu/allasok/kulso/542487) – Finspång · **75**
 
-## Totalförsvarets Forskningsinstitut, Foi (28)
+## Totalförsvarets Forskningsinstitut, Foi (30)
 
 Haszno Score: **74**/100
 
+- [Forskare inom radarområdet](https://haszno.com/hu/allasok/kulso/670566) – Linköping · **74** · 🆕
+- [Tjänsteområdesansvarig Röd IT](https://haszno.com/hu/allasok/kulso/670565) – Stockholm · **74** · 🆕
 - [Programmerare för modellering, simulering och värdering](https://haszno.com/hu/allasok/kulso/633175) – Linköping · **74**
 - [Forskningsingenjör för modellering, simulering och värdering](https://haszno.com/hu/allasok/kulso/633174) – Linköping · **74**
 - [Disputerad forskare för modellering, simulering och värdering](https://haszno.com/hu/allasok/kulso/633173) – Linköping · **74**
@@ -1250,10 +1272,11 @@ Haszno Score: **72**/100
 - [Sommar- och extravikarier sökes till vår funktionshinderverksamhet](https://haszno.com/hu/allasok/kulso/606338) – Trosa · **72**
 - [Sommarjobba med oss i äldreomsorgen](https://haszno.com/hu/allasok/kulso/541850) – Trosa · **72**
 
-## Tryg (1)
+## Tryg (2)
 
 Haszno Score: **74**/100
 
+- [AI Engineer - Claims AI, Nordic AI Hub](https://haszno.com/hu/allasok/kulso/670531) – Malmo, Skåne County, Sweden · **74**
 - [AI Engineer - Claims AI, Nordic AI Hub](https://haszno.com/hu/allasok/kulso/610168) – Stockholm, Stockholm County, Sweden · **74**
 
 ## Trygg ekonomi och skuldsanering Sverige AB (1)
@@ -1359,10 +1382,11 @@ Haszno Score: **69**/100
 
 - [Gymnastiktränare med inriktning KvAG - heltid](https://haszno.com/hu/allasok/kulso/619809) – Uddevalla · **69**
 
-## Uddevalla kommun (14)
+## Uddevalla kommun (15)
 
 Haszno Score: **74**/100
 
+- [Leg. Fysioterapeut kommunal primärvård Uddevalla kommun](https://haszno.com/hu/allasok/kulso/670559) – Uddevalla · **74** · 🆕
 - [Engagerade undersköterskor sökes till äldreomsorgen](https://haszno.com/hu/allasok/kulso/639046) – Uddevalla · **74**
 - [Medicinskt ansvarig sjuksköterska till Uddevalla och Munkedal](https://haszno.com/hu/allasok/kulso/639007) – Uddevalla · **74**
 - [Undersköterska/stödassistent till Bemanningspoolen i Uddevalla kommun](https://haszno.com/hu/allasok/kulso/638985) – Uddevalla · **74**

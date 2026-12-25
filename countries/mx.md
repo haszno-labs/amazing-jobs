@@ -1,11 +1,13 @@
 # Mexico – Mexikó
 
-126 open jobs · 76 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+126 open jobs · 74 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Welo Global – Mexico · remote · **83** · 🆕
+- [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Dandy – Mexico · remote · **84** · 🆕
 - [Clinical Specialists - AI Note Evaluation \| Global LATAM Remote](https://haszno.com/hu/allasok/kulso/666359) – Volga Partners – Mexico · **77** · 🆕
 - [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Palmstreet – Mexico · remote · **82** · 🆕
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/661997) – Sweetcarolinatravels – Mexico · **75** · 🆕
@@ -136,10 +138,11 @@ Haszno Score: **75**/100
 
 - [SR Full Stack Engineer \| PHP/Laravel &amp; Vue.js \| English Required \| MEXICO only](https://haszno.com/hu/allasok/kulso/622413) – Mexico · **75**
 
-## Dandy (2)
+## Dandy (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
+- [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Mexico · remote · **84** · 🆕
 - [Customer Onboarding Operations Manager](https://haszno.com/hu/allasok/kulso/630843) – Mexico · remote · **80**
 - [Senior Manager, Customer Expansion](https://haszno.com/hu/allasok/kulso/491977) – Mexico · remote · **73**
 
@@ -154,12 +157,6 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Application Security Engineer](https://haszno.com/hu/allasok/kulso/525143) – Mexico · remote · **75**
-
-## Duolingo (1)
-
-Haszno Score: **71**/100
-
-- [Lead Strategic Engagement Manager, Mexico](https://haszno.com/hu/allasok/kulso/427163) – Mexico · remote · **71**
 
 ## DYOPATH (1)
 
@@ -264,9 +261,9 @@ Haszno Score: **68**/100
 
 ## Kinsta (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Support Engineer](https://haszno.com/hu/allasok/kulso/485006) – Mexico · remote · **71**
+- [Support Engineer](https://haszno.com/hu/allasok/kulso/485006) – Mexico · remote · **73**
 
 ## Lingaro (2)
 
@@ -298,12 +295,6 @@ Haszno Score: **73**/100
 - [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/551607) – Mexico · **72**
 - [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/504383) – Mexico · remote · **75**
 - [Sales Engineer Manager](https://haszno.com/hu/allasok/kulso/504381) – Mexico · remote · **73**
-
-## Nextiva (1)
-
-Haszno Score: **69**/100
-
-- [Junior Expansion Account Executive](https://haszno.com/hu/allasok/kulso/439171) – Mexico · remote · **69**
 
 ## Nixtla (1)
 
@@ -494,10 +485,11 @@ Haszno Score: **73**/100
 - [Virtual Assistant - Group Product Manager (Consumer Fintech)](https://haszno.com/hu/allasok/kulso/657456) – Mexico · **73** · 🆕
 - [Media Buyer (Lead Generation)](https://haszno.com/hu/allasok/kulso/657455) – Mexico · **73** · 🆕
 
-## Welo Global (5)
+## Welo Global (6)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Mexico · remote · **83** · 🆕
 - [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **81**
 - [AIS Operations Specialist](https://haszno.com/hu/allasok/kulso/508683) – Mexico · remote · **80**
 - [Hydrus - Voice Contributor - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/500319) – Mexico · remote · **74**

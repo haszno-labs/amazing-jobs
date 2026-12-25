@@ -1,11 +1,16 @@
 # Luxembourg – Luxemburg
 
-155 open jobs · 15 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+160 open jobs · 15 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Cactus – Luxemburg · **74** · 🆕
+- [Stagiaire - Energy Monitoring et Performance énergétique…](https://haszno.com/hu/allasok/kulso/670662) – Post Luxembourg – Luxemburg · **74** · 🆕
+- [VP Finance, New Space Programs](https://haszno.com/hu/allasok/kulso/670664) – SES Satellites – Luxemburg · **74** · 🆕
+- [Flight Dynamics Engineer, IRIS2](https://haszno.com/hu/allasok/kulso/670694) – SES Satellites – Luxemburg · **74** · 🆕
+- [Head Of Advanced Robotics](https://haszno.com/hu/allasok/kulso/670695) – R3 Robotics – Luxemburg · **74** · 🆕
 - [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/662723) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662724) – ClimateCamp – Luxemburg · **78** · 🆕
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/662725) – ClimateCamp – Luxemburg · **78** · 🆕
@@ -65,10 +70,11 @@ Haszno Score: **79**/100
 - [STAGE - Regulatory Reporting Officer M/F H/F](https://haszno.com/hu/allasok/kulso/556131) – Luxemburg · **80**
 - [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – Luxemburg · **86**
 
-## Cactus (8)
+## Cactus (9)
 
 Haszno Score: **70**/100
 
+- [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Luxemburg · **74** · 🆕
 - [Vendeur(euse) en boucherie (M/F) \@Cactus SA](https://haszno.com/hu/allasok/kulso/620200) – Luxemburg · **67**
 - [Project Manager RSE (m/f)](https://haszno.com/hu/allasok/kulso/618010) – Luxemburg · **69**
 - [Magasinier Service Technique (H/F)](https://haszno.com/hu/allasok/kulso/549081) – Luxemburg · **70**
@@ -149,21 +155,23 @@ Haszno Score: **70**/100
 - [Infirmier en pédiatrie (M/F/D)](https://haszno.com/hu/allasok/kulso/549459) – Luxemburg · **70**
 - [Médecins spécialistes en gériatrie](https://haszno.com/hu/allasok/kulso/549458) – Luxemburg · **70**
 
-## Post Luxembourg (5)
+## Post Luxembourg (6)
 
 Haszno Score: **72**/100
 
+- [Stagiaire - Energy Monitoring et Performance énergétique…](https://haszno.com/hu/allasok/kulso/670662) – Luxemburg · **74** · 🆕
 - [Coordinateur Maintenance Bâtiment](https://haszno.com/hu/allasok/kulso/622088) – Luxemburg · **69**
 - [Personal Data Protection Specialist](https://haszno.com/hu/allasok/kulso/610968) – Luxemburg · **74**
 - [DevOps - Network &amp; Voice](https://haszno.com/hu/allasok/kulso/557587) – Luxemburg · **72**
 - [DEEP - SOC Analyst L1](https://haszno.com/hu/allasok/kulso/545684) – Luxemburg · **72**
 - [DEEP - Consultant GRC](https://haszno.com/hu/allasok/kulso/545683) – Luxemburg · **72**
 
-## R3 Robotics (1)
+## R3 Robotics (2)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
-- [Senior Robotics &amp; Software Engineer](https://haszno.com/hu/allasok/kulso/552601) – Luxemburg · **69**
+- [Head Of Advanced Robotics](https://haszno.com/hu/allasok/kulso/670695) – Luxemburg · **74** · 🆕
+- [Senior Robotics &amp; Software Engineer](https://haszno.com/hu/allasok/kulso/552601) – Luxemburg · **72**
 
 ## RMT Labs (25)
 
@@ -195,11 +203,13 @@ Haszno Score: **73**/100
 - [Security Architect](https://haszno.com/hu/allasok/kulso/554890) – Luxemburg · **74**
 - [Database Administrator (Oracle / PostgreSQL)](https://haszno.com/hu/allasok/kulso/554889) – Luxemburg · remote · **72**
 
-## SES Satellites (1)
+## SES Satellites (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior Specialist, Space Initiatives](https://haszno.com/hu/allasok/kulso/611063) – Luxemburg · **73**
+- [Flight Dynamics Engineer, IRIS2](https://haszno.com/hu/allasok/kulso/670694) – Luxemburg · **74** · 🆕
+- [VP Finance, New Space Programs](https://haszno.com/hu/allasok/kulso/670664) – Luxemburg · **74** · 🆕
+- [Senior Specialist, Space Initiatives](https://haszno.com/hu/allasok/kulso/611063) – Luxemburg · **76**
 
 ## Skillbourg (18)
 

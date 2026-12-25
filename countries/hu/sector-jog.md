@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-68 open jobs · 59 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+66 open jobs · 58 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -44,12 +44,11 @@ Haszno Score: **70**/100
 
 - [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **70**
 
-## Beck And Partners Kft. (2)
+## Beck And Partners Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **78**/100
 
 - [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/475811) – Debrecen · **78**
-- [JOGI TANÁCSADÓ](https://haszno.com/hu/allasok/kulso/450721) – Hungary · **65**
 
 ## Bkk Zrt. (2)
 
@@ -239,12 +238,6 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **78**
-
-## Millenaris Nonprofit Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Közbeszerzési munkatárs](https://haszno.com/hu/allasok/kulso/72663) – Budapest · **64**
 
 ## Mol Nyrt. (1)
 

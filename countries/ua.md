@@ -1,11 +1,12 @@
 # Ukraine – Ukrajna
 
-24 open jobs · 19 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+25 open jobs · 19 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Technical Onboarding Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/670066) – Nextiva – Ukraine · remote · **84** · 🆕
 - [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Tieto – Kyiv, Kyiv City, Ukraine · **75** · 🆕
 
 ## Binance (2)
@@ -84,10 +85,11 @@ Haszno Score: **68**/100
 - [PR &amp; SMM Manager](https://haszno.com/hu/allasok/kulso/468921) – Ukraine · **68**
 - [Search Engine Optimization (SEO) Specialist](https://haszno.com/hu/allasok/kulso/464595) – Ukraine · **68**
 
-## Nextiva (2)
+## Nextiva (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
+- [Technical Onboarding Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/670066) – Ukraine · remote · **84** · 🆕
 - [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Ukraine · remote · **80**
 - [Customer Support Representative (Night Shift)](https://haszno.com/hu/allasok/kulso/422671) – Ukraine · remote · **73**
 

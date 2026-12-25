@@ -1,11 +1,13 @@
 # Canada – Kanada
 
-331 open jobs · 186 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
+330 open jobs · 186 companies · Haszno Score 74/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/670535) – Zurich Canada – Toronto, Ontario, Canada · **78** · 🆕
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/670534) – Zurich Canada – Waterloo, Ontario, Canada · **78** · 🆕
 - [Altra\: Sales Coordinator (Canada)](https://haszno.com/hu/allasok/kulso/666376) – Altra – Canada · **70** · 🆕
 - [Power BI Architect](https://haszno.com/hu/allasok/kulso/666468) – Tiger Analytics – Canada · **70** · 🆕
 - [Governance &amp; Executive Operations Coordinator](https://haszno.com/hu/allasok/kulso/666495) – Draganfly Innovations, Inc. – Canada · **78** · 🆕
@@ -353,13 +355,6 @@ Haszno Score: **72**/100
 - [Sr Product Manager](https://haszno.com/hu/allasok/kulso/538135) – Canada · **72**
 - [Data Product Analyst](https://haszno.com/hu/allasok/kulso/538133) – Canada · **72**
 
-## ExtraHop (2)
-
-Haszno Score: **75**/100
-
-- [Regional Sales Manager \| Canada](https://haszno.com/hu/allasok/kulso/435420) – Canada · remote · **75**
-- [Principal Sales Engineer \| Canada](https://haszno.com/hu/allasok/kulso/435417) – Canada · remote · **75**
-
 ## ExtraHop Networks (1)
 
 Haszno Score: **68**/100
@@ -409,10 +404,10 @@ Haszno Score: **80**/100
 
 ## Fortrea (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Project Manager Drug Safety-Medical device &amp; IVD; Remote Canada](https://haszno.com/hu/allasok/kulso/609595) – Canada · **77**
-- [CRA Line Manager, Full-Service](https://haszno.com/hu/allasok/kulso/468912) – Canada · **70**
+- [Project Manager Drug Safety-Medical device &amp; IVD; Remote Canada](https://haszno.com/hu/allasok/kulso/609595) – Canada · **80**
+- [CRA Line Manager, Full-Service](https://haszno.com/hu/allasok/kulso/468912) – Canada · **73**
 
 ## Fragomen (1)
 
@@ -1067,12 +1062,11 @@ Haszno Score: **83**/100
 
 - [Spécialiste en recrutement de patients Sr. - poste à distance - Contrat de 12 mo](https://haszno.com/hu/allasok/kulso/569116) – Canada · **83**
 
-## Tailscale (2)
+## Tailscale (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/643389) – Canada · **77**
-- [Commercial Legal Counsel](https://haszno.com/hu/allasok/kulso/435401) – Canada · remote · **73**
 
 ## Tata Consultancy Services (1)
 
@@ -1234,9 +1228,9 @@ Haszno Score: **73**/100
 
 ## Who Gives A Crap (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Marketing and Commercial Specialist (Canada)](https://haszno.com/hu/allasok/kulso/439138) – Canada · remote · **73**
+- [Marketing and Commercial Specialist (Canada)](https://haszno.com/hu/allasok/kulso/439138) – Canada · remote · **75**
 
 ## Wilfrid Laurier University (1)
 
@@ -1283,6 +1277,13 @@ Haszno Score: **71**/100
 Haszno Score: **77**/100
 
 - [Enterprise Architect (Pre-Sales)](https://haszno.com/hu/allasok/kulso/500323) – Canada · remote · **77**
+
+## Zurich Canada (2)
+
+Haszno Score: **78**/100
+
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/670535) – Toronto, Ontario, Canada · **78** · 🆕
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/670534) – Waterloo, Ontario, Canada · **78** · 🆕
 
 ## Zscaler (3)
 

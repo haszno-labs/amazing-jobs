@@ -1,14 +1,16 @@
 # Italy – Olaszország
 
-4,163 open jobs · 1,085 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
+4,164 open jobs · 1,086 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Addetto mensa](https://haszno.com/hu/allasok/kulso/670537) – Iziwork SpA – San Mauro Pascoli (FC) · **76** · 🆕
 - [Copy of Insegnante per lezioni private di Pianoforte e Solfeggio](https://haszno.com/hu/allasok/kulso/666443) – LeTueLezioni – Italy · **77** · 🆕
+- [Senior Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/670074) – Veeam Software – Italy · remote · **80** · 🆕
 - [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Dedalus – Italy · **73** · 🆕
 - [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – It's Prodigy – Italy · **60** · 🆕
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/661243) – ShopFully – Italy · remote · **76** · 🆕
@@ -1937,12 +1939,11 @@ Haszno Score: **74**/100
 - [Culligan cerca nuovo personale a Verona](https://haszno.com/hu/allasok/kulso/618947) – Verona Provincia · **70**
 - [Strategic Project Manager](https://haszno.com/hu/allasok/kulso/618946) – Bologna Provincia · **76**
 
-## Dandy (2)
+## Dandy (1)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Commercial Account Executive SMB](https://haszno.com/hu/allasok/kulso/484799) – Italy · remote · **75**
-- [Account Executive (ENT) - Italy](https://haszno.com/hu/allasok/kulso/388951) – Italy · remote · **72**
 
 ## Datadog (2)
 
@@ -4214,10 +4215,11 @@ Haszno Score: **60**/100
 
 - [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – Italy · **60** · 🆕
 
-## Iziwork SpA (45)
+## Iziwork SpA (46)
 
 Haszno Score: **75**/100
 
+- [Addetto mensa](https://haszno.com/hu/allasok/kulso/670537) – San Mauro Pascoli (FC) · **76** · 🆕
 - [Addetto allo stampaggio](https://haszno.com/hu/allasok/kulso/659343) – Castelli Calepio (BG) · **74**
 - [Operaio di Produzione](https://haszno.com/hu/allasok/kulso/659342) – Castelli Calepio (BG) · **74**
 - [Operaio di produzione](https://haszno.com/hu/allasok/kulso/650894) – Montelabbate (PU) · **76**

@@ -1,17 +1,22 @@
 # Australia – Ausztrália
 
-70 open jobs · 54 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+70 open jobs · 56 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – CAI – Australia · remote · **78** · 🆕
+- [Territory Manager (Taroom)](https://haszno.com/hu/allasok/kulso/670303) – Halter – Australia · remote · **76** · 🆕
+- [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Halter – Australia · remote · **76** · 🆕
+- [National Business Development Manager - Fire &amp; Life Safety products (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/670306) – Ajax Systems – Australia · remote · **82** · 🆕
+- [Sales Manager, APAC](https://haszno.com/hu/allasok/kulso/670308) – Zone &amp;\#038; Co – Australia · remote · **74** · 🆕
 - [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Spill – Australia · **70** · 🆕
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/665894) – Dropbox – Australia · remote · **80** · 🆕
 - [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – IAG – Brisbane, Queensland, Australia · remote · **75** · 🆕
 - [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Grondia (CampOne GmbH) – Australia · **81** · 🆕
 - [Technical Sales Specialist](https://haszno.com/hu/allasok/kulso/657425) – Anton Paar USA – Australia · **70** · 🆕
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/661500) – Kinsta – Australia · remote · **80** · 🆕
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/661500) – Kinsta – Australia · remote · **82** · 🆕
 
 ## Actian (1)
 
@@ -30,6 +35,12 @@ Haszno Score: **69**/100
 Haszno Score: **70**/100
 
 - [Customer Success Advisor](https://haszno.com/hu/allasok/kulso/637990) – Australia · **70**
+
+## Ajax Systems (1)
+
+Haszno Score: **82**/100
+
+- [National Business Development Manager - Fire &amp; Life Safety products (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/670306) – Australia · remote · **82** · 🆕
 
 ## Alimentiv (1)
 
@@ -75,6 +86,12 @@ Haszno Score: **73**/100
 
 - [Account Manager, Scale](https://haszno.com/hu/allasok/kulso/572975) – Australia · remote · **73**
 
+## CAI (1)
+
+Haszno Score: **78**/100
+
+- [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – Australia · remote · **78** · 🆕
+
 ## Capgemini Technology Services (1)
 
 Haszno Score: **70**/100
@@ -87,31 +104,17 @@ Haszno Score: **56**/100
 
 - [Automation and AI Engineer](https://haszno.com/hu/allasok/kulso/522967) – Australia · **56**
 
-## ClickUp (1)
-
-Haszno Score: **73**/100
-
-- [Strategic Solutions Engineer](https://haszno.com/hu/allasok/kulso/435414) – Australia · remote · **73**
-
 ## CMAC Group UK Limited (1)
 
 Haszno Score: **73**/100
 
 - [Strategic Partnerships Manager](https://haszno.com/hu/allasok/kulso/464700) – Australia · **73**
 
-## Collibra (2)
+## Collibra (1)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **72**
-- [Senior Customer Support Engineer](https://haszno.com/hu/allasok/kulso/435415) – Australia · remote · **73**
-
-## Cresta (2)
-
-Haszno Score: **74**/100
-
-- [Senior Forward Deployed Engineer (AI Agent)](https://haszno.com/hu/allasok/kulso/435412) – Australia · remote · **73**
-- [Strategic Sales Director, Australia](https://haszno.com/hu/allasok/kulso/435411) – Australia · remote · **75**
 
 ## Datacom (3)
 
@@ -190,6 +193,13 @@ Haszno Score: **81**/100
 
 - [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Australia · **81** · 🆕
 
+## Halter (2)
+
+Haszno Score: **76**/100
+
+- [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Australia · remote · **76** · 🆕
+- [Territory Manager (Taroom)](https://haszno.com/hu/allasok/kulso/670303) – Australia · remote · **76** · 🆕
+
 ## Humanforce (1)
 
 Haszno Score: **69**/100
@@ -228,10 +238,10 @@ Haszno Score: **67**/100
 
 ## Kinsta (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/661500) – Australia · remote · **80** · 🆕
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **70**
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/661500) – Australia · remote · **82** · 🆕
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **72**
 
 ## LINC Education (2)
 
@@ -334,18 +344,23 @@ Haszno Score: **65**/100
 
 - [Salesforce Solution Architect (BAU &amp; Enhancements)](https://haszno.com/hu/allasok/kulso/456267) – Australia · **65**
 
-## UpGuard (2)
+## UpGuard (1)
 
 Haszno Score: **73**/100
 
 - [IT Operations Analyst](https://haszno.com/hu/allasok/kulso/476838) – Australia · remote · **73**
-- [Staff Security Engineer (Product &amp; Cloud)](https://haszno.com/hu/allasok/kulso/439176) – Australia · remote · **73**
 
 ## WorkWave (1)
 
 Haszno Score: **78**/100
 
 - [Implementation Specialist](https://haszno.com/hu/allasok/kulso/520866) – Australia · remote · **78**
+
+## Zone &amp;\#038; Co (1)
+
+Haszno Score: **74**/100
+
+- [Sales Manager, APAC](https://haszno.com/hu/allasok/kulso/670308) – Australia · remote · **74** · 🆕
 
 ## Zscaler (1)
 

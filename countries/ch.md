@@ -1,13 +1,22 @@
 # Switzerland – Svájc
 
-226 open jobs · 30 companies · Haszno Score 72/100
+230 open jobs · 29 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## ABB (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+
+- [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Nestlé – Elvetia · **76** · 🆕
+- [Coffee Machine Innovation Intern](https://haszno.com/hu/allasok/kulso/670613) – Nestlé – Elvetia · **76** · 🆕
+- [Head Chef – Restaurant Panorama (m/w/d), 100%](https://haszno.com/hu/allasok/kulso/670614) – Roche – Elvetia · **74** · 🆕
+- [Projektleiter\:in Bauherrenvertretung Technische Anlagen](https://haszno.com/hu/allasok/kulso/670615) – SBB CFF FFS – Elvetia · **74** · 🆕
+- [Logistikmitarbeiter\:in Warenausgang w/m/d (80-100%)](https://haszno.com/hu/allasok/kulso/670616) – ABB – Elvetia · **76** · 🆕
+
+## ABB (21)
 
 Haszno Score: **76**/100
 
+- [Logistikmitarbeiter\:in Warenausgang w/m/d (80-100%)](https://haszno.com/hu/allasok/kulso/670616) – Elvetia · **76** · 🆕
 - [Global Engineering Process &amp; Traceability Management Lead…](https://haszno.com/hu/allasok/kulso/633526) – Elvetia · **82**
 - [Quality Technician (80-100%) f/m/d](https://haszno.com/hu/allasok/kulso/633525) – Elvetia · **78**
 - [(80 -100%) IS Application &amp; Tools Lead](https://haszno.com/hu/allasok/kulso/622084) – Elvetia · **71**
@@ -105,16 +114,12 @@ Haszno Score: **76**/100
 
 - [Compliance Officer / MLRO Switzerland &amp; Liechtenstein](https://haszno.com/hu/allasok/kulso/438907) – Switzerland · remote · **76**
 
-## Nemensis AG (1)
-
-Haszno Score: **60**/100
-
-- [Process Engineer Cleaning Validation](https://haszno.com/hu/allasok/kulso/450644) – Switzerland · **60**
-
-## Nestlé (33)
+## Nestlé (35)
 
 Haszno Score: **72**/100
 
+- [Coffee Machine Innovation Intern](https://haszno.com/hu/allasok/kulso/670613) – Elvetia · **76** · 🆕
+- [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Elvetia · **76** · 🆕
 - [NBS Senior Project Manager](https://haszno.com/hu/allasok/kulso/622075) – Elvetia · **69**
 - [R&amp;D Innovation Partnerships Lead](https://haszno.com/hu/allasok/kulso/622074) – Elvetia · **69**
 - [Technicien-ne Facilities &amp; Maintenance Infrastructures](https://haszno.com/hu/allasok/kulso/622073) – Elvetia · **69**
@@ -155,10 +160,11 @@ Haszno Score: **73**/100
 
 - [Lead Product Quality Engineer &amp; Test Automation](https://haszno.com/hu/allasok/kulso/634238) – Lausanne, Vaud, Switzerland · **73**
 
-## Roche (65)
+## Roche (66)
 
 Haszno Score: **72**/100
 
+- [Head Chef – Restaurant Panorama (m/w/d), 100%](https://haszno.com/hu/allasok/kulso/670614) – Elvetia · **74** · 🆕
 - [Global Insights Solution Manager - Account Insights](https://haszno.com/hu/allasok/kulso/633522) – Elvetia · **76**
 - [Congresses &amp; Events Manager](https://haszno.com/hu/allasok/kulso/633444) – Elvetia · **74**
 - [Global Strategic Insights Manager — Diagnostics Division](https://haszno.com/hu/allasok/kulso/633443) – Elvetia · **74**
@@ -225,10 +231,11 @@ Haszno Score: **72**/100
 - [Internship - Downstream process development for…](https://haszno.com/hu/allasok/kulso/545290) – Elvetia · **72**
 - [Research Intern - AAV engineering (Basel, 9-12 month)](https://haszno.com/hu/allasok/kulso/545289) – Elvetia · **72**
 
-## SBB CFF FFS (50)
+## SBB CFF FFS (51)
 
 Haszno Score: **71**/100
 
+- [Projektleiter\:in Bauherrenvertretung Technische Anlagen](https://haszno.com/hu/allasok/kulso/670615) – Elvetia · **74** · 🆕
 - [Teamleiter\:in Instandhaltung Anlagen](https://haszno.com/hu/allasok/kulso/633524) – Elvetia · **74**
 - [IAM Plattform Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/633523) – Elvetia · **74**
 - [Lokführer\:in Rangier Kat. A40](https://haszno.com/hu/allasok/kulso/622082) – Elvetia · **69**

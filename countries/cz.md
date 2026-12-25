@@ -1,14 +1,17 @@
 # Czechia – Csehország
 
-7,602 open jobs · 4,438 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
+7,605 open jobs · 4,441 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Support Engineer - EMEA - FTC](https://haszno.com/hu/allasok/kulso/670057) – Kinsta – Czechia · remote · **80** · 🆕
+- [Product Director](https://haszno.com/hu/allasok/kulso/670072) – Zone &amp;\#038; Co – Czechia · remote · **76** · 🆕
 - [Senior Data Analyst - Brno, Czech Republic - Remote](https://haszno.com/hu/allasok/kulso/666420) – 200510503Z Thermo Fisher Scientific Pte. Ltd. – Czechia · **85** · 🆕
+- [MuleSoft Development Engineer](https://haszno.com/hu/allasok/kulso/670078) – Veeam Software – Czechia · remote · **82** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -10678,16 +10681,3 @@ Haszno Score: **65**/100
 Haszno Score: **50**/100
 
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/564521) – Praha · **50**
-
-## Ildrit Bajrami (1)
-
-Haszno Score: **54**/100
-
-- [pracovník/pracovnice pro přípravu rychlého občerstvení](https://haszno.com/hu/allasok/kulso/561046) – Hodonín · **54**
-
-## ILGO Trade s.r.o. (2)
-
-Haszno Score: **76**/100
-
-- [Manipulační technik/technička](https://haszno.com/hu/allasok/kulso/559092) – Olomouc · **76**
-- [Manipulační technik/technička](https://haszno.com/hu/allasok/kulso/559091) – Olomouc · **76**

@@ -1,10 +1,23 @@
 # Czechia – Csehország
 
-7,602 open jobs · 4,438 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
+7,605 open jobs · 4,441 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## REDTRANS CZ s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Dispečer mezinárodní dopravy -Spediter (m/ž)](https://haszno.com/hu/allasok/kulso/560834) – Teplice · **62**
+
+## Refael Taragan Chech Republic s.r.o. (2)
+
+Haszno Score: **65**/100
+
+- [Kuchaři (kromě šéfkuchařů), pomocní kuchaři](https://haszno.com/hu/allasok/kulso/563139) – Praha · **65**
+- [Provozní manažer / Operations Manager – VIP Catering &amp; Kitchen Management - úvazek 0,5](https://haszno.com/hu/allasok/kulso/563138) – Praha · **65**
 
 ## Regatta build s.r.o. (2)
 
@@ -5870,6 +5883,12 @@ Haszno Score: **57**/100
 
 - [OBSLUHA RYCHLÉHO OBČERSTVENÍ (m/ž)](https://haszno.com/hu/allasok/kulso/558466) – Nový Bydžov · **57**
 
+## Veeam Software (1)
+
+Haszno Score: **82**/100
+
+- [MuleSoft Development Engineer](https://haszno.com/hu/allasok/kulso/670078) – Czechia · remote · **82** · 🆕
+
 ## VEED STAV s.r.o. (1)
 
 Haszno Score: **58**/100
@@ -8666,6 +8685,12 @@ Haszno Score: **68**/100
 - [Pizzař/ka - Uničov](https://haszno.com/hu/allasok/kulso/562877) – Uničov · **67**
 - [Pizzař/pizzařka - Lanškroun](https://haszno.com/hu/allasok/kulso/562138) – Lanškroun · **67**
 - [Pracovník/pracovnice pro rozvoz pizzy - Lanškroun](https://haszno.com/hu/allasok/kulso/562137) – Lanškroun · **70**
+
+## Zone &amp;\#038; Co (1)
+
+Haszno Score: **76**/100
+
+- [Product Director](https://haszno.com/hu/allasok/kulso/670072) – Czechia · remote · **76** · 🆕
 
 ## ZOPOS a.s. (1)
 

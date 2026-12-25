@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-110 open jobs · 72 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+109 open jobs · 71 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -158,12 +158,6 @@ Haszno Score: **79**/100
 
 - [Planning manager](https://haszno.com/hu/allasok/kulso/459132) – Debrecen · **81**
 - [Teamkoordinátor](https://haszno.com/hu/allasok/kulso/442331) – Debrecen · **76**
-
-## Dr Kiss Miklos Ugyvedi Iroda (1)
-
-Haszno Score: **68**/100
-
-- [Adminisztrátor](https://haszno.com/hu/allasok/kulso/442335) – Debrecen · **68**
 
 ## Dr Laurik Laszlo Miklos Vegrehajtoi Irodaja (1)
 

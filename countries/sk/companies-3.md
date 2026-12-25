@@ -3750,6 +3750,12 @@ Haszno Score: **64**/100
 
 - [Hlavný kuchár s vášňou pre gastronomiu - Pridajte sa k nášmu tímu a vytvárajte nezabudnuteľné jedlá!](https://haszno.com/hu/allasok/kulso/587953) – Chata Tále - Dom Horskej služby, Horná Lehota-Tále · **64**
 
+## Pastri Slovakia s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Cukrár / Cukrárka](https://haszno.com/hu/allasok/kulso/670541) – Hlavná, Košice · **69**
+
 ## PATTY SKI s.r.o. (1)
 
 Haszno Score: **75**/100

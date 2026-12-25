@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-359 open jobs · 249 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+348 open jobs · 241 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -338,12 +338,6 @@ Haszno Score: **78**/100
 
 - [HR Generalista (Nyírbátor)](https://haszno.com/hu/allasok/kulso/659301) – Nyírbátor · **78**
 
-## Dr Kiss Miklos Ugyvedi Iroda (1)
-
-Haszno Score: **68**/100
-
-- [Adminisztrátor](https://haszno.com/hu/allasok/kulso/442335) – Debrecen · **68**
-
 ## Dr Laurik Laszlo Miklos Vegrehajtoi Irodaja (1)
 
 Haszno Score: **70**/100
@@ -563,9 +557,9 @@ Haszno Score: **70**/100
 
 ## Gyöngyfüzér Szociális Szolgáltató Központ (1)
 
-Haszno Score: **52**/100
+Haszno Score: **47**/100
 
-- [Adminisztrátor](https://haszno.com/hu/allasok/kulso/424544) – Hungary · **52**
+- [Adminisztrátor](https://haszno.com/hu/allasok/kulso/424544) – Hungary · **47**
 
 ## Haier Magyarország Hutogepgyarto Kft. (1)
 
@@ -716,12 +710,6 @@ Haszno Score: **76**/100
 
 - [Közműreferens](https://haszno.com/hu/allasok/kulso/475709) – Budapest · **76**
 
-## K H Bank Zrt. (1)
-
-Haszno Score: **69**/100
-
-- [szakmai gyakorlat - toborzó gyakornok](https://haszno.com/hu/allasok/kulso/93633) – Budapest · **69**
-
 ## Karancsaljai Közös Önkormányzati Hivatal (1)
 
 Haszno Score: **83**/100
@@ -733,12 +721,6 @@ Haszno Score: **83**/100
 Haszno Score: **76**/100
 
 - [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Dömös · **76**
-
-## Katolikus Karitasz Caritas Hungarica (1)
-
-Haszno Score: **56**/100
-
-- [HR munkatárs](https://haszno.com/hu/allasok/kulso/93641) – Budapest · **56**
 
 ## Kazincbarcikai Tankerületi Központ (1)
 
@@ -1029,12 +1011,6 @@ Haszno Score: **70**/100
 
 - [Beruházási főmunkatárs](https://haszno.com/hu/allasok/kulso/467566) – Hungary · **70**
 
-## Nagy Mercatus Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Titkársági munkatárs](https://haszno.com/hu/allasok/kulso/450613) – Budapest · **68**
-
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (3)
 
 Haszno Score: **82**/100
@@ -1067,12 +1043,6 @@ Haszno Score: **71**/100
 
 - [HR vezető](https://haszno.com/hu/allasok/kulso/499321) – Budapest · **71**
 
-## Nke Campus Xxi Nonprofit Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Jogi szakreferens](https://haszno.com/hu/allasok/kulso/450718) – Budapest · **71**
-
 ## Nof Nonprofit Kft. (1)
 
 Haszno Score: **81**/100
@@ -1090,12 +1060,6 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Gazdasági előadó](https://haszno.com/hu/allasok/kulso/571912) – Bolcsodek · **70**
-
-## Obudai Vagyonkezelo Nonprofit Zrt. (1)
-
-Haszno Score: **64**/100
-
-- [Jogi előadó](https://haszno.com/hu/allasok/kulso/72760) – Budapest · **64**
 
 ## Optesz Opus Zrt. (1)
 
@@ -1367,12 +1331,6 @@ Haszno Score: **77**/100
 
 - [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/575289) – Budapest · **77**
 
-## Tata Consultancy Services Limited Magyarországi Fioktelepe (1)
-
-Haszno Score: **67**/100
-
-- [Talent Sourcer Student](https://haszno.com/hu/allasok/kulso/72733) – Budapest · **67**
-
 ## Tedi Arukereskedelmi Kft. (1)
 
 Haszno Score: **83**/100
@@ -1433,30 +1391,21 @@ Haszno Score: **85**/100
 
 - [oktatási szakügyintéző](https://haszno.com/hu/allasok/kulso/644085) – Szekszárd · **85**
 
-## Transcom Hungary Kft. (2)
-
-Haszno Score: **59**/100
-
-- [Dutch Speaking Back Office Representative](https://haszno.com/hu/allasok/kulso/93731) – Hungary · **59**
-- [Portuguese Speaking Back Office Representative](https://haszno.com/hu/allasok/kulso/93730) – Hungary · **59**
-
 ## Tranzit Ker Zrt. (1)
 
 Haszno Score: **73**/100
 
 - [Munkaügyi, bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/248578) – Debrecen · **73**
 
-## Trenkwalder (7)
+## Trenkwalder (5)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
 - [Hr generalista (kontrolling fókusz)](https://haszno.com/hu/allasok/kulso/641818) – Jászfényszaru · **77**
 - [Toborzó Diák](https://haszno.com/hu/allasok/kulso/571990) – Hungary · **64**
 - [HR Service referens](https://haszno.com/hu/allasok/kulso/524149) – Zalaegerszeg · **72**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **72**
 - [Hr Manager](https://haszno.com/hu/allasok/kulso/490958) – Rétság · **70**
-- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450687) – Miskolc · **65**
-- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/450686) – Hungary · **57**
 
 ## TSIT Hungary Kft. (1)
 

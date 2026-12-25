@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-4,302 open jobs · 2,273 companies · Haszno Score 71/100 · 🆕 101 new in 24 h
+4,308 open jobs · 2,273 companies · Haszno Score 71/100 · 🆕 102 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -820,9 +820,9 @@ Haszno Score: **67**/100
 
 ## planetlabs (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Working Student, SpaceOps](https://haszno.com/hu/allasok/kulso/504655) – Berlin · **75**
+- [Working Student, SpaceOps](https://haszno.com/hu/allasok/kulso/504655) – Berlin · **73**
 
 ## Planned Parenthood (1)
 
@@ -1177,16 +1177,16 @@ Haszno Score: **65**/100
 
 ## Project Bay Workation Hotel UG (haftungsbeschränkt) (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Digitalisierungs-Lotse/-Lotsin (m/w/d)](https://haszno.com/hu/allasok/kulso/537825) – Lietzow · **86**
-- [Digital-Communitymanager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/504651) – Lietzow · **81**
+- [Digital-Communitymanager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/504651) – Lietzow · **79**
 
 ## Project Q (2)
 
 Haszno Score: **78**/100
 
-- [Project Manager - Maritime Situational Awareness (MSA) (d/f/m)](https://haszno.com/hu/allasok/kulso/657229) – Berlin-Mitte · **80** · 🆕
+- [Project Manager - Maritime Situational Awareness (MSA) (d/f/m)](https://haszno.com/hu/allasok/kulso/657229) – Berlin-Mitte · **80**
 - [Staff/Senior Software Engineer – Hydris Integrations (d/f/m)](https://haszno.com/hu/allasok/kulso/622238) – Berlin-Tegel · **76**
 
 ## Projectiva Holding (1)
@@ -2826,7 +2826,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Director of Customer Experience](https://haszno.com/hu/allasok/kulso/652624) – Costa Rica, Portugal, Spain, United Kingdom, United States · **80** · 🆕
+- [Director of Customer Experience](https://haszno.com/hu/allasok/kulso/652624) – Costa Rica, Portugal, Spain, United Kingdom, United States · **80**
 - [Senior/Principal Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/517234) – Serbia · **75**
 
 ## SmartestEnergy (1)
@@ -3811,10 +3811,12 @@ Haszno Score: **65**/100
 
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/529746) – Slovakia, United Kingdom · **65**
 
-## TenneT (52)
+## TenneT (54)
 
 Haszno Score: **64**/100
 
+- [Functional Application Manager (IT)](https://haszno.com/hu/allasok/kulso/670597) · **66** · 🆕
+- [Bedrijfsvoerder Elektrotechniek Ede](https://haszno.com/hu/allasok/kulso/670596) · **66** · 🆕
 - [Primair Engineer](https://haszno.com/hu/allasok/kulso/652379) · **66**
 - [Projectleider](https://haszno.com/hu/allasok/kulso/652359) · **66**
 - [Project Planner](https://haszno.com/hu/allasok/kulso/652332) · **66**
@@ -3879,7 +3881,7 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Chiplet Physical Design Engineer](https://haszno.com/hu/allasok/kulso/504798) – United States · **72**
-- [Field Application Engineer - AI Software &amp; Hardware](https://haszno.com/hu/allasok/kulso/504659) – Munich · **68**
+- [Field Application Engineer - AI Software &amp; Hardware](https://haszno.com/hu/allasok/kulso/504659) – Munich · **66**
 - [Mixed Signal IC Layout Engineer](https://haszno.com/hu/allasok/kulso/485552) – United States · **70**
 - [Director, IP Sales](https://haszno.com/hu/allasok/kulso/481358) – United States · **70**
 
@@ -4508,7 +4510,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Agentic Databricks Engineer – Data Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/657216) – Magdeburg, Saxony-Anhalt · **74** · 🆕
+- [Agentic Databricks Engineer – Data Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/657216) – Magdeburg, Saxony-Anhalt · **74**
 - [Databricks Resident Solutions Architect (m/f/\*)](https://haszno.com/hu/allasok/kulso/609319) – Magdeburg, Saxony-Anhalt · **78**
 - [Senior Databricks Consulting Engineer (m/f/\*)](https://haszno.com/hu/allasok/kulso/609318) – Magdeburg, Saxony-Anhalt · **78**
 - [Business Development &amp; Alliances Lead – Databricks, EMEA (m/w/\*)](https://haszno.com/hu/allasok/kulso/551314) – Magdeburg, Saxony-Anhalt · **78**

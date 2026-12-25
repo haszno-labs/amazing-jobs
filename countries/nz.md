@@ -1,6 +1,6 @@
 # New Zealand – Új-Zéland
 
-14 open jobs · 7 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+11 open jobs · 7 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,14 +31,11 @@ Haszno Score: **75**/100
 
 - [Telehealth Doctor - Preventative Healthcare NZ](https://haszno.com/hu/allasok/kulso/661989) – New Zealand · **75** · 🆕
 
-## Halter (4)
+## Halter (1)
 
-Haszno Score: **72**/100
+Haszno Score: **76**/100
 
 - [Corporate Sales Manager (Enterprise, NZ)](https://haszno.com/hu/allasok/kulso/573041) – New Zealand · remote · **76**
-- [Territory Manager (Manawatu-Whanganui)](https://haszno.com/hu/allasok/kulso/439182) – New Zealand · remote · **69**
-- [Territory Manager (Matamata-Taupō)](https://haszno.com/hu/allasok/kulso/439175) – New Zealand · remote · **69**
-- [Business Development Executive (Coastal Taranaki)](https://haszno.com/hu/allasok/kulso/435413) – New Zealand · remote · **75**
 
 ## HighlightTA (1)
 

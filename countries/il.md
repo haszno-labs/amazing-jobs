@@ -1,6 +1,6 @@
 # Israel – Izrael
 
-12 open jobs · 9 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+11 open jobs · 8 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,12 +17,6 @@ Haszno Score: **77**/100
 - [Senior C++ Developer - Remote](https://haszno.com/hu/allasok/kulso/573546) – Israel · **77**
 - [Senior Product Manager – Cloud Segmentation - Israel Remote](https://haszno.com/hu/allasok/kulso/573453) – Israel · **77**
 - [Senior Product Manager – Micro-Segmentation - Israel Remote](https://haszno.com/hu/allasok/kulso/573447) – Israel · **77**
-
-## GitLab (1)
-
-Haszno Score: **76**/100
-
-- [Solutions Architect - ISR](https://haszno.com/hu/allasok/kulso/427159) – Israel · remote · **76**
 
 ## Instacart (1)
 

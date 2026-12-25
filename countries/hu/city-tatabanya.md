@@ -1,6 +1,6 @@
 # Tatabánya · Hungary – Magyarország
 
-22 open jobs · 21 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+21 open jobs · 20 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -110,12 +110,6 @@ Haszno Score: **88**/100
 Haszno Score: **81**/100
 
 - [LAKOSSÁGI TANÁCSADÓ - TATABÁNYA](https://haszno.com/hu/allasok/kulso/426249) – Tatabánya · **81**
-
-## Rubix Magyarország Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Raktári csoporvezető - Insite](https://haszno.com/hu/allasok/kulso/178590) – Tatabánya · **65**
 
 ## Sinbon Hungary Kft. (1)
 

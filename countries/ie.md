@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-49 open jobs · 34 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+48 open jobs · 34 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,12 +83,11 @@ Haszno Score: **71**/100
 - [Dentist](https://haszno.com/hu/allasok/kulso/633473) – Knockacroghery, Castlebar, Co. Mayo, F23 RW70, Ireland · **71**
 - [Dentist](https://haszno.com/hu/allasok/kulso/632462) – Knockacroghery, Castlebar, Co. Mayo, F23 RW70, Ireland · **71**
 
-## Dropbox (2)
+## Dropbox (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Senior Client Platform Engineer, Endpoint Platform &amp; Automation](https://haszno.com/hu/allasok/kulso/524893) – Ireland · remote · **80**
-- [Global Collections Analyst Intern](https://haszno.com/hu/allasok/kulso/393219) – Ireland · remote · **75**
 
 ## Dun &amp; Bradstreet (1)
 
