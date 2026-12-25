@@ -1,13 +1,14 @@
 # Marketing · Hungary – Magyarország
 
-190 open jobs · 119 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+191 open jobs · 119 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Mintatermi bútor értékesítő és designer](https://haszno.com/hu/allasok/kulso/669354) – Komandor Lux Kereskedelmi és Szolgáltató Kft. – Hungary · **75** · 🆕
 - [Club Ambassador – Budapest, Hungary](https://haszno.com/hu/allasok/kulso/664475) – Chicago House Athletic Club – Budapest · **73** · 🆕
+- [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/677175) – CapsLock – Hungary · remote · **81** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -98,10 +99,11 @@ Haszno Score: **73**/100
 
 - [Visual Merchandiser (Keszthely, teljes munkaidő)](https://haszno.com/hu/allasok/kulso/491048) – Keszthely · **73**
 
-## CapsLock (1)
+## CapsLock (2)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/677175) – Hungary · remote · **81** · 🆕
 - [Creative Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/419608) – Hungary · remote · **79**
 
 ## Castrol (1)

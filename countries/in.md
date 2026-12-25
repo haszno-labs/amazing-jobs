@@ -1,10 +1,10 @@
 # India
 
-257 open jobs · 176 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
+257 open jobs · 176 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
 - [Account Manager - Strategic Sales](https://haszno.com/hu/allasok/kulso/675613) – BrowserStack – India · **75** · 🆕
 - [Quality Assurance and User Acceptance Testing Analyst](https://haszno.com/hu/allasok/kulso/675655) – Citibank (Switzerland) AG – India · **78** · 🆕
@@ -32,7 +32,6 @@
 - [Infrastructure Windows IT System Engineer](https://haszno.com/hu/allasok/kulso/662049) – Eurofins – India · **77** · 🆕
 - [HyperCare Consultant - Intune (India)](https://haszno.com/hu/allasok/kulso/662051) – CrucialLogics – India · **73** · 🆕
 - [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – Fortrea – India · **80** · 🆕
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659233) – LiveRamp – Serilingampalli, Telangana, India · **75** · 🆕
 
 ## 30 Sundays (1)
 
@@ -630,7 +629,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659233) – Serilingampalli, Telangana, India · **75** · 🆕
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659233) – Serilingampalli, Telangana, India · **75**
 
 ## Lux Decor Collection (1)
 

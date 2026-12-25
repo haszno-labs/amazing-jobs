@@ -5363,13 +5363,14 @@ Haszno Score: **76**/100
 
 - [Senior účtovník](https://haszno.com/hu/allasok/kulso/592610) – Tomášikova 64, Bratislava · **76**
 
-## Danfoss (5)
+## Danfoss (6)
 
 Haszno Score: **73**/100
 
+- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **78** · 🆕
 - [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **80**
 - [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **78**
-- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **80**
+- [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **75**
 - [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **65**
 - [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **63**
 
@@ -5647,8 +5648,8 @@ Haszno Score: **60**/100
 Haszno Score: **66**/100
 
 - [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/662174) – Bratislava · **78**
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **80** · 🆕
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **80** · 🆕
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **80**
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **80**
 - [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **66**
 - [(Junior) SAP HCM Payroll Consultant](https://haszno.com/hu/allasok/kulso/592199) – Bratislava · **61**
 - [Loyalty Program Senior Specialist](https://haszno.com/hu/allasok/kulso/592157) – Bratislava · **61**
@@ -5904,7 +5905,7 @@ Haszno Score: **79**/100
 - [Senior Process Manager for Credit Risk and Fraud management](https://haszno.com/hu/allasok/kulso/544825) – Košice · **82**
 - [AI SERVICES - Principal Python Engineer for Agentic AI /BA/](https://haszno.com/hu/allasok/kulso/544614) – Bratislava · **84**
 - [AI Product Manager – Intelligent Learning Experiences /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/539808) – Bratislava · **63**
-- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **76**
+- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **71**
 
 ## DeutschMann Internationale Spedition s.r.o. (1)
 
@@ -5991,9 +5992,9 @@ Haszno Score: **73**/100
 
 ## Diebold Nixdorf (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **71**
+- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **66**
 
 ## DIECÉZNA CHARITA NITRA (3)
 
@@ -6658,10 +6659,12 @@ Haszno Score: **74**/100
 
 - [Hľadáme obchodníka. Nie na chvíľu, ale na roky. Stredné Slovensko](https://haszno.com/hu/allasok/kulso/576460) – Banskobystrický kraj, Žilinský kraj, Trenčiansky kraj · **74**
 
-## DXC Technology (4)
+## DXC Technology (6)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
+- [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – Banská Bystrica · **80** · 🆕
+- [Project Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/677427) – Banská Bystrica · **80**
 - [SAP SOX Compliance Specialist](https://haszno.com/hu/allasok/kulso/596073) – Remote work · **69**
 - [Senior SAP Cyber Security Consultant](https://haszno.com/hu/allasok/kulso/596072) – Remote work · **67**
 - [Senior SAP (BW/BI) Analytics Consultant with German](https://haszno.com/hu/allasok/kulso/594242) – Remote work · **71**

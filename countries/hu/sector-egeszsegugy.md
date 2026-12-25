@@ -118,9 +118,9 @@ Haszno Score: **78**/100
 
 ## Carahr Ltd. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Healthcare Assistant](https://haszno.com/hu/allasok/kulso/157122) – Hungary · **62**
+- [Healthcare Assistant](https://haszno.com/hu/allasok/kulso/157122) – Hungary · **58**
 
 ## Cegledi Toldy Ferenc Kórház és Rendelointezet (2)
 
@@ -162,9 +162,9 @@ Haszno Score: **75**/100
 
 ## Cogstate (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **78**
+- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **80**
 
 ## Delirest Magyarország Kft. (1)
 
@@ -224,9 +224,9 @@ Haszno Score: **73**/100
 
 ## Fagron Magyarország Kft. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Patikalátogató](https://haszno.com/hu/allasok/kulso/157121) – Hungary · **62**
+- [Patikalátogató](https://haszno.com/hu/allasok/kulso/157121) – Hungary · **58**
 
 ## Fejer Megyei Katasztrofavedelmi Igazgatosag (1)
 
@@ -356,9 +356,9 @@ Haszno Score: **76**/100
 
 ## Kodano Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Optometrista - Győr](https://haszno.com/hu/allasok/kulso/507749) – Győr · **78**
+- [Optometrista - Győr](https://haszno.com/hu/allasok/kulso/507749) – Győr · **76**
 
 ## Koncz Medikids Kft. (1)
 
@@ -380,9 +380,9 @@ Haszno Score: **78**/100
 
 ## Krka Magyarország Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Orvoslátogató (Békés/Csongrád vármegyék)](https://haszno.com/hu/allasok/kulso/507751) – Csongrad · **68**
+- [Orvoslátogató (Békés/Csongrád vármegyék)](https://haszno.com/hu/allasok/kulso/507751) – Csongrad · **66**
 
 ## Lebenshilfe im Landkreis Verden e.V. (1)
 

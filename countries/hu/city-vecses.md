@@ -101,9 +101,9 @@ Haszno Score: **78**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **86**
+- [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **83**
 
 ## Trenkwalder (3)
 

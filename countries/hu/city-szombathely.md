@@ -104,9 +104,9 @@ Haszno Score: **76**/100
 
 ## Tdk Hungary Components Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/507635) – Szombathely · **83**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/507635) – Szombathely · **81**
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/491025) – Szombathely · **76**
 
 ## Vitra Factory Kft. (1)

@@ -1,13 +1,8 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-462 open jobs · 240 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+463 open jobs · 241 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Deloitte – Žilina · **80** · 🆕
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Deloitte – Košice · **80** · 🆕
 
 ## 1.day s.r.o. (3)
 
@@ -397,8 +392,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **74**/100
 
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **80** · 🆕
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **80** · 🆕
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **80**
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **80**
 - [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/576304) – Bratislava · **61**
 
 ## DER KURIER Slovakia, spol. s r.o. (1)
@@ -704,9 +699,9 @@ Haszno Score: **64**/100
 
 ## Inalfa Roof Systems Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior account manager](https://haszno.com/hu/allasok/kulso/586375) – Trnava Region · **69**
+- [Senior account manager](https://haszno.com/hu/allasok/kulso/586375) – Trnava Region · **64**
 
 ## Inalfa Roof Systems Slovakia, s.r.o. (1)
 
@@ -1611,6 +1606,12 @@ Haszno Score: **79**/100
 Haszno Score: **70**/100
 
 - [International Sales &amp; Business Development Manager (all genders)](https://haszno.com/hu/allasok/kulso/594605) – Remote work · **70**
+
+## Vertiv (1)
+
+Haszno Score: **76**/100
+
+- [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/677424) – Bratislava · **76**
 
 ## VERY GOODIES SK s. r. o. (1)
 

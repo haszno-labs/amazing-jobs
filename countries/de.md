@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,414 open jobs · 972 companies · Haszno Score 75/100 · 🆕 103 new in 24 h
+2,414 open jobs · 972 companies · Haszno Score 75/100 · 🆕 95 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (103)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (95)
 
 - [Senior Mobile Engineer iOS &amp; Android (m/f/d)](https://haszno.com/hu/allasok/kulso/675616) – Aktiia SA – Germany · **83** · 🆕
 - [Senior SAP Project Manager EWM / MM / WM, S/4HANA (m/f/d)](https://haszno.com/hu/allasok/kulso/675624) – Career Factory – Germany · **70** · 🆕
@@ -46,7 +46,7 @@
 - [(Junior) UX/UI Designer (m/w/d)](https://haszno.com/hu/allasok/kulso/670754) – ABRIO GmbH – Frankfurt, Hessen, Deutschland · **80** · 🆕
 - [Werkstudent UX/UI Design (m/w/d)](https://haszno.com/hu/allasok/kulso/670753) – ABRIO GmbH – Frankfurt, Hessen, Deutschland · **80** · 🆕
 - [Werkstudent (m/w/d)](https://haszno.com/hu/allasok/kulso/670755) – WerraEnergie GmbH – Bad Salzungen, Thüringen, Deutschland · **72** · 🆕
-- … 63 more, marked 🆕 in the company list (all parts)
+- … 55 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -513,7 +513,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **80**/100
 
-- [Senior Solutions Engineer - DACH](https://haszno.com/hu/allasok/kulso/665666) – Germany · remote · **80** · 🆕
+- [Senior Solutions Engineer - DACH](https://haszno.com/hu/allasok/kulso/665666) – Germany · remote · **80**
 - [Senior Solutions Engineer - DACH](https://haszno.com/hu/allasok/kulso/647670) – Remote-Germany · **80**
 
 ## Anaconda (1)
@@ -866,7 +866,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Product Marketing Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/661769) – Berlin · **78** · 🆕
+- [Product Marketing Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/661769) – Berlin · **78**
 
 ## Better Sell Online GmbH (2)
 
@@ -5509,12 +5509,12 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/661768) – Berlin · **80** · 🆕
-- [AI Transformation Lead](https://haszno.com/hu/allasok/kulso/661767) – Berlin · **78** · 🆕
-- [Senior AI Transformation Lead](https://haszno.com/hu/allasok/kulso/661766) – Berlin · **78** · 🆕
-- [Graduate Applied AI Engineer](https://haszno.com/hu/allasok/kulso/661765) – Berlin · **76** · 🆕
-- [Graduate AI Transformation Lead](https://haszno.com/hu/allasok/kulso/661764) – Berlin · **80** · 🆕
-- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/661763) – Berlin · **78** · 🆕
+- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/661768) – Berlin · **80**
+- [AI Transformation Lead](https://haszno.com/hu/allasok/kulso/661767) – Berlin · **78**
+- [Senior AI Transformation Lead](https://haszno.com/hu/allasok/kulso/661766) – Berlin · **78**
+- [Graduate Applied AI Engineer](https://haszno.com/hu/allasok/kulso/661765) – Berlin · **76**
+- [Graduate AI Transformation Lead](https://haszno.com/hu/allasok/kulso/661764) – Berlin · **80**
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/661763) – Berlin · **78**
 
 ## Return (1)
 
@@ -6873,9 +6873,9 @@ Haszno Score: **68**/100
 
 ## Vertiv (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Account Manager - Critical Infrastructure](https://haszno.com/hu/allasok/kulso/657555) – Germany · **73**
+- [Account Manager - Critical Infrastructure](https://haszno.com/hu/allasok/kulso/657555) – Germany · **75**
 
 ## Vesoma (2)
 

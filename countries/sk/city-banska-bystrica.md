@@ -1,11 +1,12 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-179 open jobs · 126 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+181 open jobs · 127 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – DXC Technology – Banská Bystrica · **80** · 🆕
 - [Technológ / technologička biotechnologickej výroby - príležitosť pre absolventov aj seniorov](https://haszno.com/hu/allasok/kulso/674245) – AuJob s.r.o., Personálna agentúra – Banská Bystrica · **82** · 🆕
 
 ## ACCOM Slovakia s.r.o. (1)
@@ -219,6 +220,13 @@ Haszno Score: **62**/100
 Haszno Score: **67**/100
 
 - [Vedúci servisný technik / technička – pravá ruka prevádzkového riaditeľa](https://haszno.com/hu/allasok/kulso/575030) – Banská Bystrica · **67**
+
+## DXC Technology (2)
+
+Haszno Score: **80**/100
+
+- [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – Banská Bystrica · **80** · 🆕
+- [Project Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/677427) – Banská Bystrica · **80**
 
 ## EMPIRIA Maráček s. r. o. (1)
 

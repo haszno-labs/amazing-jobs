@@ -1,14 +1,13 @@
 # Nyíregyháza · Hungary – Magyarország
 
-41 open jobs · 29 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+41 open jobs · 29 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyirsegviz Zrt. – Nyíregyháza · **81** · 🆕
 - [Kontroller](https://haszno.com/hu/allasok/kulso/669312) – Nyirsegviz Zrt. – Nyíregyháza · **81** · 🆕
-- [Szerviztechnikus / Gépszerelő](https://haszno.com/hu/allasok/kulso/660483) – Beck And Partners Kft. – Nyíregyháza · **85** · 🆕
 
 ## Aktual Bau Kft. (1)
 
@@ -26,7 +25,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **85**/100
 
-- [Szerviztechnikus / Gépszerelő](https://haszno.com/hu/allasok/kulso/660483) – Nyíregyháza · **85** · 🆕
+- [Szerviztechnikus / Gépszerelő](https://haszno.com/hu/allasok/kulso/660483) – Nyíregyháza · **85**
 
 ## Bonduelle (1)
 

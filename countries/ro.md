@@ -540,11 +540,11 @@ Haszno Score: **73**/100
 
 ## BANCA TRANSILVANIA SA (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Sef Agentie - Agentia Adjud](https://haszno.com/hu/allasok/kulso/617298) – Adjud · **75**
 - [Manager Relatii Clienti Microbusiness, Sucursala Bucuresti Vest](https://haszno.com/hu/allasok/kulso/616297) – București · **75**
-- [Asistent Manager Receptionist/a](https://haszno.com/hu/allasok/kulso/613907) – Cluj-Napoca · **78**
+- [Asistent Manager Receptionist/a](https://haszno.com/hu/allasok/kulso/613907) – Cluj-Napoca · **75**
 
 ## BARDI AUTO SRL (2)
 

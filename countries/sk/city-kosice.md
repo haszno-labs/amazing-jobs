@@ -1,12 +1,8 @@
 # Košice · Slovakia – Szlovákia
 
-512 open jobs · 244 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+513 open jobs · 245 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Deloitte – Košice · **80** · 🆕
 
 ## + AN CARGO s.r.o. (1)
 
@@ -375,7 +371,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **80** · 🆕
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **80**
 
 ## DENTAL CLINIC GOLD s.r.o. (1)
 
@@ -610,6 +606,12 @@ Haszno Score: **70**/100
 Haszno Score: **60**/100
 
 - [Čašník / Čašníčka](https://haszno.com/hu/allasok/kulso/609236) – Peppe's, Mäsiarska, Košice · **60**
+
+## GlobalLogic (1)
+
+Haszno Score: **75**/100
+
+- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **75**
 
 ## GOLDEN ROYAL Group, s.r.o. (2)
 

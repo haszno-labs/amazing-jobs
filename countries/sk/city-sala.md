@@ -112,10 +112,10 @@ Haszno Score: **77**/100
 
 ## Sala kommun (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Miljösamordnare till Bygg- och miljöenheten i Sala](https://haszno.com/hu/allasok/kulso/542270) – Sala · **67**
-- [Miljö- och hälsoskyddsinspektör med inriktning miljöskydd](https://haszno.com/hu/allasok/kulso/541955) – Sala · **69**
+- [Miljö- och hälsoskyddsinspektör med inriktning miljöskydd](https://haszno.com/hu/allasok/kulso/541955) – Sala · **67**
 
 ## Stredná odborná škola chovu koní a služieb - Lótenyésztési és Szolgáltatóipari Szakközépiskola, Štúrova 74, Šaľa (1)
 

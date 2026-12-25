@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-137 open jobs · 99 companies · Haszno Score 75/100
+138 open jobs · 100 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -584,6 +584,12 @@ Haszno Score: **81**/100
 
 - [Dispečer/ka kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/633480) – Budča · **82**
 - [Dispečer/ka kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/553887) – Prešovský kraj, Košický kraj · **80**
+
+## Vertiv (1)
+
+Haszno Score: **80**/100
+
+- [Procurement Program Manager PowerSkid](https://haszno.com/hu/allasok/kulso/677426) – Nové Mesto nad Váhom · **80**
 
 ## Vertiv Slovakia, a. s. (3)
 

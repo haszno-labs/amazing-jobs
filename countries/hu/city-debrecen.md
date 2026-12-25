@@ -1,15 +1,12 @@
 # Debrecen · Hungary – Magyarország
 
-110 open jobs · 72 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+110 open jobs · 72 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Trenkwalder – Debrecen · **77** · 🆕
-- [Kereskedelmi manager (Debrecen)](https://haszno.com/hu/allasok/kulso/660604) – Auchan Mh Magyarország Kft. – Debrecen · **83** · 🆕
-- [Diákmunka - Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/669248) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
-- [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
 
 ## ALDI (1)
 
@@ -27,7 +24,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **83**/100
 
-- [Kereskedelmi manager (Debrecen)](https://haszno.com/hu/allasok/kulso/660604) – Debrecen · **83** · 🆕
+- [Kereskedelmi manager (Debrecen)](https://haszno.com/hu/allasok/kulso/660604) – Debrecen · **83**
 
 ## Avand Invest Kft. (1)
 
@@ -192,9 +189,9 @@ Haszno Score: **78**/100
 
 ## Erste Bank Hungary Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Mikrovállalati tanácsadó - Debrecen](https://haszno.com/hu/allasok/kulso/392311) – Debrecen · **83**
+- [Mikrovállalati tanácsadó - Debrecen](https://haszno.com/hu/allasok/kulso/392311) – Debrecen · **80**
 
 ## Eve Power Hungary Kft. (3)
 
@@ -307,18 +304,18 @@ Haszno Score: **80**/100
 
 ## Mind-Diák Iskolaszövetkezet (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Autómosó diákmunkatárs](https://haszno.com/hu/allasok/kulso/564017) – Debrecen · **73**
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564004) – Debrecen · **75**
-- [Éjszakai árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/507634) – Debrecen · **80**
+- [Éjszakai árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/507634) – Debrecen · **78**
 
 ## MŰISZ Iskolaszövetkezet (6)
 
 Haszno Score: **84**/100
 
-- [Diákmunka - Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/669248) – Debrecen · **85** · 🆕
-- [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – Debrecen · **85** · 🆕
+- [Diákmunka - Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/669248) – Debrecen · **85**
+- [Diákmunka - Contract management intern](https://haszno.com/hu/allasok/kulso/660556) – Debrecen · **85**
 - [Diákmunka - Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/507701) – Debrecen · **78**
 - [Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/371033) – Debrecen · **87**
 - [Contract management intern](https://haszno.com/hu/allasok/kulso/371026) – Debrecen · **87**
@@ -412,9 +409,9 @@ Haszno Score: **78**/100
 
 ## Shoprenter Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/392314) – Debrecen · **78**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/392314) – Debrecen · **75**
 
 ## Smoking Acc International Kft. (1)
 

@@ -1,13 +1,12 @@
 # Pécs · Hungary – Magyarország
 
-45 open jobs · 33 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+45 open jobs · 33 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Lpp Hungary Kft. – Pécs · **85** · 🆕
-- [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Raiffeisen Bank Zrt. – Pécs · **88** · 🆕
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 
@@ -175,7 +174,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **88**/100
 
-- [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Pécs · **88** · 🆕
+- [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Pécs · **88**
 
 ## Seiren Hungary Kft. (1)
 

@@ -188,9 +188,9 @@ Haszno Score: **70**/100
 
 ## capco (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [AI Engineer – Corporate Actions &amp; Asset Servicing](https://haszno.com/hu/allasok/kulso/586386) – Toronto, Ontario, Canada · **76**
+- [AI Engineer – Corporate Actions &amp; Asset Servicing](https://haszno.com/hu/allasok/kulso/586386) – Toronto, Ontario, Canada · **71**
 
 ## Carbon60 (1)
 
@@ -587,9 +587,9 @@ Haszno Score: **76**/100
 
 ## IG Wealth Management (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Spécialiste principal ou principale, Développement de l'IA et de l'automatisation](https://haszno.com/hu/allasok/kulso/586388) – Quebec, Canada · **69**
+- [Spécialiste principal ou principale, Développement de l'IA et de l'automatisation](https://haszno.com/hu/allasok/kulso/586388) – Quebec, Canada · **64**
 
 ## IMAX (1)
 
@@ -828,9 +828,9 @@ Haszno Score: **71**/100
 
 ## micro1 (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Auction Expert (MSc. or PhD)](https://haszno.com/hu/allasok/kulso/394058) – Canada · remote · **79**
+- [Auction Expert (MSc. or PhD)](https://haszno.com/hu/allasok/kulso/394058) – Canada · remote · **76**
 
 ## Miratech (4)
 
@@ -969,9 +969,9 @@ Haszno Score: **71**/100
 
 ## OS4 Techno - Services TI (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Développeur(se) junior IA](https://haszno.com/hu/allasok/kulso/586387) – Montreal, Quebec, Canada · **69**
+- [Développeur(se) junior IA](https://haszno.com/hu/allasok/kulso/586387) – Montreal, Quebec, Canada · **64**
 
 ## OurRitual (1)
 

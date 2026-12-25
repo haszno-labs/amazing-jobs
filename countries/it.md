@@ -3806,9 +3806,9 @@ Haszno Score: **65**/100
 
 ## Hays (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [AI Engineer \| Leader Distribuzione Materie Prime (Cliente Finale)](https://haszno.com/hu/allasok/kulso/586389) – Milan, Lombardy, Italy · **70**
+- [AI Engineer \| Leader Distribuzione Materie Prime (Cliente Finale)](https://haszno.com/hu/allasok/kulso/586389) – Milan, Lombardy, Italy · **65**
 
 ## Hofmann Services Bergamo (1)
 

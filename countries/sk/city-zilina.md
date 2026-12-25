@@ -1,12 +1,8 @@
 # Žilina · Slovakia – Szlovákia
 
-254 open jobs · 153 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+254 open jobs · 153 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Deloitte – Žilina · **80** · 🆕
 
 ## 3 Energy SK, s.r.o. (3)
 
@@ -181,7 +177,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **80** · 🆕
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **80**
 
 ## Dentoma, spol. s r. o. (1)
 

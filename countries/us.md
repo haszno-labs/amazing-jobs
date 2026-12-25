@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-4,042 open jobs · 1,992 companies · Haszno Score 73/100 · 🆕 468 new in 24 h
+4,042 open jobs · 1,992 companies · Haszno Score 73/100 · 🆕 459 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (468)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (459)
 
 - [Case Manager, Patient Services](https://haszno.com/hu/allasok/kulso/675558) – PTC Therapeutics, Inc. – United States · **78** · 🆕
 - [Senior Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/675559) – Revenova – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Vice President, Region Lead - ICM - East Coast](https://haszno.com/hu/allasok/kulso/675615) – Vizient, Inc – United States · **81** · 🆕
 - [Databricks Platform Engineer](https://haszno.com/hu/allasok/kulso/675620) – Lentech Inc. – United States · **83** · 🆕
 - [B2B Appointment Setter - Remote](https://haszno.com/hu/allasok/kulso/675622) – SalesRoads – United States · **70** · 🆕
-- … 428 more, marked 🆕 in the company list (all parts)
+- … 419 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -1228,7 +1228,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Director, Editorial Content and Strategy](https://haszno.com/hu/allasok/kulso/665919) – United States · remote · **78** · 🆕
+- [Director, Editorial Content and Strategy](https://haszno.com/hu/allasok/kulso/665919) – United States · remote · **78**
 
 ## Asure (1)
 
@@ -3701,8 +3701,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Research Staff, Voice AI Foundations](https://haszno.com/hu/allasok/kulso/665924) – United States · remote · **76** · 🆕
-- [Strategic Partner Director](https://haszno.com/hu/allasok/kulso/665918) – United States · remote · **78** · 🆕
+- [Research Staff, Voice AI Foundations](https://haszno.com/hu/allasok/kulso/665924) – United States · remote · **76**
+- [Strategic Partner Director](https://haszno.com/hu/allasok/kulso/665918) – United States · remote · **78**
 - [Staff Product Manager, Billing, Identity &amp; Marketplace](https://haszno.com/hu/allasok/kulso/656909) – United States · remote · **80**
 - [Senior Manager, Deal Desk](https://haszno.com/hu/allasok/kulso/656904) – United States · remote · **78**
 - [New Media &amp; Social Lead](https://haszno.com/hu/allasok/kulso/656901) – United States · remote · **78**
@@ -5668,8 +5668,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Copywriter Intern - Spring 2027](https://haszno.com/hu/allasok/kulso/665923) – United States · remote · **76** · 🆕
-- [Legal Intern, Contracts - Spring 2027](https://haszno.com/hu/allasok/kulso/665915) – United States · remote · **76** · 🆕
+- [Copywriter Intern - Spring 2027](https://haszno.com/hu/allasok/kulso/665923) – United States · remote · **76**
+- [Legal Intern, Contracts - Spring 2027](https://haszno.com/hu/allasok/kulso/665915) – United States · remote · **76**
 
 ## GoMacro, LLC. (1)
 
@@ -5716,7 +5716,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **79**/100
 
-- [Health System Partnerships, Associate Director \#4932 (Eastern U.S.)](https://haszno.com/hu/allasok/kulso/665921) – United States · remote · **79** · 🆕
+- [Health System Partnerships, Associate Director \#4932 (Eastern U.S.)](https://haszno.com/hu/allasok/kulso/665921) – United States · remote · **79**
 
 ## Grand Canyon University (1)
 
@@ -8034,7 +8034,7 @@ Haszno Score: **78**/100
 - [Foreign Language Education Specialist](https://haszno.com/hu/allasok/kulso/521231) – United States · **75**
 - [Recruiter](https://haszno.com/hu/allasok/kulso/513220) – United States · **80**
 - [Nurse Practitioner/Physician Assistant](https://haszno.com/hu/allasok/kulso/513219) – United States · **80**
-- [Family Medicine Physician](https://haszno.com/hu/allasok/kulso/509206) – United States · **76**
+- [Family Medicine Physician](https://haszno.com/hu/allasok/kulso/509206) – United States · **74**
 - [Primary Care Physician](https://haszno.com/hu/allasok/kulso/485499) – United States · **78**
 - [Registered Nurse (US)](https://haszno.com/hu/allasok/kulso/464742) – United States · **73**
 - [Obstetrics and Gynecology (OB/GYN) Physician](https://haszno.com/hu/allasok/kulso/456230) – United States · **78**
@@ -8202,7 +8202,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/665920) – United States · remote · **73** · 🆕
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/665920) – United States · remote · **73**
 
 ## Modernizing Medicine, Inc. (3)
 

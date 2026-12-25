@@ -560,9 +560,9 @@ Haszno Score: **86**/100
 
 ## Percepta (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Customer service representative](https://haszno.com/hu/allasok/kulso/400962) – Budapest · **70**
+- [Customer service representative](https://haszno.com/hu/allasok/kulso/400962) – Budapest · **67**
 
 ## Pilatus Flugzeugwerke AG (1)
 
@@ -713,9 +713,9 @@ Haszno Score: **81**/100
 
 ## Uni Smart Iskolaszövetkezet (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Czech/Slovak and English speaking Customer Service Student Representative](https://haszno.com/hu/allasok/kulso/515971) – Budapest · **76**
+- [Czech/Slovak and English speaking Customer Service Student Representative](https://haszno.com/hu/allasok/kulso/515971) – Budapest · **74**
 
 ## Unique People (2)
 

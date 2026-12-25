@@ -961,7 +961,7 @@ Haszno Score: **76**/100
 - [Termék-összekészítés](https://haszno.com/hu/allasok/kulso/559955) – Budapest XXIII. · **72**
 - [Termék-összekészítés](https://haszno.com/hu/allasok/kulso/559941) – Szigetszentmiklós · **76**
 - [Logisztikai gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507734) – Hungary · **72**
-- [Éjszakai árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/507634) – Debrecen · **80**
+- [Éjszakai árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/507634) – Debrecen · **78**
 - [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/405090) – Budapest IX. kerület · **86**
 
 ## Mixi Log Szolgáltató Kft. (2)
@@ -1389,10 +1389,10 @@ Haszno Score: **78**/100
 
 ## UPS (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **71**
-- [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **70**
+- [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **68**
 
 ## Vajda Papír Kft. (1)
 

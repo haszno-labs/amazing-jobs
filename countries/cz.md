@@ -6787,10 +6787,10 @@ Haszno Score: **62**/100
 
 ## Edmund (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [🤖 AI Engineer pro Industry 4.0 v rychle rostoucím deep tech startupu 🚀](https://haszno.com/hu/allasok/kulso/540880) – Praha · **70**
-- [Customer Success Lead pro Industry 4.0 v rychle rostoucím deep tech startupu 🚀](https://haszno.com/hu/allasok/kulso/540873) – Praha · **72**
+- [Customer Success Lead pro Industry 4.0 v rychle rostoucím deep tech startupu 🚀](https://haszno.com/hu/allasok/kulso/540873) – Praha · **70**
 
 ## EDSCHA AUTOMOTIVE KAMENICE s.r.o. (3)
 
@@ -7758,9 +7758,9 @@ Haszno Score: **73**/100
 
 ## Factorio Solutions (1)
 
-Haszno Score: **58**/100
+Haszno Score: **55**/100
 
-- [Servisní technik pro autonomní mobilní roboty (AGV/AMR)](https://haszno.com/hu/allasok/kulso/545513) – Praha · **58**
+- [Servisní technik pro autonomní mobilní roboty (AGV/AMR)](https://haszno.com/hu/allasok/kulso/545513) – Praha · **55**
 
 ## FAIR COMPANY s.r.o. (1)
 

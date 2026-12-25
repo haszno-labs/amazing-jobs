@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-4,042 open jobs · 1,992 companies · Haszno Score 73/100 · 🆕 468 new in 24 h
+4,042 open jobs · 1,992 companies · Haszno Score 73/100 · 🆕 459 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -932,8 +932,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Mortgage Sales Recruiter](https://haszno.com/hu/allasok/kulso/665922) – United States · remote · **76** · 🆕
-- [Senior Loan Officer](https://haszno.com/hu/allasok/kulso/665917) – United States · remote · **74** · 🆕
+- [Mortgage Sales Recruiter](https://haszno.com/hu/allasok/kulso/665922) – United States · remote · **76**
+- [Senior Loan Officer](https://haszno.com/hu/allasok/kulso/665917) – United States · remote · **74**
 
 ## Rentokil Initial (2)
 

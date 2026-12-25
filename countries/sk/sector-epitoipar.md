@@ -154,9 +154,9 @@ Haszno Score: **80**/100
 
 ## Diebold Nixdorf (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **71**
+- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **66**
 
 ## DS Machines s. r. o. (1)
 

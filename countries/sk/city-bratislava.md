@@ -1,16 +1,16 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,388 open jobs · 935 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+2,390 open jobs · 937 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – The British International School Bratislava – Bratislava · **69** · 🆕
 - [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – KONE – Bratislava · **80** · 🆕
 - [SAP HCM / SAP S/4HANA Expert/ -ka pre HR procesy](https://haszno.com/hu/allasok/kulso/676380) – VOLKSWAGEN SLOVAKIA, a.s. – Bratislava · **73** · 🆕
 - [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – EY – Bratislava · remote · **82** · 🆕
 - [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Lenovo – Bratislava · **76** · 🆕
-- [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – SLOVNAFT, a.s. – Bratislava · **78** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -1660,7 +1660,7 @@ Haszno Score: **79**/100
 - [Customer Finance Specialist (Croatian language)](https://haszno.com/hu/allasok/kulso/544827) – Bratislava · **80**
 - [AI SERVICES - Principal Python Engineer for Agentic AI /BA/](https://haszno.com/hu/allasok/kulso/544614) – Bratislava · **84**
 - [AI Product Manager – Intelligent Learning Experiences /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/539808) – Bratislava · **63**
-- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **76**
+- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **71**
 
 ## Devoteam (1)
 
@@ -1689,9 +1689,9 @@ Haszno Score: **74**/100
 
 ## Diebold Nixdorf (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **71**
+- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **66**
 
 ## Digital Systems a.s. (1)
 
@@ -2627,9 +2627,9 @@ Haszno Score: **70**/100
 
 ## Henkel (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Analyst Market Intelligence (m/f)](https://haszno.com/hu/allasok/kulso/586379) – Bratislava · remote · **76**
+- [Analyst Market Intelligence (m/f)](https://haszno.com/hu/allasok/kulso/586379) – Bratislava · remote · **71**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (29)
 
@@ -5290,9 +5290,9 @@ Haszno Score: **77**/100
 
 ## SAP (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior Domain Advisor – Cloud Architecture for RISE with SAP and Business Data Cloud (Middle and Eastern Europe)](https://haszno.com/hu/allasok/kulso/586376) – Bratislava · **80**
+- [Senior Domain Advisor – Cloud Architecture for RISE with SAP and Business Data Cloud (Middle and Eastern Europe)](https://haszno.com/hu/allasok/kulso/586376) – Bratislava · **75**
 
 ## SAPIENTIA, s.r.o. (2)
 
@@ -5749,7 +5749,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **72**/100
 
-- [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – Bratislava · **78** · 🆕
+- [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – Bratislava · **78**
 - [Mechanik strojov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/655960) – Bratislava · **78**
 - [Mechanik/-čka analyzačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655959) – Bratislava · **78**
 - [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **78**
@@ -6397,6 +6397,12 @@ Haszno Score: **77**/100
 
 - [Senior Java Backend Developer](https://haszno.com/hu/allasok/kulso/574692) – Röntgenova, Petržalka, Bratislava · **77**
 
+## The British International School Bratislava (1)
+
+Haszno Score: **69**/100
+
+- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – Bratislava · **69** · 🆕
+
 ## The Capital Markets Company Slovakia, s. r. o. (2)
 
 Haszno Score: **74**/100
@@ -6587,9 +6593,9 @@ Haszno Score: **80**/100
 
 ## Unique People Košice (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Bratislava · remote · **73**
+- [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Bratislava · remote · **68**
 
 ## UNITAS Group, s. r. o. (1)
 
@@ -6681,6 +6687,12 @@ Haszno Score: **71**/100
 Haszno Score: **74**/100
 
 - [Asistent/asistentka produktového manažéra](https://haszno.com/hu/allasok/kulso/582123) – Bratislava · **74**
+
+## Vertiv (1)
+
+Haszno Score: **76**/100
+
+- [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/677424) – Bratislava · **76**
 
 ## Verve Facility Services, s.r.o. (1)
 

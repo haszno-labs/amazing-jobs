@@ -85,9 +85,9 @@ Haszno Score: **84**/100
 
 ## Sala kommun (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Miljö- och hälsoskyddsinspektör med inriktning miljöskydd](https://haszno.com/hu/allasok/kulso/541955) – Sala · **69**
+- [Miljö- och hälsoskyddsinspektör med inriktning miljöskydd](https://haszno.com/hu/allasok/kulso/541955) – Sala · **67**
 
 ## Semikron Danfoss, s.r.o. (1)
 

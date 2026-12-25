@@ -305,9 +305,9 @@ Haszno Score: **79**/100
 
 ## Vertes Ker Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/392282) – Székesfehérvár · **76**
+- [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/392282) – Székesfehérvár · **73**
 
 ## Videoton Eas Kft. (1)
 

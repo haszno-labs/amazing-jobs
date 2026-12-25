@@ -1580,7 +1580,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **84**/100
 
-- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **84** · 🆕
+- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **84**
 
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (7)
 

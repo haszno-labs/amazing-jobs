@@ -1,30 +1,30 @@
 # Slovakia – Szlovákia
 
-10,181 open jobs · 3,536 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
+10,191 open jobs · 3,538 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,437)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,447)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,388 | 5 |
-| [Košice](sk/city-kosice.md) | 512 | 1 |
+| [Bratislava](sk/city-bratislava.md) | 2,390 | 5 |
+| [Košice](sk/city-kosice.md) | 513 |  |
 | [Nitra](sk/city-nitra.md) | 351 |  |
 | [Trnava](sk/city-trnava.md) | 270 |  |
-| [Žilina](sk/city-zilina.md) | 254 | 1 |
+| [Žilina](sk/city-zilina.md) | 254 |  |
 | [Prešov](sk/city-presov.md) | 182 |  |
-| [Banská Bystrica](sk/city-banska-bystrica.md) | 179 | 1 |
+| [Banská Bystrica](sk/city-banska-bystrica.md) | 181 | 2 |
 | [Trenčín](sk/city-trencin.md) | 148 |  |
 | [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 141 |  |
 | [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 138 |  |
 | [Petržalka](sk/city-petrzalka.md) | 127 |  |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 122 |  |
-| [Považská Bystrica](sk/city-povazska-bystrica.md) | 113 |  |
-| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 99 | 1 |
+| [Považská Bystrica](sk/city-povazska-bystrica.md) | 114 | 1 |
+| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 103 | 3 |
 | [Poprad](sk/city-poprad.md) | 99 | 1 |
 | [Zvolen](sk/city-zvolen.md) | 99 |  |
 | [Piešťany](sk/city-piestany.md) | 97 |  |
@@ -102,37 +102,42 @@
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,664 | 1 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 378 | 2 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 378 | 1 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 355 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,498 | 5 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,044 | 2 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,499 | 5 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,045 | 2 |
 | [Marketing](sk/sector-marketing.md) | 842 | 4 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 708 | 1 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 712 | 3 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 520 | 1 |
-| [IT](sk/sector-it.md) | 516 | 1 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 462 | 2 |
+| [IT](sk/sector-it.md) | 517 | 2 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 463 |  |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 457 | 2 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 280 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 234 |  |
-| [Logistics – Logisztika](sk/sector-logisztika.md) | 137 |  |
+| [Logistics – Logisztika](sk/sector-logisztika.md) | 138 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 112 |  |
 | [AI – MI](sk/sector-ai.md) | 57 |  |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 46 |  |
-| [Translation – Fordítás](sk/sector-forditas.md) | 38 | 1 |
+| [Translation – Fordítás](sk/sector-forditas.md) | 38 |  |
+| [Education – Oktatás](sk/sector-oktatas.md) | 30 | 1 |
 | [Legal – Jog](sk/sector-jog.md) | 29 |  |
-| [Education – Oktatás](sk/sector-oktatas.md) | 29 |  |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 27 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
+- [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – DXC Technology – Banská Bystrica · **80** · 🆕
+- [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Vertiv – Nové Mesto nad Váhom · **76** · 🆕
+- [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Vertiv – Nové Mesto nad Váhom · **80** · 🆕
+- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Danfoss – Považská Bystrica · **78** · 🆕
+- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – The British International School Bratislava – Bratislava · **69** · 🆕
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – HORNBACH BAUMARKT CS – Ružinov · **61** · 🆕
 - [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – KONE – Bratislava · **80** · 🆕
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Welo Global – Slovakia · remote · **83** · 🆕
@@ -148,7 +153,3 @@
 - [Technik správy zariadení (m/ž) - správa elektroinštalácií a osvetlenia JE Mochovce 34](https://haszno.com/hu/allasok/kulso/670539) – Slovenské elektrárne, a.s. – Kalná nad Hronom · **82** · 🆕
 - [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – EY – Bratislava · remote · **82** · 🆕
 - [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Lenovo – Bratislava · **76** · 🆕
-- [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Volga Partners – Slovakia · remote · **84** · 🆕
-- [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – SLOVNAFT, a.s. – Bratislava · **78** · 🆕
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Deloitte – Žilina · **80** · 🆕
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Deloitte – Košice · **80** · 🆕

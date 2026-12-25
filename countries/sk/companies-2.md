@@ -1903,6 +1903,12 @@ Haszno Score: **68**/100
 
 - [Service Monitoring &amp; Reporting Jr. Specialist](https://haszno.com/hu/allasok/kulso/576426) – The Mill, Mlynské nivy, Ružinov, Bratislava · **68**
 
+## GlobalLogic (1)
+
+Haszno Score: **75**/100
+
+- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **75**
+
 ## GLOVIS SLOVAKIA, s.r.o. (1)
 
 Haszno Score: **76**/100
@@ -2712,9 +2718,9 @@ Haszno Score: **80**/100
 
 ## Henkel (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Analyst Market Intelligence (m/f)](https://haszno.com/hu/allasok/kulso/586379) – Bratislava · remote · **76**
+- [Analyst Market Intelligence (m/f)](https://haszno.com/hu/allasok/kulso/586379) – Bratislava · remote · **71**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (30)
 
@@ -3576,9 +3582,9 @@ Haszno Score: **77**/100
 
 ## Inalfa Roof Systems Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior account manager](https://haszno.com/hu/allasok/kulso/586375) – Trnava Region · **69**
+- [Senior account manager](https://haszno.com/hu/allasok/kulso/586375) – Trnava Region · **64**
 
 ## Inalfa Roof Systems Slovakia, s.r.o. (9)
 

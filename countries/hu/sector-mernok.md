@@ -1,14 +1,8 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-223 open jobs · 153 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+223 open jobs · 153 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
-
-- [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – MŰISZ Iskolaszövetkezet – Budapest · **85** · 🆕
-- [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Vat Vakuumventile AG – Hungary · **75** · 🆕
-- [Project Engineer – Mechanical Engineering](https://haszno.com/hu/allasok/kulso/660545) – Helbling Technik AG – Hungary · **73** · 🆕
 
 ## Accelleron (1)
 
@@ -362,7 +356,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Project Engineer – Mechanical Engineering](https://haszno.com/hu/allasok/kulso/660545) – Hungary · **73** · 🆕
+- [Project Engineer – Mechanical Engineering](https://haszno.com/hu/allasok/kulso/660545) – Hungary · **73**
 
 ## Hilti Hungaria Kft. (1)
 
@@ -453,9 +447,9 @@ Haszno Score: **78**/100
 
 ## Kifli Hu Shop Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [EHS &amp; Security Specialist](https://haszno.com/hu/allasok/kulso/157143) – Hungary · **65**
+- [EHS &amp; Security Specialist](https://haszno.com/hu/allasok/kulso/157143) – Hungary · **61**
 
 ## Kometa Zrt. (1)
 
@@ -582,7 +576,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **84**/100
 
-- [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – Budapest · **85** · 🆕
+- [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – Budapest · **85**
 - [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/507702) – Budaörs · **78**
 - [Energy Cost Forecasting Intern](https://haszno.com/hu/allasok/kulso/471667) – Budapest XIII. kerület · **90**
 - [Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/371030) – Budapest 9. ker. · **83**
@@ -899,7 +893,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **75** · 🆕
+- [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **75**
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **75**
 
 ## Veolia (8)
@@ -923,9 +917,9 @@ Haszno Score: **73**/100
 
 ## Vertes Ker Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/392282) – Székesfehérvár · **76**
+- [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/392282) – Székesfehérvár · **73**
 
 ## Vidoukin Group (2)
 
@@ -943,9 +937,9 @@ Haszno Score: **76**/100
 
 ## Vision Recruitment Kft. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Junior Termékvizsgálati mérnök](https://haszno.com/hu/allasok/kulso/157068) – Hungary · **67**
+- [Junior Termékvizsgálati mérnök](https://haszno.com/hu/allasok/kulso/157068) – Hungary · **63**
 
 ## WHC Heads (1)
 

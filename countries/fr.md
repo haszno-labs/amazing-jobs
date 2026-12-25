@@ -599,9 +599,9 @@ Haszno Score: **73**/100
 
 ## Nabla (6)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
-- [Senior back-end engineer](https://haszno.com/hu/allasok/kulso/518898) – Paris office · remote · **91**
+- [Senior back-end engineer](https://haszno.com/hu/allasok/kulso/518898) – Paris office · remote · **89**
 - [Sales Development Representative, SMB &amp; Primary Care - France](https://haszno.com/hu/allasok/kulso/198431) – Paris · **84**
 - [Customer Success Specialist - France](https://haszno.com/hu/allasok/kulso/198430) – Paris · **84**
 - [Marketing GTM France - Internship](https://haszno.com/hu/allasok/kulso/198429) – Paris office · **84**
