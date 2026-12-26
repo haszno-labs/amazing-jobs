@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-22 open jobs · 18 companies · Haszno Score 72/100
+20 open jobs · 16 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,12 +36,6 @@ Haszno Score: **65**/100
 
 - [Senior Sales Manager - The Nautilus, Curio Collection by Hilton](https://haszno.com/hu/allasok/kulso/492369) – Malaysia · **65**
 
-## Lever (1)
-
-Haszno Score: **65**/100
-
-- [Food Sustainability Sales Program Manager (Malaysia)](https://haszno.com/hu/allasok/kulso/473075) – Malaysia · **65**
-
 ## Oppstar Berhad (1)
 
 Haszno Score: **68**/100
@@ -59,12 +53,6 @@ Haszno Score: **80**/100
 Haszno Score: **81**/100
 
 - [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Malaysia · **81**
-
-## Perle (1)
-
-Haszno Score: **70**/100
-
-- [Freelance Transcriptionist - Malay (Malaysia)](https://haszno.com/hu/allasok/kulso/473021) – Malaysia · **70**
 
 ## Productive Playhouse (2)
 

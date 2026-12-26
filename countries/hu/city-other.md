@@ -511,7 +511,7 @@
 
 ## Dunakeszi (9)
 
-- [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dorko – Dunakeszi · **70** · 🆕
+- [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dorko – Dunakeszi · **70**
 - [Technikus – Orvostechnikai rendszerek](https://haszno.com/hu/allasok/kulso/589085) – Control X Medical Zrt. – Dunakeszi · **73**
 - [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Global Meat Kft. – Dunakeszi · **81**
 - [Beszerző](https://haszno.com/hu/allasok/kulso/524110) – Galvanize Nutrition Kft. – Dunakeszi · **73**
@@ -1058,7 +1058,7 @@
 
 ## Kistarcsa (2)
 
-- [Export és notifikációs ügyintéző](https://haszno.com/hu/allasok/kulso/678561) – Alteo Nyrt. – Kistarcsa · **83** · 🆕
+- [Export és notifikációs ügyintéző](https://haszno.com/hu/allasok/kulso/678561) – Alteo Nyrt. – Kistarcsa · **83**
 - [Bolti dolgozó- Kistarcsa, Szabadság útja 60. (8,6,5,4 órás munkaidő](https://haszno.com/hu/allasok/kulso/644056) – Lidl – Kistarcsa · **84**
 
 ## Kistelek (2)
@@ -1093,7 +1093,7 @@
 
 ## Kornye (10)
 
-- [Épületkarbantartási koordinátor (Azonnali kezdéssel)](https://haszno.com/hu/allasok/kulso/687531) – Prohuman Zrt. – Kornye · **88** · 🆕
+- [Épületkarbantartási koordinátor (Azonnali kezdéssel)](https://haszno.com/hu/allasok/kulso/687531) – Prohuman Zrt. – Kornye · **88**
 - [Csomagoló operátor](https://haszno.com/hu/allasok/kulso/638160) – Henkel – Környe · **80**
 - [Csomagoló operátor](https://haszno.com/hu/allasok/kulso/634362) – Henkel – Környe · **80**
 - [Adminisztrációs diákmunka](https://haszno.com/hu/allasok/kulso/571909) – Pannon Work Iskolaszövetkezet – Kornye · **80**
@@ -1189,7 +1189,7 @@
 - [HR Generalista (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589204) – Schott Hungary Kft. – Lukacshaza · **80**
 - [Metrológiai mérnök (m/f/d)\*](https://haszno.com/hu/allasok/kulso/546303) – Schott Hungary Kft. – Lukacshaza · **80**
 - [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Schott Hungary Kft. – Lukacshaza · **83**
-- [Mechanikus karbantartó (m/f/d)\*](https://haszno.com/hu/allasok/kulso/171100) – Schott Hungary Kft. – Lukacshaza · **75**
+- [Mechanikus karbantartó (m/f/d)\*](https://haszno.com/hu/allasok/kulso/171100) – Schott Hungary Kft. – Lukacshaza · **71**
 
 ## Madaras (1)
 
@@ -1785,9 +1785,9 @@
 - [Értékesítési és vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/669328) – Rekord Nyilaszaro Centrum Kft. – Százhalombatta · **78**
 - [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – MOL Group – Százhalombatta · **82**
 - [Műszerész](https://haszno.com/hu/allasok/kulso/629756) – Edvin Electric Kft. – Százhalombatta · **78**
-- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – MOL Group – Százhalombatta · **80**
-- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – MOL Group – Százhalombatta · **80**
-- [MDM és Katalógus Menedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/610150) – MOL Group – Százhalombatta · **80**
+- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – MOL Group – Százhalombatta · **75**
+- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – MOL Group – Százhalombatta · **75**
+- [MDM és Katalógus Menedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/610150) – MOL Group – Százhalombatta · **75**
 - [Polyol Production Process Development Leader](https://haszno.com/hu/allasok/kulso/484087) – Mol Nyrt. – Százhalombatta · **78**
 - [Kirendeltségvezető (Százhalombatta)](https://haszno.com/hu/allasok/kulso/383846) – Civil Zrt. – Százhalombatta · **78**
 - [Környezetvédelmi koordinátor](https://haszno.com/hu/allasok/kulso/332696) – Dunastyr Zrt. – Százhalombatta · **75**
@@ -1841,7 +1841,7 @@
 ## Szirmabesenyo (4)
 
 - [OMS Champion &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/687693) – Dhl Supply Chain Magyarország Kft. – Szirmabesenyo · **86**
-- [Chef/konyhafőnök - Miskolc](https://haszno.com/hu/allasok/kulso/532540) – Delirest Magyarország Kft. – Szirmabesenyo · **78**
+- [Chef/konyhafőnök - Miskolc](https://haszno.com/hu/allasok/kulso/532540) – Delirest Magyarország Kft. – Szirmabesenyo · **76**
 - [Kárügyintéző](https://haszno.com/hu/allasok/kulso/515973) – Mbm Auto Kft. – Szirmabesenyo · **78**
 - [Készletgazdálkodási és Operációs Lead](https://haszno.com/hu/allasok/kulso/276538) – Dhl Supply Chain Magyarország Kft. – Szirmabesenyo · **81**
 

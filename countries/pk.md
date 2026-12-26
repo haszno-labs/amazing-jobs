@@ -1,8 +1,15 @@
 # Pakistan – Pakisztán
 
-25 open jobs · 20 companies · Haszno Score 73/100
+29 open jobs · 22 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+
+- [CSR Intern](https://haszno.com/hu/allasok/kulso/697330) – B2B Realty – Pakistan · **73** · 🆕
+- [Customer Success Representative](https://haszno.com/hu/allasok/kulso/697340) – B2B Realty – Pakistan · **73** · 🆕
+- [Maintenance Coordinator Intern](https://haszno.com/hu/allasok/kulso/697341) – B2B Realty – Pakistan · **73** · 🆕
+- [Account Manager (Night Shift)](https://haszno.com/hu/allasok/kulso/697425) – VIDIZMO – Pakistan · **70** · 🆕
 
 ## AceCPAs (1)
 
@@ -21,6 +28,14 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Marketing Onboarding Manager](https://haszno.com/hu/allasok/kulso/671084) – Pakistan · **70**
+
+## B2B Realty (3)
+
+Haszno Score: **73**/100
+
+- [Maintenance Coordinator Intern](https://haszno.com/hu/allasok/kulso/697341) – Pakistan · **73** · 🆕
+- [Customer Success Representative](https://haszno.com/hu/allasok/kulso/697340) – Pakistan · **73** · 🆕
+- [CSR Intern](https://haszno.com/hu/allasok/kulso/697330) – Pakistan · **73** · 🆕
 
 ## Colab (1)
 
@@ -50,9 +65,9 @@ Haszno Score: **73**/100
 
 ## HR Ways (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior System Administrator \| Cloud Engineer \| Remote from Pakistan \| PKR Salary](https://haszno.com/hu/allasok/kulso/609618) – Pakistan · **70**
+- [Senior System Administrator \| Cloud Engineer \| Remote from Pakistan \| PKR Salary](https://haszno.com/hu/allasok/kulso/609618) – Pakistan · **65**
 
 ## JWC Distribution Inc. (1)
 
@@ -107,9 +122,15 @@ Haszno Score: **72**/100
 
 ## Taent Sphere 360 (1)
 
+Haszno Score: **65**/100
+
+- [HR Consultants, Corporate Trainers, and Business Development Specialists (Remote](https://haszno.com/hu/allasok/kulso/609545) – Pakistan · **65**
+
+## VIDIZMO (1)
+
 Haszno Score: **70**/100
 
-- [HR Consultants, Corporate Trainers, and Business Development Specialists (Remote](https://haszno.com/hu/allasok/kulso/609545) – Pakistan · **70**
+- [Account Manager (Night Shift)](https://haszno.com/hu/allasok/kulso/697425) – Pakistan · **70** · 🆕
 
 ## Volga Partners (1)
 
@@ -119,9 +140,9 @@ Haszno Score: **70**/100
 
 ## We Are Working (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Virtual Assistant Support - Remote](https://haszno.com/hu/allasok/kulso/609519) – Pakistan · **70**
+- [Virtual Assistant Support - Remote](https://haszno.com/hu/allasok/kulso/609519) – Pakistan · **65**
 
 ## Zikra Infotech LLC (1)
 

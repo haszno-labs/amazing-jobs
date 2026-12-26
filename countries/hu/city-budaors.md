@@ -198,7 +198,7 @@ Haszno Score: **91**/100
 
 ## Veolia Energia Magyarország Zrt. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **83**
+- [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **81**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **81**

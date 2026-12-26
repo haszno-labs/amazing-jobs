@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-374 open jobs · 233 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+374 open jobs · 233 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – MOL Group – Budapest · **80** · 🆕
@@ -12,9 +12,6 @@
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Pannon Work Iskolaszövetkezet – Székesfehérvár · **85** · 🆕
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Rakodó/Telephelyi anyagmozgató (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/678680) – Biofilter Zrt. – Zalaegerszeg · **78** · 🆕
-- [NPM Category Buyer](https://haszno.com/hu/allasok/kulso/678559) – Festo Am Kft. – Budapest · **83** · 🆕
-- [Szállítmányozási vezető](https://haszno.com/hu/allasok/kulso/678562) – Starjobs Magyarország Kft. – Budapest · **81** · 🆕
-- [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dorko – Dunakeszi · **70** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -347,7 +344,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dunakeszi · **70** · 🆕
+- [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dunakeszi · **70**
 
 ## DP World (1)
 
@@ -416,7 +413,7 @@ Haszno Score: **73**/100
 
 - [Beszerző](https://haszno.com/hu/allasok/kulso/300193) – Budapest · **73**
 
-## EWOR (2)
+## Ewor (2)
 
 Haszno Score: **90**/100
 
@@ -439,7 +436,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **83**/100
 
-- [NPM Category Buyer](https://haszno.com/hu/allasok/kulso/678559) – Budapest · **83** · 🆕
+- [NPM Category Buyer](https://haszno.com/hu/allasok/kulso/678559) – Budapest · **83**
 
 ## Flaga Hungaria Kft. (1)
 
@@ -1014,11 +1011,11 @@ Haszno Score: **70**/100
 
 ## MOL Group (4)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **80** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **80** · 🆕
-- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/610149) – Budapest · **78**
+- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/610149) – Budapest · **73**
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **80**
 
 ## Momax (1)
@@ -1332,7 +1329,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **84**/100
 
-- [Szállítmányozási vezető](https://haszno.com/hu/allasok/kulso/678562) – Budapest · **81** · 🆕
+- [Szállítmányozási vezető](https://haszno.com/hu/allasok/kulso/678562) – Budapest · **81**
 - [Futár](https://haszno.com/hu/allasok/kulso/640317) – Budapest · **86**
 
 ## Stx Horseboxes Kft. (1)

@@ -519,9 +519,9 @@ Haszno Score: **62**/100
 
 ## SlavicGastro s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Slavic tím hľadá hlavného kuchára](https://haszno.com/hu/allasok/kulso/609226) – SLAVIC VÝČAP, Radlinského, Piešťany · **60**
+- [Slavic tím hľadá hlavného kuchára](https://haszno.com/hu/allasok/kulso/609226) – SLAVIC VÝČAP, Radlinského, Piešťany · **55**
 
 ## SLAVKOZ s.r.o. (1)
 
@@ -846,7 +846,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **66**/100
 
-- [IT / Cyber Security Auditor/ka](https://haszno.com/hu/allasok/kulso/609227) – Bratislava · **63**
+- [IT / Cyber Security Auditor/ka](https://haszno.com/hu/allasok/kulso/609227) – Bratislava · **58**
 - [Konzultant/ Konzultantka Prešov](https://haszno.com/hu/allasok/kulso/596029) – Prešov · **63**
 - [Špecialista/ka Compliance pre oblasť AML/CFT](https://haszno.com/hu/allasok/kulso/595050) – Bratislava · **58**
 - [Fraud Risk špecialista/ka](https://haszno.com/hu/allasok/kulso/595049) – Bratislava · **58**
@@ -1780,10 +1780,10 @@ Haszno Score: **67**/100
 
 ## STAJAN Slovakia, s.r.o. (5)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35/€deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/609249) – Nové Mesto nad Váhom · **73**
-- [Prijmeme elektrikárov aj bez vyhlášky • mzda od 1.520€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/609248) – Nové Mesto nad Váhom · **73**
+- [Montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35/€deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/609249) – Nové Mesto nad Váhom · **68**
+- [Prijmeme elektrikárov aj bez vyhlášky • mzda od 1.520€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/609248) – Nové Mesto nad Váhom · **68**
 - [Naberáme aj bez pohovorov • montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/582059) – Nové Mesto nad Váhom · **77**
 - [Elektrikári hláste sa • kontrolór-tester • mzda od 1.970€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/582041) – Nové Mesto nad Váhom · **77**
 - [Naberáme vo veľkom • vodič VZV-skladník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/576374) – Nové Mesto nad Váhom · **77**
@@ -2051,9 +2051,9 @@ Haszno Score: **72**/100
 
 ## STOLAMED PLUS,s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Servisný technik požiarno-technických zariadení](https://haszno.com/hu/allasok/kulso/609237) – Ružomberok · **70**
+- [Servisný technik požiarno-technických zariadení](https://haszno.com/hu/allasok/kulso/609237) – Ružomberok · **65**
 
 ## Stomakodent s.r.o. (1)
 
@@ -2805,9 +2805,9 @@ Haszno Score: **78**/100
 
 ## TANGO TRANS s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Fakturant/ka, asistent/ka riaditeľa](https://haszno.com/hu/allasok/kulso/609234) – Kúpeľná 3, Prešov · **60**
+- [Fakturant/ka, asistent/ka riaditeľa](https://haszno.com/hu/allasok/kulso/609234) – Kúpeľná 3, Prešov · **55**
 
 ## TARGET Executive Search (2)
 
@@ -3631,11 +3631,11 @@ Haszno Score: **78**/100
 
 ## TOMARK, s.r.o. (10)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Mechanik drakár (letecká výroba) m/ž](https://haszno.com/hu/allasok/kulso/609242) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **73**
-- [Lakýrnik lietadiel (letecká výroba)](https://haszno.com/hu/allasok/kulso/609240) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **73**
-- [Strojársky pracovník (m/ž) obsluha strojov](https://haszno.com/hu/allasok/kulso/609228) – Strojnícka 5, Prešov-Priemyselný obvod Nižná Šebastová · **73**
+- [Mechanik drakár (letecká výroba) m/ž](https://haszno.com/hu/allasok/kulso/609242) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **68**
+- [Lakýrnik lietadiel (letecká výroba)](https://haszno.com/hu/allasok/kulso/609240) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **68**
+- [Strojársky pracovník (m/ž) obsluha strojov](https://haszno.com/hu/allasok/kulso/609228) – Strojnícka 5, Prešov-Priemyselný obvod Nižná Šebastová · **68**
 - [Zvárač CO2 (m/ž)](https://haszno.com/hu/allasok/kulso/584444) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **77**
 - [Sústružník- strojársky pracovník (m/ž)](https://haszno.com/hu/allasok/kulso/582591) – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **77**
 - [Rovnač/ka oceľových konštrukcií](https://haszno.com/hu/allasok/kulso/582590) – Strojnícka, Prešov-Priemyselný obvod Nižná Šebastová · **75**
@@ -6471,9 +6471,9 @@ Haszno Score: **64**/100
 
 ## ZOS Krajné, n.o. (4)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
-- [Opatrovateľ/opatrovateľka](https://haszno.com/hu/allasok/kulso/609247) – ZOS Krajné, n.o., Krajné · **65**
+- [Opatrovateľ/opatrovateľka](https://haszno.com/hu/allasok/kulso/609247) – ZOS Krajné, n.o., Krajné · **60**
 - [Účtovník/ účtovníčka - nezisková organizácia](https://haszno.com/hu/allasok/kulso/608866) – Krajné · **74**
 - [Zdravotná sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596101) – Krajné 292, Krajné · **60**
 - [Praktická sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596091) – ZOS Krajné, n.o., Krajné · **60**

@@ -537,9 +537,9 @@ Haszno Score: **70**/100
 
 ## EuroView s.r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [ETL / DWH Analyst &amp; Developer (SQL, Oracle)](https://haszno.com/hu/allasok/kulso/609230) – Bratislava · **71**
+- [ETL / DWH Analyst &amp; Developer (SQL, Oracle)](https://haszno.com/hu/allasok/kulso/609230) – Bratislava · **66**
 - [Senior UNIX / IBM AIX Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/596039) – Bratislava · **68**
 
 ## Evolveum s. r. o. (1)

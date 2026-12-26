@@ -1210,7 +1210,7 @@
 - [Účtovník/ účtovníčka - nezisková organizácia](https://haszno.com/hu/allasok/kulso/608866) – ZOS Krajné, n.o. – Krajné · **74**
 - [Manipulačný pracovník / Operátor lisu / Pracovník vo výrobe](https://haszno.com/hu/allasok/kulso/548256) – TextilEco a. s., organizačná zložka – Krajné · **70**
 - [Údržbár, obsluha strojů](https://haszno.com/hu/allasok/kulso/548255) – TextilEco a. s., organizačná zložka – Krajné · **70**
-- [Opatrovateľ/opatrovateľka](https://haszno.com/hu/allasok/kulso/609247) – ZOS Krajné, n.o. – ZOS Krajné, n.o., Krajné · **65**
+- [Opatrovateľ/opatrovateľka](https://haszno.com/hu/allasok/kulso/609247) – ZOS Krajné, n.o. – ZOS Krajné, n.o., Krajné · **60**
 - [Zdravotná sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596101) – ZOS Krajné, n.o. – Krajné 292, Krajné · **60**
 - [Praktická sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596091) – ZOS Krajné, n.o. – ZOS Krajné, n.o., Krajné · **60**
 
@@ -2244,9 +2244,9 @@
 - [Zvárací praktik (m/ž)](https://haszno.com/hu/allasok/kulso/582588) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **77**
 - [Zváranie TIG (letecká výroba)](https://haszno.com/hu/allasok/kulso/582585) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **77**
 - [Vodič a skladník v sklade sladkostí](https://haszno.com/hu/allasok/kulso/567015) – AKORD distribučná s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **74**
-- [Mechanik drakár (letecká výroba) m/ž](https://haszno.com/hu/allasok/kulso/609242) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **73**
-- [Lakýrnik lietadiel (letecká výroba)](https://haszno.com/hu/allasok/kulso/609240) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **73**
-- [Strojársky pracovník (m/ž) obsluha strojov](https://haszno.com/hu/allasok/kulso/609228) – TOMARK, s.r.o. – Strojnícka 5, Prešov-Priemyselný obvod Nižná Šebastová · **73**
+- [Mechanik drakár (letecká výroba) m/ž](https://haszno.com/hu/allasok/kulso/609242) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **68**
+- [Lakýrnik lietadiel (letecká výroba)](https://haszno.com/hu/allasok/kulso/609240) – TOMARK, s.r.o. – Strojnícka 11, Prešov-Priemyselný obvod Nižná Šebastová · **68**
+- [Strojársky pracovník (m/ž) obsluha strojov](https://haszno.com/hu/allasok/kulso/609228) – TOMARK, s.r.o. – Strojnícka 5, Prešov-Priemyselný obvod Nižná Šebastová · **68**
 
 ## Prešov-Šarišské Lúky (1)
 

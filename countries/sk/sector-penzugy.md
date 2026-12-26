@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-280 open jobs · 131 companies · Haszno Score 74/100
+280 open jobs · 131 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -256,9 +256,9 @@ Haszno Score: **69**/100
 
 ## EuroView s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Java / React Fullstack Developer – Banking Applications](https://haszno.com/hu/allasok/kulso/609231) – Bratislava · **73**
+- [Java / React Fullstack Developer – Banking Applications](https://haszno.com/hu/allasok/kulso/609231) – Bratislava · **68**
 
 ## Ewals Cargo Care Shared Services Centre s.r.o. (1)
 
@@ -721,9 +721,9 @@ Haszno Score: **81**/100
 
 ## Slovenská sporiteľňa, a.s. (3)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
-- [IT / Cyber Security Auditor/ka](https://haszno.com/hu/allasok/kulso/609227) – Bratislava · **63**
+- [IT / Cyber Security Auditor/ka](https://haszno.com/hu/allasok/kulso/609227) – Bratislava · **58**
 - [Junior Corporate Finance Analyst – Veľkí firemní klienti a štruktúrované financovanie](https://haszno.com/hu/allasok/kulso/592608) – Bratislava · **63**
 - [LAB Lead – Daily Banking pre podnikateľov a firmy](https://haszno.com/hu/allasok/kulso/588260) – Bratislava · **67**
 

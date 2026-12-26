@@ -208,10 +208,10 @@ Haszno Score: **68**/100
 
 ## STAJAN Slovakia, s.r.o. (5)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35/€deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/609249) – Nové Mesto nad Váhom · **73**
-- [Prijmeme elektrikárov aj bez vyhlášky • mzda od 1.520€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/609248) – Nové Mesto nad Váhom · **73**
+- [Montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35/€deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/609249) – Nové Mesto nad Váhom · **68**
+- [Prijmeme elektrikárov aj bez vyhlášky • mzda od 1.520€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/609248) – Nové Mesto nad Váhom · **68**
 - [Naberáme aj bez pohovorov • montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/582059) – Nové Mesto nad Váhom · **77**
 - [Elektrikári hláste sa • kontrolór-tester • mzda od 1.970€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/582041) – Nové Mesto nad Váhom · **77**
 - [Naberáme vo veľkom • vodič VZV-skladník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/576374) – Nové Mesto nad Váhom · **77**

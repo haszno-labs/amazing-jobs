@@ -1,11 +1,12 @@
 # Portugal – Portugália
 
-72 open jobs · 49 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+73 open jobs · 50 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Android Developer](https://haszno.com/hu/allasok/kulso/697373) – Staq.io – Portugal · **70** · 🆕
 - [German-Speaking Customer Support Specialist - Remote in Portugal](https://haszno.com/hu/allasok/kulso/684510) – Recruityard – Portugal · **70** · 🆕
 - [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – EDP S.A. – Portugalia · **74** · 🆕
 - [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – EDP S.A. – Portugalia · **76** · 🆕
@@ -216,9 +217,9 @@ Haszno Score: **65**/100
 
 ## Körber (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **75**
+- [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **70**
 
 ## LocalEyes (2)
 
@@ -286,6 +287,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Software Engineer, AI Data - Braga, Portugal](https://haszno.com/hu/allasok/kulso/598507) – Portugal · **70**
+
+## Staq.io (1)
+
+Haszno Score: **70**/100
+
+- [Android Developer](https://haszno.com/hu/allasok/kulso/697373) – Portugal · **70** · 🆕
 
 ## TAP Air Portugal (4)
 

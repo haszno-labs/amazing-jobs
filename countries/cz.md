@@ -1,13 +1,14 @@
 # Czechia – Csehország
 
-7,624 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
+7,625 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697415) – Mindrift – Czechia · **77** · 🆕
 - [Manipulant/ka na VZV, až 40 000 Kč, bez nočních a víkendů](https://haszno.com/hu/allasok/kulso/694351) – HOFMANN WIZARD s.r.o. – Rajhrad, Brno - venkov · **84** · 🆕
 - [Přípravář lepení dveří - svoz z centra Brna, vhodné i bez praxe](https://haszno.com/hu/allasok/kulso/694350) – HOFMANN WIZARD s.r.o. – Brno · **84** · 🆕
 - [Hlavní mechanik/čka textilních strojů, 1 směna, 13. mzda](https://haszno.com/hu/allasok/kulso/694349) – HOFMANN WIZARD s.r.o. – Brno · **82** · 🆕
@@ -18,7 +19,7 @@
 - [Servisní technik](https://haszno.com/hu/allasok/kulso/690010) – HOFMANN WIZARD s.r.o. – Jihlava · **86** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO](https://haszno.com/hu/allasok/kulso/685267) – SilBi COMPANY s.r.o. – Czechia · remote · **82** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – SRBI A UKRAJINCI](https://haszno.com/hu/allasok/kulso/685266) – SilBi COMPANY s.r.o. – Czechia · remote · **84** · 🆕
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Jimmy Technologies – Czechia · **77** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Jimmy Technologies – Czechia · **75** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -7209,9 +7210,9 @@ Haszno Score: **58**/100
 
 ## Enehano Solutions s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Business Development Representative (BDR)](https://haszno.com/hu/allasok/kulso/544629) – 's-Hertogenbosch · **74**
+- [Business Development Representative (BDR)](https://haszno.com/hu/allasok/kulso/544629) – 's-Hertogenbosch · **70**
 
 ## ENERGIE Holding a.s. (2)
 

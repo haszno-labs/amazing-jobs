@@ -1,14 +1,14 @@
 # Other – Egyéb · Hungary – Magyarország
 
-141 open jobs · 89 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+142 open jobs · 90 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Thermo Fisher Scientific – Hungary · **72** · 🆕
 - [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Budapest · **77** · 🆕
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
-- [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/676266) – Canonical – Budapest · remote · **79** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -130,7 +130,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **79**/100
 
-- [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/676266) – Budapest · remote · **79** · 🆕
+- [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/676266) – Budapest · remote · **79**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
@@ -419,9 +419,9 @@ Haszno Score: **85**/100
 
 ## MVM (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Originator (Renewables &amp; Flexibility Markets)](https://haszno.com/hu/allasok/kulso/610147) – Budapest · **78**
+- [Originator (Renewables &amp; Flexibility Markets)](https://haszno.com/hu/allasok/kulso/610147) – Budapest · **73**
 
 ## Nestlé (1)
 
@@ -545,6 +545,12 @@ Haszno Score: **80**/100
 Haszno Score: **73**/100
 
 - [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/614877) – HB · **73**
+
+## Thermo Fisher Scientific (1)
+
+Haszno Score: **72**/100
+
+- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **72** · 🆕
 
 ## Tiszasas Községi Önkormányzat (1)
 

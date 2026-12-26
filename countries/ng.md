@@ -1,6 +1,6 @@
 # Nigeria – Nigéria
 
-7 open jobs · 6 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+6 open jobs · 5 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,9 +38,3 @@ Haszno Score: **68**/100
 
 - [Data Entry Clerk](https://haszno.com/hu/allasok/kulso/485600) – Nigeria · **68**
 - [Virtual Executive Administrative Assistant](https://haszno.com/hu/allasok/kulso/485481) – Nigeria · **68**
-
-## RMI (1)
-
-Haszno Score: **68**/100
-
-- [Senior Associate, Electricity Planning &amp; DER Expert – Africa Energy Program (Nig](https://haszno.com/hu/allasok/kulso/472967) – Nigeria · **68**

@@ -42,9 +42,9 @@ Haszno Score: **77**/100
 
 ## ALS SK, s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Vzorkár/ka pre akreditované laboratóriá - Bratislava a okolie](https://haszno.com/hu/allasok/kulso/609250) – Bratislavský kraj · **65**
+- [Vzorkár/ka pre akreditované laboratóriá - Bratislava a okolie](https://haszno.com/hu/allasok/kulso/609250) – Bratislavský kraj · **60**
 
 ## ant s.r.o. (1)
 

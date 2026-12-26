@@ -1,22 +1,10 @@
 # Sweden – Svédország
 
-11,089 open jobs · 2,480 companies · Haszno Score 74/100 · 🆕 95 new in 24 h
+11,089 open jobs · 2,480 companies · Haszno Score 74/100 · 🆕 91 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · **3** · [4](se-4.md)
-
-## Oatly AB (1)
-
-Haszno Score: **79**/100
-
-- [Security Risk Specialist at Oatly](https://haszno.com/hu/allasok/kulso/634571) – Malmö · **79**
-
-## Oberoende Liv i Jönköping, OLJA, Ekonomisk förening (1)
-
-Haszno Score: **64**/100
-
-- [Personlig assistent till en ung kvinna i centrala Jönköping](https://haszno.com/hu/allasok/kulso/586672) – Jönköping · **64**
 
 ## Ockelbos Personligaste Assistans AB (3)
 
@@ -709,10 +697,10 @@ Haszno Score: **72**/100
 
 ## Östgöta bc Entreprenad AB (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Stensättare och plattläggare till Norrköping](https://haszno.com/hu/allasok/kulso/541096) – Norrköping · **73**
-- [Maskinförare för gräsklippning – säsongen 2027](https://haszno.com/hu/allasok/kulso/541095) – Norrköping · **73**
+- [Stensättare och plattläggare till Norrköping](https://haszno.com/hu/allasok/kulso/541096) – Norrköping · **71**
+- [Maskinförare för gräsklippning – säsongen 2027](https://haszno.com/hu/allasok/kulso/541095) – Norrköping · **71**
 
 ## Östhammars kommun (1)
 

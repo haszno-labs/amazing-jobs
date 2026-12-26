@@ -72,9 +72,9 @@ Haszno Score: **74**/100
 
 ## Amrop Partners v.o.s. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Researcher (brigádnik)](https://haszno.com/hu/allasok/kulso/609223) – Amrop, Štefanovičova, Bratislava · **62**
+- [Researcher (brigádnik)](https://haszno.com/hu/allasok/kulso/609223) – Amrop, Štefanovičova, Bratislava · **57**
 
 ## ANDRITZ Slovakia s.r.o. (1)
 
@@ -1268,9 +1268,9 @@ Haszno Score: **75**/100
 
 ## TANGO TRANS s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Fakturant/ka, asistent/ka riaditeľa](https://haszno.com/hu/allasok/kulso/609234) – Kúpeľná 3, Prešov · **60**
+- [Fakturant/ka, asistent/ka riaditeľa](https://haszno.com/hu/allasok/kulso/609234) – Kúpeľná 3, Prešov · **55**
 
 ## Tatry mountain resorts, a.s. (8)
 

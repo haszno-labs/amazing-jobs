@@ -442,9 +442,9 @@ Haszno Score: **69**/100
 
 ## Ňakat, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Hľadáme kuriéra z Prešova alebo Košíc pre doručovanie zásielok so zodpovedným prístupom k práci - Staňte sa súčasťou nášho kuriérskeho tímu!](https://haszno.com/hu/allasok/kulso/609233) – Prešov · **70**
+- [Hľadáme kuriéra z Prešova alebo Košíc pre doručovanie zásielok so zodpovedným prístupom k práci - Staňte sa súčasťou nášho kuriérskeho tímu!](https://haszno.com/hu/allasok/kulso/609233) – Prešov · **65**
 
 ## NEOTECHNOLOGY, s.r.o. (1)
 
@@ -615,9 +615,9 @@ Haszno Score: **78**/100
 
 ## TANGO TRANS s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Fakturant/ka, asistent/ka riaditeľa](https://haszno.com/hu/allasok/kulso/609234) – Kúpeľná 3, Prešov · **60**
+- [Fakturant/ka, asistent/ka riaditeľa](https://haszno.com/hu/allasok/kulso/609234) – Kúpeľná 3, Prešov · **55**
 
 ## Tatra banka, a.s. (3)
 

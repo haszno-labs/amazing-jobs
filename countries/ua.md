@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-43 open jobs · 30 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+39 open jobs · 27 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,9 +46,9 @@ Haszno Score: **70**/100
 
 ## Centro.team (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Ukraine · **70**
+- [Junior Sales Coordinator](https://haszno.com/hu/allasok/kulso/609497) – Ukraine · **65**
 
 ## CommIT (1)
 
@@ -81,12 +81,6 @@ Haszno Score: **76**/100
 
 - [Cyber Incident Commander \| NDA](https://haszno.com/hu/allasok/kulso/637302) – Ukraine · remote · **76**
 
-## HIGHSCALE (1)
-
-Haszno Score: **65**/100
-
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/473044) – Ukraine · **65**
-
 ## Kyivstar (1)
 
 Haszno Score: **65**/100
@@ -105,13 +99,6 @@ Haszno Score: **68**/100
 Haszno Score: **72**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551604) – Ukraine · **72**
-
-## Mint Group (2)
-
-Haszno Score: **68**/100
-
-- [Affiliate Marketing Specialist](https://haszno.com/hu/allasok/kulso/473082) – Ukraine · **68**
-- [ASO Specialist](https://haszno.com/hu/allasok/kulso/473027) – Ukraine · **68**
 
 ## Nextiva (3)
 
@@ -138,12 +125,6 @@ Haszno Score: **64**/100
 Haszno Score: **70**/100
 
 - [Language Lead - Polish (Ukraine)](https://haszno.com/hu/allasok/kulso/496498) – Ukraine · **70**
-
-## Playtech (1)
-
-Haszno Score: **65**/100
-
-- [Junior Front End Developer](https://haszno.com/hu/allasok/kulso/473028) – Ukraine · **65**
 
 ## Precoro Inc (1)
 

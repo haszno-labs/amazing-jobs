@@ -326,9 +326,9 @@ Haszno Score: **80**/100
 
 ## Amrop Partners v.o.s. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Researcher (brigádnik)](https://haszno.com/hu/allasok/kulso/609223) – Amrop, Štefanovičova, Bratislava · **62**
+- [Researcher (brigádnik)](https://haszno.com/hu/allasok/kulso/609223) – Amrop, Štefanovičova, Bratislava · **57**
 
 ## ANASOFT APR, spol. s r.o. (2)
 
@@ -2081,11 +2081,11 @@ Haszno Score: **82**/100
 
 ## EuroView s.r.o. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Java / React Fullstack Developer – Banking Applications](https://haszno.com/hu/allasok/kulso/609231) – Bratislava · **73**
-- [ETL / DWH Analyst &amp; Developer (SQL, Oracle)](https://haszno.com/hu/allasok/kulso/609230) – Bratislava · **71**
-- [AI Operations / Application Support Engineer](https://haszno.com/hu/allasok/kulso/609229) – Bratislava · **71**
+- [Java / React Fullstack Developer – Banking Applications](https://haszno.com/hu/allasok/kulso/609231) – Bratislava · **68**
+- [ETL / DWH Analyst &amp; Developer (SQL, Oracle)](https://haszno.com/hu/allasok/kulso/609230) – Bratislava · **66**
+- [AI Operations / Application Support Engineer](https://haszno.com/hu/allasok/kulso/609229) – Bratislava · **66**
 - [Senior UNIX / IBM AIX Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/596039) – Bratislava · **68**
 
 ## Evo Spedition SK s. r. o. (1)
@@ -5673,7 +5673,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **65**/100
 
-- [IT / Cyber Security Auditor/ka](https://haszno.com/hu/allasok/kulso/609227) – Bratislava · **63**
+- [IT / Cyber Security Auditor/ka](https://haszno.com/hu/allasok/kulso/609227) – Bratislava · **58**
 - [Špecialista/ka Compliance pre oblasť AML/CFT](https://haszno.com/hu/allasok/kulso/595050) – Bratislava · **58**
 - [Fraud Risk špecialista/ka](https://haszno.com/hu/allasok/kulso/595049) – Bratislava · **58**
 - [Špecialista/ka pre AI v marketingu](https://haszno.com/hu/allasok/kulso/594799) – Bratislava · **63**

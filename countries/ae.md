@@ -65,7 +65,7 @@ Haszno Score: **71**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dubai, United Arab Emirates · **71**
 
-## Databricks (1)
+## databricks (1)
 
 Haszno Score: **75**/100
 

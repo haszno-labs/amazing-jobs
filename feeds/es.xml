@@ -5,7 +5,31 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/es.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T13:11:29.734Z</updated>
+  <updated>2026-12-26T14:11:43.243Z</updated>
+  <entry>
+    <title>ES - Coordinadores/as Locales – WEP</title>
+    <id>https://haszno.com/hu/allasok/kulso/697244</id>
+    <link href="https://haszno.com/hu/allasok/kulso/697244"/>
+    <published>2026-12-26T13:03:11.000Z</published>
+    <updated>2026-12-26T13:03:11.000Z</updated>
+    <summary>Spain · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Business Analyst – Open Assessment Technologies</title>
+    <id>https://haszno.com/hu/allasok/kulso/697303</id>
+    <link href="https://haszno.com/hu/allasok/kulso/697303"/>
+    <published>2026-12-26T12:12:10.000Z</published>
+    <updated>2026-12-26T12:12:10.000Z</updated>
+    <summary>Spain · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Docente de Emprendimiento y Elaboración de Planes de Empresa – Aula Virtual – Grupo Euroformac</title>
+    <id>https://haszno.com/hu/allasok/kulso/697316</id>
+    <link href="https://haszno.com/hu/allasok/kulso/697316"/>
+    <published>2026-12-26T12:09:09.000Z</published>
+    <updated>2026-12-26T12:09:09.000Z</updated>
+    <summary>Spain · Haszno Score 70/100</summary>
+  </entry>
   <entry>
     <title>Programador/a Senior Java (Sevilla) – Sopra Steria</title>
     <id>https://haszno.com/hu/allasok/kulso/689765</id>
@@ -381,29 +405,5 @@
     <published>2026-12-23T09:12:37.000Z</published>
     <updated>2026-12-23T09:12:37.000Z</updated>
     <summary>Spain · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Basque (Euskara) Language Project Contributor – Productive Playhouse</title>
-    <id>https://haszno.com/hu/allasok/kulso/638118</id>
-    <link href="https://haszno.com/hu/allasok/kulso/638118"/>
-    <published>2026-12-23T09:06:28.000Z</published>
-    <updated>2026-12-23T09:06:28.000Z</updated>
-    <summary>Spain · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Senior SAP Supply Chain Project Manager in Pharma – Fusion Consulting</title>
-    <id>https://haszno.com/hu/allasok/kulso/638148</id>
-    <link href="https://haszno.com/hu/allasok/kulso/638148"/>
-    <published>2026-12-23T08:46:53.000Z</published>
-    <updated>2026-12-23T08:46:53.000Z</updated>
-    <summary>Spain · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Docente Online para Clases de Refuerzo en Todas las Materias – Tusclasesparticulares</title>
-    <id>https://haszno.com/hu/allasok/kulso/631171</id>
-    <link href="https://haszno.com/hu/allasok/kulso/631171"/>
-    <published>2026-12-23T04:56:51.000Z</published>
-    <updated>2026-12-24T10:53:22.670Z</updated>
-    <summary>Spain · Haszno Score 73/100</summary>
   </entry>
 </feed>

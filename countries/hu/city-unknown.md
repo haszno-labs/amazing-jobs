@@ -292,10 +292,10 @@ Haszno Score: **70**/100
 
 ## Biggeorge Property Nyrt. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Vevőkoordinációs asszisztens](https://haszno.com/hu/allasok/kulso/619605) – Hungary · **75**
-- [Projekt- és Üzleti Kontroller](https://haszno.com/hu/allasok/kulso/524236) – Hungary · **70**
+- [Projekt- és Üzleti Kontroller](https://haszno.com/hu/allasok/kulso/524236) – Hungary · **68**
 - [Pénzügyi asszisztens](https://haszno.com/hu/allasok/kulso/450780) – Hungary · **68**
 - [Asset manager](https://haszno.com/hu/allasok/kulso/241719) – Hungary · **70**
 
@@ -2176,9 +2176,9 @@ Haszno Score: **70**/100
 
 ## n8n (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Head of Product Design](https://haszno.com/hu/allasok/kulso/610152) – Hungary · remote · **78**
+- [Head of Product Design](https://haszno.com/hu/allasok/kulso/610152) – Hungary · remote · **73**
 
 ## Nagarro (10)
 
@@ -3084,10 +3084,11 @@ Haszno Score: **67**/100
 - [Minőségellenőr 3](https://haszno.com/hu/allasok/kulso/497703) – Hungary · **67**
 - [Packing tréning adminisztrátor](https://haszno.com/hu/allasok/kulso/494636) – Hungary · **67**
 
-## Thermo Fisher Scientific (4)
+## Thermo Fisher Scientific (5)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
+- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **72** · 🆕
 - [Global Study Manager/Lead - FSP - EMEA](https://haszno.com/hu/allasok/kulso/696508) – Hungary · **74** · 🆕
 - [Study Manager - FSP - EMEA](https://haszno.com/hu/allasok/kulso/567060) – Hungary · **65**
 - [Customer Service Representative – Italian Speaker](https://haszno.com/hu/allasok/kulso/537761) – Hungary · **65**
@@ -3349,11 +3350,11 @@ Haszno Score: **69**/100
 
 ## Volga Partners (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [AI Evaluator - Musicians, Singers &amp; Music Students (0-3 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/658080) – Hungary · remote · **80**
 - [Spanish (Spain) \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/658077) – Hungary · remote · **78**
-- [Spanish (Spain) \| Labor &amp; Payroll HR Compliance Specialist (SME) - AI Evalutor](https://haszno.com/hu/allasok/kulso/525809) – Hungary · remote · **82**
+- [Spanish (Spain) \| Labor &amp; Payroll HR Compliance Specialist (SME) - AI Evalutor](https://haszno.com/hu/allasok/kulso/525809) – Hungary · remote · **80**
 - [Freelance Transcriptionist \| Hungarian Language (Task-Based)](https://haszno.com/hu/allasok/kulso/309313) – Hungary · remote · **79**
 
 ## Vorosvar Kft. (1)

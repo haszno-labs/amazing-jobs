@@ -123,9 +123,9 @@ Haszno Score: **81**/100
 
 ## Delirest Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Chef/konyhafőnök - Miskolc](https://haszno.com/hu/allasok/kulso/532540) – Szirmabesenyo · **78**
+- [Chef/konyhafőnök - Miskolc](https://haszno.com/hu/allasok/kulso/532540) – Szirmabesenyo · **76**
 
 ## Derek Bt. (1)
 
@@ -232,9 +232,9 @@ Haszno Score: **68**/100
 
 ## Helita Idegenforgalmi és Szallodafenntarto Korlátolt Felelősségű (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Hétvégi Szállodai Recepciós](https://haszno.com/hu/allasok/kulso/417765) – Budapest · **73**
+- [Hétvégi Szállodai Recepciós](https://haszno.com/hu/allasok/kulso/417765) – Budapest · **70**
 
 ## Hotel Garam Kft. (1)
 

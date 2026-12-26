@@ -1,11 +1,12 @@
 # France – Franciaország
 
-706 open jobs · 90 companies · Haszno Score 74/100 · 🆕 23 new in 24 h
+708 open jobs · 91 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
+- [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – SEIDOR – France · **77** · 🆕
 - [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – Sopra Steria – France · **67** · 🆕
 - [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – Sopra Steria – France · **77** · 🆕
 - [Ingénieur Systèmes - SG](https://haszno.com/hu/allasok/kulso/689769) – Sopra Steria – France · **77** · 🆕
@@ -35,6 +36,12 @@
 Haszno Score: **56**/100
 
 - [Développeur Python/AWS - H/F](https://haszno.com/hu/allasok/kulso/523518) – France · **56**
+
+## ACENSI (1)
+
+Haszno Score: **69**/100
+
+- [Développeur IA H/F](https://haszno.com/hu/allasok/kulso/697452) – Strasbourg, Grand Est, France · **69**
 
 ## Ad's up Consulting (3)
 
@@ -1047,10 +1054,11 @@ Haszno Score: **65**/100
 
 - [Responsable Architecture &amp; Coordination Workato (F/H)](https://haszno.com/hu/allasok/kulso/496443) – France · **65**
 
-## SEIDOR (4)
+## SEIDOR (5)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – France · **77** · 🆕
 - [Developer](https://haszno.com/hu/allasok/kulso/521346) – France · **70**
 - [DevOps Expert](https://haszno.com/hu/allasok/kulso/521334) – France · **70**
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/521330) – France · **70**

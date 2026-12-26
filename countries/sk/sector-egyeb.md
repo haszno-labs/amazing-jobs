@@ -252,9 +252,9 @@ Haszno Score: **60**/100
 
 ## Advokátska kancelária JUDr. Andrej Opet, s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Advokátsky koncipient / advokátska koncipientka](https://haszno.com/hu/allasok/kulso/609243) – Hroznová, Trenčín · **62**
+- [Advokátsky koncipient / advokátska koncipientka](https://haszno.com/hu/allasok/kulso/609243) – Hroznová, Trenčín · **57**
 
 ## Advokátska kancelária JUDr. Jakub Mandelík, s. r. o. (1)
 
@@ -612,9 +612,9 @@ Haszno Score: **67**/100
 
 ## ALS SK, s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Vzorkár/ka pre akreditované laboratóriá - Bratislava a okolie](https://haszno.com/hu/allasok/kulso/609250) – Bratislavský kraj · **65**
+- [Vzorkár/ka pre akreditované laboratóriá - Bratislava a okolie](https://haszno.com/hu/allasok/kulso/609250) – Bratislavský kraj · **60**
 
 ## ALTHAN, s.r.o. (1)
 
@@ -913,9 +913,9 @@ Haszno Score: **69**/100
 
 ## ASCENDENS s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Zubný lekár/ zubná lekárka](https://haszno.com/hu/allasok/kulso/609235) – J. Dalloša 1354/30, Sládkovičovo · **62**
+- [Zubný lekár/ zubná lekárka](https://haszno.com/hu/allasok/kulso/609235) – J. Dalloša 1354/30, Sládkovičovo · **57**
 
 ## ASCOMP spol. s r.o. (2)
 
@@ -4897,9 +4897,9 @@ Haszno Score: **72**/100
 
 ## GIUPA group s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Čašník / Čašníčka](https://haszno.com/hu/allasok/kulso/609236) – Peppe's, Mäsiarska, Košice · **60**
+- [Čašník / Čašníčka](https://haszno.com/hu/allasok/kulso/609236) – Peppe's, Mäsiarska, Košice · **55**
 
 ## GK services s. r. o. (1)
 
@@ -5087,9 +5087,9 @@ Haszno Score: **57**/100
 
 ## Green pig, s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/609245) – Poštová 10, Trnava · **64**
+- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/609245) – Poštová 10, Trnava · **59**
 
 ## Green Renewable Energy Company j.s.a. (4)
 
@@ -6854,9 +6854,9 @@ Haszno Score: **69**/100
 
 ## KRAVKY, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [upratovačka / upratovač](https://haszno.com/hu/allasok/kulso/609238) – Kutlíkova 17, Petržalka · **73**
+- [upratovačka / upratovač](https://haszno.com/hu/allasok/kulso/609238) – Kutlíkova 17, Petržalka · **68**
 
 ## KRONOSPAN, s.r.o. (5)
 

@@ -1,11 +1,12 @@
 # China – Kína
 
-67 open jobs · 43 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+67 open jobs · 43 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [AI Agent开发工程师](https://haszno.com/hu/allasok/kulso/697455) – 北京汽车研究总院有限公司 – Beijing, China · **69** · 🆕
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – Welo Global – China · remote · **83** · 🆕
 - [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – 成都创信信息技术有限公司 – Qingdao, Shandong, China · **78** · 🆕
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – BJAK – China · remote · **78** · 🆕
@@ -65,9 +66,9 @@ Haszno Score: **77**/100
 
 ## Bausch Health (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **70**
+- [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75**
 
 ## BJAK (13)
 
@@ -115,9 +116,9 @@ Haszno Score: **73**/100
 
 ## Cummins (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – China · **78**
+- [Technical Specialist - SQE 技术专家 - 供应商质量](https://haszno.com/hu/allasok/kulso/609586) – China · **73**
 
 ## Danaher (3)
 
@@ -126,12 +127,6 @@ Haszno Score: **78**/100
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **80**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **80**
 - [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **75**
-
-## DavionLabs (1)
-
-Haszno Score: **65**/100
-
-- [市场运营经理](https://haszno.com/hu/allasok/kulso/473108) – China · **65**
 
 ## Deloitte (1)
 
@@ -268,6 +263,12 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [Account Manager - Programmatic Advertising (China)](https://haszno.com/hu/allasok/kulso/533862) – China · **65**
+
+## 北京汽车研究总院有限公司 (1)
+
+Haszno Score: **69**/100
+
+- [AI Agent开发工程师](https://haszno.com/hu/allasok/kulso/697455) – Beijing, China · **69** · 🆕
 
 ## 友邦科技 (1)
 

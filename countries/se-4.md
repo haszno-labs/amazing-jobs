@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,089 open jobs · 2,480 companies · Haszno Score 74/100 · 🆕 95 new in 24 h
+11,089 open jobs · 2,480 companies · Haszno Score 74/100 · 🆕 91 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3247,12 +3247,12 @@ Haszno Score: **72**/100
 
 ## WeeDoo Works AB (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Ledsagare i Sollentuna](https://haszno.com/hu/allasok/kulso/586532) – Sollentuna · **73**
 - [Hemstädare i Åkersberga och norra Stockholm](https://haszno.com/hu/allasok/kulso/580167) – Sollentuna · **73**
 - [Snickare](https://haszno.com/hu/allasok/kulso/542198) – Sollentuna · **71**
-- [Flyttarbetare](https://haszno.com/hu/allasok/kulso/541094) – Sollentuna · **73**
+- [Flyttarbetare](https://haszno.com/hu/allasok/kulso/541094) – Sollentuna · **71**
 
 ## Wellspect AB (2)
 

@@ -1,11 +1,16 @@
 # Colombia – Kolumbia
 
-72 open jobs · 52 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+75 open jobs · 53 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Desarrollador Backend Java](https://haszno.com/hu/allasok/kulso/697254) – NTT DATA – Colombia · **77** · 🆕
+- [Buscamos Estudiantes en Áreas de Sistemas, Software para trabajar desde casa //](https://haszno.com/hu/allasok/kulso/697275) – EMTELCO S.A. – Colombia · **73** · 🆕
+- [Vendedor Call Center // Teletrabajo](https://haszno.com/hu/allasok/kulso/697277) – EMTELCO S.A. – Colombia · **73** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Mindrift – Colombia · **77** · 🆕
+- [SEO Analyst](https://haszno.com/hu/allasok/kulso/697362) – elev8.io – Colombia · **75** · 🆕
 - [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – SnappyCX – Colombia · **70** · 🆕
 - [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – RAB2B – Colombia · **73** · 🆕
 - [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – TaskUs – Colombia · **70** · 🆕
@@ -76,6 +81,19 @@ Haszno Score: **70**/100
 
 - [\[Job - 33063\] Senior Partner Account Manager, Colombia](https://haszno.com/hu/allasok/kulso/492542) – Colombia · **70**
 
+## elev8.io (1)
+
+Haszno Score: **75**/100
+
+- [SEO Analyst](https://haszno.com/hu/allasok/kulso/697362) – Colombia · **75** · 🆕
+
+## EMTELCO S.A. (2)
+
+Haszno Score: **73**/100
+
+- [Vendedor Call Center // Teletrabajo](https://haszno.com/hu/allasok/kulso/697277) – Colombia · **73** · 🆕
+- [Buscamos Estudiantes en Áreas de Sistemas, Software para trabajar desde casa //](https://haszno.com/hu/allasok/kulso/697275) – Colombia · **73** · 🆕
+
 ## Equisoft (1)
 
 Haszno Score: **65**/100
@@ -139,18 +157,6 @@ Haszno Score: **68**/100
 - [iOS &amp; Flutter Developer](https://haszno.com/hu/allasok/kulso/500878) – Colombia · **68**
 - [Senior Backend &amp; AI Agent Engineer](https://haszno.com/hu/allasok/kulso/492431) – Colombia · **68**
 
-## Influx (1)
-
-Haszno Score: **65**/100
-
-- [Agente de Call Center Bilingüe (English B2+/C1) Healthcare Call Center Represent](https://haszno.com/hu/allasok/kulso/472977) – Colombia · **65**
-
-## Keyrus (1)
-
-Haszno Score: **68**/100
-
-- [Business Developer (Data, AI &amp; Consulting)](https://haszno.com/hu/allasok/kulso/473045) – Colombia · **68**
-
 ## Localpayment (1)
 
 Haszno Score: **68**/100
@@ -159,9 +165,9 @@ Haszno Score: **68**/100
 
 ## Marketeros Agencia (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Asesor\@ Comercial Colombia](https://haszno.com/hu/allasok/kulso/609501) – Colombia · **73**
+- [Asesor\@ Comercial Colombia](https://haszno.com/hu/allasok/kulso/609501) – Colombia · **68**
 
 ## Mercado Libre (1)
 
@@ -175,10 +181,11 @@ Haszno Score: **70**/100
 
 - [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Colombia · **70**
 
-## Mindrift (3)
+## Mindrift (4)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Colombia · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582820) – Colombia · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/569138) – Colombia · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/551641) – Colombia · **72**
@@ -188,6 +195,12 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [Consultor SAP Senior Real Estate](https://haszno.com/hu/allasok/kulso/598612) – Colombia · **70**
+
+## NTT DATA (1)
+
+Haszno Score: **77**/100
+
+- [Desarrollador Backend Java](https://haszno.com/hu/allasok/kulso/697254) – Colombia · **77** · 🆕
 
 ## Peak Support (1)
 
@@ -332,9 +345,9 @@ Haszno Score: **77**/100
 
 ## Ualá (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Operational Risk Sr. Analyst](https://haszno.com/hu/allasok/kulso/609536) – Colombia · **70**
+- [Operational Risk Sr. Analyst](https://haszno.com/hu/allasok/kulso/609536) – Colombia · **65**
 
 ## Vozy (1)
 

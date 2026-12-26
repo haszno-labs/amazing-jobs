@@ -95,9 +95,9 @@ Haszno Score: **74**/100
 
 ## Amrop Partners v.o.s. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Researcher (brigádnik)](https://haszno.com/hu/allasok/kulso/609223) – Amrop, Štefanovičova, Bratislava · **62**
+- [Researcher (brigádnik)](https://haszno.com/hu/allasok/kulso/609223) – Amrop, Štefanovičova, Bratislava · **57**
 
 ## AnalytX s.r.o. (1)
 
@@ -281,9 +281,9 @@ Haszno Score: **82**/100
 
 ## BP AUTO s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Automechanik,Pneuservis technik,](https://haszno.com/hu/allasok/kulso/609224) – Priekopská 120, Martin · **70**
+- [Automechanik,Pneuservis technik,](https://haszno.com/hu/allasok/kulso/609224) – Priekopská 120, Martin · **65**
 
 ## Brightpick s. r. o. (3)
 
@@ -672,9 +672,9 @@ Haszno Score: **74**/100
 
 ## EuroView s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI Operations / Application Support Engineer](https://haszno.com/hu/allasok/kulso/609229) – Bratislava · **71**
+- [AI Operations / Application Support Engineer](https://haszno.com/hu/allasok/kulso/609229) – Bratislava · **66**
 
 ## eustream, a.s. (1)
 
@@ -1701,9 +1701,9 @@ Haszno Score: **82**/100
 
 ## Performia s. r. o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Technik /čka výroby a montáže-klampiar /ka, ktorý/á dokáže namontovať to čo vyrobí.](https://haszno.com/hu/allasok/kulso/609239) – Ružomberok · **67**
+- [Technik /čka výroby a montáže-klampiar /ka, ktorý/á dokáže namontovať to čo vyrobí.](https://haszno.com/hu/allasok/kulso/609239) – Ružomberok · **62**
 - [Zástupca /-kyňa stavbyvedúceho pre inžinierske siete - junior](https://haszno.com/hu/allasok/kulso/584464) – Košice · **71**
 
 ## Persona Grata HR s.r.o. (2)

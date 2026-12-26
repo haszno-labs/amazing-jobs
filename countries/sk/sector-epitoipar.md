@@ -476,9 +476,9 @@ Haszno Score: **76**/100
 
 ## STOLAMED PLUS,s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Servisný technik požiarno-technických zariadení](https://haszno.com/hu/allasok/kulso/609237) – Ružomberok · **70**
+- [Servisný technik požiarno-technických zariadení](https://haszno.com/hu/allasok/kulso/609237) – Ružomberok · **65**
 
 ## Stores inSPORTline SK, s. r. o. (3)
 

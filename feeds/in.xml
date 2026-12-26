@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/in.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T12:11:31.032Z</updated>
+  <updated>2026-12-26T14:11:43.243Z</updated>
+  <entry>
+    <title>Video &amp; Image Curation Intern – Unravel Technologies</title>
+    <id>https://haszno.com/hu/allasok/kulso/697392</id>
+    <link href="https://haszno.com/hu/allasok/kulso/697392"/>
+    <published>2026-12-26T11:50:17.000Z</published>
+    <updated>2026-12-26T11:50:17.000Z</updated>
+    <summary>India · Haszno Score 70/100</summary>
+  </entry>
   <entry>
     <title>Practice Test Content Editor, Earth Science (Contract) – Study.com</title>
     <id>https://haszno.com/hu/allasok/kulso/689724</id>
@@ -69,14 +77,6 @@
     <published>2026-12-26T05:42:30.173Z</published>
     <updated>2026-12-26T05:42:30.173Z</updated>
     <summary>Bhopal, Madhya Pradesh, India · Haszno Score 71/100</summary>
-  </entry>
-  <entry>
-    <title>Applied AI Engineer – Nextpower</title>
-    <id>https://haszno.com/hu/allasok/kulso/685806</id>
-    <link href="https://haszno.com/hu/allasok/kulso/685806"/>
-    <published>2026-12-26T02:41:41.247Z</published>
-    <updated>2026-12-26T02:41:41.247Z</updated>
-    <summary>Hyderabad, Telangana, India · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Senior Statistical Programmer FSP – Cytel</title>
@@ -327,6 +327,14 @@
     <summary>Hyderabad, Telangana, India · Haszno Score 74/100</summary>
   </entry>
   <entry>
+    <title>Applied AI Engineer – Nextpower</title>
+    <id>https://haszno.com/hu/allasok/kulso/685806</id>
+    <link href="https://haszno.com/hu/allasok/kulso/685806"/>
+    <published>2026-12-25T00:00:00.000Z</published>
+    <updated>2026-12-26T14:11:43.243Z</updated>
+    <summary>Hyderabad, Telangana, India · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
     <title>Managing Technology and Innovation (4CR)- Online Facilitation – LINC Education</title>
     <id>https://haszno.com/hu/allasok/kulso/666369</id>
     <link href="https://haszno.com/hu/allasok/kulso/666369"/>
@@ -397,13 +405,5 @@
     <published>2026-12-24T18:44:21.000Z</published>
     <updated>2026-12-24T18:44:21.000Z</updated>
     <summary>India · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Infrastructure Windows IT System Engineer – Eurofins</title>
-    <id>https://haszno.com/hu/allasok/kulso/662049</id>
-    <link href="https://haszno.com/hu/allasok/kulso/662049"/>
-    <published>2026-12-24T18:38:15.000Z</published>
-    <updated>2026-12-24T18:38:15.000Z</updated>
-    <summary>India · Haszno Score 77/100</summary>
   </entry>
 </feed>

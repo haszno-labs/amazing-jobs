@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-72 open jobs · 47 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+70 open jobs · 46 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -307,13 +307,6 @@ Haszno Score: **79**/100
 Haszno Score: **73**/100
 
 - [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Singapore · **73**
-
-## Volga Partners (2)
-
-Haszno Score: **70**/100
-
-- [User Experience Study Tester - OKX Crypto Exchange](https://haszno.com/hu/allasok/kulso/473000) – Singapore · **70**
-- [Vietnam Corporate &amp; Legal Specialist (SME) - AI Evaluator, Vietnamese](https://haszno.com/hu/allasok/kulso/472993) – Singapore · **70**
 
 ## Zscaler (1)
 

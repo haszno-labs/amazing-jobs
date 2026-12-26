@@ -1,12 +1,8 @@
 # Veszprém · Hungary – Magyarország
 
-38 open jobs · 34 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+38 open jobs · 34 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Filmlogistics B V Magyarországi Fióktelepe – Veszprém · **78** · 🆕
 
 ## AmRest Holdings SE (1)
 
@@ -60,7 +56,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Veszprém · **78** · 🆕
+- [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Veszprém · **78**
 
 ## Finance Sales Hungary Kft. (1)
 

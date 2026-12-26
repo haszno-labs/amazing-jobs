@@ -6,6 +6,31 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## Nyíregyházi Tankerületi Központ (1)
+
+Haszno Score: **75**/100
+
+- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **75**
+
+## Nyiri Ugyvedi Iroda (1)
+
+Haszno Score: **78**/100
+
+- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/499341) – Budapest · **78**
+
+## Nyirsegviz Zrt. (2)
+
+Haszno Score: **81**/100
+
+- [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **81**
+- [Kontroller](https://haszno.com/hu/allasok/kulso/669312) – Nyíregyháza · **81**
+
+## Oander Technologies Kft. (1)
+
+Haszno Score: **73**/100
+
+- [Projekt- és ügyfélmenedzser (account+PM) – e-kereskedelem, vállalkozói](https://haszno.com/hu/allasok/kulso/499325) – Budapest · **73**
+
 ## Oberbank (1)
 
 Haszno Score: **81**/100
@@ -247,7 +272,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **81**/100
 
-- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **83** · 🆕
+- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **83**
 - [Szerviz- és karbantartási vezető](https://haszno.com/hu/allasok/kulso/234153) – Székesfehérvár · **78**
 
 ## P &amp; P Pékáru Kft. (1)
@@ -909,7 +934,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Épületkarbantartási koordinátor (Azonnali kezdéssel)](https://haszno.com/hu/allasok/kulso/687531) – Kornye · **88** · 🆕
+- [Épületkarbantartási koordinátor (Azonnali kezdéssel)](https://haszno.com/hu/allasok/kulso/687531) – Kornye · **88**
 - [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Budapest · **88**
 - [FM területi vezető](https://haszno.com/hu/allasok/kulso/629724) – Hungary · **80**
 - [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/601386) – Budapest · **79**
@@ -1436,7 +1461,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Szenior TAO tanácsadó](https://haszno.com/hu/allasok/kulso/678687) – Budapest · **83** · 🆕
+- [Szenior TAO tanácsadó](https://haszno.com/hu/allasok/kulso/678687) – Budapest · **83**
 - [Senior könyvelő](https://haszno.com/hu/allasok/kulso/178574) – Budapest · **73**
 
 ## RTL (2)
@@ -1672,7 +1697,7 @@ Haszno Score: **73**/100
 
 ## Schott Hungary Kft. (7)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [HR Generalista (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589204) – Lukacshaza · **80**
 - [Gépkezelő (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589196) – Lukacshaza · **80**
@@ -1680,7 +1705,7 @@ Haszno Score: **80**/100
 - [Csomagoló / Vizuális ellenőr (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589194) – Lukacshaza · **80**
 - [Metrológiai mérnök (m/f/d)\*](https://haszno.com/hu/allasok/kulso/546303) – Lukacshaza · **80**
 - [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **83**
-- [Mechanikus karbantartó (m/f/d)\*](https://haszno.com/hu/allasok/kulso/171100) – Lukacshaza · **75**
+- [Mechanikus karbantartó (m/f/d)\*](https://haszno.com/hu/allasok/kulso/171100) – Lukacshaza · **71**
 
 ## Schwarzmuller Kft. (1)
 
@@ -2251,7 +2276,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Szállítmányozási vezető](https://haszno.com/hu/allasok/kulso/678562) – Budapest · **81** · 🆕
+- [Szállítmányozási vezető](https://haszno.com/hu/allasok/kulso/678562) – Budapest · **81**
 - [Futár](https://haszno.com/hu/allasok/kulso/640317) – Budapest · **86**
 - [Laboratóriumi technikus](https://haszno.com/hu/allasok/kulso/571960) – Kiralyegyhaza · **76**
 - [Munka- és tűzvédelmi koordinátor](https://haszno.com/hu/allasok/kulso/546252) – Hungary · **68**
@@ -2976,10 +3001,11 @@ Haszno Score: **73**/100
 - [Executive housekeeper](https://haszno.com/hu/allasok/kulso/434329) – Budapest · **73**
 - [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/276658) – Budapest · **70**
 
-## Thermo Fisher Scientific (8)
+## Thermo Fisher Scientific (9)
 
 Haszno Score: **73**/100
 
+- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **72** · 🆕
 - [Global Study Manager/Lead - FSP - EMEA](https://haszno.com/hu/allasok/kulso/696508) – Hungary · **74** · 🆕
 - [Regulatory Affairs Manager (Global Clinical Trial Applications)](https://haszno.com/hu/allasok/kulso/696500) – Budapest · **84**
 - [Sr Customer Service Representative - Spanish Speaker](https://haszno.com/hu/allasok/kulso/624268) – Budapest · **82**
@@ -3389,10 +3415,10 @@ Haszno Score: **73**/100
 
 ## Uni Smart Iskolaszövetkezet (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/678602) – Budapest · **83** · 🆕
-- [HR gyakornok cseh/szlovák nyelvtudással](https://haszno.com/hu/allasok/kulso/524153) – Budapest · **78**
+- [HR gyakornok cseh/szlovák nyelvtudással](https://haszno.com/hu/allasok/kulso/524153) – Budapest · **76**
 - [Czech/Slovak and English speaking Customer Service Student Representative](https://haszno.com/hu/allasok/kulso/515971) – Budapest · **76**
 
 ## Unicredit Bank Zrt. (4)
@@ -3715,9 +3741,9 @@ Haszno Score: **86**/100
 
 ## Veolia Energia Magyarország Zrt. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **83**
+- [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **81**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **81**
 - [Betanuló kazángépész](https://haszno.com/hu/allasok/kulso/171077) – Nyíregyháza · **73**
 
@@ -3881,11 +3907,11 @@ Haszno Score: **70**/100
 
 ## Volga Partners (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [AI Evaluator - Musicians, Singers &amp; Music Students (0-3 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/658080) – Hungary · remote · **80**
 - [Spanish (Spain) \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/658077) – Hungary · remote · **78**
-- [Spanish (Spain) \| Labor &amp; Payroll HR Compliance Specialist (SME) - AI Evalutor](https://haszno.com/hu/allasok/kulso/525809) – Hungary · remote · **82**
+- [Spanish (Spain) \| Labor &amp; Payroll HR Compliance Specialist (SME) - AI Evalutor](https://haszno.com/hu/allasok/kulso/525809) – Hungary · remote · **80**
 - [Freelance Transcriptionist \| Hungarian Language (Task-Based)](https://haszno.com/hu/allasok/kulso/309313) – Hungary · remote · **79**
 
 ## Volta Energy Solutions Hungary Kft. (2)

@@ -1,11 +1,15 @@
 # Philippines – Fülöp-szigetek
 
-168 open jobs · 111 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
+171 open jobs · 113 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [NOC Engineer](https://haszno.com/hu/allasok/kulso/697287) – 8x8 – Philippines · **70** · 🆕
+- [Project Assistant - Full Remote](https://haszno.com/hu/allasok/kulso/697355) – Cube Care – Philippines · **77** · 🆕
+- [Operations Representative - Permanent WFH](https://haszno.com/hu/allasok/kulso/697363) – Supply Chimp – Philippines · **70** · 🆕
+- [Accounting and Finance Manager](https://haszno.com/hu/allasok/kulso/697397) – Horizon Advisors – Philippines · **70** · 🆕
 - [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689725) – Study.com – Philippines · **73** · 🆕
 - [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689739) – Study.com – Philippines · **73** · 🆕
 - [Salesforce Order Processing Specialist](https://haszno.com/hu/allasok/kulso/688744) – LevelUp – Philippines · remote · **82** · 🆕
@@ -26,6 +30,12 @@
 Haszno Score: **76**/100
 
 - [Sales Representative (Philippines)](https://haszno.com/hu/allasok/kulso/533930) – Philippines · **76**
+
+## 8x8 (1)
+
+Haszno Score: **70**/100
+
+- [NOC Engineer](https://haszno.com/hu/allasok/kulso/697287) – Philippines · **70** · 🆕
 
 ## Acadsoc (2)
 
@@ -100,9 +110,9 @@ Haszno Score: **78**/100
 
 ## Boogie Consulting &amp; Projects (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Philippines · **70**
+- [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Philippines · **65**
 
 ## C9 Staff (1)
 
@@ -171,10 +181,11 @@ Haszno Score: **73**/100
 
 - [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – Philippines · remote · **73**
 
-## Cube Care (3)
+## Cube Care (4)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
+- [Project Assistant - Full Remote](https://haszno.com/hu/allasok/kulso/697355) – Philippines · **77** · 🆕
 - [Human Resources Generalist - Full Remote](https://haszno.com/hu/allasok/kulso/517226) – Philippines · **70**
 - [Sales Team Manager (B2B) - Full Remote](https://haszno.com/hu/allasok/kulso/517166) – Philippines · **70**
 - [Marketing Director - Full Remote](https://haszno.com/hu/allasok/kulso/509183) – Philippines · **70**
@@ -283,12 +294,6 @@ Haszno Score: **65**/100
 
 - [Senior Electrical Engineer](https://haszno.com/hu/allasok/kulso/481308) – Philippines · **65**
 
-## GE Vernova (1)
-
-Haszno Score: **70**/100
-
-- [Senior Digital Project Manager (Grid Software)](https://haszno.com/hu/allasok/kulso/473114) – Philippines · **70**
-
 ## Gloss (1)
 
 Haszno Score: **70**/100
@@ -306,6 +311,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/666459) – Philippines · **70**
+
+## Horizon Advisors (1)
+
+Haszno Score: **70**/100
+
+- [Accounting and Finance Manager](https://haszno.com/hu/allasok/kulso/697397) – Philippines · **70** · 🆕
 
 ## Inizio Medical (2)
 
@@ -571,9 +582,9 @@ Haszno Score: **70**/100
 
 ## Sonic Electronix (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Philippines · **70**
+- [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Philippines · **65**
 
 ## Sourcefit (1)
 
@@ -621,6 +632,12 @@ Haszno Score: **73**/100
 
 - [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689739) – Philippines · **73** · 🆕
 - [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689725) – Philippines · **73** · 🆕
+
+## Supply Chimp (1)
+
+Haszno Score: **70**/100
+
+- [Operations Representative - Permanent WFH](https://haszno.com/hu/allasok/kulso/697363) – Philippines · **70** · 🆕
 
 ## SupportNinja (1)
 

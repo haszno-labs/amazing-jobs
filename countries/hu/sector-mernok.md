@@ -1,15 +1,14 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-222 open jobs · 155 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+222 open jobs · 155 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Gyakorlott hídtervező mérnök](https://haszno.com/hu/allasok/kulso/687628) – Msc Mernoki Tervezo és Tanacsado Kft. – Hungary · **70** · 🆕
 - [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – MOL Group – Tiszaújváros · **78** · 🆕
 - [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Freudenberg Sealing Technologies Kft. – Kecskemét · **86** · 🆕
-- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Ozon Kft. – Székesfehérvár · **83** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -563,15 +562,15 @@ Haszno Score: **79**/100
 
 ## MOL Group (7)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
 - [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – Tiszaújváros · **78** · 🆕
 - [Üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/681786) – Budapest · **82**
 - [Senior Production Technology Engineer](https://haszno.com/hu/allasok/kulso/681785) – Budapest · **80**
 - [Irányítástechnikai tervezőmérnök (Önálló tervező)](https://haszno.com/hu/allasok/kulso/681781) – Budapest · **82**
-- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – Százhalombatta · **80**
-- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – Százhalombatta · **80**
-- [Vezető üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/610153) – Budapest · **82**
+- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – Százhalombatta · **75**
+- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – Százhalombatta · **75**
+- [Vezető üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/610153) – Budapest · **77**
 
 ## Mol Nyrt. (1)
 
@@ -629,7 +628,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **83**/100
 
-- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **83** · 🆕
+- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **83**
 
 ## Pannon Viz Zrt. (1)
 

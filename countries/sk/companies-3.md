@@ -2199,9 +2199,9 @@ Haszno Score: **68**/100
 
 ## Ňakat, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Hľadáme kuriéra z Prešova alebo Košíc pre doručovanie zásielok so zodpovedným prístupom k práci - Staňte sa súčasťou nášho kuriérskeho tímu!](https://haszno.com/hu/allasok/kulso/609233) – Prešov · **70**
+- [Hľadáme kuriéra z Prešova alebo Košíc pre doručovanie zásielok so zodpovedným prístupom k práci - Staňte sa súčasťou nášho kuriérskeho tímu!](https://haszno.com/hu/allasok/kulso/609233) – Prešov · **65**
 
 ## Nakladatelství C.H.Beck, s.r.o.,organizačná zložka (1)
 
@@ -3996,9 +3996,9 @@ Haszno Score: **77**/100
 
 ## Performia s. r. o. (7)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Technik /čka výroby a montáže-klampiar /ka, ktorý/á dokáže namontovať to čo vyrobí.](https://haszno.com/hu/allasok/kulso/609239) – Ružomberok · **67**
+- [Technik /čka výroby a montáže-klampiar /ka, ktorý/á dokáže namontovať to čo vyrobí.](https://haszno.com/hu/allasok/kulso/609239) – Ružomberok · **62**
 - [Správca bytových domov – hľadáme človeka, ktorý vie držať veci pod kontrolou](https://haszno.com/hu/allasok/kulso/596076) – Drobného 27, Bratislava · **65**
 - [Manažér/ka prevádzky v BOUTIQUE Hotel ELIZABETH &amp; WELLNESS\*](https://haszno.com/hu/allasok/kulso/585329) – Kysucké Nové Mesto · **71**
 - [Šéfkuchár/ka som zmyslom pre 4 detail v BOUTIGUE Hotel ELIZABETH &amp; WELLNESS](https://haszno.com/hu/allasok/kulso/585323) – Kysucké Nové Mesto · **69**

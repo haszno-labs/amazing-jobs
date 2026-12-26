@@ -1,11 +1,12 @@
 # Luxembourg – Luxemburg
 
-164 open jobs · 15 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+165 open jobs · 16 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/697304) – Open Assessment Technologies – Luxembourg · **73** · 🆕
 - [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/680708) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 - [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/680709) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 
@@ -150,6 +151,12 @@ Haszno Score: **70**/100
 
 - [Infirmier en pédiatrie (M/F/D)](https://haszno.com/hu/allasok/kulso/549459) – Luxemburg · **70**
 - [Médecins spécialistes en gériatrie](https://haszno.com/hu/allasok/kulso/549458) – Luxemburg · **70**
+
+## Open Assessment Technologies (1)
+
+Haszno Score: **73**/100
+
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/697304) – Luxembourg · **73** · 🆕
 
 ## Post Luxembourg (6)
 

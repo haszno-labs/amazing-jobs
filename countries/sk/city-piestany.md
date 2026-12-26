@@ -229,9 +229,9 @@ Haszno Score: **77**/100
 
 ## SlavicGastro s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Slavic tím hľadá hlavného kuchára](https://haszno.com/hu/allasok/kulso/609226) – SLAVIC VÝČAP, Radlinského, Piešťany · **60**
+- [Slavic tím hľadá hlavného kuchára](https://haszno.com/hu/allasok/kulso/609226) – SLAVIC VÝČAP, Radlinského, Piešťany · **55**
 
 ## Slovenská sporiteľňa, a.s. (1)
 

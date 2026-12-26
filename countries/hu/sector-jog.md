@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-64 open jobs · 56 companies · Haszno Score 76/100
+66 open jobs · 58 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,6 +17,12 @@ Haszno Score: **89**/100
 
 - [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/660400) – Budapest · remote · **83**
 - [Sr. Manager, Compliance](https://haszno.com/hu/allasok/kulso/253240) – Budapest, Hungary (Hybrid) · **95**
+
+## ACCA Careers (1)
+
+Haszno Score: **75**/100
+
+- [Regulatory Capital Associate (SA-CCR)](https://haszno.com/hu/allasok/kulso/696526) – Budapest · **75**
 
 ## Atlas HXM (1)
 
@@ -48,6 +54,12 @@ Haszno Score: **78**/100
 
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/640322) – Budapest · **78**
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/601340) – Hungary · **77**
+
+## BlackRock (1)
+
+Haszno Score: **76**/100
+
+- [Vice President, EMEA Employee Compliance Advisory](https://haszno.com/hu/allasok/kulso/696528) – Budapest · remote · **76**
 
 ## Bosch (2)
 

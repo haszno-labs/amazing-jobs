@@ -1,11 +1,12 @@
 # Switzerland – Svájc
 
-239 open jobs · 37 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+239 open jobs · 38 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Fractional Director of Finance/Head of Finance](https://haszno.com/hu/allasok/kulso/697401) – Aztec Foundation – Switzerland · **70** · 🆕
 - [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – ELP Consult Ltd. – Switzerland · **81** · 🆕
 
 ## ABB (21)
@@ -54,12 +55,17 @@ Haszno Score: **76**/100
 - [Automechanik](https://haszno.com/hu/allasok/kulso/567085) – Hauptstrasse 70, 9323 Steinach, Schweiz · **77**
 - [Automechanik](https://haszno.com/hu/allasok/kulso/547660) – Hauptstrasse 70, 9323 Steinach, Schweiz · **77**
 
-## BucherInvest GmbH (2)
+## Aztec Foundation (1)
+
+Haszno Score: **70**/100
+
+- [Fractional Director of Finance/Head of Finance](https://haszno.com/hu/allasok/kulso/697401) – Switzerland · **70** · 🆕
+
+## BucherInvest GmbH (1)
 
 Haszno Score: **76**/100
 
 - [Praktikant/In HR](https://haszno.com/hu/allasok/kulso/504907) – Switzerland · **76**
-- [Führungskraft / Quereinsteiger](https://haszno.com/hu/allasok/kulso/473131) – Switzerland · **76**
 
 ## Cloudflare (1)
 
@@ -338,9 +344,9 @@ Haszno Score: **71**/100
 
 ## Sobi (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Switzerland · **80**
+- [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Switzerland · **75**
 
 ## Speechify (1)
 
@@ -350,9 +356,9 @@ Haszno Score: **70**/100
 
 ## TEAM PARTNERS (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – Switzerland · **70**
+- [Ingénieur ·e – développeur·euse Editique - CCM/ECM](https://haszno.com/hu/allasok/kulso/609524) – Switzerland · **65**
 
 ## Tenable (1)
 

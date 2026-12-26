@@ -1,19 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,613 open jobs · 1,290 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
+3,614 open jobs · 1,291 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Tameson (2)
-
-Haszno Score: **72**/100
-
-- [Head of Technical Content](https://haszno.com/hu/allasok/kulso/331159) – remote · **73**
-- [Marketing Analytics Specialist - Paid Acquisition](https://haszno.com/hu/allasok/kulso/185234) – remote · **71**
 
 ## Tangible (4)
 
@@ -454,6 +447,12 @@ Haszno Score: **74**/100
 - [Product Manager - Lion Studios](https://haszno.com/hu/allasok/kulso/256390) – remote · **76**
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/248876) – remote · **76**
 - [Ad Monetisation Analyst](https://haszno.com/hu/allasok/kulso/2383) – remote · **67**
+
+## TripleTen (1)
+
+Haszno Score: **76**/100
+
+- [Outbound Sales Development Representative USA](https://haszno.com/hu/allasok/kulso/696536) – remote · **76** · 🆕
 
 ## TRM Labs (5)
 
@@ -908,9 +907,9 @@ Haszno Score: **87**/100
 
 ## vidIQ (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Security Engineer](https://haszno.com/hu/allasok/kulso/519707) – remote · **71**
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/519707) – remote · **73**
 
 ## Vimachem (1)
 
@@ -937,7 +936,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Business Development Representative (German speaking)](https://haszno.com/hu/allasok/kulso/680182) – remote · **75** · 🆕
+- [Business Development Representative (German speaking)](https://haszno.com/hu/allasok/kulso/680182) – remote · **75**
 
 ## Virtuozzo (2)
 
@@ -1104,17 +1103,17 @@ Haszno Score: **67**/100
 
 ## Welo Global (26)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [English to Belarusian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/679224) – remote · **77**
 - [English to Bosnian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/650390) – remote · **81**
-- [English to German (Switzerland) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/522756) – remote · **81**
-- [English to Lao Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/522750) – remote · **81**
-- [English to Latvian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/522749) – remote · **81**
-- [English to Estonian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/522745) – remote · **81**
-- [English to German Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522355) – remote · **83**
-- [English to Polish Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522209) – remote · **83**
-- [English to French (France) Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522204) – remote · **83**
+- [English to German (Switzerland) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/522756) – remote · **79**
+- [English to Lao Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/522750) – remote · **79**
+- [English to Latvian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/522749) – remote · **79**
+- [English to Estonian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/522745) – remote · **79**
+- [English to German Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522355) – remote · **81**
+- [English to Polish Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522209) – remote · **81**
+- [English to French (France) Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522204) – remote · **81**
 - [English to Latvian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/508303) – remote · **79**
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455437) – remote · **81**
 - [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **76**

@@ -1,18 +1,10 @@
 # Sweden – Svédország
 
-11,089 open jobs · 2,480 companies · Haszno Score 74/100 · 🆕 95 new in 24 h
+11,089 open jobs · 2,480 companies · Haszno Score 74/100 · 🆕 91 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
-
-## Gotlands Hemtjänster AB (3)
-
-Haszno Score: **75**/100
-
-- [Undersköterskor till Visby](https://haszno.com/hu/allasok/kulso/575595) – Gotland · **75**
-- [Undersköterskor till Hemse](https://haszno.com/hu/allasok/kulso/575589) – Gotland · **75**
-- [Undersköterskor till Klintehamn](https://haszno.com/hu/allasok/kulso/575586) – Gotland · **75**
 
 ## Gotlandsglass AB (1)
 
@@ -3120,7 +3112,7 @@ Haszno Score: **79**/100
 - [Vi söker erfarna traversförare](https://haszno.com/hu/allasok/kulso/584139) – Västerås · **77**
 - [Lastbilsmontör till kund i Göteborg](https://haszno.com/hu/allasok/kulso/574105) – Göteborg · **77**
 - [Maskinoperatörer till Lindab Byggpartner](https://haszno.com/hu/allasok/kulso/541738) – Piteå · **75**
-- [Ekonom till Prefabmästarna](https://haszno.com/hu/allasok/kulso/541097) – Piteå · **77**
+- [Ekonom till Prefabmästarna](https://haszno.com/hu/allasok/kulso/541097) – Piteå · **75**
 
 ## Konsultverket Sverige AB (6)
 
@@ -4845,15 +4837,15 @@ Haszno Score: **72**/100
 
 ## Magnusson, Pontus (7)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Apputvecklare, Swift (iPhone och Mac) hos Numera](https://haszno.com/hu/allasok/kulso/541092) – Sweden · **61**
-- [Fullstackutvecklare, TypeScript hos Numera](https://haszno.com/hu/allasok/kulso/541091) – Sweden · **61**
-- [Kundtjänst och support hos Numera](https://haszno.com/hu/allasok/kulso/541090) – Sweden · **61**
-- [Driftansvarig, servrar och säkerhet hos Numera](https://haszno.com/hu/allasok/kulso/541089) – Sweden · **61**
-- [Redovisningsekonom, produkt och regler hos Numera](https://haszno.com/hu/allasok/kulso/541088) – Sweden · **61**
-- [UX- och gränssnittsdesigner hos Numera](https://haszno.com/hu/allasok/kulso/541087) – Sweden · **61**
-- [Marknadsförare, innehåll och tillväxt hos Numera](https://haszno.com/hu/allasok/kulso/541086) – Sweden · **61**
+- [Apputvecklare, Swift (iPhone och Mac) hos Numera](https://haszno.com/hu/allasok/kulso/541092) – Sweden · **59**
+- [Fullstackutvecklare, TypeScript hos Numera](https://haszno.com/hu/allasok/kulso/541091) – Sweden · **59**
+- [Kundtjänst och support hos Numera](https://haszno.com/hu/allasok/kulso/541090) – Sweden · **59**
+- [Driftansvarig, servrar och säkerhet hos Numera](https://haszno.com/hu/allasok/kulso/541089) – Sweden · **59**
+- [Redovisningsekonom, produkt och regler hos Numera](https://haszno.com/hu/allasok/kulso/541088) – Sweden · **59**
+- [UX- och gränssnittsdesigner hos Numera](https://haszno.com/hu/allasok/kulso/541087) – Sweden · **59**
+- [Marknadsförare, innehåll och tillväxt hos Numera](https://haszno.com/hu/allasok/kulso/541086) – Sweden · **59**
 
 ## Majority Sweden AB (1)
 
@@ -5204,9 +5196,9 @@ Haszno Score: **72**/100
 
 ## Meebuz Liners AB (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Taxiförare till Uber, Bolt och friåkning – hela Stockholm](https://haszno.com/hu/allasok/kulso/541093) – Södertälje · **74**
+- [Taxiförare till Uber, Bolt och friåkning – hela Stockholm](https://haszno.com/hu/allasok/kulso/541093) – Södertälje · **72**
 
 ## Megger Sweden AB (2)
 
@@ -6073,9 +6065,9 @@ Haszno Score: **69**/100
 
 ## Newr AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Interim Finance Manager/Controller - Start omgående](https://haszno.com/hu/allasok/kulso/541085) – Stockholm · **72**
+- [Interim Finance Manager/Controller - Start omgående](https://haszno.com/hu/allasok/kulso/541085) – Stockholm · **70**
 
 ## NEWREST INFLIGHT SWEDEN AB (1)
 
@@ -6455,7 +6447,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **69**/100
 
-- [Nordiska Folkhögskolan söker kreativ och erfaren kökschef](https://haszno.com/hu/allasok/kulso/676388) – Kungälv · **69** · 🆕
+- [Nordiska Folkhögskolan söker kreativ och erfaren kökschef](https://haszno.com/hu/allasok/kulso/676388) – Kungälv · **69**
 
 ## Nordkalk Aktiebolag (1)
 
@@ -6902,3 +6894,15 @@ Haszno Score: **78**/100
 Haszno Score: **72**/100
 
 - [Inköpschef med logistikansvar - Nitton93](https://haszno.com/hu/allasok/kulso/580470) – Örebro · **72**
+
+## Oatly AB (1)
+
+Haszno Score: **79**/100
+
+- [Security Risk Specialist at Oatly](https://haszno.com/hu/allasok/kulso/634571) – Malmö · **79**
+
+## Oberoende Liv i Jönköping, OLJA, Ekonomisk förening (1)
+
+Haszno Score: **64**/100
+
+- [Personlig assistent till en ung kvinna i centrala Jönköping](https://haszno.com/hu/allasok/kulso/586672) – Jönköping · **64**

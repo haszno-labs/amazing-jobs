@@ -1,6 +1,6 @@
 # Poland – Lengyelország
 
-616 open jobs · 101 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+613 open jobs · 99 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -213,9 +213,9 @@ Haszno Score: **72**/100
 
 ## ContactLink Solutions (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Polish Interpreter](https://haszno.com/hu/allasok/kulso/609442) – Poland · **73**
+- [Polish Interpreter](https://haszno.com/hu/allasok/kulso/609442) – Poland · **68**
 
 ## Coupa Software, Inc. (1)
 
@@ -229,13 +229,7 @@ Haszno Score: **77**/100
 
 - [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Poland · **77**
 
-## DIB Travel (1)
-
-Haszno Score: **65**/100
-
-- [Travel Support Agent – Swedish Language](https://haszno.com/hu/allasok/kulso/473138) – Poland · **65**
-
-## Digital Forms (12)
+## Digital Forms (11)
 
 Haszno Score: **74**/100
 
@@ -250,7 +244,6 @@ Haszno Score: **74**/100
 - [Business Analyst (Mid)](https://haszno.com/hu/allasok/kulso/481428) – Poland · **70**
 - [Mobile Developer (Senior)](https://haszno.com/hu/allasok/kulso/477225) – Poland · **70**
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/477174) – Poland · **70**
-- [Product Owner (Mid)](https://haszno.com/hu/allasok/kulso/473106) – Poland · **70**
 
 ## Distro (1)
 
@@ -386,12 +379,6 @@ Haszno Score: **65**/100
 Haszno Score: **80**/100
 
 - [Technical Customer Support Associate (Day Weekend and Bank Holiday Shifts)](https://haszno.com/hu/allasok/kulso/620923) – Poland · remote · **80**
-
-## Kariery w firmie AUTENTI Sp. z o.o. (1)
-
-Haszno Score: **73**/100
-
-- [Sales Director \| SME &amp; Corporate](https://haszno.com/hu/allasok/kulso/473070) – Poland · **73**
 
 ## KGHM Polska Miedz (17)
 

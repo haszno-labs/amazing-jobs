@@ -1,6 +1,6 @@
 # Mexico – Mexikó
 
-148 open jobs · 99 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+145 open jobs · 97 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,9 +33,9 @@ Haszno Score: **76**/100
 
 ## Accendra Health, Inc. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [M365 Platform Engineer](https://haszno.com/hu/allasok/kulso/609468) – Mexico · **81**
+- [M365 Platform Engineer](https://haszno.com/hu/allasok/kulso/609468) – Mexico · **76**
 
 ## AIT Worldwide Logistics (1)
 
@@ -287,9 +287,9 @@ Haszno Score: **70**/100
 
 ## INFUSE (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/609606) – Mexico · **75**
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/609606) – Mexico · **70**
 
 ## Ingredion (1)
 
@@ -337,11 +337,11 @@ Haszno Score: **80**/100
 
 ## micro1 (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Medical Doctor / Physician (Mexico Only)](https://haszno.com/hu/allasok/kulso/472962) – Mexico · **78**
+- [Medical Doctor / Physician (Mexico Only)](https://haszno.com/hu/allasok/kulso/472962) – Mexico · **73**
 
-## Mindrift (5)
+## Mindrift (4)
 
 Haszno Score: **72**/100
 
@@ -349,13 +349,6 @@ Haszno Score: **72**/100
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mexico · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573400) – Mexico · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573383) – Mexico · **72**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/473042) – Mexico · **70**
-
-## Moaddel Law Firm, A.P.C. (1)
-
-Haszno Score: **68**/100
-
-- [Senior Paralegal (Immigration)](https://haszno.com/hu/allasok/kulso/473153) – Mexico · **68**
 
 ## Motive (3)
 
@@ -542,12 +535,6 @@ Haszno Score: **80**/100
 
 - [Lead Product Analyst](https://haszno.com/hu/allasok/kulso/679573) – Mexico · remote · **80**
 - [Senior SecOps Engineer](https://haszno.com/hu/allasok/kulso/679572) – Mexico · remote · **80**
-
-## Tech9 (1)
-
-Haszno Score: **65**/100
-
-- [Senior Fullstack Engineer (.Net)](https://haszno.com/hu/allasok/kulso/472980) – Mexico · **65**
 
 ## The Nielsen Company (2)
 

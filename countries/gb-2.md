@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,652 open jobs · 1,104 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
+4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 49 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -748,6 +748,12 @@ Haszno Score: **68**/100
 
 - [MSP Sales Specialist](https://haszno.com/hu/allasok/kulso/573394) – United Kingdom · **68**
 
+## Securys Limited (1)
+
+Haszno Score: **78**/100
+
+- [Marketing &amp; BD Officer](https://haszno.com/hu/allasok/kulso/697335) – United Kingdom · **78** · 🆕
+
 ## Sellick Partnership (3)
 
 Haszno Score: **75**/100
@@ -825,6 +831,12 @@ Haszno Score: **73**/100
 
 - [Payroll Officer](https://haszno.com/hu/allasok/kulso/617727) – Weymouth · **76**
 - [Italian Credit Controller](https://haszno.com/hu/allasok/kulso/554986) – Oxford · **70**
+
+## Shero Commerce Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Director of Delivery](https://haszno.com/hu/allasok/kulso/697381) – United Kingdom · **78** · 🆕
 
 ## Shorterm Group (1)
 
@@ -1392,7 +1404,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **82**/100
 
-- [Senior Field Engineer - UK](https://haszno.com/hu/allasok/kulso/679333) – United Kingdom · remote · **82** · 🆕
+- [Senior Field Engineer - UK](https://haszno.com/hu/allasok/kulso/679333) – United Kingdom · remote · **82**
 
 ## Telespazio (6)
 
@@ -1786,11 +1798,11 @@ Haszno Score: **81**/100
 
 ## TJX (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/684578) – United Kingdom · **77** · 🆕
 - [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **77**
-- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **77**
+- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **72**
 - [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **72**
 
 ## TLTP Education (7)
@@ -2015,7 +2027,7 @@ Haszno Score: **74**/100
 - [Drug and Alcohol Client Advisor](https://haszno.com/hu/allasok/kulso/550061) – Manchester · **74**
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **76**
 - [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549107) – Norwich · **71**
-- [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **80**
+- [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **78**
 
 ## Twilio (1)
 
@@ -2084,12 +2096,6 @@ Haszno Score: **75**/100
 Haszno Score: **71**/100
 
 - [Sales Engineer (UK)](https://haszno.com/hu/allasok/kulso/476560) – United Kingdom · remote · **71**
-
-## USA The Nature Conservancy (1)
-
-Haszno Score: **68**/100
-
-- [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/472974) – United Kingdom · **68**
 
 ## Valsoft Corporation (3)
 
@@ -2541,10 +2547,10 @@ Haszno Score: **75**/100
 - [Night Manager](https://haszno.com/hu/allasok/kulso/553715) – Nottingham · **76**
 - [Fresh Food Manager](https://haszno.com/hu/allasok/kulso/553713) – Haverfordwest · **76**
 - [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/543635) – Newtown · **74**
-- [Customer Assistant - Service](https://haszno.com/hu/allasok/kulso/543634) – Newtown · **76**
-- [Market Street Baker](https://haszno.com/hu/allasok/kulso/543633) – Newtown · **78**
-- [Driver - Home Delivery](https://haszno.com/hu/allasok/kulso/543632) – Seaham · **76**
-- [Online Team Leader](https://haszno.com/hu/allasok/kulso/543631) – Seaham · **74**
+- [Customer Assistant - Service](https://haszno.com/hu/allasok/kulso/543634) – Newtown · **74**
+- [Market Street Baker](https://haszno.com/hu/allasok/kulso/543633) – Newtown · **76**
+- [Driver - Home Delivery](https://haszno.com/hu/allasok/kulso/543632) – Seaham · **74**
+- [Online Team Leader](https://haszno.com/hu/allasok/kulso/543631) – Seaham · **72**
 - [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/541686) – Paisley · **76**
 
 ## WNS Global Services (1)

@@ -1,11 +1,12 @@
 # Bulgaria – Bulgária
 
-1,252 open jobs · 451 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
+1,253 open jobs · 452 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Mindrift – Bulgaria · **77** · 🆕
 - [BG\_TEST\_Java Developer (m-f-d)](https://haszno.com/hu/allasok/kulso/689788) – Sopra Steria – Bulgaria · **77** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
@@ -323,6 +324,12 @@ Haszno Score: **57**/100
 Haszno Score: **75**/100
 
 - [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Bulgaria · **75**
+
+## Mindrift (1)
+
+Haszno Score: **77**/100
+
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Bulgaria · **77** · 🆕
 
 ## MMDSmart Ltd (2)
 

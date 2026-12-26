@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,185 open jobs · 1,094 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+4,185 open jobs · 1,095 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2646,9 +2646,9 @@ Haszno Score: **60**/100
 
 ## Sysdig (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Italy · **75**
+- [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Italy · **70**
 
 ## team.blue (1)
 

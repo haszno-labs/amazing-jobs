@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-22 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+22 open jobs · 17 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -86,10 +86,10 @@ Haszno Score: **70**/100
 
 ## Shippit (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Indonesia · **73**
-- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **73**
+- [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **68**
 
 ## Tether Operations Limited (1)
 

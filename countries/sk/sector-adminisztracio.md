@@ -2196,9 +2196,9 @@ Haszno Score: **70**/100
 
 ## TANGO TRANS s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Fakturant/ka, asistent/ka riaditeľa](https://haszno.com/hu/allasok/kulso/609234) – Kúpeľná 3, Prešov · **60**
+- [Fakturant/ka, asistent/ka riaditeľa](https://haszno.com/hu/allasok/kulso/609234) – Kúpeľná 3, Prešov · **55**
 
 ## Tate &amp; Lyle Boleraz, s.r.o. (1)
 

@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/bg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T08:11:35.101Z</updated>
+  <updated>2026-12-26T14:11:43.243Z</updated>
+  <entry>
+    <title>Remote POV video recording, choose your own hours – Mindrift</title>
+    <id>https://haszno.com/hu/allasok/kulso/697265</id>
+    <link href="https://haszno.com/hu/allasok/kulso/697265"/>
+    <published>2026-12-26T12:30:55.000Z</published>
+    <updated>2026-12-26T12:30:55.000Z</updated>
+    <summary>Bulgaria · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>BG_TEST_Java Developer (m-f-d) – Sopra Steria</title>
     <id>https://haszno.com/hu/allasok/kulso/689788</id>
@@ -397,13 +405,5 @@
     <published>2026-12-22T00:00:00.000Z</published>
     <updated>2026-12-22T00:00:00.000Z</updated>
     <summary>София · Haszno Score 64/100</summary>
-  </entry>
-  <entry>
-    <title>СПЕЦИАЛИСТ ОБСЛУЖВАНЕ НА КЛИЕНТИ – Ейч Ар Сървисиз ЕООД</title>
-    <id>https://haszno.com/hu/allasok/kulso/623073</id>
-    <link href="https://haszno.com/hu/allasok/kulso/623073"/>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <summary>София · Haszno Score 52/100</summary>
   </entry>
 </feed>

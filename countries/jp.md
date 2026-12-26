@@ -77,10 +77,10 @@ Haszno Score: **75**/100
 
 ## FunkyCorp (2)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
-- [Localization Quality Controller - Korean - Project-based Freelance Position](https://haszno.com/hu/allasok/kulso/573522) – Japan · **68**
-- [Freelance English - Korean or Japanese - Korean Linguist](https://haszno.com/hu/allasok/kulso/573521) – Japan · **68**
+- [Localization Quality Controller - Korean - Project-based Freelance Position](https://haszno.com/hu/allasok/kulso/573522) – Japan · **73**
+- [Freelance English - Korean or Japanese - Korean Linguist](https://haszno.com/hu/allasok/kulso/573521) – Japan · **73**
 
 ## GitLab (4)
 
@@ -93,9 +93,9 @@ Haszno Score: **77**/100
 
 ## Hyred (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Japan · **70**
+- [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Japan · **65**
 
 ## Instructure (1)
 
@@ -178,9 +178,9 @@ Haszno Score: **78**/100
 
 ## Whistle (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Sales Development Representative - Japan SaaS](https://haszno.com/hu/allasok/kulso/609634) – Japan · **75**
+- [Sales Development Representative - Japan SaaS](https://haszno.com/hu/allasok/kulso/609634) – Japan · **70**
 
 ## ZOLL Medical (1)
 

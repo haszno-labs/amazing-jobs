@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/rs.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T08:11:35.101Z</updated>
+  <updated>2026-12-26T14:11:43.243Z</updated>
+  <entry>
+    <title>Python Engineer – Data &amp; ML Pipelines – BlueGrid D.O.O.</title>
+    <id>https://haszno.com/hu/allasok/kulso/697347</id>
+    <link href="https://haszno.com/hu/allasok/kulso/697347"/>
+    <published>2026-12-26T12:02:11.000Z</published>
+    <updated>2026-12-26T12:02:11.000Z</updated>
+    <summary>Serbia · Haszno Score 70/100</summary>
+  </entry>
   <entry>
     <title>AI Solutions Engineer - Agents &amp; Automation – HeadQuarters</title>
     <id>https://haszno.com/hu/allasok/kulso/689803</id>
@@ -397,13 +405,5 @@
     <published>2026-12-25T00:00:00.000Z</published>
     <updated>2026-12-25T00:00:00.000Z</updated>
     <summary>Surčin · Haszno Score 62/100</summary>
-  </entry>
-  <entry>
-    <title>Magacioner u carinskom skladištu vozila – Ventum Cars d.o.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/687850</id>
-    <link href="https://haszno.com/hu/allasok/kulso/687850"/>
-    <published>2026-12-25T00:00:00.000Z</published>
-    <updated>2026-12-25T00:00:00.000Z</updated>
-    <summary>Subotica · Haszno Score 59/100</summary>
   </entry>
 </feed>

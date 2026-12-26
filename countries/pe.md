@@ -1,6 +1,6 @@
 # Peru
 
-116 open jobs · 19 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+115 open jobs · 19 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -49,9 +49,9 @@ Haszno Score: **70**/100
 
 - [Intérprete Bilingüe Remoto / Inglés B2+ / Elige tus horas de trabajo](https://haszno.com/hu/allasok/kulso/689700) – Peru · **70** · 🆕
 
-## GEA Internacional (9)
+## GEA Internacional (8)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Todo remoto! Sé parte de nuestro gran equipo / Sin experiencia / Claro Perú - Ga](https://haszno.com/hu/allasok/kulso/671010) – Peru · **77**
 - [Trabajo Remoto/ Asesor de Atención al cliente/ Sueldo Fijo y Bonos - Capacitacio](https://haszno.com/hu/allasok/kulso/657519) – Peru · **77**
@@ -61,7 +61,6 @@ Haszno Score: **73**/100
 - [Trabaja desde casa/ Horario 9 a 6/ Descansa Domingos/ Asesor Comercial Claro Per](https://haszno.com/hu/allasok/kulso/513225) – Peru · **70**
 - [Remoto /Asesor de ventas Claro/Ingreso inmediato 1230 fijo mas 800 de comisión -](https://haszno.com/hu/allasok/kulso/489228) – Peru · **70**
 - [¡Trabaja Remoto ! Gana mas de 1600 Asesores de Atencion al Cliente - C/SIN Exper](https://haszno.com/hu/allasok/kulso/477320) – Peru · **70**
-- [Remoto/ Recepcionista de llamadas Postpago Chile/ Asesor Comercial Claro - Call](https://haszno.com/hu/allasok/kulso/473096) – Peru · **70**
 
 ## Konecta Brasil (8)
 
@@ -78,9 +77,9 @@ Haszno Score: **69**/100
 
 ## Marketeros Agencia (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **73**
+- [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **68**
 
 ## MDY (3)
 

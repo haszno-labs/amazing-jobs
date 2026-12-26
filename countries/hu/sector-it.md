@@ -297,9 +297,9 @@ Haszno Score: **62**/100
 
 ## Dam Invisible Technology Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior Szolgáltatásmenedzser](https://haszno.com/hu/allasok/kulso/532432) – Budapest · **78**
+- [Senior Szolgáltatásmenedzser](https://haszno.com/hu/allasok/kulso/532432) – Budapest · **76**
 
 ## Darwin Recruitment (1)
 
@@ -461,7 +461,7 @@ Haszno Score: **78**/100
 - [Senior Full Stack Engineer (Backend-Heavy)](https://haszno.com/hu/allasok/kulso/61669) – Hungary · remote · **80**
 - [Security Software Engineer](https://haszno.com/hu/allasok/kulso/60405) – Hungary · remote · **76**
 
-## EWOR (1)
+## Ewor (1)
 
 Haszno Score: **91**/100
 
@@ -890,10 +890,10 @@ Haszno Score: **71**/100
 
 ## MOL Group (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Junior BI Developer](https://haszno.com/hu/allasok/kulso/686965) – Budapest · **78**
-- [MDM és Katalógus Menedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/610150) – Százhalombatta · **80**
+- [MDM és Katalógus Menedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/610150) – Százhalombatta · **75**
 
 ## Mol It Digital Gbs Kft. (1)
 
@@ -1387,9 +1387,9 @@ Haszno Score: **80**/100
 
 ## Veolia Energia Magyarország Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **83**
+- [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **81**
 
 ## Veszpremi Foegyhazmegye (1)
 

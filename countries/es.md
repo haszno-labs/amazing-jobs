@@ -1,11 +1,14 @@
 # Spain – Spanyolország
 
-249 open jobs · 113 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
+246 open jobs · 114 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
+- [ES - Coordinadores/as Locales](https://haszno.com/hu/allasok/kulso/697244) – WEP – Spain · **70** · 🆕
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/697303) – Open Assessment Technologies – Spain · **73** · 🆕
+- [Docente de Emprendimiento y Elaboración de Planes de Empresa – Aula Virtual](https://haszno.com/hu/allasok/kulso/697316) – Grupo Euroformac – Spain · **70** · 🆕
 - [Programador/a Senior Java (Sevilla)](https://haszno.com/hu/allasok/kulso/689765) – Sopra Steria – Spain · **77** · 🆕
 - [Programador Cobol con francés](https://haszno.com/hu/allasok/kulso/689778) – Sopra Steria – Spain · **77** · 🆕
 - [My Test Job for SBS Spain](https://haszno.com/hu/allasok/kulso/689782) – Sopra Steria – Spain · **77** · 🆕
@@ -68,9 +71,9 @@ Haszno Score: **79**/100
 
 ## Airalo (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Frontend Engineer](https://haszno.com/hu/allasok/kulso/609546) – Spain · **80**
+- [Frontend Engineer](https://haszno.com/hu/allasok/kulso/609546) – Spain · **75**
 
 ## Aitana (1)
 
@@ -251,14 +254,12 @@ Haszno Score: **65**/100
 
 - [Software Engineer (NodeJS)](https://haszno.com/hu/allasok/kulso/509190) – Spain · **65**
 
-## Experience IT (4)
+## Experience IT (2)
 
 Haszno Score: **69**/100
 
 - [Ingeniero/a DevOps Junior. 100% Remoto. Inglés B2](https://haszno.com/hu/allasok/kulso/602855) – Spain · **70**
 - [Consultor/a SAP S/4HANA EAM \| PM. Remoto](https://haszno.com/hu/allasok/kulso/489248) – Spain · **68**
-- [Analista Programador/a Java. Remoto](https://haszno.com/hu/allasok/kulso/473149) – Spain · **68**
-- [Analista Funcional de Aplicaciones - Remoto](https://haszno.com/hu/allasok/kulso/473089) – Spain · **68**
 
 ## Falcon Funded (1)
 
@@ -321,6 +322,12 @@ Haszno Score: **75**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/591142) – Spain · remote · **78**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/491732) – Spain · remote · **71**
+
+## Grupo Euroformac (1)
+
+Haszno Score: **70**/100
+
+- [Docente de Emprendimiento y Elaboración de Planes de Empresa – Aula Virtual](https://haszno.com/hu/allasok/kulso/697316) – Spain · **70** · 🆕
 
 ## Grupo NS (2)
 
@@ -393,13 +400,12 @@ Haszno Score: **70**/100
 - [Data Analyst French Native Speaker (Python &amp; SQL) - Spain Remote](https://haszno.com/hu/allasok/kulso/500851) – Spain · **70**
 - [Clinical Trial Manager](https://haszno.com/hu/allasok/kulso/500835) – Spain · **70**
 
-## IRIUM (3)
+## IRIUM (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
 - [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – Spain · **75**
 - [Especialista en Comunicaciones / Redes (Cisco)](https://haszno.com/hu/allasok/kulso/602950) – Spain · **70**
-- [Consultor/a sap brim](https://haszno.com/hu/allasok/kulso/473143) – Spain · **68**
 
 ## Ironhack (1)
 
@@ -409,11 +415,11 @@ Haszno Score: **65**/100
 
 ## Job&amp;Talent (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [HQ - Finance Systems Analyst](https://haszno.com/hu/allasok/kulso/609437) – Spain · **75**
+- [HQ - Finance Systems Analyst](https://haszno.com/hu/allasok/kulso/609437) – Spain · **70**
 
-## knowmad mood (7)
+## knowmad mood (6)
 
 Haszno Score: **72**/100
 
@@ -423,7 +429,6 @@ Haszno Score: **72**/100
 - [Principal Architect + IA Generativa (100% Remoto)](https://haszno.com/hu/allasok/kulso/513216) – Spain · **70**
 - [Junior Java Developer + IA \| 100% Remoto](https://haszno.com/hu/allasok/kulso/504791) – Spain · **70**
 - [Senior Java Software Engineer \| 100% Remoto](https://haszno.com/hu/allasok/kulso/481384) – Spain · **70**
-- [GRC Specialist (100% Remoto)](https://haszno.com/hu/allasok/kulso/473129) – Spain · **70**
 
 ## Lifebit (1)
 
@@ -440,9 +445,9 @@ Haszno Score: **71**/100
 
 ## Logicalis Spain (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Administrador/a de Sistemas Linux/Unix Senior](https://haszno.com/hu/allasok/kulso/609456) – Spain · **70**
+- [Administrador/a de Sistemas Linux/Unix Senior](https://haszno.com/hu/allasok/kulso/609456) – Spain · **65**
 
 ## Magnific (1)
 
@@ -497,6 +502,12 @@ Haszno Score: **58**/100
 Haszno Score: **69**/100
 
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/635310) – Camas, Andalusia, Spain · **69**
+
+## Open Assessment Technologies (1)
+
+Haszno Score: **73**/100
+
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/697303) – Spain · **73** · 🆕
 
 ## OpenAI (1)
 
@@ -759,12 +770,6 @@ Haszno Score: **70**/100
 
 - [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/509107) – Spain · **70**
 
-## Twtspain (1)
-
-Haszno Score: **73**/100
-
-- [Analista Programador/a Full Stack Java &amp; Angular \| 100% Remoto (España)](https://haszno.com/hu/allasok/kulso/473125) – Spain · **73**
-
 ## Utopia Co-Living (2)
 
 Haszno Score: **75**/100
@@ -831,11 +836,11 @@ Haszno Score: **78**/100
 - [Andromeda Delta - Audio Transcription Adjudicator V2 - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/435182) – Spain · remote · **74**
 - [Andromeda Delta - Audio Transcription Rater V2 - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/422661) – Spain · remote · **74**
 
-## WorkMotion (1)
+## WEP (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Jr CS Account Manager (German Speaker)](https://haszno.com/hu/allasok/kulso/473132) – Spain · **68**
+- [ES - Coordinadores/as Locales](https://haszno.com/hu/allasok/kulso/697244) – Spain · **70** · 🆕
 
 ## Zone &amp;\#038; Co (1)
 

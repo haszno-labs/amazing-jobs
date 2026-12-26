@@ -1,11 +1,15 @@
 # Argentina – Argentína
 
-64 open jobs · 47 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+67 open jobs · 48 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Mindrift – Argentina · **77** · 🆕
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Mindrift – Argentina · **77** · 🆕
+- [PPC Specialist](https://haszno.com/hu/allasok/kulso/697352) – elev8.io – Argentina · **75** · 🆕
+- [Backlinks Analyst](https://haszno.com/hu/allasok/kulso/697379) – elev8.io – Argentina · **75** · 🆕
 - [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Allata – Argentina · **70** · 🆕
 - [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – RAB2B – Argentina · **73** · 🆕
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Tort Experts – Argentina · **70** · 🆕
@@ -36,9 +40,9 @@ Haszno Score: **72**/100
 
 ## Areti Bank (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Argentina · **78**
+- [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Argentina · **73**
 
 ## Avenga (1)
 
@@ -75,6 +79,13 @@ Haszno Score: **79**/100
 Haszno Score: **65**/100
 
 - [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – Argentina · **65**
+
+## elev8.io (2)
+
+Haszno Score: **75**/100
+
+- [Backlinks Analyst](https://haszno.com/hu/allasok/kulso/697379) – Argentina · **75** · 🆕
+- [PPC Specialist](https://haszno.com/hu/allasok/kulso/697352) – Argentina · **75** · 🆕
 
 ## Elevenlabs (1)
 
@@ -146,14 +157,15 @@ Haszno Score: **68**/100
 
 - [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **68**
 
-## Mindrift (4)
+## Mindrift (5)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Argentina · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Argentina · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **72**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/473094) – Argentina · **70**
 
 ## Mitto (1)
 

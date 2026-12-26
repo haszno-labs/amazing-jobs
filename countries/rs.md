@@ -1,11 +1,12 @@
 # Serbia – Szerbia
 
-1,911 open jobs · 1,159 companies · Haszno Score 60/100 · 🆕 5 new in 24 h
+1,911 open jobs · 1,159 companies · Haszno Score 60/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Python Engineer – Data &amp; ML Pipelines](https://haszno.com/hu/allasok/kulso/697347) – BlueGrid D.O.O. – Serbia · **70** · 🆕
 - [AI Solutions Engineer - Agents &amp; Automation](https://haszno.com/hu/allasok/kulso/689803) – HeadQuarters – Serbia · **75** · 🆕
 - [Security Monitoring Agent (Entry Level)](https://haszno.com/hu/allasok/kulso/687894) – Birdseye Virtual Presence d.o.o. – Beograd · **62** · 🆕
 - [Ekspert u prodaji](https://haszno.com/hu/allasok/kulso/687892) – Moto-Plast d.o.o. – Nova Pazova · **62** · 🆕
@@ -1080,6 +1081,12 @@ Haszno Score: **61**/100
 Haszno Score: **54**/100
 
 - [Higijeničarka/Higijeničar](https://haszno.com/hu/allasok/kulso/557494) – Beograd · **54**
+
+## BlueGrid D.O.O. (1)
+
+Haszno Score: **70**/100
+
+- [Python Engineer – Data &amp; ML Pipelines](https://haszno.com/hu/allasok/kulso/697347) – Serbia · **70** · 🆕
 
 ## Bluesky Global Nails d.o.o. (1)
 
@@ -3356,12 +3363,6 @@ Haszno Score: **59**/100
 Haszno Score: **59**/100
 
 - [Noćni recepcioner](https://haszno.com/hu/allasok/kulso/608815) – Beograd · **59**
-
-## Joyful Craftsmen AG (1)
-
-Haszno Score: **73**/100
-
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/473135) – Serbia · **73**
 
 ## JP Gradsko stambeno Beograd (5)
 

@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,624 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
+7,625 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1203,10 +1203,10 @@ Haszno Score: **67**/100
 
 ## Jimmy Technologies (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Czechia · **77** · 🆕
-- [Senior GenAI Engineer](https://haszno.com/hu/allasok/kulso/569211) – Czechia · **72**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Czechia · **75** · 🆕
+- [Senior GenAI Engineer](https://haszno.com/hu/allasok/kulso/569211) – Czechia · **70**
 
 ## Jindřich Rejthar velkoobchod s.r.o. (3)
 
@@ -6112,10 +6112,11 @@ Haszno Score: **65**/100
 - [Head of Sales &amp; Marketing (e-commerce)](https://haszno.com/hu/allasok/kulso/545514) – Brno · **60**
 - [Seniorní obchodník pro B2B \| Pomáhej zavedeným firmám získat náskok proti konkurenci 🚀](https://haszno.com/hu/allasok/kulso/543287) – Brno · **69**
 
-## Mindrift (1)
+## Mindrift (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697415) – Czechia · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593052) – Czechia · **72**
 
 ## Mindwell (1)

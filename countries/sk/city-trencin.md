@@ -6,9 +6,9 @@
 
 ## Advokátska kancelária JUDr. Andrej Opet, s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Advokátsky koncipient / advokátska koncipientka](https://haszno.com/hu/allasok/kulso/609243) – Hroznová, Trenčín · **62**
+- [Advokátsky koncipient / advokátska koncipientka](https://haszno.com/hu/allasok/kulso/609243) – Hroznová, Trenčín · **57**
 
 ## Akebono Brake Slovakia s. r. o. (1)
 

@@ -65,9 +65,9 @@ Haszno Score: **75**/100
 
 ## Lienka DD, n.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Pridajte sa k nášmu tímu ako zdravotná sestra v stabilnej firme](https://haszno.com/hu/allasok/kulso/609241) – Dyčka, Vráble · **62**
+- [Pridajte sa k nášmu tímu ako zdravotná sestra v stabilnej firme](https://haszno.com/hu/allasok/kulso/609241) – Dyčka, Vráble · **57**
 
 ## MAGNUM Co.,s.r.o. (1)
 

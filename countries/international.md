@@ -1,13 +1,14 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,255 open jobs · 1,617 companies · Haszno Score 73/100 · 🆕 54 new in 24 h
+5,255 open jobs · 1,618 companies · Haszno Score 73/100 · 🆕 50 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (54)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (50)
 
+- [Outbound Sales Development Representative USA](https://haszno.com/hu/allasok/kulso/696536) – TripleTen – remote · **76** · 🆕
 - [Bilingual Analyst - Punjabi Expert](https://haszno.com/hu/allasok/kulso/694507) – Mercor – remote · **76** · 🆕
 - [Staff Technical Writer](https://haszno.com/hu/allasok/kulso/696087) – GitLab – remote · **81** · 🆕
 - [Staff Product Designer, AI Models](https://haszno.com/hu/allasok/kulso/696090) – GitLab – Israel, Poland, United Kingdom · remote · **81** · 🆕
@@ -47,8 +48,7 @@
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/682480) – Esko – remote · **78** · 🆕
 - [Product Manager](https://haszno.com/hu/allasok/kulso/680176) – MailerLite – remote · **83** · 🆕
 - [Network Automation Engineer, GPU Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/680177) – Corvex – remote · **72** · 🆕
-- [Data Scientist, Senior \[full remote from EU or BR\]](https://haszno.com/hu/allasok/kulso/680178) – FCamara – remote · **81** · 🆕
-- … 14 more, marked 🆕 in the company list (all parts)
+- … 10 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (10)
 
@@ -683,10 +683,10 @@ Haszno Score: **74**/100
 
 ## Alvotech (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Control Strategy Expert, MS&amp;T](https://haszno.com/hu/allasok/kulso/480022) – remote · **80**
-- [Senior Specialist - F&amp;F MSAT](https://haszno.com/hu/allasok/kulso/410941) – remote · **78**
+- [Senior Specialist - F&amp;F MSAT](https://haszno.com/hu/allasok/kulso/410941) – remote · **75**
 
 ## AmerisourceBergen (1)
 
@@ -2747,9 +2747,9 @@ Haszno Score: **71**/100
 
 ## Cushman &amp; Wakefield (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Lead Integrations Architect](https://haszno.com/hu/allasok/kulso/474916) – remote · **80**
+- [Lead Integrations Architect](https://haszno.com/hu/allasok/kulso/474916) – remote · **82**
 
 ## Customer Analytics International (4)
 
@@ -3118,7 +3118,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **85**/100
 
-- [Steuerfachangestellte/r (m/w/d) ohne Fristendruck \[100% Homeoffice\] – DATEV-Schu](https://haszno.com/hu/allasok/kulso/680183) – remote · **86** · 🆕
+- [Steuerfachangestellte/r (m/w/d) ohne Fristendruck \[100% Homeoffice\] – DATEV-Schu](https://haszno.com/hu/allasok/kulso/680183) – remote · **86**
 - [DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschlandweit in Tei](https://haszno.com/hu/allasok/kulso/673626) – remote · **84**
 - [DATEV-Berater / DATEV-Support (m/w/d) - 100 % Homeoffice, deutschlandweit in Vol](https://haszno.com/hu/allasok/kulso/668316) – remote · **86**
 
@@ -3633,12 +3633,11 @@ Haszno Score: **74**/100
 
 - [Lead Engineer Europe (Real-Time Scheduling)](https://haszno.com/hu/allasok/kulso/1641) – remote · **74**
 
-## emnify (2)
+## emnify (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
 - [Senior UICC/eUICC/eSIM Engineer](https://haszno.com/hu/allasok/kulso/602156) – remote · **76**
-- [Senior UICC/eUICC/eSIM Engineer](https://haszno.com/hu/allasok/kulso/464412) – Berlin, DACH remote, Poland Remote · **69**
 
 ## Empleo joven \| powered by aurorajobs (3)
 
@@ -5821,10 +5820,10 @@ Haszno Score: **73**/100
 
 ## Jimmy Technologies (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Snowflake Data Engineer with fluent German](https://haszno.com/hu/allasok/kulso/201736) – remote · **75**
-- [Databricks Data Engineer with fluent German](https://haszno.com/hu/allasok/kulso/198035) – remote · **75**
+- [Snowflake Data Engineer with fluent German](https://haszno.com/hu/allasok/kulso/201736) – remote · **73**
+- [Databricks Data Engineer with fluent German](https://haszno.com/hu/allasok/kulso/198035) – remote · **73**
 
 ## JJT Consulting Group (1)
 
@@ -6668,9 +6667,9 @@ Haszno Score: **67**/100
 
 ## Luminovo GmbH (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Product Marketing Manager \| AI-native (d/f/m)](https://haszno.com/hu/allasok/kulso/598240) – 🇪🇺 Europe (remote) · **82**
+- [Product Marketing Manager \| AI-native (d/f/m)](https://haszno.com/hu/allasok/kulso/598240) – 🇪🇺 Europe (remote) · **77**
 
 ## Luxe Talent (1)
 

@@ -1,18 +1,16 @@
 # Italy – Olaszország
 
-4,185 open jobs · 1,094 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+4,185 open jobs · 1,095 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/697262) – Checkmarx – Italy · **70** · 🆕
 - [Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/686446) – Adecco Talent Attraction – provincia di Milano · **74** · 🆕
 - [ADDETT\* TINTURA](https://haszno.com/hu/allasok/kulso/686445) – Gi Group SpA Filiale di Biella – provincia di Biella · **64** · 🆕
-- [Pre-Sales Engineer (Sicilia)](https://haszno.com/hu/allasok/kulso/679330) – Ajax Systems – Italy · remote · **82** · 🆕
-- [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Ajax Systems – Italy · remote · **82** · 🆕
-- [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Ajax Systems – Italy · remote · **82** · 🆕
 
 ## AB Lavoro (12)
 
@@ -1107,9 +1105,9 @@ Haszno Score: **60**/100
 
 Haszno Score: **79**/100
 
-- [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Italy · remote · **82** · 🆕
-- [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Italy · remote · **82** · 🆕
-- [Pre-Sales Engineer (Sicilia)](https://haszno.com/hu/allasok/kulso/679330) – Italy · remote · **82** · 🆕
+- [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Italy · remote · **82**
+- [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Italy · remote · **82**
+- [Pre-Sales Engineer (Sicilia)](https://haszno.com/hu/allasok/kulso/679330) – Italy · remote · **82**
 - [Area Sales Manager Central Italy (Lazio and Abruzzo)](https://haszno.com/hu/allasok/kulso/516741) – Italy · remote · **80**
 - [Area Sales Manager (Toscana,Umbria and Marche)](https://haszno.com/hu/allasok/kulso/455605) – Italy · remote · **75**
 - [Area Sales Manager (Veneto and Sardinia)](https://haszno.com/hu/allasok/kulso/455603) – Italy · remote · **75**
@@ -1757,6 +1755,12 @@ Haszno Score: **65**/100
 Haszno Score: **69**/100
 
 - [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/618589) – Modena (MO) · **69**
+
+## Checkmarx (1)
+
+Haszno Score: **70**/100
+
+- [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/697262) – Italy · **70** · 🆕
 
 ## Click Risorse Srl (1)
 
@@ -4566,7 +4570,7 @@ Haszno Score: **50**/100
 
 - [OSS CLINICA BRA](https://haszno.com/hu/allasok/kulso/557268) – Bra,in Provincia di Cuneo · **50**
 
-## LeTueLezioni (11)
+## LeTueLezioni (10)
 
 Haszno Score: **74**/100
 
@@ -4580,7 +4584,6 @@ Haszno Score: **74**/100
 - [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **72**
 - [Insegnante per Lezioni di Musica e Canto](https://haszno.com/hu/allasok/kulso/485558) – Italy · **70**
 - [Insegnante di Informatica di Base - Smart Working](https://haszno.com/hu/allasok/kulso/485462) – Italy · **70**
-- [Programmatore per Lezioni di Html - Formazione Professionale](https://haszno.com/hu/allasok/kulso/473137) – Italy · **70**
 
 ## Lexroom (7)
 

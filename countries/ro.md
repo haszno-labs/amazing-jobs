@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,003 open jobs · 528 companies · Haszno Score 72/100 · 🆕 38 new in 24 h
+2,002 open jobs · 528 companies · Haszno Score 72/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
 
 - [Psihologi Clinicieni](https://haszno.com/hu/allasok/kulso/683060) – ID INTELLIGENCE SRL – București · **78** · 🆕
 - [BI &amp; DWH Architect](https://haszno.com/hu/allasok/kulso/683061) – NEW BUSINESS DIMENSIONS S.R.L. – București · **76** · 🆕
@@ -42,8 +42,6 @@
 - [Conditioner-finisor](https://haszno.com/hu/allasok/kulso/681933) – Airbus – Brașov · **70** · 🆕
 - [Operator la masini unelte semiautomate si automate - Frezor](https://haszno.com/hu/allasok/kulso/680702) – Airbus – Brașov · **70** · 🆕
 - [Reprezentant de vânzări / instalatii sanitare](https://haszno.com/hu/allasok/kulso/680710) – KAS.RO SUPPLIERS S.R.L. – Ilfov · **69** · 🆕
-- [AI Developer](https://haszno.com/hu/allasok/kulso/676293) – Eviden – Braşov, Romania · **73** · 🆕
-- [Pre-Sales Engineer Romania](https://haszno.com/hu/allasok/kulso/679329) – Ajax Systems – Romania · remote · **82** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -264,7 +262,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **82**/100
 
-- [Pre-Sales Engineer Romania](https://haszno.com/hu/allasok/kulso/679329) – Romania · remote · **82** · 🆕
+- [Pre-Sales Engineer Romania](https://haszno.com/hu/allasok/kulso/679329) – Romania · remote · **82**
 
 ## ALPIN SUN SRL (5)
 
@@ -1200,11 +1198,11 @@ Haszno Score: **72**/100
 
 ## DESIGN LUXURY SOLUTIONS S.R.L. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Consultant Închirieri Imobiliare](https://haszno.com/hu/allasok/kulso/618172) – București · **67**
 - [Sofer Personal - Zona de Nord](https://haszno.com/hu/allasok/kulso/548707) – București · **70**
-- [Manager Birou Vanzari](https://haszno.com/hu/allasok/kulso/544532) – București · **72**
+- [Manager Birou Vanzari](https://haszno.com/hu/allasok/kulso/544532) – București · **70**
 
 ## DHL SUPPLY CHAIN ROMANIA S.R.L. (1)
 
@@ -1692,7 +1690,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **73**/100
 
-- [AI Developer](https://haszno.com/hu/allasok/kulso/676293) – Braşov, Romania · **73** · 🆕
+- [AI Developer](https://haszno.com/hu/allasok/kulso/676293) – Braşov, Romania · **73**
 
 ## EVNOA TECH S.R.L. (1)
 
@@ -2509,13 +2507,13 @@ Haszno Score: **77**/100
 
 - [Sef serviciu privat situatii de urgenta](https://haszno.com/hu/allasok/kulso/607184) – Ploiești · **77**
 
-## LEONI (12)
+## LEONI (11)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Specialist Production Planning Production Facility (m/f/d)](https://haszno.com/hu/allasok/kulso/613388) – Arad · **69**
 - [Tehnician Mentenanță Automatizări (m/f/d)](https://haszno.com/hu/allasok/kulso/613384) – Arad · **69**
-- [Senior Expert IT Process Consulting (SuccessFactors, SmartRecruiters &amp; AI Soluti](https://haszno.com/hu/allasok/kulso/609475) – Romania · **83**
+- [Senior Expert IT Process Consulting (SuccessFactors, SmartRecruiters &amp; AI Soluti](https://haszno.com/hu/allasok/kulso/609475) – Romania · **78**
 - [Lead Specialist Production Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/566151) – Beiu · **69**
 - [Segment Leader (m/f/d)](https://haszno.com/hu/allasok/kulso/566150) – Arad · **69**
 - [Operator cablaje auto (m/f/d)](https://haszno.com/hu/allasok/kulso/566149) – Beiu · **71**
@@ -2524,7 +2522,6 @@ Haszno Score: **72**/100
 - [Lead Specialist Operations Quality (m/f/d)](https://haszno.com/hu/allasok/kulso/564349) – Arad · **69**
 - [Specialist Technical Maintenance Production Facility](https://haszno.com/hu/allasok/kulso/564348) – Arad · **69**
 - [SAP Data Migration Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/525578) – Romania · **78**
-- [Senior SAP Technical Project Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/473015) – Romania · **76**
 
 ## Leroy Merlin Romania (4)
 

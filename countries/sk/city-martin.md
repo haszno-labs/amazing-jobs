@@ -1,6 +1,6 @@
 # Martin · Slovakia – Szlovákia
 
-68 open jobs · 54 companies · Haszno Score 72/100
+68 open jobs · 54 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,9 +39,9 @@ Haszno Score: **77**/100
 
 ## BP AUTO s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Automechanik,Pneuservis technik,](https://haszno.com/hu/allasok/kulso/609224) – Priekopská 120, Martin · **70**
+- [Automechanik,Pneuservis technik,](https://haszno.com/hu/allasok/kulso/609224) – Priekopská 120, Martin · **65**
 
 ## Café Strojár, s.r.o. (1)
 

@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,089 open jobs · 2,480 companies · Haszno Score 74/100 · 🆕 95 new in 24 h
+11,089 open jobs · 2,480 companies · Haszno Score 74/100 · 🆕 91 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (95)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (91)
 
 - [Produktionsledare](https://haszno.com/hu/allasok/kulso/695469) – Linköpings Förnicklings Aktiebolag – Linköping · **69** · 🆕
 - [Företagssköterska till Stegeholm i Västervik](https://haszno.com/hu/allasok/kulso/695468) – Stegeholmshälsan Aktiebolag – Västervik · **69** · 🆕
@@ -48,7 +48,7 @@
 - [Certificate Authority Program Steward](https://haszno.com/hu/allasok/kulso/696094) – Mozilla – Sweden · remote · **80** · 🆕
 - [Receptionist](https://haszno.com/hu/allasok/kulso/685269) – Palmyra klinik AB – Helsingborg · **67** · 🆕
 - [Svetsare till Starke Arvid](https://haszno.com/hu/allasok/kulso/685270) – Bahusia Personalförmedling AB – Uddevalla · **80** · 🆕
-- … 55 more, marked 🆕 in the company list (all parts)
+- … 51 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -980,7 +980,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **71**/100
 
-- [Enterprise Performance Analytics Expert](https://haszno.com/hu/allasok/kulso/676387) – Lund · **74** · 🆕
+- [Enterprise Performance Analytics Expert](https://haszno.com/hu/allasok/kulso/676387) – Lund · **74**
 - [Accounting Associate RtR](https://haszno.com/hu/allasok/kulso/636438) – Lund · **74**
 - [Assembler](https://haszno.com/hu/allasok/kulso/607097) – Lund · **69**
 - [Application Manager](https://haszno.com/hu/allasok/kulso/578142) – Lund · **67**
@@ -1487,7 +1487,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **69**/100
 
-- [Djurskötare](https://haszno.com/hu/allasok/kulso/676386) – Kävlinge · **69** · 🆕
+- [Djurskötare](https://haszno.com/hu/allasok/kulso/676386) – Kävlinge · **69**
 
 ## Andreas Stihl Norden Aktiebolag (1)
 
@@ -6410,7 +6410,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **73**/100
 
-- [Trädgårdsmästare](https://haszno.com/hu/allasok/kulso/676389) – Stockholm · **73** · 🆕
+- [Trädgårdsmästare](https://haszno.com/hu/allasok/kulso/676389) – Stockholm · **73**
 
 ## Framtiden Business AB (5)
 
@@ -7014,3 +7014,11 @@ Haszno Score: **74**/100
 
 - [Ölandsbladet sommarvikarier](https://haszno.com/hu/allasok/kulso/580283) – Mörbylånga · **75**
 - [Smålandsposten söker reporter](https://haszno.com/hu/allasok/kulso/542165) – Växjö · **73**
+
+## Gotlands Hemtjänster AB (3)
+
+Haszno Score: **75**/100
+
+- [Undersköterskor till Visby](https://haszno.com/hu/allasok/kulso/575595) – Gotland · **75**
+- [Undersköterskor till Hemse](https://haszno.com/hu/allasok/kulso/575589) – Gotland · **75**
+- [Undersköterskor till Klintehamn](https://haszno.com/hu/allasok/kulso/575586) – Gotland · **75**

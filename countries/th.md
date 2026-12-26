@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-24 open jobs · 13 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+23 open jobs · 12 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,12 +8,6 @@
 
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/688768) – BJAK – Thailand · remote · **76** · 🆕
 - [Product Manager - AI Neobank App](https://haszno.com/hu/allasok/kulso/688770) – BJAK – Thailand · remote · **76** · 🆕
-
-## Agilent Technologies (1)
-
-Haszno Score: **70**/100
-
-- [Sales Account Manager](https://haszno.com/hu/allasok/kulso/472982) – Thailand · **70**
 
 ## BJAK (7)
 

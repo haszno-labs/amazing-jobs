@@ -1,15 +1,23 @@
 # New Zealand – Új-Zéland
 
-18 open jobs · 8 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+20 open jobs · 10 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Business Advisor (Build Your Own Portfolio)](https://haszno.com/hu/allasok/kulso/697353) – Bring On Monday – New Zealand · **70** · 🆕
+- [Community Stroke Navigator](https://haszno.com/hu/allasok/kulso/697398) – Stroke Aotearoa – New Zealand · **70** · 🆕
 - [Territory Manager (Mid-Canterbury)](https://haszno.com/hu/allasok/kulso/696339) – Halter – New Zealand · remote · **76** · 🆕
 - [Enterprise Performance Manager (Beef)](https://haszno.com/hu/allasok/kulso/696342) – Halter – New Zealand · remote · **76** · 🆕
 - [Enterprise Performance Manager (Canterbury)](https://haszno.com/hu/allasok/kulso/696343) – Halter – New Zealand · remote · **76** · 🆕
 - [Strategic Sourcing Lead](https://haszno.com/hu/allasok/kulso/696344) – Halter – New Zealand · remote · **78** · 🆕
+
+## Bring On Monday (1)
+
+Haszno Score: **70**/100
+
+- [Business Advisor (Build Your Own Portfolio)](https://haszno.com/hu/allasok/kulso/697353) – New Zealand · **70** · 🆕
 
 ## Crowdstrike (2)
 
@@ -59,9 +67,15 @@ Haszno Score: **70**/100
 
 ## Productive Playhouse (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Māori Language Project Contributor](https://haszno.com/hu/allasok/kulso/609552) – New Zealand · **77**
+- [Māori Language Project Contributor](https://haszno.com/hu/allasok/kulso/609552) – New Zealand · **72**
+
+## Stroke Aotearoa (1)
+
+Haszno Score: **70**/100
+
+- [Community Stroke Navigator](https://haszno.com/hu/allasok/kulso/697398) – New Zealand · **70** · 🆕
 
 ## Xe.com (1)
 

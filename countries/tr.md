@@ -22,9 +22,9 @@ Haszno Score: **72**/100
 
 ## Conduent (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [100% Home Office Nederlandstalige Klantadviseur - Inbound vanuit Antalya](https://haszno.com/hu/allasok/kulso/609489) – Turkey · **77**
+- [100% Home Office Nederlandstalige Klantadviseur - Inbound vanuit Antalya](https://haszno.com/hu/allasok/kulso/609489) – Turkey · **72**
 
 ## EverAI (3)
 

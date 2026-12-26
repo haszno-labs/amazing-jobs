@@ -1,11 +1,15 @@
 # Netherlands – Hollandia
 
-174 open jobs · 63 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+177 open jobs · 65 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Exotec – Netherlands · **75** · 🆕
+- [HR Operations Manager](https://haszno.com/hu/allasok/kulso/697291) – Exotec – Netherlands · **75** · 🆕
+- [Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX](https://haszno.com/hu/allasok/kulso/697290) – Exotec – Netherlands · **75** · 🆕
+- [Freelance E-Commerce Operations &amp; AI Manager - 25-30h/week](https://haszno.com/hu/allasok/kulso/697420) – Time to Hire – Netherlands · **70** · 🆕
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/693695) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
 - [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/696082) – Samsara – Netherlands · remote · **78** · 🆕
 - [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Sopra Steria – Netherlands · **67** · 🆕
@@ -145,6 +149,14 @@ Haszno Score: **85**/100
 - [CNC Press Brake Operators Holland](https://haszno.com/hu/allasok/kulso/547884) – Vaassen, Netherlands · **86**
 - [CNC miller Heidenhain or Fanuc Holland](https://haszno.com/hu/allasok/kulso/547289) – Middelburg, Netherlands · **86**
 - [CNC Press Brake Operators Holland](https://haszno.com/hu/allasok/kulso/547288) – Vaassen, Netherlands · **86**
+
+## Exotec (3)
+
+Haszno Score: **75**/100
+
+- [HR Operations Manager](https://haszno.com/hu/allasok/kulso/697291) – Netherlands · **75** · 🆕
+- [Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX](https://haszno.com/hu/allasok/kulso/697290) – Netherlands · **75** · 🆕
+- [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Netherlands · **75** · 🆕
 
 ## Fareon-Z Nederland B.V. (8)
 
@@ -332,12 +344,11 @@ Haszno Score: **78**/100
 - [Holandsko-E-shopy Albert Heijn-Skladník-Od 17,54€ hod. + príplatky + garant. hod. - Dobrá angličtina-Dotované ubytovanie a doprava v NL-Bez poplatkov](https://haszno.com/hu/allasok/kulso/548734) – Holandsko · **79**
 - [Holandsko-Jumbo-Skladník-Od 17,54€ hod. + príplatky + garant. hodiny-Dobrá angličtina-Dotované ubytovanie a doprava v NL-Bez poplatkov](https://haszno.com/hu/allasok/kulso/548583) – Holandsko · **79**
 
-## Palo Alto Networks (2)
+## Palo Alto Networks (1)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Commercial Sales Manager - Netherlands](https://haszno.com/hu/allasok/kulso/525598) – Netherlands · **75**
-- [Cortex &amp; Cloud Sales Specialist](https://haszno.com/hu/allasok/kulso/473099) – Netherlands · **73**
 
 ## Qargo (1)
 
@@ -421,6 +432,12 @@ Haszno Score: **65**/100
 Haszno Score: **62**/100
 
 - [Obľúbené firmy na zimnú sezónu v Holandsku štartujú svoju sezónu](https://haszno.com/hu/allasok/kulso/591647) – Holandsko · **62**
+
+## Time to Hire (1)
+
+Haszno Score: **70**/100
+
+- [Freelance E-Commerce Operations &amp; AI Manager - 25-30h/week](https://haszno.com/hu/allasok/kulso/697420) – Netherlands · **70** · 🆕
 
 ## Umbrellia s. r. o. (1)
 

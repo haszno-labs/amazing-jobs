@@ -68,9 +68,9 @@ Haszno Score: **84**/100
 
 ## Mf Credit Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/171082) – Nyíregyháza · **70**
+- [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/171082) – Nyíregyháza · **66**
 
 ## Michelin Hungaria Kft. (1)
 

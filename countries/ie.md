@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-52 open jobs · 39 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+50 open jobs · 37 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -105,9 +105,9 @@ Haszno Score: **78**/100
 
 ## Dun &amp; Bradstreet (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Graduate AI Software Engineer](https://haszno.com/hu/allasok/kulso/610160) – Dublin, County Dublin, Ireland · **75**
+- [Graduate AI Software Engineer](https://haszno.com/hu/allasok/kulso/610160) – Dublin, County Dublin, Ireland · **70**
 
 ## EverAI (1)
 
@@ -151,12 +151,6 @@ Haszno Score: **80**/100
 - [Sales Engineer III](https://haszno.com/hu/allasok/kulso/620918) – Ireland · remote · **78**
 - [Technical Account Manager I](https://haszno.com/hu/allasok/kulso/620914) – Ireland · remote · **78**
 
-## Keeper Security, Inc. (1)
-
-Haszno Score: **76**/100
-
-- [Event Marketing Specialist, EMEA](https://haszno.com/hu/allasok/kulso/473088) – Ireland · **76**
-
 ## Mackin Talent (1)
 
 Haszno Score: **65**/100
@@ -172,16 +166,10 @@ Haszno Score: **69**/100
 
 ## OpenText (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Lead AI Developer](https://haszno.com/hu/allasok/kulso/624274) – Cork, County Cork, Ireland · **72**
-- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/583520) – Cork, County Cork, Ireland · **70**
-
-## ProcessUnity (1)
-
-Haszno Score: **68**/100
-
-- [Senior Technical Product Specialist - Ireland](https://haszno.com/hu/allasok/kulso/472991) – Ireland · **68**
+- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/583520) – Cork, County Cork, Ireland · **65**
 
 ## Reddit (1)
 
