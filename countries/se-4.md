@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,869 open jobs · 2,593 companies · Haszno Score 74/100 · 🆕 104 new in 24 h
+11,869 open jobs · 2,593 companies · Haszno Score 74/100 · 🆕 103 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3171,7 +3171,7 @@ Haszno Score: **64**/100
 Haszno Score: **78**/100
 
 - [Budbilschaufförer sökes till logistikföretag på Arlanda (Sommarjobb)](https://haszno.com/hu/allasok/kulso/700935) – Stockholm · **80**
-- [Maskinoperatörer till Moelven](https://haszno.com/hu/allasok/kulso/679748) – Karlskoga · **82** · 🆕
+- [Maskinoperatörer till Moelven](https://haszno.com/hu/allasok/kulso/679748) – Karlskoga · **82**
 - [Vi söker kundservicemedabetare till DHL Freight!](https://haszno.com/hu/allasok/kulso/638934) – Växjö · **82**
 - [Vi söker en underhållstekniker till vår läkemedelskund i Uppsala!](https://haszno.com/hu/allasok/kulso/636496) – Stockholm · **82**
 - [Portmontör till ASiL i Timrå](https://haszno.com/hu/allasok/kulso/632696) – Sundsvall · **82**

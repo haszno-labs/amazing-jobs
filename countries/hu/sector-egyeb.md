@@ -1,14 +1,20 @@
 # Other – Egyéb · Hungary – Magyarország
 
-144 open jobs · 91 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+150 open jobs · 93 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Mav Palyamukodtetesi Zrt. – Veroce · **88** · 🆕
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Mav Palyamukodtetesi Zrt. – Vacratot · **88** · 🆕
+- [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Mav Palyamukodtetesi Zrt. – Tokod · **88** · 🆕
 - [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Schaeffler – Debrecen · **78** · 🆕
 - [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Thermo Fisher Scientific – Hungary · **72** · 🆕
+- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
 - [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Budapest · **77** · 🆕
+- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
+- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
 
 ## ABACUS MEDICINE (1)
@@ -380,11 +386,27 @@ Haszno Score: **89**/100
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **87**
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **85**
 
+## Mav Palyamukodtetesi Zrt. (3)
+
+Haszno Score: **88**/100
+
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Vacratot · **88** · 🆕
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Veroce · **88** · 🆕
+- [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Tokod · **88** · 🆕
+
 ## MAVIR Hungarian Transmission Operator Co. (1)
 
 Haszno Score: **77**/100
 
 - [Nagykereskedelmi piacfejlesztő](https://haszno.com/hu/allasok/kulso/661741) – Budapest · **77**
+
+## Medical Egeszsegcentrum Kft. (3)
+
+Haszno Score: **83**/100
+
+- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Hatvan · **83** · 🆕
+- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Hatvan · **83** · 🆕
+- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Hatvan · **83** · 🆕
 
 ## Mercedes-Benz Group (1)
 
@@ -526,9 +548,9 @@ Haszno Score: **84**/100
 
 ## Sensirion AG (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **75**
+- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **70**
 
 ## T a M trans spedition, s.r.o. (1)
 

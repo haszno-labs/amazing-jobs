@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-27 open jobs · 18 companies · Haszno Score 78/100
+27 open jobs · 18 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,10 +60,10 @@ Haszno Score: **73**/100
 
 ## Fresh Corner Restaurants Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Szakács(nő), Konyhai munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442395) – Vecsés · **76**
-- [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **76**
+- [Szakács(nő), Konyhai munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442395) – Vecsés · **81**
+- [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **81**
 
 ## Kfc (1)
 
@@ -85,9 +85,9 @@ Haszno Score: **75**/100
 
 ## Milsped Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Raktári koordinátor / Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/475726) – Vecsés · **73**
+- [Raktári koordinátor / Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/475726) – Vecsés · **68**
 
 ## MŰISZ Iskolaszövetkezet (1)
 
@@ -109,11 +109,11 @@ Haszno Score: **83**/100
 
 ## Trenkwalder (3)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Vecsés · **77**
-- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Vecsés · **77**
-- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **77**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/619759) – Vecsés · **72**
+- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/619673) – Vecsés · **72**
+- [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **72**
 
 ## wherewework Jobs (1)
 

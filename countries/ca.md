@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-434 open jobs · 263 companies · Haszno Score 73/100 · 🆕 49 new in 24 h
+435 open jobs · 264 companies · Haszno Score 73/100 · 🆕 48 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
 
 - [Business Development for Canada](https://haszno.com/hu/allasok/kulso/697267) – Leidos – Canada · **75** · 🆕
 - [Manager - Tax - Global Compliance and Reporting - Ottawa (Ottawa, ON, CA, K1P 6B](https://haszno.com/hu/allasok/kulso/697274) – EY – Canada · **77** · 🆕
@@ -46,7 +46,7 @@
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/684412) – Alteryx – Canada · **75** · 🆕
 - [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – TELUS – Canada · **73** · 🆕
 - [Managing Director - Motor Gear Trader (Trading &amp; Sales)](https://haszno.com/hu/allasok/kulso/684450) – Estoras Group of Companies – Canada · **73** · 🆕
-- … 9 more, marked 🆕 in the company list (all parts)
+- … 8 more, marked 🆕 in the company list (all parts)
 
 ## 3M Consultancy (1)
 
@@ -394,6 +394,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Director, Engineering Enablement](https://haszno.com/hu/allasok/kulso/671090) – Canada · **70**
+
+## Cogeco Connexion (1)
+
+Haszno Score: **69**/100
+
+- [Chapter Lead, Business Support Systems](https://haszno.com/hu/allasok/kulso/703493) – Burlington, Ontario, Canada · **69**
 
 ## Cognizant (2)
 
@@ -1025,7 +1031,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/684028) – Canada · remote · **78** · 🆕
+- [Project Manager](https://haszno.com/hu/allasok/kulso/684028) – Canada · remote · **78**
 
 ## MASV (2)
 

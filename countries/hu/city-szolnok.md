@@ -1,11 +1,15 @@
 # Szolnok · Hungary – Magyarország
 
-25 open jobs · 21 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+29 open jobs · 22 companies · Haszno Score 79/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/703563) – Mav Palyamukodtetesi Zrt. – Szolnok · **88** · 🆕
+- [Járműszerelő (klímaszerelő)](https://haszno.com/hu/allasok/kulso/703574) – Magyar Vagon Vasuti Kft. – Szolnok · **83** · 🆕
+- [Járművillamossági szerelő](https://haszno.com/hu/allasok/kulso/703573) – Magyar Vagon Vasuti Kft. – Szolnok · **83** · 🆕
+- [Műszerész](https://haszno.com/hu/allasok/kulso/703575) – Magyar Vagon Vasuti Kft. – Szolnok · **83** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Szolnok Auchan](https://haszno.com/hu/allasok/kulso/687511) – Mads Marton Aron Iskolaszövetkezet – Szolnok · **85** · 🆕
 
 ## Aranyablak Kft. (1)
@@ -35,9 +39,9 @@ Haszno Score: **83**/100
 
 ## Gaal Auto Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/341154) – Szolnok · **70**
+- [Autószerelő](https://haszno.com/hu/allasok/kulso/341154) – Szolnok · **75**
 
 ## JYSK (1)
 
@@ -47,9 +51,9 @@ Haszno Score: **76**/100
 
 ## Kaiser Food Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Junior technológus](https://haszno.com/hu/allasok/kulso/546216) – Szolnok · **73**
+- [Junior technológus](https://haszno.com/hu/allasok/kulso/546216) – Szolnok · **78**
 
 ## Lospiti Kft. (1)
 
@@ -81,11 +85,20 @@ Haszno Score: **75**/100
 
 - [IT Infrastruktúra Üzemeltető](https://haszno.com/hu/allasok/kulso/218795) – Szolnok · **75**
 
-## Magyar Vagon Vasuti Kft. (1)
+## Magyar Vagon Vasuti Kft. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **82**/100
 
-- [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **75**
+- [Műszerész](https://haszno.com/hu/allasok/kulso/703575) – Szolnok · **83** · 🆕
+- [Járműszerelő (klímaszerelő)](https://haszno.com/hu/allasok/kulso/703574) – Szolnok · **83** · 🆕
+- [Járművillamossági szerelő](https://haszno.com/hu/allasok/kulso/703573) – Szolnok · **83** · 🆕
+- [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **78**
+
+## Mav Palyamukodtetesi Zrt. (1)
+
+Haszno Score: **88**/100
+
+- [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/703563) – Szolnok · **88** · 🆕
 
 ## OTP Bank (1)
 

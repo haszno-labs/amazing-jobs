@@ -1,8 +1,19 @@
 # Hatvan · Hungary – Magyarország
 
-26 open jobs · 9 companies · Haszno Score 82/100
+34 open jobs · 10 companies · Haszno Score 83/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+
+- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/703554) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
+- [Fül- Orr- Gégész szakorvos](https://haszno.com/hu/allasok/kulso/703555) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
+- [Egészségügyi szakasszisztens](https://haszno.com/hu/allasok/kulso/703556) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
+- [Kardiológus szakasszisztens](https://haszno.com/hu/allasok/kulso/703558) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
+- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
+- [Fogászati szakasszisztens](https://haszno.com/hu/allasok/kulso/703560) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
+- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
 
 ## Bosch (16)
 
@@ -53,15 +64,28 @@ Haszno Score: **78**/100
 
 ## Lkh Leoni Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Central Data Steward (vendo/customer)](https://haszno.com/hu/allasok/kulso/234186) – Hatvan · **70**
+- [Central Data Steward (vendo/customer)](https://haszno.com/hu/allasok/kulso/234186) – Hatvan · **75**
 
-## Pepco Hungary Kft. (1)
+## Medical Egeszsegcentrum Kft. (8)
 
 Haszno Score: **83**/100
 
-- [Eladó-pénztáros (Hatvan)](https://haszno.com/hu/allasok/kulso/276571) – Hatvan · **83**
+- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Hatvan · **83** · 🆕
+- [Fogászati szakasszisztens](https://haszno.com/hu/allasok/kulso/703560) – Hatvan · **83** · 🆕
+- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Hatvan · **83** · 🆕
+- [Kardiológus szakasszisztens](https://haszno.com/hu/allasok/kulso/703558) – Hatvan · **83** · 🆕
+- [Egészségügyi szakasszisztens](https://haszno.com/hu/allasok/kulso/703556) – Hatvan · **83** · 🆕
+- [Fül- Orr- Gégész szakorvos](https://haszno.com/hu/allasok/kulso/703555) – Hatvan · **83** · 🆕
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/703554) – Hatvan · **83** · 🆕
+- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Hatvan · **83** · 🆕
+
+## Pepco Hungary Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Eladó-pénztáros (Hatvan)](https://haszno.com/hu/allasok/kulso/276571) – Hatvan · **78**
 
 ## Prohuman Zrt. (1)
 

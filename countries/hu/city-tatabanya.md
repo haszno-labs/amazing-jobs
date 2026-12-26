@@ -1,8 +1,12 @@
 # Tatabánya · Hungary – Magyarország
 
-22 open jobs · 21 companies · Haszno Score 79/100
+23 open jobs · 22 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/703589) – Ignacz Busz Kereskedelmi Fuvarozo és Szolgáltató Kft. – Tatabánya · **78** · 🆕
 
 ## Bardi Auto Zrt. (1)
 
@@ -24,9 +28,9 @@ Haszno Score: **73**/100
 
 ## Graboplast Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/475859) – Tatabánya · **73**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/475859) – Tatabánya · **68**
 
 ## Grundfos Magyarország Kft. (1)
 
@@ -36,9 +40,15 @@ Haszno Score: **73**/100
 
 ## Hr Fix Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Betanított Gépkezelő (szállást biztosítunk)](https://haszno.com/hu/allasok/kulso/475848) – Tatabánya · **73**
+- [Betanított Gépkezelő (szállást biztosítunk)](https://haszno.com/hu/allasok/kulso/475848) – Tatabánya · **68**
+
+## Ignacz Busz Kereskedelmi Fuvarozo és Szolgáltató Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/703589) – Tatabánya · **78** · 🆕
 
 ## K H Bank Zrt. (1)
 
@@ -72,9 +82,9 @@ Haszno Score: **86**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **75**
+- [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **80**
 
 ## Nhsz Tatabanya Zrt. (1)
 

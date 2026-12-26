@@ -44,16 +44,16 @@ Haszno Score: **68**/100
 
 ## Beck And Partners Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/475811) – Debrecen · **78**
+- [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/475811) – Debrecen · **73**
 
 ## Bkk Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/640322) – Budapest · **78**
-- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/601340) – Hungary · **77**
+- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/601340) – Hungary · **72**
 
 ## BlackRock (1)
 
@@ -100,9 +100,9 @@ Haszno Score: **68**/100
 
 ## China Construction Bank Europe S A Magyarországi Fióktelepe (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Compliance Officer](https://haszno.com/hu/allasok/kulso/185805) – Budapest · **75**
+- [Compliance Officer](https://haszno.com/hu/allasok/kulso/185805) – Budapest · **70**
 
 ## Dynata (1)
 
@@ -190,10 +190,10 @@ Haszno Score: **67**/100
 
 ## Magyar Kozut Nonprofit Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Kamarai jogtanácsos (közbeszerzési jogi specializáció)](https://haszno.com/hu/allasok/kulso/375358) – Budapest · **78**
-- [Kamarai jogtanácsos (peres specializáció)](https://haszno.com/hu/allasok/kulso/375357) – Budapest · **78**
+- [Kamarai jogtanácsos (közbeszerzési jogi specializáció)](https://haszno.com/hu/allasok/kulso/375358) – Budapest · **73**
+- [Kamarai jogtanácsos (peres specializáció)](https://haszno.com/hu/allasok/kulso/375357) – Budapest · **73**
 
 ## Magyar Nemzeti Vagyonkezelo Zrt. (1)
 
@@ -239,9 +239,9 @@ Haszno Score: **82**/100
 
 ## Mol Nyrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Group DS Business Compliance Junior Expert](https://haszno.com/hu/allasok/kulso/475875) – Budapest · **78**
+- [Group DS Business Compliance Junior Expert](https://haszno.com/hu/allasok/kulso/475875) – Budapest · **73**
 
 ## MŰISZ Iskolaszövetkezet (2)
 
@@ -283,9 +283,9 @@ Haszno Score: **69**/100
 
 ## Rheinmetall (1)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
-- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **67**
+- [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **72**
 
 ## SunTech (1)
 

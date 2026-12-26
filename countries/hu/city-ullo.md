@@ -1,6 +1,6 @@
 # Üllő · Hungary – Magyarország
 
-17 open jobs · 7 companies · Haszno Score 81/100
+17 open jobs · 7 companies · Haszno Score 82/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,7 +51,7 @@ Haszno Score: **83**/100
 
 ## Spar Magyarország Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Göngyöleg raktári munkatárs (Üllő)](https://haszno.com/hu/allasok/kulso/546254) – Üllő · **83**
+- [Göngyöleg raktári munkatárs (Üllő)](https://haszno.com/hu/allasok/kulso/546254) – Üllő · **88**
 - [Áru-összekészítő/komissiózó (Üllő)](https://haszno.com/hu/allasok/kulso/268335) – Üllő · **78**

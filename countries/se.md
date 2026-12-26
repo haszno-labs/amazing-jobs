@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,869 open jobs · 2,593 companies · Haszno Score 74/100 · 🆕 104 new in 24 h
+11,869 open jobs · 2,593 companies · Haszno Score 74/100 · 🆕 103 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (104)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (103)
 
 - [Tekniskt intresserad montör till tillverkande industri](https://haszno.com/hu/allasok/kulso/701866) – Wikan Personal AB – Markaryd · **82** · 🆕
 - [Emhetschef sökes till Björknäsgårdens äldreboende](https://haszno.com/hu/allasok/kulso/701865) – Norlandia Care AB – Boden · **82** · 🆕
@@ -48,7 +48,7 @@
 - [Ett sommarjobb att minnas - Umeå](https://haszno.com/hu/allasok/kulso/695471) – Aleva Sverige AB – Umeå · **82** · 🆕
 - [Ett sommarjobb att minnas - Backen](https://haszno.com/hu/allasok/kulso/695472) – Aleva Sverige AB – Umeå · **82** · 🆕
 - [Ett sommarjobb att minnas - Nordmaling](https://haszno.com/hu/allasok/kulso/695473) – Aleva Sverige AB – Nordmaling · **82** · 🆕
-- … 64 more, marked 🆕 in the company list (all parts)
+- … 63 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 

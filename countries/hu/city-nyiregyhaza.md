@@ -1,8 +1,12 @@
 # Nyíregyháza · Hungary – Magyarország
 
-35 open jobs · 26 companies · Haszno Score 76/100
+38 open jobs · 26 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Back Office és adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/703639) – Axpel Composite Hungary Kft. – Nyíregyháza · **86** · 🆕
 
 ## Aktual Bau Kft. (1)
 
@@ -10,24 +14,26 @@ Haszno Score: **70**/100
 
 - [Számviteli munkatárs](https://haszno.com/hu/allasok/kulso/213023) – Nyíregyháza · **70**
 
-## Axpel Composite Hungary Kft. (1)
+## Axpel Composite Hungary Kft. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **79**/100
 
-- [Plant Manager](https://haszno.com/hu/allasok/kulso/143110) – Nyíregyháza · **69**
+- [Back Office és adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/703639) – Nyíregyháza · **86** · 🆕
+- [Plant Manager](https://haszno.com/hu/allasok/kulso/143110) – Nyíregyháza · **72**
 
-## Beck And Partners Kft. (1)
+## Beck And Partners Kft. (2)
 
 Haszno Score: **85**/100
 
+- [Haszonjármű értékesítő – Volkswagen Haszonjárművek](https://haszno.com/hu/allasok/kulso/703647) – Nyíregyháza · **85**
 - [Szerviztechnikus / Gépszerelő](https://haszno.com/hu/allasok/kulso/660483) – Nyíregyháza · **85**
 
 ## Caip Hungary Intelligent Cockpit System Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Operátor (interior trim gyártás)](https://haszno.com/hu/allasok/kulso/491010) – Nyíregyháza · **76**
-- [Senior Finance &amp; Tax Accountant](https://haszno.com/hu/allasok/kulso/248673) – Nyíregyháza · **73**
+- [Senior Finance &amp; Tax Accountant](https://haszno.com/hu/allasok/kulso/248673) – Nyíregyháza · **78**
 
 ## Erste Bank Hungary Zrt. (1)
 
@@ -35,11 +41,12 @@ Haszno Score: **78**/100
 
 - [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/490999) – Nyíregyháza · **78**
 
-## Hubner H Kft. (1)
+## Hubner H Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **81**/100
 
-- [Controller](https://haszno.com/hu/allasok/kulso/324426) – Nyíregyháza · **75**
+- [Gumitermék gyártó / sorjázó](https://haszno.com/hu/allasok/kulso/703644) – Nyíregyháza · **83**
+- [Controller](https://haszno.com/hu/allasok/kulso/324426) – Nyíregyháza · **78**
 
 ## Huperion Kft. (1)
 
@@ -80,9 +87,9 @@ Haszno Score: **73**/100
 
 ## Minczer Laszlo Ferenc (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Járműszerelő](https://haszno.com/hu/allasok/kulso/546280) – Nyíregyháza · **65**
+- [Járműszerelő](https://haszno.com/hu/allasok/kulso/546280) – Nyíregyháza · **70**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
@@ -98,9 +105,9 @@ Haszno Score: **64**/100
 
 ## Mvm Ugyfelkapcsolati Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/442416) – Nyíregyháza · **73**
+- [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/442416) – Nyíregyháza · **78**
 
 ## Nyir Lift Kft. (1)
 

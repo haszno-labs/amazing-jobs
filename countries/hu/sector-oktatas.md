@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-83 open jobs · 66 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+83 open jobs · 66 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,12 +34,12 @@ Haszno Score: **67**/100
 
 ## Bernath Kalman Reformatus Gimnazium (4)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Vác · **83**
-- [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **86**
+- [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **81**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **81**
-- [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **79**
+- [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **74**
 
 ## Bone Teaching Kft. (1)
 
@@ -75,9 +75,9 @@ Haszno Score: **65**/100
 
 ## Budapesti Gepeszeti Szc Magyar Hajozasi Technikum (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Matematika szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/467431) – Budapest · **65**
+- [Matematika szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/467431) – Budapest · **60**
 
 ## Business Class Education Centre Kft. (1)
 
@@ -105,9 +105,9 @@ Haszno Score: **87**/100
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Termelési oktató](https://haszno.com/hu/allasok/kulso/192970) – Debrecen · **80**
+- [Termelési oktató](https://haszno.com/hu/allasok/kulso/192970) – Debrecen · **75**
 
 ## DATAPAO (1)
 
@@ -207,9 +207,9 @@ Haszno Score: **66**/100
 
 ## Ii Janos Pal Katolikus Altalanos Iskola és Ovoda (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/601364) – Ózd · **78**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/601364) – Ózd · **73**
 
 ## intellect (1)
 
@@ -225,9 +225,9 @@ Haszno Score: **78**/100
 
 ## Jozsefvarosi (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467429) – Ovodak · **65**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467429) – Ovodak · **60**
 
 ## Kazincbarcikai Tankerületi Központ (2)
 
@@ -263,9 +263,9 @@ Haszno Score: **68**/100
 
 ## Kucko (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/601365) – Maganovoda · **73**
+- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/601365) – Maganovoda · **68**
 - [Óvópedagógus](https://haszno.com/hu/allasok/kulso/572046) – Maganovoda · **68**
 
 ## Laura Vicuna Romai Katolikus Ovoda (1)
@@ -302,9 +302,9 @@ Haszno Score: **55**/100
 
 ## Obudai Hetpettyes (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467430) – Ovoda · **65**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467430) – Ovoda · **60**
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Ko (1)
 
@@ -326,9 +326,9 @@ Haszno Score: **81**/100
 
 ## Reformatus Szeretetszolgalat (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Lakásotthon nevelő](https://haszno.com/hu/allasok/kulso/341209) – Kethely · **65**
+- [Lakásotthon nevelő](https://haszno.com/hu/allasok/kulso/341209) – Kethely · **70**
 
 ## Rgm Solution Kft. (2)
 
@@ -345,9 +345,9 @@ Haszno Score: **77**/100
 
 ## Schott Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **83**
+- [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **78**
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 
@@ -357,9 +357,9 @@ Haszno Score: **81**/100
 
 ## Szaboky Adolf Altalanos és Szakkepzo (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/467427) – Iskola · **73**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/467427) – Iskola · **68**
 
 ## Szederinda Óvoda és Konyha (1)
 

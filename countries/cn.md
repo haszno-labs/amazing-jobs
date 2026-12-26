@@ -1,11 +1,14 @@
 # China – Kína
 
-67 open jobs · 43 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+70 open jobs · 44 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [HRBP](https://haszno.com/hu/allasok/kulso/703502) – CAXA – Beijing, China · **70** · 🆕
+- [区域总监](https://haszno.com/hu/allasok/kulso/703501) – CAXA – Ningbo, Zhejiang, China · **70** · 🆕
+- [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – CAXA – Ningbo, Zhejiang, China · **70** · 🆕
 - [AI Agent开发工程师](https://haszno.com/hu/allasok/kulso/697455) – 北京汽车研究总院有限公司 – Beijing, China · **69** · 🆕
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – Welo Global – China · remote · **83** · 🆕
 - [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – 成都创信信息技术有限公司 – Qingdao, Shandong, China · **78** · 🆕
@@ -86,6 +89,14 @@ Haszno Score: **77**/100
 - [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/485523) – China · **73**
 - [Engineering Manager - AI-Native Email App](https://haszno.com/hu/allasok/kulso/485478) – China · **73**
 
+## CAXA (3)
+
+Haszno Score: **70**/100
+
+- [HRBP](https://haszno.com/hu/allasok/kulso/703502) – Beijing, China · **70** · 🆕
+- [区域总监](https://haszno.com/hu/allasok/kulso/703501) – Ningbo, Zhejiang, China · **70** · 🆕
+- [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – Ningbo, Zhejiang, China · **70** · 🆕
+
 ## CENTRIC SOFTWARE INC (1)
 
 Haszno Score: **83**/100
@@ -100,11 +111,11 @@ Haszno Score: **77**/100
 
 ## ChinaNetCenter - The leading CDN &amp; IDC provider in China (3)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
 - [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **60**
 - [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **58**
-- [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **70**
+- [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **65**
 
 ## ContactLink Solutions (1)
 

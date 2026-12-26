@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-171 open jobs · 113 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
+171 open jobs · 113 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [NOC Engineer](https://haszno.com/hu/allasok/kulso/697287) – 8x8 – Philippines · **70** · 🆕
 - [Project Assistant - Full Remote](https://haszno.com/hu/allasok/kulso/697355) – Cube Care – Philippines · **77** · 🆕
@@ -20,7 +20,6 @@
 - [Psychometricians](https://haszno.com/hu/allasok/kulso/684596) – Remote Raven – Philippines · **75** · 🆕
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Plan Left – Philippines · **70** · 🆕
 - [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – BJAK – Philippines · remote · **76** · 🆕
-- [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Offshore 247 Pty Ltd – Philippines · **78** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -423,7 +422,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Philippines · **78** · 🆕
+- [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Philippines · **78**
 
 ## Okta (1)
 

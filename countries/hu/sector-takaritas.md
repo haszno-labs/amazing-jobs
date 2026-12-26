@@ -44,9 +44,9 @@ Haszno Score: **80**/100
 
 ## Civil Zrt. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
-- [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Budapest · **78**
+- [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Budapest · **83**
 - [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **83**
 - [Fegyveres Biztonsági Őr (Tiszaújváros)](https://haszno.com/hu/allasok/kulso/332714) – Tiszaújváros · **78**
 
@@ -94,9 +94,9 @@ Haszno Score: **72**/100
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **86**
+- [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **81**
 
 ## Garazs Varazs Kft. (1)
 
@@ -125,9 +125,9 @@ Haszno Score: **81**/100
 
 ## Langved Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **73**
+- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **78**
 
 ## Linartech Autoszalon Kft. (1)
 
@@ -174,10 +174,10 @@ Haszno Score: **85**/100
 
 ## Prohuman Zrt. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
 - [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Budapest · **88**
-- [Vagyonőr](https://haszno.com/hu/allasok/kulso/341144) – Fuzesabony · **78**
+- [Vagyonőr](https://haszno.com/hu/allasok/kulso/341144) – Fuzesabony · **83**
 
 ## Samsung Sdi Magyarország Zrt. (1)
 

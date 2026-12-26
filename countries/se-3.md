@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,869 open jobs · 2,593 companies · Haszno Score 74/100 · 🆕 104 new in 24 h
+11,869 open jobs · 2,593 companies · Haszno Score 74/100 · 🆕 103 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4989,9 +4989,9 @@ Haszno Score: **77**/100
 
 ## San Marino Restaurang AB (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [vi söker en diskare till pizzeria san marino](https://haszno.com/hu/allasok/kulso/541073) – Värnamo · **65**
+- [vi söker en diskare till pizzeria san marino](https://haszno.com/hu/allasok/kulso/541073) – Värnamo · **63**
 
 ## Sanandum AB (24)
 

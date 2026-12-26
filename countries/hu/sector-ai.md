@@ -194,9 +194,9 @@ Haszno Score: **71**/100
 
 ## Ujhaz (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [AI megoldásfejlesztő](https://haszno.com/hu/allasok/kulso/475805) – Budapest · **65**
+- [AI megoldásfejlesztő](https://haszno.com/hu/allasok/kulso/475805) – Budapest · **60**
 
 ## Veeva Systems (1)
 

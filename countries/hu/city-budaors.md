@@ -1,11 +1,12 @@
 # Budaörs · Hungary – Magyarország
 
-50 open jobs · 29 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+51 open jobs · 30 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Pepco Hungary Kft. – Budaörs · **88** · 🆕
 - [Pizza Hut Budaörs Auchan – pörgős csapat, rugalmas beosztás! - Diákmunka](https://haszno.com/hu/allasok/kulso/687518) – Mads Marton Aron Iskolaszövetkezet – Budaörs · **85** · 🆕
 
 ## Adecco Kft. (1)
@@ -16,9 +17,9 @@ Haszno Score: **78**/100
 
 ## Auchan Mh Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Költségkontroller](https://haszno.com/hu/allasok/kulso/254491) – Budaörs · **78**
+- [Költségkontroller](https://haszno.com/hu/allasok/kulso/254491) – Budaörs · **73**
 
 ## Auchan Retail Magyarország (1)
 
@@ -28,9 +29,9 @@ Haszno Score: **70**/100
 
 ## Bbox Solutions Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Gyártmányfelelős mérnök](https://haszno.com/hu/allasok/kulso/619594) – Budaörs · **78**
+- [Gyártmányfelelős mérnök](https://haszno.com/hu/allasok/kulso/619594) – Budaörs · **73**
 
 ## Envirotis Holding Zrt. (1)
 
@@ -40,21 +41,21 @@ Haszno Score: **83**/100
 
 ## Extor Energy Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/619601) – Budaörs · **78**
+- [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/619601) – Budaörs · **73**
 
 ## Flaga Hungaria Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **81**
+- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **76**
 
 ## Geodis Hungary Logistics Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Szállítási adminisztrátor](https://haszno.com/hu/allasok/kulso/171054) – Budaörs · **73**
+- [Szállítási adminisztrátor](https://haszno.com/hu/allasok/kulso/171054) – Budaörs · **69**
 
 ## Kardex (1)
 
@@ -83,9 +84,9 @@ Haszno Score: **78**/100
 
 ## Lagermax Hungaria Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Junior munkaügyi és bérügyi munkatárs](https://haszno.com/hu/allasok/kulso/375332) – Budaörs · **75**
+- [Junior munkaügyi és bérügyi munkatárs](https://haszno.com/hu/allasok/kulso/375332) – Budaörs · **70**
 
 ## Mads Marton Aron Iskolaszövetkezet (2)
 
@@ -109,11 +110,11 @@ Haszno Score: **83**/100
 
 ## Melon Hr Technology Kft. (3)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
 - [Vállalkozási műszaki előkészítő](https://haszno.com/hu/allasok/kulso/687538) – Budaörs · **88**
 - [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Budaörs · **88**
-- [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **88**
+- [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **83**
 
 ## Mercarius Kft. (1)
 
@@ -123,9 +124,9 @@ Haszno Score: **83**/100
 
 ## Metro Kereskedelmi Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Kereskedelmi elemző szakértő](https://haszno.com/hu/allasok/kulso/475873) – Budaörs · **76**
+- [Kereskedelmi elemző szakértő](https://haszno.com/hu/allasok/kulso/475873) – Budaörs · **71**
 - [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **78**
 
 ## METRO Magyarország (1)
@@ -148,6 +149,12 @@ Haszno Score: **82**/100
 
 - [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **85**
 - [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/507702) – Budaörs · **78**
+
+## Pepco Hungary Kft. (1)
+
+Haszno Score: **88**/100
+
+- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **88** · 🆕
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
@@ -181,11 +188,11 @@ Haszno Score: **73**/100
 
 ## UPS (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **71**
 - [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **68**
-- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/475725) – Budaörs · **68**
+- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/475725) – Budaörs · **63**
 
 ## Veolia (4)
 

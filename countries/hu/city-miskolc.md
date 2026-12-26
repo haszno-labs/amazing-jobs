@@ -149,7 +149,7 @@ Haszno Score: **78**/100
 
 ## Mind-Diák Iskolaszövetkezet (9)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/562048) – Miskolc · **76**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/562047) – Miskolc · **80**
@@ -158,8 +158,8 @@ Haszno Score: **78**/100
 - [HR gyakornok toborzási területen](https://haszno.com/hu/allasok/kulso/562043) – Miskolc · **80**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/562042) – Miskolc · **80**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/559950) – Miskolc · **80**
-- [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/475783) – Miskolc · **78**
-- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475782) – Miskolc · **78**
+- [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/475783) – Miskolc · **73**
+- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475782) – Miskolc · **73**
 
 ## Miskolc Megyei Jogú Város Polgármesteri Hivatala (1)
 
@@ -218,9 +218,9 @@ Haszno Score: **70**/100
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **85**
+- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **80**
 
 ## wherewework Jobs (7)
 

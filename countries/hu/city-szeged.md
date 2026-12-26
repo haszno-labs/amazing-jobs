@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-48 open jobs · 42 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+48 open jobs · 42 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -82,9 +82,9 @@ Haszno Score: **73**/100
 
 ## Hansa Invest Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Hentes](https://haszno.com/hu/allasok/kulso/484158) – Szeged · **73**
+- [Hentes](https://haszno.com/hu/allasok/kulso/484158) – Szeged · **76**
 
 ## Home And People Kft. (1)
 
@@ -171,9 +171,9 @@ Haszno Score: **81**/100
 
 ## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **78**
+- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **73**
 
 ## Pappas Auto Magyarország Kft. (1)
 
@@ -195,9 +195,9 @@ Haszno Score: **66**/100
 
 ## Rheinmetall (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Controller (m/f/d)](https://haszno.com/hu/allasok/kulso/475866) – Szeged · **70**
+- [Controller (m/f/d)](https://haszno.com/hu/allasok/kulso/475866) – Szeged · **65**
 
 ## Securitas (1)
 

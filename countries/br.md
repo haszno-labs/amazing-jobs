@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-341 open jobs · 211 companies · Haszno Score 71/100 · 🆕 21 new in 24 h
+341 open jobs · 211 companies · Haszno Score 71/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Engenheiro de IA III](https://haszno.com/hu/allasok/kulso/697380) – Neoway – Brazil · **73** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Mindrift – Brazil · **77** · 🆕
@@ -25,8 +25,6 @@
 - [IMMEDIATE HIRE-Ivalua Consultant](https://haszno.com/hu/allasok/kulso/684002) – Distro – Brazil · remote · **76** · 🆕
 - [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/680692) – FullStack – Belo Horizonte, Minas Gerais, Brazil · remote · **76** · 🆕
 - [AI Agents AI Strategist \| Specialist](https://haszno.com/hu/allasok/kulso/680004) – AIR – Brazil · **77** · 🆕
-- [Analista de Negocios](https://haszno.com/hu/allasok/kulso/680007) – Aliare – Brazil · **70** · 🆕
-- [Senior Automation and Integration Engineer II](https://haszno.com/hu/allasok/kulso/680020) – Hand Talk – Brazil · **73** · 🆕
 
 ## +A Educação (1)
 
@@ -98,7 +96,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Analista de Negocios](https://haszno.com/hu/allasok/kulso/680007) – Brazil · **70** · 🆕
+- [Analista de Negocios](https://haszno.com/hu/allasok/kulso/680007) – Brazil · **70**
 
 ## Alimentiv (5)
 
@@ -677,7 +675,7 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/684413) – Brazil · **73** · 🆕
-- [Senior Automation and Integration Engineer II](https://haszno.com/hu/allasok/kulso/680020) – Brazil · **73** · 🆕
+- [Senior Automation and Integration Engineer II](https://haszno.com/hu/allasok/kulso/680020) – Brazil · **73**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/675614) – Brazil · **73**
 
 ## Hand Talk by Sorenson (1)

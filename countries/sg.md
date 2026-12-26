@@ -1,15 +1,14 @@
 # Singapore – Szingapúr
 
-70 open jobs · 46 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+70 open jobs · 46 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – BJAK – Singapore · remote · **78** · 🆕
 - [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Paddle – Singapore · remote · **80** · 🆕
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – BJAK – Singapore · remote · **76** · 🆕
-- [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Forcepoint – Singapore · **73** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -92,7 +91,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Singapore · **73** · 🆕
+- [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Singapore · **73**
 
 ## FPT Asia Pacific Pte Ltd (2)
 
@@ -191,9 +190,9 @@ Haszno Score: **72**/100
 
 ## OKX (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior/Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/619574) – Singapore · **73**
+- [Senior/Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/619574) – Singapore · **68**
 
 ## Orca-AI (1)
 

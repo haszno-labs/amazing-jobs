@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-7,945 open jobs · 5,161 companies · Haszno Score 72/100 · 🆕 397 new in 24 h
+7,945 open jobs · 5,161 companies · Haszno Score 72/100 · 🆕 372 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · **3**
-
-## Pavlins Yard Maintenance, Inc. (1)
-
-Haszno Score: **79**/100
-
-- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/701583) – North Royalton, OH · **79**
 
 ## Pax8 (1)
 
@@ -2018,7 +2012,7 @@ Haszno Score: **74**/100
 Haszno Score: **79**/100
 
 - [Executive Director - Ambulatory](https://haszno.com/hu/allasok/kulso/696316) – United States · remote · **78** · 🆕
-- [Onboarding Project Manager - Acute Care](https://haszno.com/hu/allasok/kulso/684024) – United States · remote · **80** · 🆕
+- [Onboarding Project Manager - Acute Care](https://haszno.com/hu/allasok/kulso/684024) – United States · remote · **80**
 
 ## RegEd (1)
 
@@ -2276,7 +2270,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Network Domain Architect](https://haszno.com/hu/allasok/kulso/680015) – United States · **77** · 🆕
+- [Network Domain Architect](https://haszno.com/hu/allasok/kulso/680015) – United States · **77**
 
 ## Rey Hernandez Racing Stable LLC (1)
 
@@ -2459,7 +2453,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Manager, Implementation (Global Payroll)](https://haszno.com/hu/allasok/kulso/680031) – United States · **73** · 🆕
+- [Manager, Implementation (Global Payroll)](https://haszno.com/hu/allasok/kulso/680031) – United States · **73**
 
 ## Rips Professional Lawn Care, LLC (1)
 
@@ -7238,7 +7232,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/684030) – United States · remote · **76** · 🆕
+- [Product Manager](https://haszno.com/hu/allasok/kulso/684030) – United States · remote · **76**
 
 ## Tilt (1)
 
@@ -7953,7 +7947,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Tech Lead / Manager - Merchant &amp; API](https://haszno.com/hu/allasok/kulso/684026) – United States · remote · **73** · 🆕
+- [Tech Lead / Manager - Merchant &amp; API](https://haszno.com/hu/allasok/kulso/684026) – United States · remote · **73**
 
 ## Trump Vineyard Estates, LLC (2)
 
@@ -8724,7 +8718,7 @@ Haszno Score: **71**/100
 Haszno Score: **72**/100
 
 - [Data Architect](https://haszno.com/hu/allasok/kulso/680105) – United States · **75**
-- [Supervisor, Contact Center Excellence](https://haszno.com/hu/allasok/kulso/680012) – United States · **75** · 🆕
+- [Supervisor, Contact Center Excellence](https://haszno.com/hu/allasok/kulso/680012) – United States · **75**
 - [.Net Software Engineer III (Full Stack) - REMOTE](https://haszno.com/hu/allasok/kulso/521295) – United States · **68**
 - [Fraud Detection Representative](https://haszno.com/hu/allasok/kulso/492405) – United States · **68**
 
@@ -10651,7 +10645,7 @@ Haszno Score: **65**/100
 Haszno Score: **78**/100
 
 - [Product Manager, ZoneProcure](https://haszno.com/hu/allasok/kulso/696315) – United States · remote · **78** · 🆕
-- [Account Executive - Expansion](https://haszno.com/hu/allasok/kulso/684027) – United States · remote · **78** · 🆕
+- [Account Executive - Expansion](https://haszno.com/hu/allasok/kulso/684027) – United States · remote · **78**
 
 ## Zoom Communications, Inc. (3)
 

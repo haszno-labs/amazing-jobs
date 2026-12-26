@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 40 new in 24 h
+4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 37 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2491,7 +2491,7 @@ Haszno Score: **74**/100
 - [Shift Manager](https://haszno.com/hu/allasok/kulso/557193) – Surrey · **71**
 - [Learning Implementation &amp; Capability Lead](https://haszno.com/hu/allasok/kulso/554562) – London · **74**
 - [Crew Member](https://haszno.com/hu/allasok/kulso/541696) – Southampton · **71**
-- [Crew Member](https://haszno.com/hu/allasok/kulso/541687) – Crawley · **71**
+- [Crew Member](https://haszno.com/hu/allasok/kulso/541687) – Crawley · **69**
 
 ## Wise Monkey Recruitment ltd (1)
 
@@ -2551,7 +2551,7 @@ Haszno Score: **75**/100
 - [Market Street Baker](https://haszno.com/hu/allasok/kulso/543633) – Newtown · **76**
 - [Driver - Home Delivery](https://haszno.com/hu/allasok/kulso/543632) – Seaham · **74**
 - [Online Team Leader](https://haszno.com/hu/allasok/kulso/543631) – Seaham · **72**
-- [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/541686) – Paisley · **76**
+- [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/541686) – Paisley · **74**
 
 ## WNS Global Services (1)
 

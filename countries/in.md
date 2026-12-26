@@ -1,10 +1,10 @@
 # India
 
-330 open jobs · 216 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
+331 open jobs · 217 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Video &amp; Image Curation Intern](https://haszno.com/hu/allasok/kulso/697392) – Unravel Technologies – India · **70** · 🆕
 - [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689724) – Study.com – India · **73** · 🆕
@@ -23,9 +23,6 @@
 - [Business Development Manager India](https://haszno.com/hu/allasok/kulso/684569) – Lighthouse – India · **75** · 🆕
 - [Recruitment Consultant - IT (WFH)](https://haszno.com/hu/allasok/kulso/684584) – R.S.Consultants – India · **70** · 🆕
 - [Senior Generative AI Developer](https://haszno.com/hu/allasok/kulso/680693) – Persistent Systems – Pune Division, Maharashtra, India · **74** · 🆕
-- [Frontend Engineer - India](https://haszno.com/hu/allasok/kulso/680023) – Pixibo – India · **70** · 🆕
-- [Lead- Growth](https://haszno.com/hu/allasok/kulso/680030) – BrowserStack – India · **73** · 🆕
-- [GCP Cloud Administrator](https://haszno.com/hu/allasok/kulso/680033) – Rackspace US, Inc. – India · **83** · 🆕
 
 ## 30 Sundays (1)
 
@@ -201,7 +198,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Lead- Growth](https://haszno.com/hu/allasok/kulso/680030) – India · **73** · 🆕
+- [Lead- Growth](https://haszno.com/hu/allasok/kulso/680030) – India · **73**
 - [Account Manager - Strategic Sales](https://haszno.com/hu/allasok/kulso/675613) – India · **73**
 
 ## Business Financial Group (1)
@@ -209,6 +206,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [AI-Powered B2B Lead Generation &amp; Cold Email Automation Specialist](https://haszno.com/hu/allasok/kulso/647862) – India · **70**
+
+## Cadence (1)
+
+Haszno Score: **80**/100
+
+- [IT- Sr Systems Engineer (Boomi)](https://haszno.com/hu/allasok/kulso/703494) – Noida, Uttar Pradesh, India · **80**
 
 ## CapRelo (1)
 
@@ -261,9 +264,9 @@ Haszno Score: **83**/100
 
 ## Codal (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Senior Software Engineer - Python](https://haszno.com/hu/allasok/kulso/619570) – Ahmedabad, Gujarat, India · **74**
+- [Senior Software Engineer - Python](https://haszno.com/hu/allasok/kulso/619570) – Ahmedabad, Gujarat, India · **69**
 
 ## Codeflix Consultancy Services Pvt Ltd (1)
 
@@ -1016,7 +1019,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **70**/100
 
-- [Frontend Engineer - India](https://haszno.com/hu/allasok/kulso/680023) – India · **70** · 🆕
+- [Frontend Engineer - India](https://haszno.com/hu/allasok/kulso/680023) – India · **70**
 
 ## Plan A Technologies (1)
 
@@ -1073,7 +1076,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [GCP Cloud Administrator](https://haszno.com/hu/allasok/kulso/680033) – India · **83** · 🆕
+- [GCP Cloud Administrator](https://haszno.com/hu/allasok/kulso/680033) – India · **83**
 
 ## Ralliant (1)
 

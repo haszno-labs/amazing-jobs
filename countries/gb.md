@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 40 new in 24 h
+4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 37 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
 
 - [Marketing &amp; BD Officer](https://haszno.com/hu/allasok/kulso/697335) – Securys Limited – United Kingdom · **78** · 🆕
 - [ELEVATE Lead Development Representative (French Speaker)](https://haszno.com/hu/allasok/kulso/697336) – ELEVATE – United Kingdom · **75** · 🆕
@@ -45,9 +45,6 @@
 - [Senior Staff SRE, Architecture Engineering\: Hosted Runners](https://haszno.com/hu/allasok/kulso/688518) – GitLab – United Kingdom · remote · **83** · 🆕
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – Samsara – United Kingdom · **77** · 🆕
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – Samsara – United Kingdom · **77** · 🆕
-- [VP Strategic Accounts](https://haszno.com/hu/allasok/kulso/680009) – Benifex – United Kingdom · **70** · 🆕
-- [Insegnante per Aiuto Compiti \| 2027](https://haszno.com/hu/allasok/kulso/680017) – LeTueLezioni – United Kingdom · **77** · 🆕
-- [Account Based Marketing Manager](https://haszno.com/hu/allasok/kulso/680022) – Newforma – United Kingdom · **70** · 🆕
 
 ## 1st Central (1)
 
@@ -1099,7 +1096,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [VP Strategic Accounts](https://haszno.com/hu/allasok/kulso/680009) – United Kingdom · **70** · 🆕
+- [VP Strategic Accounts](https://haszno.com/hu/allasok/kulso/680009) – United Kingdom · **70**
 
 ## Bennett &amp; Game Recruitment (6)
 
@@ -2095,9 +2092,9 @@ Haszno Score: **69**/100
 
 ## ConnexAI (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Data Scientist - Machine Learning &amp; Mathematical Modelling](https://haszno.com/hu/allasok/kulso/589025) – Manchester Area, United Kingdom · **71**
+- [Data Scientist - Machine Learning &amp; Mathematical Modelling](https://haszno.com/hu/allasok/kulso/589025) – Manchester Area, United Kingdom · **66**
 
 ## Consortium Professional Recruitment (1)
 
@@ -2179,7 +2176,7 @@ Haszno Score: **76**/100
 - [Barista](https://haszno.com/hu/allasok/kulso/543850) – Epping · **76**
 - [Barista - 8 hour](https://haszno.com/hu/allasok/kulso/543394) – Carlisle · **76**
 - [Barista Maestro](https://haszno.com/hu/allasok/kulso/543393) – Sheffield · **78**
-- [Barista](https://haszno.com/hu/allasok/kulso/541688) – Borehamwood · **78**
+- [Barista](https://haszno.com/hu/allasok/kulso/541688) – Borehamwood · **76**
 - [Barista](https://haszno.com/hu/allasok/kulso/541684) – St. Albans · **78**
 
 ## Cotswolds National Landscape (1)
@@ -4905,7 +4902,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [Insegnante per Aiuto Compiti \| 2027](https://haszno.com/hu/allasok/kulso/680017) – United Kingdom · **77** · 🆕
+- [Insegnante per Aiuto Compiti \| 2027](https://haszno.com/hu/allasok/kulso/680017) – United Kingdom · **77**
 
 ## LevertonHELM (1)
 
@@ -5983,7 +5980,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Account Based Marketing Manager](https://haszno.com/hu/allasok/kulso/680022) – United Kingdom · **70** · 🆕
+- [Account Based Marketing Manager](https://haszno.com/hu/allasok/kulso/680022) – United Kingdom · **70**
 
 ## Newsweek (1)
 

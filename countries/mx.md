@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-145 open jobs · 97 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+145 open jobs · 97 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/696320) – Samsara – Mexico · remote · **80** · 🆕
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/696321) – Samsara – Mexico · remote · **76** · 🆕
@@ -20,7 +20,6 @@
 - [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – ALTEN – Mexico · **75** · 🆕
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/684001) – Samsara – Mexico · remote · **80** · 🆕
 - [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Samsara – Mexico · **77** · 🆕
-- [Onboarding Specialist (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/684025) – Housecall Pro – Mexico · remote · **78** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -250,7 +249,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Onboarding Specialist (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/684025) – Mexico · remote · **78** · 🆕
+- [Onboarding Specialist (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/684025) – Mexico · remote · **78**
 
 ## Humand (1)
 

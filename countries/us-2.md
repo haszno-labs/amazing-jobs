@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-7,945 open jobs · 5,161 companies · Haszno Score 72/100 · 🆕 397 new in 24 h
+7,945 open jobs · 5,161 companies · Haszno Score 72/100 · 🆕 372 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -91,7 +91,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Data Integration Engineer](https://haszno.com/hu/allasok/kulso/680028) – United States · **70** · 🆕
+- [Data Integration Engineer](https://haszno.com/hu/allasok/kulso/680028) – United States · **70**
 
 ## Fortinet (1)
 
@@ -1252,7 +1252,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Director Client Services](https://haszno.com/hu/allasok/kulso/680014) – United States · **70** · 🆕
+- [Director Client Services](https://haszno.com/hu/allasok/kulso/680014) – United States · **70**
 
 ## Global Industrial (1)
 
@@ -2418,7 +2418,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [AI Applied Engineer](https://haszno.com/hu/allasok/kulso/684029) – United States · remote · **74** · 🆕
+- [AI Applied Engineer](https://haszno.com/hu/allasok/kulso/684029) – United States · remote · **74**
 - [Senior Enterprise Account Executive - Seattle](https://haszno.com/hu/allasok/kulso/602407) – United States · remote · **78**
 - [Senior Outbound Product Manager](https://haszno.com/hu/allasok/kulso/602406) – United States · remote · **74**
 
@@ -2633,7 +2633,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Georgia-Licensed Child &amp; Adolescent Therapist (Virtual, School-Based, Part-Time)](https://haszno.com/hu/allasok/kulso/684022) – United States · remote · **80** · 🆕
+- [Georgia-Licensed Child &amp; Adolescent Therapist (Virtual, School-Based, Part-Time)](https://haszno.com/hu/allasok/kulso/684022) – United States · remote · **80**
 - [Florida-Licensed Child &amp; Adolescent Therapist (Virtual, School-Based, Part-Time)](https://haszno.com/hu/allasok/kulso/491962) – United States · remote · **73**
 
 ## HBox (1)
@@ -7731,7 +7731,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **72**/100
 
-- [Intrusion Analyst](https://haszno.com/hu/allasok/kulso/680008) – United States · **77** · 🆕
+- [Intrusion Analyst](https://haszno.com/hu/allasok/kulso/680008) – United States · **77**
 - [Senior Data Platform Engineer](https://haszno.com/hu/allasok/kulso/675575) – United States · **77**
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/551560) – United States · **72**
 - [Senior Network Security Engineer](https://haszno.com/hu/allasok/kulso/509155) – United States · **70**
@@ -8511,7 +8511,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **74**/100
 
-- [Sales, Channel - Regional Partners (Pacific Northwest)](https://haszno.com/hu/allasok/kulso/684023) – United States · remote · **74** · 🆕
+- [Sales, Channel - Regional Partners (Pacific Northwest)](https://haszno.com/hu/allasok/kulso/684023) – United States · remote · **74**
 
 ## Metrea (1)
 
@@ -9128,8 +9128,8 @@ Haszno Score: **84**/100
 
 Haszno Score: **73**/100
 
-- [Enrollment Specialist](https://haszno.com/hu/allasok/kulso/680034) – United States · **73** · 🆕
-- [Clinical Quality Assurance Auditor](https://haszno.com/hu/allasok/kulso/680025) – United States · **73** · 🆕
+- [Enrollment Specialist](https://haszno.com/hu/allasok/kulso/680034) – United States · **73**
+- [Clinical Quality Assurance Auditor](https://haszno.com/hu/allasok/kulso/680025) – United States · **73**
 - [Data Insights Analyst II](https://haszno.com/hu/allasok/kulso/675578) – United States · **73**
 
 ## Moffitt Cancer Center (1)
@@ -9255,7 +9255,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Business Reporter](https://haszno.com/hu/allasok/kulso/680010) – United States · **70** · 🆕
+- [Business Reporter](https://haszno.com/hu/allasok/kulso/680010) – United States · **70**
 
 ## Morgan Farms, Inc. (1)
 
@@ -11760,3 +11760,9 @@ Haszno Score: **79**/100
 Haszno Score: **72**/100
 
 - [Farm/Irrigation/Livestock Worker](https://haszno.com/hu/allasok/kulso/698919) – Gooding, ID · **72**
+
+## Pavlins Yard Maintenance, Inc. (1)
+
+Haszno Score: **79**/100
+
+- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/701583) – North Royalton, OH · **79**

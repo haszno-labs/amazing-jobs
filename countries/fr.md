@@ -163,9 +163,9 @@ Haszno Score: **68**/100
 
 ## Codex (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Manager &amp; Senior Manager](https://haszno.com/hu/allasok/kulso/619571) – Île-de-France, France · **72**
+- [Manager &amp; Senior Manager](https://haszno.com/hu/allasok/kulso/619571) – Île-de-France, France · **67**
 
 ## CODiLOG (1)
 
