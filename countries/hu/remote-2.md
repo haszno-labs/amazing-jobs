@@ -286,9 +286,9 @@ Haszno Score: **71**/100
 
 ## Terraformation (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Global Head, Commercialization](https://haszno.com/hu/allasok/kulso/162238) – remote · **66**
+- [Global Head, Commercialization](https://haszno.com/hu/allasok/kulso/162238) – remote · **69**
 
 ## Terrific (3)
 
@@ -385,9 +385,9 @@ Haszno Score: **74**/100
 
 ## The Platform Group AG (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Senior SEA Manager(in)](https://haszno.com/hu/allasok/kulso/403578) – remote · **79**
+- [Senior SEA Manager(in)](https://haszno.com/hu/allasok/kulso/403578) – remote · **76**
 
 ## The Really Great Teacher Company (3)
 
@@ -524,7 +524,7 @@ Haszno Score: **76**/100
 - [Financial Translator (Slovenian &lt;-&gt; English)](https://haszno.com/hu/allasok/kulso/664539) – Austria, Hungary, Italy · remote · **81**
 - [Freelance Full-Time English into Simplified Chinese (China) CTD Module Language](https://haszno.com/hu/allasok/kulso/650381) – remote · **83**
 - [Player Support Agent (Korean)](https://haszno.com/hu/allasok/kulso/516104) – remote · **83**
-- [TransPerfect \| Spanish into Latvian Freelance Linguist](https://haszno.com/hu/allasok/kulso/516096) – remote · **75**
+- [TransPerfect \| Spanish into Latvian Freelance Linguist](https://haszno.com/hu/allasok/kulso/516096) – remote · **73**
 - [Freelance English into Tajik - Technical](https://haszno.com/hu/allasok/kulso/416151) – remote · **81**
 - [Player Support Agent (German) - Remote](https://haszno.com/hu/allasok/kulso/297858) – remote · **80**
 - [Language Champion - French](https://haszno.com/hu/allasok/kulso/293834) – remote · **76**
@@ -623,11 +623,11 @@ Haszno Score: **64**/100
 
 ## TRM Labs (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Instructional Designer, OSINT Training – TRM Academy](https://haszno.com/hu/allasok/kulso/620783) – remote · **76**
 - [Business Development Executive, Financial Institutions (EMEA)](https://haszno.com/hu/allasok/kulso/422478) – remote · **73**
-- [Blockchain Intelligence Analyst, Transnational Crime Organizations](https://haszno.com/hu/allasok/kulso/405602) – remote · **69**
+- [Blockchain Intelligence Analyst, Transnational Crime Organizations](https://haszno.com/hu/allasok/kulso/405602) – remote · **66**
 - [Customer Success Manager, Public Sector (German Speaking)](https://haszno.com/hu/allasok/kulso/392964) – remote · **66**
 
 ## TrueCommerce (1)
@@ -1371,7 +1371,7 @@ Haszno Score: **69**/100
 
 ## WIRE IT (21)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/677190) – remote · **81**
 - [SAP R2R IT Demand](https://haszno.com/hu/allasok/kulso/650376) – remote · **83**
@@ -1380,7 +1380,7 @@ Haszno Score: **78**/100
 - [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/551694) – remote · **81**
 - [Market Services Customer Technical Project Manager](https://haszno.com/hu/allasok/kulso/538196) – remote · **83**
 - [Senior PHP Symfony Developer](https://haszno.com/hu/allasok/kulso/531870) – remote · **83**
-- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/403577) – remote · **81**
+- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/403577) – remote · **78**
 - [Business Analyst/Manual Tester](https://haszno.com/hu/allasok/kulso/399289) – remote · **73**
 - [Subscriber Management - Integration Engineer](https://haszno.com/hu/allasok/kulso/394059) – remote · **78**
 - [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/394057) – remote · **73**

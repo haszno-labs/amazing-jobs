@@ -1,10 +1,10 @@
 # France – Franciaország
 
-674 open jobs · 82 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
+674 open jobs · 82 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Chef de projet évènementiel stagiaire F/H](https://haszno.com/hu/allasok/kulso/683055) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage - Assistant.e Approvisionnements (F/H)](https://haszno.com/hu/allasok/kulso/683056) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
@@ -16,15 +16,6 @@
 - [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – Hubency – France · **60** · 🆕
 - [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – Welo Global – France · remote · **81** · 🆕
 - [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – DSM – France · **70** · 🆕
-- [Superviseur EAS / MD2G F/H](https://haszno.com/hu/allasok/kulso/670593) – Orange S.A. France – Franta · **74** · 🆕
-- [Consultant Exploitation et support – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670594) – Orange S.A. France – Franta · **74** · 🆕
-- [Consultant Intégrateur développeur de solutions digitales…](https://haszno.com/hu/allasok/kulso/670595) – Orange S.A. France – Franta · **74** · 🆕
-- [Consultant.e junior Ingénieur.e validation RAN/OSS F/H](https://haszno.com/hu/allasok/kulso/670598) – Orange S.A. France – Franta · **74** · 🆕
-- [Consultant junior Ingénieur télécom E2E F/H](https://haszno.com/hu/allasok/kulso/670599) – Orange S.A. France – Franta · **76** · 🆕
-- [Consultant Référent architecture et ingénierie – Sondes et…](https://haszno.com/hu/allasok/kulso/670600) – Orange S.A. France – Franta · **74** · 🆕
-- [Consultant Chef de projet technique – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670601) – Orange S.A. France – Franta · **76** · 🆕
-- [Chargé d'analyse de données F/H](https://haszno.com/hu/allasok/kulso/670603) – Orange S.A. France – Franta · **74** · 🆕
-- [Consultant junior Ingénieur Messaging SMS/MMS (XMS) F/H](https://haszno.com/hu/allasok/kulso/670604) – Orange S.A. France – Franta · **74** · 🆕
 
 ## 360Learning (1)
 
@@ -635,15 +626,15 @@ Haszno Score: **70**/100
 
 Haszno Score: **72**/100
 
-- [Consultant junior Ingénieur Messaging SMS/MMS (XMS) F/H](https://haszno.com/hu/allasok/kulso/670604) – Franta · **74** · 🆕
-- [Chargé d'analyse de données F/H](https://haszno.com/hu/allasok/kulso/670603) – Franta · **74** · 🆕
-- [Consultant Chef de projet technique – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670601) – Franta · **76** · 🆕
-- [Consultant Référent architecture et ingénierie – Sondes et…](https://haszno.com/hu/allasok/kulso/670600) – Franta · **74** · 🆕
-- [Consultant junior Ingénieur télécom E2E F/H](https://haszno.com/hu/allasok/kulso/670599) – Franta · **76** · 🆕
-- [Consultant.e junior Ingénieur.e validation RAN/OSS F/H](https://haszno.com/hu/allasok/kulso/670598) – Franta · **74** · 🆕
-- [Consultant Intégrateur développeur de solutions digitales…](https://haszno.com/hu/allasok/kulso/670595) – Franta · **74** · 🆕
-- [Consultant Exploitation et support – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670594) – Franta · **74** · 🆕
-- [Superviseur EAS / MD2G F/H](https://haszno.com/hu/allasok/kulso/670593) – Franta · **74** · 🆕
+- [Consultant junior Ingénieur Messaging SMS/MMS (XMS) F/H](https://haszno.com/hu/allasok/kulso/670604) – Franta · **74**
+- [Chargé d'analyse de données F/H](https://haszno.com/hu/allasok/kulso/670603) – Franta · **74**
+- [Consultant Chef de projet technique – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670601) – Franta · **76**
+- [Consultant Référent architecture et ingénierie – Sondes et…](https://haszno.com/hu/allasok/kulso/670600) – Franta · **74**
+- [Consultant junior Ingénieur télécom E2E F/H](https://haszno.com/hu/allasok/kulso/670599) – Franta · **76**
+- [Consultant.e junior Ingénieur.e validation RAN/OSS F/H](https://haszno.com/hu/allasok/kulso/670598) – Franta · **74**
+- [Consultant Intégrateur développeur de solutions digitales…](https://haszno.com/hu/allasok/kulso/670595) – Franta · **74**
+- [Consultant Exploitation et support – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670594) – Franta · **74**
+- [Superviseur EAS / MD2G F/H](https://haszno.com/hu/allasok/kulso/670593) – Franta · **74**
 - [Ingénieur Infrastructures Data Center F/H](https://haszno.com/hu/allasok/kulso/652398) – Franta · **74**
 - [Project Manager Officer GEO (LLM/IAO) – Orange et Sosh F/H](https://haszno.com/hu/allasok/kulso/652397) – Franta · **74**
 - [Stage - Designer Graphique - Supports Visuels…](https://haszno.com/hu/allasok/kulso/652395) – Franta · **74**
@@ -881,11 +872,11 @@ Haszno Score: **72**/100
 - [Gestionnaire ADV – Contrôleur de gestion - F/H](https://haszno.com/hu/allasok/kulso/548504) – Franta · **72**
 - [CDD - Responsable de mission RH F/H](https://haszno.com/hu/allasok/kulso/548501) – Franta · **72**
 - [Stagiaire en Deep Learning pour la détection…](https://haszno.com/hu/allasok/kulso/545897) – Franta · **72**
-- [Etude optique de cohabitation de signaux QKD &amp; Télécom sur…](https://haszno.com/hu/allasok/kulso/544741) – Franta · **74**
-- [CDD Contrôleur de Gestion Senior F/H](https://haszno.com/hu/allasok/kulso/544738) – Franta · **74**
-- [Stage - Chargé de recrutement et de projets RH F/H](https://haszno.com/hu/allasok/kulso/544733) – Franta · **76**
-- [Stage - Chargé de projets Marketing Digital &amp; IA Générative…](https://haszno.com/hu/allasok/kulso/544732) – Franta · **74**
-- [Stage 4/6 mois - Chargé de projet Automatisation et DevOps…](https://haszno.com/hu/allasok/kulso/544731) – Franta · **74**
+- [Etude optique de cohabitation de signaux QKD &amp; Télécom sur…](https://haszno.com/hu/allasok/kulso/544741) – Franta · **72**
+- [CDD Contrôleur de Gestion Senior F/H](https://haszno.com/hu/allasok/kulso/544738) – Franta · **72**
+- [Stage - Chargé de recrutement et de projets RH F/H](https://haszno.com/hu/allasok/kulso/544733) – Franta · **74**
+- [Stage - Chargé de projets Marketing Digital &amp; IA Générative…](https://haszno.com/hu/allasok/kulso/544732) – Franta · **72**
+- [Stage 4/6 mois - Chargé de projet Automatisation et DevOps…](https://haszno.com/hu/allasok/kulso/544731) – Franta · **72**
 - [Consultant Manager - Excellence Omnicanale F/H](https://haszno.com/hu/allasok/kulso/543784) – Franta · **74**
 - [CDD Conducteur travaux – Chargé d'affaires F/H](https://haszno.com/hu/allasok/kulso/543777) – Franta · **74**
 - [Stage F/H — Analyse de l'évolution des logiciels et de…](https://haszno.com/hu/allasok/kulso/543366) – Franta · **74**

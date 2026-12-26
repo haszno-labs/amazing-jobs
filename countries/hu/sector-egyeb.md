@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-135 open jobs · 83 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+136 open jobs · 84 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -11,9 +11,9 @@
 
 ## ABACUS MEDICINE (1)
 
-Haszno Score: **59**/100
+Haszno Score: **62**/100
 
-- [Job ad template](https://haszno.com/hu/allasok/kulso/644066) – Budapest · **59**
+- [Job ad template](https://haszno.com/hu/allasok/kulso/644066) – Budapest · **62**
 
 ## ABB (1)
 
@@ -300,6 +300,12 @@ Haszno Score: **57**/100
 Haszno Score: **66**/100
 
 - [Монтажник-складальник](https://haszno.com/hu/allasok/kulso/575105) – Níreďháza, Maďarsko · **66**
+
+## Kardex (1)
+
+Haszno Score: **77**/100
+
+- [Human Rights Sustainability Specialist](https://haszno.com/hu/allasok/kulso/686432) – Budaörs · **77**
 
 ## Klinikum Oldenburg gGmbH (1)
 

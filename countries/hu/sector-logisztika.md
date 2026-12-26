@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-367 open jobs · 229 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+370 open jobs · 230 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -101,6 +101,12 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Székesfehérvár · **78**
+
+## Axiom Technologies (1)
+
+Haszno Score: **75**/100
+
+- [IT Desktop Support(Dispatch/On demand)](https://haszno.com/hu/allasok/kulso/686377) – Gyöngyös · remote · **75**
 
 ## B+N Referencia Zrt. (1)
 
@@ -447,10 +453,11 @@ Haszno Score: **83**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/644094) – Miskolc · **83**
 
-## Formlabs (1)
+## Formlabs (2)
 
-Haszno Score: **98**/100
+Haszno Score: **92**/100
 
+- [Tradeshow Events Logistics Coordinator - EMEA](https://haszno.com/hu/allasok/kulso/686424) – Budapest · **85**
 - [Tradeshow Events Logistics Coordinator - EMEA](https://haszno.com/hu/allasok/kulso/648566) – Budapest, Hungary · **98**
 
 ## Fox Transfers Kft. (1)
@@ -774,9 +781,9 @@ Haszno Score: **70**/100
 
 ## Kozbeszerzesi és Ellatasi Foigazgatosag (2)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
-- [segédmunkás (raktári)](https://haszno.com/hu/allasok/kulso/672417) – Budapest · **80**
+- [segédmunkás (raktári)](https://haszno.com/hu/allasok/kulso/672417) – Budapest · **82**
 - [Raktári segédmunkás](https://haszno.com/hu/allasok/kulso/669302) – Budapest · **75**
 
 ## Kpmg (1)
@@ -1332,9 +1339,9 @@ Haszno Score: **78**/100
 
 ## Tatabányai Tankerületi Központ (1)
 
-Haszno Score: **54**/100
+Haszno Score: **57**/100
 
-- [sofőr](https://haszno.com/hu/allasok/kulso/451871) – Hungary · **54**
+- [sofőr](https://haszno.com/hu/allasok/kulso/451871) – Hungary · **57**
 
 ## Tbl Solutions GmbH (1)
 
@@ -1449,10 +1456,11 @@ Haszno Score: **70**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/248690) – Celldomolk · **70**
 
-## WHC Diák Iskolaszövetkezet (1)
+## WHC Diák Iskolaszövetkezet (2)
 
-Haszno Score: **71**/100
+Haszno Score: **75**/100
 
+- [Adminisztrációs logisztikai gyakornok (WHC023966)](https://haszno.com/hu/allasok/kulso/686436) – Budapest · **78**
 - [Sinsay árufeltöltő diákmunka Kiskunfélegyházán (WHC024168)](https://haszno.com/hu/allasok/kulso/573574) – Kiskunfélegyháza · **71**
 
 ## WHC Heads (2)

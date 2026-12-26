@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-296 open jobs · 207 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+297 open jobs · 207 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1275,10 +1275,11 @@ Haszno Score: **73**/100
 
 - [Autószerelők, autóvillamossági szerelők](https://haszno.com/hu/allasok/kulso/484020) – Vertesszolos · **73**
 
-## Veolia (4)
+## Veolia (5)
 
 Haszno Score: **82**/100
 
+- [Elektrikus](https://haszno.com/hu/allasok/kulso/686435) – Dorog · **82**
 - [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/583615) – Oroszlány · **95**
 - [TMK karbantartó](https://haszno.com/hu/allasok/kulso/583607) – Oroszlány · **95**
 - [TMK karbantartó](https://haszno.com/hu/allasok/kulso/482531) – Hungary · **69**

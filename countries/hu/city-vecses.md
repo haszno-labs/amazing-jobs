@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-27 open jobs · 18 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+28 open jobs · 18 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,10 +35,11 @@ Haszno Score: **64**/100
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/486080) – Vecsés, , Hungary · **64**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/469555) – Vecsés, , Hungary · **64**
 
-## CEVA Logistics (3)
+## CEVA Logistics (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
+- [Ocean Operation Supervisor](https://haszno.com/hu/allasok/kulso/686421) – Vecsés · **74**
 - [Logistics Operations Professional Hungary](https://haszno.com/hu/allasok/kulso/674190) – Vecsés · **78**
 - [Dispatcher (Ocean)](https://haszno.com/hu/allasok/kulso/659263) – Vecsés · **78**
 - [Logistics Operations Administrator Hungary](https://haszno.com/hu/allasok/kulso/659260) – Vecsés · **78**

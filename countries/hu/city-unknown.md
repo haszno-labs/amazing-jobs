@@ -947,17 +947,18 @@ Haszno Score: **68**/100
 
 ## EverAI (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Mid/Senior Talent Acquisition Specialist (Remote - Hungary)](https://haszno.com/hu/allasok/kulso/405597) – Hungary · remote · **71**
+- [Mid/Senior Talent Acquisition Specialist (Remote - Hungary)](https://haszno.com/hu/allasok/kulso/405597) – Hungary · remote · **68**
 - [Mid/Senior Talent Acquisition Specialist (Remote - Hungary)](https://haszno.com/hu/allasok/kulso/177533) – Hungary · remote · **73**
 
-## Everbridge (2)
+## Everbridge (3)
 
 Haszno Score: **78**/100
 
-- [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/361929) – Hungary · remote · **80**
-- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/103600) – Hungary · remote · **76**
+- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/686380) – Hungary · **75**
+- [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/361929) – Hungary · remote · **82**
+- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/103600) – Hungary · remote · **78**
 
 ## Evista Kft (2)
 
@@ -3125,9 +3126,9 @@ Haszno Score: **60**/100
 
 ## Tatabányai Tankerületi Központ (1)
 
-Haszno Score: **54**/100
+Haszno Score: **57**/100
 
-- [sofőr](https://haszno.com/hu/allasok/kulso/451871) – Hungary · **54**
+- [sofőr](https://haszno.com/hu/allasok/kulso/451871) – Hungary · **57**
 
 ## Tavill Kisfesz Kft. (1)
 
@@ -3376,10 +3377,11 @@ Haszno Score: **73**/100
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **75**
 - [Team Coordinator Product Management](https://haszno.com/hu/allasok/kulso/484065) – Hungary · **68**
 
-## Veeva Systems (11)
+## Veeva Systems (12)
 
 Haszno Score: **81**/100
 
+- [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/686413) – Hungary · remote · **85**
 - [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/660639) – Hungary · remote · **85**
 - [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/566739) – Hungary · remote · **81**
 - [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/450317) – Hungary · remote · **83**

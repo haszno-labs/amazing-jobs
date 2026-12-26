@@ -1,14 +1,13 @@
 # Luxembourg – Luxemburg
 
-162 open jobs · 15 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+162 open jobs · 15 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/680708) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 - [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/680709) – Ferrero International S.A. – Luxemburg · **76** · 🆕
-- [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Cactus – Luxemburg · **74** · 🆕
 
 ## Amazon (22)
 
@@ -69,7 +68,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **70**/100
 
-- [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Luxemburg · **74** · 🆕
+- [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Luxemburg · **74**
 - [Vendeur(euse) en boucherie (M/F) \@Cactus SA](https://haszno.com/hu/allasok/kulso/620200) – Luxemburg · **67**
 - [Project Manager RSE (m/f)](https://haszno.com/hu/allasok/kulso/618010) – Luxemburg · **69**
 - [Magasinier Service Technique (H/F)](https://haszno.com/hu/allasok/kulso/549081) – Luxemburg · **70**
@@ -139,9 +138,9 @@ Haszno Score: **74**/100
 - [North America Light Convergence Project Manager](https://haszno.com/hu/allasok/kulso/548308) – Luxemburg · **74**
 - [INTERNSHIP Business Intelligence &amp; Data Analyst (Starting…](https://haszno.com/hu/allasok/kulso/548307) – Luxemburg · **74**
 - [Tax Senior Coordinator](https://haszno.com/hu/allasok/kulso/548302) – Luxemburg · **76**
-- [Technical SEO/GEO Specialist](https://haszno.com/hu/allasok/kulso/544543) – Luxemburg · **76**
-- [INTERNSHIP Digital HR Transformation &amp; Project Management…](https://haszno.com/hu/allasok/kulso/544541) – Luxemburg · **76**
-- [Internal Auditor](https://haszno.com/hu/allasok/kulso/544537) – Luxemburg · **78**
+- [Technical SEO/GEO Specialist](https://haszno.com/hu/allasok/kulso/544543) – Luxemburg · **74**
+- [INTERNSHIP Digital HR Transformation &amp; Project Management…](https://haszno.com/hu/allasok/kulso/544541) – Luxemburg · **74**
+- [Internal Auditor](https://haszno.com/hu/allasok/kulso/544537) – Luxemburg · **76**
 
 ## Hôpitaux Robert Schuman (2)
 

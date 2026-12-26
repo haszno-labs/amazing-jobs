@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-302 open jobs · 199 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+303 open jobs · 200 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -906,9 +906,9 @@ Haszno Score: **73**/100
 
 ## Nemzeti Adó- és Vámhivatal Dél-budapesti Adó-és Vámigazgatósága (1)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
-- [adóellenőr I. (I/B)](https://haszno.com/hu/allasok/kulso/671750) – Budapest · **83**
+- [adóellenőr I. (I/B)](https://haszno.com/hu/allasok/kulso/671750) – Budapest · **86**
 
 ## Norsk Hydro (1)
 
@@ -1112,6 +1112,12 @@ Haszno Score: **81**/100
 Haszno Score: **76**/100
 
 - [Parkoló ellenőr](https://haszno.com/hu/allasok/kulso/467542) – Sopron · **76**
+
+## Soroksári Buci Pékség (1)
+
+Haszno Score: **74**/100
+
+- [Pék — éjszakai műszak](https://haszno.com/hu/allasok/kulso/686379) – Budapest · **74**
 
 ## Spar Magyarország Kft. (1)
 

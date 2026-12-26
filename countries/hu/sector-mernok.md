@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-216 open jobs · 149 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+217 open jobs · 150 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -246,6 +246,12 @@ Haszno Score: **81**/100
 
 - [Létesítményüzemeltetési technikus](https://haszno.com/hu/allasok/kulso/442333) – Debrecen · **81**
 
+## Everbridge (1)
+
+Haszno Score: **75**/100
+
+- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/686380) – Hungary · **75**
+
 ## Express Luck Europe Electric Kft. (1)
 
 Haszno Score: **81**/100
@@ -305,9 +311,9 @@ Haszno Score: **85**/100
 
 ## GARTNER KG (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Műszaki koordinátor](https://haszno.com/hu/allasok/kulso/671755) – Zalaegerszeg · **77**
+- [Műszaki koordinátor](https://haszno.com/hu/allasok/kulso/671755) – Zalaegerszeg · **80**
 
 ## GE Vernova (1)
 

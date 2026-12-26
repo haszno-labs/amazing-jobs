@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-33 open jobs · 20 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+34 open jobs · 20 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,11 +39,12 @@ Haszno Score: **70**/100
 
 - [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **70**
 
-## GARTNER KG (1)
+## GARTNER KG (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Műszaki koordinátor](https://haszno.com/hu/allasok/kulso/671755) – Zalaegerszeg · **77**
+- [Senior biztosítási szakértő](https://haszno.com/hu/allasok/kulso/686429) – Zalaegerszeg · **80**
+- [Műszaki koordinátor](https://haszno.com/hu/allasok/kulso/671755) – Zalaegerszeg · **80**
 
 ## Integrity Maganklinika Kft. (4)
 

@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-70 open jobs · 33 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
+71 open jobs · 34 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -175,6 +175,12 @@ Haszno Score: **78**/100
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/559950) – Miskolc · **80**
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/475783) – Miskolc · **78**
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475782) – Miskolc · **78**
+
+## Miskolc Megyei Jogú Város Polgármesteri Hivatala (1)
+
+Haszno Score: **83**/100
+
+- [Városépítészeti ügyintéző](https://haszno.com/hu/allasok/kulso/686370) – Miskolc · **83**
 
 ## Pepco Hungary Kft. (1)
 

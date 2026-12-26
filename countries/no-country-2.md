@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-3,448 open jobs · 1,826 companies · Haszno Score 71/100 · 🆕 111 new in 24 h
+3,448 open jobs · 1,826 companies · Haszno Score 71/100 · 🆕 107 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -90,9 +90,9 @@ Haszno Score: **70**/100
 
 ## SeedTrust (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [BSA/AML Officer - Day-to-Day Program (US Based - Remote)](https://haszno.com/hu/allasok/kulso/517195) – United States · **65**
+- [BSA/AML Officer - Day-to-Day Program (US Based - Remote)](https://haszno.com/hu/allasok/kulso/517195) – United States · **63**
 
 ## Seeking Alpha (1)
 
@@ -107,7 +107,7 @@ Haszno Score: **72**/100
 - [Developer](https://haszno.com/hu/allasok/kulso/521346) – France · **72**
 - [DevOps Expert](https://haszno.com/hu/allasok/kulso/521334) – France · **72**
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/521330) – France · **72**
-- [Application Support Analyst – EU Agency - Remote](https://haszno.com/hu/allasok/kulso/517174) – Belgium · **72**
+- [Application Support Analyst – EU Agency - Remote](https://haszno.com/hu/allasok/kulso/517174) – Belgium · **70**
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/517098) – France · **72**
 
 ## Seismic (1)
@@ -248,9 +248,9 @@ Haszno Score: **70**/100
 
 ## SilverAssist (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Family Concierge Manager, Digital to Local - Caring](https://haszno.com/hu/allasok/kulso/517179) – United States · **65**
+- [Family Concierge Manager, Digital to Local - Caring](https://haszno.com/hu/allasok/kulso/517179) – United States · **63**
 
 ## Simple (1)
 
@@ -563,10 +563,10 @@ Haszno Score: **65**/100
 
 ## Southern New Hampshire University (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Academic Technology Solutions Owner](https://haszno.com/hu/allasok/kulso/521364) – United States · **72**
-- [Admission Counselor I](https://haszno.com/hu/allasok/kulso/517200) – United States · **72**
+- [Admission Counselor I](https://haszno.com/hu/allasok/kulso/517200) – United States · **70**
 
 ## Southland Industries (3)
 
@@ -997,9 +997,9 @@ Haszno Score: **63**/100
 
 ## Synatix GmbH (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [MarTech Manager (all genders)](https://haszno.com/hu/allasok/kulso/517181) – Germany · **73**
+- [MarTech Manager (all genders)](https://haszno.com/hu/allasok/kulso/517181) – Germany · **71**
 
 ## Sync.com (1)
 
@@ -1322,8 +1322,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **64**/100
 
-- [Functional Application Manager (IT)](https://haszno.com/hu/allasok/kulso/670597) · **66** · 🆕
-- [Bedrijfsvoerder Elektrotechniek Ede](https://haszno.com/hu/allasok/kulso/670596) · **66** · 🆕
+- [Functional Application Manager (IT)](https://haszno.com/hu/allasok/kulso/670597) · **66**
+- [Bedrijfsvoerder Elektrotechniek Ede](https://haszno.com/hu/allasok/kulso/670596) · **66**
 - [Primair Engineer](https://haszno.com/hu/allasok/kulso/652379) · **66**
 - [Projectleider](https://haszno.com/hu/allasok/kulso/652359) · **66**
 - [Project Planner](https://haszno.com/hu/allasok/kulso/652332) · **66**
@@ -1372,8 +1372,8 @@ Haszno Score: **64**/100
 - [Medewerker binnendienst Ruimtelijke plannen](https://haszno.com/hu/allasok/kulso/548498) · **64**
 - [Manager Building Projects Utility](https://haszno.com/hu/allasok/kulso/548497) · **64**
 - [Senior Data Engineer - Power Forecasting](https://haszno.com/hu/allasok/kulso/548496) · **64**
-- [Technisch Manager Greenfield](https://haszno.com/hu/allasok/kulso/544730) · **66**
-- [Contract Manager](https://haszno.com/hu/allasok/kulso/544729) · **66**
+- [Technisch Manager Greenfield](https://haszno.com/hu/allasok/kulso/544730) · **64**
+- [Contract Manager](https://haszno.com/hu/allasok/kulso/544729) · **64**
 - [Systems &amp; Markets Policy Advisor Transparency](https://haszno.com/hu/allasok/kulso/543772) · **66**
 - [Energy System Scenario Developer](https://haszno.com/hu/allasok/kulso/543011) · **66**
 
@@ -1392,10 +1392,10 @@ Haszno Score: **68**/100
 
 ## Terac (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Medical Billing Professionals\: Interview on Payment Posting Workflows](https://haszno.com/hu/allasok/kulso/517269) – United States · **70**
-- [Professional Researchers\: Interview on Day-to-Day Project Evolution](https://haszno.com/hu/allasok/kulso/517182) – United States · **72**
+- [Professional Researchers\: Interview on Day-to-Day Project Evolution](https://haszno.com/hu/allasok/kulso/517182) – United States · **70**
 
 ## Terracon (1)
 
@@ -1413,7 +1413,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **82**/100
 
-- [Head of Systems Integrators &amp; Technical Alliances](https://haszno.com/hu/allasok/kulso/517190) – Switzerland · **83**
+- [Head of Systems Integrators &amp; Technical Alliances](https://haszno.com/hu/allasok/kulso/517190) – Switzerland · **81**
 - [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/517089) – Portugal · **83**
 - [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/513176) – United Kingdom · **81**
 
@@ -1492,9 +1492,9 @@ Haszno Score: **65**/100
 
 ## The Exploration Company (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Contract Manager](https://haszno.com/hu/allasok/kulso/516883) – Munich, Germany or Bordeaux, France · **77**
+- [Contract Manager](https://haszno.com/hu/allasok/kulso/516883) – Munich, Germany or Bordeaux, France · **75**
 
 ## The Good Caf GmbH (1)
 
@@ -1579,9 +1579,9 @@ Haszno Score: **78**/100
 
 ## Thrive (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Systems Engineer](https://haszno.com/hu/allasok/kulso/517158) – United States · **68**
+- [Systems Engineer](https://haszno.com/hu/allasok/kulso/517158) – United States · **66**
 - [Systems Administrator](https://haszno.com/hu/allasok/kulso/509097) – United States · **66**
 
 ## ThriveCart (1)
@@ -1653,9 +1653,9 @@ Haszno Score: **63**/100
 
 ## TJX (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Senior Engineer - Enterprise Engineering Governance](https://haszno.com/hu/allasok/kulso/517194) – India · **72**
+- [Senior Engineer - Enterprise Engineering Governance](https://haszno.com/hu/allasok/kulso/517194) – India · **70**
 - [Product Management Manager, GBT Buying &amp; Buying Operations](https://haszno.com/hu/allasok/kulso/509112) – Canada · **70**
 
 ## TMA SYSTEMS (1)
@@ -1709,9 +1709,9 @@ Haszno Score: **63**/100
 
 ## Transvolando SL (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Líder de Recursos Humanos](https://haszno.com/hu/allasok/kulso/517177) – Argentina · **65**
+- [Líder de Recursos Humanos](https://haszno.com/hu/allasok/kulso/517177) – Argentina · **63**
 
 ## Travel With Lani (4)
 
@@ -1919,9 +1919,9 @@ Haszno Score: **71**/100
 
 ## Uken Games (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Product Manager - Remote](https://haszno.com/hu/allasok/kulso/517160) – Canada · **65**
+- [Senior Product Manager - Remote](https://haszno.com/hu/allasok/kulso/517160) – Canada · **63**
 
 ## Ultratendency (6)
 
@@ -2299,9 +2299,9 @@ Haszno Score: **63**/100
 
 ## Vimly Benefit Solutions (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Client Services Specialist - Specialty Administration Group](https://haszno.com/hu/allasok/kulso/517171) – United States · **65**
+- [Client Services Specialist - Specialty Administration Group](https://haszno.com/hu/allasok/kulso/517171) – United States · **63**
 
 ## Vira Games (1)
 
@@ -2573,7 +2573,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **70**/100
 
-- [Audit Manager, Technology Industry](https://haszno.com/hu/allasok/kulso/517193) – United States · **72**
+- [Audit Manager, Technology Industry](https://haszno.com/hu/allasok/kulso/517193) – United States · **70**
 - [Director, Audit Quality Control](https://haszno.com/hu/allasok/kulso/496556) – United States · **70**
 - [Commercial Operations Manager](https://haszno.com/hu/allasok/kulso/492490) – United States · **70**
 - [Manager, Accounting Advisory - Skilled Nursing Industry](https://haszno.com/hu/allasok/kulso/492487) – United States · **70**
@@ -2819,7 +2819,7 @@ Haszno Score: **67**/100
 
 - [Level 3 Expert Functional Analyst](https://haszno.com/hu/allasok/kulso/521336) – United States · **68**
 - [Level 2 Technical Functional Analyst](https://haszno.com/hu/allasok/kulso/517274) – United States · **66**
-- [Functional Support Administrator - FSA](https://haszno.com/hu/allasok/kulso/517173) – United States · **68**
+- [Functional Support Administrator - FSA](https://haszno.com/hu/allasok/kulso/517173) – United States · **66**
 
 ## Zikra Infotech LLC (1)
 

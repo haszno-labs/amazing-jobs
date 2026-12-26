@@ -1,15 +1,14 @@
 # Portugal – Portugália
 
-56 open jobs · 40 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+56 open jobs · 40 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [German-Speaking Customer Support Specialist - Remote in Portugal](https://haszno.com/hu/allasok/kulso/684510) – Recruityard – Portugal · **70** · 🆕
 - [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – EDP S.A. – Portugalia · **74** · 🆕
 - [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – EDP S.A. – Portugalia · **76** · 🆕
-- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/670602) – TAP Air Portugal – Portugalia · **64** · 🆕
 
 ## Accenture (1)
 
@@ -244,7 +243,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/670602) – Portugalia · **64** · 🆕
+- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/670602) – Portugalia · **64**
 - [TAP - Técnico de Manutenção de Aeronaves - Faro](https://haszno.com/hu/allasok/kulso/608856) – Portugalia · **74**
 - [TAP - Técnico de Manutenção Simuladores - LISBOA](https://haszno.com/hu/allasok/kulso/557330) – Portugalia · **72**
 - [TAP - Técnico de Manutenção Simuladores - TIRES](https://haszno.com/hu/allasok/kulso/557325) – Portugalia · **70**

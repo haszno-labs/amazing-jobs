@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-82 open jobs · 64 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+83 open jobs · 65 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,6 +27,12 @@ Haszno Score: **77**/100
 Haszno Score: **70**/100
 
 - [Utánpótlás edző](https://haszno.com/hu/allasok/kulso/226422) – Békéscsaba · **70**
+
+## Berettyóújfalui Tankerületi Központ (1)
+
+Haszno Score: **67**/100
+
+- [Gyógypedagógus (értelmileg akadályozottak pedagógiája szakirányon)](https://haszno.com/hu/allasok/kulso/686433) – Hajdúszoboszló · **67**
 
 ## Bernath Kalman Reformatus Gimnazium (4)
 

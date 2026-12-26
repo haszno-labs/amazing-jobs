@@ -229,11 +229,11 @@ Haszno Score: **74**/100
 
 ## Twilio (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **82**
 - [Staff Software Engineer (L4)](https://haszno.com/hu/allasok/kulso/422651) – Ireland · remote · **71**
-- [Software Engineer (L2) Supernetwork](https://haszno.com/hu/allasok/kulso/405799) – Ireland · remote · **75**
+- [Software Engineer (L2) Supernetwork](https://haszno.com/hu/allasok/kulso/405799) – Ireland · remote · **72**
 
 ## Wrike (1)
 

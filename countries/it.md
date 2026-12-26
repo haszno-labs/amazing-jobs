@@ -2831,10 +2831,10 @@ Haszno Score: **67**/100
 
 ## EverAI (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Affiliate Manager (Remote - Italy)](https://haszno.com/hu/allasok/kulso/476544) – Italy · remote · **75**
-- [Mid/Senior Talent Acquisition Specialist (Remote - Italy)](https://haszno.com/hu/allasok/kulso/405800) – Italy · remote · **71**
+- [Mid/Senior Talent Acquisition Specialist (Remote - Italy)](https://haszno.com/hu/allasok/kulso/405800) – Italy · remote · **68**
 
 ## Evonik Industries AG (1)
 

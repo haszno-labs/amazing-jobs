@@ -108,9 +108,9 @@ Haszno Score: **74**/100
 - [Talent Acquisition Specialist (Technology)](https://haszno.com/hu/allasok/kulso/548695) – Polonia · **72**
 - [Payments Specialist](https://haszno.com/hu/allasok/kulso/548694) – Polonia · **72**
 - [Vertical Performance Partner (Senior Performance Marketing…](https://haszno.com/hu/allasok/kulso/548691) – Polonia · **72**
-- [Senior Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/544739) – Polonia · **78**
-- [Manager, Data (Advertising Data &amp; AI)](https://haszno.com/hu/allasok/kulso/544737) – Polonia · **80**
-- [Front-end Software Engineer 2 (React)](https://haszno.com/hu/allasok/kulso/544736) – Polonia · **76**
+- [Senior Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/544739) – Polonia · **76**
+- [Manager, Data (Advertising Data &amp; AI)](https://haszno.com/hu/allasok/kulso/544737) – Polonia · **78**
+- [Front-end Software Engineer 2 (React)](https://haszno.com/hu/allasok/kulso/544736) – Polonia · **74**
 - [Brand &amp; Display Advertising Solutions - Senior Manager](https://haszno.com/hu/allasok/kulso/543995) – Polonia · **74**
 - [Senior Manager, Product &amp; Engineering](https://haszno.com/hu/allasok/kulso/543781) – Polonia · **78**
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/543576) – Polonia · **76**

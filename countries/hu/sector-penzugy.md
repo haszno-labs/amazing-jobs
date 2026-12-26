@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-381 open jobs · 222 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+386 open jobs · 225 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -536,6 +536,12 @@ Haszno Score: **76**/100
 
 - [Reporting &amp; Accounting Manager - Direct Tax and Statutory](https://haszno.com/hu/allasok/kulso/673587) – Budapest · **76**
 
+## GARTNER KG (1)
+
+Haszno Score: **80**/100
+
+- [Senior biztosítási szakértő](https://haszno.com/hu/allasok/kulso/686429) – Zalaegerszeg · **80**
+
 ## Ge Vernova Hungary Kft. (1)
 
 Haszno Score: **76**/100
@@ -765,11 +771,12 @@ Haszno Score: **70**/100
 - [Global Compensation &amp; Benefits Specialist](https://haszno.com/hu/allasok/kulso/523504) – Hungary · **61**
 - [Global Compensation &amp; Benefits Specialist](https://haszno.com/hu/allasok/kulso/183579) – Hungary · remote · **75**
 
-## Kozbeszerzesi és Ellatasi Foigazgatosag (6)
+## Kozbeszerzesi és Ellatasi Foigazgatosag (7)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
-- [pénzügyi főelőadó (követeléskezelési és adózási)](https://haszno.com/hu/allasok/kulso/674156) – Budapest · **80**
+- [pénzügyi főelőadó (kötelezettségkezelési)](https://haszno.com/hu/allasok/kulso/686376) – Budapest · **82**
+- [pénzügyi főelőadó (követeléskezelési és adózási)](https://haszno.com/hu/allasok/kulso/674156) – Budapest · **82**
 - [Pénzügyi főelőadó csoportvezető](https://haszno.com/hu/allasok/kulso/669317) – Budapest · **75**
 - [Pénzügyi szakreferens](https://haszno.com/hu/allasok/kulso/669316) – Budapest · **75**
 - [Követeléskezelési pénzügyi főelőadó / referens](https://haszno.com/hu/allasok/kulso/669315) – Budapest · **75**
@@ -846,10 +853,11 @@ Haszno Score: **76**/100
 - [Senior Payroll Specialist](https://haszno.com/hu/allasok/kulso/3308) – Hungary · remote · **76**
 - [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/3300) – Hungary · remote · **76**
 
-## Liszt Ferenc Zenemuveszeti Egyetem (1)
+## Liszt Ferenc Zeneművészeti Egyetem (2)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
+- [kontrolling ügyintéző](https://haszno.com/hu/allasok/kulso/686426) – Budapest · **85**
 - [Kontrolling ügyintéző](https://haszno.com/hu/allasok/kulso/619765) – Budapest · **78**
 
 ## Loda Kert Szolgáltató Kft. (1)
@@ -1046,6 +1054,12 @@ Haszno Score: **72**/100
 Haszno Score: **78**/100
 
 - [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/490937) – Zagyvarekas · **78**
+
+## Nemzeti Adatvédelmi és Információszabadság Hatóság (1)
+
+Haszno Score: **83**/100
+
+- [pénzügyi szakreferens, pénztáros](https://haszno.com/hu/allasok/kulso/686375) – Budapest · **83**
 
 ## Norsk Hydro (1)
 
@@ -1430,6 +1444,12 @@ Haszno Score: **81**/100
 Haszno Score: **93**/100
 
 - [Riporting munkatárs](https://haszno.com/hu/allasok/kulso/583611) – Budaörs · **93**
+
+## Visit Hungary Nonprofit Zrt. (1)
+
+Haszno Score: **85**/100
+
+- [Hitelügyintéző](https://haszno.com/hu/allasok/kulso/686431) – Budapest · **85**
 
 ## VISTRA (1)
 

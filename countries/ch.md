@@ -1,13 +1,12 @@
 # Switzerland – Svájc
 
-235 open jobs · 34 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+235 open jobs · 34 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – ELP Consult Ltd. – Switzerland · **86** · 🆕
-- [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Nestlé – Elvetia · **76** · 🆕
 
 ## ABB (21)
 
@@ -140,7 +139,7 @@ Haszno Score: **72**/100
 
 - [Group Leader Bioinformatics &amp; Data Analytics](https://haszno.com/hu/allasok/kulso/683089) – Elvetia · **74**
 - [Coffee Machine Innovation Intern](https://haszno.com/hu/allasok/kulso/670613) – Elvetia · **76**
-- [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Elvetia · **76** · 🆕
+- [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Elvetia · **76**
 - [NBS Senior Project Manager](https://haszno.com/hu/allasok/kulso/622075) – Elvetia · **69**
 - [R&amp;D Innovation Partnerships Lead](https://haszno.com/hu/allasok/kulso/622074) – Elvetia · **69**
 - [Technicien-ne Facilities &amp; Maintenance Infrastructures](https://haszno.com/hu/allasok/kulso/622073) – Elvetia · **69**

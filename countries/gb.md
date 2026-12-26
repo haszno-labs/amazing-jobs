@@ -1,13 +1,15 @@
 # United Kingdom – Egyesült Királyság
 
-4,585 open jobs · 1,073 companies · Haszno Score 77/100 · 🆕 45 new in 24 h
+4,589 open jobs · 1,075 companies · Haszno Score 77/100 · 🆕 47 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
 
+- [Senior AI / LLM Engineer](https://haszno.com/hu/allasok/kulso/686349) – ASOS.com – London, England, UK · **73** · 🆕
+- [Senior GenAI Engineer - AI Backbone Community (UK)](https://haszno.com/hu/allasok/kulso/686348) – Pigment – London, England, UK · remote · **83** · 🆕
 - [Sr. Applications Engineer](https://haszno.com/hu/allasok/kulso/684511) – Canadian Solar EMEA GmbH – United Kingdom · **83** · 🆕
 - [Delivery Manager (Defence Sector)](https://haszno.com/hu/allasok/kulso/684507) – Kainos – United Kingdom · **77** · 🆕
 - [Sr. Applications Engineer](https://haszno.com/hu/allasok/kulso/684513) – e-STORAGE – United Kingdom · **75** · 🆕
@@ -46,9 +48,7 @@
 - [Senior AWS Platform Engineer](https://haszno.com/hu/allasok/kulso/670993) – Reach plc – United Kingdom · **83** · 🆕
 - [Senior Marketing Executive - FTC 12 months](https://haszno.com/hu/allasok/kulso/671021) – Kainos – United Kingdom · **77** · 🆕
 - [Regulatory and Start Up Specialist](https://haszno.com/hu/allasok/kulso/674880) – Precision Medicine Group – United Kingdom · remote · **83** · 🆕
-- [Account Partner](https://haszno.com/hu/allasok/kulso/671044) – Veeva Systems – United Kingdom · **80** · 🆕
-- [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – Sweetcarolinatravels – United Kingdom · **75** · 🆕
-- … 5 more, marked 🆕 in the company list (all parts)
+- … 7 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -793,6 +793,12 @@ Haszno Score: **72**/100
 
 - [Head of Marketing](https://haszno.com/hu/allasok/kulso/618376) – Grays · **72**
 - [Full Stack Developer - Python, JavaScript &amp; AWS](https://haszno.com/hu/allasok/kulso/556405) – Northampton · **72**
+
+## ASOS.com (1)
+
+Haszno Score: **73**/100
+
+- [Senior AI / LLM Engineer](https://haszno.com/hu/allasok/kulso/686349) – London, England, UK · **73** · 🆕
 
 ## Aspire People Limited (10)
 
@@ -1866,7 +1872,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Strategic Account Executive - United Kingdom](https://haszno.com/hu/allasok/kulso/535037) – UK Only · remote · **82**
+- [Strategic Account Executive - United Kingdom](https://haszno.com/hu/allasok/kulso/535037) – UK Only · remote · **80**
 - [Enterprise Account Executive - United Kingdom](https://haszno.com/hu/allasok/kulso/535036) – UK Only · remote · **82**
 - [Commercial Solutions Architect - United Kingdom](https://haszno.com/hu/allasok/kulso/518297) – UK Only · remote · **80**
 - [Solutions Architect - United Kingdom](https://haszno.com/hu/allasok/kulso/518296) – UK Only · remote · **80**
@@ -2337,8 +2343,8 @@ Haszno Score: **75**/100
 - [Retail Merchandiser PT Burnely](https://haszno.com/hu/allasok/kulso/565963) – Burnley · **74**
 - [Retail Merchandiser PT Bishop Auckland](https://haszno.com/hu/allasok/kulso/565962) – Bishop Auckland · **74**
 - [Retail Merchandiser PT Aintree](https://haszno.com/hu/allasok/kulso/560276) – Liverpool · **74**
-- [Retail Merchandiser PT Chorley](https://haszno.com/hu/allasok/kulso/548825) – Chorley · **74**
-- [Retail Merchandiser PT Fox Valley, Sheffield](https://haszno.com/hu/allasok/kulso/548824) – Sheffield · **74**
+- [Retail Merchandiser PT Chorley](https://haszno.com/hu/allasok/kulso/548825) – Chorley · **72**
+- [Retail Merchandiser PT Fox Valley, Sheffield](https://haszno.com/hu/allasok/kulso/548824) – Sheffield · **72**
 
 ## Deepgram (1)
 
@@ -2832,10 +2838,12 @@ Haszno Score: **84**/100
 - [Technical Sales Engineer (LEV / Regional Patch)](https://haszno.com/hu/allasok/kulso/554971) – North London · remote · **84**
 - [Product Design Manager (Manufacturing)](https://haszno.com/hu/allasok/kulso/554706) – Norwich · **84**
 
-## Esko (2)
+## Esko (4)
 
 Haszno Score: **78**/100
 
+- [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/686342) – London, England, UK · remote · **78**
+- [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/686341) – Cannock Wood, England, UK · remote · **78**
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/663832) – Bristol, England, UK · remote · **78**
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/663831) – Belfast, Northern Ireland, UK · remote · **78**
 
@@ -6528,6 +6536,12 @@ Haszno Score: **79**/100
 Haszno Score: **73**/100
 
 - [Product Owner](https://haszno.com/hu/allasok/kulso/554968) – London · **73**
+
+## Pigment (1)
+
+Haszno Score: **83**/100
+
+- [Senior GenAI Engineer - AI Backbone Community (UK)](https://haszno.com/hu/allasok/kulso/686348) – London, England, UK · remote · **83** · 🆕
 
 ## Pine Services Group (1)
 

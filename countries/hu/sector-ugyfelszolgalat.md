@@ -220,10 +220,10 @@ Haszno Score: **78**/100
 
 ## Everbridge (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/361929) – Hungary · remote · **80**
-- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/103600) – Hungary · remote · **76**
+- [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/361929) – Hungary · remote · **82**
+- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/103600) – Hungary · remote · **78**
 
 ## Filtrona Filters Kft. (1)
 

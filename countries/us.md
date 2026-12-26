@@ -4508,9 +4508,9 @@ Haszno Score: **70**/100
 
 ## Everbridge (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Territory Manager, State &amp; Local Government - East](https://haszno.com/hu/allasok/kulso/472956) – United States · **71**
+- [Territory Manager, State &amp; Local Government - East](https://haszno.com/hu/allasok/kulso/472956) – United States · **73**
 
 ## EverCommerce (1)
 

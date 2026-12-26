@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-50 open jobs · 29 companies · Haszno Score 79/100
+51 open jobs · 30 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,6 +60,12 @@ Haszno Score: **73**/100
 
 - [Szállítási adminisztrátor](https://haszno.com/hu/allasok/kulso/171054) – Budaörs · **73**
 
+## Kardex (1)
+
+Haszno Score: **77**/100
+
+- [Human Rights Sustainability Specialist](https://haszno.com/hu/allasok/kulso/686432) – Budaörs · **77**
+
 ## Kfc (2)
 
 Haszno Score: **75**/100
@@ -87,9 +93,9 @@ Haszno Score: **75**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Indítsd a napod kávéval – dolgozz baristaként a budaörsi Starbucks-ban! - Diákmunka](https://haszno.com/hu/allasok/kulso/516024) – Budaörs · **80**
+- [Indítsd a napod kávéval – dolgozz baristaként a budaörsi Starbucks-ban! - Diákmunka](https://haszno.com/hu/allasok/kulso/516024) – Budaörs · **78**
 
 ## Magnaindustrial Építő és Szereloipari Kft. (2)
 

@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-541 open jobs · 341 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
+543 open jobs · 343 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -397,6 +397,12 @@ Haszno Score: **72**/100
 
 - [Senior Product Manager - all genders](https://haszno.com/hu/allasok/kulso/660520) – Hungary · **75**
 - [Senior FP&amp;A Analyst - all genders](https://haszno.com/hu/allasok/kulso/475864) – Hungary · **68**
+
+## CEVA Logistics (1)
+
+Haszno Score: **74**/100
+
+- [Ocean Operation Supervisor](https://haszno.com/hu/allasok/kulso/686421) – Vecsés · **74**
 
 ## Citi (2)
 
@@ -1001,6 +1007,12 @@ Haszno Score: **70**/100
 Haszno Score: **81**/100
 
 - [Quality manager](https://haszno.com/hu/allasok/kulso/641864) – Kaposvár · **81**
+
+## Jabil (1)
+
+Haszno Score: **85**/100
+
+- [Senior Operations Project Manager](https://haszno.com/hu/allasok/kulso/686425) – Tiszaújváros · **85**
 
 ## Jobcapital Kft. (1)
 

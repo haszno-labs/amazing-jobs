@@ -1,8 +1,14 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-35 open jobs · 19 companies · Haszno Score 77/100
+37 open jobs · 21 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## ABACUS MEDICINE (1)
+
+Haszno Score: **64**/100
+
+- [Validation Specialist](https://haszno.com/hu/allasok/kulso/686428) – Budapest · remote · **64**
 
 ## ASC Global (1)
 
@@ -40,6 +46,12 @@ Haszno Score: **73**/100
 Haszno Score: **83**/100
 
 - [Lead Clinical Validation Specialist](https://haszno.com/hu/allasok/kulso/645238) – Budapest · **83**
+
+## Guydeez (1)
+
+Haszno Score: **35**/100
+
+- [Freelance Tour Guide ( Italian Speaker) - H/F](https://haszno.com/hu/allasok/kulso/686430) – Budapest · **35**
 
 ## INFUSE (1)
 
