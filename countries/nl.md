@@ -1,11 +1,15 @@
 # Netherlands – Hollandia
 
-165 open jobs · 56 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+169 open jobs · 59 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – McDermott – Netherlands · **73** · 🆕
+- [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – McDermott – Netherlands · **73** · 🆕
+- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Qargo – Netherlands · **78** · 🆕
+- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Mindler AB – Netherlands · **83** · 🆕
 - [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Futurewhiz – Netherlands · **70** · 🆕
 - [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Zscaler – Netherlands · remote · **85** · 🆕
 - [Principal AI Security Specialist, BeNeLux &amp; Nordics](https://haszno.com/hu/allasok/kulso/679339) – Zscaler – Netherlands · remote · **81** · 🆕
@@ -261,6 +265,19 @@ Haszno Score: **69**/100
 
 - [Hľadáme montéra alebo zemného robotníka do Holandska – výhodná mzda do 20 € za hodinu](https://haszno.com/hu/allasok/kulso/574684) – Holandsko · **69**
 
+## McDermott (2)
+
+Haszno Score: **73**/100
+
+- [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – Netherlands · **73** · 🆕
+- [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – Netherlands · **73** · 🆕
+
+## Mindler AB (1)
+
+Haszno Score: **83**/100
+
+- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Netherlands · **83** · 🆕
+
 ## Mobility Care Group BV (1)
 
 Haszno Score: **77**/100
@@ -314,6 +331,12 @@ Haszno Score: **74**/100
 - [Commercial Sales Manager - Netherlands](https://haszno.com/hu/allasok/kulso/525598) – Netherlands · **75**
 - [Cortex &amp; Cloud Sales Specialist](https://haszno.com/hu/allasok/kulso/473099) – Netherlands · **73**
 
+## Qargo (1)
+
+Haszno Score: **78**/100
+
+- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **78** · 🆕
+
 ## Qblox (1)
 
 Haszno Score: **75**/100
@@ -355,9 +378,9 @@ Haszno Score: **65**/100
 
 ## Speechify (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Netherlands · **75**
+- [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Netherlands · **70**
 
 ## T.W.S Tig Welding Support B.V. (2)
 

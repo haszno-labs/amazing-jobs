@@ -1,11 +1,12 @@
 # Greece – Görögország
 
-21 open jobs · 15 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+21 open jobs · 15 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/684473) – SGS – Greece · **77** · 🆕
 - [.Net Developer (Remote/Senior Level)](https://haszno.com/hu/allasok/kulso/680005) – Keyvoto – Greece · **73** · 🆕
 - [Front-End Developer (Remote/Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/680053) – Keyvoto – Greece · **73** · 🆕
 - [Head of Sales (iGaming)](https://haszno.com/hu/allasok/kulso/680174) – Brazino777 – Greece · **70** · 🆕
@@ -90,11 +91,11 @@ Haszno Score: **78**/100
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **78**
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **78**
 
-## Vimachem (1)
+## SGS (1)
 
-Haszno Score: **68**/100
+Haszno Score: **77**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/464735) – Greece · **68**
+- [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/684473) – Greece · **77** · 🆕
 
 ## Wolt (1)
 

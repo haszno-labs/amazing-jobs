@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-76 open jobs · 60 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+75 open jobs · 59 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Thread Recruitment – Australia · **70** · 🆕
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – Bjak – Australia · remote · **74** · 🆕
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – Bjak – Australia · remote · **74** · 🆕
 - [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Parexel – Australia · **80** · 🆕
@@ -17,9 +18,6 @@
 - [Marketing Specialist](https://haszno.com/hu/allasok/kulso/670976) – Merit Medical Systems, Inc. – Australia · **78** · 🆕
 - [Lead IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/671128) – Permhunt – Australia · **73** · 🆕
 - [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – CAI – Australia · remote · **78** · 🆕
-- [Territory Manager (Taroom)](https://haszno.com/hu/allasok/kulso/670303) – Halter – Australia · remote · **76** · 🆕
-- [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Halter – Australia · remote · **76** · 🆕
-- [National Business Development Manager - Fire &amp; Life Safety products (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/670306) – Ajax Systems – Australia · remote · **82** · 🆕
 
 ## Actian (1)
 
@@ -43,7 +41,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **82**/100
 
-- [National Business Development Manager - Fire &amp; Life Safety products (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/670306) – Australia · remote · **82** · 🆕
+- [National Business Development Manager - Fire &amp; Life Safety products (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/670306) – Australia · remote · **82**
 
 ## Alimentiv (1)
 
@@ -108,12 +106,6 @@ Haszno Score: **56**/100
 
 - [Automation and AI Engineer](https://haszno.com/hu/allasok/kulso/522967) – Australia · **56**
 
-## CMAC Group UK Limited (1)
-
-Haszno Score: **73**/100
-
-- [Strategic Partnerships Manager](https://haszno.com/hu/allasok/kulso/464700) – Australia · **73**
-
 ## Collibra (1)
 
 Haszno Score: **72**/100
@@ -177,12 +169,6 @@ Haszno Score: **65**/100
 
 - [FX TD - Short Term](https://haszno.com/hu/allasok/kulso/485433) – Australia · **65**
 
-## GAMURS Group (1)
-
-Haszno Score: **65**/100
-
-- [Hefty (WoW Forever) – Content Creator](https://haszno.com/hu/allasok/kulso/464659) – Australia · **65**
-
 ## GitLab (2)
 
 Haszno Score: **77**/100
@@ -200,8 +186,8 @@ Haszno Score: **81**/100
 
 Haszno Score: **76**/100
 
-- [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Australia · remote · **76** · 🆕
-- [Territory Manager (Taroom)](https://haszno.com/hu/allasok/kulso/670303) – Australia · remote · **76** · 🆕
+- [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Australia · remote · **76**
+- [Territory Manager (Taroom)](https://haszno.com/hu/allasok/kulso/670303) – Australia · remote · **76**
 
 ## Harris (2)
 
@@ -359,6 +345,12 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [Regional Sales Manager, Australia](https://haszno.com/hu/allasok/kulso/652657) – Australia · **78**
+
+## Thread Recruitment (1)
+
+Haszno Score: **70**/100
+
+- [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Australia · **70** · 🆕
 
 ## UpGuard (1)
 

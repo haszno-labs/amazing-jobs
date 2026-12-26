@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,582 open jobs · 1,068 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
+4,585 open jobs · 1,073 companies · Haszno Score 77/100 · 🆕 47 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -691,9 +691,9 @@ Haszno Score: **75**/100
 
 ## SASMAR (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/598597) – United Kingdom · **70**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/598597) – United Kingdom · **65**
 
 ## Schindler UK &amp; Ireland (9)
 
@@ -729,8 +729,8 @@ Haszno Score: **79**/100
 
 Haszno Score: **80**/100
 
-- [Account Manager - UK](https://haszno.com/hu/allasok/kulso/670064) – United Kingdom · remote · **80** · 🆕
-- [Strategic Account Manager - UK](https://haszno.com/hu/allasok/kulso/670062) – United Kingdom · remote · **80** · 🆕
+- [Account Manager - UK](https://haszno.com/hu/allasok/kulso/670064) – United Kingdom · remote · **80**
+- [Strategic Account Manager - UK](https://haszno.com/hu/allasok/kulso/670062) – United Kingdom · remote · **80**
 
 ## Sectigo (1)
 
@@ -840,12 +840,11 @@ Haszno Score: **73**/100
 
 - [People Manager - FTC](https://haszno.com/hu/allasok/kulso/618681) – Ascot · **73**
 
-## Silver Cloud (2)
+## Silver Cloud (1)
 
 Haszno Score: **68**/100
 
 - [Sales &amp; Commercial Coordinator](https://haszno.com/hu/allasok/kulso/477363) – United Kingdom · **68**
-- [Commercial Growth Lead - HiBob](https://haszno.com/hu/allasok/kulso/464713) – United Kingdom · **68**
 
 ## Silveray (1)
 
@@ -1005,10 +1004,10 @@ Haszno Score: **73**/100
 
 ## Speechify (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Software Engineer, AI Data - London, United Kingdom](https://haszno.com/hu/allasok/kulso/598519) – United Kingdom · **75**
-- [Software Engineer, AI Data - Belfast, United Kingdom](https://haszno.com/hu/allasok/kulso/598496) – United Kingdom · **75**
+- [Software Engineer, AI Data - London, United Kingdom](https://haszno.com/hu/allasok/kulso/598519) – United Kingdom · **70**
+- [Software Engineer, AI Data - Belfast, United Kingdom](https://haszno.com/hu/allasok/kulso/598496) – United Kingdom · **70**
 
 ## Spencer Clarke Group (1)
 
@@ -1237,6 +1236,12 @@ Haszno Score: **75**/100
 - [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/665662) – United Kingdom · remote · **76**
 - [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/631312) – United Kingdom · **73**
 
+## Syneos Health India Private Limited (1)
+
+Haszno Score: **88**/100
+
+- [Executive Assistant to Business Unit Head](https://haszno.com/hu/allasok/kulso/684556) – United Kingdom · **88** · 🆕
+
 ## Synergy Plus Recruitment Ltd (1)
 
 Haszno Score: **83**/100
@@ -1266,11 +1271,11 @@ Haszno Score: **76**/100
 
 ## Tailscale (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620928) – United Kingdom · remote · **82**
 - [Enterprise Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620922) – United Kingdom · remote · **80**
-- [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/598435) – United Kingdom · **77**
+- [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/598435) – United Kingdom · **72**
 - [Partner Sales Manager, EMEA](https://haszno.com/hu/allasok/kulso/476573) – United Kingdom · remote · **73**
 - [Developer Relations Engineer](https://haszno.com/hu/allasok/kulso/468239) – United Kingdom · remote · **71**
 
@@ -1754,12 +1759,12 @@ Haszno Score: **84**/100
 
 ## TJX (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/684578) – United Kingdom · **77** · 🆕
 - [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **77** · 🆕
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **77**
 - [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **72**
-- [Senior Finance Analyst](https://haszno.com/hu/allasok/kulso/464615) – United Kingdom · **70**
 
 ## TLTP Education (7)
 
@@ -2067,9 +2072,9 @@ Haszno Score: **68**/100
 
 ## Valsoft Corporation (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [CTO (Chief Technology Officer)](https://haszno.com/hu/allasok/kulso/598579) – United Kingdom · **80**
+- [CTO (Chief Technology Officer)](https://haszno.com/hu/allasok/kulso/598579) – United Kingdom · **75**
 - [Implementation Consultant](https://haszno.com/hu/allasok/kulso/470062) – UK Only · remote · **78**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/470061) – UK Only · remote · **76**
 
@@ -2109,7 +2114,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **74**/100
 
-- [Senior Sales Development Representative -](https://haszno.com/hu/allasok/kulso/670065) – United Kingdom · remote · **74** · 🆕
+- [Senior Sales Development Representative -](https://haszno.com/hu/allasok/kulso/670065) – United Kingdom · remote · **74**
 
 ## Venn Group (4)
 

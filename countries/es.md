@@ -1,12 +1,18 @@
 # Spain – Spanyolország
 
-204 open jobs · 88 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+206 open jobs · 92 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – TomTom – Madrid, Community of Madrid, Spain · **75** · 🆕
+- [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Utopia Co-Living – Spain · **78** · 🆕
+- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Dexcom – Spain · **77** · 🆕
+- [Desarrollador/a Full Stack JAVA](https://haszno.com/hu/allasok/kulso/684528) – RDT – Spain · **73** · 🆕
+- [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Falcon Funded – Spain · **75** · 🆕
+- [GenéricaAnalista de Esfuerzos – Estructura de Ala (Wing Stress Engineer)](https://haszno.com/hu/allasok/kulso/684559) – RDT – Spain · **73** · 🆕
+- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/684581) – PSI CRO – Spain · **76** · 🆕
 - [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/683783) – Precision Medicine Group – Spain · remote · **85** · 🆕
 - [Sr. Threat Emulation &amp; Exposure Consultant (Remote, GBR)](https://haszno.com/hu/allasok/kulso/675713) – Crowdstrike – Spain · **77** · 🆕
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Sweetcarolinatravels – Spain · **75** · 🆕
@@ -124,6 +130,12 @@ Haszno Score: **77**/100
 
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Spain · **77**
 
+## Dexcom (1)
+
+Haszno Score: **77**/100
+
+- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Spain · **77** · 🆕
+
 ## Docplanner (3)
 
 Haszno Score: **76**/100
@@ -164,6 +176,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Customer Success Manager I \| Spain](https://haszno.com/hu/allasok/kulso/410089) – Spain · remote · **73**
+
+## Falcon Funded (1)
+
+Haszno Score: **75**/100
+
+- [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Spain · **75** · 🆕
 
 ## Fever (8)
 
@@ -252,13 +270,12 @@ Haszno Score: **77**/100
 
 - [Consultor/a Senior SAP EWM](https://haszno.com/hu/allasok/kulso/602926) – Spain · **77**
 
-## Initium Software (3)
+## Initium Software (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Spain · **77**
 - [IoT Engineer](https://haszno.com/hu/allasok/kulso/529749) – Spain · **72**
-- [Senior Product Manager - Fintech &amp; Payments](https://haszno.com/hu/allasok/kulso/464626) – Spain · **70**
 
 ## INNOVA ADVANCED CONSULTING (1)
 
@@ -273,15 +290,13 @@ Haszno Score: **68**/100
 - [Docentes para el Máster en Inteligencia de Negocio](https://haszno.com/hu/allasok/kulso/481313) – Spain · **68**
 - [Docentes para el Máster en Sostenibilidad Corporativa](https://haszno.com/hu/allasok/kulso/477185) – Spain · **68**
 
-## IRIUM (5)
+## IRIUM (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – Spain · **77**
 - [Especialista en Comunicaciones / Redes (Cisco)](https://haszno.com/hu/allasok/kulso/602950) – Spain · **77**
 - [Consultor/a sap brim](https://haszno.com/hu/allasok/kulso/473143) – Spain · **70**
-- [Desarrollador Murex Datamart](https://haszno.com/hu/allasok/kulso/464627) – Spain · **70**
-- [Adobe Customer Journey Analytics (CJA)](https://haszno.com/hu/allasok/kulso/464612) – Spain · **70**
 
 ## Job&amp;Talent (1)
 
@@ -353,12 +368,11 @@ Haszno Score: **72**/100
 - [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/477271) – Spain · **70**
 - [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/477263) – Spain · **70**
 
-## Nombre (2)
+## Nombre (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Spain · **75**
-- [Máster en Deporte y Discapacidad](https://haszno.com/hu/allasok/kulso/464636) – Spain · **68**
 
 ## OCX (1)
 
@@ -422,6 +436,19 @@ Haszno Score: **75**/100
 - [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Spain · **77**
 - [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **77**
 - [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Spain · **72**
+
+## PSI CRO (1)
+
+Haszno Score: **76**/100
+
+- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/684581) – Spain · **76** · 🆕
+
+## RDT (2)
+
+Haszno Score: **73**/100
+
+- [GenéricaAnalista de Esfuerzos – Estructura de Ala (Wing Stress Engineer)](https://haszno.com/hu/allasok/kulso/684559) – Spain · **73** · 🆕
+- [Desarrollador/a Full Stack JAVA](https://haszno.com/hu/allasok/kulso/684528) – Spain · **73** · 🆕
 
 ## Remote Labs SRL (10)
 
@@ -575,12 +602,12 @@ Haszno Score: **73**/100
 
 ## Tusclasesparticulares (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **73**
 - [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **73**
 - [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Spain · **73**
-- [Docente de Educación Secundaria – Clases de Refuerzo](https://haszno.com/hu/allasok/kulso/598558) – Spain · **73**
+- [Docente de Educación Secundaria – Clases de Refuerzo](https://haszno.com/hu/allasok/kulso/598558) – Spain · **68**
 
 ## Twtspain (1)
 
@@ -588,10 +615,11 @@ Haszno Score: **73**/100
 
 - [Analista Programador/a Full Stack Java &amp; Angular \| 100% Remoto (España)](https://haszno.com/hu/allasok/kulso/473125) – Spain · **73**
 
-## Utopia Co-Living (1)
+## Utopia Co-Living (2)
 
-Haszno Score: **71**/100
+Haszno Score: **75**/100
 
+- [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Spain · **78** · 🆕
 - [Procurement Manager for Construction and FF&amp;E](https://haszno.com/hu/allasok/kulso/481369) – Spain · **71**
 
 ## Valdera (1)

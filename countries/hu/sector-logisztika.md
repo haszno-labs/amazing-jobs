@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-370 open jobs · 233 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+367 open jobs · 229 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – MOL Group – Budapest · **80** · 🆕
@@ -15,6 +15,7 @@
 - [NPM Category Buyer](https://haszno.com/hu/allasok/kulso/678559) – Festo Am Kft. – Budapest · **83** · 🆕
 - [Szállítmányozási vezető](https://haszno.com/hu/allasok/kulso/678562) – Starjobs Magyarország Kft. – Budapest · **81** · 🆕
 - [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dorko – Dunakeszi · **70** · 🆕
+- [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685161) – EWOR – Budapest, Hungary · remote · **91** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -161,7 +162,7 @@ Haszno Score: **87**/100
 - [Logisztikai gyakornok](https://haszno.com/hu/allasok/kulso/599211) – Hatvan · **80**
 - [Műszakvezető Logisztika területre (Import)](https://haszno.com/hu/allasok/kulso/599208) – Maklár · **88**
 - [Logisztikai gyakornok - Onboarding területre](https://haszno.com/hu/allasok/kulso/599204) – Budapest · **90**
-- [Logisztikai tervező gyakornok](https://haszno.com/hu/allasok/kulso/599203) – Hatvan · **84**
+- [Logisztikai tervező gyakornok](https://haszno.com/hu/allasok/kulso/599203) – Hatvan · **79**
 - [Tesztelést támogató gyakornok eBike területre / Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599193) – Miskolc · **92**
 - [Purchasing specialist /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599184) – Miskolc · **92**
 - [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/599169) – Hatvan · **93**
@@ -403,11 +404,12 @@ Haszno Score: **73**/100
 
 - [Beszerző](https://haszno.com/hu/allasok/kulso/300193) – Budapest · **73**
 
-## EWOR (1)
+## EWOR (2)
 
-Haszno Score: **87**/100
+Haszno Score: **90**/100
 
-- [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/535627) – Budapest, Hungary · remote · **87**
+- [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685161) – Budapest, Hungary · remote · **91** · 🆕
+- [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/535627) – Budapest, Hungary · remote · **89**
 
 ## Exelect Hungary Kft. (1)
 
@@ -801,12 +803,6 @@ Haszno Score: **77**/100
 
 - [Procurement Manager - Indirect &amp; Operations (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/567849) – Hungary · remote · **78**
 - [Senior Business Analyst - Supply Chain (REMOTE, Other/Not Applicable, HU)](https://haszno.com/hu/allasok/kulso/492573) – Hungary · remote · **76**
-
-## Leier (1)
-
-Haszno Score: **56**/100
-
-- [Árukiadó targoncás](https://haszno.com/hu/allasok/kulso/464372) – Hungary · **56**
 
 ## Leier Hungaria Kft. (1)
 
@@ -1421,12 +1417,6 @@ Haszno Score: **82**/100
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/540333) – Hungary · **69**
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/474164) – Hungary · **69**
 
-## Veolia \| Water Tech (1)
-
-Haszno Score: **60**/100
-
-- [ZW production and fulfillment planner](https://haszno.com/hu/allasok/kulso/464369) – Hungary · **60**
-
 ## Villeroy Boch Magyarország Kft. (1)
 
 Haszno Score: **73**/100
@@ -1444,12 +1434,6 @@ Haszno Score: **62**/100
 Haszno Score: **75**/100
 
 - [Operational Buyer / Material Manager f/m/d](https://haszno.com/hu/allasok/kulso/392433) – Szombathely · **75**
-
-## Volare Vitae ApS (1)
-
-Haszno Score: **66**/100
-
-- [Logistics Assistant](https://haszno.com/hu/allasok/kulso/464375) – Hungary · **66**
 
 ## VÖRÖSKŐ Kft. (3)
 
@@ -1520,12 +1504,6 @@ Haszno Score: **78**/100
 Haszno Score: **86**/100
 
 - [Shift Lead - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/155314) – Budapest, Hungary · **86**
-
-## YIZUMI (1)
-
-Haszno Score: **63**/100
-
-- [Warehouse Specialist](https://haszno.com/hu/allasok/kulso/464374) – Hungary · **63**
 
 ## Z+D Nagykereskedelmi és Diszkont Kft. (1)
 

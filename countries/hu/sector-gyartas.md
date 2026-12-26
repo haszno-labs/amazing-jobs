@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-304 open jobs · 201 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+302 open jobs · 199 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -756,12 +756,6 @@ Haszno Score: **69**/100
 
 - [Csomagolásfejlesztési munkatárs](https://haszno.com/hu/allasok/kulso/462746) – Hungary · **69**
 
-## Lingurár-ép Kft. (1)
-
-Haszno Score: **67**/100
-
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/464364) – Hungary · **67**
-
 ## Magnaindustrial Építő és Szereloipari Kft. (1)
 
 Haszno Score: **74**/100
@@ -1067,12 +1061,6 @@ Haszno Score: **82**/100
 Haszno Score: **73**/100
 
 - [Take off operátor](https://haszno.com/hu/allasok/kulso/490925) – Halmajugra · **73**
-
-## Sanmina (1)
-
-Haszno Score: **53**/100
-
-- [Solderer II](https://haszno.com/hu/allasok/kulso/464362) – Hungary · **53**
 
 ## Schaeffler (1)
 

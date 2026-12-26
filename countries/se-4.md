@@ -1,16 +1,10 @@
 # Sweden – Svédország
 
-11,021 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 107 new in 24 h
+11,020 open jobs · 2,466 companies · Haszno Score 74/100 · 🆕 102 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
-
-## Sveland Djurförsäkringar, ömsesidigt (1)
-
-Haszno Score: **69**/100
-
-- [Försäkringsrådgivare-/förmedlare av djurförsäkringar](https://haszno.com/hu/allasok/kulso/606131) – Lund · **69**
 
 ## Svenljunga kommun (3)
 
@@ -1998,12 +1992,12 @@ Haszno Score: **80**/100
 
 ## Valdemarsviks kommun (4)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Lärare i trä- och metallslöjd till Vammarskolan](https://haszno.com/hu/allasok/kulso/584304) – Valdemarsvik · **67**
 - [Elevassistent till Vammarskolan](https://haszno.com/hu/allasok/kulso/584303) – Valdemarsvik · **67**
-- [Undersköterska till Hemtjänst Valdemarsvik](https://haszno.com/hu/allasok/kulso/541157) – Valdemarsvik · **65**
-- [Undersköterska till nattpatrullen i Valdemarsvik](https://haszno.com/hu/allasok/kulso/541156) – Valdemarsvik · **67**
+- [Undersköterska till Hemtjänst Valdemarsvik](https://haszno.com/hu/allasok/kulso/541157) – Valdemarsvik · **63**
+- [Undersköterska till nattpatrullen i Valdemarsvik](https://haszno.com/hu/allasok/kulso/541156) – Valdemarsvik · **65**
 
 ## Vallentuna kommun (12)
 

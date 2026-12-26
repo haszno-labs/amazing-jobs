@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,021 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 107 new in 24 h
+11,020 open jobs · 2,466 companies · Haszno Score 74/100 · 🆕 102 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2834,7 +2834,7 @@ Haszno Score: **80**/100
 
 ## Klippans kommun (8)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Säsongsarbetare Park 2027](https://haszno.com/hu/allasok/kulso/639040) – Klippan · **74**
 - [Behörig ämneslärare gymnasie/vux engelska och historia](https://haszno.com/hu/allasok/kulso/634683) – Klippan · **74**
@@ -2843,7 +2843,7 @@ Haszno Score: **72**/100
 - [Projektledare](https://haszno.com/hu/allasok/kulso/587004) – Klippan · **69**
 - [Lärare i Ma &amp; NO i 7-9 till Ljungbyhedsskolan](https://haszno.com/hu/allasok/kulso/578210) – Klippan · **69**
 - [Enhetschef Ung Fritid](https://haszno.com/hu/allasok/kulso/574289) – Klippan · **69**
-- [Flygtekniker - instruktör B1/B2](https://haszno.com/hu/allasok/kulso/541149) – Klippan · **69**
+- [Flygtekniker - instruktör B1/B2](https://haszno.com/hu/allasok/kulso/541149) – Klippan · **67**
 
 ## Klipperiet Bromma AB (1)
 
@@ -3653,7 +3653,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Köksbiträde sökes till pizzeria i Umeå](https://haszno.com/hu/allasok/kulso/670551) – Umeå · **73** · 🆕
+- [Köksbiträde sökes till pizzeria i Umeå](https://haszno.com/hu/allasok/kulso/670551) – Umeå · **73**
 
 ## Lambertsson Sverige AB (6)
 
@@ -5008,7 +5008,7 @@ Haszno Score: **70**/100
 - [Verksamhetsutvecklare till Myndighet/IFO](https://haszno.com/hu/allasok/kulso/578151) – Mark · **69**
 - [Enhetschef, Elevhälsa](https://haszno.com/hu/allasok/kulso/577758) – Mark · **69**
 - [Kommunalarbetare till Återvinningscentralen i Marks kommun](https://haszno.com/hu/allasok/kulso/542430) – Mark · **67**
-- [Lärare inriktning fritidshem](https://haszno.com/hu/allasok/kulso/541152) – Mark · **69**
+- [Lärare inriktning fritidshem](https://haszno.com/hu/allasok/kulso/541152) – Mark · **67**
 
 ## Marstrom Composite AB (2)
 
@@ -5294,9 +5294,9 @@ Haszno Score: **64**/100
 
 ## Mindler AB (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Psykolog Malmö](https://haszno.com/hu/allasok/kulso/619862) – Malmö · **82**
+- [Psykolog Malmö](https://haszno.com/hu/allasok/kulso/619862) – Malmö · **84**
 
 ## Mio AB (1)
 
@@ -5642,9 +5642,9 @@ Haszno Score: **70**/100
 
 ## MY CAB 2023 (1)
 
-Haszno Score: **52**/100
+Haszno Score: **50**/100
 
-- [DELTID TAXICHAUFFÖR](https://haszno.com/hu/allasok/kulso/541158) – Botkyrka · **52**
+- [DELTID TAXICHAUFFÖR](https://haszno.com/hu/allasok/kulso/541158) – Botkyrka · **50**
 
 ## Myndigheten för civilt försvar (13)
 
@@ -5731,12 +5731,6 @@ Haszno Score: **71**/100
 Haszno Score: **64**/100
 
 - [Senior redovisningskonsult till Nacka Konsulterna – helt på distans](https://haszno.com/hu/allasok/kulso/593855) – Sweden · **64**
-
-## Nagarro (1)
-
-Haszno Score: **73**/100
-
-- [SAP Project Manager Logistics (m/f/d)](https://haszno.com/hu/allasok/kulso/464655) – Sweden · **73**
 
 ## Naidas AB (1)
 

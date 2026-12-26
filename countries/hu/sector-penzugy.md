@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-380 open jobs · 221 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+379 open jobs · 221 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1397,12 +1397,11 @@ Haszno Score: **70**/100
 
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/254404) – Vác · **70**
 
-## Valeo (3)
+## Valeo (2)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
 - [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **78**
-- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/464357) – Hungary · **60**
 - [SMT könyvelő](https://haszno.com/hu/allasok/kulso/446033) – Hungary · **67**
 
 ## Varga Istvan (1)

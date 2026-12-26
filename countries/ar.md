@@ -1,15 +1,15 @@
 # Argentina – Argentína
 
-52 open jobs · 35 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+52 open jobs · 36 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – RAB2B – Argentina · **73** · 🆕
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Tort Experts – Argentina · **70** · 🆕
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Sweetcarolinatravels – Argentina · **75** · 🆕
 - [Operations Analyst](https://haszno.com/hu/allasok/kulso/675133) – Caylent – Argentina · remote · **78** · 🆕
-- [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Halter – Argentina · remote · **76** · 🆕
 
 ## Anyone AI (1)
 
@@ -23,12 +23,11 @@ Haszno Score: **78**/100
 
 - [Representante Comercial Senior – Banca Internacional (Ingresos en USD) - Argenti](https://haszno.com/hu/allasok/kulso/609494) – Argentina · **78**
 
-## Avenga (2)
+## Avenga (1)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Argentina · **72**
-- [Principal Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/464759) – Argentina · **70**
 
 ## Baufest (1)
 
@@ -94,7 +93,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Argentina · remote · **76** · 🆕
+- [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Argentina · remote · **76**
 - [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Argentina · remote · **78**
 - [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Argentina · remote · **78**
 - [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Argentina · remote · **78**
@@ -102,9 +101,9 @@ Haszno Score: **78**/100
 
 ## Happy Agencies (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **73**
+- [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **68**
 
 ## Kenny Habetz Injury Law (1)
 
@@ -164,6 +163,12 @@ Haszno Score: **74**/100
 Haszno Score: **70**/100
 
 - [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/662016) – Argentina · **70**
+
+## RAB2B (1)
+
+Haszno Score: **73**/100
+
+- [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – Argentina · **73** · 🆕
 
 ## Silver.dev (1)
 

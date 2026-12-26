@@ -1,6 +1,6 @@
 # Cyprus – Ciprus
 
-16 open jobs · 8 companies · Haszno Score 77/100
+16 open jobs · 8 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **79**/100
 
 ## Citrus Systems (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [CRM Marketing Specialist (iGaming, russian-speaking)](https://haszno.com/hu/allasok/kulso/598610) – Cyprus · **70**
+- [CRM Marketing Specialist (iGaming, russian-speaking)](https://haszno.com/hu/allasok/kulso/598610) – Cyprus · **65**
 
 ## EverAI (1)
 

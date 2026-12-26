@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-65 open jobs · 57 companies · Haszno Score 76/100
+64 open jobs · 56 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -312,12 +312,6 @@ Haszno Score: **93**/100
 
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **93**
 
-## Veolia ￨ Hungary (1)
-
-Haszno Score: **60**/100
-
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/464366) – Hungary · **60**
-
 ## Veolia Energia Magyarország Zrt. (1)
 
 Haszno Score: **81**/100
@@ -330,7 +324,7 @@ Haszno Score: **63**/100
 
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/550188) – Hungary · **63**
 
-## VOIS (1)
+## Vois (1)
 
 Haszno Score: **70**/100
 

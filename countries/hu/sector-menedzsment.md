@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-540 open jobs · 341 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+541 open jobs · 341 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/682446) – Canonical – Budapest · remote · **81** · 🆕
 - [Operations &amp; Admin Assistant (Koreai nyelvtudással)](https://haszno.com/hu/allasok/kulso/678528) – Grafton – Recruitment · **77** · 🆕
@@ -16,6 +16,7 @@
 - [Vállalkozási és ajánlatadási menedzser](https://haszno.com/hu/allasok/kulso/678523) – Buildext Kft. – Budapest · **78** · 🆕
 - [Pub &amp; Beer Experience Coordinator - Diákmunka](https://haszno.com/hu/allasok/kulso/678536) – Prodiák Iskolaszövetkezet – Hungary · **75** · 🆕
 - [Univerzális tanácsadó - Gödöllő](https://haszno.com/hu/allasok/kulso/678549) – Mbh Bank Nyrt. – Gödöllő · **85** · 🆕
+- [HealthTech Co-Founder / CMO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685160) – EWOR – Budapest, Hungary · remote · **91** · 🆕
 - [Irányítási Rendszerek és Folyamatfejlesztési szakértő](https://haszno.com/hu/allasok/kulso/673592) – MOL Group – Budapest · **80** · 🆕
 - [Projektvezető](https://haszno.com/hu/allasok/kulso/678606) – Humania Hrs Group Zrt. – Heves · **83** · 🆕
 - [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Furge Diak Iskolaszövetkezet – Szombathely · **85** · 🆕
@@ -656,11 +657,12 @@ Haszno Score: **70**/100
 
 - [Business unit manager](https://haszno.com/hu/allasok/kulso/284352) – Gyula · **70**
 
-## EWOR (1)
+## EWOR (2)
 
-Haszno Score: **87**/100
+Haszno Score: **90**/100
 
-- [HealthTech Co-Founder / CMO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/535626) – Budapest, Hungary · remote · **87**
+- [HealthTech Co-Founder / CMO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685160) – Budapest, Hungary · remote · **91** · 🆕
+- [HealthTech Co-Founder / CMO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/535626) – Budapest, Hungary · remote · **89**
 
 ## Eximbank Zrt. (1)
 
@@ -1274,10 +1276,10 @@ Haszno Score: **79**/100
 
 ## Mckinsey Magyarországi Fióktelepe (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Analyst](https://haszno.com/hu/allasok/kulso/650722) – Hungary · **75**
-- [Transformation Project Manager](https://haszno.com/hu/allasok/kulso/400886) – Hungary · **68**
+- [Transformation Project Manager](https://haszno.com/hu/allasok/kulso/400886) – Hungary · **65**
 
 ## Medi Radiopharma Kft. (1)
 
@@ -1931,9 +1933,9 @@ Haszno Score: **78**/100
 
 ## Stylers Group (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **74**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **76**
 
 ## Svajci Allamszovetseg Nagykovetsege (1)
 
@@ -2164,7 +2166,7 @@ Haszno Score: **75**/100
 
 - [Laboratóriumi Vezető](https://haszno.com/hu/allasok/kulso/499267) – Hungary · **75**
 
-## VOIS (1)
+## Vois (1)
 
 Haszno Score: **78**/100
 

@@ -1,6 +1,6 @@
 # Belgium
 
-243 open jobs · 39 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
+241 open jobs · 37 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -80,12 +80,6 @@ Haszno Score: **74**/100
 Haszno Score: **80**/100
 
 - [Technical Account Manager - C-UAS](https://haszno.com/hu/allasok/kulso/683796) – Belgium · remote · **80** · 🆕
-
-## CapsLock (1)
-
-Haszno Score: **73**/100
-
-- [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/464701) – Belgium · **73**
 
 ## Capyx (1)
 
@@ -291,12 +285,6 @@ Haszno Score: **72**/100
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **72**
 - [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/477273) – Belgium · **70**
 - [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/477260) – Belgium · **70**
-
-## Netcompany (1)
-
-Haszno Score: **68**/100
-
-- [Social Media &amp; Editorial Specialist (Afternoon Shift)](https://haszno.com/hu/allasok/kulso/464631) – Belgium · **68**
 
 ## Parexel (1)
 

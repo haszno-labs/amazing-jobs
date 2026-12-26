@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,952 open jobs · 521 companies · Haszno Score 72/100 · 🆕 41 new in 24 h
+1,952 open jobs · 522 companies · Haszno Score 72/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
 
 - [Psihologi Clinicieni](https://haszno.com/hu/allasok/kulso/683060) – ID INTELLIGENCE SRL – București · **78** · 🆕
 - [BI &amp; DWH Architect](https://haszno.com/hu/allasok/kulso/683061) – NEW BUSINESS DIMENSIONS S.R.L. – București · **76** · 🆕
@@ -24,6 +24,7 @@
 - [Senior Fullstack .NET Developer](https://haszno.com/hu/allasok/kulso/683075) – NEW BUSINESS DIMENSIONS S.R.L. – București · **74** · 🆕
 - [Medic Diabet Nutriție](https://haszno.com/hu/allasok/kulso/683076) – CARDIOMETABOLIC GROUP SRL – București · **78** · 🆕
 - [BI Technical Analyst](https://haszno.com/hu/allasok/kulso/683077) – NEW BUSINESS DIMENSIONS S.R.L. – București · **76** · 🆕
+- [Customer Success Engineer Romania](https://haszno.com/hu/allasok/kulso/684563) – Recruitee – Romania · **77** · 🆕
 - [Manager, People applications](https://haszno.com/hu/allasok/kulso/681918) – Veeam – București · remote · **76** · 🆕
 - [Associate Account Executive, Velocity Inside Sales ( French…](https://haszno.com/hu/allasok/kulso/681919) – Veeam – București · **80** · 🆕
 - [Team Leader, Sales Development, UK&amp;I](https://haszno.com/hu/allasok/kulso/681920) – Veeam – București · **78** · 🆕
@@ -45,8 +46,7 @@
 - [Pre-Sales Engineer Romania](https://haszno.com/hu/allasok/kulso/679329) – Ajax Systems – Romania · remote · **82** · 🆕
 - [Manager Achiziții – limba maghiară](https://haszno.com/hu/allasok/kulso/680711) – ERGO HUMAN RESOURCES SRL – Cluj-Napoca · **72** · 🆕
 - [Software Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/679334) – Masabi – Romania · remote · **76** · 🆕
-- [English to Romanian Automotive Linguist](https://haszno.com/hu/allasok/kulso/679342) – Welo Global – Romania · remote · **81** · 🆕
-- … 1 more, marked 🆕 in the company list (all parts)
+- … 2 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -1661,12 +1661,11 @@ Haszno Score: **77**/100
 
 - [Tehnician Chimist – Laborator Vitamine \| HPLC](https://haszno.com/hu/allasok/kulso/616076) – București · **77**
 
-## EverAI (3)
+## EverAI (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
 - [LLM Engineer — Post-Training (Remote - Romania)](https://haszno.com/hu/allasok/kulso/591152) – Romania · remote · **82**
-- [Affiliate Manager (Remote - Romania)](https://haszno.com/hu/allasok/kulso/464606) – Romania · **70**
 - [Affiliate Manager (Remote - Romania)](https://haszno.com/hu/allasok/kulso/455577) – Romania · remote · **75**
 
 ## Eviden (1)
@@ -3416,6 +3415,12 @@ Haszno Score: **77**/100
 
 - [Contabil sef](https://haszno.com/hu/allasok/kulso/633435) – Arad · **77**
 
+## Recruitee (1)
+
+Haszno Score: **77**/100
+
+- [Customer Success Engineer Romania](https://haszno.com/hu/allasok/kulso/684563) – Romania · **77** · 🆕
+
 ## RECRUITIFY &amp; TRAINIFY S.R.L. (1)
 
 Haszno Score: **69**/100
@@ -4043,10 +4048,10 @@ Haszno Score: **71**/100
 
 ## Speechify (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Software Engineer, AI Data - Iași, Romania](https://haszno.com/hu/allasok/kulso/598532) – Romania · **75**
-- [Software Engineer, AI Data - Cluj‑Napoca, Romania](https://haszno.com/hu/allasok/kulso/598513) – Romania · **75**
+- [Software Engineer, AI Data - Iași, Romania](https://haszno.com/hu/allasok/kulso/598532) – Romania · **70**
+- [Software Engineer, AI Data - Cluj‑Napoca, Romania](https://haszno.com/hu/allasok/kulso/598513) – Romania · **70**
 
 ## STABILUS ROMANIA S.R.L (1)
 

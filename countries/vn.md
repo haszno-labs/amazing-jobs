@@ -1,11 +1,12 @@
 # Vietnam – Vietnám
 
-10 open jobs · 8 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+10 open jobs · 8 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [VN - Operations Division, Finance Associate](https://haszno.com/hu/allasok/kulso/684591) – YCP – Vietnam · **73** · 🆕
 - [Business Development Manager - After Market](https://haszno.com/hu/allasok/kulso/671123) – Hach – Vietnam · **75** · 🆕
 
 ## Bjak (3)
@@ -34,12 +35,6 @@ Haszno Score: **75**/100
 
 - [AI Agentic Engineer](https://haszno.com/hu/allasok/kulso/610169) – Ho Chi Minh City, Vietnam · **75**
 
-## Perle (1)
-
-Haszno Score: **70**/100
-
-- [Freelance Transcriptionist - Vietnamese (Vietnam)](https://haszno.com/hu/allasok/kulso/464757) – Vietnam · **70**
-
 ## Rebootmonkey (1)
 
 Haszno Score: **75**/100
@@ -57,3 +52,9 @@ Haszno Score: **62**/100
 Haszno Score: **76**/100
 
 - [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/551684) – Vietnam · **76**
+
+## YCP (1)
+
+Haszno Score: **73**/100
+
+- [VN - Operations Division, Finance Associate](https://haszno.com/hu/allasok/kulso/684591) – Vietnam · **73** · 🆕

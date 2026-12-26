@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-187 open jobs · 116 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+186 open jobs · 115 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -79,10 +79,10 @@ Haszno Score: **80**/100
 
 ## Bosch (3)
 
-Haszno Score: **89**/100
+Haszno Score: **87**/100
 
 - [Global Marketing Data Domain Owner](https://haszno.com/hu/allasok/kulso/599222) – Budapest · **86**
-- [Termékportfólió-menedzsment gyakornok](https://haszno.com/hu/allasok/kulso/599192) – Budapest · **92**
+- [Termékportfólió-menedzsment gyakornok](https://haszno.com/hu/allasok/kulso/599192) – Budapest · **87**
 - [Mechanical Lead Designer at Power Electronics Engineering](https://haszno.com/hu/allasok/kulso/599177) – Budapest · **88**
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)
@@ -720,17 +720,11 @@ Haszno Score: **78**/100
 
 - [Social &amp; Content Marketing Manager](https://haszno.com/hu/allasok/kulso/601358) – Budapest · **78**
 
-## VOIS (1)
+## Vois (1)
 
 Haszno Score: **68**/100
 
 - [Marketing Automation Specialist - Experienced](https://haszno.com/hu/allasok/kulso/475833) – Budapest · **68**
-
-## Volare Vitae ApS (1)
-
-Haszno Score: **76**/100
-
-- [Events Assistant](https://haszno.com/hu/allasok/kulso/464371) – Hungary · remote · **76**
 
 ## WHC Heads (2)
 

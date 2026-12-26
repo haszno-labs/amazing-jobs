@@ -1,29 +1,26 @@
 # Luxembourg – Luxemburg
 
-162 open jobs · 15 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+162 open jobs · 15 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/680708) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 - [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/680709) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 - [Assistant(e) Achat Boulangerie-Pâtisserie](https://haszno.com/hu/allasok/kulso/670605) – Cactus – Luxemburg · **74** · 🆕
 - [Stagiaire - Energy Monitoring et Performance énergétique…](https://haszno.com/hu/allasok/kulso/670662) – Post Luxembourg – Luxemburg · **74** · 🆕
-- [VP Finance, New Space Programs](https://haszno.com/hu/allasok/kulso/670664) – SES Satellites – Luxemburg · **74** · 🆕
-- [Flight Dynamics Engineer, IRIS2](https://haszno.com/hu/allasok/kulso/670694) – SES Satellites – Luxemburg · **74** · 🆕
-- [Head Of Advanced Robotics](https://haszno.com/hu/allasok/kulso/670695) – R3 Robotics – Luxemburg · **74** · 🆕
 
 ## Amazon (22)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Sr. Solutions Architect – Site Infrastructure &amp; Automation,…](https://haszno.com/hu/allasok/kulso/618096) – Luxemburg · **73**
 - [Senior Early Life Cycle Project Manager, Early Life Cycle…](https://haszno.com/hu/allasok/kulso/612937) – Luxemburg · **76**
 - [Value Engineering Manager, Value Engineering](https://haszno.com/hu/allasok/kulso/612936) – Luxemburg · **74**
-- [AI Accelerate Program Manager, WW AI Value Enablement](https://haszno.com/hu/allasok/kulso/612854) – Luxemburg · **74**
-- [Supply Chain Manager, Capacity Execution, AMXL EU Supply…](https://haszno.com/hu/allasok/kulso/612853) – Luxemburg · **74**
-- [Analyst, EU STEP FO, EU STEP Fulfillment Optimization](https://haszno.com/hu/allasok/kulso/612852) – Luxemburg · **78**
+- [AI Accelerate Program Manager, WW AI Value Enablement](https://haszno.com/hu/allasok/kulso/612854) – Luxemburg · **72**
+- [Supply Chain Manager, Capacity Execution, AMXL EU Supply…](https://haszno.com/hu/allasok/kulso/612853) – Luxemburg · **72**
+- [Analyst, EU STEP FO, EU STEP Fulfillment Optimization](https://haszno.com/hu/allasok/kulso/612852) – Luxemburg · **76**
 - [Process Improvement Specialist, Reporting &amp; Analytics, EU…](https://haszno.com/hu/allasok/kulso/611048) – Luxemburg · **74**
 - [Supply Chain Manager, Global Procurement Launch and…](https://haszno.com/hu/allasok/kulso/611046) – Luxemburg · **78**
 - [Risk Manager, EU Air &amp; Energy, EAP](https://haszno.com/hu/allasok/kulso/611045) – Luxemburg · **76**
@@ -170,7 +167,7 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [Product Manager, Robotics](https://haszno.com/hu/allasok/kulso/683080) – Luxemburg · **74**
-- [Head Of Advanced Robotics](https://haszno.com/hu/allasok/kulso/670695) – Luxemburg · **74** · 🆕
+- [Head Of Advanced Robotics](https://haszno.com/hu/allasok/kulso/670695) – Luxemburg · **74**
 - [Senior Robotics &amp; Software Engineer](https://haszno.com/hu/allasok/kulso/552601) – Luxemburg · **72**
 
 ## RMT Labs (25)
@@ -208,8 +205,8 @@ Haszno Score: **73**/100
 Haszno Score: **74**/100
 
 - [Senior Manager, IRIS2 Orchestration and Network Management](https://haszno.com/hu/allasok/kulso/683091) – Luxemburg · **72**
-- [Flight Dynamics Engineer, IRIS2](https://haszno.com/hu/allasok/kulso/670694) – Luxemburg · **74** · 🆕
-- [VP Finance, New Space Programs](https://haszno.com/hu/allasok/kulso/670664) – Luxemburg · **74** · 🆕
+- [Flight Dynamics Engineer, IRIS2](https://haszno.com/hu/allasok/kulso/670694) – Luxemburg · **74**
+- [VP Finance, New Space Programs](https://haszno.com/hu/allasok/kulso/670664) – Luxemburg · **74**
 - [Senior Specialist, Space Initiatives](https://haszno.com/hu/allasok/kulso/611063) – Luxemburg · **76**
 
 ## Skillbourg (18)

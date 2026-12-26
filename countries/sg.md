@@ -107,10 +107,10 @@ Haszno Score: **73**/100
 
 ## FPT Asia Pacific Pte Ltd (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – Singapore · **81**
-- [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – Singapore · **81**
+- [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – Singapore · **76**
+- [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – Singapore · **76**
 
 ## GitLab (3)
 
@@ -256,9 +256,9 @@ Haszno Score: **84**/100
 
 ## Relativity (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **70**
+- [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **65**
 
 ## SAP (1)
 

@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-349 open jobs · 243 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+347 open jobs · 242 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -667,9 +667,9 @@ Haszno Score: **78**/100
 
 ## Instructure (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [HR Regional Manager (Maternity Leave Coverage)](https://haszno.com/hu/allasok/kulso/224612) – Budapest, Hungary · remote · **88**
+- [HR Regional Manager (Maternity Leave Coverage)](https://haszno.com/hu/allasok/kulso/224612) – Budapest, Hungary · remote · **83**
 
 ## International Justice Mission (1)
 
@@ -1299,12 +1299,11 @@ Haszno Score: **56**/100
 
 - [HR Operations Specialist - Spanish and German / Italian / French / Dutch speaking](https://haszno.com/hu/allasok/kulso/537766) – Hungary · **56**
 
-## Syngenta Group (2)
+## Syngenta Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **73**/100
 
 - [Administrative Assistant](https://haszno.com/hu/allasok/kulso/522979) – Budapest · **73**
-- [HR Services Senior Analyst - German Speaker](https://haszno.com/hu/allasok/kulso/464358) – Hungary · **56**
 
 ## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
 
@@ -1465,12 +1464,6 @@ Haszno Score: **89**/100
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **84**
 - [Környezetvédelmi referens](https://haszno.com/hu/allasok/kulso/583616) – Pécs · **91**
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **93**
-
-## Veolia ￨ Hungary (1)
-
-Haszno Score: **44**/100
-
-- [Környezetvédelmi referens](https://haszno.com/hu/allasok/kulso/464367) – Hungary · **44**
 
 ## Vis Verum Kft (1)
 

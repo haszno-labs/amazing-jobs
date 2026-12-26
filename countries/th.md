@@ -54,9 +54,9 @@ Haszno Score: **73**/100
 
 ## Recruitment CoSourcing (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Software Engineer (Full Stack)](https://haszno.com/hu/allasok/kulso/598538) – Thailand · **70**
+- [Senior Software Engineer (Full Stack)](https://haszno.com/hu/allasok/kulso/598538) – Thailand · **65**
 
 ## Rippling (1)
 

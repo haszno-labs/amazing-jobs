@@ -1,11 +1,12 @@
 # Switzerland – Svájc
 
-234 open jobs · 33 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+235 open jobs · 34 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – ELP Consult Ltd. – Switzerland · **86** · 🆕
 - [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Nestlé – Elvetia · **76** · 🆕
 - [Coffee Machine Innovation Intern](https://haszno.com/hu/allasok/kulso/670613) – Nestlé – Elvetia · **76** · 🆕
 - [Head Chef – Restaurant Panorama (m/w/d), 100%](https://haszno.com/hu/allasok/kulso/670614) – Roche – Elvetia · **74** · 🆕
@@ -82,6 +83,12 @@ Haszno Score: **75**/100
 
 - [Pflegehelferin / Pflegehelfer (3 Wochen-Turnus, Schweizer Anstellung CH)](https://haszno.com/hu/allasok/kulso/576857) – Schweiz · **75**
 - [Pflegehelferin / Pflegehelfer (3 Wochen-Turnus, Schweizer Anstellung CH)](https://haszno.com/hu/allasok/kulso/547876) – Schweiz · **75**
+
+## ELP Consult Ltd. (1)
+
+Haszno Score: **86**/100
+
+- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **86** · 🆕
 
 ## Eth (1)
 
@@ -335,9 +342,9 @@ Haszno Score: **80**/100
 
 ## Speechify (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Software Engineer, AI Data - Basel, Switzerland](https://haszno.com/hu/allasok/kulso/598484) – Switzerland · **75**
+- [Software Engineer, AI Data - Basel, Switzerland](https://haszno.com/hu/allasok/kulso/598484) – Switzerland · **70**
 
 ## TEAM PARTNERS (1)
 

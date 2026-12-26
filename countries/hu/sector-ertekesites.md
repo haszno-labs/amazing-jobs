@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-467 open jobs · 273 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+464 open jobs · 270 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -481,9 +481,9 @@ Haszno Score: **78**/100
 
 ## Emerson (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Software Sales Engineer](https://haszno.com/hu/allasok/kulso/196695) – Hungary · remote · **78**
+- [Software Sales Engineer](https://haszno.com/hu/allasok/kulso/196695) – Hungary · remote · **73**
 
 ## Emerson Process Management Mo Kft. (1)
 
@@ -1397,12 +1397,6 @@ Haszno Score: **78**/100
 
 - [Marketing sales vezető](https://haszno.com/hu/allasok/kulso/650834) – Budapest · **78**
 
-## Qualysoft (1)
-
-Haszno Score: **58**/100
-
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/464359) – Hungary · **58**
-
 ## Quantum Machines (1)
 
 Haszno Score: **74**/100
@@ -1576,12 +1570,6 @@ Haszno Score: **81**/100
 Haszno Score: **69**/100
 
 - [Sales Development Representative (SDR)](https://haszno.com/hu/allasok/kulso/2445) – Hungary · remote · **69**
-
-## St Trinity Property Group (1)
-
-Haszno Score: **70**/100
-
-- [Director of Business Development – Luxury Travel, Tourism &amp; Hospitality](https://haszno.com/hu/allasok/kulso/464361) – Hungary · remote · **70**
 
 ## Stadler Magyarország Kft. (1)
 
@@ -1771,12 +1759,6 @@ Haszno Score: **71**/100
 Haszno Score: **93**/100
 
 - [Sales Manager – Indirect &amp; Transactional Sales \| Water Treatment Industry](https://haszno.com/hu/allasok/kulso/583608) – Budapest · **93**
-
-## VOIS (1)
-
-Haszno Score: **66**/100
-
-- [German Speaking Sales Data Management Specialist (Commission Support)](https://haszno.com/hu/allasok/kulso/464373) – Hungary · remote · **66**
 
 ## Vorosvar Kft. (1)
 

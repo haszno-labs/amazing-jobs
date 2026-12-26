@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-21 open jobs · 15 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+21 open jobs · 16 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,6 +36,12 @@ Haszno Score: **75**/100
 - [Software Developer](https://haszno.com/hu/allasok/kulso/641751) – Lahore, Punjab, Pakistan · **72**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/634240) – Karāchi, Sindh, Pakistan · **78**
 
+## Cyber System (1)
+
+Haszno Score: **73**/100
+
+- [Medical Coder](https://haszno.com/hu/allasok/kulso/685107) – Lahore District, Punjab, Pakistan · **73**
+
 ## Founder Institute (1)
 
 Haszno Score: **73**/100
@@ -60,13 +66,12 @@ Haszno Score: **73**/100
 
 - [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Pakistan · **73** · 🆕
 
-## Mashreq (3)
+## Mashreq (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Pakistan · **77**
 - [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **72**
-- [AVP - NeoCorp Cash Technical (OBDX).MGN Pak - CIBG Technology.MIT - PAKCOE](https://haszno.com/hu/allasok/kulso/464732) – Pakistan · **70**
 
 ## Mindrift (1)
 

@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-161 open jobs · 103 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+160 open jobs · 102 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -341,12 +341,6 @@ Haszno Score: **78**/100
 Haszno Score: **65**/100
 
 - [Iskolaorvos](https://haszno.com/hu/allasok/kulso/484101) – Kozpont · **65**
-
-## Katholische Kirche in Oberösterreich (1)
-
-Haszno Score: **56**/100
-
-- [Seelsorger\:in für die Pfarre Steyr](https://haszno.com/hu/allasok/kulso/464381) – Hungary · **56**
 
 ## Katolikus Szeretetszolgalat Xxiii Janos Otthon Mariaremete (1)
 

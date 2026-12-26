@@ -1,17 +1,17 @@
 # Hungary – Magyarország
 
-4,472 open jobs · 1,829 companies · Haszno Score 76/100 · 🆕 97 new in 24 h
+4,450 open jobs · 1,819 companies · Haszno Score 77/100 · 🆕 100 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,654)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,649)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,484 | 46 |
+| [Budapest](hu/city-budapest.md) | 1,487 | 49 |
 | [Debrecen](hu/city-debrecen.md) | 109 | 2 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 78 | 3 |
 | [Miskolc](hu/city-miskolc.md) | 70 | 1 |
@@ -39,37 +39,37 @@
 | [Komárom](hu/city-komarom.md) | 16 |  |
 | [Üllő](hu/city-ullo.md) | 16 | 1 |
 | [Érd](hu/city-erd.md) | 15 | 1 |
-| [Other places – Többi település](hu/city-other.md) | 1,013 | 14 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,033 | 12 |
+| [Other places – Többi település](hu/city-other.md) | 1,014 | 14 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,007 | 12 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 567 | 7 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 540 | 16 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 467 | 4 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 380 | 14 |
-| [IT](hu/sector-it.md) | 380 | 10 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 370 | 9 |
-| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 349 | 5 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 304 | 12 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 297 | 4 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 221 | 3 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 541 | 17 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 464 | 4 |
+| [IT](hu/sector-it.md) | 380 | 11 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 379 | 14 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 367 | 10 |
+| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 347 | 5 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 302 | 12 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 296 | 4 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 216 | 3 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 196 |  |
-| [Marketing](hu/sector-marketing.md) | 187 | 1 |
+| [Marketing](hu/sector-marketing.md) | 186 | 1 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 171 | 6 |
-| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 161 | 5 |
+| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 160 | 5 |
 | [Other – Egyéb](hu/sector-egyeb.md) | 135 | 2 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 82 | 3 |
-| [Legal – Jog](hu/sector-jog.md) | 65 |  |
+| [Legal – Jog](hu/sector-jog.md) | 64 |  |
 | [Cleaning – Takarítás](hu/sector-takaritas.md) | 51 | 2 |
-| [AI – MI](hu/sector-ai.md) | 47 | 1 |
+| [AI – MI](hu/sector-ai.md) | 45 | 1 |
 | [Translation – Fordítás](hu/sector-forditas.md) | 35 |  |
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 27 |  |
-| [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 7 |  |
+| [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (97)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (100)
 
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/683022) – Humán Centrum Kft. – Gyál · **84** · 🆕
 - [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – MOL Group – Budapest · **82** · 🆕
@@ -111,4 +111,4 @@
 - [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dorko – Dunakeszi · **70** · 🆕
 - [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Filmlogistics B V Magyarországi Fióktelepe – Veszprém · **78** · 🆕
 - [Lakossági banki tanácsadó, pénzkezelő (XIX. kerület, KÖKI Bevásárlóközpont)](https://haszno.com/hu/allasok/kulso/678539) – Cib Bank Zrt. – Budapest · **85** · 🆕
-- … 57 more, marked 🆕 in [the company list](hu/companies.md)
+- … 60 more, marked 🆕 in [the company list](hu/companies.md)

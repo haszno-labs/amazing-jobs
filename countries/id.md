@@ -1,18 +1,12 @@
 # Indonesia – Indonézia
 
-20 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+18 open jobs · 15 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Business Development Representative (Indonesia)](https://haszno.com/hu/allasok/kulso/680171) – Shiji Group – Indonesia · **70** · 🆕
-
-## Alpha Iota BPO (1)
-
-Haszno Score: **65**/100
-
-- [Indonesia marketing executive/junior media buyer](https://haszno.com/hu/allasok/kulso/464687) – Indonesia · **65**
 
 ## AXA Mandiri Financial Services (1)
 
@@ -42,9 +36,9 @@ Haszno Score: **72**/100
 
 ## DECA (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – Indonesia · **70**
+- [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – Indonesia · **65**
 
 ## Game5Mobile (1)
 
@@ -106,9 +100,3 @@ Haszno Score: **65**/100
 Haszno Score: **76**/100
 
 - [Data Scientist](https://haszno.com/hu/allasok/kulso/551688) – Indonesia · **76**
-
-## World Animal Protection (1)
-
-Haszno Score: **65**/100
-
-- [Project Administrator (Investing in Others)](https://haszno.com/hu/allasok/kulso/464682) – Indonesia · **65**

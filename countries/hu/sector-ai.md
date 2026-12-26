@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-47 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+45 open jobs · 33 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,12 +13,6 @@
 Haszno Score: **76**/100
 
 - [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/644153) – Hungary · remote · **76**
-
-## Bamboo Works (1)
-
-Haszno Score: **71**/100
-
-- [Senior AI Automation Engineer (n8n, Make, Python/JavaScript)](https://haszno.com/hu/allasok/kulso/2730) – Hungary · remote · **71**
 
 ## Betsson (1)
 
@@ -85,9 +79,9 @@ Haszno Score: **80**/100
 
 ## EWOR (1)
 
-Haszno Score: **87**/100
+Haszno Score: **89**/100
 
-- [Agentic AI Co-Founder / Head of Product (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/654731) – Budapest, Hungary · remote · **87**
+- [Agentic AI Co-Founder / Head of Product (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/654731) – Budapest, Hungary · remote · **89**
 
 ## Hawk-Eye Innovations (1)
 
@@ -181,12 +175,6 @@ Haszno Score: **77**/100
 Haszno Score: **85**/100
 
 - [Senior AI &amp; ML Engineer - AML Search Quality](https://haszno.com/hu/allasok/kulso/44064) – Budapest · remote · **85**
-
-## SerlinoLab (1)
-
-Haszno Score: **65**/100
-
-- [Shopify Developer](https://haszno.com/hu/allasok/kulso/464378) – Hungary · remote · **65**
 
 ## SnapSoft (1)
 

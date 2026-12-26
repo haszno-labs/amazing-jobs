@@ -1,11 +1,13 @@
 # Colombia – Kolumbia
 
-60 open jobs · 43 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+62 open jobs · 45 companies · Haszno Score 71/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – SnappyCX – Colombia · **70** · 🆕
+- [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – RAB2B – Colombia · **73** · 🆕
 - [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – TaskUs – Colombia · **70** · 🆕
 - [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Mercy Corps – Colombia · **70** · 🆕
 - [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – First Line Software – Colombia · **70** · 🆕
@@ -117,10 +119,10 @@ Haszno Score: **73**/100
 
 ## Happy Agencies (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Sales Representative (Remote/Colombia)](https://haszno.com/hu/allasok/kulso/598517) – Colombia · **73**
-- [HubSpot Specialist - Remote - Colombia](https://haszno.com/hu/allasok/kulso/598503) – Colombia · **73**
+- [Sales Representative (Remote/Colombia)](https://haszno.com/hu/allasok/kulso/598517) – Colombia · **68**
+- [HubSpot Specialist - Remote - Colombia](https://haszno.com/hu/allasok/kulso/598503) – Colombia · **68**
 
 ## Influx (1)
 
@@ -136,9 +138,9 @@ Haszno Score: **68**/100
 
 ## Localpayment (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Customer Support Lead](https://haszno.com/hu/allasok/kulso/598516) – Colombia · **73**
+- [Customer Support Lead](https://haszno.com/hu/allasok/kulso/598516) – Colombia · **68**
 
 ## Marketeros Agencia (1)
 
@@ -168,9 +170,9 @@ Haszno Score: **72**/100
 
 ## NetPartners International (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Consultor SAP Senior Real Estate](https://haszno.com/hu/allasok/kulso/598612) – Colombia · **75**
+- [Consultor SAP Senior Real Estate](https://haszno.com/hu/allasok/kulso/598612) – Colombia · **70**
 
 ## Peak Support (1)
 
@@ -187,17 +189,23 @@ Haszno Score: **76**/100
 
 ## Publicis Groupe (9)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Media Performance Buying Analyst](https://haszno.com/hu/allasok/kulso/598594) – Colombia · **75**
-- [Media Planning Analyst](https://haszno.com/hu/allasok/kulso/598589) – Colombia · **75**
-- [Invoice Reconciliation](https://haszno.com/hu/allasok/kulso/598569) – Colombia · **75**
-- [Client Ops Senior Analyst, L3](https://haszno.com/hu/allasok/kulso/598568) – Colombia · **75**
-- [Ecommerce Analyst](https://haszno.com/hu/allasok/kulso/598565) – Colombia · **75**
-- [Buying Analyst](https://haszno.com/hu/allasok/kulso/598556) – Colombia · **75**
-- [Senior Social](https://haszno.com/hu/allasok/kulso/598555) – Colombia · **75**
-- [Programmatic](https://haszno.com/hu/allasok/kulso/598549) – Colombia · **75**
-- [Professional Booster E-commerce](https://haszno.com/hu/allasok/kulso/598547) – Colombia · **75**
+- [Media Performance Buying Analyst](https://haszno.com/hu/allasok/kulso/598594) – Colombia · **70**
+- [Media Planning Analyst](https://haszno.com/hu/allasok/kulso/598589) – Colombia · **70**
+- [Invoice Reconciliation](https://haszno.com/hu/allasok/kulso/598569) – Colombia · **70**
+- [Client Ops Senior Analyst, L3](https://haszno.com/hu/allasok/kulso/598568) – Colombia · **70**
+- [Ecommerce Analyst](https://haszno.com/hu/allasok/kulso/598565) – Colombia · **70**
+- [Buying Analyst](https://haszno.com/hu/allasok/kulso/598556) – Colombia · **70**
+- [Senior Social](https://haszno.com/hu/allasok/kulso/598555) – Colombia · **70**
+- [Programmatic](https://haszno.com/hu/allasok/kulso/598549) – Colombia · **70**
+- [Professional Booster E-commerce](https://haszno.com/hu/allasok/kulso/598547) – Colombia · **70**
+
+## RAB2B (1)
+
+Haszno Score: **73**/100
+
+- [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – Colombia · **73** · 🆕
 
 ## Siigo (2)
 
@@ -205,6 +213,12 @@ Haszno Score: **71**/100
 
 - [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **73**
 - [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **68**
+
+## SnappyCX (1)
+
+Haszno Score: **70**/100
+
+- [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – Colombia · **70** · 🆕
 
 ## Softtek (1)
 

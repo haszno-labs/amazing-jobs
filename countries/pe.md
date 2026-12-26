@@ -1,11 +1,12 @@
 # Peru
 
-73 open jobs · 15 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+72 open jobs · 15 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/684400) – MDY – Peru · **75** · 🆕
 - [Todo remoto! Sé parte de nuestro gran equipo / Sin experiencia / Claro Perú - Ga](https://haszno.com/hu/allasok/kulso/671010) – GEA Internacional – Peru · **77** · 🆕
 - [Analista de selección Remoto - Part Time](https://haszno.com/hu/allasok/kulso/671060) – ALMPES Contact Center – Peru · **70** · 🆕
 
@@ -40,9 +41,9 @@ Haszno Score: **72**/100
 
 - [AI Agent Engineer (Remote, Chiclayo)](https://haszno.com/hu/allasok/kulso/644045) – Peru · remote · **72**
 
-## GEA Internacional (8)
+## GEA Internacional (6)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Todo remoto! Sé parte de nuestro gran equipo / Sin experiencia / Claro Perú - Ga](https://haszno.com/hu/allasok/kulso/671010) – Peru · **77** · 🆕
 - [Trabajo Remoto/ Asesor de Atención al cliente/ Sueldo Fijo y Bonos - Capacitacio](https://haszno.com/hu/allasok/kulso/657519) – Peru · **77**
@@ -50,8 +51,6 @@ Haszno Score: **74**/100
 - [Recepcionista de llamadas/ Turno Mañana / Remoto / Mini Full/ Con o Sin Experien](https://haszno.com/hu/allasok/kulso/657406) – Peru · **77**
 - [¡Trabaja Remoto ! Gana mas de 1600 Asesores de Atencion al Cliente - C/SIN Exper](https://haszno.com/hu/allasok/kulso/477320) – Peru · **70**
 - [Remoto/ Recepcionista de llamadas Postpago Chile/ Asesor Comercial Claro - Call](https://haszno.com/hu/allasok/kulso/473096) – Peru · **70**
-- [¡Gana desde Casa! Asesor Comercial / Sin Experiencia - Gana más de S/1800 / Bono](https://haszno.com/hu/allasok/kulso/464643) – Peru · **70**
-- [¡Trabajo R.E.M.O.T.O! Asesores Telefonicos C/SIN Exp Atención al cliente - Lima](https://haszno.com/hu/allasok/kulso/464618) – Peru · **70**
 
 ## Konecta Brasil (5)
 
@@ -69,10 +68,11 @@ Haszno Score: **73**/100
 
 - [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **73**
 
-## MDY (3)
+## MDY (4)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
+- [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/684400) – Peru · **75** · 🆕
 - [Trabaja desde Casa / Atencion al Cliente / HFC / Sin experiencia / Turno Tarde /](https://haszno.com/hu/allasok/kulso/477318) – Peru · **68**
 - [Todo Remoto!! Trabaja desde Casa / Full Time PM / sueldo fijo + bonos / Solo ATC](https://haszno.com/hu/allasok/kulso/477307) – Peru · **58**
 - [R E M O T O ! / Claro / Atención al cliente / No ventas / Turno Noche - Trabaja](https://haszno.com/hu/allasok/kulso/468990) – Peru · **68**
@@ -86,13 +86,13 @@ Haszno Score: **72**/100
 
 ## NetPartners International (5)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Business Partners](https://haszno.com/hu/allasok/kulso/598608) – Peru · **75**
-- [CONSULTORÍA SAP TRM](https://haszno.com/hu/allasok/kulso/598605) – Peru · **65**
-- [CONSULTORÍA SAP MM](https://haszno.com/hu/allasok/kulso/598604) – Peru · **65**
-- [CONSULTORÍA SAP](https://haszno.com/hu/allasok/kulso/598603) – Peru · **65**
-- [CONSULTORÍA SAP WM y PS](https://haszno.com/hu/allasok/kulso/598596) – Peru · **75**
+- [Business Partners](https://haszno.com/hu/allasok/kulso/598608) – Peru · **70**
+- [CONSULTORÍA SAP TRM](https://haszno.com/hu/allasok/kulso/598605) – Peru · **60**
+- [CONSULTORÍA SAP MM](https://haszno.com/hu/allasok/kulso/598604) – Peru · **60**
+- [CONSULTORÍA SAP](https://haszno.com/hu/allasok/kulso/598603) – Peru · **60**
+- [CONSULTORÍA SAP WM y PS](https://haszno.com/hu/allasok/kulso/598596) – Peru · **70**
 
 ## Partner Service SAC (38)
 
@@ -145,11 +145,11 @@ Haszno Score: **76**/100
 
 ## Publicis Groupe (3)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Buying Analyst - Media Camp](https://haszno.com/hu/allasok/kulso/598561) – Peru · **75**
-- [Invoice Reco Analyst](https://haszno.com/hu/allasok/kulso/598553) – Peru · **75**
-- [Social Analyst - Media Camp Peru](https://haszno.com/hu/allasok/kulso/598552) – Peru · **75**
+- [Buying Analyst - Media Camp](https://haszno.com/hu/allasok/kulso/598561) – Peru · **70**
+- [Invoice Reco Analyst](https://haszno.com/hu/allasok/kulso/598553) – Peru · **70**
+- [Social Analyst - Media Camp Peru](https://haszno.com/hu/allasok/kulso/598552) – Peru · **70**
 
 ## SGS (1)
 

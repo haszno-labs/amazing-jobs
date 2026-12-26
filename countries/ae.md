@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-29 open jobs · 26 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+31 open jobs · 26 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -57,11 +57,13 @@ Haszno Score: **73**/100
 
 - [AI Architect](https://haszno.com/hu/allasok/kulso/644049) – Abu Dhabi Emirate, United Arab Emirates · **73**
 
-## CPX (1)
+## CPX (3)
 
 Haszno Score: **73**/100
 
-- [Executive Director - Pre-Sales](https://haszno.com/hu/allasok/kulso/654670) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **73**
+- [Principal Research Engineer (Applied AI)](https://haszno.com/hu/allasok/kulso/685108) – Abu Dhabi Emirate, United Arab Emirates · **72**
+- [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/685106) – Abu Dhabi Emirate, United Arab Emirates · **72**
+- [Executive Director - Pre-Sales](https://haszno.com/hu/allasok/kulso/654670) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **76**
 
 ## Dalil Information Technology \| UAE (1)
 
@@ -77,9 +79,9 @@ Haszno Score: **75**/100
 
 ## DataRobot (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **73**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **76**
 
 ## Duncan &amp; Ross (2)
 

@@ -1,11 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-24 open jobs · 22 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+23 open jobs · 21 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/684496) – Motorola Solutions – South Africa · **77** · 🆕
 - [Clinical Account Learning Lead, South Africa](https://haszno.com/hu/allasok/kulso/680153) – Parexel – South Africa · **80** · 🆕
 
 ## 1Nebula (1)
@@ -26,23 +27,11 @@ Haszno Score: **65**/100
 
 - [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **65**
 
-## Danaher (1)
-
-Haszno Score: **70**/100
-
-- [Regional Business Manager – ROSA &amp; Sub-Saharan Africa](https://haszno.com/hu/allasok/kulso/464788) – South Africa · **70**
-
 ## David Kennedy Recruitment (1)
 
 Haszno Score: **73**/100
 
 - [Senior Meta Ads &amp; Client Success Manager](https://haszno.com/hu/allasok/kulso/469008) – South Africa · **73**
-
-## DotActiv (1)
-
-Haszno Score: **65**/100
-
-- [C++ Software Developer](https://haszno.com/hu/allasok/kulso/464703) – South Africa · **65**
 
 ## ELVTR (1)
 
@@ -86,6 +75,12 @@ Haszno Score: **72**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593048) – South Africa · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573378) – South Africa · **72**
+
+## Motorola Solutions (1)
+
+Haszno Score: **77**/100
+
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/684496) – South Africa · **77** · 🆕
 
 ## NTT DATA (1)
 

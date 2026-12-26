@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-297 open jobs · 208 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+296 open jobs · 207 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1283,12 +1283,6 @@ Haszno Score: **82**/100
 - [TMK karbantartó](https://haszno.com/hu/allasok/kulso/583607) – Oroszlány · **95**
 - [TMK karbantartó](https://haszno.com/hu/allasok/kulso/482531) – Hungary · **69**
 - [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/479452) – Hungary · **69**
-
-## Veolia \| Water Tech (1)
-
-Haszno Score: **62**/100
-
-- [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/464370) – Hungary · **62**
 
 ## Veolia Energia Magyarország Zrt. (1)
 

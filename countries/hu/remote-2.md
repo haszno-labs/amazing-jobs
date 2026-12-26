@@ -1,24 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,654 open jobs · 1,306 companies · Haszno Score 73/100 · 🆕 54 new in 24 h
+3,649 open jobs · 1,304 companies · Haszno Score 73/100 · 🆕 51 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Sybilla Technologies (1)
-
-Haszno Score: **78**/100
-
-- [Chief Information Security Officer (CISO)](https://haszno.com/hu/allasok/kulso/530237) – remote · **78**
-
-## Syneos Health (1)
-
-Haszno Score: **73**/100
-
-- [Talent Acquisition Specialist (Fixed term contract 12 months) - Based in Germany](https://haszno.com/hu/allasok/kulso/654141) – Europe · remote · **73**
 
 ## Syneos Health India Private Limited (10)
 
@@ -304,9 +292,9 @@ Haszno Score: **75**/100
 
 ## Terraformation (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Global Head, Commercialization](https://haszno.com/hu/allasok/kulso/162238) – remote · **70**
+- [Global Head, Commercialization](https://haszno.com/hu/allasok/kulso/162238) – remote · **66**
 
 ## Terrific (3)
 
@@ -815,9 +803,9 @@ Haszno Score: **71**/100
 
 ## UTILITY PARTNERS GmbH (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Consultant (m/w/d) Smart Metering](https://haszno.com/hu/allasok/kulso/2688) – remote · **73**
+- [Consultant (m/w/d) Smart Metering](https://haszno.com/hu/allasok/kulso/2688) – remote · **76**
 
 ## Utopia Co-Living (2)
 
@@ -998,9 +986,9 @@ Haszno Score: **74**/100
 
 ## Vertex Inc. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Senior Manager - Market Intelligence](https://haszno.com/hu/allasok/kulso/399304) – remote · **84**
+- [Senior Manager - Market Intelligence](https://haszno.com/hu/allasok/kulso/399304) – remote · **81**
 
 ## Vertiv (1)
 
@@ -1091,9 +1079,9 @@ Haszno Score: **87**/100
 
 ## vidIQ (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Security Engineer](https://haszno.com/hu/allasok/kulso/519707) – remote · **73**
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/519707) – remote · **71**
 
 ## Vimachem (1)
 

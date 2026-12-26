@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-50 open jobs · 37 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+50 open jobs · 37 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -205,9 +205,9 @@ Haszno Score: **71**/100
 
 ## Speechify (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Ireland · **75**
+- [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Ireland · **70**
 
 ## The Portfolio Group (1)
 

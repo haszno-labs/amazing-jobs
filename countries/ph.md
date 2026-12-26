@@ -1,11 +1,15 @@
 # Philippines – Fülöp-szigetek
 
-136 open jobs · 87 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+136 open jobs · 88 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Senior Manager, Workday Integrations (Global Delivery Center)](https://haszno.com/hu/allasok/kulso/684483) – Cognizant – Philippines · **77** · 🆕
+- [Talent Attraction Specialist - APAC](https://haszno.com/hu/allasok/kulso/684499) – WilsonHCG EMEA Ltd – Philippines · **85** · 🆕
+- [AU Intermediate Bookkeeper](https://haszno.com/hu/allasok/kulso/684566) – hammerjack – Philippines · **70** · 🆕
+- [Psychometricians](https://haszno.com/hu/allasok/kulso/684596) – Remote Raven – Philippines · **75** · 🆕
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Plan Left – Philippines · **70** · 🆕
 - [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Bjak – Philippines · remote · **74** · 🆕
 - [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Offshore 247 Pty Ltd – Philippines · **83** · 🆕
@@ -17,7 +21,6 @@
 - [Salesforce Practice Lead](https://haszno.com/hu/allasok/kulso/670966) – ESC Corporation – Philippines · **73** · 🆕
 - [Senior Manager, Revenue Operations Systems](https://haszno.com/hu/allasok/kulso/675130) – Karbon – Philippines · remote · **69** · 🆕
 - [Salesforce Data 360 &amp; Marketing Cloud Architect](https://haszno.com/hu/allasok/kulso/671099) – ESC Corporation – Philippines · **73** · 🆕
-- [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Who Gives A Crap – Philippines · remote · **74** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -58,9 +61,9 @@ Haszno Score: **65**/100
 
 ## BEL USA (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Outbound Sales Rep (Cold Caller) - Work from Home](https://haszno.com/hu/allasok/kulso/598554) – Philippines · **70**
+- [Outbound Sales Rep (Cold Caller) - Work from Home](https://haszno.com/hu/allasok/kulso/598554) – Philippines · **65**
 
 ## Binance (1)
 
@@ -118,6 +121,12 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Accounting Specialist - Philippines](https://haszno.com/hu/allasok/kulso/460069) – Philippines · remote · **71**
+
+## Cognizant (1)
+
+Haszno Score: **77**/100
+
+- [Senior Manager, Workday Integrations (Global Delivery Center)](https://haszno.com/hu/allasok/kulso/684483) – Philippines · **77** · 🆕
 
 ## Concentrix (1)
 
@@ -235,11 +244,11 @@ Haszno Score: **70**/100
 
 - [Sr. "Rock Star" Web Developer For U.S. Digital Marketing Agency](https://haszno.com/hu/allasok/kulso/447928) – Philippines · **70**
 
-## Harris Global Business Services Inc. (1)
+## hammerjack (1)
 
-Haszno Score: **76**/100
+Haszno Score: **70**/100
 
-- [Financial Accountant](https://haszno.com/hu/allasok/kulso/464705) – Philippines · **76**
+- [AU Intermediate Bookkeeper](https://haszno.com/hu/allasok/kulso/684566) – Philippines · **70** · 🆕
 
 ## Hireframe (1)
 
@@ -369,18 +378,6 @@ Haszno Score: **70**/100
 
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Philippines · **70**
 
-## Peoplegig (1)
-
-Haszno Score: **65**/100
-
-- [Microsoft Dynamics 365 Finance and Operations (D365 F&amp;O) Support Analyst](https://haszno.com/hu/allasok/kulso/464745) – Philippines · **65**
-
-## Perle (1)
-
-Haszno Score: **70**/100
-
-- [Language Lead - Filipino (Philippines)](https://haszno.com/hu/allasok/kulso/464708) – Philippines · **70**
-
 ## PLACE (3)
 
 Haszno Score: **72**/100
@@ -425,6 +422,12 @@ Haszno Score: **71**/100
 Haszno Score: **70**/100
 
 - [IAM Tester](https://haszno.com/hu/allasok/kulso/652728) – Philippines · **70**
+
+## Remote Raven (1)
+
+Haszno Score: **75**/100
+
+- [Psychometricians](https://haszno.com/hu/allasok/kulso/684596) – Philippines · **75** · 🆕
 
 ## Remote Workmate (1)
 
@@ -494,14 +497,13 @@ Haszno Score: **78**/100
 
 - [Telemarketer (PH)](https://haszno.com/hu/allasok/kulso/662088) – Philippines · **78**
 
-## Staffing for Doctors (4)
+## Staffing for Doctors (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [MedSpa Front Receptionist &amp; Social Media Support - Zenoti Experience required](https://haszno.com/hu/allasok/kulso/657540) – Philippines · **77**
 - [Patient Relations Coordinator - Orthodontics](https://haszno.com/hu/allasok/kulso/657526) – Philippines · **77**
 - [Virtual Medical Scribe - athenaOne Experience Required](https://haszno.com/hu/allasok/kulso/657423) – Philippines · **77**
-- [Virtual Clinical Triage &amp; PA Specialist](https://haszno.com/hu/allasok/kulso/464734) – Philippines · **70**
 
 ## STAFFVIRTUAL (2)
 
@@ -567,9 +569,15 @@ Haszno Score: **70**/100
 
 Haszno Score: **71**/100
 
-- [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Philippines · remote · **74** · 🆕
+- [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Philippines · remote · **74**
 - [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/529704) – Philippines · **68**
 - [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/520828) – Philippines · remote · **71**
+
+## WilsonHCG EMEA Ltd (1)
+
+Haszno Score: **85**/100
+
+- [Talent Attraction Specialist - APAC](https://haszno.com/hu/allasok/kulso/684499) – Philippines · **85** · 🆕
 
 ## Winning Assistants (1)
 
@@ -579,10 +587,10 @@ Haszno Score: **70**/100
 
 ## Worldclassly (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/598607) – Philippines · **73**
-- [Sales Manager (US client)](https://haszno.com/hu/allasok/kulso/598598) – Philippines · **73**
+- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/598607) – Philippines · **68**
+- [Sales Manager (US client)](https://haszno.com/hu/allasok/kulso/598598) – Philippines · **68**
 
 ## XTRM (1)
 

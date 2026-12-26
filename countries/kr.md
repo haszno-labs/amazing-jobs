@@ -1,6 +1,6 @@
 # South Korea – Dél-Korea
 
-25 open jobs · 14 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+24 open jobs · 13 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,12 +32,6 @@ Haszno Score: **71**/100
 Haszno Score: **77**/100
 
 - [Field Service Engineer](https://haszno.com/hu/allasok/kulso/647873) – South Korea · **77**
-
-## Deutsche Bank (1)
-
-Haszno Score: **73**/100
-
-- [Corporate Bank - Trade Finance and Lending Sales, VP](https://haszno.com/hu/allasok/kulso/464608) – South Korea · **73**
 
 ## Duolingo (1)
 

@@ -1,15 +1,16 @@
 # France – Franciaország
 
-675 open jobs · 82 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
+675 open jobs · 82 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Chef de projet évènementiel stagiaire F/H](https://haszno.com/hu/allasok/kulso/683055) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage - Assistant.e Approvisionnements (F/H)](https://haszno.com/hu/allasok/kulso/683056) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [INTERNSHIP – IMAGE ASSISTANT (F/H/X) - APRIL 2027](https://haszno.com/hu/allasok/kulso/683057) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
 - [Stage – Assistant(e) Développement PAP Broderie(F/H) Mars…](https://haszno.com/hu/allasok/kulso/683058) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – Ofelia – France · **70** · 🆕
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – Samsara – France · **77** · 🆕
 - [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – Bjak – France · remote · **76** · 🆕
 - [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – Hubency – France · **60** · 🆕
@@ -50,7 +51,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **84**/100
 
-- [Group Financial Controller](https://haszno.com/hu/allasok/kulso/518821) – Paris · **87**
+- [Group Financial Controller](https://haszno.com/hu/allasok/kulso/518821) – Paris · **85**
 - [Legal Counsel, AI, Data &amp; IP](https://haszno.com/hu/allasok/kulso/310824) – Paris · **86**
 - [AMI Scientist - Geometry and 3D Vision](https://haszno.com/hu/allasok/kulso/162164) – Paris · **80**
 
@@ -119,9 +120,9 @@ Haszno Score: **73**/100
 
 ## BioCatch (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – France · **75**
+- [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – France · **70**
 
 ## BIOCODEX (2)
 
@@ -204,7 +205,7 @@ Haszno Score: **82**/100
 - [Account Executive - (Strategic)](https://haszno.com/hu/allasok/kulso/162198) – Paris · **82**
 - [Partner Account Manager, Solution Partners](https://haszno.com/hu/allasok/kulso/162197) – Paris · **77**
 - [Senior Talent Partner, Tech](https://haszno.com/hu/allasok/kulso/162196) – Paris · **84**
-- [Product Marketer](https://haszno.com/hu/allasok/kulso/162193) – Paris · **77**
+- [Product Marketer](https://haszno.com/hu/allasok/kulso/162193) – Paris · **72**
 - [GTM Lead, France - SMB/MM](https://haszno.com/hu/allasok/kulso/162191) – Paris · **84**
 - [User Researcher](https://haszno.com/hu/allasok/kulso/162190) – Paris · **84**
 - [People &amp; Workplace Experience Manager](https://haszno.com/hu/allasok/kulso/162189) – Paris · **72**
@@ -626,6 +627,12 @@ Haszno Score: **72**/100
 - [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – France · **72**
 - [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – France · **72**
 
+## Ofelia (1)
+
+Haszno Score: **70**/100
+
+- [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – France · **70** · 🆕
+
 ## Orange S.A. France (254)
 
 Haszno Score: **72**/100
@@ -1027,16 +1034,10 @@ Haszno Score: **73**/100
 
 ## Speechify (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Software Engineer, AI Data - Lille, France](https://haszno.com/hu/allasok/kulso/598540) – France · **75**
-- [Software Engineer, AI Data - Bordeaux, France](https://haszno.com/hu/allasok/kulso/598535) – France · **75**
-
-## Spie batignolles (1)
-
-Haszno Score: **65**/100
-
-- [SB - ConstructionIDF - Chargé d'études de prix H/F - BOYER](https://haszno.com/hu/allasok/kulso/464624) – France · **65**
+- [Software Engineer, AI Data - Lille, France](https://haszno.com/hu/allasok/kulso/598540) – France · **70**
+- [Software Engineer, AI Data - Bordeaux, France](https://haszno.com/hu/allasok/kulso/598535) – France · **70**
 
 ## SproClub (1)
 

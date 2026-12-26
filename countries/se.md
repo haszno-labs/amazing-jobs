@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,021 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 107 new in 24 h
+11,020 open jobs · 2,466 companies · Haszno Score 74/100 · 🆕 102 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (107)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (102)
 
 - [Undersköterska till Lågtröskelmottagningen](https://haszno.com/hu/allasok/kulso/683038) – REGION VÄSTMANLAND – Västerås · **74** · 🆕
 - [Senior jurist sökes till H I Juristbyrå i Göteborg](https://haszno.com/hu/allasok/kulso/683037) – H I JURISTBYRÅ AB – Göteborg · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Lastbilschaufför](https://haszno.com/hu/allasok/kulso/677958) – F15 Anläggning AB – Håbo · **75** · 🆕
 - [Löneadministratör](https://haszno.com/hu/allasok/kulso/677959) – Wikan Personal AB – Kristianstad · **82** · 🆕
 - [Eftermarknadsansvarig till Svensk Husproduktion](https://haszno.com/hu/allasok/kulso/677960) – Wikan Personal AB – Haninge · **82** · 🆕
-- … 67 more, marked 🆕 in the company list (all parts)
+- … 62 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -1380,11 +1380,11 @@ Haszno Score: **72**/100
 
 ## Alvesta kommun (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Lärare i fritidshem](https://haszno.com/hu/allasok/kulso/607297) – Alvesta · **72**
 - [Barnskötare](https://haszno.com/hu/allasok/kulso/574204) – Alvesta · **67**
-- [Omsorgsförvaltningen söker semestervikarier till köken](https://haszno.com/hu/allasok/kulso/541150) – Alvesta · **67**
+- [Omsorgsförvaltningen söker semestervikarier till köken](https://haszno.com/hu/allasok/kulso/541150) – Alvesta · **65**
 
 ## ALVITA CARE AB (1)
 
@@ -2905,7 +2905,7 @@ Haszno Score: **72**/100
 - [Lärare årskurs 7-9, musik på Daltorpskolan](https://haszno.com/hu/allasok/kulso/575627) – Borås · **69**
 - [Undersköterska med aktivitetsansvar till Kristinegränd 7](https://haszno.com/hu/allasok/kulso/574122) – Borås · **69**
 - [Lärare årskurs 7-9, matematik och NO på Viskaforsskolan](https://haszno.com/hu/allasok/kulso/542215) – Borås · **67**
-- [Senior specialist inom klientplattform och applikationsleverans](https://haszno.com/hu/allasok/kulso/541147) – Borås · **69**
+- [Senior specialist inom klientplattform och applikationsleverans](https://haszno.com/hu/allasok/kulso/541147) – Borås · **67**
 
 ## Boreal Sverige AB (1)
 
@@ -5155,8 +5155,8 @@ Haszno Score: **70**/100
 - [Systemförvaltare HR-system](https://haszno.com/hu/allasok/kulso/541410) – Eskilstuna · **67**
 - [Utvecklare med fokus på miljö och landsbygd](https://haszno.com/hu/allasok/kulso/541334) – Eskilstuna · **67**
 - [Dataanalytiker till Eskilstuna kommun](https://haszno.com/hu/allasok/kulso/541241) – Eskilstuna · **67**
-- [Upphandlare](https://haszno.com/hu/allasok/kulso/541155) – Eskilstuna · **69**
-- [Undersköterskor till Marielund](https://haszno.com/hu/allasok/kulso/541154) – Eskilstuna · **69**
+- [Upphandlare](https://haszno.com/hu/allasok/kulso/541155) – Eskilstuna · **67**
+- [Undersköterskor till Marielund](https://haszno.com/hu/allasok/kulso/541154) – Eskilstuna · **67**
 
 ## Eskilstuna Pastorat (1)
 
@@ -6765,8 +6765,8 @@ Haszno Score: **75**/100
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/541237) – Malmö · **71**
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/541225) – Stockholm · **71**
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/541160) – Örebro · **71**
-- [Tjäna 50 000 SEK/M](https://haszno.com/hu/allasok/kulso/541159) – Uppsala · **73**
-- [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/541148) – Malmö · **73**
+- [Tjäna 50 000 SEK/M](https://haszno.com/hu/allasok/kulso/541159) – Uppsala · **71**
+- [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/541148) – Malmö · **71**
 - [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/541121) – Stockholm · **73**
 - [Tjäna 30 000 SEK/M](https://haszno.com/hu/allasok/kulso/541105) – Stockholm · **73**
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/540977) – Örebro · **73**

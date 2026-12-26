@@ -1,11 +1,12 @@
 # Japan – Japán
 
-32 open jobs · 21 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+33 open jobs · 21 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Akamai Technologies – Japan · **77** · 🆕
 - [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Agora – Japan · **70** · 🆕
 
 ## Acquia, Inc. (1)
@@ -20,10 +21,11 @@ Haszno Score: **70**/100
 
 - [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Japan · **70** · 🆕
 
-## Akamai Technologies (9)
+## Akamai Technologies (10)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Japan · **77** · 🆕
 - [Account Executive](https://haszno.com/hu/allasok/kulso/573554) – Japan · **72**
 - [Solutions Architect - Remote](https://haszno.com/hu/allasok/kulso/573552) – Japan · **72**
 - [Technical Support Engineer - Micro-segmentation - Remote](https://haszno.com/hu/allasok/kulso/573551) – Japan · **72**

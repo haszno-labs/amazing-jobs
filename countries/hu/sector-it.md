@@ -1,14 +1,15 @@
 # IT · Hungary – Magyarország
 
-380 open jobs · 224 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+380 open jobs · 224 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – MVM – Budapest · **82** · 🆕
 - [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Norsk Hydro – Budapest · **80** · 🆕
 - [Microsoft technológiai munkatárs](https://haszno.com/hu/allasok/kulso/678623) – MAVIR ZRt. – Budapest · **78** · 🆕
+- [Cybersecurity Co-Founder / CPTO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685159) – EWOR – Budapest, Hungary · remote · **91** · 🆕
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/673593) – SEON – Budapest · **79** · 🆕
 - [Full stack fejlesztő](https://haszno.com/hu/allasok/kulso/678624) – Lupus Business Solutions Kft. – Budapest · **78** · 🆕
 - [Senior Kiberbiztonsági Tanácsadó / Senior Cyber Security Consultant](https://haszno.com/hu/allasok/kulso/678626) – Enet Magyarország Kft. – Budapest · **78** · 🆕
@@ -19,9 +20,9 @@
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Sr Systems Specialist](https://haszno.com/hu/allasok/kulso/399303) – Hungary · remote · **88**
+- [Sr Systems Specialist](https://haszno.com/hu/allasok/kulso/399303) – Hungary · remote · **85**
 
 ## Accenture Korlátolt Felelősségű Tarsasag (3)
 
@@ -297,6 +298,12 @@ Haszno Score: **78**/100
 
 - [Angular &amp; React Developer](https://haszno.com/hu/allasok/kulso/650807) – Veszprém · **78**
 
+## Comscore, Inc. (1)
+
+Haszno Score: **86**/100
+
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/685104) – Portland, OR · **86**
+
 ## Credit Management Solution Uzletviteli Tanacsado és Szolgáltató Kft. (1)
 
 Haszno Score: **76**/100
@@ -407,12 +414,6 @@ Haszno Score: **77**/100
 
 - [SAP ABAP szakértő](https://haszno.com/hu/allasok/kulso/619706) – Hungary · **77**
 
-## Elevenlabs (1)
-
-Haszno Score: **70**/100
-
-- [Mobile Engineer - ElevenMusic](https://haszno.com/hu/allasok/kulso/464379) – Hungary · remote · **70**
-
 ## Enet Magyarország Kft. (1)
 
 Haszno Score: **78**/100
@@ -480,6 +481,12 @@ Haszno Score: **78**/100
 
 - [Senior Full Stack Engineer (Backend-Heavy)](https://haszno.com/hu/allasok/kulso/61669) – Hungary · remote · **80**
 - [Security Software Engineer](https://haszno.com/hu/allasok/kulso/60405) – Hungary · remote · **76**
+
+## EWOR (1)
+
+Haszno Score: **91**/100
+
+- [Cybersecurity Co-Founder / CPTO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685159) – Budapest, Hungary · remote · **91** · 🆕
 
 ## Excis Compliance Hungary Kft. (1)
 
@@ -1399,12 +1406,6 @@ Haszno Score: **85**/100
 
 - [Szoftverfejlesztési Részlegvezető - ERP](https://haszno.com/hu/allasok/kulso/619696) – Budapest · **88**
 - [Full-stack fejlesztő (.NET / Angular) – medior/senior](https://haszno.com/hu/allasok/kulso/475804) – Budapest · **81**
-
-## Valeo (1)
-
-Haszno Score: **60**/100
-
-- [Project Test Engineer](https://haszno.com/hu/allasok/kulso/464363) – Hungary · **60**
 
 ## Veeva Systems (4)
 

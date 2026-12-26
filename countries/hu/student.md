@@ -1098,9 +1098,9 @@ Haszno Score: **65**/100
 
 ## Stylers Group (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **74**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **76**
 
 ## Szederinda Óvoda és Konyha (1)
 
