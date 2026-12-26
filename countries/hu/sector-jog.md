@@ -100,9 +100,9 @@ Haszno Score: **70**/100
 
 ## Dynata (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/530236) – Hungary · remote · **83**
+- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/530236) – Hungary · remote · **81**
 
 ## Egis Gyogyszergyar Zrt. (1)
 

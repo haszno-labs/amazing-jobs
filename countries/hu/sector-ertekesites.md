@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-466 open jobs · 268 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+467 open jobs · 268 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -785,9 +785,9 @@ Haszno Score: **70**/100
 
 ## INNIO Group (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – Budapest · **77**
+- [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – Budapest · **72**
 
 ## Interspar (2)
 
@@ -1791,10 +1791,11 @@ Haszno Score: **78**/100
 
 - [Eladó/ Ékszertanácsadó - Alba Plaza](https://haszno.com/hu/allasok/kulso/392293) – Székesfehérvár · **78**
 
-## Wolt (3)
+## Wolt (4)
 
 Haszno Score: **86**/100
 
+- [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/708706) – Budapest · **87**
 - [Senior Ads &amp; Promotions Sales Manager](https://haszno.com/hu/allasok/kulso/263969) – Budapest, Hungary · **82**
 - [Sales Manager, DashOS](https://haszno.com/hu/allasok/kulso/191148) – Budapest, Hungary · **89**
 - [Bolti munkatárs - Wolt Market Budapest](https://haszno.com/hu/allasok/kulso/44017) – Budapest, Hungary · **86**

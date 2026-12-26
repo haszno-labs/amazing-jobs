@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-94 open jobs · 67 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+94 open jobs · 67 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Jamf – Australia · remote · **78** · 🆕
 - [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Deloitte – Brisbane, Queensland, Australia · **76** · 🆕
@@ -15,7 +15,6 @@
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – BJAK – Australia · remote · **76** · 🆕
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – BJAK – Australia · remote · **76** · 🆕
 - [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/688767) – BJAK – Australia · remote · **76** · 🆕
-- [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Thread Recruitment – Australia · **70** · 🆕
 
 ## Actian (1)
 
@@ -400,7 +399,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Australia · **70** · 🆕
+- [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Australia · **70**
 
 ## UpGuard (1)
 

@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-171 open jobs · 112 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
+171 open jobs · 112 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Human Resources Generalist - Full Remote](https://haszno.com/hu/allasok/kulso/707489) – Cube Care – Philippines · **77** · 🆕
 - [Property Manager - Full Remote](https://haszno.com/hu/allasok/kulso/707571) – Cube Care – Philippines · **77** · 🆕
@@ -16,10 +16,6 @@
 - [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689739) – Study.com – Philippines · **73** · 🆕
 - [Salesforce Order Processing Specialist](https://haszno.com/hu/allasok/kulso/688744) – LevelUp – Philippines · remote · **82** · 🆕
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – BJAK – Philippines · remote · **76** · 🆕
-- [Senior Manager, Workday Integrations (Global Delivery Center)](https://haszno.com/hu/allasok/kulso/684483) – Cognizant – Philippines · **77** · 🆕
-- [Talent Attraction Specialist - APAC](https://haszno.com/hu/allasok/kulso/684499) – WilsonHCG EMEA Ltd – Philippines · **85** · 🆕
-- [AU Intermediate Bookkeeper](https://haszno.com/hu/allasok/kulso/684566) – hammerjack – Philippines · **70** · 🆕
-- [Psychometricians](https://haszno.com/hu/allasok/kulso/684596) – Remote Raven – Philippines · **75** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -156,7 +152,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Senior Manager, Workday Integrations (Global Delivery Center)](https://haszno.com/hu/allasok/kulso/684483) – Philippines · **77** · 🆕
+- [Senior Manager, Workday Integrations (Global Delivery Center)](https://haszno.com/hu/allasok/kulso/684483) – Philippines · **77**
 
 ## Concentrix (2)
 
@@ -295,7 +291,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [AU Intermediate Bookkeeper](https://haszno.com/hu/allasok/kulso/684566) – Philippines · **70** · 🆕
+- [AU Intermediate Bookkeeper](https://haszno.com/hu/allasok/kulso/684566) – Philippines · **70**
 
 ## Hireframe (1)
 
@@ -510,7 +506,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Psychometricians](https://haszno.com/hu/allasok/kulso/684596) – Philippines · **75** · 🆕
+- [Psychometricians](https://haszno.com/hu/allasok/kulso/684596) – Philippines · **75**
 
 ## Remote Workmate (1)
 
@@ -731,7 +727,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **85**/100
 
-- [Talent Attraction Specialist - APAC](https://haszno.com/hu/allasok/kulso/684499) – Philippines · **85** · 🆕
+- [Talent Attraction Specialist - APAC](https://haszno.com/hu/allasok/kulso/684499) – Philippines · **85**
 
 ## Winning Assistants (1)
 

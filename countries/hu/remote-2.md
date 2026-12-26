@@ -1,39 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,630 open jobs · 1,293 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
+3,630 open jobs · 1,293 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Talent Shore (2)
-
-Haszno Score: **73**/100
-
-- [Head of Growth &amp; Marketing](https://haszno.com/hu/allasok/kulso/318312) – remote · **75**
-- [Marketing Director (Growth)](https://haszno.com/hu/allasok/kulso/283375) – remote · **71**
-
-## TalentCloud Group (1)
-
-Haszno Score: **68**/100
-
-- [Senior Customer Support Engineer (EMEA) - Remote](https://haszno.com/hu/allasok/kulso/351627) – remote · **68**
-
-## Talenteek (1)
-
-Haszno Score: **71**/100
-
-- [Product Manager – AI &amp; 3D](https://haszno.com/hu/allasok/kulso/651396) – remote · **71**
-
-## TalentIn (3)
-
-Haszno Score: **74**/100
-
-- [Chief Financial Officer for iGaming Operator](https://haszno.com/hu/allasok/kulso/538198) – remote · **78**
-- [Head of Product / CPO for Gaming Product Company](https://haszno.com/hu/allasok/kulso/536032) – remote · **74**
-- [Lead/Head of Product for Casual Games Company](https://haszno.com/hu/allasok/kulso/410935) – remote · **69**
 
 ## talentspring (1)
 
@@ -975,9 +948,9 @@ Haszno Score: **73**/100
 
 ## Vimachem (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Business Development Representative – (Native English-speaking)](https://haszno.com/hu/allasok/kulso/478077) – remote · **76**
+- [Business Development Representative – (Native English-speaking)](https://haszno.com/hu/allasok/kulso/478077) – remote · **73**
 
 ## Vira Games (2)
 
@@ -1301,11 +1274,11 @@ Haszno Score: **72**/100
 
 ## Wolcen Studio (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Lighting Artist](https://haszno.com/hu/allasok/kulso/427753) – remote · **76**
 - [Creator Relations Manager](https://haszno.com/hu/allasok/kulso/419883) – remote · **76**
-- [Generalist Environment Artist](https://haszno.com/hu/allasok/kulso/411926) – remote · **78**
+- [Generalist Environment Artist](https://haszno.com/hu/allasok/kulso/411926) – remote · **75**
 
 ## Woloyem (1)
 
@@ -1564,9 +1537,9 @@ Haszno Score: **70**/100
 
 ## Zencore (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Principal Architect, AI/ML](https://haszno.com/hu/allasok/kulso/535189) – remote · **71**
+- [Principal Architect, AI/ML](https://haszno.com/hu/allasok/kulso/535189) – remote · **69**
 
 ## Zendrop (1)
 

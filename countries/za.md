@@ -1,14 +1,13 @@
 # South Africa – Dél-afrikai Köztársaság
 
-25 open jobs · 20 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+25 open jobs · 20 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – World Fuel Services – South Africa · **75** · 🆕
 - [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – ReWorks Solutions – South Africa · **75** · 🆕
-- [QA Engineer](https://haszno.com/hu/allasok/kulso/684496) – Motorola Solutions – South Africa · **77** · 🆕
 
 ## 1Nebula (1)
 
@@ -76,7 +75,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [QA Engineer](https://haszno.com/hu/allasok/kulso/684496) – South Africa · **77** · 🆕
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/684496) – South Africa · **77**
 
 ## NTT DATA (1)
 

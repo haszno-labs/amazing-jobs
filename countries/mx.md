@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-156 open jobs · 104 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
+156 open jobs · 104 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – MaxiSend – Mexico · **73** · 🆕
 - [Ejecutivo de Ventas](https://haszno.com/hu/allasok/kulso/707437) – Grupak – Mexico · **70** · 🆕
@@ -25,10 +25,6 @@
 - [Regional Product Manager](https://haszno.com/hu/allasok/kulso/689791) – Brazino777 – Mexico · **73** · 🆕
 - [Billing Operations Analyst 1](https://haszno.com/hu/allasok/kulso/688745) – Twilio – Mexico · remote · **80** · 🆕
 - [Collections Analyst I](https://haszno.com/hu/allasok/kulso/688746) – Samsara – Mexico · remote · **78** · 🆕
-- [Associate Global Quality Documentation](https://haszno.com/hu/allasok/kulso/684423) – Ingredion – Mexico · **73** · 🆕
-- [Recruitment Consultant - LATAM](https://haszno.com/hu/allasok/kulso/684504) – WilsonHCG EMEA Ltd – Mexico · **85** · 🆕
-- [Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684592) – RAB2B – Mexico · **73** · 🆕
-- [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – ALTEN – Mexico · **75** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -60,7 +56,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **72**/100
 
-- [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – Mexico · **75** · 🆕
+- [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – Mexico · **75**
 - [1010 Mechanical Engineer - Chassis](https://haszno.com/hu/allasok/kulso/598585) – Mexico · **70**
 - [1007 Wire Harness Engineer LV (Mid-level)](https://haszno.com/hu/allasok/kulso/598544) – Mexico · **70**
 
@@ -324,7 +320,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Associate Global Quality Documentation](https://haszno.com/hu/allasok/kulso/684423) – Mexico · **73** · 🆕
+- [Associate Global Quality Documentation](https://haszno.com/hu/allasok/kulso/684423) – Mexico · **73**
 
 ## Instructure (2)
 
@@ -476,7 +472,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684592) – Mexico · **73** · 🆕
+- [Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684592) – Mexico · **73**
 
 ## Red Amigo DAL S.A.P.I. de C.V. S.O.F.O.M. E.N.R (1)
 
@@ -674,7 +670,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Recruitment Consultant - LATAM](https://haszno.com/hu/allasok/kulso/684504) – Mexico · **85** · 🆕
+- [Recruitment Consultant - LATAM](https://haszno.com/hu/allasok/kulso/684504) – Mexico · **85**
 
 ## Workera AI (1)
 

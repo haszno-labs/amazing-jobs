@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-338 open jobs · 206 companies · Haszno Score 71/100 · 🆕 23 new in 24 h
+338 open jobs · 206 companies · Haszno Score 71/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/707609) – TRM Labs – São Paulo, Brazil · **78** · 🆕
 - [Trip Support Advisor](https://haszno.com/hu/allasok/kulso/707425) – World Fuel Services – Brazil · **75** · 🆕
@@ -23,12 +23,6 @@
 - [Mid-level Backend Software Engineer \| Professional Services](https://haszno.com/hu/allasok/kulso/696323) – Wellhub – Brazil · remote · **80** · 🆕
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/688741) – Welo Global – Brazil · remote · **81** · 🆕
 - [Sr. Clinical Research Associate (Brazil)](https://haszno.com/hu/allasok/kulso/688769) – Alimentiv – Brazil · remote · **83** · 🆕
-- [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/684413) – Hand Talk – Brazil · **73** · 🆕
-- [Analista de Crédito I- Foco em Políticas de Crédito](https://haszno.com/hu/allasok/kulso/684414) – Central Ailos – Brazil · **70** · 🆕
-- [Desenvolvedor(a) Mobile Pleno \| Android e iOS](https://haszno.com/hu/allasok/kulso/684416) – Grupo RBS – Brazil · **70** · 🆕
-- [Analista de PAM e Identidades Não Humanas \| Pleno](https://haszno.com/hu/allasok/kulso/684417) – ALGAR – Brazil · **73** · 🆕
-- [PROJETISTA ELETRICO](https://haszno.com/hu/allasok/kulso/684485) – VINCI Energies – Brazil · **65** · 🆕
-- [Junior AI Full-Stack Developer](https://haszno.com/hu/allasok/kulso/684535) – Concurrences – Brazil · **73** · 🆕
 
 ## +A Educação (1)
 
@@ -99,7 +93,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Analista de PAM e Identidades Não Humanas \| Pleno](https://haszno.com/hu/allasok/kulso/684417) – Brazil · **73** · 🆕
+- [Analista de PAM e Identidades Não Humanas \| Pleno](https://haszno.com/hu/allasok/kulso/684417) – Brazil · **73**
 - [Analista Sênior de Governança de Identidades](https://haszno.com/hu/allasok/kulso/670970) – Brazil · **73**
 
 ## Aliare (1)
@@ -296,7 +290,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Analista de Crédito I- Foco em Políticas de Crédito](https://haszno.com/hu/allasok/kulso/684414) – Brazil · **70** · 🆕
+- [Analista de Crédito I- Foco em Políticas de Crédito](https://haszno.com/hu/allasok/kulso/684414) – Brazil · **70**
 
 ## CHENUT, OLIVEIRA, SANTIAGO - SOCIEDADE DE ADVOGADOS (1)
 
@@ -341,7 +335,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Junior AI Full-Stack Developer](https://haszno.com/hu/allasok/kulso/684535) – Brazil · **73** · 🆕
+- [Junior AI Full-Stack Developer](https://haszno.com/hu/allasok/kulso/684535) – Brazil · **73**
 
 ## Conduent (3)
 
@@ -624,7 +618,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Desenvolvedor(a) Mobile Pleno \| Android e iOS](https://haszno.com/hu/allasok/kulso/684416) – Brazil · **70** · 🆕
+- [Desenvolvedor(a) Mobile Pleno \| Android e iOS](https://haszno.com/hu/allasok/kulso/684416) – Brazil · **70**
 
 ## Grupo SysMap (3)
 
@@ -659,7 +653,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/684413) – Brazil · **73** · 🆕
+- [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/684413) – Brazil · **73**
 - [Senior Automation and Integration Engineer II](https://haszno.com/hu/allasok/kulso/680020) – Brazil · **73**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/675614) – Brazil · **73**
 
@@ -1326,7 +1320,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **65**/100
 
-- [PROJETISTA ELETRICO](https://haszno.com/hu/allasok/kulso/684485) – Brazil · **65** · 🆕
+- [PROJETISTA ELETRICO](https://haszno.com/hu/allasok/kulso/684485) – Brazil · **65**
 
 ## Vitru Educação (1)
 

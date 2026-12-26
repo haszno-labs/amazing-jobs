@@ -275,10 +275,10 @@ Haszno Score: **66**/100
 
 ## Grafton Recruitment (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Be Part of Something New! Brand-New Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/654118) – Budapest · **76**
-- [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **80**
+- [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **75**
 
 ## HAMVAS BÉLA MŰVELŐDÉSI HÁZ ÉS KÖNYVTÁR (1)
 

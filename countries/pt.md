@@ -1,14 +1,13 @@
 # Portugal – Portugália
 
-72 open jobs · 49 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+72 open jobs · 49 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Imaginary Cloud – Portugal · **75** · 🆕
 - [Android Developer](https://haszno.com/hu/allasok/kulso/697373) – Staq.io – Portugal · **70** · 🆕
-- [German-Speaking Customer Support Specialist - Remote in Portugal](https://haszno.com/hu/allasok/kulso/684510) – Recruityard – Portugal · **70** · 🆕
 
 ## Accenture (1)
 
@@ -261,7 +260,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [German-Speaking Customer Support Specialist - Remote in Portugal](https://haszno.com/hu/allasok/kulso/684510) – Portugal · **70** · 🆕
+- [German-Speaking Customer Support Specialist - Remote in Portugal](https://haszno.com/hu/allasok/kulso/684510) – Portugal · **70**
 
 ## SAP (1)
 

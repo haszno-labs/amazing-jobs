@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-82 open jobs · 54 companies · Haszno Score 71/100 · 🆕 15 new in 24 h
+82 open jobs · 54 companies · Haszno Score 71/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Buscamos personas con discapacidad física trabaja desde casa como Asesor(a) de c](https://haszno.com/hu/allasok/kulso/707422) – EMTELCO S.A. – Colombia · **75** · 🆕
 - [Buscamos Asesores de Servicio al Cliente y/o recuperación de cartera / Trabajo d](https://haszno.com/hu/allasok/kulso/707439) – EMTELCO S.A. – Colombia · **75** · 🆕
@@ -20,7 +20,6 @@
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Mindrift – Colombia · **77** · 🆕
 - [SEO Analyst](https://haszno.com/hu/allasok/kulso/697362) – elev8.io – Colombia · **75** · 🆕
 - [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – SnappyCX – Colombia · **70** · 🆕
-- [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – RAB2B – Colombia · **73** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -270,7 +269,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – Colombia · **73** · 🆕
+- [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – Colombia · **73**
 
 ## Siigo (2)
 

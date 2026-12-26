@@ -1,10 +1,10 @@
 # Argentina – Argentína
 
-69 open jobs · 50 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+69 open jobs · 50 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Teleperformance – Argentina · **75** · 🆕
 - [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – Sovos – San Miguel de Tucumán, Tucumán, Argentina · **73** · 🆕
@@ -13,7 +13,6 @@
 - [PPC Specialist](https://haszno.com/hu/allasok/kulso/697352) – elev8.io – Argentina · **75** · 🆕
 - [Backlinks Analyst](https://haszno.com/hu/allasok/kulso/697379) – elev8.io – Argentina · **75** · 🆕
 - [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Allata – Argentina · **70** · 🆕
-- [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – RAB2B – Argentina · **73** · 🆕
 
 ## Acclaro (1)
 
@@ -241,7 +240,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – Argentina · **73** · 🆕
+- [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – Argentina · **73**
 
 ## Silver.dev (1)
 

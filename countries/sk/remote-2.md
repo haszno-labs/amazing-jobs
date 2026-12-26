@@ -1,43 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,404 open jobs · 1,256 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
+3,404 open jobs · 1,256 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## UpCloud (1)
-
-Haszno Score: **70**/100
-
-- [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/321725) – remote · **70**
-
-## Uptech Solution PTE Ltd (1)
-
-Haszno Score: **83**/100
-
-- [Sales Specialist](https://haszno.com/hu/allasok/kulso/484460) – remote · **83**
-
-## Usobi (1)
-
-Haszno Score: **71**/100
-
-- [Business Development Officer (High-Risk)](https://haszno.com/hu/allasok/kulso/425788) – remote · **71**
-
-## UTILITY PARTNERS GmbH (1)
-
-Haszno Score: **76**/100
-
-- [Consultant (m/w/d) Smart Metering](https://haszno.com/hu/allasok/kulso/2688) – remote · **76**
-
-## Utopia Co-Living (2)
-
-Haszno Score: **75**/100
-
-- [Permissions manager](https://haszno.com/hu/allasok/kulso/334892) – remote · **78**
-- [Head of Delivery](https://haszno.com/hu/allasok/kulso/2699) – remote · **71**
 
 ## uvation (1)
 
@@ -316,9 +285,9 @@ Haszno Score: **73**/100
 
 ## Vimachem (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Business Development Representative – (Native English-speaking)](https://haszno.com/hu/allasok/kulso/478077) – remote · **76**
+- [Business Development Representative – (Native English-speaking)](https://haszno.com/hu/allasok/kulso/478077) – remote · **73**
 
 ## Vira Games (2)
 
@@ -620,11 +589,11 @@ Haszno Score: **72**/100
 
 ## Wolcen Studio (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Lighting Artist](https://haszno.com/hu/allasok/kulso/427753) – remote · **76**
 - [Creator Relations Manager](https://haszno.com/hu/allasok/kulso/419883) – remote · **76**
-- [Generalist Environment Artist](https://haszno.com/hu/allasok/kulso/411926) – remote · **78**
+- [Generalist Environment Artist](https://haszno.com/hu/allasok/kulso/411926) – remote · **75**
 
 ## Woloyem (1)
 
@@ -880,9 +849,9 @@ Haszno Score: **70**/100
 
 ## Zencore (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Principal Architect, AI/ML](https://haszno.com/hu/allasok/kulso/535189) – remote · **71**
+- [Principal Architect, AI/ML](https://haszno.com/hu/allasok/kulso/535189) – remote · **69**
 
 ## Zendrop (1)
 

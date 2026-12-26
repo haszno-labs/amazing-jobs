@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,002 open jobs · 528 companies · Haszno Score 72/100 · 🆕 19 new in 24 h
+2,002 open jobs · 528 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Psihologi Clinicieni](https://haszno.com/hu/allasok/kulso/683060) – ID INTELLIGENCE SRL – București · **78** · 🆕
 - [BI &amp; DWH Architect](https://haszno.com/hu/allasok/kulso/683061) – NEW BUSINESS DIMENSIONS S.R.L. – București · **76** · 🆕
@@ -24,7 +24,6 @@
 - [Senior Fullstack .NET Developer](https://haszno.com/hu/allasok/kulso/683075) – NEW BUSINESS DIMENSIONS S.R.L. – București · **74** · 🆕
 - [Medic Diabet Nutriție](https://haszno.com/hu/allasok/kulso/683076) – CARDIOMETABOLIC GROUP SRL – București · **78** · 🆕
 - [BI Technical Analyst](https://haszno.com/hu/allasok/kulso/683077) – NEW BUSINESS DIMENSIONS S.R.L. – București · **76** · 🆕
-- [Customer Success Engineer Romania](https://haszno.com/hu/allasok/kulso/684563) – Recruitee – Romania · **77** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -3463,7 +3462,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Customer Success Engineer Romania](https://haszno.com/hu/allasok/kulso/684563) – Romania · **77** · 🆕
+- [Customer Success Engineer Romania](https://haszno.com/hu/allasok/kulso/684563) – Romania · **77**
 
 ## RECRUITIFY &amp; TRAINIFY S.R.L. (1)
 

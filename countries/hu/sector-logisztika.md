@@ -1,11 +1,12 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-381 open jobs · 238 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+383 open jobs · 239 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – DS Smith – Győr · **80** · 🆕
 - [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – CATL Debrecen – Debrecen · **76** · 🆕
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Valeo – Veszprém · **80** · 🆕
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Valeo – Veszprém · **80** · 🆕
@@ -18,8 +19,6 @@
 - [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/703681) – Orszagos Verellato Szolgalat – Veszprém · **70** · 🆕
 - [Fuvarszervező](https://haszno.com/hu/allasok/kulso/703583) – Profession Services – Hungary · **77** · 🆕
 - [Nemzetközi tehergépkocsi vezető](https://haszno.com/hu/allasok/kulso/703643) – Varda Garden Kereskedelmi és Szolgáltató Kft. – Pap · **78** · 🆕
-- [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
-- [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – MOL Group – Budapest · **80** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -379,6 +378,12 @@ Haszno Score: **79**/100
 Haszno Score: **62**/100
 
 - [Áruszállító sofőr](https://haszno.com/hu/allasok/kulso/522990) – Hungary · **62**
+
+## DS Smith (1)
+
+Haszno Score: **80**/100
+
+- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **80** · 🆕
 
 ## Duvenbeck Immo Kft. (1)
 
@@ -1036,8 +1041,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **80** · 🆕
-- [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **80** · 🆕
+- [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **80**
+- [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **80**
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/610149) – Budapest · **73**
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **80**
 
@@ -1443,10 +1448,11 @@ Haszno Score: **71**/100
 - [Logisztikai vezető](https://haszno.com/hu/allasok/kulso/490960) – Kallo · **70**
 - [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/490930) – Turkeve · **70**
 
-## UPS (2)
+## UPS (3)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
+- [Délutáni rakodó](https://haszno.com/hu/allasok/kulso/708705) – Vecsés · **80**
 - [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **71**
 - [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **68**
 

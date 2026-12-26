@@ -1,11 +1,12 @@
 # Kecskemét · Hungary – Magyarország
 
-57 open jobs · 37 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+58 open jobs · 38 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – FORNETTI GROUP – Kecskemét · **78** · 🆕
 - [Gyorséttermi munkatárs - Kecskemét Malom - Diákmunka](https://haszno.com/hu/allasok/kulso/687515) – Mads Marton Aron Iskolaszövetkezet – Kecskemét · **85** · 🆕
 
 ## ABB (1)
@@ -74,6 +75,12 @@ Haszno Score: **83**/100
 
 - [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Kecskemét · **83**
 - [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Kecskemét · **83**
+
+## FORNETTI GROUP (1)
+
+Haszno Score: **78**/100
+
+- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – Kecskemét · **78** · 🆕
 
 ## Fornetti Kft. (1)
 

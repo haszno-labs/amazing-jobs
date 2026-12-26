@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-243 open jobs · 114 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
+243 open jobs · 114 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Mindrift – Spain · **77** · 🆕
 - [Business Developer Senior - Marché Espagnol 🇪🇸](https://haszno.com/hu/allasok/kulso/707451) – Ad4screen – Spain · **70** · 🆕
@@ -26,13 +26,6 @@
 - [Soporte Técnico con francés](https://haszno.com/hu/allasok/kulso/689842) – Sopra Steria – Spain · **77** · 🆕
 - [Programador](https://haszno.com/hu/allasok/kulso/689849) – Sopra Steria – Spain · **77** · 🆕
 - [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/696095) – Welo Global – Spain · remote · **81** · 🆕
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – TomTom – Madrid, Community of Madrid, Spain · **75** · 🆕
-- [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Utopia Co-Living – Spain · **78** · 🆕
-- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Dexcom – Spain · **77** · 🆕
-- [Desarrollador/a Full Stack JAVA](https://haszno.com/hu/allasok/kulso/684528) – RDT – Spain · **73** · 🆕
-- [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Falcon Funded – Spain · **75** · 🆕
-- [GenéricaAnalista de Esfuerzos – Estructura de Ala (Wing Stress Engineer)](https://haszno.com/hu/allasok/kulso/684559) – RDT – Spain · **73** · 🆕
-- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/684581) – PSI CRO – Spain · **76** · 🆕
 
 ## 1NCE (1)
 
@@ -221,7 +214,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Spain · **77** · 🆕
+- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Spain · **77**
 
 ## Docplanner (3)
 
@@ -272,7 +265,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Spain · **75** · 🆕
+- [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Spain · **75**
 
 ## Fever (8)
 
@@ -575,14 +568,14 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/684581) – Spain · **76** · 🆕
+- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/684581) – Spain · **76**
 
 ## RDT (2)
 
 Haszno Score: **73**/100
 
-- [GenéricaAnalista de Esfuerzos – Estructura de Ala (Wing Stress Engineer)](https://haszno.com/hu/allasok/kulso/684559) – Spain · **73** · 🆕
-- [Desarrollador/a Full Stack JAVA](https://haszno.com/hu/allasok/kulso/684528) – Spain · **73** · 🆕
+- [GenéricaAnalista de Esfuerzos – Estructura de Ala (Wing Stress Engineer)](https://haszno.com/hu/allasok/kulso/684559) – Spain · **73**
+- [Desarrollador/a Full Stack JAVA](https://haszno.com/hu/allasok/kulso/684528) – Spain · **73**
 
 ## Remote Labs SRL (10)
 
@@ -746,7 +739,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – Madrid, Community of Madrid, Spain · **75** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – Madrid, Community of Madrid, Spain · **75**
 
 ## Tremendous (1)
 
@@ -773,7 +766,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Spain · **78** · 🆕
+- [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Spain · **78**
 - [Procurement Manager for Construction and FF&amp;E](https://haszno.com/hu/allasok/kulso/481369) – Spain · **71**
 
 ## Valdera (1)

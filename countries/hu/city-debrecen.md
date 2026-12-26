@@ -1,11 +1,12 @@
 # Debrecen · Hungary – Magyarország
 
-117 open jobs · 73 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+118 open jobs · 73 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Schaeffler – Debrecen · **82** · 🆕
 - [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – CATL Debrecen – Debrecen · **76** · 🆕
 - [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Mav Palyamukodtetesi Zrt. – Debrecen · **88** · 🆕
 - [Dagasztó](https://haszno.com/hu/allasok/kulso/703543) – Adecco Kft. – Debrecen · **85** · 🆕
@@ -403,10 +404,11 @@ Haszno Score: **73**/100
 
 - [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **73**
 
-## Schaeffler (3)
+## Schaeffler (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Debrecen · **82** · 🆕
 - [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **78** · 🆕
 - [Villamos karbantartó - Karbantartás területen](https://haszno.com/hu/allasok/kulso/696504) – Debrecen · **80**
 - [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **80**

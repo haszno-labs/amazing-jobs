@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-682 open jobs · 99 companies · Haszno Score 74/100 · 🆕 85 new in 24 h
+682 open jobs · 99 companies · Haszno Score 74/100 · 🆕 81 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (85)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (81)
 
 - [Korepetytor / nauczyciel angielskiego – praca zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707452) – Tus Media Poland – Poland · **75** · 🆕
 - [Korepetytor biologii - praca zdalna / przygotowanie do matury](https://haszno.com/hu/allasok/kulso/707454) – Tus Media Poland – Poland · **75** · 🆕
@@ -46,7 +46,7 @@
 - [Nauczyciel / Korepetytor filmu i produkcji audiowizualnej](https://haszno.com/hu/allasok/kulso/707494) – Tus Media Poland – Poland · **75** · 🆕
 - [Korepetytor programowania dla dorosłych](https://haszno.com/hu/allasok/kulso/707496) – Tus Media Poland – Poland · **75** · 🆕
 - [Korepetytor geografii - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707497) – Tus Media Poland – Poland · **75** · 🆕
-- … 45 more, marked 🆕 in the company list (all parts)
+- … 41 more, marked 🆕 in the company list (all parts)
 
 ## Affirm (1)
 
@@ -58,7 +58,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **72**/100
 
-- [Site Reliability Engineer II](https://haszno.com/hu/allasok/kulso/684436) – Poland · **77** · 🆕
+- [Site Reliability Engineer II](https://haszno.com/hu/allasok/kulso/684436) – Poland · **77**
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/573568) – Costa Rica, Poland · **72**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/573566) – Poland · **72**
 - [Principal Software Engineer - Linux Performance - Remote](https://haszno.com/hu/allasok/kulso/573565) – Poland · **72**
@@ -428,12 +428,12 @@ Haszno Score: **74**/100
 
 ## Knowit Group (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/622344) – Poland · **70**
 - [Senior Solution Architect ERP](https://haszno.com/hu/allasok/kulso/622343) – Poland · **70**
 - [Agentic AI Software Engineer](https://haszno.com/hu/allasok/kulso/573376) – Poland · **70**
-- [Senior System Engineer w obszarze 5G L1](https://haszno.com/hu/allasok/kulso/414994) – Poland · **68**
+- [Senior System Engineer w obszarze 5G L1](https://haszno.com/hu/allasok/kulso/414994) – Poland · **65**
 
 ## Kodland (1)
 
@@ -809,7 +809,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Senior Backend Engineer (Platform &amp; Architecture) - AppSec Solution](https://haszno.com/hu/allasok/kulso/684599) – Poland · **73** · 🆕
+- [Senior Backend Engineer (Platform &amp; Architecture) - AppSec Solution](https://haszno.com/hu/allasok/kulso/684599) – Poland · **73**
 
 ## Össur (1)
 
@@ -917,7 +917,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Customer Success Engineer Poland](https://haszno.com/hu/allasok/kulso/684555) – Poland · **77** · 🆕
+- [Customer Success Engineer Poland](https://haszno.com/hu/allasok/kulso/684555) – Poland · **77**
 
 ## Remote Labs SRL (11)
 
@@ -1198,7 +1198,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Python Tooling Engineer](https://haszno.com/hu/allasok/kulso/684536) – Poland · **70** · 🆕
+- [Python Tooling Engineer](https://haszno.com/hu/allasok/kulso/684536) – Poland · **70**
 
 ## Vonage (1)
 

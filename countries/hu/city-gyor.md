@@ -1,8 +1,12 @@
 # Győr · Hungary – Magyarország
 
-68 open jobs · 49 companies · Haszno Score 78/100
+69 open jobs · 50 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – DS Smith – Győr · **80** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -86,6 +90,12 @@ Haszno Score: **77**/100
 
 - [Pályázói adatbázis](https://haszno.com/hu/allasok/kulso/696501) – Győr · **74**
 - [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **80**
+
+## DS Smith (1)
+
+Haszno Score: **80**/100
+
+- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **80** · 🆕
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 

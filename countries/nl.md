@@ -1,10 +1,10 @@
 # Netherlands – Hollandia
 
-176 open jobs · 65 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+176 open jobs · 65 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Grafana Labs – Netherlands · remote · **80** · 🆕
 - [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Exotec – Netherlands · **75** · 🆕
@@ -15,10 +15,6 @@
 - [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/696082) – Samsara – Netherlands · remote · **78** · 🆕
 - [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Sopra Steria – Netherlands · **67** · 🆕
 - [Test\_621](https://haszno.com/hu/allasok/kulso/689806) – Sopra Steria – Netherlands · **77** · 🆕
-- [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – McDermott – Netherlands · **73** · 🆕
-- [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – McDermott – Netherlands · **73** · 🆕
-- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Qargo – Netherlands · **70** · 🆕
-- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Mindler AB – Netherlands · **83** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -290,14 +286,14 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – Netherlands · **73** · 🆕
-- [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – Netherlands · **73** · 🆕
+- [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – Netherlands · **73**
+- [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – Netherlands · **73**
 
 ## Mindler AB (1)
 
 Haszno Score: **83**/100
 
-- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Netherlands · **83** · 🆕
+- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Netherlands · **83**
 
 ## Mobility Care Group BV (1)
 
@@ -353,7 +349,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **70** · 🆕
+- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **70**
 
 ## Qblox (1)
 

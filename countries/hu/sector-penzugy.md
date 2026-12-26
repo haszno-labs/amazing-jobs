@@ -1,11 +1,12 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-385 open jobs · 224 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+386 open jobs · 225 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Collection &amp; Retention Lead – INSURANCE](https://haszno.com/hu/allasok/kulso/708712) – UNIQA Biztosító – Budapest · **80** · 🆕
 - [Statutory and Accounting Manager Assistant](https://haszno.com/hu/allasok/kulso/706654) – Viatris – Budapest · **81** · 🆕
 - [Associate Analyst - Finalta Banking](https://haszno.com/hu/allasok/kulso/702958) – Finalta by McKinsey – Budapest · **73** · 🆕
 - [Kontroller](https://haszno.com/hu/allasok/kulso/703674) – Beck And Partners Kft. – Ajka · **85** · 🆕
@@ -292,9 +293,9 @@ Haszno Score: **75**/100
 
 ## Computacenter (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/624265) – Budapest Metropolitan Area · **82**
+- [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/624265) – Budapest Metropolitan Area · **77**
 
 ## Computacenter Services Kft. (4)
 
@@ -369,9 +370,9 @@ Haszno Score: **70**/100
 
 ## DS Smith (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/587236) – Budapest · **66**
+- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/587236) – Budapest · **69**
 
 ## Duna Aszfalt Zrt. (2)
 
@@ -1388,6 +1389,12 @@ Haszno Score: **81**/100
 Haszno Score: **70**/100
 
 - [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/575349) – Békéscsaba · **70**
+
+## UNIQA Biztosító (1)
+
+Haszno Score: **80**/100
+
+- [Collection &amp; Retention Lead – INSURANCE](https://haszno.com/hu/allasok/kulso/708712) – Budapest · **80** · 🆕
 
 ## Vaci Varosfejleszto Kft. (1)
 

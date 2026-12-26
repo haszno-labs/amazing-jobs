@@ -1,13 +1,12 @@
 # Greece – Görögország
 
-26 open jobs · 17 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+26 open jobs · 17 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Front-End Developer (Remote/Mid-Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/689694) – Keyvoto – Greece · **73** · 🆕
-- [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/684473) – SGS – Greece · **77** · 🆕
 
 ## 3Y Health (1)
 
@@ -100,7 +99,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/684473) – Greece · **77** · 🆕
+- [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/684473) – Greece · **77**
 
 ## Syneos Health India Private Limited (1)
 

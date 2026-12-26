@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,648 open jobs · 1,099 companies · Haszno Score 77/100 · 🆕 41 new in 24 h
+4,648 open jobs · 1,099 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1255,7 +1255,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **88**/100
 
-- [Executive Assistant to Business Unit Head](https://haszno.com/hu/allasok/kulso/684556) – United Kingdom · **88** · 🆕
+- [Executive Assistant to Business Unit Head](https://haszno.com/hu/allasok/kulso/684556) – United Kingdom · **88**
 
 ## Synergy Plus Recruitment Ltd (1)
 
@@ -1781,7 +1781,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **74**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/684578) – United Kingdom · **77** · 🆕
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/684578) – United Kingdom · **77**
 - [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **77**
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **70**
 - [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **70**

@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T14:11:43.243Z</updated>
+  <updated>2026-12-26T22:11:53.766Z</updated>
   <entry>
     <title>Record POV Videos with Your Phone – Mindrift</title>
     <id>https://haszno.com/hu/allasok/kulso/697415</id>
@@ -141,6 +141,14 @@
     <published>2026-12-24T22:12:57.000Z</published>
     <updated>2026-12-24T22:12:57.000Z</updated>
     <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Associate AI Development Engineer – SAP</title>
+    <id>https://haszno.com/hu/allasok/kulso/708720</id>
+    <link href="https://haszno.com/hu/allasok/kulso/708720"/>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <summary>Brno, South Moravia, Czech Republic · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Forward Deployed Engineer, Agentic Platform (Europe) – Cohere</title>
@@ -397,13 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Brno · Haszno Score 80/100</summary>
-  </entry>
-  <entry>
-    <title>Obsluha strojů na balení, plnění a etiketování – HANMACK GROUP s.r.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/653495</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653495"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Příbram · Haszno Score 67/100</summary>
   </entry>
 </feed>

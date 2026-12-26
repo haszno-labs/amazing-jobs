@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,883 open jobs · 2,604 companies · Haszno Score 74/100 · 🆕 109 new in 24 h
+11,883 open jobs · 2,604 companies · Haszno Score 74/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (109)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (106)
 
 - [Taxiförare sökes till Taxi Do AB i Arvika och Årjäng](https://haszno.com/hu/allasok/kulso/707631) – Taxi Do AB – Åmål · **75** · 🆕
 - [Försäljning personal](https://haszno.com/hu/allasok/kulso/707630) – TURFquick AB – Nynäshamn · **77** · 🆕
@@ -48,7 +48,7 @@
 - [leverans och installation av vitvaror](https://haszno.com/hu/allasok/kulso/697588) – RAGNAR EL AB – Hudiksvall · **75** · 🆕
 - [Operatör med känsla för underhåll och mekanik sökes!](https://haszno.com/hu/allasok/kulso/697589) – Wikan Personal AB – Örkelljunga · **82** · 🆕
 - [Operatör med känsla för teknik och kvalitet](https://haszno.com/hu/allasok/kulso/697590) – Wikan Personal AB – Markaryd · **82** · 🆕
-- … 69 more, marked 🆕 in the company list (all parts)
+- … 66 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -1095,7 +1095,7 @@ Haszno Score: **79**/100
 - [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541061) – Täby · **80**
 - [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541059) – Sollentuna · **80**
 - [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541057) – Stockholm · **80**
-- [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541055) – Stockholm · **82**
+- [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541055) – Stockholm · **80**
 
 ## Alert Senior i Västerås AB (6)
 
@@ -1430,7 +1430,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Taxi förare söks omgånde, Bra lön / Tim lön/ hel / del tid](https://haszno.com/hu/allasok/kulso/681916) – Uppsala · **70** · 🆕
+- [Taxi förare söks omgånde, Bra lön / Tim lön/ hel / del tid](https://haszno.com/hu/allasok/kulso/681916) – Uppsala · **70**
 
 ## Älvdalens Utbildningscentrum AB (1)
 
@@ -5195,7 +5195,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Säljare &amp; affärsutvecklare – TRUE OT Backup för industrin](https://haszno.com/hu/allasok/kulso/681914) – Göteborg · **77** · 🆕
+- [Säljare &amp; affärsutvecklare – TRUE OT Backup för industrin](https://haszno.com/hu/allasok/kulso/681914) – Göteborg · **77**
 
 ## Emploid AB (6)
 
@@ -5250,7 +5250,7 @@ Haszno Score: **81**/100
 - [Nattreceptionist i Oskarshamn med mer av ett Restaurang Jobb](https://haszno.com/hu/allasok/kulso/638783) – Oskarshamn · **80**
 - [Legitimerad sjuksköterska till estetisk klinik på Södermalm](https://haszno.com/hu/allasok/kulso/624416) – Stockholm · **82**
 - [Erfaren legitimerad sjuksköterska till estetisk klinik på Södermalm](https://haszno.com/hu/allasok/kulso/623116) – Stockholm · **82**
-- [Kock på heltid från och med maj 2027 – möjlighet till boende](https://haszno.com/hu/allasok/kulso/541048) – Trosa · **80**
+- [Kock på heltid från och med maj 2027 – möjlighet till boende](https://haszno.com/hu/allasok/kulso/541048) – Trosa · **78**
 
 ## Engelska Skolor och Förskolor i Sverige AB (1)
 
@@ -5369,9 +5369,9 @@ Haszno Score: **79**/100
 
 ## ERHOL AB (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [AI &amp; Innovation \| Emerging Talent \| Future CTO](https://haszno.com/hu/allasok/kulso/541054) – Malmö · **65**
+- [AI &amp; Innovation \| Emerging Talent \| Future CTO](https://haszno.com/hu/allasok/kulso/541054) – Malmö · **63**
 
 ## Ericsson (1)
 
@@ -6207,11 +6207,11 @@ Haszno Score: **80**/100
 
 ## Fluentify Nordic AB (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Läkare — AI Medical Operations (Interpreto)](https://haszno.com/hu/allasok/kulso/541052) – Göteborg · **75**
-- [Sjuksköterska — AI Medical Operations (Interpreto)](https://haszno.com/hu/allasok/kulso/541051) – Göteborg · **75**
-- [Fysioterapeut — AI Medical Operations (Interpreto)](https://haszno.com/hu/allasok/kulso/541050) – Göteborg · **75**
+- [Läkare — AI Medical Operations (Interpreto)](https://haszno.com/hu/allasok/kulso/541052) – Göteborg · **73**
+- [Sjuksköterska — AI Medical Operations (Interpreto)](https://haszno.com/hu/allasok/kulso/541051) – Göteborg · **73**
+- [Fysioterapeut — AI Medical Operations (Interpreto)](https://haszno.com/hu/allasok/kulso/541050) – Göteborg · **73**
 
 ## Flügger Sweden AB (1)
 
@@ -6236,7 +6236,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **69**/100
 
-- [CE Chaufförer sökes till Jönköping](https://haszno.com/hu/allasok/kulso/681915) – Jönköping · **69** · 🆕
+- [CE Chaufförer sökes till Jönköping](https://haszno.com/hu/allasok/kulso/681915) – Jönköping · **69**
 
 ## Folkbildningsrådet (2)
 

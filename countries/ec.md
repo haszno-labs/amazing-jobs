@@ -1,13 +1,12 @@
 # Ecuador
 
-8 open jobs · 6 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+8 open jobs · 6 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697261) – Mindrift – Ecuador · **77** · 🆕
-- [UGC Creator - Ecuador](https://haszno.com/hu/allasok/kulso/684545) – Falcon Funded – Ecuador · **75** · 🆕
 
 ## BairesDev (1)
 
@@ -25,7 +24,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **75**/100
 
-- [UGC Creator - Ecuador](https://haszno.com/hu/allasok/kulso/684545) – Ecuador · **75** · 🆕
+- [UGC Creator - Ecuador](https://haszno.com/hu/allasok/kulso/684545) – Ecuador · **75**
 
 ## Localpayment (1)
 

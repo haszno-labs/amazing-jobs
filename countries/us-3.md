@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-9,802 open jobs · 6,819 companies · Haszno Score 72/100 · 🆕 408 new in 24 h
+9,803 open jobs · 6,820 companies · Haszno Score 72/100 · 🆕 318 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · **3** · [4](us-4.md)
-
-## Livesay Orchards (1)
-
-Haszno Score: **67**/100
-
-- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/701889) – Porter, OK · **67**
 
 ## Livin Green Lawn &amp; Landscape, Inc. (1)
 
@@ -1789,7 +1783,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Remote Radiologist Mercy Springfield Missouri](https://haszno.com/hu/allasok/kulso/684516) – United States · **77** · 🆕
+- [Remote Radiologist Mercy Springfield Missouri](https://haszno.com/hu/allasok/kulso/684516) – United States · **77**
 - [Patient Access Representative Remote](https://haszno.com/hu/allasok/kulso/675715) – United States · **77**
 - [Patient Access Representative (Non-Exempt)](https://haszno.com/hu/allasok/kulso/666436) – United States · **77**
 - [Specialty Infusion Account Coordinator - Remote (Full Time)](https://haszno.com/hu/allasok/kulso/638001) – United States · **77**
@@ -2620,7 +2614,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **73**/100
 
-- [Supply Chain Contracts Specialist](https://haszno.com/hu/allasok/kulso/684509) – United States · **73** · 🆕
+- [Supply Chain Contracts Specialist](https://haszno.com/hu/allasok/kulso/684509) – United States · **73**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/671117) – United States · **73**
 
 ## MKS2 Technologies (10)
@@ -2711,7 +2705,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **84**/100
 
-- [Medical Coding Auditor](https://haszno.com/hu/allasok/kulso/684418) – United States · **85** · 🆕
+- [Medical Coding Auditor](https://haszno.com/hu/allasok/kulso/684418) – United States · **85**
 - [RCM Operations Coordinator](https://haszno.com/hu/allasok/kulso/675706) – United States · **85**
 - [NetSuite Engineer](https://haszno.com/hu/allasok/kulso/675629) – United States · **85**
 - [Lead Workforce Management Analyst](https://haszno.com/hu/allasok/kulso/637963) – United States · **85**
@@ -3924,7 +3918,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Barrick Exploration - Remote Sensing Lead](https://haszno.com/hu/allasok/kulso/684505) – United States · **70** · 🆕
+- [Barrick Exploration - Remote Sensing Lead](https://haszno.com/hu/allasok/kulso/684505) – United States · **70**
 
 ## New Earth Lawn and Landscape Inc (1)
 
@@ -4020,7 +4014,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Manager, Influencer &amp; Community Marketing](https://haszno.com/hu/allasok/kulso/684583) – United States · **70** · 🆕
+- [Manager, Influencer &amp; Community Marketing](https://haszno.com/hu/allasok/kulso/684583) – United States · **70**
 
 ## NEWCOMB OIL CO., LLC (1)
 
@@ -4527,7 +4521,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **71**/100
 
-- [Dir, MAPS (Market Access Patient Services)/Medical Data Partnerships Lead](https://haszno.com/hu/allasok/kulso/684537) – United States · **75** · 🆕
+- [Dir, MAPS (Market Access Patient Services)/Medical Data Partnerships Lead](https://haszno.com/hu/allasok/kulso/684537) – United States · **75**
 - [Associate Director, Data Partnerships - CVM/Renal](https://haszno.com/hu/allasok/kulso/551675) – United States · **70**
 - [Associate Director - Integrated Field Deployment and GTM Analytics](https://haszno.com/hu/allasok/kulso/485442) – United States · **68**
 
@@ -7328,7 +7322,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Life Claims Examiner](https://haszno.com/hu/allasok/kulso/684518) – United States · **70** · 🆕
+- [Life Claims Examiner](https://haszno.com/hu/allasok/kulso/684518) – United States · **70**
 
 ## Primordial Labs (1)
 
@@ -7849,7 +7843,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Cybersecurity Analyst](https://haszno.com/hu/allasok/kulso/684575) – United States · **78** · 🆕
+- [Cybersecurity Analyst](https://haszno.com/hu/allasok/kulso/684575) – United States · **78**
 
 ## PurposeLink Recruitment (3)
 
@@ -7912,7 +7906,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Program Manager, Data Center Delivery](https://haszno.com/hu/allasok/kulso/684441) – United States · **78** · 🆕
+- [Program Manager, Data Center Delivery](https://haszno.com/hu/allasok/kulso/684441) – United States · **78**
 
 ## QHR (1)
 
@@ -8571,7 +8565,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Principal](https://haszno.com/hu/allasok/kulso/684558) – United States · **70** · 🆕
+- [Principal](https://haszno.com/hu/allasok/kulso/684558) – United States · **70**
 
 ## RealTruck (1)
 
@@ -10780,7 +10774,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Clinic Medical Coder](https://haszno.com/hu/allasok/kulso/684490) – United States · **70** · 🆕
+- [Clinic Medical Coder](https://haszno.com/hu/allasok/kulso/684490) – United States · **70**
 
 ## Scale LLP (7)
 
@@ -11188,8 +11182,8 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [IT Security Engineer III/AI App Tester](https://haszno.com/hu/allasok/kulso/707589) – United States · **77** · 🆕
-- [Claims Examiner - Liability \| General and Product Liability \| Jurisdiction\: All](https://haszno.com/hu/allasok/kulso/684488) – United States · **77** · 🆕
-- [General Liability Claims Examiner](https://haszno.com/hu/allasok/kulso/684422) – United States · **77** · 🆕
+- [Claims Examiner - Liability \| General and Product Liability \| Jurisdiction\: All](https://haszno.com/hu/allasok/kulso/684488) – United States · **77**
+- [General Liability Claims Examiner](https://haszno.com/hu/allasok/kulso/684422) – United States · **77**
 - [Claims Examiner WC \| Jurisdiction\: SE States\| Licensing\: Required](https://haszno.com/hu/allasok/kulso/666393) – United States · **77**
 - [Strategic Project Manager](https://haszno.com/hu/allasok/kulso/631273) – United States · **77**
 - [Claims Examiner - Remote](https://haszno.com/hu/allasok/kulso/626891) – United States · **77**
@@ -12311,3 +12305,15 @@ Haszno Score: **72**/100
 Haszno Score: **68**/100
 
 - [Exterior Cleaning laborer](https://haszno.com/hu/allasok/kulso/701187) – Chester, PA · **68**
+
+## Softworld (1)
+
+Haszno Score: **71**/100
+
+- [Solutions Manager, Government](https://haszno.com/hu/allasok/kulso/500914) – United States · **71**
+
+## Sol Harvesting, LLC. (1)
+
+Haszno Score: **70**/100
+
+- [Landscape and Groundskeeping Laborers](https://haszno.com/hu/allasok/kulso/704675) – Davenport, FL · **70**

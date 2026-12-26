@@ -1,10 +1,10 @@
 # China – Kína
 
-71 open jobs · 45 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+71 open jobs · 45 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [HRBP](https://haszno.com/hu/allasok/kulso/703502) – CAXA – Beijing, China · **70** · 🆕
 - [区域总监](https://haszno.com/hu/allasok/kulso/703501) – CAXA – Ningbo, Zhejiang, China · **70** · 🆕
@@ -15,9 +15,6 @@
 - [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – 成都创信信息技术有限公司 – Qingdao, Shandong, China · **78** · 🆕
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – BJAK – China · remote · **78** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – BJAK – China · remote · **78** · 🆕
-- [Project Data Manager](https://haszno.com/hu/allasok/kulso/684420) – Syneos Health India Private Limited – China · **88** · 🆕
-- [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – Aghanim – China · remote · **80** · 🆕
-- [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – EverAI – China · remote · **82** · 🆕
 
 ## ABB (1)
 
@@ -43,7 +40,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **80**/100
 
-- [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – China · remote · **80** · 🆕
+- [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – China · remote · **80**
 
 ## Agilent Technologies (1)
 
@@ -158,7 +155,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **82**/100
 
-- [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – China · remote · **82** · 🆕
+- [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – China · remote · **82**
 
 ## Fortive (1)
 
@@ -230,7 +227,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **88**/100
 
-- [Project Data Manager](https://haszno.com/hu/allasok/kulso/684420) – China · **88** · 🆕
+- [Project Data Manager](https://haszno.com/hu/allasok/kulso/684420) – China · **88**
 - [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – China · **88**
 
 ## TCL.Online Services Incorporated (1)

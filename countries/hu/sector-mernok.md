@@ -1,19 +1,18 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-230 open jobs · 158 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+231 open jobs · 159 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Schaeffler – Debrecen · **82** · 🆕
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703528) – Kisalfoldi Mg Zrt. – Nagyszentjanos · **81** · 🆕
 - [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Smart Grid Solutions Kft. – Székesfehérvár · **78** · 🆕
 - [NPD engineer](https://haszno.com/hu/allasok/kulso/703596) – Job Szemelyzeti Tanacsado Kft. – Rétság · **83** · 🆕
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Trenkwalder – Szombathely · **77** · 🆕
 - [Gyakorlott hídtervező mérnök](https://haszno.com/hu/allasok/kulso/687628) – Msc Mernoki Tervezo és Tanacsado Kft. – Hungary · **70** · 🆕
 - [EHS gyakornok – Taksony](https://haszno.com/hu/allasok/kulso/707621) – Mind-Diák Iskolaszövetkezet – Taksony · **90** · 🆕
-- [Fejlesztőmérnök](https://haszno.com/hu/allasok/kulso/703590) – Ifk Ampron Kft. – Tata · **83** · 🆕
-- [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – MOL Group – Tiszaújváros · **78** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -436,7 +435,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **83**/100
 
-- [Fejlesztőmérnök](https://haszno.com/hu/allasok/kulso/703590) – Tata · **83** · 🆕
+- [Fejlesztőmérnök](https://haszno.com/hu/allasok/kulso/703590) – Tata · **83**
 
 ## Ipackchem Kft. (2)
 
@@ -590,7 +589,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – Tiszaújváros · **78** · 🆕
+- [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – Tiszaújváros · **78**
 - [Üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/681786) – Budapest · **82**
 - [Senior Production Technology Engineer](https://haszno.com/hu/allasok/kulso/681785) – Budapest · **80**
 - [Irányítástechnikai tervezőmérnök (Önálló tervező)](https://haszno.com/hu/allasok/kulso/681781) – Budapest · **82**
@@ -769,6 +768,12 @@ Haszno Score: **66**/100
 Haszno Score: **70**/100
 
 - [Fogtechnikus, fogtechnikai labor munkatárs](https://haszno.com/hu/allasok/kulso/660598) – Hungary · **70**
+
+## Schaeffler (1)
+
+Haszno Score: **82**/100
+
+- [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Debrecen · **82** · 🆕
 
 ## Schott Hungary Kft. (1)
 

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,883 open jobs · 2,604 companies · Haszno Score 74/100 · 🆕 109 new in 24 h
+11,883 open jobs · 2,604 companies · Haszno Score 74/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -991,15 +991,15 @@ Haszno Score: **77**/100
 
 ## GV Stars Bemanning AB (13)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Erfarna svetsare för omgående anställning!](https://haszno.com/hu/allasok/kulso/543161) – Nybro · **75**
 - [Herrfrisörer sökes till SPA LOUNGE JKPG!](https://haszno.com/hu/allasok/kulso/541584) – Jönköping · **75**
 - [massörer sökes till SPA LOUNGE JKPG!](https://haszno.com/hu/allasok/kulso/541056) – Jönköping · **75**
-- [Betongarbetare - Jönköping](https://haszno.com/hu/allasok/kulso/541053) – Jönköping · **77**
-- [Betongarbetare - Nässjö](https://haszno.com/hu/allasok/kulso/541049) – Nässjö · **77**
-- [Betongarbetare - Habo](https://haszno.com/hu/allasok/kulso/541047) – Habo · **77**
-- [Pooltekniker - Växjö](https://haszno.com/hu/allasok/kulso/541046) – Växjö · **77**
+- [Betongarbetare - Jönköping](https://haszno.com/hu/allasok/kulso/541053) – Jönköping · **75**
+- [Betongarbetare - Nässjö](https://haszno.com/hu/allasok/kulso/541049) – Nässjö · **75**
+- [Betongarbetare - Habo](https://haszno.com/hu/allasok/kulso/541047) – Habo · **75**
+- [Pooltekniker - Växjö](https://haszno.com/hu/allasok/kulso/541046) – Växjö · **75**
 - [Pooltekniker - Värnamo](https://haszno.com/hu/allasok/kulso/541045) – Värnamo · **77**
 - [Pooltekniker - Ljungby](https://haszno.com/hu/allasok/kulso/541042) – Ljungby · **77**
 - [En utlastningsmedarbetare med maskinvana till Bollebygd!](https://haszno.com/hu/allasok/kulso/541040) – Bollebygd · **77**

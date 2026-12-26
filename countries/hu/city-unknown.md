@@ -651,11 +651,12 @@ Haszno Score: **62**/100
 
 - [Salesforce Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/268273) – Hungary · **62**
 
-## CS Outsource (1)
+## CS Outsource (2)
 
-Haszno Score: **67**/100
+Haszno Score: **74**/100
 
-- [Virtual Assistant](https://haszno.com/hu/allasok/kulso/637751) – Hungary · **67**
+- [Virtual Assistant](https://haszno.com/hu/allasok/kulso/708704) – Hungary · remote · **78**
+- [Virtual Assistant](https://haszno.com/hu/allasok/kulso/637751) – Hungary · **70**
 
 ## Daniella Kft. (1)
 
@@ -783,9 +784,9 @@ Haszno Score: **70**/100
 
 ## Dynata (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/530236) – Hungary · remote · **83**
+- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/530236) – Hungary · remote · **81**
 - [Data Quality Engineer](https://haszno.com/hu/allasok/kulso/171132) – Hungary · remote · **76**
 
 ## E.ON Ügyfélszolgálati Kft. (1)
@@ -1086,7 +1087,7 @@ Haszno Score: **79**/100
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622536) – Hungary · remote · **82**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/604720) – Hungary · remote · **80**
 - [SAP S/4HANA HR Mini Master (HRMM) System Architect](https://haszno.com/hu/allasok/kulso/585041) – Hungary · remote · **80**
-- [Senior SAP Supply Chain Project Manager in Pharma (Lonza)](https://haszno.com/hu/allasok/kulso/527829) – Hungary · remote · **82**
+- [Senior SAP Supply Chain Project Manager in Pharma (Lonza)](https://haszno.com/hu/allasok/kulso/527829) – Hungary · remote · **80**
 - [IT/OT Infrastructure Specialist (m/f/d)](https://haszno.com/hu/allasok/kulso/479974) – Hungary · remote · **71**
 
 ## Ganz EEG Kft. (1)

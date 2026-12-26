@@ -1,16 +1,14 @@
 # Japan – Japán
 
-42 open jobs · 27 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+42 open jobs · 27 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Rakuten – Tokyo, Japan · **71** · 🆕
 - [New Business Account Executive](https://haszno.com/hu/allasok/kulso/706491) – Twilio – Japan · remote · **80** · 🆕
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Welo Global – Japan · remote · **81** · 🆕
-- [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Akamai Technologies – Japan · **77** · 🆕
-- [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Aghanim – Japan · remote · **80** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -22,7 +20,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **80**/100
 
-- [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Japan · remote · **80** · 🆕
+- [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Japan · remote · **80**
 
 ## Agora (1)
 
@@ -34,7 +32,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Japan · **77** · 🆕
+- [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Japan · **77**
 - [Account Executive](https://haszno.com/hu/allasok/kulso/573554) – Japan · **72**
 - [Solutions Architect - Remote](https://haszno.com/hu/allasok/kulso/573552) – Japan · **72**
 - [Technical Support Engineer - Micro-segmentation - Remote](https://haszno.com/hu/allasok/kulso/573551) – Japan · **72**

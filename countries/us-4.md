@@ -1,22 +1,10 @@
 # United States – Egyesült Államok
 
-9,802 open jobs · 6,819 companies · Haszno Score 72/100 · 🆕 408 new in 24 h
+9,803 open jobs · 6,820 companies · Haszno Score 72/100 · 🆕 318 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
-
-## Softworld (1)
-
-Haszno Score: **71**/100
-
-- [Solutions Manager, Government](https://haszno.com/hu/allasok/kulso/500914) – United States · **71**
-
-## Sol Harvesting, LLC. (1)
-
-Haszno Score: **70**/100
-
-- [Landscape and Groundskeeping Laborers](https://haszno.com/hu/allasok/kulso/704675) – Davenport, FL · **70**
 
 ## Solace (7)
 
@@ -70,7 +58,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/684502) – United States · **70** · 🆕
+- [Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/684502) – United States · **70**
 
 ## Soluna (2)
 
@@ -484,7 +472,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Virtual Insurance Sales Consultant](https://haszno.com/hu/allasok/kulso/684411) – United States · **70** · 🆕
+- [Virtual Insurance Sales Consultant](https://haszno.com/hu/allasok/kulso/684411) – United States · **70**
 
 ## SPIKED GLASS RANCH LLC (1)
 
@@ -1941,7 +1929,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Quantitative Researcher](https://haszno.com/hu/allasok/kulso/684557) – United States · **70** · 🆕
+- [Quantitative Researcher](https://haszno.com/hu/allasok/kulso/684557) – United States · **70**
 
 ## talentpluto (1)
 
@@ -2687,7 +2675,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Remote, Contract-based Florida Commercial/Business Litigation Attorney Opportuni](https://haszno.com/hu/allasok/kulso/684480) – United States · **78** · 🆕
+- [Remote, Contract-based Florida Commercial/Business Litigation Attorney Opportuni](https://haszno.com/hu/allasok/kulso/684480) – United States · **78**
 
 ## The Golf Club of Tennessee (1)
 
@@ -2785,7 +2773,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **70**/100
 
-- [Customer Sales Manager- Ahold Delhaize- Giant Banners](https://haszno.com/hu/allasok/kulso/684532) – United States · **70** · 🆕
+- [Customer Sales Manager- Ahold Delhaize- Giant Banners](https://haszno.com/hu/allasok/kulso/684532) – United States · **70**
 
 ## The Landco Group Inc. (1)
 
@@ -2896,7 +2884,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Sales Consultant - National Accounts – Life &amp; Disability](https://haszno.com/hu/allasok/kulso/684445) – United States · **73** · 🆕
+- [Sales Consultant - National Accounts – Life &amp; Disability](https://haszno.com/hu/allasok/kulso/684445) – United States · **73**
 - [Impact Manager I - AHL Producer Services](https://haszno.com/hu/allasok/kulso/680154) – United States · **73**
 - [Client Support Associate I](https://haszno.com/hu/allasok/kulso/638144) – United States · **73**
 - [Actuarial Associate II](https://haszno.com/hu/allasok/kulso/631294) – United States · **73**
@@ -3290,7 +3278,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [HomeGoods Buyer Opportunities](https://haszno.com/hu/allasok/kulso/684567) – United States · **77** · 🆕
+- [HomeGoods Buyer Opportunities](https://haszno.com/hu/allasok/kulso/684567) – United States · **77**
 - [VP Corporate Tax](https://haszno.com/hu/allasok/kulso/675730) – United States · **77**
 - [Background Screening Compliance Investigator](https://haszno.com/hu/allasok/kulso/525683) – United States · **70**
 
@@ -3922,7 +3910,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/684440) – United States · **75** · 🆕
+- [Account Executive](https://haszno.com/hu/allasok/kulso/684440) – United States · **75**
 
 ## Trinity Contracting Company (1)
 
@@ -4534,7 +4522,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [VP of Indoor Golf Commercial Sales](https://haszno.com/hu/allasok/kulso/684430) – United States · **70** · 🆕
+- [VP of Indoor Golf Commercial Sales](https://haszno.com/hu/allasok/kulso/684430) – United States · **70**
 
 ## Unilever (3)
 
@@ -4612,7 +4600,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **72**/100
 
-- [Contact Center Associate 3 (H)](https://haszno.com/hu/allasok/kulso/684419) – United States · **75** · 🆕
+- [Contact Center Associate 3 (H)](https://haszno.com/hu/allasok/kulso/684419) – United States · **75**
 - [Workday Digital Experience Product Owner](https://haszno.com/hu/allasok/kulso/671070) – United States · **75**
 - [Manager, Contact Center Planning (H)](https://haszno.com/hu/allasok/kulso/500916) – United States · **68**
 - [Director, Epic Applications - Central](https://haszno.com/hu/allasok/kulso/496488) – United States · **68**
@@ -5478,7 +5466,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [US Virtual - Customer Service Associate (Healthcare)](https://haszno.com/hu/allasok/kulso/684517) – United States · **78** · 🆕
+- [US Virtual - Customer Service Associate (Healthcare)](https://haszno.com/hu/allasok/kulso/684517) – United States · **78**
 - [US Remote Patient Care Advocate (Customer Service)](https://haszno.com/hu/allasok/kulso/15282) – USA · **63**
 
 ## Vynca (2)
@@ -5722,7 +5710,7 @@ Haszno Score: **70**/100
 Haszno Score: **72**/100
 
 - [(USA) Staff, Data Scientist](https://haszno.com/hu/allasok/kulso/707432) – United States · **77** · 🆕
-- [(USA) Senior Partner, Advertising Sales, Walmart Connect](https://haszno.com/hu/allasok/kulso/684435) – United States · **77** · 🆕
+- [(USA) Senior Partner, Advertising Sales, Walmart Connect](https://haszno.com/hu/allasok/kulso/684435) – United States · **77**
 - [(USA) Senior Manager, Program Management](https://haszno.com/hu/allasok/kulso/671092) – United States · **77**
 - [(USA) Distinguished, Design Researcher](https://haszno.com/hu/allasok/kulso/661980) – United States · **77**
 - [(USA) Director, Technology Operations](https://haszno.com/hu/allasok/kulso/622422) – United States · **72**
@@ -6523,7 +6511,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Paralegal](https://haszno.com/hu/allasok/kulso/684541) – United States · **73** · 🆕
+- [Paralegal](https://haszno.com/hu/allasok/kulso/684541) – United States · **73**
 - [Identity and Access Management Engineer](https://haszno.com/hu/allasok/kulso/666479) – United States · **73**
 
 ## WIN Home Inspection (2)
@@ -6907,7 +6895,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Cost Report Audit Intern- Summer 2027](https://haszno.com/hu/allasok/kulso/684425) – United States · **70** · 🆕
+- [Cost Report Audit Intern- Summer 2027](https://haszno.com/hu/allasok/kulso/684425) – United States · **70**
 
 ## Wray Ridge Farms (1)
 
@@ -6956,7 +6944,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **70**/100
 
-- [Competency Center Sales Representative](https://haszno.com/hu/allasok/kulso/684514) – United States · **70** · 🆕
+- [Competency Center Sales Representative](https://haszno.com/hu/allasok/kulso/684514) – United States · **70**
 
 ## Ww Farms and Trucking LLC (1)
 
@@ -7207,7 +7195,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Sr. Developer, API](https://haszno.com/hu/allasok/kulso/684465) – United States · **70** · 🆕
+- [Sr. Developer, API](https://haszno.com/hu/allasok/kulso/684465) – United States · **70**
 
 ## Yubico (4)
 

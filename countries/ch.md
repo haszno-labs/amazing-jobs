@@ -1,13 +1,12 @@
 # Switzerland – Svájc
 
-238 open jobs · 37 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+238 open jobs · 37 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Fractional Director of Finance/Head of Finance](https://haszno.com/hu/allasok/kulso/697401) – Aztec Foundation – Switzerland · **70** · 🆕
-- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – ELP Consult Ltd. – Switzerland · **81** · 🆕
 
 ## ABB (21)
 
@@ -90,7 +89,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **81**/100
 
-- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **81** · 🆕
+- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **81**
 
 ## Eth (1)
 

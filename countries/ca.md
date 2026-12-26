@@ -1,11 +1,12 @@
 # Canada – Kanada
 
-436 open jobs · 265 companies · Haszno Score 73/100 · 🆕 49 new in 24 h
+439 open jobs · 268 companies · Haszno Score 73/100 · 🆕 43 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (43)
 
+- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/708722) – PSP Investments \| Investissements PSP – Montreal, Quebec, Canada · **69** · 🆕
 - [Remote Benefits Solutions Consultant](https://haszno.com/hu/allasok/kulso/707414) – AO Central – Canada · **75** · 🆕
 - [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – BMO – Canada · **70** · 🆕
 - [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – AO Central – Canada · **75** · 🆕
@@ -45,8 +46,7 @@
 - [Work From Home - Client Benefits Specialist](https://haszno.com/hu/allasok/kulso/689742) – AO Central – Canada · **75** · 🆕
 - [Work From Home - Client Services Coordinator](https://haszno.com/hu/allasok/kulso/689756) – AO Central – Canada · **75** · 🆕
 - [Work From Home - Client Benefits Planner](https://haszno.com/hu/allasok/kulso/689758) – AO Central – Canada · **75** · 🆕
-- [Digital Project Manager](https://haszno.com/hu/allasok/kulso/689851) – 6ix – Canada · **73** · 🆕
-- … 9 more, marked 🆕 in the company list (all parts)
+- … 3 more, marked 🆕 in the company list (all parts)
 
 ## 3M Consultancy (1)
 
@@ -116,7 +116,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/684412) – Canada · **75** · 🆕
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/684412) – Canada · **75**
 
 ## Altra (1)
 
@@ -200,7 +200,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [PCIe Senior/Lead Software Engineer](https://haszno.com/hu/allasok/kulso/684587) – Canada · **80** · 🆕
+- [PCIe Senior/Lead Software Engineer](https://haszno.com/hu/allasok/kulso/684587) – Canada · **80**
 
 ## Armanino LLP (1)
 
@@ -568,9 +568,9 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Principal for PM61 - Remote](https://haszno.com/hu/allasok/kulso/684471) – Canada · **73** · 🆕
-- [Managing Director - Motor Gear Trader (Trading &amp; Sales)](https://haszno.com/hu/allasok/kulso/684450) – Canada · **73** · 🆕
-- [Business Development Associate](https://haszno.com/hu/allasok/kulso/684449) – Canada · **73** · 🆕
+- [Principal for PM61 - Remote](https://haszno.com/hu/allasok/kulso/684471) – Canada · **73**
+- [Managing Director - Motor Gear Trader (Trading &amp; Sales)](https://haszno.com/hu/allasok/kulso/684450) – Canada · **73**
+- [Business Development Associate](https://haszno.com/hu/allasok/kulso/684449) – Canada · **73**
 
 ## Ethicrithm (1)
 
@@ -789,6 +789,12 @@ Haszno Score: **68**/100
 Haszno Score: **78**/100
 
 - [Growth Product Manager, HTS Media](https://haszno.com/hu/allasok/kulso/630798) – Canada · remote · **78**
+
+## Hypertec Group (1)
+
+Haszno Score: **71**/100
+
+- [AI Developer](https://haszno.com/hu/allasok/kulso/708718) – Montreal, Quebec, Canada · **71**
 
 ## IG Wealth Management (1)
 
@@ -1073,6 +1079,12 @@ Haszno Score: **76**/100
 
 - [Auction Expert (MSc. or PhD)](https://haszno.com/hu/allasok/kulso/394058) – Canada · remote · **76**
 
+## Microsoft (1)
+
+Haszno Score: **78**/100
+
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/708717) – Vancouver, British Columbia, Canada · **78**
+
 ## Miratech (3)
 
 Haszno Score: **75**/100
@@ -1305,6 +1317,12 @@ Haszno Score: **78**/100
 
 - [Senior Legal Counsel](https://haszno.com/hu/allasok/kulso/680138) – Canada · **78**
 
+## PSP Investments \| Investissements PSP (1)
+
+Haszno Score: **69**/100
+
+- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/708722) – Montreal, Quebec, Canada · **69** · 🆕
+
 ## PurposeMed (1)
 
 Haszno Score: **65**/100
@@ -1327,7 +1345,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Electrical Engineer III](https://haszno.com/hu/allasok/kulso/684590) – Canada · **78** · 🆕
+- [Electrical Engineer III](https://haszno.com/hu/allasok/kulso/684590) – Canada · **78**
 
 ## Revolution Medicines (2)
 
@@ -1533,7 +1551,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – Canada · **73** · 🆕
+- [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – Canada · **73**
 
 ## The Agency \| A Two Twelve Company (1)
 
