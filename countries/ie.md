@@ -196,9 +196,9 @@ Haszno Score: **69**/100
 
 ## SMBC Group (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI &amp; Software Delivery Automation Engineer](https://haszno.com/hu/allasok/kulso/625549) – Tralee, County Kerry, Ireland · remote · **71**
+- [AI &amp; Software Delivery Automation Engineer](https://haszno.com/hu/allasok/kulso/625549) – Tralee, County Kerry, Ireland · remote · **66**
 
 ## Speechify (1)
 

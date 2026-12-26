@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,648 open jobs · 1,100 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
+4,639 open jobs · 1,100 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -485,9 +485,9 @@ Haszno Score: **83**/100
 
 - [Clinical Operations Process Manager](https://haszno.com/hu/allasok/kulso/508443) – United Kingdom · remote · **83**
 
-## All Care (GB) Ltd. (21)
+## All Care (GB) Ltd. (18)
 
-Haszno Score: **84**/100
+Haszno Score: **85**/100
 
 - [Care Assistant - Live in](https://haszno.com/hu/allasok/kulso/608657) – Basingstoke · **86**
 - [Care Assistant - Waking Nights Live in](https://haszno.com/hu/allasok/kulso/608656) – Hove Edge · **88**
@@ -501,10 +501,7 @@ Haszno Score: **84**/100
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/554256) – Didcot · **81**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/554255) – Bognor Regis · **81**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/554254) – Hove Edge · **81**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/549111) – Farnborough · **81**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/549110) – Eastleigh · **81**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/549109) – Fleet · **81**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/549108) – Aldershot · **81**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/544282) – Haywards Heath · **81**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/544281) – Hedge End · **81**
 - [Care Assistant - Waking Nights](https://haszno.com/hu/allasok/kulso/541703) – Basingstoke · **86**
@@ -659,7 +656,7 @@ Haszno Score: **70**/100
 - [Assurance Lead](https://haszno.com/hu/allasok/kulso/455590) – United Kingdom · remote · **73**
 - [Customer Support Operations](https://haszno.com/hu/allasok/kulso/455589) – United Kingdom · remote · **71**
 
-## Appcastenterprise (51)
+## Appcastenterprise (50)
 
 Haszno Score: **75**/100
 
@@ -702,7 +699,6 @@ Haszno Score: **75**/100
 - [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/607772) – Tadworth · **76**
 - [Site Supervisor](https://haszno.com/hu/allasok/kulso/607771) – Derby · **76**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/607769) – London · **74**
-- [Specialist Recovery Worker](https://haszno.com/hu/allasok/kulso/607768) – London · **74**
 - [Family Safeguarding Recovery Worker](https://haszno.com/hu/allasok/kulso/607767) – Didcot · **78**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/607766) – Southend-on-Sea · **78**
 - [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/607765) – London · **76**
@@ -2290,7 +2286,7 @@ Haszno Score: **68**/100
 
 - [Director, Partner Sales](https://haszno.com/hu/allasok/kulso/534002) – United Kingdom · **68**
 
-## Cygnet (10)
+## Cygnet (9)
 
 Haszno Score: **74**/100
 
@@ -2303,7 +2299,6 @@ Haszno Score: **74**/100
 - [HR Administrator](https://haszno.com/hu/allasok/kulso/565974) – Bristol · **72**
 - [Cook](https://haszno.com/hu/allasok/kulso/557681) – Southampton · **72**
 - [Senior Support Worker (Nights)](https://haszno.com/hu/allasok/kulso/557568) – Hungerford · **69**
-- [Team Leader (Care &amp; Support)](https://haszno.com/hu/allasok/kulso/557559) – Hungerford · **67**
 
 ## Cygnet Healthcare (1)
 
@@ -3258,9 +3253,9 @@ Haszno Score: **74**/100
 
 ## Forward Role Recruitment (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/625548) – Lancashire, England, UK · **71**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/625548) – Lancashire, England, UK · **66**
 
 ## Fote (3)
 
@@ -3614,12 +3609,11 @@ Haszno Score: **73**/100
 
 - [Financial Accountant](https://haszno.com/hu/allasok/kulso/618395) – London · **73**
 
-## Handle Recruitment (2)
+## Handle Recruitment (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Payroll Specialist - TV](https://haszno.com/hu/allasok/kulso/554708) – London · **76**
-- [Head of Finance](https://haszno.com/hu/allasok/kulso/544058) – London · **72**
 
 ## Haribo UK (1)
 
@@ -3738,9 +3732,9 @@ Haszno Score: **81**/100
 
 ## Hawksworth (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Senior AI &amp; Automation Engineer (Agentic AI) -Investment Banking - £125k to £140k+ Great Package - London Hybrid](https://haszno.com/hu/allasok/kulso/614887) – London Area, United Kingdom · **74**
+- [Senior AI &amp; Automation Engineer (Agentic AI) -Investment Banking - £125k to £140k+ Great Package - London Hybrid](https://haszno.com/hu/allasok/kulso/614887) – London Area, United Kingdom · **69**
 - [AI &amp; Automation Engineer (Agentic AI) - Investment / Trading industry - London / Hybrid - £120 - £140k](https://haszno.com/hu/allasok/kulso/586391) – London Area, United Kingdom · remote · **73**
 
 ## Hays Specialist Recruitment Limited (138)

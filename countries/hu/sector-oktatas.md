@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-79 open jobs · 62 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+73 open jobs · 59 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -146,12 +146,6 @@ Haszno Score: **81**/100
 
 - [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **81**
 
-## Észak-Pesti Tankerületi Központ (1)
-
-Haszno Score: **59**/100
-
-- [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/451875) – Hungary · **59**
-
 ## Fortes Education (1)
 
 Haszno Score: **71**/100
@@ -236,13 +230,6 @@ Haszno Score: **73**/100
 
 - [Óvodai dajka](https://haszno.com/hu/allasok/kulso/659256) – Keszthely · **73**
 
-## Közép-Pesti Tankerületi Központ (2)
-
-Haszno Score: **60**/100
-
-- [gyógypedagógus (tanulásban akadályozottak pedagógiája)](https://haszno.com/hu/allasok/kulso/451874) – Hungary · **60**
-- [gyógypedagógus (értelmileg akadályozottak pedagógiája)](https://haszno.com/hu/allasok/kulso/451873) – Hungary · **60**
-
 ## Krka Magyarország Kft. (1)
 
 Haszno Score: **68**/100
@@ -279,14 +266,6 @@ Haszno Score: **64**/100
 Haszno Score: **75**/100
 
 - [Gyakorlati oktató – gépész](https://haszno.com/hu/allasok/kulso/300300) – Százhalombatta · **75**
-
-## Monori Tankerületi Központ (3)
-
-Haszno Score: **50**/100
-
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/451878) – Hungary · **50**
-- [gyógypedagógus (4 fő)](https://haszno.com/hu/allasok/kulso/451877) – Hungary · **50**
-- [gyógypedagógus (1 fő)- utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/451876) – Hungary · **50**
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Ko (1)
 

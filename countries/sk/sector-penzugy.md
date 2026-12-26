@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-282 open jobs · 133 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+281 open jobs · 132 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,12 +19,6 @@ Haszno Score: **75**/100
 Haszno Score: **82**/100
 
 - [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/554354) – Adient Slovakia s.r.o., Bratislava Business Center, Štúrova, Bratislava · **82**
-
-## adm Group (1)
-
-Haszno Score: **70**/100
-
-- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/412027) – Slovakia · remote · **70**
 
 ## Amazon (1)
 
@@ -153,9 +147,9 @@ Haszno Score: **66**/100
 
 ## Covestro (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **74**
+- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **69**
 - [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **69**
 
 ## Covestro (Slovakia) Services s. r. o. (3)
@@ -670,9 +664,9 @@ Haszno Score: **77**/100
 
 ## Ralliant (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/552202) – Slovakia · remote · **76**
+- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/552202) – Slovakia · remote · **71**
 
 ## Rastislav Sojka (2)
 
@@ -864,9 +858,9 @@ Haszno Score: **77**/100
 
 ## TMF Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Junior Accountant](https://haszno.com/hu/allasok/kulso/625544) – Bratislava · **73**
+- [Junior Accountant](https://haszno.com/hu/allasok/kulso/625544) – Bratislava · **68**
 
 ## TMF Services Slovakia s. r. o. (1)
 

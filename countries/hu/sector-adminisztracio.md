@@ -1,14 +1,19 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-348 open jobs · 242 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+353 open jobs · 242 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [HR generalista](https://haszno.com/hu/allasok/kulso/703593) – Beck And Partners Kft. – Rétság · **85** · 🆕
 - [HR Supervisor](https://haszno.com/hu/allasok/kulso/696507) – GRUNDFOS – Budapest · **73** · 🆕
 - [Back Office és adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/703639) – Axpel Composite Hungary Kft. – Nyíregyháza · **86** · 🆕
+- [Adminisztrátor könyvelési területen – Budapest XIII.](https://haszno.com/hu/allasok/kulso/709971) – Mind-Diák Iskolaszövetkezet – Budapest XIII. kerület · **85** · 🆕
+- [Recruitment Intern – Budapest XI.](https://haszno.com/hu/allasok/kulso/709968) – Mind-Diák Iskolaszövetkezet – Budapest XI. kerület · **88** · 🆕
+- [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Mind-Diák Iskolaszövetkezet – Győr · **88** · 🆕
+- [HR gyakornok – Nyíregyháza](https://haszno.com/hu/allasok/kulso/709961) – Mind-Diák Iskolaszövetkezet – Nyíregyháza · **88** · 🆕
+- [HR gyakornok – Budapest XII. kerület](https://haszno.com/hu/allasok/kulso/709957) – Mind-Diák Iskolaszövetkezet – Budapest XII. kerület · **88** · 🆕
 - [Adminisztrációs gyakornok – Budapest XII. kerület](https://haszno.com/hu/allasok/kulso/707626) – Mind-Diák Iskolaszövetkezet – Budapest XII. kerület · **88** · 🆕
 - [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/707624) – Mind-Diák Iskolaszövetkezet – Budapest · **88** · 🆕
 
@@ -942,10 +947,15 @@ Haszno Score: **69**/100
 - [PMO Adminisztrátor](https://haszno.com/hu/allasok/kulso/494638) – Hungary · **63**
 - [Talent acquisition partner](https://haszno.com/hu/allasok/kulso/483563) – Hungary · remote · **74**
 
-## Mind-Diák Iskolaszövetkezet (30)
+## Mind-Diák Iskolaszövetkezet (35)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
+- [Adminisztrátor könyvelési területen – Budapest XIII.](https://haszno.com/hu/allasok/kulso/709971) – Budapest XIII. kerület · **85** · 🆕
+- [Recruitment Intern – Budapest XI.](https://haszno.com/hu/allasok/kulso/709968) – Budapest XI. kerület · **88** · 🆕
+- [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Győr · **88** · 🆕
+- [HR gyakornok – Nyíregyháza](https://haszno.com/hu/allasok/kulso/709961) – Nyíregyháza · **88** · 🆕
+- [HR gyakornok – Budapest XII. kerület](https://haszno.com/hu/allasok/kulso/709957) – Budapest XII. kerület · **88** · 🆕
 - [Adminisztrációs gyakornok – Budapest XII. kerület](https://haszno.com/hu/allasok/kulso/707626) – Budapest XII. kerület · **88** · 🆕
 - [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/707624) – Budapest · **88** · 🆕
 - [Adminisztrátor könyvelési területen - diákmunka](https://haszno.com/hu/allasok/kulso/619599) – Hungary · **72**

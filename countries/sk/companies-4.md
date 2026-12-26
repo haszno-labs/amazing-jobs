@@ -3578,9 +3578,9 @@ Haszno Score: **64**/100
 
 ## TMF Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Junior Accountant](https://haszno.com/hu/allasok/kulso/625544) – Bratislava · **73**
+- [Junior Accountant](https://haszno.com/hu/allasok/kulso/625544) – Bratislava · **68**
 
 ## TMF Services Slovakia s. r. o. (1)
 

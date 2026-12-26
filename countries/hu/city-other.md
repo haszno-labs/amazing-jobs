@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-999 open jobs
+1,000 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1443,8 +1443,9 @@
 - [Belgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/484142) – Oroshazi Dr Laszlo Elek Kórház és Rendelointezet – Orosháza · **78**
 - [Eladó-pénztáros (Orosháza)](https://haszno.com/hu/allasok/kulso/261398) – Pepco Hungary Kft. – Orosháza · **78**
 
-## Országos (3)
+## Országos (4)
 
+- [Telefonos operátor román nyelvtudással – Országos](https://haszno.com/hu/allasok/kulso/709964) – Mind-Diák Iskolaszövetkezet – Országos · **83** · 🆕
 - [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/565002) – Mind-Diák Iskolaszövetkezet – Országos · **73**
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/559976) – Humán Centrum Kft. – Országos · **72**
 - [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/564014) – Mind-Diák Iskolaszövetkezet – Országos · **70**

@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-356 open jobs · 219 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+355 open jobs · 218 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,12 +25,6 @@ Haszno Score: **67**/100
 Haszno Score: **67**/100
 
 - [Brigáda pre študentov aj DPČ (popri inej práci) - Action Šamorín](https://haszno.com/hu/allasok/kulso/578944) – Šamorín · **67**
-
-## adm Group (1)
-
-Haszno Score: **70**/100
-
-- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/412027) – Slovakia · remote · **70**
 
 ## Advokátska kancelária Kucek &amp; Partners, s.r.o. (1)
 
@@ -286,9 +280,9 @@ Haszno Score: **79**/100
 
 ## Covestro (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **74**
+- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **69**
 
 ## ČSOB Finančná skupina (1)
 

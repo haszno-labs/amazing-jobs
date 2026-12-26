@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-318 open jobs · 204 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+319 open jobs · 204 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708710) – FORNETTI GROUP – Kiskunfélegyháza · **78** · 🆕
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – FORNETTI GROUP – Kecskemét · **78** · 🆕
@@ -16,6 +16,7 @@
 - [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/703572) – Trenkwalder – Jaszarokszallas · **77** · 🆕
 - [Gyártáselőkészítő, kalkulátor](https://haszno.com/hu/allasok/kulso/687642) – Reactor Kereskedelmi és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Gépi forgácsoló(esztergályos területre)](https://haszno.com/hu/allasok/kulso/687683) – Boss Hungaria Kft. – Sarospatak · **83** · 🆕
+- [Termeléstámogató mérnök gyakornok – Veresegyház](https://haszno.com/hu/allasok/kulso/709962) – Mind-Diák Iskolaszövetkezet – Veresegyház · **88** · 🆕
 - [Shroud termeléstámogató mérnök gyakornok (Veresegyház)](https://haszno.com/hu/allasok/kulso/707623) – Mind-Diák Iskolaszövetkezet – Veresegyház · **88** · 🆕
 - [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/707622) – Mind-Diák Iskolaszövetkezet – Budapest X. · **92** · 🆕
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/703698) – Humán Centrum Kft. – Gyál · **90** · 🆕
@@ -842,10 +843,11 @@ Haszno Score: **73**/100
 
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/491007) – Nyíregyháza · **73**
 
-## Mind-Diák Iskolaszövetkezet (11)
+## Mind-Diák Iskolaszövetkezet (12)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Termeléstámogató mérnök gyakornok – Veresegyház](https://haszno.com/hu/allasok/kulso/709962) – Veresegyház · **88** · 🆕
 - [Shroud termeléstámogató mérnök gyakornok (Veresegyház)](https://haszno.com/hu/allasok/kulso/707623) – Veresegyház · **88** · 🆕
 - [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/707622) – Budapest X. · **92** · 🆕
 - [Gyártási és összeszerelési diák munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/660611) – Szeged · **85**

@@ -1,10 +1,10 @@
 # China – Kína
 
-71 open jobs · 45 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+71 open jobs · 45 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [HRBP](https://haszno.com/hu/allasok/kulso/703502) – CAXA – Beijing, China · **70** · 🆕
 - [区域总监](https://haszno.com/hu/allasok/kulso/703501) – CAXA – Ningbo, Zhejiang, China · **70** · 🆕
@@ -13,8 +13,6 @@
 - [IoT Field Engineer - China &amp; Region](https://haszno.com/hu/allasok/kulso/706477) – Canonical – China · remote · **83** · 🆕
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – Welo Global – China · remote · **83** · 🆕
 - [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – 成都创信信息技术有限公司 – Qingdao, Shandong, China · **78** · 🆕
-- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – BJAK – China · remote · **78** · 🆕
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – BJAK – China · remote · **78** · 🆕
 
 ## ABB (1)
 
@@ -71,8 +69,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – China · remote · **78** · 🆕
-- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **78** · 🆕
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – China · remote · **78**
+- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **78**
 - [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **80**
 - [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – China · remote · **76**
 - [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – China · remote · **80**

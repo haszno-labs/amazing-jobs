@@ -1,6 +1,6 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-29 open jobs · 24 companies · Haszno Score 71/100
+29 open jobs · 24 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,9 +68,9 @@ Haszno Score: **76**/100
 
 ## Johnson &amp; Johnson MedTech (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **76**
+- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **71**
 
 ## Kyndryl Services Slovensko, spol. s r.o. (1)
 

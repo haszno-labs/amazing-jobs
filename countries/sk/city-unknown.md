@@ -53,12 +53,6 @@ Haszno Score: **75**/100
 
 - [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **75**
 
-## adm Group (1)
-
-Haszno Score: **70**/100
-
-- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/412027) – Slovakia · remote · **70**
-
 ## AGEL a.s. (1)
 
 Haszno Score: **68**/100
@@ -1217,9 +1211,9 @@ Haszno Score: **69**/100
 
 ## Ralliant (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/552202) – Slovakia · remote · **76**
+- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/552202) – Slovakia · remote · **71**
 
 ## RAVEN a. s. (3)
 

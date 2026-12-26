@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,626 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
+7,623 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2466,9 +2466,9 @@ Haszno Score: **74**/100
 - [PŘIJÍMACÍ TECHNIK (m/ž) pro autoservis](https://haszno.com/hu/allasok/kulso/562085) – Nové Město nad Metují · **73**
 - [AUTOMECHANIK (m/ž)](https://haszno.com/hu/allasok/kulso/562084) – Nové Město nad Metují · **75**
 
-## SOROSO s.r.o. (10)
+## SOROSO s.r.o. (8)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Odpolední úklid kanceláří Brno](https://haszno.com/hu/allasok/kulso/615123) – Brno · **78**
 - [Úklid kanceláří pojišťovny – Brno Nové sady](https://haszno.com/hu/allasok/kulso/615115) – Brno · **78**
@@ -2478,8 +2478,6 @@ Haszno Score: **76**/100
 - [Ranní úklid kanceláří Brno Řečkovice](https://haszno.com/hu/allasok/kulso/615103) – Brno · **78**
 - [Úklid kanceláří](https://haszno.com/hu/allasok/kulso/561364) – Brno · **73**
 - [Ranní úklid kanceláří](https://haszno.com/hu/allasok/kulso/561360) – Brno · **73**
-- [Odpolední úklid kanceláří Brno](https://haszno.com/hu/allasok/kulso/561355) – Brno · **73**
-- [Úklid kanceláří ÚMČ Maloměřice](https://haszno.com/hu/allasok/kulso/561350) – Brno · **73**
 
 ## Soukromý dětský domov, s.r.o. (1)
 
@@ -8064,12 +8062,11 @@ Haszno Score: **44**/100
 
 - [POMOCNÝ KUCHAŘ / KUCHAŘKA](https://haszno.com/hu/allasok/kulso/561405) – Hradec Králové · **44**
 
-## Základní škola, Hradec Králové, tř. SNP 694 (2)
+## Základní škola, Hradec Králové, tř. SNP 694 (1)
 
-Haszno Score: **62**/100
+Haszno Score: **65**/100
 
 - [POMOCNÝ KUCHAŘ (m/ž)](https://haszno.com/hu/allasok/kulso/615041) – Hradec Králové · **65**
-- [POMOCNÝ KUCHAŘ (m/ž)](https://haszno.com/hu/allasok/kulso/558452) – Hradec Králové · **58**
 
 ## Základní škola, mateřská škola a dětské jesle Moudrá sova s.r.o. (2)
 

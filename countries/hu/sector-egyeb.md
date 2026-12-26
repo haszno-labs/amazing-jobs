@@ -605,9 +605,9 @@ Haszno Score: **65**/100
 
 ## TRIGO (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Medior Order-to-Cash Specialist](https://haszno.com/hu/allasok/kulso/643069) – Budapest · **76**
+- [Medior Order-to-Cash Specialist](https://haszno.com/hu/allasok/kulso/643069) – Budapest · **78**
 
 ## UNION Vienna Insurance Group Biztosító Zrt. (1)
 

@@ -1,6 +1,6 @@
 # Luxembourg – Luxemburg
 
-165 open jobs · 16 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+163 open jobs · 16 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -90,7 +90,7 @@ Haszno Score: **63**/100
 
 - [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **63**
 
-## Ferrero International S.A. (48)
+## Ferrero International S.A. (46)
 
 Haszno Score: **74**/100
 
@@ -112,7 +112,6 @@ Haszno Score: **74**/100
 - [Junior Digital Shelf &amp; Agentic commerce (6 months…](https://haszno.com/hu/allasok/kulso/618091) – Luxemburg · **71**
 - [Region Africa &amp; Levante Administration Specialist (12…](https://haszno.com/hu/allasok/kulso/617698) – Luxemburg · **73**
 - [Supply Chain Digital Transformation Manager](https://haszno.com/hu/allasok/kulso/617696) – Luxemburg · **66**
-- [IT Project Manager](https://haszno.com/hu/allasok/kulso/617612) – Luxemburg · **73**
 - [INTERNSHIP Project Coordination &amp; Supplier Risk Management…](https://haszno.com/hu/allasok/kulso/614132) – Luxemburg · **71**
 - [Pricing Business Analyst](https://haszno.com/hu/allasok/kulso/612353) – Luxemburg · **76**
 - [Global Category Development Specialist - Chocolate…](https://haszno.com/hu/allasok/kulso/612350) – Luxemburg · **76**
@@ -122,7 +121,6 @@ Haszno Score: **74**/100
 - [Supply Management Analyst (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/557824) – Luxemburg · **74**
 - [Consumer and Shopper Understanding Specialist Africa-Levant](https://haszno.com/hu/allasok/kulso/557823) – Luxemburg · **69**
 - [INTERNSHIP Agri Competence Center (Starting from March)](https://haszno.com/hu/allasok/kulso/557822) – Luxemburg · **74**
-- [Pricing Business Analyst](https://haszno.com/hu/allasok/kulso/557821) – Luxemburg · **69**
 - [Procurement Controlling &amp; Reporting Manager](https://haszno.com/hu/allasok/kulso/557072) – Luxemburg · **76**
 - [INTERSHIP Reward Europe](https://haszno.com/hu/allasok/kulso/557071) – Luxemburg · **71**
 - [IT Project Manager](https://haszno.com/hu/allasok/kulso/556967) – Luxemburg · **76**

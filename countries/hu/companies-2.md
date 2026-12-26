@@ -6,6 +6,50 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## Nemzeti Vizmuvek Zrt. (2)
+
+Haszno Score: **81**/100
+
+- [Audit szakértő](https://haszno.com/hu/allasok/kulso/669323) – Budapest · **81**
+- [Senior audit szakértő](https://haszno.com/hu/allasok/kulso/669321) – Budapest · **81**
+
+## Népjóléti Szolgálat (1)
+
+Haszno Score: **75**/100
+
+- [szakács](https://haszno.com/hu/allasok/kulso/637766) – Celldömölk · **75**
+
+## Nestlé (1)
+
+Haszno Score: **73**/100
+
+- [Trade Activity Specialist - NiM](https://haszno.com/hu/allasok/kulso/539275) – Hungary · **73**
+
+## Nestle Enterprises SA (1)
+
+Haszno Score: **65**/100
+
+- [OS Specialist](https://haszno.com/hu/allasok/kulso/516059) – Hungary · **65**
+
+## Nestle Hungaria Kft. (1)
+
+Haszno Score: **75**/100
+
+- [Folyamatfejlesztési Specialista](https://haszno.com/hu/allasok/kulso/193045) – Szerencs · **75**
+
+## Nestlé USA (2)
+
+Haszno Score: **70**/100
+
+- [Trade Activity Specialist - NiM](https://haszno.com/hu/allasok/kulso/551286) – Hungary · **68**
+- [Regulatory Affairs Specialist - Purina](https://haszno.com/hu/allasok/kulso/551276) – Hungary · **71**
+
+## Nestro Hungária Kft. (1)
+
+Haszno Score: **70**/100
+
+- [Irodai ügyintéző munkatársat keresünk](https://haszno.com/hu/allasok/kulso/471146) – Hungary · **70**
+
 ## Neu Zrt. (1)
 
 Haszno Score: **70**/100
@@ -3501,11 +3545,11 @@ Haszno Score: **65**/100
 
 ## TRIGO (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Medior Order-to-Cash Specialist](https://haszno.com/hu/allasok/kulso/643069) – Budapest · **76**
-- [Consulting &amp; Engineering Manager](https://haszno.com/hu/allasok/kulso/583509) – Budapest · **78**
-- [Lakkozási Technológiai Mérnök](https://haszno.com/hu/allasok/kulso/524048) – Hungary · **65**
+- [Medior Order-to-Cash Specialist](https://haszno.com/hu/allasok/kulso/643069) – Budapest · **78**
+- [Consulting &amp; Engineering Manager](https://haszno.com/hu/allasok/kulso/583509) – Budapest · **80**
+- [Lakkozási Technológiai Mérnök](https://haszno.com/hu/allasok/kulso/524048) – Hungary · **67**
 
 ## Trimetrik Kft. (2)
 
@@ -3911,9 +3955,9 @@ Haszno Score: **73**/100
 
 - [Kereskedelmi vezető](https://haszno.com/hu/allasok/kulso/507758) – Tata · **73**
 
-## Veolia (26)
+## Veolia (23)
 
-Haszno Score: **86**/100
+Haszno Score: **89**/100
 
 - [Elektrikus](https://haszno.com/hu/allasok/kulso/686435) – Dorog · **82**
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **84**
@@ -3937,9 +3981,6 @@ Haszno Score: **86**/100
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/583603) – Oroszlány · **95**
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/540333) – Hungary · **69**
 - [TMK karbantartó](https://haszno.com/hu/allasok/kulso/482531) – Hungary · **69**
-- [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479454) – Hungary · **56**
-- [Fejlesztő gyakornok (R&amp;D)](https://haszno.com/hu/allasok/kulso/479453) – Hungary · **64**
-- [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/479452) – Hungary · **64**
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/474164) – Hungary · **69**
 
 ## Veolia Energia Magyarország Zrt. (3)

@@ -319,9 +319,9 @@ Haszno Score: **80**/100
 
 ## Ayvens (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **74**
+- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **69**
 
 ## B+N Slovakia Facility Services spol. s r.o. (1)
 
@@ -2433,9 +2433,9 @@ Haszno Score: **60**/100
 
 ## P3 Logistic Parks s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Junior Leasing Manager](https://haszno.com/hu/allasok/kulso/625539) – Bratislava · **71**
+- [Junior Leasing Manager](https://haszno.com/hu/allasok/kulso/625539) – Bratislava · **66**
 - [Junior Leasing Manager](https://haszno.com/hu/allasok/kulso/587064) – Námestie Mateja Korvína 7842/1, Staré Mesto, Bratislava · **79**
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (12)

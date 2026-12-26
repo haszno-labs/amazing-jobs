@@ -418,9 +418,9 @@ Haszno Score: **59**/100
 
 ## ASG (1)
 
-Haszno Score: **85**/100
+Haszno Score: **87**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/597155) – Remote (UK or EU). Applicants must be based in, and eligible to work in, the UK or EU. · **85**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/597155) – Remote (UK or EU). Applicants must be based in, and eligible to work in, the UK or EU. · **87**
 
 ## AspenTech (1)
 
@@ -1788,9 +1788,9 @@ Haszno Score: **64**/100
 
 ## Fisher Phillips (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [AI Solutions &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/625552) – Atlanta, GA · **75**
+- [AI Solutions &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/625552) – Atlanta, GA · **70**
 
 ## FlavorCloud (1)
 
@@ -1837,9 +1837,9 @@ Haszno Score: **75**/100
 
 ## FMI (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [AI Automation Engineer – Consulting](https://haszno.com/hu/allasok/kulso/625556) – Raleigh, NC · remote · **78**
+- [AI Automation Engineer – Consulting](https://haszno.com/hu/allasok/kulso/625556) – Raleigh, NC · remote · **73**
 - [AI Automation Engineer – Investment Banking](https://haszno.com/hu/allasok/kulso/614885) – Raleigh, NC · remote · **73**
 
 ## Focused (6)
@@ -5009,9 +5009,9 @@ Haszno Score: **73**/100
 
 ## TRIGO (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [AI Automation Engineer Junior (H/F)](https://haszno.com/hu/allasok/kulso/689860) – Tangier, Tanger-Tetouan-Al Hoceima, Morocco · **74**
+- [AI Automation Engineer Junior (H/F)](https://haszno.com/hu/allasok/kulso/689860) – Tangier, Tanger-Tetouan-Al Hoceima, Morocco · **76**
 
 ## Trimble (1)
 
@@ -5397,9 +5397,9 @@ Haszno Score: **75**/100
 
 ## XiFin, Inc. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [AI Developer, Implementations](https://haszno.com/hu/allasok/kulso/625555) – San Diego Metropolitan Area · **77**
+- [AI Developer, Implementations](https://haszno.com/hu/allasok/kulso/625555) – San Diego Metropolitan Area · **72**
 
 ## XpertsOne (1)
 

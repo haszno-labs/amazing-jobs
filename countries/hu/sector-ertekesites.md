@@ -1,12 +1,11 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-468 open jobs · 269 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+467 open jobs · 268 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
-- [Account Manager Bioprocessing (f/m/d)](https://haszno.com/hu/allasok/kulso/707421) – Ecolab Inc. – Austria, Germany, Hungary, Switzerland · **88** · 🆕
 - [Területi értékesítési tanácsadó – Budapest/Balaton](https://haszno.com/hu/allasok/kulso/703504) – Bidfood Hungary Kft. – Budapest · **78** · 🆕
 - [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Pepco Hungary Kft. – Budaörs · **88** · 🆕
 - [Business Development Consultant](https://haszno.com/hu/allasok/kulso/687638) – Trenkwalder – Hungary · **69** · 🆕
@@ -480,12 +479,6 @@ Haszno Score: **87**/100
 Haszno Score: **73**/100
 
 - [Üzletvezető-helyettes](https://haszno.com/hu/allasok/kulso/644083) – Debrecen · **73**
-
-## Ecolab Inc. (1)
-
-Haszno Score: **88**/100
-
-- [Account Manager Bioprocessing (f/m/d)](https://haszno.com/hu/allasok/kulso/707421) – Austria, Germany, Hungary, Switzerland · **88** · 🆕
 
 ## ecosio (1)
 

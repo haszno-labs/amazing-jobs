@@ -21,9 +21,9 @@ Haszno Score: **70**/100
 
 ## Almo Group Transport (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Dispečer medzinárodnej nákladnej dopravy](https://haszno.com/hu/allasok/kulso/625546) – Piešťany · **69**
+- [Dispečer medzinárodnej nákladnej dopravy](https://haszno.com/hu/allasok/kulso/625546) – Piešťany · **64**
 
 ## Alzheimercentrum Piešťany, n.o. (3)
 

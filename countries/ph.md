@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-171 open jobs · 112 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
+171 open jobs · 112 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Human Resources Generalist - Full Remote](https://haszno.com/hu/allasok/kulso/707489) – Cube Care – Philippines · **77** · 🆕
 - [Property Manager - Full Remote](https://haszno.com/hu/allasok/kulso/707571) – Cube Care – Philippines · **77** · 🆕
@@ -15,7 +15,6 @@
 - [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689725) – Study.com – Philippines · **73** · 🆕
 - [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689739) – Study.com – Philippines · **73** · 🆕
 - [Salesforce Order Processing Specialist](https://haszno.com/hu/allasok/kulso/688744) – LevelUp – Philippines · remote · **82** · 🆕
-- [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – BJAK – Philippines · remote · **76** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -88,7 +87,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – Philippines · remote · **76** · 🆕
+- [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – Philippines · remote · **76**
 - [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **76**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Philippines · **80**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Philippines · **80**
@@ -459,11 +458,11 @@ Haszno Score: **65**/100
 
 ## PLACE (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Compliance Monitoring Specialist – Social Media and Opt-Outs (Remote/WFH)](https://haszno.com/hu/allasok/kulso/631320) – Philippines · **73**
 - [RPA Developer – Microsoft Power Automate (Remote/WFH)](https://haszno.com/hu/allasok/kulso/551629) – Philippines · **68**
-- [IT Support Specialist (Remote/WFH)](https://haszno.com/hu/allasok/kulso/529584) – Philippines · **68**
+- [IT Support Specialist (Remote/WFH)](https://haszno.com/hu/allasok/kulso/529584) – Philippines · **66**
 
 ## Plan Left (1)
 

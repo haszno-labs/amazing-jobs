@@ -1,12 +1,13 @@
 # Győr · Hungary – Magyarország
 
-69 open jobs · 50 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+70 open jobs · 50 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – DS Smith – Győr · **80** · 🆕
+- [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Mind-Diák Iskolaszövetkezet – Győr · **88** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -252,10 +253,11 @@ Haszno Score: **75**/100
 
 - [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **75**
 
-## Mind-Diák Iskolaszövetkezet (2)
+## Mind-Diák Iskolaszövetkezet (3)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
+- [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Győr · **88** · 🆕
 - [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/564024) – Győr · **77**
 - [Műszaki ügyintéző - diákmunka](https://haszno.com/hu/allasok/kulso/507707) – Győr · **78**
 

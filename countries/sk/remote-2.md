@@ -1,24 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,404 open jobs · 1,256 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+3,400 open jobs · 1,256 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## uvation (1)
-
-Haszno Score: **73**/100
-
-- [Corporate Legal Consultant / Attorney](https://haszno.com/hu/allasok/kulso/442712) – remote · **73**
-
-## VALD (1)
-
-Haszno Score: **73**/100
-
-- [Technical Support Representative](https://haszno.com/hu/allasok/kulso/536625) – remote · **73**
 
 ## Valdera (2)
 
@@ -547,9 +535,9 @@ Haszno Score: **69**/100
 
 - [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **69**
 
-## WIRE IT (21)
+## WIRE IT (20)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/677190) – remote · **81**
 - [SAP R2R IT Demand](https://haszno.com/hu/allasok/kulso/650376) – remote · **83**
@@ -559,7 +547,6 @@ Haszno Score: **77**/100
 - [Market Services Customer Technical Project Manager](https://haszno.com/hu/allasok/kulso/538196) – remote · **83**
 - [Senior PHP Symfony Developer](https://haszno.com/hu/allasok/kulso/531870) – remote · **83**
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/403577) – remote · **78**
-- [Business Analyst/Manual Tester](https://haszno.com/hu/allasok/kulso/399289) – remote · **73**
 - [Subscriber Management - Integration Engineer](https://haszno.com/hu/allasok/kulso/394059) – remote · **78**
 - [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/394057) – remote · **73**
 - [Project Manager (French Speaker)](https://haszno.com/hu/allasok/kulso/335430) – remote · **78**

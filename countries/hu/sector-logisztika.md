@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-383 open jobs · 239 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+384 open jobs · 239 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – DS Smith – Győr · **80** · 🆕
 - [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – CATL Debrecen – Debrecen · **76** · 🆕
@@ -19,6 +19,7 @@
 - [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/703681) – Orszagos Verellato Szolgalat – Veszprém · **70** · 🆕
 - [Fuvarszervező](https://haszno.com/hu/allasok/kulso/703583) – Profession Services – Hungary · **77** · 🆕
 - [Nemzetközi tehergépkocsi vezető](https://haszno.com/hu/allasok/kulso/703643) – Varda Garden Kereskedelmi és Szolgáltató Kft. – Pap · **78** · 🆕
+- [Logisztikai adminisztrációs gyakornok – Budapest I.](https://haszno.com/hu/allasok/kulso/709960) – Mind-Diák Iskolaszövetkezet – Budapest I. kerület · **88** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -999,10 +1000,11 @@ Haszno Score: **85**/100
 
 - [Gépkocsivezető – áruterítő](https://haszno.com/hu/allasok/kulso/659254) – Érd · **85**
 
-## Mind-Diák Iskolaszövetkezet (20)
+## Mind-Diák Iskolaszövetkezet (21)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Logisztikai adminisztrációs gyakornok – Budapest I.](https://haszno.com/hu/allasok/kulso/709960) – Budapest I. kerület · **88** · 🆕
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/632460) – Budapest XVII. · **80**
 - [Procurement gyakornok](https://haszno.com/hu/allasok/kulso/577479) – Budapest IX. · **82**
 - [Áruszállító segéd](https://haszno.com/hu/allasok/kulso/575466) – Budapest XIII. · **80**

@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-551 open jobs · 340 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+553 open jobs · 340 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Order Manager Trainee](https://haszno.com/hu/allasok/kulso/708149) – Omterra – Budapest · **82** · 🆕
 - [CRM Menedzser](https://haszno.com/hu/allasok/kulso/703489) – Processhunt Kft. – Pest · **83** · 🆕
@@ -14,6 +14,8 @@
 - [Analytics Junior Manager](https://haszno.com/hu/allasok/kulso/688926) – Diageo – Budapest · **76** · 🆕
 - [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Festo – Budapest · **80** · 🆕
 - [Business Consultant](https://haszno.com/hu/allasok/kulso/687612) – Quickborn Consulting Hungary Kft. – Hungary · **75** · 🆕
+- [Vezetői és projektasszisztens – Budapest VI.](https://haszno.com/hu/allasok/kulso/709969) – Mind-Diák Iskolaszövetkezet – Budapest VI. kerület · **88** · 🆕
+- [Junior Business Analyst gyakornok – Budapest](https://haszno.com/hu/allasok/kulso/709959) – Mind-Diák Iskolaszövetkezet – Budapest · **88** · 🆕
 - [CRM Menedzser](https://haszno.com/hu/allasok/kulso/698129) – Processhunt Kft. – Budapest · **86** · 🆕
 
 ## A Credit Kft. (1)
@@ -1298,10 +1300,12 @@ Haszno Score: **77**/100
 
 - [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Kecskemét · **77**
 
-## Mind-Diák Iskolaszövetkezet (12)
+## Mind-Diák Iskolaszövetkezet (14)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Vezetői és projektasszisztens – Budapest VI.](https://haszno.com/hu/allasok/kulso/709969) – Budapest VI. kerület · **88** · 🆕
+- [Junior Business Analyst gyakornok – Budapest](https://haszno.com/hu/allasok/kulso/709959) – Budapest · **88** · 🆕
 - [Üzleti folyamatokat támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/641843) – Taksony · **85**
 - [O2C Order &amp; Customer Contact Management Trainee](https://haszno.com/hu/allasok/kulso/579993) – Budapest XIII. · **82**
 - [Product Strategy Intern](https://haszno.com/hu/allasok/kulso/565142) – Budapest XIII. · **79**

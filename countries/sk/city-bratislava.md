@@ -597,9 +597,9 @@ Haszno Score: **80**/100
 
 ## Ayvens (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **74**
+- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **69**
 
 ## AZOWO s. r. o. (1)
 
@@ -1338,10 +1338,10 @@ Haszno Score: **66**/100
 
 ## Covestro (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **76**
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **74**
+- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **69**
 - [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **69**
 
 ## Covestro (Slovakia) Services s. r. o. (4)
@@ -1388,7 +1388,7 @@ Haszno Score: **72**/100
 - [Poradca – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639168) – Bratislava · **74**
 - [Špecialista pre riadenie aktív a pasív (ALM) - ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/639157) – Bratislava · **74**
 - [Brigádnik pre divíziu viazaných finančných agentov ČSOB Poisťovňa (M/Ž)](https://haszno.com/hu/allasok/kulso/636628) – Bratislava · **74**
-- [Účtovník pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/625545) – Bratislava · **76**
+- [Účtovník pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/625545) – Bratislava · **71**
 - [PPC špecialista ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/608726) – Bratislava · **74**
 - [Business architekt pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/592402) – Bratislava · **69**
 - [Junior DWH pre ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/592348) – Bratislava · **71**
@@ -3054,9 +3054,9 @@ Haszno Score: **67**/100
 
 ## Johnson &amp; Johnson MedTech (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **76**
+- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **71**
 
 ## JUDr. Dominika Doušek, notár (1)
 
@@ -4561,9 +4561,9 @@ Haszno Score: **71**/100
 
 ## P3 Logistic Parks s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Junior Leasing Manager](https://haszno.com/hu/allasok/kulso/625539) – Bratislava · **71**
+- [Junior Leasing Manager](https://haszno.com/hu/allasok/kulso/625539) – Bratislava · **66**
 - [Junior Leasing Manager](https://haszno.com/hu/allasok/kulso/587064) – Námestie Mateja Korvína 7842/1, Staré Mesto, Bratislava · **79**
 
 ## PAAS s.r.o. (1)
@@ -6498,9 +6498,9 @@ Haszno Score: **72**/100
 
 ## TMF Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Junior Accountant](https://haszno.com/hu/allasok/kulso/625544) – Bratislava · **73**
+- [Junior Accountant](https://haszno.com/hu/allasok/kulso/625544) – Bratislava · **68**
 
 ## TMF Services Slovakia s. r. o. (1)
 

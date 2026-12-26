@@ -1,12 +1,8 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-523 open jobs · 403 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+523 open jobs · 403 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/682991) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -925,7 +921,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **64**/100
 
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/682991) – Ružinov · **64** · 🆕
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/682991) – Ružinov · **64**
 
 ## Hornooravská nemocnica s poliklinikou Trstená (1)
 

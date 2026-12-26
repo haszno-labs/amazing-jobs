@@ -1,11 +1,12 @@
 # Spain – Spanyolország
 
-243 open jobs · 114 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
+244 open jobs · 115 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [AI Automation Engineer (m/w) - Agentic AI &amp; Workflow &amp; Automation](https://haszno.com/hu/allasok/kulso/709955) – RIB Software – Madrid, Community of Madrid, Spain · remote · **71** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Mindrift – Spain · **77** · 🆕
 - [Business Developer Senior - Marché Espagnol 🇪🇸](https://haszno.com/hu/allasok/kulso/707451) – Ad4screen – Spain · **70** · 🆕
 - [Product Designer UX/UI \| Jungle Design Industries](https://haszno.com/hu/allasok/kulso/707453) – JUNGLE 21, S.A. – Spain · **70** · 🆕
@@ -597,6 +598,12 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Comercial Grandes Cuentas Regionales](https://haszno.com/hu/allasok/kulso/652725) – Spain · **73**
+
+## RIB Software (1)
+
+Haszno Score: **71**/100
+
+- [AI Automation Engineer (m/w) - Agentic AI &amp; Workflow &amp; Automation](https://haszno.com/hu/allasok/kulso/709955) – Madrid, Community of Madrid, Spain · remote · **71** · 🆕
 
 ## RWS Group (1)
 

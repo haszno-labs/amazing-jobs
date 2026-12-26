@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,648 open jobs · 1,100 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
+4,639 open jobs · 1,100 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1616,13 +1616,12 @@ Haszno Score: **76**/100
 - [Dispute Resolution Solicitor](https://haszno.com/hu/allasok/kulso/612900) – Devon · **76**
 - [Planning Lawyer](https://haszno.com/hu/allasok/kulso/612899) – West Yorkshire · **78**
 
-## The Maine Group (3)
+## The Maine Group (2)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/618379) – London · **72**
 - [Personal Assistant (PA)](https://haszno.com/hu/allasok/kulso/617726) – London · **78**
-- [Personal Assistant (PA)](https://haszno.com/hu/allasok/kulso/554543) – London · **71**
 
 ## The Management Recruitment Group (1)
 
@@ -2282,7 +2281,7 @@ Haszno Score: **79**/100
 
 - [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/565599) – Letchworth Garden City · **79**
 
-## Vision Express (22)
+## Vision Express (20)
 
 Haszno Score: **78**/100
 
@@ -2304,9 +2303,7 @@ Haszno Score: **78**/100
 - [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/611297) – Blackpool · **78**
 - [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/611296) – Warrington · **78**
 - [Optometrist](https://haszno.com/hu/allasok/kulso/611295) – Sunderland · **78**
-- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/611294) – Manchester · **78**
 - [Store Manager](https://haszno.com/hu/allasok/kulso/562705) – Newcastle Upon Tyne · **76**
-- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/556769) – London · **76**
 - [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/554410) – Tunbridge Wells · **76**
 
 ## VisionFR Ltd (1)

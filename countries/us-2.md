@@ -8941,10 +8941,10 @@ Haszno Score: **69**/100
 
 ## Jobgether (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/625557) – Idaho, United States · remote · **80**
-- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/625554) – Oregon, United States · remote · **80**
+- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/625557) – Idaho, United States · remote · **75**
+- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/625554) – Oregon, United States · remote · **75**
 
 ## Joe and Susan Haynie (1)
 

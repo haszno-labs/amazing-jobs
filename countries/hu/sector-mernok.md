@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-232 open jobs · 160 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+230 open jobs · 160 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -928,9 +928,9 @@ Haszno Score: **74**/100
 
 ## TRIGO (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Lakkozási Technológiai Mérnök](https://haszno.com/hu/allasok/kulso/524048) – Hungary · **65**
+- [Lakkozási Technológiai Mérnök](https://haszno.com/hu/allasok/kulso/524048) – Hungary · **67**
 
 ## Trimetrik Kft. (1)
 
@@ -970,17 +970,15 @@ Haszno Score: **75**/100
 - [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **75**
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **75**
 
-## Veolia (7)
+## Veolia (5)
 
-Haszno Score: **84**/100
+Haszno Score: **93**/100
 
 - [Automatizálási mérnök (ABB)](https://haszno.com/hu/allasok/kulso/583619) – Oroszlány · **95**
 - [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/583618) – Oroszlány · **95**
 - [Létesítmény mérnök](https://haszno.com/hu/allasok/kulso/583613) – Oroszlány · **95**
 - [Vízkezelési mérnök Team leader](https://haszno.com/hu/allasok/kulso/583609) – Oroszlány · **95**
 - [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/583606) – Dorog · **85**
-- [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479454) – Hungary · **56**
-- [Fejlesztő gyakornok (R&amp;D)](https://haszno.com/hu/allasok/kulso/479453) – Hungary · **64**
 
 ## Vertes Ker Kft. (1)
 

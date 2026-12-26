@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-94 open jobs · 67 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+94 open jobs · 67 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Jamf – Australia · remote · **78** · 🆕
 - [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Deloitte – Brisbane, Queensland, Australia · **76** · 🆕
@@ -12,9 +12,6 @@
 - [Business Development Representative, Australia](https://haszno.com/hu/allasok/kulso/696326) – GitLab – Australia · remote · **83** · 🆕
 - [Territory Manager (Bundaberg)](https://haszno.com/hu/allasok/kulso/696340) – Halter – Australia · remote · **76** · 🆕
 - [Territory Manager (Charleville)](https://haszno.com/hu/allasok/kulso/696341) – Halter – Australia · remote · **76** · 🆕
-- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – BJAK – Australia · remote · **76** · 🆕
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – BJAK – Australia · remote · **76** · 🆕
-- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/688767) – BJAK – Australia · remote · **76** · 🆕
 
 ## Actian (1)
 
@@ -88,9 +85,9 @@ Haszno Score: **77**/100
 
 Haszno Score: **76**/100
 
-- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/688767) – Australia · remote · **76** · 🆕
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – Australia · remote · **76** · 🆕
-- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – Australia · remote · **76** · 🆕
+- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/688767) – Australia · remote · **76**
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – Australia · remote · **76**
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – Australia · remote · **76**
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – Australia · remote · **76**
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – Australia · remote · **76**
 
@@ -140,9 +137,9 @@ Haszno Score: **75**/100
 
 ## Deccan AI (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **74**
+- [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **72**
 - [Native Australian English Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/489122) – Australia · **70**
 
 ## Deloitte (1)

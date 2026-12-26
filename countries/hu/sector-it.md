@@ -1335,9 +1335,9 @@ Haszno Score: **77**/100
 
 ## TRIGO (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Consulting &amp; Engineering Manager](https://haszno.com/hu/allasok/kulso/583509) – Budapest · **78**
+- [Consulting &amp; Engineering Manager](https://haszno.com/hu/allasok/kulso/583509) – Budapest · **80**
 
 ## Tulip Interfaces (4)
 

@@ -2334,11 +2334,11 @@ Haszno Score: **69**/100
 
 ## Tenstorrent (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Chiplet Physical Design Engineer](https://haszno.com/hu/allasok/kulso/504798) – United States · **73**
-- [Mixed Signal IC Layout Engineer](https://haszno.com/hu/allasok/kulso/485552) – United States · **73**
-- [Director, IP Sales](https://haszno.com/hu/allasok/kulso/481358) – United States · **73**
+- [Chiplet Physical Design Engineer](https://haszno.com/hu/allasok/kulso/504798) – United States · **71**
+- [Mixed Signal IC Layout Engineer](https://haszno.com/hu/allasok/kulso/485552) – United States · **71**
+- [Director, IP Sales](https://haszno.com/hu/allasok/kulso/481358) – United States · **71**
 
 ## Terac (8)
 

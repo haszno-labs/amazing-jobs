@@ -5023,9 +5023,9 @@ Haszno Score: **68**/100
 
 ## Ondo Finance (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Operations, Senior Associate](https://haszno.com/hu/allasok/kulso/529583) – United States · **65**
+- [Business Operations, Senior Associate](https://haszno.com/hu/allasok/kulso/529583) – United States · **63**
 
 ## One Acre Fund (1)
 
