@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,354 open jobs · 936 companies · Haszno Score 75/100 · 🆕 120 new in 24 h
+2,354 open jobs · 936 companies · Haszno Score 75/100 · 🆕 116 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (120)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (116)
 
 - [SSG\_Test\_Vertragserstellung mit Rollen](https://haszno.com/hu/allasok/kulso/689775) – Sopra Steria – Germany · **77** · 🆕
 - [CIMPA Germany Test Job](https://haszno.com/hu/allasok/kulso/689777) – Sopra Steria – Germany · **77** · 🆕
@@ -46,7 +46,7 @@
 - [Filialleiter - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/684206) – Tipico – Mannheim · **76** · 🆕
 - [Filialleiter - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/684202) – Tipico – Berlin · **76** · 🆕
 - [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/684201) – Tipico – Berlin · **76** · 🆕
-- … 80 more, marked 🆕 in the company list (all parts)
+- … 76 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (7)
 
@@ -246,7 +246,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Social Media - Manager\:in](https://haszno.com/hu/allasok/kulso/675356) – Cologne · **75** · 🆕
+- [Social Media - Manager\:in](https://haszno.com/hu/allasok/kulso/675356) – Cologne · **75**
 
 ## Airwallex (1)
 
@@ -5731,9 +5731,9 @@ Haszno Score: **73**/100
 
 Haszno Score: **79**/100
 
-- [Runtime Systems Engineer \[M/F/D\]](https://haszno.com/hu/allasok/kulso/675359) – Dresden · **78** · 🆕
-- [Platform &amp; Security Engineer \[M/F/D\]](https://haszno.com/hu/allasok/kulso/675358) – Dresden · **80** · 🆕
-- [Software Toolchain Engineer - Code Generation \[M/F/D\]](https://haszno.com/hu/allasok/kulso/675357) – Dresden · **80** · 🆕
+- [Runtime Systems Engineer \[M/F/D\]](https://haszno.com/hu/allasok/kulso/675359) – Dresden · **78**
+- [Platform &amp; Security Engineer \[M/F/D\]](https://haszno.com/hu/allasok/kulso/675358) – Dresden · **80**
+- [Software Toolchain Engineer - Code Generation \[M/F/D\]](https://haszno.com/hu/allasok/kulso/675357) – Dresden · **80**
 - [AI Engineer \[M/F/D\]](https://haszno.com/hu/allasok/kulso/647634) – Dresden · **78**
 - [Communications Engineer \[M/F/D)](https://haszno.com/hu/allasok/kulso/647633) – Dresden · **80**
 

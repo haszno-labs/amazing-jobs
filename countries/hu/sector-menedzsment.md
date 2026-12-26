@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-544 open jobs · 341 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
+544 open jobs · 341 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Chief of Staff](https://haszno.com/hu/allasok/kulso/693670) – Turbine – Budapest · **76** · 🆕
 - [Analytics Junior Manager](https://haszno.com/hu/allasok/kulso/688926) – Diageo – Budapest · **76** · 🆕
@@ -24,8 +24,6 @@
 - [Létesítményüzemeltetési ágazatigazgató](https://haszno.com/hu/allasok/kulso/687535) – Dome Facility Services Kft. – Hungary · **73** · 🆕
 - [Pub &amp; Beer Experience Coordinator - Diákmunka](https://haszno.com/hu/allasok/kulso/678536) – Prodiák Iskolaszövetkezet – Hungary · **75** · 🆕
 - [Univerzális tanácsadó - Gödöllő](https://haszno.com/hu/allasok/kulso/678549) – Mbh Bank Nyrt. – Gödöllő · **85** · 🆕
-- [HealthTech Co-Founder / CMO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685160) – EWOR – Budapest, Hungary · remote · **91** · 🆕
-- [Irányítási Rendszerek és Folyamatfejlesztési szakértő](https://haszno.com/hu/allasok/kulso/673592) – MOL Group – Budapest · **80** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -667,7 +665,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **90**/100
 
-- [HealthTech Co-Founder / CMO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685160) – Budapest, Hungary · remote · **91** · 🆕
+- [HealthTech Co-Founder / CMO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685160) – Budapest, Hungary · remote · **91**
 - [HealthTech Co-Founder / CMO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/535626) – Budapest, Hungary · remote · **89**
 
 ## Eximbank Zrt. (1)
@@ -1360,7 +1358,7 @@ Haszno Score: **78**/100
 
 - [Data Lake Product Owner](https://haszno.com/hu/allasok/kulso/681783) – Budapest · **80**
 - [Digital Product &amp; Omnichannel Intern](https://haszno.com/hu/allasok/kulso/676901) – Budapest · **76** · 🆕
-- [Irányítási Rendszerek és Folyamatfejlesztési szakértő](https://haszno.com/hu/allasok/kulso/673592) – Budapest · **80** · 🆕
+- [Irányítási Rendszerek és Folyamatfejlesztési szakértő](https://haszno.com/hu/allasok/kulso/673592) – Budapest · **80**
 - [Cash Management Szakértő](https://haszno.com/hu/allasok/kulso/660418) – Budapest · **84**
 - [Ventures Project Manager](https://haszno.com/hu/allasok/kulso/640593) – Budapest · **78**
 - [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/462747) – Hungary · **67**

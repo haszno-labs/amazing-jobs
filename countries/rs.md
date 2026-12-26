@@ -1,17 +1,16 @@
 # Serbia – Szerbia
 
-1,904 open jobs · 1,154 companies · Haszno Score 60/100 · 🆕 6 new in 24 h
+1,904 open jobs · 1,154 companies · Haszno Score 60/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [AI Solutions Engineer - Agents &amp; Automation](https://haszno.com/hu/allasok/kulso/689803) – HeadQuarters – Serbia · **75** · 🆕
 - [Security Monitoring Agent (Entry Level)](https://haszno.com/hu/allasok/kulso/687894) – Birdseye Virtual Presence d.o.o. – Beograd · **62** · 🆕
 - [Ekspert u prodaji](https://haszno.com/hu/allasok/kulso/687892) – Moto-Plast d.o.o. – Nova Pazova · **62** · 🆕
 - [Serviser - održavanje](https://haszno.com/hu/allasok/kulso/687816) – Grand Slot d.o.o. – Beograd · **64** · 🆕
 - [Tehničar za ugradnju i održavanje sistema...](https://haszno.com/hu/allasok/kulso/687802) – Smart Automotive Solutions d.o.o. – Beograd · **59** · 🆕
-- [English to Serbian (Cyrillic) UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679341) – Welo Global – Serbia · remote · **83** · 🆕
 
 ## 3M STR (1)
 
@@ -7457,7 +7456,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **83**/100
 
-- [English to Serbian (Cyrillic) UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679341) – Serbia · remote · **83** · 🆕
+- [English to Serbian (Cyrillic) UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679341) – Serbia · remote · **83**
 
 ## Wersirius Robotics d.o.o. (2)
 

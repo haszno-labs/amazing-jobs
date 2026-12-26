@@ -1,12 +1,12 @@
 # Marketing · Slovakia – Szlovákia
 
-842 open jobs · 499 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+843 open jobs · 499 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Welo Global – Slovakia · remote · **83** · 🆕
+- [Práca v stabilnej spoločnosti v Sládkovičove - operátor výroby (M/Ž). Priemerná mzda 1600 - 1800€!](https://haszno.com/hu/allasok/kulso/694341) – INDEX NOSLUŠ s.r.o. – Sládkovičovo · **80** · 🆕
 
 ## 3H MOBIL s.r.o. (1)
 
@@ -1178,10 +1178,11 @@ Haszno Score: **70**/100
 
 - [Práca pre automechanika/čku v stabilnej firme s možnosťou odborného rastu](https://haszno.com/hu/allasok/kulso/592629) – Bratislava Servis, Panónska cesta, Petržalka · **70**
 
-## INDEX NOSLUŠ s.r.o. (23)
+## INDEX NOSLUŠ s.r.o. (24)
 
 Haszno Score: **77**/100
 
+- [Práca v stabilnej spoločnosti v Sládkovičove - operátor výroby (M/Ž). Priemerná mzda 1600 - 1800€!](https://haszno.com/hu/allasok/kulso/694341) – Sládkovičovo · **80** · 🆕
 - [Začni nový rok s novou prácou \: Poď pracovať ako Linkový operátor v Leviciach!](https://haszno.com/hu/allasok/kulso/673026) – Levice · **82**
 - [Práca bez nočných zmien\: Skladník s VZV v Novom Meste nad Váhom – voľné víkendy](https://haszno.com/hu/allasok/kulso/673025) – Nové Mesto nad Váhom · **80**
 - [Balíky sa samé neroztriedia! Hľadáme práve Teba do Levoče!](https://haszno.com/hu/allasok/kulso/608450) – Levoča · **80**
@@ -3208,7 +3209,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **83**/100
 
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Slovakia · remote · **83** · 🆕
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Slovakia · remote · **83**
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83**
 
 ## WHC Slovakia s.r.o. (4)

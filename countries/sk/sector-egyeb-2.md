@@ -1,10 +1,17 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,507 open jobs · 2,090 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+4,508 open jobs · 2,090 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
+
+## Mesto Nitra (2)
+
+Haszno Score: **68**/100
+
+- [Vedúci Útvaru komunikácie a propagácie Mesto Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/579386) – Štefánikova trieda, Nitra · **67**
+- [Riaditeľ/riaditeľka Kreatívneho centra Nitra, Mesto Nitra](https://haszno.com/hu/allasok/kulso/575174) – Nitra · **69**
 
 ## Mesto Partizánske (2)
 

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-4,117 open jobs · 1,959 companies · Haszno Score 73/100 · 🆕 491 new in 24 h
+4,117 open jobs · 1,959 companies · Haszno Score 73/100 · 🆕 469 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,7 +22,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Director Product Marketing](https://haszno.com/hu/allasok/kulso/675722) – United States · **70** · 🆕
+- [Director Product Marketing](https://haszno.com/hu/allasok/kulso/675722) – United States · **70**
 
 ## Paramount Field Services, LLC (1)
 
@@ -296,7 +296,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Supplies Sales](https://haszno.com/hu/allasok/kulso/675727) – United States · **73** · 🆕
+- [Supplies Sales](https://haszno.com/hu/allasok/kulso/675727) – United States · **73**
 - [Renewal Account Executive (Based in US in EST &amp; CST)](https://haszno.com/hu/allasok/kulso/609569) – United States · **73**
 
 ## Pivot + Edge (2)
@@ -1455,7 +1455,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **72**/100
 
-- [Manager Internal Data Management Inspection Auditor](https://haszno.com/hu/allasok/kulso/675733) – United States · **77** · 🆕
+- [Manager Internal Data Management Inspection Auditor](https://haszno.com/hu/allasok/kulso/675733) – United States · **77**
 - [Senior Manager, Requirements and Capabilities/Business Development – Strategic D](https://haszno.com/hu/allasok/kulso/582849) – United States · **72**
 - [Supplier Risk &amp; Cybersecurity Leader](https://haszno.com/hu/allasok/kulso/569153) – United States · **72**
 - [Software Developer - Application and Power Apps Development](https://haszno.com/hu/allasok/kulso/473048) – United States · **70**
@@ -2568,7 +2568,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Customer Support - WFH](https://haszno.com/hu/allasok/kulso/675738) – United States · **70** · 🆕
+- [Customer Support - WFH](https://haszno.com/hu/allasok/kulso/675738) – United States · **70**
 
 ## Sweetcarolinatravels (1)
 
@@ -2945,7 +2945,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Authorization Specialist](https://haszno.com/hu/allasok/kulso/675736) – United States · **70** · 🆕
+- [Authorization Specialist](https://haszno.com/hu/allasok/kulso/675736) – United States · **70**
 
 ## The Chemours Company (1)
 
@@ -2983,7 +2983,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Assistant Director TPA Claim Oversight, Quality Audit and Compliance (for all li](https://haszno.com/hu/allasok/kulso/675723) – United States · **75** · 🆕
+- [Assistant Director TPA Claim Oversight, Quality Audit and Compliance (for all li](https://haszno.com/hu/allasok/kulso/675723) – United States · **75**
 
 ## The Haskell Company (1)
 
@@ -3219,7 +3219,7 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [HomeGoods Buyer Opportunities](https://haszno.com/hu/allasok/kulso/684567) – United States · **77** · 🆕
-- [VP Corporate Tax](https://haszno.com/hu/allasok/kulso/675730) – United States · **77** · 🆕
+- [VP Corporate Tax](https://haszno.com/hu/allasok/kulso/675730) – United States · **77**
 - [Background Screening Compliance Investigator](https://haszno.com/hu/allasok/kulso/525683) – United States · **72**
 
 ## TMAC Communications (1)
@@ -3263,7 +3263,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Claims Auditor-Aggregate](https://haszno.com/hu/allasok/kulso/675734) – United States · **70** · 🆕
+- [Claims Auditor-Aggregate](https://haszno.com/hu/allasok/kulso/675734) – United States · **70**
 
 ## TokPortal (1)
 

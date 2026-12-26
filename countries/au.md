@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-77 open jobs · 57 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+77 open jobs · 57 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – BJAK – Australia · remote · **76** · 🆕
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – BJAK – Australia · remote · **76** · 🆕
@@ -17,7 +17,6 @@
 - [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – FICO – Australia · **75** · 🆕
 - [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Zscaler – Australia · remote · **85** · 🆕
 - [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Harris – Australia · **77** · 🆕
-- [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Welo Global – Australia · remote · **81** · 🆕
 
 ## Actian (1)
 
@@ -354,7 +353,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Australia · remote · **81** · 🆕
+- [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Australia · remote · **81**
 
 ## Work With Us - UP Education (1)
 

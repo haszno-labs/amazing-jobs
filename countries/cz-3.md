@@ -1,10 +1,65 @@
 # Czechia – Csehország
 
-7,610 open jobs · 4,443 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+7,616 open jobs · 4,443 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## RCK s.r.o. (1)
+
+Haszno Score: **57**/100
+
+- [Zedník (m/ž)](https://haszno.com/hu/allasok/kulso/559529) – Czechia · **57**
+
+## REAGA s.r.o. (1)
+
+Haszno Score: **61**/100
+
+- [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/564691) – Benešov · **61**
+
+## Real Este CZ s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Účetní všeobecný m/ž](https://haszno.com/hu/allasok/kulso/558498) – Moravský Krumlov · **65**
+
+## REAL EXPERT BAUSERVIS s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Stavební údržbář/údržbářka budov a inženýrských děl](https://haszno.com/hu/allasok/kulso/558528) – Ostrava · **65**
+
+## Reas.cz (1)
+
+Haszno Score: **60**/100
+
+- [Account Manager pro Reas.cz](https://haszno.com/hu/allasok/kulso/544879) – Praha · **60**
+
+## Rebiere s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [svářeč](https://haszno.com/hu/allasok/kulso/560182) – Domažlice · **62**
+
+## ReCap Trade a.s. (1)
+
+Haszno Score: **67**/100
+
+- [obsluha čerpací stanice - práce na pokladně](https://haszno.com/hu/allasok/kulso/561030) – Bystřice pod Hostýnem · **67**
+
+## RecoilMax s.r.o. (2)
+
+Haszno Score: **64**/100
+
+- [Brusiči CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/564655) – Jihlava · **61**
+- [Řidič - výrobní pracovník ( m/ž )](https://haszno.com/hu/allasok/kulso/563443) – Jihlava · **67**
+
+## RECOSATRESTAV s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/562018) – Praha · **62**
 
 ## Recoset Technology s.r.o. (2)
 

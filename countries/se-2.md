@@ -1,10 +1,25 @@
 # Sweden – Svédország
 
-11,031 open jobs · 2,469 companies · Haszno Score 74/100 · 🆕 95 new in 24 h
+11,045 open jobs · 2,473 companies · Haszno Score 74/100 · 🆕 91 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
+
+## Göran Ed Livsmedel AB (4)
+
+Haszno Score: **77**/100
+
+- [ICA Kvantum Nybro söker Säljledare färdigmat, sallad, fisk och mjukt bröd.](https://haszno.com/hu/allasok/kulso/632775) – Nybro · **80**
+- [ICA Kvantum Nybro söker Butiksmedarbetare Extra Online &amp; Utkörning](https://haszno.com/hu/allasok/kulso/632768) – Nybro · **78**
+- [ICA Kvantum Nybro söker Kassaledare](https://haszno.com/hu/allasok/kulso/632752) – Nybro · **78**
+- [ICA Kvantum Nybro söker butiksmedarbetare Deli extra](https://haszno.com/hu/allasok/kulso/542481) – Nybro · **73**
+
+## Göstases AB (1)
+
+Haszno Score: **68**/100
+
+- [Kock på heltid till Göstases i Strömstad](https://haszno.com/hu/allasok/kulso/542189) – Strömstad · **68**
 
 ## Göteborg Energi Aktiebolag (2)
 
@@ -1346,10 +1361,10 @@ Haszno Score: **69**/100
 Haszno Score: **86**/100
 
 - [Hållbarhetsansvarig - Strategic Sustainability Specialist ESG &amp; CSRD](https://haszno.com/hu/allasok/kulso/673047) – Lund · **86**
-- [Senior Software Engineer C++ &amp; Azure Red Hat OpenShift (ARO)](https://haszno.com/hu/allasok/kulso/673046) – Göteborg · **86** · 🆕
-- [C++ Software Developer Sensor Signal Processing for Automa - Automotive](https://haszno.com/hu/allasok/kulso/673045) – Stockholm · **84** · 🆕
-- [IT Security Champion (OT / Windows / Linux Platforms)](https://haszno.com/hu/allasok/kulso/673031) – Lund · **84** · 🆕
-- [Senior Systemutvecklare Java, Kubernetes &amp; Cloud Native](https://haszno.com/hu/allasok/kulso/673030) – Sundsvall · **84** · 🆕
+- [Senior Software Engineer C++ &amp; Azure Red Hat OpenShift (ARO)](https://haszno.com/hu/allasok/kulso/673046) – Göteborg · **86**
+- [C++ Software Developer Sensor Signal Processing for Automa - Automotive](https://haszno.com/hu/allasok/kulso/673045) – Stockholm · **84**
+- [IT Security Champion (OT / Windows / Linux Platforms)](https://haszno.com/hu/allasok/kulso/673031) – Lund · **84**
+- [Senior Systemutvecklare Java, Kubernetes &amp; Cloud Native](https://haszno.com/hu/allasok/kulso/673030) – Sundsvall · **84**
 - [Senior Software Architect Embedded Systems, IoT &amp; Cloud Integration](https://haszno.com/hu/allasok/kulso/659350) – Landskrona · **86**
 - [Equipment Engineer / Project Leader Manufacturing Engineering](https://haszno.com/hu/allasok/kulso/659349) – Skövde · **86**
 - [Senior System Developer Java, Kubernetes &amp; Cloud Native Technologies](https://haszno.com/hu/allasok/kulso/658183) – Sundsvall · **86**
@@ -1877,7 +1892,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Kökspersonal inriktning Pasta kock / Pizzabagare](https://haszno.com/hu/allasok/kulso/673032) – Varberg · **75** · 🆕
+- [Kökspersonal inriktning Pasta kock / Pizzabagare](https://haszno.com/hu/allasok/kulso/673032) – Varberg · **75**
 
 ## Ipsos AB (2)
 
@@ -4617,7 +4632,7 @@ Haszno Score: **72**/100
 
 ## Lunds Universitet (19)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Postdoktor inom de novo-design av antikroppar och proteinbindare](https://haszno.com/hu/allasok/kulso/639105) – Lund · **74**
 - [HR -partner till Juridiska fakultetens kansli](https://haszno.com/hu/allasok/kulso/636214) – Lund · **74**
@@ -4637,7 +4652,7 @@ Haszno Score: **71**/100
 - [Kommunikatör för StemTherapy och Lunds Stamcellscentrum](https://haszno.com/hu/allasok/kulso/542573) – Lund · **67**
 - [Vikarierande utbildningsadministratör inom Forskarskolan i historia](https://haszno.com/hu/allasok/kulso/542414) – Lund · **67**
 - [Forskningskoordinator inom medicinsk humaniora](https://haszno.com/hu/allasok/kulso/541548) – Lund · **67**
-- [Expert inom strategisk campusutveckling vid LTH](https://haszno.com/hu/allasok/kulso/541116) – Lund · **69**
+- [Expert inom strategisk campusutveckling vid LTH](https://haszno.com/hu/allasok/kulso/541116) – Lund · **67**
 
 ## Luossavaara-Kiirunavaara Aktiebolag (21)
 

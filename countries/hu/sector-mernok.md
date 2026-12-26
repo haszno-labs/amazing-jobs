@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-221 open jobs · 154 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+222 open jobs · 155 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -117,6 +117,12 @@ Haszno Score: **89**/100
 Haszno Score: **72**/100
 
 - [Alkalmazásmérnök \| Application Engineer](https://haszno.com/hu/allasok/kulso/546198) – Hungary · **72**
+
+## Budapest Waterworks (1)
+
+Haszno Score: **71**/100
+
+- [Senior beruházási mérnök](https://haszno.com/hu/allasok/kulso/694404) – Budapest · **71**
 
 ## BYD Hungary (1)
 

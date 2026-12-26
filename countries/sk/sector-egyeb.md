@@ -1,13 +1,14 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,507 open jobs · 2,090 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+4,508 open jobs · 2,090 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Naštartuj kariéru pri moderných strojoch\: Junior mechanik/čka v Kechneci.](https://haszno.com/hu/allasok/kulso/694342) – INDEX NOSLUŠ s.r.o. – Kechnec · **82** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO](https://haszno.com/hu/allasok/kulso/683024) – SilBi COMPANY s.r.o. – Slovakia · remote · **82** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – SRBI A UKRAJINCI](https://haszno.com/hu/allasok/kulso/683023) – SilBi COMPANY s.r.o. – Slovakia · remote · **84** · 🆕
 - [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Vertiv – Nové Mesto nad Váhom · **76** · 🆕
@@ -5825,10 +5826,11 @@ Haszno Score: **76**/100
 - [Maliar/natierač - ž/m](https://haszno.com/hu/allasok/kulso/588089) – Incheba Expo Bratislava, Petržalka · **77**
 - [Kurič m/ž](https://haszno.com/hu/allasok/kulso/588088) – Viedenská cesta 7, Petržalka · **75**
 
-## INDEX NOSLUŠ s.r.o. (28)
+## INDEX NOSLUŠ s.r.o. (29)
 
 Haszno Score: **77**/100
 
+- [Naštartuj kariéru pri moderných strojoch\: Junior mechanik/čka v Kechneci.](https://haszno.com/hu/allasok/kulso/694342) – Kechnec · **82** · 🆕
 - [Skladník / VZV-čkár\: 4 dni robíš, 4 dni máš voľno! Nástup priamo pod kmeň (m,ž).](https://haszno.com/hu/allasok/kulso/673028) – Kechnec · **82**
 - [Si technický typ? Poď pracovať ako Zoraďovač/ka do závodu v Leviciach!](https://haszno.com/hu/allasok/kulso/673027) – Levice - priemyselný park, Levice · **82**
 - [Hľadáme šikovných skladníkov závodu v Nitre - 3 zmeny, víkendy voľné!](https://haszno.com/hu/allasok/kulso/608722) – Novozámocká 185A, Dolné Krškany, Nitra · **80**
@@ -8350,10 +8352,3 @@ Haszno Score: **67**/100
 Haszno Score: **65**/100
 
 - [Vedúci/ vedúca oddelenia životného prostredia a poľnohospodárstva](https://haszno.com/hu/allasok/kulso/594884) – Liptovský Mikuláš · **65**
-
-## Mesto Nitra (2)
-
-Haszno Score: **68**/100
-
-- [Vedúci Útvaru komunikácie a propagácie Mesto Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/579386) – Štefánikova trieda, Nitra · **67**
-- [Riaditeľ/riaditeľka Kreatívneho centra Nitra, Mesto Nitra](https://haszno.com/hu/allasok/kulso/575174) – Nitra · **69**

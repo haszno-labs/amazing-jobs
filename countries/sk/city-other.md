@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,667 open jobs
+1,654 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2513,23 +2513,6 @@
 
 - [Referent/ka skladového hospodárstva](https://haszno.com/hu/allasok/kulso/585176) – Liečebné termálne kúpele, a.s. – Sklené Teplice - kúpele 100, Sklené Teplice · **74**
 
-## Sládkovičovo (14)
-
-- [Priemyselný/á inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/633393) – Bekaert – Sládkovičovo · **78**
-- [Nástrojár (m/ž)](https://haszno.com/hu/allasok/kulso/608952) – POLYTEC Composites Slovakia s.r.o. – Veľkoúľanská cesta 1051, Sládkovičovo · **82**
-- [Pracovník vlastnej ochrany](https://haszno.com/hu/allasok/kulso/548240) – Pierre Baguette s.r.o – Sládkovičovo · **80**
-- [Špecialista/Špecialistka opráv a konštrukcií](https://haszno.com/hu/allasok/kulso/547702) – Bekaert – Sládkovičovo · **76**
-- [Chcete zarábať až 1600 EUR? Pridajte sa k nám ako operátor výroby v Sládkovičove s ubytovaním a dopravou zdarma!](https://haszno.com/hu/allasok/kulso/546367) – SLOVMEDIA SK s.r.o. – Sládkovičovo · **77**
-- [Skladník-skladníčka / vodič-vodička VZV – moderný poloautomatizovaný sklad](https://haszno.com/hu/allasok/kulso/554500) – ABAmet, s.r.o. – Veľkoúľanská cesta, Sládkovičovo · **78**
-- [Vedúci / vedúca prevádzky baliacich strojov](https://haszno.com/hu/allasok/kulso/556827) – Pierre Baguette s.r.o – Sládkovičovo · **82**
-- [Elektroúdržbár (m/ž)](https://haszno.com/hu/allasok/kulso/574658) – POLYTEC Composites Slovakia s.r.o. – Veľkoúľanská cesta 1051, Sládkovičovo · **80**
-- [Koordinátor Supply Chain (m/ž)](https://haszno.com/hu/allasok/kulso/582116) – POLYTEC Composites Slovakia s.r.o. – Veľkoúľanská cesta 1051, Sládkovičovo · **77**
-- [Administratívna pracovníčka/pracovník v skladových priestoroch](https://haszno.com/hu/allasok/kulso/587753) – ABAmet, s.r.o. – Cukrovarská, Sládkovičovo · **75**
-- [Pridaj sa k nám ako výrobný/á operátor/ka. Okrem atraktívnej mzdy ti vieme ponúknuť aj stabilné zamestnanie v priateľskom kolektíve.](https://haszno.com/hu/allasok/kulso/576377) – Bekaert – Sládkovičovo · **73**
-- [Obsluha elektrického ťahača / Vodič - ka VZV – Práca len v sobotu](https://haszno.com/hu/allasok/kulso/592771) – Pierre Baguette s.r.o – Sládkovičovo · **75**
-- [Logistický inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/594825) – POLYTEC Composites Slovakia s.r.o. – POLYTEC COMPOSITES Slovakia s.r.o., Veľkoúľanská, Sládkovičovo · **73**
-- [Zubný lekár/ zubná lekárka](https://haszno.com/hu/allasok/kulso/609235) – ASCENDENS s. r. o. – J. Dalloša 1354/30, Sládkovičovo · **62**
-
 ## Slatina (Olt) (1)
 
 - [Local System Administrator](https://haszno.com/hu/allasok/kulso/547840) – ADECCO RESURSE UMANE SRL – Slatina (Olt) · **82**
@@ -3350,8 +3333,9 @@
 
 - [Kontrolór/kontrolórka kvality káblových zväzkov](https://haszno.com/hu/allasok/kulso/567140) – Alfacable Slovakia s. r. o. – Žabokreky nad Nitrou · **69**
 
-## Záborské (7)
+## Záborské (8)
 
+- [Nový rok, nový začiatok v automotive! Hľadáme operátora/ku výroby do Záborského.](https://haszno.com/hu/allasok/kulso/694343) – INDEX NOSLUŠ s.r.o. – Záborské · **82** · 🆕
 - [Inžinier/ka údržby](https://haszno.com/hu/allasok/kulso/565013) – Prysmian Kablo s.r.o. – Záborské · **80**
 - [Inžinier/ka kvality](https://haszno.com/hu/allasok/kulso/574966) – Prysmian Kablo s.r.o. – Záborské · **80**
 - [Daruj si pod stromček pokojné Vianoce a istú prácu na nový rok! Operátor/ka výroby v automobilovom priemysle v Záborskom!](https://haszno.com/hu/allasok/kulso/575042) – INDEX NOSLUŠ s.r.o. – Záborské · **77**

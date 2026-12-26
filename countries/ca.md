@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-371 open jobs · 206 companies · Haszno Score 74/100 · 🆕 43 new in 24 h
+371 open jobs · 206 companies · Haszno Score 74/100 · 🆕 40 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (43)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
 
 - [Remote Insurance Account Representative](https://haszno.com/hu/allasok/kulso/689663) – AO Central – Canada · **75** · 🆕
 - [Remote Insurance Benefits Liaison](https://haszno.com/hu/allasok/kulso/689664) – AO Central – Canada · **75** · 🆕
@@ -46,7 +46,6 @@
 - [Communications &amp; Engagement Lead](https://haszno.com/hu/allasok/kulso/675604) – CBI Home Health – Canada · **70** · 🆕
 - [Digital Literacy Instructor](https://haszno.com/hu/allasok/kulso/675648) – Geseron Employment Consulting Ltd. – Canada · **78** · 🆕
 - [Senior Physical Design Engineer](https://haszno.com/hu/allasok/kulso/675681) – BTA Design Services – Canada · **70** · 🆕
-- … 3 more, marked 🆕 in the company list (all parts)
 
 ## 3M Consultancy (1)
 
@@ -446,13 +445,13 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Foundry Deployment Strategist - Canada](https://haszno.com/hu/allasok/kulso/675745) – Canada · **70** · 🆕
+- [Foundry Deployment Strategist - Canada](https://haszno.com/hu/allasok/kulso/675745) – Canada · **70**
 
 ## Ethos Veterinary Health (1)
 
 Haszno Score: **73**/100
 
-- [Sr. Manager of Veterinary Nursing Operations, Canada](https://haszno.com/hu/allasok/kulso/675739) – Canada · **73** · 🆕
+- [Sr. Manager of Veterinary Nursing Operations, Canada](https://haszno.com/hu/allasok/kulso/675739) – Canada · **73**
 
 ## EvenUp (1)
 
@@ -1070,7 +1069,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Senior Technical Program Manager (6 Month Contract)](https://haszno.com/hu/allasok/kulso/675717) – Canada · **78** · 🆕
+- [Senior Technical Program Manager (6 Month Contract)](https://haszno.com/hu/allasok/kulso/675717) – Canada · **78**
 
 ## Resource Environmental Solutions LLC (1)
 

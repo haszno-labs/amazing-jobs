@@ -1,16 +1,15 @@
 # Country not given – Ország nincs megadva
 
-3,460 open jobs · 1,823 companies · Haszno Score 71/100 · 🆕 107 new in 24 h
+3,459 open jobs · 1,823 companies · Haszno Score 71/100 · 🆕 102 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (107)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (102)
 
 - [Head of Business Sales ABC](https://haszno.com/hu/allasok/kulso/694250) – Digicel Group – Willemstad, Curacao · **78** · 🆕
 - [Campaign Manager](https://haszno.com/hu/allasok/kulso/689661) – Mark43 – Canada, United Kingdom, United States · **70** · 🆕
-- [Bilingual Analyst - Punjabi Expert](https://haszno.com/hu/allasok/kulso/689670) – Mercor – Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canad · **73** · 🆕
 - [Software Engineer (Node.js/Angular.js) Career Opportunities at Dev.Pro - 01](https://haszno.com/hu/allasok/kulso/689750) – Dev.Pro – Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Bra · **77** · 🆕
 - [Test Job SHRS Tunis](https://haszno.com/hu/allasok/kulso/689774) – Sopra Steria – Tunisia · **77** · 🆕
 - [Freelance Pharma &amp; Life Sciences Marketing Writer](https://haszno.com/hu/allasok/kulso/689846) – Viseven – Romania, Ukraine · **73** · 🆕
@@ -48,7 +47,8 @@
 - [Senior Solutions Architect – Manufacturing &amp; Industrial Automation](https://haszno.com/hu/allasok/kulso/684477) – Cerence – Canada, United States · **73** · 🆕
 - [Revenue Manager](https://haszno.com/hu/allasok/kulso/684489) – Vidispine – Poland, Portugal, South Africa · **70** · 🆕
 - [Salesforce Vlocity Developer - Freelance (REF16)](https://haszno.com/hu/allasok/kulso/684494) – Trusted Advisors – Morocco · **70** · 🆕
-- … 67 more, marked 🆕 in the company list (all parts)
+- [Resume Dropbox](https://haszno.com/hu/allasok/kulso/684508) – Quantiphi – Canada, India, United States · **75** · 🆕
+- … 62 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -1382,7 +1382,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **72**/100
 
-- [GVP Quality Lead, Associate Director, R &amp; D Quality](https://haszno.com/hu/allasok/kulso/675731) – Netherlands, Switzerland, United Kingdom · **77** · 🆕
+- [GVP Quality Lead, Associate Director, R &amp; D Quality](https://haszno.com/hu/allasok/kulso/675731) – Netherlands, Switzerland, United Kingdom · **77**
 - [Associate Director, Good Clinical Practice (GCP) Audit and Vendor Management](https://haszno.com/hu/allasok/kulso/598566) – France, Netherlands, Switzerland, United Kingdom · **72**
 - [Senior Analyst, Threat &amp; Exposure Management](https://haszno.com/hu/allasok/kulso/500801) – Poland · **70**
 - [(Senior) Manager, Clinical Site Budget Planning](https://haszno.com/hu/allasok/kulso/500788) – Malaysia, Singapore · **70**
@@ -1674,7 +1674,7 @@ Haszno Score: **90**/100
 - [Human Resources Director \| Head Office](https://haszno.com/hu/allasok/kulso/604700) – Remote, Global · **81**
 - [Business Operations Manager (Payments) \| Brainer](https://haszno.com/hu/allasok/kulso/604699) – Kyiv, Ukraine; Lviv, Ukraine; Remote, Europe; Remote, Ukraine; Warsaw, Poland · **96**
 - [Affiliate Manager](https://haszno.com/hu/allasok/kulso/604697) – Remote, Europe · **81**
-- [Ad Accounts Specialist (Freelance) \| Partner Company](https://haszno.com/hu/allasok/kulso/604696) – Remote, Europe; Remote, Ukraine · **85**
+- [Ad Accounts Specialist (Freelance) \| Partner Company](https://haszno.com/hu/allasok/kulso/604696) – Remote, Europe; Remote, Ukraine · **80**
 - [VIP Manager \| Partner Company](https://haszno.com/hu/allasok/kulso/517087) – Ukraine · **73**
 
 ## Booz Allen Hamilton (3)
@@ -2654,7 +2654,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **73**/100
 
-- [Customer Care Poker Specialist](https://haszno.com/hu/allasok/kulso/675743) – Poland, Ukraine · **73** · 🆕
+- [Customer Care Poker Specialist](https://haszno.com/hu/allasok/kulso/675743) – Poland, Ukraine · **73**
 - [Middle People Analyst](https://haszno.com/hu/allasok/kulso/666357) – Poland, Ukraine · **73**
 
 ## Compass Group (1)
@@ -5596,10 +5596,10 @@ Haszno Score: **68**/100
 
 ## Iron Mountain (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Director, Government Affairs &amp; Community Engagement](https://haszno.com/hu/allasok/kulso/513322) – United States · **66**
-- [Central Government Business Development Director](https://haszno.com/hu/allasok/kulso/513186) – United Kingdom · **66**
+- [Director, Government Affairs &amp; Community Engagement](https://haszno.com/hu/allasok/kulso/513322) – United States · **68**
+- [Central Government Business Development Director](https://haszno.com/hu/allasok/kulso/513186) – United Kingdom · **68**
 
 ## Ironhack (1)
 
@@ -6849,11 +6849,10 @@ Haszno Score: **65**/100
 
 - [Clinical Research Manager (CRM) - Women's Cancer](https://haszno.com/hu/allasok/kulso/496578) – United States · **65**
 
-## Mercor (4)
+## Mercor (3)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [Bilingual Analyst - Punjabi Expert](https://haszno.com/hu/allasok/kulso/689670) – Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canad · **73** · 🆕
 - [Associate Patent Attorney \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/671001) – Canada, United Kingdom, United States · **62**
 - [Customer Success Engineer - AI SaaS](https://haszno.com/hu/allasok/kulso/666470) – Argentina, Bolivia, Brazil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Guatemala, Guyana, Mexico, Panama, Paraguay, Peru, Uruguay · **73**
 - [Clinical Nurse - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/521327) – Canada, United Kingdom, United States · **55**
@@ -9761,3 +9760,21 @@ Haszno Score: **65**/100
 Haszno Score: **64**/100
 
 - [Geschäftsführer (m/w/d) – Ingenieurbüro](https://haszno.com/hu/allasok/kulso/477011) – Offenburg · **64**
+
+## Schuntermann Elektroanlagenbau GmbH (1)
+
+Haszno Score: **74**/100
+
+- [Elektroniker (m/w/d) für Schaltplanung und Produktentwicklung](https://haszno.com/hu/allasok/kulso/460297) – Hilden · **74**
+
+## SCL Health (1)
+
+Haszno Score: **65**/100
+
+- [Healthcare Recruiter - Contract](https://haszno.com/hu/allasok/kulso/492525) – United States · **65**
+
+## Scotiabank (1)
+
+Haszno Score: **71**/100
+
+- [Virtual Business Advisor Bilingual , Canadian Banking - Halifax (Halifax, NS, CA](https://haszno.com/hu/allasok/kulso/509194) – Canada · **71**

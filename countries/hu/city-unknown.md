@@ -2248,9 +2248,9 @@ Haszno Score: **70**/100
 
 ## Naturland Magyarország Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Kereskedelmi képviselő - Patikalátogató (Gyógyszer divízió)](https://haszno.com/hu/allasok/kulso/546237) – Hungary · **65**
+- [Kereskedelmi képviselő - Patikalátogató (Gyógyszer divízió)](https://haszno.com/hu/allasok/kulso/546237) – Hungary · **63**
 
 ## Nestlé (1)
 

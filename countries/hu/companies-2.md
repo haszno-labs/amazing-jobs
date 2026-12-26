@@ -6,6 +6,14 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## NTU International A/S (3)
+
+Haszno Score: **70**/100
+
+- [Employment and Labour Market Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/672369) – Budapest · **74**
+- [EU Funding Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/558375) – Budapest · **67**
+- [Project Identification and Development Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/558374) – Budapest · **69**
+
 ## Nufarm Hungaria Kft. (2)
 
 Haszno Score: **73**/100
@@ -124,10 +132,12 @@ Haszno Score: **73**/100
 - [Projektvezető gyakornok – nemzetközi vezetői utánpótlásprogram](https://haszno.com/hu/allasok/kulso/660522) – Hungary · **73**
 - [Projektvezető gyakornok – vezetői utánpótlásprogram német nyelvtudással](https://haszno.com/hu/allasok/kulso/660521) – Hungary · **73**
 
-## Omterra (2)
+## Omterra (4)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
+- [CNC gépkezelő (4 műszakos munkarend) - 15.kerület](https://haszno.com/hu/allasok/kulso/694402) – Budapest · **80**
+- [Targoncás (4 műszak) - XV. kerület](https://haszno.com/hu/allasok/kulso/694398) – Budapest · **80**
 - [CNC gépkezelő (3 műszakos munkarend) - XV.kerület](https://haszno.com/hu/allasok/kulso/661746) – Budapest · **80**
 - [Management Support Specialist - Competence Center](https://haszno.com/hu/allasok/kulso/551274) – Budapest · **67**
 
@@ -1818,7 +1828,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **89**/100
 
-- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/673593) – Budapest · **79** · 🆕
+- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/673593) – Budapest · **79**
 - [IT Support Analyst](https://haszno.com/hu/allasok/kulso/448572) – Budapest · remote · **94**
 - [Staff Software Engineer (Data Enrichment Team)](https://haszno.com/hu/allasok/kulso/448571) – Budapest · remote · **92**
 - [Senior Software Engineer (Data Enrichment Team)](https://haszno.com/hu/allasok/kulso/448562) – Budapest · remote · **92**
@@ -2384,6 +2394,12 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/571970) – Fót · **73**
+
+## SunTech (1)
+
+Haszno Score: **77**/100
+
+- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/694399) – Budapest · remote · **77**
 
 ## Supercharge (4)
 

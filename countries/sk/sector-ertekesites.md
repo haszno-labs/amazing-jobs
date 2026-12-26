@@ -1,8 +1,12 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-464 open jobs · 242 companies · Haszno Score 74/100
+464 open jobs · 242 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Sales Development Engineer](https://haszno.com/hu/allasok/kulso/694345) – Lugera &amp; Maklér spol.s r.o. – Nitra · **76** · 🆕
 
 ## 1.day s.r.o. (3)
 
@@ -906,9 +910,9 @@ Haszno Score: **82**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **76**/100
 
-- [Sales Development Engineer](https://haszno.com/hu/allasok/kulso/544401) – Nitra · **67**
+- [Sales Development Engineer](https://haszno.com/hu/allasok/kulso/694345) – Nitra · **76** · 🆕
 
 ## M+M s.r.o. (1)
 

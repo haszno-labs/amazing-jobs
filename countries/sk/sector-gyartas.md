@@ -1,8 +1,12 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-457 open jobs · 270 companies · Haszno Score 73/100
+458 open jobs · 270 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Nový rok, nový začiatok v automotive! Hľadáme operátora/ku výroby do Záborského.](https://haszno.com/hu/allasok/kulso/694343) – INDEX NOSLUŠ s.r.o. – Záborské · **82** · 🆕
 
 ## A. MAMUT, s. r. o. (1)
 
@@ -643,10 +647,11 @@ Haszno Score: **73**/100
 
 - [Hľadáme CNC sústružníka](https://haszno.com/hu/allasok/kulso/595319) – Šebešťanová 255, Považská Bystrica · **73**
 
-## INDEX NOSLUŠ s.r.o. (9)
+## INDEX NOSLUŠ s.r.o. (10)
 
 Haszno Score: **76**/100
 
+- [Nový rok, nový začiatok v automotive! Hľadáme operátora/ku výroby do Záborského.](https://haszno.com/hu/allasok/kulso/694343) – Záborské · **82** · 🆕
 - [Production operator - component assembly - with secured accommodation](https://haszno.com/hu/allasok/kulso/591005) – Nitra · **75**
 - [Hľadáme operátorov registratúrneho strediska s VZV v Senci. Mzda 1400€.](https://haszno.com/hu/allasok/kulso/578254) – Senec · **80**
 - [Staň sa kľúčovou postavou automobilového sveta v Košiciach! Operátor/operátorka výroby!](https://haszno.com/hu/allasok/kulso/576655) – Košice pri letisku, Košice · **81**

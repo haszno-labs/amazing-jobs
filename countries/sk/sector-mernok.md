@@ -1,11 +1,12 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-709 open jobs · 364 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+709 open jobs · 364 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – VAILLANT GROUP Heat Pump Production s.r.o. – Senica · **84** · 🆕
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Vertiv – Nové Mesto nad Váhom · **80** · 🆕
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Danfoss – Považská Bystrica · **78** · 🆕
 
@@ -2295,9 +2296,9 @@ Haszno Score: **77**/100
 
 ## VAILLANT GROUP Heat Pump Production s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/566442) – Senica · **75**
+- [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – Senica · **84** · 🆕
 - [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/566432) – Senica · **79**
 - [Group Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/566391) – Senica · **83**
 

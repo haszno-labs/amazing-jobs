@@ -1,10 +1,10 @@
 # India
 
-278 open jobs · 190 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
+278 open jobs · 190 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
 - [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689724) – Study.com – India · **73** · 🆕
 - [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689727) – Study.com – India · **73** · 🆕
@@ -35,7 +35,6 @@
 - [Account Manager - Strategic Sales](https://haszno.com/hu/allasok/kulso/675613) – BrowserStack – India · **75** · 🆕
 - [Quality Assurance and User Acceptance Testing Analyst](https://haszno.com/hu/allasok/kulso/675655) – Citibank (Switzerland) AG – India · **78** · 🆕
 - [Services Sales Manager - Incident Response Triage](https://haszno.com/hu/allasok/kulso/675703) – Crowdstrike – India · **77** · 🆕
-- [Customer Success Analyst (Mumbai/Bangalore)](https://haszno.com/hu/allasok/kulso/675720) – First Advantage – India · **75** · 🆕
 
 ## 30 Sundays (1)
 
@@ -408,7 +407,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Customer Success Analyst (Mumbai/Bangalore)](https://haszno.com/hu/allasok/kulso/675720) – India · **75** · 🆕
+- [Customer Success Analyst (Mumbai/Bangalore)](https://haszno.com/hu/allasok/kulso/675720) – India · **75**
 - [Consumer Disputes Specialist](https://haszno.com/hu/allasok/kulso/662030) – India · **75**
 
 ## Flexiple (1)

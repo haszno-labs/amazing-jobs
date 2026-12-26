@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-281 open jobs · 178 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
+281 open jobs · 178 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/688741) – Welo Global – Brazil · remote · **81** · 🆕
 - [Sr. Clinical Research Associate (Brazil)](https://haszno.com/hu/allasok/kulso/688769) – Alimentiv – Brazil · remote · **83** · 🆕
@@ -29,8 +29,6 @@
 - [Lead DevOps Software Engineer](https://haszno.com/hu/allasok/kulso/675664) – Exadel – Brazil · **73** · 🆕
 - [Pessoa Analista de Suporte de Infraestrutura de TI - Suporte N1 (Remoto) - Afi](https://haszno.com/hu/allasok/kulso/675669) – Starian – Brazil · **73** · 🆕
 - [Gerente de Políticas e Novos Modelos Comerciais](https://haszno.com/hu/allasok/kulso/675692) – GSK – Brazil · **75** · 🆕
-- [Senior Full Stack Engineer - Nest.JS/Vue.JS (Remote Brazil)](https://haszno.com/hu/allasok/kulso/679570) – Loadsmart – Brazil · remote · **78** · 🆕
-- [Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](https://haszno.com/hu/allasok/kulso/679571) – Loadsmart – Brazil · remote · **76** · 🆕
 
 ## 3Y Health (1)
 
@@ -747,8 +745,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **76**/100
 
-- [Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](https://haszno.com/hu/allasok/kulso/679571) – Brazil · remote · **76** · 🆕
-- [Senior Full Stack Engineer - Nest.JS/Vue.JS (Remote Brazil)](https://haszno.com/hu/allasok/kulso/679570) – Brazil · remote · **78** · 🆕
+- [Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](https://haszno.com/hu/allasok/kulso/679571) – Brazil · remote · **76**
+- [Senior Full Stack Engineer - Nest.JS/Vue.JS (Remote Brazil)](https://haszno.com/hu/allasok/kulso/679570) – Brazil · remote · **78**
 - [Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](https://haszno.com/hu/allasok/kulso/609592) – Brazil · **75**
 
 ## Lyncas (1)

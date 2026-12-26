@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-4,117 open jobs · 1,959 companies · Haszno Score 73/100 · 🆕 491 new in 24 h
+4,117 open jobs · 1,959 companies · Haszno Score 73/100 · 🆕 469 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (491)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (469)
 
 - [Remote Benefits Guidance Specialist](https://haszno.com/hu/allasok/kulso/689660) – AO Central – United States · **75** · 🆕
 - [Senior Collections Specialist](https://haszno.com/hu/allasok/kulso/689662) – dscout – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Remote Policy Services Representative](https://haszno.com/hu/allasok/kulso/689711) – AO Central – United States · **75** · 🆕
 - [WFH Member Support Representative](https://haszno.com/hu/allasok/kulso/689712) – AO Central – United States · **75** · 🆕
 - [Remote Sales Representative](https://haszno.com/hu/allasok/kulso/689713) – AO Central – United States · **75** · 🆕
-- … 451 more, marked 🆕 in the company list (all parts)
+- … 429 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -800,7 +800,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Debt Relief Sales Consultant](https://haszno.com/hu/allasok/kulso/675726) – United States · **70** · 🆕
+- [Debt Relief Sales Consultant](https://haszno.com/hu/allasok/kulso/675726) – United States · **70**
 
 ## AmeriSave Mortgage Corp. (1)
 
@@ -2400,7 +2400,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Corporate Production Manager - Southeast](https://haszno.com/hu/allasok/kulso/675741) – United States · **78** · 🆕
+- [Corporate Production Manager - Southeast](https://haszno.com/hu/allasok/kulso/675741) – United States · **78**
 
 ## CCOF (1)
 
@@ -2499,7 +2499,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Senior Regional Sales Manager - Northeast Regions](https://haszno.com/hu/allasok/kulso/675740) – United States · **73** · 🆕
+- [Senior Regional Sales Manager - Northeast Regions](https://haszno.com/hu/allasok/kulso/675740) – United States · **73**
 - [Senior Regional Sales Manager - US West](https://haszno.com/hu/allasok/kulso/657438) – United States · **73**
 
 ## CentralReach (3)
@@ -2673,7 +2673,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Program Coordinator I - Global Pediatric Education](https://haszno.com/hu/allasok/kulso/675737) – United States · **73** · 🆕
+- [Program Coordinator I - Global Pediatric Education](https://haszno.com/hu/allasok/kulso/675737) – United States · **73**
 - [IRB Analyst II](https://haszno.com/hu/allasok/kulso/638044) – United States · **73**
 
 ## Chili Piper (1)
@@ -3332,7 +3332,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Commercial Product Owner](https://haszno.com/hu/allasok/kulso/675746) – United States · **75** · 🆕
+- [Commercial Product Owner](https://haszno.com/hu/allasok/kulso/675746) – United States · **75**
 - [Product Manager, Salesforce](https://haszno.com/hu/allasok/kulso/671082) – United States · **75**
 - [Mid-Market Field Sales Executive](https://haszno.com/hu/allasok/kulso/670951) – United States · **75**
 - [Director of Strategic Sales - Connecticut](https://haszno.com/hu/allasok/kulso/666517) – United States · **75**
@@ -3486,7 +3486,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **72**/100
 
-- [Sr. Assistant Project Manager - Ops](https://haszno.com/hu/allasok/kulso/675725) – United States · **75** · 🆕
+- [Sr. Assistant Project Manager - Ops](https://haszno.com/hu/allasok/kulso/675725) – United States · **75**
 - [Manager, Project Controls Planning (Life Science), Project &amp; Development Service](https://haszno.com/hu/allasok/kulso/477345) – United States · **68**
 
 ## CustomerGauge company (1)
@@ -3810,7 +3810,7 @@ Haszno Score: **77**/100
 
 - [Primary Care Physician](https://haszno.com/hu/allasok/kulso/684515) – United States · **77** · 🆕
 - [Assistant General Counsel for Contracting](https://haszno.com/hu/allasok/kulso/680120) – United States · **77** · 🆕
-- [Preventative Primary Care APP Manager](https://haszno.com/hu/allasok/kulso/675728) – United States · **77** · 🆕
+- [Preventative Primary Care APP Manager](https://haszno.com/hu/allasok/kulso/675728) – United States · **77**
 - [Appeals Coordinator](https://haszno.com/hu/allasok/kulso/662034) – United States · **77**
 
 ## DeVry University (1)
@@ -4537,7 +4537,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Learning Management System Consultant (Docebo, Oracle, and 360Learning)](https://haszno.com/hu/allasok/kulso/675724) – United States · **81** · 🆕
+- [Learning Management System Consultant (Docebo, Oracle, and 360Learning)](https://haszno.com/hu/allasok/kulso/675724) – United States · **81**
 - [Client Executive- Public Sector](https://haszno.com/hu/allasok/kulso/675688) – United States · **81** · 🆕
 
 ## ESource Corp (1)
@@ -4619,7 +4619,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Director, Medical](https://haszno.com/hu/allasok/kulso/675744) – United States · **80** · 🆕
+- [Director, Medical](https://haszno.com/hu/allasok/kulso/675744) – United States · **80**
 - [WMS Workflow Architect](https://haszno.com/hu/allasok/kulso/631245) – United States · **80**
 - [Paid Social Manager](https://haszno.com/hu/allasok/kulso/473050) – United States · **73**
 
@@ -5442,7 +5442,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **73**/100
 
-- [Trainer - SME](https://haszno.com/hu/allasok/kulso/675716) – United States · **77** · 🆕
+- [Trainer - SME](https://haszno.com/hu/allasok/kulso/675716) – United States · **77**
 - [ERP Analyst Principal - Oracle EHR](https://haszno.com/hu/allasok/kulso/671033) – United States · **77**
 - [Senior Business Process Change Lead](https://haszno.com/hu/allasok/kulso/657462) – United States · **77**
 - [Cyber Systems Integration Engineer Senior Principal](https://haszno.com/hu/allasok/kulso/631366) – United States · **77**
@@ -5816,7 +5816,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [API Process Improvement Analyst II, Insurance](https://haszno.com/hu/allasok/kulso/675718) – United States · **70** · 🆕
+- [API Process Improvement Analyst II, Insurance](https://haszno.com/hu/allasok/kulso/675718) – United States · **70**
 
 ## Guidehealth (1)
 
@@ -5828,7 +5828,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Supervisor Clinical Denials/UM](https://haszno.com/hu/allasok/kulso/675721) – United States · **77** · 🆕
+- [Supervisor Clinical Denials/UM](https://haszno.com/hu/allasok/kulso/675721) – United States · **77**
 - [Early Childhood Programs - Lead](https://haszno.com/hu/allasok/kulso/638120) – United States · **77**
 - [Healthcare Financial Transformation - Automation &amp; Analytics - Consultant](https://haszno.com/hu/allasok/kulso/626923) – United States · **77**
 - [AWS Cloud Solutions Architect (AI &amp; Data)](https://haszno.com/hu/allasok/kulso/485556) – United States · **70**
@@ -6893,7 +6893,7 @@ Haszno Score: **75**/100
 - [Principal ASIC Synthesis and Timing Engineer](https://haszno.com/hu/allasok/kulso/680149) – United States · **75** · 🆕
 - [Senior Post-Silicon Validation Engineer](https://haszno.com/hu/allasok/kulso/680123) – United States · **75** · 🆕
 - [Senior Serdes Characterization &amp; Post-Silicon Validation Engineer](https://haszno.com/hu/allasok/kulso/680048) – United States · **75** · 🆕
-- [Principal ASIC Package Design Engineer](https://haszno.com/hu/allasok/kulso/675735) – United States · **75** · 🆕
+- [Principal ASIC Package Design Engineer](https://haszno.com/hu/allasok/kulso/675735) – United States · **75**
 - [Principal ASIC Physical Design Engineer](https://haszno.com/hu/allasok/kulso/675561) – United States · **75** · 🆕
 
 ## Kairos Power (3)
@@ -8351,7 +8351,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Mgr Business Intelligence](https://haszno.com/hu/allasok/kulso/675729) – United States · **70** · 🆕
+- [Mgr Business Intelligence](https://haszno.com/hu/allasok/kulso/675729) – United States · **70**
 
 ## Mythic (1)
 

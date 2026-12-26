@@ -1,13 +1,19 @@
 # Czechia – Csehország
 
-7,610 open jobs · 4,443 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+7,616 open jobs · 4,443 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Manipulant/ka na VZV, až 40 000 Kč, bez nočních a víkendů](https://haszno.com/hu/allasok/kulso/694351) – HOFMANN WIZARD s.r.o. – Rajhrad, Brno - venkov · **84** · 🆕
+- [Přípravář lepení dveří - svoz z centra Brna, vhodné i bez praxe](https://haszno.com/hu/allasok/kulso/694350) – HOFMANN WIZARD s.r.o. – Brno · **84** · 🆕
+- [Hlavní mechanik/čka textilních strojů, 1 směna, 13. mzda](https://haszno.com/hu/allasok/kulso/694349) – HOFMANN WIZARD s.r.o. – Brno · **82** · 🆕
+- [Stavbyvedoucí (M/Ž) - až 120 000 Kč, bonusy za dokončenou stavbu](https://haszno.com/hu/allasok/kulso/694348) – HOFMANN WIZARD s.r.o. – Jihomoravský kraj · **84** · 🆕
+- [Nástrojář/ka, 1 směna, až 50 000, ubytování](https://haszno.com/hu/allasok/kulso/694347) – HOFMANN WIZARD s.r.o. – Vyškov · **84** · 🆕
+- [️Projektant-statik ve stavebnictví \| náb. příspěvek 30 000 Kč](https://haszno.com/hu/allasok/kulso/694346) – HOFMANN WIZARD s.r.o. – Brno · **84** · 🆕
 - [Technolog se zaměřením na programování \| Plzeň](https://haszno.com/hu/allasok/kulso/690011) – ManpowerGroup s.r.o. – Plzeňský kraj · **86** · 🆕
 - [Servisní technik](https://haszno.com/hu/allasok/kulso/690010) – HOFMANN WIZARD s.r.o. – Jihlava · **86** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO](https://haszno.com/hu/allasok/kulso/685267) – SilBi COMPANY s.r.o. – Czechia · remote · **82** · 🆕
@@ -9856,10 +9862,16 @@ Haszno Score: **65**/100
 
 - [Obsluha lakovací linky - lakýrník](https://haszno.com/hu/allasok/kulso/558491) – Horní Benešov · **65**
 
-## HOFMANN WIZARD s.r.o. (232)
+## HOFMANN WIZARD s.r.o. (237)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Manipulant/ka na VZV, až 40 000 Kč, bez nočních a víkendů](https://haszno.com/hu/allasok/kulso/694351) – Rajhrad, Brno - venkov · **84** · 🆕
+- [Přípravář lepení dveří - svoz z centra Brna, vhodné i bez praxe](https://haszno.com/hu/allasok/kulso/694350) – Brno · **84** · 🆕
+- [Hlavní mechanik/čka textilních strojů, 1 směna, 13. mzda](https://haszno.com/hu/allasok/kulso/694349) – Brno · **82** · 🆕
+- [Stavbyvedoucí (M/Ž) - až 120 000 Kč, bonusy za dokončenou stavbu](https://haszno.com/hu/allasok/kulso/694348) – Jihomoravský kraj · **84** · 🆕
+- [Nástrojář/ka, 1 směna, až 50 000, ubytování](https://haszno.com/hu/allasok/kulso/694347) – Vyškov · **84** · 🆕
+- [️Projektant-statik ve stavebnictví \| náb. příspěvek 30 000 Kč](https://haszno.com/hu/allasok/kulso/694346) – Brno · **84** · 🆕
 - [Servisní technik](https://haszno.com/hu/allasok/kulso/690010) – Jihlava · **86** · 🆕
 - [ZKUŠEBNÍ TECHNIK / COP TECHNIK (m/ž)](https://haszno.com/hu/allasok/kulso/653470) – Stará Boleslav, Brandýs nad Labem-Stará Boleslav · **84**
 - [CNC brusič](https://haszno.com/hu/allasok/kulso/653469) – Velké Meziříčí · **84**
@@ -9894,7 +9906,6 @@ Haszno Score: **78**/100
 - [Skladník - Řidič VZV (M/Ž)](https://haszno.com/hu/allasok/kulso/547094) – Mladá Boleslav · **68**
 - [Obchodní manažer / Manažer klíčových zákazníků (m/ž)](https://haszno.com/hu/allasok/kulso/547093) – Česká Lípa · **70**
 - [Montážní dělník/dělnice](https://haszno.com/hu/allasok/kulso/547092) – Vysoké Mýto · **73**
-- [Stavbyvedoucí (M/Ž) - až 120 000 Kč, bonusy za dokončenou stavbu](https://haszno.com/hu/allasok/kulso/547091) – Jihomoravský kraj · **75**
 - [Strojírenský dělník](https://haszno.com/hu/allasok/kulso/547090) – Olomoucký kraj · **75**
 - [Autoelektrikář/ka mzda od 220 Kč/ hod](https://haszno.com/hu/allasok/kulso/547089) – Vysoké Mýto · **73**
 - [Kontrolor/ka kvality \| až 43 000 Kč mzda \| až 28 volných dní](https://haszno.com/hu/allasok/kulso/547088) – Novosedly, Břeclav - Novosedly · **75**
@@ -10625,54 +10636,3 @@ Haszno Score: **49**/100
 Haszno Score: **61**/100
 
 - [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563352) – Praha · **61**
-
-## IDOP + MIDOM s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [B2B obchodník pro Serviqo – software pro servisní firmy a vývoj na míru](https://haszno.com/hu/allasok/kulso/544139) – Praha · **72**
-
-## IDS - Inženýrské a dopravní stavby Olomouc a.s. (2)
-
-Haszno Score: **68**/100
-
-- [Svářeči](https://haszno.com/hu/allasok/kulso/561720) – Olomouc · **71**
-- [Tesaři](https://haszno.com/hu/allasok/kulso/561001) – Olomouc · **65**
-
-## IDSC, spol. s r.o. (1)
-
-Haszno Score: **63**/100
-
-- [Ruční montážník kosmetických komponentů (M/Ž) - domácí práce](https://haszno.com/hu/allasok/kulso/558805) – Mladá Vožice · **63**
-
-## IdStory (1)
-
-Haszno Score: **59**/100
-
-- [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **59**
-
-## IF FACILITY a.s. (3)
-
-Haszno Score: **66**/100
-
-- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/563171) – Praha · **65**
-- [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/562141) – Bruntál · **65**
-- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/561093) – Praha · **68**
-
-## IFE-CR,a.s. (1)
-
-Haszno Score: **64**/100
-
-- [Operátor ve výrobě (m/ž)](https://haszno.com/hu/allasok/kulso/564749) – Modřice · **64**
-
-## IGKIM STAV s.r.o. (1)
-
-Haszno Score: **54**/100
-
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/561203) – Czechia · **54**
-
-## Igor Rjabov (1)
-
-Haszno Score: **60**/100
-
-- [kuchař/kuchařka - specialista na autentickou mexickou kuchyni](https://haszno.com/hu/allasok/kulso/558896) – Turnov · **60**

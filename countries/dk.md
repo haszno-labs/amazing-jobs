@@ -1,12 +1,8 @@
 # Denmark – Dánia
 
-15 open jobs · 13 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+15 open jobs · 13 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Strategic Account Executive, Life Science](https://haszno.com/hu/allasok/kulso/679343) – Databricks – Denmark · remote · **80** · 🆕
 
 ## Columbus (1)
 
@@ -24,7 +20,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Strategic Account Executive, Life Science](https://haszno.com/hu/allasok/kulso/679343) – Denmark · remote · **80** · 🆕
+- [Strategic Account Executive, Life Science](https://haszno.com/hu/allasok/kulso/679343) – Denmark · remote · **80**
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/405795) – Denmark · remote · **70**
 
 ## Deloitte (1)

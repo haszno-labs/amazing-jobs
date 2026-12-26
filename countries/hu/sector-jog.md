@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-63 open jobs · 55 companies · Haszno Score 76/100
+64 open jobs · 56 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -274,6 +274,12 @@ Haszno Score: **69**/100
 Haszno Score: **67**/100
 
 - [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **67**
+
+## SunTech (1)
+
+Haszno Score: **77**/100
+
+- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/694399) – Budapest · remote · **77**
 
 ## Swiss Automotive Group AG (1)
 

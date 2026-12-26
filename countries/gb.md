@@ -507,8 +507,8 @@ Haszno Score: **87**/100
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/554255) – Bognor Regis · **86**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/554254) – Hove Edge · **86**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/549110) – Eastleigh · **86**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/544282) – Haywards Heath · **88**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/544281) – Hedge End · **88**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/544282) – Haywards Heath · **86**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/544281) – Hedge End · **86**
 - [Care Assistant - Waking Nights](https://haszno.com/hu/allasok/kulso/541703) – Basingstoke · **88**
 - [Care Coordinator](https://haszno.com/hu/allasok/kulso/541702) – Didcot · **88**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/541701) – Horsham · **88**
@@ -2063,9 +2063,9 @@ Haszno Score: **85**/100
 
 ## Corriculo Ltd (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Senior External Relations &amp; Funding Manager, Stakeholder Engagement, Research Policy, European Lands](https://haszno.com/hu/allasok/kulso/544278) – Oxford · **79**
+- [Senior External Relations &amp; Funding Manager, Stakeholder Engagement, Research Policy, European Lands](https://haszno.com/hu/allasok/kulso/544278) – Oxford · **77**
 
 ## Corrigan Bentley (2)
 
@@ -2620,8 +2620,8 @@ Haszno Score: **74**/100
 - [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549306) – Edinburgh · **71**
 - [Business Risk Thematic Reviews Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/549305) – Manchester · **71**
 - [Associate Director, IRO Trading - ANZ](https://haszno.com/hu/allasok/kulso/549112) – London · **69**
-- [AI Engineer - Hedgefund - Huxley](https://haszno.com/hu/allasok/kulso/544283) – London · **71**
-- [Production Support Engineer - Huxley](https://haszno.com/hu/allasok/kulso/544280) – London · **73**
+- [AI Engineer - Hedgefund - Huxley](https://haszno.com/hu/allasok/kulso/544283) – London · **69**
+- [Production Support Engineer - Huxley](https://haszno.com/hu/allasok/kulso/544280) – London · **71**
 - [Sanctions Project Manager - Vice President - SMBC](https://haszno.com/hu/allasok/kulso/543392) – London · **69**
 - [Sales and Billings Manager - Temp-perm](https://haszno.com/hu/allasok/kulso/543391) – Northampton · **73**
 - [Senior AI Engineer, Vice President - Citi](https://haszno.com/hu/allasok/kulso/543390) – London · **69**
@@ -4347,9 +4347,9 @@ Haszno Score: **79**/100
 
 ## Iron Mountain (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Customer Success Executive](https://haszno.com/hu/allasok/kulso/657562) – United Kingdom · **73**
+- [Customer Success Executive](https://haszno.com/hu/allasok/kulso/657562) – United Kingdom · **75**
 
 ## Isca Recruitment Ltd (1)
 
@@ -6735,11 +6735,11 @@ Haszno Score: **65**/100
 
 ## Pro-Finance (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Budgeting and Reporting Transformation Lead](https://haszno.com/hu/allasok/kulso/544276) – Reading · **78**
-- [R2R and Balance Sheet Transformation Lead](https://haszno.com/hu/allasok/kulso/544275) – Reading · **78**
-- [P2P Transformation Lead](https://haszno.com/hu/allasok/kulso/544274) – Reading · **78**
+- [Budgeting and Reporting Transformation Lead](https://haszno.com/hu/allasok/kulso/544276) – Reading · **76**
+- [R2R and Balance Sheet Transformation Lead](https://haszno.com/hu/allasok/kulso/544275) – Reading · **76**
+- [P2P Transformation Lead](https://haszno.com/hu/allasok/kulso/544274) – Reading · **76**
 
 ## Proactive Appointments (2)
 
@@ -7242,7 +7242,7 @@ Haszno Score: **82**/100
 - [Employment Advisor](https://haszno.com/hu/allasok/kulso/544290) – London · **80**
 - [Mental Health Career Coach](https://haszno.com/hu/allasok/kulso/544289) – Uxbridge · **80**
 - [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544284) – Uxbridge · **82**
-- [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544277) – London · **84**
+- [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544277) – London · **82**
 - [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/541691) – Uxbridge · **84**
 - [Business Development Executive – Charity Sector](https://haszno.com/hu/allasok/kulso/541689) – Uxbridge · **82**
 

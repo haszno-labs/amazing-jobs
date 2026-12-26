@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-131 open jobs · 84 companies · Haszno Score 74/100 · 🆕 22 new in 24 h
+131 open jobs · 84 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Sr Lead Software Engineer - (10+yrs - Ruby on Rails, Java, GO or Python expertis](https://haszno.com/hu/allasok/kulso/689698) – Coupa Software, Inc. – Mexico · **81** · 🆕
 - [Líder de Business Intelligence](https://haszno.com/hu/allasok/kulso/689731) – Ituran – Mexico · **70** · 🆕
@@ -26,8 +26,6 @@
 - [Education &amp; Training - Technical &amp; Clinical Training](https://haszno.com/hu/allasok/kulso/675639) – Elekta – Mexico · **73** · 🆕
 - [Marketplaces Assistant](https://haszno.com/hu/allasok/kulso/675651) – Zulay Kitchen – Mexico · **70** · 🆕
 - [Ingeniero/a de datos AWS - Remoto](https://haszno.com/hu/allasok/kulso/675652) – SOL SER SISTEM – Mexico · **70** · 🆕
-- [Senior SecOps Engineer](https://haszno.com/hu/allasok/kulso/679572) – Tala – Mexico · remote · **80** · 🆕
-- [Lead Product Analyst](https://haszno.com/hu/allasok/kulso/679573) – Tala – Mexico · remote · **80** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -471,8 +469,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Lead Product Analyst](https://haszno.com/hu/allasok/kulso/679573) – Mexico · remote · **80** · 🆕
-- [Senior SecOps Engineer](https://haszno.com/hu/allasok/kulso/679572) – Mexico · remote · **80** · 🆕
+- [Lead Product Analyst](https://haszno.com/hu/allasok/kulso/679573) – Mexico · remote · **80**
+- [Senior SecOps Engineer](https://haszno.com/hu/allasok/kulso/679572) – Mexico · remote · **80**
 
 ## Tech9 (1)
 

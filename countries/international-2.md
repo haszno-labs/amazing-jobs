@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,314 open jobs · 1,658 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
+5,312 open jobs · 1,658 companies · Haszno Score 73/100 · 🆕 57 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,7 +21,7 @@ Haszno Score: **73**/100
 - [Senior Marine Cargo and Draft Surveyor](https://haszno.com/hu/allasok/kulso/601682) – remote · **81**
 - [Professional Photographer – Sony A1 II or a7R VI (Remote, Project-Based)](https://haszno.com/hu/allasok/kulso/595847) – remote · **81**
 - [Backend Engineer](https://haszno.com/hu/allasok/kulso/519874) – remote · **76**
-- [Medical Writer (Pharmaceutical)](https://haszno.com/hu/allasok/kulso/519869) – remote · **81**
+- [Medical Writer (Pharmaceutical)](https://haszno.com/hu/allasok/kulso/519869) – remote · **79**
 - [Audit and Controls Reviewer](https://haszno.com/hu/allasok/kulso/513823) – remote · **71**
 - [Cleared Recruiter](https://haszno.com/hu/allasok/kulso/513820) – remote · **76**
 - [Mechanical CAD Design Expert](https://haszno.com/hu/allasok/kulso/510777) – remote · **79**
@@ -334,7 +334,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Remote Sales Champion \| U.S. backyard offices \| Full-time outside the U.S.](https://haszno.com/hu/allasok/kulso/664532) – remote · **73**
+- [Remote Deal Maker \| U.S. backyard-office sales \| Full-time outside the U.S.](https://haszno.com/hu/allasok/kulso/664532) – remote · **73**
 - [Director of Marketing, Europe, the Middle East and Africa](https://haszno.com/hu/allasok/kulso/628162) – Remote, EMEA · **79**
 - [Enterprise Account Executive, Public Sector (EU)](https://haszno.com/hu/allasok/kulso/334893) – remote · **76**
 - [RVP of Sales - UK/EU](https://haszno.com/hu/allasok/kulso/2127) – remote · **70**
@@ -1354,9 +1354,9 @@ Haszno Score: **78**/100
 
 ## PandaDoc (3)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
-- [Account Manager, Small Business](https://haszno.com/hu/allasok/kulso/385550) – remote · **71**
+- [Account Manager, Small Business](https://haszno.com/hu/allasok/kulso/385550) – remote · **66**
 - [Principal Product Manager, Document Domain](https://haszno.com/hu/allasok/kulso/243464) – remote · **64**
 - [Principal Product Manager, Document Domain](https://haszno.com/hu/allasok/kulso/185241) – remote · **64**
 
@@ -1393,7 +1393,7 @@ Haszno Score: **77**/100
 
 ## Parexel (23)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Associate Site Payment Lead/SPL - WRITTEN FRENCH FLUENCY](https://haszno.com/hu/allasok/kulso/675758) – Hungary, Poland, Serbia · remote · **85** · 🆕
 - [Site Payment Lead - Clinical Research](https://haszno.com/hu/allasok/kulso/622537) – Hungary, Poland, Serbia · remote · **85**
@@ -1402,7 +1402,7 @@ Haszno Score: **81**/100
 - [Site Activation Leader](https://haszno.com/hu/allasok/kulso/525838) – remote · **85**
 - [Regulatory Affairs Consultant - Regulatory Compliance (Home based)](https://haszno.com/hu/allasok/kulso/525782) – remote · **85**
 - [Senior Statistical Programmer (SAS Programmer) - FSP\: Poland, Romania, Hungary o](https://haszno.com/hu/allasok/kulso/483717) – remote · **78**
-- [Site Contract Lead / Senior SCL - Clinical Research](https://haszno.com/hu/allasok/kulso/483584) – remote · **81**
+- [Site Contract Lead / Senior SCL - Clinical Research](https://haszno.com/hu/allasok/kulso/483584) – remote · **76**
 - [Site Payment Lead - Clinical](https://haszno.com/hu/allasok/kulso/479997) – Hungary, Poland, Serbia · remote · **83**
 - [Senior Regulatory Affairs Associate - Safety Labelling](https://haszno.com/hu/allasok/kulso/444072) – remote · **83**
 - [Senior Clinical Research Associate - Sponsor Dedicated - Oncology Experience Nee](https://haszno.com/hu/allasok/kulso/442812) – remote · **74**
@@ -1489,11 +1489,11 @@ Haszno Score: **79**/100
 
 ## Percona (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Product Manager, PMM (Product &amp; Go-to-Market)](https://haszno.com/hu/allasok/kulso/635815) – remote · **83**
-- [Agile Facilitator](https://haszno.com/hu/allasok/kulso/399297) – remote · **76**
-- [Product Manager - Percona Monitoring and Management](https://haszno.com/hu/allasok/kulso/55) – remote · **67**
+- [Product Manager, PMM (Product &amp; Go-to-Market)](https://haszno.com/hu/allasok/kulso/635815) – remote · **81**
+- [Agile Facilitator](https://haszno.com/hu/allasok/kulso/399297) – remote · **74**
+- [Product Manager - Percona Monitoring and Management](https://haszno.com/hu/allasok/kulso/55) – remote · **65**
 
 ## PERFEKTMONT, a. s. (2)
 
@@ -1531,7 +1531,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Senior PR-Berater\:in Greentech &amp; Sustainability (m/w/d)](https://haszno.com/hu/allasok/kulso/675762) – remote · **80** · 🆕
+- [Senior PR-Berater\:in Greentech &amp; Sustainability (m/w/d)](https://haszno.com/hu/allasok/kulso/675762) – remote · **80**
 - [PR- und Kommunikations-Berater\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/632122) – remote · **80**
 
 ## Picarro (1)
@@ -2325,7 +2325,7 @@ Haszno Score: **80**/100
 - [Customer Onboarding Specialist (EU - Spanish/Italian speaker)](https://haszno.com/hu/allasok/kulso/611608) – remote · **83**
 - [Account Executive (EU)](https://haszno.com/hu/allasok/kulso/444223) – remote · **78**
 - [Business Development Representative (EU)](https://haszno.com/hu/allasok/kulso/444132) – remote · **80**
-- [Account Manager (German Speaker)](https://haszno.com/hu/allasok/kulso/406645) – remote · **79**
+- [Account Manager (German Speaker)](https://haszno.com/hu/allasok/kulso/406645) – remote · **76**
 - [Sales Development Representative (EU)](https://haszno.com/hu/allasok/kulso/368746) – remote · **80**
 - [Account Manager (EU)](https://haszno.com/hu/allasok/kulso/368738) – remote · **76**
 - [Customer Onboarding Specialist - EMEA](https://haszno.com/hu/allasok/kulso/2364) – remote · **74**
@@ -2637,9 +2637,9 @@ Haszno Score: **66**/100
 
 ## SafetyWing (1)
 
-Haszno Score: **70**/100
+Haszno Score: **74**/100
 
-- [Product Designer - January 2027](https://haszno.com/hu/allasok/kulso/684429) – Remote (worldwide) · **70** · 🆕
+- [Product Designer - January 2027](https://haszno.com/hu/allasok/kulso/694589) – remote · **74** · 🆕
 
 ## SalesCaptain (1)
 
@@ -2786,7 +2786,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/689843) – Remote (worldwide) · **75** · 🆕
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/694508) – remote · **76** · 🆕
 - [Head of Sales](https://haszno.com/hu/allasok/kulso/688967) – remote · **80** · 🆕
 - [Data analyst](https://haszno.com/hu/allasok/kulso/685836) – remote · **76** · 🆕
 - [Financial Business Partner](https://haszno.com/hu/allasok/kulso/675759) – remote · **80** · 🆕
@@ -5004,9 +5004,9 @@ Haszno Score: **76**/100
 
 ## vHive (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Operations AI Specialist](https://haszno.com/hu/allasok/kulso/538192) – remote · **76**
+- [Operations AI Specialist](https://haszno.com/hu/allasok/kulso/538192) – remote · **71**
 
 ## ViaBill (2)
 
@@ -5306,7 +5306,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [English to Belarusian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/679224) – remote · **77** · 🆕
+- [English to Belarusian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/679224) – remote · **77**
 - [English to Bosnian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/650390) – remote · **81**
 - [Finnish Tech Linguistic Tester](https://haszno.com/hu/allasok/kulso/602030) – remote · **83**
 - [English to German (Switzerland) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/522756) – remote · **81**

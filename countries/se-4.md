@@ -1,10 +1,32 @@
 # Sweden – Svédország
 
-11,031 open jobs · 2,469 companies · Haszno Score 74/100 · 🆕 95 new in 24 h
+11,045 open jobs · 2,473 companies · Haszno Score 74/100 · 🆕 91 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
+
+## Svea kbt AB (4)
+
+Haszno Score: **80**/100
+
+- [Psykiatriker till privat psykologmottagning i Stockholm](https://haszno.com/hu/allasok/kulso/673043) – Stockholm · **80**
+- [Leg psykolog till privat psykologföretag i Luleå](https://haszno.com/hu/allasok/kulso/673042) – Luleå · **80**
+- [Leg. Psykolog till Svea KBT Umeå](https://haszno.com/hu/allasok/kulso/673041) – Umeå · **80**
+- [Leg psykolog till privat psykologföretag i Stockholm](https://haszno.com/hu/allasok/kulso/673039) – Stockholm · **80**
+
+## Svea Prefab AB (1)
+
+Haszno Score: **64**/100
+
+- [Vi söker en erfaren betongare inom prefab (stål och betong) Hela Sverige](https://haszno.com/hu/allasok/kulso/593843) – Sweden · **64**
+
+## Sveafastigheter Services AB (2)
+
+Haszno Score: **75**/100
+
+- [Fastighetstekniker](https://haszno.com/hu/allasok/kulso/580554) – Haninge · **75**
+- [Fastighetstekniker](https://haszno.com/hu/allasok/kulso/577981) – Östersund · **75**
 
 ## Sveaskog Förvaltnings Aktiebolag (1)
 
@@ -1036,11 +1058,12 @@ Haszno Score: **64**/100
 
 - [Heltid till e-butikslager](https://haszno.com/hu/allasok/kulso/575473) – Sigtuna · **64**
 
-## Timrå Skog AB (1)
+## Timrå Skog AB (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Skogsplantering](https://haszno.com/hu/allasok/kulso/690964) – Sundsvall · **73** · 🆕
+- [Skogsröjning säsong 2027](https://haszno.com/hu/allasok/kulso/694367) – Ånge · **76** · 🆕
+- [Skogsplantering](https://haszno.com/hu/allasok/kulso/690964) – Sundsvall · **76** · 🆕
 
 ## Tinas Konståkningsshop AB (1)
 
@@ -2505,6 +2528,12 @@ Haszno Score: **79**/100
 - [Anläggningsingenjör till Vattenfall Vattenkraft](https://haszno.com/hu/allasok/kulso/541712) – Sundsvall · **75**
 - [Anläggningsingenjör till Vattenfall Vattenkraft](https://haszno.com/hu/allasok/kulso/541680) – Sollefteå · **75**
 - [Ingenjör inom process- och säkerhetsanalys - Forsmarks Kraftgrupp](https://haszno.com/hu/allasok/kulso/541677) – Östhammar · **75**
+
+## Vau de ville Aktiebolag (1)
+
+Haszno Score: **65**/100
+
+- [Kock](https://haszno.com/hu/allasok/kulso/694354) – Stockholm · **65** · 🆕
 
 ## Växa Sverige Ekonomisk förening (7)
 

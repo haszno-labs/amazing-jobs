@@ -1,10 +1,61 @@
 # Czechia – Csehország
 
-7,610 open jobs · 4,443 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+7,616 open jobs · 4,443 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## IDOP + MIDOM s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [B2B obchodník pro Serviqo – software pro servisní firmy a vývoj na míru](https://haszno.com/hu/allasok/kulso/544139) – Praha · **72**
+
+## IDS - Inženýrské a dopravní stavby Olomouc a.s. (2)
+
+Haszno Score: **68**/100
+
+- [Svářeči](https://haszno.com/hu/allasok/kulso/561720) – Olomouc · **71**
+- [Tesaři](https://haszno.com/hu/allasok/kulso/561001) – Olomouc · **65**
+
+## IDSC, spol. s r.o. (1)
+
+Haszno Score: **63**/100
+
+- [Ruční montážník kosmetických komponentů (M/Ž) - domácí práce](https://haszno.com/hu/allasok/kulso/558805) – Mladá Vožice · **63**
+
+## IdStory (1)
+
+Haszno Score: **59**/100
+
+- [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **59**
+
+## IF FACILITY a.s. (3)
+
+Haszno Score: **66**/100
+
+- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/563171) – Praha · **65**
+- [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/562141) – Bruntál · **65**
+- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/561093) – Praha · **68**
+
+## IFE-CR,a.s. (1)
+
+Haszno Score: **64**/100
+
+- [Operátor ve výrobě (m/ž)](https://haszno.com/hu/allasok/kulso/564749) – Modřice · **64**
+
+## IGKIM STAV s.r.o. (1)
+
+Haszno Score: **54**/100
+
+- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/561203) – Czechia · **54**
+
+## Igor Rjabov (1)
+
+Haszno Score: **60**/100
+
+- [kuchař/kuchařka - specialista na autentickou mexickou kuchyni](https://haszno.com/hu/allasok/kulso/558896) – Turnov · **60**
 
 ## Ihro Transport &amp; Logistik s.r.o. (2)
 
@@ -4354,10 +4405,11 @@ Haszno Score: **58**/100
 
 - [kuchaři (m+ž)](https://haszno.com/hu/allasok/kulso/564039) – Dobřichovice · **58**
 
-## ManpowerGroup s.r.o. (320)
+## ManpowerGroup s.r.o. (321)
 
 Haszno Score: **78**/100
 
+- [HR Generalist/Mzdová účetní](https://haszno.com/hu/allasok/kulso/694352) – Pardubický kraj · **82**
 - [Technolog se zaměřením na programování \| Plzeň](https://haszno.com/hu/allasok/kulso/690011) – Plzeňský kraj · **86** · 🆕
 - [EHS Specialista](https://haszno.com/hu/allasok/kulso/650897) – Kraj Vysočina · **84**
 - [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/650896) – Plzeňský kraj · **82**
@@ -10333,58 +10385,3 @@ Haszno Score: **68**/100
 Haszno Score: **72**/100
 
 - [Sytem IT Admin (Junior / Medior)](https://haszno.com/hu/allasok/kulso/543275) – Praha · **72**
-
-## RCK s.r.o. (1)
-
-Haszno Score: **57**/100
-
-- [Zedník (m/ž)](https://haszno.com/hu/allasok/kulso/559529) – Czechia · **57**
-
-## REAGA s.r.o. (1)
-
-Haszno Score: **61**/100
-
-- [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/564691) – Benešov · **61**
-
-## Real Este CZ s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Účetní všeobecný m/ž](https://haszno.com/hu/allasok/kulso/558498) – Moravský Krumlov · **65**
-
-## REAL EXPERT BAUSERVIS s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Stavební údržbář/údržbářka budov a inženýrských děl](https://haszno.com/hu/allasok/kulso/558528) – Ostrava · **65**
-
-## Reas.cz (1)
-
-Haszno Score: **60**/100
-
-- [Account Manager pro Reas.cz](https://haszno.com/hu/allasok/kulso/544879) – Praha · **60**
-
-## Rebiere s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [svářeč](https://haszno.com/hu/allasok/kulso/560182) – Domažlice · **62**
-
-## ReCap Trade a.s. (1)
-
-Haszno Score: **67**/100
-
-- [obsluha čerpací stanice - práce na pokladně](https://haszno.com/hu/allasok/kulso/561030) – Bystřice pod Hostýnem · **67**
-
-## RecoilMax s.r.o. (2)
-
-Haszno Score: **64**/100
-
-- [Brusiči CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/564655) – Jihlava · **61**
-- [Řidič - výrobní pracovník ( m/ž )](https://haszno.com/hu/allasok/kulso/563443) – Jihlava · **67**
-
-## RECOSATRESTAV s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/562018) – Praha · **62**

@@ -1,10 +1,10 @@
 # France – Franciaország
 
-686 open jobs · 81 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
+686 open jobs · 81 companies · Haszno Score 74/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – Sopra Steria – France · **67** · 🆕
 - [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – Sopra Steria – France · **77** · 🆕
@@ -29,7 +29,6 @@
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – Samsara – France · **77** · 🆕
 - [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – BJAK – France · remote · **78** · 🆕
 - [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – Hubency – France · **60** · 🆕
-- [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – Welo Global – France · remote · **81** · 🆕
 
 ## Accenture France (1)
 
@@ -1100,7 +1099,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **74**/100
 
-- [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – France · remote · **81** · 🆕
+- [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – France · remote · **81**
 - [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – France · remote · **63**
 - [MSR Project - French (France) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508433) – France · remote · **79**
 

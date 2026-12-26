@@ -1,11 +1,12 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-296 open jobs · 205 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+297 open jobs · 206 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Howmet Aerospace – Székesfehérvár · **71** · 🆕
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687525) – Varosi Ingatlaniroda Kft. – Budapest · **78** · 🆕
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/687560) – Shell Hungary Kereskedelmi Zrt. – Gyöngyös · **85** · 🆕
 - [Kötészeti munkatárs](https://haszno.com/hu/allasok/kulso/687561) – Reactor Kereskedelmi és Szolgáltató Kft. – Hungary · **73** · 🆕
@@ -555,6 +556,12 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/687673) – Békéscsaba · **75** · 🆕
+
+## Howmet Aerospace (1)
+
+Haszno Score: **71**/100
+
+- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **71** · 🆕
 
 ## Humán Centrum Kft. (3)
 

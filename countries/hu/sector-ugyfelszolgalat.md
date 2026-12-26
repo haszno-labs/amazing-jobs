@@ -201,6 +201,12 @@ Haszno Score: **67**/100
 
 - [Customer Support Representative (French Speaker)](https://haszno.com/hu/allasok/kulso/268364) – Budapest · **67**
 
+## EPTA GROUP (1)
+
+Haszno Score: **76**/100
+
+- [Danish Speaking Customer Service &amp; Administration Specialist](https://haszno.com/hu/allasok/kulso/694401) – Budapest · **76**
+
 ## Erd és Tersege Vizikozmu Kft. (1)
 
 Haszno Score: **78**/100
@@ -225,12 +231,6 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Customer Service Representative](https://haszno.com/hu/allasok/kulso/316094) – Gyál · **75**
-
-## Formlabs (1)
-
-Haszno Score: **79**/100
-
-- [Technical Community Manager](https://haszno.com/hu/allasok/kulso/191165) – Budapest, Hungary · **79**
 
 ## Földi Nikolett EV (1)
 

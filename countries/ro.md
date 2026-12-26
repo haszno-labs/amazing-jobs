@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,952 open jobs · 522 companies · Haszno Score 72/100 · 🆕 41 new in 24 h
+1,952 open jobs · 522 companies · Haszno Score 72/100 · 🆕 40 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
 
 - [Psihologi Clinicieni](https://haszno.com/hu/allasok/kulso/683060) – ID INTELLIGENCE SRL – București · **78** · 🆕
 - [BI &amp; DWH Architect](https://haszno.com/hu/allasok/kulso/683061) – NEW BUSINESS DIMENSIONS S.R.L. – București · **76** · 🆕
@@ -46,7 +46,6 @@
 - [Pre-Sales Engineer Romania](https://haszno.com/hu/allasok/kulso/679329) – Ajax Systems – Romania · remote · **82** · 🆕
 - [Manager Achiziții – limba maghiară](https://haszno.com/hu/allasok/kulso/680711) – ERGO HUMAN RESOURCES SRL – Cluj-Napoca · **72** · 🆕
 - [Software Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/679334) – Masabi – Romania · remote · **76** · 🆕
-- … 1 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -4469,7 +4468,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [English to Romanian Automotive Linguist](https://haszno.com/hu/allasok/kulso/679342) – Romania · remote · **81** · 🆕
+- [English to Romanian Automotive Linguist](https://haszno.com/hu/allasok/kulso/679342) – Romania · remote · **81**
 
 ## Wipro (59)
 

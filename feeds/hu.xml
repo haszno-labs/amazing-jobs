@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T09:11:44.934Z</updated>
+  <updated>2026-12-26T10:34:20.610Z</updated>
+  <entry>
+    <title>Gépjárműszerelő – Howmet Aerospace</title>
+    <id>https://haszno.com/hu/allasok/kulso/694406</id>
+    <link href="https://haszno.com/hu/allasok/kulso/694406"/>
+    <published>2026-12-26T10:21:28.321Z</published>
+    <updated>2026-12-26T10:21:28.321Z</updated>
+    <summary>Székesfehérvár · Haszno Score 71/100</summary>
+  </entry>
   <entry>
     <title>Business Architect SAP Business Technology Platform (BTP) (m/f/d) – x1F</title>
     <id>https://haszno.com/hu/allasok/kulso/693671</id>
@@ -397,13 +405,5 @@
     <published>2026-12-25T16:05:08.000Z</published>
     <updated>2026-12-25T16:05:08.000Z</updated>
     <summary>Recruitment · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Árufeltöltő diákmunka – Pannon Work Iskolaszövetkezet</title>
-    <id>https://haszno.com/hu/allasok/kulso/678580</id>
-    <link href="https://haszno.com/hu/allasok/kulso/678580"/>
-    <published>2026-12-25T15:25:04.000Z</published>
-    <updated>2026-12-25T15:25:04.000Z</updated>
-    <summary>Székesfehérvár · Haszno Score 85/100</summary>
   </entry>
 </feed>

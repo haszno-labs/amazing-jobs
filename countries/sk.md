@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,207 open jobs · 3,543 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+10,210 open jobs · 3,543 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,393)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,391)
 
 ## By city – Települések szerint
 
@@ -13,7 +13,7 @@
 |---|--:|--:|
 | [Bratislava](sk/city-bratislava.md) | 2,399 | 3 |
 | [Košice](sk/city-kosice.md) | 513 |  |
-| [Nitra](sk/city-nitra.md) | 353 |  |
+| [Nitra](sk/city-nitra.md) | 353 | 1 |
 | [Trnava](sk/city-trnava.md) | 271 |  |
 | [Žilina](sk/city-zilina.md) | 254 |  |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 182 | 1 |
@@ -46,11 +46,11 @@
 | [Topoľčany](sk/city-topolcany.md) | 55 |  |
 | [Šaca](sk/city-saca.md) | 54 |  |
 | [Galanta](sk/city-galanta.md) | 47 |  |
+| [Kechnec](sk/city-kechnec.md) | 47 | 1 |
 | [Pezinok](sk/city-pezinok.md) | 47 |  |
-| [Kechnec](sk/city-kechnec.md) | 46 |  |
 | [Spišská Nová Ves](sk/city-spisska-nova-ves.md) | 45 |  |
 | [Ružomberok](sk/city-ruzomberok.md) | 44 |  |
-| [Senica](sk/city-senica.md) | 43 |  |
+| [Senica](sk/city-senica.md) | 43 | 1 |
 | [Valaliky](sk/city-valaliky.md) | 42 |  |
 | [Hlohovec](sk/city-hlohovec.md) | 41 |  |
 | [Komárno](sk/city-komarno.md) | 41 |  |
@@ -100,23 +100,24 @@
 | [Kežmarok](sk/city-kezmarok.md) | 17 |  |
 | [Brezno](sk/city-brezno.md) | 15 |  |
 | [Čadca](sk/city-cadca.md) | 15 |  |
+| [Sládkovičovo](sk/city-sladkovicovo.md) | 15 | 1 |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,667 | 1 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 373 | 4 |
+| [Other places – Többi település](sk/city-other.md) | 1,654 | 2 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 373 | 3 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 355 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,507 | 4 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,508 | 5 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,048 | 3 |
-| [Marketing](sk/sector-marketing.md) | 842 | 1 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 709 | 2 |
+| [Marketing](sk/sector-marketing.md) | 843 | 1 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 709 | 3 |
 | [IT](sk/sector-it.md) | 522 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 522 | 1 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 464 |  |
-| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 457 |  |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 464 | 1 |
+| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 458 | 1 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 280 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 236 | 1 |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 140 |  |
@@ -131,8 +132,13 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Sales Development Engineer](https://haszno.com/hu/allasok/kulso/694345) – Lugera &amp; Maklér spol.s r.o. – Nitra · **76** · 🆕
+- [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – VAILLANT GROUP Heat Pump Production s.r.o. – Senica · **84** · 🆕
+- [Nový rok, nový začiatok v automotive! Hľadáme operátora/ku výroby do Záborského.](https://haszno.com/hu/allasok/kulso/694343) – INDEX NOSLUŠ s.r.o. – Záborské · **82** · 🆕
+- [Naštartuj kariéru pri moderných strojoch\: Junior mechanik/čka v Kechneci.](https://haszno.com/hu/allasok/kulso/694342) – INDEX NOSLUŠ s.r.o. – Kechnec · **82** · 🆕
+- [Práca v stabilnej spoločnosti v Sládkovičove - operátor výroby (M/Ž). Priemerná mzda 1600 - 1800€!](https://haszno.com/hu/allasok/kulso/694341) – INDEX NOSLUŠ s.r.o. – Sládkovičovo · **80** · 🆕
 - [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/685265) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [Dentálna hygienička / dentálny hygienik](https://haszno.com/hu/allasok/kulso/683025) – DENTAKRA s.r.o. – Jabloňová 4909/2, Poprad-Veľká · **82** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO](https://haszno.com/hu/allasok/kulso/683024) – SilBi COMPANY s.r.o. – Slovakia · remote · **82** · 🆕
@@ -146,4 +152,3 @@
 - [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Grow2FIT – Slovakia · remote · **72** · 🆕
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
 - [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – KONE – Bratislava · **80** · 🆕
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Welo Global – Slovakia · remote · **83** · 🆕
