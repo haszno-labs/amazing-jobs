@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-551 open jobs · 344 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+546 open jobs · 340 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -375,12 +375,11 @@ Haszno Score: **71**/100
 - [Projektgazdálkodási koordinátor](https://haszno.com/hu/allasok/kulso/524146) – Hungary · **73**
 - [Tervezési projektvezető](https://haszno.com/hu/allasok/kulso/507777) – Hungary · **68**
 
-## Cembra Money Bank AG (2)
+## Cembra Money Bank AG (1)
 
-Haszno Score: **69**/100
+Haszno Score: **75**/100
 
 - [Senior Product Manager - all genders](https://haszno.com/hu/allasok/kulso/660520) – Hungary · **75**
-- [Senior FP&amp;A Analyst - all genders](https://haszno.com/hu/allasok/kulso/475864) – Hungary · **63**
 
 ## CEVA Logistics (1)
 
@@ -514,11 +513,11 @@ Haszno Score: **84**/100
 
 ## Diageo (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Analytics Junior Manager](https://haszno.com/hu/allasok/kulso/688926) – Budapest · **76** · 🆕
 - [RGM Manager](https://haszno.com/hu/allasok/kulso/676902) – Budapest · **72**
-- [FP&amp;A Manager (EABL)](https://haszno.com/hu/allasok/kulso/620214) – Budapest · **74**
+- [FP&amp;A Manager (EABL)](https://haszno.com/hu/allasok/kulso/620214) – Budapest · **69**
 
 ## Dome Facility Services Kft. (2)
 
@@ -533,12 +532,6 @@ Haszno Score: **76**/100
 
 - [Planning manager](https://haszno.com/hu/allasok/kulso/459132) – Debrecen · **76**
 - [Teamkoordinátor](https://haszno.com/hu/allasok/kulso/442331) – Debrecen · **76**
-
-## Dr Schmidt Richard Ugyvedi Iroda (1)
-
-Haszno Score: **68**/100
-
-- [Joggyakornoki program](https://haszno.com/hu/allasok/kulso/467400) – Budapest · **68**
 
 ## Dreher Sorgyarak Zrt. (1)
 
@@ -962,10 +955,10 @@ Haszno Score: **86**/100
 
 ## INFUSE (6)
 
-Haszno Score: **38**/100
+Haszno Score: **37**/100
 
-- [Senior Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628160) – Hungary · **37**
-- [Senior Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628159) – Hungary · **37**
+- [Senior Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628160) – Hungary · **34**
+- [Senior Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628159) – Hungary · **34**
 - [Senior Product Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628158) – Hungary · **34**
 - [Senior Product Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628157) – Hungary · **34**
 - [Middle+ Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628155) – Hungary · **44**
@@ -1343,12 +1336,6 @@ Haszno Score: **81**/100
 - [Projektmenedzser](https://haszno.com/hu/allasok/kulso/660469) – Budapest · **83**
 - [Visszaváltó automata szakértő](https://haszno.com/hu/allasok/kulso/332697) – Budapest · **78**
 
-## Mol Gbs Magyarország Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Senior Vevőfolyószámla koordinátor (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/475869) – Budapest · **71**
-
 ## MOL Group (6)
 
 Haszno Score: **78**/100
@@ -1385,12 +1372,6 @@ Haszno Score: **80**/100
 
 - [Upstream projektmenedzser](https://haszno.com/hu/allasok/kulso/640592) – Budapest · **82**
 - [Upstream projekt támogatási szakértő](https://haszno.com/hu/allasok/kulso/610148) – Budapest · **77**
-
-## Mvm Demasz Aramhalozati Kft. (1)
-
-Haszno Score: **63**/100
-
-- [Energiaforgalmi szakértő](https://haszno.com/hu/allasok/kulso/475695) – Hungary · **63**
 
 ## Mvm Egi Zrt. (1)
 
@@ -1448,12 +1429,6 @@ Haszno Score: **81**/100
 Haszno Score: **75**/100
 
 - [Folyamatfejlesztési Specialista](https://haszno.com/hu/allasok/kulso/193045) – Szerencs · **75**
-
-## Netcetera AG (1)
-
-Haszno Score: **60**/100
-
-- [Onboarding Project Manager , Private Pension &amp; Savings](https://haszno.com/hu/allasok/kulso/475793) – Hungary · **60**
 
 ## NielsenIQ (2)
 
@@ -2176,7 +2151,7 @@ Haszno Score: **78**/100
 
 - [Laboratóriumi Vezető](https://haszno.com/hu/allasok/kulso/499267) – Hungary · **78**
 
-## Vois (1)
+## VOIS (1)
 
 Haszno Score: **73**/100
 
@@ -2237,10 +2212,10 @@ Haszno Score: **76**/100
 
 ## Wizz Air (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Ancillary Pricing Manager](https://haszno.com/hu/allasok/kulso/595365) – Budapest · **71**
-- [Contracts Oversight Manager](https://haszno.com/hu/allasok/kulso/587240) – Budapest · **78**
+- [Contracts Oversight Manager](https://haszno.com/hu/allasok/kulso/587240) – Budapest · **73**
 
 ## Wk Hu Kft. (1)
 
@@ -2262,11 +2237,11 @@ Haszno Score: **78**/100
 
 ## Yettel Hungary (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Senior Segment Manager](https://haszno.com/hu/allasok/kulso/657114) – Törökbálint · **78**
 - [Customer Value Management Group Manager](https://haszno.com/hu/allasok/kulso/587241) – Törökbálint · **80**
-- [TV Product Development Manager](https://haszno.com/hu/allasok/kulso/587238) – Törökbálint · **76**
+- [TV Product Development Manager](https://haszno.com/hu/allasok/kulso/587238) – Törökbálint · **71**
 
 ## Zala Cerealia Kft. (1)
 

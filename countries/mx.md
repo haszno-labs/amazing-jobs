@@ -1,11 +1,13 @@
 # Mexico – Mexikó
 
-145 open jobs · 97 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+147 open jobs · 97 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Technical Account Manager (Mexico)](https://haszno.com/hu/allasok/kulso/706493) – Samsara – Mexico · remote · **76** · 🆕
+- [Sales Engineer, SE Desk- Mexico](https://haszno.com/hu/allasok/kulso/706494) – Samsara – Mexico · remote · **80** · 🆕
 - [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/696320) – Samsara – Mexico · remote · **80** · 🆕
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/696321) – Samsara – Mexico · remote · **76** · 🆕
 - [Sr Lead Software Engineer - (10+yrs - Ruby on Rails, Java, GO or Python expertis](https://haszno.com/hu/allasok/kulso/689698) – Coupa Software, Inc. – Mexico · **81** · 🆕
@@ -19,7 +21,6 @@
 - [Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684592) – RAB2B – Mexico · **73** · 🆕
 - [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – ALTEN – Mexico · **75** · 🆕
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/684001) – Samsara – Mexico · remote · **80** · 🆕
-- [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Samsara – Mexico · **77** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -57,9 +58,9 @@ Haszno Score: **72**/100
 
 ## Amgen (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Medical Science Liaison - Obesity and Related Conditions](https://haszno.com/hu/allasok/kulso/525573) – Mexico · **72**
+- [Medical Science Liaison - Obesity and Related Conditions](https://haszno.com/hu/allasok/kulso/525573) – Mexico · **70**
 
 ## Axion (2)
 
@@ -449,15 +450,17 @@ Haszno Score: **63**/100
 
 - [Senior Implementation Engineer](https://haszno.com/hu/allasok/kulso/521269) – Mexico · **63**
 
-## Samsara (7)
+## Samsara (9)
 
 Haszno Score: **76**/100
 
+- [Sales Engineer, SE Desk- Mexico](https://haszno.com/hu/allasok/kulso/706494) – Mexico · remote · **80** · 🆕
+- [Technical Account Manager (Mexico)](https://haszno.com/hu/allasok/kulso/706493) – Mexico · remote · **76** · 🆕
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/696321) – Mexico · remote · **76** · 🆕
 - [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/696320) – Mexico · remote · **80** · 🆕
 - [Collections Analyst I](https://haszno.com/hu/allasok/kulso/688746) – Mexico · remote · **78** · 🆕
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/684001) – Mexico · remote · **80** · 🆕
-- [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Mexico · **77** · 🆕
+- [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Mexico · **77**
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/602945) – Mexico · **72**
 - [Sr. Product Marketing Manager](https://haszno.com/hu/allasok/kulso/491945) – Mexico · remote · **69**
 
@@ -484,9 +487,9 @@ Haszno Score: **70**/100
 
 ## Solenis (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [BOILERMAN](https://haszno.com/hu/allasok/kulso/525644) – Mexico · **70**
+- [BOILERMAN](https://haszno.com/hu/allasok/kulso/525644) – Mexico · **68**
 
 ## Space Dinosaurs (1)
 

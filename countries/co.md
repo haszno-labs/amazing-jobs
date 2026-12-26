@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-75 open jobs · 53 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
+75 open jobs · 53 companies · Haszno Score 71/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Desarrollador Backend Java](https://haszno.com/hu/allasok/kulso/697254) – NTT DATA – Colombia · **77** · 🆕
 - [Buscamos Estudiantes en Áreas de Sistemas, Software para trabajar desde casa //](https://haszno.com/hu/allasok/kulso/697275) – EMTELCO S.A. – Colombia · **73** · 🆕
@@ -13,7 +13,6 @@
 - [SEO Analyst](https://haszno.com/hu/allasok/kulso/697362) – elev8.io – Colombia · **75** · 🆕
 - [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – SnappyCX – Colombia · **70** · 🆕
 - [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – RAB2B – Colombia · **73** · 🆕
-- [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – TaskUs – Colombia · **70** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -297,7 +296,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – Colombia · **70** · 🆕
+- [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – Colombia · **70**
 
 ## TeamTalent (1)
 

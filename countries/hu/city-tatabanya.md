@@ -1,6 +1,6 @@
 # Tatabánya · Hungary – Magyarország
 
-23 open jobs · 22 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+21 open jobs · 20 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,23 +26,11 @@ Haszno Score: **73**/100
 
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/572069) – Tatabánya · **73**
 
-## Graboplast Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/475859) – Tatabánya · **68**
-
 ## Grundfos Magyarország Kft. (1)
 
 Haszno Score: **73**/100
 
 - [Raktári anyagmozgató (targoncás) állandó műszakban](https://haszno.com/hu/allasok/kulso/467441) – Tatabánya · **73**
-
-## Hr Fix Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Betanított Gépkezelő (szállást biztosítunk)](https://haszno.com/hu/allasok/kulso/475848) – Tatabánya · **68**
 
 ## Ignacz Busz Kereskedelmi Fuvarozo és Szolgáltató Kft. (1)
 

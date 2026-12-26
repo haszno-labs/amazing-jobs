@@ -5430,6 +5430,12 @@ Haszno Score: **78**/100
 - [Nastavovač/ka (Zoraďovač/ka ) CNC strojov vo výrobe Banská Bystrica](https://haszno.com/hu/allasok/kulso/592441) – Sládkovičova 29, Banská Bystrica · **77**
 - [Technický asistent/ka vo výrobe](https://haszno.com/hu/allasok/kulso/566131) – Sládkovičova 29, Banská Bystrica · **78**
 
+## VZDELAJ SA s. r. o. (1)
+
+Haszno Score: **79**/100
+
+- [Lektor/lektorka účtovníctva, daní a miezd pre Akadémiu účtovníctva](https://haszno.com/hu/allasok/kulso/703700) – Slovakia · remote · **79** · 🆕
+
 ## Vzdělávací centrum Populo, z. s. (1)
 
 Haszno Score: **64**/100

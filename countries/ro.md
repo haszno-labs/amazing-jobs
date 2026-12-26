@@ -2453,9 +2453,9 @@ Haszno Score: **72**/100
 
 ## KRONOS LIFE CONSTRUCT SRL (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Inginer Ofertare - Decontare](https://haszno.com/hu/allasok/kulso/544530) – Târgu Mureș · **70**
+- [Inginer Ofertare - Decontare](https://haszno.com/hu/allasok/kulso/544530) – Târgu Mureș · **68**
 
 ## Kronospan Timber Sebes (1)
 
@@ -2520,7 +2520,7 @@ Haszno Score: **71**/100
 - [Tehnician Mentenanță (m/f/d)](https://haszno.com/hu/allasok/kulso/564353) – Beiuș · **69**
 - [Lead Specialist Operations Quality (m/f/d)](https://haszno.com/hu/allasok/kulso/564349) – Arad · **69**
 - [Specialist Technical Maintenance Production Facility](https://haszno.com/hu/allasok/kulso/564348) – Arad · **69**
-- [SAP Data Migration Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/525578) – Romania · **78**
+- [SAP Data Migration Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/525578) – Romania · **76**
 
 ## Leroy Merlin Romania (4)
 

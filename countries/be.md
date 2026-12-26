@@ -1,10 +1,10 @@
 # Belgium
 
-247 open jobs · 40 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+247 open jobs · 40 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Sopra Steria – Belgium · **77** · 🆕
 - [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Ping Identity – Belgium · remote · **82** · 🆕
@@ -12,7 +12,6 @@
 - [Data Scientist Senior (H/F)](https://haszno.com/hu/allasok/kulso/686450) – RMT Labs – Belgia · remote · **72** · 🆕
 - [Data Engineer Senior (H/F)](https://haszno.com/hu/allasok/kulso/686455) – RMT Labs – Belgia · remote · **74** · 🆕
 - [Senior Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/683781) – Veeam Software – Belgium · remote · **80** · 🆕
-- [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Regnology – Belgium · **75** · 🆕
 
 ## AB InBev (12)
 
@@ -296,7 +295,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Belgium · **75** · 🆕
+- [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Belgium · **75**
 
 ## RMT Labs (16)
 

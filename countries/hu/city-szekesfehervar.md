@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-81 open jobs · 54 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+79 open jobs · 54 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -226,17 +226,15 @@ Haszno Score: **85**/100
 
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **85**
 
-## Pannonjob Kft. (12)
+## Pannonjob Kft. (10)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/672929) – Székesfehérvár · **95**
 - [Műszaki értékesítési vezető](https://haszno.com/hu/allasok/kulso/672927) – Székesfehérvár · **95**
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Székesfehérvár · **88**
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Székesfehérvár · **83**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **88**
-- [Nemzetközi közúti fuvarszervező – FTL / üzletfejlesztés](https://haszno.com/hu/allasok/kulso/475737) – Székesfehérvár · **76**
-- [Senior nemzetközi fuvarszervező – Európai FTL](https://haszno.com/hu/allasok/kulso/475734) – Székesfehérvár · **76**
 - [Junior vállalati jogi munkatárs – német nyelvtudással](https://haszno.com/hu/allasok/kulso/366629) – Székesfehérvár · **83**
 - [Vállalati jogász](https://haszno.com/hu/allasok/kulso/366627) – Székesfehérvár · **83**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/212898) – Székesfehérvár · **78**

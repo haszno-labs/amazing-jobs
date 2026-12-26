@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-48 open jobs · 34 companies · Haszno Score 78/100
+47 open jobs · 33 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -191,12 +191,6 @@ Haszno Score: **66**/100
 Haszno Score: **71**/100
 
 - [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/688924) – Budapest · **71**
-
-## Ujhaz (1)
-
-Haszno Score: **60**/100
-
-- [AI megoldásfejlesztő](https://haszno.com/hu/allasok/kulso/475805) – Budapest · **60**
 
 ## Veeva Systems (1)
 

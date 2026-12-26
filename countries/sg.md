@@ -1,14 +1,15 @@
 # Singapore – Szingapúr
 
-70 open jobs · 46 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+72 open jobs · 48 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Vitol – Singapore · **65** · 🆕
+- [Senior Customer AI Engineer - Token Factory](https://haszno.com/hu/allasok/kulso/706478) – Nebius – Singapore · remote · **85** · 🆕
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – BJAK – Singapore · remote · **78** · 🆕
 - [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Paddle – Singapore · remote · **80** · 🆕
-- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – BJAK – Singapore · remote · **76** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -27,7 +28,7 @@ Haszno Score: **76**/100
 Haszno Score: **75**/100
 
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **78** · 🆕
-- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **76** · 🆕
+- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **76**
 - [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **78**
 - [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Singapore · remote · **76**
 - [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Singapore · remote · **76**
@@ -176,6 +177,12 @@ Haszno Score: **71**/100
 
 - [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://haszno.com/hu/allasok/kulso/504384) – Singapore · remote · **71**
 
+## Nebius (1)
+
+Haszno Score: **85**/100
+
+- [Senior Customer AI Engineer - Token Factory](https://haszno.com/hu/allasok/kulso/706478) – Singapore · remote · **85** · 🆕
+
 ## Nethermind (1)
 
 Haszno Score: **68**/100
@@ -303,6 +310,12 @@ Haszno Score: **79**/100
 Haszno Score: **73**/100
 
 - [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Singapore · **73**
+
+## Vitol (1)
+
+Haszno Score: **65**/100
+
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Singapore · **65** · 🆕
 
 ## Zscaler (1)
 

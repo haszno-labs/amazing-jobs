@@ -1,12 +1,80 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,394 open jobs · 1,252 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+3,400 open jobs · 1,254 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Univention GmbH (1)
+
+Haszno Score: **74**/100
+
+- [IT Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/324218) – remote · **74**
+
+## Unlayer (1)
+
+Haszno Score: **70**/100
+
+- [Enterprise Customer Success Manager](https://haszno.com/hu/allasok/kulso/236173) – remote · **70**
+
+## Unlimit (1)
+
+Haszno Score: **73**/100
+
+- [Business Development Manager (EU)](https://haszno.com/hu/allasok/kulso/444400) – remote · **73**
+
+## UpCloud (1)
+
+Haszno Score: **70**/100
+
+- [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/321725) – remote · **70**
+
+## Uptech Solution PTE Ltd (1)
+
+Haszno Score: **83**/100
+
+- [Sales Specialist](https://haszno.com/hu/allasok/kulso/484460) – remote · **83**
+
+## Usobi (1)
+
+Haszno Score: **71**/100
+
+- [Business Development Officer (High-Risk)](https://haszno.com/hu/allasok/kulso/425788) – remote · **71**
+
+## UTILITY PARTNERS GmbH (1)
+
+Haszno Score: **76**/100
+
+- [Consultant (m/w/d) Smart Metering](https://haszno.com/hu/allasok/kulso/2688) – remote · **76**
+
+## Utopia Co-Living (2)
+
+Haszno Score: **75**/100
+
+- [Permissions manager](https://haszno.com/hu/allasok/kulso/334892) – remote · **78**
+- [Head of Delivery](https://haszno.com/hu/allasok/kulso/2699) – remote · **71**
+
+## uvation (1)
+
+Haszno Score: **73**/100
+
+- [Corporate Legal Consultant / Attorney](https://haszno.com/hu/allasok/kulso/442712) – remote · **73**
+
+## VALD (1)
+
+Haszno Score: **73**/100
+
+- [Technical Support Representative](https://haszno.com/hu/allasok/kulso/536625) – remote · **73**
+
+## Valdera (2)
+
+Haszno Score: **75**/100
+
+- [Senior Manager, Value Creation (Europe)](https://haszno.com/hu/allasok/kulso/305322) – remote · **75**
+- [Customer Success Manager (Europe)](https://haszno.com/hu/allasok/kulso/301514) – remote · **75**
 
 ## Valkental (4)
 
@@ -173,9 +241,9 @@ Haszno Score: **78**/100
 
 ## Vesta Software Group (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/411940) – remote · **81**
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/411940) – remote · **78**
 - [Head of M&amp;A (Pallas)](https://haszno.com/hu/allasok/kulso/70) – remote · **72**
 
 ## Veta Virtual (19)
@@ -675,12 +743,11 @@ Haszno Score: **60**/100
 
 - [Agentforce AI Maestro](https://haszno.com/hu/allasok/kulso/442657) – remote · **60**
 
-## Xentral ERP Software (3)
+## Xentral ERP Software (2)
 
 Haszno Score: **71**/100
 
 - [Werkstudent (m/w/d) Customer Success Ops - Remote](https://haszno.com/hu/allasok/kulso/479978) – remote · **73**
-- [HR Business Partner (m/f/d) - Remote](https://haszno.com/hu/allasok/kulso/299864) – remote · **72**
 - [HR Business Partner (m/f/d)](https://haszno.com/hu/allasok/kulso/299786) – remote · **68**
 
 ## XION (2)

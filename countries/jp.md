@@ -1,12 +1,13 @@
 # Japan – Japán
 
-41 open jobs · 27 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+42 open jobs · 27 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Rakuten – Tokyo, Japan · **71** · 🆕
+- [New Business Account Executive](https://haszno.com/hu/allasok/kulso/706491) – Twilio – Japan · remote · **80** · 🆕
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Welo Global – Japan · remote · **81** · 🆕
 - [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Akamai Technologies – Japan · **77** · 🆕
 - [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Aghanim – Japan · remote · **80** · 🆕
@@ -156,10 +157,11 @@ Haszno Score: **70**/100
 
 - [Senior Pre-Sales Engineer](https://haszno.com/hu/allasok/kulso/491947) – Japan · remote · **70**
 
-## Twilio (1)
+## Twilio (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
+- [New Business Account Executive](https://haszno.com/hu/allasok/kulso/706491) – Japan · remote · **80** · 🆕
 - [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/512765) – Japan · remote · **73**
 
 ## Vercel (1)

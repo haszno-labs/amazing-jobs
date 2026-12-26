@@ -26,9 +26,9 @@ Haszno Score: **70**/100
 
 ## Danaher (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [D&amp;M Medical Sales Specialist](https://haszno.com/hu/allasok/kulso/525633) – Indonesia · **75**
+- [D&amp;M Medical Sales Specialist](https://haszno.com/hu/allasok/kulso/525633) – Indonesia · **73**
 
 ## DECA (1)
 

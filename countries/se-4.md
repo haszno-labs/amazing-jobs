@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,869 open jobs · 2,593 companies · Haszno Score 74/100 · 🆕 103 new in 24 h
+11,880 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 108 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,6 +27,13 @@ Haszno Score: **70**/100
 - [Nämndsekreterare, Solna stad](https://haszno.com/hu/allasok/kulso/574374) – Solna · **71**
 - [Hallvärd till idrottsanläggningar, (kväll &amp; helg), Solna stad](https://haszno.com/hu/allasok/kulso/542689) – Solna · **67**
 - [Anläggningstekniker, Solna stad](https://haszno.com/hu/allasok/kulso/542638) – Solna · **67**
+
+## Solstugans Förskola i Viksta Ekonomisk förening (2)
+
+Haszno Score: **72**/100
+
+- [Utbildad barnskötare](https://haszno.com/hu/allasok/kulso/705606) – Uppsala · **72** · 🆕
+- [Förskollärare](https://haszno.com/hu/allasok/kulso/705605) – Uppsala · **72** · 🆕
 
 ## SOLTAK AB (1)
 
@@ -312,9 +319,9 @@ Haszno Score: **72**/100
 
 ## SRT Åkeri AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Engagerade yrkeschaufförer till våra Sima-ekipage.](https://haszno.com/hu/allasok/kulso/541072) – Helsingborg · **72**
+- [Engagerade yrkeschaufförer till våra Sima-ekipage.](https://haszno.com/hu/allasok/kulso/541072) – Helsingborg · **70**
 
 ## SSAB EMEA AB (12)
 
@@ -4023,10 +4030,10 @@ Haszno Score: **78**/100
 
 ## Vattenfall (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Application Operations Engineer / Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/671058) – Sweden · **73**
-- [Systemutvecklare - Regulated Asset Solutions](https://haszno.com/hu/allasok/kulso/525719) – Sweden · **68**
+- [Systemutvecklare - Regulated Asset Solutions](https://haszno.com/hu/allasok/kulso/525719) – Sweden · **66**
 
 ## Vattenfall AB (21)
 
@@ -4916,6 +4923,12 @@ Haszno Score: **78**/100
 Haszno Score: **72**/100
 
 - [Verksamhetschef / Föreståndare i Eksjö](https://haszno.com/hu/allasok/kulso/578060) – Eksjö · **72**
+
+## Wist Last &amp; Buss AB (1)
+
+Haszno Score: **77**/100
+
+- [Wist Last &amp; Buss söker tekniker till Arlandastad](https://haszno.com/hu/allasok/kulso/705607) – Sigtuna · **77** · 🆕
 
 ## Wiströms Lantbruk Aktiebolag (1)
 

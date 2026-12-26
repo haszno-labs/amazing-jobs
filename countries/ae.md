@@ -1,12 +1,19 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-30 open jobs · 27 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+31 open jobs · 28 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Forward Deployed Engineer - Curveglass](https://haszno.com/hu/allasok/kulso/706495) – AE Studio – United Arab Emirates · remote · **82** · 🆕
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/696345) – Kong Inc. – United Arab Emirates · remote · **88** · 🆕
+
+## AE Studio (1)
+
+Haszno Score: **82**/100
+
+- [Forward Deployed Engineer - Curveglass](https://haszno.com/hu/allasok/kulso/706495) – United Arab Emirates · remote · **82** · 🆕
 
 ## Al-Futtaim (1)
 
@@ -66,9 +73,9 @@ Haszno Score: **71**/100
 
 ## databricks (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE](https://haszno.com/hu/allasok/kulso/537546) – United Arab Emirates · remote · **75**
+- [Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE](https://haszno.com/hu/allasok/kulso/537546) – United Arab Emirates · remote · **71**
 
 ## DataRobot (1)
 

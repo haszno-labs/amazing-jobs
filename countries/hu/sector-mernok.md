@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-231 open jobs · 160 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+228 open jobs · 158 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -207,12 +207,6 @@ Haszno Score: **75**/100
 
 - [Projekt Mérnök (Nyírbátor)](https://haszno.com/hu/allasok/kulso/485202) – Nyírbátor · **75**
 
-## Dr Oetker Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Munkavédelmi specialista](https://haszno.com/hu/allasok/kulso/475779) – Janossomorja · **68**
-
 ## Dtg Cement Kft. (1)
 
 Haszno Score: **78**/100
@@ -280,11 +274,10 @@ Haszno Score: **73**/100
 
 - [Serial Life Quality Engineer](https://haszno.com/hu/allasok/kulso/567065) – Pecs Metropolitan Area · **73**
 
-## Flextronics International Kft. (4)
+## Flextronics International Kft. (3)
 
 Haszno Score: **85**/100
 
-- [Teszter technikus](https://haszno.com/hu/allasok/kulso/703697) – Zalaegerszeg · **85**
 - [Mérnökségi technikus SMT](https://haszno.com/hu/allasok/kulso/703696) – Zalaegerszeg · **85**
 - [Teszter technikus](https://haszno.com/hu/allasok/kulso/703695) – Zalaegerszeg · **85**
 - [Automatizálási technikus](https://haszno.com/hu/allasok/kulso/703694) – Zalaegerszeg · **85**
@@ -974,12 +967,6 @@ Haszno Score: **85**/100
 - [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/583606) – Dorog · **85**
 - [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479454) – Hungary · **61**
 - [Fejlesztő gyakornok (R&amp;D)](https://haszno.com/hu/allasok/kulso/479453) – Hungary · **69**
-
-## Veolia Water Hungary Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/171039) – Oroszlány · **64**
 
 ## Vertes Ker Kft. (1)
 

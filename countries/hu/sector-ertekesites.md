@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-467 open jobs · 269 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+465 open jobs · 267 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -414,9 +414,9 @@ Haszno Score: **77**/100
 
 ## DHL Supply Chain (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Transport Business Development Manager](https://haszno.com/hu/allasok/kulso/587239) – Üllő · **78**
+- [Transport Business Development Manager](https://haszno.com/hu/allasok/kulso/587239) – Üllő · **73**
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (5)
 
@@ -563,12 +563,6 @@ Haszno Score: **78**/100
 Haszno Score: **67**/100
 
 - [Területi műszaki szaktanácsadó-értékesítő](https://haszno.com/hu/allasok/kulso/234146) – Hungary · **67**
-
-## Experis AG (1)
-
-Haszno Score: **60**/100
-
-- [Cashier Desk Specialist](https://haszno.com/hu/allasok/kulso/475711) – Hungary · **60**
 
 ## Extremplast Kft. (1)
 
@@ -1094,12 +1088,6 @@ Haszno Score: **82**/100
 
 - [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **83**
 - [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **80**
-
-## Metro Kereskedelmi Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Kereskedelmi elemző szakértő](https://haszno.com/hu/allasok/kulso/475873) – Budaörs · **71**
 
 ## METRO Magyarország (3)
 

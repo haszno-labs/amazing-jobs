@@ -466,7 +466,7 @@ Haszno Score: **71**/100
 - [Lider – Liderka Zmiany / Sinsay / Retail Park / Dąbrówka…](https://haszno.com/hu/allasok/kulso/621977) – Polonia · **69**
 - [Database Administrator / Database Automation and IaC](https://haszno.com/hu/allasok/kulso/621974) – Polonia · **69**
 - [Network Engineer / Network Automation and IaC](https://haszno.com/hu/allasok/kulso/621973) – Polonia · **69**
-- [Sprzedawca - Sprzedawczyni 0,5 etatu / Retail Park /…](https://haszno.com/hu/allasok/kulso/621972) – Polonia · **69**
+- [Sprzedawca - Sprzedawczyni 0,5 etatu / Retail Park /…](https://haszno.com/hu/allasok/kulso/621972) – Polonia · **64**
 - [Senior iOS Engineer (Product)](https://haszno.com/hu/allasok/kulso/621971) – Polonia · **69**
 - [PO Lidera – Liderki Zmiany / Sinsay / Retail Park / Racibórz](https://haszno.com/hu/allasok/kulso/621970) – Polonia · **69**
 - [Database Administrator / Database Automation and…](https://haszno.com/hu/allasok/kulso/621969) – Polonia · **69**
@@ -667,11 +667,11 @@ Haszno Score: **71**/100
 - [Asystent Medyczny / Asystentka Medyczna](https://haszno.com/hu/allasok/kulso/548301) – Polonia · **74**
 - [Menedżer / Menedżerka Projektów Inwestycyjnych](https://haszno.com/hu/allasok/kulso/548300) – Polonia · **72**
 - [Dyrektor / Dyrektorka Medyczna](https://haszno.com/hu/allasok/kulso/548297) – Polonia · **72**
-- [Lekarz/Lekarka do Poradni Osteoporozy i Wykonywania…](https://haszno.com/hu/allasok/kulso/544529) – Polonia · **76**
-- [Lekarz / Lekarka Ginekolog](https://haszno.com/hu/allasok/kulso/544528) – Polonia · **72**
-- [Pielęgniarz / Pielęgniarka POZ](https://haszno.com/hu/allasok/kulso/544527) – Polonia · **72**
-- [Pielęgniarz / Pielęgniarka POZ](https://haszno.com/hu/allasok/kulso/544525) – Polonia · **74**
-- [Technik / Techniczka Sterylizacji Medycznej](https://haszno.com/hu/allasok/kulso/544524) – Polonia · **72**
+- [Lekarz/Lekarka do Poradni Osteoporozy i Wykonywania…](https://haszno.com/hu/allasok/kulso/544529) – Polonia · **74**
+- [Lekarz / Lekarka Ginekolog](https://haszno.com/hu/allasok/kulso/544528) – Polonia · **70**
+- [Pielęgniarz / Pielęgniarka POZ](https://haszno.com/hu/allasok/kulso/544527) – Polonia · **70**
+- [Pielęgniarz / Pielęgniarka POZ](https://haszno.com/hu/allasok/kulso/544525) – Polonia · **72**
+- [Technik / Techniczka Sterylizacji Medycznej](https://haszno.com/hu/allasok/kulso/544524) – Polonia · **70**
 - [Specjalista / Specjalistka ds. Administracyjnych (LUX MED…](https://haszno.com/hu/allasok/kulso/543352) – Polonia · **74**
 
 ## Manara (2)
@@ -1036,9 +1036,9 @@ Haszno Score: **74**/100
 
 ## Storware Sp. z o.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Java Developer - Backup Mastermind](https://haszno.com/hu/allasok/kulso/525706) – Poland · **73**
+- [Java Developer - Backup Mastermind](https://haszno.com/hu/allasok/kulso/525706) – Poland · **71**
 
 ## Strada (2)
 

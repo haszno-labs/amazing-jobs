@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/au.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T15:11:49.091Z</updated>
+  <updated>2026-12-26T19:11:36.471Z</updated>
+  <entry>
+    <title>Technical Support Engineer, APAC – Jamf</title>
+    <id>https://haszno.com/hu/allasok/kulso/706464</id>
+    <link href="https://haszno.com/hu/allasok/kulso/706464"/>
+    <published>2026-12-26T14:46:11.000Z</published>
+    <updated>2026-12-26T14:46:11.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Senior GCP AI/ML Engineer | AI&amp;Data | Brisbane/Canberra/Sydney/Melbourne – Deloitte</title>
     <id>https://haszno.com/hu/allasok/kulso/698123</id>
@@ -13,6 +21,14 @@
     <published>2026-12-26T14:40:40.751Z</published>
     <updated>2026-12-26T14:40:40.751Z</updated>
     <summary>Brisbane, Queensland, Australia · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Technical Support Engineer – Zscaler</title>
+    <id>https://haszno.com/hu/allasok/kulso/706479</id>
+    <link href="https://haszno.com/hu/allasok/kulso/706479"/>
+    <published>2026-12-26T11:30:31.000Z</published>
+    <updated>2026-12-26T11:30:31.000Z</updated>
+    <summary>remote · Haszno Score 85/100</summary>
   </entry>
   <entry>
     <title>Business Development Representative, Australia – GitLab</title>
@@ -389,21 +405,5 @@
     <published>2026-12-22T04:11:29.000Z</published>
     <updated>2026-12-26T08:11:35.101Z</updated>
     <summary>Australia · Haszno Score 68/100</summary>
-  </entry>
-  <entry>
-    <title>Project Manager – Shura</title>
-    <id>https://haszno.com/hu/allasok/kulso/602809</id>
-    <link href="https://haszno.com/hu/allasok/kulso/602809"/>
-    <published>2026-12-22T03:54:13.000Z</published>
-    <updated>2026-12-26T08:11:35.101Z</updated>
-    <summary>Australia · Haszno Score 65/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Sales Manager – StackAdapt</title>
-    <id>https://haszno.com/hu/allasok/kulso/602410</id>
-    <link href="https://haszno.com/hu/allasok/kulso/602410"/>
-    <published>2026-12-22T02:37:22.000Z</published>
-    <updated>2026-12-22T02:37:22.000Z</updated>
-    <summary>remote · Haszno Score 76/100</summary>
   </entry>
 </feed>

@@ -1,6 +1,6 @@
 # Oroszlány · Hungary – Magyarország
 
-18 open jobs · 6 companies · Haszno Score 86/100
+17 open jobs · 6 companies · Haszno Score 88/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -44,10 +44,9 @@ Haszno Score: **94**/100
 - [Fejlesztő gyakornok (R&amp;D)](https://haszno.com/hu/allasok/kulso/583605) – Oroszlány · **95**
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/583603) – Oroszlány · **95**
 
-## Veolia Water Hungary Kft. (3)
+## Veolia Water Hungary Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **81**/100
 
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/574701) – Oroszlány, Bláthy Ottó u. 4, Magyarország · **83**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/218909) – Oroszlány · **78**
-- [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/171039) – Oroszlány · **64**

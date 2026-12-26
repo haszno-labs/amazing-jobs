@@ -1,6 +1,6 @@
 # Üllő · Hungary – Magyarország
 
-17 open jobs · 7 companies · Haszno Score 82/100
+17 open jobs · 7 companies · Haszno Score 81/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **78**/100
 
 ## DHL Supply Chain (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Transport Business Development Manager](https://haszno.com/hu/allasok/kulso/587239) – Üllő · **78**
+- [Transport Business Development Manager](https://haszno.com/hu/allasok/kulso/587239) – Üllő · **73**
 
 ## Dhl Supply Chain Magyarország Kft. (1)
 

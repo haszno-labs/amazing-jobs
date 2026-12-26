@@ -104,7 +104,7 @@ Haszno Score: **74**/100
 - [Demand Planning Specialist - French Islands (12 months…](https://haszno.com/hu/allasok/kulso/622035) – Luxemburg · **73**
 - [Procurement Controlling Specialist](https://haszno.com/hu/allasok/kulso/622034) – Luxemburg · **71**
 - [INTERNSHIP Finance\: Packaging Controlling (Starting from…](https://haszno.com/hu/allasok/kulso/622033) – Luxemburg · **73**
-- [INTERNSHIP Finance\: Analysis &amp; Planning (Starting from…](https://haszno.com/hu/allasok/kulso/622032) – Luxemburg · **71**
+- [INTERNSHIP Finance\: Analysis &amp; Planning (Starting from…](https://haszno.com/hu/allasok/kulso/622032) – Luxemburg · **66**
 - [INTERNSHIP Cocoa &amp; Chocolates Materials Management…](https://haszno.com/hu/allasok/kulso/622031) – Luxemburg · **71**
 - [KAM Travel Market](https://haszno.com/hu/allasok/kulso/622030) – Luxemburg · **71**
 - [Global Category Development Manager - Sweet Spreads](https://haszno.com/hu/allasok/kulso/622028) – Luxemburg · **71**

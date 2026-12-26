@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T16:11:37.816Z</updated>
+  <updated>2026-12-26T19:11:36.471Z</updated>
+  <entry>
+    <title>GenAI Engineer – Vitol</title>
+    <id>https://haszno.com/hu/allasok/kulso/706670</id>
+    <link href="https://haszno.com/hu/allasok/kulso/706670"/>
+    <published>2026-12-26T18:45:14.295Z</published>
+    <updated>2026-12-26T18:45:14.295Z</updated>
+    <summary>Haszno Score 65/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Customer AI Engineer - Token Factory – Nebius</title>
+    <id>https://haszno.com/hu/allasok/kulso/706478</id>
+    <link href="https://haszno.com/hu/allasok/kulso/706478"/>
+    <published>2026-12-26T11:31:04.000Z</published>
+    <updated>2026-12-26T11:31:04.000Z</updated>
+    <summary>remote · Haszno Score 85/100</summary>
+  </entry>
   <entry>
     <title>Creative Brand Strategist – BJAK</title>
     <id>https://haszno.com/hu/allasok/kulso/688761</id>
@@ -389,21 +405,5 @@
     <published>2026-12-20T05:18:14.000Z</published>
     <updated>2026-12-24T08:11:34.574Z</updated>
     <summary>Singapore · Haszno Score 65/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Manager, Strategic Accounts Asia – Twilio</title>
-    <id>https://haszno.com/hu/allasok/kulso/533423</id>
-    <link href="https://haszno.com/hu/allasok/kulso/533423"/>
-    <published>2026-12-20T02:49:01.000Z</published>
-    <updated>2026-12-25T13:11:29.141Z</updated>
-    <summary>remote · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Account Executive – Twilio</title>
-    <id>https://haszno.com/hu/allasok/kulso/533425</id>
-    <link href="https://haszno.com/hu/allasok/kulso/533425"/>
-    <published>2026-12-20T02:48:57.000Z</published>
-    <updated>2026-12-25T13:11:29.141Z</updated>
-    <summary>remote · Haszno Score 75/100</summary>
   </entry>
 </feed>

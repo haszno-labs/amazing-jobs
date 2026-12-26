@@ -1,11 +1,12 @@
 # Country not given – Ország nincs megadva
 
-1,719 open jobs · 744 companies · Haszno Score 74/100 · 🆕 94 new in 24 h
+1,721 open jobs · 746 companies · Haszno Score 74/100 · 🆕 92 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (94)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (92)
 
+- [Engineer/Sr Engineer, IT AI](https://haszno.com/hu/allasok/kulso/706669) – American Airlines – Fort Worth, TX · **73** · 🆕
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/703500) – Corpay – Greater Chennai Area · **76** · 🆕
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702969) – Deloitte – Jacksonville, FL · **78** · 🆕
 - [Senior Generative AI Engineer III - Federal Health &amp; State &amp; Local](https://haszno.com/hu/allasok/kulso/698124) – Deloitte – Greater Sacramento · **78** · 🆕
@@ -45,8 +46,7 @@
 - [Test Job SHRS Tunis](https://haszno.com/hu/allasok/kulso/689774) – Sopra Steria – Tunisia · **77** · 🆕
 - [Freelance Pharma &amp; Life Sciences Marketing Writer](https://haszno.com/hu/allasok/kulso/689846) – Viseven – Romania, Ukraine · **73** · 🆕
 - [AI Software Engineer I](https://haszno.com/hu/allasok/kulso/687507) – Relativity Space – Long Beach, CA · **73** · 🆕
-- [AI Engineer/Forward engineer](https://haszno.com/hu/allasok/kulso/686992) – Tata Consultancy Services – Phoenix, AZ · **78** · 🆕
-- … 54 more, marked 🆕 in the company list (all parts)
+- … 52 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -300,6 +300,12 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [IT System Lead – Application Operations (100% Remote)](https://haszno.com/hu/allasok/kulso/477313) – Portugal, Spain · **65**
+
+## American Airlines (1)
+
+Haszno Score: **73**/100
+
+- [Engineer/Sr Engineer, IT AI](https://haszno.com/hu/allasok/kulso/706669) – Fort Worth, TX · **73** · 🆕
 
 ## American Express (1)
 
@@ -1337,10 +1343,10 @@ Haszno Score: **65**/100
 
 ## Danaher (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/525731) – Ireland, United Kingdom · **75**
-- [Channel Partner Manager – Africa](https://haszno.com/hu/allasok/kulso/525616) – Algeria, Angola, Benin, Botswana, British Indian Ocean Territory, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cô · **75**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/525731) – Ireland, United Kingdom · **73**
+- [Channel Partner Manager – Africa](https://haszno.com/hu/allasok/kulso/525616) – Algeria, Angola, Benin, Botswana, British Indian Ocean Territory, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cô · **73**
 
 ## Darkroom (2)
 
@@ -1661,9 +1667,9 @@ Haszno Score: **75**/100
 
 ## eNGINE (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Forward Deployed Engineer AI &amp; Agentic Systems](https://haszno.com/hu/allasok/kulso/592321) – Greater Pittsburgh Region · **71**
+- [Forward Deployed Engineer AI &amp; Agentic Systems](https://haszno.com/hu/allasok/kulso/592321) – Greater Pittsburgh Region · **66**
 
 ## Engineered Intelligence Inc. (1)
 
@@ -1689,6 +1695,12 @@ Haszno Score: **81**/100
 Haszno Score: **77**/100
 
 - [EHS-Ingenieur (m/w/d) – Schwerpunkt Tiefbau / Infrastruktur](https://haszno.com/hu/allasok/kulso/488937) – Tiefenbach · **77**
+
+## ERCOT (1)
+
+Haszno Score: **75**/100
+
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/706664) – Taylor, TX · **75**
 
 ## Esko (2)
 
@@ -2655,10 +2667,10 @@ Haszno Score: **74**/100
 
 ## Kobie (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/643082) – Indianapolis, IN · remote · **78**
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/622111) – St. Petersburg, FL · remote · **78**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/622111) – St. Petersburg, FL · remote · **73**
 
 ## Kodland (3)
 
@@ -3510,7 +3522,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Remote Travel Agent](https://haszno.com/hu/allasok/kulso/679984) – Australia, Mexico, United States · **73** · 🆕
+- [Remote Travel Agent](https://haszno.com/hu/allasok/kulso/679984) – Australia, Mexico, United States · **73**
 
 ## Palo Alto Networks (1)
 
@@ -3820,9 +3832,9 @@ Haszno Score: **70**/100
 
 ## PwC (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior Associate, Azure AI Engineer](https://haszno.com/hu/allasok/kulso/622114) – Louisville, KY · **80**
+- [Senior Associate, Azure AI Engineer](https://haszno.com/hu/allasok/kulso/622114) – Louisville, KY · **75**
 
 ## PwC Middle East (1)
 
@@ -4020,9 +4032,9 @@ Haszno Score: **89**/100
 
 ## Repligen Corporation (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI Engineer I](https://haszno.com/hu/allasok/kulso/622117) – Waltham, MA · **73**
+- [AI Engineer I](https://haszno.com/hu/allasok/kulso/622117) – Waltham, MA · **68**
 
 ## Revizto (1)
 
@@ -4214,7 +4226,7 @@ Haszno Score: **74**/100
 Haszno Score: **74**/100
 
 - [Core Account Executive - DACH](https://haszno.com/hu/allasok/kulso/689051) · **70** · 🆕
-- [Enterprise Core Sales Engineer - DACH](https://haszno.com/hu/allasok/kulso/679996) – Austria, Germany, Switzerland · **77** · 🆕
+- [Enterprise Core Sales Engineer - DACH](https://haszno.com/hu/allasok/kulso/679996) – Austria, Germany, Switzerland · **77**
 
 ## SAP (4)
 
@@ -5097,7 +5109,7 @@ Haszno Score: **58**/100
 
 Haszno Score: **71**/100
 
-- [Sales Digitalization &amp; Commercial Operations Senior Manager](https://haszno.com/hu/allasok/kulso/679982) – Myanmar · **75** · 🆕
+- [Sales Digitalization &amp; Commercial Operations Senior Manager](https://haszno.com/hu/allasok/kulso/679982) – Myanmar · **75**
 - [Community Engagement Senior Specialist](https://haszno.com/hu/allasok/kulso/569247) – Myanmar · **70**
 - [Junior Engineer (Transport)](https://haszno.com/hu/allasok/kulso/481265) – Myanmar · **68**
 

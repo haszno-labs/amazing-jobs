@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-119 open jobs · 74 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+116 open jobs · 73 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -56,14 +56,13 @@ Haszno Score: **78**/100
 
 - [Eladó - JD Sports (Debrecen Fórum)](https://haszno.com/hu/allasok/kulso/490899) – Debrecen · **78**
 
-## Beck And Partners Kft. (4)
+## Beck And Partners Kft. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/490907) – Debrecen · **78**
 - [Piaci Elemző](https://haszno.com/hu/allasok/kulso/490906) – Debrecen · **78**
 - [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/490905) – Debrecen · **78**
-- [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/475811) – Debrecen · **73**
 
 ## BlackBelt Technology (1)
 
@@ -251,19 +250,12 @@ Haszno Score: **68**/100
 
 - [Director General of the Institute for Nuclear Research (ATOMKI)](https://haszno.com/hu/allasok/kulso/601373) – Debrecen · **68**
 
-## Interspar (1)
+## K H Bank Zrt. (2)
 
-Haszno Score: **60**/100
-
-- [Vevőszolgálati vezető-helyettes (Debrecen) (Debrecen)](https://haszno.com/hu/allasok/kulso/375418) – Debrecen · **60**
-
-## K H Bank Zrt. (3)
-
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [privát banki tanácsadó - Dél-Kelet Magyarország (Debrecen)](https://haszno.com/hu/allasok/kulso/589157) – Debrecen · **80**
 - [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/499252) – Debrecen · **78**
-- [kiemelt privát banki tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/475719) – Debrecen · **73**
 
 ## Keri Pharma Hungary Kft. (1)
 

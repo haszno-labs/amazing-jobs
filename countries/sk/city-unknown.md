@@ -55,9 +55,9 @@ Haszno Score: **75**/100
 
 ## adm Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/412027) – Slovakia · remote · **73**
+- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/412027) – Slovakia · remote · **70**
 
 ## AGEL a.s. (1)
 
@@ -1574,6 +1574,12 @@ Haszno Score: **80**/100
 Haszno Score: **64**/100
 
 - [Vodič/ka nákladnej prepravy (MKD)](https://haszno.com/hu/allasok/kulso/566346) – Slovakia · **64**
+
+## VZDELAJ SA s. r. o. (1)
+
+Haszno Score: **79**/100
+
+- [Lektor/lektorka účtovníctva, daní a miezd pre Akadémiu účtovníctva](https://haszno.com/hu/allasok/kulso/703700) – Slovakia · remote · **79** · 🆕
 
 ## WAMM s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-174 open jobs · 108 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
+173 open jobs · 107 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -278,15 +278,15 @@ Haszno Score: **78**/100
 
 ## Fővárosi Önkormányzat Pesti Úti Idősek Otthona (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Osztályvezető ápoló / főnővér](https://haszno.com/hu/allasok/kulso/622148) – Budapest · **81**
+- [Osztályvezető ápoló / főnővér](https://haszno.com/hu/allasok/kulso/622148) – Budapest · **76**
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (2)
 
-Haszno Score: **87**/100
+Haszno Score: **85**/100
 
-- [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **86**
+- [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **81**
 - [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **88**
 
 ## Glaxosmithkline Biologicals Kft. (1)
@@ -357,12 +357,6 @@ Haszno Score: **78**/100
 Haszno Score: **65**/100
 
 - [Iskolaorvos](https://haszno.com/hu/allasok/kulso/484101) – Kozpont · **65**
-
-## Katolikus Szeretetszolgalat Xxiii Janos Otthon Mariaremete (1)
-
-Haszno Score: **60**/100
-
-- [Gondozási egységvezető ápoló - idősek otthona](https://haszno.com/hu/allasok/kulso/475752) – Budapest · **60**
 
 ## Kazincbarcikai Kórház (4)
 
@@ -557,11 +551,11 @@ Haszno Score: **76**/100
 
 ## Precision Medicine Group (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Medical Writer/Principal Medical Writer](https://haszno.com/hu/allasok/kulso/375727) – Hungary · remote · **78**
 - [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/156392) – Hungary · remote · **74**
-- [Clinical Project Manager / Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/156314) – Hungary · remote · **74**
+- [Clinical Project Manager / Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/156314) – Hungary · remote · **69**
 
 ## PSI CRO (2)
 

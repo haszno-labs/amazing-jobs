@@ -312,9 +312,9 @@ Haszno Score: **65**/100
 
 ## Cornerstone OnDemand (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Hyderabad, Telangana, India · **71**
+- [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Hyderabad, Telangana, India · **66**
 
 ## Crowdstrike (1)
 
@@ -1213,9 +1213,9 @@ Haszno Score: **70**/100
 
 ## Speedcast (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Implementation Engineer](https://haszno.com/hu/allasok/kulso/525667) – India · **65**
+- [Implementation Engineer](https://haszno.com/hu/allasok/kulso/525667) – India · **63**
 
 ## Sprinto (5)
 

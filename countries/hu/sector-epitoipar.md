@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-311 open jobs · 213 companies · Haszno Score 76/100 · 🆕 19 new in 24 h
+310 open jobs · 212 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -741,12 +741,6 @@ Haszno Score: **65**/100
 Haszno Score: **76**/100
 
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/515999) – Budaörs · **76**
-
-## Magyar Muszaki és Kozlekedesi Muzeum (1)
-
-Haszno Score: **59**/100
-
-- [Ingatlangazdálkodási menedzser](https://haszno.com/hu/allasok/kulso/107814) – Budapest · **59**
 
 ## Magyar Vagon Vasuti Kft. (3)
 

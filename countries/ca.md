@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-435 open jobs · 264 companies · Haszno Score 73/100 · 🆕 48 new in 24 h
+436 open jobs · 265 companies · Haszno Score 73/100 · 🆕 47 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
 
 - [Business Development for Canada](https://haszno.com/hu/allasok/kulso/697267) – Leidos – Canada · **75** · 🆕
 - [Manager - Tax - Global Compliance and Reporting - Ottawa (Ottawa, ON, CA, K1P 6B](https://haszno.com/hu/allasok/kulso/697274) – EY – Canada · **77** · 🆕
@@ -23,6 +23,7 @@
 - [Systems Engineering Lead](https://haszno.com/hu/allasok/kulso/697383) – MASV – Canada · **73** · 🆕
 - [Test Automation Engineer](https://haszno.com/hu/allasok/kulso/697386) – MASV – Canada · **73** · 🆕
 - [Principal NetSuite Consultant](https://haszno.com/hu/allasok/kulso/697396) – Sky High ERP – Canada · **70** · 🆕
+- [Senior Product Analyst - Tiki Solitaire Tripeaks](https://haszno.com/hu/allasok/kulso/706484) – Scopely – Canada · remote · **74** · 🆕
 - [Underwriter, Mortgages](https://haszno.com/hu/allasok/kulso/696314) – Neo Financial – Canada · remote · **73** · 🆕
 - [Remote Insurance Account Representative](https://haszno.com/hu/allasok/kulso/689663) – AO Central – Canada · **75** · 🆕
 - [Remote Insurance Benefits Liaison](https://haszno.com/hu/allasok/kulso/689664) – AO Central – Canada · **75** · 🆕
@@ -45,8 +46,7 @@
 - [SaaS Account Executive, Public Companies](https://haszno.com/hu/allasok/kulso/689858) – 6ix – Canada · **73** · 🆕
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/684412) – Alteryx – Canada · **75** · 🆕
 - [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – TELUS – Canada · **73** · 🆕
-- [Managing Director - Motor Gear Trader (Trading &amp; Sales)](https://haszno.com/hu/allasok/kulso/684450) – Estoras Group of Companies – Canada · **73** · 🆕
-- … 8 more, marked 🆕 in the company list (all parts)
+- … 7 more, marked 🆕 in the company list (all parts)
 
 ## 3M Consultancy (1)
 
@@ -64,9 +64,9 @@ Haszno Score: **73**/100
 
 ## Acosta (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Manager Field Account IV](https://haszno.com/hu/allasok/kulso/525639) – Canada · **68**
+- [Manager Field Account IV](https://haszno.com/hu/allasok/kulso/525639) – Canada · **66**
 
 ## Aequilibrium (1)
 
@@ -136,7 +136,7 @@ Haszno Score: **77**/100
 
 - [Reimbursement Specialist - Bilingual - French](https://haszno.com/hu/allasok/kulso/680046) – Canada · **77**
 - [Bilingual Data Entry Specialist](https://haszno.com/hu/allasok/kulso/680036) – Canada · **77**
-- [Nursing Clinics Coordinator - 18-Month Contract](https://haszno.com/hu/allasok/kulso/679983) – Canada · **77** · 🆕
+- [Nursing Clinics Coordinator - 18-Month Contract](https://haszno.com/hu/allasok/kulso/679983) – Canada · **77**
 
 ## Anthropic (2)
 
@@ -416,9 +416,9 @@ Haszno Score: **65**/100
 
 ## Commvault (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Cloud Resilience Architect](https://haszno.com/hu/allasok/kulso/642853) – Canada · remote · **75**
+- [Cloud Resilience Architect](https://haszno.com/hu/allasok/kulso/642853) – Canada · remote · **78**
 
 ## Copernicus Animation Studios (2)
 
@@ -1381,6 +1381,12 @@ Haszno Score: **68**/100
 
 - [Senior Mechanical Engineer](https://haszno.com/hu/allasok/kulso/598550) – Canada · **68**
 
+## Scopely (1)
+
+Haszno Score: **74**/100
+
+- [Senior Product Analyst - Tiki Solitaire Tripeaks](https://haszno.com/hu/allasok/kulso/706484) – Canada · remote · **74** · 🆕
+
 ## Scotiabank (1)
 
 Haszno Score: **73**/100
@@ -1422,7 +1428,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Principal Program Manager - Migrations](https://haszno.com/hu/allasok/kulso/679987) – Canada · **73** · 🆕
+- [Principal Program Manager - Migrations](https://haszno.com/hu/allasok/kulso/679987) – Canada · **73**
 
 ## SOCi (3)
 
@@ -1625,9 +1631,9 @@ Haszno Score: **65**/100
 
 ## Umdasch Group (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Market &amp; Competitive Intelligence Manager](https://haszno.com/hu/allasok/kulso/525668) – Canada · **68**
+- [Market &amp; Competitive Intelligence Manager](https://haszno.com/hu/allasok/kulso/525668) – Canada · **66**
 
 ## UP42 GmbH (1)
 

@@ -85,9 +85,9 @@ Haszno Score: **77**/100
 
 ## NTT DATA (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Architect (OT)](https://haszno.com/hu/allasok/kulso/525640) – South Africa · **72**
+- [Architect (OT)](https://haszno.com/hu/allasok/kulso/525640) – South Africa · **70**
 
 ## NVIDIA (1)
 

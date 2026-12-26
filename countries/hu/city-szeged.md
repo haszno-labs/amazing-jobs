@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-48 open jobs · 42 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+47 open jobs · 41 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -192,12 +192,6 @@ Haszno Score: **78**/100
 Haszno Score: **66**/100
 
 - [Képzés és Fejlesztési (L&amp;D) Koordinátor](https://haszno.com/hu/allasok/kulso/178491) – Szeged · **66**
-
-## Rheinmetall (1)
-
-Haszno Score: **65**/100
-
-- [Controller (m/f/d)](https://haszno.com/hu/allasok/kulso/475866) – Szeged · **65**
 
 ## Securitas (1)
 

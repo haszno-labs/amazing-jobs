@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-27 open jobs · 18 companies · Haszno Score 77/100
+26 open jobs · 17 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -82,12 +82,6 @@ Haszno Score: **84**/100
 Haszno Score: **75**/100
 
 - [Könyvelő (Repülőtér)](https://haszno.com/hu/allasok/kulso/324436) – Vecsés · **75**
-
-## Milsped Hungary Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Raktári koordinátor / Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/475726) – Vecsés · **68**
 
 ## MŰISZ Iskolaszövetkezet (1)
 

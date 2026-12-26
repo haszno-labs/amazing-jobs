@@ -1,11 +1,13 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-383 open jobs · 238 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+379 open jobs · 237 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Valeo – Veszprém · **80** · 🆕
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Valeo – Veszprém · **80** · 🆕
 - [Vasúti járművezető és munkagépkezelő](https://haszno.com/hu/allasok/kulso/703562) – Mav Palyamukodtetesi Zrt. – Jaszkiser · **88** · 🆕
 - [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/703576) – Mav Palyamukodtetesi Zrt. – Komárom · **88** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Givaudan – Makó · **78** · 🆕
@@ -985,12 +987,6 @@ Haszno Score: **85**/100
 
 - [Gépkocsivezető – áruterítő](https://haszno.com/hu/allasok/kulso/659254) – Érd · **85**
 
-## Milsped Hungary Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Raktári koordinátor / Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/475726) – Vecsés · **68**
-
 ## Mind-Diák Iskolaszövetkezet (20)
 
 Haszno Score: **75**/100
@@ -1150,14 +1146,10 @@ Haszno Score: **85**/100
 - [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Zala · **85** · 🆕
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **85**
 
-## Pannonjob Kft. (5)
+## Pannonjob Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Nemzetközi közúti fuvarszervező – FTL / üzletfejlesztés](https://haszno.com/hu/allasok/kulso/475737) – Székesfehérvár · **76**
-- [Nemzetközi közúti fuvarszervező – FTL / üzletfejlesztés](https://haszno.com/hu/allasok/kulso/475736) – Hungary · **68**
-- [Senior nemzetközi fuvarszervező – Európai FTL](https://haszno.com/hu/allasok/kulso/475735) – Hungary · **68**
-- [Senior nemzetközi fuvarszervező – Európai FTL](https://haszno.com/hu/allasok/kulso/475734) – Székesfehérvár · **76**
 - [Senior stratégiai beszerző](https://haszno.com/hu/allasok/kulso/170973) – Székesfehérvár · **74**
 
 ## Payer Industries Hungary Kft. (1)
@@ -1443,12 +1435,6 @@ Haszno Score: **71**/100
 - [Logisztikai vezető](https://haszno.com/hu/allasok/kulso/490960) – Kallo · **70**
 - [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/490930) – Turkeve · **70**
 
-## Unix Auto Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Alkatrész Kiszállító (Budapest XXII. kerület)](https://haszno.com/hu/allasok/kulso/358210) – Budapest · **73**
-
 ## UPS (2)
 
 Haszno Score: **70**/100
@@ -1461,6 +1447,13 @@ Haszno Score: **70**/100
 Haszno Score: **85**/100
 
 - [Fuvarszervező](https://haszno.com/hu/allasok/kulso/585205) – Budapest · **85**
+
+## Valeo (2)
+
+Haszno Score: **80**/100
+
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **80** · 🆕
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **80** · 🆕
 
 ## Varda Garden Kereskedelmi és Szolgáltató Kft. (1)
 

@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-199 open jobs · 90 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
+198 open jobs · 90 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -534,12 +534,11 @@ Haszno Score: **73**/100
 
 - [Éjszakai recepciós (Párisi Udvar Hotel Budapest)](https://haszno.com/hu/allasok/kulso/515996) – Budapest · **73**
 
-## Pizza Forte Kft. (3)
+## Pizza Forte Kft. (2)
 
 Haszno Score: **72**/100
 
 - [Területi vezető](https://haszno.com/hu/allasok/kulso/483976) – Hungary · **68**
-- [Pizza készítő (konyhai dolgozó)](https://haszno.com/hu/allasok/kulso/475853) – Budapest · **71**
 - [Pizza készítő (konyhai dolgozó)](https://haszno.com/hu/allasok/kulso/475852) – Kecskemét · **76**
 
 ## Pizzavas Kft. (1)

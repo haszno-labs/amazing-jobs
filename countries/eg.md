@@ -74,9 +74,9 @@ Haszno Score: **65**/100
 
 ## Palo Alto Networks (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/525652) – Egypt · **75**
+- [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/525652) – Egypt · **73**
 
 ## Qsource (1)
 

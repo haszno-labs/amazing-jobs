@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-377 open jobs · 222 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+374 open jobs · 221 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -101,15 +101,14 @@ Haszno Score: **77**/100
 
 - [Informatikai referens](https://haszno.com/hu/allasok/kulso/686434) – Balatonfüred · **77**
 
-## Beck And Partners Kft. (5)
+## Beck And Partners Kft. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
 - [Cloud engineer (AWS or Azure)](https://haszno.com/hu/allasok/kulso/641778) – Hungary · **77**
 - [SAP IS-U Developer](https://haszno.com/hu/allasok/kulso/641777) – Hungary · **77**
 - [Senior CNC programozó](https://haszno.com/hu/allasok/kulso/507776) – Székesfehérvár · **78**
 - [IT Service delivery- és projektmenedzser (angol és német nyelvtudással)](https://haszno.com/hu/allasok/kulso/484122) – Hungary · **70**
-- [Rendszerszervező (software designer)](https://haszno.com/hu/allasok/kulso/475802) – Hungary · **65**
 
 ## Betsson (3)
 
@@ -243,12 +242,6 @@ Haszno Score: **76**/100
 Haszno Score: **74**/100
 
 - [IT Systems Engineer](https://haszno.com/hu/allasok/kulso/102721) – Hungary · remote · **74**
-
-## Cembra Money Bank AG (1)
-
-Haszno Score: **63**/100
-
-- [Senior Data Scientist - all genders](https://haszno.com/hu/allasok/kulso/475801) – Hungary · **63**
 
 ## Central Médiacsoport Zrt. (1)
 
@@ -1002,12 +995,6 @@ Haszno Score: **68**/100
 
 - [VIP technológiai támogató](https://haszno.com/hu/allasok/kulso/507682) – Budapest · **68**
 
-## Nonstop Consulting AG (1)
-
-Haszno Score: **60**/100
-
-- [AWS Cloud Developer](https://haszno.com/hu/allasok/kulso/475792) – Hungary · **60**
-
 ## Norsk Hydro (1)
 
 Haszno Score: **80**/100
@@ -1384,12 +1371,17 @@ Haszno Score: **82**/100
 
 - [Infrastructure Security Architect](https://haszno.com/hu/allasok/kulso/369436) – Hungary · remote · **82**
 
-## Unix Auto Kft. (2)
+## Unix Auto Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
 - [Szoftverfejlesztési Részlegvezető - ERP](https://haszno.com/hu/allasok/kulso/619696) – Budapest · **83**
-- [Full-stack fejlesztő (.NET / Angular) – medior/senior](https://haszno.com/hu/allasok/kulso/475804) – Budapest · **76**
+
+## Valeo (1)
+
+Haszno Score: **82**/100
+
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **82**
 
 ## Veeva Systems (4)
 

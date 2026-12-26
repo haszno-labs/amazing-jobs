@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-38 open jobs · 21 companies · Haszno Score 77/100
+37 open jobs · 21 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,11 +34,10 @@ Haszno Score: **70**/100
 
 - [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **70**
 
-## Flextronics International Kft. (4)
+## Flextronics International Kft. (3)
 
 Haszno Score: **85**/100
 
-- [Teszter technikus](https://haszno.com/hu/allasok/kulso/703697) – Zalaegerszeg · **85**
 - [Mérnökségi technikus SMT](https://haszno.com/hu/allasok/kulso/703696) – Zalaegerszeg · **85**
 - [Teszter technikus](https://haszno.com/hu/allasok/kulso/703695) – Zalaegerszeg · **85**
 - [Automatizálási technikus](https://haszno.com/hu/allasok/kulso/703694) – Zalaegerszeg · **85**

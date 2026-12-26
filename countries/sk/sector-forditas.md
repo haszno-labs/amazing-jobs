@@ -1,8 +1,12 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-35 open jobs · 22 companies · Haszno Score 72/100
+36 open jobs · 23 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Lektor/lektorka účtovníctva, daní a miezd pre Akadémiu účtovníctva](https://haszno.com/hu/allasok/kulso/703700) – VZDELAJ SA s. r. o. – Slovakia · remote · **79** · 🆕
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -141,6 +145,12 @@ Haszno Score: **72**/100
 Haszno Score: **84**/100
 
 - [Slovak L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/662287) – Slovakia · remote · **84**
+
+## VZDELAJ SA s. r. o. (1)
+
+Haszno Score: **79**/100
+
+- [Lektor/lektorka účtovníctva, daní a miezd pre Akadémiu účtovníctva](https://haszno.com/hu/allasok/kulso/703700) – Slovakia · remote · **79** · 🆕
 
 ## Welo Global (2)
 

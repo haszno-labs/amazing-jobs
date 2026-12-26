@@ -1,15 +1,16 @@
 # China – Kína
 
-70 open jobs · 44 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+71 open jobs · 45 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [HRBP](https://haszno.com/hu/allasok/kulso/703502) – CAXA – Beijing, China · **70** · 🆕
 - [区域总监](https://haszno.com/hu/allasok/kulso/703501) – CAXA – Ningbo, Zhejiang, China · **70** · 🆕
 - [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – CAXA – Ningbo, Zhejiang, China · **70** · 🆕
 - [AI Agent开发工程师](https://haszno.com/hu/allasok/kulso/697455) – 北京汽车研究总院有限公司 – Beijing, China · **69** · 🆕
+- [IoT Field Engineer - China &amp; Region](https://haszno.com/hu/allasok/kulso/706477) – Canonical – China · remote · **83** · 🆕
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – Welo Global – China · remote · **83** · 🆕
 - [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – 成都创信信息技术有限公司 – Qingdao, Shandong, China · **78** · 🆕
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – BJAK – China · remote · **78** · 🆕
@@ -17,8 +18,6 @@
 - [Project Data Manager](https://haszno.com/hu/allasok/kulso/684420) – Syneos Health India Private Limited – China · **88** · 🆕
 - [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – Aghanim – China · remote · **80** · 🆕
 - [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – EverAI – China · remote · **82** · 🆕
-- [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – BJAK – China · remote · **76** · 🆕
-- [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – BJAK – China · remote · **80** · 🆕
 
 ## ABB (1)
 
@@ -77,8 +76,8 @@ Haszno Score: **77**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – China · remote · **78** · 🆕
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **78** · 🆕
-- [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **80** · 🆕
-- [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – China · remote · **76** · 🆕
+- [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **80**
+- [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – China · remote · **76**
 - [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – China · remote · **80**
 - [Senior Technical Recruiter (Global)](https://haszno.com/hu/allasok/kulso/675129) – China · remote · **80**
 - [Global Recruiter](https://haszno.com/hu/allasok/kulso/675128) – China · remote · **78**
@@ -88,6 +87,12 @@ Haszno Score: **77**/100
 - [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/485547) – China · **73**
 - [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/485523) – China · **73**
 - [Engineering Manager - AI-Native Email App](https://haszno.com/hu/allasok/kulso/485478) – China · **73**
+
+## Canonical (1)
+
+Haszno Score: **83**/100
+
+- [IoT Field Engineer - China &amp; Region](https://haszno.com/hu/allasok/kulso/706477) – China · remote · **83** · 🆕
 
 ## CAXA (3)
 
@@ -135,7 +140,7 @@ Haszno Score: **78**/100
 
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **80**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **80**
-- [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **75**
+- [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **73**
 
 ## Deloitte (1)
 

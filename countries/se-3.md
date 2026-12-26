@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,869 open jobs · 2,593 companies · Haszno Score 74/100 · 🆕 103 new in 24 h
+11,880 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 108 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1163,8 +1163,8 @@ Haszno Score: **67**/100
 
 Haszno Score: **82**/100
 
-- [Restaurant Assistant – Omami, Gothenburg Central Station](https://haszno.com/hu/allasok/kulso/679747) – Göteborg · **82** · 🆕
-- [Restaurant Assistant – Omami, Gothenburg Central Station](https://haszno.com/hu/allasok/kulso/679746) – Göteborg · **82** · 🆕
+- [Restaurant Assistant – Omami, Gothenburg Central Station](https://haszno.com/hu/allasok/kulso/679747) – Göteborg · **82**
+- [Restaurant Assistant – Omami, Gothenburg Central Station](https://haszno.com/hu/allasok/kulso/679746) – Göteborg · **82**
 
 ## Ombygg Entreprenad i Sverige AB (1)
 
@@ -2489,7 +2489,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Driftchefer till Premedic Sjuktransport - Västerhaninge och Sätra](https://haszno.com/hu/allasok/kulso/679745) – Haninge · **77** · 🆕
+- [Driftchefer till Premedic Sjuktransport - Västerhaninge och Sätra](https://haszno.com/hu/allasok/kulso/679745) – Haninge · **77**
 
 ## PRESSEN MORGONTJÄNST KOMMANDITBOLAG (2)
 
@@ -2979,7 +2979,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **75**/100
 
-- [Herrfrisör](https://haszno.com/hu/allasok/kulso/679744) – Östersund · **75** · 🆕
+- [Herrfrisör](https://haszno.com/hu/allasok/kulso/679744) – Östersund · **75**
 
 ## Ragn-Sells Recycling AB (6)
 
@@ -4315,9 +4315,9 @@ Haszno Score: **75**/100
 
 ## Restaurang Hubertus Aktiebolag (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [kökschef](https://haszno.com/hu/allasok/kulso/541071) – Stockholm · **64**
+- [kökschef](https://haszno.com/hu/allasok/kulso/541071) – Stockholm · **62**
 
 ## Restaurang Rimedzo Nordby AB (1)
 
@@ -5055,6 +5055,12 @@ Haszno Score: **70**/100
 Haszno Score: **72**/100
 
 - [Skadetekniker till Sandströms Center i Spånga](https://haszno.com/hu/allasok/kulso/577922) – Stockholm · **72**
+
+## Sandströms Mureri AB (1)
+
+Haszno Score: **73**/100
+
+- [Erfarna fasadarbetare sökes till Gotland](https://haszno.com/hu/allasok/kulso/705611) – Gotland · **73** · 🆕
 
 ## Sandvik Aktiebolag (7)
 

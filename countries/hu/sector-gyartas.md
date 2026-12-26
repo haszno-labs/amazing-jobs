@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-317 open jobs · 206 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+312 open jobs · 203 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -373,11 +373,10 @@ Haszno Score: **75**/100
 
 - [AP Operátor](https://haszno.com/hu/allasok/kulso/375404) – Debrecen · **75**
 
-## Egis Gyogyszergyar Zrt. (3)
+## Egis Gyogyszergyar Zrt. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Hatóanyaggyártó üzemi szenior technológus](https://haszno.com/hu/allasok/kulso/475693) – Budapest · **73**
 - [Szenior GDP minőségbiztosító (RP)](https://haszno.com/hu/allasok/kulso/459151) – Fót · **78**
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/276556) – Budapest · **75**
 
@@ -392,12 +391,6 @@ Haszno Score: **88**/100
 Haszno Score: **81**/100
 
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629760) – Törökbálint · **81**
-
-## Elevenpark Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Műszakvezető - Élménypark](https://haszno.com/hu/allasok/kulso/475860) – Budapest · **71**
 
 ## Emika Holding Zrt. (1)
 
@@ -534,12 +527,6 @@ Haszno Score: **78**/100
 
 - [Gyártástechnológus](https://haszno.com/hu/allasok/kulso/484162) – Csongrad · **78**
 
-## Graboplast Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/475859) – Tatabánya · **68**
-
 ## Greehill Europe Kft. (1)
 
 Haszno Score: **81**/100
@@ -625,12 +612,6 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Belső ellenőr](https://haszno.com/hu/allasok/kulso/619767) – Kecskemét · **75**
-
-## Hr Fix Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Betanított Gépkezelő (szállást biztosítunk)](https://haszno.com/hu/allasok/kulso/475848) – Tatabánya · **68**
 
 ## Https Accelleron Wd Myworkdayjobs Com Accelleron Job Che Baden Product (1)
 
@@ -850,9 +831,9 @@ Haszno Score: **73**/100
 
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/491007) – Nyíregyháza · **73**
 
-## Mind-Diák Iskolaszövetkezet (10)
+## Mind-Diák Iskolaszövetkezet (9)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Gyártási és összeszerelési diák munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/660611) – Szeged · **85**
 - [Gyártásfejlesztési mérnök gyakornok](https://haszno.com/hu/allasok/kulso/638761) – Füzesgyarmat · **82**
@@ -863,7 +844,6 @@ Haszno Score: **77**/100
 - [Gyártásfejlesztő mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564013) – Budapest XXII. · **79**
 - [Gyártási és összeszerelési diák munkatárs](https://haszno.com/hu/allasok/kulso/562066) – Szeged · **75**
 - [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/559949) – Budapest X. · **76**
-- [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475750) – Hungary · **65**
 
 ## Mirelite Mirsa Zrt. (1)
 

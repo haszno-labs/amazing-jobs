@@ -4297,9 +4297,9 @@ Haszno Score: **58**/100
 
 ## Tepsivo s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Office Manager / Office Managerka a asistent/ka CEO](https://haszno.com/hu/allasok/kulso/542157) – Praha · **70**
+- [Office Manager / Office Managerka a asistent/ka CEO](https://haszno.com/hu/allasok/kulso/542157) – Praha · **67**
 
 ## TEPVOS, spol. s r.o. (1)
 
@@ -5793,9 +5793,9 @@ Haszno Score: **74**/100
 
 ## Vágner Corporation, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Performance Marketing Manager (PPC) \| Tři značky Jakuba Vágnera \| Globální růst](https://haszno.com/hu/allasok/kulso/542158) – Praha · **75**
+- [Performance Marketing Manager (PPC) \| Tři značky Jakuba Vágnera \| Globální růst](https://haszno.com/hu/allasok/kulso/542158) – Praha · **72**
 
 ## VAGONKA INTERIORS s.r.o. (6)
 

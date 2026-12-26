@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 37 new in 24 h
+4,660 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -660,14 +660,15 @@ Haszno Score: **77**/100
 - [Senior Media Planner](https://haszno.com/hu/allasok/kulso/612394) – London · **76**
 - [Principal Architect (Salesforce) - Enterprise level](https://haszno.com/hu/allasok/kulso/611996) – London · **76**
 
-## Samsara (16)
+## Samsara (17)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Staff Engineer - Telematics](https://haszno.com/hu/allasok/kulso/706250) – United Kingdom · remote · **78** · 🆕
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/696080) – United Kingdom · remote · **80** · 🆕
 - [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **77**
-- [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **77** · 🆕
-- [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – United Kingdom · **77** · 🆕
+- [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **77**
+- [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – United Kingdom · **77**
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – United Kingdom · **77**
 - [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **77**
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **77**
@@ -1488,9 +1489,9 @@ Haszno Score: **83**/100
 
 ## The Adaptavist Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Services Project Manager](https://haszno.com/hu/allasok/kulso/525723) – United Kingdom · **65**
+- [Senior Services Project Manager](https://haszno.com/hu/allasok/kulso/525723) – United Kingdom · **63**
 
 ## The Ardonagh Group (3)
 
@@ -1798,12 +1799,12 @@ Haszno Score: **81**/100
 
 ## TJX (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/684578) – United Kingdom · **77** · 🆕
 - [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **77**
-- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **72**
-- [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **72**
+- [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **70**
+- [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **70**
 
 ## TLTP Education (7)
 
@@ -2014,7 +2015,7 @@ Haszno Score: **73**/100
 
 - [Senior/Associate Asset Engineer](https://haszno.com/hu/allasok/kulso/546963) – London · **74**
 - [Associate Director - Cost Management - Some Travel Required](https://haszno.com/hu/allasok/kulso/546960) – Belfast · **74**
-- [Senior Consultant – Defence Real Estate Advisory](https://haszno.com/hu/allasok/kulso/525718) – United Kingdom · **72**
+- [Senior Consultant – Defence Real Estate Advisory](https://haszno.com/hu/allasok/kulso/525718) – United Kingdom · **70**
 
 ## Turning Point (8)
 
@@ -2029,10 +2030,12 @@ Haszno Score: **74**/100
 - [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549107) – Norwich · **71**
 - [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **78**
 
-## Twilio (1)
+## Twilio (3)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
+- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/706251) – United Kingdom · remote · **80** · 🆕
+- [Director, New Business Sales North](https://haszno.com/hu/allasok/kulso/706249) – United Kingdom · remote · **82** · 🆕
 - [Director, New Business Sales North](https://haszno.com/hu/allasok/kulso/637978) – United Kingdom · **77**
 
 ## TXP Technology x People (1)

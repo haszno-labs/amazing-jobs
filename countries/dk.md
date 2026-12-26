@@ -12,15 +12,15 @@ Haszno Score: **58**/100
 
 ## Danaher (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Field Service Engineer - Remote from Copenhagen area](https://haszno.com/hu/allasok/kulso/525570) – Denmark · **75**
+- [Field Service Engineer - Remote from Copenhagen area](https://haszno.com/hu/allasok/kulso/525570) – Denmark · **73**
 
 ## databricks (1)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [Strategic Account Executive, Life Science](https://haszno.com/hu/allasok/kulso/679343) – Denmark · remote · **80**
+- [Strategic Account Executive, Life Science](https://haszno.com/hu/allasok/kulso/679343) – Denmark · remote · **76**
 
 ## Deloitte (1)
 
@@ -48,9 +48,9 @@ Haszno Score: **65**/100
 
 ## Palo Alto Networks (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Solutions Consultant 2](https://haszno.com/hu/allasok/kulso/525608) – Denmark · **75**
+- [Solutions Consultant 2](https://haszno.com/hu/allasok/kulso/525608) – Denmark · **73**
 
 ## Rebuild (1)
 

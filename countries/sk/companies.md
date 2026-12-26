@@ -409,9 +409,9 @@ Haszno Score: **74**/100
 
 ## adm Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/412027) – Slovakia · remote · **73**
+- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/412027) – Slovakia · remote · **70**
 
 ## AdNa, s.r.o. (1)
 

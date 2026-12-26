@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-83 open jobs · 66 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+79 open jobs · 62 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -72,12 +72,6 @@ Haszno Score: **84**/100
 Haszno Score: **65**/100
 
 - [Mathematics Teacher](https://haszno.com/hu/allasok/kulso/499364) – Alapitvany · **65**
-
-## Budapesti Gepeszeti Szc Magyar Hajozasi Technikum (1)
-
-Haszno Score: **60**/100
-
-- [Matematika szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/467431) – Budapest · **60**
 
 ## Business Class Education Centre Kft. (1)
 
@@ -223,12 +217,6 @@ Haszno Score: **78**/100
 
 - [Education Assistant](https://haszno.com/hu/allasok/kulso/499233) – Budapest · **78**
 
-## Jozsefvarosi (1)
-
-Haszno Score: **60**/100
-
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467429) – Ovodak · **60**
-
 ## Kazincbarcikai Tankerületi Központ (2)
 
 Haszno Score: **70**/100
@@ -300,12 +288,6 @@ Haszno Score: **55**/100
 - [gyógypedagógus (4 fő)](https://haszno.com/hu/allasok/kulso/451877) – Hungary · **55**
 - [gyógypedagógus (1 fő)- utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/451876) – Hungary · **55**
 
-## Obudai Hetpettyes (1)
-
-Haszno Score: **60**/100
-
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/467430) – Ovoda · **60**
-
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Ko (1)
 
 Haszno Score: **78**/100
@@ -354,12 +336,6 @@ Haszno Score: **78**/100
 Haszno Score: **81**/100
 
 - [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **81**
-
-## Szaboky Adolf Altalanos és Szakkepzo (1)
-
-Haszno Score: **68**/100
-
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/467427) – Iskola · **68**
 
 ## Szederinda Óvoda és Konyha (1)
 

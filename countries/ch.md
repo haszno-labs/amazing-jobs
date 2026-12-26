@@ -213,7 +213,7 @@ Haszno Score: **72**/100
 - [Lead Lab Manager – Infrastructure &amp; Operations - IHB](https://haszno.com/hu/allasok/kulso/621319) – Elvetia · **71**
 - [Senior Counsel, Patent Litigation, Global Legal Pharma](https://haszno.com/hu/allasok/kulso/621316) – Elvetia · **69**
 - [Head of TechOps GMP Compliance](https://haszno.com/hu/allasok/kulso/621313) – Elvetia · **71**
-- [Head of Digital Portfolio &amp; Value Management – Group Finance](https://haszno.com/hu/allasok/kulso/620208) – Elvetia · **69**
+- [Head of Digital Portfolio &amp; Value Management – Group Finance](https://haszno.com/hu/allasok/kulso/620208) – Elvetia · **64**
 - [Head of Process, Data, Reporting &amp; Analytics Governance](https://haszno.com/hu/allasok/kulso/620207) – Elvetia · **69**
 - [Head of R&amp;D Quality &amp; Compliance](https://haszno.com/hu/allasok/kulso/620206) – Elvetia · **71**
 - [SHE-Beauftragter (m/w/d)](https://haszno.com/hu/allasok/kulso/620205) – Elvetia · **69**
@@ -334,10 +334,10 @@ Haszno Score: **89**/100
 
 ## Sika (5)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Business IT Supporter (inkl. VIP Support) (w/m/d)](https://haszno.com/hu/allasok/kulso/622067) – Elvetia · **69**
-- [Supply Chain Manager SSC](https://haszno.com/hu/allasok/kulso/620199) – Elvetia · **69**
+- [Supply Chain Manager SSC](https://haszno.com/hu/allasok/kulso/620199) – Elvetia · **64**
 - [International Traineeship Program - Procurement &amp; SCM -…](https://haszno.com/hu/allasok/kulso/617685) – Elvetia · **71**
 - [Praktikum Anwendungstechnik](https://haszno.com/hu/allasok/kulso/608922) – Elvetia · **74**
 - [Quality Coordinator (m/w/d) 100%](https://haszno.com/hu/allasok/kulso/555644) – Elvetia · **72**

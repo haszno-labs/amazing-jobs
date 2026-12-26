@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-66 open jobs · 58 companies · Haszno Score 76/100
+64 open jobs · 56 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,12 +41,6 @@ Haszno Score: **70**/100
 Haszno Score: **68**/100
 
 - [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **68**
-
-## Beck And Partners Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/475811) – Debrecen · **73**
 
 ## Bkk Zrt. (2)
 
@@ -237,12 +231,6 @@ Haszno Score: **82**/100
 
 - [AI Governance Expert](https://haszno.com/hu/allasok/kulso/673590) – Budapest · **82**
 
-## Mol Nyrt. (1)
-
-Haszno Score: **73**/100
-
-- [Group DS Business Compliance Junior Expert](https://haszno.com/hu/allasok/kulso/475875) – Budapest · **73**
-
 ## MŰISZ Iskolaszövetkezet (2)
 
 Haszno Score: **86**/100
@@ -336,7 +324,7 @@ Haszno Score: **63**/100
 
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/550188) – Hungary · **63**
 
-## Vois (1)
+## VOIS (1)
 
 Haszno Score: **70**/100
 

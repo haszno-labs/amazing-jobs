@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-71 open jobs · 31 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
+69 open jobs · 31 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -147,9 +147,9 @@ Haszno Score: **78**/100
 
 - [Illetményszámfejtési referens (Miskolc)](https://haszno.com/hu/allasok/kulso/475784) – Miskolc · **78**
 
-## Mind-Diák Iskolaszövetkezet (9)
+## Mind-Diák Iskolaszövetkezet (7)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/562048) – Miskolc · **76**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/562047) – Miskolc · **80**
@@ -158,8 +158,6 @@ Haszno Score: **77**/100
 - [HR gyakornok toborzási területen](https://haszno.com/hu/allasok/kulso/562043) – Miskolc · **80**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/562042) – Miskolc · **80**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/559950) – Miskolc · **80**
-- [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/475783) – Miskolc · **73**
-- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/475782) – Miskolc · **73**
 
 ## Miskolc Megyei Jogú Város Polgármesteri Hivatala (1)
 

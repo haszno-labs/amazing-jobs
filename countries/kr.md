@@ -1,16 +1,15 @@
 # South Korea – Dél-Korea
 
-28 open jobs · 14 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+28 open jobs · 14 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/688742) – Welo Global – South Korea · remote · **81** · 🆕
 - [Customer Success Producer (South Korea)](https://haszno.com/hu/allasok/kulso/688783) – Aghanim – South Korea · remote · **80** · 🆕
 - [Senior Regional Marketing Manager](https://haszno.com/hu/allasok/kulso/688785) – GitLab – South Korea · remote · **81** · 🆕
 - [Enterprise Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/688787) – GitLab – South Korea · remote · **83** · 🆕
-- [Mobile UI Designer](https://haszno.com/hu/allasok/kulso/684014) – BJAK – South Korea · remote · **76** · 🆕
 
 ## Aghanim (1)
 
@@ -22,7 +21,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **79**/100
 
-- [Mobile UI Designer](https://haszno.com/hu/allasok/kulso/684014) – South Korea · remote · **76** · 🆕
+- [Mobile UI Designer](https://haszno.com/hu/allasok/kulso/684014) – South Korea · remote · **76**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631337) – South Korea · **80**
 - [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/631333) – South Korea · **80**
 - [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/631330) – South Korea · **80**

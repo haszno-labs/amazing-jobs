@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-169 open jobs · 117 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+167 open jobs · 116 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -320,12 +320,6 @@ Haszno Score: **68**/100
 
 - [Customer Service Operations Analyst](https://haszno.com/hu/allasok/kulso/484078) – Hungary · **68**
 
-## Interspar (1)
-
-Haszno Score: **60**/100
-
-- [Vevőszolgálati vezető-helyettes (Debrecen) (Debrecen)](https://haszno.com/hu/allasok/kulso/375418) – Debrecen · **60**
-
 ## Jab Josef Anstoetz Kg Magyarországi Kozvetlen Kereskedelmi Kepviselete (1)
 
 Haszno Score: **70**/100
@@ -357,12 +351,11 @@ Haszno Score: **78**/100
 
 - [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **78**
 
-## Magyar Posta Zrt. (2)
+## Magyar Posta Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **85**/100
 
 - [Postai ügyfélszolgálati ügyintéző/Kiosztó-leszámoló-rovatoló](https://haszno.com/hu/allasok/kulso/650874) – Monor · **85**
-- [Postai ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/375427) – Dunakeszi · **70**
 
 ## Mao Direkt Import Kft. (1)
 
@@ -599,9 +592,9 @@ Haszno Score: **64**/100
 
 ## ShopFully (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [International Partner Development Manager (Account &amp; Client Success) - Maternity Cover](https://haszno.com/hu/allasok/kulso/462753) – Hungary · **61**
+- [International Partner Development Manager (Account &amp; Client Success) - Maternity Cover](https://haszno.com/hu/allasok/kulso/462753) – Hungary · **59**
 
 ## Signal Computer Kft. (1)
 

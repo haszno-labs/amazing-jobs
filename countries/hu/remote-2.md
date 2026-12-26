@@ -1,12 +1,86 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,619 open jobs · 1,288 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
+3,626 open jobs · 1,291 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Talent Inc. (1)
+
+Haszno Score: **78**/100
+
+- [International Delivery Manager](https://haszno.com/hu/allasok/kulso/243385) – remote · **78**
+
+## Talent Shore (2)
+
+Haszno Score: **73**/100
+
+- [Head of Growth &amp; Marketing](https://haszno.com/hu/allasok/kulso/318312) – remote · **75**
+- [Marketing Director (Growth)](https://haszno.com/hu/allasok/kulso/283375) – remote · **71**
+
+## TalentCloud Group (1)
+
+Haszno Score: **68**/100
+
+- [Senior Customer Support Engineer (EMEA) - Remote](https://haszno.com/hu/allasok/kulso/351627) – remote · **68**
+
+## Talenteek (1)
+
+Haszno Score: **71**/100
+
+- [Product Manager – AI &amp; 3D](https://haszno.com/hu/allasok/kulso/651396) – remote · **71**
+
+## TalentIn (3)
+
+Haszno Score: **74**/100
+
+- [Chief Financial Officer for iGaming Operator](https://haszno.com/hu/allasok/kulso/538198) – remote · **78**
+- [Head of Product / CPO for Gaming Product Company](https://haszno.com/hu/allasok/kulso/536032) – remote · **74**
+- [Lead/Head of Product for Casual Games Company](https://haszno.com/hu/allasok/kulso/410935) – remote · **69**
+
+## talentspring (1)
+
+Haszno Score: **68**/100
+
+- [Payroll Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/295386) – remote · **68**
+
+## TalentTekPro (2)
+
+Haszno Score: **60**/100
+
+- [AI Trainer (evaluation for model and human check)](https://haszno.com/hu/allasok/kulso/295370) – remote · **45**
+- [Junior Full stack enineer](https://haszno.com/hu/allasok/kulso/293830) – remote · **75**
+
+## Talentuch (3)
+
+Haszno Score: **68**/100
+
+- [FullStack Developer - web and mobile (Python/mobile stack/TypeScript) - Based in](https://haszno.com/hu/allasok/kulso/463274) – remote · **69**
+- [Head of User Acquisition - Europe-based candidate only](https://haszno.com/hu/allasok/kulso/233137) – remote · **68**
+- [Ad Operations Manager - Programmatic (Display and Video) - based in Europe only](https://haszno.com/hu/allasok/kulso/222433) – remote · **66**
+
+## talixo (1)
+
+Haszno Score: **77**/100
+
+- [Fleet Key Account Manager (German speaking)](https://haszno.com/hu/allasok/kulso/659728) – remote · **77**
+
+## Talogy (2)
+
+Haszno Score: **78**/100
+
+- [AI Senior Software Engineer](https://haszno.com/hu/allasok/kulso/461489) – remote · **78**
+- [AI Engineering Lead](https://haszno.com/hu/allasok/kulso/446839) – remote · **78**
+
+## Tameson (2)
+
+Haszno Score: **70**/100
+
+- [Head of Technical Content](https://haszno.com/hu/allasok/kulso/331159) – remote · **73**
+- [Marketing Analytics Specialist - Paid Acquisition](https://haszno.com/hu/allasok/kulso/185234) – remote · **67**
 
 ## Tangible (4)
 
@@ -263,12 +337,6 @@ Haszno Score: **69**/100
 Haszno Score: **72**/100
 
 - [Sales Team Manager](https://haszno.com/hu/allasok/kulso/69170) – remote · **72**
-
-## Tidio (1)
-
-Haszno Score: **68**/100
-
-- [Freelance YouTube Presenter &amp; Editor (AI-first B2B SaaS, UGC-style)](https://haszno.com/hu/allasok/kulso/423487) – remote · **68**
 
 ## Tiens (1)
 
@@ -820,9 +888,9 @@ Haszno Score: **78**/100
 
 ## Vesta Software Group (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/411940) – remote · **81**
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/411940) – remote · **78**
 - [Head of M&amp;A (Pallas)](https://haszno.com/hu/allasok/kulso/70) – remote · **72**
 
 ## Veta Virtual (19)
@@ -1346,12 +1414,11 @@ Haszno Score: **60**/100
 
 - [Agentforce AI Maestro](https://haszno.com/hu/allasok/kulso/442657) – remote · **60**
 
-## Xentral ERP Software (3)
+## Xentral ERP Software (2)
 
 Haszno Score: **71**/100
 
 - [Werkstudent (m/w/d) Customer Success Ops - Remote](https://haszno.com/hu/allasok/kulso/479978) – remote · **73**
-- [HR Business Partner (m/f/d) - Remote](https://haszno.com/hu/allasok/kulso/299864) – remote · **72**
 - [HR Business Partner (m/f/d)](https://haszno.com/hu/allasok/kulso/299786) – remote · **68**
 
 ## XION (2)

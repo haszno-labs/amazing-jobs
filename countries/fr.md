@@ -1,10 +1,10 @@
 # France – Franciaország
 
-709 open jobs · 91 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
+709 open jobs · 91 companies · Haszno Score 74/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Deloitte – Grenoble, Auvergne-Rhône-Alpes, France · **78** · 🆕
 - [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – SEIDOR – France · **77** · 🆕
@@ -29,8 +29,6 @@
 - [INTERNSHIP – IMAGE ASSISTANT (F/H/X) - APRIL 2027](https://haszno.com/hu/allasok/kulso/683057) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
 - [Stage – Assistant(e) Développement PAP Broderie(F/H) Mars…](https://haszno.com/hu/allasok/kulso/683058) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – Ofelia – France · **70** · 🆕
-- [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – Samsara – France · **77** · 🆕
-- [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – BJAK – France · remote · **78** · 🆕
 
 ## Accenture France (1)
 
@@ -46,11 +44,11 @@ Haszno Score: **69**/100
 
 ## Ad's up Consulting (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Consultant.e Senior SEO &amp; GEO - Paris ou full remote H/F](https://haszno.com/hu/allasok/kulso/525726) – France · **68**
-- [Team Leader SEO / GEO - Full remote (France) H/F](https://haszno.com/hu/allasok/kulso/525677) – France · **68**
-- [Consultant.e Senior SEO &amp; GEO - Full remote H/F](https://haszno.com/hu/allasok/kulso/525579) – France · **68**
+- [Consultant.e Senior SEO &amp; GEO - Paris ou full remote H/F](https://haszno.com/hu/allasok/kulso/525726) – France · **66**
+- [Team Leader SEO / GEO - Full remote (France) H/F](https://haszno.com/hu/allasok/kulso/525677) – France · **66**
+- [Consultant.e Senior SEO &amp; GEO - Full remote H/F](https://haszno.com/hu/allasok/kulso/525579) – France · **66**
 
 ## Advanced Machine Intelligence (3)
 
@@ -146,7 +144,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **78**/100
 
-- [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – France · remote · **78** · 🆕
+- [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – France · remote · **78**
 
 ## CENTRIC SOFTWARE INC (1)
 
@@ -781,7 +779,7 @@ Haszno Score: **72**/100
 - [Security Manager F/H](https://haszno.com/hu/allasok/kulso/622062) – Franta · **69**
 - [Business Manager Digital Data &amp; IA F/H](https://haszno.com/hu/allasok/kulso/622061) – Franta · **69**
 - [Expert réseau d'accès mobile F/H](https://haszno.com/hu/allasok/kulso/622059) – Franta · **69**
-- [Consultant.e Chef de projet réseaux télécom F/H](https://haszno.com/hu/allasok/kulso/622057) – Franta · **69**
+- [Consultant.e Chef de projet réseaux télécom F/H](https://haszno.com/hu/allasok/kulso/622057) – Franta · **64**
 - [Architect PHP/Symfony F/H](https://haszno.com/hu/allasok/kulso/622053) – Franta · **69**
 - [Consultant confirmé F/H](https://haszno.com/hu/allasok/kulso/622051) – Franta · **69**
 - [Tech lead PHP/ Angular F/H](https://haszno.com/hu/allasok/kulso/622050) – Franta · **69**
@@ -934,10 +932,10 @@ Haszno Score: **72**/100
 
 ## Palo Alto Networks (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Domain Consultant 2](https://haszno.com/hu/allasok/kulso/525742) – France · **75**
-- [Cortex Domain Pre-Sales Consultant](https://haszno.com/hu/allasok/kulso/525700) – France · **75**
+- [Domain Consultant 2](https://haszno.com/hu/allasok/kulso/525742) – France · **73**
+- [Cortex Domain Pre-Sales Consultant](https://haszno.com/hu/allasok/kulso/525700) – France · **73**
 
 ## Parexel (1)
 
@@ -1046,7 +1044,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **77** · 🆕
+- [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **77**
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **71**
 - [Customer Success Account Manager, Mid-Market](https://haszno.com/hu/allasok/kulso/455566) – France · remote · **71**
 

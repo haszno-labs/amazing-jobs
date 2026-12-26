@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-340 open jobs · 50 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+340 open jobs · 50 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Red Bull GmbH – Austria · **84** · 🆕
 - [Senior Immobilienanalyst\:in für Datenmanagement &amp;…](https://haszno.com/hu/allasok/kulso/686454) – ÖBB – Austria · **74** · 🆕
@@ -12,7 +12,6 @@
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/683054) – SPAR Österreich – Austria · **76** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/683059) – SPAR Österreich – Austria · **76** · 🆕
 - [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Andritz Group – Austria · **74** · 🆕
-- [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – BJAK – Austria · remote · **76** · 🆕
 
 ## A1 Telekom Austria (10)
 
@@ -57,13 +56,13 @@ Haszno Score: **71**/100
 - [Technical Procurement Expert - Semi-finished &amp; Raw Material](https://haszno.com/hu/allasok/kulso/552612) – Austria · **72**
 - [Support Engineer für SCADA- und OT-Systeme (m/w/d)](https://haszno.com/hu/allasok/kulso/548298) – Austria · **67**
 - [Hydraulic Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/548296) – Austria · **74**
-- [Werkstudent (m/f/d) im Bereich Material Science für 6h/Woche](https://haszno.com/hu/allasok/kulso/544526) – Austria · **74**
+- [Werkstudent (m/f/d) im Bereich Material Science für 6h/Woche](https://haszno.com/hu/allasok/kulso/544526) – Austria · **72**
 
 ## BJAK (6)
 
 Haszno Score: **76**/100
 
-- [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – Austria · remote · **76** · 🆕
+- [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – Austria · remote · **76**
 - [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Austria · remote · **76**
 - [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **76**
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **76**
@@ -351,13 +350,13 @@ Haszno Score: **75**/100
 
 ## Red Bull GmbH (23)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Austria · **84** · 🆕
 - [(Junior) Marketing Controller](https://haszno.com/hu/allasok/kulso/683086) – Austria · **84**
 - [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/645458) – Austria · **84**
 - [IT Security Manager – Global Infrastructure](https://haszno.com/hu/allasok/kulso/645448) – Austria · **86**
-- [Legal Counsel M&amp;A](https://haszno.com/hu/allasok/kulso/622010) – Austria · **79**
+- [Legal Counsel M&amp;A](https://haszno.com/hu/allasok/kulso/622010) – Austria · **74**
 - [Internship International Category](https://haszno.com/hu/allasok/kulso/619001) – Austria · **79**
 - [HR Data &amp; Planning Specialist](https://haszno.com/hu/allasok/kulso/618089) – Austria · **77**
 - [Logistics Sustainability Specialist](https://haszno.com/hu/allasok/kulso/616159) – Austria · **79**

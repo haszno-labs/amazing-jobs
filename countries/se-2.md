@@ -1,10 +1,23 @@
 # Sweden – Svédország
 
-11,869 open jobs · 2,593 companies · Haszno Score 74/100 · 🆕 103 new in 24 h
+11,880 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 108 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
+
+## Fröets Förskola Varberg Ekonomisk förening (1)
+
+Haszno Score: **69**/100
+
+- [Rektor till Fröets förskola - 30%](https://haszno.com/hu/allasok/kulso/638885) – Varberg · **69**
+
+## Frösunda Omsorg AB (2)
+
+Haszno Score: **80**/100
+
+- [Verksamhetschef inom LSS till gruppboende i Uppsala](https://haszno.com/hu/allasok/kulso/636505) – Uppsala · **80**
+- [Vi behöver fler TIM vikarier på Vilbo SoL boende, Undersköterska/Pedagog .](https://haszno.com/hu/allasok/kulso/586419) – Ystad · **80**
 
 ## Frösunda Personlig Assistans AB (7)
 
@@ -2978,10 +2991,11 @@ Haszno Score: **77**/100
 - [Systemutvecklare för fordonsbranchen på spännande resa](https://haszno.com/hu/allasok/kulso/584283) – Mölndal · **75**
 - [Erfaren Infor M3-konsult till Meridion](https://haszno.com/hu/allasok/kulso/577890) – Stockholm · **75**
 
-## Jobway AB (19)
+## Jobway AB (20)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [KMA-specialist \| Göteborg](https://haszno.com/hu/allasok/kulso/705608) – Göteborg · **82** · 🆕
 - [Projektledare \| Stockholm](https://haszno.com/hu/allasok/kulso/640478) – Stockholm · **82**
 - [Elektriker \| Stockholm](https://haszno.com/hu/allasok/kulso/636486) – Solna · **82**
 - [Driftchef \| Stockholm](https://haszno.com/hu/allasok/kulso/634621) – Stockholm · **82**
@@ -6419,10 +6433,10 @@ Haszno Score: **74**/100
 
 ## Möllstrands Trafikskola AB (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Receptionist](https://haszno.com/hu/allasok/kulso/608553) – Helsingborg · **75**
-- [MC - AM Trafiklärare](https://haszno.com/hu/allasok/kulso/541069) – Helsingborg · **75**
+- [MC - AM Trafiklärare](https://haszno.com/hu/allasok/kulso/541069) – Helsingborg · **73**
 
 ## Mölndals kommun (15)
 

@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-171 open jobs · 113 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
+171 open jobs · 113 companies · Haszno Score 72/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [NOC Engineer](https://haszno.com/hu/allasok/kulso/697287) – 8x8 – Philippines · **70** · 🆕
 - [Project Assistant - Full Remote](https://haszno.com/hu/allasok/kulso/697355) – Cube Care – Philippines · **77** · 🆕
@@ -18,8 +18,6 @@
 - [Talent Attraction Specialist - APAC](https://haszno.com/hu/allasok/kulso/684499) – WilsonHCG EMEA Ltd – Philippines · **85** · 🆕
 - [AU Intermediate Bookkeeper](https://haszno.com/hu/allasok/kulso/684566) – hammerjack – Philippines · **70** · 🆕
 - [Psychometricians](https://haszno.com/hu/allasok/kulso/684596) – Remote Raven – Philippines · **75** · 🆕
-- [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Plan Left – Philippines · **70** · 🆕
-- [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – BJAK – Philippines · remote · **76** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -99,7 +97,7 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – Philippines · remote · **76** · 🆕
-- [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **76** · 🆕
+- [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **76**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Philippines · **80**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Philippines · **80**
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/626836) – Philippines · **80**
@@ -478,7 +476,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Philippines · **70** · 🆕
+- [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Philippines · **70**
 
 ## Pontoon Solutions (1)
 

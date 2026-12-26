@@ -1,11 +1,12 @@
 # Netherlands – Hollandia
 
-177 open jobs · 65 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+178 open jobs · 65 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Grafana Labs – Netherlands · remote · **80** · 🆕
 - [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Exotec – Netherlands · **75** · 🆕
 - [HR Operations Manager](https://haszno.com/hu/allasok/kulso/697291) – Exotec – Netherlands · **75** · 🆕
 - [Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX](https://haszno.com/hu/allasok/kulso/697290) – Exotec – Netherlands · **75** · 🆕
@@ -193,10 +194,11 @@ Haszno Score: **78**/100
 - [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **76**
 - [Solutions Architect - NL](https://haszno.com/hu/allasok/kulso/426948) – Netherlands · remote · **76**
 
-## Grafana Labs (3)
+## Grafana Labs (4)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Netherlands · remote · **80** · 🆕
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **78**
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Netherlands · **72**
 - [Manager, Solutions Engineering \| NorBen \| Remote](https://haszno.com/hu/allasok/kulso/516721) – Netherlands · remote · **78**
@@ -345,9 +347,9 @@ Haszno Score: **78**/100
 
 ## Palo Alto Networks (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Commercial Sales Manager - Netherlands](https://haszno.com/hu/allasok/kulso/525598) – Netherlands · **75**
+- [Commercial Sales Manager - Netherlands](https://haszno.com/hu/allasok/kulso/525598) – Netherlands · **73**
 
 ## Qargo (1)
 

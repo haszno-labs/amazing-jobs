@@ -1,11 +1,13 @@
 # Brazil – Brazília
 
-341 open jobs · 211 companies · Haszno Score 71/100 · 🆕 19 new in 24 h
+343 open jobs · 212 companies · Haszno Score 71/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
+- [Principal Presales Engineer, Product Specialist](https://haszno.com/hu/allasok/kulso/706465) – Twilio – Brazil · remote · **82** · 🆕
+- [Presales Architect](https://haszno.com/hu/allasok/kulso/706466) – Twilio – Brazil · remote · **80** · 🆕
 - [Engenheiro de IA III](https://haszno.com/hu/allasok/kulso/697380) – Neoway – Brazil · **73** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Mindrift – Brazil · **77** · 🆕
 - [Software Engineer \| F&amp;I (Java, Spring Boot e React)](https://haszno.com/hu/allasok/kulso/697412) – DealerSpace – Brazil · **73** · 🆕
@@ -24,7 +26,6 @@
 - [Junior AI Full-Stack Developer](https://haszno.com/hu/allasok/kulso/684535) – Concurrences – Brazil · **73** · 🆕
 - [IMMEDIATE HIRE-Ivalua Consultant](https://haszno.com/hu/allasok/kulso/684002) – Distro – Brazil · remote · **76** · 🆕
 - [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/680692) – FullStack – Belo Horizonte, Minas Gerais, Brazil · remote · **76** · 🆕
-- [AI Agents AI Strategist \| Specialist](https://haszno.com/hu/allasok/kulso/680004) – AIR – Brazil · **77** · 🆕
 
 ## +A Educação (1)
 
@@ -70,7 +71,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [AI Agents AI Strategist \| Specialist](https://haszno.com/hu/allasok/kulso/680004) – Brazil · **77** · 🆕
+- [AI Agents AI Strategist \| Specialist](https://haszno.com/hu/allasok/kulso/680004) – Brazil · **77**
 - [Analista Funcional Salesforce Sr](https://haszno.com/hu/allasok/kulso/638111) – Brazil · **77**
 - [AI Engineer Mid/Senior \| Remote](https://haszno.com/hu/allasok/kulso/638104) – Brazil · **77**
 - [BigData Data Analyst Specialist \| Remote](https://haszno.com/hu/allasok/kulso/638078) – Brazil · **77**
@@ -341,11 +342,11 @@ Haszno Score: **73**/100
 
 ## Conduent (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Analista de Compras Junior](https://haszno.com/hu/allasok/kulso/525672) – Brazil · **72**
-- [Analista de Atendimento Técnico III](https://haszno.com/hu/allasok/kulso/525671) – Brazil · **72**
-- [Analista de Compras Pleno](https://haszno.com/hu/allasok/kulso/525602) – Brazil · **72**
+- [Analista de Compras Junior](https://haszno.com/hu/allasok/kulso/525672) – Brazil · **70**
+- [Analista de Atendimento Técnico III](https://haszno.com/hu/allasok/kulso/525671) – Brazil · **70**
+- [Analista de Compras Pleno](https://haszno.com/hu/allasok/kulso/525602) – Brazil · **70**
 
 ## Contabilizei (5)
 
@@ -583,9 +584,9 @@ Haszno Score: **73**/100
 
 ## Genesys (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Red Team Engagement Manager, Information Security](https://haszno.com/hu/allasok/kulso/525733) – Brazil · **70**
+- [Red Team Engagement Manager, Information Security](https://haszno.com/hu/allasok/kulso/525733) – Brazil · **68**
 
 ## GitLab (4)
 
@@ -1282,6 +1283,13 @@ Haszno Score: **74**/100
 
 - [Adobe Multi-Solution Architect (Firefly / GenStudio / Commerce) - Advertising](https://haszno.com/hu/allasok/kulso/573016) – Brazil · remote · **73**
 - [Senior Full-stack Engineer (Java/Go) - Media (Brazil)](https://haszno.com/hu/allasok/kulso/476837) – Brazil · remote · **75**
+
+## Twilio (2)
+
+Haszno Score: **81**/100
+
+- [Presales Architect](https://haszno.com/hu/allasok/kulso/706466) – Brazil · remote · **80** · 🆕
+- [Principal Presales Engineer, Product Specialist](https://haszno.com/hu/allasok/kulso/706465) – Brazil · remote · **82** · 🆕
 
 ## UNIAO SOCIAL CAMILIANA (1)
 
