@@ -1,10 +1,10 @@
 # Netherlands – Hollandia
 
-177 open jobs · 65 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+177 open jobs · 65 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Exotec – Netherlands · **75** · 🆕
 - [HR Operations Manager](https://haszno.com/hu/allasok/kulso/697291) – Exotec – Netherlands · **75** · 🆕
@@ -18,7 +18,6 @@
 - [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – McDermott – Netherlands · **73** · 🆕
 - [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Qargo – Netherlands · **70** · 🆕
 - [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Mindler AB – Netherlands · **83** · 🆕
-- [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Futurewhiz – Netherlands · **70** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -181,7 +180,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Netherlands · **70** · 🆕
+- [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Netherlands · **70**
 
 ## GitLab (6)
 

@@ -1106,7 +1106,7 @@
 
 ## Koronco (1)
 
-- [Elszámoltató adminisztrátor](https://haszno.com/hu/allasok/kulso/170982) – Rudi Transport Kft. – Koronco · **76**
+- [Elszámoltató adminisztrátor](https://haszno.com/hu/allasok/kulso/170982) – Rudi Transport Kft. – Koronco · **72**
 
 ## Koroshegy (1)
 
@@ -1750,7 +1750,7 @@
 
 ## Sopron (13)
 
-- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Velux Magyarország Lkr Kft. – Sopron · **81** · 🆕
+- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Velux Magyarország Lkr Kft. – Sopron · **81**
 - [Kútkezelő-Shop eladó](https://haszno.com/hu/allasok/kulso/641772) – Eventus Sopron Kft. – Sopron · **78**
 - [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Győri Tankerületi Központ – Sopron · **82**
 - [Vevőszolgálati menedzser](https://haszno.com/hu/allasok/kulso/620218) – The HEINEKEN Company – Sopron · **75**

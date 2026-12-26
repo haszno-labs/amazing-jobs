@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,869 open jobs · 2,593 companies · Haszno Score 74/100 · 🆕 109 new in 24 h
+11,869 open jobs · 2,593 companies · Haszno Score 74/100 · 🆕 104 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4831,7 +4831,7 @@ Haszno Score: **80**/100
 - [Operatör med känsla för underhåll och mekanik sökes!](https://haszno.com/hu/allasok/kulso/697589) – Örkelljunga · **82** · 🆕
 - [Eftermarknadsansvarig till Svensk Husproduktion](https://haszno.com/hu/allasok/kulso/677960) – Haninge · **82**
 - [Löneadministratör](https://haszno.com/hu/allasok/kulso/677959) – Kristianstad · **82**
-- [Fabrikschef till välrenommerad husfabrik](https://haszno.com/hu/allasok/kulso/677956) – Bromölla · **82** · 🆕
+- [Fabrikschef till välrenommerad husfabrik](https://haszno.com/hu/allasok/kulso/677956) – Bromölla · **82**
 - [Maskinoperatör till Kiviks musteri](https://haszno.com/hu/allasok/kulso/636597) – Simrishamn · **82**
 - [CNC-operatör fräs](https://haszno.com/hu/allasok/kulso/636517) – Ystad · **82**
 - [Montör till internationell industriverksamhet](https://haszno.com/hu/allasok/kulso/636501) – Trelleborg · **82**

@@ -5197,9 +5197,9 @@ Haszno Score: **67**/100
 
 ## Deloitte (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Brno, South Moravia, Czech Republic · **80**
+- [Junior AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/618212) – Brno, South Moravia, Czech Republic · **75**
 
 ## Deloitte Advisory s.r.o. (1)
 

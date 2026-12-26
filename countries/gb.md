@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 41 new in 24 h
+4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 40 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
 
 - [Marketing &amp; BD Officer](https://haszno.com/hu/allasok/kulso/697335) – Securys Limited – United Kingdom · **78** · 🆕
 - [ELEVATE Lead Development Representative (French Speaker)](https://haszno.com/hu/allasok/kulso/697336) – ELEVATE – United Kingdom · **75** · 🆕
@@ -48,7 +48,6 @@
 - [VP Strategic Accounts](https://haszno.com/hu/allasok/kulso/680009) – Benifex – United Kingdom · **70** · 🆕
 - [Insegnante per Aiuto Compiti \| 2027](https://haszno.com/hu/allasok/kulso/680017) – LeTueLezioni – United Kingdom · **77** · 🆕
 - [Account Based Marketing Manager](https://haszno.com/hu/allasok/kulso/680022) – Newforma – United Kingdom · **70** · 🆕
-- … 1 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -7409,7 +7408,7 @@ Haszno Score: **70**/100
 
 ## Red 5 People Ltd (11)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Family Support Team Manager](https://haszno.com/hu/allasok/kulso/633259) – London · **82**
 - [Night Support Worker - Young People](https://haszno.com/hu/allasok/kulso/618695) – Trowbridge · **84**
@@ -7420,8 +7419,8 @@ Haszno Score: **82**/100
 - [Mental Health Career Coach](https://haszno.com/hu/allasok/kulso/544289) – Uxbridge · **80**
 - [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544284) – Uxbridge · **82**
 - [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544277) – London · **82**
-- [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/541691) – Uxbridge · **84**
-- [Business Development Executive – Charity Sector](https://haszno.com/hu/allasok/kulso/541689) – Uxbridge · **82**
+- [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/541691) – Uxbridge · **82**
+- [Business Development Executive – Charity Sector](https://haszno.com/hu/allasok/kulso/541689) – Uxbridge · **80**
 
 ## Red Hat (2)
 

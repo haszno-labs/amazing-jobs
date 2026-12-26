@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,601 open jobs · 1,031 companies · Haszno Score 74/100 · 🆕 112 new in 24 h
+2,601 open jobs · 1,031 companies · Haszno Score 74/100 · 🆕 111 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (112)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (111)
 
 - [Lead Development Representative - German Speaker](https://haszno.com/hu/allasok/kulso/697328) – ELEVATE – Germany · **75** · 🆕
 - [Marketing Manager (m/w/d) – Performance Marketing, E-Commerce &amp; Content](https://haszno.com/hu/allasok/kulso/697388) – JayKay GmbH – Germany · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Social Media Manager (Mensch)](https://haszno.com/hu/allasok/kulso/689018) – wppmedia – Cologne · **76** · 🆕
 - [Account Executive, Commercial - Public Accounts](https://haszno.com/hu/allasok/kulso/689020) – Veeam Software – Remote, Remote · **76** · 🆕
 - [Enterprise Systems Principal](https://haszno.com/hu/allasok/kulso/689027) – The Exploration Company – Munich · **82** · 🆕
-- … 72 more, marked 🆕 in the company list (all parts)
+- … 71 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -899,9 +899,9 @@ Haszno Score: **75**/100
 
 Haszno Score: **71**/100
 
-- [Ausbildung Fachkraft für Lagerlogistik (w/m/d) 2027](https://haszno.com/hu/allasok/kulso/618032) – Germania · **69**
+- [Ausbildung Fachkraft für Lagerlogistik (w/m/d) 2027](https://haszno.com/hu/allasok/kulso/618032) – Germania · **64**
 - [Ausbildung Mechatroniker (w/m/d) 2027](https://haszno.com/hu/allasok/kulso/618031) – Germania · **69**
-- [Ausbildung Maschinen- und Anlagenführer (w/m/d) 2027](https://haszno.com/hu/allasok/kulso/618027) – Germania · **69**
+- [Ausbildung Maschinen- und Anlagenführer (w/m/d) 2027](https://haszno.com/hu/allasok/kulso/618027) – Germania · **64**
 - [Payroll Specialist (w/m/d)](https://haszno.com/hu/allasok/kulso/616144) – Germania · **69**
 - [Pharmareferent Dermatologie - Region Hamburg /…](https://haszno.com/hu/allasok/kulso/612849) – Germania · **72**
 - [Pharmareferent Dermatologie - Region Jena / Thüringen /…](https://haszno.com/hu/allasok/kulso/612848) – Germania · **72**
@@ -1814,10 +1814,10 @@ Haszno Score: **65**/100
 
 ## Deloitte (4)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Consultant AI Engineering (m/w/d)](https://haszno.com/hu/allasok/kulso/618211) – Berlin, Germany · remote · **78**
-- [Consultant AI Engineering (m/w/d) in Frankfurt (Main)](https://haszno.com/hu/allasok/kulso/618209) – Frankfurt, Hesse, Germany · remote · **78**
+- [Consultant AI Engineering (m/w/d)](https://haszno.com/hu/allasok/kulso/618211) – Berlin, Germany · remote · **73**
+- [Consultant AI Engineering (m/w/d) in Frankfurt (Main)](https://haszno.com/hu/allasok/kulso/618209) – Frankfurt, Hesse, Germany · remote · **73**
 - [Consultant AI Engineering (m/w/d) in Hamburg](https://haszno.com/hu/allasok/kulso/588153) – Hamburg, Germany · remote · **73**
 - [Consultant AI Engineering (m/w/d) in Hannover](https://haszno.com/hu/allasok/kulso/576620) – Hannover, Lower Saxony, Germany · remote · **71**
 
@@ -5775,7 +5775,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Account Executive - Northern Germany](https://haszno.com/hu/allasok/kulso/680050) – Germany · **70** · 🆕
+- [Account Executive - Northern Germany](https://haszno.com/hu/allasok/kulso/680050) – Germany · **70**
 
 ## raucherpause.de (1)
 

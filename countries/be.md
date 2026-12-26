@@ -16,11 +16,11 @@
 
 ## AB InBev (12)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Global Specialist, Warehouse Management Systems](https://haszno.com/hu/allasok/kulso/683096) – Belgia · **86**
 - [Packaging Scheduler](https://haszno.com/hu/allasok/kulso/620185) – Belgia · **79**
-- [First Line Manager Utilities](https://haszno.com/hu/allasok/kulso/617945) – Belgia · **77**
+- [First Line Manager Utilities](https://haszno.com/hu/allasok/kulso/617945) – Belgia · **72**
 - [Customer Experience Representative Horeca](https://haszno.com/hu/allasok/kulso/617628) – Belgia · **77**
 - [First Line Manager Packaging Stella Artois Brouwerij](https://haszno.com/hu/allasok/kulso/617408) – Belgia · **79**
 - [Category Buyer Capex &amp; MRO](https://haszno.com/hu/allasok/kulso/614232) – Belgia · **79**

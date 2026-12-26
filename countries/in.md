@@ -1,10 +1,10 @@
 # India
 
-330 open jobs · 216 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
+330 open jobs · 216 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Video &amp; Image Curation Intern](https://haszno.com/hu/allasok/kulso/697392) – Unravel Technologies – India · **70** · 🆕
 - [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689724) – Study.com – India · **73** · 🆕
@@ -26,8 +26,6 @@
 - [Frontend Engineer - India](https://haszno.com/hu/allasok/kulso/680023) – Pixibo – India · **70** · 🆕
 - [Lead- Growth](https://haszno.com/hu/allasok/kulso/680030) – BrowserStack – India · **73** · 🆕
 - [GCP Cloud Administrator](https://haszno.com/hu/allasok/kulso/680033) – Rackspace US, Inc. – India · **83** · 🆕
-- [RPA-CoPilot Automation Developer and Support Engineer](https://haszno.com/hu/allasok/kulso/680049) – Parexel – India · **80** · 🆕
-- [Senior Analyst, Platform Managed Services](https://haszno.com/hu/allasok/kulso/680054) – Novatus Global Ltd – India · **78** · 🆕
 
 ## 30 Sundays (1)
 
@@ -882,7 +880,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Senior Analyst, Platform Managed Services](https://haszno.com/hu/allasok/kulso/680054) – India · **78** · 🆕
+- [Senior Analyst, Platform Managed Services](https://haszno.com/hu/allasok/kulso/680054) – India · **78**
 
 ## NTT DATA (1)
 
@@ -955,7 +953,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [RPA-CoPilot Automation Developer and Support Engineer](https://haszno.com/hu/allasok/kulso/680049) – India · **80** · 🆕
+- [RPA-CoPilot Automation Developer and Support Engineer](https://haszno.com/hu/allasok/kulso/680049) – India · **80**
 - [Regulatory Affairs Consultant, Biologics- CMC Post Approval Variations](https://haszno.com/hu/allasok/kulso/671093) – India · **80**
 - [Manager, Applications Support](https://haszno.com/hu/allasok/kulso/609572) – India · **75**
 

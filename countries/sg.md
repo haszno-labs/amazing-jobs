@@ -1,17 +1,15 @@
 # Singapore – Szingapúr
 
-70 open jobs · 46 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+70 open jobs · 46 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – BJAK – Singapore · remote · **78** · 🆕
 - [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Paddle – Singapore · remote · **80** · 🆕
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – BJAK – Singapore · remote · **76** · 🆕
 - [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Forcepoint – Singapore · **73** · 🆕
-- [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – GovTech Singapore – Singapore · **68** · 🆕
-- [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Cloudera – Singapore · remote · **76** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -61,7 +59,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **76**/100
 
-- [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Singapore · remote · **76** · 🆕
+- [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Singapore · remote · **76**
 
 ## Crowdstrike (4)
 
@@ -116,7 +114,7 @@ Haszno Score: **81**/100
 Haszno Score: **67**/100
 
 - [Staff / Senior / Software Engineer, Ministry of Education](https://haszno.com/hu/allasok/kulso/677993) – Singapore · **66**
-- [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – Singapore · **68** · 🆕
+- [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – Singapore · **68**
 
 ## Grafana Labs (2)
 

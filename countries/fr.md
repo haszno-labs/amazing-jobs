@@ -1,11 +1,12 @@
 # France – Franciaország
 
-708 open jobs · 91 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
+709 open jobs · 91 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
+- [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Deloitte – Grenoble, Auvergne-Rhône-Alpes, France · **78** · 🆕
 - [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – SEIDOR – France · **77** · 🆕
 - [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – Sopra Steria – France · **67** · 🆕
 - [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – Sopra Steria – France · **77** · 🆕
@@ -191,10 +192,11 @@ Haszno Score: **74**/100
 - [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/459847) – France · remote · **73**
 - [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/422666) – France · remote · **75**
 
-## Deloitte (1)
+## Deloitte (2)
 
-Haszno Score: **61**/100
+Haszno Score: **70**/100
 
+- [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Grenoble, Auvergne-Rhône-Alpes, France · **78** · 🆕
 - [Senior AI Software Engineer (F/H)](https://haszno.com/hu/allasok/kulso/523515) – France · **61**
 
 ## Dougs (3)

@@ -485,9 +485,9 @@ Haszno Score: **73**/100
 
 ## Grandvision Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Real Estate Manager HU](https://haszno.com/hu/allasok/kulso/532393) – Budapest · **78**
+- [Real Estate Manager HU](https://haszno.com/hu/allasok/kulso/532393) – Budapest · **76**
 
 ## Grin Bau Kft. (2)
 

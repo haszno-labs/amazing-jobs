@@ -6,12 +6,6 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
-## Nyergesújfalu Város Önkormányzata (1)
-
-Haszno Score: **85**/100
-
-- [takarító](https://haszno.com/hu/allasok/kulso/638749) – Nyergesújfalu · **85**
-
 ## Nyir Lift Kft. (1)
 
 Haszno Score: **75**/100
@@ -1503,11 +1497,11 @@ Haszno Score: **73**/100
 
 ## Rudi Transport Kft. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Gépjárművezető CE](https://haszno.com/hu/allasok/kulso/523539) – Hungary · **63**
 - [Kiskunfélegyháza CE](https://haszno.com/hu/allasok/kulso/523525) – Kiskunfélegyháza · **73**
-- [Elszámoltató adminisztrátor](https://haszno.com/hu/allasok/kulso/170982) – Koronco · **76**
+- [Elszámoltató adminisztrátor](https://haszno.com/hu/allasok/kulso/170982) – Koronco · **72**
 - [Diszpécser](https://haszno.com/hu/allasok/kulso/136129) – Biatorbágy · **72**
 
 ## Rwi Zrt. (1)
@@ -3351,12 +3345,12 @@ Haszno Score: **68**/100
 
 ## TSMG (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [AI Text Validation Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/491385) – Hungary · remote · **77**
 - [Quality control specialist for AI/ ML with Hungarian language](https://haszno.com/hu/allasok/kulso/442808) – Hungary · remote · **74**
 - [Audio Transcription Specialist (Hungarian language)](https://haszno.com/hu/allasok/kulso/243455) – Hungary · remote · **80**
-- [Field Operations Coordinator / Operations Manager](https://haszno.com/hu/allasok/kulso/185240) – Hungary · remote · **82**
+- [Field Operations Coordinator / Operations Manager](https://haszno.com/hu/allasok/kulso/185240) – Hungary · remote · **78**
 
 ## Tudatos Diak Iskolaszövetkezet (7)
 
@@ -3722,7 +3716,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **81** · 🆕
+- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **81**
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/641910) – Hungary · **73**
 
 ## Vem Metal Kft. (1)

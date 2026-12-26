@@ -3494,9 +3494,9 @@ Haszno Score: **65**/100
 
 ## Gi Group SpA Filiale di Piove di Sacco (4)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [ADETTA/ADDETTO ALLA GIUNTERIA - REPARTO CAMPIONARIO CALZATURE DI LUSSO](https://haszno.com/hu/allasok/kulso/617888) – provincia di Padova · **62**
+- [ADETTA/ADDETTO ALLA GIUNTERIA - REPARTO CAMPIONARIO CALZATURE DI LUSSO](https://haszno.com/hu/allasok/kulso/617888) – provincia di Padova · **57**
 - [ADDETTA/O ALLA GIUNTERIA](https://haszno.com/hu/allasok/kulso/617523) – provincia di Venezia · **62**
 - [ADDETTO/ ADDETTA ALLA FASCIATURA](https://haszno.com/hu/allasok/kulso/617522) – provincia di Venezia · **62**
 - [OPERAI ADDETTI ALLE LINEE DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/554855) – provincia di Padova · **60**

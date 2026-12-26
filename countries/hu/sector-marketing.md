@@ -95,10 +95,10 @@ Haszno Score: **73**/100
 
 ## CapsLock (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/677175) – Hungary · remote · **81**
-- [Creative Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/419608) – Hungary · remote · **79**
+- [Creative Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/419608) – Hungary · remote · **76**
 
 ## Castrol (1)
 

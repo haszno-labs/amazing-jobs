@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-341 open jobs · 211 companies · Haszno Score 71/100 · 🆕 22 new in 24 h
+341 open jobs · 211 companies · Haszno Score 71/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Engenheiro de IA III](https://haszno.com/hu/allasok/kulso/697380) – Neoway – Brazil · **73** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Mindrift – Brazil · **77** · 🆕
@@ -27,7 +27,6 @@
 - [AI Agents AI Strategist \| Specialist](https://haszno.com/hu/allasok/kulso/680004) – AIR – Brazil · **77** · 🆕
 - [Analista de Negocios](https://haszno.com/hu/allasok/kulso/680007) – Aliare – Brazil · **70** · 🆕
 - [Senior Automation and Integration Engineer II](https://haszno.com/hu/allasok/kulso/680020) – Hand Talk – Brazil · **73** · 🆕
-- [13071676 - Desenvolvedor CRM Dynamics Senior](https://haszno.com/hu/allasok/kulso/680047) – MTP Métodos e Tecnologia – Brasil – Brazil · **73** · 🆕
 
 ## +A Educação (1)
 
@@ -947,7 +946,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [13071676 - Desenvolvedor CRM Dynamics Senior](https://haszno.com/hu/allasok/kulso/680047) – Brazil · **73** · 🆕
+- [13071676 - Desenvolvedor CRM Dynamics Senior](https://haszno.com/hu/allasok/kulso/680047) – Brazil · **73**
 - [Analista QA Junior](https://haszno.com/hu/allasok/kulso/638053) – Brazil · **73**
 
 ## Nava (1)

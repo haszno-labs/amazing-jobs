@@ -1,10 +1,10 @@
 # Argentina – Argentína
 
-68 open jobs · 49 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+68 open jobs · 49 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – Sovos – San Miguel de Tucumán, Tucumán, Argentina · **73** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Mindrift – Argentina · **77** · 🆕
@@ -13,7 +13,6 @@
 - [Backlinks Analyst](https://haszno.com/hu/allasok/kulso/697379) – elev8.io – Argentina · **75** · 🆕
 - [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Allata – Argentina · **70** · 🆕
 - [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – RAB2B – Argentina · **73** · 🆕
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Tort Experts – Argentina · **70** · 🆕
 
 ## Acclaro (1)
 
@@ -300,7 +299,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Argentina · **70** · 🆕
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Argentina · **70**
 
 ## Transvolando SL (1)
 

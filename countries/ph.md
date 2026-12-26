@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-171 open jobs · 113 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
+171 open jobs · 113 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [NOC Engineer](https://haszno.com/hu/allasok/kulso/697287) – 8x8 – Philippines · **70** · 🆕
 - [Project Assistant - Full Remote](https://haszno.com/hu/allasok/kulso/697355) – Cube Care – Philippines · **77** · 🆕
@@ -21,7 +21,6 @@
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Plan Left – Philippines · **70** · 🆕
 - [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – BJAK – Philippines · remote · **76** · 🆕
 - [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Offshore 247 Pty Ltd – Philippines · **78** · 🆕
-- [Customer Service &amp; Scheduling Concierge \| Remote, PH](https://haszno.com/hu/allasok/kulso/680042) – CatalyzeX – Philippines · **70** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -128,7 +127,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Customer Service &amp; Scheduling Concierge \| Remote, PH](https://haszno.com/hu/allasok/kulso/680042) – Philippines · **70** · 🆕
+- [Customer Service &amp; Scheduling Concierge \| Remote, PH](https://haszno.com/hu/allasok/kulso/680042) – Philippines · **70**
 
 ## Check Point Software (1)
 

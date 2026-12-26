@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 41 new in 24 h
+4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 40 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -351,7 +351,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Senior Software Developer](https://haszno.com/hu/allasok/kulso/680057) – United Kingdom · **78** · 🆕
+- [Senior Software Developer](https://haszno.com/hu/allasok/kulso/680057) – United Kingdom · **78**
 
 ## RGB Recruitment (3)
 
@@ -438,7 +438,7 @@ Haszno Score: **84**/100
 - [Datacenter Solution Bid Management Solutions Architect](https://haszno.com/hu/allasok/kulso/556257) – Hemel Hempstead · **82**
 - [Principal Fire Engineer](https://haszno.com/hu/allasok/kulso/555504) – London · **82**
 - [Specification Sales Manager](https://haszno.com/hu/allasok/kulso/554967) – London · **84**
-- [Trainee Recruitment Consultant - US Team - Fast Progression](https://haszno.com/hu/allasok/kulso/541690) – Bristol · **84**
+- [Trainee Recruitment Consultant - US Team - Fast Progression](https://haszno.com/hu/allasok/kulso/541690) – Bristol · **82**
 
 ## Rithum (3)
 

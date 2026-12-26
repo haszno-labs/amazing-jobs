@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-4,490 open jobs · 1,829 companies · Haszno Score 77/100 · 🆕 57 new in 24 h
+4,490 open jobs · 1,829 companies · Haszno Score 77/100 · 🆕 54 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -11,7 +11,7 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,535 | 21 |
+| [Budapest](hu/city-budapest.md) | 1,535 | 20 |
 | [Debrecen](hu/city-debrecen.md) | 115 | 1 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 80 | 2 |
 | [Miskolc](hu/city-miskolc.md) | 71 | 1 |
@@ -26,7 +26,7 @@
 | [Vecsés](hu/city-vecses.md) | 27 |  |
 | [Hatvan](hu/city-hatvan.md) | 26 |  |
 | [Szolnok](hu/city-szolnok.md) | 25 | 1 |
-| [Szombathely](hu/city-szombathely.md) | 24 | 1 |
+| [Szombathely](hu/city-szombathely.md) | 24 |  |
 | [Törökbálint](hu/city-torokbalint.md) | 24 |  |
 | [Tatabánya](hu/city-tatabanya.md) | 22 |  |
 | [Maklár](hu/city-maklar.md) | 20 |  |
@@ -39,7 +39,7 @@
 | [Budapest XIII.](hu/city-budapest-xiii.md) | 16 |  |
 | [Komárom](hu/city-komarom.md) | 16 |  |
 | [Érd](hu/city-erd.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 1,026 | 10 |
+| [Other places – Többi település](hu/city-other.md) | 1,026 | 9 |
 | [Place not given – Hely nincs megadva](hu/city-unknown.md) | 964 | 17 |
 
 ## By sector – Szakterület szerint
@@ -47,13 +47,13 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 578 | 13 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 549 | 8 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 462 | 3 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 549 | 7 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 462 | 2 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 388 | 3 |
 | [IT](hu/sector-it.md) | 374 | 2 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 374 | 3 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 352 | 1 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 308 | 4 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 308 | 3 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 299 | 8 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 222 | 2 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 196 | 11 |
@@ -69,7 +69,7 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 26 | 1 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (57)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (54)
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Givaudan – Makó · **78** · 🆕
 - [Associate Analyst - Finalta Banking](https://haszno.com/hu/allasok/kulso/702958) – Finalta by McKinsey – Budapest · **73** · 🆕
@@ -111,4 +111,4 @@
 - [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Affidea Group Kft. – Hungary · **73** · 🆕
 - [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sarvari Szent Laszlo Kórház – Sárvár · **78** · 🆕
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/687565) – Shell Hungary Kereskedelmi Zrt. – Hungary · **77** · 🆕
-- … 17 more, marked 🆕 in [the company list](hu/companies.md)
+- … 14 more, marked 🆕 in [the company list](hu/companies.md)

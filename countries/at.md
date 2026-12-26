@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-340 open jobs · 50 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+340 open jobs · 50 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Red Bull GmbH – Austria · **84** · 🆕
 - [Senior Immobilienanalyst\:in für Datenmanagement &amp;…](https://haszno.com/hu/allasok/kulso/686454) – ÖBB – Austria · **74** · 🆕
@@ -13,7 +13,6 @@
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/683059) – SPAR Österreich – Austria · **76** · 🆕
 - [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Andritz Group – Austria · **74** · 🆕
 - [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – BJAK – Austria · remote · **76** · 🆕
-- [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – ENGEL Österreich - Wir sind ENGEL – Rankweil, Vorarlberg, Austria · **71** · 🆕
 
 ## A1 Telekom Austria (10)
 
@@ -95,7 +94,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **71**/100
 
-- [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – Rankweil, Vorarlberg, Austria · **71** · 🆕
+- [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – Rankweil, Vorarlberg, Austria · **71**
 
 ## Erste Group (36)
 

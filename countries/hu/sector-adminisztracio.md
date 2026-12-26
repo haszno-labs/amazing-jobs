@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-352 open jobs · 245 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+352 open jobs · 245 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1238,9 +1238,9 @@ Haszno Score: **81**/100
 
 ## Rudi Transport Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Elszámoltató adminisztrátor](https://haszno.com/hu/allasok/kulso/170982) – Koronco · **76**
+- [Elszámoltató adminisztrátor](https://haszno.com/hu/allasok/kulso/170982) – Koronco · **72**
 
 ## Sanofi (1)
 

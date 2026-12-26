@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-549 open jobs · 343 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+549 open jobs · 343 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Lease Administration Analyst](https://haszno.com/hu/allasok/kulso/696532) – Cushman Wakefield Kft. – Budapest · **82** · 🆕
 - [Global Study Manager/Lead - FSP - EMEA](https://haszno.com/hu/allasok/kulso/696508) – Thermo Fisher Scientific – Hungary · **74** · 🆕
@@ -13,7 +13,6 @@
 - [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Festo – Budapest · **80** · 🆕
 - [Business Consultant](https://haszno.com/hu/allasok/kulso/687612) – Quickborn Consulting Hungary Kft. – Hungary · **75** · 🆕
 - [CRM Menedzser](https://haszno.com/hu/allasok/kulso/698129) – Processhunt Kft. – Budapest · **86** · 🆕
-- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Velux Magyarország Lkr Kft. – Sopron · **81** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -445,9 +444,9 @@ Haszno Score: **73**/100
 
 ## Dare To Change Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Event &amp; Partner Coordinator](https://haszno.com/hu/allasok/kulso/178532) – Budapest · **70**
+- [Event &amp; Partner Coordinator](https://haszno.com/hu/allasok/kulso/178532) – Budapest · **66**
 
 ## DATAPAO (2)
 
@@ -956,12 +955,12 @@ Haszno Score: **86**/100
 
 ## INFUSE (6)
 
-Haszno Score: **39**/100
+Haszno Score: **38**/100
 
 - [Senior Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628160) – Hungary · **37**
 - [Senior Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628159) – Hungary · **37**
 - [Senior Product Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628158) – Hungary · **37**
-- [Senior Product Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628157) – Hungary · **37**
+- [Senior Product Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628157) – Hungary · **34**
 - [Middle+ Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628155) – Hungary · **44**
 - [Middle Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628154) – Hungary · **41**
 
@@ -2058,9 +2057,9 @@ Haszno Score: **70**/100
 
 ## TSMG (1)
 
-Haszno Score: **82**/100
+Haszno Score: **78**/100
 
-- [Field Operations Coordinator / Operations Manager](https://haszno.com/hu/allasok/kulso/185240) – Hungary · remote · **82**
+- [Field Operations Coordinator / Operations Manager](https://haszno.com/hu/allasok/kulso/185240) – Hungary · remote · **78**
 
 ## Turbine (1)
 
@@ -2135,7 +2134,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **81**/100
 
-- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **81** · 🆕
+- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **81**
 
 ## Veolia (1)
 

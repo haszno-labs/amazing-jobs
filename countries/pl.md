@@ -481,16 +481,16 @@ Haszno Score: **71**/100
 - [Sprzedawca – Sprzedawczyni / Warszawa](https://haszno.com/hu/allasok/kulso/618942) – Polonia · **69**
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / House / Korona…](https://haszno.com/hu/allasok/kulso/618941) – Polonia · **69**
 - [Junior Omnichannel Sales Specialist](https://haszno.com/hu/allasok/kulso/618939) – Polonia · **69**
-- [Lider – Liderka Zmiany / House / Galeria Kaskada / Szczecin](https://haszno.com/hu/allasok/kulso/618938) – Polonia · **69**
+- [Lider – Liderka Zmiany / House / Galeria Kaskada / Szczecin](https://haszno.com/hu/allasok/kulso/618938) – Polonia · **64**
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / House / Retalia /…](https://haszno.com/hu/allasok/kulso/618937) – Polonia · **69**
-- [Sprzedawca – Sprzedawczyni 0,5/0,25 etatu / Sinsay / Park…](https://haszno.com/hu/allasok/kulso/618936) – Polonia · **69**
+- [Sprzedawca – Sprzedawczyni 0,5/0,25 etatu / Sinsay / Park…](https://haszno.com/hu/allasok/kulso/618936) – Polonia · **64**
 - [PO Kierownika - Kierowniczki Salonu / Cropp / Bronowice /…](https://haszno.com/hu/allasok/kulso/618935) – Polonia · **69**
 - [Lider – Liderka Zmiany / Sinsay / Retail Park / Nowy Dwór…](https://haszno.com/hu/allasok/kulso/618934) – Polonia · **69**
-- [Kierownik – Kierowniczka Salonu / Sinsay / Dh Rolnik /…](https://haszno.com/hu/allasok/kulso/618167) – Polonia · **69**
+- [Kierownik – Kierowniczka Salonu / Sinsay / Dh Rolnik /…](https://haszno.com/hu/allasok/kulso/618167) – Polonia · **64**
 - [PO Dekoratora – Dekoratorki](https://haszno.com/hu/allasok/kulso/618166) – Polonia · **69**
-- [Lider – Liderka Zmiany / Sinsay / Galeria Kaskada / Szczecin](https://haszno.com/hu/allasok/kulso/618165) – Polonia · **69**
+- [Lider – Liderka Zmiany / Sinsay / Galeria Kaskada / Szczecin](https://haszno.com/hu/allasok/kulso/618165) – Polonia · **64**
 - [Lider – Liderka Zmiany 0,50 etatu / Cropp / Promenada /…](https://haszno.com/hu/allasok/kulso/618164) – Polonia · **69**
-- [Sprzedawca – Sprzedawczyni 0,25 etatu / House / Galeria…](https://haszno.com/hu/allasok/kulso/618163) – Polonia · **69**
+- [Sprzedawca – Sprzedawczyni 0,25 etatu / House / Galeria…](https://haszno.com/hu/allasok/kulso/618163) – Polonia · **64**
 - [Specjalista / Specjalistka ds. kadr](https://haszno.com/hu/allasok/kulso/618162) – Polonia · **69**
 - [Lider – Liderka Zmiany / Mohito / Pogoria / Dąbrowa Górnicza](https://haszno.com/hu/allasok/kulso/618161) – Polonia · **69**
 - [PO Kierownika - Kierowniczki Salonu / Sinsay / Galeria…](https://haszno.com/hu/allasok/kulso/618160) – Polonia · **69**

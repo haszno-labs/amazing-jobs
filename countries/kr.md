@@ -1,17 +1,16 @@
 # South Korea – Dél-Korea
 
-28 open jobs · 14 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+28 open jobs · 14 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/688742) – Welo Global – South Korea · remote · **81** · 🆕
 - [Customer Success Producer (South Korea)](https://haszno.com/hu/allasok/kulso/688783) – Aghanim – South Korea · remote · **80** · 🆕
 - [Senior Regional Marketing Manager](https://haszno.com/hu/allasok/kulso/688785) – GitLab – South Korea · remote · **81** · 🆕
 - [Enterprise Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/688787) – GitLab – South Korea · remote · **83** · 🆕
 - [Mobile UI Designer](https://haszno.com/hu/allasok/kulso/684014) – BJAK – South Korea · remote · **76** · 🆕
-- [NPU Deep Learning Compiler Engineer](https://haszno.com/hu/allasok/kulso/677985) – Hyundai Motor Company – Seongnam, Gyeonggi, South Korea · **77** · 🆕
 
 ## Aghanim (1)
 
@@ -80,7 +79,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [NPU Deep Learning Compiler Engineer](https://haszno.com/hu/allasok/kulso/677985) – Seongnam, Gyeonggi, South Korea · **77** · 🆕
+- [NPU Deep Learning Compiler Engineer](https://haszno.com/hu/allasok/kulso/677985) – Seongnam, Gyeonggi, South Korea · **77**
 
 ## Karrot (1)
 

@@ -40,9 +40,9 @@ Haszno Score: **65**/100
 
 ## 011h (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/595895) – Barcelona, Catalonia, Spain · **69**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/595895) – Barcelona, Catalonia, Spain · **64**
 
 ## 360Learning (1)
 

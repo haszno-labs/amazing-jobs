@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-434 open jobs · 263 companies · Haszno Score 73/100 · 🆕 52 new in 24 h
+434 open jobs · 263 companies · Haszno Score 73/100 · 🆕 49 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (52)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
 
 - [Business Development for Canada](https://haszno.com/hu/allasok/kulso/697267) – Leidos – Canada · **75** · 🆕
 - [Manager - Tax - Global Compliance and Reporting - Ottawa (Ottawa, ON, CA, K1P 6B](https://haszno.com/hu/allasok/kulso/697274) – EY – Canada · **77** · 🆕
@@ -46,7 +46,7 @@
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/684412) – Alteryx – Canada · **75** · 🆕
 - [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – TELUS – Canada · **73** · 🆕
 - [Managing Director - Motor Gear Trader (Trading &amp; Sales)](https://haszno.com/hu/allasok/kulso/684450) – Estoras Group of Companies – Canada · **73** · 🆕
-- … 12 more, marked 🆕 in the company list (all parts)
+- … 9 more, marked 🆕 in the company list (all parts)
 
 ## 3M Consultancy (1)
 
@@ -134,8 +134,8 @@ Haszno Score: **63**/100
 
 Haszno Score: **77**/100
 
-- [Reimbursement Specialist - Bilingual - French](https://haszno.com/hu/allasok/kulso/680046) – Canada · **77** · 🆕
-- [Bilingual Data Entry Specialist](https://haszno.com/hu/allasok/kulso/680036) – Canada · **77** · 🆕
+- [Reimbursement Specialist - Bilingual - French](https://haszno.com/hu/allasok/kulso/680046) – Canada · **77**
+- [Bilingual Data Entry Specialist](https://haszno.com/hu/allasok/kulso/680036) – Canada · **77**
 - [Nursing Clinics Coordinator - 18-Month Contract](https://haszno.com/hu/allasok/kulso/679983) – Canada · **77** · 🆕
 
 ## Anthropic (2)
@@ -1117,7 +1117,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [HR &amp; Finance Administrator](https://haszno.com/hu/allasok/kulso/680056) – Canada · **78** · 🆕
+- [HR &amp; Finance Administrator](https://haszno.com/hu/allasok/kulso/680056) – Canada · **78**
 
 ## National Bank of Canada (1)
 

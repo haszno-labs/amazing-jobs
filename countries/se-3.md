@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,869 open jobs · 2,593 companies · Haszno Score 74/100 · 🆕 109 new in 24 h
+11,869 open jobs · 2,593 companies · Haszno Score 74/100 · 🆕 104 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -5327,7 +5327,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **59**/100
 
-- [Affärsutvecklare (B2B-telefonförsäljning, 100 % distans)](https://haszno.com/hu/allasok/kulso/677955) – Sweden · **59** · 🆕
+- [Affärsutvecklare (B2B-telefonförsäljning, 100 % distans)](https://haszno.com/hu/allasok/kulso/677955) – Sweden · **59**
 
 ## SEIE AB (6)
 
@@ -6002,7 +6002,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Sveriges trevligaste assistansjobb](https://haszno.com/hu/allasok/kulso/677953) – Lund · **77** · 🆕
+- [Sveriges trevligaste assistansjobb](https://haszno.com/hu/allasok/kulso/677953) – Lund · **77**
 
 ## Socialstyrelsen (8)
 

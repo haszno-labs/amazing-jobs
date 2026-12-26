@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,260 open jobs · 1,617 companies · Haszno Score 73/100 · 🆕 47 new in 24 h
+5,260 open jobs · 1,617 companies · Haszno Score 73/100 · 🆕 46 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (46)
 
 - [Outbound Sales Development Representative USA](https://haszno.com/hu/allasok/kulso/696536) – TripleTen – remote · **76** · 🆕
 - [Bilingual Analyst - Punjabi Expert](https://haszno.com/hu/allasok/kulso/694507) – Mercor – remote · **76** · 🆕
@@ -48,7 +48,7 @@
 - [Sales Engineer (Fully Remote)](https://haszno.com/hu/allasok/kulso/698271) – SORACOM – remote · **78** · 🆕
 - [Senior AI Designer](https://haszno.com/hu/allasok/kulso/698278) – People Can Fly – remote · **81** · 🆕
 - [Deal Desk &amp; Contracts Manager](https://haszno.com/hu/allasok/kulso/698277) – Sword Health – remote · **74** · 🆕
-- … 7 more, marked 🆕 in the company list (all parts)
+- … 6 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (10)
 
@@ -127,12 +127,12 @@ Haszno Score: **66**/100
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (20)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Medical Director - Pneumonologist, EMEA](https://haszno.com/hu/allasok/kulso/571408) – remote · **86**
 - [Medical Director - Gastroenterology FSP, EMEA](https://haszno.com/hu/allasok/kulso/509298) – remote · **84**
 - [(Senior) Project Manager - Internal Medicine](https://haszno.com/hu/allasok/kulso/487056) – remote · **88**
-- [Research Associate III - Patient Preference and Experience](https://haszno.com/hu/allasok/kulso/410942) – remote · **88**
+- [Research Associate III - Patient Preference and Experience](https://haszno.com/hu/allasok/kulso/410942) – remote · **85**
 - [Research Scientist – Patient-Centered Outcomes &amp; In-Trial Research](https://haszno.com/hu/allasok/kulso/406652) – remote · **87**
 - [Regulatory Affairs Manager (Global Clinical Trial Applications)](https://haszno.com/hu/allasok/kulso/321719) – remote · **87**
 - [Global Study Manager/Lead - FSP - EMEA](https://haszno.com/hu/allasok/kulso/319228) – remote · **85**
@@ -648,7 +648,7 @@ Haszno Score: **75**/100
 - [Staff Software Engineer - Corporate Actions &amp; Security Master](https://haszno.com/hu/allasok/kulso/318184) – remote · **74**
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/266752) – remote · **69**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/248871) – remote · **78**
-- [Senior Software Engineer - Clearing](https://haszno.com/hu/allasok/kulso/185235) – remote · **78**
+- [Senior Software Engineer - Clearing](https://haszno.com/hu/allasok/kulso/185235) – remote · **74**
 - [Software Engineer - Crypto](https://haszno.com/hu/allasok/kulso/7219) – remote · **72**
 - [Senior Frontend Engineer - Acquisition](https://haszno.com/hu/allasok/kulso/2501) – remote · **70**
 - [Cyber &amp; AI Risk Analyst](https://haszno.com/hu/allasok/kulso/1670) – remote · **70**
@@ -1174,10 +1174,10 @@ Haszno Score: **78**/100
 
 ## Axon (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Senior Technical Program Manager I](https://haszno.com/hu/allasok/kulso/500072) – Germany, Netherlands · remote · **73**
-- [Strategic Account Executive - Nordics &amp; Baltics](https://haszno.com/hu/allasok/kulso/419612) – remote · **78**
+- [Strategic Account Executive - Nordics &amp; Baltics](https://haszno.com/hu/allasok/kulso/419612) – remote · **75**
 
 ## Axya (1)
 
@@ -1305,9 +1305,9 @@ Haszno Score: **74**/100
 
 ## BayApps, Inc. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Techno Functional consultant Thomson Reuters for Oracle EBS implementation](https://haszno.com/hu/allasok/kulso/654613) – remote · **75**
+- [Techno Functional consultant Thomson Reuters for Oracle EBS implementation](https://haszno.com/hu/allasok/kulso/654613) – remote · **72**
 
 ## BC Platforms (1)
 
@@ -1666,9 +1666,9 @@ Haszno Score: **78**/100
 
 ## Bright Data (1)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [Experienced Backend JavaScript Developer - Worldwide](https://haszno.com/hu/allasok/kulso/420292) – remote · **66**
+- [Experienced Backend JavaScript Developer - Worldwide](https://haszno.com/hu/allasok/kulso/420292) – remote · **63**
 
 ## Brightrock Games (1)
 
@@ -1861,7 +1861,7 @@ Haszno Score: **75**/100
 - [Regional SDR Director](https://haszno.com/hu/allasok/kulso/442783) – remote · **72**
 - [Organisational Development Associate](https://haszno.com/hu/allasok/kulso/442235) – remote · **72**
 - [Global Payroll Manager](https://haszno.com/hu/allasok/kulso/441964) – remote · **72**
-- [Internal Auditor](https://haszno.com/hu/allasok/kulso/441963) – remote · **81**
+- [Internal Auditor](https://haszno.com/hu/allasok/kulso/441963) – remote · **78**
 - [Talent Acquisition Strategist](https://haszno.com/hu/allasok/kulso/422483) – remote · **74**
 - [Regional HR Manager - EMEA](https://haszno.com/hu/allasok/kulso/422482) – remote · **76**
 - [Software Engineer - Python - Container Images](https://haszno.com/hu/allasok/kulso/422480) – remote · **74**
@@ -1875,8 +1875,8 @@ Haszno Score: **75**/100
 - [Partner Sales Director - IHV Alliances](https://haszno.com/hu/allasok/kulso/422462) – remote · **76**
 - [Partner Sales Manager - IHV Alliances](https://haszno.com/hu/allasok/kulso/422460) – remote · **72**
 - [Regional BDR Team Manager](https://haszno.com/hu/allasok/kulso/422458) – remote · **74**
-- [Senior Design Researcher - User Science](https://haszno.com/hu/allasok/kulso/420224) – remote · **79**
-- [Usability Engineer - User Science](https://haszno.com/hu/allasok/kulso/420143) – remote · **77**
+- [Senior Design Researcher - User Science](https://haszno.com/hu/allasok/kulso/420224) – remote · **76**
+- [Usability Engineer - User Science](https://haszno.com/hu/allasok/kulso/420143) – remote · **74**
 - [Content Marketing Manager](https://haszno.com/hu/allasok/kulso/405608) – remote · **69**
 - [Marketing Manager](https://haszno.com/hu/allasok/kulso/388706) – remote · **71**
 - [Talent Acquisition Strategist](https://haszno.com/hu/allasok/kulso/379610) – remote · **76**
@@ -1896,7 +1896,7 @@ Haszno Score: **75**/100
 - [Alliances &amp; Channels Leader](https://haszno.com/hu/allasok/kulso/243469) – remote · **74**
 - [Software Engineer - Secure Container Images](https://haszno.com/hu/allasok/kulso/243339) – remote · **74**
 - [Accounts Payable Clerk (Entry Level Opportunity)](https://haszno.com/hu/allasok/kulso/228291) – remote · **76**
-- [General Counsel](https://haszno.com/hu/allasok/kulso/185248) – remote · **74**
+- [General Counsel](https://haszno.com/hu/allasok/kulso/185248) – remote · **70**
 - [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/159988) – remote · **70**
 - [Senior Jira Administrator](https://haszno.com/hu/allasok/kulso/154970) – remote · **74**
 - [Security Governance, Risk and Compliance (GRC) Manager](https://haszno.com/hu/allasok/kulso/103949) – remote · **74**
@@ -2585,7 +2585,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **72**/100
 
-- [Network Automation Engineer, GPU Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/680177) – remote · **72** · 🆕
+- [Network Automation Engineer, GPU Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/680177) – remote · **72**
 
 ## Coverflex (2)
 
@@ -3308,9 +3308,9 @@ Haszno Score: **74**/100
 
 ## Druid Software (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [EMEA Sales Director](https://haszno.com/hu/allasok/kulso/185250) – remote · **70**
+- [EMEA Sales Director](https://haszno.com/hu/allasok/kulso/185250) – remote · **66**
 
 ## DSI Underground Group (1)
 
@@ -3801,11 +3801,11 @@ Haszno Score: **79**/100
 
 ## European Payments Initiative (EPI) (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Frontend Engineer – Remote-First](https://haszno.com/hu/allasok/kulso/623429) – remote · **78**
 - [Business Analyst Internship – Remote-First](https://haszno.com/hu/allasok/kulso/473321) – remote · **71**
-- [B2B Partner Operations Specialist (Fintech / Payments) – Remote-First](https://haszno.com/hu/allasok/kulso/419614) – remote · **74**
+- [B2B Partner Operations Specialist (Fintech / Payments) – Remote-First](https://haszno.com/hu/allasok/kulso/419614) – remote · **71**
 - [Engineering Manager (Consumer Group) – Remote-First](https://haszno.com/hu/allasok/kulso/305329) – remote · **73**
 
 ## EVB (2)
@@ -4444,7 +4444,7 @@ Haszno Score: **79**/100
 
 - [Senior Treasury Staff Manager - Treasury Infrastructure](https://haszno.com/hu/allasok/kulso/667701) – Hungary, India, Mexico · remote · **80**
 - [Digital Program Manager](https://haszno.com/hu/allasok/kulso/525840) – Hungary, United States · remote · **78**
-- [Pull Management Productivity Leader (Operational Excellence / Transactional Flow](https://haszno.com/hu/allasok/kulso/525781) – Germany, Hungary · remote · **80**
+- [Pull Management Productivity Leader (Operational Excellence / Transactional Flow](https://haszno.com/hu/allasok/kulso/525781) – Germany, Hungary · remote · **78**
 - [Global Logistics Sourcing Leader, Power LCOE](https://haszno.com/hu/allasok/kulso/433351) – Hungary, United States · remote · **78**
 - [Lead Sourcing Specialist 1 - Sourcing Management](https://haszno.com/hu/allasok/kulso/411932) – remote · **80**
 - [Onshore Wind Portfolio EHS Leader (m/f/d) - North &amp; Central Europe](https://haszno.com/hu/allasok/kulso/214251) – remote · **79**
@@ -4850,9 +4850,9 @@ Haszno Score: **84**/100
 
 ## Hexens (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Senior Security Researcher](https://haszno.com/hu/allasok/kulso/654643) – remote · **70**
+- [Senior Security Researcher](https://haszno.com/hu/allasok/kulso/654643) – remote · **66**
 
 ## Hey Contact Heroes (3)
 
@@ -5430,7 +5430,7 @@ Haszno Score: **68**/100
 
 ## Invisible Technologies (183)
 
-Haszno Score: **50**/100
+Haszno Score: **49**/100
 
 - [Photographer Specialist](https://haszno.com/hu/allasok/kulso/535364) – remote · **71**
 - [Financial Institutions Specialist – Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/535165) – remote · **51**
@@ -5538,68 +5538,68 @@ Haszno Score: **50**/100
 - [Machine Learning (ML) AI Task Auditor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442022) – remote · **56**
 - [CVE &amp; Application Security AI Task Auditor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442021) – remote · **56**
 - [Market Curation Editor (Sports)](https://haszno.com/hu/allasok/kulso/441977) – remote · **74**
-- [Bulgarian Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420338) – remote · **49**
-- [Arabic (Gulf) Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420337) – remote · **49**
-- [LaTex Specialist (Fluent in Spanish - Spain) - AI Trainer](https://haszno.com/hu/allasok/kulso/420329) – remote · **49**
-- [Securities &amp; Commodities Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420328) – remote · **49**
-- [AI QA Trainer – LLM Evaluation](https://haszno.com/hu/allasok/kulso/420326) – remote · **69**
-- [Zulu Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420325) – remote · **49**
-- [Arabic (Levantine) Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420320) – remote · **49**
-- [Maltese Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420315) – remote · **49**
-- [Luxembourgish Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420311) – remote · **49**
-- [Coding Specialist (Fluent in Japanese) – AI Trainer](https://haszno.com/hu/allasok/kulso/420309) – remote · **49**
-- [Science Specialist (Fluent in German) – AI Trainer](https://haszno.com/hu/allasok/kulso/420305) – remote · **59**
-- [Arabic (Emirati) Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420304) – remote · **49**
-- [LaTex Specialist (Fluent in German) - AI Trainer](https://haszno.com/hu/allasok/kulso/420303) – remote · **49**
-- [Wolof Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420302) – remote · **49**
-- [Mathematics Specialist (Fluent in Swedish) – AI Trainer](https://haszno.com/hu/allasok/kulso/420296) – remote · **49**
-- [Aymara Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420293) – remote · **49**
-- [Mathematics Specialist (Fluent in German) – AI Trainer](https://haszno.com/hu/allasok/kulso/420282) – remote · **49**
-- [Chemistry Specialist (Fluent in Egyptian Arabic) - AI Trainer](https://haszno.com/hu/allasok/kulso/420280) – remote · **49**
-- [Coding Specialist - AI Trainer (Fluent in Italian)](https://haszno.com/hu/allasok/kulso/420267) – remote · **49**
-- [Coding Specialist (Fluent in Bengali) – AI Trainer](https://haszno.com/hu/allasok/kulso/420261) – remote · **49**
-- [K'iche' (Mayan) Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420251) – remote · **49**
-- [Coding Specialist (Fluent in Chinese) – AI Trainer](https://haszno.com/hu/allasok/kulso/420241) – remote · **49**
-- [Nahuatl Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420239) – remote · **49**
-- [Mathematics Specialist (Fluent in Korean) – AI Trainer](https://haszno.com/hu/allasok/kulso/420236) – remote · **49**
-- [Mapudungun Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420234) – remote · **49**
-- [Medicine Specialist (Fluent in German) - AI Trainer](https://haszno.com/hu/allasok/kulso/420231) – remote · **49**
-- [Coding Specialist (Fluent in Dutch) – AI Trainer](https://haszno.com/hu/allasok/kulso/420230) – remote · **49**
-- [Coding Specialist (Fluent in German) – AI Trainer](https://haszno.com/hu/allasok/kulso/420228) – remote · **49**
-- [Pashto Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420227) – remote · **49**
-- [Coding Specialist (Fluent in Swedish) - AI Trainer](https://haszno.com/hu/allasok/kulso/420223) – remote · **49**
-- [Arabic (Levantine) Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420217) – remote · **49**
-- [Armenian Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420215) – remote · **49**
-- [STEM Specialist (Fluent in Vietnamese) - AI Trainer](https://haszno.com/hu/allasok/kulso/420211) – remote · **49**
-- [Japanese–Korean Bilingual Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420210) – remote · **49**
-- [STEM Specialist (Fluent in Dutch) – AI Trainer](https://haszno.com/hu/allasok/kulso/420207) – remote · **49**
-- [LaTex Specialist (Fluent in Russian) - AI Trainer](https://haszno.com/hu/allasok/kulso/420202) – remote · **49**
-- [Arabic (Yemeni) Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420196) – remote · **49**
-- [Hungarian Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420194) – remote · **49**
-- [German Speaker - AI Trainer](https://haszno.com/hu/allasok/kulso/420192) – remote · **49**
-- [Somali Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420191) – remote · **49**
-- [Persian Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420187) – remote · **49**
-- [German Translator – AI Trainer](https://haszno.com/hu/allasok/kulso/420186) – remote · **49**
-- [Fulah Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420184) – remote · **49**
-- [Arabic (Iraqi) Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420182) – remote · **49**
-- [Medicine Specialist (Fluent in Japanese) - AI Trainer](https://haszno.com/hu/allasok/kulso/420179) – remote · **49**
-- [Basque Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420177) – remote · **49**
-- [Guaraní Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420173) – remote · **49**
-- [Hausa Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420170) – remote · **49**
-- [Malay Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420167) – remote · **49**
-- [Yoruba Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420166) – remote · **49**
-- [Oromo Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420164) – remote · **49**
-- [Māori Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420160) – remote · **49**
-- [Korean–Chinese Bilingual Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420158) – remote · **49**
-- [Afrikaans Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420154) – remote · **49**
-- [Basque Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420152) – remote · **49**
-- [Kazakh Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420150) – remote · **49**
-- [Haitian Creole Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420140) – remote · **49**
-- [Umbundu Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420134) – remote · **49**
-- [Asturian Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420132) – remote · **49**
-- [Galician Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420129) – remote · **49**
-- [Tajik Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420125) – remote · **49**
-- [Slovak Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420117) – remote · **49**
+- [Bulgarian Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420338) – remote · **46**
+- [Arabic (Gulf) Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420337) – remote · **46**
+- [LaTex Specialist (Fluent in Spanish - Spain) - AI Trainer](https://haszno.com/hu/allasok/kulso/420329) – remote · **46**
+- [Securities &amp; Commodities Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420328) – remote · **46**
+- [AI QA Trainer – LLM Evaluation](https://haszno.com/hu/allasok/kulso/420326) – remote · **66**
+- [Zulu Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420325) – remote · **46**
+- [Arabic (Levantine) Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420320) – remote · **46**
+- [Maltese Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420315) – remote · **46**
+- [Luxembourgish Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420311) – remote · **46**
+- [Coding Specialist (Fluent in Japanese) – AI Trainer](https://haszno.com/hu/allasok/kulso/420309) – remote · **46**
+- [Science Specialist (Fluent in German) – AI Trainer](https://haszno.com/hu/allasok/kulso/420305) – remote · **56**
+- [Arabic (Emirati) Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420304) – remote · **46**
+- [LaTex Specialist (Fluent in German) - AI Trainer](https://haszno.com/hu/allasok/kulso/420303) – remote · **46**
+- [Wolof Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420302) – remote · **46**
+- [Mathematics Specialist (Fluent in Swedish) – AI Trainer](https://haszno.com/hu/allasok/kulso/420296) – remote · **46**
+- [Aymara Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420293) – remote · **46**
+- [Mathematics Specialist (Fluent in German) – AI Trainer](https://haszno.com/hu/allasok/kulso/420282) – remote · **46**
+- [Chemistry Specialist (Fluent in Egyptian Arabic) - AI Trainer](https://haszno.com/hu/allasok/kulso/420280) – remote · **46**
+- [Coding Specialist - AI Trainer (Fluent in Italian)](https://haszno.com/hu/allasok/kulso/420267) – remote · **46**
+- [Coding Specialist (Fluent in Bengali) – AI Trainer](https://haszno.com/hu/allasok/kulso/420261) – remote · **46**
+- [K'iche' (Mayan) Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420251) – remote · **46**
+- [Coding Specialist (Fluent in Chinese) – AI Trainer](https://haszno.com/hu/allasok/kulso/420241) – remote · **46**
+- [Nahuatl Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420239) – remote · **46**
+- [Mathematics Specialist (Fluent in Korean) – AI Trainer](https://haszno.com/hu/allasok/kulso/420236) – remote · **46**
+- [Mapudungun Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420234) – remote · **46**
+- [Medicine Specialist (Fluent in German) - AI Trainer](https://haszno.com/hu/allasok/kulso/420231) – remote · **46**
+- [Coding Specialist (Fluent in Dutch) – AI Trainer](https://haszno.com/hu/allasok/kulso/420230) – remote · **46**
+- [Coding Specialist (Fluent in German) – AI Trainer](https://haszno.com/hu/allasok/kulso/420228) – remote · **46**
+- [Pashto Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420227) – remote · **46**
+- [Coding Specialist (Fluent in Swedish) - AI Trainer](https://haszno.com/hu/allasok/kulso/420223) – remote · **46**
+- [Arabic (Levantine) Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420217) – remote · **46**
+- [Armenian Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420215) – remote · **46**
+- [STEM Specialist (Fluent in Vietnamese) - AI Trainer](https://haszno.com/hu/allasok/kulso/420211) – remote · **46**
+- [Japanese–Korean Bilingual Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420210) – remote · **46**
+- [STEM Specialist (Fluent in Dutch) – AI Trainer](https://haszno.com/hu/allasok/kulso/420207) – remote · **46**
+- [LaTex Specialist (Fluent in Russian) - AI Trainer](https://haszno.com/hu/allasok/kulso/420202) – remote · **46**
+- [Arabic (Yemeni) Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420196) – remote · **46**
+- [Hungarian Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420194) – remote · **46**
+- [German Speaker - AI Trainer](https://haszno.com/hu/allasok/kulso/420192) – remote · **46**
+- [Somali Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420191) – remote · **46**
+- [Persian Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420187) – remote · **46**
+- [German Translator – AI Trainer](https://haszno.com/hu/allasok/kulso/420186) – remote · **46**
+- [Fulah Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420184) – remote · **46**
+- [Arabic (Iraqi) Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420182) – remote · **46**
+- [Medicine Specialist (Fluent in Japanese) - AI Trainer](https://haszno.com/hu/allasok/kulso/420179) – remote · **46**
+- [Basque Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420177) – remote · **46**
+- [Guaraní Language Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/420173) – remote · **46**
+- [Hausa Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420170) – remote · **46**
+- [Malay Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420167) – remote · **46**
+- [Yoruba Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420166) – remote · **46**
+- [Oromo Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420164) – remote · **46**
+- [Māori Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420160) – remote · **46**
+- [Korean–Chinese Bilingual Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420158) – remote · **46**
+- [Afrikaans Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420154) – remote · **46**
+- [Basque Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420152) – remote · **46**
+- [Kazakh Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420150) – remote · **46**
+- [Haitian Creole Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420140) – remote · **46**
+- [Umbundu Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420134) – remote · **46**
+- [Asturian Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420132) – remote · **46**
+- [Galician Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420129) – remote · **46**
+- [Tajik Language Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/420125) – remote · **46**
+- [Slovak Trilingual Language Specialist – AI Trainer](https://haszno.com/hu/allasok/kulso/420117) – remote · **46**
 - [Market Curation Editor — Politics](https://haszno.com/hu/allasok/kulso/256402) – remote · **78**
 - [SWE Infrastructure Specialist (Java) – Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/243482) – remote · **56**
 - [Geospatial Reasoning Specialist (Senior) – AI Trainer](https://haszno.com/hu/allasok/kulso/228330) – remote · **56**
@@ -6203,9 +6203,9 @@ Haszno Score: **76**/100
 
 ## KMC Solutions Inc (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [XTN-C111369 \| CUSTOMER SUCESS MANAGER](https://haszno.com/hu/allasok/kulso/185239) – remote · **76**
+- [XTN-C111369 \| CUSTOMER SUCESS MANAGER](https://haszno.com/hu/allasok/kulso/185239) – remote · **72**
 
 ## KNIME AG (1)
 
@@ -7066,7 +7066,7 @@ Haszno Score: **63**/100
 - [Go Engineer - Codebase Expert](https://haszno.com/hu/allasok/kulso/411941) – remote · **78**
 - [Legal Diligence Specialist - Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/411937) – remote · **58**
 - [Compliance Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/410937) – remote · **53**
-- [Analytics Leader - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/410928) – remote · **63**
+- [Analytics Leader - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/410928) – remote · **60**
 - [Applied Physics PhD - Question Author](https://haszno.com/hu/allasok/kulso/406646) – remote · **75**
 - [Analytical Evaluator - AI Feedback](https://haszno.com/hu/allasok/kulso/406644) – remote · **73**
 - [Language Specialist - Fully Remote \| Upto $20/hr Part-time](https://haszno.com/hu/allasok/kulso/403573) – remote · **55**

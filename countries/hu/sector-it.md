@@ -418,9 +418,9 @@ Haszno Score: **73**/100
 
 ## Erste Bank Hungary Zrt. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Hálózatüzemeltető rendszermérnök (Cisco)](https://haszno.com/hu/allasok/kulso/178509) – Hungary · **67**
+- [Hálózatüzemeltető rendszermérnök (Cisco)](https://haszno.com/hu/allasok/kulso/178509) – Hungary · **63**
 
 ## Esko (1)
 

@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,535 open jobs · 679 companies · Haszno Score 79/100 · 🆕 21 new in 24 h
+1,535 open jobs · 679 companies · Haszno Score 79/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Associate Analyst - Finalta Banking](https://haszno.com/hu/allasok/kulso/702958) – Finalta by McKinsey – Budapest · **73** · 🆕
 - [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Thermo Fisher Scientific – Budapest · **82** · 🆕
@@ -26,7 +26,6 @@
 - [Kontroller](https://haszno.com/hu/allasok/kulso/698106) – Processhunt Kft. – Budapest · **84** · 🆕
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – MOL Group – Budapest · **80** · 🆕
-- [Részmunkaidős eladó Corvin Plaza Worldbox (f/m)](https://haszno.com/hu/allasok/kulso/678577) – Modivo Hungary Kft. – Budapest · **83** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -1021,9 +1020,9 @@ Haszno Score: **76**/100
 
 ## Dare To Change Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Event &amp; Partner Coordinator](https://haszno.com/hu/allasok/kulso/178532) – Budapest · **70**
+- [Event &amp; Partner Coordinator](https://haszno.com/hu/allasok/kulso/178532) – Budapest · **66**
 
 ## Darwin Recruitment (5)
 
@@ -1955,9 +1954,9 @@ Haszno Score: **77**/100
 
 ## Grandvision Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Real Estate Manager HU](https://haszno.com/hu/allasok/kulso/532393) – Budapest · **78**
+- [Real Estate Manager HU](https://haszno.com/hu/allasok/kulso/532393) – Budapest · **76**
 
 ## Granit Bank Nyrt. (1)
 
@@ -3166,7 +3165,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **83**/100
 
-- [Részmunkaidős eladó Corvin Plaza Worldbox (f/m)](https://haszno.com/hu/allasok/kulso/678577) – Budapest · **83** · 🆕
+- [Részmunkaidős eladó Corvin Plaza Worldbox (f/m)](https://haszno.com/hu/allasok/kulso/678577) – Budapest · **83**
 
 ## Mohu Budapest Zrt. (1)
 

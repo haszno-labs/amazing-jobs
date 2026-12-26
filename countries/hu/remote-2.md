@@ -1,21 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,617 open jobs · 1,289 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+3,617 open jobs · 1,289 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Tangible (4)
-
-Haszno Score: **76**/100
-
-- [Product Manager](https://haszno.com/hu/allasok/kulso/660083) – remote · **76**
-- [Senior Designer](https://haszno.com/hu/allasok/kulso/639693) – remote · **80**
-- [Senior Designer](https://haszno.com/hu/allasok/kulso/486367) – remote · **78**
-- [Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/192438) – remote · **71**
 
 ## Tarini Consulting (1)
 
@@ -1040,9 +1031,9 @@ Haszno Score: **69**/100
 
 ## Wazo (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Product Engineer](https://haszno.com/hu/allasok/kulso/185242) – remote · **68**
+- [Product Engineer](https://haszno.com/hu/allasok/kulso/185242) – remote · **64**
 
 ## We are Tims (1)
 
@@ -1314,9 +1305,9 @@ Haszno Score: **76**/100
 
 ## WPT Global (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Senior Data Applications Engineer](https://haszno.com/hu/allasok/kulso/419610) – remote · **75**
+- [Senior Data Applications Engineer](https://haszno.com/hu/allasok/kulso/419610) – remote · **72**
 
 ## Wrike (1)
 

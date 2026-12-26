@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-7,944 open jobs · 5,161 companies · Haszno Score 72/100 · 🆕 403 new in 24 h
+7,945 open jobs · 5,161 companies · Haszno Score 72/100 · 🆕 397 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (403)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (397)
 
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/697454) – Empire State Realty Trust – New York, NY · remote · **71** · 🆕
 - [Part-Time Remote Enrollment Advisor](https://haszno.com/hu/allasok/kulso/697253) – AO Central – United States · **75** · 🆕
@@ -48,7 +48,7 @@
 - [New Client Acquisition Specialist](https://haszno.com/hu/allasok/kulso/697317) – Monge &amp; Associates – United States · **73** · 🆕
 - [Sales Manager (Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/697318) – B2B Realty – United States · **73** · 🆕
 - [Quality Improvement Project Manager - ACO &amp; Population Health RN](https://haszno.com/hu/allasok/kulso/697319) – Vigilance Health – United States · **73** · 🆕
-- … 363 more, marked 🆕 in the company list (all parts)
+- … 357 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -3197,7 +3197,7 @@ Haszno Score: **79**/100
 Haszno Score: **77**/100
 
 - [Senior Director, Global Investigator Site Budget](https://haszno.com/hu/allasok/kulso/680084) – United States · **77**
-- [Senior Director, TEVIMBRA US Marketing Brand Lead](https://haszno.com/hu/allasok/kulso/680041) – United States · **77** · 🆕
+- [Senior Director, TEVIMBRA US Marketing Brand Lead](https://haszno.com/hu/allasok/kulso/680041) – United States · **77**
 - [Senior Clinical Research Manager](https://haszno.com/hu/allasok/kulso/680016) – United States · **77** · 🆕
 - [Senior Manager, Small Molecule &amp; IMP Disposition](https://haszno.com/hu/allasok/kulso/675611) – United States · **77**
 - [Director, Promotions – TEVIMBRA US Marketing](https://haszno.com/hu/allasok/kulso/671054) – United States · **77**
@@ -5543,7 +5543,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **72**/100
 
-- [Sr. Partner Development Manager - Frontier Labs](https://haszno.com/hu/allasok/kulso/680052) – United States · **75** · 🆕
+- [Sr. Partner Development Manager - Frontier Labs](https://haszno.com/hu/allasok/kulso/680052) – United States · **75**
 - [Senior Project Manager - Government](https://haszno.com/hu/allasok/kulso/638032) – United States · **75**
 - [Azure AI Engineer – Managed Services - 7 positions available](https://haszno.com/hu/allasok/kulso/500769) – United States · **68**
 - [Manager, FP&amp;A](https://haszno.com/hu/allasok/kulso/492508) – United States · **68**
@@ -8506,10 +8506,11 @@ Haszno Score: **70**/100
 - [Senior Forward Deployed Engineer – AI Architect](https://haszno.com/hu/allasok/kulso/521314) – United States · **70**
 - [Principal Consultant - AI Infrastructure Services](https://haszno.com/hu/allasok/kulso/477323) – United States · **70**
 
-## Deloitte (5)
+## Deloitte (6)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702967) – Los Angeles, CA · **78**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659866) – Austin, TX · **80**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641206) – New York, NY · **80**
 - [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/641201) – Chicago, IL · **80**
@@ -9703,7 +9704,7 @@ Haszno Score: **70**/100
 Haszno Score: **72**/100
 
 - [Oracle Alliance Lead](https://haszno.com/hu/allasok/kulso/680077) – United States · **73**
-- [SAP Alliance Lead](https://haszno.com/hu/allasok/kulso/680039) – United States · **73** · 🆕
+- [SAP Alliance Lead](https://haszno.com/hu/allasok/kulso/680039) – United States · **73**
 - [Sr Product Manager - Data Partnerships](https://haszno.com/hu/allasok/kulso/638039) – United States · **73**
 - [Enterprise Account Executive – SAP \| State, Local &amp; Higher Education](https://haszno.com/hu/allasok/kulso/538002) – United States · **68**
 

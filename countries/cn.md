@@ -1,10 +1,10 @@
 # China – Kína
 
-67 open jobs · 43 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+67 open jobs · 43 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [AI Agent开发工程师](https://haszno.com/hu/allasok/kulso/697455) – 北京汽车研究总院有限公司 – Beijing, China · **69** · 🆕
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – Welo Global – China · remote · **83** · 🆕
@@ -16,7 +16,6 @@
 - [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – EverAI – China · remote · **82** · 🆕
 - [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – BJAK – China · remote · **76** · 🆕
 - [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – BJAK – China · remote · **80** · 🆕
-- [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – CENTRIC SOFTWARE INC – China · **83** · 🆕
 
 ## ABB (1)
 
@@ -91,7 +90,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **83**/100
 
-- [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – China · **83** · 🆕
+- [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – China · **83**
 
 ## Chainlink Labs (1)
 
@@ -129,9 +128,9 @@ Haszno Score: **78**/100
 
 ## Deloitte (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **78**
+- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **73**
 
 ## Ergomed (1)
 

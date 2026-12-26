@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-7,944 open jobs · 5,161 companies · Haszno Score 72/100 · 🆕 403 new in 24 h
+7,945 open jobs · 5,161 companies · Haszno Score 72/100 · 🆕 397 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -804,7 +804,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Workforce Planning &amp; Analytics Manager](https://haszno.com/hu/allasok/kulso/680055) – United States · **77** · 🆕
+- [Workforce Planning &amp; Analytics Manager](https://haszno.com/hu/allasok/kulso/680055) – United States · **77**
 - [Field Service Sr. Manager - Defense](https://haszno.com/hu/allasok/kulso/680006) – United States · **77** · 🆕
 - [Senior Wind Hub Technician –TX 13 - Lubbock, TX](https://haszno.com/hu/allasok/kulso/675687) – United States · **77**
 - [Senior Site Manager](https://haszno.com/hu/allasok/kulso/666506) – United States · **77**
@@ -5300,7 +5300,7 @@ Haszno Score: **74**/100
 - [Senior ASIC Package Design Engineer](https://haszno.com/hu/allasok/kulso/684407) – United States · **75** · 🆕
 - [Principal ASIC Synthesis and Timing Engineer](https://haszno.com/hu/allasok/kulso/680149) – United States · **75**
 - [Senior Post-Silicon Validation Engineer](https://haszno.com/hu/allasok/kulso/680123) – United States · **75**
-- [Senior Serdes Characterization &amp; Post-Silicon Validation Engineer](https://haszno.com/hu/allasok/kulso/680048) – United States · **75** · 🆕
+- [Senior Serdes Characterization &amp; Post-Silicon Validation Engineer](https://haszno.com/hu/allasok/kulso/680048) – United States · **75**
 - [Principal ASIC Package Design Engineer](https://haszno.com/hu/allasok/kulso/675735) – United States · **75**
 - [Principal ASIC Physical Design Engineer](https://haszno.com/hu/allasok/kulso/675561) – United States · **75**
 - [Principal ASIC Physical Design Engineer](https://haszno.com/hu/allasok/kulso/521325) – United States · **68**
@@ -5411,7 +5411,7 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Executive Director, University Partnerships](https://haszno.com/hu/allasok/kulso/680168) – United States · **75**
-- [Regional Health Programs Sales Director](https://haszno.com/hu/allasok/kulso/680037) – United States · **75** · 🆕
+- [Regional Health Programs Sales Director](https://haszno.com/hu/allasok/kulso/680037) – United States · **75**
 - [Assessments Grading Manager](https://haszno.com/hu/allasok/kulso/492481) – United States · **68**
 
 ## KAREN LESTA HALE YOUNG (1)
