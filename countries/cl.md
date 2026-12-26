@@ -1,6 +1,6 @@
 # Chile
 
-19 open jobs · 13 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+17 open jobs · 11 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,12 +68,6 @@ Haszno Score: **74**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/652410) – Santiago, Santiago Metropolitan Region, Chile · remote · **74**
 
-## Prosegur (1)
-
-Haszno Score: **65**/100
-
-- [Jefe de Proyecto con experiencia en Gestión de Cambios de Infraestructura TI.](https://haszno.com/hu/allasok/kulso/468936) – Chile · **65**
-
 ## Rebootmonkey (1)
 
 Haszno Score: **75**/100
@@ -85,9 +79,3 @@ Haszno Score: **75**/100
 Haszno Score: **56**/100
 
 - [Ingeniero IA](https://haszno.com/hu/allasok/kulso/539291) – Chile · **56**
-
-## Solenis (1)
-
-Haszno Score: **68**/100
-
-- [Boilerman](https://haszno.com/hu/allasok/kulso/468983) – Chile · **68**

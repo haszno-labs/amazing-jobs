@@ -2194,9 +2194,9 @@ Haszno Score: **77**/100
 
 ## ICON plc (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Clinical Trial Manager](https://haszno.com/hu/allasok/kulso/602927) – Romania · **77**
+- [Clinical Trial Manager](https://haszno.com/hu/allasok/kulso/602927) – Romania · **72**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/526283) – Bucharest, Romania · **74**
 
 ## ID INTELLIGENCE SRL (4)
@@ -3780,11 +3780,11 @@ Haszno Score: **71**/100
 
 ## Sediul Regional Fundeni (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Vânzător București, Râmnicu Vâlcea (f/m)](https://haszno.com/hu/allasok/kulso/612837) – București · **74**
 - [Vânzător București, Ziduri Moși (f/m)](https://haszno.com/hu/allasok/kulso/612440) – București · **74**
-- [Vânzător București, Ilioara (f/m)](https://haszno.com/hu/allasok/kulso/544536) – București · **69**
+- [Vânzător București, Ilioara (f/m)](https://haszno.com/hu/allasok/kulso/544536) – București · **67**
 - [Personal de Serviciu București, Ilioara (f/m)](https://haszno.com/hu/allasok/kulso/544535) – București · **74**
 
 ## Sediul Regional Lugoj (2)

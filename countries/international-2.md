@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,329 open jobs · 1,665 companies · Haszno Score 73/100 · 🆕 72 new in 24 h
+5,326 open jobs · 1,663 companies · Haszno Score 73/100 · 🆕 73 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2649,9 +2649,9 @@ Haszno Score: **70**/100
 
 ## SalesCaptain (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Senior GTM Engineer](https://haszno.com/hu/allasok/kulso/150621) – remote · **69**
+- [Senior GTM Engineer](https://haszno.com/hu/allasok/kulso/150621) – remote · **72**
 
 ## SALESDOCk (1)
 
@@ -2788,13 +2788,15 @@ Haszno Score: **81**/100
 - [Customer Success Associate](https://haszno.com/hu/allasok/kulso/41197) – remote · **82**
 - [Sales Development Representative (US market)](https://haszno.com/hu/allasok/kulso/1647) – remote · **80**
 
-## SEARADAR (3)
+## SEARADAR (5)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Data analyst](https://haszno.com/hu/allasok/kulso/685836) – remote · **74** · 🆕
-- [Financial Business Partner](https://haszno.com/hu/allasok/kulso/675759) – remote · **78** · 🆕
-- [CRM marketing manager](https://haszno.com/hu/allasok/kulso/673621) – remote · **78** · 🆕
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/689843) – Remote (worldwide) · **75** · 🆕
+- [Head of Sales](https://haszno.com/hu/allasok/kulso/688967) – remote · **80** · 🆕
+- [Data analyst](https://haszno.com/hu/allasok/kulso/685836) – remote · **76** · 🆕
+- [Financial Business Partner](https://haszno.com/hu/allasok/kulso/675759) – remote · **80** · 🆕
+- [CRM marketing manager](https://haszno.com/hu/allasok/kulso/673621) – remote · **80** · 🆕
 
 ## Search Atlas (2)
 
@@ -3242,9 +3244,9 @@ Haszno Score: **77**/100
 
 ## SORACOM (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Account Executive - German Speaking (Fully Remote)](https://haszno.com/hu/allasok/kulso/403567) – remote · **71**
+- [Account Executive - German Speaking (Fully Remote)](https://haszno.com/hu/allasok/kulso/403567) – remote · **68**
 
 ## SoSafe (1)
 
@@ -3266,11 +3268,11 @@ Haszno Score: **73**/100
 
 ## Sowelo Consulting sp. z o.o. sp. k. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Android Engineer - Fully Remote in Europe](https://haszno.com/hu/allasok/kulso/271333) – remote · **79**
-- [Senior Machine Learning Engineer - Fully Remote in Europe](https://haszno.com/hu/allasok/kulso/271199) – remote · **81**
-- [iOS Engineer - Fully Remote in Europe](https://haszno.com/hu/allasok/kulso/270681) – remote · **79**
+- [Android Engineer - Fully Remote in Europe](https://haszno.com/hu/allasok/kulso/271333) – remote · **74**
+- [Senior Machine Learning Engineer - Fully Remote in Europe](https://haszno.com/hu/allasok/kulso/271199) – remote · **76**
+- [iOS Engineer - Fully Remote in Europe](https://haszno.com/hu/allasok/kulso/270681) – remote · **74**
 
 ## Space Inch (1)
 
@@ -4496,13 +4498,6 @@ Haszno Score: **74**/100
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/248876) – remote · **76**
 - [Ad Monetisation Analyst](https://haszno.com/hu/allasok/kulso/2383) – remote · **67**
 
-## TripleTen (2)
-
-Haszno Score: **64**/100
-
-- [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442688) – remote · **64**
-- [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442684) – remote · **64**
-
 ## TRM Labs (10)
 
 Haszno Score: **73**/100
@@ -4854,9 +4849,9 @@ Haszno Score: **77**/100
 
 ## Veeam Software (1)
 
-Haszno Score: **64**/100
+Haszno Score: **69**/100
 
-- [Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/508993) – Remote, Remote · **64**
+- [Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/508993) – Remote, Remote · **69**
 
 ## Veeva Systems (40)
 

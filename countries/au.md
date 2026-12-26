@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-79 open jobs · 59 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+77 open jobs · 57 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -123,12 +123,6 @@ Haszno Score: **75**/100
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **76**
 - [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **73**
 
-## David Kennedy Recruitment (1)
-
-Haszno Score: **73**/100
-
-- [Senior Meta Ads &amp; Client Success Manager](https://haszno.com/hu/allasok/kulso/468995) – Australia · **73**
-
 ## Deccan AI (2)
 
 Haszno Score: **72**/100
@@ -218,12 +212,6 @@ Haszno Score: **76**/100
 
 - [Solutions Engineer (ANZ)](https://haszno.com/hu/allasok/kulso/621170) – Australia · remote · **76**
 
-## IREN (1)
-
-Haszno Score: **68**/100
-
-- [Asset and Configuration Management Manager](https://haszno.com/hu/allasok/kulso/468986) – Australia · **68**
-
 ## Jamf (1)
 
 Haszno Score: **76**/100
@@ -302,9 +290,9 @@ Haszno Score: **68**/100
 
 ## Shura (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/602809) – Australia · **70**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/602809) – Australia · **65**
 
 ## Socket (1)
 
@@ -320,9 +308,9 @@ Haszno Score: **70**/100
 
 ## St Trinity \| Liviti (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – Australia · **73**
+- [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – Australia · **68**
 - [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – Australia · **68**
 
 ## StackAdapt (1)

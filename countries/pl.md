@@ -1,11 +1,13 @@
 # Poland – Lengyelország
 
-601 open jobs · 84 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+603 open jobs · 85 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [UX/UI Designer](https://haszno.com/hu/allasok/kulso/689789) – Sopra Steria – Poland · **77** · 🆕
+- [BizTalk Developer](https://haszno.com/hu/allasok/kulso/689812) – Sopra Steria – Poland · **77** · 🆕
 - [Analityczka kredytowa/Analityk kredytowy (Departament…](https://haszno.com/hu/allasok/kulso/686451) – PKO Bank Polski – Polonia · **84** · 🆕
 - [Machine Learning Engineer – Computer Vision](https://haszno.com/hu/allasok/kulso/686453) – Remote Labs SRL – Polonia · remote · **82** · 🆕
 - [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/687818) – PKO Bank Polski – Polonia · **84** · 🆕
@@ -203,9 +205,9 @@ Haszno Score: **77**/100
 
 ## Coupa Software, Inc. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Sr Software Engineer - 11872](https://haszno.com/hu/allasok/kulso/582829) – Poland · **78**
+- [Sr Software Engineer - 11872](https://haszno.com/hu/allasok/kulso/582829) – Poland · **76**
 
 ## Description Ciklum (1)
 
@@ -279,9 +281,9 @@ Haszno Score: **73**/100
 
 ## EY (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior\_ka w zespole Tax Advisory Support EY Advantage (Łódź, PL, 92-332)](https://haszno.com/hu/allasok/kulso/602923) – Poland · **77**
+- [Senior\_ka w zespole Tax Advisory Support EY Advantage (Łódź, PL, 92-332)](https://haszno.com/hu/allasok/kulso/602923) – Poland · **72**
 
 ## FinteqHub (1)
 
@@ -305,10 +307,10 @@ Haszno Score: **73**/100
 
 ## GitLab (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/620919) – Poland · remote · **81**
-- [Staff Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/598423) – Poland · **80**
+- [Staff Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/598423) – Poland · **75**
 - [Staff Backend Engineer, Performance Enablement](https://haszno.com/hu/allasok/kulso/435189) – Poland · remote · **76**
 - [Intermediate Backend Engineer](https://haszno.com/hu/allasok/kulso/426952) – Poland · remote · **74**
 - [Staff Backend Engineer, Trusted Agentic Development](https://haszno.com/hu/allasok/kulso/426946) – Poland · remote · **74**
@@ -933,10 +935,17 @@ Haszno Score: **68**/100
 
 ## Software Mind (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [\[MES\] Senior AI Engineer - AI Tools for L3 Support](https://haszno.com/hu/allasok/kulso/602939) – Poland · **77**
+- [\[MES\] Senior AI Engineer - AI Tools for L3 Support](https://haszno.com/hu/allasok/kulso/602939) – Poland · **72**
 - [\[ISO\] Senior Test Automation Engineer (.NET / C\#, Playwright)](https://haszno.com/hu/allasok/kulso/477337) – Poland · **70**
+
+## Sopra Steria (2)
+
+Haszno Score: **77**/100
+
+- [BizTalk Developer](https://haszno.com/hu/allasok/kulso/689812) – Poland · **77** · 🆕
+- [UX/UI Designer](https://haszno.com/hu/allasok/kulso/689789) – Poland · **77** · 🆕
 
 ## Spacelift (2)
 

@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-175 open jobs · 113 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+176 open jobs · 113 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -149,18 +149,19 @@ Haszno Score: **70**/100
 
 - [Digital/SEO/SEA &amp; AI Specialist - EU](https://haszno.com/hu/allasok/kulso/341116) – Győr · **70**
 
-## DEPT® (15)
+## DEPT® (16)
 
-Haszno Score: **85**/100
+Haszno Score: **86**/100
 
+- [Senior PPC (Paid Search) Consultant](https://haszno.com/hu/allasok/kulso/688962) – Budapest · **88**
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/657112) – Budapest · **80**
 - [UX Designer (mid-level)](https://haszno.com/hu/allasok/kulso/603000) – Zagreb, Budapest, Split · **86**
 - [UI Designer](https://haszno.com/hu/allasok/kulso/602999) – Budapest · **88**
 - [UI Designer](https://haszno.com/hu/allasok/kulso/602998) – Budapest · **97**
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/602996) – Budapest · **86**
-- [Senior CRM Consultant](https://haszno.com/hu/allasok/kulso/602993) – Budapest · **88**
+- [Senior CRM Consultant](https://haszno.com/hu/allasok/kulso/602993) – Budapest · **86**
 - [PPC (Paid Social) Specialist](https://haszno.com/hu/allasok/kulso/602989) – Budapest · **88**
-- [PPC (Paid Search) Consultant](https://haszno.com/hu/allasok/kulso/602988) – Budapest · **86**
+- [PPC (Paid Search) Consultant](https://haszno.com/hu/allasok/kulso/602988) – Budapest · **88**
 - [Paid Social Lead](https://haszno.com/hu/allasok/kulso/602987) – Budapest, Skopje · **91**
 - [Paid Social Consultant](https://haszno.com/hu/allasok/kulso/602986) – Budapest · **86**
 - [Paid Social Advertising Trainee](https://haszno.com/hu/allasok/kulso/602985) – Budapest · **95**
@@ -473,9 +474,9 @@ Haszno Score: **76**/100
 
 ## Mol Nyrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Junior International Communications Expert](https://haszno.com/hu/allasok/kulso/524200) – Budapest · **83**
+- [Junior International Communications Expert](https://haszno.com/hu/allasok/kulso/524200) – Budapest · **81**
 
 ## Morgan Stanley (1)
 

@@ -1,11 +1,13 @@
 # Philippines – Fülöp-szigetek
 
-138 open jobs · 88 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+139 open jobs · 89 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689725) – Study.com – Philippines · **73** · 🆕
+- [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689739) – Study.com – Philippines · **73** · 🆕
 - [Salesforce Order Processing Specialist](https://haszno.com/hu/allasok/kulso/688744) – LevelUp – Philippines · remote · **82** · 🆕
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – BJAK – Philippines · remote · **76** · 🆕
 - [Senior Manager, Workday Integrations (Global Delivery Center)](https://haszno.com/hu/allasok/kulso/684483) – Cognizant – Philippines · **77** · 🆕
@@ -112,9 +114,9 @@ Haszno Score: **80**/100
 
 ## Clinch (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Client Experience Support Specialist](https://haszno.com/hu/allasok/kulso/602811) – Philippines · **70**
+- [Client Experience Support Specialist](https://haszno.com/hu/allasok/kulso/602811) – Philippines · **65**
 
 ## Cloudbeds (1)
 
@@ -342,12 +344,11 @@ Haszno Score: **75**/100
 
 - [Production Designer](https://haszno.com/hu/allasok/kulso/529743) – Philippines · **75**
 
-## Offshore 247 Pty Ltd (2)
+## Offshore 247 Pty Ltd (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
 - [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Philippines · **83** · 🆕
-- [Sales Advisor / Course Enrolment Closer](https://haszno.com/hu/allasok/kulso/468901) – Philippines · **76**
 
 ## Okta (1)
 
@@ -513,6 +514,13 @@ Haszno Score: **68**/100
 - [Administrative Legal Assistant](https://haszno.com/hu/allasok/kulso/551598) – Philippines · **68**
 - [Digital Marketing and Campaign Specialist 1](https://haszno.com/hu/allasok/kulso/533964) – Philippines · **68**
 
+## Study.com (2)
+
+Haszno Score: **73**/100
+
+- [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689739) – Philippines · **73** · 🆕
+- [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689725) – Philippines · **73** · 🆕
+
 ## SupportNinja (1)
 
 Haszno Score: **70**/100
@@ -527,14 +535,14 @@ Haszno Score: **70**/100
 
 ## Tecspal (6)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Procurement Analyst - APAC](https://haszno.com/hu/allasok/kulso/602867) – Philippines · **75**
-- [Procurement Analyst - (European Time Zone)](https://haszno.com/hu/allasok/kulso/602865) – Philippines · **75**
-- [Fulfillment Analyst - APAC](https://haszno.com/hu/allasok/kulso/602864) – Philippines · **75**
-- [Logistic Analyst - APAC](https://haszno.com/hu/allasok/kulso/602861) – Philippines · **75**
-- [Fulfillment Analyst - APAC (European Time Zone)](https://haszno.com/hu/allasok/kulso/602852) – Philippines · **75**
-- [Logistic Analyst - APAC (European Time Zone)](https://haszno.com/hu/allasok/kulso/602850) – Philippines · **75**
+- [Procurement Analyst - APAC](https://haszno.com/hu/allasok/kulso/602867) – Philippines · **70**
+- [Procurement Analyst - (European Time Zone)](https://haszno.com/hu/allasok/kulso/602865) – Philippines · **70**
+- [Fulfillment Analyst - APAC](https://haszno.com/hu/allasok/kulso/602864) – Philippines · **70**
+- [Logistic Analyst - APAC](https://haszno.com/hu/allasok/kulso/602861) – Philippines · **70**
+- [Fulfillment Analyst - APAC (European Time Zone)](https://haszno.com/hu/allasok/kulso/602852) – Philippines · **70**
+- [Logistic Analyst - APAC (European Time Zone)](https://haszno.com/hu/allasok/kulso/602850) – Philippines · **70**
 
 ## The Ad Firm (1)
 

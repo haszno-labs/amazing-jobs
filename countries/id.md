@@ -24,9 +24,9 @@ Haszno Score: **78**/100
 
 ## Codekeeper (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Product Designer](https://haszno.com/hu/allasok/kulso/602919) – Indonesia · **75**
+- [Product Designer](https://haszno.com/hu/allasok/kulso/602919) – Indonesia · **70**
 
 ## Danaher (1)
 

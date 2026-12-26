@@ -1,11 +1,12 @@
 # Serbia – Szerbia
 
-1,902 open jobs · 1,153 companies · Haszno Score 60/100 · 🆕 5 new in 24 h
+1,904 open jobs · 1,154 companies · Haszno Score 60/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [AI Solutions Engineer - Agents &amp; Automation](https://haszno.com/hu/allasok/kulso/689803) – HeadQuarters – Serbia · **75** · 🆕
 - [Security Monitoring Agent (Entry Level)](https://haszno.com/hu/allasok/kulso/687894) – Birdseye Virtual Presence d.o.o. – Beograd · **62** · 🆕
 - [Ekspert u prodaji](https://haszno.com/hu/allasok/kulso/687892) – Moto-Plast d.o.o. – Nova Pazova · **62** · 🆕
 - [Serviser - održavanje](https://haszno.com/hu/allasok/kulso/687816) – Grand Slot d.o.o. – Beograd · **64** · 🆕
@@ -2887,6 +2888,12 @@ Haszno Score: **57**/100
 
 - [Business Development Associate (Remote \|...](https://haszno.com/hu/allasok/kulso/548657) – Serbia · remote · **57**
 
+## HeadQuarters (1)
+
+Haszno Score: **75**/100
+
+- [AI Solutions Engineer - Agents &amp; Automation](https://haszno.com/hu/allasok/kulso/689803) – Serbia · **75** · 🆕
+
 ## Hemofarm a.d. (8)
 
 Haszno Score: **61**/100
@@ -4443,10 +4450,11 @@ Haszno Score: **59**/100
 
 - [Pizza majstor](https://haszno.com/hu/allasok/kulso/651080) – Beograd · **59**
 
-## NCR Voyix (3)
+## NCR Voyix (4)
 
-Haszno Score: **59**/100
+Haszno Score: **63**/100
 
+- [Hyperautomation Engineer III](https://haszno.com/hu/allasok/kulso/689864) – Belgrade, Serbia · **76**
 - [Customer Support Agent - English Speaker](https://haszno.com/hu/allasok/kulso/565083) – Beograd · **57**
 - [Customer Support Agent - German speaker](https://haszno.com/hu/allasok/kulso/549006) – Beograd · **60**
 - [Field Service Coordinator](https://haszno.com/hu/allasok/kulso/547398) – Beograd · **60**

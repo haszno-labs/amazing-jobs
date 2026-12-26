@@ -6198,9 +6198,9 @@ Haszno Score: **53**/100
 
 ## MKLuzkoviny.cz (1)
 
-Haszno Score: **59**/100
+Haszno Score: **55**/100
 
-- [Product &amp; Category Manager 📊](https://haszno.com/hu/allasok/kulso/545238) – Praha · **59**
+- [Product &amp; Category Manager 📊](https://haszno.com/hu/allasok/kulso/545238) – Praha · **55**
 
 ## MKM Family Holding s.r.o. (2)
 
@@ -9677,9 +9677,9 @@ Haszno Score: **62**/100
 
 ## primehammer 🚀 (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Senior IT Security Engineer \| AppSec / Cloud Security / DevSecOps \| Full Remote 🚀](https://haszno.com/hu/allasok/kulso/544875) – Czechia · remote · **64**
+- [Senior IT Security Engineer \| AppSec / Cloud Security / DevSecOps \| Full Remote 🚀](https://haszno.com/hu/allasok/kulso/544875) – Czechia · remote · **60**
 
 ## PRIMO CAR Cheb s.r.o. (1)
 
@@ -9958,9 +9958,9 @@ Haszno Score: **65**/100
 
 ## Publicis Groupe (5)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Webový analytik](https://haszno.com/hu/allasok/kulso/545511) – Praha · **65**
+- [Webový analytik](https://haszno.com/hu/allasok/kulso/545511) – Praha · **62**
 - [Influencer Marketing Specialist](https://haszno.com/hu/allasok/kulso/545249) – Praha · **65**
 - [Content Specialist](https://haszno.com/hu/allasok/kulso/544140) – Praha · **69**
 - [Senior Media Strategist](https://haszno.com/hu/allasok/kulso/540876) – Praha · **72**

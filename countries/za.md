@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-23 open jobs · 21 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+22 open jobs · 20 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,12 +26,6 @@ Haszno Score: **85**/100
 Haszno Score: **65**/100
 
 - [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **65**
-
-## David Kennedy Recruitment (1)
-
-Haszno Score: **73**/100
-
-- [Senior Meta Ads &amp; Client Success Manager](https://haszno.com/hu/allasok/kulso/469008) – South Africa · **73**
 
 ## ELVTR (1)
 
@@ -114,9 +108,9 @@ Haszno Score: **65**/100
 
 ## Productive Playhouse (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Northern Sotho (Sepedi) Language Project Contributor](https://haszno.com/hu/allasok/kulso/602804) – South Africa · **77**
+- [Northern Sotho (Sepedi) Language Project Contributor](https://haszno.com/hu/allasok/kulso/602804) – South Africa · **72**
 - [Bilingual Project Contributor (Northern Sotho (Sepedi) / English)](https://haszno.com/hu/allasok/kulso/533899) – South Africa · **72**
 
 ## QuickTeam (1)

@@ -58,9 +58,9 @@ Haszno Score: **90**/100
 
 ## Bosch Group (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/603512) – Budapest, , Hungary · **71**
+- [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/603512) – Budapest, , Hungary · **66**
 
 ## Budapest Fovaros Kormanyhivatala (1)
 

@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-296 open jobs · 205 companies · Haszno Score 76/100 · 🆕 15 new in 24 h
+296 open jobs · 205 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687525) – Varosi Ingatlaniroda Kft. – Budapest · **78** · 🆕
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/687560) – Shell Hungary Kereskedelmi Zrt. – Gyöngyös · **85** · 🆕
@@ -20,7 +20,6 @@
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/687673) – Hovany Csoport – Békéscsaba · **75** · 🆕
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/687692) – Sanofi – Miskolc · **77** · 🆕
 - [Betanított kábelszerelő](https://haszno.com/hu/allasok/kulso/687674) – Boschung Ejt Kft. – Devavanya · **81** · 🆕
-- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687703) – Home And People Kft. – Szeged · **78** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -545,7 +544,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **78**/100
 
-- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687703) – Szeged · **78** · 🆕
+- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687703) – Szeged · **78**
 
 ## Homewell Kft. (1)
 
@@ -667,9 +666,9 @@ Haszno Score: **78**/100
 
 ## Kv Cad Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Épületgépész mérnök / konstruktőr](https://haszno.com/hu/allasok/kulso/532522) – Hungary · **70**
+- [Épületgépész mérnök / konstruktőr](https://haszno.com/hu/allasok/kulso/532522) – Hungary · **68**
 
 ## Kvv Zrt. (1)
 

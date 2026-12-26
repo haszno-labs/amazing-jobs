@@ -274,7 +274,7 @@
 - [Senior Fixed Asset Accountant](https://haszno.com/hu/allasok/kulso/581801) – Fressnapf International Business Services – Budapest Metropolitan Area · **75**
 - [Sap Finance Control Consultant](https://haszno.com/hu/allasok/kulso/643068) – IcruitmenT – Budapest Metropolitan Area · **77**
 - [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/624265) – Computacenter – Budapest Metropolitan Area · **80**
-- [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Camunda – Budapest Metropolitan Area · remote · **67**
+- [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Camunda – Budapest Metropolitan Area · remote · **69**
 
 ## Budapest V. (2)
 

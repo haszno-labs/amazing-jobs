@@ -7069,9 +7069,9 @@ Haszno Score: **54**/100
 
 ## Wultra (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [IT Systems Administrator](https://haszno.com/hu/allasok/kulso/545512) – Praha · **63**
+- [IT Systems Administrator](https://haszno.com/hu/allasok/kulso/545512) – Praha · **60**
 - [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/542141) – Praha · **70**
 - [Sales Development Representative – Inbound &amp; Buyer Intent B2B](https://haszno.com/hu/allasok/kulso/542139) – Praha · **70**
 

@@ -1,12 +1,8 @@
 # Vecsés · Hungary – Magyarország
 
-28 open jobs · 18 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+28 open jobs · 18 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Cityfood Magyarország Kft. – Vecsés · **78** · 🆕
 
 ## Airmax Cargo Budapest Zrt. (1)
 
@@ -29,11 +25,11 @@ Haszno Score: **95**/100
 
 ## Bosch Group (3)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/534533) – Vecsés, , Hungary · **64**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/486080) – Vecsés, , Hungary · **64**
-- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/469555) – Vecsés, , Hungary · **64**
+- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/469555) – Vecsés, , Hungary · **59**
 
 ## CEVA Logistics (4)
 
@@ -48,7 +44,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Vecsés · **78** · 🆕
+- [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Vecsés · **78**
 
 ## Dynamit Nobel Defence Hungary Zrt. (1)
 

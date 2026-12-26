@@ -2135,14 +2135,15 @@ Haszno Score: **75**/100
 
 - [Rendszerüzemeltető mérnök (diszpécser)](https://haszno.com/hu/allasok/kulso/375420) – Sopron · **75**
 
-## Soroksári Buci Pékség (4)
+## Soroksári Buci Pékség (5)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Cukrász](https://haszno.com/hu/allasok/kulso/686381) – Budapest · **74**
-- [Pék — éjszakai műszak](https://haszno.com/hu/allasok/kulso/686379) – Budapest · **74**
-- [Árukiadó, áru-összekészítő](https://haszno.com/hu/allasok/kulso/659241) – Budapest · **80**
-- [Élelmiszeripari logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/659240) – Budapest · **80**
+- [Süteményes pék](https://haszno.com/hu/allasok/kulso/689899) – Budapest · **76**
+- [Cukrász](https://haszno.com/hu/allasok/kulso/686381) – Budapest · **76**
+- [Pék — éjszakai műszak](https://haszno.com/hu/allasok/kulso/686379) – Budapest · **76**
+- [Árukiadó, áru-összekészítő](https://haszno.com/hu/allasok/kulso/659241) – Budapest · **82**
+- [Élelmiszeripari logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/659240) – Budapest · **82**
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (2)
 
@@ -3206,10 +3207,10 @@ Haszno Score: **69**/100
 
 Haszno Score: **81**/100
 
-- [Lodging Support Specialist with French](https://haszno.com/hu/allasok/kulso/678706) – Budapest · **81** · 🆕
-- [Lodging Support Specialist with German](https://haszno.com/hu/allasok/kulso/678705) – Budapest · **81** · 🆕
-- [Lodging Support Specialist with Italian](https://haszno.com/hu/allasok/kulso/678704) – Budapest · **81** · 🆕
-- [Lodging Support Specialist with Spanish](https://haszno.com/hu/allasok/kulso/678703) – Budapest · **81** · 🆕
+- [Lodging Support Specialist with French](https://haszno.com/hu/allasok/kulso/678706) – Budapest · **81**
+- [Lodging Support Specialist with German](https://haszno.com/hu/allasok/kulso/678705) – Budapest · **81**
+- [Lodging Support Specialist with Italian](https://haszno.com/hu/allasok/kulso/678704) – Budapest · **81**
+- [Lodging Support Specialist with Spanish](https://haszno.com/hu/allasok/kulso/678703) – Budapest · **81**
 
 ## Transcosmos Kft. (2)
 
@@ -4139,7 +4140,7 @@ Haszno Score: **84**/100
 - [Senior Backend Engineer - Case Lifecycle Platform](https://haszno.com/hu/allasok/kulso/577456) – Budapest · **87**
 - [Backend Engineer - Account Capabilities Team](https://haszno.com/hu/allasok/kulso/577455) – Budapest · **85**
 - [Senior Engineering Lead - Identities and Attributes](https://haszno.com/hu/allasok/kulso/577454) – Budapest · **80**
-- [FinCrime Operations Team Lead (AML Investigations)](https://haszno.com/hu/allasok/kulso/577453) – Budapest · **84**
+- [FinCrime Operations Team Lead (AML Investigations)](https://haszno.com/hu/allasok/kulso/577453) – Budapest · **81**
 - [Senior Procurement Manager - Professional Services](https://haszno.com/hu/allasok/kulso/577452) – Budapest · **82**
 - [Privacy Operations Lead](https://haszno.com/hu/allasok/kulso/577451) – Budapest · **82**
 - [Privacy Operations Specialist](https://haszno.com/hu/allasok/kulso/577450) – Budapest · **82**

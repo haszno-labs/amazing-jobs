@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ar.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T07:11:43.708Z</updated>
+  <updated>2026-12-26T08:11:35.101Z</updated>
+  <entry>
+    <title>Product Owner – Allata</title>
+    <id>https://haszno.com/hu/allasok/kulso/689666</id>
+    <link href="https://haszno.com/hu/allasok/kulso/689666"/>
+    <published>2026-12-26T06:57:54.000Z</published>
+    <updated>2026-12-26T06:57:54.000Z</updated>
+    <summary>Argentina · Haszno Score 70/100</summary>
+  </entry>
   <entry>
     <title>Copy of Media Performance Analyst – RAB2B</title>
     <id>https://haszno.com/hu/allasok/kulso/684568</id>
@@ -171,16 +179,16 @@
     <id>https://haszno.com/hu/allasok/kulso/602792</id>
     <link href="https://haszno.com/hu/allasok/kulso/602792"/>
     <published>2026-12-22T04:41:54.000Z</published>
-    <updated>2026-12-22T04:41:54.000Z</updated>
-    <summary>Argentina · Haszno Score 70/100</summary>
+    <updated>2026-12-26T08:11:35.101Z</updated>
+    <summary>Argentina · Haszno Score 65/100</summary>
   </entry>
   <entry>
     <title>Customer Support Technician - LATAM – Mitto</title>
     <id>https://haszno.com/hu/allasok/kulso/602870</id>
     <link href="https://haszno.com/hu/allasok/kulso/602870"/>
     <published>2026-12-22T03:31:31.000Z</published>
-    <updated>2026-12-24T09:11:32.259Z</updated>
-    <summary>Argentina · Haszno Score 73/100</summary>
+    <updated>2026-12-26T08:11:35.101Z</updated>
+    <summary>Argentina · Haszno Score 68/100</summary>
   </entry>
   <entry>
     <title>Head of Sales, Mesopotamia – Halter</title>
@@ -397,13 +405,5 @@
     <published>2026-12-16T00:00:00.000Z</published>
     <updated>2026-12-23T12:11:31.694Z</updated>
     <summary>Haszno Score 63/100</summary>
-  </entry>
-  <entry>
-    <title>The Mobile First Company - Senior/Staff Mobile Engineer – Silver.dev</title>
-    <id>https://haszno.com/hu/allasok/kulso/460066</id>
-    <link href="https://haszno.com/hu/allasok/kulso/460066"/>
-    <published>2026-12-15T13:42:15.000Z</published>
-    <updated>2026-12-22T14:12:01.919Z</updated>
-    <summary>remote · Haszno Score 73/100</summary>
   </entry>
 </feed>

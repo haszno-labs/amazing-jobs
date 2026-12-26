@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 101 new in 24 h
+11,028 open jobs · 2,468 companies · Haszno Score 74/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4750,6 +4750,16 @@ Haszno Score: **64**/100
 
 - [Leg psykolog till Sophiahemmet Rehab Center i Göteborg](https://haszno.com/hu/allasok/kulso/577625) – Göteborg · **64**
 
+## Sopra Steria (5)
+
+Haszno Score: **77**/100
+
+- [Utvecklare C++](https://haszno.com/hu/allasok/kulso/689837) – Sweden · **77** · 🆕
+- [Systemutvecklare .NET](https://haszno.com/hu/allasok/kulso/689836) – Sweden · **77** · 🆕
+- [Senior Supply Chain Management Specialist Microsoft Dynamics 365 F&amp;O](https://haszno.com/hu/allasok/kulso/689817) – Sweden · **77** · 🆕
+- [My Test Job for Sweden](https://haszno.com/hu/allasok/kulso/689805) – Sweden · **77** · 🆕
+- [Accelerate 2027 Test för annons](https://haszno.com/hu/allasok/kulso/689780) – Sweden · **77** · 🆕
+
 ## Soros Consulting AB (42)
 
 Haszno Score: **82**/100
@@ -5937,23 +5947,3 @@ Haszno Score: **75**/100
 
 - [Fastighetstekniker](https://haszno.com/hu/allasok/kulso/580554) – Haninge · **75**
 - [Fastighetstekniker](https://haszno.com/hu/allasok/kulso/577981) – Östersund · **75**
-
-## Sveaskog Förvaltnings Aktiebolag (1)
-
-Haszno Score: **64**/100
-
-- [Sveaskog söker en Skotarförare till Kostaområdet](https://haszno.com/hu/allasok/kulso/578118) – Växjö · **64**
-
-## Svedala kommun (3)
-
-Haszno Score: **72**/100
-
-- [Familjebehandlare](https://haszno.com/hu/allasok/kulso/615863) – Svedala · **72**
-- [Resurspedagog till Roslättskolan](https://haszno.com/hu/allasok/kulso/615618) – Svedala · **72**
-- [Köksmästare till äldreomsorg](https://haszno.com/hu/allasok/kulso/607060) – Svedala · **72**
-
-## Sveing AB (1)
-
-Haszno Score: **76**/100
-
-- [Part-time cleaner (office); 25-50% position](https://haszno.com/hu/allasok/kulso/552236) – Stockholm · **76**

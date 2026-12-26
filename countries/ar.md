@@ -1,13 +1,20 @@
 # Argentina – Argentína
 
-52 open jobs · 36 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+53 open jobs · 37 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Allata – Argentina · **70** · 🆕
 - [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – RAB2B – Argentina · **73** · 🆕
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Tort Experts – Argentina · **70** · 🆕
+
+## Allata (1)
+
+Haszno Score: **70**/100
+
+- [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Argentina · **70** · 🆕
 
 ## Anyone AI (1)
 
@@ -120,15 +127,15 @@ Haszno Score: **72**/100
 
 ## Mitto (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Argentina · **73**
+- [Customer Support Technician - LATAM](https://haszno.com/hu/allasok/kulso/602870) – Argentina · **68**
 
 ## Mize (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **70**
+- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **65**
 
 ## Newsweek (2)
 

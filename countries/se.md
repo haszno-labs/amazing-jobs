@@ -1,13 +1,18 @@
 # Sweden – Svédország
 
-11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 101 new in 24 h
+11,028 open jobs · 2,468 companies · Haszno Score 74/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (101)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (106)
 
+- [Accelerate 2027 Test för annons](https://haszno.com/hu/allasok/kulso/689780) – Sopra Steria – Sweden · **77** · 🆕
+- [My Test Job for Sweden](https://haszno.com/hu/allasok/kulso/689805) – Sopra Steria – Sweden · **77** · 🆕
+- [Senior Supply Chain Management Specialist Microsoft Dynamics 365 F&amp;O](https://haszno.com/hu/allasok/kulso/689817) – Sopra Steria – Sweden · **77** · 🆕
+- [Utvecklare C++](https://haszno.com/hu/allasok/kulso/689837) – Sopra Steria – Sweden · **77** · 🆕
+- [Systemutvecklare .NET](https://haszno.com/hu/allasok/kulso/689836) – Sopra Steria – Sweden · **77** · 🆕
 - [Receptionist](https://haszno.com/hu/allasok/kulso/685269) – Palmyra klinik AB – Helsingborg · **67** · 🆕
 - [Svetsare till Starke Arvid](https://haszno.com/hu/allasok/kulso/685270) – Bahusia Personalförmedling AB – Uddevalla · **80** · 🆕
 - [CAM Engineer till UFAB](https://haszno.com/hu/allasok/kulso/685271) – Bahusia Personalförmedling AB – Uddevalla · **80** · 🆕
@@ -43,12 +48,7 @@
 - [Restaurant Assistant – Omami, Gothenburg Central Station](https://haszno.com/hu/allasok/kulso/679747) – Omami Central AB – Göteborg · **82** · 🆕
 - [Product Designer (UI/UX)](https://haszno.com/hu/allasok/kulso/683785) – BJAK – Sweden · remote · **78** · 🆕
 - [Maskinoperatörer till Moelven](https://haszno.com/hu/allasok/kulso/679748) – Uniflex AB – Karlskoga · **82** · 🆕
-- [Undersköterska till Assistans och Hemtjänst, Nyköping](https://haszno.com/hu/allasok/kulso/677957) – Assistans &amp; hemtjänst Sverige AB – Nyköping · **75** · 🆕
-- [Fabrikschef till välrenommerad husfabrik](https://haszno.com/hu/allasok/kulso/677956) – Wikan Personal AB – Bromölla · **82** · 🆕
-- [Affärsutvecklare (B2B-telefonförsäljning, 100 % distans)](https://haszno.com/hu/allasok/kulso/677955) – Segelstrand, Anton – Sweden · **59** · 🆕
-- [Kommersiell inköpare med fokus på sourcing till Rondo Plast!](https://haszno.com/hu/allasok/kulso/677954) – Academic Work Sweden AB – Ystad · **82** · 🆕
-- [Sveriges trevligaste assistansjobb](https://haszno.com/hu/allasok/kulso/677953) – Social och pedagogisk utveckling Sverige AB – Lund · **77** · 🆕
-- … 61 more, marked 🆕 in the company list (all parts)
+- … 66 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -1185,9 +1185,9 @@ Haszno Score: **82**/100
 
 ## Allmäntandvården Helsingborg AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Tandsköterska – Timanställning (extra vid behov)](https://haszno.com/hu/allasok/kulso/541140) – Klippan · **72**
+- [Tandsköterska – Timanställning (extra vid behov)](https://haszno.com/hu/allasok/kulso/541140) – Klippan · **70**
 
 ## Alltid Astrid AB (3)
 
@@ -4500,7 +4500,7 @@ Haszno Score: **70**/100
 Haszno Score: **76**/100
 
 - [Golvläggare sökes - trevliga kollegor och varierande projekt!](https://haszno.com/hu/allasok/kulso/608612) – Göteborg · **80**
-- [Golvläggare till varierad tjänst](https://haszno.com/hu/allasok/kulso/541141) – Göteborg · **75**
+- [Golvläggare till varierad tjänst](https://haszno.com/hu/allasok/kulso/541141) – Göteborg · **73**
 - [Duktig Plattssättare sökes till väletablerat företag](https://haszno.com/hu/allasok/kulso/541124) – Göteborg · **75**
 - [Målare sökes - Varierande projekt och bra möjligheter](https://haszno.com/hu/allasok/kulso/541004) – Göteborg · **75**
 
@@ -5640,9 +5640,9 @@ Haszno Score: **77**/100
 
 ## FIGFY AB (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Köksbiträde](https://haszno.com/hu/allasok/kulso/541139) – Stockholm · **68**
+- [Köksbiträde](https://haszno.com/hu/allasok/kulso/541139) – Stockholm · **66**
 
 ## Fiks Group AB (2)
 
@@ -7020,3 +7020,9 @@ Haszno Score: **77**/100
 - [ICA Kvantum Nybro söker Butiksmedarbetare Extra Online &amp; Utkörning](https://haszno.com/hu/allasok/kulso/632768) – Nybro · **78**
 - [ICA Kvantum Nybro söker Kassaledare](https://haszno.com/hu/allasok/kulso/632752) – Nybro · **78**
 - [ICA Kvantum Nybro söker butiksmedarbetare Deli extra](https://haszno.com/hu/allasok/kulso/542481) – Nybro · **73**
+
+## Göstases AB (1)
+
+Haszno Score: **68**/100
+
+- [Kock på heltid till Göstases i Strömstad](https://haszno.com/hu/allasok/kulso/542189) – Strömstad · **68**

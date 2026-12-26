@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-307 open jobs · 202 companies · Haszno Score 76/100 · 🆕 20 new in 24 h
+308 open jobs · 202 companies · Haszno Score 76/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -160,10 +160,10 @@ Haszno Score: **90**/100
 
 ## Bosch Group (2)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
 - [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/501433) – Hatvan, , Hungary · **64**
-- [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/469554) – Miskolc, , Hungary · **64**
+- [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/469554) – Miskolc, , Hungary · **59**
 
 ## Boss Hungaria Kft. (1)
 
@@ -1135,11 +1135,12 @@ Haszno Score: **76**/100
 
 - [Parkoló ellenőr](https://haszno.com/hu/allasok/kulso/467542) – Sopron · **76**
 
-## Soroksári Buci Pékség (1)
+## Soroksári Buci Pékség (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Pék — éjszakai műszak](https://haszno.com/hu/allasok/kulso/686379) – Budapest · **74**
+- [Süteményes pék](https://haszno.com/hu/allasok/kulso/689899) – Budapest · **76**
+- [Pék — éjszakai műszak](https://haszno.com/hu/allasok/kulso/686379) – Budapest · **76**
 
 ## Spar Magyarország Kft. (1)
 

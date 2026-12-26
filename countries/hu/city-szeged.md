@@ -1,13 +1,12 @@
 # Szeged · Hungary – Magyarország
 
-48 open jobs · 42 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+48 open jobs · 42 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szegedi Nemzetkozi Altalanos Iskola – Szeged · **78** · 🆕
-- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687703) – Home And People Kft. – Szeged · **78** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -91,7 +90,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687703) – Szeged · **78** · 🆕
+- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687703) – Szeged · **78**
 
 ## Kovacs Autoalkatresz Kft. (1)
 

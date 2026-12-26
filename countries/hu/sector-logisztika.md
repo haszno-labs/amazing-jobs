@@ -179,9 +179,9 @@ Haszno Score: **87**/100
 
 ## Bosch Group (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Demand planning intern](https://haszno.com/hu/allasok/kulso/603513) – Budapest, , Hungary · **71**
+- [Demand planning intern](https://haszno.com/hu/allasok/kulso/603513) – Budapest, , Hungary · **66**
 - [Vám- és logisztikai specialista \| Customs and logistics specialist](https://haszno.com/hu/allasok/kulso/546197) – Hungary · **72**
 
 ## Budapest Fovaros Kormanyhivatala (1)
@@ -309,11 +309,11 @@ Haszno Score: **69**/100
 
 ## DEPT® (3)
 
-Haszno Score: **85**/100
+Haszno Score: **86**/100
 
 - [Senior Media Planner](https://haszno.com/hu/allasok/kulso/657117) – Budapest · **82**
-- [Senior Media Planner](https://haszno.com/hu/allasok/kulso/602995) – Budapest · **86**
-- [Media Planner](https://haszno.com/hu/allasok/kulso/602981) – Budapest · **86**
+- [Senior Media Planner](https://haszno.com/hu/allasok/kulso/602995) – Budapest · **88**
+- [Media Planner](https://haszno.com/hu/allasok/kulso/602981) – Budapest · **88**
 
 ## Deutsche Bahn (1)
 
@@ -1301,10 +1301,10 @@ Haszno Score: **73**/100
 
 ## Soroksári Buci Pékség (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Árukiadó, áru-összekészítő](https://haszno.com/hu/allasok/kulso/659241) – Budapest · **80**
-- [Élelmiszeripari logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/659240) – Budapest · **80**
+- [Árukiadó, áru-összekészítő](https://haszno.com/hu/allasok/kulso/659241) – Budapest · **82**
+- [Élelmiszeripari logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/659240) – Budapest · **82**
 
 ## Spar Magyarország Kft. (5)
 

@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/nl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T07:11:43.708Z</updated>
+  <updated>2026-12-26T08:11:35.101Z</updated>
+  <entry>
+    <title>TESTING GCF FUNCTIONS NL – Sopra Steria</title>
+    <id>https://haszno.com/hu/allasok/kulso/689767</id>
+    <link href="https://haszno.com/hu/allasok/kulso/689767"/>
+    <published>2026-12-26T06:22:01.000Z</published>
+    <updated>2026-12-26T06:22:01.000Z</updated>
+    <summary>Netherlands · Haszno Score 67/100</summary>
+  </entry>
+  <entry>
+    <title>Test_621 – Sopra Steria</title>
+    <id>https://haszno.com/hu/allasok/kulso/689806</id>
+    <link href="https://haszno.com/hu/allasok/kulso/689806"/>
+    <published>2026-12-26T06:15:20.000Z</published>
+    <updated>2026-12-26T06:15:20.000Z</updated>
+    <summary>Netherlands · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>Offshore Control Systems Lead Engineer – McDermott</title>
     <id>https://haszno.com/hu/allasok/kulso/684457</id>
@@ -267,8 +283,8 @@
     <id>https://haszno.com/hu/allasok/kulso/598419</id>
     <link href="https://haszno.com/hu/allasok/kulso/598419"/>
     <published>2026-12-21T23:36:21.000Z</published>
-    <updated>2026-12-21T23:36:21.000Z</updated>
-    <summary>Netherlands · Haszno Score 80/100</summary>
+    <updated>2026-12-26T08:11:35.101Z</updated>
+    <summary>Netherlands · Haszno Score 75/100</summary>
   </entry>
   <entry>
     <title>Software Engineer, AI Data - Rotterdam, Netherlands – Speechify</title>
@@ -389,21 +405,5 @@
     <published>2026-12-20T02:47:46.000Z</published>
     <updated>2026-12-26T07:11:43.708Z</updated>
     <summary>remote · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Community Manager, Dutch Speaking (Contract) – Reddit</title>
-    <id>https://haszno.com/hu/allasok/kulso/533177</id>
-    <link href="https://haszno.com/hu/allasok/kulso/533177"/>
-    <published>2026-12-20T02:47:05.000Z</published>
-    <updated>2026-12-20T02:47:05.000Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Skladníčka / Skladník práca v zahraničí / Holandsko ASAP – Akodomus B.V.</title>
-    <id>https://haszno.com/hu/allasok/kulso/545360</id>
-    <link href="https://haszno.com/hu/allasok/kulso/545360"/>
-    <published>2026-12-20T00:00:00.000Z</published>
-    <updated>2026-12-20T00:00:00.000Z</updated>
-    <summary>Utrecht, Holandsko · Haszno Score 72/100</summary>
   </entry>
 </feed>

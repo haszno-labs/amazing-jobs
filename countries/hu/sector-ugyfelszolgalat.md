@@ -1,17 +1,12 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-168 open jobs · 116 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+168 open jobs · 116 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Leadec Kft. – Debrecen · **83** · 🆕
-- [Lodging Support Specialist with Spanish](https://haszno.com/hu/allasok/kulso/678703) – Transcom Hungary Kft. – Budapest · **81** · 🆕
-- [Lodging Support Specialist with Italian](https://haszno.com/hu/allasok/kulso/678704) – Transcom Hungary Kft. – Budapest · **81** · 🆕
-- [Lodging Support Specialist with German](https://haszno.com/hu/allasok/kulso/678705) – Transcom Hungary Kft. – Budapest · **81** · 🆕
-- [Lodging Support Specialist with French](https://haszno.com/hu/allasok/kulso/678706) – Transcom Hungary Kft. – Budapest · **81** · 🆕
-- [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Cityfood Magyarország Kft. – Vecsés · **78** · 🆕
 
 ## Abm Trade Europe Kft. (1)
 
@@ -103,7 +98,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Vecsés · **78** · 🆕
+- [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Vecsés · **78**
 
 ## Coca Cola Hbc Magyarország Kft. (1)
 
@@ -679,10 +674,10 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Lodging Support Specialist with French](https://haszno.com/hu/allasok/kulso/678706) – Budapest · **81** · 🆕
-- [Lodging Support Specialist with German](https://haszno.com/hu/allasok/kulso/678705) – Budapest · **81** · 🆕
-- [Lodging Support Specialist with Italian](https://haszno.com/hu/allasok/kulso/678704) – Budapest · **81** · 🆕
-- [Lodging Support Specialist with Spanish](https://haszno.com/hu/allasok/kulso/678703) – Budapest · **81** · 🆕
+- [Lodging Support Specialist with French](https://haszno.com/hu/allasok/kulso/678706) – Budapest · **81**
+- [Lodging Support Specialist with German](https://haszno.com/hu/allasok/kulso/678705) – Budapest · **81**
+- [Lodging Support Specialist with Italian](https://haszno.com/hu/allasok/kulso/678704) – Budapest · **81**
+- [Lodging Support Specialist with Spanish](https://haszno.com/hu/allasok/kulso/678703) – Budapest · **81**
 
 ## Transcosmos Kft. (1)
 

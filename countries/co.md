@@ -1,6 +1,6 @@
 # Colombia – Kolumbia
 
-62 open jobs · 45 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
+60 open jobs · 43 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,12 +55,6 @@ Haszno Score: **77**/100
 
 - [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **77**
 
-## Conexwest (1)
-
-Haszno Score: **65**/100
-
-- [Accounting Manager](https://haszno.com/hu/allasok/kulso/468945) – Colombia · **65**
-
 ## Equisoft (1)
 
 Haszno Score: **65**/100
@@ -91,12 +85,6 @@ Haszno Score: **75**/100
 
 - [Regional Business Intelligence Analyst (Bogota, Colombia)](https://haszno.com/hu/allasok/kulso/573460) – Colombia · **75**
 
-## Fortrea (1)
-
-Haszno Score: **73**/100
-
-- [Clinical Data Specialist- Colombia (Home Based)](https://haszno.com/hu/allasok/kulso/468989) – Colombia · **73**
-
 ## Foundever (1)
 
 Haszno Score: **75**/100
@@ -111,10 +99,10 @@ Haszno Score: **70**/100
 
 ## Gorilla Logic (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Technical Engineering Manager - SD, Remote\: Colombia - Costa Rica, Fulltime](https://haszno.com/hu/allasok/kulso/602874) – Colombia, Costa Rica · **73**
-- [Technical Engineering Manager - Cloud/Dev Ops, Remote\: Colombia - Costa Rica , F](https://haszno.com/hu/allasok/kulso/602810) – Colombia, Costa Rica · **73**
+- [Technical Engineering Manager - SD, Remote\: Colombia - Costa Rica, Fulltime](https://haszno.com/hu/allasok/kulso/602874) – Colombia, Costa Rica · **68**
+- [Technical Engineering Manager - Cloud/Dev Ops, Remote\: Colombia - Costa Rica , F](https://haszno.com/hu/allasok/kulso/602810) – Colombia, Costa Rica · **68**
 
 ## Happy Agencies (2)
 

@@ -1,19 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,624 open jobs · 1,298 companies · Haszno Score 73/100 · 🆕 40 new in 24 h
+3,619 open jobs · 1,296 companies · Haszno Score 73/100 · 🆕 40 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TalenDear (2)
-
-Haszno Score: **76**/100
-
-- [Remote Freelance Medical Recruiter](https://haszno.com/hu/allasok/kulso/1913) – remote · **76**
-- [Business Development Manager/ Account Executive (m/f/d)](https://haszno.com/hu/allasok/kulso/1912) – remote · **76**
 
 ## Talent First (1)
 
@@ -546,13 +539,6 @@ Haszno Score: **74**/100
 - [Product Manager - Lion Studios](https://haszno.com/hu/allasok/kulso/256390) – remote · **76**
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/248876) – remote · **76**
 - [Ad Monetisation Analyst](https://haszno.com/hu/allasok/kulso/2383) – remote · **67**
-
-## TripleTen (2)
-
-Haszno Score: **64**/100
-
-- [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442688) – remote · **64**
-- [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442684) – remote · **64**
 
 ## TRM Labs (4)
 

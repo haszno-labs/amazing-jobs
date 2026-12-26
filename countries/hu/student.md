@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-582 open jobs · 140 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
+581 open jobs · 140 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -712,9 +712,9 @@ Haszno Score: **70**/100
 
 - [nemzetközi szakreferens](https://haszno.com/hu/allasok/kulso/575347) – Budapest · **70**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (12)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (11)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **92**
 - [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **92**
@@ -727,7 +727,6 @@ Haszno Score: **83**/100
 - [Takarító](https://haszno.com/hu/allasok/kulso/500496) – Hungary · **75**
 - [Takarító](https://haszno.com/hu/allasok/kulso/497699) – Hungary · **83**
 - [Számviteli kiemelt szakértő](https://haszno.com/hu/allasok/kulso/474168) – Hungary · **75**
-- [Műszaki szakelőadó (Járműbiztosítási adminisztrátor)](https://haszno.com/hu/allasok/kulso/468636) – Hungary · **72**
 
 ## Mélykút Város Önkormányzat Gondozási Központja (1)
 

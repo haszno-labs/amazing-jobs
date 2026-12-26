@@ -1,14 +1,14 @@
 # Malta – Málta
 
-18 open jobs · 5 companies · Haszno Score 72/100
+18 open jobs · 5 companies · Haszno Score 69/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## APS Bank plc (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [APS.65.26 - Senior IT Systems Analyst](https://haszno.com/hu/allasok/kulso/602896) – Malta · **81**
+- [APS.65.26 - Senior IT Systems Analyst](https://haszno.com/hu/allasok/kulso/602896) – Malta · **76**
 - [APS.43.25 - Senior Data Developer](https://haszno.com/hu/allasok/kulso/602888) – Malta · **81**
 
 ## CapsLock (1)
@@ -19,18 +19,18 @@ Haszno Score: **73**/100
 
 ## PlayersBest (10)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
 - [Digital PR Specialist](https://haszno.com/hu/allasok/kulso/670982) – Malta · **75**
-- [Content Executive (US)](https://haszno.com/hu/allasok/kulso/602847) – Malta · **75**
-- [Senior Web Designer](https://haszno.com/hu/allasok/kulso/602846) – Malta · **75**
-- [Content Editor - Freelancer](https://haszno.com/hu/allasok/kulso/602845) – Malta · **75**
-- [Lead Editor](https://haszno.com/hu/allasok/kulso/602831) – Malta · **75**
-- [Card Rips &amp; TCG News Writer - Freelancer](https://haszno.com/hu/allasok/kulso/602829) – Malta · **75**
-- [Senior SEO Product Owner](https://haszno.com/hu/allasok/kulso/602826) – Malta · **75**
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/602824) – Malta · **75**
-- [MarTech Developer - Part-time](https://haszno.com/hu/allasok/kulso/602822) – Malta · **75**
-- [Head of SEO Operations](https://haszno.com/hu/allasok/kulso/602821) – Malta · **75**
+- [Content Executive (US)](https://haszno.com/hu/allasok/kulso/602847) – Malta · **70**
+- [Senior Web Designer](https://haszno.com/hu/allasok/kulso/602846) – Malta · **70**
+- [Content Editor - Freelancer](https://haszno.com/hu/allasok/kulso/602845) – Malta · **70**
+- [Lead Editor](https://haszno.com/hu/allasok/kulso/602831) – Malta · **70**
+- [Card Rips &amp; TCG News Writer - Freelancer](https://haszno.com/hu/allasok/kulso/602829) – Malta · **70**
+- [Senior SEO Product Owner](https://haszno.com/hu/allasok/kulso/602826) – Malta · **70**
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/602824) – Malta · **70**
+- [MarTech Developer - Part-time](https://haszno.com/hu/allasok/kulso/602822) – Malta · **70**
+- [Head of SEO Operations](https://haszno.com/hu/allasok/kulso/602821) – Malta · **70**
 
 ## Reģ. Nr. 40900041769 (4)
 

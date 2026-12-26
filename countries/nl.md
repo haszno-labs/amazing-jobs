@@ -1,11 +1,13 @@
 # Netherlands – Hollandia
 
-169 open jobs · 59 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+170 open jobs · 60 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Sopra Steria – Netherlands · **67** · 🆕
+- [Test\_621](https://haszno.com/hu/allasok/kulso/689806) – Sopra Steria – Netherlands · **77** · 🆕
 - [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – McDermott – Netherlands · **73** · 🆕
 - [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – McDermott – Netherlands · **73** · 🆕
 - [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Qargo – Netherlands · **73** · 🆕
@@ -167,7 +169,7 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **83**
-- [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – Netherlands · **80**
+- [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – Netherlands · **75**
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **81**
 - [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **74**
 - [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **76**
@@ -201,11 +203,10 @@ Haszno Score: **69**/100
 
 - [AI Engineer (Automation &amp; Integration)](https://haszno.com/hu/allasok/kulso/640331) – Tiel, Gelderland, Netherlands · **69**
 
-## INDG (2)
+## INDG (1)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
-- [Senior Creative Project Manager](https://haszno.com/hu/allasok/kulso/468902) – Netherlands · **71**
 - [CGI Automotive Artist (3Ds Max &amp; V-Ray)](https://haszno.com/hu/allasok/kulso/321589) – Netherlands · **73**
 
 ## ING Group (1)
@@ -375,6 +376,13 @@ Haszno Score: **75**/100
 Haszno Score: **65**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/485579) – Netherlands · **65**
+
+## Sopra Steria (2)
+
+Haszno Score: **72**/100
+
+- [Test\_621](https://haszno.com/hu/allasok/kulso/689806) – Netherlands · **77** · 🆕
+- [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Netherlands · **67** · 🆕
 
 ## Speechify (1)
 

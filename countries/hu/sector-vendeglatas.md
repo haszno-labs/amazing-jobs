@@ -605,9 +605,9 @@ Haszno Score: **83**/100
 
 ## Soroksári Buci Pékség (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Cukrász](https://haszno.com/hu/allasok/kulso/686381) – Budapest · **74**
+- [Cukrász](https://haszno.com/hu/allasok/kulso/686381) – Budapest · **76**
 
 ## St Trinity Property Group (1)
 

@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-71 open jobs · 47 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+70 open jobs · 46 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -224,12 +224,6 @@ Haszno Score: **70**/100
 
 - [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/624281) – Singapore · **70**
 
-## Perle (1)
-
-Haszno Score: **70**/100
-
-- [Language Lead - Chinese (Simplified - Singapore)](https://haszno.com/hu/allasok/kulso/468987) – Singapore · **70**
-
 ## Ping Identity (1)
 
 Haszno Score: **75**/100
@@ -298,10 +292,10 @@ Haszno Score: **73**/100
 
 ## User Experience Researchers Pte Ltd (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/647844) – Singapore · **81**
-- [Backend Engineer](https://haszno.com/hu/allasok/kulso/602907) – Singapore · **81**
+- [Backend Engineer](https://haszno.com/hu/allasok/kulso/602907) – Singapore · **76**
 
 ## Vertis Digital (1)
 

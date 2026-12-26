@@ -1,11 +1,12 @@
 # Peru
 
-72 open jobs · 15 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+72 open jobs · 16 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Intérprete Bilingüe Remoto / Inglés B2+ / Elige tus horas de trabajo](https://haszno.com/hu/allasok/kulso/689700) – Chamba Talent Sociedad Anonima Cerrada – Peru · **70** · 🆕
 - [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/684400) – MDY – Peru · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
@@ -39,6 +40,12 @@ Haszno Score: **72**/100
 
 - [AI Agent Engineer (Remote, Chiclayo)](https://haszno.com/hu/allasok/kulso/644045) – Peru · remote · **72**
 
+## Chamba Talent Sociedad Anonima Cerrada (1)
+
+Haszno Score: **70**/100
+
+- [Intérprete Bilingüe Remoto / Inglés B2+ / Elige tus horas de trabajo](https://haszno.com/hu/allasok/kulso/689700) – Peru · **70** · 🆕
+
 ## GEA Internacional (6)
 
 Haszno Score: **75**/100
@@ -66,14 +73,13 @@ Haszno Score: **73**/100
 
 - [Asesor\@ Comercial Perú](https://haszno.com/hu/allasok/kulso/609528) – Peru · **73**
 
-## MDY (4)
+## MDY (3)
 
 Haszno Score: **67**/100
 
 - [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/684400) – Peru · **75** · 🆕
 - [Trabaja desde Casa / Atencion al Cliente / HFC / Sin experiencia / Turno Tarde /](https://haszno.com/hu/allasok/kulso/477318) – Peru · **68**
 - [Todo Remoto!! Trabaja desde Casa / Full Time PM / sueldo fijo + bonos / Solo ATC](https://haszno.com/hu/allasok/kulso/477307) – Peru · **58**
-- [R E M O T O ! / Claro / Atención al cliente / No ventas / Turno Noche - Trabaja](https://haszno.com/hu/allasok/kulso/468990) – Peru · **68**
 
 ## Mindrift (2)
 

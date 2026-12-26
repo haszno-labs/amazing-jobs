@@ -352,12 +352,6 @@ Haszno Score: **75**/100
 - [Data Platform Engineer](https://haszno.com/hu/allasok/kulso/475798) – Hungary · **70**
 - [Senior tájékoztatás-kivitelezési munkatárs](https://haszno.com/hu/allasok/kulso/324304) – Hungary · **72**
 
-## BKM Nonprofit Zrt (1)
-
-Haszno Score: **73**/100
-
-- [Felvételező adminisztrátor](https://haszno.com/hu/allasok/kulso/468635) – Hungary · **73**
-
 ## Bkw Energie AG (1)
 
 Haszno Score: **70**/100
@@ -1729,7 +1723,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **66**/100
 
-- [Manager - US Accounting and Reporting Group - USARG](https://haszno.com/hu/allasok/kulso/687599) – Hungary · **69** · 🆕
+- [Manager - US Accounting and Reporting Group - USARG](https://haszno.com/hu/allasok/kulso/687599) – Hungary · **69**
 - [SAP Finance Manager - Business Transformation](https://haszno.com/hu/allasok/kulso/629801) – Hungary · **69**
 - [Director - Internal Audit and Controls](https://haszno.com/hu/allasok/kulso/619772) – Hungary · **69**
 - [Senior Manager / Director - Procurement Transformation](https://haszno.com/hu/allasok/kulso/589107) – Hungary · **64**
@@ -1764,9 +1758,9 @@ Haszno Score: **63**/100
 
 ## Kv Cad Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Épületgépész mérnök / konstruktőr](https://haszno.com/hu/allasok/kulso/532522) – Hungary · **70**
+- [Épületgépész mérnök / konstruktőr](https://haszno.com/hu/allasok/kulso/532522) – Hungary · **68**
 
 ## Kv Kereskedelmi Kft. (1)
 
@@ -1967,16 +1961,15 @@ Haszno Score: **67**/100
 
 - [AI-prototípus-fejlesztő és adatbázis-migrációs projektmenedzser](https://haszno.com/hu/allasok/kulso/170985) – Hungary · **67**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (6)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (5)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Műszerész (távközlési területre)](https://haszno.com/hu/allasok/kulso/586395) – Hungary · **87**
 - [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/539299) – Hungary · **77**
 - [Takarító](https://haszno.com/hu/allasok/kulso/500496) – Hungary · **75**
 - [Takarító](https://haszno.com/hu/allasok/kulso/497699) – Hungary · **83**
 - [Számviteli kiemelt szakértő](https://haszno.com/hu/allasok/kulso/474168) – Hungary · **75**
-- [Műszaki szakelőadó (Járműbiztosítási adminisztrátor)](https://haszno.com/hu/allasok/kulso/468636) – Hungary · **72**
 
 ## Mav Szolgáltató Központ Zrt. (1)
 

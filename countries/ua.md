@@ -1,13 +1,12 @@
 # Ukraine – Ukrajna
 
-32 open jobs · 24 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+31 open jobs · 24 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Alcor – Ukraine · **73** · 🆕
-- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/671706) – Tieto – Lviv, Ukraine · **78** · 🆕
 
 ## Alcor (1)
 
@@ -62,9 +61,9 @@ Haszno Score: **79**/100
 
 ## Fluent Trade Technologies (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Ukraine · **78**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/602798) – Ukraine · **73**
 
 ## GT (1)
 
@@ -90,13 +89,12 @@ Haszno Score: **72**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551604) – Ukraine · **72**
 
-## Mint Group (3)
+## Mint Group (2)
 
 Haszno Score: **68**/100
 
 - [Affiliate Marketing Specialist](https://haszno.com/hu/allasok/kulso/473082) – Ukraine · **68**
 - [ASO Specialist](https://haszno.com/hu/allasok/kulso/473027) – Ukraine · **68**
-- [PR &amp; SMM Manager](https://haszno.com/hu/allasok/kulso/468921) – Ukraine · **68**
 
 ## Nextiva (3)
 
@@ -152,7 +150,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/671706) – Lviv, Ukraine · **78** · 🆕
+- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/671706) – Lviv, Ukraine · **78**
 - [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Kyiv, Kyiv City, Ukraine · **78**
 
 ## Valtech (1)

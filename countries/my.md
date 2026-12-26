@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-21 open jobs · 17 companies · Haszno Score 72/100
+19 open jobs · 15 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,18 +35,6 @@ Haszno Score: **66**/100
 Haszno Score: **65**/100
 
 - [Food Sustainability Sales Program Manager (Malaysia)](https://haszno.com/hu/allasok/kulso/473075) – Malaysia · **65**
-
-## Nexperia (1)
-
-Haszno Score: **65**/100
-
-- [Supplier Quality Manager](https://haszno.com/hu/allasok/kulso/468908) – Malaysia · **65**
-
-## OnTheList (1)
-
-Haszno Score: **65**/100
-
-- [Ecommerce Coordinator – Malaysia](https://haszno.com/hu/allasok/kulso/468977) – Malaysia · **65**
 
 ## Oppstar Berhad (1)
 
@@ -100,9 +88,9 @@ Haszno Score: **70**/100
 
 ## TP-Link USA Corporation (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Internship for Human Resources](https://haszno.com/hu/allasok/kulso/602921) – Malaysia · **73**
+- [Internship for Human Resources](https://haszno.com/hu/allasok/kulso/602921) – Malaysia · **68**
 
 ## U Mobile (1)
 

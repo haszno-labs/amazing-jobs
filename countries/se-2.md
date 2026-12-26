@@ -1,16 +1,10 @@
 # Sweden – Svédország
 
-11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 101 new in 24 h
+11,028 open jobs · 2,468 companies · Haszno Score 74/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
-
-## Göstases AB (1)
-
-Haszno Score: **68**/100
-
-- [Kock på heltid till Göstases i Strömstad](https://haszno.com/hu/allasok/kulso/542189) – Strömstad · **68**
 
 ## Göteborg Energi Aktiebolag (2)
 
@@ -1589,9 +1583,9 @@ Haszno Score: **80**/100
 
 ## IM Måleriservice Halland AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Målare sökes](https://haszno.com/hu/allasok/kulso/541134) – Falkenberg · **70**
+- [Målare sökes](https://haszno.com/hu/allasok/kulso/541134) – Falkenberg · **68**
 
 ## IM Skövde AB (1)
 
@@ -2756,10 +2750,10 @@ Haszno Score: **79**/100
 
 ## KFX HR-partner Skandinavien AB (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Extrajobb som receptionist till Avion Shopping](https://haszno.com/hu/allasok/kulso/583759) – Umeå · **75**
-- [Receptionist till ambulerande pool i Göteborg](https://haszno.com/hu/allasok/kulso/541138) – Göteborg · **75**
+- [Receptionist till ambulerande pool i Göteborg](https://haszno.com/hu/allasok/kulso/541138) – Göteborg · **73**
 
 ## Kils kommun (2)
 
@@ -5072,7 +5066,7 @@ Haszno Score: **72**/100
 - [MAX i Piteå söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/580346) – Piteå · **69**
 - [MAX \*RESTAURANGNAMN\* söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/580085) – Bollnäs · **69**
 - [MAX Göteborg Järnbrott söker restaurangchef](https://haszno.com/hu/allasok/kulso/577600) – Göteborg · **69**
-- [MAX Falkenberg söker driftledare](https://haszno.com/hu/allasok/kulso/541133) – Falkenberg · **69**
+- [MAX Falkenberg söker driftledare](https://haszno.com/hu/allasok/kulso/541133) – Falkenberg · **67**
 
 ## MAx Reg Consult AB (1)
 
@@ -6453,9 +6447,9 @@ Haszno Score: **81**/100
 
 ## Norlandia Förskolor AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Nu söker vi barnskötare (vikariat) till Skogsbacken i Hovmantorp](https://haszno.com/hu/allasok/kulso/541137) – Lessebo · **72**
+- [Nu söker vi barnskötare (vikariat) till Skogsbacken i Hovmantorp](https://haszno.com/hu/allasok/kulso/541137) – Lessebo · **70**
 
 ## Normek Försäljnings Aktiebolag (1)
 

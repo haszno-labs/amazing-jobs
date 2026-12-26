@@ -57,9 +57,9 @@ Haszno Score: **88**/100
 
 ## Bosch Group (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/469554) – Miskolc, , Hungary · **64**
+- [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/469554) – Miskolc, , Hungary · **59**
 
 ## Boseg Trade Kft. (1)
 

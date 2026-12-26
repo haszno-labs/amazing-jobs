@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-56 open jobs · 40 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+56 open jobs · 39 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,11 +16,12 @@ Haszno Score: **75**/100
 
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/576627) – Lisbon, Portugal · **75**
 
-## Adentis Portugal (1)
+## Adentis Portugal (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Generative AI Engineer - LLMs / RAG (Full Remote)](https://haszno.com/hu/allasok/kulso/662693) – Lisbon, Portugal · remote · **75**
+- [AI Automation &amp; Agent Integration Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/689862) – Lisbon, Portugal · remote · **76**
+- [Generative AI Engineer - LLMs / RAG (Full Remote)](https://haszno.com/hu/allasok/kulso/662693) – Lisbon, Portugal · remote · **78**
 
 ## Air Apps (1)
 
@@ -142,11 +143,11 @@ Haszno Score: **77**/100
 
 ## Fusion Consulting (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Portugal · **77**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **77**
-- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Portugal · **77**
+- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Portugal · **72**
 
 ## Gopuff (2)
 
@@ -175,9 +176,9 @@ Haszno Score: **77**/100
 
 ## Inetum (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **77**
+- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **72**
 
 ## Jumpseller (1)
 
@@ -208,12 +209,6 @@ Haszno Score: **65**/100
 Haszno Score: **64**/100
 
 - [Gestor de Melhoria Contínua &amp; Go-To-Market Técnica](https://haszno.com/hu/allasok/kulso/622076) – Portugalia · **64**
-
-## Nutrium (1)
-
-Haszno Score: **68**/100
-
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/468865) – Portugal · **68**
 
 ## Recruityard (1)
 

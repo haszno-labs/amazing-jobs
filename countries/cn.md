@@ -1,6 +1,6 @@
 # China – Kína
 
-64 open jobs · 42 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+63 open jobs · 42 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -56,18 +56,17 @@ Haszno Score: **74**/100
 - [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Beijing, China · **74** · 🆕
 - [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Beijing, China · **74**
 
-## Amgen (2)
+## Amgen (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – China · **77**
-- [Sr Biopharmaceutical Rep-Repatha-Kunming](https://haszno.com/hu/allasok/kulso/468974) – China · **70**
 
 ## Bausch Health (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75**
+- [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **70**
 
 ## BJAK (13)
 
@@ -250,9 +249,9 @@ Haszno Score: **75**/100
 
 ## Welo Global (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – China · **80**
+- [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – China · **75**
 - [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508680) – China · remote · **74**
 - [Bellatrix\: Japanese &gt; Simplified Chinese Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508679) – China · remote · **74**
 

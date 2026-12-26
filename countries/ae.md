@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-31 open jobs · 26 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+30 open jobs · 26 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -156,12 +156,11 @@ Haszno Score: **76**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/655430) – Dubai, United Arab Emirates · **76**
 
-## Tether Operations Limited (2)
+## Tether Operations Limited (1)
 
 Haszno Score: **81**/100
 
 - [Senior Compliance Specialist (Regulatory Compliance)](https://haszno.com/hu/allasok/kulso/485516) – United Arab Emirates · **81**
-- [Head of AI Expansion](https://haszno.com/hu/allasok/kulso/468849) – United Arab Emirates · **81**
 
 ## Tufin (1)
 

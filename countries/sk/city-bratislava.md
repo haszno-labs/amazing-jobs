@@ -3438,10 +3438,10 @@ Haszno Score: **67**/100
 
 ## Lenovo (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **76**
-- [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **78**
+- [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **78**
+- [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **80**
 
 ## Lenovo (Slovakia) s.r.o. (10)
 

@@ -1,11 +1,18 @@
 # India
 
-271 open jobs · 188 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
+277 open jobs · 189 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
+- [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689724) – Study.com – India · **73** · 🆕
+- [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689727) – Study.com – India · **73** · 🆕
+- [Test 07 May](https://haszno.com/hu/allasok/kulso/689787) – Sopra Steria – India · **77** · 🆕
+- [TPL\_SSG\_INDIA\_EN 29th Dec](https://haszno.com/hu/allasok/kulso/689796) – Sopra Steria – India · **77** · 🆕
+- [Copy of test release july 25 remote](https://haszno.com/hu/allasok/kulso/689807) – Sopra Steria – India · **77** · 🆕
+- [R&amp;D Project Lead-Mobile (iOS)](https://haszno.com/hu/allasok/kulso/689827) – Sopra Steria – India · **77** · 🆕
+- [Test Job for SR8](https://haszno.com/hu/allasok/kulso/689833) – Sopra Steria – India · **77** · 🆕
 - [Python AI Developer](https://haszno.com/hu/allasok/kulso/687508) – HackerKernel – Bhopal, Madhya Pradesh, India · **71** · 🆕
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/685806) – Nextpower – Hyderabad, Telangana, India · **76** · 🆕
 - [Senior Statistical Programmer FSP](https://haszno.com/hu/allasok/kulso/684432) – Cytel – India · **70** · 🆕
@@ -300,12 +307,6 @@ Haszno Score: **70**/100
 
 - [Senior Consultant](https://haszno.com/hu/allasok/kulso/622473) – India · **70**
 
-## DeepHealth (1)
-
-Haszno Score: **73**/100
-
-- [Senior Salesforce Architect](https://haszno.com/hu/allasok/kulso/468854) – India · **73**
-
 ## dell (1)
 
 Haszno Score: **77**/100
@@ -446,9 +447,9 @@ Haszno Score: **80**/100
 
 ## Fresh Prints (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Sales Recruiter](https://haszno.com/hu/allasok/kulso/602830) – India · **75**
+- [Sales Recruiter](https://haszno.com/hu/allasok/kulso/602830) – India · **70**
 
 ## Fusion Consulting (1)
 
@@ -483,10 +484,10 @@ Haszno Score: **65**/100
 
 ## GitLab (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/609621) – India · **80**
-- [Staff Software Engineer, AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/602797) – India · **80**
+- [Staff Software Engineer, AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/602797) – India · **75**
 - [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – Bengaluru, Karnataka, India · remote · **81**
 
 ## Give (1)
@@ -527,11 +528,11 @@ Haszno Score: **72**/100
 
 ## HighLevel (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Customer Support Representative I](https://haszno.com/hu/allasok/kulso/643328) – India · **77**
 - [Revenue Operations Analyst II](https://haszno.com/hu/allasok/kulso/638003) – India · **77**
-- [Sr. Product Strategy &amp; Growth Manager (Expansion)](https://haszno.com/hu/allasok/kulso/602922) – India · **77**
+- [Sr. Product Strategy &amp; Growth Manager (Expansion)](https://haszno.com/hu/allasok/kulso/602922) – India · **72**
 - [Lead Security Engineer - Penetration Testing &amp; AI Security](https://haszno.com/hu/allasok/kulso/485529) – India · **70**
 - [Director, SDET](https://haszno.com/hu/allasok/kulso/481269) – India · **70**
 
@@ -914,10 +915,10 @@ Haszno Score: **65**/100
 
 ## Productive Playhouse (4)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Punjabi Language Project Contributor](https://haszno.com/hu/allasok/kulso/602960) – India · **77**
-- [Chhattisgarhi Language Project Contributor](https://haszno.com/hu/allasok/kulso/602938) – India · **77**
+- [Punjabi Language Project Contributor](https://haszno.com/hu/allasok/kulso/602960) – India · **72**
+- [Chhattisgarhi Language Project Contributor](https://haszno.com/hu/allasok/kulso/602938) – India · **72**
 - [Bilingual Project Contributor (Bhojpuri / English)](https://haszno.com/hu/allasok/kulso/538011) – India · **72**
 - [Kannada Language Project Contributor](https://haszno.com/hu/allasok/kulso/452270) – India · **70**
 
@@ -1050,6 +1051,16 @@ Haszno Score: **73**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662692) – Pune Division, Maharashtra, India · **73**
 
+## Sopra Steria (5)
+
+Haszno Score: **77**/100
+
+- [Test Job for SR8](https://haszno.com/hu/allasok/kulso/689833) – India · **77** · 🆕
+- [R&amp;D Project Lead-Mobile (iOS)](https://haszno.com/hu/allasok/kulso/689827) – India · **77** · 🆕
+- [Copy of test release july 25 remote](https://haszno.com/hu/allasok/kulso/689807) – India · **77** · 🆕
+- [TPL\_SSG\_INDIA\_EN 29th Dec](https://haszno.com/hu/allasok/kulso/689796) – India · **77** · 🆕
+- [Test 07 May](https://haszno.com/hu/allasok/kulso/689787) – India · **77** · 🆕
+
 ## Speechify (1)
 
 Haszno Score: **70**/100
@@ -1081,6 +1092,13 @@ Haszno Score: **72**/100
 
 - [Lead Software Engineer – Generative AI &amp; Data Platform](https://haszno.com/hu/allasok/kulso/680689) – Hyderabad, Telangana, India · **78**
 - [Senior AI Engineers (LangGraph Specialists)](https://haszno.com/hu/allasok/kulso/594834) – Hyderabad, Telangana, India · **65**
+
+## Study.com (2)
+
+Haszno Score: **73**/100
+
+- [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689727) – India · **73** · 🆕
+- [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689724) – India · **73** · 🆕
 
 ## Syneos Health India Private Limited (2)
 

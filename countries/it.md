@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,177 open jobs · 1,091 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
+4,176 open jobs · 1,090 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4204,12 +4204,6 @@ Haszno Score: **69**/100
 - [Meccanico/Manutentore in strada - Verona](https://haszno.com/hu/allasok/kulso/547413) – provincia di Verona · **72**
 - [Manutentore Elettromeccanico](https://haszno.com/hu/allasok/kulso/544516) – Sant'Angelo Le Fratte (PZ) · **72**
 - [GUARDIA GIURATA - LECCO](https://haszno.com/hu/allasok/kulso/544095) – provincia di Lecco · **62**
-
-## Intuitive (1)
-
-Haszno Score: **68**/100
-
-- [Endoluminal Sales Representative](https://haszno.com/hu/allasok/kulso/468909) – Italy · **68**
 
 ## ISS International SpA (1)
 

@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-358 open jobs · 250 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+356 open jobs · 248 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [szenior gépjármű kárügyintéző](https://haszno.com/hu/allasok/kulso/678529) – K H Biztosito Zartkoruen Mukodo Reszvenytarsasag – Budapest · **81** · 🆕
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/678602) – Uni Smart Iskolaszövetkezet – Budapest · **81** · 🆕
@@ -12,7 +12,6 @@
 - [Beruházási ügyintéző](https://haszno.com/hu/allasok/kulso/687536) – Budakalaszi Polgarmesteri Hivatal – Budakalasz · **78** · 🆕
 - [Irodavezető](https://haszno.com/hu/allasok/kulso/687656) – Balogh Teszta Zrt. – Tiszakecske · **78** · 🆕
 - [Analyst, People Operations (Danish or Finnish Speaker)](https://haszno.com/hu/allasok/kulso/673594) – IFF – Budapest · remote · **76** · 🆕
-- [HR generalista](https://haszno.com/hu/allasok/kulso/678607) – Medi Radiopharma Kft. – Érd · **88** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -173,12 +172,6 @@ Haszno Score: **77**/100
 - [Senior HR generalista](https://haszno.com/hu/allasok/kulso/660431) – Budapest · **82**
 - [Senior HR generalista](https://haszno.com/hu/allasok/kulso/589213) – Hungary · **72**
 
-## BKM Nonprofit Zrt (1)
-
-Haszno Score: **73**/100
-
-- [Felvételező adminisztrátor](https://haszno.com/hu/allasok/kulso/468635) – Hungary · **73**
-
 ## Bonitas Befektetesi Alapkezelo Zrt. (1)
 
 Haszno Score: **78**/100
@@ -195,12 +188,12 @@ Haszno Score: **94**/100
 
 ## Bosch Group (4)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/534533) – Vecsés, , Hungary · **64**
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/486080) – Vecsés, , Hungary · **64**
 - [Administration Specialist for Home Comfort](https://haszno.com/hu/allasok/kulso/486079) – Budapest, , Hungary · **64**
-- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/469555) – Vecsés, , Hungary · **64**
+- [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/469555) – Vecsés, , Hungary · **59**
 
 ## BT Group (1)
 
@@ -911,12 +904,6 @@ Haszno Score: **73**/100
 
 - [Bér- és tb ügyintéző](https://haszno.com/hu/allasok/kulso/546279) – Kisvarda · **73**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
-
-Haszno Score: **72**/100
-
-- [Műszaki szakelőadó (Járműbiztosítási adminisztrátor)](https://haszno.com/hu/allasok/kulso/468636) – Hungary · **72**
-
 ## Mav Palyamukodtetesi Zrt. (1)
 
 Haszno Score: **81**/100
@@ -933,7 +920,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **88**/100
 
-- [HR generalista](https://haszno.com/hu/allasok/kulso/678607) – Érd · **88** · 🆕
+- [HR generalista](https://haszno.com/hu/allasok/kulso/678607) – Érd · **88**
 
 ## Medicare Zrt. (3)
 

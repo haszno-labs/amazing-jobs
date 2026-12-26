@@ -1,11 +1,12 @@
 # Belgium
 
-245 open jobs · 38 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+246 open jobs · 39 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Sopra Steria – Belgium · **77** · 🆕
 - [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Ping Identity – Belgium · remote · **82** · 🆕
 - [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Elia Group – Belgia · **76** · 🆕
 - [Data Scientist Senior (H/F)](https://haszno.com/hu/allasok/kulso/686450) – RMT Labs – Belgia · remote · **72** · 🆕
@@ -260,9 +261,9 @@ Haszno Score: **74**/100
 
 ## Mozilla (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Belgium · **77**
+- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Belgium · **72**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **72**
 - [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/477273) – Belgium · **70**
 - [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/477260) – Belgium · **70**
@@ -368,6 +369,12 @@ Haszno Score: **72**/100
 - [Junior Directieassistent (m/v/x)](https://haszno.com/hu/allasok/kulso/543021) – Belgia · remote · **72**
 - [IT-projectmanager (m/v/x)](https://haszno.com/hu/allasok/kulso/543020) – Belgia · **74**
 - [Medior Backoffice-medewerker (m/v/x)](https://haszno.com/hu/allasok/kulso/543019) – Belgia · remote · **72**
+
+## Sopra Steria (1)
+
+Haszno Score: **77**/100
+
+- [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Belgium · **77** · 🆕
 
 ## Syensqo (6)
 

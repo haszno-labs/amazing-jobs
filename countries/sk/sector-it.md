@@ -846,9 +846,9 @@ Haszno Score: **64**/100
 
 ## Lenovo (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **76**
+- [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **78**
 
 ## Lenovo (Slovakia) s.r.o. (1)
 

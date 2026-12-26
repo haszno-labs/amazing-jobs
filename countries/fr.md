@@ -1,11 +1,24 @@
 # France – Franciaország
 
-676 open jobs · 83 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+686 open jobs · 81 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
+- [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – Sopra Steria – France · **67** · 🆕
+- [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – Sopra Steria – France · **77** · 🆕
+- [Ingénieur Systèmes - SG](https://haszno.com/hu/allasok/kulso/689769) – Sopra Steria – France · **77** · 🆕
+- [Cooptation - Sopra Banking Software](https://haszno.com/hu/allasok/kulso/689768) – Sopra Steria – France · **77** · 🆕
+- [Mon offre d'emploi trop génial de formation](https://haszno.com/hu/allasok/kulso/689776) – Sopra Steria – France · **77** · 🆕
+- [Hiring Manager - Sopra Steria Germany](https://haszno.com/hu/allasok/kulso/689793) – Sopra Steria – France · **77** · 🆕
+- [Java/Angular Module Lead](https://haszno.com/hu/allasok/kulso/689798) – Sopra Steria – France · **77** · 🆕
+- [dev java 2](https://haszno.com/hu/allasok/kulso/689815) – Sopra Steria – France · **77** · 🆕
+- [RS Ingénieur Cloud - Paris](https://haszno.com/hu/allasok/kulso/689832) – Sopra Steria – France · **77** · 🆕
+- [Manager Architecte Entreprise](https://haszno.com/hu/allasok/kulso/689830) – Sopra Steria – France · **77** · 🆕
+- [Ingénieur cloud](https://haszno.com/hu/allasok/kulso/689834) – Sopra Steria – France · **77** · 🆕
+- [consultant](https://haszno.com/hu/allasok/kulso/689853) – Sopra Steria – France · **77** · 🆕
+- [My Job For Spain](https://haszno.com/hu/allasok/kulso/689854) – Sopra Steria – France · **77** · 🆕
 - [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/686449) – RMT Labs – Franta · remote · **72** · 🆕
 - [Lead Back-End Developer (Python / Django)](https://haszno.com/hu/allasok/kulso/687819) – Remote Labs SRL – Franta · **82** · 🆕
 - [Chef de projet évènementiel stagiaire F/H](https://haszno.com/hu/allasok/kulso/683055) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
@@ -17,12 +30,6 @@
 - [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – BJAK – France · remote · **78** · 🆕
 - [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – Hubency – France · **60** · 🆕
 - [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – Welo Global – France · remote · **81** · 🆕
-
-## 360Learning (1)
-
-Haszno Score: **68**/100
-
-- [Solutions Engineer](https://haszno.com/hu/allasok/kulso/468929) – France · **68**
 
 ## Accenture France (1)
 
@@ -127,12 +134,6 @@ Haszno Score: **62**/100
 Haszno Score: **78**/100
 
 - [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – France · remote · **78** · 🆕
-
-## Carrier (1)
-
-Haszno Score: **68**/100
-
-- [Juriste Senior H/F](https://haszno.com/hu/allasok/kulso/468886) – France · **68**
 
 ## Codex (1)
 
@@ -268,10 +269,10 @@ Haszno Score: **70**/100
 
 ## Grafana Labs (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/620911) – France · remote · **80**
-- [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – France · **77**
+- [Senior Solutions Engineer \| France \| Remote](https://haszno.com/hu/allasok/kulso/602947) – France · **72**
 - [Observability Architect \| France \| Remote](https://haszno.com/hu/allasok/kulso/491748) – France · remote · **71**
 
 ## Groupe BBL (1)
@@ -304,12 +305,6 @@ Haszno Score: **72**/100
 
 - [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **73**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **71**
-
-## Integrity360 (1)
-
-Haszno Score: **65**/100
-
-- [Senior Cyber Incident Response Analyst](https://haszno.com/hu/allasok/kulso/468919) – France · **65**
 
 ## Intuitive (1)
 
@@ -559,9 +554,9 @@ Haszno Score: **68**/100
 
 ## MEDvidi (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Staff Product Designer (AI Track)](https://haszno.com/hu/allasok/kulso/602875) – France · **75**
+- [Staff Product Designer (AI Track)](https://haszno.com/hu/allasok/kulso/602875) – France · **70**
 
 ## MERITIS (1)
 
@@ -1028,6 +1023,24 @@ Haszno Score: **73**/100
 - [Responsable administratif (H/F)](https://haszno.com/hu/allasok/kulso/543358) – Franta · remote · **72**
 - [Assistant achats confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543031) – Franta · **74**
 - [Assistant de direction confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543017) – Franta · remote · **72**
+
+## Sopra Steria (13)
+
+Haszno Score: **76**/100
+
+- [My Job For Spain](https://haszno.com/hu/allasok/kulso/689854) – France · **77** · 🆕
+- [consultant](https://haszno.com/hu/allasok/kulso/689853) – France · **77** · 🆕
+- [Ingénieur cloud](https://haszno.com/hu/allasok/kulso/689834) – France · **77** · 🆕
+- [RS Ingénieur Cloud - Paris](https://haszno.com/hu/allasok/kulso/689832) – France · **77** · 🆕
+- [Manager Architecte Entreprise](https://haszno.com/hu/allasok/kulso/689830) – France · **77** · 🆕
+- [dev java 2](https://haszno.com/hu/allasok/kulso/689815) – France · **77** · 🆕
+- [Java/Angular Module Lead](https://haszno.com/hu/allasok/kulso/689798) – France · **77** · 🆕
+- [Hiring Manager - Sopra Steria Germany](https://haszno.com/hu/allasok/kulso/689793) – France · **77** · 🆕
+- [Mon offre d'emploi trop génial de formation](https://haszno.com/hu/allasok/kulso/689776) – France · **77** · 🆕
+- [Ingénieur Systèmes - SG](https://haszno.com/hu/allasok/kulso/689769) – France · **77** · 🆕
+- [Cooptation - Sopra Banking Software](https://haszno.com/hu/allasok/kulso/689768) – France · **77** · 🆕
+- [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – France · **77** · 🆕
+- [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – France · **67** · 🆕
 
 ## Speechify (2)
 

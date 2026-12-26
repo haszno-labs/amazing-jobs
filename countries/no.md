@@ -1,8 +1,16 @@
 # Norway – Norvégia
 
-14 open jobs · 11 companies · Haszno Score 71/100
+19 open jobs · 12 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+
+- [Java Developer Norway](https://haszno.com/hu/allasok/kulso/689772) – Sopra Steria – Norway · **77** · 🆕
+- [Project Management - DPS - Oslo](https://haszno.com/hu/allasok/kulso/689800) – Sopra Steria – Norway · **77** · 🆕
+- [Grad 2025 TEST Sikkerhetsklarering 16.12.2024](https://haszno.com/hu/allasok/kulso/689811) – Sopra Steria – Norway · **77** · 🆕
+- [Business Analyst Norway](https://haszno.com/hu/allasok/kulso/689824) – Sopra Steria – Norway · **77** · 🆕
+- [Test Screening Question Gender](https://haszno.com/hu/allasok/kulso/689857) – Sopra Steria – Norway · **77** · 🆕
 
 ## Accenture Nordics (1)
 
@@ -45,6 +53,16 @@ Haszno Score: **82**/100
 Haszno Score: **70**/100
 
 - [Senior AI-utvikler](https://haszno.com/hu/allasok/kulso/579187) – Oslo, Norway · **70**
+
+## Sopra Steria (5)
+
+Haszno Score: **77**/100
+
+- [Test Screening Question Gender](https://haszno.com/hu/allasok/kulso/689857) – Norway · **77** · 🆕
+- [Business Analyst Norway](https://haszno.com/hu/allasok/kulso/689824) – Norway · **77** · 🆕
+- [Grad 2025 TEST Sikkerhetsklarering 16.12.2024](https://haszno.com/hu/allasok/kulso/689811) – Norway · **77** · 🆕
+- [Project Management - DPS - Oslo](https://haszno.com/hu/allasok/kulso/689800) – Norway · **77** · 🆕
+- [Java Developer Norway](https://haszno.com/hu/allasok/kulso/689772) – Norway · **77** · 🆕
 
 ## TSMG (1)
 

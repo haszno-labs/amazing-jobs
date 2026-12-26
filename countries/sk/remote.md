@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,398 open jobs · 1,261 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
+3,393 open jobs · 1,259 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -1237,12 +1237,10 @@ Haszno Score: **76**/100
 
 - [Regional People Generalist](https://haszno.com/hu/allasok/kulso/256497) – remote · **76**
 
-## Braavo Capital Inc. (3)
+## Braavo Capital Inc. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Brand &amp; Communications Marketer](https://haszno.com/hu/allasok/kulso/442252) – remote · **72**
-- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/442230) – remote · **68**
 - [Head of Originations](https://haszno.com/hu/allasok/kulso/442228) – remote · **75**
 
 ## BRAHMA AI (3)
@@ -1328,11 +1326,11 @@ Haszno Score: **85**/100
 
 ## C Teleport (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Recruiter (Based in Europe, Remote)](https://haszno.com/hu/allasok/kulso/509311) – remote · **76**
-- [Sales Development Representative – Maritime &amp; Aviation (Remote, EU)](https://haszno.com/hu/allasok/kulso/452976) – remote · **78**
-- [German-speaking Sales Executive – Maritime (German market)](https://haszno.com/hu/allasok/kulso/433342) – remote · **80**
+- [Recruiter (Based in Europe, Remote)](https://haszno.com/hu/allasok/kulso/509311) – remote · **74**
+- [Sales Development Representative – Maritime &amp; Aviation (Remote, EU)](https://haszno.com/hu/allasok/kulso/452976) – remote · **76**
+- [German-speaking Sales Executive – Maritime (German market)](https://haszno.com/hu/allasok/kulso/433342) – remote · **78**
 
 ## C1 Green Chemicals AG (1)
 
@@ -2668,12 +2666,6 @@ Haszno Score: **69**/100
 
 - [Enterprise Account Executive - EMEA](https://haszno.com/hu/allasok/kulso/67190) – remote · **69**
 
-## EIS Group (1)
-
-Haszno Score: **59**/100
-
-- [Senior Manager, Regional Marketing and Global Events](https://haszno.com/hu/allasok/kulso/442255) – remote · **59**
-
 ## Elavate (6)
 
 Haszno Score: **77**/100
@@ -3590,9 +3582,9 @@ Haszno Score: **69**/100
 
 ## HeadQuarters (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Accounts Receivable (AR) Specialist](https://haszno.com/hu/allasok/kulso/483583) – remote · **75**
+- [Accounts Receivable (AR) Specialist](https://haszno.com/hu/allasok/kulso/483583) – remote · **78**
 
 ## Hedepy (2)
 
@@ -4547,9 +4539,9 @@ Haszno Score: **79**/100
 
 ## L21s GmbH (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [(Senior) Business Analyst](https://haszno.com/hu/allasok/kulso/517696) – remote · **77**
+- [(Senior) Business Analyst](https://haszno.com/hu/allasok/kulso/517696) – remote · **79**
 
 ## Labelbox (1)
 
@@ -5040,9 +5032,9 @@ Haszno Score: **71**/100
 
 ## MEDvidi (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Marketing Data Analyst](https://haszno.com/hu/allasok/kulso/243349) – remote · **75**
+- [Marketing Data Analyst](https://haszno.com/hu/allasok/kulso/243349) – remote · **70**
 
 ## Meister (1)
 
@@ -7411,9 +7403,9 @@ Haszno Score: **75**/100
 
 ## SalesCaptain (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Senior GTM Engineer](https://haszno.com/hu/allasok/kulso/150621) – remote · **69**
+- [Senior GTM Engineer](https://haszno.com/hu/allasok/kulso/150621) – remote · **72**
 
 ## SALESDOCk (1)
 
@@ -7806,9 +7798,9 @@ Haszno Score: **77**/100
 
 ## SORACOM (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Account Executive - German Speaking (Fully Remote)](https://haszno.com/hu/allasok/kulso/403567) – remote · **71**
+- [Account Executive - German Speaking (Fully Remote)](https://haszno.com/hu/allasok/kulso/403567) – remote · **68**
 
 ## Sourceful Information Technology Services (1)
 
@@ -7818,11 +7810,11 @@ Haszno Score: **73**/100
 
 ## Sowelo Consulting sp. z o.o. sp. k. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Android Engineer - Fully Remote in Europe](https://haszno.com/hu/allasok/kulso/271333) – remote · **79**
-- [Senior Machine Learning Engineer - Fully Remote in Europe](https://haszno.com/hu/allasok/kulso/271199) – remote · **81**
-- [iOS Engineer - Fully Remote in Europe](https://haszno.com/hu/allasok/kulso/270681) – remote · **79**
+- [Android Engineer - Fully Remote in Europe](https://haszno.com/hu/allasok/kulso/271333) – remote · **74**
+- [Senior Machine Learning Engineer - Fully Remote in Europe](https://haszno.com/hu/allasok/kulso/271199) – remote · **76**
+- [iOS Engineer - Fully Remote in Europe](https://haszno.com/hu/allasok/kulso/270681) – remote · **74**
 
 ## Space Inch (1)
 
@@ -8685,13 +8677,6 @@ Haszno Score: **74**/100
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/248876) – remote · **76**
 - [Ad Monetisation Analyst](https://haszno.com/hu/allasok/kulso/2383) – remote · **67**
 
-## TripleTen (2)
-
-Haszno Score: **64**/100
-
-- [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442688) – remote · **64**
-- [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442684) – remote · **64**
-
 ## TRM Labs (4)
 
 Haszno Score: **70**/100
@@ -8796,3 +8781,17 @@ Haszno Score: **71**/100
 Haszno Score: **74**/100
 
 - [SOC Lead (08\:00–17\:00 UTC)](https://haszno.com/hu/allasok/kulso/24) – remote · **74**
+
+## Ucademy (1)
+
+Haszno Score: **66**/100
+
+- [Profesor/a Economía \| Selectividad](https://haszno.com/hu/allasok/kulso/392003) – remote · **66**
+
+## Udacity (3)
+
+Haszno Score: **77**/100
+
+- [AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)](https://haszno.com/hu/allasok/kulso/499929) – remote · **78**
+- [Cybersecurity Technical Mentor - Independent Contractor (US Canada, Europe, MENA](https://haszno.com/hu/allasok/kulso/444205) – remote · **75**
+- [Claude AI Engineer Technical Mentor - Independent Contractor (US Canada, Europe,](https://haszno.com/hu/allasok/kulso/442888) – remote · **78**

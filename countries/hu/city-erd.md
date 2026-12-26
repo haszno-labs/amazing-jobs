@@ -1,12 +1,8 @@
 # Érd · Hungary – Magyarország
 
-15 open jobs · 11 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+15 open jobs · 11 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [HR generalista](https://haszno.com/hu/allasok/kulso/678607) – Medi Radiopharma Kft. – Érd · **88** · 🆕
 
 ## Avl (1)
 
@@ -55,7 +51,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **86**/100
 
-- [HR generalista](https://haszno.com/hu/allasok/kulso/678607) – Érd · **88** · 🆕
+- [HR generalista](https://haszno.com/hu/allasok/kulso/678607) – Érd · **88**
 - [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Érd · **88**
 - [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Érd · **88**
 - [Kereskedelmi igazgató](https://haszno.com/hu/allasok/kulso/499289) – Érd · **81**

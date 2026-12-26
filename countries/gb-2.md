@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,596 open jobs · 1,077 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
+4,590 open jobs · 1,073 companies · Haszno Score 77/100 · 🆕 43 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -610,11 +610,11 @@ Haszno Score: **66**/100
 
 ## Runware (3)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **75**
-- [GTM Engineer](https://haszno.com/hu/allasok/kulso/477301) – United Kingdom · **68**
-- [Senior Product Manager - LLM Inference](https://haszno.com/hu/allasok/kulso/477299) – United Kingdom · **68**
+- [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **77**
+- [GTM Engineer](https://haszno.com/hu/allasok/kulso/477301) – United Kingdom · **70**
+- [Senior Product Manager - LLM Inference](https://haszno.com/hu/allasok/kulso/477299) – United Kingdom · **70**
 
 ## Rutherford Briant (3)
 
@@ -641,6 +641,12 @@ Haszno Score: **71**/100
 Haszno Score: **70**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/582858) – United Kingdom · **70**
+
+## SalesCaptain (1)
+
+Haszno Score: **78**/100
+
+- [Lead GTM Engineer](https://haszno.com/hu/allasok/kulso/689722) – United Kingdom · **78** · 🆕
 
 ## Salt Search (4)
 
@@ -933,12 +939,6 @@ Haszno Score: **71**/100
 Haszno Score: **69**/100
 
 - [Electrician](https://haszno.com/hu/allasok/kulso/557191) – Southampton · **69**
-
-## Socotec Uk Limited (1)
-
-Haszno Score: **73**/100
-
-- [Asbestos Technical Report Approver](https://haszno.com/hu/allasok/kulso/468982) – United Kingdom · **73**
 
 ## Source4 Personnel Solutions (2)
 
