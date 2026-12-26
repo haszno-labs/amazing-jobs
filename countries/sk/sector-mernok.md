@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-713 open jobs · 367 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+714 open jobs · 368 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1628,6 +1628,12 @@ Haszno Score: **78**/100
 - [Systémový mechatronický konštruktér/konštruktérka robotov](https://haszno.com/hu/allasok/kulso/588409) – Bučany · **79**
 - [Konštruktér mobilných robotov](https://haszno.com/hu/allasok/kulso/584471) – Bučany · **79**
 - [Technik/technička mobilných robotov – montáž, testovanie a servis](https://haszno.com/hu/allasok/kulso/576610) – Bučany · **77**
+
+## NPAworldwide (1)
+
+Haszno Score: **73**/100
+
+- [C005639 - CIS Technician, GIU Baseline Stabilisation SLOVAKIA (contract) - 14 Jan](https://haszno.com/hu/allasok/kulso/707180) – Ružomberok · remote · **73**
 
 ## NT Automation s.r.o. (1)
 

@@ -1,11 +1,12 @@
 # Chile
 
-20 open jobs · 14 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+21 open jobs · 14 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707398) – Mindrift – Chile · **77** · 🆕
 - [Asistente Reclutamiento y Selección Reemplazo Vacaciones - Remoto Teletrabajo](https://haszno.com/hu/allasok/kulso/697390) – Pick Up Consultores SPA – Chile · **70** · 🆕
 
 ## BairesDev (1)
@@ -60,10 +61,11 @@ Haszno Score: **75**/100
 
 - [HR Specialist](https://haszno.com/hu/allasok/kulso/662116) – Chile · **75**
 
-## Mindrift (3)
+## Mindrift (4)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707398) – Chile · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573392) – Chile · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569130) – Chile · **72**

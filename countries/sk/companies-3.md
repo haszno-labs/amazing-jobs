@@ -1439,9 +1439,9 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/578449) – Slovakia · remote · **78**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/571503) – Slovakia · remote · **78**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/567940) – Slovakia · remote · **78**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/706776) – Slovakia · remote · **78** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/706775) – Slovakia · remote · **78** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/706774) – Slovakia · remote · **78** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/567939) – Slovakia · remote · **78**
 
 ## Minebea AccessSolutions Slovakia s. r. o. (14)
@@ -2899,6 +2899,12 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [Kuchár / Kuchárka](https://haszno.com/hu/allasok/kulso/636666) – Nová Rožňavská 136, Nové Mesto · **75**
+
+## NPAworldwide (1)
+
+Haszno Score: **73**/100
+
+- [C005639 - CIS Technician, GIU Baseline Stabilisation SLOVAKIA (contract) - 14 Jan](https://haszno.com/hu/allasok/kulso/707180) – Ružomberok · remote · **73**
 
 ## NPL-LH s. r. o. (1)
 
@@ -4747,6 +4753,12 @@ Haszno Score: **67**/100
 Haszno Score: **72**/100
 
 - [Nelej len víno, vytváraj atmosféru. Pridaj sa do tímu vinárne šum!](https://haszno.com/hu/allasok/kulso/582424) – Mäsiarska 430/8, Staré Mesto · **72**
+
+## Precision for Medicine (1)
+
+Haszno Score: **67**/100
+
+- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/707179) – Slovakia · **67**
 
 ## Predajno-servisná sieť a importér Škoda Auto (7)
 

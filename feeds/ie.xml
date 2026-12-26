@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ie.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T19:11:36.471Z</updated>
+  <updated>2026-12-26T20:11:34.985Z</updated>
+  <entry>
+    <title>Senior Account Manager – Ecolab Inc.</title>
+    <id>https://haszno.com/hu/allasok/kulso/707426</id>
+    <link href="https://haszno.com/hu/allasok/kulso/707426"/>
+    <published>2026-12-26T18:05:30.000Z</published>
+    <updated>2026-12-26T18:05:30.000Z</updated>
+    <summary>Ireland · Haszno Score 88/100</summary>
+  </entry>
   <entry>
     <title>Enterprise Account Executive – Blackline Systems Inc</title>
     <id>https://haszno.com/hu/allasok/kulso/679992</id>
@@ -397,13 +405,5 @@
     <published>2026-12-13T12:08:52.000Z</published>
     <updated>2026-12-13T12:08:52.000Z</updated>
     <summary>remote · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Staff Software Engineer (L4) – Twilio</title>
-    <id>https://haszno.com/hu/allasok/kulso/422651</id>
-    <link href="https://haszno.com/hu/allasok/kulso/422651"/>
-    <published>2026-12-13T03:31:48.000Z</published>
-    <updated>2026-12-13T03:31:48.000Z</updated>
-    <summary>remote · Haszno Score 71/100</summary>
   </entry>
 </feed>

@@ -1,23 +1,52 @@
 # Poland – Lengyelország
 
-613 open jobs · 99 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+682 open jobs · 99 companies · Haszno Score 74/100 · 🆕 86 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (86)
 
-- [Staff Software Engineer, Security Platform\: Dependency Firewall and Build Security](https://haszno.com/hu/allasok/kulso/696088) – GitLab – Poland · remote · **81** · 🆕
-- [Staff Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/696089) – GitLab – Poland · remote · **81** · 🆕
-- [UX/UI Designer](https://haszno.com/hu/allasok/kulso/689789) – Sopra Steria – Poland · **77** · 🆕
-- [BizTalk Developer](https://haszno.com/hu/allasok/kulso/689812) – Sopra Steria – Poland · **77** · 🆕
-- [Analityczka kredytowa/Analityk kredytowy (Departament…](https://haszno.com/hu/allasok/kulso/686451) – PKO Bank Polski – Polonia · **84** · 🆕
-- [Machine Learning Engineer – Computer Vision](https://haszno.com/hu/allasok/kulso/686453) – Remote Labs SRL – Polonia · remote · **82** · 🆕
-- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/687818) – PKO Bank Polski – Polonia · **84** · 🆕
-- [Site Reliability Engineer II](https://haszno.com/hu/allasok/kulso/684436) – Akamai Technologies – Poland · **77** · 🆕
-- [Python Tooling Engineer](https://haszno.com/hu/allasok/kulso/684536) – VirtusLab – Poland · **70** · 🆕
-- [Customer Success Engineer Poland](https://haszno.com/hu/allasok/kulso/684555) – Recruitee – Poland · **77** · 🆕
-- [Senior Backend Engineer (Platform &amp; Architecture) - AppSec Solution](https://haszno.com/hu/allasok/kulso/684599) – OX Security – Poland · **73** · 🆕
-- [Sales-Driven Personal Assistant (Freelance)](https://haszno.com/hu/allasok/kulso/683776) – Distro – Poland · remote · **80** · 🆕
+- [Korepetytor / nauczyciel angielskiego – praca zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707452) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor biologii - praca zdalna / przygotowanie do matury](https://haszno.com/hu/allasok/kulso/707454) – Tus Media Poland – Poland · **75** · 🆕
+- [Nauczyciel / Korepetytor niemieckiego – praca online / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707455) – Tus Media Poland – Poland · **75** · 🆕
+- [Nauczyciel / Korepetytor online – praca zdalna \| dowolny przedmiot, elastyczny g](https://haszno.com/hu/allasok/kulso/707456) – Tus Media Poland – Poland · **75** · 🆕
+- [Nauczyciel historii - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707457) – Tus Media Poland – Poland · **75** · 🆕
+- [Nauczyciel języka chińskiego - praca zdalna / dobre stawki](https://haszno.com/hu/allasok/kulso/707458) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor online – pomoc w nauce na uczelniach wyższych \| praca zdalna](https://haszno.com/hu/allasok/kulso/707459) – Tus Media Poland – Poland · **75** · 🆕
+- [Nauczyciel języka angielskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707460) – Tus Media Poland – Poland · **75** · 🆕
+- [Trener kompetencji menedżerskich dla firm](https://haszno.com/hu/allasok/kulso/707461) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor testów rekrutacyjnych i kompetencyjnych](https://haszno.com/hu/allasok/kulso/707462) – Tus Media Poland – Poland · **75** · 🆕
+- [Grafik komputerowy / korepetytor – korepetycje z grafiki i AI – praca zdalna](https://haszno.com/hu/allasok/kulso/707463) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor / prywatny nauczyciel matematyki – praca online, elastyczny grafik](https://haszno.com/hu/allasok/kulso/707464) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor / pomoc w odrabianiu lekcji – praca dla studentów i nauczycieli](https://haszno.com/hu/allasok/kulso/707467) – Tus Media Poland – Poland · **75** · 🆕
+- [Terapeuta mowy / logopeda – zajęcia dla dzieci i młodzieży](https://haszno.com/hu/allasok/kulso/707466) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor historii sztuki – matura i nie tylko, praca online](https://haszno.com/hu/allasok/kulso/707465) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor języka rosyjskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707468) – Tus Media Poland – Poland · **75** · 🆕
+- [English Tutor / Native Speaker - remote job](https://haszno.com/hu/allasok/kulso/707471) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor przedmiotów ścisłych – praca online](https://haszno.com/hu/allasok/kulso/707473) – Tus Media Poland – Poland · **75** · 🆕
+- [Nauczyciel gotowania / prywatny trener kulinarny](https://haszno.com/hu/allasok/kulso/707474) – Tus Media Poland – Poland · **75** · 🆕
+- [Nauczyciel / coach mindfulness – zajęcia online i stacjonarnie](https://haszno.com/hu/allasok/kulso/707475) – Tus Media Poland – Poland · **75** · 🆕
+- [Nauczyciel języka norweskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707476) – Tus Media Poland – Poland · **75** · 🆕
+- [Trener / korepetytor marketingu cyfrowego](https://haszno.com/hu/allasok/kulso/707478) – Tus Media Poland – Poland · **75** · 🆕
+- [Nauczyciel języka francuskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707479) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor matematyki i algebry – praca zdalna, elastyczne godziny](https://haszno.com/hu/allasok/kulso/707480) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor języka angielskiego – przygotowanie do matury poprawkowej](https://haszno.com/hu/allasok/kulso/707481) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor teorii do egzaminu na prawo jazdy](https://haszno.com/hu/allasok/kulso/707482) – Tus Media Poland – Poland · **75** · 🆕
+- [English Tutor – Business English, Online \| No Polish Required](https://haszno.com/hu/allasok/kulso/707483) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor języka angielskiego dla dzieci](https://haszno.com/hu/allasok/kulso/707484) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor / korepetytorka online / prywatny nauczyciel - elastyczny grafik](https://haszno.com/hu/allasok/kulso/707485) – Tus Media Poland – Poland · **75** · 🆕
+- [Praca zdalna dla studenta - korepetytor online](https://haszno.com/hu/allasok/kulso/707486) – Tus Media Poland – Poland · **75** · 🆕
+- [Nauczyciel języka szwedzkiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707487) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor fizyki - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707488) – Tus Media Poland – Poland · **75** · 🆕
+- [Nauczyciel biologii - praca zdalna dodatkowa / korepetycje online](https://haszno.com/hu/allasok/kulso/707490) – Tus Media Poland – Poland · **75** · 🆕
+- [Nauczyciel języka chińskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707491) – Tus Media Poland – Poland · **75** · 🆕
+- [Nauczyciel języka japońskiego - praca zdalna / dobre stawki](https://haszno.com/hu/allasok/kulso/707493) – Tus Media Poland – Poland · **75** · 🆕
+- [Trener komunikacji / nauczyciel rozwoju umiejętności komunikacyjnych / praca onl](https://haszno.com/hu/allasok/kulso/707492) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor historii - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707495) – Tus Media Poland – Poland · **75** · 🆕
+- [Nauczyciel / Korepetytor filmu i produkcji audiowizualnej](https://haszno.com/hu/allasok/kulso/707494) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor programowania dla dorosłych](https://haszno.com/hu/allasok/kulso/707496) – Tus Media Poland – Poland · **75** · 🆕
+- [Korepetytor geografii - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707497) – Tus Media Poland – Poland · **75** · 🆕
+- … 46 more, marked 🆕 in the company list (all parts)
 
 ## Affirm (1)
 
@@ -128,10 +157,10 @@ Haszno Score: **71**/100
 
 ## Appunite (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI Native B2B Marketing Manager](https://haszno.com/hu/allasok/kulso/622450) – Poland · **73**
-- [Delivery Owner (Senior Project Manager)](https://haszno.com/hu/allasok/kulso/622411) – Poland · **73**
+- [AI Native B2B Marketing Manager](https://haszno.com/hu/allasok/kulso/622450) – Poland · **68**
+- [Delivery Owner (Senior Project Manager)](https://haszno.com/hu/allasok/kulso/622411) – Poland · **68**
 
 ## AutoStore (1)
 
@@ -226,9 +255,9 @@ Haszno Score: **77**/100
 
 - [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Poland · **77**
 
-## Digital Forms (11)
+## Digital Forms (9)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Poland · **77**
 - [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Poland · **77**
@@ -239,8 +268,6 @@ Haszno Score: **74**/100
 - [Fullstack Developer (Mid)](https://haszno.com/hu/allasok/kulso/485577) – Poland · **70**
 - [Product Owner (Senior)](https://haszno.com/hu/allasok/kulso/485508) – Poland · **70**
 - [Business Analyst (Mid)](https://haszno.com/hu/allasok/kulso/481428) – Poland · **70**
-- [Mobile Developer (Senior)](https://haszno.com/hu/allasok/kulso/477225) – Poland · **70**
-- [Security Engineer](https://haszno.com/hu/allasok/kulso/477174) – Poland · **70**
 
 ## Distro (1)
 
@@ -401,12 +428,12 @@ Haszno Score: **74**/100
 
 ## Knowit Group (4)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/622344) – Poland · **75**
-- [Senior Solution Architect ERP](https://haszno.com/hu/allasok/kulso/622343) – Poland · **75**
-- [Agentic AI Software Engineer](https://haszno.com/hu/allasok/kulso/573376) – Poland · **75**
-- [Senior System Engineer w obszarze 5G L1](https://haszno.com/hu/allasok/kulso/414994) – Poland · **73**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/622344) – Poland · **70**
+- [Senior Solution Architect ERP](https://haszno.com/hu/allasok/kulso/622343) – Poland · **70**
+- [Agentic AI Software Engineer](https://haszno.com/hu/allasok/kulso/573376) – Poland · **70**
+- [Senior System Engineer w obszarze 5G L1](https://haszno.com/hu/allasok/kulso/414994) – Poland · **68**
 
 ## Kodland (1)
 
@@ -422,9 +449,9 @@ Haszno Score: **68**/100
 
 ## Ledgebrook (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Underwriting Excellence Associate](https://haszno.com/hu/allasok/kulso/622506) – Poland · **75**
+- [Underwriting Excellence Associate](https://haszno.com/hu/allasok/kulso/622506) – Poland · **70**
 
 ## Lingaro (3)
 
@@ -790,12 +817,11 @@ Haszno Score: **70**/100
 
 - [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/671097) – Poland · **70**
 
-## Parexel (2)
+## Parexel (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Poland · **80**
-- [Information Security Specialist (Cyber GRC Specialist)](https://haszno.com/hu/allasok/kulso/477338) – Poland · **73**
 
 ## Perle (1)
 
@@ -983,13 +1009,12 @@ Haszno Score: **68**/100
 - [Business Account Manager Assistant - Junior](https://haszno.com/hu/allasok/kulso/509128) – Poland · **68**
 - [Incident Response Analyst – Senior](https://haszno.com/hu/allasok/kulso/485485) – Poland · **68**
 
-## Software Mind (3)
+## Software Mind (2)
 
 Haszno Score: **71**/100
 
 - [\[MES\] Senior AI Engineer - AI Tools for L3 Support](https://haszno.com/hu/allasok/kulso/602939) – Poland · **72**
 - [\[MSO\] Cloud Engineer (GCP and Azure Managed Services)](https://haszno.com/hu/allasok/kulso/492464) – Poland · **70**
-- [\[ISO\] Senior Test Automation Engineer (.NET / C\#, Playwright)](https://haszno.com/hu/allasok/kulso/477337) – Poland · **70**
 
 ## Sopra Steria (2)
 
@@ -1047,12 +1072,6 @@ Haszno Score: **80**/100
 - [Payroll Service Manager UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/638143) – Poland · **80**
 - [Junior HR &amp; Payroll Specialist (Swiss Payroll)](https://haszno.com/hu/allasok/kulso/631336) – Poland · **80**
 
-## SupportYourApp (1)
-
-Haszno Score: **70**/100
-
-- [(fluent English &amp; Polish) Customer Support Consultant](https://haszno.com/hu/allasok/kulso/477293) – Poland · **70**
-
 ## Surventis Surface Treatment Hungária Kft., organizačná zložka (2)
 
 Haszno Score: **77**/100
@@ -1068,9 +1087,9 @@ Haszno Score: **65**/100
 
 ## Syneos Health India Private Limited (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Clinical Trial Manager II or Senior - Regional or Global - Poland](https://haszno.com/hu/allasok/kulso/622471) – Poland · **88**
+- [Clinical Trial Manager II or Senior - Regional or Global - Poland](https://haszno.com/hu/allasok/kulso/622471) – Poland · **83**
 
 ## tesa (1)
 
@@ -1083,6 +1102,85 @@ Haszno Score: **73**/100
 Haszno Score: **65**/100
 
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/492448) – Poland · **65**
+
+## Tus Media Poland (74)
+
+Haszno Score: **75**/100
+
+- [Nauczyciel matematyki – praca zdalna, elastyczny grafik](https://haszno.com/hu/allasok/kulso/707547) – Poland · **75** · 🆕
+- [Nauczyciel języka koreańskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707540) – Poland · **75** · 🆕
+- [Korepetytor - architektura i budownictwo / praca online](https://haszno.com/hu/allasok/kulso/707538) – Poland · **75** · 🆕
+- [Nauczyciel / korepetytor wspierający – trudności w rozumieniu ze słuchu](https://haszno.com/hu/allasok/kulso/707537) – Poland · **75** · 🆕
+- [Korepetytor niemieckiego dla dzieci](https://haszno.com/hu/allasok/kulso/707536) – Poland · **75** · 🆕
+- [Korepetytor hiszpańskiego dla dzieci](https://haszno.com/hu/allasok/kulso/707535) – Poland · **75** · 🆕
+- [Prywatny nauczyciel AI – dobre stawki / praca zdalna](https://haszno.com/hu/allasok/kulso/707534) – Poland · **75** · 🆕
+- [Nauczyciel języka włoskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707532) – Poland · **75** · 🆕
+- [Korepetytor – praca zdalna dla studentów i nauczycieli](https://haszno.com/hu/allasok/kulso/707531) – Poland · **75** · 🆕
+- [Nauczyciel / korepetytor hiszpańskiego - praca zdalna / dobre stawki](https://haszno.com/hu/allasok/kulso/707530) – Poland · **75** · 🆕
+- [Korepetytor matematyki – praca online, elastyczny grafik](https://haszno.com/hu/allasok/kulso/707529) – Poland · **75** · 🆕
+- [Nauczyciel języka angielskiego dla dzieci / lekcje online](https://haszno.com/hu/allasok/kulso/707527) – Poland · **75** · 🆕
+- [Nauczyciel języka rosyjskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707526) – Poland · **75** · 🆕
+- [Korepetytor chemii - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707525) – Poland · **75** · 🆕
+- [Nauczyciel informatyki - praca zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707524) – Poland · **75** · 🆕
+- [Nauczyciel / korepeytotr wspierający\: ADHD i organizacja nauki](https://haszno.com/hu/allasok/kulso/707523) – Poland · **75** · 🆕
+- [Korepetytor online – pomoc w pisaniu pracac dyplomowych](https://haszno.com/hu/allasok/kulso/707521) – Poland · **75** · 🆕
+- [Doradca / konsultant ślubny](https://haszno.com/hu/allasok/kulso/707519) – Poland · **75** · 🆕
+- [Korepetytor - statystyka, mechanika, logika / praca online](https://haszno.com/hu/allasok/kulso/707518) – Poland · **75** · 🆕
+- [Nauczyciel informatyki – korepetycje online, praca zdalna](https://haszno.com/hu/allasok/kulso/707516) – Poland · **75** · 🆕
+- [Nauczyciel języka polskiego dla obcokrajowców - praca zdalna / lekcje online](https://haszno.com/hu/allasok/kulso/707515) – Poland · **75** · 🆕
+- [Nauczyciel języka japońskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707512) – Poland · **75** · 🆕
+- [Coach umiejętności przywódczych - indywidualne sesje online](https://haszno.com/hu/allasok/kulso/707510) – Poland · **75** · 🆕
+- [Nauczyciel / korepeytor z informatyki – praca zdalna, korepetycje online](https://haszno.com/hu/allasok/kulso/707509) – Poland · **75** · 🆕
+- [Korepetytor angielskiego – praca zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707507) – Poland · **75** · 🆕
+- [Spanish Tutor / Native Speaker - remote job](https://haszno.com/hu/allasok/kulso/707506) – Poland · **75** · 🆕
+- [Korepetytor kompetencji miękkich i transwersalnych](https://haszno.com/hu/allasok/kulso/707505) – Poland · **75** · 🆕
+- [Korepetytor niemieckiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707504) – Poland · **75** · 🆕
+- [Coach / trener inteligencji emocjonalnej – sesje online i stacjonarnie](https://haszno.com/hu/allasok/kulso/707503) – Poland · **75** · 🆕
+- [Korepetytor / doradca żywienia i dietetyki](https://haszno.com/hu/allasok/kulso/707502) – Poland · **75** · 🆕
+- [Korepetytor / Nauczyciel online – praca zdalna, elastyczny grafik](https://haszno.com/hu/allasok/kulso/707501) – Poland · **75** · 🆕
+- [Doradca zawodowy / Coach – wsparcie w rozwoju kariery, praca zdalna](https://haszno.com/hu/allasok/kulso/707500) – Poland · **75** · 🆕
+- [Nauczyciel języka polskiego – praca zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707499) – Poland · **75** · 🆕
+- [Korepetytor online / prywatny nauczyciel – praca zdalna, elastyczny grafik](https://haszno.com/hu/allasok/kulso/707498) – Poland · **75** · 🆕
+- [Korepetytor geografii - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707497) – Poland · **75** · 🆕
+- [Korepetytor programowania dla dorosłych](https://haszno.com/hu/allasok/kulso/707496) – Poland · **75** · 🆕
+- [Korepetytor historii - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707495) – Poland · **75** · 🆕
+- [Nauczyciel / Korepetytor filmu i produkcji audiowizualnej](https://haszno.com/hu/allasok/kulso/707494) – Poland · **75** · 🆕
+- [Nauczyciel języka japońskiego - praca zdalna / dobre stawki](https://haszno.com/hu/allasok/kulso/707493) – Poland · **75** · 🆕
+- [Trener komunikacji / nauczyciel rozwoju umiejętności komunikacyjnych / praca onl](https://haszno.com/hu/allasok/kulso/707492) – Poland · **75** · 🆕
+- [Nauczyciel języka chińskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707491) – Poland · **75** · 🆕
+- [Nauczyciel biologii - praca zdalna dodatkowa / korepetycje online](https://haszno.com/hu/allasok/kulso/707490) – Poland · **75** · 🆕
+- [Korepetytor fizyki - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707488) – Poland · **75** · 🆕
+- [Nauczyciel języka szwedzkiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707487) – Poland · **75** · 🆕
+- [Praca zdalna dla studenta - korepetytor online](https://haszno.com/hu/allasok/kulso/707486) – Poland · **75** · 🆕
+- [Korepetytor / korepetytorka online / prywatny nauczyciel - elastyczny grafik](https://haszno.com/hu/allasok/kulso/707485) – Poland · **75** · 🆕
+- [Korepetytor języka angielskiego dla dzieci](https://haszno.com/hu/allasok/kulso/707484) – Poland · **75** · 🆕
+- [English Tutor – Business English, Online \| No Polish Required](https://haszno.com/hu/allasok/kulso/707483) – Poland · **75** · 🆕
+- [Korepetytor teorii do egzaminu na prawo jazdy](https://haszno.com/hu/allasok/kulso/707482) – Poland · **75** · 🆕
+- [Korepetytor języka angielskiego – przygotowanie do matury poprawkowej](https://haszno.com/hu/allasok/kulso/707481) – Poland · **75** · 🆕
+- [Korepetytor matematyki i algebry – praca zdalna, elastyczne godziny](https://haszno.com/hu/allasok/kulso/707480) – Poland · **75** · 🆕
+- [Nauczyciel języka francuskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707479) – Poland · **75** · 🆕
+- [Trener / korepetytor marketingu cyfrowego](https://haszno.com/hu/allasok/kulso/707478) – Poland · **75** · 🆕
+- [Nauczyciel języka norweskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707476) – Poland · **75** · 🆕
+- [Nauczyciel / coach mindfulness – zajęcia online i stacjonarnie](https://haszno.com/hu/allasok/kulso/707475) – Poland · **75** · 🆕
+- [Nauczyciel gotowania / prywatny trener kulinarny](https://haszno.com/hu/allasok/kulso/707474) – Poland · **75** · 🆕
+- [Korepetytor przedmiotów ścisłych – praca online](https://haszno.com/hu/allasok/kulso/707473) – Poland · **75** · 🆕
+- [English Tutor / Native Speaker - remote job](https://haszno.com/hu/allasok/kulso/707471) – Poland · **75** · 🆕
+- [Korepetytor języka rosyjskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707468) – Poland · **75** · 🆕
+- [Korepetytor / pomoc w odrabianiu lekcji – praca dla studentów i nauczycieli](https://haszno.com/hu/allasok/kulso/707467) – Poland · **75** · 🆕
+- [Terapeuta mowy / logopeda – zajęcia dla dzieci i młodzieży](https://haszno.com/hu/allasok/kulso/707466) – Poland · **75** · 🆕
+- [Korepetytor historii sztuki – matura i nie tylko, praca online](https://haszno.com/hu/allasok/kulso/707465) – Poland · **75** · 🆕
+- [Korepetytor / prywatny nauczyciel matematyki – praca online, elastyczny grafik](https://haszno.com/hu/allasok/kulso/707464) – Poland · **75** · 🆕
+- [Grafik komputerowy / korepetytor – korepetycje z grafiki i AI – praca zdalna](https://haszno.com/hu/allasok/kulso/707463) – Poland · **75** · 🆕
+- [Korepetytor testów rekrutacyjnych i kompetencyjnych](https://haszno.com/hu/allasok/kulso/707462) – Poland · **75** · 🆕
+- [Trener kompetencji menedżerskich dla firm](https://haszno.com/hu/allasok/kulso/707461) – Poland · **75** · 🆕
+- [Nauczyciel języka angielskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707460) – Poland · **75** · 🆕
+- [Korepetytor online – pomoc w nauce na uczelniach wyższych \| praca zdalna](https://haszno.com/hu/allasok/kulso/707459) – Poland · **75** · 🆕
+- [Nauczyciel języka chińskiego - praca zdalna / dobre stawki](https://haszno.com/hu/allasok/kulso/707458) – Poland · **75** · 🆕
+- [Nauczyciel historii - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707457) – Poland · **75** · 🆕
+- [Nauczyciel / Korepetytor online – praca zdalna \| dowolny przedmiot, elastyczny g](https://haszno.com/hu/allasok/kulso/707456) – Poland · **75** · 🆕
+- [Nauczyciel / Korepetytor niemieckiego – praca online / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707455) – Poland · **75** · 🆕
+- [Korepetytor biologii - praca zdalna / przygotowanie do matury](https://haszno.com/hu/allasok/kulso/707454) – Poland · **75** · 🆕
+- [Korepetytor / nauczyciel angielskiego – praca zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707452) – Poland · **75** · 🆕
 
 ## UBQ Group (1)
 

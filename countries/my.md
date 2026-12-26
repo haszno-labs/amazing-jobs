@@ -1,8 +1,12 @@
 # Malaysia – Malajzia
 
-20 open jobs · 16 companies · Haszno Score 73/100
+21 open jobs · 17 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Territory Account Manager, Malaysia](https://haszno.com/hu/allasok/kulso/707405) – Neat – Malaysia · **73** · 🆕
 
 ## Akamai Technologies (2)
 
@@ -13,9 +17,9 @@ Haszno Score: **72**/100
 
 ## Berlitz (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Malaysia · **75**
+- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Malaysia · **70**
 
 ## BJAK (2)
 
@@ -36,6 +40,12 @@ Haszno Score: **65**/100
 
 - [Senior Sales Manager - The Nautilus, Curio Collection by Hilton](https://haszno.com/hu/allasok/kulso/492369) – Malaysia · **65**
 
+## Neat (1)
+
+Haszno Score: **73**/100
+
+- [Territory Account Manager, Malaysia](https://haszno.com/hu/allasok/kulso/707405) – Malaysia · **73** · 🆕
+
 ## Oppstar Berhad (1)
 
 Haszno Score: **68**/100
@@ -44,9 +54,9 @@ Haszno Score: **68**/100
 
 ## Parexel (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior Regulatory Affairs Associate](https://haszno.com/hu/allasok/kulso/622351) – Malaysia · **80**
+- [Senior Regulatory Affairs Associate](https://haszno.com/hu/allasok/kulso/622351) – Malaysia · **75**
 
 ## Pavebank (1)
 

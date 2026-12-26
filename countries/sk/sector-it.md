@@ -432,14 +432,14 @@ Haszno Score: **81**/100
 
 ## DXC Technology (6)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior SAP ETD Consultant](https://haszno.com/hu/allasok/kulso/680680) – Banská Bystrica · **80**
-- [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – Banská Bystrica · **80**
-- [SAP SOX Compliance Specialist](https://haszno.com/hu/allasok/kulso/596073) – Remote work · **69**
-- [Senior SAP Cyber Security Consultant](https://haszno.com/hu/allasok/kulso/596072) – Remote work · **67**
-- [Senior SAP (BW/BI) Analytics Consultant with German](https://haszno.com/hu/allasok/kulso/594242) – Remote work · **67**
-- [Senior SAP GRC Consultant](https://haszno.com/hu/allasok/kulso/587905) – Remote work · **73**
+- [Senior SAP ETD Consultant](https://haszno.com/hu/allasok/kulso/680680) – Banská Bystrica · **82**
+- [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – Banská Bystrica · **82**
+- [SAP SOX Compliance Specialist](https://haszno.com/hu/allasok/kulso/596073) – Remote work · **71**
+- [Senior SAP Cyber Security Consultant](https://haszno.com/hu/allasok/kulso/596072) – Remote work · **69**
+- [Senior SAP (BW/BI) Analytics Consultant with German](https://haszno.com/hu/allasok/kulso/594242) – Remote work · **69**
+- [Senior SAP GRC Consultant](https://haszno.com/hu/allasok/kulso/587905) – Remote work · **75**
 
 ## eGroup Solutions, a. s. (1)
 

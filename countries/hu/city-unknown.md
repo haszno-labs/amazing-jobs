@@ -320,9 +320,9 @@ Haszno Score: **65**/100
 
 ## BizWorks (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Hunter Sales Partner](https://haszno.com/hu/allasok/kulso/534798) – Hungary · remote · **75**
+- [Hunter Sales Partner](https://haszno.com/hu/allasok/kulso/534798) – Hungary · remote · **73**
 
 ## Bkk Zrt. (16)
 
@@ -800,11 +800,11 @@ Haszno Score: **68**/100
 
 - [PMO Adminisztrátor](https://haszno.com/hu/allasok/kulso/494639) – Hungary · **68**
 
-## ecosio (1)
+## Ecolab Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **88**/100
 
-- [Solutions Engineer - EDI/e-invoicing (f/m/d)](https://haszno.com/hu/allasok/kulso/477275) – Austria, Croatia, France, Germany, Hungary, Italy, Portugal, Spain, United Kingdom · **73**
+- [Account Manager Bioprocessing (f/m/d)](https://haszno.com/hu/allasok/kulso/707421) – Austria, Germany, Hungary, Switzerland · **88** · 🆕
 
 ## Edupark Nonprofit Kft. (1)
 
@@ -2031,10 +2031,11 @@ Haszno Score: **71**/100
 - [Sales Excellence Intern - Italian Speaker - diákmunka](https://haszno.com/hu/allasok/kulso/499393) – Hungary · **70**
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/499312) – Hungary · **70**
 
-## Mindrift (4)
+## Mindrift (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707396) – Hungary · **72** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582995) – Hungary · remote · **78**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/578351) – Hungary · remote · **78**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/571410) – Hungary · remote · **78**
@@ -3021,7 +3022,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/698270) – Hungary · remote · **77** · 🆕
+- [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/698270) – Hungary · remote · **77**
 
 ## Tesco Bst Zrt. (1)
 

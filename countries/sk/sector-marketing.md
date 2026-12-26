@@ -1,11 +1,12 @@
 # Marketing · Slovakia – Szlovákia
 
-842 open jobs · 498 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+844 open jobs · 499 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Rádiológ/rádiologička (m/ž) Nemocnica AGEL Zvolen, a. s. (absolvent-v špec. príprave-špecialista)](https://haszno.com/hu/allasok/kulso/707629) – AGEL SK a.s. – Kuzmányho nábrežie, Zvolen · **84** · 🆕
 - [Práca v stabilnej spoločnosti v Sládkovičove - operátor výroby (M/Ž). Priemerná mzda 1600 - 1800€!](https://haszno.com/hu/allasok/kulso/694341) – INDEX NOSLUŠ s.r.o. – Sládkovičovo · **80** · 🆕
 
 ## 3H MOBIL s.r.o. (1)
@@ -63,10 +64,11 @@ Haszno Score: **79**/100
 
 - [Právnik / Právnička – Sporová agenda (pohľadávky)](https://haszno.com/hu/allasok/kulso/566118) – SKY PARK Offices I Alto Real Estate, Bottova, Bratislava · **79**
 
-## AGEL SK a.s. (46)
+## AGEL SK a.s. (47)
 
 Haszno Score: **79**/100
 
+- [Rádiológ/rádiologička (m/ž) Nemocnica AGEL Zvolen, a. s. (absolvent-v špec. príprave-špecialista)](https://haszno.com/hu/allasok/kulso/707629) – Kuzmányho nábrežie, Zvolen · **84** · 🆕
 - [Sestra (m/ž) na Internú kliniku - ranné zmeny náborový príspevok 3000€](https://haszno.com/hu/allasok/kulso/609246) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **70**
 - [Hľadáme skúseného lekára/lekárku so špecializáciou, alebo v špecializačnej príprave na Kliniku rádiológie](https://haszno.com/hu/allasok/kulso/609191) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **75**
 - [Hľadáme lekára/lekárku so špecializáciou alebo v špecializačnej príprave alebo absolventa na Oddelenie rádiologickej diagnostiky](https://haszno.com/hu/allasok/kulso/608877) – Nemocnica Komárno, Mederčská, Komárno · **84**
@@ -3205,6 +3207,12 @@ Haszno Score: **83**/100
 
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Slovakia · remote · **83**
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83**
+
+## Westfield FC (1)
+
+Haszno Score: **73**/100
+
+- [Club Ambassador – Bratislava, Slovakia](https://haszno.com/hu/allasok/kulso/707182) – Bratislava · **73**
 
 ## WHC Slovakia s.r.o. (4)
 

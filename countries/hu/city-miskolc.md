@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-69 open jobs · 31 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
+70 open jobs · 32 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -164,6 +164,12 @@ Haszno Score: **78**/100
 Haszno Score: **83**/100
 
 - [Városépítészeti ügyintéző](https://haszno.com/hu/allasok/kulso/686370) – Miskolc · **83**
+
+## MŰISZ Iskolaszövetkezet (1)
+
+Haszno Score: **86**/100
+
+- [Junior IT Support munkatárs (L1) – Domain migrációs projekt (Miskolc)](https://haszno.com/hu/allasok/kulso/707616) – Miskolc · **86**
 
 ## Pepco Hungary Kft. (1)
 

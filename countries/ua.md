@@ -40,9 +40,9 @@ Haszno Score: **76**/100
 
 ## BrainStack (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – Ukraine · **70**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – Ukraine · **65**
 
 ## Centro.team (1)
 
@@ -172,9 +172,9 @@ Haszno Score: **63**/100
 
 ## Valtech (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Ukraine · **73**
+- [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Ukraine · **68**
 
 ## Vira Games (1)
 

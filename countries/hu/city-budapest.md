@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,519 open jobs · 672 companies · Haszno Score 79/100 · 🆕 25 new in 24 h
+1,527 open jobs · 672 companies · Haszno Score 79/100 · 🆕 28 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Statutory and Accounting Manager Assistant](https://haszno.com/hu/allasok/kulso/706654) – Viatris – Budapest · **81** · 🆕
 - [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – MOL Group – Budapest · **80** · 🆕
@@ -27,6 +27,9 @@
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687525) – Varosi Ingatlaniroda Kft. – Budapest · **78** · 🆕
 - [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Festo – Budapest · **80** · 🆕
 - [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Budapest · **77** · 🆕
+- [Adminisztrációs gyakornok – Budapest XII. kerület](https://haszno.com/hu/allasok/kulso/707626) – Mind-Diák Iskolaszövetkezet – Budapest XII. kerület · **88** · 🆕
+- [Recepciós és iroda koordinátor – Budapest XI.](https://haszno.com/hu/allasok/kulso/707625) – Mind-Diák Iskolaszövetkezet – Budapest XI. kerület · **88** · 🆕
+- [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/707624) – Mind-Diák Iskolaszövetkezet – Budapest · **88** · 🆕
 - [CRM Menedzser](https://haszno.com/hu/allasok/kulso/698129) – Processhunt Kft. – Budapest · **86** · 🆕
 - [Kontroller](https://haszno.com/hu/allasok/kulso/698106) – Processhunt Kft. – Budapest · **84** · 🆕
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
@@ -1551,7 +1554,7 @@ Haszno Score: **76**/100
 - [PHP fejlesztő](https://haszno.com/hu/allasok/kulso/619705) – Budapest · **78**
 - [Beszerző](https://haszno.com/hu/allasok/kulso/300193) – Budapest · **73**
 
-## Ewor (6)
+## EWOR (6)
 
 Haszno Score: **90**/100
 
@@ -3088,10 +3091,13 @@ Haszno Score: **82**/100
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/660485) – Budapest · **85**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/426162) – Budapest · **78**
 
-## Mind-Diák Iskolaszövetkezet (19)
+## Mind-Diák Iskolaszövetkezet (22)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Adminisztrációs gyakornok – Budapest XII. kerület](https://haszno.com/hu/allasok/kulso/707626) – Budapest XII. kerület · **88** · 🆕
+- [Recepciós és iroda koordinátor – Budapest XI.](https://haszno.com/hu/allasok/kulso/707625) – Budapest XI. kerület · **88** · 🆕
+- [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/707624) – Budapest · **88** · 🆕
 - [Könyvelő gyakornok](https://haszno.com/hu/allasok/kulso/670536) – Budapest · **80**
 - [HR gyakornok román nyelvtudással](https://haszno.com/hu/allasok/kulso/577480) – Budapest · **84**
 - [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/575467) – Budapest XII. kerület · **80**
@@ -3238,10 +3244,15 @@ Haszno Score: **78**/100
 
 - [Alkalmazás üzemeltető](https://haszno.com/hu/allasok/kulso/629775) – Budapest · **78**
 
-## MŰISZ Iskolaszövetkezet (42)
+## MŰISZ Iskolaszövetkezet (47)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
+- [Frontend Developer Trainee (Angular / TypeScript)](https://haszno.com/hu/allasok/kulso/707620) – Budapest XI. kerület · **90**
+- [Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/707619) – Budapest 11. ker. · **90**
+- [Műszaki előkészítő gyakornok (energiamenedzsment, energiaminőség, e-mobilitás)](https://haszno.com/hu/allasok/kulso/707618) – Budapest XIII. kerület · **90**
+- [Műszaki előkészítő gyakornok (intelligens energiaelosztás, épületautomatizálás)](https://haszno.com/hu/allasok/kulso/707613) – Budapest XIII. kerület · **90**
+- [Client Delivery Intern](https://haszno.com/hu/allasok/kulso/707612) – Budapest XIII. kerület · **92**
 - [Diákmunka - Marketingasszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/669273) – Budapest · **85**
 - [Diákmunka - Grafikus gyakornok](https://haszno.com/hu/allasok/kulso/669271) – Budapest · **85**
 - [Diákmunka - Pénzügyi gyakornok](https://haszno.com/hu/allasok/kulso/660555) – Budapest · **85**

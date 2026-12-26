@@ -243,7 +243,7 @@ Haszno Score: **71**/100
 - [Practicant - 6 month determined](https://haszno.com/hu/allasok/kulso/547067) – Brașov · **65**
 - [NC Programmer](https://haszno.com/hu/allasok/kulso/547066) – Brașov · **76**
 - [Operator la masini unelte semiautomate si automate - CNC -…](https://haszno.com/hu/allasok/kulso/547064) – Brașov · **63**
-- [PTC Windchill Specialist](https://haszno.com/hu/allasok/kulso/544520) – Brașov · **74**
+- [PTC Windchill Specialist](https://haszno.com/hu/allasok/kulso/544520) – Brașov · **72**
 
 ## Ais Clinic (1)
 
@@ -308,9 +308,9 @@ Haszno Score: **72**/100
 - [Project Work Package Controlling](https://haszno.com/hu/allasok/kulso/547266) – Cluj-Napoca · **72**
 - [Procure to Pay Senior Associate](https://haszno.com/hu/allasok/kulso/547264) – Cluj-Napoca · **72**
 - [Procure to Pay Senior Analyst - Payments](https://haszno.com/hu/allasok/kulso/547080) – Cluj-Napoca · **72**
-- [VIE - Buyer with French/English (m/f)](https://haszno.com/hu/allasok/kulso/544523) – Cluj-Napoca · **78**
-- [Plants &amp; Tools Technician / Assembler](https://haszno.com/hu/allasok/kulso/544522) – București · **76**
-- [Record to Report Analyst](https://haszno.com/hu/allasok/kulso/544521) – Cluj-Napoca · **74**
+- [VIE - Buyer with French/English (m/f)](https://haszno.com/hu/allasok/kulso/544523) – Cluj-Napoca · **76**
+- [Plants &amp; Tools Technician / Assembler](https://haszno.com/hu/allasok/kulso/544522) – București · **74**
+- [Record to Report Analyst](https://haszno.com/hu/allasok/kulso/544521) – Cluj-Napoca · **72**
 
 ## ALTOCERE SOLUTIONS S.R.L. (1)
 
@@ -838,7 +838,7 @@ Haszno Score: **75**/100
 - [Specialist, Material Costing and Awards](https://haszno.com/hu/allasok/kulso/612211) – Oradea · **76**
 - [Lead Product Engineer](https://haszno.com/hu/allasok/kulso/552430) – Oradea · **69**
 - [Engineer, Test Manufacturing](https://haszno.com/hu/allasok/kulso/552421) – Oradea · **72**
-- [Processes &amp; Applications Advisor](https://haszno.com/hu/allasok/kulso/544244) – Oradea · **76**
+- [Processes &amp; Applications Advisor](https://haszno.com/hu/allasok/kulso/544244) – Oradea · **74**
 
 ## CERTSIGN SA (1)
 
@@ -1311,7 +1311,7 @@ Haszno Score: **70**/100
 - [Manipulant utilaje](https://haszno.com/hu/allasok/kulso/565042) – Hunedoara · **69**
 - [Electrician intretinere si reparatii](https://haszno.com/hu/allasok/kulso/547261) – Hunedoara · **72**
 - [Production Tech Lead (Supervizor productie)](https://haszno.com/hu/allasok/kulso/547079) – Timișoara · **72**
-- [Sculer matriter](https://haszno.com/hu/allasok/kulso/544243) – Hunedoara · **74**
+- [Sculer matriter](https://haszno.com/hu/allasok/kulso/544243) – Hunedoara · **72**
 
 ## DXC Luxoft (80)
 
@@ -2193,7 +2193,7 @@ Haszno Score: **74**/100
 - [Collections Specialist (m/f/d)](https://haszno.com/hu/allasok/kulso/552589) – București · **75**
 - [Procurement Buyer I (m/f/d)](https://haszno.com/hu/allasok/kulso/547063) – București · **74**
 - [Finance Manager - OneStream (m/f/d)](https://haszno.com/hu/allasok/kulso/546880) – București · **76**
-- [Senior Finance Analyst(m/f/d)](https://haszno.com/hu/allasok/kulso/544242) – Lugoj · **80**
+- [Senior Finance Analyst(m/f/d)](https://haszno.com/hu/allasok/kulso/544242) – Lugoj · **78**
 
 ## Hotel Sinaia (1)
 
@@ -2565,9 +2565,9 @@ Haszno Score: **67**/100
 
 ## LIZY (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [🌎 Senior Full Stack Developer](https://haszno.com/hu/allasok/kulso/622490) – Romania · **70**
+- [🌎 Senior Full Stack Developer](https://haszno.com/hu/allasok/kulso/622490) – Romania · **65**
 
 ## LOEDIGE MACHINE SRL (1)
 
@@ -2611,7 +2611,7 @@ Haszno Score: **73**/100
 - [Software Engineer - Full-Stack Angular](https://haszno.com/hu/allasok/kulso/546866) – București · **69**
 - [CDSClear Web Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/546682) – București · **71**
 - [AI Validator](https://haszno.com/hu/allasok/kulso/546681) – București · **69**
-- [AI-Senior-Risk-Manager](https://haszno.com/hu/allasok/kulso/544241) – București · **76**
+- [AI-Senior-Risk-Manager](https://haszno.com/hu/allasok/kulso/544241) – București · **74**
 
 ## LUCRARI DRUMURI SI PODURI DAMBOVITA SA (2)
 
@@ -3403,9 +3403,9 @@ Haszno Score: **72**/100
 
 ## Pythian (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior SQL Server Database Consultant](https://haszno.com/hu/allasok/kulso/622410) – Romania · **73**
+- [Senior SQL Server Database Consultant](https://haszno.com/hu/allasok/kulso/622410) – Romania · **68**
 
 ## Qfort (1)
 

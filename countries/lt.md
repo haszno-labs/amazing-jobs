@@ -1,6 +1,6 @@
 # Lithuania – Litvánia
 
-8 open jobs · 8 companies · Haszno Score 68/100
+7 open jobs · 7 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,12 +33,6 @@ Haszno Score: **70**/100
 Haszno Score: **68**/100
 
 - [Automation &amp; AI Engineer](https://haszno.com/hu/allasok/kulso/574937) – Vilnius, Vilniaus, Lithuania · **68**
-
-## REIZ TECH UAB (1)
-
-Haszno Score: **55**/100
-
-- [SALES ASSOCIATE (SUBCO)](https://haszno.com/hu/allasok/kulso/477348) – Lithuania · **55**
 
 ## Saige Consulting - Europe (1)
 

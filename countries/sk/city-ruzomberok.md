@@ -1,6 +1,6 @@
 # Ružomberok · Slovakia – Szlovákia
 
-44 open jobs · 38 companies · Haszno Score 70/100
+45 open jobs · 39 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -164,6 +164,12 @@ Haszno Score: **77**/100
 Haszno Score: **74**/100
 
 - [Projektová asistentka / asistent – práca vhodná aj na skrátený úväzok alebo počas MD](https://haszno.com/hu/allasok/kulso/585623) – Ružomberok · **74**
+
+## NPAworldwide (1)
+
+Haszno Score: **73**/100
+
+- [C005639 - CIS Technician, GIU Baseline Stabilisation SLOVAKIA (contract) - 14 Jan](https://haszno.com/hu/allasok/kulso/707180) – Ružomberok · remote · **73**
 
 ## OMEGA Lekáreň (1)
 

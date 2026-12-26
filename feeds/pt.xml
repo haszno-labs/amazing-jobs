@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pt.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T16:11:37.816Z</updated>
+  <updated>2026-12-26T20:11:34.985Z</updated>
+  <entry>
+    <title>Senior Front-End Developer (Angular) – Imaginary Cloud</title>
+    <id>https://haszno.com/hu/allasok/kulso/707417</id>
+    <link href="https://haszno.com/hu/allasok/kulso/707417"/>
+    <published>2026-12-26T18:17:06.000Z</published>
+    <updated>2026-12-26T18:17:06.000Z</updated>
+    <summary>Portugal · Haszno Score 75/100</summary>
+  </entry>
   <entry>
     <title>Android Developer – Staq.io</title>
     <id>https://haszno.com/hu/allasok/kulso/697373</id>
@@ -155,8 +163,8 @@
     <id>https://haszno.com/hu/allasok/kulso/622440</id>
     <link href="https://haszno.com/hu/allasok/kulso/622440"/>
     <published>2026-12-22T15:54:00.000Z</published>
-    <updated>2026-12-22T15:54:00.000Z</updated>
-    <summary>Portugal · Haszno Score 77/100</summary>
+    <updated>2026-12-26T20:11:34.985Z</updated>
+    <summary>Portugal · Haszno Score 72/100</summary>
   </entry>
   <entry>
     <title>AI &amp; Automation Engineer (Python) – Decskill</title>
@@ -347,8 +355,8 @@
     <id>https://haszno.com/hu/allasok/kulso/509199</id>
     <link href="https://haszno.com/hu/allasok/kulso/509199"/>
     <published>2026-12-18T15:23:22.000Z</published>
-    <updated>2026-12-18T15:23:22.000Z</updated>
-    <summary>Portugal · Haszno Score 65/100</summary>
+    <updated>2026-12-26T20:11:34.985Z</updated>
+    <summary>Portugal · Haszno Score 68/100</summary>
   </entry>
   <entry>
     <title>Technischer Kundensupport 2nd Level (m/w/d) Remote in Portugal – Job Traveler</title>
@@ -397,13 +405,5 @@
     <published>2026-12-18T02:28:54.000Z</published>
     <updated>2026-12-26T01:11:34.900Z</updated>
     <summary>remote · Haszno Score 69/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Web Developer – Connexall</title>
-    <id>https://haszno.com/hu/allasok/kulso/589024</id>
-    <link href="https://haszno.com/hu/allasok/kulso/589024"/>
-    <published>2026-12-18T00:00:00.000Z</published>
-    <updated>2026-12-25T17:55:39.325Z</updated>
-    <summary>Lagoa, Ilha de São Miguel, Portugal · remote · Haszno Score 68/100</summary>
   </entry>
 </feed>

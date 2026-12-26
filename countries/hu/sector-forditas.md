@@ -1,11 +1,12 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-38 open jobs · 22 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+39 open jobs · 22 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707396) – Mindrift – Hungary · **72** · 🆕
 - [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Thermo Fisher Scientific – Budapest · **82** · 🆕
 
 ## ABACUS MEDICINE (1)
@@ -82,10 +83,11 @@ Haszno Score: **79**/100
 
 - [Hungarian Audio Segmentation &amp; Transcription](https://haszno.com/hu/allasok/kulso/436248) – Hungary · remote · **79**
 
-## Mindrift (4)
+## Mindrift (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707396) – Hungary · **72** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582995) – Hungary · remote · **78**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/578351) – Hungary · remote · **78**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/571410) – Hungary · remote · **78**

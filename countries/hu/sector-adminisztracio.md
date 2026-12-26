@@ -1,14 +1,16 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-346 open jobs · 242 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+348 open jobs · 242 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [HR generalista](https://haszno.com/hu/allasok/kulso/703593) – Beck And Partners Kft. – Rétság · **85** · 🆕
 - [HR Supervisor](https://haszno.com/hu/allasok/kulso/696507) – GRUNDFOS – Budapest · **73** · 🆕
 - [Back Office és adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/703639) – Axpel Composite Hungary Kft. – Nyíregyháza · **86** · 🆕
+- [Adminisztrációs gyakornok – Budapest XII. kerület](https://haszno.com/hu/allasok/kulso/707626) – Mind-Diák Iskolaszövetkezet – Budapest XII. kerület · **88** · 🆕
+- [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/707624) – Mind-Diák Iskolaszövetkezet – Budapest · **88** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -939,10 +941,12 @@ Haszno Score: **69**/100
 - [PMO Adminisztrátor](https://haszno.com/hu/allasok/kulso/494638) – Hungary · **63**
 - [Talent acquisition partner](https://haszno.com/hu/allasok/kulso/483563) – Hungary · remote · **74**
 
-## Mind-Diák Iskolaszövetkezet (28)
+## Mind-Diák Iskolaszövetkezet (30)
 
 Haszno Score: **78**/100
 
+- [Adminisztrációs gyakornok – Budapest XII. kerület](https://haszno.com/hu/allasok/kulso/707626) – Budapest XII. kerület · **88** · 🆕
+- [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/707624) – Budapest · **88** · 🆕
 - [Adminisztrátor könyvelési területen - diákmunka](https://haszno.com/hu/allasok/kulso/619599) – Hungary · **72**
 - [Titkársági asszisztens](https://haszno.com/hu/allasok/kulso/579992) – Budapest V. · **80**
 - [HR gyakornok román nyelvtudással](https://haszno.com/hu/allasok/kulso/577480) – Budapest · **84**

@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-281 open jobs · 132 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+282 open jobs · 133 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -606,6 +606,12 @@ Haszno Score: **75**/100
 Haszno Score: **54**/100
 
 - [Insurance Specialist](https://haszno.com/hu/allasok/kulso/588172) – Bratislava · **54**
+
+## Precision for Medicine (1)
+
+Haszno Score: **67**/100
+
+- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/707179) – Slovakia · **67**
 
 ## Prima banka Slovensko, a.s. (28)
 

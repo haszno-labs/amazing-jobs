@@ -1,17 +1,16 @@
 # Austria – Ausztria
 
-340 open jobs · 50 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+340 open jobs · 50 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Red Bull GmbH – Austria · **84** · 🆕
 - [Senior Immobilienanalyst\:in für Datenmanagement &amp;…](https://haszno.com/hu/allasok/kulso/686454) – ÖBB – Austria · **74** · 🆕
 - [Projektleiter\:in DSTW und BFS-Vorhaben](https://haszno.com/hu/allasok/kulso/687821) – ÖBB – Austria · **74** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/683054) – SPAR Österreich – Austria · **76** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/683059) – SPAR Österreich – Austria · **76** · 🆕
-- [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Andritz Group – Austria · **74** · 🆕
 
 ## A1 Telekom Austria (10)
 
@@ -39,7 +38,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **71**/100
 
-- [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Austria · **74** · 🆕
+- [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Austria · **74**
 - [Ferialpraktikum ANDRITZ Hydro GmbH 2027 Wien (m/w/d)](https://haszno.com/hu/allasok/kulso/622019) – Austria · **69**
 - [Design Engineer (m/f/d) for Turbogenerators](https://haszno.com/hu/allasok/kulso/622014) – Austria · **69**
 - [Installation Project Coordinator Sales (m/w/d)](https://haszno.com/hu/allasok/kulso/619019) – Austria · **69**

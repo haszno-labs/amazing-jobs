@@ -53,9 +53,9 @@ Haszno Score: **73**/100
 
 ## Cohere (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Tokyo, Japan · remote · **78**
+- [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Tokyo, Japan · remote · **73**
 
 ## Ember (1)
 

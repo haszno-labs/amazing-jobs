@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-374 open jobs · 221 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+375 open jobs · 221 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -382,12 +382,11 @@ Haszno Score: **70**/100
 
 - [Supplier Development Engineering Manager](https://haszno.com/hu/allasok/kulso/426069) – Budapest · **70**
 
-## ecosio (2)
+## ecosio (1)
 
-Haszno Score: **79**/100
+Haszno Score: **85**/100
 
 - [Full Stack Developer - Java &amp; React (f/m/d)](https://haszno.com/hu/allasok/kulso/652464) – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote · **85**
-- [Solutions Engineer - EDI/e-invoicing (f/m/d)](https://haszno.com/hu/allasok/kulso/477275) – Austria, Croatia, France, Germany, Hungary, Italy, Portugal, Spain, United Kingdom · **73**
 
 ## Egis Gyogyszergyar Zrt. (1)
 
@@ -463,7 +462,7 @@ Haszno Score: **78**/100
 - [Senior Full Stack Engineer (Backend-Heavy)](https://haszno.com/hu/allasok/kulso/61669) – Hungary · remote · **80**
 - [Security Software Engineer](https://haszno.com/hu/allasok/kulso/60405) – Hungary · remote · **76**
 
-## Ewor (1)
+## EWOR (1)
 
 Haszno Score: **91**/100
 
@@ -942,10 +941,12 @@ Haszno Score: **68**/100
 
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/532499) – Hungary · **68**
 
-## MŰISZ Iskolaszövetkezet (3)
+## MŰISZ Iskolaszövetkezet (5)
 
-Haszno Score: **85**/100
+Haszno Score: **86**/100
 
+- [Frontend Developer Trainee (Angular / TypeScript)](https://haszno.com/hu/allasok/kulso/707620) – Budapest XI. kerület · **90**
+- [Junior IT Support munkatárs (L1) – Domain migrációs projekt (Miskolc)](https://haszno.com/hu/allasok/kulso/707616) – Miskolc · **86**
 - [Diákmunka - AI tesztelési gyakornok (Test Automation &amp; AI Support)](https://haszno.com/hu/allasok/kulso/524166) – Budapest · **78**
 - [Test Engineer Trainee for Industrial Automation (532363)](https://haszno.com/hu/allasok/kulso/471666) – Budapest XI. kerület · **90**
 - [Tester trainee for Sizer](https://haszno.com/hu/allasok/kulso/360406) – Szeged · **87**

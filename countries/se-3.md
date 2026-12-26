@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,880 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 108 new in 24 h
+11,878 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 107 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,8 +66,8 @@ Haszno Score: **79**/100
 - [Production Manager opportunity within Marketing based in Stockholm](https://haszno.com/hu/allasok/kulso/541853) – Stockholm · **79**
 - [Konfigurationsledare inom avionik](https://haszno.com/hu/allasok/kulso/541844) – Arboga · **75**
 - [PCB Designer](https://haszno.com/hu/allasok/kulso/541840) – Stockholm · **75**
-- [Data Engineer (Retail Portfolio Management)](https://haszno.com/hu/allasok/kulso/541066) – Stockholm · **81**
-- [Teknisk projektledare Skolinspektionen sökes!](https://haszno.com/hu/allasok/kulso/541065) – Stockholm · **77**
+- [Data Engineer (Retail Portfolio Management)](https://haszno.com/hu/allasok/kulso/541066) – Stockholm · **79**
+- [Teknisk projektledare Skolinspektionen sökes!](https://haszno.com/hu/allasok/kulso/541065) – Stockholm · **75**
 
 ## NearYou Sverige AB (22)
 
@@ -2446,7 +2446,7 @@ Haszno Score: **62**/100
 
 ## Praktikertjänst Aktiebolag (21)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Undersköterska (tim anställd) sökes till Lidingödoktorn](https://haszno.com/hu/allasok/kulso/700274) – Lidingö · **72**
 - [Vällingby Vårdcentral](https://haszno.com/hu/allasok/kulso/639075) – Stockholm · **74**
@@ -2467,7 +2467,7 @@ Haszno Score: **71**/100
 - [Fysioterapeut sökes till Praktikertjänst Koppardalens VC i Avesta](https://haszno.com/hu/allasok/kulso/542508) – Avesta · **67**
 - [Tandsköterska till växande klinik - Ängelholm](https://haszno.com/hu/allasok/kulso/541251) – Ängelholm · **67**
 - [Tandläkare, till växande klinik - Tandvårdsgruppen Ängelholm](https://haszno.com/hu/allasok/kulso/541249) – Ängelholm · **67**
-- [Logoped till Praktikertjänst Rehab Haninge – vikariat 100 %](https://haszno.com/hu/allasok/kulso/541067) – Haninge · **69**
+- [Logoped till Praktikertjänst Rehab Haninge – vikariat 100 %](https://haszno.com/hu/allasok/kulso/541067) – Haninge · **67**
 - [Mall - Tandhygienist](https://haszno.com/hu/allasok/kulso/540967) – Nyköping · **69**
 
 ## Precator Pedagogerna AB (10)
@@ -5993,10 +5993,10 @@ Haszno Score: **66**/100
 
 ## Smith, Sienna (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
 - [Erfaren B2B-säljare - med hög intjäningspotential](https://haszno.com/hu/allasok/kulso/659348) – Sweden · **64**
-- [LIA-praktik\: B2B-säljare(4 platser, på distans)](https://haszno.com/hu/allasok/kulso/541064) – Sweden · **59**
+- [LIA-praktik\: B2B-säljare(4 platser, på distans)](https://haszno.com/hu/allasok/kulso/541064) – Sweden · **57**
 
 ## Snöstjärnan Hotell AB (1)
 

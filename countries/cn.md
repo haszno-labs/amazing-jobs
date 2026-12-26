@@ -27,10 +27,10 @@ Haszno Score: **75**/100
 
 ## Abbott (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **77**
-- [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **77**
+- [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **72**
 
 ## AbbVie (2)
 
@@ -47,9 +47,9 @@ Haszno Score: **80**/100
 
 ## Agilent Technologies (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – China · **77**
+- [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – China · **72**
 
 ## Airbnb (2)
 

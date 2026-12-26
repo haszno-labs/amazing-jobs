@@ -1,6 +1,6 @@
 # Malta – Málta
 
-17 open jobs · 4 companies · Haszno Score 69/100
+16 open jobs · 3 companies · Haszno Score 69/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,12 +10,6 @@ Haszno Score: **79**/100
 
 - [APS.65.26 - Senior IT Systems Analyst](https://haszno.com/hu/allasok/kulso/602896) – Malta · **76**
 - [APS.43.25 - Senior Data Developer](https://haszno.com/hu/allasok/kulso/602888) – Malta · **81**
-
-## CapsLock (1)
-
-Haszno Score: **73**/100
-
-- [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/477187) – Malta · **73**
 
 ## PlayersBest (10)
 

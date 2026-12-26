@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-31 open jobs · 28 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+31 open jobs · 28 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -152,9 +152,9 @@ Haszno Score: **65**/100
 
 ## myAlfred (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **76**
+- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **71**
 
 ## NVIDIA (1)
 

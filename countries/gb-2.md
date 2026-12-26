@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,660 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
+4,648 open jobs · 1,099 companies · Haszno Score 77/100 · 🆕 41 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -322,12 +322,6 @@ Haszno Score: **76**/100
 - [SEMH Teaching Assistant](https://haszno.com/hu/allasok/kulso/614305) – East London · **78**
 - [Speech and Language Therapist](https://haszno.com/hu/allasok/kulso/565205) – East London · **74**
 
-## Renaissance (1)
-
-Haszno Score: **65**/100
-
-- [Sales Development Representative (SDR)](https://haszno.com/hu/allasok/kulso/477371) – United Kingdom · **65**
-
 ## Rendall &amp; Rittner (2)
 
 Haszno Score: **71**/100
@@ -609,14 +603,12 @@ Haszno Score: **76**/100
 - [Sales Support Administrator](https://haszno.com/hu/allasok/kulso/612205) – St. Mellons · **76**
 - [Client Relations Manager](https://haszno.com/hu/allasok/kulso/611292) – Yeovil · **76**
 
-## Runware (4)
+## Runware (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **77**
 - [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/489240) – United Kingdom · **70**
-- [GTM Engineer](https://haszno.com/hu/allasok/kulso/477301) – United Kingdom · **70**
-- [Senior Product Manager - LLM Inference](https://haszno.com/hu/allasok/kulso/477299) – United Kingdom · **70**
 
 ## Rutherford Briant (3)
 
@@ -845,12 +837,6 @@ Haszno Score: **71**/100
 
 - [Airtime Billing &amp; Provisioning Administrator](https://haszno.com/hu/allasok/kulso/618298) – Aberdeen · **71**
 
-## Sibylline Ltd (1)
-
-Haszno Score: **73**/100
-
-- [Embedded Senior Intelligence Analyst](https://haszno.com/hu/allasok/kulso/477342) – United Kingdom · **73**
-
 ## Side (1)
 
 Haszno Score: **80**/100
@@ -868,12 +854,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [People Manager - FTC](https://haszno.com/hu/allasok/kulso/618681) – Ascot · **73**
-
-## Silver Cloud (1)
-
-Haszno Score: **65**/100
-
-- [Sales &amp; Commercial Coordinator](https://haszno.com/hu/allasok/kulso/477363) – United Kingdom · **65**
 
 ## Silveray (1)
 
@@ -1046,9 +1026,9 @@ Haszno Score: **71**/100
 
 ## Sport Alliance GmbH (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Senior Backend Software Engineer – PayPal Integration (m/f/d)](https://haszno.com/hu/allasok/kulso/622373) – United Kingdom · **83**
+- [Senior Backend Software Engineer – PayPal Integration (m/f/d)](https://haszno.com/hu/allasok/kulso/622373) – United Kingdom · **78**
 
 ## SRG (3)
 

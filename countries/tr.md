@@ -1,11 +1,12 @@
 # Türkiye – Törökország
 
-17 open jobs · 10 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+18 open jobs · 10 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Mindrift – Turkey · **77** · 🆕
 - [Ads Quality Rater - Farsi (Turkey)](https://haszno.com/hu/allasok/kulso/688747) – Welo Global – Türkiye · remote · **63** · 🆕
 
 ## Bentego (1)
@@ -52,10 +53,11 @@ Haszno Score: **74**/100
 
 - [Senior AI/LLM Engineer (Python) - Remote](https://haszno.com/hu/allasok/kulso/655970) – Istanbul, Türkiye · remote · **74**
 
-## Mindrift (3)
+## Mindrift (4)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Turkey · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569163) – Turkey · **72**

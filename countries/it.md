@@ -1,13 +1,14 @@
 # Italy – Olaszország
 
-4,185 open jobs · 1,095 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+4,181 open jobs · 1,090 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707410) – Mindrift – Italy · **77** · 🆕
 - [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/697262) – Checkmarx – Italy · **70** · 🆕
 - [Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/686446) – Adecco Talent Attraction – provincia di Milano · **74** · 🆕
 - [ADDETT\* TINTURA](https://haszno.com/hu/allasok/kulso/686445) – Gi Group SpA Filiale di Biella – provincia di Biella · **64** · 🆕
@@ -1727,9 +1728,9 @@ Haszno Score: **69**/100
 
 ## B&amp;A Consulting (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Java Developer – Backend &amp; Full Stack](https://haszno.com/hu/allasok/kulso/622446) – Italy · **75**
+- [Java Developer – Backend &amp; Full Stack](https://haszno.com/hu/allasok/kulso/622446) – Italy · **70**
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/513235) – Italy · **68**
 
 ## Bitsight (1)
@@ -2841,9 +2842,9 @@ Haszno Score: **75**/100
 
 ## Evonik Industries AG (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Senior Business Manager](https://haszno.com/hu/allasok/kulso/622477) – Italy · **83**
+- [Senior Business Manager](https://haszno.com/hu/allasok/kulso/622477) – Italy · **78**
 
 ## Evosolution Srl – Unipersonale Filiale di Mantova (2)
 
@@ -2881,12 +2882,6 @@ Haszno Score: **76**/100
 Haszno Score: **75**/100
 
 - [Business Development Manager - Medical Devices](https://haszno.com/hu/allasok/kulso/573419) – Italy · **75**
-
-## GE Vernova (1)
-
-Haszno Score: **70**/100
-
-- [STG AP Technologies Outage Value Stream Leader (m/f/d)](https://haszno.com/hu/allasok/kulso/477306) – Italy · **70**
 
 ## Gi Group - Hirevo Mechanical Toscana (1)
 
@@ -4466,9 +4461,9 @@ Haszno Score: **57**/100
 
 ## La Rosée (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Specialista Marketing e Comunicazione - Italia / Chargé(e) de Marketing &amp; Commun](https://haszno.com/hu/allasok/kulso/622441) – Italy · **70**
+- [Specialista Marketing e Comunicazione - Italia / Chargé(e) de Marketing &amp; Commun](https://haszno.com/hu/allasok/kulso/622441) – Italy · **65**
 
 ## La Soluzione spa (2)
 
@@ -5776,10 +5771,11 @@ Haszno Score: **67**/100
 
 - [Addetto/Addetta alla produzione](https://haszno.com/hu/allasok/kulso/617170) – Sommacampagna (VR) · **67**
 
-## Mindrift (1)
+## Mindrift (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707410) – Italy · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582822) – Italy · **72**
 
 ## MisterTemp' Agenzia per il Lavoro HQ (12)
@@ -6804,12 +6800,6 @@ Haszno Score: **65**/100
 - [OPERAIO MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/565639) – Brugherio (MB) · **62**
 - [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/557017) – Biassono (MB) · **62**
 - [INDUSTRIAL CONTROLLER](https://haszno.com/hu/allasok/kulso/555153) – Gessate (MI) · **64**
-
-## Perle (1)
-
-Haszno Score: **70**/100
-
-- [Freelance Transcriptionist - Italian (Italy)](https://haszno.com/hu/allasok/kulso/477199) – Italy · **70**
 
 ## Persevera (1)
 

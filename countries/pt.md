@@ -1,15 +1,14 @@
 # Portugal – Portugália
 
-73 open jobs · 50 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+72 open jobs · 49 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Imaginary Cloud – Portugal · **75** · 🆕
 - [Android Developer](https://haszno.com/hu/allasok/kulso/697373) – Staq.io – Portugal · **70** · 🆕
 - [German-Speaking Customer Support Specialist - Remote in Portugal](https://haszno.com/hu/allasok/kulso/684510) – Recruityard – Portugal · **70** · 🆕
-- [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – EDP S.A. – Portugalia · **74** · 🆕
-- [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – EDP S.A. – Portugalia · **76** · 🆕
 
 ## Accenture (1)
 
@@ -86,12 +85,6 @@ Haszno Score: **77**/100
 
 - [Senior Azure Developer (.NET &amp; C\#)](https://haszno.com/hu/allasok/kulso/641747) – Lisbon, Portugal · **77**
 
-## Codurance (1)
-
-Haszno Score: **62**/100
-
-- [Finance Manager - Portugal](https://haszno.com/hu/allasok/kulso/389576) – Portugal · **62**
-
 ## Connexall (1)
 
 Haszno Score: **68**/100
@@ -128,8 +121,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **76** · 🆕
-- [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **74** · 🆕
+- [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **76**
+- [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **74**
 - [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **74**
 - [EDP Professional Internship\_Sistemas Digitais e…](https://haszno.com/hu/allasok/kulso/622126) – Portugalia · **69**
 - [EDP Professional Internship\_Subestações-Engenharia Norte](https://haszno.com/hu/allasok/kulso/622120) – Portugalia · **69**
@@ -144,12 +137,11 @@ Haszno Score: **75**/100
 
 - [Affiliate Manager (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/455579) – Portugal · remote · **75**
 
-## FARFETCH (2)
+## FARFETCH (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
 - [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/537337) – Portugal · remote · **71**
-- [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/477262) – Portugal · **65**
 
 ## Flosum (1)
 
@@ -159,10 +151,10 @@ Haszno Score: **77**/100
 
 ## Fusion Consulting (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Portugal · **77**
-- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **77**
+- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **72**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Portugal · **72**
 
 ## Gopuff (2)
@@ -190,11 +182,12 @@ Haszno Score: **77**/100
 
 - [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – Portugal · **77**
 
-## Imaginary Cloud (1)
+## Imaginary Cloud (2)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
-- [Senior Kotlin Back-End Developer](https://haszno.com/hu/allasok/kulso/509199) – Portugal · **65**
+- [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Portugal · **75** · 🆕
+- [Senior Kotlin Back-End Developer](https://haszno.com/hu/allasok/kulso/509199) – Portugal · **68**
 
 ## Inetum (2)
 

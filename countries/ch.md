@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-239 open jobs · 38 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+238 open jobs · 37 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -121,12 +121,6 @@ Haszno Score: **78**/100
 Haszno Score: **82**/100
 
 - [Senior Sales Engineer, DACH](https://haszno.com/hu/allasok/kulso/630523) – Switzerland · remote · **82**
-
-## Karat (1)
-
-Haszno Score: **65**/100
-
-- [Interview Engineer (Switzerland)](https://haszno.com/hu/allasok/kulso/477201) – Switzerland · **65**
 
 ## Keyrock (1)
 

@@ -68,7 +68,7 @@ Haszno Score: **80**/100
 - [Manager Agentic AI](https://haszno.com/hu/allasok/kulso/685796) – Budapest · remote · **80**
 - [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/660401) – Budapest · remote · **80**
 
-## Ewor (1)
+## EWOR (1)
 
 Haszno Score: **89**/100
 

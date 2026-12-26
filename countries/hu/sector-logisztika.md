@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-379 open jobs · 237 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+380 open jobs · 237 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -421,7 +421,7 @@ Haszno Score: **73**/100
 
 - [Beszerző](https://haszno.com/hu/allasok/kulso/300193) – Budapest · **73**
 
-## Ewor (2)
+## EWOR (2)
 
 Haszno Score: **90**/100
 
@@ -1052,10 +1052,11 @@ Haszno Score: **73**/100
 
 - [Tehergépjármű-vezető](https://haszno.com/hu/allasok/kulso/491056) – Letenye · **73**
 
-## MŰISZ Iskolaszövetkezet (8)
+## MŰISZ Iskolaszövetkezet (9)
 
 Haszno Score: **85**/100
 
+- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/707615) – Szigetszentmiklós · **90**
 - [Diákmunka - FLEET &amp; MOBILITY INTERN](https://haszno.com/hu/allasok/kulso/678527) – Debrecen · **85**
 - [Diákmunka - Légi szállítmányozási gyakornok](https://haszno.com/hu/allasok/kulso/669337) – Gyál · **85**
 - [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – Szigetszentmiklós · **85**

@@ -1,6 +1,6 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,053 open jobs · 531 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+1,054 open jobs · 531 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -886,11 +886,12 @@ Haszno Score: **70**/100
 
 - [Špecialista na predaj úžitkových vozidiel Volkswagen](https://haszno.com/hu/allasok/kulso/594606) – Istvána Gyurcsóa, Dunajská Streda · **70**
 
-## DXC Technology (1)
+## DXC Technology (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Project Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/677427) – Banská Bystrica · **80**
+- [Cutover Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/707184) – Banská Bystrica · **82**
+- [Project Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/677427) – Banská Bystrica · **82**
 
 ## ECO PRODUKT s. r. o. (1)
 

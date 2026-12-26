@@ -89,9 +89,9 @@ Haszno Score: **71**/100
 
 ## Tether Operations Limited (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Expansion Manager Indonesia](https://haszno.com/hu/allasok/kulso/622439) – Indonesia · **88**
+- [Expansion Manager Indonesia](https://haszno.com/hu/allasok/kulso/622439) – Indonesia · **83**
 
 ## Travelodge Hotels - Asia (1)
 

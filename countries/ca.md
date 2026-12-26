@@ -1,12 +1,16 @@
 # Canada – Kanada
 
-436 open jobs · 265 companies · Haszno Score 73/100 · 🆕 47 new in 24 h
+436 open jobs · 265 companies · Haszno Score 73/100 · 🆕 51 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (51)
 
-- [Business Development for Canada](https://haszno.com/hu/allasok/kulso/697267) – Leidos – Canada · **75** · 🆕
+- [Remote Benefits Solutions Consultant](https://haszno.com/hu/allasok/kulso/707414) – AO Central – Canada · **75** · 🆕
+- [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – BMO – Canada · **70** · 🆕
+- [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – AO Central – Canada · **75** · 🆕
+- [Virtual Policyholder Support Representative](https://haszno.com/hu/allasok/kulso/707560) – AO Central – Canada · **75** · 🆕
+- [Business Development for Canada](https://haszno.com/hu/allasok/kulso/697267) – Leidos – Canada · **77** · 🆕
 - [Manager - Tax - Global Compliance and Reporting - Ottawa (Ottawa, ON, CA, K1P 6B](https://haszno.com/hu/allasok/kulso/697274) – EY – Canada · **77** · 🆕
 - [Part-Time Benefits Coordinator - Work From Home](https://haszno.com/hu/allasok/kulso/697276) – AO Central – Canada · **75** · 🆕
 - [Financial Accountant](https://haszno.com/hu/allasok/kulso/697311) – Elastic Path – Canada · **70** · 🆕
@@ -42,11 +46,7 @@
 - [Work From Home - Client Services Coordinator](https://haszno.com/hu/allasok/kulso/689756) – AO Central – Canada · **75** · 🆕
 - [Work From Home - Client Benefits Planner](https://haszno.com/hu/allasok/kulso/689758) – AO Central – Canada · **75** · 🆕
 - [Digital Project Manager](https://haszno.com/hu/allasok/kulso/689851) – 6ix – Canada · **73** · 🆕
-- [Digital Marketing Strategist](https://haszno.com/hu/allasok/kulso/689855) – 6ix – Canada · **73** · 🆕
-- [SaaS Account Executive, Public Companies](https://haszno.com/hu/allasok/kulso/689858) – 6ix – Canada · **73** · 🆕
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/684412) – Alteryx – Canada · **75** · 🆕
-- [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – TELUS – Canada · **73** · 🆕
-- … 7 more, marked 🆕 in the company list (all parts)
+- … 11 more, marked 🆕 in the company list (all parts)
 
 ## 3M Consultancy (1)
 
@@ -145,10 +145,13 @@ Haszno Score: **77**/100
 - [Community Engagement Manager, Data Centres (Canada)](https://haszno.com/hu/allasok/kulso/630858) – Canada · remote · **76**
 - [Transaction Manager, Canada](https://haszno.com/hu/allasok/kulso/630844) – Canada · remote · **78**
 
-## AO Central (17)
+## AO Central (20)
 
 Haszno Score: **75**/100
 
+- [Virtual Policyholder Support Representative](https://haszno.com/hu/allasok/kulso/707560) – Canada · **75** · 🆕
+- [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – Canada · **75** · 🆕
+- [Remote Benefits Solutions Consultant](https://haszno.com/hu/allasok/kulso/707414) – Canada · **75** · 🆕
 - [Part-Time Benefits Coordinator - Work From Home](https://haszno.com/hu/allasok/kulso/697276) – Canada · **75** · 🆕
 - [Work From Home - Client Benefits Planner](https://haszno.com/hu/allasok/kulso/689758) – Canada · **75** · 🆕
 - [Work From Home - Client Services Coordinator](https://haszno.com/hu/allasok/kulso/689756) – Canada · **75** · 🆕
@@ -189,9 +192,9 @@ Haszno Score: **65**/100
 
 ## Arcturus Consulting Services (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior WFS (Workforce Software) Consultant](https://haszno.com/hu/allasok/kulso/622447) – Canada · **70**
+- [Senior WFS (Workforce Software) Consultant](https://haszno.com/hu/allasok/kulso/622447) – Canada · **65**
 
 ## Arista Networks (1)
 
@@ -241,12 +244,6 @@ Haszno Score: **78**/100
 
 - [Database Developer, PL/SQL](https://haszno.com/hu/allasok/kulso/630782) – Canada · remote · **78**
 
-## Bestpass, Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/477239) – Canada · **73**
-
 ## BLL Batesville Logistics, LLC (1)
 
 Haszno Score: **76**/100
@@ -264,6 +261,12 @@ Haszno Score: **71**/100
 Haszno Score: **70**/100
 
 - [Marketing Writer - Part Time](https://haszno.com/hu/allasok/kulso/657437) – Canada · **70**
+
+## BMO (1)
+
+Haszno Score: **70**/100
+
+- [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – Canada · **70** · 🆕
 
 ## Brafton (3)
 
@@ -474,22 +477,22 @@ Haszno Score: **77**/100
 
 ## Disability Management Institute (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Trainer, Claims Support Services](https://haszno.com/hu/allasok/kulso/622355) – Canada · **73**
-- [Rehabilitation Specialist](https://haszno.com/hu/allasok/kulso/622353) – Canada · **73**
+- [Trainer, Claims Support Services](https://haszno.com/hu/allasok/kulso/622355) – Canada · **68**
+- [Rehabilitation Specialist](https://haszno.com/hu/allasok/kulso/622353) – Canada · **68**
 
 ## Doctors of BC (7)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Administrative Assistant, Physician Business Services (24 Month Contract)](https://haszno.com/hu/allasok/kulso/622370) – Canada · **75**
-- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/622369) – Canada · **75**
-- [Manager, Facility Based Business Advisors (24 Month Contract)](https://haszno.com/hu/allasok/kulso/622367) – Canada · **75**
-- [Manager, CRM &amp; Digital Intake Platforms](https://haszno.com/hu/allasok/kulso/622366) – Canada · **75**
-- [Senior Administrative Assistant, SCC Strategic Initiatives](https://haszno.com/hu/allasok/kulso/622361) – Canada · **75**
-- [Project Coordinator, Indigenous-Specific Anti-Racism, Portfolio Operations](https://haszno.com/hu/allasok/kulso/622349) – Canada · **75**
-- [Senior Health Economist](https://haszno.com/hu/allasok/kulso/622335) – Canada · **75**
+- [Senior Administrative Assistant, Physician Business Services (24 Month Contract)](https://haszno.com/hu/allasok/kulso/622370) – Canada · **70**
+- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/622369) – Canada · **70**
+- [Manager, Facility Based Business Advisors (24 Month Contract)](https://haszno.com/hu/allasok/kulso/622367) – Canada · **70**
+- [Manager, CRM &amp; Digital Intake Platforms](https://haszno.com/hu/allasok/kulso/622366) – Canada · **70**
+- [Senior Administrative Assistant, SCC Strategic Initiatives](https://haszno.com/hu/allasok/kulso/622361) – Canada · **70**
+- [Project Coordinator, Indigenous-Specific Anti-Racism, Portfolio Operations](https://haszno.com/hu/allasok/kulso/622349) – Canada · **70**
+- [Senior Health Economist](https://haszno.com/hu/allasok/kulso/622335) – Canada · **70**
 
 ## Dordar Inc. (1)
 
@@ -499,9 +502,9 @@ Haszno Score: **73**/100
 
 ## Dot Compliance (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Director, Channel Partnerships](https://haszno.com/hu/allasok/kulso/626942) – Canada · **75**
+- [Director, Channel Partnerships](https://haszno.com/hu/allasok/kulso/626942) – Canada · **73**
 
 ## Draganfly Innovations, Inc. (1)
 
@@ -681,12 +684,11 @@ Haszno Score: **65**/100
 
 - [Senior Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/602934) – Canada · **65**
 
-## gaiia (2)
+## gaiia (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Migration Solutions Engineer](https://haszno.com/hu/allasok/kulso/643366) – Canada · **75**
-- [Head of Security](https://haszno.com/hu/allasok/kulso/477195) – Canada · **68**
 
 ## GE Vernova (1)
 
@@ -937,9 +939,9 @@ Haszno Score: **70**/100
 
 ## Leidos (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Business Development for Canada](https://haszno.com/hu/allasok/kulso/697267) – Canada · **75** · 🆕
+- [Business Development for Canada](https://haszno.com/hu/allasok/kulso/697267) – Canada · **77** · 🆕
 
 ## Level Access (1)
 
@@ -1073,11 +1075,11 @@ Haszno Score: **76**/100
 
 ## Miratech (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Junior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659228) – Canada, NC · remote · **80**
 - [Senior Back-End Java Engineer (CX domain)](https://haszno.com/hu/allasok/kulso/652688) – Canada · **75**
-- [Site Reliability Engineer - AWS &amp; Observability](https://haszno.com/hu/allasok/kulso/622507) – Canada · **75**
+- [Site Reliability Engineer - AWS &amp; Observability](https://haszno.com/hu/allasok/kulso/622507) – Canada · **70**
 
 ## Mitchell &amp; Whale Insurance Brokers (1)
 
@@ -1110,14 +1112,13 @@ Haszno Score: **65**/100
 
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/509154) – Canada · **65**
 
-## Mozilla (4)
+## Mozilla (3)
 
 Haszno Score: **71**/100
 
 - [Staff Quantitative User Researcher](https://haszno.com/hu/allasok/kulso/533945) – Canada · **72**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529775) – Canada · **72**
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/492511) – Canada · **70**
-- [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/477258) – Canada · **70**
 
 ## Mud Club Inc. (1)
 
@@ -1184,9 +1185,9 @@ Haszno Score: **76**/100
 
 ## Newfold Digital (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/552205) – Québec, Quebec, Canada · **76**
+- [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/552205) – Québec, Quebec, Canada · **71**
 
 ## Newfoundland Capital Corporation Limited (1)
 
@@ -1208,9 +1209,9 @@ Haszno Score: **65**/100
 
 ## NQX Canada (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Remote Canada Post Representative (Calls &amp; Chat) – Bilingual](https://haszno.com/hu/allasok/kulso/622354) – Canada · **70**
+- [Remote Canada Post Representative (Calls &amp; Chat) – Bilingual](https://haszno.com/hu/allasok/kulso/622354) – Canada · **65**
 
 ## Nulogy (1)
 
@@ -1366,14 +1367,13 @@ Haszno Score: **66**/100
 
 - [Ingénieur.e IA I \| AI Engineer I](https://haszno.com/hu/allasok/kulso/539292) – Saint-Laurent, Quebec, Canada · **66**
 
-## Samsara (4)
+## Samsara (3)
 
 Haszno Score: **71**/100
 
 - [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/569301) – Canada · **72**
 - [Senior Applied Scientist](https://haszno.com/hu/allasok/kulso/551655) – Canada · **72**
 - [Senior Software Engineer I](https://haszno.com/hu/allasok/kulso/521306) – Canada · **70**
-- [Applied Scientist, Safety AI](https://haszno.com/hu/allasok/kulso/477212) – Canada · **70**
 
 ## Sargent &amp; Lundy (1)
 
@@ -1549,10 +1549,10 @@ Haszno Score: **68**/100
 
 ## The CWB Group (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Bilingual Client Care Associate, Remote - 6 Month Contract](https://haszno.com/hu/allasok/kulso/622358) – Canada · **73**
-- [Independent Contractor - Technical Writer](https://haszno.com/hu/allasok/kulso/622334) – Canada · **73**
+- [Bilingual Client Care Associate, Remote - 6 Month Contract](https://haszno.com/hu/allasok/kulso/622358) – Canada · **68**
+- [Independent Contractor - Technical Writer](https://haszno.com/hu/allasok/kulso/622334) – Canada · **68**
 
 ## Think Academy US (1)
 
@@ -1562,13 +1562,13 @@ Haszno Score: **71**/100
 
 ## Thomson Reuters (7)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/674139) – Toronto, Ontario, Canada · **78**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Toronto, Ontario, Canada · **78**
 - [Staff Software Engineer - AI](https://haszno.com/hu/allasok/kulso/663826) – Toronto, Ontario, Canada · **78**
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Toronto, Ontario, Canada · **80**
-- [Lead Software Engineer – Applied AI- (FDE)](https://haszno.com/hu/allasok/kulso/623047) – Toronto, Ontario, Canada · **82**
+- [Lead Software Engineer – Applied AI- (FDE)](https://haszno.com/hu/allasok/kulso/623047) – Toronto, Ontario, Canada · **77**
 - [Staff Software Engineer - AI I](https://haszno.com/hu/allasok/kulso/610167) – Toronto, Ontario, Canada · **78**
 - [Staff Software Engineer - AI II](https://haszno.com/hu/allasok/kulso/558379) – Toronto, Ontario, Canada · **71**
 
@@ -1689,9 +1689,9 @@ Haszno Score: **65**/100
 
 ## Vessi (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Director, Operations](https://haszno.com/hu/allasok/kulso/622363) – Canada · **70**
+- [Director, Operations](https://haszno.com/hu/allasok/kulso/622363) – Canada · **65**
 
 ## Virtual Assistant Canada LLC. (1)
 

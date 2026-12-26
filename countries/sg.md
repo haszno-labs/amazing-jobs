@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-72 open jobs · 48 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+72 open jobs · 48 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Territory Account Manager, Singapore](https://haszno.com/hu/allasok/kulso/707406) – Neat – Singapore · **73** · 🆕
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Vitol – Singapore · **65** · 🆕
 - [Senior Customer AI Engineer - Token Factory](https://haszno.com/hu/allasok/kulso/706478) – Nebius – Singapore · remote · **85** · 🆕
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – BJAK – Singapore · remote · **78** · 🆕
@@ -153,12 +154,6 @@ Haszno Score: **73**/100
 
 - [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – Singapore · **73**
 
-## IONIX (1)
-
-Haszno Score: **65**/100
-
-- [Senior Solutions Engineer -APAC](https://haszno.com/hu/allasok/kulso/477176) – Singapore · **65**
-
 ## Market Leaders (1)
 
 Haszno Score: **65**/100
@@ -176,6 +171,12 @@ Haszno Score: **66**/100
 Haszno Score: **71**/100
 
 - [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://haszno.com/hu/allasok/kulso/504384) – Singapore · remote · **71**
+
+## Neat (1)
+
+Haszno Score: **73**/100
+
+- [Territory Account Manager, Singapore](https://haszno.com/hu/allasok/kulso/707406) – Singapore · **73** · 🆕
 
 ## Nebius (1)
 

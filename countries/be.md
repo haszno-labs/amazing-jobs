@@ -1,11 +1,12 @@
 # Belgium
 
-247 open jobs · 40 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+246 open jobs · 41 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Key Account Manager - Northern Africa](https://haszno.com/hu/allasok/kulso/707546) – eCarsTrade – Belgium · **78** · 🆕
 - [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Sopra Steria – Belgium · **77** · 🆕
 - [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Ping Identity – Belgium · remote · **82** · 🆕
 - [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Elia Group – Belgia · **76** · 🆕
@@ -112,11 +113,17 @@ Haszno Score: **64**/100
 
 - [Montážnik/Montážnica - Montér/Montérka Belgicko Mzda od 5000 € 5500 €](https://haszno.com/hu/allasok/kulso/592528) – Belgicko · **64**
 
+## eCarsTrade (1)
+
+Haszno Score: **78**/100
+
+- [Key Account Manager - Northern Africa](https://haszno.com/hu/allasok/kulso/707546) – Belgium · **78** · 🆕
+
 ## ELAN Languages (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Traducteurs Spécialisés dans la Traduction Institutionnelle](https://haszno.com/hu/allasok/kulso/469036) – Belgium · **70**
+- [Traducteurs Spécialisés dans la Traduction Institutionnelle](https://haszno.com/hu/allasok/kulso/469036) – Belgium · **65**
 
 ## Elia Group (16)
 
@@ -255,14 +262,12 @@ Haszno Score: **74**/100
 
 - [Skúsený stolár / montážnik interiérov - Belgicko - od 4 800 EUR/mesiac, ubytovanie a auto zabezpečené](https://haszno.com/hu/allasok/kulso/576839) – Belgicko · **74**
 
-## Mozilla (4)
+## Mozilla (2)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Belgium · **72**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **72**
-- [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/477273) – Belgium · **70**
-- [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/477260) – Belgium · **70**
 
 ## Parexel (1)
 

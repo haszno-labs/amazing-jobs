@@ -1,11 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-26 open jobs · 21 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+25 open jobs · 20 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – World Fuel Services – South Africa · **75** · 🆕
 - [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – ReWorks Solutions – South Africa · **75** · 🆕
 - [QA Engineer](https://haszno.com/hu/allasok/kulso/684496) – Motorola Solutions – South Africa · **77** · 🆕
 
@@ -27,12 +28,6 @@ Haszno Score: **65**/100
 
 - [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **65**
 
-## ELVTR (1)
-
-Haszno Score: **68**/100
-
-- [Retention Specialist](https://haszno.com/hu/allasok/kulso/477302) – South Africa · **68**
-
 ## Exclusively Remote (2)
 
 Haszno Score: **72**/100
@@ -48,9 +43,9 @@ Haszno Score: **78**/100
 
 ## INFUSE (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – South Africa · **75**
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – South Africa · **70**
 
 ## Jadeclass Education (1)
 
@@ -101,12 +96,6 @@ Haszno Score: **80**/100
 
 - [Clinical Account Learning Lead, South Africa](https://haszno.com/hu/allasok/kulso/680153) – South Africa · **80**
 
-## peopleworth (1)
-
-Haszno Score: **65**/100
-
-- [Student Success Manager](https://haszno.com/hu/allasok/kulso/477367) – South Africa · **65**
-
 ## Productive Playhouse (2)
 
 Haszno Score: **72**/100
@@ -139,3 +128,9 @@ Haszno Score: **68**/100
 Haszno Score: **65**/100
 
 - [Intermediate Intergration Developer](https://haszno.com/hu/allasok/kulso/533831) – South Africa · **65**
+
+## World Fuel Services (1)
+
+Haszno Score: **75**/100
+
+- [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – South Africa · **75** · 🆕

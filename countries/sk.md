@@ -1,22 +1,22 @@
 # Slovakia – Szlovákia
 
-10,224 open jobs · 3,546 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
+10,229 open jobs · 3,549 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,400)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,404)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,409 | 4 |
+| [Bratislava](sk/city-bratislava.md) | 2,410 | 4 |
 | [Košice](sk/city-kosice.md) | 515 | 1 |
 | [Nitra](sk/city-nitra.md) | 354 | 2 |
 | [Trnava](sk/city-trnava.md) | 271 |  |
 | [Žilina](sk/city-zilina.md) | 254 |  |
-| [Banská Bystrica](sk/city-banska-bystrica.md) | 182 |  |
+| [Banská Bystrica](sk/city-banska-bystrica.md) | 183 |  |
 | [Prešov](sk/city-presov.md) | 182 |  |
 | [Trenčín](sk/city-trencin.md) | 148 |  |
 | [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 141 |  |
@@ -25,8 +25,8 @@
 | [Košický kraj](sk/city-kosicky-kraj.md) | 122 |  |
 | [Považská Bystrica](sk/city-povazska-bystrica.md) | 114 |  |
 | [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 103 |  |
+| [Zvolen](sk/city-zvolen.md) | 100 | 1 |
 | [Poprad](sk/city-poprad.md) | 99 |  |
-| [Zvolen](sk/city-zvolen.md) | 99 |  |
 | [Piešťany](sk/city-piestany.md) | 97 |  |
 | [Ružinov](sk/city-ruzinov.md) | 95 | 2 |
 | [Levice](sk/city-levice.md) | 94 |  |
@@ -49,7 +49,7 @@
 | [Galanta](sk/city-galanta.md) | 47 |  |
 | [Kechnec](sk/city-kechnec.md) | 47 | 1 |
 | [Pezinok](sk/city-pezinok.md) | 47 |  |
-| [Ružomberok](sk/city-ruzomberok.md) | 44 |  |
+| [Ružomberok](sk/city-ruzomberok.md) | 45 |  |
 | [Senica](sk/city-senica.md) | 43 | 1 |
 | [Valaliky](sk/city-valaliky.md) | 42 |  |
 | [Hlohovec](sk/city-hlohovec.md) | 41 |  |
@@ -103,7 +103,7 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 | 1 |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,650 | 5 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 374 | 3 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 375 | 6 |
 
 ## By sector – Szakterület szerint
 
@@ -111,34 +111,38 @@
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 356 | 1 |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,507 | 9 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,053 | 4 |
-| [Marketing](sk/sector-marketing.md) | 842 | 1 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 713 | 3 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,054 | 4 |
+| [Marketing](sk/sector-marketing.md) | 844 | 2 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 714 | 3 |
 | [IT](sk/sector-it.md) | 523 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 523 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 465 | 1 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 458 | 1 |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 281 | 1 |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 282 | 1 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 237 | 2 |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 141 | 1 |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 113 |  |
 | [AI – MI](sk/sector-ai.md) | 57 |  |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 45 |  |
-| [Translation – Fordítás](sk/sector-forditas.md) | 36 | 1 |
+| [Translation – Fordítás](sk/sector-forditas.md) | 36 | 4 |
 | [Education – Oktatás](sk/sector-oktatas.md) | 30 |  |
 | [Legal – Jog](sk/sector-jog.md) | 29 |  |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 26 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/706774) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **82** · 🆕
 - [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Synpulse – Bratislava · remote · **77** · 🆕
 - [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **82** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/706775) – Mindrift – Slovakia · remote · **78** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/706776) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Atlas Copco Group – Bratislava · remote · **78** · 🆕
 - [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Hitachi Energy – Košice · **80** · 🆕
+- [Rádiológ/rádiologička (m/ž) Nemocnica AGEL Zvolen, a. s. (absolvent-v špec. príprave-špecialista)](https://haszno.com/hu/allasok/kulso/707629) – AGEL SK a.s. – Kuzmányho nábrežie, Zvolen · **84** · 🆕
 - [Lektor/lektorka účtovníctva, daní a miezd pre Akadémiu účtovníctva](https://haszno.com/hu/allasok/kulso/703700) – VZDELAJ SA s. r. o. – Slovakia · remote · **79** · 🆕
 - [Staňte sa súčasťou nášho tímu ako čašník/čka, v atraktívnej novej prevádzke Knešel na Zámockých schodoch!](https://haszno.com/hu/allasok/kulso/698716) – Prvý Šenk s. r. o. – Zámocké schody, Staré Mesto · **71** · 🆕
 - [Majster - Majsterka Výroby (Vhodné aj pre Teamleadra/teamleaderku)](https://haszno.com/hu/allasok/kulso/698715) – NEEDLE RECRUITMENT s.r.o. – Okres Žiar nad Hronom · **82** · 🆕

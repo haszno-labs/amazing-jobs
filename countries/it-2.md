@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,185 open jobs · 1,095 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+4,181 open jobs · 1,090 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1594,12 +1594,6 @@ Haszno Score: **69**/100
 - [Back Office Commerciale Categoria Protetta](https://haszno.com/hu/allasok/kulso/565912) – Gallarate,in Provincia di Varese · **68**
 - [Progettista Meccanico Categoria Protetta](https://haszno.com/hu/allasok/kulso/565765) – Sesto San Giovanni,in Provincia di Milano,Milano,Bresso,Cinisello Balsamo · **68**
 
-## Salesforce (1)
-
-Haszno Score: **70**/100
-
-- [Digital Account Executive](https://haszno.com/hu/allasok/kulso/477207) – Italy · **70**
-
 ## Samsic HR spa Filiale di Cremona (2)
 
 Haszno Score: **62**/100
@@ -2650,12 +2644,6 @@ Haszno Score: **70**/100
 
 - [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Italy · **70**
 
-## team.blue (1)
-
-Haszno Score: **73**/100
-
-- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/477341) – Italy, Mauritius · **73**
-
 ## TECHNOALPIN EAST EUROPE, s.r.o. (1)
 
 Haszno Score: **75**/100
@@ -2686,12 +2674,6 @@ Haszno Score: **61**/100
 - [OPERATORI ADDETTI ALLA CLEAN ROOM\_ACERRA (NA)](https://haszno.com/hu/allasok/kulso/619919) – Acerra (NA) · **62**
 - [ADDETTO/A ALLA GESTIONE E-COMMERCE\_ARZANO (NA)](https://haszno.com/hu/allasok/kulso/555581) – Arzano (NA) · **60**
 - [RESPONSABILE AMMINISTRATIVO/A\_NAPOLI (NA)](https://haszno.com/hu/allasok/kulso/552365) – provincia di Napoli · **60**
-
-## TSMG (1)
-
-Haszno Score: **73**/100
-
-- [German Conversation Data Collection Participant](https://haszno.com/hu/allasok/kulso/477315) – Italy · **73**
 
 ## Tufin (1)
 

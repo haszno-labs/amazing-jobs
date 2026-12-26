@@ -1,36 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,400 open jobs · 1,254 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
+3,404 open jobs · 1,255 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Univention GmbH (1)
-
-Haszno Score: **74**/100
-
-- [IT Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/324218) – remote · **74**
-
-## Unlayer (1)
-
-Haszno Score: **70**/100
-
-- [Enterprise Customer Success Manager](https://haszno.com/hu/allasok/kulso/236173) – remote · **70**
-
-## Unlimit (1)
-
-Haszno Score: **73**/100
-
-- [Business Development Manager (EU)](https://haszno.com/hu/allasok/kulso/444400) – remote · **73**
-
-## UpCloud (1)
-
-Haszno Score: **70**/100
-
-- [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/321725) – remote · **70**
 
 ## Uptech Solution PTE Ltd (1)
 
@@ -301,6 +277,12 @@ Haszno Score: **71**/100
 Haszno Score: **67**/100
 
 - [Guía Turístico/a internacional](https://haszno.com/hu/allasok/kulso/518628) – remote · **67**
+
+## Vial (1)
+
+Haszno Score: **71**/100
+
+- [Manager - Strategy and Operations](https://haszno.com/hu/allasok/kulso/707113) – remote · **71**
 
 ## Viatris (2)
 
@@ -648,7 +630,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Senior Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/702362) – remote · **83** · 🆕
+- [Senior Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/702362) – remote · **83**
 - [Principal Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/292314) – remote · **76**
 - [Customer Success Manager - EMEA (Brightflag)](https://haszno.com/hu/allasok/kulso/47) – remote · **70**
 
@@ -861,10 +843,10 @@ Haszno Score: **84**/100
 
 ## Zact (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Project Manager - Software Development (Fintech)](https://haszno.com/hu/allasok/kulso/444513) – remote · **69**
-- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/170534) – remote · **69**
+- [Project Manager - Software Development (Fintech)](https://haszno.com/hu/allasok/kulso/444513) – remote · **72**
+- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/170534) – remote · **72**
 
 ## ZAVA (1)
 

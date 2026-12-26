@@ -1,14 +1,12 @@
 # Luxembourg – Luxemburg
 
-165 open jobs · 16 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+165 open jobs · 16 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/697304) – Open Assessment Technologies – Luxembourg · **73** · 🆕
-- [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/680708) – Ferrero International S.A. – Luxemburg · **76** · 🆕
-- [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/680709) – Ferrero International S.A. – Luxemburg · **76** · 🆕
 
 ## Amazon (22)
 
@@ -96,8 +94,8 @@ Haszno Score: **63**/100
 
 Haszno Score: **74**/100
 
-- [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/680709) – Luxemburg · **76** · 🆕
-- [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/680708) – Luxemburg · **76** · 🆕
+- [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/680709) – Luxemburg · **76**
+- [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/680708) – Luxemburg · **76**
 - [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/662723) – Luxemburg · **76**
 - [Packaging Ice Cream Division Manager](https://haszno.com/hu/allasok/kulso/622131) – Luxemburg · **73**
 - [Executive Assistant (12 months fixed-term contract)](https://haszno.com/hu/allasok/kulso/622036) – Luxemburg · **73**

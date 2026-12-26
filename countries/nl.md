@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-178 open jobs · 65 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+176 open jobs · 65 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -311,16 +311,14 @@ Haszno Score: **70**/100
 
 - [Stavebný pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/582571) – Holandsko · **70**
 
-## Mozilla (6)
+## Mozilla (4)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Netherlands · **77**
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **72**
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **80**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **72**
-- [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/477277) – Netherlands · **70**
-- [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/477261) – Netherlands · **70**
 
 ## NewCold (1)
 
@@ -378,9 +376,9 @@ Haszno Score: **78**/100
 
 ## ReliaQuest (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/622511) – Netherlands · **73**
+- [Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/622511) – Netherlands · **68**
 
 ## Sagius Uitzenders BV (3)
 
@@ -486,9 +484,9 @@ Haszno Score: **75**/100
 
 ## VluchtelingenWerk \| Vrijwilligers (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Begeleider gezinshereniging en verblijfsdocumenten Noordwijk](https://haszno.com/hu/allasok/kulso/622427) – Netherlands · **70**
+- [Begeleider gezinshereniging en verblijfsdocumenten Noordwijk](https://haszno.com/hu/allasok/kulso/622427) – Netherlands · **65**
 
 ## VM Recruitment s.r.o. (6)
 

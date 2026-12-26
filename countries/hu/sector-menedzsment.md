@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-546 open jobs · 340 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+547 open jobs · 340 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -645,7 +645,7 @@ Haszno Score: **70**/100
 
 - [Business unit manager](https://haszno.com/hu/allasok/kulso/284352) – Gyula · **70**
 
-## Ewor (2)
+## EWOR (2)
 
 Haszno Score: **90**/100
 
@@ -1360,10 +1360,11 @@ Haszno Score: **65**/100
 
 - [Regional Technical Manager Ruminants](https://haszno.com/hu/allasok/kulso/532398) – Hungary · **65**
 
-## MŰISZ Iskolaszövetkezet (1)
+## MŰISZ Iskolaszövetkezet (2)
 
-Haszno Score: **78**/100
+Haszno Score: **84**/100
 
+- [Project Management Intern](https://haszno.com/hu/allasok/kulso/707614) – Szigetszentmiklós · **90**
 - [Diákmunka - Project Management Intern](https://haszno.com/hu/allasok/kulso/507692) – Szigetszentmiklós · **78**
 
 ## MVM (2)

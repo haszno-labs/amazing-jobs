@@ -5641,6 +5641,12 @@ Haszno Score: **67**/100
 - [Key Account Manager – Retail/etail](https://haszno.com/hu/allasok/kulso/592114) – Galvaniho 7, Ružinov · **64**
 - [Staň sa súčasťou tímu iStores Michalovce](https://haszno.com/hu/allasok/kulso/584529) – iStores - Zemplín Michalovce, Andreja Sládkoviča, Michalovce · **69**
 
+## Westfield FC (1)
+
+Haszno Score: **73**/100
+
+- [Club Ambassador – Bratislava, Slovakia](https://haszno.com/hu/allasok/kulso/707182) – Bratislava · **73**
+
 ## WHC Slovakia s.r.o. (17)
 
 Haszno Score: **78**/100

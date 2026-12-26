@@ -1,8 +1,12 @@
 # Israel – Izrael
 
-15 open jobs · 11 companies · Haszno Score 73/100
+16 open jobs · 12 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Business Analyst - Temporary for 3 months](https://haszno.com/hu/allasok/kulso/707469) – Papaya Global – Israel · **70** · 🆕
 
 ## Akamai Technologies (4)
 
@@ -36,6 +40,12 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Technical Project Manager (Major Maintenances)](https://haszno.com/hu/allasok/kulso/594728) – Amsterdam, Netherlands; London, United Kingdom; Remote - Europe; Tel Aviv, Israel · **77**
+
+## Papaya Global (1)
+
+Haszno Score: **70**/100
+
+- [Business Analyst - Temporary for 3 months](https://haszno.com/hu/allasok/kulso/707469) – Israel · **70** · 🆕
 
 ## Productive Playhouse (1)
 

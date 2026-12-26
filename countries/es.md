@@ -1,11 +1,14 @@
 # Spain – Spanyolország
 
-246 open jobs · 114 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
+243 open jobs · 114 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Mindrift – Spain · **77** · 🆕
+- [Business Developer Senior - Marché Espagnol 🇪🇸](https://haszno.com/hu/allasok/kulso/707451) – Ad4screen – Spain · **70** · 🆕
+- [Product Designer UX/UI \| Jungle Design Industries](https://haszno.com/hu/allasok/kulso/707453) – JUNGLE 21, S.A. – Spain · **70** · 🆕
 - [ES - Coordinadores/as Locales](https://haszno.com/hu/allasok/kulso/697244) – WEP – Spain · **70** · 🆕
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/697303) – Open Assessment Technologies – Spain · **73** · 🆕
 - [Docente de Emprendimiento y Elaboración de Planes de Empresa – Aula Virtual](https://haszno.com/hu/allasok/kulso/697316) – Grupo Euroformac – Spain · **70** · 🆕
@@ -30,7 +33,6 @@
 - [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Falcon Funded – Spain · **75** · 🆕
 - [GenéricaAnalista de Esfuerzos – Estructura de Ala (Wing Stress Engineer)](https://haszno.com/hu/allasok/kulso/684559) – RDT – Spain · **73** · 🆕
 - [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/684581) – PSI CRO – Spain · **76** · 🆕
-- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/683783) – Precision Medicine Group – Spain · remote · **85** · 🆕
 
 ## 1NCE (1)
 
@@ -55,6 +57,12 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Sales Representative - ADC - Guipúzcoa](https://haszno.com/hu/allasok/kulso/492370) – Spain · **70**
+
+## Ad4screen (1)
+
+Haszno Score: **70**/100
+
+- [Business Developer Senior - Marché Espagnol 🇪🇸](https://haszno.com/hu/allasok/kulso/707451) – Spain · **70** · 🆕
 
 ## Affirm (1)
 
@@ -199,9 +207,9 @@ Haszno Score: **69**/100
 
 ## Description Ciklum (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Spain · **77**
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Spain · **72**
 
 ## Devoteam (1)
 
@@ -235,12 +243,11 @@ Haszno Score: **65**/100
 
 - [Payroll Functional Specialist](https://haszno.com/hu/allasok/kulso/517256) – Spain · **65**
 
-## Ethikos (2)
+## Ethikos (1)
 
 Haszno Score: **68**/100
 
 - [Freelance AI &amp; Workforce Transformation Partner](https://haszno.com/hu/allasok/kulso/481354) – Spain · **68**
-- [Freelance People &amp; Business Partner](https://haszno.com/hu/allasok/kulso/477309) – Spain · **68**
 
 ## EverAI (1)
 
@@ -380,18 +387,11 @@ Haszno Score: **75**/100
 - [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Spain · **77**
 - [IoT Engineer](https://haszno.com/hu/allasok/kulso/529749) – Spain · **72**
 
-## INNOVA ADVANCED CONSULTING (1)
-
-Haszno Score: **65**/100
-
-- [Project Manager ERPs – Business Central](https://haszno.com/hu/allasok/kulso/477189) – Spain · **65**
-
-## International University of La Rioja (2)
+## International University of La Rioja (1)
 
 Haszno Score: **68**/100
 
 - [Docentes para el Máster en Inteligencia de Negocio](https://haszno.com/hu/allasok/kulso/481313) – Spain · **68**
-- [Docentes para el Máster en Sostenibilidad Corporativa](https://haszno.com/hu/allasok/kulso/477185) – Spain · **68**
 
 ## IQVIA (2)
 
@@ -418,6 +418,12 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [HQ - Finance Systems Analyst](https://haszno.com/hu/allasok/kulso/609437) – Spain · **70**
+
+## JUNGLE 21, S.A. (1)
+
+Haszno Score: **70**/100
+
+- [Product Designer UX/UI \| Jungle Design Industries](https://haszno.com/hu/allasok/kulso/707453) – Spain · **70** · 🆕
 
 ## knowmad mood (6)
 
@@ -461,10 +467,11 @@ Haszno Score: **70**/100
 
 - [\#6 - NYB - Infrastructure SME](https://haszno.com/hu/allasok/kulso/647892) – Spain · **70**
 
-## Mindrift (4)
+## Mindrift (5)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Spain · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Spain · **72**
@@ -476,14 +483,12 @@ Haszno Score: **68**/100
 
 - [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582836) – Spain · **68**
 
-## Mozilla (4)
+## Mozilla (2)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602790) – Spain · **72**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529750) – Spain · **72**
-- [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/477271) – Spain · **70**
-- [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/477263) – Spain · **70**
 
 ## Nombre (1)
 
@@ -546,12 +551,6 @@ Haszno Score: **70**/100
 
 - [Freelance Transcriptionist - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/496553) – Spain · **70**
 
-## Phished (1)
-
-Haszno Score: **65**/100
-
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/477214) – Spain · **65**
-
 ## Ping Identity (1)
 
 Haszno Score: **75**/100
@@ -562,7 +561,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **85**/100
 
-- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/683783) – Spain · remote · **85** · 🆕
+- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/683783) – Spain · remote · **85**
 
 ## Productive Playhouse (3)
 

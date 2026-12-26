@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,880 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 108 new in 24 h
+11,878 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 107 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6244,7 +6244,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Bilvårdare](https://haszno.com/hu/allasok/kulso/680701) – Helsingborg · **73** · 🆕
+- [Bilvårdare](https://haszno.com/hu/allasok/kulso/680701) – Helsingborg · **73**
 
 ## Mister York AB (1)
 
@@ -6421,15 +6421,13 @@ Haszno Score: **72**/100
 
 - [Junior B2B-säljare till MOVS Benefit – förmånscyklar](https://haszno.com/hu/allasok/kulso/541472) – Stockholm · **72**
 
-## Mozilla (5)
+## Mozilla (3)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Certificate Authority Program Steward](https://haszno.com/hu/allasok/kulso/696094) – Sweden · remote · **80** · 🆕
 - [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/537340) – Sweden · remote · **78**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529757) – Sweden · **72**
-- [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/477257) – Sweden · **70**
-- [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/477256) – Sweden · **70**
 
 ## Möllstrands Trafikskola AB (2)
 

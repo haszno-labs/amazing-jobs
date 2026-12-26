@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-150 open jobs · 93 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+152 open jobs · 94 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -440,6 +440,13 @@ Haszno Score: **79**/100
 Haszno Score: **85**/100
 
 - [közterület-felügyelő](https://haszno.com/hu/allasok/kulso/659303) – Monor · **85**
+
+## MŰISZ Iskolaszövetkezet (2)
+
+Haszno Score: **90**/100
+
+- [Digitalization Intern](https://haszno.com/hu/allasok/kulso/707617) – Szigetszentmiklós · **88**
+- [Client Delivery Intern](https://haszno.com/hu/allasok/kulso/707612) – Budapest XIII. kerület · **92**
 
 ## MVM (1)
 

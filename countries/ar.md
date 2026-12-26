@@ -1,11 +1,12 @@
 # Argentina – Argentína
 
-68 open jobs · 49 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+69 open jobs · 50 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Teleperformance – Argentina · **75** · 🆕
 - [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – Sovos – San Miguel de Tucumán, Tucumán, Argentina · **73** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Mindrift – Argentina · **77** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Mindrift – Argentina · **77** · 🆕
@@ -250,12 +251,12 @@ Haszno Score: **71**/100
 
 ## Softtek (4)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
 - [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **75**
-- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **75**
-- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **75**
-- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **75**
+- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **70**
+- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **70**
+- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **70**
 
 ## Software Mind (1)
 
@@ -288,6 +289,12 @@ Haszno Score: **75**/100
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Argentina · **75**
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **75**
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **75**
+
+## Teleperformance (1)
+
+Haszno Score: **75**/100
+
+- [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Argentina · **75** · 🆕
 
 ## The Ward Law Group (1)
 
