@@ -1,14 +1,13 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-352 open jobs · 245 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+352 open jobs · 245 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [HR Supervisor](https://haszno.com/hu/allasok/kulso/696507) – GRUNDFOS – Budapest · **73** · 🆕
 - [szenior gépjármű kárügyintéző](https://haszno.com/hu/allasok/kulso/678529) – K H Biztosito Zartkoruen Mukodo Reszvenytarsasag – Budapest · **81** · 🆕
-- [HR gyakornok](https://haszno.com/hu/allasok/kulso/678602) – Uni Smart Iskolaszövetkezet – Budapest · **83** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -1454,7 +1453,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [HR gyakornok](https://haszno.com/hu/allasok/kulso/678602) – Budapest · **83** · 🆕
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/678602) – Budapest · **83**
 - [HR gyakornok cseh/szlovák nyelvtudással](https://haszno.com/hu/allasok/kulso/524153) – Budapest · **76**
 
 ## UNIQA Biztosító (1)

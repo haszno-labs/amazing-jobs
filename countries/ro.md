@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,002 open jobs · 528 companies · Haszno Score 72/100 · 🆕 36 new in 24 h
+2,002 open jobs · 528 companies · Haszno Score 72/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
 
 - [Psihologi Clinicieni](https://haszno.com/hu/allasok/kulso/683060) – ID INTELLIGENCE SRL – București · **78** · 🆕
 - [BI &amp; DWH Architect](https://haszno.com/hu/allasok/kulso/683061) – NEW BUSINESS DIMENSIONS S.R.L. – București · **76** · 🆕
@@ -41,7 +41,6 @@
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/681932) – Atos – Timișoara · **76** · 🆕
 - [Conditioner-finisor](https://haszno.com/hu/allasok/kulso/681933) – Airbus – Brașov · **70** · 🆕
 - [Operator la masini unelte semiautomate si automate - Frezor](https://haszno.com/hu/allasok/kulso/680702) – Airbus – Brașov · **70** · 🆕
-- [Reprezentant de vânzări / instalatii sanitare](https://haszno.com/hu/allasok/kulso/680710) – KAS.RO SUPPLIERS S.R.L. – Ilfov · **69** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -63,9 +62,9 @@ Haszno Score: **77**/100
 
 ## Accesa (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Talent Performance &amp; Development Manager](https://haszno.com/hu/allasok/kulso/613901) – Cluj-Napoca · **66**
+- [Talent Performance &amp; Development Manager](https://haszno.com/hu/allasok/kulso/613901) – Cluj-Napoca · **61**
 
 ## ACE RECRUIT S.R.L. (1)
 
@@ -128,14 +127,14 @@ Haszno Score: **77**/100
 
 ## ADP (11)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Payroll Specialist](https://haszno.com/hu/allasok/kulso/623134) – București · **76**
-- [RFP Coordination Manager](https://haszno.com/hu/allasok/kulso/613904) – București · **73**
+- [RFP Coordination Manager](https://haszno.com/hu/allasok/kulso/613904) – București · **68**
 - [HR Administrator (Fixed Term Contract)](https://haszno.com/hu/allasok/kulso/613903) – București · **75**
 - [Finance Transformation Project Manager](https://haszno.com/hu/allasok/kulso/613900) – București · **71**
 - [IT Support Trainee (6 months contract)](https://haszno.com/hu/allasok/kulso/613899) – București · **73**
-- [Lyric HR Implementation Consultant](https://haszno.com/hu/allasok/kulso/613847) – București · **73**
+- [Lyric HR Implementation Consultant](https://haszno.com/hu/allasok/kulso/613847) – București · **68**
 - [HRI Solution Engineer](https://haszno.com/hu/allasok/kulso/613845) – București · **71**
 - [HR Admin Specialist with German](https://haszno.com/hu/allasok/kulso/613843) – București · **73**
 - [Senior Client Account Manager](https://haszno.com/hu/allasok/kulso/613839) – București · **71**
@@ -1330,12 +1329,12 @@ Haszno Score: **73**/100
 - [Cyber Threat Intelligence Specialist](https://haszno.com/hu/allasok/kulso/613669) – București · **73**
 - [Lead QA Automation Engineer](https://haszno.com/hu/allasok/kulso/613653) – Romania · remote · **73**
 - [Senior Software Developer – GCP &amp; Data Engineering](https://haszno.com/hu/allasok/kulso/613592) – București · **75**
-- [Product Owner / Orthodontic Domain BA](https://haszno.com/hu/allasok/kulso/613581) – Romania · remote · **73**
+- [Product Owner / Orthodontic Domain BA](https://haszno.com/hu/allasok/kulso/613581) – Romania · remote · **68**
 - [Regular QA Manual Engineer](https://haszno.com/hu/allasok/kulso/613579) – București · **73**
 - [Technical Documentation Writer](https://haszno.com/hu/allasok/kulso/613578) – București · **69**
 - [Capacity Manager](https://haszno.com/hu/allasok/kulso/613497) – București · **71**
 - [AI Quality Assurance Automation Engineer](https://haszno.com/hu/allasok/kulso/613496) – București · **73**
-- [Senior Project Management Officer](https://haszno.com/hu/allasok/kulso/613495) – București · **77**
+- [Senior Project Management Officer](https://haszno.com/hu/allasok/kulso/613495) – București · **72**
 - [Senior 3D Geometry &amp; Algorithms Engineer](https://haszno.com/hu/allasok/kulso/613494) – Romania · remote · **73**
 - [SQL Server SME and L3 support](https://haszno.com/hu/allasok/kulso/613493) – Romania · remote · **75**
 - [Modernization Lead/Architect](https://haszno.com/hu/allasok/kulso/613492) – Romania · remote · **73**
@@ -1344,7 +1343,7 @@ Haszno Score: **73**/100
 - [Senior Java Developer (Cloud&amp;MongoDB)](https://haszno.com/hu/allasok/kulso/613489) – București · **75**
 - [Senior Software Development Engineer in Test](https://haszno.com/hu/allasok/kulso/613487) – Romania · remote · **71**
 - [HiL Test Engineer – ADAS (Rest Bus Simulation &amp; Vector…](https://haszno.com/hu/allasok/kulso/613486) – Romania · remote · **71**
-- [Senior Full Stack Developer - Portfolio Management System](https://haszno.com/hu/allasok/kulso/613483) – Romania · remote · **71**
+- [Senior Full Stack Developer - Portfolio Management System](https://haszno.com/hu/allasok/kulso/613483) – Romania · remote · **66**
 - [Senior Software Engineer (AI Systems Performance)](https://haszno.com/hu/allasok/kulso/613482) – Romania · remote · **71**
 - [Customer Demand Specialist - Turkish Speaker](https://haszno.com/hu/allasok/kulso/613481) – București · **71**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/613480) – București · **75**
@@ -1362,7 +1361,7 @@ Haszno Score: **73**/100
 - [AI Software Architect](https://haszno.com/hu/allasok/kulso/613271) – Romania · remote · **71**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/613270) – București · **75**
 - [Senior Release &amp; Delivery Manager](https://haszno.com/hu/allasok/kulso/613269) – București · **73**
-- [Fullstack Developer (React + Python)](https://haszno.com/hu/allasok/kulso/613268) – Romania · remote · **73**
+- [Fullstack Developer (React + Python)](https://haszno.com/hu/allasok/kulso/613268) – Romania · remote · **68**
 - [Product Designer](https://haszno.com/hu/allasok/kulso/612212) – Romania · remote · **74**
 - [Senior Summit BA (API Integration Experience)](https://haszno.com/hu/allasok/kulso/566195) – Romania · remote · **73**
 - [Senior Summit BA](https://haszno.com/hu/allasok/kulso/566194) – Romania · remote · **73**
@@ -1401,9 +1400,9 @@ Haszno Score: **73**/100
 
 ## Eaton (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Operations Excellence Manager](https://haszno.com/hu/allasok/kulso/613582) – Arad · **75**
+- [Operations Excellence Manager](https://haszno.com/hu/allasok/kulso/613582) – Arad · **70**
 - [LSD Network Scheduler](https://haszno.com/hu/allasok/kulso/566196) – Arad · **75**
 - [Sustaining Engineer](https://haszno.com/hu/allasok/kulso/565304) – Arad · **75**
 - [Data Management Specialist](https://haszno.com/hu/allasok/kulso/565303) – Arad · **71**
@@ -2405,9 +2404,9 @@ Haszno Score: **76**/100
 
 ## Kärcher (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Process Quality Engineer](https://haszno.com/hu/allasok/kulso/613383) – Curtea de Argeș · **62**
+- [Process Quality Engineer](https://haszno.com/hu/allasok/kulso/613383) – Curtea de Argeș · **57**
 
 ## KÄRCHER GLOBAL SERVICES ROMANIA S.R.L. (1)
 
@@ -2419,7 +2418,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **69**/100
 
-- [Reprezentant de vânzări / instalatii sanitare](https://haszno.com/hu/allasok/kulso/680710) – Ilfov · **69** · 🆕
+- [Reprezentant de vânzări / instalatii sanitare](https://haszno.com/hu/allasok/kulso/680710) – Ilfov · **69**
 
 ## Kaufland (5)
 
@@ -4478,10 +4477,10 @@ Haszno Score: **77**/100
 
 ## Vel Pitar (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Internal Auditor - Vel Pitar (Grupo Bimbo)](https://haszno.com/hu/allasok/kulso/612443) – București · **74**
-- [Coordonator Zonă – Food Service (Horeca) – Vel Pitar - Cluj / Sibiu](https://haszno.com/hu/allasok/kulso/610955) – Cluj-Napoca · **74**
+- [Coordonator Zonă – Food Service (Horeca) – Vel Pitar - Cluj / Sibiu](https://haszno.com/hu/allasok/kulso/610955) – Cluj-Napoca · **69**
 - [Inginer Mentenanta - Vel Pitar - Dumbravita](https://haszno.com/hu/allasok/kulso/608766) – Timișoara · **72**
 
 ## VEO (1)

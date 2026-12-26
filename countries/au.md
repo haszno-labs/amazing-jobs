@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-90 open jobs · 65 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+92 open jobs · 67 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Deloitte – Brisbane, Queensland, Australia · **76** · 🆕
 - [Business Development Representative, Australia](https://haszno.com/hu/allasok/kulso/696326) – GitLab – Australia · remote · **83** · 🆕
 - [Territory Manager (Bundaberg)](https://haszno.com/hu/allasok/kulso/696340) – Halter – Australia · remote · **76** · 🆕
 - [Territory Manager (Charleville)](https://haszno.com/hu/allasok/kulso/696341) – Halter – Australia · remote · **76** · 🆕
@@ -16,7 +17,6 @@
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – BJAK – Australia · remote · **76** · 🆕
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – BJAK – Australia · remote · **76** · 🆕
 - [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Parexel – Australia · **80** · 🆕
-- [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Harris – Australia · **77** · 🆕
 
 ## Actian (1)
 
@@ -147,6 +147,12 @@ Haszno Score: **72**/100
 - [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **74**
 - [Native Australian English Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/489122) – Australia · **70**
 
+## Deloitte (1)
+
+Haszno Score: **76**/100
+
+- [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Brisbane, Queensland, Australia · **76** · 🆕
+
 ## Dropbox (1)
 
 Haszno Score: **80**/100
@@ -216,7 +222,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Australia · **77** · 🆕
+- [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Australia · **77**
 - [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Australia · **77**
 
 ## Humanforce (1)
@@ -401,6 +407,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [IT Operations Analyst](https://haszno.com/hu/allasok/kulso/476838) – Australia · remote · **73**
+
+## Vivanti Consulting (1)
+
+Haszno Score: **71**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/698121) – Canberra, Australian Capital Territory, Australia · **71**
 
 ## Welo Global (1)
 

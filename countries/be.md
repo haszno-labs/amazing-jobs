@@ -123,7 +123,7 @@ Haszno Score: **70**/100
 
 ## Elia Group (16)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Belgia · **76** · 🆕
 - [Demand &amp; Configuration Expert](https://haszno.com/hu/allasok/kulso/683095) – Belgia · **76**
@@ -132,7 +132,7 @@ Haszno Score: **74**/100
 - [Product Owner for Engineering Solutions](https://haszno.com/hu/allasok/kulso/622037) – Belgia · **69**
 - [Expert GIS / AIS](https://haszno.com/hu/allasok/kulso/618093) – Belgia · **73**
 - [Technician](https://haszno.com/hu/allasok/kulso/617393) – Belgia · **69**
-- [Strategic Buyer Electrical Equipment](https://haszno.com/hu/allasok/kulso/611150) – Belgia · **74**
+- [Strategic Buyer Electrical Equipment](https://haszno.com/hu/allasok/kulso/611150) – Belgia · **69**
 - [Real-Time Power System Engineer (shift 24/7)](https://haszno.com/hu/allasok/kulso/611044) – Belgia · **78**
 - [Asset Financial Management Employee](https://haszno.com/hu/allasok/kulso/557465) – Belgia · **74**
 - [Stage - Business Intern, Standards &amp; Methods](https://haszno.com/hu/allasok/kulso/554906) – Belgia · **74**

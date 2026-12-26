@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,601 open jobs · 1,031 companies · Haszno Score 74/100 · 🆕 134 new in 24 h
+2,601 open jobs · 1,031 companies · Haszno Score 74/100 · 🆕 126 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (134)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (126)
 
 - [Lead Development Representative - German Speaker](https://haszno.com/hu/allasok/kulso/697328) – ELEVATE – Germany · **75** · 🆕
 - [Marketing Manager (m/w/d) – Performance Marketing, E-Commerce &amp; Content](https://haszno.com/hu/allasok/kulso/697388) – JayKay GmbH – Germany · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Social Media Manager (Mensch)](https://haszno.com/hu/allasok/kulso/689018) – wppmedia – Cologne · **76** · 🆕
 - [Account Executive, Commercial - Public Accounts](https://haszno.com/hu/allasok/kulso/689020) – Veeam Software – Remote, Remote · **76** · 🆕
 - [Enterprise Systems Principal](https://haszno.com/hu/allasok/kulso/689027) – The Exploration Company – Munich · **82** · 🆕
-- … 94 more, marked 🆕 in the company list (all parts)
+- … 86 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -1189,8 +1189,8 @@ Haszno Score: **63**/100
 
 Haszno Score: **73**/100
 
-- [Compliance &amp; Regulatory Coordinator (w/m/d)](https://haszno.com/hu/allasok/kulso/679817) – Berlin · **74** · 🆕
-- [Praktikant/in (w/m/d) – Investment Controlling Team](https://haszno.com/hu/allasok/kulso/679816) – Berlin · **72** · 🆕
+- [Compliance &amp; Regulatory Coordinator (w/m/d)](https://haszno.com/hu/allasok/kulso/679817) – Berlin · **74**
+- [Praktikant/in (w/m/d) – Investment Controlling Team](https://haszno.com/hu/allasok/kulso/679816) – Berlin · **72**
 
 ## Career Factory (1)
 
@@ -2547,7 +2547,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Senior Projektentwickler (m/w/d) – Aufbau Großprojekte Agri-PV](https://haszno.com/hu/allasok/kulso/680158) – Germany · **78** · 🆕
+- [Senior Projektentwickler (m/w/d) – Aufbau Großprojekte Agri-PV](https://haszno.com/hu/allasok/kulso/680158) – Germany · **78**
 
 ## Feng Tao (1)
 
@@ -3127,7 +3127,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Account Executive Deutschland (d/w/m)](https://haszno.com/hu/allasok/kulso/680121) – Germany · **81** · 🆕
+- [Account Executive Deutschland (d/w/m)](https://haszno.com/hu/allasok/kulso/680121) – Germany · **81**
 
 ## hellofresh (11)
 
@@ -5991,7 +5991,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [Account Executive - Mid Market - Germany](https://haszno.com/hu/allasok/kulso/680173) – Germany · **77** · 🆕
+- [Account Executive - Mid Market - Germany](https://haszno.com/hu/allasok/kulso/680173) – Germany · **77**
 
 ## Salonkee (5)
 
@@ -6247,9 +6247,9 @@ Haszno Score: **63**/100
 
 Haszno Score: **82**/100
 
-- [Sales Manager (m/w/d) 100 % Remote](https://haszno.com/hu/allasok/kulso/680150) – Germany · **85** · 🆕
-- [100% Homeoffice - Tele Sales Manager\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/680148) – Germany · **85** · 🆕
-- [Remote Sales Manager B2B (m/w/d) \| 100% Homeoffice](https://haszno.com/hu/allasok/kulso/680144) – Germany · **85** · 🆕
+- [Sales Manager (m/w/d) 100 % Remote](https://haszno.com/hu/allasok/kulso/680150) – Germany · **85**
+- [100% Homeoffice - Tele Sales Manager\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/680148) – Germany · **85**
+- [Remote Sales Manager B2B (m/w/d) \| 100% Homeoffice](https://haszno.com/hu/allasok/kulso/680144) – Germany · **85**
 - [Tele Sales Manager B2B (m/w/d) \| 100 % Remote](https://haszno.com/hu/allasok/kulso/643354) – Germany · **85**
 - [Sales Consultant (m/w/d) 100 % Remote](https://haszno.com/hu/allasok/kulso/643352) – Germany · **85**
 - [100% Homeoffice - Tele Sales Manager\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/513353) – Germany · **78**
@@ -6543,7 +6543,7 @@ Haszno Score: **71**/100
 - [Werkstudent Operations Support IPAI SPACES (m/w/d)](https://haszno.com/hu/allasok/kulso/614079) – Germania · **69**
 - [Objektleiter Technisches und Infrastrukturelles Facility…](https://haszno.com/hu/allasok/kulso/612332) – Germania · **74**
 - [Cyber Security Experte (m/w/d)](https://haszno.com/hu/allasok/kulso/612222) – Germania · **74**
-- [Operations Manager Rosenberg Quartier (m/w/d)](https://haszno.com/hu/allasok/kulso/612221) – Germania · **74**
+- [Operations Manager Rosenberg Quartier (m/w/d)](https://haszno.com/hu/allasok/kulso/612221) – Germania · **69**
 - [Manager Mietverträge und Mieterkommunikation (m/w/d) -…](https://haszno.com/hu/allasok/kulso/612220) – Germania · **74**
 - [Spezialist kaufmännisches Facility Management - Vertrags- &amp;…](https://haszno.com/hu/allasok/kulso/612219) – Germania · **74**
 - [Event Manager IPAI - Conference Spaces &amp; Guest Experience…](https://haszno.com/hu/allasok/kulso/556817) – Germania · **72**

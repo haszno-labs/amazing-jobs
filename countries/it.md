@@ -405,7 +405,7 @@ Haszno Score: **72**/100
 - [Impiegato di magazzino (M/F)](https://haszno.com/hu/allasok/kulso/616116) – provincia di Brescia · **74**
 - [Meccanico/a Mezzi Pesanti](https://haszno.com/hu/allasok/kulso/616108) – provincia di Pordenone · **72**
 - [Operatore addetto pala meccanica](https://haszno.com/hu/allasok/kulso/616008) – provincia di Teramo · **74**
-- [OPERAI CON SELEZIONE LIVELLO F1](https://haszno.com/hu/allasok/kulso/614287) – provincia di Venezia · **62**
+- [OPERAI CON SELEZIONE LIVELLO F1](https://haszno.com/hu/allasok/kulso/614287) – provincia di Venezia · **57**
 - [Disegnatore Progettista Meccanico](https://haszno.com/hu/allasok/kulso/614286) – provincia di Biella · **74**
 - [Addetto/a caffetteria e banco](https://haszno.com/hu/allasok/kulso/614285) – provincia di Udine · **72**
 - [Addetta Vendite - L68](https://haszno.com/hu/allasok/kulso/614284) – provincia di Udine · **72**
@@ -2911,9 +2911,9 @@ Haszno Score: **69**/100
 
 ## Gi Group SpA Filiale di Ancona (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [ADDETTO\\A BANCO GASTRONOMIA](https://haszno.com/hu/allasok/kulso/614006) – provincia di Ancona · **61**
+- [ADDETTO\\A BANCO GASTRONOMIA](https://haszno.com/hu/allasok/kulso/614006) – provincia di Ancona · **56**
 
 ## Gi Group SpA Filiale di Atessa (1)
 
@@ -4907,10 +4907,10 @@ Haszno Score: **67**/100
 
 ## Manpower GENOVA Sanvincenzo (HUB) (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Tirocinio addetto vendita supermercato](https://haszno.com/hu/allasok/kulso/618654) – provincia di Genova · **70**
-- [Magazziniere](https://haszno.com/hu/allasok/kulso/611099) – provincia di Genova · **68**
+- [Magazziniere](https://haszno.com/hu/allasok/kulso/611099) – provincia di Genova · **63**
 - [Magazziniere junior](https://haszno.com/hu/allasok/kulso/555284) – provincia di Genova · **66**
 
 ## Manpower GROSSETO Ferrucci (2)
@@ -4985,11 +4985,11 @@ Haszno Score: **71**/100
 
 ## Manpower MANTOVA (HUB) (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [AUTISTA patente C e CQC](https://haszno.com/hu/allasok/kulso/638774) – provincia di Mantova · **72**
 - [Addetto/a al confezionamento alimentare part-time](https://haszno.com/hu/allasok/kulso/638772) – provincia di Mantova · **72**
-- [ADDETTI ALL'ASSEMBLAGGIO MECCANICO](https://haszno.com/hu/allasok/kulso/614030) – provincia di Mantova · **60**
+- [ADDETTI ALL'ASSEMBLAGGIO MECCANICO](https://haszno.com/hu/allasok/kulso/614030) – provincia di Mantova · **55**
 
 ## Manpower MERATE Prinetti (4)
 
@@ -5102,7 +5102,7 @@ Haszno Score: **63**/100
 - [MAGAZZINIERE/A](https://haszno.com/hu/allasok/kulso/612461) – provincia di Vicenza · **62**
 - [SALDATORE](https://haszno.com/hu/allasok/kulso/612080) – provincia di Vicenza · **72**
 - [AUTISTA PATENTE CQC](https://haszno.com/hu/allasok/kulso/611835) – provincia di Vicenza · **62**
-- [ADDETTA/O CABLAGGIO QUADRI ELETTRICI](https://haszno.com/hu/allasok/kulso/611224) – provincia di Vicenza · **62**
+- [ADDETTA/O CABLAGGIO QUADRI ELETTRICI](https://haszno.com/hu/allasok/kulso/611224) – provincia di Vicenza · **57**
 - [UFFICIO TECNICO ELETTRICO](https://haszno.com/hu/allasok/kulso/611222) – provincia di Vicenza · **62**
 - [TECNICO COMMERCIALE](https://haszno.com/hu/allasok/kulso/611182) – provincia di Vicenza · **64**
 
@@ -5279,9 +5279,9 @@ Haszno Score: **68**/100
 
 ## Manpower PINEROLO Engeneering (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [ADDETTI/E MONTAGGIO](https://haszno.com/hu/allasok/kulso/612560) – provincia di Torino · **57**
+- [ADDETTI/E MONTAGGIO](https://haszno.com/hu/allasok/kulso/612560) – provincia di Torino · **52**
 
 ## Manpower PISTOIA GALVANI (1)
 

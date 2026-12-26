@@ -1,8 +1,12 @@
 # Estonia – Észtország
 
-1,133 open jobs · 378 companies · Haszno Score 56/100
+1,134 open jobs · 379 companies · Haszno Score 56/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Руководитель по персоналу (HR Manager) — на период декретного отпуска](https://haszno.com/hu/allasok/kulso/697576) – Ippon Group OÜ – Estonia · **51** · 🆕
 
 ## 1OFFICE OÜ (1)
 
@@ -928,6 +932,12 @@ Haszno Score: **49**/100
 Haszno Score: **62**/100
 
 - [Klienditeeninduse konsultant](https://haszno.com/hu/allasok/kulso/612809) – Estonia · **62**
+
+## Ippon Group OÜ (1)
+
+Haszno Score: **51**/100
+
+- [Руководитель по персоналу (HR Manager) — на период декретного отпуска](https://haszno.com/hu/allasok/kulso/697576) – Estonia · **51** · 🆕
 
 ## Iron Baltic OÜ (3)
 
@@ -2032,7 +2042,7 @@ Haszno Score: **56**/100
 - [Maakler SEB Marketsi osakonda \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/612254) – Estonia · **56**
 - [Lead Site Reliability Engineer (Middleware) \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611861) – Estonia · **56**
 - [IT Security Engineer (Privileged Access Management) \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611200) – Estonia · **56**
-- [Senior Project Manager at Portfolio Governance Office, Project Management team \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611199) – Estonia · **56**
+- [Senior Project Manager at Portfolio Governance Office, Project Management team \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611199) – Estonia · **51**
 - [Business Developer in Digital Channels Tribe \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611040) – Estonia · **56**
 - [IT Service Continuity &amp; Disaster Recovery Manager \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/592459) – Estonia · **56**
 - [Enterprise Architect in Product Development &amp; Technology \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/592260) – Estonia · **56**

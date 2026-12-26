@@ -541,9 +541,9 @@ Haszno Score: **76**/100
 
 ## Predor Systems Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Support technikus - Front desk](https://haszno.com/hu/allasok/kulso/532431) – Budapest · **81**
+- [Support technikus - Front desk](https://haszno.com/hu/allasok/kulso/532431) – Budapest · **79**
 
 ## Prodiák Iskolaszövetkezet (2)
 

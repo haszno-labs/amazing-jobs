@@ -1,8 +1,12 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-355 open jobs · 218 companies · Haszno Score 71/100
+356 open jobs · 219 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Donáškar jedál](https://haszno.com/hu/allasok/kulso/697580) – Dejt s. r. o. – Duklianska 1, Spišská Nová Ves · **70** · 🆕
 
 ## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
 
@@ -325,6 +329,12 @@ Haszno Score: **67**/100
 
 - [Brigádnik/čka Sereď OC Kaufland](https://haszno.com/hu/allasok/kulso/566456) – Sereď · **63**
 - [Brigáda v logistickom centre](https://haszno.com/hu/allasok/kulso/566011) – Dunajská Streda · **70**
+
+## Dejt s. r. o. (1)
+
+Haszno Score: **70**/100
+
+- [Donáškar jedál](https://haszno.com/hu/allasok/kulso/697580) – Duklianska 1, Spišská Nová Ves · **70** · 🆕
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 

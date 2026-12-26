@@ -1,15 +1,14 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-461 open jobs · 267 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+461 open jobs · 267 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Business Development Consultant](https://haszno.com/hu/allasok/kulso/687638) – Trenkwalder – Hungary · **69** · 🆕
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/687565) – Shell Hungary Kereskedelmi Zrt. – Hungary · **77** · 🆕
 - [Részmunkaidős eladó Corvin Plaza Worldbox (f/m)](https://haszno.com/hu/allasok/kulso/678577) – Modivo Hungary Kft. – Budapest · **83** · 🆕
-- [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Aprocikk Kft. – Pécs · **78** · 🆕
 
 ## ABB (1)
 
@@ -62,11 +61,11 @@ Haszno Score: **78**/100
 
 ## ALDI (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Bolti eladó (Kiskunhalas)](https://haszno.com/hu/allasok/kulso/635319) – Kiskunhalas · **84**
 - [Bolti eladó (Szentes)](https://haszno.com/hu/allasok/kulso/635317) – Szentes · **84**
-- [Bolti eladó (Budapest)](https://haszno.com/hu/allasok/kulso/592757) – Budapest · **84**
+- [Bolti eladó (Budapest)](https://haszno.com/hu/allasok/kulso/592757) – Budapest · **79**
 - [Bolti eladó (Pápa)](https://haszno.com/hu/allasok/kulso/497706) – Pápa · **77**
 
 ## Alfa Laval (1)
@@ -79,7 +78,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Pécs · **78** · 🆕
+- [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Pécs · **78**
 
 ## Aranyablak Kft. (2)
 
@@ -607,9 +606,9 @@ Haszno Score: **70**/100
 
 ## Formel D Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/524134) – Budapest · **78**
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/524134) – Budapest · **76**
 
 ## Fress Market Kft. (1)
 
@@ -1202,9 +1201,9 @@ Haszno Score: **72**/100
 
 ## Pandora Ekszer Magyarország Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Üzletvezető](https://haszno.com/hu/allasok/kulso/171012) – Eger · **70**
+- [Üzletvezető](https://haszno.com/hu/allasok/kulso/171012) – Eger · **66**
 
 ## Pannonjob Kft. (1)
 
@@ -1320,9 +1319,9 @@ Haszno Score: **71**/100
 
 ## Predor Systems Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Sales representative](https://haszno.com/hu/allasok/kulso/524135) – Budapest · **81**
+- [Sales representative](https://haszno.com/hu/allasok/kulso/524135) – Budapest · **79**
 
 ## Premium Mentor Kft. (1)
 
@@ -1458,10 +1457,10 @@ Haszno Score: **88**/100
 
 ## Sandoz Hungária (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Medical Sales Representative (Bp. VI.,VII., VIII.,X.,XIII.)](https://haszno.com/hu/allasok/kulso/654662) – Budapest · **80**
-- [Key Account Manager (Oncology)](https://haszno.com/hu/allasok/kulso/611985) – Budapest · **78**
+- [Key Account Manager (Oncology)](https://haszno.com/hu/allasok/kulso/611985) – Budapest · **73**
 
 ## Sanofi (2)
 
@@ -1540,9 +1539,9 @@ Haszno Score: **78**/100
 
 ## SOLARKIT (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/611984) – Budapest · **78**
+- [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/611984) – Budapest · **73**
 
 ## Spar Magyarország Kft. (1)
 
@@ -1744,9 +1743,9 @@ Haszno Score: **93**/100
 
 ## Vorosvar Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Boltvezető](https://haszno.com/hu/allasok/kulso/524133) – Hungary · **70**
+- [Boltvezető](https://haszno.com/hu/allasok/kulso/524133) – Hungary · **68**
 
 ## VÖRÖSKŐ Kft. (3)
 

@@ -1,12 +1,8 @@
 # Taiwan – Tajvan
 
-11 open jobs · 8 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+11 open jobs · 8 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Senior Assembly and Packaging Process Engineer](https://haszno.com/hu/allasok/kulso/680137) – Lyte – Taiwan · **70** · 🆕
 
 ## BJAK (2)
 
@@ -37,7 +33,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **70**/100
 
-- [Senior Assembly and Packaging Process Engineer](https://haszno.com/hu/allasok/kulso/680137) – Taiwan · **70** · 🆕
+- [Senior Assembly and Packaging Process Engineer](https://haszno.com/hu/allasok/kulso/680137) – Taiwan · **70**
 
 ## Molex (2)
 

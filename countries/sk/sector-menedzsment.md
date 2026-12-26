@@ -1,14 +1,13 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,051 open jobs · 531 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+1,051 open jobs · 531 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – SHP SK s.r.o., odštěpný závod – Galvaniho 16615/15b, Ružinov · **79** · 🆕
 - [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/685265) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
-- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Grow2FIT – Slovakia · remote · **72** · 🆕
 
 ## 3 Energy SK, s.r.o. (2)
 
@@ -1345,7 +1344,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **72**/100
 
-- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **72** · 🆕
+- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **72**
 
 ## GUMEX SK, spol. s r.o. (1)
 

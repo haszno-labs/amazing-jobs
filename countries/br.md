@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-341 open jobs · 211 companies · Haszno Score 71/100 · 🆕 26 new in 24 h
+341 open jobs · 211 companies · Haszno Score 71/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [Engenheiro de IA III](https://haszno.com/hu/allasok/kulso/697380) – Neoway – Brazil · **73** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Mindrift – Brazil · **77** · 🆕
@@ -31,7 +31,6 @@
 - [CAS \| Engenharia de Software SR (Afirmativa para Pessoa com Deficiência)](https://haszno.com/hu/allasok/kulso/680060) – Sicredi – Brazil · **73** · 🆕
 - [Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiên](https://haszno.com/hu/allasok/kulso/680062) – Grupo Boticário – Brazil · **77** · 🆕
 - [Analista de Suporte Field Service Junior](https://haszno.com/hu/allasok/kulso/680093) – Grupo Tellescom – Brazil · **70** · 🆕
-- [13070413 - PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)](https://haszno.com/hu/allasok/kulso/680132) – Quality Digital – Brazil · **65** · 🆕
 
 ## +A Educação (1)
 
@@ -1086,7 +1085,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **63**/100
 
-- [13070413 - PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)](https://haszno.com/hu/allasok/kulso/680132) – Brazil · **65** · 🆕
+- [13070413 - PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)](https://haszno.com/hu/allasok/kulso/680132) – Brazil · **65**
 - [ANALISTA DE QUALIDADE DE SOFTWARE (QA) SÊNIOR](https://haszno.com/hu/allasok/kulso/666348) – Brazil · **65**
 - [PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)](https://haszno.com/hu/allasok/kulso/509224) – Brazil · **58**
 

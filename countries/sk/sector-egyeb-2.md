@@ -1,10 +1,48 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,500 open jobs · 2,084 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+4,505 open jobs · 2,086 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
+
+## Mesto Liptovský Mikuláš (1)
+
+Haszno Score: **65**/100
+
+- [Vedúci/ vedúca oddelenia životného prostredia a poľnohospodárstva](https://haszno.com/hu/allasok/kulso/594884) – Liptovský Mikuláš · **65**
+
+## Mesto Nitra (2)
+
+Haszno Score: **68**/100
+
+- [Vedúci Útvaru komunikácie a propagácie Mesto Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/579386) – Štefánikova trieda, Nitra · **67**
+- [Riaditeľ/riaditeľka Kreatívneho centra Nitra, Mesto Nitra](https://haszno.com/hu/allasok/kulso/575174) – Nitra · **69**
+
+## Mesto Partizánske (2)
+
+Haszno Score: **63**/100
+
+- [opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/596026) – Družstevná 833, Partizánske · **61**
+- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/578332) – Mestský úrad Partizánske, Námestie Slovenského národného povstania, Partizánske · **65**
+
+## Mesto Poprad (1)
+
+Haszno Score: **65**/100
+
+- [Vedúca/vedúci odd. vnútornej správy](https://haszno.com/hu/allasok/kulso/581877) – Nábrežie Jána Pavla II, Poprad · **65**
+
+## Mesto Trenčianske Teplice (1)
+
+Haszno Score: **58**/100
+
+- [Hlavný/á kuchár/ka v školskej jedálni pri materskej škole - zastupovanie počas materskej dovolenky](https://haszno.com/hu/allasok/kulso/592666) – Trenčianske Teplice · **58**
+
+## MESTO ZVOLEN (1)
+
+Haszno Score: **69**/100
+
+- [Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/592233) – Zvolen · **69**
 
 ## Mestská časť Bratislava - Karlova Ves (1)
 
@@ -4816,6 +4854,12 @@ Haszno Score: **74**/100
 Haszno Score: **70**/100
 
 - [Údržbár, obsluha strojů](https://haszno.com/hu/allasok/kulso/548255) – Krajné · **70**
+
+## The Dots s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Nul Nul hľadá čašníka - čašníčku](https://haszno.com/hu/allasok/kulso/697579) – Borská 1, Karlova Ves · **71** · 🆕
 
 ## The ONE, s. r. o. (1)
 

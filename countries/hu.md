@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-4,480 open jobs · 1,825 companies · Haszno Score 77/100 · 🆕 77 new in 24 h
+4,486 open jobs · 1,826 companies · Haszno Score 77/100 · 🆕 61 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -11,18 +11,18 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,527 | 27 |
-| [Debrecen](hu/city-debrecen.md) | 114 | 2 |
-| [Székesfehérvár](hu/city-szekesfehervar.md) | 80 | 4 |
+| [Budapest](hu/city-budapest.md) | 1,532 | 23 |
+| [Debrecen](hu/city-debrecen.md) | 115 | 2 |
+| [Székesfehérvár](hu/city-szekesfehervar.md) | 80 | 3 |
 | [Miskolc](hu/city-miskolc.md) | 71 | 1 |
-| [Győr](hu/city-gyor.md) | 68 | 1 |
-| [Kecskemét](hu/city-kecskemet.md) | 57 | 3 |
+| [Győr](hu/city-gyor.md) | 68 |  |
+| [Kecskemét](hu/city-kecskemet.md) | 57 | 1 |
 | [Budaörs](hu/city-budaors.md) | 50 | 1 |
 | [Szeged](hu/city-szeged.md) | 48 | 1 |
-| [Pécs](hu/city-pecs.md) | 43 | 1 |
+| [Pécs](hu/city-pecs.md) | 43 |  |
 | [Veszprém](hu/city-veszprem.md) | 38 |  |
 | [Nyíregyháza](hu/city-nyiregyhaza.md) | 35 |  |
-| [Zalaegerszeg](hu/city-zalaegerszeg.md) | 34 | 1 |
+| [Zalaegerszeg](hu/city-zalaegerszeg.md) | 34 |  |
 | [Vecsés](hu/city-vecses.md) | 27 |  |
 | [Hatvan](hu/city-hatvan.md) | 26 |  |
 | [Szolnok](hu/city-szolnok.md) | 25 | 1 |
@@ -30,7 +30,7 @@
 | [Törökbálint](hu/city-torokbalint.md) | 24 |  |
 | [Tatabánya](hu/city-tatabanya.md) | 22 |  |
 | [Maklár](hu/city-maklar.md) | 20 |  |
-| [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 20 | 1 |
+| [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 20 |  |
 | [Békéscsaba](hu/city-bekescsaba.md) | 19 |  |
 | [Kaposvár](hu/city-kaposvar.md) | 19 |  |
 | [Oroszlány](hu/city-oroszlany.md) | 18 |  |
@@ -39,38 +39,40 @@
 | [Budapest XIII.](hu/city-budapest-xiii.md) | 16 |  |
 | [Komárom](hu/city-komarom.md) | 16 |  |
 | [Érd](hu/city-erd.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 1,025 | 11 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 965 | 20 |
+| [Other places – Többi település](hu/city-other.md) | 1,025 | 10 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 965 | 16 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 580 | 16 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 546 | 13 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 461 | 4 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 387 | 1 |
-| [IT](hu/sector-it.md) | 374 | 3 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 374 | 6 |
-| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 352 | 3 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 308 | 11 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 299 | 9 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 222 | 3 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 580 | 15 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 548 | 11 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 461 | 3 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 388 | 2 |
+| [IT](hu/sector-it.md) | 374 | 2 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 374 | 4 |
+| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 352 | 2 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 308 | 5 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 299 | 8 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 222 | 2 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 196 | 11 |
 | [Marketing](hu/sector-marketing.md) | 176 |  |
-| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 166 | 1 |
+| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 166 |  |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 165 | 4 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 142 | 3 |
-| [Education – Oktatás](hu/sector-oktatas.md) | 83 | 3 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 143 | 4 |
+| [Education – Oktatás](hu/sector-oktatas.md) | 83 | 1 |
 | [Legal – Jog](hu/sector-jog.md) | 66 |  |
-| [AI – MI](hu/sector-ai.md) | 47 |  |
-| [Cleaning – Takarítás](hu/sector-takaritas.md) | 47 | 1 |
-| [Translation – Fordítás](hu/sector-forditas.md) | 37 |  |
+| [AI – MI](hu/sector-ai.md) | 48 |  |
+| [Cleaning – Takarítás](hu/sector-takaritas.md) | 47 |  |
+| [Translation – Fordítás](hu/sector-forditas.md) | 38 | 1 |
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 26 | 1 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (77)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (61)
 
+- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Schaeffler – Debrecen · **78** · 🆕
+- [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Thermo Fisher Scientific – Budapest · **82** · 🆕
 - [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – ASSA ABLOY Group – Székesfehérvár · **78** · 🆕
 - [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Thermo Fisher Scientific – Hungary · **72** · 🆕
 - [Lease Administration Analyst](https://haszno.com/hu/allasok/kulso/696532) – Cushman Wakefield Kft. – Budapest · **82** · 🆕
@@ -109,6 +111,4 @@
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/687565) – Shell Hungary Kereskedelmi Zrt. – Hungary · **77** · 🆕
 - [Gépészmérnök](https://haszno.com/hu/allasok/kulso/687627) – Rozmaring Szalo Hutes és Klimatechnikai Kft. – Hungary · **70** · 🆕
 - [Business Consultant](https://haszno.com/hu/allasok/kulso/687612) – Quickborn Consulting Hungary Kft. – Hungary · **75** · 🆕
-- [Gépi forgácsoló(esztergályos területre)](https://haszno.com/hu/allasok/kulso/687683) – Boss Hungaria Kft. – Sarospatak · **83** · 🆕
-- [AWI hegesztőt keresünk](https://haszno.com/hu/allasok/kulso/687646) – Faddikorr Tartalygyarto Femfelszoro és Gepgyarto Javito Kft. – Kunfeherto · **78** · 🆕
-- … 37 more, marked 🆕 in [the company list](hu/companies.md)
+- … 21 more, marked 🆕 in [the company list](hu/companies.md)

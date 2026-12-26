@@ -1,13 +1,18 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,500 open jobs · 2,084 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+4,505 open jobs · 2,086 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Kuchár, pomocný kuchár](https://haszno.com/hu/allasok/kulso/697581) – Dejt s. r. o. – Duklianska 1, Spišská Nová Ves · **74** · 🆕
+- [Donáškar jedál](https://haszno.com/hu/allasok/kulso/697580) – Dejt s. r. o. – Duklianska 1, Spišská Nová Ves · **70** · 🆕
+- [Nul Nul hľadá čašníka - čašníčku](https://haszno.com/hu/allasok/kulso/697579) – The Dots s. r. o. – Borská 1, Karlova Ves · **71** · 🆕
+- [Zvárač CO2/TIG (m/ž)](https://haszno.com/hu/allasok/kulso/697578) – ANDRITZ Slovakia s.r.o. – Humenné · **84** · 🆕
+- [Zvárač CO2/TIG (m/ž) - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/697577) – ANDRITZ Slovakia s.r.o. – Spišská Nová Ves · **84** · 🆕
 - [Naštartuj kariéru pri moderných strojoch\: Junior mechanik/čka v Kechneci.](https://haszno.com/hu/allasok/kulso/694342) – INDEX NOSLUŠ s.r.o. – Kechnec · **82** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO](https://haszno.com/hu/allasok/kulso/683024) – SilBi COMPANY s.r.o. – Slovakia · remote · **82** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – SRBI A UKRAJINCI](https://haszno.com/hu/allasok/kulso/683023) – SilBi COMPANY s.r.o. – Slovakia · remote · **84** · 🆕
@@ -672,10 +677,12 @@ Haszno Score: **66**/100
 
 - [Predajca do vzorkovne a obsluha zákazníkov](https://haszno.com/hu/allasok/kulso/582392) – Horný dvor, Bernolákovo · **66**
 
-## ANDRITZ Slovakia s.r.o. (6)
+## ANDRITZ Slovakia s.r.o. (8)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Zvárač CO2/TIG (m/ž)](https://haszno.com/hu/allasok/kulso/697578) – Humenné · **84** · 🆕
+- [Zvárač CO2/TIG (m/ž) - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/697577) – Spišská Nová Ves · **84** · 🆕
 - [Hľadáme skúsenú šičku/šiča do stabilnej spoločnosti s dlhoročnou tradíciou](https://haszno.com/hu/allasok/kulso/588205) – Géňa, Levice · **79**
 - [Poďte si k nám privyrobiť pred Vianocami ako šič/šička.](https://haszno.com/hu/allasok/kulso/585060) – Švédska 1, Géňa, Levice · **77**
 - [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/582211) – Humenné · **79**
@@ -3049,6 +3056,13 @@ Haszno Score: **64**/100
 - [Predavač/ka Považská Bystrica Family Center](https://haszno.com/hu/allasok/kulso/557847) – Považská Bystrica · **62**
 - [Predavač/ka Senec X-PARK](https://haszno.com/hu/allasok/kulso/557843) – Senec · **62**
 - [Predavač/ka Sereď OC Kaufland](https://haszno.com/hu/allasok/kulso/557767) – Sereď · **67**
+
+## Dejt s. r. o. (2)
+
+Haszno Score: **72**/100
+
+- [Kuchár, pomocný kuchár](https://haszno.com/hu/allasok/kulso/697581) – Duklianska 1, Spišská Nová Ves · **74** · 🆕
+- [Donáškar jedál](https://haszno.com/hu/allasok/kulso/697580) – Duklianska 1, Spišská Nová Ves · **70** · 🆕
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (8)
 
@@ -8325,41 +8339,3 @@ Haszno Score: **63**/100
 Haszno Score: **67**/100
 
 - [vedúci/vedúca oddelenia sociálnych vecí](https://haszno.com/hu/allasok/kulso/579434) – Hlavná 50/16, Dunajská Streda · **67**
-
-## Mesto Liptovský Mikuláš (1)
-
-Haszno Score: **65**/100
-
-- [Vedúci/ vedúca oddelenia životného prostredia a poľnohospodárstva](https://haszno.com/hu/allasok/kulso/594884) – Liptovský Mikuláš · **65**
-
-## Mesto Nitra (2)
-
-Haszno Score: **68**/100
-
-- [Vedúci Útvaru komunikácie a propagácie Mesto Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/579386) – Štefánikova trieda, Nitra · **67**
-- [Riaditeľ/riaditeľka Kreatívneho centra Nitra, Mesto Nitra](https://haszno.com/hu/allasok/kulso/575174) – Nitra · **69**
-
-## Mesto Partizánske (2)
-
-Haszno Score: **63**/100
-
-- [opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/596026) – Družstevná 833, Partizánske · **61**
-- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/578332) – Mestský úrad Partizánske, Námestie Slovenského národného povstania, Partizánske · **65**
-
-## Mesto Poprad (1)
-
-Haszno Score: **65**/100
-
-- [Vedúca/vedúci odd. vnútornej správy](https://haszno.com/hu/allasok/kulso/581877) – Nábrežie Jána Pavla II, Poprad · **65**
-
-## Mesto Trenčianske Teplice (1)
-
-Haszno Score: **58**/100
-
-- [Hlavný/á kuchár/ka v školskej jedálni pri materskej škole - zastupovanie počas materskej dovolenky](https://haszno.com/hu/allasok/kulso/592666) – Trenčianske Teplice · **58**
-
-## MESTO ZVOLEN (1)
-
-Haszno Score: **69**/100
-
-- [Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/592233) – Zvolen · **69**

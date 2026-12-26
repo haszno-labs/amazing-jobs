@@ -46,8 +46,8 @@ Haszno Score: **94**/100
 
 ## Veolia Water Hungary Kft. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/574701) – Oroszlány, Bláthy Ottó u. 4, Magyarország · **83**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/218909) – Oroszlány · **78**
-- [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/171039) – Oroszlány · **73**
+- [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/171039) – Oroszlány · **69**

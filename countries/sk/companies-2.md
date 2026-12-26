@@ -6,6 +6,19 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md)
 
+## ErkonKlima s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Montážny pracovník TZB / Vzduchotechnika](https://haszno.com/hu/allasok/kulso/633700) – Priemyselná štvrť 232/13, Sabinov · **69**
+
+## ERNI (Slovakia) s.r.o. (2)
+
+Haszno Score: **81**/100
+
+- [Embedded Firmware Engineer (Industrial Measurement Systems)](https://haszno.com/hu/allasok/kulso/557284) – Bratislava · **80**
+- [HR Specialist and Office Support (maternity leave replacement)](https://haszno.com/hu/allasok/kulso/557164) – Bratislava · **82**
+
 ## Erste Digital GmbH (24)
 
 Haszno Score: **65**/100
@@ -2319,7 +2332,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **72**/100
 
-- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **72** · 🆕
+- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **72**
 
 ## GrowMind, a.s. (1)
 

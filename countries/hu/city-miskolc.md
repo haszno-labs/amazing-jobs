@@ -116,10 +116,10 @@ Haszno Score: **71**/100
 
 ## Joyson Safety Systems Hungary Kft. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Miskolc · **83**
-- [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **78**
+- [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **76**
 - [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **78**
 
 ## K H Bank Zrt. (2)

@@ -1,12 +1,8 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-47 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+47 open jobs · 35 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – B N Magyarország Kft. – Hungary · **75** · 🆕
 
 ## Accor (1)
 
@@ -30,7 +26,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **79**/100
 
-- [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – Hungary · **75** · 🆕
+- [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – Hungary · **75**
 - [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – Nagykanizsa · **83**
 
 ## B+N Referencia Zrt. (2)

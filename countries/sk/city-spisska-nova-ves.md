@@ -1,13 +1,20 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-45 open jobs · 30 companies · Haszno Score 71/100
+48 open jobs · 31 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## ANDRITZ Slovakia s.r.o. (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
-Haszno Score: **79**/100
+- [Kuchár, pomocný kuchár](https://haszno.com/hu/allasok/kulso/697581) – Dejt s. r. o. – Duklianska 1, Spišská Nová Ves · **74** · 🆕
+- [Donáškar jedál](https://haszno.com/hu/allasok/kulso/697580) – Dejt s. r. o. – Duklianska 1, Spišská Nová Ves · **70** · 🆕
+- [Zvárač CO2/TIG (m/ž) - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/697577) – ANDRITZ Slovakia s.r.o. – Spišská Nová Ves · **84** · 🆕
 
+## ANDRITZ Slovakia s.r.o. (2)
+
+Haszno Score: **82**/100
+
+- [Zvárač CO2/TIG (m/ž) - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/697577) – Spišská Nová Ves · **84** · 🆕
 - [Commercial Contract Manager](https://haszno.com/hu/allasok/kulso/585689) – Spišská Nová Ves · **79**
 
 ## BILLA s.r.o. (1)
@@ -27,6 +34,13 @@ Haszno Score: **67**/100
 Haszno Score: **66**/100
 
 - [Hľadáme usmievavú pokladníčku/čašníčku do Pizza Italia v Spišskej Novej Vsi](https://haszno.com/hu/allasok/kulso/582178) – Zimná 59, Spišská Nová Ves · **66**
+
+## Dejt s. r. o. (2)
+
+Haszno Score: **72**/100
+
+- [Kuchár, pomocný kuchár](https://haszno.com/hu/allasok/kulso/697581) – Duklianska 1, Spišská Nová Ves · **74** · 🆕
+- [Donáškar jedál](https://haszno.com/hu/allasok/kulso/697580) – Duklianska 1, Spišská Nová Ves · **70** · 🆕
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 

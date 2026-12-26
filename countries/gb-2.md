@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 49 new in 24 h
+4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 48 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -665,7 +665,7 @@ Haszno Score: **77**/100
 Haszno Score: **74**/100
 
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/696080) – United Kingdom · remote · **80** · 🆕
-- [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **77** · 🆕
+- [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **77**
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **77** · 🆕
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – United Kingdom · **77** · 🆕
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – United Kingdom · **77**
@@ -1987,12 +1987,12 @@ Haszno Score: **79**/100
 
 ## Trinity House Group (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Financial Controller](https://haszno.com/hu/allasok/kulso/555488) – Walsall · **70**
 - [Finance Manager](https://haszno.com/hu/allasok/kulso/543848) – Walsall · **70**
 - [Finance Business Partner](https://haszno.com/hu/allasok/kulso/543845) – Haddington · **70**
-- [Finance Business Partner](https://haszno.com/hu/allasok/kulso/543371) – Coalville · **76**
+- [Finance Business Partner](https://haszno.com/hu/allasok/kulso/543371) – Coalville · **74**
 
 ## TristoneNash Ltd (2)
 

@@ -3412,6 +3412,12 @@ Haszno Score: **74**/100
 - [AI Architect](https://haszno.com/hu/allasok/kulso/576827) – Bratislava · **71**
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/574946) – Bratislava · **76**
 
+## The Dots s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Nul Nul hľadá čašníka - čašníčku](https://haszno.com/hu/allasok/kulso/697579) – Borská 1, Karlova Ves · **71** · 🆕
+
 ## The Holsters Company, s.r.o. (1)
 
 Haszno Score: **72**/100

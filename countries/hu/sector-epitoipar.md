@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-299 open jobs · 208 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+299 open jobs · 208 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – ASSA ABLOY Group – Székesfehérvár · **78** · 🆕
 - [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Howmet Aerospace – Székesfehérvár · **71** · 🆕
@@ -14,7 +14,6 @@
 - [Vízszerelő](https://haszno.com/hu/allasok/kulso/687562) – Allampusztai Mezogazdasagi és Kereskedelmi Kft. – Hungary · **70** · 🆕
 - [Gépészmérnök](https://haszno.com/hu/allasok/kulso/687627) – Rozmaring Szalo Hutes és Klimatechnikai Kft. – Hungary · **70** · 🆕
 - [AWI hegesztőt keresünk](https://haszno.com/hu/allasok/kulso/687646) – Faddikorr Tartalygyarto Femfelszoro és Gepgyarto Javito Kft. – Kunfeherto · **78** · 🆕
-- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/678589) – Reif Kft. – Hungary · **70** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -647,9 +646,9 @@ Haszno Score: **78**/100
 
 ## Kronospan (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Villanyszerelő/ Electrician](https://haszno.com/hu/allasok/kulso/540334) – Mohács · **76**
+- [Villanyszerelő/ Electrician](https://haszno.com/hu/allasok/kulso/540334) – Mohács · **71**
 
 ## Kuka Hungaria Kft. (3)
 
@@ -1005,7 +1004,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/678589) – Hungary · **70** · 🆕
+- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/678589) – Hungary · **70**
 
 ## Rheinmetall (3)
 
@@ -1247,9 +1246,9 @@ Haszno Score: **72**/100
 
 ## Univill Trade Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Villanyszerelő munkatárs](https://haszno.com/hu/allasok/kulso/409204) – Debrecen · **78**
+- [Villanyszerelő munkatárs](https://haszno.com/hu/allasok/kulso/409204) – Debrecen · **75**
 
 ## Unix Auto Kft. (1)
 
@@ -1299,9 +1298,9 @@ Haszno Score: **82**/100
 
 ## Veolia Energia Magyarország Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Betanuló kazángépész](https://haszno.com/hu/allasok/kulso/171077) – Nyíregyháza · **73**
+- [Betanuló kazángépész](https://haszno.com/hu/allasok/kulso/171077) – Nyíregyháza · **69**
 
 ## Vertes Ker Kft. (1)
 

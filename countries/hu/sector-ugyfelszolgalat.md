@@ -1,12 +1,8 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-166 open jobs · 115 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+166 open jobs · 115 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Leadec Kft. – Debrecen · **83** · 🆕
 
 ## Abm Trade Europe Kft. (1)
 
@@ -347,7 +343,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **83**/100
 
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **83** · 🆕
+- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **83**
 
 ## Lvc Diamond Kft. (1)
 

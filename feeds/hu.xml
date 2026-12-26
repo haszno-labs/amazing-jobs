@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T14:11:43.243Z</updated>
+  <updated>2026-12-26T15:11:49.091Z</updated>
+  <entry>
+    <title>PMT Intern – Schaeffler</title>
+    <id>https://haszno.com/hu/allasok/kulso/698105</id>
+    <link href="https://haszno.com/hu/allasok/kulso/698105"/>
+    <published>2026-12-26T14:23:29.570Z</published>
+    <updated>2026-12-26T14:23:29.570Z</updated>
+    <summary>Debrecen · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Service Support Coordinator – German Speaker – Thermo Fisher Scientific</title>
+    <id>https://haszno.com/hu/allasok/kulso/698104</id>
+    <link href="https://haszno.com/hu/allasok/kulso/698104"/>
+    <published>2026-12-26T14:23:29.570Z</published>
+    <updated>2026-12-26T14:23:29.570Z</updated>
+    <summary>Budapest · Haszno Score 82/100</summary>
+  </entry>
   <entry>
     <title>Elektronikai műszerész – ASSA ABLOY Group</title>
     <id>https://haszno.com/hu/allasok/kulso/696534</id>
@@ -343,6 +359,22 @@
     <summary>Haszno Score 70/100</summary>
   </entry>
   <entry>
+    <title>CRM Menedzser – Processhunt Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/698129</id>
+    <link href="https://haszno.com/hu/allasok/kulso/698129"/>
+    <published>2026-12-26T00:00:00.000Z</published>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>Budapest · Haszno Score 86/100</summary>
+  </entry>
+  <entry>
+    <title>Kontroller – Processhunt Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/698106</id>
+    <link href="https://haszno.com/hu/allasok/kulso/698106"/>
+    <published>2026-12-26T00:00:00.000Z</published>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>Budapest · Haszno Score 84/100</summary>
+  </entry>
+  <entry>
     <title>Gépkezelő operátor – Humán Centrum Kft.</title>
     <id>https://haszno.com/hu/allasok/kulso/683022</id>
     <link href="https://haszno.com/hu/allasok/kulso/683022"/>
@@ -373,37 +405,5 @@
     <published>2026-12-25T21:24:55.742Z</published>
     <updated>2026-12-25T21:24:55.742Z</updated>
     <summary>Budapest · Haszno Score 80/100</summary>
-  </entry>
-  <entry>
-    <title>Project Buyer – MOL Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/681788</id>
-    <link href="https://haszno.com/hu/allasok/kulso/681788"/>
-    <published>2026-12-25T21:24:55.741Z</published>
-    <updated>2026-12-25T21:24:55.741Z</updated>
-    <summary>Budapest · Haszno Score 80/100</summary>
-  </entry>
-  <entry>
-    <title>Pénzügyi adminisztátor - diákmunka – Mind-Diák Iskolaszövetkezet</title>
-    <id>https://haszno.com/hu/allasok/kulso/678524</id>
-    <link href="https://haszno.com/hu/allasok/kulso/678524"/>
-    <published>2026-12-25T17:20:06.000Z</published>
-    <updated>2026-12-25T17:20:06.000Z</updated>
-    <summary>Kisber · Haszno Score 85/100</summary>
-  </entry>
-  <entry>
-    <title>Részmunkaidős eladó Corvin Plaza Worldbox (f/m) – Modivo Hungary Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/678577</id>
-    <link href="https://haszno.com/hu/allasok/kulso/678577"/>
-    <published>2026-12-25T17:00:12.000Z</published>
-    <updated>2026-12-25T17:00:12.000Z</updated>
-    <summary>Budapest · Haszno Score 83/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Operations Specialist – Velux Magyarország Lkr Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/687614</id>
-    <link href="https://haszno.com/hu/allasok/kulso/687614"/>
-    <published>2026-12-25T16:55:04.000Z</published>
-    <updated>2026-12-25T16:55:04.000Z</updated>
-    <summary>Sopron · Haszno Score 81/100</summary>
   </entry>
 </feed>

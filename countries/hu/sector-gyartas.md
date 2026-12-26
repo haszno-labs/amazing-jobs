@@ -1,22 +1,16 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-308 open jobs · 202 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+308 open jobs · 202 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Gyártáselőkészítő, kalkulátor](https://haszno.com/hu/allasok/kulso/687642) – Reactor Kereskedelmi és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Gépi forgácsoló(esztergályos területre)](https://haszno.com/hu/allasok/kulso/687683) – Boss Hungaria Kft. – Sarospatak · **83** · 🆕
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/683022) – Humán Centrum Kft. – Gyál · **84** · 🆕
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Faerch Hungary Kft. – Szombathely · **83** · 🆕
 - [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Faerch Hungary Kft. – Szombathely · **83** · 🆕
-- [Gyártásvezető](https://haszno.com/hu/allasok/kulso/678596) – Interakcio Produkcio Kft. – Budapest · **78** · 🆕
-- [Fizikai csoportvezető](https://haszno.com/hu/allasok/kulso/687529) – Kvv Zrt. – Hungary · **75** · 🆕
-- [Termelési elemző](https://haszno.com/hu/allasok/kulso/678597) – Ceres Zrt. – Győr · **78** · 🆕
-- [Technológiai munkatárs (Nagykőrös)](https://haszno.com/hu/allasok/kulso/678598) – Alteo Nyrt. – Nagykoros · **83** · 🆕
-- [Termelési PLC technikus](https://haszno.com/hu/allasok/kulso/678599) – Pex Automotive Systems Kft. – Szigetszentmiklós · **78** · 🆕
-- [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Supratec Membrane Kft. – Székesfehérvár · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -56,7 +50,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **83**/100
 
-- [Technológiai munkatárs (Nagykőrös)](https://haszno.com/hu/allasok/kulso/678598) – Nagykoros · **83** · 🆕
+- [Technológiai munkatárs (Nagykőrös)](https://haszno.com/hu/allasok/kulso/678598) – Nagykoros · **83**
 
 ## Ampernet Mernoki Szolgáltató és Kereskedelmi Kft. (1)
 
@@ -221,7 +215,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Termelési elemző](https://haszno.com/hu/allasok/kulso/678597) – Győr · **78** · 🆕
+- [Termelési elemző](https://haszno.com/hu/allasok/kulso/678597) – Győr · **78**
 
 ## Ceva Santé Animale (3)
 
@@ -665,7 +659,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Gyártásvezető](https://haszno.com/hu/allasok/kulso/678596) – Budapest · **78** · 🆕
+- [Gyártásvezető](https://haszno.com/hu/allasok/kulso/678596) – Budapest · **78**
 
 ## Intersnack Magyarország Kft. (1)
 
@@ -733,7 +727,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **72**/100
 
-- [Fizikai csoportvezető](https://haszno.com/hu/allasok/kulso/687529) – Hungary · **75** · 🆕
+- [Fizikai csoportvezető](https://haszno.com/hu/allasok/kulso/687529) – Hungary · **75**
 - [Projekt technológus mérnök](https://haszno.com/hu/allasok/kulso/171068) – Siófok · **69**
 
 ## Landewyck Tobacco Magyarország Kft. (1)
@@ -982,7 +976,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Termelési PLC technikus](https://haszno.com/hu/allasok/kulso/678599) – Szigetszentmiklós · **78** · 🆕
+- [Termelési PLC technikus](https://haszno.com/hu/allasok/kulso/678599) – Szigetszentmiklós · **78**
 
 ## Poppe Potthoff Hungaria Kft. (1)
 
@@ -1155,7 +1149,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Székesfehérvár · **78** · 🆕
+- [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Székesfehérvár · **78**
 
 ## Szigeti Co Kft. (1)
 

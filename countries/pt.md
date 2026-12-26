@@ -27,9 +27,9 @@ Haszno Score: **77**/100
 
 ## Air Apps (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/613216) – Lisbon, Portugal · remote · **75**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/613216) – Lisbon, Portugal · remote · **70**
 
 ## Aleyant Systems LLC (1)
 

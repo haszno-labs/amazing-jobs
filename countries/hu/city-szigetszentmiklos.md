@@ -1,12 +1,8 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-20 open jobs · 16 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+20 open jobs · 16 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Termelési PLC technikus](https://haszno.com/hu/allasok/kulso/678599) – Pex Automotive Systems Kft. – Szigetszentmiklós · **78** · 🆕
 
 ## Backaldrin Hungaria Kft. (1)
 
@@ -76,7 +72,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Termelési PLC technikus](https://haszno.com/hu/allasok/kulso/678599) – Szigetszentmiklós · **78** · 🆕
+- [Termelési PLC technikus](https://haszno.com/hu/allasok/kulso/678599) – Szigetszentmiklós · **78**
 
 ## Sport Hungary Kft. (1)
 

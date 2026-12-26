@@ -1,8 +1,12 @@
 # Karlova Ves · Slovakia – Szlovákia
 
-34 open jobs · 24 companies · Haszno Score 70/100
+35 open jobs · 25 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Nul Nul hľadá čašníka - čašníčku](https://haszno.com/hu/allasok/kulso/697579) – The Dots s. r. o. – Borská 1, Karlova Ves · **71** · 🆕
 
 ## ant s.r.o. (2)
 
@@ -132,6 +136,12 @@ Haszno Score: **62**/100
 Haszno Score: **66**/100
 
 - [Referent/referentka pre verejné obstarávanie – oddelenie správy majetku štátu a investícií ŠVPS SR.](https://haszno.com/hu/allasok/kulso/575440) – Štátna veterinárna a potravinová správa, Botanická, Karlova Ves · **66**
+
+## The Dots s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Nul Nul hľadá čašníka - čašníčku](https://haszno.com/hu/allasok/kulso/697579) – Borská 1, Karlova Ves · **71** · 🆕
 
 ## TIMAC-AGRO SLOVAKIA s.r.o. (1)
 

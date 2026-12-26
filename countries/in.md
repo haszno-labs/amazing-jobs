@@ -1,10 +1,10 @@
 # India
 
-330 open jobs · 216 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
+330 open jobs · 216 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Video &amp; Image Curation Intern](https://haszno.com/hu/allasok/kulso/697392) – Unravel Technologies – India · **70** · 🆕
 - [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689724) – Study.com – India · **73** · 🆕
@@ -29,9 +29,6 @@
 - [RPA-CoPilot Automation Developer and Support Engineer](https://haszno.com/hu/allasok/kulso/680049) – Parexel – India · **80** · 🆕
 - [Senior Analyst, Platform Managed Services](https://haszno.com/hu/allasok/kulso/680054) – Novatus Global Ltd – India · **78** · 🆕
 - [SAP Systems Analyst, Supply Planning](https://haszno.com/hu/allasok/kulso/680070) – Semtech – India · **70** · 🆕
-- [Senior Global Compensation Analyst](https://haszno.com/hu/allasok/kulso/680130) – Agilent Technologies – India · **77** · 🆕
-- [Senior GCP Engineer – Terraform &amp; Technical Coordination \| 100% Remote (India)](https://haszno.com/hu/allasok/kulso/680162) – Kapres Technology, S.L. – India · **80** · 🆕
-- [DevOps and AQA Engineer](https://haszno.com/hu/allasok/kulso/680169) – Plan A Technologies – India · **70** · 🆕
 
 ## 30 Sundays (1)
 
@@ -75,7 +72,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Senior Global Compensation Analyst](https://haszno.com/hu/allasok/kulso/680130) – India · **77** · 🆕
+- [Senior Global Compensation Analyst](https://haszno.com/hu/allasok/kulso/680130) – India · **77**
 - [Remote Engineer](https://haszno.com/hu/allasok/kulso/517185) – India · **70**
 
 ## AHEAD (2)
@@ -706,7 +703,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **80**/100
 
-- [Senior GCP Engineer – Terraform &amp; Technical Coordination \| 100% Remote (India)](https://haszno.com/hu/allasok/kulso/680162) – India · **80** · 🆕
+- [Senior GCP Engineer – Terraform &amp; Technical Coordination \| 100% Remote (India)](https://haszno.com/hu/allasok/kulso/680162) – India · **80**
 
 ## KodeKloud (1)
 
@@ -1028,7 +1025,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [DevOps and AQA Engineer](https://haszno.com/hu/allasok/kulso/680169) – India · **70** · 🆕
+- [DevOps and AQA Engineer](https://haszno.com/hu/allasok/kulso/680169) – India · **70**
 
 ## Planview GmbH, Software &amp; Consulting (1)
 

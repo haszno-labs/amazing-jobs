@@ -1,12 +1,8 @@
 # Győr · Hungary – Magyarország
 
-68 open jobs · 49 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+68 open jobs · 49 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Termelési elemző](https://haszno.com/hu/allasok/kulso/678597) – Ceres Zrt. – Győr · **78** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -70,7 +66,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Termelési elemző](https://haszno.com/hu/allasok/kulso/678597) – Győr · **78** · 🆕
+- [Termelési elemző](https://haszno.com/hu/allasok/kulso/678597) – Győr · **78**
 
 ## Dana Hungary Gyártó Kft. Pt (1)
 

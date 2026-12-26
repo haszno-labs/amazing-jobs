@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-142 open jobs · 90 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+143 open jobs · 91 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Schaeffler – Debrecen · **78** · 🆕
 - [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Thermo Fisher Scientific – Hungary · **72** · 🆕
 - [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Budapest · **77** · 🆕
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
@@ -503,6 +504,12 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Kiskunfélegyháza CE](https://haszno.com/hu/allasok/kulso/523525) – Kiskunfélegyháza · **73**
+
+## Schaeffler (1)
+
+Haszno Score: **78**/100
+
+- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **78** · 🆕
 
 ## Schmitt + Meissner GmbH (1)
 

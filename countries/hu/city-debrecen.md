@@ -1,13 +1,13 @@
 # Debrecen · Hungary – Magyarország
 
-114 open jobs · 73 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+115 open jobs · 73 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Schaeffler – Debrecen · **78** · 🆕
 - [Diákmunka - FLEET &amp; MOBILITY INTERN](https://haszno.com/hu/allasok/kulso/678527) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Leadec Kft. – Debrecen · **83** · 🆕
 
 ## ALDI (1)
 
@@ -264,7 +264,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **83** · 🆕
+- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **83**
 
 ## Lvc Diamond Kft. (1)
 
@@ -397,10 +397,11 @@ Haszno Score: **73**/100
 
 - [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **73**
 
-## Schaeffler (2)
+## Schaeffler (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **78** · 🆕
 - [Villamos karbantartó - Karbantartás területen](https://haszno.com/hu/allasok/kulso/696504) – Debrecen · **80**
 - [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **80**
 
@@ -476,9 +477,9 @@ Haszno Score: **77**/100
 
 ## Univill Trade Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Villanyszerelő munkatárs](https://haszno.com/hu/allasok/kulso/409204) – Debrecen · **78**
+- [Villanyszerelő munkatárs](https://haszno.com/hu/allasok/kulso/409204) – Debrecen · **75**
 
 ## Zf Chassis Modules Hungary Kft. (3)
 

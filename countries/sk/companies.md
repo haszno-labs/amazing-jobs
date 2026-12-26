@@ -1330,10 +1330,12 @@ Haszno Score: **66**/100
 
 - [Predajca do vzorkovne a obsluha zákazníkov](https://haszno.com/hu/allasok/kulso/582392) – Horný dvor, Bernolákovo · **66**
 
-## ANDRITZ Slovakia s.r.o. (12)
+## ANDRITZ Slovakia s.r.o. (14)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Zvárač CO2/TIG (m/ž)](https://haszno.com/hu/allasok/kulso/697578) – Humenné · **84** · 🆕
+- [Zvárač CO2/TIG (m/ž) - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/697577) – Spišská Nová Ves · **84** · 🆕
 - [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/592276) – Trenčiansky kraj · **79**
 - [Junior Site Technician](https://haszno.com/hu/allasok/kulso/592244) – Nitriansky kraj · **77**
 - [Hľadáme skúsenú šičku/šiča do stabilnej spoločnosti s dlhoročnou tradíciou](https://haszno.com/hu/allasok/kulso/588205) – Géňa, Levice · **79**
@@ -5568,6 +5570,13 @@ Haszno Score: **66**/100
 - [Predavač/ka Senec X-PARK](https://haszno.com/hu/allasok/kulso/557843) – Senec · **62**
 - [Predavač/ka Sereď OC Kaufland](https://haszno.com/hu/allasok/kulso/557767) – Sereď · **67**
 
+## Dejt s. r. o. (2)
+
+Haszno Score: **72**/100
+
+- [Kuchár, pomocný kuchár](https://haszno.com/hu/allasok/kulso/697581) – Duklianska 1, Spišská Nová Ves · **74** · 🆕
+- [Donáškar jedál](https://haszno.com/hu/allasok/kulso/697580) – Duklianska 1, Spišská Nová Ves · **70** · 🆕
+
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (29)
 
 Haszno Score: **77**/100
@@ -7341,16 +7350,3 @@ Haszno Score: **68**/100
 Haszno Score: **72**/100
 
 - [Technický manažér](https://haszno.com/hu/allasok/kulso/579100) – EQUUS, a.s., Cesta slobody, Vinica · **72**
-
-## ErkonKlima s. r. o. (1)
-
-Haszno Score: **69**/100
-
-- [Montážny pracovník TZB / Vzduchotechnika](https://haszno.com/hu/allasok/kulso/633700) – Priemyselná štvrť 232/13, Sabinov · **69**
-
-## ERNI (Slovakia) s.r.o. (2)
-
-Haszno Score: **81**/100
-
-- [Embedded Firmware Engineer (Industrial Measurement Systems)](https://haszno.com/hu/allasok/kulso/557284) – Bratislava · **80**
-- [HR Specialist and Office Support (maternity leave replacement)](https://haszno.com/hu/allasok/kulso/557164) – Bratislava · **82**

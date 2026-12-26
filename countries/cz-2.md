@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,625 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 12 new in 24 h
+7,625 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1205,7 +1205,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **73**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Czechia · **75** · 🆕
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Czechia · **75**
 - [Senior GenAI Engineer](https://haszno.com/hu/allasok/kulso/569211) – Czechia · **70**
 
 ## Jindřich Rejthar velkoobchod s.r.o. (3)
@@ -6742,9 +6742,9 @@ Haszno Score: **75**/100
 
 ## MSL Czech Republic (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [PR executive](https://haszno.com/hu/allasok/kulso/540870) – Praha · **69**
+- [PR executive](https://haszno.com/hu/allasok/kulso/540870) – Praha · **67**
 
 ## MSM Global s.r.o. (1)
 

@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-4,944 open jobs · 2,361 companies · Haszno Score 72/100 · 🆕 478 new in 24 h
+4,944 open jobs · 2,361 companies · Haszno Score 72/100 · 🆕 440 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
-
-## McWane, Inc. (1)
-
-Haszno Score: **78**/100
-
-- [Clow Valve - iHydrant Field Sales (ME,NH,NY, Eastern PA,MA,RI,CT,NJ,DE,MD)](https://haszno.com/hu/allasok/kulso/671089) – United States · **78**
 
 ## Medical Solutions (1)
 
@@ -793,7 +787,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Claims Specialist III, Commercial Casualty (Construction Defect)](https://haszno.com/hu/allasok/kulso/680175) – United States · **77** · 🆕
+- [Claims Specialist III, Commercial Casualty (Construction Defect)](https://haszno.com/hu/allasok/kulso/680175) – United States · **77**
 - [Director, General Liability Pricing Analytics - REMOTE](https://haszno.com/hu/allasok/kulso/647905) – United States · **77**
 - [Sr. Analyst, Portfolio Management (Commercial Lines)](https://haszno.com/hu/allasok/kulso/638094) – United States · **77**
 - [Internal Retirement Specialist](https://haszno.com/hu/allasok/kulso/569220) – United States · **72**
@@ -1214,7 +1208,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [Digital Product Data Engineer](https://haszno.com/hu/allasok/kulso/680126) – United States · **77** · 🆕
+- [Digital Product Data Engineer](https://haszno.com/hu/allasok/kulso/680126) – United States · **77**
 - [Epic Ambulatory Analyst II](https://haszno.com/hu/allasok/kulso/675609) – United States · **77**
 - [Epic Clin Doc IT Trainer I](https://haszno.com/hu/allasok/kulso/675581) – United States · **77**
 - [IT Project Manager II](https://haszno.com/hu/allasok/kulso/638085) – United States · **77**
@@ -1460,7 +1454,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Chief Information Officer](https://haszno.com/hu/allasok/kulso/680124) – United States · **73** · 🆕
+- [Chief Information Officer](https://haszno.com/hu/allasok/kulso/680124) – United States · **73**
 - [Assistant Director of State Government Affair](https://haszno.com/hu/allasok/kulso/638084) – United States · **73**
 
 ## Ondaro (2)
@@ -1821,7 +1815,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [Senior Manager, Study Start Up - FSP](https://haszno.com/hu/allasok/kulso/680141) – United States · **80** · 🆕
+- [Senior Manager, Study Start Up - FSP](https://haszno.com/hu/allasok/kulso/680141) – United States · **80**
 - [Project Leadership – Biotech (clinical trials) –Dermatology - Home Based](https://haszno.com/hu/allasok/kulso/647891) – United States · **80**
 
 ## Parkview Health (1)
@@ -2136,8 +2130,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Account Manager- West](https://haszno.com/hu/allasok/kulso/680151) – United States · **73** · 🆕
-- [Account Manager- East](https://haszno.com/hu/allasok/kulso/680134) – United States · **73** · 🆕
+- [Account Manager- West](https://haszno.com/hu/allasok/kulso/680151) – United States · **73**
+- [Account Manager- East](https://haszno.com/hu/allasok/kulso/680134) – United States · **73**
 
 ## Plaid (1)
 
@@ -4214,9 +4208,9 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Director, Finance Systems &amp; ERP](https://haszno.com/hu/allasok/kulso/679551) – United States · remote · **76** · 🆕
-- [Group Product Manager – Corporate Systems](https://haszno.com/hu/allasok/kulso/679549) – United States · remote · **78** · 🆕
-- [Senior Corporate Counsel](https://haszno.com/hu/allasok/kulso/679548) – United States · remote · **80** · 🆕
+- [Director, Finance Systems &amp; ERP](https://haszno.com/hu/allasok/kulso/679551) – United States · remote · **76**
+- [Group Product Manager – Corporate Systems](https://haszno.com/hu/allasok/kulso/679549) – United States · remote · **78**
+- [Senior Corporate Counsel](https://haszno.com/hu/allasok/kulso/679548) – United States · remote · **80**
 - [Sr. Data Scientist II - Product Analytics (Remote Eligible)](https://haszno.com/hu/allasok/kulso/662019) – United States · **77**
 - [Software Engineer II - Full Stack (Remote Eligible)](https://haszno.com/hu/allasok/kulso/533408) – United States · remote · **75**
 - [Director, Revenue Enablement - Consultative Skills Enablement (Remote Eligible)](https://haszno.com/hu/allasok/kulso/533402) – United States · remote · **71**
@@ -4486,7 +4480,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Business Care Specialist](https://haszno.com/hu/allasok/kulso/680135) – United States · **70** · 🆕
+- [Business Care Specialist](https://haszno.com/hu/allasok/kulso/680135) – United States · **70**
 
 ## Spatial Front, Inc (1)
 
@@ -4598,7 +4592,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Executive Advisor - Transformational Gifts (Memphis, TN or Remote in USA)](https://haszno.com/hu/allasok/kulso/680167) – United States · **73** · 🆕
+- [Executive Advisor - Transformational Gifts (Memphis, TN or Remote in USA)](https://haszno.com/hu/allasok/kulso/680167) – United States · **73**
 - [AI Enablement Lead](https://haszno.com/hu/allasok/kulso/631315) – United States · **73**
 
 ## StackAdapt (10)
@@ -5105,7 +5099,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Corporate Pro Bono Specialist (Part-time, Temporary)](https://haszno.com/hu/allasok/kulso/680161) – United States · **70** · 🆕
+- [Corporate Pro Bono Specialist (Part-time, Temporary)](https://haszno.com/hu/allasok/kulso/680161) – United States · **70**
 
 ## Taptap Send (1)
 
@@ -5539,7 +5533,7 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Sales Consultant - National Accounts – Life &amp; Disability](https://haszno.com/hu/allasok/kulso/684445) – United States · **73** · 🆕
-- [Impact Manager I - AHL Producer Services](https://haszno.com/hu/allasok/kulso/680154) – United States · **73** · 🆕
+- [Impact Manager I - AHL Producer Services](https://haszno.com/hu/allasok/kulso/680154) – United States · **73**
 - [Client Support Associate I](https://haszno.com/hu/allasok/kulso/638144) – United States · **73**
 - [Actuarial Associate II](https://haszno.com/hu/allasok/kulso/631294) – United States · **73**
 

@@ -1,12 +1,8 @@
 # Indonesia – Indonézia
 
-22 open jobs · 17 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+22 open jobs · 17 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Business Development Representative (Indonesia)](https://haszno.com/hu/allasok/kulso/680171) – Shiji Group – Indonesia · **70** · 🆕
 
 ## AXA Mandiri Financial Services (1)
 
@@ -82,7 +78,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Representative (Indonesia)](https://haszno.com/hu/allasok/kulso/680171) – Indonesia · **70** · 🆕
+- [Business Development Representative (Indonesia)](https://haszno.com/hu/allasok/kulso/680171) – Indonesia · **70**
 
 ## Shippit (2)
 

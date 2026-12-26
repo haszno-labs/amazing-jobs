@@ -1,14 +1,13 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-222 open jobs · 155 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+222 open jobs · 155 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Gyakorlott hídtervező mérnök](https://haszno.com/hu/allasok/kulso/687628) – Msc Mernoki Tervezo és Tanacsado Kft. – Hungary · **70** · 🆕
 - [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – MOL Group – Tiszaújváros · **78** · 🆕
-- [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Freudenberg Sealing Technologies Kft. – Kecskemét · **86** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -154,9 +153,9 @@ Haszno Score: **73**/100
 
 ## Cloud Network Technology Kft. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **81**
+- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **78**
 - [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **83**
 - [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **78**
 
@@ -312,7 +311,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **86**/100
 
-- [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Kecskemét · **86** · 🆕
+- [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Kecskemét · **86**
 
 ## Furge Diak Iskolaszövetkezet (2)
 
@@ -464,9 +463,9 @@ Haszno Score: **78**/100
 
 ## Joyson Safety Systems Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **78**
+- [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **76**
 
 ## Kifli Hu Shop Kft. (1)
 
@@ -939,9 +938,9 @@ Haszno Score: **85**/100
 
 ## Veolia Water Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/171039) – Oroszlány · **73**
+- [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/171039) – Oroszlány · **69**
 
 ## Vertes Ker Kft. (1)
 
@@ -977,10 +976,10 @@ Haszno Score: **81**/100
 
 ## Wise (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [WiseWomenCode - Budapest](https://haszno.com/hu/allasok/kulso/577463) – Budapest · **79**
-- [Senior Engineering Lead - Identities and Attributes](https://haszno.com/hu/allasok/kulso/577454) – Budapest · **80**
+- [Senior Engineering Lead - Identities and Attributes](https://haszno.com/hu/allasok/kulso/577454) – Budapest · **77**
 
 ## Wise Payments Limited Magyarországi Fióktelepe (1)
 

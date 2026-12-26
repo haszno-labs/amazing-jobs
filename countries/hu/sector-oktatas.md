@@ -1,14 +1,12 @@
 # Education – Oktatás · Hungary – Magyarország
 
-83 open jobs · 66 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+83 open jobs · 66 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szegedi Nemzetkozi Altalanos Iskola – Szeged · **78** · 🆕
-- [Tanfolyam és vizsgaszervező](https://haszno.com/hu/allasok/kulso/678530) – Beck And Partners Kft. – Hungary · **77** · 🆕
-- [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Brit Magyar Oktatasert Alapítvány – Budapest · **83** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -20,7 +18,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Tanfolyam és vizsgaszervező](https://haszno.com/hu/allasok/kulso/678530) – Hungary · **77** · 🆕
+- [Tanfolyam és vizsgaszervező](https://haszno.com/hu/allasok/kulso/678530) – Hungary · **77**
 
 ## Bekescsabai Roplabda Sportegyesulet (1)
 
@@ -60,7 +58,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **76**/100
 
-- [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Budapest · **83** · 🆕
+- [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Budapest · **83**
 - [Testnevelő tanár](https://haszno.com/hu/allasok/kulso/178551) – Budapest · **69**
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)

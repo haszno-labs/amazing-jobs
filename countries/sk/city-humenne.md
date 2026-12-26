@@ -1,13 +1,18 @@
 # Humenné · Slovakia – Szlovákia
 
-21 open jobs · 17 companies · Haszno Score 73/100
+22 open jobs · 17 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## ANDRITZ Slovakia s.r.o. (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-Haszno Score: **78**/100
+- [Zvárač CO2/TIG (m/ž)](https://haszno.com/hu/allasok/kulso/697578) – ANDRITZ Slovakia s.r.o. – Humenné · **84** · 🆕
 
+## ANDRITZ Slovakia s.r.o. (4)
+
+Haszno Score: **79**/100
+
+- [Zvárač CO2/TIG (m/ž)](https://haszno.com/hu/allasok/kulso/697578) – Humenné · **84** · 🆕
 - [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/582449) – Humenné · **75**
 - [Senior Method Engineer/Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/582238) – Humenné · **79**
 - [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/582211) – Humenné · **79**

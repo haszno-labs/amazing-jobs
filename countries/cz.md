@@ -1,12 +1,12 @@
 # Czechia – Csehország
 
-7,625 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 12 new in 24 h
+7,625 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697415) – Mindrift – Czechia · **77** · 🆕
 - [Manipulant/ka na VZV, až 40 000 Kč, bez nočních a víkendů](https://haszno.com/hu/allasok/kulso/694351) – HOFMANN WIZARD s.r.o. – Rajhrad, Brno - venkov · **84** · 🆕
@@ -19,7 +19,6 @@
 - [Servisní technik](https://haszno.com/hu/allasok/kulso/690010) – HOFMANN WIZARD s.r.o. – Jihlava · **86** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO](https://haszno.com/hu/allasok/kulso/685267) – SilBi COMPANY s.r.o. – Czechia · remote · **82** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – SRBI A UKRAJINCI](https://haszno.com/hu/allasok/kulso/685266) – SilBi COMPANY s.r.o. – Czechia · remote · **84** · 🆕
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Jimmy Technologies – Czechia · **75** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -1622,7 +1621,7 @@ Haszno Score: **68**/100
 
 ## Apify (7)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Senior Backend Engineer, Actors](https://haszno.com/hu/allasok/kulso/545507) – Praha · **65**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/545506) – Praha · **65**
@@ -1630,7 +1629,7 @@ Haszno Score: **68**/100
 - [Senior Search and Recommendations Engineer, Store](https://haszno.com/hu/allasok/kulso/544884) – Praha · remote · **65**
 - [Senior Marketing Analytics Engineer](https://haszno.com/hu/allasok/kulso/544128) – Praha · **69**
 - [Senior Product Manager, Unblocking](https://haszno.com/hu/allasok/kulso/543808) – Praha · **69**
-- [Solutions Engineer (Mid-level/Senior)](https://haszno.com/hu/allasok/kulso/540872) – Praha · remote · **76**
+- [Solutions Engineer (Mid-level/Senior)](https://haszno.com/hu/allasok/kulso/540872) – Praha · remote · **74**
 
 ## APLICA s.r.o. (1)
 
@@ -7142,14 +7141,14 @@ Haszno Score: **67**/100
 
 ## Ematiq a.s. (7)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Security Engineer (Platform / DevSecOps) 🚀](https://haszno.com/hu/allasok/kulso/579995) – Praha · **73**
 - [Senior Python Developer – asynchronní real-time data 🚀](https://haszno.com/hu/allasok/kulso/545518) – Praha · **70**
 - [Data Engineer 🚀](https://haszno.com/hu/allasok/kulso/544876) – Praha · **73**
 - [Trading Performance Analyst 🚀](https://haszno.com/hu/allasok/kulso/544634) – Praha · **73**
-- [Senior Fullstack Engineer 🚀](https://haszno.com/hu/allasok/kulso/544628) – Praha · **77**
-- [Frontend Engineer 🚀](https://haszno.com/hu/allasok/kulso/544627) – Praha · **77**
+- [Senior Fullstack Engineer 🚀](https://haszno.com/hu/allasok/kulso/544628) – Praha · **73**
+- [Frontend Engineer 🚀](https://haszno.com/hu/allasok/kulso/544627) – Praha · **73**
 - [Senior Application Python Developer 🚀](https://haszno.com/hu/allasok/kulso/544626) – Praha · **75**
 
 ## EMERGE, a.s. (1)

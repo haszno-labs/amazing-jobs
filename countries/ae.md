@@ -1,13 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-30 open jobs · 27 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+30 open jobs · 27 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/696345) – Kong Inc. – United Arab Emirates · remote · **88** · 🆕
-- [MEA East Sub-Region Service Leader (Gulf &amp; Pakistan)](https://haszno.com/hu/allasok/kulso/680152) – GE Vernova – United Arab Emirates · **77** · 🆕
 
 ## Al-Futtaim (1)
 
@@ -41,9 +40,9 @@ Haszno Score: **75**/100
 
 ## Brain Co. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74**
+- [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **69**
 
 ## Core42 (1)
 
@@ -118,7 +117,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [MEA East Sub-Region Service Leader (Gulf &amp; Pakistan)](https://haszno.com/hu/allasok/kulso/680152) – United Arab Emirates · **77** · 🆕
+- [MEA East Sub-Region Service Leader (Gulf &amp; Pakistan)](https://haszno.com/hu/allasok/kulso/680152) – United Arab Emirates · **77**
 
 ## Help AG (1)
 

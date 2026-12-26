@@ -158,9 +158,9 @@ Haszno Score: **78**/100
 
 ## Veolia Energia Magyarország Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Betanuló kazángépész](https://haszno.com/hu/allasok/kulso/171077) – Nyíregyháza · **73**
+- [Betanuló kazángépész](https://haszno.com/hu/allasok/kulso/171077) – Nyíregyháza · **69**
 
 ## Work Vox B V (2)
 

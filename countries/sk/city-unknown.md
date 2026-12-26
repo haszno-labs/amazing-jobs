@@ -617,7 +617,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **72**/100
 
-- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **72** · 🆕
+- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **72**
 
 ## GymBeam s.r.o. (1)
 

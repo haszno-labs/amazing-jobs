@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-434 open jobs · 263 companies · Haszno Score 73/100 · 🆕 53 new in 24 h
+434 open jobs · 263 companies · Haszno Score 73/100 · 🆕 52 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (53)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (52)
 
 - [Business Development for Canada](https://haszno.com/hu/allasok/kulso/697267) – Leidos – Canada · **75** · 🆕
 - [Manager - Tax - Global Compliance and Reporting - Ottawa (Ottawa, ON, CA, K1P 6B](https://haszno.com/hu/allasok/kulso/697274) – EY – Canada · **77** · 🆕
@@ -46,7 +46,7 @@
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/684412) – Alteryx – Canada · **75** · 🆕
 - [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – TELUS – Canada · **73** · 🆕
 - [Managing Director - Motor Gear Trader (Trading &amp; Sales)](https://haszno.com/hu/allasok/kulso/684450) – Estoras Group of Companies – Canada · **73** · 🆕
-- … 13 more, marked 🆕 in the company list (all parts)
+- … 12 more, marked 🆕 in the company list (all parts)
 
 ## 3M Consultancy (1)
 
@@ -1296,7 +1296,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Senior Legal Counsel](https://haszno.com/hu/allasok/kulso/680138) – Canada · **78** · 🆕
+- [Senior Legal Counsel](https://haszno.com/hu/allasok/kulso/680138) – Canada · **78**
 
 ## PurposeMed (1)
 
@@ -1356,9 +1356,9 @@ Haszno Score: **73**/100
 
 ## Sadie (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Ingénieur.e IA I \| AI Engineer I](https://haszno.com/hu/allasok/kulso/539292) – Saint-Laurent, Quebec, Canada · **71**
+- [Ingénieur.e IA I \| AI Engineer I](https://haszno.com/hu/allasok/kulso/539292) – Saint-Laurent, Quebec, Canada · **66**
 
 ## Samsara (4)
 

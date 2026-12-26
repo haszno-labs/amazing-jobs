@@ -1,14 +1,13 @@
 # South Africa – Dél-afrikai Köztársaság
 
-26 open jobs · 21 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+26 open jobs · 21 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – ReWorks Solutions – South Africa · **75** · 🆕
 - [QA Engineer](https://haszno.com/hu/allasok/kulso/684496) – Motorola Solutions – South Africa · **77** · 🆕
-- [Clinical Account Learning Lead, South Africa](https://haszno.com/hu/allasok/kulso/680153) – Parexel – South Africa · **80** · 🆕
 
 ## 1Nebula (1)
 
@@ -100,7 +99,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Clinical Account Learning Lead, South Africa](https://haszno.com/hu/allasok/kulso/680153) – South Africa · **80** · 🆕
+- [Clinical Account Learning Lead, South Africa](https://haszno.com/hu/allasok/kulso/680153) – South Africa · **80**
 
 ## peopleworth (1)
 

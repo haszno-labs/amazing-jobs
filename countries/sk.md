@@ -1,6 +1,6 @@
 # Slovakia – Szlovákia
 
-10,209 open jobs · 3,540 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
+10,214 open jobs · 3,542 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
@@ -45,10 +45,10 @@
 | [Prievidza](sk/city-prievidza.md) | 55 |  |
 | [Topoľčany](sk/city-topolcany.md) | 55 |  |
 | [Šaca](sk/city-saca.md) | 54 |  |
+| [Spišská Nová Ves](sk/city-spisska-nova-ves.md) | 48 | 3 |
 | [Galanta](sk/city-galanta.md) | 47 |  |
 | [Kechnec](sk/city-kechnec.md) | 47 | 1 |
 | [Pezinok](sk/city-pezinok.md) | 47 |  |
-| [Spišská Nová Ves](sk/city-spisska-nova-ves.md) | 45 |  |
 | [Ružomberok](sk/city-ruzomberok.md) | 44 |  |
 | [Senica](sk/city-senica.md) | 43 | 1 |
 | [Valaliky](sk/city-valaliky.md) | 42 |  |
@@ -59,8 +59,8 @@
 | [Bánovce nad Bebravou](sk/city-banovce-nad-bebravou.md) | 38 |  |
 | [Michalovce](sk/city-michalovce.md) | 38 |  |
 | [Vráble](sk/city-vrable.md) | 38 |  |
+| [Karlova Ves](sk/city-karlova-ves.md) | 35 | 1 |
 | [Prešovský kraj](sk/city-presovsky-kraj.md) | 35 |  |
-| [Karlova Ves](sk/city-karlova-ves.md) | 34 |  |
 | [Rimavská Sobota](sk/city-rimavska-sobota.md) | 34 |  |
 | [Staré Mesto](sk/city-stare-mesto.md) | 32 |  |
 | [Devínska Nová Ves](sk/city-devinska-nova-ves.md) | 30 |  |
@@ -84,10 +84,10 @@
 | [Ilava](sk/city-ilava.md) | 23 |  |
 | [Stará Turá](sk/city-stara-tura.md) | 23 |  |
 | [Voderady](sk/city-voderady.md) | 23 |  |
+| [Humenné](sk/city-humenne.md) | 22 | 1 |
 | [Jaslovské Bohunice](sk/city-jaslovske-bohunice.md) | 22 |  |
 | [Kalná nad Hronom](sk/city-kalna-nad-hronom.md) | 22 |  |
 | [Kysucké Nové Mesto](sk/city-kysucke-nove-mesto.md) | 22 |  |
-| [Humenné](sk/city-humenne.md) | 21 |  |
 | [Námestovo](sk/city-namestovo.md) | 21 |  |
 | [Nová Dubnica](sk/city-nova-dubnica.md) | 20 |  |
 | [Púchov](sk/city-puchov.md) | 20 |  |
@@ -103,15 +103,15 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 | 1 |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,648 | 3 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 373 | 3 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 373 | 2 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 355 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,500 | 4 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,051 | 3 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 356 | 1 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,505 | 9 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,051 | 2 |
 | [Marketing](sk/sector-marketing.md) | 842 | 1 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 712 | 5 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 523 | 1 |
@@ -132,10 +132,15 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Atlas Copco Group – Bratislava · remote · **78** · 🆕
 - [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Hitachi Energy – Košice · **80** · 🆕
+- [Kuchár, pomocný kuchár](https://haszno.com/hu/allasok/kulso/697581) – Dejt s. r. o. – Duklianska 1, Spišská Nová Ves · **74** · 🆕
+- [Donáškar jedál](https://haszno.com/hu/allasok/kulso/697580) – Dejt s. r. o. – Duklianska 1, Spišská Nová Ves · **70** · 🆕
+- [Nul Nul hľadá čašníka - čašníčku](https://haszno.com/hu/allasok/kulso/697579) – The Dots s. r. o. – Borská 1, Karlova Ves · **71** · 🆕
+- [Zvárač CO2/TIG (m/ž)](https://haszno.com/hu/allasok/kulso/697578) – ANDRITZ Slovakia s.r.o. – Humenné · **84** · 🆕
+- [Zvárač CO2/TIG (m/ž) - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/697577) – ANDRITZ Slovakia s.r.o. – Spišská Nová Ves · **84** · 🆕
 - [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – SHP SK s.r.o., odštěpný závod – Galvaniho 16615/15b, Ružinov · **79** · 🆕
 - [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/695463) – YS s. r. o. ÚsmevDent – Sládkovičova 9, Banská Bystrica-Radvaň · **71** · 🆕
 - [Sales Development Engineer](https://haszno.com/hu/allasok/kulso/694345) – Lugera &amp; Maklér spol.s r.o. – Nitra · **76** · 🆕
@@ -153,4 +158,3 @@
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Vertiv – Nové Mesto nad Váhom · **80** · 🆕
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Danfoss – Považská Bystrica · **78** · 🆕
 - [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – The British International School Bratislava – Bratislava · **69** · 🆕
-- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Grow2FIT – Slovakia · remote · **72** · 🆕

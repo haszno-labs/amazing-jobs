@@ -1,18 +1,14 @@
 # Pécs · Hungary – Magyarország
 
-43 open jobs · 32 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
+43 open jobs · 32 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Aprocikk Kft. – Pécs · **78** · 🆕
 
 ## Aprocikk Kft. (1)
 
 Haszno Score: **78**/100
 
-- [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Pécs · **78** · 🆕
+- [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Pécs · **78**
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 

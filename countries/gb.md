@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 49 new in 24 h
+4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 48 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
 
 - [Marketing &amp; BD Officer](https://haszno.com/hu/allasok/kulso/697335) – Securys Limited – United Kingdom · **78** · 🆕
 - [ELEVATE Lead Development Representative (French Speaker)](https://haszno.com/hu/allasok/kulso/697336) – ELEVATE – United Kingdom · **75** · 🆕
@@ -48,7 +48,7 @@
 - [VP Strategic Accounts](https://haszno.com/hu/allasok/kulso/680009) – Benifex – United Kingdom · **70** · 🆕
 - [Insegnante per Aiuto Compiti \| 2027](https://haszno.com/hu/allasok/kulso/680017) – LeTueLezioni – United Kingdom · **77** · 🆕
 - [Account Based Marketing Manager](https://haszno.com/hu/allasok/kulso/680022) – Newforma – United Kingdom · **70** · 🆕
-- … 9 more, marked 🆕 in the company list (all parts)
+- … 8 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -498,7 +498,7 @@ Haszno Score: **83**/100
 
 ## All Care (GB) Ltd. (21)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Care Assistant - Live in](https://haszno.com/hu/allasok/kulso/608657) – Basingstoke · **86**
 - [Care Assistant - Waking Nights Live in](https://haszno.com/hu/allasok/kulso/608656) – Hove Edge · **88**
@@ -518,9 +518,9 @@ Haszno Score: **85**/100
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/549108) – Aldershot · **81**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/544282) – Haywards Heath · **81**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/544281) – Hedge End · **81**
-- [Care Assistant - Waking Nights](https://haszno.com/hu/allasok/kulso/541703) – Basingstoke · **88**
-- [Care Coordinator](https://haszno.com/hu/allasok/kulso/541702) – Didcot · **88**
-- [Care Assistant](https://haszno.com/hu/allasok/kulso/541701) – Horsham · **83**
+- [Care Assistant - Waking Nights](https://haszno.com/hu/allasok/kulso/541703) – Basingstoke · **86**
+- [Care Coordinator](https://haszno.com/hu/allasok/kulso/541702) – Didcot · **86**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/541701) – Horsham · **81**
 
 ## Alliance Homes Group (1)
 
@@ -689,7 +689,7 @@ Haszno Score: **75**/100
 - [Technical Sales Assistant](https://haszno.com/hu/allasok/kulso/616481) – Derby · **76**
 - [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/616480) – Bolton · **76**
 - [Microsoft Security Commercial Lead Europe](https://haszno.com/hu/allasok/kulso/611314) – Basingstoke · **76**
-- [Senior Vice President, Supervision and Conduct Controls Group Lead](https://haszno.com/hu/allasok/kulso/611313) – Greater Manchester · **76**
+- [Senior Vice President, Supervision and Conduct Controls Group Lead](https://haszno.com/hu/allasok/kulso/611313) – Greater Manchester · **71**
 - [Sales Operations Executive](https://haszno.com/hu/allasok/kulso/611312) – Birchwood · **76**
 - [Digital Marketing Executive](https://haszno.com/hu/allasok/kulso/611311) – Salthouse · **76**
 - [NVIDIA Solution &amp; Architecture Manager Europe](https://haszno.com/hu/allasok/kulso/611310) – Basingstoke · **76**
@@ -1941,7 +1941,7 @@ Haszno Score: **77**/100
 - [Funeral Arranger](https://haszno.com/hu/allasok/kulso/611916) – Caversham · **78**
 - [Mobile Funeral Arranger](https://haszno.com/hu/allasok/kulso/611915) – Southampton · **78**
 - [Funeral Service Crew](https://haszno.com/hu/allasok/kulso/611914) – Great Tey · **80**
-- [Funeral Arranger](https://haszno.com/hu/allasok/kulso/611913) – Hull · **78**
+- [Funeral Arranger](https://haszno.com/hu/allasok/kulso/611913) – Hull · **73**
 - [Funeral Service Crew](https://haszno.com/hu/allasok/kulso/611912) – Bideford · **78**
 - [Funeral Service Crew](https://haszno.com/hu/allasok/kulso/611911) – Leamington Spa · **78**
 - [Funeral Arranger](https://haszno.com/hu/allasok/kulso/611910) – Weymouth · **78**
@@ -2157,7 +2157,7 @@ Haszno Score: **75**/100
 
 ## Costa Coffee (23)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Store Manager - College Green Bristol](https://haszno.com/hu/allasok/kulso/651123) – Bristol · **78**
 - [Barista Maestro Lincoln Valentine](https://haszno.com/hu/allasok/kulso/621649) – Lincoln · **80**
@@ -2178,8 +2178,8 @@ Haszno Score: **77**/100
 - [Part Time Barista 15 hour contract weekends](https://haszno.com/hu/allasok/kulso/544061) – Aberdeen · **71**
 - [Barista Maestro - full time Monday - Sunday / 2 days off](https://haszno.com/hu/allasok/kulso/544060) – Harlow · **78**
 - [Barista](https://haszno.com/hu/allasok/kulso/543850) – Epping · **76**
-- [Barista - 8 hour](https://haszno.com/hu/allasok/kulso/543394) – Carlisle · **78**
-- [Barista Maestro](https://haszno.com/hu/allasok/kulso/543393) – Sheffield · **80**
+- [Barista - 8 hour](https://haszno.com/hu/allasok/kulso/543394) – Carlisle · **76**
+- [Barista Maestro](https://haszno.com/hu/allasok/kulso/543393) – Sheffield · **78**
 - [Barista](https://haszno.com/hu/allasok/kulso/541688) – Borehamwood · **78**
 - [Barista](https://haszno.com/hu/allasok/kulso/541684) – St. Albans · **78**
 
@@ -2408,7 +2408,7 @@ Haszno Score: **71**/100
 Haszno Score: **73**/100
 
 - [Retail Merchandiser PT Netherfield, Nottingham](https://haszno.com/hu/allasok/kulso/621660) – Nottingham · **78**
-- [Retail Merchandiser](https://haszno.com/hu/allasok/kulso/613808) – Killin · **76**
+- [Retail Merchandiser](https://haszno.com/hu/allasok/kulso/613808) – Killin · **71**
 - [Retail Merchandiser PT Birkenhead](https://haszno.com/hu/allasok/kulso/613807) – Birkenhead · **76**
 - [Retail Merchandiser PT Burnely](https://haszno.com/hu/allasok/kulso/565963) – Burnley · **74**
 - [Retail Merchandiser PT Bishop Auckland](https://haszno.com/hu/allasok/kulso/565962) – Bishop Auckland · **69**
@@ -2625,7 +2625,7 @@ Haszno Score: **67**/100
 
 ## eFinancialCareers (132)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [PM Major Projects Programmes - TEKsystems](https://haszno.com/hu/allasok/kulso/671846) – Harrogate · **78**
 - [Technical Security Architect - TEKsystems](https://haszno.com/hu/allasok/kulso/671844) – Farnborough · **76**
@@ -2710,54 +2710,54 @@ Haszno Score: **74**/100
 - [Associate Director, IRO Trading - ANZ](https://haszno.com/hu/allasok/kulso/549112) – London · **69**
 - [AI Engineer - Hedgefund - Huxley](https://haszno.com/hu/allasok/kulso/544283) – London · **69**
 - [Production Support Engineer - Huxley](https://haszno.com/hu/allasok/kulso/544280) – London · **71**
-- [Sanctions Project Manager - Vice President - SMBC](https://haszno.com/hu/allasok/kulso/543392) – London · **69**
-- [Sales and Billings Manager - Temp-perm](https://haszno.com/hu/allasok/kulso/543391) – Northampton · **73**
-- [Senior AI Engineer, Vice President - Citi](https://haszno.com/hu/allasok/kulso/543390) – London · **69**
-- [Process &amp; Controls Assessor - Quilter](https://haszno.com/hu/allasok/kulso/543389) – London · **69**
-- [Customer Service - Personal Banker - NatWest Group](https://haszno.com/hu/allasok/kulso/543388) – Ashford · **73**
-- [Senior Personal Banker - NatWest Group](https://haszno.com/hu/allasok/kulso/543387) – Aberdeen · **75**
-- [Senior Lead Counsel - Regulatory - Senior Vice President - Citi](https://haszno.com/hu/allasok/kulso/543386) – Belfast · **73**
-- [Senior Risk and Controls Manager - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543385) – Stirling · **71**
-- [Business Manager for Chief Technology Office - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543384) – Stirling · **71**
-- [VAT Manager - Fast-growth tax advisory firm](https://haszno.com/hu/allasok/kulso/543383) – London · **71**
-- [Senior Frontend Developer VP - Citi](https://haszno.com/hu/allasok/kulso/543382) – London · **71**
-- [Global Mobility Tax Senior Associate](https://haszno.com/hu/allasok/kulso/543381) – London · **71**
-- [Business Manager for Chief Technology Office - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543380) – London · **71**
-- [Head of Compliance SMF 16/17 - Part time](https://haszno.com/hu/allasok/kulso/543379) – London · **73**
-- [Head of Cyber Security - Life Business - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543378) – Stirling · **71**
-- [Product Engineer AI-First, Forward-Deployed - AVP - Citi](https://haszno.com/hu/allasok/kulso/543377) – London · **73**
-- [Head of IDAM Transformation - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543376) – Stirling · **73**
-- [Markets Operations Entry-Level Analyst - Citi](https://haszno.com/hu/allasok/kulso/543375) – Belfast · **71**
-- [Investment Banking Senior Analyst, Technology - Citi](https://haszno.com/hu/allasok/kulso/543374) – London · **73**
-- [Technology Business Manager AVP - SMBC](https://haszno.com/hu/allasok/kulso/543373) – London · **69**
-- [North West and IOM - Wealth Sales Consultant - Quilter](https://haszno.com/hu/allasok/kulso/543372) – London · **69**
-- [Head of Cyber Security - Life Business - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543370) – London · **71**
-- [Senior Transaction Monitoring &amp; Investigations Specialist 1LoD Asset Management - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543158) – London · **73**
-- [Customer Service, Personal Banker - NatWest Group](https://haszno.com/hu/allasok/kulso/543157) – Aberdeen · **73**
-- [Customer AI Transformation Lead, Commercial &amp; Institutional - NatWest Group](https://haszno.com/hu/allasok/kulso/543156) – London · **71**
-- [Group Financial Controller](https://haszno.com/hu/allasok/kulso/543155) – Gloucester · **73**
-- [Management Accountant - Part-time](https://haszno.com/hu/allasok/kulso/543154) – Bristol · **71**
-- [Accelerator Community Manager 23 Months - NatWest Group](https://haszno.com/hu/allasok/kulso/543153) – Liverpool · **71**
-- [Market Risk System Design - Director - SMBC](https://haszno.com/hu/allasok/kulso/543152) – London · **69**
-- [Finance Business Partner - Marketing &amp; Product - Aristocrat](https://haszno.com/hu/allasok/kulso/543151) – London · **73**
-- [Fixed income eTrading- Low Latency Engineer - AVP - London - Citi](https://haszno.com/hu/allasok/kulso/543150) – London · **71**
-- [AI Customer Transformation Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/543149) – London · **71**
-- [Senior Fullstack Engineer - AI Platform, Vice President - Citi](https://haszno.com/hu/allasok/kulso/543148) – London · **71**
-- [Senior Platform Engineer, Vice President - Citi](https://haszno.com/hu/allasok/kulso/543147) – London · **71**
-- [Head of IDAM Transformation - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543146) – Edinburgh · **73**
-- [Senior Product Engineer AI-first, Forward-Deployed, VP - Citi](https://haszno.com/hu/allasok/kulso/543145) – London · **73**
-- [Global Payments Applications Support - Assistant Vice President - Citi](https://haszno.com/hu/allasok/kulso/543144) – Belfast · **73**
-- [Workforce Design Lead - Quilter](https://haszno.com/hu/allasok/kulso/543143) – London · **69**
-- [M&amp;A Tax Assistant Manager - Boutique Firm](https://haszno.com/hu/allasok/kulso/543142) – London · **71**
-- [Platform Engineer, Assistant Vice President - Citi](https://haszno.com/hu/allasok/kulso/543141) – London · **71**
-- [Business Manager - Quilter](https://haszno.com/hu/allasok/kulso/543140) – London · **73**
-- [Head of Cyber Security - Asset Management - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543139) – London · **71**
-- [Senior Product Engineer AI-first, Forward-Deployed, Vice President - Citi](https://haszno.com/hu/allasok/kulso/543137) – London · **73**
-- [Futures Derivatives Clearing FDC - EMEA Reconciliations Team Senior Analyst Assistant Vice President - Citi](https://haszno.com/hu/allasok/kulso/543136) – London · **71**
-- [Metals Front Office Risk Manager - Citi](https://haszno.com/hu/allasok/kulso/543135) – London · **71**
-- [Rates In-Business Market Risk Analyst - Vice President - London - Citi](https://haszno.com/hu/allasok/kulso/543134) – London · **73**
-- [Corporate Tax Senior Manager - Mid-tier firm](https://haszno.com/hu/allasok/kulso/541708) – London · **71**
-- [Corporate Tax Assistant Manager](https://haszno.com/hu/allasok/kulso/541707) – London · **71**
+- [Sanctions Project Manager - Vice President - SMBC](https://haszno.com/hu/allasok/kulso/543392) – London · **67**
+- [Sales and Billings Manager - Temp-perm](https://haszno.com/hu/allasok/kulso/543391) – Northampton · **71**
+- [Senior AI Engineer, Vice President - Citi](https://haszno.com/hu/allasok/kulso/543390) – London · **67**
+- [Process &amp; Controls Assessor - Quilter](https://haszno.com/hu/allasok/kulso/543389) – London · **67**
+- [Customer Service - Personal Banker - NatWest Group](https://haszno.com/hu/allasok/kulso/543388) – Ashford · **71**
+- [Senior Personal Banker - NatWest Group](https://haszno.com/hu/allasok/kulso/543387) – Aberdeen · **73**
+- [Senior Lead Counsel - Regulatory - Senior Vice President - Citi](https://haszno.com/hu/allasok/kulso/543386) – Belfast · **71**
+- [Senior Risk and Controls Manager - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543385) – Stirling · **69**
+- [Business Manager for Chief Technology Office - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543384) – Stirling · **69**
+- [VAT Manager - Fast-growth tax advisory firm](https://haszno.com/hu/allasok/kulso/543383) – London · **69**
+- [Senior Frontend Developer VP - Citi](https://haszno.com/hu/allasok/kulso/543382) – London · **69**
+- [Global Mobility Tax Senior Associate](https://haszno.com/hu/allasok/kulso/543381) – London · **69**
+- [Business Manager for Chief Technology Office - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543380) – London · **69**
+- [Head of Compliance SMF 16/17 - Part time](https://haszno.com/hu/allasok/kulso/543379) – London · **71**
+- [Head of Cyber Security - Life Business - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543378) – Stirling · **69**
+- [Product Engineer AI-First, Forward-Deployed - AVP - Citi](https://haszno.com/hu/allasok/kulso/543377) – London · **71**
+- [Head of IDAM Transformation - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543376) – Stirling · **71**
+- [Markets Operations Entry-Level Analyst - Citi](https://haszno.com/hu/allasok/kulso/543375) – Belfast · **69**
+- [Investment Banking Senior Analyst, Technology - Citi](https://haszno.com/hu/allasok/kulso/543374) – London · **71**
+- [Technology Business Manager AVP - SMBC](https://haszno.com/hu/allasok/kulso/543373) – London · **67**
+- [North West and IOM - Wealth Sales Consultant - Quilter](https://haszno.com/hu/allasok/kulso/543372) – London · **67**
+- [Head of Cyber Security - Life Business - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543370) – London · **69**
+- [Senior Transaction Monitoring &amp; Investigations Specialist 1LoD Asset Management - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543158) – London · **71**
+- [Customer Service, Personal Banker - NatWest Group](https://haszno.com/hu/allasok/kulso/543157) – Aberdeen · **71**
+- [Customer AI Transformation Lead, Commercial &amp; Institutional - NatWest Group](https://haszno.com/hu/allasok/kulso/543156) – London · **69**
+- [Group Financial Controller](https://haszno.com/hu/allasok/kulso/543155) – Gloucester · **71**
+- [Management Accountant - Part-time](https://haszno.com/hu/allasok/kulso/543154) – Bristol · **69**
+- [Accelerator Community Manager 23 Months - NatWest Group](https://haszno.com/hu/allasok/kulso/543153) – Liverpool · **69**
+- [Market Risk System Design - Director - SMBC](https://haszno.com/hu/allasok/kulso/543152) – London · **67**
+- [Finance Business Partner - Marketing &amp; Product - Aristocrat](https://haszno.com/hu/allasok/kulso/543151) – London · **71**
+- [Fixed income eTrading- Low Latency Engineer - AVP - London - Citi](https://haszno.com/hu/allasok/kulso/543150) – London · **69**
+- [AI Customer Transformation Manager - NatWest Group](https://haszno.com/hu/allasok/kulso/543149) – London · **69**
+- [Senior Fullstack Engineer - AI Platform, Vice President - Citi](https://haszno.com/hu/allasok/kulso/543148) – London · **69**
+- [Senior Platform Engineer, Vice President - Citi](https://haszno.com/hu/allasok/kulso/543147) – London · **69**
+- [Head of IDAM Transformation - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543146) – Edinburgh · **71**
+- [Senior Product Engineer AI-first, Forward-Deployed, VP - Citi](https://haszno.com/hu/allasok/kulso/543145) – London · **71**
+- [Global Payments Applications Support - Assistant Vice President - Citi](https://haszno.com/hu/allasok/kulso/543144) – Belfast · **71**
+- [Workforce Design Lead - Quilter](https://haszno.com/hu/allasok/kulso/543143) – London · **67**
+- [M&amp;A Tax Assistant Manager - Boutique Firm](https://haszno.com/hu/allasok/kulso/543142) – London · **69**
+- [Platform Engineer, Assistant Vice President - Citi](https://haszno.com/hu/allasok/kulso/543141) – London · **69**
+- [Business Manager - Quilter](https://haszno.com/hu/allasok/kulso/543140) – London · **71**
+- [Head of Cyber Security - Asset Management - M&amp;G plc.](https://haszno.com/hu/allasok/kulso/543139) – London · **69**
+- [Senior Product Engineer AI-first, Forward-Deployed, Vice President - Citi](https://haszno.com/hu/allasok/kulso/543137) – London · **71**
+- [Futures Derivatives Clearing FDC - EMEA Reconciliations Team Senior Analyst Assistant Vice President - Citi](https://haszno.com/hu/allasok/kulso/543136) – London · **69**
+- [Metals Front Office Risk Manager - Citi](https://haszno.com/hu/allasok/kulso/543135) – London · **69**
+- [Rates In-Business Market Risk Analyst - Vice President - London - Citi](https://haszno.com/hu/allasok/kulso/543134) – London · **71**
+- [Corporate Tax Senior Manager - Mid-tier firm](https://haszno.com/hu/allasok/kulso/541708) – London · **69**
+- [Corporate Tax Assistant Manager](https://haszno.com/hu/allasok/kulso/541707) – London · **69**
 - [Management Accountant - 6m Contract - Marks Sattin FS](https://haszno.com/hu/allasok/kulso/541685) – London · **73**
 
 ## Elbrus Partners Limited (1)
@@ -3206,9 +3206,9 @@ Haszno Score: **84**/100
 
 ## Flat Fee Recruiter (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Test Job Biscuit Sales Manager](https://haszno.com/hu/allasok/kulso/612584) – Leeds · **71**
+- [Test Job Biscuit Sales Manager](https://haszno.com/hu/allasok/kulso/612584) – Leeds · **66**
 
 ## Flex (1)
 
@@ -5319,14 +5319,14 @@ Haszno Score: **75**/100
 
 ## Marks Sattin (6)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Financial Planning and Analysis Manager](https://haszno.com/hu/allasok/kulso/621799) – Harrogate · **76**
 - [Portfolio Monitoring Consultant - Private Equity (Contract)](https://haszno.com/hu/allasok/kulso/618460) – London · **80**
 - [Policy Framework Project Lead](https://haszno.com/hu/allasok/kulso/612801) – Leeds · **80**
 - [Chief Accountant](https://haszno.com/hu/allasok/kulso/612384) – Colwyn Bay · **78**
 - [Administrator](https://haszno.com/hu/allasok/kulso/554689) – Leeds · **74**
-- [Management Accountant - 6m Contract](https://haszno.com/hu/allasok/kulso/541706) – London · **78**
+- [Management Accountant - 6m Contract](https://haszno.com/hu/allasok/kulso/541706) – London · **76**
 
 ## Marshall Wolfe (1)
 
@@ -5733,7 +5733,7 @@ Haszno Score: **77**/100
 
 ## Morgan Hunt Recruitment (8)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Young Persons Coach](https://haszno.com/hu/allasok/kulso/613760) – Manchester · **74**
 - [Tenancy Auditor](https://haszno.com/hu/allasok/kulso/613758) – Manchester · **76**
@@ -5741,8 +5741,8 @@ Haszno Score: **77**/100
 - [Interim HR Advisor](https://haszno.com/hu/allasok/kulso/613194) – London · **78**
 - [Unit4 Application Support Analyst - 1 Year Fixed-term](https://haszno.com/hu/allasok/kulso/612986) – London · **76**
 - [Exams Officer - East London](https://haszno.com/hu/allasok/kulso/543621) – Ilford · **76**
-- [Employment Advisor - East London](https://haszno.com/hu/allasok/kulso/543138) – East London · **76**
-- [Head of Apprenticeship Business Development](https://haszno.com/hu/allasok/kulso/541705) – Derby · **80**
+- [Employment Advisor - East London](https://haszno.com/hu/allasok/kulso/543138) – East London · **74**
+- [Head of Apprenticeship Business Development](https://haszno.com/hu/allasok/kulso/541705) – Derby · **78**
 
 ## Morgan Law (1)
 
@@ -6156,7 +6156,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [Senior Retail and CPG Account Manager](https://haszno.com/hu/allasok/kulso/576731) – UK Only · remote · **78**
+- [Senior Retail and CPG Account Manager](https://haszno.com/hu/allasok/kulso/576731) – UK Only · remote · **76**
 - [Senior Account Manager, Agentic AI Cyber Platform — UK&amp;I](https://haszno.com/hu/allasok/kulso/569212) – United Kingdom · **72**
 - [Senior Developer Relations Manager UK&amp;I](https://haszno.com/hu/allasok/kulso/569205) – United Kingdom · **72**
 - [Corporate Communications Specialist, EMEA](https://haszno.com/hu/allasok/kulso/569184) – United Kingdom · **72**
@@ -7123,11 +7123,11 @@ Haszno Score: **73**/100
 
 ## Quantum Scholars (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [AP/EOTAS Tutor](https://haszno.com/hu/allasok/kulso/544470) – Wokingham · **72**
 - [English and Literacy Tutor](https://haszno.com/hu/allasok/kulso/544063) – Minehead · **72**
-- [Primary Outreach Tutor](https://haszno.com/hu/allasok/kulso/541704) – Worcester · **74**
+- [Primary Outreach Tutor](https://haszno.com/hu/allasok/kulso/541704) – Worcester · **72**
 
 ## Qube recruitment (1)
 

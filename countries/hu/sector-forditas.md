@@ -1,8 +1,12 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-37 open jobs · 21 companies · Haszno Score 75/100
+38 open jobs · 22 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Thermo Fisher Scientific – Budapest · **82** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -118,6 +122,12 @@ Haszno Score: **77**/100
 Haszno Score: **87**/100
 
 - [Customer Relations Agent (Hungarian/English Speaker)](https://haszno.com/hu/allasok/kulso/44069) – Budapest · remote · **87**
+
+## Thermo Fisher Scientific (1)
+
+Haszno Score: **82**/100
+
+- [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Budapest · **82** · 🆕
 
 ## TransPerfect (2)
 

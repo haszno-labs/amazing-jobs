@@ -138,10 +138,10 @@ Haszno Score: **80**/100
 
 ## Client Server (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/625001) – Humanes de Madrid, Community of Madrid, Spain · remote · **76**
-- [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/613218) – Madrid, Community of Madrid, Spain · remote · **76**
+- [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/613218) – Madrid, Community of Madrid, Spain · remote · **71**
 
 ## CloudPay (1)
 
