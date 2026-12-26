@@ -372,9 +372,9 @@ Haszno Score: **78**/100
 
 ## Dynata (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Data Quality Engineer](https://haszno.com/hu/allasok/kulso/171132) – Hungary · remote · **73**
+- [Data Quality Engineer](https://haszno.com/hu/allasok/kulso/171132) – Hungary · remote · **76**
 
 ## Eaton (1)
 
@@ -718,10 +718,10 @@ Haszno Score: **70**/100
 
 ## KOSTAL Group (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Senior IT SAP EWM Specialist](https://haszno.com/hu/allasok/kulso/583507) – Budapest · remote · **73**
-- [Senior Solution Architect - E-Mobility (m/f/d)](https://haszno.com/hu/allasok/kulso/411927) – Hungary · remote · **78**
+- [Senior Solution Architect - E-Mobility (m/f/d)](https://haszno.com/hu/allasok/kulso/411927) – Hungary · remote · **75**
 
 ## KPMG Global Services Hungary (1)
 

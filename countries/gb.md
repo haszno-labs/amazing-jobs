@@ -1796,9 +1796,9 @@ Haszno Score: **75**/100
 
 ## Chubb (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/594838) – London, England, UK · **75**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/594838) – London, England, UK · **70**
 
 ## Churchill Howard Limited (1)
 

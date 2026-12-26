@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-167 open jobs · 116 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+168 open jobs · 117 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -264,6 +264,12 @@ Haszno Score: **78**/100
 
 - [Italian-Speaking Helpdesk Analyst](https://haszno.com/hu/allasok/kulso/660500) – Budapest · **78**
 
+## Givaudan (1)
+
+Haszno Score: **80**/100
+
+- [CC Support Office Representative](https://haszno.com/hu/allasok/kulso/708145) – Budapest · remote · **80**
+
 ## Global Assistance Zrt. (1)
 
 Haszno Score: **65**/100
@@ -509,12 +515,12 @@ Haszno Score: **79**/100
 
 ## OTP Bank (6)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Ügyfélforgalmi munkatárs Tapolca](https://haszno.com/hu/allasok/kulso/660571) – Tapolca · **88**
 - [Vállalkozói ügyfélkapcsolati tanácsadó - Törökszentmiklós](https://haszno.com/hu/allasok/kulso/585213) – Törökszentmiklós · **86**
 - [Ügyfélforgalmi munkatárs - 1173 Budapest Ferihegyi út 93.](https://haszno.com/hu/allasok/kulso/585212) – Budapest · **86**
-- [Zalaegerszegi Contact Center ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575299) – Zalaegerszeg · **86**
+- [Zalaegerszegi Contact Center ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575299) – Zalaegerszeg · **81**
 - [Contact Center értékesítési és ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575290) – Budapest · **88**
 - [Vállalkozói ügyfélkapcsolati tanácsadó - Törökszentmiklós](https://haszno.com/hu/allasok/kulso/490932) – Torokszentmiklos · **86**
 

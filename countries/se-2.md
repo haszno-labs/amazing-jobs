@@ -1,10 +1,22 @@
 # Sweden – Svédország
 
-11,878 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 104 new in 24 h
+11,883 open jobs · 2,604 companies · Haszno Score 74/100 · 🆕 109 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
+
+## Friskolan i Mariestad AB (1)
+
+Haszno Score: **70**/100
+
+- [Rektor, Lillängsskolan i Mareistad](https://haszno.com/hu/allasok/kulso/540974) – Mariestad · **70**
+
+## Friskolan Stellatus Ekonomisk förening (1)
+
+Haszno Score: **70**/100
+
+- [Resurs till skola och fritidshem sökes 65 %](https://haszno.com/hu/allasok/kulso/607475) – Karlstad · **70**
 
 ## Fröets Förskola Varberg Ekonomisk förening (1)
 
@@ -983,7 +995,7 @@ Haszno Score: **77**/100
 
 - [Erfarna svetsare för omgående anställning!](https://haszno.com/hu/allasok/kulso/543161) – Nybro · **75**
 - [Herrfrisörer sökes till SPA LOUNGE JKPG!](https://haszno.com/hu/allasok/kulso/541584) – Jönköping · **75**
-- [massörer sökes till SPA LOUNGE JKPG!](https://haszno.com/hu/allasok/kulso/541056) – Jönköping · **77**
+- [massörer sökes till SPA LOUNGE JKPG!](https://haszno.com/hu/allasok/kulso/541056) – Jönköping · **75**
 - [Betongarbetare - Jönköping](https://haszno.com/hu/allasok/kulso/541053) – Jönköping · **77**
 - [Betongarbetare - Nässjö](https://haszno.com/hu/allasok/kulso/541049) – Nässjö · **77**
 - [Betongarbetare - Habo](https://haszno.com/hu/allasok/kulso/541047) – Habo · **77**

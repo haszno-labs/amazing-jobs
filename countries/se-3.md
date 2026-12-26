@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,878 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 104 new in 24 h
+11,883 open jobs · 2,604 companies · Haszno Score 74/100 · 🆕 109 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -5952,9 +5952,9 @@ Haszno Score: **71**/100
 
 ## Sleep Good AB (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Waynes Coffee pkhuset](https://haszno.com/hu/allasok/kulso/541058) – Stockholm · **65**
+- [Waynes Coffee pkhuset](https://haszno.com/hu/allasok/kulso/541058) – Stockholm · **63**
 
 ## SM på vägen AB (1)
 

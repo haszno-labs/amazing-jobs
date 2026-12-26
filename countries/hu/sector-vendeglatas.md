@@ -194,12 +194,12 @@ Haszno Score: **78**/100
 
 ## Four Seasons (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Restaurant Hostess](https://haszno.com/hu/allasok/kulso/652391) – Budapest · **76**
 - [Assistant Restaurant Manager](https://haszno.com/hu/allasok/kulso/575325) – Budapest · **69**
 - [Múzsa Bar Bartender](https://haszno.com/hu/allasok/kulso/536688) – Budapest · **69**
-- [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/526795) – Hungary · **61**
+- [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/526795) – Hungary · **59**
 
 ## Fresh Corner Restaurants Kft. (3)
 

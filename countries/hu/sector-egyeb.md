@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-152 open jobs · 94 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+153 open jobs · 94 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -379,10 +379,10 @@ Haszno Score: **73**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (4)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **92**
-- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **92**
+- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **87**
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **87**
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **85**
 
@@ -428,10 +428,11 @@ Haszno Score: **79**/100
 - [Kutatási labor gyakornok](https://haszno.com/hu/allasok/kulso/559946) – Budapest IV. · **80**
 - [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/405082) – Budapest · **85**
 
-## MOL Group (2)
+## MOL Group (3)
 
 Haszno Score: **79**/100
 
+- [Polimer szegmens menedzsment üzlettámogatási gyakornok](https://haszno.com/hu/allasok/kulso/708141) – Budapest · **78**
 - [Group Job Architecture &amp; Design Expert](https://haszno.com/hu/allasok/kulso/681787) – Budapest · **80**
 - [Kockázatkezelési gyakornok](https://haszno.com/hu/allasok/kulso/640590) – Budapest · **78**
 

@@ -448,7 +448,7 @@
 ## Csorna (2)
 
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532419) – Shell Hungary Kereskedelmi Zrt. – Csorna · **80**
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Győri Tankerületi Központ – Csorna · **80**
+- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Győri Tankerületi Központ – Csorna · **75**
 
 ## Dalmand (1)
 
@@ -565,7 +565,7 @@
 - [Eger - Boltvezető, Kereskedelem](https://haszno.com/hu/allasok/kulso/659262) – Rossmann HU – Eger · **82**
 - [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Mvm Emasz Aramhalozati Kft. – Eger · **78**
 - [Production Planner](https://haszno.com/hu/allasok/kulso/546196) – Emerson Automation Fcp Kft. – Eger · **78**
-- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Egri Tankerületi Központ – Eger · **75**
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Egri Tankerületi Központ – Eger · **70**
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/522982) – Bardi Auto Zrt. – Eger · **75**
 - [Pék- és sütőipari termékgyártó munkatársak](https://haszno.com/hu/allasok/kulso/484016) – Hesi Sutoipari Kft. – Eger · **73**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/562050) – Mind-Diák Iskolaszövetkezet – Eger · **78**
@@ -805,7 +805,7 @@
 
 ## Hajdúnánás (1)
 
-- [Univerzális tanácsadó - Hajdúnánás](https://haszno.com/hu/allasok/kulso/575301) – OTP Bank – Hajdúnánás · **84**
+- [Univerzális tanácsadó - Hajdúnánás](https://haszno.com/hu/allasok/kulso/575301) – OTP Bank – Hajdúnánás · **79**
 
 ## Hajdusamson (2)
 

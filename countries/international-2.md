@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,285 open jobs · 1,620 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
+5,285 open jobs · 1,621 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1040,10 +1040,10 @@ Haszno Score: **80**/100
 
 ## Onapsis (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Account Executive - EMEA (m/f/d)](https://haszno.com/hu/allasok/kulso/477376) – remote · **76**
-- [Sales Engineer - EMEA (m/f/d)](https://haszno.com/hu/allasok/kulso/411928) – remote · **74**
+- [Sales Engineer - EMEA (m/f/d)](https://haszno.com/hu/allasok/kulso/411928) – remote · **71**
 
 ## One Click LCA (4)
 
@@ -1180,9 +1180,9 @@ Haszno Score: **73**/100
 
 ## Orbis Operations LLC (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/525787) – remote · **79**
+- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/525787) – remote · **81**
 
 ## Orderly Network (1)
 
@@ -2343,7 +2343,7 @@ Haszno Score: **72**/100
 Haszno Score: **76**/100
 
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/510768) – remote · **80**
-- [Solution Architect](https://haszno.com/hu/allasok/kulso/411931) – remote · **78**
+- [Solution Architect](https://haszno.com/hu/allasok/kulso/411931) – remote · **75**
 - [Senior SRE (AI Native)](https://haszno.com/hu/allasok/kulso/330078) – remote · **75**
 - [Principal Architect – HPC &amp; AI (NVidia ecosystem)](https://haszno.com/hu/allasok/kulso/330074) – remote · **75**
 - [Domain Architect - AI Networking](https://haszno.com/hu/allasok/kulso/330072) – remote · **77**
@@ -2633,12 +2633,12 @@ Haszno Score: **71**/100
 
 ## Salve.Inno Consulting (4)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Affiliate Manager (German Speaking)](https://haszno.com/hu/allasok/kulso/631922) – remote · **82**
-- [AI/LLM Engineer (Model Fine-Tuning &amp; Conversational AI)](https://haszno.com/hu/allasok/kulso/406654) – remote · **73**
-- [Senior Product Designer (AI &amp; Consumer Experiences)](https://haszno.com/hu/allasok/kulso/348993) – remote · **68**
-- [Social Media Marketing Specialist with Russian](https://haszno.com/hu/allasok/kulso/170101) – remote · **68**
+- [Affiliate Manager (German Speaking)](https://haszno.com/hu/allasok/kulso/631922) – remote · **85**
+- [AI/LLM Engineer (Model Fine-Tuning &amp; Conversational AI)](https://haszno.com/hu/allasok/kulso/406654) – remote · **76**
+- [Senior Product Designer (AI &amp; Consumer Experiences)](https://haszno.com/hu/allasok/kulso/348993) – remote · **71**
+- [Social Media Marketing Specialist with Russian](https://haszno.com/hu/allasok/kulso/170101) – remote · **71**
 
 ## Sam Media (1)
 
@@ -2650,7 +2650,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **80**/100
 
-- [Account Executive, Mid-Market - DACH](https://haszno.com/hu/allasok/kulso/683775) – Germany, United Kingdom · remote · **80** · 🆕
+- [Account Executive, Mid-Market - DACH](https://haszno.com/hu/allasok/kulso/683775) – Germany, United Kingdom · remote · **80**
 
 ## Sanas.ai (1)
 
@@ -3263,9 +3263,9 @@ Haszno Score: **67**/100
 
 ## SPD Technology (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Client Partner](https://haszno.com/hu/allasok/kulso/527833) – remote · **73**
+- [Client Partner](https://haszno.com/hu/allasok/kulso/527833) – remote · **71**
 
 ## SpeedlineHub (4)
 
@@ -3690,9 +3690,9 @@ Haszno Score: **67**/100
 
 ## Synthlane Technologies Private Limited (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Agentic AI Lead (Architect)](https://haszno.com/hu/allasok/kulso/411933) – remote · **83**
+- [Agentic AI Lead (Architect)](https://haszno.com/hu/allasok/kulso/411933) – remote · **80**
 
 ## Systemic Justice (1)
 
@@ -5525,7 +5525,7 @@ Haszno Score: **74**/100
 
 - [Python Resource Request - EU region with American Working Hours](https://haszno.com/hu/allasok/kulso/214220) – remote · **78**
 - [Clustering &amp; Pacemaker Expertise](https://haszno.com/hu/allasok/kulso/174767) – remote · **76**
-- [SAP ABAP Consultant Generative AI SDK Development - Germany](https://haszno.com/hu/allasok/kulso/173904) – remote · **78**
+- [SAP ABAP Consultant Generative AI SDK Development - Germany](https://haszno.com/hu/allasok/kulso/173904) – remote · **74**
 - [Junior Planisware Configuration](https://haszno.com/hu/allasok/kulso/167493) – remote · **74**
 - [AvantGard Quantum IT Analyst](https://haszno.com/hu/allasok/kulso/163437) – remote · **66**
 

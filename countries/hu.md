@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-4,531 open jobs · 1,830 companies · Haszno Score 77/100 · 🆕 127 new in 24 h
+4,539 open jobs · 1,830 companies · Haszno Score 77/100 · 🆕 129 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -11,8 +11,8 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,527 | 28 |
-| [Debrecen](hu/city-debrecen.md) | 116 | 5 |
+| [Budapest](hu/city-budapest.md) | 1,534 | 29 |
+| [Debrecen](hu/city-debrecen.md) | 117 | 6 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 79 | 3 |
 | [Miskolc](hu/city-miskolc.md) | 70 | 1 |
 | [Győr](hu/city-gyor.md) | 68 |  |
@@ -50,10 +50,10 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 589 | 20 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 547 | 8 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 550 | 9 |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 466 | 5 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 384 | 5 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 380 | 13 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 385 | 5 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 381 | 14 |
 | [IT](hu/sector-it.md) | 375 | 5 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 348 | 5 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 316 | 12 |
@@ -62,18 +62,20 @@
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 199 | 15 |
 | [Marketing](hu/sector-marketing.md) | 176 | 3 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 173 | 12 |
-| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 167 | 3 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 152 | 10 |
+| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 168 | 3 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 153 | 10 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 79 | 1 |
 | [Legal – Jog](hu/sector-jog.md) | 64 |  |
 | [AI – MI](hu/sector-ai.md) | 47 |  |
 | [Cleaning – Takarítás](hu/sector-takaritas.md) | 47 |  |
-| [Translation – Fordítás](hu/sector-forditas.md) | 39 | 2 |
+| [Translation – Fordítás](hu/sector-forditas.md) | 40 | 2 |
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 26 | 1 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (127)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (129)
 
+- [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – CATL Debrecen – Debrecen · **76** · 🆕
+- [Order Manager Trainee](https://haszno.com/hu/allasok/kulso/708149) – Omterra – Budapest · **82** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707396) – Mindrift – Hungary · **72** · 🆕
 - [Statutory and Accounting Manager Assistant](https://haszno.com/hu/allasok/kulso/706654) – Viatris – Budapest · **81** · 🆕
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Valeo – Veszprém · **80** · 🆕
@@ -112,6 +114,4 @@
 - [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Smart Grid Solutions Kft. – Székesfehérvár · **78** · 🆕
 - [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – ASSA ABLOY Group – Székesfehérvár · **78** · 🆕
 - [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Thermo Fisher Scientific – Hungary · **72** · 🆕
-- [Lease Administration Analyst](https://haszno.com/hu/allasok/kulso/696532) – Cushman Wakefield Kft. – Budapest · **82** · 🆕
-- [CNC gépkezelő és programozó ( Balatonlelle )](https://haszno.com/hu/allasok/kulso/703626) – Forum Plussz Kft. – Balatonlelle · **78** · 🆕
-- … 87 more, marked 🆕 in [the company list](hu/companies.md)
+- … 89 more, marked 🆕 in [the company list](hu/companies.md)

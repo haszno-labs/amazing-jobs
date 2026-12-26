@@ -783,10 +783,10 @@ Haszno Score: **70**/100
 
 ## Dynata (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/530236) – Hungary · remote · **80**
-- [Data Quality Engineer](https://haszno.com/hu/allasok/kulso/171132) – Hungary · remote · **73**
+- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/530236) – Hungary · remote · **83**
+- [Data Quality Engineer](https://haszno.com/hu/allasok/kulso/171132) – Hungary · remote · **76**
 
 ## E.ON Ügyfélszolgálati Kft. (1)
 
@@ -1050,9 +1050,9 @@ Haszno Score: **64**/100
 
 ## Four Seasons (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/526795) – Hungary · **61**
+- [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/526795) – Hungary · **59**
 - [Spa &amp; Wellness Manager](https://haszno.com/hu/allasok/kulso/526787) – Hungary · **59**
 
 ## Foxpost Kft. (1)
@@ -1652,10 +1652,10 @@ Haszno Score: **70**/100
 
 ## KOSTAL Group (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Global Compensation &amp; Benefits Specialist](https://haszno.com/hu/allasok/kulso/523504) – Hungary · **61**
-- [Senior Solution Architect - E-Mobility (m/f/d)](https://haszno.com/hu/allasok/kulso/411927) – Hungary · remote · **78**
+- [Senior Solution Architect - E-Mobility (m/f/d)](https://haszno.com/hu/allasok/kulso/411927) – Hungary · remote · **75**
 - [Global Compensation &amp; Benefits Specialist](https://haszno.com/hu/allasok/kulso/183579) – Hungary · remote · **75**
 
 ## Közép-Pesti Tankerületi Központ (2)

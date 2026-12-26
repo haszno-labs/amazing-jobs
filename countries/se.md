@@ -1,13 +1,18 @@
 # Sweden – Svédország
 
-11,878 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 104 new in 24 h
+11,883 open jobs · 2,604 companies · Haszno Score 74/100 · 🆕 109 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (104)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (109)
 
+- [Taxiförare sökes till Taxi Do AB i Arvika och Årjäng](https://haszno.com/hu/allasok/kulso/707631) – Taxi Do AB – Åmål · **75** · 🆕
+- [Försäljning personal](https://haszno.com/hu/allasok/kulso/707630) – TURFquick AB – Nynäshamn · **77** · 🆕
+- [Kreativ kollega till färgmärket Tegora, Linköping](https://haszno.com/hu/allasok/kulso/707632) – Cria Nordic AB – Linköping · **77** · 🆕
+- [Innesäljare](https://haszno.com/hu/allasok/kulso/707633) – ARTi Sweden AB – Uppsala · **77** · 🆕
+- [Kock - Restaurang](https://haszno.com/hu/allasok/kulso/707634) – Bramsburgers AB – Stockholm · **70** · 🆕
 - [KMA-specialist \| Göteborg](https://haszno.com/hu/allasok/kulso/705608) – Jobway AB – Göteborg · **82** · 🆕
 - [Wist Last &amp; Buss söker tekniker till Arlandastad](https://haszno.com/hu/allasok/kulso/705607) – Wist Last &amp; Buss AB – Sigtuna · **77** · 🆕
 - [Utbildad barnskötare](https://haszno.com/hu/allasok/kulso/705606) – Solstugans Förskola i Viksta Ekonomisk förening – Uppsala · **72** · 🆕
@@ -43,12 +48,7 @@
 - [leverans och installation av vitvaror](https://haszno.com/hu/allasok/kulso/697588) – RAGNAR EL AB – Hudiksvall · **75** · 🆕
 - [Operatör med känsla för underhåll och mekanik sökes!](https://haszno.com/hu/allasok/kulso/697589) – Wikan Personal AB – Örkelljunga · **82** · 🆕
 - [Operatör med känsla för teknik och kvalitet](https://haszno.com/hu/allasok/kulso/697590) – Wikan Personal AB – Markaryd · **82** · 🆕
-- [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/697591) – Getdet AB – Stockholm · **78** · 🆕
-- [Engagerade operatörer sökes till företag söder om Ljungby](https://haszno.com/hu/allasok/kulso/697592) – Wikan Personal AB – Ljungby · **82** · 🆕
-- [Vikariat](https://haszno.com/hu/allasok/kulso/697593) – PK möbler sälj AB – Borlänge · **75** · 🆕
-- [Heltid Pizzabagare till Pazzi Vasastan Neapolitansk pizza i Stockholm](https://haszno.com/hu/allasok/kulso/697594) – Restaurang Fortunato AB – Stockholm · **75** · 🆕
-- [Driven CNC-operatör till tillverkande industri](https://haszno.com/hu/allasok/kulso/697595) – Wikan Personal AB – Växjö · **80** · 🆕
-- … 64 more, marked 🆕 in the company list (all parts)
+- … 69 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -1079,7 +1079,7 @@ Haszno Score: **77**/100
 
 ## Aleris Sjukvård AB (15)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Jobba extra som sjuksköterska hos ASIH Botkyrka/Huddinge](https://haszno.com/hu/allasok/kulso/700177) – Botkyrka · **80**
 - [Sjuksköterskor sökes för extraarbete till Aleris Rehab Station](https://haszno.com/hu/allasok/kulso/634731) – Solna · **82**
@@ -1091,10 +1091,10 @@ Haszno Score: **80**/100
 - [Nu söker vi en sjuksköterska till Aleris ASIH i Sollentuna](https://haszno.com/hu/allasok/kulso/583982) – Sollentuna · **77**
 - [Är du läkare/underläkare och nyfiken på ASIH? Sök till oss på Aleris](https://haszno.com/hu/allasok/kulso/542438) – Stockholm · **80**
 - [Specialistläkare infektionssjukdomar, Aleris Vaccination och Resemedicin](https://haszno.com/hu/allasok/kulso/541683) – Stockholm · **75**
-- [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541062) – Solna · **82**
-- [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541061) – Täby · **82**
-- [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541059) – Sollentuna · **82**
-- [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541057) – Stockholm · **82**
+- [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541062) – Solna · **80**
+- [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541061) – Täby · **80**
+- [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541059) – Sollentuna · **80**
+- [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541057) – Stockholm · **80**
 - [Undersköterska till Aleris Basal hemsjukvård](https://haszno.com/hu/allasok/kulso/541055) – Stockholm · **82**
 
 ## Alert Senior i Västerås AB (6)
@@ -1611,9 +1611,9 @@ Haszno Score: **75**/100
 
 ## Anita Beauty AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Anita Beauty söker nagelteknolog](https://haszno.com/hu/allasok/kulso/541060) – Linköping · **70**
+- [Anita Beauty söker nagelteknolog](https://haszno.com/hu/allasok/kulso/541060) – Linköping · **68**
 
 ## Anns hemstädning AB (1)
 
@@ -1907,6 +1907,12 @@ Haszno Score: **74**/100
 Haszno Score: **62**/100
 
 - [Målare/Ytbehandlare](https://haszno.com/hu/allasok/kulso/577534) – Östhammar · **62**
+
+## ARTi Sweden AB (1)
+
+Haszno Score: **77**/100
+
+- [Innesäljare](https://haszno.com/hu/allasok/kulso/707633) – Uppsala · **77** · 🆕
 
 ## Arvika kommun (5)
 
@@ -3221,6 +3227,12 @@ Haszno Score: **77**/100
 
 - [Platschef](https://haszno.com/hu/allasok/kulso/623109) – Vänersborg · **77**
 
+## Bramsburgers AB (1)
+
+Haszno Score: **70**/100
+
+- [Kock - Restaurang](https://haszno.com/hu/allasok/kulso/707634) – Stockholm · **70** · 🆕
+
 ## Branäs Fritidscenter AB (1)
 
 Haszno Score: **77**/100
@@ -4337,6 +4349,12 @@ Haszno Score: **76**/100
 Haszno Score: **71**/100
 
 - [Demonstratör i matbutik i Sollefteå med omnejd](https://haszno.com/hu/allasok/kulso/541354) – Sollefteå · **71**
+
+## Cria Nordic AB (1)
+
+Haszno Score: **77**/100
+
+- [Kreativ kollega till färgmärket Tegora, Linköping](https://haszno.com/hu/allasok/kulso/707632) – Linköping · **77** · 🆕
 
 ## Crownstone entreprenad AB (1)
 
@@ -5607,9 +5625,9 @@ Haszno Score: **77**/100
 
 ## Eventbagaget AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Megaloppis i Södertälje - vi söker personal!](https://haszno.com/hu/allasok/kulso/541063) – Södertälje · **77**
+- [Megaloppis i Södertälje - vi söker personal!](https://haszno.com/hu/allasok/kulso/541063) – Södertälje · **75**
 
 ## Evidensia Sverige AB (3)
 
@@ -6856,15 +6874,3 @@ Haszno Score: **78**/100
 - [Backendutvecklare inom Cloud till högteknologiskt företag](https://haszno.com/hu/allasok/kulso/542271) – Stockholm · **75**
 - [Senior Backendutvecklare inom Cloud!](https://haszno.com/hu/allasok/kulso/542168) – Stockholm · **75**
 - [Delivery Engineer till spännande verksamhet inom Marin Teknik i Göteborg!](https://haszno.com/hu/allasok/kulso/541431) – Göteborg · **75**
-
-## Friskolan i Mariestad AB (1)
-
-Haszno Score: **70**/100
-
-- [Rektor, Lillängsskolan i Mareistad](https://haszno.com/hu/allasok/kulso/540974) – Mariestad · **70**
-
-## Friskolan Stellatus Ekonomisk förening (1)
-
-Haszno Score: **70**/100
-
-- [Resurs till skola och fritidshem sökes 65 %](https://haszno.com/hu/allasok/kulso/607475) – Karlstad · **70**

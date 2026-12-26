@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,802 open jobs · 6,819 companies · Haszno Score 72/100 · 🆕 410 new in 24 h
+9,802 open jobs · 6,819 companies · Haszno Score 72/100 · 🆕 408 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -171,9 +171,9 @@ Haszno Score: **65**/100
 
 ## Dynata (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Senior AI Solution Architect](https://haszno.com/hu/allasok/kulso/485447) – United States · **68**
+- [Senior AI Solution Architect](https://haszno.com/hu/allasok/kulso/485447) – United States · **71**
 
 ## Dyverse (1)
 

@@ -1,6 +1,6 @@
 # India
 
-328 open jobs · 218 companies · Haszno Score 72/100 · 🆕 19 new in 24 h
+331 open jobs · 218 companies · Haszno Score 72/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -395,12 +395,14 @@ Haszno Score: **65**/100
 
 - [Media Analyst](https://haszno.com/hu/allasok/kulso/533996) – India · **65**
 
-## Ecolab (4)
+## Ecolab (6)
 
 Haszno Score: **74**/100
 
+- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/708182) – Bengaluru East, Karnataka, India · **76**
+- [Sr AI Engineer](https://haszno.com/hu/allasok/kulso/708180) – Bengaluru East, Karnataka, India · **76**
 - [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/663269) – Bengaluru East, Karnataka, India · **76**
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **80**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **75**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **71**
 - [Sr.AI Engineer](https://haszno.com/hu/allasok/kulso/582136) – Bengaluru East, Karnataka, India · **69**
 
@@ -751,10 +753,11 @@ Haszno Score: **75**/100
 - [Data Architect/Data Product Owner](https://haszno.com/hu/allasok/kulso/638018) – India · **77**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/573519) – India · **72**
 
-## Litmus7 (2)
+## Litmus7 (3)
 
 Haszno Score: **75**/100
 
+- [Senior AIML Engineer](https://haszno.com/hu/allasok/kulso/708178) – Bengaluru, Karnataka, India · **76**
 - [Senior AIML Engineer](https://haszno.com/hu/allasok/kulso/686983) – Kochi, Kerala, India · **76**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/664507) – Trivandrum, Kerala, India · **74**
 

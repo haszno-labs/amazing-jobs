@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,002 open jobs · 528 companies · Haszno Score 72/100 · 🆕 24 new in 24 h
+2,002 open jobs · 528 companies · Haszno Score 72/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Psihologi Clinicieni](https://haszno.com/hu/allasok/kulso/683060) – ID INTELLIGENCE SRL – București · **78** · 🆕
 - [BI &amp; DWH Architect](https://haszno.com/hu/allasok/kulso/683061) – NEW BUSINESS DIMENSIONS S.R.L. – București · **76** · 🆕
@@ -25,11 +25,6 @@
 - [Medic Diabet Nutriție](https://haszno.com/hu/allasok/kulso/683076) – CARDIOMETABOLIC GROUP SRL – București · **78** · 🆕
 - [BI Technical Analyst](https://haszno.com/hu/allasok/kulso/683077) – NEW BUSINESS DIMENSIONS S.R.L. – București · **76** · 🆕
 - [Customer Success Engineer Romania](https://haszno.com/hu/allasok/kulso/684563) – Recruitee – Romania · **77** · 🆕
-- [Manager, People applications](https://haszno.com/hu/allasok/kulso/681918) – Veeam – București · remote · **76** · 🆕
-- [Associate Account Executive, Velocity Inside Sales ( French…](https://haszno.com/hu/allasok/kulso/681919) – Veeam – București · **80** · 🆕
-- [Team Leader, Sales Development, UK&amp;I](https://haszno.com/hu/allasok/kulso/681920) – Veeam – București · **78** · 🆕
-- [Account Executive, Commercial Inside Sales ( UK&amp;I)](https://haszno.com/hu/allasok/kulso/681921) – Veeam – București · **80** · 🆕
-- [Mechanical Application Engineer](https://haszno.com/hu/allasok/kulso/681922) – Schaeffler – Brașov · **80** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -3260,9 +3255,9 @@ Haszno Score: **70**/100
 
 ## PHINIA (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Business-Development-Specialist-located-in-Bulgaria](https://haszno.com/hu/allasok/kulso/544240) – Iași (Iași) · **71**
+- [Business-Development-Specialist-located-in-Bulgaria](https://haszno.com/hu/allasok/kulso/544240) – Iași (Iași) · **69**
 
 ## Plexus (23)
 
@@ -3786,7 +3781,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Mechanical Application Engineer](https://haszno.com/hu/allasok/kulso/681922) – Brașov · **80** · 🆕
+- [Mechanical Application Engineer](https://haszno.com/hu/allasok/kulso/681922) – Brașov · **80**
 - [IT Security Governance &amp; Risk Professional](https://haszno.com/hu/allasok/kulso/645433) – Brașov · **80**
 - [Mechanical Eng.](https://haszno.com/hu/allasok/kulso/645432) – Brașov · **82**
 - [Mechanical Techn.](https://haszno.com/hu/allasok/kulso/645431) – Brașov · **80**
@@ -3820,7 +3815,7 @@ Haszno Score: **76**/100
 - [Gestionar](https://haszno.com/hu/allasok/kulso/553807) – Brașov · **72**
 - [IT Solutions Engineer - EntraID &amp; Active Directory](https://haszno.com/hu/allasok/kulso/553804) – Brașov · **78**
 - [Electricin mentananta](https://haszno.com/hu/allasok/kulso/550017) – Brașov · **72**
-- [Embedded Software Eng.](https://haszno.com/hu/allasok/kulso/544239) – Brașov · **80**
+- [Embedded Software Eng.](https://haszno.com/hu/allasok/kulso/544239) – Brașov · **78**
 
 ## Sediul Regional Aricestii (1)
 
@@ -4448,10 +4443,10 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Account Executive, Commercial Inside Sales ( UK&amp;I)](https://haszno.com/hu/allasok/kulso/681921) – București · **80** · 🆕
-- [Team Leader, Sales Development, UK&amp;I](https://haszno.com/hu/allasok/kulso/681920) – București · **78** · 🆕
-- [Associate Account Executive, Velocity Inside Sales ( French…](https://haszno.com/hu/allasok/kulso/681919) – București · **80** · 🆕
-- [Manager, People applications](https://haszno.com/hu/allasok/kulso/681918) – București · remote · **76** · 🆕
+- [Account Executive, Commercial Inside Sales ( UK&amp;I)](https://haszno.com/hu/allasok/kulso/681921) – București · **80**
+- [Team Leader, Sales Development, UK&amp;I](https://haszno.com/hu/allasok/kulso/681920) – București · **78**
+- [Associate Account Executive, Velocity Inside Sales ( French…](https://haszno.com/hu/allasok/kulso/681919) – București · **80**
+- [Manager, People applications](https://haszno.com/hu/allasok/kulso/681918) – București · remote · **76**
 - [Tax Manager](https://haszno.com/hu/allasok/kulso/612117) – București · remote · **76**
 - [Associate Account Executive, Velocity Inside Sales with…](https://haszno.com/hu/allasok/kulso/612116) – București · **80**
 - [Associate Account Executive, Velocity Inside Sales (Italian…](https://haszno.com/hu/allasok/kulso/612115) – București · **80**
@@ -4459,10 +4454,10 @@ Haszno Score: **77**/100
 - [Senior Associate Channel Representative with German](https://haszno.com/hu/allasok/kulso/612113) – București · **78**
 - [Junior Marketing Data Analyst](https://haszno.com/hu/allasok/kulso/554455) – București · **74**
 - [Tax Manager](https://haszno.com/hu/allasok/kulso/554453) – București · remote · **74**
-- [Associate Account Executive, Commercial Inside Sales…](https://haszno.com/hu/allasok/kulso/544238) – București · **80**
-- [Sales Development Representative, Channel](https://haszno.com/hu/allasok/kulso/544237) – București · **76**
-- [Senior Sales Development Representative, with French…](https://haszno.com/hu/allasok/kulso/544236) – București · **78**
-- [Analytics Engineer, Data Management](https://haszno.com/hu/allasok/kulso/544235) – București · remote · **76**
+- [Associate Account Executive, Commercial Inside Sales…](https://haszno.com/hu/allasok/kulso/544238) – București · **78**
+- [Sales Development Representative, Channel](https://haszno.com/hu/allasok/kulso/544237) – București · **74**
+- [Senior Sales Development Representative, with French…](https://haszno.com/hu/allasok/kulso/544236) – București · **76**
+- [Analytics Engineer, Data Management](https://haszno.com/hu/allasok/kulso/544235) – București · remote · **74**
 
 ## Vel Pitar (3)
 

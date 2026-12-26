@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,802 open jobs · 6,819 companies · Haszno Score 72/100 · 🆕 410 new in 24 h
+9,802 open jobs · 6,819 companies · Haszno Score 72/100 · 🆕 408 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -710,13 +710,13 @@ Haszno Score: **66**/100
 
 ## MaintainX (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior Project and Program Manager, Marketing Brand Creative](https://haszno.com/hu/allasok/kulso/652052) – United States · remote · **76**
 - [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/623727) – Austin, TX · **78**
 - [Inside Sales Representative - Enterprise](https://haszno.com/hu/allasok/kulso/602394) – United States · remote · **80**
 - [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/602393) – United States · remote · **80**
-- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/594836) – San Francisco, CA · **78**
+- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/594836) – San Francisco, CA · **73**
 
 ## Majestic Steakhouse, LLC (1)
 

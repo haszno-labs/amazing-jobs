@@ -78,9 +78,9 @@ Haszno Score: **82**/100
 
 ## OTP Bank (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Zalaegerszegi Contact Center ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575299) – Zalaegerszeg · **86**
+- [Zalaegerszegi Contact Center ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575299) – Zalaegerszeg · **81**
 
 ## Pernix Pharma Kft. (1)
 

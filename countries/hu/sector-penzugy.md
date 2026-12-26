@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-384 open jobs · 223 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+385 open jobs · 224 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -379,6 +379,12 @@ Haszno Score: **77**/100
 
 - [Ütemterv- és pénzügyi koordinátor](https://haszno.com/hu/allasok/kulso/575337) – Paks · **73**
 - [Ütemterv- és pénzügyi koordinátor](https://haszno.com/hu/allasok/kulso/491016) – Paks · **81**
+
+## Eaton (1)
+
+Haszno Score: **80**/100
+
+- [EMEA Projects Document Controller](https://haszno.com/hu/allasok/kulso/708144) – Budapest · **80**
 
 ## Eatrend Kft. (1)
 

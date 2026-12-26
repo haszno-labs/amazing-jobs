@@ -360,9 +360,9 @@ Haszno Score: **78**/100
 
 ## Egri Tankerületi Központ (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **75**
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **70**
 
 ## Enloyd Kft. (1)
 
@@ -521,10 +521,10 @@ Haszno Score: **76**/100
 
 ## Győri Tankerületi Központ (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **82**
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **80**
+- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **75**
 
 ## Haier Kereskedelmi Hutestechnika Kft. (1)
 

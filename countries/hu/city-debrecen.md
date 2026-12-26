@@ -1,11 +1,12 @@
 # Debrecen · Hungary – Magyarország
 
-116 open jobs · 73 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+117 open jobs · 73 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – CATL Debrecen – Debrecen · **76** · 🆕
 - [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Mav Palyamukodtetesi Zrt. – Debrecen · **88** · 🆕
 - [Dagasztó](https://haszno.com/hu/allasok/kulso/703543) – Adecco Kft. – Debrecen · **85** · 🆕
 - [Cukrász / Senior cukrász](https://haszno.com/hu/allasok/kulso/703545) – Adecco Kft. – Debrecen · **85** · 🆕
@@ -76,10 +77,11 @@ Haszno Score: **69**/100
 
 - [Egészségmenedzsment vezető - Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/143189) – Debrecen · **69**
 
-## CATL Debrecen (3)
+## CATL Debrecen (4)
 
 Haszno Score: **74**/100
 
+- [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – Debrecen · **76** · 🆕
 - [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **76**
 - [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **76**
 - [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **69**

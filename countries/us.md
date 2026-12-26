@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,802 open jobs · 6,819 companies · Haszno Score 72/100 · 🆕 410 new in 24 h
+9,802 open jobs · 6,819 companies · Haszno Score 72/100 · 🆕 408 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (410)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (408)
 
 - [Sales and Catering Mgr. Skill Advisor - Past Hotel Sales Experience only](https://haszno.com/hu/allasok/kulso/707394) – Hospitality Softnet Inc. – United States · **78** · 🆕
 - [Global Senior Manager, Business Development](https://haszno.com/hu/allasok/kulso/707395) – Dot Compliance – United States · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Systems Administrator (Senior)](https://haszno.com/hu/allasok/kulso/707573) – Leidos – United States · **77** · 🆕
 - [Solutions Architect Sr Principal](https://haszno.com/hu/allasok/kulso/707578) – General Dynamics Information Technology – United States · **77** · 🆕
 - [Bilingual Customer Care Representative](https://haszno.com/hu/allasok/kulso/707584) – Assurant – United States · **70** · 🆕
-- … 370 more, marked 🆕 in the company list (all parts)
+- … 368 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -6789,7 +6789,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/681265) – New York, NY · **80** · 🆕
+- [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/681265) – New York, NY · **80**
 - [Full-stack Engineer 5, Shopping Tech](https://haszno.com/hu/allasok/kulso/517267) – United States · **70**
 - [Enterprise Sales Development Representative - Capital One Software](https://haszno.com/hu/allasok/kulso/517169) – United States · **70**
 
@@ -9816,9 +9816,9 @@ Haszno Score: **74**/100
 
 ## Crexi (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/579192) – Los Angeles, CA · remote · **73**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/579192) – Los Angeles, CA · remote · **68**
 
 ## CRGP (1)
 
@@ -9970,7 +9970,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **76**/100
 
-- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/682465) – Chicago, IL · **76** · 🆕
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/682465) – Chicago, IL · **76**
 
 ## Crowe &amp; Furr Farms (1)
 

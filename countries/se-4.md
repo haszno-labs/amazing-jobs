@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,878 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 104 new in 24 h
+11,883 open jobs · 2,604 companies · Haszno Score 74/100 · 🆕 109 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2070,6 +2070,12 @@ Haszno Score: **57**/100
 
 - [Taxiförare](https://haszno.com/hu/allasok/kulso/606929) – Ulricehamn · **57**
 
+## Taxi Do AB (1)
+
+Haszno Score: **75**/100
+
+- [Taxiförare sökes till Taxi Do AB i Arvika och Årjäng](https://haszno.com/hu/allasok/kulso/707631) – Åmål · **75** · 🆕
+
 ## TBG Consult AB (1)
 
 Haszno Score: **76**/100
@@ -2974,6 +2980,12 @@ Haszno Score: **69**/100
 Haszno Score: **62**/100
 
 - [Simlärare och platsansvarig till TSK Arena - dagtid](https://haszno.com/hu/allasok/kulso/542732) – Sollentuna · **62**
+
+## TURFquick AB (1)
+
+Haszno Score: **77**/100
+
+- [Försäljning personal](https://haszno.com/hu/allasok/kulso/707630) – Nynäshamn · **77** · 🆕
 
 ## TZ-shops South Sweden AB (1)
 

@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-436 open jobs · 265 companies · Haszno Score 73/100 · 🆕 51 new in 24 h
+436 open jobs · 265 companies · Haszno Score 73/100 · 🆕 49 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (51)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
 
 - [Remote Benefits Solutions Consultant](https://haszno.com/hu/allasok/kulso/707414) – AO Central – Canada · **75** · 🆕
 - [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – BMO – Canada · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Work From Home - Client Services Coordinator](https://haszno.com/hu/allasok/kulso/689756) – AO Central – Canada · **75** · 🆕
 - [Work From Home - Client Benefits Planner](https://haszno.com/hu/allasok/kulso/689758) – AO Central – Canada · **75** · 🆕
 - [Digital Project Manager](https://haszno.com/hu/allasok/kulso/689851) – 6ix – Canada · **73** · 🆕
-- … 11 more, marked 🆕 in the company list (all parts)
+- … 9 more, marked 🆕 in the company list (all parts)
 
 ## 3M Consultancy (1)
 
@@ -1739,12 +1739,12 @@ Haszno Score: **65**/100
 
 ## Workleap (4)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Software Development Manager - ShareGate](https://haszno.com/hu/allasok/kulso/652070) – Canada · remote · **80**
-- [Senior Application Security Specialist](https://haszno.com/hu/allasok/kulso/647880) – Canada · **77**
-- [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/647426) – Canada · remote · **76**
-- [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/538009) – Canada · **72**
+- [Software Development Manager - ShareGate](https://haszno.com/hu/allasok/kulso/652070) – Canada · remote · **78**
+- [Senior Application Security Specialist](https://haszno.com/hu/allasok/kulso/647880) – Canada · **75**
+- [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/647426) – Canada · remote · **74**
+- [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/538009) – Canada · **70**
 
 ## WorkStaff360 (3)
 
@@ -1758,8 +1758,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **74**/100
 
-- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681264) – Vancouver, British Columbia, Canada · remote · **74** · 🆕
-- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681263) – Calgary, Alberta, Canada · remote · **74** · 🆕
+- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681264) – Vancouver, British Columbia, Canada · remote · **74**
+- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681263) – Calgary, Alberta, Canada · remote · **74**
 
 ## Yaqeen Institute (1)
 
