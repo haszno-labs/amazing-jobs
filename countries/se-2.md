@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,104 open jobs · 2,485 companies · Haszno Score 74/100 · 🆕 101 new in 24 h
+11,105 open jobs · 2,486 companies · Haszno Score 74/100 · 🆕 96 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1384,9 +1384,9 @@ Haszno Score: **77**/100
 
 ## Husova Fastighet AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Städare / förbereda Airbnb boende / Incheckningsvärd](https://haszno.com/hu/allasok/kulso/541080) – Härryda · **72**
+- [Städare / förbereda Airbnb boende / Incheckningsvärd](https://haszno.com/hu/allasok/kulso/541080) – Härryda · **70**
 
 ## Husqvarna AB (4)
 
@@ -5139,7 +5139,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [MAX Nässjö söker personal](https://haszno.com/hu/allasok/kulso/677965) – Nässjö · **74** · 🆕
+- [MAX Nässjö söker personal](https://haszno.com/hu/allasok/kulso/677965) – Nässjö · **74**
 - [Max Kungsbcaka 2 - Onsalamotet söker duktiga medarbatare](https://haszno.com/hu/allasok/kulso/645399) – Kungsbacka · **74**
 - [MAX söker Talent Acquisition Lead](https://haszno.com/hu/allasok/kulso/634484) – Stockholm · **74**
 - [MAX Skellefteå 2 söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/623112) – Skellefteå · **74**

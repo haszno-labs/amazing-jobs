@@ -746,7 +746,7 @@
 ## Gyömrő (2)
 
 - [ügyfélponti tanácsadó - Gyömrő](https://haszno.com/hu/allasok/kulso/450626) – K H Bank Zrt. – Gyömrő · **83**
-- [Univerzális tanácsadó - Gyömrő](https://haszno.com/hu/allasok/kulso/171062) – Mbh Bank Nyrt. – Gyömrő · **78**
+- [Univerzális tanácsadó - Gyömrő](https://haszno.com/hu/allasok/kulso/171062) – Mbh Bank Nyrt. – Gyömrő · **74**
 
 ## Gyöngyös (10)
 
@@ -1620,7 +1620,7 @@
 
 ## Rackeve (1)
 
-- [Védterületi karbantartó](https://haszno.com/hu/allasok/kulso/524214) – Fovarosi Vizmuvek Zrt. – Rackeve · **83**
+- [Védterületi karbantartó](https://haszno.com/hu/allasok/kulso/524214) – Fovarosi Vizmuvek Zrt. – Rackeve · **81**
 
 ## Radockolked (1)
 
@@ -1628,7 +1628,7 @@
 
 ## Recruitment (9)
 
-- [Operations &amp; Admin Assistant (Koreai nyelvtudással)](https://haszno.com/hu/allasok/kulso/678528) – Grafton – Recruitment · **75** · 🆕
+- [Operations &amp; Admin Assistant (Koreai nyelvtudással)](https://haszno.com/hu/allasok/kulso/678528) – Grafton – Recruitment · **75**
 - [German Speaking Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/660537) – Grafton – Recruitment · **75**
 - [Middleware Engineer](https://haszno.com/hu/allasok/kulso/660498) – Grafton – Recruitment · **75**
 - [AP Team Leader](https://haszno.com/hu/allasok/kulso/650863) – Grafton – Recruitment · **75**

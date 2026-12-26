@@ -1,6 +1,6 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-112 open jobs · 88 companies · Haszno Score 73/100
+113 open jobs · 89 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -265,6 +265,12 @@ Haszno Score: **75**/100
 
 - [Servisný technik - elektrotechnik (M/Ž)](https://haszno.com/hu/allasok/kulso/594959) – Južná trieda 74, Košice · **75**
 - [Chladiar - Servisný technik (M/Ž)](https://haszno.com/hu/allasok/kulso/594953) – Štúrova 165, Kynek, Nitra · **75**
+
+## KONE (1)
+
+Haszno Score: **76**/100
+
+- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **76**
 
 ## LiftTechnik s.r.o. (1)
 

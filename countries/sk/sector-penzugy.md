@@ -1,8 +1,12 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-280 open jobs · 131 companies · Haszno Score 73/100
+281 open jobs · 132 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Synpulse – Bratislava · remote · **77** · 🆕
 
 ## Adient (1)
 
@@ -787,6 +791,12 @@ Haszno Score: **76**/100
 
 - [Finance Manager CEE \| Take the Next Step in Your Finance Career](https://haszno.com/hu/allasok/kulso/640582) – Chorvátsky Grob · **76**
 
+## Synpulse (1)
+
+Haszno Score: **77**/100
+
+- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Bratislava · remote · **77** · 🆕
+
 ## Synpulse Slovakia s.r.o. (1)
 
 Haszno Score: **75**/100
@@ -866,10 +876,10 @@ Haszno Score: **73**/100
 
 ## UNIQA Group Services (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Anaplan Model Builder – Finance \| 4 days home office \| 13th salary \| International team in Vienna](https://haszno.com/hu/allasok/kulso/640300) – Bratislava · **80**
-- [Anaplan Model Builder - Finance](https://haszno.com/hu/allasok/kulso/574866) – Slovakia · remote · **62**
+- [Anaplan Model Builder – Finance \| 4 days home office \| 13th salary \| International team in Vienna](https://haszno.com/hu/allasok/kulso/640300) – Bratislava · **82**
+- [Anaplan Model Builder - Finance](https://haszno.com/hu/allasok/kulso/574866) – Slovakia · remote · **64**
 
 ## Vertiv Slovakia, a. s. (2)
 

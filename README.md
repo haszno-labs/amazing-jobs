@@ -4,12 +4,12 @@ Every open job on [Haszno](https://haszno.com), one page per country, grouped by
 
 **[Search all jobs on Haszno →](https://haszno.com/hu/allasok)** · [Magyarul](README.hu.md)
 
-**70,395 open jobs · 23,057 companies · 9,592 remote · 🆕 1,353 new in 24 h**
+**70,407 open jobs · 23,061 companies · 9,600 remote · 🆕 1,289 new in 24 h**
 
-Last change: 26 December 2026 at 16:11 (Budapest)
+Last change: 26 December 2026 at 17:11 (Budapest)
 
-**Hungary:** [overview](countries/hu.md) · [by city](countries/hu.md#by-city--települések-szerint) · [student work](countries/hu/student.md) · [remote work open from here](countries/hu/remote.md) (3,614)  
-**Slovakia:** [overview](countries/sk.md) · [by city](countries/sk.md#by-city--települések-szerint) · [student work](countries/sk/student.md) · [remote work open from here](countries/sk/remote.md) (3,389)
+**Hungary:** [overview](countries/hu.md) · [by city](countries/hu.md#by-city--települések-szerint) · [student work](countries/hu/student.md) · [remote work open from here](countries/hu/remote.md) (3,617)  
+**Slovakia:** [overview](countries/sk.md) · [by city](countries/sk.md#by-city--települések-szerint) · [student work](countries/sk/student.md) · [remote work open from here](countries/sk/remote.md) (3,392)
 
 ## Jobs by country
 
@@ -17,14 +17,14 @@ A job advertised in a single country is on that country's page, remote or not. H
 
 | Country | Open jobs | 🆕 24 h | Companies | Feed |
 |---|--:|--:|--:|---|
-| [Hungary](countries/hu.md) | 4,486 | 61 | 1,826 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml) |
-| [Slovakia](countries/sk.md) | 10,214 | 24 | 3,542 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml) |
-| [Sweden](countries/se.md) ([1](countries/se.md) · [2](countries/se-2.md) · [3](countries/se-3.md) · [4](countries/se-4.md)) | 11,104 | 101 | 2,485 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/se.xml) |
+| [Hungary](countries/hu.md) | 4,485 | 58 | 1,827 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml) |
+| [Slovakia](countries/sk.md) | 10,220 | 22 | 3,544 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml) |
+| [Sweden](countries/se.md) ([1](countries/se.md) · [2](countries/se-2.md) · [3](countries/se-3.md) · [4](countries/se-4.md)) | 11,105 | 96 | 2,486 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/se.xml) |
 | [Czechia](countries/cz.md) ([1](countries/cz.md) · [2](countries/cz-2.md) · [3](countries/cz-3.md)) | 7,625 | 11 | 4,444 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml) |
-| [United States](countries/us.md) ([1](countries/us.md) · [2](countries/us-2.md)) | 4,944 | 440 | 2,361 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/us.xml) |
+| [United States](countries/us.md) ([1](countries/us.md) · [2](countries/us-2.md)) | 4,944 | 414 | 2,361 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/us.xml) |
 | [United Kingdom](countries/gb.md) ([#–R](countries/gb.md) · [R–Z](countries/gb-2.md)) | 4,655 | 48 | 1,105 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/gb.xml) |
 | [Italy](countries/it.md) ([A–R](countries/it.md) · [R–Z](countries/it-2.md)) | 4,185 | 3 | 1,095 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/it.xml) |
-| [Germany](countries/de.md) | 2,601 | 126 | 1,031 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/de.xml) |
+| [Germany](countries/de.md) | 2,601 | 115 | 1,031 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/de.xml) |
 | [Romania](countries/ro.md) | 2,002 | 35 | 528 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml) |
 | [Serbia](countries/rs.md) | 1,911 | 6 | 1,159 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/rs.xml) |
 | [Bulgaria](countries/bg.md) | 1,253 | 2 | 452 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/bg.xml) |
@@ -32,26 +32,26 @@ A job advertised in a single country is on that country's page, remote or not. H
 | [Slovenia](countries/si.md) | 1,041 | 1 | 149 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/si.xml) |
 | [Latvia](countries/lv.md) | 922 |  | 251 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/lv.xml) |
 | [France](countries/fr.md) | 708 | 24 | 91 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/fr.xml) |
-| [Poland](countries/pl.md) | 613 | 13 | 99 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml) |
+| [Poland](countries/pl.md) | 613 | 12 | 99 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml) |
 | [Canada](countries/ca.md) | 434 | 52 | 263 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml) |
-| [Brazil](countries/br.md) | 341 | 25 | 211 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/br.xml) |
+| [Brazil](countries/br.md) | 341 | 24 | 211 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/br.xml) |
 | [Austria](countries/at.md) | 340 | 8 | 50 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/at.xml) |
 | [India](countries/in.md) | 330 | 23 | 216 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/in.xml) |
-| [Belgium](countries/be.md) | 247 | 9 | 40 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/be.xml) |
+| [Belgium](countries/be.md) | 247 | 7 | 40 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/be.xml) |
 | [Spain](countries/es.md) | 246 | 25 | 114 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/es.xml) |
 | [Switzerland](countries/ch.md) | 239 | 2 | 38 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ch.xml) |
 | [Netherlands](countries/nl.md) | 177 | 13 | 65 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/nl.xml) |
-| [Philippines](countries/ph.md) | 171 | 18 | 113 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ph.xml) |
+| [Philippines](countries/ph.md) | 171 | 16 | 113 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ph.xml) |
 | [Luxembourg](countries/lu.md) | 165 | 3 | 16 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/lu.xml) |
-| [Mexico](countries/mx.md) | 145 | 18 | 97 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/mx.xml) |
+| [Mexico](countries/mx.md) | 145 | 15 | 97 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/mx.xml) |
 | [Peru](countries/pe.md) | 115 | 2 | 19 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pe.xml) |
-| [Australia](countries/au.md) | 92 | 11 | 67 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/au.xml) |
+| [Australia](countries/au.md) | 92 | 10 | 67 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/au.xml) |
 | [Colombia](countries/co.md) | 75 | 8 | 53 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/co.xml) |
 | [Portugal](countries/pt.md) | 73 | 4 | 50 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pt.xml) |
-| [Singapore](countries/sg.md) | 70 | 7 | 46 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sg.xml) |
-| [Argentina](countries/ar.md) | 67 | 7 | 48 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ar.xml) |
-| [China](countries/cn.md) | 67 | 12 | 43 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cn.xml) |
-| [Ireland](countries/ie.md) | 50 | 2 | 37 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ie.xml) |
+| [Singapore](countries/sg.md) | 70 | 6 | 46 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sg.xml) |
+| [Argentina](countries/ar.md) | 68 | 8 | 49 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ar.xml) |
+| [China](countries/cn.md) | 67 | 11 | 43 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cn.xml) |
+| [Ireland](countries/ie.md) | 50 | 1 | 37 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ie.xml) |
 | [Japan](countries/jp.md) | 41 | 5 | 27 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/jp.xml) |
 | [Ukraine](countries/ua.md) | 39 | 1 | 27 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ua.xml) |
 | [United Arab Emirates](countries/ae.md) | 30 | 1 | 27 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ae.xml) |
@@ -62,7 +62,7 @@ A job advertised in a single country is on that country's page, remote or not. H
 | [Thailand](countries/th.md) | 23 | 2 | 12 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/th.xml) |
 | [Indonesia](countries/id.md) | 22 |  | 17 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/id.xml) |
 | [Chile](countries/cl.md) | 20 | 1 | 14 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cl.xml) |
-| [Egypt](countries/eg.md) | 20 | 1 | 18 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/eg.xml) |
+| [Egypt](countries/eg.md) | 20 |  | 18 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/eg.xml) |
 | [Malaysia](countries/my.md) | 20 |  | 16 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/my.xml) |
 | [New Zealand](countries/nz.md) | 20 | 6 | 10 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/nz.xml) |
 | [Norway](countries/no.md) | 18 | 5 | 11 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no.xml) |
@@ -97,9 +97,9 @@ A job advertised in a single country is on that country's page, remote or not. H
 | [Moldova](countries/md.md) | 1 |  | 1 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/md.xml) |
 | [Paraguay](countries/py.md) | 1 |  | 1 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/py.xml) |
 | [Uruguay](countries/uy.md) | 1 |  | 1 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/uy.xml) |
-| [International, several countries or worldwide](countries/international.md) ([1](countries/international.md) · [2](countries/international-2.md)) | 5,255 | 49 | 1,618 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml) |
-| [Country not given](countries/no-country.md) | 1,713 | 109 | 743 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml) |
-| **Total** | **70,395** | **1,353** | **23,057** | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/all.xml) |
+| [International, several countries or worldwide](countries/international.md) ([1](countries/international.md) · [2](countries/international-2.md)) | 5,260 | 50 | 1,618 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml) |
+| [Country not given](countries/no-country.md) | 1,713 | 104 | 743 | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml) |
+| **Total** | **70,407** | **1,289** | **23,061** | [Atom](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/all.xml) |
 
 ## Companies with the most open jobs
 
@@ -115,7 +115,7 @@ Haszno Score (0–100): how many checkable signs say that a job posting is real 
 | 6 | [Orange S.A. France](countries/fr.md) | 254 | 72 |
 | 7 | [HOFMANN WIZARD s.r.o.](countries/cz.md) | 237 | 78 |
 | 8 | [Skillbourg](countries/no-country.md) | 235 | 74 |
-| 9 | [Canonical](countries/international.md) | 190 | 76 |
+| 9 | [Canonical](countries/international.md) | 191 | 76 |
 | 10 | [Invisible Technologies](countries/international.md) | 188 | 50 |
 | 11 | [LVMH Moët Hennessy Louis Vuitton SE](countries/fr.md) | 185 | 81 |
 | 12 | [SAAB Aktiebolag](countries/se-3.md) | 182 | 71 |

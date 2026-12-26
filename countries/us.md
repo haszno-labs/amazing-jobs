@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-4,944 open jobs · 2,361 companies · Haszno Score 72/100 · 🆕 440 new in 24 h
+4,944 open jobs · 2,361 companies · Haszno Score 72/100 · 🆕 414 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (440)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (414)
 
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/697454) – Empire State Realty Trust – New York, NY · remote · **71** · 🆕
 - [Part-Time Remote Enrollment Advisor](https://haszno.com/hu/allasok/kulso/697253) – AO Central – United States · **75** · 🆕
@@ -48,7 +48,7 @@
 - [New Client Acquisition Specialist](https://haszno.com/hu/allasok/kulso/697317) – Monge &amp; Associates – United States · **73** · 🆕
 - [Sales Manager (Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/697318) – B2B Realty – United States · **73** · 🆕
 - [Quality Improvement Project Manager - ACO &amp; Population Health RN](https://haszno.com/hu/allasok/kulso/697319) – Vigilance Health – United States · **73** · 🆕
-- … 400 more, marked 🆕 in the company list (all parts)
+- … 374 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -1897,7 +1897,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Senior Director, Global Investigator Site Budget](https://haszno.com/hu/allasok/kulso/680084) – United States · **77** · 🆕
+- [Senior Director, Global Investigator Site Budget](https://haszno.com/hu/allasok/kulso/680084) – United States · **77**
 - [Senior Director, TEVIMBRA US Marketing Brand Lead](https://haszno.com/hu/allasok/kulso/680041) – United States · **77** · 🆕
 - [Senior Clinical Research Manager](https://haszno.com/hu/allasok/kulso/680016) – United States · **77** · 🆕
 - [Senior Manager, Small Molecule &amp; IMP Disposition](https://haszno.com/hu/allasok/kulso/675611) – United States · **77**
@@ -2185,7 +2185,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Physical Medicine and Rehabilitation Medical Director](https://haszno.com/hu/allasok/kulso/680109) – United States · **73** · 🆕
+- [Physical Medicine and Rehabilitation Medical Director](https://haszno.com/hu/allasok/kulso/680109) – United States · **73**
 - [Medical Reviewer II - Palmetto GBA](https://haszno.com/hu/allasok/kulso/622419) – United States · **73**
 
 ## Bluefire Insurance Services, Inc. (1)
@@ -2917,7 +2917,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Auditor - DOI ESP Program](https://haszno.com/hu/allasok/kulso/680082) – United States · **70** · 🆕
+- [Auditor - DOI ESP Program](https://haszno.com/hu/allasok/kulso/680082) – United States · **70**
 
 ## Centerbase (1)
 
@@ -2943,7 +2943,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Transportation Underwriter](https://haszno.com/hu/allasok/kulso/680115) – United States · **70** · 🆕
+- [Transportation Underwriter](https://haszno.com/hu/allasok/kulso/680115) – United States · **70**
 
 ## Central Moloney (2)
 
@@ -3218,7 +3218,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Customer Success Engineer](https://haszno.com/hu/allasok/kulso/680091) – United States · **77** · 🆕
+- [Customer Success Engineer](https://haszno.com/hu/allasok/kulso/680091) – United States · **77**
 - [Virtual Sales Account Executive - Splunk Public Sector SLED East](https://haszno.com/hu/allasok/kulso/626963) – United States · **77**
 - [Senior Software Engineer, Security Solution Engineering Platform](https://haszno.com/hu/allasok/kulso/509113) – United States · **70**
 - [Senior Software Engineer – Splunk Framework &amp; Runtime Services](https://haszno.com/hu/allasok/kulso/500863) – United States · **70**
@@ -3464,7 +3464,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Engagement Manager I - New England](https://haszno.com/hu/allasok/kulso/680106) – United States · **70** · 🆕
+- [Engagement Manager I - New England](https://haszno.com/hu/allasok/kulso/680106) – United States · **70**
 
 ## Cocoon (2)
 
@@ -3767,7 +3767,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Director of Partnerships](https://haszno.com/hu/allasok/kulso/680117) – United States · **73** · 🆕
+- [Director of Partnerships](https://haszno.com/hu/allasok/kulso/680117) – United States · **73**
 - [Senior Director of Partnerships](https://haszno.com/hu/allasok/kulso/675647) – United States · **73**
 - [Partnerships Development Rep](https://haszno.com/hu/allasok/kulso/675638) – United States · **73**
 
@@ -3976,7 +3976,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Technical Consultant](https://haszno.com/hu/allasok/kulso/680114) – United States · **70** · 🆕
+- [Technical Consultant](https://haszno.com/hu/allasok/kulso/680114) – United States · **70**
 
 ## Courser (1)
 
@@ -4522,7 +4522,7 @@ Haszno Score: **83**/100
 Haszno Score: **73**/100
 
 - [Primary Care Physician](https://haszno.com/hu/allasok/kulso/684515) – United States · **73** · 🆕
-- [Assistant General Counsel for Contracting](https://haszno.com/hu/allasok/kulso/680120) – United States · **73** · 🆕
+- [Assistant General Counsel for Contracting](https://haszno.com/hu/allasok/kulso/680120) – United States · **73**
 - [Preventative Primary Care APP Manager](https://haszno.com/hu/allasok/kulso/675728) – United States · **73**
 - [Appeals Coordinator](https://haszno.com/hu/allasok/kulso/662034) – United States · **73**
 
@@ -4599,7 +4599,7 @@ Haszno Score: **75**/100
 
 - [Sr. Cloud Migration/DevSecOps Engineer--FMxC2](https://haszno.com/hu/allasok/kulso/680133) – United States · **77**
 - [Technical Project Lead](https://haszno.com/hu/allasok/kulso/680131) – United States · **77**
-- [Senior AWS DevSecOps Engineer--PAMS](https://haszno.com/hu/allasok/kulso/680119) – United States · **77** · 🆕
+- [Senior AWS DevSecOps Engineer--PAMS](https://haszno.com/hu/allasok/kulso/680119) – United States · **77**
 - [Independent Test/Automation Engineer II--PAMS](https://haszno.com/hu/allasok/kulso/679979) – United States · **77** · 🆕
 - [Sr. Software/Integration Eng.--IMDS CDB/MSM](https://haszno.com/hu/allasok/kulso/675754) – United States · **77**
 - [Mainframe Solutions Architect](https://haszno.com/hu/allasok/kulso/513364) – United States · **70**
@@ -4855,7 +4855,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Energy Business Lead](https://haszno.com/hu/allasok/kulso/680085) – United States · **70** · 🆕
+- [Energy Business Lead](https://haszno.com/hu/allasok/kulso/680085) – United States · **70**
 
 ## EAB (Education Advisory Board) (3)
 
@@ -4987,7 +4987,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Registered Dietitian - Bilingual](https://haszno.com/hu/allasok/kulso/680088) – United States · **78** · 🆕
+- [Registered Dietitian - Bilingual](https://haszno.com/hu/allasok/kulso/680088) – United States · **78**
 
 ## Edwards Lifesciences (1)
 
@@ -5154,7 +5154,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Director of Partnerships &amp; Business Development, Americas](https://haszno.com/hu/allasok/kulso/680113) – United States · **70** · 🆕
+- [Director of Partnerships &amp; Business Development, Americas](https://haszno.com/hu/allasok/kulso/680113) – United States · **70**
 
 ## Employ (1)
 
@@ -7393,22 +7393,22 @@ Haszno Score: **65**/100
 
 ## Humana (14)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Lead AI Automation Engineer](https://haszno.com/hu/allasok/kulso/675756) – United States · **77**
-- [Pharmacy Contracting Professional 2](https://haszno.com/hu/allasok/kulso/675712) – United States · **77**
-- [Associate Director, Network Engineering](https://haszno.com/hu/allasok/kulso/675625) – United States · **77**
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/675608) – United States · **77**
-- [Procurement Lead](https://haszno.com/hu/allasok/kulso/657546) – United States · **77**
-- [Director, Care Management](https://haszno.com/hu/allasok/kulso/657545) – United States · **77**
-- [Lead Enterprise Architect](https://haszno.com/hu/allasok/kulso/657544) – United States · **77**
-- [Lead BI Engineer](https://haszno.com/hu/allasok/kulso/657543) – United States · **77**
-- [Bilingual Compliance UM Coordinator 3](https://haszno.com/hu/allasok/kulso/657542) – United States · **77**
-- [Senior Business Intelligence Engineer](https://haszno.com/hu/allasok/kulso/638049) – United States · **77**
-- [Senior Tax Accountant](https://haszno.com/hu/allasok/kulso/631250) – United States · **77**
-- [EHR Data Acquisition Director](https://haszno.com/hu/allasok/kulso/609635) – United States · **72**
-- [Associate Actuary - SPA Rx](https://haszno.com/hu/allasok/kulso/609541) – United States · **72**
-- [Medical Director - BH, Medicaid](https://haszno.com/hu/allasok/kulso/609540) – United States · **72**
+- [Lead AI Automation Engineer](https://haszno.com/hu/allasok/kulso/675756) – United States · **75**
+- [Pharmacy Contracting Professional 2](https://haszno.com/hu/allasok/kulso/675712) – United States · **75**
+- [Associate Director, Network Engineering](https://haszno.com/hu/allasok/kulso/675625) – United States · **75**
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/675608) – United States · **75**
+- [Procurement Lead](https://haszno.com/hu/allasok/kulso/657546) – United States · **75**
+- [Director, Care Management](https://haszno.com/hu/allasok/kulso/657545) – United States · **75**
+- [Lead Enterprise Architect](https://haszno.com/hu/allasok/kulso/657544) – United States · **75**
+- [Lead BI Engineer](https://haszno.com/hu/allasok/kulso/657543) – United States · **75**
+- [Bilingual Compliance UM Coordinator 3](https://haszno.com/hu/allasok/kulso/657542) – United States · **75**
+- [Senior Business Intelligence Engineer](https://haszno.com/hu/allasok/kulso/638049) – United States · **75**
+- [Senior Tax Accountant](https://haszno.com/hu/allasok/kulso/631250) – United States · **75**
+- [EHR Data Acquisition Director](https://haszno.com/hu/allasok/kulso/609635) – United States · **70**
+- [Associate Actuary - SPA Rx](https://haszno.com/hu/allasok/kulso/609541) – United States · **70**
+- [Medical Director - BH, Medicaid](https://haszno.com/hu/allasok/kulso/609540) – United States · **70**
 
 ## Humane World for Animals\: Apply (1)
 
@@ -7537,7 +7537,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **70**/100
 
-- [HR Benefits Specialist (Remote Contract Role)](https://haszno.com/hu/allasok/kulso/680112) – United States · **70** · 🆕
+- [HR Benefits Specialist (Remote Contract Role)](https://haszno.com/hu/allasok/kulso/680112) – United States · **70**
 
 ## IMA Financial Group (1)
 
@@ -9332,3 +9332,9 @@ Haszno Score: **69**/100
 Haszno Score: **78**/100
 
 - [Clow Valve - iHydrant Field Sales (ME,NH,NY, Eastern PA,MA,RI,CT,NJ,DE,MD)](https://haszno.com/hu/allasok/kulso/671089) – United States · **78**
+
+## Medical Solutions (1)
+
+Haszno Score: **65**/100
+
+- [Account Coordinator, Indirect Strategic Accounts](https://haszno.com/hu/allasok/kulso/496450) – United States · **65**

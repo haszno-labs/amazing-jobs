@@ -3831,10 +3831,11 @@ Haszno Score: **70**/100
 
 - [Obchodný zástupca/Obchodná zástupkyňa pre Maďarsko (západná časť)](https://haszno.com/hu/allasok/kulso/595158) – Pri Šajbách 1, Bratislava · **70**
 
-## Canonical (8)
+## Canonical (9)
 
 Haszno Score: **81**/100
 
+- [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/698636) – Bratislava · remote · **79**
 - [Silicon Alliances Ecosystem Development Manager](https://haszno.com/hu/allasok/kulso/682990) – Bratislava · remote · **81**
 - [Software Alliances Director, EMEA](https://haszno.com/hu/allasok/kulso/682989) – Bratislava · remote · **83**
 - [Community Engineer (multiple roles and seniority levels)](https://haszno.com/hu/allasok/kulso/682988) – Bratislava · remote · **83**
@@ -5367,7 +5368,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **78** · 🆕
+- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **78**
 - [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **80**
 - [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **78**
 - [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **75**
@@ -6672,7 +6673,7 @@ Haszno Score: **74**/100
 Haszno Score: **74**/100
 
 - [Senior SAP ETD Consultant](https://haszno.com/hu/allasok/kulso/680680) – Banská Bystrica · **80**
-- [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – Banská Bystrica · **80** · 🆕
+- [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – Banská Bystrica · **80**
 - [Project Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/677427) – Banská Bystrica · **80**
 - [SAP SOX Compliance Specialist](https://haszno.com/hu/allasok/kulso/596073) – Remote work · **69**
 - [Senior SAP Cyber Security Consultant](https://haszno.com/hu/allasok/kulso/596072) – Remote work · **67**

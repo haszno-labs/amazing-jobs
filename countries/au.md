@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-92 open jobs · 67 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+92 open jobs · 67 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Deloitte – Brisbane, Queensland, Australia · **76** · 🆕
 - [Business Development Representative, Australia](https://haszno.com/hu/allasok/kulso/696326) – GitLab – Australia · remote · **83** · 🆕
@@ -16,7 +16,6 @@
 - [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Thread Recruitment – Australia · **70** · 🆕
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – BJAK – Australia · remote · **76** · 🆕
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – BJAK – Australia · remote · **76** · 🆕
-- [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Parexel – Australia · **80** · 🆕
 
 ## Actian (1)
 
@@ -293,7 +292,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Australia · **80** · 🆕
+- [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Australia · **80**
 
 ## Permhunt (2)
 

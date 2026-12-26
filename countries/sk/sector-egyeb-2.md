@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,505 open jobs · 2,086 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+4,506 open jobs · 2,087 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -5619,7 +5619,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **76**/100
 
-- [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Nové Mesto nad Váhom · **76** · 🆕
+- [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Nové Mesto nad Váhom · **76**
 
 ## Vertiv Slovakia, a. s. (11)
 

@@ -266,8 +266,8 @@ Haszno Score: **76**/100
 - [Operations Analyst](https://haszno.com/hu/allasok/kulso/554257) – London · **76**
 - [.NET Developer (C\# / .NET / BLAZOR / SQL SERVER)](https://haszno.com/hu/allasok/kulso/543849) – Birmingham · **74**
 - [Solutions Developer \| SQL Server / T-SQL / Business Systems](https://haszno.com/hu/allasok/kulso/543847) – Birmingham · **74**
-- [Recruitment Consultant](https://haszno.com/hu/allasok/kulso/541700) – Sheffield · **80**
-- [Recruitment Consultant - Graduate Training Scheme](https://haszno.com/hu/allasok/kulso/541697) – Sheffield · **80**
+- [Recruitment Consultant](https://haszno.com/hu/allasok/kulso/541700) – Sheffield · **78**
+- [Recruitment Consultant - Graduate Training Scheme](https://haszno.com/hu/allasok/kulso/541697) – Sheffield · **78**
 
 ## Reed in Partnership (2)
 
@@ -707,17 +707,17 @@ Haszno Score: **65**/100
 
 ## Schindler UK &amp; Ireland (9)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Lift Service Engineer](https://haszno.com/hu/allasok/kulso/613608) – South West England · **74**
 - [Health and Safety Advisor](https://haszno.com/hu/allasok/kulso/612881) – Addlestone · **74**
 - [Lift &amp; Escalator Service Engineer](https://haszno.com/hu/allasok/kulso/612806) – Central London · **74**
 - [Escalator Service Engineer](https://haszno.com/hu/allasok/kulso/612805) – Central London · **74**
 - [Lift Installation Engineer](https://haszno.com/hu/allasok/kulso/612585) – Glasgow · **74**
-- [Lift Engineers - Join Our Talent Pool in Greater Manchester](https://haszno.com/hu/allasok/kulso/541699) – Greater Manchester · **74**
-- [Lift Engineers - Join Our Talent Pool in Aberdeen](https://haszno.com/hu/allasok/kulso/541695) – Aberdeen · **74**
-- [Lift Engineers - Join Our Talent Pool in Buckinghamshire](https://haszno.com/hu/allasok/kulso/541694) – Buckinghamshire · **74**
-- [Lift Engineers - Join Our Talent Pool in Scotland](https://haszno.com/hu/allasok/kulso/541693) – Edinburgh · **74**
+- [Lift Engineers - Join Our Talent Pool in Greater Manchester](https://haszno.com/hu/allasok/kulso/541699) – Greater Manchester · **72**
+- [Lift Engineers - Join Our Talent Pool in Aberdeen](https://haszno.com/hu/allasok/kulso/541695) – Aberdeen · **72**
+- [Lift Engineers - Join Our Talent Pool in Buckinghamshire](https://haszno.com/hu/allasok/kulso/541694) – Buckinghamshire · **72**
+- [Lift Engineers - Join Our Talent Pool in Scotland](https://haszno.com/hu/allasok/kulso/541693) – Edinburgh · **72**
 
 ## SchoolGrid (1)
 
@@ -2483,14 +2483,14 @@ Haszno Score: **78**/100
 
 ## WINGSTOP UK&amp;I (7)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Shift Manager](https://haszno.com/hu/allasok/kulso/633520) – Sheffield · **78**
 - [Assistant Manager](https://haszno.com/hu/allasok/kulso/633519) – Brighton · **78**
 - [Shift Manager](https://haszno.com/hu/allasok/kulso/633518) – Greater Manchester · **78**
 - [Shift Manager](https://haszno.com/hu/allasok/kulso/557193) – Surrey · **71**
 - [Learning Implementation &amp; Capability Lead](https://haszno.com/hu/allasok/kulso/554562) – London · **74**
-- [Crew Member](https://haszno.com/hu/allasok/kulso/541696) – Southampton · **73**
+- [Crew Member](https://haszno.com/hu/allasok/kulso/541696) – Southampton · **71**
 - [Crew Member](https://haszno.com/hu/allasok/kulso/541687) – Crawley · **71**
 
 ## Wise Monkey Recruitment ltd (1)

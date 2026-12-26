@@ -1,13 +1,8 @@
 # Nové Mesto nad Váhom · Slovakia – Szlovákia
 
-103 open jobs · 38 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+103 open jobs · 38 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Vertiv – Nové Mesto nad Váhom · **76** · 🆕
-- [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Vertiv – Nové Mesto nad Váhom · **80** · 🆕
 
 ## AGRO TEAM, s.r.o. (2)
 
@@ -238,8 +233,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Nové Mesto nad Váhom · **76** · 🆕
-- [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Nové Mesto nad Váhom · **80** · 🆕
+- [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Nové Mesto nad Váhom · **76**
+- [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Nové Mesto nad Váhom · **80**
 - [Procurement Program Manager PowerSkid](https://haszno.com/hu/allasok/kulso/677426) – Nové Mesto nad Váhom · **80**
 - [Electrical Engineer](https://haszno.com/hu/allasok/kulso/677425) – Nové Mesto nad Váhom · **82**
 - [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **71**

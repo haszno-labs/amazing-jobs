@@ -1590,9 +1590,9 @@ Haszno Score: **86**/100
 
 ## Szerencsejatek Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Lottózói értékesítő (Kaposvár)](https://haszno.com/hu/allasok/kulso/171109) – Veszprém · **73**
+- [Lottózói értékesítő (Kaposvár)](https://haszno.com/hu/allasok/kulso/171109) – Veszprém · **69**
 
 ## Sziklai Kft. (1)
 

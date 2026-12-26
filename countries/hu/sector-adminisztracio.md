@@ -1,13 +1,12 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-352 open jobs · 245 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+352 open jobs · 245 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [HR Supervisor](https://haszno.com/hu/allasok/kulso/696507) – GRUNDFOS – Budapest · **73** · 🆕
-- [szenior gépjármű kárügyintéző](https://haszno.com/hu/allasok/kulso/678529) – K H Biztosito Zartkoruen Mukodo Reszvenytarsasag – Budapest · **81** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -546,9 +545,9 @@ Haszno Score: **70**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Total Rewards Partner](https://haszno.com/hu/allasok/kulso/525807) – Hungary · remote · **82**
+- [Total Rewards Partner](https://haszno.com/hu/allasok/kulso/525807) – Hungary · remote · **80**
 
 ## Givaudan (1)
 
@@ -715,7 +714,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **81**/100
 
-- [szenior gépjármű kárügyintéző](https://haszno.com/hu/allasok/kulso/678529) – Budapest · **81** · 🆕
+- [szenior gépjármű kárügyintéző](https://haszno.com/hu/allasok/kulso/678529) – Budapest · **81**
 
 ## Kaposvári Tankerületi Központ (1)
 
@@ -1422,12 +1421,12 @@ Haszno Score: **76**/100
 
 ## Trenkwalder (5)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Hr generalista (kontrolling fókusz)](https://haszno.com/hu/allasok/kulso/641818) – Jászfényszaru · **77**
 - [Toborzó Diák](https://haszno.com/hu/allasok/kulso/571990) – Hungary · **64**
-- [HR Service referens](https://haszno.com/hu/allasok/kulso/524149) – Zalaegerszeg · **72**
-- [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **72**
+- [HR Service referens](https://haszno.com/hu/allasok/kulso/524149) – Zalaegerszeg · **70**
+- [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **70**
 - [Hr Manager](https://haszno.com/hu/allasok/kulso/490958) – Rétság · **70**
 
 ## TSIT Hungary Kft. (1)

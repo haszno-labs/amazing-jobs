@@ -1,15 +1,14 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-374 open jobs · 233 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+373 open jobs · 233 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – MOL Group – Budapest · **80** · 🆕
 - [Diákmunka - FLEET &amp; MOBILITY INTERN](https://haszno.com/hu/allasok/kulso/678527) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
-- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Pannon Work Iskolaszövetkezet – Székesfehérvár · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -1119,7 +1118,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **85** · 🆕
+- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **85**
 
 ## Pannonjob Kft. (5)
 
@@ -1232,13 +1231,12 @@ Haszno Score: **78**/100
 
 - [Kategória beszerző](https://haszno.com/hu/allasok/kulso/546214) – Jaszarokszallas · **78**
 
-## Rossmann HU (3)
+## Rossmann HU (2)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
 - [Karbantartási csoportvezető, Logisztikai iroda](https://haszno.com/hu/allasok/kulso/593755) – Üllő · **84**
 - [Karbantartó technikus, Logisztika](https://haszno.com/hu/allasok/kulso/500495) – Hungary · **69**
-- [Éjszakai Raktári csoportvezető, Logisztika](https://haszno.com/hu/allasok/kulso/446032) – Hungary · **64**
 
 ## Rudi Transport Kft. (1)
 

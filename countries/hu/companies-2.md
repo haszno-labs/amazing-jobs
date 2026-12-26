@@ -6,12 +6,6 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
-## Nyiri Ugyvedi Iroda (1)
-
-Haszno Score: **78**/100
-
-- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/499341) – Budapest · **78**
-
 ## Nyirsegviz Zrt. (2)
 
 Haszno Score: **81**/100
@@ -327,7 +321,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **79**/100
 
-- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **85** · 🆕
+- [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **85**
 - [Leltározó - diákmunka](https://haszno.com/hu/allasok/kulso/660578) – Hungary · **77**
 - [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Kaposvár · **80**
 - [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Tatabánya · **80**
@@ -825,11 +819,11 @@ Haszno Score: **71**/100
 
 ## Primark (4)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/595957) – Budapest · **89**
 - [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/569884) – Budapest · **84**
-- [Manager - Vezető](https://haszno.com/hu/allasok/kulso/569883) – Budapest · **84**
+- [Manager - Vezető](https://haszno.com/hu/allasok/kulso/569883) – Budapest · **80**
 - [Deputy Store Director - Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/569882) – Budapest · **80**
 
 ## Prizma Fm Services Kft. (1)
@@ -1407,9 +1401,9 @@ Haszno Score: **76**/100
 - [SAP folyamatfejlesztő](https://haszno.com/hu/allasok/kulso/484041) – Jaszarokszallas · **81**
 - [Termelési SAP koordinátor](https://haszno.com/hu/allasok/kulso/171026) – Jaszarokszallas · **69**
 
-## Rossmann HU (8)
+## Rossmann HU (7)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **84**
 - [Eger - Boltvezető, Kereskedelem](https://haszno.com/hu/allasok/kulso/659262) – Eger · **82**
@@ -1418,7 +1412,6 @@ Haszno Score: **76**/100
 - [Jászárokszállás - Boltvezető, Kereskedelem](https://haszno.com/hu/allasok/kulso/575339) – Jászárokszállás · **75**
 - [Celldömölk - Eladó/Pénztáros részmunkaidő, Kereskedelem](https://haszno.com/hu/allasok/kulso/522995) – Celldomolk · **67**
 - [Karbantartó technikus, Logisztika](https://haszno.com/hu/allasok/kulso/500495) – Hungary · **69**
-- [Éjszakai Raktári csoportvezető, Logisztika](https://haszno.com/hu/allasok/kulso/446032) – Hungary · **64**
 
 ## Rossmann Magyarország Kft. (9)
 
@@ -2593,14 +2586,14 @@ Haszno Score: **73**/100
 
 ## Szerencsejatek Zrt. (6)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Felsővezetői asszisztens](https://haszno.com/hu/allasok/kulso/637748) – Budapest · **88**
 - [Asszisztens](https://haszno.com/hu/allasok/kulso/540861) – Budapest · **81**
 - [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **76**
 - [Beszerzési szakértő](https://haszno.com/hu/allasok/kulso/426112) – Budapest · **81**
 - [CRM kampánymenedzser](https://haszno.com/hu/allasok/kulso/349619) – Budapest · **73**
-- [Lottózói értékesítő (Kaposvár)](https://haszno.com/hu/allasok/kulso/171109) – Veszprém · **73**
+- [Lottózói értékesítő (Kaposvár)](https://haszno.com/hu/allasok/kulso/171109) – Veszprém · **69**
 
 ## Szido Kft. (1)
 
@@ -2846,6 +2839,12 @@ Haszno Score: **65**/100
 Haszno Score: **71**/100
 
 - [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/688924) – Budapest · **71**
+
+## Telemedi (1)
+
+Haszno Score: **77**/100
+
+- [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/698270) – Hungary · remote · **77** · 🆕
 
 ## Telepulesellato Szervezet (1)
 
@@ -3274,8 +3273,8 @@ Haszno Score: **72**/100
 - [Gépkezelő-karbantartó](https://haszno.com/hu/allasok/kulso/571976) – Dunaharaszti · **72**
 - [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/532520) – Komlo · **70**
 - [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/524150) – Zalaegerszeg · **70**
-- [HR Service referens](https://haszno.com/hu/allasok/kulso/524149) – Zalaegerszeg · **72**
-- [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **72**
+- [HR Service referens](https://haszno.com/hu/allasok/kulso/524149) – Zalaegerszeg · **70**
+- [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **70**
 - [Villanyszerelői munkakör](https://haszno.com/hu/allasok/kulso/516023) – Lenti · **70**
 - [Termelési csapatvezető](https://haszno.com/hu/allasok/kulso/507622) – Celldomolk · **70**
 - [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **70**

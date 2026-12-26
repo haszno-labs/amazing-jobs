@@ -2264,9 +2264,9 @@ Haszno Score: **68**/100
 
 ## AVT SMART s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Pekaři](https://haszno.com/hu/allasok/kulso/559445) – Herink · **65**
+- [Pekaři](https://haszno.com/hu/allasok/kulso/559445) – Herink · **60**
 
 ## AW TOOLS INTERNATIONAL s.r.o. (2)
 
@@ -2781,15 +2781,15 @@ Haszno Score: **70**/100
 
 ## Best Level s.r.o. (7)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
 - [Pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/562413) – Praha-východ · **67**
-- [Pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/558612) – Praha-východ · **70**
-- [Pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/558611) – Praha-východ · **70**
-- [Pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/558610) – Praha-východ · **70**
-- [Pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/558534) – Praha-východ · **70**
-- [Pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/558533) – Praha-východ · **70**
-- [Pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/558532) – Praha-východ · **70**
+- [Pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/558612) – Praha-východ · **65**
+- [Pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/558611) – Praha-východ · **65**
+- [Pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/558610) – Praha-východ · **65**
+- [Pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/558534) – Praha-východ · **65**
+- [Pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/558533) – Praha-východ · **65**
+- [Pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/558532) – Praha-východ · **65**
 
 ## BESTJOB s.r.o. (1)
 
@@ -3933,9 +3933,9 @@ Haszno Score: **65**/100
 
 ## Centrum sociální pomoci Třinec, příspěvková organizace (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Pracovník/pracovnice v sociálních službách v osobní asistenci (DPP, DPČ)](https://haszno.com/hu/allasok/kulso/564250) – Třinec · **58**
+- [Pracovník/pracovnice v sociálních službách v osobní asistenci (DPP, DPČ)](https://haszno.com/hu/allasok/kulso/564250) – Třinec · **53**
 
 ## Centrum sociálních služeb a pomoci Chrudim (1)
 
@@ -6679,14 +6679,14 @@ Haszno Score: **50**/100
 
 ## Eagle Eyes a.s. (11)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Vrátný/strážný - pro OZP (m/ž)](https://haszno.com/hu/allasok/kulso/653509) – Šenov u Nového Jičína · **78**
 - [Vrátný/strážný - pro OZP](https://haszno.com/hu/allasok/kulso/653496) – Brno · **80**
 - [Vrátný/strážný (m/ž, vyhrazeno pro OZP)](https://haszno.com/hu/allasok/kulso/636027) – Frýdlant nad Ostravicí · **80**
 - [Vrátný/vrátná - strážný (OZP, OZZ)](https://haszno.com/hu/allasok/kulso/635999) – Přerov · **75**
 - [Vrátní/strážní - vyhrazeno pro OZP](https://haszno.com/hu/allasok/kulso/635978) – Vsetín · **80**
-- [Vrátný/Vrátná - Strážný/Strážná](https://haszno.com/hu/allasok/kulso/564053) – Ostrava · **71**
+- [Vrátný/Vrátná - Strážný/Strážná](https://haszno.com/hu/allasok/kulso/564053) – Ostrava · **66**
 - [Vrátný/strážný - pro OZP](https://haszno.com/hu/allasok/kulso/563918) – Bohumín · **61**
 - [Vrátný/strážný (M/Ž) - pouze pro OZP](https://haszno.com/hu/allasok/kulso/562788) – Ostrov · **75**
 - [Vrátný/strážný (M/Ž) - pouze pro OZP](https://haszno.com/hu/allasok/kulso/562787) – Sázava · **75**
@@ -7141,7 +7141,7 @@ Haszno Score: **67**/100
 
 ## Ematiq a.s. (7)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Security Engineer (Platform / DevSecOps) 🚀](https://haszno.com/hu/allasok/kulso/579995) – Praha · **73**
 - [Senior Python Developer – asynchronní real-time data 🚀](https://haszno.com/hu/allasok/kulso/545518) – Praha · **70**
@@ -7149,7 +7149,7 @@ Haszno Score: **73**/100
 - [Trading Performance Analyst 🚀](https://haszno.com/hu/allasok/kulso/544634) – Praha · **73**
 - [Senior Fullstack Engineer 🚀](https://haszno.com/hu/allasok/kulso/544628) – Praha · **73**
 - [Frontend Engineer 🚀](https://haszno.com/hu/allasok/kulso/544627) – Praha · **73**
-- [Senior Application Python Developer 🚀](https://haszno.com/hu/allasok/kulso/544626) – Praha · **75**
+- [Senior Application Python Developer 🚀](https://haszno.com/hu/allasok/kulso/544626) – Praha · **71**
 
 ## EMERGE, a.s. (1)
 
@@ -7968,14 +7968,14 @@ Haszno Score: **77**/100
 
 ## FGR-TRIX s.r.o. (6)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558597) – Praha-východ · **70**
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558596) – Praha-východ · **70**
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558595) – Praha-východ · **70**
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558531) – Praha-východ · **70**
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558530) – Praha-východ · **70**
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558529) – Praha-východ · **70**
+- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558597) – Praha-východ · **65**
+- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558596) – Praha-východ · **65**
+- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558595) – Praha-východ · **65**
+- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558531) – Praha-východ · **65**
+- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558530) – Praha-východ · **65**
+- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/558529) – Praha-východ · **65**
 
 ## Fi.Bi.Li. s.r.o. (1)
 
@@ -8777,9 +8777,9 @@ Haszno Score: **61**/100
 
 ## GARRNER Systems s.r.o. (5)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Pracovník na úklid v prostoru divadla ( m/ž )](https://haszno.com/hu/allasok/kulso/564886) – Jihlava · **63**
+- [Pracovník na úklid v prostoru divadla ( m/ž )](https://haszno.com/hu/allasok/kulso/564886) – Jihlava · **58**
 - [Úklidový pracovník](https://haszno.com/hu/allasok/kulso/564837) – Bělá pod Bezdězem · **63**
 - [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/564311) – Plzeň · **61**
 - [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/563365) – Cheb · **58**
@@ -9521,9 +9521,9 @@ Haszno Score: **66**/100
 
 ## HALLORA Delta s.r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [recepční (M/Ž)](https://haszno.com/hu/allasok/kulso/563025) – Havlíčkův Brod · **62**
+- [recepční (M/Ž)](https://haszno.com/hu/allasok/kulso/563025) – Havlíčkův Brod · **57**
 
 ## Hammer Group Solutions s.r.o. (1)
 
@@ -9755,9 +9755,9 @@ Haszno Score: **58**/100
 
 ## Herman technologies s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Operátor výroby](https://haszno.com/hu/allasok/kulso/560076) – Modřice · **65**
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/560076) – Modřice · **60**
 
 ## Hermes Fulfilment CZ s.r.o. (1)
 

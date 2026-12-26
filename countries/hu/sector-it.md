@@ -506,9 +506,9 @@ Haszno Score: **90**/100
 - [Senior C++ Software Engineer, 3D Desktop Application](https://haszno.com/hu/allasok/kulso/373187) – Budapest, Hungary · **93**
 - [Italian speaking - Technical Support Specialist (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/373186) – Budapest, Hungary · **91**
 - [German speaking - Technical Support Specialist (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/373184) – Budapest, Hungary · **91**
-- [Technical Support Specialist Intern - Italian speaking](https://haszno.com/hu/allasok/kulso/191170) – Budapest, Hungary · **91**
-- [Technical Support Specialist Intern - German speaking](https://haszno.com/hu/allasok/kulso/191169) – Budapest, Hungary · **91**
-- [Technical Support Specialist Intern - French speaking](https://haszno.com/hu/allasok/kulso/191168) – Budapest, Hungary · **91**
+- [Technical Support Specialist Intern - Italian speaking](https://haszno.com/hu/allasok/kulso/191170) – Budapest, Hungary · **87**
+- [Technical Support Specialist Intern - German speaking](https://haszno.com/hu/allasok/kulso/191169) – Budapest, Hungary · **87**
+- [Technical Support Specialist Intern - French speaking](https://haszno.com/hu/allasok/kulso/191168) – Budapest, Hungary · **87**
 - [Software Engineer Intern (Full stack)](https://haszno.com/hu/allasok/kulso/155327) – Budapest, Hungary · **82**
 - [Technical Support Specialist - Italian speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44042) – Budapest, Hungary · **87**
 - [Technical Support Specialist - Italian speaking](https://haszno.com/hu/allasok/kulso/44041) – Budapest, Hungary · **89**
@@ -955,12 +955,12 @@ Haszno Score: **70**/100
 
 ## Nagarro (10)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/663801) – Hungary · **75**
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/609639) – Hungary · remote · **83**
 - [Senior SAP FICA Developer with German](https://haszno.com/hu/allasok/kulso/473172) – Hungary · remote · **81**
-- [Senior SAP Basis Consultant](https://haszno.com/hu/allasok/kulso/410932) – Hungary · remote · **79**
+- [Senior SAP Basis Consultant](https://haszno.com/hu/allasok/kulso/410932) – Hungary · remote · **76**
 - [Senior SAP SD Consultant with German](https://haszno.com/hu/allasok/kulso/228295) – Hungary · remote · **78**
 - [SAP Service Delivery Manager](https://haszno.com/hu/allasok/kulso/103602) – Hungary · remote · **70**
 - [SAP PS Consultant with German](https://haszno.com/hu/allasok/kulso/58446) – Hungary · remote · **67**

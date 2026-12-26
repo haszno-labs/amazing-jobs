@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,601 open jobs · 1,031 companies · Haszno Score 74/100 · 🆕 126 new in 24 h
+2,601 open jobs · 1,031 companies · Haszno Score 74/100 · 🆕 115 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (126)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (115)
 
 - [Lead Development Representative - German Speaker](https://haszno.com/hu/allasok/kulso/697328) – ELEVATE – Germany · **75** · 🆕
 - [Marketing Manager (m/w/d) – Performance Marketing, E-Commerce &amp; Content](https://haszno.com/hu/allasok/kulso/697388) – JayKay GmbH – Germany · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Social Media Manager (Mensch)](https://haszno.com/hu/allasok/kulso/689018) – wppmedia – Cologne · **76** · 🆕
 - [Account Executive, Commercial - Public Accounts](https://haszno.com/hu/allasok/kulso/689020) – Veeam Software – Remote, Remote · **76** · 🆕
 - [Enterprise Systems Principal](https://haszno.com/hu/allasok/kulso/689027) – The Exploration Company – Munich · **82** · 🆕
-- … 86 more, marked 🆕 in the company list (all parts)
+- … 75 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -123,7 +123,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **76**/100
 
-- [Account Executive, Influencer Marketing](https://haszno.com/hu/allasok/kulso/683794) – Germany · remote · **76** · 🆕
+- [Account Executive, Influencer Marketing](https://haszno.com/hu/allasok/kulso/683794) – Germany · remote · **76**
 - [Account Executive, Influencer Marketing](https://haszno.com/hu/allasok/kulso/626626) – Berlin; Munich; Hamburg; Frankfurt · **76**
 
 ## Accenture (4)
@@ -549,7 +549,7 @@ Haszno Score: **72**/100
 
 - [Customer Success Internship](https://haszno.com/hu/allasok/kulso/666149) – Berlin · **74**
 - [Sales Development Representative, DACH](https://haszno.com/hu/allasok/kulso/630976) – Berlin · **72**
-- [Account Executive - DACH](https://haszno.com/hu/allasok/kulso/525359) – Berlin · **71**
+- [Account Executive - DACH](https://haszno.com/hu/allasok/kulso/525359) – Berlin · **69**
 
 ## ANGEHEUERT GmbH (18)
 
@@ -821,7 +821,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **80**/100
 
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/683797) – Germany · remote · **80** · 🆕
+- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/683797) – Germany · remote · **80**
 
 ## b-edgile GmbH (1)
 
@@ -1002,7 +1002,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Senior People Partner (f/m/d)](https://haszno.com/hu/allasok/kulso/679809) – Aachen, Germany · **88** · 🆕
+- [Senior People Partner (f/m/d)](https://haszno.com/hu/allasok/kulso/679809) – Aachen, Germany · **88**
 - [Process Integration Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/647647) – Aachen, Germany · **88**
 - [Principal Facilities Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/647646) – Aachen, Germany · **86**
 - [Process Integration Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/631267) – Germany · **75**
@@ -2773,7 +2773,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Senior Paid Social Manager – Meta Ads (m/w/d)](https://haszno.com/hu/allasok/kulso/679807) – Berlin, Remote · **77** · 🆕
+- [Senior Paid Social Manager – Meta Ads (m/w/d)](https://haszno.com/hu/allasok/kulso/679807) – Berlin, Remote · **77**
 
 ## FULLHAUS GmbH (1)
 
@@ -3235,7 +3235,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [Media Sales Manager DACH (f/m/d)](https://haszno.com/hu/allasok/kulso/680089) – Germany · **75** · 🆕
+- [Media Sales Manager DACH (f/m/d)](https://haszno.com/hu/allasok/kulso/680089) – Germany · **75**
 
 ## Holidu (5)
 
@@ -4257,8 +4257,8 @@ Haszno Score: **78**/100
 Haszno Score: **86**/100
 
 - [Senior Python Backend Engineer (m/f/x)](https://haszno.com/hu/allasok/kulso/697052) – Remote job, Remote · **84** · 🆕
-- [Enterprise Account Executive - UKI/Nordics (m/f/x)](https://haszno.com/hu/allasok/kulso/679811) – Remote job, Remote · **86** · 🆕
-- [Enterprise Account Executive - FR/BNL/SE (m/f/x)](https://haszno.com/hu/allasok/kulso/679810) – Remote job, Remote · **86** · 🆕
+- [Enterprise Account Executive - UKI/Nordics (m/f/x)](https://haszno.com/hu/allasok/kulso/679811) – Remote job, Remote · **86**
+- [Enterprise Account Executive - FR/BNL/SE (m/f/x)](https://haszno.com/hu/allasok/kulso/679810) – Remote job, Remote · **86**
 - [Senior Product Engineer (m/f/x)](https://haszno.com/hu/allasok/kulso/666151) – Remote job, Remote · **88**
 - [Senior Product Engineer (m/f/x)](https://haszno.com/hu/allasok/kulso/657213) – Germany · **88**
 - [Senior Data Scientist - Research EU/UK (m/f/x)](https://haszno.com/hu/allasok/kulso/626669) – Remote job, Remote · **86**
@@ -4870,9 +4870,9 @@ Haszno Score: **70**/100
 
 ## Nelly Solutions (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Mitarbeiter in der Kundenbetreuung (m,f,d)](https://haszno.com/hu/allasok/kulso/525361) – Berlin · **66**
+- [Mitarbeiter in der Kundenbetreuung (m,f,d)](https://haszno.com/hu/allasok/kulso/525361) – Berlin · **64**
 
 ## neoBIM GmbH (2)
 
@@ -5002,7 +5002,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Copywriter \| German \| Junior](https://haszno.com/hu/allasok/kulso/679808) – Berlin · **77** · 🆕
+- [Copywriter \| German \| Junior](https://haszno.com/hu/allasok/kulso/679808) – Berlin · **77**
 
 ## Nord-Ostsee Automobile (1)
 
@@ -5650,11 +5650,11 @@ Haszno Score: **74**/100
 
 ## Proxima Fusion GmbH (6)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Infrastructure Program Manager](https://haszno.com/hu/allasok/kulso/670771) – Munich · **86**
 - [Event Manager](https://haszno.com/hu/allasok/kulso/637848) – Munich · **88**
-- [Instrumentation Development Embedded Engineer](https://haszno.com/hu/allasok/kulso/525358) – Munich · **79**
+- [Instrumentation Development Embedded Engineer](https://haszno.com/hu/allasok/kulso/525358) – Munich · **77**
 - [Senior Computational Physicist, Stellarator Optimization](https://haszno.com/hu/allasok/kulso/496228) – Munich · **79**
 - [Mechanical Engineer - Equipment Engineering](https://haszno.com/hu/allasok/kulso/496227) – Munich · **77**
 - [Production Scheduler](https://haszno.com/hu/allasok/kulso/496226) – Munich · **81**
@@ -6908,9 +6908,9 @@ Haszno Score: **74**/100
 
 ## TecTake GmbH (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Junior Specialist Automation &amp; AI (m/w/d)](https://haszno.com/hu/allasok/kulso/586384) – Höchberg, Bavaria, Germany · **79**
+- [Junior Specialist Automation &amp; AI (m/w/d)](https://haszno.com/hu/allasok/kulso/586384) – Höchberg, Bavaria, Germany · **74**
 
 ## Tekkie Award (2)
 
@@ -7384,9 +7384,9 @@ Haszno Score: **82**/100
 
 - [Senior IT Recruiter (m/w/d)](https://haszno.com/hu/allasok/kulso/697054) – Homeoffice, Remote · **84** · 🆕
 - [Lead Software Architect im Bereich Healthcare / GKV (m/w/d)](https://haszno.com/hu/allasok/kulso/697053) – Homeoffice, Remote · **84** · 🆕
-- [Director Consulting Public Sector (m/w/d)](https://haszno.com/hu/allasok/kulso/679814) – Homeoffice, Remote · **84** · 🆕
-- [Senior Oracle Data Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/679813) – Homeoffice, Remote · **84** · 🆕
-- [AI Solution Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/679812) – Homeoffice, Remote · **84** · 🆕
+- [Director Consulting Public Sector (m/w/d)](https://haszno.com/hu/allasok/kulso/679814) – Homeoffice, Remote · **84**
+- [Senior Oracle Data Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/679813) – Homeoffice, Remote · **84**
+- [AI Solution Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/679812) – Homeoffice, Remote · **84**
 - [Strategic Account Manager Public Sector (m/w/d)](https://haszno.com/hu/allasok/kulso/666152) – Homeoffice, Remote · **84**
 - [Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)](https://haszno.com/hu/allasok/kulso/643167) – Homeoffice, Remote · **86**
 - [Senior GCA Infrastructure Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/643166) – Homeoffice, Remote · **86**

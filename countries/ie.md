@@ -1,13 +1,12 @@
 # Ireland – Írország
 
-50 open jobs · 37 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+50 open jobs · 37 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/679992) – Blackline Systems Inc – Ireland · **78** · 🆕
-- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Tines – Ireland · remote · **78** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -211,7 +210,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Ireland · remote · **78** · 🆕
+- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Ireland · remote · **78**
 
 ## Trolley (1)
 

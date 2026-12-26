@@ -1,19 +1,19 @@
 # Hungary – Magyarország
 
-4,486 open jobs · 1,826 companies · Haszno Score 77/100 · 🆕 61 new in 24 h
+4,485 open jobs · 1,827 companies · Haszno Score 77/100 · 🆕 58 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,614)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,617)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,532 | 23 |
+| [Budapest](hu/city-budapest.md) | 1,532 | 21 |
 | [Debrecen](hu/city-debrecen.md) | 115 | 2 |
-| [Székesfehérvár](hu/city-szekesfehervar.md) | 80 | 3 |
+| [Székesfehérvár](hu/city-szekesfehervar.md) | 80 | 2 |
 | [Miskolc](hu/city-miskolc.md) | 71 | 1 |
 | [Győr](hu/city-gyor.md) | 68 |  |
 | [Kecskemét](hu/city-kecskemet.md) | 57 | 1 |
@@ -39,27 +39,27 @@
 | [Budapest XIII.](hu/city-budapest-xiii.md) | 16 |  |
 | [Komárom](hu/city-komarom.md) | 16 |  |
 | [Érd](hu/city-erd.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 1,025 | 10 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 965 | 16 |
+| [Other places – Többi település](hu/city-other.md) | 1,025 | 9 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 964 | 17 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 580 | 15 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 548 | 11 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 578 | 14 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 548 | 9 |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 461 | 3 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 388 | 2 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 387 | 2 |
 | [IT](hu/sector-it.md) | 374 | 2 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 374 | 4 |
-| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 352 | 2 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 373 | 3 |
+| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 352 | 1 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 308 | 5 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 299 | 8 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 222 | 2 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 196 | 11 |
 | [Marketing](hu/sector-marketing.md) | 176 |  |
+| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 166 | 5 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 166 |  |
-| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 165 | 4 |
 | [Other – Egyéb](hu/sector-egyeb.md) | 143 | 4 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 83 | 1 |
 | [Legal – Jog](hu/sector-jog.md) | 66 |  |
@@ -69,7 +69,7 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 26 | 1 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (61)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (58)
 
 - [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Schaeffler – Debrecen · **78** · 🆕
 - [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Thermo Fisher Scientific – Budapest · **82** · 🆕
@@ -111,4 +111,4 @@
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/687565) – Shell Hungary Kereskedelmi Zrt. – Hungary · **77** · 🆕
 - [Gépészmérnök](https://haszno.com/hu/allasok/kulso/687627) – Rozmaring Szalo Hutes és Klimatechnikai Kft. – Hungary · **70** · 🆕
 - [Business Consultant](https://haszno.com/hu/allasok/kulso/687612) – Quickborn Consulting Hungary Kft. – Hungary · **75** · 🆕
-- … 21 more, marked 🆕 in [the company list](hu/companies.md)
+- … 18 more, marked 🆕 in [the company list](hu/companies.md)

@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,532 open jobs · 677 companies · Haszno Score 79/100 · 🆕 23 new in 24 h
+1,532 open jobs · 677 companies · Haszno Score 79/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Thermo Fisher Scientific – Budapest · **82** · 🆕
 - [Lease Administration Analyst](https://haszno.com/hu/allasok/kulso/696532) – Cushman Wakefield Kft. – Budapest · **82** · 🆕
@@ -27,8 +27,6 @@
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – MOL Group – Budapest · **80** · 🆕
 - [Részmunkaidős eladó Corvin Plaza Worldbox (f/m)](https://haszno.com/hu/allasok/kulso/678577) – Modivo Hungary Kft. – Budapest · **83** · 🆕
-- [Létesítményvezető (Budapest)](https://haszno.com/hu/allasok/kulso/687526) – Dome Facility Services Kft. – Budapest · **81** · 🆕
-- [szenior gépjármű kárügyintéző](https://haszno.com/hu/allasok/kulso/678529) – K H Biztosito Zartkoruen Mukodo Reszvenytarsasag – Budapest · **81** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -1259,7 +1257,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Létesítményvezető (Budapest)](https://haszno.com/hu/allasok/kulso/687526) – Budapest · **81** · 🆕
+- [Létesítményvezető (Budapest)](https://haszno.com/hu/allasok/kulso/687526) – Budapest · **81**
 - [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Budapest · **81**
 
 ## Dorothea Hotel Zrt. (1)
@@ -1748,9 +1746,9 @@ Haszno Score: **89**/100
 - [German speaking - Technical Support Specialist (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/373184) – Budapest, Hungary · **91**
 - [Email Content Specialist](https://haszno.com/hu/allasok/kulso/373180) – Budapest, Hungary · **93**
 - [Head of Services, EMEA &amp; APAC](https://haszno.com/hu/allasok/kulso/253255) – Budapest, Hungary · **91**
-- [Technical Support Specialist Intern - Italian speaking](https://haszno.com/hu/allasok/kulso/191170) – Budapest, Hungary · **91**
-- [Technical Support Specialist Intern - German speaking](https://haszno.com/hu/allasok/kulso/191169) – Budapest, Hungary · **91**
-- [Technical Support Specialist Intern - French speaking](https://haszno.com/hu/allasok/kulso/191168) – Budapest, Hungary · **91**
+- [Technical Support Specialist Intern - Italian speaking](https://haszno.com/hu/allasok/kulso/191170) – Budapest, Hungary · **87**
+- [Technical Support Specialist Intern - German speaking](https://haszno.com/hu/allasok/kulso/191169) – Budapest, Hungary · **87**
+- [Technical Support Specialist Intern - French speaking](https://haszno.com/hu/allasok/kulso/191168) – Budapest, Hungary · **87**
 - [Software Engineer Intern (Full stack)](https://haszno.com/hu/allasok/kulso/155327) – Budapest, Hungary · **82**
 - [Senior Recruiter](https://haszno.com/hu/allasok/kulso/155325) – Budapest, Hungary · **87**
 - [Technical Support Specialist - Italian speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44042) – Budapest, Hungary · **87**
@@ -2136,9 +2134,9 @@ Haszno Score: **75**/100
 
 ## Hiya (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Product Support Specialist](https://haszno.com/hu/allasok/kulso/173831) – Budapest, HU · remote · **91**
+- [Product Support Specialist](https://haszno.com/hu/allasok/kulso/173831) – Budapest, HU · remote · **87**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/44087) – Budapest, HU · remote · **77**
 
 ## Hotel Garam Kft. (1)
@@ -2445,10 +2443,10 @@ Haszno Score: **69**/100
 
 ## K H Biztosito Zartkoruen Mukodo Reszvenytarsasag (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [szenior gépjármű kárügyintéző](https://haszno.com/hu/allasok/kulso/678529) – Budapest · **81** · 🆕
-- [életbiztosítási termékmenedzsment vezető](https://haszno.com/hu/allasok/kulso/524088) – Budapest · **76**
+- [szenior gépjármű kárügyintéző](https://haszno.com/hu/allasok/kulso/678529) – Budapest · **81**
+- [életbiztosítási termékmenedzsment vezető](https://haszno.com/hu/allasok/kulso/524088) – Budapest · **74**
 - [szenior életbiztosítási termékmenedzser](https://haszno.com/hu/allasok/kulso/524087) – Budapest · **76**
 
 ## Karrier Hungária (2)
@@ -3726,11 +3724,11 @@ Haszno Score: **75**/100
 
 ## Primark (4)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/595957) – Budapest · **89**
 - [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/569884) – Budapest · **84**
-- [Manager - Vezető](https://haszno.com/hu/allasok/kulso/569883) – Budapest · **84**
+- [Manager - Vezető](https://haszno.com/hu/allasok/kulso/569883) – Budapest · **80**
 - [Deputy Store Director - Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/569882) – Budapest · **80**
 
 ## Prizma Fm Services Kft. (1)

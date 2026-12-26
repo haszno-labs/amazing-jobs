@@ -1,11 +1,12 @@
 # Argentina – Argentína
 
-67 open jobs · 48 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+68 open jobs · 49 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – Sovos – San Miguel de Tucumán, Tucumán, Argentina · **73** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Mindrift – Argentina · **77** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Mindrift – Argentina · **77** · 🆕
 - [PPC Specialist](https://haszno.com/hu/allasok/kulso/697352) – elev8.io – Argentina · **75** · 🆕
@@ -262,6 +263,12 @@ Haszno Score: **75**/100
 Haszno Score: **63**/100
 
 - [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **63**
+
+## Sovos (1)
+
+Haszno Score: **73**/100
+
+- [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – San Miguel de Tucumán, Tucumán, Argentina · **73** · 🆕
 
 ## Spyrosoft Ltd (1)
 

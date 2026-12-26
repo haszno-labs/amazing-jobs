@@ -1,30 +1,30 @@
 # Slovakia – Szlovákia
 
-10,214 open jobs · 3,542 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
+10,220 open jobs · 3,544 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,389)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,392)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,405 | 3 |
-| [Košice](sk/city-kosice.md) | 514 | 1 |
+| [Bratislava](sk/city-bratislava.md) | 2,409 | 4 |
+| [Košice](sk/city-kosice.md) | 515 | 1 |
 | [Nitra](sk/city-nitra.md) | 353 | 1 |
 | [Trnava](sk/city-trnava.md) | 271 |  |
 | [Žilina](sk/city-zilina.md) | 254 |  |
-| [Banská Bystrica](sk/city-banska-bystrica.md) | 182 | 1 |
+| [Banská Bystrica](sk/city-banska-bystrica.md) | 182 |  |
 | [Prešov](sk/city-presov.md) | 182 |  |
 | [Trenčín](sk/city-trencin.md) | 148 |  |
 | [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 141 |  |
 | [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 138 |  |
 | [Petržalka](sk/city-petrzalka.md) | 128 |  |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 122 |  |
-| [Považská Bystrica](sk/city-povazska-bystrica.md) | 114 | 1 |
-| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 103 | 2 |
+| [Považská Bystrica](sk/city-povazska-bystrica.md) | 114 |  |
+| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 103 |  |
 | [Poprad](sk/city-poprad.md) | 99 |  |
 | [Zvolen](sk/city-zvolen.md) | 99 |  |
 | [Piešťany](sk/city-piestany.md) | 97 |  |
@@ -102,7 +102,7 @@
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 | 1 |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,648 | 3 |
+| [Other places – Többi település](sk/city-other.md) | 1,649 | 4 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 373 | 2 |
 
 ## By sector – Szakterület szerint
@@ -110,30 +110,33 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 356 | 1 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,505 | 9 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,051 | 2 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,506 | 8 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,052 | 3 |
 | [Marketing](sk/sector-marketing.md) | 842 | 1 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 712 | 5 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 713 | 3 |
+| [IT](sk/sector-it.md) | 523 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 523 | 1 |
-| [IT](sk/sector-it.md) | 522 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 465 | 1 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 458 | 1 |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 280 |  |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 281 | 1 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 237 | 2 |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 140 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
-| [Construction – Építőipar](sk/sector-epitoipar.md) | 112 |  |
+| [Construction – Építőipar](sk/sector-epitoipar.md) | 113 |  |
 | [AI – MI](sk/sector-ai.md) | 57 |  |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 45 |  |
 | [Translation – Fordítás](sk/sector-forditas.md) | 35 |  |
-| [Education – Oktatás](sk/sector-oktatas.md) | 30 | 1 |
+| [Education – Oktatás](sk/sector-oktatas.md) | 30 |  |
 | [Legal – Jog](sk/sector-jog.md) | 29 |  |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 26 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
+- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **82** · 🆕
+- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Synpulse – Bratislava · remote · **77** · 🆕
+- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **82** · 🆕
 - [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Atlas Copco Group – Bratislava · remote · **78** · 🆕
 - [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Hitachi Energy – Košice · **80** · 🆕
 - [Kuchár, pomocný kuchár](https://haszno.com/hu/allasok/kulso/697581) – Dejt s. r. o. – Duklianska 1, Spišská Nová Ves · **74** · 🆕
@@ -153,8 +156,3 @@
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO](https://haszno.com/hu/allasok/kulso/683024) – SilBi COMPANY s.r.o. – Slovakia · remote · **82** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – SRBI A UKRAJINCI](https://haszno.com/hu/allasok/kulso/683023) – SilBi COMPANY s.r.o. – Slovakia · remote · **84** · 🆕
 - [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/682991) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
-- [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – DXC Technology – Banská Bystrica · **80** · 🆕
-- [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Vertiv – Nové Mesto nad Váhom · **76** · 🆕
-- [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Vertiv – Nové Mesto nad Váhom · **80** · 🆕
-- [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Danfoss – Považská Bystrica · **78** · 🆕
-- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – The British International School Bratislava – Bratislava · **69** · 🆕

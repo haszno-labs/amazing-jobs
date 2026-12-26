@@ -1,15 +1,16 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-165 open jobs · 105 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+166 open jobs · 106 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Affidea Group Kft. – Hungary · **73** · 🆕
 - [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Affidea Group Kft. – Hungary · **73** · 🆕
 - [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Affidea Group Kft. – Hungary · **73** · 🆕
 - [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sarvari Szent Laszlo Kórház – Sárvár · **78** · 🆕
+- [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/698270) – Telemedi – Hungary · remote · **77** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -641,6 +642,12 @@ Haszno Score: **73**/100
 Haszno Score: **83**/100
 
 - [Safety Evaluation and Risk Management Physician (LV)](https://haszno.com/hu/allasok/kulso/571964) – Budapest · **83**
+
+## Telemedi (1)
+
+Haszno Score: **77**/100
+
+- [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/698270) – Hungary · remote · **77** · 🆕
 
 ## Teva (2)
 

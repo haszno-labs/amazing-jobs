@@ -1,12 +1,8 @@
 # Education – Oktatás · Slovakia – Szlovákia
 
-30 open jobs · 25 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+30 open jobs · 25 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – The British International School Bratislava – Bratislava · **69** · 🆕
 
 ## All Right (1)
 
@@ -130,7 +126,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **69**/100
 
-- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – Bratislava · **69** · 🆕
+- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – Bratislava · **69**
 
 ## Vaillant Industrial Slovakia s.r.o. (1)
 

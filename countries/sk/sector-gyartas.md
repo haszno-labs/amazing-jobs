@@ -1667,9 +1667,9 @@ Haszno Score: **70**/100
 
 ## UNIQA Group Services (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Application Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/585171) – Remote work · **59**
+- [Application Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/585171) – Remote work · **61**
 
 ## Unomedical s.r.o. (2)
 

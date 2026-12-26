@@ -1,11 +1,12 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,051 open jobs · 531 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+1,052 open jobs · 531 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **82** · 🆕
 - [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – SHP SK s.r.o., odštěpný závod – Galvaniho 16615/15b, Ružinov · **79** · 🆕
 - [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/685265) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 
@@ -1722,12 +1723,13 @@ Haszno Score: **72**/100
 
 - [Senior Product &amp; System Coordinator Bratislava](https://haszno.com/hu/allasok/kulso/579027) – Digital Park II, Einsteinova, Petržalka · **72**
 
-## KONE (2)
+## KONE (3)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
-- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **80**
-- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **65**
+- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – Bratislava · **82** · 🆕
+- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **82**
+- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **67**
 
 ## KONE Business Services (5)
 
@@ -3431,11 +3433,11 @@ Haszno Score: **70**/100
 
 ## UNIQA Group Services (3)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Business Analyst Associate / Consultant Associate](https://haszno.com/hu/allasok/kulso/582419) – Remote work · **59**
-- [Business Analyst Professional/Consultant Professional](https://haszno.com/hu/allasok/kulso/582001) – Remote work · **59**
-- [Senior Consultant – Tungsten TotalAgility \| Fully remote \| 13th salary](https://haszno.com/hu/allasok/kulso/552195) – Prešov · remote · **71**
+- [Business Analyst Associate / Consultant Associate](https://haszno.com/hu/allasok/kulso/582419) – Remote work · **61**
+- [Business Analyst Professional/Consultant Professional](https://haszno.com/hu/allasok/kulso/582001) – Remote work · **61**
+- [Senior Consultant – Tungsten TotalAgility \| Fully remote \| 13th salary](https://haszno.com/hu/allasok/kulso/552195) – Prešov · remote · **73**
 
 ## Univerzita Komenského v Bratislave, Rektorát (1)
 

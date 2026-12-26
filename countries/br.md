@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-341 open jobs · 211 companies · Haszno Score 71/100 · 🆕 25 new in 24 h
+341 open jobs · 211 companies · Haszno Score 71/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Engenheiro de IA III](https://haszno.com/hu/allasok/kulso/697380) – Neoway – Brazil · **73** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Mindrift – Brazil · **77** · 🆕
@@ -30,7 +30,6 @@
 - [13071676 - Desenvolvedor CRM Dynamics Senior](https://haszno.com/hu/allasok/kulso/680047) – MTP Métodos e Tecnologia – Brasil – Brazil · **73** · 🆕
 - [CAS \| Engenharia de Software SR (Afirmativa para Pessoa com Deficiência)](https://haszno.com/hu/allasok/kulso/680060) – Sicredi – Brazil · **73** · 🆕
 - [Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiên](https://haszno.com/hu/allasok/kulso/680062) – Grupo Boticário – Brazil · **77** · 🆕
-- [Analista de Suporte Field Service Junior](https://haszno.com/hu/allasok/kulso/680093) – Grupo Tellescom – Brazil · **70** · 🆕
 
 ## +A Educação (1)
 
@@ -659,7 +658,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Analista de Suporte Field Service Junior](https://haszno.com/hu/allasok/kulso/680093) – Brazil · **70** · 🆕
+- [Analista de Suporte Field Service Junior](https://haszno.com/hu/allasok/kulso/680093) – Brazil · **70**
 
 ## GSK (2)
 

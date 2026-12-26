@@ -223,10 +223,10 @@ Haszno Score: **74**/100
 
 ## UNIQA Group Services (2)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [AI Integration Engineer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/592620) – Remote work · **55**
-- [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/587945) – Remote work · **59**
+- [AI Integration Engineer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/592620) – Remote work · **57**
+- [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/587945) – Remote work · **61**
 
 ## VSE (1)
 

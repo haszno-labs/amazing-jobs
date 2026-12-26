@@ -1127,7 +1127,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Total Rewards Partner](https://haszno.com/hu/allasok/kulso/525807) – Hungary · remote · **82**
+- [Total Rewards Partner](https://haszno.com/hu/allasok/kulso/525807) – Hungary · remote · **80**
 - [Termeléstervező](https://haszno.com/hu/allasok/kulso/523527) – Hungary · **67**
 - [Instrumentation &amp; Controls Technician](https://haszno.com/hu/allasok/kulso/492139) – Hungary · remote · **75**
 - [Lean Sourcing Specialist](https://haszno.com/hu/allasok/kulso/311906) – Hungary · remote · **72**
@@ -1929,15 +1929,14 @@ Haszno Score: **63**/100
 
 - [AI-prototípus-fejlesztő és adatbázis-migrációs projektmenedzser](https://haszno.com/hu/allasok/kulso/170985) – Hungary · **63**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (5)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
 - [Műszerész (távközlési területre)](https://haszno.com/hu/allasok/kulso/586395) – Hungary · **87**
 - [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/539299) – Hungary · **77**
 - [Takarító](https://haszno.com/hu/allasok/kulso/500496) – Hungary · **75**
 - [Takarító](https://haszno.com/hu/allasok/kulso/497699) – Hungary · **83**
-- [Számviteli kiemelt szakértő](https://haszno.com/hu/allasok/kulso/474168) – Hungary · **70**
 
 ## Mav Szolgáltató Központ Zrt. (1)
 
@@ -2182,12 +2181,12 @@ Haszno Score: **73**/100
 
 ## Nagarro (10)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/663801) – Hungary · **75**
 - [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/609639) – Hungary · remote · **83**
 - [Senior SAP FICA Developer with German](https://haszno.com/hu/allasok/kulso/473172) – Hungary · remote · **81**
-- [Senior SAP Basis Consultant](https://haszno.com/hu/allasok/kulso/410932) – Hungary · remote · **79**
+- [Senior SAP Basis Consultant](https://haszno.com/hu/allasok/kulso/410932) – Hungary · remote · **76**
 - [Senior SAP SD Consultant with German](https://haszno.com/hu/allasok/kulso/228295) – Hungary · remote · **78**
 - [SAP Service Delivery Manager](https://haszno.com/hu/allasok/kulso/103602) – Hungary · remote · **70**
 - [SAP PS Consultant with German](https://haszno.com/hu/allasok/kulso/58446) – Hungary · remote · **67**
@@ -2637,12 +2636,11 @@ Haszno Score: **62**/100
 
 - [Team/Personal Assistant](https://haszno.com/hu/allasok/kulso/540865) – Hungary · **62**
 
-## Rossmann HU (2)
+## Rossmann HU (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
 - [Karbantartó technikus, Logisztika](https://haszno.com/hu/allasok/kulso/500495) – Hungary · **69**
-- [Éjszakai Raktári csoportvezető, Logisztika](https://haszno.com/hu/allasok/kulso/446032) – Hungary · **64**
 
 ## Royal Borhaz Europa Kft. (1)
 
@@ -3041,6 +3039,12 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Komissiózó / Raktári munkatárs – Németország](https://haszno.com/hu/allasok/kulso/349653) – Hungary · **70**
+
+## Telemedi (1)
+
+Haszno Score: **77**/100
+
+- [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/698270) – Hungary · remote · **77** · 🆕
 
 ## Tesco Bst Zrt. (1)
 

@@ -1,12 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-522 open jobs · 235 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+523 open jobs · 235 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – DXC Technology – Banská Bystrica · **80** · 🆕
+- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **82** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -435,7 +435,7 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Senior SAP ETD Consultant](https://haszno.com/hu/allasok/kulso/680680) – Banská Bystrica · **80**
-- [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – Banská Bystrica · **80** · 🆕
+- [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – Banská Bystrica · **80**
 - [SAP SOX Compliance Specialist](https://haszno.com/hu/allasok/kulso/596073) – Remote work · **69**
 - [Senior SAP Cyber Security Consultant](https://haszno.com/hu/allasok/kulso/596072) – Remote work · **67**
 - [Senior SAP (BW/BI) Analytics Consultant with German](https://haszno.com/hu/allasok/kulso/594242) – Remote work · **67**
@@ -1579,12 +1579,13 @@ Haszno Score: **67**/100
 
 - [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **67**
 
-## UNIQA Group Services (2)
+## UNIQA Group Services (3)
 
-Haszno Score: **64**/100
+Haszno Score: **71**/100
 
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/608809) – Remote work · **64**
-- [SAP Developer (Abap, Java &amp; SAP Fiori)](https://haszno.com/hu/allasok/kulso/607508) – Remote work · **64**
+- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – Nitra Region · **82** · 🆕
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/608809) – Remote work · **66**
+- [SAP Developer (Abap, Java &amp; SAP Fiori)](https://haszno.com/hu/allasok/kulso/607508) – Remote work · **66**
 
 ## Unique People Košice (1)
 

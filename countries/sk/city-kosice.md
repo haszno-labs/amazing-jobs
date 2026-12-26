@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-514 open jobs · 246 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+515 open jobs · 247 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -780,6 +780,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Dopravný technológ/dopravná technologička pre regionálnu a mestskú dopravu](https://haszno.com/hu/allasok/kulso/594848) – Bačíkova 7, Košice · **70**
+
+## IEE Sensing (1)
+
+Haszno Score: **69**/100
+
+- [Hardware Development Engineer (m/f)](https://haszno.com/hu/allasok/kulso/698634) – Košice · **69**
 
 ## IKOZ, spol. s r.o. (1)
 

@@ -1,12 +1,8 @@
 # Egypt – Egyiptom
 
-20 open jobs · 18 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+20 open jobs · 18 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Operation Manager - Egypt](https://haszno.com/hu/allasok/kulso/680097) – Dawam Business Solutions – Egypt · **70** · 🆕
 
 ## Believe (1)
 
@@ -30,7 +26,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Operation Manager - Egypt](https://haszno.com/hu/allasok/kulso/680097) – Egypt · **70** · 🆕
+- [Operation Manager - Egypt](https://haszno.com/hu/allasok/kulso/680097) – Egypt · **70**
 
 ## Deloitte (2)
 

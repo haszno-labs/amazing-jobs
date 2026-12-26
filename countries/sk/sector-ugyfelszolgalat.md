@@ -197,9 +197,9 @@ Haszno Score: **54**/100
 
 ## UNIQA Group Services (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Operational Process Support](https://haszno.com/hu/allasok/kulso/562250) – Nitra · **62**
+- [Operational Process Support](https://haszno.com/hu/allasok/kulso/562250) – Nitra · **64**
 
 ## VOLKSWAGEN GROUP SERVICES, s.r.o. (1)
 

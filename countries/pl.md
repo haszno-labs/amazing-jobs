@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-613 open jobs · 99 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+613 open jobs · 99 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Staff Software Engineer, Security Platform\: Dependency Firewall and Build Security](https://haszno.com/hu/allasok/kulso/696088) – GitLab – Poland · remote · **81** · 🆕
 - [Staff Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/696089) – GitLab – Poland · remote · **81** · 🆕
@@ -18,7 +18,6 @@
 - [Customer Success Engineer Poland](https://haszno.com/hu/allasok/kulso/684555) – Recruitee – Poland · **77** · 🆕
 - [Senior Backend Engineer (Platform &amp; Architecture) - AppSec Solution](https://haszno.com/hu/allasok/kulso/684599) – OX Security – Poland · **73** · 🆕
 - [Sales-Driven Personal Assistant (Freelance)](https://haszno.com/hu/allasok/kulso/683776) – Distro – Poland · remote · **80** · 🆕
-- [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Sphera – Poland · **77** · 🆕
 
 ## Affirm (1)
 
@@ -1011,7 +1010,7 @@ Haszno Score: **88**/100
 Haszno Score: **75**/100
 
 - [Manager, DevOps](https://haszno.com/hu/allasok/kulso/680128) – Poland · **77**
-- [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **77** · 🆕
+- [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **77**
 - [Software Quality Engineer](https://haszno.com/hu/allasok/kulso/626924) – Poland · **77**
 - [Associate Data Analyst](https://haszno.com/hu/allasok/kulso/485527) – Poland · **70**
 

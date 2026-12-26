@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-171 open jobs · 113 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
+171 open jobs · 113 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [NOC Engineer](https://haszno.com/hu/allasok/kulso/697287) – 8x8 – Philippines · **70** · 🆕
 - [Project Assistant - Full Remote](https://haszno.com/hu/allasok/kulso/697355) – Cube Care – Philippines · **77** · 🆕
@@ -22,8 +22,6 @@
 - [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – BJAK – Philippines · remote · **76** · 🆕
 - [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Offshore 247 Pty Ltd – Philippines · **78** · 🆕
 - [Customer Service &amp; Scheduling Concierge \| Remote, PH](https://haszno.com/hu/allasok/kulso/680042) – CatalyzeX – Philippines · **70** · 🆕
-- [Inside Sales Manager](https://haszno.com/hu/allasok/kulso/680092) – American Avenue – Philippines · **73** · 🆕
-- [Renewals Desk Team Lead for sustainability SaaS](https://haszno.com/hu/allasok/kulso/680095) – One Click LCA – Philippines · **75** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -54,7 +52,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Inside Sales Manager](https://haszno.com/hu/allasok/kulso/680092) – Philippines · **73** · 🆕
+- [Inside Sales Manager](https://haszno.com/hu/allasok/kulso/680092) – Philippines · **73**
 
 ## Arboreal Management (1)
 
@@ -444,7 +442,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Renewals Desk Team Lead for sustainability SaaS](https://haszno.com/hu/allasok/kulso/680095) – Philippines · **75** · 🆕
+- [Renewals Desk Team Lead for sustainability SaaS](https://haszno.com/hu/allasok/kulso/680095) – Philippines · **75**
 
 ## Origo BPO (1)
 

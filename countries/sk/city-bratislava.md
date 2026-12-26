@@ -1,14 +1,15 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,405 open jobs · 941 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+2,409 open jobs · 942 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Synpulse – Bratislava · remote · **77** · 🆕
+- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **82** · 🆕
 - [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Atlas Copco Group – Bratislava · remote · **78** · 🆕
 - [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/685265) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
-- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – The British International School Bratislava – Bratislava · **69** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -1064,10 +1065,11 @@ Haszno Score: **70**/100
 
 - [Obchodný zástupca/Obchodná zástupkyňa pre Maďarsko (západná časť)](https://haszno.com/hu/allasok/kulso/595158) – Pri Šajbách 1, Bratislava · **70**
 
-## Canonical (8)
+## Canonical (9)
 
 Haszno Score: **81**/100
 
+- [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/698636) – Bratislava · remote · **79**
 - [Silicon Alliances Ecosystem Development Manager](https://haszno.com/hu/allasok/kulso/682990) – Bratislava · remote · **81**
 - [Software Alliances Director, EMEA](https://haszno.com/hu/allasok/kulso/682989) – Bratislava · remote · **83**
 - [Community Engineer (multiple roles and seniority levels)](https://haszno.com/hu/allasok/kulso/682988) – Bratislava · remote · **83**
@@ -3293,11 +3295,13 @@ Haszno Score: **66**/100
 
 - [Technický pracovník - údržbár ž/m](https://haszno.com/hu/allasok/kulso/555067) – Technická 6, Bratislava · **66**
 
-## KONE (1)
+## KONE (3)
 
 Haszno Score: **80**/100
 
-- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **80**
+- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – Bratislava · **82** · 🆕
+- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **76**
+- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **82**
 
 ## KONE Business Services (7)
 
@@ -6197,6 +6201,12 @@ Haszno Score: **65**/100
 - [QA Engineer – Client Portals](https://haszno.com/hu/allasok/kulso/594532) – Kalinčiakova, Bratislava · **65**
 - [Frontend Game Developer](https://haszno.com/hu/allasok/kulso/584463) – Kalinčiakova, Bratislava · **66**
 
+## Synpulse (1)
+
+Haszno Score: **77**/100
+
+- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Bratislava · remote · **77** · 🆕
+
 ## Synpulse Slovakia s.r.o. (3)
 
 Haszno Score: **78**/100
@@ -6434,7 +6444,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **69**/100
 
-- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – Bratislava · **69** · 🆕
+- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – Bratislava · **69**
 
 ## The Capital Markets Company Slovakia, s. r. o. (2)
 
@@ -6620,9 +6630,9 @@ Haszno Score: **70**/100
 
 ## UNIQA Group Services (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Anaplan Model Builder – Finance \| 4 days home office \| 13th salary \| International team in Vienna](https://haszno.com/hu/allasok/kulso/640300) – Bratislava · **80**
+- [Anaplan Model Builder – Finance \| 4 days home office \| 13th salary \| International team in Vienna](https://haszno.com/hu/allasok/kulso/640300) – Bratislava · **82**
 
 ## Unique People Košice (1)
 

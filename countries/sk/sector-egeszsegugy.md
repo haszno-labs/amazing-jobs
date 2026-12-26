@@ -944,9 +944,9 @@ Haszno Score: **64**/100
 
 ## UNIQA Group Services (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Medical Spezialist mit Deutschkenntnissen (m/w/d)](https://haszno.com/hu/allasok/kulso/557769) – Nitra · **62**
+- [Medical Spezialist mit Deutschkenntnissen (m/w/d)](https://haszno.com/hu/allasok/kulso/557769) – Nitra · **64**
 
 ## Úrad verejného zdravotníctva SR (1)
 

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,104 open jobs · 2,485 companies · Haszno Score 74/100 · 🆕 101 new in 24 h
+11,105 open jobs · 2,486 companies · Haszno Score 74/100 · 🆕 96 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1015,7 +1015,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Terminalarbetare i Göteborgs Hamn](https://haszno.com/hu/allasok/kulso/677963) – Göteborg · **77** · 🆕
+- [Terminalarbetare i Göteborgs Hamn](https://haszno.com/hu/allasok/kulso/677963) – Göteborg · **77**
 
 ## thansen AB (3)
 
@@ -3397,7 +3397,7 @@ Haszno Score: **80**/100
 - [Engagerade operatörer sökes till företag söder om Ljungby](https://haszno.com/hu/allasok/kulso/697592) – Ljungby · **82** · 🆕
 - [Operatör med känsla för teknik och kvalitet](https://haszno.com/hu/allasok/kulso/697590) – Markaryd · **82** · 🆕
 - [Operatör med känsla för underhåll och mekanik sökes!](https://haszno.com/hu/allasok/kulso/697589) – Örkelljunga · **82** · 🆕
-- [Eftermarknadsansvarig till Svensk Husproduktion](https://haszno.com/hu/allasok/kulso/677960) – Haninge · **82** · 🆕
+- [Eftermarknadsansvarig till Svensk Husproduktion](https://haszno.com/hu/allasok/kulso/677960) – Haninge · **82**
 - [Löneadministratör](https://haszno.com/hu/allasok/kulso/677959) – Kristianstad · **82** · 🆕
 - [Fabrikschef till välrenommerad husfabrik](https://haszno.com/hu/allasok/kulso/677956) – Bromölla · **82** · 🆕
 - [Maskinoperatör till Kiviks musteri](https://haszno.com/hu/allasok/kulso/636597) – Simrishamn · **82**

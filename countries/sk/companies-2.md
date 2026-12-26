@@ -3480,6 +3480,12 @@ Haszno Score: **70**/100
 
 - [Dopravný technológ/dopravná technologička pre regionálnu a mestskú dopravu](https://haszno.com/hu/allasok/kulso/594848) – Bačíkova 7, Košice · **70**
 
+## IEE Sensing (1)
+
+Haszno Score: **69**/100
+
+- [Hardware Development Engineer (m/f)](https://haszno.com/hu/allasok/kulso/698634) – Košice · **69**
+
 ## IEE Sensing Slovakia s.r.o. (2)
 
 Haszno Score: **81**/100
@@ -5336,12 +5342,14 @@ Haszno Score: **69**/100
 - [Obchodný zástupca (M/Ž) - Dunajská Streda, Komárno](https://haszno.com/hu/allasok/kulso/585249) – Trnavský kraj · **69**
 - [Obchodný zástupca (M/Ž) - Bratislavský kraj](https://haszno.com/hu/allasok/kulso/585248) – Bratislavský kraj · **69**
 
-## KONE (2)
+## KONE (4)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
-- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **80**
-- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **65**
+- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – Bratislava · **82** · 🆕
+- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **76**
+- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **82**
+- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **67**
 
 ## KONE Business Services (7)
 

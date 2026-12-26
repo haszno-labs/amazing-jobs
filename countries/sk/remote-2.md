@@ -1,12 +1,21 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,389 open jobs · 1,255 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
+3,392 open jobs · 1,254 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Valkental (4)
+
+Haszno Score: **71**/100
+
+- [Video Editor (Cutter) - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/266744) – remote · **71**
+- [Junior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264924) – remote · **71**
+- [Senior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264409) – remote · **71**
+- [Performance Marketing Manager - Meta Ads / Senior Media Buyer (m/w/d)](https://haszno.com/hu/allasok/kulso/198036) – remote · **71**
 
 ## Valsoft Corporation (4)
 
@@ -264,9 +273,9 @@ Haszno Score: **68**/100
 
 ## Virtasant (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Director of Sales \| Europe](https://haszno.com/hu/allasok/kulso/410931) – remote · **74**
+- [Director of Sales \| Europe](https://haszno.com/hu/allasok/kulso/410931) – remote · **71**
 - [Global Director of Recruiting – Growth &amp; Operations](https://haszno.com/hu/allasok/kulso/394050) – remote · **73**
 - [Growth Engineer - SEO, SEM &amp; AI Search](https://haszno.com/hu/allasok/kulso/334888) – remote · **69**
 
@@ -494,12 +503,6 @@ Haszno Score: **77**/100
 - [(FDE)/ AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/283359) – remote · **76**
 - [People Operations Specialist](https://haszno.com/hu/allasok/kulso/243458) – remote · **76**
 - [Project / Product Manager](https://haszno.com/hu/allasok/kulso/1653) – remote · **74**
-
-## WHO Foundation (1)
-
-Haszno Score: **61**/100
-
-- [Stewardship &amp; Donor Relations Manager \| US, Europe &amp; UK](https://haszno.com/hu/allasok/kulso/243459) – remote · **61**
 
 ## Wide and Wise (1)
 

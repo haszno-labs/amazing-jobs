@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-145 open jobs · 97 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+145 open jobs · 97 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/696320) – Samsara – Mexico · remote · **80** · 🆕
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/696321) – Samsara – Mexico · remote · **76** · 🆕
@@ -21,15 +21,12 @@
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/684001) – Samsara – Mexico · remote · **80** · 🆕
 - [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Samsara – Mexico · **77** · 🆕
 - [Onboarding Specialist (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/684025) – Housecall Pro – Mexico · remote · **78** · 🆕
-- [Affiliate Marketing Manager (LATAM)](https://haszno.com/hu/allasok/kulso/684033) – Acceleration Partners – Mexico · remote · **76** · 🆕
-- [Senior Production Designer - Advertising](https://haszno.com/hu/allasok/kulso/684035) – Truelogic – Mexico · remote · **80** · 🆕
-- [Senior Design Systems Designer - Advertising](https://haszno.com/hu/allasok/kulso/684036) – Truelogic – Mexico · remote · **82** · 🆕
 
 ## Acceleration Partners (1)
 
 Haszno Score: **76**/100
 
-- [Affiliate Marketing Manager (LATAM)](https://haszno.com/hu/allasok/kulso/684033) – Mexico · remote · **76** · 🆕
+- [Affiliate Marketing Manager (LATAM)](https://haszno.com/hu/allasok/kulso/684033) – Mexico · remote · **76**
 
 ## Accendra Health, Inc. (1)
 
@@ -559,8 +556,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **79**/100
 
-- [Senior Design Systems Designer - Advertising](https://haszno.com/hu/allasok/kulso/684036) – Mexico · remote · **82** · 🆕
-- [Senior Production Designer - Advertising](https://haszno.com/hu/allasok/kulso/684035) – Mexico · remote · **80** · 🆕
+- [Senior Design Systems Designer - Advertising](https://haszno.com/hu/allasok/kulso/684036) – Mexico · remote · **82**
+- [Senior Production Designer - Advertising](https://haszno.com/hu/allasok/kulso/684035) – Mexico · remote · **80**
 - [Senior Full-stack Engineer (Java/Go) - Media (Mexico)](https://haszno.com/hu/allasok/kulso/476835) – Mexico · remote · **75**
 
 ## Turn (1)

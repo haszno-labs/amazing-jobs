@@ -1,12 +1,21 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,614 open jobs · 1,291 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
+3,617 open jobs · 1,290 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Tangible (4)
+
+Haszno Score: **76**/100
+
+- [Product Manager](https://haszno.com/hu/allasok/kulso/660083) – remote · **76**
+- [Senior Designer](https://haszno.com/hu/allasok/kulso/639693) – remote · **80**
+- [Senior Designer](https://haszno.com/hu/allasok/kulso/486367) – remote · **78**
+- [Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/192438) – remote · **71**
 
 ## Tarini Consulting (1)
 
@@ -917,9 +926,9 @@ Haszno Score: **68**/100
 
 ## Virtasant (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Director of Sales \| Europe](https://haszno.com/hu/allasok/kulso/410931) – remote · **74**
+- [Director of Sales \| Europe](https://haszno.com/hu/allasok/kulso/410931) – remote · **71**
 - [Global Director of Recruiting – Growth &amp; Operations](https://haszno.com/hu/allasok/kulso/394050) – remote · **73**
 - [Growth Engineer - SEO, SEM &amp; AI Search](https://haszno.com/hu/allasok/kulso/334888) – remote · **69**
 
@@ -1169,12 +1178,6 @@ Haszno Score: **77**/100
 - [(FDE)/ AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/283359) – remote · **76**
 - [People Operations Specialist](https://haszno.com/hu/allasok/kulso/243458) – remote · **76**
 - [Project / Product Manager](https://haszno.com/hu/allasok/kulso/1653) – remote · **74**
-
-## WHO Foundation (1)
-
-Haszno Score: **61**/100
-
-- [Stewardship &amp; Donor Relations Manager \| US, Europe &amp; UK](https://haszno.com/hu/allasok/kulso/243459) – remote · **61**
 
 ## Wide and Wise (1)
 

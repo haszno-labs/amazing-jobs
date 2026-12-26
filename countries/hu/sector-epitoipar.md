@@ -435,9 +435,9 @@ Haszno Score: **75**/100
 
 ## Fovarosi Vizmuvek Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Védterületi karbantartó](https://haszno.com/hu/allasok/kulso/524214) – Rackeve · **83**
+- [Védterületi karbantartó](https://haszno.com/hu/allasok/kulso/524214) – Rackeve · **81**
 - [Építő- vagy építészmérnök](https://haszno.com/hu/allasok/kulso/375237) – Budapest · **78**
 
 ## Fressnapf Deutschland (1)

@@ -611,9 +611,9 @@ Haszno Score: **73**/100
 
 ## HRS Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Agentic AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586385) – Sahibzada Ajit Singh Nagar, Punjab, India · **69**
+- [Agentic AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586385) – Sahibzada Ajit Singh Nagar, Punjab, India · **64**
 
 ## Hudson Valley Systems (2)
 

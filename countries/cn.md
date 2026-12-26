@@ -1,10 +1,10 @@
 # China – Kína
 
-67 open jobs · 43 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+67 open jobs · 43 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [AI Agent开发工程师](https://haszno.com/hu/allasok/kulso/697455) – 北京汽车研究总院有限公司 – Beijing, China · **69** · 🆕
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – Welo Global – China · remote · **83** · 🆕
@@ -17,7 +17,6 @@
 - [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – BJAK – China · remote · **76** · 🆕
 - [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – BJAK – China · remote · **80** · 🆕
 - [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – CENTRIC SOFTWARE INC – China · **83** · 🆕
-- [Remote Chinese to English Game Localization Specialist](https://haszno.com/hu/allasok/kulso/680103) – TransPerfect – China · **80** · 🆕
 
 ## ABB (1)
 
@@ -229,7 +228,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Remote Chinese to English Game Localization Specialist](https://haszno.com/hu/allasok/kulso/680103) – China · **80** · 🆕
+- [Remote Chinese to English Game Localization Specialist](https://haszno.com/hu/allasok/kulso/680103) – China · **80**
 
 ## Traveloka (1)
 

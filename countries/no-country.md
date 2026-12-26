@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,713 open jobs · 743 companies · Haszno Score 74/100 · 🆕 109 new in 24 h
+1,713 open jobs · 743 companies · Haszno Score 74/100 · 🆕 104 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (109)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (104)
 
 - [Senior Generative AI Engineer III - Federal Health &amp; State &amp; Local](https://haszno.com/hu/allasok/kulso/698124) – Deloitte – Greater Sacramento · **78** · 🆕
 - [B2B Lead Gen Specialist - Lebanon-based Remote Work](https://haszno.com/hu/allasok/kulso/697245) – Cube Care – Lebanon · **77** · 🆕
@@ -46,7 +46,7 @@
 - [AI Engineer/Forward engineer](https://haszno.com/hu/allasok/kulso/686992) – Tata Consultancy Services – Phoenix, AZ · **78** · 🆕
 - [Experienced AI Engineer - Generative AI/Machine Learning](https://haszno.com/hu/allasok/kulso/686991) – RLI Insurance Company – Peoria, IL · **74** · 🆕
 - [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/686990) – Evlo AI – San Diego, CA · **78** · 🆕
-- … 69 more, marked 🆕 in the company list (all parts)
+- … 64 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -1842,10 +1842,10 @@ Haszno Score: **75**/100
 
 ## FMI (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [AI Automation Engineer – Consulting](https://haszno.com/hu/allasok/kulso/625556) – Raleigh, NC · remote · **78**
-- [AI Automation Engineer – Investment Banking](https://haszno.com/hu/allasok/kulso/614885) – Raleigh, NC · remote · **78**
+- [AI Automation Engineer – Investment Banking](https://haszno.com/hu/allasok/kulso/614885) – Raleigh, NC · remote · **73**
 
 ## Focused (6)
 
@@ -1940,7 +1940,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Performance Intelligence Thermal Subject Matter Expert](https://haszno.com/hu/allasok/kulso/680086) – Spain, United Arab Emirates · **77** · 🆕
+- [Performance Intelligence Thermal Subject Matter Expert](https://haszno.com/hu/allasok/kulso/680086) – Spain, United Arab Emirates · **77**
 - [Lead Services Costing Specialist](https://haszno.com/hu/allasok/kulso/675603) – Colombia, Mexico · **77**
 - [Senior Supplier Quality Engineering Manager - Material Ship Direct &amp; Balance of](https://haszno.com/hu/allasok/kulso/609480) – South Korea, Taiwan · **72**
 
@@ -1959,10 +1959,10 @@ Haszno Score: **66**/100
 
 ## GenScript (3)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [Sales Account Manager, North Germany](https://haszno.com/hu/allasok/kulso/600808) – Europe; Remote in Europe · **87**
-- [Inside Sales, Midlands biotech](https://haszno.com/hu/allasok/kulso/600807) – Europe · remote · **80**
+- [Inside Sales, Midlands biotech](https://haszno.com/hu/allasok/kulso/600807) – Europe · remote · **77**
 - [Inside Sales, French speaking](https://haszno.com/hu/allasok/kulso/600806) – Europe · remote · **91**
 
 ## Getaway Travel Agency (1)
@@ -2224,12 +2224,12 @@ Haszno Score: **70**/100
 
 ## Humana (4)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/677991) – Fort Lauderdale, FL · remote · **80**
-- [Lead AI Automation Engineer](https://haszno.com/hu/allasok/kulso/671698) – Fort Lauderdale, FL · remote · **80**
-- [Lead AI Automation Engineer](https://haszno.com/hu/allasok/kulso/662697) – Nashville, TN · remote · **80**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/635312) – Dallas, TX · remote · **80**
+- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/677991) – Fort Lauderdale, FL · remote · **78**
+- [Lead AI Automation Engineer](https://haszno.com/hu/allasok/kulso/671698) – Fort Lauderdale, FL · remote · **78**
+- [Lead AI Automation Engineer](https://haszno.com/hu/allasok/kulso/662697) – Nashville, TN · remote · **78**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/635312) – Dallas, TX · remote · **78**
 
 ## HumanSignal (1)
 
@@ -2514,7 +2514,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **77**/100
 
-- [Lead AI Engineer - Workday Products](https://haszno.com/hu/allasok/kulso/680111) – Poland, United Kingdom · **77** · 🆕
+- [Lead AI Engineer - Workday Products](https://haszno.com/hu/allasok/kulso/680111) – Poland, United Kingdom · **77**
 - [Workday PTA Forward Deployed Engineer (HCM Consultant)](https://haszno.com/hu/allasok/kulso/670960) – Poland, United Kingdom · **77**
 
 ## Käsmayr GmbH (1)
@@ -3017,9 +3017,9 @@ Haszno Score: **70**/100
 
 ## Mitratech (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Senior Software Engineer - AI/ML](https://haszno.com/hu/allasok/kulso/525357) · **62**
+- [Senior Software Engineer - AI/ML](https://haszno.com/hu/allasok/kulso/525357) · **60**
 
 ## Mitre Media (1)
 
@@ -3337,7 +3337,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Account Manager (Asia)](https://haszno.com/hu/allasok/kulso/680100) – Hong Kong, India, Singapore · **75** · 🆕
+- [Account Manager (Asia)](https://haszno.com/hu/allasok/kulso/680100) – Hong Kong, India, Singapore · **75**
 
 ## One World Global Services (2)
 
@@ -3572,9 +3572,9 @@ Haszno Score: **65**/100
 
 ## Peraton (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [AI/ML Platform &amp; Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/659234) – Chantilly, VA · **80**
+- [AI/ML Platform &amp; Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/659234) – Chantilly, VA · **78**
 
 ## Pergolux (4)
 
@@ -3670,10 +3670,10 @@ Haszno Score: **75**/100
 
 ## PraxisEins (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Ausbildung zur Medizinischen Fachangestellten (m/w/d)](https://haszno.com/hu/allasok/kulso/666150) – Holsterhausen · **76**
-- [Fachärztin / Facharzt für Allgemeinmedizin und/oder Innere Medizin (m/w/d)](https://haszno.com/hu/allasok/kulso/525360) – Frechen · **71**
+- [Fachärztin / Facharzt für Allgemeinmedizin und/oder Innere Medizin (m/w/d)](https://haszno.com/hu/allasok/kulso/525360) – Frechen · **69**
 - [Fachärztin / Facharzt für Allgemeinmedizin und/oder Innere Medizin (m/w/d)](https://haszno.com/hu/allasok/kulso/496232) – Bochum · **69**
 
 ## Precision for Medicine (1)
@@ -4456,7 +4456,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Laserfiche Technical Solutions Specialist - Brasil, Mexico, Peru , Argentina 200](https://haszno.com/hu/allasok/kulso/680094) – Argentina, Brazil, Mexico, Peru · **75** · 🆕
+- [Laserfiche Technical Solutions Specialist - Brasil, Mexico, Peru , Argentina 200](https://haszno.com/hu/allasok/kulso/680094) – Argentina, Brazil, Mexico, Peru · **75**
 
 ## SOFTSWISS (2)
 
@@ -4762,7 +4762,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [AI Tooling Engineer](https://haszno.com/hu/allasok/kulso/680107) – Germany, Italy, Portugal, Spain · **80** · 🆕
+- [AI Tooling Engineer](https://haszno.com/hu/allasok/kulso/680107) – Germany, Italy, Portugal, Spain · **80**
 - [Packaging &amp; Pricing Specialist](https://haszno.com/hu/allasok/kulso/538079) – Belgium, Italy, Netherlands, Spain, United Kingdom · **75**
 
 ## Teampicnic (1)

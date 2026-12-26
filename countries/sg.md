@@ -1,10 +1,10 @@
 # Singapore – Szingapúr
 
-70 open jobs · 46 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+70 open jobs · 46 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – BJAK – Singapore · remote · **78** · 🆕
 - [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Paddle – Singapore · remote · **80** · 🆕
@@ -12,7 +12,6 @@
 - [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Forcepoint – Singapore · **73** · 🆕
 - [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – GovTech Singapore – Singapore · **68** · 🆕
 - [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Cloudera – Singapore · remote · **76** · 🆕
-- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/680090) – Quantum Machines – Singapore · **76** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -232,7 +231,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/680090) – Singapore · **76** · 🆕
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/680090) – Singapore · **76**
 
 ## Reddit (1)
 

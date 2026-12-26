@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-4,944 open jobs · 2,361 companies · Haszno Score 72/100 · 🆕 440 new in 24 h
+4,944 open jobs · 2,361 companies · Haszno Score 72/100 · 🆕 414 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
-
-## Medical Solutions (1)
-
-Haszno Score: **65**/100
-
-- [Account Coordinator, Indirect Strategic Accounts](https://haszno.com/hu/allasok/kulso/496450) – United States · **65**
 
 ## Medicom (1)
 
@@ -847,7 +841,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [PS Technical Consultant III](https://haszno.com/hu/allasok/kulso/680081) – United States · **70** · 🆕
+- [PS Technical Consultant III](https://haszno.com/hu/allasok/kulso/680081) – United States · **70**
 
 ## Nebius (1)
 
@@ -1728,7 +1722,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Remote travel/vacation planner](https://haszno.com/hu/allasok/kulso/680098) – United States · **73** · 🆕
+- [Remote travel/vacation planner](https://haszno.com/hu/allasok/kulso/680098) – United States · **73**
 - [Remote travel advisor](https://haszno.com/hu/allasok/kulso/679991) – United States · **73** · 🆕
 - [Remote travel agent/vacation planner](https://haszno.com/hu/allasok/kulso/675587) – United States · **73**
 
@@ -1801,7 +1795,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Title Landman - Oil &amp; Gas \| Remote](https://haszno.com/hu/allasok/kulso/680083) – United States · **78** · 🆕
+- [Title Landman - Oil &amp; Gas \| Remote](https://haszno.com/hu/allasok/kulso/680083) – United States · **78**
 
 ## ParetoHealth (3)
 
@@ -1999,11 +1993,11 @@ Haszno Score: **65**/100
 
 ## Peraton (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Business Systems Analysis, Advisor](https://haszno.com/hu/allasok/kulso/521393) – United States · **70**
-- [Call Center Service Representative 3 (SCA)](https://haszno.com/hu/allasok/kulso/513360) – United States · **70**
-- [Senior All Source Analyst](https://haszno.com/hu/allasok/kulso/477354) – United States · **70**
+- [Business Systems Analysis, Advisor](https://haszno.com/hu/allasok/kulso/521393) – United States · **68**
+- [Call Center Service Representative 3 (SCA)](https://haszno.com/hu/allasok/kulso/513360) – United States · **68**
+- [Senior All Source Analyst](https://haszno.com/hu/allasok/kulso/477354) – United States · **68**
 
 ## Perceptive (1)
 
@@ -2899,7 +2893,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Malware &amp; Reverse Engineering Researcher](https://haszno.com/hu/allasok/kulso/680080) – United States · **81** · 🆕
+- [Malware &amp; Reverse Engineering Researcher](https://haszno.com/hu/allasok/kulso/680080) – United States · **81**
 - [AI Threat Intelligence Researcher](https://haszno.com/hu/allasok/kulso/675696) – United States · **81**
 
 ## Quilter (2)
@@ -2964,7 +2958,7 @@ Haszno Score: **73**/100
 
 - [Remote General Radiologist- Diagnostic Radiology Services](https://haszno.com/hu/allasok/kulso/684406) – United States · **73** · 🆕
 - [Remote Body Radiologist - Radiology Partners Valley](https://haszno.com/hu/allasok/kulso/684403) – United States · **73** · 🆕
-- [Remote Daytime General Radiologist with Body a Plus- Mori, Bean &amp; Brooks](https://haszno.com/hu/allasok/kulso/680116) – United States · **73** · 🆕
+- [Remote Daytime General Radiologist with Body a Plus- Mori, Bean &amp; Brooks](https://haszno.com/hu/allasok/kulso/680116) – United States · **73**
 - [Remote General Early Morning/Swing Radiologist - Southern Alliance Radiology](https://haszno.com/hu/allasok/kulso/680072) – United States · **73** · 🆕
 
 ## Radish Lab (1)
@@ -4423,7 +4417,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Online Adjunct Faculty - FIN-460 Estate Planning and Taxation](https://haszno.com/hu/allasok/kulso/680096) – United States · **77** · 🆕
+- [Online Adjunct Faculty - FIN-460 Estate Planning and Taxation](https://haszno.com/hu/allasok/kulso/680096) – United States · **77**
 - [AI Solutions Partner](https://haszno.com/hu/allasok/kulso/680071) – United States · **77** · 🆕
 - [Online Adjunct Faculty - Intro to Game Development](https://haszno.com/hu/allasok/kulso/638011) – United States · **77**
 - [Student - Miss NH Scholarship Program Digital Media Production Assistant (Work-S](https://haszno.com/hu/allasok/kulso/609452) – United States · **72**
@@ -4769,7 +4763,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **79**/100
 
-- [Senior Engineer - SaaS Applications](https://haszno.com/hu/allasok/kulso/680099) – United States · **81** · 🆕
+- [Senior Engineer - SaaS Applications](https://haszno.com/hu/allasok/kulso/680099) – United States · **81**
 - [Strategic Operations Partner](https://haszno.com/hu/allasok/kulso/609579) – United States · **76**
 
 ## Stride, Inc. (1)
@@ -5079,7 +5073,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Sr Software Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/680102) – United States · **75** · 🆕
+- [Sr Software Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/680102) – United States · **75**
 - [Sr Software Engineer I](https://haszno.com/hu/allasok/kulso/666410) – United States · **75**
 
 ## Tandym (1)
@@ -5801,7 +5795,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/680108) – United States · **70** · 🆕
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/680108) – United States · **70**
 
 ## Trader Interactive (1)
 
@@ -5878,7 +5872,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Director, Sales-Southeast](https://haszno.com/hu/allasok/kulso/680079) – United States · **73** · 🆕
+- [Director, Sales-Southeast](https://haszno.com/hu/allasok/kulso/680079) – United States · **73**
 
 ## Trillium Health Resources (1)
 
@@ -6431,7 +6425,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Director, Sales Engineering](https://haszno.com/hu/allasok/kulso/680087) – United States · **77** · 🆕
+- [Director, Sales Engineering](https://haszno.com/hu/allasok/kulso/680087) – United States · **77**
 
 ## Veeva Systems (1)
 
@@ -6443,7 +6437,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **72**/100
 
-- [Data Architect](https://haszno.com/hu/allasok/kulso/680105) – United States · **75** · 🆕
+- [Data Architect](https://haszno.com/hu/allasok/kulso/680105) – United States · **75**
 - [Supervisor, Contact Center Excellence](https://haszno.com/hu/allasok/kulso/680012) – United States · **75** · 🆕
 - [.Net Software Engineer III (Full Stack) - REMOTE](https://haszno.com/hu/allasok/kulso/521295) – United States · **68**
 - [Fraud Detection Representative](https://haszno.com/hu/allasok/kulso/492405) – United States · **68**

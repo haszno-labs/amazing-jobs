@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-388 open jobs · 227 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+387 open jobs · 227 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -894,12 +894,11 @@ Haszno Score: **80**/100
 
 - [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **80**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **83**/100
 
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/548155) – Budapest · **83**
-- [Számviteli kiemelt szakértő](https://haszno.com/hu/allasok/kulso/474168) – Hungary · **70**
 
 ## Maxwell Biosystems AG (1)
 

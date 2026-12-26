@@ -1,13 +1,14 @@
 # Sweden – Svédország
 
-11,104 open jobs · 2,485 companies · Haszno Score 74/100 · 🆕 101 new in 24 h
+11,105 open jobs · 2,486 companies · Haszno Score 74/100 · 🆕 96 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (101)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (96)
 
+- [Digital Solutions Engineer](https://haszno.com/hu/allasok/kulso/698653) – Ericsson – Stockholm, Stockholm County, Sweden · **76** · 🆕
 - [Projektledare bygg](https://haszno.com/hu/allasok/kulso/697583) – Frank Projektpartner AB – Stockholm · **80** · 🆕
 - [Installationskonsult](https://haszno.com/hu/allasok/kulso/697582) – Frank Projektpartner AB – Stockholm · **80** · 🆕
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/697584) – Getdet AB – Stockholm · **78** · 🆕
@@ -47,8 +48,7 @@
 - [Butikspersonal i Örebro sökes](https://haszno.com/hu/allasok/kulso/694356) – Astani Wear AB – Örebro · **80** · 🆕
 - [Vi söker lagerarbetare till Lund](https://haszno.com/hu/allasok/kulso/694355) – Astani Wear AB – Lund · **80** · 🆕
 - [Kock](https://haszno.com/hu/allasok/kulso/694354) – Vau de ville Aktiebolag – Stockholm · **68** · 🆕
-- [Billackerare (slipare) sökes till Sörens Billack i Växjö](https://haszno.com/hu/allasok/kulso/694353) – Sörens Billack Växjö AB – Växjö · **75** · 🆕
-- … 61 more, marked 🆕 in the company list (all parts)
+- … 56 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -471,10 +471,10 @@ Haszno Score: **78**/100
 - [Vi söker en Projektadministratör omgående till byggbranschen!](https://haszno.com/hu/allasok/kulso/541405) – Stockholm · **75**
 - [Junior Mechanical Engineer inom MedTech](https://haszno.com/hu/allasok/kulso/541289) – Stockholm · **75**
 - [Receptionist och administratör till Arlanda](https://haszno.com/hu/allasok/kulso/541277) – Stockholm · **75**
-- [Kundtjänst till företag inom finansbranschen](https://haszno.com/hu/allasok/kulso/541081) – Göteborg · **77**
-- [Material- och processingenjör till en framtidsbransch!](https://haszno.com/hu/allasok/kulso/541078) – Göteborg · **77**
-- [Finsktalande Customer Success till Witre Manutan](https://haszno.com/hu/allasok/kulso/541077) – Mölndal · **77**
-- [Finsktalande Teknisk kundsupport](https://haszno.com/hu/allasok/kulso/541076) – Mölndal · **77**
+- [Kundtjänst till företag inom finansbranschen](https://haszno.com/hu/allasok/kulso/541081) – Göteborg · **75**
+- [Material- och processingenjör till en framtidsbransch!](https://haszno.com/hu/allasok/kulso/541078) – Göteborg · **75**
+- [Finsktalande Customer Success till Witre Manutan](https://haszno.com/hu/allasok/kulso/541077) – Mölndal · **75**
+- [Finsktalande Teknisk kundsupport](https://haszno.com/hu/allasok/kulso/541076) – Mölndal · **75**
 
 ## Access Assistans i Sverige AB (1)
 
@@ -903,7 +903,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Taxiförare sökes till en helt ny rullstolsbuss i hela Stockholm](https://haszno.com/hu/allasok/kulso/677964) – Haninge · **78** · 🆕
+- [Taxiförare sökes till en helt ny rullstolsbuss i hela Stockholm](https://haszno.com/hu/allasok/kulso/677964) – Haninge · **78**
 - [Taxiförare sökes i hela Stockholm](https://haszno.com/hu/allasok/kulso/619812) – Haninge · **78**
 
 ## AK GIPSPUTS AB (1)
@@ -3372,7 +3372,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Butiksmedarbetare Byggmax Linköping, 50%](https://haszno.com/hu/allasok/kulso/677961) – Linköping · **80** · 🆕
+- [Butiksmedarbetare Byggmax Linköping, 50%](https://haszno.com/hu/allasok/kulso/677961) – Linköping · **80**
 - [Butiksmedarbetare Byggmax Tyresö, 20-70%](https://haszno.com/hu/allasok/kulso/583669) – Tyresö · **75**
 
 ## Byggnadsfirma Claesson &amp; Anderzén Handelsbolag (2)
@@ -4445,10 +4445,10 @@ Haszno Score: **73**/100
 
 ## Dibber Sverige AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Lärare i musik](https://haszno.com/hu/allasok/kulso/634519) – Helsingborg · **80**
-- [Elevassistent](https://haszno.com/hu/allasok/kulso/541079) – Sollentuna · **75**
+- [Elevassistent](https://haszno.com/hu/allasok/kulso/541079) – Sollentuna · **73**
 
 ## Digental AB (1)
 
@@ -5136,6 +5136,12 @@ Haszno Score: **65**/100
 
 - [AI &amp; Innovation \| Emerging Talent \| Future CTO](https://haszno.com/hu/allasok/kulso/541054) – Malmö · **65**
 
+## Ericsson (1)
+
+Haszno Score: **76**/100
+
+- [Digital Solutions Engineer](https://haszno.com/hu/allasok/kulso/698653) – Stockholm, Stockholm County, Sweden · **76** · 🆕
+
 ## Ericsson AB (11)
 
 Haszno Score: **82**/100
@@ -5415,7 +5421,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Ekonom med administrativt ansvar till Meat Machines Ystad](https://haszno.com/hu/allasok/kulso/677962) – Ystad · **82** · 🆕
+- [Ekonom med administrativt ansvar till Meat Machines Ystad](https://haszno.com/hu/allasok/kulso/677962) – Ystad · **82**
 - [Biträdande förvaltningschef till Strömsunds kommun](https://haszno.com/hu/allasok/kulso/654849) – Strömsund · **82**
 - [Quality Team leader \| Nedschroef Fasteners AB \| Billdal](https://haszno.com/hu/allasok/kulso/640495) – Göteborg · **82**
 - [Quality Team leader \| Nedschroef Fasteners AB \| Södertälje](https://haszno.com/hu/allasok/kulso/640485) – Södertälje · **82**

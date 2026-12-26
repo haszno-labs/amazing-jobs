@@ -1256,9 +1256,9 @@ Haszno Score: **73**/100
 
 ## Parallels (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586392) – Canada · remote · **75**
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586392) – Canada · remote · **70**
 
 ## Paystone (1)
 

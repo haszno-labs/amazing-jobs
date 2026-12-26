@@ -669,11 +669,11 @@ Haszno Score: **55**/100
 
 ## Reģ. Nr. 42803002568 (3)
 
-Haszno Score: **56**/100
+Haszno Score: **52**/100
 
-- [Elektrotīklu dispečers](https://haszno.com/hu/allasok/kulso/589955) – Jūrmala · **53**
+- [Elektrotīklu dispečers](https://haszno.com/hu/allasok/kulso/589955) – Jūrmala · **48**
 - [Elektromontieris](https://haszno.com/hu/allasok/kulso/589738) – Jūrmala · **57**
-- [Noliktavas pārzinis](https://haszno.com/hu/allasok/kulso/589507) – Jūrmala · **57**
+- [Noliktavas pārzinis](https://haszno.com/hu/allasok/kulso/589507) – Jūrmala · **52**
 
 ## Reģ. Nr. 43603040477 (1)
 
@@ -1301,7 +1301,7 @@ Haszno Score: **61**/100
 - [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/614928) – Zaķumuiža · **64**
 - [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/614927) – Zaķumuiža · **64**
 - [Izglītības darba speciālists](https://haszno.com/hu/allasok/kulso/614926) – Rīga · **64**
-- [Teritorijas plānotājs](https://haszno.com/hu/allasok/kulso/614925) – Ulbroka · **64**
+- [Teritorijas plānotājs](https://haszno.com/hu/allasok/kulso/614925) – Ulbroka · **59**
 - [Telpiskās attīstības plānotājs](https://haszno.com/hu/allasok/kulso/614924) – Ulbroka · **64**
 - [Asistents personām ar invaliditāti](https://haszno.com/hu/allasok/kulso/590048) – Vangaži · **55**
 - [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/590031) – Zaķumuiža · **55**
@@ -1766,11 +1766,11 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90002056972 (3)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
 - [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/635933) – Rīga · **62**
 - [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/589807) – Rīga · **57**
-- [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/589739) – Liepāja · **57**
+- [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/589739) – Liepāja · **52**
 
 ## Reģ. Nr. 90002064522 (1)
 
