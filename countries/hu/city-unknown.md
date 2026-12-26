@@ -2955,7 +2955,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [IT System Engineer](https://haszno.com/hu/allasok/kulso/669397) – Hungary · **70** · 🆕
+- [IT System Engineer](https://haszno.com/hu/allasok/kulso/669397) – Hungary · **70**
 
 ## Specitec SA (2)
 
@@ -3277,7 +3277,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **67**/100
 
-- [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/678608) – Hungary · **69** · 🆕
+- [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/678608) – Hungary · **69**
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Hungary · **69** · 🆕
 - [Ipari villanyszerelő](https://haszno.com/hu/allasok/kulso/660488) – Hungary · **69**
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/660487) – Hungary · **69**
@@ -3344,10 +3344,10 @@ Haszno Score: **68**/100
 
 ## Unisys (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Infrastructure Security Architect](https://haszno.com/hu/allasok/kulso/369436) – Hungary · remote · **82**
-- [Dutch/English Speaking L1 Service Desk Support Agent](https://haszno.com/hu/allasok/kulso/2343) – Hungary · remote · **76**
+- [Dutch/English Speaking L1 Service Desk Support Agent](https://haszno.com/hu/allasok/kulso/2343) – Hungary · remote · **71**
 
 ## Usovsko Hungary Kft. (1)
 

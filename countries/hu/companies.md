@@ -4142,7 +4142,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **77**/100
 
-- [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/669239) – Fhnw · **77** · 🆕
+- [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/669239) – Fhnw · **77**
 
 ## Faedra Group Kft. (2)
 
@@ -8448,7 +8448,7 @@ Haszno Score: **77**/100
 - [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/559937) – Budapest · **80**
 - [German Speaking Real Estate &amp; Finance Intern](https://haszno.com/hu/allasok/kulso/559936) – Budapest · **78**
 - [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **80**
-- [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/516045) – Szeged · **80**
+- [Pártfogó toborzó - diákmunka](https://haszno.com/hu/allasok/kulso/516045) – Szeged · **78**
 - [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **70**
 - [Recepciós - diákmunka](https://haszno.com/hu/allasok/kulso/515927) – Hungary · **70**
 - [HR Advisor gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507790) – Hungary · **70**
@@ -8610,10 +8610,11 @@ Haszno Score: **77**/100
 - [Senior Vevőfolyószámla koordinátor (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/475869) – Budapest · **76**
 - [Senior Vevőfolyószámla munkatárs (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/475868) – Budapest · **76**
 
-## MOL Group (30)
+## MOL Group (31)
 
 Haszno Score: **79**/100
 
+- [Junior BI Developer](https://haszno.com/hu/allasok/kulso/686965) – Budapest · **78**
 - [HR Partner](https://haszno.com/hu/allasok/kulso/686417) – Budapest · **80**
 - [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – Budapest · **82** · 🆕
 - [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – Tiszaújváros · **78** · 🆕
@@ -9042,18 +9043,25 @@ Haszno Score: **86**/100
 - [jogi-hatósági referens (I/B)](https://haszno.com/hu/allasok/kulso/686415) – Budapest · **86**
 - [adóellenőr I. (I/B)](https://haszno.com/hu/allasok/kulso/671750) – Budapest · **86**
 
+## Nemzeti Adó- és Vámhivatal Gazdasági Ellátó Igazgatósága (1)
+
+Haszno Score: **83**/100
+
+- [ellátási és üzemeltetési munkatárs (karbantartó)](https://haszno.com/hu/allasok/kulso/686993) – Budapest · **83**
+
 ## Nemzeti Dializis (1)
 
 Haszno Score: **65**/100
 
 - [Ápoló](https://haszno.com/hu/allasok/kulso/484128) – Kozpont · **65**
 
-## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (9)
+## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (10)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Osztályvezető (Növény- és Talajvédelmi Nemzeti Referencia Laboratórium)](https://haszno.com/hu/allasok/kulso/686972) – Velence · **86**
 - [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/589049) – Budapest · **85**
-- [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/585209) – Budapest · **83**
+- [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/585209) – Budapest · **86**
 - [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/459137) – Budapest · **83**
 - [Gyógyszerengedélyezési referens](https://haszno.com/hu/allasok/kulso/375385) – Budapest · **80**
 - [Inspektor](https://haszno.com/hu/allasok/kulso/284217) – Budapest · **80**
@@ -9238,11 +9246,3 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/641793) – Debrecen · **78**
-
-## Norsk Hydro (3)
-
-Haszno Score: **77**/100
-
-- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **80** · 🆕
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **80**
-- [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **71**

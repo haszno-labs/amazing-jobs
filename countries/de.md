@@ -1,11 +1,12 @@
 # Germany – Németország
 
-2,410 open jobs · 959 companies · Haszno Score 75/100 · 🆕 120 new in 24 h
+2,411 open jobs · 959 companies · Haszno Score 75/100 · 🆕 121 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (120)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (121)
 
+- [Visitor Experience &amp; Tour Manager (m/w/d) - Fokus KI &amp;…](https://haszno.com/hu/allasok/kulso/686456) – STACKIT – Germania · **74** · 🆕
 - [Pomocný stavebný robotník v prefe Xanten - celoročná práca](https://haszno.com/hu/allasok/kulso/685268) – SilBi COMPANY s.r.o. – Nemecko · **82** · 🆕
 - [Pomocný stavebný robotník v prefe Xanten - celoročná práca](https://haszno.com/hu/allasok/kulso/683026) – SilBi COMPANY s.r.o. – Nemecko · **82** · 🆕
 - [Praktikum Newsletter schreiben Medical Writing &amp; Content Marketing – Ästhetische Medizin (m/w/d)](https://haszno.com/hu/allasok/kulso/684191) – GETHR – Berlin · **76** · 🆕
@@ -45,8 +46,7 @@
 - [Recruiter (m/w/d)](https://haszno.com/hu/allasok/kulso/679778) – MY Humancapital GmbH – Munich · **88** · 🆕
 - [IT System Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/679777) – MY Humancapital GmbH – Augsburg · **88** · 🆕
 - [Projektleiter Elektrotechnik (m/w/d)](https://haszno.com/hu/allasok/kulso/679776) – MY Humancapital GmbH – Munich · **86** · 🆕
-- [SAP HCM Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/679775) – MY Humancapital GmbH – Munich · **88** · 🆕
-- … 80 more, marked 🆕 in the company list (all parts)
+- … 81 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -6050,10 +6050,11 @@ Haszno Score: **81**/100
 - [Founders Associate (m/f/d)](https://haszno.com/hu/allasok/kulso/582634) – Berlin · **86**
 - [(Senior) Enterprise Engagement Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/464427) – Berlin · **75**
 
-## STACKIT (51)
+## STACKIT (52)
 
 Haszno Score: **72**/100
 
+- [Visitor Experience &amp; Tour Manager (m/w/d) - Fokus KI &amp;…](https://haszno.com/hu/allasok/kulso/686456) – Germania · **74** · 🆕
 - [Experte für Gebäudeautomation (m/w/d)](https://haszno.com/hu/allasok/kulso/645447) – Germania · **74**
 - [Schadenmanager / Claims Manager Regress (m/w/d)](https://haszno.com/hu/allasok/kulso/645444) – Germania · **74**
 - [Spezialist Datenintegration und -transformation (m/w/d)](https://haszno.com/hu/allasok/kulso/645443) – Germania · **74**

@@ -723,9 +723,9 @@ Haszno Score: **68**/100
 
 ## Unisys (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Dutch/English Speaking L1 Service Desk Support Agent](https://haszno.com/hu/allasok/kulso/2343) – Hungary · remote · **76**
+- [Dutch/English Speaking L1 Service Desk Support Agent](https://haszno.com/hu/allasok/kulso/2343) – Hungary · remote · **71**
 
 ## VELUX (4)
 

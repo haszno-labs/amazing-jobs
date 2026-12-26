@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-380 open jobs · 225 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+382 open jobs · 226 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – MVM – Budapest · **82** · 🆕
 - [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Norsk Hydro – Budapest · **80** · 🆕
@@ -14,8 +14,6 @@
 - [Full stack fejlesztő](https://haszno.com/hu/allasok/kulso/678624) – Lupus Business Solutions Kft. – Budapest · **78** · 🆕
 - [Senior Kiberbiztonsági Tanácsadó / Senior Cyber Security Consultant](https://haszno.com/hu/allasok/kulso/678626) – Enet Magyarország Kft. – Budapest · **78** · 🆕
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/678627) – Bosch Group – Maklar · **77** · 🆕
-- [IT System Engineer](https://haszno.com/hu/allasok/kulso/669397) – Spacetek Technology AG – Hungary · **70** · 🆕
-- [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/669239) – Fachhochschule Nordwestschweiz – Fhnw · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -508,7 +506,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **77**/100
 
-- [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/669239) – Fhnw · **77** · 🆕
+- [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/669239) – Fhnw · **77**
 
 ## Fivesky (1)
 
@@ -922,10 +920,11 @@ Haszno Score: **71**/100
 
 - [Digital Analyst Freelancer](https://haszno.com/hu/allasok/kulso/551699) – Hungary · remote · **71**
 
-## MOL Group (1)
+## MOL Group (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Junior BI Developer](https://haszno.com/hu/allasok/kulso/686965) – Budapest · **78**
 - [MDM és Katalógus Menedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/610150) – Százhalombatta · **80**
 
 ## Mol It Digital Gbs Kft. (1)
@@ -1246,7 +1245,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [IT System Engineer](https://haszno.com/hu/allasok/kulso/669397) – Hungary · **70** · 🆕
+- [IT System Engineer](https://haszno.com/hu/allasok/kulso/669397) – Hungary · **70**
 
 ## Speechify (1)
 
@@ -1313,6 +1312,12 @@ Haszno Score: **86**/100
 Haszno Score: **73**/100
 
 - [Junior Software R&amp;D Engineer](https://haszno.com/hu/allasok/kulso/658079) – Budapest · remote · **73**
+
+## TechTree (1)
+
+Haszno Score: **75**/100
+
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/686966) – Budapest · **75**
 
 ## Techwave Hungary (1)
 

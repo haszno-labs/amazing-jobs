@@ -1,13 +1,15 @@
 # Italy – Olaszország
 
-4,176 open jobs · 1,091 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
+4,177 open jobs · 1,091 companies · Haszno Score 66/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/686446) – Adecco Talent Attraction – provincia di Milano · **74** · 🆕
+- [ADDETT\* TINTURA](https://haszno.com/hu/allasok/kulso/686445) – Gi Group SpA Filiale di Biella – provincia di Biella · **64** · 🆕
 - [Pre-Sales Engineer (Sicilia)](https://haszno.com/hu/allasok/kulso/679330) – Ajax Systems – Italy · remote · **82** · 🆕
 - [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Ajax Systems – Italy · remote · **82** · 🆕
 - [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Ajax Systems – Italy · remote · **82** · 🆕
@@ -282,6 +284,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **72**/100
 
+- [Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/686446) – provincia di Milano · **74** · 🆕
 - [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/641921) – provincia di Lucca · **62**
 - [Montatore meccanico – Categorie protette (art. 1 / art. 18 L. 68/99)](https://haszno.com/hu/allasok/kulso/636639) – provincia di Roma · **76**
 - [Add. alla sistemazione pezzi su telai](https://haszno.com/hu/allasok/kulso/636638) – provincia di Chieti · **76**
@@ -723,7 +726,6 @@ Haszno Score: **72**/100
 - [Magazziniere/a](https://haszno.com/hu/allasok/kulso/544101) – provincia di Bologna · **72**
 - [Addetto/a al Confezionamento Alimentare](https://haszno.com/hu/allasok/kulso/544100) – provincia di Modena · **70**
 - [Progettista meccanico](https://haszno.com/hu/allasok/kulso/544099) – provincia di Siena · **74**
-- [Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/544098) – provincia di Milano · **72**
 - [Academy Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/544097) – provincia di Milano · **74**
 - [OPERAI ADDETTI AL MONTAGGIO \| AZIENDA MULTINAZIONALE](https://haszno.com/hu/allasok/kulso/543446) – provincia di Bergamo · **62**
 
@@ -2937,10 +2939,11 @@ Haszno Score: **57**/100
 
 - [TRANSPORT EXPERT\_IMPIEGATO GESTIONE TRANSPORTI](https://haszno.com/hu/allasok/kulso/554664) – provincia di Bergamo · **57**
 
-## Gi Group SpA Filiale di Biella (5)
+## Gi Group SpA Filiale di Biella (6)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
+- [ADDETT\* TINTURA](https://haszno.com/hu/allasok/kulso/686445) – provincia di Biella · **64** · 🆕
 - [addetto all'imbottigliamento](https://haszno.com/hu/allasok/kulso/555412) – provincia di Biella · **72**
 - [ADDETTA/ADDETTO MENSA\_PART TIME 15 ORE](https://haszno.com/hu/allasok/kulso/545168) – provincia di Biella · **62**
 - [AIUTO CUOCO/AIUTO CUOCA\_PART TIME\_20ORE](https://haszno.com/hu/allasok/kulso/544750) – provincia di Biella · **62**

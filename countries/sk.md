@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,209 open jobs · 3,545 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+10,207 open jobs · 3,543 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,412)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,406)
 
 ## By city – Települések szerint
 
@@ -102,7 +102,7 @@
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,667 | 1 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 375 | 5 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 373 | 5 |
 
 ## By sector – Szakterület szerint
 
@@ -111,7 +111,7 @@
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 355 |  |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,507 | 4 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,048 | 3 |
-| [Marketing](sk/sector-marketing.md) | 843 | 2 |
+| [Marketing](sk/sector-marketing.md) | 842 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 709 | 2 |
 | [IT](sk/sector-it.md) | 522 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 522 | 1 |
@@ -123,7 +123,7 @@
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 112 |  |
 | [AI – MI](sk/sector-ai.md) | 57 |  |
-| [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 46 |  |
+| [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 45 |  |
 | [Translation – Fordítás](sk/sector-forditas.md) | 35 |  |
 | [Education – Oktatás](sk/sector-oktatas.md) | 30 | 1 |
 | [Legal – Jog](sk/sector-jog.md) | 29 |  |

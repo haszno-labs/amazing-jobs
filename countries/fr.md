@@ -1,11 +1,12 @@
 # France – Franciaország
 
-674 open jobs · 82 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+675 open jobs · 82 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/686449) – RMT Labs – Franta · remote · **72** · 🆕
 - [Chef de projet évènementiel stagiaire F/H](https://haszno.com/hu/allasok/kulso/683055) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage - Assistant.e Approvisionnements (F/H)](https://haszno.com/hu/allasok/kulso/683056) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [INTERNSHIP – IMAGE ASSISTANT (F/H/X) - APRIL 2027](https://haszno.com/hu/allasok/kulso/683057) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
@@ -912,10 +913,11 @@ Haszno Score: **75**/100
 
 - [Regional Sales Manager – France](https://haszno.com/hu/allasok/kulso/626905) – France · **75**
 
-## RMT Labs (61)
+## RMT Labs (62)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
+- [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/686449) – Franta · remote · **72** · 🆕
 - [Ingénieur IA générative (LLM) Junior (H/F)](https://haszno.com/hu/allasok/kulso/622097) – Franta · **71**
 - [Coordinateur recrutement Junior (H/F)](https://haszno.com/hu/allasok/kulso/621551) – Franta · remote · **67**
 - [Business Developer Junior (H/F)](https://haszno.com/hu/allasok/kulso/621550) – Franta · remote · **67**

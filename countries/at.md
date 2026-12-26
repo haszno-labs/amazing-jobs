@@ -1,12 +1,13 @@
 # Austria – Ausztria
 
-335 open jobs · 48 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+336 open jobs · 48 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Red Bull GmbH – Austria · **84** · 🆕
+- [Senior Immobilienanalyst\:in für Datenmanagement &amp;…](https://haszno.com/hu/allasok/kulso/686454) – ÖBB – Austria · **74** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/683054) – SPAR Österreich – Austria · **76** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/683059) – SPAR Österreich – Austria · **76** · 🆕
 - [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Andritz Group – Austria · **74** · 🆕
@@ -271,10 +272,11 @@ Haszno Score: **73**/100
 
 - [AI Engineer (Agentic AI)](https://haszno.com/hu/allasok/kulso/658702) – Vienna, VA · **73**
 
-## ÖBB (33)
+## ÖBB (34)
 
 Haszno Score: **72**/100
 
+- [Senior Immobilienanalyst\:in für Datenmanagement &amp;…](https://haszno.com/hu/allasok/kulso/686454) – Austria · **74** · 🆕
 - [HR-Business Partner\:innen Support (Teilzeit 30h)](https://haszno.com/hu/allasok/kulso/683097) – Austria · **74**
 - [Pflichtpraktikant\:in Engineering im IT-Bereich (3 Monate)](https://haszno.com/hu/allasok/kulso/683087) – Austria · **74**
 - [Praktikant\:innen Raummanagement und Office Guidelines](https://haszno.com/hu/allasok/kulso/683085) – Austria · **74**

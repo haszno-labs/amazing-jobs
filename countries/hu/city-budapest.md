@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-1,505 open jobs · 666 companies · Haszno Score 79/100 · 🆕 49 new in 24 h
+1,508 open jobs · 668 companies · Haszno Score 79/100 · 🆕 49 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3191,10 +3191,11 @@ Haszno Score: **76**/100
 - [Senior Vevőfolyószámla koordinátor (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/475869) – Budapest · **76**
 - [Senior Vevőfolyószámla munkatárs (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/475868) – Budapest · **76**
 
-## MOL Group (21)
+## MOL Group (22)
 
 Haszno Score: **80**/100
 
+- [Junior BI Developer](https://haszno.com/hu/allasok/kulso/686965) – Budapest · **78**
 - [HR Partner](https://haszno.com/hu/allasok/kulso/686417) – Budapest · **80**
 - [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – Budapest · **82** · 🆕
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **80** · 🆕
@@ -3347,12 +3348,18 @@ Haszno Score: **86**/100
 - [jogi-hatósági referens (I/B)](https://haszno.com/hu/allasok/kulso/686415) – Budapest · **86**
 - [adóellenőr I. (I/B)](https://haszno.com/hu/allasok/kulso/671750) – Budapest · **86**
 
+## Nemzeti Adó- és Vámhivatal Gazdasági Ellátó Igazgatósága (1)
+
+Haszno Score: **83**/100
+
+- [ellátási és üzemeltetési munkatárs (karbantartó)](https://haszno.com/hu/allasok/kulso/686993) – Budapest · **83**
+
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (8)
 
 Haszno Score: **81**/100
 
 - [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/589049) – Budapest · **85**
-- [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/585209) – Budapest · **83**
+- [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/585209) – Budapest · **86**
 - [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/459137) – Budapest · **83**
 - [Gyógyszerengedélyezési referens](https://haszno.com/hu/allasok/kulso/375385) – Budapest · **80**
 - [Inspektor](https://haszno.com/hu/allasok/kulso/284217) – Budapest · **80**
@@ -4369,6 +4376,12 @@ Haszno Score: **84**/100
 Haszno Score: **73**/100
 
 - [Junior Software R&amp;D Engineer](https://haszno.com/hu/allasok/kulso/658079) – Budapest · remote · **73**
+
+## TechTree (1)
+
+Haszno Score: **75**/100
+
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/686966) – Budapest · **75**
 
 ## Techwave Hungary (1)
 

@@ -1,23 +1,23 @@
 # Hungary – Magyarország
 
-4,483 open jobs · 1,830 companies · Haszno Score 77/100 · 🆕 99 new in 24 h
+4,487 open jobs · 1,832 companies · Haszno Score 77/100 · 🆕 94 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,640)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,634)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,505 | 49 |
+| [Budapest](hu/city-budapest.md) | 1,508 | 49 |
 | [Debrecen](hu/city-debrecen.md) | 109 | 2 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 78 | 3 |
 | [Miskolc](hu/city-miskolc.md) | 71 | 1 |
 | [Győr](hu/city-gyor.md) | 67 | 1 |
 | [Budaörs](hu/city-budaors.md) | 51 |  |
-| [Kecskemét](hu/city-kecskemet.md) | 51 | 5 |
+| [Kecskemét](hu/city-kecskemet.md) | 51 | 3 |
 | [Szeged](hu/city-szeged.md) | 46 |  |
 | [Pécs](hu/city-pecs.md) | 44 |  |
 | [Veszprém](hu/city-veszprem.md) | 38 | 1 |
@@ -39,22 +39,22 @@
 | [Komárom](hu/city-komarom.md) | 16 |  |
 | [Üllő](hu/city-ullo.md) | 16 |  |
 | [Érd](hu/city-erd.md) | 15 | 1 |
-| [Other places – Többi település](hu/city-other.md) | 1,024 | 14 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,007 | 12 |
+| [Other places – Többi település](hu/city-other.md) | 1,025 | 13 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,007 | 10 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 581 | 7 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 543 | 18 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 583 | 7 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 544 | 17 |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 465 | 3 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 386 | 14 |
-| [IT](hu/sector-it.md) | 380 | 10 |
+| [IT](hu/sector-it.md) | 382 | 8 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 370 | 10 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 356 | 5 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 303 | 12 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 297 | 4 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 298 | 2 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 217 | 3 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 199 |  |
 | [Marketing](hu/sector-marketing.md) | 186 | 1 |
@@ -69,7 +69,7 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 27 |  |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (99)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (94)
 
 - [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Festo – Budapest · **80** · 🆕
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/683022) – Humán Centrum Kft. – Gyál · **84** · 🆕
@@ -111,4 +111,4 @@
 - [Szenior TAO tanácsadó](https://haszno.com/hu/allasok/kulso/678687) – Rsm Hungary Zrt. – Budapest · **83** · 🆕
 - [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dorko – Dunakeszi · **70** · 🆕
 - [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Filmlogistics B V Magyarországi Fióktelepe – Veszprém · **78** · 🆕
-- … 59 more, marked 🆕 in [the company list](hu/companies.md)
+- … 54 more, marked 🆕 in [the company list](hu/companies.md)

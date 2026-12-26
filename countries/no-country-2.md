@@ -1,10 +1,31 @@
 # Country not given – Ország nincs megadva
 
-3,448 open jobs · 1,826 companies · Haszno Score 71/100 · 🆕 107 new in 24 h
+3,453 open jobs · 1,828 companies · Haszno Score 71/100 · 🆕 112 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2**
+
+## Satellite Office (4)
+
+Haszno Score: **71**/100
+
+- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/521355) – Philippines · **72**
+- [Accounts Officer (Australian Workwear and Safety Franchise Group)](https://haszno.com/hu/allasok/kulso/517238) – Philippines · **70**
+- [Midweight Graphic Designer and Photo Retoucher (WFH)](https://haszno.com/hu/allasok/kulso/517138) – Philippines · **70**
+- [\[InfoTrust\] L2 SOC Analyst](https://haszno.com/hu/allasok/kulso/500899) – Philippines · **70**
+
+## Satoshi Energy (1)
+
+Haszno Score: **65**/100
+
+- [Powered Land Origination Manager](https://haszno.com/hu/allasok/kulso/489234) – United States · **65**
+
+## Scale Virtually (1)
+
+Haszno Score: **63**/100
+
+- [Senior Executive Assistant &amp; Client Success Operations Manager](https://haszno.com/hu/allasok/kulso/509268) – Philippines · **63**
 
 ## Scalian (1)
 
@@ -130,9 +151,9 @@ Haszno Score: **63**/100
 
 ## Sensiba LLP (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior People Business Partner](https://haszno.com/hu/allasok/kulso/517148) – United States · **70**
+- [Senior People Business Partner](https://haszno.com/hu/allasok/kulso/517148) – United States · **68**
 
 ## SentinelOne (1)
 
@@ -748,9 +769,9 @@ Haszno Score: **70**/100
 
 ## Stanford Health Care (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Talent Acquisition Sr. Consultant](https://haszno.com/hu/allasok/kulso/517107) – United States · **68**
+- [Talent Acquisition Sr. Consultant](https://haszno.com/hu/allasok/kulso/517107) – United States · **66**
 
 ## Stanford Medicine Children's Health (1)
 
@@ -819,7 +840,7 @@ Haszno Score: **70**/100
 - [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521385) – Germany · **70**
 - [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521384) – Philippines · **70**
 - [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521382) – United Kingdom · **70**
-- [Legal Recruiter](https://haszno.com/hu/allasok/kulso/517129) – United States · **70**
+- [Legal Recruiter](https://haszno.com/hu/allasok/kulso/517129) – United States · **68**
 
 ## Steward Web Development (1)
 
@@ -1122,6 +1143,12 @@ Haszno Score: **63**/100
 Haszno Score: **70**/100
 
 - [Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)(Remote Or Hybrid)](https://haszno.com/hu/allasok/kulso/536148) – remote · **70**
+
+## Tata Consultancy Services (1)
+
+Haszno Score: **78**/100
+
+- [AI Engineer/Forward engineer](https://haszno.com/hu/allasok/kulso/686992) – Phoenix, AZ · **78** · 🆕
 
 ## TAUBER Unternehmensgruppe (1)
 
@@ -1715,11 +1742,11 @@ Haszno Score: **63**/100
 
 ## Travel With Lani (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Client Experience Consultant](https://haszno.com/hu/allasok/kulso/517262) – United States · **68**
-- [Client Services Partner – Remote](https://haszno.com/hu/allasok/kulso/517145) – United States · **70**
-- [Client Experience Concierge](https://haszno.com/hu/allasok/kulso/517133) – United States · **70**
+- [Client Services Partner – Remote](https://haszno.com/hu/allasok/kulso/517145) – United States · **68**
+- [Client Experience Concierge](https://haszno.com/hu/allasok/kulso/517133) – United States · **68**
 - [Client Services Partner – Remote (Independent)](https://haszno.com/hu/allasok/kulso/513184) – United States · **68**
 
 ## Treatspace, Inc. (1)
@@ -1748,9 +1775,9 @@ Haszno Score: **77**/100
 
 ## Tribe Wellness Sales, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Sales Recovery Specialist - Pet Supplements](https://haszno.com/hu/allasok/kulso/517122) – Honduras · **73**
+- [Sales Recovery Specialist - Pet Supplements](https://haszno.com/hu/allasok/kulso/517122) – Honduras · **71**
 
 ## Trimble (1)
 
@@ -2823,9 +2850,9 @@ Haszno Score: **67**/100
 
 ## Zikra Infotech LLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Paid Marketing Specialist](https://haszno.com/hu/allasok/kulso/517134) – Pakistan · **73**
+- [Paid Marketing Specialist](https://haszno.com/hu/allasok/kulso/517134) – Pakistan · **71**
 
 ## Zillow Group (1)
 

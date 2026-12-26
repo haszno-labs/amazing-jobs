@@ -868,12 +868,6 @@ Haszno Score: **77**/100
 - [Vodič/vodička - strojník/strojníčka pre recyklačné kanalizačné vozidlo](https://haszno.com/hu/allasok/kulso/592558) – Bojnická, Bratislava · **75**
 - [Hľadáme administratívneho pracovníka do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/581817) – Levická, Chrenová, Nitra · **79**
 
-## Aktiia SA (1)
-
-Haszno Score: **79**/100
-
-- [Customer Support Agent (m/f/d)](https://haszno.com/hu/allasok/kulso/411028) – Slovakia · remote · **79**
-
 ## Aktin (Vilgain s.r.o.) (1)
 
 Haszno Score: **72**/100
@@ -7363,3 +7357,10 @@ Haszno Score: **72**/100
 Haszno Score: **69**/100
 
 - [Montážny pracovník TZB / Vzduchotechnika](https://haszno.com/hu/allasok/kulso/633700) – Priemyselná štvrť 232/13, Sabinov · **69**
+
+## ERNI (Slovakia) s.r.o. (2)
+
+Haszno Score: **81**/100
+
+- [Embedded Firmware Engineer (Industrial Measurement Systems)](https://haszno.com/hu/allasok/kulso/557284) – Bratislava · **80**
+- [HR Specialist and Office Support (maternity leave replacement)](https://haszno.com/hu/allasok/kulso/557164) – Bratislava · **82**

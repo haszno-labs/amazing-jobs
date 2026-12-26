@@ -6,6 +6,14 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## Norsk Hydro (3)
+
+Haszno Score: **77**/100
+
+- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **80** · 🆕
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **80**
+- [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **71**
+
 ## Nova Human Resources Kft. (6)
 
 Haszno Score: **78**/100
@@ -997,7 +1005,7 @@ Haszno Score: **74**/100
 
 ## Prohuman Zrt. (20)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Budapest · **88**
 - [FM területi vezető](https://haszno.com/hu/allasok/kulso/629724) – Hungary · **80**
@@ -1016,8 +1024,8 @@ Haszno Score: **80**/100
 - [Fényező](https://haszno.com/hu/allasok/kulso/268328) – Budapest · **83**
 - [Jogi előadó](https://haszno.com/hu/allasok/kulso/192939) – Budapest · **83**
 - [Toborzó](https://haszno.com/hu/allasok/kulso/178489) – Hatvan · **78**
-- [Szervizpont technikus](https://haszno.com/hu/allasok/kulso/164098) – Miskolc · **78**
-- [Fémalkatrész összeszerelő](https://haszno.com/hu/allasok/kulso/163974) – Gödöllő · **78**
+- [Szervizpont technikus](https://haszno.com/hu/allasok/kulso/164098) – Miskolc · **74**
+- [Fémalkatrész összeszerelő](https://haszno.com/hu/allasok/kulso/163974) – Gödöllő · **74**
 - [Burkoló](https://haszno.com/hu/allasok/kulso/157231) – Hungary · **66**
 
 ## Prosec Kft. (1)
@@ -2198,7 +2206,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [IT System Engineer](https://haszno.com/hu/allasok/kulso/669397) – Hungary · **70** · 🆕
+- [IT System Engineer](https://haszno.com/hu/allasok/kulso/669397) – Hungary · **70**
 
 ## Spar Magyarország Kft. (10)
 
@@ -2858,6 +2866,12 @@ Haszno Score: **73**/100
 
 - [Junior Software R&amp;D Engineer](https://haszno.com/hu/allasok/kulso/658079) – Budapest · remote · **73**
 
+## TechTree (1)
+
+Haszno Score: **75**/100
+
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/686966) – Budapest · **75**
+
 ## Techwave Hungary (1)
 
 Haszno Score: **73**/100
@@ -3271,13 +3285,13 @@ Haszno Score: **78**/100
 
 ## Trenkwalder (55)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Kecskemét · **77** · 🆕
-- [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/678608) – Hungary · **69** · 🆕
+- [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/678608) – Hungary · **69**
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Hungary · **69** · 🆕
-- [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Kecskemét · **77** · 🆕
-- [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Kecskemét · **77** · 🆕
+- [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Kecskemét · **77**
+- [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Kecskemét · **77**
 - [Ipari villanyszerelő](https://haszno.com/hu/allasok/kulso/660488) – Hungary · **69**
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/660487) – Hungary · **69**
 - [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Debrecen · **77**
@@ -3313,7 +3327,7 @@ Haszno Score: **73**/100
 - [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/524150) – Zalaegerszeg · **72**
 - [HR Service referens](https://haszno.com/hu/allasok/kulso/524149) – Zalaegerszeg · **72**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **72**
-- [Villanyszerelői munkakör](https://haszno.com/hu/allasok/kulso/516023) – Lenti · **72**
+- [Villanyszerelői munkakör](https://haszno.com/hu/allasok/kulso/516023) – Lenti · **70**
 - [Termelési csapatvezető](https://haszno.com/hu/allasok/kulso/507622) – Celldomolk · **70**
 - [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **70**
 - [Csomagoló](https://haszno.com/hu/allasok/kulso/499377) – Hungary · **62**
@@ -3529,10 +3543,10 @@ Haszno Score: **68**/100
 
 ## Unisys (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Infrastructure Security Architect](https://haszno.com/hu/allasok/kulso/369436) – Hungary · remote · **82**
-- [Dutch/English Speaking L1 Service Desk Support Agent](https://haszno.com/hu/allasok/kulso/2343) – Hungary · remote · **76**
+- [Dutch/English Speaking L1 Service Desk Support Agent](https://haszno.com/hu/allasok/kulso/2343) – Hungary · remote · **71**
 
 ## University of Debrecen (1)
 

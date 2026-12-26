@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-4,037 open jobs · 1,979 companies · Haszno Score 73/100 · 🆕 482 new in 24 h
+4,037 open jobs · 1,979 companies · Haszno Score 73/100 · 🆕 472 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2**
-
-## PharmaForceIQ (1)
-
-Haszno Score: **65**/100
-
-- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/473025) – United States · **65**
 
 ## Pharos Systems International Inc (1)
 
@@ -3983,8 +3977,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [MCO Business Development AVP](https://haszno.com/hu/allasok/kulso/675141) – United States · remote · **76** · 🆕
-- [Outreach Specialist/Care Coordinator, Manager - Sonoma County or Orange/San Bernardino County](https://haszno.com/hu/allasok/kulso/675136) – United States · remote · **78** · 🆕
+- [MCO Business Development AVP](https://haszno.com/hu/allasok/kulso/675141) – United States · remote · **76**
+- [Outreach Specialist/Care Coordinator, Manager - Sonoma County or Orange/San Bernardino County](https://haszno.com/hu/allasok/kulso/675136) – United States · remote · **78**
 
 ## We Are Rosie (1)
 

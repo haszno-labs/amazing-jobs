@@ -65,12 +65,6 @@ Haszno Score: **73**/100
 
 - [Lékař/lékařka L2/L3 na dětské oddělení](https://haszno.com/hu/allasok/kulso/574789) – U Nemocnice 980, Valašské Meziříčí 1 · **73**
 
-## Aktiia SA (1)
-
-Haszno Score: **79**/100
-
-- [Customer Support Agent (m/f/d)](https://haszno.com/hu/allasok/kulso/411028) – Slovakia · remote · **79**
-
 ## Albamedica Sp. z o.o. (1)
 
 Haszno Score: **78**/100
@@ -1410,12 +1404,6 @@ Haszno Score: **76**/100
 
 - [Ředitel / ředitelka projektů STV GROUP a.s. \| Praha / Polička](https://haszno.com/hu/allasok/kulso/576594) – Hvězdova 1716, Praha 4-Nusle · **75**
 - [Senior Business Development Manager (Defence)](https://haszno.com/hu/allasok/kulso/576561) – Slovakia · remote · **77**
-
-## SupportYourApp (1)
-
-Haszno Score: **73**/100
-
-- [(Fluent English and Ukrainian) Freelance Content Writer (Slovakia, remote)](https://haszno.com/hu/allasok/kulso/411027) – Slovakia · remote · **73**
 
 ## Swiss Re (1)
 

@@ -2460,12 +2460,6 @@ Haszno Score: **67**/100
 - [Predajca ( m/ž) v špecial. predajni Super zoo Bardejov- zástup za PN](https://haszno.com/hu/allasok/kulso/545047) – Bardejov · **66**
 - [Predajca ( m/ž) v špecializovanej predajni Super zoo - Veľký Meder](https://haszno.com/hu/allasok/kulso/544618) – Veľký Meder · **66**
 
-## SupportYourApp (1)
-
-Haszno Score: **73**/100
-
-- [(Fluent English and Ukrainian) Freelance Content Writer (Slovakia, remote)](https://haszno.com/hu/allasok/kulso/411027) – Slovakia · remote · **73**
-
 ## Svätá Terézia z Lisieux, o.z. - Zariadenie pre seniorov (1)
 
 Haszno Score: **59**/100

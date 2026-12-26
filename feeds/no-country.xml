@@ -5,7 +5,39 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T03:11:34.651Z</updated>
+  <updated>2026-12-26T05:11:49.004Z</updated>
+  <entry>
+    <title>AI Engineer/Forward engineer – Tata Consultancy Services</title>
+    <id>https://haszno.com/hu/allasok/kulso/686992</id>
+    <link href="https://haszno.com/hu/allasok/kulso/686992"/>
+    <published>2026-12-26T04:41:12.158Z</published>
+    <updated>2026-12-26T04:41:12.158Z</updated>
+    <summary>Phoenix, AZ · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Experienced AI Engineer - Generative AI/Machine Learning – RLI Insurance Company</title>
+    <id>https://haszno.com/hu/allasok/kulso/686991</id>
+    <link href="https://haszno.com/hu/allasok/kulso/686991"/>
+    <published>2026-12-26T04:41:12.151Z</published>
+    <updated>2026-12-26T04:41:12.151Z</updated>
+    <summary>Peoria, IL · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>LLM / GenAI Engineer – Evlo AI</title>
+    <id>https://haszno.com/hu/allasok/kulso/686990</id>
+    <link href="https://haszno.com/hu/allasok/kulso/686990"/>
+    <published>2026-12-26T04:41:12.151Z</published>
+    <updated>2026-12-26T04:41:12.151Z</updated>
+    <summary>San Diego, CA · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Global Digital Pathology SSD Leader – Royal Philips</title>
+    <id>https://haszno.com/hu/allasok/kulso/686447</id>
+    <link href="https://haszno.com/hu/allasok/kulso/686447"/>
+    <published>2026-12-26T03:55:16.000Z</published>
+    <updated>2026-12-26T03:55:16.000Z</updated>
+    <summary>Haszno Score 66/100</summary>
+  </entry>
   <entry>
     <title>Sr AI Software Engineer – Blue Cross and Blue Shield of Nebraska</title>
     <id>https://haszno.com/hu/allasok/kulso/685808</id>
@@ -13,6 +45,14 @@
     <published>2026-12-26T02:41:41.248Z</published>
     <updated>2026-12-26T02:41:41.248Z</updated>
     <summary>Omaha, NE · remote · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Internship at Global Fraud Prevention – ING Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/686452</id>
+    <link href="https://haszno.com/hu/allasok/kulso/686452"/>
+    <published>2026-12-26T01:22:59.000Z</published>
+    <updated>2026-12-26T01:22:59.000Z</updated>
+    <summary>Haszno Score 68/100</summary>
   </entry>
   <entry>
     <title>Agentic Delivery Software Engineer III – Deloitte</title>
@@ -365,45 +405,5 @@
     <published>2026-12-25T17:30:38.000Z</published>
     <updated>2026-12-25T17:30:38.000Z</updated>
     <summary>Burghausen · Haszno Score 88/100</summary>
-  </entry>
-  <entry>
-    <title>Sales Development Representative – Esko</title>
-    <id>https://haszno.com/hu/allasok/kulso/680038</id>
-    <link href="https://haszno.com/hu/allasok/kulso/680038"/>
-    <published>2026-12-25T17:08:12.000Z</published>
-    <updated>2026-12-25T17:08:12.000Z</updated>
-    <summary>Portugal, Spain · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Lead Software Engineer - Remote – Optum</title>
-    <id>https://haszno.com/hu/allasok/kulso/677999</id>
-    <link href="https://haszno.com/hu/allasok/kulso/677999"/>
-    <published>2026-12-25T16:52:38.966Z</published>
-    <updated>2026-12-25T16:52:38.966Z</updated>
-    <summary>Eden Prairie, MN · remote · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>A/AI Machine Learning Engineering Sr – Lockheed Martin</title>
-    <id>https://haszno.com/hu/allasok/kulso/677998</id>
-    <link href="https://haszno.com/hu/allasok/kulso/677998"/>
-    <published>2026-12-25T16:52:38.965Z</published>
-    <updated>2026-12-25T20:11:31.329Z</updated>
-    <summary>Arvada, CO · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>A/AI Machine Learning Engineering Sr – Lockheed Martin</title>
-    <id>https://haszno.com/hu/allasok/kulso/677989</id>
-    <link href="https://haszno.com/hu/allasok/kulso/677989"/>
-    <published>2026-12-25T16:50:40.077Z</published>
-    <updated>2026-12-25T20:11:31.329Z</updated>
-    <summary>Littleton, CO · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>V101 - Legal Executive Assistant – Job Duck</title>
-    <id>https://haszno.com/hu/allasok/kulso/680051</id>
-    <link href="https://haszno.com/hu/allasok/kulso/680051"/>
-    <published>2026-12-25T16:49:43.000Z</published>
-    <updated>2026-12-25T16:49:43.000Z</updated>
-    <summary>Brazil, South Africa, United States · Haszno Score 77/100</summary>
   </entry>
 </feed>

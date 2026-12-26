@@ -1,14 +1,8 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-46 open jobs · 35 companies · Haszno Score 73/100
+45 open jobs · 34 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## Aktiia SA (1)
-
-Haszno Score: **79**/100
-
-- [Customer Support Agent (m/f/d)](https://haszno.com/hu/allasok/kulso/411028) – Slovakia · remote · **79**
 
 ## Beiersdorf Slovakia, s.r.o. (1)
 

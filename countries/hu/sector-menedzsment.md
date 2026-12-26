@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-543 open jobs · 343 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
+544 open jobs · 343 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Festo – Budapest · **80** · 🆕
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/682446) – Canonical – Budapest · remote · **81** · 🆕
@@ -23,7 +23,6 @@
 - [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Furge Diak Iskolaszövetkezet – Szombathely · **85** · 🆕
 - [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/678625) – Fusion Zrt. – Budapest · **78** · 🆕
 - [BI riporting szakértő](https://haszno.com/hu/allasok/kulso/678628) – Mkk Zrt. – Budapest · **83** · 🆕
-- [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/678608) – Trenkwalder – Hungary · **69** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -1447,10 +1446,11 @@ Haszno Score: **76**/100
 
 - [Head of Product Design](https://haszno.com/hu/allasok/kulso/610152) – Hungary · remote · **76**
 
-## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
+## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (2)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
+- [Osztályvezető (Növény- és Talajvédelmi Nemzeti Referencia Laboratórium)](https://haszno.com/hu/allasok/kulso/686972) – Velence · **86**
 - [Osztályvezető](https://haszno.com/hu/allasok/kulso/261236) – Budapest · **80**
 
 ## Nemzeti Kulturalis Tamogataskezelo (1)
@@ -2081,7 +2081,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **71**/100
 
-- [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/678608) – Hungary · **69** · 🆕
+- [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/678608) – Hungary · **69**
 - [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/524150) – Zalaegerszeg · **72**
 
 ## TSMG (1)

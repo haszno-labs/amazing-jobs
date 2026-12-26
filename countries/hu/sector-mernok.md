@@ -658,9 +658,9 @@ Haszno Score: **73**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
-- [Szervizpont technikus](https://haszno.com/hu/allasok/kulso/164098) – Miskolc · **78**
+- [Szervizpont technikus](https://haszno.com/hu/allasok/kulso/164098) – Miskolc · **74**
 
 ## Provertha Electronic Components Zrt. (1)
 

@@ -1,6 +1,6 @@
 # India
 
-268 open jobs · 187 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
+270 open jobs · 187 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -620,11 +620,12 @@ Haszno Score: **78**/100
 
 - [Workday Functional Consultant - Paradox](https://haszno.com/hu/allasok/kulso/622339) – India · **78**
 
-## KPMG India (1)
+## KPMG India (2)
 
-Haszno Score: **67**/100
+Haszno Score: **71**/100
 
-- [Generative AI Engineer (3-6 Years)](https://haszno.com/hu/allasok/kulso/657151) – New Delhi, Delhi, India · **67**
+- [Generative AI Engineer (6-10 Years)](https://haszno.com/hu/allasok/kulso/686986) – New Delhi, Delhi, India · **72**
+- [Generative AI Engineer (3-6 Years)](https://haszno.com/hu/allasok/kulso/657151) – New Delhi, Delhi, India · **70**
 
 ## Lighthouse (1)
 
@@ -646,11 +647,12 @@ Haszno Score: **75**/100
 - [Data Architect/Data Product Owner](https://haszno.com/hu/allasok/kulso/638018) – India · **77**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/573519) – India · **72**
 
-## Litmus7 (1)
+## Litmus7 (2)
 
-Haszno Score: **71**/100
+Haszno Score: **75**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/664507) – Trivandrum, Kerala, India · **71**
+- [Senior AIML Engineer](https://haszno.com/hu/allasok/kulso/686983) – Kochi, Kerala, India · **76**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/664507) – Trivandrum, Kerala, India · **74**
 
 ## LiveRamp (1)
 

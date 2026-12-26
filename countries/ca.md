@@ -1183,9 +1183,9 @@ Haszno Score: **75**/100
 
 ## Tata Consultancy Services (1)
 
-Haszno Score: **56**/100
+Haszno Score: **61**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/507588) – Canada · **56**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/507588) – Canada · **61**
 
 ## Tekion (1)
 

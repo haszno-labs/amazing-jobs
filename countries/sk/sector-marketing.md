@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-843 open jobs · 500 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+842 open jobs · 499 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2814,12 +2814,6 @@ Haszno Score: **68**/100
 Haszno Score: **72**/100
 
 - [Práca so štvorkolkami](https://haszno.com/hu/allasok/kulso/582227) – Veľký Biel · **72**
-
-## SupportYourApp (1)
-
-Haszno Score: **73**/100
-
-- [(Fluent English and Ukrainian) Freelance Content Writer (Slovakia, remote)](https://haszno.com/hu/allasok/kulso/411027) – Slovakia · remote · **73**
 
 ## Symprove (1)
 

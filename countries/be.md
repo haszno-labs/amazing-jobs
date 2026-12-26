@@ -1,11 +1,14 @@
 # Belgium
 
-241 open jobs · 37 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+244 open jobs · 37 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Elia Group – Belgia · **76** · 🆕
+- [Data Scientist Senior (H/F)](https://haszno.com/hu/allasok/kulso/686450) – RMT Labs – Belgia · remote · **72** · 🆕
+- [Data Engineer Senior (H/F)](https://haszno.com/hu/allasok/kulso/686455) – RMT Labs – Belgia · remote · **74** · 🆕
 - [Senior Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/683781) – Veeam Software – Belgium · remote · **80** · 🆕
 - [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Regnology – Belgium · **75** · 🆕
 - [Senior Clinical Research Associate - Belgium - FSP](https://haszno.com/hu/allasok/kulso/680110) – Parexel – Belgium · **80** · 🆕
@@ -118,10 +121,11 @@ Haszno Score: **70**/100
 
 - [Traducteurs Spécialisés dans la Traduction Institutionnelle](https://haszno.com/hu/allasok/kulso/469036) – Belgium · **70**
 
-## Elia Group (15)
+## Elia Group (16)
 
 Haszno Score: **74**/100
 
+- [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Belgia · **76** · 🆕
 - [Demand &amp; Configuration Expert](https://haszno.com/hu/allasok/kulso/683095) – Belgia · **76**
 - [Product Manager Grid Connection Methodology](https://haszno.com/hu/allasok/kulso/683082) – Belgia · **76**
 - [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/622089) – Belgia · **71**
@@ -290,10 +294,12 @@ Haszno Score: **75**/100
 
 - [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Belgium · **75** · 🆕
 
-## RMT Labs (14)
+## RMT Labs (16)
 
 Haszno Score: **70**/100
 
+- [Data Engineer Senior (H/F)](https://haszno.com/hu/allasok/kulso/686455) – Belgia · remote · **74** · 🆕
+- [Data Scientist Senior (H/F)](https://haszno.com/hu/allasok/kulso/686450) – Belgia · remote · **72** · 🆕
 - [Chef de projet informatique (H/F)](https://haszno.com/hu/allasok/kulso/683094) – Belgia · remote · **72**
 - [Juriste protection des données (RGPD) Senior (H/F)](https://haszno.com/hu/allasok/kulso/621554) – Belgia · remote · **67**
 - [Juriste protection des données (RGPD) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/621553) – Belgia · remote · **67**

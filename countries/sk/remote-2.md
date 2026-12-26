@@ -1,38 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,412 open jobs · 1,263 companies · Haszno Score 73/100 · 🆕 43 new in 24 h
+3,406 open jobs · 1,262 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TS Imagine (1)
-
-Haszno Score: **72**/100
-
-- [Sales Executive](https://haszno.com/hu/allasok/kulso/375026) – remote · **72**
-
-## TSMG (3)
-
-Haszno Score: **77**/100
-
-- [Content Moderator with French language](https://haszno.com/hu/allasok/kulso/319245) – remote · **80**
-- [Operations (Ops) Team Lead](https://haszno.com/hu/allasok/kulso/94238) – remote · **76**
-- [Junior Team Lead (AV) - EMEA market](https://haszno.com/hu/allasok/kulso/7288) – remote · **74**
-
-## Tucuvi (1)
-
-Haszno Score: **68**/100
-
-- [Director of Product](https://haszno.com/hu/allasok/kulso/278157) – remote · **68**
-
-## Tufin (1)
-
-Haszno Score: **76**/100
-
-- [Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/499718) – remote · **76**
 
 ## Tulip Interfaces (2)
 
@@ -146,10 +120,10 @@ Haszno Score: **76**/100
 
 ## Utopia Co-Living (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Permissions manager](https://haszno.com/hu/allasok/kulso/334892) – remote · **78**
-- [Head of Delivery](https://haszno.com/hu/allasok/kulso/2699) – remote · **76**
+- [Head of Delivery](https://haszno.com/hu/allasok/kulso/2699) – remote · **71**
 
 ## uvation (1)
 
@@ -360,7 +334,7 @@ Haszno Score: **74**/100
 - [Senior Business Development Associate](https://haszno.com/hu/allasok/kulso/221831) – remote · **73**
 - [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/221442) – remote · **73**
 - [Senior Accounts Receivable Specialist](https://haszno.com/hu/allasok/kulso/221435) – remote · **73**
-- [Paid Media Manager](https://haszno.com/hu/allasok/kulso/221432) – remote · **73**
+- [Paid Media Manager](https://haszno.com/hu/allasok/kulso/221432) – remote · **68**
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/221431) – remote · **73**
 - [Senior Paralegal](https://haszno.com/hu/allasok/kulso/220538) – remote · **73**
 
@@ -915,7 +889,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **75**/100
 
-- [SAP Finance Consultant – General Ledger &amp; Process Automation \| Germany](https://haszno.com/hu/allasok/kulso/671172) – remote · **78** · 🆕
+- [SAP Finance Consultant – General Ledger &amp; Process Automation \| Germany](https://haszno.com/hu/allasok/kulso/671172) – remote · **78**
 - [SAP Finance Consultant – General Ledger &amp; Process Automation](https://haszno.com/hu/allasok/kulso/667708) – remote · **78**
 - [Senior Commercial &amp; AI Solutions Partner](https://haszno.com/hu/allasok/kulso/368745) – remote · **70**
 - [Senior SAP Finance Consultant](https://haszno.com/hu/allasok/kulso/295371) – remote · **73**

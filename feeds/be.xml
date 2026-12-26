@@ -5,7 +5,31 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/be.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T01:11:34.900Z</updated>
+  <updated>2026-12-26T05:11:49.004Z</updated>
+  <entry>
+    <title>Product Manager Grid Flexibility – Elia Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/686448</id>
+    <link href="https://haszno.com/hu/allasok/kulso/686448"/>
+    <published>2026-12-26T02:25:19.000Z</published>
+    <updated>2026-12-26T02:25:19.000Z</updated>
+    <summary>Belgia · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Data Scientist Senior (H/F) – RMT Labs</title>
+    <id>https://haszno.com/hu/allasok/kulso/686450</id>
+    <link href="https://haszno.com/hu/allasok/kulso/686450"/>
+    <published>2026-12-26T01:23:43.000Z</published>
+    <updated>2026-12-26T01:23:43.000Z</updated>
+    <summary>Belgia · remote · Haszno Score 72/100</summary>
+  </entry>
+  <entry>
+    <title>Data Engineer Senior (H/F) – RMT Labs</title>
+    <id>https://haszno.com/hu/allasok/kulso/686455</id>
+    <link href="https://haszno.com/hu/allasok/kulso/686455"/>
+    <published>2026-12-26T01:22:22.000Z</published>
+    <updated>2026-12-26T01:22:22.000Z</updated>
+    <summary>Belgia · remote · Haszno Score 74/100</summary>
+  </entry>
   <entry>
     <title>Senior Systems Engineer Belgium &amp; Luxembourg – Veeam Software</title>
     <id>https://haszno.com/hu/allasok/kulso/683781</id>
@@ -381,29 +405,5 @@
     <published>2026-12-22T03:41:13.000Z</published>
     <updated>2026-12-22T03:41:13.000Z</updated>
     <summary>Belgia · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Civil Engineering Internship Belgium – Jan De Nul Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/608840</id>
-    <link href="https://haszno.com/hu/allasok/kulso/608840"/>
-    <published>2026-12-22T03:41:00.000Z</published>
-    <updated>2026-12-22T03:41:00.000Z</updated>
-    <summary>Belgia · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Engineer Environmental Equipment – Jan De Nul Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/608842</id>
-    <link href="https://haszno.com/hu/allasok/kulso/608842"/>
-    <published>2026-12-22T03:40:11.000Z</published>
-    <updated>2026-12-22T03:40:11.000Z</updated>
-    <summary>Belgia · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>R&amp;D Project Metallurgist – Umicore</title>
-    <id>https://haszno.com/hu/allasok/kulso/608860</id>
-    <link href="https://haszno.com/hu/allasok/kulso/608860"/>
-    <published>2026-12-22T03:30:29.000Z</published>
-    <updated>2026-12-22T03:30:29.000Z</updated>
-    <summary>Belgia · Haszno Score 74/100</summary>
   </entry>
 </feed>

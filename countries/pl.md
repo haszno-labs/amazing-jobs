@@ -1,11 +1,13 @@
 # Poland – Lengyelország
 
-599 open jobs · 84 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+601 open jobs · 84 companies · Haszno Score 74/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Analityczka kredytowa/Analityk kredytowy (Departament…](https://haszno.com/hu/allasok/kulso/686451) – PKO Bank Polski – Polonia · **84** · 🆕
+- [Machine Learning Engineer – Computer Vision](https://haszno.com/hu/allasok/kulso/686453) – Remote Labs SRL – Polonia · remote · **82** · 🆕
 - [Site Reliability Engineer II](https://haszno.com/hu/allasok/kulso/684436) – Akamai Technologies – Poland · **77** · 🆕
 - [Python Tooling Engineer](https://haszno.com/hu/allasok/kulso/684536) – VirtusLab – Poland · **70** · 🆕
 - [Customer Success Engineer Poland](https://haszno.com/hu/allasok/kulso/684555) – Recruitee – Poland · **77** · 🆕
@@ -772,10 +774,11 @@ Haszno Score: **77**/100
 - [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Poland · **80**
 - [Information Security Specialist (Cyber GRC Specialist)](https://haszno.com/hu/allasok/kulso/477338) – Poland · **73**
 
-## PKO Bank Polski (72)
+## PKO Bank Polski (73)
 
 Haszno Score: **81**/100
 
+- [Analityczka kredytowa/Analityk kredytowy (Departament…](https://haszno.com/hu/allasok/kulso/686451) – Polonia · **84** · 🆕
 - [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/683093) – Polonia · **84**
 - [Doradczyni / Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/683092) – Polonia · **84**
 - [Doradczyni/Doradca klientów zamożnych](https://haszno.com/hu/allasok/kulso/683081) – Polonia · **84**
@@ -855,10 +858,11 @@ Haszno Score: **77**/100
 
 - [Customer Success Engineer Poland](https://haszno.com/hu/allasok/kulso/684555) – Poland · **77** · 🆕
 
-## Remote Labs SRL (10)
+## Remote Labs SRL (11)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Machine Learning Engineer – Computer Vision](https://haszno.com/hu/allasok/kulso/686453) – Polonia · remote · **82** · 🆕
 - [Embedded C/C++ Developer – Poland](https://haszno.com/hu/allasok/kulso/618479) – Polonia · remote · **79**
 - [Fractional Staff Engineer (Java) – Poland](https://haszno.com/hu/allasok/kulso/618475) – Polonia · remote · **79**
 - [Fractional MLOps Engineer – Poland](https://haszno.com/hu/allasok/kulso/618420) – Polonia · remote · **81**
