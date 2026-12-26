@@ -244,9 +244,9 @@ Haszno Score: **78**/100
 
 ## Szegedi Vizmu Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Vízmérő szerelő](https://haszno.com/hu/allasok/kulso/532556) – Szeged · **73**
+- [Vízmérő szerelő](https://haszno.com/hu/allasok/kulso/532556) – Szeged · **71**
 
 ## Szent Gyorgyi Albert Agora (1)
 

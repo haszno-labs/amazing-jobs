@@ -497,7 +497,7 @@ Haszno Score: **73**/100
 
 ## Formlabs (15)
 
-Haszno Score: **91**/100
+Haszno Score: **90**/100
 
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/648554) – Budapest, Hungary · **96**
 - [Senior Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/604611) – Budapest · **96**
@@ -508,12 +508,12 @@ Haszno Score: **91**/100
 - [Technical Support Specialist Intern - Italian speaking](https://haszno.com/hu/allasok/kulso/191170) – Budapest, Hungary · **91**
 - [Technical Support Specialist Intern - German speaking](https://haszno.com/hu/allasok/kulso/191169) – Budapest, Hungary · **91**
 - [Technical Support Specialist Intern - French speaking](https://haszno.com/hu/allasok/kulso/191168) – Budapest, Hungary · **91**
-- [Software Engineer Intern (Full stack)](https://haszno.com/hu/allasok/kulso/155327) – Budapest, Hungary · **87**
+- [Software Engineer Intern (Full stack)](https://haszno.com/hu/allasok/kulso/155327) – Budapest, Hungary · **82**
 - [Technical Support Specialist - Italian speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44042) – Budapest, Hungary · **87**
 - [Technical Support Specialist - Italian speaking](https://haszno.com/hu/allasok/kulso/44041) – Budapest, Hungary · **89**
 - [Technical Support Specialist - German speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44040) – Budapest, Hungary · **87**
 - [Technical Support Specialist - French speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44038) – Budapest, Hungary · **87**
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/44033) – Budapest, Hungary · **91**
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/44033) – Budapest, Hungary · **86**
 
 ## Fusion Consulting (3)
 

@@ -1,15 +1,14 @@
 # Miskolc · Hungary – Magyarország
 
-73 open jobs · 33 companies · Haszno Score 81/100 · 🆕 4 new in 24 h
+73 open jobs · 33 companies · Haszno Score 81/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
 - [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – K H Bank Zrt. – Miskolc · **85** · 🆕
 - [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Joyson Safety Systems Hungary Kft. – Miskolc · **83** · 🆕
-- [banki tanácsadó (kkv) - Miskolc](https://haszno.com/hu/allasok/kulso/687690) – K H Bank Zrt. – Miskolc · **85** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -141,7 +140,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **85**/100
 
-- [banki tanácsadó (kkv) - Miskolc](https://haszno.com/hu/allasok/kulso/687690) – Miskolc · **85** · 🆕
+- [banki tanácsadó (kkv) - Miskolc](https://haszno.com/hu/allasok/kulso/687690) – Miskolc · **85**
 - [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – Miskolc · **85** · 🆕
 
 ## Ketoil BT (1)
@@ -196,9 +195,9 @@ Haszno Score: **73**/100
 
 ## Prohuman Zrt. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **83**
+- [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **81**
 - [Szervizpont technikus](https://haszno.com/hu/allasok/kulso/164098) – Miskolc · **74**
 
 ## Sanofi (1)

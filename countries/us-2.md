@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-4,116 open jobs · 1,959 companies · Haszno Score 73/100 · 🆕 500 new in 24 h
+4,117 open jobs · 1,959 companies · Haszno Score 73/100 · 🆕 491 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3504,7 +3504,7 @@ Haszno Score: **75**/100
 
 - [Bilingual Member Services Representative (English/Spanish)](https://haszno.com/hu/allasok/kulso/675109) – United States · remote · **78**
 - [Certified Medical Assistant - Temp](https://haszno.com/hu/allasok/kulso/675104) – United States · remote · **76**
-- [Client Growth &amp; Success, Senior Manager- Enterprise Accounts (Direct)](https://haszno.com/hu/allasok/kulso/675101) – United States · remote · **76** · 🆕
+- [Client Growth &amp; Success, Senior Manager- Enterprise Accounts (Direct)](https://haszno.com/hu/allasok/kulso/675101) – United States · remote · **76**
 - [Bilingual Coach (English/Spanish, PST/MST)](https://haszno.com/hu/allasok/kulso/525125) – United States · remote · **69**
 
 ## Two Six Technologies (2)
@@ -4021,7 +4021,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [National Sales Director, Technology - East Coast](https://haszno.com/hu/allasok/kulso/675757) – United States · **81** · 🆕
+- [National Sales Director, Technology - East Coast](https://haszno.com/hu/allasok/kulso/675757) – United States · **81**
 - [Vice President, Region Lead - ICM - East Coast](https://haszno.com/hu/allasok/kulso/675615) – United States · **81** · 🆕
 - [Senior Consultant - Pharmacy Business Manager](https://haszno.com/hu/allasok/kulso/666514) – United States · **81**
 

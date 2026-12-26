@@ -1,24 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,393 open jobs · 1,258 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
+3,393 open jobs · 1,258 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Usobi (1)
-
-Haszno Score: **71**/100
-
-- [Business Development Officer (High-Risk)](https://haszno.com/hu/allasok/kulso/425788) – remote · **71**
-
-## UTILITY PARTNERS GmbH (1)
-
-Haszno Score: **76**/100
-
-- [Consultant (m/w/d) Smart Metering](https://haszno.com/hu/allasok/kulso/2688) – remote · **76**
 
 ## Utopia Co-Living (2)
 
@@ -268,9 +256,9 @@ Haszno Score: **71**/100
 
 ## VIAJES MARVEL (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Guía Turístico/a internacional](https://haszno.com/hu/allasok/kulso/518628) – remote · **65**
+- [Guía Turístico/a internacional](https://haszno.com/hu/allasok/kulso/518628) – remote · **67**
 
 ## Viatris (2)
 
@@ -616,9 +604,9 @@ Haszno Score: **77**/100
 
 ## Woloyem (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [International Operations Manager](https://haszno.com/hu/allasok/kulso/518783) – remote · **73**
+- [International Operations Manager](https://haszno.com/hu/allasok/kulso/518783) – remote · **75**
 
 ## Wolters Kluwer (2)
 
@@ -698,13 +686,13 @@ Haszno Score: **70**/100
 
 ## X2 Nations (5)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Python Resource Request - EU region with American Working Hours](https://haszno.com/hu/allasok/kulso/214220) – remote · **75**
-- [Clustering &amp; Pacemaker Expertise](https://haszno.com/hu/allasok/kulso/174767) – remote · **73**
-- [SAP ABAP Consultant Generative AI SDK Development - Germany](https://haszno.com/hu/allasok/kulso/173904) – remote · **75**
-- [Junior Planisware Configuration](https://haszno.com/hu/allasok/kulso/167493) – remote · **75**
-- [AvantGard Quantum IT Analyst](https://haszno.com/hu/allasok/kulso/163437) – remote · **63**
+- [Python Resource Request - EU region with American Working Hours](https://haszno.com/hu/allasok/kulso/214220) – remote · **78**
+- [Clustering &amp; Pacemaker Expertise](https://haszno.com/hu/allasok/kulso/174767) – remote · **76**
+- [SAP ABAP Consultant Generative AI SDK Development - Germany](https://haszno.com/hu/allasok/kulso/173904) – remote · **78**
+- [Junior Planisware Configuration](https://haszno.com/hu/allasok/kulso/167493) – remote · **78**
+- [AvantGard Quantum IT Analyst](https://haszno.com/hu/allasok/kulso/163437) – remote · **66**
 
 ## XBOW (1)
 
@@ -748,7 +736,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/673623) – remote · **80** · 🆕
+- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/673623) – remote · **80**
 
 ## XTEL (4)
 

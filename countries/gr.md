@@ -100,9 +100,9 @@ Haszno Score: **77**/100
 
 ## Wolt (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Menu Growth Senior Specialist](https://haszno.com/hu/allasok/kulso/44020) – Belgrade, Serbia; Budapest, Hungary; Zagreb, Croatia · **75**
+- [Menu Growth Senior Specialist](https://haszno.com/hu/allasok/kulso/44020) – Belgrade, Serbia; Budapest, Hungary; Zagreb, Croatia · **70**
 
 ## Μητροπολιτικό Κολλέγιο (1)
 

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,592 open jobs · 1,074 companies · Haszno Score 77/100 · 🆕 43 new in 24 h
+4,588 open jobs · 1,073 companies · Haszno Score 77/100 · 🆕 43 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -78,7 +78,7 @@ Haszno Score: **82**/100
 
 ## 9fin (18)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Leveraged Finance Reporter FTC](https://haszno.com/hu/allasok/kulso/648587) – London · **97**
 - [Strategic Client Engagement Manager](https://haszno.com/hu/allasok/kulso/583584) – London · **95**
@@ -96,7 +96,7 @@ Haszno Score: **85**/100
 - [Senior Product Designer](https://haszno.com/hu/allasok/kulso/162173) – London · remote · **80**
 - [Senior Legal Operations Manager](https://haszno.com/hu/allasok/kulso/162170) – London · **80**
 - [Engineering Lead](https://haszno.com/hu/allasok/kulso/162168) – London · **76**
-- [Account Executive](https://haszno.com/hu/allasok/kulso/162167) – London · **84**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/162167) – London · **76**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/162165) – London · **81**
 
 ## 360 Resourcing Solutions (4)
@@ -705,7 +705,7 @@ Haszno Score: **76**/100
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/549114) – Leominster · **74**
 - [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549113) – Norwich · **76**
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/548823) – Bristol · **71**
-- [CSE Specialist Engineer](https://haszno.com/hu/allasok/kulso/544285) – London · **76**
+- [CSE Specialist Engineer](https://haszno.com/hu/allasok/kulso/544285) – London · **74**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/543630) – Farnborough · **75**
 
 ## Arco Recruitment Ltd (1)
@@ -812,8 +812,8 @@ Haszno Score: **82**/100
 - [Primary Teacher](https://haszno.com/hu/allasok/kulso/557680) – Bury · **80**
 - [Primary Teacher](https://haszno.com/hu/allasok/kulso/557569) – Manchester · **80**
 - [QTS Primary Teacher - SUPPLY](https://haszno.com/hu/allasok/kulso/555495) – Market Rasen · **82**
-- [ICT Teacher](https://haszno.com/hu/allasok/kulso/544288) – Pontypridd · **84**
-- [Flexible SEN TA - SUPPLY](https://haszno.com/hu/allasok/kulso/544287) – Grantham · **82**
+- [ICT Teacher](https://haszno.com/hu/allasok/kulso/544288) – Pontypridd · **82**
+- [Flexible SEN TA - SUPPLY](https://haszno.com/hu/allasok/kulso/544287) – Grantham · **80**
 
 ## ASQ Education (3)
 
@@ -1717,12 +1717,6 @@ Haszno Score: **74**/100
 - [Account Executive Brazil](https://haszno.com/hu/allasok/kulso/618688) – London · **74**
 - [GPG Business Development Executive](https://haszno.com/hu/allasok/kulso/613817) – London · **74**
 
-## Chaos (1)
-
-Haszno Score: **60**/100
-
-- [Senior Enterprise Account Executive, UK](https://haszno.com/hu/allasok/kulso/403539) – UK Only · remote · **60**
-
 ## Charity People (2)
 
 Haszno Score: **74**/100
@@ -1947,6 +1941,12 @@ Haszno Score: **62**/100
 
 - [IT Service Desk Support Engineer](https://haszno.com/hu/allasok/kulso/589022) – City Of Peterborough, England, UK · remote · **62**
 
+## Codan Limited (1)
+
+Haszno Score: **83**/100
+
+- [IT Network Engineer](https://haszno.com/hu/allasok/kulso/694244) – Whiteley, England, UK · remote · **83**
+
 ## Codec (1)
 
 Haszno Score: **61**/100
@@ -2129,12 +2129,12 @@ Haszno Score: **75**/100
 
 ## CPC Consulting (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Estates Manager](https://haszno.com/hu/allasok/kulso/555358) – London · **74**
 - [Lead Quantity Surveyor](https://haszno.com/hu/allasok/kulso/544485) – Bristol · **72**
-- [Interim Project Manager Construction and Refrurbishments](https://haszno.com/hu/allasok/kulso/544292) – Bristol · **76**
-- [Interim Project Manager Lifecycle Replacements and Installation](https://haszno.com/hu/allasok/kulso/544291) – Derby · **76**
+- [Interim Project Manager Construction and Refrurbishments](https://haszno.com/hu/allasok/kulso/544292) – Bristol · **74**
+- [Interim Project Manager Lifecycle Replacements and Installation](https://haszno.com/hu/allasok/kulso/544291) – Derby · **74**
 
 ## CRA Consulting (2)
 
@@ -2433,12 +2433,18 @@ Haszno Score: **79**/100
 
 ## Dust (4)
 
-Haszno Score: **84**/100
+Haszno Score: **87**/100
 
-- [Technical Solutions Engineer, Pre-Sales (UK)](https://haszno.com/hu/allasok/kulso/162201) – London · **84**
-- [Sales Manager, UK - SMB/MM/Enterprise](https://haszno.com/hu/allasok/kulso/162195) – London · **84**
-- [Commercial Counsel](https://haszno.com/hu/allasok/kulso/162194) – London · **84**
-- [GTM Lead, UK - SMB/MM/Enterprise](https://haszno.com/hu/allasok/kulso/162192) – London · **84**
+- [Technical Solutions Engineer, Pre-Sales (UK)](https://haszno.com/hu/allasok/kulso/162201) – London · **87**
+- [Sales Manager, UK - SMB/MM/Enterprise](https://haszno.com/hu/allasok/kulso/162195) – London · **87**
+- [Commercial Counsel](https://haszno.com/hu/allasok/kulso/162194) – London · **87**
+- [GTM Lead, UK - SMB/MM/Enterprise](https://haszno.com/hu/allasok/kulso/162192) – London · **87**
+
+## DXC Technology (1)
+
+Haszno Score: **82**/100
+
+- [ServiceNow Senior Technical Consultant](https://haszno.com/hu/allasok/kulso/694248) – Farnborough, England, UK · remote · **82**
 
 ## Dynex Semiconductor (1)
 
@@ -2692,17 +2698,15 @@ Haszno Score: **75**/100
 - [Category Manager](https://haszno.com/hu/allasok/kulso/555835) – Lincoln · **72**
 - [Mechanical Maintenance Engineer](https://haszno.com/hu/allasok/kulso/555350) – Doncaster · **78**
 
-## Elevenlabs (7)
+## Elevenlabs (5)
 
-Haszno Score: **82**/100
+Haszno Score: **86**/100
 
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/518876) – United Kingdom · remote · **86**
 - [Safety Engineer (Backend Leaning)](https://haszno.com/hu/allasok/kulso/518875) – United Kingdom · remote · **93**
 - [Internal Developer Experience Engineer](https://haszno.com/hu/allasok/kulso/518874) – London · remote · **85**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/518866) – United Kingdom · remote · **93**
-- [Full-Stack Engineer (Frontend Leaning) - ElevenAI](https://haszno.com/hu/allasok/kulso/470065) – UK Only · remote · **70**
 - [Safety Engineer (Backend Leaning)](https://haszno.com/hu/allasok/kulso/470064) – UK Only · remote · **75**
-- [Engineering - Internal AI Transformation](https://haszno.com/hu/allasok/kulso/470063) – UK Only · remote · **70**
 
 ## Elix Sourcing Solutions Limited (7)
 
@@ -2781,13 +2785,6 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Strategic Account Director](https://haszno.com/hu/allasok/kulso/638045) – United Kingdom · **70**
-
-## Ergomed (2)
-
-Haszno Score: **68**/100
-
-- [Manager Study Start Up and Regulatory Affairs](https://haszno.com/hu/allasok/kulso/403540) – UK Only · remote · **68**
-- [Study Start Up and Regulatory Affairs Specialist/Senior SSU &amp; RA Specialist role- Europe](https://haszno.com/hu/allasok/kulso/403538) – UK Only · remote · **68**
 
 ## Ernest Gordon Recruitment Limited (32)
 
@@ -7235,16 +7232,16 @@ Haszno Score: **70**/100
 
 ## Red 5 People Ltd (11)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Family Support Team Manager](https://haszno.com/hu/allasok/kulso/633259) – London · **82**
 - [Night Support Worker - Young People](https://haszno.com/hu/allasok/kulso/618695) – Trowbridge · **84**
 - [Support Worker](https://haszno.com/hu/allasok/kulso/554966) – Portsmouth · **82**
 - [Psychology Graduates](https://haszno.com/hu/allasok/kulso/554965) – Portsmouth · **82**
 - [HR Advisor – Employee Relations](https://haszno.com/hu/allasok/kulso/553535) – London · **80**
-- [Employment Advisor](https://haszno.com/hu/allasok/kulso/544290) – London · **82**
-- [Mental Health Career Coach](https://haszno.com/hu/allasok/kulso/544289) – Uxbridge · **82**
-- [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544284) – Uxbridge · **84**
+- [Employment Advisor](https://haszno.com/hu/allasok/kulso/544290) – London · **80**
+- [Mental Health Career Coach](https://haszno.com/hu/allasok/kulso/544289) – Uxbridge · **80**
+- [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544284) – Uxbridge · **82**
 - [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544277) – London · **84**
 - [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/541691) – Uxbridge · **84**
 - [Business Development Executive – Charity Sector](https://haszno.com/hu/allasok/kulso/541689) – Uxbridge · **82**

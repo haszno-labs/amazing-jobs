@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,031 open jobs · 2,469 companies · Haszno Score 74/100 · 🆕 99 new in 24 h
+11,031 open jobs · 2,469 companies · Haszno Score 74/100 · 🆕 95 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (99)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (95)
 
 - [Skogsplantering](https://haszno.com/hu/allasok/kulso/690964) – Timrå Skog AB – Sundsvall · **73** · 🆕
 - [Fastighetsförvaltare till Akademiska Hus till Lund](https://haszno.com/hu/allasok/kulso/690963) – Isaksson Rekrytering &amp; Bemanning AB – Lund · **82** · 🆕
@@ -48,7 +48,7 @@
 - [Herrfrisör](https://haszno.com/hu/allasok/kulso/679744) – Rafaelas Salong AB – Östersund · **75** · 🆕
 - [Driftchefer till Premedic Sjuktransport - Västerhaninge och Sätra](https://haszno.com/hu/allasok/kulso/679745) – Premedic Sjuktransport AB – Haninge · **77** · 🆕
 - [Restaurant Assistant – Omami, Gothenburg Central Station](https://haszno.com/hu/allasok/kulso/679746) – Omami Central AB – Göteborg · **82** · 🆕
-- … 59 more, marked 🆕 in the company list (all parts)
+- … 55 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -4497,11 +4497,11 @@ Haszno Score: **70**/100
 
 ## DOER Bemanning AB (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Golvläggare sökes - trevliga kollegor och varierande projekt!](https://haszno.com/hu/allasok/kulso/608612) – Göteborg · **80**
 - [Golvläggare till varierad tjänst](https://haszno.com/hu/allasok/kulso/541141) – Göteborg · **73**
-- [Duktig Plattssättare sökes till väletablerat företag](https://haszno.com/hu/allasok/kulso/541124) – Göteborg · **75**
+- [Duktig Plattssättare sökes till väletablerat företag](https://haszno.com/hu/allasok/kulso/541124) – Göteborg · **73**
 - [Målare sökes - Varierande projekt och bra möjligheter](https://haszno.com/hu/allasok/kulso/541004) – Göteborg · **75**
 
 ## DOFAB AB (2)
@@ -5024,7 +5024,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Gör vardagen enklare – bli personlig assistent](https://haszno.com/hu/allasok/kulso/673050) – Kungälv · **80** · 🆕
+- [Gör vardagen enklare – bli personlig assistent](https://haszno.com/hu/allasok/kulso/673050) – Kungälv · **80**
 - [Personlig assistent](https://haszno.com/hu/allasok/kulso/610561) – Skellefteå · **80**
 
 ## Enrival AB (9)
@@ -5099,7 +5099,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **82**/100
 
-- [AI &amp; Data Engineer \| Early Career Program](https://haszno.com/hu/allasok/kulso/673049) – Stockholm · **82** · 🆕
+- [AI &amp; Data Engineer \| Early Career Program](https://haszno.com/hu/allasok/kulso/673049) – Stockholm · **82**
 - [Cloud-Native Software Developer](https://haszno.com/hu/allasok/kulso/650941) – Stockholm · **84**
 - [Senior Developer in Test Orchestration](https://haszno.com/hu/allasok/kulso/650940) – Stockholm · **84**
 - [Configuration Manager](https://haszno.com/hu/allasok/kulso/645379) – Stockholm · **84**
@@ -6753,7 +6753,7 @@ Haszno Score: **75**/100
 - [Tjäna 35 000 SEK/M](https://haszno.com/hu/allasok/kulso/676383) – Stockholm · **78** · 🆕
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/676381) – Stockholm · **78** · 🆕
 - [Tjäna 30 000 SEK/M](https://haszno.com/hu/allasok/kulso/673051) – Malmö · **78**
-- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/673048) – Stockholm · **78** · 🆕
+- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/673048) – Stockholm · **78**
 - [Tjäna 32 000 SEK/M](https://haszno.com/hu/allasok/kulso/670553) – Örebro · **78**
 - [Tjäna 30 000 SEK/M](https://haszno.com/hu/allasok/kulso/670552) – Uppsala · **78**
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/654840) – Stockholm · **78**

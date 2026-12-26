@@ -183,9 +183,9 @@ Haszno Score: **69**/100
 
 ## ExtraHop (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Customer Success Manager I \| Spain](https://haszno.com/hu/allasok/kulso/410089) – Spain · remote · **73**
+- [Customer Success Manager I \| Spain](https://haszno.com/hu/allasok/kulso/410089) – Spain · remote · **70**
 
 ## Falcon Funded (1)
 

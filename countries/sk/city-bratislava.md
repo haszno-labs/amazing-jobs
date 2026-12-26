@@ -667,9 +667,9 @@ Haszno Score: **77**/100
 
 ## base.com (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Specialista zákaznické podpory - Maďarština a slovenština](https://haszno.com/hu/allasok/kulso/544635) – Bratislava · **67**
+- [Specialista zákaznické podpory - Maďarština a slovenština](https://haszno.com/hu/allasok/kulso/544635) – Bratislava · **63**
 
 ## BAU holding - rodinné domy, s. r. o. (2)
 
@@ -1230,10 +1230,10 @@ Haszno Score: **68**/100
 
 ## Civitta (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Museum Experience Host (part-time, suitable for students)](https://haszno.com/hu/allasok/kulso/566438) – Bratislava · **65**
-- [Museum Experience Team Leader](https://haszno.com/hu/allasok/kulso/566437) – Bratislava · **67**
+- [Museum Experience Host (part-time, suitable for students)](https://haszno.com/hu/allasok/kulso/566438) – Bratislava · **67**
+- [Museum Experience Team Leader](https://haszno.com/hu/allasok/kulso/566437) – Bratislava · **69**
 
 ## CLA Slovakia s.r.o. (1)
 

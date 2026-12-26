@@ -890,12 +890,12 @@ Haszno Score: **56**/100
 
 ## Erste Bank Hungary Zrt. (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Bankfióki tanácsadó - Árkád](https://haszno.com/hu/allasok/kulso/678545) – Hungary · **77** · 🆕
 - [Szenior operációs szakértő - Trade finance](https://haszno.com/hu/allasok/kulso/507730) – Hungary · **70**
 - [Hálózatüzemeltető rendszermérnök (Cisco)](https://haszno.com/hu/allasok/kulso/178509) – Hungary · **67**
-- [Telebankár - távmunkában is végezhető, teljes vagy részmunkaidős](https://haszno.com/hu/allasok/kulso/171029) – Hungary · **67**
+- [Telebankár - távmunkában is végezhető, teljes vagy részmunkaidős](https://haszno.com/hu/allasok/kulso/171029) – Hungary · **63**
 
 ## Erste Magyarország (2)
 
@@ -2651,9 +2651,9 @@ Haszno Score: **70**/100
 
 ## Rgm Solution Kft. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Papíripari és csomagolástechnológiai szakoktató](https://haszno.com/hu/allasok/kulso/417711) – Hungary · **68**
+- [Papíripari és csomagolástechnológiai szakoktató](https://haszno.com/hu/allasok/kulso/417711) – Hungary · **65**
 - [Villamosmérnök szakoktató](https://haszno.com/hu/allasok/kulso/192974) – Hungary · **65**
 
 ## Richter Gedeon Nyrt. (3)

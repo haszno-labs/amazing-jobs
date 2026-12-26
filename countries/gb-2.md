@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,592 open jobs · 1,074 companies · Haszno Score 77/100 · 🆕 43 new in 24 h
+4,588 open jobs · 1,073 companies · Haszno Score 77/100 · 🆕 43 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -601,12 +601,6 @@ Haszno Score: **76**/100
 
 - [Sales Support Administrator](https://haszno.com/hu/allasok/kulso/612205) – St. Mellons · **76**
 - [Client Relations Manager](https://haszno.com/hu/allasok/kulso/611292) – Yeovil · **76**
-
-## Rubrik Job Board (1)
-
-Haszno Score: **61**/100
-
-- [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/386561) – UK Only · remote · **61**
 
 ## Runware (3)
 
@@ -1905,9 +1899,9 @@ Haszno Score: **75**/100
 
 ## Trading 212 (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Internal Audit Manager](https://haszno.com/hu/allasok/kulso/410105) – United Kingdom · remote · **70**
+- [Internal Audit Manager](https://haszno.com/hu/allasok/kulso/410105) – United Kingdom · remote · **67**
 
 ## Trapeze Recruitment Services Limited (1)
 
@@ -2427,9 +2421,9 @@ Haszno Score: **76**/100
 
 ## Willow Recruit (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Management Accountant](https://haszno.com/hu/allasok/kulso/544286) – Harrogate · **71**
+- [Management Accountant](https://haszno.com/hu/allasok/kulso/544286) – Harrogate · **69**
 
 ## Willsons (1)
 

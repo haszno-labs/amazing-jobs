@@ -4454,9 +4454,9 @@ Haszno Score: **70**/100
 
 ## WEBERBAU SRL (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Inginer Tehnico-Administrativ Construcții (Coordonare birou)](https://haszno.com/hu/allasok/kulso/544534) – Cluj-Napoca · **77**
+- [Inginer Tehnico-Administrativ Construcții (Coordonare birou)](https://haszno.com/hu/allasok/kulso/544534) – Cluj-Napoca · **75**
 
 ## Weidmuller (2)
 

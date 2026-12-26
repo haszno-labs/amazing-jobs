@@ -1,10 +1,22 @@
 # Country not given – Ország nincs megadva
 
-3,458 open jobs · 1,822 companies · Haszno Score 71/100 · 🆕 111 new in 24 h
+3,460 open jobs · 1,823 companies · Haszno Score 71/100 · 🆕 107 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2**
+
+## Schuntermann Elektroanlagenbau GmbH (1)
+
+Haszno Score: **74**/100
+
+- [Elektroniker (m/w/d) für Schaltplanung und Produktentwicklung](https://haszno.com/hu/allasok/kulso/460297) – Hilden · **74**
+
+## SCL Health (1)
+
+Haszno Score: **65**/100
+
+- [Healthcare Recruiter - Contract](https://haszno.com/hu/allasok/kulso/492525) – United States · **65**
 
 ## Scotiabank (1)
 
@@ -570,7 +582,7 @@ Haszno Score: **63**/100
 Haszno Score: **80**/100
 
 - [Sr. Software Engineer, Simulations (Vehicle Engineering)](https://haszno.com/hu/allasok/kulso/685105) – Hawthorne, CA · **80**
-- [Sr. Software Engineer, C++ (Simulations)](https://haszno.com/hu/allasok/kulso/672945) – Hawthorne, CA · **80** · 🆕
+- [Sr. Software Engineer, C++ (Simulations)](https://haszno.com/hu/allasok/kulso/672945) – Hawthorne, CA · **80**
 
 ## SpaceX\_Global (1)
 
@@ -955,10 +967,10 @@ Haszno Score: **65**/100
 
 ## Sword (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Director Commercial Ops](https://haszno.com/hu/allasok/kulso/604578) – Remote - Europe · **73**
-- [Deal Desk &amp; Contracts Manager](https://haszno.com/hu/allasok/kulso/604577) – Remote - Europe · **73**
+- [Director Commercial Ops](https://haszno.com/hu/allasok/kulso/604578) – Remote - Europe · **68**
+- [Deal Desk &amp; Contracts Manager](https://haszno.com/hu/allasok/kulso/604577) – Remote - Europe · **68**
 
 ## Sybilla Technologies (1)
 
@@ -2345,9 +2357,9 @@ Haszno Score: **66**/100
 
 ## Vogel (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Steuerfachangestellter oder Steuerfachwirt in Voll- oder Teilzeit (m/w/d)](https://haszno.com/hu/allasok/kulso/521026) – Schwäbisch Gmünd · **66**
+- [Steuerfachangestellter oder Steuerfachwirt in Voll- oder Teilzeit (m/w/d)](https://haszno.com/hu/allasok/kulso/521026) – Schwäbisch Gmünd · **64**
 
 ## VOLENTUM Deutschland GmbH (2)
 

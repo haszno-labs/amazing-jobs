@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,031 open jobs · 2,469 companies · Haszno Score 74/100 · 🆕 99 new in 24 h
+11,031 open jobs · 2,469 companies · Haszno Score 74/100 · 🆕 95 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4184,9 +4184,9 @@ Haszno Score: **80**/100
 
 ## Simplyfire AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Brandskyddstekniker](https://haszno.com/hu/allasok/kulso/541126) – Falkenberg · **70**
+- [Brandskyddstekniker](https://haszno.com/hu/allasok/kulso/541126) – Falkenberg · **68**
 
 ## Simrishamns kommun (5)
 

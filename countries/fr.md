@@ -47,11 +47,11 @@ Haszno Score: **68**/100
 
 ## Advanced Machine Intelligence (3)
 
-Haszno Score: **84**/100
+Haszno Score: **87**/100
 
-- [Group Financial Controller](https://haszno.com/hu/allasok/kulso/518821) – Paris · **85**
-- [Legal Counsel, AI, Data &amp; IP](https://haszno.com/hu/allasok/kulso/310824) – Paris · **86**
-- [AMI Scientist - Geometry and 3D Vision](https://haszno.com/hu/allasok/kulso/162164) – Paris · **80**
+- [Group Financial Controller](https://haszno.com/hu/allasok/kulso/518821) – Paris · **88**
+- [Legal Counsel, AI, Data &amp; IP](https://haszno.com/hu/allasok/kulso/310824) – Paris · **89**
+- [AMI Scientist - Geometry and 3D Vision](https://haszno.com/hu/allasok/kulso/162164) – Paris · **83**
 
 ## AI Design Render (30)
 
@@ -188,21 +188,21 @@ Haszno Score: **70**/100
 
 ## Dust (13)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
-- [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/627560) – Paris · **89**
-- [Solutions Architect, Enterprise](https://haszno.com/hu/allasok/kulso/465338) – Paris · **91**
-- [Senior AI Deployment Strategist](https://haszno.com/hu/allasok/kulso/381739) – Paris · **88**
-- [Senior Technical Solutions Engineer](https://haszno.com/hu/allasok/kulso/381720) – Paris · **88**
-- [Account Executive - (Strategic)](https://haszno.com/hu/allasok/kulso/162198) – Paris · **82**
-- [Partner Account Manager, Solution Partners](https://haszno.com/hu/allasok/kulso/162197) – Paris · **77**
-- [Senior Talent Partner, Tech](https://haszno.com/hu/allasok/kulso/162196) – Paris · **84**
-- [GTM Lead, France - SMB/MM](https://haszno.com/hu/allasok/kulso/162191) – Paris · **84**
-- [User Researcher](https://haszno.com/hu/allasok/kulso/162190) – Paris · **84**
-- [People &amp; Workplace Experience Manager](https://haszno.com/hu/allasok/kulso/162189) – Paris · **72**
-- [IT Ops](https://haszno.com/hu/allasok/kulso/162188) – Paris · **81**
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/162187) – Paris · **76**
-- [Senior AI Support Engineer (Paris)](https://haszno.com/hu/allasok/kulso/162182) – Paris · **74**
+- [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/627560) – Paris · **92**
+- [Solutions Architect, Enterprise](https://haszno.com/hu/allasok/kulso/465338) – Paris · **94**
+- [Senior AI Deployment Strategist](https://haszno.com/hu/allasok/kulso/381739) – Paris · **91**
+- [Senior Technical Solutions Engineer](https://haszno.com/hu/allasok/kulso/381720) – Paris · **91**
+- [Account Executive - (Strategic)](https://haszno.com/hu/allasok/kulso/162198) – Paris · **85**
+- [Partner Account Manager, Solution Partners](https://haszno.com/hu/allasok/kulso/162197) – Paris · **80**
+- [Senior Talent Partner, Tech](https://haszno.com/hu/allasok/kulso/162196) – Paris · **87**
+- [GTM Lead, France - SMB/MM](https://haszno.com/hu/allasok/kulso/162191) – Paris · **87**
+- [User Researcher](https://haszno.com/hu/allasok/kulso/162190) – Paris · **87**
+- [People &amp; Workplace Experience Manager](https://haszno.com/hu/allasok/kulso/162189) – Paris · **75**
+- [IT Ops](https://haszno.com/hu/allasok/kulso/162188) – Paris · **84**
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/162187) – Paris · **79**
+- [Senior AI Support Engineer (Paris)](https://haszno.com/hu/allasok/kulso/162182) – Paris · **77**
 
 ## Eduneo (1)
 

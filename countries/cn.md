@@ -1,12 +1,12 @@
 # China – Kína
 
-63 open jobs · 42 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+64 open jobs · 42 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
-- [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – 成都创信信息技术有限公司 – Qingdao, Shandong, China · **75** · 🆕
+- [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – 成都创信信息技术有限公司 – Qingdao, Shandong, China · **78** · 🆕
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – BJAK – China · remote · **78** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – BJAK – China · remote · **78** · 🆕
 - [Project Data Manager](https://haszno.com/hu/allasok/kulso/684420) – Syneos Health India Private Limited – China · **88** · 🆕
@@ -267,11 +267,12 @@ Haszno Score: **73**/100
 
 - [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – Chengdu, Sichuan, China · **73**
 
-## 成都创信信息技术有限公司 (1)
+## 成都创信信息技术有限公司 (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – Qingdao, Shandong, China · **75** · 🆕
+- [Machine Learning AI 工程师](https://haszno.com/hu/allasok/kulso/694241) – Qingdao, Shandong, China · **70**
+- [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – Qingdao, Shandong, China · **78** · 🆕
 
 ## 立邦中国 (1)
 

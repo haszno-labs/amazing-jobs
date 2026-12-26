@@ -269,9 +269,9 @@ Haszno Score: **69**/100
 
 ## Civitta (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Museum Experience Host](https://haszno.com/hu/allasok/kulso/566447) – Slovakia · **57**
+- [Museum Experience Host](https://haszno.com/hu/allasok/kulso/566447) – Slovakia · **59**
 
 ## Cloudbeds (1)
 

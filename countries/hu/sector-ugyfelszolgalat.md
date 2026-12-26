@@ -228,9 +228,9 @@ Haszno Score: **75**/100
 
 ## Formlabs (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Technical Community Manager](https://haszno.com/hu/allasok/kulso/191165) – Budapest, Hungary · **84**
+- [Technical Community Manager](https://haszno.com/hu/allasok/kulso/191165) – Budapest, Hungary · **79**
 
 ## Földi Nikolett EV (1)
 
@@ -561,9 +561,9 @@ Haszno Score: **75**/100
 
 ## Profession Services (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Order handler](https://haszno.com/hu/allasok/kulso/524246) – Székesfehérvár · **72**
+- [Order handler](https://haszno.com/hu/allasok/kulso/524246) – Székesfehérvár · **70**
 
 ## Raiffeisen Bank Zrt. (1)
 

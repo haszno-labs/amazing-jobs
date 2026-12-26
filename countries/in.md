@@ -1,10 +1,10 @@
 # India
 
-277 open jobs · 189 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
+278 open jobs · 190 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
 - [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689724) – Study.com – India · **73** · 🆕
 - [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689727) – Study.com – India · **73** · 🆕
@@ -36,7 +36,6 @@
 - [Quality Assurance and User Acceptance Testing Analyst](https://haszno.com/hu/allasok/kulso/675655) – Citibank (Switzerland) AG – India · **78** · 🆕
 - [Services Sales Manager - Incident Response Triage](https://haszno.com/hu/allasok/kulso/675703) – Crowdstrike – India · **77** · 🆕
 - [Customer Success Analyst (Mumbai/Bangalore)](https://haszno.com/hu/allasok/kulso/675720) – First Advantage – India · **75** · 🆕
-- [HyperCare Consultant - M365](https://haszno.com/hu/allasok/kulso/675748) – CrucialLogics – India · **73** · 🆕
 
 ## 30 Sundays (1)
 
@@ -279,7 +278,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [HyperCare Consultant - M365](https://haszno.com/hu/allasok/kulso/675748) – India · **73** · 🆕
+- [HyperCare Consultant - M365](https://haszno.com/hu/allasok/kulso/675748) – India · **73**
 - [HyperCare Consultant - Intune (India)](https://haszno.com/hu/allasok/kulso/662051) – India · **73**
 
 ## Cytel (1)
@@ -595,6 +594,12 @@ Haszno Score: **65**/100
 Haszno Score: **78**/100
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/671012) – India · **78**
+
+## IntouchCX (1)
+
+Haszno Score: **71**/100
+
+- [Junior Software Developer](https://haszno.com/hu/allasok/kulso/694243) – Hyderabad, Telangana, India · **71**
 
 ## JumpCloud (1)
 

@@ -7107,9 +7107,9 @@ Haszno Score: **57**/100
 
 ## ElredoVoice (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [People &amp; Office Specialist for Audiobooks 🎧](https://haszno.com/hu/allasok/kulso/544636) – Praha · **66**
+- [People &amp; Office Specialist for Audiobooks 🎧](https://haszno.com/hu/allasok/kulso/544636) – Praha · **62**
 
 ## ELTAS AUTO s.r.o. (1)
 
@@ -8099,9 +8099,9 @@ Haszno Score: **65**/100
 
 ## FitKitchen (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Influencer &amp; Community Specialist (spolupráce na IČO, hybridně)](https://haszno.com/hu/allasok/kulso/545248) – Praha · **66**
+- [Influencer &amp; Community Specialist (spolupráce na IČO, hybridně)](https://haszno.com/hu/allasok/kulso/545248) – Praha · **62**
 
 ## FIV Engineering s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-337 open jobs · 48 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+339 open jobs · 49 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -71,6 +71,13 @@ Haszno Score: **76**/100
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **76**
 - [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **78**
 - [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Austria · remote · **76**
+
+## COSMO CONSULT (2)
+
+Haszno Score: **72**/100
+
+- [Data Security Analyst (all genders welcome)](https://haszno.com/hu/allasok/kulso/694246) – Traun, Upper Austria, Austria · **72**
+- [Data Security Analyst (all genders welcome)](https://haszno.com/hu/allasok/kulso/694245) – Wiener Neustadt, Lower Austria, Austria · **72**
 
 ## Dedalus (1)
 

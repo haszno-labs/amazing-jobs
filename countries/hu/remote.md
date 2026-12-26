@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,619 open jobs · 1,295 companies · Haszno Score 73/100 · 🆕 32 new in 24 h
+3,619 open jobs · 1,295 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -8,7 +8,7 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 **1** · [2](remote-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
 - [Stay in Touch for Future Opportunities](https://haszno.com/hu/allasok/kulso/685835) – iSpeedtoLead – remote · **71** · 🆕
 - [Manager, Technical Account Teams (Europe)](https://haszno.com/hu/allasok/kulso/688399) – Socket – remote · **80** · 🆕
@@ -40,8 +40,6 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 - [SAP Logistik Consultant (m/w/d) SD/MM](https://haszno.com/hu/allasok/kulso/675761) – Natuvion – remote · **85** · 🆕
 - [Senior PR-Berater\:in Greentech &amp; Sustainability (m/w/d)](https://haszno.com/hu/allasok/kulso/675762) – PIABO PR GmbH – remote · **80** · 🆕
 - [English to Belarusian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/679224) – Welo Global – remote · **77** · 🆕
-- [Solution Engineer for Space Applications](https://haszno.com/hu/allasok/kulso/673622) – OKAPI\:Orbits GmbH – remote · **85** · 🆕
-- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/673623) – Xsolla – remote · **80** · 🆕
 
 ## 2trde (1)
 
@@ -912,9 +910,9 @@ Haszno Score: **69**/100
 
 ## Auros (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/518438) – remote · **69**
+- [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/518438) – remote · **71**
 
 ## Autodesk (1)
 
@@ -1294,7 +1292,7 @@ Haszno Score: **71**/100
 
 - [Junior CRM Specialist \| Partner Company](https://haszno.com/hu/allasok/kulso/298270) – remote · **75**
 - [Operations Manager \| Head Office](https://haszno.com/hu/allasok/kulso/188955) – remote · **73**
-- [Media Buying Team Lead \| Partner Company](https://haszno.com/hu/allasok/kulso/166640) – remote · **73**
+- [Media Buying Team Lead \| Partner Company](https://haszno.com/hu/allasok/kulso/166640) – remote · **69**
 - [Growth Product Manager \| Uplift](https://haszno.com/hu/allasok/kulso/82687) – remote · **69**
 - [UAC Media Buyer (Freelance) \| Yeep](https://haszno.com/hu/allasok/kulso/2403) – remote · **65**
 - [Middle SEO Specialist](https://haszno.com/hu/allasok/kulso/90) – remote · **73**
@@ -1773,9 +1771,9 @@ Haszno Score: **73**/100
 
 ## Civitta (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Senior Python Engineer (with DevOps &amp; ML/LLM experience)](https://haszno.com/hu/allasok/kulso/518787) – remote · **69**
+- [Senior Python Engineer (with DevOps &amp; ML/LLM experience)](https://haszno.com/hu/allasok/kulso/518787) – remote · **71**
 
 ## Clarenza (1)
 
@@ -3328,9 +3326,9 @@ Haszno Score: **69**/100
 
 ## Flying Bark Productions (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior 3D Animators (Madrid)](https://haszno.com/hu/allasok/kulso/423482) – remote · **75**
+- [Senior 3D Animators (Madrid)](https://haszno.com/hu/allasok/kulso/423482) – remote · **70**
 
 ## Flying Bisons (1)
 
@@ -4450,9 +4448,9 @@ Haszno Score: **75**/100
 
 ## Jeeves (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/518556) – remote · **71**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/518556) – remote · **73**
 
 ## Jimmy Technologies (4)
 
@@ -6468,7 +6466,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Solution Engineer for Space Applications](https://haszno.com/hu/allasok/kulso/673622) – remote · **85** · 🆕
+- [Solution Engineer for Space Applications](https://haszno.com/hu/allasok/kulso/673622) – remote · **85**
 
 ## OKX (15)
 
@@ -6627,9 +6625,9 @@ Haszno Score: **81**/100
 
 ## Origin (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [EMEA \| Origin Network Planner](https://haszno.com/hu/allasok/kulso/518818) – remote · **73**
+- [EMEA \| Origin Network Planner](https://haszno.com/hu/allasok/kulso/518818) – remote · **75**
 
 ## Orkes (2)
 
@@ -6909,9 +6907,9 @@ Haszno Score: **76**/100
 
 ## PlanetScale (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Solutions Engineer](https://haszno.com/hu/allasok/kulso/518582) – remote · **69**
+- [Solutions Engineer](https://haszno.com/hu/allasok/kulso/518582) – remote · **71**
 
 ## Playson (9)
 
@@ -7496,9 +7494,9 @@ Haszno Score: **77**/100
 
 ## Represent (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Senior Frontend Web Developer / Tech Lead / Project Manager](https://haszno.com/hu/allasok/kulso/518793) – remote · **69**
+- [Senior Frontend Web Developer / Tech Lead / Project Manager](https://haszno.com/hu/allasok/kulso/518793) – remote · **71**
 
 ## reQruitz (1)
 
@@ -8068,9 +8066,9 @@ Haszno Score: **71**/100
 
 ## Softensity Inc., (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Tech Lead (EU-based)](https://haszno.com/hu/allasok/kulso/518785) – remote · **79**
+- [Tech Lead (EU-based)](https://haszno.com/hu/allasok/kulso/518785) – remote · **81**
 
 ## SOFTGAMES (1)
 
@@ -8546,3 +8544,16 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [International Delivery Manager](https://haszno.com/hu/allasok/kulso/243385) – remote · **78**
+
+## Talent Shore (2)
+
+Haszno Score: **73**/100
+
+- [Head of Growth &amp; Marketing](https://haszno.com/hu/allasok/kulso/318312) – remote · **75**
+- [Marketing Director (Growth)](https://haszno.com/hu/allasok/kulso/283375) – remote · **71**
+
+## TalentCloud Group (1)
+
+Haszno Score: **68**/100
+
+- [Senior Customer Support Engineer (EMEA) - Remote](https://haszno.com/hu/allasok/kulso/351627) – remote · **68**

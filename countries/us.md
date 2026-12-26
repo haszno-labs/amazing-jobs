@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-4,116 open jobs · 1,959 companies · Haszno Score 73/100 · 🆕 500 new in 24 h
+4,117 open jobs · 1,959 companies · Haszno Score 73/100 · 🆕 491 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (500)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (491)
 
 - [Remote Benefits Guidance Specialist](https://haszno.com/hu/allasok/kulso/689660) – AO Central – United States · **75** · 🆕
 - [Senior Collections Specialist](https://haszno.com/hu/allasok/kulso/689662) – dscout – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Remote Policy Services Representative](https://haszno.com/hu/allasok/kulso/689711) – AO Central – United States · **75** · 🆕
 - [WFH Member Support Representative](https://haszno.com/hu/allasok/kulso/689712) – AO Central – United States · **75** · 🆕
 - [Remote Sales Representative](https://haszno.com/hu/allasok/kulso/689713) – AO Central – United States · **75** · 🆕
-- … 460 more, marked 🆕 in the company list (all parts)
+- … 451 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -1643,7 +1643,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [National Operations Data Analyst](https://haszno.com/hu/allasok/kulso/675751) – United States · **70** · 🆕
+- [National Operations Data Analyst](https://haszno.com/hu/allasok/kulso/675751) – United States · **70**
 
 ## BETA Technologies (1)
 
@@ -2274,7 +2274,7 @@ Haszno Score: **75**/100
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/688734) – United States · remote · **72** · 🆕
 - [Accounting Supervisor (west coast)](https://haszno.com/hu/allasok/kulso/675111) – United States · remote · **76**
 - [Business Analyst - Workforce Development Software](https://haszno.com/hu/allasok/kulso/675106) – United States · remote · **76**
-- [Director of Workforce Transformation](https://haszno.com/hu/allasok/kulso/675102) – United States · remote · **74** · 🆕
+- [Director of Workforce Transformation](https://haszno.com/hu/allasok/kulso/675102) – United States · remote · **74**
 - [Business Analyst - Workforce Development Software](https://haszno.com/hu/allasok/kulso/666532) – United States · **78**
 
 ## CareerPaths NW (3)
@@ -2431,7 +2431,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **72**/100
 
-- [Delivery Lead](https://haszno.com/hu/allasok/kulso/675749) – United States · **75** · 🆕
+- [Delivery Lead](https://haszno.com/hu/allasok/kulso/675749) – United States · **75**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/473023) – United States · **68**
 
 ## Celero Commerce (1)
@@ -2962,10 +2962,11 @@ Haszno Score: **68**/100
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/529681) – United States · **68**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/529609) – United States · **68**
 
-## Codal (1)
+## Codal (2)
 
 Haszno Score: **74**/100
 
+- [Conversion Rate Optimization Strategist](https://haszno.com/hu/allasok/kulso/694247) – Chicago, IL · **74**
 - [Account Executive - Digital Transformation](https://haszno.com/hu/allasok/kulso/634235) – Chicago, IL · **74**
 
 ## Code3 (1)
@@ -3856,7 +3857,7 @@ Haszno Score: **77**/100
 - [Technical Project Lead](https://haszno.com/hu/allasok/kulso/680131) – United States · **77** · 🆕
 - [Senior AWS DevSecOps Engineer--PAMS](https://haszno.com/hu/allasok/kulso/680119) – United States · **77** · 🆕
 - [Independent Test/Automation Engineer II--PAMS](https://haszno.com/hu/allasok/kulso/679979) – United States · **77** · 🆕
-- [Sr. Software/Integration Eng.--IMDS CDB/MSM](https://haszno.com/hu/allasok/kulso/675754) – United States · **77** · 🆕
+- [Sr. Software/Integration Eng.--IMDS CDB/MSM](https://haszno.com/hu/allasok/kulso/675754) – United States · **77**
 
 ## Direct Supply, Inc. (1)
 
@@ -6262,7 +6263,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **76**/100
 
-- [Lead AI Automation Engineer](https://haszno.com/hu/allasok/kulso/675756) – United States · **77** · 🆕
+- [Lead AI Automation Engineer](https://haszno.com/hu/allasok/kulso/675756) – United States · **77**
 - [Pharmacy Contracting Professional 2](https://haszno.com/hu/allasok/kulso/675712) – United States · **77** · 🆕
 - [Associate Director, Network Engineering](https://haszno.com/hu/allasok/kulso/675625) – United States · **77** · 🆕
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/675608) – United States · **77** · 🆕
@@ -7018,7 +7019,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **76**/100
 
-- [Remote Life Insurance Agent \| Little Rock](https://haszno.com/hu/allasok/kulso/675750) – United States · **77** · 🆕
+- [Remote Life Insurance Agent \| Little Rock](https://haszno.com/hu/allasok/kulso/675750) – United States · **77**
 - [Work-From-Home Life Insurance Agent \| Tallahassee](https://haszno.com/hu/allasok/kulso/666496) – United States · **77**
 - [Work-From-Home Life Insurance Agent \| Sioux Falls](https://haszno.com/hu/allasok/kulso/626855) – United States · **77**
 - [Work-From-Home Life Insurance Agent \| Modesto](https://haszno.com/hu/allasok/kulso/533878) – United States · **72**
@@ -7242,7 +7243,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Pricing Analyst - Revenue Integrity](https://haszno.com/hu/allasok/kulso/675753) – United States · **73** · 🆕
+- [Pricing Analyst - Revenue Integrity](https://haszno.com/hu/allasok/kulso/675753) – United States · **73**
 - [Revenue Cycle IT Epic Application Lead (Current Epic Certification Required)](https://haszno.com/hu/allasok/kulso/675589) – United States · **73** · 🆕
 - [Charge Review Analyst - Revenue Integrity](https://haszno.com/hu/allasok/kulso/662114) – United States · **73**
 

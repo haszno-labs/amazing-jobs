@@ -1,13 +1,14 @@
 # Country not given – Ország nincs megadva
 
-3,458 open jobs · 1,822 companies · Haszno Score 71/100 · 🆕 111 new in 24 h
+3,460 open jobs · 1,823 companies · Haszno Score 71/100 · 🆕 107 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (111)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (107)
 
+- [Head of Business Sales ABC](https://haszno.com/hu/allasok/kulso/694250) – Digicel Group – Willemstad, Curacao · **78** · 🆕
 - [Campaign Manager](https://haszno.com/hu/allasok/kulso/689661) – Mark43 – Canada, United Kingdom, United States · **70** · 🆕
 - [Bilingual Analyst - Punjabi Expert](https://haszno.com/hu/allasok/kulso/689670) – Mercor – Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canad · **73** · 🆕
 - [Software Engineer (Node.js/Angular.js) Career Opportunities at Dev.Pro - 01](https://haszno.com/hu/allasok/kulso/689750) – Dev.Pro – Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Bra · **77** · 🆕
@@ -47,8 +48,7 @@
 - [Senior Solutions Architect – Manufacturing &amp; Industrial Automation](https://haszno.com/hu/allasok/kulso/684477) – Cerence – Canada, United States · **73** · 🆕
 - [Revenue Manager](https://haszno.com/hu/allasok/kulso/684489) – Vidispine – Poland, Portugal, South Africa · **70** · 🆕
 - [Salesforce Vlocity Developer - Freelance (REF16)](https://haszno.com/hu/allasok/kulso/684494) – Trusted Advisors – Morocco · **70** · 🆕
-- [Resume Dropbox](https://haszno.com/hu/allasok/kulso/684508) – Quantiphi – Canada, India, United States · **75** · 🆕
-- … 71 more, marked 🆕 in the company list (all parts)
+- … 67 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -1484,6 +1484,12 @@ Haszno Score: **75**/100
 - [Virtual Data &amp; Transcription Support Specialist](https://haszno.com/hu/allasok/kulso/638071) – Canada, United States · **75**
 - [Virtual Records Management Assistant](https://haszno.com/hu/allasok/kulso/627008) – Canada, United States · **75**
 
+## BIOCODEX (1)
+
+Haszno Score: **76**/100
+
+- [Associate Director, Medical Affairs (Rare Disease Division, West Coast)](https://haszno.com/hu/allasok/kulso/694249) – Rare Metals, AZ · remote · **76**
+
 ## BioPhorum (1)
 
 Haszno Score: **63**/100
@@ -1989,7 +1995,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Data Services Manager](https://haszno.com/hu/allasok/kulso/672946) – Appleton, WI · **76** · 🆕
+- [Data Services Manager](https://haszno.com/hu/allasok/kulso/672946) – Appleton, WI · **76**
 - [Software &amp; Regulatory Lead (SaMD)](https://haszno.com/hu/allasok/kulso/660441) – Madison, WI · **78**
 
 ## Cargill (1)
@@ -3356,11 +3362,12 @@ Haszno Score: **68**/100
 
 - [Senior Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/496594) – United States · **68**
 
-## Digicel Group (1)
+## Digicel Group (2)
 
-Haszno Score: **68**/100
+Haszno Score: **75**/100
 
-- [Sales Manager ABC](https://haszno.com/hu/allasok/kulso/589028) – Willemstad, Curacao · **68**
+- [Head of Business Sales ABC](https://haszno.com/hu/allasok/kulso/694250) – Willemstad, Curacao · **78** · 🆕
+- [Sales Manager ABC](https://haszno.com/hu/allasok/kulso/589028) – Willemstad, Curacao · **71**
 
 ## Digital Career Institute (1)
 
@@ -4265,9 +4272,9 @@ Haszno Score: **78**/100
 
 Haszno Score: **76**/100
 
-- [Procurement &amp; Supply Chain Engineer](https://haszno.com/hu/allasok/kulso/675362) – Darmstadt, DE · **80** · 🆕
-- [Mechanical Engineering Director (f/m/d)](https://haszno.com/hu/allasok/kulso/675361) – Darmstadt, DE · **84** · 🆕
-- [Director of Engineering Operations (f/m/d)](https://haszno.com/hu/allasok/kulso/675360) – Darmstadt, DE · **82** · 🆕
+- [Procurement &amp; Supply Chain Engineer](https://haszno.com/hu/allasok/kulso/675362) – Darmstadt, DE · **80**
+- [Mechanical Engineering Director (f/m/d)](https://haszno.com/hu/allasok/kulso/675361) – Darmstadt, DE · **84**
+- [Director of Engineering Operations (f/m/d)](https://haszno.com/hu/allasok/kulso/675360) – Darmstadt, DE · **82**
 - [Sr Talent Acquisition Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/504631) – Berlin, DE · **73**
 - [Working Student - Government Relations (f/m/d)](https://haszno.com/hu/allasok/kulso/477001) – Darmstadt, DE · **71**
 - [Working Student - Public Affairs &amp; Events (f/m/d)](https://haszno.com/hu/allasok/kulso/477000) – Darmstadt, DE · **71**
@@ -5436,10 +5443,10 @@ Haszno Score: **66**/100
 
 ## Ingenieurbüro Fokus Versorgung GmbH (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Leitende\:r Planungsingenieur\:in Fernwärme (m/w/d)](https://haszno.com/hu/allasok/kulso/521030) – Neustadt am Rübenberge · **75**
-- [Trainee - Planungsingenieur\:in Fernwärme](https://haszno.com/hu/allasok/kulso/521018) – Neustadt am Rübenberge · **75**
+- [Leitende\:r Planungsingenieur\:in Fernwärme (m/w/d)](https://haszno.com/hu/allasok/kulso/521030) – Neustadt am Rübenberge · **73**
+- [Trainee - Planungsingenieur\:in Fernwärme](https://haszno.com/hu/allasok/kulso/521018) – Neustadt am Rübenberge · **73**
 
 ## Initium Software (2)
 
@@ -5770,9 +5777,9 @@ Haszno Score: **79**/100
 
 ## Jorie AI (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [RCM Account Manager](https://haszno.com/hu/allasok/kulso/521321) – United States · **68**
+- [RCM Account Manager](https://haszno.com/hu/allasok/kulso/521321) – United States · **66**
 
 ## Journey (1)
 
@@ -6928,7 +6935,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [At-Home Video Recorder](https://haszno.com/hu/allasok/kulso/521320) – United States · **75**
+- [At-Home Video Recorder](https://haszno.com/hu/allasok/kulso/521320) – United States · **73**
 - [Video Data Entry Specialist (LATAM)](https://haszno.com/hu/allasok/kulso/517091) – Argentina, Brazil, Chile, Colombia, Mexico, Peru · **69**
 - [Natural Sciences Education Specialist](https://haszno.com/hu/allasok/kulso/504801) – United States · **73**
 - [Spectrum Auction Strategist (Auction Expert)](https://haszno.com/hu/allasok/kulso/368218) – Canada, United States · **75**
@@ -9754,15 +9761,3 @@ Haszno Score: **65**/100
 Haszno Score: **64**/100
 
 - [Geschäftsführer (m/w/d) – Ingenieurbüro](https://haszno.com/hu/allasok/kulso/477011) – Offenburg · **64**
-
-## Schuntermann Elektroanlagenbau GmbH (1)
-
-Haszno Score: **74**/100
-
-- [Elektroniker (m/w/d) für Schaltplanung und Produktentwicklung](https://haszno.com/hu/allasok/kulso/460297) – Hilden · **74**
-
-## SCL Health (1)
-
-Haszno Score: **65**/100
-
-- [Healthcare Recruiter - Contract](https://haszno.com/hu/allasok/kulso/492525) – United States · **65**

@@ -2478,10 +2478,10 @@ Haszno Score: **68**/100
 
 ## Civitta (2)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Museum Experience Host](https://haszno.com/hu/allasok/kulso/566447) – Slovakia · **57**
-- [Museum Experience Host (part-time, suitable for students)](https://haszno.com/hu/allasok/kulso/566438) – Bratislava · **65**
+- [Museum Experience Host](https://haszno.com/hu/allasok/kulso/566447) – Slovakia · **59**
+- [Museum Experience Host (part-time, suitable for students)](https://haszno.com/hu/allasok/kulso/566438) – Bratislava · **67**
 
 ## CLA Slovakia s.r.o. (1)
 

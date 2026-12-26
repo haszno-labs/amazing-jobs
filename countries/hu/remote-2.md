@@ -1,25 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,619 open jobs · 1,295 companies · Haszno Score 73/100 · 🆕 32 new in 24 h
+3,619 open jobs · 1,295 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Talent Shore (2)
-
-Haszno Score: **73**/100
-
-- [Head of Growth &amp; Marketing](https://haszno.com/hu/allasok/kulso/318312) – remote · **75**
-- [Marketing Director (Growth)](https://haszno.com/hu/allasok/kulso/283375) – remote · **71**
-
-## TalentCloud Group (1)
-
-Haszno Score: **68**/100
-
-- [Senior Customer Support Engineer (EMEA) - Remote](https://haszno.com/hu/allasok/kulso/351627) – remote · **68**
 
 ## Talenteek (1)
 
@@ -383,14 +370,14 @@ Haszno Score: **72**/100
 
 ## Toptal (7)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/499931) – remote · **75**
 - [SVP, Product](https://haszno.com/hu/allasok/kulso/499930) – remote · **75**
 - [Enterprise Sales Executive, AI Solutions](https://haszno.com/hu/allasok/kulso/438733) – remote · **78**
 - [SVP, Product](https://haszno.com/hu/allasok/kulso/67245) – remote · **72**
 - [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/67174) – remote · **72**
-- [Vice President, International Enterprise](https://haszno.com/hu/allasok/kulso/44096) – Europe, Middle East, Africa, Asia Pacific · remote · **89**
+- [Vice President, International Enterprise](https://haszno.com/hu/allasok/kulso/44096) – Europe, Middle East, Africa, Asia Pacific · remote · **84**
 - [Vice President, International](https://haszno.com/hu/allasok/kulso/2389) – remote · **76**
 
 ## TraceLink (2)
@@ -944,9 +931,9 @@ Haszno Score: **71**/100
 
 ## VIAJES MARVEL (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Guía Turístico/a internacional](https://haszno.com/hu/allasok/kulso/518628) – remote · **65**
+- [Guía Turístico/a internacional](https://haszno.com/hu/allasok/kulso/518628) – remote · **67**
 
 ## Viatris (2)
 
@@ -1314,9 +1301,9 @@ Haszno Score: **77**/100
 
 ## Woloyem (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [International Operations Manager](https://haszno.com/hu/allasok/kulso/518783) – remote · **73**
+- [International Operations Manager](https://haszno.com/hu/allasok/kulso/518783) – remote · **75**
 
 ## Wolters Kluwer (2)
 
@@ -1398,13 +1385,13 @@ Haszno Score: **70**/100
 
 ## X2 Nations (5)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Python Resource Request - EU region with American Working Hours](https://haszno.com/hu/allasok/kulso/214220) – remote · **75**
-- [Clustering &amp; Pacemaker Expertise](https://haszno.com/hu/allasok/kulso/174767) – remote · **73**
-- [SAP ABAP Consultant Generative AI SDK Development - Germany](https://haszno.com/hu/allasok/kulso/173904) – remote · **75**
-- [Junior Planisware Configuration](https://haszno.com/hu/allasok/kulso/167493) – remote · **75**
-- [AvantGard Quantum IT Analyst](https://haszno.com/hu/allasok/kulso/163437) – remote · **63**
+- [Python Resource Request - EU region with American Working Hours](https://haszno.com/hu/allasok/kulso/214220) – remote · **78**
+- [Clustering &amp; Pacemaker Expertise](https://haszno.com/hu/allasok/kulso/174767) – remote · **76**
+- [SAP ABAP Consultant Generative AI SDK Development - Germany](https://haszno.com/hu/allasok/kulso/173904) – remote · **78**
+- [Junior Planisware Configuration](https://haszno.com/hu/allasok/kulso/167493) – remote · **78**
+- [AvantGard Quantum IT Analyst](https://haszno.com/hu/allasok/kulso/163437) – remote · **66**
 
 ## XBOW (1)
 
@@ -1449,7 +1436,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/673623) – remote · **80** · 🆕
+- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/673623) – remote · **80**
 
 ## XTEL (4)
 

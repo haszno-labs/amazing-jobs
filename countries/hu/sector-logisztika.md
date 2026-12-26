@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-376 open jobs · 234 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+376 open jobs · 234 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – MOL Group – Budapest · **80** · 🆕
@@ -18,8 +18,6 @@
 - [Logisztikai koordinátor](https://haszno.com/hu/allasok/kulso/687652) – Marka Uditogyarto Kft. – Felsolajos · **78** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/687653) – Cabtec Kft. – Kecskemét · **85** · 🆕
 - [Process Manager Supply Chain Management](https://haszno.com/hu/allasok/kulso/687701) – Villeroy Boch Magyarország Kft. – Hódmezővásárhely · **81** · 🆕
-- [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685161) – EWOR – Budapest, Hungary · remote · **91** · 🆕
-- [Buying Operations Specialist](https://haszno.com/hu/allasok/kulso/687622) – Tesco Bst Zrt. – Budapest · **81** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -425,7 +423,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **90**/100
 
-- [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685161) – Budapest, Hungary · remote · **91** · 🆕
+- [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685161) – Budapest, Hungary · remote · **91**
 - [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/535627) – Budapest, Hungary · remote · **89**
 
 ## Exelect Hungary Kft. (1)
@@ -1394,7 +1392,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Buying Operations Specialist](https://haszno.com/hu/allasok/kulso/687622) – Budapest · **81** · 🆕
+- [Buying Operations Specialist](https://haszno.com/hu/allasok/kulso/687622) – Budapest · **81**
 
 ## Tesco Global Zrt. (1)
 

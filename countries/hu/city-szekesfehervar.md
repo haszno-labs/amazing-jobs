@@ -249,9 +249,9 @@ Haszno Score: **73**/100
 
 ## Profession Services (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Order handler](https://haszno.com/hu/allasok/kulso/524246) – Székesfehérvár · **72**
+- [Order handler](https://haszno.com/hu/allasok/kulso/524246) – Székesfehérvár · **70**
 - [Junior Project Proposal Engineer – German speaking](https://haszno.com/hu/allasok/kulso/442300) – Székesfehérvár · **75**
 
 ## Rack Auto Kft. (1)

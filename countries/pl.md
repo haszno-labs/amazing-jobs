@@ -407,25 +407,25 @@ Haszno Score: **75**/100
 
 ## Lingaro (17)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Senior Products Portfolio &amp; Program Lead - T&amp;W](https://haszno.com/hu/allasok/kulso/674882) – Poland · remote · **80**
 - [Data Engineering Tech Lead - freelance](https://haszno.com/hu/allasok/kulso/591147) – Poland · remote · **80**
 - [Azure Data Architect - freelance](https://haszno.com/hu/allasok/kulso/455568) – Poland · remote · **73**
-- [Fullstack Java Developer](https://haszno.com/hu/allasok/kulso/410103) – Poland · remote · **75**
-- [Fullstack Python Developer](https://haszno.com/hu/allasok/kulso/410102) – Poland · remote · **73**
-- [Fullstack Senior Data Scientist](https://haszno.com/hu/allasok/kulso/410101) – Poland · remote · **75**
-- [GCP Data Architect - freelance](https://haszno.com/hu/allasok/kulso/410100) – Poland · remote · **71**
-- [GCP Data Engineer](https://haszno.com/hu/allasok/kulso/410099) – Poland · remote · **73**
-- [GCP Data Engineer - freelance](https://haszno.com/hu/allasok/kulso/410098) – Poland · remote · **71**
-- [Junior Business Analyst](https://haszno.com/hu/allasok/kulso/410097) – Poland · remote · **77**
-- [Lead QA Engineer (AI Voice)](https://haszno.com/hu/allasok/kulso/410096) – Poland · remote · **73**
-- [ML / AI Engineer](https://haszno.com/hu/allasok/kulso/410095) – Poland · remote · **69**
-- [QA Engineer (AI Voice)](https://haszno.com/hu/allasok/kulso/410094) – Poland · remote · **73**
-- [SAP Data &amp; Analytics Developer](https://haszno.com/hu/allasok/kulso/410093) – Poland · remote · **75**
-- [Senior AWS Data Engineer - freelance](https://haszno.com/hu/allasok/kulso/410092) – Poland · remote · **73**
-- [Senior Change Manager](https://haszno.com/hu/allasok/kulso/410091) – Poland · remote · **73**
-- [Test Automation Engineer](https://haszno.com/hu/allasok/kulso/410090) – Poland · remote · **75**
+- [Fullstack Java Developer](https://haszno.com/hu/allasok/kulso/410103) – Poland · remote · **72**
+- [Fullstack Python Developer](https://haszno.com/hu/allasok/kulso/410102) – Poland · remote · **70**
+- [Fullstack Senior Data Scientist](https://haszno.com/hu/allasok/kulso/410101) – Poland · remote · **72**
+- [GCP Data Architect - freelance](https://haszno.com/hu/allasok/kulso/410100) – Poland · remote · **68**
+- [GCP Data Engineer](https://haszno.com/hu/allasok/kulso/410099) – Poland · remote · **70**
+- [GCP Data Engineer - freelance](https://haszno.com/hu/allasok/kulso/410098) – Poland · remote · **68**
+- [Junior Business Analyst](https://haszno.com/hu/allasok/kulso/410097) – Poland · remote · **74**
+- [Lead QA Engineer (AI Voice)](https://haszno.com/hu/allasok/kulso/410096) – Poland · remote · **70**
+- [ML / AI Engineer](https://haszno.com/hu/allasok/kulso/410095) – Poland · remote · **66**
+- [QA Engineer (AI Voice)](https://haszno.com/hu/allasok/kulso/410094) – Poland · remote · **70**
+- [SAP Data &amp; Analytics Developer](https://haszno.com/hu/allasok/kulso/410093) – Poland · remote · **72**
+- [Senior AWS Data Engineer - freelance](https://haszno.com/hu/allasok/kulso/410092) – Poland · remote · **70**
+- [Senior Change Manager](https://haszno.com/hu/allasok/kulso/410091) – Poland · remote · **70**
+- [Test Automation Engineer](https://haszno.com/hu/allasok/kulso/410090) – Poland · remote · **72**
 
 ## Logz.io (2)
 

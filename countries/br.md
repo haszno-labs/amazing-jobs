@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-281 open jobs · 178 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
+281 open jobs · 178 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/688741) – Welo Global – Brazil · remote · **81** · 🆕
 - [Sr. Clinical Research Associate (Brazil)](https://haszno.com/hu/allasok/kulso/688769) – Alimentiv – Brazil · remote · **83** · 🆕
@@ -31,8 +31,6 @@
 - [Gerente de Políticas e Novos Modelos Comerciais](https://haszno.com/hu/allasok/kulso/675692) – GSK – Brazil · **75** · 🆕
 - [Senior Full Stack Engineer - Nest.JS/Vue.JS (Remote Brazil)](https://haszno.com/hu/allasok/kulso/679570) – Loadsmart – Brazil · remote · **78** · 🆕
 - [Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](https://haszno.com/hu/allasok/kulso/679571) – Loadsmart – Brazil · remote · **76** · 🆕
-- [FBS - Learning &amp; Development Delivery Lead](https://haszno.com/hu/allasok/kulso/675747) – Capgemini Technology Services – Brazil · **77** · 🆕
-- [Analista de Geração de Leads Pleno \| 2 Vagas](https://haszno.com/hu/allasok/kulso/675755) – Pixeon – Brazil · **70** · 🆕
 
 ## 3Y Health (1)
 
@@ -236,7 +234,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [FBS - Learning &amp; Development Delivery Lead](https://haszno.com/hu/allasok/kulso/675747) – Brazil · **77** · 🆕
+- [FBS - Learning &amp; Development Delivery Lead](https://haszno.com/hu/allasok/kulso/675747) – Brazil · **77**
 
 ## Cargill (4)
 
@@ -911,7 +909,7 @@ Haszno Score: **55**/100
 
 Haszno Score: **70**/100
 
-- [Analista de Geração de Leads Pleno \| 2 Vagas](https://haszno.com/hu/allasok/kulso/675755) – Brazil · **70** · 🆕
+- [Analista de Geração de Leads Pleno \| 2 Vagas](https://haszno.com/hu/allasok/kulso/675755) – Brazil · **70**
 
 ## Projectiva Holding (1)
 

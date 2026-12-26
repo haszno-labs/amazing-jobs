@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-544 open jobs · 341 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+544 open jobs · 341 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Chief of Staff](https://haszno.com/hu/allasok/kulso/693670) – Turbine – Budapest · **76** · 🆕
 - [Analytics Junior Manager](https://haszno.com/hu/allasok/kulso/688926) – Diageo – Budapest · **76** · 🆕
@@ -26,8 +26,6 @@
 - [Univerzális tanácsadó - Gödöllő](https://haszno.com/hu/allasok/kulso/678549) – Mbh Bank Nyrt. – Gödöllő · **85** · 🆕
 - [HealthTech Co-Founder / CMO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685160) – EWOR – Budapest, Hungary · remote · **91** · 🆕
 - [Irányítási Rendszerek és Folyamatfejlesztési szakértő](https://haszno.com/hu/allasok/kulso/673592) – MOL Group – Budapest · **80** · 🆕
-- [Projektvezető](https://haszno.com/hu/allasok/kulso/678606) – Humania Hrs Group Zrt. – Heves · **83** · 🆕
-- [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Furge Diak Iskolaszövetkezet – Szombathely · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -783,7 +781,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **85**/100
 
-- [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Szombathely · **85** · 🆕
+- [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Szombathely · **85**
 
 ## Fusion Zrt. (1)
 
@@ -933,7 +931,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Projektvezető](https://haszno.com/hu/allasok/kulso/678606) – Heves · **83** · 🆕
+- [Projektvezető](https://haszno.com/hu/allasok/kulso/678606) – Heves · **83**
 - [Projektvezető](https://haszno.com/hu/allasok/kulso/450603) – Csongrad · **76**
 
 ## Hun Ren Magyar Kutatasi Halozat (2)
