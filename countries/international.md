@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,285 open jobs · 1,620 companies · Haszno Score 73/100 · 🆕 63 new in 24 h
+5,285 open jobs · 1,620 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (63)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (58)
 
 - [Senior Solutions Architect, EMEA](https://haszno.com/hu/allasok/kulso/706673) – McGaw – remote · **82** · 🆕
 - [Associate Site Payment Lead/SPL - WRITTEN FRENCH FLUENCY](https://haszno.com/hu/allasok/kulso/706674) – Parexel – Hungary, Poland, Serbia · remote · **85** · 🆕
@@ -48,7 +48,7 @@
 - [Founding Harness Engineer](https://haszno.com/hu/allasok/kulso/687095) – Clera – remote · **80** · 🆕
 - [Senior User Acquisition Manager](https://haszno.com/hu/allasok/kulso/687096) – Clera – remote · **82** · 🆕
 - [Strategic Account Executive (Middle East)](https://haszno.com/hu/allasok/kulso/688503) – Ping Identity – France, United Kingdom · remote · **82** · 🆕
-- … 23 more, marked 🆕 in the company list (all parts)
+- … 18 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (10)
 

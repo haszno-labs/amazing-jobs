@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,878 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 107 new in 24 h
+11,878 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 104 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2566,7 +2566,7 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Delta i en intervju och hjälp oss göra vardagen lättare!](https://haszno.com/hu/allasok/kulso/700327) – Sweden · **68**
-- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/680698) – Gävle · **80** · 🆕
+- [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/680698) – Gävle · **80**
 - [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/656007) – Örebro · **80**
 - [Jobba remote - Starta idag](https://haszno.com/hu/allasok/kulso/656006) – Stockholm · **80**
 

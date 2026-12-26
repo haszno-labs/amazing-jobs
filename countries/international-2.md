@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,285 open jobs · 1,620 companies · Haszno Score 73/100 · 🆕 63 new in 24 h
+5,285 open jobs · 1,620 companies · Haszno Score 73/100 · 🆕 58 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1310,11 +1310,11 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Director of Data Science](https://haszno.com/hu/allasok/kulso/683782) – Ireland, Portugal, United Kingdom · remote · **80** · 🆕
-- [Senior Product Manager (Seller Risk)](https://haszno.com/hu/allasok/kulso/683780) – Ireland, United Kingdom · remote · **80** · 🆕
-- [Engineering Manager (Seller Risk)](https://haszno.com/hu/allasok/kulso/683779) – Ireland, Portugal, United Kingdom · remote · **78** · 🆕
-- [Staff Data Scientist](https://haszno.com/hu/allasok/kulso/683778) – Ireland, Portugal, United Kingdom · remote · **80** · 🆕
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/683777) – Ireland, Portugal, United Kingdom · remote · **80** · 🆕
+- [Director of Data Science](https://haszno.com/hu/allasok/kulso/683782) – Ireland, Portugal, United Kingdom · remote · **80**
+- [Senior Product Manager (Seller Risk)](https://haszno.com/hu/allasok/kulso/683780) – Ireland, United Kingdom · remote · **80**
+- [Engineering Manager (Seller Risk)](https://haszno.com/hu/allasok/kulso/683779) – Ireland, Portugal, United Kingdom · remote · **78**
+- [Staff Data Scientist](https://haszno.com/hu/allasok/kulso/683778) – Ireland, Portugal, United Kingdom · remote · **80**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/683777) – Ireland, Portugal, United Kingdom · remote · **80**
 - [Software Engineer (Go)](https://haszno.com/hu/allasok/kulso/572733) – Ireland, Portugal, United Kingdom · remote · **80**
 - [Senior AI Engineer (GTM)](https://haszno.com/hu/allasok/kulso/484774) – Canada, United Kingdom · remote · **71**
 - [Event Marketing Associate](https://haszno.com/hu/allasok/kulso/438897) – Ireland, United Kingdom · remote · **73**

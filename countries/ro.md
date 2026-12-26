@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,002 open jobs · 528 companies · Haszno Score 72/100 · 🆕 35 new in 24 h
+2,002 open jobs · 528 companies · Haszno Score 72/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Psihologi Clinicieni](https://haszno.com/hu/allasok/kulso/683060) – ID INTELLIGENCE SRL – București · **78** · 🆕
 - [BI &amp; DWH Architect](https://haszno.com/hu/allasok/kulso/683061) – NEW BUSINESS DIMENSIONS S.R.L. – București · **76** · 🆕
@@ -30,17 +30,6 @@
 - [Team Leader, Sales Development, UK&amp;I](https://haszno.com/hu/allasok/kulso/681920) – Veeam – București · **78** · 🆕
 - [Account Executive, Commercial Inside Sales ( UK&amp;I)](https://haszno.com/hu/allasok/kulso/681921) – Veeam – București · **80** · 🆕
 - [Mechanical Application Engineer](https://haszno.com/hu/allasok/kulso/681922) – Schaeffler – Brașov · **80** · 🆕
-- [.NET Software Engineer](https://haszno.com/hu/allasok/kulso/681923) – Celestica – Oradea · **78** · 🆕
-- [Invoice Resolution Analyst - Indirect Procurement](https://haszno.com/hu/allasok/kulso/681924) – Celestica – Oradea · **76** · 🆕
-- [Invoice Resolution Analyst - Indirect Procurement](https://haszno.com/hu/allasok/kulso/681925) – Celestica – Oradea · **76** · 🆕
-- [Montator subansamble - Celule](https://haszno.com/hu/allasok/kulso/681926) – Airbus – Brașov · **72** · 🆕
-- [ERP S4HANA BASIS Expert (On-Premise - Cloud)](https://haszno.com/hu/allasok/kulso/681928) – Airbus – Brașov · **76** · 🆕
-- [Senior Business Data Analyst](https://haszno.com/hu/allasok/kulso/681929) – Alstom – Cluj-Napoca · **76** · 🆕
-- [Junior Production Planner](https://haszno.com/hu/allasok/kulso/681930) – Airbus – Brașov · **80** · 🆕
-- [Operator Montaj FW A350](https://haszno.com/hu/allasok/kulso/681931) – Airbus – Brașov · **70** · 🆕
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/681932) – Atos – Timișoara · **76** · 🆕
-- [Conditioner-finisor](https://haszno.com/hu/allasok/kulso/681933) – Airbus – Brașov · **70** · 🆕
-- [Operator la masini unelte semiautomate si automate - Frezor](https://haszno.com/hu/allasok/kulso/680702) – Airbus – Brașov · **70** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -201,12 +190,12 @@ Haszno Score: **73**/100
 
 Haszno Score: **71**/100
 
-- [Conditioner-finisor](https://haszno.com/hu/allasok/kulso/681933) – Brașov · **70** · 🆕
-- [Operator Montaj FW A350](https://haszno.com/hu/allasok/kulso/681931) – Brașov · **70** · 🆕
-- [Junior Production Planner](https://haszno.com/hu/allasok/kulso/681930) – Brașov · **80** · 🆕
-- [ERP S4HANA BASIS Expert (On-Premise - Cloud)](https://haszno.com/hu/allasok/kulso/681928) – Brașov · **76** · 🆕
-- [Montator subansamble - Celule](https://haszno.com/hu/allasok/kulso/681926) – Brașov · **72** · 🆕
-- [Operator la masini unelte semiautomate si automate - Frezor](https://haszno.com/hu/allasok/kulso/680702) – Brașov · **70** · 🆕
+- [Conditioner-finisor](https://haszno.com/hu/allasok/kulso/681933) – Brașov · **70**
+- [Operator Montaj FW A350](https://haszno.com/hu/allasok/kulso/681931) – Brașov · **70**
+- [Junior Production Planner](https://haszno.com/hu/allasok/kulso/681930) – Brașov · **80**
+- [ERP S4HANA BASIS Expert (On-Premise - Cloud)](https://haszno.com/hu/allasok/kulso/681928) – Brașov · **76**
+- [Montator subansamble - Celule](https://haszno.com/hu/allasok/kulso/681926) – Brașov · **72**
+- [Operator la masini unelte semiautomate si automate - Frezor](https://haszno.com/hu/allasok/kulso/680702) – Brașov · **70**
 - [Controlor-Inspector-Calitate-Assembly](https://haszno.com/hu/allasok/kulso/645440) – Brașov · **74**
 - [Practicant-Logistica](https://haszno.com/hu/allasok/kulso/645439) – Brașov · **74**
 - [Site-Security-Expert](https://haszno.com/hu/allasok/kulso/623132) – Brașov · **72**
@@ -278,7 +267,7 @@ Haszno Score: **77**/100
 Haszno Score: **72**/100
 
 - [Buyer with English/German](https://haszno.com/hu/allasok/kulso/683138) – Cluj-Napoca · **74**
-- [Senior Business Data Analyst](https://haszno.com/hu/allasok/kulso/681929) – Cluj-Napoca · **76** · 🆕
+- [Senior Business Data Analyst](https://haszno.com/hu/allasok/kulso/681929) – Cluj-Napoca · **76**
 - [Record to Report Senior Analyst](https://haszno.com/hu/allasok/kulso/662718) – Cluj-Napoca · **74**
 - [Senior Project Contract Manager](https://haszno.com/hu/allasok/kulso/623135) – București · **76**
 - [Supply Chain Graduate with German](https://haszno.com/hu/allasok/kulso/623133) – Cluj-Napoca · **76**
@@ -472,7 +461,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **71**/100
 
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/681932) – Timișoara · **76** · 🆕
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/681932) – Timișoara · **76**
 - [SEKOIA Platform Engineer](https://haszno.com/hu/allasok/kulso/645441) – Timișoara · **76**
 - [Databricks Engineer](https://haszno.com/hu/allasok/kulso/613840) – Timișoara · **71**
 - [Data Engineer Snowflake/dbt](https://haszno.com/hu/allasok/kulso/613838) – Timișoara · **71**
@@ -829,9 +818,9 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Invoice Resolution Analyst - Indirect Procurement](https://haszno.com/hu/allasok/kulso/681925) – Oradea · **76** · 🆕
-- [Invoice Resolution Analyst - Indirect Procurement](https://haszno.com/hu/allasok/kulso/681924) – Oradea · **76** · 🆕
-- [.NET Software Engineer](https://haszno.com/hu/allasok/kulso/681923) – Oradea · **78** · 🆕
+- [Invoice Resolution Analyst - Indirect Procurement](https://haszno.com/hu/allasok/kulso/681925) – Oradea · **76**
+- [Invoice Resolution Analyst - Indirect Procurement](https://haszno.com/hu/allasok/kulso/681924) – Oradea · **76**
+- [.NET Software Engineer](https://haszno.com/hu/allasok/kulso/681923) – Oradea · **78**
 - [Senior .NET Software Engineer](https://haszno.com/hu/allasok/kulso/623126) – Oradea · **78**
 - [Lead Product Engineer](https://haszno.com/hu/allasok/kulso/623125) – Oradea · **76**
 - [Manager, Global Quality](https://haszno.com/hu/allasok/kulso/623122) – Oradea · **76**

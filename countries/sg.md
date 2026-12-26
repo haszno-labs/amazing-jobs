@@ -1,16 +1,15 @@
 # Singapore – Szingapúr
 
-72 open jobs · 48 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+72 open jobs · 48 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Territory Account Manager, Singapore](https://haszno.com/hu/allasok/kulso/707406) – Neat – Singapore · **73** · 🆕
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Vitol – Singapore · **65** · 🆕
 - [Senior Customer AI Engineer - Token Factory](https://haszno.com/hu/allasok/kulso/706478) – Nebius – Singapore · remote · **85** · 🆕
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – BJAK – Singapore · remote · **78** · 🆕
-- [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Paddle – Singapore · remote · **80** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -212,7 +211,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Singapore · remote · **80** · 🆕
+- [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Singapore · remote · **80**
 
 ## PayPal (1)
 

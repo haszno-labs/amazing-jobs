@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,878 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 107 new in 24 h
+11,878 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 104 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -5978,7 +5978,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Regulatory Affairs Officer](https://haszno.com/hu/allasok/kulso/680699) – Lund · **77** · 🆕
+- [Regulatory Affairs Officer](https://haszno.com/hu/allasok/kulso/680699) – Lund · **77**
 
 ## Maxitech AB (16)
 

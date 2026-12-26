@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-682 open jobs · 99 companies · Haszno Score 74/100 · 🆕 86 new in 24 h
+682 open jobs · 99 companies · Haszno Score 74/100 · 🆕 85 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (86)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (85)
 
 - [Korepetytor / nauczyciel angielskiego – praca zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707452) – Tus Media Poland – Poland · **75** · 🆕
 - [Korepetytor biologii - praca zdalna / przygotowanie do matury](https://haszno.com/hu/allasok/kulso/707454) – Tus Media Poland – Poland · **75** · 🆕
@@ -46,7 +46,7 @@
 - [Nauczyciel / Korepetytor filmu i produkcji audiowizualnej](https://haszno.com/hu/allasok/kulso/707494) – Tus Media Poland – Poland · **75** · 🆕
 - [Korepetytor programowania dla dorosłych](https://haszno.com/hu/allasok/kulso/707496) – Tus Media Poland – Poland · **75** · 🆕
 - [Korepetytor geografii - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707497) – Tus Media Poland – Poland · **75** · 🆕
-- … 46 more, marked 🆕 in the company list (all parts)
+- … 45 more, marked 🆕 in the company list (all parts)
 
 ## Affirm (1)
 
@@ -273,7 +273,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Sales-Driven Personal Assistant (Freelance)](https://haszno.com/hu/allasok/kulso/683776) – Poland · remote · **80** · 🆕
+- [Sales-Driven Personal Assistant (Freelance)](https://haszno.com/hu/allasok/kulso/683776) – Poland · remote · **80**
 
 ## Docplanner (3)
 

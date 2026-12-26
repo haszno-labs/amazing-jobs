@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-338 open jobs · 206 companies · Haszno Score 71/100 · 🆕 24 new in 24 h
+338 open jobs · 206 companies · Haszno Score 71/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/707609) – TRM Labs – São Paulo, Brazil · **78** · 🆕
 - [Trip Support Advisor](https://haszno.com/hu/allasok/kulso/707425) – World Fuel Services – Brazil · **75** · 🆕
@@ -29,7 +29,6 @@
 - [Analista de PAM e Identidades Não Humanas \| Pleno](https://haszno.com/hu/allasok/kulso/684417) – ALGAR – Brazil · **73** · 🆕
 - [PROJETISTA ELETRICO](https://haszno.com/hu/allasok/kulso/684485) – VINCI Energies – Brazil · **65** · 🆕
 - [Junior AI Full-Stack Developer](https://haszno.com/hu/allasok/kulso/684535) – Concurrences – Brazil · **73** · 🆕
-- [IMMEDIATE HIRE-Ivalua Consultant](https://haszno.com/hu/allasok/kulso/684002) – Distro – Brazil · remote · **76** · 🆕
 
 ## +A Educação (1)
 
@@ -423,7 +422,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **76**/100
 
-- [IMMEDIATE HIRE-Ivalua Consultant](https://haszno.com/hu/allasok/kulso/684002) – Brazil · remote · **76** · 🆕
+- [IMMEDIATE HIRE-Ivalua Consultant](https://haszno.com/hu/allasok/kulso/684002) – Brazil · remote · **76**
 
 ## Dito (1)
 

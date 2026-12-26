@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,878 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 107 new in 24 h
+11,878 open jobs · 2,599 companies · Haszno Score 74/100 · 🆕 104 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (107)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (104)
 
 - [KMA-specialist \| Göteborg](https://haszno.com/hu/allasok/kulso/705608) – Jobway AB – Göteborg · **82** · 🆕
 - [Wist Last &amp; Buss söker tekniker till Arlandastad](https://haszno.com/hu/allasok/kulso/705607) – Wist Last &amp; Buss AB – Sigtuna · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Vikariat](https://haszno.com/hu/allasok/kulso/697593) – PK möbler sälj AB – Borlänge · **75** · 🆕
 - [Heltid Pizzabagare till Pazzi Vasastan Neapolitansk pizza i Stockholm](https://haszno.com/hu/allasok/kulso/697594) – Restaurang Fortunato AB – Stockholm · **75** · 🆕
 - [Driven CNC-operatör till tillverkande industri](https://haszno.com/hu/allasok/kulso/697595) – Wikan Personal AB – Växjö · **80** · 🆕
-- … 67 more, marked 🆕 in the company list (all parts)
+- … 64 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -5974,7 +5974,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **80**/100
 
-- [INNESÄLJARE – Kundrelationer &amp; utveckling \| Floattech Sweden AB](https://haszno.com/hu/allasok/kulso/680700) – Värnamo · **80** · 🆕
+- [INNESÄLJARE – Kundrelationer &amp; utveckling \| Floattech Sweden AB](https://haszno.com/hu/allasok/kulso/680700) – Värnamo · **80**
 - [AFFÄRSUTVECKLARE – Tekniska lösningar \| 2B Best Business AB](https://haszno.com/hu/allasok/kulso/640504) – Gislaved · **80**
 - [BACKOFFICEMEDARBETARE \| 2B Best Business AB](https://haszno.com/hu/allasok/kulso/619907) – Gislaved · **80**
 - [SÄLJCHEF med fokus på ledarskap och tillväxt \| Talent Plastics Group](https://haszno.com/hu/allasok/kulso/615621) – Värnamo · **80**

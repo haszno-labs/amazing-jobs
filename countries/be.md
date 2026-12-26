@@ -1,10 +1,10 @@
 # Belgium
 
-246 open jobs · 41 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+246 open jobs · 41 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Key Account Manager - Northern Africa](https://haszno.com/hu/allasok/kulso/707546) – eCarsTrade – Belgium · **78** · 🆕
 - [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Sopra Steria – Belgium · **77** · 🆕
@@ -12,7 +12,6 @@
 - [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Elia Group – Belgia · **76** · 🆕
 - [Data Scientist Senior (H/F)](https://haszno.com/hu/allasok/kulso/686450) – RMT Labs – Belgia · remote · **72** · 🆕
 - [Data Engineer Senior (H/F)](https://haszno.com/hu/allasok/kulso/686455) – RMT Labs – Belgia · remote · **74** · 🆕
-- [Senior Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/683781) – Veeam Software – Belgium · remote · **80** · 🆕
 
 ## AB InBev (12)
 
@@ -456,7 +455,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [Senior Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/683781) – Belgium · remote · **80** · 🆕
+- [Senior Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/683781) – Belgium · remote · **80**
 - [Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/468242) – Belgium · remote · **73**
 
 ## Welo Global (1)

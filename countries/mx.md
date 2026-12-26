@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-156 open jobs · 104 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
+156 open jobs · 104 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – MaxiSend – Mexico · **73** · 🆕
 - [Ejecutivo de Ventas](https://haszno.com/hu/allasok/kulso/707437) – Grupak – Mexico · **70** · 🆕
@@ -29,7 +29,6 @@
 - [Recruitment Consultant - LATAM](https://haszno.com/hu/allasok/kulso/684504) – WilsonHCG EMEA Ltd – Mexico · **85** · 🆕
 - [Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684592) – RAB2B – Mexico · **73** · 🆕
 - [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – ALTEN – Mexico · **75** · 🆕
-- [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/684001) – Samsara – Mexico · remote · **80** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -512,7 +511,7 @@ Haszno Score: **76**/100
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/696321) – Mexico · remote · **76** · 🆕
 - [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/696320) – Mexico · remote · **80** · 🆕
 - [Collections Analyst I](https://haszno.com/hu/allasok/kulso/688746) – Mexico · remote · **78** · 🆕
-- [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/684001) – Mexico · remote · **80** · 🆕
+- [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/684001) – Mexico · remote · **80**
 - [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Mexico · **77**
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/602945) – Mexico · **72**
 - [Sr. Product Marketing Manager](https://haszno.com/hu/allasok/kulso/491945) – Mexico · remote · **69**
