@@ -32,9 +32,9 @@ Haszno Score: **70**/100
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **73**
+- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **68**
 
 ## Beck And Partners Kft. (1)
 
@@ -136,9 +136,9 @@ Haszno Score: **78**/100
 
 ## Indotek Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Ügyvédjelölt - Bérbeadás](https://haszno.com/hu/allasok/kulso/268291) – Budapest · **70**
+- [Ügyvédjelölt - Bérbeadás](https://haszno.com/hu/allasok/kulso/268291) – Budapest · **65**
 
 ## Integritas Hatosag (1)
 
@@ -166,9 +166,9 @@ Haszno Score: **62**/100
 
 ## Lgt Capital Partners AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Private Markets Structuring Counsel](https://haszno.com/hu/allasok/kulso/450618) – Hungary · **65**
+- [Private Markets Structuring Counsel](https://haszno.com/hu/allasok/kulso/450618) – Hungary · **60**
 
 ## Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara (1)
 
@@ -296,9 +296,9 @@ Haszno Score: **77**/100
 
 ## Unicredit Bank Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Junior Compliance munkatárs](https://haszno.com/hu/allasok/kulso/226395) – Budapest · **80**
+- [Junior Compliance munkatárs](https://haszno.com/hu/allasok/kulso/226395) – Budapest · **78**
 
 ## Vbu Zrt. (1)
 

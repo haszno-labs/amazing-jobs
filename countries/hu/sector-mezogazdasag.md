@@ -1,8 +1,12 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-27 open jobs · 25 companies · Haszno Score 75/100
+28 open jobs · 26 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Le Sorelle Kereskedelmi és Szolgáltató Bt. – Hungary · **73** · 🆕
 
 ## Ad Novas Tanacsado Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -78,9 +82,9 @@ Haszno Score: **79**/100
 
 ## Hevizi Szent Andras Reumakorhaz és Gyogyfurdo (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Parkgondozó csoportvezető](https://haszno.com/hu/allasok/kulso/467449) – Heviz · **73**
+- [Parkgondozó csoportvezető](https://haszno.com/hu/allasok/kulso/467449) – Heviz · **68**
 
 ## Istroseed Zrt. (1)
 
@@ -94,6 +98,12 @@ Haszno Score: **78**/100
 
 - [Elletős állatgondozó](https://haszno.com/hu/allasok/kulso/669303) – Nagyszentjanos · **78**
 
+## Le Sorelle Kereskedelmi és Szolgáltató Bt. (1)
+
+Haszno Score: **73**/100
+
+- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Hungary · **73** · 🆕
+
 ## Lidea Hungary Kft. (1)
 
 Haszno Score: **73**/100
@@ -102,11 +112,11 @@ Haszno Score: **73**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (3)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Laboratóriumi boncolói asszisztens (állategészségügy)](https://haszno.com/hu/allasok/kulso/261381) – Budapest · **75**
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **80**
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261237) – Budapest · **80**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **75**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261237) – Budapest · **75**
 
 ## Nova Human Resources Kft. (1)
 

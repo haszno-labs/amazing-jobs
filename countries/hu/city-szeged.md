@@ -1,8 +1,13 @@
 # Szeged · Hungary – Magyarország
 
-46 open jobs · 40 companies · Haszno Score 78/100
+48 open jobs · 42 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szegedi Nemzetkozi Altalanos Iskola – Szeged · **78** · 🆕
+- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687703) – Home And People Kft. – Szeged · **78** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -30,9 +35,9 @@ Haszno Score: **78**/100
 
 ## Bonafarm Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Senior OpEx mérnök](https://haszno.com/hu/allasok/kulso/532555) – Szeged · **73**
+- [Senior OpEx mérnök](https://haszno.com/hu/allasok/kulso/532555) – Szeged · **78**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
@@ -72,9 +77,9 @@ Haszno Score: **78**/100
 
 ## Griffsoft Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Ügyféltámogatási csoportvezető](https://haszno.com/hu/allasok/kulso/226472) – Szeged · **78**
+- [Ügyféltámogatási csoportvezető](https://haszno.com/hu/allasok/kulso/226472) – Szeged · **73**
 
 ## Hansa Invest Zrt. (1)
 
@@ -82,11 +87,17 @@ Haszno Score: **73**/100
 
 - [Hentes](https://haszno.com/hu/allasok/kulso/484158) – Szeged · **73**
 
+## Home And People Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687703) – Szeged · **78** · 🆕
+
 ## Kovacs Autoalkatresz Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [E-kereskedelmi operatív munkatárs](https://haszno.com/hu/allasok/kulso/515919) – Szeged · **76**
+- [E-kereskedelmi operatív munkatárs](https://haszno.com/hu/allasok/kulso/515919) – Szeged · **78**
 
 ## Linartech Autoszalon Kft. (1)
 
@@ -96,10 +107,10 @@ Haszno Score: **73**/100
 
 ## Lpp Hungary Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
-- [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **80**
-- [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **83**
+- [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **83**
+- [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **86**
 
 ## Magyarországi Kis- és Középvállalkozások Egyesülete (1)
 
@@ -115,10 +126,10 @@ Haszno Score: **88**/100
 
 ## Mercarius Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Szerviztanácsadó (Munkafelvevő)](https://haszno.com/hu/allasok/kulso/434514) – Szeged · **78**
-- [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **75**
+- [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **80**
 
 ## Metrans Szeged Kft. (1)
 
@@ -143,9 +154,9 @@ Haszno Score: **79**/100
 
 ## Molekularis Ujjlenyomat Kutato Központ Nonprofit Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Laboratórium asszisztens](https://haszno.com/hu/allasok/kulso/475834) – Szeged · **78**
+- [Laboratórium asszisztens](https://haszno.com/hu/allasok/kulso/475834) – Szeged · **73**
 
 ## MŰISZ Iskolaszövetkezet (1)
 
@@ -155,9 +166,9 @@ Haszno Score: **87**/100
 
 ## Mvm Demasz Aramhalozati Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Üzemirányító - Szeged](https://haszno.com/hu/allasok/kulso/434504) – Szeged · **76**
+- [Üzemirányító - Szeged](https://haszno.com/hu/allasok/kulso/434504) – Szeged · **81**
 
 ## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
 
@@ -225,6 +236,12 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [Kataszteri ügyintéző](https://haszno.com/hu/allasok/kulso/629896) – Szeged · **78**
+
+## Szegedi Nemzetkozi Altalanos Iskola (1)
+
+Haszno Score: **78**/100
+
+- [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szeged · **78** · 🆕
 
 ## Szegedi Vizmu Zrt. (1)
 

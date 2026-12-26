@@ -1,8 +1,23 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-199 open jobs · 89 companies · Haszno Score 76/100
+211 open jobs · 89 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+
+- [Kávé, jófej csapat, laza hangulat - barista diákmunka a Mammut Starbucks-ban](https://haszno.com/hu/allasok/kulso/687555) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
+- [Gyorséttermi diákmunka a KFC-ben - Szolnok Auchan](https://haszno.com/hu/allasok/kulso/687511) – Mads Marton Aron Iskolaszövetkezet – Szolnok · **85** · 🆕
+- [Diákmunka a Pizza Hut-ban – tapasztalat, csapat, fejlődés! - XIX. kerület, Üllői út](https://haszno.com/hu/allasok/kulso/687510) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
+- [Gyorséttermi diákmunka a KFC-ben - Mosonmagyaróvár DT](https://haszno.com/hu/allasok/kulso/687512) – Mads Marton Aron Iskolaszövetkezet – Mosonmagyaróvár · **85** · 🆕
+- [Csatlakozz a legújabb KFC csapatához - Bag - Diákmunka](https://haszno.com/hu/allasok/kulso/687514) – Mads Marton Aron Iskolaszövetkezet – Hungary · **77** · 🆕
+- [Gyorséttermi diákmunka a KFC-ben - Szigethalom](https://haszno.com/hu/allasok/kulso/687513) – Mads Marton Aron Iskolaszövetkezet – Hungary · **85** · 🆕
+- [Gyorséttermi munkatárs - Kecskemét Malom - Diákmunka](https://haszno.com/hu/allasok/kulso/687515) – Mads Marton Aron Iskolaszövetkezet – Kecskemét · **85** · 🆕
+- [Diákmunka a Széna téri Starbucks-ban - légy te a kávézók lelke!](https://haszno.com/hu/allasok/kulso/687556) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
+- [Pizza Hut diákmunka – suli mellé, rugalmasan! - Köki Terminál](https://haszno.com/hu/allasok/kulso/687516) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
+- [Pizza Hut Budaörs Auchan – pörgős csapat, rugalmas beosztás! - Diákmunka](https://haszno.com/hu/allasok/kulso/687518) – Mads Marton Aron Iskolaszövetkezet – Budaörs · **85** · 🆕
+- [Gyorséttermi diákmunka a KFC-ben - Aréna Mall](https://haszno.com/hu/allasok/kulso/687517) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
+- [Éttermi munkatárs - Miskolc Pláza](https://haszno.com/hu/allasok/kulso/687691) – Kfc – Miskolc · **77** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -206,9 +221,9 @@ Haszno Score: **78**/100
 
 ## Global Workforce Solutions Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Mosogató - nyugdíjas](https://haszno.com/hu/allasok/kulso/601425) – Hungary · **70**
+- [Mosogató - nyugdíjas](https://haszno.com/hu/allasok/kulso/601425) – Hungary · **65**
 
 ## Gws Szolgáltató Iskolaszövetkezet (1)
 
@@ -248,9 +263,9 @@ Haszno Score: **79**/100
 
 ## Ik Hotels Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Restaurant &amp; Bar Manager](https://haszno.com/hu/allasok/kulso/601431) – Budapest · **78**
+- [Restaurant &amp; Bar Manager](https://haszno.com/hu/allasok/kulso/601431) – Budapest · **73**
 
 ## Integrity Maganklinika Kft. (1)
 
@@ -290,10 +305,11 @@ Haszno Score: **86**/100
 - [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **88**
 - [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **83**
 
-## Kfc (26)
+## Kfc (27)
 
 Haszno Score: **73**/100
 
+- [Éttermi munkatárs - Miskolc Pláza](https://haszno.com/hu/allasok/kulso/687691) – Miskolc · **77** · 🆕
 - [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Komárom · **77**
 - [Éttermi munkatárs - Corvin Pláza](https://haszno.com/hu/allasok/kulso/572103) – Budapest · **72**
 - [Éttermi munkatárs - Keleti Pályaudvar](https://haszno.com/hu/allasok/kulso/572102) – Budapest · **72**
@@ -333,10 +349,21 @@ Haszno Score: **73**/100
 
 - [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **73**
 
-## Mads Marton Aron Iskolaszövetkezet (32)
+## Mads Marton Aron Iskolaszövetkezet (43)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
+- [Diákmunka a Széna téri Starbucks-ban - légy te a kávézók lelke!](https://haszno.com/hu/allasok/kulso/687556) – Budapest · **85** · 🆕
+- [Kávé, jófej csapat, laza hangulat - barista diákmunka a Mammut Starbucks-ban](https://haszno.com/hu/allasok/kulso/687555) – Budapest · **85** · 🆕
+- [Pizza Hut Budaörs Auchan – pörgős csapat, rugalmas beosztás! - Diákmunka](https://haszno.com/hu/allasok/kulso/687518) – Budaörs · **85** · 🆕
+- [Gyorséttermi diákmunka a KFC-ben - Aréna Mall](https://haszno.com/hu/allasok/kulso/687517) – Budapest · **85** · 🆕
+- [Pizza Hut diákmunka – suli mellé, rugalmasan! - Köki Terminál](https://haszno.com/hu/allasok/kulso/687516) – Budapest · **85** · 🆕
+- [Gyorséttermi munkatárs - Kecskemét Malom - Diákmunka](https://haszno.com/hu/allasok/kulso/687515) – Kecskemét · **85** · 🆕
+- [Csatlakozz a legújabb KFC csapatához - Bag - Diákmunka](https://haszno.com/hu/allasok/kulso/687514) – Hungary · **77** · 🆕
+- [Gyorséttermi diákmunka a KFC-ben - Szigethalom](https://haszno.com/hu/allasok/kulso/687513) – Hungary · **85** · 🆕
+- [Gyorséttermi diákmunka a KFC-ben - Mosonmagyaróvár DT](https://haszno.com/hu/allasok/kulso/687512) – Mosonmagyaróvár · **85** · 🆕
+- [Gyorséttermi diákmunka a KFC-ben - Szolnok Auchan](https://haszno.com/hu/allasok/kulso/687511) – Szolnok · **85** · 🆕
+- [Diákmunka a Pizza Hut-ban – tapasztalat, csapat, fejlődés! - XIX. kerület, Üllői út](https://haszno.com/hu/allasok/kulso/687510) – Budapest · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Allee](https://haszno.com/hu/allasok/kulso/669339) – Budapest · **85**
 - [Csatlakozz a Pizza Hut csapatához - Duna Pláza - Diákmunka](https://haszno.com/hu/allasok/kulso/650886) – Budapest · **85**
 - [Gyorséttermi diákmunka a KFC-ben - Váci úti Tesco](https://haszno.com/hu/allasok/kulso/650880) – Budapest · **85**
@@ -345,30 +372,30 @@ Haszno Score: **81**/100
 - [Gyorséttermi diákmunka a KFC-ben - Gyula](https://haszno.com/hu/allasok/kulso/629709) – Gyula · **85**
 - [Gyorséttermi diákmunka a KFC-ben - Duna Pláza](https://haszno.com/hu/allasok/kulso/629708) – Budapest · **85**
 - [Gyorséttermi diákmunka a KFC-ben - Csömör Auchan DT](https://haszno.com/hu/allasok/kulso/629707) – Csomor · **85**
-- [Csatlakozz a Pizza Hut csapatához – diákmunka a belvárosban! - Arany János utca](https://haszno.com/hu/allasok/kulso/601424) – Budapest · **85**
-- [Gyorséttermi diákmunka a KFC-ben - Liszt Ferenc Repülőtér](https://haszno.com/hu/allasok/kulso/601423) – Budapest · **85**
-- [Gyorséttermi munkatárs a KFC-ben! - Solymár DT - Diákmunka](https://haszno.com/hu/allasok/kulso/601422) – Solymar · **85**
-- [Diákmunka a Pizza Hut-ban - Self Store](https://haszno.com/hu/allasok/kulso/601421) – Budapest · **85**
+- [Csatlakozz a Pizza Hut csapatához – diákmunka a belvárosban! - Arany János utca](https://haszno.com/hu/allasok/kulso/601424) – Budapest · **80**
+- [Gyorséttermi diákmunka a KFC-ben - Liszt Ferenc Repülőtér](https://haszno.com/hu/allasok/kulso/601423) – Budapest · **80**
+- [Gyorséttermi munkatárs a KFC-ben! - Solymár DT - Diákmunka](https://haszno.com/hu/allasok/kulso/601422) – Solymar · **80**
+- [Diákmunka a Pizza Hut-ban - Self Store](https://haszno.com/hu/allasok/kulso/601421) – Budapest · **80**
 - [Indítsd a napod kávéval – dolgozz baristaként a budaörsi Starbucks-ban! - Diákmunka](https://haszno.com/hu/allasok/kulso/516024) – Budaörs · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Corvin Plaza](https://haszno.com/hu/allasok/kulso/515987) – Budapest · **78**
 - [Csatlakozz a KFC csapatához - Veszprém Tesco DT - Diákmunka](https://haszno.com/hu/allasok/kulso/515986) – Veszprém · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Kőbányai út](https://haszno.com/hu/allasok/kulso/515985) – Budapest · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Pólus Center](https://haszno.com/hu/allasok/kulso/515984) – Budapest · **78**
 - [Pultos diákmunka – Crazy Bubble Campona](https://haszno.com/hu/allasok/kulso/483977) – Budapest · **78**
-- [Barista diámunka suli mellett - Starbucks Biatorbágy, Premier Outlet - Diákmunka](https://haszno.com/hu/allasok/kulso/467517) – Biatorbágy · **78**
-- [Gyorséttermi diákmunka a KFC-ben - Szentendre DT](https://haszno.com/hu/allasok/kulso/467491) – Hungary · **78**
-- [Gyorséttermi diákmunka a KFC-ben - Váci utca](https://haszno.com/hu/allasok/kulso/467490) – Budapest · **78**
-- [Gyorséttermi munkatárs - Dunaújváros - Diákmunka](https://haszno.com/hu/allasok/kulso/467489) – Dunaújváros · **78**
-- [Gyorséttermi munkatárs - Cegléd DT - Diákmunka](https://haszno.com/hu/allasok/kulso/467488) – Cegléd · **78**
-- [Gyorséttermi diákmunka a KFC-ben - Rákoskeresztúr DT](https://haszno.com/hu/allasok/kulso/467487) – Budapest · **78**
-- [Gyorséttermi munkatárs - Savoya Park - Diákmunka](https://haszno.com/hu/allasok/kulso/467486) – Budapest · **78**
-- [Gyorséttermi munkatárs - Solymár DT - Diákmunka](https://haszno.com/hu/allasok/kulso/467485) – Solymar · **78**
-- [Gyorséttermi munkatárs - Gyöngyös DT - Diákmunka](https://haszno.com/hu/allasok/kulso/467484) – Gyöngyös · **78**
-- [Gyorséttermi diákmunka a KFC-ben - Keleti pályaudvar](https://haszno.com/hu/allasok/kulso/467483) – Budapest · **78**
-- [Gyorséttermi diákmunka a KFC-ben - Szolnok Interspar](https://haszno.com/hu/allasok/kulso/467482) – Szolnok · **78**
-- [Gyorséttermi diákmunka a KFC-ben - Király utca](https://haszno.com/hu/allasok/kulso/467481) – Budapest · **78**
-- [KFC Junior Műszakvezető diákmunka - Campona](https://haszno.com/hu/allasok/kulso/467480) – Budapest · **78**
-- [Gyorséttermi diákmunka a KFC-ben - GOBUDA Mall](https://haszno.com/hu/allasok/kulso/467479) – Budapest · **78**
+- [Barista diámunka suli mellett - Starbucks Biatorbágy, Premier Outlet - Diákmunka](https://haszno.com/hu/allasok/kulso/467517) – Biatorbágy · **73**
+- [Gyorséttermi diákmunka a KFC-ben - Szentendre DT](https://haszno.com/hu/allasok/kulso/467491) – Hungary · **73**
+- [Gyorséttermi diákmunka a KFC-ben - Váci utca](https://haszno.com/hu/allasok/kulso/467490) – Budapest · **73**
+- [Gyorséttermi munkatárs - Dunaújváros - Diákmunka](https://haszno.com/hu/allasok/kulso/467489) – Dunaújváros · **73**
+- [Gyorséttermi munkatárs - Cegléd DT - Diákmunka](https://haszno.com/hu/allasok/kulso/467488) – Cegléd · **73**
+- [Gyorséttermi diákmunka a KFC-ben - Rákoskeresztúr DT](https://haszno.com/hu/allasok/kulso/467487) – Budapest · **73**
+- [Gyorséttermi munkatárs - Savoya Park - Diákmunka](https://haszno.com/hu/allasok/kulso/467486) – Budapest · **73**
+- [Gyorséttermi munkatárs - Solymár DT - Diákmunka](https://haszno.com/hu/allasok/kulso/467485) – Solymar · **73**
+- [Gyorséttermi munkatárs - Gyöngyös DT - Diákmunka](https://haszno.com/hu/allasok/kulso/467484) – Gyöngyös · **73**
+- [Gyorséttermi diákmunka a KFC-ben - Keleti pályaudvar](https://haszno.com/hu/allasok/kulso/467483) – Budapest · **73**
+- [Gyorséttermi diákmunka a KFC-ben - Szolnok Interspar](https://haszno.com/hu/allasok/kulso/467482) – Szolnok · **73**
+- [Gyorséttermi diákmunka a KFC-ben - Király utca](https://haszno.com/hu/allasok/kulso/467481) – Budapest · **73**
+- [KFC Junior Műszakvezető diákmunka - Campona](https://haszno.com/hu/allasok/kulso/467480) – Budapest · **73**
+- [Gyorséttermi diákmunka a KFC-ben - GOBUDA Mall](https://haszno.com/hu/allasok/kulso/467479) – Budapest · **73**
 
 ## Magyar Kiraly Management Kft. (1)
 
@@ -391,9 +418,9 @@ Haszno Score: **83**/100
 
 ## McDonald's (3)
 
-Haszno Score: **63**/100
+Haszno Score: **64**/100
 
-- [Étteremvezető - Kiskunfélegyháza](https://haszno.com/hu/allasok/kulso/434333) – Kiskunfélegyháza · **68**
+- [Étteremvezető - Kiskunfélegyháza](https://haszno.com/hu/allasok/kulso/434333) – Kiskunfélegyháza · **73**
 - [TRÉNER SOLYMÁR ÉTTEREM](https://haszno.com/hu/allasok/kulso/316108) – Solymar · **55**
 - [Koordinátor Solymár étterem](https://haszno.com/hu/allasok/kulso/316107) – Solymar · **65**
 
@@ -535,9 +562,9 @@ Haszno Score: **76**/100
 
 ## Predor Systems Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Support technikus - Front desk](https://haszno.com/hu/allasok/kulso/532431) – Budapest · **76**
+- [Support technikus - Front desk](https://haszno.com/hu/allasok/kulso/532431) – Budapest · **81**
 
 ## Prodiák Iskolaszövetkezet (2)
 
@@ -554,11 +581,11 @@ Haszno Score: **70**/100
 
 ## R Ing Kft. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Pincér](https://haszno.com/hu/allasok/kulso/601462) – Visegrad · **81**
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/601392) – Visegrad · **81**
-- [Szobalány/szobai takarító](https://haszno.com/hu/allasok/kulso/601391) – Visegrad · **81**
+- [Pincér](https://haszno.com/hu/allasok/kulso/601462) – Visegrad · **76**
+- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/601392) – Visegrad · **76**
+- [Szobalány/szobai takarító](https://haszno.com/hu/allasok/kulso/601391) – Visegrad · **76**
 
 ## Randstad Hungary (1)
 
@@ -610,10 +637,10 @@ Haszno Score: **68**/100
 
 ## Szmore Burger Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Debrecen · **81**
-- [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Debrecen · **81**
+- [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Debrecen · **76**
+- [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Debrecen · **76**
 
 ## The St Regis Budapest Hotel (1)
 
@@ -623,10 +650,10 @@ Haszno Score: **75**/100
 
 ## Tudatos Diak Iskolaszövetkezet (4)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Élménypark műszakvezető - Diákmunka](https://haszno.com/hu/allasok/kulso/601432) – Hungary · **77**
-- [Recepciós, játék irányító - Diákmunka](https://haszno.com/hu/allasok/kulso/601412) – Hungary · **77**
+- [Élménypark műszakvezető - Diákmunka](https://haszno.com/hu/allasok/kulso/601432) – Hungary · **72**
+- [Recepciós, játék irányító - Diákmunka](https://haszno.com/hu/allasok/kulso/601412) – Hungary · **72**
 - [Éttermi munkatárs hamburgeres gyorsétteremben – Móricz Zsigmond körtér - Diákmunka](https://haszno.com/hu/allasok/kulso/499418) – Hungary · **70**
 - [Éttermi munkatárs hamburgeres gyorsétteremben – Csepel - Diákmunka](https://haszno.com/hu/allasok/kulso/499417) – Hungary · **78**
 

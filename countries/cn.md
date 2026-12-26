@@ -1,6 +1,6 @@
 # China – Kína
 
-59 open jobs · 39 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+61 open jobs · 41 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -200,6 +200,12 @@ Haszno Score: **80**/100
 
 - [Head of Partnerships – Chinese Market (Forex/CFD) – Remote](https://haszno.com/hu/allasok/kulso/637962) – China · **80**
 
+## Siemens (1)
+
+Haszno Score: **72**/100
+
+- [西门子数字化工业集团 Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/687504) – Chengdu, Sichuan, China · **72**
+
 ## STEMCELL Technologies Inc. (1)
 
 Haszno Score: **78**/100
@@ -274,3 +280,9 @@ Haszno Score: **64**/100
 Haszno Score: **65**/100
 
 - [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – Dalian, Liaoning, China · **65**
+
+## 阿尔特 (1)
+
+Haszno Score: **69**/100
+
+- [智能体工程师](https://haszno.com/hu/allasok/kulso/687503) – Beijing, China · **69**

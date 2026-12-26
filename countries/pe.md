@@ -1,14 +1,13 @@
 # Peru
 
-72 open jobs · 15 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+72 open jobs · 15 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/684400) – MDY – Peru · **75** · 🆕
 - [Todo remoto! Sé parte de nuestro gran equipo / Sin experiencia / Claro Perú - Ga](https://haszno.com/hu/allasok/kulso/671010) – GEA Internacional – Peru · **77** · 🆕
-- [Analista de selección Remoto - Part Time](https://haszno.com/hu/allasok/kulso/671060) – ALMPES Contact Center – Peru · **70** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -20,7 +19,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **70**/100
 
-- [Analista de selección Remoto - Part Time](https://haszno.com/hu/allasok/kulso/671060) – Peru · **70** · 🆕
+- [Analista de selección Remoto - Part Time](https://haszno.com/hu/allasok/kulso/671060) – Peru · **70**
 
 ## Atento (1)
 

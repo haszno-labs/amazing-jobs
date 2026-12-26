@@ -1,16 +1,10 @@
 # Czechia – Csehország
 
-7,609 open jobs · 4,443 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
+7,609 open jobs · 4,443 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## IKEA Purchasing Services (Czech Republic) spol. s r.o. (1)
-
-Haszno Score: **50**/100
-
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/564521) – Praha · **50**
 
 ## Ildrit Bajrami (1)
 
@@ -1432,7 +1426,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **70**/100
 
-- [🚀 Startup Ambassador – AI &amp; Technology \| Business Development Partner](https://haszno.com/hu/allasok/kulso/671114) – Czechia · **70** · 🆕
+- [🚀 Startup Ambassador – AI &amp; Technology \| Business Development Partner](https://haszno.com/hu/allasok/kulso/671114) – Czechia · **70**
 
 ## Jozef Sochuĺák Autodoprava (3)
 
@@ -10394,3 +10388,9 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [MISTR PROVOZU - MANIPULAČNÍ DĚLNÍK Temelín (m/ž)](https://haszno.com/hu/allasok/kulso/558944) – Temelín · **75**
+
+## Red Hat Czech s.r.o. (1)
+
+Haszno Score: **61**/100
+
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/563489) – Brno · **61**

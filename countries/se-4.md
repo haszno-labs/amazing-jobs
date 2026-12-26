@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 103 new in 24 h
+11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 102 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2451,7 +2451,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **71**/100
 
-- [Application Operations Engineer / Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/671058) – Sweden · **73** · 🆕
+- [Application Operations Engineer / Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/671058) – Sweden · **73**
 - [Systemutvecklare - Regulated Asset Solutions](https://haszno.com/hu/allasok/kulso/525719) – Sweden · **68**
 
 ## Vattenfall AB (21)

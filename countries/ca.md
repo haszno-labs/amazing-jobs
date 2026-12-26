@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-359 open jobs · 206 companies · Haszno Score 74/100 · 🆕 31 new in 24 h
+359 open jobs · 206 companies · Haszno Score 74/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/684412) – Alteryx – Canada · **75** · 🆕
 - [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – TELUS – Canada · **73** · 🆕
@@ -34,9 +34,6 @@
 - [Directrice ou directeur, Communications](https://haszno.com/hu/allasok/kulso/670981) – Canadian Climate Institute – Canada · **70** · 🆕
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/670535) – Zurich Canada – Toronto, Ontario, Canada · **78** · 🆕
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/670534) – Zurich Canada – Waterloo, Ontario, Canada · **78** · 🆕
-- [Gestionnaire de projet](https://haszno.com/hu/allasok/kulso/671050) – Harris Global Business Services Inc. – Canada · **83** · 🆕
-- [Software Engineer, Infrastructure &amp; Tooling](https://haszno.com/hu/allasok/kulso/671051) – Tailscale – Canada · **77** · 🆕
-- [Director, Engineering Enablement](https://haszno.com/hu/allasok/kulso/671090) – Coconut Software – Canada · **70** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -277,7 +274,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Director, Engineering Enablement](https://haszno.com/hu/allasok/kulso/671090) – Canada · **70** · 🆕
+- [Director, Engineering Enablement](https://haszno.com/hu/allasok/kulso/671090) – Canada · **70**
 
 ## Cognizant (2)
 
@@ -578,7 +575,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **83**/100
 
-- [Gestionnaire de projet](https://haszno.com/hu/allasok/kulso/671050) – Canada · **83** · 🆕
+- [Gestionnaire de projet](https://haszno.com/hu/allasok/kulso/671050) – Canada · **83**
 
 ## HDEnergy (1)
 
@@ -951,9 +948,9 @@ Haszno Score: **79**/100
 
 ## Nextiva (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/520821) – Canada · remote · **75**
+- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/520821) – Canada · remote · **73**
 
 ## NQX Canada (1)
 
@@ -1177,7 +1174,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **75**/100
 
-- [Software Engineer, Infrastructure &amp; Tooling](https://haszno.com/hu/allasok/kulso/671051) – Canada · **77** · 🆕
+- [Software Engineer, Infrastructure &amp; Tooling](https://haszno.com/hu/allasok/kulso/671051) – Canada · **77**
 - [Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/643389) – Canada · **77**
 - [Security Operations Engineer](https://haszno.com/hu/allasok/kulso/473058) – Canada · **70**
 

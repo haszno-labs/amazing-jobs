@@ -7,7 +7,7 @@
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – B N Magyarország Kft. – Hungary · **75** · 🆕
-- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Dome Facility Services Kft. – Budapest · **78** · 🆕
+- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Dome Facility Services Kft. – Budapest · **81** · 🆕
 
 ## Accor (1)
 
@@ -49,9 +49,9 @@ Haszno Score: **86**/100
 
 ## Biatorbagyi Innovativ Technikum és Gimnazium (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/467450) – Biatorbágy · **73**
+- [Takarító](https://haszno.com/hu/allasok/kulso/467450) – Biatorbágy · **68**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
@@ -61,11 +61,11 @@ Haszno Score: **80**/100
 
 ## Civil Zrt. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **80**/100
 
 - [Fegyveres Biztonsági Őr (Hungarocontrol)](https://haszno.com/hu/allasok/kulso/546227) – Budapest · **78**
-- [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **78**
-- [Fegyveres Biztonsági Őr (Tiszaújváros)](https://haszno.com/hu/allasok/kulso/332714) – Tiszaújváros · **73**
+- [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **83**
+- [Fegyveres Biztonsági Őr (Tiszaújváros)](https://haszno.com/hu/allasok/kulso/332714) – Tiszaújváros · **78**
 
 ## Debreceni Javítóintézet (1)
 
@@ -87,9 +87,9 @@ Haszno Score: **70**/100
 
 ## Dome Facility Services Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Budapest · **78** · 🆕
+- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Budapest · **81** · 🆕
 
 ## Elmu Halozati Eloszto Kft. (1)
 
@@ -149,9 +149,9 @@ Haszno Score: **78**/100
 
 ## Langved Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **78**
+- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **73**
 
 ## Linartech Autoszalon Kft. (1)
 
@@ -168,9 +168,9 @@ Haszno Score: **79**/100
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **85**
+- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **88**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
@@ -233,9 +233,9 @@ Haszno Score: **58**/100
 
 ## The St Regis Budapest Hotel (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Executive housekeeper](https://haszno.com/hu/allasok/kulso/434329) – Budapest · **68**
+- [Executive housekeeper](https://haszno.com/hu/allasok/kulso/434329) – Budapest · **73**
 - [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/276658) – Budapest · **70**
 
 ## Tovabb Elni Egyesulet (1)

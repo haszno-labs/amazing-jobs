@@ -1,14 +1,13 @@
 # Pakistan – Pakisztán
 
-21 open jobs · 16 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+21 open jobs · 16 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Lux Decor Collection – Pakistan · **73** · 🆕
 - [POV Video Recording at Home - Flexible Hours](https://haszno.com/hu/allasok/kulso/675689) – Mindrift – Pakistan · **77** · 🆕
-- [Marketing Onboarding Manager](https://haszno.com/hu/allasok/kulso/671084) – AutoLeap – Pakistan · **70** · 🆕
 
 ## AceCPAs (1)
 
@@ -26,7 +25,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Marketing Onboarding Manager](https://haszno.com/hu/allasok/kulso/671084) – Pakistan · **70** · 🆕
+- [Marketing Onboarding Manager](https://haszno.com/hu/allasok/kulso/671084) – Pakistan · **70**
 
 ## Contour Software (3)
 

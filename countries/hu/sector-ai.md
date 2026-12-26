@@ -67,9 +67,9 @@ Haszno Score: **75**/100
 
 ## Diligent Governance Hungary Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/467398) – Hungary · **65**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/467398) – Hungary · **60**
 
 ## Esko (2)
 
@@ -101,9 +101,9 @@ Haszno Score: **85**/100
 
 ## Humanfield Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **75**
+- [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **70**
 
 ## ICF Tech Hungary Kft. (1)
 

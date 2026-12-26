@@ -42,9 +42,9 @@ Haszno Score: **81**/100
 
 ## Bardon Bardon Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **78**
+- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **73**
 
 ## Beck And Partners Kft. (2)
 
@@ -104,10 +104,10 @@ Haszno Score: **75**/100
 
 ## Flowtrio Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Győr · **81**
-- [Segédmunkás csőszerelő csapat mellé](https://haszno.com/hu/allasok/kulso/601393) – Győr · **81**
+- [Műszaki igazgató](https://haszno.com/hu/allasok/kulso/601435) – Győr · **76**
+- [Segédmunkás csőszerelő csapat mellé](https://haszno.com/hu/allasok/kulso/601393) – Győr · **76**
 
 ## Grantool Kft. (1)
 
@@ -208,9 +208,9 @@ Haszno Score: **75**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Csoportvezető Győr új üzletek SINSAY (Győr Ménfőcsanak/Győr Interspar)](https://haszno.com/hu/allasok/kulso/248562) – Győr · **75**
+- [Csoportvezető Győr új üzletek SINSAY (Győr Ménfőcsanak/Győr Interspar)](https://haszno.com/hu/allasok/kulso/248562) – Győr · **78**
 
 ## Mateco Hungary Kft. (2)
 
@@ -221,10 +221,10 @@ Haszno Score: **81**/100
 
 ## Matusz Vad Zrt. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **90**
-- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **85**
+- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **80**
 - [Adatbázis fejlesztő](https://haszno.com/hu/allasok/kulso/324369) – Győr · **75**
 
 ## Medicare Zrt. (1)
@@ -273,9 +273,9 @@ Haszno Score: **86**/100
 
 ## Pannon Viz Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Energetikus](https://haszno.com/hu/allasok/kulso/392308) – Győr · **75**
+- [Energetikus](https://haszno.com/hu/allasok/kulso/392308) – Győr · **78**
 
 ## Pannon Work Iskolaszövetkezet (1)
 

@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 103 new in 24 h
+11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 102 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (103)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (102)
 
 - [Receptionist](https://haszno.com/hu/allasok/kulso/685269) – Palmyra klinik AB – Helsingborg · **67** · 🆕
 - [Svetsare till Starke Arvid](https://haszno.com/hu/allasok/kulso/685270) – Bahusia Personalförmedling AB – Uddevalla · **80** · 🆕
@@ -48,7 +48,7 @@
 - [Affärsutvecklare (B2B-telefonförsäljning, 100 % distans)](https://haszno.com/hu/allasok/kulso/677955) – Segelstrand, Anton – Sweden · **59** · 🆕
 - [Kommersiell inköpare med fokus på sourcing till Rondo Plast!](https://haszno.com/hu/allasok/kulso/677954) – Academic Work Sweden AB – Ystad · **82** · 🆕
 - [Sveriges trevligaste assistansjobb](https://haszno.com/hu/allasok/kulso/677953) – Social och pedagogisk utveckling Sverige AB – Lund · **77** · 🆕
-- … 63 more, marked 🆕 in the company list (all parts)
+- … 62 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -4237,9 +4237,9 @@ Haszno Score: **73**/100
 
 ## Databricks (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://haszno.com/hu/allasok/kulso/405797) – Sweden · remote · **73**
+- [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://haszno.com/hu/allasok/kulso/405797) – Sweden · remote · **70**
 
 ## Daysa Construction AB (2)
 

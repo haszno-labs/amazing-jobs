@@ -1,12 +1,15 @@
 # Other – Egyéb · Hungary – Magyarország
 
-136 open jobs · 84 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+140 open jobs · 88 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Budapest · **77** · 🆕
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
 - [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/676266) – Canonical – Budapest · remote · **79** · 🆕
+- [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Joyson Safety Systems Hungary Kft. – Miskolc · **83** · 🆕
 - [Ausbildung zum Kunststoff- und Kautschuktechnologen (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/672935) – Schmitt + Meissner GmbH – Dömös · **77** · 🆕
 
 ## ABACUS MEDICINE (1)
@@ -149,6 +152,12 @@ Haszno Score: **67**/100
 
 - [Awesome applicant for unlisted position](https://haszno.com/hu/allasok/kulso/122728) – Hungary · remote · **67**
 
+## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (1)
+
+Haszno Score: **77**/100
+
+- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **77** · 🆕
+
 ## Darwin Recruitment (1)
 
 Haszno Score: **78**/100
@@ -269,6 +278,12 @@ Haszno Score: **82**/100
 
 - [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **82**
 
+## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (1)
+
+Haszno Score: **81**/100
+
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **81** · 🆕
+
 ## Howmet Aerospace (1)
 
 Haszno Score: **74**/100
@@ -300,6 +315,12 @@ Haszno Score: **57**/100
 Haszno Score: **66**/100
 
 - [Монтажник-складальник](https://haszno.com/hu/allasok/kulso/575105) – Níreďháza, Maďarsko · **66**
+
+## Joyson Safety Systems Hungary Kft. (1)
+
+Haszno Score: **83**/100
+
+- [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Miskolc · **83** · 🆕
 
 ## Kardex (1)
 
@@ -358,6 +379,12 @@ Haszno Score: **89**/100
 Haszno Score: **77**/100
 
 - [Nagykereskedelmi piacfejlesztő](https://haszno.com/hu/allasok/kulso/661741) – Budapest · **77**
+
+## Mercedes-Benz Group (1)
+
+Haszno Score: **80**/100
+
+- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/687709) – Kecskemét · **80**
 
 ## Mind-Diák Iskolaszövetkezet (9)
 

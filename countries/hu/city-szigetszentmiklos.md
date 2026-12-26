@@ -1,6 +1,6 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-21 open jobs · 17 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+21 open jobs · 17 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,9 +42,9 @@ Haszno Score: **67**/100
 
 ## Filtrona Filters Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **78**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **73**
 
 ## Huniroyal Kft. (1)
 
@@ -80,9 +80,9 @@ Haszno Score: **78**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/467524) – Szigetszentmiklós · **78**
+- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/467524) – Szigetszentmiklós · **73**
 
 ## Sport Hungary Kft. (1)
 

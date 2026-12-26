@@ -1,8 +1,18 @@
 # Pécs · Hungary – Magyarország
 
-44 open jobs · 32 companies · Haszno Score 80/100
+45 open jobs · 33 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Aprocikk Kft. – Pécs · **78** · 🆕
+
+## Aprocikk Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Pécs · **78** · 🆕
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 
@@ -13,9 +23,9 @@ Haszno Score: **76**/100
 
 ## Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/601460) – Pécs · **78**
+- [Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/601460) – Pécs · **73**
 
 ## Cnc Partner Kft. (1)
 
@@ -34,10 +44,10 @@ Haszno Score: **83**/100
 
 ## Csm Architect Szolgáltató és Tanacsado Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/467497) – Pécs · **76**
-- [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/467493) – Pécs · **76**
+- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/467497) – Pécs · **71**
+- [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/467493) – Pécs · **71**
 
 ## Decathlon (3)
 
@@ -55,15 +65,15 @@ Haszno Score: **76**/100
 
 ## Filmex Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Műszakvezető](https://haszno.com/hu/allasok/kulso/434476) – Pécs · **73**
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/434476) – Pécs · **78**
 
 ## H Penta Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/467444) – Pécs · **73**
+- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/467444) – Pécs · **68**
 
 ## Harman (1)
 
@@ -73,15 +83,15 @@ Haszno Score: **66**/100
 
 ## Harman Becker Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [MES Support Engineer](https://haszno.com/hu/allasok/kulso/358120) – Pécs · **78**
+- [MES Support Engineer](https://haszno.com/hu/allasok/kulso/358120) – Pécs · **73**
 
 ## Harman Professional Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Operátor](https://haszno.com/hu/allasok/kulso/332803) – Pécs · **70**
+- [Operátor](https://haszno.com/hu/allasok/kulso/332803) – Pécs · **75**
 
 ## Hc Linear Kft. (2)
 
@@ -98,16 +108,16 @@ Haszno Score: **65**/100
 
 ## Lpp Hungary Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
-- [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **85**
-- [Eladó Pécs Retail Park új üzlet SINSAY (teljes és részmunkaidő)](https://haszno.com/hu/allasok/kulso/484119) – Pécs · **78**
+- [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **88**
+- [Eladó Pécs Retail Park új üzlet SINSAY (teljes és részmunkaidő)](https://haszno.com/hu/allasok/kulso/484119) – Pécs · **81**
 
 ## Magyar Allamkincstar (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Felülvizsgálati és ellenőrzési referens (Pécs)](https://haszno.com/hu/allasok/kulso/650715) – Pécs · **88**
+- [Felülvizsgálati és ellenőrzési referens (Pécs)](https://haszno.com/hu/allasok/kulso/650715) – Pécs · **85**
 
 ## Mossbau Építőipari Kft. (1)
 
@@ -129,9 +139,9 @@ Haszno Score: **75**/100
 
 ## OTP Bank (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **80**
+- [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **83**
 
 ## Padthaiwokbar Kft. (2)
 

@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-206 open jobs · 92 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+206 open jobs · 92 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – TomTom – Madrid, Community of Madrid, Spain · **75** · 🆕
 - [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Utopia Co-Living – Spain · **78** · 🆕
@@ -17,7 +17,6 @@
 - [Sr. Threat Emulation &amp; Exposure Consultant (Remote, GBR)](https://haszno.com/hu/allasok/kulso/675713) – Crowdstrike – Spain · **77** · 🆕
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Sweetcarolinatravels – Spain · **75** · 🆕
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Sweetcarolinatravels – Spain · **75** · 🆕
-- [Exploration Advisor](https://haszno.com/hu/allasok/kulso/671098) – Sweetcarolinatravels – Spain · **75** · 🆕
 
 ## 1NCE (1)
 
@@ -576,7 +575,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Exploration Advisor](https://haszno.com/hu/allasok/kulso/671098) – Spain · **75** · 🆕
+- [Exploration Advisor](https://haszno.com/hu/allasok/kulso/671098) – Spain · **75**
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Spain · **75** · 🆕
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Spain · **75** · 🆕
 

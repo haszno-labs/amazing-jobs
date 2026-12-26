@@ -12,9 +12,9 @@ Haszno Score: **78**/100
 
 ## E On Kozep Dunantuli Gazhalozati Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **78**
+- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **73**
 
 ## J Star Motion Hungary Kft. (2)
 
@@ -80,16 +80,16 @@ Haszno Score: **84**/100
 
 ## Magyar Allamkincstar (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [MFP pályázati referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475710) – Kaposvár · **81**
-- [Koordinációs referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475701) – Kaposvár · **81**
+- [MFP pályázati referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475710) – Kaposvár · **78**
+- [Koordinációs referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475701) – Kaposvár · **78**
 
 ## Pannon Work Iskolaszövetkezet (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Kaposvár · **85**
+- [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Kaposvár · **80**
 
 ## Szigeti Co Kft. (1)
 

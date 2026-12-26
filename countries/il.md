@@ -1,14 +1,8 @@
 # Israel – Izrael
 
-15 open jobs · 11 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+15 open jobs · 11 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
-
-- [Data Scientist/ Data Engineer](https://haszno.com/hu/allasok/kulso/671074) – LightForce – Israel · **75** · 🆕
-- [Product Solutions Physicist - Technical Marketing](https://haszno.com/hu/allasok/kulso/671081) – Quantum Machines – Israel · **80** · 🆕
-- [Getaway Dream Designer](https://haszno.com/hu/allasok/kulso/671088) – Sweetcarolinatravels – Israel · **75** · 🆕
 
 ## Akamai Technologies (4)
 
@@ -35,7 +29,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Data Scientist/ Data Engineer](https://haszno.com/hu/allasok/kulso/671074) – Israel · **75** · 🆕
+- [Data Scientist/ Data Engineer](https://haszno.com/hu/allasok/kulso/671074) – Israel · **75**
 
 ## Nebius (1)
 
@@ -53,13 +47,13 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Product Solutions Physicist - Technical Marketing](https://haszno.com/hu/allasok/kulso/671081) – Israel · **80** · 🆕
+- [Product Solutions Physicist - Technical Marketing](https://haszno.com/hu/allasok/kulso/671081) – Israel · **80**
 
 ## Sweetcarolinatravels (2)
 
 Haszno Score: **75**/100
 
-- [Getaway Dream Designer](https://haszno.com/hu/allasok/kulso/671088) – Israel · **75** · 🆕
+- [Getaway Dream Designer](https://haszno.com/hu/allasok/kulso/671088) – Israel · **75**
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666474) – Israel · **75**
 
 ## team.blue (1)

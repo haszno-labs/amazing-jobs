@@ -107,9 +107,9 @@ Haszno Score: **84**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
-- [Eladó Veszprém HOUSE (részmunkaidő)](https://haszno.com/hu/allasok/kulso/491035) – Veszprém · **83**
+- [Eladó Veszprém HOUSE (részmunkaidő)](https://haszno.com/hu/allasok/kulso/491035) – Veszprém · **86**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 

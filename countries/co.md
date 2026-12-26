@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-62 open jobs · 45 companies · Haszno Score 71/100 · 🆕 7 new in 24 h
+62 open jobs · 45 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – SnappyCX – Colombia · **70** · 🆕
 - [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – RAB2B – Colombia · **73** · 🆕
@@ -12,7 +12,6 @@
 - [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Mercy Corps – Colombia · **70** · 🆕
 - [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – First Line Software – Colombia · **70** · 🆕
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Abbott – Colombia · **77** · 🆕
-- [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – The Ward Law Group – Colombia · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -274,7 +273,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **75** · 🆕
+- [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **75**
 - [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **75**
 
 ## TripleTen (1)

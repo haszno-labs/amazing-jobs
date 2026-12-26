@@ -1,6 +1,6 @@
 # South Korea – Dél-Korea
 
-24 open jobs · 13 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+26 open jobs · 15 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,11 +46,23 @@ Haszno Score: **81**/100
 - [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – South Korea · remote · **83**
 - [Senior Solutions Architect (South Korea)](https://haszno.com/hu/allasok/kulso/537543) – South Korea · remote · **78**
 
+## Google (1)
+
+Haszno Score: **73**/100
+
+- [Software Engineer, Machine Learning, Edge TPU](https://haszno.com/hu/allasok/kulso/687502) – Seoul, South Korea · **73**
+
 ## Harper (1)
 
 Haszno Score: **58**/100
 
 - [Backend Engineer (Python/LLM), Seoul (3–6 yrs, Equity) at a Salesforce-Backed $5B AI Company](https://haszno.com/hu/allasok/kulso/523517) – South Korea · **58**
+
+## Hyundai AutoEver (1)
+
+Haszno Score: **69**/100
+
+- [\[Tech\] AI Engineer - Physical AI Engineer](https://haszno.com/hu/allasok/kulso/687505) – Seoul, South Korea · **69**
 
 ## Hyundai Motor Company (1)
 

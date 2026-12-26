@@ -1,11 +1,15 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-160 open jobs · 102 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+164 open jobs · 104 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Affidea Group Kft. – Hungary · **73** · 🆕
+- [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Affidea Group Kft. – Hungary · **73** · 🆕
+- [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Affidea Group Kft. – Hungary · **73** · 🆕
+- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sarvari Szent Laszlo Kórház – Sárvár · **78** · 🆕
 - [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Richter Gedeon Nyrt. – Dorog · **85** · 🆕
 - [Terápiás / szociális munkatárs (Dombóvár)](https://haszno.com/hu/allasok/kulso/678571) – Baptista Tevekeny Szeretet Misszio – Dombovar · **75** · 🆕
 - [Aneszteziológiai szakasszisztens](https://haszno.com/hu/allasok/kulso/678572) – Medicare Zrt. – Budapest · **88** · 🆕
@@ -23,6 +27,14 @@ Haszno Score: **68**/100
 Haszno Score: **81**/100
 
 - [CRA Level I Remote](https://haszno.com/hu/allasok/kulso/214210) – Hungary · remote · **81**
+
+## Affidea Group Kft. (3)
+
+Haszno Score: **73**/100
+
+- [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Hungary · **73** · 🆕
+- [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Hungary · **73** · 🆕
+- [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Hungary · **73** · 🆕
 
 ## Alimentiv (1)
 
@@ -176,9 +188,9 @@ Haszno Score: **80**/100
 
 ## Delirest Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **78**
+- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **73**
 
 ## Dia Speed Egeszsegugyi és Szolgáltató Kft. (1)
 
@@ -456,9 +468,9 @@ Haszno Score: **73**/100
 
 ## Molekularis Ujjlenyomat Kutato Központ Nonprofit Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Laboratórium asszisztens](https://haszno.com/hu/allasok/kulso/475834) – Szeged · **78**
+- [Laboratórium asszisztens](https://haszno.com/hu/allasok/kulso/475834) – Szeged · **73**
 
 ## Naturland Magyarország Kft. (1)
 
@@ -557,6 +569,12 @@ Haszno Score: **78**/100
 Haszno Score: **60**/100
 
 - [Orvoslátogató (Medical Representative)](https://haszno.com/hu/allasok/kulso/490344) – Hungary · **60**
+
+## Sarvari Szent Laszlo Kórház (1)
+
+Haszno Score: **78**/100
+
+- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sárvár · **78** · 🆕
 
 ## Semmelweis Egyetem Neurologiai Klinika (1)
 

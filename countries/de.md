@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,411 open jobs · 959 companies · Haszno Score 75/100 · 🆕 121 new in 24 h
+2,411 open jobs · 959 companies · Haszno Score 75/100 · 🆕 116 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (121)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (116)
 
 - [Visitor Experience &amp; Tour Manager (m/w/d) - Fokus KI &amp;…](https://haszno.com/hu/allasok/kulso/686456) – STACKIT – Germania · **74** · 🆕
 - [Pomocný stavebný robotník v prefe Xanten - celoročná práca](https://haszno.com/hu/allasok/kulso/685268) – SilBi COMPANY s.r.o. – Nemecko · **82** · 🆕
@@ -46,7 +46,7 @@
 - [Recruiter (m/w/d)](https://haszno.com/hu/allasok/kulso/679778) – MY Humancapital GmbH – Munich · **88** · 🆕
 - [IT System Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/679777) – MY Humancapital GmbH – Augsburg · **88** · 🆕
 - [Projektleiter Elektrotechnik (m/w/d)](https://haszno.com/hu/allasok/kulso/679776) – MY Humancapital GmbH – Munich · **86** · 🆕
-- … 81 more, marked 🆕 in the company list (all parts)
+- … 76 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -953,7 +953,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **70**/100
 
-- [Growth Account Executive (m/f/d)](https://haszno.com/hu/allasok/kulso/671111) – Germany · **70** · 🆕
+- [Growth Account Executive (m/f/d)](https://haszno.com/hu/allasok/kulso/671111) – Germany · **70**
 
 ## Bowatt (1)
 
@@ -1628,7 +1628,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **73**/100
 
-- [Kodierfachkraft (m/w/d) als Consultant für den Softwarebereich Medizincontrollin](https://haszno.com/hu/allasok/kulso/671079) – Germany · **73** · 🆕
+- [Kodierfachkraft (m/w/d) als Consultant für den Softwarebereich Medizincontrollin](https://haszno.com/hu/allasok/kulso/671079) – Germany · **73**
 
 ## Deep Media Technologies (2)
 
@@ -2364,7 +2364,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Senior Decision Scientist - Pricing (m/f/x)](https://haszno.com/hu/allasok/kulso/671073) – Germany · **77** · 🆕
+- [Senior Decision Scientist - Pricing (m/f/x)](https://haszno.com/hu/allasok/kulso/671073) – Germany · **77**
 - [Business Development Intern to the Senior Growth Leadership (m/w/d)](https://haszno.com/hu/allasok/kulso/630999) – Munich · **82**
 - [Intern – CTO Office (m/f/x)](https://haszno.com/hu/allasok/kulso/630998) – Munich · **82**
 - [(Senior) Business Development Manager (m/f/x)](https://haszno.com/hu/allasok/kulso/533648) – Munich · **77**
@@ -4870,9 +4870,9 @@ Haszno Score: **68**/100
 
 ## Parity Technologies (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Senior People Operations Manager (1 Year Maternity Cover)](https://haszno.com/hu/allasok/kulso/405798) – Germany · remote · **68**
+- [Senior People Operations Manager (1 Year Maternity Cover)](https://haszno.com/hu/allasok/kulso/405798) – Germany · remote · **65**
 
 ## Parloa (1)
 
@@ -5936,7 +5936,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/671094) – Germany · **70** · 🆕
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/671094) – Germany · **70**
 
 ## SoSafe (7)
 
@@ -7081,7 +7081,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Account Executive DACH](https://haszno.com/hu/allasok/kulso/671056) – Germany · **77** · 🆕
+- [Account Executive DACH](https://haszno.com/hu/allasok/kulso/671056) – Germany · **77**
 
 ## wppmedia (8)
 

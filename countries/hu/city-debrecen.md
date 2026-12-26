@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-109 open jobs · 71 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+109 open jobs · 71 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,9 +35,9 @@ Haszno Score: **75**/100
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **73**
+- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **68**
 
 ## Bds Sport Hu Kft. (1)
 
@@ -117,16 +117,16 @@ Haszno Score: **77**/100
 
 ## Debreceni Vizmu Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Mélyépítési előadó](https://haszno.com/hu/allasok/kulso/589128) – Debrecen · **78**
-- [Belső ellenőrzési és folyamatmenedzsment koordinátor](https://haszno.com/hu/allasok/kulso/467406) – Debrecen · **81**
+- [Belső ellenőrzési és folyamatmenedzsment koordinátor](https://haszno.com/hu/allasok/kulso/467406) – Debrecen · **76**
 
 ## Delirest Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **78**
+- [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **73**
 
 ## Derek Bt. (1)
 
@@ -228,9 +228,9 @@ Haszno Score: **73**/100
 
 ## Hun Ren Magyar Kutatasi Halozat (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Director General of the Institute for Nuclear Research (ATOMKI)](https://haszno.com/hu/allasok/kulso/601373) – Debrecen · **73**
+- [Director General of the Institute for Nuclear Research (ATOMKI)](https://haszno.com/hu/allasok/kulso/601373) – Debrecen · **68**
 
 ## Interspar (1)
 
@@ -266,15 +266,15 @@ Haszno Score: **83**/100
 
 ## Magyar Allamkincstar (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [RFP közbeszerzés ellenőrzési referens (Debrecen)](https://haszno.com/hu/allasok/kulso/641794) – Debrecen · **88**
+- [RFP közbeszerzés ellenőrzési referens (Debrecen)](https://haszno.com/hu/allasok/kulso/641794) – Debrecen · **85**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641792) – Debrecen · **81**
+- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641792) – Debrecen · **84**
 
 ## Mbh Bank Nyrt. (1)
 
@@ -324,9 +324,9 @@ Haszno Score: **85**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **80**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **75**
 
 ## Ni Hungary Kft. (1)
 
@@ -354,9 +354,9 @@ Haszno Score: **86**/100
 
 ## Pharma Print Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Nyomógép mester](https://haszno.com/hu/allasok/kulso/601363) – Debrecen · **78**
+- [Nyomógép mester](https://haszno.com/hu/allasok/kulso/601363) – Debrecen · **73**
 
 ## Pipelife Hungaria Kft. (1)
 
@@ -404,9 +404,9 @@ Haszno Score: **78**/100
 
 ## Shoprenter Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/392314) – Debrecen · **75**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/392314) – Debrecen · **70**
 
 ## Smoking Acc International Kft. (1)
 
@@ -429,10 +429,10 @@ Haszno Score: **76**/100
 
 ## Szmore Burger Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Debrecen · **81**
-- [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Debrecen · **81**
+- [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Debrecen · **76**
+- [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Debrecen · **76**
 
 ## Trans Sped Kft. (1)
 

@@ -1,12 +1,8 @@
 # Türkiye – Törökország
 
-13 open jobs · 9 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+13 open jobs · 9 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Accounts Payable Process Analyst](https://haszno.com/hu/allasok/kulso/671106) – GE Vernova – Turkey · **77** · 🆕
 
 ## Bentego (1)
 
@@ -37,7 +33,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **77**/100
 
-- [Accounts Payable Process Analyst](https://haszno.com/hu/allasok/kulso/671106) – Turkey · **77** · 🆕
+- [Accounts Payable Process Analyst](https://haszno.com/hu/allasok/kulso/671106) – Turkey · **77**
 
 ## Kake (1)
 

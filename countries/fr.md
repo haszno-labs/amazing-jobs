@@ -903,9 +903,9 @@ Haszno Score: **68**/100
 
 ## Pigment (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Talent Acquisition Manager GTM](https://haszno.com/hu/allasok/kulso/405796) – France · remote · **76**
+- [Talent Acquisition Manager GTM](https://haszno.com/hu/allasok/kulso/405796) – France · remote · **73**
 
 ## Q-Tech (1)
 

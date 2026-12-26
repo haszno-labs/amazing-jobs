@@ -1,16 +1,15 @@
 # Ireland – Írország
 
-50 open jobs · 37 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+50 open jobs · 37 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/679992) – Blackline Systems Inc – Ireland · **78** · 🆕
 - [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Tines – Ireland · remote · **76** · 🆕
 - [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – ClickUp – Ireland · remote · **82** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Action1 – Ireland · **78** · 🆕
-- [Trust &amp; Safety Policy - User Rights Policy Senior Specialist (IE)](https://haszno.com/hu/allasok/kulso/674886) – Reddit – Ireland · remote · **82** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -183,7 +182,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **82**/100
 
-- [Trust &amp; Safety Policy - User Rights Policy Senior Specialist (IE)](https://haszno.com/hu/allasok/kulso/674886) – Ireland · remote · **82** · 🆕
+- [Trust &amp; Safety Policy - User Rights Policy Senior Specialist (IE)](https://haszno.com/hu/allasok/kulso/674886) – Ireland · remote · **82**
 
 ## Rise Technical Recruitment Limited (1)
 

@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-136 open jobs · 88 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+136 open jobs · 88 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Senior Manager, Workday Integrations (Global Delivery Center)](https://haszno.com/hu/allasok/kulso/684483) – Cognizant – Philippines · **77** · 🆕
 - [Talent Attraction Specialist - APAC](https://haszno.com/hu/allasok/kulso/684499) – WilsonHCG EMEA Ltd – Philippines · **85** · 🆕
@@ -20,7 +20,6 @@
 - [Accounts Receivable Specialist (Remote;full-time)](https://haszno.com/hu/allasok/kulso/675714) – Quality Home Care\: Michigan Private Duty Aides – Philippines · **70** · 🆕
 - [Salesforce Practice Lead](https://haszno.com/hu/allasok/kulso/670966) – ESC Corporation – Philippines · **73** · 🆕
 - [Senior Manager, Revenue Operations Systems](https://haszno.com/hu/allasok/kulso/675130) – Karbon – Philippines · remote · **69** · 🆕
-- [Salesforce Data 360 &amp; Marketing Cloud Architect](https://haszno.com/hu/allasok/kulso/671099) – ESC Corporation – Philippines · **73** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -156,7 +155,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Salesforce Data 360 &amp; Marketing Cloud Architect](https://haszno.com/hu/allasok/kulso/671099) – Philippines · **73** · 🆕
+- [Salesforce Data 360 &amp; Marketing Cloud Architect](https://haszno.com/hu/allasok/kulso/671099) – Philippines · **73**
 - [Salesforce Practice Lead](https://haszno.com/hu/allasok/kulso/670966) – Philippines · **73** · 🆕
 
 ## Evernest (3)

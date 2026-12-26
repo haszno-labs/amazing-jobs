@@ -1,26 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,406 open jobs · 1,262 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
+3,403 open jobs · 1,261 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Tulip Interfaces (2)
-
-Haszno Score: **81**/100
-
-- [Customer Success Manager, General Manufacturing](https://haszno.com/hu/allasok/kulso/433338) – remote · **85**
-- [Senior Customer Success Manager, Life Sciences](https://haszno.com/hu/allasok/kulso/2463) – remote · **76**
-
-## Turing (2)
-
-Haszno Score: **73**/100
-
-- [Context Elicitation &amp; Conversation Evaluation Specialists - Latam, Southeastern](https://haszno.com/hu/allasok/kulso/504988) – remote · **74**
-- [Senior Software Engineer – LLM Evaluation (US/Canada/WEU based)](https://haszno.com/hu/allasok/kulso/286920) – remote · **71**
 
 ## Twtspain (5)
 
@@ -349,7 +335,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Live Ops Manager (Mobile Gaming)](https://haszno.com/hu/allasok/kulso/671169) – remote · **76** · 🆕
+- [Live Ops Manager (Mobile Gaming)](https://haszno.com/hu/allasok/kulso/671169) – remote · **76**
 
 ## vHive (1)
 

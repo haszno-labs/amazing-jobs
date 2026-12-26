@@ -1,11 +1,12 @@
 # Education – Oktatás · Hungary – Magyarország
 
-83 open jobs · 65 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+84 open jobs · 66 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szegedi Nemzetkozi Altalanos Iskola – Szeged · **78** · 🆕
 - [Tanfolyam és vizsgaszervező](https://haszno.com/hu/allasok/kulso/678530) – Beck And Partners Kft. – Hungary · **77** · 🆕
 - [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Brit Magyar Oktatasert Alapítvány – Budapest · **83** · 🆕
 - [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabanyai Szakkepzesi Centrum – Tatabánya · **78** · 🆕
@@ -45,9 +46,9 @@ Haszno Score: **82**/100
 
 ## Bone Teaching Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Angol oktató](https://haszno.com/hu/allasok/kulso/366662) – Gyula · **75**
+- [Angol oktató](https://haszno.com/hu/allasok/kulso/366662) – Gyula · **70**
 
 ## Bps Tanulok Egyesulete (2)
 
@@ -168,11 +169,11 @@ Haszno Score: **71**/100
 
 ## Furge Diak Iskolaszövetkezet (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Tesztlabor gyakornok](https://haszno.com/hu/allasok/kulso/650838) – Bicske · **85**
 - [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **78**
-- [Képzésszervezési gyakornok](https://haszno.com/hu/allasok/kulso/467437) – Budapest · **78**
+- [Képzésszervezési gyakornok](https://haszno.com/hu/allasok/kulso/467437) – Budapest · **73**
 
 ## Gyori Szakkepzesi Centrum (1)
 
@@ -369,6 +370,12 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Óvodapedagógus / Óvodaigazgató helyettes](https://haszno.com/hu/allasok/kulso/644087) – Rózsafa · **73**
+
+## Szegedi Nemzetkozi Altalanos Iskola (1)
+
+Haszno Score: **78**/100
+
+- [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szeged · **78** · 🆕
 
 ## Székesfehérvári Tankerületi Központ (1)
 

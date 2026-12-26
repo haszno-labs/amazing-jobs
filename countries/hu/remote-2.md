@@ -1,37 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,634 open jobs · 1,299 companies · Haszno Score 73/100 · 🆕 46 new in 24 h
+3,629 open jobs · 1,298 companies · Haszno Score 73/100 · 🆕 40 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Synthesia (2)
-
-Haszno Score: **67**/100
-
-- [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/653400) – Europe · remote · **67**
-- [Engineering Director](https://haszno.com/hu/allasok/kulso/631905) – Europe · remote · **67**
-
-## Synthlane Technologies Private Limited (1)
-
-Haszno Score: **83**/100
-
-- [Agentic AI Lead (Architect)](https://haszno.com/hu/allasok/kulso/411933) – remote · **83**
-
-## Systemic Justice (1)
-
-Haszno Score: **73**/100
-
-- [HR Operations Consultant](https://haszno.com/hu/allasok/kulso/531873) – remote · **73**
-
-## Tabby (1)
-
-Haszno Score: **73**/100
-
-- [Senior DevOps Engineer II](https://haszno.com/hu/allasok/kulso/77408) – remote · **73**
 
 ## Tailscale (1)
 
@@ -556,7 +531,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/672523) – remote · **80** · 🆕
+- [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/672523) – remote · **80**
 - [Marketing Team Lead (B2G &amp; B2B Enterprise)](https://haszno.com/hu/allasok/kulso/305342) – remote · **71**
 - [VP of R&amp;D](https://haszno.com/hu/allasok/kulso/228316) – remote · **73**
 
@@ -1005,7 +980,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Live Ops Manager (Mobile Gaming)](https://haszno.com/hu/allasok/kulso/671169) – remote · **76** · 🆕
+- [Live Ops Manager (Mobile Gaming)](https://haszno.com/hu/allasok/kulso/671169) – remote · **76**
 
 ## vHive (1)
 

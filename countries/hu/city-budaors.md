@@ -1,8 +1,13 @@
 # Budaörs · Hungary – Magyarország
 
-51 open jobs · 30 companies · Haszno Score 79/100
+53 open jobs · 30 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Pizza Hut Budaörs Auchan – pörgős csapat, rugalmas beosztás! - Diákmunka](https://haszno.com/hu/allasok/kulso/687518) – Mads Marton Aron Iskolaszövetkezet – Budaörs · **85** · 🆕
+- [Vállalkozási műszaki előkészítő](https://haszno.com/hu/allasok/kulso/687538) – Melon Hr Technology Kft. – Budaörs · **88** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -30,11 +35,11 @@ Haszno Score: **78**/100
 
 ## Credit Management Solution Uzletviteli Tanacsado és Szolgáltató Kft. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Product manager](https://haszno.com/hu/allasok/kulso/467457) – Budaörs · **76**
-- [Full stack fejlesztő](https://haszno.com/hu/allasok/kulso/467390) – Budaörs · **76**
-- [Business analyst](https://haszno.com/hu/allasok/kulso/467388) – Budaörs · **76**
+- [Product manager](https://haszno.com/hu/allasok/kulso/467457) – Budaörs · **71**
+- [Full stack fejlesztő](https://haszno.com/hu/allasok/kulso/467390) – Budaörs · **71**
+- [Business analyst](https://haszno.com/hu/allasok/kulso/467388) – Budaörs · **71**
 
 ## Envirotis Holding Zrt. (1)
 
@@ -91,10 +96,11 @@ Haszno Score: **75**/100
 
 - [Junior munkaügyi és bérügyi munkatárs](https://haszno.com/hu/allasok/kulso/375332) – Budaörs · **75**
 
-## Mads Marton Aron Iskolaszövetkezet (1)
+## Mads Marton Aron Iskolaszövetkezet (2)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
+- [Pizza Hut Budaörs Auchan – pörgős csapat, rugalmas beosztás! - Diákmunka](https://haszno.com/hu/allasok/kulso/687518) – Budaörs · **85** · 🆕
 - [Indítsd a napod kávéval – dolgozz baristaként a budaörsi Starbucks-ban! - Diákmunka](https://haszno.com/hu/allasok/kulso/516024) – Budaörs · **78**
 
 ## Magnaindustrial Építő és Szereloipari Kft. (2)
@@ -110,10 +116,11 @@ Haszno Score: **86**/100
 
 - [Szenior analitikus](https://haszno.com/hu/allasok/kulso/459101) – Budaörs · **86**
 
-## Melon Hr Technology Kft. (2)
+## Melon Hr Technology Kft. (3)
 
 Haszno Score: **88**/100
 
+- [Vállalkozási műszaki előkészítő](https://haszno.com/hu/allasok/kulso/687538) – Budaörs · **88** · 🆕
 - [Minőségbiztosító gyógyszerész](https://haszno.com/hu/allasok/kulso/660594) – Budaörs · **88**
 - [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **88**
 
@@ -200,7 +207,7 @@ Haszno Score: **91**/100
 
 ## Veolia Energia Magyarország Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **78**
+- [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **83**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **81**

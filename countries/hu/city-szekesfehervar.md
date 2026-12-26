@@ -12,9 +12,9 @@
 
 ## A Credit Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – Székesfehérvár · **81**
+- [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – Székesfehérvár · **76**
 
 ## Adecco Kft. (2)
 
@@ -181,9 +181,9 @@ Haszno Score: **83**/100
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **85**
+- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **88**
 
 ## Mbh Bank Nyrt. (1)
 

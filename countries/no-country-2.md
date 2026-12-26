@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-3,453 open jobs · 1,828 companies · Haszno Score 71/100 · 🆕 112 new in 24 h
+3,454 open jobs · 1,829 companies · Haszno Score 71/100 · 🆕 107 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -123,13 +123,13 @@ Haszno Score: **63**/100
 
 ## SEIDOR (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Developer](https://haszno.com/hu/allasok/kulso/521346) – France · **72**
 - [DevOps Expert](https://haszno.com/hu/allasok/kulso/521334) – France · **72**
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/521330) – France · **72**
 - [Application Support Analyst – EU Agency - Remote](https://haszno.com/hu/allasok/kulso/517174) – Belgium · **70**
-- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/517098) – France · **72**
+- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/517098) – France · **70**
 
 ## Seismic (1)
 
@@ -492,9 +492,9 @@ Haszno Score: **73**/100
 
 ## Sodexo Canada Ltd (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Reclutador Freelance – Perfiles HVAC y Electricistas.](https://haszno.com/hu/allasok/kulso/521381) – Peru · **78**
+- [Reclutador Freelance – Perfiles HVAC y Electricistas.](https://haszno.com/hu/allasok/kulso/521381) – Peru · **76**
 - [Freelance de Reclutamiento y selección / Exp en perfiles operativos para arranqu](https://haszno.com/hu/allasok/kulso/517220) – Peru · **76**
 - [Senior IT Program Manager (70309725)](https://haszno.com/hu/allasok/kulso/492363) – Canada · **76**
 
@@ -656,10 +656,10 @@ Haszno Score: **77**/100
 
 ## Spiralyze (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/521380) – Lebanon · **68**
-- [Project Manager](https://haszno.com/hu/allasok/kulso/521373) – Morocco · **68**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/521380) – Lebanon · **66**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/521373) – Morocco · **66**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/509170) – Malaysia · **66**
 
 ## Sport Alliance GmbH (1)
@@ -715,9 +715,9 @@ Haszno Score: **70**/100
 
 ## SprintRay (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Account Specialist - Midwest Plains (Chicago)](https://haszno.com/hu/allasok/kulso/517096) – United States · **68**
+- [Account Specialist - Midwest Plains (Chicago)](https://haszno.com/hu/allasok/kulso/517096) – United States · **66**
 - [Account Specialist - Mid-Atlantic (Washington, D.C.)](https://haszno.com/hu/allasok/kulso/513281) – United States · **66**
 
 ## Sprites (1)
@@ -820,9 +820,9 @@ Haszno Score: **60**/100
 
 ## Stellus Rx (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Population Health Pharmacist - Spanish Speaking](https://haszno.com/hu/allasok/kulso/517101) – United States · **68**
+- [Population Health Pharmacist - Spanish Speaking](https://haszno.com/hu/allasok/kulso/517101) – United States · **66**
 - [Population Health Pharmacy Technician I - Spanish Speaking](https://haszno.com/hu/allasok/kulso/513231) – United States · **66**
 
 ## Stephan Schmidt Gruppe (1)
@@ -833,13 +833,13 @@ Haszno Score: **62**/100
 
 ## Sterlington, PLLC (6)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521392) – Brazil · **70**
-- [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521391) – Mexico · **70**
-- [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521385) – Germany · **70**
-- [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521384) – Philippines · **70**
-- [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521382) – United Kingdom · **70**
+- [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521392) – Brazil · **68**
+- [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521391) – Mexico · **68**
+- [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521385) – Germany · **68**
+- [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521384) – Philippines · **68**
+- [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521382) – United Kingdom · **68**
 - [Legal Recruiter](https://haszno.com/hu/allasok/kulso/517129) – United States · **68**
 
 ## Steward Web Development (1)
@@ -981,7 +981,7 @@ Haszno Score: **75**/100
 - [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675719) – Panama · **75** · 🆕
 - [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675662) – Costa Rica · **75** · 🆕
 - [Remote Destination Specialist](https://haszno.com/hu/allasok/kulso/675627) – Barbados · **75** · 🆕
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/671072) – Saint Lucia · **75** · 🆕
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/671072) – Saint Lucia · **75**
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671036) – Honduras · **75** · 🆕
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/670980) – Honduras · **75** · 🆕
 - [Getaway Dream Designer](https://haszno.com/hu/allasok/kulso/666434) – Costa Rica · **75**
@@ -1059,7 +1059,7 @@ Haszno Score: **84**/100
 - [Early Phase External Site Feasibility Lead](https://haszno.com/hu/allasok/kulso/626847) – Canada, United States · **88**
 - [Clinical Operations Manager](https://haszno.com/hu/allasok/kulso/517252) – Australia · **81**
 - [Central Monitor II- FSP](https://haszno.com/hu/allasok/kulso/517222) – Australia · **81**
-- [Ervaren CRA Nederland (FSP-model)](https://haszno.com/hu/allasok/kulso/517092) – Netherlands · **83**
+- [Ervaren CRA Nederland (FSP-model)](https://haszno.com/hu/allasok/kulso/517092) – Netherlands · **81**
 - [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/513279) – India · **81**
 - [Sponsor Dedicated CRA II - Home Based ITA](https://haszno.com/hu/allasok/kulso/513238) – Italy · **81**
 - [Site Contracts Lead, FSP APAC](https://haszno.com/hu/allasok/kulso/513182) – China, Malaysia · **81**
@@ -1299,9 +1299,9 @@ Haszno Score: **71**/100
 
 ## TeleMate Health Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Weekend Qualified Healthcare Professional (QHP)](https://haszno.com/hu/allasok/kulso/517084) – United States · **73**
+- [Weekend Qualified Healthcare Professional (QHP)](https://haszno.com/hu/allasok/kulso/517084) – United States · **71**
 
 ## Teleperformance (1)
 
@@ -1438,10 +1438,10 @@ Haszno Score: **71**/100
 
 ## Tether Operations Limited (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Head of Systems Integrators &amp; Technical Alliances](https://haszno.com/hu/allasok/kulso/517190) – Switzerland · **81**
-- [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/517089) – Portugal · **83**
+- [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/517089) – Portugal · **81**
 - [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/513176) – United Kingdom · **81**
 
 ## Texas Health Resources (1)
@@ -2238,9 +2238,9 @@ Haszno Score: **72**/100
 
 ## Vessel Advisors (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Full-Time Fractional Controller (Construction Industries Experience Required)](https://haszno.com/hu/allasok/kulso/517088) – United States · **68**
+- [Full-Time Fractional Controller (Construction Industries Experience Required)](https://haszno.com/hu/allasok/kulso/517088) – United States · **66**
 - [Fractional Controller (Manufacturing and Mexico Maquiladora Experience)](https://haszno.com/hu/allasok/kulso/513252) – United States · **66**
 
 ## Vestiairecollective (1)
@@ -2579,14 +2579,14 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Committee Support Specialist, Affiliations Committee (Contract)](https://haszno.com/hu/allasok/kulso/671062) – Brazil, Canada, Colombia, France, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerland, United Kingdom, United States · **73** · 🆕
+- [Committee Support Specialist, Affiliations Committee (Contract)](https://haszno.com/hu/allasok/kulso/671062) – Brazil, Canada, Colombia, France, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerland, United Kingdom, United States · **73**
 - [Program Manager, Affiliate Ecosystem Support (Contract)](https://haszno.com/hu/allasok/kulso/666513) – Brazil, Canada, Colombia, France, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, Morocco, Netherlands, Poland, Singapore, South Africa, Spain, Switzerland, United Kingdom, United States · **73**
 
 ## William Carey International University (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Executive Assistant to the Chief Advancement Officer](https://haszno.com/hu/allasok/kulso/517102) – United States · **65**
+- [Executive Assistant to the Chief Advancement Officer](https://haszno.com/hu/allasok/kulso/517102) – United States · **63**
 
 ## WilsonHCG EMEA Ltd (3)
 
@@ -2617,7 +2617,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Assistant Manager - FNA](https://haszno.com/hu/allasok/kulso/671064) – Costa Rica · **75** · 🆕
+- [Assistant Manager - FNA](https://haszno.com/hu/allasok/kulso/671064) – Costa Rica · **75**
 
 ## Wolters Kluwer (1)
 
@@ -2639,9 +2639,9 @@ Haszno Score: **65**/100
 
 ## Workiva (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Lead Technical Program Manager](https://haszno.com/hu/allasok/kulso/521397) – United States · **72**
+- [Lead Technical Program Manager](https://haszno.com/hu/allasok/kulso/521397) – United States · **70**
 - [Director of Product Design](https://haszno.com/hu/allasok/kulso/509099) – United States · **70**
 
 ## Workleap (2)

@@ -1,11 +1,12 @@
 # India
 
-270 open jobs · 187 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
+271 open jobs · 188 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
+- [Python AI Developer](https://haszno.com/hu/allasok/kulso/687508) – HackerKernel – Bhopal, Madhya Pradesh, India · **71** · 🆕
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/685806) – Nextpower – Hyderabad, Telangana, India · **76** · 🆕
 - [Senior Statistical Programmer FSP](https://haszno.com/hu/allasok/kulso/684432) – Cytel – India · **70** · 🆕
 - [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/684451) – NextGen Healthcare – India · **73** · 🆕
@@ -35,8 +36,6 @@
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/671012) – intellect – India · **78** · 🆕
 - [Sales Specialist](https://haszno.com/hu/allasok/kulso/671016) – Signify – India · **70** · 🆕
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/671022) – Momentum Financial Services Group – India · **70** · 🆕
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/671057) – Matrix Global – India · **77** · 🆕
-- [Regulatory Affairs Consultant, Biologics- CMC Post Approval Variations](https://haszno.com/hu/allasok/kulso/671093) – Parexel – India · **80** · 🆕
 
 ## 30 Sundays (1)
 
@@ -520,6 +519,12 @@ Haszno Score: **68**/100
 
 - [SAP FICO Lead](https://haszno.com/hu/allasok/kulso/481266) – India · **68**
 
+## HackerKernel (1)
+
+Haszno Score: **71**/100
+
+- [Python AI Developer](https://haszno.com/hu/allasok/kulso/687508) – Bhopal, Madhya Pradesh, India · **71** · 🆕
+
 ## Harris (1)
 
 Haszno Score: **72**/100
@@ -683,7 +688,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/671057) – India · **77** · 🆕
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/671057) – India · **77**
 
 ## Med-Metrix (1)
 
@@ -844,7 +849,7 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [RPA-CoPilot Automation Developer and Support Engineer](https://haszno.com/hu/allasok/kulso/680049) – India · **80** · 🆕
-- [Regulatory Affairs Consultant, Biologics- CMC Post Approval Variations](https://haszno.com/hu/allasok/kulso/671093) – India · **80** · 🆕
+- [Regulatory Affairs Consultant, Biologics- CMC Post Approval Variations](https://haszno.com/hu/allasok/kulso/671093) – India · **80**
 - [Manager, Applications Support](https://haszno.com/hu/allasok/kulso/609572) – India · **80**
 
 ## PATH (1)

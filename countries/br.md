@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-289 open jobs · 182 companies · Haszno Score 72/100 · 🆕 33 new in 24 h
+289 open jobs · 182 companies · Haszno Score 72/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/684413) – Hand Talk – Brazil · **73** · 🆕
 - [Analista de Crédito I- Foco em Políticas de Crédito](https://haszno.com/hu/allasok/kulso/684414) – Central Ailos – Brazil · **70** · 🆕
@@ -34,11 +34,6 @@
 - [Regional Alliance Director - LATAM](https://haszno.com/hu/allasok/kulso/670961) – CloudPay – Brazil, Costa Rica · **77** · 🆕
 - [Analista Sênior de Governança de Identidades](https://haszno.com/hu/allasok/kulso/670970) – ALGAR – Brazil · **73** · 🆕
 - [Senior Java Developer (Spring Boot)](https://haszno.com/hu/allasok/kulso/671005) – Ben Fatto – Brazil · **70** · 🆕
-- [Desenvolvedor Fullstack](https://haszno.com/hu/allasok/kulso/671065) – Addvisor – Brazil · **73** · 🆕
-- [Engenheiro(a) de Software Sênior – Back-end Python + IA (MCP)](https://haszno.com/hu/allasok/kulso/671075) – Lyncas – Brazil · **70** · 🆕
-- [Analista Jurídico Mediação / Administrativo - SEM OAB](https://haszno.com/hu/allasok/kulso/671104) – LBCA - Lee, Brock, Camargo Advogados – Brazil · **73** · 🆕
-- [3836\: SAP SD Sênior](https://haszno.com/hu/allasok/kulso/671113) – mazzatech – Brazil · **75** · 🆕
-- [MJV Bootcamp \| AI Builders](https://haszno.com/hu/allasok/kulso/671132) – MJV INNOVATION – Brazil · **73** · 🆕
 
 ## 3Y Health (1)
 
@@ -57,7 +52,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Desenvolvedor Fullstack](https://haszno.com/hu/allasok/kulso/671065) – Brazil · **73** · 🆕
+- [Desenvolvedor Fullstack](https://haszno.com/hu/allasok/kulso/671065) – Brazil · **73**
 - [Consultor SAP Solution Manager](https://haszno.com/hu/allasok/kulso/631189) – Brazil · **73**
 
 ## Adobe (1)
@@ -758,7 +753,7 @@ Haszno Score: **89**/100
 
 Haszno Score: **71**/100
 
-- [Analista Jurídico Mediação / Administrativo - SEM OAB](https://haszno.com/hu/allasok/kulso/671104) – Brazil · **73** · 🆕
+- [Analista Jurídico Mediação / Administrativo - SEM OAB](https://haszno.com/hu/allasok/kulso/671104) – Brazil · **73**
 - [Advogado(a) de Controladoria Jurídica e Indicadores](https://haszno.com/hu/allasok/kulso/533836) – Brazil · **68**
 
 ## Leaf Consulting (1)
@@ -791,7 +786,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Engenheiro(a) de Software Sênior – Back-end Python + IA (MCP)](https://haszno.com/hu/allasok/kulso/671075) – Brazil · **70** · 🆕
+- [Engenheiro(a) de Software Sênior – Back-end Python + IA (MCP)](https://haszno.com/hu/allasok/kulso/671075) – Brazil · **70**
 
 ## M3 USA (1)
 
@@ -809,7 +804,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [3836\: SAP SD Sênior](https://haszno.com/hu/allasok/kulso/671113) – Brazil · **75** · 🆕
+- [3836\: SAP SD Sênior](https://haszno.com/hu/allasok/kulso/671113) – Brazil · **75**
 - [3831\: Analista Funcional pleno](https://haszno.com/hu/allasok/kulso/662028) – Brazil · **75**
 
 ## MedSênior Brasil (1)
@@ -835,7 +830,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **71**/100
 
-- [MJV Bootcamp \| AI Builders](https://haszno.com/hu/allasok/kulso/671132) – Brazil · **73** · 🆕
+- [MJV Bootcamp \| AI Builders](https://haszno.com/hu/allasok/kulso/671132) – Brazil · **73**
 - [Gerente de Projetos Sênior](https://haszno.com/hu/allasok/kulso/538022) – Brazil · **68**
 
 ## Montreal \| Tecnologia e Inovação (2)

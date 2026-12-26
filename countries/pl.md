@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-601 open jobs · 84 companies · Haszno Score 74/100 · 🆕 17 new in 24 h
+601 open jobs · 84 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Analityczka kredytowa/Analityk kredytowy (Departament…](https://haszno.com/hu/allasok/kulso/686451) – PKO Bank Polski – Polonia · **84** · 🆕
 - [Machine Learning Engineer – Computer Vision](https://haszno.com/hu/allasok/kulso/686453) – Remote Labs SRL – Polonia · remote · **82** · 🆕
@@ -20,9 +20,6 @@
 - [Pricing &amp; Monetisation Strategy Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/675701) – Booksy – Poland · **73** · 🆕
 - [Customer Service Representative with German and English](https://haszno.com/hu/allasok/kulso/670962) – WNS Global Services – Poland · **75** · 🆕
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Poland)](https://haszno.com/hu/allasok/kulso/671003) – Flosum – Poland · **77** · 🆕
-- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/671097) – Össur – Poland · **75** · 🆕
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/674881) – Nearform – Poland · remote · **80** · 🆕
-- [Senior Products Portfolio &amp; Program Lead - T&amp;W](https://haszno.com/hu/allasok/kulso/674882) – Lingaro – Poland · remote · **80** · 🆕
 
 ## Akamai Technologies (20)
 
@@ -411,7 +408,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Senior Products Portfolio &amp; Program Lead - T&amp;W](https://haszno.com/hu/allasok/kulso/674882) – Poland · remote · **80** · 🆕
+- [Senior Products Portfolio &amp; Program Lead - T&amp;W](https://haszno.com/hu/allasok/kulso/674882) – Poland · remote · **80**
 - [Data Engineering Tech Lead - freelance](https://haszno.com/hu/allasok/kulso/591147) – Poland · remote · **80**
 - [Azure Data Architect - freelance](https://haszno.com/hu/allasok/kulso/455568) – Poland · remote · **73**
 - [Fullstack Java Developer](https://haszno.com/hu/allasok/kulso/410103) – Poland · remote · **75**
@@ -716,7 +713,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **80**/100
 
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/674881) – Poland · remote · **80** · 🆕
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/674881) – Poland · remote · **80**
 
 ## OpenAI (1)
 
@@ -765,7 +762,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/671097) – Poland · **75** · 🆕
+- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/671097) – Poland · **75**
 
 ## Parexel (2)
 
