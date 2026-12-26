@@ -1,10 +1,25 @@
 # Czechia – Csehország
 
-7,616 open jobs · 4,443 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
+7,621 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## IDEAL UK, družstvo (4)
+
+Haszno Score: **49**/100
+
+- [úklidové a pomocné práce](https://haszno.com/hu/allasok/kulso/615306) – Czechia · **49**
+- [úklidové pomocnice](https://haszno.com/hu/allasok/kulso/562711) – Czechia · **49**
+- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/562079) – Czechia · **49**
+- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/560499) – Czechia · **49**
+
+## IDIGO s.r.o. (1)
+
+Haszno Score: **61**/100
+
+- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563352) – Praha · **61**
 
 ## IDOP + MIDOM s.r.o. (1)
 
@@ -10366,22 +10381,3 @@ Haszno Score: **72**/100
 
 - [Řidič/ka nákladních automobilů sk. "C"](https://haszno.com/hu/allasok/kulso/564700) – Tišnov · **71**
 - [Skladník / skladnice](https://haszno.com/hu/allasok/kulso/560370) – Tišnov · **73**
-
-## Raurica-Dent zubní keramika, s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Pomocný technik v zubní laboratoři ( m/ž )](https://haszno.com/hu/allasok/kulso/561370) – Jihlava · **65**
-
-## RAVEN a. s. (2)
-
-Haszno Score: **68**/100
-
-- [Koordinátor oddelenia predaja, nákupu a logistiky (m/ž) - ČR](https://haszno.com/hu/allasok/kulso/634372) – Czechia · **68**
-- [Výkonný manažér pre rôzne oblasti riadenia - ČR (m/ž)](https://haszno.com/hu/allasok/kulso/634371) – Czechia · **68**
-
-## Raylyst Solar s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [Sytem IT Admin (Junior / Medior)](https://haszno.com/hu/allasok/kulso/543275) – Praha · **72**

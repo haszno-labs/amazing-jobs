@@ -328,9 +328,9 @@ Haszno Score: **68**/100
 
 ## Mubea (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Elektroúdržbár](https://haszno.com/hu/allasok/kulso/504564) – Slovakia · **56**
+- [Elektroúdržbár](https://haszno.com/hu/allasok/kulso/504564) – Slovakia · **58**
 
 ## Muehlbauer Technologies s.r.o. (1)
 

@@ -57,9 +57,9 @@ Haszno Score: **85**/100
 
 ## Jabil Circuit Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Junior treasury analyst](https://haszno.com/hu/allasok/kulso/532480) – Szombathely · **78**
+- [Junior treasury analyst](https://haszno.com/hu/allasok/kulso/532480) – Szombathely · **76**
 
 ## Lidl (1)
 

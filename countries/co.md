@@ -1,17 +1,16 @@
 # Colombia – Kolumbia
 
-60 open jobs · 43 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
+72 open jobs · 52 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – SnappyCX – Colombia · **70** · 🆕
 - [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – RAB2B – Colombia · **73** · 🆕
 - [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – TaskUs – Colombia · **70** · 🆕
 - [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Mercy Corps – Colombia · **70** · 🆕
 - [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – First Line Software – Colombia · **70** · 🆕
-- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Abbott – Colombia · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -23,13 +22,25 @@ Haszno Score: **85**/100
 
 Haszno Score: **77**/100
 
-- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Colombia · **77** · 🆕
+- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Colombia · **77**
 
 ## AffiniPay (1)
 
 Haszno Score: **65**/100
 
 - [Financial Analyst, FP&amp;A](https://haszno.com/hu/allasok/kulso/481251) – Colombia · **65**
+
+## Agentify (1)
+
+Haszno Score: **68**/100
+
+- [💻Agente de Ventas en Español - Colombia - Virtual](https://haszno.com/hu/allasok/kulso/504894) – Colombia · **68**
+
+## AppGate Cybersecurity, Inc. (1)
+
+Haszno Score: **76**/100
+
+- [Cloud Engineer](https://haszno.com/hu/allasok/kulso/509131) – Colombia · **76**
 
 ## Applaudo (1)
 
@@ -49,11 +60,23 @@ Haszno Score: **71**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/653393) – Bogotá, Capital District, Colombia · **71**
 
+## BOLD (1)
+
+Haszno Score: **65**/100
+
+- [Analista Disputas y Contracargos](https://haszno.com/hu/allasok/kulso/500731) – Colombia · **65**
+
 ## Check Point Software (1)
 
 Haszno Score: **77**/100
 
 - [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **77**
+
+## CI&amp;T (1)
+
+Haszno Score: **70**/100
+
+- [\[Job - 33063\] Senior Partner Account Manager, Colombia](https://haszno.com/hu/allasok/kulso/492542) – Colombia · **70**
 
 ## Equisoft (1)
 
@@ -93,9 +116,9 @@ Haszno Score: **75**/100
 
 ## GoGlobal (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Accounting Specialist - Colombia](https://haszno.com/hu/allasok/kulso/551606) – Colombia · **70**
+- [Accounting Specialist - Colombia](https://haszno.com/hu/allasok/kulso/551606) – Colombia · **65**
 
 ## Gorilla Logic (2)
 
@@ -110,6 +133,13 @@ Haszno Score: **68**/100
 
 - [Sales Representative (Remote/Colombia)](https://haszno.com/hu/allasok/kulso/598517) – Colombia · **68**
 - [HubSpot Specialist - Remote - Colombia](https://haszno.com/hu/allasok/kulso/598503) – Colombia · **68**
+
+## Immiland Canada (2)
+
+Haszno Score: **68**/100
+
+- [iOS &amp; Flutter Developer](https://haszno.com/hu/allasok/kulso/500878) – Colombia · **68**
+- [Senior Backend &amp; AI Agent Engineer](https://haszno.com/hu/allasok/kulso/492431) – Colombia · **68**
 
 ## Influx (1)
 
@@ -174,6 +204,24 @@ Haszno Score: **76**/100
 - [CONSULTOR SAP SD BILINGÜE](https://haszno.com/hu/allasok/kulso/481288) – Colombia · **76**
 - [CONSULTOR DESARROLLADOR FIORI](https://haszno.com/hu/allasok/kulso/477192) – Colombia · **76**
 
+## Perle (1)
+
+Haszno Score: **70**/100
+
+- [Freelance Transcriptionist - Spanish (Colombia)](https://haszno.com/hu/allasok/kulso/509090) – Colombia · **70**
+
+## Power Digital Marketing (1)
+
+Haszno Score: **70**/100
+
+- [Creative Director, Fashion](https://haszno.com/hu/allasok/kulso/492478) – Colombia · **70**
+
+## Provectus (1)
+
+Haszno Score: **68**/100
+
+- [DevOps Solutions Architect](https://haszno.com/hu/allasok/kulso/489235) – Colombia, Costa Rica · **68**
+
 ## Publicis Groupe (9)
 
 Haszno Score: **70**/100
@@ -219,10 +267,11 @@ Haszno Score: **77**/100
 
 - [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **77**
 
-## SupportYourApp (1)
+## SupportYourApp (2)
 
 Haszno Score: **70**/100
 
+- [(Fluent English) Marketplace Operations Specialist](https://haszno.com/hu/allasok/kulso/492446) – Colombia · **70**
 - [(English C1) Customer Support Consultant, Board &amp; Tabletop Games](https://haszno.com/hu/allasok/kulso/481260) – Colombia · **70**
 
 ## Sweetcarolinatravels (3)
@@ -245,6 +294,12 @@ Haszno Score: **60**/100
 
 - [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – Colombia · **60**
 
+## teleperformance.com (1)
+
+Haszno Score: **68**/100
+
+- [Interpreter - Bilingual - nacicwh](https://haszno.com/hu/allasok/kulso/509110) – Colombia · **68**
+
 ## The Auctus Group (1)
 
 Haszno Score: **70**/100
@@ -264,11 +319,12 @@ Haszno Score: **75**/100
 - [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **75**
 - [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **75**
 
-## TripleTen (1)
+## TripleTen (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – Colombia · **75**
+- [Asesor Senior de Ventas Educativas. Equipo - Fenix](https://haszno.com/hu/allasok/kulso/492388) – Colombia · **68**
 
 ## Twilio (1)
 

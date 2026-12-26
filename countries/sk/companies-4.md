@@ -3293,8 +3293,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **68**/100
 
-- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **74**
-- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/644008) – Bratislava · **74**
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **76**
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/644008) – Bratislava · **76**
 - [Asistent/ka predaja zákazníkom -Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/633294) – Bratislava · **72**
 - [Vedúci/a zmeny v tréningu pre Tesco Supermarket Hálova](https://haszno.com/hu/allasok/kulso/595177) – Bratislava · **63**
 - [Asistent/ka pre Tesco Expres Rajecká - hľadáme kolegov do novootváranej prevádzky](https://haszno.com/hu/allasok/kulso/594634) – Bratislava · **63**
@@ -3319,8 +3319,8 @@ Haszno Score: **68**/100
 - [Pomocný Pracovník/čka na upratovanie pre Tesco Trenčín](https://haszno.com/hu/allasok/kulso/553413) – Trenčín · **70**
 - [Asistent/Ka Predaja Zákazníkom -skrátený úväzok 30 hod/týž. pre Tesco Poprad Fórum ( zastupovanie počas dlhodobej PN)](https://haszno.com/hu/allasok/kulso/548423) – Poprad · **70**
 - [Asistent/Ka Predaja Zákazníkom - skrátený úväzok 30 hod.týž. pre Tesco Smižany](https://haszno.com/hu/allasok/kulso/548422) – Smižany · **70**
-- [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **59**
-- [PEKÁR/KA pre Tesco Malacky](https://haszno.com/hu/allasok/kulso/504570) – Malacky · **59**
+- [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **61**
+- [PEKÁR/KA pre Tesco Malacky](https://haszno.com/hu/allasok/kulso/504570) – Malacky · **61**
 
 ## Tescoma, s.r.o (1)
 
@@ -4311,7 +4311,7 @@ Haszno Score: **67**/100
 - [Zdravotnícky laborant / ka - klinická biochémia Trebišov](https://haszno.com/hu/allasok/kulso/581752) – Trebišov · **69**
 - [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/556573) – Bratislava · **72**
 - [Zdravotnícky laborant /ka - Klinická bioch. &amp; hem. Spišská Nová Ves - zástup za PN](https://haszno.com/hu/allasok/kulso/555327) – Spišská Nová Ves, Spišská Nová Ves · **64**
-- [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/504572) – Slovakia · **54**
+- [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/504572) – Slovakia · **56**
 
 ## UNIPAS, spol. s r.o. (1)
 
@@ -4991,12 +4991,6 @@ Haszno Score: **57**/100
 
 - [čašník/čašníčka](https://haszno.com/hu/allasok/kulso/588264) – Prešov · **57**
 
-## Vinarija Aleksandrović d.o.o. (1)
-
-Haszno Score: **57**/100
-
-- [Domaćin/Domaćica za vinske degustacije i...](https://haszno.com/hu/allasok/kulso/548640) – Topola · **57**
-
 ## Vinnay s.r.o. (1)
 
 Haszno Score: **71**/100
@@ -5354,12 +5348,6 @@ Haszno Score: **69**/100
 Haszno Score: **66**/100
 
 - [Skúšobný technik - laborant / Skúšobná technička - laborantka v stavebníctve](https://haszno.com/hu/allasok/kulso/578931) – Vlčie hrdlo 1, Bratislava · **66**
-
-## Vuković Benz d.o.o. (1)
-
-Haszno Score: **57**/100
-
-- [Točilac naftnih derivata](https://haszno.com/hu/allasok/kulso/549199) – Veternik · **57**
 
 ## VÚMZ SK, s.r.o. (1)
 
@@ -6542,9 +6530,9 @@ Haszno Score: **68**/100
 
 ## Zurich Insurance (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **60**
+- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **62**
 
 ## Zurich Insurance Company Ltd, organizačná zložka (13)
 

@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,176 open jobs · 1,090 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
+4,182 open jobs · 1,094 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1979,6 +1979,12 @@ Haszno Score: **82**/100
 - [Magazziniere esperto ricambi AUTO](https://haszno.com/hu/allasok/kulso/612473) – Varese,in Provincia di Varese · **82**
 - [Meccanico Junior per concessionaria auto](https://haszno.com/hu/allasok/kulso/612469) – Varese,in Provincia di Varese · **82**
 
+## Syneos Health India Private Limited (1)
+
+Haszno Score: **81**/100
+
+- [Sponsor Dedicated CRA II - Home Based ITA](https://haszno.com/hu/allasok/kulso/513238) – Italy · **81**
+
 ## Synergie Filiale di Alba (1)
 
 Haszno Score: **57**/100
@@ -2640,9 +2646,9 @@ Haszno Score: **60**/100
 
 ## Sysdig (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Italy · **77**
+- [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/609521) – Italy · **75**
 
 ## team.blue (1)
 
@@ -2686,6 +2692,12 @@ Haszno Score: **61**/100
 Haszno Score: **73**/100
 
 - [German Conversation Data Collection Participant](https://haszno.com/hu/allasok/kulso/477315) – Italy · **73**
+
+## Tufin (1)
+
+Haszno Score: **68**/100
+
+- [Inside Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/509267) – Italy · **68**
 
 ## Umana spa (38)
 

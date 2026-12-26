@@ -1,6 +1,6 @@
 # Belgium
 
-246 open jobs · 39 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+248 open jobs · 41 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -167,6 +167,12 @@ Haszno Score: **77**/100
 
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631185) – Belgium · **77**
 
+## GE Vernova (1)
+
+Haszno Score: **70**/100
+
+- [Lead Project Manager](https://haszno.com/hu/allasok/kulso/500800) – Belgium · **70**
+
 ## Horizon3.ai (1)
 
 Haszno Score: **75**/100
@@ -321,6 +327,12 @@ Haszno Score: **70**/100
 - [Medior Java Developer (m/v/x)](https://haszno.com/hu/allasok/kulso/611151) – Belgia · **74**
 - [Medior Talent Sourcer (m/v/x)](https://haszno.com/hu/allasok/kulso/611147) – Belgia · remote · **72**
 - [Gestionnaire de paie Junior (H/F)](https://haszno.com/hu/allasok/kulso/611061) – Belgia · remote · **72**
+
+## SEIDOR (1)
+
+Haszno Score: **70**/100
+
+- [Application Support Analyst – EU Agency - Remote](https://haszno.com/hu/allasok/kulso/517174) – Belgium · **70**
 
 ## Skillbourg (43)
 

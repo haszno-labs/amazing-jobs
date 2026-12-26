@@ -6,9 +6,9 @@
 
 ## Airmax Cargo Budapest Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **76**
+- [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **78**
 
 ## BMW Group (1)
 

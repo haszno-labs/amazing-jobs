@@ -124,9 +124,9 @@ Haszno Score: **66**/100
 
 ## Adient (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **78**
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **80**
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -238,10 +238,10 @@ Haszno Score: **80**/100
 
 ## Alfa Laval (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **78**
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **74**
+- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **80**
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **76**
 
 ## Aliter Technologies, a.s. (4)
 
@@ -589,9 +589,9 @@ Haszno Score: **80**/100
 
 ## Ayvens (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **72**
+- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **74**
 
 ## AZOWO s. r. o. (1)
 
@@ -1560,10 +1560,10 @@ Haszno Score: **70**/100
 
 ## Dell Technologies (2)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Data Scientist - Applied AI](https://haszno.com/hu/allasok/kulso/553416) – Bratislava · **60**
-- [Senior Data &amp; AI Integration Engineer](https://haszno.com/hu/allasok/kulso/553415) – Bratislava · **60**
+- [Data Scientist - Applied AI](https://haszno.com/hu/allasok/kulso/553416) – Bratislava · **62**
+- [Senior Data &amp; AI Integration Engineer](https://haszno.com/hu/allasok/kulso/553415) – Bratislava · **62**
 
 ## Deloitte (12)
 
@@ -3094,10 +3094,10 @@ Haszno Score: **75**/100
 
 ## Kanadevia Inova (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **82**
-- [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **82**
+- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **80**
+- [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **80**
 
 ## Kanadevia Inova Slovensko s.r.o. (15)
 
@@ -4441,9 +4441,9 @@ Haszno Score: **79**/100
 
 ## Oniverse (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **64**
+- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **66**
 
 ## Onkologický ústav sv. Alžbety, s.r.o. (1)
 
@@ -6375,8 +6375,8 @@ Haszno Score: **79**/100
 
 Haszno Score: **69**/100
 
-- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **74**
-- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/644008) – Bratislava · **74**
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **76**
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/644008) – Bratislava · **76**
 - [Asistent/ka predaja zákazníkom -Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/633294) – Bratislava · **72**
 - [Vedúci/a zmeny v tréningu pre Tesco Supermarket Hálova](https://haszno.com/hu/allasok/kulso/595177) – Bratislava · **63**
 - [Asistent/ka pre Tesco Expres Rajecká - hľadáme kolegov do novootváranej prevádzky](https://haszno.com/hu/allasok/kulso/594634) – Bratislava · **63**

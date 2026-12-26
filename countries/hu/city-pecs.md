@@ -95,9 +95,9 @@ Haszno Score: **81**/100
 
 ## Korber Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Konstruktőr](https://haszno.com/hu/allasok/kulso/532519) – Pécs · **65**
+- [Konstruktőr](https://haszno.com/hu/allasok/kulso/532519) – Pécs · **63**
 
 ## Lpp Hungary Kft. (2)
 

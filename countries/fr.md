@@ -1,10 +1,10 @@
 # France – Franciaország
 
-686 open jobs · 81 companies · Haszno Score 74/100 · 🆕 23 new in 24 h
+706 open jobs · 90 companies · Haszno Score 74/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – Sopra Steria – France · **67** · 🆕
 - [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – Sopra Steria – France · **77** · 🆕
@@ -28,7 +28,6 @@
 - [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – Ofelia – France · **70** · 🆕
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – Samsara – France · **77** · 🆕
 - [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – BJAK – France · remote · **78** · 🆕
-- [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – Hubency – France · **60** · 🆕
 
 ## Accenture France (1)
 
@@ -103,11 +102,17 @@ Haszno Score: **71**/100
 
 - [Enterprise Account Executive, DACH](https://haszno.com/hu/allasok/kulso/426962) – France · remote · **71**
 
+## ALTEN (1)
+
+Haszno Score: **68**/100
+
+- [Product Owner Data (H/F)](https://haszno.com/hu/allasok/kulso/500924) – France · **68**
+
 ## ASI ® (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Développeur IA Générative Confirmé (H/F)](https://haszno.com/hu/allasok/kulso/509783) – France · **56**
+- [Développeur IA Générative Confirmé (H/F)](https://haszno.com/hu/allasok/kulso/509783) – France · **58**
 
 ## B.T.D., s.r.o. (1)
 
@@ -117,9 +122,9 @@ Haszno Score: **73**/100
 
 ## BioCatch (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – France · **70**
+- [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – France · **65**
 
 ## BIOCODEX (2)
 
@@ -133,6 +138,19 @@ Haszno Score: **62**/100
 Haszno Score: **78**/100
 
 - [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – France · remote · **78** · 🆕
+
+## CENTRIC SOFTWARE INC (1)
+
+Haszno Score: **76**/100
+
+- [Business Consultant](https://haszno.com/hu/allasok/kulso/513253) – France · **76**
+
+## Cloud Software Group (2)
+
+Haszno Score: **69**/100
+
+- [Principal Application Development Engineer](https://haszno.com/hu/allasok/kulso/521289) – France · **70**
+- [Senior Education Content Developer](https://haszno.com/hu/allasok/kulso/489312) – France · **68**
 
 ## Codex (1)
 
@@ -254,10 +272,11 @@ Haszno Score: **69**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/658701) – Paris, Île-de-France, France · **69**
 
-## GitLab (1)
+## GitLab (2)
 
 Haszno Score: **74**/100
 
+- [Strategic Account Executive, France](https://haszno.com/hu/allasok/kulso/521383) – France · **73**
 - [Customer Success Architect, France](https://haszno.com/hu/allasok/kulso/468225) – France · remote · **74**
 
 ## Golden Hire (1)
@@ -280,6 +299,12 @@ Haszno Score: **70**/100
 
 - [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – France · **70**
 
+## HarbisonWalker International (1)
+
+Haszno Score: **65**/100
+
+- [Key Account Manager Foundry - GMSA](https://haszno.com/hu/allasok/kulso/496441) – France · **65**
+
 ## Harmattan AI (1)
 
 Haszno Score: **76**/100
@@ -296,7 +321,13 @@ Haszno Score: **75**/100
 
 Haszno Score: **60**/100
 
-- [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – France · **60** · 🆕
+- [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – France · **60**
+
+## illi&amp;co (1)
+
+Haszno Score: **65**/100
+
+- [Commercial BtoB Solution SaaS H/F](https://haszno.com/hu/allasok/kulso/504979) – France · **65**
 
 ## Inato (2)
 
@@ -310,6 +341,12 @@ Haszno Score: **72**/100
 Haszno Score: **75**/100
 
 - [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **75**
+
+## IR&amp;L Cloud Store (1)
+
+Haszno Score: **65**/100
+
+- [Agent Commercial](https://haszno.com/hu/allasok/kulso/492436) – France · **65**
 
 ## Kolecto (1)
 
@@ -545,10 +582,11 @@ Haszno Score: **67**/100
 
 - [Freelance Corporate Facilitator — Leadership &amp; Management](https://haszno.com/hu/allasok/kulso/321584) – France · **67**
 
-## Max Piccinini (1)
+## Max Piccinini (2)
 
 Haszno Score: **68**/100
 
+- [Coach Implémentation - H/F](https://haszno.com/hu/allasok/kulso/517239) – France · **68**
 - [Chief Financial Officer - H/F](https://haszno.com/hu/allasok/kulso/477372) – France · **68**
 
 ## MEDvidi (1)
@@ -583,26 +621,27 @@ Haszno Score: **76**/100
 
 - [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/613887) – Hauts-de-France · **76**
 
-## Mozilla (5)
+## Mozilla (6)
 
 Haszno Score: **73**/100
 
 - [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **78**
 - [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **76**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/513304) – France · **70**
 - [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/477265) – France · **70**
 - [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/477264) – France · **70**
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/426970) – France · remote · **73**
 
 ## Nabla (6)
 
-Haszno Score: **84**/100
+Haszno Score: **87**/100
 
-- [Senior back-end engineer](https://haszno.com/hu/allasok/kulso/518898) – Paris office · remote · **89**
-- [Sales Development Representative, SMB &amp; Primary Care - France](https://haszno.com/hu/allasok/kulso/198431) – Paris · **84**
-- [Customer Success Specialist - France](https://haszno.com/hu/allasok/kulso/198430) – Paris · **84**
-- [Marketing GTM France - Internship](https://haszno.com/hu/allasok/kulso/198429) – Paris office · **84**
-- [Senior full stack engineer](https://haszno.com/hu/allasok/kulso/162205) – Paris office, Paris · remote · **84**
-- [Senior Application Security Engineer](https://haszno.com/hu/allasok/kulso/162204) – Paris office, France\: Remote · **81**
+- [Senior back-end engineer](https://haszno.com/hu/allasok/kulso/518898) – Paris office · remote · **92**
+- [Sales Development Representative, SMB &amp; Primary Care - France](https://haszno.com/hu/allasok/kulso/198431) – Paris · **87**
+- [Customer Success Specialist - France](https://haszno.com/hu/allasok/kulso/198430) – Paris · **87**
+- [Marketing GTM France - Internship](https://haszno.com/hu/allasok/kulso/198429) – Paris office · **87**
+- [Senior full stack engineer](https://haszno.com/hu/allasok/kulso/162205) – Paris office, Paris · remote · **87**
+- [Senior Application Security Engineer](https://haszno.com/hu/allasok/kulso/162204) – Paris office, France\: Remote · **84**
 
 ## NVIDIA (2)
 
@@ -616,6 +655,12 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – France · **70** · 🆕
+
+## Orange Business (1)
+
+Haszno Score: **65**/100
+
+- [Responsable Achats F/H](https://haszno.com/hu/allasok/kulso/517188) – France · **65**
 
 ## Orange S.A. France (254)
 
@@ -895,10 +940,11 @@ Haszno Score: **68**/100
 
 - [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **68**
 
-## Pigment (1)
+## Pigment (2)
 
 Haszno Score: **73**/100
 
+- [Talent Acquisition Manager GTM](https://haszno.com/hu/allasok/kulso/500809) – France · **73**
 - [Talent Acquisition Manager GTM](https://haszno.com/hu/allasok/kulso/405796) – France · remote · **73**
 
 ## Q-Tech (1)
@@ -982,9 +1028,9 @@ Haszno Score: **69**/100
 
 ## Salt Search (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Vulnerability Management Analyst &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/544062) – Hauts-de-France · **78**
+- [Vulnerability Management Analyst &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/544062) – Hauts-de-France · **76**
 
 ## Samsara (3)
 
@@ -993,6 +1039,21 @@ Haszno Score: **73**/100
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **77** · 🆕
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **71**
 - [Customer Success Account Manager, Mid-Market](https://haszno.com/hu/allasok/kulso/455566) – France · remote · **71**
+
+## Scalian (1)
+
+Haszno Score: **65**/100
+
+- [Responsable Architecture &amp; Coordination Workato (F/H)](https://haszno.com/hu/allasok/kulso/496443) – France · **65**
+
+## SEIDOR (4)
+
+Haszno Score: **70**/100
+
+- [Developer](https://haszno.com/hu/allasok/kulso/521346) – France · **70**
+- [DevOps Expert](https://haszno.com/hu/allasok/kulso/521334) – France · **70**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/521330) – France · **70**
+- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/517098) – France · **70**
 
 ## Semperis (2)
 
@@ -1075,10 +1136,13 @@ Haszno Score: **70**/100
 
 - [French Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/481273) – France · **70**
 
-## VosCours (3)
+## VosCours (6)
 
 Haszno Score: **70**/100
 
+- [Professeur d'Anglais (FCE) - Travail Online Sans Expérience Requise](https://haszno.com/hu/allasok/kulso/513315) – France · **70**
+- [Job Étudiant - Professeur de Yoga - Emploi Saisonnier](https://haszno.com/hu/allasok/kulso/509269) – France · **70**
+- [Biologiste pour Donner des Cours Particuliers de Sciences](https://haszno.com/hu/allasok/kulso/509098) – France · **70**
 - [Télétravail - Soutien Scolaire et Aide Aux Devoirs Remise à Niveau](https://haszno.com/hu/allasok/kulso/485538) – France · **70**
 - [Professeur de Français - Enseignant cours particuliers FLE - Emploi en espèces](https://haszno.com/hu/allasok/kulso/481296) – France · **70**
 - [Soutien Scolaire Primaire](https://haszno.com/hu/allasok/kulso/477220) – France · **70**

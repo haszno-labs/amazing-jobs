@@ -97,16 +97,16 @@ Haszno Score: **82**/100
 
 ## Magnaindustrial Építő és Szereloipari Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/515999) – Budaörs · **74**
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/515998) – Budaörs · **74**
+- [Építésvezető](https://haszno.com/hu/allasok/kulso/515999) – Budaörs · **76**
+- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/515998) – Budaörs · **76**
 
 ## Medi Radiopharma Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Szenior analitikus](https://haszno.com/hu/allasok/kulso/459101) – Budaörs · **86**
+- [Szenior analitikus](https://haszno.com/hu/allasok/kulso/459101) – Budaörs · **83**
 
 ## Melon Hr Technology Kft. (3)
 

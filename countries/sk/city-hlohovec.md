@@ -18,10 +18,10 @@ Haszno Score: **70**/100
 
 ## Bekaert (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Prevádzkový/á elektrikár/ka Junior/Senior](https://haszno.com/hu/allasok/kulso/609043) – Hlohovec · **78**
-- [Výrobný/á operátor/ka - privítame ťa nástupným bonusom 1000 €](https://haszno.com/hu/allasok/kulso/590261) – Hlohovec · **73**
+- [Prevádzkový/á elektrikár/ka Junior/Senior](https://haszno.com/hu/allasok/kulso/609043) – Hlohovec · **76**
+- [Výrobný/á operátor/ka - privítame ťa nástupným bonusom 1000 €](https://haszno.com/hu/allasok/kulso/590261) – Hlohovec · **71**
 
 ## BENU / PHOENIX (1)
 

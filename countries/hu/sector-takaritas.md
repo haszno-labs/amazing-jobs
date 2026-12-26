@@ -1,13 +1,12 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-50 open jobs · 37 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+50 open jobs · 37 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – B N Magyarország Kft. – Hungary · **75** · 🆕
-- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Dome Facility Services Kft. – Budapest · **81** · 🆕
 
 ## Accor (1)
 
@@ -29,9 +28,9 @@ Haszno Score: **68**/100
 
 ## Atalian (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [TAKARÍTÓ MUNKATÁRSAT KERESÜNK ÓBUDÁRA](https://haszno.com/hu/allasok/kulso/471156) – Hungary · **60**
+- [TAKARÍTÓ MUNKATÁRSAT KERESÜNK ÓBUDÁRA](https://haszno.com/hu/allasok/kulso/471156) – Hungary · **55**
 
 ## B N Magyarország Kft. (2)
 
@@ -83,7 +82,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Budapest · **81** · 🆕
+- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Budapest · **81**
 
 ## Elmu Halozati Eloszto Kft. (1)
 
@@ -123,9 +122,9 @@ Haszno Score: **68**/100
 
 ## Guardians (1)
 
-Haszno Score: **53**/100
+Haszno Score: **48**/100
 
-- [Vagyonőr Miskolc Plaza](https://haszno.com/hu/allasok/kulso/471150) – Miskolc · **53**
+- [Vagyonőr Miskolc Plaza](https://haszno.com/hu/allasok/kulso/471150) – Miskolc · **48**
 
 ## Hungarocontrol Zrt. (1)
 
@@ -135,11 +134,11 @@ Haszno Score: **77**/100
 
 ## ITS Kft. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – Budapest XXII. kerület · **82**
 - [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – Budapest XI. kerület · **79**
-- [Éjszakai irodatakarítói állás (XIII. kerület)](https://haszno.com/hu/allasok/kulso/471148) – Hungary · **72**
+- [Éjszakai irodatakarítói állás (XIII. kerület)](https://haszno.com/hu/allasok/kulso/471148) – Hungary · **67**
 
 ## Langved Kft. (1)
 
@@ -234,9 +233,9 @@ Haszno Score: **72**/100
 
 ## Tovabb Elni Egyesulet (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/515946) – Perbal · **74**
+- [Takarító](https://haszno.com/hu/allasok/kulso/515946) – Perbal · **76**
 
 ## Vm Car Mobility Kft. (1)
 

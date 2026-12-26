@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-77 open jobs · 57 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+87 open jobs · 65 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – BJAK – Australia · remote · **76** · 🆕
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – BJAK – Australia · remote · **76** · 🆕
@@ -16,7 +16,6 @@
 - [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Harris – Australia · **77** · 🆕
 - [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – FICO – Australia · **75** · 🆕
 - [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Zscaler – Australia · remote · **85** · 🆕
-- [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Harris – Australia · **77** · 🆕
 
 ## Actian (1)
 
@@ -74,6 +73,12 @@ Haszno Score: **73**/100
 
 - [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **73**
 
+## Australian Broadcasting Corporation (1)
+
+Haszno Score: **65**/100
+
+- [Android Engineer](https://haszno.com/hu/allasok/kulso/513189) – Australia · **65**
+
 ## Axon (1)
 
 Haszno Score: **77**/100
@@ -113,6 +118,18 @@ Haszno Score: **56**/100
 Haszno Score: **72**/100
 
 - [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **72**
+
+## Concentrix (1)
+
+Haszno Score: **70**/100
+
+- [Auslan Video Interpreter](https://haszno.com/hu/allasok/kulso/500774) – Australia · **70**
+
+## Crowdstrike (1)
+
+Haszno Score: **70**/100
+
+- [Associate Resource Coordinator, JAPAC (Remote, AUS)](https://haszno.com/hu/allasok/kulso/504916) – Australia · **70**
 
 ## Datacom (3)
 
@@ -159,6 +176,12 @@ Haszno Score: **75**/100
 
 - [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – Australia · **75** · 🆕
 
+## Forwood Safety (1)
+
+Haszno Score: **65**/100
+
+- [Junior DevOps Engineer](https://haszno.com/hu/allasok/kulso/517135) – Australia · **65**
+
 ## Framestore (1)
 
 Haszno Score: **65**/100
@@ -190,7 +213,7 @@ Haszno Score: **76**/100
 Haszno Score: **77**/100
 
 - [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Australia · **77** · 🆕
-- [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Australia · **77** · 🆕
+- [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Australia · **77**
 
 ## Humanforce (1)
 
@@ -217,10 +240,11 @@ Haszno Score: **76**/100
 
 - [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Australia · remote · **76**
 
-## Kasada (1)
+## Kasada (2)
 
 Haszno Score: **69**/100
 
+- [Automation Engineer](https://haszno.com/hu/allasok/kulso/500750) – Australia · **68**
 - [Automation Engineer](https://haszno.com/hu/allasok/kulso/491983) – Australia · remote · **69**
 
 ## Kinsta (2)
@@ -274,6 +298,12 @@ Haszno Score: **78**/100
 
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/652683) – Australia · **78**
 
+## Rimini Street, Inc (1)
+
+Haszno Score: **76**/100
+
+- [Sr. Solution Engineer, AMS](https://haszno.com/hu/allasok/kulso/489305) – Australia · **76**
+
 ## Scale-X Solutions (2)
 
 Haszno Score: **68**/100
@@ -286,6 +316,12 @@ Haszno Score: **68**/100
 Haszno Score: **68**/100
 
 - [Product Engineer](https://haszno.com/hu/allasok/kulso/481346) – Australia · **68**
+
+## ShiftCare (1)
+
+Haszno Score: **65**/100
+
+- [Senior Platform Engineer](https://haszno.com/hu/allasok/kulso/521274) – Australia · **65**
 
 ## Shura (1)
 
@@ -305,6 +341,12 @@ Haszno Score: **70**/100
 
 - [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Australia · **70**
 
+## SS&amp;C Technologies (1)
+
+Haszno Score: **70**/100
+
+- [Sr VMware/Openshift Engineer](https://haszno.com/hu/allasok/kulso/521249) – Australia · **70**
+
 ## St Trinity \| Liviti (2)
 
 Haszno Score: **68**/100
@@ -317,6 +359,13 @@ Haszno Score: **68**/100
 Haszno Score: **76**/100
 
 - [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – Australia · remote · **76**
+
+## Syneos Health India Private Limited (2)
+
+Haszno Score: **81**/100
+
+- [Clinical Operations Manager](https://haszno.com/hu/allasok/kulso/517252) – Australia · **81**
+- [Central Monitor II- FSP](https://haszno.com/hu/allasok/kulso/517222) – Australia · **81**
 
 ## Talentful (2)
 

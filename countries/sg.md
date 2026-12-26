@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-70 open jobs · 46 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+73 open jobs · 48 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -136,9 +136,9 @@ Haszno Score: **72**/100
 
 ## H2O.ai (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/510823) – Singapore · remote · **67**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/510823) – Singapore · remote · **69**
 
 ## Higgsfield (1)
 
@@ -184,9 +184,9 @@ Haszno Score: **66**/100
 
 ## Motional (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://haszno.com/hu/allasok/kulso/504384) – Singapore · remote · **69**
+- [Software Engineering Internship, Remote Vehicle Assistance (RVA)](https://haszno.com/hu/allasok/kulso/504384) – Singapore · remote · **71**
 
 ## Nethermind (1)
 
@@ -268,11 +268,23 @@ Haszno Score: **68**/100
 - [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Singapore · **68**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Singapore · **68**
 
+## State Street (1)
+
+Haszno Score: **65**/100
+
+- [Vice President – Product Manager, Fund Accounting and Fund Administration APAC (](https://haszno.com/hu/allasok/kulso/509226) – Singapore · **65**
+
 ## Temporal Technologies (1)
 
 Haszno Score: **73**/100
 
 - [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **73**
+
+## Tester Work (1)
+
+Haszno Score: **71**/100
+
+- [QA Testers wanted in Singapore!](https://haszno.com/hu/allasok/kulso/489215) – Singapore · **71**
 
 ## TikTok (3)
 
@@ -282,12 +294,13 @@ Haszno Score: **68**/100
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – Singapore · **68**
 - [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – Singapore · **68**
 
-## Twilio (3)
+## Twilio (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/533425) – Singapore · remote · **75**
 - [Senior Manager, Strategic Accounts Asia](https://haszno.com/hu/allasok/kulso/533423) – Singapore · remote · **73**
+- [Presales Architect](https://haszno.com/hu/allasok/kulso/513267) – Singapore · **70**
 - [Demand Creation Regional Campaign Marketing Manager](https://haszno.com/hu/allasok/kulso/512768) – Singapore · remote · **71**
 
 ## User Experience Researchers Pte Ltd (2)

@@ -1,30 +1,10 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,508 open jobs · 2,090 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+4,500 open jobs · 2,084 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
-
-## Mesto Nitra (2)
-
-Haszno Score: **68**/100
-
-- [Vedúci Útvaru komunikácie a propagácie Mesto Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/579386) – Štefánikova trieda, Nitra · **67**
-- [Riaditeľ/riaditeľka Kreatívneho centra Nitra, Mesto Nitra](https://haszno.com/hu/allasok/kulso/575174) – Nitra · **69**
-
-## Mesto Partizánske (2)
-
-Haszno Score: **63**/100
-
-- [opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/596026) – Družstevná 833, Partizánske · **61**
-- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/578332) – Mestský úrad Partizánske, Námestie Slovenského národného povstania, Partizánske · **65**
-
-## Mesto Poprad (1)
-
-Haszno Score: **65**/100
-
-- [Vedúca/vedúci odd. vnútornej správy](https://haszno.com/hu/allasok/kulso/581877) – Nábrežie Jána Pavla II, Poprad · **65**
 
 ## Mesto Trenčianske Teplice (1)
 
@@ -2944,12 +2924,6 @@ Haszno Score: **79**/100
 - [Údržbár, Elektromechanik / TOP / Zvýšená mzda](https://haszno.com/hu/allasok/kulso/576590) – Horný Hričov · **77**
 - [Pracovník dvora](https://haszno.com/hu/allasok/kulso/574836) – Cesta do Hanisky, Šaca · **80**
 
-## Sala kommun (1)
-
-Haszno Score: **67**/100
-
-- [Miljösamordnare till Bygg- och miljöenheten i Sala](https://haszno.com/hu/allasok/kulso/542270) – Sala · **67**
-
 ## Šalátovo Hormi s. r. o. (1)
 
 Haszno Score: **60**/100
@@ -5713,12 +5687,6 @@ Haszno Score: **57**/100
 
 - [čašník/čašníčka](https://haszno.com/hu/allasok/kulso/588264) – Prešov · **57**
 
-## Vinarija Aleksandrović d.o.o. (1)
-
-Haszno Score: **57**/100
-
-- [Domaćin/Domaćica za vinske degustacije i...](https://haszno.com/hu/allasok/kulso/548640) – Topola · **57**
-
 ## Vinnay s.r.o. (1)
 
 Haszno Score: **71**/100
@@ -5908,12 +5876,6 @@ Haszno Score: **72**/100
 Haszno Score: **71**/100
 
 - [Odborný pracovník pre sociálnu inklúziu a zamestnanosť](https://haszno.com/hu/allasok/kulso/608910) – Košice · **71**
-
-## Vuković Benz d.o.o. (1)
-
-Haszno Score: **57**/100
-
-- [Točilac naftnih derivata](https://haszno.com/hu/allasok/kulso/549199) – Veternik · **57**
 
 ## VÚMZ SK, s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # China – Kína
 
-64 open jobs · 42 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+66 open jobs · 43 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,11 +31,12 @@ Haszno Score: **77**/100
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **77**
 - [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **77**
 
-## AbbVie (1)
+## AbbVie (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **75**
+- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **77**
+- [Sr. District Manager](https://haszno.com/hu/allasok/kulso/504891) – China · **70**
 
 ## Aghanim (1)
 
@@ -108,9 +109,9 @@ Haszno Score: **63**/100
 
 ## ContactLink Solutions (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Toishanese Interpreter](https://haszno.com/hu/allasok/kulso/637999) – China · **77**
+- [Toishanese Interpreter](https://haszno.com/hu/allasok/kulso/637999) – China · **73**
 
 ## Cummins (1)
 
@@ -120,11 +121,11 @@ Haszno Score: **78**/100
 
 ## Danaher (3)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **77**
-- [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **77**
-- [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **72**
+- [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **80**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **80**
+- [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **75**
 
 ## DavionLabs (1)
 
@@ -170,9 +171,9 @@ Haszno Score: **70**/100
 
 ## HSBC (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/509785) – China · **58**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/509785) – China · **60**
 
 ## Hudl (1)
 
@@ -241,11 +242,17 @@ Haszno Score: **60**/100
 
 - [Senior Algorithm Engineer](https://haszno.com/hu/allasok/kulso/536145) – China · **60**
 
+## Volga Partners (1)
+
+Haszno Score: **70**/100
+
+- [Chinese Language \| Legal Subject Matter Expert (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/496630) – China · **70**
+
 ## Watts Water Technologies (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – China · **75**
+- [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – China · **70**
 
 ## Welo Global (3)
 

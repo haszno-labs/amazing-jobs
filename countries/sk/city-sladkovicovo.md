@@ -1,6 +1,6 @@
 # Sládkovičovo · Slovakia – Szlovákia
 
-15 open jobs · 7 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+15 open jobs · 7 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,11 +23,11 @@ Haszno Score: **62**/100
 
 ## Bekaert (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Priemyselný/á inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/633393) – Sládkovičovo · **78**
-- [Pridaj sa k nám ako výrobný/á operátor/ka. Okrem atraktívnej mzdy ti vieme ponúknuť aj stabilné zamestnanie v priateľskom kolektíve.](https://haszno.com/hu/allasok/kulso/576377) – Sládkovičovo · **73**
-- [Špecialista/Špecialistka opráv a konštrukcií](https://haszno.com/hu/allasok/kulso/547702) – Sládkovičovo · **76**
+- [Priemyselný/á inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/633393) – Sládkovičovo · **76**
+- [Pridaj sa k nám ako výrobný/á operátor/ka. Okrem atraktívnej mzdy ti vieme ponúknuť aj stabilné zamestnanie v priateľskom kolektíve.](https://haszno.com/hu/allasok/kulso/576377) – Sládkovičovo · **71**
+- [Špecialista/Špecialistka opráv a konštrukcií](https://haszno.com/hu/allasok/kulso/547702) – Sládkovičovo · **74**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 

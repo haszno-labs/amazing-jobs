@@ -1,6 +1,6 @@
 # Albania – Albánia
 
-3 open jobs · 3 companies · Haszno Score 74/100
+4 open jobs · 4 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,6 +15,12 @@ Haszno Score: **79**/100
 Haszno Score: **72**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551576) – Albania · **72**
+
+## Perle (1)
+
+Haszno Score: **70**/100
+
+- [Freelance Transcriptionist - German (Albania)](https://haszno.com/hu/allasok/kulso/504793) – Albania · **70**
 
 ## Productive Playhouse (1)
 

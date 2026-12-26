@@ -1,12 +1,8 @@
 # Békéscsaba · Hungary – Magyarország
 
-19 open jobs · 13 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+19 open jobs · 13 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/687673) – Hovany Csoport – Békéscsaba · **75** · 🆕
 
 ## Bekescsabai Roplabda Sportegyesulet (1)
 
@@ -29,10 +25,10 @@ Haszno Score: **79**/100
 
 ## Hovany Csoport (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/687673) – Békéscsaba · **75** · 🆕
-- [Gépjármű értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/434488) – Békéscsaba · **73**
+- [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/687673) – Békéscsaba · **75**
+- [Gépjármű értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/434488) – Békéscsaba · **70**
 
 ## Koros Plazma Kft. (1)
 
@@ -54,12 +50,12 @@ Haszno Score: **78**/100
 
 ## Mbh Bank Nyrt. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572091) – Békéscsaba · **80**
-- [Univerzális tanácsadó - Békéscsaba (Hunyadi fiók)](https://haszno.com/hu/allasok/kulso/484136) – Békéscsaba · **78**
-- [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **71**
-- [CC Hitel munkatárs](https://haszno.com/hu/allasok/kulso/157105) – Békéscsaba · **71**
+- [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572091) – Békéscsaba · **83**
+- [Univerzális tanácsadó - Békéscsaba (Hunyadi fiók)](https://haszno.com/hu/allasok/kulso/484136) – Békéscsaba · **81**
+- [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **74**
+- [CC Hitel munkatárs](https://haszno.com/hu/allasok/kulso/157105) – Békéscsaba · **74**
 
 ## Mvm Demasz Aramhalozati Kft. (1)
 

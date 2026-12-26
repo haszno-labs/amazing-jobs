@@ -1,6 +1,6 @@
 # Taiwan – Tajvan
 
-9 open jobs · 7 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+11 open jobs · 8 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,6 +21,12 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Technical Consultant](https://haszno.com/hu/allasok/kulso/671119) – Taiwan · **73**
+
+## GE Vernova (1)
+
+Haszno Score: **70**/100
+
+- [Turbine Mechanic-1](https://haszno.com/hu/allasok/kulso/513313) – Taiwan · **70**
 
 ## Houzz (1)
 
@@ -47,8 +53,9 @@ Haszno Score: **70**/100
 
 - [Manufacture Quality Engineer](https://haszno.com/hu/allasok/kulso/423399) – Taiwan · **70**
 
-## Salesforce (1)
+## Salesforce (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Account Executive, Agentforce Marketing](https://haszno.com/hu/allasok/kulso/631181) – Taiwan · **77**
+- [Named Account Executive](https://haszno.com/hu/allasok/kulso/504896) – Taiwan · **70**

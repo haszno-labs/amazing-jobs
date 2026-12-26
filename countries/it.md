@@ -1,19 +1,18 @@
 # Italy – Olaszország
 
-4,176 open jobs · 1,090 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
+4,182 open jobs · 1,094 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/686446) – Adecco Talent Attraction – provincia di Milano · **74** · 🆕
 - [ADDETT\* TINTURA](https://haszno.com/hu/allasok/kulso/686445) – Gi Group SpA Filiale di Biella – provincia di Biella · **64** · 🆕
 - [Pre-Sales Engineer (Sicilia)](https://haszno.com/hu/allasok/kulso/679330) – Ajax Systems – Italy · remote · **82** · 🆕
 - [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Ajax Systems – Italy · remote · **82** · 🆕
 - [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Ajax Systems – Italy · remote · **82** · 🆕
-- [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – LeTueLezioni – Italy · **77** · 🆕
 
 ## AB Lavoro (12)
 
@@ -1728,11 +1727,12 @@ Haszno Score: **69**/100
 - [Assemblatore](https://haszno.com/hu/allasok/kulso/548039) – Corsico (MI) · **70**
 - [Facchino](https://haszno.com/hu/allasok/kulso/547813) – Settimo Milanese (MI) · **68**
 
-## B&amp;A Consulting (1)
+## B&amp;A Consulting (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Java Developer – Backend &amp; Full Stack](https://haszno.com/hu/allasok/kulso/622446) – Italy · **73**
+- [Java Developer – Backend &amp; Full Stack](https://haszno.com/hu/allasok/kulso/622446) – Italy · **75**
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/513235) – Italy · **68**
 
 ## Bitsight (1)
 
@@ -3800,9 +3800,9 @@ Haszno Score: **65**/100
 
 ## Hays (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [AI Engineer \| Leader Distribuzione Materie Prime (Cliente Finale)](https://haszno.com/hu/allasok/kulso/586389) – Milan, Lombardy, Italy · **65**
+- [AI Engineer \| Leader Distribuzione Materie Prime (Cliente Finale)](https://haszno.com/hu/allasok/kulso/586389) – Milan, Lombardy, Italy · **67**
 
 ## Hofmann Services Bergamo (1)
 
@@ -3854,7 +3854,7 @@ Haszno Score: **69**/100
 
 - [operatore rampa aeroportuale](https://haszno.com/hu/allasok/kulso/654856) – Bergamo (BG) · **69**
 
-## Humangest SpA Filiale di Bologna (16)
+## Humangest SpA Filiale di Bologna (17)
 
 Haszno Score: **61**/100
 
@@ -3870,6 +3870,7 @@ Haszno Score: **61**/100
 - [BEAUTY CONSULTANT - LUGO (RA)](https://haszno.com/hu/allasok/kulso/548468) – Lugo (RA) · **60**
 - [LOGISTIC SPECIALIST – GRANAROLO (BO)](https://haszno.com/hu/allasok/kulso/548466) – Bologna (BO) · **62**
 - [OPERAIO DI PRODUZIONE - CASTENASO (BO)](https://haszno.com/hu/allasok/kulso/548271) – Castenaso (BO) · **60**
+- [HR GENERALIST (SOST. MATERNITA') - IMOLA (BO)](https://haszno.com/hu/allasok/kulso/548042) – Imola (BO) · **62**
 - [ADDETTO/A ALLE PULIZIE - RAVENNA (RA)](https://haszno.com/hu/allasok/kulso/547815) – Ravenna (RA) · **60**
 - [ADDETTO/A ALLE PULIZIE - BOLOGNA (BO)](https://haszno.com/hu/allasok/kulso/547626) – Bologna (BO) · **60**
 - [ADDETTO/A ALLE PULIZIE - BOLOGNA (BO)](https://haszno.com/hu/allasok/kulso/547608) – Bologna (BO) · **60**
@@ -4280,6 +4281,12 @@ Haszno Score: **63**/100
 - [OPERAI/E ADDETTO AL MONTAGGIO - PICCO STAGIONALE](https://haszno.com/hu/allasok/kulso/617904) – Castelfranco Veneto (TV) · **64**
 - [ATTREZZISTA PROTOTIPISTA](https://haszno.com/hu/allasok/kulso/613926) – Cassola (VI) · **64**
 
+## Job Camere Filiale di Bologna (1)
+
+Haszno Score: **57**/100
+
+- [RETRATTILISTA (M/F)](https://haszno.com/hu/allasok/kulso/546823) – Imola (BO) · **57**
+
 ## Job Camere Filiale di Chiavari (2)
 
 Haszno Score: **65**/100
@@ -4564,7 +4571,7 @@ Haszno Score: **50**/100
 
 Haszno Score: **74**/100
 
-- [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **77** · 🆕
+- [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **77**
 - [Copy of Traduttore per Lezioni di Inglese - Preparazione FCE](https://haszno.com/hu/allasok/kulso/671096) – Italy · **77**
 - [Insegnante Privato di Excel - Part Time](https://haszno.com/hu/allasok/kulso/671078) – Italy · **77**
 - [Copy of Insegnante per lezioni private di Pianoforte e Solfeggio](https://haszno.com/hu/allasok/kulso/666443) – Italy · **77**
@@ -4593,6 +4600,12 @@ Haszno Score: **80**/100
 Haszno Score: **59**/100
 
 - [EXPORT AREA MANAGER \| USA &amp; CANADA](https://haszno.com/hu/allasok/kulso/616005) – Vicenza (VI) · **59**
+
+## LocalEyes (1)
+
+Haszno Score: **70**/100
+
+- [Translators with English to Italian (Life Sciences)](https://haszno.com/hu/allasok/kulso/509111) – Italy · **70**
 
 ## Logical Job (4)
 
@@ -6800,9 +6813,9 @@ Haszno Score: **59**/100
 
 ## Prima (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Software / Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/510821) – Italy · remote · **66**
+- [Software / Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/510821) – Italy · remote · **68**
 
 ## Quince (1)
 

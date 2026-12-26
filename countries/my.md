@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-19 open jobs · 15 companies · Haszno Score 73/100
+22 open jobs · 18 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,6 +29,12 @@ Haszno Score: **80**/100
 Haszno Score: **66**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/674137) – Federal Territory of Kuala Lumpur, Malaysia · **66**
+
+## Hilton (1)
+
+Haszno Score: **65**/100
+
+- [Senior Sales Manager - The Nautilus, Curio Collection by Hilton](https://haszno.com/hu/allasok/kulso/492369) – Malaysia · **65**
 
 ## Lever (1)
 
@@ -80,6 +86,12 @@ Haszno Score: **73**/100
 - [VIP Account Manager](https://haszno.com/hu/allasok/kulso/648019) – Malaysia · **73**
 - [Admin Executive](https://haszno.com/hu/allasok/kulso/648016) – Malaysia · **73**
 
+## Spiralyze (1)
+
+Haszno Score: **68**/100
+
+- [Project Manager](https://haszno.com/hu/allasok/kulso/509170) – Malaysia · **68**
+
 ## Streamline Studios (1)
 
 Haszno Score: **70**/100
@@ -97,3 +109,9 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [Senior Specialist, AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/683007) – Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · **75**
+
+## Volga Partners (1)
+
+Haszno Score: **70**/100
+
+- [Japanese Language, Labor &amp; Payroll HR Compliance Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/500762) – Malaysia · **70**

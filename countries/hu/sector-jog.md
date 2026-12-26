@@ -136,15 +136,15 @@ Haszno Score: **78**/100
 
 ## Indotek Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Ügyvédjelölt - Bérbeadás](https://haszno.com/hu/allasok/kulso/268291) – Budapest · **65**
+- [Ügyvédjelölt - Bérbeadás](https://haszno.com/hu/allasok/kulso/268291) – Budapest · **68**
 
 ## Integritas Hatosag (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Junior elemző jogász](https://haszno.com/hu/allasok/kulso/157184) – Budapest · **66**
+- [Junior elemző jogász](https://haszno.com/hu/allasok/kulso/157184) – Budapest · **69**
 
 ## Kav Nonprofit Kft. (1)
 
@@ -227,9 +227,9 @@ Haszno Score: **82**/100
 
 ## Mol Nyrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Group DS Business Compliance Junior Expert](https://haszno.com/hu/allasok/kulso/475875) – Budapest · **81**
+- [Group DS Business Compliance Junior Expert](https://haszno.com/hu/allasok/kulso/475875) – Budapest · **78**
 
 ## MŰISZ Iskolaszövetkezet (2)
 
@@ -246,10 +246,10 @@ Haszno Score: **71**/100
 
 ## Pannonjob Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Junior vállalati jogi munkatárs – német nyelvtudással](https://haszno.com/hu/allasok/kulso/366629) – Székesfehérvár · **80**
-- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/366627) – Székesfehérvár · **80**
+- [Junior vállalati jogi munkatárs – német nyelvtudással](https://haszno.com/hu/allasok/kulso/366629) – Székesfehérvár · **83**
+- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/366627) – Székesfehérvár · **83**
 
 ## Predl Ugyvedi Iroda (1)
 

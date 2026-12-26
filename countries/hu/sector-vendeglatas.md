@@ -58,9 +58,9 @@ Haszno Score: **69**/100
 
 ## Arrabona Burger Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Éttermi munkatárs](https://haszno.com/hu/allasok/kulso/515957) – Győr · **76**
+- [Éttermi munkatárs](https://haszno.com/hu/allasok/kulso/515957) – Győr · **78**
 
 ## Bafu Kft. (1)
 
@@ -232,9 +232,9 @@ Haszno Score: **68**/100
 
 ## HD Direkt Hungary Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Host/ Hostess/ Recepciós (Bp. XI.kerület)](https://haszno.com/hu/allasok/kulso/443586) – Hungary · **76**
+- [Host/ Hostess/ Recepciós (Bp. XI.kerület)](https://haszno.com/hu/allasok/kulso/443586) – Hungary · **71**
 
 ## Helita Idegenforgalmi és Szallodafenntarto Korlátolt Felelősségű (1)
 
@@ -448,9 +448,9 @@ Haszno Score: **76**/100
 
 ## Mol Nyrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Category Manager (ASM and Travel Management)](https://haszno.com/hu/allasok/kulso/650744) – Budapest · **88**
+- [Category Manager (ASM and Travel Management)](https://haszno.com/hu/allasok/kulso/650744) – Budapest · **85**
 
 ## Msc Magyarország Kft. (1)
 
@@ -520,9 +520,9 @@ Haszno Score: **74**/100
 
 ## Parizs Property Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Éjszakai recepciós (Párisi Udvar Hotel Budapest)](https://haszno.com/hu/allasok/kulso/515996) – Budapest · **71**
+- [Éjszakai recepciós (Párisi Udvar Hotel Budapest)](https://haszno.com/hu/allasok/kulso/515996) – Budapest · **73**
 
 ## Pizza Forte Kft. (3)
 
@@ -610,9 +610,9 @@ Haszno Score: **76**/100
 
 ## St Trinity Property Group (1)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
-- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **78**
+- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **74**
 
 ## Sun Palace Fitness Kft. (1)
 

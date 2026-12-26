@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-1,028 open jobs
+1,025 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,20 +28,20 @@
 ## Albertirsa (4)
 
 - [ELADÓ-PÉNZTÁROS (ALBERTIRSA)](https://haszno.com/hu/allasok/kulso/546247) – Penny Market Kft. – Albertirsa · **80**
-- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/426082) – Eatrend Kft. – Albertirsa · **79**
-- [Élelmiszerbiztonsági auditor](https://haszno.com/hu/allasok/kulso/332695) – Eatrend Kft. – Albertirsa · **81**
-- [Vezérigazgatói asszisztens](https://haszno.com/hu/allasok/kulso/254324) – Eatrend Kft. – Albertirsa · **81**
+- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/426082) – Eatrend Kft. – Albertirsa · **76**
+- [Élelmiszerbiztonsági auditor](https://haszno.com/hu/allasok/kulso/332695) – Eatrend Kft. – Albertirsa · **78**
+- [Vezérigazgatói asszisztens](https://haszno.com/hu/allasok/kulso/254324) – Eatrend Kft. – Albertirsa · **78**
 
 ## Algyo (4)
 
 - [Pénzügyi referens](https://haszno.com/hu/allasok/kulso/687702) – Texval Kft. – Algyo · **78**
 - [Műszerész](https://haszno.com/hu/allasok/kulso/532557) – Atys Co Kft. – Algyo · **71**
-- [Vállalkozási mérnök](https://haszno.com/hu/allasok/kulso/332845) – Delut Kft. – Algyo · **73**
-- [Logisztikai ügyintéző](https://haszno.com/hu/allasok/kulso/164114) – Delut Kft. – Algyo · **69**
+- [Vállalkozási mérnök](https://haszno.com/hu/allasok/kulso/332845) – Delut Kft. – Algyo · **76**
+- [Logisztikai ügyintéző](https://haszno.com/hu/allasok/kulso/164114) – Delut Kft. – Algyo · **72**
 
 ## Almasfuzito (1)
 
-- [Vizsgálólaboratóriumi technikus](https://haszno.com/hu/allasok/kulso/546228) – Mol Nyrt. – Almasfuzito · **83**
+- [Vizsgálólaboratóriumi technikus](https://haszno.com/hu/allasok/kulso/546228) – Mol Nyrt. – Almasfuzito · **80**
 
 ## Álmosd (1)
 
@@ -75,7 +75,7 @@
 
 - [Labormérnök](https://haszno.com/hu/allasok/kulso/660599) – Alphavet Zrt. – Babolna · **78**
 - [Vezetői és ügyvezetői asszisztens / Management and Executive Assistant](https://haszno.com/hu/allasok/kulso/507719) – Melon Hr Technology Kft. – Babolna · **86**
-- [Export sales manager](https://haszno.com/hu/allasok/kulso/507763) – Holland Unio Kft. – Babolna · **71**
+- [Export sales manager](https://haszno.com/hu/allasok/kulso/507763) – Holland Unio Kft. – Babolna · **73**
 - [Management &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/581932) – IKR Agrár Kft. – Bábolna, Magyarország · **76**
 - [Jogász](https://haszno.com/hu/allasok/kulso/157188) – Melon Hr Technology Kft. – Babolna · **74**
 
@@ -92,8 +92,8 @@
 - [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/686356) – Bajai Szakképzési Centrum – Baja · **76**
 - [munkaügyi ügyintéző](https://haszno.com/hu/allasok/kulso/686354) – Bajai Szakképzési Centrum – Baja · **78**
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/532424) – Bajaviz Baja és Tersege Viz és Csatornamu Kft. – Baja · **73**
-- [Gazdasági ügyintéző - Bajai SZC](https://haszno.com/hu/allasok/kulso/515959) – Bajai Szakképzési Centrum – Baja · **71**
-- [Területi fiókegység vezető - Baja](https://haszno.com/hu/allasok/kulso/475722) – Mbh Bank Nyrt. – Baja · **83**
+- [Gazdasági ügyintéző - Bajai SZC](https://haszno.com/hu/allasok/kulso/515959) – Bajai Szakképzési Centrum – Baja · **73**
+- [Területi fiókegység vezető - Baja](https://haszno.com/hu/allasok/kulso/475722) – Mbh Bank Nyrt. – Baja · **86**
 - [HR generalista](https://haszno.com/hu/allasok/kulso/400878) – Sugo Food Kft. – Baja · **75**
 - [Műszaki vezető (Épületgépész / Gépészmérnök)](https://haszno.com/hu/allasok/kulso/349564) – Baja Energetika Kft. – Baja · **70**
 - [Termékmenedzser](https://haszno.com/hu/allasok/kulso/324387) – Biokopri Kft. – Baja · **75**
@@ -138,10 +138,6 @@
 - [Energiaellenőr](https://haszno.com/hu/allasok/kulso/490909) – Opus Titasz Zrt. – Balmazujvaros · **83**
 - [Pék](https://haszno.com/hu/allasok/kulso/467528) – Balmaz Sutode Elelmiszeripari Feldolgozo és Kereskedelmi Kft. – Balmazujvaros · **81**
 
-## Bangor (1)
-
-- [No7 Advisor](https://haszno.com/hu/allasok/kulso/547971) – Boots.com – Bangor · **74**
-
 ## Barcs (1)
 
 - [2. Üzletvezető-helyettes - Barcs, Erkel F. utca 2. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/659322) – Lidl – Barcs · **84**
@@ -161,7 +157,7 @@
 - [Gyártási minőségirányítási vezető (orvostechnika)](https://haszno.com/hu/allasok/kulso/678573) – Beck And Partners Kft. – Biatorbágy · **85**
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/611983) – Sika – Biatorbágy · **80**
 - [Ügyfélszolgálati specialista/Diszpécser](https://haszno.com/hu/allasok/kulso/572090) – No Limit Logistics Kft. – Biatorbágy · **73**
-- [Értékesítési koordinátor](https://haszno.com/hu/allasok/kulso/532479) – Golden Pallet Kft. – Biatorbágy · **73**
+- [Értékesítési koordinátor](https://haszno.com/hu/allasok/kulso/532479) – Golden Pallet Kft. – Biatorbágy · **71**
 - [Pakoló – Diákmunka (Biatorbágy)](https://haszno.com/hu/allasok/kulso/499382) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Biatorbágy · **78**
 - [Senior pénzügyi kontroller](https://haszno.com/hu/allasok/kulso/475872) – Ilogistic Kft. – Biatorbágy · **73**
 - [Autószerelő - Biatorbágy](https://haszno.com/hu/allasok/kulso/434381) – Scania Hungaria Kft. – Biatorbágy · **81**
@@ -269,11 +265,11 @@
 
 ## Budapest Metropolitan Area (6)
 
-- [French Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658688) – Computacenter – Budapest Metropolitan Area · **78**
-- [German Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658687) – Computacenter – Budapest Metropolitan Area · **78**
+- [French Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658688) – Computacenter – Budapest Metropolitan Area · **80**
+- [German Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658687) – Computacenter – Budapest Metropolitan Area · **80**
 - [Senior Fixed Asset Accountant](https://haszno.com/hu/allasok/kulso/581801) – Fressnapf International Business Services – Budapest Metropolitan Area · **75**
 - [Sap Finance Control Consultant](https://haszno.com/hu/allasok/kulso/643068) – IcruitmenT – Budapest Metropolitan Area · **77**
-- [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/624265) – Computacenter – Budapest Metropolitan Area · **80**
+- [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/624265) – Computacenter – Budapest Metropolitan Area · **82**
 - [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Camunda – Budapest Metropolitan Area · remote · **69**
 
 ## Budapest V. (2)
@@ -425,13 +421,13 @@
 - [Gyorséttermi diákmunka a KFC-ben - Csömör Auchan DT](https://haszno.com/hu/allasok/kulso/629707) – Mads Marton Aron Iskolaszövetkezet – Csomor · **85**
 - [Belső biztonsági munkatárs](https://haszno.com/hu/allasok/kulso/601406) – Auchan Mh Magyarország Kft. – Csomor · **78**
 - [gondnok-karbantartó](https://haszno.com/hu/allasok/kulso/623733) – Csömör Nagyközség Önkormányzata – Csömör · **83**
-- [Process Engineer/Manufacturing Leader/Production Manager Traineeship Program](https://haszno.com/hu/allasok/kulso/332746) – Procter Gamble Hyginett Kft. Csomor – Csomor · **78**
+- [Process Engineer/Manufacturing Leader/Production Manager Traineeship Program](https://haszno.com/hu/allasok/kulso/332746) – Procter Gamble Hyginett Kft. Csomor – Csomor · **75**
 
 ## Csongrad (5)
 
-- [Épületvillamossági tervező](https://haszno.com/hu/allasok/kulso/687699) – Pannonjob Kft. – Csongrad · **85** · 🆕
+- [Épületvillamossági tervező](https://haszno.com/hu/allasok/kulso/687699) – Pannonjob Kft. – Csongrad · **88**
 - [szerelőipari szakmunkás (lakatos vagy kőműves)](https://haszno.com/hu/allasok/kulso/644714) – Alsó-Tisza-vidéki Vízügyi Igazgatóság – Csongrád · **78**
-- [Orvoslátogató (Békés/Csongrád vármegyék)](https://haszno.com/hu/allasok/kulso/507751) – Krka Magyarország Kft. – Csongrad · **66**
+- [Orvoslátogató (Békés/Csongrád vármegyék)](https://haszno.com/hu/allasok/kulso/507751) – Krka Magyarország Kft. – Csongrad · **68**
 - [Gyártástechnológus](https://haszno.com/hu/allasok/kulso/484162) – Gestamen Kutatas Fejlesztes Zrt. – Csongrad · **78**
 - [Projektvezető](https://haszno.com/hu/allasok/kulso/450603) – Humania Hrs Group Zrt. – Csongrad · **76**
 
@@ -469,25 +465,25 @@
 
 ## Dombovar (4)
 
-- [Terápiás / szociális munkatárs (Dombóvár)](https://haszno.com/hu/allasok/kulso/678571) – Baptista Tevekeny Szeretet Misszio – Dombovar · **75** · 🆕
+- [Terápiás / szociális munkatárs (Dombóvár)](https://haszno.com/hu/allasok/kulso/678571) – Baptista Tevekeny Szeretet Misszio – Dombovar · **75**
 - [Szülésznő](https://haszno.com/hu/allasok/kulso/669390) – Dombovari Szent Lukacs Kórház – Dombovar · **78**
 - [Iránytű program gyakornok](https://haszno.com/hu/allasok/kulso/589113) – Dalmand Zrt. – Dombovar · **73**
 - [Független Értékesítő - Dombóvár](https://haszno.com/hu/allasok/kulso/44072) – Teya – Dombóvár · **81**
 
 ## Dorog (6)
 
-- [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Richter Gedeon Nyrt. – Dorog · **85** · 🆕
+- [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Richter Gedeon Nyrt. – Dorog · **88** · 🆕
 - [Elektrikus](https://haszno.com/hu/allasok/kulso/686435) – Veolia – Dorog · **82**
-- [Minőségellenőrző szakértő](https://haszno.com/hu/allasok/kulso/507757) – Richter Gedeon Nyrt. – Dorog · **83**
+- [Minőségellenőrző szakértő](https://haszno.com/hu/allasok/kulso/507757) – Richter Gedeon Nyrt. – Dorog · **86**
 - [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/583606) – Veolia – Dorog · **85**
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/583604) – Veolia – Dorog · **89**
-- [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Richter Gedeon Nyrt. – Dorog · **80**
+- [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Richter Gedeon Nyrt. – Dorog · **83**
 
 ## Dömös (6)
 
 - [Ausbildung zum Kunststoff- und Kautschuktechnologen (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/672935) – Schmitt + Meissner GmbH – Dömös · **77**
 - [Educateur spécialisé H/F](https://haszno.com/hu/allasok/kulso/688921) – DITEP Marx Dormoy – Dömös · **69**
-- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Katholische Kirche in Oberösterreich – Dömös · **71**
+- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Katholische Kirche in Oberösterreich – Dömös · **66**
 - [Early Years Arabic Teacher (UAE National)](https://haszno.com/hu/allasok/kulso/652387) – Fortes Education – Dömös · **71**
 - [Bliv vores nye Administrative Trainee](https://haszno.com/hu/allasok/kulso/637747) – Energy, Ports &amp; Projects - Blue Water Shipping – Dömös · **69**
 - [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – KUMA - Kunstacademie Maldegem – Dömös · **62**
@@ -519,7 +515,7 @@
 - [Technikus – Orvostechnikai rendszerek](https://haszno.com/hu/allasok/kulso/589085) – Control X Medical Zrt. – Dunakeszi · **73**
 - [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Global Meat Kft. – Dunakeszi · **81**
 - [Beszerző](https://haszno.com/hu/allasok/kulso/524110) – Galvanize Nutrition Kft. – Dunakeszi · **73**
-- [Logisztikai Folyamatfejlesztési Szakértő](https://haszno.com/hu/allasok/kulso/507693) – Ba Ha Ma S Kft. – Dunakeszi · **76**
+- [Logisztikai Folyamatfejlesztési Szakértő](https://haszno.com/hu/allasok/kulso/507693) – Ba Ha Ma S Kft. – Dunakeszi · **78**
 - [Komissziózás és árufeltöltés Dunakeszin](https://haszno.com/hu/allasok/kulso/499386) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Dunakeszi · **78**
 - [Postai ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/375427) – Magyar Posta Zrt. – Dunakeszi · **75**
 - [Műszaki munkatárs](https://haszno.com/hu/allasok/kulso/357059) – MŰISZ Iskolaszövetkezet – Dunakeszi · **85**
@@ -530,7 +526,7 @@
 - [Projektvezető (Villamos kivitelezés)](https://haszno.com/hu/allasok/kulso/629828) – Amper Kft. – Dunaújváros · **81**
 - [Tervező mérnök](https://haszno.com/hu/allasok/kulso/629830) – Darusin Ipari Gyártó Szerelo és Szolgáltató Kft. – Dunaújváros · **78**
 - [Villanyszerelő munkatárs](https://haszno.com/hu/allasok/kulso/629762) – Amper Kft. – Dunaújváros · **81**
-- [Kereskedelmi ügyintéző - Vevőkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/515982) – Femi Drotker Kft. – Dunaújváros · **71**
+- [Kereskedelmi ügyintéző - Vevőkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/515982) – Femi Drotker Kft. – Dunaújváros · **73**
 - [Hálózati szerelő](https://haszno.com/hu/allasok/kulso/442304) – E On Del Dunantuli Aramhalozati Zrt. – Dunaújváros · **73**
 
 ## Dunavarsany (1)
@@ -633,7 +629,7 @@
 
 ## Felsodobsza (1)
 
-- [Üzemeltető elektrikus (Felsődobsza)](https://haszno.com/hu/allasok/kulso/532543) – Alteo Nyrt. – Felsodobsza · **83**
+- [Üzemeltető elektrikus (Felsődobsza)](https://haszno.com/hu/allasok/kulso/532543) – Alteo Nyrt. – Felsodobsza · **81**
 
 ## Felsolajos (1)
 
@@ -645,7 +641,7 @@
 
 ## Felsozsolca (1)
 
-- [Nyílászáró szerelő, beépítő](https://haszno.com/hu/allasok/kulso/687689) – Mikratherm Pro Kft. – Felsozsolca · **78** · 🆕
+- [Nyílászáró szerelő, beépítő](https://haszno.com/hu/allasok/kulso/687689) – Mikratherm Pro Kft. – Felsozsolca · **78**
 
 ## Fertod (1)
 
@@ -653,11 +649,11 @@
 
 ## Fhnw (1)
 
-- [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/669239) – Fachhochschule Nordwestschweiz – Fhnw · **77**
+- [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/669239) – Fachhochschule Nordwestschweiz – Fhnw · **75**
 
 ## Fifa (1)
 
-- [Technical Service Manager](https://haszno.com/hu/allasok/kulso/507696) – Federation Internationale De Football Association – Fifa · **63**
+- [Technical Service Manager](https://haszno.com/hu/allasok/kulso/507696) – Federation Internationale De Football Association – Fifa · **65**
 
 ## Fonyod (1)
 
@@ -706,18 +702,18 @@
 ## Göd (5)
 
 - [ELADÓ-PÉNZTÁROS (GÖD)](https://haszno.com/hu/allasok/kulso/546248) – Penny Market Kft. – Göd · **80**
-- [Közterületi karbantartó](https://haszno.com/hu/allasok/kulso/515945) – Telepulesellato Szervezet – Göd · **63**
+- [Közterületi karbantartó](https://haszno.com/hu/allasok/kulso/515945) – Telepulesellato Szervezet – Göd · **65**
 - [Létesítményi tűzoltó](https://haszno.com/hu/allasok/kulso/434364) – Samsung Sdi Magyarország Zrt. – Göd · **81**
 - [Koreai-magyar tolmács](https://haszno.com/hu/allasok/kulso/366651) – Samsung Sdi Magyarország Zrt. – Göd · **78**
 - [Igazgató, alapítványi általános iskola](https://haszno.com/hu/allasok/kulso/276641) – Zenit Altalanos Iskola – Göd · **75**
 
 ## Gödöllő (10)
 
-- [Univerzális tanácsadó - Gödöllő](https://haszno.com/hu/allasok/kulso/678549) – Mbh Bank Nyrt. – Gödöllő · **85** · 🆕
+- [Univerzális tanácsadó - Gödöllő](https://haszno.com/hu/allasok/kulso/678549) – Mbh Bank Nyrt. – Gödöllő · **88** · 🆕
 - [Tűzőlakatos](https://haszno.com/hu/allasok/kulso/601384) – Prohuman Zrt. – Gödöllő · **79**
-- [Jelzálog specialista - Gödöllő](https://haszno.com/hu/allasok/kulso/589152) – Mbh Bank Nyrt. – Gödöllő · **80**
+- [Jelzálog specialista - Gödöllő](https://haszno.com/hu/allasok/kulso/589152) – Mbh Bank Nyrt. – Gödöllő · **83**
 - [Planning Supervisor](https://haszno.com/hu/allasok/kulso/644127) – GSK – Gödöllő · **82**
-- [Szervizkoordinátor – épületgépészet](https://haszno.com/hu/allasok/kulso/507780) – Wagner Solar Hungaria Kft. – Gödöllő · **71**
+- [Szervizkoordinátor – épületgépészet](https://haszno.com/hu/allasok/kulso/507780) – Wagner Solar Hungaria Kft. – Gödöllő · **73**
 - [KISVÁLLALATI TANÁCSADÓ - GÖDÖLLŐ](https://haszno.com/hu/allasok/kulso/499247) – Raiffeisen Bank Zrt. – Gödöllő · **86**
 - [Vérvételi asszisztens (Gödöllő)](https://haszno.com/hu/allasok/kulso/475749) – Medicare Zrt. – Gödöllő · **86**
 - [Kiszállító(Gödöllő)](https://haszno.com/hu/allasok/kulso/459133) – Bardi Auto Zrt. – Gödöllő · **78**
@@ -750,7 +746,7 @@
 ## Gyömrő (2)
 
 - [ügyfélponti tanácsadó - Gyömrő](https://haszno.com/hu/allasok/kulso/450626) – K H Bank Zrt. – Gyömrő · **83**
-- [Univerzális tanácsadó - Gyömrő](https://haszno.com/hu/allasok/kulso/171062) – Mbh Bank Nyrt. – Gyömrő · **75**
+- [Univerzális tanácsadó - Gyömrő](https://haszno.com/hu/allasok/kulso/171062) – Mbh Bank Nyrt. – Gyömrő · **78**
 
 ## Gyöngyös (10)
 
@@ -785,10 +781,10 @@
 ## Hajdúböszörmény (6)
 
 - [Hegesztő/Hegesztőrobot operátor](https://haszno.com/hu/allasok/kulso/629765) – Kupmet Kft. – Hajdúböszörmény · **78**
-- [Jelzálog tanácsadó - Hajdúböszörmény](https://haszno.com/hu/allasok/kulso/589148) – Mbh Bank Nyrt. – Hajdúböszörmény · **80**
+- [Jelzálog tanácsadó - Hajdúböszörmény](https://haszno.com/hu/allasok/kulso/589148) – Mbh Bank Nyrt. – Hajdúböszörmény · **83**
 - [Állategészségőr - inszeminátor](https://haszno.com/hu/allasok/kulso/426220) – Hajduboszormenyi Mezogazdasagi Zartkoruen Mukodo Reszvenytarsasag – Hajdúböszörmény · **79**
-- [Univerzális tanácsadó - Hajdúböszörmény](https://haszno.com/hu/allasok/kulso/426099) – Mbh Bank Nyrt. – Hajdúböszörmény · **83**
-- [Fiókvezető - Hajdúböszörmény, Balmazújváros](https://haszno.com/hu/allasok/kulso/392317) – Mbh Bank Nyrt. – Hajdúböszörmény · **80**
+- [Univerzális tanácsadó - Hajdúböszörmény](https://haszno.com/hu/allasok/kulso/426099) – Mbh Bank Nyrt. – Hajdúböszörmény · **86**
+- [Fiókvezető - Hajdúböszörmény, Balmazújváros](https://haszno.com/hu/allasok/kulso/392317) – Mbh Bank Nyrt. – Hajdúböszörmény · **83**
 - [Vágóhíd vezető](https://haszno.com/hu/allasok/kulso/129084) – Hajduboszormenyi Mezogazdasagi Zartkoruen Mukodo Reszvenytarsasag – Hajdúböszörmény · **72**
 
 ## Hajdúnánás (1)
@@ -798,13 +794,13 @@
 ## Hajdusamson (2)
 
 - [Szakács](https://haszno.com/hu/allasok/kulso/641785) – Sapex Duett Kft. – Hajdusamson · **78**
-- [Univerzális tanácsadó - Hajdúsámson](https://haszno.com/hu/allasok/kulso/589153) – Mbh Bank Nyrt. – Hajdusamson · **80**
+- [Univerzális tanácsadó - Hajdúsámson](https://haszno.com/hu/allasok/kulso/589153) – Mbh Bank Nyrt. – Hajdusamson · **83**
 
 ## Hajdúszoboszló (9)
 
-- [Jövedelem és TB elszámolási munkatárs](https://haszno.com/hu/allasok/kulso/660630) – Optesz Opus Zrt. – Hajdúszoboszló · **81**
+- [Jövedelem és TB elszámolási munkatárs](https://haszno.com/hu/allasok/kulso/660630) – Optesz Opus Zrt. – Hajdúszoboszló · **83**
 - [Gyógypedagógus (értelmileg akadályozottak pedagógiája szakirányon)](https://haszno.com/hu/allasok/kulso/686433) – Berettyóújfalui Tankerületi Központ – Hajdúszoboszló · **67**
-- [Számviteli beszámolási munkatárs](https://haszno.com/hu/allasok/kulso/515966) – Optesz Opus Zrt. – Hajdúszoboszló · **79**
+- [Számviteli beszámolási munkatárs](https://haszno.com/hu/allasok/kulso/515966) – Optesz Opus Zrt. – Hajdúszoboszló · **81**
 - [Bolti dolgozó - Hajdúszoboszló, Dózsa György út 62. (6,4 órás munkarend)](https://haszno.com/hu/allasok/kulso/497707) – Lidl – Hajdúszoboszló · **77**
 - [Gazdasági igazgató](https://haszno.com/hu/allasok/kulso/442332) – Leier Hungaria Kft. – Hajdúszoboszló · **76**
 - [Recepciós](https://haszno.com/hu/allasok/kulso/349491) – Geotherm Udulo Kft. – Hajdúszoboszló · **78**
@@ -837,7 +833,7 @@
 
 ## Hódmezővásárhely (3)
 
-- [Process Manager Supply Chain Management](https://haszno.com/hu/allasok/kulso/687701) – Villeroy Boch Magyarország Kft. – Hódmezővásárhely · **81** · 🆕
+- [Process Manager Supply Chain Management](https://haszno.com/hu/allasok/kulso/687701) – Villeroy Boch Magyarország Kft. – Hódmezővásárhely · **81**
 - [Expert Customer &amp; SCM Excellence](https://haszno.com/hu/allasok/kulso/532478) – Villeroy Boch Magyarország Kft. – Hódmezővásárhely · **76**
 - [univerzális tanácsadó - Hódmezővásárhely](https://haszno.com/hu/allasok/kulso/450624) – K H Bank Zrt. – Hódmezővásárhely · **78**
 
@@ -885,11 +881,6 @@
 
 - [Telepvezető helyettes - sertéstelep](https://haszno.com/hu/allasok/kulso/629741) – Pig And Hus Kft. – Ilk · **78**
 
-## Imola (BO) (2)
-
-- [HR GENERALIST (SOST. MATERNITA') - IMOLA (BO)](https://haszno.com/hu/allasok/kulso/548042) – Humangest SpA Filiale di Bologna – Imola (BO) · **62**
-- [RETRATTILISTA (M/F)](https://haszno.com/hu/allasok/kulso/546823) – Job Camere Filiale di Bologna – Imola (BO) · **57**
-
 ## Indust (1)
 
 - [Product Industrialization &amp; Supplier Quality Manager High Volume High Speed](https://haszno.com/hu/allasok/kulso/499301) – Https Accelleron Wd Myworkdayjobs Com Accelleron Job Che Baden Product – Indust · **65**
@@ -911,12 +902,12 @@
 ## Jaszarokszallas (7)
 
 - [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641815) – Furge Diak Iskolaszövetkezet – Jaszarokszallas · **85**
-- [Kategória beszerző](https://haszno.com/hu/allasok/kulso/546214) – Rosenberger Magyarország Kft. – Jaszarokszallas · **80**
+- [Kategória beszerző](https://haszno.com/hu/allasok/kulso/546214) – Rosenberger Magyarország Kft. – Jaszarokszallas · **78**
 - [Jászárokszállás - Boltvezető, Kereskedelem](https://haszno.com/hu/allasok/kulso/575339) – Rossmann HU – Jászárokszállás · **75**
 - [HR Specialista (Bérszámfejtés)](https://haszno.com/hu/allasok/kulso/490936) – Haier Magyarország Hutogepgyarto Kft. – Jaszarokszallas · **73**
 - [Beszerzési gyakornok](https://haszno.com/hu/allasok/kulso/490938) – Furge Diak Iskolaszövetkezet – Jaszarokszallas · **78**
-- [SAP folyamatfejlesztő](https://haszno.com/hu/allasok/kulso/484041) – Rosenberger Magyarország Kft. – Jaszarokszallas · **83**
-- [Termelési SAP koordinátor](https://haszno.com/hu/allasok/kulso/171026) – Rosenberger Magyarország Kft. – Jaszarokszallas · **75**
+- [SAP folyamatfejlesztő](https://haszno.com/hu/allasok/kulso/484041) – Rosenberger Magyarország Kft. – Jaszarokszallas · **81**
+- [Termelési SAP koordinátor](https://haszno.com/hu/allasok/kulso/171026) – Rosenberger Magyarország Kft. – Jaszarokszallas · **73**
 
 ## Jászberény (9)
 
@@ -970,7 +961,7 @@
 
 - [Üzemelésvezető](https://haszno.com/hu/allasok/kulso/687533) – Pannon Viz Zrt. – Kapuvar · **83** · 🆕
 - [ügyfélponti tanácsadó - KAPUVÁR](https://haszno.com/hu/allasok/kulso/650718) – K H Bank Zrt. – Kapuvar · **85**
-- [Univerzális tanácsadó - Kapuvár](https://haszno.com/hu/allasok/kulso/546173) – Mbh Bank Nyrt. – Kapuvar · **80**
+- [Univerzális tanácsadó - Kapuvár](https://haszno.com/hu/allasok/kulso/546173) – Mbh Bank Nyrt. – Kapuvar · **83**
 - [Eladó-pénztáros (Kapuvár)](https://haszno.com/hu/allasok/kulso/261396) – Pepco Hungary Kft. – Kapuvar · **78**
 
 ## Karancskeszi (1)
@@ -1029,7 +1020,7 @@
 ## Kisber (5)
 
 - [Pénzügyi adminisztátor - diákmunka](https://haszno.com/hu/allasok/kulso/678524) – Mind-Diák Iskolaszövetkezet – Kisber · **85** · 🆕
-- [Univerzális tanácsadó - Kisbér](https://haszno.com/hu/allasok/kulso/546222) – Mbh Bank Nyrt. – Kisber · **80**
+- [Univerzális tanácsadó - Kisbér](https://haszno.com/hu/allasok/kulso/546222) – Mbh Bank Nyrt. – Kisber · **83**
 - [Termelési operátor](https://haszno.com/hu/allasok/kulso/507775) – Melon Hr Technology Kft. – Kisber · **86**
 - [Pénzügyi adminisztrátor](https://haszno.com/hu/allasok/kulso/405086) – Mind-Diák Iskolaszövetkezet – Kisbér · **83**
 - [Pénzügyi adminisztátor](https://haszno.com/hu/allasok/kulso/562059) – Mind-Diák Iskolaszövetkezet – Kisbér · **75**
@@ -1230,7 +1221,7 @@
 
 - [Eladó-pénztáros (Maglód)](https://haszno.com/hu/allasok/kulso/546255) – Pepco Hungary Kft. – Maglod · **83**
 - [Komissziós/árufeltöltő - Maglód](https://haszno.com/hu/allasok/kulso/499383) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Maglod · **78**
-- [Látszerész/ Eladó](https://haszno.com/hu/allasok/kulso/490969) – Juszt Optika Kft. – Maglod · **76**
+- [Látszerész/ Eladó](https://haszno.com/hu/allasok/kulso/490969) – Juszt Optika Kft. – Maglod · **73**
 - [Raktári szemléző - Diákmunka](https://haszno.com/hu/allasok/kulso/475861) – Prodiák Iskolaszövetkezet – Maglod · **81**
 - [Éttermi munkatárs - Maglód Auchan](https://haszno.com/hu/allasok/kulso/442389) – Kfc – Maglod · **75**
 - [Logisztikai kontroller](https://haszno.com/hu/allasok/kulso/434432) – Foxpost Kft. – Maglod · **83**
@@ -1254,7 +1245,7 @@
 
 ## Marcalto (1)
 
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/507617) – Agroprodukt Zrt. – Marcalto · **71**
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/507617) – Agroprodukt Zrt. – Marcalto · **73**
 
 ## Mariapocs (2)
 
@@ -1268,7 +1259,7 @@
 ## Martonvasar (2)
 
 - [Director General of the Centre for Agricultural Research (CAR)](https://haszno.com/hu/allasok/kulso/601377) – Hun Ren Magyar Kutatasi Halozat – Martonvasar · **68**
-- [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/157244) – Areh Contabilita Creativa Kft. – Martonvasar · **66**
+- [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/157244) – Areh Contabilita Creativa Kft. – Martonvasar · **69**
 
 ## Mátészalka (4)
 
@@ -1299,7 +1290,7 @@
 
 ## Mogyorod (2)
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/515934) – Laura Vicuna Romai Katolikus Ovoda – Mogyorod · **76**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/515934) – Laura Vicuna Romai Katolikus Ovoda – Mogyorod · **78**
 - [Irodavezető](https://haszno.com/hu/allasok/kulso/450602) – Mania Fitness Kft. – Mogyorod · **73**
 
 ## Mohacs (3)
@@ -1326,9 +1317,9 @@
 ## Mosonmagyaróvár (8)
 
 - [Gyorséttermi diákmunka a KFC-ben - Mosonmagyaróvár DT](https://haszno.com/hu/allasok/kulso/687512) – Mads Marton Aron Iskolaszövetkezet – Mosonmagyaróvár · **85** · 🆕
-- [Szerviztechnikus, szerelő](https://haszno.com/hu/allasok/kulso/601465) – Czencz és Tarsai Szolgáltató és Kereskedelmi Kft. – Mosonmagyaróvár · **76**
+- [Szerviztechnikus, szerelő](https://haszno.com/hu/allasok/kulso/601465) – Czencz és Tarsai Szolgáltató és Kereskedelmi Kft. – Mosonmagyaróvár · **78**
 - [Ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/572083) – Borondy Zsuzsanna Erzsebet – Mosonmagyaróvár · **68**
-- [Műszaki előkészítő, értékesítő mérnök](https://haszno.com/hu/allasok/kulso/515997) – Czencz és Tarsai Szolgáltató és Kereskedelmi Kft. – Mosonmagyaróvár · **74**
+- [Műszaki előkészítő, értékesítő mérnök](https://haszno.com/hu/allasok/kulso/515997) – Czencz és Tarsai Szolgáltató és Kereskedelmi Kft. – Mosonmagyaróvár · **76**
 - [Falugazdász tanácsadó (Mosonmagyaróvár)](https://haszno.com/hu/allasok/kulso/507614) – Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara – Mosonmagyaróvár · **73**
 - [ÁRUHÁZVEZETŐ-HELYETTES (MOSONMAGYARÓVÁR)](https://haszno.com/hu/allasok/kulso/575351) – VÖRÖSKŐ Kft. – Mosonmagyaróvár · **83**
 - [Éttermi munkatárs - Mosonmagyaróvár](https://haszno.com/hu/allasok/kulso/442312) – Fresh Corner Restaurants Kft. – Mosonmagyaróvár · **76**
@@ -1340,7 +1331,7 @@
 
 ## Nagyatad (1)
 
-- [Univerzális tanácsadó - Nagyatád](https://haszno.com/hu/allasok/kulso/589154) – Mbh Bank Nyrt. – Nagyatad · **80**
+- [Univerzális tanácsadó - Nagyatád](https://haszno.com/hu/allasok/kulso/589154) – Mbh Bank Nyrt. – Nagyatad · **83**
 
 ## Nagyigmand (2)
 
@@ -1415,7 +1406,7 @@
 
 ## O (2)
 
-- [Telefonos értékesítő](https://haszno.com/hu/allasok/kulso/515976) – European Learning Agency Sp Z O – O · **71**
+- [Telefonos értékesítő](https://haszno.com/hu/allasok/kulso/515976) – European Learning Agency Sp Z O – O · **73**
 - [E-commerce és marketing szakember - magyar piac](https://haszno.com/hu/allasok/kulso/475830) – Kodano Optyk Sp Z O – O · **78**
 
 ## OR (3)
@@ -1488,7 +1479,7 @@
 - [Kontrolling szakértő](https://haszno.com/hu/allasok/kulso/546291) – Mvm Informatika Zrt. – Paks · **78**
 - [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/575358) – Duna Aszfalt Zrt. – Paks · **73**
 - [Ütemterv- és pénzügyi koordinátor](https://haszno.com/hu/allasok/kulso/575337) – Duna Aszfalt Zrt. – Paks · **73**
-- [Mikro- és kisvállalati specialista - Paks](https://haszno.com/hu/allasok/kulso/491015) – Mbh Bank Nyrt. – Paks · **83**
+- [Mikro- és kisvállalati specialista - Paks](https://haszno.com/hu/allasok/kulso/491015) – Mbh Bank Nyrt. – Paks · **86**
 - [Ütemterv- és pénzügyi koordinátor](https://haszno.com/hu/allasok/kulso/491016) – Duna Aszfalt Zrt. – Paks · **81**
 - [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/491017) – Duna Aszfalt Zrt. – Paks · **81**
 - [Hentes (Paks)](https://haszno.com/hu/allasok/kulso/491020) – Real Hungaria Élelmiszer Kft. – Paks · **76**
@@ -1541,9 +1532,9 @@
 
 ## Perbal (3)
 
-- [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Tovabb Elni Egyesulet – Perbal · **76**
-- [Ápoló](https://haszno.com/hu/allasok/kulso/516026) – Tovabb Elni Egyesulet – Perbal · **74**
-- [Takarító](https://haszno.com/hu/allasok/kulso/515946) – Tovabb Elni Egyesulet – Perbal · **74**
+- [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Tovabb Elni Egyesulet – Perbal · **78**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/516026) – Tovabb Elni Egyesulet – Perbal · **76**
+- [Takarító](https://haszno.com/hu/allasok/kulso/515946) – Tovabb Elni Egyesulet – Perbal · **76**
 
 ## Pest (9)
 
@@ -1589,7 +1580,7 @@
 
 ## Polgar (1)
 
-- [Művezető](https://haszno.com/hu/allasok/kulso/516010) – Erv Eszakmagyarorszagi Regionalis Vizmuvek Zrt. – Polgar · **71**
+- [Művezető](https://haszno.com/hu/allasok/kulso/516010) – Erv Eszakmagyarorszagi Regionalis Vizmuvek Zrt. – Polgar · **73**
 
 ## Polgardi (1)
 
@@ -1633,19 +1624,19 @@
 
 ## Radockolked (1)
 
-- [Permetezőgép-kezelő szakember](https://haszno.com/hu/allasok/kulso/507618) – Agroradoc Kft. – Radockolked · **76**
+- [Permetezőgép-kezelő szakember](https://haszno.com/hu/allasok/kulso/507618) – Agroradoc Kft. – Radockolked · **78**
 
 ## Recruitment (9)
 
-- [Operations &amp; Admin Assistant (Koreai nyelvtudással)](https://haszno.com/hu/allasok/kulso/678528) – Grafton – Recruitment · **77** · 🆕
-- [German Speaking Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/660537) – Grafton – Recruitment · **77**
-- [Middleware Engineer](https://haszno.com/hu/allasok/kulso/660498) – Grafton – Recruitment · **77**
-- [AP Team Leader](https://haszno.com/hu/allasok/kulso/650863) – Grafton – Recruitment · **77**
-- [Treasury Specialist](https://haszno.com/hu/allasok/kulso/650864) – Grafton – Recruitment · **77**
-- [French/Dutch Speaking HR Administration Specialist](https://haszno.com/hu/allasok/kulso/650784) – Grafton – Recruitment · **77**
-- [French speaking talent pool](https://haszno.com/hu/allasok/kulso/619777) – Grafton – Recruitment · **77**
-- [Sales Order Coordinator (French or German speaking)](https://haszno.com/hu/allasok/kulso/619779) – Grafton – Recruitment · **77**
-- [Customer Master Data Specialist](https://haszno.com/hu/allasok/kulso/589142) – Grafton – Recruitment · **72**
+- [Operations &amp; Admin Assistant (Koreai nyelvtudással)](https://haszno.com/hu/allasok/kulso/678528) – Grafton – Recruitment · **75** · 🆕
+- [German Speaking Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/660537) – Grafton – Recruitment · **75**
+- [Middleware Engineer](https://haszno.com/hu/allasok/kulso/660498) – Grafton – Recruitment · **75**
+- [AP Team Leader](https://haszno.com/hu/allasok/kulso/650863) – Grafton – Recruitment · **75**
+- [Treasury Specialist](https://haszno.com/hu/allasok/kulso/650864) – Grafton – Recruitment · **75**
+- [French/Dutch Speaking HR Administration Specialist](https://haszno.com/hu/allasok/kulso/650784) – Grafton – Recruitment · **75**
+- [French speaking talent pool](https://haszno.com/hu/allasok/kulso/619777) – Grafton – Recruitment · **75**
+- [Sales Order Coordinator (French or German speaking)](https://haszno.com/hu/allasok/kulso/619779) – Grafton – Recruitment · **75**
+- [Customer Master Data Specialist](https://haszno.com/hu/allasok/kulso/589142) – Grafton – Recruitment · **70**
 
 ## Remote - Hungary (1)
 
@@ -1678,7 +1669,7 @@
 
 - [Kazángépész](https://haszno.com/hu/allasok/kulso/484143) – Kisero Energiaszolgaltato Kft. – Sajobabony · **73**
 - [Kőműves](https://haszno.com/hu/allasok/kulso/484146) – Svip Sajobabonyi Vegyipari Park Nonprofit Kft. – Sajobabony · **73**
-- [Rendszerkezelő](https://haszno.com/hu/allasok/kulso/467506) – Emk Eszak Magyarországi Kornyezetvedelmi Kft. – Sajobabony · **76**
+- [Rendszerkezelő](https://haszno.com/hu/allasok/kulso/467506) – Emk Eszak Magyarországi Kornyezetvedelmi Kft. – Sajobabony · **73**
 
 ## Sajoecseg (1)
 
@@ -1693,7 +1684,7 @@
 - [Üzletvezető helyettes - Salgótarján, Stop Shop](https://haszno.com/hu/allasok/kulso/442376) – Tedi Arukereskedelmi Kft. – Salgótarján · **78**
 - [Üzletvezető - Salgótarján, Stop Shop](https://haszno.com/hu/allasok/kulso/442377) – Tedi Arukereskedelmi Kft. – Salgótarján · **78**
 - [KISVÁLLALATI TANÁCSADÓ - SALGÓTARJÁN](https://haszno.com/hu/allasok/kulso/426098) – Raiffeisen Bank Zrt. – Salgótarján · **86**
-- [Pénzügyi tanácsadó - Salgótarján](https://haszno.com/hu/allasok/kulso/341178) – Mbh Bank Nyrt. – Salgótarján · **75**
+- [Pénzügyi tanácsadó - Salgótarján](https://haszno.com/hu/allasok/kulso/341178) – Mbh Bank Nyrt. – Salgótarján · **78**
 - [Csoportvezető Salgótarján új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/248628) – Lpp Hungary Kft. – Salgótarján · **78**
 - [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Orszagos Rendor Fokapitanysag – Salgótarján · **62**
 - [Üzletvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/129133) – Pepco Hungary Kft. – Salgótarján · **74**
@@ -1767,7 +1758,7 @@
 - [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/540339) – VELUX – Sopron · **71**
 - [Szerelő](https://haszno.com/hu/allasok/kulso/484023) – Aqua Filt Viz és Uszodatechnikai Kft. – Sopron · **76**
 - [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/484085) – Aqua Filt Viz és Uszodatechnikai Kft. – Sopron · **81**
-- [Parkoló ellenőr](https://haszno.com/hu/allasok/kulso/467542) – Sopron Holding Vagyonkezelo Zrt. – Sopron · **76**
+- [Parkoló ellenőr](https://haszno.com/hu/allasok/kulso/467542) – Sopron Holding Vagyonkezelo Zrt. – Sopron · **73**
 - [Rendszerüzemeltető mérnök (diszpécser)](https://haszno.com/hu/allasok/kulso/375420) – Soproni Vizmu Zrt. – Sopron · **75**
 - [Üzletvezető helyettes - Sopron](https://haszno.com/hu/allasok/kulso/341121) – Tedi Arukereskedelmi Kft. – Sopron · **75**
 - [Üzletvezető - Sopron](https://haszno.com/hu/allasok/kulso/341123) – Tedi Arukereskedelmi Kft. – Sopron · **75**
@@ -1797,10 +1788,10 @@
 - [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – MOL Group – Százhalombatta · **80**
 - [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – MOL Group – Százhalombatta · **80**
 - [MDM és Katalógus Menedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/610150) – MOL Group – Százhalombatta · **80**
-- [Polyol Production Process Development Leader](https://haszno.com/hu/allasok/kulso/484087) – Mol Nyrt. – Százhalombatta · **81**
+- [Polyol Production Process Development Leader](https://haszno.com/hu/allasok/kulso/484087) – Mol Nyrt. – Százhalombatta · **78**
 - [Kirendeltségvezető (Százhalombatta)](https://haszno.com/hu/allasok/kulso/383846) – Civil Zrt. – Százhalombatta · **78**
 - [Környezetvédelmi koordinátor](https://haszno.com/hu/allasok/kulso/332696) – Dunastyr Zrt. – Százhalombatta · **75**
-- [Gyakorlati oktató – gépész](https://haszno.com/hu/allasok/kulso/300300) – Mol Nyrt. – Százhalombatta · **78**
+- [Gyakorlati oktató – gépész](https://haszno.com/hu/allasok/kulso/300300) – Mol Nyrt. – Százhalombatta · **75**
 
 ## Szécsény (1)
 
@@ -1851,7 +1842,7 @@
 
 - [OMS Champion &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/687693) – Dhl Supply Chain Magyarország Kft. – Szirmabesenyo · **86**
 - [Chef/konyhafőnök - Miskolc](https://haszno.com/hu/allasok/kulso/532540) – Delirest Magyarország Kft. – Szirmabesenyo · **78**
-- [Kárügyintéző](https://haszno.com/hu/allasok/kulso/515973) – Mbm Auto Kft. – Szirmabesenyo · **76**
+- [Kárügyintéző](https://haszno.com/hu/allasok/kulso/515973) – Mbm Auto Kft. – Szirmabesenyo · **78**
 - [Készletgazdálkodási és Operációs Lead](https://haszno.com/hu/allasok/kulso/276538) – Dhl Supply Chain Magyarország Kft. – Szirmabesenyo · **81**
 
 ## Szlovák Köztársaság (1)
@@ -1904,7 +1895,7 @@
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629754) – Fogaskerekgyar Kft. – Tata · **78**
 - [Wolt futár diákmunka – Suli mellett, Tata](https://haszno.com/hu/allasok/kulso/601388) – Mads Marton Aron Iskolaszövetkezet – Tata · **80**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516025) – Shell Hungary Kereskedelmi Zrt. – Tata · **78**
-- [Kereskedelmi vezető](https://haszno.com/hu/allasok/kulso/507758) – Vents Hungary Bodorvent Kft. – Tata · **71**
+- [Kereskedelmi vezető](https://haszno.com/hu/allasok/kulso/507758) – Vents Hungary Bodorvent Kft. – Tata · **73**
 - [Lézerhegesztő és hegesztőrobot kezelő](https://haszno.com/hu/allasok/kulso/490942) – Pannon Lezer Muhely Kft. – Tata · **73**
 - [Teljes körű könyvelő](https://haszno.com/hu/allasok/kulso/490943) – Beck And Partners Kft. – Tata · **78**
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/484024) – Shell Hungary Kereskedelmi Zrt. – Tata · **78**
@@ -1923,8 +1914,8 @@
 
 ## Tihany (2)
 
-- [Junior Rendszergazda](https://haszno.com/hu/allasok/kulso/601426) – Club Tihany Zrt. – Tihany · **76**
-- [Masszőr](https://haszno.com/hu/allasok/kulso/516029) – Club Tihany Zrt. – Tihany · **74**
+- [Junior Rendszergazda](https://haszno.com/hu/allasok/kulso/601426) – Club Tihany Zrt. – Tihany · **78**
+- [Masszőr](https://haszno.com/hu/allasok/kulso/516029) – Club Tihany Zrt. – Tihany · **76**
 
 ## Tiszabercel (1)
 
@@ -1932,7 +1923,7 @@
 
 ## Tiszafüred (2)
 
-- [Junior Supply Planner](https://haszno.com/hu/allasok/kulso/341151) – Nova Human Resources Kft. – Tiszafüred · **78**
+- [Junior Supply Planner](https://haszno.com/hu/allasok/kulso/341151) – Nova Human Resources Kft. – Tiszafüred · **75**
 - [Eladó-pénztáros (Tiszafüred)](https://haszno.com/hu/allasok/kulso/276567) – Pepco Hungary Kft. – Tiszafüred · **83**
 
 ## Tiszakecske (4)
@@ -1998,7 +1989,7 @@
 
 ## Turkeve (3)
 
-- [Projektmérnök](https://haszno.com/hu/allasok/kulso/641813) – Reed Magyarország Kft. – Turkeve · **83**
+- [Projektmérnök](https://haszno.com/hu/allasok/kulso/641813) – Reed Magyarország Kft. – Turkeve · **86**
 - [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/490926) – Adecco Kft. – Turkeve · **78**
 - [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/490930) – Trenkwalder – Turkeve · **70**
 
@@ -2030,7 +2021,7 @@
 - [Adjoint au chef d'équipe restauration entretien scolaire 31,5/35 - CDD (H/F)](https://haszno.com/hu/allasok/kulso/686371) – education – Vác · **69**
 - [Adminisztrátor (Váci út, Budapest )](https://haszno.com/hu/allasok/kulso/632452) – Praktiker – Vác · **74**
 - [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Bernath Kalman Reformatus Gimnazium – Vác · **83**
-- [Pénzügyi tanácsadó - Vác](https://haszno.com/hu/allasok/kulso/571936) – Mbh Bank Nyrt. – Vác · **80**
+- [Pénzügyi tanácsadó - Vác](https://haszno.com/hu/allasok/kulso/571936) – Mbh Bank Nyrt. – Vác · **83**
 - [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Bernath Kalman Reformatus Gimnazium – Vác · **86**
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Váci Tankerületi Központ – Vác · **73**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Bernath Kalman Reformatus Gimnazium – Vác · **81**

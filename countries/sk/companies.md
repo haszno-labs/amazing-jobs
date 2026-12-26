@@ -268,11 +268,11 @@ Haszno Score: **76**/100
 
 ## AbbVie (3)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
 - [Customer Excellence Strategy Manager CZ/SK](https://haszno.com/hu/allasok/kulso/581902) – Karadžičova 7243/10, Bratislava · **74**
-- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **63**
-- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **63**
+- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **65**
+- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **65**
 
 ## ableneo Slovensko s.r.o. (1)
 
@@ -375,12 +375,6 @@ Haszno Score: **75**/100
 - [Elektrikár/ka](https://haszno.com/hu/allasok/kulso/582043) – Cukrovarská 8/32, Trebišov · **77**
 - [Production Planner (m/f)](https://haszno.com/hu/allasok/kulso/576408) – Cukrovarská 8/32, Trebišov · **77**
 
-## ADECCO RESURSE UMANE SRL (1)
-
-Haszno Score: **82**/100
-
-- [Local System Administrator](https://haszno.com/hu/allasok/kulso/547840) – Slatina (Olt) · **82**
-
 ## ADELE s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -395,10 +389,10 @@ Haszno Score: **71**/100
 
 ## Adient (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **78**
-- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **73**
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **80**
+- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **75**
 
 ## Adient Slovakia s.r.o. (2)
 
@@ -998,11 +992,11 @@ Haszno Score: **66**/100
 
 ## Alfa Laval (3)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **78**
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **74**
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **59**
+- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **80**
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **76**
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **61**
 
 ## Alfacable Slovakia s. r. o. (1)
 
@@ -1384,12 +1378,6 @@ Haszno Score: **72**/100
 Haszno Score: **64**/100
 
 - [Servisný technik/technička poľnohospodárskych strojov - stredisko Hontianske Moravce](https://haszno.com/hu/allasok/kulso/582257) – Nitriansky kraj · **64**
-
-## Annsam AB (1)
-
-Haszno Score: **75**/100
-
-- [AnnSam söker sjuksköterskor till statlig myndighet i Sala!](https://haszno.com/hu/allasok/kulso/542724) – Sala · **75**
 
 ## ANRICO, s.r.o. (1)
 
@@ -2288,12 +2276,6 @@ Haszno Score: **58**/100
 
 - [Automechanik/automechanička](https://haszno.com/hu/allasok/kulso/594511) – Bratislavská 2, Nitra · **58**
 
-## Avonova Hälsa AB (1)
-
-Haszno Score: **73**/100
-
-- [Avonova Hälsa söker Läkare i Sala/Västerås](https://haszno.com/hu/allasok/kulso/542470) – Sala · **73**
-
 ## AVOS auto (1)
 
 Haszno Score: **64**/100
@@ -2337,9 +2319,9 @@ Haszno Score: **66**/100
 
 ## Ayvens (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **72**
+- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **74**
 
 ## AZ CAR, s.r.o. (5)
 
@@ -2781,13 +2763,13 @@ Haszno Score: **66**/100
 
 ## Bekaert (5)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Priemyselný/á inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/633393) – Sládkovičovo · **78**
-- [Prevádzkový/á elektrikár/ka Junior/Senior](https://haszno.com/hu/allasok/kulso/609043) – Hlohovec · **78**
-- [Výrobný/á operátor/ka - privítame ťa nástupným bonusom 1000 €](https://haszno.com/hu/allasok/kulso/590261) – Hlohovec · **73**
-- [Pridaj sa k nám ako výrobný/á operátor/ka. Okrem atraktívnej mzdy ti vieme ponúknuť aj stabilné zamestnanie v priateľskom kolektíve.](https://haszno.com/hu/allasok/kulso/576377) – Sládkovičovo · **73**
-- [Špecialista/Špecialistka opráv a konštrukcií](https://haszno.com/hu/allasok/kulso/547702) – Sládkovičovo · **76**
+- [Priemyselný/á inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/633393) – Sládkovičovo · **76**
+- [Prevádzkový/á elektrikár/ka Junior/Senior](https://haszno.com/hu/allasok/kulso/609043) – Hlohovec · **76**
+- [Výrobný/á operátor/ka - privítame ťa nástupným bonusom 1000 €](https://haszno.com/hu/allasok/kulso/590261) – Hlohovec · **71**
+- [Pridaj sa k nám ako výrobný/á operátor/ka. Okrem atraktívnej mzdy ti vieme ponúknuť aj stabilné zamestnanie v priateľskom kolektíve.](https://haszno.com/hu/allasok/kulso/576377) – Sládkovičovo · **71**
+- [Špecialista/Špecialistka opráv a konštrukcií](https://haszno.com/hu/allasok/kulso/547702) – Sládkovičovo · **74**
 
 ## Bel Power Solutions, s.r.o. (4)
 
@@ -4763,9 +4745,9 @@ Haszno Score: **62**/100
 
 ## Continental (1)
 
-Haszno Score: **44**/100
+Haszno Score: **46**/100
 
-- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **44**
+- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **46**
 
 ## Continental Tires Slovakia, s.r.o. (7)
 
@@ -5645,11 +5627,11 @@ Haszno Score: **71**/100
 
 ## Dell Technologies (3)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Data Scientist - Applied AI](https://haszno.com/hu/allasok/kulso/553416) – Bratislava · **60**
-- [Senior Data &amp; AI Integration Engineer](https://haszno.com/hu/allasok/kulso/553415) – Bratislava · **60**
-- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **61**
+- [Data Scientist - Applied AI](https://haszno.com/hu/allasok/kulso/553416) – Bratislava · **62**
+- [Senior Data &amp; AI Integration Engineer](https://haszno.com/hu/allasok/kulso/553415) – Bratislava · **62**
+- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **63**
 
 ## Deloitte (15)
 

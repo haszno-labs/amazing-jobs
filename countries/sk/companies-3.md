@@ -2014,9 +2014,9 @@ Haszno Score: **74**/100
 
 ## Mubea (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Elektroúdržbár](https://haszno.com/hu/allasok/kulso/504564) – Slovakia · **56**
+- [Elektroúdržbár](https://haszno.com/hu/allasok/kulso/504564) – Slovakia · **58**
 
 ## MUDYS, s. r. o. (1)
 
@@ -3280,9 +3280,9 @@ Haszno Score: **62**/100
 
 ## Oniverse (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **64**
+- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **66**
 
 ## Onkologický ústav sv. Alžbety, s.r.o. (1)
 
@@ -6092,12 +6092,6 @@ Haszno Score: **69**/100
 
 - [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **69**
 
-## RockFast (1)
-
-Haszno Score: **66**/100
-
-- [Marketingový manažer s možností růstu](https://haszno.com/hu/allasok/kulso/544388) – Teplice · **66**
-
 ## ROCKWOOL Slovensko, s.r.o. (1)
 
 Haszno Score: **76**/100
@@ -6368,13 +6362,6 @@ Haszno Score: **79**/100
 
 - [Údržbár, Elektromechanik / TOP / Zvýšená mzda](https://haszno.com/hu/allasok/kulso/576590) – Horný Hričov · **77**
 - [Pracovník dvora](https://haszno.com/hu/allasok/kulso/574836) – Cesta do Hanisky, Šaca · **80**
-
-## Sala kommun (2)
-
-Haszno Score: **67**/100
-
-- [Miljösamordnare till Bygg- och miljöenheten i Sala](https://haszno.com/hu/allasok/kulso/542270) – Sala · **67**
-- [Miljö- och hälsoskyddsinspektör med inriktning miljöskydd](https://haszno.com/hu/allasok/kulso/541955) – Sala · **67**
 
 ## Šalátovo Hormi s. r. o. (1)
 

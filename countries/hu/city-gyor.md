@@ -17,9 +17,9 @@ Haszno Score: **73**/100
 
 ## Arrabona Burger Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Éttermi munkatárs](https://haszno.com/hu/allasok/kulso/515957) – Győr · **76**
+- [Éttermi munkatárs](https://haszno.com/hu/allasok/kulso/515957) – Győr · **78**
 
 ## Asmpt Magyarország Kft. (1)
 
@@ -129,11 +129,11 @@ Haszno Score: **65**/100
 
 ## Gyori Szakkepzesi Centrum (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Karbantartó szakmunkás](https://haszno.com/hu/allasok/kulso/516030) – Győr · **74**
-- [Udvari munkás](https://haszno.com/hu/allasok/kulso/515947) – Győr · **74**
-- [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **74**
+- [Karbantartó szakmunkás](https://haszno.com/hu/allasok/kulso/516030) – Győr · **76**
+- [Udvari munkás](https://haszno.com/hu/allasok/kulso/515947) – Győr · **76**
+- [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **76**
 
 ## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
 
@@ -190,9 +190,9 @@ Haszno Score: **75**/100
 
 ## Kodano Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Optometrista - Győr](https://haszno.com/hu/allasok/kulso/507749) – Győr · **76**
+- [Optometrista - Győr](https://haszno.com/hu/allasok/kulso/507749) – Győr · **78**
 
 ## Lear Corporation Hungary Kft. Gyor (1)
 

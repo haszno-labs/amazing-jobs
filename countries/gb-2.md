@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,588 open jobs · 1,073 companies · Haszno Score 77/100 · 🆕 43 new in 24 h
+4,639 open jobs · 1,104 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -393,6 +393,12 @@ Haszno Score: **78**/100
 - [Forklift Driver](https://haszno.com/hu/allasok/kulso/554825) – Hounslow · **78**
 - [Cargo Warehouse Operative](https://haszno.com/hu/allasok/kulso/554711) – Hounslow · **78**
 
+## Ripjar (1)
+
+Haszno Score: **65**/100
+
+- [Principal Engineer - Ripjar Screening](https://haszno.com/hu/allasok/kulso/521239) – United Kingdom · **65**
+
 ## Rise Technical Recruitment Limited (36)
 
 Haszno Score: **84**/100
@@ -434,12 +440,13 @@ Haszno Score: **84**/100
 - [Specification Sales Manager](https://haszno.com/hu/allasok/kulso/554967) – London · **84**
 - [Trainee Recruitment Consultant - US Team - Fast Progression](https://haszno.com/hu/allasok/kulso/541690) – Bristol · **84**
 
-## Rithum (2)
+## Rithum (3)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Product Manager, Technical](https://haszno.com/hu/allasok/kulso/500083) – United Kingdom · remote · **73**
-- [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/491726) – United Kingdom · remote · **71**
+- [Product Manager, Technical](https://haszno.com/hu/allasok/kulso/500083) – United Kingdom · remote · **71**
+- [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/492391) – United Kingdom · **68**
+- [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/491726) – United Kingdom · remote · **69**
 
 ## Ritz Recruitment Ltd (2)
 
@@ -583,9 +590,9 @@ Haszno Score: **84**/100
 
 ## RSA Security (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Senior Consultant, Product Program Management](https://haszno.com/hu/allasok/kulso/481283) – United Kingdom · **68**
+- [Senior Consultant, Product Program Management](https://haszno.com/hu/allasok/kulso/481283) – United Kingdom · **65**
 
 ## Rubax (3)
 
@@ -602,11 +609,12 @@ Haszno Score: **76**/100
 - [Sales Support Administrator](https://haszno.com/hu/allasok/kulso/612205) – St. Mellons · **76**
 - [Client Relations Manager](https://haszno.com/hu/allasok/kulso/611292) – Yeovil · **76**
 
-## Runware (3)
+## Runware (4)
 
 Haszno Score: **72**/100
 
 - [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **77**
+- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/489240) – United Kingdom · **70**
 - [GTM Engineer](https://haszno.com/hu/allasok/kulso/477301) – United Kingdom · **70**
 - [Senior Product Manager - LLM Inference](https://haszno.com/hu/allasok/kulso/477299) – United Kingdom · **70**
 
@@ -630,11 +638,12 @@ Haszno Score: **71**/100
 
 - [Operations Manager](https://haszno.com/hu/allasok/kulso/613087) – Aylesford · **71**
 
-## SailPoint (1)
+## SailPoint (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/582858) – United Kingdom · **70**
+- [RVP, Public Sector Sales](https://haszno.com/hu/allasok/kulso/496500) – United Kingdom · **68**
 
 ## SalesCaptain (1)
 
@@ -680,14 +689,14 @@ Haszno Score: **74**/100
 
 ## SANZA Teaching Agency (6)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Lunchtime supervisor - January start in Brent](https://haszno.com/hu/allasok/kulso/557041) – South Brent · **76**
 - [Higher Level Teaching Assistant (HLTA) - Primary School - Brent](https://haszno.com/hu/allasok/kulso/556917) – South Brent · **76**
 - [Float Teaching Assistant - Aspiring Teachers - Brent](https://haszno.com/hu/allasok/kulso/556418) – South Brent · **74**
 - [Early Years Teaching Assistant - Brent](https://haszno.com/hu/allasok/kulso/554709) – South Brent · **76**
 - [Nursery Nurse](https://haszno.com/hu/allasok/kulso/554705) – North London · **72**
-- [Supply Teaching in West London](https://haszno.com/hu/allasok/kulso/544064) – Harrow · **74**
+- [Supply Teaching in West London](https://haszno.com/hu/allasok/kulso/544064) – Harrow · **72**
 
 ## SASMAR (1)
 
@@ -754,9 +763,9 @@ Haszno Score: **87**/100
 
 ## Sereact (1)
 
-Haszno Score: **97**/100
+Haszno Score: **100**/100
 
-- [Account Executive (m/f/d) - Europe](https://haszno.com/hu/allasok/kulso/610220) – London · remote · **97**
+- [Account Executive (m/f/d) - Europe](https://haszno.com/hu/allasok/kulso/610220) – London · remote · **100**
 
 ## Seven (3)
 
@@ -796,6 +805,12 @@ Haszno Score: **78**/100
 Haszno Score: **71**/100
 
 - [Assistant Accountant](https://haszno.com/hu/allasok/kulso/620013) – Sheffield · **71**
+
+## Shawbrook Bank (1)
+
+Haszno Score: **73**/100
+
+- [Associate Director, Transaction Management](https://haszno.com/hu/allasok/kulso/492433) – United Kingdom · **73**
 
 ## SHEER JOBS LIMITED (1)
 
@@ -842,9 +857,9 @@ Haszno Score: **73**/100
 
 ## Silver Cloud (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Sales &amp; Commercial Coordinator](https://haszno.com/hu/allasok/kulso/477363) – United Kingdom · **68**
+- [Sales &amp; Commercial Coordinator](https://haszno.com/hu/allasok/kulso/477363) – United Kingdom · **65**
 
 ## Silveray (1)
 
@@ -1099,6 +1114,12 @@ Haszno Score: **77**/100
 
 - [Client Account Administrator](https://haszno.com/hu/allasok/kulso/556918) – London · **77**
 
+## Sterlington, PLLC (1)
+
+Haszno Score: **70**/100
+
+- [Senior Legal Business Development &amp; Marketing Manager](https://haszno.com/hu/allasok/kulso/521382) – United Kingdom · **70**
+
 ## Stonebridge Executive Search (1)
 
 Haszno Score: **69**/100
@@ -1193,6 +1214,12 @@ Haszno Score: **69**/100
 
 - [Refuse Loader](https://haszno.com/hu/allasok/kulso/619044) – Guildford · **69**
 
+## Surfline\\Wavetrak, Inc. (1)
+
+Haszno Score: **73**/100
+
+- [Senior Analytics Engineer](https://haszno.com/hu/allasok/kulso/504874) – United Kingdom · **73**
+
 ## Surrey County Council (1)
 
 Haszno Score: **66**/100
@@ -1215,7 +1242,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **75** · 🆕
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **75**
 - [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **75** · 🆕
 - [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **75**
 - [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **75**
@@ -1412,12 +1439,13 @@ Haszno Score: **81**/100
 
 - [Facilities Engineer](https://haszno.com/hu/allasok/kulso/617656) – Pulborough · **81**
 
-## Tether Operations Limited (2)
+## Tether Operations Limited (3)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **89**
 - [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/518304) – UK Only · remote · **86**
+- [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/513176) – United Kingdom · **81**
 
 ## Thames Water Utilities Limited (21)
 
@@ -1746,12 +1774,13 @@ Haszno Score: **69**/100
 
 - [Maths English Employability Tutor](https://haszno.com/hu/allasok/kulso/565848) – Bury · **69**
 
-## Titan Wealth Holdings Limited (2)
+## Titan Wealth Holdings Limited (3)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
 - [Group Head of HR Operations &amp; Reward](https://haszno.com/hu/allasok/kulso/651007) – Bristol · **84**
 - [HR Operations Administrator](https://haszno.com/hu/allasok/kulso/651006) – Bristol · **84**
+- [Financial Planner](https://haszno.com/hu/allasok/kulso/496453) – United Kingdom · **76**
 
 ## TJX (4)
 
@@ -2018,9 +2047,9 @@ Haszno Score: **65**/100
 
 ## UnderwriteMe (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/507594) – London, England, UK · **68**
+- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/507594) – London, England, UK · **70**
 
 ## Unisys (1)
 
@@ -2161,15 +2190,21 @@ Haszno Score: **73**/100
 
 ## Version 1 (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/510816) – United Kingdom · remote · **66**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/510816) – United Kingdom · remote · **68**
 
 ## Version 1 Solutions Limited (1)
 
 Haszno Score: **75**/100
 
 - [Senior Automation Engineer](https://haszno.com/hu/allasok/kulso/553525) – Edinburgh · remote · **75**
+
+## Vertex Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Business Development Representative-UK](https://haszno.com/hu/allasok/kulso/509258) – United Kingdom · **78**
 
 ## vertex-it-solutions (1)
 
@@ -2527,6 +2562,12 @@ Haszno Score: **75**/100
 - [Technical Sales Assistant](https://haszno.com/hu/allasok/kulso/616494) – Derby · **74**
 - [Driver LCV B](https://haszno.com/hu/allasok/kulso/608658) – Milton Keynes · **74**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/608650) – Southend-on-Sea · **76**
+
+## Wolters Kluwer (1)
+
+Haszno Score: **71**/100
+
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/509114) – United Kingdom · **71**
 
 ## Womens Aid (1)
 

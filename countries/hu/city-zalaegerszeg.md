@@ -63,9 +63,9 @@ Haszno Score: **81**/100
 
 ## Jobcapital Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/641915) – Zalaegerszeg · **81**
+- [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/641915) – Zalaegerszeg · **83**
 
 ## Lidl (1)
 

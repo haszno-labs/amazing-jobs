@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-20 open jobs · 12 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+24 open jobs · 13 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,23 +15,25 @@ Haszno Score: **70**/100
 
 - [Sales Account Manager](https://haszno.com/hu/allasok/kulso/472982) – Thailand · **70**
 
-## BJAK (6)
+## BJAK (7)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Product Manager - AI Neobank App](https://haszno.com/hu/allasok/kulso/688770) – Thailand · remote · **76** · 🆕
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/688768) – Thailand · remote · **76** · 🆕
 - [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Thailand · remote · **76**
+- [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/500910) – Thailand · **73**
 - [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/485605) – Thailand · **73**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/485601) – Thailand · **73**
 - [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/485595) – Thailand · **73**
 
-## Cartrack (2)
+## Cartrack (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Sales Executive (WFH - Ubon Ratchathani)](https://haszno.com/hu/allasok/kulso/593032) – Thailand · **70**
 - [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Thailand · **70**
+- [Sales Executive (WFH based in Nakhon Phanom)](https://haszno.com/hu/allasok/kulso/496584) – Thailand · **68**
 
 ## Cloudbeds (2)
 
@@ -53,11 +55,12 @@ Haszno Score: **73**/100
 
 - [Process Quality Engineer, SMT and Electronics Assembly](https://haszno.com/hu/allasok/kulso/525140) – Thailand · remote · **73**
 
-## Osotspa (1)
+## Osotspa (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Thailand · **73**
+- [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Thailand · **75**
+- [Customer Network Executive](https://haszno.com/hu/allasok/kulso/517152) – Thailand · **68**
 
 ## Recruitment CoSourcing (1)
 
@@ -82,6 +85,12 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Country Director, Thailand (FTC 2 years)](https://haszno.com/hu/allasok/kulso/666366) – Thailand · **73**
+
+## Tongues Translation Services LLC (1)
+
+Haszno Score: **73**/100
+
+- [Audio Editor -Thai Native](https://haszno.com/hu/allasok/kulso/513370) – Thailand · **73**
 
 ## Welo Global (1)
 

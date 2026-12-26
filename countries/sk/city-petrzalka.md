@@ -246,9 +246,9 @@ Haszno Score: **75**/100
 
 ## Kanadevia Inova (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **82**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **80**
 
 ## Kanal1 Group s. r. o. (1)
 

@@ -16,9 +16,9 @@ Haszno Score: **73**/100
 
 ## Agroprodukt Zrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/507617) – Marcalto · **71**
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/507617) – Marcalto · **73**
 
 ## Amerikai Egyesult Allamok Nagykovetsege (1)
 
@@ -64,9 +64,9 @@ Haszno Score: **75**/100
 
 ## Flex (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Kertgondnok](https://haszno.com/hu/allasok/kulso/471166) – Hungary · **72**
+- [Kertgondnok](https://haszno.com/hu/allasok/kulso/471166) – Hungary · **67**
 
 ## Gyhg Nonprofit Kft. (1)
 
@@ -114,9 +114,9 @@ Haszno Score: **75**/100
 
 ## Nova Human Resources Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Commodity Trader (Protein)](https://haszno.com/hu/allasok/kulso/261244) – Budapest · **78**
+- [Commodity Trader (Protein)](https://haszno.com/hu/allasok/kulso/261244) – Budapest · **75**
 
 ## Nyirsegviz Zrt. (1)
 

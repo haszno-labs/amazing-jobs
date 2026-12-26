@@ -95,9 +95,9 @@ Haszno Score: **78**/100
 
 ## Krka Magyarország Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **66**
+- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **68**
 
 ## Lidl (1)
 
@@ -179,9 +179,9 @@ Haszno Score: **81**/100
 
 ## Valeo (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **78**
+- [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **76**
 
 ## Valeo Auto Electric Magyarország Kft. (4)
 

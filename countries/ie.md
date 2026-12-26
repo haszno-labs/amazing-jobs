@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-50 open jobs · 37 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+53 open jobs · 39 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,7 +8,7 @@
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/679992) – Blackline Systems Inc – Ireland · **78** · 🆕
 - [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Tines – Ireland · remote · **78** · 🆕
-- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – ClickUp – Ireland · remote · **82** · 🆕
+- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – ClickUp – Ireland · remote · **80** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -73,11 +73,11 @@ Haszno Score: **78**/100
 
 ## ClickUp (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – Ireland · remote · **82** · 🆕
-- [Enterprise Account Executive - DACH- Germany Based](https://haszno.com/hu/allasok/kulso/620927) – Ireland · remote · **78**
-- [Enterprise Account Executive - DACH](https://haszno.com/hu/allasok/kulso/620921) – Ireland · remote · **78**
+- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – Ireland · remote · **80** · 🆕
+- [Enterprise Account Executive - DACH- Germany Based](https://haszno.com/hu/allasok/kulso/620927) – Ireland · remote · **76**
+- [Enterprise Account Executive - DACH](https://haszno.com/hu/allasok/kulso/620921) – Ireland · remote · **76**
 
 ## Codec (1)
 
@@ -87,9 +87,9 @@ Haszno Score: **61**/100
 
 ## CoderPad (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **67**
+- [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **64**
 
 ## Dr.Shane Cadden (2)
 
@@ -122,11 +122,18 @@ Haszno Score: **91**/100
 
 - [International Accounting Manager](https://haszno.com/hu/allasok/kulso/604039) – Remote, Ireland, EMEA · **91**
 
-## Grafana Labs (3)
+## Globalization Partners (1)
 
-Haszno Score: **75**/100
+Haszno Score: **65**/100
+
+- [Senior Information Security Engineer](https://haszno.com/hu/allasok/kulso/496436) – Ireland · **65**
+
+## Grafana Labs (4)
+
+Haszno Score: **74**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **78**
+- [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/496587) – Ireland · **70**
 - [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **75**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/491733) – Ireland · remote · **71**
 
@@ -145,17 +152,17 @@ Haszno Score: **80**/100
 - [Sales Engineer III](https://haszno.com/hu/allasok/kulso/620918) – Ireland · remote · **78**
 - [Technical Account Manager I](https://haszno.com/hu/allasok/kulso/620914) – Ireland · remote · **78**
 
-## Ipsos (1)
+## Keeper Security, Inc. (1)
 
 Haszno Score: **76**/100
 
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544049) – Northern Ireland · **76**
+- [Event Marketing Specialist, EMEA](https://haszno.com/hu/allasok/kulso/473088) – Ireland · **76**
 
-## Keeper Security, Inc. (1)
+## Mackin Talent (1)
 
-Haszno Score: **78**/100
+Haszno Score: **65**/100
 
-- [Event Marketing Specialist, EMEA](https://haszno.com/hu/allasok/kulso/473088) – Ireland · **78**
+- [Compliance Manager](https://haszno.com/hu/allasok/kulso/509232) – Ireland · **65**
 
 ## Nearform (2)
 
@@ -232,6 +239,12 @@ Haszno Score: **75**/100
 - [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **82**
 - [Staff Software Engineer (L4)](https://haszno.com/hu/allasok/kulso/422651) – Ireland · remote · **71**
 - [Software Engineer (L2) Supernetwork](https://haszno.com/hu/allasok/kulso/405799) – Ireland · remote · **72**
+
+## Valsoft Corporation (1)
+
+Haszno Score: **73**/100
+
+- [Senior Tax Manager](https://haszno.com/hu/allasok/kulso/513199) – Ireland · **73**
 
 ## Wrike (1)
 

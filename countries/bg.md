@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,248 open jobs · 449 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
+1,252 open jobs · 451 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,10 +16,10 @@ Haszno Score: **57**/100
 
 ## Appfire (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Senior Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/524888) – Bulgaria · remote · **78**
-- [Senior Deal Desk Analyst](https://haszno.com/hu/allasok/kulso/504139) – Bulgaria · remote · **69**
+- [Senior Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/524888) – Bulgaria · remote · **80**
+- [Senior Deal Desk Analyst](https://haszno.com/hu/allasok/kulso/504139) – Bulgaria · remote · **71**
 
 ## AR CONSULT&amp;PARTNERS Ltd (5)
 
@@ -147,6 +147,13 @@ Haszno Score: **66**/100
 Haszno Score: **59**/100
 
 - [Продавач-консултант](https://haszno.com/hu/allasok/kulso/578191) – Пловдив · **59**
+
+## DraftKings Inc. (2)
+
+Haszno Score: **76**/100
+
+- [Android Engineer](https://haszno.com/hu/allasok/kulso/489160) – Bulgaria · **76**
+- [iOS Engineer](https://haszno.com/hu/allasok/kulso/489157) – Bulgaria · **76**
 
 ## Easttalents - Robert Geisthardt (3)
 
@@ -316,6 +323,13 @@ Haszno Score: **57**/100
 Haszno Score: **75**/100
 
 - [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Bulgaria · **75**
+
+## MMDSmart Ltd (2)
+
+Haszno Score: **76**/100
+
+- [Telecom SIP Engineer](https://haszno.com/hu/allasok/kulso/521348) – Bulgaria · **76**
+- [Junior Support Engineer](https://haszno.com/hu/allasok/kulso/509158) – Bulgaria · **76**
 
 ## MV Reinigungsservice GmbH (1)
 

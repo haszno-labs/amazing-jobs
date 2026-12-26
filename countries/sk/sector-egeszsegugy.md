@@ -35,9 +35,9 @@ Haszno Score: **72**/100
 
 ## AbbVie (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **63**
+- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **65**
 
 ## ADOS NÁDEJ NOVÉ ZÁMKY s.r.o. (1)
 
@@ -936,10 +936,10 @@ Haszno Score: **74**/100
 
 ## Unilabs Slovensko, s. r. o. (2)
 
-Haszno Score: **63**/100
+Haszno Score: **64**/100
 
 - [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/556573) – Bratislava · **72**
-- [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/504572) – Slovakia · **54**
+- [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/504572) – Slovakia · **56**
 
 ## UNIQA Group Services (1)
 

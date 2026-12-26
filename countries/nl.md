@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-171 open jobs · 60 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+173 open jobs · 62 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -11,7 +11,7 @@
 - [Test\_621](https://haszno.com/hu/allasok/kulso/689806) – Sopra Steria – Netherlands · **77** · 🆕
 - [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – McDermott – Netherlands · **73** · 🆕
 - [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – McDermott – Netherlands · **73** · 🆕
-- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Qargo – Netherlands · **73** · 🆕
+- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Qargo – Netherlands · **70** · 🆕
 - [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Mindler AB – Netherlands · **83** · 🆕
 - [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Futurewhiz – Netherlands · **70** · 🆕
 - [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Zscaler – Netherlands · remote · **85** · 🆕
@@ -71,6 +71,12 @@ Haszno Score: **73**/100
 - [Regional Support Manager, Northern Europe](https://haszno.com/hu/allasok/kulso/500077) – Netherlands · remote · **73**
 - [Field Deployment Engineer, Northern Europe](https://haszno.com/hu/allasok/kulso/500075) – Netherlands · remote · **73**
 
+## BeterGGZ (1)
+
+Haszno Score: **65**/100
+
+- [Online Psychiater - digitale specialistische GGZ](https://haszno.com/hu/allasok/kulso/513180) – Netherlands · **65**
+
 ## BJAK (2)
 
 Haszno Score: **76**/100
@@ -110,9 +116,9 @@ Haszno Score: **75**/100
 
 ## Danaher (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Senior Director Quality](https://haszno.com/hu/allasok/kulso/481332) – Netherlands · **70**
+- [Senior Director Quality](https://haszno.com/hu/allasok/kulso/481332) – Netherlands · **73**
 
 ## Deloitte (2)
 
@@ -336,9 +342,9 @@ Haszno Score: **74**/100
 
 ## Qargo (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **73** · 🆕
+- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **70** · 🆕
 
 ## Qblox (1)
 
@@ -391,6 +397,12 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [Software Engineer, AI Data - Rotterdam, Netherlands](https://haszno.com/hu/allasok/kulso/598506) – Netherlands · **70**
+
+## Syneos Health India Private Limited (1)
+
+Haszno Score: **81**/100
+
+- [Ervaren CRA Nederland (FSP-model)](https://haszno.com/hu/allasok/kulso/517092) – Netherlands · **81**
 
 ## T.W.S Tig Welding Support B.V. (2)
 

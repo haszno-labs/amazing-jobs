@@ -23,10 +23,10 @@ Haszno Score: **63**/100
 
 ## AbbVie (2)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **63**
-- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **63**
+- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **65**
+- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **65**
 
 ## Accenture, s.r.o. (8)
 
@@ -49,9 +49,9 @@ Haszno Score: **60**/100
 
 ## Adient (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **73**
+- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **75**
 
 ## adm Group (1)
 
@@ -86,9 +86,9 @@ Haszno Score: **71**/100
 
 ## Alfa Laval (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **59**
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **61**
 
 ## All Right (1)
 
@@ -315,9 +315,9 @@ Haszno Score: **62**/100
 
 ## Continental (1)
 
-Haszno Score: **44**/100
+Haszno Score: **46**/100
 
-- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **44**
+- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **46**
 
 ## Convatec (1)
 
@@ -349,9 +349,9 @@ Haszno Score: **60**/100
 
 ## Dell Technologies (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **61**
+- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **63**
 
 ## Deloitte (1)
 
@@ -540,9 +540,9 @@ Haszno Score: **67**/100
 
 ## Foxelli Group (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **71**
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **73**
 
 ## Fpt Slovakia s.r.o. (1)
 
@@ -720,9 +720,9 @@ Haszno Score: **69**/100
 
 ## iubenda (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/504568) – Slovakia · remote · **66**
+- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/504568) – Slovakia · remote · **68**
 
 ## IVAR SK, spol. s r.o. (1)
 
@@ -771,9 +771,9 @@ Haszno Score: **65**/100
 
 ## KRAUSE Holding a.s. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **62**
+- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **64**
 
 ## KRONOSPAN, s.r.o. (1)
 
@@ -982,9 +982,9 @@ Haszno Score: **60**/100
 
 ## Mubea (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Elektroúdržbár](https://haszno.com/hu/allasok/kulso/504564) – Slovakia · **56**
+- [Elektroúdržbár](https://haszno.com/hu/allasok/kulso/504564) – Slovakia · **58**
 
 ## Národné športové centrum (1)
 
@@ -1440,9 +1440,9 @@ Haszno Score: **83**/100
 
 ## TESCO STORES SR, a.s. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **59**
+- [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **61**
 
 ## Tessero Czech Republic s.r.o. (1)
 
@@ -1514,9 +1514,9 @@ Haszno Score: **69**/100
 
 ## Unilabs Slovensko, s. r. o. (1)
 
-Haszno Score: **54**/100
+Haszno Score: **56**/100
 
-- [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/504572) – Slovakia · **54**
+- [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/504572) – Slovakia · **56**
 
 ## UNIQA Group Services (10)
 
@@ -1646,6 +1646,6 @@ Haszno Score: **79**/100
 
 ## Zurich Insurance (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **60**
+- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **62**

@@ -6,15 +6,15 @@
 
 ## Columbus (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Senior AI Engineer - Center of Excellence](https://haszno.com/hu/allasok/kulso/507586) – Denmark · **56**
+- [Senior AI Engineer - Center of Excellence](https://haszno.com/hu/allasok/kulso/507586) – Denmark · **58**
 
 ## Danaher (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Field Service Engineer - Remote from Copenhagen area](https://haszno.com/hu/allasok/kulso/525570) – Denmark · **72**
+- [Field Service Engineer - Remote from Copenhagen area](https://haszno.com/hu/allasok/kulso/525570) – Denmark · **75**
 
 ## Databricks (2)
 

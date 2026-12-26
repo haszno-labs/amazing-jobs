@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-31 open jobs · 24 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+42 open jobs · 29 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,11 +8,20 @@
 
 - [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Alcor – Ukraine · **73** · 🆕
 
-## Alcor (1)
+## Alcor (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **73** · 🆕
+- [Senior Software Engineer (Capture Tam, GO)](https://haszno.com/hu/allasok/kulso/521266) – Ukraine · **68**
+
+## BetterMe (3)
+
+Haszno Score: **68**/100
+
+- [Google Ads Demand Gen Specialist](https://haszno.com/hu/allasok/kulso/517106) – Ukraine · **68**
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/513324) – Ukraine · **68**
+- [Junior 2D Motion Designer](https://haszno.com/hu/allasok/kulso/509177) – Ukraine · **68**
 
 ## Binance (2)
 
@@ -21,12 +30,13 @@ Haszno Score: **75**/100
 - [Customer Service Representative ( Ukrainian &amp; English)](https://haszno.com/hu/allasok/kulso/491750) – Ukraine · remote · **77**
 - [General Manager, Ukraine](https://haszno.com/hu/allasok/kulso/443154) – Ukraine · remote · **73**
 
-## Boosta (2)
+## Boosta (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Ukraine · **80**
 - [Junior Quality and Billing Operations Specialist \| Edlight](https://haszno.com/hu/allasok/kulso/551659) – Ukraine · **75**
+- [VIP Manager \| Partner Company](https://haszno.com/hu/allasok/kulso/517087) – Ukraine · **73**
 
 ## BrainStack (1)
 
@@ -83,6 +93,13 @@ Haszno Score: **65**/100
 
 - [Developer-Configurator (Ivanti)](https://haszno.com/hu/allasok/kulso/593034) – Ukraine · **65**
 
+## LightForce (2)
+
+Haszno Score: **68**/100
+
+- [Senior Machine Learning Researcher - 3D Deep Learning](https://haszno.com/hu/allasok/kulso/492528) – Ukraine · **68**
+- [Data Scientist/ Data Engineer](https://haszno.com/hu/allasok/kulso/492460) – Ukraine · **68**
+
 ## Mindrift (1)
 
 Haszno Score: **72**/100
@@ -116,6 +133,12 @@ Haszno Score: **64**/100
 
 - [Senior AI Prompt Engineer](https://haszno.com/hu/allasok/kulso/552208) – Ukraine · remote · **64**
 
+## Perle (1)
+
+Haszno Score: **70**/100
+
+- [Language Lead - Polish (Ukraine)](https://haszno.com/hu/allasok/kulso/496498) – Ukraine · **70**
+
 ## Playtech (1)
 
 Haszno Score: **65**/100
@@ -134,11 +157,12 @@ Haszno Score: **70**/100
 
 - [Service Desk Support Engineer](https://haszno.com/hu/allasok/kulso/485535) – Ukraine · **70**
 
-## Sigma Software (1)
+## Sigma Software (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **77**
+- [Forward Deployed Engineer (Data &amp; AI)](https://haszno.com/hu/allasok/kulso/504787) – Ukraine · **70**
 
 ## Solidgate (1)
 
@@ -153,8 +177,20 @@ Haszno Score: **78**/100
 - [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/671706) – Lviv, Ukraine · **78**
 - [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Kyiv, Kyiv City, Ukraine · **78**
 
+## Uptech (1)
+
+Haszno Score: **63**/100
+
+- [Rust Engineer](https://haszno.com/hu/allasok/kulso/521340) – Ukraine · **63**
+
 ## Valtech (1)
 
 Haszno Score: **73**/100
 
 - [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Ukraine · **73**
+
+## Vira Games (1)
+
+Haszno Score: **71**/100
+
+- [AI Gamedev Agents Engineer](https://haszno.com/hu/allasok/kulso/513262) – Ukraine · **71**

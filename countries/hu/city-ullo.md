@@ -1,12 +1,8 @@
 # Üllő · Hungary – Magyarország
 
-17 open jobs · 7 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
+17 open jobs · 7 companies · Haszno Score 81/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [IT - rendszergazda](https://haszno.com/hu/allasok/kulso/687580) – Rossmann Magyarország Kft. – Üllő · **88** · 🆕
 
 ## Civil Ertek Egyesulet (1)
 
@@ -28,9 +24,9 @@ Haszno Score: **72**/100
 
 ## Human Bioplazma Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Plazmakezelő és raktári operátor](https://haszno.com/hu/allasok/kulso/507743) – Üllő · **76**
+- [Plazmakezelő és raktári operátor](https://haszno.com/hu/allasok/kulso/507743) – Üllő · **78**
 
 ## Rossmann HU (3)
 
@@ -44,7 +40,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **83**/100
 
-- [IT - rendszergazda](https://haszno.com/hu/allasok/kulso/687580) – Üllő · **88** · 🆕
+- [IT - rendszergazda](https://haszno.com/hu/allasok/kulso/687580) – Üllő · **88**
 - [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/669240) – Üllő · **84**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/601400) – Üllő · **83**
 - [CRM vezető](https://haszno.com/hu/allasok/kulso/601354) – Üllő · **83**

@@ -1,6 +1,6 @@
 # Egypt – Egyiptom
 
-15 open jobs · 13 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+20 open jobs · 18 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,6 +8,24 @@
 
 - [Operation Manager - Egypt](https://haszno.com/hu/allasok/kulso/680097) – Dawam Business Solutions – Egypt · **70** · 🆕
 - [Full Stack Engineer (Frontend-Leaning)](https://haszno.com/hu/allasok/kulso/675610) – RE Partners – Egypt · **70** · 🆕
+
+## Believe (1)
+
+Haszno Score: **65**/100
+
+- [Project Manager (Based in Lebanon, Egypt or Morocco)](https://haszno.com/hu/allasok/kulso/521309) – Egypt, Lebanon, Morocco · **65**
+
+## BlackStone eIT (1)
+
+Haszno Score: **68**/100
+
+- [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/513365) – Egypt · **68**
+
+## Community Phone (1)
+
+Haszno Score: **65**/100
+
+- [Customer Support Representative - Egypt](https://haszno.com/hu/allasok/kulso/513260) – Egypt · **65**
 
 ## Dawam Business Solutions (1)
 
@@ -24,9 +42,9 @@ Haszno Score: **79**/100
 
 ## Dentsply Sirona (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Development Manager - CTS (Egypt Home Office, EG, NA)](https://haszno.com/hu/allasok/kulso/529631) – Egypt · **70**
+- [Business Development Manager - CTS (Egypt Home Office, EG, NA)](https://haszno.com/hu/allasok/kulso/529631) – Egypt · **65**
 
 ## DigiHyre (1)
 
@@ -46,6 +64,18 @@ Haszno Score: **68**/100
 Haszno Score: **74**/100
 
 - [Senior AI Engineer - Agentic Node &amp; TypeScript - Remote - Egypt](https://haszno.com/hu/allasok/kulso/674140) – Port Said, Bur Sa'id, Egypt · remote · **74**
+
+## Mashreq (1)
+
+Haszno Score: **70**/100
+
+- [Lead– Fixed Income (Mashreq Global Network)](https://haszno.com/hu/allasok/kulso/496618) – Egypt · **70**
+
+## Mozn (1)
+
+Haszno Score: **65**/100
+
+- [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/496611) – Egypt · **65**
 
 ## Palo Alto Networks (1)
 

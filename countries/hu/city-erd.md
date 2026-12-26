@@ -49,12 +49,12 @@ Haszno Score: **73**/100
 
 ## Medi Radiopharma Kft. (4)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [HR generalista](https://haszno.com/hu/allasok/kulso/678607) – Érd · **88**
-- [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Érd · **88**
-- [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Érd · **88**
-- [Kereskedelmi igazgató](https://haszno.com/hu/allasok/kulso/499289) – Érd · **81**
+- [HR generalista](https://haszno.com/hu/allasok/kulso/678607) – Érd · **85**
+- [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Érd · **85**
+- [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Érd · **85**
+- [Kereskedelmi igazgató](https://haszno.com/hu/allasok/kulso/499289) – Érd · **78**
 
 ## Microse Kft (1)
 

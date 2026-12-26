@@ -87,9 +87,9 @@ Haszno Score: **87**/100
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Marketing Officer (part-time)](https://haszno.com/hu/allasok/kulso/157198) – Budapest · **69**
+- [Marketing Officer (part-time)](https://haszno.com/hu/allasok/kulso/157198) – Budapest · **72**
 
 ## C A Mode Kft. (1)
 
@@ -112,9 +112,9 @@ Haszno Score: **87**/100
 
 ## Central Médiacsoport Zrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Előfizetési és CRM gyakornok](https://haszno.com/hu/allasok/kulso/508863) – Hungary · **71**
+- [Előfizetési és CRM gyakornok](https://haszno.com/hu/allasok/kulso/508863) – Hungary · **73**
 
 ## Chicago House Athletic Club (1)
 
@@ -256,9 +256,9 @@ Haszno Score: **78**/100
 
 ## GoTo (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/473165) – Hungary · remote · **69**
+- [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/473165) – Hungary · remote · **66**
 
 ## Grafton Recruitment (2)
 
@@ -472,15 +472,15 @@ Haszno Score: **83**/100
 
 ## Mokeropt Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Junior SEO-s](https://haszno.com/hu/allasok/kulso/515920) – Budapest · **76**
+- [Junior SEO-s](https://haszno.com/hu/allasok/kulso/515920) – Budapest · **78**
 
 ## Mol Nyrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Junior International Communications Expert](https://haszno.com/hu/allasok/kulso/524200) – Budapest · **81**
+- [Junior International Communications Expert](https://haszno.com/hu/allasok/kulso/524200) – Budapest · **78**
 
 ## Morgan Stanley (1)
 
@@ -582,9 +582,9 @@ Haszno Score: **78**/100
 
 ## Radelit Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Digital marketing specialist](https://haszno.com/hu/allasok/kulso/515922) – Budapest · **76**
+- [Digital marketing specialist](https://haszno.com/hu/allasok/kulso/515922) – Budapest · **78**
 
 ## Raiffeisen Bank Zrt. (2)
 
@@ -595,9 +595,9 @@ Haszno Score: **85**/100
 
 ## Richter Gedeon Nyrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [International Brand Manager](https://haszno.com/hu/allasok/kulso/669277) – Budapest · **85**
+- [International Brand Manager](https://haszno.com/hu/allasok/kulso/669277) – Budapest · **88**
 
 ## Roche (2)
 

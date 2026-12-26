@@ -1,6 +1,6 @@
 # Chile
 
-17 open jobs · 11 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+19 open jobs · 13 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,6 +33,12 @@ Haszno Score: **72**/100
 Haszno Score: **61**/100
 
 - [Desarrolladores/as Full Stack - Python/CodeGPT](https://haszno.com/hu/allasok/kulso/523519) – Chile · **61**
+
+## Fundación de Beneficencia Hogar de Cristo (1)
+
+Haszno Score: **65**/100
+
+- [Psicologo en practica reclutamiento y seleccion - Teletrabajo](https://haszno.com/hu/allasok/kulso/489224) – Chile · **65**
 
 ## GEA Internacional (1)
 
@@ -79,3 +85,9 @@ Haszno Score: **75**/100
 Haszno Score: **56**/100
 
 - [Ingeniero IA](https://haszno.com/hu/allasok/kulso/539291) – Chile · **56**
+
+## Tenpo (1)
+
+Haszno Score: **65**/100
+
+- [Ingeniero/a RPA](https://haszno.com/hu/allasok/kulso/509153) – Chile · **65**

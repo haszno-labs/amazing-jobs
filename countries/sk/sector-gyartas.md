@@ -97,10 +97,10 @@ Haszno Score: **74**/100
 
 ## Bekaert (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Výrobný/á operátor/ka - privítame ťa nástupným bonusom 1000 €](https://haszno.com/hu/allasok/kulso/590261) – Hlohovec · **73**
-- [Pridaj sa k nám ako výrobný/á operátor/ka. Okrem atraktívnej mzdy ti vieme ponúknuť aj stabilné zamestnanie v priateľskom kolektíve.](https://haszno.com/hu/allasok/kulso/576377) – Sládkovičovo · **73**
+- [Výrobný/á operátor/ka - privítame ťa nástupným bonusom 1000 €](https://haszno.com/hu/allasok/kulso/590261) – Hlohovec · **71**
+- [Pridaj sa k nám ako výrobný/á operátor/ka. Okrem atraktívnej mzdy ti vieme ponúknuť aj stabilné zamestnanie v priateľskom kolektíve.](https://haszno.com/hu/allasok/kulso/576377) – Sládkovičovo · **71**
 
 ## Bencros s.r.o. (1)
 
@@ -555,9 +555,9 @@ Haszno Score: **75**/100
 
 ## Haleon (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **61**
+- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **59**
 
 ## Hanjoo Light Metal s. r. o. (2)
 
@@ -1594,10 +1594,10 @@ Haszno Score: **77**/100
 
 ## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **66**/100
 
 - [Pekár/ka pre Tesco Malacky (Ref. č.\: 4025)](https://haszno.com/hu/allasok/kulso/557515) – Malacky · **70**
-- [PEKÁR/KA pre Tesco Malacky](https://haszno.com/hu/allasok/kulso/504570) – Malacky · **59**
+- [PEKÁR/KA pre Tesco Malacky](https://haszno.com/hu/allasok/kulso/504570) – Malacky · **61**
 
 ## TESEC, s.r.o. (1)
 

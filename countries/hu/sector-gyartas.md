@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-309 open jobs · 203 companies · Haszno Score 76/100 · 🆕 19 new in 24 h
+309 open jobs · 203 companies · Haszno Score 76/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Gyártáselőkészítő, kalkulátor](https://haszno.com/hu/allasok/kulso/687642) – Reactor Kereskedelmi és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Gépi forgácsoló(esztergályos területre)](https://haszno.com/hu/allasok/kulso/687683) – Boss Hungaria Kft. – Sarospatak · **83** · 🆕
@@ -24,7 +24,6 @@
 - [Vállalkozási műszaki előkészítő](https://haszno.com/hu/allasok/kulso/687538) – Melon Hr Technology Kft. – Budaörs · **88** · 🆕
 - [Gyártósori operátor](https://haszno.com/hu/allasok/kulso/687655) – Smp Hungary – Kecskemét · **70** · 🆕
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Trenkwalder – Hungary · **69** · 🆕
-- [Termelési adminisztrátor](https://haszno.com/hu/allasok/kulso/687657) – Fornetti Kft. – Kecskemét · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -50,9 +49,9 @@ Haszno Score: **78**/100
 
 ## Agroradoc Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Permetezőgép-kezelő szakember](https://haszno.com/hu/allasok/kulso/507618) – Radockolked · **76**
+- [Permetezőgép-kezelő szakember](https://haszno.com/hu/allasok/kulso/507618) – Radockolked · **78**
 
 ## Airbus Helicopters Magyarország Korlátolt Felelősségű Társaság (1)
 
@@ -233,11 +232,11 @@ Haszno Score: **78**/100
 
 ## Ceva Santé Animale (3)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **82**
-- [Gyártási technikus (12 órás)](https://haszno.com/hu/allasok/kulso/635301) – Budapest · **84**
-- [Technikus – Vadonatúj vakcinagyártó és liofilizáló üzem](https://haszno.com/hu/allasok/kulso/576385) – Budapest · **77**
+- [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **78**
+- [Gyártási technikus (12 órás)](https://haszno.com/hu/allasok/kulso/635301) – Budapest · **80**
+- [Technikus – Vadonatúj vakcinagyártó és liofilizáló üzem](https://haszno.com/hu/allasok/kulso/576385) – Budapest · **73**
 
 ## Civis Mould Szerszamgyarto Kft. (2)
 
@@ -291,9 +290,9 @@ Haszno Score: **70**/100
 
 ## Czencz és Tarsai Szolgáltató és Kereskedelmi Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Műszaki előkészítő, értékesítő mérnök](https://haszno.com/hu/allasok/kulso/515997) – Mosonmagyaróvár · **74**
+- [Műszaki előkészítő, értékesítő mérnök](https://haszno.com/hu/allasok/kulso/515997) – Mosonmagyaróvár · **76**
 
 ## Czinkoczi Team Kft. (1)
 
@@ -415,9 +414,9 @@ Haszno Score: **78**/100
 
 ## Emk Eszak Magyarországi Kornyezetvedelmi Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Rendszerkezelő](https://haszno.com/hu/allasok/kulso/467506) – Sajobabony · **76**
+- [Rendszerkezelő](https://haszno.com/hu/allasok/kulso/467506) – Sajobabony · **73**
 
 ## Energofish Kft. (1)
 
@@ -503,7 +502,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Termelési adminisztrátor](https://haszno.com/hu/allasok/kulso/687657) – Kecskemét · **78** · 🆕
+- [Termelési adminisztrátor](https://haszno.com/hu/allasok/kulso/687657) – Kecskemét · **78**
 
 ## Freudenberg Sealing Technologies Kft. (1)
 
@@ -568,9 +567,9 @@ Haszno Score: **65**/100
 
 ## Gyori Szakkepzesi Centrum (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Udvari munkás](https://haszno.com/hu/allasok/kulso/515947) – Győr · **74**
+- [Udvari munkás](https://haszno.com/hu/allasok/kulso/515947) – Győr · **76**
 
 ## Győr-Moson-Sopron Megyei Kormányhivatal (1)
 
@@ -664,10 +663,10 @@ Haszno Score: **77**/100
 
 ## Humanfield Kft. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Gyártástámogató mérnök](https://haszno.com/hu/allasok/kulso/571980) – Hungary · **72**
-- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/571979) – Hungary · **72**
+- [Gyártástámogató mérnök](https://haszno.com/hu/allasok/kulso/571980) – Hungary · **75**
+- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/571979) – Hungary · **75**
 
 ## Interakcio Produkcio Kft. (1)
 
@@ -770,9 +769,9 @@ Haszno Score: **69**/100
 
 ## Magnaindustrial Építő és Szereloipari Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/515998) – Budaörs · **74**
+- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/515998) – Budaörs · **76**
 
 ## Magyar Kozut Nonprofit Zrt. (1)
 
@@ -782,9 +781,9 @@ Haszno Score: **81**/100
 
 ## Magyar Vagon Vasuti Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **78**
+- [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **75**
 
 ## Master Group Kft. (1)
 
@@ -800,16 +799,16 @@ Haszno Score: **80**/100
 
 ## Mecsek Füszért Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Pécsi élelmiszer boltunkba 7 órás műszakvezetőt felveszünk.](https://haszno.com/hu/allasok/kulso/443585) – Hungary · **75**
+- [Pécsi élelmiszer boltunkba 7 órás műszakvezetőt felveszünk.](https://haszno.com/hu/allasok/kulso/443585) – Hungary · **70**
 
 ## Medi Radiopharma Kft. (2)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Érd · **88**
-- [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Érd · **88**
+- [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Érd · **85**
+- [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Érd · **85**
 
 ## Mektec Manufacturing Corporation Europe Hu Kft. (1)
 
@@ -968,10 +967,10 @@ Haszno Score: **79**/100
 
 ## Pannonjob Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **80**
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/212898) – Székesfehérvár · **75**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **83**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/212898) – Székesfehérvár · **78**
 
 ## Pata Jozsef Gepipari Kft. (2)
 
@@ -1072,10 +1071,10 @@ Haszno Score: **76**/100
 
 ## Richter Gedeon Nyrt. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
-- [Minőségellenőrző szakértő](https://haszno.com/hu/allasok/kulso/507757) – Dorog · **83**
-- [Üzemi technológus](https://haszno.com/hu/allasok/kulso/375298) – Budapest · **80**
+- [Minőségellenőrző szakértő](https://haszno.com/hu/allasok/kulso/507757) – Dorog · **86**
+- [Üzemi technológus](https://haszno.com/hu/allasok/kulso/375298) – Budapest · **83**
 
 ## Saint Gobain Hungary Kft. (1)
 
@@ -1136,9 +1135,9 @@ Haszno Score: **70**/100
 
 ## Sopron Holding Vagyonkezelo Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Parkoló ellenőr](https://haszno.com/hu/allasok/kulso/467542) – Sopron · **76**
+- [Parkoló ellenőr](https://haszno.com/hu/allasok/kulso/467542) – Sopron · **73**
 
 ## Soroksári Buci Pékség (2)
 
@@ -1204,9 +1203,9 @@ Haszno Score: **78**/100
 
 ## Top Service Hungaria Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Betanított vegytisztító/ mosodai dolgozó](https://haszno.com/hu/allasok/kulso/515954) – Budapest · **76**
+- [Betanított vegytisztító/ mosodai dolgozó](https://haszno.com/hu/allasok/kulso/515954) – Budapest · **78**
 
 ## Trend Butor Studio Kft. (1)
 
@@ -1277,10 +1276,10 @@ Haszno Score: **68**/100
 
 ## Valeo (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Minőségbiztosítási mérnök (APU Quality Engineer)](https://haszno.com/hu/allasok/kulso/540341) – Hungary · **65**
-- [Minőségellenőr](https://haszno.com/hu/allasok/kulso/538701) – Hungary · **65**
+- [Minőségbiztosítási mérnök (APU Quality Engineer)](https://haszno.com/hu/allasok/kulso/540341) – Hungary · **63**
+- [Minőségellenőr](https://haszno.com/hu/allasok/kulso/538701) – Hungary · **63**
 
 ## Valeo Auto Electric Magyarország Kft. (1)
 
@@ -1315,9 +1314,9 @@ Haszno Score: **81**/100
 
 ## Videoton Eas Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Termelési tréner](https://haszno.com/hu/allasok/kulso/157214) – Székesfehérvár · **66**
+- [Termelési tréner](https://haszno.com/hu/allasok/kulso/157214) – Székesfehérvár · **69**
 
 ## Vision Smt Kft. (1)
 

@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-53 open jobs · 37 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+64 open jobs · 47 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,18 @@
 - [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Allata – Argentina · **70** · 🆕
 - [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – RAB2B – Argentina · **73** · 🆕
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Tort Experts – Argentina · **70** · 🆕
+
+## Acclaro (1)
+
+Haszno Score: **65**/100
+
+- [Senior Contract Manager](https://haszno.com/hu/allasok/kulso/513274) – Argentina · **65**
+
+## Agentify (1)
+
+Haszno Score: **68**/100
+
+- [Agente de Ventas en Español - Argentina - Virtual](https://haszno.com/hu/allasok/kulso/504924) – Argentina · **68**
 
 ## Allata (1)
 
@@ -88,6 +100,12 @@ Haszno Score: **65**/100
 
 - [Software Engineer / Analytics Engineer](https://haszno.com/hu/allasok/kulso/582863) – Argentina · **65**
 
+## Grupo Pose (1)
+
+Haszno Score: **65**/100
+
+- [Desarrollador fullstack](https://haszno.com/hu/allasok/kulso/509083) – Argentina · **65**
+
 ## Halker Consulting (1)
 
 Haszno Score: **68**/100
@@ -109,6 +127,18 @@ Haszno Score: **78**/100
 Haszno Score: **68**/100
 
 - [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **68**
+
+## Heinsohn Business Technology (1)
+
+Haszno Score: **65**/100
+
+- [M365 IT Security Admin / Information Security Administrator](https://haszno.com/hu/allasok/kulso/496480) – Argentina · **65**
+
+## HyperGuest (1)
+
+Haszno Score: **65**/100
+
+- [Supply Account Manager - Argentina](https://haszno.com/hu/allasok/kulso/496484) – Argentina · **65**
 
 ## Kenny Habetz Injury Law (1)
 
@@ -150,11 +180,36 @@ Haszno Score: **65**/100
 
 - [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **65**
 
+## OZ (1)
+
+Haszno Score: **65**/100
+
+- [Databricks Solution Architect - LATAM](https://haszno.com/hu/allasok/kulso/492463) – Argentina · **65**
+
+## Perle (1)
+
+Haszno Score: **70**/100
+
+- [Freelance Transcriptionist - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/500786) – Argentina · **70**
+
 ## Pomelo (1)
 
 Haszno Score: **69**/100
 
 - [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **69**
+
+## Power Digital Marketing (2)
+
+Haszno Score: **70**/100
+
+- [Paid Advertising Strategist](https://haszno.com/hu/allasok/kulso/500773) – Argentina · **70**
+- [Email Strategist](https://haszno.com/hu/allasok/kulso/492523) – Argentina · **70**
+
+## Quality Ai (1)
+
+Haszno Score: **68**/100
+
+- [Cyber Security Automation Test Engineer (Buenos Aires, AR, C1057AAE)](https://haszno.com/hu/allasok/kulso/517117) – Argentina · **68**
 
 ## R/GA (2)
 
@@ -177,9 +232,9 @@ Haszno Score: **73**/100
 
 ## Silver.dev (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [The Mobile First Company - Senior/Staff Mobile Engineer](https://haszno.com/hu/allasok/kulso/460066) – Argentina · remote · **73**
+- [The Mobile First Company - Senior/Staff Mobile Engineer](https://haszno.com/hu/allasok/kulso/460066) – Argentina · remote · **71**
 
 ## Softtek (4)
 
@@ -228,6 +283,12 @@ Haszno Score: **70**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Argentina · **70** · 🆕
 
+## Transvolando SL (1)
+
+Haszno Score: **65**/100
+
+- [Líder de Recursos Humanos](https://haszno.com/hu/allasok/kulso/517177) – Argentina · **65**
+
 ## Welo Global (3)
 
 Haszno Score: **75**/100
@@ -244,6 +305,6 @@ Haszno Score: **56**/100
 
 ## Youtooz (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Argentina · **68**
+- [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Argentina · **70**

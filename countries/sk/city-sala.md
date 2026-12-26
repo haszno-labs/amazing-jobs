@@ -1,6 +1,6 @@
 # Šaľa · Slovakia – Szlovákia
 
-34 open jobs · 23 companies · Haszno Score 72/100
+30 open jobs · 20 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,24 +16,12 @@ Haszno Score: **71**/100
 - [Hľadáme dynamického Junior Sales Managera /ku na exportné trhy - FMCG](https://haszno.com/hu/allasok/kulso/596052) – Šaľa · **62**
 - [Pracovník/čka e-shopu značky GAMS](https://haszno.com/hu/allasok/kulso/596051) – Jesenského, Šaľa · **62**
 
-## Annsam AB (1)
-
-Haszno Score: **75**/100
-
-- [AnnSam söker sjuksköterskor till statlig myndighet i Sala!](https://haszno.com/hu/allasok/kulso/542724) – Sala · **75**
-
 ## Aureola s.r.o. (2)
 
 Haszno Score: **75**/100
 
 - [Krupiér-krupiérka na živú hru v kasíne](https://haszno.com/hu/allasok/kulso/592661) – Šaľa · **75**
 - [Obsluha baru a výherných prístrojov](https://haszno.com/hu/allasok/kulso/592659) – Šaľa · **75**
-
-## Avonova Hälsa AB (1)
-
-Haszno Score: **73**/100
-
-- [Avonova Hälsa söker Läkare i Sala/Västerås](https://haszno.com/hu/allasok/kulso/542470) – Sala · **73**
 
 ## Bubulákovo s.r.o. (1)
 
@@ -109,13 +97,6 @@ Haszno Score: **60**/100
 Haszno Score: **77**/100
 
 - [Kontrolór/kontrolórka kvality](https://haszno.com/hu/allasok/kulso/565293) – Diakovská 6245/9C, Šaľa · **77**
-
-## Sala kommun (2)
-
-Haszno Score: **67**/100
-
-- [Miljösamordnare till Bygg- och miljöenheten i Sala](https://haszno.com/hu/allasok/kulso/542270) – Sala · **67**
-- [Miljö- och hälsoskyddsinspektör med inriktning miljöskydd](https://haszno.com/hu/allasok/kulso/541955) – Sala · **67**
 
 ## Stredná odborná škola chovu koní a služieb - Lótenyésztési és Szolgáltatóipari Szakközépiskola, Štúrova 74, Šaľa (1)
 

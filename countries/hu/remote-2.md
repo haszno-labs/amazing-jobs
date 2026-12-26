@@ -1,26 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,617 open jobs · 1,295 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
+3,616 open jobs · 1,294 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TalentIn (3)
-
-Haszno Score: **75**/100
-
-- [Chief Financial Officer for iGaming Operator](https://haszno.com/hu/allasok/kulso/538198) – remote · **78**
-- [Head of Product / CPO for Gaming Product Company](https://haszno.com/hu/allasok/kulso/536032) – remote · **74**
-- [Lead/Head of Product for Casual Games Company](https://haszno.com/hu/allasok/kulso/410935) – remote · **72**
-
-## talentspring (1)
-
-Haszno Score: **68**/100
-
-- [Payroll Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/295386) – remote · **68**
 
 ## TalentTekPro (2)
 
@@ -163,9 +149,9 @@ Haszno Score: **68**/100
 
 ## Tenstorrent (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Director, Business Development - EMEA](https://haszno.com/hu/allasok/kulso/163438) – remote · **71**
+- [Director, Business Development - EMEA](https://haszno.com/hu/allasok/kulso/163438) – remote · **74**
 
 ## Terraformation (1)
 
@@ -233,12 +219,12 @@ Haszno Score: **66**/100
 
 ## The Emmes Company, LLC (4)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Associate Project Delivery Manager (Ophthalmology) - OptymEdge](https://haszno.com/hu/allasok/kulso/462024) – remote · **86**
-- [Principal Statistical Programmer](https://haszno.com/hu/allasok/kulso/457657) – remote · **86**
-- [Associate Director Biostatistics](https://haszno.com/hu/allasok/kulso/450960) – remote · **86**
-- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/450313) – remote · **86**
+- [Associate Project Delivery Manager (Ophthalmology) - OptymEdge](https://haszno.com/hu/allasok/kulso/462024) – remote · **84**
+- [Principal Statistical Programmer](https://haszno.com/hu/allasok/kulso/457657) – remote · **84**
+- [Associate Director Biostatistics](https://haszno.com/hu/allasok/kulso/450960) – remote · **84**
+- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/450313) – remote · **84**
 
 ## The Flex (2)
 
@@ -303,9 +289,9 @@ Haszno Score: **76**/100
 
 ## ThreatDown (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Principal Software Engineer (MacOS) - Remote EU](https://haszno.com/hu/allasok/kulso/2499) – remote · **72**
+- [Principal Software Engineer (MacOS) - Remote EU](https://haszno.com/hu/allasok/kulso/2499) – remote · **69**
 
 ## ThriveCart (1)
 
@@ -514,9 +500,9 @@ Haszno Score: **72**/100
 
 ## TrueContext (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Technical Support Analyst](https://haszno.com/hu/allasok/kulso/165345) – remote · **66**
+- [Technical Support Analyst](https://haszno.com/hu/allasok/kulso/165345) – remote · **69**
 
 ## Trustpair (1)
 
@@ -1320,9 +1306,9 @@ Haszno Score: **72**/100
 
 ## Workpay (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior Business Development Executive EMEA EOR](https://haszno.com/hu/allasok/kulso/516275) – remote · **73**
+- [Senior Business Development Executive EMEA EOR](https://haszno.com/hu/allasok/kulso/516275) – remote · **75**
 
 ## Workster Jobs (5)
 
@@ -1379,19 +1365,19 @@ Haszno Score: **70**/100
 
 ## X2 Nations (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Python Resource Request - EU region with American Working Hours](https://haszno.com/hu/allasok/kulso/214220) – remote · **78**
 - [Clustering &amp; Pacemaker Expertise](https://haszno.com/hu/allasok/kulso/174767) – remote · **76**
 - [SAP ABAP Consultant Generative AI SDK Development - Germany](https://haszno.com/hu/allasok/kulso/173904) – remote · **78**
-- [Junior Planisware Configuration](https://haszno.com/hu/allasok/kulso/167493) – remote · **78**
+- [Junior Planisware Configuration](https://haszno.com/hu/allasok/kulso/167493) – remote · **74**
 - [AvantGard Quantum IT Analyst](https://haszno.com/hu/allasok/kulso/163437) – remote · **66**
 
 ## XBOW (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Software Engineer - Console](https://haszno.com/hu/allasok/kulso/388700) – remote · **62**
+- [Software Engineer - Console](https://haszno.com/hu/allasok/kulso/388700) – remote · **59**
 
 ## Xenon7 (1)
 

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,045 open jobs · 2,473 companies · Haszno Score 74/100 · 🆕 91 new in 24 h
+11,054 open jobs · 2,477 companies · Haszno Score 74/100 · 🆕 91 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1542,7 +1542,7 @@ Haszno Score: **68**/100
 
 - [Medarbetare sökes till städföretag i Åkersberga](https://haszno.com/hu/allasok/kulso/541202) – Österåker · **68**
 
-## Annsam AB (7)
+## Annsam AB (8)
 
 Haszno Score: **77**/100
 
@@ -1551,6 +1551,7 @@ Haszno Score: **77**/100
 - [AnnSam söker sjuksköterska till Nyköping v2-v7](https://haszno.com/hu/allasok/kulso/584227) – Nyköping · **77**
 - [AnnSam söker sjuksköterskor v9-13 i Falun](https://haszno.com/hu/allasok/kulso/580458) – Falun · **77**
 - [AnnSam söker sjuksköterska till till Falun v5-v8](https://haszno.com/hu/allasok/kulso/577598) – Falun · **77**
+- [AnnSam söker sjuksköterskor till statlig myndighet i Sala!](https://haszno.com/hu/allasok/kulso/542724) – Sala · **75**
 - [AnnSam söker Anestesisjuksköterska till operation i Visby v25-v35](https://haszno.com/hu/allasok/kulso/542375) – Gotland · **75**
 - [AnnSam söker ssk till sommaruppdrag i Halland](https://haszno.com/hu/allasok/kulso/542339) – Varberg · **75**
 
@@ -1639,6 +1640,12 @@ Haszno Score: **80**/100
 Haszno Score: **77**/100
 
 - [Svetsare](https://haszno.com/hu/allasok/kulso/607273) – Vaggeryd · **77**
+
+## Aqilea (1)
+
+Haszno Score: **68**/100
+
+- [Cybersecurity Analyst – AI &amp; Automation (Embedded Specialist)](https://haszno.com/hu/allasok/kulso/504851) – Sweden · **68**
 
 ## Aqua Dental AB (4)
 
@@ -2132,12 +2139,13 @@ Haszno Score: **67**/100
 - [Projektkoordinator](https://haszno.com/hu/allasok/kulso/577705) – Mölndal · **67**
 - [Client Manager](https://haszno.com/hu/allasok/kulso/577704) – Mölndal · **67**
 
-## Avonova Hälsa AB (2)
+## Avonova Hälsa AB (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Avonova Hälsa söker företagssköterska/rehabkoordinator i Huddinge](https://haszno.com/hu/allasok/kulso/634613) – Huddinge · **80**
 - [Chef Med Services - Mälardalen och Värmland](https://haszno.com/hu/allasok/kulso/608308) – Örebro · **80**
+- [Avonova Hälsa söker Läkare i Sala/Västerås](https://haszno.com/hu/allasok/kulso/542470) – Sala · **73**
 
 ## Avskiljarteknik i Sverige AB (1)
 
@@ -2696,6 +2704,12 @@ Haszno Score: **78**/100
 Haszno Score: **77**/100
 
 - [Marknadskoordinator](https://haszno.com/hu/allasok/kulso/606851) – Linköping · **77**
+
+## Bitrefill (1)
+
+Haszno Score: **71**/100
+
+- [Lightning Developer](https://haszno.com/hu/allasok/kulso/509254) – Sweden · **71**
 
 ## BJAK (3)
 
@@ -3844,9 +3858,9 @@ Haszno Score: **77**/100
 
 ## Combitech (1)
 
-Haszno Score: **54**/100
+Haszno Score: **56**/100
 
-- [Software Engineer &amp; AI development](https://haszno.com/hu/allasok/kulso/509790) – Sweden · **54**
+- [Software Engineer &amp; AI development](https://haszno.com/hu/allasok/kulso/509790) – Sweden · **56**
 
 ## Combitech Aktiebolag (52)
 
@@ -4227,9 +4241,9 @@ Haszno Score: **78**/100
 
 ## Danaher (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [12 months FTC Field Applications Specialist Flow Cytometry](https://haszno.com/hu/allasok/kulso/525630) – Sweden · **72**
+- [12 months FTC Field Applications Specialist Flow Cytometry](https://haszno.com/hu/allasok/kulso/525630) – Sweden · **75**
 
 ## Danderyds kommun (4)
 
@@ -4422,9 +4436,9 @@ Haszno Score: **78**/100
 
 ## Digental AB (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/590157) – Uppsala · **71**
+- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/590157) – Uppsala · **68**
 
 ## Digital Fans AB (1)
 
@@ -4758,9 +4772,9 @@ Haszno Score: **77**/100
 
 ## Eidra (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/510817) – Sweden · **58**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/510817) – Sweden · **60**
 
 ## EISCAT AB (1)
 
@@ -7005,20 +7019,3 @@ Haszno Score: **80**/100
 - [Fastighetstekniker inre skötsel](https://haszno.com/hu/allasok/kulso/606505) – Gotland · **80**
 - [Fastighetstekniker Vitvaror](https://haszno.com/hu/allasok/kulso/606206) – Gotland · **80**
 - [Säsong yttre skötsel](https://haszno.com/hu/allasok/kulso/605920) – Gotland · **80**
-
-## Gottebiten Strömstad AB (6)
-
-Haszno Score: **78**/100
-
-- [Butikssäljare Gottebiten Nordby](https://haszno.com/hu/allasok/kulso/632949) – Strömstad · **82**
-- [Helg och extra arbetare Gottebiten Haparanda](https://haszno.com/hu/allasok/kulso/608035) – Haparanda · **82**
-- [Arbetsledare till Gottebitens Centrallager](https://haszno.com/hu/allasok/kulso/587023) – Strömstad · **77**
-- [Vill du ha sommarens roligaste jobb?](https://haszno.com/hu/allasok/kulso/580461) – Eda · **77**
-- [Vill du ha sommarens roligaste jobb?](https://haszno.com/hu/allasok/kulso/541671) – Strömstad · **75**
-- [Vill du ha sommarens roligaste jobb?](https://haszno.com/hu/allasok/kulso/541473) – Strömstad · **75**
-
-## Gottig AB (1)
-
-Haszno Score: **70**/100
-
-- [Bageri konditori](https://haszno.com/hu/allasok/kulso/593812) – Solna · **70**

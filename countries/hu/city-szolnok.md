@@ -10,9 +10,9 @@
 
 ## Aranyablak Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Szakáruházi értékesítő-eladó Szolnok](https://haszno.com/hu/allasok/kulso/516035) – Szolnok · **74**
+- [Szakáruházi értékesítő-eladó Szolnok](https://haszno.com/hu/allasok/kulso/516035) – Szolnok · **76**
 
 ## B+N Referencia Zrt. (1)
 
@@ -83,9 +83,9 @@ Haszno Score: **75**/100
 
 ## Magyar Vagon Vasuti Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **78**
+- [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **75**
 
 ## OTP Bank (1)
 

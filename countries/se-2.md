@@ -1,10 +1,27 @@
 # Sweden – Svédország
 
-11,045 open jobs · 2,473 companies · Haszno Score 74/100 · 🆕 91 new in 24 h
+11,054 open jobs · 2,477 companies · Haszno Score 74/100 · 🆕 91 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
+
+## Gottebiten Strömstad AB (6)
+
+Haszno Score: **78**/100
+
+- [Butikssäljare Gottebiten Nordby](https://haszno.com/hu/allasok/kulso/632949) – Strömstad · **82**
+- [Helg och extra arbetare Gottebiten Haparanda](https://haszno.com/hu/allasok/kulso/608035) – Haparanda · **82**
+- [Arbetsledare till Gottebitens Centrallager](https://haszno.com/hu/allasok/kulso/587023) – Strömstad · **77**
+- [Vill du ha sommarens roligaste jobb?](https://haszno.com/hu/allasok/kulso/580461) – Eda · **77**
+- [Vill du ha sommarens roligaste jobb?](https://haszno.com/hu/allasok/kulso/541671) – Strömstad · **75**
+- [Vill du ha sommarens roligaste jobb?](https://haszno.com/hu/allasok/kulso/541473) – Strömstad · **75**
+
+## Gottig AB (1)
+
+Haszno Score: **70**/100
+
+- [Bageri konditori](https://haszno.com/hu/allasok/kulso/593812) – Solna · **70**
 
 ## Göran Ed Livsmedel AB (4)
 
@@ -259,12 +276,13 @@ Haszno Score: **72**/100
 
 - [Finance Manager](https://haszno.com/hu/allasok/kulso/590177) – Tibro · **72**
 
-## Grafana Labs (3)
+## Grafana Labs (4)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/662694) – Stockholm, Stockholm County, Sweden · remote · **78**
 - [Staff AI Engineer, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/591141) – Sweden · remote · **78**
+- [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/500850) – Sweden · **70**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/491731) – Sweden · remote · **71**
 
 ## Grafiska Vägen Livs Aktiebolag (1)
@@ -6883,29 +6901,3 @@ Haszno Score: **80**/100
 Haszno Score: **72**/100
 
 - [Projektledare inom VA](https://haszno.com/hu/allasok/kulso/586515) – Halmstad · **72**
-
-## Odonti AB (5)
-
-Haszno Score: **81**/100
-
-- [Tandsköterska med kirurgisk erfarenhet till Södertandläkarna](https://haszno.com/hu/allasok/kulso/638778) – Stockholm · **82**
-- [Tandsköterska till Tandläkarna Novalund - Skåne, Lund](https://haszno.com/hu/allasok/kulso/615453) – Lund · **82**
-- [Tandhygienist till söder om Stockholm - Västerhaninge Tandvården](https://haszno.com/hu/allasok/kulso/615421) – Haninge · **82**
-- [Tandläkare till Öland - PTJ Tandvårdsgruppen Borgholm](https://haszno.com/hu/allasok/kulso/615399) – Kalmar · **82**
-- [Tandhygienist till Södertandläkarna i Stockholm](https://haszno.com/hu/allasok/kulso/590153) – Stockholm · **77**
-
-## Ofelia Vård AB (4)
-
-Haszno Score: **80**/100
-
-- [Anestesisjuksköterska](https://haszno.com/hu/allasok/kulso/610651) – Hudiksvall · **80**
-- [Psykiatrisjuksköterska](https://haszno.com/hu/allasok/kulso/610643) – Hudiksvall · **80**
-- [Intensivvårdssjuksköterska](https://haszno.com/hu/allasok/kulso/610627) – Gävle · **80**
-- [Operationssjuksköterska](https://haszno.com/hu/allasok/kulso/610616) – Östersund · **80**
-
-## OHB Sweden AB (2)
-
-Haszno Score: **77**/100
-
-- [Sales Director](https://haszno.com/hu/allasok/kulso/584053) – Stockholm · **77**
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/583943) – Stockholm · **77**

@@ -1227,9 +1227,9 @@ Haszno Score: **61**/100
 
 ## Foxelli Group (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **71**
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **73**
 
 ## FOXXX GROUP, s. r. o. (1)
 
@@ -2499,13 +2499,13 @@ Haszno Score: **71**/100
 
 ## Haleon (5)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [HR First Contact Solutions Specialist - Slovakia (Fix term)](https://haszno.com/hu/allasok/kulso/585604) – Levice · **61**
-- [Zoraďovač/zoraďovačka – nastavenie a obsluha výrobných liniek](https://haszno.com/hu/allasok/kulso/582170) – Levice · **61**
-- [Udržuj výrobu v pohybe. Staň sa súčasťou tímu, ktorý zabezpečuje spoľahlivý chod našich výrobných liniek. Hľadáme mechanikov.](https://haszno.com/hu/allasok/kulso/574914) – Levice · **64**
-- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **61**
-- [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **64**
+- [HR First Contact Solutions Specialist - Slovakia (Fix term)](https://haszno.com/hu/allasok/kulso/585604) – Levice · **59**
+- [Zoraďovač/zoraďovačka – nastavenie a obsluha výrobných liniek](https://haszno.com/hu/allasok/kulso/582170) – Levice · **59**
+- [Udržuj výrobu v pohybe. Staň sa súčasťou tímu, ktorý zabezpečuje spoľahlivý chod našich výrobných liniek. Hľadáme mechanikov.](https://haszno.com/hu/allasok/kulso/574914) – Levice · **62**
+- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **59**
+- [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **62**
 
 ## HALO reality s. r. o. (3)
 
@@ -2952,14 +2952,6 @@ Haszno Score: **68**/100
 Haszno Score: **79**/100
 
 - [Všeobecný lekár pre dospelých](https://haszno.com/hu/allasok/kulso/578862) – Moldava nad Bodvou · **79**
-
-## HOFMANN WIZARD s.r.o. (3)
-
-Haszno Score: **81**/100
-
-- [️TECHNOLOG (m/ž) \| 50 - 60 000 Kč \| FLEXIBILNÍ PRACOVNÍ DOBA️](https://haszno.com/hu/allasok/kulso/546343) – Opava · **79**
-- [Elektromechanik (m/ž) – technika, která má opravdu rozměry](https://haszno.com/hu/allasok/kulso/545558) – Teplice, Okres Teplice · **82**
-- [Manažer logistiky s němčinou (m/ž)](https://haszno.com/hu/allasok/kulso/545555) – Teplice, Okres Teplice · **82**
 
 ## HOFT PLAST s. r. o. (1)
 
@@ -4150,9 +4142,9 @@ Haszno Score: **69**/100
 
 ## iubenda (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/504568) – Slovakia · remote · **66**
+- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/504568) – Slovakia · remote · **68**
 
 ## Ivan Pikulík (1)
 
@@ -4730,13 +4722,13 @@ Haszno Score: **75**/100
 
 ## Kanadevia Inova (5)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **82**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **82**
-- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **82**
-- [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **82**
-- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Krškany · **82**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **80**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **80**
+- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **80**
+- [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **80**
+- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Krškany · **80**
 
 ## Kanadevia Inova Slovensko s.r.o. (30)
 
@@ -5542,9 +5534,9 @@ Haszno Score: **68**/100
 
 ## KRAUSE Holding a.s. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **62**
+- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **64**
 
 ## KRAUSE s. r. o. (1)
 

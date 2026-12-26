@@ -46,9 +46,9 @@ Haszno Score: **75**/100
 
 ## Adient (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **78**
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **80**
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -848,9 +848,9 @@ Haszno Score: **71**/100
 
 ## Haleon (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [HR First Contact Solutions Specialist - Slovakia (Fix term)](https://haszno.com/hu/allasok/kulso/585604) – Levice · **61**
+- [HR First Contact Solutions Specialist - Slovakia (Fix term)](https://haszno.com/hu/allasok/kulso/585604) – Levice · **59**
 
 ## HEADMAP s.r.o. (1)
 
@@ -2234,8 +2234,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **69**/100
 
-- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **74**
-- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/644008) – Bratislava · **74**
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **76**
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/644008) – Bratislava · **76**
 - [Asistent/ka predaja zákazníkom -Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/633294) – Bratislava · **72**
 - [Asistent/ka pre Tesco Expres Rajecká - hľadáme kolegov do novootváranej prevádzky](https://haszno.com/hu/allasok/kulso/594634) – Bratislava · **63**
 - [Asistent/ka predaja zákazníkom pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/592160) – Bratislava · **67**
@@ -2247,7 +2247,7 @@ Haszno Score: **69**/100
 - [Asistent/ka](https://haszno.com/hu/allasok/kulso/556486) – Bratislava · **70**
 - [Asistent/Ka Predaja Zákazníkom -skrátený úväzok 30 hod/týž. pre Tesco Poprad Fórum ( zastupovanie počas dlhodobej PN)](https://haszno.com/hu/allasok/kulso/548423) – Poprad · **70**
 - [Asistent/Ka Predaja Zákazníkom - skrátený úväzok 30 hod.týž. pre Tesco Smižany](https://haszno.com/hu/allasok/kulso/548422) – Smižany · **70**
-- [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **59**
+- [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **61**
 
 ## Tessero Czech Republic s.r.o. (1)
 

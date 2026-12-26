@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-30 open jobs · 26 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+31 open jobs · 27 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,9 +17,9 @@ Haszno Score: **72**/100
 
 ## Al-Futtaim (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [AI ML -Lead Engineer I Dubai I Financial Services I Orient Insurance PJSC](https://haszno.com/hu/allasok/kulso/510822) – United Arab Emirates · **58**
+- [AI ML -Lead Engineer I Dubai I Financial Services I Orient Insurance PJSC](https://haszno.com/hu/allasok/kulso/510822) – United Arab Emirates · **60**
 
 ## Armada (1)
 
@@ -116,9 +116,9 @@ Haszno Score: **80**/100
 
 ## ExtraHop Networks (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/631180) – United Arab Emirates · **75**
+- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/631180) – United Arab Emirates · **70**
 
 ## GE Vernova (1)
 
@@ -137,6 +137,12 @@ Haszno Score: **68**/100
 Haszno Score: **58**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/593775) – United Arab Emirates · **58**
+
+## Mamo (1)
+
+Haszno Score: **65**/100
+
+- [Risk Operations Associate](https://haszno.com/hu/allasok/kulso/504950) – United Arab Emirates · **65**
 
 ## myAlfred (1)
 

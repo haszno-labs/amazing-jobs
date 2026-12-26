@@ -6,9 +6,9 @@
 
 ## Adient (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **73**
+- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **75**
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -398,10 +398,10 @@ Haszno Score: **82**/100
 
 ## Kanadevia Inova (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **82**
-- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Krškany · **82**
+- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640299) – Bratislava · **80**
+- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Krškany · **80**
 
 ## Kanadevia Inova Slovensko s.r.o. (2)
 

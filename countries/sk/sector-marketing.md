@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-843 open jobs · 499 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+842 open jobs · 498 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,9 +35,9 @@ Haszno Score: **72**/100
 
 ## AbbVie (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **63**
+- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **65**
 
 ## Action Slovakia s.r.o. (1)
 
@@ -1465,9 +1465,9 @@ Haszno Score: **69**/100
 
 ## KRAUSE Holding a.s. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **62**
+- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **64**
 
 ## KRAUSE s. r. o. (1)
 
@@ -2095,9 +2095,9 @@ Haszno Score: **79**/100
 
 ## Oniverse (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **64**
+- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **66**
 
 ## Opačitý &amp; Hurtoň s.r.o. (1)
 
@@ -2417,12 +2417,6 @@ Haszno Score: **77**/100
 Haszno Score: **69**/100
 
 - [Hľadáme Kameramana/Kameramanku a video editora/ku](https://haszno.com/hu/allasok/kulso/584443) – Bratislava · **69**
-
-## RockFast (1)
-
-Haszno Score: **66**/100
-
-- [Marketingový manažer s možností růstu](https://haszno.com/hu/allasok/kulso/544388) – Teplice · **66**
 
 ## Row &amp; Slide s.r.o. (1)
 

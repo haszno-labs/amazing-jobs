@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-18 open jobs · 15 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+22 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,9 +30,9 @@ Haszno Score: **70**/100
 
 ## Danaher (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [D&amp;M Medical Sales Specialist](https://haszno.com/hu/allasok/kulso/525633) – Indonesia · **72**
+- [D&amp;M Medical Sales Specialist](https://haszno.com/hu/allasok/kulso/525633) – Indonesia · **75**
 
 ## DECA (1)
 
@@ -40,11 +40,12 @@ Haszno Score: **65**/100
 
 - [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – Indonesia · **65**
 
-## Game5Mobile (1)
+## Game5Mobile (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Lead Game Developer](https://haszno.com/hu/allasok/kulso/569279) – Indonesia · **70**
+- [Game Artist](https://haszno.com/hu/allasok/kulso/500817) – Indonesia · **68**
 
 ## Lifted (an Upwork Company) (1)
 
@@ -52,11 +53,12 @@ Haszno Score: **80**/100
 
 - [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Indonesia · **80**
 
-## Maker Lab (1)
+## Maker Lab (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Designer](https://haszno.com/hu/allasok/kulso/666428) – Indonesia · **75**
+- [Senior Project Manager (Creative &amp; Social)](https://haszno.com/hu/allasok/kulso/492384) – Indonesia · **68**
 
 ## PT.Bina Kompetisi Indonesia (1)
 
@@ -69,6 +71,12 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Delivery Manager (Datacenter Field Services) - Indonesia](https://haszno.com/hu/allasok/kulso/662142) – Indonesia · **75**
+
+## Salescode.ai (1)
+
+Haszno Score: **65**/100
+
+- [Sales Development Representa,ve (SDR)](https://haszno.com/hu/allasok/kulso/496541) – Indonesia · **65**
 
 ## Shiji Group (1)
 
@@ -94,6 +102,12 @@ Haszno Score: **88**/100
 Haszno Score: **65**/100
 
 - [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **65**
+
+## Volga Partners (1)
+
+Haszno Score: **70**/100
+
+- [Indonesian Language \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/496517) – Indonesia · **70**
 
 ## Wego Pte Ltd (1)
 

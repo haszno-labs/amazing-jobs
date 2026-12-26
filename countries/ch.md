@@ -1,12 +1,12 @@
 # Switzerland – Svájc
 
-235 open jobs · 34 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+239 open jobs · 37 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – ELP Consult Ltd. – Switzerland · **88** · 🆕
+- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – ELP Consult Ltd. – Switzerland · **81** · 🆕
 
 ## ABB (21)
 
@@ -54,10 +54,11 @@ Haszno Score: **76**/100
 - [Automechanik](https://haszno.com/hu/allasok/kulso/567085) – Hauptstrasse 70, 9323 Steinach, Schweiz · **77**
 - [Automechanik](https://haszno.com/hu/allasok/kulso/547660) – Hauptstrasse 70, 9323 Steinach, Schweiz · **77**
 
-## BucherInvest GmbH (1)
+## BucherInvest GmbH (2)
 
 Haszno Score: **76**/100
 
+- [Praktikant/In HR](https://haszno.com/hu/allasok/kulso/504907) – Switzerland · **76**
 - [Führungskraft / Quereinsteiger](https://haszno.com/hu/allasok/kulso/473131) – Switzerland · **76**
 
 ## Cloudflare (1)
@@ -81,9 +82,9 @@ Haszno Score: **75**/100
 
 ## ELP Consult Ltd. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **81**/100
 
-- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **88** · 🆕
+- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **81** · 🆕
 
 ## Eth (1)
 
@@ -93,9 +94,9 @@ Haszno Score: **65**/100
 
 ## Expleo Technology (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Industrial Project Coordinator – Special Machinery](https://haszno.com/hu/allasok/kulso/507695) – Switzerland · **63**
+- [Industrial Project Coordinator – Special Machinery](https://haszno.com/hu/allasok/kulso/507695) – Switzerland · **65**
 
 ## FOXJOBS AG (1)
 
@@ -185,6 +186,12 @@ Haszno Score: **73**/100
 Haszno Score: **81**/100
 
 - [AI Application Engineer 100%](https://haszno.com/hu/allasok/kulso/683005) – Sursee, Lucerne, Switzerland · **81**
+
+## Palo Alto Networks (1)
+
+Haszno Score: **73**/100
+
+- [Regional Sales Manager- Public Sector](https://haszno.com/hu/allasok/kulso/509092) – Switzerland · **73**
 
 ## Roche (66)
 
@@ -315,9 +322,9 @@ Haszno Score: **71**/100
 
 ## Sereact (1)
 
-Haszno Score: **86**/100
+Haszno Score: **89**/100
 
-- [Internship Teleoperation - Switzerland](https://haszno.com/hu/allasok/kulso/162221) – St. Gallen, Switzerland · **86**
+- [Internship Teleoperation - Switzerland](https://haszno.com/hu/allasok/kulso/162221) – St. Gallen, Switzerland · **89**
 
 ## Sika (5)
 
@@ -352,6 +359,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Channel Account Manager](https://haszno.com/hu/allasok/kulso/476550) – Switzerland · remote · **73**
+
+## Tether Operations Limited (1)
+
+Haszno Score: **81**/100
+
+- [Head of Systems Integrators &amp; Technical Alliances](https://haszno.com/hu/allasok/kulso/517190) – Switzerland · **81**
 
 ## TT Transport AG (1)
 
@@ -399,6 +412,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Senior Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/504144) – Switzerland · remote · **73**
+
+## Volga Partners (1)
+
+Haszno Score: **70**/100
+
+- [French Language \| Legal Subject Matter Expert (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/500813) – Switzerland · **70**
 
 ## Workiva (1)
 

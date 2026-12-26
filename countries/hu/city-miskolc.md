@@ -12,9 +12,9 @@
 
 ## Aranyablak Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Szakáruházi értékesítő-eladó Miskolc](https://haszno.com/hu/allasok/kulso/532536) – Miskolc · **76**
+- [Szakáruházi értékesítő-eladó Miskolc](https://haszno.com/hu/allasok/kulso/532536) – Miskolc · **78**
 
 ## Bart Lux Kereskedelmi Kft. (1)
 
@@ -84,9 +84,9 @@ Haszno Score: **78**/100
 
 ## Finance Sales Hungary Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Promóter - Miskolc](https://haszno.com/hu/allasok/kulso/471149) – Miskolc · **80**
+- [Promóter - Miskolc](https://haszno.com/hu/allasok/kulso/471149) – Miskolc · **75**
 
 ## Fogarasi Ép-Gépész Kft. (1)
 
@@ -96,9 +96,9 @@ Haszno Score: **83**/100
 
 ## Guardians (1)
 
-Haszno Score: **53**/100
+Haszno Score: **48**/100
 
-- [Vagyonőr Miskolc Plaza](https://haszno.com/hu/allasok/kulso/471150) – Miskolc · **53**
+- [Vagyonőr Miskolc Plaza](https://haszno.com/hu/allasok/kulso/471150) – Miskolc · **48**
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (4)
 
@@ -124,9 +124,9 @@ Haszno Score: **81**/100
 
 ## Jasztej Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Kazánkezelő](https://haszno.com/hu/allasok/kulso/532544) – Miskolc · **73**
+- [Kazánkezelő](https://haszno.com/hu/allasok/kulso/532544) – Miskolc · **71**
 
 ## Joyson Safety Systems Hungary Kft. (3)
 

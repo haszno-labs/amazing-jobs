@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-22 open jobs · 20 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+26 open jobs · 22 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,11 +33,12 @@ Haszno Score: **68**/100
 
 - [Retention Specialist](https://haszno.com/hu/allasok/kulso/477302) – South Africa · **68**
 
-## Exclusively Remote (1)
+## Exclusively Remote (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **75**
+- [Technical Business Analyst](https://haszno.com/hu/allasok/kulso/492554) – South Africa · **68**
 
 ## Flight Centre Travel Group (1)
 
@@ -50,6 +51,12 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – South Africa · **75**
+
+## Jadeclass Education (1)
+
+Haszno Score: **65**/100
+
+- [Online Math Teacher](https://haszno.com/hu/allasok/kulso/489277) – South Africa · **65**
 
 ## Job Mobz (1)
 
@@ -118,6 +125,13 @@ Haszno Score: **72**/100
 Haszno Score: **65**/100
 
 - [Commission-Only Sales Representative (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/569312) – South Africa · **65**
+
+## ReWorks Solutions (2)
+
+Haszno Score: **68**/100
+
+- [B2B Appointment Setter](https://haszno.com/hu/allasok/kulso/521374) – South Africa · **68**
+- [Medical Billing Coordinator](https://haszno.com/hu/allasok/kulso/509259) – South Africa · **68**
 
 ## The Global Talent Co. (1)
 

@@ -199,9 +199,9 @@ Haszno Score: **59**/100
 
 ## DS SMITH SLOVENIJA d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/549265) – Logatec · **57**
+- [Viličarist (m/ž)](https://haszno.com/hu/allasok/kulso/549265) – Logatec · **54**
 
 ## EES sistemi d.o.o. (10)
 
@@ -398,10 +398,10 @@ Haszno Score: **57**/100
 
 ## HRM rešitve d.o.o. (2)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Projektant krmilnih sistemov (m/ž)](https://haszno.com/hu/allasok/kulso/552561) – Novo mesto · **59**
-- [Samostojni Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/549484) – Novo mesto · **59**
+- [Projektant krmilnih sistemov (m/ž)](https://haszno.com/hu/allasok/kulso/552561) – Novo mesto · **57**
+- [Samostojni Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/549484) – Novo mesto · **57**
 
 ## IMP PUMPS, d.o.o. (2)
 
@@ -425,9 +425,9 @@ Haszno Score: **59**/100
 
 ## INTECTIV d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Kontrolor v fizikalnem laboratoriju (m/ž)](https://haszno.com/hu/allasok/kulso/548134) – Kranj · **57**
+- [Kontrolor v fizikalnem laboratoriju (m/ž)](https://haszno.com/hu/allasok/kulso/548134) – Kranj · **54**
 
 ## Intersport ISI, d.o.o. (2)
 
@@ -1082,12 +1082,12 @@ Haszno Score: **62**/100
 
 ## Salomon d.o.o. (4)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Vzdrževalec (m/ž) - PE Lenart](https://haszno.com/hu/allasok/kulso/543976) – Lenart v Slov. goricah, Poslovna enota Lenart · **62**
-- [Viličarist (m/ž) - Novo mesto](https://haszno.com/hu/allasok/kulso/543701) – Novo mesto · **62**
-- [Delavec na sortiranju in baliranju (m/ž) - Novo mesto](https://haszno.com/hu/allasok/kulso/543700) – Novo mesto · **62**
-- [Voznik III. - PE Ljubljana](https://haszno.com/hu/allasok/kulso/543699) – Ljubljana · **62**
+- [Vzdrževalec (m/ž) - PE Lenart](https://haszno.com/hu/allasok/kulso/543976) – Lenart v Slov. goricah, Poslovna enota Lenart · **60**
+- [Viličarist (m/ž) - Novo mesto](https://haszno.com/hu/allasok/kulso/543701) – Novo mesto · **60**
+- [Delavec na sortiranju in baliranju (m/ž) - Novo mesto](https://haszno.com/hu/allasok/kulso/543700) – Novo mesto · **60**
+- [Voznik III. - PE Ljubljana](https://haszno.com/hu/allasok/kulso/543699) – Ljubljana · **60**
 
 ## SAM d.o.o. (3)
 
@@ -1641,12 +1641,12 @@ Haszno Score: **62**/100
 
 ## VCAG d.o.o. (4)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Koordinator v kleparsko-ličarski delavnici Zeekr (m/ž)](https://haszno.com/hu/allasok/kulso/548986) – Ljubljana · **59**
-- [Servisni svetovalec – sprejemnik vozil Zeekr (m/ž)](https://haszno.com/hu/allasok/kulso/548985) – Ljubljana · **59**
-- [Avtomehanik v VOLVO Centru Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/548984) – Ljubljana · **59**
-- [Regionalni Aftersales manager Geely (m/ž)](https://haszno.com/hu/allasok/kulso/545922) – Ljubljana · **62**
+- [Koordinator v kleparsko-ličarski delavnici Zeekr (m/ž)](https://haszno.com/hu/allasok/kulso/548986) – Ljubljana · **57**
+- [Servisni svetovalec – sprejemnik vozil Zeekr (m/ž)](https://haszno.com/hu/allasok/kulso/548985) – Ljubljana · **57**
+- [Avtomehanik v VOLVO Centru Ljubljana (m/ž)](https://haszno.com/hu/allasok/kulso/548984) – Ljubljana · **57**
+- [Regionalni Aftersales manager Geely (m/ž)](https://haszno.com/hu/allasok/kulso/545922) – Ljubljana · **60**
 
 ## Vitadom (8)
 

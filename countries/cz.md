@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,616 open jobs · 4,443 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
+7,621 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6344,9 +6344,9 @@ Haszno Score: **70**/100
 
 ## Drafted.gg (1)
 
-Haszno Score: **64**/100
+Haszno Score: **61**/100
 
-- [⚽Hledáme FIFA hráče! Staň se součástí našeho týmu](https://haszno.com/hu/allasok/kulso/545510) – Ostrava · **64**
+- [⚽Hledáme FIFA hráče! Staň se součástí našeho týmu](https://haszno.com/hu/allasok/kulso/545510) – Ostrava · **61**
 
 ## Dragon Internet a.s. (1)
 
@@ -7139,12 +7139,12 @@ Haszno Score: **67**/100
 
 ## Ematiq a.s. (7)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Security Engineer (Platform / DevSecOps) 🚀](https://haszno.com/hu/allasok/kulso/579995) – Praha · **73**
 - [Senior Python Developer – asynchronní real-time data 🚀](https://haszno.com/hu/allasok/kulso/545518) – Praha · **70**
 - [Data Engineer 🚀](https://haszno.com/hu/allasok/kulso/544876) – Praha · **73**
-- [Trading Performance Analyst 🚀](https://haszno.com/hu/allasok/kulso/544634) – Praha · **77**
+- [Trading Performance Analyst 🚀](https://haszno.com/hu/allasok/kulso/544634) – Praha · **73**
 - [Senior Fullstack Engineer 🚀](https://haszno.com/hu/allasok/kulso/544628) – Praha · **77**
 - [Frontend Engineer 🚀](https://haszno.com/hu/allasok/kulso/544627) – Praha · **77**
 - [Senior Application Python Developer 🚀](https://haszno.com/hu/allasok/kulso/544626) – Praha · **75**
@@ -7601,11 +7601,12 @@ Haszno Score: **53**/100
 
 - [Pracovník/pracovnice v zemědělství, traktorista/traktoristka](https://haszno.com/hu/allasok/kulso/564964) – Kunčice pod Ondřejníkem · **53**
 
-## EverAI (1)
+## EverAI (2)
 
-Haszno Score: **82**/100
+Haszno Score: **76**/100
 
 - [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/591149) – Czechia · remote · **82**
+- [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/517186) – Czechia · **70**
 
 ## EVEREST GULMI s.r.o. (1)
 
@@ -9862,7 +9863,7 @@ Haszno Score: **65**/100
 
 - [Obsluha lakovací linky - lakýrník](https://haszno.com/hu/allasok/kulso/558491) – Horní Benešov · **65**
 
-## HOFMANN WIZARD s.r.o. (237)
+## HOFMANN WIZARD s.r.o. (240)
 
 Haszno Score: **79**/100
 
@@ -10002,6 +10003,7 @@ Haszno Score: **79**/100
 - [Operátor/ka výroby – textilní výroba](https://haszno.com/hu/allasok/kulso/546346) – Brno · **79**
 - [Soustružník \| 8hod směny \| až 54 000 Kč měsíčně](https://haszno.com/hu/allasok/kulso/546345) – Brno - venkov · **77**
 - [Operátor/ka výroby Brno-Modřice - až 37 000 Kč/měs.](https://haszno.com/hu/allasok/kulso/546344) – Brno - venkov · **77**
+- [️TECHNOLOG (m/ž) \| 50 - 60 000 Kč \| FLEXIBILNÍ PRACOVNÍ DOBA️](https://haszno.com/hu/allasok/kulso/546343) – Opava · **79**
 - [Montážní pracovník](https://haszno.com/hu/allasok/kulso/546342) – Brno · **79**
 - [Skladník v Brně – nástupní bonus 35 000 Kč!](https://haszno.com/hu/allasok/kulso/546341) – Brno · **79**
 - [Vedoucí výroby (ž/m)](https://haszno.com/hu/allasok/kulso/546340) – Cheb · **77**
@@ -10074,8 +10076,10 @@ Haszno Score: **79**/100
 - [Account Manager](https://haszno.com/hu/allasok/kulso/545561) – Praha · **82**
 - [Technik údržby (m/ž)](https://haszno.com/hu/allasok/kulso/545560) – Chomutov, Okres Chomutov · **80**
 - [PLC Programátor / Specialista automatizace](https://haszno.com/hu/allasok/kulso/545559) – Chomutov, Okres Chomutov · **82**
+- [Elektromechanik (m/ž) – technika, která má opravdu rozměry](https://haszno.com/hu/allasok/kulso/545558) – Teplice, Okres Teplice · **82**
 - [Předák výroby (m/ž)](https://haszno.com/hu/allasok/kulso/545557) – Chomutov, Okres Chomutov · **80**
 - [Provozní technolog – výroba, která má své know-how (m/ž)](https://haszno.com/hu/allasok/kulso/545556) – Ohníč · **82**
+- [Manažer logistiky s němčinou (m/ž)](https://haszno.com/hu/allasok/kulso/545555) – Teplice, Okres Teplice · **82**
 - [Svářeč – ranní směna (m/ž)](https://haszno.com/hu/allasok/kulso/545554) – Chomutov, Okres Chomutov · **80**
 - [Technik údržby – když vás stroje baví (m/ž)](https://haszno.com/hu/allasok/kulso/545553) – Chomutov, Okres Chomutov · **80**
 - [Směnový mistr výroby – ranní směna \| nový projekt (m/ž)](https://haszno.com/hu/allasok/kulso/545552) – Chomutov, Okres Chomutov · **82**
@@ -10621,18 +10625,3 @@ Haszno Score: **64**/100
 Haszno Score: **58**/100
 
 - [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563448) – Praha · **58**
-
-## IDEAL UK, družstvo (4)
-
-Haszno Score: **49**/100
-
-- [úklidové a pomocné práce](https://haszno.com/hu/allasok/kulso/615306) – Czechia · **49**
-- [úklidové pomocnice](https://haszno.com/hu/allasok/kulso/562711) – Czechia · **49**
-- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/562079) – Czechia · **49**
-- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/560499) – Czechia · **49**
-
-## IDIGO s.r.o. (1)
-
-Haszno Score: **61**/100
-
-- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563352) – Praha · **61**

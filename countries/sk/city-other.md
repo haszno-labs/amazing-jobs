@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,654 open jobs
+1,647 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1287,7 +1287,7 @@
 
 ## Krškany (1)
 
-- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Kanadevia Inova – Krškany · **82**
+- [Power BI Finance Data Analyst](https://haszno.com/hu/allasok/kulso/640296) – Kanadevia Inova – Krškany · **80**
 
 ## Krupina (11)
 
@@ -1994,10 +1994,6 @@
 
 - [Stolar](https://haszno.com/hu/allasok/kulso/594751) – Tomáš Sciranka - INTERIER – Oľdza · **58**
 
-## Opava (1)
-
-- [️TECHNOLOG (m/ž) \| 50 - 60 000 Kč \| FLEXIBILNÍ PRACOVNÍ DOBA️](https://haszno.com/hu/allasok/kulso/546343) – HOFMANN WIZARD s.r.o. – Opava · **79**
-
 ## Oravská Jasenica (2)
 
 - [Ekonomický pracovník/čka - oddelenie kontrolingu](https://haszno.com/hu/allasok/kulso/585452) – MBM-GROUP, a.s. – Oravská Jasenica · **77**
@@ -2513,10 +2509,6 @@
 
 - [Referent/ka skladového hospodárstva](https://haszno.com/hu/allasok/kulso/585176) – Liečebné termálne kúpele, a.s. – Sklené Teplice - kúpele 100, Sklené Teplice · **74**
 
-## Slatina (Olt) (1)
-
-- [Local System Administrator](https://haszno.com/hu/allasok/kulso/547840) – ADECCO RESURSE UMANE SRL – Slatina (Olt) · **82**
-
 ## Sliač (1)
 
 - [Zákaznícka podpora a administratíva (m/ž)](https://haszno.com/hu/allasok/kulso/567296) – Spencer Medical s.r.o. – Sliač · **77**
@@ -2767,12 +2759,6 @@
 
 - [Predavač/ka KiK - Bratislava Podunajské Biskupice - 30 hodin týždenne](https://haszno.com/hu/allasok/kulso/554343) – KiK textil a Non-Food spol. s r. o. – Ulica Svornosti 58, T-Podunajské Biskupice, Bratislavský kraj · **72**
 
-## Teplice (3)
-
-- [Elektromechanik (m/ž) – technika, která má opravdu rozměry](https://haszno.com/hu/allasok/kulso/545558) – HOFMANN WIZARD s.r.o. – Teplice, Okres Teplice · **82**
-- [Manažer logistiky s němčinou (m/ž)](https://haszno.com/hu/allasok/kulso/545555) – HOFMANN WIZARD s.r.o. – Teplice, Okres Teplice · **82**
-- [Marketingový manažer s možností růstu](https://haszno.com/hu/allasok/kulso/544388) – RockFast – Teplice · **66**
-
 ## Teplička nad Váhom (13)
 
 - [Pracovník/pracovníčka čistenia v lisovni s VZV preukazom](https://haszno.com/hu/allasok/kulso/557056) – SLOVCLEAN a.s. – Teplička nad Váhom · **80**
@@ -2819,10 +2805,6 @@
 ## Tomášovce (1)
 
 - [Obsluha vysokozdvižného vozíka](https://haszno.com/hu/allasok/kulso/566290) – PRP, s.r.o. – Tomášovce · **80**
-
-## Topola (1)
-
-- [Domaćin/Domaćica za vinske degustacije i...](https://haszno.com/hu/allasok/kulso/548640) – Vinarija Aleksandrović d.o.o. – Topola · **57**
 
 ## Toporec (1)
 
@@ -3166,10 +3148,6 @@
 ## Veselí nad Moravou (1)
 
 - [Programátor/ka zariadenia AOI - 2 směny](https://haszno.com/hu/allasok/kulso/578861) – Eurotec, k.s. – Kollárova 1670, Veselí nad Moravou · **76**
-
-## Veternik (1)
-
-- [Točilac naftnih derivata](https://haszno.com/hu/allasok/kulso/549199) – Vuković Benz d.o.o. – Veternik · **57**
 
 ## Vígľaš (3)
 

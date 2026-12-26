@@ -17,9 +17,9 @@ Haszno Score: **77**/100
 
 ## Atotal Insurtech Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **76**
+- [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **78**
 
 ## Auchan Mh Magyarország Kft. (1)
 
@@ -262,9 +262,9 @@ Haszno Score: **83**/100
 
 ## Lvc Diamond Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **83**
+- [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **78**
 
 ## Magyar Allamkincstar (1)
 
@@ -280,9 +280,9 @@ Haszno Score: **84**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Univerzális tanácsadó - Debrecen, Vár fiók](https://haszno.com/hu/allasok/kulso/157104) – Debrecen · **71**
+- [Univerzális tanácsadó - Debrecen, Vár fiók](https://haszno.com/hu/allasok/kulso/157104) – Debrecen · **74**
 
 ## McCone Properties (1)
 

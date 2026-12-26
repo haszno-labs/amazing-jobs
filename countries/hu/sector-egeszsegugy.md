@@ -1,17 +1,16 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-164 open jobs · 104 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+164 open jobs · 104 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Affidea Group Kft. – Hungary · **73** · 🆕
 - [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Affidea Group Kft. – Hungary · **73** · 🆕
 - [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Affidea Group Kft. – Hungary · **73** · 🆕
 - [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sarvari Szent Laszlo Kórház – Sárvár · **78** · 🆕
-- [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Richter Gedeon Nyrt. – Dorog · **85** · 🆕
-- [Terápiás / szociális munkatárs (Dombóvár)](https://haszno.com/hu/allasok/kulso/678571) – Baptista Tevekeny Szeretet Misszio – Dombovar · **75** · 🆕
+- [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Richter Gedeon Nyrt. – Dorog · **88** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -47,9 +46,9 @@ Haszno Score: **65**/100
 
 ## Atotal Insurtech Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **76**
+- [Egészségügyi ellátásszervező](https://haszno.com/hu/allasok/kulso/507752) – Debrecen · **78**
 
 ## AWO-Sozialdienst Rostock gGmbH (1)
 
@@ -67,7 +66,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Terápiás / szociális munkatárs (Dombóvár)](https://haszno.com/hu/allasok/kulso/678571) – Dombovar · **75** · 🆕
+- [Terápiás / szociális munkatárs (Dombóvár)](https://haszno.com/hu/allasok/kulso/678571) – Dombovar · **75**
 
 ## Bar And Barber Kft. (1)
 
@@ -135,9 +134,9 @@ Haszno Score: **73**/100
 
 ## Carahr Ltd. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Healthcare Assistant](https://haszno.com/hu/allasok/kulso/157122) – Hungary · **58**
+- [Healthcare Assistant](https://haszno.com/hu/allasok/kulso/157122) – Hungary · **61**
 
 ## Cegledi Toldy Ferenc Kórház és Rendelointezet (2)
 
@@ -241,9 +240,9 @@ Haszno Score: **73**/100
 
 ## Fagron Magyarország Kft. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Patikalátogató](https://haszno.com/hu/allasok/kulso/157121) – Hungary · **58**
+- [Patikalátogató](https://haszno.com/hu/allasok/kulso/157121) – Hungary · **61**
 
 ## Fejer Megyei Katasztrofavedelmi Igazgatosag (1)
 
@@ -315,9 +314,9 @@ Haszno Score: **81**/100
 
 ## Humanfield Kft. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
-- [Egészségügyi Szolgáltatásvezető](https://haszno.com/hu/allasok/kulso/248653) – Hungary · **67**
+- [Egészségügyi Szolgáltatásvezető](https://haszno.com/hu/allasok/kulso/248653) – Hungary · **70**
 
 ## Indero (1)
 
@@ -368,9 +367,9 @@ Haszno Score: **76**/100
 
 ## Kodano Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Optometrista - Győr](https://haszno.com/hu/allasok/kulso/507749) – Győr · **76**
+- [Optometrista - Győr](https://haszno.com/hu/allasok/kulso/507749) – Győr · **78**
 
 ## Koncz Medikids Kft. (1)
 
@@ -392,9 +391,9 @@ Haszno Score: **73**/100
 
 ## Krka Magyarország Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Orvoslátogató (Békés/Csongrád vármegyék)](https://haszno.com/hu/allasok/kulso/507751) – Csongrad · **66**
+- [Orvoslátogató (Békés/Csongrád vármegyék)](https://haszno.com/hu/allasok/kulso/507751) – Csongrad · **68**
 
 ## Lebenshilfe im Landkreis Verden e.V. (1)
 
@@ -553,13 +552,13 @@ Haszno Score: **78**/100
 
 ## Richter Gedeon Nyrt. (5)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Dorog · **85** · 🆕
+- [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Dorog · **88** · 🆕
 - [Gyógyszercsomagoló, gépkezelő](https://haszno.com/hu/allasok/kulso/671775) – Budapest · **80**
-- [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Dorog · **80**
-- [Orvoslátogató (Tolna megye, bajai, kalocsai, dunaújvárosi kistérség)](https://haszno.com/hu/allasok/kulso/218888) – Hungary · **72**
-- [Orvoslátogató (Budapest)](https://haszno.com/hu/allasok/kulso/157130) – Budapest · **71**
+- [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Dorog · **83**
+- [Orvoslátogató (Tolna megye, bajai, kalocsai, dunaújvárosi kistérség)](https://haszno.com/hu/allasok/kulso/218888) – Hungary · **75**
+- [Orvoslátogató (Budapest)](https://haszno.com/hu/allasok/kulso/157130) – Budapest · **74**
 
 ## Santen (1)
 
@@ -653,10 +652,10 @@ Haszno Score: **65**/100
 
 ## Tovabb Elni Egyesulet (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Perbal · **76**
-- [Ápoló](https://haszno.com/hu/allasok/kulso/516026) – Perbal · **74**
+- [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Perbal · **78**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/516026) – Perbal · **76**
 
 ## University of Debrecen (1)
 
@@ -691,8 +690,8 @@ Haszno Score: **67**/100
 
 ## Vision Recruitment Kft. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
 - [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/538696) – Hungary · remote · **64**
-- [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/276643) – Hungary · **72**
-- [Pharmacovigilance Quality Assurance](https://haszno.com/hu/allasok/kulso/234130) – Hungary · **72**
+- [French Clinical Documentation Quality Analyst](https://haszno.com/hu/allasok/kulso/276643) – Hungary · **75**
+- [Pharmacovigilance Quality Assurance](https://haszno.com/hu/allasok/kulso/234130) – Hungary · **75**

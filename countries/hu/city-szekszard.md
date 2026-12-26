@@ -1,12 +1,8 @@
 # Szekszárd · Hungary – Magyarország
 
-18 open jobs · 17 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+18 open jobs · 17 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Raiffeisen Bank Zrt. – Szekszárd · **88** · 🆕
 
 ## Adval Tech Hungary Kft. (1)
 
@@ -46,9 +42,9 @@ Haszno Score: **78**/100
 
 ## Lidl (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Üzletvezető - Szekszárd és 80 km-es körzete (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/471168) – Szekszárd · **77**
+- [Üzletvezető - Szekszárd és 80 km-es körzete (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/471168) – Szekszárd · **72**
 
 ## Magyar Allamkincstar (1)
 
@@ -64,9 +60,9 @@ Haszno Score: **85**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Mikro- és kisvállalati specialista - Szekszárd](https://haszno.com/hu/allasok/kulso/341225) – Szekszárd · **75**
+- [Mikro- és kisvállalati specialista - Szekszárd](https://haszno.com/hu/allasok/kulso/341225) – Szekszárd · **78**
 
 ## Mikro Roll Kft. (1)
 
@@ -84,7 +80,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **88**/100
 
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Szekszárd · **88** · 🆕
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Szekszárd · **88**
 
 ## Rapko Door Kft. (2)
 

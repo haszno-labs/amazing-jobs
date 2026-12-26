@@ -312,9 +312,9 @@ Haszno Score: **80**/100
 
 ## Ayvens (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **72**
+- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **74**
 
 ## B+N Slovakia Facility Services spol. s r.o. (1)
 
@@ -383,9 +383,9 @@ Haszno Score: **70**/100
 
 ## Bekaert (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Špecialista/Špecialistka opráv a konštrukcií](https://haszno.com/hu/allasok/kulso/547702) – Sládkovičovo · **76**
+- [Špecialista/Špecialistka opráv a konštrukcií](https://haszno.com/hu/allasok/kulso/547702) – Sládkovičovo · **74**
 
 ## Bel Power Solutions, s.r.o. (2)
 
@@ -778,9 +778,9 @@ Haszno Score: **84**/100
 
 ## Dell Technologies (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **61**
+- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **63**
 
 ## Deloitte (5)
 
@@ -1355,9 +1355,9 @@ Haszno Score: **66**/100
 
 ## Haleon (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **64**
+- [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **62**
 
 ## HEADSCOUT s.r.o. (3)
 
@@ -3676,9 +3676,9 @@ Haszno Score: **80**/100
 
 ## Zurich Insurance (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **60**
+- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **62**
 
 ## Zurich Insurance Company Ltd, organizačná zložka (7)
 

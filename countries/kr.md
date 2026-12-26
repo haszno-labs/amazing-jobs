@@ -39,9 +39,9 @@ Haszno Score: **71**/100
 
 ## Danaher (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/647873) – South Korea · **77**
+- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/647873) – South Korea · **80**
 
 ## Duolingo (1)
 
@@ -84,9 +84,9 @@ Haszno Score: **77**/100
 
 ## Karrot (1)
 
-Haszno Score: **54**/100
+Haszno Score: **56**/100
 
-- [\[2027 당근 ML\] Software Engineer, Machine Learning (석사, 신입)](https://haszno.com/hu/allasok/kulso/509782) – South Korea · **54**
+- [\[2027 당근 ML\] Software Engineer, Machine Learning (석사, 신입)](https://haszno.com/hu/allasok/kulso/509782) – South Korea · **56**
 
 ## Precision Medicine Group (2)
 
@@ -97,9 +97,9 @@ Haszno Score: **78**/100
 
 ## Prointegrate (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Military Operations Expert - Korean speaker](https://haszno.com/hu/allasok/kulso/529698) – South Korea · **70**
+- [Military Operations Expert - Korean speaker](https://haszno.com/hu/allasok/kulso/529698) – South Korea · **72**
 
 ## Welo Global (5)
 

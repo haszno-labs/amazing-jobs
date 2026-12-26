@@ -119,13 +119,13 @@ Haszno Score: **64**/100
 
 ## Haleon (5)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [HR First Contact Solutions Specialist - Slovakia (Fix term)](https://haszno.com/hu/allasok/kulso/585604) – Levice · **61**
-- [Zoraďovač/zoraďovačka – nastavenie a obsluha výrobných liniek](https://haszno.com/hu/allasok/kulso/582170) – Levice · **61**
-- [Udržuj výrobu v pohybe. Staň sa súčasťou tímu, ktorý zabezpečuje spoľahlivý chod našich výrobných liniek. Hľadáme mechanikov.](https://haszno.com/hu/allasok/kulso/574914) – Levice · **64**
-- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **61**
-- [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **64**
+- [HR First Contact Solutions Specialist - Slovakia (Fix term)](https://haszno.com/hu/allasok/kulso/585604) – Levice · **59**
+- [Zoraďovač/zoraďovačka – nastavenie a obsluha výrobných liniek](https://haszno.com/hu/allasok/kulso/582170) – Levice · **59**
+- [Udržuj výrobu v pohybe. Staň sa súčasťou tímu, ktorý zabezpečuje spoľahlivý chod našich výrobných liniek. Hľadáme mechanikov.](https://haszno.com/hu/allasok/kulso/574914) – Levice · **62**
+- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **59**
+- [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **62**
 
 ## INDEX NOSLUŠ s.r.o. (4)
 
@@ -150,9 +150,9 @@ Haszno Score: **75**/100
 
 ## Kanadevia Inova (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **82**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **80**
 
 ## Kanadevia Inova Slovensko s.r.o. (14)
 

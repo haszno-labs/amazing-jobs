@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-14 open jobs · 9 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+17 open jobs · 10 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,11 +26,12 @@ Haszno Score: **77**/100
 
 - [100% Home Office Nederlandstalige Klantadviseur - Inbound vanuit Antalya](https://haszno.com/hu/allasok/kulso/609489) – Turkey · **77**
 
-## EverAI (2)
+## EverAI (3)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
 - [LLM Engineer — Post-Training (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/591388) – Türkiye · remote · **82**
+- [LLM Engineer — Post-Training (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/517282) – Turkey · **70**
 - [Affiliate Manager (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/476763) – Türkiye · remote · **75**
 
 ## GE Vernova (1)
@@ -38,6 +39,12 @@ Haszno Score: **79**/100
 Haszno Score: **77**/100
 
 - [Accounts Payable Process Analyst](https://haszno.com/hu/allasok/kulso/671106) – Turkey · **77**
+
+## Hardal (1)
+
+Haszno Score: **68**/100
+
+- [Full-Cycle Account Executive](https://haszno.com/hu/allasok/kulso/500831) – Turkey · **68**
 
 ## Kake (1)
 
@@ -53,12 +60,13 @@ Haszno Score: **72**/100
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569163) – Turkey · **72**
 
-## Simplyright GmbH (2)
+## Simplyright GmbH (3)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Turkey · **85**
 - [100% Homeoffice\: Mitarbeiter/in Forderungsmanagement / Mahnwesen (m/w/d)](https://haszno.com/hu/allasok/kulso/551559) – Turkey · **80**
+- [100% Homeoffice Sales Manager (m/w/d) \| Fixgehalt + ungedeckelte Provision](https://haszno.com/hu/allasok/kulso/509161) – Turkey · **78**
 
 ## Welo Global (2)
 

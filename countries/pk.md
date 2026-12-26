@@ -1,13 +1,12 @@
 # Pakistan – Pakisztán
 
-20 open jobs · 16 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+25 open jobs · 20 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Lux Decor Collection – Pakistan · **73** · 🆕
-- [POV Video Recording at Home - Flexible Hours](https://haszno.com/hu/allasok/kulso/675689) – Mindrift – Pakistan · **77** · 🆕
 
 ## AceCPAs (1)
 
@@ -26,6 +25,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Marketing Onboarding Manager](https://haszno.com/hu/allasok/kulso/671084) – Pakistan · **70**
+
+## Colab (1)
+
+Haszno Score: **68**/100
+
+- [Production Manager](https://haszno.com/hu/allasok/kulso/504839) – Pakistan · **68**
 
 ## Contour Software (3)
 
@@ -65,18 +70,25 @@ Haszno Score: **73**/100
 
 - [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Pakistan · **73** · 🆕
 
-## Mashreq (2)
+## Mashreq (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Pakistan · **77**
 - [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **72**
+- [Senior Manager, Capital Management](https://haszno.com/hu/allasok/kulso/489164) – Pakistan · **70**
 
 ## Mindrift (1)
 
 Haszno Score: **77**/100
 
-- [POV Video Recording at Home - Flexible Hours](https://haszno.com/hu/allasok/kulso/675689) – Pakistan · **77** · 🆕
+- [POV Video Recording at Home - Flexible Hours](https://haszno.com/hu/allasok/kulso/675689) – Pakistan · **77**
+
+## MM Coaching Limited (1)
+
+Haszno Score: **76**/100
+
+- [Inbound Appointment Setter \| Full-Time \| Remote](https://haszno.com/hu/allasok/kulso/513190) – Pakistan · **76**
 
 ## Mohsyn (1)
 
@@ -103,8 +115,20 @@ Haszno Score: **70**/100
 
 - [HR Consultants, Corporate Trainers, and Business Development Specialists (Remote](https://haszno.com/hu/allasok/kulso/609545) – Pakistan · **70**
 
+## Volga Partners (1)
+
+Haszno Score: **70**/100
+
+- [AI Evaluator - Musicologists, Music Theorists, Research (3-7 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/500778) – Pakistan · **70**
+
 ## We Are Working (1)
 
 Haszno Score: **70**/100
 
 - [Virtual Assistant Support - Remote](https://haszno.com/hu/allasok/kulso/609519) – Pakistan · **70**
+
+## Zikra Infotech LLC (1)
+
+Haszno Score: **73**/100
+
+- [Paid Marketing Specialist](https://haszno.com/hu/allasok/kulso/517134) – Pakistan · **73**

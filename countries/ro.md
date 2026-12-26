@@ -1,6 +1,6 @@
 # Romania – Románia
 
-1,952 open jobs · 522 companies · Haszno Score 72/100 · 🆕 40 new in 24 h
+1,960 open jobs · 528 companies · Haszno Score 72/100 · 🆕 40 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -97,7 +97,7 @@ Haszno Score: **79**/100
 
 - [Lucrator comercial in depozit (picker)](https://haszno.com/hu/allasok/kulso/612554) – Timișoara · **79**
 
-## ADECCO RESURSE UMANE SRL (19)
+## ADECCO RESURSE UMANE SRL (20)
 
 Haszno Score: **81**/100
 
@@ -120,6 +120,7 @@ Haszno Score: **81**/100
 - [Junior – Middle Financial Controller (English &amp; German) \| Satu Mare](https://haszno.com/hu/allasok/kulso/556691) – Baia Mare · **84**
 - [Inginer proces tratare/epurare](https://haszno.com/hu/allasok/kulso/556678) – București · **82**
 - [Plant Manager, Pitesti](https://haszno.com/hu/allasok/kulso/548063) – Pitești · **80**
+- [Local System Administrator](https://haszno.com/hu/allasok/kulso/547840) – Slatina (Olt) · **82**
 
 ## Adobe (3)
 
@@ -1449,19 +1450,19 @@ Haszno Score: **67**/100
 
 ## Electronic Arts (11)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Software Engineer, Mobile SDK (iOS/Android)](https://haszno.com/hu/allasok/kulso/613590) – București · **71**
-- [Game Security Analyst](https://haszno.com/hu/allasok/kulso/613584) – București · **71**
-- [Technical 3D Animator \@ EA Sports FC](https://haszno.com/hu/allasok/kulso/613580) – București · **69**
-- [Data Analyst - EA SPORTS FC](https://haszno.com/hu/allasok/kulso/566200) – București · **69**
-- [Incident Manager](https://haszno.com/hu/allasok/kulso/566198) – București · **73**
-- [Systems Software Engineer - EA SPORTS FC](https://haszno.com/hu/allasok/kulso/566197) – București · **69**
-- [Senior Software Engineer, Machine Learning - EA SPORTS™ FC](https://haszno.com/hu/allasok/kulso/566192) – București · **71**
-- [Software Engineer, C++](https://haszno.com/hu/allasok/kulso/565306) – București · **71**
-- [Technical Interface Designer \@ EA Sports FC](https://haszno.com/hu/allasok/kulso/565302) – București · **71**
-- [Associate Quality Designer - Frostbite (12 months contract)](https://haszno.com/hu/allasok/kulso/565301) – București · **71**
-- [Build &amp; Release Engineer (1 year contract)](https://haszno.com/hu/allasok/kulso/565300) – București · **73**
+- [Software Engineer, Mobile SDK (iOS/Android)](https://haszno.com/hu/allasok/kulso/613590) – București · **73**
+- [Game Security Analyst](https://haszno.com/hu/allasok/kulso/613584) – București · **73**
+- [Technical 3D Animator \@ EA Sports FC](https://haszno.com/hu/allasok/kulso/613580) – București · **71**
+- [Data Analyst - EA SPORTS FC](https://haszno.com/hu/allasok/kulso/566200) – București · **71**
+- [Incident Manager](https://haszno.com/hu/allasok/kulso/566198) – București · **75**
+- [Systems Software Engineer - EA SPORTS FC](https://haszno.com/hu/allasok/kulso/566197) – București · **71**
+- [Senior Software Engineer, Machine Learning - EA SPORTS™ FC](https://haszno.com/hu/allasok/kulso/566192) – București · **73**
+- [Software Engineer, C++](https://haszno.com/hu/allasok/kulso/565306) – București · **73**
+- [Technical Interface Designer \@ EA Sports FC](https://haszno.com/hu/allasok/kulso/565302) – București · **73**
+- [Associate Quality Designer - Frostbite (12 months contract)](https://haszno.com/hu/allasok/kulso/565301) – București · **73**
+- [Build &amp; Release Engineer (1 year contract)](https://haszno.com/hu/allasok/kulso/565300) – București · **75**
 
 ## ELECTROTECH ENGINEERING SRL (1)
 
@@ -2894,6 +2895,12 @@ Haszno Score: **70**/100
 
 - [Ajutor Ospătar](https://haszno.com/hu/allasok/kulso/611897) – Constanța · **70**
 
+## Moneycorp (1)
+
+Haszno Score: **65**/100
+
+- [Senior Cloud Platform Engineer](https://haszno.com/hu/allasok/kulso/521305) – Romania · **65**
+
 ## MONZA-ARES S.R.L. (2)
 
 Haszno Score: **70**/100
@@ -2925,6 +2932,12 @@ Haszno Score: **67**/100
 Haszno Score: **61**/100
 
 - [ANGAJĂM ȘEF DE DEPOZIT / MANAGER LOGISTICĂ](https://haszno.com/hu/allasok/kulso/610949) – Florești (Cluj) · **61**
+
+## Nagarro (1)
+
+Haszno Score: **75**/100
+
+- [Staff Engineer](https://haszno.com/hu/allasok/kulso/521242) – Romania · **75**
 
 ## NARAVEL GROUP S.R.L. (1)
 
@@ -3049,6 +3062,12 @@ Haszno Score: **77**/100
 
 - [Technical Support/ Field Service Specialist](https://haszno.com/hu/allasok/kulso/608763) – Bistrița (Bistrița-Năsăud) · **77**
 
+## NTT DATA (1)
+
+Haszno Score: **70**/100
+
+- [Service Desk Agent with Dutch (Bucuresti, B, RO)](https://haszno.com/hu/allasok/kulso/509188) – Romania · **70**
+
 ## NX CARGO-PARTNER ROMANIA S.R.L. (1)
 
 Haszno Score: **71**/100
@@ -3086,9 +3105,9 @@ Haszno Score: **69**/100
 
 ## OneOcean (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Software Developer](https://haszno.com/hu/allasok/kulso/259161) – Romania · **70**
+- [Software Developer](https://haszno.com/hu/allasok/kulso/259161) – Romania · **67**
 
 ## Optical Investment Group (OPTIblu, Optiplaza &amp; O51) (1)
 
@@ -3364,6 +3383,13 @@ Haszno Score: **69**/100
 Haszno Score: **77**/100
 
 - [BUSINESS DEVELOPMENT SPECIALIST](https://haszno.com/hu/allasok/kulso/612451) – București · **77**
+
+## Quality Ai (2)
+
+Haszno Score: **68**/100
+
+- [Cyber Security Incident Manager (remote/contract) (Bucharest, RO)](https://haszno.com/hu/allasok/kulso/517184) – Romania · **68**
+- [Cyber Security Incident Response Specialist (remote/contract based) (Bucharest,](https://haszno.com/hu/allasok/kulso/517115) – Romania · **68**
 
 ## QUICK BITE EXPRESS S.R.L. (1)
 
@@ -3957,6 +3983,12 @@ Haszno Score: **73**/100
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/546677) – București · **76**
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/546676) – București · **74**
 
+## Sigma Software (1)
+
+Haszno Score: **70**/100
+
+- [Senior Scala Developer (Online Shopping Platform)](https://haszno.com/hu/allasok/kulso/521368) – Romania · **70**
+
 ## SIGNAL IDUNA ASIGURARI S.A. (2)
 
 Haszno Score: **70**/100
@@ -4100,6 +4132,12 @@ Haszno Score: **77**/100
 Haszno Score: **73**/100
 
 - [Medic oftalmolog](https://haszno.com/hu/allasok/kulso/651054) – București · **73**
+
+## Syneos Health India Private Limited (1)
+
+Haszno Score: **81**/100
+
+- [Sr CRA Romania (home based)](https://haszno.com/hu/allasok/kulso/500736) – Romania · **81**
 
 ## TAMARIND SRL (1)
 

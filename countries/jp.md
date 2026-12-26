@@ -1,11 +1,12 @@
 # Japan – Japán
 
-33 open jobs · 20 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+41 open jobs · 27 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Rakuten – Tokyo, Japan · **71** · 🆕
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Welo Global – Japan · remote · **81** · 🆕
 - [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Akamai Technologies – Japan · **77** · 🆕
 - [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Aghanim – Japan · remote · **80** · 🆕
@@ -56,6 +57,18 @@ Haszno Score: **78**/100
 
 - [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Tokyo, Japan · remote · **78**
 
+## Ember (1)
+
+Haszno Score: **65**/100
+
+- [Energy Data Analyst, Japan](https://haszno.com/hu/allasok/kulso/492459) – Japan · **65**
+
+## Executive Language Training (1)
+
+Haszno Score: **65**/100
+
+- [Live Online Japanese Language Trainer](https://haszno.com/hu/allasok/kulso/517105) – Japan · **65**
+
 ## Filigran (1)
 
 Haszno Score: **75**/100
@@ -69,13 +82,14 @@ Haszno Score: **68**/100
 - [Localization Quality Controller - Korean - Project-based Freelance Position](https://haszno.com/hu/allasok/kulso/573522) – Japan · **68**
 - [Freelance English - Korean or Japanese - Korean Linguist](https://haszno.com/hu/allasok/kulso/573521) – Japan · **68**
 
-## GitLab (3)
+## GitLab (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **81**
 - [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **78**
 - [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **76**
+- [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/492400) – Japan · **73**
 
 ## Hyred (1)
 
@@ -88,6 +102,18 @@ Haszno Score: **70**/100
 Haszno Score: **72**/100
 
 - [Senior Marketing Manager, Japan](https://haszno.com/hu/allasok/kulso/460061) – Japan · remote · **72**
+
+## Intel Corporation (1)
+
+Haszno Score: **68**/100
+
+- [Sr. Substrates Development and Ramp Engineer](https://haszno.com/hu/allasok/kulso/521267) – Japan · **68**
+
+## Medtronic (1)
+
+Haszno Score: **68**/100
+
+- [【Disabled Hiring】Compliance Specialist - Investigations &amp; Audit(Legal \@ Tokyo)](https://haszno.com/hu/allasok/kulso/504885) – Japan · **68**
 
 ## NVIDIA (1)
 
@@ -106,6 +132,18 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [Safety Specialist/Safety Lead](https://haszno.com/hu/allasok/kulso/533456) – Japan · remote · **78**
+
+## Rakuten (1)
+
+Haszno Score: **71**/100
+
+- [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Tokyo, Japan · **71** · 🆕
+
+## Salesforce (1)
+
+Haszno Score: **70**/100
+
+- [Operations Manager](https://haszno.com/hu/allasok/kulso/504920) – Japan · **70**
 
 ## SAP (1)
 
@@ -143,3 +181,9 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Sales Development Representative - Japan SaaS](https://haszno.com/hu/allasok/kulso/609634) – Japan · **75**
+
+## ZOLL Medical (1)
+
+Haszno Score: **65**/100
+
+- [Temporary Marketing Staff](https://haszno.com/hu/allasok/kulso/504940) – Japan · **65**

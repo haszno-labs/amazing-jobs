@@ -1,13 +1,14 @@
 # New Zealand – Új-Zéland
 
-13 open jobs · 8 companies · Haszno Score 72/100
+14 open jobs · 8 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## Crowdstrike (1)
+## Crowdstrike (2)
 
 Haszno Score: **70**/100
 
+- [Sr. Corporate Account Executive (Remote, NZD)](https://haszno.com/hu/allasok/kulso/504929) – New Zealand · **70**
 - [Sr. Corporate Account Manager (Remote, NZD)](https://haszno.com/hu/allasok/kulso/485599) – New Zealand · **70**
 
 ## Datacom (6)

@@ -74,9 +74,9 @@ Haszno Score: **72**/100
 
 ## Alfa Laval (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **78**
+- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **80**
 
 ## allcore Service &amp; Consulting s. r. o. (1)
 
@@ -231,9 +231,9 @@ Haszno Score: **79**/100
 
 ## Bekaert (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Priemyselný/á inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/633393) – Sládkovičovo · **78**
+- [Priemyselný/á inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/633393) – Sládkovičovo · **76**
 
 ## Bel Power Solutions, s.r.o. (1)
 
@@ -1051,10 +1051,10 @@ Haszno Score: **71**/100
 
 ## Kanadevia Inova (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **82**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **82**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **80**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **80**
 
 ## Kanadevia Inova Slovensko s.r.o. (3)
 

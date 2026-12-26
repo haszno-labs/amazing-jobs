@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-522 open jobs · 235 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+521 open jobs · 234 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,12 +32,6 @@ Haszno Score: **80**/100
 - [Integration Developer – APIs &amp; Low-Code](https://haszno.com/hu/allasok/kulso/565275) – Remote work · **84**
 - [Senior Integration Developer – APIs &amp; Low-Code Platforms](https://haszno.com/hu/allasok/kulso/565174) – Remote work · **80**
 - [Senior Data Specialist – Microsoft Azure](https://haszno.com/hu/allasok/kulso/552392) – Remote work · **80**
-
-## ADECCO RESURSE UMANE SRL (1)
-
-Haszno Score: **82**/100
-
-- [Local System Administrator](https://haszno.com/hu/allasok/kulso/547840) – Slatina (Olt) · **82**
 
 ## Aduco, s. r. o. (1)
 
@@ -316,9 +310,9 @@ Haszno Score: **74**/100
 
 ## Continental (1)
 
-Haszno Score: **44**/100
+Haszno Score: **46**/100
 
-- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **44**
+- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **46**
 
 ## Continental Tires Slovakia, s.r.o. (2)
 
@@ -774,15 +768,15 @@ Haszno Score: **69**/100
 
 ## iubenda (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/504568) – Slovakia · remote · **66**
+- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/504568) – Slovakia · remote · **68**
 
 ## Kanadevia Inova (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **82**
+- [Senior IT Application Developer](https://haszno.com/hu/allasok/kulso/640298) – Bratislava · **80**
 
 ## Kanadevia Inova Slovensko s.r.o. (4)
 

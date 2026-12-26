@@ -95,9 +95,9 @@ Haszno Score: **81**/100
 
 ## Humanfield Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **70**
+- [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **73**
 
 ## ICF Tech Hungary Kft. (1)
 
@@ -185,9 +185,9 @@ Haszno Score: **70**/100
 
 ## Sogelink Group (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Senior AI Engineer – NLP &amp; Agentic AI (LLMs)](https://haszno.com/hu/allasok/kulso/507587) – Budapest · remote · **64**
+- [Senior AI Engineer – NLP &amp; Agentic AI (LLMs)](https://haszno.com/hu/allasok/kulso/507587) – Budapest · remote · **66**
 
 ## Telekom HU (1)
 

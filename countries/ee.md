@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,132 open jobs · 377 companies · Haszno Score 56/100
+1,133 open jobs · 378 companies · Haszno Score 56/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -298,9 +298,9 @@ Haszno Score: **46**/100
 
 ## Brentex OÜ (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Laotööde spetsialist](https://haszno.com/hu/allasok/kulso/591686) – Märjamaa vald · **57**
+- [Laotööde spetsialist](https://haszno.com/hu/allasok/kulso/591686) – Märjamaa vald · **54**
 
 ## CapsLock (1)
 
@@ -895,6 +895,12 @@ Haszno Score: **54**/100
 Haszno Score: **57**/100
 
 - [Backend Software Engineer (Go / Python / Linux) — Estonia](https://haszno.com/hu/allasok/kulso/592074) – Estonia · remote · **57**
+
+## Innovative Trials (1)
+
+Haszno Score: **65**/100
+
+- [Patient Navigator - 0.1 FTE\* Estonia (Russian Speaking)](https://haszno.com/hu/allasok/kulso/517224) – Estonia · **65**
 
 ## INTERCONNECT PRODUCT ASSEMBLY AS (1)
 
@@ -2572,9 +2578,9 @@ Haszno Score: **52**/100
 
 ## Tallinna Linnamuuseum (1)
 
-Haszno Score: **49**/100
+Haszno Score: **46**/100
 
-- [Miiamilla Lastemuuseumi juhataja\_ dets 2026](https://haszno.com/hu/allasok/kulso/611947) – Estonia · **49**
+- [Miiamilla Lastemuuseumi juhataja\_ dets 2026](https://haszno.com/hu/allasok/kulso/611947) – Estonia · **46**
 
 ## Tallinna Linnaplaneerimise Amet (1)
 

@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-141 open jobs · 89 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+140 open jobs · 88 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -309,12 +309,6 @@ Haszno Score: **70**/100
 
 - [Piacfelügyelő](https://haszno.com/hu/allasok/kulso/575284) – Kecskemét · **70**
 
-## Job Camere Filiale di Bologna (1)
-
-Haszno Score: **57**/100
-
-- [RETRATTILISTA (M/F)](https://haszno.com/hu/allasok/kulso/546823) – Imola (BO) · **57**
-
 ## Jobmate (1)
 
 Haszno Score: **66**/100
@@ -432,9 +426,9 @@ Haszno Score: **73**/100
 
 ## Nestle Enterprises SA (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [OS Specialist](https://haszno.com/hu/allasok/kulso/516059) – Hungary · **63**
+- [OS Specialist](https://haszno.com/hu/allasok/kulso/516059) – Hungary · **65**
 
 ## Nestlé USA (1)
 

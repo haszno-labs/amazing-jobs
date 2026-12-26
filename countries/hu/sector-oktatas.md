@@ -66,9 +66,9 @@ Haszno Score: **76**/100
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [Learning Support Assistant](https://haszno.com/hu/allasok/kulso/515941) – Budapest · **81**
+- [Learning Support Assistant](https://haszno.com/hu/allasok/kulso/515941) – Budapest · **84**
 
 ## British International School (1)
 
@@ -176,9 +176,9 @@ Haszno Score: **82**/100
 
 ## Gyori Szakkepzesi Centrum (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **74**
+- [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **76**
 
 ## Győri Tankerületi Központ (1)
 
@@ -260,9 +260,9 @@ Haszno Score: **65**/100
 
 ## Krka Magyarország Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **66**
+- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/515939) – Veszprém · **68**
 
 ## Kucko (2)
 
@@ -273,9 +273,9 @@ Haszno Score: **71**/100
 
 ## Laura Vicuna Romai Katolikus Ovoda (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/515934) – Mogyorod · **76**
+- [Óvodapedagógus](https://haszno.com/hu/allasok/kulso/515934) – Mogyorod · **78**
 
 ## Magyar Képzőművészeti Egyetem (1)
 
@@ -285,15 +285,15 @@ Haszno Score: **76**/100
 
 ## Mohácsi Tankerületi Központ (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/506058) – Hungary · **62**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/506058) – Hungary · **64**
 
 ## Mol Nyrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Gyakorlati oktató – gépész](https://haszno.com/hu/allasok/kulso/300300) – Százhalombatta · **78**
+- [Gyakorlati oktató – gépész](https://haszno.com/hu/allasok/kulso/300300) – Százhalombatta · **75**
 
 ## Monori Tankerületi Központ (3)
 
