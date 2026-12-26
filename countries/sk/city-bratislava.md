@@ -5758,13 +5758,13 @@ Haszno Score: **66**/100
 
 ## SLOVNAFT, a.s. (19)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – Bratislava · **78**
-- [Mechanik strojov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/655960) – Bratislava · **78**
-- [Mechanik/-čka analyzačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655959) – Bratislava · **78**
-- [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **78**
-- [Mechanik/Mechanička elektrických zariadení](https://haszno.com/hu/allasok/kulso/655953) – Bratislava · **78**
+- [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – Bratislava · **76**
+- [Mechanik strojov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/655960) – Bratislava · **76**
+- [Mechanik/-čka analyzačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655959) – Bratislava · **76**
+- [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **76**
+- [Mechanik/Mechanička elektrických zariadení](https://haszno.com/hu/allasok/kulso/655953) – Bratislava · **76**
 - [Kontrolór/Kontrolórka výkonov údržbárskych prác](https://haszno.com/hu/allasok/kulso/633539) – Bratislava · **72**
 - [Projektový manažér / Projektová manažérka odstávok technologických zariadení pre spoločnosť SMaO](https://haszno.com/hu/allasok/kulso/616062) – Bratislava · **72**
 - [Senior geológ/ Senior geologička](https://haszno.com/hu/allasok/kulso/616056) – Bratislava · **72**

@@ -1,10 +1,22 @@
 # Country not given – Ország nincs megadva
 
-3,456 open jobs · 1,822 companies · Haszno Score 71/100 · 🆕 113 new in 24 h
+3,458 open jobs · 1,822 companies · Haszno Score 71/100 · 🆕 111 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2**
+
+## Scotiabank (1)
+
+Haszno Score: **71**/100
+
+- [Virtual Business Advisor Bilingual , Canadian Banking - Halifax (Halifax, NS, CA](https://haszno.com/hu/allasok/kulso/509194) – Canada · **71**
+
+## Se3 (1)
+
+Haszno Score: **71**/100
+
+- [UAV / Robotics Integration Field Engineer - Hardware](https://haszno.com/hu/allasok/kulso/513001) – Undisclosed test site 35km from Munich · **71**
 
 ## Second Sight Systems (1)
 
@@ -64,7 +76,7 @@ Haszno Score: **70**/100
 
 - [Developer](https://haszno.com/hu/allasok/kulso/521346) – France · **70**
 - [DevOps Expert](https://haszno.com/hu/allasok/kulso/521334) – France · **70**
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/521330) – France · **72**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/521330) – France · **70**
 - [Application Support Analyst – EU Agency - Remote](https://haszno.com/hu/allasok/kulso/517174) – Belgium · **70**
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/517098) – France · **70**
 
@@ -2562,9 +2574,9 @@ Haszno Score: **71**/100
 
 ## WNS Global Services (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Assistant Manager - FNA](https://haszno.com/hu/allasok/kulso/671064) – Costa Rica · **75**
+- [Assistant Manager - FNA](https://haszno.com/hu/allasok/kulso/671064) – Costa Rica · **73**
 
 ## Wolters Kluwer (1)
 

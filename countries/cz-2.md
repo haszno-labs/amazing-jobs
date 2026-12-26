@@ -1,10 +1,23 @@
 # Czechia – Csehország
 
-7,609 open jobs · 4,443 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+7,610 open jobs · 4,443 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## Ihro Transport &amp; Logistik s.r.o. (2)
+
+Haszno Score: **65**/100
+
+- [Mechanici a opraváři nákladních automobilů](https://haszno.com/hu/allasok/kulso/562754) – Chodová Planá · **65**
+- [Mechanici a opraváři nákladních automobilů (M/Ž)](https://haszno.com/hu/allasok/kulso/561231) – Chodová Planá · **65**
+
+## IKEA Purchasing Services (Czech Republic) spol. s r.o. (1)
+
+Haszno Score: **50**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/564521) – Praha · **50**
 
 ## Ildrit Bajrami (1)
 
@@ -4345,6 +4358,7 @@ Haszno Score: **58**/100
 
 Haszno Score: **78**/100
 
+- [Technolog se zaměřením na programování \| Plzeň](https://haszno.com/hu/allasok/kulso/690011) – Plzeňský kraj · **86** · 🆕
 - [EHS Specialista](https://haszno.com/hu/allasok/kulso/650897) – Kraj Vysočina · **84**
 - [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/650896) – Plzeňský kraj · **82**
 - [Specialista nákupu a skladu](https://haszno.com/hu/allasok/kulso/650895) – Jihočeský kraj · **82**
@@ -4435,7 +4449,6 @@ Haszno Score: **78**/100
 - [Valeo auto - seřizovač ! Svozová doprava zdarma+nástupní bonus 20 000 Kč!](https://haszno.com/hu/allasok/kulso/544802) – Středočeský kraj · **75**
 - [Výrobní operátor \| Potravinářská výroba \| 32.000 Kč + příplatky](https://haszno.com/hu/allasok/kulso/544801) – Zlínský kraj · **73**
 - [Projektant silnoproudých zařízení \| Praha](https://haszno.com/hu/allasok/kulso/544800) – Praha · **73**
-- [Technolog se zaměřením na programování \| Plzeň](https://haszno.com/hu/allasok/kulso/544799) – Plzeňský kraj · **77**
 - [Technický specialista stavebních reklamací - Olomouc](https://haszno.com/hu/allasok/kulso/544798) – Olomoucký kraj · **73**
 - [Průmyslový inženýr](https://haszno.com/hu/allasok/kulso/544797) – Plzeňský kraj · **77**
 - [Obráběč/ka kovů\| Až 50 000 \| Jednosměnný provoz](https://haszno.com/hu/allasok/kulso/544796) – Jihomoravský kraj · **73**
@@ -10375,22 +10388,3 @@ Haszno Score: **64**/100
 Haszno Score: **62**/100
 
 - [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/562018) – Praha · **62**
-
-## Recoset Technology s.r.o. (2)
-
-Haszno Score: **65**/100
-
-- [Úředníci/Úřednice ve skladech](https://haszno.com/hu/allasok/kulso/562088) – Ostrava · **65**
-- [Ostatní pomocní manipulační pracovníci (kromě výroby)](https://haszno.com/hu/allasok/kulso/561397) – Brno · **65**
-
-## Recovera Využití zdrojů a.s. (1)
-
-Haszno Score: **75**/100
-
-- [MISTR PROVOZU - MANIPULAČNÍ DĚLNÍK Temelín (m/ž)](https://haszno.com/hu/allasok/kulso/558944) – Temelín · **75**
-
-## Red Hat Czech s.r.o. (1)
-
-Haszno Score: **61**/100
-
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/563489) – Brno · **61**

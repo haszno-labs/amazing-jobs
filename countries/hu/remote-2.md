@@ -1,36 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,619 open jobs · 1,296 companies · Haszno Score 73/100 · 🆕 40 new in 24 h
+3,619 open jobs · 1,295 companies · Haszno Score 73/100 · 🆕 32 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Talent First (1)
-
-Haszno Score: **74**/100
-
-- [Product Engineer, New Apps &amp; Agents](https://haszno.com/hu/allasok/kulso/494238) – remote · **74**
-
-## Talent Hackers (7)
-
-Haszno Score: **73**/100
-
-- [Marketing Coordinator - Eastern Europe](https://haszno.com/hu/allasok/kulso/474911) – remote · **79**
-- [Creative Strategist &amp; Graphic Designer (DTC /CPG) - Eastern Europe](https://haszno.com/hu/allasok/kulso/270892) – remote · **76**
-- [Influencer Marketing Specialist(DTC/E-Commerce) - Eastern Europe](https://haszno.com/hu/allasok/kulso/2169) – remote · **72**
-- [Video Editor (Africa/Europe)](https://haszno.com/hu/allasok/kulso/2118) – remote · **72**
-- [Paid Media Creative Strategist (Africa/Europe)](https://haszno.com/hu/allasok/kulso/1971) – remote · **72**
-- [Graphic Designer (Africa/Europe)](https://haszno.com/hu/allasok/kulso/1961) – remote · **70**
-- [Graphic Designer (Africa/Europe) (DTC)](https://haszno.com/hu/allasok/kulso/1758) – remote · **70**
-
-## Talent Inc. (1)
-
-Haszno Score: **78**/100
-
-- [International Delivery Manager](https://haszno.com/hu/allasok/kulso/243385) – remote · **78**
 
 ## Talent Shore (2)
 
@@ -907,7 +883,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Technical Service Sales Manager – Thermal](https://haszno.com/hu/allasok/kulso/673624) – remote · **78** · 🆕
+- [Technical Service Sales Manager – Thermal](https://haszno.com/hu/allasok/kulso/673624) – remote · **78**
 
 ## Vesta Software Group (2)
 

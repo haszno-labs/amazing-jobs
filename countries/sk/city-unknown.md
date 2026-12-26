@@ -1340,9 +1340,9 @@ Haszno Score: **54**/100
 
 ## SLOVNAFT, a.s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **65**
+- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **63**
 
 ## SOAR sk, a.s. (1)
 

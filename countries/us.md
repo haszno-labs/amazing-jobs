@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-4,116 open jobs · 1,959 companies · Haszno Score 73/100 · 🆕 508 new in 24 h
+4,116 open jobs · 1,959 companies · Haszno Score 73/100 · 🆕 500 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (508)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (500)
 
 - [Remote Benefits Guidance Specialist](https://haszno.com/hu/allasok/kulso/689660) – AO Central – United States · **75** · 🆕
 - [Senior Collections Specialist](https://haszno.com/hu/allasok/kulso/689662) – dscout – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Remote Policy Services Representative](https://haszno.com/hu/allasok/kulso/689711) – AO Central – United States · **75** · 🆕
 - [WFH Member Support Representative](https://haszno.com/hu/allasok/kulso/689712) – AO Central – United States · **75** · 🆕
 - [Remote Sales Representative](https://haszno.com/hu/allasok/kulso/689713) – AO Central – United States · **75** · 🆕
-- … 468 more, marked 🆕 in the company list (all parts)
+- … 460 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -1667,7 +1667,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Staff Data Engineer](https://haszno.com/hu/allasok/kulso/675107) – United States · remote · **76** · 🆕
+- [Staff Data Engineer](https://haszno.com/hu/allasok/kulso/675107) – United States · remote · **76**
 - [Head of Security Engineering](https://haszno.com/hu/allasok/kulso/661487) – United States · remote · **78**
 - [Principal Product Manager, Network Economics](https://haszno.com/hu/allasok/kulso/661483) – United States · remote · **78**
 - [Senior Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/661480) – United States · remote · **76**
@@ -2272,8 +2272,8 @@ Haszno Score: **72**/100
 Haszno Score: **75**/100
 
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/688734) – United States · remote · **72** · 🆕
-- [Accounting Supervisor (west coast)](https://haszno.com/hu/allasok/kulso/675111) – United States · remote · **76** · 🆕
-- [Business Analyst - Workforce Development Software](https://haszno.com/hu/allasok/kulso/675106) – United States · remote · **76** · 🆕
+- [Accounting Supervisor (west coast)](https://haszno.com/hu/allasok/kulso/675111) – United States · remote · **76**
+- [Business Analyst - Workforce Development Software](https://haszno.com/hu/allasok/kulso/675106) – United States · remote · **76**
 - [Director of Workforce Transformation](https://haszno.com/hu/allasok/kulso/675102) – United States · remote · **74** · 🆕
 - [Business Analyst - Workforce Development Software](https://haszno.com/hu/allasok/kulso/666532) – United States · **78**
 

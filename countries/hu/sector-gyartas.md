@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-308 open jobs · 202 companies · Haszno Score 76/100 · 🆕 20 new in 24 h
+308 open jobs · 203 companies · Haszno Score 76/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -72,6 +72,12 @@ Haszno Score: **83**/100
 Haszno Score: **81**/100
 
 - [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/467501) – Detk · **81**
+
+## Anton Paar (1)
+
+Haszno Score: **77**/100
+
+- [CNC Machinist (m/f/d)](https://haszno.com/hu/allasok/kulso/693669) – Zalaegerszeg · **77**
 
 ## Asmpt Magyarország Kft. (1)
 
@@ -158,12 +164,11 @@ Haszno Score: **90**/100
 - [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599168) – Miskolc · **93**
 - [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/599161) – Hatvan · **93**
 
-## Bosch Group (2)
+## Bosch Group (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
 - [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/501433) – Hatvan, , Hungary · **64**
-- [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/469554) – Miskolc, , Hungary · **59**
 
 ## Boss Hungaria Kft. (1)
 
@@ -1228,7 +1233,7 @@ Haszno Score: **73**/100
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601381) – Cegléd · **72**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Kecskemét · **72**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/601379) – Hungary · **64**
-- [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/532520) – Komlo · **72**
+- [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/532520) – Komlo · **70**
 - [Termelési csapatvezető](https://haszno.com/hu/allasok/kulso/507622) – Celldomolk · **70**
 - [Csomagoló](https://haszno.com/hu/allasok/kulso/499377) – Hungary · **62**
 - [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/490933) – Szolnok · **70**

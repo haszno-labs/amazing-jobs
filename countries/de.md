@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,354 open jobs · 936 companies · Haszno Score 75/100 · 🆕 127 new in 24 h
+2,354 open jobs · 936 companies · Haszno Score 75/100 · 🆕 126 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (127)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (126)
 
 - [SSG\_Test\_Vertragserstellung mit Rollen](https://haszno.com/hu/allasok/kulso/689775) – Sopra Steria – Germany · **77** · 🆕
 - [CIMPA Germany Test Job](https://haszno.com/hu/allasok/kulso/689777) – Sopra Steria – Germany · **77** · 🆕
@@ -46,7 +46,7 @@
 - [Filialleiter - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/684206) – Tipico – Mannheim · **76** · 🆕
 - [Filialleiter - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/684202) – Tipico – Berlin · **76** · 🆕
 - [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/684201) – Tipico – Berlin · **76** · 🆕
-- … 87 more, marked 🆕 in the company list (all parts)
+- … 86 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (7)
 
@@ -5179,7 +5179,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **74**/100
 
-- [Enterprise Account Executive, DACH](https://haszno.com/hu/allasok/kulso/674876) – Germany · remote · **74** · 🆕
+- [Enterprise Account Executive, DACH](https://haszno.com/hu/allasok/kulso/674876) – Germany · remote · **74**
 
 ## Quantum-Systems GmbH (13)
 

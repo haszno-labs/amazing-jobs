@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,952 open jobs · 522 companies · Haszno Score 72/100 · 🆕 42 new in 24 h
+1,952 open jobs · 522 companies · Haszno Score 72/100 · 🆕 41 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
 
 - [Psihologi Clinicieni](https://haszno.com/hu/allasok/kulso/683060) – ID INTELLIGENCE SRL – București · **78** · 🆕
 - [BI &amp; DWH Architect](https://haszno.com/hu/allasok/kulso/683061) – NEW BUSINESS DIMENSIONS S.R.L. – București · **76** · 🆕
@@ -46,7 +46,7 @@
 - [Pre-Sales Engineer Romania](https://haszno.com/hu/allasok/kulso/679329) – Ajax Systems – Romania · remote · **82** · 🆕
 - [Manager Achiziții – limba maghiară](https://haszno.com/hu/allasok/kulso/680711) – ERGO HUMAN RESOURCES SRL – Cluj-Napoca · **72** · 🆕
 - [Software Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/679334) – Masabi – Romania · remote · **76** · 🆕
-- … 2 more, marked 🆕 in the company list (all parts)
+- … 1 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -2267,7 +2267,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Team Leader Vanzari D2D – PPC Energie](https://haszno.com/hu/allasok/kulso/680712) – Sibiu · **74** · 🆕
+- [Team Leader Vanzari D2D – PPC Energie](https://haszno.com/hu/allasok/kulso/680712) – Sibiu · **74**
 - [Agent Vanzari D2D – PPC Energie](https://haszno.com/hu/allasok/kulso/612755) – Galați (Galați) · **74**
 - [Consultant Relații Clienți – Retenție B2C\| Vodafone \| Hibrid](https://haszno.com/hu/allasok/kulso/607167) – București · **72**
 
@@ -3785,7 +3785,7 @@ Haszno Score: **72**/100
 - [Vânzător București, Râmnicu Vâlcea (f/m)](https://haszno.com/hu/allasok/kulso/612837) – București · **74**
 - [Vânzător București, Ziduri Moși (f/m)](https://haszno.com/hu/allasok/kulso/612440) – București · **74**
 - [Vânzător București, Ilioara (f/m)](https://haszno.com/hu/allasok/kulso/544536) – București · **67**
-- [Personal de Serviciu București, Ilioara (f/m)](https://haszno.com/hu/allasok/kulso/544535) – București · **74**
+- [Personal de Serviciu București, Ilioara (f/m)](https://haszno.com/hu/allasok/kulso/544535) – București · **72**
 
 ## Sediul Regional Lugoj (2)
 

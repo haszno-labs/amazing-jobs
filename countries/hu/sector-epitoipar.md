@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-296 open jobs · 205 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
+296 open jobs · 205 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687525) – Varosi Ingatlaniroda Kft. – Budapest · **78** · 🆕
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/687560) – Shell Hungary Kereskedelmi Zrt. – Gyöngyös · **85** · 🆕
@@ -18,8 +18,6 @@
 - [Villamos építésvezető](https://haszno.com/hu/allasok/kulso/687534) – Centervill Kft. – Hungary · **70** · 🆕
 - [Nyílászáró szerelő, beépítő](https://haszno.com/hu/allasok/kulso/687689) – Mikratherm Pro Kft. – Felsozsolca · **78** · 🆕
 - [Karosszéria lakatos](https://haszno.com/hu/allasok/kulso/687673) – Hovany Csoport – Békéscsaba · **75** · 🆕
-- [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/687692) – Sanofi – Miskolc · **77** · 🆕
-- [Betanított kábelszerelő](https://haszno.com/hu/allasok/kulso/687674) – Boschung Ejt Kft. – Devavanya · **81** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -86,9 +84,9 @@ Haszno Score: **79**/100
 
 ## Atys Co Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Műszerész](https://haszno.com/hu/allasok/kulso/532557) – Algyo · **73**
+- [Műszerész](https://haszno.com/hu/allasok/kulso/532557) – Algyo · **71**
 
 ## Auto Doktor Horvath Kft. (1)
 
@@ -193,7 +191,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **81**/100
 
-- [Betanított kábelszerelő](https://haszno.com/hu/allasok/kulso/687674) – Devavanya · **81** · 🆕
+- [Betanított kábelszerelő](https://haszno.com/hu/allasok/kulso/687674) – Devavanya · **81**
 - [Autószerelő / Autóvillamossági szerelő](https://haszno.com/hu/allasok/kulso/629872) – Devavanya · **81**
 
 ## Boss Hungaria Kft. (1)
@@ -1042,7 +1040,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/687692) – Miskolc · **77** · 🆕
+- [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/687692) – Miskolc · **77**
 
 ## Scania Hungaria Kft. (1)
 

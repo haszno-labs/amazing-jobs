@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-385 open jobs · 225 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+387 open jobs · 226 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Pénzügyi adminisztátor - diákmunka](https://haszno.com/hu/allasok/kulso/678524) – Mind-Diák Iskolaszövetkezet – Kisber · **85** · 🆕
 - [Lakossági banki tanácsadó, pénzkezelő (XIX. kerület, KÖKI Bevásárlóközpont)](https://haszno.com/hu/allasok/kulso/678539) – Cib Bank Zrt. – Budapest · **85** · 🆕
@@ -21,7 +21,6 @@
 - [Finance &amp; Controlling Manager](https://haszno.com/hu/allasok/kulso/678695) – Jobsgarden – Budapest · **70** · 🆕
 - [Junior bérszámfejtő - Budapest](https://haszno.com/hu/allasok/kulso/673591) – EY – Budapest · **82** · 🆕
 - [banki tanácsadó (kkv) - Miskolc](https://haszno.com/hu/allasok/kulso/687690) – K H Bank Zrt. – Miskolc · **85** · 🆕
-- [Pénzügyi referens](https://haszno.com/hu/allasok/kulso/687702) – Texval Kft. – Algyo · **78** · 🆕
 
 ## ABBYY (15)
 
@@ -251,9 +250,9 @@ Haszno Score: **83**/100
 
 ## Castrol (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Finance Data Operations Senior Analyst](https://haszno.com/hu/allasok/kulso/603520) – Hungary - Budapest · **79**
+- [Finance Data Operations Senior Analyst](https://haszno.com/hu/allasok/kulso/603520) – Hungary - Budapest · **74**
 - [ARC SME](https://haszno.com/hu/allasok/kulso/603518) – Hungary - Budapest · **84**
 
 ## CATL Debrecen (1)
@@ -342,10 +341,11 @@ Haszno Score: **84**/100
 - [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/563864) – Budapest · **90**
 - [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/517791) – Budapest, , Hungary · **64**
 
-## Deloitte AG (5)
+## Deloitte AG (6)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
+- [Attorney - Specialized in Commercial Dispute Resolution and Tax Controversy](https://haszno.com/hu/allasok/kulso/693662) – Budapest · **84**
 - [Senior Assistant / Assistant Manager, Audit &amp; Assurance Insurance](https://haszno.com/hu/allasok/kulso/507725) – Hungary · **68**
 - [Senior Consultant, Banking Technology](https://haszno.com/hu/allasok/kulso/507724) – Hungary · **68**
 - [Manager, Audit &amp; Assurance Insurance](https://haszno.com/hu/allasok/kulso/507679) – Hungary · **68**
@@ -1275,6 +1275,12 @@ Haszno Score: **75**/100
 
 - [Senior accountant](https://haszno.com/hu/allasok/kulso/392353) – Tatabánya · **75**
 
+## Slovnaft (1)
+
+Haszno Score: **80**/100
+
+- [Corporate M&amp;S Finance Business Partner](https://haszno.com/hu/allasok/kulso/693668) – Budapest · **80**
+
 ## Specitec SA (1)
 
 Haszno Score: **68**/100
@@ -1357,7 +1363,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Pénzügyi referens](https://haszno.com/hu/allasok/kulso/687702) – Algyo · **78** · 🆕
+- [Pénzügyi referens](https://haszno.com/hu/allasok/kulso/687702) – Algyo · **78**
 
 ## Thalia Szinhaz Nonprofit Kft. (1)
 
@@ -1502,10 +1508,10 @@ Haszno Score: **72**/100
 
 ## Wolt (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/550185) – Hungary · **64**
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/191146) – Bratislava, Slovakia; Budapest, Hungary · **86**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/191146) – Bratislava, Slovakia; Budapest, Hungary · **82**
 
 ## Work Vox B V (1)
 

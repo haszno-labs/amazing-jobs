@@ -1,13 +1,15 @@
 # Czechia – Csehország
 
-7,609 open jobs · 4,443 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+7,610 open jobs · 4,443 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Technolog se zaměřením na programování \| Plzeň](https://haszno.com/hu/allasok/kulso/690011) – ManpowerGroup s.r.o. – Plzeňský kraj · **86** · 🆕
+- [Servisní technik](https://haszno.com/hu/allasok/kulso/690010) – HOFMANN WIZARD s.r.o. – Jihlava · **86** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO](https://haszno.com/hu/allasok/kulso/685267) – SilBi COMPANY s.r.o. – Czechia · remote · **82** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – SRBI A UKRAJINCI](https://haszno.com/hu/allasok/kulso/685266) – SilBi COMPANY s.r.o. – Czechia · remote · **84** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Jimmy Technologies – Czechia · **77** · 🆕
@@ -9854,10 +9856,11 @@ Haszno Score: **65**/100
 
 - [Obsluha lakovací linky - lakýrník](https://haszno.com/hu/allasok/kulso/558491) – Horní Benešov · **65**
 
-## HOFMANN WIZARD s.r.o. (231)
+## HOFMANN WIZARD s.r.o. (232)
 
 Haszno Score: **78**/100
 
+- [Servisní technik](https://haszno.com/hu/allasok/kulso/690010) – Jihlava · **86** · 🆕
 - [ZKUŠEBNÍ TECHNIK / COP TECHNIK (m/ž)](https://haszno.com/hu/allasok/kulso/653470) – Stará Boleslav, Brandýs nad Labem-Stará Boleslav · **84**
 - [CNC brusič](https://haszno.com/hu/allasok/kulso/653469) – Velké Meziříčí · **84**
 - [CNC seřizovač (M/Ž)](https://haszno.com/hu/allasok/kulso/653468) – Turnov · **84**
@@ -10673,16 +10676,3 @@ Haszno Score: **54**/100
 Haszno Score: **60**/100
 
 - [kuchař/kuchařka - specialista na autentickou mexickou kuchyni](https://haszno.com/hu/allasok/kulso/558896) – Turnov · **60**
-
-## Ihro Transport &amp; Logistik s.r.o. (2)
-
-Haszno Score: **65**/100
-
-- [Mechanici a opraváři nákladních automobilů](https://haszno.com/hu/allasok/kulso/562754) – Chodová Planá · **65**
-- [Mechanici a opraváři nákladních automobilů (M/Ž)](https://haszno.com/hu/allasok/kulso/561231) – Chodová Planá · **65**
-
-## IKEA Purchasing Services (Czech Republic) spol. s r.o. (1)
-
-Haszno Score: **50**/100
-
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/564521) – Praha · **50**

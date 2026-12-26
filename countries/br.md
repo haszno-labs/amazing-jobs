@@ -1,6 +1,6 @@
 # Brazil – Brazília
 
-280 open jobs · 178 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
+281 open jobs · 178 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,10 +54,11 @@ Haszno Score: **73**/100
 - [Desenvolvedor Fullstack](https://haszno.com/hu/allasok/kulso/671065) – Brazil · **73**
 - [Consultor SAP Solution Manager](https://haszno.com/hu/allasok/kulso/631189) – Brazil · **73**
 
-## Adobe (1)
+## Adobe (2)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Lead Machine Learning Engineer - Incubation](https://haszno.com/hu/allasok/kulso/693687) – California, Pará, Brazil · **80**
 - [Senior Engineer, Backend &amp; AI Systems](https://haszno.com/hu/allasok/kulso/659875) – California, Pará, Brazil · **78**
 
 ## AE Studio (2)

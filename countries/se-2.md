@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,028 open jobs · 2,468 companies · Haszno Score 74/100 · 🆕 106 new in 24 h
+11,031 open jobs · 2,469 companies · Haszno Score 74/100 · 🆕 99 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1904,10 +1904,12 @@ Haszno Score: **80**/100
 - [Arbetsledare Nyproduktion](https://haszno.com/hu/allasok/kulso/577664) – Helsingborg · **77**
 - [Platschef till uppdrag i Helsingborg](https://haszno.com/hu/allasok/kulso/577661) – Helsingborg · **77**
 
-## Isaksson Rekrytering &amp; Bemanning AB (5)
+## Isaksson Rekrytering &amp; Bemanning AB (7)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Fastighetsförvaltare till Akademiska Hus till Lund](https://haszno.com/hu/allasok/kulso/690963) – Lund · **82** · 🆕
+- [HR-generalist till HSB Skåne i Lund](https://haszno.com/hu/allasok/kulso/690962) – Lund · **82** · 🆕
 - [Arbetschef till Lindbäcks i Mälardalen](https://haszno.com/hu/allasok/kulso/624411) – Stockholm · **82**
 - [Bovärd till AF Bostäder](https://haszno.com/hu/allasok/kulso/610753) – Lund · **82**
 - [Teknisk förvaltare energi och drift till Nynäshamnsbostäder](https://haszno.com/hu/allasok/kulso/610672) – Nynäshamn · **82**
@@ -6268,13 +6270,13 @@ Haszno Score: **82**/100
 
 Haszno Score: **81**/100
 
-- [Elektriker - Jönköping](https://haszno.com/hu/allasok/kulso/671816) – Jönköping · **82** · 🆕
-- [Elektriker - Fagersta](https://haszno.com/hu/allasok/kulso/671815) – Fagersta · **82** · 🆕
-- [Elektriker - Örebro](https://haszno.com/hu/allasok/kulso/671814) – Örebro · **82** · 🆕
-- [VVS-montör - Örebro](https://haszno.com/hu/allasok/kulso/671813) – Örebro · **82** · 🆕
-- [VVS-montör - Jönköping](https://haszno.com/hu/allasok/kulso/671812) – Jönköping · **82** · 🆕
-- [Solcellsmontörer sökes - Jönköping](https://haszno.com/hu/allasok/kulso/671809) – Jönköping · **80** · 🆕
-- [Solcellsmontörer sökes - Fagersta](https://haszno.com/hu/allasok/kulso/671808) – Fagersta · **80** · 🆕
+- [Elektriker - Jönköping](https://haszno.com/hu/allasok/kulso/671816) – Jönköping · **82**
+- [Elektriker - Fagersta](https://haszno.com/hu/allasok/kulso/671815) – Fagersta · **82**
+- [Elektriker - Örebro](https://haszno.com/hu/allasok/kulso/671814) – Örebro · **82**
+- [VVS-montör - Örebro](https://haszno.com/hu/allasok/kulso/671813) – Örebro · **82**
+- [VVS-montör - Jönköping](https://haszno.com/hu/allasok/kulso/671812) – Jönköping · **82**
+- [Solcellsmontörer sökes - Jönköping](https://haszno.com/hu/allasok/kulso/671809) – Jönköping · **80**
+- [Solcellsmontörer sökes - Fagersta](https://haszno.com/hu/allasok/kulso/671808) – Fagersta · **80**
 
 ## Nordic Exklusiva Golv AB (1)
 

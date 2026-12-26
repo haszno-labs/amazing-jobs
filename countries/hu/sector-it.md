@@ -1,11 +1,12 @@
 # IT · Hungary – Magyarország
 
-368 open jobs · 219 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+371 open jobs · 219 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – x1F – Budapest · remote · **78** · 🆕
 - [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – MVM – Budapest · **82** · 🆕
 - [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Norsk Hydro – Budapest · **80** · 🆕
 - [IT - rendszergazda](https://haszno.com/hu/allasok/kulso/687580) – Rossmann Magyarország Kft. – Üllő · **88** · 🆕
@@ -183,7 +184,7 @@ Haszno Score: **90**/100
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/599233) – Maklár · **88**
 - [PLC- és robotprogramozó gyakornok](https://haszno.com/hu/allasok/kulso/599224) – Hatvan · **86**
 - [SAP Key User - eBike terület (Fizikai Logisztikai terület)](https://haszno.com/hu/allasok/kulso/599220) – Miskolc · **88**
-- [Szoftverfejlesztő \| Software Developer](https://haszno.com/hu/allasok/kulso/599206) – Hatvan · **92**
+- [Szoftverfejlesztő \| Software Developer](https://haszno.com/hu/allasok/kulso/599206) – Hatvan · **88**
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/599199) – Maklár · **92**
 - [Data Engineer gyakornok](https://haszno.com/hu/allasok/kulso/599195) – Budapest · **90**
 - [Backend development és QA support gyakornok](https://haszno.com/hu/allasok/kulso/599186) – Budapest · **92**
@@ -194,9 +195,9 @@ Haszno Score: **90**/100
 - [Senior / Medior Fullstack (Java) Developer](https://haszno.com/hu/allasok/kulso/599165) – Budapest · **91**
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/599163) – Hatvan · **93**
 
-## Bosch Group (13)
+## Bosch Group (12)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/678627) – Maklar · **77**
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/546201) – Hungary · **72**
@@ -205,7 +206,6 @@ Haszno Score: **70**/100
 - [Linux Szerver gyakornok](https://haszno.com/hu/allasok/kulso/517787) – Budapest, , Hungary · **64**
 - [Szoftverfejlesztő \| Software Developer](https://haszno.com/hu/allasok/kulso/507686) – Hungary · **75**
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/501432) – Hatvan, , Hungary · **64**
-- [Senior / Medior Fullstack (Java) Developer](https://haszno.com/hu/allasok/kulso/469553) – Budapest, , Hungary · **59**
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/392328) – Hungary · **72**
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/392327) – Hungary · **72**
 - [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/392326) – Hungary · **72**
@@ -224,10 +224,12 @@ Haszno Score: **69**/100
 
 - [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Budapest Metropolitan Area · remote · **69**
 
-## Canonical (1)
+## Canonical (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
+- [Senior Jira Administrator](https://haszno.com/hu/allasok/kulso/693667) – Budapest · remote · **79**
+- [Senior/Staff/Principal Engineer](https://haszno.com/hu/allasok/kulso/693666) – Budapest · remote · **81**
 - [Senior Software Engineer - Python/Golang - Kubernetes](https://haszno.com/hu/allasok/kulso/676262) – Budapest · remote · **81**
 
 ## Capgemini Magyarország Kft. (2)
@@ -579,10 +581,10 @@ Haszno Score: **73**/100
 
 ## Hiflylabs (2)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Senior Data Engineer (Contract)](https://haszno.com/hu/allasok/kulso/569874) – Budapest · **81**
-- [Databricks Center of Excellence Lead](https://haszno.com/hu/allasok/kulso/569872) – Budapest · **85**
+- [Senior Data Engineer (Contract)](https://haszno.com/hu/allasok/kulso/569874) – Budapest · **78**
+- [Databricks Center of Excellence Lead](https://haszno.com/hu/allasok/kulso/569872) – Budapest · **82**
 
 ## Hiya (1)
 
@@ -1343,9 +1345,9 @@ Haszno Score: **91**/100
 
 ## Turbine (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/645974) – Budapest · **73**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/645974) – Budapest · **76**
 
 ## Tuxera (1)
 
@@ -1443,17 +1445,19 @@ Haszno Score: **69**/100
 
 - [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/681224) – Hungary · remote · **69**
 
-## WorldQuant (2)
+## WorldQuant (3)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
-- [Senior Platform Engineer](https://haszno.com/hu/allasok/kulso/655423) – Budapest · **78**
-- [Software Engineer (Java/Python)](https://haszno.com/hu/allasok/kulso/216879) – Budapest · **86**
+- [Low Latency C++ Developer](https://haszno.com/hu/allasok/kulso/693665) – Budapest · **80**
+- [Senior Platform Engineer](https://haszno.com/hu/allasok/kulso/655423) – Budapest · **80**
+- [Software Engineer (Java/Python)](https://haszno.com/hu/allasok/kulso/216879) – Budapest · **88**
 
-## x1F (1)
+## x1F (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
+- [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – Budapest · remote · **78** · 🆕
 - [Solution Architect Microsoft (m/w/d) – German speaking](https://haszno.com/hu/allasok/kulso/567056) – Budapest · remote · **73**
 
 ## Yettel Hungary (2)

@@ -1046,6 +1046,6 @@ Haszno Score: **78**/100
 
 ## WNS Global Services (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Customer Service Representative with German and English](https://haszno.com/hu/allasok/kulso/670962) – Poland · **75**
+- [Customer Service Representative with German and English](https://haszno.com/hu/allasok/kulso/670962) – Poland · **73**

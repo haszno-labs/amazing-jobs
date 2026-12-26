@@ -1578,12 +1578,6 @@ Haszno Score: **66**/100
 
 - [Sales engineer](https://haszno.com/hu/allasok/kulso/507768) – Hungary · **66**
 
-## Jonas Software UK &amp; Europe (1)
-
-Haszno Score: **71**/100
-
-- [Group Leader](https://haszno.com/hu/allasok/kulso/460829) – Hungary · remote · **71**
-
 ## JYSK (2)
 
 Haszno Score: **59**/100

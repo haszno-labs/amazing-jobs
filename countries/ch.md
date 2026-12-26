@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – ELP Consult Ltd. – Switzerland · **86** · 🆕
+- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – ELP Consult Ltd. – Switzerland · **88** · 🆕
 
 ## ABB (21)
 
@@ -81,9 +81,9 @@ Haszno Score: **75**/100
 
 ## ELP Consult Ltd. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **86** · 🆕
+- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **88** · 🆕
 
 ## Eth (1)
 

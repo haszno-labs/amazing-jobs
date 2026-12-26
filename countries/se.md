@@ -1,13 +1,16 @@
 # Sweden – Svédország
 
-11,028 open jobs · 2,468 companies · Haszno Score 74/100 · 🆕 106 new in 24 h
+11,031 open jobs · 2,469 companies · Haszno Score 74/100 · 🆕 99 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (106)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (99)
 
+- [Skogsplantering](https://haszno.com/hu/allasok/kulso/690964) – Timrå Skog AB – Sundsvall · **73** · 🆕
+- [Fastighetsförvaltare till Akademiska Hus till Lund](https://haszno.com/hu/allasok/kulso/690963) – Isaksson Rekrytering &amp; Bemanning AB – Lund · **82** · 🆕
+- [HR-generalist till HSB Skåne i Lund](https://haszno.com/hu/allasok/kulso/690962) – Isaksson Rekrytering &amp; Bemanning AB – Lund · **82** · 🆕
 - [Accelerate 2027 Test för annons](https://haszno.com/hu/allasok/kulso/689780) – Sopra Steria – Sweden · **77** · 🆕
 - [My Test Job for Sweden](https://haszno.com/hu/allasok/kulso/689805) – Sopra Steria – Sweden · **77** · 🆕
 - [Senior Supply Chain Management Specialist Microsoft Dynamics 365 F&amp;O](https://haszno.com/hu/allasok/kulso/689817) – Sopra Steria – Sweden · **77** · 🆕
@@ -45,10 +48,7 @@
 - [Herrfrisör](https://haszno.com/hu/allasok/kulso/679744) – Rafaelas Salong AB – Östersund · **75** · 🆕
 - [Driftchefer till Premedic Sjuktransport - Västerhaninge och Sätra](https://haszno.com/hu/allasok/kulso/679745) – Premedic Sjuktransport AB – Haninge · **77** · 🆕
 - [Restaurant Assistant – Omami, Gothenburg Central Station](https://haszno.com/hu/allasok/kulso/679746) – Omami Central AB – Göteborg · **82** · 🆕
-- [Restaurant Assistant – Omami, Gothenburg Central Station](https://haszno.com/hu/allasok/kulso/679747) – Omami Central AB – Göteborg · **82** · 🆕
-- [Product Designer (UI/UX)](https://haszno.com/hu/allasok/kulso/683785) – BJAK – Sweden · remote · **78** · 🆕
-- [Maskinoperatörer till Moelven](https://haszno.com/hu/allasok/kulso/679748) – Uniflex AB – Karlskoga · **82** · 🆕
-- … 66 more, marked 🆕 in the company list (all parts)
+- … 59 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -4233,7 +4233,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Maskinförare och djurskötare Dansjö Gård AB](https://haszno.com/hu/allasok/kulso/671810) – Alvesta · **73** · 🆕
+- [Maskinförare och djurskötare Dansjö Gård AB](https://haszno.com/hu/allasok/kulso/671810) – Alvesta · **73**
 
 ## Databricks (1)
 
@@ -6752,7 +6752,7 @@ Haszno Score: **75**/100
 
 - [Tjäna 35 000 SEK/M](https://haszno.com/hu/allasok/kulso/676383) – Stockholm · **78** · 🆕
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/676381) – Stockholm · **78** · 🆕
-- [Tjäna 30 000 SEK/M](https://haszno.com/hu/allasok/kulso/673051) – Malmö · **78** · 🆕
+- [Tjäna 30 000 SEK/M](https://haszno.com/hu/allasok/kulso/673051) – Malmö · **78**
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/673048) – Stockholm · **78** · 🆕
 - [Tjäna 32 000 SEK/M](https://haszno.com/hu/allasok/kulso/670553) – Örebro · **78**
 - [Tjäna 30 000 SEK/M](https://haszno.com/hu/allasok/kulso/670552) – Uppsala · **78**
@@ -6931,7 +6931,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Köksbiträde till restaruang](https://haszno.com/hu/allasok/kulso/671811) – Stockholm · **73** · 🆕
+- [Köksbiträde till restaruang](https://haszno.com/hu/allasok/kulso/671811) – Stockholm · **73**
 
 ## GOLDEN MEATS AB (1)
 

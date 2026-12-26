@@ -86,12 +86,12 @@ Haszno Score: **82**/100
 
 ## Hiflylabs (4)
 
-Haszno Score: **85**/100
+Haszno Score: **81**/100
 
-- [Senior Data Scientist with AI product mindset](https://haszno.com/hu/allasok/kulso/569881) – Budapest · **89**
-- [Expression of Interest - Mobile Development Consultant](https://haszno.com/hu/allasok/kulso/569880) – Budapest · **93**
-- [Senior AI Engineer with Databricks experience\_Europe\_Contractor](https://haszno.com/hu/allasok/kulso/569879) – Budapest · **75**
-- [Senior Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/569876) – Budapest · **81**
+- [Senior Data Scientist with AI product mindset](https://haszno.com/hu/allasok/kulso/569881) – Budapest · **86**
+- [Expression of Interest - Mobile Development Consultant](https://haszno.com/hu/allasok/kulso/569880) – Budapest · **86**
+- [Senior AI Engineer with Databricks experience\_Europe\_Contractor](https://haszno.com/hu/allasok/kulso/569879) – Budapest · **72**
+- [Senior Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/569876) – Budapest · **78**
 
 ## Humanfield Kft. (1)
 
@@ -215,9 +215,9 @@ Haszno Score: **81**/100
 
 ## WorldQuant (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – Budapest · **80**
+- [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – Budapest · **82**
 
 ## x1F (1)
 

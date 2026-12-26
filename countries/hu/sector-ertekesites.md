@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-466 open jobs · 269 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+464 open jobs · 268 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -383,9 +383,9 @@ Haszno Score: **77**/100
 
 - [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **77**
 
-## Delivery Hero (7)
+## Delivery Hero (6)
 
-Haszno Score: **84**/100
+Haszno Score: **88**/100
 
 - [Associate, Digital Sales](https://haszno.com/hu/allasok/kulso/563895) – Budapest · **88**
 - [Bolti Munkatárs](https://haszno.com/hu/allasok/kulso/563894) – Budapest · **90**
@@ -393,7 +393,6 @@ Haszno Score: **84**/100
 - [Manager, Vendor Onboarding Design](https://haszno.com/hu/allasok/kulso/563882) – Budapest · **90**
 - [Virtual Account Executive (German speaking)](https://haszno.com/hu/allasok/kulso/563877) – Budapest · **89**
 - [Quick Commerce Marketplace Experience Lead](https://haszno.com/hu/allasok/kulso/563857) – Budapest · **84**
-- [Virtual Account Executive (German speaking)](https://haszno.com/hu/allasok/kulso/469556) – Budapest, , Hungary · **59**
 
 ## Delta Group Nyrt. (1)
 
@@ -836,12 +835,6 @@ Haszno Score: **80**/100
 - [Értékesítési Képviselő – Épületautomatizálás (BMS)](https://haszno.com/hu/allasok/kulso/652386) – Budapest · **84**
 - [Értékesítési Képviselő – Épületautomatizálás (BMS)](https://haszno.com/hu/allasok/kulso/645365) – Budapest · **84**
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/567057) – Budapest · **73**
-
-## Jonas Software UK &amp; Europe (1)
-
-Haszno Score: **71**/100
-
-- [Group Leader](https://haszno.com/hu/allasok/kulso/460829) – Hungary · remote · **71**
 
 ## Juszt Optika Kft. (1)
 

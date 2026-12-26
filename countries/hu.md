@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-4,475 open jobs · 1,827 companies · Haszno Score 77/100 · 🆕 146 new in 24 h
+4,480 open jobs · 1,828 companies · Haszno Score 77/100 · 🆕 143 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -11,10 +11,10 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,507 | 53 |
+| [Budapest](hu/city-budapest.md) | 1,514 | 54 |
 | [Debrecen](hu/city-debrecen.md) | 112 | 2 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 78 | 3 |
-| [Miskolc](hu/city-miskolc.md) | 74 | 6 |
+| [Miskolc](hu/city-miskolc.md) | 73 | 4 |
 | [Győr](hu/city-gyor.md) | 67 | 1 |
 | [Kecskemét](hu/city-kecskemet.md) | 57 | 6 |
 | [Budaörs](hu/city-budaors.md) | 50 | 2 |
@@ -22,8 +22,8 @@
 | [Pécs](hu/city-pecs.md) | 42 | 1 |
 | [Veszprém](hu/city-veszprem.md) | 38 | 1 |
 | [Nyíregyháza](hu/city-nyiregyhaza.md) | 35 |  |
-| [Zalaegerszeg](hu/city-zalaegerszeg.md) | 33 | 2 |
-| [Vecsés](hu/city-vecses.md) | 28 |  |
+| [Zalaegerszeg](hu/city-zalaegerszeg.md) | 34 | 2 |
+| [Vecsés](hu/city-vecses.md) | 27 |  |
 | [Hatvan](hu/city-hatvan.md) | 26 |  |
 | [Szolnok](hu/city-szolnok.md) | 25 | 1 |
 | [Szombathely](hu/city-szombathely.md) | 24 | 3 |
@@ -39,24 +39,24 @@
 | [Budapest XIII.](hu/city-budapest-xiii.md) | 16 |  |
 | [Komárom](hu/city-komarom.md) | 16 |  |
 | [Érd](hu/city-erd.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 1,028 | 31 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 979 | 27 |
+| [Other places – Többi település](hu/city-other.md) | 1,028 | 29 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 978 | 27 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 581 | 19 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 541 | 22 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 466 | 6 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 385 | 16 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 544 | 22 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 464 | 6 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 387 | 15 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 376 | 14 |
-| [IT](hu/sector-it.md) | 368 | 7 |
-| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 356 | 6 |
+| [IT](hu/sector-it.md) | 371 | 8 |
+| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 355 | 6 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 308 | 20 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 296 | 14 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 296 | 12 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 220 | 5 |
-| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 197 | 12 |
+| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 197 | 11 |
 | [Marketing](hu/sector-marketing.md) | 176 | 1 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 168 | 1 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 164 | 9 |
@@ -69,8 +69,10 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 27 | 1 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (146)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (143)
 
+- [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – x1F – Budapest · remote · **78** · 🆕
+- [Chief of Staff](https://haszno.com/hu/allasok/kulso/693670) – Turbine – Budapest · **76** · 🆕
 - [Analytics Junior Manager](https://haszno.com/hu/allasok/kulso/688926) – Diageo – Budapest · **76** · 🆕
 - [Business Development Consultant](https://haszno.com/hu/allasok/kulso/687638) – Trenkwalder – Hungary · **69** · 🆕
 - [Kávé, jófej csapat, laza hangulat - barista diákmunka a Mammut Starbucks-ban](https://haszno.com/hu/allasok/kulso/687555) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -109,6 +111,4 @@
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/682446) – Canonical – Budapest · remote · **81** · 🆕
 - [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – MOL Group – Tiszaújváros · **78** · 🆕
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
-- [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – MOL Group – Budapest · **80** · 🆕
-- [Pénzügyi adminisztátor - diákmunka](https://haszno.com/hu/allasok/kulso/678524) – Mind-Diák Iskolaszövetkezet – Kisber · **85** · 🆕
-- … 106 more, marked 🆕 in [the company list](hu/companies.md)
+- … 103 more, marked 🆕 in [the company list](hu/companies.md)

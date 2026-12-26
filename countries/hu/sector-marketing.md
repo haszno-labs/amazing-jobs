@@ -283,9 +283,9 @@ Haszno Score: **78**/100
 
 ## Hiflylabs (1)
 
-Haszno Score: **89**/100
+Haszno Score: **86**/100
 
-- [Senior UI Designer](https://haszno.com/hu/allasok/kulso/569875) – Budapest · **89**
+- [Senior UI Designer](https://haszno.com/hu/allasok/kulso/569875) – Budapest · **86**
 
 ## High 5 Games (1)
 

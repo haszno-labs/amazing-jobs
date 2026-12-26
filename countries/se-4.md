@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,028 open jobs · 2,468 companies · Haszno Score 74/100 · 🆕 106 new in 24 h
+11,031 open jobs · 2,469 companies · Haszno Score 74/100 · 🆕 99 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1035,6 +1035,12 @@ Haszno Score: **69**/100
 Haszno Score: **64**/100
 
 - [Heltid till e-butikslager](https://haszno.com/hu/allasok/kulso/575473) – Sigtuna · **64**
+
+## Timrå Skog AB (1)
+
+Haszno Score: **73**/100
+
+- [Skogsplantering](https://haszno.com/hu/allasok/kulso/690964) – Sundsvall · **73** · 🆕
 
 ## Tinas Konståkningsshop AB (1)
 

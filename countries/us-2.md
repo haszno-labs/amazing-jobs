@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-4,116 open jobs · 1,959 companies · Haszno Score 73/100 · 🆕 508 new in 24 h
+4,116 open jobs · 1,959 companies · Haszno Score 73/100 · 🆕 500 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2295,7 +2295,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Lead Sales Engineer](https://haszno.com/hu/allasok/kulso/675103) – United States · remote · **78** · 🆕
+- [Lead Sales Engineer](https://haszno.com/hu/allasok/kulso/675103) – United States · remote · **78**
 - [Director, Data Partnerships](https://haszno.com/hu/allasok/kulso/537592) – United States · remote · **75**
 - [Director, Revenue Operations](https://haszno.com/hu/allasok/kulso/537578) – United States · remote · **73**
 - [Enterprise Account Director, Fintech](https://haszno.com/hu/allasok/kulso/537571) – United States · remote · **73**
@@ -2508,8 +2508,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **79**/100
 
-- [Regional Sales Director - West](https://haszno.com/hu/allasok/kulso/675110) – United States · remote · **80** · 🆕
-- [Senior Solutions Engineer](https://haszno.com/hu/allasok/kulso/675105) – United States · remote · **80** · 🆕
+- [Regional Sales Director - West](https://haszno.com/hu/allasok/kulso/675110) – United States · remote · **80**
+- [Senior Solutions Engineer](https://haszno.com/hu/allasok/kulso/675105) – United States · remote · **80**
 - [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/661496) – United States · remote · **82**
 - [PreSales Solutions Engineer](https://haszno.com/hu/allasok/kulso/661490) – United States · remote · **80**
 - [Enterprise Account Executive III](https://haszno.com/hu/allasok/kulso/652082) – United States · remote · **82**
@@ -3502,8 +3502,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Bilingual Member Services Representative (English/Spanish)](https://haszno.com/hu/allasok/kulso/675109) – United States · remote · **78** · 🆕
-- [Certified Medical Assistant - Temp](https://haszno.com/hu/allasok/kulso/675104) – United States · remote · **76** · 🆕
+- [Bilingual Member Services Representative (English/Spanish)](https://haszno.com/hu/allasok/kulso/675109) – United States · remote · **78**
+- [Certified Medical Assistant - Temp](https://haszno.com/hu/allasok/kulso/675104) – United States · remote · **76**
 - [Client Growth &amp; Success, Senior Manager- Enterprise Accounts (Direct)](https://haszno.com/hu/allasok/kulso/675101) – United States · remote · **76** · 🆕
 - [Bilingual Coach (English/Spanish, PST/MST)](https://haszno.com/hu/allasok/kulso/525125) – United States · remote · **69**
 

@@ -59,10 +59,10 @@ Haszno Score: **80**/100
 
 ## Brit Magyar Oktatasert Alapítvány (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Budapest · **83** · 🆕
-- [Testnevelő tanár](https://haszno.com/hu/allasok/kulso/178551) – Budapest · **73**
+- [Testnevelő tanár](https://haszno.com/hu/allasok/kulso/178551) – Budapest · **69**
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)
 

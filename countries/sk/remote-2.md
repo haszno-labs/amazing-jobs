@@ -1,60 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,393 open jobs · 1,259 companies · Haszno Score 73/100 · 🆕 34 new in 24 h
+3,393 open jobs · 1,258 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## ULTRA Recruitment (1)
-
-Haszno Score: **75**/100
-
-- [Head of Marketing - Forex / Prop Trading](https://haszno.com/hu/allasok/kulso/491428) – remote · **75**
-
-## Unisys (1)
-
-Haszno Score: **81**/100
-
-- [People &amp; Organisation Development (POD) Lead](https://haszno.com/hu/allasok/kulso/494669) – remote · **81**
-
-## Uniting People (1)
-
-Haszno Score: **70**/100
-
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/385768) – remote · **70**
-
-## Univention GmbH (1)
-
-Haszno Score: **74**/100
-
-- [IT Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/324218) – remote · **74**
-
-## Unlayer (1)
-
-Haszno Score: **70**/100
-
-- [Enterprise Customer Success Manager](https://haszno.com/hu/allasok/kulso/236173) – remote · **70**
-
-## Unlimit (1)
-
-Haszno Score: **73**/100
-
-- [Business Development Manager (EU)](https://haszno.com/hu/allasok/kulso/444400) – remote · **73**
-
-## UpCloud (1)
-
-Haszno Score: **70**/100
-
-- [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/321725) – remote · **70**
-
-## Uptech Solution PTE Ltd (1)
-
-Haszno Score: **83**/100
-
-- [Sales Specialist](https://haszno.com/hu/allasok/kulso/484460) – remote · **83**
 
 ## Usobi (1)
 
@@ -255,7 +207,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Technical Service Sales Manager – Thermal](https://haszno.com/hu/allasok/kulso/673624) – remote · **78** · 🆕
+- [Technical Service Sales Manager – Thermal](https://haszno.com/hu/allasok/kulso/673624) – remote · **78**
 
 ## Vesta Software Group (2)
 

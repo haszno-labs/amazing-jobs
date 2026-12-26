@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-541 open jobs · 339 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+544 open jobs · 341 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
+- [Chief of Staff](https://haszno.com/hu/allasok/kulso/693670) – Turbine – Budapest · **76** · 🆕
 - [Analytics Junior Manager](https://haszno.com/hu/allasok/kulso/688926) – Diageo – Budapest · **76** · 🆕
 - [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Festo – Budapest · **80** · 🆕
 - [Business Consultant](https://haszno.com/hu/allasok/kulso/687612) – Quickborn Consulting Hungary Kft. – Hungary · **75** · 🆕
@@ -27,7 +28,6 @@
 - [Irányítási Rendszerek és Folyamatfejlesztési szakértő](https://haszno.com/hu/allasok/kulso/673592) – MOL Group – Budapest · **80** · 🆕
 - [Projektvezető](https://haszno.com/hu/allasok/kulso/678606) – Humania Hrs Group Zrt. – Heves · **83** · 🆕
 - [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Furge Diak Iskolaszövetkezet – Szombathely · **85** · 🆕
-- [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/678625) – Fusion Zrt. – Budapest · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -628,10 +628,11 @@ Haszno Score: **78**/100
 
 - [Product Manager - Equipment Solutions (EQS)](https://haszno.com/hu/allasok/kulso/641739) – Budapest · **78**
 
-## Esko (1)
+## Esko (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
+- [Product Manager](https://haszno.com/hu/allasok/kulso/693664) – Budapest · **76**
 - [Product Manager - AI Services](https://haszno.com/hu/allasok/kulso/641733) – Budapest · remote · **80**
 
 ## Eszfk Nonprofit Kft. (1)
@@ -788,7 +789,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **78**/100
 
-- [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/678625) – Budapest · **78** · 🆕
+- [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/678625) – Budapest · **78**
 
 ## Garzon Butor Zrt. (1)
 
@@ -872,12 +873,12 @@ Haszno Score: **72**/100
 
 ## Hiflylabs (4)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Lead Consultant - Data &amp; AI](https://haszno.com/hu/allasok/kulso/569878) – Budapest · **87**
-- [Data Pipeline Migration Team Lead](https://haszno.com/hu/allasok/kulso/569877) – Budapest · **89**
-- [Internal Reporting &amp; AI Operations Coordinator](https://haszno.com/hu/allasok/kulso/569873) – Budapest · **89**
-- [Junior Data Pipeline Analyst - Snowflake Migration](https://haszno.com/hu/allasok/kulso/569871) – Budapest · **85**
+- [Lead Consultant - Data &amp; AI](https://haszno.com/hu/allasok/kulso/569878) – Budapest · **84**
+- [Data Pipeline Migration Team Lead](https://haszno.com/hu/allasok/kulso/569877) – Budapest · **86**
+- [Internal Reporting &amp; AI Operations Coordinator](https://haszno.com/hu/allasok/kulso/569873) – Budapest · **86**
+- [Junior Data Pipeline Analyst - Snowflake Migration](https://haszno.com/hu/allasok/kulso/569871) – Budapest · **82**
 
 ## Hilti Hungaria Kft. (1)
 
@@ -2066,6 +2067,12 @@ Haszno Score: **82**/100
 
 - [Field Operations Coordinator / Operations Manager](https://haszno.com/hu/allasok/kulso/185240) – Hungary · remote · **82**
 
+## Turbine (1)
+
+Haszno Score: **76**/100
+
+- [Chief of Staff](https://haszno.com/hu/allasok/kulso/693670) – Budapest · **76** · 🆕
+
 ## Unicredit Bank Zrt. (1)
 
 Haszno Score: **76**/100
@@ -2238,6 +2245,12 @@ Haszno Score: **78**/100
 Haszno Score: **89**/100
 
 - [Associate, DashOS](https://haszno.com/hu/allasok/kulso/456916) – Budapest, Hungary · **89**
+
+## WorldQuant (1)
+
+Haszno Score: **78**/100
+
+- [Specialist Portfolio Manager](https://haszno.com/hu/allasok/kulso/693663) – Budapest · **78**
 
 ## Yettel Hungary (3)
 

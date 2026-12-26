@@ -124,10 +124,10 @@ Haszno Score: **63**/100
 
 ## SLOVNAFT, a.s. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Compliance Specialist (Competition law)](https://haszno.com/hu/allasok/kulso/555887) – Bratislava · **70**
-- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **65**
+- [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **63**
 
 ## TramaTM s. r. o. (1)
 

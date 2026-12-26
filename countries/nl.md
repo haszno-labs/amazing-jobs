@@ -1,11 +1,12 @@
 # Netherlands – Hollandia
 
-170 open jobs · 60 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+171 open jobs · 60 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/693695) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
 - [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Sopra Steria – Netherlands · **67** · 🆕
 - [Test\_621](https://haszno.com/hu/allasok/kulso/689806) – Sopra Steria – Netherlands · **77** · 🆕
 - [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – McDermott – Netherlands · **73** · 🆕
@@ -113,10 +114,11 @@ Haszno Score: **70**/100
 
 - [Senior Director Quality](https://haszno.com/hu/allasok/kulso/481332) – Netherlands · **70**
 
-## Deloitte (1)
+## Deloitte (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/693695) – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **75**
 
 ## Duijndam Works (2)

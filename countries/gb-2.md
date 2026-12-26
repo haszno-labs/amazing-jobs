@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,590 open jobs · 1,073 companies · Haszno Score 77/100 · 🆕 43 new in 24 h
+4,592 open jobs · 1,074 companies · Haszno Score 77/100 · 🆕 43 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -604,9 +604,9 @@ Haszno Score: **76**/100
 
 ## Rubrik Job Board (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/386561) – UK Only · remote · **66**
+- [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/386561) – UK Only · remote · **61**
 
 ## Runware (3)
 
@@ -1420,10 +1420,10 @@ Haszno Score: **81**/100
 
 ## Tether Operations Limited (2)
 
-Haszno Score: **90**/100
+Haszno Score: **88**/100
 
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **89**
-- [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/518304) – UK Only · remote · **91**
+- [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/518304) – UK Only · remote · **86**
 
 ## Thames Water Utilities Limited (21)
 
@@ -2522,9 +2522,9 @@ Haszno Score: **75**/100
 
 ## WNS Global Services (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Market Unit Leader - Insurance](https://haszno.com/hu/allasok/kulso/672405) – UK Only · remote · **74**
+- [Market Unit Leader - Insurance](https://haszno.com/hu/allasok/kulso/672405) – UK Only · remote · **72**
 
 ## Wolseley (3)
 
@@ -2623,6 +2623,12 @@ Haszno Score: **78**/100
 Haszno Score: **79**/100
 
 - [Plant Finance Manager](https://haszno.com/hu/allasok/kulso/613799) – Stoke-on-Trent · **79**
+
+## Xsolla (1)
+
+Haszno Score: **80**/100
+
+- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/693701) – UK Only · remote · **80**
 
 ## Yell Ltd (1)
 

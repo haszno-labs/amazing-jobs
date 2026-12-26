@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/nl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T08:11:35.101Z</updated>
+  <updated>2026-12-26T09:11:44.934Z</updated>
+  <entry>
+    <title>Junior Engineer next-generation Customer Solutions – Deloitte</title>
+    <id>https://haszno.com/hu/allasok/kulso/693695</id>
+    <link href="https://haszno.com/hu/allasok/kulso/693695"/>
+    <published>2026-12-26T08:44:44.643Z</published>
+    <updated>2026-12-26T08:44:44.643Z</updated>
+    <summary>Amsterdam, North Holland, Netherlands · remote · Haszno Score 80/100</summary>
+  </entry>
   <entry>
     <title>TESTING GCF FUNCTIONS NL – Sopra Steria</title>
     <id>https://haszno.com/hu/allasok/kulso/689767</id>
@@ -397,13 +405,5 @@
     <published>2026-12-20T04:08:01.000Z</published>
     <updated>2026-12-24T08:11:34.574Z</updated>
     <summary>Netherlands · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Full Stack Software Engineer - AI Finance Agent – BJAK</title>
-    <id>https://haszno.com/hu/allasok/kulso/533173</id>
-    <link href="https://haszno.com/hu/allasok/kulso/533173"/>
-    <published>2026-12-20T02:47:46.000Z</published>
-    <updated>2026-12-26T07:11:43.708Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
   </entry>
 </feed>
