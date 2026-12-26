@@ -1,12 +1,13 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,052 open jobs · 531 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+1,053 open jobs · 531 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **82** · 🆕
+- [Majster - Majsterka Výroby (Vhodné aj pre Teamleadra/teamleaderku)](https://haszno.com/hu/allasok/kulso/698715) – NEEDLE RECRUITMENT s.r.o. – Okres Žiar nad Hronom · **82** · 🆕
 - [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – SHP SK s.r.o., odštěpný závod – Galvaniho 16615/15b, Ružinov · **79** · 🆕
 - [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/685265) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 
@@ -2256,10 +2257,11 @@ Haszno Score: **81**/100
 - [Špecialista/tka skladu a výdaja pre NAY (Bratislava, OC Avion)](https://haszno.com/hu/allasok/kulso/566004) – Bratislava · **82**
 - [Špecialista/ka skladu a výdaja pre NAY (Liptovský Mikuláš)](https://haszno.com/hu/allasok/kulso/553578) – Kamenné pole 4448/1, Liptovský Mikuláš · **82**
 
-## NEEDLE RECRUITMENT s.r.o. (7)
+## NEEDLE RECRUITMENT s.r.o. (8)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Majster - Majsterka Výroby (Vhodné aj pre Teamleadra/teamleaderku)](https://haszno.com/hu/allasok/kulso/698715) – Okres Žiar nad Hronom · **82** · 🆕
 - [Asistent/ka projektového oddelenia \| Stavebníctvo](https://haszno.com/hu/allasok/kulso/595326) – Nitra · **75**
 - [Security Product Owner pre bezpečnosť produktov M365, 100% z domu](https://haszno.com/hu/allasok/kulso/594269) – Slovakia · remote · **73**
 - [Projektový manažér/Projektová manažérka (stavebníctvo)](https://haszno.com/hu/allasok/kulso/592728) – Žilinský kraj · **71**

@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 48 new in 24 h
+4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 41 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (41)
 
 - [Marketing &amp; BD Officer](https://haszno.com/hu/allasok/kulso/697335) – Securys Limited – United Kingdom · **78** · 🆕
 - [ELEVATE Lead Development Representative (French Speaker)](https://haszno.com/hu/allasok/kulso/697336) – ELEVATE – United Kingdom · **75** · 🆕
@@ -48,7 +48,7 @@
 - [VP Strategic Accounts](https://haszno.com/hu/allasok/kulso/680009) – Benifex – United Kingdom · **70** · 🆕
 - [Insegnante per Aiuto Compiti \| 2027](https://haszno.com/hu/allasok/kulso/680017) – LeTueLezioni – United Kingdom · **77** · 🆕
 - [Account Based Marketing Manager](https://haszno.com/hu/allasok/kulso/680022) – Newforma – United Kingdom · **70** · 🆕
-- … 8 more, marked 🆕 in the company list (all parts)
+- … 1 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -769,7 +769,7 @@ Haszno Score: **76**/100
 - [Operations Manager](https://haszno.com/hu/allasok/kulso/617769) – Eastleigh · **78**
 - [Fresh Manager](https://haszno.com/hu/allasok/kulso/617764) – Birmingham · **78**
 - [Team Leader](https://haszno.com/hu/allasok/kulso/617761) – Belfast · **78**
-- [Service Colleague Express](https://haszno.com/hu/allasok/kulso/617760) – Stoke-on-Trent · **76**
+- [Service Colleague Express](https://haszno.com/hu/allasok/kulso/617760) – Stoke-on-Trent · **71**
 - [Optical Colleague](https://haszno.com/hu/allasok/kulso/613877) – Nottingham · **78**
 - [Night Manager](https://haszno.com/hu/allasok/kulso/613876) – Merthyr Tydfil · **78**
 - [Express Deputy Site Manager](https://haszno.com/hu/allasok/kulso/613874) – Wigan · **78**
@@ -5693,12 +5693,12 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/683793) – United Kingdom · remote · **78** · 🆕
-- [Senior Financial Control Analyst](https://haszno.com/hu/allasok/kulso/683792) – United Kingdom · remote · **78** · 🆕
-- [Senior Financial Crime Investigator, EU (Spanish Speaking)](https://haszno.com/hu/allasok/kulso/683791) – United Kingdom · remote · **82** · 🆕
-- [Senior Manager, Supplier Performance](https://haszno.com/hu/allasok/kulso/683790) – United Kingdom · remote · **82** · 🆕
-- [Senior Manager, Supplier Performance, FinCrime, Fraud &amp; Disputes](https://haszno.com/hu/allasok/kulso/683789) – United Kingdom · remote · **82** · 🆕
-- [Senior Third Party Risk Manager](https://haszno.com/hu/allasok/kulso/683788) – United Kingdom · remote · **82** · 🆕
+- [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/683793) – United Kingdom · remote · **78**
+- [Senior Financial Control Analyst](https://haszno.com/hu/allasok/kulso/683792) – United Kingdom · remote · **78**
+- [Senior Financial Crime Investigator, EU (Spanish Speaking)](https://haszno.com/hu/allasok/kulso/683791) – United Kingdom · remote · **82**
+- [Senior Manager, Supplier Performance](https://haszno.com/hu/allasok/kulso/683790) – United Kingdom · remote · **82**
+- [Senior Manager, Supplier Performance, FinCrime, Fraud &amp; Disputes](https://haszno.com/hu/allasok/kulso/683789) – United Kingdom · remote · **82**
+- [Senior Third Party Risk Manager](https://haszno.com/hu/allasok/kulso/683788) – United Kingdom · remote · **82**
 - [Disputes Expert](https://haszno.com/hu/allasok/kulso/670079) – United Kingdom · remote · **82**
 - [Lead Product Designer, Growth](https://haszno.com/hu/allasok/kulso/670076) – United Kingdom · remote · **80**
 - [Model Validation Senior Manager](https://haszno.com/hu/allasok/kulso/670075) – United Kingdom · remote · **78**

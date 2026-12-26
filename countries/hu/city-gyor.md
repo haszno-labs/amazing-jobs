@@ -108,9 +108,9 @@ Haszno Score: **76**/100
 
 ## Grantool Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Műszaki beszerző](https://haszno.com/hu/allasok/kulso/409335) – Győr · **78**
+- [Műszaki beszerző](https://haszno.com/hu/allasok/kulso/409335) – Győr · **75**
 
 ## Gyhg Nonprofit Kft. (1)
 

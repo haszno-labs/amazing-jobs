@@ -39,14 +39,14 @@ Haszno Score: **70**/100
 
 ## Andritz Group (18)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Austria · **74** · 🆕
 - [Ferialpraktikum ANDRITZ Hydro GmbH 2027 Wien (m/w/d)](https://haszno.com/hu/allasok/kulso/622019) – Austria · **69**
 - [Design Engineer (m/f/d) for Turbogenerators](https://haszno.com/hu/allasok/kulso/622014) – Austria · **69**
 - [Installation Project Coordinator Sales (m/w/d)](https://haszno.com/hu/allasok/kulso/619019) – Austria · **69**
 - [Schichtleiter\:in Stabfertigung (m/w/d)](https://haszno.com/hu/allasok/kulso/617701) – Austria · **69**
-- [Customer Service Clerk/Sachbearbeiter\:in Customer Service](https://haszno.com/hu/allasok/kulso/617547) – Austria · **69**
+- [Customer Service Clerk/Sachbearbeiter\:in Customer Service](https://haszno.com/hu/allasok/kulso/617547) – Austria · **64**
 - [Aktivteilkonstrukteur Generator (m/w/d)](https://haszno.com/hu/allasok/kulso/614126) – Austria · **69**
 - [Supervisor / Obermonteur für die Montage von Generatoren…](https://haszno.com/hu/allasok/kulso/612352) – Austria · **74**
 - [Chief Engineer - Electrical Engineering](https://haszno.com/hu/allasok/kulso/612348) – Austria · **74**

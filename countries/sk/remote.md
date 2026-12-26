@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,392 open jobs · 1,254 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+3,392 open jobs · 1,253 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -8,7 +8,7 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 **1** · [2](remote-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Outbound Sales Development Representative USA](https://haszno.com/hu/allasok/kulso/696536) – TripleTen – remote · **76** · 🆕
 - [Bilingual Analyst - Punjabi Expert](https://haszno.com/hu/allasok/kulso/694507) – Mercor – remote · **76** · 🆕
@@ -22,12 +22,10 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 - [Sales Engineer (Fully Remote)](https://haszno.com/hu/allasok/kulso/698271) – SORACOM – remote · **78** · 🆕
 - [Senior AI Designer](https://haszno.com/hu/allasok/kulso/698278) – People Can Fly – remote · **81** · 🆕
 - [Deal Desk &amp; Contracts Manager](https://haszno.com/hu/allasok/kulso/698277) – Sword Health – remote · **74** · 🆕
+- [Senior Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/702362) – Wolters Kluwer – remote · **83** · 🆕
 - [AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/680276) – Natuvion – remote · **83** · 🆕
 - [Product Manager](https://haszno.com/hu/allasok/kulso/680176) – MailerLite – remote · **83** · 🆕
 - [Network Automation Engineer, GPU Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/680177) – Corvex – remote · **72** · 🆕
-- [Data Scientist, Senior \[full remote from EU or BR\]](https://haszno.com/hu/allasok/kulso/680178) – FCamara – remote · **81** · 🆕
-- [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/683654) – Nebius – remote · **77** · 🆕
-- [Network Security Engineer](https://haszno.com/hu/allasok/kulso/683655) – Nebius – remote · **81** · 🆕
 
 ## 2trde (1)
 
@@ -2888,9 +2886,9 @@ Haszno Score: **67**/100
 
 ## Evolve Digital GmbH (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [(Senior) Operations Manager in Remote E-Commerce Agentur (m/w/d) · Remote](https://haszno.com/hu/allasok/kulso/256426) – remote · **79**
+- [(Senior) Operations Manager in Remote E-Commerce Agentur (m/w/d) · Remote](https://haszno.com/hu/allasok/kulso/256426) – remote · **77**
 
 ## EvolveTalent® (1)
 
@@ -2999,7 +2997,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Data Scientist, Senior \[full remote from EU or BR\]](https://haszno.com/hu/allasok/kulso/680178) – remote · **81** · 🆕
+- [Data Scientist, Senior \[full remote from EU or BR\]](https://haszno.com/hu/allasok/kulso/680178) – remote · **81**
 - [Data Engineer, Senior \[full remote from EU or BR\]](https://haszno.com/hu/allasok/kulso/625027) – remote · **81**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/60) – remote · **72**
 
@@ -4348,10 +4346,10 @@ Haszno Score: **66**/100
 
 ## karriere tutor GmbH (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Dozent (w/m/d) für Lohn- und Gehaltsbuchhaltung mit DATEV - 100% remote](https://haszno.com/hu/allasok/kulso/442032) – remote · **78**
-- [Grafikdesigner (w/m/d) für digitale Lernmedien und E-Learning mit Schwerpunkt KI](https://haszno.com/hu/allasok/kulso/410929) – remote · **83**
+- [Grafikdesigner (w/m/d) für digitale Lernmedien und E-Learning mit Schwerpunkt KI](https://haszno.com/hu/allasok/kulso/410929) – remote · **80**
 - [Machine Learning Engineer (m/w/d) mit Schwerpunkt LLM-Anwendungen und Optimierun](https://haszno.com/hu/allasok/kulso/313981) – remote · **80**
 - [Dozent (w/m/d) für IPMA 100% remote](https://haszno.com/hu/allasok/kulso/50236) – remote · **73**
 
@@ -5865,8 +5863,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Network Security Engineer](https://haszno.com/hu/allasok/kulso/683655) – remote · **81** · 🆕
-- [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/683654) – remote · **77** · 🆕
+- [Network Security Engineer](https://haszno.com/hu/allasok/kulso/683655) – remote · **81**
+- [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/683654) – remote · **77**
 - [Senior Systems HPC Engineer](https://haszno.com/hu/allasok/kulso/679079) – remote · **83**
 - [Technical Due Diligence Manager- Data Centers, EMEA](https://haszno.com/hu/allasok/kulso/678824) – remote · **83**
 - [Project Development Manager- Data Centers, EMEA](https://haszno.com/hu/allasok/kulso/678823) – remote · **83**
@@ -8662,12 +8660,6 @@ Haszno Score: **69**/100
 
 - [Technical Support Analyst](https://haszno.com/hu/allasok/kulso/165345) – remote · **69**
 
-## Trustpair (1)
-
-Haszno Score: **68**/100
-
-- [Freelance Senior Software Engineer (Ruby on Rails) M/F/X](https://haszno.com/hu/allasok/kulso/444402) – remote · **68**
-
 ## Truvio (3)
 
 Haszno Score: **71**/100
@@ -8845,3 +8837,12 @@ Haszno Score: **75**/100
 
 - [Senior Manager, Value Creation (Europe)](https://haszno.com/hu/allasok/kulso/305322) – remote · **75**
 - [Customer Success Manager (Europe)](https://haszno.com/hu/allasok/kulso/301514) – remote · **75**
+
+## Valkental (4)
+
+Haszno Score: **71**/100
+
+- [Video Editor (Cutter) - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/266744) – remote · **71**
+- [Junior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264924) – remote · **71**
+- [Senior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264409) – remote · **71**
+- [Performance Marketing Manager - Meta Ads / Senior Media Buyer (m/w/d)](https://haszno.com/hu/allasok/kulso/198036) – remote · **71**

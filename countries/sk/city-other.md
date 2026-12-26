@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,649 open jobs
+1,650 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1978,8 +1978,9 @@
 
 - [Dentálna hygienička / Dentálny hygienik](https://haszno.com/hu/allasok/kulso/588448) – Lékárna Petrovice s.r.o. – Okres Ústí nad Labem · **72**
 
-## Okres Žiar nad Hronom (1)
+## Okres Žiar nad Hronom (2)
 
+- [Majster - Majsterka Výroby (Vhodné aj pre Teamleadra/teamleaderku)](https://haszno.com/hu/allasok/kulso/698715) – NEEDLE RECRUITMENT s.r.o. – Okres Žiar nad Hronom · **82** · 🆕
 - [Back Office Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/633549) – JEDEN RODIČ, n.o. – Okres Žiar nad Hronom · **74**
 
 ## Okres Zlín (1)

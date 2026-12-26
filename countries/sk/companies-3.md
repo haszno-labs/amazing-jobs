@@ -2402,10 +2402,12 @@ Haszno Score: **70**/100
 
 - [Chyžný-á/upratovač-ka s možnosťou ubytovania](https://haszno.com/hu/allasok/kulso/592241) – Nedbalova 10, Bratislava · **70**
 
-## NEEDLE RECRUITMENT s.r.o. (17)
+## NEEDLE RECRUITMENT s.r.o. (19)
 
 Haszno Score: **76**/100
 
+- [Majster - Majsterka Výroby (Vhodné aj pre Teamleadra/teamleaderku)](https://haszno.com/hu/allasok/kulso/698715) – Okres Žiar nad Hronom · **82** · 🆕
+- [Logistics &amp; Operations Coordinator (non - automotive)](https://haszno.com/hu/allasok/kulso/698714) – Nitra · **82** · 🆕
 - [Asistent/ka projektového oddelenia \| Stavebníctvo](https://haszno.com/hu/allasok/kulso/595326) – Nitra · **75**
 - [SAP ABAP Programátor/Programátorka, 50% práce z domu](https://haszno.com/hu/allasok/kulso/594760) – Bratislava · **73**
 - [Security Product Owner pre bezpečnosť produktov M365, 100% z domu](https://haszno.com/hu/allasok/kulso/594269) – Slovakia · remote · **73**
@@ -5342,6 +5344,12 @@ Haszno Score: **77**/100
 Haszno Score: **69**/100
 
 - [Fix 2 000 € brutto na TPP \| Telefonická obchodníčka – obchodník](https://haszno.com/hu/allasok/kulso/544824) – Zelený kríčok 2, Trnava · **69**
+
+## Prvý Šenk s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Staňte sa súčasťou nášho tímu ako čašník/čka, v atraktívnej novej prevádzke Knešel na Zámockých schodoch!](https://haszno.com/hu/allasok/kulso/698716) – Zámocké schody, Staré Mesto · **71** · 🆕
 
 ## Prvý zvolenský pivovar s.r.o. (1)
 

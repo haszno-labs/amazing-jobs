@@ -1,11 +1,12 @@
 # Nitra · Slovakia – Szlovákia
 
-353 open jobs · 183 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+354 open jobs · 183 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Logistics &amp; Operations Coordinator (non - automotive)](https://haszno.com/hu/allasok/kulso/698714) – NEEDLE RECRUITMENT s.r.o. – Nitra · **82** · 🆕
 - [Sales Development Engineer](https://haszno.com/hu/allasok/kulso/694345) – Lugera &amp; Maklér spol.s r.o. – Nitra · **76** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (3)
@@ -806,10 +807,11 @@ Haszno Score: **65**/100
 
 - [Čašník/čašníčka ️ Reštaurácia Bellissimo](https://haszno.com/hu/allasok/kulso/556487) – Chrenovská, MAX, Chrenová, Nitra · **65**
 
-## NEEDLE RECRUITMENT s.r.o. (4)
+## NEEDLE RECRUITMENT s.r.o. (5)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
+- [Logistics &amp; Operations Coordinator (non - automotive)](https://haszno.com/hu/allasok/kulso/698714) – Nitra · **82** · 🆕
 - [Asistent/ka projektového oddelenia \| Stavebníctvo](https://haszno.com/hu/allasok/kulso/595326) – Nitra · **75**
 - [Projektový/á inžinier/ka so zameraním na HVAC systémy](https://haszno.com/hu/allasok/kulso/591707) – Nitra · **71**
 - [Projektový/á inžinier/ka so zameraním na požiarne systémy](https://haszno.com/hu/allasok/kulso/591706) – Nitra · **71**

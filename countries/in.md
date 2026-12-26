@@ -1,10 +1,10 @@
 # India
 
-330 open jobs · 216 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
+330 open jobs · 216 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Video &amp; Image Curation Intern](https://haszno.com/hu/allasok/kulso/697392) – Unravel Technologies – India · **70** · 🆕
 - [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689724) – Study.com – India · **73** · 🆕
@@ -28,7 +28,6 @@
 - [GCP Cloud Administrator](https://haszno.com/hu/allasok/kulso/680033) – Rackspace US, Inc. – India · **83** · 🆕
 - [RPA-CoPilot Automation Developer and Support Engineer](https://haszno.com/hu/allasok/kulso/680049) – Parexel – India · **80** · 🆕
 - [Senior Analyst, Platform Managed Services](https://haszno.com/hu/allasok/kulso/680054) – Novatus Global Ltd – India · **78** · 🆕
-- [SAP Systems Analyst, Supply Planning](https://haszno.com/hu/allasok/kulso/680070) – Semtech – India · **70** · 🆕
 
 ## 30 Sundays (1)
 
@@ -1157,7 +1156,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [SAP Systems Analyst, Supply Planning](https://haszno.com/hu/allasok/kulso/680070) – India · **70** · 🆕
+- [SAP Systems Analyst, Supply Planning](https://haszno.com/hu/allasok/kulso/680070) – India · **70**
 
 ## Shuru (1)
 

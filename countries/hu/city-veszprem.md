@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-38 open jobs · 34 companies · Haszno Score 77/100
+39 open jobs · 34 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -173,11 +173,12 @@ Haszno Score: **81**/100
 
 - [Hálózati koordinátor](https://haszno.com/hu/allasok/kulso/644111) – Veszprém · **81**
 
-## Valeo (1)
+## Valeo (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **76**
+- [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **80**
+- [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **78**
 
 ## Valeo Auto Electric Magyarország Kft. (4)
 

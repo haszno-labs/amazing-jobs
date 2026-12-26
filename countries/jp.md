@@ -1,16 +1,15 @@
 # Japan – Japán
 
-41 open jobs · 27 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+41 open jobs · 27 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Rakuten – Tokyo, Japan · **71** · 🆕
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Welo Global – Japan · remote · **81** · 🆕
 - [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Akamai Technologies – Japan · **77** · 🆕
 - [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Aghanim – Japan · remote · **80** · 🆕
-- [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Agora – Japan · **70** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -28,7 +27,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Japan · **70** · 🆕
+- [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Japan · **70**
 
 ## Akamai Technologies (10)
 

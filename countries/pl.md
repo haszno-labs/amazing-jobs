@@ -1,6 +1,6 @@
 # Poland – Lengyelország
 
-613 open jobs · 99 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+613 open jobs · 99 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -61,7 +61,7 @@ Haszno Score: **79**/100
 
 ## Allegro (56)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Senior Internal Communication Specialist](https://haszno.com/hu/allasok/kulso/670667) – Polonia · **78**
 - [UX Designer](https://haszno.com/hu/allasok/kulso/652396) – Polonia · **74**
@@ -86,7 +86,7 @@ Haszno Score: **74**/100
 - [Senior Software Engineer (Java/Kotlin) - AI Shopping…](https://haszno.com/hu/allasok/kulso/617622) – Polonia · **69**
 - [Senior Manager, CX Automation &amp; AI Hub Management](https://haszno.com/hu/allasok/kulso/617621) – Polonia · **75**
 - [Engineering Manager (JVM) - Campaigns](https://haszno.com/hu/allasok/kulso/617617) – Polonia · **71**
-- [Senior Value Proposition Specialist (Allegro Smart!)](https://haszno.com/hu/allasok/kulso/617615) – Polonia · **71**
+- [Senior Value Proposition Specialist (Allegro Smart!)](https://haszno.com/hu/allasok/kulso/617615) – Polonia · **66**
 - [Senior Data Analyst (Advertising Data &amp; AI)](https://haszno.com/hu/allasok/kulso/617300) – Polonia · **69**
 - [Manager, Brand Marketing (Electronics)](https://haszno.com/hu/allasok/kulso/614220) – Polonia · **71**
 - [Manager, Brand Marketing (Sport)](https://haszno.com/hu/allasok/kulso/614219) – Polonia · **71**
@@ -499,10 +499,10 @@ Haszno Score: **71**/100
 - [Lider – Liderka Zmiany / Sinsay / Rondo Wiatraczna /…](https://haszno.com/hu/allasok/kulso/617482) – Polonia · **69**
 - [Elektromechanik / Elektromechaniczka utrzymania ruchu](https://haszno.com/hu/allasok/kulso/617397) – Polonia · **69**
 - [Dekorator – Dekoratorka / Reserved / City Center /…](https://haszno.com/hu/allasok/kulso/617292) – Polonia · **69**
-- [Sprzedawca - Sprzedawczyni 0,5 etatu / House / Arkadia /…](https://haszno.com/hu/allasok/kulso/616232) – Polonia · **69**
+- [Sprzedawca - Sprzedawczyni 0,5 etatu / House / Arkadia /…](https://haszno.com/hu/allasok/kulso/616232) – Polonia · **64**
 - [PO Lidera – Liderki Zmiany / Sinsay / CH Mrówka / Ciechanów](https://haszno.com/hu/allasok/kulso/616231) – Polonia · **69**
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / Cropp / Agora Bytom…](https://haszno.com/hu/allasok/kulso/616230) – Polonia · **69**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / CH Ster /…](https://haszno.com/hu/allasok/kulso/616229) – Polonia · **69**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / CH Ster /…](https://haszno.com/hu/allasok/kulso/616229) – Polonia · **64**
 - [Head Designer](https://haszno.com/hu/allasok/kulso/616228) – Polonia · **69**
 - [Lider – Liderka Zmiany / Sinsay / Retail Park / Suchedniów…](https://haszno.com/hu/allasok/kulso/616227) – Polonia · **69**
 - [Junior Engineering Manager (IT Core)](https://haszno.com/hu/allasok/kulso/616226) – Polonia · **69**

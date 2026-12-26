@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,601 open jobs · 1,031 companies · Haszno Score 74/100 · 🆕 115 new in 24 h
+2,601 open jobs · 1,031 companies · Haszno Score 74/100 · 🆕 112 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (115)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (112)
 
 - [Lead Development Representative - German Speaker](https://haszno.com/hu/allasok/kulso/697328) – ELEVATE – Germany · **75** · 🆕
 - [Marketing Manager (m/w/d) – Performance Marketing, E-Commerce &amp; Content](https://haszno.com/hu/allasok/kulso/697388) – JayKay GmbH – Germany · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Social Media Manager (Mensch)](https://haszno.com/hu/allasok/kulso/689018) – wppmedia – Cologne · **76** · 🆕
 - [Account Executive, Commercial - Public Accounts](https://haszno.com/hu/allasok/kulso/689020) – Veeam Software – Remote, Remote · **76** · 🆕
 - [Enterprise Systems Principal](https://haszno.com/hu/allasok/kulso/689027) – The Exploration Company – Munich · **82** · 🆕
-- … 75 more, marked 🆕 in the company list (all parts)
+- … 72 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -360,7 +360,7 @@ Haszno Score: **72**/100
 - [Senior Product Specialist Multi Asset (f/m/d)](https://haszno.com/hu/allasok/kulso/617870) – Germania · **69**
 - [Working Student - Allianz Consulting - Product &amp; Market…](https://haszno.com/hu/allasok/kulso/617868) – Germania · **69**
 - [Werkstudent im Bereich Technische Versicherungen -…](https://haszno.com/hu/allasok/kulso/617866) – Germania · **69**
-- [Consultant (m/f/d) - Allianz Consulting - Insurance…](https://haszno.com/hu/allasok/kulso/617864) – Germania · **73**
+- [Consultant (m/f/d) - Allianz Consulting - Insurance…](https://haszno.com/hu/allasok/kulso/617864) – Germania · **68**
 - [Working Student IT-Support (m/f/d)](https://haszno.com/hu/allasok/kulso/617863) – Germania · **71**
 - [Praktikant - Projektmanagement und digitale Transformation…](https://haszno.com/hu/allasok/kulso/617862) – Germania · **69**
 - [Underwriter Marine Cargo (m/f/d)](https://haszno.com/hu/allasok/kulso/617860) – Germania · **73**
@@ -2388,7 +2388,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **71**/100
 
-- [Founder Associate (m/w/d) – rechte Hand des Gründers](https://haszno.com/hu/allasok/kulso/679806) – Düsseldorf · **74** · 🆕
+- [Founder Associate (m/w/d) – rechte Hand des Gründers](https://haszno.com/hu/allasok/kulso/679806) – Düsseldorf · **74**
 - [Personalleiter (m/w/d) Personalentwicklung](https://haszno.com/hu/allasok/kulso/551287) – Düsseldorf · **67**
 
 ## Eurofins (1)
@@ -2436,10 +2436,10 @@ Haszno Score: **69**/100
 
 ## Evolve Digital GmbH (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Operations Manager mit Gründer- oder Agenturerfahrung (m/w/d) · Remote](https://haszno.com/hu/allasok/kulso/517270) – Germany · **78**
-- [Growth Manager E-Commerce (CRO &amp; Funnels) (m/w/d) · Remote](https://haszno.com/hu/allasok/kulso/481264) – Germany · **78**
+- [Operations Manager mit Gründer- oder Agenturerfahrung (m/w/d) · Remote](https://haszno.com/hu/allasok/kulso/517270) – Germany · **76**
+- [Growth Manager E-Commerce (CRO &amp; Funnels) (m/w/d) · Remote](https://haszno.com/hu/allasok/kulso/481264) – Germany · **76**
 
 ## Evora IT Solutions (1)
 
@@ -2695,7 +2695,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Enterprise Sales Manager - New Business Europe (m/f/d)](https://haszno.com/hu/allasok/kulso/680064) – Germany · **70** · 🆕
+- [Enterprise Sales Manager - New Business Europe (m/f/d)](https://haszno.com/hu/allasok/kulso/680064) – Germany · **70**
 
 ## Foodji GmbH (4)
 
@@ -4772,7 +4772,7 @@ Haszno Score: **83**/100
 - [Senior Product Manager (Enterprise)](https://haszno.com/hu/allasok/kulso/518840) – Germany · remote · **74**
 - [Head of Product Design](https://haszno.com/hu/allasok/kulso/518839) – Germany · remote · **84**
 - [Partner Manager OEM](https://haszno.com/hu/allasok/kulso/518838) – Germany · remote · **86**
-- [Senior Solutions Engineer (Remote Europe)](https://haszno.com/hu/allasok/kulso/518837) – Germany · remote · **86**
+- [Senior Solutions Engineer (Remote Europe)](https://haszno.com/hu/allasok/kulso/518837) – Germany · remote · **82**
 - [Partner Enablement Manager (Remote EMEA)](https://haszno.com/hu/allasok/kulso/516917) – Germany · **71**
 
 ## N12h Digital GmbH (1)
@@ -5179,7 +5179,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **86**/100
 
-- [Projektmanager Process Enablement (m/w/d)](https://haszno.com/hu/allasok/kulso/680066) – Germany · **86** · 🆕
+- [Projektmanager Process Enablement (m/w/d)](https://haszno.com/hu/allasok/kulso/680066) – Germany · **86**
 
 ## P&amp;P Construction s.r.o. (6)
 

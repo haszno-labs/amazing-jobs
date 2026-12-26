@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-1,025 open jobs
+1,026 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -216,7 +216,7 @@
 ## Budakeszi (2)
 
 - [Beszerzési asszisztens](https://haszno.com/hu/allasok/kulso/358206) – Codex Zrt. – Budakeszi · **70**
-- [Ingatlan hasznosító ügyintéző](https://haszno.com/hu/allasok/kulso/171057) – Budavidek Zrt. – Budakeszi · **70**
+- [Ingatlan hasznosító ügyintéző](https://haszno.com/hu/allasok/kulso/171057) – Budavidek Zrt. – Budakeszi · **66**
 
 ## Budapest és vonzáskörzete (1)
 
@@ -498,7 +498,7 @@
 - [Raktáros-targoncavezető](https://haszno.com/hu/allasok/kulso/601459) – Trenkwalder – Dunaharaszti · **72**
 - [Gépkezelő-karbantartó](https://haszno.com/hu/allasok/kulso/571976) – Trenkwalder – Dunaharaszti · **72**
 - [Vezetőgépkezelő-karbantartó](https://haszno.com/hu/allasok/kulso/572060) – Trenkwalder – Dunaharaszti · **72**
-- [Szervizkoordinátor / szerviz diszpécser](https://haszno.com/hu/allasok/kulso/524077) – Control System Ipari Automatizalas és Cnc Szerviz Korlátolt Felelősségű Tarsas – Dunaharaszti · **78**
+- [Szervizkoordinátor / szerviz diszpécser](https://haszno.com/hu/allasok/kulso/524077) – Control System Ipari Automatizalas és Cnc Szerviz Korlátolt Felelősségű Tarsas – Dunaharaszti · **76**
 - [Bejövőáru ellenőr](https://haszno.com/hu/allasok/kulso/490980) – Schwarzmuller Kft. – Dunaharaszti · **73**
 - [Customer Insight Execuitve](https://haszno.com/hu/allasok/kulso/475831) – Coca Cola Hbc Magyarország Kft. – Dunaharaszti · **83**
 - [Communication Administrator](https://haszno.com/hu/allasok/kulso/426200) – Coca Cola Hbc Magyarország Kft. – Dunaharaszti · **78**
@@ -1226,8 +1226,9 @@
 - [Éttermi munkatárs - Maglód Auchan](https://haszno.com/hu/allasok/kulso/442389) – Kfc – Maglod · **75**
 - [Logisztikai kontroller](https://haszno.com/hu/allasok/kulso/434432) – Foxpost Kft. – Maglod · **83**
 
-## Makó (1)
+## Makó (2)
 
+- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Givaudan – Makó · **78** · 🆕
 - [Turisztikai referens és Marketing manager](https://haszno.com/hu/allasok/kulso/383976) – Makoi Szolgáltató Nonprofit Zrt. – Makó · **75**
 
 ## Malom Központ (1)

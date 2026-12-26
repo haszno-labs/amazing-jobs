@@ -1,14 +1,14 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-373 open jobs · 233 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+374 open jobs · 233 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Givaudan – Makó · **78** · 🆕
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – MOL Group – Budapest · **80** · 🆕
-- [Diákmunka - FLEET &amp; MOBILITY INTERN](https://haszno.com/hu/allasok/kulso/678527) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -388,9 +388,9 @@ Haszno Score: **73**/100
 
 ## Emerson Process Management Mo Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/170968) – Székesfehérvár · **73**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/170968) – Székesfehérvár · **69**
 
 ## Epms Zrt. (1)
 
@@ -523,10 +523,11 @@ Haszno Score: **80**/100
 
 - [Vodič kamiónu](https://haszno.com/hu/allasok/kulso/609093) – Maďarsko · **80**
 
-## Givaudan (1)
+## Givaudan (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Makó · **78** · 🆕
 - [IM&amp;S R&amp;F Operational Buyer (German-Speaking)](https://haszno.com/hu/allasok/kulso/658072) – Budapest · **74**
 
 ## Global Meat Kft. (1)
@@ -555,9 +556,9 @@ Haszno Score: **78**/100
 
 ## Grantool Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Műszaki beszerző](https://haszno.com/hu/allasok/kulso/409335) – Győr · **78**
+- [Műszaki beszerző](https://haszno.com/hu/allasok/kulso/409335) – Győr · **75**
 
 ## Grundfos Magyarország Kft. (1)
 
@@ -1037,7 +1038,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Diákmunka - FLEET &amp; MOBILITY INTERN](https://haszno.com/hu/allasok/kulso/678527) – Debrecen · **85** · 🆕
+- [Diákmunka - FLEET &amp; MOBILITY INTERN](https://haszno.com/hu/allasok/kulso/678527) – Debrecen · **85**
 - [Diákmunka - Légi szállítmányozási gyakornok](https://haszno.com/hu/allasok/kulso/669337) – Gyál · **85**
 - [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – Szigetszentmiklós · **85**
 - [Diákmunka - Supply Chain Intern](https://haszno.com/hu/allasok/kulso/507691) – Szigetszentmiklós · **78**

@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-341 open jobs · 211 companies · Haszno Score 71/100 · 🆕 24 new in 24 h
+341 open jobs · 211 companies · Haszno Score 71/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Engenheiro de IA III](https://haszno.com/hu/allasok/kulso/697380) – Neoway – Brazil · **73** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Mindrift – Brazil · **77** · 🆕
@@ -28,8 +28,6 @@
 - [Analista de Negocios](https://haszno.com/hu/allasok/kulso/680007) – Aliare – Brazil · **70** · 🆕
 - [Senior Automation and Integration Engineer II](https://haszno.com/hu/allasok/kulso/680020) – Hand Talk – Brazil · **73** · 🆕
 - [13071676 - Desenvolvedor CRM Dynamics Senior](https://haszno.com/hu/allasok/kulso/680047) – MTP Métodos e Tecnologia – Brasil – Brazil · **73** · 🆕
-- [CAS \| Engenharia de Software SR (Afirmativa para Pessoa com Deficiência)](https://haszno.com/hu/allasok/kulso/680060) – Sicredi – Brazil · **73** · 🆕
-- [Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiên](https://haszno.com/hu/allasok/kulso/680062) – Grupo Boticário – Brazil · **77** · 🆕
 
 ## +A Educação (1)
 
@@ -611,7 +609,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **74**/100
 
-- [Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiên](https://haszno.com/hu/allasok/kulso/680062) – Brazil · **77** · 🆕
+- [Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiên](https://haszno.com/hu/allasok/kulso/680062) – Brazil · **77**
 - [Pessoa Desenvolvedora Fullstack Java/Kotlin e React - Especialista I](https://haszno.com/hu/allasok/kulso/666375) – Brazil · **77**
 - [Analista III de Projetos e Governança - Canal Lojas - Vaga Temporária](https://haszno.com/hu/allasok/kulso/569249) – Brazil · **72**
 - [Analista SecOps III - Inteligência Cibernética (Segurança da Informação)](https://haszno.com/hu/allasok/kulso/509180) – Brazil · **70**
@@ -1150,7 +1148,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [CAS \| Engenharia de Software SR (Afirmativa para Pessoa com Deficiência)](https://haszno.com/hu/allasok/kulso/680060) – Brazil · **73** · 🆕
+- [CAS \| Engenharia de Software SR (Afirmativa para Pessoa com Deficiência)](https://haszno.com/hu/allasok/kulso/680060) – Brazil · **73**
 - [CAS \| Especialista de Estratégia de TI - Foco em IA](https://haszno.com/hu/allasok/kulso/638080) – Brazil · **73**
 
 ## SoftDesign (1)

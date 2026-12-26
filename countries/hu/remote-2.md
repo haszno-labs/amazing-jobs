@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,617 open jobs · 1,290 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
+3,617 open jobs · 1,289 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -475,12 +475,6 @@ Haszno Score: **72**/100
 Haszno Score: **69**/100
 
 - [Technical Support Analyst](https://haszno.com/hu/allasok/kulso/165345) – remote · **69**
-
-## Trustpair (1)
-
-Haszno Score: **68**/100
-
-- [Freelance Senior Software Engineer (Ruby on Rails) M/F/X](https://haszno.com/hu/allasok/kulso/444402) – remote · **68**
 
 ## Truvio (3)
 
@@ -1140,9 +1134,9 @@ Haszno Score: **85**/100
 
 ## Welyk (1)
 
-Haszno Score: **63**/100
+Haszno Score: **59**/100
 
-- [AI Product Manager \| Stealth Startup (Health)](https://haszno.com/hu/allasok/kulso/171133) – remote · **63**
+- [AI Product Manager \| Stealth Startup (Health)](https://haszno.com/hu/allasok/kulso/171133) – remote · **59**
 
 ## WeRobot - Beyond digital (2)
 
@@ -1251,10 +1245,11 @@ Haszno Score: **75**/100
 
 - [International Operations Manager](https://haszno.com/hu/allasok/kulso/518783) – remote · **75**
 
-## Wolters Kluwer (2)
+## Wolters Kluwer (3)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
+- [Senior Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/702362) – remote · **83** · 🆕
 - [Principal Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/292314) – remote · **76**
 - [Customer Success Manager - EMEA (Brightflag)](https://haszno.com/hu/allasok/kulso/47) – remote · **70**
 

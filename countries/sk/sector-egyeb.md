@@ -1,13 +1,14 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,506 open jobs · 2,087 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+4,507 open jobs · 2,088 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Staňte sa súčasťou nášho tímu ako čašník/čka, v atraktívnej novej prevádzke Knešel na Zámockých schodoch!](https://haszno.com/hu/allasok/kulso/698716) – Prvý Šenk s. r. o. – Zámocké schody, Staré Mesto · **71** · 🆕
 - [Kuchár, pomocný kuchár](https://haszno.com/hu/allasok/kulso/697581) – Dejt s. r. o. – Duklianska 1, Spišská Nová Ves · **74** · 🆕
 - [Donáškar jedál](https://haszno.com/hu/allasok/kulso/697580) – Dejt s. r. o. – Duklianska 1, Spišská Nová Ves · **70** · 🆕
 - [Nul Nul hľadá čašníka - čašníčku](https://haszno.com/hu/allasok/kulso/697579) – The Dots s. r. o. – Borská 1, Karlova Ves · **71** · 🆕
@@ -8338,9 +8339,3 @@ Haszno Score: **67**/100
 Haszno Score: **63**/100
 
 - [Vedúci /vedúca oddelenia informačných technológií](https://haszno.com/hu/allasok/kulso/594810) – Bratislavská 434, Dubnica nad Váhom · **63**
-
-## Mesto Dunajská Streda (1)
-
-Haszno Score: **67**/100
-
-- [vedúci/vedúca oddelenia sociálnych vecí](https://haszno.com/hu/allasok/kulso/579434) – Hlavná 50/16, Dunajská Streda · **67**

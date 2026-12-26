@@ -6,6 +6,30 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## Nyergesújfalu Város Önkormányzata (1)
+
+Haszno Score: **85**/100
+
+- [takarító](https://haszno.com/hu/allasok/kulso/638749) – Nyergesújfalu · **85**
+
+## Nyir Lift Kft. (1)
+
+Haszno Score: **75**/100
+
+- [Operatív vezető](https://haszno.com/hu/allasok/kulso/332748) – Nyíregyháza · **75**
+
+## Nyíregyházi Tankerületi Központ (1)
+
+Haszno Score: **75**/100
+
+- [1 fő ügyviteli dolgozó](https://haszno.com/hu/allasok/kulso/659245) – Nyíregyháza · **75**
+
+## Nyiri Ugyvedi Iroda (1)
+
+Haszno Score: **78**/100
+
+- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/499341) – Budapest · **78**
+
 ## Nyirsegviz Zrt. (2)
 
 Haszno Score: **81**/100
@@ -1085,9 +1109,9 @@ Haszno Score: **73**/100
 
 ## Rackhost Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Képzés és Fejlesztési (L&amp;D) Koordinátor](https://haszno.com/hu/allasok/kulso/178491) – Szeged · **70**
+- [Képzés és Fejlesztési (L&amp;D) Koordinátor](https://haszno.com/hu/allasok/kulso/178491) – Szeged · **66**
 
 ## Radelit Kft. (1)
 
@@ -1150,12 +1174,12 @@ Haszno Score: **70**/100
 
 ## Randstad Hungary (9)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Consumer Market Insights Specialist](https://haszno.com/hu/allasok/kulso/676895) – Budapest · **82**
 - [Consumer Market Insights Analysist](https://haszno.com/hu/allasok/kulso/663797) – Budapest · **80**
 - [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Budapest · **76**
-- [Head of IT Captive Center](https://haszno.com/hu/allasok/kulso/583513) – Budapest · **78**
+- [Head of IT Captive Center](https://haszno.com/hu/allasok/kulso/583513) – Budapest · **73**
 - [SAP SD inhouse consultant](https://haszno.com/hu/allasok/kulso/583510) – Budapest · remote · **80**
 - [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **73**
 - [Forrasztó](https://haszno.com/hu/allasok/kulso/524046) – Hungary · **65**
@@ -2901,13 +2925,13 @@ Haszno Score: **68**/100
 
 ## Tessero (10)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Customer Data Consultant – CDP](https://haszno.com/hu/allasok/kulso/676894) – Budapest · **78**
 - [Senior Manager Customer Data Centre &amp; CRM](https://haszno.com/hu/allasok/kulso/657119) – Budapest · **78**
 - [Customer Data Engineer Manager](https://haszno.com/hu/allasok/kulso/643075) – Budapest · **78**
 - [French speaking Order Specialist](https://haszno.com/hu/allasok/kulso/643071) – Budapest · **80**
-- [Commercial Controlling Specialist](https://haszno.com/hu/allasok/kulso/616520) – Budapest · **82**
+- [Commercial Controlling Specialist](https://haszno.com/hu/allasok/kulso/616520) – Budapest · **77**
 - [Business Intelligence Specialist](https://haszno.com/hu/allasok/kulso/558377) – Budapest · **69**
 - [Personal Assistant](https://haszno.com/hu/allasok/kulso/540864) – Hungary · **63**
 - [Manager BSC VAT Controls &amp; Reporting](https://haszno.com/hu/allasok/kulso/524051) – Hungary · **63**
@@ -3582,14 +3606,15 @@ Haszno Score: **74**/100
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/669297) – Budapest · **75**
 - [Szakápoló /gondozó](https://haszno.com/hu/allasok/kulso/467520) – Budapest · **73**
 
-## Valeo (4)
+## Valeo (5)
 
-Haszno Score: **67**/100
+Haszno Score: **71**/100
 
-- [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **76**
-- [Minőségbiztosítási mérnök (APU Quality Engineer)](https://haszno.com/hu/allasok/kulso/540341) – Hungary · **63**
-- [Minőségellenőr](https://haszno.com/hu/allasok/kulso/538701) – Hungary · **63**
-- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/446033) – Hungary · **65**
+- [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **80**
+- [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **78**
+- [Minőségbiztosítási mérnök (APU Quality Engineer)](https://haszno.com/hu/allasok/kulso/540341) – Hungary · **65**
+- [Minőségellenőr](https://haszno.com/hu/allasok/kulso/538701) – Hungary · **65**
+- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/446033) – Hungary · **67**
 
 ## Valeo Auto Electric Magyarország Kft. (4)
 

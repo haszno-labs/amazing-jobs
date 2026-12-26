@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,260 open jobs · 1,618 companies · Haszno Score 73/100 · 🆕 50 new in 24 h
+5,260 open jobs · 1,617 companies · Haszno Score 73/100 · 🆕 47 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (50)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
 
 - [Outbound Sales Development Representative USA](https://haszno.com/hu/allasok/kulso/696536) – TripleTen – remote · **76** · 🆕
 - [Bilingual Analyst - Punjabi Expert](https://haszno.com/hu/allasok/kulso/694507) – Mercor – remote · **76** · 🆕
@@ -48,7 +48,7 @@
 - [Sales Engineer (Fully Remote)](https://haszno.com/hu/allasok/kulso/698271) – SORACOM – remote · **78** · 🆕
 - [Senior AI Designer](https://haszno.com/hu/allasok/kulso/698278) – People Can Fly – remote · **81** · 🆕
 - [Deal Desk &amp; Contracts Manager](https://haszno.com/hu/allasok/kulso/698277) – Sword Health – remote · **74** · 🆕
-- … 10 more, marked 🆕 in the company list (all parts)
+- … 7 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (10)
 
@@ -3851,10 +3851,10 @@ Haszno Score: **67**/100
 
 ## Evolve Digital GmbH (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [CRO Manager E Commerce Â](https://haszno.com/hu/allasok/kulso/470068) – remote · **79**
-- [(Senior) Operations Manager in Remote E-Commerce Agentur (m/w/d) · Remote](https://haszno.com/hu/allasok/kulso/256426) – remote · **79**
+- [CRO Manager E Commerce Â](https://haszno.com/hu/allasok/kulso/470068) – remote · **77**
+- [(Senior) Operations Manager in Remote E-Commerce Agentur (m/w/d) · Remote](https://haszno.com/hu/allasok/kulso/256426) – remote · **77**
 
 ## EvolveTalent® (1)
 
@@ -3981,7 +3981,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Data Scientist, Senior \[full remote from EU or BR\]](https://haszno.com/hu/allasok/kulso/680178) – remote · **81** · 🆕
+- [Data Scientist, Senior \[full remote from EU or BR\]](https://haszno.com/hu/allasok/kulso/680178) – remote · **81**
 - [Data Engineer, Senior \[full remote from EU or BR\]](https://haszno.com/hu/allasok/kulso/625027) – remote · **81**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/60) – remote · **72**
 
@@ -6047,10 +6047,10 @@ Haszno Score: **66**/100
 
 ## karriere tutor GmbH (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Dozent (w/m/d) für Lohn- und Gehaltsbuchhaltung mit DATEV - 100% remote](https://haszno.com/hu/allasok/kulso/442032) – remote · **78**
-- [Grafikdesigner (w/m/d) für digitale Lernmedien und E-Learning mit Schwerpunkt KI](https://haszno.com/hu/allasok/kulso/410929) – remote · **83**
+- [Grafikdesigner (w/m/d) für digitale Lernmedien und E-Learning mit Schwerpunkt KI](https://haszno.com/hu/allasok/kulso/410929) – remote · **80**
 - [Machine Learning Engineer (m/w/d) mit Schwerpunkt LLM-Anwendungen und Optimierun](https://haszno.com/hu/allasok/kulso/313981) – remote · **80**
 - [Dozent (w/m/d) für IPMA 100% remote](https://haszno.com/hu/allasok/kulso/50236) – remote · **73**
 

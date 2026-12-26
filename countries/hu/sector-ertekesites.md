@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-461 open jobs · 267 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+462 open jobs · 268 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -854,9 +854,9 @@ Haszno Score: **85**/100
 
 ## K H Biztosito Zartkoruen Mukodo Reszvenytarsasag (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [szenior életbiztosítási termékmenedzser](https://haszno.com/hu/allasok/kulso/524087) – Budapest · **76**
+- [szenior életbiztosítási termékmenedzser](https://haszno.com/hu/allasok/kulso/524087) – Budapest · **74**
 
 ## Keller Executive Search (1)
 
@@ -1168,6 +1168,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Értékesítési szaktanácsadó](https://haszno.com/hu/allasok/kulso/491012) – Hungary · **70**
+
+## Nobel Biocare (1)
+
+Haszno Score: **71**/100
+
+- [Sales Manager ABT– CEE &amp; CIS distributors (Remote)](https://haszno.com/hu/allasok/kulso/702956) – Budapest · remote · **71**
 
 ## Nova Human Resources Kft. (1)
 

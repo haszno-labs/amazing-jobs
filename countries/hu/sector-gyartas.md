@@ -1,16 +1,15 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-308 open jobs · 202 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+308 open jobs · 202 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Gyártáselőkészítő, kalkulátor](https://haszno.com/hu/allasok/kulso/687642) – Reactor Kereskedelmi és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Gépi forgácsoló(esztergályos területre)](https://haszno.com/hu/allasok/kulso/687683) – Boss Hungaria Kft. – Sarospatak · **83** · 🆕
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/683022) – Humán Centrum Kft. – Gyál · **84** · 🆕
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Faerch Hungary Kft. – Szombathely · **83** · 🆕
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Faerch Hungary Kft. – Szombathely · **83** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -439,7 +438,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Szombathely · **83** · 🆕
+- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Szombathely · **83**
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Szombathely · **83** · 🆕
 
 ## Festo (2)
@@ -1257,10 +1256,10 @@ Haszno Score: **68**/100
 
 ## Valeo (2)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Minőségbiztosítási mérnök (APU Quality Engineer)](https://haszno.com/hu/allasok/kulso/540341) – Hungary · **63**
-- [Minőségellenőr](https://haszno.com/hu/allasok/kulso/538701) – Hungary · **63**
+- [Minőségbiztosítási mérnök (APU Quality Engineer)](https://haszno.com/hu/allasok/kulso/540341) – Hungary · **65**
+- [Minőségellenőr](https://haszno.com/hu/allasok/kulso/538701) – Hungary · **65**
 
 ## Valeo Auto Electric Magyarország Kft. (1)
 

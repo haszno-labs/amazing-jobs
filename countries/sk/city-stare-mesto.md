@@ -1,8 +1,12 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-32 open jobs · 28 companies · Haszno Score 72/100
+33 open jobs · 29 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Staňte sa súčasťou nášho tímu ako čašník/čka, v atraktívnej novej prevádzke Knešel na Zámockých schodoch!](https://haszno.com/hu/allasok/kulso/698716) – Prvý Šenk s. r. o. – Zámocké schody, Staré Mesto · **71** · 🆕
 
 ## Advokátska kancelária Kucek &amp; Partners, s.r.o. (1)
 
@@ -145,6 +149,12 @@ Haszno Score: **80**/100
 Haszno Score: **72**/100
 
 - [Nelej len víno, vytváraj atmosféru. Pridaj sa do tímu vinárne šum!](https://haszno.com/hu/allasok/kulso/582424) – Mäsiarska 430/8, Staré Mesto · **72**
+
+## Prvý Šenk s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Staňte sa súčasťou nášho tímu ako čašník/čka, v atraktívnej novej prevádzke Knešel na Zámockých schodoch!](https://haszno.com/hu/allasok/kulso/698716) – Zámocké schody, Staré Mesto · **71** · 🆕
 
 ## Súkromná materská škola Gan Menachem (1)
 

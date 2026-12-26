@@ -210,9 +210,9 @@ Haszno Score: **77**/100
 
 ## Budavidek Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Ingatlan hasznosító ügyintéző](https://haszno.com/hu/allasok/kulso/171057) – Budakeszi · **70**
+- [Ingatlan hasznosító ügyintéző](https://haszno.com/hu/allasok/kulso/171057) – Budakeszi · **66**
 
 ## Build It Mernokiroda Zrt. (1)
 

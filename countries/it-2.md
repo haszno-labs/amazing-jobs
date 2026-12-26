@@ -976,10 +976,10 @@ Haszno Score: **65**/100
 
 ## Randstad Filiale di Trieste (2)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [IMPIEGATO AMMINISTRATIVO LEGALE SETTORE PUBBLICO (M/F/NB)](https://haszno.com/hu/allasok/kulso/617660) – provincia di Trieste · **62**
-- [ADDETTO PULIZIE SANITARIE (M/F/NB)](https://haszno.com/hu/allasok/kulso/617607) – provincia di Trieste · **62**
+- [IMPIEGATO AMMINISTRATIVO LEGALE SETTORE PUBBLICO (M/F/NB)](https://haszno.com/hu/allasok/kulso/617660) – provincia di Trieste · **57**
+- [ADDETTO PULIZIE SANITARIE (M/F/NB)](https://haszno.com/hu/allasok/kulso/617607) – provincia di Trieste · **57**
 
 ## Randstad Filiale di Varese (1)
 
@@ -1426,9 +1426,9 @@ Haszno Score: **67**/100
 
 ## Randstad Unit Finance Bologna (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Addetto contabilità fornitori (M/F/NB)](https://haszno.com/hu/allasok/kulso/617326) – provincia di Bologna · **72**
+- [Addetto contabilità fornitori (M/F/NB)](https://haszno.com/hu/allasok/kulso/617326) – provincia di Bologna · **67**
 - [Addetto contabilità fornitori (M/F/NB)](https://haszno.com/hu/allasok/kulso/554522) – provincia di Frosinone · **65**
 
 ## Randstad Unit Finance Milano (4)

@@ -786,10 +786,10 @@ Haszno Score: **70**/100
 
 ## Dynata (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/530236) – Hungary · remote · **80**
-- [Data Quality Engineer](https://haszno.com/hu/allasok/kulso/171132) – Hungary · remote · **77**
+- [Data Quality Engineer](https://haszno.com/hu/allasok/kulso/171132) – Hungary · remote · **73**
 
 ## E.ON Ügyfélszolgálati Kft. (1)
 
@@ -3252,11 +3252,11 @@ Haszno Score: **65**/100
 
 ## Valeo (3)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Minőségbiztosítási mérnök (APU Quality Engineer)](https://haszno.com/hu/allasok/kulso/540341) – Hungary · **63**
-- [Minőségellenőr](https://haszno.com/hu/allasok/kulso/538701) – Hungary · **63**
-- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/446033) – Hungary · **65**
+- [Minőségbiztosítási mérnök (APU Quality Engineer)](https://haszno.com/hu/allasok/kulso/540341) – Hungary · **65**
+- [Minőségellenőr](https://haszno.com/hu/allasok/kulso/538701) – Hungary · **65**
+- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/446033) – Hungary · **67**
 
 ## Vat Vakuumventile AG (3)
 

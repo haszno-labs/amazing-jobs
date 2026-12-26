@@ -369,9 +369,9 @@ Haszno Score: **78**/100
 
 ## Dynata (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Data Quality Engineer](https://haszno.com/hu/allasok/kulso/171132) – Hungary · remote · **77**
+- [Data Quality Engineer](https://haszno.com/hu/allasok/kulso/171132) – Hungary · remote · **73**
 
 ## Eaton (1)
 
@@ -1064,9 +1064,9 @@ Haszno Score: **85**/100
 
 ## Randstad Hungary (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Head of IT Captive Center](https://haszno.com/hu/allasok/kulso/583513) – Budapest · **78**
+- [Head of IT Captive Center](https://haszno.com/hu/allasok/kulso/583513) – Budapest · **73**
 - [SAP SD inhouse consultant](https://haszno.com/hu/allasok/kulso/583510) – Budapest · remote · **80**
 
 ## Re Glass Kft. (1)

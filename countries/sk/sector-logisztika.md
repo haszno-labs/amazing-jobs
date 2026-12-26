@@ -1,8 +1,12 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-140 open jobs · 101 companies · Haszno Score 75/100
+141 open jobs · 102 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Logistics &amp; Operations Coordinator (non - automotive)](https://haszno.com/hu/allasok/kulso/698714) – NEEDLE RECRUITMENT s.r.o. – Nitra · **82** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
@@ -409,6 +413,12 @@ Haszno Score: **71**/100
 Haszno Score: **78**/100
 
 - [Plant Buyer](https://haszno.com/hu/allasok/kulso/608863) – Okočská 72, Veľký Meder · **78**
+
+## NEEDLE RECRUITMENT s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Logistics &amp; Operations Coordinator (non - automotive)](https://haszno.com/hu/allasok/kulso/698714) – Nitra · **82** · 🆕
 
 ## O.K. SHOOTING Security, s.r.o. (1)
 

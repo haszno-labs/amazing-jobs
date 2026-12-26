@@ -1,13 +1,12 @@
 # Szombathely · Hungary – Magyarország
 
-24 open jobs · 18 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+24 open jobs · 18 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Faerch Hungary Kft. – Szombathely · **83** · 🆕
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Faerch Hungary Kft. – Szombathely · **83** · 🆕
 
 ## Aladdin Medical Kft. (1)
 
@@ -44,7 +43,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **82**/100
 
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Szombathely · **83** · 🆕
+- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Szombathely · **83**
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Szombathely · **83** · 🆕
 - [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **81**
 

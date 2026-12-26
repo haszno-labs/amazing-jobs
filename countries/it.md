@@ -362,11 +362,11 @@ Haszno Score: **72**/100
 - [Magazziniere](https://haszno.com/hu/allasok/kulso/617750) – provincia di Milano · **74**
 - [Addetto estrusione-Concesio (BS)](https://haszno.com/hu/allasok/kulso/617675) – provincia di Brescia · **72**
 - [Operaio addetto all'assemblaggio con esperienza in ambito metalmeccanico](https://haszno.com/hu/allasok/kulso/617674) – provincia di Milano · **74**
-- [Impiegato/a back office commerciale](https://haszno.com/hu/allasok/kulso/617672) – provincia di Verona · **74**
+- [Impiegato/a back office commerciale](https://haszno.com/hu/allasok/kulso/617672) – provincia di Verona · **69**
 - [Operaio/a Addetto/a Assemblaggio](https://haszno.com/hu/allasok/kulso/617671) – provincia di Mantova · **74**
 - [Vice responsabile centrale sterilizzazione - Lodi](https://haszno.com/hu/allasok/kulso/617670) – provincia di Lodi · **74**
 - [Add. Magazzino](https://haszno.com/hu/allasok/kulso/617604) – provincia di Treviso · **74**
-- [CUCITRICE](https://haszno.com/hu/allasok/kulso/617598) – provincia di Ancona · **74**
+- [CUCITRICE](https://haszno.com/hu/allasok/kulso/617598) – provincia di Ancona · **69**
 - [Tecnico NDT \| Controlli Non Distruttivi e Prove di Tenuta](https://haszno.com/hu/allasok/kulso/617380) – provincia di Vicenza · **74**
 - [INGEGNERE EDILE / GEOMETRA](https://haszno.com/hu/allasok/kulso/617379) – provincia di Salerno · **64**
 - [Operaio/a Alimentare](https://haszno.com/hu/allasok/kulso/617378) – provincia di Lodi · **74**
@@ -390,7 +390,7 @@ Haszno Score: **72**/100
 - [Operai generici manifatturieri](https://haszno.com/hu/allasok/kulso/616366) – provincia di Milano · **74**
 - [Operaio addetto finitura e imballo](https://haszno.com/hu/allasok/kulso/616364) – provincia di Belluno · **74**
 - [Operaio generico metalmeccanico](https://haszno.com/hu/allasok/kulso/616354) – provincia di Pavia · **74**
-- [Operatore Fiscale](https://haszno.com/hu/allasok/kulso/616352) – provincia di Pordenone · **74**
+- [Operatore Fiscale](https://haszno.com/hu/allasok/kulso/616352) – provincia di Pordenone · **69**
 - [ADDETTO/A ALLA PROGETTAZIONE STAMPI - JUNIOR](https://haszno.com/hu/allasok/kulso/616287) – provincia di Padova · **64**
 - [addetti alla produzione settore farmaceutico](https://haszno.com/hu/allasok/kulso/616282) – provincia di Frosinone · **74**
 - [Operai metalmeccanici 2 turni](https://haszno.com/hu/allasok/kulso/616281) – provincia di Varese · **74**
@@ -2576,7 +2576,7 @@ Haszno Score: **70**/100
 - [Responsabile Acquisti e Vendita](https://haszno.com/hu/allasok/kulso/618132) – Cesena (FC) · **76**
 - [MAGAZZINIERE / CARRELLISTA – Settore Metallurgico / Estrusione Alluminio](https://haszno.com/hu/allasok/kulso/617665) – Malo (VI) · **74**
 - [MANUTENTORE MECCANICO – su giornata](https://haszno.com/hu/allasok/kulso/617450) – Lonigo (VI) · **74**
-- [MAGAZZINIERE RETAIL PART TIME 30H Appartenente alle CATEGORIE PROTETTE L.68/99](https://haszno.com/hu/allasok/kulso/616009) – Verona (VR) · **76**
+- [MAGAZZINIERE RETAIL PART TIME 30H Appartenente alle CATEGORIE PROTETTE L.68/99](https://haszno.com/hu/allasok/kulso/616009) – Verona (VR) · **71**
 - [PROGETTISTA MECCANICO JUNIOR (E&amp;C)](https://haszno.com/hu/allasok/kulso/612358) – Agrate Brianza (MB) · **64**
 - [COORDINATORE DI PRODUZIONE – settore cartotecnico](https://haszno.com/hu/allasok/kulso/611006) – Erbè (VR) · **74**
 - [ADDETTO/A CONTROLLO QUALITÀ – Settore Metallurgico / Estrusione Alluminio](https://haszno.com/hu/allasok/kulso/610905) – Malo (VI) · **74**

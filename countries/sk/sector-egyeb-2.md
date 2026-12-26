@@ -1,10 +1,16 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,506 open jobs · 2,087 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+4,507 open jobs · 2,088 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
+
+## Mesto Dunajská Streda (1)
+
+Haszno Score: **67**/100
+
+- [vedúci/vedúca oddelenia sociálnych vecí](https://haszno.com/hu/allasok/kulso/579434) – Hlavná 50/16, Dunajská Streda · **67**
 
 ## Mesto Liptovský Mikuláš (1)
 
@@ -2385,6 +2391,12 @@ Haszno Score: **77**/100
 Haszno Score: **69**/100
 
 - [Fix 2 000 € brutto na TPP \| Telefonická obchodníčka – obchodník](https://haszno.com/hu/allasok/kulso/544824) – Zelený kríčok 2, Trnava · **69**
+
+## Prvý Šenk s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Staňte sa súčasťou nášho tímu ako čašník/čka, v atraktívnej novej prevádzke Knešel na Zámockých schodoch!](https://haszno.com/hu/allasok/kulso/698716) – Zámocké schody, Staré Mesto · **71** · 🆕
 
 ## Prvý zvolenský pivovar s.r.o. (1)
 

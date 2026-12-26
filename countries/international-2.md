@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,260 open jobs · 1,618 companies · Haszno Score 73/100 · 🆕 50 new in 24 h
+5,260 open jobs · 1,617 companies · Haszno Score 73/100 · 🆕 47 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -617,9 +617,9 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Network Engineer](https://haszno.com/hu/allasok/kulso/684032) – remote · **83** · 🆕
-- [Network Security Engineer](https://haszno.com/hu/allasok/kulso/683655) – remote · **81** · 🆕
-- [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/683654) – remote · **77** · 🆕
+- [Network Engineer](https://haszno.com/hu/allasok/kulso/684032) – remote · **83**
+- [Network Security Engineer](https://haszno.com/hu/allasok/kulso/683655) – remote · **81**
+- [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/683654) – remote · **77**
 - [Senior Systems HPC Engineer](https://haszno.com/hu/allasok/kulso/679079) – remote · **83**
 - [Technical Due Diligence Manager- Data Centers, EMEA](https://haszno.com/hu/allasok/kulso/678824) – remote · **83**
 - [Project Development Manager- Data Centers, EMEA](https://haszno.com/hu/allasok/kulso/678823) – remote · **83**
@@ -4442,12 +4442,6 @@ Haszno Score: **73**/100
 
 - [Senior Back-End Engineer (.NET/Azure) - Creative, Media &amp; Social (DR)](https://haszno.com/hu/allasok/kulso/488707) – remote · **73**
 
-## Trustpair (1)
-
-Haszno Score: **68**/100
-
-- [Freelance Senior Software Engineer (Ruby on Rails) M/F/X](https://haszno.com/hu/allasok/kulso/444402) – remote · **68**
-
 ## Truvio (3)
 
 Haszno Score: **71**/100
@@ -5270,9 +5264,9 @@ Haszno Score: **82**/100
 
 ## Welyk (1)
 
-Haszno Score: **63**/100
+Haszno Score: **59**/100
 
-- [AI Product Manager \| Stealth Startup (Health)](https://haszno.com/hu/allasok/kulso/171133) – remote · **63**
+- [AI Product Manager \| Stealth Startup (Health)](https://haszno.com/hu/allasok/kulso/171133) – remote · **59**
 
 ## WeRobot - Beyond digital (2)
 
@@ -5411,10 +5405,11 @@ Haszno Score: **87**/100
 
 - [People Associate](https://haszno.com/hu/allasok/kulso/44022) – Budapest, Hungary · **87**
 
-## Wolters Kluwer (2)
+## Wolters Kluwer (3)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
+- [Senior Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/702362) – remote · **83** · 🆕
 - [Principal Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/292314) – remote · **76**
 - [Customer Success Manager - EMEA (Brightflag)](https://haszno.com/hu/allasok/kulso/47) – remote · **70**
 

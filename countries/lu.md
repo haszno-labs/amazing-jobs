@@ -113,7 +113,7 @@ Haszno Score: **74**/100
 - [Luxembourg Entities Customs Manager](https://haszno.com/hu/allasok/kulso/622022) – Luxemburg · **73**
 - [Junior Digital Shelf &amp; Agentic commerce (6 months…](https://haszno.com/hu/allasok/kulso/618091) – Luxemburg · **71**
 - [Region Africa &amp; Levante Administration Specialist (12…](https://haszno.com/hu/allasok/kulso/617698) – Luxemburg · **73**
-- [Supply Chain Digital Transformation Manager](https://haszno.com/hu/allasok/kulso/617696) – Luxemburg · **71**
+- [Supply Chain Digital Transformation Manager](https://haszno.com/hu/allasok/kulso/617696) – Luxemburg · **66**
 - [IT Project Manager](https://haszno.com/hu/allasok/kulso/617612) – Luxemburg · **73**
 - [INTERNSHIP Project Coordination &amp; Supplier Risk Management…](https://haszno.com/hu/allasok/kulso/614132) – Luxemburg · **71**
 - [Pricing Business Analyst](https://haszno.com/hu/allasok/kulso/612353) – Luxemburg · **76**

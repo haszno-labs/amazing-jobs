@@ -1,11 +1,12 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-387 open jobs · 227 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+388 open jobs · 228 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Associate Analyst - Finalta Banking](https://haszno.com/hu/allasok/kulso/702958) – Finalta by McKinsey – Budapest · **73** · 🆕
 - [Kontroller](https://haszno.com/hu/allasok/kulso/698106) – Processhunt Kft. – Budapest · **84** · 🆕
 - [Pénzügyi adminisztátor - diákmunka](https://haszno.com/hu/allasok/kulso/678524) – Mind-Diák Iskolaszövetkezet – Kisber · **85** · 🆕
 
@@ -471,6 +472,12 @@ Haszno Score: **81**/100
 Haszno Score: **69**/100
 
 - [Kontrolling vezető](https://haszno.com/hu/allasok/kulso/129128) – Tokod · **69**
+
+## Finalta by McKinsey (1)
+
+Haszno Score: **73**/100
+
+- [Associate Analyst - Finalta Banking](https://haszno.com/hu/allasok/kulso/702958) – Budapest · **73** · 🆕
 
 ## Finance And More Kft. (1)
 
@@ -1346,9 +1353,9 @@ Haszno Score: **69**/100
 
 ## Tessero (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Commercial Controlling Specialist](https://haszno.com/hu/allasok/kulso/616520) – Budapest · **82**
+- [Commercial Controlling Specialist](https://haszno.com/hu/allasok/kulso/616520) – Budapest · **77**
 - [Transactional Accountant (Nordics region)](https://haszno.com/hu/allasok/kulso/363644) – Hungary · **64**
 
 ## Texval Kft. (1)
@@ -1419,10 +1426,10 @@ Haszno Score: **70**/100
 
 ## Valeo (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **76**
-- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/446033) – Hungary · **65**
+- [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **78**
+- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/446033) – Hungary · **67**
 
 ## Varga Istvan (1)
 

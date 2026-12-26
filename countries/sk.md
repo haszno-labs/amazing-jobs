@@ -1,6 +1,6 @@
 # Slovakia – Szlovákia
 
-10,220 open jobs · 3,544 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
+10,223 open jobs · 3,545 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
@@ -13,7 +13,7 @@
 |---|--:|--:|
 | [Bratislava](sk/city-bratislava.md) | 2,409 | 4 |
 | [Košice](sk/city-kosice.md) | 515 | 1 |
-| [Nitra](sk/city-nitra.md) | 353 | 1 |
+| [Nitra](sk/city-nitra.md) | 354 | 2 |
 | [Trnava](sk/city-trnava.md) | 271 |  |
 | [Žilina](sk/city-zilina.md) | 254 |  |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 182 |  |
@@ -62,7 +62,7 @@
 | [Karlova Ves](sk/city-karlova-ves.md) | 35 | 1 |
 | [Prešovský kraj](sk/city-presovsky-kraj.md) | 35 |  |
 | [Rimavská Sobota](sk/city-rimavska-sobota.md) | 34 |  |
-| [Staré Mesto](sk/city-stare-mesto.md) | 32 |  |
+| [Staré Mesto](sk/city-stare-mesto.md) | 33 | 1 |
 | [Devínska Nová Ves](sk/city-devinska-nova-ves.md) | 30 |  |
 | [Dúbravka](sk/city-dubravka.md) | 30 |  |
 | [Šaľa](sk/city-sala.md) | 30 |  |
@@ -102,7 +102,7 @@
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 | 1 |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,649 | 4 |
+| [Other places – Többi település](sk/city-other.md) | 1,650 | 5 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 373 | 2 |
 
 ## By sector – Szakterület szerint
@@ -110,8 +110,8 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 356 | 1 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,506 | 8 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,052 | 3 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,507 | 9 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,053 | 4 |
 | [Marketing](sk/sector-marketing.md) | 842 | 1 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 713 | 3 |
 | [IT](sk/sector-it.md) | 523 | 1 |
@@ -120,7 +120,7 @@
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 458 | 1 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 281 | 1 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 237 | 2 |
-| [Logistics – Logisztika](sk/sector-logisztika.md) | 140 |  |
+| [Logistics – Logisztika](sk/sector-logisztika.md) | 141 | 1 |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 113 |  |
 | [AI – MI](sk/sector-ai.md) | 57 |  |
@@ -132,13 +132,16 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **82** · 🆕
 - [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Synpulse – Bratislava · remote · **77** · 🆕
 - [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **82** · 🆕
 - [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Atlas Copco Group – Bratislava · remote · **78** · 🆕
 - [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Hitachi Energy – Košice · **80** · 🆕
+- [Staňte sa súčasťou nášho tímu ako čašník/čka, v atraktívnej novej prevádzke Knešel na Zámockých schodoch!](https://haszno.com/hu/allasok/kulso/698716) – Prvý Šenk s. r. o. – Zámocké schody, Staré Mesto · **71** · 🆕
+- [Majster - Majsterka Výroby (Vhodné aj pre Teamleadra/teamleaderku)](https://haszno.com/hu/allasok/kulso/698715) – NEEDLE RECRUITMENT s.r.o. – Okres Žiar nad Hronom · **82** · 🆕
+- [Logistics &amp; Operations Coordinator (non - automotive)](https://haszno.com/hu/allasok/kulso/698714) – NEEDLE RECRUITMENT s.r.o. – Nitra · **82** · 🆕
 - [Kuchár, pomocný kuchár](https://haszno.com/hu/allasok/kulso/697581) – Dejt s. r. o. – Duklianska 1, Spišská Nová Ves · **74** · 🆕
 - [Donáškar jedál](https://haszno.com/hu/allasok/kulso/697580) – Dejt s. r. o. – Duklianska 1, Spišská Nová Ves · **70** · 🆕
 - [Nul Nul hľadá čašníka - čašníčku](https://haszno.com/hu/allasok/kulso/697579) – The Dots s. r. o. – Borská 1, Karlova Ves · **71** · 🆕

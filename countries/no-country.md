@@ -2321,7 +2321,7 @@ Haszno Score: **66**/100
 - [Client Tax Expert \| US Withholding, FATCA, CRS &amp; CESOP](https://haszno.com/hu/allasok/kulso/670645) · **70**
 - [Global Software Asset Manager](https://haszno.com/hu/allasok/kulso/670617) · **66**
 - [Private Banker](https://haszno.com/hu/allasok/kulso/618021) · **61**
-- [Change Expert – Wholesale Banking Financial Markets/Group…](https://haszno.com/hu/allasok/kulso/616091) · **63**
+- [Change Expert – Wholesale Banking Financial Markets/Group…](https://haszno.com/hu/allasok/kulso/616091) · **58**
 - [BMG Head of Commercial Product Management](https://haszno.com/hu/allasok/kulso/611166) · **66**
 - [Internship – Financial Risk Capital and Analysis](https://haszno.com/hu/allasok/kulso/608986) · **66**
 - [Stagiair Accountmanagement Private Banking NO](https://haszno.com/hu/allasok/kulso/608983) · **66**
@@ -2616,7 +2616,7 @@ Haszno Score: **64**/100
 - [cleaning metal stripper](https://haszno.com/hu/allasok/kulso/617554) · **61**
 - [Aircraft Maintenance Manager](https://haszno.com/hu/allasok/kulso/617553) · **61**
 - [RPA Business Analyst](https://haszno.com/hu/allasok/kulso/617542) · **63**
-- [Bankwerker (ANCR2 skill B specialist level 2)](https://haszno.com/hu/allasok/kulso/617483) · **61**
+- [Bankwerker (ANCR2 skill B specialist level 2)](https://haszno.com/hu/allasok/kulso/617483) · **56**
 - [cabin maintenance mechanic](https://haszno.com/hu/allasok/kulso/617479) · **61**
 - [Ground Engineer](https://haszno.com/hu/allasok/kulso/617469) · **61**
 - [Arboverpleegkundige](https://haszno.com/hu/allasok/kulso/617463) · **61**

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 48 new in 24 h
+4,655 open jobs · 1,105 companies · Haszno Score 77/100 · 🆕 41 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -723,7 +723,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Finance Director (Remote UK)](https://haszno.com/hu/allasok/kulso/680074) – United Kingdom · **70** · 🆕
+- [Finance Director (Remote UK)](https://haszno.com/hu/allasok/kulso/680074) – United Kingdom · **70**
 
 ## Searcys London (5)
 
@@ -1210,10 +1210,10 @@ Haszno Score: **77**/100
 
 ## Summit &amp; Shore Recruitment Ltd (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Personal Assistant / Broking Assistant](https://haszno.com/hu/allasok/kulso/549304) – Shrewsbury · **82**
-- [Insurance Reconciliation Accountant – CASS 5](https://haszno.com/hu/allasok/kulso/541692) – Shrewsbury · **86**
+- [Insurance Reconciliation Accountant – CASS 5](https://haszno.com/hu/allasok/kulso/541692) – Shrewsbury · **84**
 
 ## Supabase (1)
 

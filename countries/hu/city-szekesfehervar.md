@@ -67,12 +67,12 @@ Haszno Score: **73**/100
 
 ## Emerson Process Management Mo Kft. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **83**
 - [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **81**
 - [Senior Project Scheduler](https://haszno.com/hu/allasok/kulso/507704) – Székesfehérvár · **76**
-- [Raktáros](https://haszno.com/hu/allasok/kulso/170968) – Székesfehérvár · **73**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/170968) – Székesfehérvár · **69**
 
 ## Fabian Kft. (1)
 
