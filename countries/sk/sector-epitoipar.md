@@ -154,15 +154,15 @@ Haszno Score: **80**/100
 
 ## Diebold Nixdorf (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **66**
+- [Servisný technik / Servisná technička](https://haszno.com/hu/allasok/kulso/539805) – Bratislava · **64**
 
 ## DS Machines s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Vedúci servisný technik / technička – pravá ruka prevádzkového riaditeľa](https://haszno.com/hu/allasok/kulso/575030) – Banská Bystrica · **67**
+- [Vedúci servisný technik / technička – pravá ruka prevádzkového riaditeľa](https://haszno.com/hu/allasok/kulso/575030) – Banská Bystrica · **64**
 
 ## DSI DATA, a. s. (3)
 
@@ -242,9 +242,9 @@ Haszno Score: **79**/100
 
 ## IVAR SK, spol. s r.o. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **54**/100
 
-- [Servisný technik](https://haszno.com/hu/allasok/kulso/592682) – Slovakia · **58**
+- [Servisný technik](https://haszno.com/hu/allasok/kulso/592682) – Slovakia · **54**
 
 ## JobWave s. r. o. (1)
 
@@ -254,9 +254,9 @@ Haszno Score: **74**/100
 
 ## JOHNNY SERVIS s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Vodič/ka - servisný technik/nička, pobočka Senec](https://haszno.com/hu/allasok/kulso/592635) – Senec · **77**
+- [Vodič/ka - servisný technik/nička, pobočka Senec](https://haszno.com/hu/allasok/kulso/592635) – Senec · **73**
 - [Vodič/ka - servisný technik/technička, pobočka Nové Zámky](https://haszno.com/hu/allasok/kulso/585162) – Nové Zámky · **77**
 
 ## KLIMAK SERVICE, s.r.o. (2)
@@ -282,9 +282,9 @@ Haszno Score: **67**/100
 
 ## M-TEC, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Servisný technik / servisná technička – Zámočník/ Zámočníčka -](https://haszno.com/hu/allasok/kulso/544613) – Langsfeldova 1, Martin · **75**
+- [Servisný technik / servisná technička – Zámočník/ Zámočníčka -](https://haszno.com/hu/allasok/kulso/544613) – Langsfeldova 1, Martin · **73**
 
 ## M-TEQ, s.r.o. (1)
 

@@ -53,9 +53,9 @@ Haszno Score: **79**/100
 
 - [Sestra (m/ž) - Nemocnica AGEL Krupina](https://haszno.com/hu/allasok/kulso/609025) – Nemocnica Zvolen, Kuzmányho nábrežie, Zvolen · **84**
 - [Sestra m/ž do nemocnice AGEL Lučenec n. o.](https://haszno.com/hu/allasok/kulso/594627) – Námestie Republiky, Lučenec · **75**
-- [Lekár / Lekárka so špecializáciou Psychiater na ambulancii (M,Ž)](https://haszno.com/hu/allasok/kulso/594247) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **79**
+- [Lekár / Lekárka so špecializáciou Psychiater na ambulancii (M,Ž)](https://haszno.com/hu/allasok/kulso/594247) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **75**
 - [Sestra (m/ž) - OAIM oddelenie\_Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/592803) – Zvolen · **73**
-- [Sestra (m/ž) - Centrálne operačné sály](https://haszno.com/hu/allasok/kulso/592738) – Nemocnica AGEL Levice, SNP, Levice · **77**
+- [Sestra (m/ž) - Centrálne operačné sály](https://haszno.com/hu/allasok/kulso/592738) – Nemocnica AGEL Levice, SNP, Levice · **73**
 - [Pracuj ako sestra (m/ž) na internom oddelení – získaš náborový bonus a skvelé podmienky!](https://haszno.com/hu/allasok/kulso/592588) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **79**
 - [Staňte sa súčasťou nášho tímu ako Sestra (m/ž) na JIS – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/592587) – Nemocnica AGEL Levice, SNP, Levice · **79**
 - [Sestra (m/ž) na centrálne operačné sály - Nemocnica Dr. Vojtecha Alexandra v Kežmarku n.o.](https://haszno.com/hu/allasok/kulso/592579) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **79**
@@ -179,9 +179,9 @@ Haszno Score: **71**/100
 
 ## Crown Dent, s. r. o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **55**/100
 
-- [Zdravotná sestra / Zubný asistent](https://haszno.com/hu/allasok/kulso/592782) – Bratislava · **59**
+- [Zdravotná sestra / Zubný asistent](https://haszno.com/hu/allasok/kulso/592782) – Bratislava · **55**
 
 ## DC MEDICAL s.r.o. (2)
 
@@ -294,9 +294,9 @@ Haszno Score: **69**/100
 
 ## Dr. Martin - Zubná klinika (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Pediatrická sestra - detská poliklinika Dr. Martinko](https://haszno.com/hu/allasok/kulso/594456) – Zuzany Chalupovej, Bratislava · **69**
+- [Pediatrická sestra - detská poliklinika Dr. Martinko](https://haszno.com/hu/allasok/kulso/594456) – Zuzany Chalupovej, Bratislava · **65**
 - [Dentálna hygienička/hygienik - Dr. Martin Trnava](https://haszno.com/hu/allasok/kulso/587998) – Trnava · **69**
 
 ## DR. OPTIK SK s.r.o. (1)
@@ -307,9 +307,9 @@ Haszno Score: **77**/100
 
 ## Dr. Oros s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Zubný asistent, Zdravotná sestra](https://haszno.com/hu/allasok/kulso/592811) – Palárikova 1, Nitra · **70**
+- [Zubný asistent, Zdravotná sestra](https://haszno.com/hu/allasok/kulso/592811) – Palárikova 1, Nitra · **66**
 
 ## DUOS Clinic - MUDr. Lucia Achsová s. r. o. (1)
 
@@ -443,9 +443,9 @@ Haszno Score: **72**/100
 
 ## Kodano.sk s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Optometrista](https://haszno.com/hu/allasok/kulso/565021) – Bratislava · **71**
+- [Optometrista](https://haszno.com/hu/allasok/kulso/565021) – Bratislava · **67**
 
 ## KOLLARDENT, s.r.o. (1)
 
@@ -504,9 +504,9 @@ Haszno Score: **66**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Vedúci/a školského podporného tímu – špeciálny pedagóg / psychológ m/ž](https://haszno.com/hu/allasok/kulso/545058) – Trnava · **74**
+- [Vedúci/a školského podporného tímu – špeciálny pedagóg / psychológ m/ž](https://haszno.com/hu/allasok/kulso/545058) – Trnava · **71**
 
 ## Mazreku Medical s. r. o. (1)
 
@@ -612,13 +612,13 @@ Haszno Score: **69**/100
 
 ## Nemocnica BORY, a. s. (12)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Praktická sestra – asistent na lôžkové ošetrovacie jednotky - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/594457) – Bratislava · **71**
-- [Praktická sestra - asistent na Centrálnu sterilizáciu - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/594451) – Bratislava · **69**
-- [Praktická sestra - asistent na oddelenia Zákrokové sály a endoskopia - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/594447) – Bratislava · **69**
-- [Praktická sestra - asistent na oddelenie Centrálne operačné sály - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/594446) – Bratislava · **71**
-- [Sestra so špecializáciou – na lôžkové oddelenia internistického zamerania - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/594274) – Bratislava · **71**
+- [Praktická sestra – asistent na lôžkové ošetrovacie jednotky - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/594457) – Bratislava · **67**
+- [Praktická sestra - asistent na Centrálnu sterilizáciu - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/594451) – Bratislava · **65**
+- [Praktická sestra - asistent na oddelenia Zákrokové sály a endoskopia - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/594447) – Bratislava · **65**
+- [Praktická sestra - asistent na oddelenie Centrálne operačné sály - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/594446) – Bratislava · **67**
+- [Sestra so špecializáciou – na lôžkové oddelenia internistického zamerania - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/594274) – Bratislava · **67**
 - [Operačná sestra / Inštrumentár/ka so zameraním na gynekologické, chirurgické, urologické, neurochirurgické, kostné výkony - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/592050) – Bratislava · **69**
 - [Sestra (bez alebo so špecializáciou) na oddelenie Zákrokové sály a endoskopia - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/585782) – Bratislava · **69**
 - [Operačná sestra / Inštrumentár/ka so zameraním na očné výkony - Nemocnica Bory](https://haszno.com/hu/allasok/kulso/582532) – Bratislava · **69**
@@ -655,9 +655,9 @@ Haszno Score: **66**/100
 
 ## Ostrov pomoci (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Psychológ](https://haszno.com/hu/allasok/kulso/575024) – Ulica Svornosti, Bratislava · **70**
+- [Psychológ](https://haszno.com/hu/allasok/kulso/575024) – Ulica Svornosti, Bratislava · **67**
 
 ## Penta Hospitals SK, a. s. (5)
 
@@ -756,9 +756,9 @@ Haszno Score: **80**/100
 
 ## Schwarzwasser Medica, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Zdravotná sestra vo všeobecnej ambulancii](https://haszno.com/hu/allasok/kulso/544606) – Bernolákovo · **77**
+- [Zdravotná sestra vo všeobecnej ambulancii](https://haszno.com/hu/allasok/kulso/544606) – Bernolákovo · **75**
 
 ## Senior Care Galanta, n.o. (1)
 
@@ -781,9 +781,9 @@ Haszno Score: **63**/100
 
 ## SK Dental - Bratislava Ambulancia, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Zubný lekár/ka - SK Dental Clinic](https://haszno.com/hu/allasok/kulso/592816) – Bratislavský kraj, Žilinský kraj · **74**
+- [Zubný lekár/ka - SK Dental Clinic](https://haszno.com/hu/allasok/kulso/592816) – Bratislavský kraj, Žilinský kraj · **70**
 
 ## SK Dental TT časť A, s. r. o. (1)
 
@@ -823,9 +823,9 @@ Haszno Score: **67**/100
 
 ## Správa zariadení sociálnych služieb (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Praktická sestra](https://haszno.com/hu/allasok/kulso/593890) – Jánskeho 680/7, Zobor, Nitra · **62**
+- [Praktická sestra](https://haszno.com/hu/allasok/kulso/593890) – Jánskeho 680/7, Zobor, Nitra · **58**
 
 ## Stomakodent s.r.o. (1)
 

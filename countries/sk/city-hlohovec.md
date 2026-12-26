@@ -43,7 +43,7 @@ Haszno Score: **82**/100
 - [Junior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/609129) – Priemyselná, Šulekovo, Hlohovec · **84**
 - [Pracovník/Pracovníčka v sklade](https://haszno.com/hu/allasok/kulso/609128) – Priemyselná, Šulekovo, Hlohovec · **84**
 - [Senior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/609127) – Priemyselná, Šulekovo, Hlohovec · **84**
-- [Výrobný operátor/operátorka na obsluhu strihacích strojov](https://haszno.com/hu/allasok/kulso/592638) – Priemyselná, Šulekovo, Hlohovec · **79**
+- [Výrobný operátor/operátorka na obsluhu strihacích strojov](https://haszno.com/hu/allasok/kulso/592638) – Priemyselná, Šulekovo, Hlohovec · **75**
 - [Plánovač/Plánovačka vo výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/592151) – Priemyselná 1187/1A, Šulekovo, Hlohovec · **79**
 
 ## INDEX NOSLUŠ s.r.o. (1)
@@ -66,9 +66,9 @@ Haszno Score: **67**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Procesný inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/544189) – Hlohovec · **64**
+- [Procesný inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/544189) – Hlohovec · **60**
 - [Inžinier/ Inžinierka kvality](https://haszno.com/hu/allasok/kulso/542903) – Hlohovec · **72**
 
 ## Manuvia, a. s. (3)

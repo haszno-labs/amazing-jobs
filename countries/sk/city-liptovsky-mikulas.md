@@ -12,9 +12,9 @@ Haszno Score: **82**/100
 
 ## Aktivity Liptov, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Víkendová brigáda – predajca bytových dekorácií a kvetov v obchodíku Joy Decor](https://haszno.com/hu/allasok/kulso/574688) – Liptovský Mikuláš · **77**
+- [Víkendová brigáda – predajca bytových dekorácií a kvetov v obchodíku Joy Decor](https://haszno.com/hu/allasok/kulso/574688) – Liptovský Mikuláš · **74**
 
 ## Albín Ligas (1)
 
@@ -180,10 +180,10 @@ Haszno Score: **81**/100
 
 ## Mesto Liptovský Mikuláš (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Vedúci/ vedúca oddelenia životného prostredia a poľnohospodárstva](https://haszno.com/hu/allasok/kulso/594884) – Liptovský Mikuláš · **65**
-- [Príslušník/ príslušníčka mestskej polície, 2 miesta na priamy výkon služby, 1 miesto na administratívnu prácu na priestupkovom oddelení](https://haszno.com/hu/allasok/kulso/592825) – Liptovský Mikuláš · **69**
+- [Príslušník/ príslušníčka mestskej polície, 2 miesta na priamy výkon služby, 1 miesto na administratívnu prácu na priestupkovom oddelení](https://haszno.com/hu/allasok/kulso/592825) – Liptovský Mikuláš · **65**
 - [Referent/ka oddelenia účtovníctva a majetku, ekonóm/ka rozpočtových zariadení](https://haszno.com/hu/allasok/kulso/547888) – Mestský úrad Liptovský Mikuláš, Štúrova, Liptovský Mikuláš · **72**
 
 ## MOTI s.r.o. (1)
@@ -255,9 +255,9 @@ Haszno Score: **79**/100
 
 ## Slovak Telekom, a.s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Špecialista/ špecialistka na fixné siete a služby - Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/592749) – Liptovský Mikuláš · **67**
+- [Špecialista/ špecialistka na fixné siete a služby - Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/592749) – Liptovský Mikuláš · **63**
 
 ## Slovenská sporiteľňa, a.s. (1)
 

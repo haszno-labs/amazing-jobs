@@ -1,6 +1,6 @@
 # Humenné · Slovakia – Szlovákia
 
-21 open jobs · 17 companies · Haszno Score 74/100
+21 open jobs · 17 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,9 +32,9 @@ Haszno Score: **77**/100
 
 ## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
 
-Haszno Score: **59**/100
+Haszno Score: **55**/100
 
-- [Klientský poradca/poradkyňa - klientské centrum Humenné a Snina](https://haszno.com/hu/allasok/kulso/592650) – Humenné · **59**
+- [Klientský poradca/poradkyňa - klientské centrum Humenné a Snina](https://haszno.com/hu/allasok/kulso/592650) – Humenné · **55**
 
 ## GoodWill Recruitment, s.r.o. (1)
 
@@ -100,9 +100,9 @@ Haszno Score: **75**/100
 
 ## Veolia Energetické služby Slovensko, a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Energetik/dispečer (m/ž) - miesto výkonu práce Humenné](https://haszno.com/hu/allasok/kulso/574779) – Humenné · **69**
+- [Energetik/dispečer (m/ž) - miesto výkonu práce Humenné](https://haszno.com/hu/allasok/kulso/574779) – Humenné · **65**
 
 ## WAGON SLOVAKIA Košice, a.s. (1)
 

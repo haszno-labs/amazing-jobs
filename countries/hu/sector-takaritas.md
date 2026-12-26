@@ -111,9 +111,9 @@ Haszno Score: **72**/100
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **88**
+- [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **86**
 
 ## Garazs Varazs Kft. (1)
 

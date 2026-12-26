@@ -80,9 +80,9 @@ Haszno Score: **72**/100
 
 ## MQM stavebno obchodná spoločnosť s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Osobný Coach](https://haszno.com/hu/allasok/kulso/594251) – Slovakia · remote · **64**
+- [Osobný Coach](https://haszno.com/hu/allasok/kulso/594251) – Slovakia · remote · **60**
 
 ## Mušla eu s.r.o. (1)
 
@@ -146,9 +146,9 @@ Haszno Score: **69**/100
 
 ## Základná škola, Šarfická 301, Blatné (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [špeciálny pedagóg/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/592776) – Základná škola, Šarfická, Blatné · **62**
+- [špeciálny pedagóg/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/592776) – Základná škola, Šarfická, Blatné · **58**
 
 ## Západoslovenská energetika, a.s. (2)
 

@@ -104,9 +104,9 @@ Haszno Score: **73**/100
 
 ## HRman s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Farmaceutický laborant](https://haszno.com/hu/allasok/kulso/592535) – Prievidza · **75**
+- [Farmaceutický laborant](https://haszno.com/hu/allasok/kulso/592535) – Prievidza · **71**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
@@ -159,9 +159,9 @@ Haszno Score: **75**/100
 
 ## Michal Kurbel - KOVOMK (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Ekonomicko-administratívny pracovník / pracovníčka – s možnosťou vedenia účtovníctva](https://haszno.com/hu/allasok/kulso/592763) – Moštěnická 2980/4A, Priemyselný obvod, Prievidza · **67**
+- [Ekonomicko-administratívny pracovník / pracovníčka – s možnosťou vedenia účtovníctva](https://haszno.com/hu/allasok/kulso/592763) – Moštěnická 2980/4A, Priemyselný obvod, Prievidza · **63**
 - [Hľadáme šikovného odborného predavača/predavačku - technický sortiment – Práca s priateľským tímom.](https://haszno.com/hu/allasok/kulso/582568) – Moštěnická 2980/4A, Priemyselný obvod, Prievidza · **69**
 
 ## MICHELL, s.r.o. (1)
@@ -222,9 +222,9 @@ Haszno Score: **62**/100
 
 ## SASI group, s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Vodič Bolt – firemné auto, výplata každý týždeň, nonstop podpora](https://haszno.com/hu/allasok/kulso/592640) – Prievidza · **66**
+- [Vodič Bolt – firemné auto, výplata každý týždeň, nonstop podpora](https://haszno.com/hu/allasok/kulso/592640) – Prievidza · **62**
 
 ## Scheuch s.r.o. (3)
 

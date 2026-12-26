@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,012 open jobs · 2,463 companies · Haszno Score 74/100 · 🆕 105 new in 24 h
+11,005 open jobs · 2,461 companies · Haszno Score 74/100 · 🆕 94 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -821,7 +821,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **69**/100
 
-- [Innesäljare Prenumeration B2B centralt i Stockholm](https://haszno.com/hu/allasok/kulso/670564) – Stockholm · **69** · 🆕
+- [Innesäljare Prenumeration B2B centralt i Stockholm](https://haszno.com/hu/allasok/kulso/670564) – Stockholm · **69**
 
 ## Påverka Nu Sverige AB (1)
 
@@ -1449,9 +1449,9 @@ Haszno Score: **78**/100
 
 ## Proliferate AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Nätverks- och systemtekniker till Proliferate AB](https://haszno.com/hu/allasok/kulso/541180) – Stockholm · **72**
+- [Nätverks- och systemtekniker till Proliferate AB](https://haszno.com/hu/allasok/kulso/541180) – Stockholm · **70**
 
 ## Prolympia 1 AB (3)
 
@@ -2528,9 +2528,9 @@ Haszno Score: **72**/100
 
 Haszno Score: **71**/100
 
-- [Verksamhetschef till Närakuter SLSO](https://haszno.com/hu/allasok/kulso/670560) – Stockholm · **74** · 🆕
-- [Närakut Huddinge söker specialistläkare i akutsjukvård](https://haszno.com/hu/allasok/kulso/670558) – Huddinge · **74** · 🆕
-- [Närakut Huddinge söker sjuksköterskor extra vid behov](https://haszno.com/hu/allasok/kulso/670557) – Huddinge · **74** · 🆕
+- [Verksamhetschef till Närakuter SLSO](https://haszno.com/hu/allasok/kulso/670560) – Stockholm · **74**
+- [Närakut Huddinge söker specialistläkare i akutsjukvård](https://haszno.com/hu/allasok/kulso/670558) – Huddinge · **74**
+- [Närakut Huddinge söker sjuksköterskor extra vid behov](https://haszno.com/hu/allasok/kulso/670557) – Huddinge · **74**
 - [Kurator till hematologi och diabetes, Huddinge](https://haszno.com/hu/allasok/kulso/640534) – Stockholm · **74**
 - [Specialistläkare inom allmänmedicin sökes till Bergshamra Ulriksdal VC](https://haszno.com/hu/allasok/kulso/640498) – Solna · **74**
 - [Bergshamra Ulriksdal vårdcentral söker distrikts- eller sjuksköterska](https://haszno.com/hu/allasok/kulso/640483) – Solna · **74**
@@ -3785,9 +3785,9 @@ Haszno Score: **68**/100
 
 ## SBL Data AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [AI-utvecklare – bygg agenter för framtidens redovisnings- och löneprocesser](https://haszno.com/hu/allasok/kulso/558380) – Stockholm, Stockholm County, Sweden · **72**
+- [AI-utvecklare – bygg agenter för framtidens redovisnings- och löneprocesser](https://haszno.com/hu/allasok/kulso/558380) – Stockholm, Stockholm County, Sweden · **70**
 
 ## SCA Forest Products Aktiebolag (4)
 
@@ -3918,7 +3918,7 @@ Haszno Score: **79**/100
 - [Hur mycket vill du tjäna 2027? Bli säljare i Bromma!](https://haszno.com/hu/allasok/kulso/542526) – Stockholm · **73**
 - [Gör 2027 till året som förändrar allt - Bli vår nästa säljare!](https://haszno.com/hu/allasok/kulso/542511) – Solna · **75**
 - [Vad skulle du göra med 44 000 kr i månaden? - Bli vår nästa säljare!](https://haszno.com/hu/allasok/kulso/542109) – Stockholm · **75**
-- [Börja 2027 som säljare – ditt framtida jag kommer tacka dig!](https://haszno.com/hu/allasok/kulso/541168) – Halmstad · **77**
+- [Börja 2027 som säljare – ditt framtida jag kommer tacka dig!](https://haszno.com/hu/allasok/kulso/541168) – Halmstad · **75**
 
 ## Securitas AB (8)
 
@@ -5141,7 +5141,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **69**/100
 
-- [Museivärd deltid 20% till Järnvägsmuseet, Gävle](https://haszno.com/hu/allasok/kulso/670561) – Gävle · **69** · 🆕
+- [Museivärd deltid 20% till Järnvägsmuseet, Gävle](https://haszno.com/hu/allasok/kulso/670561) – Gävle · **69**
 
 ## Statens Servicecenter (1)
 
@@ -5458,7 +5458,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **71**/100
 
-- [Enhetschef till enheten för prevention och trygghet](https://haszno.com/hu/allasok/kulso/670562) – Stockholm · **74** · 🆕
+- [Enhetschef till enheten för prevention och trygghet](https://haszno.com/hu/allasok/kulso/670562) – Stockholm · **74**
 - [Undersköterska till Tussmötegården vård-och omsorgsboende](https://haszno.com/hu/allasok/kulso/640531) – Stockholm · **74**
 - [Familjerättssekreterare till Norra innerstaden](https://haszno.com/hu/allasok/kulso/639109) – Stockholm · **74**
 - [Gör skillnad – bli fritidsledare i Bromma!](https://haszno.com/hu/allasok/kulso/638962) – Stockholm · **74**
@@ -5535,7 +5535,7 @@ Haszno Score: **71**/100
 - [Enhetschef Trygghet, säkerhet- och civilsamhällessamverkan](https://haszno.com/hu/allasok/kulso/541724) – Stockholm · **67**
 - [Är du en erfaren bygglovschef - var med och forma det framtida Stockholm!](https://haszno.com/hu/allasok/kulso/541236) – Stockholm · **67**
 - [Informationssäkerhetssamordnare till stadsbyggnadskontoret](https://haszno.com/hu/allasok/kulso/541226) – Stockholm · **67**
-- [Administratör till utbildningsförvaltningen](https://haszno.com/hu/allasok/kulso/541165) – Stockholm · **69**
+- [Administratör till utbildningsförvaltningen](https://haszno.com/hu/allasok/kulso/541165) – Stockholm · **67**
 - [Familjehemsinspektör Jour- och familjehem Stockholms stad, vikariat](https://haszno.com/hu/allasok/kulso/541118) – Stockholm · **69**
 - [Familjehemsinspektör Jour- och familjehem Stockholms stad](https://haszno.com/hu/allasok/kulso/541117) – Stockholm · **69**
 - [Koordinator med fokus på sociala medier, vikariat](https://haszno.com/hu/allasok/kulso/541106) – Stockholm · **69**
@@ -5675,7 +5675,7 @@ Haszno Score: **71**/100
 - [Besiktningsman Bana](https://haszno.com/hu/allasok/kulso/583892) – Hultsfred · **69**
 - [Projektingenjör](https://haszno.com/hu/allasok/kulso/583769) – Västervik · **69**
 
-## StudentConsulting Sweden AB (publ) (92)
+## StudentConsulting Sweden AB (publ) (91)
 
 Haszno Score: **80**/100
 
@@ -5726,7 +5726,6 @@ Haszno Score: **80**/100
 - [Senior verksamhetsarkitekt till Södertälje!](https://haszno.com/hu/allasok/kulso/610436) – Södertälje · **82**
 - [Senior objektledare inom verksamhetsstöd!](https://haszno.com/hu/allasok/kulso/610431) – Södertälje · **82**
 - [Kärlbilschaufför till SSAM i Älmhult!](https://haszno.com/hu/allasok/kulso/610422) – Älmhult · **82**
-- [Timvikarier till förskolor i Huddinge sökes!](https://haszno.com/hu/allasok/kulso/610409) – Huddinge · **82**
 - [Jobba extra som vikarie på förskolor i Luleå kommun](https://haszno.com/hu/allasok/kulso/607877) – Luleå · **82**
 - [Vi söker vikarier på heltid till grundskolor i Luleå kommun](https://haszno.com/hu/allasok/kulso/607875) – Luleå · **82**
 - [Jobba extra som vikarie på grundskolor i Luleå kommun](https://haszno.com/hu/allasok/kulso/607873) – Luleå · **82**

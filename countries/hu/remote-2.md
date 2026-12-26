@@ -1,111 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,693 open jobs · 1,310 companies · Haszno Score 74/100 · 🆕 53 new in 24 h
+3,664 open jobs · 1,309 companies · Haszno Score 74/100 · 🆕 52 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## SteinCares (1)
-
-Haszno Score: **68**/100
-
-- [BD Manager - LATAM](https://haszno.com/hu/allasok/kulso/335448) – remote · **68**
-
-## Stibo Systems (1)
-
-Haszno Score: **66**/100
-
-- [Senior Specialist, Digital Copywriter](https://haszno.com/hu/allasok/kulso/466898) – remote · **66**
-
-## Stillfront (1)
-
-Haszno Score: **67**/100
-
-- [QA Automation Engineer, Mobile Games - Freelance](https://haszno.com/hu/allasok/kulso/106114) – remote · **67**
-
-## Stoïk (1)
-
-Haszno Score: **70**/100
-
-- [CERT Incident Responder - Remote (Europe)](https://haszno.com/hu/allasok/kulso/290008) – remote · **70**
-
-## Storyblok (3)
-
-Haszno Score: **78**/100
-
-- [Talent Management Manager - USA, Europe (m/w/d)](https://haszno.com/hu/allasok/kulso/406639) – remote · **79**
-- [Senior QA Engineer - Europe (m/w/d)](https://haszno.com/hu/allasok/kulso/159622) – remote · **78**
-- [Senior Legal Counsel (EMEA)](https://haszno.com/hu/allasok/kulso/10554) – remote · **78**
-
-## Strada (5)
-
-Haszno Score: **79**/100
-
-- [Workday Director - EMEA Professional Services Leader](https://haszno.com/hu/allasok/kulso/484454) – remote · **79**
-- [SAP Payroll Implementation Manager - DACH](https://haszno.com/hu/allasok/kulso/416144) – remote · **81**
-- [Workday Presales Solution Architect, EMEA, Work from Home](https://haszno.com/hu/allasok/kulso/368705) – remote · **76**
-- [Benefits Administration Delivery Analyst German Speaker](https://haszno.com/hu/allasok/kulso/243454) – remote · **80**
-- [Client HR Tech Lead](https://haszno.com/hu/allasok/kulso/243387) – remote · **80**
-
-## Strike (1)
-
-Haszno Score: **66**/100
-
-- [Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/510752) – remote · **66**
-
-## Stripe (1)
-
-Haszno Score: **72**/100
-
-- [Staff Product Manager, Mobile](https://haszno.com/hu/allasok/kulso/388689) – remote · **72**
-
-## Summa Linguae Technologies (2)
-
-Haszno Score: **73**/100
-
-- [Software Engineer - Fullstack](https://haszno.com/hu/allasok/kulso/256416) – remote · **73**
-- [Quality Lead – Multilingual Data](https://haszno.com/hu/allasok/kulso/256383) – remote · **73**
-
-## Sumsub (1)
-
-Haszno Score: **74**/100
-
-- [Solutions Engineer (EMEA)](https://haszno.com/hu/allasok/kulso/49333) – remote · **74**
-
-## Supabase (2)
-
-Haszno Score: **80**/100
-
-- [Talent Operations Coordinator](https://haszno.com/hu/allasok/kulso/569862) – Remote, EMEA · **88**
-- [Support Engineer (EMEA - Weekends)](https://haszno.com/hu/allasok/kulso/388705) – remote · **72**
-
-## Super Dispatch (2)
-
-Haszno Score: **78**/100
-
-- [Product Manager](https://haszno.com/hu/allasok/kulso/536624) – remote · **78**
-- [Product Manager](https://haszno.com/hu/allasok/kulso/535035) – Europe · remote · **78**
-
-## Superside (1)
-
-Haszno Score: **74**/100
-
-- [AI Creative Technologist](https://haszno.com/hu/allasok/kulso/1986) – remote · **74**
-
-## Supersub (1)
-
-Haszno Score: **72**/100
-
-- [Data Scientist - Remote](https://haszno.com/hu/allasok/kulso/276465) – remote · **72**
-
-## SupportYourApp (1)
-
-Haszno Score: **71**/100
-
-- [(fluent Ukrainian) DevOps Engineer (EU, remote)](https://haszno.com/hu/allasok/kulso/385545) – remote · **71**
 
 ## Surfe (2)
 
@@ -469,12 +370,12 @@ Haszno Score: **69**/100
 
 ## Tether Operations Limited (8)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [AI Researcher (100% remote - Worldwide)](https://haszno.com/hu/allasok/kulso/535059) – remote · **91**
 - [AI Filmmaker (100% Remote Worldwide)](https://haszno.com/hu/allasok/kulso/425796) – remote · **89**
 - [Regulatory Affairs and Licensing- Francophone Africa Lead](https://haszno.com/hu/allasok/kulso/334856) – remote · **86**
-- [Senior Devops Engineer (100% Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/161826) – remote · **86**
+- [Senior Devops Engineer (100% Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/161826) – remote · **82**
 - [Head of Regulatory Affairs-Europe ( Digital Assets &amp; Fintech exposure)](https://haszno.com/hu/allasok/kulso/2678) – remote · **82**
 - [Technical Content Creator - Pear/ Bare/ P2P (Remote / Europe)](https://haszno.com/hu/allasok/kulso/2447) – remote · **82**
 - [AI Research Engineer (Agentic Reinforcement Learning) - 100% Remote Worldwide](https://haszno.com/hu/allasok/kulso/2240) – remote · **82**
@@ -1820,9 +1721,9 @@ Haszno Score: **73**/100
 
 ## ZBD (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Director of Business Development, Global Payouts](https://haszno.com/hu/allasok/kulso/510737) – remote · **71**
+- [Director of Business Development, Global Payouts](https://haszno.com/hu/allasok/kulso/510737) – remote · **73**
 
 ## Zencoder (1)
 

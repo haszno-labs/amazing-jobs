@@ -133,9 +133,9 @@ Haszno Score: **68**/100
 
 ## Lloyds Ventures (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/593775) – United Arab Emirates · **60**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/593775) – United Arab Emirates · **58**
 
 ## myAlfred (1)
 

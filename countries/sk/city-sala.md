@@ -24,10 +24,10 @@ Haszno Score: **75**/100
 
 ## Aureola s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Krupiér-krupiérka na živú hru v kasíne](https://haszno.com/hu/allasok/kulso/592661) – Šaľa · **79**
-- [Obsluha baru a výherných prístrojov](https://haszno.com/hu/allasok/kulso/592659) – Šaľa · **79**
+- [Krupiér-krupiérka na živú hru v kasíne](https://haszno.com/hu/allasok/kulso/592661) – Šaľa · **75**
+- [Obsluha baru a výherných prístrojov](https://haszno.com/hu/allasok/kulso/592659) – Šaľa · **75**
 
 ## Avonova Hälsa AB (1)
 
@@ -49,12 +49,12 @@ Haszno Score: **68**/100
 
 ## Člen koncernu AGROFERT (4)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Výskumný pracovník / výskumná pracovníčka v oblasti organickej chémie/technológie alebo anorganickej chémie/technológie](https://haszno.com/hu/allasok/kulso/592400) – Šaľa · **71**
 - [Laborant / laborantka](https://haszno.com/hu/allasok/kulso/587116) – Šaľa · **71**
-- [Pridajte sa k nášmu tímu ako všeobecný lekár/lekárka s výhodou podnikového nájomného bytu, Centrum zdravotnej starostlivosti pri Duslo, a.s.](https://haszno.com/hu/allasok/kulso/582006) – Šaľa · **71**
-- [Hľadá sa SAP konzultant / konzultantka Duslo, a.s.](https://haszno.com/hu/allasok/kulso/581979) – DUSLO, Šaľa, Močenok · **71**
+- [Pridajte sa k nášmu tímu ako všeobecný lekár/lekárka s výhodou podnikového nájomného bytu, Centrum zdravotnej starostlivosti pri Duslo, a.s.](https://haszno.com/hu/allasok/kulso/582006) – Šaľa · **67**
+- [Hľadá sa SAP konzultant / konzultantka Duslo, a.s.](https://haszno.com/hu/allasok/kulso/581979) – DUSLO, Šaľa, Močenok · **67**
 
 ## ENVI-GEOS Nitra, s.r.o. (1)
 
@@ -143,9 +143,9 @@ Haszno Score: **68**/100
 
 ## VIVA TAXI s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Vodič/ka taxislužby v Šali](https://haszno.com/hu/allasok/kulso/575054) – Jesenského 680, Šaľa · **77**
+- [Vodič/ka taxislužby v Šali](https://haszno.com/hu/allasok/kulso/575054) – Jesenského 680, Šaľa · **74**
 
 ## Západoslovenská energetika, a.s. (1)
 

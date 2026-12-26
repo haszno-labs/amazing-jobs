@@ -1,12 +1,8 @@
 # Poprad · Slovakia – Szlovákia
 
-99 open jobs · 71 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+99 open jobs · 71 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Farmaceut/Farmaceutka (M/Ž) - Poprad](https://haszno.com/hu/allasok/kulso/670540) – BENU / PHOENIX – Poprad · **76** · 🆕
 
 ## AmiNet s.r.o. (1)
 
@@ -37,7 +33,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **76**/100
 
-- [Farmaceut/Farmaceutka (M/Ž) - Poprad](https://haszno.com/hu/allasok/kulso/670540) – Poprad · **76** · 🆕
+- [Farmaceut/Farmaceutka (M/Ž) - Poprad](https://haszno.com/hu/allasok/kulso/670540) – Poprad · **76**
 
 ## BILLA s.r.o. (3)
 

@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-381 open jobs · 225 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+380 open jobs · 224 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -140,12 +140,6 @@ Haszno Score: **86**/100
 - [Backend QA Engineer](https://haszno.com/hu/allasok/kulso/253249) – Budapest · **91**
 - [Sportsbook - Frontend Engineering Team Lead](https://haszno.com/hu/allasok/kulso/44025) – Budapest · **77**
 
-## Bio-Rad Laboratories, Inc. (1)
-
-Haszno Score: **68**/100
-
-- [Data Analyst - Post Market Surveillance](https://haszno.com/hu/allasok/kulso/462756) – Hungary · **68**
-
 ## Bitmist Consulting Kft. (2)
 
 Haszno Score: **69**/100
@@ -248,9 +242,9 @@ Haszno Score: **70**/100
 
 ## Camunda (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Budapest Metropolitan Area · remote · **69**
+- [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Budapest Metropolitan Area · remote · **67**
 
 ## Canonical (1)
 
@@ -908,12 +902,12 @@ Haszno Score: **80**/100
 
 ## Mind-Diák Iskolaszövetkezet (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Data Analytics Intern](https://haszno.com/hu/allasok/kulso/564010) – Budapest XIII. · **79**
 - [IT Service Desk Intern - diákmunka](https://haszno.com/hu/allasok/kulso/459046) – Hungary · **70**
-- [Data Analytics Intern](https://haszno.com/hu/allasok/kulso/405087) – Budapest XIII. kerület · **88**
-- [Adatelemző gyakornok](https://haszno.com/hu/allasok/kulso/405083) – Budapest VIII. kerület · **88**
+- [Data Analytics Intern](https://haszno.com/hu/allasok/kulso/405087) – Budapest XIII. kerület · **85**
+- [Adatelemző gyakornok](https://haszno.com/hu/allasok/kulso/405083) – Budapest VIII. kerület · **85**
 
 ## Mito (1)
 
@@ -941,9 +935,9 @@ Haszno Score: **85**/100
 
 ## Morgan Stanley (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/523513) – Hungary · **65**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/523513) – Hungary · **63**
 
 ## Mortoff Informatikai Tanacsado és Szolgáltató Kft. (3)
 
@@ -1502,9 +1496,9 @@ Haszno Score: **82**/100
 
 ## x1F (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Solution Architect Microsoft (m/w/d) – German speaking](https://haszno.com/hu/allasok/kulso/567056) – Budapest · remote · **72**
+- [Solution Architect Microsoft (m/w/d) – German speaking](https://haszno.com/hu/allasok/kulso/567056) – Budapest · remote · **70**
 
 ## Yettel Hungary (2)
 

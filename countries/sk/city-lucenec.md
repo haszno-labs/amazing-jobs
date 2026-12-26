@@ -1,6 +1,6 @@
 # Lučenec · Slovakia – Szlovákia
 
-29 open jobs · 27 companies · Haszno Score 71/100
+29 open jobs · 27 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -110,9 +110,9 @@ Haszno Score: **69**/100
 
 ## OMEGA Lekáreň (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Farmaceut/ka LC, 1.750 € (po-pia 8 hod zmeny)](https://haszno.com/hu/allasok/kulso/588277) – Lučenec · **71**
+- [Farmaceut/ka LC, 1.750 € (po-pia 8 hod zmeny)](https://haszno.com/hu/allasok/kulso/588277) – Lučenec · **67**
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
 
@@ -134,9 +134,9 @@ Haszno Score: **82**/100
 
 ## REALTHERM Slovakia s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Špecialista zákazníckeho servisu a back office](https://haszno.com/hu/allasok/kulso/592707) – Vajanského 863, Lučenec · **74**
+- [Špecialista zákazníckeho servisu a back office](https://haszno.com/hu/allasok/kulso/592707) – Vajanského 863, Lučenec · **70**
 
 ## Stredná zdravotnícka škola Lučenec (1)
 
@@ -158,9 +158,9 @@ Haszno Score: **76**/100
 
 ## Veolia Energia Slovensko, a. s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Údržbár(ka) – strojní(č)k(a)](https://haszno.com/hu/allasok/kulso/574856) – Lučenec · **71**
+- [Údržbár(ka) – strojní(č)k(a)](https://haszno.com/hu/allasok/kulso/574856) – Lučenec · **67**
 
 ## VIOLKA n. o. (1)
 

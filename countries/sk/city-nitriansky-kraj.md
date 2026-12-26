@@ -193,9 +193,9 @@ Haszno Score: **67**/100
 
 ## Galleko SK s. r. o. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Regionálny manažér a špecialista na biostimuláciu](https://haszno.com/hu/allasok/kulso/544611) – Banskobystrický kraj, Nitriansky kraj · **61**
+- [Regionálny manažér a špecialista na biostimuláciu](https://haszno.com/hu/allasok/kulso/544611) – Banskobystrický kraj, Nitriansky kraj · **59**
 
 ## Geis SK s.r.o. (1)
 
@@ -321,9 +321,9 @@ Haszno Score: **80**/100
 
 ## LIVONEC SK, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Bezpečnostný technik, technik PO](https://haszno.com/hu/allasok/kulso/581940) – Nitriansky kraj · **72**
+- [Bezpečnostný technik, technik PO](https://haszno.com/hu/allasok/kulso/581940) – Nitriansky kraj · **68**
 
 ## Lugera &amp; Maklér spol.s r.o. (18)
 

@@ -1,12 +1,11 @@
 # AI – MI · Hungary – Magyarország
 
-48 open jobs · 35 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+47 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/680013) – Esko – Belgium, Czechia, Hungary, Poland, Romania, United Kingdom · **77** · 🆕
 - [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – SAP – Budapest · **76** · 🆕
 
 ## Axelera AI (1)
@@ -78,11 +77,10 @@ Haszno Score: **65**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/467398) – Hungary · **65**
 
-## Esko (2)
+## Esko (1)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/680013) – Belgium, Czechia, Hungary, Poland, Romania, United Kingdom · **77** · 🆕
 - [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/660401) – Budapest · remote · **80**
 
 ## EWOR (1)
@@ -138,10 +136,10 @@ Haszno Score: **75**/100
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/559954) – Budapest II. · **75**
-- [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/405085) – Budapest II. kerület · **88**
+- [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/405085) – Budapest II. kerület · **85**
 
 ## OPSWAT (2)
 

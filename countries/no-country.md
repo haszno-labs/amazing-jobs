@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-3,432 open jobs · 1,819 companies · Haszno Score 71/100 · 🆕 83 new in 24 h
+3,434 open jobs · 1,820 companies · Haszno Score 71/100 · 🆕 83 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3255,13 +3255,13 @@ Haszno Score: **78**/100
 - [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/618215) – Nashville, TN · **80**
 - [Senior OpenAI Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/618214) – Atlanta, GA · **78**
 - [Cyber Data Privacy Analyst](https://haszno.com/hu/allasok/kulso/618213) – Las Vegas, NV · **78**
-- [Lead Applied AI Engineer II - PxE ServiceNow](https://haszno.com/hu/allasok/kulso/592319) – Hermitage, TN · **73**
-- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588159) – Atlanta, GA · **73**
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/588155) – Tulsa, OK · **73**
+- [Lead Applied AI Engineer II - PxE ServiceNow](https://haszno.com/hu/allasok/kulso/592319) – Hermitage, TN · **71**
+- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588159) – Atlanta, GA · **71**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/588155) – Tulsa, OK · **71**
 - [Consultant(e) Expérimenté(e) en Technologie – Développement de solutions SaaS](https://haszno.com/hu/allasok/kulso/576626) – Tunis, Tunisia · **69**
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/576621) – Tallahassee, FL · **73**
-- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/576619) – Denver, CO · **73**
-- [Senior Generative AI Engineer III - Federal Health &amp; State &amp; Local](https://haszno.com/hu/allasok/kulso/567317) – Nashville, TN · **73**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/576621) – Tallahassee, FL · **71**
+- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/576619) – Denver, CO · **71**
+- [Senior Generative AI Engineer III - Federal Health &amp; State &amp; Local](https://haszno.com/hu/allasok/kulso/567317) – Nashville, TN · **71**
 
 ## DEPT® (1)
 
@@ -3751,9 +3751,9 @@ Haszno Score: **63**/100
 
 ## Energy Transfer (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Principal AI Developer](https://haszno.com/hu/allasok/kulso/579183) – Houston, TX · **70**
+- [Principal AI Developer](https://haszno.com/hu/allasok/kulso/579183) – Houston, TX · **68**
 
 ## Energyexemplarllc (2)
 
@@ -3782,9 +3782,9 @@ Haszno Score: **75**/100
 
 ## eNGINE (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Forward Deployed Engineer AI &amp; Agentic Systems](https://haszno.com/hu/allasok/kulso/592321) – Greater Pittsburgh Region · **73**
+- [Forward Deployed Engineer AI &amp; Agentic Systems](https://haszno.com/hu/allasok/kulso/592321) – Greater Pittsburgh Region · **71**
 
 ## Engineered Intelligence Inc. (1)
 
@@ -3974,7 +3974,7 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/605759) – Minneapolis, MN · **80**
-- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/555812) – Washington, DC · **77**
+- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/555812) – Washington, DC · **75**
 - [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/537779) · **69**
 
 ## Evolent (2)
@@ -4553,9 +4553,9 @@ Haszno Score: **68**/100
 
 ## General Motors (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Principal Engineer, AI Acceleration](https://haszno.com/hu/allasok/kulso/593774) – Warren, MI · remote · **68**
+- [Principal Engineer, AI Acceleration](https://haszno.com/hu/allasok/kulso/593774) – Warren, MI · remote · **66**
 
 ## Genpact (1)
 
@@ -5791,9 +5791,9 @@ Haszno Score: **65**/100
 
 ## JPMorganChase (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Lead Machine Learning Engineer - Generative AI and Agent Platforms](https://haszno.com/hu/allasok/kulso/605754) – Jersey City, NJ · **75**
+- [Lead Machine Learning Engineer - Generative AI and Agent Platforms](https://haszno.com/hu/allasok/kulso/605754) – Jersey City, NJ · **73**
 
 ## JR Metal Works (2)
 
@@ -6141,10 +6141,11 @@ Haszno Score: **75**/100
 
 - [Customer Advocacy Manager](https://haszno.com/hu/allasok/kulso/517223) – United States · **75**
 
-## Koniag Government Services (3)
+## Koniag Government Services (4)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
+- [Generative AI and Robotic Process Automation Developer (SECRET) (REMOTE)](https://haszno.com/hu/allasok/kulso/683006) – Washington, DC · remote · **82**
 - [Data Management Specialist](https://haszno.com/hu/allasok/kulso/500753) – United States · **70**
 - [Senior MuleSoft API Engineer](https://haszno.com/hu/allasok/kulso/492439) – United States · **70**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/492364) – United States · **70**
@@ -9799,9 +9800,3 @@ Haszno Score: **63**/100
 Haszno Score: **68**/100
 
 - [MSP Sales Specialist](https://haszno.com/hu/allasok/kulso/573390) – Canada, United States · **68**
-
-## Section (1)
-
-Haszno Score: **63**/100
-
-- [Strategic Accounts Sales Lead](https://haszno.com/hu/allasok/kulso/509276) – United States · **63**

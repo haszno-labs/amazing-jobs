@@ -36,9 +36,9 @@ Haszno Score: **80**/100
 
 ## Advokátska kancelária PROFICIO, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Právny asistent](https://haszno.com/hu/allasok/kulso/592605) – Pribinova 25, Bratislava · **72**
+- [Právny asistent](https://haszno.com/hu/allasok/kulso/592605) – Pribinova 25, Bratislava · **68**
 
 ## AGHT s.r.o. (1)
 
@@ -60,9 +60,9 @@ Haszno Score: **72**/100
 
 ## Aktivity Liptov, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Víkendová brigáda – predajca bytových dekorácií a kvetov v obchodíku Joy Decor](https://haszno.com/hu/allasok/kulso/574688) – Liptovský Mikuláš · **77**
+- [Víkendová brigáda – predajca bytových dekorácií a kvetov v obchodíku Joy Decor](https://haszno.com/hu/allasok/kulso/574688) – Liptovský Mikuláš · **74**
 
 ## ALFINANCE s.r.o. (1)
 
@@ -97,9 +97,9 @@ Haszno Score: **71**/100
 
 ## ARVAL SLOVAKIA, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Brigádnik na oddelenie Vehicles&amp;Logistic](https://haszno.com/hu/allasok/kulso/592445) – Pribinova 19, Bratislava · **74**
+- [Brigádnik na oddelenie Vehicles&amp;Logistic](https://haszno.com/hu/allasok/kulso/592445) – Pribinova 19, Bratislava · **70**
 
 ## Arvin &amp; Benet, s. r. o. (1)
 
@@ -129,9 +129,9 @@ Haszno Score: **68**/100
 
 ## AUMOVIO Slovakia s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [IT Trainee](https://haszno.com/hu/allasok/kulso/585324) – Zvolen · **71**
+- [IT Trainee](https://haszno.com/hu/allasok/kulso/585324) – Zvolen · **67**
 
 ## Autocentrum AAA Auto a. s. (1)
 
@@ -187,7 +187,7 @@ Haszno Score: **75**/100
 - [Brigádnik (ž/m) - Bratislava, Bachova ul. - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/594517) – Bratislava · **73**
 - [Brigádnik (ž/m) - Bratislava, Mýtna ul. - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/594515) – Bratislava · **73**
 - [Brigádnik (ž/m) - Bratislava, Námestie SNP - vhodné pre študenta](https://haszno.com/hu/allasok/kulso/594513) – Bratislava · **73**
-- [Brigádnik (ž/m) - Žilina, Vlčince - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/592723) – Žilina · **77**
+- [Brigádnik (ž/m) - Žilina, Vlčince - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/592723) – Žilina · **73**
 - [Brigádnik (ž/m) - Galanta - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/590244) – Galanta · **82**
 - [Brigádnik (ž/m) - Žilina, Mirage - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/585575) – Žilina · **77**
 - [Brigádnik (ž/m)- Trenčín, Vinohrady - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/585530) – Trenčín · **77**
@@ -360,10 +360,10 @@ Haszno Score: **69**/100
 
 ## DIECÉZNA CHARITA NITRA (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Charitatívno-sociálny pracovník / charitatívno-sociálna pracovníčka](https://haszno.com/hu/allasok/kulso/544605) – Štúrova 57, Nitra · **72**
-- [technický pracovník - správca budovy](https://haszno.com/hu/allasok/kulso/544604) – Štúrova 57, Nitra · **74**
+- [Charitatívno-sociálny pracovník / charitatívno-sociálna pracovníčka](https://haszno.com/hu/allasok/kulso/544605) – Štúrova 57, Nitra · **70**
+- [technický pracovník - správca budovy](https://haszno.com/hu/allasok/kulso/544604) – Štúrova 57, Nitra · **72**
 
 ## DOBRÝ ANJEL – nezisková organizácia (1)
 
@@ -380,9 +380,9 @@ Haszno Score: **63**/100
 
 ## DS Machines s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Vedúci servisný technik / technička – pravá ruka prevádzkového riaditeľa](https://haszno.com/hu/allasok/kulso/575030) – Banská Bystrica · **67**
+- [Vedúci servisný technik / technička – pravá ruka prevádzkového riaditeľa](https://haszno.com/hu/allasok/kulso/575030) – Banská Bystrica · **64**
 
 ## DT LEGAL, s.r.o. (1)
 
@@ -669,9 +669,9 @@ Haszno Score: **66**/100
 
 ## KONE Business Services (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Automation &amp; AI Solutions Intern (Student agreement) KONE Business Services F/M](https://haszno.com/hu/allasok/kulso/566439) – Tomášikova, Bratislava · **73**
+- [Automation &amp; AI Solutions Intern (Student agreement) KONE Business Services F/M](https://haszno.com/hu/allasok/kulso/566439) – Tomášikova, Bratislava · **69**
 
 ## KOVOBEL, a.s. (1)
 
@@ -787,12 +787,12 @@ Haszno Score: **69**/100
 
 ## McDonald's (4)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
 - [Brigáda pre študentov v McDonald's D1 Triblavina od 6,75 €/hod.](https://haszno.com/hu/allasok/kulso/555593) – Bratislava · **55**
 - [Brigáda pre študentov/študentky v McDonald's Galanta](https://haszno.com/hu/allasok/kulso/555190) – Galanta · **59**
-- [Brigáda v McDonald´s diaľničnú prevádzku Nová Polhora/ priemerná mzda 577€](https://haszno.com/hu/allasok/kulso/554934) – Nová Polhora · **62**
-- [Brigáda pre študentov v McDonald's D1 TRIBLAVINA od 6,75 €/hod.](https://haszno.com/hu/allasok/kulso/554932) – Bratislava · **62**
+- [Brigáda v McDonald´s diaľničnú prevádzku Nová Polhora/ priemerná mzda 577€](https://haszno.com/hu/allasok/kulso/554934) – Nová Polhora · **59**
+- [Brigáda pre študentov v McDonald's D1 TRIBLAVINA od 6,75 €/hod.](https://haszno.com/hu/allasok/kulso/554932) – Bratislava · **59**
 
 ## Mediunia s.r.o. (1)
 
@@ -828,9 +828,9 @@ Haszno Score: **66**/100
 
 ## Mia Dresses, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Brigáda - asistentka/asistent predaja v Mia Dresses](https://haszno.com/hu/allasok/kulso/592750) – Hlavná 18, Košice · **64**
+- [Brigáda - asistentka/asistent predaja v Mia Dresses](https://haszno.com/hu/allasok/kulso/592750) – Hlavná 18, Košice · **60**
 
 ## MICHELL, s.r.o. (4)
 
@@ -874,9 +874,9 @@ Haszno Score: **79**/100
 
 ## Mueller Drogérie Slovensko s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Müller Avion Shopping park - Pracovník zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/575032) – AVION Shopping Park, Ivanská cesta, Bratislava · **72**
+- [Müller Avion Shopping park - Pracovník zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/575032) – AVION Shopping Park, Ivanská cesta, Bratislava · **69**
 
 ## NAY a.s. (2)
 
@@ -925,9 +925,9 @@ Haszno Score: **68**/100
 
 ## OPmobility (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Brigáda v HR tíme pre študenta VŠ](https://haszno.com/hu/allasok/kulso/594265) – Priemyselná 1, Hlohovec-Šulekovo · **71**
+- [Brigáda v HR tíme pre študenta VŠ](https://haszno.com/hu/allasok/kulso/594265) – Priemyselná 1, Hlohovec-Šulekovo · **67**
 - [Študent - brigádnik pre oddelenie neustáleho zlepšovania](https://haszno.com/hu/allasok/kulso/556344) – Priemyselná 1, Hlohovec-Šulekovo · **74**
 
 ## Orange Slovensko, a.s. (2)

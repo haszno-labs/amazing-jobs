@@ -1,6 +1,6 @@
 # Malacky · Slovakia – Szlovákia
 
-66 open jobs · 41 companies · Haszno Score 72/100
+66 open jobs · 41 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -182,10 +182,10 @@ Haszno Score: **77**/100
 
 ## NAFTA Production s. r. o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [Inžinier investičnej činnosti](https://haszno.com/hu/allasok/kulso/594946) – Malacky · **65**
-- [Inžinier pre podporu a inovácie (m/ž)](https://haszno.com/hu/allasok/kulso/592737) – Malacky · **69**
+- [Inžinier pre podporu a inovácie (m/ž)](https://haszno.com/hu/allasok/kulso/592737) – Malacky · **65**
 
 ## NAY a.s. (1)
 

@@ -1,13 +1,12 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-182 open jobs · 127 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+182 open jobs · 127 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – DXC Technology – Banská Bystrica · **80** · 🆕
-- [Technológ / technologička biotechnologickej výroby - príležitosť pre absolventov aj seniorov](https://haszno.com/hu/allasok/kulso/674245) – AuJob s.r.o., Personálna agentúra – Banská Bystrica · **82** · 🆕
 
 ## ACCOM Slovakia s.r.o. (1)
 
@@ -52,7 +51,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **82**/100
 
-- [Technológ / technologička biotechnologickej výroby - príležitosť pre absolventov aj seniorov](https://haszno.com/hu/allasok/kulso/674245) – Banská Bystrica · **82** · 🆕
+- [Technológ / technologička biotechnologickej výroby - príležitosť pre absolventov aj seniorov](https://haszno.com/hu/allasok/kulso/674245) – Banská Bystrica · **82**
 
 ## Aura cake s. r. o. (1)
 
@@ -205,9 +204,9 @@ Haszno Score: **72**/100
 
 ## DOKA DREVO, s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
-- [MDM Specialist (m/f/d) - Focus Source-to-Pay (S2P)](https://haszno.com/hu/allasok/kulso/592788) – Banská Bystrica · **78**
+- [MDM Specialist (m/f/d) - Focus Source-to-Pay (S2P)](https://haszno.com/hu/allasok/kulso/592788) – Banská Bystrica · **74**
 
 ## DOS-TRADING spol. s r. o. (1)
 
@@ -217,9 +216,9 @@ Haszno Score: **62**/100
 
 ## DS Machines s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Vedúci servisný technik / technička – pravá ruka prevádzkového riaditeľa](https://haszno.com/hu/allasok/kulso/575030) – Banská Bystrica · **67**
+- [Vedúci servisný technik / technička – pravá ruka prevádzkového riaditeľa](https://haszno.com/hu/allasok/kulso/575030) – Banská Bystrica · **64**
 
 ## DXC Technology (3)
 
@@ -313,9 +312,9 @@ Haszno Score: **69**/100
 
 ## imagine bb s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Kuchár/Kuchárka – reštaurácia Angels, Banská Bystrica](https://haszno.com/hu/allasok/kulso/592717) – Horná 25, Banská Bystrica · **72**
+- [Kuchár/Kuchárka – reštaurácia Angels, Banská Bystrica](https://haszno.com/hu/allasok/kulso/592717) – Horná 25, Banská Bystrica · **68**
 
 ## INDEX NOSLUŠ s.r.o. (2)
 

@@ -1,6 +1,6 @@
 # Veľký Šariš · Slovakia – Szlovákia
 
-15 open jobs · 9 companies · Haszno Score 71/100
+15 open jobs · 9 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,9 +15,9 @@ Haszno Score: **72**/100
 
 ## KODA Slowakei, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Skladník](https://haszno.com/hu/allasok/kulso/592785) – Sabinovská 37, Veľký Šariš · **70**
+- [Skladník](https://haszno.com/hu/allasok/kulso/592785) – Sabinovská 37, Veľký Šariš · **66**
 
 ## Mestský úrad Veľký Šariš (1)
 

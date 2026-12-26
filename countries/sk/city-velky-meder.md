@@ -26,11 +26,11 @@ Haszno Score: **77**/100
 
 ## Edscha Velky Meder, s.r.o. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [PLC programátor/ka](https://haszno.com/hu/allasok/kulso/595066) – Veľký Meder · **73**
 - [Elektrikár/ka](https://haszno.com/hu/allasok/kulso/595064) – Veľký Meder · **71**
-- [Špecialista/ka logistiky](https://haszno.com/hu/allasok/kulso/592732) – Mostová 41, Veľký Meder · **77**
+- [Špecialista/ka logistiky](https://haszno.com/hu/allasok/kulso/592732) – Mostová 41, Veľký Meder · **73**
 - [Výrobný zmenový kontrolór / Výrobná zmenová kontrolórka](https://haszno.com/hu/allasok/kulso/576341) – Veľký Meder · **77**
 
 ## INDEX NOSLUŠ s.r.o. (1)
@@ -78,9 +78,9 @@ Haszno Score: **81**/100
 
 ## ORCHID, s.r.o. - hotel Orchidea\*\*\* (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Čašník / Čašníčka Hotela Orchidea \*\*\*](https://haszno.com/hu/allasok/kulso/592752) – Hotel Orchidea, Rozmarínová, Veľký Meder · **74**
+- [Čašník / Čašníčka Hotela Orchidea \*\*\*](https://haszno.com/hu/allasok/kulso/592752) – Hotel Orchidea, Rozmarínová, Veľký Meder · **70**
 
 ## SKADENT s.r.o. (1)
 

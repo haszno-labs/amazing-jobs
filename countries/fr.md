@@ -120,10 +120,10 @@ Haszno Score: **75**/100
 
 ## BIOCODEX (2)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **67**
-- [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **59**
+- [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **57**
 
 ## Carrier (1)
 
@@ -145,9 +145,9 @@ Haszno Score: **64**/100
 
 ## Coexya (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Développeur Java F/H](https://haszno.com/hu/allasok/kulso/545073) – France · **60**
+- [Développeur Java F/H](https://haszno.com/hu/allasok/kulso/545073) – France · **58**
 
 ## Comextrans, s.r.o. (1)
 
@@ -319,9 +319,9 @@ Haszno Score: **75**/100
 
 ## Kolecto (1)
 
-Haszno Score: **48**/100
+Haszno Score: **46**/100
 
-- [CHRO / DRH (H/F/X)](https://haszno.com/hu/allasok/kulso/545070) – France · **48**
+- [CHRO / DRH (H/F/X)](https://haszno.com/hu/allasok/kulso/545070) – France · **46**
 
 ## Kong Inc. (1)
 
@@ -524,7 +524,7 @@ Haszno Score: **80**/100
 - [Technicien polyvalent (H/F)](https://haszno.com/hu/allasok/kulso/546085) – Franta · **82**
 - [CDI CENTRAL SUPPLY CHAIN PROJECT MANAGER (F/H)](https://haszno.com/hu/allasok/kulso/546084) – Franta · **82**
 - [Chef de Marque – La Collection Privée (Marketing…](https://haszno.com/hu/allasok/kulso/546081) – Franta · **80**
-- [Lead Digital Designer – Expériences transactionnelles &amp;…](https://haszno.com/hu/allasok/kulso/544984) – Franta · **82**
+- [Lead Digital Designer – Expériences transactionnelles &amp;…](https://haszno.com/hu/allasok/kulso/544984) – Franta · **80**
 - [Stage - Assistant.e Business Analyst EMEA (F/H) - Juillet…](https://haszno.com/hu/allasok/kulso/544221) – Franta · **84**
 - [CDI - BRAND PARTNERSHIPS MANAGER (F/H/X)](https://haszno.com/hu/allasok/kulso/544220) – Franta · **82**
 - [CDI - Senior Manager Executive Talent Acquisition](https://haszno.com/hu/allasok/kulso/544019) – Franta · **84**
@@ -563,11 +563,11 @@ Haszno Score: **70**/100
 
 ## Mirakl (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Agent Builder](https://haszno.com/hu/allasok/kulso/595888) – Paris, Île-de-France, France · **69**
 - [AI Engineer, Agentic Software Development](https://haszno.com/hu/allasok/kulso/558385) – Bordeaux, Nouvelle-Aquitaine, France · **65**
-- [Agent Builder](https://haszno.com/hu/allasok/kulso/558381) – Bordeaux, Nouvelle-Aquitaine, France · **69**
+- [Agent Builder](https://haszno.com/hu/allasok/kulso/558381) – Bordeaux, Nouvelle-Aquitaine, France · **67**
 
 ## Morgan McKinley (1)
 

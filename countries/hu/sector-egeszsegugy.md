@@ -16,9 +16,9 @@
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [családsegítő](https://haszno.com/hu/allasok/kulso/575296) – Lenti · **70**
+- [családsegítő](https://haszno.com/hu/allasok/kulso/575296) – Lenti · **68**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -141,10 +141,10 @@ Haszno Score: **76**/100
 
 ## Ceva Santé Animale (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/676920) – Budapest · **75**
-- [GID Laboráns](https://haszno.com/hu/allasok/kulso/676280) – Budapest · **79**
+- [GID Laboráns](https://haszno.com/hu/allasok/kulso/676280) – Budapest · **75**
 
 ## Civil Ertek Egyesulet (1)
 
@@ -264,15 +264,15 @@ Haszno Score: **83**/100
 
 ## Fővárosi Önkormányzat Pesti Úti Idősek Otthona (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Osztályvezető ápoló / főnővér](https://haszno.com/hu/allasok/kulso/622148) – Budapest · **83**
+- [Osztályvezető ápoló / főnővér](https://haszno.com/hu/allasok/kulso/622148) – Budapest · **81**
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (2)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
-- [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **88**
+- [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **86**
 - [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **88**
 
 ## Glaxosmithkline Biologicals Kft. (1)

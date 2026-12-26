@@ -361,9 +361,9 @@ Haszno Score: **78**/100
 
 ## Egri Tankerületi Központ (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **77**
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **75**
 
 ## Enloyd Kft. (1)
 
@@ -516,10 +516,10 @@ Haszno Score: **76**/100
 
 ## Győri Tankerületi Központ (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **82**
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **82**
+- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **80**
 
 ## Haier Kereskedelmi Hutestechnika Kft. (1)
 
@@ -665,9 +665,9 @@ Haszno Score: **78**/100
 
 ## Kronospan (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Villanyszerelő/ Electrician](https://haszno.com/hu/allasok/kulso/540334) – Mohács · **78**
+- [Villanyszerelő/ Electrician](https://haszno.com/hu/allasok/kulso/540334) – Mohács · **76**
 
 ## Kuka Hungaria Kft. (3)
 
@@ -1205,9 +1205,9 @@ Haszno Score: **73**/100
 
 ## TK Elevator (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Junior Felvonószerelő (Munkaviszony melletti képzési program)](https://haszno.com/hu/allasok/kulso/567059) – Budapest · **71**
+- [Junior Felvonószerelő (Munkaviszony melletti képzési program)](https://haszno.com/hu/allasok/kulso/567059) – Budapest · **69**
 
 ## Top-Estate Kft. (2)
 

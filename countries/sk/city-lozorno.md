@@ -51,9 +51,9 @@ Haszno Score: **75**/100
 
 ## Jobteq Solutions, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Finančný manager/ka](https://haszno.com/hu/allasok/kulso/594450) – Lozorno · **72**
+- [Finančný manager/ka](https://haszno.com/hu/allasok/kulso/594450) – Lozorno · **68**
 
 ## Manuvia, a. s. (2)
 

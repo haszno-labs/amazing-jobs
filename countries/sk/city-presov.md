@@ -31,9 +31,9 @@ Haszno Score: **71**/100
 
 ## ALEXIK, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Barman , barista, čašník, čašníčka](https://haszno.com/hu/allasok/kulso/575026) – Volgogradská, Prešov · **69**
+- [Barman , barista, čašník, čašníčka](https://haszno.com/hu/allasok/kulso/575026) – Volgogradská, Prešov · **66**
 
 ## ARTS Fashion EUROPE, s.r.o. (2)
 
@@ -523,15 +523,15 @@ Haszno Score: **78**/100
 
 ## Prvá stavebná sporiteľňa a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Odborný konzultant/Odborná konzultantka Prešov](https://haszno.com/hu/allasok/kulso/588280) – Prešov · **79**
+- [Odborný konzultant/Odborná konzultantka Prešov](https://haszno.com/hu/allasok/kulso/588280) – Prešov · **75**
 
 ## QuadraPharm s.r.o., organizačná zložka (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Hľadáme farmaceuta so skúsenosťami na odbornú pozíciu v novootvorenej lekárni](https://haszno.com/hu/allasok/kulso/544612) – Mukačevská 29A, Prešov · **79**
+- [Hľadáme farmaceuta so skúsenosťami na odbornú pozíciu v novootvorenej lekárni](https://haszno.com/hu/allasok/kulso/544612) – Mukačevská 29A, Prešov · **77**
 
 ## Raiffeisen Informatik SK s.r.o. (1)
 

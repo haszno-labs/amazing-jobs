@@ -1,6 +1,6 @@
 # Voderady · Slovakia – Szlovákia
 
-23 open jobs · 12 companies · Haszno Score 73/100
+23 open jobs · 12 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,10 +12,10 @@ Haszno Score: **79**/100
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Administratívny pracovník v sklade (m/ž) - Férová odmena až 1676 EUR mesačne](https://haszno.com/hu/allasok/kulso/608888) – Voderady · **72**
-- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/594452) – Voderady · **69**
+- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/594452) – Voderady · **65**
 
 ## DRAFTCOM s.r.o. (1)
 

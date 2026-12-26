@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,012 open jobs · 2,463 companies · Haszno Score 74/100 · 🆕 105 new in 24 h
+11,005 open jobs · 2,461 companies · Haszno Score 74/100 · 🆕 94 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1127,8 +1127,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **72**/100
 
-- [Forskare inom radarområdet](https://haszno.com/hu/allasok/kulso/670566) – Linköping · **74** · 🆕
-- [Tjänsteområdesansvarig Röd IT](https://haszno.com/hu/allasok/kulso/670565) – Stockholm · **74** · 🆕
+- [Forskare inom radarområdet](https://haszno.com/hu/allasok/kulso/670566) – Linköping · **74**
+- [Tjänsteområdesansvarig Röd IT](https://haszno.com/hu/allasok/kulso/670565) – Stockholm · **74**
 - [Programmerare för modellering, simulering och värdering](https://haszno.com/hu/allasok/kulso/633175) – Linköping · **74**
 - [Forskningsingenjör för modellering, simulering och värdering](https://haszno.com/hu/allasok/kulso/633174) – Linköping · **74**
 - [Disputerad forskare för modellering, simulering och värdering](https://haszno.com/hu/allasok/kulso/633173) – Linköping · **74**
@@ -1513,7 +1513,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Leg. Fysioterapeut kommunal primärvård Uddevalla kommun](https://haszno.com/hu/allasok/kulso/670559) – Uddevalla · **74** · 🆕
+- [Leg. Fysioterapeut kommunal primärvård Uddevalla kommun](https://haszno.com/hu/allasok/kulso/670559) – Uddevalla · **74**
 - [Engagerade undersköterskor sökes till äldreomsorgen](https://haszno.com/hu/allasok/kulso/639046) – Uddevalla · **74**
 - [Medicinskt ansvarig sjuksköterska till Uddevalla och Munkedal](https://haszno.com/hu/allasok/kulso/639007) – Uddevalla · **74**
 - [Undersköterska/stödassistent till Bemanningspoolen i Uddevalla kommun](https://haszno.com/hu/allasok/kulso/638985) – Uddevalla · **74**

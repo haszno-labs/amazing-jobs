@@ -114,9 +114,9 @@ Haszno Score: **79**/100
 
 ## EKOPLAST RA s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Obhliadkár plastových okien](https://haszno.com/hu/allasok/kulso/592663) – Košický kraj · **79**
+- [Obhliadkár plastových okien](https://haszno.com/hu/allasok/kulso/592663) – Košický kraj · **75**
 
 ## ELIMER, a.s. (1)
 
@@ -377,9 +377,9 @@ Haszno Score: **77**/100
 
 ## Pharmonia s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [KAM- pre nemocnice](https://haszno.com/hu/allasok/kulso/592657) – Košický kraj · **79**
+- [KAM- pre nemocnice](https://haszno.com/hu/allasok/kulso/592657) – Košický kraj · **75**
 - [KAM- hospital predaj](https://haszno.com/hu/allasok/kulso/566002) – Košický kraj · **82**
 
 ## Pierre Baguette s.r.o (1)
@@ -502,10 +502,10 @@ Haszno Score: **69**/100
 
 ## TRANSFER \| Personálna agentúra (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Hľadáme elektroúdržbára/ku \| Mzda až 1 645 € + atraktívne benefity \| Košice](https://haszno.com/hu/allasok/kulso/594902) – Košický kraj · **67**
-- [Operátor / operátorka výroby \| Košice \| Mzda až 1 400€](https://haszno.com/hu/allasok/kulso/592751) – Košický kraj · **69**
+- [Operátor / operátorka výroby \| Košice \| Mzda až 1 400€](https://haszno.com/hu/allasok/kulso/592751) – Košický kraj · **65**
 - [Zámočnícke práce \| Nemecko \| Atraktívna odmena \| Ubytovanie zadarmo \| Spolupráca ihneď](https://haszno.com/hu/allasok/kulso/582256) – Košický kraj · **69**
 - [Inžinier procesnej kvality (m/ž) \| Kechnec \| Mzda od 1 800 €](https://haszno.com/hu/allasok/kulso/579026) – Košický kraj · **71**
 

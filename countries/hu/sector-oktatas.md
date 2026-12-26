@@ -407,9 +407,9 @@ Haszno Score: **73**/100
 
 ## Váci Tankerületi Központ (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **75**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **73**
 
 ## wppmedia (1)
 

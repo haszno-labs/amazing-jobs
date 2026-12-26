@@ -487,10 +487,10 @@ Haszno Score: **70**/100
 
 ## St Trinity Property Group (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/593773) – Davao, Davao Region, Philippines · remote · **75**
-- [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/552204) – Manila, National Capital Region, Philippines · remote · **75**
+- [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/593773) – Davao, Davao Region, Philippines · remote · **73**
+- [Senior Agentic AI Product Engineer](https://haszno.com/hu/allasok/kulso/552204) – Manila, National Capital Region, Philippines · remote · **73**
 
 ## Staff Outsource Solutions (1)
 

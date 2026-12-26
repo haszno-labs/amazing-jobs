@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-19 open jobs · 14 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+19 open jobs · 14 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,9 +58,9 @@ Haszno Score: **73**/100
 
 ## IQVIA (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Software Engineer - LLM (Large Language Models)](https://haszno.com/hu/allasok/kulso/567318) – Athens, Attiki, Greece · **75**
+- [Software Engineer - LLM (Large Language Models)](https://haszno.com/hu/allasok/kulso/567318) – Athens, Attiki, Greece · **73**
 
 ## Keyvoto (2)
 

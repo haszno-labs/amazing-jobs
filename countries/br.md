@@ -484,9 +484,9 @@ Haszno Score: **65**/100
 
 ## EY (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Pipeline - Engenheiro de IA](https://haszno.com/hu/allasok/kulso/567319) – Blumenau, Santa Catarina, Brazil · **71**
+- [Pipeline - Engenheiro de IA](https://haszno.com/hu/allasok/kulso/567319) – Blumenau, Santa Catarina, Brazil · **69**
 
 ## Fastly (1)
 
@@ -539,10 +539,10 @@ Haszno Score: **75**/100
 
 ## FullStack (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/680692) – Belo Horizonte, Minas Gerais, Brazil · remote · **76** · 🆕
-- [Forward Deployed Engineer (Python + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/592322) – Manaus, Amazonas, Brazil · remote · **71**
+- [Forward Deployed Engineer (Python + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/592322) – Manaus, Amazonas, Brazil · remote · **69**
 
 ## Genesys (2)
 
@@ -1020,9 +1020,9 @@ Haszno Score: **55**/100
 
 ## SPUN (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Gestor(a) de Tráfego](https://haszno.com/hu/allasok/kulso/533884) – Brazil · **70**
+- [Gestor(a) de Tráfego](https://haszno.com/hu/allasok/kulso/533884) – Brazil · **73**
 
 ## Starian (2)
 

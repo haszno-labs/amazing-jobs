@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-371 open jobs · 234 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+370 open jobs · 233 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -134,12 +134,6 @@ Haszno Score: **79**/100
 
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/589140) – Alsónémedi · **80**
 - [Raktáros - Gépkocsivezető (Budapest XXII.kerület)](https://haszno.com/hu/allasok/kulso/507739) – Kalocsa · **78**
-
-## Bio-Rad Laboratories, Inc. (1)
-
-Haszno Score: **68**/100
-
-- [Procurement Specialist](https://haszno.com/hu/allasok/kulso/462759) – Hungary · **68**
 
 ## Biofilter Zrt. (1)
 
@@ -982,7 +976,7 @@ Haszno Score: **75**/100
 - [Termék-összekészítés](https://haszno.com/hu/allasok/kulso/559941) – Szigetszentmiklós · **76**
 - [Logisztikai gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507734) – Hungary · **70**
 - [Éjszakai árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/507634) – Debrecen · **78**
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/405090) – Budapest IX. kerület · **86**
+- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/405090) – Budapest IX. kerület · **83**
 
 ## Mixi Log Szolgáltató Kft. (2)
 
@@ -993,9 +987,9 @@ Haszno Score: **76**/100
 
 ## Mixpakk Kft (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Rámpás](https://haszno.com/hu/allasok/kulso/523524) – Hungary · **72**
+- [Rámpás](https://haszno.com/hu/allasok/kulso/523524) – Hungary · **70**
 
 ## MOL Group (4)
 
@@ -1420,11 +1414,11 @@ Haszno Score: **85**/100
 
 ## Veolia (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Fejlesztő gyakornok (R&amp;D)](https://haszno.com/hu/allasok/kulso/583605) – Oroszlány · **95**
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/583603) – Oroszlány · **95**
-- [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/540333) – Hungary · **71**
+- [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/540333) – Hungary · **69**
 - [Raktáros (8 órás)](https://haszno.com/hu/allasok/kulso/474164) – Hungary · **69**
 
 ## Veolia \| Water Tech (1)

@@ -1,14 +1,14 @@
 # Martin · Slovakia – Szlovákia
 
-66 open jobs · 52 companies · Haszno Score 72/100
+66 open jobs · 52 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## AUTOTECHNA BARÁNEK, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Predajca/Predajkyňa náhradných dielov pre automobily a motocykle (Martin)](https://haszno.com/hu/allasok/kulso/592699) – Priehradka 18, Martin · **77**
+- [Predajca/Predajkyňa náhradných dielov pre automobily a motocykle (Martin)](https://haszno.com/hu/allasok/kulso/592699) – Priehradka 18, Martin · **73**
 
 ## AVEC trade SK, s.r.o. (1)
 
@@ -39,9 +39,9 @@ Haszno Score: **70**/100
 
 ## Café Strojár, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Čašníci/baristi](https://haszno.com/hu/allasok/kulso/544609) – Námestie Svetozára Hurbana Vajanského, Martin · **79**
+- [Čašníci/baristi](https://haszno.com/hu/allasok/kulso/544609) – Námestie Svetozára Hurbana Vajanského, Martin · **77**
 
 ## Centrum sociálnych služieb Ľadoveň (1)
 
@@ -133,9 +133,9 @@ Haszno Score: **79**/100
 
 ## Lekárne Dr.Max (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Farmaceut/ka - Martin](https://haszno.com/hu/allasok/kulso/594445) – Martin · **71**
+- [Farmaceut/ka - Martin](https://haszno.com/hu/allasok/kulso/594445) – Martin · **67**
 
 ## Lepšia Práca (1)
 
@@ -163,9 +163,9 @@ Haszno Score: **74**/100
 
 ## M-TEC, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Servisný technik / servisná technička – Zámočník/ Zámočníčka -](https://haszno.com/hu/allasok/kulso/544613) – Langsfeldova 1, Martin · **75**
+- [Servisný technik / servisná technička – Zámočník/ Zámočníčka -](https://haszno.com/hu/allasok/kulso/544613) – Langsfeldova 1, Martin · **73**
 
 ## MAN Components s.r.o. (1)
 
@@ -320,9 +320,9 @@ Haszno Score: **70**/100
 
 ## Wineservice, s. r. o (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Účtovník/ Účtovníčka](https://haszno.com/hu/allasok/kulso/575029) – Martin · **67**
+- [Účtovník/ Účtovníčka](https://haszno.com/hu/allasok/kulso/575029) – Martin · **64**
 
 ## Zberné suroviny Žilina a.s. (1)
 

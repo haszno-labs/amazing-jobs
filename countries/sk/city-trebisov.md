@@ -33,9 +33,9 @@ Haszno Score: **70**/100
 
 ## DeutschMann Internationale Spedition s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Obchodník/čka v doprave, Disponent/ka dopravy, Agent/tka dopravy](https://haszno.com/hu/allasok/kulso/594461) – Trebišov · **72**
+- [Obchodník/čka v doprave, Disponent/ka dopravy, Agent/tka dopravy](https://haszno.com/hu/allasok/kulso/594461) – Trebišov · **68**
 
 ## EKOPLAST RA s.r.o. (1)
 
@@ -45,9 +45,9 @@ Haszno Score: **75**/100
 
 ## Grafton Slovakia s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Operátor/ka výroby v elektrovýrobe - 13.plat, bonusy, zvoz zo smeru Trebišov](https://haszno.com/hu/allasok/kulso/592623) – Trebišov · **77**
+- [Operátor/ka výroby v elektrovýrobe - 13.plat, bonusy, zvoz zo smeru Trebišov](https://haszno.com/hu/allasok/kulso/592623) – Trebišov · **73**
 
 ## LEXSTAR, s.r.o. (1)
 

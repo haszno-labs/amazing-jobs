@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-323 open jobs · 50 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+321 open jobs · 50 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -155,16 +155,16 @@ Haszno Score: **77**/100
 
 ## GastroAgency s.r.o. (8)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Pokojská do hotelu v Rakousku](https://haszno.com/hu/allasok/kulso/592432) – Rakousko · **77**
-- [Pomocná síla do kuchyně v Rakousku](https://haszno.com/hu/allasok/kulso/592431) – Rakousko · **77**
-- [Číšník / servírka do Rakouska](https://haszno.com/hu/allasok/kulso/592430) – Rakousko · **77**
-- [Kuchař do Rakouska](https://haszno.com/hu/allasok/kulso/592429) – Rakousko · **77**
-- [Pokojská do hotelu v Rakousku](https://haszno.com/hu/allasok/kulso/548973) – Rakousko · **77**
-- [Pomocná síla do kuchyně v Rakousku](https://haszno.com/hu/allasok/kulso/548972) – Rakousko · **77**
-- [Číšník / servírka do Rakouska](https://haszno.com/hu/allasok/kulso/548971) – Rakousko · **77**
-- [Kuchař do Rakouska](https://haszno.com/hu/allasok/kulso/548970) – Rakousko · **77**
+- [Pokojská do hotelu v Rakousku](https://haszno.com/hu/allasok/kulso/592432) – Rakousko · **73**
+- [Pomocná síla do kuchyně v Rakousku](https://haszno.com/hu/allasok/kulso/592431) – Rakousko · **73**
+- [Číšník / servírka do Rakouska](https://haszno.com/hu/allasok/kulso/592430) – Rakousko · **73**
+- [Kuchař do Rakouska](https://haszno.com/hu/allasok/kulso/592429) – Rakousko · **73**
+- [Pokojská do hotelu v Rakousku](https://haszno.com/hu/allasok/kulso/548973) – Rakousko · **73**
+- [Pomocná síla do kuchyně v Rakousku](https://haszno.com/hu/allasok/kulso/548972) – Rakousko · **73**
+- [Číšník / servírka do Rakouska](https://haszno.com/hu/allasok/kulso/548971) – Rakousko · **73**
+- [Kuchař do Rakouska](https://haszno.com/hu/allasok/kulso/548970) – Rakousko · **73**
 
 ## Greisinger GmbH (4)
 
@@ -510,12 +510,10 @@ Haszno Score: **80**/100
 
 - [Field Application Engineer (m/w/d) - Energietechnik - Remote - Bayern &amp; Österre](https://haszno.com/hu/allasok/kulso/598489) – Austria · **80**
 
-## Trummer kadrovska agencija d.o.o. (3)
+## Trummer kadrovska agencija d.o.o. (1)
 
 Haszno Score: **59**/100
 
-- [Kamnosek (m/ž)](https://haszno.com/hu/allasok/kulso/553402) – Avstrija, Graz · **59**
-- [Delavec v kovinarski industriji (m/ž)](https://haszno.com/hu/allasok/kulso/553398) – Avstrija, Salzburg · **59**
 - [Elektrikar za hišne inštalacije m/ž](https://haszno.com/hu/allasok/kulso/548802) – Graz, Lipnica, Bad Radkersburg z okolico · **59**
 
 ## TSMG (1)

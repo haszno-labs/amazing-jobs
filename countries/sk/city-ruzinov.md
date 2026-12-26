@@ -1,12 +1,13 @@
 # Ružinov · Slovakia – Szlovákia
 
-93 open jobs · 76 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+94 open jobs · 76 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – HORNBACH BAUMARKT CS – Ružinov · **61** · 🆕
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/682991) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
 
 ## AGEL SK a.s. (2)
 
@@ -141,9 +142,9 @@ Haszno Score: **72**/100
 
 ## Decathlon SK s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Decathlon Eurovea\: Špecialista servisu športového vybavenia (Servisný Technik)](https://haszno.com/hu/allasok/kulso/545789) – Decathlon Eurovea, Pribinova, Ružinov · **74**
+- [Decathlon Eurovea\: Špecialista servisu športového vybavenia (Servisný Technik)](https://haszno.com/hu/allasok/kulso/545789) – Decathlon Eurovea, Pribinova, Ružinov · **72**
 
 ## Emerson s. r. o. (1)
 
@@ -183,11 +184,12 @@ Haszno Score: **69**/100
 - [Predavač/ka v oddelení záhrady a ZOO, Bratislava, Ružinov](https://haszno.com/hu/allasok/kulso/587799) – Galvaniho 15823/9, Ružinov · **69**
 - [Asistent/-ka oblastného riaditeľa](https://haszno.com/hu/allasok/kulso/576611) – Galvaniho 15823/9, Ružinov · **69**
 
-## HORNBACH BAUMARKT CS (1)
+## HORNBACH BAUMARKT CS (2)
 
-Haszno Score: **61**/100
+Haszno Score: **64**/100
 
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – Ružinov · **61** · 🆕
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/682991) – Ružinov · **64** · 🆕
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – Ružinov · **64** · 🆕
 
 ## JGW s.r.o. - kozmetický salón (1)
 
@@ -221,9 +223,9 @@ Haszno Score: **74**/100
 
 ## KTM CENTRAL EAST EUROPE s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Sales Manager Poland](https://haszno.com/hu/allasok/kulso/592698) – Galvaniho 15/B, Ružinov · **79**
+- [Sales Manager Poland](https://haszno.com/hu/allasok/kulso/592698) – Galvaniho 15/B, Ružinov · **75**
 - [Sales Administration Specialist](https://haszno.com/hu/allasok/kulso/582481) – Galvaniho 15/B, Ružinov · **81**
 
 ## LEGRAND Slovensko, s.r.o. (1)
@@ -277,9 +279,9 @@ Haszno Score: **75**/100
 
 ## Mueller Drogérie Slovensko s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Müller - Asistent predaja rôzne oddelenia Bratislava OC Nivy\: Drogéria, Hračky, Papiernictvo](https://haszno.com/hu/allasok/kulso/575043) – Nivy centrum, Central Bus Station, Mlynské nivy, Ružinov · **72**
+- [Müller - Asistent predaja rôzne oddelenia Bratislava OC Nivy\: Drogéria, Hračky, Papiernictvo](https://haszno.com/hu/allasok/kulso/575043) – Nivy centrum, Central Bus Station, Mlynské nivy, Ružinov · **69**
 
 ## Multi Slovakia s. r. o. (1)
 

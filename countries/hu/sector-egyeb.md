@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-136 open jobs · 84 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+135 open jobs · 83 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,9 +43,9 @@ Haszno Score: **80**/100
 
 ## Bács-Kiskun Megyei Kormányhivatal (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [osztályvezetői feladatok](https://haszno.com/hu/allasok/kulso/575295) – Kecskemét · **83**
+- [osztályvezetői feladatok](https://haszno.com/hu/allasok/kulso/575295) – Kecskemét · **81**
 
 ## Baker McKenzie (1)
 
@@ -197,10 +197,10 @@ Haszno Score: **70**/100
 
 ## DP World (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **84**
-- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **79**
+- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **77**
 
 ## DŘEVO - PALETY - VLK s. r. o. (1)
 
@@ -321,9 +321,9 @@ Haszno Score: **77**/100
 
 ## KUMA - Kunstacademie Maldegem (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – Dömös · **64**
+- [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – Dömös · **62**
 
 ## Lidl (2)
 
@@ -365,7 +365,7 @@ Haszno Score: **79**/100
 - [QA gyakornok - Termékellenőrzés](https://haszno.com/hu/allasok/kulso/559951) – Veresegyház · **76**
 - [Check-in jegykezelő koncerten - 12.31.](https://haszno.com/hu/allasok/kulso/559948) – Budapest · **78**
 - [Kutatási labor gyakornok](https://haszno.com/hu/allasok/kulso/559946) – Budapest IV. · **80**
-- [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/405082) – Budapest · **88**
+- [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/405082) – Budapest · **85**
 
 ## MOL Group (2)
 
@@ -463,9 +463,9 @@ Haszno Score: **73**/100
 
 ## Rudi Transport Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Kiskunfélegyháza CE](https://haszno.com/hu/allasok/kulso/523525) – Kiskunfélegyháza · **75**
+- [Kiskunfélegyháza CE](https://haszno.com/hu/allasok/kulso/523525) – Kiskunfélegyháza · **73**
 
 ## Schmitt + Meissner GmbH (1)
 
@@ -558,9 +558,3 @@ Haszno Score: **81**/100
 Haszno Score: **80**/100
 
 - [Procure to Pay Specialist with English (Hybrid, Budapest)](https://haszno.com/hu/allasok/kulso/644119) – Budapest · **80**
-
-## Wolt (1)
-
-Haszno Score: **56**/100
-
-- [Associate, DashOS](https://haszno.com/hu/allasok/kulso/462745) – Hungary · **56**

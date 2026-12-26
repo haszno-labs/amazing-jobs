@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-542 open jobs · 341 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+540 open jobs · 341 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -719,9 +719,9 @@ Haszno Score: **80**/100
 
 ## foodora (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Strategy &amp; Project Management Intern](https://haszno.com/hu/allasok/kulso/583505) – Budapest · **73**
+- [Strategy &amp; Project Management Intern](https://haszno.com/hu/allasok/kulso/583505) – Budapest · **71**
 
 ## Formlabs (1)
 
@@ -1001,9 +1001,9 @@ Haszno Score: **81**/100
 
 ## Johnson Controls (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Business System Leader /CI Manager](https://haszno.com/hu/allasok/kulso/567058) – Püspökladány · **73**
+- [Business System Leader /CI Manager](https://haszno.com/hu/allasok/kulso/567058) – Püspökladány · **71**
 
 ## Jozsefvarosi Gazdalkodasi Központ Zrt. (2)
 
@@ -1320,7 +1320,7 @@ Haszno Score: **79**/100
 - [Product Strategy Intern](https://haszno.com/hu/allasok/kulso/562055) – Budapest XIII. · **82**
 - [Business Support gyakornok](https://haszno.com/hu/allasok/kulso/559942) – Budapest XI. · **80**
 - [Üzemeltetési koordinátor gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/507712) – Hungary · **70**
-- [Üzleti folyamatokat támogató gyakornok](https://haszno.com/hu/allasok/kulso/405089) – Taksony · **88**
+- [Üzleti folyamatokat támogató gyakornok](https://haszno.com/hu/allasok/kulso/405089) – Taksony · **85**
 
 ## MiniCRM Zrt. (1)
 
@@ -1422,9 +1422,9 @@ Haszno Score: **78**/100
 
 ## n8n (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Head of Product Design](https://haszno.com/hu/allasok/kulso/610152) – Hungary · remote · **78**
+- [Head of Product Design](https://haszno.com/hu/allasok/kulso/610152) – Hungary · remote · **76**
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 
@@ -1534,11 +1534,11 @@ Haszno Score: **76**/100
 
 ## OTP Bank (4)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Univerzális tanácsadó - 1094 Budapest, Ferenc körút 13.](https://haszno.com/hu/allasok/kulso/640328) – Budapest · **88**
 - [Univerzális tanácsadó-Vásárosnamény](https://haszno.com/hu/allasok/kulso/619618) – Vasarosnameny · **85**
-- [Univerzális tanácsadó - Hajdúnánás](https://haszno.com/hu/allasok/kulso/575301) – Hajdúnánás · **86**
+- [Univerzális tanácsadó - Hajdúnánás](https://haszno.com/hu/allasok/kulso/575301) – Hajdúnánás · **84**
 - [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **80**
 
 ## Pannonjob Kft. (2)
@@ -1849,12 +1849,11 @@ Haszno Score: **78**/100
 
 - [Business analyst](https://haszno.com/hu/allasok/kulso/601333) – Budapest · **78**
 
-## Siemens Healthineers (2)
+## Siemens Healthineers (1)
 
-Haszno Score: **72**/100
+Haszno Score: **80**/100
 
 - [Senior Executive Associate](https://haszno.com/hu/allasok/kulso/658691) – Budapest · **80**
-- [(Senior) Product Manager (f/m/d) Treatment Delivery Systems](https://haszno.com/hu/allasok/kulso/462757) – Hungary · remote · **64**
 
 ## Smarthome Kft. (1)
 
@@ -2011,13 +2010,12 @@ Haszno Score: **69**/100
 
 - [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **69**
 
-## Thermo Fisher Scientific (3)
+## Thermo Fisher Scientific (2)
 
 Haszno Score: **65**/100
 
-- [Study Manager - FSP - EMEA](https://haszno.com/hu/allasok/kulso/567060) – Hungary · **67**
+- [Study Manager - FSP - EMEA](https://haszno.com/hu/allasok/kulso/567060) – Hungary · **65**
 - [Senior Manager, Commercial Analytics &amp; Reporting](https://haszno.com/hu/allasok/kulso/490359) – Hungary · **65**
-- [(Senior) Project Manager - Internal Medicine](https://haszno.com/hu/allasok/kulso/462754) – Hungary · **62**
 
 ## Thyssenkrupp Components Technology Hungary Kft. (3)
 
@@ -2109,9 +2107,9 @@ Haszno Score: **78**/100
 
 ## VAS MEGYEI KORMÁNYHIVATAL (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Kormányablak osztályvezető](https://haszno.com/hu/allasok/kulso/539827) – Vasvár · **80**
+- [Kormányablak osztályvezető](https://haszno.com/hu/allasok/kulso/539827) – Vasvár · **78**
 
 ## Vasi Horganyzo Kft. (1)
 

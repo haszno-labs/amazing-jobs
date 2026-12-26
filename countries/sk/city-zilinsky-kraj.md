@@ -139,9 +139,9 @@ Haszno Score: **79**/100
 
 ## Lekárne Dr.Max (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Farmaceut/ka (Lietač/ka) - Martin a okolie](https://haszno.com/hu/allasok/kulso/594453) – Žilinský kraj · **71**
+- [Farmaceut/ka (Lietač/ka) - Martin a okolie](https://haszno.com/hu/allasok/kulso/594453) – Žilinský kraj · **67**
 - [Farmaceut/ka (Lietač/ka) - Žilina](https://haszno.com/hu/allasok/kulso/582079) – Žilinský kraj · **71**
 
 ## Lugera &amp; Maklér spol.s r.o. (5)
@@ -175,9 +175,9 @@ Haszno Score: **64**/100
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Projektový manažér/Projektová manažérka (stavebníctvo)](https://haszno.com/hu/allasok/kulso/592728) – Žilinský kraj · **75**
+- [Projektový manažér/Projektová manažérka (stavebníctvo)](https://haszno.com/hu/allasok/kulso/592728) – Žilinský kraj · **71**
 
 ## Persona Grata HR s.r.o. (2)
 
@@ -201,9 +201,9 @@ Haszno Score: **58**/100
 
 ## SK Dental - Bratislava Ambulancia, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Zubný lekár/ka - SK Dental Clinic](https://haszno.com/hu/allasok/kulso/592816) – Bratislavský kraj, Žilinský kraj · **74**
+- [Zubný lekár/ka - SK Dental Clinic](https://haszno.com/hu/allasok/kulso/592816) – Bratislavský kraj, Žilinský kraj · **70**
 
 ## Slovenská autobusová doprava Žilina , akciová spoločnosť (1)
 
@@ -244,9 +244,9 @@ Haszno Score: **76**/100
 
 ## Trenkwalder, a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Inžinier / Inžinierka pre návrh batériových úložísk](https://haszno.com/hu/allasok/kulso/592722) – Žilinský kraj · **69**
+- [Inžinier / Inžinierka pre návrh batériových úložísk](https://haszno.com/hu/allasok/kulso/592722) – Žilinský kraj · **65**
 
 ## TRIGON Consulting s.r.o. (1)
 

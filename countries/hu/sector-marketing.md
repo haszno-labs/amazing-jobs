@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-191 open jobs · 119 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+187 open jobs · 116 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -194,12 +194,6 @@ Haszno Score: **58**/100
 
 - [Consumer Marketing Manager Hungary](https://haszno.com/hu/allasok/kulso/490349) – Hungary · **58**
 
-## Emerson (1)
-
-Haszno Score: **63**/100
-
-- [Salesforce Marketing Cloud Administrator](https://haszno.com/hu/allasok/kulso/462751) – Hungary · **63**
-
 ## Enloyd Kft. (1)
 
 Haszno Score: **81**/100
@@ -262,12 +256,11 @@ Haszno Score: **78**/100
 
 - [Belső kommunikációs gyakornok](https://haszno.com/hu/allasok/kulso/499356) – Budapest · **78**
 
-## GoTo (2)
+## GoTo (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
 - [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/473165) – Hungary · remote · **69**
-- [Senior UX Researcher, fixed term (6 months)](https://haszno.com/hu/allasok/kulso/462755) – Hungary · remote · **64**
 
 ## Grafton Recruitment (2)
 
@@ -311,12 +304,6 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Jozsef · **70**
-
-## Humán Centrum Kft. (1)
-
-Haszno Score: **81**/100
-
-- [Retail Marketing Asszisztens](https://haszno.com/hu/allasok/kulso/559965) – Budapest XI. · **81**
 
 ## Hungaropharma Zrt. (1)
 
@@ -369,9 +356,9 @@ Haszno Score: **75**/100
 
 ## Kraken (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **69**
+- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **67**
 
 ## Larkin Lane Films Budapest Kft. (1)
 
@@ -727,12 +714,6 @@ Haszno Score: **72**/100
 Haszno Score: **77**/100
 
 - [Présgép beállító technikus/ Line Leader - Vecsés](https://haszno.com/hu/allasok/kulso/619672) – Vecsés · **77**
-
-## Tresorit (1)
-
-Haszno Score: **63**/100
-
-- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/462752) – Hungary · remote · **63**
 
 ## Unione Hotel Management Kft. (1)
 

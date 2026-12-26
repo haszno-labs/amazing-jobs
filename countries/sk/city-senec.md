@@ -57,9 +57,9 @@ Haszno Score: **62**/100
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Asistent predaja (Senec)](https://haszno.com/hu/allasok/kulso/575036) – Senec · **80**
+- [Asistent predaja (Senec)](https://haszno.com/hu/allasok/kulso/575036) – Senec · **77**
 
 ## Detská ambulancia MEDKO s. r. o. (1)
 
@@ -158,9 +158,9 @@ Haszno Score: **72**/100
 
 ## JOHNNY SERVIS s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Vodič/ka - servisný technik/nička, pobočka Senec](https://haszno.com/hu/allasok/kulso/592635) – Senec · **77**
+- [Vodič/ka - servisný technik/nička, pobočka Senec](https://haszno.com/hu/allasok/kulso/592635) – Senec · **73**
 
 ## KLARSTEIN (Berlin Brands Group) (1)
 
@@ -322,9 +322,9 @@ Haszno Score: **66**/100
 
 ## TRANSFER \| Personálna agentúra (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Práca na retraku v Senci na jednu zmenu – 1 500 €, týždenné zálohy + doprava z okolia!](https://haszno.com/hu/allasok/kulso/592634) – Senec · **69**
+- [Práca na retraku v Senci na jednu zmenu – 1 500 €, týždenné zálohy + doprava z okolia!](https://haszno.com/hu/allasok/kulso/592634) – Senec · **65**
 
 ## TRINITY HOTELS, s.r.o. (1)
 

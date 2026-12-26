@@ -1,6 +1,6 @@
 # India
 
-266 open jobs · 184 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
+267 open jobs · 184 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -109,9 +109,9 @@ Haszno Score: **65**/100
 
 ## Archer (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [AI / ML Engineer (Large Language Models, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/594833) – Pune Division, Maharashtra, India · **71**
+- [AI / ML Engineer (Large Language Models, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/594833) – Pune Division, Maharashtra, India · **69**
 - [AI / ML Engineer (Generative AI, Prompt Engineering, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/555817) – Bengaluru, Karnataka, India · **69**
 
 ## Arista Networks (2)
@@ -143,9 +143,9 @@ Haszno Score: **70**/100
 
 ## Bayard Vacations (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Senior AI/ML Engineer](https://haszno.com/hu/allasok/kulso/582132) – Bengaluru, Karnataka, India · **64**
+- [Senior AI/ML Engineer](https://haszno.com/hu/allasok/kulso/582132) – Bengaluru, Karnataka, India · **62**
 
 ## Berlitz (1)
 
@@ -155,9 +155,9 @@ Haszno Score: **75**/100
 
 ## Bristol Myers Squibb (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/525345) – India · remote · **72**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/525345) – India · remote · **70**
 
 ## BrowserStack (3)
 
@@ -223,9 +223,9 @@ Haszno Score: **74**/100
 
 ## Codeflix Consultancy Services Pvt Ltd (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Business Development Associate](https://haszno.com/hu/allasok/kulso/524061) – India · **70**
+- [Business Development Associate](https://haszno.com/hu/allasok/kulso/524061) – India · **68**
 
 ## CodeX Lancers (1)
 
@@ -453,9 +453,9 @@ Haszno Score: **70**/100
 
 ## Galaxigo (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [AI Chatbot &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/574931) – New Delhi, Delhi, India · **68**
+- [AI Chatbot &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/574931) – New Delhi, Delhi, India · **66**
 
 ## GE HealthCare (1)
 
@@ -562,10 +562,11 @@ Haszno Score: **70**/100
 
 - [Contract - Learning Project Analyst (part-time) \| Remote, India \| Open to India-](https://haszno.com/hu/allasok/kulso/643397) – India · **70**
 
-## Infosys (2)
+## Infosys (3)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
+- [Forward Deployment Engineer (FDE) / Automation Engineer](https://haszno.com/hu/allasok/kulso/683009) – Hyderabad, Telangana, India · **76**
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/658705) – Hyderabad, Telangana, India · **72**
 - [Generative AI &amp; RAG Engineer](https://haszno.com/hu/allasok/kulso/536146) – India · **57**
 
@@ -842,9 +843,9 @@ Haszno Score: **71**/100
 
 ## Pfizer (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Manager AI/ML Engineer](https://haszno.com/hu/allasok/kulso/579979) – Mumbai, Maharashtra, India · **69**
+- [Manager AI/ML Engineer](https://haszno.com/hu/allasok/kulso/579979) – Mumbai, Maharashtra, India · **67**
 
 ## PHASTAR (1)
 
@@ -1040,16 +1041,16 @@ Haszno Score: **73**/100
 
 ## SS&amp;C Technologies (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Lead Software Engineer – Generative AI &amp; Data Platform](https://haszno.com/hu/allasok/kulso/680689) – Hyderabad, Telangana, India · **78**
-- [Senior AI Engineers (LangGraph Specialists)](https://haszno.com/hu/allasok/kulso/594834) – Hyderabad, Telangana, India · **67**
+- [Senior AI Engineers (LangGraph Specialists)](https://haszno.com/hu/allasok/kulso/594834) – Hyderabad, Telangana, India · **65**
 
 ## Stanley Black &amp; Decker (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Senior Analyst, HRIS - ServiceNow HRSD Developer/Administrator](https://haszno.com/hu/allasok/kulso/464739) – India · **68**
+- [Senior Analyst, HRIS - ServiceNow HRSD Developer/Administrator](https://haszno.com/hu/allasok/kulso/464739) – India · **71**
 
 ## Syneos Health India Private Limited (1)
 

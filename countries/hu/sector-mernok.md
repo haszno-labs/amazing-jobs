@@ -130,9 +130,9 @@ Haszno Score: **75**/100
 
 ## Ceva Santé Animale (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/676281) – Budapest · **77**
+- [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/676281) – Budapest · **73**
 - [Szervíztechnikus, nemzetközi utazással](https://haszno.com/hu/allasok/kulso/464360) – Hungary · **65**
 
 ## Cloud Network Technology Kft. (3)
@@ -541,7 +541,7 @@ Haszno Score: **79**/100
 - [Környezetvédelmi gyakornok](https://haszno.com/hu/allasok/kulso/559953) – Veresegyház · **76**
 - [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/559947) – Veresegyház · **80**
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/484000) – Veresegyhaz · **78**
-- [K+F gyakornok](https://haszno.com/hu/allasok/kulso/405088) – Oroszlány · **88**
+- [K+F gyakornok](https://haszno.com/hu/allasok/kulso/405088) – Oroszlány · **85**
 
 ## MOL Group (7)
 
@@ -671,10 +671,10 @@ Haszno Score: **63**/100
 
 ## Quantum Machines (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **79**
-- [Logic Design Engineer](https://haszno.com/hu/allasok/kulso/550181) – Budapest · **80**
+- [Logic Design Engineer](https://haszno.com/hu/allasok/kulso/550181) – Budapest · **78**
 
 ## Rába Automotive Holding Plc. (1)
 

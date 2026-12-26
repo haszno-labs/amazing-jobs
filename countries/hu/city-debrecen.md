@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-110 open jobs · 71 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+109 open jobs · 71 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,10 +68,10 @@ Haszno Score: **69**/100
 
 ## CATL Debrecen (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **76**
-- [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **71**
+- [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **69**
 
 ## CEE Chamber (2)
 
@@ -142,10 +142,10 @@ Haszno Score: **76**/100
 
 ## DP World (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **84**
-- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **79**
+- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **77**
 
 ## Dp World Logistics Hungary Kft. (2)
 
@@ -311,9 +311,9 @@ Haszno Score: **75**/100
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564004) – Debrecen · **75**
 - [Éjszakai árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/507634) – Debrecen · **78**
 
-## MŰISZ Iskolaszövetkezet (7)
+## MŰISZ Iskolaszövetkezet (6)
 
-Haszno Score: **84**/100
+Haszno Score: **85**/100
 
 - [Diákmunka - FLEET &amp; MOBILITY INTERN](https://haszno.com/hu/allasok/kulso/678527) – Debrecen · **85** · 🆕
 - [Diákmunka - Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/669248) – Debrecen · **85**
@@ -321,7 +321,6 @@ Haszno Score: **84**/100
 - [Diákmunka - Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/507701) – Debrecen · **78**
 - [Data Scientist &amp; Finance intern](https://haszno.com/hu/allasok/kulso/371033) – Debrecen · **87**
 - [Contract management intern](https://haszno.com/hu/allasok/kulso/371026) – Debrecen · **87**
-- [Customer Service Representative – On-Site Customer Support](https://haszno.com/hu/allasok/kulso/362435) – Debrecen · **83**
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 

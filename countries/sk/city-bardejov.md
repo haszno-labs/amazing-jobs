@@ -45,9 +45,9 @@ Haszno Score: **74**/100
 
 ## EKOMAX s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/575050) – Bardejov · **77**
+- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/575050) – Bardejov · **74**
 
 ## Fond Židovského Dedičstva v Bardejove n.o. (1)
 
@@ -69,9 +69,9 @@ Haszno Score: **72**/100
 
 ## Lepšia Práca (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Obrábač kovov sústružník, zoraďovač CNC (Hydraulic SK, s.r.o.)](https://haszno.com/hu/allasok/kulso/592662) – Bardejov · **69**
+- [Obrábač kovov sústružník, zoraďovač CNC (Hydraulic SK, s.r.o.)](https://haszno.com/hu/allasok/kulso/592662) – Bardejov · **65**
 
 ## Management Solutions, s.r.o. (1)
 

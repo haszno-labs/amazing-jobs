@@ -109,9 +109,9 @@ Haszno Score: **77**/100
 
 ## MILSY a.s. Bánovce nad Bebravou (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Obsluha baliacich automatov](https://haszno.com/hu/allasok/kulso/592787) – Bánovce nad Bebravou · **72**
+- [Obsluha baliacich automatov](https://haszno.com/hu/allasok/kulso/592787) – Bánovce nad Bebravou · **68**
 
 ## MTA SLOVAKIA s.r.o. (2)
 

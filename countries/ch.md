@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-232 open jobs · 32 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+233 open jobs · 33 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -52,11 +52,11 @@ Haszno Score: **71**/100
 
 ## autocentrum gmbh (3)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Pracovníčka v oblasti prípravy vozidiel / Car Detailer](https://haszno.com/hu/allasok/kulso/575056) – Hauptstrasse 70, 9323 Steinach, Švajčiarsko · **78**
-- [Automechanik](https://haszno.com/hu/allasok/kulso/567085) – Hauptstrasse 70, 9323 Steinach, Schweiz · **80**
-- [Automechanik](https://haszno.com/hu/allasok/kulso/547660) – Hauptstrasse 70, 9323 Steinach, Schweiz · **80**
+- [Pracovníčka v oblasti prípravy vozidiel / Car Detailer](https://haszno.com/hu/allasok/kulso/575056) – Hauptstrasse 70, 9323 Steinach, Švajčiarsko · **75**
+- [Automechanik](https://haszno.com/hu/allasok/kulso/567085) – Hauptstrasse 70, 9323 Steinach, Schweiz · **77**
+- [Automechanik](https://haszno.com/hu/allasok/kulso/547660) – Hauptstrasse 70, 9323 Steinach, Schweiz · **77**
 
 ## BucherInvest GmbH (1)
 
@@ -176,6 +176,12 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [Lead Product Quality Engineer &amp; Test Automation](https://haszno.com/hu/allasok/kulso/634238) – Lausanne, Vaud, Switzerland · **73**
+
+## OTTO'S AG (1)
+
+Haszno Score: **81**/100
+
+- [AI Application Engineer 100%](https://haszno.com/hu/allasok/kulso/683005) – Sursee, Lucerne, Switzerland · **81**
 
 ## Roche (66)
 
@@ -346,9 +352,9 @@ Haszno Score: **73**/100
 
 ## TT Transport AG (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Vodič kamiónu skupiny C+E (2 týždeň práca+2 týždeň voľno)](https://haszno.com/hu/allasok/kulso/592440) – Industriestrasse 13, 3210 Kerzers, Švajčiarsko · **72**
+- [Vodič kamiónu skupiny C+E (2 týždeň práca+2 týždeň voľno)](https://haszno.com/hu/allasok/kulso/592440) – Industriestrasse 13, 3210 Kerzers, Švajčiarsko · **68**
 
 ## UBS (24)
 

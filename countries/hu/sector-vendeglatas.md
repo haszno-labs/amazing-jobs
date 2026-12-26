@@ -39,9 +39,9 @@ Haszno Score: **78**/100
 
 ## Alsónémedi Önkormányzati Konyha (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [KONYHAI KISEGÍTŐ](https://haszno.com/hu/allasok/kulso/537781) – Hungary · **72**
+- [KONYHAI KISEGÍTŐ](https://haszno.com/hu/allasok/kulso/537781) – Hungary · **70**
 
 ## AmRest Holdings SE (1)
 
@@ -76,9 +76,9 @@ Haszno Score: **78**/100
 
 ## Budapest Fovaros Kormanyhivatala (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [kormányablak ügyintézői (front office) feladatok](https://haszno.com/hu/allasok/kulso/536675) – Budapest · **83**
+- [kormányablak ügyintézői (front office) feladatok](https://haszno.com/hu/allasok/kulso/536675) – Budapest · **81**
 
 ## Butter Layers Kft. (1)
 
@@ -543,9 +543,9 @@ Haszno Score: **83**/100
 
 ## PULLMAN (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575293) – Budapest · **72**
+- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575293) – Budapest · **70**
 
 ## R Ing Kft. (3)
 

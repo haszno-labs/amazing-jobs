@@ -258,9 +258,9 @@ Haszno Score: **82**/100
 
 ## CATL Debrecen (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **71**
+- [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **69**
 
 ## Cellcomp Kft. (1)
 
@@ -956,8 +956,8 @@ Haszno Score: **80**/100
 - [Transzferár gyakornok](https://haszno.com/hu/allasok/kulso/562061) – Budapest II. · **77**
 - [Pénzügyi adminisztátor](https://haszno.com/hu/allasok/kulso/562059) – Kisbér · **75**
 - [German Speaking Real Estate &amp; Finance Intern](https://haszno.com/hu/allasok/kulso/559936) – Budapest · **78**
-- [Pénzügyi adminisztrátor](https://haszno.com/hu/allasok/kulso/405086) – Kisbér · **86**
-- [Transzferár gyakornok](https://haszno.com/hu/allasok/kulso/405081) – Budapest II. kerület · **86**
+- [Pénzügyi adminisztrátor](https://haszno.com/hu/allasok/kulso/405086) – Kisbér · **83**
+- [Transzferár gyakornok](https://haszno.com/hu/allasok/kulso/405081) – Budapest II. kerület · **83**
 
 ## MiniCRM Zrt. (1)
 
@@ -1085,9 +1085,9 @@ Haszno Score: **79**/100
 
 ## Opus Cégcsoport (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Számviteli beszámolási munkatárs](https://haszno.com/hu/allasok/kulso/548154) – Szerencs · **75**
+- [Számviteli beszámolási munkatárs](https://haszno.com/hu/allasok/kulso/548154) – Szerencs · **73**
 
 ## Ostorosbor Zrt. (1)
 

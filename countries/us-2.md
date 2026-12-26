@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-4,067 open jobs · 1,986 companies · Haszno Score 73/100 · 🆕 385 new in 24 h
+4,067 open jobs · 1,986 companies · Haszno Score 73/100 · 🆕 374 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -225,9 +225,9 @@ Haszno Score: **75**/100
 
 ## Postman (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Frontier AI Engineer](https://haszno.com/hu/allasok/kulso/579185) – New York, NY · **66**
+- [Frontier AI Engineer](https://haszno.com/hu/allasok/kulso/579185) – New York, NY · **64**
 
 ## Pragmatic Institute (1)
 
@@ -1245,8 +1245,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Senior Producer](https://haszno.com/hu/allasok/kulso/670322) – United States · remote · **76** · 🆕
-- [Team Leader, Engineering - Financial Connections](https://haszno.com/hu/allasok/kulso/670314) – United States · remote · **74** · 🆕
+- [Senior Producer](https://haszno.com/hu/allasok/kulso/670322) – United States · remote · **76**
+- [Team Leader, Engineering - Financial Connections](https://haszno.com/hu/allasok/kulso/670314) – United States · remote · **74**
 
 ## Rocket Software (1)
 
@@ -2186,10 +2186,10 @@ Haszno Score: **65**/100
 
 ## Stanley Black &amp; Decker (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Sustainability Data &amp; Reporting Specialist](https://haszno.com/hu/allasok/kulso/666396) – United States · **75**
-- [Sales Operations &amp; Business Development Specialist](https://haszno.com/hu/allasok/kulso/609551) – United States · **75**
+- [Sustainability Data &amp; Reporting Specialist](https://haszno.com/hu/allasok/kulso/666396) – United States · **78**
+- [Sales Operations &amp; Business Development Specialist](https://haszno.com/hu/allasok/kulso/609551) – United States · **78**
 
 ## Stantec (7)
 
@@ -2636,8 +2636,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Senior Customer Success Manager I (Enterprise, North America)](https://haszno.com/hu/allasok/kulso/670318) – United States · remote · **78** · 🆕
-- [Manager, Engineering (Football)](https://haszno.com/hu/allasok/kulso/670312) – United States · remote · **76** · 🆕
+- [Senior Customer Success Manager I (Enterprise, North America)](https://haszno.com/hu/allasok/kulso/670318) – United States · remote · **78**
+- [Manager, Engineering (Football)](https://haszno.com/hu/allasok/kulso/670312) – United States · remote · **76**
 - [Head of Product Success (North America, GTM)](https://haszno.com/hu/allasok/kulso/602388) – United States · remote · **78**
 - [Senior Technical Product Manager, AI](https://haszno.com/hu/allasok/kulso/602384) – United States · remote · **78**
 - [Senior Software Engineer (AMS)](https://haszno.com/hu/allasok/kulso/602382) – United States · remote · **76**
@@ -3312,7 +3312,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Computer and Information Systems Manager](https://haszno.com/hu/allasok/kulso/670315) – United States · remote · **75** · 🆕
+- [Computer and Information Systems Manager](https://haszno.com/hu/allasok/kulso/670315) – United States · remote · **75**
 
 ## Turner &amp; Townsend (5)
 
@@ -4130,7 +4130,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **71**/100
 
-- [Senior Health Informatics Data Analyst](https://haszno.com/hu/allasok/kulso/670317) – United States · remote · **71** · 🆕
+- [Senior Health Informatics Data Analyst](https://haszno.com/hu/allasok/kulso/670317) – United States · remote · **71**
 
 ## WeVote (2)
 

@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-471 open jobs · 274 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+467 open jobs · 273 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,12 +12,11 @@
 - [Eladó Budapest RESERVED (rész és teljes munkaidő)](https://haszno.com/hu/allasok/kulso/669385) – Lpp Hungary Kft. – Budapest · **85** · 🆕
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/669392) – Shell Hungary Kereskedelmi Zrt. – Nagykoros · **85** · 🆕
 
-## ABB (2)
+## ABB (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
 - [Szerviz értékesítő mérnök - Robotika (fixed-term)](https://haszno.com/hu/allasok/kulso/524252) – Hungary · **69**
-- [Értékesítés támogató mérnök (középfeszültségű energiaelosztási termékek)](https://haszno.com/hu/allasok/kulso/462762) – Hungary · **64**
 
 ## ABBYY (2)
 
@@ -825,11 +824,11 @@ Haszno Score: **66**/100
 
 ## Johnson Controls (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Értékesítési Képviselő – Épületautomatizálás (BMS)](https://haszno.com/hu/allasok/kulso/652386) – Budapest · **84**
 - [Értékesítési Képviselő – Épületautomatizálás (BMS)](https://haszno.com/hu/allasok/kulso/645365) – Budapest · **84**
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/567057) – Budapest · **75**
+- [Sales Representative](https://haszno.com/hu/allasok/kulso/567057) – Budapest · **73**
 
 ## Jonas Software UK &amp; Europe (1)
 
@@ -1156,11 +1155,10 @@ Haszno Score: **70**/100
 
 - [Konyhatervező-értékesítő](https://haszno.com/hu/allasok/kulso/392452) – Nagykanizsa · **70**
 
-## MŰISZ Iskolaszövetkezet (3)
+## MŰISZ Iskolaszövetkezet (2)
 
 Haszno Score: **80**/100
 
-- [Call center, sales gyakornok](https://haszno.com/hu/allasok/kulso/362434) – Budapest · **81**
 - [Mérnök Értékesítő Gyakornok](https://haszno.com/hu/allasok/kulso/360403) – Budapest 9. ker. · **81**
 - [Rendezvény alkalmi hostess, vendég regisztrálás (december 8-10 között 1-1 napra is)](https://haszno.com/hu/allasok/kulso/357063) – Budapest 7. ker. · **79**
 
@@ -1594,15 +1592,9 @@ Haszno Score: **78**/100
 
 ## Stanley Black &amp; Decker (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Senior Sales Manager Outdoor](https://haszno.com/hu/allasok/kulso/159987) – Hungary · remote · **69**
-
-## Straumann Group (1)
-
-Haszno Score: **61**/100
-
-- [Sales Representative Non-Premium Portfolio](https://haszno.com/hu/allasok/kulso/462748) – Hungary · **61**
+- [Senior Sales Manager Outdoor](https://haszno.com/hu/allasok/kulso/159987) – Hungary · remote · **72**
 
 ## Sunsitive Kft. (1)
 
@@ -1752,9 +1744,9 @@ Haszno Score: **70**/100
 
 ## Varga Akku Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Eladó](https://haszno.com/hu/allasok/kulso/516033) – Lakitelek · **73**
+- [Eladó](https://haszno.com/hu/allasok/kulso/516033) – Lakitelek · **71**
 
 ## Veeva Systems (2)
 
@@ -1775,12 +1767,11 @@ Haszno Score: **71**/100
 
 - [Kereskedelmi vezető](https://haszno.com/hu/allasok/kulso/507758) – Tata · **71**
 
-## Veolia (2)
+## Veolia (1)
 
-Haszno Score: **77**/100
+Haszno Score: **93**/100
 
 - [Sales Manager – Indirect &amp; Transactional Sales \| Water Treatment Industry](https://haszno.com/hu/allasok/kulso/583608) – Budapest · **93**
-- [Sales Manager – Indirect &amp; Transactional Sales \| Water Treatment Industry](https://haszno.com/hu/allasok/kulso/462749) – Hungary · **60**
 
 ## VOIS (1)
 
@@ -1842,9 +1833,9 @@ Haszno Score: **75**/100
 
 ## Yusen Logistics (2)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [HEAD OF BUSINESS DEVELOPMENT – LAND TRANSPORT (HU)](https://haszno.com/hu/allasok/kulso/526796) – Budapest · **61**
+- [HEAD OF BUSINESS DEVELOPMENT – LAND TRANSPORT (HU)](https://haszno.com/hu/allasok/kulso/526796) – Budapest · **59**
 - [Sales Manager - Ocean Freight Forwarding](https://haszno.com/hu/allasok/kulso/526788) – Hungary · **61**
 
 ## Zalaco Zrt (1)

@@ -458,7 +458,7 @@ Haszno Score: **80**/100
 - [Selector Twilight](https://haszno.com/hu/allasok/kulso/617728) – Swindon · **82**
 - [Store Manager](https://haszno.com/hu/allasok/kulso/606226) – Eastleigh · **78**
 - [Store Assistant](https://haszno.com/hu/allasok/kulso/562719) – Bristol · **78**
-- [Store Cleaner](https://haszno.com/hu/allasok/kulso/549119) – Wakefield · **80**
+- [Store Cleaner](https://haszno.com/hu/allasok/kulso/549119) – Wakefield · **78**
 
 ## Alexander Lloyd (2)
 
@@ -2271,10 +2271,10 @@ Haszno Score: **73**/100
 
 ## Davenham Switchgear Ltd (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Technical Training Team Leader](https://haszno.com/hu/allasok/kulso/549128) – Nottingham · **84**
-- [Technical Training Team Specialist](https://haszno.com/hu/allasok/kulso/549126) – Nottingham · **82**
+- [Technical Training Team Leader](https://haszno.com/hu/allasok/kulso/549128) – Nottingham · **82**
+- [Technical Training Team Specialist](https://haszno.com/hu/allasok/kulso/549126) – Nottingham · **80**
 
 ## David Clulow Opticians (4)
 
@@ -3897,10 +3897,10 @@ Haszno Score: **72**/100
 
 ## Hiredonline (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [IT Technician (2nd Line Looking to Progress)](https://haszno.com/hu/allasok/kulso/549127) – Greater Manchester · **74**
-- [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/549125) – Greater Manchester · **76**
+- [IT Technician (2nd Line Looking to Progress)](https://haszno.com/hu/allasok/kulso/549127) – Greater Manchester · **72**
+- [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/549125) – Greater Manchester · **74**
 
 ## hireful. (1)
 
@@ -4100,9 +4100,9 @@ Haszno Score: **81**/100
 
 ## Immunocore (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/592320) – Oxford, England, UK · **68**
+- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/592320) – Oxford, England, UK · **66**
 
 ## Impact Food Group (10)
 
@@ -5672,13 +5672,13 @@ Haszno Score: **73**/100
 
 ## My VA business (8)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Virtual Assistant (Remote, UK- Based)](https://haszno.com/hu/allasok/kulso/549124) – West London · remote · **80**
-- [Administrative Assistant (Work from Home, UK)](https://haszno.com/hu/allasok/kulso/549123) – South London · remote · **74**
-- [Remote Executive Assistant (UK-Based)](https://haszno.com/hu/allasok/kulso/549122) – East London · remote · **74**
-- [Administrative Assistant (Work from Home, UK)](https://haszno.com/hu/allasok/kulso/549121) – Birmingham · remote · **74**
-- [Operations &amp; Admin Assistant (Remote, UK-Based)](https://haszno.com/hu/allasok/kulso/549120) – North London · remote · **80**
+- [Virtual Assistant (Remote, UK- Based)](https://haszno.com/hu/allasok/kulso/549124) – West London · remote · **78**
+- [Administrative Assistant (Work from Home, UK)](https://haszno.com/hu/allasok/kulso/549123) – South London · remote · **72**
+- [Remote Executive Assistant (UK-Based)](https://haszno.com/hu/allasok/kulso/549122) – East London · remote · **72**
+- [Administrative Assistant (Work from Home, UK)](https://haszno.com/hu/allasok/kulso/549121) – Birmingham · remote · **72**
+- [Operations &amp; Admin Assistant (Remote, UK-Based)](https://haszno.com/hu/allasok/kulso/549120) – North London · remote · **78**
 - [Administrative Assistant (Work from Home, UK)](https://haszno.com/hu/allasok/kulso/549118) – Manchester · remote · **80**
 - [Operations &amp; Admin Assistant (Remote, UK-Based)](https://haszno.com/hu/allasok/kulso/549117) – Leicester · remote · **80**
 - [Operations &amp; Admin Assistant (Remote, UK-Based)](https://haszno.com/hu/allasok/kulso/549116) – Maidstone · remote · **74**

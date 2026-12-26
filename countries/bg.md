@@ -305,12 +305,6 @@ Haszno Score: **57**/100
 
 - [Строителен работник](https://haszno.com/hu/allasok/kulso/548119) – Bulgaria · **57**
 
-## Manpower Bulgaria Ltd (1)
-
-Haszno Score: **62**/100
-
-- [Ръководител екип Администриране на персонала и трудово право](https://haszno.com/hu/allasok/kulso/548127) – Пловдив · **62**
-
 ## MAX STREICHER GmbH &amp; Co. KG auf Aktien (1)
 
 Haszno Score: **57**/100
@@ -415,6 +409,12 @@ Haszno Score: **78**/100
 
 - [Product Readiness Manager (Remote eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/674875) – Bulgaria · remote · **78** · 🆕
 - [Manager, Engineering (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/516727) – Bulgaria · remote · **78**
+
+## SoftwareOne (1)
+
+Haszno Score: **78**/100
+
+- [Microsoft AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/683008) – Sofia, Sofia City, Bulgaria · remote · **78**
 
 ## SportsDirect.com Bulgaria EOOD (1)
 

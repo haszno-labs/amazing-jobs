@@ -1,29 +1,10 @@
 # Sweden – Svédország
 
-11,012 open jobs · 2,463 companies · Haszno Score 74/100 · 🆕 105 new in 24 h
+11,005 open jobs · 2,461 companies · Haszno Score 74/100 · 🆕 94 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
-
-## Göstases AB (1)
-
-Haszno Score: **68**/100
-
-- [Kock på heltid till Göstases i Strömstad](https://haszno.com/hu/allasok/kulso/542189) – Strömstad · **68**
-
-## Göteborg Energi Aktiebolag (2)
-
-Haszno Score: **70**/100
-
-- [System/Applikationsspecialist Elhandel](https://haszno.com/hu/allasok/kulso/608163) – Göteborg · **72**
-- [Projektledare](https://haszno.com/hu/allasok/kulso/584089) – Göteborg · **67**
-
-## Göteborgs Hunddagis Dog Royal AB (1)
-
-Haszno Score: **72**/100
-
-- [Timvikarie till våra fem hunddagis](https://haszno.com/hu/allasok/kulso/578158) – Göteborg · **72**
 
 ## GÖTEBORGS KOMMUN (140)
 
@@ -450,12 +431,6 @@ Haszno Score: **67**/100
 Haszno Score: **75**/100
 
 - [Hallands CareCenter söker undersköterskor](https://haszno.com/hu/allasok/kulso/632802) – Varberg · **75**
-
-## Hållbar Städ Sverige AB (1)
-
-Haszno Score: **70**/100
-
-- [Städare sökes för deltidsarbete i Vemdalen cirka 5 timmar/vecka](https://haszno.com/hu/allasok/kulso/586901) – Härjedalen · **70**
 
 ## Hällefors kommun (4)
 
@@ -1836,10 +1811,10 @@ Haszno Score: **77**/100
 
 ## Interim dynamics Aktiebolag (2)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Säljare Stockholm / Göteborg](https://haszno.com/hu/allasok/kulso/541179) – Sweden · **59**
-- [Teamledare Stockholm / Göteborg](https://haszno.com/hu/allasok/kulso/541178) – Sweden · **59**
+- [Säljare Stockholm / Göteborg](https://haszno.com/hu/allasok/kulso/541179) – Sweden · **57**
+- [Teamledare Stockholm / Göteborg](https://haszno.com/hu/allasok/kulso/541178) – Sweden · **57**
 
 ## Internationella Engelska Skolan i Sverige AB (11)
 
@@ -6644,7 +6619,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **77**/100
 
-- [Restaurangchef / Delägare](https://haszno.com/hu/allasok/kulso/670567) – Västerås · **77** · 🆕
+- [Restaurangchef / Delägare](https://haszno.com/hu/allasok/kulso/670567) – Västerås · **77**
 
 ## Nr. 2 personalpartner AB (2)
 

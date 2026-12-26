@@ -84,9 +84,9 @@ Haszno Score: **65**/100
 
 ## AltaGas Ltd. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [AltaGas - Senior Analyst, AI Enablement](https://haszno.com/hu/allasok/kulso/588156) – Calgary, Alberta, Canada · **74**
+- [AltaGas - Senior Analyst, AI Enablement](https://haszno.com/hu/allasok/kulso/588156) – Calgary, Alberta, Canada · **72**
 
 ## Altra (1)
 
@@ -199,9 +199,9 @@ Haszno Score: **70**/100
 
 ## capco (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [AI Engineer – Corporate Actions &amp; Asset Servicing](https://haszno.com/hu/allasok/kulso/586386) – Toronto, Ontario, Canada · **71**
+- [AI Engineer – Corporate Actions &amp; Asset Servicing](https://haszno.com/hu/allasok/kulso/586386) – Toronto, Ontario, Canada · **69**
 
 ## Carbon60 (1)
 
@@ -980,9 +980,9 @@ Haszno Score: **71**/100
 
 ## OS4 Techno - Services TI (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Développeur(se) junior IA](https://haszno.com/hu/allasok/kulso/586387) – Montreal, Quebec, Canada · **64**
+- [Développeur(se) junior IA](https://haszno.com/hu/allasok/kulso/586387) – Montreal, Quebec, Canada · **62**
 
 ## OurRitual (1)
 
@@ -1235,7 +1235,7 @@ Haszno Score: **78**/100
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Toronto, Ontario, Canada · **80**
 - [Lead Software Engineer – Applied AI- (FDE)](https://haszno.com/hu/allasok/kulso/623047) – Toronto, Ontario, Canada · **82**
 - [Staff Software Engineer - AI I](https://haszno.com/hu/allasok/kulso/610167) – Toronto, Ontario, Canada · **78**
-- [Staff Software Engineer - AI II](https://haszno.com/hu/allasok/kulso/558379) – Toronto, Ontario, Canada · **73**
+- [Staff Software Engineer - AI II](https://haszno.com/hu/allasok/kulso/558379) – Toronto, Ontario, Canada · **71**
 
 ## Thumbtack (1)
 

@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-4,067 open jobs · 1,986 companies · Haszno Score 73/100 · 🆕 385 new in 24 h
+4,067 open jobs · 1,986 companies · Haszno Score 73/100 · 🆕 374 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (385)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (374)
 
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/682465) – Crowe – Chicago, IL · **73** · 🆕
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/682464) – Evlo AI – Boston, MA · **78** · 🆕
@@ -48,7 +48,7 @@
 - [Workforce Planning &amp; Analytics Manager](https://haszno.com/hu/allasok/kulso/680055) – GE Vernova – United States · **77** · 🆕
 - [Director of Sales](https://haszno.com/hu/allasok/kulso/680061) – Jonas Software – United States · **80** · 🆕
 - [Enterprise Partner Success Manager](https://haszno.com/hu/allasok/kulso/680063) – Futuri – United States · **70** · 🆕
-- … 345 more, marked 🆕 in the company list (all parts)
+- … 334 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -1009,9 +1009,9 @@ Haszno Score: **70**/100
 
 ## Aptiv (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Key Account Manager - A&amp;D - US West](https://haszno.com/hu/allasok/kulso/638079) – United States · **70**
+- [Key Account Manager - A&amp;D - US West](https://haszno.com/hu/allasok/kulso/638079) – United States · **73**
 
 ## Aptly (1)
 
@@ -1910,7 +1910,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Account Executive, SMB](https://haszno.com/hu/allasok/kulso/670321) – United States · remote · **75** · 🆕
+- [Account Executive, SMB](https://haszno.com/hu/allasok/kulso/670321) – United States · remote · **75**
 
 ## Boston Medical Center (2)
 
@@ -1970,8 +1970,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/670319) – United States · remote · **80** · 🆕
-- [Senior AI Software Engineer, Product](https://haszno.com/hu/allasok/kulso/670313) – United States · remote · **80** · 🆕
+- [Account Executive](https://haszno.com/hu/allasok/kulso/670319) – United States · remote · **80**
+- [Senior AI Software Engineer, Product](https://haszno.com/hu/allasok/kulso/670313) – United States · remote · **80**
 - [Director, New Initiatives](https://haszno.com/hu/allasok/kulso/460089) – United States · remote · **73**
 - [Customer Account Specialist](https://haszno.com/hu/allasok/kulso/460080) – United States · remote · **73**
 - [Senior Engineering Manager, Data Platform](https://haszno.com/hu/allasok/kulso/460074) – United States · remote · **71**
@@ -2563,9 +2563,9 @@ Haszno Score: **71**/100
 
 ## Charles Schwab Inc. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Senior Software Engineer, AI Solutions Engineering - Enterprise Architecture](https://haszno.com/hu/allasok/kulso/579977) – Austin, TX · **66**
+- [Senior Software Engineer, AI Solutions Engineering - Enterprise Architecture](https://haszno.com/hu/allasok/kulso/579977) – Austin, TX · **64**
 - [Business Development Officer, Schwab Wealth Advisory - Los Angeles](https://haszno.com/hu/allasok/kulso/569303) – United States · **73**
 
 ## Charlie Health (1)
@@ -3714,13 +3714,13 @@ Haszno Score: **70**/100
 
 ## Deloitte (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659866) – Austin, TX · **80**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641206) – New York, NY · **80**
 - [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/641201) – Chicago, IL · **80**
-- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588158) – Los Angeles, CA · **73**
-- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588157) – Austin, TX · **73**
+- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588158) – Los Angeles, CA · **71**
+- [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588157) – Austin, TX · **71**
 
 ## Deluxe Corporation (1)
 
@@ -4885,7 +4885,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **81**/100
 
-- [Graphic Designer](https://haszno.com/hu/allasok/kulso/670316) – United States · remote · **84** · 🆕
+- [Graphic Designer](https://haszno.com/hu/allasok/kulso/670316) – United States · remote · **84**
 - [Senior DevOps Engineer - Storage Platforms](https://haszno.com/hu/allasok/kulso/520903) – United States · remote · **77**
 
 ## Fivetran (4)
@@ -8050,9 +8050,9 @@ Haszno Score: **73**/100
 
 ## Millennium (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/592323) – New York, NY · **70**
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/592323) – New York, NY · **68**
 
 ## Milliman (1)
 
@@ -8395,7 +8395,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Director, Customer Success](https://haszno.com/hu/allasok/kulso/670320) – United States · remote · **78** · 🆕
+- [Director, Customer Success](https://haszno.com/hu/allasok/kulso/670320) – United States · remote · **78**
 - [Partnership Director](https://haszno.com/hu/allasok/kulso/500374) – United States · remote · **75**
 
 ## NAMSA (1)

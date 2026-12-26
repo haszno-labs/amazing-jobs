@@ -30,9 +30,9 @@ Haszno Score: **79**/100
 
 ## ARVAL COMPETENCE CENTER (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Data Privacy and Protection Expert with English \[m/f\]](https://haszno.com/hu/allasok/kulso/552393) – Bratislava · **62**
+- [Data Privacy and Protection Expert with English \[m/f\]](https://haszno.com/hu/allasok/kulso/552393) – Bratislava · **58**
 
 ## BTCS Slovakia s. r. o. (2)
 

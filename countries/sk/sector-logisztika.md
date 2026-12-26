@@ -37,9 +37,9 @@ Haszno Score: **88**/100
 
 ## ARVAL SLOVAKIA, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Brigádnik na oddelenie Vehicles&amp;Logistic](https://haszno.com/hu/allasok/kulso/592445) – Pribinova 19, Bratislava · **74**
+- [Brigádnik na oddelenie Vehicles&amp;Logistic](https://haszno.com/hu/allasok/kulso/592445) – Pribinova 19, Bratislava · **70**
 
 ## ASAS, a. s. (1)
 
@@ -87,9 +87,9 @@ Haszno Score: **77**/100
 
 ## ČSAD Uherské Hradiště a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Řidič kamionu po Evropě – ubytování zdarma – co slíbíme, to dodržíme!](https://haszno.com/hu/allasok/kulso/585693) – Uherský Brod · **75**
+- [Řidič kamionu po Evropě – ubytování zdarma – co slíbíme, to dodržíme!](https://haszno.com/hu/allasok/kulso/585693) – Uherský Brod · **71**
 
 ## D.C.G. DELTA Consulting Group s.r.o. (1)
 
@@ -129,9 +129,9 @@ Haszno Score: **70**/100
 
 ## DeutschMann Internationale Spedition s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Obchodník/čka v doprave, Disponent/ka dopravy, Agent/tka dopravy](https://haszno.com/hu/allasok/kulso/594461) – Trebišov · **72**
+- [Obchodník/čka v doprave, Disponent/ka dopravy, Agent/tka dopravy](https://haszno.com/hu/allasok/kulso/594461) – Trebišov · **68**
 
 ## DHL Group (1)
 
@@ -147,9 +147,9 @@ Haszno Score: **68**/100
 
 ## Dirks Consumer Slovakia GmbH, organizačná zložka (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Senior účtovník/účtovníčka Bernolákovo (Logistický park VGP)](https://haszno.com/hu/allasok/kulso/593884) – Triblavina, Bernolákovo · **76**
+- [Senior účtovník/účtovníčka Bernolákovo (Logistický park VGP)](https://haszno.com/hu/allasok/kulso/593884) – Triblavina, Bernolákovo · **72**
 
 ## Dopravný podnik Bratislava, akciová spoločnosť (1)
 
@@ -165,9 +165,9 @@ Haszno Score: **57**/100
 
 ## DSV - Global Transport and Logistics (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Forklift Driver](https://haszno.com/hu/allasok/kulso/552194) – Žilina · **66**
+- [Forklift Driver](https://haszno.com/hu/allasok/kulso/552194) – Žilina · **64**
 
 ## DSV Road s. r. o. (2)
 
@@ -185,9 +185,9 @@ Haszno Score: **81**/100
 
 ## EPC Global Solutions Slovakia, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **74**
+- [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **70**
 
 ## EUROtruck, s.r.o. (2)
 
@@ -411,10 +411,10 @@ Haszno Score: **73**/100
 
 ## O'Reilly Auto Parts (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **78**
-- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **65**
+- [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **63**
 
 ## ORION TRANS EUROPE s.r.o. (1)
 

@@ -32,10 +32,10 @@ Haszno Score: **77**/100
 
 ## BENU / PHOENIX (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Farmaceut / farmaceutka - BENU Galanta](https://haszno.com/hu/allasok/kulso/575142) – Galanta · **71**
-- [Odborný zástupca/Odborná zástupkyňa lekárne - Galanta nová lekáreň](https://haszno.com/hu/allasok/kulso/575046) – Galanta · **72**
+- [Odborný zástupca/Odborná zástupkyňa lekárne - Galanta nová lekáreň](https://haszno.com/hu/allasok/kulso/575046) – Galanta · **69**
 
 ## BILLA s.r.o. (3)
 
@@ -84,9 +84,9 @@ Haszno Score: **66**/100
 
 ## GALANDIA, spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Manažér / Manažérka prevádzky - Vodný svet GALANDIA](https://haszno.com/hu/allasok/kulso/592606) – Galandia, Kapitána Nálepku, Galanta · **66**
+- [Manažér / Manažérka prevádzky - Vodný svet GALANDIA](https://haszno.com/hu/allasok/kulso/592606) – Galandia, Kapitána Nálepku, Galanta · **62**
 
 ## GEWE-TEC SK s.r.o. (3)
 
@@ -146,9 +146,9 @@ Haszno Score: **82**/100
 
 ## PARADISE, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Predavačka](https://haszno.com/hu/allasok/kulso/594256) – Galanta · **68**
+- [Predavačka](https://haszno.com/hu/allasok/kulso/594256) – Galanta · **64**
 
 ## Penta Hospitals SK, a. s. (1)
 

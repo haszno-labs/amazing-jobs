@@ -1,6 +1,6 @@
 # AI – MI · Slovakia – Szlovákia
 
-57 open jobs · 37 companies · Haszno Score 73/100
+57 open jobs · 37 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,7 +76,7 @@ Haszno Score: **79**/100
 - [AI SERVICES-Senior Software Engineer AI applications - KE](https://haszno.com/hu/allasok/kulso/545054) – Košice · **82**
 - [AI Product Manager – Intelligent Learning Experiences- BA](https://haszno.com/hu/allasok/kulso/544832) – Bratislava · **82**
 - [AI Product Manager – Intelligent Learning Experiences- KE](https://haszno.com/hu/allasok/kulso/544831) – Košice · **82**
-- [AI SERVICES - Principal Python Engineer for Agentic AI /BA/](https://haszno.com/hu/allasok/kulso/544614) – Bratislava · **84**
+- [AI SERVICES - Principal Python Engineer for Agentic AI /BA/](https://haszno.com/hu/allasok/kulso/544614) – Bratislava · **82**
 - [AI Product Manager – Intelligent Learning Experiences /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/539808) – Bratislava · **63**
 
 ## Enitech s. r. o. (1)
@@ -113,9 +113,9 @@ Haszno Score: **76**/100
 
 ## KONE Business Services (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Automation &amp; AI Solutions Intern (Student agreement) KONE Business Services F/M](https://haszno.com/hu/allasok/kulso/566439) – Tomášikova, Bratislava · **73**
+- [Automation &amp; AI Solutions Intern (Student agreement) KONE Business Services F/M](https://haszno.com/hu/allasok/kulso/566439) – Tomášikova, Bratislava · **69**
 
 ## Lenovo (Slovakia) s.r.o. (1)
 
@@ -145,11 +145,11 @@ Haszno Score: **62**/100
 
 ## Pro HR (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Python AI Engineer](https://haszno.com/hu/allasok/kulso/594475) – Bratislava · **71**
 - [AI integration / Software Engineer Lead](https://haszno.com/hu/allasok/kulso/588392) – Bratislava · **71**
-- [Data Scientist (AI &amp; Machine Learning) Medior/Senior](https://haszno.com/hu/allasok/kulso/585724) – Bratislava · **71**
+- [Data Scientist (AI &amp; Machine Learning) Medior/Senior](https://haszno.com/hu/allasok/kulso/585724) – Bratislava · **67**
 - [GenAI &amp; Analytics Engineer / Scientist](https://haszno.com/hu/allasok/kulso/585568) – Bratislava · **71**
 
 ## PwC (1)
@@ -202,10 +202,10 @@ Haszno Score: **66**/100
 
 ## Tatra banka, a.s. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/592801) – Bratislava · **77**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/592800) – Bratislava · **77**
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/592801) – Bratislava · **73**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/592800) – Bratislava · **73**
 - [Forward Deployed AI Engineer (M/Ž)](https://haszno.com/hu/allasok/kulso/579261) – Bratislava · **77**
 
 ## teamative a.s. (1)
@@ -223,9 +223,9 @@ Haszno Score: **74**/100
 
 ## UNIQA Group Services (2)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [AI Integration Engineer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/592620) – Remote work · **59**
+- [AI Integration Engineer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/592620) – Remote work · **55**
 - [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/587945) – Remote work · **59**
 
 ## VSE (1)

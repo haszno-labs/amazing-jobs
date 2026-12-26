@@ -1,6 +1,6 @@
 # Detva · Slovakia – Szlovákia
 
-23 open jobs · 11 companies · Haszno Score 73/100
+23 open jobs · 11 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,10 +30,10 @@ Haszno Score: **76**/100
 
 ## IPM Industries, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Technológ](https://haszno.com/hu/allasok/kulso/588011) – Detva · **75**
-- [Zámočník, zvárač](https://haszno.com/hu/allasok/kulso/575031) – Detva · **78**
+- [Zámočník, zvárač](https://haszno.com/hu/allasok/kulso/575031) – Detva · **75**
 
 ## JOB FARM s.r.o. (1)
 

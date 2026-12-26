@@ -1,10 +1,16 @@
 # Country not given – Ország nincs megadva
 
-3,432 open jobs · 1,819 companies · Haszno Score 71/100 · 🆕 83 new in 24 h
+3,434 open jobs · 1,820 companies · Haszno Score 71/100 · 🆕 83 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2**
+
+## Section (1)
+
+Haszno Score: **63**/100
+
+- [Strategic Accounts Sales Lead](https://haszno.com/hu/allasok/kulso/509276) – United States · **63**
 
 ## secupay AG (2)
 
@@ -206,9 +212,9 @@ Haszno Score: **63**/100
 
 ## Simplot Company (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [AI Engineer (Boise)](https://haszno.com/hu/allasok/kulso/519945) · **60**
+- [AI Engineer (Boise)](https://haszno.com/hu/allasok/kulso/519945) · **58**
 
 ## Simplyright GmbH (6)
 
@@ -2027,7 +2033,7 @@ Haszno Score: **74**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/679756) – Charlotte, NC · **76**
 - [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/673603) – Malvern, PA · **76** · 🆕
-- [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/579184) – Charlotte, NC · **71**
+- [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/579184) – Charlotte, NC · **69**
 
 ## Velco Gesellschaft für Förder-, Spritz- und Silo- Anlagen mbH (1)
 
@@ -2389,6 +2395,12 @@ Haszno Score: **71**/100
 
 - [Senior Backend Software Engineer \| GPS](https://haszno.com/hu/allasok/kulso/521255) – Brazil · **72**
 - [Client Sales Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/492470) – United States · **70**
+
+## WellnessLiving (1)
+
+Haszno Score: **75**/100
+
+- [Jr. AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/683012) – Boca Raton, FL · **75**
 
 ## Welo Global (3)
 

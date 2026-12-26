@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-20 open jobs · 16 companies · Haszno Score 73/100
+21 open jobs · 17 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -103,3 +103,9 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Internship for Human Resources](https://haszno.com/hu/allasok/kulso/602921) – Malaysia · **73**
+
+## U Mobile (1)
+
+Haszno Score: **75**/100
+
+- [Senior Specialist, AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/683007) – Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · **75**
