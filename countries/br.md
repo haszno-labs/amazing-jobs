@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-288 open jobs · 182 companies · Haszno Score 72/100 · 🆕 34 new in 24 h
+288 open jobs · 182 companies · Haszno Score 72/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
 - [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/684413) – Hand Talk – Brazil · **73** · 🆕
 - [Analista de Crédito I- Foco em Políticas de Crédito](https://haszno.com/hu/allasok/kulso/684414) – Central Ailos – Brazil · **70** · 🆕
@@ -39,7 +39,6 @@
 - [Analista Jurídico Mediação / Administrativo - SEM OAB](https://haszno.com/hu/allasok/kulso/671104) – LBCA - Lee, Brock, Camargo Advogados – Brazil · **73** · 🆕
 - [3836\: SAP SD Sênior](https://haszno.com/hu/allasok/kulso/671113) – mazzatech – Brazil · **75** · 🆕
 - [MJV Bootcamp \| AI Builders](https://haszno.com/hu/allasok/kulso/671132) – MJV INNOVATION – Brazil · **73** · 🆕
-- [\*Scout Junior Quality Coordinator - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/670291) – Welo Global – Brazil · remote · **83** · 🆕
 
 ## 3Y Health (1)
 
@@ -1227,7 +1226,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [\*Scout Junior Quality Coordinator - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/670291) – Brazil · remote · **83** · 🆕
+- [\*Scout Junior Quality Coordinator - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/670291) – Brazil · remote · **83**
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/582842) – Brazil · **75**
 - [Bellatrix\: English &gt; Portuguese (BR) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491979) – Brazil · remote · **74**
 - [Bellatrix\: Spanish &gt; Portuguese (BR) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491971) – Brazil · remote · **74**

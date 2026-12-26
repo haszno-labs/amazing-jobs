@@ -564,7 +564,7 @@ Haszno Score: **71**/100
 - [SAP Inhouse Consultant TM – Application Support (m/w/d)](https://haszno.com/hu/allasok/kulso/544975) – Austria · **76**
 - [Junior SAP Inhouse Consultant &amp; Developer EAM (m/w/d)](https://haszno.com/hu/allasok/kulso/544974) – Austria · **72**
 - [Leiter\:in Produktionsplanung &amp; Fertigungssteuerung…](https://haszno.com/hu/allasok/kulso/544973) – Austria · **72**
-- [Cyber Security Operations Expert - SOC (m/w/d)](https://haszno.com/hu/allasok/kulso/544972) – Austria · **74**
+- [Cyber Security Operations Expert - SOC (m/w/d)](https://haszno.com/hu/allasok/kulso/544972) – Austria · **72**
 
 ## Welo Global (2)
 

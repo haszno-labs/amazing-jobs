@@ -152,9 +152,9 @@ Haszno Score: **78**/100
 
 ## Clario (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Project Manager, eCOA](https://haszno.com/hu/allasok/kulso/399287) – Hungary · remote · **78**
+- [Project Manager, eCOA](https://haszno.com/hu/allasok/kulso/399287) – Hungary · remote · **75**
 - [Clinical Project Manager, Medical Imaging](https://haszno.com/hu/allasok/kulso/2131) – Hungary · remote · **71**
 - [Cardiac Specialist I](https://haszno.com/hu/allasok/kulso/1628) – Hungary · remote · **71**
 

@@ -2436,13 +2436,13 @@ Haszno Score: **66**/100
 
 ## Clera (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Founding GTM Lead](https://haszno.com/hu/allasok/kulso/631365) – Poland, Serbia · **77**
 - [Founding B2B Sales Lead, AI](https://haszno.com/hu/allasok/kulso/626835) – Bermuda, Canada, Greenland, Saint Pierre and Miquelon, United States · **77**
 - [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/517221) – United States · **70**
-- [Founding Design Engineer](https://haszno.com/hu/allasok/kulso/517209) – United States · **72**
-- [Computational and Experimental Scientist](https://haszno.com/hu/allasok/kulso/517207) – United States · **72**
+- [Founding Design Engineer](https://haszno.com/hu/allasok/kulso/517209) – United States · **70**
+- [Computational and Experimental Scientist](https://haszno.com/hu/allasok/kulso/517207) – United States · **70**
 
 ## Clever Digital Marketing (1)
 
@@ -4393,9 +4393,9 @@ Haszno Score: **66**/100
 
 ## FranConnect (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Mid-Market Account Executive (New Logo Core Franchising)](https://haszno.com/hu/allasok/kulso/517204) – United States · **65**
+- [Mid-Market Account Executive (New Logo Core Franchising)](https://haszno.com/hu/allasok/kulso/517204) – United States · **63**
 
 ## Freelance Latin America (1)
 
@@ -5676,9 +5676,9 @@ Haszno Score: **65**/100
 
 ## ITility, LLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Cybersecurity Cloud SME](https://haszno.com/hu/allasok/kulso/517205) – United States · **73**
+- [Cybersecurity Cloud SME](https://haszno.com/hu/allasok/kulso/517205) – United States · **71**
 
 ## ivl Informationsverarbeitung Leverkusen GmbH (1)
 
@@ -6230,9 +6230,9 @@ Haszno Score: **70**/100
 
 ## Kyra (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Events Manager Growth (UK Based](https://haszno.com/hu/allasok/kulso/517208) – United Kingdom · **70**
+- [Events Manager Growth (UK Based](https://haszno.com/hu/allasok/kulso/517208) – United Kingdom · **68**
 
 ## l'attention (1)
 
@@ -7856,9 +7856,9 @@ Haszno Score: **80**/100
 
 ## Omnicell (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Sr. Product Marketing Manager](https://haszno.com/hu/allasok/kulso/517201) – United States · **65**
+- [Sr. Product Marketing Manager](https://haszno.com/hu/allasok/kulso/517201) – United States · **63**
 
 ## Omnisend (1)
 
@@ -7936,10 +7936,10 @@ Haszno Score: **79**/100
 
 ## OPENLANE (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [AI First iOS Software Engineer](https://haszno.com/hu/allasok/kulso/551520) – Canada, United States · **68**
-- [Franchise Account Executive - Remote EST](https://haszno.com/hu/allasok/kulso/517202) – United States · **68**
+- [Franchise Account Executive - Remote EST](https://haszno.com/hu/allasok/kulso/517202) – United States · **66**
 
 ## Openup (1)
 

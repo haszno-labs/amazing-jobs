@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,340 open jobs · 1,664 companies · Haszno Score 73/100 · 🆕 79 new in 24 h
+5,340 open jobs · 1,664 companies · Haszno Score 73/100 · 🆕 76 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (79)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (76)
 
 - [Senior AI-Native Full-Stack Developer - Java (Spring Boot) + Vue.js](https://haszno.com/hu/allasok/kulso/682232) – Interactivated Solutions – remote · **82** · 🆕
 - [Product Designer - January 2027](https://haszno.com/hu/allasok/kulso/684429) – SafetyWing – Remote (worldwide) · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Regional Sales Director, Data Security - EMEA &amp; APJ](https://haszno.com/hu/allasok/kulso/679337) – Zscaler – Netherlands, United Kingdom · remote · **83** · 🆕
 - [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/679223) – ClickUp – remote · **78** · 🆕
 - [SAP Logistik Consultant (m/w/d) SD/MM](https://haszno.com/hu/allasok/kulso/675761) – Natuvion – remote · **85** · 🆕
-- … 39 more, marked 🆕 in the company list (all parts)
+- … 36 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (1)
 
@@ -4493,8 +4493,8 @@ Haszno Score: **88**/100
 - [Software Engineer, Quantum Computing (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668311) – remote · **91**
 - [Software Engineer, Navigation and Positioning (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668310) – remote · **91**
 - [Software Engineer, Bioinformatics (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668309) – remote · **91**
-- [Software Engineer, Data, Databases and Storage (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668308) – remote · **91** · 🆕
-- [Software Engineer, Medical Devices (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668307) – remote · **91** · 🆕
+- [Software Engineer, Data, Databases and Storage (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668308) – remote · **91**
+- [Software Engineer, Medical Devices (AI Task Creation)](https://haszno.com/hu/allasok/kulso/668307) – remote · **91**
 - [Software Engineer, Embedded Systems (AI Task Creation)](https://haszno.com/hu/allasok/kulso/667709) – remote · **91**
 - [Software Engineer, Chemistry and Materials Science (AI Task Creation)](https://haszno.com/hu/allasok/kulso/667707) – remote · **91**
 - [Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)](https://haszno.com/hu/allasok/kulso/667706) – remote · **91**
@@ -5830,7 +5830,7 @@ Haszno Score: **75**/100
 - [Sales Development Representative (SDR) — Agent Network (Outbound)](https://haszno.com/hu/allasok/kulso/519879) – remote · **81**
 - [Customer Success Manager — Agent Partners](https://haszno.com/hu/allasok/kulso/519878) – remote · **81**
 - [Sales Closer](https://haszno.com/hu/allasok/kulso/403582) – remote · **81**
-- [Partnerships Manager – Affiliates &amp; Creators](https://haszno.com/hu/allasok/kulso/399286) – remote · **81**
+- [Partnerships Manager – Affiliates &amp; Creators](https://haszno.com/hu/allasok/kulso/399286) – remote · **78**
 - [Head of Outbound Sales](https://haszno.com/hu/allasok/kulso/50581) – remote · **74**
 - [Senior AI Product Engineer](https://haszno.com/hu/allasok/kulso/50239) – remote · **74**
 - [Senior Financial Data Analyst / FP&amp;A Business Partner](https://haszno.com/hu/allasok/kulso/50232) – remote · **74**

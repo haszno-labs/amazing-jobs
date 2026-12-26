@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-127 open jobs · 82 companies · Haszno Score 74/100 · 🆕 21 new in 24 h
+127 open jobs · 82 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Associate Global Quality Documentation](https://haszno.com/hu/allasok/kulso/684423) – Ingredion – Mexico · **73** · 🆕
 - [Recruitment Consultant - LATAM](https://haszno.com/hu/allasok/kulso/684504) – WilsonHCG EMEA Ltd – Mexico · **85** · 🆕
@@ -25,8 +25,6 @@
 - [Lead Product Analyst](https://haszno.com/hu/allasok/kulso/679573) – Tala – Mexico · remote · **80** · 🆕
 - [Inside Sales](https://haszno.com/hu/allasok/kulso/675113) – HomeLight – Mexico · remote · **75** · 🆕
 - [Accounting Assistant (Construction) - Bilingual (Spanish and English)](https://haszno.com/hu/allasok/kulso/670972) – Virtual Construction Assistants – Mexico · **73** · 🆕
-- [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Welo Global – Mexico · remote · **83** · 🆕
-- [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Dandy – Mexico · remote · **84** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -136,7 +134,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **79**/100
 
-- [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Mexico · remote · **84** · 🆕
+- [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Mexico · remote · **84**
 - [Customer Onboarding Operations Manager](https://haszno.com/hu/allasok/kulso/630843) – Mexico · remote · **80**
 - [Senior Manager, Customer Expansion](https://haszno.com/hu/allasok/kulso/491977) – Mexico · remote · **73**
 
@@ -528,7 +526,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Mexico · remote · **83** · 🆕
+- [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Mexico · remote · **83**
 - [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **81**
 - [AIS Operations Specialist](https://haszno.com/hu/allasok/kulso/508683) – Mexico · remote · **78**
 - [Hydrus - Voice Contributor - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/500319) – Mexico · remote · **74**

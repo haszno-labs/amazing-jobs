@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,585 open jobs · 1,073 companies · Haszno Score 77/100 · 🆕 47 new in 24 h
+4,585 open jobs · 1,073 companies · Haszno Score 77/100 · 🆕 45 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
 
 - [Sr. Applications Engineer](https://haszno.com/hu/allasok/kulso/684511) – Canadian Solar EMEA GmbH – United Kingdom · **83** · 🆕
 - [Delivery Manager (Defence Sector)](https://haszno.com/hu/allasok/kulso/684507) – Kainos – United Kingdom · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Regulatory and Start Up Specialist](https://haszno.com/hu/allasok/kulso/674880) – Precision Medicine Group – United Kingdom · remote · **83** · 🆕
 - [Account Partner](https://haszno.com/hu/allasok/kulso/671044) – Veeva Systems – United Kingdom · **80** · 🆕
 - [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – Sweetcarolinatravels – United Kingdom · **75** · 🆕
-- … 7 more, marked 🆕 in the company list (all parts)
+- … 5 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -4572,7 +4572,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **90**/100
 
-- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/670058) – United Kingdom · remote · **90** · 🆕
+- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/670058) – United Kingdom · remote · **90**
 
 ## Keyline Care Supported Living (3)
 
@@ -4648,7 +4648,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Paid Media Specialist](https://haszno.com/hu/allasok/kulso/670060) – United Kingdom · remote · **76** · 🆕
+- [Paid Media Specialist](https://haszno.com/hu/allasok/kulso/670060) – United Kingdom · remote · **76**
 
 ## KM Education Recruitment Ltd (4)
 

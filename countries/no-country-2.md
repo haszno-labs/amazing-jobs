@@ -112,9 +112,9 @@ Haszno Score: **72**/100
 
 ## Seismic (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [HR Operations Generalist](https://haszno.com/hu/allasok/kulso/517206) – United States · **65**
+- [HR Operations Generalist](https://haszno.com/hu/allasok/kulso/517206) – United States · **63**
 
 ## Semantix (1)
 
@@ -1610,9 +1610,9 @@ Haszno Score: **81**/100
 
 ## Tilt (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Senior Manager, AI-Enabled Operations](https://haszno.com/hu/allasok/kulso/517203) – United States · **70**
+- [Senior Manager, AI-Enabled Operations](https://haszno.com/hu/allasok/kulso/517203) – United States · **68**
 - [Recruiter, Americas](https://haszno.com/hu/allasok/kulso/500920) – Brazil, Mexico, United States · **68**
 
 ## Timeleft (2)
@@ -2388,9 +2388,9 @@ Haszno Score: **70**/100
 
 ## VONBZ (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Desenvolvedor Especialista .NET / C\# \| Remoto \| PJ \| Media Tech](https://haszno.com/hu/allasok/kulso/517210) – Brazil · **65**
+- [Desenvolvedor Especialista .NET / C\# \| Remoto \| PJ \| Media Tech](https://haszno.com/hu/allasok/kulso/517210) – Brazil · **63**
 
 ## VosCours (3)
 

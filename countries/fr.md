@@ -1,10 +1,10 @@
 # France – Franciaország
 
-674 open jobs · 82 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
+674 open jobs · 82 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Chef de projet évènementiel stagiaire F/H](https://haszno.com/hu/allasok/kulso/683055) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage - Assistant.e Approvisionnements (F/H)](https://haszno.com/hu/allasok/kulso/683056) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
@@ -25,7 +25,6 @@
 - [Consultant Chef de projet technique – Sondes et collecte F/H](https://haszno.com/hu/allasok/kulso/670601) – Orange S.A. France – Franta · **76** · 🆕
 - [Chargé d'analyse de données F/H](https://haszno.com/hu/allasok/kulso/670603) – Orange S.A. France – Franta · **74** · 🆕
 - [Consultant junior Ingénieur Messaging SMS/MMS (XMS) F/H](https://haszno.com/hu/allasok/kulso/670604) – Orange S.A. France – Franta · **74** · 🆕
-- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – Semperis – France · remote · **76** · 🆕
 
 ## 360Learning (1)
 
@@ -1006,7 +1005,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – France · remote · **76** · 🆕
+- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – France · remote · **76**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602141) – France · remote · **72**
 
 ## Septeo (1)

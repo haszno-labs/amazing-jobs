@@ -391,7 +391,7 @@ Haszno Score: **68**/100
 
 ## Umicore (25)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Belgia · **74**
 - [O&amp;O Project Chemist Technisch EOM](https://haszno.com/hu/allasok/kulso/622063) – Belgia · **69**
@@ -410,11 +410,11 @@ Haszno Score: **72**/100
 - [Reliability Engineer](https://haszno.com/hu/allasok/kulso/548701) – Belgia · **72**
 - [Operational Maintenance Manager](https://haszno.com/hu/allasok/kulso/545896) – Belgia · **72**
 - [EHS security coordinator](https://haszno.com/hu/allasok/kulso/545889) – Belgia · **72**
-- [Mechanisch Ontwerper](https://haszno.com/hu/allasok/kulso/544971) – Belgia · **74**
-- [Beheerder automatisatie](https://haszno.com/hu/allasok/kulso/544970) – Belgia · **74**
-- [Technisch Medewerker Installaties](https://haszno.com/hu/allasok/kulso/544744) – Belgia · **74**
-- [Bewakingsagent Onthaal + IVP](https://haszno.com/hu/allasok/kulso/544743) – Belgia · **74**
-- [Coördinator Projectondersteuning](https://haszno.com/hu/allasok/kulso/544742) – Belgia · **74**
+- [Mechanisch Ontwerper](https://haszno.com/hu/allasok/kulso/544971) – Belgia · **72**
+- [Beheerder automatisatie](https://haszno.com/hu/allasok/kulso/544970) – Belgia · **72**
+- [Technisch Medewerker Installaties](https://haszno.com/hu/allasok/kulso/544744) – Belgia · **72**
+- [Bewakingsagent Onthaal + IVP](https://haszno.com/hu/allasok/kulso/544743) – Belgia · **72**
+- [Coördinator Projectondersteuning](https://haszno.com/hu/allasok/kulso/544742) – Belgia · **72**
 - [Project chemist Pb-Cu](https://haszno.com/hu/allasok/kulso/544004) – Belgia · **74**
 - [Procesingenieur Recycling Technologies](https://haszno.com/hu/allasok/kulso/543347) – Belgia · **74**
 - [Werkvoorbereider Piping](https://haszno.com/hu/allasok/kulso/543032) – Belgia · **74**

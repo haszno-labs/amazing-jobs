@@ -4368,7 +4368,7 @@ Haszno Score: **75**/100
 - [Sales Development Representative (SDR) — Agent Network (Outbound)](https://haszno.com/hu/allasok/kulso/519879) – remote · **81**
 - [Customer Success Manager — Agent Partners](https://haszno.com/hu/allasok/kulso/519878) – remote · **81**
 - [Sales Closer](https://haszno.com/hu/allasok/kulso/403582) – remote · **81**
-- [Partnerships Manager – Affiliates &amp; Creators](https://haszno.com/hu/allasok/kulso/399286) – remote · **81**
+- [Partnerships Manager – Affiliates &amp; Creators](https://haszno.com/hu/allasok/kulso/399286) – remote · **78**
 - [Head of Outbound Sales](https://haszno.com/hu/allasok/kulso/50581) – remote · **74**
 - [Senior AI Product Engineer](https://haszno.com/hu/allasok/kulso/50239) – remote · **74**
 - [Senior Financial Data Analyst / FP&amp;A Business Partner](https://haszno.com/hu/allasok/kulso/50232) – remote · **74**

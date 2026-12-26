@@ -1,10 +1,10 @@
 # Singapore – Szingapúr
 
-70 open jobs · 47 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
+70 open jobs · 47 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Paddle – Singapore · remote · **80** · 🆕
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Bjak – Singapore · remote · **74** · 🆕
@@ -15,7 +15,6 @@
 - [Strategic Advisory Services Senior Consultant (Remote, SGP)](https://haszno.com/hu/allasok/kulso/675574) – Crowdstrike – Singapore · **77** · 🆕
 - [Senior Threat Emulation &amp; Exposure Consultant](https://haszno.com/hu/allasok/kulso/675641) – Crowdstrike – Singapore · **77** · 🆕
 - [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Bjak – Singapore · remote · **76** · 🆕
-- [Senior Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/670289) – Reddit – Singapore · remote · **84** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -252,7 +251,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **84**/100
 
-- [Senior Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/670289) – Singapore · remote · **84** · 🆕
+- [Senior Manager App Dev, APAC](https://haszno.com/hu/allasok/kulso/670289) – Singapore · remote · **84**
 
 ## Relativity (1)
 

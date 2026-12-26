@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-75 open jobs · 59 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+75 open jobs · 59 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Thread Recruitment – Australia · **70** · 🆕
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – Bjak – Australia · remote · **74** · 🆕
@@ -17,7 +17,6 @@
 - [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Welo Global – Australia · remote · **81** · 🆕
 - [Marketing Specialist](https://haszno.com/hu/allasok/kulso/670976) – Merit Medical Systems, Inc. – Australia · **78** · 🆕
 - [Lead IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/671128) – Permhunt – Australia · **73** · 🆕
-- [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – CAI – Australia · remote · **78** · 🆕
 
 ## Actian (1)
 
@@ -98,7 +97,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – Australia · remote · **78** · 🆕
+- [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – Australia · remote · **78**
 
 ## Chrysos Corporation (1)
 
