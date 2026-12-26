@@ -239,10 +239,10 @@ Haszno Score: **74**/100
 
 ## Cresto Safety s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588083) – Banská Bystrica · **77**
-- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588081) – Banská Bystrica · **77**
+- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588083) – Banská Bystrica · **72**
+- [Operátor/ka výroby záchranných a evakuačných zariadení v jednozmennej prevádzke](https://haszno.com/hu/allasok/kulso/588081) – Banská Bystrica · **72**
 
 ## Daejung Europe s.r.o. (2)
 
@@ -568,9 +568,9 @@ Haszno Score: **74**/100
 
 ## Hengstler, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [CNC programátor/CNC programátorka](https://haszno.com/hu/allasok/kulso/579273) – Weinova, Pradiareň, Kežmarok · **73**
+- [CNC programátor/CNC programátorka](https://haszno.com/hu/allasok/kulso/579273) – Weinova, Pradiareň, Kežmarok · **68**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (1)
 

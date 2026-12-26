@@ -563,7 +563,7 @@
 
 ## Egyetem (2)
 
-- [CAFM rendszer operátor](https://haszno.com/hu/allasok/kulso/687532) – Budapesti Corvinus – Egyetem · **70** · 🆕
+- [CAFM rendszer operátor](https://haszno.com/hu/allasok/kulso/687532) – Budapesti Corvinus – Egyetem · **70**
 - [nemzetközi referens](https://haszno.com/hu/allasok/kulso/324273) – Miskolci – Egyetem · **67**
 
 ## Encs (1)
@@ -633,7 +633,7 @@
 
 ## Felsolajos (1)
 
-- [Logisztikai koordinátor](https://haszno.com/hu/allasok/kulso/687652) – Marka Uditogyarto Kft. – Felsolajos · **78** · 🆕
+- [Logisztikai koordinátor](https://haszno.com/hu/allasok/kulso/687652) – Marka Uditogyarto Kft. – Felsolajos · **78**
 
 ## Felsotarkany (1)
 
@@ -766,7 +766,7 @@
 - [Gyorséttermi diákmunka a KFC-ben - Gyula](https://haszno.com/hu/allasok/kulso/629709) – Mads Marton Aron Iskolaszövetkezet – Gyula · **85**
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629867) – Airbus Helicopters Magyarország Korlátolt Felelősségű Társaság – Gyula · **83**
 - [Bolti dolgozó-Gyula (6 órás munkarend)](https://haszno.com/hu/allasok/kulso/644072) – Lidl – Gyula · **84**
-- [Housekeeping vezető](https://haszno.com/hu/allasok/kulso/532527) – Hoforras Udulo és Lakasszovetkezet – Gyula · **83**
+- [Housekeeping vezető](https://haszno.com/hu/allasok/kulso/532527) – Hoforras Udulo és Lakasszovetkezet – Gyula · **81**
 - [Bérszámfejtő, tagi adminisztrátor](https://haszno.com/hu/allasok/kulso/450699) – Hoforras Udulo és Lakasszovetkezet – Gyula · **76**
 - [Head Of Supply Chain and Flow](https://haszno.com/hu/allasok/kulso/383951) – Airbus Helicopters Magyarország Korlátolt Felelősségű Társaság – Gyula · **78**
 - [Angol oktató](https://haszno.com/hu/allasok/kulso/366662) – Bone Teaching Kft. – Gyula · **70**
@@ -959,7 +959,7 @@
 
 ## Kapuvar (4)
 
-- [Üzemelésvezető](https://haszno.com/hu/allasok/kulso/687533) – Pannon Viz Zrt. – Kapuvar · **83** · 🆕
+- [Üzemelésvezető](https://haszno.com/hu/allasok/kulso/687533) – Pannon Viz Zrt. – Kapuvar · **83**
 - [ügyfélponti tanácsadó - KAPUVÁR](https://haszno.com/hu/allasok/kulso/650718) – K H Bank Zrt. – Kapuvar · **85**
 - [Univerzális tanácsadó - Kapuvár](https://haszno.com/hu/allasok/kulso/546173) – Mbh Bank Nyrt. – Kapuvar · **83**
 - [Eladó-pénztáros (Kapuvár)](https://haszno.com/hu/allasok/kulso/261396) – Pepco Hungary Kft. – Kapuvar · **78**
@@ -1699,7 +1699,7 @@
 
 - [Gépi forgácsoló(esztergályos területre)](https://haszno.com/hu/allasok/kulso/687683) – Boss Hungaria Kft. – Sarospatak · **83** · 🆕
 - [kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/644086) – Sárospataki Tankerületi Központ – Sárospatak · **77**
-- [univerzális tanácsadó - Sárospatak](https://haszno.com/hu/allasok/kulso/532541) – K H Bank Zrt. – Sarospatak · **80**
+- [univerzális tanácsadó - Sárospatak](https://haszno.com/hu/allasok/kulso/532541) – K H Bank Zrt. – Sarospatak · **78**
 - [Villanyszerelő elektrotechnikus](https://haszno.com/hu/allasok/kulso/516028) – Boss Hungaria Kft. – Sarospatak · **76**
 - [Tehergépkocsi vezető](https://haszno.com/hu/allasok/kulso/499256) – Mixi Log Szolgáltató Kft. – Sarospatak · **76**
 - [Gépjárművezető](https://haszno.com/hu/allasok/kulso/499257) – Mixi Log Szolgáltató Kft. – Sarospatak · **76**
@@ -1735,7 +1735,7 @@
 - [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/341207) – Magyar Posta Zrt. – Siófok · **75**
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/307789) – Kvv Zrt. – Siófok · **78**
 - [Pályaépítési művezető](https://haszno.com/hu/allasok/kulso/292434) – Mav Palyamukodtetesi Zrt. – Siófok · **83**
-- [Projekt technológus mérnök](https://haszno.com/hu/allasok/kulso/171068) – Kvv Zrt. – Siófok · **73**
+- [Projekt technológus mérnök](https://haszno.com/hu/allasok/kulso/171068) – Kvv Zrt. – Siófok · **69**
 
 ## Slovakia; Budapest (1)
 
@@ -1778,7 +1778,7 @@
 
 ## Szany (1)
 
-- [Fuvarszervező](https://haszno.com/hu/allasok/kulso/409291) – Interfa Butoripari Kft. – Szany · **73**
+- [Fuvarszervező](https://haszno.com/hu/allasok/kulso/409291) – Interfa Butoripari Kft. – Szany · **70**
 
 ## Százhalombatta (10)
 

@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-175 open jobs · 114 companies · Haszno Score 77/100
+176 open jobs · 114 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -202,11 +202,12 @@ Haszno Score: **70**/100
 
 - [Toborzási marketing specialista](https://haszno.com/hu/allasok/kulso/185857) – Budapest · **70**
 
-## EUTALENTS (1)
+## EUTALENTS (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **73**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/696503) – Debrecen · **76**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **76**
 
 ## Fivess Kft. (1)
 

@@ -61,9 +61,9 @@ Haszno Score: **67**/100
 
 ## ANTIK Telecom s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Servisný technik pre inovatívne technológie](https://haszno.com/hu/allasok/kulso/581955) – Košice · **75**
+- [Servisný technik pre inovatívne technológie](https://haszno.com/hu/allasok/kulso/581955) – Košice · **70**
 
 ## ARMOVŇA Galanta s. r. o. (1)
 
@@ -204,10 +204,10 @@ Haszno Score: **71**/100
 
 ## FIRE PREVENTION s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Junior servisný technik EPS a slaboprúdu](https://haszno.com/hu/allasok/kulso/554921) – Bratislava · **80**
-- [Senior servisný technik EPS a slaboprúdu](https://haszno.com/hu/allasok/kulso/554920) – Bratislava · **80**
+- [Junior servisný technik EPS a slaboprúdu](https://haszno.com/hu/allasok/kulso/554921) – Bratislava · **75**
+- [Senior servisný technik EPS a slaboprúdu](https://haszno.com/hu/allasok/kulso/554920) – Bratislava · **75**
 
 ## GOLEM TECH,s.r.o. (2)
 

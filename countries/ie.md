@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-53 open jobs · 39 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+52 open jobs · 39 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -99,9 +99,9 @@ Haszno Score: **71**/100
 
 ## Dropbox (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Senior Client Platform Engineer, Endpoint Platform &amp; Automation](https://haszno.com/hu/allasok/kulso/524893) – Ireland · remote · **80**
+- [Senior Client Platform Engineer, Endpoint Platform &amp; Automation](https://haszno.com/hu/allasok/kulso/524893) – Ireland · remote · **78**
 
 ## Dun &amp; Bradstreet (1)
 
@@ -231,13 +231,12 @@ Haszno Score: **74**/100
 
 - [Financial Crime Compliance Analyst](https://haszno.com/hu/allasok/kulso/665660) – Ireland · remote · **74**
 
-## Twilio (3)
+## Twilio (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **82**
 - [Staff Software Engineer (L4)](https://haszno.com/hu/allasok/kulso/422651) – Ireland · remote · **71**
-- [Software Engineer (L2) Supernetwork](https://haszno.com/hu/allasok/kulso/405799) – Ireland · remote · **72**
 
 ## Valsoft Corporation (1)
 

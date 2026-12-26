@@ -1,13 +1,12 @@
 # Miskolc · Hungary – Magyarország
 
-71 open jobs · 31 companies · Haszno Score 81/100 · 🆕 2 new in 24 h
+71 open jobs · 31 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
-- [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – K H Bank Zrt. – Miskolc · **85** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -128,7 +127,7 @@ Haszno Score: **80**/100
 Haszno Score: **85**/100
 
 - [banki tanácsadó (kkv) - Miskolc](https://haszno.com/hu/allasok/kulso/687690) – Miskolc · **85**
-- [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – Miskolc · **85** · 🆕
+- [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – Miskolc · **85**
 
 ## Ketoil BT (1)
 

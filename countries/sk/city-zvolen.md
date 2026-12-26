@@ -194,10 +194,10 @@ Haszno Score: **57**/100
 
 ## Mister Croissant s. r. o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
 - [Čašník/čašníčka](https://haszno.com/hu/allasok/kulso/645373) – Zvolen · **74**
-- [Ekonóm](https://haszno.com/hu/allasok/kulso/584470) – Námestie SNP, Zvolen · **65**
+- [Ekonóm](https://haszno.com/hu/allasok/kulso/584470) – Námestie SNP, Zvolen · **60**
 
 ## NANTE, s.r.o. (1)
 
@@ -306,9 +306,9 @@ Haszno Score: **53**/100
 
 ## Technická univerzita vo Zvolene (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Pracovník / pracovníčka transferu technológií](https://haszno.com/hu/allasok/kulso/590444) – Zvolen · **64**
+- [Pracovník / pracovníčka transferu technológií](https://haszno.com/hu/allasok/kulso/590444) – Zvolen · **59**
 
 ## TERNO real estate s.r.o. (2)
 

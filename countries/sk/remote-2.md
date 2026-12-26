@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,387 open jobs · 1,255 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+3,388 open jobs · 1,254 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -116,9 +116,9 @@ Haszno Score: **73**/100
 
 ## Velixo (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/406636) – remote · **75**
+- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/406636) – remote · **72**
 
 ## Velsera (1)
 
@@ -729,12 +729,12 @@ Haszno Score: **68**/100
 
 ## Yadimen Consulting Limited (5)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Dynamics 365 CRM Functional Consultant, German speaking (remote, UK or Europe)](https://haszno.com/hu/allasok/kulso/677675) – remote · **89**
 - [Dynamics 365 CRM Functional Consultant, German speaking (Remote, UK or Europe)](https://haszno.com/hu/allasok/kulso/650671) – remote · **89**
 - [OT Compliance Engineer (GxP), Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/203387) – remote · **84**
-- [Redwood RunMyFinance Solution Designer, Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/168920) – remote · **86**
+- [Redwood RunMyFinance Solution Designer, Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/168920) – remote · **82**
 - [Finance Close Automation Solution Designer, Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/50951) – remote · **78**
 
 ## YLD.io (1)

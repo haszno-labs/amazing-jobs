@@ -1,10 +1,10 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-580 open jobs · 140 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
+580 open jobs · 140 companies · Haszno Score 78/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Kávé, jófej csapat, laza hangulat - barista diákmunka a Mammut Starbucks-ban](https://haszno.com/hu/allasok/kulso/687555) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Szolnok Auchan](https://haszno.com/hu/allasok/kulso/687511) – Mads Marton Aron Iskolaszövetkezet – Szolnok · **85** · 🆕
@@ -22,7 +22,6 @@
 - [Diákmunka - FLEET &amp; MOBILITY INTERN](https://haszno.com/hu/allasok/kulso/678527) – MŰISZ Iskolaszövetkezet – Debrecen · **85** · 🆕
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Pannon Work Iskolaszövetkezet – Székesfehérvár · **85** · 🆕
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/678602) – Uni Smart Iskolaszövetkezet – Budapest · **83** · 🆕
-- [Transzferár gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/678691) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -683,7 +682,7 @@ Haszno Score: **82**/100
 - [Wolt futár diákmunka – Mosónmagyaróváron, suli mellett](https://haszno.com/hu/allasok/kulso/601390) – Hungary · **80**
 - [Wolt futár diákmunka – Suli mellett, Sopronba](https://haszno.com/hu/allasok/kulso/601389) – Hungary · **80**
 - [Wolt futár diákmunka – Suli mellett, Tata](https://haszno.com/hu/allasok/kulso/601388) – Tata · **80**
-- [Master Data Management gyakornok - Celanese](https://haszno.com/hu/allasok/kulso/524085) – Budapest · **80**
+- [Master Data Management gyakornok - Celanese](https://haszno.com/hu/allasok/kulso/524085) – Budapest · **78**
 - [Indítsd a napod kávéval – dolgozz baristaként a budaörsi Starbucks-ban! - Diákmunka](https://haszno.com/hu/allasok/kulso/516024) – Budaörs · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Corvin Plaza](https://haszno.com/hu/allasok/kulso/515987) – Budapest · **78**
 - [Csatlakozz a KFC csapatához - Veszprém Tesco DT - Diákmunka](https://haszno.com/hu/allasok/kulso/515986) – Veszprém · **78**
@@ -735,7 +734,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **77**/100
 
-- [Transzferár gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/678691) – Hungary · **77** · 🆕
+- [Transzferár gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/678691) – Hungary · **77**
 - [Pénzügyi adminisztátor - diákmunka](https://haszno.com/hu/allasok/kulso/678524) – Kisber · **85** · 🆕
 - [Könyvelő gyakornok](https://haszno.com/hu/allasok/kulso/670536) – Budapest · **80**
 - [Gyártási és összeszerelési diák munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/660611) – Szeged · **85**

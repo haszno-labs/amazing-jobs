@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/es.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T11:11:40.191Z</updated>
+  <updated>2026-12-26T13:11:29.734Z</updated>
   <entry>
     <title>Programador/a Senior Java (Sevilla) – Sopra Steria</title>
     <id>https://haszno.com/hu/allasok/kulso/689765</id>
@@ -109,6 +109,14 @@
     <published>2026-12-26T06:09:03.000Z</published>
     <updated>2026-12-26T06:09:03.000Z</updated>
     <summary>Spain · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>MSR Project - Spanish (Spain) Quality Control – Welo Global</title>
+    <id>https://haszno.com/hu/allasok/kulso/696095</id>
+    <link href="https://haszno.com/hu/allasok/kulso/696095"/>
+    <published>2026-12-26T04:22:45.000Z</published>
+    <updated>2026-12-26T04:22:45.000Z</updated>
+    <summary>remote · Haszno Score 81/100</summary>
   </entry>
   <entry>
     <title>AI Engineer – TomTom</title>
@@ -397,13 +405,5 @@
     <published>2026-12-23T04:56:51.000Z</published>
     <updated>2026-12-24T10:53:22.670Z</updated>
     <summary>Spain · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Application Security Engineer (m/f/d) - Spain – SoSafe</title>
-    <id>https://haszno.com/hu/allasok/kulso/631253</id>
-    <link href="https://haszno.com/hu/allasok/kulso/631253"/>
-    <published>2026-12-23T03:53:56.000Z</published>
-    <updated>2026-12-23T03:53:56.000Z</updated>
-    <summary>Spain · Haszno Score 77/100</summary>
   </entry>
 </feed>

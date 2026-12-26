@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T11:11:40.191Z</updated>
+  <updated>2026-12-26T13:11:29.734Z</updated>
+  <entry>
+    <title>Staff Software Engineer, Security Platform: Dependency Firewall and Build Security – GitLab</title>
+    <id>https://haszno.com/hu/allasok/kulso/696088</id>
+    <link href="https://haszno.com/hu/allasok/kulso/696088"/>
+    <published>2026-12-26T06:22:06.000Z</published>
+    <updated>2026-12-26T06:22:06.000Z</updated>
+    <summary>remote · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Staff Software Engineer (Go), Security Platform: Secrets Manager – GitLab</title>
+    <id>https://haszno.com/hu/allasok/kulso/696089</id>
+    <link href="https://haszno.com/hu/allasok/kulso/696089"/>
+    <published>2026-12-26T06:21:50.000Z</published>
+    <updated>2026-12-26T06:21:50.000Z</updated>
+    <summary>remote · Haszno Score 81/100</summary>
+  </entry>
   <entry>
     <title>UX/UI Designer – Sopra Steria</title>
     <id>https://haszno.com/hu/allasok/kulso/689789</id>
@@ -389,21 +405,5 @@
     <published>2026-12-23T19:40:28.000Z</published>
     <updated>2026-12-23T19:40:28.000Z</updated>
     <summary>Polonia · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Dentysta / Dentystka (praca w soboty) – Lux Med</title>
-    <id>https://haszno.com/hu/allasok/kulso/645452</id>
-    <link href="https://haszno.com/hu/allasok/kulso/645452"/>
-    <published>2026-12-23T19:39:44.000Z</published>
-    <updated>2026-12-23T19:39:44.000Z</updated>
-    <summary>Polonia · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Dentysta / Dentystka (endodoncja pod mikroskopem) – Lux Med</title>
-    <id>https://haszno.com/hu/allasok/kulso/645453</id>
-    <link href="https://haszno.com/hu/allasok/kulso/645453"/>
-    <published>2026-12-23T19:39:31.000Z</published>
-    <updated>2026-12-23T19:39:31.000Z</updated>
-    <summary>Polonia · Haszno Score 74/100</summary>
   </entry>
 </feed>

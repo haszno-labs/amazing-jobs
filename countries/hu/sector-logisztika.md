@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-374 open jobs · 233 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+374 open jobs · 233 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – MOL Group – Budapest · **80** · 🆕
@@ -15,8 +15,6 @@
 - [NPM Category Buyer](https://haszno.com/hu/allasok/kulso/678559) – Festo Am Kft. – Budapest · **83** · 🆕
 - [Szállítmányozási vezető](https://haszno.com/hu/allasok/kulso/678562) – Starjobs Magyarország Kft. – Budapest · **81** · 🆕
 - [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dorko – Dunakeszi · **70** · 🆕
-- [Logisztikai koordinátor](https://haszno.com/hu/allasok/kulso/687652) – Marka Uditogyarto Kft. – Felsolajos · **78** · 🆕
-- [Raktáros](https://haszno.com/hu/allasok/kulso/687653) – Cabtec Kft. – Kecskemét · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -203,7 +201,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/687653) – Kecskemét · **85** · 🆕
+- [Raktáros](https://haszno.com/hu/allasok/kulso/687653) – Kecskemét · **85**
 - [Operatív beszerző](https://haszno.com/hu/allasok/kulso/571948) – Kecskemét · **80**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/491013) – Szekszárd · **78**
 
@@ -314,9 +312,9 @@ Haszno Score: **86**/100
 
 ## Deutsche Bahn (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **77**
+- [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **80**
 
 ## Dhl Express Hungary Forwarding And Services LLC (1)
 
@@ -702,9 +700,9 @@ Haszno Score: **82**/100
 
 ## Interfa Butoripari Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Fuvarszervező](https://haszno.com/hu/allasok/kulso/409291) – Szany · **73**
+- [Fuvarszervező](https://haszno.com/hu/allasok/kulso/409291) – Szany · **70**
 
 ## Intersnack Magyarország Kft. (2)
 
@@ -897,7 +895,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Logisztikai koordinátor](https://haszno.com/hu/allasok/kulso/687652) – Felsolajos · **78** · 🆕
+- [Logisztikai koordinátor](https://haszno.com/hu/allasok/kulso/687652) – Felsolajos · **78**
 
 ## Marosport Kft. (1)
 

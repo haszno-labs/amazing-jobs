@@ -76,7 +76,7 @@ Haszno Score: **72**/100
 
 ## Colruyt Group (30)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Chauffeur C Machelen](https://haszno.com/hu/allasok/kulso/670663) – Belgia · **74**
 - [Entrepreneur salarié chez Spar](https://haszno.com/hu/allasok/kulso/622090) – Belgia · **69**
@@ -95,7 +95,7 @@ Haszno Score: **72**/100
 - [Service Engineer Ghislenghien](https://haszno.com/hu/allasok/kulso/552609) – Belgia · **72**
 - [Boucher Kalmthout](https://haszno.com/hu/allasok/kulso/552608) – Belgia · **72**
 - [Technicien frigoriste - collaborateur d'atelier](https://haszno.com/hu/allasok/kulso/552605) – Belgia · **72**
-- [Responsable de département Bree - Maaseik](https://haszno.com/hu/allasok/kulso/549660) – Belgia · **72**
+- [Responsable de département Bree - Maaseik](https://haszno.com/hu/allasok/kulso/549660) – Belgia · **67**
 - [Collaborateur en magasin Maaseik](https://haszno.com/hu/allasok/kulso/549476) – Belgia · **72**
 - [Senior IT Project Manager Store Sales](https://haszno.com/hu/allasok/kulso/549475) – Belgia · **72**
 - [Reliability &amp; Maintenance Engineer Fine Food](https://haszno.com/hu/allasok/kulso/549474) – Belgia · **72**
@@ -203,7 +203,7 @@ Haszno Score: **77**/100
 
 ## Janssen Pharmaceutica (34)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Quality Manager Drug Product Intermediates](https://haszno.com/hu/allasok/kulso/670661) – Belgia · **76**
 - [EM/Logistic analyst (2 Shifts)](https://haszno.com/hu/allasok/kulso/670660) – Belgia · **76**
@@ -230,9 +230,9 @@ Haszno Score: **74**/100
 - [Principal Engineer Reliability Engineering](https://haszno.com/hu/allasok/kulso/556134) – Belgia · **67**
 - [PhD Position – Molecular Interactions in Pharmaceutical…](https://haszno.com/hu/allasok/kulso/555047) – Belgia · **76**
 - [Assistent Teamleader Mobile Equipment](https://haszno.com/hu/allasok/kulso/555046) – Belgia · **72**
-- [Sr. Mgr. Clin. Data Acquisition Leader](https://haszno.com/hu/allasok/kulso/549453) – Belgia · **74**
+- [Sr. Mgr. Clin. Data Acquisition Leader](https://haszno.com/hu/allasok/kulso/549453) – Belgia · **69**
 - [Sr. Manager Data &amp; Process Engineering](https://haszno.com/hu/allasok/kulso/549300) – Belgia · **72**
-- [Capacity Manager](https://haszno.com/hu/allasok/kulso/549299) – Belgia · **74**
+- [Capacity Manager](https://haszno.com/hu/allasok/kulso/549299) – Belgia · **69**
 - [Packaging and Device Engineer](https://haszno.com/hu/allasok/kulso/549296) – Belgia · **67**
 - [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/545681) – Belgia · **74**
 - [Global Director, Head of Laboratory Services](https://haszno.com/hu/allasok/kulso/545678) – Belgia · **74**

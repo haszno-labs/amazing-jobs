@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,612 open jobs · 1,291 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
+3,613 open jobs · 1,290 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -455,10 +455,11 @@ Haszno Score: **74**/100
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/248876) – remote · **76**
 - [Ad Monetisation Analyst](https://haszno.com/hu/allasok/kulso/2383) – remote · **67**
 
-## TRM Labs (4)
+## TRM Labs (5)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
+- [Solutions Architect, Onchain Compliance - EMEA](https://haszno.com/hu/allasok/kulso/695978) – remote · **84** · 🆕
 - [Instructional Designer, OSINT Training – TRM Academy](https://haszno.com/hu/allasok/kulso/620783) – remote · **76**
 - [Business Development Executive, Financial Institutions (EMEA)](https://haszno.com/hu/allasok/kulso/422478) – remote · **73**
 - [Blockchain Intelligence Analyst, Transnational Crime Organizations](https://haszno.com/hu/allasok/kulso/405602) – remote · **66**
@@ -769,9 +770,9 @@ Haszno Score: **73**/100
 
 ## Velixo (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/406636) – remote · **75**
+- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/406636) – remote · **72**
 
 ## Velsera (1)
 
@@ -1407,12 +1408,12 @@ Haszno Score: **68**/100
 
 ## Yadimen Consulting Limited (5)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Dynamics 365 CRM Functional Consultant, German speaking (remote, UK or Europe)](https://haszno.com/hu/allasok/kulso/677675) – remote · **89**
 - [Dynamics 365 CRM Functional Consultant, German speaking (Remote, UK or Europe)](https://haszno.com/hu/allasok/kulso/650671) – remote · **89**
 - [OT Compliance Engineer (GxP), Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/203387) – remote · **84**
-- [Redwood RunMyFinance Solution Designer, Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/168920) – remote · **86**
+- [Redwood RunMyFinance Solution Designer, Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/168920) – remote · **82**
 - [Finance Close Automation Solution Designer, Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/50951) – remote · **78**
 
 ## YLD.io (1)

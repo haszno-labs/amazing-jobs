@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-73 open jobs · 50 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+72 open jobs · 49 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -44,9 +44,9 @@ Haszno Score: **76**/100
 
 ## Bitsight (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Forward Deployed Engineer Consultant, Professional Services](https://haszno.com/hu/allasok/kulso/521265) – Portugal · **68**
+- [Forward Deployed Engineer Consultant, Professional Services](https://haszno.com/hu/allasok/kulso/521265) – Portugal · **66**
 
 ## BJAK (1)
 
@@ -112,10 +112,10 @@ Haszno Score: **71**/100
 
 ## Devoteam (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Investment Sector \| Senior Smart Automation &amp; Angentic AI Dev](https://haszno.com/hu/allasok/kulso/671700) – Porto, Portugal · **78**
-- [Nearshore Sector \| Full Stack &amp; Mobile Engineer (.NET Core, React, Capacitor)](https://haszno.com/hu/allasok/kulso/521253) – Portugal · **72**
+- [Nearshore Sector \| Full Stack &amp; Mobile Engineer (.NET Core, React, Capacitor)](https://haszno.com/hu/allasok/kulso/521253) – Portugal · **70**
 
 ## EDP (1)
 
@@ -133,7 +133,7 @@ Haszno Score: **73**/100
 - [EDP Professional Internship\_Sistemas Digitais e…](https://haszno.com/hu/allasok/kulso/622126) – Portugalia · **69**
 - [EDP Professional Internship\_Subestações-Engenharia Norte](https://haszno.com/hu/allasok/kulso/622120) – Portugalia · **69**
 - [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**
-- [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **72**
+- [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **67**
 - [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **78**
 - [EDP Professional Internship\_Ventures](https://haszno.com/hu/allasok/kulso/548299) – Portugalia · **74**
 
@@ -149,12 +149,6 @@ Haszno Score: **68**/100
 
 - [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/537337) – Portugal · remote · **71**
 - [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/477262) – Portugal · **65**
-
-## Five9 (1)
-
-Haszno Score: **73**/100
-
-- [Staff Information Security Engineer](https://haszno.com/hu/allasok/kulso/422676) – Portugal · remote · **73**
 
 ## Flosum (1)
 
@@ -323,9 +317,9 @@ Haszno Score: **71**/100
 
 ## Velocix Solutions USA Inc. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/521302) – Portugal · **78**
+- [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/521302) – Portugal · **76**
 
 ## Visor.ai (1)
 

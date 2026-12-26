@@ -1,11 +1,13 @@
 # Brazil – Brazília
 
-348 open jobs · 216 companies · Haszno Score 71/100 · 🆕 18 new in 24 h
+347 open jobs · 214 companies · Haszno Score 71/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
+- [Senior Backend Software Engineer \| Identity Foundations](https://haszno.com/hu/allasok/kulso/696322) – Wellhub – Brazil · remote · **76** · 🆕
+- [Mid-level Backend Software Engineer \| Professional Services](https://haszno.com/hu/allasok/kulso/696323) – Wellhub – Brazil · remote · **80** · 🆕
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/688741) – Welo Global – Brazil · remote · **81** · 🆕
 - [Sr. Clinical Research Associate (Brazil)](https://haszno.com/hu/allasok/kulso/688769) – Alimentiv – Brazil · remote · **83** · 🆕
 - [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/684413) – Hand Talk – Brazil · **73** · 🆕
@@ -208,9 +210,9 @@ Haszno Score: **70**/100
 
 ## BEON.tech (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [React + Python Engineer](https://haszno.com/hu/allasok/kulso/521282) – Brazil · **70**
+- [React + Python Engineer](https://haszno.com/hu/allasok/kulso/521282) – Brazil · **68**
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/485501) – Brazil · **68**
 
 ## Berlitz (1)
@@ -228,9 +230,9 @@ Haszno Score: **68**/100
 
 ## Binance (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Community and Events Specialist](https://haszno.com/hu/allasok/kulso/525137) – Brazil · remote · **75**
+- [Community and Events Specialist](https://haszno.com/hu/allasok/kulso/525137) – Brazil · remote · **73**
 
 ## Bizmoni Corp. (1)
 
@@ -539,12 +541,6 @@ Haszno Score: **65**/100
 Haszno Score: **69**/100
 
 - [Pipeline - Engenheiro de IA](https://haszno.com/hu/allasok/kulso/567319) – Blumenau, Santa Catarina, Brazil · **69**
-
-## Fastly (1)
-
-Haszno Score: **71**/100
-
-- [Director of Partnerships - Brazil](https://haszno.com/hu/allasok/kulso/455839) – Brazil · remote · **71**
 
 ## Fatorial Investimentos AAI (1)
 
@@ -1027,14 +1023,13 @@ Haszno Score: **72**/100
 - [Senior Analytics Engineer - Lending](https://haszno.com/hu/allasok/kulso/666461) – Brazil · **75**
 - [Especialista em SEO e Operações com IA](https://haszno.com/hu/allasok/kulso/477319) – Brazil · **68**
 
-## Oowlish Technology (4)
+## Oowlish Technology (3)
 
 Haszno Score: **75**/100
 
 - [AWS Cloud Engineer](https://haszno.com/hu/allasok/kulso/476769) – Brazil · remote · **75**
 - [Azure Cloud Engineer](https://haszno.com/hu/allasok/kulso/476767) – Brazil · remote · **75**
 - [Senior Java Engineer (AWS &amp; Microservices)](https://haszno.com/hu/allasok/kulso/476765) – Brazil · remote · **75**
-- [Senior IBM Business Automation Workflow (BAW) Developer](https://haszno.com/hu/allasok/kulso/455804) – Brazil · remote · **75**
 
 ## Orbia (1)
 
@@ -1053,12 +1048,6 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [SAP Observability Engineer \| 100% Remoto](https://haszno.com/hu/allasok/kulso/533902) – Brazil · **65**
-
-## Pattern (1)
-
-Haszno Score: **66**/100
-
-- [Customer Success – Ecommerce Performance Marketing](https://haszno.com/hu/allasok/kulso/460127) – Brazil · remote · **66**
 
 ## Perform (2)
 
@@ -1419,15 +1408,17 @@ Haszno Score: **73**/100
 
 - [TikTok Shop &amp; E-Commerce Growth Lead](https://haszno.com/hu/allasok/kulso/657454) – Brazil · **73**
 
-## Wellhub (6)
+## Wellhub (8)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Mid-level Backend Software Engineer \| Professional Services](https://haszno.com/hu/allasok/kulso/696323) – Brazil · remote · **80** · 🆕
+- [Senior Backend Software Engineer \| Identity Foundations](https://haszno.com/hu/allasok/kulso/696322) – Brazil · remote · **76** · 🆕
 - [Programs Manager - Client Revenue Growth](https://haszno.com/hu/allasok/kulso/533405) – Brazil · remote · **71**
 - [Senior Backend Software Engineer \| Identity Experience](https://haszno.com/hu/allasok/kulso/533400) – Brazil · remote · **73**
-- [Senior Backend Software Engineer \| GPS](https://haszno.com/hu/allasok/kulso/525135) – Brazil · remote · **71**
-- [Technical Manager - Platform Services Mobile Foundations](https://haszno.com/hu/allasok/kulso/525132) – Brazil · remote · **73**
-- [Senior Backend Software Engineer \| GPS](https://haszno.com/hu/allasok/kulso/521255) – Brazil · **72**
+- [Senior Backend Software Engineer \| GPS](https://haszno.com/hu/allasok/kulso/525135) – Brazil · remote · **69**
+- [Technical Manager - Platform Services Mobile Foundations](https://haszno.com/hu/allasok/kulso/525132) – Brazil · remote · **71**
+- [Senior Backend Software Engineer \| GPS](https://haszno.com/hu/allasok/kulso/521255) – Brazil · **70**
 - [Senior Salesforce Engineer \| Resellers Team](https://haszno.com/hu/allasok/kulso/500313) – Brazil · remote · **71**
 
 ## Welo Global (6)

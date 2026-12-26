@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-140 open jobs · 88 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+141 open jobs · 89 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -220,6 +220,12 @@ Haszno Score: **81**/100
 Haszno Score: **50**/100
 
 - [Obsluha dřevoobráběcích strojů](https://haszno.com/hu/allasok/kulso/564674) – Buk · **50**
+
+## Egis Pharmaceuticals PLC (1)
+
+Haszno Score: **88**/100
+
+- [Junior törzskönyvező dokumentátor](https://haszno.com/hu/allasok/kulso/696502) – Budapest · **88**
 
 ## Envirotis Holding Zrt. (1)
 

@@ -98,9 +98,9 @@ Haszno Score: **63**/100
 
 ## Kallis, s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Náborár/ka + administratívna práca](https://haszno.com/hu/allasok/kulso/588290) – Sládkovičova, Ružomberok · **75**
+- [Náborár/ka + administratívna práca](https://haszno.com/hu/allasok/kulso/588290) – Sládkovičova, Ružomberok · **70**
 - [Fakturant/fakturantka + administratíva](https://haszno.com/hu/allasok/kulso/588275) – Sládkovičova 248/8, Ružomberok · **75**
 
 ## Kaufland Slovenská republika v.o.s. (1)

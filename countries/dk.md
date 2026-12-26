@@ -1,6 +1,6 @@
 # Denmark – Dánia
 
-15 open jobs · 13 companies · Haszno Score 71/100
+14 open jobs · 13 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,12 +16,11 @@ Haszno Score: **75**/100
 
 - [Field Service Engineer - Remote from Copenhagen area](https://haszno.com/hu/allasok/kulso/525570) – Denmark · **75**
 
-## Databricks (2)
+## Databricks (1)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
 - [Strategic Account Executive, Life Science](https://haszno.com/hu/allasok/kulso/679343) – Denmark · remote · **80**
-- [Solutions Architect](https://haszno.com/hu/allasok/kulso/405795) – Denmark · remote · **70**
 
 ## Deloitte (1)
 

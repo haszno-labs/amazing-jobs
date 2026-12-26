@@ -220,9 +220,9 @@ Haszno Score: **79**/100
 
 ## Šalátovo Hormi s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Výroba Studenej Kuchyne](https://haszno.com/hu/allasok/kulso/595048) – Malacky · **60**
+- [Výroba Studenej Kuchyne](https://haszno.com/hu/allasok/kulso/595048) – Malacky · **55**
 
 ## Snop Automotive Malacky, a. s. (1)
 

@@ -110,9 +110,9 @@ Haszno Score: **69**/100
 
 ## DHL Express (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **61**
+- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **59**
 
 ## EUROHOTEL a.s. (1)
 
@@ -440,9 +440,9 @@ Haszno Score: **70**/100
 
 ## Starbucks (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **69**
+- [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **64**
 - [Kaviareň STARBUCKS Žilina hľadá nových Baristov!](https://haszno.com/hu/allasok/kulso/546753) – Žilina · **72**
 
 ## Tatry mountain resorts, a.s. (13)
@@ -471,14 +471,14 @@ Haszno Score: **74**/100
 
 ## TRINITY HOTELS, s.r.o. (6)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Head of F&amp;B m/ž - Atrium Hotel, Nový Smokovec](https://haszno.com/hu/allasok/kulso/651140) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **82**
 - [Head of F&amp;B m/ž - Atrium Hotel, Nový Smokovec](https://haszno.com/hu/allasok/kulso/595236) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **73**
 - [Rozdávaj úsmevy s nami! Hľadáme animátora/animátorku do MiniMe, detského kútika v Hoteli SITNO \*\*\*\*](https://haszno.com/hu/allasok/kulso/584249) – Hotel Sitno, Vyhne · **84**
 - [À la carte kuchár / kuchárka v hoteli Sitno\*\*\*\* vo Vyhniach](https://haszno.com/hu/allasok/kulso/584245) – Hotel Sitno, Vyhne · **84**
 - [Zástupca/kyňa vedúcej chyžných a upratovačiek (zástup Gazdinej Housekeeping) - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/576596) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **79**
-- [Barman/ka, čašník/čka - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/555733) – Vysoké Tatry-Starý Smokovec · **79**
+- [Barman/ka, čašník/čka - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/555733) – Vysoké Tatry-Starý Smokovec · **74**
 
 ## Trnavská viecha (1)
 

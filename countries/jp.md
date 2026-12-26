@@ -105,9 +105,9 @@ Haszno Score: **72**/100
 
 ## Intel Corporation (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Sr. Substrates Development and Ramp Engineer](https://haszno.com/hu/allasok/kulso/521267) – Japan · **68**
+- [Sr. Substrates Development and Ramp Engineer](https://haszno.com/hu/allasok/kulso/521267) – Japan · **66**
 
 ## Medtronic (1)
 

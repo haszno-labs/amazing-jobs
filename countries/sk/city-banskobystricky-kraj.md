@@ -73,9 +73,9 @@ Haszno Score: **75**/100
 
 ## INCAR, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Vodič/ka okres Krupina](https://haszno.com/hu/allasok/kulso/566289) – Banskobystrický kraj · **80**
+- [Vodič/ka okres Krupina](https://haszno.com/hu/allasok/kulso/566289) – Banskobystrický kraj · **75**
 
 ## ISMONT, s.r.o. (2)
 

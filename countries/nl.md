@@ -1,12 +1,13 @@
 # Netherlands – Hollandia
 
-173 open jobs · 62 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+174 open jobs · 63 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/693695) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
+- [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/696082) – Samsara – Netherlands · remote · **78** · 🆕
 - [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Sopra Steria – Netherlands · **67** · 🆕
 - [Test\_621](https://haszno.com/hu/allasok/kulso/689806) – Sopra Steria – Netherlands · **77** · 🆕
 - [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – McDermott – Netherlands · **73** · 🆕
@@ -217,9 +218,9 @@ Haszno Score: **73**/100
 
 ## ING Group (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [IT Area Lead III - Business Lending](https://haszno.com/hu/allasok/kulso/545457) – Netherlands · **64**
+- [IT Area Lead III - Business Lending](https://haszno.com/hu/allasok/kulso/545457) – Netherlands · **59**
 
 ## International Comprehensive Care Association (1)
 
@@ -377,6 +378,12 @@ Haszno Score: **75**/100
 - [Zariaďte si prácu bez nočných! Práca v sklade - vychystávanie objednávok nábytku v Holandsku – iba denné zmeny](https://haszno.com/hu/allasok/kulso/592492) – Raamsdonksveer, Holandsko · **75**
 - [Staňte sa kľúčovým členom nášho tímu v Holandsku - hľadáme koordinátora](https://haszno.com/hu/allasok/kulso/590266) – Roosendaal, Holandsko · **75**
 
+## Samsara (1)
+
+Haszno Score: **78**/100
+
+- [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/696082) – Netherlands · remote · **78** · 🆕
+
 ## Sollit (1)
 
 Haszno Score: **65**/100
@@ -454,10 +461,10 @@ Haszno Score: **74**/100
 
 ## Veeam Software (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/533907) – Netherlands · **72**
-- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/524890) – Netherlands · remote · **80**
+- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/524890) – Netherlands · remote · **78**
 
 ## VluchtelingenWerk \| Vrijwilligers (1)
 

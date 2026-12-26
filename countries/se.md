@@ -1,13 +1,28 @@
 # Sweden – Svédország
 
-11,076 open jobs · 2,477 companies · Haszno Score 74/100 · 🆕 87 new in 24 h
+11,089 open jobs · 2,480 companies · Haszno Score 74/100 · 🆕 95 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (87)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (95)
 
+- [Produktionsledare](https://haszno.com/hu/allasok/kulso/695469) – Linköpings Förnicklings Aktiebolag – Linköping · **69** · 🆕
+- [Företagssköterska till Stegeholm i Västervik](https://haszno.com/hu/allasok/kulso/695468) – Stegeholmshälsan Aktiebolag – Västervik · **69** · 🆕
+- [Bärgare till Assistansbolaget (Göteborg)](https://haszno.com/hu/allasok/kulso/695467) – Assistansbolaget Försäkring Sverige AB – Göteborg · **77** · 🆕
+- [Extrajobb på lager i Kungsängen – dagtid](https://haszno.com/hu/allasok/kulso/695466) – Pokayoke AB – Stockholm · **82** · 🆕
+- [Vi söker engagerade lagermedarbetare till Kungsängen](https://haszno.com/hu/allasok/kulso/695465) – Pokayoke AB – Stockholm · **82** · 🆕
+- [Anestesisjuksköterska med arbetsledande funktion till EPOS, Sala](https://haszno.com/hu/allasok/kulso/695470) – REGION VÄSTMANLAND – Sala · **74** · 🆕
+- [Ett sommarjobb att minnas - Umeå](https://haszno.com/hu/allasok/kulso/695471) – Aleva Sverige AB – Umeå · **82** · 🆕
+- [Ett sommarjobb att minnas - Backen](https://haszno.com/hu/allasok/kulso/695472) – Aleva Sverige AB – Umeå · **82** · 🆕
+- [Ett sommarjobb att minnas - Nordmaling](https://haszno.com/hu/allasok/kulso/695473) – Aleva Sverige AB – Nordmaling · **82** · 🆕
+- [Bartender](https://haszno.com/hu/allasok/kulso/695474) – Vau de ville Aktiebolag – Stockholm · **68** · 🆕
+- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695475) – Getdet AB – Malmö · **78** · 🆕
+- [Ett sommarjobb att minnas - Holmsund](https://haszno.com/hu/allasok/kulso/695476) – Aleva Sverige AB – Umeå · **82** · 🆕
+- [Gör skillnad i sommar i hemstädet på Aleva omsorg!](https://haszno.com/hu/allasok/kulso/695477) – Aleva Sverige AB – Umeå · **82** · 🆕
+- [Taxiförare](https://haszno.com/hu/allasok/kulso/695478) – Haninge Taxi AB – Sweden · **68** · 🆕
+- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695479) – Getdet AB – Örebro · **78** · 🆕
 - [Extrajobb på lager - Västerås](https://haszno.com/hu/allasok/kulso/694362) – STB Stockholm AB – Västerås · **80** · 🆕
 - [Butiksmedarbetare (extrajobb) - Malmö](https://haszno.com/hu/allasok/kulso/694361) – STB Stockholm AB – Malmö · **82** · 🆕
 - [Butiksmedarbetare (extrajobb) - Linköping](https://haszno.com/hu/allasok/kulso/694360) – STB Stockholm AB – Linköping · **80** · 🆕
@@ -16,7 +31,7 @@
 - [Lagerpersonal i Norrköping sökes](https://haszno.com/hu/allasok/kulso/694357) – Astani Wear AB – Norrköping · **80** · 🆕
 - [Butikspersonal i Örebro sökes](https://haszno.com/hu/allasok/kulso/694356) – Astani Wear AB – Örebro · **80** · 🆕
 - [Vi söker lagerarbetare till Lund](https://haszno.com/hu/allasok/kulso/694355) – Astani Wear AB – Lund · **80** · 🆕
-- [Kock](https://haszno.com/hu/allasok/kulso/694354) – Vau de ville Aktiebolag – Stockholm · **65** · 🆕
+- [Kock](https://haszno.com/hu/allasok/kulso/694354) – Vau de ville Aktiebolag – Stockholm · **68** · 🆕
 - [Billackerare (slipare) sökes till Sörens Billack i Växjö](https://haszno.com/hu/allasok/kulso/694353) – Sörens Billack Växjö AB – Växjö · **75** · 🆕
 - [PRISMA Security söker Väktare för Ambassad bevakning](https://haszno.com/hu/allasok/kulso/694363) – PRISMA SECURITY AB – Stockholm · **80** · 🆕
 - [PRISMA Security söker Väktare för Stationär bevakning](https://haszno.com/hu/allasok/kulso/694364) – PRISMA SECURITY AB – Stockholm · **80** · 🆕
@@ -30,25 +45,10 @@
 - [Senior Supply Chain Management Specialist Microsoft Dynamics 365 F&amp;O](https://haszno.com/hu/allasok/kulso/689817) – Sopra Steria – Sweden · **77** · 🆕
 - [Utvecklare C++](https://haszno.com/hu/allasok/kulso/689837) – Sopra Steria – Sweden · **77** · 🆕
 - [Systemutvecklare .NET](https://haszno.com/hu/allasok/kulso/689836) – Sopra Steria – Sweden · **77** · 🆕
+- [Certificate Authority Program Steward](https://haszno.com/hu/allasok/kulso/696094) – Mozilla – Sweden · remote · **80** · 🆕
 - [Receptionist](https://haszno.com/hu/allasok/kulso/685269) – Palmyra klinik AB – Helsingborg · **67** · 🆕
 - [Svetsare till Starke Arvid](https://haszno.com/hu/allasok/kulso/685270) – Bahusia Personalförmedling AB – Uddevalla · **80** · 🆕
-- [CAM Engineer till UFAB](https://haszno.com/hu/allasok/kulso/685271) – Bahusia Personalförmedling AB – Uddevalla · **80** · 🆕
-- [Undersköterska till Lågtröskelmottagningen](https://haszno.com/hu/allasok/kulso/683038) – REGION VÄSTMANLAND – Västerås · **74** · 🆕
-- [Senior jurist sökes till H I Juristbyrå i Göteborg](https://haszno.com/hu/allasok/kulso/683037) – H I JURISTBYRÅ AB – Göteborg · **77** · 🆕
-- [Bageri Ansvarig](https://haszno.com/hu/allasok/kulso/683039) – Löfgrens Bröd &amp; Fika AB – Kungälv · **77** · 🆕
-- [IT-tekniker till loggplattformen](https://haszno.com/hu/allasok/kulso/683040) – Arbetsförmedlingen – Östersund · **74** · 🆕
-- [Förvaltningsledare till Kriminalvårdens Fastighetsavdelning](https://haszno.com/hu/allasok/kulso/683041) – Kriminalvården – Stockholm · **74** · 🆕
-- [Vi söker parkarbetare till vår-, sommar-, och höstsäsongen](https://haszno.com/hu/allasok/kulso/683042) – Stockholms kommun – Stockholm · **74** · 🆕
-- [Undersköterska, Västra centrum hemtjänst](https://haszno.com/hu/allasok/kulso/683043) – Umeå kommun – Umeå · **74** · 🆕
-- [Sommarjobb på stranden - Bartender till Surflogiet Gotland 2027](https://haszno.com/hu/allasok/kulso/683049) – Surflogiet AB – Gotland · **82** · 🆕
-- [Sommarjobb på stranden - Disk &amp; barback till Surflogiet Gotland 2027](https://haszno.com/hu/allasok/kulso/683048) – Surflogiet AB – Gotland · **82** · 🆕
-- [Sommarjobb på stranden - Runner till Surflogiet Gotland 2027](https://haszno.com/hu/allasok/kulso/683047) – Surflogiet AB – Gotland · **82** · 🆕
-- [Sommarjobb på stranden - Hovmästare till Surflogiet Gotland 2027](https://haszno.com/hu/allasok/kulso/683046) – Surflogiet AB – Gotland · **82** · 🆕
-- [Sommarjobb på stranden - Servis till Surflogiet Gotland 2027](https://haszno.com/hu/allasok/kulso/683045) – Surflogiet AB – Gotland · **82** · 🆕
-- [Innesäljare Prenumeration B2B centralt i Lund](https://haszno.com/hu/allasok/kulso/683044) – Pauser Media Aktiebolag – Lund · **72** · 🆕
-- [Brinner du för att lära ut? Sök till att bli Studiecoach idag!](https://haszno.com/hu/allasok/kulso/683050) – Plugo Learn Handelsbolag – Jönköping · **69** · 🆕
-- [Golvslipare Sökes](https://haszno.com/hu/allasok/kulso/683051) – Nordic Exklusiva Golv AB – Landskrona · **75** · 🆕
-- … 47 more, marked 🆕 in the company list (all parts)
+- … 55 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -135,10 +135,10 @@ Haszno Score: **62**/100
 
 ## A.R.C Fastighetspartner AB (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Fastighetstekniker - Södra Stockholm](https://haszno.com/hu/allasok/kulso/608561) – Stockholm · **80**
-- [Fastighetstekniker - Norra Stockholm](https://haszno.com/hu/allasok/kulso/608541) – Solna · **80**
+- [Fastighetstekniker - Södra Stockholm](https://haszno.com/hu/allasok/kulso/608561) – Stockholm · **75**
+- [Fastighetstekniker - Norra Stockholm](https://haszno.com/hu/allasok/kulso/608541) – Solna · **75**
 
 ## AAK AB (publ) (1)
 
@@ -160,9 +160,9 @@ Haszno Score: **72**/100
 
 ## AB Borås Kristna Skola (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Lärare i franska åk 6-9](https://haszno.com/hu/allasok/kulso/608608) – Borås · **70**
+- [Lärare i franska åk 6-9](https://haszno.com/hu/allasok/kulso/608608) – Borås · **65**
 
 ## AB Bostaden i Umeå (1)
 
@@ -191,23 +191,23 @@ Haszno Score: **77**/100
 
 ## AB Effektiv Väst (9)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Supporttekniker till ACG Pulse i Borås](https://haszno.com/hu/allasok/kulso/608289) – Borås · **82**
-- [Försäljningschef till Modexa i Borås](https://haszno.com/hu/allasok/kulso/607911) – Borås · **82**
-- [Materialhanterare till kund i Örebro](https://haszno.com/hu/allasok/kulso/607527) – Örebro · **82**
-- [Livsmedelsarbetare till kund i Varberg](https://haszno.com/hu/allasok/kulso/607281) – Varberg · **82**
-- [Extrajobb till lager i Varberg](https://haszno.com/hu/allasok/kulso/607240) – Varberg · **82**
-- [SERVICEKOORDINATOR TILL HANTER INGENJÖRSTEKNIK I GÅNGHESTER](https://haszno.com/hu/allasok/kulso/605775) – Borås · **82**
+- [Supporttekniker till ACG Pulse i Borås](https://haszno.com/hu/allasok/kulso/608289) – Borås · **77**
+- [Försäljningschef till Modexa i Borås](https://haszno.com/hu/allasok/kulso/607911) – Borås · **77**
+- [Materialhanterare till kund i Örebro](https://haszno.com/hu/allasok/kulso/607527) – Örebro · **77**
+- [Livsmedelsarbetare till kund i Varberg](https://haszno.com/hu/allasok/kulso/607281) – Varberg · **77**
+- [Extrajobb till lager i Varberg](https://haszno.com/hu/allasok/kulso/607240) – Varberg · **77**
+- [SERVICEKOORDINATOR TILL HANTER INGENJÖRSTEKNIK I GÅNGHESTER](https://haszno.com/hu/allasok/kulso/605775) – Borås · **77**
 - [Teknisk säljare till ACG Pulse i Borås](https://haszno.com/hu/allasok/kulso/586706) – Borås · **77**
 - [Lagermedabetare till kund i Tyresö](https://haszno.com/hu/allasok/kulso/541639) – Stockholm · **75**
 - [Innesäljare med ansvar för kundtjänst Till Horreds Möbel i Horred](https://haszno.com/hu/allasok/kulso/541209) – Varberg · **75**
 
 ## AB Eidar, Trollhättans bostadsbolag (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Projektledare bygg](https://haszno.com/hu/allasok/kulso/607787) – Trollhättan · **77**
+- [Projektledare bygg](https://haszno.com/hu/allasok/kulso/607787) – Trollhättan · **72**
 
 ## AB Husherren Fastigheter (1)
 
@@ -241,9 +241,9 @@ Haszno Score: **72**/100
 
 ## AB Svenska Spel (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Chef Cyber Security Operations](https://haszno.com/hu/allasok/kulso/607890) – Gotland · **77**
+- [Chef Cyber Security Operations](https://haszno.com/hu/allasok/kulso/607890) – Gotland · **72**
 
 ## AB Varbergs Ungdomshem (1)
 
@@ -327,7 +327,7 @@ Haszno Score: **78**/100
 - [Pysslingen Förskolor i Bromma &amp; Hässelby söker timvikarier](https://haszno.com/hu/allasok/kulso/610370) – Stockholm · **82**
 - [Vi söker lärare i Svenska och SO till Noblaskolan Saltsjö-Boo](https://haszno.com/hu/allasok/kulso/610334) – Nacka · **82**
 - [Gymnasielärare i medieämnen inkl ansvar för sociala medier, 60% vikariat](https://haszno.com/hu/allasok/kulso/610320) – Göteborg · **82**
-- [Procivitas Uppsala söker lärare i historia och samhällskunskap 20-40%](https://haszno.com/hu/allasok/kulso/605838) – Uppsala · **82**
+- [Procivitas Uppsala söker lärare i historia och samhällskunskap 20-40%](https://haszno.com/hu/allasok/kulso/605838) – Uppsala · **77**
 - [Vi söker lärare i Engelska till Vittra Brotorp](https://haszno.com/hu/allasok/kulso/590170) – Sundbyberg · **77**
 - [Lärare - korttidsvikariat](https://haszno.com/hu/allasok/kulso/590147) – Halmstad · **77**
 - [Vi söker heltidsmentor till Drottning Blankas Gymnasieskola Odin i Göteborg](https://haszno.com/hu/allasok/kulso/590139) – Göteborg · **77**
@@ -368,7 +368,7 @@ Haszno Score: **78**/100
 
 ## Academic Work Sweden AB (105)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Kommersiell inköpare med fokus på sourcing till Rondo Plast!](https://haszno.com/hu/allasok/kulso/677954) – Ystad · **82** · 🆕
 - [Maskinansvarig till Metso i Kil](https://haszno.com/hu/allasok/kulso/640538) – Kil · **82**
@@ -396,21 +396,21 @@ Haszno Score: **79**/100
 - [Junior IT-säljare till konsultbolag i Stockholm](https://haszno.com/hu/allasok/kulso/610491) – Stockholm · **82**
 - [Elektroniktekniker med koordineringsansvar!](https://haszno.com/hu/allasok/kulso/610396) – Göteborg · **82**
 - [Extrajobb inom internservice/vaktmästeri!](https://haszno.com/hu/allasok/kulso/610306) – Hässleholm · **82**
-- [CFO / Ekonomichef till Svensk Fordonsladdning i Rättvik](https://haszno.com/hu/allasok/kulso/608533) – Rättvik · **82**
-- [Projektledare för kontorsflytt](https://haszno.com/hu/allasok/kulso/608379) – Stockholm · **82**
-- [Marknadskoordinator till internationellt bolag!](https://haszno.com/hu/allasok/kulso/608263) – Göteborg · **82**
-- [Junior produktionsingenjör inom vattenkraft och elhandel](https://haszno.com/hu/allasok/kulso/608145) – Sundsvall · **82**
-- [IT-tekniker med fokus på support &amp; automatisering av arbetsflöden](https://haszno.com/hu/allasok/kulso/607919) – Göteborg · **84**
-- [Deltidare med vana av Fortnox till redovisningsbyrå i Norrköping](https://haszno.com/hu/allasok/kulso/607795) – Norrköping · **82**
-- [Nattpigg student till bedrägerienheten hos Entercard!](https://haszno.com/hu/allasok/kulso/607695) – Stockholm · **82**
-- [Finance and Operations Specialist med fokus på Order-to-Cash till IPercept](https://haszno.com/hu/allasok/kulso/607415) – Stockholm · **82**
-- [Säljare inom employer branding till HelloLilly](https://haszno.com/hu/allasok/kulso/607414) – Stockholm · **82**
-- [Butikschef till Butterick's Stockholm](https://haszno.com/hu/allasok/kulso/607408) – Stockholm · **82**
-- [Lagermedarbetare på deltid till innovativt MedTech-bolag i Göteborg](https://haszno.com/hu/allasok/kulso/607299) – Göteborg · **82**
-- [Kategoriansvarig inom direktmaterial till globalt teknikbolag](https://haszno.com/hu/allasok/kulso/606857) – Göteborg · **82**
-- [Verksamhetsutvecklare med fokus på analys och effektivisering](https://haszno.com/hu/allasok/kulso/606410) – Stockholm · **82**
-- [Miljöarbetare med CE-behörighet till Ragn-Sells i Örebro!](https://haszno.com/hu/allasok/kulso/605833) – Örebro · **82**
-- [Redovisningsekonom på heltid](https://haszno.com/hu/allasok/kulso/605795) – Uppsala · **82**
+- [CFO / Ekonomichef till Svensk Fordonsladdning i Rättvik](https://haszno.com/hu/allasok/kulso/608533) – Rättvik · **77**
+- [Projektledare för kontorsflytt](https://haszno.com/hu/allasok/kulso/608379) – Stockholm · **77**
+- [Marknadskoordinator till internationellt bolag!](https://haszno.com/hu/allasok/kulso/608263) – Göteborg · **77**
+- [Junior produktionsingenjör inom vattenkraft och elhandel](https://haszno.com/hu/allasok/kulso/608145) – Sundsvall · **77**
+- [IT-tekniker med fokus på support &amp; automatisering av arbetsflöden](https://haszno.com/hu/allasok/kulso/607919) – Göteborg · **79**
+- [Deltidare med vana av Fortnox till redovisningsbyrå i Norrköping](https://haszno.com/hu/allasok/kulso/607795) – Norrköping · **77**
+- [Nattpigg student till bedrägerienheten hos Entercard!](https://haszno.com/hu/allasok/kulso/607695) – Stockholm · **77**
+- [Finance and Operations Specialist med fokus på Order-to-Cash till IPercept](https://haszno.com/hu/allasok/kulso/607415) – Stockholm · **77**
+- [Säljare inom employer branding till HelloLilly](https://haszno.com/hu/allasok/kulso/607414) – Stockholm · **77**
+- [Butikschef till Butterick's Stockholm](https://haszno.com/hu/allasok/kulso/607408) – Stockholm · **77**
+- [Lagermedarbetare på deltid till innovativt MedTech-bolag i Göteborg](https://haszno.com/hu/allasok/kulso/607299) – Göteborg · **77**
+- [Kategoriansvarig inom direktmaterial till globalt teknikbolag](https://haszno.com/hu/allasok/kulso/606857) – Göteborg · **77**
+- [Verksamhetsutvecklare med fokus på analys och effektivisering](https://haszno.com/hu/allasok/kulso/606410) – Stockholm · **77**
+- [Miljöarbetare med CE-behörighet till Ragn-Sells i Örebro!](https://haszno.com/hu/allasok/kulso/605833) – Örebro · **77**
+- [Redovisningsekonom på heltid](https://haszno.com/hu/allasok/kulso/605795) – Uppsala · **77**
 - [Inside Sales Specialist med fokus på Google](https://haszno.com/hu/allasok/kulso/590172) – Stockholm · **77**
 - [Erfaren Talent Business Partner till vår kund inom energi och telekom](https://haszno.com/hu/allasok/kulso/590126) – Stockholm · **77**
 - [Mekaniker som vill ta klivet mot Underhållsingenjör!](https://haszno.com/hu/allasok/kulso/587045) – Stockholm · **77**
@@ -484,10 +484,10 @@ Haszno Score: **77**/100
 
 ## Achima Care AB (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Sjuksköterska/Distriktssköterska till Vislanda vårdcentral](https://haszno.com/hu/allasok/kulso/632739) – Alvesta · **80**
-- [Distriktssköterska/sjuksköterska till Fristaden vårdcentral](https://haszno.com/hu/allasok/kulso/606276) – Eskilstuna · **80**
+- [Distriktssköterska/sjuksköterska till Fristaden vårdcentral](https://haszno.com/hu/allasok/kulso/606276) – Eskilstuna · **75**
 
 ## ACRS AB (1)
 
@@ -517,47 +517,47 @@ Haszno Score: **77**/100
 
 ## Active Academy Nordic AB (45)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
 - [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/634563) – Vellinge · **82**
-- [Boll &amp; Lekledare för barn 2-6 år - Stockholm VT27](https://haszno.com/hu/allasok/kulso/608474) – Stockholm · **82**
-- [Gymnastikledare för barn 2-6 år - Stockholm VT27](https://haszno.com/hu/allasok/kulso/608443) – Stockholm · **82**
-- [Dansledare för Funkykidz 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/608430) – Stockholm · **82**
-- [Dansledare för Funkykidz 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/608343) – Växjö · **82**
-- [Barnledare för Knatteskutt 1-4 år VT27 - Sprid rörelseglädjen!](https://haszno.com/hu/allasok/kulso/608341) – Luleå · **82**
-- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607666) – Arboga · **82**
-- [Extrajobb Ledare för Knatteskutt 1-4 år VT27-Sprid rörelseglädjen!](https://haszno.com/hu/allasok/kulso/607655) – Jönköping · **82**
-- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27 Borlänge](https://haszno.com/hu/allasok/kulso/607653) – Borlänge · **82**
-- [Ledare Djungelgympa-Sprid rörelseglädje för barn 2-6 år VT27 i Kristinehamn](https://haszno.com/hu/allasok/kulso/607641) – Kristinehamn · **82**
-- [Extrajobb Ledare boll &amp; lek för barn 2-6 år VT27 - Sprid rörelseglädjen](https://haszno.com/hu/allasok/kulso/607640) – Borlänge · **82**
-- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27 i Eksjö](https://haszno.com/hu/allasok/kulso/607635) – Eksjö · **82**
-- [Dansledare för Funkykidz barndans 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/607628) – Falun · **82**
-- [Ledare Djungelgympa Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607595) – Kumla · **82**
-- [Dansledare för Funkykidz 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/607593) – Helsingborg · **82**
-- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27 i Köping](https://haszno.com/hu/allasok/kulso/607586) – Köping · **82**
-- [Dansledare för Funkykidz 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/607582) – Linköping · **82**
-- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607578) – Linköping · **82**
-- [Ledare för Fotbollskul, barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607565) – Kalmar · **82**
-- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27 Ludvika](https://haszno.com/hu/allasok/kulso/607554) – Ludvika · **82**
-- [Extrajobb som ledare - boll och lek för barn 2-6 år VT27 Luleå](https://haszno.com/hu/allasok/kulso/607550) – Luleå · **82**
-- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607543) – Mjölby · **82**
-- [Ledare för Fotbollskul, Boll &amp; Lek för barn 2-6 år VT27 i Norrköping](https://haszno.com/hu/allasok/kulso/607477) – Norrköping · **82**
-- [Ledare för Fotbollskul, barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607468) – Gotland · **82**
-- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607461) – Örnsköldsvik · **82**
-- [Barnledare för Knatteskutt 1-4 år VT27 - Sprid rörelseglädjen!](https://haszno.com/hu/allasok/kulso/607456) – Malmö · **82**
-- [Dansledare för Funkykidz 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/607451) – Örnsköldsvik · **82**
-- [Extrajobb Ledare för Fotbollskul, Boll &amp; Lek för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607448) – Örnsköldsvik · **82**
-- [Dansledare för Funkykidz 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/607447) – Mölndal · **82**
-- [Ledare för Fotbollskul, barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607436) – Botkyrka · **82**
-- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607433) – Mölndal · **82**
-- [Dansledare för Funkykidz 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/607424) – Partille · **82**
-- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/606258) – Ystad · **82**
-- [Barnledare för Knatteskutt 1-4 år VT27](https://haszno.com/hu/allasok/kulso/606252) – Trelleborg · **82**
-- [Ledare för Fotbollskul, barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/606244) – Trelleborg · **82**
-- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/606134) – Eslöv · **82**
-- [Ledare Djungelgympa - för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/606120) – Halmstad · **82**
-- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/606076) – Malmö · **82**
-- [Ledare för Fotbollskul, barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/605911) – Helsingborg · **82**
+- [Boll &amp; Lekledare för barn 2-6 år - Stockholm VT27](https://haszno.com/hu/allasok/kulso/608474) – Stockholm · **77**
+- [Gymnastikledare för barn 2-6 år - Stockholm VT27](https://haszno.com/hu/allasok/kulso/608443) – Stockholm · **77**
+- [Dansledare för Funkykidz 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/608430) – Stockholm · **77**
+- [Dansledare för Funkykidz 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/608343) – Växjö · **77**
+- [Barnledare för Knatteskutt 1-4 år VT27 - Sprid rörelseglädjen!](https://haszno.com/hu/allasok/kulso/608341) – Luleå · **77**
+- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607666) – Arboga · **77**
+- [Extrajobb Ledare för Knatteskutt 1-4 år VT27-Sprid rörelseglädjen!](https://haszno.com/hu/allasok/kulso/607655) – Jönköping · **77**
+- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27 Borlänge](https://haszno.com/hu/allasok/kulso/607653) – Borlänge · **77**
+- [Ledare Djungelgympa-Sprid rörelseglädje för barn 2-6 år VT27 i Kristinehamn](https://haszno.com/hu/allasok/kulso/607641) – Kristinehamn · **77**
+- [Extrajobb Ledare boll &amp; lek för barn 2-6 år VT27 - Sprid rörelseglädjen](https://haszno.com/hu/allasok/kulso/607640) – Borlänge · **77**
+- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27 i Eksjö](https://haszno.com/hu/allasok/kulso/607635) – Eksjö · **77**
+- [Dansledare för Funkykidz barndans 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/607628) – Falun · **77**
+- [Ledare Djungelgympa Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607595) – Kumla · **77**
+- [Dansledare för Funkykidz 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/607593) – Helsingborg · **77**
+- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27 i Köping](https://haszno.com/hu/allasok/kulso/607586) – Köping · **77**
+- [Dansledare för Funkykidz 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/607582) – Linköping · **77**
+- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607578) – Linköping · **77**
+- [Ledare för Fotbollskul, barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607565) – Kalmar · **77**
+- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27 Ludvika](https://haszno.com/hu/allasok/kulso/607554) – Ludvika · **77**
+- [Extrajobb som ledare - boll och lek för barn 2-6 år VT27 Luleå](https://haszno.com/hu/allasok/kulso/607550) – Luleå · **77**
+- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607543) – Mjölby · **77**
+- [Ledare för Fotbollskul, Boll &amp; Lek för barn 2-6 år VT27 i Norrköping](https://haszno.com/hu/allasok/kulso/607477) – Norrköping · **77**
+- [Ledare för Fotbollskul, barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607468) – Gotland · **77**
+- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607461) – Örnsköldsvik · **77**
+- [Barnledare för Knatteskutt 1-4 år VT27 - Sprid rörelseglädjen!](https://haszno.com/hu/allasok/kulso/607456) – Malmö · **77**
+- [Dansledare för Funkykidz 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/607451) – Örnsköldsvik · **77**
+- [Extrajobb Ledare för Fotbollskul, Boll &amp; Lek för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607448) – Örnsköldsvik · **77**
+- [Dansledare för Funkykidz 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/607447) – Mölndal · **77**
+- [Ledare för Fotbollskul, barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607436) – Botkyrka · **77**
+- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/607433) – Mölndal · **77**
+- [Dansledare för Funkykidz 2-6 år VT27- Sprid dansglädjen!](https://haszno.com/hu/allasok/kulso/607424) – Partille · **77**
+- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/606258) – Ystad · **77**
+- [Barnledare för Knatteskutt 1-4 år VT27](https://haszno.com/hu/allasok/kulso/606252) – Trelleborg · **77**
+- [Ledare för Fotbollskul, barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/606244) – Trelleborg · **77**
+- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/606134) – Eslöv · **77**
+- [Ledare Djungelgympa - för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/606120) – Halmstad · **77**
+- [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/606076) – Malmö · **77**
+- [Ledare för Fotbollskul, barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/605911) – Helsingborg · **77**
 - [Ledare för Fotbollskul, barn 2-6 år - Göteborg VT27](https://haszno.com/hu/allasok/kulso/586766) – Göteborg · **77**
 - [Ledare för Fotbollskul, barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/580340) – Ängelholm · **77**
 - [Ledare Djungelgympa - Sprid rörelseglädje för barn 2-6 år VT27](https://haszno.com/hu/allasok/kulso/575697) – Vänersborg · **77**
@@ -600,7 +600,7 @@ Haszno Score: **80**/100
 
 ## Adecco Sweden Aktiebolag (61)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Digital Kommunikatör till Försvarets materielverk](https://haszno.com/hu/allasok/kulso/638834) – Stockholm · **74**
 - [Interimschef till statlig myndighet i Lund](https://haszno.com/hu/allasok/kulso/638784) – Lund · **74**
@@ -618,23 +618,23 @@ Haszno Score: **71**/100
 - [Operatör till SCA Munksunds Sågverk](https://haszno.com/hu/allasok/kulso/610628) – Piteå · **74**
 - [HR-administratör till företag Kristianstad](https://haszno.com/hu/allasok/kulso/610410) – Kristianstad · **74**
 - [Materialhanterare till Husqvarna AB](https://haszno.com/hu/allasok/kulso/610310) – Jönköping · **74**
-- [Upphandlingsjurist till statlig myndighet](https://haszno.com/hu/allasok/kulso/608560) – Stockholm · **74**
-- [Ekonomiassistent / OTC Accountant till kund inom försäkringsbranschen](https://haszno.com/hu/allasok/kulso/608347) – Stockholm · **74**
-- [Fastighetstekniker till Victoriahem i Norrköping](https://haszno.com/hu/allasok/kulso/608298) – Norrköping · **74**
-- [Administratör till Tekniska verken – extrajobb](https://haszno.com/hu/allasok/kulso/607961) – Linköping · **74**
-- [Kommunchef/Kommundirektör](https://haszno.com/hu/allasok/kulso/607931) – Robertsfors · **74**
-- [IT-support till statlig myndighet](https://haszno.com/hu/allasok/kulso/607672) – Sundsvall · **74**
-- [Staffing Admin Specialist – Administration, system och processutveckling](https://haszno.com/hu/allasok/kulso/607572) – Stockholm · **74**
-- [Montörer till världsledande aktör inom fordonsindustrin](https://haszno.com/hu/allasok/kulso/607545) – Skövde · **74**
-- [Truckförare till världsledande aktör inom fordonsindustrin](https://haszno.com/hu/allasok/kulso/607531) – Skövde · **74**
-- [Maskinoperatör till världsledande aktör inom fordonsindustrin](https://haszno.com/hu/allasok/kulso/607485) – Skövde · **74**
-- [Produktionspersonal inom gjutning till ledande fordonsaktör](https://haszno.com/hu/allasok/kulso/607471) – Skövde · **74**
-- [Registrator till statlig myndighet](https://haszno.com/hu/allasok/kulso/607372) – Göteborg · **74**
-- [Personalchef till Robertsfors kommun](https://haszno.com/hu/allasok/kulso/607195) – Robertsfors · **74**
-- [Sågverksoperatör till förädlingen Södra Wood i Kisa](https://haszno.com/hu/allasok/kulso/607140) – Kinda · **74**
-- [Sågverksoperatör till förädlingen Södra Wood i Kisa](https://haszno.com/hu/allasok/kulso/607101) – Linköping · **74**
-- [Montörer till Säffle](https://haszno.com/hu/allasok/kulso/606843) – Säffle · **74**
-- [Kategoriledare/IT upphandlare](https://haszno.com/hu/allasok/kulso/606044) – Stockholm · **74**
+- [Upphandlingsjurist till statlig myndighet](https://haszno.com/hu/allasok/kulso/608560) – Stockholm · **69**
+- [Ekonomiassistent / OTC Accountant till kund inom försäkringsbranschen](https://haszno.com/hu/allasok/kulso/608347) – Stockholm · **69**
+- [Fastighetstekniker till Victoriahem i Norrköping](https://haszno.com/hu/allasok/kulso/608298) – Norrköping · **69**
+- [Administratör till Tekniska verken – extrajobb](https://haszno.com/hu/allasok/kulso/607961) – Linköping · **69**
+- [Kommunchef/Kommundirektör](https://haszno.com/hu/allasok/kulso/607931) – Robertsfors · **69**
+- [IT-support till statlig myndighet](https://haszno.com/hu/allasok/kulso/607672) – Sundsvall · **69**
+- [Staffing Admin Specialist – Administration, system och processutveckling](https://haszno.com/hu/allasok/kulso/607572) – Stockholm · **69**
+- [Montörer till världsledande aktör inom fordonsindustrin](https://haszno.com/hu/allasok/kulso/607545) – Skövde · **69**
+- [Truckförare till världsledande aktör inom fordonsindustrin](https://haszno.com/hu/allasok/kulso/607531) – Skövde · **69**
+- [Maskinoperatör till världsledande aktör inom fordonsindustrin](https://haszno.com/hu/allasok/kulso/607485) – Skövde · **69**
+- [Produktionspersonal inom gjutning till ledande fordonsaktör](https://haszno.com/hu/allasok/kulso/607471) – Skövde · **69**
+- [Registrator till statlig myndighet](https://haszno.com/hu/allasok/kulso/607372) – Göteborg · **69**
+- [Personalchef till Robertsfors kommun](https://haszno.com/hu/allasok/kulso/607195) – Robertsfors · **69**
+- [Sågverksoperatör till förädlingen Södra Wood i Kisa](https://haszno.com/hu/allasok/kulso/607140) – Kinda · **69**
+- [Sågverksoperatör till förädlingen Södra Wood i Kisa](https://haszno.com/hu/allasok/kulso/607101) – Linköping · **69**
+- [Montörer till Säffle](https://haszno.com/hu/allasok/kulso/606843) – Säffle · **69**
+- [Kategoriledare/IT upphandlare](https://haszno.com/hu/allasok/kulso/606044) – Stockholm · **69**
 - [Maskinoperatör till Tumba](https://haszno.com/hu/allasok/kulso/586985) – Botkyrka · **69**
 - [Montörer till Kitron Eltech i Örnsköldsvik](https://haszno.com/hu/allasok/kulso/586742) – Örnsköldsvik · **69**
 - [butiksäljare till Arlanda](https://haszno.com/hu/allasok/kulso/586512) – Sigtuna · **69**
@@ -733,12 +733,12 @@ Haszno Score: **78**/100
 - [Hydrogeolog](https://haszno.com/hu/allasok/kulso/615673) – Uppsala · **82**
 - [Document Controller / Dokumentationsingenjör](https://haszno.com/hu/allasok/kulso/615415) – Stockholm · **82**
 - [Systemutvecklare till AFRY Digital Solutions i Åmål](https://haszno.com/hu/allasok/kulso/610593) – Åmål · **82**
-- [Är du vår nästa valideringsledare inom Life Science?](https://haszno.com/hu/allasok/kulso/608481) – Solna · **82**
-- [Senior Structural Analyst - Automotive](https://haszno.com/hu/allasok/kulso/607799) – Stockholm · **84**
-- [Teknikstudent med känsla för människor? Extrajobba hos AFRY!](https://haszno.com/hu/allasok/kulso/607541) – Linköping · **82**
-- [Teknisk projektledare, Automotive](https://haszno.com/hu/allasok/kulso/607331) – Södertälje · **82**
-- [Processdesign Life Science](https://haszno.com/hu/allasok/kulso/606610) – Göteborg · **82**
-- [Senior ILS Ingenjör till AFRY i Karlskoga](https://haszno.com/hu/allasok/kulso/606355) – Karlskoga · **82**
+- [Är du vår nästa valideringsledare inom Life Science?](https://haszno.com/hu/allasok/kulso/608481) – Solna · **77**
+- [Senior Structural Analyst - Automotive](https://haszno.com/hu/allasok/kulso/607799) – Stockholm · **79**
+- [Teknikstudent med känsla för människor? Extrajobba hos AFRY!](https://haszno.com/hu/allasok/kulso/607541) – Linköping · **77**
+- [Teknisk projektledare, Automotive](https://haszno.com/hu/allasok/kulso/607331) – Södertälje · **77**
+- [Processdesign Life Science](https://haszno.com/hu/allasok/kulso/606610) – Göteborg · **77**
+- [Senior ILS Ingenjör till AFRY i Karlskoga](https://haszno.com/hu/allasok/kulso/606355) – Karlskoga · **77**
 - [Mekanikkonstruktör](https://haszno.com/hu/allasok/kulso/586611) – Karlshamn · **77**
 - [Mekanikkonstruktör](https://haszno.com/hu/allasok/kulso/586591) – Hässleholm · **77**
 - [Projektledare inom Processindustri, Chemicals &amp; Biorefining](https://haszno.com/hu/allasok/kulso/584039) – Göteborg · **77**
@@ -872,11 +872,11 @@ Haszno Score: **76**/100
 
 ## Ågrenska AB (svb) (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Glad 18-årig tjej i Kortedala söker personlig assistent!](https://haszno.com/hu/allasok/kulso/632584) – Göteborg · **80**
 - [Vill du bli Millas assistent på minst 50-100% i Billdal?](https://haszno.com/hu/allasok/kulso/632560) – Kungsbacka · **80**
-- [Projektledare inom verksamhetsutveckling till Ågrenska](https://haszno.com/hu/allasok/kulso/608164) – Göteborg · **80**
+- [Projektledare inom verksamhetsutveckling till Ågrenska](https://haszno.com/hu/allasok/kulso/608164) – Göteborg · **75**
 - [Enhetschef Personlig assistans](https://haszno.com/hu/allasok/kulso/541845) – Göteborg · **73**
 
 ## Agroflow AB (3)
@@ -938,9 +938,9 @@ Haszno Score: **70**/100
 
 ## Aktiebolag Lindex (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Project and Construction Lead to Lindex](https://haszno.com/hu/allasok/kulso/605831) – Göteborg · **71**
+- [Project and Construction Lead to Lindex](https://haszno.com/hu/allasok/kulso/605831) – Göteborg · **66**
 
 ## Aktiebolaget Furuviksparken (1)
 
@@ -978,11 +978,11 @@ Haszno Score: **64**/100
 
 ## Aktiebolaget Tetra Pak (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Enterprise Performance Analytics Expert](https://haszno.com/hu/allasok/kulso/676387) – Lund · **74** · 🆕
 - [Accounting Associate RtR](https://haszno.com/hu/allasok/kulso/636438) – Lund · **74**
-- [Assembler](https://haszno.com/hu/allasok/kulso/607097) – Lund · **74**
+- [Assembler](https://haszno.com/hu/allasok/kulso/607097) – Lund · **69**
 - [Application Manager](https://haszno.com/hu/allasok/kulso/578142) – Lund · **67**
 
 ## Aktiebolaget Väsbyhem (1)
@@ -999,21 +999,21 @@ Haszno Score: **54**/100
 
 ## Aktiv Assistans Norr AB (6)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [Timvik med möjlighet till deltidstjänst i Lycksele](https://haszno.com/hu/allasok/kulso/605892) – Lycksele · **82**
-- [Flertal fasta tjänster till kvinna i Örnsköldsvik!](https://haszno.com/hu/allasok/kulso/605873) – Örnsköldsvik · **82**
-- [Mindre rad - någon dag/vecka till 57 årig kvinna i Malå](https://haszno.com/hu/allasok/kulso/605850) – Norsjö · **82**
-- [Personlig assistent sökes till kund utanför Vännäs!](https://haszno.com/hu/allasok/kulso/605829) – Vännäs · **82**
+- [Timvik med möjlighet till deltidstjänst i Lycksele](https://haszno.com/hu/allasok/kulso/605892) – Lycksele · **77**
+- [Flertal fasta tjänster till kvinna i Örnsköldsvik!](https://haszno.com/hu/allasok/kulso/605873) – Örnsköldsvik · **77**
+- [Mindre rad - någon dag/vecka till 57 årig kvinna i Malå](https://haszno.com/hu/allasok/kulso/605850) – Norsjö · **77**
+- [Personlig assistent sökes till kund utanför Vännäs!](https://haszno.com/hu/allasok/kulso/605829) – Vännäs · **77**
 - [Personlig assistent sökes till kille på Ålidhem](https://haszno.com/hu/allasok/kulso/542971) – Umeå · **75**
 - [Personlig assistent sökes till tonårstjej i Holmsund](https://haszno.com/hu/allasok/kulso/542849) – Umeå · **75**
 
 ## Aktivera Rehab Sollentuna AB (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [leg. Arbetsterapeut](https://haszno.com/hu/allasok/kulso/610689) – Sollentuna · **80**
-- [Legitimerad Dietist på Aktivera Rehab](https://haszno.com/hu/allasok/kulso/607152) – Danderyd · **80**
+- [Legitimerad Dietist på Aktivera Rehab](https://haszno.com/hu/allasok/kulso/607152) – Danderyd · **75**
 - [Arbetsterapeut till hemrehab - utvecklande och inspirerande tjänst](https://haszno.com/hu/allasok/kulso/584018) – Danderyd · **73**
 
 ## Akzo Nobel Adhesives AB (1)
@@ -1036,35 +1036,35 @@ Haszno Score: **62**/100
 
 ## Ale kommun (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Nödingeskolan söker vikarierande lärare som brinner för tidiga insatser](https://haszno.com/hu/allasok/kulso/633118) – Ale · **72**
 - [Studie- och yrkesvägledare till Ale kommun](https://haszno.com/hu/allasok/kulso/632956) – Ale · **72**
-- [Skepplanda söker en relationell och trygg biträdande rektor F-3](https://haszno.com/hu/allasok/kulso/607865) – Ale · **72**
+- [Skepplanda söker en relationell och trygg biträdande rektor F-3](https://haszno.com/hu/allasok/kulso/607865) – Ale · **67**
 
 ## Aleo Care AB (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Undersköterska till hemtjänsten - Vallentuna](https://haszno.com/hu/allasok/kulso/640511) – Täby · **80**
-- [Planerare till hemtjänsten - Täby](https://haszno.com/hu/allasok/kulso/607592) – Täby · **80**
+- [Planerare till hemtjänsten - Täby](https://haszno.com/hu/allasok/kulso/607592) – Täby · **75**
 - [Undersköterska Dag &amp; varannan helg 90% till hemtjänsten - Täby](https://haszno.com/hu/allasok/kulso/584097) – Täby · **75**
 
 ## Aleo Städ AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Hemstädare till Aleo Städ - Stockholm](https://haszno.com/hu/allasok/kulso/607198) – Täby · **77**
+- [Hemstädare till Aleo Städ - Stockholm](https://haszno.com/hu/allasok/kulso/607198) – Täby · **72**
 
 ## Aleris Sjukvård AB (14)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Sjuksköterskor sökes för extraarbete till Aleris Rehab Station](https://haszno.com/hu/allasok/kulso/634731) – Solna · **82**
 - [Anestesisjuksköterska till operation och postop](https://haszno.com/hu/allasok/kulso/632671) – Umeå · **82**
 - [Aleris Rehab Station söker Underläkare](https://haszno.com/hu/allasok/kulso/632527) – Solna · **82**
-- [Sjuksköterska till härligt team i Aleris ASIH Täby](https://haszno.com/hu/allasok/kulso/606205) – Täby · **82**
-- [Distriktssköterska – använd din specialistkompetens hos Aleris ASIH Täby!](https://haszno.com/hu/allasok/kulso/606062) – Täby · **82**
+- [Sjuksköterska till härligt team i Aleris ASIH Täby](https://haszno.com/hu/allasok/kulso/606205) – Täby · **77**
+- [Distriktssköterska – använd din specialistkompetens hos Aleris ASIH Täby!](https://haszno.com/hu/allasok/kulso/606062) – Täby · **77**
 - [Vill du bli min assistent? - Bergshamra/utanför Norrtälje](https://haszno.com/hu/allasok/kulso/584350) – Solna · **77**
 - [Nu söker vi en sjuksköterska till Aleris ASIH i Sollentuna](https://haszno.com/hu/allasok/kulso/583982) – Sollentuna · **77**
 - [Är du läkare/underläkare och nyfiken på ASIH? Sök till oss på Aleris](https://haszno.com/hu/allasok/kulso/542438) – Stockholm · **75**
@@ -1085,6 +1085,16 @@ Haszno Score: **73**/100
 - [Alert Senior söker yrkeschaufför som gått i pension, Nacka kommun](https://haszno.com/hu/allasok/kulso/541342) – Stockholm · **71**
 - [Alert Senior söker person som gillar IT-tjänster, Nacka kommun](https://haszno.com/hu/allasok/kulso/541296) – Stockholm · **71**
 - [Alert Senior söker person som gillar IT-tjänster, Tyresö kommun](https://haszno.com/hu/allasok/kulso/541286) – Tyresö · **71**
+
+## Aleva Sverige AB (5)
+
+Haszno Score: **82**/100
+
+- [Gör skillnad i sommar i hemstädet på Aleva omsorg!](https://haszno.com/hu/allasok/kulso/695477) – Umeå · **82** · 🆕
+- [Ett sommarjobb att minnas - Holmsund](https://haszno.com/hu/allasok/kulso/695476) – Umeå · **82** · 🆕
+- [Ett sommarjobb att minnas - Nordmaling](https://haszno.com/hu/allasok/kulso/695473) – Nordmaling · **82** · 🆕
+- [Ett sommarjobb att minnas - Backen](https://haszno.com/hu/allasok/kulso/695472) – Umeå · **82** · 🆕
+- [Ett sommarjobb att minnas - Umeå](https://haszno.com/hu/allasok/kulso/695471) – Umeå · **82** · 🆕
 
 ## Alfahem AB (1)
 
@@ -1109,10 +1119,10 @@ Haszno Score: **75**/100
 
 ## Alingsås kommun (9)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Sjuksköterska/Distriktssjuksköterska till kommunal primärvård - timvikarie](https://haszno.com/hu/allasok/kulso/607334) – Alingsås · **74**
-- [Speciallärare till Västra Bodarna skola](https://haszno.com/hu/allasok/kulso/607292) – Alingsås · **74**
+- [Sjuksköterska/Distriktssjuksköterska till kommunal primärvård - timvikarie](https://haszno.com/hu/allasok/kulso/607334) – Alingsås · **69**
+- [Speciallärare till Västra Bodarna skola](https://haszno.com/hu/allasok/kulso/607292) – Alingsås · **69**
 - [Biträde med serviceuppgifter till vård- och omsorgsförvaltningen](https://haszno.com/hu/allasok/kulso/586866) – Alingsås · **69**
 - [Sjuksköterskor till kommunal primärvård, sommarvikariat](https://haszno.com/hu/allasok/kulso/577833) – Alingsås · **69**
 - [Sjuksköterskeassistenter, sommarvikariat](https://haszno.com/hu/allasok/kulso/577831) – Alingsås · **69**
@@ -1123,7 +1133,7 @@ Haszno Score: **69**/100
 
 ## Allakando AB (27)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Allakando läxhjälp Stockholm, privatlärare, Naturvetenskap](https://haszno.com/hu/allasok/kulso/636347) – Stockholm · **84**
 - [Allakando läxhjälp Järfälla, privatlärare, Generellt studiestöd](https://haszno.com/hu/allasok/kulso/636219) – Järfälla · **84**
@@ -1132,12 +1142,12 @@ Haszno Score: **81**/100
 - [Allakando läxhjälp Skellefteå, privatlärare, Generellt studiestöd](https://haszno.com/hu/allasok/kulso/634531) – Skellefteå · **82**
 - [Allakando läxhjälp Helsingborg, privatlärare, Tyska](https://haszno.com/hu/allasok/kulso/615870) – Helsingborg · **84**
 - [Allakando läxhjälp Hässleholm, privatlärare 1 lektion/veckan, Matematik](https://haszno.com/hu/allasok/kulso/615420) – Hässleholm · **84**
-- [Allakando läxhjälp Sollentuna, privatlärare, Allmän läxhjälp](https://haszno.com/hu/allasok/kulso/608315) – Sollentuna · **84**
-- [Allakando läxhjälp Sandviken, privatlärare, 1 gång/vecka, Matematik](https://haszno.com/hu/allasok/kulso/608310) – Sandviken · **84**
-- [Allakando läxhjälp Grebbestad, privatlärare, Generellt Studiestöd](https://haszno.com/hu/allasok/kulso/608194) – Tanum · **84**
-- [Allakando läxhjälp Örebro, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/607683) – Örebro · **84**
-- [Allakando läxhjälp Skövde, privatlärare 1 lektion/vecka, Matematik](https://haszno.com/hu/allasok/kulso/606272) – Skövde · **84**
-- [Allakando läxhjälp Stockholm, privatlärare, Engelska](https://haszno.com/hu/allasok/kulso/605811) – Stockholm · **84**
+- [Allakando läxhjälp Sollentuna, privatlärare, Allmän läxhjälp](https://haszno.com/hu/allasok/kulso/608315) – Sollentuna · **79**
+- [Allakando läxhjälp Sandviken, privatlärare, 1 gång/vecka, Matematik](https://haszno.com/hu/allasok/kulso/608310) – Sandviken · **79**
+- [Allakando läxhjälp Grebbestad, privatlärare, Generellt Studiestöd](https://haszno.com/hu/allasok/kulso/608194) – Tanum · **79**
+- [Allakando läxhjälp Örebro, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/607683) – Örebro · **79**
+- [Allakando läxhjälp Skövde, privatlärare 1 lektion/vecka, Matematik](https://haszno.com/hu/allasok/kulso/606272) – Skövde · **79**
+- [Allakando läxhjälp Stockholm, privatlärare, Engelska](https://haszno.com/hu/allasok/kulso/605811) – Stockholm · **79**
 - [Allakando läxhjälp Lidingö, Privatlärare, Generellt studiestöd](https://haszno.com/hu/allasok/kulso/590220) – Lidingö · **79**
 - [Allakando läxhjälp Sollentuna, privatlärare, Matematik](https://haszno.com/hu/allasok/kulso/586882) – Sollentuna · **79**
 - [Allakando läxhjälp, Ljungby, 1-2 lektioner/vecka, Matematik](https://haszno.com/hu/allasok/kulso/583772) – Ljungby · **79**
@@ -1164,23 +1174,23 @@ Haszno Score: **74**/100
 
 ## Allegio Omsorg AB (4)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Undersköterskor för tillsvidareanställning](https://haszno.com/hu/allasok/kulso/607361) – Nacka · **80**
-- [Allegio Nacka söker timvikarier](https://haszno.com/hu/allasok/kulso/607354) – Nacka · **78**
+- [Undersköterskor för tillsvidareanställning](https://haszno.com/hu/allasok/kulso/607361) – Nacka · **75**
+- [Allegio Nacka söker timvikarier](https://haszno.com/hu/allasok/kulso/607354) – Nacka · **73**
 - [Säkra sommarjobbet redan nu!](https://haszno.com/hu/allasok/kulso/577950) – Nyköping · **75**
 - [Verksamhetschef till Allegio i Västerås](https://haszno.com/hu/allasok/kulso/541787) – Västerås · **73**
 
 ## Alleima AB (8)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Lead Architect - Microsoft Fabric](https://haszno.com/hu/allasok/kulso/615914) – Sandviken · **82**
 - [Domain Data Engineer - Manufacturing](https://haszno.com/hu/allasok/kulso/610333) – Sandviken · **82**
 - [Manufacturing Intelligence Platform Lead](https://haszno.com/hu/allasok/kulso/610305) – Sandviken · **82**
-- [Lead Architect Microsoft 365](https://haszno.com/hu/allasok/kulso/606602) – Sandviken · **84**
-- [ERP Enterprise architect Alleima IT](https://haszno.com/hu/allasok/kulso/606508) – Sandviken · **86**
-- [Produktionsplanerare](https://haszno.com/hu/allasok/kulso/606248) – Hallstahammar · **82**
+- [Lead Architect Microsoft 365](https://haszno.com/hu/allasok/kulso/606602) – Sandviken · **79**
+- [ERP Enterprise architect Alleima IT](https://haszno.com/hu/allasok/kulso/606508) – Sandviken · **81**
+- [Produktionsplanerare](https://haszno.com/hu/allasok/kulso/606248) – Hallstahammar · **77**
 - [Strategisk inköpare till Kanthal](https://haszno.com/hu/allasok/kulso/586693) – Hallstahammar · **77**
 - [Leveransprovingstekniker till Kanthal](https://haszno.com/hu/allasok/kulso/580571) – Hallstahammar · **77**
 
@@ -1200,16 +1210,16 @@ Haszno Score: **75**/100
 
 ## Alma assistans AB (19)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Assistent sökes till trevlig kvinna i Bälinge](https://haszno.com/hu/allasok/kulso/633060) – Uppsala · **82**
 - [Tjej söker engagerade timvikarier i Tibro](https://haszno.com/hu/allasok/kulso/632945) – Skövde · **82**
-- [Tjej söker engagerade timvikarier i Tibro](https://haszno.com/hu/allasok/kulso/608595) – Tibro · **82**
-- [Trygg och erfaren personlig assistent sökes till ungdom](https://haszno.com/hu/allasok/kulso/608370) – Uppsala · **82**
-- [Söker dig med skinn på näsan och älskar mötet med människor, Surahammar](https://haszno.com/hu/allasok/kulso/607924) – Surahammar · **82**
-- [Personlig assistent till kille i Surahammar](https://haszno.com/hu/allasok/kulso/607729) – Västerås · **82**
-- [Dygnspass hos 22årig kille i Tobo/Örbyhus? Körkort och bil ett krav](https://haszno.com/hu/allasok/kulso/607459) – Uppsala · **80**
-- [Varm och omtänksam kvinna sökes som personlig assistent 50%](https://haszno.com/hu/allasok/kulso/607274) – Enköping · **80**
+- [Tjej söker engagerade timvikarier i Tibro](https://haszno.com/hu/allasok/kulso/608595) – Tibro · **77**
+- [Trygg och erfaren personlig assistent sökes till ungdom](https://haszno.com/hu/allasok/kulso/608370) – Uppsala · **77**
+- [Söker dig med skinn på näsan och älskar mötet med människor, Surahammar](https://haszno.com/hu/allasok/kulso/607924) – Surahammar · **77**
+- [Personlig assistent till kille i Surahammar](https://haszno.com/hu/allasok/kulso/607729) – Västerås · **77**
+- [Dygnspass hos 22årig kille i Tobo/Örbyhus? Körkort och bil ett krav](https://haszno.com/hu/allasok/kulso/607459) – Uppsala · **75**
+- [Varm och omtänksam kvinna sökes som personlig assistent 50%](https://haszno.com/hu/allasok/kulso/607274) – Enköping · **75**
 - [Personlig assistent sökes till 14-årig tjej i Uppsala](https://haszno.com/hu/allasok/kulso/584074) – Uppsala · **77**
 - [Ett aktivt och varierande jobb! Personlig assistent sökes utanför Borås](https://haszno.com/hu/allasok/kulso/578105) – Bollebygd · **75**
 - [Ett aktivt och varierande jobb! Personlig assistent sökes utanför Borås](https://haszno.com/hu/allasok/kulso/578070) – Mark · **75**
@@ -1224,14 +1234,14 @@ Haszno Score: **78**/100
 
 ## Älmhults kommun (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Arbetsmarknadskoordinator till enheten Arbete och försörjning](https://haszno.com/hu/allasok/kulso/639079) – Älmhult · **74**
 - [Vikariat förskollärare Montessoriskolan](https://haszno.com/hu/allasok/kulso/636311) – Älmhult · **74**
 - [Stödassistent – var med och forma vår nya gruppbostad!](https://haszno.com/hu/allasok/kulso/636310) – Älmhult · **74**
 - [Sommarvikarier till personlig assistans i Älmhults kommun](https://haszno.com/hu/allasok/kulso/610495) – Älmhult · **74**
 - [Sommarvikarier till funktionsstöd i Älmhults kommun](https://haszno.com/hu/allasok/kulso/610462) – Älmhult · **74**
-- [Sommarvikarier till vård och omsorg i Älmhults kommun](https://haszno.com/hu/allasok/kulso/606033) – Älmhult · **74**
+- [Sommarvikarier till vård och omsorg i Älmhults kommun](https://haszno.com/hu/allasok/kulso/606033) – Älmhult · **69**
 
 ## Almia AB (95)
 
@@ -1243,12 +1253,12 @@ Haszno Score: **79**/100
 - [Almia söker operationssjuksköterska till Göteborg](https://haszno.com/hu/allasok/kulso/636274) – Göteborg · **84**
 - [Almia söker kirurgisjuksköterska till Varberg](https://haszno.com/hu/allasok/kulso/636273) – Varberg · **84**
 - [Almia söker sjuksköterska till Gävle kommun](https://haszno.com/hu/allasok/kulso/636272) – Gävle · **84**
-- [Almia söker psykiatrisjuksköterska till Hudiksvall](https://haszno.com/hu/allasok/kulso/606517) – Hudiksvall · **84**
-- [Almia söker sjuksköterska till Västerås kommun](https://haszno.com/hu/allasok/kulso/606516) – Västerås · **84**
-- [Almia söker intensivvårdssjuksköterska till Katrineholm](https://haszno.com/hu/allasok/kulso/606515) – Katrineholm · **84**
-- [Almia söker onkologisjuksköterska till Gällivare](https://haszno.com/hu/allasok/kulso/606513) – Gällivare · **84**
-- [Almia söker operationssjuksköterska till Örebro](https://haszno.com/hu/allasok/kulso/606512) – Örebro · **84**
-- [Almia söker skolsköterska till Trollhättans kommun](https://haszno.com/hu/allasok/kulso/606511) – Trollhättan · **84**
+- [Almia söker psykiatrisjuksköterska till Hudiksvall](https://haszno.com/hu/allasok/kulso/606517) – Hudiksvall · **79**
+- [Almia söker sjuksköterska till Västerås kommun](https://haszno.com/hu/allasok/kulso/606516) – Västerås · **79**
+- [Almia söker intensivvårdssjuksköterska till Katrineholm](https://haszno.com/hu/allasok/kulso/606515) – Katrineholm · **79**
+- [Almia söker onkologisjuksköterska till Gällivare](https://haszno.com/hu/allasok/kulso/606513) – Gällivare · **79**
+- [Almia söker operationssjuksköterska till Örebro](https://haszno.com/hu/allasok/kulso/606512) – Örebro · **79**
+- [Almia söker skolsköterska till Trollhättans kommun](https://haszno.com/hu/allasok/kulso/606511) – Trollhättan · **79**
 - [Almia söker sjuksköterska till Visby](https://haszno.com/hu/allasok/kulso/580541) – Gotland · **79**
 - [Almia söker psykiatrisjuksköterska till Göteborg](https://haszno.com/hu/allasok/kulso/580540) – Göteborg · **79**
 - [Almia söker sjuksköterska till Tranemo](https://haszno.com/hu/allasok/kulso/580539) – Tranemo · **79**
@@ -1335,9 +1345,9 @@ Haszno Score: **79**/100
 
 ## ALS Scandinavia Aktiebolag (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Kemist till kundtjänst](https://haszno.com/hu/allasok/kulso/606150) – Luleå · **69**
+- [Kemist till kundtjänst](https://haszno.com/hu/allasok/kulso/606150) – Luleå · **64**
 
 ## Alten Sverige Aktiebolag (17)
 
@@ -1345,7 +1355,7 @@ Haszno Score: **71**/100
 
 - [Creo Design Engineer – Automotive](https://haszno.com/hu/allasok/kulso/615368) – Göteborg · **76**
 - [System Verification Engineer](https://haszno.com/hu/allasok/kulso/615329) – Göteborg · **78**
-- [Business Manager - ALTEN Linköping](https://haszno.com/hu/allasok/kulso/608633) – Linköping · **74**
+- [Business Manager - ALTEN Linköping](https://haszno.com/hu/allasok/kulso/608633) – Linköping · **69**
 - [Technical Writer](https://haszno.com/hu/allasok/kulso/583839) – Jönköping · **73**
 - [Mechanical design engineer](https://haszno.com/hu/allasok/kulso/542606) – Stockholm · **71**
 - [Embedded Developer](https://haszno.com/hu/allasok/kulso/542605) – Göteborg · **71**
@@ -1381,9 +1391,9 @@ Haszno Score: **72**/100
 
 ## Alvesta kommun (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Lärare i fritidshem](https://haszno.com/hu/allasok/kulso/607297) – Alvesta · **72**
+- [Lärare i fritidshem](https://haszno.com/hu/allasok/kulso/607297) – Alvesta · **67**
 - [Barnskötare](https://haszno.com/hu/allasok/kulso/574204) – Alvesta · **67**
 - [Omsorgsförvaltningen söker semestervikarier till köken](https://haszno.com/hu/allasok/kulso/541150) – Alvesta · **65**
 
@@ -1415,15 +1425,15 @@ Haszno Score: **69**/100
 
 ## ÄLVSJÖ AIK SIMFÖREN (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Simlärare - Extra](https://haszno.com/hu/allasok/kulso/606935) – Stockholm · **69**
+- [Simlärare - Extra](https://haszno.com/hu/allasok/kulso/606935) – Stockholm · **64**
 
 ## Älvsjö Taxi AB (2)
 
 Haszno Score: **71**/100
 
-- [Taxi uber bolt](https://haszno.com/hu/allasok/kulso/674251) – Stockholm · **73** · 🆕
+- [Taxi uber bolt](https://haszno.com/hu/allasok/kulso/674251) – Stockholm · **73**
 - [Taxi uber bolt](https://haszno.com/hu/allasok/kulso/586727) – Stockholm · **68**
 
 ## Åmåls kommun (1)
@@ -1434,9 +1444,9 @@ Haszno Score: **64**/100
 
 ## Ambius Aktiebolag (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Sales Development Representative- Mötesbokare](https://haszno.com/hu/allasok/kulso/605773) – Stockholm · **69**
+- [Sales Development Representative- Mötesbokare](https://haszno.com/hu/allasok/kulso/605773) – Stockholm · **64**
 
 ## Amendo Konsult &amp; Rekrytering AB (3)
 
@@ -1467,11 +1477,11 @@ Haszno Score: **72**/100
 
 ## Andara Group AB (3)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Energiexpert till SVAB Group i Hammarby Sjöstad](https://haszno.com/hu/allasok/kulso/634681) – Stockholm · **80**
-- [Senior Fundraising and Partnerships Manager till Hand in Hand Sweden](https://haszno.com/hu/allasok/kulso/606613) – Stockholm · **80**
-- [Sales Administration Supervisor sökes till kund i Solna](https://haszno.com/hu/allasok/kulso/606415) – Solna · **80**
+- [Senior Fundraising and Partnerships Manager till Hand in Hand Sweden](https://haszno.com/hu/allasok/kulso/606613) – Stockholm · **75**
+- [Sales Administration Supervisor sökes till kund i Solna](https://haszno.com/hu/allasok/kulso/606415) – Solna · **75**
 
 ## Andersson, Lars (1)
 
@@ -1481,9 +1491,9 @@ Haszno Score: **69**/100
 
 ## Andreas Stihl Norden Aktiebolag (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Supply Chain Planner](https://haszno.com/hu/allasok/kulso/606027) – Lerum · **69**
+- [Supply Chain Planner](https://haszno.com/hu/allasok/kulso/606027) – Lerum · **64**
 
 ## Andrum vegetarisk (1)
 
@@ -1576,22 +1586,22 @@ Haszno Score: **70**/100
 
 ## Anton Stöd &amp; Boende AB (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Timvikarie Stödboende](https://haszno.com/hu/allasok/kulso/608391) – Malmö · **80**
-- [Behandlingspedagog 87%](https://haszno.com/hu/allasok/kulso/608284) – Malmö · **80**
+- [Timvikarie Stödboende](https://haszno.com/hu/allasok/kulso/608391) – Malmö · **75**
+- [Behandlingspedagog 87%](https://haszno.com/hu/allasok/kulso/608284) – Malmö · **75**
 
 ## AP&amp;T Sweden Aktiebolag (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Projektledare](https://haszno.com/hu/allasok/kulso/607300) – Ulricehamn · **69**
+- [Projektledare](https://haszno.com/hu/allasok/kulso/607300) – Ulricehamn · **64**
 
 ## APC Master AB (2)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Senior Sales Specialist](https://haszno.com/hu/allasok/kulso/608045) – Sweden · **74**
+- [Senior Sales Specialist](https://haszno.com/hu/allasok/kulso/608045) – Sweden · **69**
 - [Senior Research Fellow](https://haszno.com/hu/allasok/kulso/543007) – Sweden · **61**
 
 ## APCOA Sverige AB (1)
@@ -1610,9 +1620,9 @@ Haszno Score: **81**/100
 
 ## Apotek Hjärtat AB (8)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Farmaceut till Apotek Hjärtat Linnégatan, Göteborg](https://haszno.com/hu/allasok/kulso/608627) – Göteborg · **82**
+- [Farmaceut till Apotek Hjärtat Linnégatan, Göteborg](https://haszno.com/hu/allasok/kulso/608627) – Göteborg · **77**
 - [Farmaceut till Apotek Hjärtat- Pål Jungs Hage, Nyköping](https://haszno.com/hu/allasok/kulso/586702) – Nyköping · **77**
 - [Farmaceut till Apotek Hjärtat Danvikstull Stockholm](https://haszno.com/hu/allasok/kulso/577931) – Stockholm · **77**
 - [Farmaceut till Apotek Hjärtat ICA Maxi Högsbo, Göteborg](https://haszno.com/hu/allasok/kulso/577563) – Göteborg · **77**
@@ -1639,9 +1649,9 @@ Haszno Score: **80**/100
 
 ## AQ Group AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Svetsare](https://haszno.com/hu/allasok/kulso/607273) – Vaggeryd · **77**
+- [Svetsare](https://haszno.com/hu/allasok/kulso/607273) – Vaggeryd · **72**
 
 ## Aqilea (1)
 
@@ -1678,9 +1688,9 @@ Haszno Score: **77**/100
 
 ## Arameisk-Syrianska Kultur och If (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Cafe bitträde](https://haszno.com/hu/allasok/kulso/607842) – Botkyrka · **67**
+- [Cafe bitträde](https://haszno.com/hu/allasok/kulso/607842) – Botkyrka · **62**
 
 ## Araslövs Golfbane Aktiebolag (1)
 
@@ -1690,16 +1700,16 @@ Haszno Score: **64**/100
 
 ## Arbetsförmedlingen (17)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [IT-tekniker till loggplattformen](https://haszno.com/hu/allasok/kulso/683040) – Östersund · **74** · 🆕
 - [Verksamhetsutvecklare](https://haszno.com/hu/allasok/kulso/640549) – Stockholm · **74**
 - [Strategisk tjänsteutvecklare inom digitalisering](https://haszno.com/hu/allasok/kulso/634489) – Solna · **74**
 - [Lösningsarkitekt inom ServiceNow](https://haszno.com/hu/allasok/kulso/615764) – Solna · **74**
-- [Kvalitets- och metodstödjare med inriktning leverantörsuppföljning](https://haszno.com/hu/allasok/kulso/608399) – Stockholm · **74**
-- [Statistiker – med händerna i data och fokus för helheten](https://haszno.com/hu/allasok/kulso/608275) – Malmö · **74**
-- [Verksamhetsutvecklare till Arbetsförmedlingen, visstidsanställning](https://haszno.com/hu/allasok/kulso/607294) – Solna · **74**
-- [Verksamhetsutvecklare till Arbetsförmedlingen](https://haszno.com/hu/allasok/kulso/607275) – Solna · **74**
+- [Kvalitets- och metodstödjare med inriktning leverantörsuppföljning](https://haszno.com/hu/allasok/kulso/608399) – Stockholm · **69**
+- [Statistiker – med händerna i data och fokus för helheten](https://haszno.com/hu/allasok/kulso/608275) – Malmö · **69**
+- [Verksamhetsutvecklare till Arbetsförmedlingen, visstidsanställning](https://haszno.com/hu/allasok/kulso/607294) – Solna · **69**
+- [Verksamhetsutvecklare till Arbetsförmedlingen](https://haszno.com/hu/allasok/kulso/607275) – Solna · **69**
 - [ServiceNow-utvecklare inom HRSD till Arbetsförmedlingen](https://haszno.com/hu/allasok/kulso/586967) – Solna · **69**
 - [Databasadministratör med kunskap inom Linux](https://haszno.com/hu/allasok/kulso/586750) – Malmö · **69**
 - [ServiceNow-utvecklare med fokus på drift och förvaltning](https://haszno.com/hu/allasok/kulso/586725) – Solna · **69**
@@ -1718,9 +1728,9 @@ Haszno Score: **69**/100
 
 ## Arbetslivspartner i Sverige AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Fysioterapeut/ergonom sökes](https://haszno.com/hu/allasok/kulso/608592) – Älmhult · **77**
+- [Fysioterapeut/ergonom sökes](https://haszno.com/hu/allasok/kulso/608592) – Älmhult · **72**
 
 ## Arboga kommun (2)
 
@@ -1793,12 +1803,12 @@ Haszno Score: **62**/100
 
 ## Arken Zoo AB (4)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Arken Zoo Veterinärklinik söker Veterinär till ett vikariat i Täby, arninge](https://haszno.com/hu/allasok/kulso/632604) – Täby · **80**
 - [Arken Zoo Veterinärklinik söker Leg. Djursjukskötare till Arninge, vikariat](https://haszno.com/hu/allasok/kulso/632534) – Täby · **80**
-- [Hundfrisör Arken Zoo, Toftanäs, Malmö](https://haszno.com/hu/allasok/kulso/608187) – Malmö · **80**
-- [Säljare till Arken Zoo Borlänge, tillsvidare](https://haszno.com/hu/allasok/kulso/607946) – Borlänge · **80**
+- [Hundfrisör Arken Zoo, Toftanäs, Malmö](https://haszno.com/hu/allasok/kulso/608187) – Malmö · **75**
+- [Säljare till Arken Zoo Borlänge, tillsvidare](https://haszno.com/hu/allasok/kulso/607946) – Borlänge · **75**
 
 ## ArkivIT AB (6)
 
@@ -1820,9 +1830,9 @@ Haszno Score: **75**/100
 
 ## Aros Bemanning &amp; Rekrytering AB (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Handledare / Jobbcoach](https://haszno.com/hu/allasok/kulso/608188) – Uppsala · **80**
+- [Handledare / Jobbcoach](https://haszno.com/hu/allasok/kulso/608188) – Uppsala · **75**
 - [Hamnchef till Norrsundets Hamn](https://haszno.com/hu/allasok/kulso/542125) – Gävle · **73**
 
 ## Arronet Teknik Aktiebolag (1)
@@ -1833,21 +1843,21 @@ Haszno Score: **62**/100
 
 ## Arvika kommun (5)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Stödpedagoger till LSS](https://haszno.com/hu/allasok/kulso/615917) – Arvika · **74**
 - [Timvikarier till Grundskolan](https://haszno.com/hu/allasok/kulso/610324) – Arvika · **74**
-- [Undersköterska Natt](https://haszno.com/hu/allasok/kulso/607740) – Arvika · **74**
-- [Personlig assistent](https://haszno.com/hu/allasok/kulso/607714) – Arvika · **74**
+- [Undersköterska Natt](https://haszno.com/hu/allasok/kulso/607740) – Arvika · **69**
+- [Personlig assistent](https://haszno.com/hu/allasok/kulso/607714) – Arvika · **69**
 - [LSS-medarbetare till poolverksamheten](https://haszno.com/hu/allasok/kulso/542464) – Arvika · **67**
 
 ## AS&amp;B Executive AB (7)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [CFO till noterade Impact Coatings](https://haszno.com/hu/allasok/kulso/619872) – Linköping · **82**
 - [Inköpare till Lejonfastigheter](https://haszno.com/hu/allasok/kulso/615397) – Linköping · **82**
-- [Shopkoordinator till Sto Scandinavia](https://haszno.com/hu/allasok/kulso/608230) – Linköping · **82**
+- [Shopkoordinator till Sto Scandinavia](https://haszno.com/hu/allasok/kulso/608230) – Linköping · **77**
 - [Head of People &amp; Culture at AMRA Medical](https://haszno.com/hu/allasok/kulso/580294) – Linköping · **79**
 - [Trafiksamordnare med ansvar för trafikpåverkande projekt](https://haszno.com/hu/allasok/kulso/577554) – Linköping · **77**
 - [Verksamhetschef kommunal primärvård](https://haszno.com/hu/allasok/kulso/542450) – Linköping · **75**
@@ -1861,10 +1871,10 @@ Haszno Score: **72**/100
 
 ## Askersunds kommun (6)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Personlig assistent](https://haszno.com/hu/allasok/kulso/632924) – Askersund · **74**
-- [Sjuksköterskor till Askersunds kommun](https://haszno.com/hu/allasok/kulso/605797) – Askersund · **74**
+- [Sjuksköterskor till Askersunds kommun](https://haszno.com/hu/allasok/kulso/605797) – Askersund · **69**
 - [Vik Gruppledare AME-Tvätten](https://haszno.com/hu/allasok/kulso/586828) – Askersund · **69**
 - [Sommarvikarier 2027 Äldreomsorgen](https://haszno.com/hu/allasok/kulso/584175) – Askersund · **69**
 - [Enhetschef inom funktionsstöd](https://haszno.com/hu/allasok/kulso/578150) – Askersund · **69**
@@ -1872,9 +1882,9 @@ Haszno Score: **71**/100
 
 ## Aspia AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Erfaren redovisningsekonom till konsultuppdrag i Karlshamn, Blekinge](https://haszno.com/hu/allasok/kulso/607277) – Karlshamn · **77**
+- [Erfaren redovisningsekonom till konsultuppdrag i Karlshamn, Blekinge](https://haszno.com/hu/allasok/kulso/607277) – Karlshamn · **72**
 
 ## ASSA ABLOY AB (1)
 
@@ -1914,12 +1924,18 @@ Haszno Score: **77**/100
 
 - [Varm, skarp och på väg framåt – vi startar nytt assistansuppdrag!](https://haszno.com/hu/allasok/kulso/610317) – Gotland · **77**
 
+## Assistansbolaget Försäkring Sverige AB (1)
+
+Haszno Score: **77**/100
+
+- [Bärgare till Assistansbolaget (Göteborg)](https://haszno.com/hu/allasok/kulso/695467) – Göteborg · **77** · 🆕
+
 ## AssistansExperten i Norden AB (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Personlig assistent med erfarenhet av autism sökes](https://haszno.com/hu/allasok/kulso/608516) – Västerås · **80**
-- [Maria söker timvikarier till sitt stjärnteam av assistenter, är det du?](https://haszno.com/hu/allasok/kulso/608494) – Västerås · **80**
+- [Personlig assistent med erfarenhet av autism sökes](https://haszno.com/hu/allasok/kulso/608516) – Västerås · **75**
+- [Maria söker timvikarier till sitt stjärnteam av assistenter, är det du?](https://haszno.com/hu/allasok/kulso/608494) – Västerås · **75**
 
 ## Assistansvalet Na AB (1)
 
@@ -1960,11 +1976,11 @@ Haszno Score: **80**/100
 
 ## Åstorps kommun (3)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
 - [Kart- och mätningsingenjör](https://haszno.com/hu/allasok/kulso/632820) – Åstorp · **72**
-- [Stödassistent/Boendestödjare, tim.vik.](https://haszno.com/hu/allasok/kulso/608629) – Åstorp · **72**
-- [Skolkurator](https://haszno.com/hu/allasok/kulso/607419) – Åstorp · **72**
+- [Stödassistent/Boendestödjare, tim.vik.](https://haszno.com/hu/allasok/kulso/608629) – Åstorp · **67**
+- [Skolkurator](https://haszno.com/hu/allasok/kulso/607419) – Åstorp · **67**
 
 ## Atoy Automotive Sweden AB (1)
 
@@ -1974,9 +1990,9 @@ Haszno Score: **64**/100
 
 ## Atpower Svenska AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Energikonsult/utbildare/affärsutvecklare](https://haszno.com/hu/allasok/kulso/605815) – Härryda · **77**
+- [Energikonsult/utbildare/affärsutvecklare](https://haszno.com/hu/allasok/kulso/605815) – Härryda · **72**
 
 ## Atracco AB (1)
 
@@ -1986,9 +2002,9 @@ Haszno Score: **72**/100
 
 ## Attacus Trähus AB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Vi söker träindustriarbetare till Attacus Trähus i Fågelfors](https://haszno.com/hu/allasok/kulso/607928) – Högsby · **75**
+- [Vi söker träindustriarbetare till Attacus Trähus i Fågelfors](https://haszno.com/hu/allasok/kulso/607928) – Högsby · **70**
 
 ## Attendo Sverige AB (9)
 
@@ -1996,7 +2012,7 @@ Haszno Score: **78**/100
 
 - [Vi söker fler undersköterskor till.....](https://haszno.com/hu/allasok/kulso/640427) – Jönköping · **82**
 - [Vi söker sjuksköterska till Attendo Orgelgatan](https://haszno.com/hu/allasok/kulso/634612) – Uppsala · **82**
-- [Vi söker en undersköterska 75% till Lundby Park](https://haszno.com/hu/allasok/kulso/606664) – Göteborg · **82**
+- [Vi söker en undersköterska 75% till Lundby Park](https://haszno.com/hu/allasok/kulso/606664) – Göteborg · **77**
 - [Vi söker fler undersköterskor till Attendo Säteriet i Mölnlycke](https://haszno.com/hu/allasok/kulso/586485) – Härryda · **77**
 - [Arbetsterapeut 1 dag per vecka till rehabteamet Nära Vård](https://haszno.com/hu/allasok/kulso/583888) – Gotland · **77**
 - [Timvikarier Sudergården Burgsvik](https://haszno.com/hu/allasok/kulso/578225) – Gotland · **77**
@@ -2006,10 +2022,10 @@ Haszno Score: **78**/100
 
 ## Attends Healthcare AB (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Attends söker en Supply Planner](https://haszno.com/hu/allasok/kulso/610342) – Aneby · **80**
-- [Sommarjobb Logistikadministratör](https://haszno.com/hu/allasok/kulso/605888) – Aneby · **80**
+- [Sommarjobb Logistikadministratör](https://haszno.com/hu/allasok/kulso/605888) – Aneby · **75**
 
 ## Atteviks Bil AB (1)
 
@@ -2019,25 +2035,25 @@ Haszno Score: **77**/100
 
 ## Attraktiva Oskarshamn AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Turistinspiratör Sommaren 2027](https://haszno.com/hu/allasok/kulso/608270) – Oskarshamn · **77**
+- [Turistinspiratör Sommaren 2027](https://haszno.com/hu/allasok/kulso/608270) – Oskarshamn · **72**
 
 ## Åtvidabergs kommun (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Timvikarier till förskola, skola och fritidshem](https://haszno.com/hu/allasok/kulso/610413) – Åtvidaberg · **72**
-- [Sommarvikarier till vård och omsorg](https://haszno.com/hu/allasok/kulso/608046) – Åtvidaberg · **74**
+- [Sommarvikarier till vård och omsorg](https://haszno.com/hu/allasok/kulso/608046) – Åtvidaberg · **69**
 - [HR-assistent](https://haszno.com/hu/allasok/kulso/578125) – Åtvidaberg · **67**
 - [Miljöinspektör](https://haszno.com/hu/allasok/kulso/577542) – Åtvidaberg · **67**
 
 ## Aura Personal AB (6)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Verkstadschef till kund i Gävle](https://haszno.com/hu/allasok/kulso/606143) – Gävle · **82**
-- [Verkstadschef till däckverkstad i Tierp](https://haszno.com/hu/allasok/kulso/605963) – Tierp · **82**
+- [Verkstadschef till kund i Gävle](https://haszno.com/hu/allasok/kulso/606143) – Gävle · **77**
+- [Verkstadschef till däckverkstad i Tierp](https://haszno.com/hu/allasok/kulso/605963) – Tierp · **77**
 - [Servicemarknadschef till kund i Luleå](https://haszno.com/hu/allasok/kulso/583713) – Luleå · **77**
 - [Verkstadschef till vår kund i Boden](https://haszno.com/hu/allasok/kulso/577784) – Boden · **77**
 - [Platschef till vår kund i Piteå](https://haszno.com/hu/allasok/kulso/577744) – Piteå · **77**
@@ -2051,15 +2067,15 @@ Haszno Score: **71**/100
 
 ## AutoLo Service Aktiebolag (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Mekaniker? Dags att lägga i nästa växel?](https://haszno.com/hu/allasok/kulso/541098) – Västerås · **64**
+- [Mekaniker? Dags att lägga i nästa växel?](https://haszno.com/hu/allasok/kulso/541098) – Västerås · **62**
 
 ## Auxante AB (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Spol och Sugbils chaufför](https://haszno.com/hu/allasok/kulso/606426) – Stockholm · **80**
+- [Spol och Sugbils chaufför](https://haszno.com/hu/allasok/kulso/606426) – Stockholm · **75**
 - [Chaufför som Spol- och Sugbilar](https://haszno.com/hu/allasok/kulso/580106) – Stockholm · **75**
 - [Arbetsterapeut/fysioterapeut till social roll sökes!](https://haszno.com/hu/allasok/kulso/542118) – Stockholm · **73**
 
@@ -2079,15 +2095,15 @@ Haszno Score: **69**/100
 
 ## Avarn Security AB (11)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Avarn Security söker hundförare till Tillsyn Göteborg](https://haszno.com/hu/allasok/kulso/634530) – Göteborg · **82**
 - [Avarn Security söker serviceinriktade väktare!](https://haszno.com/hu/allasok/kulso/632929) – Borlänge · **82**
 - [Avarn Security söker utbildade skyddsvakter](https://haszno.com/hu/allasok/kulso/624425) – Örnsköldsvik · **82**
 - [Avarn Security söker utbildade skyddsvakter](https://haszno.com/hu/allasok/kulso/624424) – Östersund · **82**
-- [Avarn Security söker väktare till Skellefteå](https://haszno.com/hu/allasok/kulso/608431) – Skellefteå · **82**
-- [Avarn Security söker väktare till Kiruna](https://haszno.com/hu/allasok/kulso/607074) – Kiruna · **82**
-- [Avarn Security söker EDD-team till objekt i Oskarshamn, Deltid](https://haszno.com/hu/allasok/kulso/606607) – Oskarshamn · **82**
+- [Avarn Security söker väktare till Skellefteå](https://haszno.com/hu/allasok/kulso/608431) – Skellefteå · **77**
+- [Avarn Security söker väktare till Kiruna](https://haszno.com/hu/allasok/kulso/607074) – Kiruna · **77**
+- [Avarn Security söker EDD-team till objekt i Oskarshamn, Deltid](https://haszno.com/hu/allasok/kulso/606607) – Oskarshamn · **77**
 - [Avarn Security söker utbildade ordningsvakter till Trollhättan!](https://haszno.com/hu/allasok/kulso/580355) – Trollhättan · **77**
 - [Avarn söker hundförare till objekt i Östhammar](https://haszno.com/hu/allasok/kulso/542371) – Östhammar · **75**
 - [Avarn Security söker hundförare EDD](https://haszno.com/hu/allasok/kulso/542358) – Östhammar · **75**
@@ -2095,21 +2111,21 @@ Haszno Score: **80**/100
 
 ## Avaron AB (6)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
 - [Språkgranskare för teknisk dokumentation](https://haszno.com/hu/allasok/kulso/634478) – Stockholm · **82**
 - [Senior MKB-specialist](https://haszno.com/hu/allasok/kulso/632948) – Borås · **82**
 - [Senior expert på svävare](https://haszno.com/hu/allasok/kulso/615575) – Stockholm · **82**
-- [Senior Supporttekniker](https://haszno.com/hu/allasok/kulso/608624) – Stockholm · **80**
-- [Senior Lösningsarkitekt](https://haszno.com/hu/allasok/kulso/608618) – Solna · **82**
-- [Senior Lösningsarkitekt](https://haszno.com/hu/allasok/kulso/608610) – Solna · **82**
+- [Senior Supporttekniker](https://haszno.com/hu/allasok/kulso/608624) – Stockholm · **75**
+- [Senior Lösningsarkitekt](https://haszno.com/hu/allasok/kulso/608618) – Solna · **77**
+- [Senior Lösningsarkitekt](https://haszno.com/hu/allasok/kulso/608610) – Solna · **77**
 
 ## Avesta kommun (6)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Medicinskt ansvarig sjuksköterska, MAS](https://haszno.com/hu/allasok/kulso/607398) – Avesta · **74**
-- [Socialt ansvarig socionom, SAS](https://haszno.com/hu/allasok/kulso/607397) – Avesta · **74**
+- [Medicinskt ansvarig sjuksköterska, MAS](https://haszno.com/hu/allasok/kulso/607398) – Avesta · **69**
+- [Socialt ansvarig socionom, SAS](https://haszno.com/hu/allasok/kulso/607397) – Avesta · **69**
 - [Lärare Svenska som andraspråk vuxenutbildning](https://haszno.com/hu/allasok/kulso/580377) – Avesta · **69**
 - [Energi- och klimatrådgivare](https://haszno.com/hu/allasok/kulso/577885) – Avesta · **69**
 - [Särskilt erfaren socialsekreterare till Barn och familj](https://haszno.com/hu/allasok/kulso/542669) – Avesta · **67**
@@ -2143,10 +2159,10 @@ Haszno Score: **67**/100
 
 ## Avonova Hälsa AB (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Avonova Hälsa söker företagssköterska/rehabkoordinator i Huddinge](https://haszno.com/hu/allasok/kulso/634613) – Huddinge · **80**
-- [Chef Med Services - Mälardalen och Värmland](https://haszno.com/hu/allasok/kulso/608308) – Örebro · **80**
+- [Chef Med Services - Mälardalen och Värmland](https://haszno.com/hu/allasok/kulso/608308) – Örebro · **75**
 - [Avonova Hälsa söker Läkare i Sala/Västerås](https://haszno.com/hu/allasok/kulso/542470) – Sala · **73**
 
 ## Avskiljarteknik i Sverige AB (1)
@@ -2164,9 +2180,9 @@ Haszno Score: **74**/100
 
 ## Axcell Fastighetspartner AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Fastighetsskötare till Axcell Fastighetspartner i Kalmar!](https://haszno.com/hu/allasok/kulso/606409) – Kalmar · **77**
+- [Fastighetsskötare till Axcell Fastighetspartner i Kalmar!](https://haszno.com/hu/allasok/kulso/606409) – Kalmar · **72**
 
 ## Axelent Aktiebolag (2)
 
@@ -2186,15 +2202,15 @@ Haszno Score: **76**/100
 
 ## Axis Communications Aktiebolag (10)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [QA/Test Engineer Prisma AI, Lund](https://haszno.com/hu/allasok/kulso/640497) – Lund · **74**
 - [Manager Customer Services, Lund](https://haszno.com/hu/allasok/kulso/615805) – Lund · **76**
 - [Marketing Analyst, Lund](https://haszno.com/hu/allasok/kulso/610715) – Lund · **78**
 - [Experienced Software engineer in Linköping](https://haszno.com/hu/allasok/kulso/610568) – Linköping · **76**
-- [Director, SaaS Security and Insights, Lund](https://haszno.com/hu/allasok/kulso/607217) – Lund · **76**
-- [Information Architect, Lund](https://haszno.com/hu/allasok/kulso/607159) – Lund · **76**
-- [Team Manager - Information Architecture, Lund](https://haszno.com/hu/allasok/kulso/607137) – Lund · **74**
+- [Director, SaaS Security and Insights, Lund](https://haszno.com/hu/allasok/kulso/607217) – Lund · **71**
+- [Information Architect, Lund](https://haszno.com/hu/allasok/kulso/607159) – Lund · **71**
+- [Team Manager - Information Architecture, Lund](https://haszno.com/hu/allasok/kulso/607137) – Lund · **69**
 - [Software developer in Linköping](https://haszno.com/hu/allasok/kulso/586722) – Linköping · **71**
 - [Radar RF Design Engineer](https://haszno.com/hu/allasok/kulso/583796) – Lund · **71**
 - [Electronics Engineer, Lund](https://haszno.com/hu/allasok/kulso/583794) – Lund · **71**
@@ -2207,7 +2223,7 @@ Haszno Score: **77**/100
 
 ## AxÖ Consulting AB (19)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Projektsäljare kök till XL-BYGG i Jönköping](https://haszno.com/hu/allasok/kulso/639117) – Jönköping · **82**
 - [Ekonomiansvarig till Hagab](https://haszno.com/hu/allasok/kulso/634581) – Jönköping · **82**
@@ -2216,12 +2232,12 @@ Haszno Score: **80**/100
 - [Inköpschef till Jönköpings län](https://haszno.com/hu/allasok/kulso/632549) – Jönköping · **82**
 - [Bli en del av Saab – Vi söker ILS Manager/Projektledare!](https://haszno.com/hu/allasok/kulso/610441) – Boden · **82**
 - [Bli en del av Saab – Vi söker ILS Manager/Projektledare!](https://haszno.com/hu/allasok/kulso/610367) – Luleå · **82**
-- [Innesäljare - (B2B) Responda Group Stockholm/Kista](https://haszno.com/hu/allasok/kulso/608588) – Stockholm · **82**
-- [Socialchef till Sunne kommun](https://haszno.com/hu/allasok/kulso/608149) – Sunne · **82**
-- [Teknisk säljare – Defence till Nolato Silikonteknik AB](https://haszno.com/hu/allasok/kulso/607417) – Hallsberg · **82**
-- [Senior teknisk säljare Medical, Food &amp; Beverage till Nolato Silikonteknik](https://haszno.com/hu/allasok/kulso/607409) – Hallsberg · **82**
-- [Marknads- och säljkoordinator till Nolato Silikonteknik AB](https://haszno.com/hu/allasok/kulso/607405) – Hallsberg · **82**
-- [Senior rekryteringskonsult till kund i Karlskoga](https://haszno.com/hu/allasok/kulso/607223) – Karlskoga · **82**
+- [Innesäljare - (B2B) Responda Group Stockholm/Kista](https://haszno.com/hu/allasok/kulso/608588) – Stockholm · **77**
+- [Socialchef till Sunne kommun](https://haszno.com/hu/allasok/kulso/608149) – Sunne · **77**
+- [Teknisk säljare – Defence till Nolato Silikonteknik AB](https://haszno.com/hu/allasok/kulso/607417) – Hallsberg · **77**
+- [Senior teknisk säljare Medical, Food &amp; Beverage till Nolato Silikonteknik](https://haszno.com/hu/allasok/kulso/607409) – Hallsberg · **77**
+- [Marknads- och säljkoordinator till Nolato Silikonteknik AB](https://haszno.com/hu/allasok/kulso/607405) – Hallsberg · **77**
+- [Senior rekryteringskonsult till kund i Karlskoga](https://haszno.com/hu/allasok/kulso/607223) – Karlskoga · **77**
 - [Byggsäljare till XL-BYGG i Jönköping](https://haszno.com/hu/allasok/kulso/586885) – Jönköping · **77**
 - [Örebroporten söker fastighetsutvecklare](https://haszno.com/hu/allasok/kulso/586776) – Örebro · **77**
 - [Tekniska fotografer till Bofors Test Center](https://haszno.com/hu/allasok/kulso/586610) – Karlskoga · **77**
@@ -2319,9 +2335,9 @@ Haszno Score: **75**/100
 
 ## Balkefors &amp; Ponsiluoma Aktiebolag (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [VD Skogsåkarna](https://haszno.com/hu/allasok/kulso/606019) – Sandviken · **69**
+- [VD Skogsåkarna](https://haszno.com/hu/allasok/kulso/606019) – Sandviken · **64**
 
 ## Bambi ekonomisk förening (4)
 
@@ -2352,12 +2368,12 @@ Haszno Score: **72**/100
 
 ## Barona Professionals AB (4)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Kundservicemedarbetare](https://haszno.com/hu/allasok/kulso/634471) – Malmö · **80**
 - [Var med och driv Happy Oranges tillväxtresa i Sverige!](https://haszno.com/hu/allasok/kulso/610297) – Stockholm · **80**
-- [Fältservicetekniker](https://haszno.com/hu/allasok/kulso/607792) – Stockholm · **80**
-- [Fältservicetekniker till uppdrag i Stockholm med omnjed](https://haszno.com/hu/allasok/kulso/607316) – Stockholm · **80**
+- [Fältservicetekniker](https://haszno.com/hu/allasok/kulso/607792) – Stockholm · **75**
+- [Fältservicetekniker till uppdrag i Stockholm med omnjed](https://haszno.com/hu/allasok/kulso/607316) – Stockholm · **75**
 
 ## Barona Teknik &amp; Installation AB (1)
 
@@ -2390,9 +2406,9 @@ Haszno Score: **67**/100
 
 ## BB Princess Norrköping AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Shiftleader](https://haszno.com/hu/allasok/kulso/607866) – Norrköping · **77**
+- [Shiftleader](https://haszno.com/hu/allasok/kulso/607866) – Norrköping · **72**
 
 ## BBM i Karlstad AB (1)
 
@@ -2402,12 +2418,12 @@ Haszno Score: **72**/100
 
 ## BDX Företagen AB (6)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Marknadssäljare till BDX Division Syd](https://haszno.com/hu/allasok/kulso/610401) – Piteå · **82**
-- [Är du vår nya kollega inom lön och personaladministration?](https://haszno.com/hu/allasok/kulso/608607) – Piteå · **82**
-- [Transportledare Rundvirke till BDX Skog](https://haszno.com/hu/allasok/kulso/608441) – Piteå · **82**
-- [Receptionist och Administratör](https://haszno.com/hu/allasok/kulso/608227) – Luleå · **82**
+- [Är du vår nya kollega inom lön och personaladministration?](https://haszno.com/hu/allasok/kulso/608607) – Piteå · **77**
+- [Transportledare Rundvirke till BDX Skog](https://haszno.com/hu/allasok/kulso/608441) – Piteå · **77**
+- [Receptionist och Administratör](https://haszno.com/hu/allasok/kulso/608227) – Luleå · **77**
 - [KMA-samordnare med fokus på arbetsmiljö och säkerhet](https://haszno.com/hu/allasok/kulso/577942) – Kiruna · **77**
 - [Operatörer och maskinförare till industrin - sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/577870) – Luleå · **77**
 
@@ -2435,7 +2451,7 @@ Haszno Score: **80**/100
 - [6 stycken IT-supporttekniker till konsultuppdrag i Norrköping!](https://haszno.com/hu/allasok/kulso/610614) – Norrköping · **82**
 - [Rekryterare inom IT till Bemannias huvudkontor i Stockholm](https://haszno.com/hu/allasok/kulso/610604) – Stockholm · **82**
 - [Givande extrajobb som lagerarbetare hos MediCarrier](https://haszno.com/hu/allasok/kulso/610520) – Stockholm · **82**
-- [Registrator till uppdrag på statlig myndighet i Göteborg](https://haszno.com/hu/allasok/kulso/605774) – Göteborg · **82**
+- [Registrator till uppdrag på statlig myndighet i Göteborg](https://haszno.com/hu/allasok/kulso/605774) – Göteborg · **77**
 - [Vi söker en transportledare till vår kund i Vallentuna!](https://haszno.com/hu/allasok/kulso/583917) – Stockholm · **77**
 - [Interim förvaltningschef inom socialtjänsten till Bemannia – Skåne län](https://haszno.com/hu/allasok/kulso/580198) – Bjuv · **77**
 - [Intresseanmälan arbetsrättsjurist](https://haszno.com/hu/allasok/kulso/577500) – Stockholm · **77**
@@ -2456,10 +2472,10 @@ Haszno Score: **69**/100
 
 ## BEREDSKAPSLYFTET IDEELL FÖREN (5)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Museum hosts in Stockholm](https://haszno.com/hu/allasok/kulso/607970) – Stockholm · **78**
-- [Vårdbiträde i Uppsala](https://haszno.com/hu/allasok/kulso/607957) – Uppsala · **74**
+- [Museum hosts in Stockholm](https://haszno.com/hu/allasok/kulso/607970) – Stockholm · **73**
+- [Vårdbiträde i Uppsala](https://haszno.com/hu/allasok/kulso/607957) – Uppsala · **69**
 - [Butiksäljare i Stockholm område](https://haszno.com/hu/allasok/kulso/595979) – Stockholm · **69**
 - [Vårdbiträde i Åkersberga](https://haszno.com/hu/allasok/kulso/541769) – Österåker · **67**
 - [Vårdbiträde i Södermalm](https://haszno.com/hu/allasok/kulso/541399) – Stockholm · **67**
@@ -2473,11 +2489,11 @@ Haszno Score: **70**/100
 
 ## Bergs kommun (5)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Sjuksköterska till poolanställning](https://haszno.com/hu/allasok/kulso/636267) – Berg · **74**
-- [Sjuksköterska natt](https://haszno.com/hu/allasok/kulso/608632) – Berg · **74**
-- [Semestervikarier till hemtjänst och särskilt boende!](https://haszno.com/hu/allasok/kulso/606261) – Berg · **76**
+- [Sjuksköterska natt](https://haszno.com/hu/allasok/kulso/608632) – Berg · **69**
+- [Semestervikarier till hemtjänst och särskilt boende!](https://haszno.com/hu/allasok/kulso/606261) – Berg · **71**
 - [HR-chef](https://haszno.com/hu/allasok/kulso/542616) – Berg · **67**
 - [Resurs i barngrupp till Åsarnas förskola](https://haszno.com/hu/allasok/kulso/542054) – Berg · **67**
 
@@ -2491,9 +2507,9 @@ Haszno Score: **75**/100
 
 ## Bertil Björkman Bil AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Säljare till Björkmans Bil Örebro](https://haszno.com/hu/allasok/kulso/608631) – Örebro · **77**
+- [Säljare till Björkmans Bil Örebro](https://haszno.com/hu/allasok/kulso/608631) – Örebro · **72**
 
 ## Besikta Bilprovning i Sverige AB (2)
 
@@ -2531,9 +2547,9 @@ Haszno Score: **79**/100
 
 ## Better Jusage AB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Extrapersonal till vårt presseri i Tumba](https://haszno.com/hu/allasok/kulso/607579) – Botkyrka · **75**
+- [Extrapersonal till vårt presseri i Tumba](https://haszno.com/hu/allasok/kulso/607579) – Botkyrka · **70**
 
 ## Beyond Gravity Sweden AB (2)
 
@@ -2544,25 +2560,25 @@ Haszno Score: **81**/100
 
 ## Beyond Spirit Productions AB (17)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Söker dig som har fler års kunskaper](https://haszno.com/hu/allasok/kulso/608525) – Stockholm · **80**
-- [Är du kreativ, idérik och redo att utveckla din fulla potential?](https://haszno.com/hu/allasok/kulso/608509) – Stockholm · **82**
-- [Vi söker framtidens kunskapsskapare](https://haszno.com/hu/allasok/kulso/608415) – Göteborg · **82**
-- [Vi söker framtidens kunskapsskapare](https://haszno.com/hu/allasok/kulso/608405) – Malmö · **82**
-- [Är du kreativ, idérik och redo att utveckla din fulla potential?](https://haszno.com/hu/allasok/kulso/608402) – Malmö · **82**
-- [Looking for Work in Sweden? Discover New Professional Possibilities](https://haszno.com/hu/allasok/kulso/608359) – Malmö · **84**
-- [Looking for Work in Sweden? Discover New Professional Possibilities](https://haszno.com/hu/allasok/kulso/608346) – Stockholm · **84**
-- [Creative Talent and Personal Development](https://haszno.com/hu/allasok/kulso/608301) – Stockholm · **82**
-- [Looking for Work in Sweden? Discover New Professional Possibilities](https://haszno.com/hu/allasok/kulso/608293) – Göteborg · **84**
-- [Creative Talent and Personal Development](https://haszno.com/hu/allasok/kulso/608288) – Göteborg · **82**
-- [Creative Talent and Personal Development](https://haszno.com/hu/allasok/kulso/608271) – Malmö · **82**
-- [Human Potential and Holistic Development](https://haszno.com/hu/allasok/kulso/608209) – Umeå · **84**
-- [Spa, Hotel and Wellness Industry Professionals](https://haszno.com/hu/allasok/kulso/608134) – Stockholm · **84**
-- [Strategic Sales and Partnerships – Hospitality, Wellness &amp; Music](https://haszno.com/hu/allasok/kulso/608120) – Stockholm · **84**
-- [Strategic Sales and Partnerships – Hospitality, Wellness &amp; Music](https://haszno.com/hu/allasok/kulso/608101) – Stockholm · **80**
-- [Strategic Client Relations and International Partnerships](https://haszno.com/hu/allasok/kulso/608063) – Stockholm · **86**
-- [Career Transition and Personal Development](https://haszno.com/hu/allasok/kulso/607837) – Malmö · **82**
+- [Söker dig som har fler års kunskaper](https://haszno.com/hu/allasok/kulso/608525) – Stockholm · **75**
+- [Är du kreativ, idérik och redo att utveckla din fulla potential?](https://haszno.com/hu/allasok/kulso/608509) – Stockholm · **77**
+- [Vi söker framtidens kunskapsskapare](https://haszno.com/hu/allasok/kulso/608415) – Göteborg · **77**
+- [Vi söker framtidens kunskapsskapare](https://haszno.com/hu/allasok/kulso/608405) – Malmö · **77**
+- [Är du kreativ, idérik och redo att utveckla din fulla potential?](https://haszno.com/hu/allasok/kulso/608402) – Malmö · **77**
+- [Looking for Work in Sweden? Discover New Professional Possibilities](https://haszno.com/hu/allasok/kulso/608359) – Malmö · **79**
+- [Looking for Work in Sweden? Discover New Professional Possibilities](https://haszno.com/hu/allasok/kulso/608346) – Stockholm · **79**
+- [Creative Talent and Personal Development](https://haszno.com/hu/allasok/kulso/608301) – Stockholm · **77**
+- [Looking for Work in Sweden? Discover New Professional Possibilities](https://haszno.com/hu/allasok/kulso/608293) – Göteborg · **79**
+- [Creative Talent and Personal Development](https://haszno.com/hu/allasok/kulso/608288) – Göteborg · **77**
+- [Creative Talent and Personal Development](https://haszno.com/hu/allasok/kulso/608271) – Malmö · **77**
+- [Human Potential and Holistic Development](https://haszno.com/hu/allasok/kulso/608209) – Umeå · **79**
+- [Spa, Hotel and Wellness Industry Professionals](https://haszno.com/hu/allasok/kulso/608134) – Stockholm · **79**
+- [Strategic Sales and Partnerships – Hospitality, Wellness &amp; Music](https://haszno.com/hu/allasok/kulso/608120) – Stockholm · **79**
+- [Strategic Sales and Partnerships – Hospitality, Wellness &amp; Music](https://haszno.com/hu/allasok/kulso/608101) – Stockholm · **75**
+- [Strategic Client Relations and International Partnerships](https://haszno.com/hu/allasok/kulso/608063) – Stockholm · **81**
+- [Career Transition and Personal Development](https://haszno.com/hu/allasok/kulso/607837) – Malmö · **77**
 
 ## BeyoNord AB (1)
 
@@ -2706,9 +2722,9 @@ Haszno Score: **78**/100
 
 ## Biototal Norden AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Marknadskoordinator](https://haszno.com/hu/allasok/kulso/606851) – Linköping · **77**
+- [Marknadskoordinator](https://haszno.com/hu/allasok/kulso/606851) – Linköping · **72**
 
 ## Bitrefill (1)
 
@@ -2726,20 +2742,20 @@ Haszno Score: **77**/100
 
 ## Björka Assistans AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Personlig assistent sökes till aktiv och social 20-årig kvinna](https://haszno.com/hu/allasok/kulso/606358) – Lund · **80**
+- [Personlig assistent sökes till aktiv och social 20-årig kvinna](https://haszno.com/hu/allasok/kulso/606358) – Lund · **75**
 - [Personlig assistent till aktiv kvinna i Höör - timvikarie](https://haszno.com/hu/allasok/kulso/580114) – Höör · **75**
 
 ## Björkdalsgruvan Aktiebolag (5)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Sommarvikariat Processoperatör Anrikningsverket](https://haszno.com/hu/allasok/kulso/606649) – Skellefteå · **74**
-- [Sommarvikariat till vår Gruvplaneringsavdelning](https://haszno.com/hu/allasok/kulso/606624) – Skellefteå · **74**
-- [Sommarvikariat Damm- och miljötekniker](https://haszno.com/hu/allasok/kulso/606621) – Skellefteå · **74**
-- [Sommarvikariat Krossoperatör](https://haszno.com/hu/allasok/kulso/606528) – Skellefteå · **74**
-- [Sommarvikariat Laboranter](https://haszno.com/hu/allasok/kulso/606519) – Skellefteå · **74**
+- [Sommarvikariat Processoperatör Anrikningsverket](https://haszno.com/hu/allasok/kulso/606649) – Skellefteå · **69**
+- [Sommarvikariat till vår Gruvplaneringsavdelning](https://haszno.com/hu/allasok/kulso/606624) – Skellefteå · **69**
+- [Sommarvikariat Damm- och miljötekniker](https://haszno.com/hu/allasok/kulso/606621) – Skellefteå · **69**
+- [Sommarvikariat Krossoperatör](https://haszno.com/hu/allasok/kulso/606528) – Skellefteå · **69**
+- [Sommarvikariat Laboranter](https://haszno.com/hu/allasok/kulso/606519) – Skellefteå · **69**
 
 ## Bjuvs kommun (2)
 
@@ -2783,12 +2799,12 @@ Haszno Score: **65**/100
 
 ## BODENS KOMMUN (10)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Yrkeslärare Fordons- och transportprogrammet, Björknäsgymnasiet](https://haszno.com/hu/allasok/kulso/640532) – Boden · **74**
 - [Omvårdnadsansvarig sjuksköterska till Erikslunden](https://haszno.com/hu/allasok/kulso/615755) – Boden · **74**
 - [Socialsekreterare inriktning placeringshandläggare 100%](https://haszno.com/hu/allasok/kulso/610659) – Boden · **74**
-- [Socialsekreterare med inriktning försörjningsstöd](https://haszno.com/hu/allasok/kulso/607291) – Boden · **74**
+- [Socialsekreterare med inriktning försörjningsstöd](https://haszno.com/hu/allasok/kulso/607291) – Boden · **69**
 - [Reparatör](https://haszno.com/hu/allasok/kulso/586753) – Boden · **69**
 - [Vi söker en studie- och yrkesvägledare till JobbCenter i Boden](https://haszno.com/hu/allasok/kulso/586539) – Boden · **69**
 - [Kommunsekreterare till Kanslienheten](https://haszno.com/hu/allasok/kulso/580580) – Boden · **69**
@@ -2823,15 +2839,15 @@ Haszno Score: **72**/100
 
 ## Boliden Mineral AB (16)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Accounting Manager Sweden](https://haszno.com/hu/allasok/kulso/608542) – Skellefteå · **84**
-- [Mine Design Engineer](https://haszno.com/hu/allasok/kulso/608523) – Hedemora · **84**
-- [Produktionsingenjör](https://haszno.com/hu/allasok/kulso/608426) – Skellefteå · **82**
-- [Processingenjör](https://haszno.com/hu/allasok/kulso/608400) – Skellefteå · **82**
-- [Planerare](https://haszno.com/hu/allasok/kulso/608366) – Skellefteå · **82**
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/605877) – Stockholm · **82**
-- [Arbetsledare Mekaniskt Underhåll](https://haszno.com/hu/allasok/kulso/605819) – Hedemora · **82**
+- [Accounting Manager Sweden](https://haszno.com/hu/allasok/kulso/608542) – Skellefteå · **79**
+- [Mine Design Engineer](https://haszno.com/hu/allasok/kulso/608523) – Hedemora · **79**
+- [Produktionsingenjör](https://haszno.com/hu/allasok/kulso/608426) – Skellefteå · **77**
+- [Processingenjör](https://haszno.com/hu/allasok/kulso/608400) – Skellefteå · **77**
+- [Planerare](https://haszno.com/hu/allasok/kulso/608366) – Skellefteå · **77**
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/605877) – Stockholm · **77**
+- [Arbetsledare Mekaniskt Underhåll](https://haszno.com/hu/allasok/kulso/605819) – Hedemora · **77**
 - [Enhetschef](https://haszno.com/hu/allasok/kulso/586775) – Skellefteå · **77**
 - [Digital Communications Specialist](https://haszno.com/hu/allasok/kulso/586726) – Stockholm · **77**
 - [Mekaniker till Boliden Garpenberg](https://haszno.com/hu/allasok/kulso/578116) – Hedemora · **77**
@@ -2844,9 +2860,9 @@ Haszno Score: **79**/100
 
 ## Bollebygds kommun (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Lärare till Bollebygdskolan F-3](https://haszno.com/hu/allasok/kulso/607147) – Bollebygd · **72**
+- [Lärare till Bollebygdskolan F-3](https://haszno.com/hu/allasok/kulso/607147) – Bollebygd · **67**
 - [Kock till Bollebygdskolan](https://haszno.com/hu/allasok/kulso/584059) – Bollebygd · **67**
 - [Ekonomichef till Bollebygds kommun](https://haszno.com/hu/allasok/kulso/577932) – Bollebygd · **67**
 
@@ -2894,10 +2910,10 @@ Haszno Score: **79**/100
 
 ## Bonway AB (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Nattdistributör sökes till Göteborg (Hisingen)!](https://haszno.com/hu/allasok/kulso/606264) – Göteborg · **80**
-- [Praktikanter till HR-avdelning sökes!](https://haszno.com/hu/allasok/kulso/606021) – Malmö · **80**
+- [Nattdistributör sökes till Göteborg (Hisingen)!](https://haszno.com/hu/allasok/kulso/606264) – Göteborg · **75**
+- [Praktikanter till HR-avdelning sökes!](https://haszno.com/hu/allasok/kulso/606021) – Malmö · **75**
 
 ## BonZi personligt stöd AB (1)
 
@@ -2907,30 +2923,30 @@ Haszno Score: **72**/100
 
 ## Borås Energi och Miljö AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Projektledare inom Process- och produktionsanläggningar](https://haszno.com/hu/allasok/kulso/607960) – Borås · **80**
+- [Projektledare inom Process- och produktionsanläggningar](https://haszno.com/hu/allasok/kulso/607960) – Borås · **75**
 - [Säkerhetssamordnare](https://haszno.com/hu/allasok/kulso/575714) – Borås · **75**
 
 ## Borås kommun (22)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Anläggningsarbetare, asfalt](https://haszno.com/hu/allasok/kulso/640500) – Borås · **74**
 - [Lärare årskurs 7-9, NO/SO/slöjd/HKK på Fristadskolan](https://haszno.com/hu/allasok/kulso/632957) – Borås · **74**
 - [Fritidsledare - till FUZED](https://haszno.com/hu/allasok/kulso/632801) – Borås · **74**
 - [Handledare i lokalvård](https://haszno.com/hu/allasok/kulso/610492) – Borås · **74**
 - [IT-arkivarie till Stadsarkivet](https://haszno.com/hu/allasok/kulso/610481) – Borås · **74**
-- [Semestervikarier funktionshinder och individ- och familjeomsorg](https://haszno.com/hu/allasok/kulso/608397) – Borås · **74**
-- [Verksamhetsutvecklare på Grundskoleförvaltningen](https://haszno.com/hu/allasok/kulso/607956) – Borås · **74**
-- [Arbetsterapeutstudenter sökes till sommarvikariat](https://haszno.com/hu/allasok/kulso/607482) – Borås · **74**
-- [Fysioterapeutstudenter sökes till sommarvikariat](https://haszno.com/hu/allasok/kulso/607352) – Borås · **74**
-- [Speciallärare på Sparsörskolan F-6](https://haszno.com/hu/allasok/kulso/607280) – Borås · **74**
-- [Sjuksköterskestudenter sökes till sommarvikariat](https://haszno.com/hu/allasok/kulso/607232) – Borås · **74**
-- [Anläggningsarbetare med inriktning trafik och gatubelysning](https://haszno.com/hu/allasok/kulso/607100) – Borås · **74**
-- [Sjuksköterskor, fysio- och arbetsterapeuter till sommarvikariat](https://haszno.com/hu/allasok/kulso/606950) – Borås · **74**
-- [Personliga assistenter](https://haszno.com/hu/allasok/kulso/605969) – Borås · **74**
-- [Personliga assistenter till omsorgsteamet i LSS-team](https://haszno.com/hu/allasok/kulso/605948) – Borås · **74**
+- [Semestervikarier funktionshinder och individ- och familjeomsorg](https://haszno.com/hu/allasok/kulso/608397) – Borås · **69**
+- [Verksamhetsutvecklare på Grundskoleförvaltningen](https://haszno.com/hu/allasok/kulso/607956) – Borås · **69**
+- [Arbetsterapeutstudenter sökes till sommarvikariat](https://haszno.com/hu/allasok/kulso/607482) – Borås · **69**
+- [Fysioterapeutstudenter sökes till sommarvikariat](https://haszno.com/hu/allasok/kulso/607352) – Borås · **69**
+- [Speciallärare på Sparsörskolan F-6](https://haszno.com/hu/allasok/kulso/607280) – Borås · **69**
+- [Sjuksköterskestudenter sökes till sommarvikariat](https://haszno.com/hu/allasok/kulso/607232) – Borås · **69**
+- [Anläggningsarbetare med inriktning trafik och gatubelysning](https://haszno.com/hu/allasok/kulso/607100) – Borås · **69**
+- [Sjuksköterskor, fysio- och arbetsterapeuter till sommarvikariat](https://haszno.com/hu/allasok/kulso/606950) – Borås · **69**
+- [Personliga assistenter](https://haszno.com/hu/allasok/kulso/605969) – Borås · **69**
+- [Personliga assistenter till omsorgsteamet i LSS-team](https://haszno.com/hu/allasok/kulso/605948) – Borås · **69**
 - [Förskollärare på Trandaredsgårdens litteraturdiplomerade förskola](https://haszno.com/hu/allasok/kulso/586982) – Borås · **69**
 - [Lärare årskurs 7-9, NO/SO/slöjd på Fristadskolan](https://haszno.com/hu/allasok/kulso/584366) – Borås · **69**
 - [Socialsekreterare till Mottagningsenheten och Social jour](https://haszno.com/hu/allasok/kulso/580028) – Borås · **69**
@@ -2955,10 +2971,10 @@ Haszno Score: **69**/100
 
 ## Borlänge kommun (6)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Timvikarier Biblioteket](https://haszno.com/hu/allasok/kulso/636330) – Borlänge · **74**
-- [Myndighet och kvalitet söker en lyhörd och modig verksamhetschef!](https://haszno.com/hu/allasok/kulso/607989) – Borlänge · **74**
+- [Myndighet och kvalitet söker en lyhörd och modig verksamhetschef!](https://haszno.com/hu/allasok/kulso/607989) – Borlänge · **69**
 - [Biträdande enhetschef till funktionshinderomsorgen](https://haszno.com/hu/allasok/kulso/586680) – Borlänge · **69**
 - [Stödassistent till daglig verksamhet](https://haszno.com/hu/allasok/kulso/580381) – Borlänge · **69**
 - [Lärare i spanska och/eller franska till Gylle skola 7-9](https://haszno.com/hu/allasok/kulso/542799) – Borlänge · **67**
@@ -2966,21 +2982,21 @@ Haszno Score: **70**/100
 
 ## Bosch Rexroth AB (7)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Produktägare till Hägglunds i Mellansel](https://haszno.com/hu/allasok/kulso/632871) – Örnsköldsvik · **82**
 - [Mätrumsoperatör till Hägglunds i Mellansel](https://haszno.com/hu/allasok/kulso/632781) – Örnsköldsvik · **82**
 - [Maskiningenjör till Hägglunds i Mellansel](https://haszno.com/hu/allasok/kulso/632735) – Örnsköldsvik · **82**
 - [Produktionstekniker till Hägglunds i Mellansel](https://haszno.com/hu/allasok/kulso/632639) – Örnsköldsvik · **82**
-- [Projektingenjör till Hägglunds i Mellansel](https://haszno.com/hu/allasok/kulso/607326) – Örnsköldsvik · **82**
+- [Projektingenjör till Hägglunds i Mellansel](https://haszno.com/hu/allasok/kulso/607326) – Örnsköldsvik · **77**
 - [Transportkoordinator till Hägglunds i Mellansel](https://haszno.com/hu/allasok/kulso/586845) – Örnsköldsvik · **77**
 - [Materialplanerare till Hägglunds i Mellansel](https://haszno.com/hu/allasok/kulso/580201) – Örnsköldsvik · **77**
 
 ## Bosch Thermoteknik AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Customer Service &amp; Order Management hos Bosch Home Comfort](https://haszno.com/hu/allasok/kulso/608579) – Tranås · **80**
+- [Customer Service &amp; Order Management hos Bosch Home Comfort](https://haszno.com/hu/allasok/kulso/608579) – Tranås · **75**
 - [AI-Native Software Engineering Intern](https://haszno.com/hu/allasok/kulso/586634) – Tranås · **75**
 
 ## Boss Business Partner North AB (1)
@@ -2991,7 +3007,7 @@ Haszno Score: **72**/100
 
 ## Botkyrka kommun (18)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Drifttekniker sökes till Teknik och Fastighetsförvaltningen](https://haszno.com/hu/allasok/kulso/638817) – Botkyrka · **74**
 - [Elektriker till Teknik- och fastighetsförvaltningen](https://haszno.com/hu/allasok/kulso/638802) – Botkyrka · **74**
@@ -3000,9 +3016,9 @@ Haszno Score: **72**/100
 - [Timvikarier lärare och fritidshemslärare Parkhemsskolan, Tullinge](https://haszno.com/hu/allasok/kulso/636358) – Botkyrka · **74**
 - [Fastighetsförvaltare till samhälls- och specialfastigheter](https://haszno.com/hu/allasok/kulso/634524) – Botkyrka · **74**
 - [Enhetschef till korttidsvistelse inom LSS](https://haszno.com/hu/allasok/kulso/610632) – Botkyrka · **74**
-- [Teckenspråkig stödassistent till LSS-boende](https://haszno.com/hu/allasok/kulso/608377) – Botkyrka · **74**
-- [Enhetschef till Tunängens vård- och omsorgsboende](https://haszno.com/hu/allasok/kulso/608050) – Botkyrka · **74**
-- [Sångpedagog 60 %, vikariat](https://haszno.com/hu/allasok/kulso/605964) – Botkyrka · **74**
+- [Teckenspråkig stödassistent till LSS-boende](https://haszno.com/hu/allasok/kulso/608377) – Botkyrka · **69**
+- [Enhetschef till Tunängens vård- och omsorgsboende](https://haszno.com/hu/allasok/kulso/608050) – Botkyrka · **69**
+- [Sångpedagog 60 %, vikariat](https://haszno.com/hu/allasok/kulso/605964) – Botkyrka · **69**
 - [Socialsekreterare till Ekonomiskt bistånd 2](https://haszno.com/hu/allasok/kulso/586924) – Botkyrka · **69**
 - [Vikarierande slöjdlärare till Parkhemsskolan](https://haszno.com/hu/allasok/kulso/584126) – Botkyrka · **69**
 - [Föräldravikariat - lärare i textilslöjd åk 3-9](https://haszno.com/hu/allasok/kulso/583886) – Botkyrka · **69**
@@ -3020,15 +3036,15 @@ Haszno Score: **75**/100
 
 ## Boverket (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Controller och förvaltningsledare](https://haszno.com/hu/allasok/kulso/606362) – Karlskrona · **69**
+- [Controller och förvaltningsledare](https://haszno.com/hu/allasok/kulso/606362) – Karlskrona · **64**
 
 ## Boxflow Staffing Syd AB (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Truckförare sökes omgående till produktion i Kågeröd!](https://haszno.com/hu/allasok/kulso/606211) – Helsingborg · **82**
+- [Truckförare sökes omgående till produktion i Kågeröd!](https://haszno.com/hu/allasok/kulso/606211) – Helsingborg · **77**
 - [Skjutstativsförare till kund i Landskrona](https://haszno.com/hu/allasok/kulso/580013) – Landskrona · **77**
 - [Speditör](https://haszno.com/hu/allasok/kulso/574140) – Ulricehamn · **77**
 - [Transportledare sökes](https://haszno.com/hu/allasok/kulso/542551) – Göteborg · **75**
@@ -3084,13 +3100,13 @@ Haszno Score: **77**/100
 
 ## Bravida Sverige AB (7)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Servicetekniker Ventilation](https://haszno.com/hu/allasok/kulso/607622) – Örebro · **82**
-- [Servicetekniker EL](https://haszno.com/hu/allasok/kulso/607535) – Örebro · **82**
-- [Projektledare EL](https://haszno.com/hu/allasok/kulso/607435) – Örebro · **82**
-- [Projektledare](https://haszno.com/hu/allasok/kulso/606500) – Örebro · **82**
-- [Entreprenadelektriker](https://haszno.com/hu/allasok/kulso/606344) – Örebro · **82**
+- [Servicetekniker Ventilation](https://haszno.com/hu/allasok/kulso/607622) – Örebro · **77**
+- [Servicetekniker EL](https://haszno.com/hu/allasok/kulso/607535) – Örebro · **77**
+- [Projektledare EL](https://haszno.com/hu/allasok/kulso/607435) – Örebro · **77**
+- [Projektledare](https://haszno.com/hu/allasok/kulso/606500) – Örebro · **77**
+- [Entreprenadelektriker](https://haszno.com/hu/allasok/kulso/606344) – Örebro · **77**
 - [Servicetekniker Sprinkler till Bravida Örebro](https://haszno.com/hu/allasok/kulso/583740) – Örebro · **77**
 - [Säljchef Bravida Säkerhet AB](https://haszno.com/hu/allasok/kulso/583660) – Stockholm · **77**
 
@@ -3107,9 +3123,9 @@ Haszno Score: **79**/100
 - [Order- och inköpskoordinator till AO Hydraulik](https://haszno.com/hu/allasok/kulso/619840) – Sundsvall · **82**
 - [Administratör inom fakturahantering till företag i Karlstad](https://haszno.com/hu/allasok/kulso/615426) – Stockholm · **82**
 - [Arbetsledare och trädgårdsmästare till Gröna Svealand](https://haszno.com/hu/allasok/kulso/610575) – Stockholm · **82**
-- [Kommunsekreterare till Finspång kommun för omgående start](https://haszno.com/hu/allasok/kulso/607930) – Norrköping · **82**
-- [Personbilsmekaniker till Bilinorr i Örnsköldsvik](https://haszno.com/hu/allasok/kulso/606840) – Örnsköldsvik · **82**
-- [Sales Coordinator till Kemtrak](https://haszno.com/hu/allasok/kulso/606125) – Stockholm · **82**
+- [Kommunsekreterare till Finspång kommun för omgående start](https://haszno.com/hu/allasok/kulso/607930) – Norrköping · **77**
+- [Personbilsmekaniker till Bilinorr i Örnsköldsvik](https://haszno.com/hu/allasok/kulso/606840) – Örnsköldsvik · **77**
+- [Sales Coordinator till Kemtrak](https://haszno.com/hu/allasok/kulso/606125) – Stockholm · **77**
 - [Applikationskonsult inom Dynamics 365 till XLENT Cybernetics](https://haszno.com/hu/allasok/kulso/586686) – Stockholm · **77**
 - [Finance &amp; Operations Specialist till Tradebanco AB](https://haszno.com/hu/allasok/kulso/584116) – Malmö · **77**
 - [Projektledare och verksamhetsutvecklare inom affärssystem till BYN](https://haszno.com/hu/allasok/kulso/577924) – Stockholm · **77**
@@ -3208,9 +3224,9 @@ Haszno Score: **69**/100
 
 ## Bröderna Persson Specialsnickeri Aktiebolag (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Möbelsnickare](https://haszno.com/hu/allasok/kulso/606616) – Bromölla · **67**
+- [Möbelsnickare](https://haszno.com/hu/allasok/kulso/606616) – Bromölla · **62**
 
 ## Bröderna Perssons Begravningsbyrå Aktiebolag (1)
 
@@ -3256,12 +3272,12 @@ Haszno Score: **77**/100
 
 ## BTP Sweden AB (6)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [Industrielektriker - Malmö](https://haszno.com/hu/allasok/kulso/607332) – Malmö · **82**
-- [Elskåpsmontör - Göteborg](https://haszno.com/hu/allasok/kulso/605882) – Göteborg · **82**
-- [Serviceelektriker - Stockholm](https://haszno.com/hu/allasok/kulso/605837) – Stockholm · **82**
-- [Elektriker entreprenad - Stockholm](https://haszno.com/hu/allasok/kulso/605832) – Stockholm · **82**
+- [Industrielektriker - Malmö](https://haszno.com/hu/allasok/kulso/607332) – Malmö · **77**
+- [Elskåpsmontör - Göteborg](https://haszno.com/hu/allasok/kulso/605882) – Göteborg · **77**
+- [Serviceelektriker - Stockholm](https://haszno.com/hu/allasok/kulso/605837) – Stockholm · **77**
+- [Elektriker entreprenad - Stockholm](https://haszno.com/hu/allasok/kulso/605832) – Stockholm · **77**
 - [Installationselektriker i Norrköping - Service &amp; Entreprenad](https://haszno.com/hu/allasok/kulso/541957) – Norrköping · **75**
 - [Installationselektriker i Linköping - Service &amp; Entreprenad](https://haszno.com/hu/allasok/kulso/541944) – Linköping · **75**
 
@@ -3287,9 +3303,9 @@ Haszno Score: **75**/100
 
 ## Bufab Sweden AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Business Developer](https://haszno.com/hu/allasok/kulso/608435) – Västerås · **80**
+- [Business Developer](https://haszno.com/hu/allasok/kulso/608435) – Västerås · **75**
 - [Lagermedarbetare](https://haszno.com/hu/allasok/kulso/580352) – Värnamo · **75**
 
 ## Bumbli Group AB (14)
@@ -3361,10 +3377,10 @@ Haszno Score: **78**/100
 
 ## Byggnadsfirma Claesson &amp; Anderzén Handelsbolag (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Controller](https://haszno.com/hu/allasok/kulso/610786) – Kalmar · **72**
-- [Fastighetskoordinator](https://haszno.com/hu/allasok/kulso/605801) – Stockholm · **72**
+- [Fastighetskoordinator](https://haszno.com/hu/allasok/kulso/605801) – Stockholm · **67**
 
 ## Byggvilja AB (1)
 
@@ -3400,16 +3416,16 @@ Haszno Score: **71**/100
 
 ## C Holmqvist Entreprenad AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Projektledare inom betong och golventreprenader](https://haszno.com/hu/allasok/kulso/608201) – Norrköping · **77**
+- [Projektledare inom betong och golventreprenader](https://haszno.com/hu/allasok/kulso/608201) – Norrköping · **72**
 
 ## C. Persson's Hyrmaskiner Aktiebolag (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Mekaniker till Stenungsund](https://haszno.com/hu/allasok/kulso/607908) – Stenungsund · **72**
-- [Depåchef till Persson hyrmaskiner Stenungsund](https://haszno.com/hu/allasok/kulso/607694) – Stenungsund · **72**
+- [Mekaniker till Stenungsund](https://haszno.com/hu/allasok/kulso/607908) – Stenungsund · **67**
+- [Depåchef till Persson hyrmaskiner Stenungsund](https://haszno.com/hu/allasok/kulso/607694) – Stenungsund · **67**
 
 ## Cabeza rekrytering och konsulting AB (1)
 
@@ -3478,16 +3494,16 @@ Haszno Score: **70**/100
 
 ## Capio Sverige AB (18)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Sjuksköterska BVC](https://haszno.com/hu/allasok/kulso/610674) – Malmö · **82**
 - [Enhetschef till vårdavdelning/ane/UVA och rehab på Ortho Center Skåne](https://haszno.com/hu/allasok/kulso/610347) – Malmö · **82**
-- [Läkare](https://haszno.com/hu/allasok/kulso/608148) – Uppsala · **82**
-- [Enhetschef till Capio Artro Clinic](https://haszno.com/hu/allasok/kulso/607968) – Stockholm · **82**
-- [Vikariat Distriktsköterska](https://haszno.com/hu/allasok/kulso/607268) – Gävle · **82**
-- [Vikariat Receptionist](https://haszno.com/hu/allasok/kulso/607257) – Gävle · **82**
-- [Sjuksköterska/distriktssköterska sökes till Vårdcentralen Capio Olympia](https://haszno.com/hu/allasok/kulso/606357) – Helsingborg · **82**
-- [Sjuksköterska till Capio Vårdcentral Badhotellet](https://haszno.com/hu/allasok/kulso/606212) – Södertälje · **82**
+- [Läkare](https://haszno.com/hu/allasok/kulso/608148) – Uppsala · **77**
+- [Enhetschef till Capio Artro Clinic](https://haszno.com/hu/allasok/kulso/607968) – Stockholm · **77**
+- [Vikariat Distriktsköterska](https://haszno.com/hu/allasok/kulso/607268) – Gävle · **77**
+- [Vikariat Receptionist](https://haszno.com/hu/allasok/kulso/607257) – Gävle · **77**
+- [Sjuksköterska/distriktssköterska sökes till Vårdcentralen Capio Olympia](https://haszno.com/hu/allasok/kulso/606357) – Helsingborg · **77**
+- [Sjuksköterska till Capio Vårdcentral Badhotellet](https://haszno.com/hu/allasok/kulso/606212) – Södertälje · **77**
 - [Fysioterapeut Capio rehab Kvillebäcken](https://haszno.com/hu/allasok/kulso/586823) – Göteborg · **77**
 - [Anestesisjuksköterska till Pre &amp; Post-op, Dagoperation](https://haszno.com/hu/allasok/kulso/586549) – Stockholm · **77**
 - [Capio Ögon söker Ögonsjuksköterska](https://haszno.com/hu/allasok/kulso/575667) – Stockholm · **77**
@@ -3529,15 +3545,15 @@ Haszno Score: **77**/100
 
 ## Care of Elin &amp; Lotta AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Vill du jobba heltid, tre pass/vecka?](https://haszno.com/hu/allasok/kulso/607736) – Örnsköldsvik · **77**
+- [Vill du jobba heltid, tre pass/vecka?](https://haszno.com/hu/allasok/kulso/607736) – Örnsköldsvik · **72**
 
 ## Carelli Assistans AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Personlig assistent till man med autism](https://haszno.com/hu/allasok/kulso/607278) – Järfälla · **77**
+- [Personlig assistent till man med autism](https://haszno.com/hu/allasok/kulso/607278) – Järfälla · **72**
 
 ## Carglass Sweden AB (2)
 
@@ -3591,20 +3607,20 @@ Haszno Score: **60**/100
 
 ## Centio Consulting Group AB (24)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Hållbarhetsansvarig](https://haszno.com/hu/allasok/kulso/639059) – Lund · **82**
-- [Projektledare Elkraftsförstärkning Saltsjöbanan](https://haszno.com/hu/allasok/kulso/608357) – Stockholm · **82**
-- [Senior dataanalytiker inom trafikmätningar](https://haszno.com/hu/allasok/kulso/608350) – Stockholm · **82**
-- [Kvalitets- och kravsamordnare](https://haszno.com/hu/allasok/kulso/608327) – Stockholm · **84**
-- [Projektledare projektering och byggplatsuppföljning Hallsberg–Stenkumla](https://haszno.com/hu/allasok/kulso/607701) – Örebro · **82**
-- [Projekteringsledare och uppdragsledare inom Västlänken](https://haszno.com/hu/allasok/kulso/607686) – Göteborg · **82**
-- [Byggledare tätskiktsreparation och betongförstärkning](https://haszno.com/hu/allasok/kulso/607673) – Stockholm · **82**
-- [Projektör underhållsbeläggning väg – Norrbotten](https://haszno.com/hu/allasok/kulso/607658) – Piteå · **82**
-- [Byggledare underhållsbeläggning väg – Norrbotten och Västerbotten](https://haszno.com/hu/allasok/kulso/607650) – Skellefteå · **82**
-- [Projektingenjör till järnvägsprojekt](https://haszno.com/hu/allasok/kulso/606509) – Linköping · **82**
-- [Entreprenadbesiktningsman och kontrollansvarig (KA) bygg](https://haszno.com/hu/allasok/kulso/606428) – Jönköping · **82**
-- [Teknikstöd hållbarhet till broprojekt](https://haszno.com/hu/allasok/kulso/606249) – Stockholm · **82**
+- [Projektledare Elkraftsförstärkning Saltsjöbanan](https://haszno.com/hu/allasok/kulso/608357) – Stockholm · **77**
+- [Senior dataanalytiker inom trafikmätningar](https://haszno.com/hu/allasok/kulso/608350) – Stockholm · **77**
+- [Kvalitets- och kravsamordnare](https://haszno.com/hu/allasok/kulso/608327) – Stockholm · **79**
+- [Projektledare projektering och byggplatsuppföljning Hallsberg–Stenkumla](https://haszno.com/hu/allasok/kulso/607701) – Örebro · **77**
+- [Projekteringsledare och uppdragsledare inom Västlänken](https://haszno.com/hu/allasok/kulso/607686) – Göteborg · **77**
+- [Byggledare tätskiktsreparation och betongförstärkning](https://haszno.com/hu/allasok/kulso/607673) – Stockholm · **77**
+- [Projektör underhållsbeläggning väg – Norrbotten](https://haszno.com/hu/allasok/kulso/607658) – Piteå · **77**
+- [Byggledare underhållsbeläggning väg – Norrbotten och Västerbotten](https://haszno.com/hu/allasok/kulso/607650) – Skellefteå · **77**
+- [Projektingenjör till järnvägsprojekt](https://haszno.com/hu/allasok/kulso/606509) – Linköping · **77**
+- [Entreprenadbesiktningsman och kontrollansvarig (KA) bygg](https://haszno.com/hu/allasok/kulso/606428) – Jönköping · **77**
+- [Teknikstöd hållbarhet till broprojekt](https://haszno.com/hu/allasok/kulso/606249) – Stockholm · **77**
 - [Programadministratör till program Saltsjöbanan](https://haszno.com/hu/allasok/kulso/583980) – Stockholm · **77**
 - [Uppdragskonsult mottagningskoordinering](https://haszno.com/hu/allasok/kulso/578226) – Göteborg · **77**
 - [Byggledare tekniska system](https://haszno.com/hu/allasok/kulso/578211) – Göteborg · **77**
@@ -3620,25 +3636,25 @@ Haszno Score: **80**/100
 
 ## Centiro Solutions Aktiebolag (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Audit Solutions Specialist](https://haszno.com/hu/allasok/kulso/607378) – Borås · **74**
-- [Customer Care Specialist (Censhine - AI x Audit)](https://haszno.com/hu/allasok/kulso/607368) – Borås · **76**
+- [Audit Solutions Specialist](https://haszno.com/hu/allasok/kulso/607378) – Borås · **69**
+- [Customer Care Specialist (Censhine - AI x Audit)](https://haszno.com/hu/allasok/kulso/607368) – Borås · **71**
 
 ## Centrala Studiestödsnämnden (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Enhetschef Tjänsteutveckling](https://haszno.com/hu/allasok/kulso/608061) – Sundsvall · **72**
-- [Enhetschef Tjänsteutveckling](https://haszno.com/hu/allasok/kulso/607727) – Solna · **72**
+- [Enhetschef Tjänsteutveckling](https://haszno.com/hu/allasok/kulso/608061) – Sundsvall · **67**
+- [Enhetschef Tjänsteutveckling](https://haszno.com/hu/allasok/kulso/607727) – Solna · **67**
 
 ## Cerrolargo AB (3)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Krögare i Norrköping](https://haszno.com/hu/allasok/kulso/636225) – Norrköping · **80**
-- [Sous Chef till Mackverket](https://haszno.com/hu/allasok/kulso/607647) – Stockholm · **80**
-- [Restaurangchef till Mackverket Marievik](https://haszno.com/hu/allasok/kulso/607644) – Stockholm · **80**
+- [Sous Chef till Mackverket](https://haszno.com/hu/allasok/kulso/607647) – Stockholm · **75**
+- [Restaurangchef till Mackverket Marievik](https://haszno.com/hu/allasok/kulso/607644) – Stockholm · **75**
 
 ## CESAB Rekrytering AB (1)
 
@@ -3669,10 +3685,10 @@ Haszno Score: **64**/100
 
 ## Chalmers Tekniska Högskola Aktiebolag (5)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Alumnansvarig till Chalmers](https://haszno.com/hu/allasok/kulso/634644) – Göteborg · **74**
-- [Supporttekniker till Chalmers IT-avdelning](https://haszno.com/hu/allasok/kulso/607530) – Göteborg · **74**
+- [Supporttekniker till Chalmers IT-avdelning](https://haszno.com/hu/allasok/kulso/607530) – Göteborg · **69**
 - [Kommunikatör till Wallenberg Centre for Quantum Technology på Chalmers](https://haszno.com/hu/allasok/kulso/593792) – Göteborg · **69**
 - [Tekniker och verkstadsansvarig till Sjöfartshögskolan](https://haszno.com/hu/allasok/kulso/543103) – Göteborg · **67**
 - [Associate Professor in Computational Metabolic Engineering](https://haszno.com/hu/allasok/kulso/542785) – Göteborg · **69**
@@ -3685,9 +3701,9 @@ Haszno Score: **70**/100
 
 ## Checkat AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Lönekonsult till Checkat i Linköping](https://haszno.com/hu/allasok/kulso/606335) – Linköping · **77**
+- [Lönekonsult till Checkat i Linköping](https://haszno.com/hu/allasok/kulso/606335) – Linköping · **72**
 
 ## Cheffle AB (1)
 
@@ -3697,11 +3713,11 @@ Haszno Score: **77**/100
 
 ## Chefspoolen i Sverige AB (3)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Räddningschef Värends räddningstjänst](https://haszno.com/hu/allasok/kulso/632969) – Växjö · **80**
-- [Förbundschef - Värends Räddningsförbund](https://haszno.com/hu/allasok/kulso/607728) – Växjö · **80**
-- [Enhetschef Sjöliden](https://haszno.com/hu/allasok/kulso/607623) – Växjö · **80**
+- [Förbundschef - Värends Räddningsförbund](https://haszno.com/hu/allasok/kulso/607728) – Växjö · **75**
+- [Enhetschef Sjöliden](https://haszno.com/hu/allasok/kulso/607623) – Växjö · **75**
 
 ## Cherry Spelglädje AB (6)
 
@@ -3762,9 +3778,9 @@ Haszno Score: **72**/100
 
 ## Clavister Security AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior Security Architect - Defense](https://haszno.com/hu/allasok/kulso/608403) – Stockholm · **77**
+- [Senior Security Architect - Defense](https://haszno.com/hu/allasok/kulso/608403) – Stockholm · **72**
 
 ## Cleaning Support Sweden AB (1)
 
@@ -3789,7 +3805,7 @@ Haszno Score: **79**/100
 
 ## Clockwork Bemanning &amp; Rekrytering AB (23)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Rektor](https://haszno.com/hu/allasok/kulso/674256) – Gävle · **82**
 - [Rektor Affärsgymnasiet i Gävle](https://haszno.com/hu/allasok/kulso/673044) – Gävle · **82**
@@ -3803,11 +3819,11 @@ Haszno Score: **81**/100
 - [Virkesköpare till Rundvirke Skog](https://haszno.com/hu/allasok/kulso/610506) – Bollnäs · **82**
 - [Industrimedarbetare för kommande uppdrag i Söderhamn!](https://haszno.com/hu/allasok/kulso/610467) – Söderhamn · **82**
 - [Industrimedarbetare för kommande uppdrag i Bollnäs!](https://haszno.com/hu/allasok/kulso/610446) – Bollnäs · **82**
-- [Förskollärare](https://haszno.com/hu/allasok/kulso/607822) – Gävle · **82**
-- [Barnskötare](https://haszno.com/hu/allasok/kulso/607813) – Gävle · **82**
-- [Ekonom/ekonomiassistent för kommande uppdrag i Hudiksvall!](https://haszno.com/hu/allasok/kulso/607337) – Hudiksvall · **82**
-- [Pressansvarig till Bergslagets Skogar](https://haszno.com/hu/allasok/kulso/605965) – Falun · **82**
-- [Driftoperatörer till Arctic Paper i Grycksbo](https://haszno.com/hu/allasok/kulso/605844) – Falun · **82**
+- [Förskollärare](https://haszno.com/hu/allasok/kulso/607822) – Gävle · **77**
+- [Barnskötare](https://haszno.com/hu/allasok/kulso/607813) – Gävle · **77**
+- [Ekonom/ekonomiassistent för kommande uppdrag i Hudiksvall!](https://haszno.com/hu/allasok/kulso/607337) – Hudiksvall · **77**
+- [Pressansvarig till Bergslagets Skogar](https://haszno.com/hu/allasok/kulso/605965) – Falun · **77**
+- [Driftoperatörer till Arctic Paper i Grycksbo](https://haszno.com/hu/allasok/kulso/605844) – Falun · **77**
 - [Upphandlingsjurist till konsultuppdrag](https://haszno.com/hu/allasok/kulso/586589) – Stockholm · **77**
 - [Kategoriledare inom IT-upphandling till konsultuppdrag](https://haszno.com/hu/allasok/kulso/586507) – Stockholm · **77**
 - [Driftingenjör](https://haszno.com/hu/allasok/kulso/583867) – Täby · **77**
@@ -3817,9 +3833,9 @@ Haszno Score: **81**/100
 
 ## Cloetta Sverige AB (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Extra personal-Merchandiser/Godisplockare i Nyköping med omnejd](https://haszno.com/hu/allasok/kulso/605780) – Nyköping · **80**
+- [Extra personal-Merchandiser/Godisplockare i Nyköping med omnejd](https://haszno.com/hu/allasok/kulso/605780) – Nyköping · **75**
 - [Extrajobb på Cloetta Merchandiser/Godisplockare i Skövde MO!](https://haszno.com/hu/allasok/kulso/542626) – Skövde · **73**
 
 ## Cloudflare, Inc. (1)
@@ -3869,31 +3885,31 @@ Haszno Score: **56**/100
 
 ## Combitech Aktiebolag (53)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Väx mot projektledning med oss!](https://haszno.com/hu/allasok/kulso/632888) – Linköping · **74**
 - [Teknisk Projektledare](https://haszno.com/hu/allasok/kulso/615482) – Stockholm · **74**
 - [Senior projektledare inom teknik och industri](https://haszno.com/hu/allasok/kulso/610613) – Linköping · **74**
 - [Affärsområdeschef inom Mjukvara](https://haszno.com/hu/allasok/kulso/610536) – Stockholm · **74**
-- [ILS-ingenjör](https://haszno.com/hu/allasok/kulso/608492) – Stockholm · **74**
-- [Systemingenjör med inriktning mot mekanik och hårdvara](https://haszno.com/hu/allasok/kulso/608321) – Lund · **74**
-- [Tekniker inom kommunikationslösningar](https://haszno.com/hu/allasok/kulso/608307) – Arboga · **74**
-- [Ingenjör med kunskap inom system för fjärrövervakning](https://haszno.com/hu/allasok/kulso/608228) – Arboga · **74**
-- [Systemingenjör SATCOM](https://haszno.com/hu/allasok/kulso/608103) – Norrköping · **74**
-- [Ingenjör inom radarsystem](https://haszno.com/hu/allasok/kulso/608025) – Arboga · **74**
-- [Erfaren C/C++ utvecklare](https://haszno.com/hu/allasok/kulso/607820) – Linköping · **74**
-- [Systemspecialist inom försvarsnära verksamhet](https://haszno.com/hu/allasok/kulso/607570) – Växjö · **74**
-- [Projektör inom kommunikationslösningar](https://haszno.com/hu/allasok/kulso/607569) – Arboga · **74**
-- [Mättekniker till TEMPEST Center](https://haszno.com/hu/allasok/kulso/607564) – Växjö · **74**
-- [Installationstekniker](https://haszno.com/hu/allasok/kulso/607561) – Växjö · **74**
-- [Teknikinformatör till cryptosupport](https://haszno.com/hu/allasok/kulso/607560) – Växjö · **74**
-- [Elkonstruktör](https://haszno.com/hu/allasok/kulso/607330) – Stockholm · **74**
-- [Konsultenhetschef inom Mekanik](https://haszno.com/hu/allasok/kulso/607258) – Stockholm · **74**
-- [Resultatenhetschef till Aviation and Infrastructure](https://haszno.com/hu/allasok/kulso/607031) – Arboga · **74**
-- [Senior Mjukvaruutvecklare](https://haszno.com/hu/allasok/kulso/606422) – Linköping · **74**
-- [Senior Systemingenjör](https://haszno.com/hu/allasok/kulso/606361) – Linköping · **74**
-- [Systemutvecklare inom Computer Vision, AI och bildbehandling](https://haszno.com/hu/allasok/kulso/606347) – Linköping · **74**
-- [Erfaren systemingenjör inriktning kritiska system](https://haszno.com/hu/allasok/kulso/606107) – Linköping · **74**
+- [ILS-ingenjör](https://haszno.com/hu/allasok/kulso/608492) – Stockholm · **69**
+- [Systemingenjör med inriktning mot mekanik och hårdvara](https://haszno.com/hu/allasok/kulso/608321) – Lund · **69**
+- [Tekniker inom kommunikationslösningar](https://haszno.com/hu/allasok/kulso/608307) – Arboga · **69**
+- [Ingenjör med kunskap inom system för fjärrövervakning](https://haszno.com/hu/allasok/kulso/608228) – Arboga · **69**
+- [Systemingenjör SATCOM](https://haszno.com/hu/allasok/kulso/608103) – Norrköping · **69**
+- [Ingenjör inom radarsystem](https://haszno.com/hu/allasok/kulso/608025) – Arboga · **69**
+- [Erfaren C/C++ utvecklare](https://haszno.com/hu/allasok/kulso/607820) – Linköping · **69**
+- [Systemspecialist inom försvarsnära verksamhet](https://haszno.com/hu/allasok/kulso/607570) – Växjö · **69**
+- [Projektör inom kommunikationslösningar](https://haszno.com/hu/allasok/kulso/607569) – Arboga · **69**
+- [Mättekniker till TEMPEST Center](https://haszno.com/hu/allasok/kulso/607564) – Växjö · **69**
+- [Installationstekniker](https://haszno.com/hu/allasok/kulso/607561) – Växjö · **69**
+- [Teknikinformatör till cryptosupport](https://haszno.com/hu/allasok/kulso/607560) – Växjö · **69**
+- [Elkonstruktör](https://haszno.com/hu/allasok/kulso/607330) – Stockholm · **69**
+- [Konsultenhetschef inom Mekanik](https://haszno.com/hu/allasok/kulso/607258) – Stockholm · **69**
+- [Resultatenhetschef till Aviation and Infrastructure](https://haszno.com/hu/allasok/kulso/607031) – Arboga · **69**
+- [Senior Mjukvaruutvecklare](https://haszno.com/hu/allasok/kulso/606422) – Linköping · **69**
+- [Senior Systemingenjör](https://haszno.com/hu/allasok/kulso/606361) – Linköping · **69**
+- [Systemutvecklare inom Computer Vision, AI och bildbehandling](https://haszno.com/hu/allasok/kulso/606347) – Linköping · **69**
+- [Erfaren systemingenjör inriktning kritiska system](https://haszno.com/hu/allasok/kulso/606107) – Linköping · **69**
 - [Informations- och cybersäkerhetskonsult inom GRC](https://haszno.com/hu/allasok/kulso/587049) – Stockholm · **69**
 - [Molningenjör](https://haszno.com/hu/allasok/kulso/583979) – Stockholm · **69**
 - [Testingenjör inom systemtest och testautomatisering](https://haszno.com/hu/allasok/kulso/583969) – Stockholm · **69**
@@ -3941,9 +3957,9 @@ Haszno Score: **78**/100
 
 ## Compliq IT Aktiebolag (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [IT-Konsult/ Tekniker](https://haszno.com/hu/allasok/kulso/607305) – Lund · **69**
+- [IT-Konsult/ Tekniker](https://haszno.com/hu/allasok/kulso/607305) – Lund · **64**
 
 ## Comsol AB (1)
 
@@ -3967,14 +3983,14 @@ Haszno Score: **80**/100
 
 ## Connect Bus Sverige AB (7)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
 - [Bussmekaniker Ulricehamn](https://haszno.com/hu/allasok/kulso/636446) – Ulricehamn · **82**
-- [Bussmekaniker Ulricehamn](https://haszno.com/hu/allasok/kulso/607953) – Borås · **82**
-- [Bussförare på heltid till Alvesta/Moheda](https://haszno.com/hu/allasok/kulso/606255) – Alvesta · **82**
-- [Bussförare på heltid till Ljungby](https://haszno.com/hu/allasok/kulso/606207) – Ljungby · **82**
-- [Behovsanställda bussförare till Ljungby](https://haszno.com/hu/allasok/kulso/606160) – Ljungby · **82**
-- [Behovsanställda bussförare till Växjö Stadstrafik](https://haszno.com/hu/allasok/kulso/606144) – Växjö · **82**
+- [Bussmekaniker Ulricehamn](https://haszno.com/hu/allasok/kulso/607953) – Borås · **77**
+- [Bussförare på heltid till Alvesta/Moheda](https://haszno.com/hu/allasok/kulso/606255) – Alvesta · **77**
+- [Bussförare på heltid till Ljungby](https://haszno.com/hu/allasok/kulso/606207) – Ljungby · **77**
+- [Behovsanställda bussförare till Ljungby](https://haszno.com/hu/allasok/kulso/606160) – Ljungby · **77**
+- [Behovsanställda bussförare till Växjö Stadstrafik](https://haszno.com/hu/allasok/kulso/606144) – Växjö · **77**
 - [Färdtjänstchaufför Vetlanda](https://haszno.com/hu/allasok/kulso/578067) – Vetlanda · **67**
 
 ## Connecting Stockholm AB (1)
@@ -3985,17 +4001,17 @@ Haszno Score: **72**/100
 
 ## Consensus Sverige AB (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [HESS Projektledare Bygg &amp; Investeringar](https://haszno.com/hu/allasok/kulso/632875) – Lindesberg · **80**
-- [Contract Manager](https://haszno.com/hu/allasok/kulso/608138) – Lindesberg · **80**
+- [Contract Manager](https://haszno.com/hu/allasok/kulso/608138) – Lindesberg · **75**
 - [Projektledare Industrialisering](https://haszno.com/hu/allasok/kulso/578161) – Laxå · **75**
 
 ## Consort Nordic AB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Kundtjänstmedarbetare - El och energi](https://haszno.com/hu/allasok/kulso/606623) – Göteborg · **75**
+- [Kundtjänstmedarbetare - El och energi](https://haszno.com/hu/allasok/kulso/606623) – Göteborg · **70**
 
 ## Constant Clean Aktiebolag (1)
 
@@ -4049,11 +4065,11 @@ Haszno Score: **77**/100
 
 ## Coop Väst AB (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Butikschef alternativt franchisetagare – Coop Gråbo](https://haszno.com/hu/allasok/kulso/636373) – Lerum · **80**
 - [Butikschef - Coop Munkedal](https://haszno.com/hu/allasok/kulso/634448) – Munkedal · **80**
-- [Ansvarig Butikskök - Coop Skövde Vipans gränd](https://haszno.com/hu/allasok/kulso/607487) – Skövde · **80**
+- [Ansvarig Butikskök - Coop Skövde Vipans gränd](https://haszno.com/hu/allasok/kulso/607487) – Skövde · **75**
 - [Säljare Online avdelningen, Stora Coop Borås](https://haszno.com/hu/allasok/kulso/574175) – Borås · **75**
 
 ## COOR Service Management Aktiebolag (16)
@@ -4064,8 +4080,8 @@ Haszno Score: **70**/100
 - [Kallskänka till centrala Stockholm](https://haszno.com/hu/allasok/kulso/615768) – Stockholm · **74**
 - [Kock till Coor i Uppsala](https://haszno.com/hu/allasok/kulso/615674) – Uppsala · **74**
 - [Kock till Telias huvudkontor i Solna](https://haszno.com/hu/allasok/kulso/615631) – Solna · **74**
-- [Receptionister till Coor i Ludvika – visstid på heltid och extra vid behov](https://haszno.com/hu/allasok/kulso/607411) – Ludvika · **74**
-- [Gruppchef inom arbetsplatsservice till Ludvika](https://haszno.com/hu/allasok/kulso/607365) – Ludvika · **74**
+- [Receptionister till Coor i Ludvika – visstid på heltid och extra vid behov](https://haszno.com/hu/allasok/kulso/607411) – Ludvika · **69**
+- [Gruppchef inom arbetsplatsservice till Ludvika](https://haszno.com/hu/allasok/kulso/607365) – Ludvika · **69**
 - [Kock till restaurang Arken i Solna](https://haszno.com/hu/allasok/kulso/586773) – Solna · **69**
 - [Timanställda till Coor Food &amp; Beverage Stockholm/Solna](https://haszno.com/hu/allasok/kulso/586658) – Solna · **69**
 - [Kock till Bistro Mathilda i Solna](https://haszno.com/hu/allasok/kulso/584288) – Solna · **69**
@@ -4143,10 +4159,10 @@ Haszno Score: **72**/100
 
 ## CTEK Sweden AB (5)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Technical Product Owner](https://haszno.com/hu/allasok/kulso/607090) – Falun · **84**
-- [Technical Product Owner](https://haszno.com/hu/allasok/kulso/606940) – Norrköping · **84**
+- [Technical Product Owner](https://haszno.com/hu/allasok/kulso/607090) – Falun · **79**
+- [Technical Product Owner](https://haszno.com/hu/allasok/kulso/606940) – Norrköping · **79**
 - [Senior Mechanical Engineer](https://haszno.com/hu/allasok/kulso/586886) – Norrköping · **77**
 - [Senior Mechanical Engineer](https://haszno.com/hu/allasok/kulso/583985) – Falun · **77**
 - [Validation Engineer](https://haszno.com/hu/allasok/kulso/580382) – Falun · **79**
@@ -4206,9 +4222,9 @@ Haszno Score: **56**/100
 
 ## D&amp;O Retail AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Säljare till DO Design Only på Fredsgatan](https://haszno.com/hu/allasok/kulso/607830) – Göteborg · **77**
+- [Säljare till DO Design Only på Fredsgatan](https://haszno.com/hu/allasok/kulso/607830) – Göteborg · **72**
 
 ## Da Vinci Management &amp; Engineering AB (4)
 
@@ -4221,9 +4237,9 @@ Haszno Score: **75**/100
 
 ## Daghemskooperativet Blåklockans ekonomiska förening i Arjeplog (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Barnskötare till Daghemskooperativet Blåklockans förskola](https://haszno.com/hu/allasok/kulso/607702) – Arjeplog · **69**
+- [Barnskötare till Daghemskooperativet Blåklockans förskola](https://haszno.com/hu/allasok/kulso/607702) – Arjeplog · **64**
 
 ## Dahl Sverige Aktiebolag (1)
 
@@ -4239,10 +4255,10 @@ Haszno Score: **77**/100
 
 ## Dala Industrisupport AB (3)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Underhållsberedare med kunskaper inom automation](https://haszno.com/hu/allasok/kulso/608167) – Ludvika · **80**
-- [CNC-operatör till MVUSAB](https://haszno.com/hu/allasok/kulso/605817) – Smedjebacken · **80**
+- [Underhållsberedare med kunskaper inom automation](https://haszno.com/hu/allasok/kulso/608167) – Ludvika · **75**
+- [CNC-operatör till MVUSAB](https://haszno.com/hu/allasok/kulso/605817) – Smedjebacken · **75**
 - [CNC-Operatör till Essverk](https://haszno.com/hu/allasok/kulso/575482) – Ludvika · **75**
 
 ## Danaher (1)
@@ -4266,12 +4282,6 @@ Haszno Score: **73**/100
 
 - [Maskinförare och djurskötare Dansjö Gård AB](https://haszno.com/hu/allasok/kulso/671810) – Alvesta · **73**
 
-## Databricks (1)
-
-Haszno Score: **70**/100
-
-- [Lead Solutions Architect - Generative AI (EMEA Emerging DNB)](https://haszno.com/hu/allasok/kulso/405797) – Sweden · remote · **70**
-
 ## Daysa Construction AB (2)
 
 Haszno Score: **72**/100
@@ -4290,13 +4300,13 @@ Haszno Score: **78**/100
 
 ## Dedicare AB (publ) (9)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Dedicare söker distriktsköterskor till uppdrag i mellersta Sverige](https://haszno.com/hu/allasok/kulso/633002) – Uppsala · **82**
 - [Dedicare söker distriktsköterskor till uppdrag i södra Sverige](https://haszno.com/hu/allasok/kulso/632995) – Malmö · **82**
 - [Dedicare söker distriktsköterskor till uppdrag i norr](https://haszno.com/hu/allasok/kulso/632983) – Umeå · **82**
 - [Intensivsjuksköterska till Norge sommaren 2027](https://haszno.com/hu/allasok/kulso/615779) – Stockholm · **82**
-- [Anestesisjuksköterska och vill arbeta på sjukhus i Norge sommaren 2027?](https://haszno.com/hu/allasok/kulso/606744) – Stockholm · **82**
+- [Anestesisjuksköterska och vill arbeta på sjukhus i Norge sommaren 2027?](https://haszno.com/hu/allasok/kulso/606744) – Stockholm · **77**
 - [Dedicare söker sjuksköterskor till uppdrag i norr](https://haszno.com/hu/allasok/kulso/580462) – Stockholm · **77**
 - [Dedicare söker sjuksköterskor till uppdrag i mellersta Sverige](https://haszno.com/hu/allasok/kulso/580319) – Uppsala · **77**
 - [Dedicare söker sjuksköterskor till uppdrag i södra Sverige](https://haszno.com/hu/allasok/kulso/580315) – Malmö · **77**
@@ -4359,9 +4369,9 @@ Haszno Score: **74**/100
 
 ## Dentsply IH AB (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Tender &amp; Business Support](https://haszno.com/hu/allasok/kulso/608437) – Stockholm · **81**
+- [Tender &amp; Business Support](https://haszno.com/hu/allasok/kulso/608437) – Stockholm · **76**
 
 ## Deploja AB (4)
 
@@ -4380,9 +4390,9 @@ Haszno Score: **70**/100
 
 ## Despec Sweden AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Vill du bli vår nästa stjärna inom Customer Support?](https://haszno.com/hu/allasok/kulso/607812) – Huddinge · **77**
+- [Vill du bli vår nästa stjärna inom Customer Support?](https://haszno.com/hu/allasok/kulso/607812) – Huddinge · **72**
 
 ## Devi Recruit AB (2)
 
@@ -4393,9 +4403,9 @@ Haszno Score: **75**/100
 
 ## Devotum AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Projektadministratör – bli en nyckelperson i framtidens infrastruktur](https://haszno.com/hu/allasok/kulso/607631) – Stockholm · **80**
+- [Projektadministratör – bli en nyckelperson i framtidens infrastruktur](https://haszno.com/hu/allasok/kulso/607631) – Stockholm · **75**
 - [Interim verksamhetschef inom fastighetsdrift till Skåne](https://haszno.com/hu/allasok/kulso/586471) – Malmö · **75**
 
 ## DFDS AB (2)
@@ -4483,10 +4493,10 @@ Haszno Score: **77**/100
 
 ## Din Rekryteringspartner i Umeå AB (4)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Processchef till Martin &amp; Servera Logistik](https://haszno.com/hu/allasok/kulso/636328) – Umeå · **80**
-- [Försäljningschef till INSIKT](https://haszno.com/hu/allasok/kulso/608479) – Umeå · **80**
+- [Försäljningschef till INSIKT](https://haszno.com/hu/allasok/kulso/608479) – Umeå · **75**
 - [Projektchef till Kaj Johansson Entreprenad](https://haszno.com/hu/allasok/kulso/542351) – Umeå · **73**
 - [Projektingenjör till Kaj Johansson Entreprenad](https://haszno.com/hu/allasok/kulso/542341) – Umeå · **73**
 
@@ -4528,9 +4538,9 @@ Haszno Score: **70**/100
 
 ## DOER Bemanning AB (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Golvläggare sökes - trevliga kollegor och varierande projekt!](https://haszno.com/hu/allasok/kulso/608612) – Göteborg · **80**
+- [Golvläggare sökes - trevliga kollegor och varierande projekt!](https://haszno.com/hu/allasok/kulso/608612) – Göteborg · **75**
 - [Golvläggare till varierad tjänst](https://haszno.com/hu/allasok/kulso/541141) – Göteborg · **73**
 - [Duktig Plattssättare sökes till väletablerat företag](https://haszno.com/hu/allasok/kulso/541124) – Göteborg · **73**
 - [Målare sökes - Varierande projekt och bra möjligheter](https://haszno.com/hu/allasok/kulso/541004) – Göteborg · **75**
@@ -4550,11 +4560,11 @@ Haszno Score: **70**/100
 
 ## Dollarstore AB (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Butiksmedarbetare (extra) till HÄSSLEHOLM](https://haszno.com/hu/allasok/kulso/638792) – Hässleholm · **80**
 - [Butiksmedarbetare till Nyköping vikariat 25t/v](https://haszno.com/hu/allasok/kulso/634457) – Nyköping · **80**
-- [Butikschef till Dollarstore i Jönköping](https://haszno.com/hu/allasok/kulso/608054) – Jönköping · **80**
+- [Butikschef till Dollarstore i Jönköping](https://haszno.com/hu/allasok/kulso/608054) – Jönköping · **75**
 
 ## Doni Trattoria AB (1)
 
@@ -4582,9 +4592,9 @@ Haszno Score: **73**/100
 
 ## Draken i Reftele Aktiebolag (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [In-line tryckare](https://haszno.com/hu/allasok/kulso/607588) – Gislaved · **69**
+- [In-line tryckare](https://haszno.com/hu/allasok/kulso/607588) – Gislaved · **64**
 
 ## Dressmann AB (1)
 
@@ -4612,9 +4622,9 @@ Haszno Score: **77**/100
 
 ## Dryckeskonsult Sverige AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Flexibelt extrajobb i Hemavan, jobba när det passar dig!](https://haszno.com/hu/allasok/kulso/607966) – Storuman · **77**
+- [Flexibelt extrajobb i Hemavan, jobba när det passar dig!](https://haszno.com/hu/allasok/kulso/607966) – Storuman · **72**
 
 ## DS Smith Packaging Sweden AB (1)
 
@@ -4662,35 +4672,35 @@ Haszno Score: **70**/100
 
 ## E.N. Textil AB (3)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Ekonom med stark datorvana](https://haszno.com/hu/allasok/kulso/619875) – Vänersborg · **80**
-- [Frukostansvarig och hotellstädare](https://haszno.com/hu/allasok/kulso/606346) – Vänersborg · **78**
-- [Tygladan - Sykunnig butiksbiträde](https://haszno.com/hu/allasok/kulso/605933) – Vänersborg · **76**
+- [Frukostansvarig och hotellstädare](https://haszno.com/hu/allasok/kulso/606346) – Vänersborg · **73**
+- [Tygladan - Sykunnig butiksbiträde](https://haszno.com/hu/allasok/kulso/605933) – Vänersborg · **71**
 
 ## E.ON Sverige Aktiebolag (6)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Projektadministratör](https://haszno.com/hu/allasok/kulso/608365) – Örebro · **74**
-- [Processledare](https://haszno.com/hu/allasok/kulso/607999) – Malmö · **74**
-- [Verksamhetsutvecklare](https://haszno.com/hu/allasok/kulso/607996) – Malmö · **74**
-- [Produktansvarig lokala flexibilitetsmarknader](https://haszno.com/hu/allasok/kulso/607568) – Malmö · **74**
-- [Dokumentationstekniker](https://haszno.com/hu/allasok/kulso/607567) – Malmö · **74**
+- [Projektadministratör](https://haszno.com/hu/allasok/kulso/608365) – Örebro · **69**
+- [Processledare](https://haszno.com/hu/allasok/kulso/607999) – Malmö · **69**
+- [Verksamhetsutvecklare](https://haszno.com/hu/allasok/kulso/607996) – Malmö · **69**
+- [Produktansvarig lokala flexibilitetsmarknader](https://haszno.com/hu/allasok/kulso/607568) – Malmö · **69**
+- [Dokumentationstekniker](https://haszno.com/hu/allasok/kulso/607567) – Malmö · **69**
 - [Expert Regionnätsdrift](https://haszno.com/hu/allasok/kulso/542952) – Malmö · **67**
 
 ## EAB Aktiebolag (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Servicetekniker Radioshuttle](https://haszno.com/hu/allasok/kulso/607857) – Gislaved · **72**
-- [Mjukvaruutvecklare till EAB](https://haszno.com/hu/allasok/kulso/607834) – Gislaved · **72**
+- [Servicetekniker Radioshuttle](https://haszno.com/hu/allasok/kulso/607857) – Gislaved · **67**
+- [Mjukvaruutvecklare till EAB](https://haszno.com/hu/allasok/kulso/607834) – Gislaved · **67**
 
 ## Ebba Braheskolan AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Lärare i engelska åk 6-9 (100%)](https://haszno.com/hu/allasok/kulso/606161) – Nacka · **77**
+- [Lärare i engelska åk 6-9 (100%)](https://haszno.com/hu/allasok/kulso/606161) – Nacka · **72**
 
 ## Ebba Petterssons Privatskolas Stift (1)
 
@@ -4700,23 +4710,23 @@ Haszno Score: **64**/100
 
 ## Eccera Professionals AB (22)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Commercial &amp; Project Coordinator inom Digital &amp; IT](https://haszno.com/hu/allasok/kulso/636521) – Stockholm · **82**
 - [IT-koordinator](https://haszno.com/hu/allasok/kulso/636322) – Linköping · **82**
 - [Teknisk Projektledare inom Systemutveckling – Försvarsindustrin](https://haszno.com/hu/allasok/kulso/632916) – Solna · **82**
-- [Systemadministratör inom virtualisering](https://haszno.com/hu/allasok/kulso/608121) – Göteborg · **82**
-- [ServiceNow-tekniker](https://haszno.com/hu/allasok/kulso/607974) – Göteborg · **82**
-- [IFS-konsult](https://haszno.com/hu/allasok/kulso/607733) – Göteborg · **82**
-- [Systemadministratör – Storage &amp; Backup](https://haszno.com/hu/allasok/kulso/607528) – Göteborg · **82**
-- [Erfaren Business Analyst](https://haszno.com/hu/allasok/kulso/607473) – Göteborg · **82**
-- [Cloud Engineer](https://haszno.com/hu/allasok/kulso/607457) – Göteborg · **82**
-- [IT-drifttekniker](https://haszno.com/hu/allasok/kulso/607427) – Göteborg · **82**
-- [Onsite-tekniker](https://haszno.com/hu/allasok/kulso/607402) – Göteborg · **82**
-- [Systemadministratör](https://haszno.com/hu/allasok/kulso/607383) – Göteborg · **82**
-- [Nätverkstekniker](https://haszno.com/hu/allasok/kulso/607350) – Göteborg · **82**
-- [Senior .NET-utvecklare](https://haszno.com/hu/allasok/kulso/607214) – Göteborg · **82**
-- [Senior IT-projektledare](https://haszno.com/hu/allasok/kulso/607161) – Göteborg · **82**
+- [Systemadministratör inom virtualisering](https://haszno.com/hu/allasok/kulso/608121) – Göteborg · **77**
+- [ServiceNow-tekniker](https://haszno.com/hu/allasok/kulso/607974) – Göteborg · **77**
+- [IFS-konsult](https://haszno.com/hu/allasok/kulso/607733) – Göteborg · **77**
+- [Systemadministratör – Storage &amp; Backup](https://haszno.com/hu/allasok/kulso/607528) – Göteborg · **77**
+- [Erfaren Business Analyst](https://haszno.com/hu/allasok/kulso/607473) – Göteborg · **77**
+- [Cloud Engineer](https://haszno.com/hu/allasok/kulso/607457) – Göteborg · **77**
+- [IT-drifttekniker](https://haszno.com/hu/allasok/kulso/607427) – Göteborg · **77**
+- [Onsite-tekniker](https://haszno.com/hu/allasok/kulso/607402) – Göteborg · **77**
+- [Systemadministratör](https://haszno.com/hu/allasok/kulso/607383) – Göteborg · **77**
+- [Nätverkstekniker](https://haszno.com/hu/allasok/kulso/607350) – Göteborg · **77**
+- [Senior .NET-utvecklare](https://haszno.com/hu/allasok/kulso/607214) – Göteborg · **77**
+- [Senior IT-projektledare](https://haszno.com/hu/allasok/kulso/607161) – Göteborg · **77**
 - [IT-rekryterare till Eccera i Linköping](https://haszno.com/hu/allasok/kulso/586904) – Linköping · **77**
 - [ServiceNow-utvecklare med CSDM &amp; CMDB-kompetens](https://haszno.com/hu/allasok/kulso/580464) – Göteborg · **77**
 - [ERP-konsult – Supply Chain &amp; Manufacturing](https://haszno.com/hu/allasok/kulso/580029) – Göteborg · **77**
@@ -4734,13 +4744,13 @@ Haszno Score: **75**/100
 
 ## Eda kommun (6)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Elevassistent på anpassad grundskola 50%](https://haszno.com/hu/allasok/kulso/636268) – Eda · **74**
 - [Speciallärare, specialisering mot intellektuell funktionsnedsättning](https://haszno.com/hu/allasok/kulso/636241) – Eda · **74**
-- [Speciallärare åk 7-9, studierum 100%, tv Gunnarsbyskolan](https://haszno.com/hu/allasok/kulso/608053) – Eda · **74**
-- [Undersköterska 50 % demensboende](https://haszno.com/hu/allasok/kulso/607829) – Eda · **74**
-- [Pooltjänst Undersköterska](https://haszno.com/hu/allasok/kulso/606432) – Eda · **74**
+- [Speciallärare åk 7-9, studierum 100%, tv Gunnarsbyskolan](https://haszno.com/hu/allasok/kulso/608053) – Eda · **69**
+- [Undersköterska 50 % demensboende](https://haszno.com/hu/allasok/kulso/607829) – Eda · **69**
+- [Pooltjänst Undersköterska](https://haszno.com/hu/allasok/kulso/606432) – Eda · **69**
 - [Undersköterska Åmotfors hemtjänst](https://haszno.com/hu/allasok/kulso/586812) – Eda · **69**
 
 ## Edins Byggkranar AB (1)
@@ -4751,10 +4761,10 @@ Haszno Score: **72**/100
 
 ## Edukatus Alliance AB (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Lärare i svenska och svenska som andraspråk](https://haszno.com/hu/allasok/kulso/636557) – Göteborg · **80**
-- [Yrkeslärare](https://haszno.com/hu/allasok/kulso/607221) – Göteborg · **80**
+- [Yrkeslärare](https://haszno.com/hu/allasok/kulso/607221) – Göteborg · **75**
 - [Områdesrektor till Solstadens skola och Solhöjdens förskola i Karlstad](https://haszno.com/hu/allasok/kulso/583727) – Karlstad · **75**
 
 ## Edvins transport (1)
@@ -4772,9 +4782,9 @@ Haszno Score: **78**/100
 
 ## Effekt Svenska AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Behovsanställd lokalvårdare hela Stockholm (B-körkort krävs)](https://haszno.com/hu/allasok/kulso/606243) – Sigtuna · **77**
+- [Behovsanställd lokalvårdare hela Stockholm (B-körkort krävs)](https://haszno.com/hu/allasok/kulso/606243) – Sigtuna · **72**
 
 ## Eidra (1)
 
@@ -4885,26 +4895,26 @@ Haszno Score: **77**/100
 
 ## Ellagro Västerås AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Vi söker en montör till Ellagro Västerås.](https://haszno.com/hu/allasok/kulso/606053) – Västerås · **77**
+- [Vi söker en montör till Ellagro Västerås.](https://haszno.com/hu/allasok/kulso/606053) – Västerås · **72**
 
 ## Ellevio Sverige AB (5)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Revenue Controller](https://haszno.com/hu/allasok/kulso/610697) – Stockholm · **82**
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/610482) – Stockholm · **82**
 - [Backendutvecklare](https://haszno.com/hu/allasok/kulso/610335) – Karlstad · **82**
-- [Processutvecklare Planera - Bygg elnät](https://haszno.com/hu/allasok/kulso/606202) – Stockholm · **82**
+- [Processutvecklare Planera - Bygg elnät](https://haszno.com/hu/allasok/kulso/606202) – Stockholm · **77**
 - [Vikariat Nätanalytiker](https://haszno.com/hu/allasok/kulso/584232) – Karlstad · **77**
 
 ## ELON Group AB (3)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Butikschef till Elon på Limhamn](https://haszno.com/hu/allasok/kulso/608221) – Malmö · **80**
-- [E-commerce Optimization Specialist till Elon Group](https://haszno.com/hu/allasok/kulso/607934) – Örebro · **80**
+- [Butikschef till Elon på Limhamn](https://haszno.com/hu/allasok/kulso/608221) – Malmö · **75**
+- [E-commerce Optimization Specialist till Elon Group](https://haszno.com/hu/allasok/kulso/607934) – Örebro · **75**
 - [Grafisk formgivare till Elon Group](https://haszno.com/hu/allasok/kulso/586788) – Örebro · **75**
 
 ## Elos Medtech Timmersdala AB (1)
@@ -5016,9 +5026,9 @@ Haszno Score: **70**/100
 
 ## Engströms Bil AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Personbilstekniker till Linköping](https://haszno.com/hu/allasok/kulso/608367) – Linköping · **77**
+- [Personbilstekniker till Linköping](https://haszno.com/hu/allasok/kulso/608367) – Linköping · **72**
 
 ## Enjel städ (1)
 
@@ -5034,12 +5044,12 @@ Haszno Score: **75**/100
 
 ## Enköpings kommun (8)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Teamledare till Servicepoolen](https://haszno.com/hu/allasok/kulso/636582) – Enköping · **74**
-- [Lärare F-6 till Hummelstaskolan](https://haszno.com/hu/allasok/kulso/607682) – Enköping · **74**
-- [Timvikarier till Hummelstaskolan](https://haszno.com/hu/allasok/kulso/607664) – Enköping · **74**
-- [Språklärare inriktning vuxna](https://haszno.com/hu/allasok/kulso/606043) – Enköping · **74**
+- [Lärare F-6 till Hummelstaskolan](https://haszno.com/hu/allasok/kulso/607682) – Enköping · **69**
+- [Timvikarier till Hummelstaskolan](https://haszno.com/hu/allasok/kulso/607664) – Enköping · **69**
+- [Språklärare inriktning vuxna](https://haszno.com/hu/allasok/kulso/606043) – Enköping · **69**
 - [Junior lönepartner](https://haszno.com/hu/allasok/kulso/584148) – Enköping · **69**
 - [Lönepartner](https://haszno.com/hu/allasok/kulso/584125) – Enköping · **69**
 - [Elevassistent till Lärandearena – gör skillnad på riktigt!](https://haszno.com/hu/allasok/kulso/552222) – Enköping · **69**
@@ -5074,16 +5084,16 @@ Haszno Score: **81**/100
 
 ## Epiroc Rock Drills Aktiebolag (13)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Strategic Purchaser](https://haszno.com/hu/allasok/kulso/640516) – Fagersta · **74**
 - [Senior Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/634665) – Örebro · **74**
 - [Tech Lead](https://haszno.com/hu/allasok/kulso/634662) – Örebro · **74**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/634660) – Örebro · **74**
-- [Controller](https://haszno.com/hu/allasok/kulso/608241) – Örebro · **78**
-- [Global Product Manager - Top Hammer Tools](https://haszno.com/hu/allasok/kulso/607845) – Fagersta · **74**
-- [Functional Safety Engineer](https://haszno.com/hu/allasok/kulso/607376) – Örebro · **76**
-- [Head of Global Sourcing](https://haszno.com/hu/allasok/kulso/606735) – Fagersta · **74**
+- [Controller](https://haszno.com/hu/allasok/kulso/608241) – Örebro · **73**
+- [Global Product Manager - Top Hammer Tools](https://haszno.com/hu/allasok/kulso/607845) – Fagersta · **69**
+- [Functional Safety Engineer](https://haszno.com/hu/allasok/kulso/607376) – Örebro · **71**
+- [Head of Global Sourcing](https://haszno.com/hu/allasok/kulso/606735) – Fagersta · **69**
 - [Operator](https://haszno.com/hu/allasok/kulso/586578) – Fagersta · **69**
 - [CNC-operatör till avancerad bearbetning](https://haszno.com/hu/allasok/kulso/584310) – Kalmar · **69**
 - [SHE Engineer](https://haszno.com/hu/allasok/kulso/580542) – Örebro · **69**
@@ -5104,9 +5114,9 @@ Haszno Score: **69**/100
 
 ## EquiSafe AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Maskinställare/ Produktions personal](https://haszno.com/hu/allasok/kulso/608619) – Laholm · **77**
+- [Maskinställare/ Produktions personal](https://haszno.com/hu/allasok/kulso/608619) – Laholm · **72**
 
 ## ER Accommodation AB (1)
 
@@ -5169,14 +5179,14 @@ Haszno Score: **75**/100
 
 ## Eskilstuna kommun (19)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Stadsjurist till Kommunstyrelseförvaltningen](https://haszno.com/hu/allasok/kulso/633091) – Eskilstuna · **74**
 - [Undersköterskor och specialistundersköterskor till nytt boende](https://haszno.com/hu/allasok/kulso/632624) – Eskilstuna · **74**
 - [Socialsekreterare till mottagningsenheten](https://haszno.com/hu/allasok/kulso/632592) – Eskilstuna · **74**
 - [Lärare/verksamhetsansvarig i fritidshem till Slottsskolan](https://haszno.com/hu/allasok/kulso/632556) – Eskilstuna · **74**
-- [Sjuksköterska](https://haszno.com/hu/allasok/kulso/608195) – Eskilstuna · **74**
-- [Förebyggande socialsekreterare](https://haszno.com/hu/allasok/kulso/607939) – Eskilstuna · **74**
+- [Sjuksköterska](https://haszno.com/hu/allasok/kulso/608195) – Eskilstuna · **69**
+- [Förebyggande socialsekreterare](https://haszno.com/hu/allasok/kulso/607939) – Eskilstuna · **69**
 - [Stöedpedagog till socialpsykiatrin](https://haszno.com/hu/allasok/kulso/586829) – Eskilstuna · **69**
 - [Undersköterskor till Lagersbergsgården](https://haszno.com/hu/allasok/kulso/574307) – Eskilstuna · **69**
 - [Arbetsledare till Bemanningsenheten](https://haszno.com/hu/allasok/kulso/574268) – Eskilstuna · **69**
@@ -5205,10 +5215,10 @@ Haszno Score: **64**/100
 
 ## Eslövs kommun (8)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Fastighetschef till Eslövs kommun](https://haszno.com/hu/allasok/kulso/619851) – Eslöv · **74**
-- [Ansvarsfull undersköterska sökes till äldreboende i Eslövs kommun](https://haszno.com/hu/allasok/kulso/608130) – Eslöv · **74**
+- [Ansvarsfull undersköterska sökes till äldreboende i Eslövs kommun](https://haszno.com/hu/allasok/kulso/608130) – Eslöv · **69**
 - [Musiklärare i gitarr och elbas till Kulturskolan i Eslöv (Vikariat)](https://haszno.com/hu/allasok/kulso/586675) – Eslöv · **69**
 - [Musiklärare i klarinett och saxofon till Kulturskolan i Eslöv](https://haszno.com/hu/allasok/kulso/586598) – Eslöv · **69**
 - [Projektledare hållbara transporter](https://haszno.com/hu/allasok/kulso/574252) – Eslöv · **69**
@@ -5218,9 +5228,9 @@ Haszno Score: **70**/100
 
 ## Espresso House Sweden Aktiebolag (5)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [BARISTA, 20 timmar/veckan, Backaplan Göteborg](https://haszno.com/hu/allasok/kulso/607580) – Göteborg · **74**
+- [BARISTA, 20 timmar/veckan, Backaplan Göteborg](https://haszno.com/hu/allasok/kulso/607580) – Göteborg · **69**
 - [BARISTA, 7 timmar/veckan, Mariestad](https://haszno.com/hu/allasok/kulso/584044) – Mariestad · **71**
 - [COFFEE SHOP MANAGER, 40h/vecka, Bålsta (vikariat)](https://haszno.com/hu/allasok/kulso/577624) – Håbo · **69**
 - [COFFEE SHOP MANAGER, 40h/vecka, Flemingsberg (vikariat)](https://haszno.com/hu/allasok/kulso/575630) – Huddinge · **69**
@@ -5228,18 +5238,18 @@ Haszno Score: **70**/100
 
 ## Esri Sverige AB (4)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Strategisk rådgivare](https://haszno.com/hu/allasok/kulso/608429) – Stockholm · **80**
-- [Strategisk rådgivare](https://haszno.com/hu/allasok/kulso/608420) – Gävle · **80**
-- [Strategisk rådgivare](https://haszno.com/hu/allasok/kulso/608412) – Falun · **80**
-- [Strategisk rådgivare](https://haszno.com/hu/allasok/kulso/608408) – Malmö · **80**
+- [Strategisk rådgivare](https://haszno.com/hu/allasok/kulso/608429) – Stockholm · **75**
+- [Strategisk rådgivare](https://haszno.com/hu/allasok/kulso/608420) – Gävle · **75**
+- [Strategisk rådgivare](https://haszno.com/hu/allasok/kulso/608412) – Falun · **75**
+- [Strategisk rådgivare](https://haszno.com/hu/allasok/kulso/608408) – Malmö · **75**
 
 ## ESS Hotel Group AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Barsupervisor till Club Room](https://haszno.com/hu/allasok/kulso/607381) – Härryda · **80**
+- [Barsupervisor till Club Room](https://haszno.com/hu/allasok/kulso/607381) – Härryda · **75**
 - [Housekeeping Supervisor](https://haszno.com/hu/allasok/kulso/575476) – Landskrona · **75**
 
 ## Ess-Farin Aktiebolag (1)
@@ -5284,10 +5294,10 @@ Haszno Score: **78**/100
 - [Underhållsmekaniker till kund i Uddevalla](https://haszno.com/hu/allasok/kulso/632742) – Uddevalla · **82**
 - [Lagermedarbetare på deltid till Havd Group](https://haszno.com/hu/allasok/kulso/615470) – Göteborg · **82**
 - [Operatör på deltid till Havd Group](https://haszno.com/hu/allasok/kulso/615437) – Göteborg · **82**
-- [Projektplanerare till kund i Växjö](https://haszno.com/hu/allasok/kulso/608580) – Växjö · **82**
-- [CNC-operatör till Calamo](https://haszno.com/hu/allasok/kulso/608515) – Karlstad · **82**
-- [Teknisk projektledare till kund i Växjö](https://haszno.com/hu/allasok/kulso/608386) – Växjö · **82**
-- [Ekonomichef till Swepac](https://haszno.com/hu/allasok/kulso/608057) – Ljungby · **82**
+- [Projektplanerare till kund i Växjö](https://haszno.com/hu/allasok/kulso/608580) – Växjö · **77**
+- [CNC-operatör till Calamo](https://haszno.com/hu/allasok/kulso/608515) – Karlstad · **77**
+- [Teknisk projektledare till kund i Växjö](https://haszno.com/hu/allasok/kulso/608386) – Växjö · **77**
+- [Ekonomichef till Swepac](https://haszno.com/hu/allasok/kulso/608057) – Ljungby · **77**
 - [Vi söker medåkare vid sophämtning](https://haszno.com/hu/allasok/kulso/590182) – Ödeshög · **77**
 - [Maskinoperatör med ledarambition till Quickbutton](https://haszno.com/hu/allasok/kulso/586853) – Vetlanda · **77**
 - [Automationstekniker till Stora Enso Forshaga](https://haszno.com/hu/allasok/kulso/586745) – Forshaga · **77**
@@ -5318,9 +5328,9 @@ Haszno Score: **62**/100
 
 ## Etoile Nordique Kommanditbolag (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Projektingenjör inom väg och infrastruktur](https://haszno.com/hu/allasok/kulso/606937) – Solna · **69**
+- [Projektingenjör inom väg och infrastruktur](https://haszno.com/hu/allasok/kulso/606937) – Solna · **64**
 
 ## Etraveli Group AB (1)
 
@@ -5336,9 +5346,9 @@ Haszno Score: **72**/100
 
 ## Euro Sko Group Sverige AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Butikschef Eurosko Nyköping](https://haszno.com/hu/allasok/kulso/607981) – Nyköping · **77**
+- [Butikschef Eurosko Nyköping](https://haszno.com/hu/allasok/kulso/607981) – Nyköping · **72**
 
 ## Eurofins National Service Center Sweden AB (1)
 
@@ -5361,9 +5371,9 @@ Haszno Score: **70**/100
 
 ## Evanda Assistans AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Timvikarie som personlig assistent till kvinna i Hultsfred](https://haszno.com/hu/allasok/kulso/607895) – Hultsfred · **77**
+- [Timvikarie som personlig assistent till kvinna i Hultsfred](https://haszno.com/hu/allasok/kulso/607895) – Hultsfred · **72**
 
 ## Eventbagaget AB (1)
 
@@ -5403,7 +5413,7 @@ Haszno Score: **74**/100
 
 ## Experis AB (49)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Ekonom med administrativt ansvar till Meat Machines Ystad](https://haszno.com/hu/allasok/kulso/677962) – Ystad · **82** · 🆕
 - [Biträdande förvaltningschef till Strömsunds kommun](https://haszno.com/hu/allasok/kulso/654849) – Strömsund · **82**
@@ -5420,19 +5430,19 @@ Haszno Score: **79**/100
 - [Offertingenjör till Scandia Pumps](https://haszno.com/hu/allasok/kulso/610700) – Kungsbacka · **82**
 - [Biträdande kommundirektör till Strömsunds kommun](https://haszno.com/hu/allasok/kulso/610693) – Strömsund · **82**
 - [Strategisk inköpare elektronik \| Saab Dynamics \| Karlskoga](https://haszno.com/hu/allasok/kulso/610595) – Karlskoga · **82**
-- [Kontaktcentermedarbetare \| Itsam \| Vimmerby](https://haszno.com/hu/allasok/kulso/608334) – Vimmerby · **82**
-- [Sektionschefer it-produktion till Bolagsverket](https://haszno.com/hu/allasok/kulso/608257) – Sundsvall · **82**
-- [Utbildas inom teknisk spårbarhet och konfiguration \| Experis](https://haszno.com/hu/allasok/kulso/608232) – Linköping · **82**
-- [Produktionsledare Paket spridning, PostNord Helsingborg, natt](https://haszno.com/hu/allasok/kulso/607955) – Helsingborg · **82**
-- [Platschef till Laitis i Skellefteå](https://haszno.com/hu/allasok/kulso/607920) – Skellefteå · **82**
-- [Kvalitetsingenjör \| Karlskoga \| Jefferson Wells](https://haszno.com/hu/allasok/kulso/607891) – Karlskoga · **82**
-- [Exportspeditör \| Finspång \| Jefferson Wells](https://haszno.com/hu/allasok/kulso/607776) – Finspång · **82**
-- [Lageransvarig till Energisystem i Nyköping AB](https://haszno.com/hu/allasok/kulso/607379) – Nyköping · **82**
-- [Kategoriledare IT och senior IT-upphandlare](https://haszno.com/hu/allasok/kulso/607261) – Solna · **82**
-- [Upphandlingsjurist med erfarenhet av offentlig upphandling](https://haszno.com/hu/allasok/kulso/607144) – Solna · **82**
-- [Informations- och säkerhetsansvarig](https://haszno.com/hu/allasok/kulso/606429) – Katrineholm · **82**
-- [Hydraultekniker \| Olsbergs Hydraulics \| Eksjö](https://haszno.com/hu/allasok/kulso/605924) – Eksjö · **82**
-- [Logistics Project Professional \| Finspång](https://haszno.com/hu/allasok/kulso/605799) – Finspång · **82**
+- [Kontaktcentermedarbetare \| Itsam \| Vimmerby](https://haszno.com/hu/allasok/kulso/608334) – Vimmerby · **77**
+- [Sektionschefer it-produktion till Bolagsverket](https://haszno.com/hu/allasok/kulso/608257) – Sundsvall · **77**
+- [Utbildas inom teknisk spårbarhet och konfiguration \| Experis](https://haszno.com/hu/allasok/kulso/608232) – Linköping · **77**
+- [Produktionsledare Paket spridning, PostNord Helsingborg, natt](https://haszno.com/hu/allasok/kulso/607955) – Helsingborg · **77**
+- [Platschef till Laitis i Skellefteå](https://haszno.com/hu/allasok/kulso/607920) – Skellefteå · **77**
+- [Kvalitetsingenjör \| Karlskoga \| Jefferson Wells](https://haszno.com/hu/allasok/kulso/607891) – Karlskoga · **77**
+- [Exportspeditör \| Finspång \| Jefferson Wells](https://haszno.com/hu/allasok/kulso/607776) – Finspång · **77**
+- [Lageransvarig till Energisystem i Nyköping AB](https://haszno.com/hu/allasok/kulso/607379) – Nyköping · **77**
+- [Kategoriledare IT och senior IT-upphandlare](https://haszno.com/hu/allasok/kulso/607261) – Solna · **77**
+- [Upphandlingsjurist med erfarenhet av offentlig upphandling](https://haszno.com/hu/allasok/kulso/607144) – Solna · **77**
+- [Informations- och säkerhetsansvarig](https://haszno.com/hu/allasok/kulso/606429) – Katrineholm · **77**
+- [Hydraultekniker \| Olsbergs Hydraulics \| Eksjö](https://haszno.com/hu/allasok/kulso/605924) – Eksjö · **77**
+- [Logistics Project Professional \| Finspång](https://haszno.com/hu/allasok/kulso/605799) – Finspång · **77**
 - [Head of People &amp; Culture \| Gimmersta Wallpaper AB \| Borås](https://haszno.com/hu/allasok/kulso/593846) – Borås · **77**
 - [Driftchef till Prezero](https://haszno.com/hu/allasok/kulso/587021) – Nacka · **77**
 - [Projektsupport \| Karlskoga \| Jefferson Wells](https://haszno.com/hu/allasok/kulso/584208) – Karlskoga · **77**
@@ -5526,7 +5536,7 @@ Haszno Score: **64**/100
 
 ## Falkenbergs kommun (15)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Sjuksköterska till Hemsjukvård/Kommunal Primärvård - Placering Falkenberg](https://haszno.com/hu/allasok/kulso/638787) – Falkenberg · **74**
 - [Lärare musik, Tångaskolan åk 7-9](https://haszno.com/hu/allasok/kulso/636465) – Falkenberg · **74**
@@ -5536,7 +5546,7 @@ Haszno Score: **72**/100
 - [Lärare 4-6, Vessigebroskolan](https://haszno.com/hu/allasok/kulso/632923) – Falkenberg · **74**
 - [IT-avdelningen söker Samordnare digital arbetsplats](https://haszno.com/hu/allasok/kulso/615636) – Falkenberg · **74**
 - [Barn- och familjevägledare till Förebyggandeenheten Barn och Unga](https://haszno.com/hu/allasok/kulso/610665) – Falkenberg · **74**
-- [Tillståndshandläggare](https://haszno.com/hu/allasok/kulso/605947) – Falkenberg · **74**
+- [Tillståndshandläggare](https://haszno.com/hu/allasok/kulso/605947) – Falkenberg · **69**
 - [Turistinformatör till Destination Falkenberg](https://haszno.com/hu/allasok/kulso/586646) – Falkenberg · **69**
 - [Skolskjutshandläggare till Barn- och utbildningsförvaltningen](https://haszno.com/hu/allasok/kulso/574147) – Falkenberg · **69**
 - [Projektledare till ESF-projektet - Unga In](https://haszno.com/hu/allasok/kulso/574133) – Falkenberg · **69**
@@ -5546,21 +5556,21 @@ Haszno Score: **72**/100
 
 ## FALKÖPINGS KOMMUN (4)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Vik. Specialpedagog, Högstadium Centrum](https://haszno.com/hu/allasok/kulso/632877) – Falköping · **72**
-- [Vi söker skolsköterska till Gustaf Dalénskolan åk F-9](https://haszno.com/hu/allasok/kulso/607788) – Falköping · **72**
+- [Vi söker skolsköterska till Gustaf Dalénskolan åk F-9](https://haszno.com/hu/allasok/kulso/607788) – Falköping · **67**
 - [Specialpedagog/ speciallärare vid Floby skola](https://haszno.com/hu/allasok/kulso/580299) – Falköping · **67**
 - [1\:e socialsekreterare till Barn och unga- familjerätt och placering](https://haszno.com/hu/allasok/kulso/574418) – Falköping · **67**
 
 ## Falks Markentreprenad AB (4)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Grävmaskinist på FALKS](https://haszno.com/hu/allasok/kulso/608543) – Borås · **78**
-- [Grävmaskinist på FALKS](https://haszno.com/hu/allasok/kulso/608532) – Vårgårda · **78**
-- [Anläggare på FALKS](https://haszno.com/hu/allasok/kulso/608513) – Borås · **80**
-- [Anläggare på FALKS](https://haszno.com/hu/allasok/kulso/608503) – Vårgårda · **80**
+- [Grävmaskinist på FALKS](https://haszno.com/hu/allasok/kulso/608543) – Borås · **73**
+- [Grävmaskinist på FALKS](https://haszno.com/hu/allasok/kulso/608532) – Vårgårda · **73**
+- [Anläggare på FALKS](https://haszno.com/hu/allasok/kulso/608513) – Borås · **75**
+- [Anläggare på FALKS](https://haszno.com/hu/allasok/kulso/608503) – Vårgårda · **75**
 
 ## Fall Forward AB (1)
 
@@ -5581,39 +5591,39 @@ Haszno Score: **72**/100
 
 ## Familjebostäder i Göteborg Aktiebolag (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior redovisningsekonom till Familjebostäder i Göteborg](https://haszno.com/hu/allasok/kulso/607549) – Göteborg · **69**
+- [Senior redovisningsekonom till Familjebostäder i Göteborg](https://haszno.com/hu/allasok/kulso/607549) – Göteborg · **64**
 
 ## Familjeläkarna i Saltsjöbaden AB (4)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Specialistläkare i allmänmedicin till Rosendal Södra vårdcentral](https://haszno.com/hu/allasok/kulso/610625) – Uppsala · **80**
-- [Specialistläkare till ASIH i Barkarby](https://haszno.com/hu/allasok/kulso/608529) – Järfälla · **80**
+- [Specialistläkare till ASIH i Barkarby](https://haszno.com/hu/allasok/kulso/608529) – Järfälla · **75**
 - [Enhetschef till Familjeläkarnas ASIH Innerstan vid Sophiahemmet](https://haszno.com/hu/allasok/kulso/586767) – Stockholm · **75**
 - [Underläkare eller leg läkare](https://haszno.com/hu/allasok/kulso/541482) – Uppsala · **71**
 
 ## Familjen Yahya AB (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Automationsingenjör](https://haszno.com/hu/allasok/kulso/607230) – Sweden · **72**
-- [Cyber Security Engineer](https://haszno.com/hu/allasok/kulso/607104) – Sweden · **72**
+- [Automationsingenjör](https://haszno.com/hu/allasok/kulso/607230) – Sweden · **67**
+- [Cyber Security Engineer](https://haszno.com/hu/allasok/kulso/607104) – Sweden · **67**
 
 ## Fasticon Kompetens AB (3)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Senior teknisk projektledare för konsultuppdrag](https://haszno.com/hu/allasok/kulso/636368) – Stockholm · **80**
-- [Marknadsområdeschef](https://haszno.com/hu/allasok/kulso/608299) – Helsingborg · **80**
-- [Teknisk chef för konsultuppdrag](https://haszno.com/hu/allasok/kulso/607533) – Stockholm · **80**
+- [Marknadsområdeschef](https://haszno.com/hu/allasok/kulso/608299) – Helsingborg · **75**
+- [Teknisk chef för konsultuppdrag](https://haszno.com/hu/allasok/kulso/607533) – Stockholm · **75**
 
 ## Fastighets Competens i Norrland AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Drift-/fastighetstekniker till Fastighetscompetens i Umeå](https://haszno.com/hu/allasok/kulso/607452) – Umeå · **77**
+- [Drift-/fastighetstekniker till Fastighetscompetens i Umeå](https://haszno.com/hu/allasok/kulso/607452) – Umeå · **72**
 
 ## Faverli AB (3)
 
@@ -5637,14 +5647,14 @@ Haszno Score: **72**/100
 
 ## Feelgood Företagshälsovård AB (10)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Företagssjuksköterska med fokus på hälso- och arbetsmiljöutveckling](https://haszno.com/hu/allasok/kulso/639050) – Hässleholm · **82**
 - [Företagssköterska till Feelgood i Lund/Malmö](https://haszno.com/hu/allasok/kulso/615856) – Lund · **82**
 - [Rehabiliteringsspecialister till Feelgood i Skövde](https://haszno.com/hu/allasok/kulso/615581) – Skövde · **82**
 - [Rehabiliteringsspecialist till Feelgood i Göteborg City](https://haszno.com/hu/allasok/kulso/615363) – Göteborg · **82**
 - [Företagssäljare till Feelgood](https://haszno.com/hu/allasok/kulso/610737) – Stockholm · **82**
-- [Strategy Manager till Feelgood](https://haszno.com/hu/allasok/kulso/606025) – Stockholm · **82**
+- [Strategy Manager till Feelgood](https://haszno.com/hu/allasok/kulso/606025) – Stockholm · **77**
 - [Legitimerad fysioterapeut till Feelgood i Kristianstad](https://haszno.com/hu/allasok/kulso/590237) – Kristianstad · **77**
 - [Konsultchef till Feelgood i Gävle och Sundsvall](https://haszno.com/hu/allasok/kulso/583753) – Sundsvall · **77**
 - [Företagssköterska](https://haszno.com/hu/allasok/kulso/542446) – Karlskrona · **75**
@@ -5732,9 +5742,9 @@ Haszno Score: **72**/100
 
 ## Finnlines Ship Management Aktiebolag (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Sommarjobba som hotell- och restaurangpersonal på Finnlines i Malmö!](https://haszno.com/hu/allasok/kulso/608427) – Malmö · **69**
+- [Sommarjobba som hotell- och restaurangpersonal på Finnlines i Malmö!](https://haszno.com/hu/allasok/kulso/608427) – Malmö · **64**
 
 ## Finnvedens Bil AB (3)
 
@@ -5762,9 +5772,9 @@ Haszno Score: **78**/100
 - [Receptionist till First Camp](https://haszno.com/hu/allasok/kulso/632544) – Malmö · **82**
 - [Lokalvårdare till First Camp](https://haszno.com/hu/allasok/kulso/632529) – Kristianstad · **82**
 - [Lokalvårdare till First Camp](https://haszno.com/hu/allasok/kulso/632519) – Malmö · **82**
-- [Bistromedarbetare till First Camp Röstånga - Säsongen 2027](https://haszno.com/hu/allasok/kulso/607633) – Svalöv · **82**
-- [Teamledare Bistro till First Camp Röstånga - Säsongen 2027](https://haszno.com/hu/allasok/kulso/607563) – Svalöv · **82**
-- [Lokalvårdare till First Camp](https://haszno.com/hu/allasok/kulso/606419) – Linköping · **82**
+- [Bistromedarbetare till First Camp Röstånga - Säsongen 2027](https://haszno.com/hu/allasok/kulso/607633) – Svalöv · **77**
+- [Teamledare Bistro till First Camp Röstånga - Säsongen 2027](https://haszno.com/hu/allasok/kulso/607563) – Svalöv · **77**
+- [Lokalvårdare till First Camp](https://haszno.com/hu/allasok/kulso/606419) – Linköping · **77**
 - [Bistromedarbetare till First Camp](https://haszno.com/hu/allasok/kulso/584030) – Skara · **77**
 - [Lokalvårdare till First Camp](https://haszno.com/hu/allasok/kulso/583964) – Skara · **77**
 - [Receptionist till First Camp](https://haszno.com/hu/allasok/kulso/583946) – Skara · **77**
@@ -5781,9 +5791,9 @@ Haszno Score: **78**/100
 
 ## First Rent A Car Aktiebolag (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Serviceinriktad Biluthyrare/Bilvårdare till Hertz](https://haszno.com/hu/allasok/kulso/607731) – Malmö · **69**
+- [Serviceinriktad Biluthyrare/Bilvårdare till Hertz](https://haszno.com/hu/allasok/kulso/607731) – Malmö · **64**
 
 ## Fiskarhedenvillan AB (3)
 
@@ -5829,9 +5839,9 @@ Haszno Score: **80**/100
 
 ## Flens kommun (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Bli nya Legitimerad lärare i svenska/engelska på Malmaskolan i Flens kommun](https://haszno.com/hu/allasok/kulso/606122) – Flen · **72**
+- [Bli nya Legitimerad lärare i svenska/engelska på Malmaskolan i Flens kommun](https://haszno.com/hu/allasok/kulso/606122) – Flen · **67**
 - [Bli vår sommarvikarie på hemtjänsten i Flens kommun](https://haszno.com/hu/allasok/kulso/542556) – Flen · **65**
 
 ## Flexibel Personal Höglandet AB (1)
@@ -5854,14 +5864,14 @@ Haszno Score: **72**/100
 
 ## Flodin Rekrytering &amp; Bemanning AB (6)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Vi söker nu en engagerad laser- och kantpressoperatör till Caretec!](https://haszno.com/hu/allasok/kulso/654831) – Nässjö · **82**
 - [Nya jobbmöjligheter för montörer och snickare – sök idag!](https://haszno.com/hu/allasok/kulso/634605) – Jönköping · **82**
 - [Är du vår nästa elmontör? Flodin söker nya medarbetare!](https://haszno.com/hu/allasok/kulso/634583) – Jönköping · **82**
 - [Svetsare till Vaggeryds Maskin](https://haszno.com/hu/allasok/kulso/634525) – Vaggeryd · **82**
 - [Engineering Manager till Skruf Snus!](https://haszno.com/hu/allasok/kulso/615663) – Sävsjö · **82**
-- [IOS Manager till Skruf snus](https://haszno.com/hu/allasok/kulso/608069) – Sävsjö · **82**
+- [IOS Manager till Skruf snus](https://haszno.com/hu/allasok/kulso/608069) – Sävsjö · **77**
 
 ## Flower Infrastructure Technologies AB (2)
 
@@ -5905,10 +5915,10 @@ Haszno Score: **69**/100
 
 ## Folkbildningsrådet (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Handläggare, med strategisk inriktning](https://haszno.com/hu/allasok/kulso/608300) – Stockholm · **72**
-- [Enhetschef, kommunikation och omvärld](https://haszno.com/hu/allasok/kulso/607969) – Stockholm · **72**
+- [Handläggare, med strategisk inriktning](https://haszno.com/hu/allasok/kulso/608300) – Stockholm · **67**
+- [Enhetschef, kommunikation och omvärld](https://haszno.com/hu/allasok/kulso/607969) – Stockholm · **67**
 
 ## Folkhälsomyndigheten (2)
 
@@ -5955,11 +5965,11 @@ Haszno Score: **71**/100
 
 ## Folkuniversitetet Stift Kurs- Verksamheten (6)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Lärare i Psykologi till Folkuniversitetets gymnasieskolor i Uppsala](https://haszno.com/hu/allasok/kulso/615340) – Uppsala · **74**
-- [Vi söker danslärare i Halmstad!](https://haszno.com/hu/allasok/kulso/608123) – Halmstad · **74**
-- [Projektledare 70%, till Civic Future](https://haszno.com/hu/allasok/kulso/607710) – Malmö · **74**
+- [Vi söker danslärare i Halmstad!](https://haszno.com/hu/allasok/kulso/608123) – Halmstad · **69**
+- [Projektledare 70%, till Civic Future](https://haszno.com/hu/allasok/kulso/607710) – Malmö · **69**
 - [Lärare till YH-utbildningen Tandsköterska i Östersund](https://haszno.com/hu/allasok/kulso/593826) – Östersund · **69**
 - [Lärare i SFI/SVA i Östersund](https://haszno.com/hu/allasok/kulso/586830) – Östersund · **69**
 - [Studie- och yrkesvägledare](https://haszno.com/hu/allasok/kulso/584031) – Helsingborg · **69**
@@ -6012,16 +6022,16 @@ Haszno Score: **76**/100
 
 ## Forena (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Administratör](https://haszno.com/hu/allasok/kulso/606141) – Stockholm · **72**
+- [Administratör](https://haszno.com/hu/allasok/kulso/606141) – Stockholm · **67**
 - [Process- och efterlevnadsansvarig](https://haszno.com/hu/allasok/kulso/541874) – Stockholm · **65**
 
 ## Forenede Care AB (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Jobba natt hos liten kille i Trelleborg](https://haszno.com/hu/allasok/kulso/607026) – Malmö · **80**
+- [Jobba natt hos liten kille i Trelleborg](https://haszno.com/hu/allasok/kulso/607026) – Malmö · **75**
 - [Engagerade vårdbiträde under sommaren till VERKSAMHET i STAD](https://haszno.com/hu/allasok/kulso/590149) – Staffanstorp · **75**
 - [Engagerade undersköterskor under sommaren till VERKSAMHET i STAD](https://haszno.com/hu/allasok/kulso/590148) – Lund · **75**
 - [Undersköterska till Uppsala hemtjänst](https://haszno.com/hu/allasok/kulso/543038) – Uppsala · **73**
@@ -6045,23 +6055,23 @@ Haszno Score: **77**/100
 
 ## Forsstrom High Frequency AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Area Sales Manager internationell teknisk försäljning](https://haszno.com/hu/allasok/kulso/607897) – Lysekil · **77**
+- [Area Sales Manager internationell teknisk försäljning](https://haszno.com/hu/allasok/kulso/607897) – Lysekil · **72**
 
 ## Fortifikationsverket (19)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Specialist VVS - Linköping](https://haszno.com/hu/allasok/kulso/633103) – Linköping · **74**
 - [Specialist VVS - Eskilstuna](https://haszno.com/hu/allasok/kulso/633102) – Eskilstuna · **74**
 - [Specialist VVS - Uppsala](https://haszno.com/hu/allasok/kulso/633101) – Uppsala · **74**
 - [Investeringsledare NSIP - Eskilstuna](https://haszno.com/hu/allasok/kulso/623096) – Eskilstuna · **74**
-- [Upphandlare inom IT- Eskilstuna](https://haszno.com/hu/allasok/kulso/608344) – Eskilstuna · **74**
-- [Upphandlare inom varor och tjänster - Eskilstuna](https://haszno.com/hu/allasok/kulso/608314) – Eskilstuna · **74**
-- [Drifttekniker-Karlsborg](https://haszno.com/hu/allasok/kulso/607356) – Karlsborg · **74**
-- [Drifttekniker el – Karlsborg](https://haszno.com/hu/allasok/kulso/607335) – Karlsborg · **74**
-- [Verksamhetssamordnare - Kungsholmen, Stockholm](https://haszno.com/hu/allasok/kulso/607046) – Stockholm · **74**
+- [Upphandlare inom IT- Eskilstuna](https://haszno.com/hu/allasok/kulso/608344) – Eskilstuna · **69**
+- [Upphandlare inom varor och tjänster - Eskilstuna](https://haszno.com/hu/allasok/kulso/608314) – Eskilstuna · **69**
+- [Drifttekniker-Karlsborg](https://haszno.com/hu/allasok/kulso/607356) – Karlsborg · **69**
+- [Drifttekniker el – Karlsborg](https://haszno.com/hu/allasok/kulso/607335) – Karlsborg · **69**
+- [Verksamhetssamordnare - Kungsholmen, Stockholm](https://haszno.com/hu/allasok/kulso/607046) – Stockholm · **69**
 - [Larmoperatör - Muskö](https://haszno.com/hu/allasok/kulso/584133) – Haninge · **69**
 - [Kundansvarig/huvudman totalförsvar – Eskilstuna eller Stockholm](https://haszno.com/hu/allasok/kulso/583696) – Eskilstuna · **69**
 - [Driftchef – centrala Stockholm](https://haszno.com/hu/allasok/kulso/574211) – Stockholm · **69**
@@ -6075,9 +6085,9 @@ Haszno Score: **71**/100
 
 ## Forum För Levande Historia (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Forum för levande historia söker en projektledare till Demokratistegen](https://haszno.com/hu/allasok/kulso/605930) – Stockholm · **69**
+- [Forum för levande historia söker en projektledare till Demokratistegen](https://haszno.com/hu/allasok/kulso/605930) – Stockholm · **64**
 
 ## Four FM AB (1)
 
@@ -6087,9 +6097,9 @@ Haszno Score: **77**/100
 
 ## Four Service AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Vi söker två kockar för fasta anställningar, med start i Januari 2027](https://haszno.com/hu/allasok/kulso/608217) – Stockholm · **77**
+- [Vi söker två kockar för fasta anställningar, med start i Januari 2027](https://haszno.com/hu/allasok/kulso/608217) – Stockholm · **72**
 
 ## Föräldrakooperativet Förskolan Björkdungen ek. för. (1)
 
@@ -6162,9 +6172,9 @@ Haszno Score: **64**/100
 
 ## Föreningen Solgläntan (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Solgläntans Waldorfförskola söker förskollärare](https://haszno.com/hu/allasok/kulso/608276) – Göteborg · **69**
+- [Solgläntans Waldorfförskola söker förskollärare](https://haszno.com/hu/allasok/kulso/608276) – Göteborg · **64**
 
 ## Föreningen Stefanskolan (1)
 
@@ -6174,47 +6184,47 @@ Haszno Score: **69**/100
 
 ## Försäkringskassan (45)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [IT-verksamhetsutvecklare till Business Intelligence i Sundsvall](https://haszno.com/hu/allasok/kulso/607055) – Sundsvall · **74**
-- [Scrum Master till Business Intelligence i Sundsvall](https://haszno.com/hu/allasok/kulso/607050) – Sundsvall · **74**
-- [Beslutfattare inom Funktionsnedsättning i Örebro](https://haszno.com/hu/allasok/kulso/607033) – Örebro · **74**
-- [Beslutfattare inom Funktionsnedsättning i Norrköping](https://haszno.com/hu/allasok/kulso/606331) – Norrköping · **74**
-- [Beslutfattare inom Funktionsnedsättning i Malmö](https://haszno.com/hu/allasok/kulso/606329) – Malmö · **74**
-- [Beslutfattare inom Funktionsnedsättning i Kalmar](https://haszno.com/hu/allasok/kulso/606328) – Kalmar · **74**
-- [Beslutfattare inom Funktionsnedsättning i Jönköping](https://haszno.com/hu/allasok/kulso/606327) – Jönköping · **74**
-- [Beslutfattare inom Funktionsnedsättning i Helsingborg](https://haszno.com/hu/allasok/kulso/606326) – Helsingborg · **74**
-- [Beslutfattare inom Funktionsnedsättning i Göteborg](https://haszno.com/hu/allasok/kulso/606325) – Göteborg · **74**
-- [Jurist inom Gemensamma försäkringsfrågor i Malmö](https://haszno.com/hu/allasok/kulso/606323) – Malmö · **74**
-- [Processjurist till avdelningen för gemensamma försäkringsfrågor i Malmö](https://haszno.com/hu/allasok/kulso/606322) – Malmö · **74**
-- [Jurist inom Gemensamma försäkringsfrågor i Jönköping](https://haszno.com/hu/allasok/kulso/606321) – Jönköping · **74**
-- [Specialist inom sjuk och aktivitetsersättning, Västerås](https://haszno.com/hu/allasok/kulso/606320) – Västerås · **74**
-- [Specialist inom sjuk och aktivitetsersättning, Uppsala](https://haszno.com/hu/allasok/kulso/606318) – Uppsala · **74**
-- [Specialist inom sjuk och aktivitetsersättning, Örebro](https://haszno.com/hu/allasok/kulso/606316) – Örebro · **74**
-- [Specialist inom sjuk och aktivitetsersättning, Nyköping](https://haszno.com/hu/allasok/kulso/606289) – Nyköping · **74**
-- [Specialist inom sjuk och aktivitetsersättning, Norrköping](https://haszno.com/hu/allasok/kulso/606288) – Norrköping · **74**
-- [Specialist inom sjuk och aktivitetsersättning, Motala](https://haszno.com/hu/allasok/kulso/606286) – Motala · **74**
-- [Specialist inom sjuk och aktivitetsersättning, Linköping](https://haszno.com/hu/allasok/kulso/606285) – Linköping · **74**
-- [Specialist inom sjuk och aktivitetsersättning, Karlstad](https://haszno.com/hu/allasok/kulso/606284) – Karlstad · **74**
-- [Specialist inom sjuk och aktivitetsersättning, Eskilstuna](https://haszno.com/hu/allasok/kulso/606283) – Eskilstuna · **74**
-- [Specialist inom sjuk och aktivitetsersättning, Borlänge](https://haszno.com/hu/allasok/kulso/606282) – Borlänge · **74**
-- [Specialist inom sjuk och aktivitetsersättning, Arvika](https://haszno.com/hu/allasok/kulso/606281) – Arvika · **74**
-- [Jurist inom Gemensamma försäkringsfrågor i Göteborg](https://haszno.com/hu/allasok/kulso/606280) – Göteborg · **74**
-- [Processjurist till avdelningen för gemensamma försäkringsfrågor i Jönköping](https://haszno.com/hu/allasok/kulso/605894) – Jönköping · **74**
-- [Processjurist till avdelningen för gemensamma försäkringsfrågor i Göteborg](https://haszno.com/hu/allasok/kulso/605893) – Göteborg · **74**
-- [Avdelningsjurist inom Bidragsbrottsavdelningen, Malmö](https://haszno.com/hu/allasok/kulso/605891) – Malmö · **74**
-- [Avdelningsjurist inom Bidragsbrottsavdelningen, Göteborg](https://haszno.com/hu/allasok/kulso/605890) – Göteborg · **74**
-- [Beslutsfattare inom sjuk och aktivitetsersättning, Västerås](https://haszno.com/hu/allasok/kulso/605887) – Västerås · **74**
-- [Beslutsfattare inom sjuk och aktivitetsersättning, Uppsala](https://haszno.com/hu/allasok/kulso/605886) – Uppsala · **74**
-- [Beslutsfattare inom sjuk och aktivitetsersättning, Örebro](https://haszno.com/hu/allasok/kulso/605885) – Örebro · **74**
-- [Beslutsfattare inom sjuk och aktivitetsersättning, Nyköping](https://haszno.com/hu/allasok/kulso/605884) – Nyköping · **74**
-- [Beslutsfattare inom sjuk och aktivitetsersättning, Norrköping](https://haszno.com/hu/allasok/kulso/605883) – Norrköping · **74**
-- [Beslutsfattare inom sjuk och aktivitetsersättning, Motala](https://haszno.com/hu/allasok/kulso/605878) – Motala · **74**
-- [Beslutsfattare inom sjuk och aktivitetsersättning, Linköping](https://haszno.com/hu/allasok/kulso/605876) – Linköping · **74**
-- [Beslutsfattare inom sjuk och aktivitetsersättning, Karlstad](https://haszno.com/hu/allasok/kulso/605875) – Karlstad · **74**
-- [Beslutsfattare inom sjuk och aktivitetsersättning, Eskilstuna](https://haszno.com/hu/allasok/kulso/605866) – Eskilstuna · **74**
-- [Beslutsfattare inom sjuk och aktivitetsersättning, Borlänge](https://haszno.com/hu/allasok/kulso/605865) – Borlänge · **74**
-- [Beslutsfattare inom sjuk och aktivitetsersättning, Arvika](https://haszno.com/hu/allasok/kulso/605864) – Arvika · **74**
+- [IT-verksamhetsutvecklare till Business Intelligence i Sundsvall](https://haszno.com/hu/allasok/kulso/607055) – Sundsvall · **69**
+- [Scrum Master till Business Intelligence i Sundsvall](https://haszno.com/hu/allasok/kulso/607050) – Sundsvall · **69**
+- [Beslutfattare inom Funktionsnedsättning i Örebro](https://haszno.com/hu/allasok/kulso/607033) – Örebro · **69**
+- [Beslutfattare inom Funktionsnedsättning i Norrköping](https://haszno.com/hu/allasok/kulso/606331) – Norrköping · **69**
+- [Beslutfattare inom Funktionsnedsättning i Malmö](https://haszno.com/hu/allasok/kulso/606329) – Malmö · **69**
+- [Beslutfattare inom Funktionsnedsättning i Kalmar](https://haszno.com/hu/allasok/kulso/606328) – Kalmar · **69**
+- [Beslutfattare inom Funktionsnedsättning i Jönköping](https://haszno.com/hu/allasok/kulso/606327) – Jönköping · **69**
+- [Beslutfattare inom Funktionsnedsättning i Helsingborg](https://haszno.com/hu/allasok/kulso/606326) – Helsingborg · **69**
+- [Beslutfattare inom Funktionsnedsättning i Göteborg](https://haszno.com/hu/allasok/kulso/606325) – Göteborg · **69**
+- [Jurist inom Gemensamma försäkringsfrågor i Malmö](https://haszno.com/hu/allasok/kulso/606323) – Malmö · **69**
+- [Processjurist till avdelningen för gemensamma försäkringsfrågor i Malmö](https://haszno.com/hu/allasok/kulso/606322) – Malmö · **69**
+- [Jurist inom Gemensamma försäkringsfrågor i Jönköping](https://haszno.com/hu/allasok/kulso/606321) – Jönköping · **69**
+- [Specialist inom sjuk och aktivitetsersättning, Västerås](https://haszno.com/hu/allasok/kulso/606320) – Västerås · **69**
+- [Specialist inom sjuk och aktivitetsersättning, Uppsala](https://haszno.com/hu/allasok/kulso/606318) – Uppsala · **69**
+- [Specialist inom sjuk och aktivitetsersättning, Örebro](https://haszno.com/hu/allasok/kulso/606316) – Örebro · **69**
+- [Specialist inom sjuk och aktivitetsersättning, Nyköping](https://haszno.com/hu/allasok/kulso/606289) – Nyköping · **69**
+- [Specialist inom sjuk och aktivitetsersättning, Norrköping](https://haszno.com/hu/allasok/kulso/606288) – Norrköping · **69**
+- [Specialist inom sjuk och aktivitetsersättning, Motala](https://haszno.com/hu/allasok/kulso/606286) – Motala · **69**
+- [Specialist inom sjuk och aktivitetsersättning, Linköping](https://haszno.com/hu/allasok/kulso/606285) – Linköping · **69**
+- [Specialist inom sjuk och aktivitetsersättning, Karlstad](https://haszno.com/hu/allasok/kulso/606284) – Karlstad · **69**
+- [Specialist inom sjuk och aktivitetsersättning, Eskilstuna](https://haszno.com/hu/allasok/kulso/606283) – Eskilstuna · **69**
+- [Specialist inom sjuk och aktivitetsersättning, Borlänge](https://haszno.com/hu/allasok/kulso/606282) – Borlänge · **69**
+- [Specialist inom sjuk och aktivitetsersättning, Arvika](https://haszno.com/hu/allasok/kulso/606281) – Arvika · **69**
+- [Jurist inom Gemensamma försäkringsfrågor i Göteborg](https://haszno.com/hu/allasok/kulso/606280) – Göteborg · **69**
+- [Processjurist till avdelningen för gemensamma försäkringsfrågor i Jönköping](https://haszno.com/hu/allasok/kulso/605894) – Jönköping · **69**
+- [Processjurist till avdelningen för gemensamma försäkringsfrågor i Göteborg](https://haszno.com/hu/allasok/kulso/605893) – Göteborg · **69**
+- [Avdelningsjurist inom Bidragsbrottsavdelningen, Malmö](https://haszno.com/hu/allasok/kulso/605891) – Malmö · **69**
+- [Avdelningsjurist inom Bidragsbrottsavdelningen, Göteborg](https://haszno.com/hu/allasok/kulso/605890) – Göteborg · **69**
+- [Beslutsfattare inom sjuk och aktivitetsersättning, Västerås](https://haszno.com/hu/allasok/kulso/605887) – Västerås · **69**
+- [Beslutsfattare inom sjuk och aktivitetsersättning, Uppsala](https://haszno.com/hu/allasok/kulso/605886) – Uppsala · **69**
+- [Beslutsfattare inom sjuk och aktivitetsersättning, Örebro](https://haszno.com/hu/allasok/kulso/605885) – Örebro · **69**
+- [Beslutsfattare inom sjuk och aktivitetsersättning, Nyköping](https://haszno.com/hu/allasok/kulso/605884) – Nyköping · **69**
+- [Beslutsfattare inom sjuk och aktivitetsersättning, Norrköping](https://haszno.com/hu/allasok/kulso/605883) – Norrköping · **69**
+- [Beslutsfattare inom sjuk och aktivitetsersättning, Motala](https://haszno.com/hu/allasok/kulso/605878) – Motala · **69**
+- [Beslutsfattare inom sjuk och aktivitetsersättning, Linköping](https://haszno.com/hu/allasok/kulso/605876) – Linköping · **69**
+- [Beslutsfattare inom sjuk och aktivitetsersättning, Karlstad](https://haszno.com/hu/allasok/kulso/605875) – Karlstad · **69**
+- [Beslutsfattare inom sjuk och aktivitetsersättning, Eskilstuna](https://haszno.com/hu/allasok/kulso/605866) – Eskilstuna · **69**
+- [Beslutsfattare inom sjuk och aktivitetsersättning, Borlänge](https://haszno.com/hu/allasok/kulso/605865) – Borlänge · **69**
+- [Beslutsfattare inom sjuk och aktivitetsersättning, Arvika](https://haszno.com/hu/allasok/kulso/605864) – Arvika · **69**
 - [Avdelningsjurist inom Bidragsbrottsavdelningen, Stockholm](https://haszno.com/hu/allasok/kulso/577881) – Stockholm · **69**
 - [Verksamhetsspecialist inom Verksamhetsstöd, Stockholm](https://haszno.com/hu/allasok/kulso/542072) – Stockholm · **67**
 - [Enhetschef till IT-avdelningen i Sundsvall](https://haszno.com/hu/allasok/kulso/541390) – Sundsvall · **67**
@@ -6242,7 +6252,7 @@ Haszno Score: **70**/100
 - [Ingenjör inriktning luftbehandlingsteknik](https://haszno.com/hu/allasok/kulso/615811) – Stockholm · **74**
 - [Säkerhetsingenjör som vill stärka Försvarsmaktens skyddade infrastruktur](https://haszno.com/hu/allasok/kulso/615810) – Stockholm · **74**
 - [Systemingenjör inom metodstöd avveckling](https://haszno.com/hu/allasok/kulso/615471) – Stockholm · **74**
-- [Teknisk projektadministratör till helikopteravdelningen](https://haszno.com/hu/allasok/kulso/607108) – Stockholm · **74**
+- [Teknisk projektadministratör till helikopteravdelningen](https://haszno.com/hu/allasok/kulso/607108) – Stockholm · **69**
 - [Sektionschefer till stridsflyg](https://haszno.com/hu/allasok/kulso/587002) – Stockholm · **69**
 - [Administrativ koordinator](https://haszno.com/hu/allasok/kulso/584300) – Stockholm · **69**
 - [Senior projektledare till sensorenheten](https://haszno.com/hu/allasok/kulso/580213) – Stockholm · **69**
@@ -6258,7 +6268,7 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Cybersäkerhetsspecialist AI](https://haszno.com/hu/allasok/kulso/636269) – Stockholm · **74**
-- [Enhetschef till Cyberavdelningen](https://haszno.com/hu/allasok/kulso/608336) – Stockholm · **74**
+- [Enhetschef till Cyberavdelningen](https://haszno.com/hu/allasok/kulso/608336) – Stockholm · **69**
 - [Systemutvecklare för Cyberoperationer](https://haszno.com/hu/allasok/kulso/593859) – Stockholm · **69**
 - [Säkerhetsskyddschef och Kontorschef](https://haszno.com/hu/allasok/kulso/590144) – Stockholm · **69**
 - [Systemekonom med förvaltningsansvar](https://haszno.com/hu/allasok/kulso/586678) – Stockholm · **69**
@@ -6275,7 +6285,7 @@ Haszno Score: **67**/100
 
 ## Försvarsmakten (112)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Anläggningssamordnare](https://haszno.com/hu/allasok/kulso/636488) – Skövde · **74**
 - [IT- tekniker](https://haszno.com/hu/allasok/kulso/636271) – Örebro · **74**
@@ -6293,30 +6303,30 @@ Haszno Score: **70**/100
 - [Planeringsofficier OF 1-2 till A79 F 16](https://haszno.com/hu/allasok/kulso/610799) – Uppsala · **74**
 - [Säkerhetsunderrättelsesoldater till 131. Säkerhetsskvadron](https://haszno.com/hu/allasok/kulso/610597) – Uppsala · **74**
 - [Säkerhetssoldater på 1614 Strilförsvarskompani till F 16](https://haszno.com/hu/allasok/kulso/610408) – Uppsala · **74**
-- [Arméstaben söker tekniksystemledare för ledningsstödsystem](https://haszno.com/hu/allasok/kulso/608497) – Halmstad · **74**
-- [Underrättelse- och säkerhetsassistent sökes F16](https://haszno.com/hu/allasok/kulso/608483) – Uppsala · **74**
-- [Vapentekniker sökes till Markverkstad Väst, Göteborg](https://haszno.com/hu/allasok/kulso/608318) – Göteborg · **74**
-- [Detaljchef till Marinstabens Sjösektion på Muskö](https://haszno.com/hu/allasok/kulso/608157) – Haninge · **74**
-- [Tekniker sökes till Markverkstad Väst, Göteborg](https://haszno.com/hu/allasok/kulso/608153) – Göteborg · **74**
-- [Stf. sektionschef till sektionen Kommunikation och Engagemang](https://haszno.com/hu/allasok/kulso/607941) – Stockholm · **74**
-- [Teknisk Officer – Inriktning hydroakustik](https://haszno.com/hu/allasok/kulso/607840) – Karlskrona · **74**
-- [IT Tekniker Flyg- och stridsledningssystem till F16, Bålsta](https://haszno.com/hu/allasok/kulso/607801) – Håbo · **74**
-- [Handläggare till Försvarsmaktens juridiska avdelning](https://haszno.com/hu/allasok/kulso/607741) – Stockholm · **74**
-- [Kompanifanjunkare till 1.Helikopterskvadron](https://haszno.com/hu/allasok/kulso/607723) – Luleå · **74**
-- [Plutonchef till 1.Helikopterskvadron](https://haszno.com/hu/allasok/kulso/607689) – Luleå · **74**
-- [Kvartermästare till 1.Helikopterskvadron](https://haszno.com/hu/allasok/kulso/607671) – Luleå · **74**
-- [IT Tekniker Flyg- och stridsledningssystem till F16, Hästveda](https://haszno.com/hu/allasok/kulso/607669) – Hässleholm · **74**
-- [IT Tekniker Flyg- och stridsledningssystem till F16, Luleå](https://haszno.com/hu/allasok/kulso/607577) – Luleå · **74**
-- [Teknisk systemledare Ledningssystem (C2)](https://haszno.com/hu/allasok/kulso/607486) – Haninge · **74**
-- [Biträdande IT-chef till F 16, Bålsta](https://haszno.com/hu/allasok/kulso/607412) – Håbo · **74**
-- [Stridsledare/Stridsbefäl till F 16, Bålsta](https://haszno.com/hu/allasok/kulso/607320) – Håbo · **74**
-- [Logistikofficer till F 16, Bålsta](https://haszno.com/hu/allasok/kulso/607226) – Håbo · **74**
-- [Teknisk chef Bataljon till F 16, Bålsta](https://haszno.com/hu/allasok/kulso/607107) – Håbo · **74**
-- [Handlägare Signalskydd till Sambandscentralen Nytomta](https://haszno.com/hu/allasok/kulso/607058) – Solna · **74**
-- [Sambandsansvarig till Sambandscentralen Nytomta](https://haszno.com/hu/allasok/kulso/607044) – Solna · **74**
-- [Bevakningssoldater till F 16, FM-anläggning Hästveda](https://haszno.com/hu/allasok/kulso/607036) – Hässleholm · **74**
-- [Teknisk systemledare Samband](https://haszno.com/hu/allasok/kulso/606520) – Haninge · **74**
-- [Sektionschef - telekrig och antidrönare](https://haszno.com/hu/allasok/kulso/606195) – Enköping · **74**
+- [Arméstaben söker tekniksystemledare för ledningsstödsystem](https://haszno.com/hu/allasok/kulso/608497) – Halmstad · **69**
+- [Underrättelse- och säkerhetsassistent sökes F16](https://haszno.com/hu/allasok/kulso/608483) – Uppsala · **69**
+- [Vapentekniker sökes till Markverkstad Väst, Göteborg](https://haszno.com/hu/allasok/kulso/608318) – Göteborg · **69**
+- [Detaljchef till Marinstabens Sjösektion på Muskö](https://haszno.com/hu/allasok/kulso/608157) – Haninge · **69**
+- [Tekniker sökes till Markverkstad Väst, Göteborg](https://haszno.com/hu/allasok/kulso/608153) – Göteborg · **69**
+- [Stf. sektionschef till sektionen Kommunikation och Engagemang](https://haszno.com/hu/allasok/kulso/607941) – Stockholm · **69**
+- [Teknisk Officer – Inriktning hydroakustik](https://haszno.com/hu/allasok/kulso/607840) – Karlskrona · **69**
+- [IT Tekniker Flyg- och stridsledningssystem till F16, Bålsta](https://haszno.com/hu/allasok/kulso/607801) – Håbo · **69**
+- [Handläggare till Försvarsmaktens juridiska avdelning](https://haszno.com/hu/allasok/kulso/607741) – Stockholm · **69**
+- [Kompanifanjunkare till 1.Helikopterskvadron](https://haszno.com/hu/allasok/kulso/607723) – Luleå · **69**
+- [Plutonchef till 1.Helikopterskvadron](https://haszno.com/hu/allasok/kulso/607689) – Luleå · **69**
+- [Kvartermästare till 1.Helikopterskvadron](https://haszno.com/hu/allasok/kulso/607671) – Luleå · **69**
+- [IT Tekniker Flyg- och stridsledningssystem till F16, Hästveda](https://haszno.com/hu/allasok/kulso/607669) – Hässleholm · **69**
+- [IT Tekniker Flyg- och stridsledningssystem till F16, Luleå](https://haszno.com/hu/allasok/kulso/607577) – Luleå · **69**
+- [Teknisk systemledare Ledningssystem (C2)](https://haszno.com/hu/allasok/kulso/607486) – Haninge · **69**
+- [Biträdande IT-chef till F 16, Bålsta](https://haszno.com/hu/allasok/kulso/607412) – Håbo · **69**
+- [Stridsledare/Stridsbefäl till F 16, Bålsta](https://haszno.com/hu/allasok/kulso/607320) – Håbo · **69**
+- [Logistikofficer till F 16, Bålsta](https://haszno.com/hu/allasok/kulso/607226) – Håbo · **69**
+- [Teknisk chef Bataljon till F 16, Bålsta](https://haszno.com/hu/allasok/kulso/607107) – Håbo · **69**
+- [Handlägare Signalskydd till Sambandscentralen Nytomta](https://haszno.com/hu/allasok/kulso/607058) – Solna · **69**
+- [Sambandsansvarig till Sambandscentralen Nytomta](https://haszno.com/hu/allasok/kulso/607044) – Solna · **69**
+- [Bevakningssoldater till F 16, FM-anläggning Hästveda](https://haszno.com/hu/allasok/kulso/607036) – Hässleholm · **69**
+- [Teknisk systemledare Samband](https://haszno.com/hu/allasok/kulso/606520) – Haninge · **69**
+- [Sektionschef - telekrig och antidrönare](https://haszno.com/hu/allasok/kulso/606195) – Enköping · **69**
 - [Sambandstroppchef till F 16 - 165.specialflygskvadron Uppsala](https://haszno.com/hu/allasok/kulso/596004) – Uppsala · **69**
 - [Underrättelsebefäl till F 16 – 165. Specialflygskvadron Uppsala](https://haszno.com/hu/allasok/kulso/596001) – Uppsala · **69**
 - [Logistikbefäl S4 till F 16 - 165.specialflygskvadron Uppsala](https://haszno.com/hu/allasok/kulso/595994) – Uppsala · **69**
@@ -6414,7 +6424,7 @@ Haszno Score: **80**/100
 
 ## Framtiden i Sverige AB (28)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Technical Writer for Synopsys in Lund](https://haszno.com/hu/allasok/kulso/639088) – Lund · **86**
 - [Demand Planner sökes till Husqvarna AB i Jonsered](https://haszno.com/hu/allasok/kulso/638960) – Partille · **82**
@@ -6430,7 +6440,7 @@ Haszno Score: **80**/100
 - [Teknisk skribent till nationellt bolag inom fordonsindustrin](https://haszno.com/hu/allasok/kulso/610477) – Södertälje · **82**
 - [Affärsdriven kalkylator inom bygg till Plåtslagaren G.H. Johansson](https://haszno.com/hu/allasok/kulso/610392) – Tyresö · **82**
 - [Backendutvecklare till NTM i Norrköping!](https://haszno.com/hu/allasok/kulso/610358) – Norrköping · **82**
-- [Produktionstekniker](https://haszno.com/hu/allasok/kulso/605870) – Trollhättan · **82**
+- [Produktionstekniker](https://haszno.com/hu/allasok/kulso/605870) – Trollhättan · **77**
 - [AV-tekniker till FORTÉ i Linköping!](https://haszno.com/hu/allasok/kulso/586979) – Linköping · **77**
 - [VA-Ingenjör till Dala Vatten och Avfall](https://haszno.com/hu/allasok/kulso/586978) – Falun · **77**
 - [PCB Layout Designer till spännande kund i Göteborg](https://haszno.com/hu/allasok/kulso/584285) – Göteborg · **77**
@@ -6447,25 +6457,25 @@ Haszno Score: **80**/100
 
 ## Fredriksons Verkstads Aktiebolag (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Underhållstekniker](https://haszno.com/hu/allasok/kulso/606611) – Vadstena · **69**
+- [Underhållstekniker](https://haszno.com/hu/allasok/kulso/606611) – Vadstena · **64**
 
 ## Frejas AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Maskinförare ogräsbekämpning med hetvatten](https://haszno.com/hu/allasok/kulso/608514) – Karlsborg · **77**
+- [Maskinförare ogräsbekämpning med hetvatten](https://haszno.com/hu/allasok/kulso/608514) – Karlsborg · **72**
 
 ## Fresenius Kabi AB (8)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Produktionstekniker till Fresenius Kabi](https://haszno.com/hu/allasok/kulso/639066) – Uppsala · **82**
 - [Laborant](https://haszno.com/hu/allasok/kulso/615641) – Upplands-Bro · **82**
 - [Laboratorieingenjör](https://haszno.com/hu/allasok/kulso/610529) – Uppsala · **82**
-- [Senior Production Planner](https://haszno.com/hu/allasok/kulso/608051) – Uppsala · **82**
-- [Valideringsingenjör](https://haszno.com/hu/allasok/kulso/608002) – Uppsala · **82**
+- [Senior Production Planner](https://haszno.com/hu/allasok/kulso/608051) – Uppsala · **77**
+- [Valideringsingenjör](https://haszno.com/hu/allasok/kulso/608002) – Uppsala · **77**
 - [Kvalitetsspecialist](https://haszno.com/hu/allasok/kulso/580025) – Uppsala · **77**
 - [Manager Controlling – Fresenius Kabi](https://haszno.com/hu/allasok/kulso/542490) – Uppsala · **75**
 - [Produktspecialist Pharma - Norrland](https://haszno.com/hu/allasok/kulso/541661) – Uppsala · **75**
@@ -6478,7 +6488,7 @@ Haszno Score: **70**/100
 
 ## Friday Väst AB (32)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Operativ Inköpare till Tekniskt Bolag!](https://haszno.com/hu/allasok/kulso/640430) – Göteborg · **82**
 - [Senior Full Stack Developer to an International Technology Company](https://haszno.com/hu/allasok/kulso/636279) – Göteborg · **86**
@@ -6488,15 +6498,15 @@ Haszno Score: **79**/100
 - [Labbtekniker till tekniskt bolag](https://haszno.com/hu/allasok/kulso/610681) – Finspång · **82**
 - [Supplier Quality Manager - Kvalitet och Leverantörsstyrning](https://haszno.com/hu/allasok/kulso/610547) – Stockholm · **82**
 - [Systemingenjör inom Integration och Verifiering till Mycronic](https://haszno.com/hu/allasok/kulso/610397) – Stockholm · **82**
-- [MMA-svetsare till Internationellt bolag!](https://haszno.com/hu/allasok/kulso/608326) – Göteborg · **82**
-- [Junior teknisk produktadministratör inom hårdvarusystem](https://haszno.com/hu/allasok/kulso/608252) – Stockholm · **82**
-- [Mekanikkonstruktör till Finspång!](https://haszno.com/hu/allasok/kulso/608107) – Finspång · **82**
-- [Vi söker kvalitetsingenjörer till industrin](https://haszno.com/hu/allasok/kulso/608031) – Karlskoga · **82**
-- [Teknisk Dokumentatör med kunskaper inom GIS!](https://haszno.com/hu/allasok/kulso/607385) – Göteborg · **82**
-- [Gruppchef inom Engineering till Teknikbolag](https://haszno.com/hu/allasok/kulso/607314) – Stockholm · **82**
-- [Consultant Manager](https://haszno.com/hu/allasok/kulso/607312) – Örebro · **82**
-- [DevOps Engineer till högteknologisk utvecklingsmiljö](https://haszno.com/hu/allasok/kulso/606738) – Stockholm · **82**
-- [Junior systemtestare till resande tjänst](https://haszno.com/hu/allasok/kulso/606065) – Jönköping · **82**
+- [MMA-svetsare till Internationellt bolag!](https://haszno.com/hu/allasok/kulso/608326) – Göteborg · **77**
+- [Junior teknisk produktadministratör inom hårdvarusystem](https://haszno.com/hu/allasok/kulso/608252) – Stockholm · **77**
+- [Mekanikkonstruktör till Finspång!](https://haszno.com/hu/allasok/kulso/608107) – Finspång · **77**
+- [Vi söker kvalitetsingenjörer till industrin](https://haszno.com/hu/allasok/kulso/608031) – Karlskoga · **77**
+- [Teknisk Dokumentatör med kunskaper inom GIS!](https://haszno.com/hu/allasok/kulso/607385) – Göteborg · **77**
+- [Gruppchef inom Engineering till Teknikbolag](https://haszno.com/hu/allasok/kulso/607314) – Stockholm · **77**
+- [Consultant Manager](https://haszno.com/hu/allasok/kulso/607312) – Örebro · **77**
+- [DevOps Engineer till högteknologisk utvecklingsmiljö](https://haszno.com/hu/allasok/kulso/606738) – Stockholm · **77**
+- [Junior systemtestare till resande tjänst](https://haszno.com/hu/allasok/kulso/606065) – Jönköping · **77**
 - [Data Engineer till innovativt företag i centrala Göteborg](https://haszno.com/hu/allasok/kulso/595988) – Göteborg · **77**
 - [Teknisk projektledare till försvarsindustrin i Karlskoga](https://haszno.com/hu/allasok/kulso/586915) – Örebro · **77**
 - [Ingenjörer inom Mekanik, System och Produktutveckling](https://haszno.com/hu/allasok/kulso/586636) – Linköping · **77**
@@ -6521,9 +6531,9 @@ Haszno Score: **70**/100
 
 ## Friskolan Stellatus Ekonomisk förening (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Resurs till skola och fritidshem sökes 65 %](https://haszno.com/hu/allasok/kulso/607475) – Karlstad · **75**
+- [Resurs till skola och fritidshem sökes 65 %](https://haszno.com/hu/allasok/kulso/607475) – Karlstad · **70**
 
 ## Fröets Förskola Varberg Ekonomisk förening (1)
 
@@ -6540,19 +6550,19 @@ Haszno Score: **78**/100
 
 ## Frösunda Personlig Assistans AB (7)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Personlig assistent till 17-årig tjej i Stockholm](https://haszno.com/hu/allasok/kulso/638878) – Stockholm · **82**
 - [Jobba som personlig assistent hos vår kvinnliga kund i Storebro](https://haszno.com/hu/allasok/kulso/610502) – Linköping · **82**
-- [Personliga assistenter sökes till 8-årig flicka utanför Hyltebruk](https://haszno.com/hu/allasok/kulso/607489) – Halmstad · **82**
-- [Personlig assistent sökes till ett barn; Hylte](https://haszno.com/hu/allasok/kulso/607303) – Hylte · **82**
+- [Personliga assistenter sökes till 8-årig flicka utanför Hyltebruk](https://haszno.com/hu/allasok/kulso/607489) – Halmstad · **77**
+- [Personlig assistent sökes till ett barn; Hylte](https://haszno.com/hu/allasok/kulso/607303) – Hylte · **77**
 - [Personlig assistent till en yngre man i Halmstad](https://haszno.com/hu/allasok/kulso/586463) – Halmstad · **77**
 - [Senior HR Business Partner – Frösunda](https://haszno.com/hu/allasok/kulso/586415) – Göteborg · **77**
 - [Jobba som personlig assistent hos tonårstjej i västra Göteborg](https://haszno.com/hu/allasok/kulso/577814) – Göteborg · **77**
 
 ## FSK Group AB (12)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [BUSINESS LINE MANAGER BARRIERS EMEA NORTH - TROAX GROUP AB](https://haszno.com/hu/allasok/kulso/636270) – Jönköping · **82**
 - [SALES OPERATIONS MANAGER - AXELENT](https://haszno.com/hu/allasok/kulso/634713) – Gnosjö · **82**
@@ -6560,8 +6570,8 @@ Haszno Score: **81**/100
 - [PRODUKTIONSTEKNISK CHEF - LÖFAB](https://haszno.com/hu/allasok/kulso/615928) – Värnamo · **84**
 - [DIGITAL MARKNADSFÖRARE - FSK](https://haszno.com/hu/allasok/kulso/615529) – Värnamo · **82**
 - [KVALITETSTEKNIKER - LÖFAB](https://haszno.com/hu/allasok/kulso/615330) – Värnamo · **84**
-- [KONSTRUKTÖR - ROBUR SAFE AB - SLÖINGE](https://haszno.com/hu/allasok/kulso/608251) – Falkenberg · **82**
-- [KVALITETS- OCH MILJÖCHEF/QUALITY &amp; ENVIRONMENTAL MANAGER - SEALECO](https://haszno.com/hu/allasok/kulso/606859) – Värnamo · **82**
+- [KONSTRUKTÖR - ROBUR SAFE AB - SLÖINGE](https://haszno.com/hu/allasok/kulso/608251) – Falkenberg · **77**
+- [KVALITETS- OCH MILJÖCHEF/QUALITY &amp; ENVIRONMENTAL MANAGER - SEALECO](https://haszno.com/hu/allasok/kulso/606859) – Värnamo · **77**
 - [Chief Technical Officer - GARO](https://haszno.com/hu/allasok/kulso/580386) – Gnosjö · **77**
 - [CNC-tekniker/Reparatör - GUNNARS TRÅD](https://haszno.com/hu/allasok/kulso/575634) – Gnosjö · **77**
 - [Supplier Quality Assurance - LÖFAB](https://haszno.com/hu/allasok/kulso/542635) – Värnamo · **77**
@@ -6569,9 +6579,9 @@ Haszno Score: **81**/100
 
 ## Furuboda Assistans AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Vi söker en personlig assistent som vill göra skillnad – timvikarie i Ystad](https://haszno.com/hu/allasok/kulso/606279) – Ystad · **80**
+- [Vi söker en personlig assistent som vill göra skillnad – timvikarie i Ystad](https://haszno.com/hu/allasok/kulso/606279) – Ystad · **75**
 - [Vi söker timvikarier som personlig assistent i Kristianstad med omnejd](https://haszno.com/hu/allasok/kulso/586617) – Kristianstad · **75**
 
 ## Futuraskolan AB (2)
@@ -6614,9 +6624,9 @@ Haszno Score: **80**/100
 
 ## Fyrbodals Kommunalförbund (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Projektledare med fokus på våldsprevention, 100 %](https://haszno.com/hu/allasok/kulso/606352) – Uddevalla · **69**
+- [Projektledare med fokus på våldsprevention, 100 %](https://haszno.com/hu/allasok/kulso/606352) – Uddevalla · **64**
 
 ## G &amp; J Renovering AB (1)
 
@@ -6635,9 +6645,9 @@ Haszno Score: **67**/100
 
 ## Gagnefs Pastorat (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Säsongsanställd kyrkogårdsarbetare – Gagnefs pastorat](https://haszno.com/hu/allasok/kulso/606127) – Gagnef · **69**
+- [Säsongsanställd kyrkogårdsarbetare – Gagnefs pastorat](https://haszno.com/hu/allasok/kulso/606127) – Gagnef · **64**
 
 ## Galiano Invest AB (1)
 
@@ -6647,10 +6657,10 @@ Haszno Score: **75**/100
 
 ## Gällivare kommun (12)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Verksamhetschef centrala elevhälsan till Barn- och utbildningsförvaltningen](https://haszno.com/hu/allasok/kulso/607443) – Gällivare · **74**
-- [Byggnadsinspektör till Miljö- bygg- &amp; Räddningsförvaltningen](https://haszno.com/hu/allasok/kulso/607056) – Gällivare · **74**
+- [Verksamhetschef centrala elevhälsan till Barn- och utbildningsförvaltningen](https://haszno.com/hu/allasok/kulso/607443) – Gällivare · **69**
+- [Byggnadsinspektör till Miljö- bygg- &amp; Räddningsförvaltningen](https://haszno.com/hu/allasok/kulso/607056) – Gällivare · **69**
 - [Bitr enhetschef till hälso- &amp; sjukvårds organisationens sjuksköterskor](https://haszno.com/hu/allasok/kulso/587009) – Gällivare · **69**
 - [Lärare i engelska åk 7-9 Sjöparksskolan](https://haszno.com/hu/allasok/kulso/583679) – Gällivare · **69**
 - [Besöksvärd/Driftledare](https://haszno.com/hu/allasok/kulso/580254) – Gällivare · **69**
@@ -6664,9 +6674,9 @@ Haszno Score: **69**/100
 
 ## Garageportexperten Sverige AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Montör/servicetekniker industri och villaportar Stockholm nord](https://haszno.com/hu/allasok/kulso/608042) – Stockholm · **77**
+- [Montör/servicetekniker industri och villaportar Stockholm nord](https://haszno.com/hu/allasok/kulso/608042) – Stockholm · **72**
 
 ## Garda Alarm AB (4)
 
@@ -6778,10 +6788,12 @@ Haszno Score: **78**/100
 - [HR-generalist till Stiftelsen Hallands länsmuseer](https://haszno.com/hu/allasok/kulso/615887) – Halmstad · **80**
 - [Teknisk Säljare till Victorsson Poultry](https://haszno.com/hu/allasok/kulso/580485) – Kungsbacka · **75**
 
-## Getdet AB (26)
+## Getdet AB (27)
 
 Haszno Score: **75**/100
 
+- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695479) – Örebro · **78** · 🆕
+- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695475) – Malmö · **78** · 🆕
 - [Tjäna 35 000 SEK/M](https://haszno.com/hu/allasok/kulso/676383) – Stockholm · **78** · 🆕
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/676381) – Stockholm · **78** · 🆕
 - [Tjäna 30 000 SEK/M](https://haszno.com/hu/allasok/kulso/673051) – Malmö · **78**
@@ -6798,7 +6810,6 @@ Haszno Score: **75**/100
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/541266) – Malmö · **71**
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/541237) – Malmö · **71**
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/541225) – Stockholm · **71**
-- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/541160) – Örebro · **71**
 - [Tjäna 50 000 SEK/M](https://haszno.com/hu/allasok/kulso/541159) – Uppsala · **71**
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/541148) – Malmö · **71**
 - [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/541121) – Stockholm · **71**
@@ -6831,35 +6842,35 @@ Haszno Score: **78**/100
 
 ## Gislaveds kommun (8)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Projektledare Mer tillgänglighet](https://haszno.com/hu/allasok/kulso/633128) – Gislaved · **74**
 - [Enhetschef hälso- och sjukvård](https://haszno.com/hu/allasok/kulso/633121) – Gislaved · **74**
 - [Socialsekreterare till familjehemsvården, barnsekreterare](https://haszno.com/hu/allasok/kulso/632898) – Gislaved · **74**
-- [Rektor till Åsenskolan](https://haszno.com/hu/allasok/kulso/607342) – Gislaved · **74**
-- [Grundskollärare F-3, Bureskolan, Burseryd](https://haszno.com/hu/allasok/kulso/607029) – Gislaved · **74**
+- [Rektor till Åsenskolan](https://haszno.com/hu/allasok/kulso/607342) – Gislaved · **69**
+- [Grundskollärare F-3, Bureskolan, Burseryd](https://haszno.com/hu/allasok/kulso/607029) – Gislaved · **69**
 - [Specialpedagog till Gullviveskolan 4-6](https://haszno.com/hu/allasok/kulso/583884) – Gislaved · **69**
 - [Fastighet och säkerhetsingenjör VA](https://haszno.com/hu/allasok/kulso/574396) – Gislaved · **69**
 - [Fysioterapeut till kommunal hälso- och sjukvård](https://haszno.com/hu/allasok/kulso/541164) – Gislaved · **67**
 
 ## GK Sverige AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Ledande montör VS till Uppsala](https://haszno.com/hu/allasok/kulso/608246) – Uppsala · **77**
+- [Ledande montör VS till Uppsala](https://haszno.com/hu/allasok/kulso/608246) – Uppsala · **72**
 
 ## Glada Hudikhem AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Besiktningstekniker till Hudiksvall](https://haszno.com/hu/allasok/kulso/608210) – Hudiksvall · **77**
+- [Besiktningstekniker till Hudiksvall](https://haszno.com/hu/allasok/kulso/608210) – Hudiksvall · **72**
 
 ## Gladö Ridsällskap (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Gladö ridskola söker en rutinerad Ridlärare](https://haszno.com/hu/allasok/kulso/607656) – Huddinge · **72**
-- [Gladö ridskola söker en administratör på deltid](https://haszno.com/hu/allasok/kulso/607587) – Huddinge · **72**
+- [Gladö ridskola söker en rutinerad Ridlärare](https://haszno.com/hu/allasok/kulso/607656) – Huddinge · **67**
+- [Gladö ridskola söker en administratör på deltid](https://haszno.com/hu/allasok/kulso/607587) – Huddinge · **67**
 
 ## Glansig Bilvård Solna AB (1)
 
@@ -6869,9 +6880,9 @@ Haszno Score: **68**/100
 
 ## Glava Energy Center Ekonomisk förening (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior projektledare till innovationssatsning inom energi](https://haszno.com/hu/allasok/kulso/606349) – Arvika · **69**
+- [Senior projektledare till innovationssatsning inom energi](https://haszno.com/hu/allasok/kulso/606349) – Arvika · **64**
 
 ## Globalization Partners HR Sweden AB (1)
 
@@ -6893,12 +6904,12 @@ Haszno Score: **64**/100
 
 ## Gnosjö Personaluthyrning AB (4)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Operatör manuell press; Hillerstorp](https://haszno.com/hu/allasok/kulso/606605) – Gnosjö · **76**
-- [Operatör träindustri dagtid](https://haszno.com/hu/allasok/kulso/606413) – Gnosjö · **78**
-- [Produktionsmedarbetare; Gnosjö](https://haszno.com/hu/allasok/kulso/606359) – Gnosjö · **78**
-- [Operatör ytbehandling](https://haszno.com/hu/allasok/kulso/606354) – Gnosjö · **76**
+- [Operatör manuell press; Hillerstorp](https://haszno.com/hu/allasok/kulso/606605) – Gnosjö · **71**
+- [Operatör träindustri dagtid](https://haszno.com/hu/allasok/kulso/606413) – Gnosjö · **73**
+- [Produktionsmedarbetare; Gnosjö](https://haszno.com/hu/allasok/kulso/606359) – Gnosjö · **73**
+- [Operatör ytbehandling](https://haszno.com/hu/allasok/kulso/606354) – Gnosjö · **71**
 
 ## GO W Stockholm Aktiebolag (1)
 
@@ -6921,10 +6932,10 @@ Haszno Score: **77**/100
 
 ## God Assistans i Mitt AB (7)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Personliga assistenter sökes till ung kille i Kista 25%](https://haszno.com/hu/allasok/kulso/638944) – Stockholm · **82**
-- [Deltidstjänst som personlig assistent norr om Åkersberga/Vallentuna](https://haszno.com/hu/allasok/kulso/608286) – Vallentuna · **82**
+- [Deltidstjänst som personlig assistent norr om Åkersberga/Vallentuna](https://haszno.com/hu/allasok/kulso/608286) – Vallentuna · **77**
 - [Personlig assistent till 21 årig tjej i Solna/Sundbyberg på deltid](https://haszno.com/hu/allasok/kulso/577811) – Solna · **77**
 - [Vi söker en kvinnlig assistent på ca 70% till ung tjej i Solna/Sundbyberg](https://haszno.com/hu/allasok/kulso/575632) – Solna · **77**
 - [Personlig Assistent sökes till man i centrala Nyköping](https://haszno.com/hu/allasok/kulso/541407) – Nyköping · **75**
@@ -6955,9 +6966,9 @@ Haszno Score: **70**/100
 
 ## God Omsorg och Ledsagning i Storstockholm AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [God Omsorg söker en ledsagare till 18-åring på Lidingö](https://haszno.com/hu/allasok/kulso/607860) – Lidingö · **77**
+- [God Omsorg söker en ledsagare till 18-åring på Lidingö](https://haszno.com/hu/allasok/kulso/607860) – Lidingö · **72**
 
 ## Golden Goal Export &amp; Import AB (1)
 
@@ -6979,16 +6990,16 @@ Haszno Score: **70**/100
 
 ## Golv &amp; Färghuset i Piteå AB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Butikssäljare/Säljare Flügger Färg](https://haszno.com/hu/allasok/kulso/608557) – Piteå · **75**
+- [Butikssäljare/Säljare Flügger Färg](https://haszno.com/hu/allasok/kulso/608557) – Piteå · **70**
 
 ## gop Sverige AB (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Produktionsmedarbetare till gop i Kungsbacka](https://haszno.com/hu/allasok/kulso/608390) – Kungsbacka · **80**
-- [Lagermedarbetare till gop i Kungsbacka](https://haszno.com/hu/allasok/kulso/608378) – Kungsbacka · **80**
+- [Produktionsmedarbetare till gop i Kungsbacka](https://haszno.com/hu/allasok/kulso/608390) – Kungsbacka · **75**
+- [Lagermedarbetare till gop i Kungsbacka](https://haszno.com/hu/allasok/kulso/608378) – Kungsbacka · **75**
 
 ## Got City Center Hotels AB (2)
 
@@ -7003,17 +7014,3 @@ Haszno Score: **74**/100
 
 - [Ölandsbladet sommarvikarier](https://haszno.com/hu/allasok/kulso/580283) – Mörbylånga · **75**
 - [Smålandsposten söker reporter](https://haszno.com/hu/allasok/kulso/542165) – Växjö · **73**
-
-## Gotlands Hemtjänster AB (3)
-
-Haszno Score: **75**/100
-
-- [Undersköterskor till Visby](https://haszno.com/hu/allasok/kulso/575595) – Gotland · **75**
-- [Undersköterskor till Hemse](https://haszno.com/hu/allasok/kulso/575589) – Gotland · **75**
-- [Undersköterskor till Klintehamn](https://haszno.com/hu/allasok/kulso/575586) – Gotland · **75**
-
-## Gotlandsglass AB (1)
-
-Haszno Score: **72**/100
-
-- [Produktionsmedarbetare Gute Glass](https://haszno.com/hu/allasok/kulso/541031) – Gotland · **72**

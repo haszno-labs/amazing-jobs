@@ -45,9 +45,9 @@ Haszno Score: **80**/100
 
 ## Duolingo (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Creator &amp; Social Marketing Manager](https://haszno.com/hu/allasok/kulso/525145) – South Korea · remote · **73**
+- [Creator &amp; Social Marketing Manager](https://haszno.com/hu/allasok/kulso/525145) – South Korea · remote · **71**
 
 ## GitLab (4)
 

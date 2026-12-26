@@ -5676,9 +5676,9 @@ Haszno Score: **75**/100
 
 ## Digital Solutions, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [DevOps Engineer (medior) - CI/CD, monitoring, security a podpora vývoje](https://haszno.com/hu/allasok/kulso/545237) – Pardubice · **68**
+- [DevOps Engineer (medior) - CI/CD, monitoring, security a podpora vývoje](https://haszno.com/hu/allasok/kulso/545237) – Pardubice · **63**
 
 ## Digitoo (2)
 
@@ -9867,7 +9867,7 @@ Haszno Score: **65**/100
 
 ## HOFMANN WIZARD s.r.o. (237)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Manipulant/ka na VZV, až 40 000 Kč, bez nočních a víkendů](https://haszno.com/hu/allasok/kulso/694351) – Rajhrad, Brno - venkov · **84** · 🆕
 - [Přípravář lepení dveří - svoz z centra Brna, vhodné i bez praxe](https://haszno.com/hu/allasok/kulso/694350) – Brno · **84** · 🆕
@@ -9908,14 +9908,14 @@ Haszno Score: **79**/100
 - [Projektant potrubních systémů (M/Ž)](https://haszno.com/hu/allasok/kulso/547095) – Hradec Králové, Královéhradecký kraj · **70**
 - [Skladník - Řidič VZV (M/Ž)](https://haszno.com/hu/allasok/kulso/547094) – Mladá Boleslav · **68**
 - [Obchodní manažer / Manažer klíčových zákazníků (m/ž)](https://haszno.com/hu/allasok/kulso/547093) – Česká Lípa · **70**
-- [Montážní dělník/dělnice](https://haszno.com/hu/allasok/kulso/547092) – Vysoké Mýto · **73**
-- [Strojírenský dělník](https://haszno.com/hu/allasok/kulso/547090) – Olomoucký kraj · **75**
-- [Autoelektrikář/ka mzda od 220 Kč/ hod](https://haszno.com/hu/allasok/kulso/547089) – Vysoké Mýto · **73**
-- [Kontrolor/ka kvality \| až 43 000 Kč mzda \| až 28 volných dní](https://haszno.com/hu/allasok/kulso/547088) – Novosedly, Břeclav - Novosedly · **75**
-- [Seřizovač/ka montážní linky \| i bez praxe \| kratší pracovní doba](https://haszno.com/hu/allasok/kulso/547087) – Chotěboř, Okres Havlíčkův Brod · **75**
-- [Seřizovač/ka konvenčních strojů \| 50 000 Kč náb. příspěvek \| 2 směny](https://haszno.com/hu/allasok/kulso/547086) – Chotěboř, Okres Havlíčkův Brod · **75**
-- [Obchodní zástupce pro Německo \| Služební vůz i soukromě \| 60-80 000 Kč](https://haszno.com/hu/allasok/kulso/547085) – Ústí nad Labem · **75**
-- [Svářeč CO₂ 40.000 Kč/měs.](https://haszno.com/hu/allasok/kulso/547084) – Vysoké Mýto · **73**
+- [Montážní dělník/dělnice](https://haszno.com/hu/allasok/kulso/547092) – Vysoké Mýto · **68**
+- [Strojírenský dělník](https://haszno.com/hu/allasok/kulso/547090) – Olomoucký kraj · **70**
+- [Autoelektrikář/ka mzda od 220 Kč/ hod](https://haszno.com/hu/allasok/kulso/547089) – Vysoké Mýto · **68**
+- [Kontrolor/ka kvality \| až 43 000 Kč mzda \| až 28 volných dní](https://haszno.com/hu/allasok/kulso/547088) – Novosedly, Břeclav - Novosedly · **70**
+- [Seřizovač/ka montážní linky \| i bez praxe \| kratší pracovní doba](https://haszno.com/hu/allasok/kulso/547087) – Chotěboř, Okres Havlíčkův Brod · **70**
+- [Seřizovač/ka konvenčních strojů \| 50 000 Kč náb. příspěvek \| 2 směny](https://haszno.com/hu/allasok/kulso/547086) – Chotěboř, Okres Havlíčkův Brod · **70**
+- [Obchodní zástupce pro Německo \| Služební vůz i soukromě \| 60-80 000 Kč](https://haszno.com/hu/allasok/kulso/547085) – Ústí nad Labem · **70**
+- [Svářeč CO₂ 40.000 Kč/měs.](https://haszno.com/hu/allasok/kulso/547084) – Vysoké Mýto · **68**
 - [Strojní zámečník](https://haszno.com/hu/allasok/kulso/546907) – Kolín, Okres Kolín · **75**
 - [Mistr výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/546906) – Louny, Okres Louny · **73**
 - [Projektant/ka pozemních staveb pro oceněnou projekční kancelář](https://haszno.com/hu/allasok/kulso/546903) – Brno · **75**
@@ -9934,7 +9934,7 @@ Haszno Score: **79**/100
 - [Obchodník/ice ve stavebnictví na HPP, náb. příspěvek 100 000 Kč](https://haszno.com/hu/allasok/kulso/546890) – Brno · **77**
 - [Obchodník/ice ve stavebnictví na HPP, náb. příspěvek 100 000 Kč](https://haszno.com/hu/allasok/kulso/546889) – Jihlava, Okres Jihlava · **77**
 - [️ Strojní zámečník/ice \| 2 směny \| 13. mzda \| možnost ubytování](https://haszno.com/hu/allasok/kulso/546888) – Jihlava · **73**
-- [Mechanik/čka opto-elektronických přístrojů \| náb. příspěvek 50 000 Kč](https://haszno.com/hu/allasok/kulso/546887) – Přerov · **75**
+- [Mechanik/čka opto-elektronických přístrojů \| náb. příspěvek 50 000 Kč](https://haszno.com/hu/allasok/kulso/546887) – Přerov · **70**
 - [Seřizovač/ka \| mzda 43 800 - 52 500 Kč \| náb. příspěvek 60 000 Kč](https://haszno.com/hu/allasok/kulso/546886) – Jihlava, Okres Jihlava · **75**
 - [Elektromechanik ve výrobě vzduchotechniky](https://haszno.com/hu/allasok/kulso/546885) – Hostomice, Okres Příbram · **75**
 - [Vedoucí personálního oddělení](https://haszno.com/hu/allasok/kulso/546884) – Plzeňský kraj · **75**
@@ -10008,7 +10008,7 @@ Haszno Score: **79**/100
 - [Vedoucí výroby (ž/m)](https://haszno.com/hu/allasok/kulso/546340) – Cheb · **77**
 - [Produktový technolog / Produktová technoložka](https://haszno.com/hu/allasok/kulso/546339) – Liberecký kraj · **79**
 - [Operátor/ka CNC ️\| náb. příspěvek 50 000 Kč \| mzda až 48 400 Kč](https://haszno.com/hu/allasok/kulso/546338) – Jihlava, Okres Jihlava · **77**
-- [Operátor/ka výroby Brno Slatina](https://haszno.com/hu/allasok/kulso/546337) – Brno · **77**
+- [Operátor/ka výroby Brno Slatina](https://haszno.com/hu/allasok/kulso/546337) – Brno · **72**
 - [Stavbyvedoucí mostních staveb – Plzeň](https://haszno.com/hu/allasok/kulso/546336) – Plzeňský kraj · **81**
 - [Hledáme operátory výroby na Žateckou pr. zónu.](https://haszno.com/hu/allasok/kulso/546335) – Chomutov · **75**
 - [Оператор логістики зарплата від 33 000 Kč](https://haszno.com/hu/allasok/kulso/546334) – Rakovník · **81**

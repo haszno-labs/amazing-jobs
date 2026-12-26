@@ -1,14 +1,14 @@
 # Érd · Hungary – Magyarország
 
-15 open jobs · 11 companies · Haszno Score 78/100
+15 open jobs · 11 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Avl (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [IT Helpdesk specialist](https://haszno.com/hu/allasok/kulso/532435) – Érd · **65**
+- [IT Helpdesk specialist](https://haszno.com/hu/allasok/kulso/532435) – Érd · **63**
 
 ## Bps Tanulok Egyesulete (1)
 

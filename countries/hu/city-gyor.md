@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-67 open jobs · 49 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+68 open jobs · 49 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -84,11 +84,12 @@ Haszno Score: **70**/100
 
 - [Digital/SEO/SEA &amp; AI Specialist - EU](https://haszno.com/hu/allasok/kulso/341116) – Győr · **70**
 
-## Deutsche Bahn (1)
+## Deutsche Bahn (2)
 
 Haszno Score: **77**/100
 
-- [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **77**
+- [Pályázói adatbázis](https://haszno.com/hu/allasok/kulso/696501) – Győr · **74**
+- [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **80**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
@@ -303,9 +304,9 @@ Haszno Score: **81**/100
 
 ## Teya (2)
 
-Haszno Score: **91**/100
+Haszno Score: **89**/100
 
-- [Területi Értékesítő - Tatabánya](https://haszno.com/hu/allasok/kulso/183932) – Győr · **93**
+- [Területi Értékesítő - Tatabánya](https://haszno.com/hu/allasok/kulso/183932) – Győr · **89**
 - [Területi Értékesítő - Győr](https://haszno.com/hu/allasok/kulso/44070) – Győr · **89**
 
 ## Teya Hungary Zrt. (1)

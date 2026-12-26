@@ -1,15 +1,14 @@
 # Kecskemét · Hungary – Magyarország
 
-57 open jobs · 37 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+57 open jobs · 37 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Gyorséttermi munkatárs - Kecskemét Malom - Diákmunka](https://haszno.com/hu/allasok/kulso/687515) – Mads Marton Aron Iskolaszövetkezet – Kecskemét · **85** · 🆕
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Freudenberg Sealing Technologies Kft. – Kecskemét · **86** · 🆕
-- [Raktáros](https://haszno.com/hu/allasok/kulso/687653) – Cabtec Kft. – Kecskemét · **85** · 🆕
 
 ## ABB (1)
 
@@ -40,7 +39,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/687653) – Kecskemét · **85** · 🆕
+- [Raktáros](https://haszno.com/hu/allasok/kulso/687653) – Kecskemét · **85**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/669382) – Kecskemét · **85**
 - [Operatív beszerző](https://haszno.com/hu/allasok/kulso/571948) – Kecskemét · **80**
 - [Kábelfeldolgozó](https://haszno.com/hu/allasok/kulso/499376) – Kecskemét · **83**

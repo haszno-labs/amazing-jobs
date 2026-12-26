@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-249 open jobs · 114 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+249 open jobs · 113 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Programador/a Senior Java (Sevilla)](https://haszno.com/hu/allasok/kulso/689765) – Sopra Steria – Spain · **77** · 🆕
 - [Programador Cobol con francés](https://haszno.com/hu/allasok/kulso/689778) – Sopra Steria – Spain · **77** · 🆕
@@ -19,6 +19,7 @@
 - [PRUEBA ESTHER](https://haszno.com/hu/allasok/kulso/689840) – Sopra Steria – Spain · **67** · 🆕
 - [Soporte Técnico con francés](https://haszno.com/hu/allasok/kulso/689842) – Sopra Steria – Spain · **77** · 🆕
 - [Programador](https://haszno.com/hu/allasok/kulso/689849) – Sopra Steria – Spain · **77** · 🆕
+- [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/696095) – Welo Global – Spain · remote · **81** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – TomTom – Madrid, Community of Madrid, Spain · **75** · 🆕
 - [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Utopia Co-Living – Spain · **78** · 🆕
 - [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Dexcom – Spain · **77** · 🆕
@@ -141,9 +142,9 @@ Haszno Score: **76**/100
 
 ## CloudPay (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/521286) – Spain · **72**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/521286) – Spain · **70**
 
 ## Club GLOBALS (1)
 
@@ -171,9 +172,9 @@ Haszno Score: **70**/100
 
 ## Cremanski &amp; Company (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior GTM Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/521244) – Spain · **65**
+- [Senior GTM Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/521244) – Spain · **63**
 
 ## Cross River (1)
 
@@ -258,12 +259,6 @@ Haszno Score: **69**/100
 - [Consultor/a SAP S/4HANA EAM \| PM. Remoto](https://haszno.com/hu/allasok/kulso/489248) – Spain · **68**
 - [Analista Programador/a Java. Remoto](https://haszno.com/hu/allasok/kulso/473149) – Spain · **68**
 - [Analista Funcional de Aplicaciones - Remoto](https://haszno.com/hu/allasok/kulso/473089) – Spain · **68**
-
-## ExtraHop (1)
-
-Haszno Score: **70**/100
-
-- [Customer Success Manager I \| Spain](https://haszno.com/hu/allasok/kulso/410089) – Spain · remote · **70**
 
 ## Falcon Funded (1)
 
@@ -818,15 +813,16 @@ Haszno Score: **70**/100
 
 ## Wellhub (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/524892) – Spain · remote · **76**
+- [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/524892) – Spain · remote · **74**
 - [Legal Counsel (German-Speaking)](https://haszno.com/hu/allasok/kulso/459846) – Spain · remote · **75**
 
-## Welo Global (7)
+## Welo Global (8)
 
 Haszno Score: **78**/100
 
+- [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/696095) – Spain · remote · **81** · 🆕
 - [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/602783) – Spain · **75**
 - [Alpheratz Project - Catalan (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572730) – Spain · remote · **81**
 - [Alpheratz Project - Galician (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572729) – Spain · remote · **81**

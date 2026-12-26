@@ -124,9 +124,9 @@ Haszno Score: **70**/100
 
 ## Check Point Software (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Diamond Support Engineer](https://haszno.com/hu/allasok/kulso/521273) – Philippines · **72**
+- [Diamond Support Engineer](https://haszno.com/hu/allasok/kulso/521273) – Philippines · **70**
 
 ## Circle of Greatness (1)
 
@@ -253,12 +253,12 @@ Haszno Score: **73**/100
 
 ## Foundry for Good (7)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Marketing Services Sales Specialist](https://haszno.com/hu/allasok/kulso/525146) – Philippines · remote · **77**
-- [Experienced Social and Community Engagement Manager](https://haszno.com/hu/allasok/kulso/525138) – Philippines · remote · **73**
-- [Marketing Copywriter](https://haszno.com/hu/allasok/kulso/525136) – Philippines · remote · **77**
-- [Conversion Rate Optimization Specialist](https://haszno.com/hu/allasok/kulso/525134) – Philippines · remote · **77**
+- [Marketing Services Sales Specialist](https://haszno.com/hu/allasok/kulso/525146) – Philippines · remote · **75**
+- [Experienced Social and Community Engagement Manager](https://haszno.com/hu/allasok/kulso/525138) – Philippines · remote · **71**
+- [Marketing Copywriter](https://haszno.com/hu/allasok/kulso/525136) – Philippines · remote · **75**
+- [Conversion Rate Optimization Specialist](https://haszno.com/hu/allasok/kulso/525134) – Philippines · remote · **75**
 - [Client Success Specialist](https://haszno.com/hu/allasok/kulso/491944) – Philippines · remote · **73**
 - [Marketing Specialist](https://haszno.com/hu/allasok/kulso/491942) – Philippines · remote · **75**
 - [Website Developer and Designer](https://haszno.com/hu/allasok/kulso/491941) – Philippines · remote · **75**

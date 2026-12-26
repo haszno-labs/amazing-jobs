@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-297 open jobs · 206 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+298 open jobs · 207 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Howmet Aerospace – Székesfehérvár · **71** · 🆕
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687525) – Varosi Ingatlaniroda Kft. – Budapest · **78** · 🆕
@@ -13,7 +13,6 @@
 - [Vízszerelő](https://haszno.com/hu/allasok/kulso/687562) – Allampusztai Mezogazdasagi és Kereskedelmi Kft. – Hungary · **70** · 🆕
 - [Gépészmérnök](https://haszno.com/hu/allasok/kulso/687627) – Rozmaring Szalo Hutes és Klimatechnikai Kft. – Hungary · **70** · 🆕
 - [AWI hegesztőt keresünk](https://haszno.com/hu/allasok/kulso/687646) – Faddikorr Tartalygyarto Femfelszoro és Gepgyarto Javito Kft. – Kunfeherto · **78** · 🆕
-- [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – MOL Group – Budapest · **82** · 🆕
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/678589) – Reif Kft. – Hungary · **70** · 🆕
 - [Épületkarbantartási koordinátor (Azonnali kezdéssel)](https://haszno.com/hu/allasok/kulso/687531) – Prohuman Zrt. – Kornye · **88** · 🆕
 
@@ -808,7 +807,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **82**/100
 
-- [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – Budapest · **82** · 🆕
+- [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – Budapest · **82**
 - [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – Százhalombatta · **82**
 - [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **82**
 
@@ -1051,6 +1050,12 @@ Haszno Score: **77**/100
 Haszno Score: **81**/100
 
 - [Autószerelő - Biatorbágy](https://haszno.com/hu/allasok/kulso/434381) – Biatorbágy · **81**
+
+## Schaeffler (1)
+
+Haszno Score: **80**/100
+
+- [Villamos karbantartó - Karbantartás területen](https://haszno.com/hu/allasok/kulso/696504) – Debrecen · **80**
 
 ## Schaeffler Debrecen Kft. (1)
 

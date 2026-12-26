@@ -61,9 +61,9 @@ Haszno Score: **73**/100
 
 ## AGEL a.s. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Lékař/lékařka L2/L3 na dětské oddělení](https://haszno.com/hu/allasok/kulso/574789) – U Nemocnice 980, Valašské Meziříčí 1 · **73**
+- [Lékař/lékařka L2/L3 na dětské oddělení](https://haszno.com/hu/allasok/kulso/574789) – U Nemocnice 980, Valašské Meziříčí 1 · **68**
 
 ## Albamedica Sp. z o.o. (1)
 
@@ -367,10 +367,10 @@ Haszno Score: **74**/100
 
 ## Description Ciklum (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **82**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **82**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **77**
 
 ## Deutsche Telekom IT Solutions Slovakia (1)
 
@@ -380,9 +380,9 @@ Haszno Score: **76**/100
 
 ## DHL Express (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **61**
+- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **59**
 
 ## DOBRÉ REALITY s. r. o. (1)
 
@@ -439,9 +439,9 @@ Haszno Score: **63**/100
 
 ## EKOfarma Salatín s. r. o. (1)
 
-Haszno Score: **50**/100
+Haszno Score: **45**/100
 
-- [Rastúci Obchodník](https://haszno.com/hu/allasok/kulso/567270) – Slovakia · **50**
+- [Rastúci Obchodník](https://haszno.com/hu/allasok/kulso/567270) – Slovakia · **45**
 
 ## EM CARD a.s. (1)
 
@@ -676,9 +676,9 @@ Haszno Score: **62**/100
 
 ## Holcim Latinoamérica (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521015) – Slovakia · **70**
+- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521015) – Slovakia · **68**
 
 ## HPM TEC, s.r.o. (1)
 
@@ -1334,9 +1334,9 @@ Haszno Score: **70**/100
 
 ## Slovak Chamber of Architects (1)
 
-Haszno Score: **54**/100
+Haszno Score: **52**/100
 
-- [Asistent/ka úradu a organizačná podpora vzdelávacích podujatí](https://haszno.com/hu/allasok/kulso/521013) – Slovakia · **54**
+- [Asistent/ka úradu a organizačná podpora vzdelávacích podujatí](https://haszno.com/hu/allasok/kulso/521013) – Slovakia · **52**
 
 ## SLOVNAFT, a.s. (1)
 
@@ -1610,9 +1610,9 @@ Haszno Score: **56**/100
 
 ## Wolt Slovensko s. r. o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Support Associate (Part Time)](https://haszno.com/hu/allasok/kulso/581780) – Remote work · **77**
+- [Support Associate (Part Time)](https://haszno.com/hu/allasok/kulso/581780) – Remote work · **72**
 
 ## XENEX, s.r.o. (1)
 

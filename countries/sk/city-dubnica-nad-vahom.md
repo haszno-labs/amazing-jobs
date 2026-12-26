@@ -79,9 +79,9 @@ Haszno Score: **77**/100
 
 ## Delta Electronics (Slovakia), s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Nákupca](https://haszno.com/hu/allasok/kulso/555602) – Priemyselná 4600/1, Dubnica nad Váhom · **75**
+- [Nákupca](https://haszno.com/hu/allasok/kulso/555602) – Priemyselná 4600/1, Dubnica nad Váhom · **70**
 
 ## DONGWON SK, s.r.o. (2)
 

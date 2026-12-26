@@ -58,9 +58,9 @@ Haszno Score: **76**/100
 
 ## EUTALENTS (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **73**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **76**
 
 ## Filmex Kft. (1)
 

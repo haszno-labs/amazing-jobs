@@ -113,9 +113,9 @@ Haszno Score: **64**/100
 
 ## TMS International Kosice s.r.o (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Kontrolór/kontrolórka kovového odpadu](https://haszno.com/hu/allasok/kulso/548765) – Vstupný areál NIPPON STEEL, Šaca · **75**
+- [Kontrolór/kontrolórka kovového odpadu](https://haszno.com/hu/allasok/kulso/548765) – Vstupný areál NIPPON STEEL, Šaca · **70**
 
 ## TSC Slovakia s. r. o. (1)
 

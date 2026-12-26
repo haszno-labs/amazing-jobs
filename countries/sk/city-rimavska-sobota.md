@@ -68,9 +68,9 @@ Haszno Score: **79**/100
 
 ## Modivo Slovakia, s. r. o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Predavač/ka na skrátený 20 hod. úväzok v predajni Worldbox Rimavská Sobota (m/ž)](https://haszno.com/hu/allasok/kulso/582117) – Rimavská Sobota · **71**
+- [Predavač/ka na skrátený 20 hod. úväzok v predajni Worldbox Rimavská Sobota (m/ž)](https://haszno.com/hu/allasok/kulso/582117) – Rimavská Sobota · **66**
 - [Brigáda v predajni Worldbox Rimavská Sobota (m/ž)](https://haszno.com/hu/allasok/kulso/582115) – Rimavská Sobota · **67**
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
@@ -81,9 +81,9 @@ Haszno Score: **59**/100
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Osobný bankár - Rimavská Sobota (M/Ž)](https://haszno.com/hu/allasok/kulso/567102) – Rimavská Sobota · **82**
+- [Osobný bankár - Rimavská Sobota (M/Ž)](https://haszno.com/hu/allasok/kulso/567102) – Rimavská Sobota · **77**
 
 ## reflexGroup Rimavská Sobota k. s. (6)
 

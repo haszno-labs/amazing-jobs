@@ -1,19 +1,13 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-31 open jobs · 27 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+30 open jobs · 27 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/696345) – Kong Inc. – United Arab Emirates · remote · **88** · 🆕
 - [MEA East Sub-Region Service Leader (Gulf &amp; Pakistan)](https://haszno.com/hu/allasok/kulso/680152) – GE Vernova – United Arab Emirates · **77** · 🆕
-
-## 115 Ventures (2)
-
-Haszno Score: **72**/100
-
-- [Senior Video Editor (DTC / eCommerce)](https://haszno.com/hu/allasok/kulso/455816) – United Arab Emirates · remote · **73**
-- [Senior Creative Strategist (DTC / eCommerce)](https://haszno.com/hu/allasok/kulso/455815) – United Arab Emirates · remote · **71**
 
 ## Al-Futtaim (1)
 
@@ -131,6 +125,12 @@ Haszno Score: **77**/100
 Haszno Score: **68**/100
 
 - [Cyber Automation - AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/522970) – United Arab Emirates · **68**
+
+## Kong Inc. (1)
+
+Haszno Score: **88**/100
+
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/696345) – United Arab Emirates · remote · **88** · 🆕
 
 ## Lloyds Ventures (1)
 

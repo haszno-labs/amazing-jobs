@@ -1,12 +1,8 @@
 # Pakistan – Pakisztán
 
-25 open jobs · 20 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+25 open jobs · 20 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Lux Decor Collection – Pakistan · **73** · 🆕
 
 ## AceCPAs (1)
 
@@ -68,7 +64,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Pakistan · **73** · 🆕
+- [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Pakistan · **73**
 
 ## Mashreq (3)
 

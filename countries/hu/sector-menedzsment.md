@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-543 open jobs · 340 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+544 open jobs · 340 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Global Study Manager/Lead - FSP - EMEA](https://haszno.com/hu/allasok/kulso/696508) – Thermo Fisher Scientific – Hungary · **74** · 🆕
 - [Chief of Staff](https://haszno.com/hu/allasok/kulso/693670) – Turbine – Budapest · **76** · 🆕
 - [Analytics Junior Manager](https://haszno.com/hu/allasok/kulso/688926) – Diageo – Budapest · **76** · 🆕
 - [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Festo – Budapest · **80** · 🆕
@@ -19,8 +20,6 @@
 - [Digital Product &amp; Omnichannel Intern](https://haszno.com/hu/allasok/kulso/676901) – MOL Group – Budapest · **76** · 🆕
 - [Szenior TAO tanácsadó](https://haszno.com/hu/allasok/kulso/678687) – Rsm Hungary Zrt. – Budapest · **83** · 🆕
 - [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Filmlogistics B V Magyarországi Fióktelepe – Veszprém · **78** · 🆕
-- [Vállalkozási és ajánlatadási menedzser](https://haszno.com/hu/allasok/kulso/678523) – Buildext Kft. – Budapest · **78** · 🆕
-- [Üzemelésvezető](https://haszno.com/hu/allasok/kulso/687533) – Pannon Viz Zrt. – Kapuvar · **83** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -319,7 +318,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Vállalkozási és ajánlatadási menedzser](https://haszno.com/hu/allasok/kulso/678523) – Budapest · **78** · 🆕
+- [Vállalkozási és ajánlatadási menedzser](https://haszno.com/hu/allasok/kulso/678523) – Budapest · **78**
 
 ## Bunge Zrt. (1)
 
@@ -893,9 +892,9 @@ Haszno Score: **91**/100
 
 ## Hoforras Udulo és Lakasszovetkezet (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Housekeeping vezető](https://haszno.com/hu/allasok/kulso/532527) – Gyula · **83**
+- [Housekeeping vezető](https://haszno.com/hu/allasok/kulso/532527) – Gyula · **81**
 
 ## Howmet Kofem Kft. Shared Services (1)
 
@@ -1023,7 +1022,7 @@ Haszno Score: **81**/100
 - [univerzális tanácsadó - Orosháza](https://haszno.com/hu/allasok/kulso/619616) – Orosháza · **85**
 - [ügyfélszerzési specialista - TATABÁNYA](https://haszno.com/hu/allasok/kulso/589146) – Tatabánya · **80**
 - [ügyfélponti tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/575322) – Kisvárda · **81**
-- [univerzális tanácsadó - Sárospatak](https://haszno.com/hu/allasok/kulso/532541) – Sarospatak · **80**
+- [univerzális tanácsadó - Sárospatak](https://haszno.com/hu/allasok/kulso/532541) – Sarospatak · **78**
 - [ügyfélponti tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/507728) – Kisvarda · **78**
 - [univerzális tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/490989) – Kaposvár · **78**
 - [ügyfélponti tanácsadó - Gyömrő](https://haszno.com/hu/allasok/kulso/450626) – Gyömrő · **83**
@@ -1162,9 +1161,9 @@ Haszno Score: **62**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Master Data Management gyakornok - Celanese](https://haszno.com/hu/allasok/kulso/524085) – Budapest · **80**
+- [Master Data Management gyakornok - Celanese](https://haszno.com/hu/allasok/kulso/524085) – Budapest · **78**
 
 ## Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara (1)
 
@@ -1530,7 +1529,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **83**/100
 
-- [Üzemelésvezető](https://haszno.com/hu/allasok/kulso/687533) – Kapuvar · **83** · 🆕
+- [Üzemelésvezető](https://haszno.com/hu/allasok/kulso/687533) – Kapuvar · **83**
 
 ## Pannonjob Kft. (2)
 
@@ -1995,10 +1994,11 @@ Haszno Score: **69**/100
 
 - [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **69**
 
-## Thermo Fisher Scientific (2)
+## Thermo Fisher Scientific (3)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
+- [Global Study Manager/Lead - FSP - EMEA](https://haszno.com/hu/allasok/kulso/696508) – Hungary · **74** · 🆕
 - [Study Manager - FSP - EMEA](https://haszno.com/hu/allasok/kulso/567060) – Hungary · **65**
 - [Senior Manager, Commercial Analytics &amp; Reporting](https://haszno.com/hu/allasok/kulso/490359) – Hungary · **65**
 

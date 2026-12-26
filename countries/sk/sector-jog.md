@@ -36,9 +36,9 @@ Haszno Score: **58**/100
 
 ## BTCS Slovakia s. r. o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [(Senior) Regulatory Compliance Officer](https://haszno.com/hu/allasok/kulso/582391) – Pribinova 4, Bratislava · **73**
+- [(Senior) Regulatory Compliance Officer](https://haszno.com/hu/allasok/kulso/582391) – Pribinova 4, Bratislava · **68**
 - [(Senior) Legal Counsel](https://haszno.com/hu/allasok/kulso/574794) – Bottova, Bratislava · **74**
 
 ## Deloitte (2)
@@ -118,9 +118,9 @@ Haszno Score: **66**/100
 
 ## Slovenská sporiteľňa, a.s. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Špecialista/ka Compliance pre oblasť AML/CFT](https://haszno.com/hu/allasok/kulso/595050) – Bratislava · **63**
+- [Špecialista/ka Compliance pre oblasť AML/CFT](https://haszno.com/hu/allasok/kulso/595050) – Bratislava · **58**
 
 ## SLOVNAFT, a.s. (2)
 

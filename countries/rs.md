@@ -2387,10 +2387,10 @@ Haszno Score: **57**/100
 
 ## Fontana - Onore - kafe restoran (2)
 
-Haszno Score: **58**/100
+Haszno Score: **55**/100
 
 - [Šanker/ica](https://haszno.com/hu/allasok/kulso/546067) – Subotica · **55**
-- [Pizza majstor](https://haszno.com/hu/allasok/kulso/544344) – Subotica · **60**
+- [Pizza majstor](https://haszno.com/hu/allasok/kulso/544344) – Subotica · **55**
 
 ## Food &amp; Fun (2)
 
@@ -4821,10 +4821,10 @@ Haszno Score: **60**/100
 
 ## Omladinska zadruga LEI (2)
 
-Haszno Score: **59**/100
+Haszno Score: **56**/100
 
 - [Prodavac krofni i kafe](https://haszno.com/hu/allasok/kulso/557743) – Beograd · **57**
-- [Pakovanje Online porudžbina za Web](https://haszno.com/hu/allasok/kulso/541978) – Beograd · **60**
+- [Pakovanje Online porudžbina za Web](https://haszno.com/hu/allasok/kulso/541978) – Beograd · **55**
 
 ## Omladinska zadruga Nefertiti (32)
 

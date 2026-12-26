@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-112 open jobs · 72 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+114 open jobs · 73 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -196,6 +196,12 @@ Haszno Score: **75**/100
 
 - [Mikrovállalati tanácsadó - Debrecen](https://haszno.com/hu/allasok/kulso/392311) – Debrecen · **75**
 
+## EUTALENTS (1)
+
+Haszno Score: **76**/100
+
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/696503) – Debrecen · **76**
+
 ## Eve Power Hungary Kft. (3)
 
 Haszno Score: **76**/100
@@ -292,11 +298,11 @@ Haszno Score: **72**/100
 
 ## Medicare Zrt. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Fogászati asszisztens (Debrecen)](https://haszno.com/hu/allasok/kulso/546188) – Debrecen · **83**
 - [Dentálhigiénikus (Debrecen)](https://haszno.com/hu/allasok/kulso/392316) – Debrecen · **83**
-- [Backend fejlesztő (Debrecen, Szeged, Nyíregyháza, Budapest)](https://haszno.com/hu/allasok/kulso/171083) – Debrecen · **70**
+- [Backend fejlesztő (Debrecen, Szeged, Nyíregyháza, Budapest)](https://haszno.com/hu/allasok/kulso/171083) – Debrecen · **66**
 
 ## Melon Hr Technology Kft. (1)
 
@@ -391,10 +397,11 @@ Haszno Score: **73**/100
 
 - [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **73**
 
-## Schaeffler (1)
+## Schaeffler (2)
 
 Haszno Score: **80**/100
 
+- [Villamos karbantartó - Karbantartás területen](https://haszno.com/hu/allasok/kulso/696504) – Debrecen · **80**
 - [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **80**
 
 ## Schaeffler Debrecen Kft. (2)

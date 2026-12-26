@@ -568,11 +568,11 @@ Haszno Score: **76**/100
 
 ## Vaillant Industrial Slovakia s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [HR asistent/tka](https://haszno.com/hu/allasok/kulso/547113) – Trenčín · **80**
 - [VPS Plant Coach](https://haszno.com/hu/allasok/kulso/543532) – Trenčín · **77**
-- [Koordinátor Plánovania](https://haszno.com/hu/allasok/kulso/542898) – Trenčín · **80**
+- [Koordinátor Plánovania](https://haszno.com/hu/allasok/kulso/542898) – Trenčín · **75**
 
 ## VALAKO s.r.o. (1)
 

@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,207 open jobs · 3,538 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+10,209 open jobs · 3,540 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,387)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,388)
 
 ## By city – Települések szerint
 
@@ -28,8 +28,8 @@
 | [Poprad](sk/city-poprad.md) | 99 |  |
 | [Zvolen](sk/city-zvolen.md) | 99 |  |
 | [Piešťany](sk/city-piestany.md) | 97 |  |
+| [Ružinov](sk/city-ruzinov.md) | 95 | 2 |
 | [Levice](sk/city-levice.md) | 94 |  |
-| [Ružinov](sk/city-ruzinov.md) | 94 | 1 |
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 92 |  |
 | [Dunajská Streda](sk/city-dunajska-streda.md) | 88 |  |
 | [Senec](sk/city-senec.md) | 82 |  |
@@ -102,7 +102,7 @@
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 | 1 |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,647 | 2 |
+| [Other places – Többi település](sk/city-other.md) | 1,648 | 3 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 373 | 3 |
 
 ## By sector – Szakterület szerint
@@ -111,7 +111,7 @@
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 355 |  |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,500 | 4 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,050 | 2 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,051 | 3 |
 | [Marketing](sk/sector-marketing.md) | 842 | 1 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 712 | 5 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 523 | 1 |
@@ -119,7 +119,7 @@
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 465 | 1 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 458 | 1 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 280 |  |
-| [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 236 | 1 |
+| [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 237 | 2 |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 140 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 112 |  |
@@ -132,10 +132,12 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Atlas Copco Group – Bratislava · remote · **78** · 🆕
 - [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Hitachi Energy – Košice · **80** · 🆕
+- [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – SHP SK s.r.o., odštěpný závod – Galvaniho 16615/15b, Ružinov · **79** · 🆕
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/695463) – YS s. r. o. ÚsmevDent – Sládkovičova 9, Banská Bystrica-Radvaň · **71** · 🆕
 - [Sales Development Engineer](https://haszno.com/hu/allasok/kulso/694345) – Lugera &amp; Maklér spol.s r.o. – Nitra · **76** · 🆕
 - [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – VAILLANT GROUP Heat Pump Production s.r.o. – Senica · **84** · 🆕
 - [Nový rok, nový začiatok v automotive! Hľadáme operátora/ku výroby do Záborského.](https://haszno.com/hu/allasok/kulso/694343) – INDEX NOSLUŠ s.r.o. – Záborské · **82** · 🆕

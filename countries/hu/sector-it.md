@@ -1,14 +1,14 @@
 # IT · Hungary – Magyarország
 
-372 open jobs · 219 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+374 open jobs · 220 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Senior Data Engineer Managed Services (m/f/d) Data Platform Operations – German speaking](https://haszno.com/hu/allasok/kulso/696506) – x1F – Budapest · remote · **78** · 🆕
 - [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – x1F – Budapest · remote · **78** · 🆕
 - [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – MVM – Budapest · **82** · 🆕
-- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Norsk Hydro – Budapest · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -331,6 +331,12 @@ Haszno Score: **86**/100
 
 - [Data Engineer Trainee](https://haszno.com/hu/allasok/kulso/602979) – Budapest · **86**
 
+## Deutsche Bahn (1)
+
+Haszno Score: **74**/100
+
+- [Pályázói adatbázis](https://haszno.com/hu/allasok/kulso/696501) – Győr · **74**
+
 ## Deutsche Post Dhl Group (1)
 
 Haszno Score: **65**/100
@@ -553,9 +559,9 @@ Haszno Score: **71**/100
 
 ## Griffsoft Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Forrás Konzulens](https://haszno.com/hu/allasok/kulso/409252) – Budapest · **76**
+- [Forrás Konzulens](https://haszno.com/hu/allasok/kulso/409252) – Budapest · **73**
 
 ## Groupama (1)
 
@@ -851,10 +857,10 @@ Haszno Score: **68**/100
 
 ## Medicare Zrt. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Product owner (Business Analyst / rendszerszervező fókusz)](https://haszno.com/hu/allasok/kulso/619701) – Budapest · **88**
-- [Backend fejlesztő (Debrecen, Szeged, Nyíregyháza, Budapest)](https://haszno.com/hu/allasok/kulso/171083) – Debrecen · **70**
+- [Backend fejlesztő (Debrecen, Szeged, Nyíregyháza, Budapest)](https://haszno.com/hu/allasok/kulso/171083) – Debrecen · **66**
 
 ## Melecs Ews GmbH Magyarországi Fióktelepe (1)
 
@@ -991,7 +997,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **80** · 🆕
+- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **80**
 
 ## Nufarm Hungaria Kft. (1)
 
@@ -1449,10 +1455,11 @@ Haszno Score: **83**/100
 - [Senior Platform Engineer](https://haszno.com/hu/allasok/kulso/655423) – Budapest · **80**
 - [Software Engineer (Java/Python)](https://haszno.com/hu/allasok/kulso/216879) – Budapest · **88**
 
-## x1F (2)
+## x1F (3)
 
 Haszno Score: **76**/100
 
+- [Senior Data Engineer Managed Services (m/f/d) Data Platform Operations – German speaking](https://haszno.com/hu/allasok/kulso/696506) – Budapest · remote · **78** · 🆕
 - [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – Budapest · remote · **78** · 🆕
 - [Solution Architect Microsoft (m/w/d) – German speaking](https://haszno.com/hu/allasok/kulso/567056) – Budapest · remote · **73**
 

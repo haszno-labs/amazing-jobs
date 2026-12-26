@@ -34,7 +34,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Beszállítói minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/678522) – Hungary · **77** · 🆕
+- [Beszállítói minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/678522) – Hungary · **77**
 - [Projektvezető](https://haszno.com/hu/allasok/kulso/629733) – Hungary · **77**
 - [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/619595) – Hungary · **77**
 - [Environmental engineer](https://haszno.com/hu/allasok/kulso/619586) – Hungary · **77**
@@ -885,7 +885,7 @@ Haszno Score: **56**/100
 
 Haszno Score: **69**/100
 
-- [Bankfióki tanácsadó - Árkád](https://haszno.com/hu/allasok/kulso/678545) – Hungary · **77** · 🆕
+- [Bankfióki tanácsadó - Árkád](https://haszno.com/hu/allasok/kulso/678545) – Hungary · **77**
 - [Szenior operációs szakértő - Trade finance](https://haszno.com/hu/allasok/kulso/507730) – Hungary · **70**
 - [Hálózatüzemeltető rendszermérnök (Cisco)](https://haszno.com/hu/allasok/kulso/178509) – Hungary · **67**
 - [Telebankár - távmunkában is végezhető, teljes vagy részmunkaidős](https://haszno.com/hu/allasok/kulso/171029) – Hungary · **63**
@@ -1198,8 +1198,8 @@ Haszno Score: **66**/100
 
 Haszno Score: **73**/100
 
-- [Biztosítási tanácsadó](https://haszno.com/hu/allasok/kulso/678544) – Hungary · **75** · 🆕
-- [Biztosítási tanácsadó - távmunka](https://haszno.com/hu/allasok/kulso/678542) – Hungary · **75** · 🆕
+- [Biztosítási tanácsadó](https://haszno.com/hu/allasok/kulso/678544) – Hungary · **75**
+- [Biztosítási tanácsadó - távmunka](https://haszno.com/hu/allasok/kulso/678542) – Hungary · **75**
 - [Junior értékesítési csoportvezető – betanítással](https://haszno.com/hu/allasok/kulso/375270) – Hungary · **70**
 - [Értékesítési manager – toborzó](https://haszno.com/hu/allasok/kulso/375269) – Hungary · **70**
 
@@ -2031,7 +2031,7 @@ Haszno Score: **58**/100
 
 Haszno Score: **71**/100
 
-- [Transzferár gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/678691) – Hungary · **77** · 🆕
+- [Transzferár gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/678691) – Hungary · **77**
 - [Adminisztrátor könyvelési területen - diákmunka](https://haszno.com/hu/allasok/kulso/619599) – Hungary · **77**
 - [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **70**
 - [Recepciós - diákmunka](https://haszno.com/hu/allasok/kulso/515927) – Hungary · **70**
@@ -3044,9 +3044,9 @@ Haszno Score: **70**/100
 
 ## Tesco Bst Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/532474) – Hungary · **73**
+- [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/532474) – Hungary · **71**
 
 ## Tessero (4)
 
@@ -3084,10 +3084,11 @@ Haszno Score: **67**/100
 - [Minőségellenőr 3](https://haszno.com/hu/allasok/kulso/497703) – Hungary · **67**
 - [Packing tréning adminisztrátor](https://haszno.com/hu/allasok/kulso/494636) – Hungary · **67**
 
-## Thermo Fisher Scientific (3)
+## Thermo Fisher Scientific (4)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
+- [Global Study Manager/Lead - FSP - EMEA](https://haszno.com/hu/allasok/kulso/696508) – Hungary · **74** · 🆕
 - [Study Manager - FSP - EMEA](https://haszno.com/hu/allasok/kulso/567060) – Hungary · **65**
 - [Customer Service Representative – Italian Speaker](https://haszno.com/hu/allasok/kulso/537761) – Hungary · **65**
 - [Senior Manager, Commercial Analytics &amp; Reporting](https://haszno.com/hu/allasok/kulso/490359) – Hungary · **65**

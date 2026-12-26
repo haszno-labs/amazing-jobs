@@ -1,10 +1,10 @@
 # France – Franciaország
 
-706 open jobs · 90 companies · Haszno Score 74/100 · 🆕 22 new in 24 h
+706 open jobs · 90 companies · Haszno Score 74/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – Sopra Steria – France · **67** · 🆕
 - [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – Sopra Steria – France · **77** · 🆕
@@ -19,6 +19,7 @@
 - [Ingénieur cloud](https://haszno.com/hu/allasok/kulso/689834) – Sopra Steria – France · **77** · 🆕
 - [consultant](https://haszno.com/hu/allasok/kulso/689853) – Sopra Steria – France · **77** · 🆕
 - [My Job For Spain](https://haszno.com/hu/allasok/kulso/689854) – Sopra Steria – France · **77** · 🆕
+- [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – Mozilla – France · remote · **78** · 🆕
 - [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/686449) – RMT Labs – Franta · remote · **72** · 🆕
 - [Lead Back-End Developer (Python / Django)](https://haszno.com/hu/allasok/kulso/687819) – Remote Labs SRL – Franta · **82** · 🆕
 - [Chef de projet évènementiel stagiaire F/H](https://haszno.com/hu/allasok/kulso/683055) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
@@ -147,9 +148,9 @@ Haszno Score: **76**/100
 
 ## Cloud Software Group (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Principal Application Development Engineer](https://haszno.com/hu/allasok/kulso/521289) – France · **70**
+- [Principal Application Development Engineer](https://haszno.com/hu/allasok/kulso/521289) – France · **68**
 - [Senior Education Content Developer](https://haszno.com/hu/allasok/kulso/489312) – France · **68**
 
 ## Codex (1)
@@ -572,7 +573,7 @@ Haszno Score: **81**/100
 - [Lead Digital Designer – Expériences transactionnelles &amp;…](https://haszno.com/hu/allasok/kulso/544984) – Franta · **80**
 - [Stage - Assistant.e Business Analyst EMEA (F/H) - Juillet…](https://haszno.com/hu/allasok/kulso/544221) – Franta · **84**
 - [CDI - BRAND PARTNERSHIPS MANAGER (F/H/X)](https://haszno.com/hu/allasok/kulso/544220) – Franta · **82**
-- [CDI - Senior Manager Executive Talent Acquisition](https://haszno.com/hu/allasok/kulso/544019) – Franta · **84**
+- [CDI - Senior Manager Executive Talent Acquisition](https://haszno.com/hu/allasok/kulso/544019) – Franta · **79**
 - [Chef de projets (H/F)](https://haszno.com/hu/allasok/kulso/544018) – Franta · **84**
 - [Berluti Stage - Assistant(e) Sales Merchandising Cuir (F/H)](https://haszno.com/hu/allasok/kulso/544017) – Franta · **84**
 
@@ -621,10 +622,11 @@ Haszno Score: **76**/100
 
 - [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/613887) – Hauts-de-France · **76**
 
-## Mozilla (6)
+## Mozilla (7)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – France · remote · **78** · 🆕
 - [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **78**
 - [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **76**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/513304) – France · **70**
@@ -910,7 +912,7 @@ Haszno Score: **72**/100
 - [Responsable Achats F/H](https://haszno.com/hu/allasok/kulso/548687) – Franta · **72**
 - [Stage Chargé de missions RH F/H](https://haszno.com/hu/allasok/kulso/548509) – Franta · **72**
 - [Gestionnaire ADV – Contrôleur de gestion - F/H](https://haszno.com/hu/allasok/kulso/548504) – Franta · **72**
-- [CDD - Responsable de mission RH F/H](https://haszno.com/hu/allasok/kulso/548501) – Franta · **72**
+- [CDD - Responsable de mission RH F/H](https://haszno.com/hu/allasok/kulso/548501) – Franta · **67**
 - [Stagiaire en Deep Learning pour la détection…](https://haszno.com/hu/allasok/kulso/545897) – Franta · **72**
 - [Etude optique de cohabitation de signaux QKD &amp; Télécom sur…](https://haszno.com/hu/allasok/kulso/544741) – Franta · **72**
 - [CDD Contrôleur de Gestion Senior F/H](https://haszno.com/hu/allasok/kulso/544738) – Franta · **72**
@@ -940,12 +942,11 @@ Haszno Score: **68**/100
 
 - [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **68**
 
-## Pigment (2)
+## Pigment (1)
 
 Haszno Score: **73**/100
 
 - [Talent Acquisition Manager GTM](https://haszno.com/hu/allasok/kulso/500809) – France · **73**
-- [Talent Acquisition Manager GTM](https://haszno.com/hu/allasok/kulso/405796) – France · remote · **73**
 
 ## Q-Tech (1)
 

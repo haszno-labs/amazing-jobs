@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-308 open jobs · 202 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
+308 open jobs · 202 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Gyártáselőkészítő, kalkulátor](https://haszno.com/hu/allasok/kulso/687642) – Reactor Kereskedelmi és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Gépi forgácsoló(esztergályos területre)](https://haszno.com/hu/allasok/kulso/687683) – Boss Hungaria Kft. – Sarospatak · **83** · 🆕
@@ -17,8 +17,6 @@
 - [Technológiai munkatárs (Nagykőrös)](https://haszno.com/hu/allasok/kulso/678598) – Alteo Nyrt. – Nagykoros · **83** · 🆕
 - [Termelési PLC technikus](https://haszno.com/hu/allasok/kulso/678599) – Pex Automotive Systems Kft. – Szigetszentmiklós · **78** · 🆕
 - [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Supratec Membrane Kft. – Székesfehérvár · **78** · 🆕
-- [CAFM rendszer operátor](https://haszno.com/hu/allasok/kulso/687532) – Budapesti Corvinus – Egyetem · **70** · 🆕
-- [Beszállítói minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/678522) – Adecco Kft. – Hungary · **77** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -30,7 +28,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **80**/100
 
-- [Beszállítói minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/678522) – Hungary · **77** · 🆕
+- [Beszállítói minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/678522) – Hungary · **77**
 - [Gyártásközi ellenőr](https://haszno.com/hu/allasok/kulso/629885) – Tiszaújváros · **85**
 - [Extruder gépkezelő](https://haszno.com/hu/allasok/kulso/629884) – Tiszaújváros · **85**
 - [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/619595) – Hungary · **77**
@@ -186,7 +184,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **70**/100
 
-- [CAFM rendszer operátor](https://haszno.com/hu/allasok/kulso/687532) – Egyetem · **70** · 🆕
+- [CAFM rendszer operátor](https://haszno.com/hu/allasok/kulso/687532) – Egyetem · **70**
 
 ## Bunge Zrt. (1)
 
@@ -733,10 +731,10 @@ Haszno Score: **73**/100
 
 ## Kvv Zrt. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Fizikai csoportvezető](https://haszno.com/hu/allasok/kulso/687529) – Hungary · **75** · 🆕
-- [Projekt technológus mérnök](https://haszno.com/hu/allasok/kulso/171068) – Siófok · **73**
+- [Projekt technológus mérnök](https://haszno.com/hu/allasok/kulso/171068) – Siófok · **69**
 
 ## Landewyck Tobacco Magyarország Kft. (1)
 

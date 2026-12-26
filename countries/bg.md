@@ -16,9 +16,9 @@ Haszno Score: **57**/100
 
 ## Appfire (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Senior Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/524888) – Bulgaria · remote · **80**
+- [Senior Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/524888) – Bulgaria · remote · **78**
 - [Senior Deal Desk Analyst](https://haszno.com/hu/allasok/kulso/504139) – Bulgaria · remote · **71**
 
 ## AR CONSULT&amp;PARTNERS Ltd (5)
@@ -74,7 +74,7 @@ Haszno Score: **58**/100
 - [Senior Windows Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/636182) – София · **64**
 - [ЗАВАРЧИК - MIG / TIG / Лазерно заваряване](https://haszno.com/hu/allasok/kulso/593786) – София · **64**
 - [FINANCIAL CONTROLLER](https://haszno.com/hu/allasok/kulso/553974) – София · **51**
-- [Junior Digital Payments &amp; Business Development Specialist](https://haszno.com/hu/allasok/kulso/553833) – София · **61**
+- [Junior Digital Payments &amp; Business Development Specialist](https://haszno.com/hu/allasok/kulso/553833) – София · **56**
 - [ОПЕРАТОР НА CNC АБКАНТ МАШИНА](https://haszno.com/hu/allasok/kulso/553810) – София · **49**
 - [STRUCTURAL ENGINEER (BUILDING CONSTRUCTION)](https://haszno.com/hu/allasok/kulso/553644) – София · **53**
 - [Ръководител Строителен обект](https://haszno.com/hu/allasok/kulso/553471) – София · **62**
@@ -98,7 +98,7 @@ Haszno Score: **58**/100
 - [Junior Sales (Digital and POS Payments)](https://haszno.com/hu/allasok/kulso/545081) – София · **61**
 - [German-Speaking Microsoft Dynamics 365 CRM Developer](https://haszno.com/hu/allasok/kulso/544869) – Варна · **63**
 - [Microsoft Dynamics 365 CRM Integrationsingenieur (m/w/d) – 100% Homeoffice](https://haszno.com/hu/allasok/kulso/544868) – Варна · **61**
-- [Електромонтажник](https://haszno.com/hu/allasok/kulso/544854) – София · **59**
+- [Електромонтажник](https://haszno.com/hu/allasok/kulso/544854) – София · **54**
 - [Машинен оператор – лазерно рязане](https://haszno.com/hu/allasok/kulso/544847) – София · **59**
 - [РЪКОВОДИТЕЛ БИЗНЕС ЗВЕНО](https://haszno.com/hu/allasok/kulso/544846) – Бургас · **49**
 - [GERMAN-SPEAKING JAVA SOFTWARE DEVELOPER](https://haszno.com/hu/allasok/kulso/544661) – София · **49**
@@ -3072,12 +3072,12 @@ Haszno Score: **56**/100
 
 ## Столична община (6)
 
-Haszno Score: **56**/100
+Haszno Score: **54**/100
 
 - [Началник на отдел](https://haszno.com/hu/allasok/kulso/580000) – София · **64**
 - [Главен експерт](https://haszno.com/hu/allasok/kulso/547948) – София · **59**
-- [Директор](https://haszno.com/hu/allasok/kulso/545939) – София · **49**
-- [Директор](https://haszno.com/hu/allasok/kulso/545929) – София · **49**
+- [Директор](https://haszno.com/hu/allasok/kulso/545939) – София · **44**
+- [Директор](https://haszno.com/hu/allasok/kulso/545929) – София · **44**
 - [Директор на „Център за подкрепа на личностно развитие КОК-София“](https://haszno.com/hu/allasok/kulso/544254) – София · **52**
 - [Главен експерт](https://haszno.com/hu/allasok/kulso/543171) – София · **62**
 
@@ -3377,7 +3377,7 @@ Haszno Score: **62**/100
 
 - [Главен инженер / Строителен инженер (строителство на жилищни сгради и комплекси)](https://haszno.com/hu/allasok/kulso/607395) – к.к. Слънчев бряг · **64**
 - [Монтажник на балконски парапети](https://haszno.com/hu/allasok/kulso/607394) – к.к. Слънчев бряг · **64**
-- [Ръководител на строителни проекти](https://haszno.com/hu/allasok/kulso/607393) – к.к. Слънчев бряг · **64**
+- [Ръководител на строителни проекти](https://haszno.com/hu/allasok/kulso/607393) – к.к. Слънчев бряг · **59**
 - [Инженер-сметчик (Строителство)](https://haszno.com/hu/allasok/kulso/607392) – к.к. Слънчев бряг · **64**
 - [СНАБДИТЕЛ / СПЕЦИАЛИСТ СНАБДЯВАНЕ](https://haszno.com/hu/allasok/kulso/607391) – к.к. Слънчев бряг · **54**
 - [Специалист по технически контрол на строителството](https://haszno.com/hu/allasok/kulso/607390) – к.к. Слънчев бряг · **64**

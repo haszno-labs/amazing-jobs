@@ -1,11 +1,12 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-236 open jobs · 157 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+237 open jobs · 158 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/695463) – YS s. r. o. ÚsmevDent – Sládkovičova 9, Banská Bystrica-Radvaň · **71** · 🆕
 - [Dentálna hygienička / dentálny hygienik](https://haszno.com/hu/allasok/kulso/683025) – DENTAKRA s.r.o. – Jabloňová 4909/2, Poprad-Veľká · **82** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (2)
@@ -1003,6 +1004,12 @@ Haszno Score: **67**/100
 
 - [Sestra pri lôžku, Sestra dennej zmeny pri lôžku](https://haszno.com/hu/allasok/kulso/576882) – Košice · **67**
 
+## YS s. r. o. ÚsmevDent (1)
+
+Haszno Score: **71**/100
+
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/695463) – Sládkovičova 9, Banská Bystrica-Radvaň · **71** · 🆕
+
 ## Zariadenie sociálnych služieb Náruč (1)
 
 Haszno Score: **66**/100
@@ -1024,7 +1031,7 @@ Haszno Score: **65**/100
 
 ## ZOS Krajné, n.o. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Zdravotná sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596101) – Krajné 292, Krajné · **65**
-- [Praktická sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596091) – ZOS Krajné, n.o., Krajné · **65**
+- [Zdravotná sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596101) – Krajné 292, Krajné · **60**
+- [Praktická sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596091) – ZOS Krajné, n.o., Krajné · **60**

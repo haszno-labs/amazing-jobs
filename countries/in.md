@@ -411,11 +411,11 @@ Haszno Score: **65**/100
 
 ## Ecolab (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/663269) – Bengaluru East, Karnataka, India · **76**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **80**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **76**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **71**
 - [Sr.AI Engineer](https://haszno.com/hu/allasok/kulso/582136) – Bengaluru East, Karnataka, India · **69**
 
 ## Ensemble Health Partners (1)
@@ -432,10 +432,10 @@ Haszno Score: **79**/100
 
 ## Ergomed (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Pigment Developer](https://haszno.com/hu/allasok/kulso/638103) – India · **80**
-- [Senior System/Cloud Engineer (Immediate Joiners Preferred)](https://haszno.com/hu/allasok/kulso/521241) – India · **75**
+- [Senior System/Cloud Engineer (Immediate Joiners Preferred)](https://haszno.com/hu/allasok/kulso/521241) – India · **73**
 
 ## ERIC Robotics (1)
 
@@ -563,11 +563,11 @@ Haszno Score: **83**/100
 
 ## Genpact (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Sr. Tech Lead, Cybersecurity 4D](https://haszno.com/hu/allasok/kulso/622431) – India · **75**
-- [Sr. Architect, Cybersecurity 3](https://haszno.com/hu/allasok/kulso/521290) – India · **70**
-- [Leader, Cybersecurity 2](https://haszno.com/hu/allasok/kulso/521285) – India · **75**
+- [Sr. Architect, Cybersecurity 3](https://haszno.com/hu/allasok/kulso/521290) – India · **68**
+- [Leader, Cybersecurity 2](https://haszno.com/hu/allasok/kulso/521285) – India · **73**
 
 ## Ghost VFX (1)
 
@@ -822,9 +822,9 @@ Haszno Score: **70**/100
 
 ## MomentText (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Gen AI Engineer](https://haszno.com/hu/allasok/kulso/605761) – Pune Division, Maharashtra, India · **75**
+- [Senior Gen AI Engineer](https://haszno.com/hu/allasok/kulso/605761) – Pune Division, Maharashtra, India · **70**
 
 ## Momentum Financial Services Group (1)
 
@@ -989,9 +989,9 @@ Haszno Score: **65**/100
 
 ## Pearson (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/521240) – India · **70**
+- [Senior Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/521240) – India · **68**
 
 ## People10 Technologies, Inc. (1)
 

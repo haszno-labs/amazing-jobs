@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,647 open jobs
+1,648 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -61,6 +61,10 @@
 ## Banská Bystrica-Fončorda (1)
 
 - [Čašník/recepčný v športovom areáli](https://haszno.com/hu/allasok/kulso/554491) – PM PLUS – Švermova 6515/38A, Banská Bystrica-Fončorda · **69**
+
+## Banská Bystrica-Radvaň (1)
+
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/695463) – YS s. r. o. ÚsmevDent – Sládkovičova 9, Banská Bystrica-Radvaň · **71** · 🆕
 
 ## Banská Štiavnica (3)
 
@@ -239,7 +243,7 @@
 
 ## Bratislava-Staré Mesto-Bratislava (1)
 
-- [Projektový vedúci/ca v projektovej kancelárii magistrátu](https://haszno.com/hu/allasok/kulso/581829) – Magistrát hlavného mesta SR Bratislavy – Laurinská 20, Bratislava-Staré Mesto-Bratislava · **69**
+- [Projektový vedúci/ca v projektovej kancelárii magistrátu](https://haszno.com/hu/allasok/kulso/581829) – Magistrát hlavného mesta SR Bratislavy – Laurinská 20, Bratislava-Staré Mesto-Bratislava · **64**
 
 ## Bratislava-Vajnory (3)
 
@@ -430,8 +434,8 @@
 - [Lakovač Senior – Staňte sa súčasťou úspešnej firmy](https://haszno.com/hu/allasok/kulso/557760) – SAG Slovakia s.r.o. – SAG Slovakia, Chocholná - Velčice · **82**
 - [Hľadáme šikovného asistenta vedúceho skladu.](https://haszno.com/hu/allasok/kulso/574928) – EXACT Invest s. r. o. – Chocholná - Velčice · **72**
 - [Vodič VZV do moderného skladu (Chocholná - Velčice)\: Zárobok až 1 350 €, voľné víkendy a firemný autobus](https://haszno.com/hu/allasok/kulso/575432) – INDEX NOSLUŠ s.r.o. – Chocholná - Velčice · **77**
-- [Skladník/čka v logistickom sklade firmy HUMED (lokalita Sihot Park, Chocholná - Velčice)](https://haszno.com/hu/allasok/kulso/581760) – EXACT Invest s. r. o. – Chocholná - Velčice · **69**
-- [Hľadáme administratívnu pracovníčku - fakturantku do nášho tímu EXACT Invest s. r. o.](https://haszno.com/hu/allasok/kulso/579440) – EXACT Invest s. r. o. – Logistické centrum SIHOTPARK, Chocholná - Velčice · **67**
+- [Skladník/čka v logistickom sklade firmy HUMED (lokalita Sihot Park, Chocholná - Velčice)](https://haszno.com/hu/allasok/kulso/581760) – EXACT Invest s. r. o. – Chocholná - Velčice · **64**
+- [Hľadáme administratívnu pracovníčku - fakturantku do nášho tímu EXACT Invest s. r. o.](https://haszno.com/hu/allasok/kulso/579440) – EXACT Invest s. r. o. – Logistické centrum SIHOTPARK, Chocholná - Velčice · **62**
 - [Hľadáme šikovného zvárača/zváračku Juniora!](https://haszno.com/hu/allasok/kulso/585370) – SAG Slovakia s.r.o. – Chocholná-Velčice, Chocholná - Velčice · **79**
 - [Hľadáme skúseného zvárača/zváračku na hliník!](https://haszno.com/hu/allasok/kulso/585369) – SAG Slovakia s.r.o. – Chocholná - Velčice · **79**
 - [Finančný kontrolór](https://haszno.com/hu/allasok/kulso/596071) – SAG Slovakia s.r.o. – Chocholná - Velčice · **77**
@@ -553,7 +557,7 @@
 - [Samostatný referent pre dopravu](https://haszno.com/hu/allasok/kulso/547511) – Správa ciest ŽSK – Dolný Kubín-Mokraď · **72**
 - [Vedúci strediska/Stavbyvedúci](https://haszno.com/hu/allasok/kulso/547508) – Správa ciest ŽSK – Dolný Kubín-Mokraď · **74**
 - [Zoraďovač / Zoraďovačka strojov](https://haszno.com/hu/allasok/kulso/585068) – Klauke Slovakia s.r.o. – Dolný Kubín-Mokraď · **77**
-- [Plánovač výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/592098) – Klauke Slovakia s.r.o. – Dolný Kubín-Mokraď · **77**
+- [Plánovač výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/592098) – Klauke Slovakia s.r.o. – Dolný Kubín-Mokraď · **72**
 
 ## Dolný Lieskov (3)
 
@@ -784,7 +788,7 @@
 
 ## Heimarbeit (1)
 
-- [Kundenberater / in / Deutsche Sprache / Technische Abteilung](https://haszno.com/hu/allasok/kulso/581830) – Customer Service World k. s. – Heimarbeit · **66**
+- [Kundenberater / in / Deutsche Sprache / Technische Abteilung](https://haszno.com/hu/allasok/kulso/581830) – Customer Service World k. s. – Heimarbeit · **61**
 
 ## Heľpa (2)
 
@@ -1030,8 +1034,8 @@
 
 ## Kapušany (2)
 
-- [Príjem a výdaj tovaru - skladník/šofér](https://haszno.com/hu/allasok/kulso/567230) – EUROGASTROP, s.r.o. – Kapušany pri Prešově, Kapušany · **74**
-- [Administratívny pracovník – fakturácia a zákaznícky servis](https://haszno.com/hu/allasok/kulso/584459) – EUROGASTROP, s.r.o. – Kapušany · **75**
+- [Príjem a výdaj tovaru - skladník/šofér](https://haszno.com/hu/allasok/kulso/567230) – EUROGASTROP, s.r.o. – Kapušany pri Prešově, Kapušany · **69**
+- [Administratívny pracovník – fakturácia a zákaznícky servis](https://haszno.com/hu/allasok/kulso/584459) – EUROGASTROP, s.r.o. – Kapušany · **70**
 
 ## Kendice (2)
 
@@ -1207,8 +1211,8 @@
 - [Manipulačný pracovník / Operátor lisu / Pracovník vo výrobe](https://haszno.com/hu/allasok/kulso/548256) – TextilEco a. s., organizačná zložka – Krajné · **70**
 - [Údržbár, obsluha strojů](https://haszno.com/hu/allasok/kulso/548255) – TextilEco a. s., organizačná zložka – Krajné · **70**
 - [Opatrovateľ/opatrovateľka](https://haszno.com/hu/allasok/kulso/609247) – ZOS Krajné, n.o. – ZOS Krajné, n.o., Krajné · **65**
-- [Zdravotná sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596101) – ZOS Krajné, n.o. – Krajné 292, Krajné · **65**
-- [Praktická sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596091) – ZOS Krajné, n.o. – ZOS Krajné, n.o., Krajné · **65**
+- [Zdravotná sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596101) – ZOS Krajné, n.o. – Krajné 292, Krajné · **60**
+- [Praktická sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596091) – ZOS Krajné, n.o. – ZOS Krajné, n.o., Krajné · **60**
 
 ## Krakovany (3)
 
@@ -1528,7 +1532,7 @@
 
 ## Ľubochňa (1)
 
-- [TOP čašník a predavač](https://haszno.com/hu/allasok/kulso/578924) – EKOfarma Salatín s. r. o. – Ľubochňa · **67**
+- [TOP čašník a predavač](https://haszno.com/hu/allasok/kulso/578924) – EKOfarma Salatín s. r. o. – Ľubochňa · **62**
 
 ## Ľubotice (3)
 
@@ -1554,7 +1558,7 @@
 - [Diaľničný McDonald's D1 Lúka hľadá baristov/baristky na plný / skrátený úväzok od 1150€](https://haszno.com/hu/allasok/kulso/554763) – McDonald's – Lúka · **62**
 - [Office manager/ka](https://haszno.com/hu/allasok/kulso/587229) – BUDIŠ a. s. – Lúka · **66**
 - [Diaľničný McDonald's D1 Lúka hľadá brigádnikov/brigádničky od 6,85€ / hod](https://haszno.com/hu/allasok/kulso/555475) – McDonald's – Lúka · **59**
-- [Diaľničný McDonald's D1 Lúka hľadá kolegov/kolegyne na plný alebo skrátený úväzok od 1150€](https://haszno.com/hu/allasok/kulso/555603) – McDonald's – Lúka · **55**
+- [Diaľničný McDonald's D1 Lúka hľadá kolegov/kolegyne na plný alebo skrátený úväzok od 1150€](https://haszno.com/hu/allasok/kulso/555603) – McDonald's – Lúka · **50**
 
 ## Lužianky (11)
 
@@ -1619,7 +1623,7 @@
 - [Senior Nákupca/Senior Buyer (m/ž)](https://haszno.com/hu/allasok/kulso/576801) – TECHNOGYM E.E., s. r.o. – Malý Krtíš · **71**
 - [Process Engineer/Procesný inžinier (m/ž) pre povrchové úpravy a lakovanie](https://haszno.com/hu/allasok/kulso/582084) – TECHNOGYM E.E., s. r.o. – Malý Krtíš · **69**
 - [Všeobecný operátor v Malom Krtíši - Možnosť ubytovania](https://haszno.com/hu/allasok/kulso/585147) – DEKRA kvalifikácia a poradenstvo s.r.o. – Malý Krtíš · **77**
-- [Zvárač v Malom Krtíši - Možnosť ubytovania](https://haszno.com/hu/allasok/kulso/595278) – DEKRA kvalifikácia a poradenstvo s.r.o. – Malý Krtíš · **73**
+- [Zvárač v Malom Krtíši - Možnosť ubytovania](https://haszno.com/hu/allasok/kulso/595278) – DEKRA kvalifikácia a poradenstvo s.r.o. – Malý Krtíš · **68**
 
 ## Malý Slavkov (1)
 
@@ -1707,7 +1711,7 @@
 
 - [Predavač Pokladník (M/Ž) Terno - Most pri Bratislave (skrátený úväzok))](https://haszno.com/hu/allasok/kulso/557369) – TERNO real estate s.r.o. – Most pri Bratislave · **82**
 - [Mzdový účtovník/personalista (m/ž)](https://haszno.com/hu/allasok/kulso/574707) – Lunys, s.r.o. – Most pri Bratislave · **77**
-- [Super ponuka v Hamuliakove (obec) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/578983) – INDEX NOSLUŠ s.r.o. – Hamuliakovo, Most pri Bratislave · **73**
+- [Super ponuka v Hamuliakove (obec) - pokladňa a dokladanie s týždenným vyplácaním](https://haszno.com/hu/allasok/kulso/578983) – INDEX NOSLUŠ s.r.o. – Hamuliakovo, Most pri Bratislave · **68**
 - [KRAJ potravín Zástupca vedúceho predajne Most pri Bratislave](https://haszno.com/hu/allasok/kulso/581832) – TERNO real estate s.r.o. – Most pri Bratislave · **79**
 - [Zástupca vedúceho predajne Terno (M/Ž) Most pri Bratislave](https://haszno.com/hu/allasok/kulso/555465) – TERNO real estate s.r.o. – Most pri Bratislave · **79**
 - [Máš skúsenosti z predajne? Pridaj sa k nám! Most pri Bratislave\| 6,20 €/hod.](https://haszno.com/hu/allasok/kulso/594590) – PROPLUSCO spol. s r. o. – Most pri Bratislave · **63**
@@ -2742,7 +2746,7 @@
 - [CNC Horizontkár/ka](https://haszno.com/hu/allasok/kulso/548253) – PSS SVIDNÍK, a.s. – Sovietskych hrdinov, Svidník · **75**
 - [Asistent/ka predaja (Svidník)](https://haszno.com/hu/allasok/kulso/575033) – DEKRA kvalifikácia a poradenstvo s.r.o. – Svidník · **77**
 - [Farmaceut/ka - Svidník](https://haszno.com/hu/allasok/kulso/576404) – Lekárne Dr.Max – Svidník · **71**
-- [Klientsky pracovník pre Poštovú banku - Svidník (M/Ž)](https://haszno.com/hu/allasok/kulso/576715) – ČSOB Finančná skupina – Svidník · **71**
+- [Klientsky pracovník pre Poštovú banku - Svidník (M/Ž)](https://haszno.com/hu/allasok/kulso/576715) – ČSOB Finančná skupina – Svidník · **66**
 
 ## Svit (8)
 
@@ -3041,7 +3045,7 @@
 - [Pracovník / pracovníčka vo výrobe - zámočnícke práce](https://haszno.com/hu/allasok/kulso/587948) – Steelcon Slovakia s.r.o. – Priemyselný park Veľka Ida, E571, Veľká Ida · **77**
 - [Skladník / Skladníčka](https://haszno.com/hu/allasok/kulso/587879) – Steelcon Slovakia s.r.o. – Veľká Ida · **75**
 - [Finančný účtovník/Finančná účtovníčka](https://haszno.com/hu/allasok/kulso/587982) – IEE Sensing Slovakia s.r.o. – Priemyselný park Veľka Ida, E571, Veľká Ida · **79**
-- [General Assistant/Recruiter](https://haszno.com/hu/allasok/kulso/594516) – Oerlikon Balzers Coating Slovakia s. r. o. – Priemyselný park Veľka Ida, E571, Veľká Ida · **65**
+- [General Assistant/Recruiter](https://haszno.com/hu/allasok/kulso/594516) – Oerlikon Balzers Coating Slovakia s. r. o. – Priemyselný park Veľka Ida, E571, Veľká Ida · **60**
 
 ## Veľká Lehota (2)
 
@@ -3056,7 +3060,7 @@
 
 ## Veľké Bierovce (1)
 
-- [Pracovník obsluhy autoumyvárne](https://haszno.com/hu/allasok/kulso/581793) – DALITRANS, s. r. o. – Veľké Bierovce · **67**
+- [Pracovník obsluhy autoumyvárne](https://haszno.com/hu/allasok/kulso/581793) – DALITRANS, s. r. o. – Veľké Bierovce · **62**
 
 ## Veľké Blahovo (2)
 
@@ -3272,7 +3276,7 @@
 - [Čašník / čašníčka pre Grandhotel Starý Smokovec](https://haszno.com/hu/allasok/kulso/567297) – Tatry mountain resorts, a.s. – Starý Smokovec, Vysoké Tatry-Starý Smokovec · **82**
 - [Kuchár/kuchárka v Bistre IBA.TU v Starom Smokovci](https://haszno.com/hu/allasok/kulso/581989) – JAM Gastro s. r. o. – Starý Smokovec 18101, Vysoké Tatry-Starý Smokovec · **66**
 - [Rezervačný agent/agentka](https://haszno.com/hu/allasok/kulso/574752) – Kúpele Nový Smokovec a.s. – KÚPELE NOVÝ SMOKOVEC, a.s., Nový Smokovec, Vysoké Tatry-Starý Smokovec · **75**
-- [Barman/ka, čašník/čka - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/555733) – TRINITY HOTELS, s.r.o. – Vysoké Tatry-Starý Smokovec · **79**
+- [Barman/ka, čašník/čka - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/555733) – TRINITY HOTELS, s.r.o. – Vysoké Tatry-Starý Smokovec · **74**
 - [Kuchár / kuchárka pre Grandhotel Starý Smokovec](https://haszno.com/hu/allasok/kulso/588495) – Tatry mountain resorts, a.s. – Starý Smokovec, Vysoké Tatry-Starý Smokovec · **77**
 - [Brigáda - Koordinátor/ koordinátorka housekeepingu na zastupovanie](https://haszno.com/hu/allasok/kulso/588489) – Tatry mountain resorts, a.s. – Grandhotel Starý Smokovec, Starý Smokovec, Vysoké Tatry-Starý Smokovec · **79**
 - [Chyžná/chyžný](https://haszno.com/hu/allasok/kulso/592224) – Kúpele Nový Smokovec a.s. – KÚPELE NOVÝ SMOKOVEC, a.s., Nový Smokovec, Vysoké Tatry-Starý Smokovec · **75**
@@ -3287,7 +3291,7 @@
 - [Chyžný/chyžná Hotel FIS Štrbské Pleso](https://haszno.com/hu/allasok/kulso/585129) – Tatry mountain resorts, a.s. – Hotel FIS, K Vodopádom, Vysoké Tatry-Štrbské Pleso · **77**
 - [Zástupca/zástupkyňa šéfkuchára - vedúci/a zmeny pre hotel FIS Štrbské Pleso](https://haszno.com/hu/allasok/kulso/585612) – Tatry mountain resorts, a.s. – Hotel FIS, K Vodopádom, Vysoké Tatry-Štrbské Pleso · **79**
 - [Chyžná / Chyžný pre Grand Hotel Kempinski High Tatras](https://haszno.com/hu/allasok/kulso/592686) – Grand Hotel Kempinski High Tatras – Kúpeľná 6, Vysoké Tatry-Štrbské Pleso · **65**
-- [Kuchár / kuchárka](https://haszno.com/hu/allasok/kulso/585310) – KAFFEX spol.s r.o. Hotel Toliar Štrbské Pleso – Vysoké Tatry-Štrbské Pleso · **62**
+- [Kuchár / kuchárka](https://haszno.com/hu/allasok/kulso/585310) – KAFFEX spol.s r.o. Hotel Toliar Štrbské Pleso – Vysoké Tatry-Štrbské Pleso · **57**
 
 ## Vysoké Tatry-Tatranská Lomnica (6)
 
@@ -3395,7 +3399,7 @@
 - [Hľadáme novú posilu do tímu na pozíciu retušér - analytik pre sektory deformácia, elektrika, mechanika, interiér/exteriér (m/ž)](https://haszno.com/hu/allasok/kulso/609094) – Stellantis (Trnavská automobilka) – Automobilová, Zavar · **76**
 - [Global planner](https://haszno.com/hu/allasok/kulso/549854) – DATALOGIC SLOVAKIA, s.r.o. – DATALOGIC SLOVAKIA, s.r.o., Zavar · **80**
 - [Operátor](https://haszno.com/hu/allasok/kulso/547330) – DRAFTCOM s.r.o. – Prílohy, Zavar · **76**
-- [Hľadáme novú posilu do tímu na pozíciu retušér - analytik pre sektory deformácia, elektrika, mechanika, interiér/exteriér (m/ž)](https://haszno.com/hu/allasok/kulso/566469) – Stellantis (Trnavská automobilka) – Automobilová, Zavar · **74**
+- [Hľadáme novú posilu do tímu na pozíciu retušér - analytik pre sektory deformácia, elektrika, mechanika, interiér/exteriér (m/ž)](https://haszno.com/hu/allasok/kulso/566469) – Stellantis (Trnavská automobilka) – Automobilová, Zavar · **69**
 - [Operátor/Operátorka výroby - – práca na prípravku a zváranie MIG](https://haszno.com/hu/allasok/kulso/567216) – COS s.r.o. – CT Park, Prílohy, Zavar, Trnava Region · **80**
 - [Pracuj ako teamleader pri výmene foriem v Zavare so skvelou mzdou 1750€.](https://haszno.com/hu/allasok/kulso/574996) – INDEX NOSLUŠ s.r.o. – Zavar · **76**
 - [Stabilná práca a skvelá mzda až 1960€, pre elektrotechnika §21 alebo §22, Zavar pri Trnave.](https://haszno.com/hu/allasok/kulso/574694) – INDEX NOSLUŠ s.r.o. – Zavar · **73**
@@ -3501,7 +3505,7 @@
 ## Zohor (3)
 
 - [Plánovač/ka výroby v technologicky zaujímavej firme (ž/m)](https://haszno.com/hu/allasok/kulso/548773) – XIMEA s.r.o. – Lozornianska 41, Zohor · **75**
-- [Strojník/čka kolesového nakladača (Zohor) - Nová Hala MBÚ](https://haszno.com/hu/allasok/kulso/581973) – FCC Environment – Spoľahlivé služby komplexného odpadového hospodárstva – Bratislavská, Zohor · **71**
+- [Strojník/čka kolesového nakladača (Zohor) - Nová Hala MBÚ](https://haszno.com/hu/allasok/kulso/581973) – FCC Environment – Spoľahlivé služby komplexného odpadového hospodárstva – Bratislavská, Zohor · **66**
 - [Vodič/Vodička NAD - obsluha priemyselných zákazníkov Zohor](https://haszno.com/hu/allasok/kulso/592599) – FCC Environment – Spoľahlivé služby komplexného odpadového hospodárstva – Zohor · **69**
 
 ## Zuberec (3)

@@ -91,9 +91,9 @@ Haszno Score: **80**/100
 
 ## Gymnázium V. B. Nedožerského (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Účtovník/účtovníčka - rozpočtár/rozpočtárka](https://haszno.com/hu/allasok/kulso/585275) – Gymnázium Vavrinca Benedikta Nedožerského, Matice slovenskej, Prievidza · **64**
+- [Účtovník/účtovníčka - rozpočtár/rozpočtárka](https://haszno.com/hu/allasok/kulso/585275) – Gymnázium Vavrinca Benedikta Nedožerského, Matice slovenskej, Prievidza · **59**
 
 ## HILKA Point, a. s. (2)
 

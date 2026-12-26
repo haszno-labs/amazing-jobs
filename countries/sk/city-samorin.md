@@ -73,9 +73,9 @@ Haszno Score: **67**/100
 
 ## Kaufland Slovenská republika v.o.s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Brigádnik - študent (m/ž) - obchodný dom v Šamoríne (Mliečno)](https://haszno.com/hu/allasok/kulso/545393) – Šamorín · **67**
+- [Brigádnik - študent (m/ž) - obchodný dom v Šamoríne (Mliečno)](https://haszno.com/hu/allasok/kulso/545393) – Šamorín · **62**
 
 ## Lekárne Dr.Max (1)
 

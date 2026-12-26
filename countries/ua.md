@@ -1,15 +1,19 @@
 # Ukraine – Ukrajna
 
-42 open jobs · 29 companies · Haszno Score 72/100
+43 open jobs · 30 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior AI Agent Engineer](https://haszno.com/hu/allasok/kulso/696518) – PwC Ukraine – Lviv, Ukraine · **71** · 🆕
+
 ## Alcor (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **73**
-- [Senior Software Engineer (Capture Tam, GO)](https://haszno.com/hu/allasok/kulso/521266) – Ukraine · **68**
+- [Senior Software Engineer (Capture Tam, GO)](https://haszno.com/hu/allasok/kulso/521266) – Ukraine · **66**
 
 ## BetterMe (3)
 
@@ -146,6 +150,12 @@ Haszno Score: **65**/100
 Haszno Score: **76**/100
 
 - [Product Marketing Lead (B2B SaaS)](https://haszno.com/hu/allasok/kulso/481360) – Ukraine · **76**
+
+## PwC Ukraine (1)
+
+Haszno Score: **71**/100
+
+- [Senior AI Agent Engineer](https://haszno.com/hu/allasok/kulso/696518) – Lviv, Ukraine · **71** · 🆕
 
 ## REW Technology (1)
 

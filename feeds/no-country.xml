@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T12:11:31.032Z</updated>
+  <updated>2026-12-26T13:11:29.734Z</updated>
+  <entry>
+    <title>Senior Agentic AI Engineer — Healthcare AI – Deloitte</title>
+    <id>https://haszno.com/hu/allasok/kulso/696520</id>
+    <link href="https://haszno.com/hu/allasok/kulso/696520"/>
+    <published>2026-12-26T12:43:08.274Z</published>
+    <updated>2026-12-26T12:43:08.274Z</updated>
+    <summary>Pittsburgh, PA · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Agentic AI Engineer — Healthcare AI – Deloitte</title>
+    <id>https://haszno.com/hu/allasok/kulso/696519</id>
+    <link href="https://haszno.com/hu/allasok/kulso/696519"/>
+    <published>2026-12-26T12:43:08.271Z</published>
+    <updated>2026-12-26T12:43:08.271Z</updated>
+    <summary>Greater Indianapolis · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Lead, AI Engineer – Bain &amp; Company</title>
     <id>https://haszno.com/hu/allasok/kulso/695455</id>
@@ -83,8 +99,8 @@
     <id>https://haszno.com/hu/allasok/kulso/686991</id>
     <link href="https://haszno.com/hu/allasok/kulso/686991"/>
     <published>2026-12-26T04:41:12.151Z</published>
-    <updated>2026-12-26T04:41:12.151Z</updated>
-    <summary>Peoria, IL · Haszno Score 71/100</summary>
+    <updated>2026-12-26T13:11:29.734Z</updated>
+    <summary>Peoria, IL · Haszno Score 74/100</summary>
   </entry>
   <entry>
     <title>LLM / GenAI Engineer – Evlo AI</title>
@@ -389,21 +405,5 @@
     <published>2026-12-25T21:31:28.000Z</published>
     <updated>2026-12-25T21:31:28.000Z</updated>
     <summary>Bulgaria, Poland, Romania, Spain, United Kingdom · Haszno Score 88/100</summary>
-  </entry>
-  <entry>
-    <title>Executive Director, HEOR Modeling – Parexel</title>
-    <id>https://haszno.com/hu/allasok/kulso/684534</id>
-    <link href="https://haszno.com/hu/allasok/kulso/684534"/>
-    <published>2026-12-25T21:31:27.000Z</published>
-    <updated>2026-12-25T21:31:27.000Z</updated>
-    <summary>Ireland, United Kingdom · Haszno Score 80/100</summary>
-  </entry>
-  <entry>
-    <title>UGC Creator - Ivory Coast – Falcon Funded</title>
-    <id>https://haszno.com/hu/allasok/kulso/684533</id>
-    <link href="https://haszno.com/hu/allasok/kulso/684533"/>
-    <published>2026-12-25T21:31:27.000Z</published>
-    <updated>2026-12-25T21:31:27.000Z</updated>
-    <summary>Côte d'Ivoire · Haszno Score 75/100</summary>
   </entry>
 </feed>

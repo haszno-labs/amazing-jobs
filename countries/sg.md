@@ -1,10 +1,10 @@
 # Singapore – Szingapúr
 
-73 open jobs · 48 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+72 open jobs · 47 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – BJAK – Singapore · remote · **78** · 🆕
 - [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Paddle – Singapore · remote · **80** · 🆕
@@ -13,7 +13,6 @@
 - [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – GovTech Singapore – Singapore · **68** · 🆕
 - [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Cloudera – Singapore · remote · **76** · 🆕
 - [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/680090) – Quantum Machines – Singapore · **76** · 🆕
-- [Strategic Advisory Services Senior Consultant (Remote, SGP)](https://haszno.com/hu/allasok/kulso/675574) – Crowdstrike – Singapore · **77** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -70,15 +69,9 @@ Haszno Score: **76**/100
 Haszno Score: **76**/100
 
 - [Senior Threat Emulation &amp; Exposure Consultant](https://haszno.com/hu/allasok/kulso/675641) – Singapore · **77**
-- [Strategic Advisory Services Senior Consultant (Remote, SGP)](https://haszno.com/hu/allasok/kulso/675574) – Singapore · **77** · 🆕
+- [Strategic Advisory Services Senior Consultant (Remote, SGP)](https://haszno.com/hu/allasok/kulso/675574) – Singapore · **77**
 - [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Singapore · **77**
 - [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Singapore · **72**
-
-## D2L (1)
-
-Haszno Score: **71**/100
-
-- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/460120) – Singapore · remote · **71**
 
 ## Elliott Moss Consulting (1)
 
@@ -147,9 +140,9 @@ Haszno Score: **69**/100
 
 ## HubSpot (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Account Executive, Enterprise - North Asia](https://haszno.com/hu/allasok/kulso/525144) – Singapore · remote · **72**
+- [Account Executive, Enterprise - North Asia](https://haszno.com/hu/allasok/kulso/525144) – Singapore · remote · **70**
 
 ## Illumina (1)
 

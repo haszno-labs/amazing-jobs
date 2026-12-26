@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/nl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T11:11:40.191Z</updated>
+  <updated>2026-12-26T13:11:29.734Z</updated>
   <entry>
     <title>Junior Engineer next-generation Customer Solutions – Deloitte</title>
     <id>https://haszno.com/hu/allasok/kulso/693695</id>
@@ -13,6 +13,14 @@
     <published>2026-12-26T08:44:44.643Z</published>
     <updated>2026-12-26T08:44:44.643Z</updated>
     <summary>Amsterdam, North Holland, Netherlands · remote · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Mid Market Account Executive - Benelux – Samsara</title>
+    <id>https://haszno.com/hu/allasok/kulso/696082</id>
+    <link href="https://haszno.com/hu/allasok/kulso/696082"/>
+    <published>2026-12-26T07:22:18.000Z</published>
+    <updated>2026-12-26T07:22:18.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>TESTING GCF FUNCTIONS NL – Sopra Steria</title>
@@ -397,13 +405,5 @@
     <published>2026-12-20T09:16:31.000Z</published>
     <updated>2026-12-20T09:16:31.000Z</updated>
     <summary>remote · Haszno Score 81/100</summary>
-  </entry>
-  <entry>
-    <title>Sr. Sales Systems Engineer – Veeam Software</title>
-    <id>https://haszno.com/hu/allasok/kulso/533907</id>
-    <link href="https://haszno.com/hu/allasok/kulso/533907"/>
-    <published>2026-12-20T04:08:01.000Z</published>
-    <updated>2026-12-24T08:11:34.574Z</updated>
-    <summary>Netherlands · Haszno Score 72/100</summary>
   </entry>
 </feed>

@@ -1,11 +1,12 @@
 # China – Kína
 
-66 open jobs · 43 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+67 open jobs · 43 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – Welo Global – China · remote · **83** · 🆕
 - [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – 成都创信信息技术有限公司 – Qingdao, Shandong, China · **78** · 🆕
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – BJAK – China · remote · **78** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – BJAK – China · remote · **78** · 🆕
@@ -16,7 +17,6 @@
 - [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – BJAK – China · remote · **80** · 🆕
 - [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – CENTRIC SOFTWARE INC – China · **83** · 🆕
 - [Remote Chinese to English Game Localization Specialist](https://haszno.com/hu/allasok/kulso/680103) – TransPerfect – China · **80** · 🆕
-- [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Airbnb – Beijing, China · **74** · 🆕
 
 ## ABB (1)
 
@@ -54,7 +54,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Beijing, China · **74** · 🆕
+- [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Beijing, China · **74**
 - [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Beijing, China · **74**
 
 ## Amgen (1)
@@ -254,10 +254,11 @@ Haszno Score: **70**/100
 
 - [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – China · **70**
 
-## Welo Global (3)
+## Welo Global (4)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
+- [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – China · remote · **83** · 🆕
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/602800) – China · **75**
 - [Bellatrix\: Japanese &gt; Korean Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508680) – China · remote · **74**
 - [Bellatrix\: Japanese &gt; Simplified Chinese Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508679) – China · remote · **74**

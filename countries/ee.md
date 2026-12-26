@@ -1372,7 +1372,7 @@ Haszno Score: **52**/100
 - [Tallinna kaupluse juht](https://haszno.com/hu/allasok/kulso/611124) – Estonia · **51**
 - [Kaupluse töötaja Sindi Maximas](https://haszno.com/hu/allasok/kulso/611043) – Estonia · **51**
 - [Vahetuse vanem Nõmme Maximas](https://haszno.com/hu/allasok/kulso/611042) – Estonia · **51**
-- [Toidukaupade kategooriajuht](https://haszno.com/hu/allasok/kulso/592477) – Estonia · **51**
+- [Toidukaupade kategooriajuht](https://haszno.com/hu/allasok/kulso/592477) – Estonia · **46**
 - [Vahetuse juht Kuressaare Maximas](https://haszno.com/hu/allasok/kulso/592456) – Estonia · **51**
 - [Kaupluse töötaja Haabersti Maximas](https://haszno.com/hu/allasok/kulso/592358) – Estonia · **54**
 - [Viimsi XX Maxima kaupluse töötaja](https://haszno.com/hu/allasok/kulso/592355) – Estonia · **54**
@@ -1869,7 +1869,7 @@ Haszno Score: **69**/100
 - [Teenindaja (osaline koormus) - Paide Rimi Mini](https://haszno.com/hu/allasok/kulso/592309) – Estonia · **70**
 - [Ekspresskuller (käsundusleping) - Lasnamäe Centrumi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592308) – Estonia · **70**
 - [Teenindaja (värske osakond, tähtajaline leping) - Peterburi Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592268) – Estonia · **70**
-- [Kaupluse laopidaja (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592174) – Estonia · **70**
+- [Kaupluse laopidaja (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/592174) – Estonia · **65**
 - [Teenindaja (värske osakond) - Tartu Kesklinna Rimi Mini](https://haszno.com/hu/allasok/kulso/592170) – Estonia · **70**
 - [Teenindaja - Pärnu Martensi Rimi Mini](https://haszno.com/hu/allasok/kulso/592044) – Estonia · **70**
 - [Teenindaja - Telliskivi Rimi Supermarket](https://haszno.com/hu/allasok/kulso/592042) – Estonia · **70**

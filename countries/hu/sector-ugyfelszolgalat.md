@@ -50,9 +50,9 @@ Haszno Score: **78**/100
 
 ## Avl (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [IT Helpdesk specialist](https://haszno.com/hu/allasok/kulso/532435) – Érd · **65**
+- [IT Helpdesk specialist](https://haszno.com/hu/allasok/kulso/532435) – Érd · **63**
 
 ## Bebusch Hungaria Kft. (1)
 
@@ -659,9 +659,9 @@ Haszno Score: **73**/100
 
 ## Trans Sped Container Logistic Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Fuvarszervező(diszpécser)-német nyelvtudással](https://haszno.com/hu/allasok/kulso/524241) – Budapest · **78**
+- [Fuvarszervező(diszpécser)-német nyelvtudással](https://haszno.com/hu/allasok/kulso/524241) – Budapest · **76**
 
 ## Transcom Hungary Kft. (4)
 

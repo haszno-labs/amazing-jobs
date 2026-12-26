@@ -1,11 +1,12 @@
 # Canada – Kanada
 
-428 open jobs · 254 companies · Haszno Score 73/100 · 🆕 38 new in 24 h
+422 open jobs · 255 companies · Haszno Score 73/100 · 🆕 37 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
 
+- [Underwriter, Mortgages](https://haszno.com/hu/allasok/kulso/696314) – Neo Financial – Canada · remote · **73** · 🆕
 - [Remote Insurance Account Representative](https://haszno.com/hu/allasok/kulso/689663) – AO Central – Canada · **75** · 🆕
 - [Remote Insurance Benefits Liaison](https://haszno.com/hu/allasok/kulso/689664) – AO Central – Canada · **75** · 🆕
 - [Remote Family Benefits Planner](https://haszno.com/hu/allasok/kulso/689667) – AO Central – Canada · **75** · 🆕
@@ -42,8 +43,6 @@
 - [HR &amp; Finance Administrator](https://haszno.com/hu/allasok/kulso/680056) – Mud Club Inc. – Canada · **78** · 🆕
 - [Senior Legal Counsel](https://haszno.com/hu/allasok/kulso/680138) – Postmedia Network Inc. – Canada · **78** · 🆕
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/676914) – EvenUp – Toronto, Ontario, Canada · **75** · 🆕
-- [Health Provider Relations Representative – Contact Centre](https://haszno.com/hu/allasok/kulso/675599) – Medavie Blue Cross – Canada · **70** · 🆕
-- [Communications &amp; Engagement Lead](https://haszno.com/hu/allasok/kulso/675604) – CBI Home Health – Canada · **70** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -90,14 +89,12 @@ Haszno Score: **68**/100
 
 - [Delivery Architect, Canada](https://haszno.com/hu/allasok/kulso/602839) – Canada · **68**
 
-## Alimentiv (4)
+## Alimentiv (2)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
 - [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/630776) – Canada · remote · **83**
 - [Senior Project Manager, IT](https://haszno.com/hu/allasok/kulso/630773) – Canada · remote · **83**
-- [Accounting Coordinator](https://haszno.com/hu/allasok/kulso/455802) – Canada · remote · **76**
-- [eCOA Coordinator](https://haszno.com/hu/allasok/kulso/455797) – Canada · remote · **78**
 
 ## AlphaSense (1)
 
@@ -305,7 +302,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Communications &amp; Engagement Lead](https://haszno.com/hu/allasok/kulso/675604) – Canada · **70** · 🆕
+- [Communications &amp; Engagement Lead](https://haszno.com/hu/allasok/kulso/675604) – Canada · **70**
 
 ## CD PROJEKT RED (1)
 
@@ -414,9 +411,9 @@ Haszno Score: **70**/100
 
 ## Crescendo.ai (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Solutions Engineer (Canada)](https://haszno.com/hu/allasok/kulso/521260) – Canada · **65**
+- [Solutions Engineer (Canada)](https://haszno.com/hu/allasok/kulso/521260) – Canada · **63**
 
 ## Cresta (1)
 
@@ -920,9 +917,9 @@ Haszno Score: **75**/100
 
 ## Limbic (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Senior Full-stack Engineer](https://haszno.com/hu/allasok/kulso/520904) – Canada · remote · **71**
+- [Senior Full-stack Engineer](https://haszno.com/hu/allasok/kulso/520904) – Canada · remote · **73**
 
 ## Lincoln Electric (1)
 
@@ -998,7 +995,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Health Provider Relations Representative – Contact Centre](https://haszno.com/hu/allasok/kulso/675599) – Canada · **70** · 🆕
+- [Health Provider Relations Representative – Contact Centre](https://haszno.com/hu/allasok/kulso/675599) – Canada · **70**
 
 ## Meter (1)
 
@@ -1102,6 +1099,12 @@ Haszno Score: **81**/100
 
 - [Freelancer, Content Producer - Health and Physical Education (9-12)](https://haszno.com/hu/allasok/kulso/657565) – Canada · **81**
 - [Freelancer, Program Specialist and Subject Matter Expert - Health &amp; Physical Ed](https://haszno.com/hu/allasok/kulso/657560) – Canada · **81**
+
+## Neo Financial (1)
+
+Haszno Score: **73**/100
+
+- [Underwriter, Mortgages](https://haszno.com/hu/allasok/kulso/696314) – Canada · remote · **73** · 🆕
 
 ## NerdWallet (3)
 
@@ -1226,7 +1229,7 @@ Haszno Score: **73**/100
 - [(Canada) Learning Designer](https://haszno.com/hu/allasok/kulso/661514) – Canada · remote · **76**
 - [Event Manager (Canada)](https://haszno.com/hu/allasok/kulso/602781) – Canada · **70**
 
-## PolicyMe (9)
+## PolicyMe (8)
 
 Haszno Score: **73**/100
 
@@ -1238,7 +1241,6 @@ Haszno Score: **73**/100
 - [Customer Success Specialist](https://haszno.com/hu/allasok/kulso/468486) – Canada · remote · **75**
 - [Growth Marketing Engineer](https://haszno.com/hu/allasok/kulso/468472) – Canada · remote · **73**
 - [Growth Associate](https://haszno.com/hu/allasok/kulso/468467) – Canada · remote · **73**
-- [Home &amp; Auto Insurance Advisor](https://haszno.com/hu/allasok/kulso/455793) – Canada · remote · **71**
 
 ## Postmedia Network Inc. (1)
 
@@ -1310,11 +1312,11 @@ Haszno Score: **71**/100
 
 ## Samsara (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/569301) – Canada · **72**
 - [Senior Applied Scientist](https://haszno.com/hu/allasok/kulso/551655) – Canada · **72**
-- [Senior Software Engineer I](https://haszno.com/hu/allasok/kulso/521306) – Canada · **72**
+- [Senior Software Engineer I](https://haszno.com/hu/allasok/kulso/521306) – Canada · **70**
 - [Applied Scientist, Safety AI](https://haszno.com/hu/allasok/kulso/477212) – Canada · **70**
 
 ## Sargent &amp; Lundy (1)
@@ -1667,18 +1669,14 @@ Haszno Score: **65**/100
 
 - [Indirect Tax Manager](https://haszno.com/hu/allasok/kulso/496560) – Canada · **65**
 
-## Workleap (8)
+## Workleap (4)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Software Development Manager - ShareGate](https://haszno.com/hu/allasok/kulso/652070) – Canada · remote · **80**
 - [Senior Application Security Specialist](https://haszno.com/hu/allasok/kulso/647880) – Canada · **77**
 - [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/647426) – Canada · remote · **76**
 - [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/538009) – Canada · **72**
-- [Channel Account Manager - ShareGate](https://haszno.com/hu/allasok/kulso/460128) – Canada · remote · **71**
-- [Senior Application Security Specialist](https://haszno.com/hu/allasok/kulso/460117) – Canada · remote · **73**
-- [Senior Demand Generation Manager - Workleap](https://haszno.com/hu/allasok/kulso/460108) – Canada · remote · **73**
-- [Senior Frontend Developer (React) - ShareGate](https://haszno.com/hu/allasok/kulso/460101) – Canada · remote · **75**
 
 ## WorkStaff360 (3)
 

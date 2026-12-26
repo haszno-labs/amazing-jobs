@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/fr.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T08:11:35.101Z</updated>
+  <updated>2026-12-26T13:11:29.734Z</updated>
   <entry>
     <title>TESTJERFORMATIONSUPPORT – Sopra Steria</title>
     <id>https://haszno.com/hu/allasok/kulso/689761</id>
@@ -109,6 +109,14 @@
     <published>2026-12-26T06:09:00.000Z</published>
     <updated>2026-12-26T06:09:00.000Z</updated>
     <summary>France · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Contract Senior Software Engineer, Firefox – Mozilla</title>
+    <id>https://haszno.com/hu/allasok/kulso/696093</id>
+    <link href="https://haszno.com/hu/allasok/kulso/696093"/>
+    <published>2026-12-26T05:21:15.000Z</published>
+    <updated>2026-12-26T05:21:15.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Ingénieur IA générative (LLM) confirmé (H/F) – RMT Labs</title>
@@ -397,13 +405,5 @@
     <published>2026-12-24T23:51:04.000Z</published>
     <updated>2026-12-24T23:51:04.000Z</updated>
     <summary>Franta · Haszno Score 84/100</summary>
-  </entry>
-  <entry>
-    <title>Responsable du pilotage opérationnel – Transformation… – LVMH Moët Hennessy Louis Vuitton SE</title>
-    <id>https://haszno.com/hu/allasok/kulso/683112</id>
-    <link href="https://haszno.com/hu/allasok/kulso/683112"/>
-    <published>2026-12-24T23:50:48.000Z</published>
-    <updated>2026-12-24T23:50:48.000Z</updated>
-    <summary>Franta · Haszno Score 82/100</summary>
   </entry>
 </feed>

@@ -90,9 +90,9 @@ Haszno Score: **71**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Technológ / Technologička – tvárnenie a obrábanie kovov](https://haszno.com/hu/allasok/kulso/544413) – Bánovce nad Bebravou · **63**
+- [Technológ / Technologička – tvárnenie a obrábanie kovov](https://haszno.com/hu/allasok/kulso/544413) – Bánovce nad Bebravou · **58**
 - [3D Technik/čka kvality](https://haszno.com/hu/allasok/kulso/543943) – Bánovce nad Bebravou · **69**
 
 ## MAN Components s.r.o. (1)

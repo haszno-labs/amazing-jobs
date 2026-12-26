@@ -18,9 +18,9 @@ Haszno Score: **74**/100
 
 ## Customer Service World k. s. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Kundenberater / in / Deutsche Sprache / Technische Abteilung](https://haszno.com/hu/allasok/kulso/581830) – Heimarbeit · **66**
+- [Kundenberater / in / Deutsche Sprache / Technische Abteilung](https://haszno.com/hu/allasok/kulso/581830) – Heimarbeit · **61**
 
 ## DanubePay, a. s. (1)
 
@@ -215,6 +215,6 @@ Haszno Score: **85**/100
 
 ## Wolt Slovensko s. r. o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Support Associate (Part Time)](https://haszno.com/hu/allasok/kulso/581780) – Remote work · **77**
+- [Support Associate (Part Time)](https://haszno.com/hu/allasok/kulso/581780) – Remote work · **72**

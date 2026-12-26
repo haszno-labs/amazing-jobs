@@ -5441,9 +5441,9 @@ Haszno Score: **62**/100
 
 ## uLékaře.cz s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Chief Commercial Officer](https://haszno.com/hu/allasok/kulso/545240) – Praha · **73**
+- [Chief Commercial Officer](https://haszno.com/hu/allasok/kulso/545240) – Praha · **68**
 - [Sales Consultant uLékaře.cz](https://haszno.com/hu/allasok/kulso/540881) – Praha · **78**
 
 ## ULTRA MARINE EUROPE s.r.o. (1)

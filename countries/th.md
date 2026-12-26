@@ -51,9 +51,9 @@ Haszno Score: **74**/100
 
 ## Halter (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Process Quality Engineer, SMT and Electronics Assembly](https://haszno.com/hu/allasok/kulso/525140) – Thailand · remote · **73**
+- [Process Quality Engineer, SMT and Electronics Assembly](https://haszno.com/hu/allasok/kulso/525140) – Thailand · remote · **71**
 
 ## Osotspa (2)
 

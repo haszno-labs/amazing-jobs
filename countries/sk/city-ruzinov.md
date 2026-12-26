@@ -1,11 +1,12 @@
 # Ružinov · Slovakia – Szlovákia
 
-94 open jobs · 76 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+95 open jobs · 77 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – SHP SK s.r.o., odštěpný závod – Galvaniho 16615/15b, Ružinov · **79** · 🆕
 - [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/682991) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
 
 ## AGEL SK a.s. (2)
@@ -353,6 +354,12 @@ Haszno Score: **62**/100
 
 - [Operátor/ka monitorovacieho strediska](https://haszno.com/hu/allasok/kulso/594930) – Ružinov · **62**
 
+## SHP SK s.r.o., odštěpný závod (1)
+
+Haszno Score: **79**/100
+
+- [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – Galvaniho 16615/15b, Ružinov · **79** · 🆕
+
 ## Shvets clinic s. r. o. (1)
 
 Haszno Score: **59**/100
@@ -386,9 +393,9 @@ Haszno Score: **75**/100
 
 ## Starbucks (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **69**
+- [STARBUCKS Bratislava Central hľadá nových baristov na DOBPŠ!](https://haszno.com/hu/allasok/kulso/579023) – Ružinov · **64**
 
 ## Storge SK s. r. o. (1)
 
@@ -459,9 +466,9 @@ Haszno Score: **79**/100
 
 ## WESTech, spol. s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Key Account Manager – Retail/etail](https://haszno.com/hu/allasok/kulso/592114) – Galvaniho 7, Ružinov · **69**
+- [Key Account Manager – Retail/etail](https://haszno.com/hu/allasok/kulso/592114) – Galvaniho 7, Ružinov · **64**
 
 ## XXXLutz (1)
 

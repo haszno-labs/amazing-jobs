@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,186 open jobs · 1,094 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+4,185 open jobs · 1,094 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2078,10 +2078,10 @@ Haszno Score: **62**/100
 
 ## Synergie Filiale di Busto Arsizio (3)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
 - [IMPIEGATO/A BACK OFFICE](https://haszno.com/hu/allasok/kulso/616438) – Busto Arsizio (VA) · **60**
-- [ADDETTO/A BACK OFFICE](https://haszno.com/hu/allasok/kulso/566042) – Busto Arsizio (VA) · **58**
+- [ADDETTO/A BACK OFFICE](https://haszno.com/hu/allasok/kulso/566042) – Busto Arsizio (VA) · **53**
 - [ADDETTO / A VENDITE - PANIFICIO](https://haszno.com/hu/allasok/kulso/556762) – Busto Arsizio (VA) · **58**
 
 ## Synergie Filiale di Cantù (1)

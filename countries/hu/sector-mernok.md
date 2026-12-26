@@ -187,9 +187,9 @@ Haszno Score: **70**/100
 
 ## Deligo (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Integrations Engineer](https://haszno.com/hu/allasok/kulso/583587) – Budapest · remote · **80**
+- [Integrations Engineer](https://haszno.com/hu/allasok/kulso/583587) – Budapest · remote · **77**
 - [Hardware Assembly Technician](https://haszno.com/hu/allasok/kulso/583585) – Budapest · remote · **87**
 
 ## Delut Kft. (1)
