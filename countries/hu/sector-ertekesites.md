@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-467 open jobs · 268 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+468 open jobs · 269 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -84,9 +84,9 @@ Haszno Score: **78**/100
 
 ## Aranyablak Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Szakáruházi értékesítő-eladó Miskolc](https://haszno.com/hu/allasok/kulso/532536) – Miskolc · **78**
+- [Szakáruházi értékesítő-eladó Miskolc](https://haszno.com/hu/allasok/kulso/532536) – Miskolc · **76**
 - [Szakáruházi értékesítő-eladó Szolnok](https://haszno.com/hu/allasok/kulso/516035) – Szolnok · **76**
 
 ## Argento Kft. (1)
@@ -263,6 +263,12 @@ Haszno Score: **66**/100
 
 - [Junior Account Manager](https://haszno.com/hu/allasok/kulso/569865) – Budapest · **66**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/569863) – Budapest · **66**
+
+## BYD EUROPE (1)
+
+Haszno Score: **75**/100
+
+- [Head of Sales Hungary](https://haszno.com/hu/allasok/kulso/709385) – Budapest · **75**
 
 ## Canonical (2)
 

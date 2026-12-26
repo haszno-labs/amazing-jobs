@@ -781,9 +781,9 @@ Haszno Score: **65**/100
 
 ## Kifli.hu (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/624983) – Budapest · **69**
+- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/624983) – Budapest · **64**
 
 ## knuspr (1)
 

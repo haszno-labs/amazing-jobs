@@ -349,9 +349,9 @@ Haszno Score: **70**/100
 
 ## Kenny Habetz Injury Law (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Case Manager (Personal Injury) - Latin America](https://haszno.com/hu/allasok/kulso/529618) – Mexico · **68**
+- [Case Manager (Personal Injury) - Latin America](https://haszno.com/hu/allasok/kulso/529618) – Mexico · **66**
 
 ## Kinsta (1)
 
@@ -405,9 +405,9 @@ Haszno Score: **72**/100
 
 ## Nixtla (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [GTM Engineer](https://haszno.com/hu/allasok/kulso/529621) – Mexico · **70**
+- [GTM Engineer](https://haszno.com/hu/allasok/kulso/529621) – Mexico · **68**
 
 ## Onebeat (1)
 
@@ -455,9 +455,9 @@ Haszno Score: **82**/100
 
 ## Prointegrate (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Registered Nurse](https://haszno.com/hu/allasok/kulso/529672) – Mexico · **72**
+- [Registered Nurse](https://haszno.com/hu/allasok/kulso/529672) – Mexico · **70**
 
 ## Proper AI (4)
 

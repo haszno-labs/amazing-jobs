@@ -1,6 +1,6 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-36 open jobs · 23 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+36 open jobs · 23 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -98,10 +98,10 @@ Haszno Score: **74**/100
 
 ## Productive Playhouse (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Bilingual Project Contributor (Slovak / English)](https://haszno.com/hu/allasok/kulso/571504) – Slovakia · remote · **80**
-- [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Slovakia · remote · **82**
+- [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Slovakia · remote · **77**
 
 ## radixal s.r.o. (1)
 

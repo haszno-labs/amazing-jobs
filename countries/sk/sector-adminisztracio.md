@@ -1149,9 +1149,9 @@ Haszno Score: **69**/100
 
 ## Lepšia Práca (1)
 
-Haszno Score: **66**/100
+Haszno Score: **71**/100
 
-- [Administratíva a starostlivosť o klientov – Allianz Prešov (Ing. Ladislav Domonkoš MBA - Manažér Allianz SP)](https://haszno.com/hu/allasok/kulso/574716) – Čapajevova 30, Prešov · **66**
+- [Administratíva a starostlivosť o klientov – Allianz Prešov (Ing. Ladislav Domonkoš MBA - Manažér Allianz SP)](https://haszno.com/hu/allasok/kulso/574716) – Čapajevova 30, Prešov · **71**
 
 ## Letisko M.R.Štefánika - Airport Bratislava, a.s. (BTS) (1)
 

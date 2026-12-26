@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,285 open jobs · 1,621 companies · Haszno Score 73/100 · 🆕 50 new in 24 h
+5,284 open jobs · 1,620 companies · Haszno Score 73/100 · 🆕 50 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3365,12 +3365,6 @@ Haszno Score: **75**/100
 - [Licensing Coordinator (Contractor)](https://haszno.com/hu/allasok/kulso/531869) – remote · **82**
 - [Licensing Coordinator (Contractor)](https://haszno.com/hu/allasok/kulso/518295) – Worldwide · remote · **73**
 - [Russian Pedagogy Expert (Pedagogy)](https://haszno.com/hu/allasok/kulso/228904) – remote · **70**
-
-## Dust (1)
-
-Haszno Score: **75**/100
-
-- [Head of Revenue Marketing](https://haszno.com/hu/allasok/kulso/162199) – London, Paris · **75**
 
 ## Dwelly (2)
 

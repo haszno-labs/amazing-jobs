@@ -80,11 +80,11 @@ Haszno Score: **69**/100
 
 ## CATL Debrecen (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – Debrecen · **76** · 🆕
 - [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **76**
-- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **76**
+- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **71**
 - [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **69**
 
 ## CEE Chamber (2)

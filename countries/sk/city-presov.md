@@ -311,10 +311,10 @@ Haszno Score: **78**/100
 
 ## Lepšia Práca (3)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
 - [Chyžná (Pantei, s.r.o.)](https://haszno.com/hu/allasok/kulso/595166) – Prešov · **65**
-- [Administratíva a starostlivosť o klientov – Allianz Prešov (Ing. Ladislav Domonkoš MBA - Manažér Allianz SP)](https://haszno.com/hu/allasok/kulso/574716) – Čapajevova 30, Prešov · **66**
+- [Administratíva a starostlivosť o klientov – Allianz Prešov (Ing. Ladislav Domonkoš MBA - Manažér Allianz SP)](https://haszno.com/hu/allasok/kulso/574716) – Čapajevova 30, Prešov · **71**
 - [Pracovník oddelenia služieb zákazníkom (operátor callcentra) (UNIZDRAV Prešov, s.r.o.)](https://haszno.com/hu/allasok/kulso/554641) – Lastovičia 7, Šalgovík, Prešov · **72**
 
 ## LONGLEGS s. r. o. (1)

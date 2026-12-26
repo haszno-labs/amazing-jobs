@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-238 open jobs · 37 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+240 open jobs · 37 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -192,10 +192,12 @@ Haszno Score: **73**/100
 
 - [Regional Sales Manager- Public Sector](https://haszno.com/hu/allasok/kulso/509092) – Switzerland · **73**
 
-## Roche (66)
+## Roche (68)
 
 Haszno Score: **72**/100
 
+- [Packaging &amp; Distribution Engineer (temporary, Digital…](https://haszno.com/hu/allasok/kulso/708873) – Elvetia · **76**
+- [Bioassay Laboratory Associate (2-Year Temporary Contract,…](https://haszno.com/hu/allasok/kulso/708871) – Elvetia · **76**
 - [Head Chef – Restaurant Panorama (m/w/d), 100%](https://haszno.com/hu/allasok/kulso/670614) – Elvetia · **74**
 - [Global Insights Solution Manager - Account Insights](https://haszno.com/hu/allasok/kulso/633522) – Elvetia · **76**
 - [Congresses &amp; Events Manager](https://haszno.com/hu/allasok/kulso/633444) – Elvetia · **74**

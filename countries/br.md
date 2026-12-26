@@ -1018,10 +1018,10 @@ Haszno Score: **65**/100
 
 ## Perform (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/639774) – São Paulo, Brazil · remote · **76**
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/585434) – São Paulo, Brazil · remote · **74**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/585434) – São Paulo, Brazil · remote · **69**
 
 ## Pitang (1)
 
@@ -1080,9 +1080,9 @@ Haszno Score: **65**/100
 
 ## RWS Group (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Brazilian Portuguese - Politics Subject Matter Expert (SME)](https://haszno.com/hu/allasok/kulso/529591) – Brazil · **72**
+- [Brazilian Portuguese - Politics Subject Matter Expert (SME)](https://haszno.com/hu/allasok/kulso/529591) – Brazil · **70**
 
 ## Saint-Gobain Brasil (1)
 

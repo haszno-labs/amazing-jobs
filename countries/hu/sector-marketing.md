@@ -532,9 +532,9 @@ Haszno Score: **70**/100
 
 ## Naos Hungary Kft. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Orvos- és patikalátogató – Dermokozmetikum &amp; Prémium bőrápolás](https://haszno.com/hu/allasok/kulso/178454) – Hungary · **62**
+- [Orvos- és patikalátogató – Dermokozmetikum &amp; Prémium bőrápolás](https://haszno.com/hu/allasok/kulso/178454) – Hungary · **58**
 
 ## Nemzeti Kommunikacios Hivatal (1)
 

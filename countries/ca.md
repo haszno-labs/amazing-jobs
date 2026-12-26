@@ -50,9 +50,9 @@
 
 ## 3M Consultancy (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Workforce Software Consultant](https://haszno.com/hu/allasok/kulso/529773) – Canada · **70**
+- [Senior Workforce Software Consultant](https://haszno.com/hu/allasok/kulso/529773) – Canada · **68**
 
 ## 6ix (3)
 
@@ -986,9 +986,9 @@ Haszno Score: **73**/100
 
 ## Lincoln Electric (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Software Engineering Spring 2027 Internship (Remote - Canada) (Hamilton, ON, CA,](https://haszno.com/hu/allasok/kulso/529727) – Canada · **65**
+- [Software Engineering Spring 2027 Internship (Remote - Canada) (Hamilton, ON, CA,](https://haszno.com/hu/allasok/kulso/529727) – Canada · **63**
 
 ## LiveBarn (1)
 
@@ -1129,7 +1129,7 @@ Haszno Score: **65**/100
 Haszno Score: **71**/100
 
 - [Staff Quantitative User Researcher](https://haszno.com/hu/allasok/kulso/533945) – Canada · **72**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529775) – Canada · **72**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529775) – Canada · **70**
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/492511) – Canada · **70**
 
 ## Mud Club Inc. (1)
@@ -1701,9 +1701,9 @@ Haszno Score: **68**/100
 
 ## Versaterm (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Manager, Renewals](https://haszno.com/hu/allasok/kulso/529590) – Canada · **65**
+- [Manager, Renewals](https://haszno.com/hu/allasok/kulso/529590) – Canada · **63**
 
 ## Vessi (1)
 

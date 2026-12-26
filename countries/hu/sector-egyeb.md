@@ -172,9 +172,9 @@ Haszno Score: **78**/100
 
 ## Decathlon (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **82**
+- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **77**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **82**
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (22)

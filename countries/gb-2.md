@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,648 open jobs · 1,099 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
+4,648 open jobs · 1,100 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1171,9 +1171,9 @@ Haszno Score: **76**/100
 
 ## Stripe (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Risk Partnerships Manager, Banks &amp; Treasury](https://haszno.com/hu/allasok/kulso/529675) – United Kingdom · **72**
+- [Risk Partnerships Manager, Banks &amp; Treasury](https://haszno.com/hu/allasok/kulso/529675) – United Kingdom · **70**
 
 ## Strive Supply Chain (1)
 

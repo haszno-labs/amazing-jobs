@@ -5431,10 +5431,10 @@ Haszno Score: **57**/100
 
 ## Precision Medicine Group (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/674878) – Serbia · remote · **79**
-- [Senior Clinical Data Manager (Mexico)](https://haszno.com/hu/allasok/kulso/529638) – Serbia · **75**
+- [Senior Clinical Data Manager (Mexico)](https://haszno.com/hu/allasok/kulso/529638) – Serbia · **73**
 - [Technical Data Specialist](https://haszno.com/hu/allasok/kulso/512522) – Serbia · remote · **79**
 
 ## Predškolska ustanova Dvorištance (2)

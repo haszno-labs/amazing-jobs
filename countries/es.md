@@ -375,10 +375,10 @@ Haszno Score: **70**/100
 
 ## Initium Software (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Spain · **77**
-- [IoT Engineer](https://haszno.com/hu/allasok/kulso/529749) – Spain · **72**
+- [IoT Engineer](https://haszno.com/hu/allasok/kulso/529749) – Spain · **70**
 
 ## International University of La Rioja (1)
 
@@ -478,10 +478,10 @@ Haszno Score: **68**/100
 
 ## Mozilla (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602790) – Spain · **72**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529750) – Spain · **72**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529750) – Spain · **70**
 
 ## Nombre (1)
 
@@ -606,9 +606,9 @@ Haszno Score: **70**/100
 
 ## Santander (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Santander AI Lab - Frontier Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/585433) – Madrid, Community of Madrid, Spain · remote · **73**
+- [Santander AI Lab - Frontier Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/585433) – Madrid, Community of Madrid, Spain · remote · **68**
 
 ## SCI Serviclients (1)
 

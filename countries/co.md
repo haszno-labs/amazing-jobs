@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-82 open jobs · 54 companies · Haszno Score 71/100 · 🆕 14 new in 24 h
+82 open jobs · 54 companies · Haszno Score 71/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Buscamos personas con discapacidad física trabaja desde casa como Asesor(a) de c](https://haszno.com/hu/allasok/kulso/707422) – EMTELCO S.A. – Colombia · **75** · 🆕
 - [Buscamos Asesores de Servicio al Cliente y/o recuperación de cartera / Trabajo d](https://haszno.com/hu/allasok/kulso/707439) – EMTELCO S.A. – Colombia · **75** · 🆕
@@ -19,7 +19,6 @@
 - [Vendedor Call Center // Teletrabajo](https://haszno.com/hu/allasok/kulso/697277) – EMTELCO S.A. – Colombia · **75** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Mindrift – Colombia · **77** · 🆕
 - [SEO Analyst](https://haszno.com/hu/allasok/kulso/697362) – elev8.io – Colombia · **75** · 🆕
-- [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – SnappyCX – Colombia · **70** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -131,9 +130,9 @@ Haszno Score: **70**/100
 
 ## Five9 (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Engineering Operations Manager](https://haszno.com/hu/allasok/kulso/529761) – Colombia · **72**
+- [Engineering Operations Manager](https://haszno.com/hu/allasok/kulso/529761) – Colombia · **70**
 
 ## Fortive (1)
 
@@ -143,9 +142,9 @@ Haszno Score: **75**/100
 
 ## Foundever (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Bilingual Customer Service Representative / Fixed term contract for 45 days - Wo](https://haszno.com/hu/allasok/kulso/529702) – Colombia · **75**
+- [Bilingual Customer Service Representative / Fixed term contract for 45 days - Wo](https://haszno.com/hu/allasok/kulso/529702) – Colombia · **73**
 
 ## GoGlobal (1)
 
@@ -273,16 +272,16 @@ Haszno Score: **73**/100
 
 ## Siigo (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **73**
-- [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **68**
+- [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **66**
 
 ## SnappyCX (1)
 
 Haszno Score: **70**/100
 
-- [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – Colombia · **70** · 🆕
+- [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – Colombia · **70**
 
 ## Softtek (1)
 

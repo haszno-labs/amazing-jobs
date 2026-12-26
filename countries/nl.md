@@ -314,7 +314,7 @@ Haszno Score: **75**/100
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Netherlands · **77**
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **72**
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **80**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **72**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **70**
 
 ## NewCold (1)
 
@@ -504,9 +504,9 @@ Haszno Score: **67**/100
 
 ## werken bij Careyn (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Regisseur VPT](https://haszno.com/hu/allasok/kulso/529703) – Netherlands · **65**
+- [Regisseur VPT](https://haszno.com/hu/allasok/kulso/529703) – Netherlands · **63**
 
 ## Zscaler (4)
 

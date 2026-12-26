@@ -1,16 +1,15 @@
 # Austria – Ausztria
 
-340 open jobs · 50 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+341 open jobs · 50 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Red Bull GmbH – Austria · **84** · 🆕
 - [Senior Immobilienanalyst\:in für Datenmanagement &amp;…](https://haszno.com/hu/allasok/kulso/686454) – ÖBB – Austria · **74** · 🆕
 - [Projektleiter\:in DSTW und BFS-Vorhaben](https://haszno.com/hu/allasok/kulso/687821) – ÖBB – Austria · **74** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/683054) – SPAR Österreich – Austria · **76** · 🆕
-- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/683059) – SPAR Österreich – Austria · **76** · 🆕
 
 ## A1 Telekom Austria (10)
 
@@ -83,9 +82,9 @@ Haszno Score: **73**/100
 
 ## ecosio (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/529710) – Austria · **75**
+- [Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/529710) – Austria · **73**
 - [Senior Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/516713) – Austria · remote · **83**
 
 ## ENGEL Österreich - Wir sind ENGEL (1)
@@ -280,10 +279,11 @@ Haszno Score: **73**/100
 
 - [AI Engineer (Agentic AI)](https://haszno.com/hu/allasok/kulso/658702) – Vienna, VA · **73**
 
-## ÖBB (35)
+## ÖBB (36)
 
 Haszno Score: **72**/100
 
+- [Werkstudent\:in Customer Experience – mit Schwerpunkt…](https://haszno.com/hu/allasok/kulso/708869) – Austria · **69**
 - [Projektleiter\:in DSTW und BFS-Vorhaben](https://haszno.com/hu/allasok/kulso/687821) – Austria · **74** · 🆕
 - [Senior Immobilienanalyst\:in für Datenmanagement &amp;…](https://haszno.com/hu/allasok/kulso/686454) – Austria · **74** · 🆕
 - [HR-Business Partner\:innen Support (Teilzeit 30h)](https://haszno.com/hu/allasok/kulso/683097) – Austria · **74**
@@ -398,7 +398,7 @@ Haszno Score: **74**/100
 - [Verkäufer Allrounder (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/683118) – Austria · **74**
 - [Abteilungsleitung Feinkost (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/683115) – Austria · **74**
 - [Abteilungsleitung Obst &amp; Gemüse (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/683114) – Austria · **74**
-- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/683059) – Austria · **76** · 🆕
+- [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/683059) – Austria · **76**
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/683054) – Austria · **76** · 🆕
 - [Stv. Filialleitung (m/w/d) 38,5 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663958) – Austria · **74**
 - [Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d) -…](https://haszno.com/hu/allasok/kulso/663957) – Austria · **74**

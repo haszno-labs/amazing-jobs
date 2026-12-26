@@ -327,9 +327,9 @@ Haszno Score: **79**/100
 
 ## Intelus Agency (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [SEO Manager (Part-Time \| Remote)](https://haszno.com/hu/allasok/kulso/529605) – Philippines · **65**
+- [SEO Manager (Part-Time \| Remote)](https://haszno.com/hu/allasok/kulso/529605) – Philippines · **63**
 
 ## Karbon (1)
 
@@ -399,9 +399,9 @@ Haszno Score: **72**/100
 
 ## Nagarro (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Production Designer](https://haszno.com/hu/allasok/kulso/529743) – Philippines · **75**
+- [Production Designer](https://haszno.com/hu/allasok/kulso/529743) – Philippines · **73**
 
 ## Netziah (1)
 
@@ -720,7 +720,7 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Philippines · remote · **74**
-- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/529704) – Philippines · **68**
+- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/529704) – Philippines · **66**
 - [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/520828) – Philippines · remote · **69**
 
 ## WilsonHCG EMEA Ltd (1)

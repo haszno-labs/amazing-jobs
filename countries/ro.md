@@ -1,29 +1,8 @@
 # Romania – Románia
 
-2,002 open jobs · 528 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
+2,003 open jobs · 528 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
-
-- [Psihologi Clinicieni](https://haszno.com/hu/allasok/kulso/683060) – ID INTELLIGENCE SRL – București · **78** · 🆕
-- [BI &amp; DWH Architect](https://haszno.com/hu/allasok/kulso/683061) – NEW BUSINESS DIMENSIONS S.R.L. – București · **76** · 🆕
-- [Neurologi](https://haszno.com/hu/allasok/kulso/683063) – ID INTELLIGENCE SRL – București · **80** · 🆕
-- [Psihiatri](https://haszno.com/hu/allasok/kulso/683062) – ID INTELLIGENCE SRL – București · **80** · 🆕
-- [Manager vanzari](https://haszno.com/hu/allasok/kulso/683064) – POMPEULEI S.R.L. – Târgu Mureș · **69** · 🆕
-- [Medic Medicină Internă](https://haszno.com/hu/allasok/kulso/683065) – CARDIOMETABOLIC GROUP SRL – București · **78** · 🆕
-- [Mid Fullstack .Net Developer](https://haszno.com/hu/allasok/kulso/683066) – NEW BUSINESS DIMENSIONS S.R.L. – București · **70** · 🆕
-- [Colaborare medici](https://haszno.com/hu/allasok/kulso/683067) – CARDIOMETABOLIC GROUP SRL – București · **78** · 🆕
-- [Medic Cardiolog](https://haszno.com/hu/allasok/kulso/683068) – CARDIOMETABOLIC GROUP SRL – București · **78** · 🆕
-- [Psihoterapeuți](https://haszno.com/hu/allasok/kulso/683069) – ID INTELLIGENCE SRL – București · **80** · 🆕
-- [Personal administrativ](https://haszno.com/hu/allasok/kulso/683070) – AMADEUS CONSULTING SRL – Timișoara · **70** · 🆕
-- [Traducatori colaboratori](https://haszno.com/hu/allasok/kulso/683072) – AHR INTERMEDIA SISTEM SRL – Romania · **70** · 🆕
-- [Șofer profesionist camion pentru transport international.](https://haszno.com/hu/allasok/kulso/683071) – AIGI WORK AGENCY SRL – Romania · **73** · 🆕
-- [Tranșator](https://haszno.com/hu/allasok/kulso/683073) – SAMCOM MEAT S.R.L. – Botoșani · **68** · 🆕
-- [SQL &amp; BI Developer](https://haszno.com/hu/allasok/kulso/683074) – NEW BUSINESS DIMENSIONS S.R.L. – București · **76** · 🆕
-- [Senior Fullstack .NET Developer](https://haszno.com/hu/allasok/kulso/683075) – NEW BUSINESS DIMENSIONS S.R.L. – București · **74** · 🆕
-- [Medic Diabet Nutriție](https://haszno.com/hu/allasok/kulso/683076) – CARDIOMETABOLIC GROUP SRL – București · **78** · 🆕
-- [BI Technical Analyst](https://haszno.com/hu/allasok/kulso/683077) – NEW BUSINESS DIMENSIONS S.R.L. – București · **76** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -172,13 +151,13 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [Traducatori colaboratori](https://haszno.com/hu/allasok/kulso/683072) – Romania · **70** · 🆕
+- [Traducatori colaboratori](https://haszno.com/hu/allasok/kulso/683072) – Romania · **70**
 
 ## AIGI WORK AGENCY SRL (1)
 
 Haszno Score: **73**/100
 
-- [Șofer profesionist camion pentru transport international.](https://haszno.com/hu/allasok/kulso/683071) – Romania · **73** · 🆕
+- [Șofer profesionist camion pentru transport international.](https://haszno.com/hu/allasok/kulso/683071) – Romania · **73**
 
 ## Airbus (43)
 
@@ -248,13 +227,13 @@ Haszno Score: **82**/100
 
 ## ALPIN SUN SRL (5)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Electrician de Joasă Tensiune](https://haszno.com/hu/allasok/kulso/544234) – Brașov · **75**
-- [Muncitor necalificat](https://haszno.com/hu/allasok/kulso/544233) – Brașov · **78**
-- [Mecanic de Utilaje](https://haszno.com/hu/allasok/kulso/544229) – Brașov · **80**
-- [Manager de Proiect](https://haszno.com/hu/allasok/kulso/544226) – Brașov · **75**
-- [Tehnician Montator](https://haszno.com/hu/allasok/kulso/544224) – Brașov · **75**
+- [Electrician de Joasă Tensiune](https://haszno.com/hu/allasok/kulso/544234) – Brașov · **73**
+- [Muncitor necalificat](https://haszno.com/hu/allasok/kulso/544233) – Brașov · **76**
+- [Mecanic de Utilaje](https://haszno.com/hu/allasok/kulso/544229) – Brașov · **78**
+- [Manager de Proiect](https://haszno.com/hu/allasok/kulso/544226) – Brașov · **73**
+- [Tehnician Montator](https://haszno.com/hu/allasok/kulso/544224) – Brașov · **73**
 
 ## Alstom (34)
 
@@ -311,7 +290,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Personal administrativ](https://haszno.com/hu/allasok/kulso/683070) – Timișoara · **70** · 🆕
+- [Personal administrativ](https://haszno.com/hu/allasok/kulso/683070) – Timișoara · **70**
 
 ## AME HR SOLUTION S.R.L. (43)
 
@@ -406,12 +385,12 @@ Haszno Score: **77**/100
 
 ## APOLLO EDTECH S.R.L. (4)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Customer Success Officer (SBD 06)](https://haszno.com/hu/allasok/kulso/544231) – Cluj-Napoca · **65**
-- [Marketing Manager (SBD 05)](https://haszno.com/hu/allasok/kulso/544230) – Cluj-Napoca · **70**
-- [Business Developer (SBD 03)](https://haszno.com/hu/allasok/kulso/544228) – Romania · **68**
-- [Web Developer for Simulation (SBD 02)](https://haszno.com/hu/allasok/kulso/544225) – Cluj-Napoca · **70**
+- [Customer Success Officer (SBD 06)](https://haszno.com/hu/allasok/kulso/544231) – Cluj-Napoca · **63**
+- [Marketing Manager (SBD 05)](https://haszno.com/hu/allasok/kulso/544230) – Cluj-Napoca · **68**
+- [Business Developer (SBD 03)](https://haszno.com/hu/allasok/kulso/544228) – Romania · **66**
+- [Web Developer for Simulation (SBD 02)](https://haszno.com/hu/allasok/kulso/544225) – Cluj-Napoca · **68**
 
 ## ARC CONSULTING SRL (2)
 
@@ -565,9 +544,9 @@ Haszno Score: **65**/100
 
 ## AVEX ONLINE SRL (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [personal](https://haszno.com/hu/allasok/kulso/544227) – Romania · **73**
+- [personal](https://haszno.com/hu/allasok/kulso/544227) – Romania · **71**
 
 ## AVIA MOTORS (1)
 
@@ -766,10 +745,10 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [Medic Diabet Nutriție](https://haszno.com/hu/allasok/kulso/683076) – București · **78** · 🆕
-- [Medic Cardiolog](https://haszno.com/hu/allasok/kulso/683068) – București · **78** · 🆕
-- [Colaborare medici](https://haszno.com/hu/allasok/kulso/683067) – București · **78** · 🆕
-- [Medic Medicină Internă](https://haszno.com/hu/allasok/kulso/683065) – București · **78** · 🆕
+- [Medic Diabet Nutriție](https://haszno.com/hu/allasok/kulso/683076) – București · **78**
+- [Medic Cardiolog](https://haszno.com/hu/allasok/kulso/683068) – București · **78**
+- [Colaborare medici](https://haszno.com/hu/allasok/kulso/683067) – București · **78**
+- [Medic Medicină Internă](https://haszno.com/hu/allasok/kulso/683065) – București · **78**
 
 ## CARNIPROD SRL (1)
 
@@ -837,10 +816,10 @@ Haszno Score: **57**/100
 
 ## CHI MEDICAL S.R.L. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Medic ginecolog – Senior Fellow în colposcopie](https://haszno.com/hu/allasok/kulso/683133) – București · **72**
-- [Medic ginecolog – Junior Fellow în colposcopie](https://haszno.com/hu/allasok/kulso/544223) – București · **72**
+- [Medic ginecolog – Junior Fellow în colposcopie](https://haszno.com/hu/allasok/kulso/544223) – București · **70**
 
 ## CHRONOS MEDICAL SOLUTIONS S.R.L. (1)
 
@@ -1411,10 +1390,10 @@ Haszno Score: **64**/100
 
 ## EDISTAR SMART HOME SRL (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [ajutor montatori](https://haszno.com/hu/allasok/kulso/544232) – București · **76**
-- [montatori experimentați](https://haszno.com/hu/allasok/kulso/544222) – București · **76**
+- [ajutor montatori](https://haszno.com/hu/allasok/kulso/544232) – București · **74**
+- [montatori experimentați](https://haszno.com/hu/allasok/kulso/544222) – București · **74**
 
 ## EDIT STRUCTURAL SRL (1)
 
@@ -2219,10 +2198,10 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Psihoterapeuți](https://haszno.com/hu/allasok/kulso/683069) – București · **80** · 🆕
-- [Neurologi](https://haszno.com/hu/allasok/kulso/683063) – București · **80** · 🆕
-- [Psihiatri](https://haszno.com/hu/allasok/kulso/683062) – București · **80** · 🆕
-- [Psihologi Clinicieni](https://haszno.com/hu/allasok/kulso/683060) – București · **78** · 🆕
+- [Psihoterapeuți](https://haszno.com/hu/allasok/kulso/683069) – București · **80**
+- [Neurologi](https://haszno.com/hu/allasok/kulso/683063) – București · **80**
+- [Psihiatri](https://haszno.com/hu/allasok/kulso/683062) – București · **80**
+- [Psihologi Clinicieni](https://haszno.com/hu/allasok/kulso/683060) – București · **78**
 
 ## IKEA (1)
 
@@ -2984,11 +2963,11 @@ Haszno Score: **71**/100
 
 Haszno Score: **74**/100
 
-- [BI Technical Analyst](https://haszno.com/hu/allasok/kulso/683077) – București · **76** · 🆕
-- [Senior Fullstack .NET Developer](https://haszno.com/hu/allasok/kulso/683075) – București · **74** · 🆕
-- [SQL &amp; BI Developer](https://haszno.com/hu/allasok/kulso/683074) – București · **76** · 🆕
-- [Mid Fullstack .Net Developer](https://haszno.com/hu/allasok/kulso/683066) – București · **70** · 🆕
-- [BI &amp; DWH Architect](https://haszno.com/hu/allasok/kulso/683061) – București · **76** · 🆕
+- [BI Technical Analyst](https://haszno.com/hu/allasok/kulso/683077) – București · **76**
+- [Senior Fullstack .NET Developer](https://haszno.com/hu/allasok/kulso/683075) – București · **74**
+- [SQL &amp; BI Developer](https://haszno.com/hu/allasok/kulso/683074) – București · **76**
+- [Mid Fullstack .Net Developer](https://haszno.com/hu/allasok/kulso/683066) – București · **70**
+- [BI &amp; DWH Architect](https://haszno.com/hu/allasok/kulso/683061) – București · **76**
 - [Senior Technical Data Analyst – Banking](https://haszno.com/hu/allasok/kulso/618870) – București · **69**
 
 ## NEW GAMBLING SOLUTIONS S.R.L. (1)
@@ -3302,7 +3281,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **69**/100
 
-- [Manager vanzari](https://haszno.com/hu/allasok/kulso/683064) – Târgu Mureș · **69** · 🆕
+- [Manager vanzari](https://haszno.com/hu/allasok/kulso/683064) – Târgu Mureș · **69**
 
 ## PREMIER RESTAURANTS ROMANIA SRL (4)
 
@@ -3703,7 +3682,7 @@ Haszno Score: **74**/100
 Haszno Score: **67**/100
 
 - [Contabil](https://haszno.com/hu/allasok/kulso/683125) – Botoșani · **65**
-- [Tranșator](https://haszno.com/hu/allasok/kulso/683073) – Botoșani · **68** · 🆕
+- [Tranșator](https://haszno.com/hu/allasok/kulso/683073) – Botoșani · **68**
 
 ## SAP Fioneer (1)
 
@@ -3912,10 +3891,11 @@ Haszno Score: **65**/100
 
 - [Casier](https://haszno.com/hu/allasok/kulso/547838) – Cluj-Napoca · **65**
 
-## Siemens Energy (85)
+## Siemens Energy (86)
 
 Haszno Score: **73**/100
 
+- [Working Student – Digital Grid Tendering Support](https://haszno.com/hu/allasok/kulso/708872) – București · **74**
 - [Substation Solution Architect (f/m/d)](https://haszno.com/hu/allasok/kulso/645430) – București · **74**
 - [Senior SCADA Commissioning Engineer (Power Systems)](https://haszno.com/hu/allasok/kulso/645429) – București · **76**
 - [Buyer](https://haszno.com/hu/allasok/kulso/645427) – București · **76**

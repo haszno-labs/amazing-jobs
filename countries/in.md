@@ -834,9 +834,9 @@ Haszno Score: **73**/100
 
 ## Morgan Stanley (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/536147) – Mumbai, Maharashtra, India · remote · **80**
+- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/536147) – Mumbai, Maharashtra, India · remote · **75**
 - [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/506572) – India · remote · **73**
 
 ## Motive (2)

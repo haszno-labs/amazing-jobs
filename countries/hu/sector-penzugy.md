@@ -747,7 +747,7 @@ Haszno Score: **81**/100
 - [privát banki tanácsadó - Dél-Kelet Magyarország (Debrecen)](https://haszno.com/hu/allasok/kulso/589157) – Debrecen · **80**
 - [banki tanácsadó (kkv) - Kiskunhalas](https://haszno.com/hu/allasok/kulso/524093) – Kiskunhalas · **78**
 - [banki tanácsadó - befektetések - BUDAPEST, XI., ALLEE](https://haszno.com/hu/allasok/kulso/507733) – Budapest · **78**
-- [digitális lakossági hitelek folyamatmenedzser](https://haszno.com/hu/allasok/kulso/451872) – Hungary · **83**
+- [digitális lakossági hitelek folyamatmenedzser](https://haszno.com/hu/allasok/kulso/451872) – Hungary · **78**
 
 ## Karrier Hungária (1)
 
@@ -1208,9 +1208,9 @@ Haszno Score: **73**/100
 
 ## Rsm Hungary Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Senior könyvelő](https://haszno.com/hu/allasok/kulso/178574) – Budapest · **73**
+- [Senior könyvelő](https://haszno.com/hu/allasok/kulso/178574) – Budapest · **69**
 
 ## SAP (4)
 

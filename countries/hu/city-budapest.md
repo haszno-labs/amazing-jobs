@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-1,537 open jobs · 673 companies · Haszno Score 79/100 · 🆕 28 new in 24 h
+1,539 open jobs · 674 companies · Haszno Score 79/100 · 🆕 28 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -791,6 +791,12 @@ Haszno Score: **68**/100
 - [Fintech Lawyer](https://haszno.com/hu/allasok/kulso/569864) – Budapest · **72**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/569863) – Budapest · **66**
 
+## BYD EUROPE (1)
+
+Haszno Score: **75**/100
+
+- [Head of Sales Hungary](https://haszno.com/hu/allasok/kulso/709385) – Budapest · **75**
+
 ## Cafe Communications Kft. (1)
 
 Haszno Score: **73**/100
@@ -975,9 +981,9 @@ Haszno Score: **67**/100
 
 ## Credipass Magyarország (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [SalesLab supervisor](https://haszno.com/hu/allasok/kulso/624985) – Budapest · **80**
+- [SalesLab supervisor](https://haszno.com/hu/allasok/kulso/624985) – Budapest · **75**
 
 ## Crome Communication Kft. (1)
 
@@ -1116,10 +1122,11 @@ Haszno Score: **83**/100
 
 - [Pre-Sales Mérnök – Szolgáltatás Értékesítés](https://haszno.com/hu/allasok/kulso/653407) – Budapest · **83**
 
-## DEPT® (29)
+## DEPT® (30)
 
 Haszno Score: **87**/100
 
+- [CRM Consultant](https://haszno.com/hu/allasok/kulso/709394) – Budapest · **84**
 - [Media Planner](https://haszno.com/hu/allasok/kulso/703483) – Budapest · **84**
 - [Senior PPC (Paid Search) Consultant](https://haszno.com/hu/allasok/kulso/688962) – Budapest · **88**
 - [Mid/Senior Project Manager (Media)](https://haszno.com/hu/allasok/kulso/681227) – Budapest · **84**
@@ -1293,10 +1300,10 @@ Haszno Score: **75**/100
 
 ## Dreher Sorgyarak Zrt. (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Kazángépész-Energiaellátási rendszergazda](https://haszno.com/hu/allasok/kulso/645236) – Budapest · **78**
-- [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/624986) – Budapest · **78**
+- [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/624986) – Budapest · **73**
 - [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/619782) – Budapest · **78**
 - [Packaging Line Manager](https://haszno.com/hu/allasok/kulso/426142) – Budapest · **81**
 - [Értékesítési adminisztrátor](https://haszno.com/hu/allasok/kulso/400798) – Budapest · **73**
@@ -1482,10 +1489,11 @@ Haszno Score: **70**/100
 
 - [Karbantartó, szakkarbantartó](https://haszno.com/hu/allasok/kulso/375326) – Budapest · **70**
 
-## Esko (5)
+## Esko (6)
 
 Haszno Score: **79**/100
 
+- [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/709389) – Budapest · remote · **78**
 - [Product Manager](https://haszno.com/hu/allasok/kulso/693664) – Budapest · **76**
 - [Manager Agentic AI](https://haszno.com/hu/allasok/kulso/685796) – Budapest · remote · **80**
 - [Senior Data Architect](https://haszno.com/hu/allasok/kulso/682438) – Budapest · **78**
@@ -2541,9 +2549,9 @@ Haszno Score: **72**/100
 
 ## Kifli.hu (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/624983) – Budapest · **69**
+- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/624983) – Budapest · **64**
 
 ## Klima Centrum Kft. (1)
 
@@ -3798,9 +3806,9 @@ Haszno Score: **78**/100
 
 ## Quantum Machines (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **79**
+- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **74**
 - [Logic Design Engineer](https://haszno.com/hu/allasok/kulso/550181) – Budapest · **78**
 
 ## Radelit Kft. (1)
@@ -3954,10 +3962,10 @@ Haszno Score: **73**/100
 
 ## Rsm Hungary Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Szenior TAO tanácsadó](https://haszno.com/hu/allasok/kulso/678687) – Budapest · **83**
-- [Senior könyvelő](https://haszno.com/hu/allasok/kulso/178574) – Budapest · **73**
+- [Senior könyvelő](https://haszno.com/hu/allasok/kulso/178574) – Budapest · **69**
 
 ## Ruby (1)
 
@@ -4414,9 +4422,9 @@ Haszno Score: **78**/100
 
 ## Teleki Blanka Kozgazdasagi Technikum (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Matematika-bármely szakos oktató](https://haszno.com/hu/allasok/kulso/572057) – Budapest · **65**
+- [Matematika-bármely szakos oktató](https://haszno.com/hu/allasok/kulso/572057) – Budapest · **63**
 
 ## Telekom HU (1)
 
@@ -4466,9 +4474,9 @@ Haszno Score: **78**/100
 
 ## The Magnum Ice Cream Company (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **69**
+- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **64**
 
 ## The St Regis Budapest Hotel (3)
 
@@ -4927,12 +4935,11 @@ Haszno Score: **59**/100
 
 - [HEAD OF BUSINESS DEVELOPMENT – LAND TRANSPORT (HU)](https://haszno.com/hu/allasok/kulso/526796) – Budapest · **59**
 
-## Zocks (5)
+## Zocks (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/611979) – Budapest · remote · **74**
 - [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/581805) – Budapest · remote · **81**
-- [Receptionist / Office Assistant Intern (fixed-term)](https://haszno.com/hu/allasok/kulso/381760) – Budapest · **83**
 - [Office Manager](https://haszno.com/hu/allasok/kulso/127327) – Budapest · **80**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/44088) – Budapest · **75**

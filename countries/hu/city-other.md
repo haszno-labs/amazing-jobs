@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-998 open jobs
+999 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -502,9 +502,10 @@
 - [Bliv vores nye Administrative Trainee](https://haszno.com/hu/allasok/kulso/637747) – Energy, Ports &amp; Projects - Blue Water Shipping – Dömös · **69**
 - [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – KUMA - Kunstacademie Maldegem – Dömös · **62**
 
-## Dunafoldvar (2)
+## Dunafoldvar (3)
 
 - [Gépkezelő/gépbeállító](https://haszno.com/hu/allasok/kulso/703659) – Vajda Real Estate Kft. – Dunafoldvar · **83**
+- [Resident Automation Engineer - Budapest / Dunaföldvár](https://haszno.com/hu/allasok/kulso/709386) – E80 Group – Dunaföldvár · **73**
 - [Gépészmérnök](https://haszno.com/hu/allasok/kulso/248679) – Vajda Real Estate Kft. – Dunafoldvar · **78**
 
 ## Dunaharaszti (14)

@@ -92,9 +92,9 @@ Haszno Score: **78**/100
 
 ## Prointegrate (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Military Operations Expert - Korean speaker](https://haszno.com/hu/allasok/kulso/529698) – South Korea · **72**
+- [Military Operations Expert - Korean speaker](https://haszno.com/hu/allasok/kulso/529698) – South Korea · **70**
 
 ## Welo Global (5)
 

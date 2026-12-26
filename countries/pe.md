@@ -1,15 +1,14 @@
 # Peru
 
-113 open jobs · 19 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+113 open jobs · 19 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Call Center Home Office/ Trabaja desde tu CASA/ Solo Atencion al Cliente / Con o](https://haszno.com/hu/allasok/kulso/707561) – MDY – Peru · **73** · 🆕
 - [Call Center Remoto/ Trabaja desde tu casa/ Solo Atencion al Cliente / Con o Sin](https://haszno.com/hu/allasok/kulso/707562) – MDY – Peru · **73** · 🆕
 - [Intérprete Bilingüe Remoto / Inglés B2+ / Elige tus horas de trabajo](https://haszno.com/hu/allasok/kulso/689700) – Chamba Talent Sociedad Anonima Cerrada – Peru · **70** · 🆕
-- [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/684400) – MDY – Peru · **73** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -87,7 +86,7 @@ Haszno Score: **73**/100
 
 - [Call Center Remoto/ Trabaja desde tu casa/ Solo Atencion al Cliente / Con o Sin](https://haszno.com/hu/allasok/kulso/707562) – Peru · **73** · 🆕
 - [Call Center Home Office/ Trabaja desde tu CASA/ Solo Atencion al Cliente / Con o](https://haszno.com/hu/allasok/kulso/707561) – Peru · **73** · 🆕
-- [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/684400) – Peru · **73** · 🆕
+- [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/684400) – Peru · **73**
 
 ## Mindrift (2)
 
@@ -182,9 +181,9 @@ Haszno Score: **78**/100
 
 ## Perform (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/567326) – Lima, Peru · remote · **76**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/567326) – Lima, Peru · remote · **71**
 
 ## Publicis Groupe (3)
 

@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-349 open jobs · 242 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+348 open jobs · 242 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1564,9 +1564,8 @@ Haszno Score: **73**/100
 
 - [Senior HR generalist](https://haszno.com/hu/allasok/kulso/375330) – Debrecen · **73**
 
-## Zocks (2)
+## Zocks (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Receptionist / Office Assistant Intern (fixed-term)](https://haszno.com/hu/allasok/kulso/381760) – Budapest · **83**
 - [Office Manager](https://haszno.com/hu/allasok/kulso/127327) – Budapest · **80**

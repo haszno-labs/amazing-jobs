@@ -114,9 +114,9 @@ Haszno Score: **56**/100
 
 ## Collibra (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **72**
+- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **70**
 
 ## Concentrix (1)
 
@@ -315,10 +315,10 @@ Haszno Score: **76**/100
 
 ## Scale-X Solutions (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **68**
-- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **68**
+- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **66**
+- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **66**
 
 ## Sensiba LLP (1)
 

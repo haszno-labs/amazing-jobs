@@ -1,6 +1,6 @@
 # Germany – Németország
 
-2,608 open jobs · 1,025 companies · Haszno Score 74/100 · 🆕 85 new in 24 h
+2,615 open jobs · 1,025 companies · Haszno Score 74/100 · 🆕 85 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -339,10 +339,12 @@ Haszno Score: **74**/100
 
 - [Junior HR Business Partner (m/w/d) in Teil- oder Vollzeit](https://haszno.com/hu/allasok/kulso/504638) – Cologne · **74**
 
-## Allianz (100)
+## Allianz (102)
 
 Haszno Score: **72**/100
 
+- [Working student - Allianz Consulting - Project Management…](https://haszno.com/hu/allasok/kulso/708870) – Germania · **71**
+- [Werkstudent - im Bereich Gastronomie Management (m/w/d)](https://haszno.com/hu/allasok/kulso/708868) – Germania · **74**
 - [Ausbildung 2027 - Duales Studium Informatik (m/w/d)](https://haszno.com/hu/allasok/kulso/680714) – Germania · **74**
 - [Intern or Working Student Technical Program Management - AI…](https://haszno.com/hu/allasok/kulso/652374) – Germania · **76**
 - [Werkstudent in der Fachberatung Kranken Vertrag (m/w/d)](https://haszno.com/hu/allasok/kulso/652373) – Germania · **74**
@@ -781,11 +783,11 @@ Haszno Score: **72**/100
 
 ## Auto1Group (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Security Engineer – Cloud Security &amp; Vulnerability Management (m/f/d)](https://haszno.com/hu/allasok/kulso/551519) – Germany · **68**
 - [Security Engineer – Detection &amp; Response (m/f/d)](https://haszno.com/hu/allasok/kulso/534014) – Germany · **68**
-- [Mitarbeiter Kundenservice im 2nd Level Support- remote deutschlandweit (d/m/w)](https://haszno.com/hu/allasok/kulso/529721) – Germany · **68**
+- [Mitarbeiter Kundenservice im 2nd Level Support- remote deutschlandweit (d/m/w)](https://haszno.com/hu/allasok/kulso/529721) – Germany · **66**
 
 ## Autowerkstatt Dobberkau GmbH &amp; Co. KG (1)
 
@@ -884,11 +886,11 @@ Haszno Score: **68**/100
 
 ## Bechtle UK (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior SAP Basis Administrator SAP S/4 HANA (w/m/d) (Mobiles Arbeiten, DE)](https://haszno.com/hu/allasok/kulso/652675) – Germany · **75**
-- [IT Capacity Manager (w/m/d) (Balingen, DE, 72336)](https://haszno.com/hu/allasok/kulso/529708) – Germany · **75**
-- [IT System Engineer (w/m/d) Remote Operations Center - Datacenter &amp; Cloud (Essen,](https://haszno.com/hu/allasok/kulso/529592) – Germany · **75**
+- [IT Capacity Manager (w/m/d) (Balingen, DE, 72336)](https://haszno.com/hu/allasok/kulso/529708) – Germany · **73**
+- [IT System Engineer (w/m/d) Remote Operations Center - Datacenter &amp; Cloud (Essen,](https://haszno.com/hu/allasok/kulso/529592) – Germany · **73**
 - [IT Presales Consultant (w/m/d) (Balingen, DE, 72336)](https://haszno.com/hu/allasok/kulso/489149) – Germany · **73**
 
 ## Beiersdorf (20)
@@ -2832,7 +2834,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **73**/100
 
-- [Praktikum Newsletter schreiben Medical Writing &amp; Content Marketing – Ästhetische Medizin (m/w/d)](https://haszno.com/hu/allasok/kulso/684191) – Berlin · **76** · 🆕
+- [Praktikum Newsletter schreiben Medical Writing &amp; Content Marketing – Ästhetische Medizin (m/w/d)](https://haszno.com/hu/allasok/kulso/684191) – Berlin · **76**
 - [Pflichtpraktikum Social Media &amp; Content Creation – Ästhetische Medizin (m/w/d)](https://haszno.com/hu/allasok/kulso/492161) – Berlin · **69**
 
 ## getolo GmbH (1)
@@ -4595,7 +4597,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **71**/100
 
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529741) – Germany · **72**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529741) – Germany · **70**
 - [Firefox Enterprise Partnership Lead (DACH)](https://haszno.com/hu/allasok/kulso/426976) – Germany · remote · **71**
 - [Senior Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/426973) – Germany · remote · **71**
 
@@ -5560,9 +5562,9 @@ Haszno Score: **68**/100
 
 ## Prointegrate (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Military Operations Expert](https://haszno.com/hu/allasok/kulso/529608) – Germany · **72**
+- [Military Operations Expert](https://haszno.com/hu/allasok/kulso/529608) – Germany · **70**
 
 ## Project Bay Workation Hotel (1)
 
@@ -5740,9 +5742,9 @@ Haszno Score: **83**/100
 
 ## QUIBIQ Hamburg (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior SAP Integration Consultant Full Remote (m/w/d)](https://haszno.com/hu/allasok/kulso/529759) – Germany · **65**
+- [Senior SAP Integration Consultant Full Remote (m/w/d)](https://haszno.com/hu/allasok/kulso/529759) – Germany · **63**
 
 ## raisin (4)
 
@@ -6491,10 +6493,14 @@ Haszno Score: **81**/100
 
 - [Founders Associate (m/f/d)](https://haszno.com/hu/allasok/kulso/582634) – Berlin · **81**
 
-## STACKIT (52)
+## STACKIT (56)
 
 Haszno Score: **71**/100
 
+- [Werkstudent Event Service &amp; Support (m/w/d)](https://haszno.com/hu/allasok/kulso/708877) – Germania · **72**
+- [Werkstudent HR Systems &amp; People Operations (m/w/d)](https://haszno.com/hu/allasok/kulso/708876) – Germania · **72**
+- [Werkstudent - Digitalisierung, Prozesse &amp; Global Services…](https://haszno.com/hu/allasok/kulso/708875) – Germania · **72**
+- [Werkstudent Bau am Bildungscampus Heilbronn (m/w/d)](https://haszno.com/hu/allasok/kulso/708874) – Germania · **72**
 - [Visitor Experience &amp; Tour Manager (m/w/d) - Fokus KI &amp;…](https://haszno.com/hu/allasok/kulso/686456) – Germania · **74** · 🆕
 - [Experte für Gebäudeautomation (m/w/d)](https://haszno.com/hu/allasok/kulso/645447) – Germania · **74**
 - [Schadenmanager / Claims Manager Regress (m/w/d)](https://haszno.com/hu/allasok/kulso/645444) – Germania · **74**
@@ -7269,14 +7275,15 @@ Haszno Score: **73**/100
 - [Sovereign Cloud Manager](https://haszno.com/hu/allasok/kulso/504141) – Germany · remote · **75**
 - [Senior Account Executive, Enterprise (Private Accounts)](https://haszno.com/hu/allasok/kulso/468244) – Germany · remote · **73**
 
-## Velden s. r. o. (4)
+## Velden s. r. o. (5)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [CNC – horizontálne vyvrtávačky a posteľové frézky \| 35 €/hod. \| 5 500 – 6 000 €/mes.](https://haszno.com/hu/allasok/kulso/683021) – Schwandorf, Nemecko · **70**
-- [CNC – horizontálne vyvrtávačky a posteľové frézky \| 35 €/hod. \| 5 500 – 6 000 €/mes.](https://haszno.com/hu/allasok/kulso/681911) – Schwandorf, Nemecko · **70**
-- [CNC – frézovanie, sústruženie 5-6000 EUR mes.](https://haszno.com/hu/allasok/kulso/579359) – Zwickau, Nemecko · **65**
-- [CNC – frézovanie, sústruženie 5-6000 EUR mes.](https://haszno.com/hu/allasok/kulso/548010) – Zwickau, Nemecko · **65**
+- [Montáž tepelných čerpadiel - Nemecko 7000 - 9000 € na osobu za turnus](https://haszno.com/hu/allasok/kulso/708862) – Nemecko · **76** · 🆕
+- [CNC – horizontálne vyvrtávačky a posteľové frézky \| 35 €/hod. \| 5 500 – 6 000 €/mes.](https://haszno.com/hu/allasok/kulso/683021) – Schwandorf, Nemecko · **72**
+- [CNC – horizontálne vyvrtávačky a posteľové frézky \| 35 €/hod. \| 5 500 – 6 000 €/mes.](https://haszno.com/hu/allasok/kulso/681911) – Schwandorf, Nemecko · **72**
+- [CNC – frézovanie, sústruženie 5-6000 EUR mes.](https://haszno.com/hu/allasok/kulso/579359) – Zwickau, Nemecko · **67**
+- [CNC – frézovanie, sústruženie 5-6000 EUR mes.](https://haszno.com/hu/allasok/kulso/548010) – Zwickau, Nemecko · **67**
 
 ## Vercel (2)
 

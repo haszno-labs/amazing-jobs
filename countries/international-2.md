@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,285 open jobs · 1,621 companies · Haszno Score 73/100 · 🆕 50 new in 24 h
+5,284 open jobs · 1,620 companies · Haszno Score 73/100 · 🆕 50 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2792,9 +2792,9 @@ Haszno Score: **74**/100
 
 ## SEE Luxury Villas (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Finance &amp; Marketing Manager – Luxury Hospitality &amp; Villa Rentals](https://haszno.com/hu/allasok/kulso/527827) – remote · **78**
+- [Finance &amp; Marketing Manager – Luxury Hospitality &amp; Villa Rentals](https://haszno.com/hu/allasok/kulso/527827) – remote · **76**
 
 ## SEIDOR (5)
 
@@ -3074,9 +3074,9 @@ Haszno Score: **74**/100
 
 ## Snackathon Foods (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Buyer – Product Discovery &amp; Development](https://haszno.com/hu/allasok/kulso/527828) – remote · **76**
+- [Buyer – Product Discovery &amp; Development](https://haszno.com/hu/allasok/kulso/527828) – remote · **74**
 
 ## Snappy Shopper (1)
 
@@ -3661,7 +3661,7 @@ Haszno Score: **86**/100
 - [Senior or Principal Medical Writer - Entire EU - Strong submissions experience](https://haszno.com/hu/allasok/kulso/571411) – remote · **91**
 - [Principal Statistician Oncology with Submission Experience](https://haszno.com/hu/allasok/kulso/442745) – remote · **82**
 - [Principal Biostatistician/ Sr Biostatistician (R/Rshiny - EMEA BASED) - Pipeline](https://haszno.com/hu/allasok/kulso/425789) – remote · **89**
-- [Principal Biostatistician - Phase II/III Oncology studies - Sponsor dedicated -](https://haszno.com/hu/allasok/kulso/416160) – remote · **89**
+- [Principal Biostatistician - Phase II/III Oncology studies - Sponsor dedicated -](https://haszno.com/hu/allasok/kulso/416160) – remote · **86**
 - [Senior Medical Writer - Remote- FSP Team](https://haszno.com/hu/allasok/kulso/293843) – remote · **86**
 - [Mgr/Sr Regulatory CMC Consultant - Small Molecule &amp; Veeva RIM Must Have](https://haszno.com/hu/allasok/kulso/228308) – remote · **88**
 - [Principal Statistician - Ophthalmology - Fully remote in Europe](https://haszno.com/hu/allasok/kulso/228267) – remote · **86**
@@ -5521,10 +5521,10 @@ Haszno Score: **75**/100
 
 ## X2 Nations (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Python Resource Request - EU region with American Working Hours](https://haszno.com/hu/allasok/kulso/214220) – remote · **78**
-- [Clustering &amp; Pacemaker Expertise](https://haszno.com/hu/allasok/kulso/174767) – remote · **76**
+- [Clustering &amp; Pacemaker Expertise](https://haszno.com/hu/allasok/kulso/174767) – remote · **72**
 - [SAP ABAP Consultant Generative AI SDK Development - Germany](https://haszno.com/hu/allasok/kulso/173904) – remote · **74**
 - [Junior Planisware Configuration](https://haszno.com/hu/allasok/kulso/167493) – remote · **74**
 - [AvantGard Quantum IT Analyst](https://haszno.com/hu/allasok/kulso/163437) – remote · **66**

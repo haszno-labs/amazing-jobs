@@ -1,13 +1,14 @@
 # United Kingdom – Egyesült Királyság
 
-4,648 open jobs · 1,099 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
+4,648 open jobs · 1,100 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
+- [AI Engineer I - Zonda - Glasgow, Scotland, United Kingdom](https://haszno.com/hu/allasok/kulso/709412) – CoStar – Glasgow, Scotland, UK · **73** · 🆕
 - [Strategic Pursuits Account Executive, UKI](https://haszno.com/hu/allasok/kulso/706236) – GitLab – United Kingdom · remote · **83** · 🆕
 - [Senior Insurance Product Manager, UK Market](https://haszno.com/hu/allasok/kulso/706240) – Lemonade – United Kingdom · remote · **76** · 🆕
 - [Complaints Specialist, UK](https://haszno.com/hu/allasok/kulso/706241) – Lemonade – United Kingdom · remote · **76** · 🆕
@@ -65,9 +66,9 @@ Haszno Score: **82**/100
 - [Project Engineer](https://haszno.com/hu/allasok/kulso/619944) – London · **82**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/618896) – London · **82**
 
-## 9fin (18)
+## 9fin (17)
 
-Haszno Score: **87**/100
+Haszno Score: **88**/100
 
 - [Leveraged Finance Reporter FTC](https://haszno.com/hu/allasok/kulso/648587) – London · **100**
 - [Strategic Client Engagement Manager](https://haszno.com/hu/allasok/kulso/583584) – London · **98**
@@ -86,7 +87,6 @@ Haszno Score: **87**/100
 - [Senior Legal Operations Manager](https://haszno.com/hu/allasok/kulso/162170) – London · **83**
 - [Engineering Lead](https://haszno.com/hu/allasok/kulso/162168) – London · **79**
 - [Account Executive](https://haszno.com/hu/allasok/kulso/162167) – London · **79**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/162165) – London · **79**
 
 ## 360 Resourcing Solutions (4)
 
@@ -2159,6 +2159,12 @@ Haszno Score: **76**/100
 - [Barista Maestro](https://haszno.com/hu/allasok/kulso/543393) – Sheffield · **78**
 - [Barista](https://haszno.com/hu/allasok/kulso/541688) – Borehamwood · **76**
 - [Barista](https://haszno.com/hu/allasok/kulso/541684) – St. Albans · **76**
+
+## CoStar (1)
+
+Haszno Score: **73**/100
+
+- [AI Engineer I - Zonda - Glasgow, Scotland, United Kingdom](https://haszno.com/hu/allasok/kulso/709412) – Glasgow, Scotland, UK · **73** · 🆕
 
 ## Cotswolds National Landscape (1)
 
@@ -5771,12 +5777,12 @@ Haszno Score: **77**/100
 
 ## Mozilla (8)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647915) – United Kingdom · **77**
 - [Policy Communications Lead, Europe](https://haszno.com/hu/allasok/kulso/602150) – United Kingdom · remote · **78**
 - [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/537319) – United Kingdom · remote · **82**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529774) – United Kingdom · **72**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529774) – United Kingdom · **70**
 - [Contract Staff Software Engineer-Bug Burndown, Firefox](https://haszno.com/hu/allasok/kulso/426980) – United Kingdom · remote · **71**
 - [Principal Security Architect](https://haszno.com/hu/allasok/kulso/426974) – United Kingdom · remote · **73**
 - [Staff Compensation Analyst](https://haszno.com/hu/allasok/kulso/426972) – United Kingdom · remote · **71**
@@ -6904,9 +6910,9 @@ Haszno Score: **75**/100
 
 ## Prointegrate (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Media Programmer](https://haszno.com/hu/allasok/kulso/529664) – United Kingdom · **72**
+- [Media Programmer](https://haszno.com/hu/allasok/kulso/529664) – United Kingdom · **70**
 
 ## Proman UK (1)
 

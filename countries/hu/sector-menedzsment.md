@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-550 open jobs · 340 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+551 open jobs · 340 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -419,9 +419,9 @@ Haszno Score: **83**/100
 
 ## Credipass Magyarország (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [SalesLab supervisor](https://haszno.com/hu/allasok/kulso/624985) – Budapest · **80**
+- [SalesLab supervisor](https://haszno.com/hu/allasok/kulso/624985) – Budapest · **75**
 
 ## Curtiss Wright Antriebstechnik GmbH (1)
 
@@ -486,10 +486,11 @@ Haszno Score: **70**/100
 - [Manager, FSI Deal Transformation and Post-Merger Integration Advisory](https://haszno.com/hu/allasok/kulso/507672) – Hungary · **70**
 - [Manager, Tech M&amp;A Advisory](https://haszno.com/hu/allasok/kulso/507671) – Hungary · **70**
 
-## DEPT® (10)
+## DEPT® (11)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
+- [CRM Consultant](https://haszno.com/hu/allasok/kulso/709394) – Budapest · **84**
 - [Mid/Senior Project Manager (Media)](https://haszno.com/hu/allasok/kulso/681227) – Budapest · **84**
 - [Senior Resource Manager / Traffic Manager](https://haszno.com/hu/allasok/kulso/602997) – Budapest, Skopje, Zagreb · **84**
 - [Senior Influencer Strategist](https://haszno.com/hu/allasok/kulso/602994) – Budapest, Skopje · **86**
@@ -1891,9 +1892,9 @@ Haszno Score: **66**/100
 
 ## St Trinity Property Group (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/594496) – Hungary · remote · **76**
+- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/594496) – Hungary · remote · **71**
 
 ## Stadler Magyarország Kft. (1)
 
@@ -1984,9 +1985,9 @@ Haszno Score: **72**/100
 
 ## The Magnum Ice Cream Company (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **69**
+- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **64**
 
 ## Thermo Fisher Scientific (4)
 

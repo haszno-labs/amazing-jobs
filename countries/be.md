@@ -263,10 +263,10 @@ Haszno Score: **74**/100
 
 ## Mozilla (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/602956) – Belgium · **72**
-- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **72**
+- [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529771) – Belgium · **70**
 
 ## Parexel (1)
 
