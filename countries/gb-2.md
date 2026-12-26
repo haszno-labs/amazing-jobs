@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,581 open jobs · 1,070 companies · Haszno Score 77/100 · 🆕 38 new in 24 h
+4,582 open jobs · 1,068 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -436,10 +436,10 @@ Haszno Score: **84**/100
 
 ## Rithum (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Product Manager, Technical](https://haszno.com/hu/allasok/kulso/500083) – United Kingdom · remote · **78**
-- [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/491726) – United Kingdom · remote · **76**
+- [Product Manager, Technical](https://haszno.com/hu/allasok/kulso/500083) – United Kingdom · remote · **73**
+- [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/491726) – United Kingdom · remote · **71**
 
 ## Ritz Recruitment Ltd (2)
 
@@ -653,7 +653,7 @@ Haszno Score: **77**/100
 
 ## Samsara (15)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **77** · 🆕
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **77** · 🆕
@@ -662,13 +662,13 @@ Haszno Score: **76**/100
 - [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **77**
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **77**
 - [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – United Kingdom · **77**
-- [Enterprise Core Account Executive, UK](https://haszno.com/hu/allasok/kulso/491725) – United Kingdom · remote · **78**
-- [Installation Manager](https://haszno.com/hu/allasok/kulso/491722) – United Kingdom · remote · **76**
-- [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/491719) – United Kingdom · remote · **76**
-- [Sales Execution Lead](https://haszno.com/hu/allasok/kulso/491717) – United Kingdom · remote · **78**
-- [Senior Corporate Recruiter (G&amp;A), EMEA](https://haszno.com/hu/allasok/kulso/491716) – United Kingdom · remote · **76**
-- [Senior Security Engineer - Enterprise Security](https://haszno.com/hu/allasok/kulso/491713) – United Kingdom · remote · **76**
-- [Staff Software Engineer, Cloud Platform](https://haszno.com/hu/allasok/kulso/491711) – United Kingdom · remote · **74**
+- [Enterprise Core Account Executive, UK](https://haszno.com/hu/allasok/kulso/491725) – United Kingdom · remote · **73**
+- [Installation Manager](https://haszno.com/hu/allasok/kulso/491722) – United Kingdom · remote · **71**
+- [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/491719) – United Kingdom · remote · **71**
+- [Sales Execution Lead](https://haszno.com/hu/allasok/kulso/491717) – United Kingdom · remote · **73**
+- [Senior Corporate Recruiter (G&amp;A), EMEA](https://haszno.com/hu/allasok/kulso/491716) – United Kingdom · remote · **71**
+- [Senior Security Engineer - Enterprise Security](https://haszno.com/hu/allasok/kulso/491713) – United Kingdom · remote · **71**
+- [Staff Software Engineer, Cloud Platform](https://haszno.com/hu/allasok/kulso/491711) – United Kingdom · remote · **69**
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/455567) – United Kingdom · remote · **73**
 
 ## Sanderson (2)
@@ -1040,7 +1040,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Senior Solutions Analyst - Performance](https://haszno.com/hu/allasok/kulso/670071) – United Kingdom · remote · **76** · 🆕
+- [Senior Solutions Analyst - Performance](https://haszno.com/hu/allasok/kulso/670071) – United Kingdom · remote · **76**
 - [Director of Agency Development](https://haszno.com/hu/allasok/kulso/572732) – United Kingdom · remote · **84**
 
 ## Staffline Recruitment Limited (2)
@@ -1247,7 +1247,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **75**/100
 
-- [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/670073) – United Kingdom · remote · **76** · 🆕
+- [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/670073) – United Kingdom · remote · **76**
 - [Engineering Director](https://haszno.com/hu/allasok/kulso/620900) – United Kingdom · remote · **74**
 
 ## Sytner Group (9)
@@ -2605,12 +2605,6 @@ Haszno Score: **69**/100
 
 - [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/681257) – London Area, United Kingdom · **69**
 
-## XBOW (1)
-
-Haszno Score: **71**/100
-
-- [Legal Operations and Contracts Manager](https://haszno.com/hu/allasok/kulso/405828) – United Kingdom · remote · **71**
-
 ## Xe.com (1)
 
 Haszno Score: **78**/100
@@ -2724,9 +2718,9 @@ Haszno Score: **80**/100
 
 ## Zone &amp;\#038; Co (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/602139) – United Kingdom · remote · **76**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/602139) – United Kingdom · remote · **78**
 
 ## Zscaler (3)
 

@@ -1,18 +1,16 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-161 open jobs · 103 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+161 open jobs · 103 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Richter Gedeon Nyrt. – Dorog · **85** · 🆕
 - [Terápiás / szociális munkatárs (Dombóvár)](https://haszno.com/hu/allasok/kulso/678571) – Baptista Tevekeny Szeretet Misszio – Dombovar · **75** · 🆕
 - [Aneszteziológiai szakasszisztens](https://haszno.com/hu/allasok/kulso/678572) – Medicare Zrt. – Budapest · **88** · 🆕
 - [Sürgősségi ápoló](https://haszno.com/hu/allasok/kulso/678574) – Medicare Zrt. – Budapest · **88** · 🆕
 - [Egészségügyi asszisztens (határozott időre)](https://haszno.com/hu/allasok/kulso/678575) – Haema Plasma Kft. – Budapest · **83** · 🆕
-- [Szülésznő](https://haszno.com/hu/allasok/kulso/669390) – Dombovari Szent Lukacs Kórház – Dombovar · **78** · 🆕
-- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/669391) – Vakok Allami Intezete – Budapest · **75** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -198,7 +196,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Szülésznő](https://haszno.com/hu/allasok/kulso/669390) – Dombovar · **78** · 🆕
+- [Szülésznő](https://haszno.com/hu/allasok/kulso/669390) – Dombovar · **78**
 
 ## Dovex Kft. (2)
 
@@ -346,9 +344,9 @@ Haszno Score: **65**/100
 
 ## Katholische Kirche in Oberösterreich (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Seelsorger\:in für die Pfarre Steyr](https://haszno.com/hu/allasok/kulso/464381) – Hungary · **61**
+- [Seelsorger\:in für die Pfarre Steyr](https://haszno.com/hu/allasok/kulso/464381) – Hungary · **56**
 
 ## Katolikus Szeretetszolgalat Xxiii Janos Otthon Mariaremete (1)
 
@@ -646,10 +644,10 @@ Haszno Score: **65**/100
 
 ## Tovabb Elni Egyesulet (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Perbal · **76**
-- [Ápoló](https://haszno.com/hu/allasok/kulso/516026) – Perbal · **76**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/516026) – Perbal · **74**
 
 ## University of Debrecen (1)
 
@@ -661,7 +659,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/669391) – Budapest · **75** · 🆕
+- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/669391) – Budapest · **75**
 - [Szakápoló /gondozó](https://haszno.com/hu/allasok/kulso/467520) – Budapest · **73**
 
 ## Veeva Systems (1)

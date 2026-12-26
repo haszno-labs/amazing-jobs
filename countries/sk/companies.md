@@ -493,11 +493,12 @@ Haszno Score: **62**/100
 
 - [Advokátsky koncipient / advokátska koncipientka](https://haszno.com/hu/allasok/kulso/609243) – Hroznová, Trenčín · **62**
 
-## Advokátska kancelária JUDr. Jakub Mandelík, s. r. o. (1)
+## Advokátska kancelária JUDr. Jakub Mandelík, s. r. o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **71**/100
 
-- [Advokátsky koncipient, Advokát](https://haszno.com/hu/allasok/kulso/581890) – Záhradnícka 51, Bratislava · **64**
+- [Asistent/ka v advokátskej kancelárii](https://haszno.com/hu/allasok/kulso/683031) – Záhradnícka, Bratislava · **74**
+- [Advokátsky koncipient, Advokát](https://haszno.com/hu/allasok/kulso/581890) – Záhradnícka 51, Bratislava · **67**
 
 ## Advokátska kancelária Kucek &amp; Partners, s.r.o. (2)
 
@@ -3048,6 +3049,12 @@ Haszno Score: **69**/100
 - [Vedúci zmeny (m/ž) - Férová odmena až 1400 EUR mesačne](https://haszno.com/hu/allasok/kulso/545788) – Nitra · **70**
 - [Vedúci zmeny (m/ž) - Férová odmena až 1550 EUR mesačne](https://haszno.com/hu/allasok/kulso/544601) – Nemšová · **72**
 - [Predavač/Pokladník (m/ž) - Férová odmena až 1250 EUR mesačne](https://haszno.com/hu/allasok/kulso/544598) – Jelka · **74**
+
+## Biely zub, s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [Zubár / zubárka na špičkovej zubnej klinike BIELY ZUB v centre Martina](https://haszno.com/hu/allasok/kulso/683029) – Martin · **67**
 
 ## Bilingválne gymnázium C. S. LEWISA (1)
 
@@ -5717,11 +5724,12 @@ Haszno Score: **74**/100
 
 - [Kuchar](https://haszno.com/hu/allasok/kulso/581931) – Reštaurácia Divný Janko, Jozefská, Staré Mesto · **74**
 
-## DENTAKRA s.r.o. (1)
+## DENTAKRA s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **79**/100
 
-- [Čeľustný ortopéd/ortodontista (m/ž), spolupráca už od 1–2 dní týždenne](https://haszno.com/hu/allasok/kulso/585827) – Poprad · **72**
+- [Dentálna hygienička / dentálny hygienik](https://haszno.com/hu/allasok/kulso/683025) – Jabloňová 4909/2, Poprad-Veľká · **82** · 🆕
+- [Čeľustný ortopéd/ortodontista (m/ž), spolupráca už od 1–2 dní týždenne](https://haszno.com/hu/allasok/kulso/585827) – Poprad · **75**
 
 ## DENTAL CLINIC GOLD s.r.o. (1)
 
@@ -7355,10 +7363,3 @@ Haszno Score: **72**/100
 Haszno Score: **69**/100
 
 - [Montážny pracovník TZB / Vzduchotechnika](https://haszno.com/hu/allasok/kulso/633700) – Priemyselná štvrť 232/13, Sabinov · **69**
-
-## ERNI (Slovakia) s.r.o. (2)
-
-Haszno Score: **81**/100
-
-- [Embedded Firmware Engineer (Industrial Measurement Systems)](https://haszno.com/hu/allasok/kulso/557284) – Bratislava · **80**
-- [HR Specialist and Office Support (maternity leave replacement)](https://haszno.com/hu/allasok/kulso/557164) – Bratislava · **82**

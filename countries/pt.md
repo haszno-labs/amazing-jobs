@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-59 open jobs · 41 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+57 open jobs · 40 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,12 +28,6 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/613216) – Lisbon, Portugal · remote · **75**
-
-## Alimentiv (1)
-
-Haszno Score: **76**/100
-
-- [Sr Clinical Research Associate (Portugal)](https://haszno.com/hu/allasok/kulso/422674) – Portugal · remote · **76**
 
 ## Bain &amp; Company (1)
 
@@ -68,9 +62,9 @@ Haszno Score: **72**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Onboarding Coach](https://haszno.com/hu/allasok/kulso/500087) – Portugal · remote · **74**
+- [Onboarding Coach](https://haszno.com/hu/allasok/kulso/500087) – Portugal · remote · **69**
 
 ## Codit (1)
 
@@ -129,12 +123,11 @@ Haszno Score: **73**/100
 - [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **72**
 - [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **78**
 
-## EverAI (2)
+## EverAI (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Affiliate Manager (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/455579) – Portugal · remote · **75**
-- [Mid/Senior Talent Acquisition Specialist (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/405803) – Portugal · remote · **71**
 
 ## FARFETCH (2)
 
@@ -165,10 +158,10 @@ Haszno Score: **77**/100
 
 ## Gopuff (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **74**
-- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **73**
+- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **76**
+- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **75**
 
 ## Guesty (1)
 

@@ -417,9 +417,9 @@ Haszno Score: **73**/100
 
 ## FARGUELL Nitra s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Operátor/ka výroby bodové zváranie až 1537 Eur + zaujímavé benefity - Pracujte s nami!](https://haszno.com/hu/allasok/kulso/579271) – Nitra · **73**
+- [Operátor/ka výroby bodové zváranie až 1537 Eur + zaujímavé benefity - Pracujte s nami!](https://haszno.com/hu/allasok/kulso/579271) – Nitra · **75**
 
 ## FENEGA east, s. r. o. (1)
 

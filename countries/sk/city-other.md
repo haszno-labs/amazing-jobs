@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,664 open jobs
+1,667 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2180,8 +2180,9 @@
 - [F&amp;B manažér bistra Beňovský](https://haszno.com/hu/allasok/kulso/591007) – jemslovenske s. r. o. – Spišská Sobota, Poprad-Spišská Sobota · **67**
 - [Strojný/á zámočník/níčka – spúšťanie podvozkov](https://haszno.com/hu/allasok/kulso/595216) – J.R.G. s.r.o. – Poprad-Spišská Sobota · **73**
 
-## Poprad-Veľká (2)
+## Poprad-Veľká (3)
 
+- [Dentálna hygienička / dentálny hygienik](https://haszno.com/hu/allasok/kulso/683025) – DENTAKRA s.r.o. – Jabloňová 4909/2, Poprad-Veľká · **82** · 🆕
 - [Brigádnik/čka na dokladanie tovaru pre NAY (Poprad, ul. Svitská 2/A)](https://haszno.com/hu/allasok/kulso/588422) – NAY a.s. – Poprad-Veľká · **77**
 - [Brigádnik/čka na upratovanie pre NAY (Poprad, ul. Svitská cesta 2)](https://haszno.com/hu/allasok/kulso/595226) – NAY a.s. – Poprad-Veľká · **73**
 
@@ -2250,6 +2251,10 @@
 ## Prešov-Šarišské Lúky (1)
 
 - [Pracovník/čka upratovacieho servisu](https://haszno.com/hu/allasok/kulso/609126) – LUX Prešov, s.r.o. – Bardejovská 5, Prešov-Šarišské Lúky · **79**
+
+## Prešov-Sekčov (1)
+
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/683028) – Gastro LM s.r.o. – Jurkovičova, Prešov-Sekčov · **70**
 
 ## Prešov-Sídlisko III (1)
 
@@ -2999,8 +3004,9 @@
 - [Skladník VZV – 30.200 Kč / měsíčně + bonusy \| HPP \| Frýdlant nad Ostravicí](https://haszno.com/hu/allasok/kulso/592703) – P&amp;P Construction s.r.o. – Turzovka · **73**
 - [Montážní dělník – 27.400 Kč + bonusy \| HPP \| Frýdlant nad Ostravicí](https://haszno.com/hu/allasok/kulso/592702) – P&amp;P Construction s.r.o. – Turzovka · **73**
 
-## Tvrdošín (5)
+## Tvrdošín (6)
 
+- [Kurier](https://haszno.com/hu/allasok/kulso/683030) – P.O.SERVICE,s.r.o. – Tvrdošín · **73**
 - [Konštruktér / ka](https://haszno.com/hu/allasok/kulso/554504) – HYDAC Electronic, s.r.o. – Krásna Hôrka 290, Tvrdošín · **77**
 - [Vedúci skupiny tovaru (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/544844) – Kaufland Slovenská republika v.o.s. – Tvrdošín · **74**
 - [Výroba, ktorá sa oplatí! Mzda 1 350 € + dochádzkový bonus 100 € + 13. plat!](https://haszno.com/hu/allasok/kulso/576777) – TRANSFER \| Personálna agentúra – Tvrdošín · **67**

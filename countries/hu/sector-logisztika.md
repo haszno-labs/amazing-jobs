@@ -766,9 +766,9 @@ Haszno Score: **71**/100
 
 ## Kostal Global Business Services Center Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/516071) – Hungary · **72**
+- [Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/516071) – Hungary · **70**
 
 ## Kozbeszerzesi és Ellatasi Foigazgatosag (2)
 
@@ -804,9 +804,9 @@ Haszno Score: **77**/100
 
 ## Leier (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Árukiadó targoncás](https://haszno.com/hu/allasok/kulso/464372) – Hungary · **61**
+- [Árukiadó targoncás](https://haszno.com/hu/allasok/kulso/464372) – Hungary · **56**
 
 ## Leier Hungaria Kft. (1)
 
@@ -1423,9 +1423,9 @@ Haszno Score: **82**/100
 
 ## Veolia \| Water Tech (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [ZW production and fulfillment planner](https://haszno.com/hu/allasok/kulso/464369) – Hungary · **65**
+- [ZW production and fulfillment planner](https://haszno.com/hu/allasok/kulso/464369) – Hungary · **60**
 
 ## Villeroy Boch Magyarország Kft. (1)
 
@@ -1447,9 +1447,9 @@ Haszno Score: **75**/100
 
 ## Volare Vitae ApS (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Logistics Assistant](https://haszno.com/hu/allasok/kulso/464375) – Hungary · **71**
+- [Logistics Assistant](https://haszno.com/hu/allasok/kulso/464375) – Hungary · **66**
 
 ## VÖRÖSKŐ Kft. (3)
 
@@ -1523,9 +1523,9 @@ Haszno Score: **86**/100
 
 ## YIZUMI (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Warehouse Specialist](https://haszno.com/hu/allasok/kulso/464374) – Hungary · **68**
+- [Warehouse Specialist](https://haszno.com/hu/allasok/kulso/464374) – Hungary · **63**
 
 ## Z+D Nagykereskedelmi és Diszkont Kft. (1)
 

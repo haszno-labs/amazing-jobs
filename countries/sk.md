@@ -1,19 +1,19 @@
 # Slovakia – Szlovákia
 
-10,198 open jobs · 3,539 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+10,210 open jobs · 3,545 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,434)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,426)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,398 | 2 |
+| [Bratislava](sk/city-bratislava.md) | 2,399 | 2 |
 | [Košice](sk/city-kosice.md) | 513 |  |
-| [Nitra](sk/city-nitra.md) | 351 |  |
+| [Nitra](sk/city-nitra.md) | 353 |  |
 | [Trnava](sk/city-trnava.md) | 271 |  |
 | [Žilina](sk/city-zilina.md) | 254 |  |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 182 | 1 |
@@ -21,7 +21,7 @@
 | [Trenčín](sk/city-trencin.md) | 148 |  |
 | [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 141 |  |
 | [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 138 |  |
-| [Petržalka](sk/city-petrzalka.md) | 127 |  |
+| [Petržalka](sk/city-petrzalka.md) | 128 |  |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 122 |  |
 | [Považská Bystrica](sk/city-povazska-bystrica.md) | 114 | 1 |
 | [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 103 | 2 |
@@ -37,8 +37,8 @@
 | [Liptovský Mikuláš](sk/city-liptovsky-mikulas.md) | 75 |  |
 | [Banskobystrický kraj](sk/city-banskobystricky-kraj.md) | 74 |  |
 | [Trnavský kraj](sk/city-trnavsky-kraj.md) | 72 |  |
+| [Martin](sk/city-martin.md) | 68 |  |
 | [Malacky](sk/city-malacky.md) | 66 |  |
-| [Martin](sk/city-martin.md) | 66 |  |
 | [Žilinský kraj](sk/city-zilinsky-kraj.md) | 61 |  |
 | [Nové Zámky](sk/city-nove-zamky.md) | 58 |  |
 | [Sereď](sk/city-sered.md) | 56 |  |
@@ -101,38 +101,41 @@
 | [Brezno](sk/city-brezno.md) | 15 |  |
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,664 |  |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 373 | 3 |
+| [Other places – Többi település](sk/city-other.md) | 1,667 | 1 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 376 | 5 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 355 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,500 | 2 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,047 | 2 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,507 | 4 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,048 | 2 |
 | [Marketing](sk/sector-marketing.md) | 843 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 709 | 2 |
 | [IT](sk/sector-it.md) | 522 | 1 |
-| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 521 | 1 |
+| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 522 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 464 |  |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 457 |  |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 280 |  |
-| [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 234 |  |
-| [Logistics – Logisztika](sk/sector-logisztika.md) | 138 |  |
+| [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 236 | 1 |
+| [Logistics – Logisztika](sk/sector-logisztika.md) | 140 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 112 |  |
 | [AI – MI](sk/sector-ai.md) | 57 |  |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 46 |  |
-| [Translation – Fordítás](sk/sector-forditas.md) | 37 |  |
+| [Translation – Fordítás](sk/sector-forditas.md) | 36 |  |
 | [Education – Oktatás](sk/sector-oktatas.md) | 30 | 1 |
 | [Legal – Jog](sk/sector-jog.md) | 29 |  |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 27 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Dentálna hygienička / dentálny hygienik](https://haszno.com/hu/allasok/kulso/683025) – DENTAKRA s.r.o. – Jabloňová 4909/2, Poprad-Veľká · **82** · 🆕
+- [HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO](https://haszno.com/hu/allasok/kulso/683024) – SilBi COMPANY s.r.o. – Slovakia · remote · **82** · 🆕
+- [HĽADÁME EXTERNÉHO NÁBORÁRA – SRBI A UKRAJINCI](https://haszno.com/hu/allasok/kulso/683023) – SilBi COMPANY s.r.o. – Slovakia · remote · **84** · 🆕
 - [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/682991) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
 - [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – DXC Technology – Banská Bystrica · **80** · 🆕
 - [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Vertiv – Nové Mesto nad Váhom · **76** · 🆕

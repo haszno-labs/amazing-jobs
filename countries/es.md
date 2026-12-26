@@ -1,18 +1,17 @@
 # Spain – Spanyolország
 
-205 open jobs · 87 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+204 open jobs · 88 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – TomTom – Madrid, Community of Madrid, Spain · **75** · 🆕
+- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/683783) – Precision Medicine Group – Spain · remote · **85** · 🆕
 - [Sr. Threat Emulation &amp; Exposure Consultant (Remote, GBR)](https://haszno.com/hu/allasok/kulso/675713) – Crowdstrike – Spain · **77** · 🆕
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Sweetcarolinatravels – Spain · **75** · 🆕
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Sweetcarolinatravels – Spain · **75** · 🆕
 - [Exploration Advisor](https://haszno.com/hu/allasok/kulso/671098) – Sweetcarolinatravels – Spain · **75** · 🆕
-- [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Sierra – Spain · remote · **76** · 🆕
-- [Product Manager, Procure-to-Pay](https://haszno.com/hu/allasok/kulso/670068) – Zone &amp;\#038; Co – Spain · remote · **78** · 🆕
 
 ## 1NCE (1)
 
@@ -210,14 +209,12 @@ Haszno Score: **69**/100
 
 - [AI Software Engineer](https://haszno.com/hu/allasok/kulso/663824) – Valencia, Valencian Community, Spain · **69**
 
-## Grafana Labs (4)
+## Grafana Labs (2)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/591142) – Spain · remote · **78**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/491732) – Spain · remote · **71**
-- [Product Marketing Operations Manager \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/405822) – Spain · remote · **73**
-- [Senior Product Manager, App o11y \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/405814) – Spain · remote · **73**
 
 ## Grupo NS (1)
 
@@ -412,6 +409,12 @@ Haszno Score: **75**/100
 
 - [Strategic Account Executive (Spain)](https://haszno.com/hu/allasok/kulso/468224) – Spain · remote · **75**
 
+## Precision Medicine Group (1)
+
+Haszno Score: **85**/100
+
+- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/683783) – Spain · remote · **85** · 🆕
+
 ## Productive Playhouse (3)
 
 Haszno Score: **75**/100
@@ -463,7 +466,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **76**/100
 
-- [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Spain · remote · **76** · 🆕
+- [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Spain · remote · **76**
 
 ## Sika AG (1)
 
@@ -650,6 +653,6 @@ Haszno Score: **68**/100
 
 ## Zone &amp;\#038; Co (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Product Manager, Procure-to-Pay](https://haszno.com/hu/allasok/kulso/670068) – Spain · remote · **78** · 🆕
+- [Product Manager, Procure-to-Pay](https://haszno.com/hu/allasok/kulso/670068) – Spain · remote · **80**

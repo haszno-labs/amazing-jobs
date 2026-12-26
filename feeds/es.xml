@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/es.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T22:11:34.345Z</updated>
+  <updated>2026-12-26T01:11:34.900Z</updated>
   <entry>
     <title>AI Engineer – TomTom</title>
     <id>https://haszno.com/hu/allasok/kulso/681797</id>
@@ -13,6 +13,14 @@
     <published>2026-12-25T21:45:06.102Z</published>
     <updated>2026-12-25T21:45:06.102Z</updated>
     <summary>Madrid, Community of Madrid, Spain · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Clinical Research Associate II – Precision Medicine Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/683783</id>
+    <link href="https://haszno.com/hu/allasok/kulso/683783"/>
+    <published>2026-12-25T19:21:43.000Z</published>
+    <updated>2026-12-25T19:21:43.000Z</updated>
+    <summary>remote · Haszno Score 85/100</summary>
   </entry>
   <entry>
     <title>Sr. Threat Emulation &amp; Exposure Consultant (Remote, GBR) – Crowdstrike</title>
@@ -59,8 +67,8 @@
     <id>https://haszno.com/hu/allasok/kulso/670068</id>
     <link href="https://haszno.com/hu/allasok/kulso/670068"/>
     <published>2026-12-25T00:13:07.000Z</published>
-    <updated>2026-12-25T00:13:07.000Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
+    <updated>2026-12-26T01:11:34.900Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Cyber Security Engineer (SOC) – Arsys</title>
@@ -397,13 +405,5 @@
     <published>2026-12-22T00:18:24.000Z</published>
     <updated>2026-12-22T13:11:50.447Z</updated>
     <summary>Spain · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>AI Engineer – dentsu</title>
-    <id>https://haszno.com/hu/allasok/kulso/670533</id>
-    <link href="https://haszno.com/hu/allasok/kulso/670533"/>
-    <published>2026-12-22T00:00:00.000Z</published>
-    <updated>2026-12-22T00:00:00.000Z</updated>
-    <summary>Madrid, Community of Madrid, Spain · Haszno Score 69/100</summary>
   </entry>
 </feed>

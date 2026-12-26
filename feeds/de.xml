@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/de.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T20:11:31.329Z</updated>
+  <updated>2026-12-26T01:11:34.900Z</updated>
+  <entry>
+    <title>Pomocný stavebný robotník v prefe Xanten - celoročná práca – SilBi COMPANY s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/683026</id>
+    <link href="https://haszno.com/hu/allasok/kulso/683026"/>
+    <published>2026-12-26T00:00:00.000Z</published>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>Nemecko · Haszno Score 82/100</summary>
+  </entry>
   <entry>
     <title>Customer Success Account Manager, Digital - German – Samsara</title>
     <id>https://haszno.com/hu/allasok/kulso/679998</id>
@@ -29,6 +37,14 @@
     <published>2026-12-25T18:23:54.000Z</published>
     <updated>2026-12-25T18:23:54.000Z</updated>
     <summary>Germany · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Product Lead - AI Neobank App – Bjak</title>
+    <id>https://haszno.com/hu/allasok/kulso/683784</id>
+    <link href="https://haszno.com/hu/allasok/kulso/683784"/>
+    <published>2026-12-25T18:22:17.000Z</published>
+    <updated>2026-12-25T18:22:17.000Z</updated>
+    <summary>remote · Haszno Score 74/100</summary>
   </entry>
   <entry>
     <title>Software Tester (m/w/d) – MY Humancapital GmbH</title>
@@ -389,21 +405,5 @@
     <published>2026-12-25T15:31:28.000Z</published>
     <updated>2026-12-25T15:31:28.000Z</updated>
     <summary>Homeoffice, Remote · remote · Haszno Score 84/100</summary>
-  </entry>
-  <entry>
-    <title>Account Executive Deutschland (d/w/m) – hello again GmbH</title>
-    <id>https://haszno.com/hu/allasok/kulso/680121</id>
-    <link href="https://haszno.com/hu/allasok/kulso/680121"/>
-    <published>2026-12-25T15:11:23.000Z</published>
-    <updated>2026-12-25T15:11:23.000Z</updated>
-    <summary>Germany · Haszno Score 81/100</summary>
-  </entry>
-  <entry>
-    <title>Praktikant/in (w/m/d) – Investment Controlling Team – capiton</title>
-    <id>https://haszno.com/hu/allasok/kulso/679816</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679816"/>
-    <published>2026-12-25T15:00:44.000Z</published>
-    <updated>2026-12-25T15:00:44.000Z</updated>
-    <summary>Berlin · Haszno Score 72/100</summary>
   </entry>
 </feed>

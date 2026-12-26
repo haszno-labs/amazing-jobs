@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-521 open jobs · 401 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+522 open jobs · 402 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,6 +55,12 @@ Haszno Score: **78**/100
 Haszno Score: **84**/100
 
 - [Plant Assistant](https://haszno.com/hu/allasok/kulso/633555) – Adient Slovakia, s.r.o. OZ Žilina, Kysucká, Žilina · **84**
+
+## Advokátska kancelária JUDr. Jakub Mandelík, s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Asistent/ka v advokátskej kancelárii](https://haszno.com/hu/allasok/kulso/683031) – Záhradnícka, Bratislava · **74**
 
 ## AGEL SK a.s. (7)
 

@@ -1,6 +1,6 @@
 # Luxembourg – Luxemburg
 
-160 open jobs · 15 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+162 open jobs · 15 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -165,10 +165,11 @@ Haszno Score: **72**/100
 - [DEEP - SOC Analyst L1](https://haszno.com/hu/allasok/kulso/545684) – Luxemburg · **72**
 - [DEEP - Consultant GRC](https://haszno.com/hu/allasok/kulso/545683) – Luxemburg · **72**
 
-## R3 Robotics (2)
+## R3 Robotics (3)
 
 Haszno Score: **73**/100
 
+- [Product Manager, Robotics](https://haszno.com/hu/allasok/kulso/683080) – Luxemburg · **74**
 - [Head Of Advanced Robotics](https://haszno.com/hu/allasok/kulso/670695) – Luxemburg · **74** · 🆕
 - [Senior Robotics &amp; Software Engineer](https://haszno.com/hu/allasok/kulso/552601) – Luxemburg · **72**
 
@@ -202,10 +203,11 @@ Haszno Score: **73**/100
 - [Security Architect](https://haszno.com/hu/allasok/kulso/554890) – Luxemburg · **74**
 - [Database Administrator (Oracle / PostgreSQL)](https://haszno.com/hu/allasok/kulso/554889) – Luxemburg · remote · **72**
 
-## SES Satellites (3)
+## SES Satellites (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
+- [Senior Manager, IRIS2 Orchestration and Network Management](https://haszno.com/hu/allasok/kulso/683091) – Luxemburg · **72**
 - [Flight Dynamics Engineer, IRIS2](https://haszno.com/hu/allasok/kulso/670694) – Luxemburg · **74** · 🆕
 - [VP Finance, New Space Programs](https://haszno.com/hu/allasok/kulso/670664) – Luxemburg · **74** · 🆕
 - [Senior Specialist, Space Initiatives](https://haszno.com/hu/allasok/kulso/611063) – Luxemburg · **76**

@@ -1,17 +1,16 @@
 # Czechia – Csehország
 
-7,607 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
+7,607 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Jimmy Technologies – Czechia · **77** · 🆕
 - [🚀 Startup Ambassador – AI &amp; Technology \| Business Development Partner](https://haszno.com/hu/allasok/kulso/671114) – Journi – Czechia · **70** · 🆕
 - [Support Engineer - EMEA - FTC](https://haszno.com/hu/allasok/kulso/670057) – Kinsta – Czechia · remote · **80** · 🆕
-- [Product Director](https://haszno.com/hu/allasok/kulso/670072) – Zone &amp;\#038; Co – Czechia · remote · **76** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -10681,3 +10680,9 @@ Haszno Score: **65**/100
 
 - [Mechanici a opraváři nákladních automobilů](https://haszno.com/hu/allasok/kulso/562754) – Chodová Planá · **65**
 - [Mechanici a opraváři nákladních automobilů (M/Ž)](https://haszno.com/hu/allasok/kulso/561231) – Chodová Planá · **65**
+
+## IKEA Purchasing Services (Czech Republic) spol. s r.o. (1)
+
+Haszno Score: **50**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/564521) – Praha · **50**

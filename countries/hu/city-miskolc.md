@@ -1,15 +1,12 @@
 # Miskolc · Hungary – Magyarország
 
-70 open jobs · 33 companies · Haszno Score 81/100 · 🆕 4 new in 24 h
+70 open jobs · 33 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – K H Bank Zrt. – Miskolc · **85** · 🆕
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
-- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
-- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
 
 ## Alarm Elektronika Biztonsagtechnikai Tervezo és Telepito Kft. (1)
 
@@ -117,9 +114,9 @@ Haszno Score: **53**/100
 
 Haszno Score: **81**/100
 
-- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **81** · 🆕
-- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **81** · 🆕
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **81** · 🆕
+- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **81**
+- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **81**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **81**
 
 ## Hell Energy Magyarország Kft. (1)
 

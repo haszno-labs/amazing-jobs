@@ -1,16 +1,15 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-467 open jobs · 273 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+467 open jobs · 273 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Részmunkaidős eladó Corvin Plaza Worldbox (f/m)](https://haszno.com/hu/allasok/kulso/678577) – Modivo Hungary Kft. – Budapest · **83** · 🆕
 - [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – K H Bank Zrt. – Miskolc · **85** · 🆕
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Raiffeisen Bank Zrt. – Szekszárd · **88** · 🆕
 - [Eladó Budapest RESERVED (rész és teljes munkaidő)](https://haszno.com/hu/allasok/kulso/669385) – Lpp Hungary Kft. – Budapest · **85** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/669392) – Shell Hungary Kereskedelmi Zrt. – Nagykoros · **85** · 🆕
 
 ## ABB (1)
 
@@ -1400,9 +1399,9 @@ Haszno Score: **78**/100
 
 ## Qualysoft (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/464359) – Hungary · **63**
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/464359) – Hungary · **58**
 
 ## Quantum Machines (1)
 
@@ -1513,18 +1512,18 @@ Haszno Score: **81**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (13)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/669392) – Nagykoros · **85** · 🆕
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/669392) – Nagykoros · **85**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/601461) – Hungary · **77**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532512) – Pécs · **80**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532422) – Kecskemét · **80**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532419) – Csorna · **80**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532418) – Kiskunfélegyháza · **80**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516032) – Szeged · **80**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516031) – Székesfehérvár · **80**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516027) – Budaörs · **80**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516025) – Tata · **80**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516032) – Szeged · **78**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516031) – Székesfehérvár · **78**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516027) – Budaörs · **78**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516025) – Tata · **78**
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/499282) – Veszprém · **78**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/484144) – Miskolc · **78**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/484018) – Törökbálint · **78**
@@ -1580,9 +1579,9 @@ Haszno Score: **69**/100
 
 ## St Trinity Property Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Director of Business Development – Luxury Travel, Tourism &amp; Hospitality](https://haszno.com/hu/allasok/kulso/464361) – Hungary · remote · **75**
+- [Director of Business Development – Luxury Travel, Tourism &amp; Hospitality](https://haszno.com/hu/allasok/kulso/464361) – Hungary · remote · **70**
 
 ## Stadler Magyarország Kft. (1)
 
@@ -1775,9 +1774,9 @@ Haszno Score: **93**/100
 
 ## VOIS (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [German Speaking Sales Data Management Specialist (Commission Support)](https://haszno.com/hu/allasok/kulso/464373) – Hungary · remote · **71**
+- [German Speaking Sales Data Management Specialist (Commission Support)](https://haszno.com/hu/allasok/kulso/464373) – Hungary · remote · **66**
 
 ## Vorosvar Kft. (1)
 

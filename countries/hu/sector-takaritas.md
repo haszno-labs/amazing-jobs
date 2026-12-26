@@ -240,9 +240,9 @@ Haszno Score: **69**/100
 
 ## Tovabb Elni Egyesulet (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Takarító](https://haszno.com/hu/allasok/kulso/515946) – Perbal · **76**
+- [Takarító](https://haszno.com/hu/allasok/kulso/515946) – Perbal · **74**
 
 ## Vm Car Mobility Kft. (1)
 

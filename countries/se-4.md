@@ -1,10 +1,30 @@
 # Sweden – Svédország
 
-11,005 open jobs · 2,461 companies · Haszno Score 74/100 · 🆕 94 new in 24 h
+11,021 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 107 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
+
+## Sveland Djurförsäkringar, ömsesidigt (1)
+
+Haszno Score: **69**/100
+
+- [Försäkringsrådgivare-/förmedlare av djurförsäkringar](https://haszno.com/hu/allasok/kulso/606131) – Lund · **69**
+
+## Svenljunga kommun (3)
+
+Haszno Score: **68**/100
+
+- [Park- och anläggningsarbete](https://haszno.com/hu/allasok/kulso/608132) – Svenljunga · **72**
+- [Mogaskolan F-3 söker elevassistent](https://haszno.com/hu/allasok/kulso/584298) – Svenljunga · **67**
+- [Undersköterska sökes till Lysjölid](https://haszno.com/hu/allasok/kulso/542034) – Svenljunga · **65**
+
+## Svennes Verktygsmekaniska Aktiebolag (1)
+
+Haszno Score: **67**/100
+
+- [CNC-Operatör (fräsning)](https://haszno.com/hu/allasok/kulso/632749) – Karlskrona · **67**
 
 ## Svensk Autorekrytering AB (24)
 
@@ -1117,6 +1137,12 @@ Haszno Score: **62**/100
 
 - [Driftansvarig arbetsledare till fastighetsavdelningen](https://haszno.com/hu/allasok/kulso/541535) – Torsby · **62**
 
+## Torslanda Montage AB (1)
+
+Haszno Score: **75**/100
+
+- [Vi Söker nya montörer](https://haszno.com/hu/allasok/kulso/683052) – Göteborg · **75** · 🆕
+
 ## Total Media &amp; Reklam i Finspång AB (1)
 
 Haszno Score: **68**/100
@@ -1567,10 +1593,11 @@ Haszno Score: **64**/100
 
 - [Fastighets- och driftansvarig](https://haszno.com/hu/allasok/kulso/583824) – Umeå · **64**
 
-## Umeå kommun (30)
+## Umeå kommun (31)
 
 Haszno Score: **72**/100
 
+- [Undersköterska, Västra centrum hemtjänst](https://haszno.com/hu/allasok/kulso/683043) – Umeå · **74** · 🆕
 - [Stöd- och omsorgspersonal till Skolgatan, Funktionshinderomsorgen](https://haszno.com/hu/allasok/kulso/636431) – Umeå · **74**
 - [HR-partner, Teknik- och fastighetsförvaltningen](https://haszno.com/hu/allasok/kulso/636302) – Umeå · **74**
 - [Lärare i fritidshem, Östermalmsskolan](https://haszno.com/hu/allasok/kulso/636299) – Umeå · **74**

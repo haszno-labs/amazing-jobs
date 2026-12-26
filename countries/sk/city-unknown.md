@@ -656,6 +656,12 @@ Haszno Score: **88**/100
 
 - [Payroll Analyst](https://haszno.com/hu/allasok/kulso/608867) – Remote work · **88**
 
+## HENNLICH s.r.o. (1)
+
+Haszno Score: **71**/100
+
+- [Obchodno technický zástupca / Obchodno technická zástupkyňa](https://haszno.com/hu/allasok/kulso/683027) – Slovakia · **71**
+
 ## HESTA, spol. s r.o. (1)
 
 Haszno Score: **59**/100
@@ -1254,11 +1260,12 @@ Haszno Score: **72**/100
 
 - [Servisný technik/servisná technička, elektrotechnik/elektrotechnička](https://haszno.com/hu/allasok/kulso/565167) – Slovakia · **72**
 
-## SALESROUTE s.r.o. (1)
+## SALESROUTE s.r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
-- [Telefonický operátor/ka – 100 % práca z domu](https://haszno.com/hu/allasok/kulso/594625) – Slovakia · remote · **70**
+- [Telefonický predaj z domu – celomesačná aj víkendová spolupráca](https://haszno.com/hu/allasok/kulso/683035) – Slovakia · remote · **82**
+- [Telefonický operátor/ka – 100 % práca z domu](https://haszno.com/hu/allasok/kulso/594625) – Slovakia · remote · **73**
 
 ## SANDOZ d.d. - organizačná zložka (1)
 
@@ -1312,6 +1319,13 @@ Haszno Score: **62**/100
 Haszno Score: **54**/100
 
 - [Site Installation Engineer (dozor/supervízor)](https://haszno.com/hu/allasok/kulso/555725) – Slovakia · **54**
+
+## SilBi COMPANY s.r.o. (2)
+
+Haszno Score: **83**/100
+
+- [HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO](https://haszno.com/hu/allasok/kulso/683024) – Slovakia · remote · **82** · 🆕
+- [HĽADÁME EXTERNÉHO NÁBORÁRA – SRBI A UKRAJINCI](https://haszno.com/hu/allasok/kulso/683023) – Slovakia · remote · **84** · 🆕
 
 ## Simplaq s.r.o (1)
 
@@ -1580,7 +1594,7 @@ Haszno Score: **67**/100
 
 - [Obchodný zástupca / obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/547523) – Slovakia · **67**
 
-## Welo Global (5)
+## Welo Global (4)
 
 Haszno Score: **73**/100
 
@@ -1588,7 +1602,6 @@ Haszno Score: **73**/100
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83** · 🆕
 - [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **63**
-- [Freelance Patent Linguists \| Czech into Slovak - Biology](https://haszno.com/hu/allasok/kulso/354655) – Slovakia · remote · **73**
 
 ## WHC Slovakia s.r.o. (1)
 

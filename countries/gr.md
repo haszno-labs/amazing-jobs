@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-19 open jobs · 14 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+21 open jobs · 15 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,6 +35,13 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [Head of Sales (iGaming)](https://haszno.com/hu/allasok/kulso/680174) – Greece · **70** · 🆕
+
+## Deloitte (2)
+
+Haszno Score: **81**/100
+
+- [Full Stack AI Developer \@ Thessaloniki \| Tax Technology Consulting](https://haszno.com/hu/allasok/kulso/684184) – Thessaloniki, Central Macedonia, Greece · **82**
+- [Full-Stack Developer \@ Thessaloniki](https://haszno.com/hu/allasok/kulso/684183) – Thessaloniki, Central Macedonia, Greece · **80**
 
 ## EUROPEAN DYNAMICS (1)
 

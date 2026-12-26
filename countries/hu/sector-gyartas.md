@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-303 open jobs · 201 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
+304 open jobs · 201 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/683022) – Humán Centrum Kft. – Gyál · **84** · 🆕
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Faerch Hungary Kft. – Szombathely · **83** · 🆕
 - [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Faerch Hungary Kft. – Szombathely · **83** · 🆕
 - [Gyártásvezető](https://haszno.com/hu/allasok/kulso/678596) – Interakcio Produkcio Kft. – Budapest · **78** · 🆕
@@ -17,8 +18,6 @@
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Trenkwalder – Hungary · **69** · 🆕
 - [Gyártási minőségirányítási vezető (orvostechnika)](https://haszno.com/hu/allasok/kulso/678573) – Beck And Partners Kft. – Biatorbágy · **85** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/669382) – Cabtec Kft. – Kecskemét · **83** · 🆕
-- [Lapszabász gépkezelő](https://haszno.com/hu/allasok/kulso/669298) – Komandor Lux Kereskedelmi és Szolgáltató Kft. – Cegléd · **83** · 🆕
-- [QC Team Lead – Budapest](https://haszno.com/hu/allasok/kulso/669242) – Greehill Europe Kft. – Budapest · **81** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -286,9 +285,9 @@ Haszno Score: **70**/100
 
 ## Czencz és Tarsai Szolgáltató és Kereskedelmi Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Műszaki előkészítő, értékesítő mérnök](https://haszno.com/hu/allasok/kulso/515997) – Mosonmagyaróvár · **76**
+- [Műszaki előkészítő, értékesítő mérnök](https://haszno.com/hu/allasok/kulso/515997) – Mosonmagyaróvár · **74**
 
 ## Czinkoczi Team Kft. (1)
 
@@ -536,7 +535,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [QC Team Lead – Budapest](https://haszno.com/hu/allasok/kulso/669242) – Budapest · **81** · 🆕
+- [QC Team Lead – Budapest](https://haszno.com/hu/allasok/kulso/669242) – Budapest · **81**
 
 ## Green Shield Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -552,9 +551,9 @@ Haszno Score: **65**/100
 
 ## Gyori Szakkepzesi Centrum (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Udvari munkás](https://haszno.com/hu/allasok/kulso/515947) – Győr · **76**
+- [Udvari munkás](https://haszno.com/hu/allasok/kulso/515947) – Győr · **74**
 
 ## Győr-Moson-Sopron Megyei Kormányhivatal (1)
 
@@ -636,10 +635,11 @@ Haszno Score: **65**/100
 
 - [Product Industrialization &amp; Supplier Quality Manager High Volume High Speed](https://haszno.com/hu/allasok/kulso/499301) – Indust · **65**
 
-## Humán Centrum Kft. (10)
+## Humán Centrum Kft. (11)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/683022) – Gyál · **84** · 🆕
 - [Nyugdíjas betanított munkatárs](https://haszno.com/hu/allasok/kulso/560339) – Budapest IV. · **74**
 - [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/560336) – Maklár · **77**
 - [Fémipari betanított munka](https://haszno.com/hu/allasok/kulso/560003) – Marcali · **72**
@@ -699,7 +699,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **82**/100
 
-- [Lapszabász gépkezelő](https://haszno.com/hu/allasok/kulso/669298) – Cegléd · **83** · 🆕
+- [Lapszabász gépkezelő](https://haszno.com/hu/allasok/kulso/669298) – Cegléd · **83**
 - [Projektelőkészítő, gyártmánytervező](https://haszno.com/hu/allasok/kulso/467495) – Cegléd · **81**
 
 ## Komlo Habilitas Nonprofit Kozhasznu Kft. (1)
@@ -758,15 +758,15 @@ Haszno Score: **69**/100
 
 ## Lingurár-ép Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/464364) – Hungary · **72**
+- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/464364) – Hungary · **67**
 
 ## Magnaindustrial Építő és Szereloipari Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/515998) – Budaörs · **76**
+- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/515998) – Budaörs · **74**
 
 ## Magyar Kozut Nonprofit Zrt. (1)
 
@@ -1070,9 +1070,9 @@ Haszno Score: **73**/100
 
 ## Sanmina (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Solderer II](https://haszno.com/hu/allasok/kulso/464362) – Hungary · **58**
+- [Solderer II](https://haszno.com/hu/allasok/kulso/464362) – Hungary · **53**
 
 ## Schaeffler (1)
 

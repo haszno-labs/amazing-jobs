@@ -1,11 +1,13 @@
 # Singapore – Szingapúr
 
-69 open jobs · 47 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+70 open jobs · 47 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Paddle – Singapore · remote · **80** · 🆕
+- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Bjak – Singapore · remote · **74** · 🆕
 - [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Forcepoint – Singapore · **73** · 🆕
 - [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – GovTech Singapore – Singapore · **68** · 🆕
 - [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Cloudera – Singapore · remote · **76** · 🆕
@@ -27,16 +29,11 @@ Haszno Score: **78**/100
 
 - [Partnerships Sales Director - APAC](https://haszno.com/hu/allasok/kulso/520880) – Singapore · remote · **78**
 
-## Binance (1)
-
-Haszno Score: **75**/100
-
-- [Techical Support Engineer](https://haszno.com/hu/allasok/kulso/443385) – Singapore · remote · **75**
-
-## Bjak (7)
+## Bjak (8)
 
 Haszno Score: **74**/100
 
+- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **74** · 🆕
 - [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **76** · 🆕
 - [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Singapore · remote · **74**
 - [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Singapore · remote · **74**
@@ -193,9 +190,9 @@ Haszno Score: **69**/100
 
 ## Nethermind (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Singapore · remote · **73**
+- [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Singapore · remote · **68**
 
 ## NVIDIA (1)
 
@@ -214,6 +211,12 @@ Haszno Score: **73**/100
 Haszno Score: **65**/100
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/582813) – Singapore · **65**
+
+## Paddle (1)
+
+Haszno Score: **80**/100
+
+- [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Singapore · remote · **80** · 🆕
 
 ## PayPal (1)
 

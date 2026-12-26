@@ -1,13 +1,15 @@
 # Belgium
 
-236 open jobs · 38 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
+243 open jobs · 39 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
+- [Senior Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/683781) – Veeam Software – Belgium · remote · **80** · 🆕
 - [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Regnology – Belgium · **75** · 🆕
 - [Senior Clinical Research Associate - Belgium - FSP](https://haszno.com/hu/allasok/kulso/680110) – Parexel – Belgium · **80** · 🆕
+- [Technical Account Manager - C-UAS](https://haszno.com/hu/allasok/kulso/683796) – Axon – Belgium · remote · **80** · 🆕
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Belgium)](https://haszno.com/hu/allasok/kulso/675619) – Flosum – Belgium · **77** · 🆕
 - [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Altia – Belgium · **73** · 🆕
 - [Projectlead data platform delivery - dienst IT &amp; data](https://haszno.com/hu/allasok/kulso/670606) – UZ Leuven – Belgia · **74** · 🆕
@@ -34,10 +36,11 @@
 - [Quality Manager Drug Product Intermediates](https://haszno.com/hu/allasok/kulso/670661) – Janssen Pharmaceutica – Belgia · **76** · 🆕
 - [Chauffeur C Machelen](https://haszno.com/hu/allasok/kulso/670663) – Colruyt Group – Belgia · **74** · 🆕
 
-## AB InBev (11)
+## AB InBev (12)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Global Specialist, Warehouse Management Systems](https://haszno.com/hu/allasok/kulso/683096) – Belgia · **86**
 - [Packaging Scheduler](https://haszno.com/hu/allasok/kulso/620185) – Belgia · **79**
 - [First Line Manager Utilities](https://haszno.com/hu/allasok/kulso/617945) – Belgia · **77**
 - [Customer Experience Representative Horeca](https://haszno.com/hu/allasok/kulso/617628) – Belgia · **77**
@@ -71,6 +74,12 @@ Haszno Score: **73**/100
 Haszno Score: **74**/100
 
 - [Opatrovateľka - Belgicko](https://haszno.com/hu/allasok/kulso/567137) – Belgicko · **74**
+
+## Axon (1)
+
+Haszno Score: **80**/100
+
+- [Technical Account Manager - C-UAS](https://haszno.com/hu/allasok/kulso/683796) – Belgium · remote · **80** · 🆕
 
 ## CapsLock (1)
 
@@ -138,10 +147,12 @@ Haszno Score: **70**/100
 
 - [Traducteurs Spécialisés dans la Traduction Institutionnelle](https://haszno.com/hu/allasok/kulso/469036) – Belgium · **70**
 
-## Elia Group (13)
+## Elia Group (15)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Demand &amp; Configuration Expert](https://haszno.com/hu/allasok/kulso/683095) – Belgia · **76**
+- [Product Manager Grid Connection Methodology](https://haszno.com/hu/allasok/kulso/683082) – Belgia · **76**
 - [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/622089) – Belgia · **71**
 - [Product Owner for Engineering Solutions](https://haszno.com/hu/allasok/kulso/622037) – Belgia · **69**
 - [Expert GIS / AIS](https://haszno.com/hu/allasok/kulso/618093) – Belgia · **73**
@@ -299,10 +310,11 @@ Haszno Score: **76**/100
 
 - [Account Manager, France &amp; Benelux (M/F/X)](https://haszno.com/hu/allasok/kulso/665658) – Belgium · remote · **76**
 
-## Proximus (3)
+## Proximus (4)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
+- [Internship - Build the future of HR &amp; talent experience…](https://haszno.com/hu/allasok/kulso/683088) – Belgia · **74**
 - [B2B Account Executive - EUI/NATO](https://haszno.com/hu/allasok/kulso/618025) – Belgia · **67**
 - [Sales Advisor Proximus Shop (Aalst)](https://haszno.com/hu/allasok/kulso/618024) – Belgia · **67**
 - [Sales Advisor Proximus Shop (Kuurne)](https://haszno.com/hu/allasok/kulso/617540) – Belgia · **67**
@@ -313,10 +325,11 @@ Haszno Score: **75**/100
 
 - [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Belgium · **75** · 🆕
 
-## RMT Labs (13)
+## RMT Labs (14)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
+- [Chef de projet informatique (H/F)](https://haszno.com/hu/allasok/kulso/683094) – Belgia · remote · **72**
 - [Juriste protection des données (RGPD) Senior (H/F)](https://haszno.com/hu/allasok/kulso/621554) – Belgia · remote · **67**
 - [Juriste protection des données (RGPD) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/621553) – Belgia · remote · **67**
 - [Medior Compliance Officer (m/v/x)](https://haszno.com/hu/allasok/kulso/621552) – Belgia · **69**
@@ -448,10 +461,11 @@ Haszno Score: **74**/100
 - [Technieker industriële HVAC installaties met een affiniteit…](https://haszno.com/hu/allasok/kulso/574519) – Belgia · **74**
 - [Optometrist - Raadpleging oogziekten](https://haszno.com/hu/allasok/kulso/548931) – Belgia · **72**
 
-## Veeam Software (1)
+## Veeam Software (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
+- [Senior Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/683781) – Belgium · remote · **80** · 🆕
 - [Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/468242) – Belgium · remote · **73**
 
 ## Welo Global (1)

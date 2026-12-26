@@ -1,6 +1,6 @@
 # Martin · Slovakia – Szlovákia
 
-66 open jobs · 52 companies · Haszno Score 71/100
+68 open jobs · 54 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,6 +21,12 @@ Haszno Score: **72**/100
 Haszno Score: **71**/100
 
 - [Farmaceut/Farmaceutka (M/Ž) - Martin - skrátený úväzok PO - PIA 6 hod. PO - PIA do 14\:30](https://haszno.com/hu/allasok/kulso/555480) – Martin · **71**
+
+## Biely zub, s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [Zubár / zubárka na špičkovej zubnej klinike BIELY ZUB v centre Martina](https://haszno.com/hu/allasok/kulso/683029) – Martin · **67**
 
 ## BILLA s.r.o. (4)
 
@@ -247,6 +253,12 @@ Haszno Score: **75**/100
 Haszno Score: **66**/100
 
 - [Skúsený údržbár - mechanik (m/ž)](https://haszno.com/hu/allasok/kulso/555188) – Sučianska 50, Priekopa, Martin · **66**
+
+## TSM SLOVAKIA s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Technický špecialista/špecialistka pre predaj náhradných dielov a servis vozidiel.](https://haszno.com/hu/allasok/kulso/683034) – Francúzskych partizánov 5666, Záturčie, Martin · **79**
 
 ## Turčianske kultúrne stredisko v Martine (1)
 

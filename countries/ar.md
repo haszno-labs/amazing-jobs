@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-56 open jobs · 35 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+52 open jobs · 35 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -50,9 +50,9 @@ Haszno Score: **73**/100
 
 ## CookUnity (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **84**
+- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **79**
 
 ## DHNN (1)
 
@@ -133,15 +133,12 @@ Haszno Score: **70**/100
 
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **70**
 
-## Newsweek (5)
+## Newsweek (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [QA Engineer](https://haszno.com/hu/allasok/kulso/491975) – Argentina · remote · **73**
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/491970) – Argentina · remote · **71**
-- [Frontend Software Engineer](https://haszno.com/hu/allasok/kulso/443379) – Argentina · remote · **73**
-- [Magazine Designer](https://haszno.com/hu/allasok/kulso/443377) – Argentina · remote · **75**
-- [Senior Product Manager, Ad Tech](https://haszno.com/hu/allasok/kulso/443374) – Argentina · remote · **71**
 
 ## On City (1)
 
@@ -168,12 +165,11 @@ Haszno Score: **70**/100
 
 - [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/662016) – Argentina · **70**
 
-## Silver.dev (2)
+## Silver.dev (1)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [The Mobile First Company - Senior/Staff Mobile Engineer](https://haszno.com/hu/allasok/kulso/460066) – Argentina · remote · **73**
-- [Stardex - Full Stack Engineer](https://haszno.com/hu/allasok/kulso/443383) – Argentina · remote · **75**
 
 ## Softtek (4)
 

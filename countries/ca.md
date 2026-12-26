@@ -1,15 +1,16 @@
 # Canada – Kanada
 
-364 open jobs · 208 companies · Haszno Score 74/100 · 🆕 23 new in 24 h
+361 open jobs · 209 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681264) – WSP in Canada – Vancouver, British Columbia, Canada · remote · **74** · 🆕
 - [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681263) – WSP in Canada – Calgary, Alberta, Canada · remote · **74** · 🆕
 - [Nursing Clinics Coordinator - 18-Month Contract](https://haszno.com/hu/allasok/kulso/679983) – AmerisourceBergen – Canada · **77** · 🆕
 - [Principal Program Manager - Migrations](https://haszno.com/hu/allasok/kulso/679987) – Snowflake – Canada · **73** · 🆕
+- [Project Manager](https://haszno.com/hu/allasok/kulso/684028) – Masabi – Canada · remote · **78** · 🆕
 - [Bilingual Data Entry Specialist](https://haszno.com/hu/allasok/kulso/680036) – AmerisourceBergen – Canada · **77** · 🆕
 - [Reimbursement Specialist - Bilingual - French](https://haszno.com/hu/allasok/kulso/680046) – AmerisourceBergen – Canada · **77** · 🆕
 - [HR &amp; Finance Administrator](https://haszno.com/hu/allasok/kulso/680056) – Mud Club Inc. – Canada · **78** · 🆕
@@ -296,12 +297,11 @@ Haszno Score: **70**/100
 
 - [Partner Manager](https://haszno.com/hu/allasok/kulso/657375) – Canada · **70**
 
-## Cresta (2)
+## Cresta (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Staff Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/630837) – Canada · remote · **80**
-- [Senior Software Engineer, Backend (AI Agent Integrations)](https://haszno.com/hu/allasok/kulso/455874) – Canada · remote · **73**
 
 ## CruxOCM (1)
 
@@ -445,9 +445,9 @@ Haszno Score: **75**/100
 
 ## FirstPrinciples (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Member of Technical Staff, Engineering](https://haszno.com/hu/allasok/kulso/551038) – Canada · remote · **83**
+- [Member of Technical Staff, Engineering](https://haszno.com/hu/allasok/kulso/551038) – Canada · remote · **78**
 
 ## Flight Centre Travel Group (1)
 
@@ -785,12 +785,11 @@ Haszno Score: **70**/100
 
 - [Oracle Cloud Financials Functional Lead](https://haszno.com/hu/allasok/kulso/662067) – Canada · **70**
 
-## MaintainX (3)
+## MaintainX (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Senior AI Platform Developer](https://haszno.com/hu/allasok/kulso/652060) – Canada · remote · **80**
-- [Product Design Manager](https://haszno.com/hu/allasok/kulso/455871) – Canada · remote · **71**
 - [Senior Product Designer, AI](https://haszno.com/hu/allasok/kulso/455850) – Canada · remote · **73**
 
 ## Manulife (2)
@@ -812,6 +811,12 @@ Haszno Score: **71**/100
 
 - [REMOTE Sales Manager 2-CSO (3-month contract)](https://haszno.com/hu/allasok/kulso/481253) – Canada · **71**
 
+## Masabi (1)
+
+Haszno Score: **78**/100
+
+- [Project Manager](https://haszno.com/hu/allasok/kulso/684028) – Canada · remote · **78** · 🆕
+
 ## Mattermost (2)
 
 Haszno Score: **74**/100
@@ -827,9 +832,9 @@ Haszno Score: **70**/100
 
 ## Meter (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Sales, Channel - Regional Partners (Canada)](https://haszno.com/hu/allasok/kulso/630852) – Canada · remote · **71**
+- [Sales, Channel - Regional Partners (Canada)](https://haszno.com/hu/allasok/kulso/630852) – Canada · remote · **74**
 
 ## micro1 (1)
 
@@ -1020,14 +1025,12 @@ Haszno Score: **70**/100
 
 - [Product Analyst](https://haszno.com/hu/allasok/kulso/662080) – Canada · **70**
 
-## PointClickCare (4)
+## PointClickCare (2)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [(Canada) Learning Designer](https://haszno.com/hu/allasok/kulso/661514) – Canada · remote · **78**
 - [Event Manager (Canada)](https://haszno.com/hu/allasok/kulso/602781) – Canada · **77**
-- [Ai Solution Engineer - (Technology Support)](https://haszno.com/hu/allasok/kulso/455854) – Canada · remote · **77**
-- [Canada Sales - Talent Community](https://haszno.com/hu/allasok/kulso/455853) – Canada · remote · **75**
 
 ## PolicyMe (9)
 

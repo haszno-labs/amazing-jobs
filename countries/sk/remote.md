@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,434 open jobs · 1,272 companies · Haszno Score 73/100 · 🆕 45 new in 24 h
+3,426 open jobs · 1,269 companies · Haszno Score 73/100 · 🆕 47 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -8,7 +8,7 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 **1** · [2](remote-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
 
 - [Senior AI-Native Full-Stack Developer - Java (Spring Boot) + Vue.js](https://haszno.com/hu/allasok/kulso/682232) – Interactivated Solutions – remote · **82** · 🆕
 - [Senior AI-Native Full-Stack Developer - Python + React](https://haszno.com/hu/allasok/kulso/682234) – Interactivated Solutions – remote · **82** · 🆕
@@ -17,7 +17,11 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 - [Product Manager](https://haszno.com/hu/allasok/kulso/680176) – MailerLite – remote · **83** · 🆕
 - [Network Automation Engineer, GPU Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/680177) – Corvex – remote · **72** · 🆕
 - [Data Scientist, Senior \[full remote from EU or BR\]](https://haszno.com/hu/allasok/kulso/680178) – FCamara – remote · **81** · 🆕
-- [Financial Analyst - AI Trainer](https://haszno.com/hu/allasok/kulso/680180) – Mercor – remote · **59** · 🆕
+- [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/683654) – Nebius – remote · **77** · 🆕
+- [Network Security Engineer](https://haszno.com/hu/allasok/kulso/683655) – Nebius – remote · **81** · 🆕
+- [Financial Analyst - AI Trainer](https://haszno.com/hu/allasok/kulso/680180) – Mercor – remote · **56** · 🆕
+- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/683657) – OpenSea – remote · **75** · 🆕
+- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/683658) – Enode – remote · **78** · 🆕
 - [Data Reliability Engineer (TrustFlow)](https://haszno.com/hu/allasok/kulso/680181) – All Your BI – remote · **83** · 🆕
 - [Business Development Representative (German speaking)](https://haszno.com/hu/allasok/kulso/680182) – Virtuagym – remote · **75** · 🆕
 - [Steuerfachangestellte/r (m/w/d) ohne Fristendruck \[100% Homeoffice\] – DATEV-Schu](https://haszno.com/hu/allasok/kulso/680183) – Digitalagentur1 GmbH – remote · **86** · 🆕
@@ -46,11 +50,7 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 - [Manager, Training and Enablement](https://haszno.com/hu/allasok/kulso/674776) – Cloudbeds – remote · **78** · 🆕
 - [Senior Advisor (f/m/d)](https://haszno.com/hu/allasok/kulso/671170) – Podero – remote · **71** · 🆕
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/671171) – AppXite – remote · **74** · 🆕
-- [SAP Finance Consultant – General Ledger &amp; Process Automation \| Germany](https://haszno.com/hu/allasok/kulso/671172) – Yopeso – remote · **78** · 🆕
-- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/671173) – Description Ciklum – remote · **80** · 🆕
-- [Category Lead – Material und NE4 (m/w/d)](https://haszno.com/hu/allasok/kulso/671174) – OXG Glasfaser GmbH – remote · **85** · 🆕
-- [Software Developer in Test](https://haszno.com/hu/allasok/kulso/671175) – MillTech – remote · **78** · 🆕
-- … 5 more, marked 🆕 in the company list (all parts)
+- … 7 more, marked 🆕 in the company list (all parts)
 
 ## 2trde (1)
 
@@ -312,9 +312,9 @@ Haszno Score: **66**/100
 
 ## Airalo (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Core Network Lead, Run Team](https://haszno.com/hu/allasok/kulso/455436) – remote · **77**
+- [Core Network Lead, Run Team](https://haszno.com/hu/allasok/kulso/455436) – remote · **72**
 - [Business Operations Manager](https://haszno.com/hu/allasok/kulso/321726) – remote · **76**
 - [Core Network Lead, Run Team](https://haszno.com/hu/allasok/kulso/15497) – remote · **74**
 
@@ -387,12 +387,6 @@ Haszno Score: **66**/100
 Haszno Score: **76**/100
 
 - [Senior Sales Executive - Hunter (Cloud Infrastructure &amp; Web Security), Remote](https://haszno.com/hu/allasok/kulso/639686) – remote · **76**
-
-## AlfaDocs.com (1)
-
-Haszno Score: **73**/100
-
-- [Senior Full Stack/Backend Engineer (PHP + React)](https://haszno.com/hu/allasok/kulso/2732) – remote · **73**
 
 ## Alguna (1)
 
@@ -687,9 +681,9 @@ Haszno Score: **78**/100
 
 ## Armada (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior Field Marketing Manager EMEA](https://haszno.com/hu/allasok/kulso/455432) – remote · **76**
+- [Senior Field Marketing Manager EMEA](https://haszno.com/hu/allasok/kulso/455432) – remote · **71**
 
 ## Arqh AG (1)
 
@@ -995,9 +989,9 @@ Haszno Score: **81**/100
 
 ## Basikon (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Enterprise New Business Executive (Sales) – (NL/DE/IT)](https://haszno.com/hu/allasok/kulso/510762) – remote · **71**
+- [Enterprise New Business Executive (Sales) – (NL/DE/IT)](https://haszno.com/hu/allasok/kulso/510762) – remote · **73**
 
 ## Baya Systems (3)
 
@@ -1368,7 +1362,7 @@ Haszno Score: **80**/100
 
 - [Commercial Risk Manager, EPC &amp; Contracts](https://haszno.com/hu/allasok/kulso/243456) – remote · **80**
 
-## Canonical (110)
+## Canonical (109)
 
 Haszno Score: **75**/100
 
@@ -1444,7 +1438,6 @@ Haszno Score: **75**/100
 - [Talent Acquisition Strategist](https://haszno.com/hu/allasok/kulso/379610) – remote · **76**
 - [Alliances &amp; Channels Leader](https://haszno.com/hu/allasok/kulso/367309) – remote · **69**
 - [Engineering Manager - Linux Hardware Enablement](https://haszno.com/hu/allasok/kulso/367305) – remote · **73**
-- [Accounts Payable Clerk (Entry Level Opportunity)](https://haszno.com/hu/allasok/kulso/354385) – remote · **71**
 - [Tax Senior Associate](https://haszno.com/hu/allasok/kulso/352290) – remote · **76**
 - [Senior communications specialist - social media](https://haszno.com/hu/allasok/kulso/341081) – remote · **74**
 - [Head of Financial Planning &amp; Analysis](https://haszno.com/hu/allasok/kulso/334898) – remote · **76**
@@ -1583,11 +1576,11 @@ Haszno Score: **84**/100
 
 ## CertiK (7)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Compliance Engineer Intern](https://haszno.com/hu/allasok/kulso/678831) – remote · **83**
 - [Compliance Engineer Intern](https://haszno.com/hu/allasok/kulso/468074) – remote · **81**
-- [Compliance Engineer](https://haszno.com/hu/allasok/kulso/455439) – remote · **81**
+- [Compliance Engineer](https://haszno.com/hu/allasok/kulso/455439) – remote · **76**
 - [Solutions Consultant, Digital Assets](https://haszno.com/hu/allasok/kulso/405603) – remote · **78**
 - [Solutions Consultant, Digital Assets](https://haszno.com/hu/allasok/kulso/334878) – remote · **80**
 - [Web3 Licensing and Regulatory Compliance Specialist](https://haszno.com/hu/allasok/kulso/2651) – remote · **74**
@@ -1768,9 +1761,9 @@ Haszno Score: **71**/100
 
 - [Media Intelligence Associate – Europe](https://haszno.com/hu/allasok/kulso/399293) – remote · **71**
 
-## Cloudbeds (7)
+## Cloudbeds (6)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Manager, Training and Enablement](https://haszno.com/hu/allasok/kulso/674776) – remote · **78** · 🆕
 - [Manager, Global Talent Acquisition](https://haszno.com/hu/allasok/kulso/537205) – remote · **76**
@@ -1778,7 +1771,6 @@ Haszno Score: **74**/100
 - [Senior Accounting Specialist, Onboarding](https://haszno.com/hu/allasok/kulso/537202) – remote · **76**
 - [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/537201) – remote · **76**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/438734) – remote · **71**
-- [Global Director, Mid-Market Onboarding](https://haszno.com/hu/allasok/kulso/354386) – remote · **66**
 
 ## CloudTalk (1)
 
@@ -2823,10 +2815,11 @@ Haszno Score: **78**/100
 
 - [Principal Fullstack Developer](https://haszno.com/hu/allasok/kulso/228278) – remote · **78**
 
-## Enode (2)
+## Enode (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
+- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/683658) – remote · **78** · 🆕
 - [Senior Software Engineer (Home Energy)](https://haszno.com/hu/allasok/kulso/516593) – remote · **74**
 - [Senior Marketing Manager](https://haszno.com/hu/allasok/kulso/468076) – remote · **72**
 
@@ -3484,12 +3477,6 @@ Haszno Score: **80**/100
 
 - [People Technology Analyst \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/491562) – remote · **80**
 
-## Greenpeace International (1)
-
-Haszno Score: **65**/100
-
-- [Senior Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/214205) – remote · **65**
-
 ## group.one (4)
 
 Haszno Score: **75**/100
@@ -3997,23 +3984,16 @@ Haszno Score: **72**/100
 
 ## Infinite Lambda (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [EMEA I Analytics Engineer](https://haszno.com/hu/allasok/kulso/667705) – remote · **80** · 🆕
-- [EMEA \| Senior Data Product Owner / Business Analyst (Consulting)](https://haszno.com/hu/allasok/kulso/399306) – remote · **78**
+- [EMEA I Analytics Engineer](https://haszno.com/hu/allasok/kulso/667705) – remote · **80**
+- [EMEA \| Senior Data Product Owner / Business Analyst (Consulting)](https://haszno.com/hu/allasok/kulso/399306) – remote · **75**
 
 ## INFINNI (1)
 
 Haszno Score: **69**/100
 
 - [Senior Backend Java Engineer](https://haszno.com/hu/allasok/kulso/2690) – remote · **69**
-
-## infisical (2)
-
-Haszno Score: **68**/100
-
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/354381) – remote · **68**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/354380) – remote · **68**
 
 ## Infragistics (1)
 
@@ -4466,15 +4446,14 @@ Haszno Score: **72**/100
 
 - [GTM &amp; Business Operations Associate - UK/EU](https://haszno.com/hu/allasok/kulso/272095) – remote · **72**
 
-## Kayzen (7)
+## Kayzen (6)
 
 Haszno Score: **77**/100
 
 - [Business Development Lead - Media Buyers (m/f/d)](https://haszno.com/hu/allasok/kulso/491452) – remote · **83**
 - [Business Development Lead - Media Buyers (m/f/d)](https://haszno.com/hu/allasok/kulso/476393) – remote · **83**
-- [Senior Programmatic Trader (m/f/d)](https://haszno.com/hu/allasok/kulso/455434) – remote · **81**
+- [Senior Programmatic Trader (m/f/d)](https://haszno.com/hu/allasok/kulso/455434) – remote · **76**
 - [Growth Analyst (m/f/d)](https://haszno.com/hu/allasok/kulso/367298) – remote · **69**
-- [Customer Success Manager- Media Buyers (m/f/d)](https://haszno.com/hu/allasok/kulso/354378) – remote · **73**
 - [Customer Success Manager- Media Buyers (m/f/d)](https://haszno.com/hu/allasok/kulso/166643) – remote · **78**
 - [Growth Analyst (m/f/d)](https://haszno.com/hu/allasok/kulso/2788) – remote · **74**
 
@@ -4537,13 +4516,12 @@ Haszno Score: **78**/100
 
 - [Payroll Operations Associate Director, GBS - EMEA](https://haszno.com/hu/allasok/kulso/502545) – remote · **78**
 
-## Kinaxis (5)
+## Kinaxis (4)
 
 Haszno Score: **73**/100
 
 - [Technology Strategy Executive Director](https://haszno.com/hu/allasok/kulso/394048) – remote · **78**
 - [Senior Solution Consultant](https://haszno.com/hu/allasok/kulso/283374) – remote · **76**
-- [SAP &amp; Enterprise Integration Architect](https://haszno.com/hu/allasok/kulso/185232) – remote · **74**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/64754) – remote · **72**
 - [Principal, Innovations- GTM Strategy &amp; Product Marketing](https://haszno.com/hu/allasok/kulso/37868) – remote · **65**
 
@@ -5137,537 +5115,537 @@ Haszno Score: **75**/100
 
 ## Mercor (529)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [Financial Analyst - AI Trainer](https://haszno.com/hu/allasok/kulso/680180) – remote · **59** · 🆕
-- [AI Annotation Specialist - Fully Remote \| Up to $30/hr](https://haszno.com/hu/allasok/kulso/677179) – remote · **66**
-- [Audio Engineer - Fully Remote - AI Trainer](https://haszno.com/hu/allasok/kulso/660637) – remote · **53**
-- [AI Safety Practitioner - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/648028) – remote · **64**
-- [Android Developer - macOS Specialist](https://haszno.com/hu/allasok/kulso/648027) – remote · **77**
-- [Corporate Designer - Aesthetics Specialist](https://haszno.com/hu/allasok/kulso/648026) – remote · **79**
-- [Health Science Expert - Assessment Author](https://haszno.com/hu/allasok/kulso/635824) – remote · **79**
-- [AI Research Scientist - Fully Remote \| Up to $200/hr](https://haszno.com/hu/allasok/kulso/601688) – remote · **68**
-- [Health Communications Expert - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/599097) – remote · **66**
-- [Finance Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/599096) – remote · **68**
-- [GTM Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/532818) – remote · **68**
-- [Fundraising Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/523712) – remote · **68**
-- [Healthcare Operations Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/523706) – remote · **66**
-- [Frontend Developer - Fully Remote \| Upto $85/hr](https://haszno.com/hu/allasok/kulso/517432) – remote · **66**
-- [Backend Developer - Fully Remote \| Upto $85/hr](https://haszno.com/hu/allasok/kulso/513818) – remote · **66**
-- [Financial Compliance Specialist - AML](https://haszno.com/hu/allasok/kulso/513816) – remote · **76**
-- [Financial Analyst - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/513815) – remote · **61**
-- [AI Safety Expert - Adversarial ML](https://haszno.com/hu/allasok/kulso/513814) – remote · **81**
-- [Accounting Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/510791) – remote · **66**
-- [Investment Finance Expert - Valuation](https://haszno.com/hu/allasok/kulso/510787) – remote · **76**
-- [Competitive Intelligence Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/510770) – remote · **61**
-- [3D Artist - Fully Remote \| Upto $40/hr](https://haszno.com/hu/allasok/kulso/510766) – remote · **64**
-- [Fraud Engineer - AI Specialist](https://haszno.com/hu/allasok/kulso/499720) – remote · **81**
-- [AI Safety Specialist - Fully Remote \| Up to $22/hr](https://haszno.com/hu/allasok/kulso/499715) – remote · **66**
-- [Financial Analyst - Fully Remote \| Up to $85/hr](https://haszno.com/hu/allasok/kulso/499696) – remote · **66**
-- [Corporate Speechwriter - Fully Remote \| Up to $75/hr](https://haszno.com/hu/allasok/kulso/499692) – remote · **66**
-- [Electrical Engineer - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/499678) – remote · **66**
-- [Education Evaluator - Domain Expert](https://haszno.com/hu/allasok/kulso/494052) – remote · **79**
-- [Equity Analyst - Fully Remote \| Upto $250/hr](https://haszno.com/hu/allasok/kulso/494050) – remote · **61**
-- [Gastroenterology Physician - Fully Remote \| Upto $200/hr](https://haszno.com/hu/allasok/kulso/494022) – remote · **61**
-- [Finance Operations Expert - Evaluator](https://haszno.com/hu/allasok/kulso/494018) – remote · **79**
-- [FP&amp;A Expert - Corporate Finance](https://haszno.com/hu/allasok/kulso/494015) – remote · **76**
-- [Clinical Evaluator - Domain Expert](https://haszno.com/hu/allasok/kulso/494014) – remote · **81**
-- [AI Safety Specialist - Fully Remote \| Up to $22/hr](https://haszno.com/hu/allasok/kulso/484456) – remote · **66**
-- [Business Consultant - Fully Remote \| Up to $95/hr](https://haszno.com/hu/allasok/kulso/484455) – remote · **66**
-- [Financial Reporting Specialist - Remote \| Up to $100/hr](https://haszno.com/hu/allasok/kulso/484453) – remote · **66**
-- [Cosmology Specialist - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/478848) – remote · **66**
-- [Code Editor Specialist - Fully Remote \| Upto $65/hr](https://haszno.com/hu/allasok/kulso/478847) – remote · **61**
-- [Figma Designer - UX Specialist](https://haszno.com/hu/allasok/kulso/478845) – remote · **74**
-- [Energetic Materials Chemist - Specialist](https://haszno.com/hu/allasok/kulso/478844) – remote · **76**
-- [Culture Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/478834) – remote · **66**
-- [HR Specialist - Fully Remote \| Up to $65/hr](https://haszno.com/hu/allasok/kulso/474944) – remote · **66**
-- [Finance Specialist - Fully Remote \| Up to $75/hr](https://haszno.com/hu/allasok/kulso/474943) – remote · **64**
-- [Finance Consultant - Fully Remote \| Up to $65/hr](https://haszno.com/hu/allasok/kulso/474928) – remote · **66**
-- [Financial Analyst - Fully Remote \| Up to $85/hr](https://haszno.com/hu/allasok/kulso/474923) – remote · **66**
-- [German Lawyer - AI Trainer](https://haszno.com/hu/allasok/kulso/474921) – remote · **61**
-- [Brazilian Portuguese Audio Engineer](https://haszno.com/hu/allasok/kulso/451188) – remote · **81**
-- [Bilingual Internet Evaluator - French - AI Trainer](https://haszno.com/hu/allasok/kulso/451187) – remote · **56**
-- [French Transcription Expert - Fully Remote \| Up to $41/hr](https://haszno.com/hu/allasok/kulso/451186) – remote · **66**
-- [Hindi Transcription Specialist - Fully Remote \| Up to $18/hr](https://haszno.com/hu/allasok/kulso/451185) – remote · **66**
-- [German Lawyer - Fully Remote \| Up to $95/hr](https://haszno.com/hu/allasok/kulso/451178) – remote · **66**
-- [AI Red Team Specialist - Remote \| Up to $22/hr](https://haszno.com/hu/allasok/kulso/451174) – remote · **66**
-- [Clinical Medicine Specialist - Fully Remote \| Up to $120/hr](https://haszno.com/hu/allasok/kulso/451172) – remote · **66**
-- [Human Resources Consultant - Fully Remote \| Up to $60/hr](https://haszno.com/hu/allasok/kulso/451170) – remote · **64**
-- [Inventory Planner - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/445490) – remote · **61**
-- [Admin Support Specialist - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/445488) – remote · **64**
-- [Applied Mathematician - Fully Remote \| Upto $77/hr](https://haszno.com/hu/allasok/kulso/442852) – remote · **63**
-- [Applied Engineer - Fully Remote \| Upto $77/hr](https://haszno.com/hu/allasok/kulso/442851) – remote · **63**
-- [Astrophysics Researcher - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/442850) – remote · **63**
-- [AI Safety Specialist - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/442834) – remote · **63**
-- [Adversarial ML Specialist - Fully Remote \| Upto $62/hr](https://haszno.com/hu/allasok/kulso/442809) – remote · **63**
-- [AI Researcher - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/442807) – remote · **63**
-- [Agent Operations Engineer - Fully Remote \| Upto $500/task Task based](https://haszno.com/hu/allasok/kulso/442800) – remote · **63**
-- [AI Red Team Specialist - Remote \| Upto $25/hr](https://haszno.com/hu/allasok/kulso/442798) – remote · **63**
-- [Accounting Question Writer - Fully Remote \| Upto $29/hr](https://haszno.com/hu/allasok/kulso/442797) – remote · **61**
-- [GPU Programming Expert - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/438184) – remote · **61**
-- [Computational Biologist - Fully Remote \| Up to $110/hr](https://haszno.com/hu/allasok/kulso/436251) – remote · **66**
-- [Corporate Development Analyst - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/433329) – remote · **61**
-- [C Software Developer - Fully Remote \| Upto $130/task Task based](https://haszno.com/hu/allasok/kulso/427762) – remote · **61**
-- [Accounting Specialist - Fully Remote \| Upto $47/hr](https://haszno.com/hu/allasok/kulso/427752) – remote · **64**
-- [Customer Support Specialist - Fully Remote](https://haszno.com/hu/allasok/kulso/427751) – remote · **76**
-- [Information Security Analyst](https://haszno.com/hu/allasok/kulso/425800) – remote · **83**
-- [German Transcription Auditor - Fully Remote \| Up to $41/hr](https://haszno.com/hu/allasok/kulso/425793) – remote · **66**
-- [Go Engineer - Codebase Expert](https://haszno.com/hu/allasok/kulso/411941) – remote · **81**
-- [Legal Diligence Specialist - Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/411937) – remote · **61**
-- [Compliance Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/410937) – remote · **59**
-- [Analytics Leader - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/410928) – remote · **66**
-- [Applied Physics PhD - Question Author](https://haszno.com/hu/allasok/kulso/406646) – remote · **81**
-- [Analytical Evaluator - AI Feedback](https://haszno.com/hu/allasok/kulso/406644) – remote · **79**
-- [Language Specialist - Fully Remote \| Upto $20/hr Part-time](https://haszno.com/hu/allasok/kulso/403573) – remote · **61**
-- [Consumer Planning Specialist - Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/403394) – remote · **61**
-- [Computational Biologist - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/403326) – remote · **63**
-- [Audit Support Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/402740) – remote · **63**
-- [Film Editor - Fully Remote \| Up to $50/hr](https://haszno.com/hu/allasok/kulso/402709) – remote · **63**
-- [Critical Reviewer - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/391988) – remote · **63**
-- [Environmental Science Expert - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/379602) – remote · **58**
-- [AI Safety Specialist - Fully Remote \| Upto $84/hr](https://haszno.com/hu/allasok/kulso/379596) – remote · **63**
-- [Management Consultant - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/377041) – remote · **58**
-- [AI Safety Practitioner - Expert Evaluator](https://haszno.com/hu/allasok/kulso/372648) – remote · **78**
-- [Astrophysics Software Designer - Expert](https://haszno.com/hu/allasok/kulso/369543) – remote · **78**
-- [Government Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/369402) – remote · **63**
-- [Financial Compliance AI Evaluator](https://haszno.com/hu/allasok/kulso/369376) – remote · **78**
-- [Data Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/369361) – remote · **61**
-- [Cybersecurity GRC Evaluator - Expert](https://haszno.com/hu/allasok/kulso/369285) – remote · **76**
-- [Astrophysics PhD - Fully Remote \| Upto $90/hr](https://haszno.com/hu/allasok/kulso/369260) – remote · **63**
-- [General Physician - Fully Remote \| Up to $150/hr](https://haszno.com/hu/allasok/kulso/368751) – remote · **63**
-- [Biology PhD - Fully Remote \| Up to $23/hr Part-time](https://haszno.com/hu/allasok/kulso/368750) – remote · **63**
-- [Data Engineer - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/352436) – remote · **63**
-- [Equity Program Manager - Fully Remote \| Upto $200/hr](https://haszno.com/hu/allasok/kulso/352291) – remote · **55**
-- [iOS Engineer - AI Model Evaluator](https://haszno.com/hu/allasok/kulso/352289) – remote · **78**
-- [Experiment Readiness Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/352258) – remote · **63**
-- [Database Engineer - Fully Remote \| Up to $2200/task](https://haszno.com/hu/allasok/kulso/351631) – remote · **63**
-- [DevOps Engineer - AI Model Evaluator](https://haszno.com/hu/allasok/kulso/349221) – remote · **78**
-- [Finance Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/348997) – remote · **51**
-- [AI Safety Red Teamer Expert](https://haszno.com/hu/allasok/kulso/347995) – remote · **78**
-- [AI Safety Specialist - Evaluation Expert](https://haszno.com/hu/allasok/kulso/344910) – remote · **78**
-- [AI Safety Specialist - Remote \| Upto $84/hr](https://haszno.com/hu/allasok/kulso/344908) – remote · **63**
-- [AI Project Builder - Fully Remote \| Up to $500/task](https://haszno.com/hu/allasok/kulso/341004) – remote · **65**
-- [Architectural Designer - Fully Remote \| Up to $60/hr](https://haszno.com/hu/allasok/kulso/338508) – remote · **63**
-- [AI Safety Specialist - Fully Remote \| Upto $62/hr](https://haszno.com/hu/allasok/kulso/335446) – remote · **63**
-- [Applied Mathematics Specialist - Fully Remote \| Upto $90/hr](https://haszno.com/hu/allasok/kulso/335445) – remote · **63**
-- [Audio Engineer - Fully Remote \| Upto $15/hr](https://haszno.com/hu/allasok/kulso/335444) – remote · **63**
-- [Electromagnetic Engineer - Fully Remote \| Upto $95/hr](https://haszno.com/hu/allasok/kulso/335442) – remote · **63**
-- [Formal Mathematician - Fully Remote \| Up to $110/hr Part-time](https://haszno.com/hu/allasok/kulso/335441) – remote · **63**
-- [Astrophysics Specialist - Fully Remote \| Upto $85/hr](https://haszno.com/hu/allasok/kulso/335440) – remote · **61**
-- [Content Specialist - Fully Remote \| Up to $60/hr](https://haszno.com/hu/allasok/kulso/334866) – remote · **61**
-- [Document Specialist - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/328047) – remote · **61**
-- [Economist - Fully Remote \| Up to $150/hr](https://haszno.com/hu/allasok/kulso/324221) – remote · **63**
-- [Audiobook Reviewer - AI Trainer](https://haszno.com/hu/allasok/kulso/324208) – remote · **53**
-- [British Voice Actor - Audio Specialist](https://haszno.com/hu/allasok/kulso/307760) – remote · **78**
-- [Hospitality Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/302345) – remote · **61**
-- [Full Stack Engineer - Fully Remote \| Upto $130/hr](https://haszno.com/hu/allasok/kulso/302286) – remote · **63**
-- [Academic Evaluator - Fully Remote \| Upto $160/hr](https://haszno.com/hu/allasok/kulso/301515) – remote · **61**
-- [General Physician - AI Trainer](https://haszno.com/hu/allasok/kulso/290002) – remote · **58**
-- [Generalist Expert](https://haszno.com/hu/allasok/kulso/283378) – remote · **76**
-- [French Voice Actor - TTS Expert](https://haszno.com/hu/allasok/kulso/276464) – remote · **68**
-- [Bilingual Content Analyst - Fully Remote \| Upto $20/hr Part-time](https://haszno.com/hu/allasok/kulso/271177) – remote · **58**
-- [Investment Banking Specialist - M&amp;A Focus](https://haszno.com/hu/allasok/kulso/266755) – remote · **75**
-- [CUDA Kernel Optimization Specialist](https://haszno.com/hu/allasok/kulso/264913) – remote · **73**
-- [Board-Certified Psychiatrist - Fully Remote \| Upto $150/hr](https://haszno.com/hu/allasok/kulso/261158) – remote · **63**
-- [Graphic Designer - Fully Remote \| Upto $40/hr](https://haszno.com/hu/allasok/kulso/256504) – remote · **61**
-- [Banking Specialist - Fully Remote \| Upto $110/hr](https://haszno.com/hu/allasok/kulso/256437) – remote · **63**
-- [Civil Engineer - Fully Remote \| Upto $110/hr](https://haszno.com/hu/allasok/kulso/256433) – remote · **61**
-- [Data Science Specialist - Fully Remote \| Upto $75/hr](https://haszno.com/hu/allasok/kulso/256412) – remote · **61**
-- [Energy Law Specialist - Fully Remote \| Upto $150/hr](https://haszno.com/hu/allasok/kulso/256406) – remote · **53**
-- [Document Review Specialist - Expert](https://haszno.com/hu/allasok/kulso/256403) – remote · **78**
-- [Finance Expert - CPA Credentialed](https://haszno.com/hu/allasok/kulso/256388) – remote · **78**
-- [Astrophysics PhD - Gravitation Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/249174) – remote · **58**
-- [Biomedical Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/249055) – remote · **63**
-- [Detective Supervisor - Fully Remote \| Upto $1700](https://haszno.com/hu/allasok/kulso/248505) – remote · **65**
-- [Applied Mathematics Specialist - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/248500) – remote · **63**
-- [Internet Culture Expert - Fully Remote \| Upto $40/hr](https://haszno.com/hu/allasok/kulso/243512) – remote · **63**
-- [Financial Analyst - Fully Remote \| Up to $200/hr](https://haszno.com/hu/allasok/kulso/243477) – remote · **63**
-- [Business Owner - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/243475) – remote · **63**
-- [Corporate M&amp;A Legal Specialist](https://haszno.com/hu/allasok/kulso/243474) – remote · **78**
-- [Audit Specialist - Fully Remote \| Up to $80/hr](https://haszno.com/hu/allasok/kulso/243468) – remote · **59**
-- [Attorney - Fully Remote \| Up to $200/hr](https://haszno.com/hu/allasok/kulso/243467) – remote · **63**
-- [French Voice Actor - Audio Expert](https://haszno.com/hu/allasok/kulso/243466) – remote · **80**
-- [Document Reviewer - Fully Remote \| Upto $40/hr](https://haszno.com/hu/allasok/kulso/243465) – remote · **63**
-- [AI Safety Expert - Red Teaming - AI Trainer](https://haszno.com/hu/allasok/kulso/243462) – remote · **58**
-- [Data Privacy Legal Expert](https://haszno.com/hu/allasok/kulso/243451) – remote · **74**
-- [Finance Specialist - Fully Remote \| Up to $150/hr](https://haszno.com/hu/allasok/kulso/243446) – remote · **61**
-- [Attorney - AI Trainer](https://haszno.com/hu/allasok/kulso/243441) – remote · **58**
-- [Detective Consultant - Fully Remote \| Upto $1700](https://haszno.com/hu/allasok/kulso/243426) – remote · **65**
-- [Customer Success Engineer - SaaS Expert](https://haszno.com/hu/allasok/kulso/243425) – remote · **78**
-- [British Voice Actor - Audio Expert](https://haszno.com/hu/allasok/kulso/243421) – remote · **78**
-- [Bilingual Content Reviewer - Fully Remote \| Up to $27/hr Part-time](https://haszno.com/hu/allasok/kulso/243419) – remote · **63**
-- [American Voice Artist - AI Trainer](https://haszno.com/hu/allasok/kulso/243416) – remote · **58**
-- [Chemistry Expert - Fully Remote \| Up to $77/hr](https://haszno.com/hu/allasok/kulso/243407) – remote · **63**
-- [Consulting Specialist - Fully Remote \| Up to $150/hr](https://haszno.com/hu/allasok/kulso/243396) – remote · **63**
-- [Financial Analyst - Fully Remote \| Upto $200/hr](https://haszno.com/hu/allasok/kulso/243373) – remote · **63**
-- [Cybersecurity Lawyer - Fully Remote \| Up to $120/hr](https://haszno.com/hu/allasok/kulso/243358) – remote · **59**
-- [Bilingual Language Model Evaluator](https://haszno.com/hu/allasok/kulso/243342) – remote · **78**
-- [Data Science Specialist - Fully Remote \| Up to $150/hr](https://haszno.com/hu/allasok/kulso/243333) – remote · **61**
-- [Australian Voice Actor - Audio Specialist](https://haszno.com/hu/allasok/kulso/243330) – remote · **78**
-- [Board-Certified Dermatologist - Fully Remote \| Upto $270/hr](https://haszno.com/hu/allasok/kulso/243311) – remote · **58**
-- [History PhD - Benchmark Specialist](https://haszno.com/hu/allasok/kulso/243226) – remote · **73**
-- [Content Designer - Editorial Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/243221) – remote · **56**
-- [Economics Research Expert - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/243218) – remote · **58**
-- [Arts &amp; Design Expert](https://haszno.com/hu/allasok/kulso/243216) – remote · **76**
-- [Arabic Finance Expert - MCQA Writer](https://haszno.com/hu/allasok/kulso/242789) – remote · **76**
-- [Clinical Evaluator - Domain Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/242782) – remote · **58**
-- [Convection Stability Physicist - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/242781) – remote · **58**
-- [Bilingual Evaluator - Tamil Expert](https://haszno.com/hu/allasok/kulso/242780) – remote · **78**
-- [IMO Math Problem Writer](https://haszno.com/hu/allasok/kulso/242778) – remote · **78**
-- [Finance Expert - Hedge Fund Specialist](https://haszno.com/hu/allasok/kulso/242777) – remote · **76**
-- [Accounting Specialist - Workflow Analyst - AI Trainer](https://haszno.com/hu/allasok/kulso/241953) – remote · **56**
-- [Audio Engineer - Fully Remote \| Upto $16/hr](https://haszno.com/hu/allasok/kulso/241952) – remote · **63**
-- [Biology Expert](https://haszno.com/hu/allasok/kulso/241948) – remote · **78**
-- [Greek Music Expert - Songwriting](https://haszno.com/hu/allasok/kulso/241944) – remote · **78**
-- [AI Evaluation Specialist - Rubrics - AI Trainer](https://haszno.com/hu/allasok/kulso/241923) – remote · **56**
-- [German Transcription Auditor - AI Trainer](https://haszno.com/hu/allasok/kulso/241922) – remote · **58**
-- [Healthcare Expert - Clinical Evaluator - AI Trainer](https://haszno.com/hu/allasok/kulso/241921) – remote · **58**
-- [Data Science Evaluator - Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/241911) – remote · **58**
-- [Insurance Underwriter - Risk Specialist](https://haszno.com/hu/allasok/kulso/241910) – remote · **78**
-- [English AI Safety Reviewer](https://haszno.com/hu/allasok/kulso/241907) – remote · **76**
-- [Business Strategy Expert - Consultant](https://haszno.com/hu/allasok/kulso/241906) – remote · **78**
-- [Astrophysics Expert - Cosmology Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/241902) – remote · **58**
-- [Italian Linguistic Auditor - Specialist](https://haszno.com/hu/allasok/kulso/241901) – remote · **73**
-- [Applied Physics PhD - Assessment Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/241898) – remote · **58**
-- [Bilingual Analyst - Bengali Expert](https://haszno.com/hu/allasok/kulso/241894) – remote · **78**
-- [Econometrics Specialist - Fully Remote \| Upto $55/hr](https://haszno.com/hu/allasok/kulso/241518) – remote · **61**
-- [Analytical Chemist - Hazardous Compounds](https://haszno.com/hu/allasok/kulso/241516) – remote · **78**
-- [Data Privacy Legal Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/241515) – remote · **54**
-- [3D Artist - MacBook Expert](https://haszno.com/hu/allasok/kulso/241514) – remote · **78**
-- [AI Assistant User Experience Rater - AI Trainer](https://haszno.com/hu/allasok/kulso/241513) – remote · **56**
-- [FPGA Design Expert - Quartus II](https://haszno.com/hu/allasok/kulso/241511) – remote · **71**
-- [Health Science Expert - Assessment Author - AI Trainer](https://haszno.com/hu/allasok/kulso/241510) – remote · **58**
-- [Finance Expert](https://haszno.com/hu/allasok/kulso/241509) – remote · **68**
-- [Audiobook QA Specialist - English](https://haszno.com/hu/allasok/kulso/241508) – remote · **78**
-- [Explosives Specialist - Incident Analyst](https://haszno.com/hu/allasok/kulso/241507) – remote · **78**
-- [FP&amp;A Expert - Financial Forecaster - AI Trainer](https://haszno.com/hu/allasok/kulso/241506) – remote · **53**
-- [Korean Finance Expert - Research](https://haszno.com/hu/allasok/kulso/241501) – remote · **76**
-- [Financial Reporting Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/241500) – remote · **58**
-- [Equity Research Expert - Publications](https://haszno.com/hu/allasok/kulso/241499) – remote · **78**
-- [Access to Justice Expert - Remote \| Up to $170/hr](https://haszno.com/hu/allasok/kulso/241386) – remote · **63**
-- [German Finance Expert - Corporate](https://haszno.com/hu/allasok/kulso/240915) – remote · **76**
-- [Health AI Conversation Evaluator - AI Trainer](https://haszno.com/hu/allasok/kulso/240914) – remote · **43**
-- [Bilingual Evaluator - Telugu Expert](https://haszno.com/hu/allasok/kulso/240911) – remote · **78**
-- [Compliance Specialist - Financial Crime](https://haszno.com/hu/allasok/kulso/240910) – remote · **73**
-- [Audiobook Quality Analyst - AI Trainer](https://haszno.com/hu/allasok/kulso/240909) – remote · **58**
-- [Indonesian Chemistry PhD - Safety Expert](https://haszno.com/hu/allasok/kulso/240908) – remote · **78**
-- [Health Data Contributor - Expert](https://haszno.com/hu/allasok/kulso/240901) – remote · **53**
-- [AI Evaluation Specialist - Rubrics](https://haszno.com/hu/allasok/kulso/240900) – remote · **76**
-- [Korean Linguistic Auditor - Specialist](https://haszno.com/hu/allasok/kulso/240587) – remote · **73**
-- [Humanities Expert](https://haszno.com/hu/allasok/kulso/240585) – remote · **78**
-- [Investment Banking Expert](https://haszno.com/hu/allasok/kulso/240584) – remote · **76**
-- [Healthcare Evaluator - Clinical Expert](https://haszno.com/hu/allasok/kulso/240583) – remote · **71**
-- [AI Coding Session Contributor](https://haszno.com/hu/allasok/kulso/240582) – remote · **80**
-- [Lead Technical Support Engineer \| Upto $50K/yr](https://haszno.com/hu/allasok/kulso/240580) – remote · **58**
-- [Accounting Expert - CPA Required](https://haszno.com/hu/allasok/kulso/240579) – remote · **78**
-- [Biology Evaluator - Domain Expert](https://haszno.com/hu/allasok/kulso/240577) – remote · **78**
-- [Arabic Law Expert - Question Writer](https://haszno.com/hu/allasok/kulso/240576) – remote · **76**
-- [Document QA Specialist - Expert](https://haszno.com/hu/allasok/kulso/240575) – remote · **78**
-- [Audiobook QA Specialist - Portuguese](https://haszno.com/hu/allasok/kulso/240574) – remote · **78**
-- [BI Dashboard Expert - Evaluator](https://haszno.com/hu/allasok/kulso/240573) – remote · **76**
-- [Attorney - Legal Task Specialist](https://haszno.com/hu/allasok/kulso/240571) – remote · **78**
-- [Frontend Engineer - AI Coding Expert](https://haszno.com/hu/allasok/kulso/240569) – remote · **78**
-- [Finance Expert - Credentialed Specialist](https://haszno.com/hu/allasok/kulso/240564) – remote · **78**
-- [Astrophysics PhD - Gravitation Expert](https://haszno.com/hu/allasok/kulso/240563) – remote · **78**
-- [Finance Expert - Investment Specialist](https://haszno.com/hu/allasok/kulso/240562) – remote · **76**
-- [Clinical Laboratory Expert - LIS Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/240561) – remote · **58**
-- [Database Systems Expert - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/240559) – remote · **58**
-- [Generalist Expert - Content Evaluator](https://haszno.com/hu/allasok/kulso/240557) – remote · **71**
-- [Bilingual Science PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/240556) – remote · **53**
-- [Corporate Auditor - Legal Compliance](https://haszno.com/hu/allasok/kulso/240552) – remote · **74**
-- [Information Retrieval Specialist - PhD](https://haszno.com/hu/allasok/kulso/240549) – remote · **78**
-- [Engineering Expert](https://haszno.com/hu/allasok/kulso/240548) – remote · **78**
-- [Atomistic Modelling Expert - AI Research](https://haszno.com/hu/allasok/kulso/240546) – remote · **78**
-- [Astrophysics Expert - Cosmology Specialist](https://haszno.com/hu/allasok/kulso/240545) – remote · **78**
-- [AI Assessment Specialist - PhD](https://haszno.com/hu/allasok/kulso/240543) – remote · **78**
-- [Consulting Expert - M&amp;A Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/240540) – remote · **58**
-- [Apple Platform Specialist - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/240539) – remote · **63**
-- [Bayesian Statistics Expert - Problem Designer](https://haszno.com/hu/allasok/kulso/240538) – remote · **78**
-- [French Linguistic Auditor - Specialist](https://haszno.com/hu/allasok/kulso/240537) – remote · **73**
-- [Anesthesiology Expert - Clinical Evaluator](https://haszno.com/hu/allasok/kulso/238258) – remote · **78**
-- [Biotechnology Expert](https://haszno.com/hu/allasok/kulso/238255) – remote · **78**
-- [Bilingual Evaluator - Marathi Expert](https://haszno.com/hu/allasok/kulso/238254) – remote · **78**
-- [Chemistry PhD - Assessment Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/238251) – remote · **58**
-- [Audiobook QA Specialist - Spanish](https://haszno.com/hu/allasok/kulso/238249) – remote · **78**
-- [High Energy Physics PhD Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/238248) – remote · **58**
-- [French Finance Specialist - Expert](https://haszno.com/hu/allasok/kulso/238246) – remote · **76**
-- [Access to Justice Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/238245) – remote · **58**
-- [Image Quality Analyst - Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/238242) – remote · **56**
-- [Italian Transcription Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/238240) – remote · **53**
-- [AI Safety Specialist - Bilingual](https://haszno.com/hu/allasok/kulso/238237) – remote · **78**
-- [Electrical Engineering QA Reviewer](https://haszno.com/hu/allasok/kulso/238234) – remote · **78**
-- [Anonymization Writer - AI Trainer](https://haszno.com/hu/allasok/kulso/237614) – remote · **58**
-- [Arabic Content Reviewer - Fully Remote \| Up to $32/hr Part-time](https://haszno.com/hu/allasok/kulso/237606) – remote · **63**
-- [AI Workflow Evaluator - Fully Remote \| Upto $190/hr](https://haszno.com/hu/allasok/kulso/237578) – remote · **53**
-- [Accounting Specialist - Fully Remote \| Upto $48/hr](https://haszno.com/hu/allasok/kulso/237566) – remote · **61**
-- [AMO Physicist - Research Specialist](https://haszno.com/hu/allasok/kulso/237561) – remote · **78**
-- [Anonymization Writer - Fully Remote \| Up to $55/hr](https://haszno.com/hu/allasok/kulso/237546) – remote · **63**
-- [AI Safety Expert - Red Teamer](https://haszno.com/hu/allasok/kulso/237505) – remote · **78**
-- [AI Evaluator - Software Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/237501) – remote · **56**
-- [Audio Engineer - Fully Remote \| Upto $14/hr](https://haszno.com/hu/allasok/kulso/237495) – remote · **63**
-- [AI Evaluator - Software Expert](https://haszno.com/hu/allasok/kulso/237480) – remote · **76**
-- [Audio Engineer - Fully Remote \| Up to $10/task](https://haszno.com/hu/allasok/kulso/237479) – remote · **63**
-- [Audio Engineer - AI Trainer](https://haszno.com/hu/allasok/kulso/237474) – remote · **58**
-- [Audio Engineer - Fully Remote \| Up to $12/task](https://haszno.com/hu/allasok/kulso/237473) – remote · **63**
-- [AML Expert - Fully Remote \| Upto $110/hr](https://haszno.com/hu/allasok/kulso/237468) – remote · **63**
-- [AI Research Scientist - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/237467) – remote · **58**
-- [ADC Expert - Preclinical R&amp;D](https://haszno.com/hu/allasok/kulso/237465) – remote · **78**
-- [Audio Engineer - Fully Remote \| Upto $12/hr](https://haszno.com/hu/allasok/kulso/237462) – remote · **63**
-- [Audio Engineer - Fully Remote \| Up to $11/task](https://haszno.com/hu/allasok/kulso/237453) – remote · **63**
-- [Accounting Expert - CPA Certified](https://haszno.com/hu/allasok/kulso/237446) – remote · **78**
-- [AI Assessment Specialist - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/237255) – remote · **58**
-- [Investment Banking Analyst - AI Trainer](https://haszno.com/hu/allasok/kulso/237253) – remote · **51**
-- [Bioinformatics Expert - Genomics Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/237252) – remote · **58**
-- [Enterprise AI Interface Specialist](https://haszno.com/hu/allasok/kulso/237250) – remote · **76**
-- [Insurance Underwriter - Risk Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/237249) – remote · **58**
-- [Hardware Engineer - RF Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/237248) – remote · **58**
-- [Accounting Specialist - Workflow Analyst](https://haszno.com/hu/allasok/kulso/237124) – remote · **76**
-- [Accounting Expert - Financial Reporting](https://haszno.com/hu/allasok/kulso/237123) – remote · **80**
-- [Arabic Question Writer - Fully Remote \| Upto $29/hr](https://haszno.com/hu/allasok/kulso/237065) – remote · **61**
-- [AI Safety Consultant - AI Trainer](https://haszno.com/hu/allasok/kulso/236972) – remote · **58**
-- [AI Safety Consultant - Fully Remote \| Upto $45/task Task based](https://haszno.com/hu/allasok/kulso/236842) – remote · **63**
-- [AI Annotation Specialist - Fully Remote \| Upto $23/hr](https://haszno.com/hu/allasok/kulso/236808) – remote · **63**
-- [Database Systems Expert - PhD](https://haszno.com/hu/allasok/kulso/236690) – remote · **78**
-- [3D Artist - MacBook Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/236688) – remote · **58**
-- [IP Law Evaluator - Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/236685) – remote · **56**
-- [Aerodynamics PhD - Engineering Expert](https://haszno.com/hu/allasok/kulso/236684) – remote · **78**
-- [Bilingual Evaluator - Internet Culture Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/236681) – remote · **53**
-- [Accounting Specialist - CPA Credentialed](https://haszno.com/hu/allasok/kulso/236678) – remote · **78**
-- [AI Interaction Specialist - Evaluator](https://haszno.com/hu/allasok/kulso/236676) – remote · **76**
-- [Information Retrieval Specialist - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/236675) – remote · **58**
-- [CAD Design Engineer - AI Evaluation](https://haszno.com/hu/allasok/kulso/236674) – remote · **78**
-- [Audit Expert - CaseWare Specialist](https://haszno.com/hu/allasok/kulso/236673) – remote · **78**
-- [Arabic Finance Expert - MCQA Specialist](https://haszno.com/hu/allasok/kulso/236672) – remote · **76**
-- [Hindi Linguistic Auditor - Expert](https://haszno.com/hu/allasok/kulso/236671) – remote · **78**
-- [AI Safety Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/236669) – remote · **58**
-- [Executive Communication Specialist - Fortune 500 - AI Trainer](https://haszno.com/hu/allasok/kulso/236667) – remote · **58**
-- [Data Analysis Expert](https://haszno.com/hu/allasok/kulso/236665) – remote · **78**
-- [German Strategy Consultant - Expert](https://haszno.com/hu/allasok/kulso/236179) – remote · **76**
-- [AI Safety Specialist - Red Teaming](https://haszno.com/hu/allasok/kulso/236178) – remote · **78**
-- [Inventor Professional Expert - Mechanical](https://haszno.com/hu/allasok/kulso/236175) – remote · **76**
-- [Monetary Policy Specialist - Fully Remote \| Upto $250/hr](https://haszno.com/hu/allasok/kulso/236106) – remote · **58**
-- [Audiobook QA Specialist - German](https://haszno.com/hu/allasok/kulso/236103) – remote · **78**
-- [Japanese Voice Actor - Fully Remote \| Upto $200/hr](https://haszno.com/hu/allasok/kulso/236082) – remote · **48**
-- [Audiobook Reviewer - Fully Remote \| Upto $20/hr](https://haszno.com/hu/allasok/kulso/236037) – remote · **63**
-- [Bilingual Science PhD - Fully Remote \| Upto $54/hr Part-time](https://haszno.com/hu/allasok/kulso/236026) – remote · **58**
-- [Hindi Voice Actor - Audio Specialist](https://haszno.com/hu/allasok/kulso/236015) – remote · **63**
-- [Clinical Reviewer - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/236001) – remote · **56**
-- [Mexican Spanish Voice Actor - Expert](https://haszno.com/hu/allasok/kulso/234720) – remote · **73**
-- [French-Canadian Voice Actor - Expert](https://haszno.com/hu/allasok/kulso/234713) – remote · **63**
-- [Cyber Security Analyst \| Upto $2150 Part-time](https://haszno.com/hu/allasok/kulso/234690) – remote · **60**
-- [Japanese Voice Actor - Audio Expert](https://haszno.com/hu/allasok/kulso/234685) – remote · **63**
-- [Japanese Voice Actor - AI Trainer](https://haszno.com/hu/allasok/kulso/234668) – remote · **43**
-- [French Voice Actor - Audio Specialist](https://haszno.com/hu/allasok/kulso/234658) – remote · **63**
-- [Biology PhD Expert - Fully Remote \| Upto $42/hr Part-time](https://haszno.com/hu/allasok/kulso/234652) – remote · **58**
-- [Linguistic QA Expert - Fully Remote \| Upto $18/hr](https://haszno.com/hu/allasok/kulso/234637) – remote · **58**
-- [German Language Auditor - AI Trainer](https://haszno.com/hu/allasok/kulso/234633) – remote · **53**
-- [Investment Banking Analyst - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/234629) – remote · **56**
-- [German Language Auditor - Fully Remote \| Upto $41/hr](https://haszno.com/hu/allasok/kulso/234627) – remote · **58**
-- [Health Communications Expert - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/234622) – remote · **56**
-- [Healthcare Operations Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/234620) – remote · **56**
-- [Japanese Transcription Specialist - Fully Remote \| Upto $37/hr](https://haszno.com/hu/allasok/kulso/234617) – remote · **58**
-- [CRM Operations Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/234616) – remote · **56**
-- [L&amp;D Evaluator - Training Expert](https://haszno.com/hu/allasok/kulso/234615) – remote · **71**
-- [AI Safety Expert - Red Team - AI Trainer](https://haszno.com/hu/allasok/kulso/234614) – remote · **53**
-- [Deck Production Evaluator - Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/234609) – remote · **58**
-- [Korean Language QA - Fully Remote \| Upto $25/hr](https://haszno.com/hu/allasok/kulso/234607) – remote · **58**
-- [Finance Professional - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/234604) – remote · **56**
-- [Backend Engineer - AI Coding Agent](https://haszno.com/hu/allasok/kulso/234603) – remote · **73**
-- [Customer Success Engineer - AI SaaS](https://haszno.com/hu/allasok/kulso/234598) – remote · **73**
-- [Compliance Expert - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/234597) – remote · **58**
-- [Italian Transcription Expert - Fully Remote \| Upto $39/hr](https://haszno.com/hu/allasok/kulso/234593) – remote · **58**
-- [German Linguistic Auditor - Specialist](https://haszno.com/hu/allasok/kulso/234591) – remote · **73**
-- [French Voice Actor - TTS Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/234568) – remote · **43**
-- [Analytical Evaluator - AI Feedback - AI Trainer](https://haszno.com/hu/allasok/kulso/234566) – remote · **58**
-- [Attorney Consultant - AI Trainer](https://haszno.com/hu/allasok/kulso/234551) – remote · **53**
-- [CPA Consultant - Fully Remote](https://haszno.com/hu/allasok/kulso/234488) – remote · **76**
-- [Fluid Dynamics Expert - Fully Remote \| Up to $110/hr](https://haszno.com/hu/allasok/kulso/234486) – remote · **63**
-- [Cosmology Physicist - Fully Remote \| Up to $110/hr](https://haszno.com/hu/allasok/kulso/234481) – remote · **63**
-- [American Voice Artist - Fully Remote \| Upto $50/hr](https://haszno.com/hu/allasok/kulso/234480) – remote · **63**
-- [Drug Discovery Scientist - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/234479) – remote · **58**
-- [GPU Programming Expert - Fully Remote](https://haszno.com/hu/allasok/kulso/234457) – remote · **78**
-- [Condensed Matter Physicist - PhD](https://haszno.com/hu/allasok/kulso/234454) – remote · **78**
-- [Financial Compliance Specialist - AML - AI Trainer](https://haszno.com/hu/allasok/kulso/234448) – remote · **53**
-- [Chemistry PhD - Fully Remote \| Up to $23/hr Part-time](https://haszno.com/hu/allasok/kulso/234443) – remote · **63**
-- [Computer Vision MLE - Senior](https://haszno.com/hu/allasok/kulso/234433) – remote · **78**
-- [Embedded Systems Engineer - FPGA Expert](https://haszno.com/hu/allasok/kulso/234407) – remote · **78**
-- [Japanese-English Evaluator - Fully Remote \| Upto $40/hr](https://haszno.com/hu/allasok/kulso/234397) – remote · **63**
-- [IP Law Evaluator - Expert](https://haszno.com/hu/allasok/kulso/234391) – remote · **76**
-- [Finance Consultant - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/234389) – remote · **61**
-- [Bilingual Internet Evaluator - French](https://haszno.com/hu/allasok/kulso/234378) – remote · **58**
-- [IEP Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/234377) – remote · **61**
-- [Hardware Engineer - RF Specialist](https://haszno.com/hu/allasok/kulso/234376) – remote · **78**
-- [AI Safety Expert - Fully Remote \| Up to $37/task](https://haszno.com/hu/allasok/kulso/234374) – remote · **63**
-- [Corporate M&amp;A Legal Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/234320) – remote · **58**
-- [Insurance Actuarial Specialist - Expert](https://haszno.com/hu/allasok/kulso/234316) – remote · **78**
-- [Energy Law Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/234312) – remote · **43**
-- [Atomistic Modelling Expert - AI Research - AI Trainer](https://haszno.com/hu/allasok/kulso/234311) – remote · **58**
-- [AI Evaluation Expert - Rubric Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/234304) – remote · **56**
-- [Finance Expert - Spanish Specialist](https://haszno.com/hu/allasok/kulso/234301) – remote · **78**
-- [Enterprise Sales and Marketing Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/234299) – remote · **58**
-- [Clinical Psychologist - Conversation Evaluator](https://haszno.com/hu/allasok/kulso/234295) – remote · **78**
-- [Finance Expert - Technical Accounting - AI Trainer](https://haszno.com/hu/allasok/kulso/234293) – remote · **53**
-- [Education &amp; Training Expert](https://haszno.com/hu/allasok/kulso/234290) – remote · **73**
-- [Executive Communication Specialist - Fortune 500](https://haszno.com/hu/allasok/kulso/234286) – remote · **78**
-- [English AI Safety Reviewer - AI Trainer](https://haszno.com/hu/allasok/kulso/234285) – remote · **56**
-- [CS PhD - AI Benchmark Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/234277) – remote · **58**
-- [Board-Certified Dermatologist - AI Trainer](https://haszno.com/hu/allasok/kulso/234276) – remote · **58**
-- [Investor Materials Expert Evaluator](https://haszno.com/hu/allasok/kulso/234272) – remote · **78**
-- [Data Quality Expert - CRM Specialist](https://haszno.com/hu/allasok/kulso/233155) – remote · **78**
-- [Chemistry PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/233154) – remote · **58**
-- [Accounting Expert - CPA Required - AI Trainer](https://haszno.com/hu/allasok/kulso/233150) – remote · **58**
-- [Applied Mathematics PhD - AI Specialist](https://haszno.com/hu/allasok/kulso/233149) – remote · **78**
-- [Hindi Transcription Audit Specialist](https://haszno.com/hu/allasok/kulso/233148) – remote · **73**
-- [Applied Physics PhD - Benchmark Expert](https://haszno.com/hu/allasok/kulso/233147) – remote · **78**
-- [Health AI Conversation Evaluator](https://haszno.com/hu/allasok/kulso/233145) – remote · **63**
-- [AI Safety Expert - Bilingual](https://haszno.com/hu/allasok/kulso/233144) – remote · **78**
-- [Bilingual Evaluator - Internet Culture Expert](https://haszno.com/hu/allasok/kulso/233138) – remote · **78**
-- [AI Safety Expert - Adversarial ML - AI Trainer](https://haszno.com/hu/allasok/kulso/233136) – remote · **58**
-- [Business Strategy Expert Evaluator](https://haszno.com/hu/allasok/kulso/231863) – remote · **78**
-- [Korean Language QA - AI Trainer](https://haszno.com/hu/allasok/kulso/231861) – remote · **53**
-- [Adobe Illustrator Expert - Windows](https://haszno.com/hu/allasok/kulso/231856) – remote · **76**
-- [Image Quality Analyst - Expert](https://haszno.com/hu/allasok/kulso/231854) – remote · **76**
-- [Data Analyst - Insights Specialist](https://haszno.com/hu/allasok/kulso/231853) – remote · **71**
-- [Biology PhD Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/231850) – remote · **53**
-- [Clinical Laboratory Expert - LIS Specialist](https://haszno.com/hu/allasok/kulso/231848) – remote · **78**
-- [German HR Expert - Labor Law](https://haszno.com/hu/allasok/kulso/231847) – remote · **78**
-- [Bilingual Chemistry PhD - AI Safety](https://haszno.com/hu/allasok/kulso/231846) – remote · **73**
-- [Dermatology MD - AI Evaluation Specialist](https://haszno.com/hu/allasok/kulso/231844) – remote · **78**
-- [Electrical Engineering Expert](https://haszno.com/hu/allasok/kulso/231841) – remote · **78**
-- [AI Assistant User Experience Rater](https://haszno.com/hu/allasok/kulso/231840) – remote · **76**
-- [AI Evaluation Expert - Rubric Specialist](https://haszno.com/hu/allasok/kulso/231837) – remote · **76**
-- [Finance Evaluator - Subject Expert](https://haszno.com/hu/allasok/kulso/231835) – remote · **76**
-- [Internet Culture Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/231833) – remote · **53**
-- [Commercial Blasting Engineer - Expert](https://haszno.com/hu/allasok/kulso/231831) – remote · **73**
-- [Industrial Hygienist - Safety Expert](https://haszno.com/hu/allasok/kulso/231830) – remote · **78**
-- [Japanese Linguistic Auditor - Expert](https://haszno.com/hu/allasok/kulso/231827) – remote · **73**
-- [IMO Math Problem Writer - AI Trainer](https://haszno.com/hu/allasok/kulso/231822) – remote · **58**
-- [Consulting Expert - M&amp;A Specialist](https://haszno.com/hu/allasok/kulso/231817) – remote · **78**
-- [Audiobook QA Specialist - Italian](https://haszno.com/hu/allasok/kulso/231816) – remote · **78**
-- [Clinical Psychologist - Conversation Evaluator - AI Trainer](https://haszno.com/hu/allasok/kulso/231815) – remote · **58**
-- [Japanese Transcription Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/231814) – remote · **53**
-- [Biology PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/231812) – remote · **58**
-- [Health Data Contributor - AI Trainer](https://haszno.com/hu/allasok/kulso/231810) – remote · **53**
-- [Applied Mathematics PhD - Benchmark Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/231807) – remote · **58**
-- [Japanese Finance Expert - Analyst](https://haszno.com/hu/allasok/kulso/231806) – remote · **71**
-- [AMO Physicist - Research Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/231803) – remote · **58**
-- [AI Safety Specialist - Fully Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/230496) – remote · **63**
-- [Arabic Linguist - Data Specialist](https://haszno.com/hu/allasok/kulso/230490) – remote · **78**
-- [AI Rubric Reviewer - Fully Remote \| Up to $75/hr](https://haszno.com/hu/allasok/kulso/230486) – remote · **61**
-- [Arabic Linguistic Expert - Fully Remote \| Up to $50/hr](https://haszno.com/hu/allasok/kulso/230485) – remote · **63**
-- [AI Safety Specialist - Fully Remote \| Upto $35/hr](https://haszno.com/hu/allasok/kulso/230482) – remote · **63**
-- [AI Adversarial Specialist - Fully Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/230480) – remote · **63**
-- [AI Adversarial Specialist - Fully Remote \| Upto $25/hr](https://haszno.com/hu/allasok/kulso/230476) – remote · **63**
-- [AI Systems User - Fully Remote \| Upto $30/hr](https://haszno.com/hu/allasok/kulso/230472) – remote · **61**
-- [Accounting Specialist - Fully Remote \| Upto $29/hr](https://haszno.com/hu/allasok/kulso/230471) – remote · **61**
-- [AI Research Expert - Fully Remote \| Upto $145/hr](https://haszno.com/hu/allasok/kulso/230470) – remote · **63**
-- [AI Adversarial Specialist - Fully Remote \| Upto $62/hr](https://haszno.com/hu/allasok/kulso/230460) – remote · **63**
-- [AI Safety Specialist - Fully Remote \| Upto $25/hr](https://haszno.com/hu/allasok/kulso/230458) – remote · **63**
-- [AI/ML Engineer - Fully Remote \| Upto $85/hr](https://haszno.com/hu/allasok/kulso/230456) – remote · **63**
-- [AI Red Team Specialist - Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/230455) – remote · **63**
-- [Application Security Expert - Fully Remote \| Up to $400/task](https://haszno.com/hu/allasok/kulso/230452) – remote · **61**
-- [Asset Management Specialist - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/230443) – remote · **63**
-- [AI Safety Specialist - Fully Remote \| Upto $45/hr](https://haszno.com/hu/allasok/kulso/230442) – remote · **63**
-- [Assamese Language Expert - Fully Remote \| Upto $20/hr Part-time](https://haszno.com/hu/allasok/kulso/230441) – remote · **63**
-- [AI Safety Specialist - Fully Remote \| Up to $25/hr](https://haszno.com/hu/allasok/kulso/230440) – remote · **63**
-- [Aerospace Engineer - Fully Remote \| Upto $85/hr](https://haszno.com/hu/allasok/kulso/230434) – remote · **63**
-- [AI Researcher - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/230432) – remote · **63**
-- [Health Data Contributor - iPhone User](https://haszno.com/hu/allasok/kulso/230339) – remote · **53**
-- [Human Resources Consultant - AI Trainer](https://haszno.com/hu/allasok/kulso/230338) – remote · **58**
-- [Arabic MCQ Writer - Expert](https://haszno.com/hu/allasok/kulso/230337) – remote · **76**
-- [Biotechnology Research Scientist - Genomics](https://haszno.com/hu/allasok/kulso/230335) – remote · **80**
-- [Finance Evaluator - Domain Expert](https://haszno.com/hu/allasok/kulso/230332) – remote · **78**
-- [CAD Design Engineer - AI Evaluation - AI Trainer](https://haszno.com/hu/allasok/kulso/230330) – remote · **58**
-- [Customer Success Operations Evaluator](https://haszno.com/hu/allasok/kulso/230329) – remote · **76**
-- [Market Research Expert - Evaluator](https://haszno.com/hu/allasok/kulso/230322) – remote · **71**
-- [Greek Music Expert - Songwriting - AI Trainer](https://haszno.com/hu/allasok/kulso/230321) – remote · **58**
-- [Corporate Auditor - Legal Compliance - AI Trainer](https://haszno.com/hu/allasok/kulso/230320) – remote · **54**
-- [Film &amp; VFX Expert - Evaluator](https://haszno.com/hu/allasok/kulso/230319) – remote · **78**
-- [German Medical Expert - Physician](https://haszno.com/hu/allasok/kulso/230318) – remote · **78**
-- [Finance Professional - AI Trainer](https://haszno.com/hu/allasok/kulso/230317) – remote · **51**
-- [Excess Insurance Underwriter - SME Focus](https://haszno.com/hu/allasok/kulso/230315) – remote · **78**
-- [Clinical Medicine Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/230313) – remote · **58**
-- [Applied Mathematics PhD - Benchmark Expert](https://haszno.com/hu/allasok/kulso/230309) – remote · **78**
-- [Embedded Systems Engineer - FPGA Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/230307) – remote · **58**
-- [AI Adversarial Specialist - Fully Remote \| Upto $35/hr](https://haszno.com/hu/allasok/kulso/230249) – remote · **63**
-- [AI Research Scientist - PhD](https://haszno.com/hu/allasok/kulso/230209) – remote · **78**
-- [ADC/Bispecifics R&amp;D Scientist - AI Trainer](https://haszno.com/hu/allasok/kulso/230061) – remote · **58**
-- [Arabic Music Lyrics Specialist](https://haszno.com/hu/allasok/kulso/230060) – remote · **78**
-- [AI Annotation Specialist - Fully Remote \| Upto $30/hr](https://haszno.com/hu/allasok/kulso/229784) – remote · **63**
-- [AI Annotation Specialist - Fully Remote \| Upto $27/hr](https://haszno.com/hu/allasok/kulso/229765) – remote · **63**
-- [AI Adversarial Specialist - Fully Remote \| Upto $25/hr](https://haszno.com/hu/allasok/kulso/229714) – remote · **58**
-- [Arabic Language Expert - QA Specialist](https://haszno.com/hu/allasok/kulso/229081) – remote · **76**
-- [CS PhD - AI Benchmark Specialist](https://haszno.com/hu/allasok/kulso/228910) – remote · **78**
-- [German Legal Expert - AI Training](https://haszno.com/hu/allasok/kulso/228907) – remote · **78**
-- [Arabic Music Expert - Songwriting](https://haszno.com/hu/allasok/kulso/228905) – remote · **78**
-- [Enterprise Sales Consultant - Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/228903) – remote · **53**
-- [Applied Physics PhD - Assessment Expert](https://haszno.com/hu/allasok/kulso/228900) – remote · **78**
-- [ADC/Bispecifics R&amp;D Scientist](https://haszno.com/hu/allasok/kulso/228897) – remote · **78**
-- [3D Application Expert - Fully Remote \| Upto $40/hr](https://haszno.com/hu/allasok/kulso/228805) – remote · **61**
-- [Finance Specialist - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/228581) – remote · **58**
-- [Journalism Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/228580) – remote · **56**
-- [Backend Engineer - AI Coding Agent](https://haszno.com/hu/allasok/kulso/228576) – remote · **73**
-- [Electrical Engineer - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/228464) – remote · **58**
-- [AI Safety Expert - Fully Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/228455) – remote · **58**
-- [Adversarial AI Specialist - Fully Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/228449) – remote · **58**
-- [Actuarial Analyst - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/228374) – remote · **63**
-- [Biology Expert - Fully Remote \| Up to $75/hr](https://haszno.com/hu/allasok/kulso/228372) – remote · **63**
-- [Cyber Security Analyst \| Upto $2150 Part-time](https://haszno.com/hu/allasok/kulso/228349) – remote · **65**
-- [CPA Consultant - Fully Remote](https://haszno.com/hu/allasok/kulso/228348) – remote · **78**
-- [Integration Engineer - Fully Remote \| Up to $120/hr](https://haszno.com/hu/allasok/kulso/228320) – remote · **63**
-- [Atomic Physicist - Fully Remote \| Up to $110/hr](https://haszno.com/hu/allasok/kulso/228318) – remote · **63**
-- [Biophysics Researcher - Fully Remote \| Up to $110/hr](https://haszno.com/hu/allasok/kulso/228309) – remote · **63**
-- [Cybersecurity Specialist - AI Systems](https://haszno.com/hu/allasok/kulso/228304) – remote · **80**
-- [Electrical Engineer - Fully Remote \| Up to $120/hr](https://haszno.com/hu/allasok/kulso/228287) – remote · **63**
-- [Game Annotator - Fully Remote \| Upto $17/hr](https://haszno.com/hu/allasok/kulso/228286) – remote · **36**
-- [Firmware Engineer - Fully Remote \| Up to $120/hr](https://haszno.com/hu/allasok/kulso/228271) – remote · **63**
-- [Computer Vision Engineer - Fully Remote \| Upto $135/hr](https://haszno.com/hu/allasok/kulso/228266) – remote · **63**
-- [Biomedical Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/228257) – remote · **63**
-- [Banking Expert - Fully Remote \| Upto $65/hr](https://haszno.com/hu/allasok/kulso/228256) – remote · **61**
-- [Healthcare Workflow Specialist - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/228254) – remote · **63**
-- [AI Safety Expert - Red Teaming](https://haszno.com/hu/allasok/kulso/228236) – remote · **78**
-- [Health Data Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/228019) – remote · **53**
-- [Accounting Expert - CPA Preferred](https://haszno.com/hu/allasok/kulso/228018) – remote · **78**
-- [Finance Evaluator - Subject Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/228015) – remote · **56**
-- [Finance Expert - Document Analysis](https://haszno.com/hu/allasok/kulso/228012) – remote · **78**
-- [Business Operations Expert](https://haszno.com/hu/allasok/kulso/228011) – remote · **78**
-- [Asset &amp; Wealth Management Expert](https://haszno.com/hu/allasok/kulso/228009) – remote · **78**
-- [Inorganic Chemistry PhD - Synthesis Expert](https://haszno.com/hu/allasok/kulso/228005) – remote · **78**
-- [Content Designer - Editorial Specialist](https://haszno.com/hu/allasok/kulso/227997) – remote · **76**
-- [Bilingual Evaluator - LLM Specialist](https://haszno.com/hu/allasok/kulso/227991) – remote · **78**
-- [Fitness Data Collector - AI Trainer](https://haszno.com/hu/allasok/kulso/227989) – remote · **53**
-- [C Engineer - Codebase Specialist](https://haszno.com/hu/allasok/kulso/227987) – remote · **73**
-- [HR Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/227986) – remote · **58**
-- [Finance Consultant - AI Trainer](https://haszno.com/hu/allasok/kulso/227984) – remote · **58**
-- [Investment Finance Expert - Valuation - AI Trainer](https://haszno.com/hu/allasok/kulso/227983) – remote · **53**
-- [Inorganic Chemistry PhD - Synthesis Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/227982) – remote · **58**
-- [Chemistry Expert](https://haszno.com/hu/allasok/kulso/227981) – remote · **78**
-- [AI Safety Expert - Red Team - AI Trainer](https://haszno.com/hu/allasok/kulso/227980) – remote · **58**
-- [Data Analysis Expert - Evaluator](https://haszno.com/hu/allasok/kulso/227979) – remote · **73**
-- [Healthcare Expert - Clinical Evaluator](https://haszno.com/hu/allasok/kulso/227976) – remote · **78**
-- [FP&amp;A Expert - Financial Forecaster](https://haszno.com/hu/allasok/kulso/227975) – remote · **73**
-- [Bilingual Analyst - Punjabi Expert](https://haszno.com/hu/allasok/kulso/227970) – remote · **78**
-- [Consumer &amp; Lifestyle Expert](https://haszno.com/hu/allasok/kulso/227968) – remote · **76**
-- [Insurance Actuarial Specialist - Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/227967) – remote · **58**
-- [Astrophysics Expert - Computational Specialist](https://haszno.com/hu/allasok/kulso/225564) – remote · **78**
-- [Healthcare Operations Evaluator - Expert](https://haszno.com/hu/allasok/kulso/225555) – remote · **76**
-- [Economics Research Expert - PhD](https://haszno.com/hu/allasok/kulso/225554) – remote · **78**
-- [AI Workflow Evaluator - AI Trainer](https://haszno.com/hu/allasok/kulso/225553) – remote · **48**
-- [Data Science Evaluator - Expert](https://haszno.com/hu/allasok/kulso/225552) – remote · **76**
-- [Financial Analyst - AI Trainer](https://haszno.com/hu/allasok/kulso/225550) – remote · **53**
-- [Arabic MCQ Specialist - Educator](https://haszno.com/hu/allasok/kulso/225545) – remote · **76**
-- [Biology PhD - Assessment Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/225544) – remote · **58**
-- [Film &amp; VFX Expert - Evaluator - AI Trainer](https://haszno.com/hu/allasok/kulso/225542) – remote · **58**
-- [Health Data Contributor - Apple Watch](https://haszno.com/hu/allasok/kulso/225540) – remote · **53**
-- [Aerodynamics PhD - Engineering Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/225537) – remote · **58**
-- [AI Safety Expert - Red Team](https://haszno.com/hu/allasok/kulso/225536) – remote · **78**
-- [AI Red Team Specialist - Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/225472) – remote · **63**
-- [Accounting Specialist - Fully Remote \| Up to $42/hr](https://haszno.com/hu/allasok/kulso/225439) – remote · **61**
-- [AI Chat Evaluator - Fully Remote \| Up to $30/hr](https://haszno.com/hu/allasok/kulso/225436) – remote · **61**
-- [AI Adversarial Specialist - Fully Remote \| Upto $25/hr](https://haszno.com/hu/allasok/kulso/225262) – remote · **63**
-- [Accounting Expert - Workflow Specialist](https://haszno.com/hu/allasok/kulso/225202) – remote · **76**
-- [Applied Physics PhD - Benchmark Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/225201) – remote · **58**
-- [AI Developer - Fully Remote \| Up to $140/hr](https://haszno.com/hu/allasok/kulso/215194) – remote · **53**
+- [Financial Analyst - AI Trainer](https://haszno.com/hu/allasok/kulso/680180) – remote · **56** · 🆕
+- [AI Annotation Specialist - Fully Remote \| Up to $30/hr](https://haszno.com/hu/allasok/kulso/677179) – remote · **63**
+- [Audio Engineer - Fully Remote - AI Trainer](https://haszno.com/hu/allasok/kulso/660637) – remote · **50**
+- [AI Safety Practitioner - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/648028) – remote · **61**
+- [Android Developer - macOS Specialist](https://haszno.com/hu/allasok/kulso/648027) – remote · **74**
+- [Corporate Designer - Aesthetics Specialist](https://haszno.com/hu/allasok/kulso/648026) – remote · **76**
+- [Health Science Expert - Assessment Author](https://haszno.com/hu/allasok/kulso/635824) – remote · **76**
+- [AI Research Scientist - Fully Remote \| Up to $200/hr](https://haszno.com/hu/allasok/kulso/601688) – remote · **65**
+- [Health Communications Expert - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/599097) – remote · **63**
+- [Finance Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/599096) – remote · **65**
+- [GTM Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/532818) – remote · **65**
+- [Fundraising Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/523712) – remote · **65**
+- [Healthcare Operations Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/523706) – remote · **63**
+- [Frontend Developer - Fully Remote \| Upto $85/hr](https://haszno.com/hu/allasok/kulso/517432) – remote · **63**
+- [Backend Developer - Fully Remote \| Upto $85/hr](https://haszno.com/hu/allasok/kulso/513818) – remote · **63**
+- [Financial Compliance Specialist - AML](https://haszno.com/hu/allasok/kulso/513816) – remote · **73**
+- [Financial Analyst - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/513815) – remote · **58**
+- [AI Safety Expert - Adversarial ML](https://haszno.com/hu/allasok/kulso/513814) – remote · **78**
+- [Accounting Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/510791) – remote · **63**
+- [Investment Finance Expert - Valuation](https://haszno.com/hu/allasok/kulso/510787) – remote · **73**
+- [Competitive Intelligence Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/510770) – remote · **58**
+- [3D Artist - Fully Remote \| Upto $40/hr](https://haszno.com/hu/allasok/kulso/510766) – remote · **61**
+- [Fraud Engineer - AI Specialist](https://haszno.com/hu/allasok/kulso/499720) – remote · **78**
+- [AI Safety Specialist - Fully Remote \| Up to $22/hr](https://haszno.com/hu/allasok/kulso/499715) – remote · **63**
+- [Financial Analyst - Fully Remote \| Up to $85/hr](https://haszno.com/hu/allasok/kulso/499696) – remote · **63**
+- [Corporate Speechwriter - Fully Remote \| Up to $75/hr](https://haszno.com/hu/allasok/kulso/499692) – remote · **63**
+- [Electrical Engineer - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/499678) – remote · **63**
+- [Education Evaluator - Domain Expert](https://haszno.com/hu/allasok/kulso/494052) – remote · **76**
+- [Equity Analyst - Fully Remote \| Upto $250/hr](https://haszno.com/hu/allasok/kulso/494050) – remote · **58**
+- [Gastroenterology Physician - Fully Remote \| Upto $200/hr](https://haszno.com/hu/allasok/kulso/494022) – remote · **58**
+- [Finance Operations Expert - Evaluator](https://haszno.com/hu/allasok/kulso/494018) – remote · **76**
+- [FP&amp;A Expert - Corporate Finance](https://haszno.com/hu/allasok/kulso/494015) – remote · **73**
+- [Clinical Evaluator - Domain Expert](https://haszno.com/hu/allasok/kulso/494014) – remote · **78**
+- [AI Safety Specialist - Fully Remote \| Up to $22/hr](https://haszno.com/hu/allasok/kulso/484456) – remote · **63**
+- [Business Consultant - Fully Remote \| Up to $95/hr](https://haszno.com/hu/allasok/kulso/484455) – remote · **63**
+- [Financial Reporting Specialist - Remote \| Up to $100/hr](https://haszno.com/hu/allasok/kulso/484453) – remote · **63**
+- [Cosmology Specialist - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/478848) – remote · **63**
+- [Code Editor Specialist - Fully Remote \| Upto $65/hr](https://haszno.com/hu/allasok/kulso/478847) – remote · **58**
+- [Figma Designer - UX Specialist](https://haszno.com/hu/allasok/kulso/478845) – remote · **71**
+- [Energetic Materials Chemist - Specialist](https://haszno.com/hu/allasok/kulso/478844) – remote · **73**
+- [Culture Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/478834) – remote · **63**
+- [HR Specialist - Fully Remote \| Up to $65/hr](https://haszno.com/hu/allasok/kulso/474944) – remote · **63**
+- [Finance Specialist - Fully Remote \| Up to $75/hr](https://haszno.com/hu/allasok/kulso/474943) – remote · **61**
+- [Finance Consultant - Fully Remote \| Up to $65/hr](https://haszno.com/hu/allasok/kulso/474928) – remote · **63**
+- [Financial Analyst - Fully Remote \| Up to $85/hr](https://haszno.com/hu/allasok/kulso/474923) – remote · **63**
+- [German Lawyer - AI Trainer](https://haszno.com/hu/allasok/kulso/474921) – remote · **58**
+- [Brazilian Portuguese Audio Engineer](https://haszno.com/hu/allasok/kulso/451188) – remote · **78**
+- [Bilingual Internet Evaluator - French - AI Trainer](https://haszno.com/hu/allasok/kulso/451187) – remote · **53**
+- [French Transcription Expert - Fully Remote \| Up to $41/hr](https://haszno.com/hu/allasok/kulso/451186) – remote · **63**
+- [Hindi Transcription Specialist - Fully Remote \| Up to $18/hr](https://haszno.com/hu/allasok/kulso/451185) – remote · **63**
+- [German Lawyer - Fully Remote \| Up to $95/hr](https://haszno.com/hu/allasok/kulso/451178) – remote · **63**
+- [AI Red Team Specialist - Remote \| Up to $22/hr](https://haszno.com/hu/allasok/kulso/451174) – remote · **63**
+- [Clinical Medicine Specialist - Fully Remote \| Up to $120/hr](https://haszno.com/hu/allasok/kulso/451172) – remote · **63**
+- [Human Resources Consultant - Fully Remote \| Up to $60/hr](https://haszno.com/hu/allasok/kulso/451170) – remote · **61**
+- [Inventory Planner - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/445490) – remote · **58**
+- [Admin Support Specialist - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/445488) – remote · **61**
+- [Applied Mathematician - Fully Remote \| Upto $77/hr](https://haszno.com/hu/allasok/kulso/442852) – remote · **60**
+- [Applied Engineer - Fully Remote \| Upto $77/hr](https://haszno.com/hu/allasok/kulso/442851) – remote · **60**
+- [Astrophysics Researcher - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/442850) – remote · **60**
+- [AI Safety Specialist - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/442834) – remote · **60**
+- [Adversarial ML Specialist - Fully Remote \| Upto $62/hr](https://haszno.com/hu/allasok/kulso/442809) – remote · **60**
+- [AI Researcher - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/442807) – remote · **60**
+- [Agent Operations Engineer - Fully Remote \| Upto $500/task Task based](https://haszno.com/hu/allasok/kulso/442800) – remote · **60**
+- [AI Red Team Specialist - Remote \| Upto $25/hr](https://haszno.com/hu/allasok/kulso/442798) – remote · **60**
+- [Accounting Question Writer - Fully Remote \| Upto $29/hr](https://haszno.com/hu/allasok/kulso/442797) – remote · **58**
+- [GPU Programming Expert - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/438184) – remote · **58**
+- [Computational Biologist - Fully Remote \| Up to $110/hr](https://haszno.com/hu/allasok/kulso/436251) – remote · **63**
+- [Corporate Development Analyst - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/433329) – remote · **58**
+- [C Software Developer - Fully Remote \| Upto $130/task Task based](https://haszno.com/hu/allasok/kulso/427762) – remote · **58**
+- [Accounting Specialist - Fully Remote \| Upto $47/hr](https://haszno.com/hu/allasok/kulso/427752) – remote · **61**
+- [Customer Support Specialist - Fully Remote](https://haszno.com/hu/allasok/kulso/427751) – remote · **73**
+- [Information Security Analyst](https://haszno.com/hu/allasok/kulso/425800) – remote · **80**
+- [German Transcription Auditor - Fully Remote \| Up to $41/hr](https://haszno.com/hu/allasok/kulso/425793) – remote · **63**
+- [Go Engineer - Codebase Expert](https://haszno.com/hu/allasok/kulso/411941) – remote · **78**
+- [Legal Diligence Specialist - Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/411937) – remote · **58**
+- [Compliance Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/410937) – remote · **56**
+- [Analytics Leader - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/410928) – remote · **63**
+- [Applied Physics PhD - Question Author](https://haszno.com/hu/allasok/kulso/406646) – remote · **78**
+- [Analytical Evaluator - AI Feedback](https://haszno.com/hu/allasok/kulso/406644) – remote · **76**
+- [Language Specialist - Fully Remote \| Upto $20/hr Part-time](https://haszno.com/hu/allasok/kulso/403573) – remote · **58**
+- [Consumer Planning Specialist - Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/403394) – remote · **58**
+- [Computational Biologist - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/403326) – remote · **60**
+- [Audit Support Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/402740) – remote · **60**
+- [Film Editor - Fully Remote \| Up to $50/hr](https://haszno.com/hu/allasok/kulso/402709) – remote · **60**
+- [Critical Reviewer - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/391988) – remote · **60**
+- [Environmental Science Expert - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/379602) – remote · **55**
+- [AI Safety Specialist - Fully Remote \| Upto $84/hr](https://haszno.com/hu/allasok/kulso/379596) – remote · **60**
+- [Management Consultant - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/377041) – remote · **55**
+- [AI Safety Practitioner - Expert Evaluator](https://haszno.com/hu/allasok/kulso/372648) – remote · **75**
+- [Astrophysics Software Designer - Expert](https://haszno.com/hu/allasok/kulso/369543) – remote · **75**
+- [Government Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/369402) – remote · **60**
+- [Financial Compliance AI Evaluator](https://haszno.com/hu/allasok/kulso/369376) – remote · **75**
+- [Data Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/369361) – remote · **58**
+- [Cybersecurity GRC Evaluator - Expert](https://haszno.com/hu/allasok/kulso/369285) – remote · **73**
+- [Astrophysics PhD - Fully Remote \| Upto $90/hr](https://haszno.com/hu/allasok/kulso/369260) – remote · **60**
+- [General Physician - Fully Remote \| Up to $150/hr](https://haszno.com/hu/allasok/kulso/368751) – remote · **60**
+- [Biology PhD - Fully Remote \| Up to $23/hr Part-time](https://haszno.com/hu/allasok/kulso/368750) – remote · **60**
+- [Data Engineer - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/352436) – remote · **60**
+- [Equity Program Manager - Fully Remote \| Upto $200/hr](https://haszno.com/hu/allasok/kulso/352291) – remote · **52**
+- [iOS Engineer - AI Model Evaluator](https://haszno.com/hu/allasok/kulso/352289) – remote · **75**
+- [Experiment Readiness Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/352258) – remote · **60**
+- [Database Engineer - Fully Remote \| Up to $2200/task](https://haszno.com/hu/allasok/kulso/351631) – remote · **60**
+- [DevOps Engineer - AI Model Evaluator](https://haszno.com/hu/allasok/kulso/349221) – remote · **75**
+- [Finance Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/348997) – remote · **48**
+- [AI Safety Red Teamer Expert](https://haszno.com/hu/allasok/kulso/347995) – remote · **75**
+- [AI Safety Specialist - Evaluation Expert](https://haszno.com/hu/allasok/kulso/344910) – remote · **75**
+- [AI Safety Specialist - Remote \| Upto $84/hr](https://haszno.com/hu/allasok/kulso/344908) – remote · **60**
+- [AI Project Builder - Fully Remote \| Up to $500/task](https://haszno.com/hu/allasok/kulso/341004) – remote · **62**
+- [Architectural Designer - Fully Remote \| Up to $60/hr](https://haszno.com/hu/allasok/kulso/338508) – remote · **60**
+- [AI Safety Specialist - Fully Remote \| Upto $62/hr](https://haszno.com/hu/allasok/kulso/335446) – remote · **60**
+- [Applied Mathematics Specialist - Fully Remote \| Upto $90/hr](https://haszno.com/hu/allasok/kulso/335445) – remote · **60**
+- [Audio Engineer - Fully Remote \| Upto $15/hr](https://haszno.com/hu/allasok/kulso/335444) – remote · **60**
+- [Electromagnetic Engineer - Fully Remote \| Upto $95/hr](https://haszno.com/hu/allasok/kulso/335442) – remote · **60**
+- [Formal Mathematician - Fully Remote \| Up to $110/hr Part-time](https://haszno.com/hu/allasok/kulso/335441) – remote · **60**
+- [Astrophysics Specialist - Fully Remote \| Upto $85/hr](https://haszno.com/hu/allasok/kulso/335440) – remote · **58**
+- [Content Specialist - Fully Remote \| Up to $60/hr](https://haszno.com/hu/allasok/kulso/334866) – remote · **58**
+- [Document Specialist - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/328047) – remote · **58**
+- [Economist - Fully Remote \| Up to $150/hr](https://haszno.com/hu/allasok/kulso/324221) – remote · **60**
+- [Audiobook Reviewer - AI Trainer](https://haszno.com/hu/allasok/kulso/324208) – remote · **50**
+- [British Voice Actor - Audio Specialist](https://haszno.com/hu/allasok/kulso/307760) – remote · **75**
+- [Hospitality Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/302345) – remote · **58**
+- [Full Stack Engineer - Fully Remote \| Upto $130/hr](https://haszno.com/hu/allasok/kulso/302286) – remote · **60**
+- [Academic Evaluator - Fully Remote \| Upto $160/hr](https://haszno.com/hu/allasok/kulso/301515) – remote · **58**
+- [General Physician - AI Trainer](https://haszno.com/hu/allasok/kulso/290002) – remote · **55**
+- [Generalist Expert](https://haszno.com/hu/allasok/kulso/283378) – remote · **73**
+- [French Voice Actor - TTS Expert](https://haszno.com/hu/allasok/kulso/276464) – remote · **65**
+- [Bilingual Content Analyst - Fully Remote \| Upto $20/hr Part-time](https://haszno.com/hu/allasok/kulso/271177) – remote · **55**
+- [Investment Banking Specialist - M&amp;A Focus](https://haszno.com/hu/allasok/kulso/266755) – remote · **72**
+- [CUDA Kernel Optimization Specialist](https://haszno.com/hu/allasok/kulso/264913) – remote · **70**
+- [Board-Certified Psychiatrist - Fully Remote \| Upto $150/hr](https://haszno.com/hu/allasok/kulso/261158) – remote · **60**
+- [Graphic Designer - Fully Remote \| Upto $40/hr](https://haszno.com/hu/allasok/kulso/256504) – remote · **58**
+- [Banking Specialist - Fully Remote \| Upto $110/hr](https://haszno.com/hu/allasok/kulso/256437) – remote · **60**
+- [Civil Engineer - Fully Remote \| Upto $110/hr](https://haszno.com/hu/allasok/kulso/256433) – remote · **58**
+- [Data Science Specialist - Fully Remote \| Upto $75/hr](https://haszno.com/hu/allasok/kulso/256412) – remote · **58**
+- [Energy Law Specialist - Fully Remote \| Upto $150/hr](https://haszno.com/hu/allasok/kulso/256406) – remote · **50**
+- [Document Review Specialist - Expert](https://haszno.com/hu/allasok/kulso/256403) – remote · **75**
+- [Finance Expert - CPA Credentialed](https://haszno.com/hu/allasok/kulso/256388) – remote · **75**
+- [Astrophysics PhD - Gravitation Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/249174) – remote · **55**
+- [Biomedical Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/249055) – remote · **60**
+- [Detective Supervisor - Fully Remote \| Upto $1700](https://haszno.com/hu/allasok/kulso/248505) – remote · **62**
+- [Applied Mathematics Specialist - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/248500) – remote · **60**
+- [Internet Culture Expert - Fully Remote \| Upto $40/hr](https://haszno.com/hu/allasok/kulso/243512) – remote · **60**
+- [Financial Analyst - Fully Remote \| Up to $200/hr](https://haszno.com/hu/allasok/kulso/243477) – remote · **60**
+- [Business Owner - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/243475) – remote · **60**
+- [Corporate M&amp;A Legal Specialist](https://haszno.com/hu/allasok/kulso/243474) – remote · **75**
+- [Audit Specialist - Fully Remote \| Up to $80/hr](https://haszno.com/hu/allasok/kulso/243468) – remote · **56**
+- [Attorney - Fully Remote \| Up to $200/hr](https://haszno.com/hu/allasok/kulso/243467) – remote · **60**
+- [French Voice Actor - Audio Expert](https://haszno.com/hu/allasok/kulso/243466) – remote · **77**
+- [Document Reviewer - Fully Remote \| Upto $40/hr](https://haszno.com/hu/allasok/kulso/243465) – remote · **60**
+- [AI Safety Expert - Red Teaming - AI Trainer](https://haszno.com/hu/allasok/kulso/243462) – remote · **55**
+- [Data Privacy Legal Expert](https://haszno.com/hu/allasok/kulso/243451) – remote · **71**
+- [Finance Specialist - Fully Remote \| Up to $150/hr](https://haszno.com/hu/allasok/kulso/243446) – remote · **58**
+- [Attorney - AI Trainer](https://haszno.com/hu/allasok/kulso/243441) – remote · **55**
+- [Detective Consultant - Fully Remote \| Upto $1700](https://haszno.com/hu/allasok/kulso/243426) – remote · **62**
+- [Customer Success Engineer - SaaS Expert](https://haszno.com/hu/allasok/kulso/243425) – remote · **75**
+- [British Voice Actor - Audio Expert](https://haszno.com/hu/allasok/kulso/243421) – remote · **75**
+- [Bilingual Content Reviewer - Fully Remote \| Up to $27/hr Part-time](https://haszno.com/hu/allasok/kulso/243419) – remote · **60**
+- [American Voice Artist - AI Trainer](https://haszno.com/hu/allasok/kulso/243416) – remote · **55**
+- [Chemistry Expert - Fully Remote \| Up to $77/hr](https://haszno.com/hu/allasok/kulso/243407) – remote · **60**
+- [Consulting Specialist - Fully Remote \| Up to $150/hr](https://haszno.com/hu/allasok/kulso/243396) – remote · **60**
+- [Financial Analyst - Fully Remote \| Upto $200/hr](https://haszno.com/hu/allasok/kulso/243373) – remote · **60**
+- [Cybersecurity Lawyer - Fully Remote \| Up to $120/hr](https://haszno.com/hu/allasok/kulso/243358) – remote · **56**
+- [Bilingual Language Model Evaluator](https://haszno.com/hu/allasok/kulso/243342) – remote · **75**
+- [Data Science Specialist - Fully Remote \| Up to $150/hr](https://haszno.com/hu/allasok/kulso/243333) – remote · **58**
+- [Australian Voice Actor - Audio Specialist](https://haszno.com/hu/allasok/kulso/243330) – remote · **75**
+- [Board-Certified Dermatologist - Fully Remote \| Upto $270/hr](https://haszno.com/hu/allasok/kulso/243311) – remote · **55**
+- [History PhD - Benchmark Specialist](https://haszno.com/hu/allasok/kulso/243226) – remote · **70**
+- [Content Designer - Editorial Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/243221) – remote · **53**
+- [Economics Research Expert - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/243218) – remote · **55**
+- [Arts &amp; Design Expert](https://haszno.com/hu/allasok/kulso/243216) – remote · **73**
+- [Arabic Finance Expert - MCQA Writer](https://haszno.com/hu/allasok/kulso/242789) – remote · **73**
+- [Clinical Evaluator - Domain Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/242782) – remote · **55**
+- [Convection Stability Physicist - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/242781) – remote · **55**
+- [Bilingual Evaluator - Tamil Expert](https://haszno.com/hu/allasok/kulso/242780) – remote · **75**
+- [IMO Math Problem Writer](https://haszno.com/hu/allasok/kulso/242778) – remote · **75**
+- [Finance Expert - Hedge Fund Specialist](https://haszno.com/hu/allasok/kulso/242777) – remote · **73**
+- [Accounting Specialist - Workflow Analyst - AI Trainer](https://haszno.com/hu/allasok/kulso/241953) – remote · **53**
+- [Audio Engineer - Fully Remote \| Upto $16/hr](https://haszno.com/hu/allasok/kulso/241952) – remote · **60**
+- [Biology Expert](https://haszno.com/hu/allasok/kulso/241948) – remote · **75**
+- [Greek Music Expert - Songwriting](https://haszno.com/hu/allasok/kulso/241944) – remote · **75**
+- [AI Evaluation Specialist - Rubrics - AI Trainer](https://haszno.com/hu/allasok/kulso/241923) – remote · **53**
+- [German Transcription Auditor - AI Trainer](https://haszno.com/hu/allasok/kulso/241922) – remote · **55**
+- [Healthcare Expert - Clinical Evaluator - AI Trainer](https://haszno.com/hu/allasok/kulso/241921) – remote · **55**
+- [Data Science Evaluator - Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/241911) – remote · **55**
+- [Insurance Underwriter - Risk Specialist](https://haszno.com/hu/allasok/kulso/241910) – remote · **75**
+- [English AI Safety Reviewer](https://haszno.com/hu/allasok/kulso/241907) – remote · **73**
+- [Business Strategy Expert - Consultant](https://haszno.com/hu/allasok/kulso/241906) – remote · **75**
+- [Astrophysics Expert - Cosmology Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/241902) – remote · **55**
+- [Italian Linguistic Auditor - Specialist](https://haszno.com/hu/allasok/kulso/241901) – remote · **70**
+- [Applied Physics PhD - Assessment Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/241898) – remote · **55**
+- [Bilingual Analyst - Bengali Expert](https://haszno.com/hu/allasok/kulso/241894) – remote · **75**
+- [Econometrics Specialist - Fully Remote \| Upto $55/hr](https://haszno.com/hu/allasok/kulso/241518) – remote · **58**
+- [Analytical Chemist - Hazardous Compounds](https://haszno.com/hu/allasok/kulso/241516) – remote · **75**
+- [Data Privacy Legal Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/241515) – remote · **51**
+- [3D Artist - MacBook Expert](https://haszno.com/hu/allasok/kulso/241514) – remote · **75**
+- [AI Assistant User Experience Rater - AI Trainer](https://haszno.com/hu/allasok/kulso/241513) – remote · **53**
+- [FPGA Design Expert - Quartus II](https://haszno.com/hu/allasok/kulso/241511) – remote · **68**
+- [Health Science Expert - Assessment Author - AI Trainer](https://haszno.com/hu/allasok/kulso/241510) – remote · **55**
+- [Finance Expert](https://haszno.com/hu/allasok/kulso/241509) – remote · **65**
+- [Audiobook QA Specialist - English](https://haszno.com/hu/allasok/kulso/241508) – remote · **75**
+- [Explosives Specialist - Incident Analyst](https://haszno.com/hu/allasok/kulso/241507) – remote · **75**
+- [FP&amp;A Expert - Financial Forecaster - AI Trainer](https://haszno.com/hu/allasok/kulso/241506) – remote · **50**
+- [Korean Finance Expert - Research](https://haszno.com/hu/allasok/kulso/241501) – remote · **73**
+- [Financial Reporting Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/241500) – remote · **55**
+- [Equity Research Expert - Publications](https://haszno.com/hu/allasok/kulso/241499) – remote · **75**
+- [Access to Justice Expert - Remote \| Up to $170/hr](https://haszno.com/hu/allasok/kulso/241386) – remote · **60**
+- [German Finance Expert - Corporate](https://haszno.com/hu/allasok/kulso/240915) – remote · **73**
+- [Health AI Conversation Evaluator - AI Trainer](https://haszno.com/hu/allasok/kulso/240914) – remote · **40**
+- [Bilingual Evaluator - Telugu Expert](https://haszno.com/hu/allasok/kulso/240911) – remote · **75**
+- [Compliance Specialist - Financial Crime](https://haszno.com/hu/allasok/kulso/240910) – remote · **70**
+- [Audiobook Quality Analyst - AI Trainer](https://haszno.com/hu/allasok/kulso/240909) – remote · **55**
+- [Indonesian Chemistry PhD - Safety Expert](https://haszno.com/hu/allasok/kulso/240908) – remote · **75**
+- [Health Data Contributor - Expert](https://haszno.com/hu/allasok/kulso/240901) – remote · **50**
+- [AI Evaluation Specialist - Rubrics](https://haszno.com/hu/allasok/kulso/240900) – remote · **73**
+- [Korean Linguistic Auditor - Specialist](https://haszno.com/hu/allasok/kulso/240587) – remote · **70**
+- [Humanities Expert](https://haszno.com/hu/allasok/kulso/240585) – remote · **75**
+- [Investment Banking Expert](https://haszno.com/hu/allasok/kulso/240584) – remote · **73**
+- [Healthcare Evaluator - Clinical Expert](https://haszno.com/hu/allasok/kulso/240583) – remote · **68**
+- [AI Coding Session Contributor](https://haszno.com/hu/allasok/kulso/240582) – remote · **77**
+- [Lead Technical Support Engineer \| Upto $50K/yr](https://haszno.com/hu/allasok/kulso/240580) – remote · **55**
+- [Accounting Expert - CPA Required](https://haszno.com/hu/allasok/kulso/240579) – remote · **75**
+- [Biology Evaluator - Domain Expert](https://haszno.com/hu/allasok/kulso/240577) – remote · **75**
+- [Arabic Law Expert - Question Writer](https://haszno.com/hu/allasok/kulso/240576) – remote · **73**
+- [Document QA Specialist - Expert](https://haszno.com/hu/allasok/kulso/240575) – remote · **75**
+- [Audiobook QA Specialist - Portuguese](https://haszno.com/hu/allasok/kulso/240574) – remote · **75**
+- [BI Dashboard Expert - Evaluator](https://haszno.com/hu/allasok/kulso/240573) – remote · **73**
+- [Attorney - Legal Task Specialist](https://haszno.com/hu/allasok/kulso/240571) – remote · **75**
+- [Frontend Engineer - AI Coding Expert](https://haszno.com/hu/allasok/kulso/240569) – remote · **75**
+- [Finance Expert - Credentialed Specialist](https://haszno.com/hu/allasok/kulso/240564) – remote · **75**
+- [Astrophysics PhD - Gravitation Expert](https://haszno.com/hu/allasok/kulso/240563) – remote · **75**
+- [Finance Expert - Investment Specialist](https://haszno.com/hu/allasok/kulso/240562) – remote · **73**
+- [Clinical Laboratory Expert - LIS Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/240561) – remote · **55**
+- [Database Systems Expert - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/240559) – remote · **55**
+- [Generalist Expert - Content Evaluator](https://haszno.com/hu/allasok/kulso/240557) – remote · **68**
+- [Bilingual Science PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/240556) – remote · **50**
+- [Corporate Auditor - Legal Compliance](https://haszno.com/hu/allasok/kulso/240552) – remote · **71**
+- [Information Retrieval Specialist - PhD](https://haszno.com/hu/allasok/kulso/240549) – remote · **75**
+- [Engineering Expert](https://haszno.com/hu/allasok/kulso/240548) – remote · **75**
+- [Atomistic Modelling Expert - AI Research](https://haszno.com/hu/allasok/kulso/240546) – remote · **75**
+- [Astrophysics Expert - Cosmology Specialist](https://haszno.com/hu/allasok/kulso/240545) – remote · **75**
+- [AI Assessment Specialist - PhD](https://haszno.com/hu/allasok/kulso/240543) – remote · **75**
+- [Consulting Expert - M&amp;A Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/240540) – remote · **55**
+- [Apple Platform Specialist - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/240539) – remote · **60**
+- [Bayesian Statistics Expert - Problem Designer](https://haszno.com/hu/allasok/kulso/240538) – remote · **75**
+- [French Linguistic Auditor - Specialist](https://haszno.com/hu/allasok/kulso/240537) – remote · **70**
+- [Anesthesiology Expert - Clinical Evaluator](https://haszno.com/hu/allasok/kulso/238258) – remote · **75**
+- [Biotechnology Expert](https://haszno.com/hu/allasok/kulso/238255) – remote · **75**
+- [Bilingual Evaluator - Marathi Expert](https://haszno.com/hu/allasok/kulso/238254) – remote · **75**
+- [Chemistry PhD - Assessment Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/238251) – remote · **55**
+- [Audiobook QA Specialist - Spanish](https://haszno.com/hu/allasok/kulso/238249) – remote · **75**
+- [High Energy Physics PhD Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/238248) – remote · **55**
+- [French Finance Specialist - Expert](https://haszno.com/hu/allasok/kulso/238246) – remote · **73**
+- [Access to Justice Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/238245) – remote · **55**
+- [Image Quality Analyst - Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/238242) – remote · **53**
+- [Italian Transcription Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/238240) – remote · **50**
+- [AI Safety Specialist - Bilingual](https://haszno.com/hu/allasok/kulso/238237) – remote · **75**
+- [Electrical Engineering QA Reviewer](https://haszno.com/hu/allasok/kulso/238234) – remote · **75**
+- [Anonymization Writer - AI Trainer](https://haszno.com/hu/allasok/kulso/237614) – remote · **55**
+- [Arabic Content Reviewer - Fully Remote \| Up to $32/hr Part-time](https://haszno.com/hu/allasok/kulso/237606) – remote · **60**
+- [AI Workflow Evaluator - Fully Remote \| Upto $190/hr](https://haszno.com/hu/allasok/kulso/237578) – remote · **50**
+- [Accounting Specialist - Fully Remote \| Upto $48/hr](https://haszno.com/hu/allasok/kulso/237566) – remote · **58**
+- [AMO Physicist - Research Specialist](https://haszno.com/hu/allasok/kulso/237561) – remote · **75**
+- [Anonymization Writer - Fully Remote \| Up to $55/hr](https://haszno.com/hu/allasok/kulso/237546) – remote · **60**
+- [AI Safety Expert - Red Teamer](https://haszno.com/hu/allasok/kulso/237505) – remote · **75**
+- [AI Evaluator - Software Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/237501) – remote · **53**
+- [Audio Engineer - Fully Remote \| Upto $14/hr](https://haszno.com/hu/allasok/kulso/237495) – remote · **60**
+- [AI Evaluator - Software Expert](https://haszno.com/hu/allasok/kulso/237480) – remote · **73**
+- [Audio Engineer - Fully Remote \| Up to $10/task](https://haszno.com/hu/allasok/kulso/237479) – remote · **60**
+- [Audio Engineer - AI Trainer](https://haszno.com/hu/allasok/kulso/237474) – remote · **55**
+- [Audio Engineer - Fully Remote \| Up to $12/task](https://haszno.com/hu/allasok/kulso/237473) – remote · **60**
+- [AML Expert - Fully Remote \| Upto $110/hr](https://haszno.com/hu/allasok/kulso/237468) – remote · **60**
+- [AI Research Scientist - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/237467) – remote · **55**
+- [ADC Expert - Preclinical R&amp;D](https://haszno.com/hu/allasok/kulso/237465) – remote · **75**
+- [Audio Engineer - Fully Remote \| Upto $12/hr](https://haszno.com/hu/allasok/kulso/237462) – remote · **60**
+- [Audio Engineer - Fully Remote \| Up to $11/task](https://haszno.com/hu/allasok/kulso/237453) – remote · **60**
+- [Accounting Expert - CPA Certified](https://haszno.com/hu/allasok/kulso/237446) – remote · **75**
+- [AI Assessment Specialist - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/237255) – remote · **55**
+- [Investment Banking Analyst - AI Trainer](https://haszno.com/hu/allasok/kulso/237253) – remote · **48**
+- [Bioinformatics Expert - Genomics Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/237252) – remote · **55**
+- [Enterprise AI Interface Specialist](https://haszno.com/hu/allasok/kulso/237250) – remote · **73**
+- [Insurance Underwriter - Risk Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/237249) – remote · **55**
+- [Hardware Engineer - RF Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/237248) – remote · **55**
+- [Accounting Specialist - Workflow Analyst](https://haszno.com/hu/allasok/kulso/237124) – remote · **73**
+- [Accounting Expert - Financial Reporting](https://haszno.com/hu/allasok/kulso/237123) – remote · **77**
+- [Arabic Question Writer - Fully Remote \| Upto $29/hr](https://haszno.com/hu/allasok/kulso/237065) – remote · **58**
+- [AI Safety Consultant - AI Trainer](https://haszno.com/hu/allasok/kulso/236972) – remote · **55**
+- [AI Safety Consultant - Fully Remote \| Upto $45/task Task based](https://haszno.com/hu/allasok/kulso/236842) – remote · **60**
+- [AI Annotation Specialist - Fully Remote \| Upto $23/hr](https://haszno.com/hu/allasok/kulso/236808) – remote · **60**
+- [Database Systems Expert - PhD](https://haszno.com/hu/allasok/kulso/236690) – remote · **75**
+- [3D Artist - MacBook Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/236688) – remote · **55**
+- [IP Law Evaluator - Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/236685) – remote · **53**
+- [Aerodynamics PhD - Engineering Expert](https://haszno.com/hu/allasok/kulso/236684) – remote · **75**
+- [Bilingual Evaluator - Internet Culture Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/236681) – remote · **50**
+- [Accounting Specialist - CPA Credentialed](https://haszno.com/hu/allasok/kulso/236678) – remote · **75**
+- [AI Interaction Specialist - Evaluator](https://haszno.com/hu/allasok/kulso/236676) – remote · **73**
+- [Information Retrieval Specialist - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/236675) – remote · **55**
+- [CAD Design Engineer - AI Evaluation](https://haszno.com/hu/allasok/kulso/236674) – remote · **75**
+- [Audit Expert - CaseWare Specialist](https://haszno.com/hu/allasok/kulso/236673) – remote · **75**
+- [Arabic Finance Expert - MCQA Specialist](https://haszno.com/hu/allasok/kulso/236672) – remote · **73**
+- [Hindi Linguistic Auditor - Expert](https://haszno.com/hu/allasok/kulso/236671) – remote · **75**
+- [AI Safety Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/236669) – remote · **55**
+- [Executive Communication Specialist - Fortune 500 - AI Trainer](https://haszno.com/hu/allasok/kulso/236667) – remote · **55**
+- [Data Analysis Expert](https://haszno.com/hu/allasok/kulso/236665) – remote · **75**
+- [German Strategy Consultant - Expert](https://haszno.com/hu/allasok/kulso/236179) – remote · **73**
+- [AI Safety Specialist - Red Teaming](https://haszno.com/hu/allasok/kulso/236178) – remote · **75**
+- [Inventor Professional Expert - Mechanical](https://haszno.com/hu/allasok/kulso/236175) – remote · **73**
+- [Monetary Policy Specialist - Fully Remote \| Upto $250/hr](https://haszno.com/hu/allasok/kulso/236106) – remote · **55**
+- [Audiobook QA Specialist - German](https://haszno.com/hu/allasok/kulso/236103) – remote · **75**
+- [Japanese Voice Actor - Fully Remote \| Upto $200/hr](https://haszno.com/hu/allasok/kulso/236082) – remote · **45**
+- [Audiobook Reviewer - Fully Remote \| Upto $20/hr](https://haszno.com/hu/allasok/kulso/236037) – remote · **60**
+- [Bilingual Science PhD - Fully Remote \| Upto $54/hr Part-time](https://haszno.com/hu/allasok/kulso/236026) – remote · **55**
+- [Hindi Voice Actor - Audio Specialist](https://haszno.com/hu/allasok/kulso/236015) – remote · **60**
+- [Clinical Reviewer - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/236001) – remote · **53**
+- [Mexican Spanish Voice Actor - Expert](https://haszno.com/hu/allasok/kulso/234720) – remote · **70**
+- [French-Canadian Voice Actor - Expert](https://haszno.com/hu/allasok/kulso/234713) – remote · **60**
+- [Cyber Security Analyst \| Upto $2150 Part-time](https://haszno.com/hu/allasok/kulso/234690) – remote · **57**
+- [Japanese Voice Actor - Audio Expert](https://haszno.com/hu/allasok/kulso/234685) – remote · **60**
+- [Japanese Voice Actor - AI Trainer](https://haszno.com/hu/allasok/kulso/234668) – remote · **40**
+- [French Voice Actor - Audio Specialist](https://haszno.com/hu/allasok/kulso/234658) – remote · **60**
+- [Biology PhD Expert - Fully Remote \| Upto $42/hr Part-time](https://haszno.com/hu/allasok/kulso/234652) – remote · **55**
+- [Linguistic QA Expert - Fully Remote \| Upto $18/hr](https://haszno.com/hu/allasok/kulso/234637) – remote · **55**
+- [German Language Auditor - AI Trainer](https://haszno.com/hu/allasok/kulso/234633) – remote · **50**
+- [Investment Banking Analyst - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/234629) – remote · **53**
+- [German Language Auditor - Fully Remote \| Upto $41/hr](https://haszno.com/hu/allasok/kulso/234627) – remote · **55**
+- [Health Communications Expert - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/234622) – remote · **53**
+- [Healthcare Operations Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/234620) – remote · **53**
+- [Japanese Transcription Specialist - Fully Remote \| Upto $37/hr](https://haszno.com/hu/allasok/kulso/234617) – remote · **55**
+- [CRM Operations Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/234616) – remote · **53**
+- [L&amp;D Evaluator - Training Expert](https://haszno.com/hu/allasok/kulso/234615) – remote · **68**
+- [AI Safety Expert - Red Team - AI Trainer](https://haszno.com/hu/allasok/kulso/234614) – remote · **50**
+- [Deck Production Evaluator - Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/234609) – remote · **55**
+- [Korean Language QA - Fully Remote \| Upto $25/hr](https://haszno.com/hu/allasok/kulso/234607) – remote · **55**
+- [Finance Professional - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/234604) – remote · **53**
+- [Backend Engineer - AI Coding Agent](https://haszno.com/hu/allasok/kulso/234603) – remote · **70**
+- [Customer Success Engineer - AI SaaS](https://haszno.com/hu/allasok/kulso/234598) – remote · **70**
+- [Compliance Expert - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/234597) – remote · **55**
+- [Italian Transcription Expert - Fully Remote \| Upto $39/hr](https://haszno.com/hu/allasok/kulso/234593) – remote · **55**
+- [German Linguistic Auditor - Specialist](https://haszno.com/hu/allasok/kulso/234591) – remote · **70**
+- [French Voice Actor - TTS Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/234568) – remote · **40**
+- [Analytical Evaluator - AI Feedback - AI Trainer](https://haszno.com/hu/allasok/kulso/234566) – remote · **55**
+- [Attorney Consultant - AI Trainer](https://haszno.com/hu/allasok/kulso/234551) – remote · **50**
+- [CPA Consultant - Fully Remote](https://haszno.com/hu/allasok/kulso/234488) – remote · **73**
+- [Fluid Dynamics Expert - Fully Remote \| Up to $110/hr](https://haszno.com/hu/allasok/kulso/234486) – remote · **60**
+- [Cosmology Physicist - Fully Remote \| Up to $110/hr](https://haszno.com/hu/allasok/kulso/234481) – remote · **60**
+- [American Voice Artist - Fully Remote \| Upto $50/hr](https://haszno.com/hu/allasok/kulso/234480) – remote · **60**
+- [Drug Discovery Scientist - PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/234479) – remote · **55**
+- [GPU Programming Expert - Fully Remote](https://haszno.com/hu/allasok/kulso/234457) – remote · **75**
+- [Condensed Matter Physicist - PhD](https://haszno.com/hu/allasok/kulso/234454) – remote · **75**
+- [Financial Compliance Specialist - AML - AI Trainer](https://haszno.com/hu/allasok/kulso/234448) – remote · **50**
+- [Chemistry PhD - Fully Remote \| Up to $23/hr Part-time](https://haszno.com/hu/allasok/kulso/234443) – remote · **60**
+- [Computer Vision MLE - Senior](https://haszno.com/hu/allasok/kulso/234433) – remote · **75**
+- [Embedded Systems Engineer - FPGA Expert](https://haszno.com/hu/allasok/kulso/234407) – remote · **75**
+- [Japanese-English Evaluator - Fully Remote \| Upto $40/hr](https://haszno.com/hu/allasok/kulso/234397) – remote · **60**
+- [IP Law Evaluator - Expert](https://haszno.com/hu/allasok/kulso/234391) – remote · **73**
+- [Finance Consultant - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/234389) – remote · **58**
+- [Bilingual Internet Evaluator - French](https://haszno.com/hu/allasok/kulso/234378) – remote · **55**
+- [IEP Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/234377) – remote · **58**
+- [Hardware Engineer - RF Specialist](https://haszno.com/hu/allasok/kulso/234376) – remote · **75**
+- [AI Safety Expert - Fully Remote \| Up to $37/task](https://haszno.com/hu/allasok/kulso/234374) – remote · **60**
+- [Corporate M&amp;A Legal Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/234320) – remote · **55**
+- [Insurance Actuarial Specialist - Expert](https://haszno.com/hu/allasok/kulso/234316) – remote · **75**
+- [Energy Law Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/234312) – remote · **40**
+- [Atomistic Modelling Expert - AI Research - AI Trainer](https://haszno.com/hu/allasok/kulso/234311) – remote · **55**
+- [AI Evaluation Expert - Rubric Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/234304) – remote · **53**
+- [Finance Expert - Spanish Specialist](https://haszno.com/hu/allasok/kulso/234301) – remote · **75**
+- [Enterprise Sales and Marketing Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/234299) – remote · **55**
+- [Clinical Psychologist - Conversation Evaluator](https://haszno.com/hu/allasok/kulso/234295) – remote · **75**
+- [Finance Expert - Technical Accounting - AI Trainer](https://haszno.com/hu/allasok/kulso/234293) – remote · **50**
+- [Education &amp; Training Expert](https://haszno.com/hu/allasok/kulso/234290) – remote · **70**
+- [Executive Communication Specialist - Fortune 500](https://haszno.com/hu/allasok/kulso/234286) – remote · **75**
+- [English AI Safety Reviewer - AI Trainer](https://haszno.com/hu/allasok/kulso/234285) – remote · **53**
+- [CS PhD - AI Benchmark Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/234277) – remote · **55**
+- [Board-Certified Dermatologist - AI Trainer](https://haszno.com/hu/allasok/kulso/234276) – remote · **55**
+- [Investor Materials Expert Evaluator](https://haszno.com/hu/allasok/kulso/234272) – remote · **75**
+- [Data Quality Expert - CRM Specialist](https://haszno.com/hu/allasok/kulso/233155) – remote · **75**
+- [Chemistry PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/233154) – remote · **55**
+- [Accounting Expert - CPA Required - AI Trainer](https://haszno.com/hu/allasok/kulso/233150) – remote · **55**
+- [Applied Mathematics PhD - AI Specialist](https://haszno.com/hu/allasok/kulso/233149) – remote · **75**
+- [Hindi Transcription Audit Specialist](https://haszno.com/hu/allasok/kulso/233148) – remote · **70**
+- [Applied Physics PhD - Benchmark Expert](https://haszno.com/hu/allasok/kulso/233147) – remote · **75**
+- [Health AI Conversation Evaluator](https://haszno.com/hu/allasok/kulso/233145) – remote · **60**
+- [AI Safety Expert - Bilingual](https://haszno.com/hu/allasok/kulso/233144) – remote · **75**
+- [Bilingual Evaluator - Internet Culture Expert](https://haszno.com/hu/allasok/kulso/233138) – remote · **75**
+- [AI Safety Expert - Adversarial ML - AI Trainer](https://haszno.com/hu/allasok/kulso/233136) – remote · **55**
+- [Business Strategy Expert Evaluator](https://haszno.com/hu/allasok/kulso/231863) – remote · **75**
+- [Korean Language QA - AI Trainer](https://haszno.com/hu/allasok/kulso/231861) – remote · **50**
+- [Adobe Illustrator Expert - Windows](https://haszno.com/hu/allasok/kulso/231856) – remote · **73**
+- [Image Quality Analyst - Expert](https://haszno.com/hu/allasok/kulso/231854) – remote · **73**
+- [Data Analyst - Insights Specialist](https://haszno.com/hu/allasok/kulso/231853) – remote · **68**
+- [Biology PhD Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/231850) – remote · **50**
+- [Clinical Laboratory Expert - LIS Specialist](https://haszno.com/hu/allasok/kulso/231848) – remote · **75**
+- [German HR Expert - Labor Law](https://haszno.com/hu/allasok/kulso/231847) – remote · **75**
+- [Bilingual Chemistry PhD - AI Safety](https://haszno.com/hu/allasok/kulso/231846) – remote · **70**
+- [Dermatology MD - AI Evaluation Specialist](https://haszno.com/hu/allasok/kulso/231844) – remote · **75**
+- [Electrical Engineering Expert](https://haszno.com/hu/allasok/kulso/231841) – remote · **75**
+- [AI Assistant User Experience Rater](https://haszno.com/hu/allasok/kulso/231840) – remote · **73**
+- [AI Evaluation Expert - Rubric Specialist](https://haszno.com/hu/allasok/kulso/231837) – remote · **73**
+- [Finance Evaluator - Subject Expert](https://haszno.com/hu/allasok/kulso/231835) – remote · **73**
+- [Internet Culture Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/231833) – remote · **50**
+- [Commercial Blasting Engineer - Expert](https://haszno.com/hu/allasok/kulso/231831) – remote · **70**
+- [Industrial Hygienist - Safety Expert](https://haszno.com/hu/allasok/kulso/231830) – remote · **75**
+- [Japanese Linguistic Auditor - Expert](https://haszno.com/hu/allasok/kulso/231827) – remote · **70**
+- [IMO Math Problem Writer - AI Trainer](https://haszno.com/hu/allasok/kulso/231822) – remote · **55**
+- [Consulting Expert - M&amp;A Specialist](https://haszno.com/hu/allasok/kulso/231817) – remote · **75**
+- [Audiobook QA Specialist - Italian](https://haszno.com/hu/allasok/kulso/231816) – remote · **75**
+- [Clinical Psychologist - Conversation Evaluator - AI Trainer](https://haszno.com/hu/allasok/kulso/231815) – remote · **55**
+- [Japanese Transcription Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/231814) – remote · **50**
+- [Biology PhD - AI Trainer](https://haszno.com/hu/allasok/kulso/231812) – remote · **55**
+- [Health Data Contributor - AI Trainer](https://haszno.com/hu/allasok/kulso/231810) – remote · **50**
+- [Applied Mathematics PhD - Benchmark Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/231807) – remote · **55**
+- [Japanese Finance Expert - Analyst](https://haszno.com/hu/allasok/kulso/231806) – remote · **68**
+- [AMO Physicist - Research Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/231803) – remote · **55**
+- [AI Safety Specialist - Fully Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/230496) – remote · **60**
+- [Arabic Linguist - Data Specialist](https://haszno.com/hu/allasok/kulso/230490) – remote · **75**
+- [AI Rubric Reviewer - Fully Remote \| Up to $75/hr](https://haszno.com/hu/allasok/kulso/230486) – remote · **58**
+- [Arabic Linguistic Expert - Fully Remote \| Up to $50/hr](https://haszno.com/hu/allasok/kulso/230485) – remote · **60**
+- [AI Safety Specialist - Fully Remote \| Upto $35/hr](https://haszno.com/hu/allasok/kulso/230482) – remote · **60**
+- [AI Adversarial Specialist - Fully Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/230480) – remote · **60**
+- [AI Adversarial Specialist - Fully Remote \| Upto $25/hr](https://haszno.com/hu/allasok/kulso/230476) – remote · **60**
+- [AI Systems User - Fully Remote \| Upto $30/hr](https://haszno.com/hu/allasok/kulso/230472) – remote · **58**
+- [Accounting Specialist - Fully Remote \| Upto $29/hr](https://haszno.com/hu/allasok/kulso/230471) – remote · **58**
+- [AI Research Expert - Fully Remote \| Upto $145/hr](https://haszno.com/hu/allasok/kulso/230470) – remote · **60**
+- [AI Adversarial Specialist - Fully Remote \| Upto $62/hr](https://haszno.com/hu/allasok/kulso/230460) – remote · **60**
+- [AI Safety Specialist - Fully Remote \| Upto $25/hr](https://haszno.com/hu/allasok/kulso/230458) – remote · **60**
+- [AI/ML Engineer - Fully Remote \| Upto $85/hr](https://haszno.com/hu/allasok/kulso/230456) – remote · **60**
+- [AI Red Team Specialist - Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/230455) – remote · **60**
+- [Application Security Expert - Fully Remote \| Up to $400/task](https://haszno.com/hu/allasok/kulso/230452) – remote · **58**
+- [Asset Management Specialist - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/230443) – remote · **60**
+- [AI Safety Specialist - Fully Remote \| Upto $45/hr](https://haszno.com/hu/allasok/kulso/230442) – remote · **60**
+- [Assamese Language Expert - Fully Remote \| Upto $20/hr Part-time](https://haszno.com/hu/allasok/kulso/230441) – remote · **60**
+- [AI Safety Specialist - Fully Remote \| Up to $25/hr](https://haszno.com/hu/allasok/kulso/230440) – remote · **60**
+- [Aerospace Engineer - Fully Remote \| Upto $85/hr](https://haszno.com/hu/allasok/kulso/230434) – remote · **60**
+- [AI Researcher - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/230432) – remote · **60**
+- [Health Data Contributor - iPhone User](https://haszno.com/hu/allasok/kulso/230339) – remote · **50**
+- [Human Resources Consultant - AI Trainer](https://haszno.com/hu/allasok/kulso/230338) – remote · **55**
+- [Arabic MCQ Writer - Expert](https://haszno.com/hu/allasok/kulso/230337) – remote · **73**
+- [Biotechnology Research Scientist - Genomics](https://haszno.com/hu/allasok/kulso/230335) – remote · **77**
+- [Finance Evaluator - Domain Expert](https://haszno.com/hu/allasok/kulso/230332) – remote · **75**
+- [CAD Design Engineer - AI Evaluation - AI Trainer](https://haszno.com/hu/allasok/kulso/230330) – remote · **55**
+- [Customer Success Operations Evaluator](https://haszno.com/hu/allasok/kulso/230329) – remote · **73**
+- [Market Research Expert - Evaluator](https://haszno.com/hu/allasok/kulso/230322) – remote · **68**
+- [Greek Music Expert - Songwriting - AI Trainer](https://haszno.com/hu/allasok/kulso/230321) – remote · **55**
+- [Corporate Auditor - Legal Compliance - AI Trainer](https://haszno.com/hu/allasok/kulso/230320) – remote · **51**
+- [Film &amp; VFX Expert - Evaluator](https://haszno.com/hu/allasok/kulso/230319) – remote · **75**
+- [German Medical Expert - Physician](https://haszno.com/hu/allasok/kulso/230318) – remote · **75**
+- [Finance Professional - AI Trainer](https://haszno.com/hu/allasok/kulso/230317) – remote · **48**
+- [Excess Insurance Underwriter - SME Focus](https://haszno.com/hu/allasok/kulso/230315) – remote · **75**
+- [Clinical Medicine Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/230313) – remote · **55**
+- [Applied Mathematics PhD - Benchmark Expert](https://haszno.com/hu/allasok/kulso/230309) – remote · **75**
+- [Embedded Systems Engineer - FPGA Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/230307) – remote · **55**
+- [AI Adversarial Specialist - Fully Remote \| Upto $35/hr](https://haszno.com/hu/allasok/kulso/230249) – remote · **60**
+- [AI Research Scientist - PhD](https://haszno.com/hu/allasok/kulso/230209) – remote · **75**
+- [ADC/Bispecifics R&amp;D Scientist - AI Trainer](https://haszno.com/hu/allasok/kulso/230061) – remote · **55**
+- [Arabic Music Lyrics Specialist](https://haszno.com/hu/allasok/kulso/230060) – remote · **75**
+- [AI Annotation Specialist - Fully Remote \| Upto $30/hr](https://haszno.com/hu/allasok/kulso/229784) – remote · **60**
+- [AI Annotation Specialist - Fully Remote \| Upto $27/hr](https://haszno.com/hu/allasok/kulso/229765) – remote · **60**
+- [AI Adversarial Specialist - Fully Remote \| Upto $25/hr](https://haszno.com/hu/allasok/kulso/229714) – remote · **55**
+- [Arabic Language Expert - QA Specialist](https://haszno.com/hu/allasok/kulso/229081) – remote · **73**
+- [CS PhD - AI Benchmark Specialist](https://haszno.com/hu/allasok/kulso/228910) – remote · **75**
+- [German Legal Expert - AI Training](https://haszno.com/hu/allasok/kulso/228907) – remote · **75**
+- [Arabic Music Expert - Songwriting](https://haszno.com/hu/allasok/kulso/228905) – remote · **75**
+- [Enterprise Sales Consultant - Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/228903) – remote · **50**
+- [Applied Physics PhD - Assessment Expert](https://haszno.com/hu/allasok/kulso/228900) – remote · **75**
+- [ADC/Bispecifics R&amp;D Scientist](https://haszno.com/hu/allasok/kulso/228897) – remote · **75**
+- [3D Application Expert - Fully Remote \| Upto $40/hr](https://haszno.com/hu/allasok/kulso/228805) – remote · **58**
+- [Finance Specialist - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/228581) – remote · **55**
+- [Journalism Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/228580) – remote · **53**
+- [Backend Engineer - AI Coding Agent](https://haszno.com/hu/allasok/kulso/228576) – remote · **70**
+- [Electrical Engineer - Fully Remote \| Upto $70/hr](https://haszno.com/hu/allasok/kulso/228464) – remote · **55**
+- [AI Safety Expert - Fully Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/228455) – remote · **55**
+- [Adversarial AI Specialist - Fully Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/228449) – remote · **55**
+- [Actuarial Analyst - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/228374) – remote · **60**
+- [Biology Expert - Fully Remote \| Up to $75/hr](https://haszno.com/hu/allasok/kulso/228372) – remote · **60**
+- [Cyber Security Analyst \| Upto $2150 Part-time](https://haszno.com/hu/allasok/kulso/228349) – remote · **62**
+- [CPA Consultant - Fully Remote](https://haszno.com/hu/allasok/kulso/228348) – remote · **75**
+- [Integration Engineer - Fully Remote \| Up to $120/hr](https://haszno.com/hu/allasok/kulso/228320) – remote · **60**
+- [Atomic Physicist - Fully Remote \| Up to $110/hr](https://haszno.com/hu/allasok/kulso/228318) – remote · **60**
+- [Biophysics Researcher - Fully Remote \| Up to $110/hr](https://haszno.com/hu/allasok/kulso/228309) – remote · **60**
+- [Cybersecurity Specialist - AI Systems](https://haszno.com/hu/allasok/kulso/228304) – remote · **77**
+- [Electrical Engineer - Fully Remote \| Up to $120/hr](https://haszno.com/hu/allasok/kulso/228287) – remote · **60**
+- [Game Annotator - Fully Remote \| Upto $17/hr](https://haszno.com/hu/allasok/kulso/228286) – remote · **33**
+- [Firmware Engineer - Fully Remote \| Up to $120/hr](https://haszno.com/hu/allasok/kulso/228271) – remote · **60**
+- [Computer Vision Engineer - Fully Remote \| Upto $135/hr](https://haszno.com/hu/allasok/kulso/228266) – remote · **60**
+- [Biomedical Evaluator - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/228257) – remote · **60**
+- [Banking Expert - Fully Remote \| Upto $65/hr](https://haszno.com/hu/allasok/kulso/228256) – remote · **58**
+- [Healthcare Workflow Specialist - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/228254) – remote · **60**
+- [AI Safety Expert - Red Teaming](https://haszno.com/hu/allasok/kulso/228236) – remote · **75**
+- [Health Data Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/228019) – remote · **50**
+- [Accounting Expert - CPA Preferred](https://haszno.com/hu/allasok/kulso/228018) – remote · **75**
+- [Finance Evaluator - Subject Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/228015) – remote · **53**
+- [Finance Expert - Document Analysis](https://haszno.com/hu/allasok/kulso/228012) – remote · **75**
+- [Business Operations Expert](https://haszno.com/hu/allasok/kulso/228011) – remote · **75**
+- [Asset &amp; Wealth Management Expert](https://haszno.com/hu/allasok/kulso/228009) – remote · **75**
+- [Inorganic Chemistry PhD - Synthesis Expert](https://haszno.com/hu/allasok/kulso/228005) – remote · **75**
+- [Content Designer - Editorial Specialist](https://haszno.com/hu/allasok/kulso/227997) – remote · **73**
+- [Bilingual Evaluator - LLM Specialist](https://haszno.com/hu/allasok/kulso/227991) – remote · **75**
+- [Fitness Data Collector - AI Trainer](https://haszno.com/hu/allasok/kulso/227989) – remote · **50**
+- [C Engineer - Codebase Specialist](https://haszno.com/hu/allasok/kulso/227987) – remote · **70**
+- [HR Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/227986) – remote · **55**
+- [Finance Consultant - AI Trainer](https://haszno.com/hu/allasok/kulso/227984) – remote · **55**
+- [Investment Finance Expert - Valuation - AI Trainer](https://haszno.com/hu/allasok/kulso/227983) – remote · **50**
+- [Inorganic Chemistry PhD - Synthesis Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/227982) – remote · **55**
+- [Chemistry Expert](https://haszno.com/hu/allasok/kulso/227981) – remote · **75**
+- [AI Safety Expert - Red Team - AI Trainer](https://haszno.com/hu/allasok/kulso/227980) – remote · **55**
+- [Data Analysis Expert - Evaluator](https://haszno.com/hu/allasok/kulso/227979) – remote · **70**
+- [Healthcare Expert - Clinical Evaluator](https://haszno.com/hu/allasok/kulso/227976) – remote · **75**
+- [FP&amp;A Expert - Financial Forecaster](https://haszno.com/hu/allasok/kulso/227975) – remote · **70**
+- [Bilingual Analyst - Punjabi Expert](https://haszno.com/hu/allasok/kulso/227970) – remote · **75**
+- [Consumer &amp; Lifestyle Expert](https://haszno.com/hu/allasok/kulso/227968) – remote · **73**
+- [Insurance Actuarial Specialist - Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/227967) – remote · **55**
+- [Astrophysics Expert - Computational Specialist](https://haszno.com/hu/allasok/kulso/225564) – remote · **75**
+- [Healthcare Operations Evaluator - Expert](https://haszno.com/hu/allasok/kulso/225555) – remote · **73**
+- [Economics Research Expert - PhD](https://haszno.com/hu/allasok/kulso/225554) – remote · **75**
+- [AI Workflow Evaluator - AI Trainer](https://haszno.com/hu/allasok/kulso/225553) – remote · **45**
+- [Data Science Evaluator - Expert](https://haszno.com/hu/allasok/kulso/225552) – remote · **73**
+- [Financial Analyst - AI Trainer](https://haszno.com/hu/allasok/kulso/225550) – remote · **50**
+- [Arabic MCQ Specialist - Educator](https://haszno.com/hu/allasok/kulso/225545) – remote · **73**
+- [Biology PhD - Assessment Specialist - AI Trainer](https://haszno.com/hu/allasok/kulso/225544) – remote · **55**
+- [Film &amp; VFX Expert - Evaluator - AI Trainer](https://haszno.com/hu/allasok/kulso/225542) – remote · **55**
+- [Health Data Contributor - Apple Watch](https://haszno.com/hu/allasok/kulso/225540) – remote · **50**
+- [Aerodynamics PhD - Engineering Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/225537) – remote · **55**
+- [AI Safety Expert - Red Team](https://haszno.com/hu/allasok/kulso/225536) – remote · **75**
+- [AI Red Team Specialist - Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/225472) – remote · **60**
+- [Accounting Specialist - Fully Remote \| Up to $42/hr](https://haszno.com/hu/allasok/kulso/225439) – remote · **58**
+- [AI Chat Evaluator - Fully Remote \| Up to $30/hr](https://haszno.com/hu/allasok/kulso/225436) – remote · **58**
+- [AI Adversarial Specialist - Fully Remote \| Upto $25/hr](https://haszno.com/hu/allasok/kulso/225262) – remote · **60**
+- [Accounting Expert - Workflow Specialist](https://haszno.com/hu/allasok/kulso/225202) – remote · **73**
+- [Applied Physics PhD - Benchmark Expert - AI Trainer](https://haszno.com/hu/allasok/kulso/225201) – remote · **55**
+- [AI Developer - Fully Remote \| Up to $140/hr](https://haszno.com/hu/allasok/kulso/215194) – remote · **50**
 
 ## Meta Resources Group (1)
 
@@ -5977,10 +5955,12 @@ Haszno Score: **78**/100
 - [Senior SAP FI/CO ABAP Application Developer - Produktentwicklung (m/w/d)](https://haszno.com/hu/allasok/kulso/2324) – remote · **74**
 - [Senior Sales Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/1632) – remote · **72**
 
-## Nebius (51)
+## Nebius (53)
 
 Haszno Score: **78**/100
 
+- [Network Security Engineer](https://haszno.com/hu/allasok/kulso/683655) – remote · **81** · 🆕
+- [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/683654) – remote · **77** · 🆕
 - [Senior Systems HPC Engineer](https://haszno.com/hu/allasok/kulso/679079) – remote · **83**
 - [Technical Due Diligence Manager- Data Centers, EMEA](https://haszno.com/hu/allasok/kulso/678824) – remote · **83**
 - [Project Development Manager- Data Centers, EMEA](https://haszno.com/hu/allasok/kulso/678823) – remote · **83**
@@ -6424,6 +6404,12 @@ Haszno Score: **78**/100
 
 - [Senior Ruby on Rails Developer](https://haszno.com/hu/allasok/kulso/331156) – remote · **78**
 
+## OpenSea (1)
+
+Haszno Score: **75**/100
+
+- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/683657) – remote · **75** · 🆕
+
 ## Opensignal (1)
 
 Haszno Score: **70**/100
@@ -6655,9 +6641,9 @@ Haszno Score: **76**/100
 
 ## Phantom (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Staff DevOps Engineer (Platform)](https://haszno.com/hu/allasok/kulso/455440) – remote · **78**
+- [Staff DevOps Engineer (Platform)](https://haszno.com/hu/allasok/kulso/455440) – remote · **73**
 
 ## PIABO PR GmbH (2)
 
@@ -7237,15 +7223,14 @@ Haszno Score: **76**/100
 
 - [Quality Assurance Specialist, Global Underwriting Philosophy (18 months, fixed t](https://haszno.com/hu/allasok/kulso/509321) – remote · **76**
 
-## Remote People (5)
+## Remote People (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Head of Growth - PLG B2B SAAS](https://haszno.com/hu/allasok/kulso/535417) – remote · **81**
 - [Business Development Manager - Cross Border Logistic](https://haszno.com/hu/allasok/kulso/534767) – remote · **81**
 - [Customer Success Manager EMEA](https://haszno.com/hu/allasok/kulso/489337) – remote · **78**
 - [Employee Support Specialist (HR, Payroll &amp; Global Employment) – EMEA](https://haszno.com/hu/allasok/kulso/243443) – remote · **80**
-- [Global Mobility &amp; Immigration Specialist](https://haszno.com/hu/allasok/kulso/210294) – remote · **75**
 
 ## Remote VA (1)
 
@@ -7536,12 +7521,6 @@ Haszno Score: **71**/100
 Haszno Score: **68**/100
 
 - [P2P Engineer](https://haszno.com/hu/allasok/kulso/392026) – remote · **68**
-
-## SavvyMoney (1)
-
-Haszno Score: **68**/100
-
-- [Lead ML/AI Platform Engineer (EU, EMEA Remote)](https://haszno.com/hu/allasok/kulso/354379) – remote · **68**
 
 ## ScaleJet (2)
 
@@ -7952,12 +7931,12 @@ Haszno Score: **81**/100
 
 ## Sporty Group (9)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Backend Software Engineering Team Lead](https://haszno.com/hu/allasok/kulso/641688) – remote · **87**
 - [Analytics Implementation Consultant](https://haszno.com/hu/allasok/kulso/534652) – remote · **85**
 - [Database Reliability Engineer](https://haszno.com/hu/allasok/kulso/492670) – remote · **83**
-- [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/455438) – remote · **81**
+- [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/455438) – remote · **76**
 - [Lead Hybrid QA Engineer](https://haszno.com/hu/allasok/kulso/452956) – remote · **83**
 - [Weekend Backend Engineer](https://haszno.com/hu/allasok/kulso/444449) – remote · **78**
 - [Weekend DevOps Engineer](https://haszno.com/hu/allasok/kulso/375022) – remote · **76**
@@ -8437,7 +8416,7 @@ Haszno Score: **73**/100
 
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/352292) – remote · **73**
 
-## team.blue (10)
+## team.blue (9)
 
 Haszno Score: **77**/100
 
@@ -8446,7 +8425,6 @@ Haszno Score: **77**/100
 - [AI, R&amp;D and Emerging Technology Lead](https://haszno.com/hu/allasok/kulso/571404) – remote · **79**
 - [Head of Strategic Commercial Projects](https://haszno.com/hu/allasok/kulso/567843) – remote · **81**
 - [Talent Acquisition and HR Lead - Part time](https://haszno.com/hu/allasok/kulso/483599) – remote · **79**
-- [Customer Enablement Manager - Payments](https://haszno.com/hu/allasok/kulso/410939) – remote · **76**
 - [Influencer Partnerships Manager](https://haszno.com/hu/allasok/kulso/385765) – remote · **76**
 - [Backend Engineer](https://haszno.com/hu/allasok/kulso/385762) – remote · **76**
 - [Full Stack Marketer](https://haszno.com/hu/allasok/kulso/103597) – remote · **72**
@@ -8754,3 +8732,31 @@ Haszno Score: **75**/100
 - [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/672523) – remote · **80** · 🆕
 - [Marketing Team Lead (B2G &amp; B2B Enterprise)](https://haszno.com/hu/allasok/kulso/305342) – remote · **71**
 - [VP of R&amp;D](https://haszno.com/hu/allasok/kulso/228316) – remote · **73**
+
+## Tricentis (1)
+
+Haszno Score: **66**/100
+
+- [Lead Customer Value Consultant - Germany](https://haszno.com/hu/allasok/kulso/486511) – Europe · remote · **66**
+
+## Trindent Consulting (1)
+
+Haszno Score: **63**/100
+
+- [Value Chain Refinery Optimization Consulting Opportunities (Haverly GRTMPS)](https://haszno.com/hu/allasok/kulso/491285) – remote · **63**
+
+## Tripledot Studios (4)
+
+Haszno Score: **74**/100
+
+- [Fraud Analyst](https://haszno.com/hu/allasok/kulso/256455) – remote · **76**
+- [Product Manager - Lion Studios](https://haszno.com/hu/allasok/kulso/256390) – remote · **76**
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/248876) – remote · **76**
+- [Ad Monetisation Analyst](https://haszno.com/hu/allasok/kulso/2383) – remote · **67**
+
+## TripleTen (2)
+
+Haszno Score: **64**/100
+
+- [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442688) – remote · **64**
+- [Account Executive EU (B2B)](https://haszno.com/hu/allasok/kulso/442684) – remote · **64**

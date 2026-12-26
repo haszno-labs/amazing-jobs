@@ -76,9 +76,9 @@ Haszno Score: **77**/100
 
 ## DENTAKRA s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Čeľustný ortopéd/ortodontista (m/ž), spolupráca už od 1–2 dní týždenne](https://haszno.com/hu/allasok/kulso/585827) – Poprad · **72**
+- [Čeľustný ortopéd/ortodontista (m/ž), spolupráca už od 1–2 dní týždenne](https://haszno.com/hu/allasok/kulso/585827) – Poprad · **75**
 
 ## DHA a.s. (1)
 

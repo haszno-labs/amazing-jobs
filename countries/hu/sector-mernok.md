@@ -130,10 +130,10 @@ Haszno Score: **75**/100
 
 ## Ceva Santé Animale (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/676281) – Budapest · **73**
-- [Szervíztechnikus, nemzetközi utazással](https://haszno.com/hu/allasok/kulso/464360) – Hungary · **65**
+- [Szervíztechnikus, nemzetközi utazással](https://haszno.com/hu/allasok/kulso/464360) – Hungary · **60**
 
 ## Cloud Network Technology Kft. (3)
 
@@ -892,7 +892,7 @@ Haszno Score: **75**/100
 
 ## Veolia (8)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Automatizálási mérnök (ABB)](https://haszno.com/hu/allasok/kulso/583619) – Oroszlány · **95**
 - [Vezető tervezőmérnök](https://haszno.com/hu/allasok/kulso/583618) – Oroszlány · **95**
@@ -901,7 +901,7 @@ Haszno Score: **83**/100
 - [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/583606) – Dorog · **85**
 - [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479454) – Hungary · **61**
 - [Fejlesztő gyakornok (R&amp;D)](https://haszno.com/hu/allasok/kulso/479453) – Hungary · **69**
-- [Létesítmény mérnök](https://haszno.com/hu/allasok/kulso/464368) – Hungary · **69**
+- [Létesítmény mérnök](https://haszno.com/hu/allasok/kulso/464368) – Hungary · **64**
 
 ## Veolia Water Hungary Kft. (1)
 
@@ -917,10 +917,10 @@ Haszno Score: **73**/100
 
 ## Vidoukin Group (2)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Battery Engineer](https://haszno.com/hu/allasok/kulso/464380) – Hungary · **65**
-- [Production / Process Engineer](https://haszno.com/hu/allasok/kulso/464377) – Hungary · **63**
+- [Battery Engineer](https://haszno.com/hu/allasok/kulso/464380) – Hungary · **60**
+- [Production / Process Engineer](https://haszno.com/hu/allasok/kulso/464377) – Hungary · **58**
 
 ## Villmotorok Drive Kereskedelmi és Szolgáltató Kft. (2)
 
@@ -982,6 +982,6 @@ Haszno Score: **75**/100
 
 ## ZEISS Group (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [PLM Module Owner](https://haszno.com/hu/allasok/kulso/464376) – Hungary · **63**
+- [PLM Module Owner](https://haszno.com/hu/allasok/kulso/464376) – Hungary · **58**

@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-138 open jobs · 100 companies · Haszno Score 75/100
+140 open jobs · 101 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -201,6 +201,13 @@ Haszno Score: **80**/100
 Haszno Score: **69**/100
 
 - [Skladník/čka v logistickom sklade firmy HUMED (lokalita Sihot Park, Chocholná - Velčice)](https://haszno.com/hu/allasok/kulso/581760) – Chocholná - Velčice · **69**
+
+## FARGUELL Nitra s.r.o. (2)
+
+Haszno Score: **87**/100
+
+- [Purchaser / Master Planner (1800 € variable pay and great bonuses)](https://haszno.com/hu/allasok/kulso/683033) – Dolné hony, Nitra · **86**
+- [Supply chain analyst (1550€ + variable pay and great bonuses)](https://haszno.com/hu/allasok/kulso/683032) – Dolné hony, Nitra · **88**
 
 ## furbify (1)
 

@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-380 open jobs · 224 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+380 open jobs · 224 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – MVM – Budapest · **82** · 🆕
 - [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Norsk Hydro – Budapest · **80** · 🆕
@@ -16,10 +16,6 @@
 - [IT System Engineer](https://haszno.com/hu/allasok/kulso/669397) – Spacetek Technology AG – Hungary · **70** · 🆕
 - [Data Engineer Lab Digitalisation](https://haszno.com/hu/allasok/kulso/669239) – Fachhochschule Nordwestschweiz – Fhnw · **77** · 🆕
 - [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/669240) – Rossmann Magyarország Kft. – Üllő · **84** · 🆕
-- [Cybersecurity Architect / Assurance Expert](https://haszno.com/hu/allasok/kulso/669241) – Mortoff Informatikai Tanacsado és Szolgáltató Kft. – Hungary · **73** · 🆕
-- [Medior Data Engineer](https://haszno.com/hu/allasok/kulso/669243) – Accenture Korlátolt Felelősségű Tarsasag – Hungary · **81** · 🆕
-- [Senior Fullstack Engineer](https://haszno.com/hu/allasok/kulso/669244) – Greehill Europe Kft. – Hungary · **73** · 🆕
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/669245) – Accenture Korlátolt Felelősségű Tarsasag – Hungary · **81** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -31,9 +27,9 @@ Haszno Score: **88**/100
 
 Haszno Score: **79**/100
 
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/669245) – Hungary · **81** · 🆕
-- [Medior Data Engineer](https://haszno.com/hu/allasok/kulso/669243) – Hungary · **81** · 🆕
-- [Senior Cloud &amp; DevOps Engineer](https://haszno.com/hu/allasok/kulso/515891) – Hungary · **76**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/669245) – Hungary · **81**
+- [Medior Data Engineer](https://haszno.com/hu/allasok/kulso/669243) – Hungary · **81**
+- [Senior Cloud &amp; DevOps Engineer](https://haszno.com/hu/allasok/kulso/515891) – Hungary · **74**
 
 ## Acpm It Tanacsado Zrt. (1)
 
@@ -142,9 +138,9 @@ Haszno Score: **86**/100
 
 ## Bitmist Consulting Kft. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Medior fejlesztő / developer](https://haszno.com/hu/allasok/kulso/515886) – Hungary · **70**
+- [Medior fejlesztő / developer](https://haszno.com/hu/allasok/kulso/515886) – Hungary · **68**
 - [Szenior fejlesztő / senior developer](https://haszno.com/hu/allasok/kulso/467396) – Hungary · **68**
 
 ## Bkk Zrt. (3)
@@ -413,9 +409,9 @@ Haszno Score: **77**/100
 
 ## Elevenlabs (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Mobile Engineer - ElevenMusic](https://haszno.com/hu/allasok/kulso/464379) – Hungary · remote · **75**
+- [Mobile Engineer - ElevenMusic](https://haszno.com/hu/allasok/kulso/464379) – Hungary · remote · **70**
 
 ## Enet Magyarország Kft. (1)
 
@@ -573,7 +569,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [Senior Fullstack Engineer](https://haszno.com/hu/allasok/kulso/669244) – Hungary · **73** · 🆕
+- [Senior Fullstack Engineer](https://haszno.com/hu/allasok/kulso/669244) – Hungary · **73**
 - [Data Engineer — Data Platform](https://haszno.com/hu/allasok/kulso/532495) – Hungary · **68**
 
 ## Griffsoft Zrt. (1)
@@ -728,11 +724,11 @@ Haszno Score: **77**/100
 
 ## Kostal Global Business Services Center Kft. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Senior IT SAP PP Application Consultant](https://haszno.com/hu/allasok/kulso/581797) – Budapest · remote · **69**
-- [Senior IT SAP PP Application Consultant](https://haszno.com/hu/allasok/kulso/515890) – Hungary · **72**
-- [Senior IT SAP EWM Specialist](https://haszno.com/hu/allasok/kulso/515888) – Hungary · **72**
+- [Senior IT SAP PP Application Consultant](https://haszno.com/hu/allasok/kulso/515890) – Hungary · **70**
+- [Senior IT SAP EWM Specialist](https://haszno.com/hu/allasok/kulso/515888) – Hungary · **70**
 - [Senior IT PLM Master Data Specialist](https://haszno.com/hu/allasok/kulso/484072) – Hungary · **70**
 
 ## KOSTAL Group (2)
@@ -877,9 +873,9 @@ Haszno Score: **81**/100
 
 ## Mckinsey Magyarországi Fióktelepe (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Data Science Intern](https://haszno.com/hu/allasok/kulso/515889) – Hungary · **70**
+- [Data Science Intern](https://haszno.com/hu/allasok/kulso/515889) – Hungary · **68**
 
 ## Medicare Zrt. (2)
 
@@ -943,7 +939,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **73**/100
 
-- [Cybersecurity Architect / Assurance Expert](https://haszno.com/hu/allasok/kulso/669241) – Hungary · **73** · 🆕
+- [Cybersecurity Architect / Assurance Expert](https://haszno.com/hu/allasok/kulso/669241) – Hungary · **73**
 - [IT Business Analyst](https://haszno.com/hu/allasok/kulso/629807) – Hungary · **73**
 - [IT Rendszerszervező](https://haszno.com/hu/allasok/kulso/629767) – Hungary · **73**
 
@@ -1228,9 +1224,9 @@ Haszno Score: **79**/100
 
 ## Snapsoft Informatikai és Szolgáltató Kft. (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [AI/ML Solutions Architect](https://haszno.com/hu/allasok/kulso/515896) – Hungary · **72**
+- [AI/ML Solutions Architect](https://haszno.com/hu/allasok/kulso/515896) – Hungary · **70**
 - [AWS Cloud Engineer](https://haszno.com/hu/allasok/kulso/467533) – Hungary · **70**
 - [AWS Cloud Architect](https://haszno.com/hu/allasok/kulso/467393) – Hungary · **70**
 - [AWS Cloud Architect (LATAM)](https://haszno.com/hu/allasok/kulso/268281) – Hungary · **67**
@@ -1406,9 +1402,9 @@ Haszno Score: **85**/100
 
 ## Valeo (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Project Test Engineer](https://haszno.com/hu/allasok/kulso/464363) – Hungary · **65**
+- [Project Test Engineer](https://haszno.com/hu/allasok/kulso/464363) – Hungary · **60**
 
 ## Veeva Systems (4)
 

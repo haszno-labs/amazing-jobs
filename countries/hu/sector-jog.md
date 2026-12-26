@@ -314,9 +314,9 @@ Haszno Score: **93**/100
 
 ## Veolia ￨ Hungary (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/464366) – Hungary · **65**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/464366) – Hungary · **60**
 
 ## Veolia Energia Magyarország Zrt. (1)
 

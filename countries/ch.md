@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-233 open jobs · 33 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+234 open jobs · 33 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -131,10 +131,11 @@ Haszno Score: **73**/100
 
 - [Senior Software Engineer (f/m/d) AI Services](https://haszno.com/hu/allasok/kulso/676290) – Zurich, Switzerland · **73**
 
-## Nestlé (35)
+## Nestlé (36)
 
 Haszno Score: **72**/100
 
+- [Group Leader Bioinformatics &amp; Data Analytics](https://haszno.com/hu/allasok/kulso/683089) – Elvetia · **74**
 - [Coffee Machine Innovation Intern](https://haszno.com/hu/allasok/kulso/670613) – Elvetia · **76** · 🆕
 - [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Elvetia · **76** · 🆕
 - [NBS Senior Project Manager](https://haszno.com/hu/allasok/kulso/622075) – Elvetia · **69**

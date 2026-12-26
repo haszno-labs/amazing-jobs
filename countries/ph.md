@@ -1,12 +1,13 @@
 # Philippines – Fülöp-szigetek
 
-138 open jobs · 87 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+136 open jobs · 87 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Plan Left – Philippines · **70** · 🆕
+- [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Bjak – Philippines · remote · **74** · 🆕
 - [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Offshore 247 Pty Ltd – Philippines · **83** · 🆕
 - [Customer Service &amp; Scheduling Concierge \| Remote, PH](https://haszno.com/hu/allasok/kulso/680042) – CatalyzeX – Philippines · **70** · 🆕
 - [Inside Sales Manager](https://haszno.com/hu/allasok/kulso/680092) – American Avenue – Philippines · **73** · 🆕
@@ -17,9 +18,6 @@
 - [Senior Manager, Revenue Operations Systems](https://haszno.com/hu/allasok/kulso/675130) – Karbon – Philippines · remote · **69** · 🆕
 - [Salesforce Data 360 &amp; Marketing Cloud Architect](https://haszno.com/hu/allasok/kulso/671099) – ESC Corporation – Philippines · **73** · 🆕
 - [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Who Gives A Crap – Philippines · remote · **74** · 🆕
-- [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Fresh Prints – Philippines · remote · **80** · 🆕
-- [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Fresh Prints – Philippines · remote · **78** · 🆕
-- [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Fresh Prints – Philippines · remote · **80** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -64,17 +62,17 @@ Haszno Score: **70**/100
 
 - [Outbound Sales Rep (Cold Caller) - Work from Home](https://haszno.com/hu/allasok/kulso/598554) – Philippines · **70**
 
-## Binance (2)
+## Binance (1)
+
+Haszno Score: **82**/100
+
+- [Growth &amp; Campaign Manager - SEA](https://haszno.com/hu/allasok/kulso/572979) – Philippines · remote · **82**
+
+## Bjak (4)
 
 Haszno Score: **79**/100
 
-- [Growth &amp; Campaign Manager - SEA](https://haszno.com/hu/allasok/kulso/572979) – Philippines · remote · **82**
-- [Binance Accelerator Program - Social &amp; Content](https://haszno.com/hu/allasok/kulso/443396) – Philippines · remote · **75**
-
-## Bjak (3)
-
-Haszno Score: **80**/100
-
+- [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **74** · 🆕
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Philippines · **80**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Philippines · **80**
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/626836) – Philippines · **80**
@@ -162,9 +160,9 @@ Haszno Score: **75**/100
 
 ## Exclusive Movers Removals &amp;\#038; Storage (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Part-Time Bookkeeper &amp; Job Costing Assistant (UK Removals Company)](https://haszno.com/hu/allasok/kulso/573063) – Philippines · remote · **71**
+- [Part-Time Bookkeeper &amp; Job Costing Assistant (UK Removals Company)](https://haszno.com/hu/allasok/kulso/573063) – Philippines · remote · **66**
 
 ## EXL (2)
 
@@ -205,15 +203,13 @@ Haszno Score: **75**/100
 - [Marketing Specialist](https://haszno.com/hu/allasok/kulso/491942) – Philippines · remote · **75**
 - [Website Developer and Designer](https://haszno.com/hu/allasok/kulso/491941) – Philippines · remote · **75**
 
-## Fresh Prints (5)
+## Fresh Prints (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Philippines · remote · **80** · 🆕
-- [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Philippines · remote · **78** · 🆕
-- [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Philippines · remote · **80** · 🆕
-- [Accounts Payable Associate](https://haszno.com/hu/allasok/kulso/443403) – Philippines · remote · **75**
-- [Sourcing Analyst](https://haszno.com/hu/allasok/kulso/443399) – Philippines · remote · **73**
+- [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Philippines · remote · **80**
+- [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Philippines · remote · **78**
+- [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Philippines · remote · **80**
 
 ## Full Scale (1)
 
@@ -266,9 +262,9 @@ Haszno Score: **65**/100
 
 ## Instructure (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Team Lead, Accounts Payable](https://haszno.com/hu/allasok/kulso/537550) – Philippines · remote · **85**
+- [Team Lead, Accounts Payable](https://haszno.com/hu/allasok/kulso/537550) – Philippines · remote · **80**
 - [Procurement Ops Manager](https://haszno.com/hu/allasok/kulso/460063) – Philippines · remote · **78**
 
 ## Intelus Agency (1)
@@ -447,9 +443,9 @@ Haszno Score: **77**/100
 
 ## Rundoo (1)
 
-Haszno Score: **47**/100
+Haszno Score: **42**/100
 
-- [Data Lead](https://haszno.com/hu/allasok/kulso/537548) – Philippines · remote · **47**
+- [Data Lead](https://haszno.com/hu/allasok/kulso/537548) – Philippines · remote · **42**
 
 ## Satellite Office (5)
 

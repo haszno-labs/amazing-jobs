@@ -1,15 +1,8 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-196 open jobs · 86 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+196 open jobs · 86 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
-
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/669297) – Vakok Allami Intezete – Budapest · **75** · 🆕
-- [Cukrász](https://haszno.com/hu/allasok/kulso/669387) – Balmaz Sutode Elelmiszeripari Feldolgozo és Kereskedelmi Kft. – Balmazujvaros · **83** · 🆕
-- [Cukrász befejező](https://haszno.com/hu/allasok/kulso/669394) – Balmaz Sutode Elelmiszeripari Feldolgozo és Kereskedelmi Kft. – Balmazujvaros · **83** · 🆕
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/669396) – Pannon Hotel Menedzsment Kft. – Kospallag · **78** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -65,8 +58,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **83**/100
 
-- [Cukrász befejező](https://haszno.com/hu/allasok/kulso/669394) – Balmazujvaros · **83** · 🆕
-- [Cukrász](https://haszno.com/hu/allasok/kulso/669387) – Balmazujvaros · **83** · 🆕
+- [Cukrász befejező](https://haszno.com/hu/allasok/kulso/669394) – Balmazujvaros · **83**
+- [Cukrász](https://haszno.com/hu/allasok/kulso/669387) – Balmazujvaros · **83**
 
 ## Bud Security Kft. (1)
 
@@ -492,7 +485,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/669396) – Kospallag · **78** · 🆕
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/669396) – Kospallag · **78**
 
 ## Pannon Work Iskolaszövetkezet (2)
 
@@ -635,4 +628,4 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/669297) – Budapest · **75** · 🆕
+- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/669297) – Budapest · **75**

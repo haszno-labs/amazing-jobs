@@ -284,6 +284,13 @@ Haszno Score: **67**/100
 - [Obchodník - komplexné projekty kúpeľní , Bratislava 1400EUR-2000+EUR](https://haszno.com/hu/allasok/kulso/588078) – Bratislava · **67**
 - [Odborný skladník 1400-1600 EUR Nitra](https://haszno.com/hu/allasok/kulso/581884) – Nitra · **69**
 
+## SilBi COMPANY s.r.o. (2)
+
+Haszno Score: **83**/100
+
+- [HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO](https://haszno.com/hu/allasok/kulso/683024) – Slovakia · remote · **82** · 🆕
+- [HĽADÁME EXTERNÉHO NÁBORÁRA – SRBI A UKRAJINCI](https://haszno.com/hu/allasok/kulso/683023) – Slovakia · remote · **84** · 🆕
+
 ## Silcotec Europe (SK) s. r. o. (2)
 
 Haszno Score: **69**/100
@@ -4069,6 +4076,12 @@ Haszno Score: **77**/100
 
 - [Vodič MKD](https://haszno.com/hu/allasok/kulso/609162) – Ľudovíta Stárka, Zlatovce, Trenčín · **77**
 
+## TSM SLOVAKIA s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Technický špecialista/špecialistka pre predaj náhradných dielov a servis vozidiel.](https://haszno.com/hu/allasok/kulso/683034) – Francúzskych partizánov 5666, Záturčie, Martin · **79**
+
 ## TSMG (1)
 
 Haszno Score: **79**/100
@@ -5572,7 +5585,7 @@ Haszno Score: **68**/100
 
 - [CNC operátor/operátorka (zaučíme)](https://haszno.com/hu/allasok/kulso/592651) – Obec Pruské, Pruské · **68**
 
-## Welo Global (5)
+## Welo Global (4)
 
 Haszno Score: **73**/100
 
@@ -5580,7 +5593,6 @@ Haszno Score: **73**/100
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83** · 🆕
 - [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **63**
-- [Freelance Patent Linguists \| Czech into Slovak - Biology](https://haszno.com/hu/allasok/kulso/354655) – Slovakia · remote · **73**
 
 ## WERCHEM, spol. s r.o. (2)
 

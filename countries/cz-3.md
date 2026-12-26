@@ -1,16 +1,10 @@
 # Czechia – Csehország
 
-7,607 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
+7,607 open jobs · 4,442 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## Red Hat Czech s.r.o. (1)
-
-Haszno Score: **61**/100
-
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/563489) – Brno · **61**
 
 ## REDAL AKTIV CZ s.r.o. (1)
 
@@ -8700,9 +8694,9 @@ Haszno Score: **68**/100
 
 ## Zone &amp;\#038; Co (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Product Director](https://haszno.com/hu/allasok/kulso/670072) – Czechia · remote · **76** · 🆕
+- [Product Director](https://haszno.com/hu/allasok/kulso/670072) – Czechia · remote · **78**
 
 ## ZOPOS a.s. (1)
 

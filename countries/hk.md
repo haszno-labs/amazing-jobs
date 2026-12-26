@@ -1,6 +1,6 @@
 # Hong Kong SAR China – Hongkong KKT
 
-14 open jobs · 9 companies · Haszno Score 74/100
+11 open jobs · 9 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,15 +16,12 @@ Haszno Score: **76**/100
 
 - [Data Platform &amp; Product Analytics Engineer](https://haszno.com/hu/allasok/kulso/476834) – Hong Kong SAR China · remote · **76**
 
-## Binance (5)
+## Binance (2)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
 - [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Hong Kong SAR China · remote · **82**
 - [Binance Accelerator Program - VIP Sales operation](https://haszno.com/hu/allasok/kulso/572980) – Hong Kong SAR China · remote · **82**
-- [Global Product Marketing Lead](https://haszno.com/hu/allasok/kulso/443395) – Hong Kong SAR China · remote · **73**
-- [Product Manager - Community Strategy](https://haszno.com/hu/allasok/kulso/443393) – Hong Kong SAR China · remote · **75**
-- [Macro Research Analyst](https://haszno.com/hu/allasok/kulso/443391) – Hong Kong SAR China · remote · **75**
 
 ## Comply365 (1)
 

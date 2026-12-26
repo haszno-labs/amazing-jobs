@@ -1,6 +1,6 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,398 open jobs · 939 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+2,399 open jobs · 939 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -133,11 +133,12 @@ Haszno Score: **82**/100
 
 - [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/554354) – Adient Slovakia s.r.o., Bratislava Business Center, Štúrova, Bratislava · **82**
 
-## Advokátska kancelária JUDr. Jakub Mandelík, s. r. o. (1)
+## Advokátska kancelária JUDr. Jakub Mandelík, s. r. o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **71**/100
 
-- [Advokátsky koncipient, Advokát](https://haszno.com/hu/allasok/kulso/581890) – Záhradnícka 51, Bratislava · **64**
+- [Asistent/ka v advokátskej kancelárii](https://haszno.com/hu/allasok/kulso/683031) – Záhradnícka, Bratislava · **74**
+- [Advokátsky koncipient, Advokát](https://haszno.com/hu/allasok/kulso/581890) – Záhradnícka 51, Bratislava · **67**
 
 ## Advokátska kancelária Kucek &amp; Partners, s.r.o. (1)
 

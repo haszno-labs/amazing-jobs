@@ -184,9 +184,9 @@ Haszno Score: **85**/100
 
 ## SerlinoLab (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Shopify Developer](https://haszno.com/hu/allasok/kulso/464378) – Hungary · remote · **70**
+- [Shopify Developer](https://haszno.com/hu/allasok/kulso/464378) – Hungary · remote · **65**
 
 ## SnapSoft (1)
 
@@ -196,9 +196,9 @@ Haszno Score: **79**/100
 
 ## Snapsoft Informatikai és Szolgáltató Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/515899) – Hungary · **72**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/515899) – Hungary · **70**
 
 ## Sogelink Group (1)
 

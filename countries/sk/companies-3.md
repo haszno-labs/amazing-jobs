@@ -941,10 +941,11 @@ Haszno Score: **74**/100
 
 - [Marketing Intern (Student)](https://haszno.com/hu/allasok/kulso/595053) – Merck Sharp &amp; Dohme s.r.o., Einsteinova, Petržalka-Bratislava - mestská časť · **74**
 
-## Mercurius Pro, o. c. p., a. s. (3)
+## Mercurius Pro, o. c. p., a. s. (4)
 
 Haszno Score: **76**/100
 
+- [Telefonista - Call centrum !](https://haszno.com/hu/allasok/kulso/683036) – Krasovského 13, Petržalka · **76**
 - [Prijímame nových ambicióznych obchodníkov na obchodné oddelenie!](https://haszno.com/hu/allasok/kulso/651142) – Krasovského 13, Petržalka · **76**
 - [Telefonista - Sales !](https://haszno.com/hu/allasok/kulso/633484) – Krasovského 13, Petržalka · **76**
 - [Chceš pracovať vo finančnom svete? Si obchodník? Staň sa maklérom na kapitálovom trhu!](https://haszno.com/hu/allasok/kulso/574570) – Krasovského 13, Petržalka · **76**
@@ -3554,6 +3555,12 @@ Haszno Score: **69**/100
 
 - [Hľadáme zdravotnú sestru do ambulancie všeobecného lekára pre dospelých – Rovinka](https://haszno.com/hu/allasok/kulso/588426) – Hlavná 209, Rovinka · **69**
 - [Hľadáme lekára / lekárku do ambulancie všeobecného lekára pre dospelých v Rovinke](https://haszno.com/hu/allasok/kulso/588417) – Hlavná 209, Rovinka · **69**
+
+## P.O.SERVICE,s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Kurier](https://haszno.com/hu/allasok/kulso/683030) – Tvrdošín · **73**
 
 ## P&amp;P Construction s.r.o. (26)
 
@@ -6385,11 +6392,12 @@ Haszno Score: **73**/100
 - [Senior účtovník (m/ž)](https://haszno.com/hu/allasok/kulso/581956) – Panónska cesta 3943, Petržalka · **71**
 - [Team Leader/ka v práčovni](https://haszno.com/hu/allasok/kulso/574531) – Panónska cesta, Petržalka · **76**
 
-## SALESROUTE s.r.o. (1)
+## SALESROUTE s.r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
-- [Telefonický operátor/ka – 100 % práca z domu](https://haszno.com/hu/allasok/kulso/594625) – Slovakia · remote · **70**
+- [Telefonický predaj z domu – celomesačná aj víkendová spolupráca](https://haszno.com/hu/allasok/kulso/683035) – Slovakia · remote · **82**
+- [Telefonický operátor/ka – 100 % práca z domu](https://haszno.com/hu/allasok/kulso/594625) – Slovakia · remote · **73**
 
 ## SALMOTHERM - Invest, s.r.o. (2)
 

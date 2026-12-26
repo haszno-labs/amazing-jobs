@@ -1,13 +1,14 @@
 # Country not given – Ország nincs megadva
 
-3,434 open jobs · 1,820 companies · Haszno Score 71/100 · 🆕 83 new in 24 h
+3,439 open jobs · 1,819 companies · Haszno Score 71/100 · 🆕 84 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](no-country-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (83)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (84)
 
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/684189) – Deloitte – Miami, FL · **78** · 🆕
 - [AI Software Engineer](https://haszno.com/hu/allasok/kulso/681799) – Hitachi Energy – Greater Västerås Metropolitan Area · **73** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/681798) – Higgsfield AI – Almaty, Kazakhstan · **69** · 🆕
 - [AI Engineer, R&amp;D](https://haszno.com/hu/allasok/kulso/681266) – Church &amp; Dwight Co., Inc. – Princeton, NJ · remote · **83** · 🆕
@@ -47,8 +48,7 @@
 - [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/675618) – AppTweak – American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, I · **73** · 🆕
 - [Directeur de Programme Cybersécurité](https://haszno.com/hu/allasok/kulso/675623) – GEC – Morocco · **73** · 🆕
 - [Remote Destination Specialist](https://haszno.com/hu/allasok/kulso/675627) – Sweetcarolinatravels – Barbados · **75** · 🆕
-- [Kazakh Language Manager - Localisation &amp; Growth Marketing](https://haszno.com/hu/allasok/kulso/675649) – OKX – Kazakhstan · **80** · 🆕
-- … 43 more, marked 🆕 in the company list (all parts)
+- … 44 more, marked 🆕 in the company list (all parts)
 
 ## \#WalkAway Campaign (1)
 
@@ -156,7 +156,7 @@ Haszno Score: **70**/100
 
 - [Senior Project Leader](https://haszno.com/hu/allasok/kulso/602877) – Argentina, Brazil, Costa Rica · **70**
 
-## Accelerationpartners (1)
+## Acceleration Partners (1)
 
 Haszno Score: **68**/100
 
@@ -335,10 +335,11 @@ Haszno Score: **70**/100
 - [Principal Technical Consultant, ServiceNow](https://haszno.com/hu/allasok/kulso/496559) – India · **70**
 - [Project Manager - ServiceNow](https://haszno.com/hu/allasok/kulso/489295) – India · **70**
 
-## Ahold Delhaize (19)
+## Ahold Delhaize (20)
 
 Haszno Score: **64**/100
 
+- [Stage Retail Marketing](https://haszno.com/hu/allasok/kulso/683090) · **66**
 - [Director Corporate Strategy](https://haszno.com/hu/allasok/kulso/670647) · **66** · 🆕
 - [Stage Winkelprocessen](https://haszno.com/hu/allasok/kulso/633426) · **66**
 - [Stage Content specialist](https://haszno.com/hu/allasok/kulso/621323) · **61**
@@ -3212,10 +3213,15 @@ Haszno Score: **61**/100
 
 - [Senior Principal Software Engineer - Agentic AI Development-IT](https://haszno.com/hu/allasok/kulso/506575) · **61**
 
-## Deloitte (46)
+## Deloitte (51)
 
 Haszno Score: **78**/100
 
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/684189) – Miami, FL · **78** · 🆕
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/684188) – Denver, CO · **80**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/684187) – Miami, FL · **80**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/684186) – Miami-Fort Lauderdale Area · **80**
+- [Junior Full Stack AI Developer \@Thessaloniki \| Tax Technology Consulting](https://haszno.com/hu/allasok/kulso/684182) – Thessaloniki Metropolitan Area · **82**
 - [Senior Consultant / Consultant, SAP AI &amp; BTP Full-Stack Engineer](https://haszno.com/hu/allasok/kulso/680690) – Greater St. John's Metropolitan Area · **80**
 - [AI Engineer II](https://haszno.com/hu/allasok/kulso/676915) – Washington, DC · **78** · 🆕
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/672399) – Houston, TX · **78** · 🆕
@@ -4716,9 +4722,9 @@ Haszno Score: **78**/100
 
 ## Gopuff (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior Integrated Marketing Manager](https://haszno.com/hu/allasok/kulso/509239) – United States · **66**
+- [Senior Integrated Marketing Manager](https://haszno.com/hu/allasok/kulso/509239) – United States · **68**
 
 ## Grafana Labs (5)
 
@@ -6865,11 +6871,11 @@ Haszno Score: **65**/100
 
 ## Mercor (3)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Associate Patent Attorney \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/671001) – Canada, United Kingdom, United States · **65** · 🆕
-- [Customer Success Engineer - AI SaaS](https://haszno.com/hu/allasok/kulso/666470) – Argentina, Bolivia, Brazil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Guatemala, Guyana, Mexico, Panama, Paraguay, Peru, Uruguay · **76**
-- [Clinical Nurse - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/521327) – Canada, United Kingdom, United States · **60**
+- [Associate Patent Attorney \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/671001) – Canada, United Kingdom, United States · **62** · 🆕
+- [Customer Success Engineer - AI SaaS](https://haszno.com/hu/allasok/kulso/666470) – Argentina, Bolivia, Brazil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Guatemala, Guyana, Mexico, Panama, Paraguay, Peru, Uruguay · **73**
+- [Clinical Nurse - Fully Remote \| Upto $100/hr](https://haszno.com/hu/allasok/kulso/521327) – Canada, United Kingdom, United States · **57**
 
 ## Mercury (1)
 
@@ -7052,11 +7058,11 @@ Haszno Score: **70**/100
 
 ## Modali Consulting (3)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Senior Ivalua Implementation PM](https://haszno.com/hu/allasok/kulso/513303) – United States · **68**
-- [Ivalua Solution Architect](https://haszno.com/hu/allasok/kulso/513302) – United States · **68**
-- [Ivalua Consultant](https://haszno.com/hu/allasok/kulso/513301) – United States · **68**
+- [Senior Ivalua Implementation PM](https://haszno.com/hu/allasok/kulso/513303) – United States · **70**
+- [Ivalua Solution Architect](https://haszno.com/hu/allasok/kulso/513302) – United States · **70**
+- [Ivalua Consultant](https://haszno.com/hu/allasok/kulso/513301) – United States · **70**
 
 ## Modern Amenities (1)
 
@@ -9776,27 +9782,3 @@ Haszno Score: **74**/100
 Haszno Score: **65**/100
 
 - [Healthcare Recruiter - Contract](https://haszno.com/hu/allasok/kulso/492525) – United States · **65**
-
-## Scotiabank (1)
-
-Haszno Score: **71**/100
-
-- [Virtual Business Advisor Bilingual , Canadian Banking - Halifax (Halifax, NS, CA](https://haszno.com/hu/allasok/kulso/509194) – Canada · **71**
-
-## Se3 (1)
-
-Haszno Score: **67**/100
-
-- [UAV / Robotics Integration Field Engineer - Hardware](https://haszno.com/hu/allasok/kulso/513001) – Undisclosed test site 35km from Munich · **67**
-
-## Second Sight Systems (1)
-
-Haszno Score: **63**/100
-
-- [Product Manager](https://haszno.com/hu/allasok/kulso/509104) – United States · **63**
-
-## Sectigo (1)
-
-Haszno Score: **68**/100
-
-- [MSP Sales Specialist](https://haszno.com/hu/allasok/kulso/573390) – Canada, United States · **68**

@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-54 open jobs · 38 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+50 open jobs · 37 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -124,15 +124,13 @@ Haszno Score: **91**/100
 
 - [International Accounting Manager](https://haszno.com/hu/allasok/kulso/604039) – Remote, Ireland, EMEA · **91**
 
-## Grafana Labs (5)
+## Grafana Labs (3)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **78**
 - [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **75**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/491733) – Ireland · remote · **71**
-- [Product Marketing Operations Manager \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/405823) – Ireland · remote · **73**
-- [Senior Product Manager, App o11y \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/405818) – Ireland · remote · **73**
 
 ## Grifols (1)
 
@@ -160,13 +158,6 @@ Haszno Score: **76**/100
 Haszno Score: **78**/100
 
 - [Event Marketing Specialist, EMEA](https://haszno.com/hu/allasok/kulso/473088) – Ireland · **78**
-
-## Montu UK (2)
-
-Haszno Score: **70**/100
-
-- [Consultant Psychiatrist (Remote, Ireland)](https://haszno.com/hu/allasok/kulso/422675) – Ireland · remote · **69**
-- [Consultant Neurologist (Remote, Ireland)](https://haszno.com/hu/allasok/kulso/422672) – Ireland · remote · **71**
 
 ## Nearform (2)
 

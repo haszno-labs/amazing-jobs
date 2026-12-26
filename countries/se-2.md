@@ -1,10 +1,23 @@
 # Sweden – Svédország
 
-11,005 open jobs · 2,461 companies · Haszno Score 74/100 · 🆕 94 new in 24 h
+11,021 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 107 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
+
+## Göteborg Energi Aktiebolag (2)
+
+Haszno Score: **70**/100
+
+- [System/Applikationsspecialist Elhandel](https://haszno.com/hu/allasok/kulso/608163) – Göteborg · **72**
+- [Projektledare](https://haszno.com/hu/allasok/kulso/584089) – Göteborg · **67**
+
+## Göteborgs Hunddagis Dog Royal AB (1)
+
+Haszno Score: **72**/100
+
+- [Timvikarie till våra fem hunddagis](https://haszno.com/hu/allasok/kulso/578158) – Göteborg · **72**
 
 ## GÖTEBORGS KOMMUN (140)
 
@@ -231,15 +244,13 @@ Haszno Score: **72**/100
 
 - [Finance Manager](https://haszno.com/hu/allasok/kulso/590177) – Tibro · **72**
 
-## Grafana Labs (5)
+## Grafana Labs (3)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/662694) – Stockholm, Stockholm County, Sweden · remote · **78**
 - [Staff AI Engineer, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/591141) – Sweden · remote · **78**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/491731) – Sweden · remote · **71**
-- [Product Marketing Operations Manager \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/405821) – Sweden · remote · **73**
-- [Senior Product Manager, App o11y \| Sweden \| Remote](https://haszno.com/hu/allasok/kulso/405816) – Sweden · remote · **73**
 
 ## Grafiska Vägen Livs Aktiebolag (1)
 
@@ -392,6 +403,12 @@ Haszno Score: **83**/100
 - [Sample Coordinator - H&amp;M Creative Studios](https://haszno.com/hu/allasok/kulso/593833) – Stockholm · **79**
 - [Project Manager, Campaign parental leave cover from February 1st](https://haszno.com/hu/allasok/kulso/593828) – Stockholm · **79**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/590240) – Stockholm · **81**
+
+## H I JURISTBYRÅ AB (1)
+
+Haszno Score: **77**/100
+
+- [Senior jurist sökes till H I Juristbyrå i Göteborg](https://haszno.com/hu/allasok/kulso/683037) – Göteborg · **77** · 🆕
 
 ## H2B Lokalbyggarna AB (1)
 
@@ -1216,7 +1233,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Servicetekniker till Bilbolaget i Luleå - för dig med tekniskt kunnande!](https://haszno.com/hu/allasok/kulso/670554) – Luleå · **77** · 🆕
+- [Servicetekniker till Bilbolaget i Luleå - för dig med tekniskt kunnande!](https://haszno.com/hu/allasok/kulso/670554) – Luleå · **77**
 
 ## Humana AB (10)
 
@@ -3180,10 +3197,11 @@ Haszno Score: **73**/100
 - [Örnsköldsvik Airport AB söker drifttekniker](https://haszno.com/hu/allasok/kulso/541422) – Örnsköldsvik · **73**
 - [Örnsköldsvik Airport söker Drifttekniker med administrativa uppgifter](https://haszno.com/hu/allasok/kulso/541356) – Örnsköldsvik · **73**
 
-## Kriminalvården (74)
+## Kriminalvården (75)
 
 Haszno Score: **71**/100
 
+- [Förvaltningsledare till Kriminalvårdens Fastighetsavdelning](https://haszno.com/hu/allasok/kulso/683041) – Stockholm · **74** · 🆕
 - [Chef till planeringssektionen för anstalt och häkte](https://haszno.com/hu/allasok/kulso/650909) – Norrköping · **74**
 - [Beslutsstöd till Frivården Södra Norrland](https://haszno.com/hu/allasok/kulso/650908) – Östersund · **74**
 - [Chef (kriminalvårdsinspektör) till frivården Eskilstuna](https://haszno.com/hu/allasok/kulso/640524) – Eskilstuna · **74**
@@ -4429,6 +4447,12 @@ Haszno Score: **54**/100
 Haszno Score: **69**/100
 
 - [Engagerad och hästintresserad avlösare sökes](https://haszno.com/hu/allasok/kulso/608129) – Lomma · **69**
+
+## Löfgrens Bröd &amp; Fika AB (1)
+
+Haszno Score: **77**/100
+
+- [Bageri Ansvarig](https://haszno.com/hu/allasok/kulso/683039) – Kungälv · **77** · 🆕
 
 ## LSS-Partner AB (1)
 
@@ -6231,10 +6255,11 @@ Haszno Score: **79**/100
 
 - [Contract Manager Nordic Region](https://haszno.com/hu/allasok/kulso/606657) – Uppsala · **79**
 
-## Nordic Agir AB (9)
+## Nordic Agir AB (10)
 
 Haszno Score: **82**/100
 
+- [Entreprenadingenjör – Mark, anläggning och infrastruktur](https://haszno.com/hu/allasok/kulso/683053) – Stockholm · **80** · 🆕
 - [Projekteringsledare – Västlänken, Göteborg](https://haszno.com/hu/allasok/kulso/634682) – Göteborg · **82**
 - [Byggplatsuppföljare – Arkeologiprojektet Ostlänken](https://haszno.com/hu/allasok/kulso/606835) – Norrköping · **82**
 - [Erfarna projektledare till anläggningsprojekt – Gällivare](https://haszno.com/hu/allasok/kulso/606833) – Gällivare · **82**
@@ -6256,6 +6281,12 @@ Haszno Score: **81**/100
 - [VVS-montör - Jönköping](https://haszno.com/hu/allasok/kulso/671812) – Jönköping · **82** · 🆕
 - [Solcellsmontörer sökes - Jönköping](https://haszno.com/hu/allasok/kulso/671809) – Jönköping · **80** · 🆕
 - [Solcellsmontörer sökes - Fagersta](https://haszno.com/hu/allasok/kulso/671808) – Fagersta · **80** · 🆕
+
+## Nordic Exklusiva Golv AB (1)
+
+Haszno Score: **75**/100
+
+- [Golvslipare Sökes](https://haszno.com/hu/allasok/kulso/683051) – Landskrona · **75** · 🆕
 
 ## Nordic Nest AB (3)
 

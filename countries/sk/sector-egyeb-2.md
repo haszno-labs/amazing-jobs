@@ -1,10 +1,35 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,500 open jobs · 2,085 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+4,507 open jobs · 2,090 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
+
+## Mesto Partizánske (2)
+
+Haszno Score: **63**/100
+
+- [opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/596026) – Družstevná 833, Partizánske · **61**
+- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/578332) – Mestský úrad Partizánske, Námestie Slovenského národného povstania, Partizánske · **65**
+
+## Mesto Poprad (1)
+
+Haszno Score: **65**/100
+
+- [Vedúca/vedúci odd. vnútornej správy](https://haszno.com/hu/allasok/kulso/581877) – Nábrežie Jána Pavla II, Poprad · **65**
+
+## Mesto Trenčianske Teplice (1)
+
+Haszno Score: **58**/100
+
+- [Hlavný/á kuchár/ka v školskej jedálni pri materskej škole - zastupovanie počas materskej dovolenky](https://haszno.com/hu/allasok/kulso/592666) – Trenčianske Teplice · **58**
+
+## MESTO ZVOLEN (1)
+
+Haszno Score: **69**/100
+
+- [Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/592233) – Zvolen · **69**
 
 ## Mestská časť Bratislava - Karlova Ves (1)
 
@@ -1269,6 +1294,12 @@ Haszno Score: **69**/100
 
 - [Hľadáme zdravotnú sestru do ambulancie všeobecného lekára pre dospelých – Rovinka](https://haszno.com/hu/allasok/kulso/588426) – Hlavná 209, Rovinka · **69**
 - [Hľadáme lekára / lekárku do ambulancie všeobecného lekára pre dospelých v Rovinke](https://haszno.com/hu/allasok/kulso/588417) – Hlavná 209, Rovinka · **69**
+
+## P.O.SERVICE,s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Kurier](https://haszno.com/hu/allasok/kulso/683030) – Tvrdošín · **73**
 
 ## P&amp;P Construction s.r.o. (22)
 
@@ -2925,6 +2956,12 @@ Haszno Score: **74**/100
 - [Údržbár/ka v modernej prevádzke](https://haszno.com/hu/allasok/kulso/608884) – Panónska cesta 3943, Petržalka · **76**
 - [Senior účtovník (m/ž)](https://haszno.com/hu/allasok/kulso/581956) – Panónska cesta 3943, Petržalka · **71**
 
+## SALESROUTE s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Telefonický predaj z domu – celomesačná aj víkendová spolupráca](https://haszno.com/hu/allasok/kulso/683035) – Slovakia · remote · **82**
+
 ## SALMOTHERM - Invest, s.r.o. (2)
 
 Haszno Score: **76**/100
@@ -3222,6 +3259,13 @@ Haszno Score: **67**/100
 
 - [Odborný skladník 1400-1600 EUR Bratislava Bory + nástupný bonus 1000EUR](https://haszno.com/hu/allasok/kulso/594967) – Bratislava · **65**
 - [Odborný skladník 1400-1600 EUR Nitra](https://haszno.com/hu/allasok/kulso/581884) – Nitra · **69**
+
+## SilBi COMPANY s.r.o. (2)
+
+Haszno Score: **83**/100
+
+- [HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO](https://haszno.com/hu/allasok/kulso/683024) – Slovakia · remote · **82** · 🆕
+- [HĽADÁME EXTERNÉHO NÁBORÁRA – SRBI A UKRAJINCI](https://haszno.com/hu/allasok/kulso/683023) – Slovakia · remote · **84** · 🆕
 
 ## Sinid International Logistics s. r. o. (1)
 

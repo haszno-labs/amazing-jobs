@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-166 open jobs · 56 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+165 open jobs · 56 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -59,9 +59,9 @@ Haszno Score: **73**/100
 
 ## Axon (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Regional Support Manager, Northern Europe](https://haszno.com/hu/allasok/kulso/500077) – Netherlands · remote · **78**
+- [Regional Support Manager, Northern Europe](https://haszno.com/hu/allasok/kulso/500077) – Netherlands · remote · **73**
 - [Field Deployment Engineer, Northern Europe](https://haszno.com/hu/allasok/kulso/500075) – Netherlands · remote · **78**
 
 ## Bjak (2)
@@ -183,14 +183,13 @@ Haszno Score: **61**/100
 
 - [Internship - Strategic Business Control](https://haszno.com/hu/allasok/kulso/618019) – Netherlands · **61**
 
-## Horizon3.ai (4)
+## Horizon3.ai (3)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Netherlands · remote · **82**
 - [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Netherlands · remote · **82**
 - [Enterprise Account Executive, Netherlands](https://haszno.com/hu/allasok/kulso/422649) – Netherlands · remote · **75**
-- [Commercial Account Executive, DACH](https://haszno.com/hu/allasok/kulso/405810) – Netherlands · remote · **73**
 
 ## Igepa Nederland B.V. (1)
 
@@ -449,9 +448,9 @@ Haszno Score: **65**/100
 
 ## Zscaler (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Principal AI Security Specialist, BeNeLux &amp; Nordics](https://haszno.com/hu/allasok/kulso/679339) – Netherlands · remote · **81** · 🆕
 - [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Netherlands · remote · **85** · 🆕
-- [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **83**
+- [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **78**
 - [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/484792) – Netherlands · remote · **78**

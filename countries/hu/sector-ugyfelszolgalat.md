@@ -626,9 +626,9 @@ Haszno Score: **64**/100
 
 ## ShopFully (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [International Partner Development Manager (Account &amp; Client Success) - Maternity Cover](https://haszno.com/hu/allasok/kulso/462753) – Hungary · **59**
+- [International Partner Development Manager (Account &amp; Client Success) - Maternity Cover](https://haszno.com/hu/allasok/kulso/462753) – Hungary · **61**
 
 ## Signal Computer Kft. (1)
 

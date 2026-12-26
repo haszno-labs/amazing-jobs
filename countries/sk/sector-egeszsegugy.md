@@ -1,8 +1,12 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-234 open jobs · 155 companies · Haszno Score 71/100
+236 open jobs · 157 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Dentálna hygienička / dentálny hygienik](https://haszno.com/hu/allasok/kulso/683025) – DENTAKRA s.r.o. – Jabloňová 4909/2, Poprad-Veľká · **82** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (2)
 
@@ -196,6 +200,12 @@ Haszno Score: **70**/100
 
 - [Dentálna/y hygienička/ik](https://haszno.com/hu/allasok/kulso/650949) – Bratislava IV, Bratislava · **70**
 
+## DENTAKRA s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Dentálna hygienička / dentálny hygienik](https://haszno.com/hu/allasok/kulso/683025) – Jabloňová 4909/2, Poprad-Veľká · **82** · 🆕
+
 ## DENTAL CLINIC GOLD s.r.o. (1)
 
 Haszno Score: **68**/100
@@ -379,6 +389,12 @@ Haszno Score: **80**/100
 
 - [Sestra dialyzačného strediska Trenčín](https://haszno.com/hu/allasok/kulso/592158) – Legionárska 28, Trenčín · **79**
 - [Sestra dialyzačného strediska Nitra Koceľova](https://haszno.com/hu/allasok/kulso/547311) – Koceľova, Nitra · **80**
+
+## Gastro LM s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/683028) – Jurkovičova, Prešov-Sekčov · **70**
 
 ## GEA s.r.o. (1)
 

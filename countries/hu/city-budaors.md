@@ -93,10 +93,10 @@ Haszno Score: **80**/100
 
 ## Magnaindustrial Építő és Szereloipari Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/515999) – Budaörs · **76**
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/515998) – Budaörs · **76**
+- [Építésvezető](https://haszno.com/hu/allasok/kulso/515999) – Budaörs · **74**
+- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/515998) – Budaörs · **74**
 
 ## Medi Radiopharma Kft. (1)
 
@@ -147,9 +147,9 @@ Haszno Score: **82**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516027) – Budaörs · **80**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516027) – Budaörs · **78**
 
 ## Tesco Global Zrt. (6)
 

@@ -1,13 +1,12 @@
 # Veszprém · Hungary – Magyarország
 
-38 open jobs · 34 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+38 open jobs · 34 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Filmlogistics B V Magyarországi Fióktelepe – Veszprém · **78** · 🆕
-- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Bps Tanulok Egyesulete – Veszprém · **83** · 🆕
 
 ## AmRest Holdings SE (1)
 
@@ -31,7 +30,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **83** · 🆕
+- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **83**
 
 ## Calippo Szallitmanyozasi Szolgáltató Kft. (1)
 

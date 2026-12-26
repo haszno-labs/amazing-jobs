@@ -1,20 +1,15 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-297 open jobs · 208 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+297 open jobs · 208 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – MOL Group – Budapest · **82** · 🆕
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/678589) – Reif Kft. – Hungary · **70** · 🆕
 - [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Trenkwalder – Kecskemét · **77** · 🆕
-- [Beépítő asztalos](https://haszno.com/hu/allasok/kulso/669389) – Komandor Lux Kereskedelmi és Szolgáltató Kft. – Cegléd · **83** · 🆕
-- [Szakmunkás](https://haszno.com/hu/allasok/kulso/669393) – B Teker Kft. – Kalocsa · **78** · 🆕
-- [Épületgépész projektvezetőt](https://haszno.com/hu/allasok/kulso/669355) – Hano Plan Mernoki és Tanacsado Kft. – Hungary · **73** · 🆕
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/669395) – Ampernet Mernoki Szolgáltató és Kereskedelmi Kft. – Detk · **83** · 🆕
-- [Épületgépész tervezőt](https://haszno.com/hu/allasok/kulso/669358) – Hano Plan Mernoki és Tanacsado Kft. – Hungary · **73** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -64,7 +59,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **83**/100
 
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/669395) – Detk · **83** · 🆕
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/669395) – Detk · **83**
 
 ## Antker Bau Kft. (1)
 
@@ -107,7 +102,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Szakmunkás](https://haszno.com/hu/allasok/kulso/669393) – Kalocsa · **78** · 🆕
+- [Szakmunkás](https://haszno.com/hu/allasok/kulso/669393) – Kalocsa · **78**
 
 ## Baja Energetika Kft. (1)
 
@@ -204,9 +199,9 @@ Haszno Score: **78**/100
 
 ## Boss Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Villanyszerelő elektrotechnikus](https://haszno.com/hu/allasok/kulso/516028) – Sarospatak · **73**
+- [Villanyszerelő elektrotechnikus](https://haszno.com/hu/allasok/kulso/516028) – Sarospatak · **71**
 
 ## Budapest Airport Zrt. (1)
 
@@ -373,9 +368,9 @@ Haszno Score: **72**/100
 
 ## Erv Eszakmagyarorszagi Regionalis Vizmuvek Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Művezető](https://haszno.com/hu/allasok/kulso/516010) – Polgar · **73**
+- [Művezető](https://haszno.com/hu/allasok/kulso/516010) – Polgar · **71**
 
 ## Esg Holding Zrt. (1)
 
@@ -510,9 +505,9 @@ Haszno Score: **65**/100
 
 ## Gyori Szakkepzesi Centrum (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Karbantartó szakmunkás](https://haszno.com/hu/allasok/kulso/516030) – Győr · **76**
+- [Karbantartó szakmunkás](https://haszno.com/hu/allasok/kulso/516030) – Győr · **74**
 
 ## Győri Tankerületi Központ (2)
 
@@ -543,8 +538,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [Épületgépész tervezőt](https://haszno.com/hu/allasok/kulso/669358) – Hungary · **73** · 🆕
-- [Épületgépész projektvezetőt](https://haszno.com/hu/allasok/kulso/669355) – Hungary · **73** · 🆕
+- [Épületgépész tervezőt](https://haszno.com/hu/allasok/kulso/669358) – Hungary · **73**
+- [Épületgépész projektvezetőt](https://haszno.com/hu/allasok/kulso/669355) – Hungary · **73**
 
 ## Harom Piller Kft. (1)
 
@@ -655,7 +650,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Beépítő asztalos](https://haszno.com/hu/allasok/kulso/669389) – Cegléd · **83** · 🆕
+- [Beépítő asztalos](https://haszno.com/hu/allasok/kulso/669389) – Cegléd · **83**
 
 ## Koto Autohaz Kft. (1)
 
@@ -734,9 +729,9 @@ Haszno Score: **70**/100
 
 ## Magnaindustrial Építő és Szereloipari Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/515999) – Budaörs · **76**
+- [Építésvezető](https://haszno.com/hu/allasok/kulso/515999) – Budaörs · **74**
 
 ## Magyar Muszaki és Kozlekedesi Muzeum (1)
 
@@ -1187,9 +1182,9 @@ Haszno Score: **83**/100
 
 ## Telepulesellato Szervezet (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Közterületi karbantartó](https://haszno.com/hu/allasok/kulso/515945) – Göd · **65**
+- [Közterületi karbantartó](https://haszno.com/hu/allasok/kulso/515945) – Göd · **63**
 
 ## Tesco Global Zrt. (1)
 
@@ -1291,9 +1286,9 @@ Haszno Score: **82**/100
 
 ## Veolia \| Water Tech (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/464370) – Hungary · **67**
+- [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/464370) – Hungary · **62**
 
 ## Veolia Energia Magyarország Zrt. (1)
 

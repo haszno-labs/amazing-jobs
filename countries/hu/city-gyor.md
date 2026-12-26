@@ -129,11 +129,11 @@ Haszno Score: **65**/100
 
 ## Gyori Szakkepzesi Centrum (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Karbantartó szakmunkás](https://haszno.com/hu/allasok/kulso/516030) – Győr · **76**
-- [Udvari munkás](https://haszno.com/hu/allasok/kulso/515947) – Győr · **76**
-- [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **76**
+- [Karbantartó szakmunkás](https://haszno.com/hu/allasok/kulso/516030) – Győr · **74**
+- [Udvari munkás](https://haszno.com/hu/allasok/kulso/515947) – Győr · **74**
+- [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **74**
 
 ## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
 

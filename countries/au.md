@@ -1,11 +1,13 @@
 # Australia – Ausztrália
 
-75 open jobs · 60 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+76 open jobs · 60 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – Bjak – Australia · remote · **74** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – Bjak – Australia · remote · **74** · 🆕
 - [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Parexel – Australia · **80** · 🆕
 - [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Harris – Australia · **77** · 🆕
 - [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – FICO – Australia · **77** · 🆕
@@ -18,7 +20,6 @@
 - [Territory Manager (Taroom)](https://haszno.com/hu/allasok/kulso/670303) – Halter – Australia · remote · **76** · 🆕
 - [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Halter – Australia · remote · **76** · 🆕
 - [National Business Development Manager - Fire &amp; Life Safety products (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/670306) – Ajax Systems – Australia · remote · **82** · 🆕
-- [Sales Manager, APAC](https://haszno.com/hu/allasok/kulso/670308) – Zone &amp;\#038; Co – Australia · remote · **74** · 🆕
 
 ## Actian (1)
 
@@ -81,6 +82,13 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Site Reliability Engineer (Australia, Remote)](https://haszno.com/hu/allasok/kulso/533426) – Australia · remote · **77**
+
+## Bjak (2)
+
+Haszno Score: **74**/100
+
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – Australia · remote · **74** · 🆕
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – Australia · remote · **74** · 🆕
 
 ## Braze (1)
 
@@ -264,12 +272,6 @@ Haszno Score: **78**/100
 
 - [Marketing Specialist](https://haszno.com/hu/allasok/kulso/670976) – Australia · **78** · 🆕
 
-## Nash (1)
-
-Haszno Score: **73**/100
-
-- [Technical Support Specialist, AU](https://haszno.com/hu/allasok/kulso/455869) – Australia · remote · **73**
-
 ## One World Global Services (1)
 
 Haszno Score: **77**/100
@@ -384,9 +386,9 @@ Haszno Score: **78**/100
 
 ## Zone &amp;\#038; Co (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Sales Manager, APAC](https://haszno.com/hu/allasok/kulso/670308) – Australia · remote · **74** · 🆕
+- [Sales Manager, APAC](https://haszno.com/hu/allasok/kulso/670308) – Australia · remote · **76**
 
 ## Zscaler (2)
 

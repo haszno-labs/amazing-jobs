@@ -51,9 +51,9 @@ Haszno Score: **60**/100
 
 ## Accenture Korlátolt Felelősségű Tarsasag (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Veeva Vault Configuration Consultant](https://haszno.com/hu/allasok/kulso/515893) – Hungary · **76**
+- [Veeva Vault Configuration Consultant](https://haszno.com/hu/allasok/kulso/515893) – Hungary · **74**
 
 ## Adecco Kft. (1)
 
@@ -445,11 +445,11 @@ Haszno Score: **63**/100
 
 ## Cushman Wakefield Kft. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Data &amp; Transformation Project Manager, EMEA (French Language)](https://haszno.com/hu/allasok/kulso/650705) – Hungary · **77**
 - [AP/AR Analyst (Junior to Senior) - (1 day per week in the office)](https://haszno.com/hu/allasok/kulso/575346) – Budapest · **75**
-- [Workplace Analyst - Client Delivery](https://haszno.com/hu/allasok/kulso/515917) – Hungary · **72**
+- [Workplace Analyst - Client Delivery](https://haszno.com/hu/allasok/kulso/515917) – Hungary · **70**
 
 ## Dalmand Zrt. (1)
 
@@ -789,9 +789,9 @@ Haszno Score: **65**/100
 
 ## Gitmax It Services Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Strategy &amp; Planning Manager](https://haszno.com/hu/allasok/kulso/515916) – Hungary · **70**
+- [Strategy &amp; Planning Manager](https://haszno.com/hu/allasok/kulso/515916) – Hungary · **68**
 
 ## Grafton (2)
 
@@ -902,9 +902,9 @@ Haszno Score: **72**/100
 
 ## Human Telex Advertising Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Art Director](https://haszno.com/hu/allasok/kulso/515918) – Hungary · **70**
+- [Senior Art Director](https://haszno.com/hu/allasok/kulso/515918) – Hungary · **68**
 
 ## Humanfield Kft. (2)
 

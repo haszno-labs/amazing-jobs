@@ -1,19 +1,14 @@
 # Education – Oktatás · Hungary – Magyarország
 
-82 open jobs · 64 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+82 open jobs · 64 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Tanfolyam és vizsgaszervező](https://haszno.com/hu/allasok/kulso/678530) – Beck And Partners Kft. – Hungary · **77** · 🆕
 - [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Brit Magyar Oktatasert Alapítvány – Budapest · **83** · 🆕
 - [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabanyai Szakkepzesi Centrum – Tatabánya · **78** · 🆕
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
-- [Elsős osztálytanító](https://haszno.com/hu/allasok/kulso/669284) – Szent Marton Waldorf Altalanos Iskola – Pilisborosjeno · **78** · 🆕
-- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
-- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
-- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Bps Tanulok Egyesulete – Veszprém · **83** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -35,10 +30,10 @@ Haszno Score: **70**/100
 
 ## Bernath Kalman Reformatus Gimnazium (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Vác · **83**
-- [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **88**
+- [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **86**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **81**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **79**
 
@@ -52,7 +47,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **83** · 🆕
+- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **83**
 - [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/499370) – Érd · **76**
 
 ## Brit Magyar Oktatasert Alapítvány (2)
@@ -175,9 +170,9 @@ Haszno Score: **80**/100
 
 ## Gyori Szakkepzesi Centrum (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **76**
+- [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **74**
 
 ## Győri Tankerületi Központ (1)
 
@@ -189,9 +184,9 @@ Haszno Score: **72**/100
 
 Haszno Score: **81**/100
 
-- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **81** · 🆕
-- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **81** · 🆕
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **81** · 🆕
+- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **81**
+- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **81**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **81**
 
 ## Harmonia Alapfoku Muveszeti Iskola (3)
 
@@ -379,7 +374,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **78**/100
 
-- [Elsős osztálytanító](https://haszno.com/hu/allasok/kulso/669284) – Pilisborosjeno · **78** · 🆕
+- [Elsős osztálytanító](https://haszno.com/hu/allasok/kulso/669284) – Pilisborosjeno · **78**
 
 ## Tatabanyai Szakkepzesi Centrum (1)
 

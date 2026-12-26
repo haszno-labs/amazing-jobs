@@ -99,9 +99,9 @@ Haszno Score: **73**/100
 
 ## Bajai Szakkepzesi Centrum (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gazdasági ügyintéző - Bajai SZC](https://haszno.com/hu/allasok/kulso/515959) – Baja · **73**
+- [Gazdasági ügyintéző - Bajai SZC](https://haszno.com/hu/allasok/kulso/515959) – Baja · **71**
 
 ## Balassagyarmati Tankerületi Központ (1)
 
@@ -1301,10 +1301,10 @@ Haszno Score: **56**/100
 
 ## Syngenta Group (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [Administrative Assistant](https://haszno.com/hu/allasok/kulso/522979) – Budapest · **73**
-- [HR Services Senior Analyst - German Speaker](https://haszno.com/hu/allasok/kulso/464358) – Hungary · **61**
+- [HR Services Senior Analyst - German Speaker](https://haszno.com/hu/allasok/kulso/464358) – Hungary · **56**
 
 ## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
 
@@ -1468,9 +1468,9 @@ Haszno Score: **89**/100
 
 ## Veolia ￨ Hungary (1)
 
-Haszno Score: **49**/100
+Haszno Score: **44**/100
 
-- [Környezetvédelmi referens](https://haszno.com/hu/allasok/kulso/464367) – Hungary · **49**
+- [Környezetvédelmi referens](https://haszno.com/hu/allasok/kulso/464367) – Hungary · **44**
 
 ## Vis Verum Kft (1)
 

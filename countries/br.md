@@ -1,11 +1,12 @@
 # Brazil – Brazília
 
-288 open jobs · 181 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
+287 open jobs · 181 companies · Haszno Score 72/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
+- [IMMEDIATE HIRE-Ivalua Consultant](https://haszno.com/hu/allasok/kulso/684002) – Distro – Brazil · remote · **76** · 🆕
 - [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/680692) – FullStack – Belo Horizonte, Minas Gerais, Brazil · remote · **76** · 🆕
 - [AI Agents AI Strategist \| Specialist](https://haszno.com/hu/allasok/kulso/680004) – AIR – Brazil · **77** · 🆕
 - [Analista de Negocios](https://haszno.com/hu/allasok/kulso/680007) – Aliare – Brazil · **70** · 🆕
@@ -126,9 +127,9 @@ Haszno Score: **70**/100
 
 ## Articul8 (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Infrastructure Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/573061) – Brazil · remote · **73**
+- [Infrastructure Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/573061) – Brazil · remote · **68**
 
 ## ARVORE (1)
 
@@ -203,12 +204,11 @@ Haszno Score: **68**/100
 
 - [Desenvolvedor Fullstack \| Agentes de IA (Remoto)](https://haszno.com/hu/allasok/kulso/489140) – Brazil · **68**
 
-## Binance (2)
+## Binance (1)
 
 Haszno Score: **75**/100
 
 - [Community and Events Specialist](https://haszno.com/hu/allasok/kulso/525137) – Brazil · remote · **75**
-- [Backend (Java) Engineer - 1 Year Contract (Fully Remote)](https://haszno.com/hu/allasok/kulso/443397) – Brazil · remote · **75**
 
 ## Bizmoni Corp. (1)
 
@@ -373,6 +373,12 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [Future Talent \@ DiDi - Human Resources Opportunities Brazil](https://haszno.com/hu/allasok/kulso/598450) – Brazil · **73**
+
+## Distro (1)
+
+Haszno Score: **76**/100
+
+- [IMMEDIATE HIRE-Ivalua Consultant](https://haszno.com/hu/allasok/kulso/684002) – Brazil · remote · **76** · 🆕
 
 ## Dito (1)
 
@@ -813,12 +819,6 @@ Haszno Score: **71**/100
 - [MJV Bootcamp \| AI Builders](https://haszno.com/hu/allasok/kulso/671132) – Brazil · **73** · 🆕
 - [Gerente de Projetos Sênior](https://haszno.com/hu/allasok/kulso/538022) – Brazil · **68**
 
-## Monks (1)
-
-Haszno Score: **73**/100
-
-- [Technical Program Manager](https://haszno.com/hu/allasok/kulso/443408) – Brazil · remote · **73**
-
 ## Montreal \| Tecnologia e Inovação (2)
 
 Haszno Score: **73**/100
@@ -1117,10 +1117,10 @@ Haszno Score: **76**/100
 
 ## Truelogic (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Adobe Multi-Solution Architect (Firefly / GenStudio / Commerce) - Advertising](https://haszno.com/hu/allasok/kulso/573016) – Brazil · remote · **76**
-- [Senior Full-stack Engineer (Java/Go) - Media (Brazil)](https://haszno.com/hu/allasok/kulso/476837) – Brazil · remote · **73**
+- [Adobe Multi-Solution Architect (Firefly / GenStudio / Commerce) - Advertising](https://haszno.com/hu/allasok/kulso/573016) – Brazil · remote · **78**
+- [Senior Full-stack Engineer (Java/Go) - Media (Brazil)](https://haszno.com/hu/allasok/kulso/476837) – Brazil · remote · **75**
 
 ## UNIAO SOCIAL CAMILIANA (1)
 

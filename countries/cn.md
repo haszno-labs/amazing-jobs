@@ -1,11 +1,14 @@
 # China – Kína
 
-54 open jobs · 37 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+57 open jobs · 38 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – EverAI – China · remote · **82** · 🆕
+- [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – Bjak – China · remote · **74** · 🆕
+- [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – Bjak – China · remote · **78** · 🆕
 - [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – CENTRIC SOFTWARE INC – China · **83** · 🆕
 - [Remote Chinese to English Game Localization Specialist](https://haszno.com/hu/allasok/kulso/680103) – TransPerfect – China · **80** · 🆕
 - [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Airbnb – Beijing, China · **74** · 🆕
@@ -61,10 +64,12 @@ Haszno Score: **75**/100
 
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75**
 
-## Bjak (9)
+## Bjak (11)
 
 Haszno Score: **76**/100
 
+- [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **78** · 🆕
+- [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – China · remote · **74** · 🆕
 - [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – China · remote · **78** · 🆕
 - [Senior Technical Recruiter (Global)](https://haszno.com/hu/allasok/kulso/675129) – China · remote · **78** · 🆕
 - [Global Recruiter](https://haszno.com/hu/allasok/kulso/675128) – China · remote · **76** · 🆕
@@ -132,6 +137,12 @@ Haszno Score: **78**/100
 Haszno Score: **80**/100
 
 - [Pharmacovigilance Assistant - English and Chinese language required](https://haszno.com/hu/allasok/kulso/637981) – China · **80**
+
+## EverAI (1)
+
+Haszno Score: **82**/100
+
+- [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – China · remote · **82** · 🆕
 
 ## Fortive (1)
 

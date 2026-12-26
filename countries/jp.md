@@ -10,9 +10,9 @@
 
 ## Acquia, Inc. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **81**
+- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **84**
 
 ## Agora (1)
 
@@ -61,10 +61,10 @@ Haszno Score: **68**/100
 
 ## GitLab (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **81**
-- [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **83**
+- [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **78**
 - [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **76**
 
 ## Hyred (1)

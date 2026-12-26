@@ -1,13 +1,12 @@
 # Marketing · Hungary – Magyarország
 
-187 open jobs · 116 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+187 open jobs · 116 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Fundamenta Lakaskassza Zrt. – Budapest · **78** · 🆕
-- [Mintatermi bútor értékesítő és designer](https://haszno.com/hu/allasok/kulso/669354) – Komandor Lux Kereskedelmi és Szolgáltató Kft. – Hungary · **75** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -352,7 +351,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Mintatermi bútor értékesítő és designer](https://haszno.com/hu/allasok/kulso/669354) – Hungary · **75** · 🆕
+- [Mintatermi bútor értékesítő és designer](https://haszno.com/hu/allasok/kulso/669354) – Hungary · **75**
 
 ## Kraken (1)
 
@@ -729,9 +728,9 @@ Haszno Score: **68**/100
 
 ## Volare Vitae ApS (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Events Assistant](https://haszno.com/hu/allasok/kulso/464371) – Hungary · remote · **81**
+- [Events Assistant](https://haszno.com/hu/allasok/kulso/464371) – Hungary · remote · **76**
 
 ## WHC Heads (2)
 

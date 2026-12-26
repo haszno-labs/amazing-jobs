@@ -1,10 +1,34 @@
 # Country not given – Ország nincs megadva
 
-3,434 open jobs · 1,820 companies · Haszno Score 71/100 · 🆕 83 new in 24 h
+3,439 open jobs · 1,819 companies · Haszno Score 71/100 · 🆕 84 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](no-country.md) · **2**
+
+## Scotiabank (1)
+
+Haszno Score: **71**/100
+
+- [Virtual Business Advisor Bilingual , Canadian Banking - Halifax (Halifax, NS, CA](https://haszno.com/hu/allasok/kulso/509194) – Canada · **71**
+
+## Se3 (1)
+
+Haszno Score: **67**/100
+
+- [UAV / Robotics Integration Field Engineer - Hardware](https://haszno.com/hu/allasok/kulso/513001) – Undisclosed test site 35km from Munich · **67**
+
+## Second Sight Systems (1)
+
+Haszno Score: **63**/100
+
+- [Product Manager](https://haszno.com/hu/allasok/kulso/509104) – United States · **63**
+
+## Sectigo (1)
+
+Haszno Score: **68**/100
+
+- [MSP Sales Specialist](https://haszno.com/hu/allasok/kulso/573390) – Canada, United States · **68**
 
 ## Section (1)
 
@@ -2000,11 +2024,11 @@ Haszno Score: **77**/100
 - [Senior Requirements Engineer (all genders)](https://haszno.com/hu/allasok/kulso/657207) – Munich HQ · **78**
 - [Senior Test Engineer – Mechanical Flight Control System (all genders)](https://haszno.com/hu/allasok/kulso/657206) – EDMO Manufacturing &amp; Testing Facility · **80**
 - [Team Lead Fuselage, Doors &amp; Windows (all genders)](https://haszno.com/hu/allasok/kulso/568925) – Munich HQ · **75**
-- [(Senior) Project Manager – Grant Projects (all genders)](https://haszno.com/hu/allasok/kulso/516925) – Munich HQ · **75**
-- [Senior Structures Design Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516924) – Munich HQ · **71**
-- [Senior Structures Materials &amp; Processes Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516923) – Munich HQ · **77**
-- [Senior High Voltage Systems Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516922) – Munich HQ · **75**
-- [Senior BMS Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516921) – Munich HQ · **77**
+- [(Senior) Project Manager – Grant Projects (all genders)](https://haszno.com/hu/allasok/kulso/516925) – Munich HQ · **73**
+- [Senior Structures Design Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516924) – Munich HQ · **69**
+- [Senior Structures Materials &amp; Processes Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516923) – Munich HQ · **75**
+- [Senior High Voltage Systems Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516922) – Munich HQ · **73**
+- [Senior BMS Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/516921) – Munich HQ · **75**
 - [Business Development Manager – Dual Use (all genders)](https://haszno.com/hu/allasok/kulso/489004) – Munich HQ · **75**
 
 ## Valera Health (1)
@@ -2776,12 +2800,6 @@ Haszno Score: **76**/100
 Haszno Score: **63**/100
 
 - [AR Specialist](https://haszno.com/hu/allasok/kulso/509272) – United States · **63**
-
-## Zscaler (1)
-
-Haszno Score: **76**/100
-
-- [Senior Project Manager - Zscaler Academy](https://haszno.com/hu/allasok/kulso/443380) – remote · **76**
 
 ## ZSI technology GmbH (1)
 
