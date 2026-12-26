@@ -1,10 +1,55 @@
 # Sweden – Svédország
 
-11,054 open jobs · 2,477 companies · Haszno Score 74/100 · 🆕 91 new in 24 h
+11,076 open jobs · 2,477 companies · Haszno Score 74/100 · 🆕 87 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
+
+## Sundsvalls kommun (13)
+
+Haszno Score: **71**/100
+
+- [Undersköterska till demensavdelning på Norra Kajens äldreboende](https://haszno.com/hu/allasok/kulso/640492) – Sundsvall · **74**
+- [Vi söker timvikarier – sjuksköterska/distriktssköterska, Sundsvalls kommun](https://haszno.com/hu/allasok/kulso/640448) – Sundsvall · **74**
+- [Lärare i fritidshem till Bosvedjeskolan](https://haszno.com/hu/allasok/kulso/610565) – Sundsvall · **74**
+- [Timvikarierande kockar till Sundsvalls kommuns ytterområden](https://haszno.com/hu/allasok/kulso/610519) – Sundsvall · **74**
+- [Modersmålslärare i ryska - vikariat - 25%](https://haszno.com/hu/allasok/kulso/608196) – Sundsvall · **74**
+- [Socialpedagog till Hedbergska (GA-skolan) Sundsvalls gymnasium](https://haszno.com/hu/allasok/kulso/608109) – Sundsvall · **74**
+- [Legitimerad förskollärare till Fågelgränds förskola](https://haszno.com/hu/allasok/kulso/607868) – Sundsvall · **74**
+- [Elevassistent till Norrbackaskolan](https://haszno.com/hu/allasok/kulso/586916) – Sundsvall · **69**
+- [Socialsekreterare till Stödcentrum Vuxna](https://haszno.com/hu/allasok/kulso/586785) – Sundsvall · **69**
+- [Vikariat grundskollärare åk. 4-6, MA,SV, ENG, NO och TK till Matfors skola](https://haszno.com/hu/allasok/kulso/584293) – Sundsvall · **69**
+- [Enhetschef Maskin och drift](https://haszno.com/hu/allasok/kulso/574442) – Sundsvall · **69**
+- [Fotvårdsspecialist till Lindgården/Alnö BBT](https://haszno.com/hu/allasok/kulso/542340) – Sundsvall · **67**
+- [Skolsköterska till Ljustadalens- och Gångvikens skola](https://haszno.com/hu/allasok/kulso/542211) – Sundsvall · **67**
+
+## Sunfab Hydraulics Aktiebolag (1)
+
+Haszno Score: **69**/100
+
+- [Underhållstekniker till Sunfab i Hudiksvall](https://haszno.com/hu/allasok/kulso/606936) – Hudiksvall · **69**
+
+## Sunne kommun (4)
+
+Haszno Score: **66**/100
+
+- [Semestervikarier till Funktionsstöd i Sunne kommun](https://haszno.com/hu/allasok/kulso/574395) – Sunne · **67**
+- [Semestervikarier till Äldreomsorgen i Sunne kommun](https://haszno.com/hu/allasok/kulso/574393) – Sunne · **67**
+- [Projektledare till Näringslivslyftet 2030](https://haszno.com/hu/allasok/kulso/542437) – Sunne · **65**
+- [Drifttekniker inom vatten och avlopp (VA)](https://haszno.com/hu/allasok/kulso/542416) – Sunne · **65**
+
+## Sunwind Gylling AB (1)
+
+Haszno Score: **72**/100
+
+- [Sommarjobb till lager i Vetlanda!](https://haszno.com/hu/allasok/kulso/577570) – Vetlanda · **72**
+
+## Suphat Thai Food Handelsbolag (1)
+
+Haszno Score: **54**/100
+
+- [Personal till thai restaurang](https://haszno.com/hu/allasok/kulso/541083) – Stockholm · **54**
 
 ## Surahammars kommun (1)
 
@@ -964,7 +1009,7 @@ Haszno Score: **80**/100
 - [Projektkoordinator inom AI](https://haszno.com/hu/allasok/kulso/586486) – Stockholm · **77**
 - [Brandskyddsrådgivare till Dafo Brand!](https://haszno.com/hu/allasok/kulso/577733) – Västerås · **77**
 
-## The We Select Company AB (28)
+## The We Select Company AB (30)
 
 Haszno Score: **81**/100
 
@@ -992,6 +1037,8 @@ Haszno Score: **81**/100
 - [Kliniskt ansvarig psykolog till Modigo Lund](https://haszno.com/hu/allasok/kulso/641945) – Lund · **82**
 - [Skadetekniker till Sandströms Center Västberga](https://haszno.com/hu/allasok/kulso/641944) – Stockholm · **82**
 - [Farmaceut till DOZ Apotek Åkersberga](https://haszno.com/hu/allasok/kulso/619811) – Österåker · **82**
+- [Ingenjör för entreprenadbesiktning K3/R3! Sundsvall eller Örnsköldsvik](https://haszno.com/hu/allasok/kulso/593856) – Sundsvall · **77**
+- [Besiktningsingenjör Tryck till Norrköping!](https://haszno.com/hu/allasok/kulso/590129) – Norrköping · **77**
 - [Besiktningstekniker- Varberg](https://haszno.com/hu/allasok/kulso/575471) – Varberg · **77**
 - [Apotekschef till DOZ Apotek i Norrtälje, Danskes Gränd](https://haszno.com/hu/allasok/kulso/542497) – Norrtälje · **75**
 - [Apotekschef till DOZ Apotek i Åkersberga, Pilstugetorget](https://haszno.com/hu/allasok/kulso/542468) – Österåker · **75**
@@ -999,9 +1046,9 @@ Haszno Score: **81**/100
 
 ## Thermia Aktiebolag (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Fullstack Developer till Thermia](https://haszno.com/hu/allasok/kulso/541100) – Arvika · **66**
+- [Fullstack Developer till Thermia](https://haszno.com/hu/allasok/kulso/541100) – Arvika · **64**
 
 ## Thermoprodukter B.S. Aktiebolag (1)
 
@@ -2839,9 +2886,9 @@ Haszno Score: **69**/100
 
 ## Viljan Individ och Familj AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Verksamhetschef sökes till Gotland](https://haszno.com/hu/allasok/kulso/541103) – Gotland · **72**
+- [Verksamhetschef sökes till Gotland](https://haszno.com/hu/allasok/kulso/541103) – Gotland · **70**
 
 ## Viltbilen &amp; Gläntan AB (5)
 
@@ -3063,7 +3110,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **79**/100
 
-- [Nanny till Lidingö sökes en gång per vecka](https://haszno.com/hu/allasok/kulso/674258) – Stockholm · **79** · 🆕
+- [Nanny till Lidingö sökes en gång per vecka](https://haszno.com/hu/allasok/kulso/674258) – Stockholm · **79**
 
 ## Vivida Assistans AB (2)
 
@@ -3220,12 +3267,13 @@ Haszno Score: **83**/100
 - [Alpheratz Project - Swedish (Sweden) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/602138) – Sweden · remote · **81**
 - [English to Swedish Multimedia Content Reviewer (Apps &amp; Games SME)](https://haszno.com/hu/allasok/kulso/591138) – Sweden · remote · **85**
 
-## WeMind AB (2)
+## WeMind AB (3)
 
 Haszno Score: **80**/100
 
 - [PTP-psykolog till WeMind Kista](https://haszno.com/hu/allasok/kulso/640459) – Stockholm · **80**
 - [Psykolog till WeMind psykiatri Haninge](https://haszno.com/hu/allasok/kulso/634516) – Haninge · **80**
+- [Psykolog till WeMind psykiatri Haninge](https://haszno.com/hu/allasok/kulso/606067) – Haninge · **80**
 
 ## WeQuel AB (1)
 
@@ -3233,7 +3281,7 @@ Haszno Score: **79**/100
 
 - [Production Technician Electronics &amp; Prototyping](https://haszno.com/hu/allasok/kulso/608636) – Stockholm · **79**
 
-## WeStaff Sweden AB (26)
+## WeStaff Sweden AB (27)
 
 Haszno Score: **81**/100
 
@@ -3261,6 +3309,7 @@ Haszno Score: **81**/100
 - [Teknisk montör inom optik och finmekanik](https://haszno.com/hu/allasok/kulso/636200) – Stockholm · **82**
 - [Erfaren mattläggare till spännande golvprojekt i Göteborg!](https://haszno.com/hu/allasok/kulso/636198) – Göteborg · **82**
 - [Produktionsmontör - FLIR!](https://haszno.com/hu/allasok/kulso/636190) – Stockholm · **82**
+- [Arbetsledande kock – kombinera matlagning med ledarskap!](https://haszno.com/hu/allasok/kulso/605951) – Stockholm · **82**
 - [Produktionslogistiker - Norra Stockholm!](https://haszno.com/hu/allasok/kulso/542411) – Stockholm · **75**
 - [Enhetschef La Girafe Arlanda](https://haszno.com/hu/allasok/kulso/542367) – Stockholm · **75**
 
@@ -3638,4 +3687,4 @@ Haszno Score: **66**/100
 
 Haszno Score: **85**/100
 
-- [Sales Account Executive, Public Sector](https://haszno.com/hu/allasok/kulso/679335) – Sweden · remote · **85** · 🆕
+- [Sales Account Executive, Public Sector](https://haszno.com/hu/allasok/kulso/679335) – Sweden · remote · **85**

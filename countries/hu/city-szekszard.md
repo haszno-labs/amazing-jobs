@@ -1,6 +1,6 @@
 # Szekszárd · Hungary – Magyarország
 
-18 open jobs · 17 companies · Haszno Score 78/100
+17 open jobs · 16 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,12 +39,6 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Támogató szolgálatvezető](https://haszno.com/hu/allasok/kulso/589065) – Szekszárd · **78**
-
-## Lidl (1)
-
-Haszno Score: **72**/100
-
-- [Üzletvezető - Szekszárd és 80 km-es körzete (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/471168) – Szekszárd · **72**
 
 ## Magyar Allamkincstar (1)
 

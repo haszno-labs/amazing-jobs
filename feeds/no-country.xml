@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T11:11:40.191Z</updated>
+  <updated>2026-12-26T12:11:31.032Z</updated>
+  <entry>
+    <title>Lead, AI Engineer – Bain &amp; Company</title>
+    <id>https://haszno.com/hu/allasok/kulso/695455</id>
+    <link href="https://haszno.com/hu/allasok/kulso/695455"/>
+    <published>2026-12-26T11:41:41.162Z</published>
+    <updated>2026-12-26T11:41:41.162Z</updated>
+    <summary>Atlanta, GA · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>Senior Agentic AI Engineer — Healthcare AI – Deloitte</title>
     <id>https://haszno.com/hu/allasok/kulso/694919</id>
@@ -243,8 +251,8 @@
     <id>https://haszno.com/hu/allasok/kulso/681799</id>
     <link href="https://haszno.com/hu/allasok/kulso/681799"/>
     <published>2026-12-25T21:45:06.103Z</published>
-    <updated>2026-12-25T21:45:06.103Z</updated>
-    <summary>Greater Västerås Metropolitan Area · Haszno Score 73/100</summary>
+    <updated>2026-12-26T12:11:31.032Z</updated>
+    <summary>Greater Västerås Metropolitan Area · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>AI Engineer – Higgsfield AI</title>
@@ -397,13 +405,5 @@
     <published>2026-12-25T21:31:27.000Z</published>
     <updated>2026-12-25T21:31:27.000Z</updated>
     <summary>Côte d'Ivoire · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Legal Analyst — AI &amp; Competition Law (Junior) – Concurrences</title>
-    <id>https://haszno.com/hu/allasok/kulso/684544</id>
-    <link href="https://haszno.com/hu/allasok/kulso/684544"/>
-    <published>2026-12-25T21:31:25.000Z</published>
-    <updated>2026-12-25T21:31:25.000Z</updated>
-    <summary>Argentina, Brazil, Chile, Colombia · Haszno Score 73/100</summary>
   </entry>
 </feed>

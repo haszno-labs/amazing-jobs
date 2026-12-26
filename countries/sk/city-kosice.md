@@ -1,8 +1,12 @@
 # Košice · Slovakia – Szlovákia
 
-513 open jobs · 245 companies · Haszno Score 73/100
+514 open jobs · 246 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Hitachi Energy – Košice · **80** · 🆕
 
 ## + AN CARGO s.r.o. (1)
 
@@ -717,6 +721,12 @@ Haszno Score: **74**/100
 Haszno Score: **70**/100
 
 - [Projektant pozemných stavieb &amp; BIM manažér (M/Ž)](https://haszno.com/hu/allasok/kulso/567098) – Košice · **70**
+
+## Hitachi Energy (1)
+
+Haszno Score: **80**/100
+
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **80** · 🆕
 
 ## Hitachi Energy Slovakia, s.r.o. (3)
 

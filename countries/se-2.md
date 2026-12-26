@@ -1,10 +1,19 @@
 # Sweden – Svédország
 
-11,054 open jobs · 2,477 companies · Haszno Score 74/100 · 🆕 91 new in 24 h
+11,076 open jobs · 2,477 companies · Haszno Score 74/100 · 🆕 87 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
+
+## Gotlandshem AB (4)
+
+Haszno Score: **80**/100
+
+- [Affärsutvecklare mark och expolatering](https://haszno.com/hu/allasok/kulso/608311) – Gotland · **80**
+- [Fastighetstekniker inre skötsel](https://haszno.com/hu/allasok/kulso/606505) – Gotland · **80**
+- [Fastighetstekniker Vitvaror](https://haszno.com/hu/allasok/kulso/606206) – Gotland · **80**
+- [Säsong yttre skötsel](https://haszno.com/hu/allasok/kulso/605920) – Gotland · **80**
 
 ## Gottebiten Strömstad AB (6)
 
@@ -417,7 +426,7 @@ Haszno Score: **69**/100
 
 - [Utbildningshandläggare med inriktning mot arbete med kursplaner](https://haszno.com/hu/allasok/kulso/610558) – Stockholm · **69**
 
-## H &amp; M Hennes &amp; Mauritz GBC AB (15)
+## H &amp; M Hennes &amp; Mauritz GBC AB (16)
 
 Haszno Score: **83**/100
 
@@ -435,6 +444,7 @@ Haszno Score: **83**/100
 - [Commercial Space Business Analyst - Sales Market Sweden](https://haszno.com/hu/allasok/kulso/593836) – Stockholm · **81**
 - [Sample Coordinator - H&amp;M Creative Studios](https://haszno.com/hu/allasok/kulso/593833) – Stockholm · **79**
 - [Project Manager, Campaign parental leave cover from February 1st](https://haszno.com/hu/allasok/kulso/593828) – Stockholm · **79**
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/593827) – Stockholm · **79**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/590240) – Stockholm · **81**
 
 ## H I JURISTBYRÅ AB (1)
@@ -2279,9 +2289,9 @@ Haszno Score: **70**/100
 - [Redovisningsekonom](https://haszno.com/hu/allasok/kulso/542554) – Stockholm · **67**
 - [Production Manager – Creative Optimization](https://haszno.com/hu/allasok/kulso/542051) – Stockholm · **69**
 
-## Jobcenter in Sweden AB (7)
+## Jobcenter in Sweden AB (8)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Produktionspersonal UW ELAST AB Traryd](https://haszno.com/hu/allasok/kulso/639054) – Markaryd · **82**
 - [Projektledare på ACU](https://haszno.com/hu/allasok/kulso/639052) – Ljungby · **82**
@@ -2290,6 +2300,7 @@ Haszno Score: **82**/100
 - [CNC-operatör / Produktionstekniker](https://haszno.com/hu/allasok/kulso/639045) – Ljungby · **82**
 - [Ställare till Plastindustri Formspress/Formspruta](https://haszno.com/hu/allasok/kulso/639044) – Ljungby · **82**
 - [Säljande Karriärkonsult till Jobbstep – Strängnäs](https://haszno.com/hu/allasok/kulso/610419) – Strängnäs · **82**
+- [Projektledare på ACU](https://haszno.com/hu/allasok/kulso/583695) – Ljungby · **77**
 
 ## Jobcom Sweden AB (1)
 
@@ -4495,7 +4506,7 @@ Haszno Score: **77**/100
 
 - [Personlig Assistent\: Hisingen](https://haszno.com/hu/allasok/kulso/607250) – Göteborg · **77**
 
-## Ludvika kommun (5)
+## Ludvika kommun (6)
 
 Haszno Score: **70**/100
 
@@ -4504,6 +4515,7 @@ Haszno Score: **70**/100
 - [Miljö- och hälsoskyddsinspektör](https://haszno.com/hu/allasok/kulso/583871) – Ludvika · **69**
 - [Modersmålslärare Ukrainska](https://haszno.com/hu/allasok/kulso/577808) – Ludvika · **69**
 - [Modersmålslärare Kurdiska](https://haszno.com/hu/allasok/kulso/577787) – Ludvika · **69**
+- [Gatuingenjör med fokus på planering, beläggningsunderhåll och gatudrift](https://haszno.com/hu/allasok/kulso/542073) – Ludvika · **67**
 
 ## Luftfartsverket (3)
 
@@ -4566,7 +4578,7 @@ Haszno Score: **67**/100
 - [Luleå stift söker stiftsdiakon](https://haszno.com/hu/allasok/kulso/584229) – Luleå · **67**
 - [Servicekoordinator till Luleå stift](https://haszno.com/hu/allasok/kulso/578200) – Luleå · **67**
 
-## Luleå Tekniska Universitet (28)
+## Luleå Tekniska Universitet (30)
 
 Haszno Score: **71**/100
 
@@ -4598,6 +4610,8 @@ Haszno Score: **71**/100
 - [PhD Student in Robotics and Artificial Intelligence](https://haszno.com/hu/allasok/kulso/575612) – Luleå · **69**
 - [Postdoktor i biokemisk processteknik](https://haszno.com/hu/allasok/kulso/542658) – Luleå · **67**
 - [Postdoc position in Biochemical Process Engineering](https://haszno.com/hu/allasok/kulso/542645) – Luleå · **67**
+- [Doktorand i robotik och artificiell intelligens](https://haszno.com/hu/allasok/kulso/541642) – Luleå · **67**
+- [PhD Student in Robotics and Artificial Intelligence](https://haszno.com/hu/allasok/kulso/541624) – Luleå · **67**
 
 ## Lulebo AB (2)
 
@@ -5410,11 +5424,12 @@ Haszno Score: **69**/100
 
 - [Mo Gård LSS i Enköping söker re-/habiliteringsassistent för nattjänst](https://haszno.com/hu/allasok/kulso/636317) – Enköping · **69**
 
-## Mobilio AB (1)
+## Mobilio AB (2)
 
 Haszno Score: **80**/100
 
 - [Säljare för 3 Starta din karriär inom försäljning på Turning Torso](https://haszno.com/hu/allasok/kulso/640525) – Malmö · **80**
+- [Säljare för 3 Starta din karriär inom försäljning på Turning Torso](https://haszno.com/hu/allasok/kulso/608038) – Malmö · **80**
 
 ## Moderata Samlingspartiet i Gävleborgs län (1)
 
@@ -6886,18 +6901,3 @@ Haszno Score: **75**/100
 - [OP Assistans söker personliga assistenter i Sandviken](https://haszno.com/hu/allasok/kulso/580473) – Sandviken · **75**
 - [Vill du göra skillnad på riktigt? Bli personlig assistent hos oss!](https://haszno.com/hu/allasok/kulso/580455) – Gävle · **75**
 - [Personlig assistent till ung kvinna strax norr om Gävle](https://haszno.com/hu/allasok/kulso/580077) – Gävle · **75**
-
-## Oddwork Sweden AB (4)
-
-Haszno Score: **80**/100
-
-- [Kundansvarig till Ordine // Göteborg](https://haszno.com/hu/allasok/kulso/619894) – Göteborg · **80**
-- [Biträdande förvaltare till Tapajos // Göteborg](https://haszno.com/hu/allasok/kulso/608414) – Göteborg · **80**
-- [Projektingenjör till Boskalis // Göteborg](https://haszno.com/hu/allasok/kulso/607540) – Göteborg · **80**
-- [Projektingenjör till Boskalis // Luleå](https://haszno.com/hu/allasok/kulso/607441) – Luleå · **80**
-
-## Odigo Consulting AB (1)
-
-Haszno Score: **72**/100
-
-- [Projektledare inom VA](https://haszno.com/hu/allasok/kulso/586515) – Halmstad · **72**

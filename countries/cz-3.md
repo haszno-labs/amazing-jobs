@@ -1,10 +1,17 @@
 # Czechia – Csehország
 
-7,621 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
+7,624 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## RAPO BRNO, s.r.o. (2)
+
+Haszno Score: **72**/100
+
+- [Řidič/ka nákladních automobilů sk. "C"](https://haszno.com/hu/allasok/kulso/564700) – Tišnov · **71**
+- [Skladník / skladnice](https://haszno.com/hu/allasok/kulso/560370) – Tišnov · **73**
 
 ## Raurica-Dent zubní keramika, s.r.o. (1)
 
@@ -2458,9 +2465,9 @@ Haszno Score: **74**/100
 - [PŘIJÍMACÍ TECHNIK (m/ž) pro autoservis](https://haszno.com/hu/allasok/kulso/562085) – Nové Město nad Metují · **73**
 - [AUTOMECHANIK (m/ž)](https://haszno.com/hu/allasok/kulso/562084) – Nové Město nad Metují · **75**
 
-## SOROSO s.r.o. (8)
+## SOROSO s.r.o. (10)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Odpolední úklid kanceláří Brno](https://haszno.com/hu/allasok/kulso/615123) – Brno · **78**
 - [Úklid kanceláří pojišťovny – Brno Nové sady](https://haszno.com/hu/allasok/kulso/615115) – Brno · **78**
@@ -2470,6 +2477,8 @@ Haszno Score: **77**/100
 - [Ranní úklid kanceláří Brno Řečkovice](https://haszno.com/hu/allasok/kulso/615103) – Brno · **78**
 - [Úklid kanceláří](https://haszno.com/hu/allasok/kulso/561364) – Brno · **73**
 - [Ranní úklid kanceláří](https://haszno.com/hu/allasok/kulso/561360) – Brno · **73**
+- [Odpolední úklid kanceláří Brno](https://haszno.com/hu/allasok/kulso/561355) – Brno · **73**
+- [Úklid kanceláří ÚMČ Maloměřice](https://haszno.com/hu/allasok/kulso/561350) – Brno · **73**
 
 ## Soukromý dětský domov, s.r.o. (1)
 
@@ -6744,9 +6753,9 @@ Haszno Score: **73**/100
 
 ## Výdejní-Automaty.com (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [B2B Sales Representative (HW + SaaS)](https://haszno.com/hu/allasok/kulso/544632) – Praha · **64**
+- [B2B Sales Representative (HW + SaaS)](https://haszno.com/hu/allasok/kulso/544632) – Praha · **60**
 
 ## VYKOV CZ s.r.o. (1)
 
@@ -8054,11 +8063,12 @@ Haszno Score: **44**/100
 
 - [POMOCNÝ KUCHAŘ / KUCHAŘKA](https://haszno.com/hu/allasok/kulso/561405) – Hradec Králové · **44**
 
-## Základní škola, Hradec Králové, tř. SNP 694 (1)
+## Základní škola, Hradec Králové, tř. SNP 694 (2)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
 - [POMOCNÝ KUCHAŘ (m/ž)](https://haszno.com/hu/allasok/kulso/615041) – Hradec Králové · **65**
+- [POMOCNÝ KUCHAŘ (m/ž)](https://haszno.com/hu/allasok/kulso/558452) – Hradec Králové · **58**
 
 ## Základní škola, mateřská škola a dětské jesle Moudrá sova s.r.o. (2)
 

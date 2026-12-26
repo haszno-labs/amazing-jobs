@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-522 open jobs · 402 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+523 open jobs · 403 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -356,6 +356,12 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Administratívny pracovník pre objednávky](https://haszno.com/hu/allasok/kulso/566351) – Belanského 2725, Kysucké Nové Mesto · **77**
+
+## Covestro (1)
+
+Haszno Score: **76**/100
+
+- [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **76**
 
 ## Covestro (Slovakia) Services s. r. o. (1)
 

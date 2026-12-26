@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,621 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
+7,624 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2028,11 +2028,12 @@ Haszno Score: **66**/100
 - [STRÁŽNÝ/STRÁŽNÁ](https://haszno.com/hu/allasok/kulso/563948) – Liberec · **67**
 - [Pracovnice úklidu/ pracovník úklidu](https://haszno.com/hu/allasok/kulso/560977) – Železný Brod · **68**
 
-## KC GASTRO s.r.o. (2)
+## KC GASTRO s.r.o. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Pomocný kuchař](https://haszno.com/hu/allasok/kulso/635982) – Příbram · **73**
+- [Pomocný kuchař](https://haszno.com/hu/allasok/kulso/564870) – Příbram · **64**
 - [Pomocní kuchaři](https://haszno.com/hu/allasok/kulso/562305) – Opava · **65**
 
 ## KD TEC s.r.o. (1)
@@ -10374,10 +10375,3 @@ Haszno Score: **74**/100
 
 - [Warehouse operator (m/ž)](https://haszno.com/hu/allasok/kulso/562228) – Rajhrad · **71**
 - [montážní dělník - operátor výroby (m/ž)](https://haszno.com/hu/allasok/kulso/558817) – Velemyšleves · **76**
-
-## RAPO BRNO, s.r.o. (2)
-
-Haszno Score: **72**/100
-
-- [Řidič/ka nákladních automobilů sk. "C"](https://haszno.com/hu/allasok/kulso/564700) – Tišnov · **71**
-- [Skladník / skladnice](https://haszno.com/hu/allasok/kulso/560370) – Tišnov · **73**

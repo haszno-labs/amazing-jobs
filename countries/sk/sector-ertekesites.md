@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-464 open jobs · 242 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+465 open jobs · 242 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -128,9 +128,9 @@ Haszno Score: **80**/100
 
 ## Atlas Copco Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Inside Sales](https://haszno.com/hu/allasok/kulso/658717) – Bratislava · remote · **73**
+- [Inside Sales](https://haszno.com/hu/allasok/kulso/658717) – Bratislava · remote · **76**
 
 ## Atlas Copco s. r. o. (1)
 
@@ -455,10 +455,11 @@ Haszno Score: **81**/100
 
 - [Key Account Manager/ka FMCG](https://haszno.com/hu/allasok/kulso/608719) – Bratislava · **81**
 
-## ESET, spol. s r.o. (1)
+## ESET, spol. s r.o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **70**/100
 
+- [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/694932) – Bratislava · **76**
 - [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/651135) – Bratislava · **64**
 
 ## EU Poultry s.r.o. (1)

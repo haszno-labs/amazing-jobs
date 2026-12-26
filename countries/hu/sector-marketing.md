@@ -1,12 +1,8 @@
 # Marketing · Hungary – Magyarország
 
-175 open jobs · 114 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+175 open jobs · 114 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Fundamenta Lakaskassza Zrt. – Budapest · **78** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -246,7 +242,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **78**/100
 
-- [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Budapest · **78** · 🆕
+- [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Budapest · **78**
 
 ## Furge Diak Iskolaszövetkezet (1)
 
@@ -386,9 +382,9 @@ Haszno Score: **78**/100
 
 ## Longevity Property Group Limited (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Marketinges](https://haszno.com/hu/allasok/kulso/524196) – Budapest · **73**
+- [Marketinges](https://haszno.com/hu/allasok/kulso/524196) – Budapest · **71**
 
 ## Lpp Hungary Kft. (1)
 

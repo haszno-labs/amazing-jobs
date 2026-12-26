@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-309 open jobs · 203 companies · Haszno Score 76/100 · 🆕 18 new in 24 h
+308 open jobs · 202 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Gyártáselőkészítő, kalkulátor](https://haszno.com/hu/allasok/kulso/687642) – Reactor Kereskedelmi és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Gépi forgácsoló(esztergályos területre)](https://haszno.com/hu/allasok/kulso/687683) – Boss Hungaria Kft. – Sarospatak · **83** · 🆕
@@ -19,11 +19,6 @@
 - [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Supratec Membrane Kft. – Székesfehérvár · **78** · 🆕
 - [CAFM rendszer operátor](https://haszno.com/hu/allasok/kulso/687532) – Budapesti Corvinus – Egyetem · **70** · 🆕
 - [Beszállítói minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/678522) – Adecco Kft. – Hungary · **77** · 🆕
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/687654) – Emika Holding Zrt. – Kalocsa · **78** · 🆕
-- [Bútortervező (gyártáselőkészítő)](https://haszno.com/hu/allasok/kulso/687537) – Trend Butor Studio Kft. – Törökbálint · **78** · 🆕
-- [Vállalkozási műszaki előkészítő](https://haszno.com/hu/allasok/kulso/687538) – Melon Hr Technology Kft. – Budaörs · **88** · 🆕
-- [Gyártósori operátor](https://haszno.com/hu/allasok/kulso/687655) – Smp Hungary – Kecskemét · **70** · 🆕
-- [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Trenkwalder – Hungary · **69** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -410,7 +405,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/687654) – Kalocsa · **78** · 🆕
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/687654) – Kalocsa · **78**
 
 ## Emk Eszak Magyarországi Kornyezetvedelmi Kft. (1)
 
@@ -797,12 +792,6 @@ Haszno Score: **80**/100
 
 - [Folyamatmérnök - Budapest](https://haszno.com/hu/allasok/kulso/307948) – Budapest · **80**
 
-## Mecsek Füszért Zrt. (1)
-
-Haszno Score: **70**/100
-
-- [Pécsi élelmiszer boltunkba 7 órás műszakvezetőt felveszünk.](https://haszno.com/hu/allasok/kulso/443585) – Hungary · **70**
-
 ## Medi Radiopharma Kft. (2)
 
 Haszno Score: **85**/100
@@ -820,7 +809,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **84**/100
 
-- [Vállalkozási műszaki előkészítő](https://haszno.com/hu/allasok/kulso/687538) – Budaörs · **88** · 🆕
+- [Vállalkozási műszaki előkészítő](https://haszno.com/hu/allasok/kulso/687538) – Budaörs · **88**
 - [Minőségbiztosítási igazgató (QA Director)](https://haszno.com/hu/allasok/kulso/619639) – Budaörs · **88**
 - [Termelési operátor](https://haszno.com/hu/allasok/kulso/507775) – Kisber · **86**
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/129152) – Uri · **74**
@@ -1131,7 +1120,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Gyártósori operátor](https://haszno.com/hu/allasok/kulso/687655) – Kecskemét · **70** · 🆕
+- [Gyártósori operátor](https://haszno.com/hu/allasok/kulso/687655) – Kecskemét · **70**
 
 ## Sopron Holding Vagyonkezelo Zrt. (1)
 
@@ -1211,13 +1200,13 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Bútortervező (gyártáselőkészítő)](https://haszno.com/hu/allasok/kulso/687537) – Törökbálint · **78** · 🆕
+- [Bútortervező (gyártáselőkészítő)](https://haszno.com/hu/allasok/kulso/687537) – Törökbálint · **78**
 
 ## Trenkwalder (20)
 
 Haszno Score: **73**/100
 
-- [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Hungary · **69** · 🆕
+- [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Hungary · **69**
 - [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Debrecen · **77**
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/660447) – Hungary · **69**
 - [Senior Folyamatmérnök](https://haszno.com/hu/allasok/kulso/641841) – Balassagyarmat · **77**

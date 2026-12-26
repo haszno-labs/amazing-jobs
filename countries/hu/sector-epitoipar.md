@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-297 open jobs · 206 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+297 open jobs · 206 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Howmet Aerospace – Székesfehérvár · **71** · 🆕
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687525) – Varosi Ingatlaniroda Kft. – Budapest · **78** · 🆕
@@ -16,7 +16,6 @@
 - [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – MOL Group – Budapest · **82** · 🆕
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/678589) – Reif Kft. – Hungary · **70** · 🆕
 - [Épületkarbantartási koordinátor (Azonnali kezdéssel)](https://haszno.com/hu/allasok/kulso/687531) – Prohuman Zrt. – Kornye · **88** · 🆕
-- [Villamos építésvezető](https://haszno.com/hu/allasok/kulso/687534) – Centervill Kft. – Hungary · **70** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -27,9 +26,9 @@ Haszno Score: **78**/100
 
 ## AFRY (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Senior statikus tervező](https://haszno.com/hu/allasok/kulso/645978) – Budapest · **75**
+- [Senior statikus tervező](https://haszno.com/hu/allasok/kulso/645978) – Budapest · **78**
 
 ## Agc Glass Hungary Kft. (1)
 
@@ -221,7 +220,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Villamos építésvezető](https://haszno.com/hu/allasok/kulso/687534) – Hungary · **70** · 🆕
+- [Villamos építésvezető](https://haszno.com/hu/allasok/kulso/687534) – Hungary · **70**
 
 ## Ceva Santé Animale (1)
 

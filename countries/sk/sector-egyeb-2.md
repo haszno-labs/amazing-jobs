@@ -1,22 +1,10 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,500 open jobs · 2,084 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+4,500 open jobs · 2,084 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
-
-## Mesto Trenčianske Teplice (1)
-
-Haszno Score: **58**/100
-
-- [Hlavný/á kuchár/ka v školskej jedálni pri materskej škole - zastupovanie počas materskej dovolenky](https://haszno.com/hu/allasok/kulso/592666) – Trenčianske Teplice · **58**
-
-## MESTO ZVOLEN (1)
-
-Haszno Score: **69**/100
-
-- [Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/592233) – Zvolen · **69**
 
 ## Mestská časť Bratislava - Karlova Ves (1)
 

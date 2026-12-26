@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,639 open jobs · 1,104 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
+4,648 open jobs · 1,104 companies · Haszno Score 77/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
 
 - [JR and SR AI Developer](https://haszno.com/hu/allasok/kulso/694920) – Protective Life – Greater Birmingham, Alabama Area · **76** · 🆕
 - [Lead GTM Engineer](https://haszno.com/hu/allasok/kulso/689722) – SalesCaptain – United Kingdom · **78** · 🆕
@@ -46,9 +46,6 @@
 - [Developer (Python)](https://haszno.com/hu/allasok/kulso/676292) – Morgan Stanley – London, England, UK · **80** · 🆕
 - [Senior Field Engineer - UK](https://haszno.com/hu/allasok/kulso/679333) – Teleport – United Kingdom · remote · **82** · 🆕
 - [Technical Account Manager](https://haszno.com/hu/allasok/kulso/675576) – watchTowr – United Kingdom · **75** · 🆕
-- [Delivery Manager (Healthcare)](https://haszno.com/hu/allasok/kulso/675617) – Kainos – United Kingdom · **77** · 🆕
-- [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – TJX – United Kingdom · **77** · 🆕
-- … 2 more, marked 🆕 in the company list (all parts)
 
 ## 1st Central (1)
 
@@ -496,9 +493,9 @@ Haszno Score: **83**/100
 
 - [Clinical Operations Process Manager](https://haszno.com/hu/allasok/kulso/508443) – United Kingdom · remote · **83**
 
-## All Care (GB) Ltd. (18)
+## All Care (GB) Ltd. (21)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Care Assistant - Live in](https://haszno.com/hu/allasok/kulso/608657) – Basingstoke · **86**
 - [Care Assistant - Waking Nights Live in](https://haszno.com/hu/allasok/kulso/608656) – Hove Edge · **88**
@@ -512,7 +509,10 @@ Haszno Score: **87**/100
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/554256) – Didcot · **86**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/554255) – Bognor Regis · **86**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/554254) – Hove Edge · **86**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/549111) – Farnborough · **81**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/549110) – Eastleigh · **86**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/549109) – Fleet · **81**
+- [Care Assistant](https://haszno.com/hu/allasok/kulso/549108) – Aldershot · **81**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/544282) – Haywards Heath · **86**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/544281) – Hedge End · **86**
 - [Care Assistant - Waking Nights](https://haszno.com/hu/allasok/kulso/541703) – Basingstoke · **88**
@@ -660,7 +660,7 @@ Haszno Score: **70**/100
 - [Assurance Lead](https://haszno.com/hu/allasok/kulso/455590) – United Kingdom · remote · **73**
 - [Customer Support Operations](https://haszno.com/hu/allasok/kulso/455589) – United Kingdom · remote · **71**
 
-## Appcastenterprise (50)
+## Appcastenterprise (51)
 
 Haszno Score: **76**/100
 
@@ -703,6 +703,7 @@ Haszno Score: **76**/100
 - [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/607772) – Tadworth · **76**
 - [Site Supervisor](https://haszno.com/hu/allasok/kulso/607771) – Derby · **76**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/607769) – London · **74**
+- [Specialist Recovery Worker](https://haszno.com/hu/allasok/kulso/607768) – London · **74**
 - [Family Safeguarding Recovery Worker](https://haszno.com/hu/allasok/kulso/607767) – Didcot · **78**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/607766) – Southend-on-Sea · **78**
 - [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/607765) – London · **76**
@@ -1571,7 +1572,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Revenues Officer](https://haszno.com/hu/allasok/kulso/675645) – United Kingdom · **70** · 🆕
+- [Revenues Officer](https://haszno.com/hu/allasok/kulso/675645) – United Kingdom · **70**
 
 ## Capital City College Group (4)
 
@@ -1845,13 +1846,14 @@ Haszno Score: **73**/100
 
 - [Business Manager](https://haszno.com/hu/allasok/kulso/602835) – United Kingdom · **73**
 
-## City Plumbing (4)
+## City Plumbing (5)
 
 Haszno Score: **77**/100
 
 - [3.5t Driver](https://haszno.com/hu/allasok/kulso/612797) – Aylesford · **78**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/607751) – Dover · **78**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/565847) – Reading · **76**
+- [Warehouse Assistant](https://haszno.com/hu/allasok/kulso/565208) – Reading · **76**
 - [Warehouse Assistant](https://haszno.com/hu/allasok/kulso/560262) – Reading · **76**
 
 ## Claires Court (1)
@@ -2151,7 +2153,7 @@ Haszno Score: **75**/100
 
 ## Costa Coffee (23)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Store Manager - College Green Bristol](https://haszno.com/hu/allasok/kulso/651123) – Bristol · **78**
 - [Barista Maestro Lincoln Valentine](https://haszno.com/hu/allasok/kulso/621649) – Lincoln · **80**
@@ -2169,8 +2171,8 @@ Haszno Score: **78**/100
 - [Barista](https://haszno.com/hu/allasok/kulso/544493) – Gloucester · **76**
 - [Barista](https://haszno.com/hu/allasok/kulso/544475) – Gwent · **76**
 - [Barista Maestro](https://haszno.com/hu/allasok/kulso/544293) – Dundee · **78**
-- [Part Time Barista 15 hour contract weekends](https://haszno.com/hu/allasok/kulso/544061) – Aberdeen · **78**
-- [Barista Maestro - full time Monday - Sunday / 2 days off](https://haszno.com/hu/allasok/kulso/544060) – Harlow · **80**
+- [Part Time Barista 15 hour contract weekends](https://haszno.com/hu/allasok/kulso/544061) – Aberdeen · **76**
+- [Barista Maestro - full time Monday - Sunday / 2 days off](https://haszno.com/hu/allasok/kulso/544060) – Harlow · **78**
 - [Barista](https://haszno.com/hu/allasok/kulso/543850) – Epping · **78**
 - [Barista - 8 hour](https://haszno.com/hu/allasok/kulso/543394) – Carlisle · **78**
 - [Barista Maestro](https://haszno.com/hu/allasok/kulso/543393) – Sheffield · **80**
@@ -2301,7 +2303,7 @@ Haszno Score: **68**/100
 
 - [Director, Partner Sales](https://haszno.com/hu/allasok/kulso/534002) – United Kingdom · **68**
 
-## Cygnet (9)
+## Cygnet (10)
 
 Haszno Score: **74**/100
 
@@ -2314,6 +2316,7 @@ Haszno Score: **74**/100
 - [HR Administrator](https://haszno.com/hu/allasok/kulso/565974) – Bristol · **72**
 - [Cook](https://haszno.com/hu/allasok/kulso/557681) – Southampton · **72**
 - [Senior Support Worker (Nights)](https://haszno.com/hu/allasok/kulso/557568) – Hungerford · **69**
+- [Team Leader (Care &amp; Support)](https://haszno.com/hu/allasok/kulso/557559) – Hungerford · **67**
 
 ## Cygnet Healthcare (1)
 
@@ -3609,10 +3612,10 @@ Haszno Score: **73**/100
 
 ## Handle Recruitment (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Payroll Specialist - TV](https://haszno.com/hu/allasok/kulso/554708) – London · **76**
-- [Head of Finance](https://haszno.com/hu/allasok/kulso/544058) – London · **74**
+- [Head of Finance](https://haszno.com/hu/allasok/kulso/544058) – London · **72**
 
 ## Haribo UK (1)
 
@@ -4408,7 +4411,7 @@ Haszno Score: **75**/100
 
 ## Ipsos (36)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Market Research Interviewer - Car Required - Full Time](https://haszno.com/hu/allasok/kulso/651129) – Northern Ireland · **74**
 - [Market Research Interviewer - Car Required - Full Time](https://haszno.com/hu/allasok/kulso/651128) – Blackburn · **74**
@@ -4416,36 +4419,36 @@ Haszno Score: **76**/100
 - [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/617060) – Aberdeenshire · **76**
 - [Market Research Field Interviewer Paid per Shift Car Required](https://haszno.com/hu/allasok/kulso/617059) – Doncaster · **76**
 - [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/617058) – Aberdeenshire · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544055) – Birmingham · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544054) – Manchester · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544053) – Cromarty · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544052) – Hemel Hempstead · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544051) – Wrexham · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544050) – Liverpool · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544049) – Northern Ireland · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544048) – Ipswich · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544047) – Stoke-on-Trent · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544046) – Warrington · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544045) – Omagh · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543869) – St. Albans · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543868) – Launceston · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543867) – Strabane · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543866) – Fareham · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543865) – Swansea · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543864) – Newport · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543863) – Cardiff · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543862) – Blackburn · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543861) – Truro · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543860) – Staines-upon-Thames · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543859) – Derry · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543858) – Luton · **71**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543857) – Orkney · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543856) – Torquay · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543855) – Belfast · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543854) – Doncaster · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543853) – Letchworth Garden City · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543852) – Margate · **76**
-- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543851) – Wisbech · **76**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544055) – Birmingham · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544054) – Manchester · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544053) – Cromarty · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544052) – Hemel Hempstead · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544051) – Wrexham · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544050) – Liverpool · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544049) – Northern Ireland · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544048) – Ipswich · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544047) – Stoke-on-Trent · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544046) – Warrington · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/544045) – Omagh · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543869) – St. Albans · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543868) – Launceston · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543867) – Strabane · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543866) – Fareham · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543865) – Swansea · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543864) – Newport · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543863) – Cardiff · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543862) – Blackburn · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543861) – Truro · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543860) – Staines-upon-Thames · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543859) – Derry · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543858) – Luton · **69**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543857) – Orkney · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543856) – Torquay · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543855) – Belfast · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543854) – Doncaster · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543853) – Letchworth Garden City · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543852) – Margate · **74**
+- [Market Research Field Interviewer Car Required Part-time](https://haszno.com/hu/allasok/kulso/543851) – Wisbech · **74**
 
 ## IQVIA Holdings Inc. (2)
 
@@ -4609,7 +4612,7 @@ Haszno Score: **84**/100
 Haszno Score: **77**/100
 
 - [Delivery Manager (Defence Sector)](https://haszno.com/hu/allasok/kulso/684507) – United Kingdom · **77** · 🆕
-- [Delivery Manager (Healthcare)](https://haszno.com/hu/allasok/kulso/675617) – United Kingdom · **77** · 🆕
+- [Delivery Manager (Healthcare)](https://haszno.com/hu/allasok/kulso/675617) – United Kingdom · **77**
 - [Senior Marketing Executive - FTC 12 months](https://haszno.com/hu/allasok/kulso/671021) – United Kingdom · **77**
 
 ## Kate+Co (3)

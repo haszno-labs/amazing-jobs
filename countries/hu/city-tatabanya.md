@@ -1,12 +1,8 @@
 # Tatabánya · Hungary – Magyarország
 
-22 open jobs · 21 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+22 open jobs · 21 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabanyai Szakkepzesi Centrum – Tatabánya · **78** · 🆕
 
 ## Bardi Auto Zrt. (1)
 
@@ -120,7 +116,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabánya · **78** · 🆕
+- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabánya · **78**
 
 ## Teya Hungary Zrt. (1)
 

@@ -1,10 +1,10 @@
 # Belgium
 
-248 open jobs · 41 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+248 open jobs · 41 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Sopra Steria – Belgium · **77** · 🆕
 - [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Ping Identity – Belgium · remote · **82** · 🆕
@@ -15,7 +15,6 @@
 - [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Regnology – Belgium · **75** · 🆕
 - [Senior Clinical Research Associate - Belgium - FSP](https://haszno.com/hu/allasok/kulso/680110) – Parexel – Belgium · **80** · 🆕
 - [Technical Account Manager - C-UAS](https://haszno.com/hu/allasok/kulso/683796) – Axon – Belgium · remote · **80** · 🆕
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Belgium)](https://haszno.com/hu/allasok/kulso/675619) – Flosum – Belgium · **77** · 🆕
 
 ## AB InBev (12)
 
@@ -159,7 +158,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Belgium)](https://haszno.com/hu/allasok/kulso/675619) – Belgium · **77** · 🆕
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Belgium)](https://haszno.com/hu/allasok/kulso/675619) – Belgium · **77**
 
 ## Fusion Consulting (1)
 

@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-428 open jobs · 254 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
+428 open jobs · 254 companies · Haszno Score 73/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
 
 - [Remote Insurance Account Representative](https://haszno.com/hu/allasok/kulso/689663) – AO Central – Canada · **75** · 🆕
 - [Remote Insurance Benefits Liaison](https://haszno.com/hu/allasok/kulso/689664) – AO Central – Canada · **75** · 🆕
@@ -44,7 +44,6 @@
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/676914) – EvenUp – Toronto, Ontario, Canada · **75** · 🆕
 - [Health Provider Relations Representative – Contact Centre](https://haszno.com/hu/allasok/kulso/675599) – Medavie Blue Cross – Canada · **70** · 🆕
 - [Communications &amp; Engagement Lead](https://haszno.com/hu/allasok/kulso/675604) – CBI Home Health – Canada · **70** · 🆕
-- [Digital Literacy Instructor](https://haszno.com/hu/allasok/kulso/675648) – Geseron Employment Consulting Ltd. – Canada · **78** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -328,9 +327,9 @@ Haszno Score: **68**/100
 
 ## Chainguard (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Enterprise Business Development Representative - Canada](https://haszno.com/hu/allasok/kulso/525153) – Canada · remote · **75**
+- [Enterprise Business Development Representative - Canada](https://haszno.com/hu/allasok/kulso/525153) – Canada · remote · **73**
 
 ## Charter (2)
 
@@ -647,7 +646,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Digital Literacy Instructor](https://haszno.com/hu/allasok/kulso/675648) – Canada · **78** · 🆕
+- [Digital Literacy Instructor](https://haszno.com/hu/allasok/kulso/675648) – Canada · **78**
 
 ## Giffen Consulting (1)
 

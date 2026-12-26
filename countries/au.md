@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-87 open jobs · 65 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+87 open jobs · 65 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – BJAK – Australia · remote · **76** · 🆕
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – BJAK – Australia · remote · **76** · 🆕
@@ -14,8 +14,6 @@
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – BJAK – Australia · remote · **76** · 🆕
 - [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Parexel – Australia · **80** · 🆕
 - [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Harris – Australia · **77** · 🆕
-- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – FICO – Australia · **75** · 🆕
-- [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Zscaler – Australia · remote · **85** · 🆕
 
 ## Actian (1)
 
@@ -174,7 +172,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – Australia · **75** · 🆕
+- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – Australia · **75**
 
 ## Forwood Safety (1)
 
@@ -426,5 +424,5 @@ Haszno Score: **76**/100
 
 Haszno Score: **82**/100
 
-- [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Australia · remote · **85** · 🆕
+- [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Australia · remote · **85**
 - [Account Executive](https://haszno.com/hu/allasok/kulso/520851) – Australia · remote · **78**

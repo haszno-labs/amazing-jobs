@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-628 open jobs · 101 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+628 open jobs · 101 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [UX/UI Designer](https://haszno.com/hu/allasok/kulso/689789) – Sopra Steria – Poland · **77** · 🆕
 - [BizTalk Developer](https://haszno.com/hu/allasok/kulso/689812) – Sopra Steria – Poland · **77** · 🆕
@@ -19,7 +19,6 @@
 - [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Sphera – Poland · **77** · 🆕
 - [Global Talent Acquisition Lead](https://haszno.com/hu/allasok/kulso/680127) – AutoStore – Poland · **70** · 🆕
 - [Manager, DevOps](https://haszno.com/hu/allasok/kulso/680128) – Sphera – Poland · **77** · 🆕
-- [Design Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/675612) – Booksy – Poland · **73** · 🆕
 
 ## Affirm (1)
 
@@ -165,7 +164,7 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [Pricing &amp; Monetisation Strategy Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/675701) – Poland · **73**
-- [Design Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/675612) – Poland · **73** · 🆕
+- [Design Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/675612) – Poland · **73**
 
 ## Boosta (1)
 

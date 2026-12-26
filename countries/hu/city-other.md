@@ -211,7 +211,7 @@
 
 ## Budakalasz (1)
 
-- [Beruházási ügyintéző](https://haszno.com/hu/allasok/kulso/687536) – Budakalaszi Polgarmesteri Hivatal – Budakalasz · **78** · 🆕
+- [Beruházási ügyintéző](https://haszno.com/hu/allasok/kulso/687536) – Budakalaszi Polgarmesteri Hivatal – Budakalasz · **78**
 
 ## Budakeszi (2)
 
@@ -472,7 +472,7 @@
 
 ## Dorog (6)
 
-- [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Richter Gedeon Nyrt. – Dorog · **88** · 🆕
+- [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Richter Gedeon Nyrt. – Dorog · **88**
 - [Elektrikus](https://haszno.com/hu/allasok/kulso/686435) – Veolia – Dorog · **82**
 - [Minőségellenőrző szakértő](https://haszno.com/hu/allasok/kulso/507757) – Richter Gedeon Nyrt. – Dorog · **86**
 - [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/583606) – Veolia – Dorog · **85**
@@ -709,7 +709,7 @@
 
 ## Gödöllő (10)
 
-- [Univerzális tanácsadó - Gödöllő](https://haszno.com/hu/allasok/kulso/678549) – Mbh Bank Nyrt. – Gödöllő · **88** · 🆕
+- [Univerzális tanácsadó - Gödöllő](https://haszno.com/hu/allasok/kulso/678549) – Mbh Bank Nyrt. – Gödöllő · **88**
 - [Tűzőlakatos](https://haszno.com/hu/allasok/kulso/601384) – Prohuman Zrt. – Gödöllő · **79**
 - [Jelzálog specialista - Gödöllő](https://haszno.com/hu/allasok/kulso/589152) – Mbh Bank Nyrt. – Gödöllő · **83**
 - [Planning Supervisor](https://haszno.com/hu/allasok/kulso/644127) – GSK – Gödöllő · **82**
@@ -834,7 +834,7 @@
 ## Hódmezővásárhely (3)
 
 - [Process Manager Supply Chain Management](https://haszno.com/hu/allasok/kulso/687701) – Villeroy Boch Magyarország Kft. – Hódmezővásárhely · **81**
-- [Expert Customer &amp; SCM Excellence](https://haszno.com/hu/allasok/kulso/532478) – Villeroy Boch Magyarország Kft. – Hódmezővásárhely · **76**
+- [Expert Customer &amp; SCM Excellence](https://haszno.com/hu/allasok/kulso/532478) – Villeroy Boch Magyarország Kft. – Hódmezővásárhely · **74**
 - [univerzális tanácsadó - Hódmezővásárhely](https://haszno.com/hu/allasok/kulso/450624) – K H Bank Zrt. – Hódmezővásárhely · **78**
 
 ## Hungary - Budapest (12)
@@ -907,7 +907,7 @@
 - [HR Specialista (Bérszámfejtés)](https://haszno.com/hu/allasok/kulso/490936) – Haier Magyarország Hutogepgyarto Kft. – Jaszarokszallas · **73**
 - [Beszerzési gyakornok](https://haszno.com/hu/allasok/kulso/490938) – Furge Diak Iskolaszövetkezet – Jaszarokszallas · **78**
 - [SAP folyamatfejlesztő](https://haszno.com/hu/allasok/kulso/484041) – Rosenberger Magyarország Kft. – Jaszarokszallas · **81**
-- [Termelési SAP koordinátor](https://haszno.com/hu/allasok/kulso/171026) – Rosenberger Magyarország Kft. – Jaszarokszallas · **73**
+- [Termelési SAP koordinátor](https://haszno.com/hu/allasok/kulso/171026) – Rosenberger Magyarország Kft. – Jaszarokszallas · **69**
 
 ## Jászberény (9)
 
@@ -949,7 +949,7 @@
 
 ## Kalocsa (3)
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/687654) – Emika Holding Zrt. – Kalocsa · **78** · 🆕
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/687654) – Emika Holding Zrt. – Kalocsa · **78**
 - [Szakmunkás](https://haszno.com/hu/allasok/kulso/669393) – B Teker Kft. – Kalocsa · **78**
 - [Raktáros - Gépkocsivezető (Budapest XXII.kerület)](https://haszno.com/hu/allasok/kulso/507739) – Beck And Partners Kft. – Kalocsa · **78**
 
@@ -1487,8 +1487,8 @@
 - [Villamosmérnök](https://haszno.com/hu/allasok/kulso/491023) – Beck And Partners Kft. – Paks · **78**
 - [Junior desktop szakértő](https://haszno.com/hu/allasok/kulso/341227) – Mvm Informatika Zrt. – Paks · **73**
 - [Árufeltöltő/Pénztáros](https://haszno.com/hu/allasok/kulso/564019) – Mind-Diák Iskolaszövetkezet – Paks · **75**
-- [Fizioterápiás szakasszisztens (Paks\])](https://haszno.com/hu/allasok/kulso/171091) – Medicare Zrt. – Paks · **78**
-- [Egészségügyi asszisztens (Paks)](https://haszno.com/hu/allasok/kulso/171092) – Medicare Zrt. – Paks · **78**
+- [Fizioterápiás szakasszisztens (Paks\])](https://haszno.com/hu/allasok/kulso/171091) – Medicare Zrt. – Paks · **74**
+- [Egészségügyi asszisztens (Paks)](https://haszno.com/hu/allasok/kulso/171092) – Medicare Zrt. – Paks · **74**
 - [Független Értékesítő - Paks](https://haszno.com/hu/allasok/kulso/44074) – Teya – Paks · **81**
 
 ## Pápa (7)
@@ -1928,7 +1928,7 @@
 
 ## Tiszakecske (4)
 
-- [Irodavezető](https://haszno.com/hu/allasok/kulso/687656) – Balogh Teszta Zrt. – Tiszakecske · **78** · 🆕
+- [Irodavezető](https://haszno.com/hu/allasok/kulso/687656) – Balogh Teszta Zrt. – Tiszakecske · **78**
 - [Projektvezető](https://haszno.com/hu/allasok/kulso/507606) – Melon Hr Technology Kft. – Tiszakecske · **86**
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/475772) – Trenkwalder – Tiszakecske · **70**
 - [prémium banki tanácsadó - Tiszakécske](https://haszno.com/hu/allasok/kulso/254335) – K H Bank Zrt. – Tiszakecske · **80**

@@ -1,18 +1,14 @@
 # Ukraine – Ukrajna
 
-42 open jobs · 29 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+42 open jobs · 29 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Alcor – Ukraine · **73** · 🆕
 
 ## Alcor (2)
 
 Haszno Score: **71**/100
 
-- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **73** · 🆕
+- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **73**
 - [Senior Software Engineer (Capture Tam, GO)](https://haszno.com/hu/allasok/kulso/521266) – Ukraine · **68**
 
 ## BetterMe (3)

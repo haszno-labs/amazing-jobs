@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-168 open jobs · 111 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
+168 open jobs · 111 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689725) – Study.com – Philippines · **73** · 🆕
 - [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689739) – Study.com – Philippines · **73** · 🆕
@@ -20,7 +20,6 @@
 - [Customer Service &amp; Scheduling Concierge \| Remote, PH](https://haszno.com/hu/allasok/kulso/680042) – CatalyzeX – Philippines · **70** · 🆕
 - [Inside Sales Manager](https://haszno.com/hu/allasok/kulso/680092) – American Avenue – Philippines · **73** · 🆕
 - [Renewals Desk Team Lead for sustainability SaaS](https://haszno.com/hu/allasok/kulso/680095) – One Click LCA – Philippines · **75** · 🆕
-- [Localization Coordinator, Subtitling](https://haszno.com/hu/allasok/kulso/675657) – Deluxe – Philippines · **70** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -184,7 +183,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Localization Coordinator, Subtitling](https://haszno.com/hu/allasok/kulso/675657) – Philippines · **70** · 🆕
+- [Localization Coordinator, Subtitling](https://haszno.com/hu/allasok/kulso/675657) – Philippines · **70**
 
 ## Dexcom (1)
 

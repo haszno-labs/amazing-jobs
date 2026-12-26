@@ -1,18 +1,18 @@
 # Slovakia – Szlovákia
 
-10,199 open jobs · 3,535 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+10,207 open jobs · 3,538 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,390)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,387)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,399 | 3 |
-| [Košice](sk/city-kosice.md) | 513 |  |
+| [Bratislava](sk/city-bratislava.md) | 2,405 | 3 |
+| [Košice](sk/city-kosice.md) | 514 | 1 |
 | [Nitra](sk/city-nitra.md) | 353 | 1 |
 | [Trnava](sk/city-trnava.md) | 271 |  |
 | [Žilina](sk/city-zilina.md) | 254 |  |
@@ -29,7 +29,7 @@
 | [Zvolen](sk/city-zvolen.md) | 99 |  |
 | [Piešťany](sk/city-piestany.md) | 97 |  |
 | [Levice](sk/city-levice.md) | 94 |  |
-| [Ružinov](sk/city-ruzinov.md) | 94 | 2 |
+| [Ružinov](sk/city-ruzinov.md) | 94 | 1 |
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 92 |  |
 | [Dunajská Streda](sk/city-dunajska-streda.md) | 88 |  |
 | [Senec](sk/city-senec.md) | 82 |  |
@@ -68,9 +68,9 @@
 | [Šaľa](sk/city-sala.md) | 30 |  |
 | [Bardejov](sk/city-bardejov.md) | 29 |  |
 | [Lučenec](sk/city-lucenec.md) | 29 |  |
+| [Lozorno](sk/city-lozorno.md) | 28 |  |
 | [Vysoké Tatry](sk/city-vysoke-tatry.md) | 28 |  |
 | [Demänovská Dolina](sk/city-demanovska-dolina.md) | 27 |  |
-| [Lozorno](sk/city-lozorno.md) | 27 |  |
 | [Skalica](sk/city-skalica.md) | 27 |  |
 | [Veľký Meder](sk/city-velky-meder.md) | 27 |  |
 | [Myjava](sk/city-myjava.md) | 26 |  |
@@ -110,13 +110,13 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 355 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,500 | 5 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,048 | 3 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,500 | 4 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,050 | 2 |
 | [Marketing](sk/sector-marketing.md) | 842 | 1 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 709 | 3 |
-| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 522 | 1 |
-| [IT](sk/sector-it.md) | 521 | 1 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 464 | 1 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 712 | 5 |
+| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 523 | 1 |
+| [IT](sk/sector-it.md) | 522 | 1 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 465 | 1 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 458 | 1 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 280 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 236 | 1 |
@@ -134,6 +134,8 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Atlas Copco Group – Bratislava · remote · **78** · 🆕
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Hitachi Energy – Košice · **80** · 🆕
 - [Sales Development Engineer](https://haszno.com/hu/allasok/kulso/694345) – Lugera &amp; Maklér spol.s r.o. – Nitra · **76** · 🆕
 - [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – VAILLANT GROUP Heat Pump Production s.r.o. – Senica · **84** · 🆕
 - [Nový rok, nový začiatok v automotive! Hľadáme operátora/ku výroby do Záborského.](https://haszno.com/hu/allasok/kulso/694343) – INDEX NOSLUŠ s.r.o. – Záborské · **82** · 🆕
@@ -150,5 +152,3 @@
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Danfoss – Považská Bystrica · **78** · 🆕
 - [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – The British International School Bratislava – Bratislava · **69** · 🆕
 - [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Grow2FIT – Slovakia · remote · **72** · 🆕
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
-- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – KONE – Bratislava · **80** · 🆕

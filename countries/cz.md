@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,621 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
+7,624 open jobs · 4,444 companies · Haszno Score 66/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1330,10 +1330,11 @@ Haszno Score: **58**/100
 
 - [Specialisté v oblasti logistiky](https://haszno.com/hu/allasok/kulso/564103) – Praha · **58**
 
-## Ambreasia s.r.o. (1)
+## Ambreasia s.r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
+- [pracovník/pracovnice prádelny](https://haszno.com/hu/allasok/kulso/564802) – Domažlice · **61**
 - [pracovník/pracovnice prádelny](https://haszno.com/hu/allasok/kulso/559422) – Domažlice · **68**
 
 ## Amcor Flexibles Prostějov s.r.o. (1)
@@ -3653,9 +3654,9 @@ Haszno Score: **61**/100
 
 ## Carvago s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Fullstack Engineer – Omnetic](https://haszno.com/hu/allasok/kulso/544633) – Czechia · remote · **72**
+- [Fullstack Engineer – Omnetic](https://haszno.com/hu/allasok/kulso/544633) – Czechia · remote · **68**
 
 ## Caster CZ s.r.o. (2)
 
@@ -4907,10 +4908,11 @@ Haszno Score: **68**/100
 - [Svářeči](https://haszno.com/hu/allasok/kulso/560885) – Zlaté Hory · **68**
 - [Montážní dělníci výrobků z kombinovaných materiálů](https://haszno.com/hu/allasok/kulso/560880) – Zlaté Hory · **68**
 
-## CCS Česká společnost pro platební karty s.r.o. (1)
+## CCS Česká společnost pro platební karty s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
+- [AP Financial Accountant](https://haszno.com/hu/allasok/kulso/564117) – Praha · **75**
 - [AP Financial Accountant](https://haszno.com/hu/allasok/kulso/562019) – Praha · **79**
 
 ## CSGM a.s. (1)
@@ -7751,9 +7753,9 @@ Haszno Score: **57**/100
 
 ## FaceUp 💙 (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Customer Support &amp; Onboarding Specialist for FaceUp 💙](https://haszno.com/hu/allasok/kulso/544631) – Praha · **67**
+- [Customer Support &amp; Onboarding Specialist for FaceUp 💙](https://haszno.com/hu/allasok/kulso/544631) – Praha · **63**
 - [Chief Product Officer for FaceUp 💙](https://haszno.com/hu/allasok/kulso/543819) – Praha · **67**
 
 ## Fachstav, s.r.o. (1)
@@ -9863,7 +9865,7 @@ Haszno Score: **65**/100
 
 - [Obsluha lakovací linky - lakýrník](https://haszno.com/hu/allasok/kulso/558491) – Horní Benešov · **65**
 
-## HOFMANN WIZARD s.r.o. (240)
+## HOFMANN WIZARD s.r.o. (237)
 
 Haszno Score: **79**/100
 
@@ -9914,11 +9916,8 @@ Haszno Score: **79**/100
 - [Seřizovač/ka konvenčních strojů \| 50 000 Kč náb. příspěvek \| 2 směny](https://haszno.com/hu/allasok/kulso/547086) – Chotěboř, Okres Havlíčkův Brod · **75**
 - [Obchodní zástupce pro Německo \| Služební vůz i soukromě \| 60-80 000 Kč](https://haszno.com/hu/allasok/kulso/547085) – Ústí nad Labem · **75**
 - [Svářeč CO₂ 40.000 Kč/měs.](https://haszno.com/hu/allasok/kulso/547084) – Vysoké Mýto · **73**
-- [Servisní technik](https://haszno.com/hu/allasok/kulso/546908) – Jihlava, Okres Jihlava · **77**
 - [Strojní zámečník](https://haszno.com/hu/allasok/kulso/546907) – Kolín, Okres Kolín · **75**
 - [Mistr výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/546906) – Louny, Okres Louny · **73**
-- [️Projektant-statik ve stavebnictví \| náb. příspěvek 30 000 Kč](https://haszno.com/hu/allasok/kulso/546905) – Brno · **75**
-- [Nástrojář/ka, 1 směna, až 50 000, ubytování](https://haszno.com/hu/allasok/kulso/546904) – Vyškov · **75**
 - [Projektant/ka pozemních staveb pro oceněnou projekční kancelář](https://haszno.com/hu/allasok/kulso/546903) – Brno · **75**
 - [Automechanik/čka, autoelektrikář/ka \| náb. příspěvek 50 000 Kč](https://haszno.com/hu/allasok/kulso/546902) – Brno · **73**
 - [Automechanik/čka, autoelektrikář/ka náb. příspěvek 50 000 Kč](https://haszno.com/hu/allasok/kulso/546901) – Popůvky, Brno - venkov - Popůvky · **73**

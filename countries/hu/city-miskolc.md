@@ -1,14 +1,13 @@
 # Miskolc · Hungary – Magyarország
 
-73 open jobs · 33 companies · Haszno Score 81/100 · 🆕 3 new in 24 h
+71 open jobs · 31 companies · Haszno Score 81/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
 - [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – K H Bank Zrt. – Miskolc · **85** · 🆕
-- [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Joyson Safety Systems Hungary Kft. – Miskolc · **83** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -82,23 +81,11 @@ Haszno Score: **78**/100
 
 - [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/659361) – Miskolc · **78**
 
-## Finance Sales Hungary Kft. (1)
-
-Haszno Score: **75**/100
-
-- [Promóter - Miskolc](https://haszno.com/hu/allasok/kulso/471149) – Miskolc · **75**
-
 ## Fogarasi Ép-Gépész Kft. (1)
 
 Haszno Score: **83**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/644094) – Miskolc · **83**
-
-## Guardians (1)
-
-Haszno Score: **48**/100
-
-- [Vagyonőr Miskolc Plaza](https://haszno.com/hu/allasok/kulso/471150) – Miskolc · **48**
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (4)
 
@@ -132,7 +119,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Miskolc · **83** · 🆕
+- [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Miskolc · **83**
 - [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **78**
 - [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **78**
 

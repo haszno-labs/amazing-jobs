@@ -1,6 +1,6 @@
 # Lozorno · Slovakia – Szlovákia
 
-27 open jobs · 17 companies · Haszno Score 72/100
+28 open jobs · 17 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -74,10 +74,11 @@ Haszno Score: **73**/100
 
 - [Pracovník SBS - Logistický park](https://haszno.com/hu/allasok/kulso/579415) – Lozorno · **73**
 
-## OPmobility (6)
+## OPmobility (7)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Process Paint Engineer](https://haszno.com/hu/allasok/kulso/694930) – Lozorno · remote · **82**
 - [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – Plastic Omnium Technical Center, Lozorno · **80**
 - [Process Paint Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/587935) – Lozorno · **71**
 - [Junior Paint Process Engineer (Suitable for Graduates) (m/ž)](https://haszno.com/hu/allasok/kulso/587924) – Lozorno · **73**

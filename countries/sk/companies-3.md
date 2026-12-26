@@ -929,11 +929,12 @@ Haszno Score: **81**/100
 
 - [Dealer Network / CX Specialist (F/M)](https://haszno.com/hu/allasok/kulso/633390) – Einsteinova, Petržalka · **81**
 
-## Merck Group (1)
+## Merck Group (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [SSO &amp; Keycloak Expert (all genders)](https://haszno.com/hu/allasok/kulso/662171) – Bratislava · remote · **75**
+- [Lead Data Engineer / Architect (all genders) 1](https://haszno.com/hu/allasok/kulso/694933) – Bratislava · remote · **78**
+- [SSO &amp; Keycloak Expert (all genders)](https://haszno.com/hu/allasok/kulso/662171) – Bratislava · remote · **78**
 
 ## Merck Sharp &amp; Dohme, s.r.o. (1)
 
@@ -3296,10 +3297,11 @@ Haszno Score: **74**/100
 
 - [TPP \| mzda od 7.20 €hod. v čistom + tringelty, dovolenky a príplatky – hľadáme čašníka/čku alebo barmana/ku v centre Trenčína - Dubai Cafe](https://haszno.com/hu/allasok/kulso/582380) – Mierové námestie, Trenčín · **74**
 
-## OPmobility (25)
+## OPmobility (26)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Process Paint Engineer](https://haszno.com/hu/allasok/kulso/694930) – Lozorno · remote · **82**
 - [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – Plastic Omnium Technical Center, Lozorno · **80**
 - [Operátor/Operátorka výroby - buď pri štarte nového projektu](https://haszno.com/hu/allasok/kulso/595096) – Valaliky · **67**
 - [Zriaďovač/ka vstrekolisov \_víkendová zmena (Nastavovač/ka, Zoraďovač/ka)](https://haszno.com/hu/allasok/kulso/594774) – Priemyselná 1, Hlohovec-Šulekovo · **67**

@@ -1,40 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,616 open jobs · 1,294 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+3,612 open jobs · 1,291 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TalentTekPro (2)
-
-Haszno Score: **60**/100
-
-- [AI Trainer (evaluation for model and human check)](https://haszno.com/hu/allasok/kulso/295370) – remote · **45**
-- [Junior Full stack enineer](https://haszno.com/hu/allasok/kulso/293830) – remote · **75**
-
-## Talentuch (3)
-
-Haszno Score: **68**/100
-
-- [FullStack Developer - web and mobile (Python/mobile stack/TypeScript) - Based in](https://haszno.com/hu/allasok/kulso/463274) – remote · **69**
-- [Head of User Acquisition - Europe-based candidate only](https://haszno.com/hu/allasok/kulso/233137) – remote · **68**
-- [Ad Operations Manager - Programmatic (Display and Video) - based in Europe only](https://haszno.com/hu/allasok/kulso/222433) – remote · **66**
-
-## talixo (1)
-
-Haszno Score: **77**/100
-
-- [Fleet Key Account Manager (German speaking)](https://haszno.com/hu/allasok/kulso/659728) – remote · **77**
-
-## Talogy (2)
-
-Haszno Score: **78**/100
-
-- [AI Senior Software Engineer](https://haszno.com/hu/allasok/kulso/461489) – remote · **78**
-- [AI Engineering Lead](https://haszno.com/hu/allasok/kulso/446839) – remote · **78**
 
 ## Tameson (2)
 

@@ -1,14 +1,13 @@
 # Ireland – Írország
 
-53 open jobs · 39 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+53 open jobs · 39 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/679992) – Blackline Systems Inc – Ireland · **78** · 🆕
 - [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Tines – Ireland · remote · **78** · 🆕
-- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – ClickUp – Ireland · remote · **80** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -75,7 +74,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – Ireland · remote · **80** · 🆕
+- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – Ireland · remote · **80**
 - [Enterprise Account Executive - DACH- Germany Based](https://haszno.com/hu/allasok/kulso/620927) – Ireland · remote · **76**
 - [Enterprise Account Executive - DACH](https://haszno.com/hu/allasok/kulso/620921) – Ireland · remote · **76**
 

@@ -1,10 +1,10 @@
 # India
 
-334 open jobs · 220 companies · Haszno Score 72/100 · 🆕 28 new in 24 h
+335 open jobs · 220 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
 - [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689724) – Study.com – India · **73** · 🆕
 - [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689727) – Study.com – India · **73** · 🆕
@@ -22,7 +22,7 @@
 - [Medical Writer I (CTT)](https://haszno.com/hu/allasok/kulso/684561) – Syneos Health India Private Limited – India · **88** · 🆕
 - [Business Development Manager India](https://haszno.com/hu/allasok/kulso/684569) – Lighthouse – India · **75** · 🆕
 - [Recruitment Consultant - IT (WFH)](https://haszno.com/hu/allasok/kulso/684584) – R.S.Consultants – India · **70** · 🆕
-- [Senior Generative AI Developer](https://haszno.com/hu/allasok/kulso/680693) – Persistent Systems – Pune Division, Maharashtra, India · **71** · 🆕
+- [Senior Generative AI Developer](https://haszno.com/hu/allasok/kulso/680693) – Persistent Systems – Pune Division, Maharashtra, India · **74** · 🆕
 - [Frontend Engineer - India](https://haszno.com/hu/allasok/kulso/680023) – Pixibo – India · **70** · 🆕
 - [Lead- Growth](https://haszno.com/hu/allasok/kulso/680030) – BrowserStack – India · **73** · 🆕
 - [GCP Cloud Administrator](https://haszno.com/hu/allasok/kulso/680033) – Rackspace US, Inc. – India · **83** · 🆕
@@ -32,8 +32,6 @@
 - [Senior Global Compensation Analyst](https://haszno.com/hu/allasok/kulso/680130) – Agilent Technologies – India · **77** · 🆕
 - [Senior GCP Engineer – Terraform &amp; Technical Coordination \| 100% Remote (India)](https://haszno.com/hu/allasok/kulso/680162) – Kapres Technology, S.L. – India · **80** · 🆕
 - [DevOps and AQA Engineer](https://haszno.com/hu/allasok/kulso/680169) – Plan A Technologies – India · **70** · 🆕
-- [Account Manager - Strategic Sales](https://haszno.com/hu/allasok/kulso/675613) – BrowserStack – India · **73** · 🆕
-- [Quality Assurance and User Acceptance Testing Analyst](https://haszno.com/hu/allasok/kulso/675655) – Citibank (Switzerland) AG – India · **78** · 🆕
 
 ## 30 Sundays (1)
 
@@ -216,7 +214,7 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Lead- Growth](https://haszno.com/hu/allasok/kulso/680030) – India · **73** · 🆕
-- [Account Manager - Strategic Sales](https://haszno.com/hu/allasok/kulso/675613) – India · **73** · 🆕
+- [Account Manager - Strategic Sales](https://haszno.com/hu/allasok/kulso/675613) – India · **73**
 
 ## Business Financial Group (1)
 
@@ -265,7 +263,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Quality Assurance and User Acceptance Testing Analyst](https://haszno.com/hu/allasok/kulso/675655) – India · **78** · 🆕
+- [Quality Assurance and User Acceptance Testing Analyst](https://haszno.com/hu/allasok/kulso/675655) – India · **78**
 
 ## ClanX (1)
 
@@ -1009,11 +1007,12 @@ Haszno Score: **70**/100
 - [Language Lead - English (India)](https://haszno.com/hu/allasok/kulso/477200) – India · **70**
 - [Language Lead - Bengali (India)](https://haszno.com/hu/allasok/kulso/473085) – India · **70**
 
-## Persistent Systems (1)
+## Persistent Systems (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Senior Generative AI Developer](https://haszno.com/hu/allasok/kulso/680693) – Pune Division, Maharashtra, India · **71** · 🆕
+- [Lead Prompt Engineer](https://haszno.com/hu/allasok/kulso/695446) – Hyderabad, Telangana, India · **74**
+- [Senior Generative AI Developer](https://haszno.com/hu/allasok/kulso/680693) – Pune Division, Maharashtra, India · **74** · 🆕
 
 ## Pfizer (1)
 

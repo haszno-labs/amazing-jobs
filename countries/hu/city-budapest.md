@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,519 open jobs · 673 companies · Haszno Score 79/100 · 🆕 40 new in 24 h
+1,519 open jobs · 673 companies · Haszno Score 79/100 · 🆕 38 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
 
 - [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – x1F – Budapest · remote · **78** · 🆕
 - [Chief of Staff](https://haszno.com/hu/allasok/kulso/693670) – Turbine – Budapest · **76** · 🆕
@@ -44,8 +44,6 @@
 - [Senior Tax Specialist](https://haszno.com/hu/allasok/kulso/678692) – Deutsche Telekom Tsi Hungary Kft. – Budapest · **78** · 🆕
 - [Szenior könyvelő](https://haszno.com/hu/allasok/kulso/678693) – Adecco Kft. – Budapest · **85** · 🆕
 - [Pénzügyi vezető](https://haszno.com/hu/allasok/kulso/678694) – Bro Hungary Kft. – Budapest · **78** · 🆕
-- [Finance &amp; Controlling Manager](https://haszno.com/hu/allasok/kulso/678695) – Jobsgarden – Budapest · **70** · 🆕
-- [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Fundamenta Lakaskassza Zrt. – Budapest · **78** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -177,9 +175,9 @@ Haszno Score: **79**/100
 
 ## AFRY (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Senior statikus tervező](https://haszno.com/hu/allasok/kulso/645978) – Budapest · **75**
+- [Senior statikus tervező](https://haszno.com/hu/allasok/kulso/645978) – Budapest · **78**
 
 ## AGCO Corporation (2)
 
@@ -1076,10 +1074,10 @@ Haszno Score: **70**/100
 
 ## Deligo (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Integrations Engineer](https://haszno.com/hu/allasok/kulso/583587) – Budapest · remote · **80**
-- [Strategic Buyer](https://haszno.com/hu/allasok/kulso/583586) – Budapest · remote · **80**
+- [Strategic Buyer](https://haszno.com/hu/allasok/kulso/583586) – Budapest · remote · **77**
 - [Hardware Assembly Technician](https://haszno.com/hu/allasok/kulso/583585) – Budapest · remote · **87**
 
 ## Delivery Hero (23)
@@ -1860,7 +1858,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Budapest · **78** · 🆕
+- [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Budapest · **78**
 
 ## Furge Diak Iskolaszövetkezet (5)
 
@@ -2382,7 +2380,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Finance &amp; Controlling Manager](https://haszno.com/hu/allasok/kulso/678695) – Budapest · **70** · 🆕
+- [Finance &amp; Controlling Manager](https://haszno.com/hu/allasok/kulso/678695) – Budapest · **70**
 
 ## Johnson &amp; Johnson MedTech (1)
 
@@ -2724,9 +2722,9 @@ Haszno Score: **82**/100
 
 ## Longevity Property Group Limited (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Marketinges](https://haszno.com/hu/allasok/kulso/524196) – Budapest · **73**
+- [Marketinges](https://haszno.com/hu/allasok/kulso/524196) – Budapest · **71**
 
 ## Lpp Hungary Kft. (4)
 
@@ -4339,9 +4337,9 @@ Haszno Score: **81**/100
 
 ## Sziklai Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [E-commerce Operations Manager](https://haszno.com/hu/allasok/kulso/524174) – Budapest · **73**
+- [E-commerce Operations Manager](https://haszno.com/hu/allasok/kulso/524174) – Budapest · **71**
 
 ## TAKKT Group (1)
 

@@ -1,15 +1,14 @@
 # Education – Oktatás · Hungary – Magyarország
 
-83 open jobs · 66 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+83 open jobs · 66 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szegedi Nemzetkozi Altalanos Iskola – Szeged · **78** · 🆕
 - [Tanfolyam és vizsgaszervező](https://haszno.com/hu/allasok/kulso/678530) – Beck And Partners Kft. – Hungary · **77** · 🆕
 - [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Brit Magyar Oktatasert Alapítvány – Budapest · **83** · 🆕
-- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabanyai Szakkepzesi Centrum – Tatabánya · **78** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -392,7 +391,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabánya · **78** · 🆕
+- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabánya · **78**
 
 ## Teleki Blanka Kozgazdasagi Technikum (1)
 

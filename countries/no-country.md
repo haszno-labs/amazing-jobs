@@ -1,11 +1,12 @@
 # Country not given – Ország nincs megadva
 
-1,720 open jobs · 748 companies · Haszno Score 74/100 · 🆕 96 new in 24 h
+1,721 open jobs · 749 companies · Haszno Score 74/100 · 🆕 92 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (96)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (92)
 
+- [Lead, AI Engineer](https://haszno.com/hu/allasok/kulso/695455) – Bain &amp; Company – Atlanta, GA · **76** · 🆕
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/694919) – Deloitte – San Diego, CA · **78** · 🆕
 - [Head of Business Sales ABC](https://haszno.com/hu/allasok/kulso/694250) – Digicel Group – Willemstad, Curacao · **78** · 🆕
 - [Campaign Manager](https://haszno.com/hu/allasok/kulso/689661) – Mark43 – Canada, United Kingdom, United States · **70** · 🆕
@@ -35,7 +36,7 @@
 - [Cloud Kitchen Operations Lead](https://haszno.com/hu/allasok/kulso/684404) – Storage.ae – Lebanon · **70** · 🆕
 - [Teamleiter (m/w/d) - Automation &amp; Instandhaltung](https://haszno.com/hu/allasok/kulso/684197) – Teampicnic – Falkensee, Brandenburg · **76** · 🆕
 - [Lead Backend Developer (SaaS Backup)](https://haszno.com/hu/allasok/kulso/684415) – Acronis – Bulgaria, Croatia, Greece, Poland, Romania, Serbia · **77** · 🆕
-- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/681799) – Hitachi Energy – Greater Västerås Metropolitan Area · **73** · 🆕
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/681799) – Hitachi Energy – Greater Västerås Metropolitan Area · **76** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/681798) – Higgsfield AI – Almaty, Kazakhstan · **69** · 🆕
 - [Product Manager - Customer Readiness](https://haszno.com/hu/allasok/kulso/684427) – Bizimply – Ireland, United Kingdom · **70** · 🆕
 - [Admin and data analyst Assistant (ZM0625)](https://haszno.com/hu/allasok/kulso/684447) – Virtual Talent Latam – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **70** · 🆕
@@ -45,8 +46,7 @@
 - [Spanish Medical Interpreters (Latin America and the Caribbean)](https://haszno.com/hu/allasok/kulso/684469) – Piedmont Global – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç · **70** · 🆕
 - [Senior Solutions Architect – Manufacturing &amp; Industrial Automation](https://haszno.com/hu/allasok/kulso/684477) – Cerence – Canada, United States · **73** · 🆕
 - [Revenue Manager](https://haszno.com/hu/allasok/kulso/684489) – Vidispine – Poland, Portugal, South Africa · **70** · 🆕
-- [Salesforce Vlocity Developer - Freelance (REF16)](https://haszno.com/hu/allasok/kulso/684494) – Trusted Advisors – Morocco · **70** · 🆕
-- … 56 more, marked 🆕 in the company list (all parts)
+- … 52 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -367,7 +367,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/675618) – American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, I · **73** · 🆕
+- [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/675618) – American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, I · **73**
 - [Account Executive APAC](https://haszno.com/hu/allasok/kulso/661988) – American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, I · **73**
 
 ## Aran Industries (4)
@@ -558,6 +558,12 @@ Haszno Score: **71**/100
 Haszno Score: **75**/100
 
 - [Support Specialist](https://haszno.com/hu/allasok/kulso/643301) – Canada, United States · **75**
+
+## Bain &amp; Company (1)
+
+Haszno Score: **76**/100
+
+- [Lead, AI Engineer](https://haszno.com/hu/allasok/kulso/695455) – Atlanta, GA · **76** · 🆕
 
 ## BALOLO (5)
 
@@ -1937,7 +1943,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Directeur de Programme Cybersécurité](https://haszno.com/hu/allasok/kulso/675623) – Morocco · **73** · 🆕
+- [Directeur de Programme Cybersécurité](https://haszno.com/hu/allasok/kulso/675623) – Morocco · **73**
 - [Consultant RPA / UiPath / Automation Anywhere](https://haszno.com/hu/allasok/kulso/662022) – Morocco · **73**
 
 ## General Motors (1)
@@ -2158,9 +2164,9 @@ Haszno Score: **76**/100
 
 ## Hitachi Energy (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/681799) – Greater Västerås Metropolitan Area · **73** · 🆕
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/681799) – Greater Västerås Metropolitan Area · **76** · 🆕
 
 ## Hive.app (1)
 
@@ -3003,8 +3009,8 @@ Haszno Score: **70**/100
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551571) – Guatemala · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551501) – El Salvador · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551498) – Belize · **72**
-- [Medical Lab Report Holder - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/521315) – Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom · **52**
-- [Health Lab Report Documents - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/521308) – Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom · **52**
+- [Medical Lab Report Holder - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/521315) – Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom · **50**
+- [Health Lab Report Documents - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/521308) – Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom · **50**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/473139) – Guatemala · **70**
 
 ## Minut (1)
@@ -3275,13 +3281,13 @@ Haszno Score: **70**/100
 
 ## Nuitée (7)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Staff Software Engineer, Field Engineering](https://haszno.com/hu/allasok/kulso/604694) – Europe (remote) · **81**
 - [Software Engineer, Flights](https://haszno.com/hu/allasok/kulso/604693) – Europe (Remote) · **83**
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/604692) – Europe (remote) · **83**
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/604691) – Europe (remote) · **91**
-- [Lead Front-End Engineer, Whitelabel](https://haszno.com/hu/allasok/kulso/604690) – Europe (remote) · **87**
+- [Lead Front-End Engineer, Whitelabel](https://haszno.com/hu/allasok/kulso/604690) – Europe (remote) · **83**
 - [Director of Engineering](https://haszno.com/hu/allasok/kulso/604689) – Europe (remote) · **83**
 - [Customer Service Representative (Asia Remote - Thai Speaker)](https://haszno.com/hu/allasok/kulso/496606) – Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzst · **73**
 
@@ -3326,7 +3332,7 @@ Haszno Score: **91**/100
 
 Haszno Score: **80**/100
 
-- [Kazakh Language Manager - Localisation &amp; Growth Marketing](https://haszno.com/hu/allasok/kulso/675649) – Kazakhstan · **80** · 🆕
+- [Kazakh Language Manager - Localisation &amp; Growth Marketing](https://haszno.com/hu/allasok/kulso/675649) – Kazakhstan · **80**
 - [Senior Growth Manager, Southeast Asia](https://haszno.com/hu/allasok/kulso/657441) – Indonesia, Philippines, Singapore, Thailand · **80**
 
 ## Omnisend (1)
@@ -4681,8 +4687,8 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675719) – Panama · **75**
-- [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675662) – Costa Rica · **75** · 🆕
-- [Remote Destination Specialist](https://haszno.com/hu/allasok/kulso/675627) – Barbados · **75** · 🆕
+- [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675662) – Costa Rica · **75**
+- [Remote Destination Specialist](https://haszno.com/hu/allasok/kulso/675627) – Barbados · **75**
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/671072) – Saint Lucia · **75**
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671036) – Honduras · **75**
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/670980) – Honduras · **75**

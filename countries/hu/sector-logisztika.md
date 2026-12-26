@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-377 open jobs · 235 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+374 open jobs · 233 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -282,9 +282,9 @@ Haszno Score: **65**/100
 
 ## Deligo (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Strategic Buyer](https://haszno.com/hu/allasok/kulso/583586) – Budapest · remote · **80**
+- [Strategic Buyer](https://haszno.com/hu/allasok/kulso/583586) – Budapest · remote · **77**
 
 ## Delivery Hero (1)
 
@@ -1156,13 +1156,12 @@ Haszno Score: **73**/100
 
 - [Logisztikai projektfelelős](https://haszno.com/hu/allasok/kulso/426113) – Hungary · **73**
 
-## POSTAAUTÓ DUNA ZRT. (3)
+## POSTAAUTÓ DUNA ZRT. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/659259) – Esztergom · **86**
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/497711) – Hungary · **73**
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/471162) – Hungary · **66**
 
 ## Precipart SA (1)
 
@@ -1387,12 +1386,6 @@ Haszno Score: **68**/100
 
 - [Buyer](https://haszno.com/hu/allasok/kulso/583504) – Kunsziget · **68**
 
-## Természet Varázs Kft (1)
-
-Haszno Score: **65**/100
-
-- [Raktárvezető Nyíregyházán-Azonnali kezdéssel](https://haszno.com/hu/allasok/kulso/471167) – Hungary · **65**
-
 ## Tesco Bst Zrt. (1)
 
 Haszno Score: **81**/100
@@ -1458,10 +1451,10 @@ Haszno Score: **82**/100
 
 ## Villeroy Boch Magyarország Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Process Manager Supply Chain Management](https://haszno.com/hu/allasok/kulso/687701) – Hódmezővásárhely · **81**
-- [Expert Customer &amp; SCM Excellence](https://haszno.com/hu/allasok/kulso/532478) – Hódmezővásárhely · **76**
+- [Expert Customer &amp; SCM Excellence](https://haszno.com/hu/allasok/kulso/532478) – Hódmezővásárhely · **74**
 
 ## Villtek Zrt. (1)
 
@@ -1545,12 +1538,6 @@ Haszno Score: **78**/100
 Haszno Score: **86**/100
 
 - [Shift Lead - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/155314) – Budapest, Hungary · **86**
-
-## Z+D Nagykereskedelmi és Diszkont Kft. (1)
-
-Haszno Score: **61**/100
-
-- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/440780) – Hungary · **61**
 
 ## Zavita Kft. (1)
 

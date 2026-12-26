@@ -61,10 +61,11 @@ Haszno Score: **79**/100
 - [Klinika Eset hledá lékaře psychiatra!](https://haszno.com/hu/allasok/kulso/576885) – Úvalská, Strašnice · **77**
 - [Klinika Eset hledá atestovaného klinického psychologa!](https://haszno.com/hu/allasok/kulso/575022) – Úvalská, Strašnice · **80**
 
-## ESET, spol. s r.o. (43)
+## ESET, spol. s r.o. (44)
 
 Haszno Score: **61**/100
 
+- [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/694932) – Bratislava · **76**
 - [Senior Product Manager - Identity Security (m/f/n)](https://haszno.com/hu/allasok/kulso/662176) – Bratislava · **78**
 - [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **76**
 - [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/651135) – Bratislava · **64**
@@ -2901,6 +2902,12 @@ Haszno Score: **62**/100
 
 - [Umzugsbereit? Metallfacharbeiter gesucht (m/w/d)](https://haszno.com/hu/allasok/kulso/552196) – Bratislava · **62**
 
+## Hitachi Energy (1)
+
+Haszno Score: **80**/100
+
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **80** · 🆕
+
 ## Hitachi Energy Slovakia, s.r.o. (3)
 
 Haszno Score: **76**/100
@@ -3047,7 +3054,7 @@ Haszno Score: **69**/100
 Haszno Score: **64**/100
 
 - [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/682991) – Ružinov · **64** · 🆕
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – Ružinov · **64** · 🆕
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – Ružinov · **64**
 
 ## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (2)
 
@@ -5320,7 +5327,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **80** · 🆕
+- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **80**
 - [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **65**
 
 ## KONE Business Services (7)
@@ -5911,6 +5918,12 @@ Haszno Score: **82**/100
 Haszno Score: **76**/100
 
 - [Advokátsky koncipient](https://haszno.com/hu/allasok/kulso/582583) – Bajkalská, Bratislava · **76**
+
+## Legend (1)
+
+Haszno Score: **73**/100
+
+- [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **73**
 
 ## Legendhotels Slovakia, s.r.o. (3)
 

@@ -1078,10 +1078,10 @@ Haszno Score: **88**/100
 
 ## Rosenberger Magyarország Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [SAP folyamatfejlesztő](https://haszno.com/hu/allasok/kulso/484041) – Jaszarokszallas · **81**
-- [Termelési SAP koordinátor](https://haszno.com/hu/allasok/kulso/171026) – Jaszarokszallas · **73**
+- [Termelési SAP koordinátor](https://haszno.com/hu/allasok/kulso/171026) – Jaszarokszallas · **69**
 
 ## Rossmann Magyarország Kft. (2)
 

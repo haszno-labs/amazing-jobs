@@ -531,6 +531,12 @@ Haszno Score: **74**/100
 
 - [Senior účtovník/čka minimálne 5 ročná prax](https://haszno.com/hu/allasok/kulso/575058) – Pribinova, Bratislava · **74**
 
+## AFRY (1)
+
+Haszno Score: **64**/100
+
+- [HLAVNÍ INŽENÝR PROJEKTU (HIP) \| POZEMNÍ STAVBY - PLACES](https://haszno.com/hu/allasok/kulso/694928) – Bratislava · **64**
+
 ## AG - EXPERT, s.r.o. (1)
 
 Haszno Score: **70**/100
@@ -1887,11 +1893,12 @@ Haszno Score: **70**/100
 - [Operátor výroby pri Žiline](https://haszno.com/hu/allasok/kulso/555874) – Žilina · **72**
 - [Elektrikár/elektrikárka – Operátor/operátorka rozvodne ( 22, 23) \| Priamo do kmeňa + ubytovanie](https://haszno.com/hu/allasok/kulso/555076) – Banská Bystrica · **71**
 
-## Atlas Copco Group (1)
+## Atlas Copco Group (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
-- [Inside Sales](https://haszno.com/hu/allasok/kulso/658717) – Bratislava · remote · **73**
+- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Bratislava · remote · **78** · 🆕
+- [Inside Sales](https://haszno.com/hu/allasok/kulso/658717) – Bratislava · remote · **76**
 
 ## Atlas Copco s. r. o. (2)
 
@@ -4900,10 +4907,11 @@ Haszno Score: **68**/100
 
 - [Skladník/ skladníčka - Expedient/Expedientka](https://haszno.com/hu/allasok/kulso/582501) – Dubnica nad Váhom · **68**
 
-## Covestro (2)
+## Covestro (3)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **76**
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **74**
 - [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **69**
 

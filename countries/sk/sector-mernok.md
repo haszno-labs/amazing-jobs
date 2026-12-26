@@ -1,11 +1,13 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-709 open jobs · 364 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+712 open jobs · 366 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Atlas Copco Group – Bratislava · remote · **78** · 🆕
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Hitachi Energy – Košice · **80** · 🆕
 - [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – VAILLANT GROUP Heat Pump Production s.r.o. – Senica · **84** · 🆕
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Vertiv – Nové Mesto nad Váhom · **80** · 🆕
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Danfoss – Považská Bystrica · **78** · 🆕
@@ -158,6 +160,12 @@ Haszno Score: **69**/100
 Haszno Score: **70**/100
 
 - [Mikrobiológ/mikrobiologička](https://haszno.com/hu/allasok/kulso/594657) – Slovenská Ľupča · **70**
+
+## Atlas Copco Group (1)
+
+Haszno Score: **78**/100
+
+- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Bratislava · remote · **78** · 🆕
 
 ## Auria Solutions Slovakia s. r. o. (3)
 
@@ -912,6 +920,12 @@ Haszno Score: **73**/100
 - [Engineering Leadership Development Program](https://haszno.com/hu/allasok/kulso/585144) – Bratislava region · **73**
 - [Technical Engineer](https://haszno.com/hu/allasok/kulso/585140) – Bratislava · **73**
 
+## Hitachi Energy (1)
+
+Haszno Score: **80**/100
+
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **80** · 🆕
+
 ## Hitachi Energy Slovakia, s.r.o. (1)
 
 Haszno Score: **71**/100
@@ -1651,10 +1665,11 @@ Haszno Score: **74**/100
 
 - [Rádiologický technik/technička](https://haszno.com/hu/allasok/kulso/575404) – Heydukova, Bratislava · **74**
 
-## OPmobility (9)
+## OPmobility (10)
 
 Haszno Score: **74**/100
 
+- [Process Paint Engineer](https://haszno.com/hu/allasok/kulso/694930) – Lozorno · remote · **82**
 - [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – Plastic Omnium Technical Center, Lozorno · **80**
 - [Customer Quality Engineer (M/F)](https://haszno.com/hu/allasok/kulso/594733) – Valaliky · **69**
 - [Technik/Technička údržby na lisovni](https://haszno.com/hu/allasok/kulso/593872) – Priemyselná 1, Šulekovo, Hlohovec · **76**

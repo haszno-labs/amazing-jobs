@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-168 open jobs · 116 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+166 open jobs · 115 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -188,12 +188,6 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **73**
-
-## E.ON Ügyfélszolgálati Kft. (1)
-
-Haszno Score: **70**/100
-
-- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/471160) – Hungary · **70**
 
 ## Eaton (1)
 
@@ -419,12 +413,11 @@ Haszno Score: **76**/100
 - [Piackutatási és ügyfélélmény gyakornok](https://haszno.com/hu/allasok/kulso/559938) – Budapest V. · **78**
 - [Telefonos operátor román nyelvtudással - diákmunka](https://haszno.com/hu/allasok/kulso/515970) – Hungary · **70**
 
-## MOL Group (2)
+## MOL Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **75**/100
 
 - [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/540860) – Budapest · **75**
-- [Kirendeltségi diszpécser](https://haszno.com/hu/allasok/kulso/471152) – Hungary · **62**
 
 ## Mol Nyrt. (1)
 

@@ -1,10 +1,10 @@
 # Netherlands – Hollandia
 
-173 open jobs · 62 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+173 open jobs · 62 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/693695) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
 - [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Sopra Steria – Netherlands · **67** · 🆕
@@ -14,8 +14,6 @@
 - [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Qargo – Netherlands · **70** · 🆕
 - [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Mindler AB – Netherlands · **83** · 🆕
 - [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Futurewhiz – Netherlands · **70** · 🆕
-- [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Zscaler – Netherlands · remote · **85** · 🆕
-- [Principal AI Security Specialist, BeNeLux &amp; Nordics](https://haszno.com/hu/allasok/kulso/679339) – Zscaler – Netherlands · remote · **81** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -86,11 +84,11 @@ Haszno Score: **76**/100
 
 ## Chainguard (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/569182) – Netherlands · **72**
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/538086) – Netherlands · **72**
-- [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/524901) – Netherlands · remote · **80**
+- [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/524901) – Netherlands · remote · **78**
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/508445) – Netherlands · remote · **75**
 
 ## commercetools (1)
@@ -495,7 +493,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **81**/100
 
-- [Principal AI Security Specialist, BeNeLux &amp; Nordics](https://haszno.com/hu/allasok/kulso/679339) – Netherlands · remote · **81** · 🆕
-- [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Netherlands · remote · **85** · 🆕
+- [Principal AI Security Specialist, BeNeLux &amp; Nordics](https://haszno.com/hu/allasok/kulso/679339) – Netherlands · remote · **81**
+- [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Netherlands · remote · **85**
 - [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **78**
 - [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/484792) – Netherlands · remote · **78**

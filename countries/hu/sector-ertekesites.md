@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-464 open jobs · 268 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+461 open jobs · 267 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -581,12 +581,11 @@ Haszno Score: **73**/100
 
 - [Kereskedelmi ügyintéző - Vevőkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/515982) – Dunaújváros · **73**
 
-## Finance Sales Hungary Kft. (2)
+## Finance Sales Hungary Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Kiemelt értékesítő](https://haszno.com/hu/allasok/kulso/475723) – Hungary · **73**
-- [Promóter - Miskolc](https://haszno.com/hu/allasok/kulso/471149) – Miskolc · **75**
 
 ## Flexlink Systems Kft. (2)
 
@@ -961,9 +960,9 @@ Haszno Score: **80**/100
 
 - [KÖKI Könyvesbolti eladó határozott időre](https://haszno.com/hu/allasok/kulso/592758) – Budapest · **80**
 
-## Lidl (19)
+## Lidl (18)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
 - [2. Üzletvezető-helyettes - Barcs, Erkel F. utca 2. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/659322) – Barcs · **84**
 - [Bolti dolgozó - Keszthely, Tapolcai u. 45/a. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644711) – Keszthely · **84**
@@ -983,7 +982,6 @@ Haszno Score: **83**/100
 - [Bolti dolgozó- Budapest XVII.ker, Pesti út 237/H (8,6,5,4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644057) – Budapest · **84**
 - [Bolti dolgozó- Kistarcsa, Szabadság útja 60. (8,6,5,4 órás munkaidő](https://haszno.com/hu/allasok/kulso/644056) – Kistarcsa · **84**
 - [Bolti dolgozó - Hajdúszoboszló, Dózsa György út 62. (6,4 órás munkarend)](https://haszno.com/hu/allasok/kulso/497707) – Hajdúszoboszló · **77**
-- [Üzletvezető - Szekszárd és 80 km-es körzete (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/471168) – Szekszárd · **72**
 
 ## Lpp Hungary Kft. (7)
 
@@ -1600,9 +1598,9 @@ Haszno Score: **73**/100
 
 ## Sziklai Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [E-commerce Operations Manager](https://haszno.com/hu/allasok/kulso/524174) – Budapest · **73**
+- [E-commerce Operations Manager](https://haszno.com/hu/allasok/kulso/524174) – Budapest · **71**
 
 ## Szucs Pal (1)
 
@@ -1631,12 +1629,6 @@ Haszno Score: **77**/100
 - [Üzletvezető helyettes - Salgótarján, Stop Shop](https://haszno.com/hu/allasok/kulso/442376) – Salgótarján · **78**
 - [Üzletvezető - Sopron](https://haszno.com/hu/allasok/kulso/341123) – Sopron · **75**
 - [Üzletvezető helyettes - Sopron](https://haszno.com/hu/allasok/kulso/341121) – Sopron · **75**
-
-## Tej Hunnia 2024 Kft. (1)
-
-Haszno Score: **63**/100
-
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/471153) – Hungary · **63**
 
 ## Teya (9)
 

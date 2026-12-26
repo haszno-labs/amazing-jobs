@@ -1,13 +1,12 @@
 # Taiwan – Tajvan
 
-11 open jobs · 8 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+11 open jobs · 8 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Senior Assembly and Packaging Process Engineer](https://haszno.com/hu/allasok/kulso/680137) – Lyte – Taiwan · **70** · 🆕
-- [Senior AI Engineer, AI-Native Full Stack (Houzz Pro)](https://haszno.com/hu/allasok/kulso/674145) – Houzz – Taiwan · **63** · 🆕
 
 ## BJAK (2)
 
@@ -32,7 +31,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **63**/100
 
-- [Senior AI Engineer, AI-Native Full Stack (Houzz Pro)](https://haszno.com/hu/allasok/kulso/674145) – Taiwan · **63** · 🆕
+- [Senior AI Engineer, AI-Native Full Stack (Houzz Pro)](https://haszno.com/hu/allasok/kulso/674145) – Taiwan · **63**
 
 ## Lyte (1)
 

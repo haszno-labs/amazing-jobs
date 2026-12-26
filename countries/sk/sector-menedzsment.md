@@ -1,14 +1,13 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,048 open jobs · 528 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+1,050 open jobs · 530 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/685265) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Grow2FIT – Slovakia · remote · **72** · 🆕
-- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – KONE – Bratislava · **80** · 🆕
 
 ## 3 Energy SK, s.r.o. (2)
 
@@ -70,6 +69,12 @@ Haszno Score: **82**/100
 Haszno Score: **62**/100
 
 - [Managing Director Slovakia – Focus on Partner Management, Growth &amp; Site Development](https://haszno.com/hu/allasok/kulso/576720) – Trnava · **62**
+
+## AFRY (1)
+
+Haszno Score: **64**/100
+
+- [HLAVNÍ INŽENÝR PROJEKTU (HIP) \| POZEMNÍ STAVBY - PLACES](https://haszno.com/hu/allasok/kulso/694928) – Bratislava · **64**
 
 ## AGEL SK a.s. (3)
 
@@ -1721,7 +1726,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **80** · 🆕
+- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **80**
 - [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **65**
 
 ## KONE Business Services (5)
@@ -1795,6 +1800,12 @@ Haszno Score: **69**/100
 
 - [AME Manager - FMEA/DFA/DFM](https://haszno.com/hu/allasok/kulso/592770) – Trnava region · **67**
 - [Senior Material Analyst - Automotive](https://haszno.com/hu/allasok/kulso/582490) – Plavecký Štvrtok · **71**
+
+## Legend (1)
+
+Haszno Score: **73**/100
+
+- [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **73**
 
 ## Lekárne Dr.Max (1)
 

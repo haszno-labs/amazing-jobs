@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,182 open jobs · 1,094 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+4,186 open jobs · 1,094 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6534,9 +6534,9 @@ Haszno Score: **59**/100
 - [Data Operator](https://haszno.com/hu/allasok/kulso/616100) – Parma (PR) · **65**
 - [SALES ASSISTANT SUPPORTO SALDI OUTLET](https://haszno.com/hu/allasok/kulso/552880) – Vicolungo (NO) · **53**
 
-## Orienta Filiale di Mirandola (7)
+## Orienta Filiale di Mirandola (8)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
 - [MAGAZZINIERE/A](https://haszno.com/hu/allasok/kulso/618874) – Mirandola (MO) · **64**
 - [ADDETTO/A PULIZIE PART-TIME](https://haszno.com/hu/allasok/kulso/549980) – Modena (MO) · **60**
@@ -6545,6 +6545,7 @@ Haszno Score: **62**/100
 - [OPERATORE/TRICE CNC CONOSCENZA AUTOCAD](https://haszno.com/hu/allasok/kulso/549977) – Reggiolo (RE) · **62**
 - [OPERAIO/A CHIMICO JUNIOR](https://haszno.com/hu/allasok/kulso/549976) – Revere (MN) · **62**
 - [ADDETTO/A AL TAGLIO TESSUTI](https://haszno.com/hu/allasok/kulso/549804) – Carpi (MO) · **62**
+- [MAGAZZINIERE/A](https://haszno.com/hu/allasok/kulso/549634) – Mirandola (MO) · **57**
 
 ## Orienta Filiale di Modena (3)
 
@@ -6661,7 +6662,7 @@ Haszno Score: **62**/100
 - [MANOVALI EDILI](https://haszno.com/hu/allasok/kulso/554379) – provincia di L'Aquila · **62**
 - [MANOVALE EDILE](https://haszno.com/hu/allasok/kulso/554378) – Castellalto (TE) · **62**
 
-## Orienta Filiale di San Bonifacio (64)
+## Orienta Filiale di San Bonifacio (67)
 
 Haszno Score: **65**/100
 
@@ -6728,6 +6729,9 @@ Haszno Score: **65**/100
 - [ADDETTO/A PULIZIE - CAT. PROTETTE](https://haszno.com/hu/allasok/kulso/610902) – Arcole (VR) · **64**
 - [MAGAZZINIERE](https://haszno.com/hu/allasok/kulso/610901) – Oppeano (VR) · **64**
 - [IMPIEGATO/A COMMERCIALE](https://haszno.com/hu/allasok/kulso/610900) – Italia · **64**
+- [CAPOSQUADRA RETI ELETTRICHE MT/BT](https://haszno.com/hu/allasok/kulso/554668) – San Bonifacio (VR) · **64**
+- [GIUNTISTA CAVI ELETTRICI MT/BT](https://haszno.com/hu/allasok/kulso/554521) – San Bonifacio (VR) · **64**
+- [IMPIEGATO/A AMMINISTRATIVO/A JR](https://haszno.com/hu/allasok/kulso/545429) – Colognola ai Colli (VR) · **62**
 - [BACK OFFICE COMMERCIALE](https://haszno.com/hu/allasok/kulso/545163) – Colognola ai Colli (VR) · **62**
 
 ## Orienta Filiale di Santa Croce Sull'Arno (1)

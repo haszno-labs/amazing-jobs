@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-146 open jobs · 98 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
+146 open jobs · 98 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Sr Lead Software Engineer - (10+yrs - Ruby on Rails, Java, GO or Python expertis](https://haszno.com/hu/allasok/kulso/689698) – Coupa Software, Inc. – Mexico · **81** · 🆕
 - [Líder de Business Intelligence](https://haszno.com/hu/allasok/kulso/689731) – Ituran – Mexico · **70** · 🆕
@@ -22,10 +22,6 @@
 - [Senior Production Designer - Advertising](https://haszno.com/hu/allasok/kulso/684035) – Truelogic – Mexico · remote · **80** · 🆕
 - [Senior Design Systems Designer - Advertising](https://haszno.com/hu/allasok/kulso/684036) – Truelogic – Mexico · remote · **82** · 🆕
 - [Insurance Sales Representative](https://haszno.com/hu/allasok/kulso/675607) – CEO Lawyer Personal Injury Law Firm – Mexico · **70** · 🆕
-- [Virtual Sales Representative – Inbound &amp; Virtual Estimates](https://haszno.com/hu/allasok/kulso/675628) – Hyre – Mexico · **73** · 🆕
-- [Education &amp; Training - Technical &amp; Clinical Training](https://haszno.com/hu/allasok/kulso/675639) – Elekta – Mexico · **73** · 🆕
-- [Marketplaces Assistant](https://haszno.com/hu/allasok/kulso/675651) – Zulay Kitchen – Mexico · **70** · 🆕
-- [Ingeniero/a de datos AWS - Remoto](https://haszno.com/hu/allasok/kulso/675652) – SOL SER SISTEM – Mexico · **70** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -191,7 +187,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Education &amp; Training - Technical &amp; Clinical Training](https://haszno.com/hu/allasok/kulso/675639) – Mexico · **73** · 🆕
+- [Education &amp; Training - Technical &amp; Clinical Training](https://haszno.com/hu/allasok/kulso/675639) – Mexico · **73**
 
 ## Elevenlabs (1)
 
@@ -261,7 +257,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Virtual Sales Representative – Inbound &amp; Virtual Estimates](https://haszno.com/hu/allasok/kulso/675628) – Mexico · **73** · 🆕
+- [Virtual Sales Representative – Inbound &amp; Virtual Estimates](https://haszno.com/hu/allasok/kulso/675628) – Mexico · **73**
 
 ## ICON (1)
 
@@ -486,7 +482,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Ingeniero/a de datos AWS - Remoto](https://haszno.com/hu/allasok/kulso/675652) – Mexico · **70** · 🆕
+- [Ingeniero/a de datos AWS - Remoto](https://haszno.com/hu/allasok/kulso/675652) – Mexico · **70**
 
 ## Solenis (1)
 
@@ -655,7 +651,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Marketplaces Assistant](https://haszno.com/hu/allasok/kulso/675651) – Mexico · **70** · 🆕
+- [Marketplaces Assistant](https://haszno.com/hu/allasok/kulso/675651) – Mexico · **70**
 
 ## Zscaler (1)
 

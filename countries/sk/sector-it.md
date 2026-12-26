@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-521 open jobs · 234 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+522 open jobs · 235 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -966,6 +966,12 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [IT Manager](https://haszno.com/hu/allasok/kulso/595181) – Dunajská Streda · **73**
+
+## Merck Group (1)
+
+Haszno Score: **78**/100
+
+- [Lead Data Engineer / Architect (all genders) 1](https://haszno.com/hu/allasok/kulso/694933) – Bratislava · remote · **78**
 
 ## MERKURY SHOP s.r.o. (1)
 

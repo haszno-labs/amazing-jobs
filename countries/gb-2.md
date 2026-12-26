@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,639 open jobs · 1,104 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
+4,648 open jobs · 1,104 companies · Haszno Score 77/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1243,7 +1243,7 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **75**
-- [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **75** · 🆕
+- [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **75**
 - [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **75**
 - [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **75**
 - [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **75**
@@ -1622,12 +1622,13 @@ Haszno Score: **76**/100
 - [Dispute Resolution Solicitor](https://haszno.com/hu/allasok/kulso/612900) – Devon · **76**
 - [Planning Lawyer](https://haszno.com/hu/allasok/kulso/612899) – West Yorkshire · **78**
 
-## The Maine Group (2)
+## The Maine Group (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/618379) – London · **72**
 - [Personal Assistant (PA)](https://haszno.com/hu/allasok/kulso/617726) – London · **78**
+- [Personal Assistant (PA)](https://haszno.com/hu/allasok/kulso/554543) – London · **71**
 
 ## The Management Recruitment Group (1)
 
@@ -1787,7 +1788,7 @@ Haszno Score: **81**/100
 Haszno Score: **76**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/684578) – United Kingdom · **77** · 🆕
-- [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **77** · 🆕
+- [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **77**
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/525624) – United Kingdom · **77**
 - [Gift Card Manager](https://haszno.com/hu/allasok/kulso/525577) – United Kingdom · **72**
 
@@ -1831,11 +1832,11 @@ Haszno Score: **73**/100
 
 ## Trace \| Expert Accountancy &amp; Finance Recruitment (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Fund Financial Accountant](https://haszno.com/hu/allasok/kulso/618600) – London · **78**
 - [Interim Regulatory Reporting Controller](https://haszno.com/hu/allasok/kulso/557024) – London · **76**
-- [REG Reporting Analyst](https://haszno.com/hu/allasok/kulso/544057) – London · **76**
+- [REG Reporting Analyst](https://haszno.com/hu/allasok/kulso/544057) – London · **74**
 
 ## TRADEBE UK (1)
 
@@ -1924,7 +1925,7 @@ Haszno Score: **75**/100
 - [1\:1 SEND Teacher](https://haszno.com/hu/allasok/kulso/554391) – Leicester · **74**
 - [Behaviour Mentor](https://haszno.com/hu/allasok/kulso/554262) – Leicestershire · **72**
 - [Primary Teaching Assistant](https://haszno.com/hu/allasok/kulso/554260) – Potters Bar · **72**
-- [Primary Supply Teacher - Stockport](https://haszno.com/hu/allasok/kulso/544059) – Stockport · **74**
+- [Primary Supply Teacher - Stockport](https://haszno.com/hu/allasok/kulso/544059) – Stockport · **72**
 
 ## Trading 212 (1)
 
@@ -2297,7 +2298,7 @@ Haszno Score: **79**/100
 
 - [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/565599) – Letchworth Garden City · **79**
 
-## Vision Express (20)
+## Vision Express (22)
 
 Haszno Score: **78**/100
 
@@ -2319,7 +2320,9 @@ Haszno Score: **78**/100
 - [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/611297) – Blackpool · **78**
 - [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/611296) – Warrington · **78**
 - [Optometrist](https://haszno.com/hu/allasok/kulso/611295) – Sunderland · **78**
+- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/611294) – Manchester · **78**
 - [Store Manager](https://haszno.com/hu/allasok/kulso/562705) – Newcastle Upon Tyne · **76**
+- [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/556769) – London · **76**
 - [Retail Optical Assistant](https://haszno.com/hu/allasok/kulso/554410) – Tunbridge Wells · **76**
 
 ## VisionFR Ltd (1)
@@ -2359,9 +2362,9 @@ Haszno Score: **75**/100
 
 ## Warner Recruitment Limited (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Accountant](https://haszno.com/hu/allasok/kulso/544056) – Northampton · **79**
+- [Accountant](https://haszno.com/hu/allasok/kulso/544056) – Northampton · **77**
 
 ## watchTowr (1)
 

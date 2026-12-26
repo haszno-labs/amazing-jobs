@@ -1,12 +1,8 @@
 # Törökbálint · Hungary – Magyarország
 
-24 open jobs · 11 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+24 open jobs · 11 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Bútortervező (gyártáselőkészítő)](https://haszno.com/hu/allasok/kulso/687537) – Trend Butor Studio Kft. – Törökbálint · **78** · 🆕
 
 ## Argento Kft. (1)
 
@@ -61,7 +57,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Bútortervező (gyártáselőkészítő)](https://haszno.com/hu/allasok/kulso/687537) – Törökbálint · **78** · 🆕
+- [Bútortervező (gyártáselőkészítő)](https://haszno.com/hu/allasok/kulso/687537) – Törökbálint · **78**
 
 ## wherewework Jobs (5)
 

@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-348 open jobs · 216 companies · Haszno Score 71/100 · 🆕 22 new in 24 h
+348 open jobs · 216 companies · Haszno Score 71/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/688741) – Welo Global – Brazil · remote · **81** · 🆕
 - [Sr. Clinical Research Associate (Brazil)](https://haszno.com/hu/allasok/kulso/688769) – Alimentiv – Brazil · remote · **83** · 🆕
@@ -24,10 +24,6 @@
 - [Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiên](https://haszno.com/hu/allasok/kulso/680062) – Grupo Boticário – Brazil · **77** · 🆕
 - [Analista de Suporte Field Service Junior](https://haszno.com/hu/allasok/kulso/680093) – Grupo Tellescom – Brazil · **70** · 🆕
 - [13070413 - PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)](https://haszno.com/hu/allasok/kulso/680132) – Quality Digital – Brazil · **65** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/675614) – Hand Talk – Brazil · **73** · 🆕
-- [Analista de Dados PL](https://haszno.com/hu/allasok/kulso/675637) – Enterprise Software Solutions – Brazil · **70** · 🆕
-- [Lead DevOps Software Engineer](https://haszno.com/hu/allasok/kulso/675664) – Exadel – Brazil · **73** · 🆕
-- [Pessoa Analista de Suporte de Infraestrutura de TI - Suporte N1 (Remoto) - Afi](https://haszno.com/hu/allasok/kulso/675669) – Starian – Brazil · **73** · 🆕
 
 ## +A Educação (1)
 
@@ -483,7 +479,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Analista de Dados PL](https://haszno.com/hu/allasok/kulso/675637) – Brazil · **70** · 🆕
+- [Analista de Dados PL](https://haszno.com/hu/allasok/kulso/675637) – Brazil · **70**
 
 ## EPI-USE (2)
 
@@ -529,7 +525,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Lead DevOps Software Engineer](https://haszno.com/hu/allasok/kulso/675664) – Brazil · **73** · 🆕
+- [Lead DevOps Software Engineer](https://haszno.com/hu/allasok/kulso/675664) – Brazil · **73**
 - [Product DevOps Engineer (Azure, Terraform, AKS)](https://haszno.com/hu/allasok/kulso/657427) – Brazil · **73**
 
 ## Extractta (1)
@@ -698,7 +694,7 @@ Haszno Score: **73**/100
 
 - [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/684413) – Brazil · **73** · 🆕
 - [Senior Automation and Integration Engineer II](https://haszno.com/hu/allasok/kulso/680020) – Brazil · **73** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/675614) – Brazil · **73** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/675614) – Brazil · **73**
 
 ## Hand Talk by Sorenson (1)
 
@@ -1204,7 +1200,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Pessoa Analista de Suporte de Infraestrutura de TI - Suporte N1 (Remoto) - Afi](https://haszno.com/hu/allasok/kulso/675669) – Brazil · **73** · 🆕
+- [Pessoa Analista de Suporte de Infraestrutura de TI - Suporte N1 (Remoto) - Afi](https://haszno.com/hu/allasok/kulso/675669) – Brazil · **73**
 - [Pessoa Assistente de Customer Success (Remoto) - Afirmativa para PcD - 7872](https://haszno.com/hu/allasok/kulso/631210) – Brazil · **73**
 
 ## Starta (1)

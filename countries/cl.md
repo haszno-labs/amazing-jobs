@@ -1,12 +1,8 @@
 # Chile
 
-19 open jobs · 13 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+19 open jobs · 13 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Asesor de ventas / Trabaja desde casa/ Turno Mañana/ Gana hasta s/2500 - Postula](https://haszno.com/hu/allasok/kulso/675626) – GEA Internacional – Chile · **77** · 🆕
 
 ## BairesDev (1)
 
@@ -44,7 +40,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Asesor de ventas / Trabaja desde casa/ Turno Mañana/ Gana hasta s/2500 - Postula](https://haszno.com/hu/allasok/kulso/675626) – Chile · **77** · 🆕
+- [Asesor de ventas / Trabaja desde casa/ Turno Mañana/ Gana hasta s/2500 - Postula](https://haszno.com/hu/allasok/kulso/675626) – Chile · **77**
 
 ## Imagemaker (3)
 

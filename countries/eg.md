@@ -1,19 +1,18 @@
 # Egypt – Egyiptom
 
-20 open jobs · 18 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
+20 open jobs · 18 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Operation Manager - Egypt](https://haszno.com/hu/allasok/kulso/680097) – Dawam Business Solutions – Egypt · **70** · 🆕
-- [Full Stack Engineer (Frontend-Leaning)](https://haszno.com/hu/allasok/kulso/675610) – RE Partners – Egypt · **70** · 🆕
 
 ## Believe (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Project Manager (Based in Lebanon, Egypt or Morocco)](https://haszno.com/hu/allasok/kulso/521309) – Egypt, Lebanon, Morocco · **65**
+- [Project Manager (Based in Lebanon, Egypt or Morocco)](https://haszno.com/hu/allasok/kulso/521309) – Egypt, Lebanon, Morocco · **63**
 
 ## BlackStone eIT (1)
 
@@ -99,7 +98,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Full Stack Engineer (Frontend-Leaning)](https://haszno.com/hu/allasok/kulso/675610) – Egypt · **70** · 🆕
+- [Full Stack Engineer (Frontend-Leaning)](https://haszno.com/hu/allasok/kulso/675610) – Egypt · **70**
 
 ## Rebootmonkey (1)
 

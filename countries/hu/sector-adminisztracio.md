@@ -1,16 +1,14 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-354 open jobs · 247 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+351 open jobs · 244 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [szenior gépjármű kárügyintéző](https://haszno.com/hu/allasok/kulso/678529) – K H Biztosito Zartkoruen Mukodo Reszvenytarsasag – Budapest · **81** · 🆕
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/678602) – Uni Smart Iskolaszövetkezet – Budapest · **83** · 🆕
 - [Export és notifikációs ügyintéző](https://haszno.com/hu/allasok/kulso/678561) – Alteo Nyrt. – Kistarcsa · **83** · 🆕
-- [Beruházási ügyintéző](https://haszno.com/hu/allasok/kulso/687536) – Budakalaszi Polgarmesteri Hivatal – Budakalasz · **78** · 🆕
-- [Irodavezető](https://haszno.com/hu/allasok/kulso/687656) – Balogh Teszta Zrt. – Tiszakecske · **78** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -127,7 +125,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Irodavezető](https://haszno.com/hu/allasok/kulso/687656) – Tiszakecske · **78** · 🆕
+- [Irodavezető](https://haszno.com/hu/allasok/kulso/687656) – Tiszakecske · **78**
 
 ## Bardi Auto Zrt. (3)
 
@@ -209,7 +207,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Beruházási ügyintéző](https://haszno.com/hu/allasok/kulso/687536) – Budakalasz · **78** · 🆕
+- [Beruházási ügyintéző](https://haszno.com/hu/allasok/kulso/687536) – Budakalasz · **78**
 
 ## Budapest Fovaros Kormanyhivatala (4)
 
@@ -690,12 +688,6 @@ Haszno Score: **78**/100
 
 - [Expedíciós Munkatárs](https://haszno.com/hu/allasok/kulso/499232) – Budapest · **78**
 
-## Jabil (1)
-
-Haszno Score: **63**/100
-
-- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/471151) – Hungary · **63**
-
 ## Joker Karrier Iskolaszövetkezet (1)
 
 Haszno Score: **78**/100
@@ -946,12 +938,6 @@ Haszno Score: **69**/100
 
 - [PMO Adminisztrátor](https://haszno.com/hu/allasok/kulso/494638) – Hungary · **63**
 - [Talent acquisition partner](https://haszno.com/hu/allasok/kulso/483563) – Hungary · remote · **74**
-
-## METRO Magyarország (1)
-
-Haszno Score: **60**/100
-
-- [Toborzó munkatárs](https://haszno.com/hu/allasok/kulso/471147) – Hungary · **60**
 
 ## Mind-Diák Iskolaszövetkezet (30)
 
@@ -1275,12 +1261,6 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [HR Generalista (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589204) – Lukacshaza · **80**
-
-## Semmelweis University (1)
-
-Haszno Score: **72**/100
-
-- [titkársági ügyintéző](https://haszno.com/hu/allasok/kulso/471154) – Hungary · **72**
 
 ## Spa Operator Kft. (1)
 
