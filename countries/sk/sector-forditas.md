@@ -144,7 +144,7 @@ Haszno Score: **84**/100
 
 ## Welo Global (2)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63**
-- [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **63**
+- [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **61**

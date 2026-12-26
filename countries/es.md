@@ -83,9 +83,9 @@ Haszno Score: **75**/100
 
 ## Bjak (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/516715) – Spain · remote · **74**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/516715) – Spain · remote · **72**
 
 ## Boston Scientific (1)
 
@@ -108,9 +108,9 @@ Haszno Score: **69**/100
 
 ## Cross River (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/516719) – Spain · remote · **73**
+- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/516719) – Spain · remote · **71**
 
 ## Crowdstrike (1)
 
@@ -141,7 +141,7 @@ Haszno Score: **77**/100
 Haszno Score: **76**/100
 
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/642612) – Spain · remote · **78**
-- [Global Senior Sales Operations Growth Specialist](https://haszno.com/hu/allasok/kulso/516720) – Spain · remote · **78**
+- [Global Senior Sales Operations Growth Specialist](https://haszno.com/hu/allasok/kulso/516720) – Spain · remote · **76**
 - [Senior Engineering Manager – Payments (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/459841) – Spain · remote · **73**
 
 ## Domingo Alonso Group (1)

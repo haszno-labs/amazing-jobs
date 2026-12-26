@@ -3072,6 +3072,12 @@ Haszno Score: **76**/100
 - [Senior Java Architect](https://haszno.com/hu/allasok/kulso/593756) – Budapest · **76**
 - [Java Tech Lead (Fintech – Hibrid - Contractor)](https://haszno.com/hu/allasok/kulso/593746) – Budapest · **78**
 
+## TotalEnergies (1)
+
+Haszno Score: **73**/100
+
+- [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **73**
+
 ## Tovabb Elni Egyesulet (3)
 
 Haszno Score: **75**/100
@@ -3291,12 +3297,11 @@ Haszno Score: **80**/100
 - [Sales Manager, Hungary - Japanspecialist](https://haszno.com/hu/allasok/kulso/629721) – Budapest · **83**
 - [Long Distance Coach Coordinator](https://haszno.com/hu/allasok/kulso/499420) – Budapest · **76**
 
-## Turbine Ltd. (2)
+## Turbine (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/645974) – Budapest · **73**
-- [Scientific Project Manager](https://haszno.com/hu/allasok/kulso/433350) – Hungary · remote · **76**
 
 ## Tutti Kft. (1)
 

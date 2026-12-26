@@ -5032,6 +5032,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
+- [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/685265) – Bratislava · **74** · 🆕
 - [Aplikačný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/650944) – Bratislava · **74**
 - [Prémiový bankár – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639170) – Bratislava · **76**
 - [Poradca senior - ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639169) – Bratislava · **74**
@@ -5051,7 +5052,6 @@ Haszno Score: **72**/100
 - [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – Dolný Kubín · **76**
 - [Klientsky pracovník pre Poštovú banku - Žilina (M/Ž)](https://haszno.com/hu/allasok/kulso/607498) – Žilina · **76**
 - [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/607497) – Čadca · **76**
-- [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/592741) – Bratislava · **65**
 - [Business architekt pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/592402) – Bratislava · **69**
 - [Junior DWH pre ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/592348) – Bratislava · **71**
 - [Dátový inžinier pre platformu Rainbow (m/ž)](https://haszno.com/hu/allasok/kulso/592286) – Bratislava · **69**

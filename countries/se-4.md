@@ -1,10 +1,16 @@
 # Sweden – Svédország
 
-11,020 open jobs · 2,466 companies · Haszno Score 74/100 · 🆕 102 new in 24 h
+11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 105 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
+
+## Sveland Djurförsäkringar, ömsesidigt (1)
+
+Haszno Score: **69**/100
+
+- [Försäkringsrådgivare-/förmedlare av djurförsäkringar](https://haszno.com/hu/allasok/kulso/606131) – Lund · **69**
 
 ## Svenljunga kommun (3)
 

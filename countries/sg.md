@@ -25,9 +25,9 @@ Haszno Score: **67**/100
 
 ## Airalo (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Partnerships Sales Director - APAC](https://haszno.com/hu/allasok/kulso/520880) – Singapore · remote · **78**
+- [Partnerships Sales Director - APAC](https://haszno.com/hu/allasok/kulso/520880) – Singapore · remote · **76**
 
 ## Bjak (8)
 
@@ -268,17 +268,17 @@ Haszno Score: **68**/100
 
 ## Sea (3)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/673597) – Singapore · **66**
-- [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Singapore · **66**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Singapore · **66**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/673597) – Singapore · **68**
+- [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Singapore · **68**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Singapore · **68**
 
 ## Temporal Technologies (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **75**
+- [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **73**
 
 ## TikTok (3)
 

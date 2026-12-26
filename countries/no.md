@@ -1,6 +1,6 @@
 # Norway – Norvégia
 
-14 open jobs · 11 companies · Haszno Score 72/100
+14 open jobs · 11 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -63,9 +63,9 @@ Haszno Score: **69**/100
 
 ## Welo Global (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Ads Quality Rater - Norwegian (Norway)](https://haszno.com/hu/allasok/kulso/516733) – Norway · remote · **63**
+- [Ads Quality Rater - Norwegian (Norway)](https://haszno.com/hu/allasok/kulso/516733) – Norway · remote · **61**
 
 ## Zscaler (1)
 

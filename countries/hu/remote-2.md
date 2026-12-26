@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,649 open jobs · 1,304 companies · Haszno Score 73/100 · 🆕 51 new in 24 h
+3,640 open jobs · 1,300 companies · Haszno Score 73/100 · 🆕 50 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -278,17 +278,11 @@ Haszno Score: **68**/100
 
 - [Business Development Manager EMS \| Europe](https://haszno.com/hu/allasok/kulso/307773) – remote · **68**
 
-## Tensorlake (1)
-
-Haszno Score: **68**/100
-
-- [Senior Product Engineer](https://haszno.com/hu/allasok/kulso/185230) – remote · **68**
-
 ## Tenstorrent (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Director, Business Development - EMEA](https://haszno.com/hu/allasok/kulso/163438) – remote · **75**
+- [Director, Business Development - EMEA](https://haszno.com/hu/allasok/kulso/163438) – remote · **71**
 
 ## Terraformation (1)
 
@@ -529,7 +523,7 @@ Haszno Score: **76**/100
 
 - [Financial Translator (Slovenian &lt;-&gt; English)](https://haszno.com/hu/allasok/kulso/664539) – Austria, Hungary, Italy · remote · **81**
 - [Freelance Full-Time English into Simplified Chinese (China) CTD Module Language](https://haszno.com/hu/allasok/kulso/650381) – remote · **83**
-- [Player Support Agent (Korean)](https://haszno.com/hu/allasok/kulso/516104) – remote · **85**
+- [Player Support Agent (Korean)](https://haszno.com/hu/allasok/kulso/516104) – remote · **83**
 - [TransPerfect \| Spanish into Latvian Freelance Linguist](https://haszno.com/hu/allasok/kulso/516096) – remote · **75**
 - [Freelance English into Tajik - Technical](https://haszno.com/hu/allasok/kulso/416151) – remote · **81**
 - [Player Support Agent (German) - Remote](https://haszno.com/hu/allasok/kulso/297858) – remote · **80**
@@ -1008,7 +1002,7 @@ Haszno Score: **77**/100
 Haszno Score: **74**/100
 
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/473180) – remote · **78**
-- [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **73**
+- [Senior Operations Manager](https://haszno.com/hu/allasok/kulso/348995) – remote · **68**
 - [Property Management Assistant](https://haszno.com/hu/allasok/kulso/233142) – remote · **73**
 - [Accounting Manager](https://haszno.com/hu/allasok/kulso/231859) – remote · **73**
 - [Accountant](https://haszno.com/hu/allasok/kulso/231819) – remote · **75**
@@ -1387,7 +1381,7 @@ Haszno Score: **78**/100
 - [Market Services Customer Technical Project Manager](https://haszno.com/hu/allasok/kulso/538196) – remote · **83**
 - [Senior PHP Symfony Developer](https://haszno.com/hu/allasok/kulso/531870) – remote · **83**
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/403577) – remote · **81**
-- [Business Analyst/Manual Tester](https://haszno.com/hu/allasok/kulso/399289) – remote · **76**
+- [Business Analyst/Manual Tester](https://haszno.com/hu/allasok/kulso/399289) – remote · **73**
 - [Subscriber Management - Integration Engineer](https://haszno.com/hu/allasok/kulso/394059) – remote · **78**
 - [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/394057) – remote · **73**
 - [Project Manager (French Speaker)](https://haszno.com/hu/allasok/kulso/335430) – remote · **78**
@@ -1509,13 +1503,13 @@ Haszno Score: **70**/100
 
 ## X2 Nations (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Python Resource Request - EU region with American Working Hours](https://haszno.com/hu/allasok/kulso/214220) – remote · **75**
 - [Clustering &amp; Pacemaker Expertise](https://haszno.com/hu/allasok/kulso/174767) – remote · **73**
 - [SAP ABAP Consultant Generative AI SDK Development - Germany](https://haszno.com/hu/allasok/kulso/173904) – remote · **75**
 - [Junior Planisware Configuration](https://haszno.com/hu/allasok/kulso/167493) – remote · **75**
-- [AvantGard Quantum IT Analyst](https://haszno.com/hu/allasok/kulso/163437) – remote · **67**
+- [AvantGard Quantum IT Analyst](https://haszno.com/hu/allasok/kulso/163437) – remote · **63**
 
 ## XBOW (1)
 
@@ -1689,12 +1683,6 @@ Haszno Score: **71**/100
 Haszno Score: **71**/100
 
 - [Product Manager (Ecommerce Apps)](https://haszno.com/hu/allasok/kulso/63546) – remote · **71**
-
-## ZOLL Medical (1)
-
-Haszno Score: **67**/100
-
-- [Senior Oracle Cloud Architect](https://haszno.com/hu/allasok/kulso/2727) – remote · **67**
 
 ## Zoom (1)
 

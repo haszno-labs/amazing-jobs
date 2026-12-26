@@ -1,11 +1,12 @@
 # Budapest · Hungary – Magyarország
 
-1,487 open jobs · 662 companies · Haszno Score 79/100 · 🆕 49 new in 24 h
+1,489 open jobs · 662 companies · Haszno Score 79/100 · 🆕 50 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (50)
 
+- [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Festo – Budapest · **80** · 🆕
 - [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – MOL Group – Budapest · **82** · 🆕
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/682446) – Canonical – Budapest · remote · **81** · 🆕
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – MOL Group – Budapest · **80** · 🆕
@@ -45,8 +46,7 @@
 - [Full stack fejlesztő](https://haszno.com/hu/allasok/kulso/678624) – Lupus Business Solutions Kft. – Budapest · **78** · 🆕
 - [Aneszteziológiai szakasszisztens](https://haszno.com/hu/allasok/kulso/678572) – Medicare Zrt. – Budapest · **88** · 🆕
 - [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685161) – EWOR – Budapest, Hungary · remote · **91** · 🆕
-- [Sürgősségi ápoló](https://haszno.com/hu/allasok/kulso/678574) – Medicare Zrt. – Budapest · **88** · 🆕
-- … 9 more, marked 🆕 in the company list (all parts)
+- … 10 more, marked 🆕 in the company list (all parts)
 
 ## A.P. Moller - Maersk (1)
 
@@ -765,11 +765,12 @@ Haszno Score: **78**/100
 
 - [Vállalkozási és ajánlatadási menedzser](https://haszno.com/hu/allasok/kulso/678523) – Budapest · **78** · 🆕
 
-## Bunge Zrt. (5)
+## Bunge Zrt. (6)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Budapest · **75**
+- [Junior Trader - Budapest (HU) or Novi Sad (SRB)](https://haszno.com/hu/allasok/kulso/685794) – Budapest · **76**
+- [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Budapest · **78**
 - [Commodity Trader (Vegetable Oil)](https://haszno.com/hu/allasok/kulso/650766) – Budapest · **85**
 - [Protein Trader](https://haszno.com/hu/allasok/kulso/650764) – Budapest · **85**
 - [Operations Technology &amp; Automation Manager](https://haszno.com/hu/allasok/kulso/499305) – Budapest · **83**
@@ -1483,10 +1484,11 @@ Haszno Score: **75**/100
 
 - [Karbantartó, szakkarbantartó](https://haszno.com/hu/allasok/kulso/375326) – Budapest · **75**
 
-## Esko (3)
+## Esko (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Manager Agentic AI](https://haszno.com/hu/allasok/kulso/685796) – Budapest · remote · **80**
 - [Senior Data Architect](https://haszno.com/hu/allasok/kulso/682438) – Budapest · **78**
 - [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/660401) – Budapest · remote · **80**
 - [Product Manager - AI Services](https://haszno.com/hu/allasok/kulso/641733) – Budapest · remote · **80**
@@ -1613,10 +1615,11 @@ Haszno Score: **77**/100
 
 - [Klub vezető(terápiás munkatárs)-Idősek nappali ellátása](https://haszno.com/hu/allasok/kulso/575282) – Budapest · **77**
 
-## Festo (2)
+## Festo (3)
 
 Haszno Score: **79**/100
 
+- [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Budapest · **80** · 🆕
 - [Létesítménygazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/663238) – Budapest · **78**
 - [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/654664) – Budapest · **80**
 
@@ -2259,12 +2262,11 @@ Haszno Score: **77**/100
 
 - [Tele Sales Intern - German Speaking](https://haszno.com/hu/allasok/kulso/624269) – Budapest · **77**
 
-## Instructure (5)
+## Instructure (4)
 
-Haszno Score: **90**/100
+Haszno Score: **92**/100
 
 - [Customer Service Operations Analyst](https://haszno.com/hu/allasok/kulso/465302) – Budapest, Hungary · remote · **96**
-- [HR Regional Manager (Maternity Leave Coverage)](https://haszno.com/hu/allasok/kulso/224612) – Budapest, Hungary · remote · **83**
 - [Jr. Content Analyst - Hybrid](https://haszno.com/hu/allasok/kulso/92277) – Budapest, Hungary · remote · **91**
 - [Security Platform and Vulnerability Management Specialist](https://haszno.com/hu/allasok/kulso/44083) – Budapest, Hungary · remote · **91**
 - [Senior Software Engineer - Platform Identity (Hybrid)](https://haszno.com/hu/allasok/kulso/44078) – Budapest, Hungary · remote · **89**
@@ -4534,7 +4536,7 @@ Haszno Score: **80**/100
 - [Sales Manager, Hungary - Japanspecialist](https://haszno.com/hu/allasok/kulso/629721) – Budapest · **83**
 - [Long Distance Coach Coordinator](https://haszno.com/hu/allasok/kulso/499420) – Budapest · **76**
 
-## Turbine Ltd. (1)
+## Turbine (1)
 
 Haszno Score: **73**/100
 

@@ -985,22 +985,22 @@ Haszno Score: **76**/100
 
 ## Specsavers (14)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Optical Assistant](https://haszno.com/hu/allasok/kulso/613752) – Hexham · **76**
 - [Optical Assistant Apprentice](https://haszno.com/hu/allasok/kulso/613750) – Coventry · **78**
 - [Optical Assistant](https://haszno.com/hu/allasok/kulso/613697) – Coventry · **76**
 - [Senior Legal Counsel](https://haszno.com/hu/allasok/kulso/613694) – Nottingham · **78**
 - [Senior Legal Counsel](https://haszno.com/hu/allasok/kulso/613692) – Whiteley · **78**
-- [Optometrist](https://haszno.com/hu/allasok/kulso/549106) – Edinburgh · **66**
-- [Optometrist](https://haszno.com/hu/allasok/kulso/549105) – Basingstoke · **76**
-- [Optometrist](https://haszno.com/hu/allasok/kulso/549104) – Dalkeith · **74**
-- [Newly Qualified Optometrist](https://haszno.com/hu/allasok/kulso/548833) – Elgin · **64**
-- [Optometrist](https://haszno.com/hu/allasok/kulso/548832) – Coatbridge · **76**
-- [Dispensing Optician](https://haszno.com/hu/allasok/kulso/548831) – Dumbarton · **76**
-- [Optometrist](https://haszno.com/hu/allasok/kulso/548830) – Glenrothes · **64**
-- [Optometrist](https://haszno.com/hu/allasok/kulso/548829) – Kirkintilloch · **68**
-- [Dispensing Optician](https://haszno.com/hu/allasok/kulso/548828) – Honiton · **76**
+- [Optometrist](https://haszno.com/hu/allasok/kulso/549106) – Edinburgh · **64**
+- [Optometrist](https://haszno.com/hu/allasok/kulso/549105) – Basingstoke · **74**
+- [Optometrist](https://haszno.com/hu/allasok/kulso/549104) – Dalkeith · **72**
+- [Newly Qualified Optometrist](https://haszno.com/hu/allasok/kulso/548833) – Elgin · **62**
+- [Optometrist](https://haszno.com/hu/allasok/kulso/548832) – Coatbridge · **74**
+- [Dispensing Optician](https://haszno.com/hu/allasok/kulso/548831) – Dumbarton · **74**
+- [Optometrist](https://haszno.com/hu/allasok/kulso/548830) – Glenrothes · **62**
+- [Optometrist](https://haszno.com/hu/allasok/kulso/548829) – Kirkintilloch · **66**
+- [Dispensing Optician](https://haszno.com/hu/allasok/kulso/548828) – Honiton · **74**
 
 ## Speechify (2)
 
@@ -1985,7 +1985,7 @@ Haszno Score: **75**/100
 
 ## Turning Point (8)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Recovery Support Worker](https://haszno.com/hu/allasok/kulso/651130) – Bognor Regis · **74**
 - [Non-Medical Prescriber Nurse NMP](https://haszno.com/hu/allasok/kulso/608661) – Slough · **76**
@@ -1993,7 +1993,7 @@ Haszno Score: **77**/100
 - [Non-Medical Prescriber, Nurse or Pharmacist Prescriber](https://haszno.com/hu/allasok/kulso/555130) – Chelsea · **76**
 - [Drug and Alcohol Client Advisor](https://haszno.com/hu/allasok/kulso/550061) – Manchester · **74**
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **76**
-- [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549107) – Norwich · **78**
+- [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549107) – Norwich · **76**
 - [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **80**
 
 ## Twilio (1)

@@ -1,15 +1,14 @@
 # Portugal – Portugália
 
-56 open jobs · 40 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+56 open jobs · 40 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [German-Speaking Customer Support Specialist - Remote in Portugal](https://haszno.com/hu/allasok/kulso/684510) – Recruityard – Portugal · **70** · 🆕
 - [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – EDP S.A. – Portugalia · **74** · 🆕
 - [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – EDP S.A. – Portugalia · **76** · 🆕
-- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Bain &amp; Company – Lisbon, Portugal · **76** · 🆕
 - [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/670602) – TAP Air Portugal – Portugalia · **64** · 🆕
 
 ## Accenture (1)
@@ -34,13 +33,13 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Lisbon, Portugal · **76** · 🆕
+- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Lisbon, Portugal · **76**
 
 ## Bjak (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/516722) – Portugal · remote · **74**
+- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/516722) – Portugal · remote · **72**
 
 ## BNP Paribas CIB (1)
 
@@ -231,9 +230,9 @@ Haszno Score: **78**/100
 
 ## SingleStore (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/516725) – Portugal · remote · **73**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/516725) – Portugal · remote · **71**
 
 ## Speechify (1)
 

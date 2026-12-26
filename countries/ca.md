@@ -1,6 +1,6 @@
 # Canada – Kanada
 
-358 open jobs · 205 companies · Haszno Score 74/100 · 🆕 31 new in 24 h
+359 open jobs · 206 companies · Haszno Score 74/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -751,9 +751,9 @@ Haszno Score: **75**/100
 
 ## Limbic (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Full-stack Engineer](https://haszno.com/hu/allasok/kulso/520904) – Canada · remote · **73**
+- [Senior Full-stack Engineer](https://haszno.com/hu/allasok/kulso/520904) – Canada · remote · **71**
 
 ## Lincoln Electric (1)
 
@@ -819,6 +819,12 @@ Haszno Score: **74**/100
 
 - [Product Marketing Director](https://haszno.com/hu/allasok/kulso/630841) – Canada · remote · **72**
 - [Senior Software Engineer, GTM Engineering](https://haszno.com/hu/allasok/kulso/630835) – Canada · remote · **76**
+
+## McKesson (1)
+
+Haszno Score: **78**/100
+
+- [Senior Specialist, Agentic AI Engineering](https://haszno.com/hu/allasok/kulso/685801) – Mississauga, Ontario, Canada · **78**
 
 ## Medavie Blue Cross (1)
 
@@ -975,9 +981,9 @@ Haszno Score: **70**/100
 
 ## OpenAI (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [AI Support Engineer - Toronto](https://haszno.com/hu/allasok/kulso/520872) – Canada · remote · **71**
+- [AI Support Engineer - Toronto](https://haszno.com/hu/allasok/kulso/520872) – Canada · remote · **69**
 
 ## OS4 Techno - Services TI (1)
 
@@ -1283,11 +1289,11 @@ Haszno Score: **73**/100
 
 ## Vantage (4)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Engineer](https://haszno.com/hu/allasok/kulso/520849) – Canada · remote · **77**
-- [Staff Engineer](https://haszno.com/hu/allasok/kulso/520847) – Canada · remote · **73**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/520841) – Canada · remote · **77**
+- [Senior Engineer](https://haszno.com/hu/allasok/kulso/520849) – Canada · remote · **75**
+- [Staff Engineer](https://haszno.com/hu/allasok/kulso/520847) – Canada · remote · **71**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/520841) – Canada · remote · **75**
 - [Senior Engineer, AI &amp; Data Platform](https://haszno.com/hu/allasok/kulso/488706) – Canada · remote · **71**
 
 ## Varicent (1)

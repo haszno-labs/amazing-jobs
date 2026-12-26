@@ -143,9 +143,9 @@ Haszno Score: **72**/100
 
 ## Bjak (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Backend Developer](https://haszno.com/hu/allasok/kulso/516714) – Poland · remote · **76**
+- [Backend Developer](https://haszno.com/hu/allasok/kulso/516714) – Poland · remote · **74**
 
 ## Booksy (2)
 
@@ -323,9 +323,9 @@ Haszno Score: **79**/100
 
 ## Housecall Pro (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Software Engineer II - Poland](https://haszno.com/hu/allasok/kulso/516737) – Poland · remote · **78**
+- [Software Engineer II - Poland](https://haszno.com/hu/allasok/kulso/516737) – Poland · remote · **76**
 
 ## InPost (6)
 
@@ -374,9 +374,9 @@ Haszno Score: **74**/100
 - [Elektromonter urządzeń telekomunikacyjnych](https://haszno.com/hu/allasok/kulso/548911) – Polonia · **74**
 - [Elektromechanik pod ziemią](https://haszno.com/hu/allasok/kulso/548910) – Polonia · **74**
 - [Kierowca autobusu](https://haszno.com/hu/allasok/kulso/544985) – Polonia · **74**
-- [Elektrolizerowy metali nieżelaznych - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544981) – Polonia · **76**
-- [Aparatowy oczyszczalni elektrolitu - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544980) – Polonia · **74**
-- [Ślusarz remontowy urządzeń energetycznych](https://haszno.com/hu/allasok/kulso/544979) – Polonia · **76**
+- [Elektrolizerowy metali nieżelaznych - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544981) – Polonia · **74**
+- [Aparatowy oczyszczalni elektrolitu - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544980) – Polonia · **72**
+- [Ślusarz remontowy urządzeń energetycznych](https://haszno.com/hu/allasok/kulso/544979) – Polonia · **74**
 
 ## Knowit Group (4)
 
@@ -1024,10 +1024,10 @@ Haszno Score: **73**/100
 
 ## Welo Global (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Alpheratz Project - Polish (Poland) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572728) – Poland · remote · **81**
-- [Ads Quality Rater – Język polski (Polska)](https://haszno.com/hu/allasok/kulso/516729) – Poland · remote · **59**
+- [Ads Quality Rater – Język polski (Polska)](https://haszno.com/hu/allasok/kulso/516729) – Poland · remote · **57**
 
 ## Welocalize (1)
 

@@ -1,10 +1,16 @@
 # Sweden – Svédország
 
-11,020 open jobs · 2,466 companies · Haszno Score 74/100 · 🆕 102 new in 24 h
+11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 105 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
+
+## Göstases AB (1)
+
+Haszno Score: **68**/100
+
+- [Kock på heltid till Göstases i Strömstad](https://haszno.com/hu/allasok/kulso/542189) – Strömstad · **68**
 
 ## Göteborg Energi Aktiebolag (2)
 
@@ -4661,7 +4667,7 @@ Haszno Score: **71**/100
 - [Sektionschef Projekt Kiruna Gruva och projektchef Nya Kiruna](https://haszno.com/hu/allasok/kulso/542756) – Kiruna · **67**
 - [Department manager Mining Technology](https://haszno.com/hu/allasok/kulso/541528) – Kiruna · **69**
 - [Mine Planning Engineer within Mine Planning](https://haszno.com/hu/allasok/kulso/541479) – Gällivare · **67**
-- [Mine Geologist - Digitalisation in Mine Geology](https://haszno.com/hu/allasok/kulso/541146) – Kiruna · **69**
+- [Mine Geologist - Digitalisation in Mine Geology](https://haszno.com/hu/allasok/kulso/541146) – Kiruna · **67**
 
 ## Luotea FM AB (2)
 

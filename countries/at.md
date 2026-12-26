@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-334 open jobs · 48 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+335 open jobs · 48 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Red Bull GmbH – Austria · **84** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/683054) – SPAR Österreich – Austria · **76** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/683059) – SPAR Österreich – Austria · **76** · 🆕
 - [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Andritz Group – Austria · **74** · 🆕
@@ -79,10 +80,10 @@ Haszno Score: **73**/100
 
 ## ecosio (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/529710) – Austria · **75**
-- [Senior Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/516713) – Austria · remote · **85**
+- [Senior Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/516713) – Austria · remote · **83**
 
 ## ENGEL Österreich - Wir sind ENGEL (1)
 
@@ -335,10 +336,11 @@ Haszno Score: **75**/100
 - [Práce v zámeckém hotelu v Rakousku – recepční, pomocný kuchař/ka, samostatný kuchař/ka](https://haszno.com/hu/allasok/kulso/581907) – Baden, Rakúsko · **77**
 - [MICE Sales &amp; Operations Manager / Koordinator (m/w/d)](https://haszno.com/hu/allasok/kulso/576288) – Baden, Österreich · **71**
 
-## Red Bull GmbH (22)
+## Red Bull GmbH (23)
 
 Haszno Score: **82**/100
 
+- [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Austria · **84** · 🆕
 - [(Junior) Marketing Controller](https://haszno.com/hu/allasok/kulso/683086) – Austria · **84**
 - [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/645458) – Austria · **84**
 - [IT Security Manager – Global Infrastructure](https://haszno.com/hu/allasok/kulso/645448) – Austria · **86**
@@ -541,7 +543,7 @@ Haszno Score: **68**/100
 
 ## Voestalpine (20)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Jira und Confluence Cloud Expert\:in](https://haszno.com/hu/allasok/kulso/622058) – Austria · **71**
 - [Teamleitung Personalabrechnung](https://haszno.com/hu/allasok/kulso/622056) – Austria · **69**
@@ -557,19 +559,19 @@ Haszno Score: **72**/100
 - [Mitarbeiter\:in Verpackungsfertigung/Instandhaltung](https://haszno.com/hu/allasok/kulso/548909) – Austria · **72**
 - [Study &amp; Work\: Junior Consultant mit AI-Affinität](https://haszno.com/hu/allasok/kulso/548704) – Austria · **72**
 - [Metalltechniker\:in / Servicetechniker\:in](https://haszno.com/hu/allasok/kulso/548702) – Austria · **72**
-- [Arbeitsmediziner\:in](https://haszno.com/hu/allasok/kulso/544977) – Austria · **74**
-- [SAP Inhouse MM Consultant &amp; Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/544976) – Austria · **78**
-- [SAP Inhouse Consultant TM – Application Support (m/w/d)](https://haszno.com/hu/allasok/kulso/544975) – Austria · **78**
-- [Junior SAP Inhouse Consultant &amp; Developer EAM (m/w/d)](https://haszno.com/hu/allasok/kulso/544974) – Austria · **74**
-- [Leiter\:in Produktionsplanung &amp; Fertigungssteuerung…](https://haszno.com/hu/allasok/kulso/544973) – Austria · **74**
+- [Arbeitsmediziner\:in](https://haszno.com/hu/allasok/kulso/544977) – Austria · **72**
+- [SAP Inhouse MM Consultant &amp; Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/544976) – Austria · **76**
+- [SAP Inhouse Consultant TM – Application Support (m/w/d)](https://haszno.com/hu/allasok/kulso/544975) – Austria · **76**
+- [Junior SAP Inhouse Consultant &amp; Developer EAM (m/w/d)](https://haszno.com/hu/allasok/kulso/544974) – Austria · **72**
+- [Leiter\:in Produktionsplanung &amp; Fertigungssteuerung…](https://haszno.com/hu/allasok/kulso/544973) – Austria · **72**
 - [Cyber Security Operations Expert - SOC (m/w/d)](https://haszno.com/hu/allasok/kulso/544972) – Austria · **74**
 
 ## Welo Global (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/593037) – Austria · **75**
-- [Ads Quality Rater – German (Austria)](https://haszno.com/hu/allasok/kulso/516730) – Austria · remote · **59**
+- [Ads Quality Rater – German (Austria)](https://haszno.com/hu/allasok/kulso/516730) – Austria · remote · **57**
 
 ## Wesconi s.r.o. (1)
 

@@ -437,12 +437,12 @@ Haszno Score: **70**/100
 
 ## RFA (4)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior Service Desk Engineer](https://haszno.com/hu/allasok/kulso/520856) – Philippines · remote · **77**
-- [Service Desk Engineer](https://haszno.com/hu/allasok/kulso/520854) – Philippines · remote · **77**
-- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/520850) – Philippines · remote · **77**
-- [SOC Analyst](https://haszno.com/hu/allasok/kulso/520842) – Philippines · remote · **77**
+- [Senior Service Desk Engineer](https://haszno.com/hu/allasok/kulso/520856) – Philippines · remote · **75**
+- [Service Desk Engineer](https://haszno.com/hu/allasok/kulso/520854) – Philippines · remote · **75**
+- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/520850) – Philippines · remote · **75**
+- [SOC Analyst](https://haszno.com/hu/allasok/kulso/520842) – Philippines · remote · **75**
 
 ## Rundoo (1)
 
@@ -567,11 +567,11 @@ Haszno Score: **70**/100
 
 ## Who Gives A Crap (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Accounts Receivable &amp; Payable Lead](https://haszno.com/hu/allasok/kulso/670307) – Philippines · remote · **74**
 - [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/529704) – Philippines · **68**
-- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/520828) – Philippines · remote · **71**
+- [Payroll Coordinator (Freelance/Part-time)](https://haszno.com/hu/allasok/kulso/520828) – Philippines · remote · **69**
 
 ## WilsonHCG EMEA Ltd (1)
 

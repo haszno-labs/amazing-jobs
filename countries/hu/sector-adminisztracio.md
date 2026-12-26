@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-347 open jobs · 242 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+346 open jobs · 241 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -664,12 +664,6 @@ Haszno Score: **63**/100
 Haszno Score: **78**/100
 
 - [HR specialist](https://haszno.com/hu/allasok/kulso/660621) – Székesfehérvár · **78**
-
-## Instructure (1)
-
-Haszno Score: **83**/100
-
-- [HR Regional Manager (Maternity Leave Coverage)](https://haszno.com/hu/allasok/kulso/224612) – Budapest, Hungary · remote · **83**
 
 ## International Justice Mission (1)
 

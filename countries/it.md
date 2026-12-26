@@ -1111,7 +1111,7 @@ Haszno Score: **79**/100
 - [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Italy · remote · **82** · 🆕
 - [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Italy · remote · **82** · 🆕
 - [Pre-Sales Engineer (Sicilia)](https://haszno.com/hu/allasok/kulso/679330) – Italy · remote · **82** · 🆕
-- [Area Sales Manager Central Italy (Lazio and Abruzzo)](https://haszno.com/hu/allasok/kulso/516741) – Italy · remote · **82**
+- [Area Sales Manager Central Italy (Lazio and Abruzzo)](https://haszno.com/hu/allasok/kulso/516741) – Italy · remote · **80**
 - [Area Sales Manager (Toscana,Umbria and Marche)](https://haszno.com/hu/allasok/kulso/455605) – Italy · remote · **75**
 - [Area Sales Manager (Veneto and Sardinia)](https://haszno.com/hu/allasok/kulso/455603) – Italy · remote · **75**
 - [Channel Sales Manager North-Central Italy](https://haszno.com/hu/allasok/kulso/422667) – Italy · remote · **75**

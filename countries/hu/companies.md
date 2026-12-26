@@ -615,13 +615,12 @@ Haszno Score: **70**/100
 
 - [Mérnök-üzletkötő](https://haszno.com/hu/allasok/kulso/185833) – Törökbálint · **70**
 
-## Arista Networks (3)
+## Arista Networks (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Software Engineer - Platform Team - C++ on Linux - Fully remote](https://haszno.com/hu/allasok/kulso/469057) – Hungary · remote · **81**
 - [Software Engineer - Platform Team - C++ on Linux](https://haszno.com/hu/allasok/kulso/243457) – Hungary · remote · **78**
-- [C++ Senior Software Engineer - Linux Kernel](https://haszno.com/hu/allasok/kulso/185228) – Hungary · remote · **76**
 
 ## Arm Hungary Kft. (6)
 
@@ -1903,11 +1902,12 @@ Haszno Score: **73**/100
 
 - [Fürdőüzemi gépész](https://haszno.com/hu/allasok/kulso/467527) – Bukkszek · **73**
 
-## Bunge Zrt. (6)
+## Bunge Zrt. (7)
 
 Haszno Score: **81**/100
 
-- [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Budapest · **75**
+- [Junior Trader - Budapest (HU) or Novi Sad (SRB)](https://haszno.com/hu/allasok/kulso/685794) – Budapest · **76**
+- [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Budapest · **78**
 - [Commodity Trader (Vegetable Oil)](https://haszno.com/hu/allasok/kulso/650766) – Budapest · **85**
 - [Protein Trader](https://haszno.com/hu/allasok/kulso/650764) – Budapest · **85**
 - [Operátor-gépkezelő (Extrakció)](https://haszno.com/hu/allasok/kulso/589197) – Martfu · **80**
@@ -3821,10 +3821,11 @@ Haszno Score: **75**/100
 
 - [Karbantartó, szakkarbantartó](https://haszno.com/hu/allasok/kulso/375326) – Budapest · **75**
 
-## Esko (3)
+## Esko (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Manager Agentic AI](https://haszno.com/hu/allasok/kulso/685796) – Budapest · remote · **80**
 - [Senior Data Architect](https://haszno.com/hu/allasok/kulso/682438) – Budapest · **78**
 - [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/660401) – Budapest · remote · **80**
 - [Product Manager - AI Services](https://haszno.com/hu/allasok/kulso/641733) – Budapest · remote · **80**
@@ -4208,10 +4209,11 @@ Haszno Score: **70**/100
 
 - [Karbantartó mérnök](https://haszno.com/hu/allasok/kulso/300228) – Doc · **70**
 
-## Festo (3)
+## Festo (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Budapest · **80** · 🆕
 - [Létesítménygazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/663238) – Budapest · **78**
 - [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/654664) – Budapest · **80**
 - [CNC Gépkezelő](https://haszno.com/hu/allasok/kulso/526791) – Hungary · **65**
@@ -5945,12 +5947,11 @@ Haszno Score: **78**/100
 
 - [HR specialist](https://haszno.com/hu/allasok/kulso/660621) – Székesfehérvár · **78**
 
-## Instructure (5)
+## Instructure (4)
 
-Haszno Score: **90**/100
+Haszno Score: **92**/100
 
 - [Customer Service Operations Analyst](https://haszno.com/hu/allasok/kulso/465302) – Budapest, Hungary · remote · **96**
-- [HR Regional Manager (Maternity Leave Coverage)](https://haszno.com/hu/allasok/kulso/224612) – Budapest, Hungary · remote · **83**
 - [Jr. Content Analyst - Hybrid](https://haszno.com/hu/allasok/kulso/92277) – Budapest, Hungary · remote · **91**
 - [Security Platform and Vulnerability Management Specialist](https://haszno.com/hu/allasok/kulso/44083) – Budapest, Hungary · remote · **91**
 - [Senior Software Engineer - Platform Identity (Hybrid)](https://haszno.com/hu/allasok/kulso/44078) – Budapest, Hungary · remote · **89**

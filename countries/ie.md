@@ -63,9 +63,9 @@ Haszno Score: **78**/100
 
 ## Bjak (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Mobile Engineer](https://haszno.com/hu/allasok/kulso/516718) – Ireland · remote · **74**
+- [Mobile Engineer](https://haszno.com/hu/allasok/kulso/516718) – Ireland · remote · **72**
 
 ## Blackline Systems Inc (1)
 

@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T01:11:34.900Z</updated>
+  <updated>2026-12-26T03:11:34.651Z</updated>
+  <entry>
+    <title>HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO – SilBi COMPANY s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/685267</id>
+    <link href="https://haszno.com/hu/allasok/kulso/685267"/>
+    <published>2026-12-26T00:00:00.000Z</published>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>HĽADÁME EXTERNÉHO NÁBORÁRA – SRBI A UKRAJINCI – SilBi COMPANY s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/685266</id>
+    <link href="https://haszno.com/hu/allasok/kulso/685266"/>
+    <published>2026-12-26T00:00:00.000Z</published>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>remote · Haszno Score 84/100</summary>
+  </entry>
   <entry>
     <title>Senior AI Engineer – Jimmy Technologies</title>
     <id>https://haszno.com/hu/allasok/kulso/680125</id>
@@ -389,21 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Neratovice · Haszno Score 67/100</summary>
-  </entry>
-  <entry>
-    <title>Pomocná síla v kuchyni – Michal Janák</title>
-    <id>https://haszno.com/hu/allasok/kulso/653485</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653485"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Kutná Hora · Haszno Score 59/100</summary>
-  </entry>
-  <entry>
-    <title>Referent v oddělení protiepidemickém 1 m/ž – Krajská hygienická stanice Karlovarského kraje se sídlem v Karlových Varech</title>
-    <id>https://haszno.com/hu/allasok/kulso/653484</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653484"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Karlovy Vary · Haszno Score 80/100</summary>
   </entry>
 </feed>

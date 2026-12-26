@@ -5,7 +5,31 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/se.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T01:11:34.900Z</updated>
+  <updated>2026-12-26T03:11:34.651Z</updated>
+  <entry>
+    <title>Receptionist – Palmyra klinik AB</title>
+    <id>https://haszno.com/hu/allasok/kulso/685269</id>
+    <link href="https://haszno.com/hu/allasok/kulso/685269"/>
+    <published>2026-12-26T02:18:23.098Z</published>
+    <updated>2026-12-26T02:18:23.098Z</updated>
+    <summary>Helsingborg · Haszno Score 67/100</summary>
+  </entry>
+  <entry>
+    <title>Svetsare till Starke Arvid – Bahusia Personalförmedling AB</title>
+    <id>https://haszno.com/hu/allasok/kulso/685270</id>
+    <link href="https://haszno.com/hu/allasok/kulso/685270"/>
+    <published>2026-12-26T02:10:49.000Z</published>
+    <updated>2026-12-26T02:10:49.000Z</updated>
+    <summary>Uddevalla · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>CAM Engineer till UFAB – Bahusia Personalförmedling AB</title>
+    <id>https://haszno.com/hu/allasok/kulso/685271</id>
+    <link href="https://haszno.com/hu/allasok/kulso/685271"/>
+    <published>2026-12-26T02:08:20.000Z</published>
+    <updated>2026-12-26T02:08:20.000Z</updated>
+    <summary>Uddevalla · Haszno Score 80/100</summary>
+  </entry>
   <entry>
     <title>Undersköterska till Lågtröskelmottagningen – REGION VÄSTMANLAND</title>
     <id>https://haszno.com/hu/allasok/kulso/683038</id>
@@ -381,29 +405,5 @@
     <published>2026-12-25T14:16:14.480Z</published>
     <updated>2026-12-25T14:16:14.480Z</updated>
     <summary>Mellerud · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Tjäna 35 000 SEK/M – Getdet AB</title>
-    <id>https://haszno.com/hu/allasok/kulso/676383</id>
-    <link href="https://haszno.com/hu/allasok/kulso/676383"/>
-    <published>2026-12-25T14:16:14.470Z</published>
-    <updated>2026-12-25T14:16:14.470Z</updated>
-    <summary>Stockholm · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Optikerassistent till Optiker Krister Nilsson i Osby – Optiker Krister Nilsson Aktiebolag</title>
-    <id>https://haszno.com/hu/allasok/kulso/676382</id>
-    <link href="https://haszno.com/hu/allasok/kulso/676382"/>
-    <published>2026-12-25T14:16:14.457Z</published>
-    <updated>2026-12-25T14:16:14.457Z</updated>
-    <summary>Osby · Haszno Score 68/100</summary>
-  </entry>
-  <entry>
-    <title>Jobba Som Innesäljare – Getdet AB</title>
-    <id>https://haszno.com/hu/allasok/kulso/676381</id>
-    <link href="https://haszno.com/hu/allasok/kulso/676381"/>
-    <published>2026-12-25T14:16:14.396Z</published>
-    <updated>2026-12-25T14:16:14.396Z</updated>
-    <summary>Stockholm · Haszno Score 78/100</summary>
   </entry>
 </feed>

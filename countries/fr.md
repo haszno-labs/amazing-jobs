@@ -1,6 +1,6 @@
 # France – Franciaország
 
-675 open jobs · 82 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
+674 open jobs · 82 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -194,7 +194,7 @@ Haszno Score: **70**/100
 
 - [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – France · **70** · 🆕
 
-## Dust (14)
+## Dust (13)
 
 Haszno Score: **82**/100
 
@@ -205,7 +205,6 @@ Haszno Score: **82**/100
 - [Account Executive - (Strategic)](https://haszno.com/hu/allasok/kulso/162198) – Paris · **82**
 - [Partner Account Manager, Solution Partners](https://haszno.com/hu/allasok/kulso/162197) – Paris · **77**
 - [Senior Talent Partner, Tech](https://haszno.com/hu/allasok/kulso/162196) – Paris · **84**
-- [Product Marketer](https://haszno.com/hu/allasok/kulso/162193) – Paris · **72**
 - [GTM Lead, France - SMB/MM](https://haszno.com/hu/allasok/kulso/162191) – Paris · **84**
 - [User Researcher](https://haszno.com/hu/allasok/kulso/162190) – Paris · **84**
 - [People &amp; Workplace Experience Manager](https://haszno.com/hu/allasok/kulso/162189) – Paris · **72**
@@ -601,10 +600,10 @@ Haszno Score: **76**/100
 
 ## Mozilla (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **78**
-- [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **78**
+- [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **76**
 - [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/477265) – France · **70**
 - [Staff Security Vulnerability Management Engineer](https://haszno.com/hu/allasok/kulso/477264) – France · **70**
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/426970) – France · remote · **73**

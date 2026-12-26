@@ -399,10 +399,10 @@ Haszno Score: **65**/100
 
 ## Smartsheet (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Product Readiness Manager (Remote eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/674875) – Bulgaria · remote · **78** · 🆕
-- [Manager, Engineering (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/516727) – Bulgaria · remote · **78**
+- [Manager, Engineering (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/516727) – Bulgaria · remote · **76**
 
 ## SoftwareOne (1)
 

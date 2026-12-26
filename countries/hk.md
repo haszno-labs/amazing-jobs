@@ -56,6 +56,6 @@ Haszno Score: **65**/100
 
 ## Zscaler (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Account Executive - Majors](https://haszno.com/hu/allasok/kulso/520843) – Hong Kong SAR China · remote · **78**
+- [Account Executive - Majors](https://haszno.com/hu/allasok/kulso/520843) – Hong Kong SAR China · remote · **76**

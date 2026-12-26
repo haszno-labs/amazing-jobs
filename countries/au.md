@@ -304,9 +304,9 @@ Haszno Score: **70**/100
 
 ## Socket (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/520895) – Australia · remote · **71**
+- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/520895) – Australia · remote · **69**
 
 ## Spill (1)
 
@@ -372,9 +372,9 @@ Haszno Score: **65**/100
 
 ## WorkWave (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/520866) – Australia · remote · **78**
+- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/520866) – Australia · remote · **76**
 
 ## Zone &amp;\#038; Co (1)
 
@@ -384,7 +384,7 @@ Haszno Score: **76**/100
 
 ## Zscaler (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Australia · remote · **85** · 🆕
-- [Account Executive](https://haszno.com/hu/allasok/kulso/520851) – Australia · remote · **80**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/520851) – Australia · remote · **78**

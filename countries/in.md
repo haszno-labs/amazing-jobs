@@ -1,11 +1,12 @@
 # India
 
-267 open jobs · 186 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
+268 open jobs · 187 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/685806) – Nextpower – Hyderabad, Telangana, India · **76** · 🆕
 - [Senior Statistical Programmer FSP](https://haszno.com/hu/allasok/kulso/684432) – Cytel – India · **70** · 🆕
 - [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/684451) – NextGen Healthcare – India · **73** · 🆕
 - [Sr. Staff Data Engineer](https://haszno.com/hu/allasok/kulso/684478) – NextGen Healthcare – India · **73** · 🆕
@@ -763,6 +764,12 @@ Haszno Score: **73**/100
 
 - [Sr. Staff Data Engineer](https://haszno.com/hu/allasok/kulso/684478) – India · **73** · 🆕
 - [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/684451) – India · **73** · 🆕
+
+## Nextpower (1)
+
+Haszno Score: **76**/100
+
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/685806) – Hyderabad, Telangana, India · **76** · 🆕
 
 ## Novatus Global Ltd (1)
 

@@ -1,23 +1,23 @@
 # Hungary – Magyarország
 
-4,450 open jobs · 1,819 companies · Haszno Score 77/100 · 🆕 100 new in 24 h
+4,451 open jobs · 1,820 companies · Haszno Score 77/100 · 🆕 101 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,649)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,640)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,487 | 49 |
+| [Budapest](hu/city-budapest.md) | 1,489 | 50 |
 | [Debrecen](hu/city-debrecen.md) | 109 | 2 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 78 | 3 |
 | [Miskolc](hu/city-miskolc.md) | 70 | 1 |
 | [Győr](hu/city-gyor.md) | 67 | 1 |
 | [Kecskemét](hu/city-kecskemet.md) | 51 | 5 |
-| [Budaörs](hu/city-budaors.md) | 49 |  |
+| [Budaörs](hu/city-budaors.md) | 50 |  |
 | [Szeged](hu/city-szeged.md) | 46 |  |
 | [Pécs](hu/city-pecs.md) | 44 |  |
 | [Veszprém](hu/city-veszprem.md) | 38 | 1 |
@@ -40,19 +40,19 @@
 | [Üllő](hu/city-ullo.md) | 16 | 1 |
 | [Érd](hu/city-erd.md) | 15 | 1 |
 | [Other places – Többi település](hu/city-other.md) | 1,014 | 14 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,007 | 12 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 1,005 | 12 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 567 | 7 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 541 | 17 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 541 | 18 |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 464 | 4 |
-| [IT](hu/sector-it.md) | 380 | 11 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 379 | 14 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 381 | 14 |
+| [IT](hu/sector-it.md) | 379 | 11 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 367 | 10 |
-| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 347 | 5 |
+| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 346 | 5 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 302 | 12 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 296 | 4 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 216 | 3 |
@@ -64,13 +64,14 @@
 | [Education – Oktatás](hu/sector-oktatas.md) | 82 | 3 |
 | [Legal – Jog](hu/sector-jog.md) | 64 |  |
 | [Cleaning – Takarítás](hu/sector-takaritas.md) | 51 | 2 |
-| [AI – MI](hu/sector-ai.md) | 45 | 1 |
+| [AI – MI](hu/sector-ai.md) | 46 | 1 |
 | [Translation – Fordítás](hu/sector-forditas.md) | 35 |  |
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 27 |  |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (100)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (101)
 
+- [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Festo – Budapest · **80** · 🆕
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/683022) – Humán Centrum Kft. – Gyál · **84** · 🆕
 - [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – MOL Group – Budapest · **82** · 🆕
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/682446) – Canonical – Budapest · remote · **81** · 🆕
@@ -110,5 +111,4 @@
 - [Szenior TAO tanácsadó](https://haszno.com/hu/allasok/kulso/678687) – Rsm Hungary Zrt. – Budapest · **83** · 🆕
 - [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dorko – Dunakeszi · **70** · 🆕
 - [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Filmlogistics B V Magyarországi Fióktelepe – Veszprém · **78** · 🆕
-- [Lakossági banki tanácsadó, pénzkezelő (XIX. kerület, KÖKI Bevásárlóközpont)](https://haszno.com/hu/allasok/kulso/678539) – Cib Bank Zrt. – Budapest · **85** · 🆕
-- … 60 more, marked 🆕 in [the company list](hu/companies.md)
+- … 61 more, marked 🆕 in [the company list](hu/companies.md)

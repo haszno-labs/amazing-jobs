@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,209 open jobs · 3,545 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+10,209 open jobs · 3,545 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,421)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,412)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,399 | 2 |
+| [Bratislava](sk/city-bratislava.md) | 2,399 | 3 |
 | [Košice](sk/city-kosice.md) | 513 |  |
 | [Nitra](sk/city-nitra.md) | 353 |  |
 | [Trnava](sk/city-trnava.md) | 271 |  |
@@ -110,7 +110,7 @@
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 355 |  |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,507 | 4 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,048 | 2 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,048 | 3 |
 | [Marketing](sk/sector-marketing.md) | 843 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 709 | 2 |
 | [IT](sk/sector-it.md) | 522 | 1 |
@@ -131,8 +131,9 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/685265) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [Dentálna hygienička / dentálny hygienik](https://haszno.com/hu/allasok/kulso/683025) – DENTAKRA s.r.o. – Jabloňová 4909/2, Poprad-Veľká · **82** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO](https://haszno.com/hu/allasok/kulso/683024) – SilBi COMPANY s.r.o. – Slovakia · remote · **82** · 🆕
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – SRBI A UKRAJINCI](https://haszno.com/hu/allasok/kulso/683023) – SilBi COMPANY s.r.o. – Slovakia · remote · **84** · 🆕

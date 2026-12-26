@@ -42,11 +42,11 @@ Haszno Score: **81**/100
 
 ## AlertMedia (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – Mexico · remote · **80**
 - [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – Mexico · remote · **77**
-- [Sr. AI/ML Engineer (MXC)](https://haszno.com/hu/allasok/kulso/520878) – Mexico · remote · **73**
+- [Sr. AI/ML Engineer (MXC)](https://haszno.com/hu/allasok/kulso/520878) – Mexico · remote · **71**
 
 ## ALTEN (3)
 
@@ -96,9 +96,9 @@ Haszno Score: **81**/100
 
 ## Brafton (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Full Stack Developer (Frontend-Focused) - Mexico](https://haszno.com/hu/allasok/kulso/520887) – Mexico · remote · **73**
+- [Full Stack Developer (Frontend-Focused) - Mexico](https://haszno.com/hu/allasok/kulso/520887) – Mexico · remote · **71**
 
 ## Capgemini Technology Services (1)
 

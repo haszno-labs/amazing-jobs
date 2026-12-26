@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,020 open jobs · 2,466 companies · Haszno Score 74/100 · 🆕 102 new in 24 h
+11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 105 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -732,6 +732,12 @@ Haszno Score: **60**/100
 
 - [Vodič/vodička MKD](https://haszno.com/hu/allasok/kulso/575198) – Švédsko · **60**
 - [Vodič/vodička MKD](https://haszno.com/hu/allasok/kulso/547682) – Švédsko · **60**
+
+## Palmyra klinik AB (1)
+
+Haszno Score: **67**/100
+
+- [Receptionist](https://haszno.com/hu/allasok/kulso/685269) – Helsingborg · **67** · 🆕
 
 ## Paradiskompaniet AB (4)
 
@@ -5387,11 +5393,11 @@ Haszno Score: **70**/100
 
 ## Stiftelsen Stora Sköndal (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Sköndalsvillan i Tyresö söker Fysioterapeut](https://haszno.com/hu/allasok/kulso/638842) – Tyresö · **72**
 - [Kurator till Neurologisk dagrehabilitering på 40%](https://haszno.com/hu/allasok/kulso/580575) – Stockholm · **67**
-- [Leg.läkare till Sköndals Vårdcentral](https://haszno.com/hu/allasok/kulso/541145) – Stockholm · **67**
+- [Leg.läkare till Sköndals Vårdcentral](https://haszno.com/hu/allasok/kulso/541145) – Stockholm · **65**
 
 ## Stiftelsen Tekniska Museet (1)
 
@@ -5951,9 +5957,3 @@ Haszno Score: **72**/100
 Haszno Score: **76**/100
 
 - [Part-time cleaner (office); 25-50% position](https://haszno.com/hu/allasok/kulso/552236) – Stockholm · **76**
-
-## Sveland Djurförsäkringar, ömsesidigt (1)
-
-Haszno Score: **69**/100
-
-- [Försäkringsrådgivare-/förmedlare av djurförsäkringar](https://haszno.com/hu/allasok/kulso/606131) – Lund · **69**

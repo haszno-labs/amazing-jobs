@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-380 open jobs · 224 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+379 open jobs · 224 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -81,13 +81,12 @@ Haszno Score: **67**/100
 
 - [IT Operations Lead (Hungary)](https://haszno.com/hu/allasok/kulso/316178) – Budapest · **67**
 
-## Arista Networks (3)
+## Arista Networks (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Software Engineer - Platform Team - C++ on Linux - Fully remote](https://haszno.com/hu/allasok/kulso/469057) – Hungary · remote · **81**
 - [Software Engineer - Platform Team - C++ on Linux](https://haszno.com/hu/allasok/kulso/243457) – Hungary · remote · **78**
-- [C++ Senior Software Engineer - Linux Kernel](https://haszno.com/hu/allasok/kulso/185228) – Hungary · remote · **76**
 
 ## Arm Hungary Kft. (1)
 
@@ -1376,7 +1375,7 @@ Haszno Score: **91**/100
 - [DevOps Lead EMEA](https://haszno.com/hu/allasok/kulso/595964) – Budapest, Hungary · **91**
 - [DevOps Engineer - HU](https://haszno.com/hu/allasok/kulso/595963) – Budapest, Hungary · **91**
 
-## Turbine Ltd. (1)
+## Turbine (1)
 
 Haszno Score: **73**/100
 

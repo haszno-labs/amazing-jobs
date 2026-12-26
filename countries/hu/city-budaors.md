@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-49 open jobs · 28 companies · Haszno Score 79/100
+50 open jobs · 29 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -168,6 +168,12 @@ Haszno Score: **75**/100
 
 - [CE Demand Planning Assistant](https://haszno.com/hu/allasok/kulso/643067) – Budaörs · remote · **78**
 - [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **71**
+
+## TotalEnergies (1)
+
+Haszno Score: **73**/100
+
+- [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **73**
 
 ## UPS (3)
 

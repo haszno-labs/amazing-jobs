@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-541 open jobs · 341 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+541 open jobs · 341 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Festo – Budapest · **80** · 🆕
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/682446) – Canonical – Budapest · remote · **81** · 🆕
 - [Operations &amp; Admin Assistant (Koreai nyelvtudással)](https://haszno.com/hu/allasok/kulso/678528) – Grafton – Recruitment · **77** · 🆕
 - [Fenntartható Fejlődés Üzleti elemző](https://haszno.com/hu/allasok/kulso/678517) – Fgsz Foldgazszallito Zrt. – Budapest · **78** · 🆕
@@ -694,6 +695,12 @@ Haszno Score: **78**/100
 Haszno Score: **63**/100
 
 - [Technical Service Manager](https://haszno.com/hu/allasok/kulso/507696) – Fifa · **63**
+
+## Festo (1)
+
+Haszno Score: **80**/100
+
+- [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Budapest · **80** · 🆕
 
 ## Fgsz Foldgazszallito Zrt. (1)
 
@@ -2070,12 +2077,6 @@ Haszno Score: **71**/100
 Haszno Score: **82**/100
 
 - [Field Operations Coordinator / Operations Manager](https://haszno.com/hu/allasok/kulso/185240) – Hungary · remote · **82**
-
-## Turbine Ltd. (1)
-
-Haszno Score: **76**/100
-
-- [Scientific Project Manager](https://haszno.com/hu/allasok/kulso/433350) – Hungary · remote · **76**
 
 ## Unicredit Bank Zrt. (1)
 

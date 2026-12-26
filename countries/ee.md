@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,127 open jobs · 377 companies · Haszno Score 56/100
+1,132 open jobs · 377 companies · Haszno Score 56/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -166,10 +166,14 @@ Haszno Score: **46**/100
 
 - [Технический специалист по гарантийному обслуживанию](https://haszno.com/hu/allasok/kulso/612813) – Estonia · **46**
 
-## Barona Eesti OÜ (1)
+## Barona Eesti OÜ (5)
 
-Haszno Score: **54**/100
+Haszno Score: **51**/100
 
+- [ПРОИЗВОДСТВЕННЫЙ РАБОТНИК](https://haszno.com/hu/allasok/kulso/685277) – Harjumaa · **54**
+- [TOOTMISTÖÖTAJA](https://haszno.com/hu/allasok/kulso/685276) – Harjumaa · **54**
+- [ELEKTRISEADMETE MONTEERIJA](https://haszno.com/hu/allasok/kulso/685275) – Estonia · **46**
+- [МОНТИРОВЩИК ЭЛЕКТРООБОРУДОВАНИЯ](https://haszno.com/hu/allasok/kulso/685274) – Estonia · **46**
 - [Automaatik (tööstusseadmed)](https://haszno.com/hu/allasok/kulso/591568) – Estonia · **54**
 
 ## Basecourt OÜ (1)
@@ -846,10 +850,11 @@ Haszno Score: **51**/100
 
 - [Hooldaja Ravi/Magdaleena üksusesse](https://haszno.com/hu/allasok/kulso/611033) – Estonia · **51**
 
-## If P&amp;C Insurance AS (1)
+## If P&amp;C Insurance AS (2)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
+- [Senior Finance Business Partner](https://haszno.com/hu/allasok/kulso/685273) – Estonia · remote · **65**
 - [Skandinaavia keele oskusega kindlustustoe spetsialist](https://haszno.com/hu/allasok/kulso/591688) – Estonia · remote · **61**
 
 ## IMS Solutions OÜ (1)

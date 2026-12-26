@@ -234,7 +234,7 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Paid Media Specialist (Brazil)](https://haszno.com/hu/allasok/kulso/621125) – Brazil · remote · **80**
-- [Full Stack Developer (Frontend-Focused) - Brazil](https://haszno.com/hu/allasok/kulso/520892) – Brazil · remote · **73**
+- [Full Stack Developer (Frontend-Focused) - Brazil](https://haszno.com/hu/allasok/kulso/520892) – Brazil · remote · **71**
 - [Paid Search Specialist (PPC) - Brazil](https://haszno.com/hu/allasok/kulso/468445) – Brazil · remote · **73**
 
 ## Brivia (1)
@@ -535,10 +535,10 @@ Haszno Score: **77**/100
 
 ## Flex (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Sorocaba, São Paulo, Brazil · **79**
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/520893) – Brazil · remote · **76**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/520893) – Brazil · remote · **74**
 
 ## Fortive (3)
 
@@ -571,12 +571,12 @@ Haszno Score: **69**/100
 
 ## GitLab (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/602399) – Brazil · remote · **81**
 - [Strategic Account Executive, Financial Services - Brazil](https://haszno.com/hu/allasok/kulso/602398) – Brazil · remote · **81**
-- [Public Sector Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/520896) – Brazil · remote · **76**
-- [Renewals Manager - LATAM](https://haszno.com/hu/allasok/kulso/520832) – Brazil · remote · **76**
+- [Public Sector Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/520896) – Brazil · remote · **74**
+- [Renewals Manager - LATAM](https://haszno.com/hu/allasok/kulso/520832) – Brazil · remote · **74**
 
 ## GoGroup (1)
 
@@ -1120,11 +1120,11 @@ Haszno Score: **70**/100
 
 ## TRM Labs (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Software Engineer, Marketing AI &amp; Automation](https://haszno.com/hu/allasok/kulso/659227) – São Paulo, Brazil · **76**
-- [Senior Data Scientist, Full Stack (Brazil)](https://haszno.com/hu/allasok/kulso/520894) – Brazil · remote · **79**
-- [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/520891) – Brazil · remote · **73**
+- [Senior Data Scientist, Full Stack (Brazil)](https://haszno.com/hu/allasok/kulso/520894) – Brazil · remote · **77**
+- [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/520891) – Brazil · remote · **71**
 
 ## Truelogic (2)
 

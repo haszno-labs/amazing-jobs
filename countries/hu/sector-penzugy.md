@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-379 open jobs · 221 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+381 open jobs · 222 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -226,11 +226,12 @@ Haszno Score: **76**/100
 
 - [Pénztáros/Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/575341) – Budapest · **76**
 
-## Bunge Zrt. (4)
+## Bunge Zrt. (5)
 
 Haszno Score: **81**/100
 
-- [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Budapest · **75**
+- [Junior Trader - Budapest (HU) or Novi Sad (SRB)](https://haszno.com/hu/allasok/kulso/685794) – Budapest · **76**
+- [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Budapest · **78**
 - [Commodity Trader (Vegetable Oil)](https://haszno.com/hu/allasok/kulso/650766) – Budapest · **85**
 - [Protein Trader](https://haszno.com/hu/allasok/kulso/650764) – Budapest · **85**
 - [Junior trader](https://haszno.com/hu/allasok/kulso/332762) – Budapest · **80**
@@ -1360,6 +1361,12 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [Cash Application Specialist (German speaking)](https://haszno.com/hu/allasok/kulso/525332) – Hungary · **65**
+
+## TotalEnergies (1)
+
+Haszno Score: **73**/100
+
+- [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **73**
 
 ## Trenkwalder (3)
 

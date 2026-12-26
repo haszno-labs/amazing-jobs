@@ -70,10 +70,10 @@ Haszno Score: **76**/100
 
 ## Bjak (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **76**
-- [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **74**
+- [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **72**
 
 ## Chainguard (4)
 
@@ -175,11 +175,11 @@ Haszno Score: **80**/100
 
 ## Grafana Labs (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **78**
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Netherlands · **72**
-- [Manager, Solutions Engineering \| NorBen \| Remote](https://haszno.com/hu/allasok/kulso/516721) – Netherlands · remote · **80**
+- [Manager, Solutions Engineering \| NorBen \| Remote](https://haszno.com/hu/allasok/kulso/516721) – Netherlands · remote · **78**
 
 ## Heineken (1)
 

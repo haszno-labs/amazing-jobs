@@ -1030,8 +1030,8 @@ Haszno Score: **75**/100
 - [Registered Nurse RMN/RNLD - Hospital/Complex Care](https://haszno.com/hu/allasok/kulso/555123) – Hull · **36**
 - [Senior Care Assistant - Care Home](https://haszno.com/hu/allasok/kulso/555122) – Oxted · **76**
 - [Night Care Assistant - Bank](https://haszno.com/hu/allasok/kulso/555121) – York · **74**
-- [Peripatetic Nurse RGN](https://haszno.com/hu/allasok/kulso/548827) – Northallerton · **82**
-- [Senior Care Assistant - Care Home - Bank](https://haszno.com/hu/allasok/kulso/548826) – Lancaster · **76**
+- [Peripatetic Nurse RGN](https://haszno.com/hu/allasok/kulso/548827) – Northallerton · **80**
+- [Senior Care Assistant - Care Home - Bank](https://haszno.com/hu/allasok/kulso/548826) – Lancaster · **74**
 
 ## Barclays (2)
 
@@ -3901,9 +3901,9 @@ Haszno Score: **79**/100
 
 ## hims &amp;\#038; hers (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Sr. Manager, Data Science](https://haszno.com/hu/allasok/kulso/516728) – United Kingdom · remote · **82**
+- [Sr. Manager, Data Science](https://haszno.com/hu/allasok/kulso/516728) – United Kingdom · remote · **80**
 
 ## Hire Ground Ltd (2)
 
@@ -4842,9 +4842,9 @@ Haszno Score: **70**/100
 
 ## Lightspeed Commerce (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/516740) – United Kingdom · remote · **78**
+- [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/516740) – United Kingdom · remote · **76**
 
 ## Limbic (1)
 

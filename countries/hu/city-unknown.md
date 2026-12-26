@@ -133,13 +133,12 @@ Haszno Score: **63**/100
 
 - [Területi képviselő – Kelet-Magyarország (Építőipari nagykereskedelem)](https://haszno.com/hu/allasok/kulso/507761) – Hungary · **63**
 
-## Arista Networks (3)
+## Arista Networks (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Software Engineer - Platform Team - C++ on Linux - Fully remote](https://haszno.com/hu/allasok/kulso/469057) – Hungary · remote · **81**
 - [Software Engineer - Platform Team - C++ on Linux](https://haszno.com/hu/allasok/kulso/243457) – Hungary · remote · **78**
-- [C++ Senior Software Engineer - Linux Kernel](https://haszno.com/hu/allasok/kulso/185228) – Hungary · remote · **76**
 
 ## Arm Hungary Kft. (6)
 
@@ -3329,12 +3328,6 @@ Haszno Score: **69**/100
 - [AR Accountant](https://haszno.com/hu/allasok/kulso/523509) – Hungary · **72**
 - [AR Accountant](https://haszno.com/hu/allasok/kulso/499389) – Hungary · **68**
 - [AP Accountant](https://haszno.com/hu/allasok/kulso/499388) – Hungary · **68**
-
-## Turbine Ltd. (1)
-
-Haszno Score: **76**/100
-
-- [Scientific Project Manager](https://haszno.com/hu/allasok/kulso/433350) – Hungary · remote · **76**
 
 ## UNION Biztosító (1)
 
