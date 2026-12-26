@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 102 new in 24 h
+11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 101 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1734,12 +1734,12 @@ Haszno Score: **82**/100
 
 ## Insamlingsstift Läxhjälpen (4)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
 - [Jobba som läxhjälpare på Hisingen!](https://haszno.com/hu/allasok/kulso/541831) – Göteborg · **65**
 - [Jobba som läxhjälpare i Göteborg!](https://haszno.com/hu/allasok/kulso/541822) – Göteborg · **65**
-- [Jobba som läxhjälpare i Landskrona!](https://haszno.com/hu/allasok/kulso/541143) – Landskrona · **67**
-- [Jobba som läxhjälpare i Växjö!](https://haszno.com/hu/allasok/kulso/541142) – Växjö · **67**
+- [Jobba som läxhjälpare i Landskrona!](https://haszno.com/hu/allasok/kulso/541143) – Landskrona · **65**
+- [Jobba som läxhjälpare i Växjö!](https://haszno.com/hu/allasok/kulso/541142) – Växjö · **65**
 
 ## Insikta AB (1)
 

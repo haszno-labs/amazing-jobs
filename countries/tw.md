@@ -9,7 +9,7 @@
 - [Senior Assembly and Packaging Process Engineer](https://haszno.com/hu/allasok/kulso/680137) – Lyte – Taiwan · **70** · 🆕
 - [Senior AI Engineer, AI-Native Full Stack (Houzz Pro)](https://haszno.com/hu/allasok/kulso/674145) – Houzz – Taiwan · **63** · 🆕
 
-## Bjak (2)
+## BJAK (2)
 
 Haszno Score: **73**/100
 

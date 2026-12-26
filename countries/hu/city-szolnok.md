@@ -1,6 +1,6 @@
 # Szolnok · Hungary – Magyarország
 
-26 open jobs · 21 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+25 open jobs · 21 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -63,12 +63,11 @@ Haszno Score: **88**/100
 
 - [Eladó Szolnok új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/641816) – Szolnok · **88**
 
-## Mads Marton Aron Iskolaszövetkezet (2)
+## Mads Marton Aron Iskolaszövetkezet (1)
 
-Haszno Score: **79**/100
+Haszno Score: **85**/100
 
 - [Gyorséttermi diákmunka a KFC-ben - Szolnok Auchan](https://haszno.com/hu/allasok/kulso/687511) – Szolnok · **85** · 🆕
-- [Gyorséttermi diákmunka a KFC-ben - Szolnok Interspar](https://haszno.com/hu/allasok/kulso/467482) – Szolnok · **73**
 
 ## Magyar Máltai Szeretetszolgálat – ÉAR (1)
 

@@ -1,8 +1,13 @@
 # Thailand – Thaiföld
 
-18 open jobs · 12 companies · Haszno Score 73/100
+20 open jobs · 12 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/688768) – BJAK – Thailand · remote · **76** · 🆕
+- [Product Manager - AI Neobank App](https://haszno.com/hu/allasok/kulso/688770) – BJAK – Thailand · remote · **76** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -10,11 +15,13 @@ Haszno Score: **70**/100
 
 - [Sales Account Manager](https://haszno.com/hu/allasok/kulso/472982) – Thailand · **70**
 
-## Bjak (4)
+## BJAK (6)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Thailand · remote · **74**
+- [Product Manager - AI Neobank App](https://haszno.com/hu/allasok/kulso/688770) – Thailand · remote · **76** · 🆕
+- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/688768) – Thailand · remote · **76** · 🆕
+- [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Thailand · remote · **76**
 - [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/485605) – Thailand · **73**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/485601) – Thailand · **73**
 - [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/485595) – Thailand · **73**

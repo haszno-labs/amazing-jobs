@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 102 new in 24 h
+11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 101 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4533,7 +4533,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **69**/100
 
-- [Sommarjobb Skövde Slakteri](https://haszno.com/hu/allasok/kulso/670544) – Skövde · **69** · 🆕
+- [Sommarjobb Skövde Slakteri](https://haszno.com/hu/allasok/kulso/670544) – Skövde · **69**
 
 ## Skruf Snus AB (1)
 

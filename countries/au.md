@@ -1,21 +1,23 @@
 # Australia – Ausztrália
 
-75 open jobs · 59 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+79 open jobs · 59 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – BJAK – Australia · remote · **76** · 🆕
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – BJAK – Australia · remote · **76** · 🆕
+- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/688767) – BJAK – Australia · remote · **76** · 🆕
 - [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Thread Recruitment – Australia · **70** · 🆕
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – Bjak – Australia · remote · **74** · 🆕
-- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – Bjak – Australia · remote · **74** · 🆕
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – BJAK – Australia · remote · **76** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – BJAK – Australia · remote · **76** · 🆕
 - [Feasibility Specialist (Korean Speaker) - FSP (Contractor)](https://haszno.com/hu/allasok/kulso/680118) – Parexel – Australia · **80** · 🆕
 - [Sales Specialist APAC](https://haszno.com/hu/allasok/kulso/680164) – Harris – Australia · **77** · 🆕
-- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – FICO – Australia · **77** · 🆕
+- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – FICO – Australia · **75** · 🆕
 - [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Zscaler – Australia · remote · **85** · 🆕
 - [Professional Services Consultant (APAC)](https://haszno.com/hu/allasok/kulso/675677) – Harris – Australia · **77** · 🆕
 - [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Welo Global – Australia · remote · **81** · 🆕
-- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/670976) – Merit Medical Systems, Inc. – Australia · **78** · 🆕
 
 ## Actian (1)
 
@@ -43,9 +45,9 @@ Haszno Score: **82**/100
 
 ## Alimentiv (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Sr. Clinical Research Associate (Australia)](https://haszno.com/hu/allasok/kulso/572974) – Australia · remote · **83**
+- [Sr. Clinical Research Associate (Australia)](https://haszno.com/hu/allasok/kulso/572974) – Australia · remote · **78**
 
 ## Anteris Technologies (1)
 
@@ -61,11 +63,11 @@ Haszno Score: **70**/100
 
 ## Armada (3)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Senior Customer Engineer, AI-Factory](https://haszno.com/hu/allasok/kulso/572982) – Australia · remote · **80**
-- [Strategic Account Executive, Mining](https://haszno.com/hu/allasok/kulso/572981) – Australia · remote · **80**
-- [Data Center Construction Manager](https://haszno.com/hu/allasok/kulso/572973) – Australia · remote · **82**
+- [Senior Customer Engineer, AI-Factory](https://haszno.com/hu/allasok/kulso/572982) – Australia · remote · **75**
+- [Strategic Account Executive, Mining](https://haszno.com/hu/allasok/kulso/572981) – Australia · remote · **75**
+- [Data Center Construction Manager](https://haszno.com/hu/allasok/kulso/572973) – Australia · remote · **77**
 
 ## AsiaLocalize (1)
 
@@ -79,18 +81,21 @@ Haszno Score: **77**/100
 
 - [Site Reliability Engineer (Australia, Remote)](https://haszno.com/hu/allasok/kulso/533426) – Australia · remote · **77**
 
-## Bjak (2)
+## BJAK (5)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – Australia · remote · **74** · 🆕
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – Australia · remote · **74** · 🆕
+- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/688767) – Australia · remote · **76** · 🆕
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – Australia · remote · **76** · 🆕
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – Australia · remote · **76** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – Australia · remote · **76** · 🆕
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – Australia · remote · **76** · 🆕
 
 ## Braze (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Account Manager, Scale](https://haszno.com/hu/allasok/kulso/572975) – Australia · remote · **73**
+- [Account Manager, Scale](https://haszno.com/hu/allasok/kulso/572975) – Australia · remote · **68**
 
 ## CAI (1)
 
@@ -157,9 +162,9 @@ Haszno Score: **77**/100
 
 ## FICO (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – Australia · **77** · 🆕
+- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – Australia · **75** · 🆕
 
 ## Framestore (1)
 
@@ -200,17 +205,18 @@ Haszno Score: **69**/100
 
 - [Senior Software Engineer - Automation &amp; AI](https://haszno.com/hu/allasok/kulso/640338) – Melbourne, Victoria, Australia · **69**
 
-## IAG (1)
-
-Haszno Score: **75**/100
-
-- [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – Brisbane, Queensland, Australia · remote · **75**
-
-## infisical (1)
+## IAG (2)
 
 Haszno Score: **78**/100
 
-- [Solutions Engineer (ANZ)](https://haszno.com/hu/allasok/kulso/621170) – Australia · remote · **78**
+- [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/688936) – Sydney, New South Wales, Australia · remote · **78**
+- [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – Brisbane, Queensland, Australia · remote · **78**
+
+## infisical (1)
+
+Haszno Score: **76**/100
+
+- [Solutions Engineer (ANZ)](https://haszno.com/hu/allasok/kulso/621170) – Australia · remote · **76**
 
 ## IREN (1)
 
@@ -254,7 +260,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/670976) – Australia · **78** · 🆕
+- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/670976) – Australia · **78**
 
 ## One World Global Services (1)
 
@@ -302,9 +308,9 @@ Haszno Score: **70**/100
 
 ## Socket (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/520895) – Australia · remote · **69**
+- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/520895) – Australia · remote · **71**
 
 ## Spill (1)
 

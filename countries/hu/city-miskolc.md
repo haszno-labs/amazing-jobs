@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-76 open jobs · 36 companies · Haszno Score 80/100 · 🆕 6 new in 24 h
+74 open jobs · 34 companies · Haszno Score 81/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,12 +12,6 @@
 - [banki tanácsadó (kkv) - Miskolc](https://haszno.com/hu/allasok/kulso/687690) – K H Bank Zrt. – Miskolc · **85** · 🆕
 - [Éttermi munkatárs - Miskolc Pláza](https://haszno.com/hu/allasok/kulso/687691) – Kfc – Miskolc · **77** · 🆕
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/687692) – Sanofi – Miskolc · **77** · 🆕
-
-## Alarm Elektronika Biztonsagtechnikai Tervezo és Telepito Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/467529) – Miskolc · **68**
 
 ## Aranyablak Kft. (1)
 
@@ -238,12 +232,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Miskolc · **73**
-
-## Thermo Silver Ipari Kereskedelmi és Szolgáltató Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Víz-, gáz,- és központifűtés szerelő](https://haszno.com/hu/allasok/kulso/467496) – Miskolc · **68**
 
 ## Trenkwalder (1)
 

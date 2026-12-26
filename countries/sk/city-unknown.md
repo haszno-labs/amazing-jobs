@@ -1586,7 +1586,7 @@ Haszno Score: **67**/100
 Haszno Score: **73**/100
 
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Slovakia · remote · **83** · 🆕
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83** · 🆕
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83**
 - [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **61**
 

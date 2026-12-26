@@ -28,9 +28,9 @@ Haszno Score: **70**/100
 
 ## Halter (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Corporate Sales Manager (Enterprise, NZ)](https://haszno.com/hu/allasok/kulso/573041) – New Zealand · remote · **76**
+- [Corporate Sales Manager (Enterprise, NZ)](https://haszno.com/hu/allasok/kulso/573041) – New Zealand · remote · **71**
 
 ## HighlightTA (1)
 

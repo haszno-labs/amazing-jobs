@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-171 open jobs · 119 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+168 open jobs · 116 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -167,12 +167,6 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Kiemelt ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/572089) – Budapest · **73**
-
-## Dpd Hungary Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Ügyfélszolgálati rendszerszervező](https://haszno.com/hu/allasok/kulso/268365) – Budapest · **65**
 
 ## Dreher Sorgyarak Zrt. (2)
 
@@ -341,12 +335,6 @@ Haszno Score: **65**/100
 
 - [Vevőszolgálati vezető-helyettes (Debrecen) (Debrecen)](https://haszno.com/hu/allasok/kulso/375418) – Debrecen · **65**
 
-## Irems Hungary Kft. (1)
-
-Haszno Score: **60**/100
-
-- [iREMS Customer Support Representative](https://haszno.com/hu/allasok/kulso/467399) – Hungary · **60**
-
 ## Jab Josef Anstoetz Kg Magyarországi Kozvetlen Kereskedelmi Kepviselete (1)
 
 Haszno Score: **70**/100
@@ -365,12 +353,6 @@ Haszno Score: **84**/100
 Haszno Score: **76**/100
 
 - [Telefonos ügyfélszolgálati munkatárs (nem értékesítő)](https://haszno.com/hu/allasok/kulso/524096) – Budapest · **76**
-
-## Kv Kereskedelmi Kft. (1)
-
-Haszno Score: **63**/100
-
-- [Karrier - Vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/467466) – Hungary · **63**
 
 ## Leadec Kft. (1)
 

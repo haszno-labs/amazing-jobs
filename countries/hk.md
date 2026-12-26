@@ -1,8 +1,12 @@
 # Hong Kong SAR China – Hongkong KKT
 
-11 open jobs · 9 companies · Haszno Score 74/100
+12 open jobs · 10 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Ads Quality Rater - Cantonese (Hong Kong)](https://haszno.com/hu/allasok/kulso/688748) – Welo Global – Hong Kong SAR China · remote · **63** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -18,10 +22,10 @@ Haszno Score: **76**/100
 
 ## Binance (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Hong Kong SAR China · remote · **82**
-- [Binance Accelerator Program - VIP Sales operation](https://haszno.com/hu/allasok/kulso/572980) – Hong Kong SAR China · remote · **82**
+- [Binance Accelerator Program - VIP Sales operation](https://haszno.com/hu/allasok/kulso/572980) – Hong Kong SAR China · remote · **77**
 
 ## Comply365 (1)
 
@@ -53,6 +57,12 @@ Haszno Score: **79**/100
 Haszno Score: **65**/100
 
 - [Senior Content Creator (Contract)](https://haszno.com/hu/allasok/kulso/481335) – Hong Kong · **65**
+
+## Welo Global (1)
+
+Haszno Score: **63**/100
+
+- [Ads Quality Rater - Cantonese (Hong Kong)](https://haszno.com/hu/allasok/kulso/688748) – Hong Kong SAR China · remote · **63** · 🆕
 
 ## Zscaler (1)
 

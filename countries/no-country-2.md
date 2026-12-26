@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-3,454 open jobs · 1,829 companies · Haszno Score 71/100 · 🆕 107 new in 24 h
+3,455 open jobs · 1,829 companies · Haszno Score 71/100 · 🆕 97 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,9 +8,9 @@
 
 ## Satellite Office (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/521355) – Philippines · **72**
+- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/521355) – Philippines · **70**
 - [Accounts Officer (Australian Workwear and Safety Franchise Group)](https://haszno.com/hu/allasok/kulso/517238) – Philippines · **70**
 - [Midweight Graphic Designer and Photo Retoucher (WFH)](https://haszno.com/hu/allasok/kulso/517138) – Philippines · **70**
 - [\[InfoTrust\] L2 SOC Analyst](https://haszno.com/hu/allasok/kulso/500899) – Philippines · **70**
@@ -125,7 +125,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **71**/100
 
-- [Developer](https://haszno.com/hu/allasok/kulso/521346) – France · **72**
+- [Developer](https://haszno.com/hu/allasok/kulso/521346) – France · **70**
 - [DevOps Expert](https://haszno.com/hu/allasok/kulso/521334) – France · **72**
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/521330) – France · **72**
 - [Application Support Analyst – EU Agency - Remote](https://haszno.com/hu/allasok/kulso/517174) – Belgium · **70**
@@ -237,9 +237,9 @@ Haszno Score: **76**/100
 
 ## Shift4 (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Solution Architect - Point of Sale](https://haszno.com/hu/allasok/kulso/521351) – United States · **65**
+- [Solution Architect - Point of Sale](https://haszno.com/hu/allasok/kulso/521351) – United States · **63**
 
 ## ShiftCare (1)
 
@@ -256,9 +256,9 @@ Haszno Score: **69**/100
 
 ## Sigma Software (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Senior Scala Developer (Online Shopping Platform)](https://haszno.com/hu/allasok/kulso/521368) – Romania · **72**
+- [Senior Scala Developer (Online Shopping Platform)](https://haszno.com/hu/allasok/kulso/521368) – Romania · **70**
 - [Forward Deployed Engineer (Data &amp; AI)](https://haszno.com/hu/allasok/kulso/504787) – Ukraine · **70**
 
 ## Signa (1)
@@ -584,9 +584,9 @@ Haszno Score: **65**/100
 
 ## Southern New Hampshire University (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Academic Technology Solutions Owner](https://haszno.com/hu/allasok/kulso/521364) – United States · **72**
+- [Academic Technology Solutions Owner](https://haszno.com/hu/allasok/kulso/521364) – United States · **70**
 - [Admission Counselor I](https://haszno.com/hu/allasok/kulso/517200) – United States · **70**
 
 ## Southland Industries (3)
@@ -728,9 +728,9 @@ Haszno Score: **65**/100
 
 ## spryker (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Senior Cloud Security Engineer - AWS (m/f/d)](https://haszno.com/hu/allasok/kulso/589017) – Germany - Berlin; Remote - Europe · **84**
+- [Senior Cloud Security Engineer - AWS (m/f/d)](https://haszno.com/hu/allasok/kulso/589017) – Germany - Berlin; Remote - Europe · **82**
 
 ## Spyrosoft Ltd (3)
 
@@ -982,8 +982,8 @@ Haszno Score: **75**/100
 - [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675662) – Costa Rica · **75** · 🆕
 - [Remote Destination Specialist](https://haszno.com/hu/allasok/kulso/675627) – Barbados · **75** · 🆕
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/671072) – Saint Lucia · **75**
-- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671036) – Honduras · **75** · 🆕
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/670980) – Honduras · **75** · 🆕
+- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671036) – Honduras · **75**
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/670980) – Honduras · **75**
 - [Getaway Dream Designer](https://haszno.com/hu/allasok/kulso/666434) – Costa Rica · **75**
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666413) – Saint Kitts and Nevis · **75**
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/666412) – Saint Lucia · **75**
@@ -1214,7 +1214,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Portugese-Speaking Account Executive](https://haszno.com/hu/allasok/kulso/670968) – Brazil, Portugal · **75** · 🆕
+- [Portugese-Speaking Account Executive](https://haszno.com/hu/allasok/kulso/670968) – Brazil, Portugal · **75**
 
 ## team.blue (2)
 
@@ -1280,9 +1280,9 @@ Haszno Score: **65**/100
 
 ## Tekkie Award (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Sales Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/521350) – Germany · **68**
+- [Sales Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/521350) – Germany · **66**
 - [Key Account Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/509228) – Germany · **66**
 
 ## Tekkr (1)

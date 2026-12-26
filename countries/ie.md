@@ -1,15 +1,14 @@
 # Ireland – Írország
 
-50 open jobs · 37 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+50 open jobs · 37 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/679992) – Blackline Systems Inc – Ireland · **78** · 🆕
-- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Tines – Ireland · remote · **76** · 🆕
+- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Tines – Ireland · remote · **78** · 🆕
 - [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – ClickUp – Ireland · remote · **82** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Action1 – Ireland · **78** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -21,7 +20,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Ireland · **78** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Ireland · **78**
 - [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Ireland · **78**
 
 ## Ajax Systems (1)
@@ -60,11 +59,11 @@ Haszno Score: **78**/100
 
 - [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/620937) – Ireland · remote · **78**
 
-## Bjak (1)
+## BJAK (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Mobile Engineer](https://haszno.com/hu/allasok/kulso/516718) – Ireland · remote · **72**
+- [Mobile Engineer](https://haszno.com/hu/allasok/kulso/516718) – Ireland · remote · **74**
 
 ## Blackline Systems Inc (1)
 
@@ -216,9 +215,9 @@ Haszno Score: **76**/100
 
 ## Tines (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Ireland · remote · **76** · 🆕
+- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Ireland · remote · **78** · 🆕
 
 ## Trolley (1)
 

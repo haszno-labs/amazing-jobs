@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,207 open jobs · 3,543 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+10,207 open jobs · 3,543 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,403)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,398)
 
 ## By city – Települések szerint
 
@@ -102,7 +102,7 @@
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,667 | 1 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 373 | 5 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 373 | 4 |
 
 ## By sector – Szakterület szerint
 
@@ -111,7 +111,7 @@
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 355 |  |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,507 | 4 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,048 | 3 |
-| [Marketing](sk/sector-marketing.md) | 842 | 2 |
+| [Marketing](sk/sector-marketing.md) | 842 | 1 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 709 | 2 |
 | [IT](sk/sector-it.md) | 522 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 522 | 1 |
@@ -131,7 +131,7 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/685265) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [Dentálna hygienička / dentálny hygienik](https://haszno.com/hu/allasok/kulso/683025) – DENTAKRA s.r.o. – Jabloňová 4909/2, Poprad-Veľká · **82** · 🆕
@@ -147,4 +147,3 @@
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
 - [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – KONE – Bratislava · **80** · 🆕
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Welo Global – Slovakia · remote · **83** · 🆕
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Welo Global – Slovakia · remote · **83** · 🆕

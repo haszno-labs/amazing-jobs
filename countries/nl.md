@@ -8,7 +8,7 @@
 
 - [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – McDermott – Netherlands · **73** · 🆕
 - [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – McDermott – Netherlands · **73** · 🆕
-- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Qargo – Netherlands · **78** · 🆕
+- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Qargo – Netherlands · **73** · 🆕
 - [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Mindler AB – Netherlands · **83** · 🆕
 - [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Futurewhiz – Netherlands · **70** · 🆕
 - [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Zscaler – Netherlands · remote · **85** · 🆕
@@ -63,26 +63,26 @@ Haszno Score: **73**/100
 
 ## Axon (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
 - [Regional Support Manager, Northern Europe](https://haszno.com/hu/allasok/kulso/500077) – Netherlands · remote · **73**
-- [Field Deployment Engineer, Northern Europe](https://haszno.com/hu/allasok/kulso/500075) – Netherlands · remote · **78**
+- [Field Deployment Engineer, Northern Europe](https://haszno.com/hu/allasok/kulso/500075) – Netherlands · remote · **73**
 
-## Bjak (2)
+## BJAK (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **76**
-- [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **72**
+- [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **78**
+- [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **74**
 
 ## Chainguard (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/569182) – Netherlands · **72**
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/538086) – Netherlands · **72**
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/524901) – Netherlands · remote · **80**
-- [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/508445) – Netherlands · remote · **80**
+- [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/508445) – Netherlands · remote · **75**
 
 ## commercetools (1)
 
@@ -164,13 +164,13 @@ Haszno Score: **70**/100
 
 ## GitLab (6)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **83**
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – Netherlands · **80**
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **81**
-- [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **79**
-- [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **81**
+- [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **74**
+- [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **76**
 - [Solutions Architect - NL](https://haszno.com/hu/allasok/kulso/426948) – Netherlands · remote · **76**
 
 ## Grafana Labs (3)
@@ -333,9 +333,9 @@ Haszno Score: **74**/100
 
 ## Qargo (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **78** · 🆕
+- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **73** · 🆕
 
 ## Qblox (1)
 

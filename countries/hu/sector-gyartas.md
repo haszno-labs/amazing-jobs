@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-313 open jobs · 207 companies · Haszno Score 76/100 · 🆕 20 new in 24 h
+307 open jobs · 202 companies · Haszno Score 76/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -61,12 +61,6 @@ Haszno Score: **83**/100
 
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629867) – Gyula · **83**
 
-## Als Technika Gyártó Kereskedelmi és Szolgáltató Kft. (1)
-
-Haszno Score: **68**/100
-
-- [CNC élhajlító kezelő](https://haszno.com/hu/allasok/kulso/467451) – Feked · **68**
-
 ## Alteo Nyrt. (1)
 
 Haszno Score: **83**/100
@@ -104,12 +98,6 @@ Haszno Score: **80**/100
 Haszno Score: **81**/100
 
 - [Előkészítő mérnök](https://haszno.com/hu/allasok/kulso/629722) – Budapest · **81**
-
-## Beraman Hungary Ipari Szolgáltató Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Operátor](https://haszno.com/hu/allasok/kulso/467455) – Mór · **68**
 
 ## Beres Erdeszeti Szolgáltató Kft. (1)
 
@@ -195,12 +183,6 @@ Haszno Score: **79**/100
 
 - [Műszaki ellenőr - elektromos szakág](https://haszno.com/hu/allasok/kulso/483997) – Budapest · **76**
 - [Műszaki ellenőr - hírközlés](https://haszno.com/hu/allasok/kulso/483995) – Budapest · **82**
-
-## Budapest Fovaros Kormanyhivatala (1)
-
-Haszno Score: **73**/100
-
-- [Nemesfémellenőr](https://haszno.com/hu/allasok/kulso/459064) – Budapest · **73**
 
 ## Budapesti Corvinus (1)
 
@@ -427,12 +409,11 @@ Haszno Score: **78**/100
 
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/687654) – Kalocsa · **78** · 🆕
 
-## Emk Eszak Magyarországi Kornyezetvedelmi Kft. (2)
+## Emk Eszak Magyarországi Kornyezetvedelmi Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Rendszerkezelő](https://haszno.com/hu/allasok/kulso/467506) – Sajobabony · **76**
-- [Előkészítő](https://haszno.com/hu/allasok/kulso/467447) – Sajobabony · **71**
 
 ## Energofish Kft. (1)
 
@@ -592,12 +573,6 @@ Haszno Score: **74**/100
 Haszno Score: **85**/100
 
 - [növényvédelmi szakügyintéző/zöldség -gyümölcs minőség ellenőr](https://haszno.com/hu/allasok/kulso/659250) – Győr · **85**
-
-## H Penta Kft. (1)
-
-Haszno Score: **68**/100
-
-- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/467444) – Pécs · **68**
 
 ## HAJDU Zrt. (2)
 
@@ -1189,12 +1164,6 @@ Haszno Score: **74**/100
 Haszno Score: **78**/100
 
 - [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Székesfehérvár · **78** · 🆕
-
-## Szebb Otthon Kft. (1)
-
-Haszno Score: **63**/100
-
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/467500) – Hungary · **63**
 
 ## Szigeti Co Kft. (1)
 

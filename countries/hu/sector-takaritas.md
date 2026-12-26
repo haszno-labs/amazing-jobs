@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-51 open jobs · 38 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+50 open jobs · 37 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,12 +46,6 @@ Haszno Score: **86**/100
 
 - [Gondnok (XI.kerület)](https://haszno.com/hu/allasok/kulso/623731) – Budapest XI. kerület · **86**
 - [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **86**
-
-## Biatorbagyi Innovativ Technikum és Gimnazium (1)
-
-Haszno Score: **68**/100
-
-- [Takarító](https://haszno.com/hu/allasok/kulso/467450) – Biatorbágy · **68**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 

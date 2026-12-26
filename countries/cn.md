@@ -1,25 +1,22 @@
 # China – Kína
 
-61 open jobs · 41 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+64 open jobs · 42 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – 成都创信信息技术有限公司 – Qingdao, Shandong, China · **75** · 🆕
+- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – BJAK – China · remote · **78** · 🆕
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – BJAK – China · remote · **78** · 🆕
 - [Project Data Manager](https://haszno.com/hu/allasok/kulso/684420) – Syneos Health India Private Limited – China · **88** · 🆕
+- [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – Aghanim – China · remote · **80** · 🆕
 - [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – EverAI – China · remote · **82** · 🆕
-- [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – Bjak – China · remote · **74** · 🆕
-- [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – Bjak – China · remote · **78** · 🆕
+- [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – BJAK – China · remote · **76** · 🆕
+- [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – BJAK – China · remote · **80** · 🆕
 - [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – CENTRIC SOFTWARE INC – China · **83** · 🆕
 - [Remote Chinese to English Game Localization Specialist](https://haszno.com/hu/allasok/kulso/680103) – TransPerfect – China · **80** · 🆕
 - [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Airbnb – Beijing, China · **74** · 🆕
-- [Senior Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675125) – Bjak – China · remote · **78** · 🆕
-- [Recruiter (Global Hiring)](https://haszno.com/hu/allasok/kulso/675126) – Bjak – China · remote · **76** · 🆕
-- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/675127) – Bjak – China · remote · **76** · 🆕
-- [Global Recruiter](https://haszno.com/hu/allasok/kulso/675128) – Bjak – China · remote · **76** · 🆕
-- [Senior Technical Recruiter (Global)](https://haszno.com/hu/allasok/kulso/675129) – Bjak – China · remote · **78** · 🆕
-- [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – Bjak – China · remote · **78** · 🆕
 
 ## ABB (1)
 
@@ -39,6 +36,12 @@ Haszno Score: **77**/100
 Haszno Score: **75**/100
 
 - [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **75**
+
+## Aghanim (1)
+
+Haszno Score: **80**/100
+
+- [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – China · remote · **80** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -66,18 +69,20 @@ Haszno Score: **75**/100
 
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75**
 
-## Bjak (11)
+## BJAK (13)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
-- [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **78** · 🆕
-- [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – China · remote · **74** · 🆕
-- [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – China · remote · **78** · 🆕
-- [Senior Technical Recruiter (Global)](https://haszno.com/hu/allasok/kulso/675129) – China · remote · **78** · 🆕
-- [Global Recruiter](https://haszno.com/hu/allasok/kulso/675128) – China · remote · **76** · 🆕
-- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/675127) – China · remote · **76** · 🆕
-- [Recruiter (Global Hiring)](https://haszno.com/hu/allasok/kulso/675126) – China · remote · **76** · 🆕
-- [Senior Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675125) – China · remote · **78** · 🆕
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – China · remote · **78** · 🆕
+- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **78** · 🆕
+- [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **80** · 🆕
+- [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – China · remote · **76** · 🆕
+- [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – China · remote · **80**
+- [Senior Technical Recruiter (Global)](https://haszno.com/hu/allasok/kulso/675129) – China · remote · **80**
+- [Global Recruiter](https://haszno.com/hu/allasok/kulso/675128) – China · remote · **78**
+- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/675127) – China · remote · **78**
+- [Recruiter (Global Hiring)](https://haszno.com/hu/allasok/kulso/675126) – China · remote · **78**
+- [Senior Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675125) – China · remote · **80**
 - [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/485547) – China · **73**
 - [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/485523) – China · **73**
 - [Engineering Manager - AI-Native Email App](https://haszno.com/hu/allasok/kulso/485478) – China · **73**

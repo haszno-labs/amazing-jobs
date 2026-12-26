@@ -34,11 +34,11 @@ Haszno Score: **76**/100
 
 - [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Lisbon, Portugal · **76**
 
-## Bjak (1)
+## BJAK (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/516722) – Portugal · remote · **72**
+- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/516722) – Portugal · remote · **74**
 
 ## BNP Paribas CIB (1)
 

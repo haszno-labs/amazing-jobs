@@ -1,18 +1,14 @@
 # Latvia – Lettország
 
-921 open jobs · 250 companies · Haszno Score 59/100 · 🆕 1 new in 24 h
+921 open jobs · 250 companies · Haszno Score 59/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Senior Digital Designer, FYUL Brand](https://haszno.com/hu/allasok/kulso/670974) – FYUL – Latvia · **80** · 🆕
 
 ## FYUL (1)
 
 Haszno Score: **80**/100
 
-- [Senior Digital Designer, FYUL Brand](https://haszno.com/hu/allasok/kulso/670974) – Latvia · **80** · 🆕
+- [Senior Digital Designer, FYUL Brand](https://haszno.com/hu/allasok/kulso/670974) – Latvia · **80**
 
 ## Productive Playhouse (1)
 

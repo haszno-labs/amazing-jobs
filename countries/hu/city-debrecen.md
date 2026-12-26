@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-109 open jobs · 71 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+112 open jobs · 72 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,10 +66,11 @@ Haszno Score: **69**/100
 
 - [Egészségmenedzsment vezető - Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/143189) – Debrecen · **69**
 
-## CATL Debrecen (2)
+## CATL Debrecen (3)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **76**
 - [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **76**
 - [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **69**
 
@@ -140,10 +141,11 @@ Haszno Score: **76**/100
 
 - [HR Koordinátor](https://haszno.com/hu/allasok/kulso/248579) – Debrecen · **76**
 
-## DP World (2)
+## DP World (3)
 
 Haszno Score: **81**/100
 
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **82**
 - [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **84**
 - [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **77**
 
@@ -281,6 +283,12 @@ Haszno Score: **84**/100
 Haszno Score: **71**/100
 
 - [Univerzális tanácsadó - Debrecen, Vár fiók](https://haszno.com/hu/allasok/kulso/157104) – Debrecen · **71**
+
+## McCone Properties (1)
+
+Haszno Score: **72**/100
+
+- [Real Estate Consultant – Relocation to Dubai](https://haszno.com/hu/allasok/kulso/688917) – Debrecen · **72**
 
 ## Medicare Zrt. (3)
 

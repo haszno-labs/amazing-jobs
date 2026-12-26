@@ -1,13 +1,12 @@
 # Marketing · Slovakia – Szlovákia
 
-842 open jobs · 499 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+842 open jobs · 499 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Welo Global – Slovakia · remote · **83** · 🆕
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Welo Global – Slovakia · remote · **83** · 🆕
 
 ## 3H MOBIL s.r.o. (1)
 
@@ -3210,7 +3209,7 @@ Haszno Score: **79**/100
 Haszno Score: **83**/100
 
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Slovakia · remote · **83** · 🆕
-- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83** · 🆕
+- [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83**
 
 ## WHC Slovakia s.r.o. (4)
 

@@ -1,6 +1,6 @@
 # Pécs · Hungary – Magyarország
 
-45 open jobs · 33 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+42 open jobs · 31 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,13 +42,6 @@ Haszno Score: **83**/100
 - [Ügyféltanácsadó (m/w/d) app support területén német nyelvtudással - hibrid](https://haszno.com/hu/allasok/kulso/593759) – Pécs · **84**
 - [1st Level Helpdesk munkatárs (német) - E-Health szoftver](https://haszno.com/hu/allasok/kulso/593753) – Pécs · **84**
 
-## Csm Architect Szolgáltató és Tanacsado Kft. (2)
-
-Haszno Score: **71**/100
-
-- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/467497) – Pécs · **71**
-- [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/467493) – Pécs · **71**
-
 ## Decathlon (3)
 
 Haszno Score: **81**/100
@@ -68,12 +61,6 @@ Haszno Score: **76**/100
 Haszno Score: **78**/100
 
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/434476) – Pécs · **78**
-
-## H Penta Kft. (1)
-
-Haszno Score: **68**/100
-
-- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/467444) – Pécs · **68**
 
 ## Harman (1)
 

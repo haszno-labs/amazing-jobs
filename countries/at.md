@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-336 open jobs · 48 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+337 open jobs · 48 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,13 +8,13 @@
 
 - [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Red Bull GmbH – Austria · **84** · 🆕
 - [Senior Immobilienanalyst\:in für Datenmanagement &amp;…](https://haszno.com/hu/allasok/kulso/686454) – ÖBB – Austria · **74** · 🆕
+- [Projektleiter\:in DSTW und BFS-Vorhaben](https://haszno.com/hu/allasok/kulso/687821) – ÖBB – Austria · **74** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)](https://haszno.com/hu/allasok/kulso/683054) – SPAR Österreich – Austria · **76** · 🆕
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/683059) – SPAR Österreich – Austria · **76** · 🆕
 - [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Andritz Group – Austria · **74** · 🆕
-- [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – Bjak – Austria · remote · **74** · 🆕
+- [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – BJAK – Austria · remote · **76** · 🆕
 - [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – ENGEL Österreich - Wir sind ENGEL – Rankweil, Vorarlberg, Austria · **71** · 🆕
 - [Online-Nachhilfelehrer\:in für die Grundschule (m/w/d) \| Remote &amp; flexible Zeitei](https://haszno.com/hu/allasok/kulso/675597) – Nachhilfeunterricht – Austria · **75** · 🆕
-- [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Bjak – Austria · remote · **74** · 🆕
 
 ## A1 Telekom Austria (10)
 
@@ -61,16 +61,16 @@ Haszno Score: **72**/100
 - [Hydraulic Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/548296) – Austria · **74**
 - [Werkstudent (m/f/d) im Bereich Material Science für 6h/Woche](https://haszno.com/hu/allasok/kulso/544526) – Austria · **74**
 
-## Bjak (6)
+## BJAK (6)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – Austria · remote · **74** · 🆕
-- [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Austria · remote · **74** · 🆕
-- [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **74**
-- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **74**
-- [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **76**
-- [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Austria · remote · **74**
+- [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – Austria · remote · **76** · 🆕
+- [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Austria · remote · **76**
+- [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **76**
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **76**
+- [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **78**
+- [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Austria · remote · **76**
 
 ## Dedalus (1)
 
@@ -271,10 +271,11 @@ Haszno Score: **73**/100
 
 - [AI Engineer (Agentic AI)](https://haszno.com/hu/allasok/kulso/658702) – Vienna, VA · **73**
 
-## ÖBB (34)
+## ÖBB (35)
 
 Haszno Score: **72**/100
 
+- [Projektleiter\:in DSTW und BFS-Vorhaben](https://haszno.com/hu/allasok/kulso/687821) – Austria · **74** · 🆕
 - [Senior Immobilienanalyst\:in für Datenmanagement &amp;…](https://haszno.com/hu/allasok/kulso/686454) – Austria · **74** · 🆕
 - [HR-Business Partner\:innen Support (Teilzeit 30h)](https://haszno.com/hu/allasok/kulso/683097) – Austria · **74**
 - [Pflichtpraktikant\:in Engineering im IT-Bereich (3 Monate)](https://haszno.com/hu/allasok/kulso/683087) – Austria · **74**

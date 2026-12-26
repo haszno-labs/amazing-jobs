@@ -1,18 +1,20 @@
 # Mexico – Mexikó
 
-127 open jobs · 82 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
+129 open jobs · 82 companies · Haszno Score 74/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
+- [Billing Operations Analyst 1](https://haszno.com/hu/allasok/kulso/688745) – Twilio – Mexico · remote · **80** · 🆕
+- [Collections Analyst I](https://haszno.com/hu/allasok/kulso/688746) – Samsara – Mexico · remote · **78** · 🆕
 - [Associate Global Quality Documentation](https://haszno.com/hu/allasok/kulso/684423) – Ingredion – Mexico · **73** · 🆕
 - [Recruitment Consultant - LATAM](https://haszno.com/hu/allasok/kulso/684504) – WilsonHCG EMEA Ltd – Mexico · **85** · 🆕
 - [Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684592) – RAB2B – Mexico · **73** · 🆕
 - [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – ALTEN – Mexico · **75** · 🆕
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/684001) – Samsara – Mexico · remote · **80** · 🆕
 - [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Samsara – Mexico · **77** · 🆕
-- [Onboarding Specialist (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/684025) – Housecall Pro – Mexico · remote · **76** · 🆕
+- [Onboarding Specialist (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/684025) – Housecall Pro – Mexico · remote · **78** · 🆕
 - [Affiliate Marketing Manager (LATAM)](https://haszno.com/hu/allasok/kulso/684033) – Acceleration Partners – Mexico · remote · **76** · 🆕
 - [Senior Production Designer - Advertising](https://haszno.com/hu/allasok/kulso/684035) – Truelogic – Mexico · remote · **80** · 🆕
 - [Senior Design Systems Designer - Advertising](https://haszno.com/hu/allasok/kulso/684036) – Truelogic – Mexico · remote · **82** · 🆕
@@ -24,7 +26,6 @@
 - [Senior SecOps Engineer](https://haszno.com/hu/allasok/kulso/679572) – Tala – Mexico · remote · **80** · 🆕
 - [Lead Product Analyst](https://haszno.com/hu/allasok/kulso/679573) – Tala – Mexico · remote · **80** · 🆕
 - [Inside Sales](https://haszno.com/hu/allasok/kulso/675113) – HomeLight – Mexico · remote · **75** · 🆕
-- [Accounting Assistant (Construction) - Bilingual (Spanish and English)](https://haszno.com/hu/allasok/kulso/670972) – Virtual Construction Assistants – Mexico · **73** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -106,9 +107,9 @@ Haszno Score: **70**/100
 
 ## Caylent (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Web Automation Test Engineer](https://haszno.com/hu/allasok/kulso/491972) – Mexico · remote · **71**
+- [Web Automation Test Engineer](https://haszno.com/hu/allasok/kulso/491972) – Mexico · remote · **69**
 
 ## CEO Lawyer Personal Injury Law Firm (1)
 
@@ -216,9 +217,9 @@ Haszno Score: **80**/100
 
 ## Housecall Pro (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Onboarding Specialist (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/684025) – Mexico · remote · **76** · 🆕
+- [Onboarding Specialist (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/684025) – Mexico · remote · **78** · 🆕
 
 ## Humand (1)
 
@@ -402,10 +403,11 @@ Haszno Score: **80**/100
 
 - [Business Development Representative (NA - Spanish speaker)](https://haszno.com/hu/allasok/kulso/638064) – Mexico · **80**
 
-## Samsara (4)
+## Samsara (5)
 
 Haszno Score: **76**/100
 
+- [Collections Analyst I](https://haszno.com/hu/allasok/kulso/688746) – Mexico · remote · **78** · 🆕
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/684001) – Mexico · remote · **80** · 🆕
 - [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Mexico · **77** · 🆕
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/602945) – Mexico · **77**
@@ -490,10 +492,11 @@ Haszno Score: **70**/100
 
 - [Senior Manager, Customer Success](https://haszno.com/hu/allasok/kulso/602863) – Mexico · **70**
 
-## Twilio (1)
+## Twilio (2)
 
-Haszno Score: **72**/100
+Haszno Score: **76**/100
 
+- [Billing Operations Analyst 1](https://haszno.com/hu/allasok/kulso/688745) – Mexico · remote · **80** · 🆕
 - [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/573561) – Mexico · **72**
 
 ## Veralto (1)
@@ -506,7 +509,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Accounting Assistant (Construction) - Bilingual (Spanish and English)](https://haszno.com/hu/allasok/kulso/670972) – Mexico · **73** · 🆕
+- [Accounting Assistant (Construction) - Bilingual (Spanish and English)](https://haszno.com/hu/allasok/kulso/670972) – Mexico · **73**
 - [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Mexico · **73**
 
 ## Volga Partners (1)

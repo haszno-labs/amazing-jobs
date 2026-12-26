@@ -17,7 +17,7 @@ Haszno Score: **75**/100
 
 - [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622375) – Malaysia · **75**
 
-## Bjak (2)
+## BJAK (2)
 
 Haszno Score: **80**/100
 

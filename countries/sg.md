@@ -1,20 +1,20 @@
 # Singapore – Szingapúr
 
-70 open jobs · 47 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+71 open jobs · 47 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – BJAK – Singapore · remote · **78** · 🆕
 - [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Paddle – Singapore · remote · **80** · 🆕
-- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Bjak – Singapore · remote · **74** · 🆕
+- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – BJAK – Singapore · remote · **76** · 🆕
 - [Field Sales Account Manager](https://haszno.com/hu/allasok/kulso/680027) – Forcepoint – Singapore · **73** · 🆕
 - [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – GovTech Singapore – Singapore · **68** · 🆕
 - [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Cloudera – Singapore · remote · **76** · 🆕
 - [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/680090) – Quantum Machines – Singapore · **76** · 🆕
 - [Strategic Advisory Services Senior Consultant (Remote, SGP)](https://haszno.com/hu/allasok/kulso/675574) – Crowdstrike – Singapore · **77** · 🆕
 - [Senior Threat Emulation &amp; Exposure Consultant](https://haszno.com/hu/allasok/kulso/675641) – Crowdstrike – Singapore · **77** · 🆕
-- [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Bjak – Singapore · remote · **76** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -28,14 +28,15 @@ Haszno Score: **76**/100
 
 - [Partnerships Sales Director - APAC](https://haszno.com/hu/allasok/kulso/520880) – Singapore · remote · **76**
 
-## Bjak (8)
+## BJAK (9)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
-- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **74** · 🆕
-- [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **76** · 🆕
-- [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Singapore · remote · **74**
-- [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Singapore · remote · **74**
+- [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **78** · 🆕
+- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **76** · 🆕
+- [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **78**
+- [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Singapore · remote · **76**
+- [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Singapore · remote · **76**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/485603) – Singapore · **73**
 - [Lead Engineer (Singapore)](https://haszno.com/hu/allasok/kulso/485589) – Singapore · **73**
 - [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/485549) – Singapore · **73**

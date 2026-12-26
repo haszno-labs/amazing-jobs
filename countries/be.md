@@ -1,11 +1,12 @@
 # Belgium
 
-244 open jobs · 37 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+245 open jobs · 38 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Ping Identity – Belgium · remote · **82** · 🆕
 - [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Elia Group – Belgia · **76** · 🆕
 - [Data Scientist Senior (H/F)](https://haszno.com/hu/allasok/kulso/686450) – RMT Labs – Belgia · remote · **72** · 🆕
 - [Data Engineer Senior (H/F)](https://haszno.com/hu/allasok/kulso/686455) – RMT Labs – Belgia · remote · **74** · 🆕
@@ -271,6 +272,12 @@ Haszno Score: **72**/100
 Haszno Score: **80**/100
 
 - [Senior Clinical Research Associate - Belgium - FSP](https://haszno.com/hu/allasok/kulso/680110) – Belgium · **80** · 🆕
+
+## Ping Identity (1)
+
+Haszno Score: **82**/100
+
+- [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Belgium · remote · **82** · 🆕
 
 ## Plasmidsaurus (1)
 

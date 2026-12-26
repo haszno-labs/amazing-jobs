@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-206 open jobs · 92 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+206 open jobs · 92 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – TomTom – Madrid, Community of Madrid, Spain · **75** · 🆕
 - [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Utopia Co-Living – Spain · **78** · 🆕
@@ -15,8 +15,6 @@
 - [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/684581) – PSI CRO – Spain · **76** · 🆕
 - [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/683783) – Precision Medicine Group – Spain · remote · **85** · 🆕
 - [Sr. Threat Emulation &amp; Exposure Consultant (Remote, GBR)](https://haszno.com/hu/allasok/kulso/675713) – Crowdstrike – Spain · **77** · 🆕
-- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Sweetcarolinatravels – Spain · **75** · 🆕
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Sweetcarolinatravels – Spain · **75** · 🆕
 
 ## 1NCE (1)
 
@@ -80,11 +78,11 @@ Haszno Score: **75**/100
 
 - [Information Security &amp; GRC Consultant](https://haszno.com/hu/allasok/kulso/533960) – Spain · **75**
 
-## Bjak (1)
+## BJAK (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/516715) – Spain · remote · **72**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/516715) – Spain · remote · **74**
 
 ## Boston Scientific (1)
 
@@ -320,10 +318,10 @@ Haszno Score: **71**/100
 
 ## Lightspeed Commerce (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Senior Channel Manager - Spain](https://haszno.com/hu/allasok/kulso/426977) – Spain · remote · **71**
-- [Senior Partner Development Manager - Hospitality Partnerships](https://haszno.com/hu/allasok/kulso/304612) – Spain · remote · **75**
+- [Senior Partner Development Manager - Hospitality Partnerships](https://haszno.com/hu/allasok/kulso/304612) – Spain · remote · **70**
 
 ## Logicalis Spain (1)
 
@@ -576,8 +574,8 @@ Haszno Score: **72**/100
 Haszno Score: **75**/100
 
 - [Exploration Advisor](https://haszno.com/hu/allasok/kulso/671098) – Spain · **75**
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Spain · **75** · 🆕
-- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Spain · **75** · 🆕
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/671045) – Spain · **75**
+- [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671013) – Spain · **75**
 
 ## TECDATA ENGINEERING (3)
 

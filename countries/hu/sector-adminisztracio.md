@@ -175,9 +175,9 @@ Haszno Score: **77**/100
 
 ## BKM Nonprofit Zrt (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Felvételező adminisztrátor](https://haszno.com/hu/allasok/kulso/468635) – Hungary · **78**
+- [Felvételező adminisztrátor](https://haszno.com/hu/allasok/kulso/468635) – Hungary · **73**
 
 ## Bonitas Befektetesi Alapkezelo Zrt. (1)
 
@@ -913,9 +913,9 @@ Haszno Score: **73**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Műszaki szakelőadó (Járműbiztosítási adminisztrátor)](https://haszno.com/hu/allasok/kulso/468636) – Hungary · **77**
+- [Műszaki szakelőadó (Járműbiztosítási adminisztrátor)](https://haszno.com/hu/allasok/kulso/468636) – Hungary · **72**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 

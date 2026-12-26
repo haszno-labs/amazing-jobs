@@ -1,12 +1,8 @@
 # Maklár · Hungary – Magyarország
 
-20 open jobs · 4 companies · Haszno Score 86/100 · 🆕 1 new in 24 h
+20 open jobs · 4 companies · Haszno Score 86/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/678627) – Bosch Group – Maklar · **77** · 🆕
 
 ## Bosch (15)
 
@@ -32,7 +28,7 @@ Haszno Score: **89**/100
 
 Haszno Score: **77**/100
 
-- [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/678627) – Maklar · **77** · 🆕
+- [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/678627) – Maklar · **77**
 
 ## Humán Centrum Kft. (2)
 

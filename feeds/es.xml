@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/es.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T02:11:40.945Z</updated>
+  <updated>2026-12-26T07:11:43.708Z</updated>
   <entry>
     <title>AI Engineer – TomTom</title>
     <id>https://haszno.com/hu/allasok/kulso/681797</id>
@@ -133,14 +133,6 @@
     <published>2026-12-24T18:15:08.000Z</published>
     <updated>2026-12-24T18:15:08.000Z</updated>
     <summary>Spain · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>AI Engineer - Remote (Spain) – Lifebit</title>
-    <id>https://haszno.com/hu/allasok/kulso/658707</id>
-    <link href="https://haszno.com/hu/allasok/kulso/658707"/>
-    <published>2026-12-24T14:43:49.721Z</published>
-    <updated>2026-12-24T14:43:49.721Z</updated>
-    <summary>Barcelona, Catalonia, Spain · remote · Haszno Score 71/100</summary>
   </entry>
   <entry>
     <title>Consultor/a Senior de Negocio (Teletrabajo) – Grupo NS</title>
@@ -341,6 +333,14 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Valencia, Valencian Community, Spain · Haszno Score 69/100</summary>
+  </entry>
+  <entry>
+    <title>AI Engineer - Remote (Spain) – Lifebit</title>
+    <id>https://haszno.com/hu/allasok/kulso/658707</id>
+    <link href="https://haszno.com/hu/allasok/kulso/658707"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-26T07:11:43.708Z</updated>
+    <summary>Barcelona, Catalonia, Spain · remote · Haszno Score 71/100</summary>
   </entry>
   <entry>
     <title>Senior MES SME Consultant - German Speaking – Fusion Consulting</title>

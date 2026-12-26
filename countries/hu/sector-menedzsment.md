@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-550 open jobs · 347 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+541 open jobs · 339 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
+- [Analytics Junior Manager](https://haszno.com/hu/allasok/kulso/688926) – Diageo – Budapest · **76** · 🆕
 - [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Festo – Budapest · **80** · 🆕
 - [Business Consultant](https://haszno.com/hu/allasok/kulso/687612) – Quickborn Consulting Hungary Kft. – Hungary · **75** · 🆕
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/682446) – Canonical – Budapest · remote · **81** · 🆕
@@ -27,7 +28,6 @@
 - [Projektvezető](https://haszno.com/hu/allasok/kulso/678606) – Humania Hrs Group Zrt. – Heves · **83** · 🆕
 - [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Furge Diak Iskolaszövetkezet – Szombathely · **85** · 🆕
 - [Data Operations Specialist](https://haszno.com/hu/allasok/kulso/678625) – Fusion Zrt. – Budapest · **78** · 🆕
-- [OMS Champion &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/687693) – Dhl Supply Chain Magyarország Kft. – Szirmabesenyo · **86** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -316,12 +316,6 @@ Haszno Score: **81**/100
 
 - [Repülőtérforgalmi projekt specialista](https://haszno.com/hu/allasok/kulso/499262) – Budapest · **81**
 
-## Budapest Fovaros Fopolgarmesteri Hivatal (1)
-
-Haszno Score: **65**/100
-
-- [Szociálpolitikai főosztályvezető](https://haszno.com/hu/allasok/kulso/185745) – Budapest · **65**
-
 ## Budapest Fovaros Xxi Kerulet Csepeli Polgarmesteri Hivatal (1)
 
 Haszno Score: **81**/100
@@ -442,13 +436,6 @@ Haszno Score: **80**/100
 
 - [SalesLab supervisor](https://haszno.com/hu/allasok/kulso/624985) – Budapest · **80**
 
-## Credit Management Solution Uzletviteli Tanacsado és Szolgáltató Kft. (2)
-
-Haszno Score: **71**/100
-
-- [Product manager](https://haszno.com/hu/allasok/kulso/467457) – Budaörs · **71**
-- [Business analyst](https://haszno.com/hu/allasok/kulso/467388) – Budaörs · **71**
-
 ## Curtiss Wright Antriebstechnik GmbH (1)
 
 Haszno Score: **63**/100
@@ -535,13 +522,14 @@ Haszno Score: **75**/100
 
 Haszno Score: **84**/100
 
-- [OMS Champion &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/687693) – Szirmabesenyo · **86** · 🆕
+- [OMS Champion &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/687693) – Szirmabesenyo · **86**
 - [Készletgazdálkodási és Operációs Lead](https://haszno.com/hu/allasok/kulso/276538) – Szirmabesenyo · **81**
 
-## Diageo (2)
+## Diageo (3)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Analytics Junior Manager](https://haszno.com/hu/allasok/kulso/688926) – Budapest · **76** · 🆕
 - [RGM Manager](https://haszno.com/hu/allasok/kulso/676902) – Budapest · **72** · 🆕
 - [FP&amp;A Manager (EABL)](https://haszno.com/hu/allasok/kulso/620214) – Budapest · **74**
 
@@ -1008,12 +996,6 @@ Haszno Score: **73**/100
 
 - [Üzemvezető / Műhelyvezető – Sümeg](https://haszno.com/hu/allasok/kulso/546316) – Sumeg · **73**
 
-## Itech Consult AG (1)
-
-Haszno Score: **65**/100
-
-- [Technical Application Manager - SaaS/SSO/REST API](https://haszno.com/hu/allasok/kulso/459042) – Hungary · **65**
-
 ## J Star Motion Hungary Kft. (1)
 
 Haszno Score: **81**/100
@@ -1038,12 +1020,11 @@ Haszno Score: **71**/100
 
 - [Business System Leader /CI Manager](https://haszno.com/hu/allasok/kulso/567058) – Püspökladány · **71**
 
-## Jozsefvarosi Gazdalkodasi Központ Zrt. (2)
+## Jozsefvarosi Gazdalkodasi Központ Zrt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Telephelyvezető](https://haszno.com/hu/allasok/kulso/483998) – Budapest · **76**
-- [Vagyonhasznosítási Igazgató](https://haszno.com/hu/allasok/kulso/459074) – Budapest · **71**
 
 ## K H Bank Zrt. (11)
 
@@ -1108,12 +1089,6 @@ Haszno Score: **79**/100
 Haszno Score: **81**/100
 
 - [Csomagolástervező csoportvezető](https://haszno.com/hu/allasok/kulso/499302) – Budapest · **81**
-
-## Kifli Hu Shop Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Inbound Operations Manager](https://haszno.com/hu/allasok/kulso/164011) – Budapest · **64**
 
 ## Kisvardai Szakkepzesi Centrum (1)
 
@@ -1190,12 +1165,6 @@ Haszno Score: **79**/100
 - [Shift leader Budapest MOHITO](https://haszno.com/hu/allasok/kulso/375319) – Budapest · **75**
 - [Csoportvezető Salgótarján új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/248628) – Salgótarján · **78**
 - [Csoportvezető Győr új üzletek SINSAY (Győr Ménfőcsanak/Győr Interspar)](https://haszno.com/hu/allasok/kulso/248562) – Győr · **78**
-
-## Lvc Diamond Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Medior Projektmenedzser](https://haszno.com/hu/allasok/kulso/459075) – Budapest · **71**
 
 ## Lvc Digital (1)
 
@@ -1403,12 +1372,6 @@ Haszno Score: **85**/100
 
 - [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/619607) – Budapest · **88**
 - [Polyol Production Process Development Leader](https://haszno.com/hu/allasok/kulso/484087) – Százhalombatta · **81**
-
-## Msci Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Sustainability &amp; Climate Product Management](https://haszno.com/hu/allasok/kulso/467459) – Hungary · **65**
 
 ## Msd Pharma Hungary Kft. (1)
 
@@ -1742,12 +1705,6 @@ Haszno Score: **62**/100
 
 - [Junior Business Support Specialist](https://haszno.com/hu/allasok/kulso/540866) – Hungary · **62**
 
-## Reachrise Digital Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [PPC Operations lead / Head of PPC](https://haszno.com/hu/allasok/kulso/459070) – Budapest · **68**
-
 ## Rebootmonkey (1)
 
 Haszno Score: **78**/100
@@ -1986,12 +1943,6 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Betriebsleiter/-in](https://haszno.com/hu/allasok/kulso/601477) – Budapest · **70**
-
-## Szebb Otthon Kft. (1)
-
-Haszno Score: **63**/100
-
-- [Projektvezető](https://haszno.com/hu/allasok/kulso/467492) – Hungary · **63**
 
 ## Szeged Megyei Jogu Varos Polgarmesteri Hivatala (1)
 

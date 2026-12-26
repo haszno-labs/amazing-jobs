@@ -1,14 +1,13 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-470 open jobs · 271 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+466 open jobs · 269 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Business Development Consultant](https://haszno.com/hu/allasok/kulso/687638) – Trenkwalder – Hungary · **69** · 🆕
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/687565) – Shell Hungary Kereskedelmi Zrt. – Hungary · **77** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/687567) – Shell Hungary Kereskedelmi Zrt. – Hungary · **77** · 🆕
 - [Részmunkaidős eladó Corvin Plaza Worldbox (f/m)](https://haszno.com/hu/allasok/kulso/678577) – Modivo Hungary Kft. – Budapest · **83** · 🆕
 - [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Aprocikk Kft. – Pécs · **78** · 🆕
 - [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – K H Bank Zrt. – Miskolc · **85** · 🆕
@@ -1182,12 +1181,6 @@ Haszno Score: **70**/100
 
 - [Értékesítési szaktanácsadó](https://haszno.com/hu/allasok/kulso/491012) – Hungary · **70**
 
-## Neuto Vallalkozasi Kereskedelmi és Szolgáltató Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Értékesítő-adminisztrátor](https://haszno.com/hu/allasok/kulso/467494) – Dunakeszi · **68**
-
 ## Nova Human Resources Kft. (1)
 
 Haszno Score: **88**/100
@@ -1394,12 +1387,6 @@ Haszno Score: **73**/100
 - [Műszaki értékesítő](https://haszno.com/hu/allasok/kulso/571972) – Budapest · **72**
 - [Műszaki értékesítő (Műanyagipar)](https://haszno.com/hu/allasok/kulso/507767) – Hungary · **70**
 
-## Puppetworks Budapest Produkcios Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/467419) – Hungary · **65**
-
 ## Q Pharma Kft. (1)
 
 Haszno Score: **78**/100
@@ -1513,14 +1500,12 @@ Haszno Score: **76**/100
 - [Sales controller](https://haszno.com/hu/allasok/kulso/601402) – Budapest · **76**
 - [Renewal Sales &amp; Customer Success Specialist](https://haszno.com/hu/allasok/kulso/589121) – Budapest · **76**
 
-## Shell Hungary Kereskedelmi Zrt. (15)
+## Shell Hungary Kereskedelmi Zrt. (13)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/687567) – Hungary · **77** · 🆕
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/687565) – Hungary · **77** · 🆕
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/669392) – Nagykoros · **85**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/601461) – Hungary · **72**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532512) – Pécs · **80**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532422) – Kecskemét · **80**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532419) – Csorna · **80**

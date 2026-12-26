@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-26T06:11:51.676Z</updated>
+  <updated>2026-12-26T07:11:43.708Z</updated>
   <entry>
     <title>AI Software Engineer I – Relativity Space</title>
     <id>https://haszno.com/hu/allasok/kulso/687507</id>
@@ -61,6 +61,14 @@
     <published>2026-12-26T01:22:59.000Z</published>
     <updated>2026-12-26T01:22:59.000Z</updated>
     <summary>Haszno Score 68/100</summary>
+  </entry>
+  <entry>
+    <title>Back-End Engineer (Go) – Remote Labs SRL</title>
+    <id>https://haszno.com/hu/allasok/kulso/687820</id>
+    <link href="https://haszno.com/hu/allasok/kulso/687820"/>
+    <published>2026-12-26T01:21:01.000Z</published>
+    <updated>2026-12-26T01:21:01.000Z</updated>
+    <summary>Haszno Score 74/100</summary>
   </entry>
   <entry>
     <title>Agentic Delivery Software Engineer III – Deloitte</title>
@@ -397,13 +405,5 @@
     <published>2026-12-25T17:30:39.000Z</published>
     <updated>2026-12-25T17:30:39.000Z</updated>
     <summary>Kassel · Haszno Score 86/100</summary>
-  </entry>
-  <entry>
-    <title>Private Banking Berater (m/w/d) – MY Humancapital GmbH</title>
-    <id>https://haszno.com/hu/allasok/kulso/679797</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679797"/>
-    <published>2026-12-25T17:30:39.000Z</published>
-    <updated>2026-12-25T17:30:39.000Z</updated>
-    <summary>Ulm · Haszno Score 88/100</summary>
   </entry>
 </feed>

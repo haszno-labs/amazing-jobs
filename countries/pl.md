@@ -1,13 +1,14 @@
 # Poland – Lengyelország
 
-601 open jobs · 84 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+601 open jobs · 84 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Analityczka kredytowa/Analityk kredytowy (Departament…](https://haszno.com/hu/allasok/kulso/686451) – PKO Bank Polski – Polonia · **84** · 🆕
 - [Machine Learning Engineer – Computer Vision](https://haszno.com/hu/allasok/kulso/686453) – Remote Labs SRL – Polonia · remote · **82** · 🆕
+- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/687818) – PKO Bank Polski – Polonia · **84** · 🆕
 - [Site Reliability Engineer II](https://haszno.com/hu/allasok/kulso/684436) – Akamai Technologies – Poland · **77** · 🆕
 - [Python Tooling Engineer](https://haszno.com/hu/allasok/kulso/684536) – VirtusLab – Poland · **70** · 🆕
 - [Customer Success Engineer Poland](https://haszno.com/hu/allasok/kulso/684555) – Recruitee – Poland · **77** · 🆕
@@ -18,8 +19,6 @@
 - [Manager, DevOps](https://haszno.com/hu/allasok/kulso/680128) – Sphera – Poland · **77** · 🆕
 - [Design Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/675612) – Booksy – Poland · **73** · 🆕
 - [Pricing &amp; Monetisation Strategy Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/675701) – Booksy – Poland · **73** · 🆕
-- [Customer Service Representative with German and English](https://haszno.com/hu/allasok/kulso/670962) – WNS Global Services – Poland · **75** · 🆕
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Poland)](https://haszno.com/hu/allasok/kulso/671003) – Flosum – Poland · **77** · 🆕
 
 ## Akamai Technologies (20)
 
@@ -116,9 +115,9 @@ Haszno Score: **74**/100
 
 ## Appfire (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Senior Solution Engineer - Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/504137) – Poland · remote · **74**
+- [Senior Solution Engineer - Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/504137) – Poland · remote · **69**
 
 ## Appunite (2)
 
@@ -140,11 +139,11 @@ Haszno Score: **72**/100
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Poland · **72**
 - [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/533861) – Poland · **72**
 
-## Bjak (1)
+## BJAK (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Backend Developer](https://haszno.com/hu/allasok/kulso/516714) – Poland · remote · **74**
+- [Backend Developer](https://haszno.com/hu/allasok/kulso/516714) – Poland · remote · **76**
 
 ## Booksy (2)
 
@@ -294,7 +293,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Poland)](https://haszno.com/hu/allasok/kulso/671003) – Poland · **77** · 🆕
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Poland)](https://haszno.com/hu/allasok/kulso/671003) – Poland · **77**
 
 ## Fusion Consulting (3)
 
@@ -322,9 +321,9 @@ Haszno Score: **79**/100
 
 ## Housecall Pro (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Software Engineer II - Poland](https://haszno.com/hu/allasok/kulso/516737) – Poland · remote · **76**
+- [Software Engineer II - Poland](https://haszno.com/hu/allasok/kulso/516737) – Poland · remote · **78**
 
 ## InPost (6)
 
@@ -775,12 +774,12 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
+- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/687818) – Polonia · **84** · 🆕
 - [Analityczka kredytowa/Analityk kredytowy (Departament…](https://haszno.com/hu/allasok/kulso/686451) – Polonia · **84** · 🆕
 - [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/683093) – Polonia · **84**
 - [Doradczyni / Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/683092) – Polonia · **84**
 - [Doradczyni/Doradca klientów zamożnych](https://haszno.com/hu/allasok/kulso/683081) – Polonia · **84**
 - [Stażystka/Stażysta - analiza informacji i weryfikacja…](https://haszno.com/hu/allasok/kulso/680715) – Polonia · **84**
-- [Doradczyni/Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/670693) – Polonia · **84**
 - [Specjalistka/Specjalista ds. weryfikacji i analiz transakcji](https://haszno.com/hu/allasok/kulso/670666) – Polonia · **82**
 - [Menedżerka/Menedżer ds. cyfryzacji procesu kredytowego](https://haszno.com/hu/allasok/kulso/622137) – Polonia · **77**
 - [Architektka korporacyjna/Architekt korporacyjny](https://haszno.com/hu/allasok/kulso/622129) – Polonia · **77**
@@ -1007,9 +1006,9 @@ Haszno Score: **73**/100
 
 ## Veeam Software (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/500073) – Poland · remote · **78**
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/500073) – Poland · remote · **73**
 
 ## VirtusLab (1)
 
@@ -1040,4 +1039,4 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Customer Service Representative with German and English](https://haszno.com/hu/allasok/kulso/670962) – Poland · **75** · 🆕
+- [Customer Service Representative with German and English](https://haszno.com/hu/allasok/kulso/670962) – Poland · **75**

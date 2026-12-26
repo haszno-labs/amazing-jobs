@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-84 open jobs · 66 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+83 open jobs · 66 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -167,13 +167,12 @@ Haszno Score: **71**/100
 
 - [Early Years Arabic Teacher (UAE National)](https://haszno.com/hu/allasok/kulso/652387) – Dömös · **71**
 
-## Furge Diak Iskolaszövetkezet (3)
+## Furge Diak Iskolaszövetkezet (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
 - [Tesztlabor gyakornok](https://haszno.com/hu/allasok/kulso/650838) – Bicske · **85**
 - [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **78**
-- [Képzésszervezési gyakornok](https://haszno.com/hu/allasok/kulso/467437) – Budapest · **73**
 
 ## Gyori Szakkepzesi Centrum (1)
 

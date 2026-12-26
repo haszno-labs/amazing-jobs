@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-186 open jobs · 115 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+175 open jobs · 113 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -174,12 +174,6 @@ Haszno Score: **85**/100
 Haszno Score: **70**/100
 
 - [DOLGOZZ TE IS A MEDIA MARKTBAN AZ ORSZÁG MINDEN TERÜLETÉN!](https://haszno.com/hu/allasok/kulso/639222) – Budapest · **70**
-
-## Dr Goodwin Shop Kft. (1)
-
-Haszno Score: **67**/100
-
-- [AI-fókuszú Online Marketing Specialista](https://haszno.com/hu/allasok/kulso/93681) – Budapest · **67**
 
 ## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -580,21 +574,6 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Marketing munkatárs](https://haszno.com/hu/allasok/kulso/499361) – Budapest · **78**
-
-## Puppetworks Budapest Produkcios Kft. (10)
-
-Haszno Score: **65**/100
-
-- [Lead Environment Artist](https://haszno.com/hu/allasok/kulso/467426) – Hungary · **65**
-- [Asset Generalist](https://haszno.com/hu/allasok/kulso/467425) – Hungary · **65**
-- [Matte Painter](https://haszno.com/hu/allasok/kulso/467424) – Hungary · **65**
-- [Shot TD](https://haszno.com/hu/allasok/kulso/467423) – Hungary · **65**
-- [Concept Artist](https://haszno.com/hu/allasok/kulso/467421) – Hungary · **65**
-- [Production Manager](https://haszno.com/hu/allasok/kulso/467420) – Hungary · **65**
-- [Layout and Shot TD](https://haszno.com/hu/allasok/kulso/467418) – Hungary · **65**
-- [Production Assistant](https://haszno.com/hu/allasok/kulso/467417) – Hungary · **65**
-- [Illustrator](https://haszno.com/hu/allasok/kulso/467416) – Hungary · **65**
-- [Rigging Artist](https://haszno.com/hu/allasok/kulso/467415) – Hungary · **65**
 
 ## Radelit Kft. (1)
 

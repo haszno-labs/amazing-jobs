@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 102 new in 24 h
+11,023 open jobs · 2,467 companies · Haszno Score 74/100 · 🆕 101 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (102)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (101)
 
 - [Receptionist](https://haszno.com/hu/allasok/kulso/685269) – Palmyra klinik AB – Helsingborg · **67** · 🆕
 - [Svetsare till Starke Arvid](https://haszno.com/hu/allasok/kulso/685270) – Bahusia Personalförmedling AB – Uddevalla · **80** · 🆕
@@ -41,14 +41,14 @@
 - [Driftchefer till Premedic Sjuktransport - Västerhaninge och Sätra](https://haszno.com/hu/allasok/kulso/679745) – Premedic Sjuktransport AB – Haninge · **77** · 🆕
 - [Restaurant Assistant – Omami, Gothenburg Central Station](https://haszno.com/hu/allasok/kulso/679746) – Omami Central AB – Göteborg · **82** · 🆕
 - [Restaurant Assistant – Omami, Gothenburg Central Station](https://haszno.com/hu/allasok/kulso/679747) – Omami Central AB – Göteborg · **82** · 🆕
-- [Product Designer (UI/UX)](https://haszno.com/hu/allasok/kulso/683785) – Bjak – Sweden · remote · **76** · 🆕
+- [Product Designer (UI/UX)](https://haszno.com/hu/allasok/kulso/683785) – BJAK – Sweden · remote · **78** · 🆕
 - [Maskinoperatörer till Moelven](https://haszno.com/hu/allasok/kulso/679748) – Uniflex AB – Karlskoga · **82** · 🆕
 - [Undersköterska till Assistans och Hemtjänst, Nyköping](https://haszno.com/hu/allasok/kulso/677957) – Assistans &amp; hemtjänst Sverige AB – Nyköping · **75** · 🆕
 - [Fabrikschef till välrenommerad husfabrik](https://haszno.com/hu/allasok/kulso/677956) – Wikan Personal AB – Bromölla · **82** · 🆕
 - [Affärsutvecklare (B2B-telefonförsäljning, 100 % distans)](https://haszno.com/hu/allasok/kulso/677955) – Segelstrand, Anton – Sweden · **59** · 🆕
 - [Kommersiell inköpare med fokus på sourcing till Rondo Plast!](https://haszno.com/hu/allasok/kulso/677954) – Academic Work Sweden AB – Ystad · **82** · 🆕
 - [Sveriges trevligaste assistansjobb](https://haszno.com/hu/allasok/kulso/677953) – Social och pedagogisk utveckling Sverige AB – Lund · **77** · 🆕
-- … 62 more, marked 🆕 in the company list (all parts)
+- … 61 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -2686,13 +2686,13 @@ Haszno Score: **77**/100
 
 - [Marknadskoordinator](https://haszno.com/hu/allasok/kulso/606851) – Linköping · **77**
 
-## Bjak (3)
+## BJAK (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Product Designer (UI/UX)](https://haszno.com/hu/allasok/kulso/683785) – Sweden · remote · **76** · 🆕
-- [Mobile Application Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533174) – Sweden · remote · **74**
-- [Android Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533171) – Sweden · remote · **74**
+- [Product Designer (UI/UX)](https://haszno.com/hu/allasok/kulso/683785) – Sweden · remote · **78** · 🆕
+- [Mobile Application Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533174) – Sweden · remote · **76**
+- [Android Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533171) – Sweden · remote · **76**
 
 ## Björka Assistans AB (2)
 

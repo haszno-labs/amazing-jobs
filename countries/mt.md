@@ -1,12 +1,8 @@
 # Malta – Málta
 
-18 open jobs · 5 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+18 open jobs · 5 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Digital PR Specialist](https://haszno.com/hu/allasok/kulso/670982) – PlayersBest – Malta · **75** · 🆕
 
 ## APS Bank plc (2)
 
@@ -25,7 +21,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Digital PR Specialist](https://haszno.com/hu/allasok/kulso/670982) – Malta · **75** · 🆕
+- [Digital PR Specialist](https://haszno.com/hu/allasok/kulso/670982) – Malta · **75**
 - [Content Executive (US)](https://haszno.com/hu/allasok/kulso/602847) – Malta · **75**
 - [Senior Web Designer](https://haszno.com/hu/allasok/kulso/602846) – Malta · **75**
 - [Content Editor - Freelancer](https://haszno.com/hu/allasok/kulso/602845) – Malta · **75**

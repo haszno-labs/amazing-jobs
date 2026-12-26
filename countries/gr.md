@@ -1,23 +1,22 @@
 # Greece – Görögország
 
-21 open jobs · 15 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+21 open jobs · 15 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/684473) – SGS – Greece · **77** · 🆕
 - [.Net Developer (Remote/Senior Level)](https://haszno.com/hu/allasok/kulso/680005) – Keyvoto – Greece · **73** · 🆕
 - [Front-End Developer (Remote/Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/680053) – Keyvoto – Greece · **73** · 🆕
 - [Head of Sales (iGaming)](https://haszno.com/hu/allasok/kulso/680174) – Brazino777 – Greece · **70** · 🆕
 - [Cybersecurity Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/675697) – iKnowHow S.A. – Greece · **73** · 🆕
-- [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – iKnowHow S.A. – Greece · **73** · 🆕
 
 ## 3Y Health (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Corporate &amp; Integration Operations Associate](https://haszno.com/hu/allasok/kulso/500068) – Greece · remote · **76**
+- [Corporate &amp; Integration Operations Associate](https://haszno.com/hu/allasok/kulso/500068) – Greece · remote · **71**
 
 ## Accenture Greece (1)
 
@@ -62,7 +61,7 @@ Haszno Score: **79**/100
 Haszno Score: **73**/100
 
 - [Cybersecurity Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/675697) – Greece · **73** · 🆕
-- [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – Greece · **73** · 🆕
+- [Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/670995) – Greece · **73**
 
 ## IQVIA (1)
 

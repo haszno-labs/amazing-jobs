@@ -1,14 +1,21 @@
 # Vietnam – Vietnám
 
-10 open jobs · 8 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+11 open jobs · 9 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [VN - Operations Division, Finance Associate](https://haszno.com/hu/allasok/kulso/684591) – YCP – Vietnam · **73** · 🆕
+- [Customer Success Producer (Vietnam)](https://haszno.com/hu/allasok/kulso/688782) – Aghanim – Vietnam · remote · **80** · 🆕
 
-## Bjak (3)
+## Aghanim (1)
+
+Haszno Score: **80**/100
+
+- [Customer Success Producer (Vietnam)](https://haszno.com/hu/allasok/kulso/688782) – Vietnam · remote · **80** · 🆕
+
+## BJAK (3)
 
 Haszno Score: **73**/100
 

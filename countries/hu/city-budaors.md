@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-53 open jobs · 30 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+50 open jobs · 29 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,14 +32,6 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Gyártmányfelelős mérnök](https://haszno.com/hu/allasok/kulso/619594) – Budaörs · **78**
-
-## Credit Management Solution Uzletviteli Tanacsado és Szolgáltató Kft. (3)
-
-Haszno Score: **71**/100
-
-- [Product manager](https://haszno.com/hu/allasok/kulso/467457) – Budaörs · **71**
-- [Full stack fejlesztő](https://haszno.com/hu/allasok/kulso/467390) – Budaörs · **71**
-- [Business analyst](https://haszno.com/hu/allasok/kulso/467388) – Budaörs · **71**
 
 ## Envirotis Holding Zrt. (1)
 

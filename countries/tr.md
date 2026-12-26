@@ -1,8 +1,12 @@
 # Türkiye – Törökország
 
-13 open jobs · 9 companies · Haszno Score 76/100
+14 open jobs · 9 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Ads Quality Rater - Farsi (Turkey)](https://haszno.com/hu/allasok/kulso/688747) – Welo Global – Türkiye · remote · **63** · 🆕
 
 ## Bentego (1)
 
@@ -56,8 +60,9 @@ Haszno Score: **83**/100
 - [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Turkey · **85**
 - [100% Homeoffice\: Mitarbeiter/in Forderungsmanagement / Mahnwesen (m/w/d)](https://haszno.com/hu/allasok/kulso/551559) – Turkey · **80**
 
-## Welo Global (1)
+## Welo Global (2)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
+- [Ads Quality Rater - Farsi (Turkey)](https://haszno.com/hu/allasok/kulso/688747) – Türkiye · remote · **63** · 🆕
 - [Bellatrix\: English &gt; Turkish Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508681) – Türkiye · remote · **74**

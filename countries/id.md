@@ -14,7 +14,7 @@ Haszno Score: **75**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/676907) – Jakarta, Indonesia · remote · **75**
 
-## Bjak (3)
+## BJAK (3)
 
 Haszno Score: **78**/100
 

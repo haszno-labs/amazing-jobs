@@ -105,9 +105,9 @@ Haszno Score: **74**/100
 
 ## H1 (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Sr. Director, Clinical Strategy](https://haszno.com/hu/allasok/kulso/630529) – Switzerland · remote · **80**
+- [Sr. Director, Clinical Strategy](https://haszno.com/hu/allasok/kulso/630529) – Switzerland · remote · **78**
 
 ## Horizon3.ai (1)
 
@@ -396,9 +396,9 @@ Haszno Score: **70**/100
 
 ## Veeam Software (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/504144) – Switzerland · remote · **78**
+- [Senior Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/504144) – Switzerland · remote · **73**
 
 ## Workiva (1)
 

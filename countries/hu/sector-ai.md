@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-46 open jobs · 33 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+47 open jobs · 34 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -64,12 +64,6 @@ Haszno Score: **75**/100
 
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/655429) – Portland, OR · **80**
 - [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **69**
-
-## Diligent Governance Hungary Kft. (1)
-
-Haszno Score: **60**/100
-
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/467398) – Hungary · **60**
 
 ## Esko (2)
 
@@ -195,6 +189,12 @@ Haszno Score: **64**/100
 
 - [Senior AI Engineer – NLP &amp; Agentic AI (LLMs)](https://haszno.com/hu/allasok/kulso/507587) – Budapest · remote · **64**
 
+## Telekom HU (1)
+
+Haszno Score: **71**/100
+
+- [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/688924) – Budapest · **71**
+
 ## Ujhaz (1)
 
 Haszno Score: **65**/100
@@ -218,3 +218,9 @@ Haszno Score: **81**/100
 Haszno Score: **80**/100
 
 - [Junior Security Engineer](https://haszno.com/hu/allasok/kulso/655422) – Budapest · **80**
+
+## x1F (1)
+
+Haszno Score: **76**/100
+
+- [Senior Expert AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/688920) – Budapest · **76**

@@ -1,19 +1,29 @@
 # South Korea – Dél-Korea
 
-26 open jobs · 15 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+30 open jobs · 16 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
-- [Mobile UI Designer](https://haszno.com/hu/allasok/kulso/684014) – Bjak – South Korea · remote · **74** · 🆕
+- [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/688742) – Welo Global – South Korea · remote · **81** · 🆕
+- [Customer Success Producer (South Korea)](https://haszno.com/hu/allasok/kulso/688783) – Aghanim – South Korea · remote · **80** · 🆕
+- [Senior Regional Marketing Manager](https://haszno.com/hu/allasok/kulso/688785) – GitLab – South Korea · remote · **81** · 🆕
+- [Enterprise Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/688787) – GitLab – South Korea · remote · **83** · 🆕
+- [Mobile UI Designer](https://haszno.com/hu/allasok/kulso/684014) – BJAK – South Korea · remote · **76** · 🆕
 - [NPU Deep Learning Compiler Engineer](https://haszno.com/hu/allasok/kulso/677985) – Hyundai Motor Company – Seongnam, Gyeonggi, South Korea · **77** · 🆕
 
-## Bjak (7)
+## Aghanim (1)
+
+Haszno Score: **80**/100
+
+- [Customer Success Producer (South Korea)](https://haszno.com/hu/allasok/kulso/688783) – South Korea · remote · **80** · 🆕
+
+## BJAK (7)
 
 Haszno Score: **79**/100
 
-- [Mobile UI Designer](https://haszno.com/hu/allasok/kulso/684014) – South Korea · remote · **74** · 🆕
+- [Mobile UI Designer](https://haszno.com/hu/allasok/kulso/684014) – South Korea · remote · **76** · 🆕
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631337) – South Korea · **80**
 - [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/631333) – South Korea · **80**
 - [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/631330) – South Korea · **80**
@@ -39,10 +49,12 @@ Haszno Score: **73**/100
 
 - [Creator &amp; Social Marketing Manager](https://haszno.com/hu/allasok/kulso/525145) – South Korea · remote · **73**
 
-## GitLab (2)
+## GitLab (4)
 
 Haszno Score: **81**/100
 
+- [Enterprise Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/688787) – South Korea · remote · **83** · 🆕
+- [Senior Regional Marketing Manager](https://haszno.com/hu/allasok/kulso/688785) – South Korea · remote · **81** · 🆕
 - [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – South Korea · remote · **83**
 - [Senior Solutions Architect (South Korea)](https://haszno.com/hu/allasok/kulso/537543) – South Korea · remote · **78**
 
@@ -84,10 +96,10 @@ Haszno Score: **70**/100
 
 ## Precision Medicine Group (2)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Regulatory and Site Start Up Specialist](https://haszno.com/hu/allasok/kulso/572976) – South Korea · remote · **83**
-- [Senior Contracts and Budget Associate/Assoc Contracts Manager](https://haszno.com/hu/allasok/kulso/572971) – South Korea · remote · **83**
+- [Regulatory and Site Start Up Specialist](https://haszno.com/hu/allasok/kulso/572976) – South Korea · remote · **78**
+- [Senior Contracts and Budget Associate/Assoc Contracts Manager](https://haszno.com/hu/allasok/kulso/572971) – South Korea · remote · **78**
 
 ## Prointegrate (1)
 
@@ -95,10 +107,11 @@ Haszno Score: **70**/100
 
 - [Military Operations Expert - Korean speaker](https://haszno.com/hu/allasok/kulso/529698) – South Korea · **70**
 
-## Welo Global (4)
+## Welo Global (5)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/688742) – South Korea · remote · **81** · 🆕
 - [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/593035) – South Korea · **75**
 - [English to Korean Linguist &amp; Copy Editor for UI, Product &amp; Marketing Content](https://haszno.com/hu/allasok/kulso/508678) – South Korea · remote · **76**
 - [MSR Project - Korean Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508676) – South Korea · remote · **74**

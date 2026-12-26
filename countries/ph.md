@@ -1,25 +1,25 @@
 # Philippines – Fülöp-szigetek
 
-136 open jobs · 88 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+138 open jobs · 88 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Salesforce Order Processing Specialist](https://haszno.com/hu/allasok/kulso/688744) – LevelUp – Philippines · remote · **82** · 🆕
+- [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – BJAK – Philippines · remote · **76** · 🆕
 - [Senior Manager, Workday Integrations (Global Delivery Center)](https://haszno.com/hu/allasok/kulso/684483) – Cognizant – Philippines · **77** · 🆕
 - [Talent Attraction Specialist - APAC](https://haszno.com/hu/allasok/kulso/684499) – WilsonHCG EMEA Ltd – Philippines · **85** · 🆕
 - [AU Intermediate Bookkeeper](https://haszno.com/hu/allasok/kulso/684566) – hammerjack – Philippines · **70** · 🆕
 - [Psychometricians](https://haszno.com/hu/allasok/kulso/684596) – Remote Raven – Philippines · **75** · 🆕
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/679993) – Plan Left – Philippines · **70** · 🆕
-- [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Bjak – Philippines · remote · **74** · 🆕
+- [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – BJAK – Philippines · remote · **76** · 🆕
 - [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Offshore 247 Pty Ltd – Philippines · **83** · 🆕
 - [Customer Service &amp; Scheduling Concierge \| Remote, PH](https://haszno.com/hu/allasok/kulso/680042) – CatalyzeX – Philippines · **70** · 🆕
 - [Inside Sales Manager](https://haszno.com/hu/allasok/kulso/680092) – American Avenue – Philippines · **73** · 🆕
 - [Renewals Desk Team Lead for sustainability SaaS](https://haszno.com/hu/allasok/kulso/680095) – One Click LCA – Philippines · **75** · 🆕
 - [Localization Coordinator, Subtitling](https://haszno.com/hu/allasok/kulso/675657) – Deluxe – Philippines · **70** · 🆕
 - [Accounts Receivable Specialist (Remote;full-time)](https://haszno.com/hu/allasok/kulso/675714) – Quality Home Care\: Michigan Private Duty Aides – Philippines · **70** · 🆕
-- [Salesforce Practice Lead](https://haszno.com/hu/allasok/kulso/670966) – ESC Corporation – Philippines · **73** · 🆕
-- [Senior Manager, Revenue Operations Systems](https://haszno.com/hu/allasok/kulso/675130) – Karbon – Philippines · remote · **69** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -66,15 +66,16 @@ Haszno Score: **65**/100
 
 ## Binance (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Growth &amp; Campaign Manager - SEA](https://haszno.com/hu/allasok/kulso/572979) – Philippines · remote · **82**
+- [Growth &amp; Campaign Manager - SEA](https://haszno.com/hu/allasok/kulso/572979) – Philippines · remote · **77**
 
-## Bjak (4)
+## BJAK (5)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **74** · 🆕
+- [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – Philippines · remote · **76** · 🆕
+- [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **76** · 🆕
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Philippines · **80**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Philippines · **80**
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/626836) – Philippines · **80**
@@ -156,7 +157,7 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [Salesforce Data 360 &amp; Marketing Cloud Architect](https://haszno.com/hu/allasok/kulso/671099) – Philippines · **73**
-- [Salesforce Practice Lead](https://haszno.com/hu/allasok/kulso/670966) – Philippines · **73** · 🆕
+- [Salesforce Practice Lead](https://haszno.com/hu/allasok/kulso/670966) – Philippines · **73**
 
 ## Evernest (3)
 
@@ -213,11 +214,11 @@ Haszno Score: **75**/100
 
 ## Fresh Prints (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Philippines · remote · **80**
-- [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Philippines · remote · **78**
-- [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Philippines · remote · **80**
+- [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Philippines · remote · **78**
+- [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Philippines · remote · **76**
+- [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Philippines · remote · **78**
 
 ## Full Scale (1)
 
@@ -285,7 +286,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **69**/100
 
-- [Senior Manager, Revenue Operations Systems](https://haszno.com/hu/allasok/kulso/675130) – Philippines · remote · **69** · 🆕
+- [Senior Manager, Revenue Operations Systems](https://haszno.com/hu/allasok/kulso/675130) – Philippines · remote · **69**
 
 ## Key Media (1)
 
@@ -305,10 +306,11 @@ Haszno Score: **70**/100
 
 - [Real Estate Dispositions Specialist](https://haszno.com/hu/allasok/kulso/666429) – Philippines · **70**
 
-## LevelUp (5)
+## LevelUp (6)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Salesforce Order Processing Specialist](https://haszno.com/hu/allasok/kulso/688744) – Philippines · remote · **82** · 🆕
 - [Data Analytics &amp; Revenue Reporting Specialist](https://haszno.com/hu/allasok/kulso/630784) – Philippines · remote · **80**
 - [Senior Salesforce (Sales Cloud) Administrator](https://haszno.com/hu/allasok/kulso/630779) – Philippines · remote · **82**
 - [Senior Salesforce (Sales Cloud) Administrator \[2651-385317\]](https://haszno.com/hu/allasok/kulso/533877) – Philippines · **70**

@@ -1,10 +1,10 @@
 # India
 
-271 open jobs · 188 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
+271 open jobs · 188 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Python AI Developer](https://haszno.com/hu/allasok/kulso/687508) – HackerKernel – Bhopal, Madhya Pradesh, India · **71** · 🆕
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/685806) – Nextpower – Hyderabad, Telangana, India · **76** · 🆕
@@ -30,12 +30,6 @@
 - [Services Sales Manager - Incident Response Triage](https://haszno.com/hu/allasok/kulso/675703) – Crowdstrike – India · **77** · 🆕
 - [Customer Success Analyst (Mumbai/Bangalore)](https://haszno.com/hu/allasok/kulso/675720) – First Advantage – India · **75** · 🆕
 - [HyperCare Consultant - M365](https://haszno.com/hu/allasok/kulso/675748) – CrucialLogics – India · **73** · 🆕
-- [Remote Hindi Instructor (Government](https://haszno.com/hu/allasok/kulso/670945) – Berlitz – India · **75** · 🆕
-- [Senior Executive Learning Resources (LR) Marketing](https://haszno.com/hu/allasok/kulso/670958) – Sage – India · **75** · 🆕
-- [Content Specialist](https://haszno.com/hu/allasok/kulso/670984) – Delta Exchange – India · **70** · 🆕
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/671012) – intellect – India · **78** · 🆕
-- [Sales Specialist](https://haszno.com/hu/allasok/kulso/671016) – Signify – India · **70** · 🆕
-- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/671022) – Momentum Financial Services Group – India · **70** · 🆕
 
 ## 30 Sundays (1)
 
@@ -157,7 +151,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **75**/100
 
-- [Remote Hindi Instructor (Government](https://haszno.com/hu/allasok/kulso/670945) – India · **75** · 🆕
+- [Remote Hindi Instructor (Government](https://haszno.com/hu/allasok/kulso/670945) – India · **75**
 
 ## Bristol Myers Squibb (1)
 
@@ -322,7 +316,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Content Specialist](https://haszno.com/hu/allasok/kulso/670984) – India · **70** · 🆕
+- [Content Specialist](https://haszno.com/hu/allasok/kulso/670984) – India · **70**
 
 ## DripWorks, Inc (3)
 
@@ -452,9 +446,9 @@ Haszno Score: **80**/100
 
 ## Fresh Prints (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Sales Recruiter](https://haszno.com/hu/allasok/kulso/602830) – India · **77**
+- [Sales Recruiter](https://haszno.com/hu/allasok/kulso/602830) – India · **75**
 
 ## Fusion Consulting (1)
 
@@ -599,7 +593,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/671012) – India · **78** · 🆕
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/671012) – India · **78**
 
 ## JumpCloud (1)
 
@@ -715,7 +709,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/671022) – India · **70** · 🆕
+- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/671022) – India · **70**
 
 ## Mondelēz International (2)
 
@@ -993,7 +987,7 @@ Haszno Score: **58**/100
 
 Haszno Score: **74**/100
 
-- [Senior Executive Learning Resources (LR) Marketing](https://haszno.com/hu/allasok/kulso/670958) – India · **75** · 🆕
+- [Senior Executive Learning Resources (LR) Marketing](https://haszno.com/hu/allasok/kulso/670958) – India · **75**
 - [Associate Managing Editor](https://haszno.com/hu/allasok/kulso/468997) – India · **73**
 
 ## Sapiens (1)
@@ -1030,7 +1024,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Sales Specialist](https://haszno.com/hu/allasok/kulso/671016) – India · **70** · 🆕
+- [Sales Specialist](https://haszno.com/hu/allasok/kulso/671016) – India · **70**
 
 ## Simform (1)
 

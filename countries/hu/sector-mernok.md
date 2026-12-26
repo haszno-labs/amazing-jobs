@@ -130,6 +130,12 @@ Haszno Score: **83**/100
 
 - [Senior Site Reliability / Gitops Engineer](https://haszno.com/hu/allasok/kulso/676263) – Budapest · **83**
 
+## CATL Debrecen (1)
+
+Haszno Score: **76**/100
+
+- [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **76**
+
 ## Cégcsoport\: Bonafarm Csoport (1)
 
 Haszno Score: **75**/100
@@ -161,12 +167,6 @@ Haszno Score: **83**/100
 Haszno Score: **73**/100
 
 - [Technikus – Orvostechnikai rendszerek](https://haszno.com/hu/allasok/kulso/589085) – Dunakeszi · **73**
-
-## Csm Architect Szolgáltató és Tanacsado Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/467497) – Pécs · **71**
 
 ## Darusin Ipari Gyártó Szerelo és Szolgáltató Kft. (1)
 

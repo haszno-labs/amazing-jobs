@@ -1,11 +1,13 @@
 # Brazil – Brazília
 
-289 open jobs · 182 companies · Haszno Score 72/100 · 🆕 28 new in 24 h
+291 open jobs · 182 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
+- [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/688741) – Welo Global – Brazil · remote · **81** · 🆕
+- [Sr. Clinical Research Associate (Brazil)](https://haszno.com/hu/allasok/kulso/688769) – Alimentiv – Brazil · remote · **83** · 🆕
 - [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/684413) – Hand Talk – Brazil · **73** · 🆕
 - [Analista de Crédito I- Foco em Políticas de Crédito](https://haszno.com/hu/allasok/kulso/684414) – Central Ailos – Brazil · **70** · 🆕
 - [Desenvolvedor(a) Mobile Pleno \| Android e iOS](https://haszno.com/hu/allasok/kulso/684416) – Grupo RBS – Brazil · **70** · 🆕
@@ -31,9 +33,6 @@
 - [Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](https://haszno.com/hu/allasok/kulso/679571) – Loadsmart – Brazil · remote · **76** · 🆕
 - [FBS - Learning &amp; Development Delivery Lead](https://haszno.com/hu/allasok/kulso/675747) – Capgemini Technology Services – Brazil · **77** · 🆕
 - [Analista de Geração de Leads Pleno \| 2 Vagas](https://haszno.com/hu/allasok/kulso/675755) – Pixeon – Brazil · **70** · 🆕
-- [Regional Alliance Director - LATAM](https://haszno.com/hu/allasok/kulso/670961) – CloudPay – Brazil, Costa Rica · **77** · 🆕
-- [Analista Sênior de Governança de Identidades](https://haszno.com/hu/allasok/kulso/670970) – ALGAR – Brazil · **73** · 🆕
-- [Senior Java Developer (Spring Boot)](https://haszno.com/hu/allasok/kulso/671005) – Ben Fatto – Brazil · **70** · 🆕
 
 ## 3Y Health (1)
 
@@ -92,7 +91,7 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [Analista de PAM e Identidades Não Humanas \| Pleno](https://haszno.com/hu/allasok/kulso/684417) – Brazil · **73** · 🆕
-- [Analista Sênior de Governança de Identidades](https://haszno.com/hu/allasok/kulso/670970) – Brazil · **73** · 🆕
+- [Analista Sênior de Governança de Identidades](https://haszno.com/hu/allasok/kulso/670970) – Brazil · **73**
 
 ## Aliare (1)
 
@@ -100,10 +99,11 @@ Haszno Score: **70**/100
 
 - [Analista de Negocios](https://haszno.com/hu/allasok/kulso/680007) – Brazil · **70** · 🆕
 
-## Alimentiv (3)
+## Alimentiv (4)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Sr. Clinical Research Associate (Brazil)](https://haszno.com/hu/allasok/kulso/688769) – Brazil · remote · **83** · 🆕
 - [HR Business Partner (HRBP) (1 year limited term)](https://haszno.com/hu/allasok/kulso/630780) – Brazil · remote · **85**
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/468443) – Brazil · remote · **78**
 - [Talent Acquisition Specialist (1year Limited Term)](https://haszno.com/hu/allasok/kulso/468441) – Brazil · remote · **76**
@@ -186,7 +186,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Senior Java Developer (Spring Boot)](https://haszno.com/hu/allasok/kulso/671005) – Brazil · **70** · 🆕
+- [Senior Java Developer (Spring Boot)](https://haszno.com/hu/allasok/kulso/671005) – Brazil · **70**
 
 ## BEON.tech (1)
 
@@ -269,9 +269,9 @@ Haszno Score: **70**/100
 
 ## Caylent (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/468444) – Brazil · remote · **71**
+- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/468444) – Brazil · remote · **69**
 
 ## Central Ailos (1)
 
@@ -305,7 +305,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Regional Alliance Director - LATAM](https://haszno.com/hu/allasok/kulso/670961) – Brazil, Costa Rica · **77** · 🆕
+- [Regional Alliance Director - LATAM](https://haszno.com/hu/allasok/kulso/670961) – Brazil, Costa Rica · **77**
 
 ## Codex (2)
 
@@ -743,11 +743,11 @@ Haszno Score: **65**/100
 
 ## KnowBe4, Inc. (3)
 
-Haszno Score: **89**/100
+Haszno Score: **84**/100
 
-- [Senior Data Engineer (Remote in Brazil)](https://haszno.com/hu/allasok/kulso/573017) – Brazil · remote · **88**
-- [Snr. Site Reliability Engineer (Remote in Brazil)](https://haszno.com/hu/allasok/kulso/573015) – Brazil · remote · **90**
-- [Staff Site Reliability Engineer (Remote in Brazil)](https://haszno.com/hu/allasok/kulso/572965) – Brazil · remote · **90**
+- [Senior Data Engineer (Remote in Brazil)](https://haszno.com/hu/allasok/kulso/573017) – Brazil · remote · **83**
+- [Snr. Site Reliability Engineer (Remote in Brazil)](https://haszno.com/hu/allasok/kulso/573015) – Brazil · remote · **85**
+- [Staff Site Reliability Engineer (Remote in Brazil)](https://haszno.com/hu/allasok/kulso/572965) – Brazil · remote · **85**
 
 ## LBCA - Lee, Brock, Camargo Advogados (2)
 
@@ -1123,9 +1123,9 @@ Haszno Score: **75**/100
 
 ## Truelogic (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Adobe Multi-Solution Architect (Firefly / GenStudio / Commerce) - Advertising](https://haszno.com/hu/allasok/kulso/573016) – Brazil · remote · **78**
+- [Adobe Multi-Solution Architect (Firefly / GenStudio / Commerce) - Advertising](https://haszno.com/hu/allasok/kulso/573016) – Brazil · remote · **73**
 - [Senior Full-stack Engineer (Java/Go) - Media (Brazil)](https://haszno.com/hu/allasok/kulso/476837) – Brazil · remote · **75**
 
 ## UNIAO SOCIAL CAMILIANA (1)
@@ -1218,10 +1218,11 @@ Haszno Score: **72**/100
 - [Technical Manager - Platform Services Mobile Foundations](https://haszno.com/hu/allasok/kulso/525132) – Brazil · remote · **73**
 - [Senior Salesforce Engineer \| Resellers Team](https://haszno.com/hu/allasok/kulso/500313) – Brazil · remote · **71**
 
-## Welo Global (5)
+## Welo Global (6)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/688741) – Brazil · remote · **81** · 🆕
 - [\*Scout Junior Quality Coordinator - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/670291) – Brazil · remote · **83**
 - [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/582842) – Brazil · **75**
 - [Bellatrix\: English &gt; Portuguese (BR) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491979) – Brazil · remote · **74**

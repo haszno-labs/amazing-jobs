@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-28 open jobs · 26 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+27 open jobs · 25 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -79,12 +79,6 @@ Haszno Score: **78**/100
 Haszno Score: **79**/100
 
 - [Állategészségőr - inszeminátor](https://haszno.com/hu/allasok/kulso/426220) – Hajdúböszörmény · **79**
-
-## Hevizi Szent Andras Reumakorhaz és Gyogyfurdo (1)
-
-Haszno Score: **68**/100
-
-- [Parkgondozó csoportvezető](https://haszno.com/hu/allasok/kulso/467449) – Heviz · **68**
 
 ## Istroseed Zrt. (1)
 

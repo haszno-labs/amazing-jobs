@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-140 open jobs · 88 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+141 open jobs · 89 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -197,6 +197,12 @@ Haszno Score: **69**/100
 - [Éld meg másképp a munkát az nagykőrösi dm üzletben](https://haszno.com/hu/allasok/kulso/639141) – Pest · **67**
 - [Éld meg másképp a munkát a egri dm üzletben!](https://haszno.com/hu/allasok/kulso/639137) – Heves · **70**
 - [ÜGESS BE AZ ÚJÉVBE A KINCSEM PARKBAN!](https://haszno.com/hu/allasok/kulso/639136) – Budapest · **72**
+
+## DITEP Marx Dormoy (1)
+
+Haszno Score: **69**/100
+
+- [Educateur spécialisé H/F](https://haszno.com/hu/allasok/kulso/688921) – Dömös · **69**
 
 ## Dl Kft. (1)
 

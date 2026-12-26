@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,589 open jobs · 1,075 companies · Haszno Score 77/100 · 🆕 41 new in 24 h
+4,596 open jobs · 1,077 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -658,7 +658,7 @@ Haszno Score: **74**/100
 - [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **77** · 🆕
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **77** · 🆕
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – United Kingdom · **77** · 🆕
-- [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – United Kingdom · **77** · 🆕
+- [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/670954) – United Kingdom · **77**
 - [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **77**
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **77**
 - [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – United Kingdom · **77**
@@ -1223,8 +1223,8 @@ Haszno Score: **75**/100
 
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **75** · 🆕
 - [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **75** · 🆕
-- [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **75** · 🆕
-- [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **75** · 🆕
+- [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **75**
+- [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **75**
 - [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **75**
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – United Kingdom · **75**
 - [Global Itinerary Specialist](https://haszno.com/hu/allasok/kulso/657516) – United Kingdom · **75**
@@ -1269,10 +1269,12 @@ Haszno Score: **76**/100
 - [Audi Sales Executive](https://haszno.com/hu/allasok/kulso/565327) – Leeds · **74**
 - [Jaguar Land Rover Sales Executive](https://haszno.com/hu/allasok/kulso/557183) – Aylesford · **74**
 
-## Tailscale (5)
+## Tailscale (7)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [FDE](https://haszno.com/hu/allasok/kulso/688508) – United Kingdom · remote · **80** · 🆕
+- [Senior Solutions Engineer, Enterprise](https://haszno.com/hu/allasok/kulso/688507) – United Kingdom · remote · **82** · 🆕
 - [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620928) – United Kingdom · remote · **82**
 - [Enterprise Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620922) – United Kingdom · remote · **80**
 - [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/598435) – United Kingdom · **72**
@@ -1366,9 +1368,9 @@ Haszno Score: **75**/100
 
 ## Teleport (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Field Engineer - UK](https://haszno.com/hu/allasok/kulso/679333) – United Kingdom · remote · **80** · 🆕
+- [Senior Field Engineer - UK](https://haszno.com/hu/allasok/kulso/679333) – United Kingdom · remote · **82** · 🆕
 
 ## Telespazio (6)
 
@@ -2099,16 +2101,16 @@ Haszno Score: **69**/100
 
 ## Veeam Software (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Director, Public Sector – UK&amp;I](https://haszno.com/hu/allasok/kulso/504145) – United Kingdom · remote · **76**
+- [Director, Public Sector – UK&amp;I](https://haszno.com/hu/allasok/kulso/504145) – United Kingdom · remote · **71**
 - [Senior Counsel, EMEA Employment](https://haszno.com/hu/allasok/kulso/468243) – United Kingdom · remote · **71**
 
 ## Veeva Systems (1)
 
 Haszno Score: **80**/100
 
-- [Account Partner](https://haszno.com/hu/allasok/kulso/671044) – United Kingdom · **80** · 🆕
+- [Account Partner](https://haszno.com/hu/allasok/kulso/671044) – United Kingdom · **80**
 
 ## Vendavo (1)
 

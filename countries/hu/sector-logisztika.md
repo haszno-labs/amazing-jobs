@@ -354,6 +354,12 @@ Haszno Score: **70**/100
 
 - [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dunakeszi · **70** · 🆕
 
+## DP World (1)
+
+Haszno Score: **82**/100
+
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **82**
+
 ## DPD (2)
 
 Haszno Score: **79**/100
@@ -464,12 +470,6 @@ Haszno Score: **92**/100
 
 - [Tradeshow Events Logistics Coordinator - EMEA](https://haszno.com/hu/allasok/kulso/686424) – Budapest · **85**
 - [Tradeshow Events Logistics Coordinator - EMEA](https://haszno.com/hu/allasok/kulso/648566) – Budapest, Hungary · **98**
-
-## Fox Transfers Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Dispatcher and Booking Agent](https://haszno.com/hu/allasok/kulso/467467) – Budapest · **68**
 
 ## Foxpost Kft. (1)
 

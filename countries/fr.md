@@ -1,22 +1,22 @@
 # France – Franciaország
 
-675 open jobs · 82 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+676 open jobs · 83 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/686449) – RMT Labs – Franta · remote · **72** · 🆕
+- [Lead Back-End Developer (Python / Django)](https://haszno.com/hu/allasok/kulso/687819) – Remote Labs SRL – Franta · **82** · 🆕
 - [Chef de projet évènementiel stagiaire F/H](https://haszno.com/hu/allasok/kulso/683055) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage - Assistant.e Approvisionnements (F/H)](https://haszno.com/hu/allasok/kulso/683056) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [INTERNSHIP – IMAGE ASSISTANT (F/H/X) - APRIL 2027](https://haszno.com/hu/allasok/kulso/683057) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
 - [Stage – Assistant(e) Développement PAP Broderie(F/H) Mars…](https://haszno.com/hu/allasok/kulso/683058) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – Ofelia – France · **70** · 🆕
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – Samsara – France · **77** · 🆕
-- [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – Bjak – France · remote · **76** · 🆕
+- [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – BJAK – France · remote · **78** · 🆕
 - [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – Hubency – France · **60** · 🆕
 - [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – Welo Global – France · remote · **81** · 🆕
-- [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – DSM – France · **70** · 🆕
 
 ## 360Learning (1)
 
@@ -122,11 +122,11 @@ Haszno Score: **62**/100
 - [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **67**
 - [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **57**
 
-## Bjak (1)
+## BJAK (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – France · remote · **76** · 🆕
+- [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – France · remote · **78** · 🆕
 
 ## Carrier (1)
 
@@ -160,10 +160,10 @@ Haszno Score: **82**/100
 
 ## Dataiku (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/459847) – France · remote · **71**
-- [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/422666) – France · remote · **73**
+- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/459847) – France · remote · **73**
+- [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/422666) – France · remote · **75**
 
 ## Deloitte (1)
 
@@ -183,7 +183,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – France · **70** · 🆕
+- [Account Manager Dairy Ingredients (M/F/D)](https://haszno.com/hu/allasok/kulso/670957) – France · **70**
 
 ## Dust (13)
 
@@ -300,10 +300,10 @@ Haszno Score: **60**/100
 
 ## Inato (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **78**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **76**
+- [Product Engineer](https://haszno.com/hu/allasok/kulso/500070) – France · remote · **73**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/500069) – France · remote · **71**
 
 ## Integrity360 (1)
 
@@ -912,6 +912,12 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Regional Sales Manager – France](https://haszno.com/hu/allasok/kulso/626905) – France · **75**
+
+## Remote Labs SRL (1)
+
+Haszno Score: **82**/100
+
+- [Lead Back-End Developer (Python / Django)](https://haszno.com/hu/allasok/kulso/687819) – Franta · **82** · 🆕
 
 ## RMT Labs (62)
 

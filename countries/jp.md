@@ -1,12 +1,14 @@
 # Japan – Japán
 
-33 open jobs · 21 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+35 open jobs · 22 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Welo Global – Japan · remote · **81** · 🆕
 - [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Akamai Technologies – Japan · **77** · 🆕
+- [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Aghanim – Japan · remote · **80** · 🆕
 - [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Agora – Japan · **70** · 🆕
 
 ## Acquia, Inc. (1)
@@ -14,6 +16,12 @@
 Haszno Score: **84**/100
 
 - [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **84**
+
+## Aghanim (1)
+
+Haszno Score: **80**/100
+
+- [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Japan · remote · **80** · 🆕
 
 ## Agora (1)
 
@@ -36,7 +44,7 @@ Haszno Score: **73**/100
 - [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Japan · **72**
 - [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **72**
 
-## Bjak (1)
+## BJAK (1)
 
 Haszno Score: **73**/100
 
@@ -135,10 +143,11 @@ Haszno Score: **65**/100
 
 - [Tokyo Campervans - Customer Support Specialist](https://haszno.com/hu/allasok/kulso/469038) – Japan · **65**
 
-## Welo Global (1)
+## Welo Global (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
+- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Japan · remote · **81** · 🆕
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Japan · **75**
 
 ## Whistle (1)
