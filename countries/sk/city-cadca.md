@@ -1,6 +1,6 @@
 # Čadca · Slovakia – Szlovákia
 
-15 open jobs · 13 companies · Haszno Score 73/100
+15 open jobs · 13 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,9 +32,9 @@ Haszno Score: **59**/100
 
 ## MKP Trade, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Farmaceut/ka vo verejnej lekárni](https://haszno.com/hu/allasok/kulso/596059) – Čadca · **70**
+- [Farmaceut/ka vo verejnej lekárni](https://haszno.com/hu/allasok/kulso/596059) – Čadca · **65**
 
 ## PETRAMED s.r.o. (1)
 

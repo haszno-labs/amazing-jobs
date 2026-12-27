@@ -6,16 +6,16 @@
 
 ## AGEL SK a.s. (32)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Hľadáme fyzioterapeuta (M/Ž) do nášho tímu v Kechneci – Oddelenie dlhodobo chorých](https://haszno.com/hu/allasok/kulso/651136) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **84**
 - [Elektrikár (m/ž) pre prevádzku Kechnec](https://haszno.com/hu/allasok/kulso/651133) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **82**
 - [Obsluha kotolne - údržbár (m/ž) pre prevádzku Kechnec](https://haszno.com/hu/allasok/kulso/651132) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **82**
 - [Sestra (m/ž) na Internú kliniku - ranné zmeny náborový príspevok 3000€](https://haszno.com/hu/allasok/kulso/609246) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **70**
-- [Hľadáme skúseného lekára/lekárku so špecializáciou, alebo v špecializačnej príprave na Kliniku rádiológie](https://haszno.com/hu/allasok/kulso/609191) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **75**
-- [Sanitár/ka pre Kardiocentrum AGEL a.s.](https://haszno.com/hu/allasok/kulso/595282) – Kardiocentrum AGEL Košice-Šaca, a.s., Lúčna, Šaca · **75**
-- [Biomedicínsky inžinier / Biomedicínska inžinierka](https://haszno.com/hu/allasok/kulso/595262) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **75**
-- [Staňte sa súčasťou tímu ako Sestra (m/ž) pre ortopedickú ambulanciu urgentného príjmu - náborový príspevok 3000€](https://haszno.com/hu/allasok/kulso/595250) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **75**
+- [Hľadáme skúseného lekára/lekárku so špecializáciou, alebo v špecializačnej príprave na Kliniku rádiológie](https://haszno.com/hu/allasok/kulso/609191) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **70**
+- [Sanitár/ka pre Kardiocentrum AGEL a.s.](https://haszno.com/hu/allasok/kulso/595282) – Kardiocentrum AGEL Košice-Šaca, a.s., Lúčna, Šaca · **70**
+- [Biomedicínsky inžinier / Biomedicínska inžinierka](https://haszno.com/hu/allasok/kulso/595262) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **70**
+- [Staňte sa súčasťou tímu ako Sestra (m/ž) pre ortopedickú ambulanciu urgentného príjmu - náborový príspevok 3000€](https://haszno.com/hu/allasok/kulso/595250) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **70**
 - [Hľadáme praktickú sestru - asistenta (m/ž) na Kliniku popálenín a rekonštrukčnej chirurgie, práca na plný úväzok](https://haszno.com/hu/allasok/kulso/588451) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **79**
 - [Staňte sa súčasťou tímu ako Sestra (m/ž) pre Gastrocentrum - náborový príspevok 3000€](https://haszno.com/hu/allasok/kulso/587759) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **79**
 - [Hľadáme posilu do nášho tímu na Chirurgickú kliniku na pozícii Sestra (m/ž) s náborovým bonusom 3000€ a refundáciou stabilizačného príspevku.](https://haszno.com/hu/allasok/kulso/585320) – Fakultná nemocnica AGEL Košice-Šaca, Lúčna, Šaca · **79**

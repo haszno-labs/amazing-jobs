@@ -25,9 +25,9 @@ Haszno Score: **74**/100
 
 ## BENARD GROUP, s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Staňte sa úspešným realitným maklérom\: Pracujte s nami a ovládnite trh s nehnuteľnosťami!](https://haszno.com/hu/allasok/kulso/596085) – Karpatská 50, Poprad · **66**
+- [Staňte sa úspešným realitným maklérom\: Pracujte s nami a ovládnite trh s nehnuteľnosťami!](https://haszno.com/hu/allasok/kulso/596085) – Karpatská 50, Poprad · **61**
 
 ## BENU / PHOENIX (1)
 
@@ -64,9 +64,9 @@ Haszno Score: **69**/100
 
 ## Decathlon SK s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Decathlon Poprad\: Športová poradkyňa / Športový poradca](https://haszno.com/hu/allasok/kulso/556345) – Decathlon Poprad, Dlhé Hony, Poprad · **72**
+- [Decathlon Poprad\: Športová poradkyňa / Športový poradca](https://haszno.com/hu/allasok/kulso/556345) – Decathlon Poprad, Dlhé Hony, Poprad · **67**
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
@@ -206,10 +206,10 @@ Haszno Score: **71**/100
 
 ## Lunys, s.r.o. (6)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Marketingový špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/633701) – Poprad · **82**
-- [Operátor linky/segmentový vychystávač (m/ž)](https://haszno.com/hu/allasok/kulso/594680) – Poprad · **75**
+- [Operátor linky/segmentový vychystávač (m/ž)](https://haszno.com/hu/allasok/kulso/594680) – Poprad · **70**
 - [Projektový koordinátor pre školské programy (m/ž)](https://haszno.com/hu/allasok/kulso/587954) – Poprad · **72**
 - [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/557149) – Poprad · **82**
 - [Senior obchodník pre nákladnú dopravu a zasielateľstvo (m/ž)](https://haszno.com/hu/allasok/kulso/557148) – Poprad · **80**
@@ -257,9 +257,9 @@ Haszno Score: **67**/100
 
 ## Minipivovar TATRAS, s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Samostatný kuchár/ka - od 9,00 €/hod v čistom - dlhodobo - Minipivovar TATRAS](https://haszno.com/hu/allasok/kulso/595251) – Minipivovar TATRAS Poprad, Námestie svätého Egídia, Poprad · **62**
+- [Samostatný kuchár/ka - od 9,00 €/hod v čistom - dlhodobo - Minipivovar TATRAS](https://haszno.com/hu/allasok/kulso/595251) – Minipivovar TATRAS Poprad, Námestie svätého Egídia, Poprad · **57**
 
 ## Modivo Slovakia, s. r. o. (1)
 
@@ -288,10 +288,10 @@ Haszno Score: **77**/100
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (3)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Obchodný zástupca/obchodná zástupkyňa - Poprad](https://haszno.com/hu/allasok/kulso/567008) – Poprad · **57**
-- [Obchodný zástupca/obchodná zástupkyňa - Poprad](https://haszno.com/hu/allasok/kulso/562266) – Poprad · **62**
+- [Obchodný zástupca/obchodná zástupkyňa - Poprad](https://haszno.com/hu/allasok/kulso/562266) – Poprad · **57**
 - [Obchodný zástupca/obchodná zástupkyňa - Poprad](https://haszno.com/hu/allasok/kulso/555882) – Poprad · **62**
 
 ## Penta Bank, a. s. (2)
@@ -310,9 +310,9 @@ Haszno Score: **77**/100
 
 ## PLASTOBAL SK s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Obchodníčka/obchodník v segmente gastro obalov, čistiacich a upratovacích potrieb pre Tatry a okolie](https://haszno.com/hu/allasok/kulso/575012) – Poprad · **67**
+- [Obchodníčka/obchodník v segmente gastro obalov, čistiacich a upratovacích potrieb pre Tatry a okolie](https://haszno.com/hu/allasok/kulso/575012) – Poprad · **62**
 
 ## Poprad East s.r.o. (1)
 
@@ -436,9 +436,9 @@ Haszno Score: **72**/100
 
 ## WAGON TRADING spol. s r.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Vedúci strediska predaja automobilov](https://haszno.com/hu/allasok/kulso/595259) – Poprad, Partizánska, Poprad-Priemyselný obvod - západ · **60**
+- [Vedúci strediska predaja automobilov](https://haszno.com/hu/allasok/kulso/595259) – Poprad, Partizánska, Poprad-Priemyselný obvod - západ · **55**
 
 ## Záložňa Breva (1)
 

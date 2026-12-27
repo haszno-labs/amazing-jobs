@@ -37,9 +37,9 @@ Haszno Score: **69**/100
 
 ## Coca-Cola HBC Česko a Slovensko, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Business Developer OOH - Šamorín, Dunajská Streda](https://haszno.com/hu/allasok/kulso/595046) – Šamorín · **68**
+- [Business Developer OOH - Šamorín, Dunajská Streda](https://haszno.com/hu/allasok/kulso/595046) – Šamorín · **63**
 
 ## Domäsko s.r.o. (1)
 
@@ -97,9 +97,9 @@ Haszno Score: **74**/100
 
 ## SPIRIT s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Šamorín - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/595159) – Šamorín · **75**
+- [Šamorín - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/595159) – Šamorín · **70**
 - [Šamorín - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/591907) – Šamorín · **79**
 
 ## TERNO real estate s.r.o. (2)

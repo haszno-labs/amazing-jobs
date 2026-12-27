@@ -158,9 +158,9 @@ Haszno Score: **66**/100
 
 ## Maladinovo s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Recepčná/Recepčný v apartmánovom rezorte Maladinovo](https://haszno.com/hu/allasok/kulso/590403) – Liptovský Mikuláš · **77**
+- [Recepčná/Recepčný v apartmánovom rezorte Maladinovo](https://haszno.com/hu/allasok/kulso/590403) – Liptovský Mikuláš · **72**
 - [Kuchár/ka - vedúci/a zmeny v reštaurácii Bernard Pub](https://haszno.com/hu/allasok/kulso/582197) – Pri Zátoke 66/6, Liptovský Mikuláš · **75**
 - [Hlavný čašník/čašníčka - Vedúci/a zmeny v apartmánovom rezorte Maladinovo](https://haszno.com/hu/allasok/kulso/576640) – Pri Zátoke, Liptovský Mikuláš · **77**
 
@@ -246,7 +246,7 @@ Haszno Score: **77**/100
 Haszno Score: **79**/100
 
 - [Hľadáme posilu do kuchyne – umývanie riadu a pomocné práce](https://haszno.com/hu/allasok/kulso/584435) – Demänová Rezort, Demänovská cesta, Demänová, Liptovský Mikuláš · **84**
-- [Rezervačný agent/ka v Demänová Rezort](https://haszno.com/hu/allasok/kulso/581954) – Demänovská cesta 584, Liptovský Mikuláš · **73**
+- [Rezervačný agent/ka v Demänová Rezort](https://haszno.com/hu/allasok/kulso/581954) – Demänovská cesta 584, Liptovský Mikuláš · **68**
 - [Vlekár/vlekárka - obsluha vleku](https://haszno.com/hu/allasok/kulso/579362) – Demänovská cesta 584, Liptovský Mikuláš · **75**
 - [Brigáda v srdci Liptova - Demänová Rezort](https://haszno.com/hu/allasok/kulso/578881) – Demänová Rezort, Demänovská cesta, Liptovský Mikuláš · **84**
 - [Staň sa súčasťou nášho tímu ako Recepčný/Recepčná v Demänová Rezort](https://haszno.com/hu/allasok/kulso/578340) – Demänová Rezort, Demänovská cesta, Liptovský Mikuláš · **84**

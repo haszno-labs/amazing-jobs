@@ -4,9 +4,9 @@
 
 ## A&amp;A Telepartners s. r. o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Telefonista z domu – žiadny predaj, len plánovanie stretnutí pre špecialistov](https://haszno.com/hu/allasok/kulso/609188) – Slovakia · remote · **65**
+- [Telefonista z domu – žiadny predaj, len plánovanie stretnutí pre špecialistov](https://haszno.com/hu/allasok/kulso/609188) – Slovakia · remote · **60**
 - [Zarábaj z pohodlia domova ako telefonista/ka\: Flexibilná spolupráca na živnosť (ideálne od 4 hodín denne, vhodné popri inej práci)](https://haszno.com/hu/allasok/kulso/574929) – Slovakia · remote · **72**
 
 ## AB Majstri s.r.o. (1)
@@ -105,11 +105,11 @@ Haszno Score: **62**/100
 
 ## ALTVEX SPÓŁKA (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Telefonický operátor \| prichádzajúce hovory / predaj \| home office](https://haszno.com/hu/allasok/kulso/610862) – Slovakia · remote · **74**
 - [Telefonický operátor / Odchádzajúca linka / 100 % Home office](https://haszno.com/hu/allasok/kulso/585121) – Slovakia · remote · **71**
-- [Telefonický operátor - zákaznícky servis a predaj \| Home Office](https://haszno.com/hu/allasok/kulso/582448) – Slovakia · remote · **65**
+- [Telefonický operátor - zákaznícky servis a predaj \| Home Office](https://haszno.com/hu/allasok/kulso/582448) – Slovakia · remote · **60**
 
 ## Animateam Slovensko s. r. o. (1)
 
@@ -239,9 +239,9 @@ Haszno Score: **57**/100
 
 ## Caterpillar Slovakia, s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Senior Salesforce Consultant / Business Analyst](https://haszno.com/hu/allasok/kulso/595039) – Remote work · **67**
+- [Senior Salesforce Consultant / Business Analyst](https://haszno.com/hu/allasok/kulso/595039) – Remote work · **62**
 
 ## Centrum pre deti a rodiny Sereď (1)
 
@@ -316,9 +316,9 @@ Haszno Score: **61**/100
 
 ## Crystal Call, a.s. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Pracujte z domu v zákazníckom servise s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/609213) – Slovakia · remote · **71**
+- [Pracujte z domu v zákazníckom servise s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/609213) – Slovakia · remote · **66**
 - [Pracujte z domu v Back Office s nemeckým jazykom (bez telefonovania)](https://haszno.com/hu/allasok/kulso/592096) – Slovakia · remote · **73**
 
 ## Danfoss (2)
@@ -407,10 +407,10 @@ Haszno Score: **67**/100
 
 ## DXC Technology (4)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [SAP SOX Compliance Specialist](https://haszno.com/hu/allasok/kulso/596073) – Remote work · **71**
-- [Senior SAP Cyber Security Consultant](https://haszno.com/hu/allasok/kulso/596072) – Remote work · **69**
+- [SAP SOX Compliance Specialist](https://haszno.com/hu/allasok/kulso/596073) – Remote work · **66**
+- [Senior SAP Cyber Security Consultant](https://haszno.com/hu/allasok/kulso/596072) – Remote work · **64**
 - [Senior SAP (BW/BI) Analytics Consultant with German](https://haszno.com/hu/allasok/kulso/594242) – Remote work · **69**
 - [Senior SAP GRC Consultant](https://haszno.com/hu/allasok/kulso/587905) – Remote work · **75**
 
@@ -871,9 +871,9 @@ Haszno Score: **66**/100
 
 ## ManpowerGroup Slovensko s.r.o. (5)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Majster/Majsterka stavebnej výroby](https://haszno.com/hu/allasok/kulso/595242) – Slovakia · **67**
+- [Majster/Majsterka stavebnej výroby](https://haszno.com/hu/allasok/kulso/595242) – Slovakia · **62**
 - [Commissioning Programmer](https://haszno.com/hu/allasok/kulso/588496) – Slovakia · **67**
 - [Obchodný zástupca/zástupkyňa – tlač, reklama, balenie \| auto aj na súkromné účely](https://haszno.com/hu/allasok/kulso/588178) – Slovakia · **73**
 - [Vedúci/vedúca stavebnej výroby I Slovensko](https://haszno.com/hu/allasok/kulso/584234) – Slovakia · **74**
@@ -889,9 +889,9 @@ Haszno Score: **69**/100
 
 ## MAPEI SK, s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Produktový manažér/manažérka – produkty pre hydroizoláciu](https://haszno.com/hu/allasok/kulso/595173) – Slovakia · **63**
+- [Produktový manažér/manažérka – produkty pre hydroizoláciu](https://haszno.com/hu/allasok/kulso/595173) – Slovakia · **58**
 
 ## MATERNA Information &amp; Communications s.r.o. (3)
 
@@ -1200,9 +1200,9 @@ Haszno Score: **76**/100
 
 ## Raiffeisen Informatik SK s.r.o. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [IT Support / 2nd Level](https://haszno.com/hu/allasok/kulso/596018) – Remote work · **66**
+- [IT Support / 2nd Level](https://haszno.com/hu/allasok/kulso/596018) – Remote work · **61**
 - [Penetration Tester - Junior (m/f/d)](https://haszno.com/hu/allasok/kulso/587133) – Remote work · **67**
 - [Workplace Mobile Intune Engineer](https://haszno.com/hu/allasok/kulso/548430) – Remote work · **73**
 
@@ -1296,9 +1296,9 @@ Haszno Score: **61**/100
 
 ## Siemens Healthcare s. r. o. (5)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Microsoft365 Cybersecurity Expert (f/m/d) - Hybrid - Bratislava/Košice](https://haszno.com/hu/allasok/kulso/594954) – Remote work · **57**
+- [Microsoft365 Cybersecurity Expert (f/m/d) - Hybrid - Bratislava/Košice](https://haszno.com/hu/allasok/kulso/594954) – Remote work · **52**
 - [DevOps Cloud Engineer for Smart Remote Services (m/f/d) - Hybrid - Bratislava/Žilina/Košice](https://haszno.com/hu/allasok/kulso/588184) – Remote work · **61**
 - [Medior ServiceNow Developer (m/f/d) - Hybrid - Bratislava/Žilina/Košice/Budapešť](https://haszno.com/hu/allasok/kulso/567272) – Remote work · **64**
 - [Requirements Engineer / Business Analyst – Legal Tech (m/f/d), \| 12-month fixed-term position - Hybrid - Bratislava/Žilina/Košice](https://haszno.com/hu/allasok/kulso/548598) – Remote work · **66**
@@ -1327,9 +1327,9 @@ Haszno Score: **64**/100
 
 ## SLKJ, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Part-Time Administration &amp; Customer Support Assistant – Púchov Area](https://haszno.com/hu/allasok/kulso/595276) – Remote work · **70**
+- [Part-Time Administration &amp; Customer Support Assistant – Púchov Area](https://haszno.com/hu/allasok/kulso/595276) – Remote work · **65**
 
 ## Slovak Chamber of Architects (1)
 
@@ -1375,9 +1375,9 @@ Haszno Score: **76**/100
 
 ## STAPEN SK, s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Majster - líniové stavby a stavby v tepelnej energetike](https://haszno.com/hu/allasok/kulso/595223) – Slovakia · **57**
+- [Majster - líniové stavby a stavby v tepelnej energetike](https://haszno.com/hu/allasok/kulso/595223) – Slovakia · **52**
 
 ## Storge SK s. r. o. (1)
 
@@ -1529,14 +1529,14 @@ Haszno Score: **62**/100
 - [Business Analyst Associate / Consultant Associate](https://haszno.com/hu/allasok/kulso/582419) – Remote work · **61**
 - [Business Analyst Professional/Consultant Professional](https://haszno.com/hu/allasok/kulso/582001) – Remote work · **61**
 - [Anaplan Model Builder - Finance](https://haszno.com/hu/allasok/kulso/574866) – Slovakia · remote · **64**
-- [Senior Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/562261) – Remote work · **64**
+- [Senior Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/562261) – Remote work · **59**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2](https://haszno.com/hu/allasok/kulso/521009) – Slovakia · **63**
 
 ## Unlimit Recruitment, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [IT Process Architect ITIL - Remote, možnosť TPP/kontrakt](https://haszno.com/hu/allasok/kulso/595329) – Slovakia · remote · **75**
+- [IT Process Architect ITIL - Remote, možnosť TPP/kontrakt](https://haszno.com/hu/allasok/kulso/595329) – Slovakia · remote · **70**
 
 ## VEPRO AG (1)
 
@@ -1603,9 +1603,9 @@ Haszno Score: **71**/100
 
 ## Wilsondo s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Reklamációkezelő munkatárs (HU nyelv)](https://haszno.com/hu/allasok/kulso/566253) – Távmunka · **74**
+- [Reklamációkezelő munkatárs (HU nyelv)](https://haszno.com/hu/allasok/kulso/566253) – Távmunka · **69**
 
 ## WINFER spol. s r.o. (1)
 

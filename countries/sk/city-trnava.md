@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-272 open jobs · 148 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+272 open jobs · 148 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -206,9 +206,9 @@ Haszno Score: **72**/100
 
 ## DATALOGIC SLOVAKIA, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [HR generalist](https://haszno.com/hu/allasok/kulso/579288) – Trnava · **75**
+- [HR generalist](https://haszno.com/hu/allasok/kulso/579288) – Trnava · **70**
 
 ## Dávid Masaryk (1)
 
@@ -297,9 +297,9 @@ Haszno Score: **77**/100
 
 ## ENVI-RECYCLING PLAST, s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Hľadáme šikovného vodiča skupiny C+E\: Staňte sa súčasťou nášho tímu a získajte skvelé výhody!](https://haszno.com/hu/allasok/kulso/595210) – ŠM Veľký Dvor 9668/16, Trnava · **60**
+- [Hľadáme šikovného vodiča skupiny C+E\: Staňte sa súčasťou nášho tímu a získajte skvelé výhody!](https://haszno.com/hu/allasok/kulso/595210) – ŠM Veľký Dvor 9668/16, Trnava · **55**
 
 ## EOF, s.r.o. (1)
 
@@ -366,9 +366,9 @@ Haszno Score: **74**/100
 
 ## GABRIEL TOUR s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Sales &amp; Concierge špecialista v CK](https://haszno.com/hu/allasok/kulso/591652) – Trnava · **60**
+- [Sales &amp; Concierge špecialista v CK](https://haszno.com/hu/allasok/kulso/591652) – Trnava · **55**
 
 ## GEA s.r.o. (1)
 
@@ -405,7 +405,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **79**/100
 
-- [Vedúci údržby (m/ž)](https://haszno.com/hu/allasok/kulso/609206) – Trnava · **75**
+- [Vedúci údržby (m/ž)](https://haszno.com/hu/allasok/kulso/609206) – Trnava · **70**
 - [Zvárač (m/ž)](https://haszno.com/hu/allasok/kulso/588378) – Ulica Coburgova, Trnava · **79**
 - [Špecialista CNC obrábania (Fanuc) (m/ž)](https://haszno.com/hu/allasok/kulso/581980) – HKS Forge, s.r.o., Coburgova, Trnava · **79**
 - [CNC nastavovač/ zriaďovač špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/578934) – Ulica Coburgova, Trnava · **79**
@@ -434,10 +434,10 @@ Haszno Score: **80**/100
 
 ## INDEX NOSLUŠ s.r.o. (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Hľadáme skladníkov do modernej 3 zmennej výroby pri Trnave, mzda až 1580€.](https://haszno.com/hu/allasok/kulso/733890) – Trnava · **78** · 🆕
-- [Prijímame logistov do modernej výroby pri Trnave. Skvelá mzda až 1520€.](https://haszno.com/hu/allasok/kulso/576688) – Trnava · **73**
+- [Prijímame logistov do modernej výroby pri Trnave. Skvelá mzda až 1520€.](https://haszno.com/hu/allasok/kulso/576688) – Trnava · **68**
 - [Zoraďovač a programátor CNC strojov (m/ž) - ubytovanie pri firme a mzda až 2 500 € mesačne](https://haszno.com/hu/allasok/kulso/549343) – Trnava · **71**
 - [Technik údržby (m/ž) s nástupom ihneď](https://haszno.com/hu/allasok/kulso/549340) – Trnava · **71**
 - [Forklift (VZV) Operator in Trnava – Earn Up to €1,625/Month + Signing Bonus!](https://haszno.com/hu/allasok/kulso/548258) – Trnava · **67**
@@ -550,10 +550,10 @@ Haszno Score: **79**/100
 
 ## Manuvia, a. s. (4)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Projektový koordinátor/-ka - Trnava s UA a AJ jazykom](https://haszno.com/hu/allasok/kulso/609193) – Trnava · **65**
-- [Projektový koordinátor/-ka - Trnava s UA a AJ jazykom](https://haszno.com/hu/allasok/kulso/549576) – Trnava · **65**
+- [Projektový koordinátor/-ka - Trnava s UA a AJ jazykom](https://haszno.com/hu/allasok/kulso/609193) – Trnava · **60**
+- [Projektový koordinátor/-ka - Trnava s UA a AJ jazykom](https://haszno.com/hu/allasok/kulso/549576) – Trnava · **60**
 - [Učiteľ Biológie s aktívnou angličtinou pre súkromné gymnázium m/ž](https://haszno.com/hu/allasok/kulso/545614) – Trnava · **71**
 - [Vedúci/a školského podporného tímu – špeciálny pedagóg / psychológ m/ž](https://haszno.com/hu/allasok/kulso/545058) – Trnava · **71**
 
@@ -604,9 +604,9 @@ Haszno Score: **70**/100
 
 ## Neovízia s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Lekár - Oftalmológ / Staňte sa súčasťou nášho tímu očných špecialistov v Trnave](https://haszno.com/hu/allasok/kulso/596088) – Trnava · **65**
+- [Lekár - Oftalmológ / Staňte sa súčasťou nášho tímu očných špecialistov v Trnave](https://haszno.com/hu/allasok/kulso/596088) – Trnava · **60**
 
 ## NEW YORKER Slovakia, s.r.o. (2)
 
@@ -630,10 +630,10 @@ Haszno Score: **82**/100
 
 ## Notársky úrad JUDr. Iveta Vašková (2)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Právnik na notárskom úrade](https://haszno.com/hu/allasok/kulso/595339) – Trojičné námestie 8A, Trnava · **65**
-- [Administratívny pracovník na notárskom úrade](https://haszno.com/hu/allasok/kulso/595336) – Trojičné námestie 8A, Trnava · **65**
+- [Právnik na notárskom úrade](https://haszno.com/hu/allasok/kulso/595339) – Trojičné námestie 8A, Trnava · **60**
+- [Administratívny pracovník na notárskom úrade](https://haszno.com/hu/allasok/kulso/595336) – Trojičné námestie 8A, Trnava · **60**
 
 ## O2 Slovakia, s.r.o. (1)
 
@@ -743,9 +743,9 @@ Haszno Score: **82**/100
 
 ## Róbert Gašparík s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Upratovač/ka výrobných priestorov](https://haszno.com/hu/allasok/kulso/609216) – Mikovíniho, Trnava · **73**
+- [Upratovač/ka výrobných priestorov](https://haszno.com/hu/allasok/kulso/609216) – Mikovíniho, Trnava · **68**
 - [Technicko - hospodársky pracovník](https://haszno.com/hu/allasok/kulso/591858) – Mikovíniho, Trnava · **77**
 - [Údržbár/ka](https://haszno.com/hu/allasok/kulso/585757) – Trnava · **77**
 
@@ -805,9 +805,9 @@ Haszno Score: **79**/100
 
 ## Stellantis (Trnavská automobilka) (11)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Práca len 3 dni v týždni! Hľadáme novú posilu na víkendovú zmenu (piatok, sobota, nedeľa) na pozíciu supervízor výroby (m/ž)](https://haszno.com/hu/allasok/kulso/609192) – Trnava · **67**
+- [Práca len 3 dni v týždni! Hľadáme novú posilu na víkendovú zmenu (piatok, sobota, nedeľa) na pozíciu supervízor výroby (m/ž)](https://haszno.com/hu/allasok/kulso/609192) – Trnava · **62**
 - [Pracuj len 4 dni a ďalšie 4 dni máš voľno. Hľadáme novú posilu na pozíciu expert údržby senior pre lisovňu (m/ž)](https://haszno.com/hu/allasok/kulso/609157) – Automobilová 1, Trnava · **76**
 - [Pracuj len 4 dni a ďalšie 4 dni máš voľno. Hľadáme novú posilu na pozíciu\: elektroúdržbár - montáž/zvarovňa (m/ž)](https://haszno.com/hu/allasok/kulso/609134) – Trnava · **76**
 - [Pracuj len 4 dni a ďalšie 4 dni máš voľno. Hľadáme novú posilu na pozíciu mechanik pre lisovňu/zvarovňu (m/ž)](https://haszno.com/hu/allasok/kulso/609112) – Automobilová 1, Trnava · **76**
@@ -896,9 +896,9 @@ Haszno Score: **71**/100
 
 ## Trnavská viecha (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Hlavný čašník/čašníčka,Barista/baristka](https://haszno.com/hu/allasok/kulso/609212) – Trojičné námestie, Trnava · **60**
+- [Hlavný čašník/čašníčka,Barista/baristka](https://haszno.com/hu/allasok/kulso/609212) – Trojičné námestie, Trnava · **55**
 
 ## Trnavský samosprávny kraj (2)
 
@@ -915,9 +915,9 @@ Haszno Score: **68**/100
 
 ## ÚJV Řež, a. s. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Špecialista pre projektovanie a návrh technologických systémov – záložného elektrického na](https://haszno.com/hu/allasok/kulso/549351) – Hviezdoslavova 225/4, Trnava · **63**
+- [Špecialista pre projektovanie a návrh technologických systémov – záložného elektrického na](https://haszno.com/hu/allasok/kulso/549351) – Hviezdoslavova 225/4, Trnava · **58**
 
 ## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
 
@@ -999,10 +999,10 @@ Haszno Score: **71**/100
 
 ## ZF (2)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [Technológ (m/f/d)](https://haszno.com/hu/allasok/kulso/594248) – Trnava · **67**
-- [Manipulant pre VO lisovňa (2-zmenná prevádzka) s nástupným bonusom 500 €](https://haszno.com/hu/allasok/kulso/585705) – Strojárenská 2, Trnava · **65**
+- [Manipulant pre VO lisovňa (2-zmenná prevádzka) s nástupným bonusom 500 €](https://haszno.com/hu/allasok/kulso/585705) – Strojárenská 2, Trnava · **60**
 
 ## ŽOS Trnava, a.s. (11)
 

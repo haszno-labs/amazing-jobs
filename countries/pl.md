@@ -343,9 +343,9 @@ Haszno Score: **72**/100
 
 ## Intuition Machines (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Engineering Manager, Detection](https://haszno.com/hu/allasok/kulso/569311) – Poland · **65**
+- [Engineering Manager, Detection](https://haszno.com/hu/allasok/kulso/569311) – Poland · **63**
 
 ## Jamf (1)
 

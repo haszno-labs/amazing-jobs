@@ -124,9 +124,9 @@ Haszno Score: **76**/100
 
 ## ProSmart s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Vodič / Vodička taxi Topoľčany (plný úväzok, alebo záskoky) Fix + Bonusy + Percentá od tržby](https://haszno.com/hu/allasok/kulso/595160) – Topoľčany · **68**
+- [Vodič / Vodička taxi Topoľčany (plný úväzok, alebo záskoky) Fix + Bonusy + Percentá od tržby](https://haszno.com/hu/allasok/kulso/595160) – Topoľčany · **63**
 
 ## Slovenský Červený kríž, územný spolok Topoľčany (1)
 

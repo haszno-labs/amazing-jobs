@@ -64,9 +64,9 @@ Haszno Score: **77**/100
 
 ## Banab s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Vodič / Vodička nákladného vozidla – skupina C](https://haszno.com/hu/allasok/kulso/595297) – Maďarsko · **68**
+- [Vodič / Vodička nákladného vozidla – skupina C](https://haszno.com/hu/allasok/kulso/595297) – Maďarsko · **63**
 
 ## Birjáni Önkormányzat (1)
 
@@ -395,9 +395,9 @@ Haszno Score: **82**/100
 
 ## MATERASSO Slovakia s.r.o (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Obchodný zástupca pre Maďarsko](https://haszno.com/hu/allasok/kulso/595231) – Maďarsko · **73**
+- [Obchodný zástupca pre Maďarsko](https://haszno.com/hu/allasok/kulso/595231) – Maďarsko · **68**
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (4)
 
@@ -535,9 +535,9 @@ Haszno Score: **75**/100
 
 ## Rail clinic s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Veľký Meder a okolie\: opravár nákladných vagónov (so zaškolením)](https://haszno.com/hu/allasok/kulso/596084) – Trnavský kraj, Maďarsko · **70**
+- [Veľký Meder a okolie\: opravár nákladných vagónov (so zaškolením)](https://haszno.com/hu/allasok/kulso/596084) – Trnavský kraj, Maďarsko · **65**
 
 ## Randstad Hungary (2)
 

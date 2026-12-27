@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,057 open jobs · 2,642 companies · Haszno Score 73/100 · 🆕 206 new in 24 h
+12,057 open jobs · 2,642 companies · Haszno Score 73/100 · 🆕 202 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -720,11 +720,11 @@ Haszno Score: **72**/100
 
 ## Städfamiljen Aktiebolag (3)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Säljare till företag, provision, Stockholm](https://haszno.com/hu/allasok/kulso/574476) – Stockholm · **70**
-- [Kundansvarig för företag och sociala medier, deltid](https://haszno.com/hu/allasok/kulso/559348) – Sweden · **59**
-- [Städare i Stockholm och Nyköping, deltid](https://haszno.com/hu/allasok/kulso/559347) – Sweden · **55**
+- [Kundansvarig för företag och sociala medier, deltid](https://haszno.com/hu/allasok/kulso/559348) – Sweden · **57**
+- [Städare i Stockholm och Nyköping, deltid](https://haszno.com/hu/allasok/kulso/559347) – Sweden · **53**
 
 ## Stadium Aktiebolag (5)
 

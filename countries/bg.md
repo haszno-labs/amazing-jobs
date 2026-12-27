@@ -1742,10 +1742,10 @@ Haszno Score: **59**/100
 
 ## Зелени Дел Петров исие СД (2)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
 - [Шофьор](https://haszno.com/hu/allasok/kulso/555766) – Дупница · **60**
-- [Шофьор](https://haszno.com/hu/allasok/kulso/552640) – Враца · **60**
+- [Шофьор](https://haszno.com/hu/allasok/kulso/552640) – Враца · **55**
 
 ## Зенит глобал груп ЕООД (1)
 

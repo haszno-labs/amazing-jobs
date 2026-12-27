@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cn.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T20:11:47.230Z</updated>
+  <updated>2026-12-27T22:11:58.568Z</updated>
   <entry>
     <title>People Operations Coordinator – BJAK</title>
     <id>https://haszno.com/hu/allasok/kulso/742040</id>
@@ -117,6 +117,14 @@
     <published>2026-12-26T01:41:00.709Z</published>
     <updated>2026-12-26T10:11:31.145Z</updated>
     <summary>Qingdao, Shandong, China · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Artificial Intelligence Engineer – Valeo</title>
+    <id>https://haszno.com/hu/allasok/kulso/744243</id>
+    <link href="https://haszno.com/hu/allasok/kulso/744243"/>
+    <published>2026-12-26T00:00:00.000Z</published>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>Wuhan, Hubei, China · Haszno Score 74/100</summary>
   </entry>
   <entry>
     <title>GenAI Software Engineer – Qualcomm</title>
@@ -397,13 +405,5 @@
     <published>2026-12-23T10:14:08.000Z</published>
     <updated>2026-12-27T13:55:32.561Z</updated>
     <summary>China · Haszno Score 65/100</summary>
-  </entry>
-  <entry>
-    <title>Advanced Application Expert – Danaher</title>
-    <id>https://haszno.com/hu/allasok/kulso/638086</id>
-    <link href="https://haszno.com/hu/allasok/kulso/638086"/>
-    <published>2026-12-23T09:55:07.000Z</published>
-    <updated>2026-12-27T13:55:32.561Z</updated>
-    <summary>China · Haszno Score 75/100</summary>
   </entry>
 </feed>

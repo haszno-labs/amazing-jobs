@@ -28,7 +28,7 @@ Haszno Score: **74**/100
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/697283) – Armenia · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582812) – Armenia · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573536) – Armenia · **72**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569305) – Armenia · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569305) – Armenia · **70**
 
 ## Munich Ventures (1)
 

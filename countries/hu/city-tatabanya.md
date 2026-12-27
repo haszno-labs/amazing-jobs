@@ -94,9 +94,9 @@ Haszno Score: **83**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [KKV ÜGYFÉLREFERENS - TATABÁNYA](https://haszno.com/hu/allasok/kulso/645366) – Tatabánya · **88**
+- [KKV ÜGYFÉLREFERENS - TATABÁNYA](https://haszno.com/hu/allasok/kulso/645366) – Tatabánya · **83**
 
 ## Raiffeisen Bank Zrt. (1)
 

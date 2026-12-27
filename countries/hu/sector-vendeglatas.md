@@ -510,9 +510,9 @@ Haszno Score: **76**/100
 
 ## Randstad Hungary (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Budapest · **78**
+- [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Budapest · **73**
 
 ## Remedios Magyarország Kft. (1)
 

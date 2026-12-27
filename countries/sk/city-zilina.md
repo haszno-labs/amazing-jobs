@@ -87,10 +87,10 @@ Haszno Score: **71**/100
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
 - [Vedúci zmeny (m/ž) - Férová odmena až 1550 EUR mesačne](https://haszno.com/hu/allasok/kulso/608894) – Žilina · **72**
-- [Zástupca manažéra predajne (m/ž) - Férová odmena od 1800 EUR mesačne](https://haszno.com/hu/allasok/kulso/595044) – Žilina · **65**
+- [Zástupca manažéra predajne (m/ž) - Férová odmena od 1800 EUR mesačne](https://haszno.com/hu/allasok/kulso/595044) – Žilina · **60**
 
 ## BILLA s.r.o. (6)
 
@@ -138,13 +138,13 @@ Haszno Score: **67**/100
 
 ## Člen koncernu AGROFERT (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Údržbár - elektrikár/údržbárka-elektrikárka, peza a.s., člen skupiny penam slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633374) – Žilina · **74**
 - [Pekár - peciar/pekárka-peciarka- PEZA a.s., člen skupiny PENAM Slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633373) – Žilina · **74**
 - [Pekár - miesič /pekárka-miesička- PEZA a.s., člen skupiny PENAM Slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633372) – Žilina · **76**
 - [Pekár-zoraďovač /pekárka-zoraďovačka- PEZA a.s., člen skupiny PENAM Slovakia, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/633370) – Žilina · **76**
-- [Pracovník/pracovníčka pekárenskej výroby - PEZA a.s., člen skupiny PENAM SLOVAKIA, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/579338) – Žilina · **71**
+- [Pracovník/pracovníčka pekárenskej výroby - PEZA a.s., člen skupiny PENAM SLOVAKIA, a.s. - jednotka na pekárenskom trhu](https://haszno.com/hu/allasok/kulso/579338) – Žilina · **66**
 
 ## codium, s.r.o. (2)
 
@@ -405,9 +405,9 @@ Haszno Score: **78**/100
 
 ## LCH &amp; LO s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Kuchár/ka](https://haszno.com/hu/allasok/kulso/595200) – Antona Bernoláka, Žilina · **68**
+- [Kuchár/ka](https://haszno.com/hu/allasok/kulso/595200) – Antona Bernoláka, Žilina · **63**
 
 ## LEXANTE s.r.o. (1)
 
@@ -545,9 +545,9 @@ Haszno Score: **67**/100
 
 ## Motorr Žilina, s. r. o. (3)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
-- [Predajca/Predajkyňa vozidiel](https://haszno.com/hu/allasok/kulso/587894) – Rosinská cesta, Žilina · **63**
+- [Predajca/Predajkyňa vozidiel](https://haszno.com/hu/allasok/kulso/587894) – Rosinská cesta, Žilina · **58**
 - [Marketingový špecialista/Marketingová špecialistka – koordinácia tímu](https://haszno.com/hu/allasok/kulso/587850) – Motorr Žilina Mercedes-Benz, Rosinská cesta, Žilina · **63**
 - [Pradajca/Predajkyňa náhradných dielov – skladová operatíva](https://haszno.com/hu/allasok/kulso/585819) – Motorr Žilina, s. r. o., Rosinská cesta, Žilina · **67**
 
@@ -584,10 +584,10 @@ Haszno Score: **62**/100
 
 ## NonStop Consulting Ltd (4)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [IT architekt pre inovácie v oblasti SAP a cloudu](https://haszno.com/hu/allasok/kulso/595155) – Žilina · **73**
-- [Senior SAP ABAP Developer](https://haszno.com/hu/allasok/kulso/595015) – Žilina · **73**
+- [IT architekt pre inovácie v oblasti SAP a cloudu](https://haszno.com/hu/allasok/kulso/595155) – Žilina · **68**
+- [Senior SAP ABAP Developer](https://haszno.com/hu/allasok/kulso/595015) – Žilina · **68**
 - [Senior DevSecOps Engineer – Cloud Security](https://haszno.com/hu/allasok/kulso/592220) – Žilina · **73**
 - [DevOps Architect](https://haszno.com/hu/allasok/kulso/592216) – Žilina · **75**
 
@@ -621,10 +621,10 @@ Haszno Score: **79**/100
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (3)
 
-Haszno Score: **59**/100
+Haszno Score: **58**/100
 
 - [Špecialista/špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Žilina](https://haszno.com/hu/allasok/kulso/582277) – Žilina · **54**
-- [Obchodný zástupca/obchodná zástupkyňa - Žilina](https://haszno.com/hu/allasok/kulso/564292) – Žilina · **62**
+- [Obchodný zástupca/obchodná zástupkyňa - Žilina](https://haszno.com/hu/allasok/kulso/564292) – Žilina · **57**
 - [Obchodný zástupca/obchodná zástupkyňa - Žilina](https://haszno.com/hu/allasok/kulso/554495) – Žilina · **62**
 
 ## Penta Bank, a. s. (1)
@@ -642,9 +642,9 @@ Haszno Score: **76**/100
 
 ## PETRO SK s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Elektromechanik](https://haszno.com/hu/allasok/kulso/574786) – Žilina · **62**
+- [Elektromechanik](https://haszno.com/hu/allasok/kulso/574786) – Žilina · **57**
 
 ## Pomoc Motoristom, s.r.o. (1)
 
@@ -858,10 +858,10 @@ Haszno Score: **77**/100
 
 ## STAPEN SK, s. r. o. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Rozpočtár / Prípravár – stavby v tepelnej energetike](https://haszno.com/hu/allasok/kulso/595209) – Žilina · **65**
-- [Rozpočtár / Prípravár – stavby v tepelnej energetike](https://haszno.com/hu/allasok/kulso/549551) – Žilina · **65**
+- [Rozpočtár / Prípravár – stavby v tepelnej energetike](https://haszno.com/hu/allasok/kulso/595209) – Žilina · **60**
+- [Rozpočtár / Prípravár – stavby v tepelnej energetike](https://haszno.com/hu/allasok/kulso/549551) – Žilina · **60**
 
 ## Starbucks (1)
 
@@ -964,16 +964,16 @@ Haszno Score: **77**/100
 
 ## VALLOS s.r.o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [špecialista nákupu a sourcingu](https://haszno.com/hu/allasok/kulso/595283) – Štrková 23, Žilina · **71**
+- [špecialista nákupu a sourcingu](https://haszno.com/hu/allasok/kulso/595283) – Štrková 23, Žilina · **66**
 - [Prípravár (ka) materiálu pre výrobu](https://haszno.com/hu/allasok/kulso/593889) – Žilina · **71**
 
 ## VEDOS, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Skladník/čka v sklade](https://haszno.com/hu/allasok/kulso/595300) – Žilina · **73**
+- [Skladník/čka v sklade](https://haszno.com/hu/allasok/kulso/595300) – Žilina · **68**
 
 ## VEREX ŽILINA, a.s. (1)
 

@@ -1,15 +1,13 @@
 # Vietnam – Vietnám
 
-14 open jobs · 11 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+14 open jobs · 11 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Business Unit Head, Vietnam](https://haszno.com/hu/allasok/kulso/737374) – BJAK – Vietnam · remote · **76** · 🆕
 - [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/737437) – BJAK – Vietnam · remote · **76** · 🆕
-- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737445) – BJAK – Vietnam · remote · **78** · 🆕
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/737448) – BJAK – Vietnam · remote · **78** · 🆕
 
 ## Aghanim (1)
 
@@ -27,8 +25,8 @@ Haszno Score: **82**/100
 
 Haszno Score: **77**/100
 
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/737448) – Vietnam · remote · **78** · 🆕
-- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737445) – Vietnam · remote · **78** · 🆕
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/737448) – Vietnam · remote · **78**
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737445) – Vietnam · remote · **78**
 - [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/737437) – Vietnam · remote · **76** · 🆕
 - [Business Unit Head, Vietnam](https://haszno.com/hu/allasok/kulso/737374) – Vietnam · remote · **76** · 🆕
 
@@ -52,9 +50,9 @@ Haszno Score: **70**/100
 
 ## ITR VN (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [AI Agentic Engineer](https://haszno.com/hu/allasok/kulso/610169) – Ho Chi Minh City, Vietnam · **75**
+- [AI Agentic Engineer](https://haszno.com/hu/allasok/kulso/610169) – Ho Chi Minh City, Vietnam · **70**
 
 ## Rebootmonkey (1)
 

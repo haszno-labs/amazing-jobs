@@ -189,9 +189,9 @@ Haszno Score: **74**/100
 
 ## LiftTechnik s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Servisný technik – Školiteľ (zdvíhacie zariadenia / Man-riding hoists)](https://haszno.com/hu/allasok/kulso/595253) – Trnavský kraj · **70**
+- [Servisný technik – Školiteľ (zdvíhacie zariadenia / Man-riding hoists)](https://haszno.com/hu/allasok/kulso/595253) – Trnavský kraj · **65**
 
 ## Linde Material Handling Slovenská republika s.r.o. (1)
 
@@ -211,9 +211,9 @@ Haszno Score: **69**/100
 
 ## LUMAR parts s. r. o. (1)
 
-Haszno Score: **56**/100
+Haszno Score: **51**/100
 
-- [Vodič /skladník autodielov Trnava, Piešťany](https://haszno.com/hu/allasok/kulso/595295) – Trnavský kraj · **56**
+- [Vodič /skladník autodielov Trnava, Piešťany](https://haszno.com/hu/allasok/kulso/595295) – Trnavský kraj · **51**
 
 ## ManpowerGroup Slovensko s.r.o. (5)
 
@@ -313,9 +313,9 @@ Haszno Score: **72**/100
 
 ## Sanita a technika, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Šofér/ka servisného vozidla](https://haszno.com/hu/allasok/kulso/595258) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **68**
+- [Šofér/ka servisného vozidla](https://haszno.com/hu/allasok/kulso/595258) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **63**
 
 ## SKELETON, a. s. (1)
 

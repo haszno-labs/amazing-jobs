@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,057 open jobs · 2,642 companies · Haszno Score 73/100 · 🆕 206 new in 24 h
+12,057 open jobs · 2,642 companies · Haszno Score 73/100 · 🆕 202 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -536,9 +536,9 @@ Haszno Score: **67**/100
 
 ## Glansig Bilvård Solna AB (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Bilvårdare](https://haszno.com/hu/allasok/kulso/559356) – Solna · **68**
+- [Bilvårdare](https://haszno.com/hu/allasok/kulso/559356) – Solna · **66**
 
 ## Glava Energy Center Ekonomisk förening (1)
 
@@ -2141,9 +2141,9 @@ Haszno Score: **82**/100
 
 ## Hundparadiset Göteborg AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Hundskötare till hunddagis sökes](https://haszno.com/hu/allasok/kulso/559360) – Göteborg · **77**
+- [Hundskötare till hunddagis sökes](https://haszno.com/hu/allasok/kulso/559360) – Göteborg · **75**
 
 ## Huset vid Stranden AB (1)
 

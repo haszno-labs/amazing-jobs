@@ -41,9 +41,9 @@ Haszno Score: **69**/100
 
 ## COUNTRIA KPD s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Skladník/ skladníčka - Expedient/Expedientka](https://haszno.com/hu/allasok/kulso/582501) – Dubnica nad Váhom · **68**
+- [Skladník/ skladníčka - Expedient/Expedientka](https://haszno.com/hu/allasok/kulso/582501) – Dubnica nad Váhom · **63**
 
 ## Daejung Europe s.r.o. (1)
 
@@ -92,9 +92,9 @@ Haszno Score: **77**/100
 
 ## EVPÚ a.s. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Technický pracovník / technická pracovníčka lakovne (aj bez predchádzajúcich skúseností)](https://haszno.com/hu/allasok/kulso/596019) – Dubnica nad Váhom · **73**
+- [Technický pracovník / technická pracovníčka lakovne (aj bez predchádzajúcich skúseností)](https://haszno.com/hu/allasok/kulso/596019) – Dubnica nad Váhom · **68**
 
 ## GRAFID, s.r.o. (2)
 

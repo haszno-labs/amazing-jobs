@@ -64,9 +64,9 @@ Haszno Score: **77**/100
 
 ## DOBIAŠOVÁ │ law firm s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Advokátsky/a koncipient/ka](https://haszno.com/hu/allasok/kulso/595275) – Žilinský kraj · **72**
+- [Advokátsky/a koncipient/ka](https://haszno.com/hu/allasok/kulso/595275) – Žilinský kraj · **67**
 
 ## EDYMAX Job Management a.s. (2)
 

@@ -6,9 +6,9 @@
 
 ## ALEX PETERSON s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior corporate lawyer](https://haszno.com/hu/allasok/kulso/609194) – Bratislava · **75**
+- [Senior corporate lawyer](https://haszno.com/hu/allasok/kulso/609194) – Bratislava · **70**
 
 ## Alternex s. r. o. (1)
 
@@ -56,15 +56,15 @@ Haszno Score: **74**/100
 
 ## exe, a.s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Junior Licensing Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/595244) – Bratislava · **71**
+- [Junior Licensing Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/595244) – Bratislava · **66**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Jr Specialist Regulatory (m/f)](https://haszno.com/hu/allasok/kulso/565170) – Bratislava · **76**
+- [Jr Specialist Regulatory (m/f)](https://haszno.com/hu/allasok/kulso/565170) – Bratislava · **71**
 
 ## Johnson &amp; Johnson MedTech (1)
 

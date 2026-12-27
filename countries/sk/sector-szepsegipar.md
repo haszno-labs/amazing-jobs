@@ -1,6 +1,6 @@
 # Beauty – Szépségipar · Slovakia – Szlovákia
 
-8 open jobs · 7 companies · Haszno Score 70/100
+8 open jobs · 7 companies · Haszno Score 69/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,9 +13,9 @@ Haszno Score: **80**/100
 
 ## Ferrata s. r. o. (1)
 
-Haszno Score: **55**/100
+Haszno Score: **50**/100
 
-- [Pracovník vo wellness](https://haszno.com/hu/allasok/kulso/595284) – Wellness Penzión Ferrata, Ulica Gladiola, Martin · **55**
+- [Pracovník vo wellness](https://haszno.com/hu/allasok/kulso/595284) – Wellness Penzión Ferrata, Ulica Gladiola, Martin · **50**
 
 ## GOLDEN ROYAL Group, s.r.o. (1)
 
@@ -37,9 +37,9 @@ Haszno Score: **67**/100
 
 ## Slovenské liečebné kúpele Turčianske Teplice, a. s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Hľadáme upratovačku/ upratovača na brigádu v SPA &amp; AQUAPARK](https://haszno.com/hu/allasok/kulso/595215) – Turčianske Teplice · **65**
+- [Hľadáme upratovačku/ upratovača na brigádu v SPA &amp; AQUAPARK](https://haszno.com/hu/allasok/kulso/595215) – Turčianske Teplice · **60**
 
 ## TARGET Executive Search (1)
 

@@ -1,6 +1,6 @@
 # Myjava · Slovakia – Szlovákia
 
-26 open jobs · 18 companies · Haszno Score 73/100
+26 open jobs · 18 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -92,9 +92,9 @@ Haszno Score: **63**/100
 
 ## SUBTIL Slovakia, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Zoraďovač/ka ručného tvarovania pružín](https://haszno.com/hu/allasok/kulso/595151) – Priemyselná 2, Myjava · **68**
+- [Zoraďovač/ka ručného tvarovania pružín](https://haszno.com/hu/allasok/kulso/595151) – Priemyselná 2, Myjava · **63**
 
 ## SYNERGIE (1)
 
@@ -110,9 +110,9 @@ Haszno Score: **79**/100
 
 ## TAURIS, a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Hľadáme predavača/ku mäsa a mäsových výrobkov - staň sa súčasťou Tauris ! Myjava](https://haszno.com/hu/allasok/kulso/576792) – Myjava · **75**
+- [Hľadáme predavača/ku mäsa a mäsových výrobkov - staň sa súčasťou Tauris ! Myjava](https://haszno.com/hu/allasok/kulso/576792) – Myjava · **70**
 
 ## TESCO STORES SR, a.s. (1)
 

@@ -1,22 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,594 open jobs · 1,285 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
+3,593 open jobs · 1,285 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TD SYNNEX (5)
-
-Haszno Score: **78**/100
-
-- [AI and Cloud Security Analyst](https://haszno.com/hu/allasok/kulso/678838) – remote · **80**
-- [AI and Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/678837) – remote · **78**
-- [Microsoft Security Commercial Lead Europe](https://haszno.com/hu/allasok/kulso/650378) – remote · **82**
-- [SAP BW / BDC Developer (Data Engineer – SAP Data &amp; BI) (m/f/d)](https://haszno.com/hu/allasok/kulso/444227) – remote · **75**
-- [Compliance Analyst - Europe](https://haszno.com/hu/allasok/kulso/444111) – remote · **76**
 
 ## TE Connectivity (5)
 
@@ -41,7 +31,7 @@ Haszno Score: **78**/100
 - [Risk Manager](https://haszno.com/hu/allasok/kulso/625028) – remote · **83**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/622539) – remote · **81**
 - [AI, R&amp;D and Emerging Technology Lead](https://haszno.com/hu/allasok/kulso/571404) – remote · **79**
-- [Head of Strategic Commercial Projects](https://haszno.com/hu/allasok/kulso/567843) – remote · **81**
+- [Head of Strategic Commercial Projects](https://haszno.com/hu/allasok/kulso/567843) – remote · **79**
 - [Talent Acquisition and HR Lead - Part time](https://haszno.com/hu/allasok/kulso/483599) – remote · **79**
 - [Influencer Partnerships Manager](https://haszno.com/hu/allasok/kulso/385765) – remote · **76**
 - [Backend Engineer](https://haszno.com/hu/allasok/kulso/385762) – remote · **76**
@@ -86,7 +76,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **71**/100
 
-- [Senior Product Engineer](https://haszno.com/hu/allasok/kulso/733970) – remote · **71** · 🆕
+- [Senior Product Engineer](https://haszno.com/hu/allasok/kulso/733970) – remote · **71**
 
 ## Tenstorrent (1)
 
@@ -120,7 +110,7 @@ Haszno Score: **67**/100
 
 - [Principal Software Architect](https://haszno.com/hu/allasok/kulso/537207) – remote · **67**
 
-## Tether Operations Limited (8)
+## Tether Operations Limited (7)
 
 Haszno Score: **84**/100
 
@@ -128,7 +118,6 @@ Haszno Score: **84**/100
 - [AI Filmmaker (100% Remote Worldwide)](https://haszno.com/hu/allasok/kulso/425796) – remote · **86**
 - [Regulatory Affairs and Licensing- Francophone Africa Lead](https://haszno.com/hu/allasok/kulso/334856) – remote · **86**
 - [Senior Devops Engineer (100% Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/161826) – remote · **82**
-- [Head of Regulatory Affairs-Europe ( Digital Assets &amp; Fintech exposure)](https://haszno.com/hu/allasok/kulso/2678) – remote · **82**
 - [Technical Content Creator - Pear/ Bare/ P2P (Remote / Europe)](https://haszno.com/hu/allasok/kulso/2447) – remote · **82**
 - [AI Research Engineer (Agentic Reinforcement Learning) - 100% Remote Worldwide](https://haszno.com/hu/allasok/kulso/2240) – remote · **82**
 - [Product Engineering Lead, Keet (100% Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/1952) – Belgium, Brazil, Hungary · remote · **80**
@@ -448,7 +437,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **71**/100
 
-- [Freelance Senior Software Engineer (Ruby on Rails) M/F/X](https://haszno.com/hu/allasok/kulso/733894) – remote · **71** · 🆕
+- [Freelance Senior Software Engineer (Ruby on Rails) M/F/X](https://haszno.com/hu/allasok/kulso/733894) – remote · **71**
 
 ## Truvio (3)
 
@@ -460,11 +449,11 @@ Haszno Score: **71**/100
 
 ## TryHackMe (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Machine Learning Engineer (Mid/Senior)](https://haszno.com/hu/allasok/kulso/566834) – remote · **69**
-- [Growth &amp; Product Marketing Manager](https://haszno.com/hu/allasok/kulso/553230) – remote · **74**
-- [B2B CRM &amp; Lifecycle Contractor (6-month FTC)](https://haszno.com/hu/allasok/kulso/553219) – remote · **76**
+- [Machine Learning Engineer (Mid/Senior)](https://haszno.com/hu/allasok/kulso/566834) – remote · **71**
+- [Growth &amp; Product Marketing Manager](https://haszno.com/hu/allasok/kulso/553230) – remote · **76**
+- [B2B CRM &amp; Lifecycle Contractor (6-month FTC)](https://haszno.com/hu/allasok/kulso/553219) – remote · **78**
 
 ## TS Imagine (1)
 

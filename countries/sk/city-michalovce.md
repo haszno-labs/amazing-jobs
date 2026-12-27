@@ -130,9 +130,9 @@ Haszno Score: **62**/100
 
 ## SYRÁREŇ BEL SLOVENSKO a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Prevádzkový údržbár/ údržbárka](https://haszno.com/hu/allasok/kulso/595227) – Lastomírska 1, Michalovce · **70**
+- [Prevádzkový údržbár/ údržbárka](https://haszno.com/hu/allasok/kulso/595227) – Lastomírska 1, Michalovce · **65**
 
 ## Unomedical s.r.o. (6)
 
@@ -166,9 +166,9 @@ Haszno Score: **77**/100
 
 ## WESTech, spol. s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Staň sa súčasťou tímu iStores Michalovce](https://haszno.com/hu/allasok/kulso/584529) – iStores - Zemplín Michalovce, Andreja Sládkoviča, Michalovce · **69**
+- [Staň sa súčasťou tímu iStores Michalovce](https://haszno.com/hu/allasok/kulso/584529) – iStores - Zemplín Michalovce, Andreja Sládkoviča, Michalovce · **64**
 
 ## XLSK nábytok, s.r.o (1)
 

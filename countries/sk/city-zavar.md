@@ -30,11 +30,11 @@ Haszno Score: **73**/100
 
 ## INDEX NOSLUŠ s.r.o. (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Hľadáš zmenu? Nastavovač foriem - teamleader v Zavare s platom od 1 750 € a voľnými víkendami!](https://haszno.com/hu/allasok/kulso/733878) – Zavar · **80** · 🆕
 - [Poď pracovať ako teamleader do modernej výroby v Zavare pri Trnave so skvelou mzdou 1798€!](https://haszno.com/hu/allasok/kulso/579020) – Zavar · **77**
-- [Chceš si privyrobiť brigádne pri Trnave? Vyber si zmenu, ktorá ti vyhovuje!](https://haszno.com/hu/allasok/kulso/576649) – Zavar · **75**
+- [Chceš si privyrobiť brigádne pri Trnave? Vyber si zmenu, ktorá ti vyhovuje!](https://haszno.com/hu/allasok/kulso/576649) – Zavar · **70**
 - [Pracuj ako teamleader pri výmene foriem v Zavare so skvelou mzdou 1750€.](https://haszno.com/hu/allasok/kulso/574996) – Zavar · **73**
 - [Stabilná práca a skvelá mzda až 1960€, pre elektrotechnika §21 alebo §22, Zavar pri Trnave.](https://haszno.com/hu/allasok/kulso/574694) – Zavar · **73**
 

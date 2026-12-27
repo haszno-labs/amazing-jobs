@@ -76,9 +76,9 @@ Haszno Score: **70**/100
 
 ## Herbal Life s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Életmód-tanácsadó és ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/609205) – Komárno · **70**
+- [Életmód-tanácsadó és ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/609205) – Komárno · **65**
 
 ## Lekárne Dr.Max (2)
 
@@ -148,9 +148,9 @@ Haszno Score: **79**/100
 
 ## STEELTEC s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Lakovač](https://haszno.com/hu/allasok/kulso/596020) – Komárno · **71**
+- [Lakovač](https://haszno.com/hu/allasok/kulso/596020) – Komárno · **66**
 
 ## Tatra banka, a.s. (2)
 
@@ -179,9 +179,9 @@ Haszno Score: **79**/100
 
 ## UNIQA Mgr. Erich Makai (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Obchodníkov je veľa. Budúcich lídrov len pár.](https://haszno.com/hu/allasok/kulso/595324) – Komárno · **62**
+- [Obchodníkov je veľa. Budúcich lídrov len pár.](https://haszno.com/hu/allasok/kulso/595324) – Komárno · **57**
 
 ## ZaMED, s.r.o. (1)
 

@@ -95,9 +95,9 @@ Haszno Score: **75**/100
 
 ## Ferrata s. r. o. (1)
 
-Haszno Score: **55**/100
+Haszno Score: **50**/100
 
-- [Pracovník vo wellness](https://haszno.com/hu/allasok/kulso/595284) – Wellness Penzión Ferrata, Ulica Gladiola, Martin · **55**
+- [Pracovník vo wellness](https://haszno.com/hu/allasok/kulso/595284) – Wellness Penzión Ferrata, Ulica Gladiola, Martin · **50**
 
 ## FRANCESCA CREATION, s.r.o. (1)
 
@@ -274,9 +274,9 @@ Haszno Score: **68**/100
 
 ## Univerzitná nemocnica Martin (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Zdravotnícky záchranár/zdravotnícka záchranárka na Oddelenie urgentného príjmu](https://haszno.com/hu/allasok/kulso/595245) – Univerzitná nemocnica Martin, Kollárova, Martin · **62**
+- [Zdravotnícky záchranár/zdravotnícka záchranárka na Oddelenie urgentného príjmu](https://haszno.com/hu/allasok/kulso/595245) – Univerzitná nemocnica Martin, Kollárova, Martin · **57**
 
 ## Útvar hlavného architekta mesta Martin (1)
 

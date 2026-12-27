@@ -19,15 +19,15 @@ Haszno Score: **79**/100
 
 ## Gurman s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Hľadáme skúseného údržbára do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/595269) – Stará Ľubovňa · **70**
+- [Hľadáme skúseného údržbára do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/595269) – Stará Ľubovňa · **65**
 
 ## JYSK s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Zástupca/kyňa manažéra predajne JYSK Stará Ľubovňa 1650 EUR brutto + bonusy (plný 37.5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595176) – Stará Ľubovňa · **75**
+- [Zástupca/kyňa manažéra predajne JYSK Stará Ľubovňa 1650 EUR brutto + bonusy (plný 37.5 hod. prac. úväzok)](https://haszno.com/hu/allasok/kulso/595176) – Stará Ľubovňa · **70**
 
 ## Kaufland Slovenská republika v.o.s. (2)
 
@@ -44,9 +44,9 @@ Haszno Score: **70**/100
 
 ## Leitech s. r. o. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Inžinier/inžinierka kvality](https://haszno.com/hu/allasok/kulso/596069) – Továrenská 48, Stará Ľubovňa · **65**
+- [Inžinier/inžinierka kvality](https://haszno.com/hu/allasok/kulso/596069) – Továrenská 48, Stará Ľubovňa · **60**
 - [Technológ/technologička - Plánovač/plánovačka](https://haszno.com/hu/allasok/kulso/585772) – Továrenská 48, Stará Ľubovňa · **69**
 - [Vedúci technickej správy budov/Vedúca technickej správy budov](https://haszno.com/hu/allasok/kulso/566479) – Stará Ľubovňa · **70**
 

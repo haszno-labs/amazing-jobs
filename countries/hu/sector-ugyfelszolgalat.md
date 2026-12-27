@@ -513,13 +513,13 @@ Haszno Score: **77**/100
 
 ## OTP Bank (6)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
 - [Ügyfélforgalmi munkatárs Tapolca](https://haszno.com/hu/allasok/kulso/660571) – Tapolca · **88**
-- [Vállalkozói ügyfélkapcsolati tanácsadó - Törökszentmiklós](https://haszno.com/hu/allasok/kulso/585213) – Törökszentmiklós · **84**
-- [Ügyfélforgalmi munkatárs - 1173 Budapest Ferihegyi út 93.](https://haszno.com/hu/allasok/kulso/585212) – Budapest · **84**
+- [Vállalkozói ügyfélkapcsolati tanácsadó - Törökszentmiklós](https://haszno.com/hu/allasok/kulso/585213) – Törökszentmiklós · **79**
+- [Ügyfélforgalmi munkatárs - 1173 Budapest Ferihegyi út 93.](https://haszno.com/hu/allasok/kulso/585212) – Budapest · **79**
 - [Zalaegerszegi Contact Center ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575299) – Zalaegerszeg · **81**
-- [Contact Center értékesítési és ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575290) – Budapest · **86**
+- [Contact Center értékesítési és ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575290) – Budapest · **81**
 - [Vállalkozói ügyfélkapcsolati tanácsadó - Törökszentmiklós](https://haszno.com/hu/allasok/kulso/490932) – Torokszentmiklos · **86**
 
 ## Percepta (1)
@@ -632,9 +632,9 @@ Haszno Score: **76**/100
 
 ## The HEINEKEN Company (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Vevőszolgálati menedzser](https://haszno.com/hu/allasok/kulso/620218) – Sopron · **75**
+- [Vevőszolgálati menedzser](https://haszno.com/hu/allasok/kulso/620218) – Sopron · **70**
 
 ## Thermo Fisher Scientific (4)
 

@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-347 open jobs · 50 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+345 open jobs · 50 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -142,9 +142,9 @@ Haszno Score: **72**/100
 
 ## ETIS Slovakia, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Obchodný reprezentant / Obchodná reprezentantka pre Rakúsko](https://haszno.com/hu/allasok/kulso/579278) – Bratislavský kraj, Rakúsko · **79**
+- [Obchodný reprezentant / Obchodná reprezentantka pre Rakúsko](https://haszno.com/hu/allasok/kulso/579278) – Bratislavský kraj, Rakúsko · **74**
 
 ## EverAI (1)
 
@@ -263,9 +263,9 @@ Haszno Score: **67**/100
 
 ## MYFLEXBOX Austria GmbH (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **78**
+- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **76**
 
 ## Nachhilfeunterricht (1)
 
@@ -279,12 +279,10 @@ Haszno Score: **73**/100
 
 - [AI Engineer (Agentic AI)](https://haszno.com/hu/allasok/kulso/658702) – Vienna, VA · **73**
 
-## ÖBB (38)
+## ÖBB (36)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
-- [Werkstudent\:in IT-Architektur, -portfolio und InfoSec](https://haszno.com/hu/allasok/kulso/710135) – Austria · **69**
-- [Werkstudent\:in im Bereich System- und Betriebstechnik…](https://haszno.com/hu/allasok/kulso/710134) – Austria · **69**
 - [Werkstudent\:in Customer Experience – mit Schwerpunkt…](https://haszno.com/hu/allasok/kulso/708869) – Austria · **69**
 - [Projektleiter\:in DSTW und BFS-Vorhaben](https://haszno.com/hu/allasok/kulso/687821) – Austria · **74**
 - [Senior Immobilienanalyst\:in für Datenmanagement &amp;…](https://haszno.com/hu/allasok/kulso/686454) – Austria · **74**

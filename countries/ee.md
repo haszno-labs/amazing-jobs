@@ -1906,11 +1906,11 @@ Haszno Score: **54**/100
 
 ## SEB (13)
 
-Haszno Score: **56**/100
+Haszno Score: **55**/100
 
 - [Maakler SEB Marketsi osakonda \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/612254) – Estonia · **56**
-- [Lead Site Reliability Engineer (Middleware) \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611861) – Estonia · **56**
-- [IT Security Engineer (Privileged Access Management) \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611200) – Estonia · **56**
+- [Lead Site Reliability Engineer (Middleware) \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611861) – Estonia · **51**
+- [IT Security Engineer (Privileged Access Management) \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611200) – Estonia · **51**
 - [Senior Project Manager at Portfolio Governance Office, Project Management team \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611199) – Estonia · **51**
 - [Business Developer in Digital Channels Tribe \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/611040) – Estonia · **56**
 - [IT Service Continuity &amp; Disaster Recovery Manager \| SEB, Tallinn](https://haszno.com/hu/allasok/kulso/592459) – Estonia · **56**

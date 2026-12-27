@@ -1,6 +1,6 @@
 # Bánovce nad Bebravou · Slovakia – Szlovákia
 
-38 open jobs · 22 companies · Haszno Score 73/100
+38 open jobs · 22 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,9 +33,9 @@ Haszno Score: **74**/100
 
 ## BILLA s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Brigádnik (ž/m) - Bánovce nad Bebravou - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/595172) – Bánovce nad Bebravou · **73**
+- [Brigádnik (ž/m) - Bánovce nad Bebravou - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/595172) – Bánovce nad Bebravou · **68**
 
 ## Eurostyle Systems Bánovce (1)
 
@@ -72,9 +72,9 @@ Haszno Score: **76**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Skladník – Chocholná-Velčice. Zárobok až 1 350 €, voľné víkendy a doprava zdarma z Bánoviec nad Bebravou](https://haszno.com/hu/allasok/kulso/575433) – Bánovce nad Bebravou · **77**
+- [Skladník – Chocholná-Velčice. Zárobok až 1 350 €, voľné víkendy a doprava zdarma z Bánoviec nad Bebravou](https://haszno.com/hu/allasok/kulso/575433) – Bánovce nad Bebravou · **72**
 
 ## International Mobility Slovakia s. r. o. (1)
 

@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-381 open jobs · 223 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+381 open jobs · 223 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [DevOps &amp; Cloud Engineer](https://haszno.com/hu/allasok/kulso/740995) – Shiwaforce Com Zrt. – Budapest · **81** · 🆕
 - [IT rendszergazda](https://haszno.com/hu/allasok/kulso/740998) – Interfa Butoripari Kft. – Szany · **83** · 🆕
@@ -14,7 +14,6 @@
 - [Medior IT Project Manager](https://haszno.com/hu/allasok/kulso/735380) – PwC Hungary – Budapest · remote · **80** · 🆕
 - [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735201) – DXC Technology – Budapest · **84** · 🆕
 - [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735200) – DXC Technology – Budapest · **84** · 🆕
-- [C++ Senior Software Engineer - Linux Kernel](https://haszno.com/hu/allasok/kulso/730697) – Arista Networks – Hungary · remote · **81** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -59,7 +58,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **81**/100
 
-- [C++ Senior Software Engineer - Linux Kernel](https://haszno.com/hu/allasok/kulso/730697) – Hungary · remote · **81** · 🆕
+- [C++ Senior Software Engineer - Linux Kernel](https://haszno.com/hu/allasok/kulso/730697) – Hungary · remote · **81**
 - [Senior Software Engineer - C++ - Platform - Hungary](https://haszno.com/hu/allasok/kulso/694400) – Budapest · **83**
 - [Software Engineer - Platform Team - C++ on Linux - Fully remote](https://haszno.com/hu/allasok/kulso/469057) – Hungary · remote · **81**
 - [Software Engineer - Platform Team - C++ on Linux](https://haszno.com/hu/allasok/kulso/243457) – Hungary · remote · **78**
@@ -363,9 +362,9 @@ Haszno Score: **75**/100
 
 ## Dreher Sorgyarak Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Kazángépész-Energiaellátási rendszergazda](https://haszno.com/hu/allasok/kulso/645236) – Budapest · **78**
+- [Kazángépész-Energiaellátási rendszergazda](https://haszno.com/hu/allasok/kulso/645236) – Budapest · **73**
 
 ## DXC Technology (3)
 

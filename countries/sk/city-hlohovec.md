@@ -41,9 +41,9 @@ Haszno Score: **71**/100
 
 ## EKOPLAST RA s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Anketár - brigádnik](https://haszno.com/hu/allasok/kulso/595318) – Hlohovec · **71**
+- [Anketár - brigádnik](https://haszno.com/hu/allasok/kulso/595318) – Hlohovec · **66**
 
 ## GPV Austria Cable GmbH, organizačná zložka Slovensko (6)
 
@@ -156,6 +156,6 @@ Haszno Score: **82**/100
 
 ## TRIGO Slovakia, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Staňte sa súčasťou nášho tímu na kontrole kvality v Hlohovci](https://haszno.com/hu/allasok/kulso/576360) – Hlohovec · **75**
+- [Staňte sa súčasťou nášho tímu na kontrole kvality v Hlohovci](https://haszno.com/hu/allasok/kulso/576360) – Hlohovec · **70**

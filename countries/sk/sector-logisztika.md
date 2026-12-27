@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-142 open jobs · 103 companies · Haszno Score 75/100
+142 open jobs · 103 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,9 +13,9 @@ Haszno Score: **74**/100
 
 ## adapa Slovakia Trebisov s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Production Planner (m/f)](https://haszno.com/hu/allasok/kulso/576408) – Cukrovarská 8/32, Trebišov · **77**
+- [Production Planner (m/f)](https://haszno.com/hu/allasok/kulso/576408) – Cukrovarská 8/32, Trebišov · **72**
 
 ## All Nations Wholesale, s. r. o. (1)
 
@@ -55,9 +55,9 @@ Haszno Score: **66**/100
 
 ## Bauer Gear Motor Slovakia s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/595204) – Továrenská 49, Zlaté Moravce · **68**
+- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/595204) – Továrenská 49, Zlaté Moravce · **63**
 
 ## BIC Slovakia, s.r.o. (2)
 
@@ -449,9 +449,9 @@ Haszno Score: **66**/100
 
 ## PERSONALITY, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Supply Chain Manager (m/ž)](https://haszno.com/hu/allasok/kulso/595291) – Nitriansky kraj · **73**
+- [Supply Chain Manager (m/ž)](https://haszno.com/hu/allasok/kulso/595291) – Nitriansky kraj · **68**
 
 ## Peter Juhás - AUTODOPRAVA, s.r.o. (6)
 
@@ -479,9 +479,9 @@ Haszno Score: **75**/100
 
 ## POSS-SLPC s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Logistics &amp; Customs Specialist/Logistický a colný špecialista/ka](https://haszno.com/hu/allasok/kulso/594679) – Voderady 405, Voderady · **71**
+- [Logistics &amp; Customs Specialist/Logistický a colný špecialista/ka](https://haszno.com/hu/allasok/kulso/594679) – Voderady 405, Voderady · **66**
 
 ## PROPLUSCO spol. s r. o. (1)
 
@@ -532,9 +532,9 @@ Haszno Score: **71**/100
 
 ## SNP Slovakia, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Operational Purchaser](https://haszno.com/hu/allasok/kulso/585787) – Bratislava · **69**
+- [Operational Purchaser](https://haszno.com/hu/allasok/kulso/585787) – Bratislava · **64**
 
 ## SOITRON, s.r.o. (1)
 
@@ -544,9 +544,9 @@ Haszno Score: **81**/100
 
 ## SUPER EXPRES TRADE, s. r. o. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Vodič kamionu s návesom posuvna podlaha, jazdime len SK](https://haszno.com/hu/allasok/kulso/592827) – Banskobystrický kraj · **58**
+- [Vodič kamionu s návesom posuvna podlaha, jazdime len SK](https://haszno.com/hu/allasok/kulso/592827) – Banskobystrický kraj · **53**
 
 ## Talent Solutions, s.r.o. (1)
 
@@ -612,9 +612,9 @@ Haszno Score: **80**/100
 
 ## Vertiv Slovakia, a. s. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Procurement Program Manager](https://haszno.com/hu/allasok/kulso/596095) – Nové Mesto nad Váhom District · **67**
+- [Procurement Program Manager](https://haszno.com/hu/allasok/kulso/596095) – Nové Mesto nad Váhom District · **62**
 - [Materials &amp; Production Planner](https://haszno.com/hu/allasok/kulso/585817) – Piešťanská 1202/44, Nové Mesto nad Váhom · **75**
 - [Logistics Engineer](https://haszno.com/hu/allasok/kulso/576452) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **73**
 

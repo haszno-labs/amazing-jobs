@@ -1515,9 +1515,9 @@ Haszno Score: **54**/100
 
 ## DELFI knjižare d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Saradnik za prijem i pripremu Gift...](https://haszno.com/hu/allasok/kulso/547804) – Beograd · **57**
+- [Saradnik za prijem i pripremu Gift...](https://haszno.com/hu/allasok/kulso/547804) – Beograd · **52**
 
 ## Delhaize Serbia d.o.o. (15)
 
@@ -3098,9 +3098,9 @@ Haszno Score: **57**/100
 
 ## Inobačka d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Poslovni sekretar i administrator...](https://haszno.com/hu/allasok/kulso/547592) – Novi Sad · **57**
+- [Poslovni sekretar i administrator...](https://haszno.com/hu/allasok/kulso/547592) – Novi Sad · **52**
 
 ## Inspira grupa - Krojačeva škola (1)
 
@@ -4996,7 +4996,7 @@ Haszno Score: **63**/100
 - [Agent korisničke podrške za mađarski...](https://haszno.com/hu/allasok/kulso/545204) – Beograd · **62**
 - [Domar/Hausmajstor za rad u Dubrovniku...](https://haszno.com/hu/allasok/kulso/544999) – Serbia · remote · **62**
 - [Kuvar/Kuvarica balkanske kuhinje (Hanover...](https://haszno.com/hu/allasok/kulso/544790) – Serbia · remote · **62**
-- [Konobar/Konobarica](https://haszno.com/hu/allasok/kulso/543214) – Serbia · remote · **62**
+- [Konobar/Konobarica](https://haszno.com/hu/allasok/kulso/543214) – Serbia · remote · **57**
 - [Rukovalac građevinskim dizalicama težeg...](https://haszno.com/hu/allasok/kulso/543200) – Serbia · remote · **62**
 
 ## Patent co. (2)
@@ -6875,9 +6875,9 @@ Haszno Score: **57**/100
 
 ## TP Mesokombinat promet d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Vozač B kategorije](https://haszno.com/hu/allasok/kulso/549027) – Beograd · **57**
+- [Vozač B kategorije](https://haszno.com/hu/allasok/kulso/549027) – Beograd · **52**
 
 ## TR Ana i Deki (1)
 

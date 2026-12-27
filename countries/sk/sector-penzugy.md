@@ -159,11 +159,11 @@ Haszno Score: **68**/100
 
 ## Covestro (Slovakia) Services s. r. o. (3)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
 - [Finance Intern (excellent opportunity for University students)](https://haszno.com/hu/allasok/kulso/587869) – Bratislava · **57**
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/581852) – Bratislava · **57**
-- [Asset Accounting Intern (excellent opportunity for University students)](https://haszno.com/hu/allasok/kulso/555083) – Bratislava · **57**
+- [Asset Accounting Intern (excellent opportunity for University students)](https://haszno.com/hu/allasok/kulso/555083) – Bratislava · **52**
 
 ## ČSOB Finančná skupina (20)
 
@@ -313,9 +313,9 @@ Haszno Score: **64**/100
 
 ## Fio banka, a. s., pobočka zahraničnej banky (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Bankový poradca/poradkyňa na pobočke Bratislava](https://haszno.com/hu/allasok/kulso/579044) – Bratislava · **75**
+- [Bankový poradca/poradkyňa na pobočke Bratislava](https://haszno.com/hu/allasok/kulso/579044) – Bratislava · **70**
 - [Bankový poradca/poradkyňa na pobočke Banská Bystrica](https://haszno.com/hu/allasok/kulso/574619) – Banská Bystrica · **78**
 
 ## Grafton Slovakia s.r.o. (8)
@@ -477,9 +477,9 @@ Haszno Score: **75**/100
 
 ## Marlink s.r.o. - Maritime &amp; Enterprise Satellite Communications (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [AP Accountant](https://haszno.com/hu/allasok/kulso/575446) – Lamačská cesta 3, Bratislava · **74**
+- [AP Accountant](https://haszno.com/hu/allasok/kulso/575446) – Lamačská cesta 3, Bratislava · **69**
 
 ## MARSH EUROPE - organizačná zložka Slovensko (1)
 
@@ -489,9 +489,9 @@ Haszno Score: **69**/100
 
 ## MATADOR Automotive Vráble, a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Interný audítor/ka](https://haszno.com/hu/allasok/kulso/595299) – Vráble · **75**
+- [Interný audítor/ka](https://haszno.com/hu/allasok/kulso/595299) – Vráble · **70**
 
 ## MATERASSO Slovakia s.r.o (1)
 
@@ -624,7 +624,7 @@ Haszno Score: **80**/100
 - [Osobný bankár - Žarnovica (M/Ž)](https://haszno.com/hu/allasok/kulso/608875) – Žarnovica · **84**
 - [Produktový manažér pre elektronické bankovníctvo (M/Ž)](https://haszno.com/hu/allasok/kulso/585391) – Bratislava · **79**
 - [Osobný bankár - Žilina OC MAX (M/Ž)](https://haszno.com/hu/allasok/kulso/580679) – Žilina · **74**
-- [Osobný bankár - Kysucké Nové Mesto (M/Ž)](https://haszno.com/hu/allasok/kulso/579334) – Kysucké Nové Mesto · **79**
+- [Osobný bankár - Kysucké Nové Mesto (M/Ž)](https://haszno.com/hu/allasok/kulso/579334) – Kysucké Nové Mesto · **74**
 - [Firemný bankár pre Bratislavský región (M/Ž)](https://haszno.com/hu/allasok/kulso/578935) – Bratislavský kraj · **79**
 - [Osobný bankár - Brezno (M/Ž)](https://haszno.com/hu/allasok/kulso/576818) – Brezno · **79**
 - [Osobný bankár - Trnava (M/Ž)](https://haszno.com/hu/allasok/kulso/576806) – Trnava · **79**
@@ -793,7 +793,7 @@ Haszno Score: **72**/100
 - [L&amp;H Pricing Actuary](https://haszno.com/hu/allasok/kulso/587139) – Twin City B, Mlynské nivy, Bratislava · **73**
 - [Senior L&amp;H Pricing Actuary](https://haszno.com/hu/allasok/kulso/587135) – Twin City B, Mlynské nivy, Bratislava · **73**
 - [Senior Auditor with focus on Operations &amp; Change](https://haszno.com/hu/allasok/kulso/582268) – Mlynské nivy, Bratislava · **73**
-- [Accounts Payable Accountant (Hybrid)](https://haszno.com/hu/allasok/kulso/581952) – Mlynské nivy 12, Bratislava · **71**
+- [Accounts Payable Accountant (Hybrid)](https://haszno.com/hu/allasok/kulso/581952) – Mlynské nivy 12, Bratislava · **66**
 
 ## SYNERGIE (1)
 
@@ -856,9 +856,9 @@ Haszno Score: **70**/100
 
 ## Telegärtner Slovakia a.s. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Chief accountant / Accounting manager](https://haszno.com/hu/allasok/kulso/579160) – Budovateľská 38, Prešov · **78**
+- [Chief accountant / Accounting manager](https://haszno.com/hu/allasok/kulso/579160) – Budovateľská 38, Prešov · **73**
 
 ## TIMAC-AGRO SLOVAKIA s.r.o. (1)
 

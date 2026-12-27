@@ -90,10 +90,10 @@ Haszno Score: **72**/100
 
 ## Bratislavská vodárenská spoločnosť, a.s. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Vodič/ka ČKV - poobedná zmena](https://haszno.com/hu/allasok/kulso/578991) – Bratislavský kraj · **71**
-- [Závozník/čka ČKV - poobedná zmena](https://haszno.com/hu/allasok/kulso/578988) – Bratislavský kraj · **71**
+- [Vodič/ka ČKV - poobedná zmena](https://haszno.com/hu/allasok/kulso/578991) – Bratislavský kraj · **66**
+- [Závozník/čka ČKV - poobedná zmena](https://haszno.com/hu/allasok/kulso/578988) – Bratislavský kraj · **66**
 
 ## BUSINESS ESSENTIALS spol. s r.o. (2)
 
@@ -274,7 +274,7 @@ Haszno Score: **71**/100
 
 - [Koordinátorka / koordinátor marketingových aktivít a eventov](https://haszno.com/hu/allasok/kulso/584238) – Bratislavský kraj · **76**
 - [Stavbyvedúci/-ca - inžinierske stavby](https://haszno.com/hu/allasok/kulso/544596) – Bratislavský kraj · **69**
-- [Obchodný zástupca pre priemysel – Senior](https://haszno.com/hu/allasok/kulso/544396) – Bratislavský kraj · **67**
+- [Obchodný zástupca pre priemysel – Senior](https://haszno.com/hu/allasok/kulso/544396) – Bratislavský kraj · **62**
 - [Mechanik/-čka stavebných strojov (Junior/Senior) \| BA, ZA](https://haszno.com/hu/allasok/kulso/544179) – Bratislavský kraj · **71**
 - [Autoelektrikár/ka - automechanik/-čka BA a PO kraj](https://haszno.com/hu/allasok/kulso/544178) – Bratislavský kraj · **69**
 - [Hlavný/á stavbyvedúci/-ca / Senior Project Manager](https://haszno.com/hu/allasok/kulso/543928) – Bratislavský kraj · **71**
@@ -285,9 +285,9 @@ Haszno Score: **71**/100
 
 ## Lunys, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Vodič skupiny C - Most pri Bratislave (m/ž)](https://haszno.com/hu/allasok/kulso/574873) – Bratislavský kraj · **75**
+- [Vodič skupiny C - Most pri Bratislave (m/ž)](https://haszno.com/hu/allasok/kulso/574873) – Bratislavský kraj · **70**
 - [Vodič skupiny B - poobedné zmeny od 12\:00 do 20\:30 - Most pri Bratislave (m/ž)](https://haszno.com/hu/allasok/kulso/574872) – Bratislavský kraj · **79**
 
 ## M+L trans, s.r.o. (1)
@@ -330,7 +330,7 @@ Haszno Score: **71**/100
 - [Senior CATEGORY manager (m/ž) - segment FMCG - RETAIL](https://haszno.com/hu/allasok/kulso/739794) – Bratislavský kraj · **76** · 🆕
 - [Senior Servisný technik klimatizačných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/640573) – Bratislavský kraj · **76**
 - [Zamestnaj sa ako balič/ka v Malackách so zabezpečenou dopravou zo smerov Skalica, Holíč!Plat do 1200 eur!](https://haszno.com/hu/allasok/kulso/576350) – Bratislavský kraj · **67**
-- [Obchodný manažér (m/ž) - logistika/doprava](https://haszno.com/hu/allasok/kulso/545621) – Trnavský kraj, Bratislavský kraj · **65**
+- [Obchodný manažér (m/ž) - logistika/doprava](https://haszno.com/hu/allasok/kulso/545621) – Trnavský kraj, Bratislavský kraj · **60**
 - [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/545605) – Bratislavský kraj · **73**
 - [Špecialista/ka platobného styku \| SEPA/SWIFT](https://haszno.com/hu/allasok/kulso/545229) – Bratislavský kraj · **71**
 - [Senior špecialista/ka platobných služieb \| SEPA/SWIFT](https://haszno.com/hu/allasok/kulso/545213) – Bratislavský kraj · **69**

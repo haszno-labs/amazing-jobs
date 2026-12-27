@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-374 open jobs · 233 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+374 open jobs · 233 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Supply chain team leader](https://haszno.com/hu/allasok/kulso/741084) – Tk Accelis Materials Hungary Zrt. – Győr · **78** · 🆕
 - [Senior Production Planner](https://haszno.com/hu/allasok/kulso/741122) – Filtrona Filters Kft. – Szigetszentmiklós · **83** · 🆕
@@ -14,7 +14,6 @@
 - [Konténerizációs szakmai irányító](https://haszno.com/hu/allasok/kulso/740997) – Mbh Bank Nyrt. – Hungary · **80** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Valeo – Veszprém · **80** · 🆕
 - [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Arrow Electronics – Budapest · **73** · 🆕
-- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – DS Smith – Győr · **80** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -378,7 +377,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **80**/100
 
-- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **80** · 🆕
+- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **80**
 
 ## Duvenbeck Immo Kft. (1)
 
@@ -921,10 +920,10 @@ Haszno Score: **70**/100
 
 ## Matusz Vad Zrt. (3)
 
-Haszno Score: **87**/100
+Haszno Score: **85**/100
 
 - [Raktári ellenőr – Budapest](https://haszno.com/hu/allasok/kulso/650854) – Budapest · **88**
-- [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **90**
+- [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **85**
 - [Raktári ellenőr – Budapest](https://haszno.com/hu/allasok/kulso/500497) – Budapest · **83**
 
 ## Mav Palyamukodtetesi Zrt. (2)
@@ -1533,9 +1532,9 @@ Haszno Score: **77**/100
 
 ## Wizz Air (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Indirect Procurement Manager - Aircraft Maintenance](https://haszno.com/hu/allasok/kulso/620216) – Budapest · **78**
+- [Indirect Procurement Manager - Aircraft Maintenance](https://haszno.com/hu/allasok/kulso/620216) – Budapest · **73**
 
 ## Wolt (1)
 

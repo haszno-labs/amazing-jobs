@@ -3968,7 +3968,7 @@ Haszno Score: **65**/100
 - [ADDETTO/A MAGAZZINO](https://haszno.com/hu/allasok/kulso/557776) – Barge (CN) · **62**
 - [SALDATORE](https://haszno.com/hu/allasok/kulso/556885) – Barge (CN) · **72**
 - [OSA / OSS](https://haszno.com/hu/allasok/kulso/556883) – Rifreddo (CN) · **72**
-- [ADDETTO/A MENSA](https://haszno.com/hu/allasok/kulso/554516) – Cuneo (CN) · **62**
+- [ADDETTO/A MENSA](https://haszno.com/hu/allasok/kulso/554516) – Cuneo (CN) · **57**
 
 ## Humangest SpA Filiale di Suzzara (2)
 
@@ -4566,7 +4566,7 @@ Haszno Score: **74**/100
 - [Insegnante Privato di Excel - Part Time](https://haszno.com/hu/allasok/kulso/671078) – Italy · **77**
 - [Copy of Insegnante per lezioni private di Pianoforte e Solfeggio](https://haszno.com/hu/allasok/kulso/666443) – Italy · **77**
 - [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – Italy · **72**
-- [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **72**
+- [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **70**
 - [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **70**
 - [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **70**
 
@@ -4596,11 +4596,11 @@ Haszno Score: **70**/100
 
 ## Logical Job (4)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Responsabile Magazzino e ufficio acquisti - sostituzione maternità](https://haszno.com/hu/allasok/kulso/654858) – San Giuliano Milanese (MI) · **72**
-- [Addetto/a alle pulizie](https://haszno.com/hu/allasok/kulso/620156) – Ostuni (BR) · **72**
-- [Analista di laboratorio](https://haszno.com/hu/allasok/kulso/618880) – Milano (MI) · **72**
+- [Addetto/a alle pulizie](https://haszno.com/hu/allasok/kulso/620156) – Ostuni (BR) · **67**
+- [Analista di laboratorio](https://haszno.com/hu/allasok/kulso/618880) – Milano (MI) · **67**
 - [Scaffalista](https://haszno.com/hu/allasok/kulso/547058) – Serravalle Scrivia (AL) · **65**
 
 ## Magna Financial (1)
@@ -5224,11 +5224,11 @@ Haszno Score: **66**/100
 
 ## Manpower PESARO Buozzi (3)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Impiegato / a ufficio logistica](https://haszno.com/hu/allasok/kulso/544754) – provincia di Pesaro Urbino · **68**
+- [Impiegato / a ufficio logistica](https://haszno.com/hu/allasok/kulso/544754) – provincia di Pesaro Urbino · **63**
 - [STAMPAGGIO](https://haszno.com/hu/allasok/kulso/544751) – provincia di Pesaro Urbino · **68**
-- [Assemblatore meccanico](https://haszno.com/hu/allasok/kulso/544745) – provincia di Pesaro Urbino · **68**
+- [Assemblatore meccanico](https://haszno.com/hu/allasok/kulso/544745) – provincia di Pesaro Urbino · **63**
 
 ## Manpower PESCHIERA BORROMEO (HUB) (3)
 
@@ -5919,13 +5919,13 @@ Haszno Score: **63**/100
 
 ## NHRG Agenzia per il lavoro - Filiale di Vicenza (5)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Elettricista per Sistemi di Sicurezza e Videosorveglianza](https://haszno.com/hu/allasok/kulso/653566) – Udine (UD) · **72**
 - [Operaio/a turnista tempo determinato - Castelgomberto (VI)](https://haszno.com/hu/allasok/kulso/653564) – Castelgomberto (VI) · **72**
 - [Operaio/a settore metalmeccanico - Lonigo (VI)](https://haszno.com/hu/allasok/kulso/653563) – Lonigo (VI) · **72**
-- [Operaio/a settore metalmeccanico - Lonigo (VI)](https://haszno.com/hu/allasok/kulso/565901) – Lonigo (VI) · **70**
-- [ADDETTO/A ALLO STAMPAGGIO tempo determinato - Castelgomberto (VI)](https://haszno.com/hu/allasok/kulso/555154) – Castelgomberto (VI) · **70**
+- [Operaio/a settore metalmeccanico - Lonigo (VI)](https://haszno.com/hu/allasok/kulso/565901) – Lonigo (VI) · **65**
+- [ADDETTO/A ALLO STAMPAGGIO tempo determinato - Castelgomberto (VI)](https://haszno.com/hu/allasok/kulso/555154) – Castelgomberto (VI) · **65**
 
 ## Oasi Lavoro Bologna (1)
 
@@ -6004,28 +6004,28 @@ Haszno Score: **59**/100
 
 ## Oggi Lavoro Spa Conegliano (20)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [ADDETTO/A MONTAGGIO](https://haszno.com/hu/allasok/kulso/556230) – Cordignano (TV) · **60**
-- [IMPIEGATO/A AMMINISTRATIVO/A](https://haszno.com/hu/allasok/kulso/556079) – San Vendemiano (TV) · **62**
-- [OPERAI/E DI PRODUZIONE E CONTROLLO QUALITÀ](https://haszno.com/hu/allasok/kulso/555750) – Vazzola (TV) · **62**
+- [ADDETTO/A MONTAGGIO](https://haszno.com/hu/allasok/kulso/556230) – Cordignano (TV) · **55**
+- [IMPIEGATO/A AMMINISTRATIVO/A](https://haszno.com/hu/allasok/kulso/556079) – San Vendemiano (TV) · **57**
+- [OPERAI/E DI PRODUZIONE E CONTROLLO QUALITÀ](https://haszno.com/hu/allasok/kulso/555750) – Vazzola (TV) · **57**
 - [IMPIEGATO/A CONTABILE](https://haszno.com/hu/allasok/kulso/555749) – Codognè (TV) · **57**
-- [IMPIEGATO/A BACK OFFICE](https://haszno.com/hu/allasok/kulso/555748) – Vittorio Veneto (TV) · **62**
-- [IMPIEGATO/A BACK OFFICE E CUSTOMER SERVICE](https://haszno.com/hu/allasok/kulso/555572) – San Vendemiano (TV) · **62**
-- [ADDETTA/O PULIZIE](https://haszno.com/hu/allasok/kulso/555569) – Mareno di Piave (TV) · **62**
+- [IMPIEGATO/A BACK OFFICE](https://haszno.com/hu/allasok/kulso/555748) – Vittorio Veneto (TV) · **57**
+- [IMPIEGATO/A BACK OFFICE E CUSTOMER SERVICE](https://haszno.com/hu/allasok/kulso/555572) – San Vendemiano (TV) · **57**
+- [ADDETTA/O PULIZIE](https://haszno.com/hu/allasok/kulso/555569) – Mareno di Piave (TV) · **57**
 - [OPERAIO/A](https://haszno.com/hu/allasok/kulso/555568) – Vazzola (TV) · **65**
 - [ADDETTO/A ALL'ASSEMBLAGGIO ELETTRICO E MECCANICO](https://haszno.com/hu/allasok/kulso/555263) – Vazzola (TV) · **55**
-- [MAGAZZINIERE/A](https://haszno.com/hu/allasok/kulso/555262) – San Vendemiano (TV) · **62**
-- [OPERAIO/A](https://haszno.com/hu/allasok/kulso/555161) – Orsago (TV) · **72**
-- [OPERAIO/A ATTREZZISTA](https://haszno.com/hu/allasok/kulso/555140) – San Vendemiano (TV) · **60**
-- [ADDETTO/A CONTROLLO QUALITA'](https://haszno.com/hu/allasok/kulso/555139) – San Vendemiano (TV) · **60**
-- [OPERAIO/A ADDETTO/A AL CARICO E SCARICO MACCHINARI](https://haszno.com/hu/allasok/kulso/554842) – Godega di Sant'Urbano (TV) · **60**
+- [MAGAZZINIERE/A](https://haszno.com/hu/allasok/kulso/555262) – San Vendemiano (TV) · **57**
+- [OPERAIO/A](https://haszno.com/hu/allasok/kulso/555161) – Orsago (TV) · **67**
+- [OPERAIO/A ATTREZZISTA](https://haszno.com/hu/allasok/kulso/555140) – San Vendemiano (TV) · **55**
+- [ADDETTO/A CONTROLLO QUALITA'](https://haszno.com/hu/allasok/kulso/555139) – San Vendemiano (TV) · **55**
+- [OPERAIO/A ADDETTO/A AL CARICO E SCARICO MACCHINARI](https://haszno.com/hu/allasok/kulso/554842) – Godega di Sant'Urbano (TV) · **55**
 - [ADDETTO/A ALLA SALDATURA](https://haszno.com/hu/allasok/kulso/554840) – Vittorio Veneto (TV) · **55**
-- [OPERAIO/A](https://haszno.com/hu/allasok/kulso/554838) – San Vendemiano (TV) · **70**
-- [OPERAI/E](https://haszno.com/hu/allasok/kulso/554682) – Vittorio Veneto (TV) · **72**
-- [MAGAZZINIERE/A](https://haszno.com/hu/allasok/kulso/554681) – San Pietro di Feletto (TV) · **60**
+- [OPERAIO/A](https://haszno.com/hu/allasok/kulso/554838) – San Vendemiano (TV) · **65**
+- [OPERAI/E](https://haszno.com/hu/allasok/kulso/554682) – Vittorio Veneto (TV) · **67**
+- [MAGAZZINIERE/A](https://haszno.com/hu/allasok/kulso/554681) – San Pietro di Feletto (TV) · **55**
 - [OPERATORE/OPERATRICE BORDO MACCHINA](https://haszno.com/hu/allasok/kulso/554672) – Orsago (TV) · **55**
-- [OPERATORE/OPERATRICE CNC](https://haszno.com/hu/allasok/kulso/554671) – Susegana (TV) · **62**
+- [OPERATORE/OPERATRICE CNC](https://haszno.com/hu/allasok/kulso/554671) – Susegana (TV) · **57**
 
 ## Oggi Lavoro Spa Cuorgnè (4)
 
@@ -6610,13 +6610,13 @@ Haszno Score: **57**/100
 
 ## Orienta Filiale di Roma Labicana (5)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [HSE Specialist](https://haszno.com/hu/allasok/kulso/617360) – Desio (MB) · **76**
 - [Magazziniere](https://haszno.com/hu/allasok/kulso/606012) – Monfalcone (GO) · **76**
 - [RUNNER DI NEGOZIO](https://haszno.com/hu/allasok/kulso/553550) – Valmontone (RM) · **62**
-- [TECNICO SANITARIO DI RADIOLOGIA MEDICA – Ales (OR)](https://haszno.com/hu/allasok/kulso/549620) – Ales (OR) · **68**
-- [AUTISTA AMBULANZA – Bosa (OR)](https://haszno.com/hu/allasok/kulso/549226) – Bosa (OR) · **68**
+- [TECNICO SANITARIO DI RADIOLOGIA MEDICA – Ales (OR)](https://haszno.com/hu/allasok/kulso/549620) – Ales (OR) · **63**
+- [AUTISTA AMBULANZA – Bosa (OR)](https://haszno.com/hu/allasok/kulso/549226) – Bosa (OR) · **63**
 
 ## Orienta Filiale di Rovereto (7)
 

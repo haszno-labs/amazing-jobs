@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-12,057 open jobs · 2,642 companies · Haszno Score 73/100 · 🆕 206 new in 24 h
+12,057 open jobs · 2,642 companies · Haszno Score 73/100 · 🆕 202 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (206)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (202)
 
 - [Erfaren barberare med gesällkompetens sökes](https://haszno.com/hu/allasok/kulso/743142) – Paragon Group AB – Halmstad · **77** · 🆕
 - [HR med fokus på Employer branding och arbetsmiljö](https://haszno.com/hu/allasok/kulso/743141) – Jobcom Sweden AB – Sweden · **65** · 🆕
@@ -48,7 +48,7 @@
 - [Distributionschaufförer C-kort till Södertälje](https://haszno.com/hu/allasok/kulso/739804) – WeStaff Sweden AB – Stockholm · **82** · 🆕
 - [Distributionsförare C-kort norra Stockholm](https://haszno.com/hu/allasok/kulso/739803) – WeStaff Sweden AB – Stockholm · **82** · 🆕
 - [Skolsköterska till grundskola Södertälje, 10 %](https://haszno.com/hu/allasok/kulso/739802) – Alltid Astrid AB – Södertälje · **82** · 🆕
-- … 166 more, marked 🆕 in the company list (all parts)
+- … 162 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -1522,8 +1522,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Tandhygienist till modern tandläkarmottagning i Johanneshov - Heltid/Deltid](https://haszno.com/hu/allasok/kulso/708867) – Stockholm · **80** · 🆕
-- [Tandhygienist - lördagar](https://haszno.com/hu/allasok/kulso/708863) – Stockholm · **80** · 🆕
+- [Tandhygienist till modern tandläkarmottagning i Johanneshov - Heltid/Deltid](https://haszno.com/hu/allasok/kulso/708867) – Stockholm · **80**
+- [Tandhygienist - lördagar](https://haszno.com/hu/allasok/kulso/708863) – Stockholm · **80**
 
 ## Åmåls kommun (1)
 
@@ -2233,10 +2233,10 @@ Haszno Score: **75**/100
 
 ## Avante AB (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Snickare /takläggare](https://haszno.com/hu/allasok/kulso/559358) – Sweden · **65**
-- [Mötesbokare](https://haszno.com/hu/allasok/kulso/559355) – Eskilstuna · **73**
+- [Snickare /takläggare](https://haszno.com/hu/allasok/kulso/559358) – Sweden · **63**
+- [Mötesbokare](https://haszno.com/hu/allasok/kulso/559355) – Eskilstuna · **71**
 
 ## Avarn Security AB (11)
 
@@ -3557,22 +3557,22 @@ Haszno Score: **75**/100
 
 ## Bumbli Group AB (14)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Konsultativ B2B-säljare AI-driven affärsjuridik](https://haszno.com/hu/allasok/kulso/586761) – Göteborg · **77**
-- [Cisco Networking consultant](https://haszno.com/hu/allasok/kulso/559353) – Stockholm · **77**
-- [First Line Team Lead, Stockholm](https://haszno.com/hu/allasok/kulso/559352) – Stockholm · **77**
-- [Försäljningschef Sverige (Country Lead) - Distans](https://haszno.com/hu/allasok/kulso/559351) – Sweden · **69**
-- [Solution Delivery Manager, Stockholm (Bromma)](https://haszno.com/hu/allasok/kulso/559350) – Stockholm · **77**
-- [IT Project Manager](https://haszno.com/hu/allasok/kulso/559349) – Stockholm · **77**
-- [Founder och VD, SEM as a Service](https://haszno.com/hu/allasok/kulso/559346) – Stockholm · **77**
-- [Junior affärsjurist kommersiell avtalsrätt](https://haszno.com/hu/allasok/kulso/559345) – Göteborg · **77**
-- [Embedded Systemutvecklare erfarenhet av hårdvara](https://haszno.com/hu/allasok/kulso/559344) – Stockholm · **77**
-- [Wireless Consultant - Göteborg/Malmö Hybrid](https://haszno.com/hu/allasok/kulso/559343) – Mölndal · **79**
-- [Fullstackutvecklare Stockholm - Hybrid](https://haszno.com/hu/allasok/kulso/559342) – Stockholm · **79**
-- [Data Engineer - Senior](https://haszno.com/hu/allasok/kulso/559341) – Stockholm · **79**
-- [Customer Success Advocate](https://haszno.com/hu/allasok/kulso/559340) – Stockholm · **77**
-- [Jurist - kommersiell avtalsrätt och bolagsrätt. Hybrid](https://haszno.com/hu/allasok/kulso/559339) – Göteborg · **79**
+- [Cisco Networking consultant](https://haszno.com/hu/allasok/kulso/559353) – Stockholm · **75**
+- [First Line Team Lead, Stockholm](https://haszno.com/hu/allasok/kulso/559352) – Stockholm · **75**
+- [Försäljningschef Sverige (Country Lead) - Distans](https://haszno.com/hu/allasok/kulso/559351) – Sweden · **67**
+- [Solution Delivery Manager, Stockholm (Bromma)](https://haszno.com/hu/allasok/kulso/559350) – Stockholm · **75**
+- [IT Project Manager](https://haszno.com/hu/allasok/kulso/559349) – Stockholm · **75**
+- [Founder och VD, SEM as a Service](https://haszno.com/hu/allasok/kulso/559346) – Stockholm · **75**
+- [Junior affärsjurist kommersiell avtalsrätt](https://haszno.com/hu/allasok/kulso/559345) – Göteborg · **75**
+- [Embedded Systemutvecklare erfarenhet av hårdvara](https://haszno.com/hu/allasok/kulso/559344) – Stockholm · **75**
+- [Wireless Consultant - Göteborg/Malmö Hybrid](https://haszno.com/hu/allasok/kulso/559343) – Mölndal · **77**
+- [Fullstackutvecklare Stockholm - Hybrid](https://haszno.com/hu/allasok/kulso/559342) – Stockholm · **77**
+- [Data Engineer - Senior](https://haszno.com/hu/allasok/kulso/559341) – Stockholm · **77**
+- [Customer Success Advocate](https://haszno.com/hu/allasok/kulso/559340) – Stockholm · **75**
+- [Jurist - kommersiell avtalsrätt och bolagsrätt. Hybrid](https://haszno.com/hu/allasok/kulso/559339) – Göteborg · **77**
 
 ## Burde Publishing AB (2)
 
@@ -6519,7 +6519,7 @@ Haszno Score: **72**/100
 
 ## Fortifikationsverket (19)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Specialist VVS - Linköping](https://haszno.com/hu/allasok/kulso/633103) – Linköping · **69**
 - [Specialist VVS - Eskilstuna](https://haszno.com/hu/allasok/kulso/633102) – Eskilstuna · **69**
@@ -6535,7 +6535,7 @@ Haszno Score: **69**/100
 - [Driftchef – centrala Stockholm](https://haszno.com/hu/allasok/kulso/574211) – Stockholm · **69**
 - [Drifttekniker - centrala Stockholm](https://haszno.com/hu/allasok/kulso/574210) – Stockholm · **69**
 - [Projektledare – Örebro](https://haszno.com/hu/allasok/kulso/574209) – Örebro · **69**
-- [Kundansvarig/ huvudman försvarsgren – Eskilstuna](https://haszno.com/hu/allasok/kulso/559359) – Eskilstuna · **69**
+- [Kundansvarig/ huvudman försvarsgren – Eskilstuna](https://haszno.com/hu/allasok/kulso/559359) – Eskilstuna · **67**
 - [Markprojektör - Eskilstuna](https://haszno.com/hu/allasok/kulso/542920) – Eskilstuna · **67**
 - [Gruppchef IT-drift - Eskilstuna](https://haszno.com/hu/allasok/kulso/542845) – Eskilstuna · **67**
 - [Säkerhetsskyddsspecialist - Eskilstuna](https://haszno.com/hu/allasok/kulso/541626) – Eskilstuna · **67**

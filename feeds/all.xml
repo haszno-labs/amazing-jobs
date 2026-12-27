@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/all.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T21:11:49.790Z</updated>
+  <updated>2026-12-27T22:11:58.568Z</updated>
+  <entry>
+    <title>AI Centre of Excellence, Full-Stack Engineer (Generative AI) – KPMG Singapore</title>
+    <id>https://haszno.com/hu/allasok/kulso/744251</id>
+    <link href="https://haszno.com/hu/allasok/kulso/744251"/>
+    <published>2026-12-27T21:44:41.158Z</published>
+    <updated>2026-12-27T21:44:41.158Z</updated>
+    <summary>Haszno Score 65/100</summary>
+  </entry>
   <entry>
     <title>Senior AI/ML Engineer - Agentic AI – SAP</title>
     <id>https://haszno.com/hu/allasok/kulso/743710</id>
@@ -397,13 +405,5 @@
     <published>2026-12-27T16:44:59.523Z</published>
     <updated>2026-12-27T16:44:59.523Z</updated>
     <summary>Lake Mary, FL · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Junior Engineer next-generation Customer Solutions – Deloitte</title>
-    <id>https://haszno.com/hu/allasok/kulso/740345</id>
-    <link href="https://haszno.com/hu/allasok/kulso/740345"/>
-    <published>2026-12-27T16:44:59.516Z</published>
-    <updated>2026-12-27T16:44:59.516Z</updated>
-    <summary>Amsterdam, North Holland, Netherlands · remote · Haszno Score 80/100</summary>
   </entry>
 </feed>

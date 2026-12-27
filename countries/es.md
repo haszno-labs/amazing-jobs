@@ -17,9 +17,9 @@
 
 ## 1NCE (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Sr. Account Executive - Spain (all)](https://haszno.com/hu/allasok/kulso/569250) – Spain · **65**
+- [Sr. Account Executive - Spain (all)](https://haszno.com/hu/allasok/kulso/569250) – Spain · **63**
 
 ## 011h (1)
 
@@ -252,9 +252,9 @@ Haszno Score: **76**/100
 
 ## Fistrek (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Spain · **65**
+- [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Spain · **63**
 
 ## Foundever (1)
 
@@ -423,7 +423,7 @@ Haszno Score: **73**/100
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Spain · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Spain · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **72**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **72**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Spain · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Spain · **70**
 

@@ -1,16 +1,15 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-449 open jobs · 264 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+450 open jobs · 265 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Büfé eladó](https://haszno.com/hu/allasok/kulso/740987) – Helo Kft. – Szeged · **78** · 🆕
 - [Indoor sales](https://haszno.com/hu/allasok/kulso/741040) – World Express Freight Kft. – Szolnok · **78** · 🆕
 - [Sales Manager - Hungary and Bulgaria](https://haszno.com/hu/allasok/kulso/735199) – DNV – Budapest · **74** · 🆕
 - [Director of Sales](https://haszno.com/hu/allasok/kulso/727290) – Four Seasons – Budapest · **76** · 🆕
-- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Teya – Székesfehérvár · **81** · 🆕
 - [Sales Associate](https://haszno.com/hu/allasok/kulso/737581) – Michael Kors – Budapest · **75** · 🆕
 - [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/737580) – Shell Pécs Zsolnay Vilmos utca 4. – Pécs · **78** · 🆕
 
@@ -284,10 +283,10 @@ Haszno Score: **84**/100
 
 ## CEE Chamber (2)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – Debrecen · **76**
-- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – Debrecen · **76**
+- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – Debrecen · **71**
+- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – Debrecen · **71**
 
 ## Cfb Consulting Zrt. (1)
 
@@ -933,6 +932,12 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [Kereskedelmi asszisztens (részmunkaidős)](https://haszno.com/hu/allasok/kulso/507759) – Budapest · **73**
+
+## Levi Strauss &amp; Co. (1)
+
+Haszno Score: **69**/100
+
+- [Sales Stylist](https://haszno.com/hu/allasok/kulso/744238) – Polgár · **69**
 
 ## Libri (1)
 
@@ -1606,7 +1611,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **85**/100
 
-- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **81** · 🆕
+- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **81**
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/583566) – Budapest · remote · **98**
 - [Független Értékesítő - Nagykanizsa](https://haszno.com/hu/allasok/kulso/583511) – Nagykanizsa District · **80**
 - [Területi Értékesítő - Tatabánya](https://haszno.com/hu/allasok/kulso/183932) – Győr · **89**

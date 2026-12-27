@@ -92,9 +92,9 @@ Haszno Score: **60**/100
 
 ## KOPEX TRANS s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Administrativny pracovnik/pracovníčka v dopravnej spolocnosti](https://haszno.com/hu/allasok/kulso/595265) – Nové Mesto nad Váhom · **66**
+- [Administrativny pracovnik/pracovníčka v dopravnej spolocnosti](https://haszno.com/hu/allasok/kulso/595265) – Nové Mesto nad Váhom · **61**
 
 ## Lekárne Dr.Max (1)
 
@@ -190,9 +190,9 @@ Haszno Score: **77**/100
 
 ## ROIVIS.sk (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [IT / AI analytik a integrátor – účtovníctvo, dáta, ERP (m/ž)](https://haszno.com/hu/allasok/kulso/595161) – Ľudmily Podjavorinskej 5, Nové Mesto nad Váhom · **64**
+- [IT / AI analytik a integrátor – účtovníctvo, dáta, ERP (m/ž)](https://haszno.com/hu/allasok/kulso/595161) – Ľudmily Podjavorinskej 5, Nové Mesto nad Váhom · **59**
 
 ## Slovenské elektrárne, a.s. (1)
 
@@ -202,9 +202,9 @@ Haszno Score: **77**/100
 
 ## SP Moulding Slovakia s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Nastavovač/nastavovačka vstrekovacích lisov](https://haszno.com/hu/allasok/kulso/595270) – Trenčianska, Nové Mesto nad Váhom · **68**
+- [Nastavovač/nastavovačka vstrekovacích lisov](https://haszno.com/hu/allasok/kulso/595270) – Trenčianska, Nové Mesto nad Váhom · **63**
 
 ## STAJAN Slovakia, s.r.o. (6)
 
@@ -251,7 +251,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **72**/100
 
-- [Koordinátor/ka logistiky](https://haszno.com/hu/allasok/kulso/596096) – Nové Mesto nad Váhom · **67**
+- [Koordinátor/ka logistiky](https://haszno.com/hu/allasok/kulso/596096) – Nové Mesto nad Váhom · **62**
 - [Testovací inžinier/ka pre nové projekty §22](https://haszno.com/hu/allasok/kulso/592790) – Nové Mesto nad Váhom · **67**
 - [Procesný inžinier - elektrotechnik](https://haszno.com/hu/allasok/kulso/592712) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **67**
 - [Thermal Engineer for R&amp;D](https://haszno.com/hu/allasok/kulso/587967) – Nové Mesto nad Váhom · **73**

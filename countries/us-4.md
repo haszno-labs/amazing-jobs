@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,523 open jobs · 6,699 companies · Haszno Score 72/100 · 🆕 131 new in 24 h
+9,523 open jobs · 6,699 companies · Haszno Score 72/100 · 🆕 130 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -743,10 +743,10 @@ Haszno Score: **63**/100
 
 ## Symetra (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Commercial Mortgage Loan Servicing Manager – Remote](https://haszno.com/hu/allasok/kulso/569232) – United States · **68**
-- [Unit Manager - Retirement Inforce - Remote](https://haszno.com/hu/allasok/kulso/569218) – United States · **68**
+- [Commercial Mortgage Loan Servicing Manager – Remote](https://haszno.com/hu/allasok/kulso/569232) – United States · **66**
+- [Unit Manager - Retirement Inforce - Remote](https://haszno.com/hu/allasok/kulso/569218) – United States · **66**
 
 ## Symetri (1)
 
@@ -931,9 +931,9 @@ Haszno Score: **74**/100
 
 ## Tactacam (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Performance &amp; Talent Management Director](https://haszno.com/hu/allasok/kulso/569288) – United States · **65**
+- [Performance &amp; Talent Management Director](https://haszno.com/hu/allasok/kulso/569288) – United States · **63**
 
 ## Tailscale (5)
 
@@ -2188,9 +2188,9 @@ Haszno Score: **65**/100
 
 ## Tipalti (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Director, Customer Onboarding](https://haszno.com/hu/allasok/kulso/569228) – United States · **65**
+- [Director, Customer Onboarding](https://haszno.com/hu/allasok/kulso/569228) – United States · **63**
 
 ## Tipton Farms Inc (1)
 
@@ -2219,9 +2219,9 @@ Haszno Score: **77**/100
 
 ## Tithely (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Product Designer](https://haszno.com/hu/allasok/kulso/569306) – United States · **70**
+- [Product Designer](https://haszno.com/hu/allasok/kulso/569306) – United States · **68**
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/534010) – United States · **68**
 
 ## Titmus Family Farms, LLC (1)
@@ -2300,9 +2300,9 @@ Haszno Score: **69**/100
 
 ## TNAA &amp;amp; TotalMed (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Recruiter - Life Sciences](https://haszno.com/hu/allasok/kulso/569245) – United States · **65**
+- [Recruiter - Life Sciences](https://haszno.com/hu/allasok/kulso/569245) – United States · **63**
 
 ## TND Farms (1)
 
@@ -2711,9 +2711,9 @@ Haszno Score: **64**/100
 
 ## Travoom (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Principal Blockchain, Payments, Gambling &amp; Exchange Architect Rust](https://haszno.com/hu/allasok/kulso/569258) – United States · **65**
+- [Principal Blockchain, Payments, Gambling &amp; Exchange Architect Rust](https://haszno.com/hu/allasok/kulso/569258) – United States · **63**
 
 ## Trawler Emmanuel, Inc. (1)
 
@@ -3599,9 +3599,9 @@ Haszno Score: **68**/100
 
 ## UOH UPS Inc (Ohio) (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Admin Assoc II Brokerage Tue-Fri 8a-430p Sat 7a-330p REMOTE LOCAL](https://haszno.com/hu/allasok/kulso/569199) – United States · **76**
+- [Admin Assoc II Brokerage Tue-Fri 8a-430p Sat 7a-330p REMOTE LOCAL](https://haszno.com/hu/allasok/kulso/569199) – United States · **74**
 - [Admin Assoc II Brokerage Tue-Fri 9a-530p Sat 7a-330p REMOTE LOCAL](https://haszno.com/hu/allasok/kulso/569176) – United States · **76**
 
 ## UpGuard (1)
@@ -5516,9 +5516,9 @@ Haszno Score: **67**/100
 
 ## Wix (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Account Executive, Mid Market - Base44](https://haszno.com/hu/allasok/kulso/569235) – United States · **65**
+- [Account Executive, Mid Market - Base44](https://haszno.com/hu/allasok/kulso/569235) – United States · **63**
 
 ## Wixom Livestock LLC (1)
 

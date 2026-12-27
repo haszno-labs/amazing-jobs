@@ -73,9 +73,9 @@ Haszno Score: **70**/100
 
 ## Respond.io (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Account Manager (APAC - Mandarin Speaker)](https://haszno.com/hu/allasok/kulso/569257) – Malaysia · **75**
+- [Account Manager (APAC - Mandarin Speaker)](https://haszno.com/hu/allasok/kulso/569257) – Malaysia · **73**
 
 ## SEAhub Asia (2)
 

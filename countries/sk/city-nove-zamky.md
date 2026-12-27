@@ -12,9 +12,9 @@ Haszno Score: **75**/100
 
 ## ADOS NÁDEJ NOVÉ ZÁMKY s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/596066) – Nové Zámky · **63**
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/596066) – Nové Zámky · **58**
 
 ## Armáda spásy na Slovensku (1)
 
@@ -49,9 +49,9 @@ Haszno Score: **77**/100
 
 ## Centrum oka, V-VISION, s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Zdravotná sestra do ambulancie](https://haszno.com/hu/allasok/kulso/596080) – Nové Zámky · **64**
+- [Zdravotná sestra do ambulancie](https://haszno.com/hu/allasok/kulso/596080) – Nové Zámky · **59**
 
 ## CIKAUTXO SK s.r.o. (1)
 
@@ -211,9 +211,9 @@ Haszno Score: **72**/100
 
 ## PEMAZ Slovakia s. r. o. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Administratívny pracovník](https://haszno.com/hu/allasok/kulso/595347) – Nové Zámky · **58**
+- [Administratívny pracovník](https://haszno.com/hu/allasok/kulso/595347) – Nové Zámky · **53**
 
 ## Peter Juhás - AUTODOPRAVA, s.r.o. (2)
 
@@ -263,9 +263,9 @@ Haszno Score: **79**/100
 
 ## TEDi Betriebs s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Predavač / Pokladník (M/Ž) maloobchodnej predajne TEDi - Nové Zámky (OC Castinomia) - skrátený úväzok 20 hod/týž.](https://haszno.com/hu/allasok/kulso/596015) – Nové Zámky · **73**
+- [Predavač / Pokladník (M/Ž) maloobchodnej predajne TEDi - Nové Zámky (OC Castinomia) - skrátený úväzok 20 hod/týž.](https://haszno.com/hu/allasok/kulso/596015) – Nové Zámky · **68**
 
 ## TERNO real estate s.r.o. (1)
 

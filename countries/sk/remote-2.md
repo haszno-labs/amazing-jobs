@@ -1,36 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,372 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+3,371 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Vantage Point (1)
-
-Haszno Score: **69**/100
-
-- [Business Development Representative - Central &amp; Eastern Europe](https://haszno.com/hu/allasok/kulso/679094) – remote · **69**
-
-## Vantive Health LLC (1)
-
-Haszno Score: **82**/100
-
-- [Senior Medical Affairs Manager EMEA – Acute Therapies (w/m/d)](https://haszno.com/hu/allasok/kulso/650374) – remote · **82**
-
-## VB Spine, LLC (1)
-
-Haszno Score: **82**/100
-
-- [Senior JD Edwards Analyst](https://haszno.com/hu/allasok/kulso/442097) – remote · **82**
-
-## vCluster Labs (1)
-
-Haszno Score: **71**/100
-
-- [EMEA Partnerships &amp; Ecosystems Leader](https://haszno.com/hu/allasok/kulso/225198) – remote · **71**
 
 ## Veeva Systems (40)
 

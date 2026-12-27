@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-390 open jobs · 227 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+390 open jobs · 227 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Unicredit Bank Zrt. – Pécs · **85** · 🆕
 - [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Unicredit Bank Zrt. – Tatabánya · **85** · 🆕
@@ -12,7 +12,6 @@
 - [Junior könyvelő](https://haszno.com/hu/allasok/kulso/741024) – Extor Holding Kft. – Budaörs · **78** · 🆕
 - [Országos kontroller](https://haszno.com/hu/allasok/kulso/727288) – HEINEKEN Hungária – Budapest · **77** · 🆕
 - [Controller (f/m/d)](https://haszno.com/hu/allasok/kulso/723941) – Axpo Group – Budapest · **71** · 🆕
-- [Collection &amp; Retention Lead – INSURANCE](https://haszno.com/hu/allasok/kulso/708712) – UNIQA Biztosító – Budapest · **80** · 🆕
 
 ## ABBYY (15)
 
@@ -1410,7 +1409,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Collection &amp; Retention Lead – INSURANCE](https://haszno.com/hu/allasok/kulso/708712) – Budapest · **80** · 🆕
+- [Collection &amp; Retention Lead – INSURANCE](https://haszno.com/hu/allasok/kulso/708712) – Budapest · **80**
 
 ## Vaci Varosfejleszto Kft. (1)
 

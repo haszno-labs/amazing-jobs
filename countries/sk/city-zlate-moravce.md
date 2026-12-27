@@ -35,9 +35,9 @@ Haszno Score: **79**/100
 
 ## Bauer Gear Motor Slovakia s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/595204) – Továrenská 49, Zlaté Moravce · **68**
+- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/595204) – Továrenská 49, Zlaté Moravce · **63**
 
 ## DEFTA SLOVAKIA s.r.o. (2)
 

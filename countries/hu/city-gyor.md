@@ -1,13 +1,12 @@
 # Győr · Hungary – Magyarország
 
-69 open jobs · 50 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+69 open jobs · 50 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Supply chain team leader](https://haszno.com/hu/allasok/kulso/741084) – Tk Accelis Materials Hungary Zrt. – Győr · **78** · 🆕
-- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – DS Smith – Győr · **80** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -56,10 +55,10 @@ Haszno Score: **75**/100
 
 ## Borondy Zsuzsanna Erzsebet (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **66**
-- [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Győr · **68**
+- [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Győr · **66**
 
 ## Ceres Zrt. (1)
 
@@ -90,7 +89,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **80** · 🆕
+- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **80**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
@@ -222,9 +221,9 @@ Haszno Score: **86**/100
 
 ## Matusz Vad Zrt. (3)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **90**
+- [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **85**
 - [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **83**
 - [Adatbázis fejlesztő](https://haszno.com/hu/allasok/kulso/324369) – Győr · **78**
 

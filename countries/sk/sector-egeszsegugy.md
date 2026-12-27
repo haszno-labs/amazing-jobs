@@ -41,9 +41,9 @@ Haszno Score: **65**/100
 
 ## ADOS NÁDEJ NOVÉ ZÁMKY s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/596066) – Nové Zámky · **63**
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/596066) – Nové Zámky · **58**
 
 ## ADOS Partizánske, s.r.o. (1)
 
@@ -91,9 +91,9 @@ Haszno Score: **60**/100
 
 ## ALENSA s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Optometrista/Optometristka](https://haszno.com/hu/allasok/kulso/595302) – Pribinova, Bratislava · **66**
+- [Optometrista/Optometristka](https://haszno.com/hu/allasok/kulso/595302) – Pribinova, Bratislava · **61**
 
 ## Alexia creative Liptov s.r.o. (1)
 
@@ -169,9 +169,9 @@ Haszno Score: **69**/100
 
 ## Centrum oka, V-VISION, s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Zdravotná sestra do ambulancie](https://haszno.com/hu/allasok/kulso/596080) – Nové Zámky · **64**
+- [Zdravotná sestra do ambulancie](https://haszno.com/hu/allasok/kulso/596080) – Nové Zámky · **59**
 
 ## Centrum sociálnych služieb Ľadoveň (1)
 
@@ -447,9 +447,9 @@ Haszno Score: **74**/100
 
 ## Hospic Milosrdných sestier (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Praktická sestra/zdravotnícky asistent](https://haszno.com/hu/allasok/kulso/595198) – Súvoz 739, Kubrá, Trenčín · **62**
+- [Praktická sestra/zdravotnícky asistent](https://haszno.com/hu/allasok/kulso/595198) – Súvoz 739, Kubrá, Trenčín · **57**
 
 ## iClinic plus s.r.o. (1)
 
@@ -501,10 +501,10 @@ Haszno Score: **72**/100
 
 ## LEXUM Slovakia s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Zdravotná/ý sestra/brat do detskej očnej ambulancie](https://haszno.com/hu/allasok/kulso/633383) – Martin · **82**
-- [Staňte sa súčasťou nášho tímu – pozícia zdravotná sestra/zdravotný brat](https://haszno.com/hu/allasok/kulso/595189) – Trenčín · **73**
+- [Staňte sa súčasťou nášho tímu – pozícia zdravotná sestra/zdravotný brat](https://haszno.com/hu/allasok/kulso/595189) – Trenčín · **68**
 
 ## Lienka DD, n.o. (1)
 
@@ -717,9 +717,9 @@ Haszno Score: **66**/100
 
 ## Poliklinika Trenčianska s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Zdravotná sestra/ zdravotný brat](https://haszno.com/hu/allasok/kulso/576878) – Poliklinika Trenčianska, Trenčianska 53/B, Bratislava · **62**
+- [Zdravotná sestra/ zdravotný brat](https://haszno.com/hu/allasok/kulso/576878) – Poliklinika Trenčianska, Trenčianska 53/B, Bratislava · **57**
 
 ## PRAKTIKMED, spol. s r.o. (1)
 
@@ -1035,10 +1035,10 @@ Haszno Score: **59**/100
 
 ## ZOOM optika, s. r. o. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Optometristka/Optometrista](https://haszno.com/hu/allasok/kulso/595012) – ZOOM optika, s. r. o., Žitná, Bratislava · **65**
-- [Optometristka/Optometrista](https://haszno.com/hu/allasok/kulso/549370) – ZOOM optika, s. r. o., Žitná, Bratislava · **65**
+- [Optometristka/Optometrista](https://haszno.com/hu/allasok/kulso/595012) – ZOOM optika, s. r. o., Žitná, Bratislava · **60**
+- [Optometristka/Optometrista](https://haszno.com/hu/allasok/kulso/549370) – ZOOM optika, s. r. o., Žitná, Bratislava · **60**
 
 ## ZOS Krajné, n.o. (2)
 

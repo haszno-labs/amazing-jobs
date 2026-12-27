@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-420 open jobs · 255 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+420 open jobs · 255 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Business Development Manager, Field Service](https://haszno.com/hu/allasok/kulso/742021) – Geotab – Canada · remote · **78** · 🆕
 - [Manager, Privacy](https://haszno.com/hu/allasok/kulso/735210) – Cogeco Connexion – Montreal, Quebec, Canada · **78** · 🆕
@@ -20,7 +20,6 @@
 - [Senior IT Manager](https://haszno.com/hu/allasok/kulso/737418) – PolicyMe – Canada · remote · **80** · 🆕
 - [Technical Consultant, D365 Finance &amp; Operations](https://haszno.com/hu/allasok/kulso/737420) – Long View Systems – Canada · remote · **74** · 🆕
 - [Implementations Configuration Specialist - Canada](https://haszno.com/hu/allasok/kulso/737433) – AutoFi – Canada · remote · **80** · 🆕
-- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/708722) – PSP Investments \| Investissements PSP – Montreal, Quebec, Canada · **69** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -936,9 +935,9 @@ Haszno Score: **70**/100
 
 ## LocalEyes (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Translator with ENGLISH CANADIAN \[Job Vacancy ID\: ST7\]](https://haszno.com/hu/allasok/kulso/569243) – Canada · **72**
+- [Translator with ENGLISH CANADIAN \[Job Vacancy ID\: ST7\]](https://haszno.com/hu/allasok/kulso/569243) – Canada · **70**
 
 ## Long View Systems (4)
 
@@ -1238,7 +1237,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **69**/100
 
-- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/708722) – Montreal, Quebec, Canada · **69** · 🆕
+- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/708722) – Montreal, Quebec, Canada · **69**
 
 ## PurposeMed (1)
 
@@ -1306,7 +1305,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **72**/100
 
-- [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/569301) – Canada · **77**
+- [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/569301) – Canada · **75**
 - [Senior Applied Scientist](https://haszno.com/hu/allasok/kulso/551655) – Canada · **70**
 - [Senior Software Engineer I](https://haszno.com/hu/allasok/kulso/521306) – Canada · **70**
 
@@ -1490,14 +1489,14 @@ Haszno Score: **74**/100
 
 ## Thomson Reuters (7)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/674139) – Toronto, Ontario, Canada · **78**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Toronto, Ontario, Canada · **78**
 - [Staff Software Engineer - AI](https://haszno.com/hu/allasok/kulso/663826) – Toronto, Ontario, Canada · **78**
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Toronto, Ontario, Canada · **80**
 - [Lead Software Engineer – Applied AI- (FDE)](https://haszno.com/hu/allasok/kulso/623047) – Toronto, Ontario, Canada · **77**
-- [Staff Software Engineer - AI I](https://haszno.com/hu/allasok/kulso/610167) – Toronto, Ontario, Canada · **78**
+- [Staff Software Engineer - AI I](https://haszno.com/hu/allasok/kulso/610167) – Toronto, Ontario, Canada · **73**
 - [Staff Software Engineer - AI II](https://haszno.com/hu/allasok/kulso/558379) – Toronto, Ontario, Canada · **71**
 
 ## Thumbtack (1)

@@ -1,13 +1,12 @@
 # Székesfehérvár · Hungary – Magyarország
 
-81 open jobs · 56 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+81 open jobs · 56 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Agromilk Co. ltd. – Székesfehérvár · **85** · 🆕
-- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Teya – Székesfehérvár · **81** · 🆕
 - [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Grundfos Pumps – Székesfehérvár · **75** · 🆕
 
 ## A Credit Kft. (1)
@@ -324,7 +323,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **84**/100
 
-- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **81** · 🆕
+- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **81**
 - [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/44077) – Székesfehérvár · **86**
 
 ## Teya Hungary Zrt. (1)

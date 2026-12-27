@@ -155,6 +155,6 @@ Haszno Score: **81**/100
 
 ## Zbor väzenskej a justičnej stráže (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Pedagóg/pedagogička oddelenia výkonu väzby a výkonu trestu v ÚVV a ÚVTOS Banská Bystrica](https://haszno.com/hu/allasok/kulso/595193) – Banská Bystrica · **58**
+- [Pedagóg/pedagogička oddelenia výkonu väzby a výkonu trestu v ÚVV a ÚVTOS Banská Bystrica](https://haszno.com/hu/allasok/kulso/595193) – Banská Bystrica · **53**

@@ -228,9 +228,9 @@ Haszno Score: **62**/100
 
 ## Scheuch s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/579177) – Prievidza · **77**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/579177) – Prievidza · **72**
 - [Welder (Zvárač/ka -zámočník/čka)](https://haszno.com/hu/allasok/kulso/555894) – Prievidza · **78**
 - [Technical worker (CNC - Laser) - 3 zmenná prevádzka](https://haszno.com/hu/allasok/kulso/548760) – Prievidza · **80**
 

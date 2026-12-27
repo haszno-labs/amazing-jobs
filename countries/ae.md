@@ -140,9 +140,9 @@ Haszno Score: **71**/100
 
 ## NVIDIA (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Solutions Architect - AI Factory, North Africa](https://haszno.com/hu/allasok/kulso/569214) – United Arab Emirates · **72**
+- [Solutions Architect - AI Factory, North Africa](https://haszno.com/hu/allasok/kulso/569214) – United Arab Emirates · **70**
 
 ## techcarrot (1)
 

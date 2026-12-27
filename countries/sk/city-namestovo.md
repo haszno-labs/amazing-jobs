@@ -63,9 +63,9 @@ Haszno Score: **71**/100
 
 ## PRIMAWOOD s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Samostatná účtovníčka / účtovník](https://haszno.com/hu/allasok/kulso/595266) – Námestovo · **68**
+- [Samostatná účtovníčka / účtovník](https://haszno.com/hu/allasok/kulso/595266) – Námestovo · **63**
 
 ## Yanfeng International Automotive Technology Slovakia s.r.o. (2)
 

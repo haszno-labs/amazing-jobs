@@ -528,9 +528,9 @@ Haszno Score: **73**/100
 
 ## SupportYourApp (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **72**
+- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **70**
 - [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **70**
 
 ## Sweetcarolinatravels (1)

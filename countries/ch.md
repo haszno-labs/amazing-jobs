@@ -427,7 +427,7 @@ Haszno Score: **72**/100
 
 ## yellowshark AG (2)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Zimmermann / Schreiner (Tesár / Stolár) Švajčiarsko](https://haszno.com/hu/allasok/kulso/609198) – Max-Högger-Strasse 2, Zürich, Švajčiarsko · **71**
-- [Zimmermann / Schreiner (Tesár / Stolár) Švajčiarsko](https://haszno.com/hu/allasok/kulso/549577) – Max-Högger-Strasse 2, Zürich, Švajčiarsko · **71**
+- [Zimmermann / Schreiner (Tesár / Stolár) Švajčiarsko](https://haszno.com/hu/allasok/kulso/609198) – Max-Högger-Strasse 2, Zürich, Švajčiarsko · **66**
+- [Zimmermann / Schreiner (Tesár / Stolár) Švajčiarsko](https://haszno.com/hu/allasok/kulso/549577) – Max-Högger-Strasse 2, Zürich, Švajčiarsko · **66**

@@ -571,9 +571,9 @@ Haszno Score: **80**/100
 
 ## Skin + Me (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [German-Speaking Lead / Founding Doctor - Hungary based](https://haszno.com/hu/allasok/kulso/589016) – Hungary · remote · **76**
+- [German-Speaking Lead / Founding Doctor - Hungary based](https://haszno.com/hu/allasok/kulso/589016) – Hungary · remote · **74**
 
 ## Sobi (1)
 

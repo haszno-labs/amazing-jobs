@@ -1,6 +1,6 @@
 # Ružinov · Slovakia – Szlovákia
 
-96 open jobs · 78 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+96 open jobs · 78 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,9 +23,9 @@ Haszno Score: **80**/100
 
 ## ATOPS Development Services s. r. o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Finančno-účtovný špecialista](https://haszno.com/hu/allasok/kulso/595168) – Mlynské nivy 48, Ružinov · **63**
+- [Finančno-účtovný špecialista](https://haszno.com/hu/allasok/kulso/595168) – Mlynské nivy 48, Ružinov · **58**
 - [Prípravár stavieb](https://haszno.com/hu/allasok/kulso/594736) – Mlynské nivy 48, Ružinov · **65**
 
 ## AUTO - IMPEX spol. s r.o. (1)
@@ -66,9 +66,9 @@ Haszno Score: **74**/100
 
 ## Bombay Express Bratislava, s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Obsluha/pokladník/pokladníčka do prevádzky Bombay Express Nivy](https://haszno.com/hu/allasok/kulso/609214) – Nivy, Mlynské nivy, Ružinov · **62**
+- [Obsluha/pokladník/pokladníčka do prevádzky Bombay Express Nivy](https://haszno.com/hu/allasok/kulso/609214) – Nivy, Mlynské nivy, Ružinov · **57**
 
 ## Bratislavský samosprávny kraj (1)
 
@@ -159,9 +159,9 @@ Haszno Score: **67**/100
 
 ## EUROHOTEL a.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Kongresová Čašníčka / Kongresový Čašník - Hotel NH Bratislava Gate One \*\*\*\*](https://haszno.com/hu/allasok/kulso/596014) – Ambrušova 7, Ružinov · **70**
+- [Kongresová Čašníčka / Kongresový Čašník - Hotel NH Bratislava Gate One \*\*\*\*](https://haszno.com/hu/allasok/kulso/596014) – Ambrušova 7, Ružinov · **65**
 
 ## FINEST TOBACCO INTERNATIONAL GROUP s. r. o. (1)
 
@@ -278,9 +278,9 @@ Haszno Score: **67**/100
 
 ## MOVYS, a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Elektrotechnik s vášňou pre technológie - medior (BA) - M/Ž](https://haszno.com/hu/allasok/kulso/609197) – Piesočná 502/7, Ružinov · **75**
+- [Elektrotechnik s vášňou pre technológie - medior (BA) - M/Ž](https://haszno.com/hu/allasok/kulso/609197) – Piesočná 502/7, Ružinov · **70**
 
 ## Mueller Drogérie Slovensko s. r. o. (1)
 
@@ -304,9 +304,9 @@ Haszno Score: **79**/100
 
 ## Orot Bratislava s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Global Devices Operations Manager](https://haszno.com/hu/allasok/kulso/609210) – Ružinov · **62**
+- [Global Devices Operations Manager](https://haszno.com/hu/allasok/kulso/609210) – Ružinov · **57**
 
 ## Parfumerie Douglas Slovensko, s.r.o. (2)
 
@@ -329,9 +329,9 @@ Haszno Score: **72**/100
 
 ## ProPark Slovensko s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Technik pre správu parkovacích systémov a prevádzok](https://haszno.com/hu/allasok/kulso/609182) – Trnavská cesta 6, Ružinov · **68**
+- [Technik pre správu parkovacích systémov a prevádzok](https://haszno.com/hu/allasok/kulso/609182) – Trnavská cesta 6, Ružinov · **63**
 
 ## ProSmile Clinic, s. r. o. (3)
 
@@ -343,9 +343,9 @@ Haszno Score: **68**/100
 
 ## PUELLAvone s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Odborný predajca / Odborná predajkyňa do nášho voňavého sveta PUELLA v Bratislave](https://haszno.com/hu/allasok/kulso/595196) – Eurovea, Pribinova, Ružinov · **73**
+- [Odborný predajca / Odborná predajkyňa do nášho voňavého sveta PUELLA v Bratislave](https://haszno.com/hu/allasok/kulso/595196) – Eurovea, Pribinova, Ružinov · **68**
 
 ## SCHNEIDER ELECTRIC SLOVAKIA, spol. s r.o. (1)
 
@@ -441,9 +441,9 @@ Haszno Score: **69**/100
 
 ## ÚJV Řež, a. s. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Vedúci projektant/ka a Projektant/ka – stavebné odbory](https://haszno.com/hu/allasok/kulso/549350) – Plynárenská 5944/7A, Ružinov · **63**
+- [Vedúci projektant/ka a Projektant/ka – stavebné odbory](https://haszno.com/hu/allasok/kulso/549350) – Plynárenská 5944/7A, Ružinov · **58**
 
 ## Univerzitná nemocnica Bratislava (1)
 

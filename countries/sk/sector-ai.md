@@ -136,9 +136,9 @@ Haszno Score: **69**/100
 
 ## Lenovo (Slovakia) s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Staff Data &amp; AI Solutions Architect](https://haszno.com/hu/allasok/kulso/585729) – Bratislava · **75**
+- [Staff Data &amp; AI Solutions Architect](https://haszno.com/hu/allasok/kulso/585729) – Bratislava · **70**
 
 ## OHPEN Technology Slovakia, s.r.o. (2)
 
@@ -207,9 +207,9 @@ Haszno Score: **73**/100
 
 ## Synpulse Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Junior Data&amp; AI Engineer](https://haszno.com/hu/allasok/kulso/579286) – Bottova 2a, Bratislava · **79**
+- [Junior Data&amp; AI Engineer](https://haszno.com/hu/allasok/kulso/579286) – Bottova 2a, Bratislava · **74**
 
 ## Takeda (1)
 

@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-74 open jobs · 51 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+76 open jobs · 52 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – KPMG Singapore – Singapore · **65** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/739207) – SHIELD – Singapore · **65** · 🆕
 - [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – BJAK – Singapore · remote · **80** · 🆕
 - [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – GitLab – Singapore · remote · **83** · 🆕
@@ -159,6 +160,12 @@ Haszno Score: **71**/100
 
 - [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – Singapore · **71**
 
+## KPMG Singapore (1)
+
+Haszno Score: **65**/100
+
+- [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – Singapore · **65** · 🆕
+
 ## Market Leaders (1)
 
 Haszno Score: **65**/100
@@ -300,10 +307,11 @@ Haszno Score: **73**/100
 
 - [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **73**
 
-## TikTok (3)
+## TikTok (4)
 
 Haszno Score: **68**/100
 
+- [Machine Learning Engineer, Monetization Data Alignment](https://haszno.com/hu/allasok/kulso/744245) – Singapore · **68**
 - [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – Singapore · **68**
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – Singapore · **68**
 - [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – Singapore · **68**

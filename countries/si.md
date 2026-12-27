@@ -634,17 +634,17 @@ Haszno Score: **61**/100
 - [Operater tehnološkega procesa m/ž/d](https://haszno.com/hu/allasok/kulso/543984) – Podravska · **62**
 - [Delavec v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/543709) – Gorenjska · **62**
 - [Pomožni delavec v skladišču m/ž/d](https://haszno.com/hu/allasok/kulso/543708) – Jugovzhodna Slovenija · **62**
-- [Ličar m/ž/d](https://haszno.com/hu/allasok/kulso/543251) – Gorenjska · **62**
-- [Elektro vzdrževalec m/ž/d](https://haszno.com/hu/allasok/kulso/543250) – Gorenjska · **62**
+- [Ličar m/ž/d](https://haszno.com/hu/allasok/kulso/543251) – Gorenjska · **57**
+- [Elektro vzdrževalec m/ž/d](https://haszno.com/hu/allasok/kulso/543250) – Gorenjska · **57**
 - [Samostojni kuhar v 1 izmeni m/ž/d](https://haszno.com/hu/allasok/kulso/543247) – Savinjska · **62**
-- [Nastavljavec strojev m/ž/d](https://haszno.com/hu/allasok/kulso/543246) – Primorsko-notranjska · **62**
-- [Delilec hrane v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/541933) – Savinjska · **62**
-- [Operater 2 izmeni m/ž/d](https://haszno.com/hu/allasok/kulso/541932) – Gorenjska · **62**
-- [OPERATER V PROIZVODNJI m/ž/d](https://haszno.com/hu/allasok/kulso/541931) – Gorenjska · **62**
-- [Nastavljavec strojev m/ž/d](https://haszno.com/hu/allasok/kulso/541930) – Primorsko-notranjska · **62**
-- [Delo s stroji v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/541928) – Gorenjska · **62**
-- [Operater stroja v 2 izmenah m/ž/d](https://haszno.com/hu/allasok/kulso/541922) – Gorenjska · **62**
-- [Skladiščnik - Viličarist m/ž/d](https://haszno.com/hu/allasok/kulso/541921) – Pomurska · **62**
+- [Nastavljavec strojev m/ž/d](https://haszno.com/hu/allasok/kulso/543246) – Primorsko-notranjska · **57**
+- [Delilec hrane v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/541933) – Savinjska · **57**
+- [Operater 2 izmeni m/ž/d](https://haszno.com/hu/allasok/kulso/541932) – Gorenjska · **57**
+- [OPERATER V PROIZVODNJI m/ž/d](https://haszno.com/hu/allasok/kulso/541931) – Gorenjska · **57**
+- [Nastavljavec strojev m/ž/d](https://haszno.com/hu/allasok/kulso/541930) – Primorsko-notranjska · **57**
+- [Delo s stroji v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/541928) – Gorenjska · **57**
+- [Operater stroja v 2 izmenah m/ž/d](https://haszno.com/hu/allasok/kulso/541922) – Gorenjska · **57**
+- [Skladiščnik - Viličarist m/ž/d](https://haszno.com/hu/allasok/kulso/541921) – Pomurska · **57**
 
 ## Klinika Doktor 24 d.o.o (2)
 

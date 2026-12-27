@@ -37,9 +37,9 @@ Haszno Score: **65**/100
 
 ## Game5Mobile (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Lead Game Developer](https://haszno.com/hu/allasok/kulso/569279) – Indonesia · **70**
+- [Lead Game Developer](https://haszno.com/hu/allasok/kulso/569279) – Indonesia · **68**
 - [Game Artist](https://haszno.com/hu/allasok/kulso/500817) – Indonesia · **68**
 
 ## Lifted (an Upwork Company) (1)

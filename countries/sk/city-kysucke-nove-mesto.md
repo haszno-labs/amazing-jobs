@@ -64,9 +64,9 @@ Haszno Score: **70**/100
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Osobný bankár - Kysucké Nové Mesto (M/Ž)](https://haszno.com/hu/allasok/kulso/579334) – Kysucké Nové Mesto · **79**
+- [Osobný bankár - Kysucké Nové Mesto (M/Ž)](https://haszno.com/hu/allasok/kulso/579334) – Kysucké Nové Mesto · **74**
 
 ## Schaeffler (7)
 

@@ -57,9 +57,9 @@ Haszno Score: **73**/100
 
 ## GE HealthCare (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Lead Clinical Validation Specialist](https://haszno.com/hu/allasok/kulso/645238) – Budapest · **83**
+- [Lead Clinical Validation Specialist](https://haszno.com/hu/allasok/kulso/645238) – Budapest · **78**
 
 ## Guydeez (1)
 

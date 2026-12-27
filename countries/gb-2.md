@@ -272,10 +272,10 @@ Haszno Score: **76**/100
 
 ## Reed in Partnership (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Senior Test Centre Associate - Chester](https://haszno.com/hu/allasok/kulso/613309) – Chester · **78**
-- [Employment Adviser](https://haszno.com/hu/allasok/kulso/610887) – Huntingdon · **76**
+- [Employment Adviser](https://haszno.com/hu/allasok/kulso/610887) – Huntingdon · **71**
 
 ## Reed Talent Solutions (5)
 
@@ -380,13 +380,13 @@ Haszno Score: **84**/100
 
 ## Right Now Group (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Airfreight Operator](https://haszno.com/hu/allasok/kulso/612984) – West Drayton · **76**
 - [Air Import Operator](https://haszno.com/hu/allasok/kulso/610993) – Feltham · **78**
 - [Time Critical Export Operator](https://haszno.com/hu/allasok/kulso/610979) – West Drayton · **78**
 - [Forklift Driver](https://haszno.com/hu/allasok/kulso/554825) – Hounslow · **78**
-- [Cargo Warehouse Operative](https://haszno.com/hu/allasok/kulso/554711) – Hounslow · **78**
+- [Cargo Warehouse Operative](https://haszno.com/hu/allasok/kulso/554711) – Hounslow · **73**
 
 ## Ripjar (1)
 
@@ -1969,14 +1969,14 @@ Haszno Score: **73**/100
 
 ## Turning Point (8)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Recovery Support Worker](https://haszno.com/hu/allasok/kulso/651130) – Bognor Regis · **74**
 - [Non-Medical Prescriber Nurse NMP](https://haszno.com/hu/allasok/kulso/608661) – Slough · **71**
 - [Family Safeguarding Recovery Worker](https://haszno.com/hu/allasok/kulso/608660) – Didcot · **78**
 - [Non-Medical Prescriber, Nurse or Pharmacist Prescriber](https://haszno.com/hu/allasok/kulso/555130) – Chelsea · **71**
-- [Drug and Alcohol Client Advisor](https://haszno.com/hu/allasok/kulso/550061) – Manchester · **74**
-- [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **76**
+- [Drug and Alcohol Client Advisor](https://haszno.com/hu/allasok/kulso/550061) – Manchester · **69**
+- [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **71**
 - [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549107) – Norwich · **71**
 - [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **78**
 
@@ -1990,9 +1990,9 @@ Haszno Score: **78**/100
 
 ## TXP Technology x People (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Commercial Contracts Consultant](https://haszno.com/hu/allasok/kulso/618157) – Birmingham · **75**
+- [Commercial Contracts Consultant](https://haszno.com/hu/allasok/kulso/618157) – Birmingham · **70**
 
 ## UBT (1)
 
@@ -2427,11 +2427,11 @@ Haszno Score: **78**/100
 
 ## WINGSTOP UK&amp;I (7)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Shift Manager](https://haszno.com/hu/allasok/kulso/633520) – Sheffield · **78**
 - [Assistant Manager](https://haszno.com/hu/allasok/kulso/633519) – Brighton · **78**
-- [Shift Manager](https://haszno.com/hu/allasok/kulso/633518) – Greater Manchester · **78**
+- [Shift Manager](https://haszno.com/hu/allasok/kulso/633518) – Greater Manchester · **73**
 - [Shift Manager](https://haszno.com/hu/allasok/kulso/557193) – Surrey · **71**
 - [Learning Implementation &amp; Capability Lead](https://haszno.com/hu/allasok/kulso/554562) – London · **74**
 - [Crew Member](https://haszno.com/hu/allasok/kulso/541696) – Southampton · **71**
@@ -2445,9 +2445,9 @@ Haszno Score: **77**/100
 
 ## Wissen Technology (4)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [DevOps and Security Engineer(Cyber)](https://haszno.com/hu/allasok/kulso/618529) – Glasgow · **76**
+- [DevOps and Security Engineer(Cyber)](https://haszno.com/hu/allasok/kulso/618529) – Glasgow · **71**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/618528) – London · **72**
 - [Java Developer](https://haszno.com/hu/allasok/kulso/618526) – London · **72**
 - [Java Developer](https://haszno.com/hu/allasok/kulso/618525) – London · **70**
@@ -2473,7 +2473,7 @@ Haszno Score: **76**/100
 
 ## WM Morrisons (21)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Manufacturing Line Leader - Production](https://haszno.com/hu/allasok/kulso/670538) – Northwich · **74**
 - [Store Colleague](https://haszno.com/hu/allasok/kulso/621661) – Cirencester · **76**
@@ -2484,7 +2484,7 @@ Haszno Score: **75**/100
 - [Customer Assistant - Replenishment](https://haszno.com/hu/allasok/kulso/617716) – Beverley · **76**
 - [Customer Assistant - Scanning](https://haszno.com/hu/allasok/kulso/617062) – High Peak · **76**
 - [Senior Supply Chain Manager - Optimisation](https://haszno.com/hu/allasok/kulso/617061) – Bradford · **76**
-- [Cafe Team Manager](https://haszno.com/hu/allasok/kulso/565967) – London · **72**
+- [Cafe Team Manager](https://haszno.com/hu/allasok/kulso/565967) – London · **67**
 - [Team Manager - Ambient](https://haszno.com/hu/allasok/kulso/554412) – Kettering · **72**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/554411) – Jersey · **72**
 - [Technical Analyst](https://haszno.com/hu/allasok/kulso/553716) – Grimsby · **76**
@@ -2505,11 +2505,11 @@ Haszno Score: **72**/100
 
 ## Wolseley (3)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Technical Sales Assistant](https://haszno.com/hu/allasok/kulso/616494) – Derby · **74**
+- [Technical Sales Assistant](https://haszno.com/hu/allasok/kulso/616494) – Derby · **69**
 - [Driver LCV B](https://haszno.com/hu/allasok/kulso/608658) – Milton Keynes · **74**
-- [Sales Assistant](https://haszno.com/hu/allasok/kulso/608650) – Southend-on-Sea · **76**
+- [Sales Assistant](https://haszno.com/hu/allasok/kulso/608650) – Southend-on-Sea · **71**
 
 ## Wolters Kluwer (1)
 

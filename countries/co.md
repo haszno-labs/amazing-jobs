@@ -135,9 +135,9 @@ Haszno Score: **75**/100
 
 ## Equisoft (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior AEO/SEO Specialist](https://haszno.com/hu/allasok/kulso/569233) – Colombia · **65**
+- [Senior AEO/SEO Specialist](https://haszno.com/hu/allasok/kulso/569233) – Colombia · **63**
 
 ## ESM Prep (1)
 

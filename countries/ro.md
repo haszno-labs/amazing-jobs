@@ -2613,7 +2613,7 @@ Haszno Score: **80**/100
 - [Prepress &amp; Artwork Specialist - Tartasesti](https://haszno.com/hu/allasok/kulso/616392) – București · **81**
 - [Agent Telesales - Voluntari](https://haszno.com/hu/allasok/kulso/608083) – București · **82**
 - [Sef Schimb - Industria Agrara](https://haszno.com/hu/allasok/kulso/607185) – Afumați (Ilfov) · **82**
-- [Contabil Senior](https://haszno.com/hu/allasok/kulso/557698) – București · **80**
+- [Contabil Senior](https://haszno.com/hu/allasok/kulso/557698) – București · **77**
 - [Manager Magazin, Manager Adjunct si Responsabil Tura- Tulcea](https://haszno.com/hu/allasok/kulso/556689) – Brăila · **80**
 - [Dispacher - Bucuresti](https://haszno.com/hu/allasok/kulso/547853) – București · **80**
 

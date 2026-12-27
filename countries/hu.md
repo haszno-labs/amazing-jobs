@@ -1,22 +1,22 @@
 # Hungary – Magyarország
 
-4,484 open jobs · 1,795 companies · Haszno Score 77/100 · 🆕 89 new in 24 h
+4,487 open jobs · 1,797 companies · Haszno Score 77/100 · 🆕 82 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,594)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,593)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,618 | 29 |
-| [Debrecen](hu/city-debrecen.md) | 114 | 1 |
-| [Székesfehérvár](hu/city-szekesfehervar.md) | 81 | 3 |
-| [Győr](hu/city-gyor.md) | 69 | 2 |
+| [Budapest](hu/city-budapest.md) | 1,618 | 28 |
+| [Debrecen](hu/city-debrecen.md) | 114 |  |
+| [Székesfehérvár](hu/city-szekesfehervar.md) | 81 | 2 |
+| [Győr](hu/city-gyor.md) | 69 | 1 |
 | [Miskolc](hu/city-miskolc.md) | 68 | 2 |
-| [Kecskemét](hu/city-kecskemet.md) | 52 | 1 |
+| [Kecskemét](hu/city-kecskemet.md) | 52 |  |
 | [Budaörs](hu/city-budaors.md) | 50 | 2 |
 | [Szeged](hu/city-szeged.md) | 46 | 2 |
 | [Pécs](hu/city-pecs.md) | 43 | 3 |
@@ -39,9 +39,9 @@
 | [Szekszárd](hu/city-szekszard.md) | 17 |  |
 | [Üllő](hu/city-ullo.md) | 17 |  |
 | [Budapest XIII.](hu/city-budapest-xiii.md) | 16 |  |
-| [Kiskunfélegyháza](hu/city-kiskunfelegyhaza.md) | 15 | 2 |
-| [Other places – Többi település](hu/city-other.md) | 999 | 18 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 882 | 13 |
+| [Kiskunfélegyháza](hu/city-kiskunfelegyhaza.md) | 15 | 1 |
+| [Other places – Többi település](hu/city-other.md) | 1,001 | 18 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 883 | 12 |
 
 ## By sector – Szakterület szerint
 
@@ -49,14 +49,14 @@
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 611 |  |
 | [Management – Menedzsment](hu/sector-menedzsment.md) | 562 | 14 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 449 | 7 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 390 | 7 |
-| [IT](hu/sector-it.md) | 381 | 9 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 374 | 9 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 450 | 6 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 390 | 6 |
+| [IT](hu/sector-it.md) | 381 | 8 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 374 | 8 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 351 | 5 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 290 | 6 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 290 | 4 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 282 | 6 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 229 | 7 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 231 | 6 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 188 |  |
 | [Marketing](hu/sector-marketing.md) | 173 | 2 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 170 | 5 |
@@ -70,7 +70,7 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 23 |  |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (89)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (82)
 
 - [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – DEPT® – Budapest · **82** · 🆕
 - [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Sanofi – Miskolc · **80** · 🆕
@@ -112,4 +112,4 @@
 - [Expansion manager (f/m)](https://haszno.com/hu/allasok/kulso/740961) – Modivo Hungary Kft. – Hungary · **75** · 🆕
 - [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Unicredit Bank Zrt. – Tatabánya · **85** · 🆕
 - [Fiókvezető - Kaposvár](https://haszno.com/hu/allasok/kulso/741077) – Unicredit Bank Zrt. – Kaposvár · **85** · 🆕
-- … 49 more, marked 🆕 in [the company list](hu/companies.md)
+- … 42 more, marked 🆕 in [the company list](hu/companies.md)

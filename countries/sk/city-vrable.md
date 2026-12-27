@@ -16,9 +16,9 @@ Haszno Score: **71**/100
 
 ## Auria Solutions Slovakia s. r. o. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Staňte sa súčasťou nášho tímu ako technik údržby (m/ž) na 4 zmeny](https://haszno.com/hu/allasok/kulso/596089) – Vráble · **65**
+- [Staňte sa súčasťou nášho tímu ako technik údržby (m/ž) na 4 zmeny](https://haszno.com/hu/allasok/kulso/596089) – Vráble · **60**
 - [Inžinier kvality (automotive)](https://haszno.com/hu/allasok/kulso/585459) – Hlavná, Vráble · **69**
 - [Senior Procesný Inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/585156) – Hlavná 1792, Vráble · **69**
 
@@ -49,9 +49,9 @@ Haszno Score: **68**/100
 
 ## Exact Forestall s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Vodič / ka VZV vo Vrábľoch - 10€ / hodina - W1](https://haszno.com/hu/allasok/kulso/595290) – Vráble · **73**
+- [Vodič / ka VZV vo Vrábľoch - 10€ / hodina - W1](https://haszno.com/hu/allasok/kulso/595290) – Vráble · **68**
 
 ## Formel D Slovakia s.r.o. (1)
 
@@ -88,11 +88,11 @@ Haszno Score: **74**/100
 
 ## MATADOR Automotive Vráble, a.s. (16)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Interný audítor/ka](https://haszno.com/hu/allasok/kulso/595299) – Vráble · **75**
-- [Expedient/ka](https://haszno.com/hu/allasok/kulso/595179) – Vráble · **75**
-- [Tlmočník(čka)/Koordinátor(ka) nových pracovníkov - práca v nepretržitej prevádzke 2x denná 2 x nočná a 4 dni voľno !](https://haszno.com/hu/allasok/kulso/595178) – Vráble · **75**
+- [Interný audítor/ka](https://haszno.com/hu/allasok/kulso/595299) – Vráble · **70**
+- [Expedient/ka](https://haszno.com/hu/allasok/kulso/595179) – Vráble · **70**
+- [Tlmočník(čka)/Koordinátor(ka) nových pracovníkov - práca v nepretržitej prevádzke 2x denná 2 x nočná a 4 dni voľno !](https://haszno.com/hu/allasok/kulso/595178) – Vráble · **70**
 - [Zoraďovač lisov](https://haszno.com/hu/allasok/kulso/594619) – Vráble · **75**
 - [Zoraďovač - automatizácia (zváracie a bodovacie automaty)](https://haszno.com/hu/allasok/kulso/594613) – Vráble · **75**
 - [Nástrojár/ka - práca na 2 zmeny !](https://haszno.com/hu/allasok/kulso/587810) – Vráble · **79**

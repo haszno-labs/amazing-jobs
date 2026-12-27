@@ -99,9 +99,9 @@ Haszno Score: **71**/100
 
 ## QuickTeam (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Commission-Only Sales Representative (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/569312) – South Africa · **65**
+- [Commission-Only Sales Representative (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/569312) – South Africa · **63**
 
 ## ReWorks Solutions (3)
 

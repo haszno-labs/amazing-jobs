@@ -171,9 +171,9 @@ Haszno Score: **70**/100
 
 ## Dexcom (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [APAC Commercial Operations Analyst](https://haszno.com/hu/allasok/kulso/569276) – Philippines · **72**
+- [APAC Commercial Operations Analyst](https://haszno.com/hu/allasok/kulso/569276) – Philippines · **70**
 
 ## ESC Corporation (2)
 
@@ -280,9 +280,9 @@ Haszno Score: **70**/100
 
 ## Innovative Restorations (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Remote Paid Ads Manager](https://haszno.com/hu/allasok/kulso/569304) – Philippines · **65**
+- [Remote Paid Ads Manager](https://haszno.com/hu/allasok/kulso/569304) – Philippines · **63**
 
 ## Instructure (1)
 
@@ -444,10 +444,10 @@ Haszno Score: **70**/100
 
 ## RecruitGo (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [CPA Accountant](https://haszno.com/hu/allasok/kulso/622341) – Philippines · **68**
-- [CPA Tax &amp; Accounting Supervisor](https://haszno.com/hu/allasok/kulso/569287) – Philippines · **68**
+- [CPA Tax &amp; Accounting Supervisor](https://haszno.com/hu/allasok/kulso/569287) – Philippines · **66**
 
 ## RecruitNest Consulting (1)
 

@@ -58,9 +58,9 @@ Haszno Score: **82**/100
 
 ## Zuzana Javůrková (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Farmaceut/Farmaceutka](https://haszno.com/hu/allasok/kulso/595322) – Hlučín · **60**
+- [Farmaceut/Farmaceutka](https://haszno.com/hu/allasok/kulso/595322) – Hlučín · **55**
 
 ## Zuzana Valeková - MARICA (1)
 

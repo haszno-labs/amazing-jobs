@@ -1,12 +1,8 @@
 # Debrecen · Hungary – Magyarország
 
-114 open jobs · 71 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+114 open jobs · 71 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Schaeffler – Debrecen · **84** · 🆕
 
 ## Adecco Kft. (3)
 
@@ -82,10 +78,10 @@ Haszno Score: **73**/100
 
 ## CEE Chamber (2)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – Debrecen · **76**
-- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – Debrecen · **76**
+- [Area Sales Representative - Dairy Cattle Genetics - Eastern Hungary](https://haszno.com/hu/allasok/kulso/645241) – Debrecen · **71**
+- [Area Sales Representative – Dairy Cattle Genetics \| Eastern Hungary](https://haszno.com/hu/allasok/kulso/645240) – Debrecen · **71**
 
 ## Civis Mould Szerszamgyarto Kft. (2)
 
@@ -394,7 +390,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **82**/100
 
-- [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Debrecen · **84** · 🆕
+- [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Debrecen · **84**
 - [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **80**
 - [Villamos karbantartó - Karbantartás területen](https://haszno.com/hu/allasok/kulso/696504) – Debrecen · **82**
 - [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **82**

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,523 open jobs · 6,699 companies · Haszno Score 72/100 · 🆕 131 new in 24 h
+9,523 open jobs · 6,699 companies · Haszno Score 72/100 · 🆕 130 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,9 +51,9 @@ Haszno Score: **73**/100
 
 ## eClerx (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/569231) – United States · **65**
+- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/569231) – United States · **63**
 
 ## Eclipse Co., LLC (1)
 
@@ -939,9 +939,9 @@ Haszno Score: **69**/100
 
 ## Ethena (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [IT &amp; Compliance Operations Lead](https://haszno.com/hu/allasok/kulso/569266) – United States · **65**
+- [IT &amp; Compliance Operations Lead](https://haszno.com/hu/allasok/kulso/569266) – United States · **63**
 
 ## Etherton Stock Farms Inc. (1)
 
@@ -1059,9 +1059,9 @@ Haszno Score: **65**/100
 
 ## Evergreen Efficiency (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Administrative Coordinator](https://haszno.com/hu/allasok/kulso/569238) – United States · **65**
+- [Administrative Coordinator](https://haszno.com/hu/allasok/kulso/569238) – United States · **63**
 
 ## Evergreen Farms, LLC (1)
 
@@ -1819,9 +1819,9 @@ Haszno Score: **68**/100
 
 ## Fisher Agencies American Income (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Entry Level Growth Management](https://haszno.com/hu/allasok/kulso/569267) – United States · **70**
+- [Entry Level Growth Management](https://haszno.com/hu/allasok/kulso/569267) – United States · **68**
 - [Insurance Sales Representative](https://haszno.com/hu/allasok/kulso/521323) – United States · **68**
 - [Entry Level Leadership](https://haszno.com/hu/allasok/kulso/521322) – United States · **68**
 
@@ -2444,9 +2444,9 @@ Haszno Score: **72**/100
 
 ## Fox Hill Entertainment LLC (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Virtual Administrative assistant](https://haszno.com/hu/allasok/kulso/569273) – United States · **78**
+- [Virtual Administrative assistant](https://haszno.com/hu/allasok/kulso/569273) – United States · **76**
 - [Client Support Professional](https://haszno.com/hu/allasok/kulso/500808) – United States · **76**
 
 ## Fox Logistics (1)
@@ -3327,7 +3327,7 @@ Haszno Score: **71**/100
 - [Zero Trust Network Engineer Senior Principal](https://haszno.com/hu/allasok/kulso/626908) – United States · **72**
 - [Infrastructure Specialist SME](https://haszno.com/hu/allasok/kulso/626884) – United States · **72**
 - [Senior Salesforce Business Analyst](https://haszno.com/hu/allasok/kulso/609629) – United States · **72**
-- [ICAM SailPoint IdentityIQ Engineer](https://haszno.com/hu/allasok/kulso/569280) – United States · **72**
+- [ICAM SailPoint IdentityIQ Engineer](https://haszno.com/hu/allasok/kulso/569280) – United States · **70**
 - [COBOL/Legacy Analysts - Senior](https://haszno.com/hu/allasok/kulso/525761) – United States · **70**
 - [Data Developers - Mid](https://haszno.com/hu/allasok/kulso/525756) – United States · **70**
 - [AI Engineer - Mid](https://haszno.com/hu/allasok/kulso/525755) – United States · **70**
@@ -5743,9 +5743,9 @@ Haszno Score: **70**/100
 
 ## HeroDevs, Inc. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Open Source Community Lead &amp; Developer Advocate](https://haszno.com/hu/allasok/kulso/569226) – United States · **80**
+- [Open Source Community Lead &amp; Developer Advocate](https://haszno.com/hu/allasok/kulso/569226) – United States · **78**
 
 ## Herrera Farming Co. (1)
 
@@ -6701,7 +6701,7 @@ Haszno Score: **75**/100
 - [Associate Director, Energy Consulting](https://haszno.com/hu/allasok/kulso/684553) – United States · **77**
 - [Environmental Planner](https://haszno.com/hu/allasok/kulso/647875) – United States · **77**
 - [Associate Manager, Transportation Electrification](https://haszno.com/hu/allasok/kulso/638027) – United States · **72**
-- [Salesforce Business Analyst](https://haszno.com/hu/allasok/kulso/569290) – United States · **72**
+- [Salesforce Business Analyst](https://haszno.com/hu/allasok/kulso/569290) – United States · **70**
 - [Lead Drupal Engineer](https://haszno.com/hu/allasok/kulso/521277) – United States · **70**
 
 ## ICON (1)
@@ -7271,9 +7271,9 @@ Haszno Score: **77**/100
 
 ## Isos Technology (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Technical Practice Owner](https://haszno.com/hu/allasok/kulso/569252) – United States · **65**
+- [Technical Practice Owner](https://haszno.com/hu/allasok/kulso/569252) – United States · **63**
 
 ## Israel Vidal Landscaping Inc (1)
 
@@ -7580,9 +7580,9 @@ Haszno Score: **74**/100
 
 ## Jack (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/624279) – San Francisco, CA · **72**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/624279) – San Francisco, CA · **67**
 
 ## Jack B. Jackson &amp; Sons Partnership (1)
 
@@ -9964,9 +9964,9 @@ Haszno Score: **71**/100
 
 ## KnowBe4, Inc. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Snr. Talent Management Program Manager](https://haszno.com/hu/allasok/kulso/569296) – United States · **65**
+- [Snr. Talent Management Program Manager](https://haszno.com/hu/allasok/kulso/569296) – United States · **63**
 - [Account Manager (ENT/Strategic) (Remote) (Austin, Texas)](https://haszno.com/hu/allasok/kulso/520865) – United States · remote · **81**
 - [Account Manager (ENT/Strategic) (Remote) (Chicago, Illinois)](https://haszno.com/hu/allasok/kulso/520862) – United States · remote · **81**
 
@@ -11466,9 +11466,9 @@ Haszno Score: **65**/100
 
 ## Linus Health (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Customer Experience Support Analyst](https://haszno.com/hu/allasok/kulso/569240) – United States · **65**
+- [Customer Experience Support Analyst](https://haszno.com/hu/allasok/kulso/569240) – United States · **63**
 
 ## Linwyck Gardens, LLC (1)
 
@@ -11963,9 +11963,9 @@ Haszno Score: **65**/100
 
 ## Lumistry (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Development Representative (BDR)](https://haszno.com/hu/allasok/kulso/569248) – United States · **65**
+- [Business Development Representative (BDR)](https://haszno.com/hu/allasok/kulso/569248) – United States · **63**
 
 ## LUMN, LLC (1)
 

@@ -543,9 +543,9 @@ Haszno Score: **65**/100
 
 ## Gold Standard (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [IT Operations Manager](https://haszno.com/hu/allasok/kulso/569283) – India · **65**
+- [IT Operations Manager](https://haszno.com/hu/allasok/kulso/569283) – India · **63**
 
 ## Goodera (1)
 
@@ -561,9 +561,9 @@ Haszno Score: **71**/100
 
 ## Harris (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/569282) – India · **72**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/569282) – India · **70**
 - [Associate Corporate Counsel](https://haszno.com/hu/allasok/kulso/509126) – India · **70**
 
 ## HighLevel (3)
@@ -762,7 +762,7 @@ Haszno Score: **70**/100
 - [Amazon Connect Developer](https://haszno.com/hu/allasok/kulso/598437) – India · **70**
 - [Google Dialogflow Engineer](https://haszno.com/hu/allasok/kulso/593039) – India · **70**
 - [Junior DevOps Engineer](https://haszno.com/hu/allasok/kulso/573387) – India · **70**
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/569227) – India · **70**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/569227) – India · **68**
 
 ## MomentText (1)
 
@@ -798,10 +798,10 @@ Haszno Score: **73**/100
 
 ## Motive (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Research &amp; Development Engineer - QA](https://haszno.com/hu/allasok/kulso/622390) – India · **72**
-- [Security Engineer (Product Security)](https://haszno.com/hu/allasok/kulso/569225) – India · **72**
+- [Security Engineer (Product Security)](https://haszno.com/hu/allasok/kulso/569225) – India · **70**
 
 ## Mphasis (1)
 
@@ -957,9 +957,9 @@ Haszno Score: **69**/100
 
 ## PHASTAR (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Principal Programmer](https://haszno.com/hu/allasok/kulso/569223) – India · **70**
+- [Principal Programmer](https://haszno.com/hu/allasok/kulso/569223) – India · **68**
 
 ## Photon Interactive UK Limited (6)
 
@@ -1042,9 +1042,9 @@ Haszno Score: **68**/100
 
 ## Rare Carat (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Performance Marketing](https://haszno.com/hu/allasok/kulso/569203) – India · **65**
+- [Performance Marketing](https://haszno.com/hu/allasok/kulso/569203) – India · **63**
 
 ## Refold AI (2)
 

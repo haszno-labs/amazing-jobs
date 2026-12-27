@@ -1577,9 +1577,9 @@ Haszno Score: **68**/100
 
 ## Seznam.cz, a.s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Manažer platformy Daktela a AI automatizace](https://haszno.com/hu/allasok/kulso/544885) – Praha · **71**
+- [Manažer platformy Daktela a AI automatizace](https://haszno.com/hu/allasok/kulso/544885) – Praha · **66**
 - [Senior Product Manager - Sklik](https://haszno.com/hu/allasok/kulso/543515) – Praha · **75**
 
 ## SFS Haus, s.r.o. (1)
@@ -2791,9 +2791,9 @@ Haszno Score: **68**/100
 
 ## STAPEN SK, s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Majster - líniové stavby a stavby v tepelnej energetike](https://haszno.com/hu/allasok/kulso/549554) – Czechia · **57**
+- [Majster - líniové stavby a stavby v tepelnej energetike](https://haszno.com/hu/allasok/kulso/549554) – Czechia · **52**
 
 ## Staroplzenecká s.r.o. (1)
 

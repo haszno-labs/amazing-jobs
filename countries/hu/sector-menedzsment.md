@@ -276,9 +276,9 @@ Haszno Score: **85**/100
 
 ## Borondy Zsuzsanna Erzsebet (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Győr · **68**
+- [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Győr · **66**
 
 ## Borsodi Sorgyar Kft. (2)
 
@@ -753,9 +753,9 @@ Haszno Score: **83**/100
 
 ## Flowserve Corporation (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Cash and Bank Supervisor](https://haszno.com/hu/allasok/kulso/620212) – Budapest · **80**
+- [Cash and Bank Supervisor](https://haszno.com/hu/allasok/kulso/620212) – Budapest · **75**
 
 ## foodora (1)
 
@@ -1502,9 +1502,9 @@ Haszno Score: **81**/100
 
 ## Nestle Hungaria Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Folyamatfejlesztési Specialista](https://haszno.com/hu/allasok/kulso/193045) – Szerencs · **70**
+- [Folyamatfejlesztési Specialista](https://haszno.com/hu/allasok/kulso/193045) – Szerencs · **66**
 
 ## NielsenIQ (2)
 
@@ -2180,7 +2180,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **79**/100
 
-- [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/566739) – Hungary · remote · **81**
+- [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/566739) – Hungary · remote · **79**
 - [Technology Consulting Intern](https://haszno.com/hu/allasok/kulso/244764) – Budapest · **80**
 - [Associate Technical Consultant](https://haszno.com/hu/allasok/kulso/225532) – Budapest · **76**
 - [Associate Consultant](https://haszno.com/hu/allasok/kulso/225531) – Budapest · **80**

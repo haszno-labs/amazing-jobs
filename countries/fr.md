@@ -198,7 +198,7 @@ Haszno Score: **70**/100
 Haszno Score: **69**/100
 
 - [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **70**
-- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **70**
+- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **68**
 - [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **68**
 
 ## DSM (1)
@@ -650,10 +650,10 @@ Haszno Score: **85**/100
 
 ## NVIDIA (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – France · **72**
-- [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – France · **72**
+- [Go-to-Market Strategy Intern - Summer 2027](https://haszno.com/hu/allasok/kulso/569208) – France · **70**
+- [Tech Engagement Lead, AI Labs - EMEA](https://haszno.com/hu/allasok/kulso/569202) – France · **70**
 
 ## Ofelia (1)
 
@@ -1072,9 +1072,9 @@ Haszno Score: **74**/100
 
 ## Septeo (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Customer Success Manager - Hôtellerie &amp; MICE H/F](https://haszno.com/hu/allasok/kulso/569286) – France · **65**
+- [Customer Success Manager - Hôtellerie &amp; MICE H/F](https://haszno.com/hu/allasok/kulso/569286) – France · **63**
 
 ## Skiill (2)
 
