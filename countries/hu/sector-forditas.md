@@ -1,17 +1,14 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-42 open jobs · 23 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+42 open jobs · 23 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/716901) – Mindrift – Hungary · remote · **78** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/716903) – Mindrift – Hungary · remote · **78** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/716904) – Mindrift – Hungary · remote · **78** · 🆕
-- [AI Safety Evaluator – Italian](https://haszno.com/hu/allasok/kulso/709433) – Deccan AI – Hungary · remote · **78** · 🆕
-- [AI Safety Evaluator – German (Budapest, Hungary)](https://haszno.com/hu/allasok/kulso/709436) – Deccan AI – Budapest · remote · **78** · 🆕
-- [AI Safety Evaluator – French](https://haszno.com/hu/allasok/kulso/709435) – Deccan AI – Hungary · remote · **78** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -29,9 +26,9 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [AI Safety Evaluator – German (Budapest, Hungary)](https://haszno.com/hu/allasok/kulso/709436) – Budapest · remote · **78** · 🆕
-- [AI Safety Evaluator – French](https://haszno.com/hu/allasok/kulso/709435) – Hungary · remote · **78** · 🆕
-- [AI Safety Evaluator – Italian](https://haszno.com/hu/allasok/kulso/709433) – Hungary · remote · **78** · 🆕
+- [AI Safety Evaluator – German (Budapest, Hungary)](https://haszno.com/hu/allasok/kulso/709436) – Budapest · remote · **78**
+- [AI Safety Evaluator – French](https://haszno.com/hu/allasok/kulso/709435) – Hungary · remote · **78**
+- [AI Safety Evaluator – Italian](https://haszno.com/hu/allasok/kulso/709433) – Hungary · remote · **78**
 
 ## Delivery Hero (7)
 

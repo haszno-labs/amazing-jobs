@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,523 open jobs · 6,699 companies · Haszno Score 72/100 · 🆕 140 new in 24 h
+9,523 open jobs · 6,699 companies · Haszno Score 72/100 · 🆕 131 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2145,9 +2145,9 @@ Haszno Score: **83**/100
 
 ## Morgan Stanley (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Principal Software Engineer (AI Platform) - Parametric](https://haszno.com/hu/allasok/kulso/644691) – Seattle, WA · remote · **80**
+- [Principal Software Engineer (AI Platform) - Parametric](https://haszno.com/hu/allasok/kulso/644691) – Seattle, WA · remote · **75**
 
 ## Moring Ai (1)
 
@@ -2201,7 +2201,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Account Executive, Enterprise - East](https://haszno.com/hu/allasok/kulso/737456) – United States · remote · **80** · 🆕
+- [Account Executive, Enterprise - East](https://haszno.com/hu/allasok/kulso/737456) – United States · remote · **80**
 - [Account Executive, Enterprise - Mountain](https://haszno.com/hu/allasok/kulso/737383) – United States · remote · **80** · 🆕
 - [Account Executive, Enterprise - West](https://haszno.com/hu/allasok/kulso/737378) – United States · remote · **80** · 🆕
 - [Outbound Sales Development Representative, Mid-Market](https://haszno.com/hu/allasok/kulso/666520) – United States · **77**
@@ -5947,7 +5947,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Staff Applied AI Engineer](https://haszno.com/hu/allasok/kulso/737461) – United States · remote · **76** · 🆕
+- [Staff Applied AI Engineer](https://haszno.com/hu/allasok/kulso/737461) – United States · remote · **76**
 - [Trust &amp; Safety Lead, Education](https://haszno.com/hu/allasok/kulso/665886) – United States · remote · **76**
 - [Product Operations Manager](https://haszno.com/hu/allasok/kulso/665879) – United States · remote · **78**
 
@@ -7964,7 +7964,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Paid Media Specialist](https://haszno.com/hu/allasok/kulso/737457) – United States · remote · **75** · 🆕
+- [Paid Media Specialist](https://haszno.com/hu/allasok/kulso/737457) – United States · remote · **75**
 
 ## Revance (5)
 
@@ -10817,7 +10817,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Inside Sales Representative - Provo, Utah](https://haszno.com/hu/allasok/kulso/737462) – United States · remote · **77** · 🆕
+- [Inside Sales Representative - Provo, Utah](https://haszno.com/hu/allasok/kulso/737462) – United States · remote · **77**
 
 ## Silas Jones Farm (1)
 
@@ -11324,10 +11324,10 @@ Haszno Score: **77**/100
 
 ## Software Mind (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [AWS Partner Sales Executive, United States](https://haszno.com/hu/allasok/kulso/551573) – United States · **70**
-- [Sr. Sales Executive - Tech, United States](https://haszno.com/hu/allasok/kulso/538071) – United States · **70**
+- [AWS Partner Sales Executive, United States](https://haszno.com/hu/allasok/kulso/551573) – United States · **73**
+- [Sr. Sales Executive - Tech, United States](https://haszno.com/hu/allasok/kulso/538071) – United States · **73**
 
 ## SOFTWASH PLATOON INC (1)
 

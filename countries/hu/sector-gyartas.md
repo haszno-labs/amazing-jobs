@@ -1,15 +1,14 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-290 open jobs · 180 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+290 open jobs · 180 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/740930) – Schaeffler – Szombathely · **82** · 🆕
 - [LNG ship operator](https://haszno.com/hu/allasok/kulso/741114) – Mvm Onenergy Zrt. – Hungary · **70** · 🆕
 - [Elektromos operátor](https://haszno.com/hu/allasok/kulso/741121) – Kuka Hungaria Kft. – Fuzesgyarmat · **85** · 🆕
-- [License Owner / Operator, Budapest](https://haszno.com/hu/allasok/kulso/735198) – Stranger Soccer – Budapest · **76** · 🆕
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/713970) – Schaeffler – Szombathely · **82** · 🆕
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708710) – FORNETTI GROUP – Kiskunfélegyháza · **78** · 🆕
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – FORNETTI GROUP – Kecskemét · **78** · 🆕
@@ -326,9 +325,9 @@ Haszno Score: **79**/100
 
 ## Egis Pharmaceuticals PLC (1)
 
-Haszno Score: **90**/100
+Haszno Score: **92**/100
 
-- [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/659356) – Budapest · **90**
+- [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/659356) – Budapest · **92**
 
 ## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -1014,10 +1013,10 @@ Haszno Score: **73**/100
 
 ## Stranger Soccer (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [License Owner / Operator, Budapest](https://haszno.com/hu/allasok/kulso/735198) – Budapest · **76** · 🆕
-- [License Owner / Operator, Budapest](https://haszno.com/hu/allasok/kulso/679763) – Budapest · **76**
+- [License Owner / Operator, Budapest](https://haszno.com/hu/allasok/kulso/735198) – Budapest · **78**
+- [License Owner / Operator, Budapest](https://haszno.com/hu/allasok/kulso/679763) – Budapest · **78**
 
 ## Supratec Membrane Kft. (1)
 

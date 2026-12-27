@@ -249,9 +249,9 @@ Haszno Score: **71**/100
 
 ## Software Mind (1)
 
-Haszno Score: **63**/100
+Haszno Score: **66**/100
 
-- [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **63**
+- [Platform AI Software Engineer](https://haszno.com/hu/allasok/kulso/509784) – Argentina · **66**
 
 ## Sovos (1)
 

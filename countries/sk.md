@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,286 open jobs · 3,557 companies · Haszno Score 72/100 · 🆕 46 new in 24 h
+10,285 open jobs · 3,557 companies · Haszno Score 72/100 · 🆕 46 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,374)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,372)
 
 ## By city – Települések szerint
 
@@ -24,7 +24,7 @@
 | [Petržalka](sk/city-petrzalka.md) | 128 |  |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 123 | 1 |
 | [Považská Bystrica](sk/city-povazska-bystrica.md) | 115 |  |
-| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 106 | 2 |
+| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 105 | 2 |
 | [Zvolen](sk/city-zvolen.md) | 100 |  |
 | [Poprad](sk/city-poprad.md) | 99 |  |
 | [Piešťany](sk/city-piestany.md) | 98 |  |
@@ -113,7 +113,7 @@
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 357 |  |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,524 | 14 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,062 | 5 |
-| [Marketing](sk/sector-marketing.md) | 848 | 4 |
+| [Marketing](sk/sector-marketing.md) | 847 | 4 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 714 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 529 | 2 |
 | [IT](sk/sector-it.md) | 525 | 1 |

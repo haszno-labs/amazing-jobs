@@ -259,9 +259,9 @@ Haszno Score: **62**/100
 
 ## Cognisol (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/644692) – Gurugram, Haryana, India · **73**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/644692) – Gurugram, Haryana, India · **68**
 
 ## CoinDCX (1)
 
@@ -450,9 +450,9 @@ Haszno Score: **75**/100
 
 ## Flexiple (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Gen AI Developer](https://haszno.com/hu/allasok/kulso/555821) – Bengaluru, Karnataka, India · **70**
+- [Gen AI Developer](https://haszno.com/hu/allasok/kulso/555821) – Bengaluru, Karnataka, India · **68**
 
 ## Flix (1)
 

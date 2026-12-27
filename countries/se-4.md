@@ -1,10 +1,76 @@
 # Sweden – Svédország
 
-12,044 open jobs · 2,639 companies · Haszno Score 73/100 · 🆕 195 new in 24 h
+12,057 open jobs · 2,642 companies · Haszno Score 73/100 · 🆕 206 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
+
+## Skatteverket (25)
+
+Haszno Score: **69**/100
+
+- [Systemutvecklare DevOps](https://haszno.com/hu/allasok/kulso/632919) – Västerås · **76**
+- [Skattehandläggare hantering av ombudsansökningar](https://haszno.com/hu/allasok/kulso/615548) – Uddevalla · **69**
+- [Handläggare beskattning av privatpersoner](https://haszno.com/hu/allasok/kulso/610815) – Göteborg · **69**
+- [Handläggare beskattning av privatpersoner](https://haszno.com/hu/allasok/kulso/610789) – Västervik · **69**
+- [Handläggare beskattning av privatpersoner](https://haszno.com/hu/allasok/kulso/610769) – Växjö · **69**
+- [Handläggare inom personbeskattning](https://haszno.com/hu/allasok/kulso/607986) – Lycksele · **69**
+- [Handläggare inom personbeskattning](https://haszno.com/hu/allasok/kulso/607634) – Östersund · **69**
+- [Handläggare inom personbeskattning](https://haszno.com/hu/allasok/kulso/607575) – Skellefteå · **69**
+- [Handläggare inom personbeskattning](https://haszno.com/hu/allasok/kulso/607539) – Umeå · **69**
+- [Handläggare beskattning av privatpersoner](https://haszno.com/hu/allasok/kulso/605787) – Skövde · **69**
+- [Virtualiseringsexpert](https://haszno.com/hu/allasok/kulso/586884) – Sundbyberg · **69**
+- [Virtualiseringsexpert](https://haszno.com/hu/allasok/kulso/586808) – Malmö · **69**
+- [Virtualiseringsexpert](https://haszno.com/hu/allasok/kulso/586784) – Umeå · **69**
+- [Integrationsutvecklare](https://haszno.com/hu/allasok/kulso/584287) – Sundbyberg · **69**
+- [Backupspecialist](https://haszno.com/hu/allasok/kulso/577961) – Sundbyberg · **69**
+- [Sektionschef IT-utveckling Brottsbekämpning](https://haszno.com/hu/allasok/kulso/577877) – Malmö · **69**
+- [Systemutvecklare](https://haszno.com/hu/allasok/kulso/577871) – Östersund · **71**
+- [Data engineer, BI- utvecklare](https://haszno.com/hu/allasok/kulso/577856) – Göteborg · **71**
+- [Windows Server-tekniker](https://haszno.com/hu/allasok/kulso/577835) – Sundbyberg · **69**
+- [Systemutvecklare](https://haszno.com/hu/allasok/kulso/577825) – Umeå · **71**
+- [Lagringsexpert](https://haszno.com/hu/allasok/kulso/577725) – Sundbyberg · **69**
+- [Systemadministratör OpenShift](https://haszno.com/hu/allasok/kulso/577591) – Malmö · **71**
+- [Handläggare inom personbeskattning](https://haszno.com/hu/allasok/kulso/574361) – Malmö · **69**
+- [Senior systemutvecklare](https://haszno.com/hu/allasok/kulso/542506) – Göteborg · **67**
+- [Mjukvaruutvecklare](https://haszno.com/hu/allasok/kulso/542049) – Göteborg · **67**
+
+## Skellefteå buss AB (2)
+
+Haszno Score: **80**/100
+
+- [Busschaufför till Skellefteå buss - extra vid behov](https://haszno.com/hu/allasok/kulso/636588) – Skellefteå · **80**
+- [Busschaufförer till Skellefteå buss](https://haszno.com/hu/allasok/kulso/636572) – Skellefteå · **80**
+
+## Skellefteå kommun (12)
+
+Haszno Score: **70**/100
+
+- [Sommarjobb, enhetschefer vård och omsorg](https://haszno.com/hu/allasok/kulso/701685) – Skellefteå · **69**
+- [Sommarjobb för sjuksköterskestudenter och erfarna undersköterskor](https://haszno.com/hu/allasok/kulso/701461) – Skellefteå · **69**
+- [Naturvårdare med planeringsansvar](https://haszno.com/hu/allasok/kulso/701155) – Skellefteå · **72**
+- [Öppen ansökan\: Sjuksköterskor till hälso- och sjukvårdsenheten](https://haszno.com/hu/allasok/kulso/633042) – Skellefteå · **74**
+- [Speciallistundersköterskor till Hedvigsgårdens vård- och omsorgsboende](https://haszno.com/hu/allasok/kulso/610379) – Skellefteå · **69**
+- [Studie- och yrkesvägledare till Lejonströmsskola, vikariat](https://haszno.com/hu/allasok/kulso/607558) – Skellefteå · **69**
+- [Skolbibliotekarie](https://haszno.com/hu/allasok/kulso/586971) – Skellefteå · **69**
+- [Sjuksköterska till område norr](https://haszno.com/hu/allasok/kulso/584100) – Skellefteå · **69**
+- [Sjuksköterska till område söder](https://haszno.com/hu/allasok/kulso/583939) – Skellefteå · **69**
+- [Sjuksköterska till område centrum norr](https://haszno.com/hu/allasok/kulso/577726) – Skellefteå · **69**
+- [Fastighetstekniker](https://haszno.com/hu/allasok/kulso/577510) – Skellefteå · **69**
+- [Sommarjobb, Badvärdar till Byske utebad och Vitbergsbadet](https://haszno.com/hu/allasok/kulso/577485) – Skellefteå · **74**
+
+## Skellefteå Lastbilsstation Aktiebolag (1)
+
+Haszno Score: **62**/100
+
+- [Lastbilsstation Luleå söker morgonpigg terminalarbetare](https://haszno.com/hu/allasok/kulso/542823) – Luleå · **62**
+
+## SKF Sverige Aktiebolag (1)
+
+Haszno Score: **64**/100
+
+- [Servicetekniker Södra Sverige](https://haszno.com/hu/allasok/kulso/607191) – Landskrona · **64**
 
 ## Skill Kompetenspartner AB (35)
 
@@ -1845,9 +1911,9 @@ Haszno Score: **78**/100
 
 ## Svenska Naturskyddsföreningen (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Kvalificerad handläggare inom området livsmedelsbutiker](https://haszno.com/hu/allasok/kulso/552219) – Göteborg · **64**
+- [Kvalificerad handläggare inom området livsmedelsbutiker](https://haszno.com/hu/allasok/kulso/552219) – Göteborg · **62**
 
 ## Svenska Röda Korsets Centralstyrelse (6)
 
@@ -2397,7 +2463,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **75**/100
 
-- [Taxiförare sökes till Taxi Do AB i Arvika och Årjäng](https://haszno.com/hu/allasok/kulso/707631) – Åmål · **75** · 🆕
+- [Taxiförare sökes till Taxi Do AB i Arvika och Årjäng](https://haszno.com/hu/allasok/kulso/707631) – Åmål · **75**
 
 ## TBG Consult AB (1)
 
@@ -3314,7 +3380,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **77**/100
 
-- [Försäljning personal](https://haszno.com/hu/allasok/kulso/707630) – Nynäshamn · **77** · 🆕
+- [Försäljning personal](https://haszno.com/hu/allasok/kulso/707630) – Nynäshamn · **77**
 
 ## TZ-shops South Sweden AB (1)
 
@@ -4090,7 +4156,7 @@ Haszno Score: **70**/100
 
 - [Semestervikarie inom Social Välfärd (vård och omsorg samt LSS)](https://haszno.com/hu/allasok/kulso/700367) – Vårgårda · **72**
 - [Socialsekreterare](https://haszno.com/hu/allasok/kulso/638994) – Vårgårda · **72**
-- [Speciallärarfunktion till specteam åk 7-9 Gullhögskolan](https://haszno.com/hu/allasok/kulso/552220) – Vårgårda · **67**
+- [Speciallärarfunktion till specteam åk 7-9 Gullhögskolan](https://haszno.com/hu/allasok/kulso/552220) – Vårgårda · **65**
 
 ## Värmdö kommun (11)
 

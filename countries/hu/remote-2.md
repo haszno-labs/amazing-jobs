@@ -1,18 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,596 open jobs · 1,285 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
+3,594 open jobs · 1,285 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Taxes for Expats (1)
-
-Haszno Score: **72**/100
-
-- [Applied AI Engineer - Internal Tools (100% Remote)](https://haszno.com/hu/allasok/kulso/319242) – remote · **72**
 
 ## TD SYNNEX (5)
 
@@ -424,9 +418,9 @@ Haszno Score: **74**/100
 
 ## TripleTen (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Outbound Sales Development Representative USA](https://haszno.com/hu/allasok/kulso/696536) – remote · **76**
+- [Outbound Sales Development Representative USA](https://haszno.com/hu/allasok/kulso/696536) – remote · **74**
 
 ## TRM Labs (5)
 
@@ -618,9 +612,9 @@ Haszno Score: **73**/100
 
 ## VALD (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Technical Support Representative](https://haszno.com/hu/allasok/kulso/536625) – remote · **71**
+- [Technical Support Representative](https://haszno.com/hu/allasok/kulso/536625) – remote · **73**
 
 ## Valdera (2)
 
@@ -1262,9 +1256,9 @@ Haszno Score: **74**/100
 
 ## World Bicycle Relief (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **76**
+- [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **73**
 
 ## World Organization of the Scout Movement (1)
 

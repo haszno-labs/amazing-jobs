@@ -963,9 +963,9 @@ Haszno Score: **68**/100
 
 ## Software Mind (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [\[MES\] Senior AI Engineer - AI Tools for L3 Support](https://haszno.com/hu/allasok/kulso/602939) – Poland · **72**
+- [\[MES\] Senior AI Engineer - AI Tools for L3 Support](https://haszno.com/hu/allasok/kulso/602939) – Poland · **75**
 
 ## Sopra Steria (2)
 

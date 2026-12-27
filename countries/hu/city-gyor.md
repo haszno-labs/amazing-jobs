@@ -56,9 +56,9 @@ Haszno Score: **75**/100
 
 ## Borondy Zsuzsanna Erzsebet (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **68**
+- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **66**
 - [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/571927) – Győr · **68**
 
 ## Ceres Zrt. (1)

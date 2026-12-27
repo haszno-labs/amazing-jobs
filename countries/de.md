@@ -752,10 +752,10 @@ Haszno Score: **77**/100
 
 ## BasedBuilders Ltd. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Geschäftsführer\:in (m/w/d) \| Entscheidungsfreiheit \| Bezahlte Weiterbildung](https://haszno.com/hu/allasok/kulso/582601) – Munich · **77**
-- [Geschäftsführer (m/w/d) \| Firmenwagen \| 30 Tage Urlaub](https://haszno.com/hu/allasok/kulso/568919) – Munich · **73**
+- [Geschäftsführer (m/w/d) \| Firmenwagen \| 30 Tage Urlaub](https://haszno.com/hu/allasok/kulso/568919) – Munich · **71**
 
 ## Batch Robotics GmbH (3)
 
@@ -2790,9 +2790,9 @@ Haszno Score: **68**/100
 
 ## Gurobi Optimization (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Security Engineer (EU Remote)](https://haszno.com/hu/allasok/kulso/568915) – Germany · **66**
+- [Security Engineer (EU Remote)](https://haszno.com/hu/allasok/kulso/568915) – Germany · **64**
 
 ## Gusti Leder GmbH (4)
 
@@ -2916,9 +2916,9 @@ Haszno Score: **77**/100
 
 ## Hensslers Schnelle Nummer GmbH (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Teamassistenz Personal &amp; vorbereitende Buchhaltung (m/w/d)](https://haszno.com/hu/allasok/kulso/568918) – Hamburg · **76**
+- [Teamassistenz Personal &amp; vorbereitende Buchhaltung (m/w/d)](https://haszno.com/hu/allasok/kulso/568918) – Hamburg · **74**
 
 ## hey contact heroes GmbH (2)
 
@@ -4547,10 +4547,10 @@ Haszno Score: **73**/100
 
 ## Netlight (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Backend Developer (Java/Spring Boot, AWS) – Internal (m/f/d) \| Munich \| Hybrid](https://haszno.com/hu/allasok/kulso/568917) – Munich · **75**
-- [Working Student - Talent Acquisition](https://haszno.com/hu/allasok/kulso/568916) – Hamburg · **75**
+- [Backend Developer (Java/Spring Boot, AWS) – Internal (m/f/d) \| Munich \| Hybrid](https://haszno.com/hu/allasok/kulso/568917) – Munich · **73**
+- [Working Student - Talent Acquisition](https://haszno.com/hu/allasok/kulso/568916) – Hamburg · **73**
 
 ## Neuverge Tron (1)
 
@@ -6840,9 +6840,9 @@ Haszno Score: **75**/100
 
 ## viatolea (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Growth Marketing Manager (m/w/d) – Denken. Bauen. Wachsen.](https://haszno.com/hu/allasok/kulso/568920) – Nuremberg · **69**
+- [Growth Marketing Manager (m/w/d) – Denken. Bauen. Wachsen.](https://haszno.com/hu/allasok/kulso/568920) – Nuremberg · **67**
 - [Full-Stack Entwickler (m/w/d) – Flutter &amp; Java \| KI-getriebene Softwareentwicklung](https://haszno.com/hu/allasok/kulso/568904) – Nuremberg · **67**
 
 ## Viessmann (1)
@@ -7044,12 +7044,12 @@ Haszno Score: **74**/100
 
 ## Westernacher (4)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Practice Director (m/f/d) - SAP Supply Chain Planning](https://haszno.com/hu/allasok/kulso/568914) – Heidelberg, Germany · **73**
-- [Senior SAP Master Data Management Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/568913) – Heidelberg, Germany · **75**
-- [Solution Architect SAP EWM (m/f/d)](https://haszno.com/hu/allasok/kulso/568912) – Heidelberg, Germany · **73**
-- [Technical SAP Enterprise Architect (w/m/d)](https://haszno.com/hu/allasok/kulso/568911) – Heidelberg, Germany · **67**
+- [Practice Director (m/f/d) - SAP Supply Chain Planning](https://haszno.com/hu/allasok/kulso/568914) – Heidelberg, Germany · **71**
+- [Senior SAP Master Data Management Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/568913) – Heidelberg, Germany · **73**
+- [Solution Architect SAP EWM (m/f/d)](https://haszno.com/hu/allasok/kulso/568912) – Heidelberg, Germany · **71**
+- [Technical SAP Enterprise Architect (w/m/d)](https://haszno.com/hu/allasok/kulso/568911) – Heidelberg, Germany · **65**
 
 ## wetter.com Group GmbH (1)
 

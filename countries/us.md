@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,523 open jobs · 6,699 companies · Haszno Score 72/100 · 🆕 140 new in 24 h
+9,523 open jobs · 6,699 companies · Haszno Score 72/100 · 🆕 131 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (140)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (131)
 
 - [Senior VP of Enterprise Sales](https://haszno.com/hu/allasok/kulso/742917) – Wintermeyer Ventures – United States · **75** · 🆕
 - [Senior Software Engineer, System Validation - EDA Infrastructure](https://haszno.com/hu/allasok/kulso/742918) – NVIDIA – United States · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Temporary Reporter-Researcher](https://haszno.com/hu/allasok/kulso/738324) – The New Republic – United States · **70** · 🆕
 - [Live Chat Representative](https://haszno.com/hu/allasok/kulso/738326) – Titan Facility Services – United States · **73** · 🆕
 - [Oil &amp; Gas Cybersecurity Business Development, Senior Manager](https://haszno.com/hu/allasok/kulso/738328) – Booz Allen Hamilton – United States · **75** · 🆕
-- … 100 more, marked 🆕 in the company list (all parts)
+- … 91 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -2136,7 +2136,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Senior Clinical Research Scientist](https://haszno.com/hu/allasok/kulso/737463) – United States · remote · **74** · 🆕
+- [Senior Clinical Research Scientist](https://haszno.com/hu/allasok/kulso/737463) – United States · remote · **74**
 - [Clinical Specialist - TAVR](https://haszno.com/hu/allasok/kulso/652059) – United States · remote · **74**
 - [Senior Clinical Research Associate - Medical Devices](https://haszno.com/hu/allasok/kulso/652051) – United States · remote · **76**
 
@@ -10763,7 +10763,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Director of B2B Growth](https://haszno.com/hu/allasok/kulso/737460) – United States · remote · **76** · 🆕
+- [Director of B2B Growth](https://haszno.com/hu/allasok/kulso/737460) – United States · remote · **76**
 - [Partnerships &amp; Alliances Manager](https://haszno.com/hu/allasok/kulso/573035) – United States · remote · **71**
 - [Enterprise Account Executive, SaaS Sales -- Mountain and Pacific NW](https://haszno.com/hu/allasok/kulso/573031) – United States · remote · **71**
 

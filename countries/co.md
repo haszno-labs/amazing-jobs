@@ -380,9 +380,9 @@ Haszno Score: **75**/100
 
 ## TripleTen (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – Colombia · **75**
+- [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – Colombia · **73**
 
 ## Twilio (1)
 

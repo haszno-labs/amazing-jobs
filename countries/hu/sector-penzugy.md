@@ -84,9 +84,9 @@ Haszno Score: **84**/100
 
 ## Alpiq (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Short-Term Asset Trader](https://haszno.com/hu/allasok/kulso/644149) – Budapest · **75**
+- [Short-Term Asset Trader](https://haszno.com/hu/allasok/kulso/644149) – Budapest · **70**
 
 ## Alpok Audit Bt. (1)
 
@@ -183,9 +183,9 @@ Haszno Score: **71**/100
 
 ## Borondy Zsuzsanna Erzsebet (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **68**
+- [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/571973) – Győr · **66**
 
 ## Bölcsesség Kezdete Óvoda, Általános Iskola és AMI (1)
 

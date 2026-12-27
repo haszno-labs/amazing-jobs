@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,254 open jobs · 1,618 companies · Haszno Score 73/100 · 🆕 48 new in 24 h
+5,252 open jobs · 1,618 companies · Haszno Score 73/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1505,7 +1505,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Staff Product Security Engineer (Security)](https://haszno.com/hu/allasok/kulso/737183) – Canada, United Kingdom, United States · remote · **80** · 🆕
+- [Staff Product Security Engineer (Security)](https://haszno.com/hu/allasok/kulso/737183) – Canada, United Kingdom, United States · remote · **80**
 - [Staff DevOps Engineer (Platform)](https://haszno.com/hu/allasok/kulso/455440) – remote · **73**
 
 ## PIABO PR GmbH (2)
@@ -2247,7 +2247,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Digital Sales &amp; Business Executive (US Market)](https://haszno.com/hu/allasok/kulso/709434) – remote · **75** · 🆕
+- [Digital Sales &amp; Business Executive (US Market)](https://haszno.com/hu/allasok/kulso/709434) – remote · **75**
 
 ## Replenit (1)
 
@@ -2334,9 +2334,9 @@ Haszno Score: **81**/100
 
 ## Review-collect (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Recruteur / Talent Acquisition Commercial Freelance (Full Remote)](https://haszno.com/hu/allasok/kulso/551695) – remote · **70**
+- [Recruteur / Talent Acquisition Commercial Freelance (Full Remote)](https://haszno.com/hu/allasok/kulso/551695) – remote · **72**
 
 ## REW Technology (13)
 
@@ -3154,12 +3154,12 @@ Haszno Score: **72**/100
 
 ## Software Mind (4)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Sr. Sales Executive - Banking, Financial Services, and Insurance, Europe](https://haszno.com/hu/allasok/kulso/486995) – remote · **80**
-- [Sr. Sales Executive - Media &amp; Entertainment, Europe](https://haszno.com/hu/allasok/kulso/214244) – remote · **77**
-- [\[GFA\] Senior Full-stack Software Engineer (Angular + Nest.js)](https://haszno.com/hu/allasok/kulso/191196) – remote · **77**
-- [\[GFA\] Senior Full-stack Software Engineer (Nest.js/Node.js + React)](https://haszno.com/hu/allasok/kulso/184815) – remote · **68**
+- [Sr. Sales Executive - Banking, Financial Services, and Insurance, Europe](https://haszno.com/hu/allasok/kulso/486995) – remote · **83**
+- [Sr. Sales Executive - Media &amp; Entertainment, Europe](https://haszno.com/hu/allasok/kulso/214244) – remote · **80**
+- [\[GFA\] Senior Full-stack Software Engineer (Angular + Nest.js)](https://haszno.com/hu/allasok/kulso/191196) – remote · **80**
+- [\[GFA\] Senior Full-stack Software Engineer (Nest.js/Node.js + React)](https://haszno.com/hu/allasok/kulso/184815) – remote · **71**
 
 ## Softworld (1)
 
@@ -4422,9 +4422,9 @@ Haszno Score: **74**/100
 
 ## TripleTen (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Outbound Sales Development Representative USA](https://haszno.com/hu/allasok/kulso/696536) – remote · **76**
+- [Outbound Sales Development Representative USA](https://haszno.com/hu/allasok/kulso/696536) – remote · **74**
 
 ## TRM Labs (12)
 
@@ -4679,9 +4679,9 @@ Haszno Score: **73**/100
 
 ## VALD (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Technical Support Representative](https://haszno.com/hu/allasok/kulso/536625) – remote · **71**
+- [Technical Support Representative](https://haszno.com/hu/allasok/kulso/536625) – remote · **73**
 
 ## Valdera (2)
 
@@ -5458,9 +5458,9 @@ Haszno Score: **74**/100
 
 ## World Bicycle Relief (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **76**
+- [Grant Accounting Manager](https://haszno.com/hu/allasok/kulso/489373) – remote · **73**
 
 ## World Organization of the Scout Movement (1)
 
@@ -5552,7 +5552,7 @@ Haszno Score: **72**/100
 
 ## Xperteez Technology (73)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Hardware Expert, Remote - Contract](https://haszno.com/hu/allasok/kulso/536523) – remote · **81**
 - [Software Engineer \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/536409) – remote · **81**
@@ -5577,7 +5577,7 @@ Haszno Score: **73**/100
 - [Software Engineer - Backend \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/196699) – remote · **78**
 - [Hospitality Worker (Toast POS User) \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/195575) – remote · **68**
 - [AI Trainer (Life Sciences), Remote - Contract](https://haszno.com/hu/allasok/kulso/192433) – remote · **58**
-- [Sr. Full-Stack Software Engineer \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/188956) – remote · **78**
+- [Sr. Full-Stack Software Engineer \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/188956) – remote · **74**
 - [Venmo Specialist, Remote- Contract](https://haszno.com/hu/allasok/kulso/185873) – remote · **72**
 - [Mechanical Design Engineer — Semiconductor &amp; Vacuum Hardware, Remote - Contract](https://haszno.com/hu/allasok/kulso/183574) – remote · **72**
 - [Math Programmer (Lean 4) \| Remote - Contract](https://haszno.com/hu/allasok/kulso/159625) – remote · **74**

@@ -1,13 +1,19 @@
 # Estonia – Észtország
 
-1,064 open jobs · 356 companies · Haszno Score 57/100 · 🆕 3 new in 24 h
+1,070 open jobs · 356 companies · Haszno Score 57/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738345) – Mindrift – Estonia · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738474) – Mindrift – Estonia · **77** · 🆕
+- [CNC - paigutuspingi operaator](https://haszno.com/hu/allasok/kulso/743137) – Iron Baltic OÜ – Harju maakond · **64** · 🆕
+- [KEEVITAJA - KOOSTAJA](https://haszno.com/hu/allasok/kulso/743136) – Iron Baltic OÜ – Harju maakond · **54** · 🆕
+- [Laserlõikuspinkide operaator](https://haszno.com/hu/allasok/kulso/743135) – Iron Baltic OÜ – Harju maakond · **64** · 🆕
+- [PLASTIKUOSAKONNA EESTÖÖLINE](https://haszno.com/hu/allasok/kulso/743134) – Iron Baltic OÜ – Harju maakond · **54** · 🆕
+- [PULBERVÄRVIJA](https://haszno.com/hu/allasok/kulso/743133) – Iron Baltic OÜ – Harju maakond · **54** · 🆕
+- [Vallaarhitekt](https://haszno.com/hu/allasok/kulso/743132) – Saaremaa Vallavalitsus – Estonia · **54** · 🆕
 - [Raamatupidaja](https://haszno.com/hu/allasok/kulso/741142) – Valga Vallavalitsus – Valga · **62** · 🆕
 
 ## 1OFFICE OÜ (1)
@@ -866,13 +872,18 @@ Haszno Score: **51**/100
 
 - [Руководитель по персоналу (HR Manager) — на период декретного отпуска](https://haszno.com/hu/allasok/kulso/697576) – Estonia · **51**
 
-## Iron Baltic OÜ (3)
+## Iron Baltic OÜ (8)
 
-Haszno Score: **54**/100
+Haszno Score: **57**/100
 
-- [Arendusinsener](https://haszno.com/hu/allasok/kulso/592468) – Harju maakond · **57**
-- [Rahvusvahelise müügi spetsialist](https://haszno.com/hu/allasok/kulso/592466) – Harju maakond · **57**
-- [TOOTEARENDUSE TEHNILINE PROJEKTIJUHT](https://haszno.com/hu/allasok/kulso/592465) – Harju maakond · **47**
+- [CNC - paigutuspingi operaator](https://haszno.com/hu/allasok/kulso/743137) – Harju maakond · **64** · 🆕
+- [KEEVITAJA - KOOSTAJA](https://haszno.com/hu/allasok/kulso/743136) – Harju maakond · **54** · 🆕
+- [Laserlõikuspinkide operaator](https://haszno.com/hu/allasok/kulso/743135) – Harju maakond · **64** · 🆕
+- [PLASTIKUOSAKONNA EESTÖÖLINE](https://haszno.com/hu/allasok/kulso/743134) – Harju maakond · **54** · 🆕
+- [PULBERVÄRVIJA](https://haszno.com/hu/allasok/kulso/743133) – Harju maakond · **54** · 🆕
+- [Arendusinsener](https://haszno.com/hu/allasok/kulso/592468) – Harju maakond · **59**
+- [Rahvusvahelise müügi spetsialist](https://haszno.com/hu/allasok/kulso/592466) – Harju maakond · **59**
+- [TOOTEARENDUSE TEHNILINE PROJEKTIJUHT](https://haszno.com/hu/allasok/kulso/592465) – Harju maakond · **49**
 
 ## ISB OÜ (1)
 
@@ -1807,10 +1818,11 @@ Haszno Score: **65**/100
 - [Puhastusteenindaja (0,5)](https://haszno.com/hu/allasok/kulso/592132) – Viljandimaa · **65**
 - [Sotsiaaltöötaja (HRK)](https://haszno.com/hu/allasok/kulso/592131) – Viljandimaa · **70**
 
-## Saaremaa Vallavalitsus (2)
+## Saaremaa Vallavalitsus (3)
 
-Haszno Score: **51**/100
+Haszno Score: **52**/100
 
+- [Vallaarhitekt](https://haszno.com/hu/allasok/kulso/743132) – Estonia · **54** · 🆕
 - [Planeeringuspetsialist](https://haszno.com/hu/allasok/kulso/592371) – Estonia · **49**
 - [Piirkonnahaldur (Kihelkonna ja Lümanda piirkond)](https://haszno.com/hu/allasok/kulso/590437) – Estonia · **52**
 

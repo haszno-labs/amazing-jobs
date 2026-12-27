@@ -1866,7 +1866,7 @@ Haszno Score: **67**/100
 
 - [Stage Crew &amp; Technické profesie – Koncerty, festivaly, turné](https://haszno.com/hu/allasok/kulso/567013) – Kukučínova 52, Bratislava · **67**
 
-## STAJAN Slovakia, s.r.o. (7)
+## STAJAN Slovakia, s.r.o. (6)
 
 Haszno Score: **77**/100
 
@@ -1876,7 +1876,6 @@ Haszno Score: **77**/100
 - [Prijmeme elektrikárov aj bez vyhlášky • mzda od 1.520€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/609248) – Nové Mesto nad Váhom · **73**
 - [Naberáme aj bez pohovorov • montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/582059) – Nové Mesto nad Váhom · **77**
 - [Elektrikári hláste sa • kontrolór-tester • mzda od 1.970€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/582041) – Nové Mesto nad Váhom · **77**
-- [Naberáme vo veľkom • vodič VZV-skladník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/576374) – Nové Mesto nad Váhom · **77**
 
 ## STAKOTRA MANUFACTURING, s.r.o. (8)
 
@@ -2232,9 +2231,9 @@ Haszno Score: **72**/100
 
 ## Stranger Soccer (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [License Owner / Operator, Bratislava](https://haszno.com/hu/allasok/kulso/682983) – Bratislava · **76**
+- [License Owner / Operator, Bratislava](https://haszno.com/hu/allasok/kulso/682983) – Bratislava · **78**
 
 ## StreamUnlimited - Part of Bose Audio Technology (1)
 
@@ -6629,3 +6628,12 @@ Haszno Score: **79**/100
 - [Technológ / Technologička](https://haszno.com/hu/allasok/kulso/550025) – Vrútky · **82**
 - [Technológ / technologička zvárania](https://haszno.com/hu/allasok/kulso/549866) – ŽOS Vrútky a.s., Dielenská Kružná II, Vrútky · **82**
 - [Strojársky konštruktér / konštruktérka](https://haszno.com/hu/allasok/kulso/546756) – ŽOS Vrútky a.s., Dielenská Kružná II, Vrútky · **82**
+
+## ZOVOS - EKO, s.r.o. (4)
+
+Haszno Score: **79**/100
+
+- [Zvárač / zváračka – zámočník / zámočníčka \| 1 zmena \| stabilná práca + 500 € náborový bonus](https://haszno.com/hu/allasok/kulso/588208) – Čab · **77**
+- [Údržbár – elektrikár – (m/ž) – jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/576689) – Lahne 268, Čab · **77**
+- [Koordinátor výrobnej prevádzky (m/ž)](https://haszno.com/hu/allasok/kulso/566277) – Krušovce-Topoľčany · **80**
+- [Majster/Majsterka strojárskej výroby (2-zmenná prevádzka)](https://haszno.com/hu/allasok/kulso/565025) – Čab · **80**

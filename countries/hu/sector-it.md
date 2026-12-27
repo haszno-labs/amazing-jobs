@@ -278,9 +278,9 @@ Haszno Score: **86**/100
 
 ## CUJO AI® (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Lead Data Analyst (Analytics Engineering), Data Platform](https://haszno.com/hu/allasok/kulso/644152) – Budapest · **73**
+- [Lead Data Analyst (Analytics Engineering), Data Platform](https://haszno.com/hu/allasok/kulso/644152) – Budapest · **68**
 
 ## Cws International Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -443,9 +443,9 @@ Haszno Score: **76**/100
 
 ## EUROAPI (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [IT On site support technician](https://haszno.com/hu/allasok/kulso/644155) – Budapest · **76**
+- [IT On site support technician](https://haszno.com/hu/allasok/kulso/644155) – Budapest · **71**
 - [IT On site support technician](https://haszno.com/hu/allasok/kulso/644018) – Budapest · **76**
 
 ## Eurofins (1)
@@ -921,9 +921,9 @@ Haszno Score: **83**/100
 
 ## Mito (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Digital Analyst Freelancer](https://haszno.com/hu/allasok/kulso/551699) – Hungary · remote · **69**
+- [Digital Analyst Freelancer](https://haszno.com/hu/allasok/kulso/551699) – Hungary · remote · **71**
 
 ## MOL Group (3)
 

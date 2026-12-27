@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-559 open jobs · 349 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+562 open jobs · 350 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Owner Information Coordinator](https://haszno.com/hu/allasok/kulso/740334) – Ford Magyarország – Szentendre · **78** · 🆕
 - [Gazdasági igazgató](https://haszno.com/hu/allasok/kulso/741019) – Leier Hungaria Kft. – Hajdúszoboszló · **83** · 🆕
@@ -20,7 +20,6 @@
 - [Kárrendezési koordinátor](https://haszno.com/hu/allasok/kulso/713969) – Scania Magyarország – Budapest · **77** · 🆕
 - [Brigádvezető](https://haszno.com/hu/allasok/kulso/741026) – Ingyen Energia Haz Kft. – Szeged · **78** · 🆕
 - [Senior Analyst Internal Controls (F/M/X)](https://haszno.com/hu/allasok/kulso/710612) – Mondelēz International – Budapest · **84** · 🆕
-- [Order Manager Trainee](https://haszno.com/hu/allasok/kulso/708149) – Omterra – Budapest · **82** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -472,6 +471,12 @@ Haszno Score: **78**/100
 - [AP/AR Analyst (Junior to Senior) - (1 day per week in the office)](https://haszno.com/hu/allasok/kulso/575346) – Budapest · **77**
 - [Workplace Analyst - Client Delivery](https://haszno.com/hu/allasok/kulso/515917) – Hungary · **70**
 
+## CS Outsource (1)
+
+Haszno Score: **70**/100
+
+- [Lead Manager](https://haszno.com/hu/allasok/kulso/743667) – Hungary · **70**
+
 ## Csongrád-Csanád Megyei Kormányhivatal (1)
 
 Haszno Score: **83**/100
@@ -525,10 +530,11 @@ Haszno Score: **70**/100
 - [Manager, FSI Deal Transformation and Post-Merger Integration Advisory](https://haszno.com/hu/allasok/kulso/507672) – Hungary · **70**
 - [Manager, Tech M&amp;A Advisory](https://haszno.com/hu/allasok/kulso/507671) – Hungary · **70**
 
-## DEPT® (11)
+## DEPT® (12)
 
 Haszno Score: **85**/100
 
+- [Motion Design Lead](https://haszno.com/hu/allasok/kulso/743668) – Budapest · **80**
 - [CRM Consultant](https://haszno.com/hu/allasok/kulso/709394) – Budapest · **84**
 - [Mid/Senior Project Manager (Media)](https://haszno.com/hu/allasok/kulso/681227) – Budapest · **84**
 - [Senior Resource Manager / Traffic Manager](https://haszno.com/hu/allasok/kulso/602997) – Budapest, Skopje, Zagreb · **84**
@@ -787,9 +793,9 @@ Haszno Score: **74**/100
 
 ## Foxpost Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Head of Human Resources](https://haszno.com/hu/allasok/kulso/571992) – Budapest · **85**
+- [Head of Human Resources](https://haszno.com/hu/allasok/kulso/571992) – Budapest · **83**
 
 ## FOXPOST SRO. (1)
 
@@ -1560,7 +1566,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Order Manager Trainee](https://haszno.com/hu/allasok/kulso/708149) – Budapest · **82** · 🆕
+- [Order Manager Trainee](https://haszno.com/hu/allasok/kulso/708149) – Budapest · **82**
 - [Management Support Specialist - Competence Center](https://haszno.com/hu/allasok/kulso/551274) – Budapest · **69**
 
 ## OnTarget Communications (1)
@@ -1571,10 +1577,10 @@ Haszno Score: **76**/100
 
 ## Opella (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Business Intelligence Analyst](https://haszno.com/hu/allasok/kulso/723931) – Budapest · **78**
-- [Customer Performance Manager - Hungary](https://haszno.com/hu/allasok/kulso/644154) – Budapest · **78**
+- [Customer Performance Manager - Hungary](https://haszno.com/hu/allasok/kulso/644154) – Budapest · **73**
 
 ## OTP Bank (4)
 
@@ -1790,10 +1796,11 @@ Haszno Score: **75**/100
 
 - [Head of Foundation Services](https://haszno.com/hu/allasok/kulso/672365) – Budapest · **75**
 
-## Roche (1)
+## Roche (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Product Owner (Martech &amp; AI)](https://haszno.com/hu/allasok/kulso/743663) – Budapest · **78**
 - [Global SHE Audit Manager](https://haszno.com/hu/allasok/kulso/710003) – Budapest · **80**
 
 ## Romaversitas Alapítvány (1)

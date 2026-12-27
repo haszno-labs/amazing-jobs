@@ -171,9 +171,9 @@ Haszno Score: **60**/100
 
 ## Axelera AI (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/644153) – Hungary · remote · **76**
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/644153) – Hungary · remote · **71**
 
 ## Axial Kft. (1)
 
@@ -625,10 +625,11 @@ Haszno Score: **62**/100
 
 - [Salesforce Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/268273) – Hungary · **62**
 
-## CS Outsource (3)
+## CS Outsource (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
+- [Lead Manager](https://haszno.com/hu/allasok/kulso/743667) – Hungary · **70**
 - [Guest Relations Specialist](https://haszno.com/hu/allasok/kulso/734129) – Hungary · remote · **76**
 - [Virtual Assistant](https://haszno.com/hu/allasok/kulso/708704) – Hungary · remote · **78**
 - [Virtual Assistant](https://haszno.com/hu/allasok/kulso/637751) – Hungary · **65**
@@ -655,8 +656,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [AI Safety Evaluator – French](https://haszno.com/hu/allasok/kulso/709435) – Hungary · remote · **78** · 🆕
-- [AI Safety Evaluator – Italian](https://haszno.com/hu/allasok/kulso/709433) – Hungary · remote · **78** · 🆕
+- [AI Safety Evaluator – French](https://haszno.com/hu/allasok/kulso/709435) – Hungary · remote · **78**
+- [AI Safety Evaluator – Italian](https://haszno.com/hu/allasok/kulso/709433) – Hungary · remote · **78**
 
 ## Del Copy Bt. (1)
 
@@ -803,9 +804,9 @@ Haszno Score: **72**/100
 
 ## Egis Pharmaceuticals PLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **73**
+- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **75**
 
 ## Ekisz Kft. (1)
 
@@ -1909,9 +1910,9 @@ Haszno Score: **72**/100
 
 ## Mito (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Digital Analyst Freelancer](https://haszno.com/hu/allasok/kulso/551699) – Hungary · remote · **69**
+- [Digital Analyst Freelancer](https://haszno.com/hu/allasok/kulso/551699) – Hungary · remote · **71**
 
 ## Mixpakk Kft (1)
 

@@ -6117,9 +6117,9 @@ Haszno Score: **69**/100
 
 ## Stranger Soccer (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [License Owner / Operator, Bratislava](https://haszno.com/hu/allasok/kulso/682983) – Bratislava · **76**
+- [License Owner / Operator, Bratislava](https://haszno.com/hu/allasok/kulso/682983) – Bratislava · **78**
 
 ## StreamUnlimited - Part of Bose Audio Technology (1)
 

@@ -33,9 +33,9 @@ Haszno Score: **70**/100
 
 ## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [szerelőipari szakmunkás (lakatos vagy kőműves)](https://haszno.com/hu/allasok/kulso/644714) – Csongrád · **76**
+- [szerelőipari szakmunkás (lakatos vagy kőműves)](https://haszno.com/hu/allasok/kulso/644714) – Csongrád · **71**
 
 ## Alteo Nyrt. (1)
 
@@ -1015,9 +1015,9 @@ Haszno Score: **76**/100
 
 ## Semmelweis University (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [segédmunkás-Szent Rókus Klinikai Tömbigazgatóság](https://haszno.com/hu/allasok/kulso/644712) – Budapest · **82**
+- [segédmunkás-Szent Rókus Klinikai Tömbigazgatóság](https://haszno.com/hu/allasok/kulso/644712) – Budapest · **77**
 
 ## Sharp Invest Kft. (1)
 

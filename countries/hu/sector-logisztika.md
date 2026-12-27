@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-374 open jobs · 233 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+374 open jobs · 233 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Supply chain team leader](https://haszno.com/hu/allasok/kulso/741084) – Tk Accelis Materials Hungary Zrt. – Győr · **78** · 🆕
 - [Senior Production Planner](https://haszno.com/hu/allasok/kulso/741122) – Filtrona Filters Kft. – Szigetszentmiklós · **83** · 🆕
@@ -15,7 +15,6 @@
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Valeo – Veszprém · **80** · 🆕
 - [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Arrow Electronics – Budapest · **73** · 🆕
 - [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – DS Smith – Győr · **80** · 🆕
-- [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – CATL Debrecen – Debrecen · **76** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -229,7 +228,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **76**/100
 
-- [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – Debrecen · **76** · 🆕
+- [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – Debrecen · **76**
 
 ## CEVA Logistics (3)
 

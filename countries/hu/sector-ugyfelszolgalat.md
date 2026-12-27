@@ -72,9 +72,9 @@ Haszno Score: **71**/100
 
 ## Borondy Zsuzsanna Erzsebet (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/572083) – Mosonmagyaróvár · **68**
+- [Ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/572083) – Mosonmagyaróvár · **66**
 
 ## Bosch (1)
 
@@ -494,9 +494,9 @@ Haszno Score: **71**/100
 
 ## OKX (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Senior Agent, Customer Service (Polish Speaker)](https://haszno.com/hu/allasok/kulso/644150) – Budapest · **81**
+- [Senior Agent, Customer Service (Polish Speaker)](https://haszno.com/hu/allasok/kulso/644150) – Budapest · **76**
 
 ## One Magyarország Zrt. (1)
 

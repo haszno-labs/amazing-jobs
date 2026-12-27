@@ -112,9 +112,9 @@ Haszno Score: **78**/100
 
 ## Egis Pharmaceuticals PLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **73**
+- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **75**
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 

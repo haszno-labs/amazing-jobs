@@ -1654,12 +1654,12 @@ Haszno Score: **65**/100
 
 ## Workleap (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Software Development Manager - ShareGate](https://haszno.com/hu/allasok/kulso/652070) – Canada · remote · **78**
-- [Senior Application Security Specialist](https://haszno.com/hu/allasok/kulso/647880) – Canada · **75**
-- [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/647426) – Canada · remote · **74**
-- [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/538009) – Canada · **68**
+- [Software Development Manager - ShareGate](https://haszno.com/hu/allasok/kulso/652070) – Canada · remote · **80**
+- [Senior Application Security Specialist](https://haszno.com/hu/allasok/kulso/647880) – Canada · **77**
+- [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/647426) – Canada · remote · **76**
+- [Manager, Account Management - ShareGate](https://haszno.com/hu/allasok/kulso/538009) – Canada · **70**
 
 ## WorkStaff360 (1)
 

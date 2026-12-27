@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-447 open jobs · 262 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+449 open jobs · 264 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -123,9 +123,9 @@ Haszno Score: **83**/100
 
 ## AutoZone (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [REPRESENTANTE VENTAS](https://haszno.com/hu/allasok/kulso/644148) – Tab · **62**
+- [REPRESENTANTE VENTAS](https://haszno.com/hu/allasok/kulso/644148) – Tab · **57**
 
 ## Avantor (1)
 
@@ -716,6 +716,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Gépjármű értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/434488) – Békéscsaba · **70**
+
+## Hoya Vision Care (1)
+
+Haszno Score: **73**/100
+
+- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/743662) – Budapest · **73**
 
 ## HR Energy Recruitment Agency (1)
 
@@ -1323,6 +1329,12 @@ Haszno Score: **74**/100
 Haszno Score: **69**/100
 
 - [Telesales Hungary](https://haszno.com/hu/allasok/kulso/256395) – Hungary · remote · **69**
+
+## Procter &amp; Gamble (1)
+
+Haszno Score: **77**/100
+
+- [Future Key Account Manager Program](https://haszno.com/hu/allasok/kulso/743666) – Budapest · **77**
 
 ## Prodiák Iskolaszövetkezet (1)
 

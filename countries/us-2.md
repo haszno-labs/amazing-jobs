@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,523 open jobs · 6,699 companies · Haszno Score 72/100 · 🆕 140 new in 24 h
+9,523 open jobs · 6,699 companies · Haszno Score 72/100 · 🆕 131 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -769,7 +769,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/737458) – United States · remote · **73** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/737458) – United States · remote · **73**
 
 ## EPRI (1)
 
@@ -10790,7 +10790,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Regional Partner Manager – Reseller, AMER](https://haszno.com/hu/allasok/kulso/737455) – United States · remote · **77** · 🆕
+- [Regional Partner Manager – Reseller, AMER](https://haszno.com/hu/allasok/kulso/737455) – United States · remote · **77**
 
 ## Later (1)
 
@@ -10820,7 +10820,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Content Syndication Specialist](https://haszno.com/hu/allasok/kulso/737459) – United States · remote · **76** · 🆕
+- [Content Syndication Specialist](https://haszno.com/hu/allasok/kulso/737459) – United States · remote · **76**
 - [Content Syndication Specialist](https://haszno.com/hu/allasok/kulso/657556) – United States · **75**
 - [Lead, Paid Marketing, Make &amp; Manage Money](https://haszno.com/hu/allasok/kulso/529772) – United States · **68**
 
@@ -12202,11 +12202,11 @@ Haszno Score: **79**/100
 
 ## Magnific (3)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [RevOps Systems Administrator](https://haszno.com/hu/allasok/kulso/551665) – United States · **68**
-- [Forward Deployed Creative - Filmmaker expert (LA)](https://haszno.com/hu/allasok/kulso/551652) – United States · **68**
-- [Field Marketing Specialist](https://haszno.com/hu/allasok/kulso/551645) – United States · **68**
+- [RevOps Systems Administrator](https://haszno.com/hu/allasok/kulso/551665) – United States · **70**
+- [Forward Deployed Creative - Filmmaker expert (LA)](https://haszno.com/hu/allasok/kulso/551652) – United States · **70**
+- [Field Marketing Specialist](https://haszno.com/hu/allasok/kulso/551645) – United States · **70**
 
 ## Magnit (1)
 

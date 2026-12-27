@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-162 open jobs · 99 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+163 open jobs · 99 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,9 +32,9 @@ Haszno Score: **58**/100
 
 ## Adecco Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/644151) – Budapest · **82**
+- [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/644151) – Budapest · **77**
 - [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/507684) – Budapest · **78**
 
 ## Agromilk Co. ltd. (1)
@@ -242,11 +242,12 @@ Haszno Score: **50**/100
 
 - [Obsluha dřevoobráběcích strojů](https://haszno.com/hu/allasok/kulso/564674) – Buk · **50**
 
-## Egis Pharmaceuticals PLC (1)
+## Egis Pharmaceuticals PLC (2)
 
-Haszno Score: **90**/100
+Haszno Score: **91**/100
 
-- [Junior törzskönyvező dokumentátor](https://haszno.com/hu/allasok/kulso/696502) – Budapest · **90**
+- [Üzletfejlesztési gyakornok](https://haszno.com/hu/allasok/kulso/743661) – Budapest · **90**
+- [Junior törzskönyvező dokumentátor](https://haszno.com/hu/allasok/kulso/696502) – Budapest · **92**
 
 ## Envirotis Holding Zrt. (1)
 

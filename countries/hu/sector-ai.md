@@ -10,9 +10,9 @@
 
 ## Axelera AI (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/644153) – Hungary · remote · **76**
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/644153) – Hungary · remote · **71**
 
 ## Bamboo Works (1)
 
