@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,247 open jobs · 1,618 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
+5,247 open jobs · 1,618 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
 - [Senior Hypervisor Engineer](https://haszno.com/hu/allasok/kulso/741671) – Nebius – remote · **79** · 🆕
 - [Sales Director, UK, Nordics &amp; EMEA Key Accounts](https://haszno.com/hu/allasok/kulso/737648) – Danaher – remote · **81** · 🆕
@@ -38,7 +38,6 @@
 - [Freelance - Data Annotation Specialist All Languages (100% Remote within Europe)](https://haszno.com/hu/allasok/kulso/737035) – Docplanner – remote · **80** · 🆕
 - [Full Stack Web Engineer (Python &amp; React)](https://haszno.com/hu/allasok/kulso/737424) – Oowlish Technology – Argentina, Brazil, Mexico · remote · **84** · 🆕
 - [Head of Marketing](https://haszno.com/hu/allasok/kulso/733681) – Easyship – remote · **82** · 🆕
-- [API &amp; Integration Developer](https://haszno.com/hu/allasok/kulso/710286) – EUROPEAN DYNAMICS – remote · **85** · 🆕
 
 ## 1Password (10)
 
@@ -3748,7 +3747,7 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [Platform / DevOps / SRE Engineer](https://haszno.com/hu/allasok/kulso/710287) – remote · **85**
-- [API &amp; Integration Developer](https://haszno.com/hu/allasok/kulso/710286) – remote · **85** · 🆕
+- [API &amp; Integration Developer](https://haszno.com/hu/allasok/kulso/710286) – remote · **85**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/706675) – remote · **85**
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/469065) – remote · **81**
 - [Full Stack (Java) Developer with German](https://haszno.com/hu/allasok/kulso/466895) – remote · **85**
