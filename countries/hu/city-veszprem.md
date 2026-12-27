@@ -186,9 +186,9 @@ Haszno Score: **65**/100
 
 ## Trafimax Bt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Hálózati koordinátor](https://haszno.com/hu/allasok/kulso/644111) – Veszprém · **81**
+- [Hálózati koordinátor](https://haszno.com/hu/allasok/kulso/644111) – Veszprém · **76**
 
 ## Valeo (6)
 

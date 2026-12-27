@@ -1,11 +1,13 @@
 # Marketing · Slovakia – Szlovákia
 
-846 open jobs · 499 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+848 open jobs · 499 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Naberáme vo veľkom • vodič VZV-skladník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/743131) – STAJAN Slovakia, s.r.o. – Nové Mesto nad Váhom · **82** · 🆕
+- [Elektrikári hláste sa • kontrolór-tester • mzda od 1.970€/mesiac + stravné 6,98€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/743130) – STAJAN Slovakia, s.r.o. – Nové Mesto nad Váhom · **82** · 🆕
 - [TOP práca len na 1 zmenu v Senci? Len ranné + doprava z Pezinka zdarma, práca vhodnejšia pre mužov!](https://haszno.com/hu/allasok/kulso/733882) – INDEX NOSLUŠ s.r.o. – Logistický park Senec, Senec · **84** · 🆕
 - [Pridaj sa do tímu skladníkov s VZV v Nitre - stabilná práca!](https://haszno.com/hu/allasok/kulso/733881) – INDEX NOSLUŠ s.r.o. – Novozámocká 185A, Dolné Krškany, Nitra · **80** · 🆕
 
@@ -2743,12 +2745,14 @@ Haszno Score: **80**/100
 
 - [Hľadáme ťa !Obsluha baru a výherných prístrojov – krupier/ka – čašník/čka v Košiciach](https://haszno.com/hu/allasok/kulso/564282) – Košice · **80**
 
-## STAJAN Slovakia, s.r.o. (5)
+## STAJAN Slovakia, s.r.o. (7)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
-- [Montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35/€deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/609249) – Nové Mesto nad Váhom · **68**
-- [Prijmeme elektrikárov aj bez vyhlášky • mzda od 1.520€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/609248) – Nové Mesto nad Váhom · **68**
+- [Naberáme vo veľkom • vodič VZV-skladník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/743131) – Nové Mesto nad Váhom · **82** · 🆕
+- [Elektrikári hláste sa • kontrolór-tester • mzda od 1.970€/mesiac + stravné 6,98€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/743130) – Nové Mesto nad Váhom · **82** · 🆕
+- [Montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35/€deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/609249) – Nové Mesto nad Váhom · **73**
+- [Prijmeme elektrikárov aj bez vyhlášky • mzda od 1.520€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/609248) – Nové Mesto nad Váhom · **73**
 - [Naberáme aj bez pohovorov • montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/582059) – Nové Mesto nad Váhom · **77**
 - [Elektrikári hláste sa • kontrolór-tester • mzda od 1.970€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/582041) – Nové Mesto nad Váhom · **77**
 - [Naberáme vo veľkom • vodič VZV-skladník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/576374) – Nové Mesto nad Váhom · **77**

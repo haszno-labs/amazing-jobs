@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,044 open jobs · 2,639 companies · Haszno Score 73/100 · 🆕 198 new in 24 h
+12,044 open jobs · 2,639 companies · Haszno Score 73/100 · 🆕 195 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1423,10 +1423,10 @@ Haszno Score: **64**/100
 
 ## Omsorg Assistans 1 AB (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Glad tjej söker flera personliga assistenter! Dag/kväll-helg](https://haszno.com/hu/allasok/kulso/552229) – Katrineholm · **75**
-- [Glad tjej söker flera personliga assistenter- vaken natt](https://haszno.com/hu/allasok/kulso/552228) – Katrineholm · **75**
+- [Glad tjej söker flera personliga assistenter! Dag/kväll-helg](https://haszno.com/hu/allasok/kulso/552229) – Katrineholm · **73**
+- [Glad tjej söker flera personliga assistenter- vaken natt](https://haszno.com/hu/allasok/kulso/552228) – Katrineholm · **73**
 - [Kvinnligt Personlig assistent som älskar att resa sökes.](https://haszno.com/hu/allasok/kulso/541190) – Sundbyberg · **73**
 
 ## Omsorgsgruppen IN AB (2)

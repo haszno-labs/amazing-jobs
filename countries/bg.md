@@ -1,14 +1,14 @@
 # Bulgaria – Bulgária
 
-1,256 open jobs · 452 companies · Haszno Score 58/100 · 🆕 3 new in 24 h
+1,257 open jobs · 453 companies · Haszno Score 58/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Mindrift – Bulgaria · **77** · 🆕
+- [Шофьор куриер](https://haszno.com/hu/allasok/kulso/743129) – СТАНЕВ 99 ЕООД – София · **59** · 🆕
 - [Международен Шофьор](https://haszno.com/hu/allasok/kulso/739749) – ДИЛИ МАР ЕООД – Bulgaria · **51** · 🆕
-- [Senior Solution Engineer (Presales) - Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/737184) – Appfire – Bulgaria · remote · **78** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -20,7 +20,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **76**/100
 
-- [Senior Solution Engineer (Presales) - Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/737184) – Bulgaria · remote · **78** · 🆕
+- [Senior Solution Engineer (Presales) - Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/737184) – Bulgaria · remote · **78**
 - [Senior Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/524888) – Bulgaria · remote · **78**
 - [Senior Deal Desk Analyst](https://haszno.com/hu/allasok/kulso/504139) – Bulgaria · remote · **71**
 
@@ -3045,6 +3045,12 @@ Haszno Score: **57**/100
 Haszno Score: **57**/100
 
 - [Работник кухня](https://haszno.com/hu/allasok/kulso/543417) – Пловдив · **57**
+
+## СТАНЕВ 99 ЕООД (1)
+
+Haszno Score: **59**/100
+
+- [Шофьор куриер](https://haszno.com/hu/allasok/kulso/743129) – София · **59** · 🆕
 
 ## СТАНТОР ЕООД (4)
 

@@ -1,14 +1,15 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,523 open jobs · 2,092 companies · Haszno Score 72/100 · 🆕 13 new in 24 h
+4,524 open jobs · 2,093 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – AUTO EXTRA – Zlaté Moravce · **71** · 🆕
+- [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/743128) – M1 PARTNERS, s.r.o. – Staviteľská 3, Bratislava · **82** · 🆕
 - [Vodič/ka nákladnej kontajnerovej dopravy, Dun. Streda a okolie do 50-100 km (čistá mzda od 1.400 EUR do 2.200 EUR)](https://haszno.com/hu/allasok/kulso/739797) – GROPO Slovakia, s. r. o. – Hlavná 45/62, Dunajská Streda · **71** · 🆕
 - [Obchodný zástupca / obchodná zástupkyňa MetLife – flexibilný čas a osobné zaškolenie](https://haszno.com/hu/allasok/kulso/739796) – MetLife Europe d.a.c., pobočka poisťovne z iného členského štátu – Slovakia · remote · **74** · 🆕
 - [.NET/C\# vývojár (m/ž) - finančný sektor, STABILITA Firmy](https://haszno.com/hu/allasok/kulso/739788) – Manuvia, a. s. – Žilina · **74** · 🆕
@@ -7746,6 +7747,12 @@ Haszno Score: **68**/100
 Haszno Score: **80**/100
 
 - [Predavač/ka M+ M TABAK Kaufland Zlaté Moravce](https://haszno.com/hu/allasok/kulso/546754) – Továrenská, Zlaté Moravce · **80**
+
+## M1 PARTNERS, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/743128) – Staviteľská 3, Bratislava · **82** · 🆕
 
 ## MAČAJ, a.s. (1)
 

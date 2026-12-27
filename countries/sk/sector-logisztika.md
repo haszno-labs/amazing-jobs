@@ -340,9 +340,9 @@ Haszno Score: **74**/100
 
 ## Lenovo (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **80**
+- [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **75**
 
 ## Lenovo (Slovakia) s.r.o. (2)
 

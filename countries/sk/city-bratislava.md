@@ -1,13 +1,14 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,430 open jobs · 951 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+2,431 open jobs · 951 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
+- [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/743128) – M1 PARTNERS, s.r.o. – Staviteľská 3, Bratislava · **82** · 🆕
 - [AI lektor / AI lektorka (Claude, ChatGPT, automatizácie)](https://haszno.com/hu/allasok/kulso/739795) – Dataswans s. r. o. – Pribinova 25, Bratislava · **71** · 🆕
 - [Operátor VÝROBY (m/ž) - PO-PIA (7-15\:30 hod) - STABILITA](https://haszno.com/hu/allasok/kulso/739793) – Manuvia, a. s. – Bratislava · **76** · 🆕
 - [OSOBNÝ bankár (m/ž) - pre Stabilnú TOP banku na trhu](https://haszno.com/hu/allasok/kulso/739792) – Manuvia, a. s. – Bratislava · **76** · 🆕
@@ -1717,9 +1718,9 @@ Haszno Score: **65**/100
 
 ## DHL Express (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **76**
+- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **71**
 
 ## DHL Group (8)
 
@@ -3499,10 +3500,10 @@ Haszno Score: **67**/100
 
 ## Lenovo (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **78**
-- [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **80**
+- [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **75**
 
 ## Lenovo (Slovakia) s.r.o. (10)
 
@@ -3643,10 +3644,11 @@ Haszno Score: **78**/100
 - [Očný optik a optometrista v DUOS](https://haszno.com/hu/allasok/kulso/587226) – Eurovea, Pribinova, Bratislava · **77**
 - [Očný lekár - oftalmológ v DUOS](https://haszno.com/hu/allasok/kulso/555734) – Dunajská 3, Bratislava · **78**
 
-## M1 PARTNERS, s.r.o. (2)
+## M1 PARTNERS, s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/743128) – Staviteľská 3, Bratislava · **82** · 🆕
 - [Manažér rozvoja obchodu B2B \| Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/717174) – Staviteľská, Bratislava · **80**
 - [Manažér rozvoja obchodu B2B \| Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/710067) – Staviteľská, Bratislava · **80**
 
@@ -5989,9 +5991,9 @@ Haszno Score: **67**/100
 
 ## Spin Master (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Order Management Specialist with Italian language](https://haszno.com/hu/allasok/kulso/644007) – Bratislava · **76**
+- [Order Management Specialist with Italian language](https://haszno.com/hu/allasok/kulso/644007) – Bratislava · **71**
 - [Credit and Collections Specialist](https://haszno.com/hu/allasok/kulso/574522) – Bratislava · **67**
 
 ## Spin Master International B.V. (3)
@@ -6401,9 +6403,9 @@ Haszno Score: **79**/100
 
 ## TELUS Digital (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Pracovník zákaznického servisu (m/f/d) s češtinou](https://haszno.com/hu/allasok/kulso/644009) – Bratislava · **81**
+- [Pracovník zákaznického servisu (m/f/d) s češtinou](https://haszno.com/hu/allasok/kulso/644009) – Bratislava · **76**
 
 ## TEMPUS GROUP a.s. (4)
 
@@ -6465,10 +6467,10 @@ Haszno Score: **79**/100
 
 ## TESCO STORES SR, a.s. (14)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **76**
-- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/644008) – Bratislava · **76**
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **71**
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/644008) – Bratislava · **71**
 - [Asistent/ka predaja zákazníkom -Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/633294) – Bratislava · **72**
 - [Vedúci/a zmeny v tréningu pre Tesco Supermarket Hálova](https://haszno.com/hu/allasok/kulso/595177) – Bratislava · **63**
 - [Asistent/ka pre Tesco Expres Rajecká - hľadáme kolegov do novootváranej prevádzky](https://haszno.com/hu/allasok/kulso/594634) – Bratislava · **63**

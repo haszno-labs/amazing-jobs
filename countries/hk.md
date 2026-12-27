@@ -1,6 +1,6 @@
 # Hong Kong SAR China – Hongkong KKT
 
-26 open jobs · 13 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+25 open jobs · 12 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,12 +22,6 @@
 Haszno Score: **62**/100
 
 - [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Hong Kong · **62**
-
-## Animoca Brands (1)
-
-Haszno Score: **65**/100
-
-- [Data Platform &amp; Product Analytics Engineer](https://haszno.com/hu/allasok/kulso/492375) – Hong Kong · **65**
 
 ## Binance (2)
 
@@ -77,9 +71,9 @@ Haszno Score: **66**/100
 
 ## NXP Semiconductors (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Distribution Corporate Account Manager](https://haszno.com/hu/allasok/kulso/643380) – Hong Kong · **70**
+- [Distribution Corporate Account Manager](https://haszno.com/hu/allasok/kulso/643380) – Hong Kong · **65**
 
 ## OKX (4)
 

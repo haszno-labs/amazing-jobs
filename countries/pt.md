@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-78 open jobs · 48 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+75 open jobs · 45 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,12 +65,6 @@ Haszno Score: **74**/100
 Haszno Score: **66**/100
 
 - [AI Senior Developer](https://haszno.com/hu/allasok/kulso/509781) – Portugal · remote · **66**
-
-## Caixa Mágica Software (1)
-
-Haszno Score: **65**/100
-
-- [Financial Controller (Junior/Mid-level)](https://haszno.com/hu/allasok/kulso/492486) – Portugal · **65**
 
 ## Canonical (1)
 
@@ -255,12 +249,6 @@ Haszno Score: **64**/100
 
 - [Gestor de Melhoria Contínua &amp; Go-To-Market Técnica](https://haszno.com/hu/allasok/kulso/622076) – Portugalia · **64**
 
-## QIMA (1)
-
-Haszno Score: **65**/100
-
-- [Director of IT Infrastructure and Security](https://haszno.com/hu/allasok/kulso/492417) – Portugal · **65**
-
 ## Recruityard (1)
 
 Haszno Score: **70**/100
@@ -326,9 +314,3 @@ Haszno Score: **82**/100
 Haszno Score: **76**/100
 
 - [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/521302) – Portugal · **76**
-
-## Visor.ai (1)
-
-Haszno Score: **65**/100
-
-- [Growth Operations Manager](https://haszno.com/hu/allasok/kulso/492457) – Portugal · **65**

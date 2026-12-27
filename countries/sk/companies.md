@@ -5982,9 +5982,9 @@ Haszno Score: **72**/100
 
 ## DHL Express (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **76**
+- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **71**
 - [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **61**
 
 ## DHL Group (16)

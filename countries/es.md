@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-235 open jobs · 112 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+232 open jobs · 109 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,12 +32,6 @@ Haszno Score: **64**/100
 Haszno Score: **65**/100
 
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/496457) – Spain · **65**
-
-## Abbott (1)
-
-Haszno Score: **70**/100
-
-- [Sales Representative - ADC - Guipúzcoa](https://haszno.com/hu/allasok/kulso/492370) – Spain · **70**
 
 ## Ad4screen (1)
 
@@ -156,12 +150,6 @@ Haszno Score: **69**/100
 
 - [Helpdesk Software Engineer](https://haszno.com/hu/allasok/kulso/654674) – Riudellots de la Selva, Catalonia, Spain · **69**
 
-## Concentrix (1)
-
-Haszno Score: **70**/100
-
-- [Director, Account Management](https://haszno.com/hu/allasok/kulso/492408) – Spain · **70**
-
 ## Cremanski &amp; Company (1)
 
 Haszno Score: **65**/100
@@ -197,12 +185,6 @@ Haszno Score: **69**/100
 Haszno Score: **72**/100
 
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Spain · **72**
-
-## Devoteam (1)
-
-Haszno Score: **70**/100
-
-- [Atlassian Solution Engineer](https://haszno.com/hu/allasok/kulso/492450) – Spain · **70**
 
 ## Dexcom (1)
 
@@ -599,9 +581,9 @@ Haszno Score: **65**/100
 
 ## SDG Group (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Data Architect](https://haszno.com/hu/allasok/kulso/334226) – Spain · **67**
+- [Data Architect](https://haszno.com/hu/allasok/kulso/334226) – Spain · **62**
 
 ## Sierra (1)
 

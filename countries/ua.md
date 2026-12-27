@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-36 open jobs · 24 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+34 open jobs · 23 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -87,13 +87,6 @@ Haszno Score: **65**/100
 
 - [Developer-Configurator (Ivanti)](https://haszno.com/hu/allasok/kulso/593034) – Ukraine · **65**
 
-## LightForce (2)
-
-Haszno Score: **68**/100
-
-- [Senior Machine Learning Researcher - 3D Deep Learning](https://haszno.com/hu/allasok/kulso/492528) – Ukraine · **68**
-- [Data Scientist/ Data Engineer](https://haszno.com/hu/allasok/kulso/492460) – Ukraine · **68**
-
 ## Mindrift (2)
 
 Haszno Score: **74**/100
@@ -110,9 +103,9 @@ Haszno Score: **80**/100
 
 ## OSW Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – Ukraine · **73**
+- [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – Ukraine · **68**
 
 ## Pearl (1)
 
@@ -134,9 +127,9 @@ Haszno Score: **71**/100
 
 ## Sigma Software (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **77**
+- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **72**
 - [Forward Deployed Engineer (Data &amp; AI)](https://haszno.com/hu/allasok/kulso/504787) – Ukraine · **70**
 
 ## Tieto (2)

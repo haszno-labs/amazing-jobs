@@ -1587,9 +1587,9 @@ Haszno Score: **72**/100
 
 ## UNIQA CZ (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **67**
+- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – Nitra Region · **65**
 
 ## UNIQA Group Services (3)
 

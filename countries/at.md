@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-348 open jobs · 51 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+347 open jobs · 50 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -228,12 +228,6 @@ Haszno Score: **68**/100
 Haszno Score: **67**/100
 
 - [Sadrokartonista - Montáž sadrokartónových konštrukcií a priečok (Mgr. Anna Pekarčíková HIC INTERNATIONAL)](https://haszno.com/hu/allasok/kulso/591020) – Rakúsko · **67**
-
-## Lifted (an Upwork Company) (1)
-
-Haszno Score: **73**/100
-
-- [Produce German (Germany) Human-Verified Transcripts and Annotations](https://haszno.com/hu/allasok/kulso/492509) – Austria · **73**
 
 ## Lindström, s.r.o. (1)
 
@@ -603,9 +597,9 @@ Haszno Score: **77**/100
 
 ## Wire (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Site Reliability Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/638024) – Austria · **70**
+- [Site Reliability Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/638024) – Austria · **65**
 
 ## Zscaler (1)
 

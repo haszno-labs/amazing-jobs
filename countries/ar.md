@@ -1,13 +1,14 @@
 # Argentina – Argentína
 
-70 open jobs · 51 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+69 open jobs · 50 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS](https://haszno.com/hu/allasok/kulso/742937) – Grupo Ceta – Argentina · **73** · 🆕
 - [Administrativa/o de Call Turnos y Reclamos](https://haszno.com/hu/allasok/kulso/738462) – Viasano Salud – Argentina · **70** · 🆕
-- [Generalista RRHH guardia / Tucumán](https://haszno.com/hu/allasok/kulso/738488) – Grupo Ceta – Argentina · **70** · 🆕
+- [Generalista RRHH guardia / Tucumán](https://haszno.com/hu/allasok/kulso/738488) – Grupo Ceta – Argentina · **73** · 🆕
 
 ## Acclaro (1)
 
@@ -59,9 +60,9 @@ Haszno Score: **76**/100
 
 ## Consultec-TI (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/643360) – Argentina · **73**
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/643360) – Argentina · **68**
 
 ## CookUnity (1)
 
@@ -90,9 +91,9 @@ Haszno Score: **75**/100
 
 ## EMCD (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **78**
+- [Product Lead](https://haszno.com/hu/allasok/kulso/643335) – Argentina · **73**
 
 ## Enterprise Management Solutions, Inc. (1)
 
@@ -106,11 +107,12 @@ Haszno Score: **65**/100
 
 - [Software Engineer / Analytics Engineer](https://haszno.com/hu/allasok/kulso/582863) – Argentina · **65**
 
-## Grupo Ceta (1)
+## Grupo Ceta (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Generalista RRHH guardia / Tucumán](https://haszno.com/hu/allasok/kulso/738488) – Argentina · **70** · 🆕
+- [Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS](https://haszno.com/hu/allasok/kulso/742937) – Argentina · **73** · 🆕
+- [Generalista RRHH guardia / Tucumán](https://haszno.com/hu/allasok/kulso/738488) – Argentina · **73** · 🆕
 
 ## Grupo Pose (1)
 
@@ -193,12 +195,6 @@ Haszno Score: **65**/100
 
 - [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **65**
 
-## OZ (1)
-
-Haszno Score: **65**/100
-
-- [Databricks Solution Architect - LATAM](https://haszno.com/hu/allasok/kulso/492463) – Argentina · **65**
-
 ## Perle (1)
 
 Haszno Score: **70**/100
@@ -211,12 +207,11 @@ Haszno Score: **64**/100
 
 - [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **64**
 
-## Power Digital Marketing (2)
+## Power Digital Marketing (1)
 
 Haszno Score: **70**/100
 
 - [Paid Advertising Strategist](https://haszno.com/hu/allasok/kulso/500773) – Argentina · **70**
-- [Email Strategist](https://haszno.com/hu/allasok/kulso/492523) – Argentina · **70**
 
 ## Quality Ai (1)
 

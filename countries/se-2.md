@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,044 open jobs · 2,639 companies · Haszno Score 73/100 · 🆕 198 new in 24 h
+12,044 open jobs · 2,639 companies · Haszno Score 73/100 · 🆕 195 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1916,11 +1916,11 @@ Haszno Score: **64**/100
 
 ## Högskolan i Gävle (4)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Säkerhetssamordnare](https://haszno.com/hu/allasok/kulso/610821) – Gävle · **67**
 - [Amanuenser till Avdelningen för ekonomi](https://haszno.com/hu/allasok/kulso/586914) – Gävle · **67**
-- [Professor i arbetshälsovetenskap](https://haszno.com/hu/allasok/kulso/552224) – Gävle · **67**
+- [Professor i arbetshälsovetenskap](https://haszno.com/hu/allasok/kulso/552224) – Gävle · **65**
 - [Doktorand i företagsekonomi](https://haszno.com/hu/allasok/kulso/542300) – Gävle · **65**
 
 ## Högskolan i Halmstad (2)
@@ -4649,9 +4649,9 @@ Haszno Score: **70**/100
 
 ## Länsförsäkringar Göteborg och Bohuslän (2)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
-- [Innesäljare till LF Trygghetstjänster](https://haszno.com/hu/allasok/kulso/552223) – Göteborg · **67**
+- [Innesäljare till LF Trygghetstjänster](https://haszno.com/hu/allasok/kulso/552223) – Göteborg · **65**
 - [Säkerhetsanalytiker till LF Trygghetstjänster](https://haszno.com/hu/allasok/kulso/540943) – Göteborg · **65**
 
 ## Länsförsäkringar Norrbotten (1)

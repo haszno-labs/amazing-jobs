@@ -516,9 +516,9 @@ Haszno Score: **77**/100
 
 ## Foxpost Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Logisztikai kontroller](https://haszno.com/hu/allasok/kulso/434432) – Maglod · **83**
+- [Logisztikai kontroller](https://haszno.com/hu/allasok/kulso/434432) – Maglod · **80**
 
 ## FOXPOST SRO. (1)
 

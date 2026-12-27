@@ -683,7 +683,7 @@ Haszno Score: **67**/100
 
 - [Business Unit Manager](https://haszno.com/hu/allasok/kulso/525335) – Hungary · **67**
 
-## Ewor (2)
+## EWOR (2)
 
 Haszno Score: **92**/100
 
@@ -860,9 +860,9 @@ Haszno Score: **70**/100
 
 ## GSK (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Planning Supervisor](https://haszno.com/hu/allasok/kulso/644127) – Gödöllő · **84**
+- [Planning Supervisor](https://haszno.com/hu/allasok/kulso/644127) – Gödöllő · **79**
 
 ## Hansa Invest Zrt. (1)
 
@@ -2084,9 +2084,9 @@ Haszno Score: **81**/100
 
 ## Trafimax Bt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Hálózati koordinátor](https://haszno.com/hu/allasok/kulso/644111) – Veszprém · **81**
+- [Hálózati koordinátor](https://haszno.com/hu/allasok/kulso/644111) – Veszprém · **76**
 
 ## Transcosmos Kft. (1)
 

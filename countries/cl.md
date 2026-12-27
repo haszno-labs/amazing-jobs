@@ -24,9 +24,9 @@ Haszno Score: **65**/100
 
 ## Blacksmith Agency (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Generative AI Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/644046) – Chile · remote · **72**
+- [Generative AI Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/644046) – Chile · remote · **67**
 - [Generative AI Engineer (Remote, Valparaiso)](https://haszno.com/hu/allasok/kulso/635893) – Chile · remote · **65**
 - [Generative AI Engineer (Remote, Concepcion)](https://haszno.com/hu/allasok/kulso/635891) – Chile · remote · **65**
 

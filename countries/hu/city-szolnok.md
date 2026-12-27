@@ -16,9 +16,9 @@ Haszno Score: **76**/100
 
 ## B+N Referencia Zrt. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **86**
+- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **81**
 
 ## Daniella Kft. (2)
 

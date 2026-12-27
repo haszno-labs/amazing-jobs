@@ -1752,7 +1752,7 @@
 
 - [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **82**
 - [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Plastics Academy – Nitra Region · **70**
-- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – UNIQA CZ – Nitra Region · **67**
+- [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – UNIQA CZ – Nitra Region · **65**
 - [Laborant - výskumno-vývojový pracovník](https://haszno.com/hu/allasok/kulso/582152) – ADIVIT Slovakia s.r.o. – Nitra Region · **74**
 - [Aplikačný technik (m,f) autonómnych čistiacich riešení](https://haszno.com/hu/allasok/kulso/594478) – KÄRCHER Slovakia, s.r.o. – Nitra Region · **73**
 
@@ -2922,7 +2922,7 @@
 
 ## Trnava Region (5)
 
-- [Asistent - podpora predaja (m/ž)](https://haszno.com/hu/allasok/kulso/644011) – Fronius Österreich – Trnava Region · **69**
+- [Asistent - podpora predaja (m/ž)](https://haszno.com/hu/allasok/kulso/644011) – Fronius Österreich – Trnava Region · **64**
 - [Senior account manager](https://haszno.com/hu/allasok/kulso/586375) – Inalfa Roof Systems Group – Trnava Region · **64**
 - [Field Service Technician for BESS](https://haszno.com/hu/allasok/kulso/585468) – InoBat Europe j.s.a. – Trnava region · **73**
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/591857) – Lear Corporation – Trnava region · **73**

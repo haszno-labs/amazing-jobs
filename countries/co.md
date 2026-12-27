@@ -1,11 +1,13 @@
 # Colombia – Kolumbia
 
-107 open jobs · 55 companies · Haszno Score 72/100 · 🆕 29 new in 24 h
+104 open jobs · 52 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
+- [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Siigo – Colombia · **75** · 🆕
+- [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Siigo – Colombia · **75** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Mindrift – Colombia · **77** · 🆕
 - [Auxiliar de Monitoreo de Servicios y Transacciones](https://haszno.com/hu/allasok/kulso/738344) – Beneficiar Entidad Cooperativa – Colombia · **70** · 🆕
 - [Analista de Talento Humano](https://haszno.com/hu/allasok/kulso/738347) – PAR Servicios Integrales – Colombia · **73** · 🆕
@@ -96,12 +98,6 @@ Haszno Score: **65**/100
 Haszno Score: **72**/100
 
 - [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **72**
-
-## CI&amp;T (1)
-
-Haszno Score: **68**/100
-
-- [\[Job - 33063\] Senior Partner Account Manager, Colombia](https://haszno.com/hu/allasok/kulso/492542) – Colombia · **68**
 
 ## Dower People (1)
 
@@ -199,12 +195,11 @@ Haszno Score: **68**/100
 - [Sales Representative (Remote/Colombia)](https://haszno.com/hu/allasok/kulso/598517) – Colombia · **68**
 - [HubSpot Specialist - Remote - Colombia](https://haszno.com/hu/allasok/kulso/598503) – Colombia · **68**
 
-## Immiland Canada (2)
+## Immiland Canada (1)
 
 Haszno Score: **68**/100
 
 - [iOS &amp; Flutter Developer](https://haszno.com/hu/allasok/kulso/500878) – Colombia · **68**
-- [Senior Backend &amp; AI Agent Engineer](https://haszno.com/hu/allasok/kulso/492431) – Colombia · **68**
 
 ## Localpayment (1)
 
@@ -285,12 +280,6 @@ Haszno Score: **70**/100
 
 - [Freelance Transcriptionist - Spanish (Colombia)](https://haszno.com/hu/allasok/kulso/509090) – Colombia · **70**
 
-## Power Digital Marketing (1)
-
-Haszno Score: **70**/100
-
-- [Creative Director, Fashion](https://haszno.com/hu/allasok/kulso/492478) – Colombia · **70**
-
 ## Publicis Groupe (9)
 
 Haszno Score: **70**/100
@@ -311,10 +300,12 @@ Haszno Score: **73**/100
 
 - [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – Colombia · **73**
 
-## Siigo (2)
+## Siigo (4)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Colombia · **75** · 🆕
+- [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Colombia · **75** · 🆕
 - [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **75**
 - [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **68**
 
@@ -335,12 +326,6 @@ Haszno Score: **70**/100
 Haszno Score: **72**/100
 
 - [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **72**
-
-## SupportYourApp (1)
-
-Haszno Score: **70**/100
-
-- [(Fluent English) Marketplace Operations Specialist](https://haszno.com/hu/allasok/kulso/492446) – Colombia · **70**
 
 ## Sweetcarolinatravels (3)
 
@@ -376,9 +361,9 @@ Haszno Score: **70**/100
 
 ## The Auctus Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Billing Coordinator (Surgical)](https://haszno.com/hu/allasok/kulso/643362) – Colombia · **70**
+- [Billing Coordinator (Surgical)](https://haszno.com/hu/allasok/kulso/643362) – Colombia · **65**
 
 ## The Intern Group (1)
 
@@ -393,12 +378,11 @@ Haszno Score: **75**/100
 - [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **75**
 - [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **75**
 
-## TripleTen (2)
+## TripleTen (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Asesor Educativo](https://haszno.com/hu/allasok/kulso/647884) – Colombia · **75**
-- [Asesor Senior de Ventas Educativas. Equipo - Fenix](https://haszno.com/hu/allasok/kulso/492388) – Colombia · **68**
 
 ## Twilio (1)
 

@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-104 open jobs · 63 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+104 open jobs · 63 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Halter – Australia · remote · **78** · 🆕
 - [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Halter – Australia · remote · **76** · 🆕
@@ -18,7 +18,6 @@
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737446) – BJAK – Australia · remote · **78** · 🆕
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/737447) – BJAK – Australia · remote · **78** · 🆕
 - [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/737449) – BJAK – Australia · remote · **78** · 🆕
-- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737465) – BJAK – Australia · remote · **76** · 🆕
 
 ## Actian (1)
 
@@ -34,9 +33,9 @@ Haszno Score: **69**/100
 
 ## Airlock Digital (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Customer Success Advisor](https://haszno.com/hu/allasok/kulso/637990) – Australia · **70**
+- [Customer Success Advisor](https://haszno.com/hu/allasok/kulso/637990) – Australia · **65**
 
 ## Ajax Systems (1)
 
@@ -93,7 +92,7 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737480) – Australia · remote · **76**
-- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737465) – Australia · remote · **76** · 🆕
+- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737465) – Australia · remote · **76**
 - [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/737449) – Australia · remote · **78** · 🆕
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/737447) – Australia · remote · **78** · 🆕
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737446) – Australia · remote · **78** · 🆕

@@ -1,6 +1,6 @@
 # Bangladesh – Banglades
 
-5 open jobs · 5 companies · Haszno Score 70/100
+4 open jobs · 4 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,12 +21,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Business Development &amp; Community Manager – Bangladesh](https://haszno.com/hu/allasok/kulso/666534) – Bangladesh · **70**
-
-## Lifted (an Upwork Company) (1)
-
-Haszno Score: **73**/100
-
-- [Crop Annotation Specialist](https://haszno.com/hu/allasok/kulso/492366) – Bangladesh · **73**
 
 ## Productive Playhouse (1)
 

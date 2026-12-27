@@ -35,10 +35,10 @@ Haszno Score: **77**/100
 
 ## B+N Referencia Zrt. (2)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
 - [Gondnok (XI.kerület)](https://haszno.com/hu/allasok/kulso/623731) – Budapest XI. kerület · **86**
-- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **86**
+- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **81**
 
 ## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
 
@@ -68,9 +68,9 @@ Haszno Score: **75**/100
 
 ## Debreceni Tankerületi Központ (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [kisegítő dolgozó (takarító)](https://haszno.com/hu/allasok/kulso/575277) – Debrecen · **75**
+- [kisegítő dolgozó (takarító)](https://haszno.com/hu/allasok/kulso/575277) – Debrecen · **70**
 
 ## Dél-Pesti Tankerületi Központ (1)
 

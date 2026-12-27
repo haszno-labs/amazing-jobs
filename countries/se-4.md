@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,044 open jobs · 2,639 companies · Haszno Score 73/100 · 🆕 198 new in 24 h
+12,044 open jobs · 2,639 companies · Haszno Score 73/100 · 🆕 195 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1862,11 +1862,11 @@ Haszno Score: **72**/100
 
 ## Svenska Teknikingenjörer Sting AB (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Beräkningsingenjör](https://haszno.com/hu/allasok/kulso/552227) – Trollhättan · **75**
-- [Senior PLC Programmerare](https://haszno.com/hu/allasok/kulso/552226) – Trollhättan · **75**
-- [Erfaren Elkraftskonstruktör](https://haszno.com/hu/allasok/kulso/552225) – Trollhättan · **75**
+- [Beräkningsingenjör](https://haszno.com/hu/allasok/kulso/552227) – Trollhättan · **73**
+- [Senior PLC Programmerare](https://haszno.com/hu/allasok/kulso/552226) – Trollhättan · **73**
+- [Erfaren Elkraftskonstruktör](https://haszno.com/hu/allasok/kulso/552225) – Trollhättan · **73**
 
 ## Svenska Trygghetslösningar AB (1)
 

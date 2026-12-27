@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-73 open jobs · 50 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+74 open jobs · 51 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -170,6 +170,12 @@ Haszno Score: **65**/100
 Haszno Score: **66**/100
 
 - [AI and Automation Engineer - Retail](https://haszno.com/hu/allasok/kulso/614884) – Singapore · **66**
+
+## Microsoft (1)
+
+Haszno Score: **72**/100
+
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/743118) – Singapore · **72**
 
 ## Motional (1)
 

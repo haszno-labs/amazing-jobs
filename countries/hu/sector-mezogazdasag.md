@@ -122,9 +122,9 @@ Haszno Score: **67**/100
 
 ## Top-Estate Kft. (1)
 
-Haszno Score: **90**/100
+Haszno Score: **85**/100
 
-- [Kertész](https://haszno.com/hu/allasok/kulso/644093) – Telki · **90**
+- [Kertész](https://haszno.com/hu/allasok/kulso/644093) – Telki · **85**
 
 ## Tranzit Ker Zrt. (1)
 

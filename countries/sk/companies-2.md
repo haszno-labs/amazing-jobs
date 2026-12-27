@@ -222,10 +222,10 @@ Haszno Score: **77**/100
 
 ## Essity (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Operátor/ka - Mechanik Operátor/ka](https://haszno.com/hu/allasok/kulso/680679) – Rožňava · **74**
-- [Customer Facing &amp; Order Management Representative](https://haszno.com/hu/allasok/kulso/644006) – Rožňava · **76**
+- [Customer Facing &amp; Order Management Representative](https://haszno.com/hu/allasok/kulso/644006) – Rožňava · **71**
 
 ## Essity Slovakia, s.r.o. (3)
 
@@ -1450,9 +1450,9 @@ Haszno Score: **73**/100
 
 ## Fronius Österreich (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Asistent - podpora predaja (m/ž)](https://haszno.com/hu/allasok/kulso/644011) – Trnava Region · **69**
+- [Asistent - podpora predaja (m/ž)](https://haszno.com/hu/allasok/kulso/644011) – Trnava Region · **64**
 
 ## Fronius Slovensko s.r.o. (1)
 
@@ -6183,10 +6183,10 @@ Haszno Score: **64**/100
 
 ## Lenovo (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **78**
-- [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **80**
+- [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **75**
 - [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **65**
 - [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **61**
 
@@ -7065,10 +7065,11 @@ Haszno Score: **79**/100
 - [Supervízor / Supervízorka maloobchodných predajní](https://haszno.com/hu/allasok/kulso/585541) – Nitra · **77**
 - [Predavač/ka M+ M TABAK Kaufland Zlaté Moravce](https://haszno.com/hu/allasok/kulso/546754) – Továrenská, Zlaté Moravce · **80**
 
-## M1 PARTNERS, s.r.o. (2)
+## M1 PARTNERS, s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/743128) – Staviteľská 3, Bratislava · **82** · 🆕
 - [Manažér rozvoja obchodu B2B \| Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/717174) – Staviteľská, Bratislava · **80**
 - [Manažér rozvoja obchodu B2B \| Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/710067) – Staviteľská, Bratislava · **80**
 

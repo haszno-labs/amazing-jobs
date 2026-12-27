@@ -42,9 +42,9 @@ Haszno Score: **69**/100
 
 ## Core42 (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI Architect](https://haszno.com/hu/allasok/kulso/644049) – Abu Dhabi Emirate, United Arab Emirates · **73**
+- [AI Architect](https://haszno.com/hu/allasok/kulso/644049) – Abu Dhabi Emirate, United Arab Emirates · **68**
 
 ## CPX (3)
 

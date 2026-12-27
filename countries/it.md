@@ -2278,9 +2278,9 @@ Haszno Score: **59**/100
 
 ## Ecolab Inc. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Equipment Service Coordinator - Italy](https://haszno.com/hu/allasok/kulso/637991) – Italy · **88**
+- [Equipment Service Coordinator - Italy](https://haszno.com/hu/allasok/kulso/637991) – Italy · **83**
 
 ## Elasio Agenzia per il Lavoro (1)
 
@@ -4559,13 +4559,13 @@ Haszno Score: **50**/100
 
 ## LeTueLezioni (8)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **77**
 - [Copy of Traduttore per Lezioni di Inglese - Preparazione FCE](https://haszno.com/hu/allasok/kulso/671096) – Italy · **77**
 - [Insegnante Privato di Excel - Part Time](https://haszno.com/hu/allasok/kulso/671078) – Italy · **77**
 - [Copy of Insegnante per lezioni private di Pianoforte e Solfeggio](https://haszno.com/hu/allasok/kulso/666443) – Italy · **77**
-- [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – Italy · **77**
+- [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – Italy · **72**
 - [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **72**
 - [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **70**
 - [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **70**

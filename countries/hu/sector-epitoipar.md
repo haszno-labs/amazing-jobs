@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-285 open jobs · 196 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+282 open jobs · 194 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -384,12 +384,11 @@ Haszno Score: **78**/100
 
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/218746) – Budapest · **78**
 
-## Faerch Group (2)
+## Faerch Group (1)
 
-Haszno Score: **59**/100
+Haszno Score: **65**/100
 
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/519429) – Hungary · **65**
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/492136) – Hungary · **52**
 
 ## Ferropharma Kft. (1)
 
@@ -559,12 +558,6 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Villamosmérnök](https://haszno.com/hu/allasok/kulso/307879) – Tiszaújváros · **70**
-
-## ISS International Hungary Kft. (1)
-
-Haszno Score: **70**/100
-
-- [Villamos karbantartó, villanyszerelő (villamos alállomás kezelő, villamos hálózat kezelő)](https://haszno.com/hu/allasok/kulso/492140) – Hungary · **70**
 
 ## Jasztej Kft. (1)
 
@@ -953,12 +946,6 @@ Haszno Score: **79**/100
 - [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/671744) – Zalaegerszeg · **84**
 - [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Zalaegerszeg · **77**
 - [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **77**
-
-## Richter Gedeon Nyrt. (1)
-
-Haszno Score: **62**/100
-
-- [Elektrikus](https://haszno.com/hu/allasok/kulso/492141) – Hungary · **62**
 
 ## Rohlik Group (1)
 

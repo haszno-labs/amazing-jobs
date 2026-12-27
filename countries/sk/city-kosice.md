@@ -1728,9 +1728,9 @@ Haszno Score: **74**/100
 
 ## Wolt (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Customer Support Associate (Full-time, Remote)](https://haszno.com/hu/allasok/kulso/644005) – Košice · remote · **85**
+- [Customer Support Associate (Full-time, Remote)](https://haszno.com/hu/allasok/kulso/644005) – Košice · remote · **80**
 
 ## Wolt Slovensko s. r. o. (1)
 

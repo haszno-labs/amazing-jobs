@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-291 open jobs · 180 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+290 open jobs · 180 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -127,7 +127,7 @@ Haszno Score: **68**/100
 Haszno Score: **90**/100
 
 - [Folyamatmérnök (Marás) \| Process Engineer (Depaneling)](https://haszno.com/hu/allasok/kulso/599207) – Hatvan · **86**
-- [CNC operátor](https://haszno.com/hu/allasok/kulso/599205) – Maklár · **90**
+- [CNC operátor](https://haszno.com/hu/allasok/kulso/599205) – Maklár · **86**
 - [Gyártástámogató mérnök I Production support engineer](https://haszno.com/hu/allasok/kulso/599183) – Miskolc · **90**
 - [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599168) – Miskolc · **93**
 - [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/599161) – Hatvan · **93**
@@ -490,12 +490,11 @@ Haszno Score: **85**/100
 
 - [növényvédelmi szakügyintéző/zöldség -gyümölcs minőség ellenőr](https://haszno.com/hu/allasok/kulso/659250) – Győr · **85**
 
-## HAJDU Zrt. (2)
+## HAJDU Zrt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **81**/100
 
 - [Betanított munkás](https://haszno.com/hu/allasok/kulso/575307) – Téglás · **81**
-- [ÜZEMELTETŐ](https://haszno.com/hu/allasok/kulso/492142) – Hungary · **67**
 
 ## Harman Professional Kft. (1)
 

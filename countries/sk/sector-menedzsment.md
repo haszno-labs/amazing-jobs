@@ -1038,9 +1038,9 @@ Haszno Score: **81**/100
 
 ## Essity (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Customer Facing &amp; Order Management Representative](https://haszno.com/hu/allasok/kulso/644006) – Rožňava · **76**
+- [Customer Facing &amp; Order Management Representative](https://haszno.com/hu/allasok/kulso/644006) – Rožňava · **71**
 
 ## Essity Slovakia, s.r.o. (1)
 
@@ -3088,9 +3088,9 @@ Haszno Score: **76**/100
 
 ## Spin Master (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Order Management Specialist with Italian language](https://haszno.com/hu/allasok/kulso/644007) – Bratislava · **76**
+- [Order Management Specialist with Italian language](https://haszno.com/hu/allasok/kulso/644007) – Bratislava · **71**
 
 ## Spin Master International B.V. (1)
 

@@ -467,7 +467,7 @@ Haszno Score: **78**/100
 - [Senior Full Stack Engineer (Backend-Heavy)](https://haszno.com/hu/allasok/kulso/61669) – Hungary · remote · **80**
 - [Security Software Engineer](https://haszno.com/hu/allasok/kulso/60405) – Hungary · remote · **76**
 
-## Ewor (1)
+## EWOR (1)
 
 Haszno Score: **93**/100
 

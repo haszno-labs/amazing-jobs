@@ -1,6 +1,6 @@
 # India
 
-325 open jobs · 217 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+321 open jobs · 215 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,12 +83,6 @@ Haszno Score: **71**/100
 Haszno Score: **80**/100
 
 - [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/652681) – India · **80**
-
-## Alithya (1)
-
-Haszno Score: **65**/100
-
-- [Senior Developer, AMS, Oracle EDM Cloud](https://haszno.com/hu/allasok/kulso/492368) – India · **65**
 
 ## AlphaSense (1)
 
@@ -474,18 +468,12 @@ Haszno Score: **65**/100
 
 ## Forbes (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [MLOps Engineer – L3](https://haszno.com/hu/allasok/kulso/643308) – India · **75**
+- [MLOps Engineer – L3](https://haszno.com/hu/allasok/kulso/643308) – India · **70**
 - [Data Engineer\_LEVEL 2](https://haszno.com/hu/allasok/kulso/504941) – India · **68**
 - [Data Engineering Manager](https://haszno.com/hu/allasok/kulso/504868) – India · **68**
 - [Data Engineer\_LEVEL 3](https://haszno.com/hu/allasok/kulso/504845) – India · **68**
-
-## Ford (1)
-
-Haszno Score: **70**/100
-
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/492444) – India · **70**
 
 ## Fortive (3)
 
@@ -580,10 +568,10 @@ Haszno Score: **71**/100
 
 ## HighLevel (3)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Customer Support Representative I](https://haszno.com/hu/allasok/kulso/643328) – India · **73**
-- [Revenue Operations Analyst II](https://haszno.com/hu/allasok/kulso/638003) – India · **73**
+- [Customer Support Representative I](https://haszno.com/hu/allasok/kulso/643328) – India · **68**
+- [Revenue Operations Analyst II](https://haszno.com/hu/allasok/kulso/638003) – India · **68**
 - [Sr. Product Strategy &amp; Growth Manager (Expansion)](https://haszno.com/hu/allasok/kulso/602922) – India · **68**
 
 ## Hitachi Energy (1)
@@ -626,9 +614,9 @@ Haszno Score: **79**/100
 
 ## Infopro Learning (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Contract - Learning Project Analyst (part-time) \| Remote, India \| Open to India-](https://haszno.com/hu/allasok/kulso/643397) – India · **70**
+- [Contract - Learning Project Analyst (part-time) \| Remote, India \| Open to India-](https://haszno.com/hu/allasok/kulso/643397) – India · **65**
 
 ## Infosys (3)
 
@@ -715,10 +703,10 @@ Haszno Score: **73**/100
 
 ## Lingaro (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Backend Developer](https://haszno.com/hu/allasok/kulso/666543) – India · **77**
-- [Data Architect/Data Product Owner](https://haszno.com/hu/allasok/kulso/638018) – India · **77**
+- [Data Architect/Data Product Owner](https://haszno.com/hu/allasok/kulso/638018) – India · **72**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/573519) – India · **72**
 
 ## Litmus7 (3)
@@ -743,10 +731,10 @@ Haszno Score: **73**/100
 
 ## Mactores (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Technical Recruiter](https://haszno.com/hu/allasok/kulso/638009) – India · **73**
-- [Operations Associate](https://haszno.com/hu/allasok/kulso/638005) – India · **73**
+- [Technical Recruiter](https://haszno.com/hu/allasok/kulso/638009) – India · **68**
+- [Operations Associate](https://haszno.com/hu/allasok/kulso/638005) – India · **68**
 
 ## Marriott International (1)
 
@@ -754,12 +742,11 @@ Haszno Score: **78**/100
 
 - [Finance Executive (Work from Home) - JW Marriott Bengaluru Prestige Golfshire Re](https://haszno.com/hu/allasok/kulso/707428) – India · **78**
 
-## Mashreq (2)
+## Mashreq (1)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Assistant Manager - Technology](https://haszno.com/hu/allasok/kulso/609574) – India · **72**
-- [Assistant Manager- Credit Policy](https://haszno.com/hu/allasok/kulso/492409) – India · **70**
 
 ## Matrix Global (2)
 
@@ -901,9 +888,9 @@ Haszno Score: **64**/100
 
 ## OSOME (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Product Manager - Partner Experience (India)](https://haszno.com/hu/allasok/kulso/637968) – India · **73**
+- [Senior Product Manager - Partner Experience (India)](https://haszno.com/hu/allasok/kulso/637968) – India · **68**
 
 ## Ovation Law Firm (1)
 
@@ -1204,7 +1191,7 @@ Haszno Score: **65**/100
 
 - [Implementation Engineer](https://haszno.com/hu/allasok/kulso/525667) – India · **65**
 
-## Sprinto (5)
+## Sprinto (4)
 
 Haszno Score: **72**/100
 
@@ -1212,7 +1199,6 @@ Haszno Score: **72**/100
 - [Talent Acquisition Intern](https://haszno.com/hu/allasok/kulso/638114) – India · **72**
 - [Senior Full-stack Engineer - Remote](https://haszno.com/hu/allasok/kulso/513355) – India · **70**
 - [Program Manager, Customer Experience](https://haszno.com/hu/allasok/kulso/496538) – India · **70**
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/492416) – India · **70**
 
 ## SproutsAI, Inc. (1)
 
@@ -1236,10 +1222,10 @@ Haszno Score: **73**/100
 
 ## Syneos Health India Private Limited (3)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
 - [Medical Writer I (CTT)](https://haszno.com/hu/allasok/kulso/684561) – India · **88**
-- [Regulatory Consultant](https://haszno.com/hu/allasok/kulso/637998) – India · **88**
+- [Regulatory Consultant](https://haszno.com/hu/allasok/kulso/637998) – India · **83**
 - [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/513279) – India · **81**
 
 ## Sysdig (1)
@@ -1416,9 +1402,9 @@ Haszno Score: **73**/100
 
 ## YCP (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [INDIA - Management Services Division , Manager](https://haszno.com/hu/allasok/kulso/638047) – India · **73**
+- [INDIA - Management Services Division , Manager](https://haszno.com/hu/allasok/kulso/638047) – India · **68**
 
 ## Zact (1)
 

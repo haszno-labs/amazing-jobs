@@ -741,10 +741,10 @@ Haszno Score: **78**/100
 
 ## Budapesti Módszertani Szociális Központ és Intézményei (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [segítő(2)](https://haszno.com/hu/allasok/kulso/671720) – Budapest · **80**
-- [szociális munkatárs(2)](https://haszno.com/hu/allasok/kulso/644090) – Budapest · **80**
+- [szociális munkatárs(2)](https://haszno.com/hu/allasok/kulso/644090) – Budapest · **75**
 
 ## Budapesti Muszaki és Gazdasagtudomanyi Egyetem (1)
 
@@ -1634,7 +1634,7 @@ Haszno Score: **78**/100
 - [PHP fejlesztő](https://haszno.com/hu/allasok/kulso/619705) – Budapest · **80**
 - [Beszerző](https://haszno.com/hu/allasok/kulso/300193) – Budapest · **75**
 
-## Ewor (6)
+## EWOR (6)
 
 Haszno Score: **92**/100
 
@@ -1687,9 +1687,9 @@ Haszno Score: **65**/100
 
 ## Ferencvárosi Szociális és Gyermekjóléti Intézmények Igazgatósága (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Klub vezető(terápiás munkatárs)-Idősek nappali ellátása](https://haszno.com/hu/allasok/kulso/575282) – Budapest · **75**
+- [Klub vezető(terápiás munkatárs)-Idősek nappali ellátása](https://haszno.com/hu/allasok/kulso/575282) – Budapest · **70**
 
 ## Festo (3)
 
@@ -4187,11 +4187,11 @@ Haszno Score: **75**/100
 
 ## Semmelweis University (5)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [orvosírnok-Orvosi Képalkotó Klinika](https://haszno.com/hu/allasok/kulso/674191) – Budapest · **82**
 - [segédmunkás-Szent Rókus Klinikai Tömbigazgatóság](https://haszno.com/hu/allasok/kulso/644712) – Budapest · **82**
-- [adatfeldolgozó munkatárs](https://haszno.com/hu/allasok/kulso/644117) – Budapest · **82**
+- [adatfeldolgozó munkatárs](https://haszno.com/hu/allasok/kulso/644117) – Budapest · **77**
 - [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **82**
 - [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **75**
 
@@ -4524,9 +4524,9 @@ Haszno Score: **79**/100
 
 ## Társadalmi Esélyteremtési Főigazgatóság (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/575289) – Budapest · **75**
+- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/575289) – Budapest · **70**
 
 ## Tata Consultancy Services Limited Magyarországi Fióktelepe (1)
 
@@ -5012,10 +5012,10 @@ Haszno Score: **70**/100
 
 ## Wipro (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Senior Credit Analyst with English (Hybrid, Budapest)](https://haszno.com/hu/allasok/kulso/671801) – Budapest · **82**
-- [Procure to Pay Specialist with English (Hybrid, Budapest)](https://haszno.com/hu/allasok/kulso/644119) – Budapest · **80**
+- [Procure to Pay Specialist with English (Hybrid, Budapest)](https://haszno.com/hu/allasok/kulso/644119) – Budapest · **75**
 - [Treasury Operations Senior Analyst with Portuguese (Hybrid, Budapest)](https://haszno.com/hu/allasok/kulso/576393) – Budapest · **77**
 
 ## Wise (16)
@@ -5049,14 +5049,14 @@ Haszno Score: **73**/100
 
 ## Wolt (7)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/708706) – Budapest · **87**
 - [Associate, DashOS](https://haszno.com/hu/allasok/kulso/456916) – Budapest, Hungary · **89**
 - [Senior Ads &amp; Promotions Sales Manager](https://haszno.com/hu/allasok/kulso/263969) – Budapest, Hungary · **82**
 - [Sales Manager, DashOS](https://haszno.com/hu/allasok/kulso/191148) – Budapest, Hungary · **85**
 - [Shift Lead - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/155314) – Budapest, Hungary · **86**
-- [Team lead, People Services](https://haszno.com/hu/allasok/kulso/44023) – Budapest, Hungary · **85**
+- [Team lead, People Services](https://haszno.com/hu/allasok/kulso/44023) – Budapest, Hungary · **82**
 - [Bolti munkatárs - Wolt Market Budapest](https://haszno.com/hu/allasok/kulso/44017) – Budapest, Hungary · **86**
 
 ## World Health Organization (2)

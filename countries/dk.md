@@ -36,9 +36,9 @@ Haszno Score: **69**/100
 
 ## MegaGroup Tradeholding B.V. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Account Manager – Norden \| Fokus på Sverige och Norge](https://haszno.com/hu/allasok/kulso/643377) – Denmark · **73**
+- [Account Manager – Norden \| Fokus på Sverige och Norge](https://haszno.com/hu/allasok/kulso/643377) – Denmark · **68**
 
 ## niederwieser (1)
 

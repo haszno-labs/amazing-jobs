@@ -1,11 +1,13 @@
 # Philippines – Fülöp-szigetek
 
-163 open jobs · 104 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+162 open jobs · 102 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [B2B Cold Email &amp; LinkedIn Specialist](https://haszno.com/hu/allasok/kulso/742934) – Scalify – Philippines · **73** · 🆕
+- [B2B Meta Ads &amp; Creative Specialist](https://haszno.com/hu/allasok/kulso/742936) – Scalify – Philippines · **73** · 🆕
 - [Senior Automation &amp; Process Specialist (pooling)](https://haszno.com/hu/allasok/kulso/742038) – Thumbtack – Philippines · remote · **82** · 🆕
 - [Engagement Specialist (Philippines)](https://haszno.com/hu/allasok/kulso/738346) – Argos Multilingual – Philippines · **70** · 🆕
 - [Solution Delivery &amp; Services Executive](https://haszno.com/hu/allasok/kulso/738426) – SWAT Mobility – Philippines · **70** · 🆕
@@ -56,9 +58,9 @@ Haszno Score: **70**/100
 
 ## ASG Company (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Software Engineer / Solutions Architect](https://haszno.com/hu/allasok/kulso/643321) – Philippines · **70**
+- [Senior Software Engineer / Solutions Architect](https://haszno.com/hu/allasok/kulso/643321) – Philippines · **65**
 
 ## Bada (1)
 
@@ -114,9 +116,9 @@ Haszno Score: **70**/100
 
 ## Circle of Greatness (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Sales Operations &amp; CRM Specialist](https://haszno.com/hu/allasok/kulso/643305) – Philippines · **70**
+- [Sales Operations &amp; CRM Specialist](https://haszno.com/hu/allasok/kulso/643305) – Philippines · **65**
 
 ## ClickUp (1)
 
@@ -312,12 +314,6 @@ Haszno Score: **70**/100
 
 - [Senior Bookkeeper](https://haszno.com/hu/allasok/kulso/666387) – Philippines · **70**
 
-## LegalMatch.com (1)
-
-Haszno Score: **65**/100
-
-- [Digital Marketing Specialist - AI &amp; Automation](https://haszno.com/hu/allasok/kulso/492553) – Philippines · **65**
-
 ## LEVEL (1)
 
 Haszno Score: **70**/100
@@ -404,9 +400,9 @@ Haszno Score: **70**/100
 
 ## Outsource Recruiter (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Philippines · **70**
+- [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Philippines · **65**
 
 ## Pacvue (1)
 
@@ -436,9 +432,9 @@ Haszno Score: **70**/100
 
 ## Pubity Group Ltd (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Lead Generation Executive](https://haszno.com/hu/allasok/kulso/643356) – Philippines · **78**
+- [Lead Generation Executive](https://haszno.com/hu/allasok/kulso/643356) – Philippines · **73**
 
 ## Quality Home Care\: Michigan Private Duty Aides (1)
 
@@ -506,6 +502,13 @@ Haszno Score: **65**/100
 
 - [Senior Executive Assistant &amp; Client Success Operations Manager](https://haszno.com/hu/allasok/kulso/509268) – Philippines · **65**
 
+## Scalify (2)
+
+Haszno Score: **73**/100
+
+- [B2B Meta Ads &amp; Creative Specialist](https://haszno.com/hu/allasok/kulso/742936) – Philippines · **73** · 🆕
+- [B2B Cold Email &amp; LinkedIn Specialist](https://haszno.com/hu/allasok/kulso/742934) – Philippines · **73** · 🆕
+
 ## Sharesource Australia BPO Corporation (1)
 
 Haszno Score: **65**/100
@@ -529,12 +532,6 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [eCommerce Ads &amp; Performance Analyst](https://haszno.com/hu/allasok/kulso/609488) – Philippines · **65**
-
-## Sourcefit (1)
-
-Haszno Score: **65**/100
-
-- [Sales and Collections Specialist](https://haszno.com/hu/allasok/kulso/492385) – Philippines · **65**
 
 ## St Trinity Property Group (2)
 
@@ -654,12 +651,6 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [Client Services Representative - Philippines](https://haszno.com/hu/allasok/kulso/622362) – Philippines · **65**
-
-## VirtueStaff (1)
-
-Haszno Score: **65**/100
-
-- [Appointment Setter](https://haszno.com/hu/allasok/kulso/492512) – Philippines · **65**
 
 ## Who Gives A Crap (3)
 

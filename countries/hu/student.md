@@ -115,9 +115,9 @@ Haszno Score: **70**/100
 
 ## Birjáni Önkormányzat (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [falugondnok (tartósan távol lévő közalkalmazott helyettesítésére)](https://haszno.com/hu/allasok/kulso/575275) – Birján · **81**
+- [falugondnok (tartósan távol lévő közalkalmazott helyettesítésére)](https://haszno.com/hu/allasok/kulso/575275) – Birján · **76**
 
 ## Bkk Zrt. (1)
 
@@ -152,10 +152,10 @@ Haszno Score: **85**/100
 
 ## Budapesti Módszertani Szociális Központ és Intézményei (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [segítő(2)](https://haszno.com/hu/allasok/kulso/671720) – Budapest · **80**
-- [szociális munkatárs(2)](https://haszno.com/hu/allasok/kulso/644090) – Budapest · **80**
+- [szociális munkatárs(2)](https://haszno.com/hu/allasok/kulso/644090) – Budapest · **75**
 
 ## BUDAPESTI SZENT MARGIT KÓRHÁZ (1)
 
@@ -240,9 +240,9 @@ Haszno Score: **75**/100
 
 ## Debreceni Tankerületi Központ (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [kisegítő dolgozó (takarító)](https://haszno.com/hu/allasok/kulso/575277) – Debrecen · **75**
+- [kisegítő dolgozó (takarító)](https://haszno.com/hu/allasok/kulso/575277) – Debrecen · **70**
 
 ## Dél-Budai Tankerületi Központ (2)
 
@@ -370,9 +370,9 @@ Haszno Score: **77**/100
 
 ## Ferencvárosi Szociális és Gyermekjóléti Intézmények Igazgatósága (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Klub vezető(terápiás munkatárs)-Idősek nappali ellátása](https://haszno.com/hu/allasok/kulso/575282) – Budapest · **75**
+- [Klub vezető(terápiás munkatárs)-Idősek nappali ellátása](https://haszno.com/hu/allasok/kulso/575282) – Budapest · **70**
 
 ## Fovarosi Vizmuvek Zrt. (1)
 
@@ -412,9 +412,9 @@ Haszno Score: **80**/100
 
 ## Gondozási Központ Szentendre (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [konyhás-ebédosztó](https://haszno.com/hu/allasok/kulso/575287) – Szentendre · **73**
+- [konyhás-ebédosztó](https://haszno.com/hu/allasok/kulso/575287) – Szentendre · **68**
 
 ## GoTo (1)
 
@@ -525,9 +525,9 @@ Haszno Score: **78**/100
 
 ## Karancsaljai Közös Önkormányzati Hivatal (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [igazgatási ügyintéző](https://haszno.com/hu/allasok/kulso/575270) – Karancskeszi · **81**
+- [igazgatási ügyintéző](https://haszno.com/hu/allasok/kulso/575270) – Karancskeszi · **76**
 
 ## Kazincbarcikai Tankerületi Központ (3)
 
@@ -656,10 +656,10 @@ Haszno Score: **85**/100
 
 ## LÖRINCI KÖZÖS ÖNKORMÁNYZATI HIVATAL (2)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Két fő gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/575279) – Heréd · **86**
-- [gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/575273) – Lőrinci · **86**
+- [Két fő gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/575279) – Heréd · **81**
+- [gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/575273) – Lőrinci · **81**
 
 ## Mads Marton Aron Iskolaszövetkezet (33)
 
@@ -1217,10 +1217,10 @@ Haszno Score: **62**/100
 
 ## Szentkirályi-Kékkúti Ásványvíz Kft. (2)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Területi képviselő (Isaszeg – Pécel – Gyömrő – Monor)](https://haszno.com/hu/allasok/kulso/644104) – PE · **86**
-- [Területi képviselő - Dunaújváros és vonzáskörzete](https://haszno.com/hu/allasok/kulso/644103) – FE · **86**
+- [Területi képviselő (Isaszeg – Pécel – Gyömrő – Monor)](https://haszno.com/hu/allasok/kulso/644104) – PE · **81**
+- [Területi képviselő - Dunaújváros és vonzáskörzete](https://haszno.com/hu/allasok/kulso/644103) – FE · **81**
 
 ## Szigetszentmiklósi Tankerületi Központ (1)
 
@@ -1248,9 +1248,9 @@ Haszno Score: **75**/100
 
 ## Tamási Tankerületi Központ (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [kisegítő dolgozó](https://haszno.com/hu/allasok/kulso/575272) – Iregszemcse · **65**
+- [kisegítő dolgozó](https://haszno.com/hu/allasok/kulso/575272) – Iregszemcse · **60**
 
 ## Tarpai Közös Önkormányzati Hivatal (1)
 
@@ -1260,9 +1260,9 @@ Haszno Score: **83**/100
 
 ## Társadalmi Esélyteremtési Főigazgatóság (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/575289) – Budapest · **75**
+- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/575289) – Budapest · **70**
 
 ## Tatabányai Tankerületi Központ (2)
 
@@ -1279,15 +1279,15 @@ Haszno Score: **76**/100
 
 ## Tolcsvai Közös Önkormányzati Hivatal (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/644076) – Erdőhorváti · **83**
+- [gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/644076) – Erdőhorváti · **78**
 
 ## Tolna Megyei Kormányhivatal (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [oktatási szakügyintéző](https://haszno.com/hu/allasok/kulso/644085) – Szekszárd · **85**
+- [oktatási szakügyintéző](https://haszno.com/hu/allasok/kulso/644085) – Szekszárd · **80**
 
 ## Tudatos Diak Iskolaszövetkezet (6)
 

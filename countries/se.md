@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-12,044 open jobs · 2,639 companies · Haszno Score 73/100 · 🆕 198 new in 24 h
+12,044 open jobs · 2,639 companies · Haszno Score 73/100 · 🆕 195 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (198)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (195)
 
 - [Enhetschef till Räddningstjänsten Storgöteborg](https://haszno.com/hu/allasok/kulso/741158) – GÖTEBORGS KOMMUN – Göteborg · **76** · 🆕
 - [VVS Montör, Fastighetskötare i Hässelby och Skärholmen](https://haszno.com/hu/allasok/kulso/741157) – Aeternum Holding AB – Stockholm · **78** · 🆕
@@ -48,7 +48,7 @@
 - [Mjukvaruutvecklare inom Embedded C/C++ i Jönköping](https://haszno.com/hu/allasok/kulso/738671) – Friday Väst AB – Linköping · **82** · 🆕
 - [Projektledare inom teknisk utveckling i Linköping](https://haszno.com/hu/allasok/kulso/738670) – Friday Väst AB – Linköping · **82** · 🆕
 - [3D Layout Designer](https://haszno.com/hu/allasok/kulso/738669) – Friday Väst AB – Linköping · **82** · 🆕
-- … 158 more, marked 🆕 in the company list (all parts)
+- … 155 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -1945,7 +1945,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **77**/100
 
-- [Innesäljare](https://haszno.com/hu/allasok/kulso/707633) – Uppsala · **77** · 🆕
+- [Innesäljare](https://haszno.com/hu/allasok/kulso/707633) – Uppsala · **77**
 
 ## Arvika kommun (5)
 
@@ -3307,7 +3307,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Kock - Restaurang](https://haszno.com/hu/allasok/kulso/707634) – Stockholm · **70** · 🆕
+- [Kock - Restaurang](https://haszno.com/hu/allasok/kulso/707634) – Stockholm · **70**
 
 ## Branäs Fritidscenter AB (1)
 
@@ -4430,7 +4430,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Kreativ kollega till färgmärket Tegora, Linköping](https://haszno.com/hu/allasok/kulso/707632) – Linköping · **77** · 🆕
+- [Kreativ kollega till färgmärket Tegora, Linköping](https://haszno.com/hu/allasok/kulso/707632) – Linköping · **77**
 
 ## Crownstone entreprenad AB (1)
 

@@ -1,12 +1,28 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,573 open jobs · 1,278 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
+3,596 open jobs · 1,285 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Taxes for Expats (1)
+
+Haszno Score: **72**/100
+
+- [Applied AI Engineer - Internal Tools (100% Remote)](https://haszno.com/hu/allasok/kulso/319242) – remote · **72**
+
+## TD SYNNEX (5)
+
+Haszno Score: **78**/100
+
+- [AI and Cloud Security Analyst](https://haszno.com/hu/allasok/kulso/678838) – remote · **80**
+- [AI and Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/678837) – remote · **78**
+- [Microsoft Security Commercial Lead Europe](https://haszno.com/hu/allasok/kulso/650378) – remote · **82**
+- [SAP BW / BDC Developer (Data Engineer – SAP Data &amp; BI) (m/f/d)](https://haszno.com/hu/allasok/kulso/444227) – remote · **75**
+- [Compliance Analyst - Europe](https://haszno.com/hu/allasok/kulso/444111) – remote · **76**
 
 ## TE Connectivity (5)
 
@@ -497,10 +513,11 @@ Haszno Score: **73**/100
 - [Context Elicitation &amp; Conversation Evaluation Specialists - Latam, Southeastern](https://haszno.com/hu/allasok/kulso/504988) – remote · **74**
 - [Senior Software Engineer – LLM Evaluation (US/Canada/WEU based)](https://haszno.com/hu/allasok/kulso/286920) – remote · **71**
 
-## Twtspain (5)
+## Twtspain (6)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
+- [EU - WORK TO NCIA- DIFFERENT ROLES - SECURITY CLEARANCE REQUIRED\: NATO COSMIC TO](https://haszno.com/hu/allasok/kulso/742697) – remote · **64**
 - [Senior Data Expert position (remote, EU-based) – International client](https://haszno.com/hu/allasok/kulso/507805) – remote · **81**
 - [Horizontal activities, tooling, documentation and support Architect, remote (EU)](https://haszno.com/hu/allasok/kulso/2646) – remote · **74**
 - [Senior BI Developer/Architect - Europe- International client](https://haszno.com/hu/allasok/kulso/2629) – remote · **67**
@@ -1120,14 +1137,15 @@ Haszno Score: **71**/100
 
 - [Account Executive](https://haszno.com/hu/allasok/kulso/650385) – remote · **71**
 
-## WhiteTech (4)
+## WhiteTech (5)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
-- [Delivery Manager](https://haszno.com/hu/allasok/kulso/600796) – remote · **83**
-- [(FDE)/ AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/283359) – remote · **76**
-- [People Operations Specialist](https://haszno.com/hu/allasok/kulso/243458) – remote · **76**
-- [Project / Product Manager](https://haszno.com/hu/allasok/kulso/1653) – remote · **74**
+- [Middle QA Engineer](https://haszno.com/hu/allasok/kulso/742724) – remote · **87**
+- [Delivery Manager](https://haszno.com/hu/allasok/kulso/600796) – remote · **85**
+- [(FDE)/ AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/283359) – remote · **78**
+- [People Operations Specialist](https://haszno.com/hu/allasok/kulso/243458) – remote · **78**
+- [Project / Product Manager](https://haszno.com/hu/allasok/kulso/1653) – remote · **76**
 
 ## Wide and Wise (1)
 
@@ -1143,9 +1161,9 @@ Haszno Score: **64**/100
 
 ## Wintermeyer Ventures (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **66**
+- [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **69**
 
 ## WIRE IT (20)
 
@@ -1153,7 +1171,7 @@ Haszno Score: **77**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/677190) – remote · **81**
 - [SAP R2R IT Demand](https://haszno.com/hu/allasok/kulso/650376) – remote · **83**
-- [Senior Roaming Engineer](https://haszno.com/hu/allasok/kulso/567846) – remote · **81**
+- [Senior Roaming Engineer](https://haszno.com/hu/allasok/kulso/567846) – remote · **79**
 - [Network Deployment &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/567840) – remote · **81**
 - [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/551694) – remote · **79**
 - [Market Services Customer Technical Project Manager](https://haszno.com/hu/allasok/kulso/538196) – remote · **81**

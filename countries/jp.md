@@ -1,6 +1,6 @@
 # Japan – Japán
 
-43 open jobs · 27 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+41 open jobs · 26 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,12 +55,6 @@ Haszno Score: **75**/100
 
 - [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Tokyo, Japan · remote · **75**
 
-## Ember (1)
-
-Haszno Score: **65**/100
-
-- [Energy Data Analyst, Japan](https://haszno.com/hu/allasok/kulso/492459) – Japan · **65**
-
 ## Executive Language Training (1)
 
 Haszno Score: **65**/100
@@ -86,15 +80,14 @@ Haszno Score: **73**/100
 - [Localization Quality Controller - Korean - Project-based Freelance Position](https://haszno.com/hu/allasok/kulso/573522) – Japan · **73**
 - [Freelance English - Korean or Japanese - Korean Linguist](https://haszno.com/hu/allasok/kulso/573521) – Japan · **73**
 
-## GitLab (5)
+## GitLab (4)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – Japan · remote · **81** · 🆕
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **76**
 - [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **76**
 - [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **76**
-- [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/492400) – Japan · **73**
 
 ## Hyred (1)
 

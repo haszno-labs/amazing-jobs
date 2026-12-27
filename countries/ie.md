@@ -11,9 +11,9 @@
 
 ## 8 West Consulting (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/637955) – Ireland · **70**
+- [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/637955) – Ireland · **65**
 
 ## Action1 (2)
 
@@ -253,6 +253,6 @@ Haszno Score: **75**/100
 
 ## Zeelo (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Development Manager](https://haszno.com/hu/allasok/kulso/638043) – Ireland · **70**
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/638043) – Ireland · **65**

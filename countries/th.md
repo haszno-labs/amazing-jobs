@@ -76,9 +76,9 @@ Haszno Score: **66**/100
 
 ## Strada Inc. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Payroll Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/637971) – Thailand · **78**
+- [Payroll Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/637971) – Thailand · **73**
 
 ## Tilt Collective (1)
 

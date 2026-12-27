@@ -1,11 +1,12 @@
 # France – Franciaország
 
-709 open jobs · 92 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+709 open jobs · 91 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – Samsara – France · **77** · 🆕
 - [Technical Sales Specialist (Electrical Market)](https://haszno.com/hu/allasok/kulso/741795) – Ajax Systems – France · remote · **82** · 🆕
 - [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – Ping Identity – France · remote · **82** · 🆕
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – SEIDOR – France · **77** · 🆕
@@ -300,9 +301,9 @@ Haszno Score: **74**/100
 
 ## Groupe BBL (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – France · **70**
+- [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – France · **65**
 
 ## HarbisonWalker International (1)
 
@@ -346,12 +347,6 @@ Haszno Score: **72**/100
 Haszno Score: **68**/100
 
 - [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **68**
-
-## IR&amp;L Cloud Store (1)
-
-Haszno Score: **65**/100
-
-- [Agent Commercial](https://haszno.com/hu/allasok/kulso/492436) – France · **65**
 
 ## Kolecto (1)
 
@@ -1041,10 +1036,11 @@ Haszno Score: **76**/100
 
 - [Vulnerability Management Analyst &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/544062) – Hauts-de-France · **76**
 
-## Samsara (3)
+## Samsara (4)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – France · **77** · 🆕
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **77**
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **71**
 - [Customer Success Account Manager, Mid-Market](https://haszno.com/hu/allasok/kulso/455566) – France · remote · **71**

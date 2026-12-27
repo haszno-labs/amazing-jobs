@@ -136,9 +136,9 @@ Haszno Score: **75**/100
 
 ## METRO Magyarország (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Digitális értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/644133) – Budaörs · **80**
+- [Digitális értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/644133) – Budaörs · **75**
 
 ## Mind-Diák Iskolaszövetkezet (4)
 
@@ -205,9 +205,9 @@ Haszno Score: **68**/100
 
 ## Veolia (4)
 
-Haszno Score: **91**/100
+Haszno Score: **90**/100
 
-- [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **84**
+- [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **79**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **93**
 - [Riporting munkatárs](https://haszno.com/hu/allasok/kulso/583611) – Budaörs · **93**
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **93**

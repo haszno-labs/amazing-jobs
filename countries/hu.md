@@ -1,11 +1,11 @@
 # Hungary – Magyarország
 
-4,481 open jobs · 1,793 companies · Haszno Score 77/100 · 🆕 95 new in 24 h
+4,477 open jobs · 1,793 companies · Haszno Score 77/100 · 🆕 94 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,573)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,596)
 
 ## By city – Települések szerint
 
@@ -13,7 +13,7 @@
 |---|--:|--:|
 | [Budapest](hu/city-budapest.md) | 1,612 | 31 |
 | [Debrecen](hu/city-debrecen.md) | 114 | 2 |
-| [Székesfehérvár](hu/city-szekesfehervar.md) | 82 | 3 |
+| [Székesfehérvár](hu/city-szekesfehervar.md) | 81 | 3 |
 | [Győr](hu/city-gyor.md) | 69 | 2 |
 | [Miskolc](hu/city-miskolc.md) | 68 | 2 |
 | [Kecskemét](hu/city-kecskemet.md) | 52 | 1 |
@@ -41,7 +41,7 @@
 | [Budapest XIII.](hu/city-budapest-xiii.md) | 16 |  |
 | [Kiskunfélegyháza](hu/city-kiskunfelegyhaza.md) | 15 | 2 |
 | [Other places – Többi település](hu/city-other.md) | 999 | 18 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 884 | 16 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 881 | 15 |
 
 ## By sector – Szakterület szerint
 
@@ -49,28 +49,28 @@
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 611 |  |
 | [Management – Menedzsment](hu/sector-menedzsment.md) | 559 | 15 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 446 | 7 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 447 | 7 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 390 | 7 |
 | [IT](hu/sector-it.md) | 381 | 9 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 374 | 10 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 351 | 5 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 291 | 7 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 285 | 6 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 290 | 7 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 282 | 6 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 229 | 7 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 188 |  |
 | [Marketing](hu/sector-marketing.md) | 172 | 1 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 170 | 5 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 166 | 3 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 163 | 4 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 162 | 4 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 84 |  |
 | [Legal – Jog](hu/sector-jog.md) | 64 |  |
-| [AI – MI](hu/sector-ai.md) | 50 | 2 |
+| [AI – MI](hu/sector-ai.md) | 50 | 1 |
 | [Cleaning – Takarítás](hu/sector-takaritas.md) | 47 | 1 |
 | [Translation – Fordítás](hu/sector-forditas.md) | 42 | 6 |
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 23 |  |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (95)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (94)
 
 - [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Sanofi – Miskolc · **80** · 🆕
 - [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Sanofi – Miskolc · **80** · 🆕
@@ -112,4 +112,4 @@
 - [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Unicredit Bank Zrt. – Tatabánya · **85** · 🆕
 - [Fiókvezető - Kaposvár](https://haszno.com/hu/allasok/kulso/741077) – Unicredit Bank Zrt. – Kaposvár · **85** · 🆕
 - [Építőipari Projektmenedzser / Építésvezető](https://haszno.com/hu/allasok/kulso/740962) – Ekisz Kft. – Hungary · **70** · 🆕
-- … 55 more, marked 🆕 in [the company list](hu/companies.md)
+- … 54 more, marked 🆕 in [the company list](hu/companies.md)

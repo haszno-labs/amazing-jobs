@@ -32,9 +32,9 @@ Haszno Score: **70**/100
 
 ## Alea (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Partnership Manager - Payments](https://haszno.com/hu/allasok/kulso/643350) – Netherlands · **70**
+- [Partnership Manager - Payments](https://haszno.com/hu/allasok/kulso/643350) – Netherlands · **65**
 
 ## Alfa1 Group (2)
 

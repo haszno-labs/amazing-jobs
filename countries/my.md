@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-22 open jobs · 18 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+21 open jobs · 17 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,12 +39,6 @@ Haszno Score: **66**/100
 Haszno Score: **78**/100
 
 - [Export Account Manager (APAC)](https://haszno.com/hu/allasok/kulso/738323) – Malaysia · **78** · 🆕
-
-## Hilton (1)
-
-Haszno Score: **65**/100
-
-- [Senior Sales Manager - The Nautilus, Curio Collection by Hilton](https://haszno.com/hu/allasok/kulso/492369) – Malaysia · **65**
 
 ## Neat (1)
 

@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-28 open jobs · 22 companies · Haszno Score 72/100
+28 open jobs · 22 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -101,9 +101,9 @@ Haszno Score: **70**/100
 
 ## Motive (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Pakistan · **77**
+- [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Pakistan · **72**
 - [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **72**
 
 ## Productive Playhouse (1)

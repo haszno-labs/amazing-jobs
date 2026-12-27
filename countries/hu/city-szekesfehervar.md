@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-82 open jobs · 57 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+81 open jobs · 56 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -363,12 +363,6 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **78**
-
-## WHC PERSONAL KFT. (1)
-
-Haszno Score: **58**/100
-
-- [Székesfehérvár, Mór és Siófok környéki álláslehetőségek (WHC012518)](https://haszno.com/hu/allasok/kulso/492143) – Székesfehérvár · **58**
 
 ## Wk Hu Kft. (2)
 

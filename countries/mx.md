@@ -88,9 +88,9 @@ Haszno Score: **70**/100
 
 ## Bizmoni Corp. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [AI Engineer - Mexico](https://haszno.com/hu/allasok/kulso/643383) – Mexico · **81**
+- [AI Engineer - Mexico](https://haszno.com/hu/allasok/kulso/643383) – Mexico · **76**
 
 ## Brafton (1)
 
@@ -130,9 +130,9 @@ Haszno Score: **65**/100
 
 ## Consultec-TI (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Backend Developer .NET – SQL](https://haszno.com/hu/allasok/kulso/643311) – Mexico · **73**
+- [Backend Developer .NET – SQL](https://haszno.com/hu/allasok/kulso/643311) – Mexico · **68**
 - [QA Analyst](https://haszno.com/hu/allasok/kulso/626829) – Mexico · **68**
 
 ## Coupa Software, Inc. (1)

@@ -1,12 +1,42 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,351 open jobs · 1,242 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+3,374 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Vana Foundation (1)
+
+Haszno Score: **67**/100
+
+- [Developer Advocate / Wizard](https://haszno.com/hu/allasok/kulso/2207) – remote · **67**
+
+## Vantage Point (1)
+
+Haszno Score: **69**/100
+
+- [Business Development Representative - Central &amp; Eastern Europe](https://haszno.com/hu/allasok/kulso/679094) – remote · **69**
+
+## Vantive Health LLC (1)
+
+Haszno Score: **82**/100
+
+- [Senior Medical Affairs Manager EMEA – Acute Therapies (w/m/d)](https://haszno.com/hu/allasok/kulso/650374) – remote · **82**
+
+## VB Spine, LLC (1)
+
+Haszno Score: **82**/100
+
+- [Senior JD Edwards Analyst](https://haszno.com/hu/allasok/kulso/442097) – remote · **82**
+
+## vCluster Labs (1)
+
+Haszno Score: **71**/100
+
+- [EMEA Partnerships &amp; Ecosystems Leader](https://haszno.com/hu/allasok/kulso/225198) – remote · **71**
 
 ## Veeva Systems (40)
 
@@ -440,14 +470,15 @@ Haszno Score: **71**/100
 
 - [Account Executive](https://haszno.com/hu/allasok/kulso/650385) – remote · **71**
 
-## WhiteTech (4)
+## WhiteTech (5)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
-- [Delivery Manager](https://haszno.com/hu/allasok/kulso/600796) – remote · **83**
-- [(FDE)/ AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/283359) – remote · **76**
-- [People Operations Specialist](https://haszno.com/hu/allasok/kulso/243458) – remote · **76**
-- [Project / Product Manager](https://haszno.com/hu/allasok/kulso/1653) – remote · **74**
+- [Middle QA Engineer](https://haszno.com/hu/allasok/kulso/742724) – remote · **87**
+- [Delivery Manager](https://haszno.com/hu/allasok/kulso/600796) – remote · **85**
+- [(FDE)/ AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/283359) – remote · **78**
+- [People Operations Specialist](https://haszno.com/hu/allasok/kulso/243458) – remote · **78**
+- [Project / Product Manager](https://haszno.com/hu/allasok/kulso/1653) – remote · **76**
 
 ## Wide and Wise (1)
 
@@ -463,9 +494,9 @@ Haszno Score: **64**/100
 
 ## Wintermeyer Ventures (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **66**
+- [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **69**
 
 ## WIRE IT (20)
 
@@ -473,7 +504,7 @@ Haszno Score: **77**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/677190) – remote · **81**
 - [SAP R2R IT Demand](https://haszno.com/hu/allasok/kulso/650376) – remote · **83**
-- [Senior Roaming Engineer](https://haszno.com/hu/allasok/kulso/567846) – remote · **81**
+- [Senior Roaming Engineer](https://haszno.com/hu/allasok/kulso/567846) – remote · **79**
 - [Network Deployment &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/567840) – remote · **81**
 - [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/551694) – remote · **79**
 - [Market Services Customer Technical Project Manager](https://haszno.com/hu/allasok/kulso/538196) – remote · **81**

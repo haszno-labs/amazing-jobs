@@ -1,6 +1,6 @@
 # Poland – Lengyelország
 
-678 open jobs · 98 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+673 open jobs · 95 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -223,11 +223,11 @@ Haszno Score: **77**/100
 
 ## Digital Forms (6)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Poland · **75**
-- [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Poland · **75**
-- [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Poland · **75**
+- [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Poland · **70**
+- [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Poland · **70**
+- [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Poland · **70**
 - [iOS Developer (Mid)](https://haszno.com/hu/allasok/kulso/627017) – Poland · **70**
 - [Backend Developer (Mid)](https://haszno.com/hu/allasok/kulso/626872) – Poland · **70**
 - [React Native Developer (Senior)](https://haszno.com/hu/allasok/kulso/626824) – Poland · **70**
@@ -254,9 +254,9 @@ Haszno Score: **65**/100
 
 ## Ehvert Engineering Inc. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Controls Designer (Revit)](https://haszno.com/hu/allasok/kulso/643318) – Poland · **78**
+- [Controls Designer (Revit)](https://haszno.com/hu/allasok/kulso/643318) – Poland · **73**
 
 ## Elevenlabs (3)
 
@@ -265,12 +265,6 @@ Haszno Score: **75**/100
 - [Full-Stack Engineer (Backend Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476546) – Poland · remote · **75**
 - [Full-Stack Engineer (Front-End Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476545) – Poland · remote · **75**
 - [Full-Stack Engineer - Poland](https://haszno.com/hu/allasok/kulso/476542) – Poland · remote · **75**
-
-## Ergomed (1)
-
-Haszno Score: **73**/100
-
-- [Senior Associate, Regulatory &amp; PV Network](https://haszno.com/hu/allasok/kulso/492518) – Poland · **73**
 
 ## Euroclear (2)
 
@@ -334,7 +328,7 @@ Haszno Score: **70**/100
 
 - [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/500849) – Poland · **70**
 
-## InPost (9)
+## InPost (8)
 
 Haszno Score: **72**/100
 
@@ -346,7 +340,6 @@ Haszno Score: **72**/100
 - [Wsparcie operacji w obszarze logistyki zwrotnej](https://haszno.com/hu/allasok/kulso/549084) – Polonia · **74**
 - [System Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/521237) – Poland · **70**
 - [Engineering Program Manager](https://haszno.com/hu/allasok/kulso/496470) – Poland · **70**
-- [Młodszy/a Analityk/Analityczka Biznesowy/a](https://haszno.com/hu/allasok/kulso/492538) – Poland · **70**
 
 ## Intuition Machines (1)
 
@@ -694,9 +687,9 @@ Haszno Score: **82**/100
 
 ## Nagarro (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Poland · **80**
+- [SAP FICA Consultant with German](https://haszno.com/hu/allasok/kulso/638013) – Poland · **75**
 
 ## Natulim (1)
 
@@ -779,9 +772,9 @@ Haszno Score: **70**/100
 
 ## Parexel (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Poland · **80**
+- [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Poland · **75**
 
 ## Perle (1)
 
@@ -968,12 +961,11 @@ Haszno Score: **68**/100
 
 - [Business Account Manager Assistant - Junior](https://haszno.com/hu/allasok/kulso/509128) – Poland · **68**
 
-## Software Mind (2)
+## Software Mind (1)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [\[MES\] Senior AI Engineer - AI Tools for L3 Support](https://haszno.com/hu/allasok/kulso/602939) – Poland · **72**
-- [\[MSO\] Cloud Engineer (GCP and Azure Managed Services)](https://haszno.com/hu/allasok/kulso/492464) – Poland · **70**
 
 ## Sopra Steria (2)
 
@@ -1054,12 +1046,6 @@ Haszno Score: **73**/100
 
 - [Key Account Manager E-commerce &amp; Marketplace (Poland)](https://haszno.com/hu/allasok/kulso/662070) – Poland · **73**
 
-## The Bar Brother (1)
-
-Haszno Score: **65**/100
-
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/492448) – Poland · **65**
-
 ## Tus Media Poland (74)
 
 Haszno Score: **75**/100
@@ -1138,12 +1124,6 @@ Haszno Score: **75**/100
 - [Nauczyciel / Korepetytor niemieckiego – praca online / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707455) – Poland · **75**
 - [Korepetytor biologii - praca zdalna / przygotowanie do matury](https://haszno.com/hu/allasok/kulso/707454) – Poland · **75**
 - [Korepetytor / nauczyciel angielskiego – praca zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707452) – Poland · **75**
-
-## UBQ Group (1)
-
-Haszno Score: **71**/100
-
-- [Python Finance Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/492465) – Poland · **71**
 
 ## Veeam Software (1)
 

@@ -12,9 +12,9 @@ Haszno Score: **78**/100
 
 ## BMW Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **75**
+- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **70**
 
 ## Bosch (2)
 

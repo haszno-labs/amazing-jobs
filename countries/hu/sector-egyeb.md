@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-163 open jobs · 100 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+162 open jobs · 99 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -70,9 +70,9 @@ Haszno Score: **68**/100
 
 ## Birjáni Önkormányzat (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [falugondnok (tartósan távol lévő közalkalmazott helyettesítésére)](https://haszno.com/hu/allasok/kulso/575275) – Birján · **81**
+- [falugondnok (tartósan távol lévő közalkalmazott helyettesítésére)](https://haszno.com/hu/allasok/kulso/575275) – Birján · **76**
 
 ## Bkk Zrt. (6)
 
@@ -100,9 +100,9 @@ Haszno Score: **95**/100
 
 ## BMW Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **75**
+- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **70**
 
 ## Bonafarm Csoport (1)
 
@@ -130,9 +130,9 @@ Haszno Score: **85**/100
 
 ## Budapesti Módszertani Szociális Központ és Intézményei (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [szociális munkatárs(2)](https://haszno.com/hu/allasok/kulso/644090) – Budapest · **80**
+- [szociális munkatárs(2)](https://haszno.com/hu/allasok/kulso/644090) – Budapest · **75**
 
 ## BYD (1)
 
@@ -288,9 +288,9 @@ Haszno Score: **75**/100
 
 ## Gondozási Központ Szentendre (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [konyhás-ebédosztó](https://haszno.com/hu/allasok/kulso/575287) – Szentendre · **73**
+- [konyhás-ebédosztó](https://haszno.com/hu/allasok/kulso/575287) – Szentendre · **68**
 
 ## Grafton Recruitment (2)
 
@@ -578,9 +578,9 @@ Haszno Score: **79**/100
 
 ## Semmelweis University (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [adatfeldolgozó munkatárs](https://haszno.com/hu/allasok/kulso/644117) – Budapest · **82**
+- [adatfeldolgozó munkatárs](https://haszno.com/hu/allasok/kulso/644117) – Budapest · **77**
 
 ## Sensirion AG (1)
 
@@ -602,9 +602,9 @@ Haszno Score: **78**/100
 
 ## Tamási Tankerületi Központ (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [kisegítő dolgozó](https://haszno.com/hu/allasok/kulso/575272) – Iregszemcse · **65**
+- [kisegítő dolgozó](https://haszno.com/hu/allasok/kulso/575272) – Iregszemcse · **60**
 
 ## Tessero (1)
 
@@ -655,12 +655,6 @@ Haszno Score: **83**/100
 
 - [SZAKÉRTÉKESÍTŐ (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/575320) – Kecskemét · **83**
 
-## WHC PERSONAL KFT. (1)
-
-Haszno Score: **58**/100
-
-- [Székesfehérvár, Mór és Siófok környéki álláslehetőségek (WHC012518)](https://haszno.com/hu/allasok/kulso/492143) – Székesfehérvár · **58**
-
 ## wherewework Jobs (2)
 
 Haszno Score: **83**/100
@@ -670,6 +664,6 @@ Haszno Score: **83**/100
 
 ## Wipro (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Procure to Pay Specialist with English (Hybrid, Budapest)](https://haszno.com/hu/allasok/kulso/644119) – Budapest · **80**
+- [Procure to Pay Specialist with English (Hybrid, Budapest)](https://haszno.com/hu/allasok/kulso/644119) – Budapest · **75**

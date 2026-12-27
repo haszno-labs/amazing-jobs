@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-21 open jobs · 17 companies · Haszno Score 71/100
+20 open jobs · 17 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -44,16 +44,15 @@ Haszno Score: **69**/100
 
 ## Lifted (an Upwork Company) (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Indonesia · **80**
+- [Native Indonesian Speakers for AI Training](https://haszno.com/hu/allasok/kulso/643331) – Indonesia · **75**
 
-## Maker Lab (2)
+## Maker Lab (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Designer](https://haszno.com/hu/allasok/kulso/666428) – Indonesia · **75**
-- [Senior Project Manager (Creative &amp; Social)](https://haszno.com/hu/allasok/kulso/492384) – Indonesia · **68**
 
 ## PT.Bina Kompetisi Indonesia (1)
 

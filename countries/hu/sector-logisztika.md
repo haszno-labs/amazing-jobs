@@ -423,7 +423,7 @@ Haszno Score: **75**/100
 
 - [Beszerző](https://haszno.com/hu/allasok/kulso/300193) – Budapest · **75**
 
-## Ewor (2)
+## EWOR (2)
 
 Haszno Score: **92**/100
 

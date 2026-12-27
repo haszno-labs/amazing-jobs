@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,620 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+4,609 open jobs · 1,083 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -435,12 +435,11 @@ Haszno Score: **84**/100
 - [Specification Sales Manager](https://haszno.com/hu/allasok/kulso/554967) – London · **84**
 - [Trainee Recruitment Consultant - US Team - Fast Progression](https://haszno.com/hu/allasok/kulso/541690) – Bristol · **82**
 
-## Rithum (3)
+## Rithum (2)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Product Manager, Technical](https://haszno.com/hu/allasok/kulso/500083) – United Kingdom · remote · **71**
-- [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/492391) – United Kingdom · **68**
 - [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/491726) – United Kingdom · remote · **69**
 
 ## Ritz Recruitment Ltd (2)
@@ -799,12 +798,6 @@ Haszno Score: **78**/100
 Haszno Score: **71**/100
 
 - [Assistant Accountant](https://haszno.com/hu/allasok/kulso/620013) – Sheffield · **71**
-
-## Shawbrook Bank (1)
-
-Haszno Score: **73**/100
-
-- [Associate Director, Transaction Management](https://haszno.com/hu/allasok/kulso/492433) – United Kingdom · **73**
 
 ## SHEER JOBS LIMITED (1)
 
@@ -1989,11 +1982,11 @@ Haszno Score: **74**/100
 
 ## Twilio (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/706251) – United Kingdom · remote · **80**
 - [Director, New Business Sales North](https://haszno.com/hu/allasok/kulso/706249) – United Kingdom · remote · **82**
-- [Director, New Business Sales North](https://haszno.com/hu/allasok/kulso/637978) – United Kingdom · **77**
+- [Director, New Business Sales North](https://haszno.com/hu/allasok/kulso/637978) – United Kingdom · **72**
 
 ## TXP Technology x People (1)
 

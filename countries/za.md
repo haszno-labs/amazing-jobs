@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-25 open jobs · 18 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+24 open jobs · 18 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,12 +27,11 @@ Haszno Score: **63**/100
 
 - [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **63**
 
-## Exclusively Remote (2)
+## Exclusively Remote (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **75**
-- [Technical Business Analyst](https://haszno.com/hu/allasok/kulso/492554) – South Africa · **68**
 
 ## Flight Centre Travel Group (1)
 
