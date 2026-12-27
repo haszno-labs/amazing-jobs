@@ -1,11 +1,12 @@
 # Portugal – Portugália
 
-75 open jobs · 46 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+76 open jobs · 47 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Canonical – Lisbon, Portugal · remote · **79** · 🆕
 - [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Inetum – Lisboa, Lisbon, Portugal · remote · **82** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738392) – Mindrift – Portugal · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738405) – Mindrift – Portugal · **77** · 🆕
@@ -70,6 +71,12 @@ Haszno Score: **65**/100
 
 - [Financial Controller (Junior/Mid-level)](https://haszno.com/hu/allasok/kulso/492486) – Portugal · **65**
 
+## Canonical (1)
+
+Haszno Score: **79**/100
+
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Lisbon, Portugal · remote · **79** · 🆕
+
 ## Capital on Tap (2)
 
 Haszno Score: **72**/100
@@ -85,9 +92,9 @@ Haszno Score: **69**/100
 
 ## Codit (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior Azure Developer (.NET &amp; C\#)](https://haszno.com/hu/allasok/kulso/641747) – Lisbon, Portugal · **77**
+- [Senior Azure Developer (.NET &amp; C\#)](https://haszno.com/hu/allasok/kulso/641747) – Lisbon, Portugal · **72**
 
 ## Connexall (1)
 

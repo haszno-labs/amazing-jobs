@@ -1,14 +1,18 @@
 # Kaposvár · Hungary – Magyarország
 
-20 open jobs · 17 companies · Haszno Score 77/100
+21 open jobs · 18 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Fiókvezető - Kaposvár](https://haszno.com/hu/allasok/kulso/741077) – Unicredit Bank Zrt. – Kaposvár · **85** · 🆕
+
 ## Adokontroll Bt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **78**
+- [Adatrögzítő adminisztrátor](https://haszno.com/hu/allasok/kulso/490995) – Kaposvár · **73**
 
 ## E On Kozep Dunantuli Gazhalozati Zrt. (1)
 
@@ -18,10 +22,10 @@ Haszno Score: **73**/100
 
 ## J Star Motion Hungary Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Quality manager](https://haszno.com/hu/allasok/kulso/641864) – Kaposvár · **81**
-- [Porfestő Technikus](https://haszno.com/hu/allasok/kulso/641863) – Kaposvár · **81**
+- [Quality manager](https://haszno.com/hu/allasok/kulso/641864) – Kaposvár · **76**
+- [Porfestő Technikus](https://haszno.com/hu/allasok/kulso/641863) – Kaposvár · **76**
 
 ## Jetwing Hungary Kft. (1)
 
@@ -37,9 +41,9 @@ Haszno Score: **83**/100
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [univerzális tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/490989) – Kaposvár · **78**
+- [univerzális tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/490989) – Kaposvár · **73**
 
 ## Kaposvári Tankerületi Központ (2)
 
@@ -62,15 +66,15 @@ Haszno Score: **70**/100
 
 ## Kometa Zrt. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Környezetvédelmi munkatárs](https://haszno.com/hu/allasok/kulso/129171) – Kaposvár · **69**
+- [Környezetvédelmi munkatárs](https://haszno.com/hu/allasok/kulso/129171) – Kaposvár · **64**
 
 ## Koto Autohaz Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Autóvillamosságszerelő](https://haszno.com/hu/allasok/kulso/629763) – Kaposvár · **78**
+- [Autóvillamosságszerelő](https://haszno.com/hu/allasok/kulso/629763) – Kaposvár · **73**
 
 ## Lidl (1)
 
@@ -93,9 +97,9 @@ Haszno Score: **80**/100
 
 ## Szigeti Co Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Betanított munka - CNC gépkezelő operátor](https://haszno.com/hu/allasok/kulso/475851) – Kaposvár · **73**
+- [Betanított munka - CNC gépkezelő operátor](https://haszno.com/hu/allasok/kulso/475851) – Kaposvár · **68**
 
 ## Trenkwalder (1)
 
@@ -103,8 +107,14 @@ Haszno Score: **77**/100
 
 - [Folyamatmérnök - Porfestő üzem](https://haszno.com/hu/allasok/kulso/703628) – Kaposvár · **77**
 
+## Unicredit Bank Zrt. (1)
+
+Haszno Score: **85**/100
+
+- [Fiókvezető - Kaposvár](https://haszno.com/hu/allasok/kulso/741077) – Kaposvár · **85** · 🆕
+
 ## Vem Metal Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/490993) – Kaposvár · **73**
+- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/490993) – Kaposvár · **68**

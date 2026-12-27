@@ -82,9 +82,9 @@ Haszno Score: **81**/100
 
 ## Butter Layers Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Pék-cukrász](https://haszno.com/hu/allasok/kulso/129150) – Veresegyhaz · **69**
+- [Pék-cukrász](https://haszno.com/hu/allasok/kulso/129150) – Veresegyhaz · **64**
 
 ## Cafe Lucida Kft. (1)
 
@@ -94,9 +94,9 @@ Haszno Score: **78**/100
 
 ## Computacenter Services Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Global Travel Manager](https://haszno.com/hu/allasok/kulso/589162) – Budapest · **78**
+- [Global Travel Manager](https://haszno.com/hu/allasok/kulso/589162) – Budapest · **83**
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (5)
 
@@ -158,9 +158,9 @@ Haszno Score: **73**/100
 
 ## First Facility Kft. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Laboreszköz mosogató](https://haszno.com/hu/allasok/kulso/375403) – Hungary · **62**
+- [Laboreszköz mosogató](https://haszno.com/hu/allasok/kulso/375403) – Hungary · **57**
 
 ## Fit Vital Force Kft. (1)
 
@@ -325,9 +325,9 @@ Haszno Score: **82**/100
 
 ## Lospiti Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **73**
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **68**
 
 ## Mads Marton Aron Iskolaszövetkezet (28)
 
@@ -391,15 +391,15 @@ Haszno Score: **63**/100
 
 ## Medicare Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **86**/100
 
-- [Magánklinikai Recepciós](https://haszno.com/hu/allasok/kulso/459107) – Budapest · **81**
+- [Magánklinikai Recepciós](https://haszno.com/hu/allasok/kulso/459107) – Budapest · **86**
 
 ## Mega Logistic Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/641867) – Hajmas · **78**
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/641867) – Hajmas · **73**
 
 ## MEININGER Hotels (1)
 
@@ -552,9 +552,9 @@ Haszno Score: **78**/100
 
 ## Sapex Duett Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/641785) – Hajdusamson · **78**
+- [Szakács](https://haszno.com/hu/allasok/kulso/641785) – Hajdusamson · **73**
 
 ## Sodexo Services Kft. (1)
 

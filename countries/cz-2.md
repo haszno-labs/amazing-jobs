@@ -6089,9 +6089,9 @@ Haszno Score: **76**/100
 
 ## Mindwell (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Customer Success Specialist](https://haszno.com/hu/allasok/kulso/542155) – Praha · **69**
+- [Customer Success Specialist](https://haszno.com/hu/allasok/kulso/542155) – Praha · **66**
 
 ## MING ZHU 23 s.r.o. (1)
 

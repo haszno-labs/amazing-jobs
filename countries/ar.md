@@ -29,9 +29,9 @@ Haszno Score: **70**/100
 
 ## Anyone AI (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Lead AI Engineering Instructor](https://haszno.com/hu/allasok/kulso/551570) – Argentina · **72**
+- [Lead AI Engineering Instructor](https://haszno.com/hu/allasok/kulso/551570) – Argentina · **70**
 
 ## Areti Bank (1)
 

@@ -1,8 +1,12 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-45 open jobs · 33 companies · Haszno Score 78/100
+47 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Facility manager](https://haszno.com/hu/allasok/kulso/740956) – Raben Trans European Hungary Kft. – Dunaharaszti · **81** · 🆕
 
 ## Accor (1)
 
@@ -24,10 +28,10 @@ Haszno Score: **68**/100
 
 ## B N Magyarország Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – Hungary · **75**
-- [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – Nagykanizsa · **83**
+- [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – Nagykanizsa · **78**
 
 ## B+N Referencia Zrt. (2)
 
@@ -35,6 +39,12 @@ Haszno Score: **86**/100
 
 - [Gondnok (XI.kerület)](https://haszno.com/hu/allasok/kulso/623731) – Budapest XI. kerület · **86**
 - [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **86**
+
+## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
+
+Haszno Score: **83**/100
+
+- [Önkormányzati rendész (közterület-felügyelő)](https://haszno.com/hu/allasok/kulso/741016) – Budapest · **83**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
@@ -138,9 +148,9 @@ Haszno Score: **79**/100
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **88**
+- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **83**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
@@ -166,6 +176,12 @@ Haszno Score: **86**/100
 
 - [Általános takarító](https://haszno.com/hu/allasok/kulso/650847) – Budapest · **88**
 - [Vagyonőr](https://haszno.com/hu/allasok/kulso/341144) – Fuzesabony · **83**
+
+## Raben Trans European Hungary Kft. (1)
+
+Haszno Score: **81**/100
+
+- [Facility manager](https://haszno.com/hu/allasok/kulso/740956) – Dunaharaszti · **81** · 🆕
 
 ## Samsung Sdi Magyarország Zrt. (1)
 
@@ -210,6 +226,6 @@ Haszno Score: **76**/100
 
 ## Vm Car Mobility Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Székesfehérvár · **78**
+- [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Székesfehérvár · **73**

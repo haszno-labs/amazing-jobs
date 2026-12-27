@@ -1,21 +1,21 @@
 # Veresegyház · Hungary – Magyarország
 
-15 open jobs · 5 companies · Haszno Score 79/100
+15 open jobs · 5 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Butter Layers Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Pék-cukrász](https://haszno.com/hu/allasok/kulso/129150) – Veresegyhaz · **69**
+- [Pék-cukrász](https://haszno.com/hu/allasok/kulso/129150) – Veresegyhaz · **64**
 
 ## Ge Vernova Hungary Kft. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Termeléstámogató mérnök (villamosmérnök)](https://haszno.com/hu/allasok/kulso/641848) – Veresegyhaz · **83**
-- [Termeléstámogató mérnök](https://haszno.com/hu/allasok/kulso/641847) – Veresegyhaz · **83**
+- [Termeléstámogató mérnök (villamosmérnök)](https://haszno.com/hu/allasok/kulso/641848) – Veresegyhaz · **78**
+- [Termeléstámogató mérnök](https://haszno.com/hu/allasok/kulso/641847) – Veresegyhaz · **78**
 - [hegesztő-lakatos](https://haszno.com/hu/allasok/kulso/383845) – Veresegyhaz · **78**
 
 ## Humán Centrum Kft. (2)

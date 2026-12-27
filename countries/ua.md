@@ -58,9 +58,9 @@ Haszno Score: **70**/100
 
 ## Description Ciklum (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **72**
+- [Senior JavaScript Engineer](https://haszno.com/hu/allasok/kulso/551577) – Ukraine · **70**
 
 ## EverAI (2)
 
@@ -96,10 +96,10 @@ Haszno Score: **68**/100
 
 ## Mindrift (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738511) – Ukraine · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551604) – Ukraine · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551604) – Ukraine · **70**
 
 ## Nextiva (2)
 

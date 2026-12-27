@@ -98,9 +98,9 @@ Haszno Score: **81**/100
 
 ## Humanfield Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **73**
+- [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **78**
 
 ## ICF Tech Hungary Kft. (1)
 

@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-234 open jobs · 111 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+234 open jobs · 111 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Docente de Plan de Empresa y Emprendimiento-Online](https://haszno.com/hu/allasok/kulso/738355) – Grupo Euroformac – Spain · **73** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Mindrift – Spain · **77** · 🆕
@@ -14,8 +14,6 @@
 - [Senior Data Analyst (Customer Success Operations)](https://haszno.com/hu/allasok/kulso/737179) – Docplanner – Spain · remote · **80** · 🆕
 - [AI Automation Engineer (m/w) - Agentic AI &amp; Workflow &amp; Automation](https://haszno.com/hu/allasok/kulso/709955) – RIB Software – Madrid, Community of Madrid, Spain · remote · **71** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Mindrift – Spain · **77** · 🆕
-- [Business Developer Senior - Marché Espagnol 🇪🇸](https://haszno.com/hu/allasok/kulso/707451) – Ad4screen – Spain · **70** · 🆕
-- [Product Designer UX/UI \| Jungle Design Industries](https://haszno.com/hu/allasok/kulso/707453) – JUNGLE 21, S.A. – Spain · **70** · 🆕
 
 ## 1NCE (1)
 
@@ -45,7 +43,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Business Developer Senior - Marché Espagnol 🇪🇸](https://haszno.com/hu/allasok/kulso/707451) – Spain · **70** · 🆕
+- [Business Developer Senior - Marché Espagnol 🇪🇸](https://haszno.com/hu/allasok/kulso/707451) – Spain · **70**
 
 ## Affirm (1)
 
@@ -388,7 +386,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Product Designer UX/UI \| Jungle Design Industries](https://haszno.com/hu/allasok/kulso/707453) – Spain · **70** · 🆕
+- [Product Designer UX/UI \| Jungle Design Industries](https://haszno.com/hu/allasok/kulso/707453) – Spain · **70**
 
 ## knowmad mood (5)
 
@@ -706,11 +704,11 @@ Haszno Score: **75**/100
 
 ## TECDATA ENGINEERING (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Fullstack Developer (Java + Vue.Js)](https://haszno.com/hu/allasok/kulso/602954) – Spain · **73**
 - [Arquitecto/a de Seguridad](https://haszno.com/hu/allasok/kulso/593044) – Spain · **73**
-- [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – Spain · **73**
+- [Administrador SharePoint](https://haszno.com/hu/allasok/kulso/551613) – Spain · **71**
 
 ## TomTom (1)
 

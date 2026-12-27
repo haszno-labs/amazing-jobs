@@ -1,22 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,579 open jobs · 1,279 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
+3,576 open jobs · 1,280 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TD SYNNEX (5)
-
-Haszno Score: **78**/100
-
-- [AI and Cloud Security Analyst](https://haszno.com/hu/allasok/kulso/678838) – remote · **80**
-- [AI and Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/678837) – remote · **78**
-- [Microsoft Security Commercial Lead Europe](https://haszno.com/hu/allasok/kulso/650378) – remote · **82**
-- [SAP BW / BDC Developer (Data Engineer – SAP Data &amp; BI) (m/f/d)](https://haszno.com/hu/allasok/kulso/444227) – remote · **75**
-- [Compliance Analyst - Europe](https://haszno.com/hu/allasok/kulso/444111) – remote · **76**
 
 ## TE Connectivity (5)
 
@@ -913,13 +903,12 @@ Haszno Score: **72**/100
 - [Senior Product Manager, New Services](https://haszno.com/hu/allasok/kulso/419887) – remote · **73**
 - [Procurement Lead](https://haszno.com/hu/allasok/kulso/305330) – remote · **71**
 
-## VMRay (4)
+## VMRay (3)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Analysis Engine Engineer (M/F/D)](https://haszno.com/hu/allasok/kulso/372649) – remote · **73**
 - [Channel &amp; Field Marketing Manager - MEA &amp; Southern Europe (M/F/D) - Remote](https://haszno.com/hu/allasok/kulso/327553) – remote · **73**
-- [Pre-Sales Engineer – France &amp; Southern Europe (M/F/D) - Remote](https://haszno.com/hu/allasok/kulso/321720) – remote · **68**
 - [Global Head of Channel (M/F/D)](https://haszno.com/hu/allasok/kulso/313984) – remote · **73**
 
 ## Volaris Group (1)

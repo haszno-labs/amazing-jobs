@@ -1,10 +1,10 @@
 # Singapore – Szingapúr
 
-72 open jobs · 50 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+72 open jobs · 50 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/739207) – SHIELD – Singapore · **65** · 🆕
 - [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – GitLab – Singapore · remote · **83** · 🆕
@@ -13,7 +13,6 @@
 - [Manager, Client Analytics Partnerships](https://haszno.com/hu/allasok/kulso/737405) – StackAdapt – Singapore · remote · **78** · 🆕
 - [Territory Account Manager, Singapore](https://haszno.com/hu/allasok/kulso/707406) – Neat – Singapore · **73** · 🆕
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Vitol – Singapore · **65** · 🆕
-- [Service Desk Technician Tier 1](https://haszno.com/hu/allasok/kulso/737477) – Nebius – Singapore · remote · **85** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -156,9 +155,9 @@ Haszno Score: **68**/100
 
 ## IO Tech Solutions Limited (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – Singapore · **73**
+- [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – Singapore · **71**
 
 ## Market Leaders (1)
 
@@ -188,7 +187,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Service Desk Technician Tier 1](https://haszno.com/hu/allasok/kulso/737477) – Singapore · remote · **85** · 🆕
+- [Service Desk Technician Tier 1](https://haszno.com/hu/allasok/kulso/737477) – Singapore · remote · **85**
 - [Senior Customer AI Engineer - Token Factory](https://haszno.com/hu/allasok/kulso/706478) – Singapore · remote · **85**
 
 ## Nethermind (1)

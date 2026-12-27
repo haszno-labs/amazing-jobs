@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-428 open jobs · 259 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+428 open jobs · 259 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Manager, Privacy](https://haszno.com/hu/allasok/kulso/735210) – Cogeco Connexion – Montreal, Quebec, Canada · **78** · 🆕
 - [Home-Based Insurance Representative](https://haszno.com/hu/allasok/kulso/738436) – AO Central – Canada · **75** · 🆕
@@ -19,8 +19,6 @@
 - [Implementations Configuration Specialist - Canada](https://haszno.com/hu/allasok/kulso/737433) – AutoFi – Canada · remote · **80** · 🆕
 - [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/708722) – PSP Investments \| Investissements PSP – Montreal, Quebec, Canada · **69** · 🆕
 - [Remote Benefits Solutions Consultant](https://haszno.com/hu/allasok/kulso/707414) – AO Central – Canada · **75** · 🆕
-- [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – BMO – Canada · **70** · 🆕
-- [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – AO Central – Canada · **75** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -127,7 +125,7 @@ Haszno Score: **75**/100
 - [Virtual Benefits Advisor](https://haszno.com/hu/allasok/kulso/738458) – Canada · **75** · 🆕
 - [Home-Based Insurance Representative](https://haszno.com/hu/allasok/kulso/738436) – Canada · **75** · 🆕
 - [Virtual Policyholder Support Representative](https://haszno.com/hu/allasok/kulso/707560) – Canada · **75**
-- [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – Canada · **75** · 🆕
+- [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – Canada · **75**
 - [Remote Benefits Solutions Consultant](https://haszno.com/hu/allasok/kulso/707414) – Canada · **75** · 🆕
 - [Part-Time Benefits Coordinator - Work From Home](https://haszno.com/hu/allasok/kulso/697276) – Canada · **75**
 - [Work From Home - Client Benefits Planner](https://haszno.com/hu/allasok/kulso/689758) – Canada · **75**
@@ -243,7 +241,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – Canada · **70** · 🆕
+- [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – Canada · **70**
 
 ## Brafton (3)
 
@@ -379,9 +377,9 @@ Haszno Score: **71**/100
 
 ## commonsku (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Manager, Product Design](https://haszno.com/hu/allasok/kulso/551622) – Canada · **65**
+- [Manager, Product Design](https://haszno.com/hu/allasok/kulso/551622) – Canada · **63**
 
 ## Commvault (1)
 
@@ -816,9 +814,9 @@ Haszno Score: **78**/100
 
 ## Ipsos (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Program Assistant, Online Communities (Independent Contractor)](https://haszno.com/hu/allasok/kulso/551587) – Canada · **70**
+- [Program Assistant, Online Communities (Independent Contractor)](https://haszno.com/hu/allasok/kulso/551587) – Canada · **68**
 
 ## IT Advantage (3)
 
@@ -1279,10 +1277,10 @@ Haszno Score: **78**/100
 
 ## Revolution Medicines (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Director Commercial Excellence, Canada](https://haszno.com/hu/allasok/kulso/666504) – Canada · **75**
-- [Senior Director, Corporate Affairs, Canada](https://haszno.com/hu/allasok/kulso/551619) – Canada · **70**
+- [Senior Director, Corporate Affairs, Canada](https://haszno.com/hu/allasok/kulso/551619) – Canada · **68**
 
 ## Riverside Technology, inc. (1)
 
@@ -1608,9 +1606,9 @@ Haszno Score: **80**/100
 
 ## Verndale (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Data Architect](https://haszno.com/hu/allasok/kulso/551627) – Canada · **65**
+- [Data Architect](https://haszno.com/hu/allasok/kulso/551627) – Canada · **63**
 
 ## Versaterm (1)
 

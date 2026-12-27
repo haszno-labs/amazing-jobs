@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,426 open jobs · 955 companies · Haszno Score 74/100 · 🆕 56 new in 24 h
+2,426 open jobs · 955 companies · Haszno Score 74/100 · 🆕 55 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (56)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (55)
 
 - [Regional Sales Manager, Engaged](https://haszno.com/hu/allasok/kulso/738327) – Palo Alto Networks – Germany · **80** · 🆕
 - [Senior Ruby Backend Engineer – Path to Backend Team Lead (m/w/d)](https://haszno.com/hu/allasok/kulso/738354) – Hypofriend GmbH – Germany · **73** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Electronic Warfare Engineer](https://haszno.com/hu/allasok/kulso/731941) – Hypersonica – Munich · **78** · 🆕
 - [Senior Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/731940) – Hypersonica – Munich · **80** · 🆕
 - [Senior Frontend Engineer - React](https://haszno.com/hu/allasok/kulso/731946) – Researchgate – Berlin · **76** · 🆕
-- … 16 more, marked 🆕 in the company list (all parts)
+- … 15 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -538,9 +538,9 @@ Haszno Score: **65**/100
 
 ## Anna-Maria Witzgall (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Werkstudent LinkedIn Copywriting &amp; Outreach (10 bis 20 Std./Woche \| 100 % remote \| Start ASAP)](https://haszno.com/hu/allasok/kulso/568930) – Berlin, Remote · **66**
+- [Werkstudent LinkedIn Copywriting &amp; Outreach (10 bis 20 Std./Woche \| 100 % remote \| Start ASAP)](https://haszno.com/hu/allasok/kulso/568930) – Berlin, Remote · **64**
 
 ## Anthropic (1)
 
@@ -2155,10 +2155,10 @@ Haszno Score: **78**/100
 
 ## EuBiA (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Founder Associate (m/w/d) – rechte Hand des Gründers](https://haszno.com/hu/allasok/kulso/679806) – Düsseldorf · **74**
-- [Personalleiter (m/w/d) Personalentwicklung](https://haszno.com/hu/allasok/kulso/551287) – Düsseldorf · **67**
+- [Personalleiter (m/w/d) Personalentwicklung](https://haszno.com/hu/allasok/kulso/551287) – Düsseldorf · **65**
 
 ## Eurofins (1)
 
@@ -2714,9 +2714,9 @@ Haszno Score: **66**/100
 
 ## group24 AG (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Automation Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/551637) – Germany · **78**
+- [Automation Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/551637) – Germany · **76**
 - [Automation Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/508919) – Düsseldorf, Remote · **75**
 
 ## GRUUT s.r.o. (2)
@@ -2837,7 +2837,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [PTA, BTA, CTA, OTA oder MTLA als Pharmaberater im Innendienst (m/w/x) Homeoffice](https://haszno.com/hu/allasok/kulso/707419) – Germany · **78** · 🆕
+- [PTA, BTA, CTA, OTA oder MTLA als Pharmaberater im Innendienst (m/w/x) Homeoffice](https://haszno.com/hu/allasok/kulso/707419) – Germany · **78**
 
 ## hello again GmbH (1)
 

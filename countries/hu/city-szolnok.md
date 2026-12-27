@@ -1,8 +1,12 @@
 # Szolnok · Hungary – Magyarország
 
-28 open jobs · 21 companies · Haszno Score 79/100
+29 open jobs · 22 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Indoor sales](https://haszno.com/hu/allasok/kulso/741040) – World Express Freight Kft. – Szolnok · **78** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -18,16 +22,16 @@ Haszno Score: **86**/100
 
 ## Daniella Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Kiskereskedelmi értékesítő - Szolnok](https://haszno.com/hu/allasok/kulso/523530) – Szolnok · **81**
-- [Kiskereskedelmi értékesítő - Szolnok](https://haszno.com/hu/allasok/kulso/490927) – Szolnok · **81**
+- [Kiskereskedelmi értékesítő - Szolnok](https://haszno.com/hu/allasok/kulso/490927) – Szolnok · **76**
 
 ## Fressnapf Hungaria Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Boltvezető helyettes - Szolnok](https://haszno.com/hu/allasok/kulso/641817) – Szolnok · **83**
+- [Boltvezető helyettes - Szolnok](https://haszno.com/hu/allasok/kulso/641817) – Szolnok · **78**
 
 ## Gaal Auto Kft. (1)
 
@@ -43,21 +47,21 @@ Haszno Score: **73**/100
 
 ## Kaiser Food Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Junior technológus](https://haszno.com/hu/allasok/kulso/546216) – Szolnok · **76**
+- [Junior technológus](https://haszno.com/hu/allasok/kulso/546216) – Szolnok · **78**
 
 ## Lospiti Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **73**
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **68**
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Eladó Szolnok új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/641816) – Szolnok · **88**
+- [Eladó Szolnok új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/641816) – Szolnok · **83**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
@@ -114,10 +118,10 @@ Haszno Score: **77**/100
 
 ## Stadler Szolnok Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [IT System adminisztrátor](https://haszno.com/hu/allasok/kulso/490929) – Szolnok · **81**
-- [Festő](https://haszno.com/hu/allasok/kulso/392338) – Szolnok · **78**
+- [IT System adminisztrátor](https://haszno.com/hu/allasok/kulso/490929) – Szolnok · **76**
+- [Festő](https://haszno.com/hu/allasok/kulso/392338) – Szolnok · **73**
 
 ## Szollak Kft. (1)
 
@@ -133,6 +137,12 @@ Haszno Score: **75**/100
 
 ## Trenkwalder (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/490933) – Szolnok · **70**
+- [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/490933) – Szolnok · **65**
+
+## World Express Freight Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Indoor sales](https://haszno.com/hu/allasok/kulso/741040) – Szolnok · **78** · 🆕

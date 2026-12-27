@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-313 open jobs · 195 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
+313 open jobs · 195 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [AI Developer – Legal Services](https://haszno.com/hu/allasok/kulso/739736) – Virtustant – Brazil · remote · **73** · 🆕
 - [Senior Full-Stack Software Engineer (React, Node.js, TypeScript)](https://haszno.com/hu/allasok/kulso/738486) – Exadel – Brazil · **77** · 🆕
@@ -12,8 +12,6 @@
 - [Senior Forward Deployed Engineer — Data Engineering &amp; AI](https://haszno.com/hu/allasok/kulso/737422) – Oowlish Technology – Brazil · remote · **82** · 🆕
 - [Senior Solutions Architect, LATAM Public Sector](https://haszno.com/hu/allasok/kulso/737444) – GitLab – Brazil · remote · **83** · 🆕
 - [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/707609) – TRM Labs – São Paulo, Brazil · **78** · 🆕
-- [Trip Support Advisor](https://haszno.com/hu/allasok/kulso/707425) – World Fuel Services – Brazil · **75** · 🆕
-- [Clone\: Desenvolvedor Clipper/PlSql Sênior](https://haszno.com/hu/allasok/kulso/707435) – Starta – Brazil · **75** · 🆕
 
 ## +A Educação (1)
 
@@ -139,9 +137,9 @@ Haszno Score: **68**/100
 
 ## Associação Nova Escola (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Pessoa Product Manager \| Produtos com IA para professoras \| Vaga Afirmativa para](https://haszno.com/hu/allasok/kulso/551567) – Brazil · **68**
+- [Pessoa Product Manager \| Produtos com IA para professoras \| Vaga Afirmativa para](https://haszno.com/hu/allasok/kulso/551567) – Brazil · **66**
 - [Pessoa Product Designer \| Experiências com IA \| Vaga Afirmativa para Pessoas Neg](https://haszno.com/hu/allasok/kulso/538068) – Brazil · **66**
 
 ## Atento (1)
@@ -316,7 +314,7 @@ Haszno Score: **71**/100
 
 - [\[Tecnologia\] Designer de Produto Senior](https://haszno.com/hu/allasok/kulso/631234) – Brazil · **72**
 - [\[Fiscal\] Analista Fiscal Pleno](https://haszno.com/hu/allasok/kulso/631198) – Brazil · **72**
-- [\[Infra e Suporte\] Analista de Suporte Sênior](https://haszno.com/hu/allasok/kulso/551624) – Brazil · **72**
+- [\[Infra e Suporte\] Analista de Suporte Sênior](https://haszno.com/hu/allasok/kulso/551624) – Brazil · **70**
 - [\[Expert\] Consultor Fiscal Pleno - Foco no Atendimento](https://haszno.com/hu/allasok/kulso/533873) – Brazil · **70**
 - [\[Expert\] Consultor Fiscal Pleno de Relacionamento / Atendimento](https://haszno.com/hu/allasok/kulso/504912) – Brazil · **70**
 
@@ -640,9 +638,9 @@ Haszno Score: **65**/100
 
 ## Iconit Nextgen Solutions (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Finance Operations L3 - Analista FP&amp;A - Sênior (Remoto)](https://haszno.com/hu/allasok/kulso/551611) – Brazil · **65**
+- [Finance Operations L3 - Analista FP&amp;A - Sênior (Remoto)](https://haszno.com/hu/allasok/kulso/551611) – Brazil · **63**
 
 ## iFood (2)
 
@@ -728,9 +726,9 @@ Haszno Score: **71**/100
 
 ## Libbs Farmacêutica (Oficial) (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Especialista em Viabilidade e Alocação de Capital](https://haszno.com/hu/allasok/kulso/551642) – Brazil · **65**
+- [Especialista em Viabilidade e Alocação de Capital](https://haszno.com/hu/allasok/kulso/551642) – Brazil · **63**
 
 ## LIV - Laboratório Inteligência de Vida (2)
 
@@ -1062,7 +1060,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **72**/100
 
-- [Clone\: Desenvolvedor Clipper/PlSql Sênior](https://haszno.com/hu/allasok/kulso/707435) – Brazil · **75** · 🆕
+- [Clone\: Desenvolvedor Clipper/PlSql Sênior](https://haszno.com/hu/allasok/kulso/707435) – Brazil · **75**
 - [Desenvolvedor Mobile Android Pleno](https://haszno.com/hu/allasok/kulso/513339) – Brazil · **68**
 
 ## Stefanini (4)
@@ -1289,7 +1287,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Trip Support Advisor](https://haszno.com/hu/allasok/kulso/707425) – Brazil · **75** · 🆕
+- [Trip Support Advisor](https://haszno.com/hu/allasok/kulso/707425) – Brazil · **75**
 
 ## Youtooz (1)
 

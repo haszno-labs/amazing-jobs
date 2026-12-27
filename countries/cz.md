@@ -4249,9 +4249,9 @@ Haszno Score: **58**/100
 
 ## Choice QR s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Vedoucí telesales týmu – gastro tech, Praha](https://haszno.com/hu/allasok/kulso/545722) – Praha · **77**
+- [Vedoucí telesales týmu – gastro tech, Praha](https://haszno.com/hu/allasok/kulso/545722) – Praha · **75**
 
 ## CHOVSERVIS a.s. (1)
 

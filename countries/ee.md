@@ -1567,9 +1567,9 @@ Haszno Score: **59**/100
 
 ## Productive Playhouse (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Estonian Language Project Contributor](https://haszno.com/hu/allasok/kulso/551623) – Estonia · **72**
+- [Estonian Language Project Contributor](https://haszno.com/hu/allasok/kulso/551623) – Estonia · **70**
 
 ## Projektibüroo OÜ (3)
 

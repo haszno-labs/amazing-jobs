@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cn.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T13:55:32.561Z</updated>
+  <updated>2026-12-27T18:11:32.141Z</updated>
   <entry>
     <title>Application Scientist – Danaher</title>
     <id>https://haszno.com/hu/allasok/kulso/738379</id>
@@ -71,30 +71,6 @@
     <summary>remote · Haszno Score 76/100</summary>
   </entry>
   <entry>
-    <title>HRBP – CAXA</title>
-    <id>https://haszno.com/hu/allasok/kulso/703502</id>
-    <link href="https://haszno.com/hu/allasok/kulso/703502"/>
-    <published>2026-12-26T17:44:56.274Z</published>
-    <updated>2026-12-26T17:44:56.274Z</updated>
-    <summary>Beijing, China · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>区域总监 – CAXA</title>
-    <id>https://haszno.com/hu/allasok/kulso/703501</id>
-    <link href="https://haszno.com/hu/allasok/kulso/703501"/>
-    <published>2026-12-26T17:44:56.271Z</published>
-    <updated>2026-12-26T17:44:56.271Z</updated>
-    <summary>Ningbo, Zhejiang, China · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>宁波区域 – CAXA</title>
-    <id>https://haszno.com/hu/allasok/kulso/703499</id>
-    <link href="https://haszno.com/hu/allasok/kulso/703499"/>
-    <published>2026-12-26T17:44:56.255Z</published>
-    <updated>2026-12-26T17:44:56.255Z</updated>
-    <summary>Ningbo, Zhejiang, China · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
     <title>AI Agent开发工程师 – 北京汽车研究总院有限公司</title>
     <id>https://haszno.com/hu/allasok/kulso/697455</id>
     <link href="https://haszno.com/hu/allasok/kulso/697455"/>
@@ -133,6 +109,30 @@
     <published>2026-12-26T00:00:00.000Z</published>
     <updated>2026-12-26T00:00:00.000Z</updated>
     <summary>Shanghai, China · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>HRBP – CAXA</title>
+    <id>https://haszno.com/hu/allasok/kulso/703502</id>
+    <link href="https://haszno.com/hu/allasok/kulso/703502"/>
+    <published>2026-12-26T00:00:00.000Z</published>
+    <updated>2026-12-27T18:11:32.141Z</updated>
+    <summary>Beijing, China · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>区域总监 – CAXA</title>
+    <id>https://haszno.com/hu/allasok/kulso/703501</id>
+    <link href="https://haszno.com/hu/allasok/kulso/703501"/>
+    <published>2026-12-26T00:00:00.000Z</published>
+    <updated>2026-12-27T18:11:32.141Z</updated>
+    <summary>Ningbo, Zhejiang, China · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>宁波区域 – CAXA</title>
+    <id>https://haszno.com/hu/allasok/kulso/703499</id>
+    <link href="https://haszno.com/hu/allasok/kulso/703499"/>
+    <published>2026-12-26T00:00:00.000Z</published>
+    <updated>2026-12-27T18:11:32.141Z</updated>
+    <summary>Ningbo, Zhejiang, China · Haszno Score 70/100</summary>
   </entry>
   <entry>
     <title>Talent Acquisition Executive – BJAK</title>
@@ -255,6 +255,14 @@
     <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
+    <title>Program Manager Shanghai Office – Coherent Corp.</title>
+    <id>https://haszno.com/hu/allasok/kulso/740943</id>
+    <link href="https://haszno.com/hu/allasok/kulso/740943"/>
+    <published>2026-12-25T00:00:00.000Z</published>
+    <updated>2026-12-25T00:00:00.000Z</updated>
+    <summary>Shanghai, China · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
     <title>Machine Learning AI 工程师 – 成都创信信息技术有限公司</title>
     <id>https://haszno.com/hu/allasok/kulso/694241</id>
     <link href="https://haszno.com/hu/allasok/kulso/694241"/>
@@ -323,8 +331,8 @@
     <id>https://haszno.com/hu/allasok/kulso/641754</id>
     <link href="https://haszno.com/hu/allasok/kulso/641754"/>
     <published>2026-12-23T17:44:42.661Z</published>
-    <updated>2026-12-23T17:44:42.661Z</updated>
-    <summary>Dalian, Liaoning, China · Haszno Score 65/100</summary>
+    <updated>2026-12-27T18:11:32.141Z</updated>
+    <summary>Dalian, Liaoning, China · Haszno Score 60/100</summary>
   </entry>
   <entry>
     <title>Head of Partnerships – Chinese Market (Forex/CFD) – Remote – RMG Talent</title>
@@ -397,13 +405,5 @@
     <published>2026-12-23T09:24:47.000Z</published>
     <updated>2026-12-27T13:55:32.561Z</updated>
     <summary>China · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Sales Representative – Fortive</title>
-    <id>https://haszno.com/hu/allasok/kulso/638140</id>
-    <link href="https://haszno.com/hu/allasok/kulso/638140"/>
-    <published>2026-12-23T08:50:53.000Z</published>
-    <updated>2026-12-27T13:55:32.561Z</updated>
-    <summary>China · Haszno Score 75/100</summary>
   </entry>
 </feed>

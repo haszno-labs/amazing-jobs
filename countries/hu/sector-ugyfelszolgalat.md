@@ -1,12 +1,14 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-169 open jobs · 114 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+171 open jobs · 116 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Vevői kapcsolattartó/technológus](https://haszno.com/hu/allasok/kulso/741107) – Innomechanika Kft. – Gyöngyös · **78** · 🆕
 - [Polish-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/740335) – Unisys – Budapest · **85** · 🆕
+- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/741038) – New Work Offices Zartkoruen Mukodo Reszvenytarsasag – Budaörs · **78** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/734137) – Concentrix – Pécs · **84** · 🆕
 - [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/716902) – Everbridge – Hungary · remote · **83** · 🆕
 
@@ -18,9 +20,9 @@ Haszno Score: **73**/100
 
 ## Adval Tech Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/392421) – Szekszárd · **75**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/392421) – Szekszárd · **70**
 
 ## AetherCore (5)
 
@@ -64,9 +66,9 @@ Haszno Score: **73**/100
 
 ## Beck And Partners Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Ügyfélszolgálati és Üzletfejlesztési Vezető](https://haszno.com/hu/allasok/kulso/490985) – Hungary · **70**
+- [Ügyfélszolgálati és Üzletfejlesztési Vezető](https://haszno.com/hu/allasok/kulso/490985) – Hungary · **65**
 
 ## Bio-Rad Laboratories (1)
 
@@ -154,9 +156,9 @@ Haszno Score: **71**/100
 
 ## Doktor Domus Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Telefonos munkaszervező](https://haszno.com/hu/allasok/kulso/261350) – Hungary · **65**
+- [Telefonos munkaszervező](https://haszno.com/hu/allasok/kulso/261350) – Hungary · **70**
 
 ## Doktor Medicina Zrt. (1)
 
@@ -218,9 +220,9 @@ Haszno Score: **81**/100
 
 ## Filtrona Filters Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **73**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **76**
 
 ## Flextronics International Kft. (1)
 
@@ -313,6 +315,12 @@ Haszno Score: **39**/100
 
 - [Client Success Representative (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628153) – Hungary · **39**
 - [Client Success, Content Solutions (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628152) – Hungary · **39**
+
+## Innomechanika Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Vevői kapcsolattartó/technológus](https://haszno.com/hu/allasok/kulso/741107) – Gyöngyös · **78** · 🆕
 
 ## Instructure (1)
 
@@ -466,6 +474,12 @@ Haszno Score: **70**/100
 
 - [Energetikai tanácsadó és ügyfélkapcsolati munkatársak](https://haszno.com/hu/allasok/kulso/650873) – Hungary · **70**
 
+## New Work Offices Zartkoruen Mukodo Reszvenytarsasag (1)
+
+Haszno Score: **78**/100
+
+- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/741038) – Budaörs · **78** · 🆕
+
 ## Nisz Nemzeti Infokommunikacios Szolgáltató Zartkoruen Mukodo Reszvenyta (1)
 
 Haszno Score: **70**/100
@@ -546,9 +560,9 @@ Haszno Score: **70**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [TELEFONOS ÜGYFÉLSZOLGÁLATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641879) – Nyíregyháza · **88**
+- [TELEFONOS ÜGYFÉLSZOLGÁLATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641879) – Nyíregyháza · **83**
 
 ## Red Bull (1)
 

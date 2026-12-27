@@ -1,10 +1,10 @@
 # France – Franciaország
 
-707 open jobs · 91 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+708 open jobs · 91 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – Ping Identity – France · remote · **82** · 🆕
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – SEIDOR – France · **77** · 🆕
@@ -18,9 +18,6 @@
 - [Manager des Ventes (F/H) - Coulommiers - CDI 35H](https://haszno.com/hu/allasok/kulso/710142) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
 - [Stage – Assistant.e Chef.fe de Produit Beauté (F/H) –…](https://haszno.com/hu/allasok/kulso/710143) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
 - [Stage – Assistant.e Chef.fe de Produit Parfum (F/H) –…](https://haszno.com/hu/allasok/kulso/710144) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
-- [Senior AI Architect – Journey Management &amp; AI](https://haszno.com/hu/allasok/kulso/707433) – Genesys – France · **75** · 🆕
-- [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – SEIDOR – France · **77** · 🆕
-- [Mandataire en assurance H/F](https://haszno.com/hu/allasok/kulso/707517) – Skiill – France · **73** · 🆕
 
 ## Accenture France (1)
 
@@ -124,12 +121,13 @@ Haszno Score: **65**/100
 
 - [Director, Global Advisory EMEA](https://haszno.com/hu/allasok/kulso/598497) – France · **65**
 
-## BIOCODEX (2)
+## BIOCODEX (3)
 
-Haszno Score: **63**/100
+Haszno Score: **69**/100
 
-- [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **67**
-- [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **59**
+- [Responsable S&amp;OP - Tous genres](https://haszno.com/hu/allasok/kulso/740941) – Gentilly, Île-de-France, France · **76**
+- [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **69**
+- [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **61**
 
 ## BJAK (1)
 
@@ -270,7 +268,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Senior AI Architect – Journey Management &amp; AI](https://haszno.com/hu/allasok/kulso/707433) – France · **75** · 🆕
+- [Senior AI Architect – Journey Management &amp; AI](https://haszno.com/hu/allasok/kulso/707433) – France · **75**
 
 ## GitLab (2)
 
@@ -1055,7 +1053,7 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – France · **77** · 🆕
-- [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – France · **77** · 🆕
+- [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – France · **77**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – France · **77**
 - [Developer](https://haszno.com/hu/allasok/kulso/521346) – France · **70**
 - [DevOps Expert](https://haszno.com/hu/allasok/kulso/521334) – France · **70**
@@ -1080,7 +1078,7 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Consultant en recrutement H/F](https://haszno.com/hu/allasok/kulso/707528) – France · **73**
-- [Mandataire en assurance H/F](https://haszno.com/hu/allasok/kulso/707517) – France · **73** · 🆕
+- [Mandataire en assurance H/F](https://haszno.com/hu/allasok/kulso/707517) – France · **73**
 
 ## Skillbourg (11)
 

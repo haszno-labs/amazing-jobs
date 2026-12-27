@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-152 open jobs · 101 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+152 open jobs · 101 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Pactiv Evergreen – Mexico · **70** · 🆕
 - [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – MaxiSend – Mexico · **73** · 🆕
@@ -13,8 +13,6 @@
 - [Account Manager (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/737376) – Housecall Pro – Mexico · remote · **76** · 🆕
 - [VIP Customer Support Specialist - Spanish and English](https://haszno.com/hu/allasok/kulso/738445) – IT SCOUT – Mexico · **73** · 🆕
 - [Business Analyst (Mexico Based) - Global Services Company](https://haszno.com/hu/allasok/kulso/737410) – Truelogic – Mexico · remote · **80** · 🆕
-- [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – MaxiSend – Mexico · **73** · 🆕
-- [Ejecutivo de Ventas](https://haszno.com/hu/allasok/kulso/707437) – Grupak – Mexico · **70** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -220,7 +218,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Ejecutivo de Ventas](https://haszno.com/hu/allasok/kulso/707437) – Mexico · **70** · 🆕
+- [Ejecutivo de Ventas](https://haszno.com/hu/allasok/kulso/707437) – Mexico · **70**
 
 ## Grupo Caliente (1)
 
@@ -345,7 +343,7 @@ Haszno Score: **73**/100
 
 - [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – Mexico · **73** · 🆕
 - [Analista Sr. De BI - Home Office](https://haszno.com/hu/allasok/kulso/707579) – Mexico · **73**
-- [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – Mexico · **73** · 🆕
+- [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – Mexico · **73**
 
 ## micro1 (1)
 
@@ -365,9 +363,9 @@ Haszno Score: **73**/100
 
 ## Motive (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/551607) – Mexico · **72**
+- [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/551607) – Mexico · **70**
 - [Associate Manager, Support Delivery](https://haszno.com/hu/allasok/kulso/504383) – Mexico · remote · **73**
 - [Sales Engineer Manager](https://haszno.com/hu/allasok/kulso/504381) – Mexico · remote · **71**
 
@@ -530,10 +528,10 @@ Haszno Score: **73**/100
 
 ## SupportYourApp (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **72**
-- [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **72**
+- [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **70**
 
 ## Sweetcarolinatravels (1)
 

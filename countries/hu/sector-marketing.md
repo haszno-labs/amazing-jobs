@@ -1,14 +1,12 @@
 # Marketing · Hungary – Magyarország
 
-173 open jobs · 114 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+174 open jobs · 114 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – MOL Group – Budapest · **80** · 🆕
-- [Associate, Product Marketing Production](https://haszno.com/hu/allasok/kulso/703487) – Janus Henderson Investors – Budapest · **80** · 🆕
-- [Associate, Email Marketing Specialist](https://haszno.com/hu/allasok/kulso/703486) – Janus Henderson Investors – Budapest · **80** · 🆕
+- [Kommunikációs fókuszú projektmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/741039) – Nemzeti Media és Hirkozlesi Hatosag – Budapest · **83** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -48,9 +46,9 @@ Haszno Score: **80**/100
 
 ## Bardi Auto Zrt. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Marketing asszisztens(Budapest)](https://haszno.com/hu/allasok/kulso/459104) – Budapest · **78**
+- [Marketing asszisztens(Budapest)](https://haszno.com/hu/allasok/kulso/459104) – Budapest · **83**
 - [Marketing manager(Budapest)](https://haszno.com/hu/allasok/kulso/349617) – Budapest · **75**
 
 ## Bardon Bardon Kft. (1)
@@ -340,15 +338,15 @@ Haszno Score: **83**/100
 
 Haszno Score: **80**/100
 
-- [Associate, Product Marketing Production](https://haszno.com/hu/allasok/kulso/703487) – Budapest · **80** · 🆕
-- [Associate, Email Marketing Specialist](https://haszno.com/hu/allasok/kulso/703486) – Budapest · **80** · 🆕
+- [Associate, Product Marketing Production](https://haszno.com/hu/allasok/kulso/703487) – Budapest · **80**
+- [Associate, Email Marketing Specialist](https://haszno.com/hu/allasok/kulso/703486) – Budapest · **80**
 
 ## K H Bank Zrt. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [prémium banki tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/507727) – Kisvarda · **78**
-- [prémium banki tanácsadó - Tiszakécske](https://haszno.com/hu/allasok/kulso/254335) – Tiszakecske · **75**
+- [prémium banki tanácsadó - Tiszakécske](https://haszno.com/hu/allasok/kulso/254335) – Tiszakecske · **80**
 
 ## Keskeny és Tarsai Kft. (1)
 
@@ -489,7 +487,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **80**/100
 
-- [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – Budapest · **80** · 🆕
+- [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – Budapest · **80**
 
 ## Mol Nyrt. (1)
 
@@ -515,9 +513,9 @@ Haszno Score: **78**/100
 
 ## Nagy Faloda Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Értékesítési marketing és üzletfejlesztési vezető](https://haszno.com/hu/allasok/kulso/324326) – Budapest · **70**
+- [Értékesítési marketing és üzletfejlesztési vezető](https://haszno.com/hu/allasok/kulso/324326) – Budapest · **75**
 
 ## Naos Hungary Kft. (1)
 
@@ -531,10 +529,11 @@ Haszno Score: **73**/100
 
 - [Senior kommunikációs referens](https://haszno.com/hu/allasok/kulso/619726) – Budapest · **73**
 
-## Nemzeti Media és Hirkozlesi Hatosag (1)
+## Nemzeti Media és Hirkozlesi Hatosag (2)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Kommunikációs fókuszú projektmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/741039) – Budapest · **83** · 🆕
 - [Szövegíró munkatárs](https://haszno.com/hu/allasok/kulso/459055) – Budapest · **81**
 
 ## Opella (3)
@@ -601,10 +600,10 @@ Haszno Score: **78**/100
 
 ## Raiffeisen Bank Zrt. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **87**/100
 
 - [SEO ÉS GEO FÓKUSZÚ DIGITÁLIS MARKETING MENEDZSER](https://haszno.com/hu/allasok/kulso/650823) – Budapest · **88**
-- [SENIOR PRÉMIUM TANÁCSADÓ - BOCSKAI ÚT](https://haszno.com/hu/allasok/kulso/459164) – Budapest · **81**
+- [SENIOR PRÉMIUM TANÁCSADÓ - BOCSKAI ÚT](https://haszno.com/hu/allasok/kulso/459164) – Budapest · **86**
 
 ## Richter Gedeon Nyrt. (1)
 
@@ -633,9 +632,9 @@ Haszno Score: **80**/100
 
 ## Royal Borhaz Europa Kft. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Prémium értékesítő,vállalati reprezentációs tanácsadó](https://haszno.com/hu/allasok/kulso/212911) – Hungary · **62**
+- [Prémium értékesítő,vállalati reprezentációs tanácsadó](https://haszno.com/hu/allasok/kulso/212911) – Hungary · **57**
 
 ## Royal Traktor Zrt. (1)
 
@@ -657,10 +656,10 @@ Haszno Score: **75**/100
 
 ## Sandoz Hungária (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
 - [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/633717) – Budapest · **73**
-- [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Budapest · **78**
+- [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Budapest · **73**
 
 ## Superz Perfume Kft. (1)
 
@@ -676,9 +675,9 @@ Haszno Score: **76**/100
 
 ## Tamasi Hus Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Brand &amp; Trade Marketing Specialist](https://haszno.com/hu/allasok/kulso/129192) – Tamasi · **69**
+- [Brand &amp; Trade Marketing Specialist](https://haszno.com/hu/allasok/kulso/129192) – Tamasi · **64**
 
 ## Tchibo Budapest Kft. (1)
 

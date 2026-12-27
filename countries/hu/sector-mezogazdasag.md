@@ -18,9 +18,9 @@ Haszno Score: **68**/100
 
 ## Axial Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **73**
+- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **68**
 
 ## Drpg Kereskedemi és Szolgáltató Kft. (1)
 
@@ -60,9 +60,9 @@ Haszno Score: **73**/100
 
 ## Hajduboszormenyi Mezogazdasagi Zartkoruen Mukodo Reszvenytarsasag (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Állategészségőr - inszeminátor](https://haszno.com/hu/allasok/kulso/426220) – Hajdúböszörmény · **76**
+- [Állategészségőr - inszeminátor](https://haszno.com/hu/allasok/kulso/426220) – Hajdúböszörmény · **71**
 
 ## Istroseed Zrt. (1)
 
@@ -84,17 +84,17 @@ Haszno Score: **73**/100
 
 ## Lidea Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Területi képviselő (agrár végzettséggel)](https://haszno.com/hu/allasok/kulso/434366) – Hungary · **70**
+- [Területi képviselő (agrár végzettséggel)](https://haszno.com/hu/allasok/kulso/434366) – Hungary · **65**
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (3)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Laboratóriumi boncolói asszisztens (állategészségügy)](https://haszno.com/hu/allasok/kulso/261381) – Budapest · **75**
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **75**
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261237) – Budapest · **75**
+- [Laboratóriumi boncolói asszisztens (állategészségügy)](https://haszno.com/hu/allasok/kulso/261381) – Budapest · **80**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **80**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261237) – Budapest · **80**
 
 ## Nova Human Resources Kft. (1)
 
@@ -122,9 +122,9 @@ Haszno Score: **85**/100
 
 ## Szoza Plusz Kft. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **67**/100
 
-- [Kertészmérnök](https://haszno.com/hu/allasok/kulso/358166) – Hungary · **62**
+- [Kertészmérnök](https://haszno.com/hu/allasok/kulso/358166) – Hungary · **67**
 
 ## Top-Estate Kft. (1)
 

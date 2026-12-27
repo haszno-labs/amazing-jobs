@@ -70,9 +70,9 @@ Haszno Score: **66**/100
 
 ## Budapest Fovaros Kormanyhivatala (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/450713) – Budapest · **78**
+- [Jogász](https://haszno.com/hu/allasok/kulso/450713) – Budapest · **83**
 
 ## Budapest Iii Ker Obuda Bekasmegyer Onkormanyzata Koltsegvetesi Szerveket Ki (1)
 
@@ -291,9 +291,9 @@ Haszno Score: **77**/100
 
 ## Unicredit Bank Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Junior Compliance munkatárs](https://haszno.com/hu/allasok/kulso/226395) – Budapest · **78**
+- [Junior Compliance munkatárs](https://haszno.com/hu/allasok/kulso/226395) – Budapest · **80**
 
 ## Vbu Zrt. (1)
 

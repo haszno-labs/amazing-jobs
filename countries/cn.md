@@ -1,10 +1,10 @@
 # China – Kína
 
-77 open jobs · 47 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+78 open jobs · 48 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – Danaher – China · **80** · 🆕
 - [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – Amgen – China · **77** · 🆕
@@ -14,9 +14,6 @@
 - [CEO - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737450) – BJAK – China · remote · **76** · 🆕
 - [CEO - AI Investing](https://haszno.com/hu/allasok/kulso/737451) – BJAK – China · remote · **76** · 🆕
 - [Engineering Lead](https://haszno.com/hu/allasok/kulso/737464) – BJAK – China · remote · **76** · 🆕
-- [HRBP](https://haszno.com/hu/allasok/kulso/703502) – CAXA – Beijing, China · **70** · 🆕
-- [区域总监](https://haszno.com/hu/allasok/kulso/703501) – CAXA – Ningbo, Zhejiang, China · **70** · 🆕
-- [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – CAXA – Ningbo, Zhejiang, China · **70** · 🆕
 
 ## ABB (1)
 
@@ -100,9 +97,9 @@ Haszno Score: **83**/100
 
 Haszno Score: **70**/100
 
-- [HRBP](https://haszno.com/hu/allasok/kulso/703502) – Beijing, China · **70** · 🆕
-- [区域总监](https://haszno.com/hu/allasok/kulso/703501) – Ningbo, Zhejiang, China · **70** · 🆕
-- [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – Ningbo, Zhejiang, China · **70** · 🆕
+- [HRBP](https://haszno.com/hu/allasok/kulso/703502) – Beijing, China · **70**
+- [区域总监](https://haszno.com/hu/allasok/kulso/703501) – Ningbo, Zhejiang, China · **70**
+- [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – Ningbo, Zhejiang, China · **70**
 
 ## CENTRIC SOFTWARE INC (1)
 
@@ -123,6 +120,12 @@ Haszno Score: **59**/100
 - [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **60**
 - [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **53**
 - [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **63**
+
+## Coherent Corp. (1)
+
+Haszno Score: **81**/100
+
+- [Program Manager Shanghai Office](https://haszno.com/hu/allasok/kulso/740943) – Shanghai, China · **81**
 
 ## ContactLink Solutions (1)
 
@@ -320,9 +323,9 @@ Haszno Score: **64**/100
 
 ## 纬创软件有限公司 (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – Dalian, Liaoning, China · **65**
+- [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – Dalian, Liaoning, China · **60**
 
 ## 阿尔特 (1)
 

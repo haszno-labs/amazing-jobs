@@ -1,10 +1,10 @@
 # India
 
-325 open jobs · 217 companies · Haszno Score 72/100 · 🆕 12 new in 24 h
+325 open jobs · 217 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/739735) – Hitachi Energy – Bengaluru, Karnataka, India · **74** · 🆕
 - [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – EXL – Noida, Uttar Pradesh, India · **76** · 🆕
@@ -16,8 +16,6 @@
 - [Machine Learning Engineer I](https://haszno.com/hu/allasok/kulso/738478) – Clear Demand – India · **73** · 🆕
 - [Senior Manager - Data Privacy &amp; Protection](https://haszno.com/hu/allasok/kulso/715333) – CoinDCX – Bengaluru, Karnataka, India · **73** · 🆕
 - [Airline Account Manager](https://haszno.com/hu/allasok/kulso/707397) – Freightos – India · **73** · 🆕
-- [Coupa Consultant](https://haszno.com/hu/allasok/kulso/707423) – Seisiunanalytics – India · **73** · 🆕
-- [Finance Executive (Work from Home) - JW Marriott Bengaluru Prestige Golfshire Re](https://haszno.com/hu/allasok/kulso/707428) – Marriott International – India · **78** · 🆕
 
 ## 30 Sundays (1)
 
@@ -286,9 +284,9 @@ Haszno Score: **68**/100
 
 ## Concept Reply US (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior .NET Full Stack Developer (React)](https://haszno.com/hu/allasok/kulso/641750) – Kochi, Kerala, India · **73**
+- [Senior .NET Full Stack Developer (React)](https://haszno.com/hu/allasok/kulso/641750) – Kochi, Kerala, India · **68**
 
 ## CONFIDENTIAL (1)
 
@@ -755,7 +753,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Finance Executive (Work from Home) - JW Marriott Bengaluru Prestige Golfshire Re](https://haszno.com/hu/allasok/kulso/707428) – India · **78** · 🆕
+- [Finance Executive (Work from Home) - JW Marriott Bengaluru Prestige Golfshire Re](https://haszno.com/hu/allasok/kulso/707428) – India · **78**
 
 ## Mashreq (2)
 
@@ -1129,7 +1127,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **73**/100
 
-- [Coupa Consultant](https://haszno.com/hu/allasok/kulso/707423) – India · **73** · 🆕
+- [Coupa Consultant](https://haszno.com/hu/allasok/kulso/707423) – India · **73**
 
 ## Selector (1)
 

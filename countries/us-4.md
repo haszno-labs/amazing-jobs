@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-9,579 open jobs · 6,728 companies · Haszno Score 72/100 · 🆕 137 new in 24 h
+9,579 open jobs · 6,728 companies · Haszno Score 72/100 · 🆕 119 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
-
-## Stanford Medicine Children's Health (1)
-
-Haszno Score: **65**/100
-
-- [Senior Unified Communications Engineer](https://haszno.com/hu/allasok/kulso/500881) – United States · **65**
 
 ## Stanford University (1)
 
@@ -75,9 +69,9 @@ Haszno Score: **65**/100
 
 ## Starlims Corporation (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Software Engineer - MODA](https://haszno.com/hu/allasok/kulso/551610) – United States · **65**
+- [Senior Software Engineer - MODA](https://haszno.com/hu/allasok/kulso/551610) – United States · **63**
 
 ## START Center for Cancer Research (2)
 
@@ -764,10 +758,10 @@ Haszno Score: **81**/100
 
 ## Sutherland (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Account Manager - Work at Home - (EMAIL)](https://haszno.com/hu/allasok/kulso/684405) – United States · **73**
-- [Spanish/English Customer Service Representative](https://haszno.com/hu/allasok/kulso/551612) – United States · **68**
+- [Spanish/English Customer Service Representative](https://haszno.com/hu/allasok/kulso/551612) – United States · **66**
 
 ## Sutter Health (1)
 
@@ -1280,9 +1274,9 @@ Haszno Score: **71**/100
 
 ## TCS Education (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Temporary Market Intelligence Research Assistant](https://haszno.com/hu/allasok/kulso/551639) – United States · **65**
+- [Temporary Market Intelligence Research Assistant](https://haszno.com/hu/allasok/kulso/551639) – United States · **63**
 
 ## TDH Nurseries, LLC (1)
 
@@ -1531,7 +1525,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Strategic Account Manager / Sales Engineer (Defense &amp; Aerospace, MA or NH) (Remo](https://haszno.com/hu/allasok/kulso/707511) – United States · **73** · 🆕
+- [Strategic Account Manager / Sales Engineer (Defense &amp; Aerospace, MA or NH) (Remo](https://haszno.com/hu/allasok/kulso/707511) – United States · **73**
 
 ## Terex Corporation (1)
 
@@ -2139,7 +2133,7 @@ Haszno Score: **76**/100
 - [1 on 1 Math Competition Tutor (US Remote, Part-Time)](https://haszno.com/hu/allasok/kulso/621146) – United States · remote · **76**
 - [1-on-1 Middle School Math Tutor (Remote in US, Part-Time)](https://haszno.com/hu/allasok/kulso/621140) – United States · remote · **76**
 - [Middle School Math Teacher](https://haszno.com/hu/allasok/kulso/621130) – United States · remote · **82**
-- [1 on 1 High School Math Tutor (Remote in US, Part-Time)](https://haszno.com/hu/allasok/kulso/551592) – United States · **72**
+- [1 on 1 High School Math Tutor (Remote in US, Part-Time)](https://haszno.com/hu/allasok/kulso/551592) – United States · **70**
 
 ## Thistle Dairy LLC (1)
 
@@ -2280,9 +2274,9 @@ Haszno Score: **77**/100
 
 ## Tidal Financial Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Launch Operations Associate](https://haszno.com/hu/allasok/kulso/551596) – United States · **65**
+- [Launch Operations Associate](https://haszno.com/hu/allasok/kulso/551596) – United States · **63**
 
 ## Tideland Gardens, Inc. (1)
 
@@ -3241,7 +3235,7 @@ Haszno Score: **71**/100
 
 - [Sr. Total Rewards Specialist](https://haszno.com/hu/allasok/kulso/738466) – United States · **73** · 🆕
 - [Director, Operations](https://haszno.com/hu/allasok/kulso/738413) – United States · **73** · 🆕
-- [Recruiter](https://haszno.com/hu/allasok/kulso/551634) – United States · **68**
+- [Recruiter](https://haszno.com/hu/allasok/kulso/551634) – United States · **66**
 
 ## TrueComp (1)
 
@@ -4818,7 +4812,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **72**/100
 
-- [(USA) Staff, Data Scientist](https://haszno.com/hu/allasok/kulso/707432) – United States · **77** · 🆕
+- [(USA) Staff, Data Scientist](https://haszno.com/hu/allasok/kulso/707432) – United States · **77**
 - [(USA) Senior Partner, Advertising Sales, Walmart Connect](https://haszno.com/hu/allasok/kulso/684435) – United States · **77**
 - [(USA) Senior Manager, Program Management](https://haszno.com/hu/allasok/kulso/671092) – United States · **77**
 - [(USA) Distinguished, Design Researcher](https://haszno.com/hu/allasok/kulso/661980) – United States · **77**

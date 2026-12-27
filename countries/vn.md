@@ -19,9 +19,9 @@ Haszno Score: **80**/100
 
 ## BIOCODEX (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [ETC, Key Account Executive, All Genders](https://haszno.com/hu/allasok/kulso/715330) – Ho Chi Minh City, Vietnam · **80**
+- [ETC, Key Account Executive, All Genders](https://haszno.com/hu/allasok/kulso/715330) – Ho Chi Minh City, Vietnam · **82**
 
 ## BJAK (4)
 

@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,690 open jobs · 712 companies · Haszno Score 74/100 · 🆕 40 new in 24 h
+1,690 open jobs · 712 companies · Haszno Score 74/100 · 🆕 39 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
 
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/740346) – Deloitte – Lake Mary, FL · **78** · 🆕
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/740344) – Deloitte – Las Vegas, NV · **78** · 🆕
@@ -45,7 +45,6 @@
 - [ERP Functional Consultant / GTMS Consultant](https://haszno.com/hu/allasok/kulso/707408) – Vistex – Germany, Italy, Poland, Spain, United Kingdom · **73** · 🆕
 - [SAP Project Manager - DACH](https://haszno.com/hu/allasok/kulso/707409) – Vistex – Germany, Netherlands, Poland · **73** · 🆕
 - [Social Media Manager](https://haszno.com/hu/allasok/kulso/707413) – doola – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **70** · 🆕
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/703500) – Corpay – Greater Chennai Area · **76** · 🆕
 
 ## 2innovate (1)
 
@@ -636,9 +635,9 @@ Haszno Score: **70**/100
 
 ## BIOCODEX (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Associate Director, Medical Affairs (Rare Disease Division, West Coast)](https://haszno.com/hu/allasok/kulso/694249) – Rare Metals, AZ · remote · **78**
+- [Associate Director, Medical Affairs (Rare Disease Division, West Coast)](https://haszno.com/hu/allasok/kulso/694249) – Rare Metals, AZ · remote · **80**
 
 ## Birg (1)
 
@@ -1173,7 +1172,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **76**/100
 
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/703500) – Greater Chennai Area · **76** · 🆕
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/703500) – Greater Chennai Area · **76**
 
 ## Coveoen (1)
 
@@ -2050,9 +2049,9 @@ Haszno Score: **70**/100
 
 ## Hexcel Corporation (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [CMM Programmer/ Metrologist](https://haszno.com/hu/allasok/kulso/545079) · **60**
+- [CMM Programmer/ Metrologist](https://haszno.com/hu/allasok/kulso/545079) · **58**
 
 ## Higgsfield AI (1)
 
@@ -2219,9 +2218,9 @@ Haszno Score: **68**/100
 
 ## inDrive (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Head of Alternativa - inVision](https://haszno.com/hu/allasok/kulso/551620) – Kazakhstan · **68**
+- [Head of Alternativa - inVision](https://haszno.com/hu/allasok/kulso/551620) – Kazakhstan · **66**
 - [Recruiter - inVision](https://haszno.com/hu/allasok/kulso/538035) – Kazakhstan · **66**
 
 ## Infoya (1)
@@ -2605,9 +2604,9 @@ Haszno Score: **80**/100
 
 ## Laszlo &amp; Kollegen Personalberatung GmbH (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Produktmanager (m/w/d)](https://haszno.com/hu/allasok/kulso/568931) – Giessen · **75**
+- [Senior Produktmanager (m/w/d)](https://haszno.com/hu/allasok/kulso/568931) – Giessen · **73**
 
 ## Launchmetrics (3)
 
@@ -2915,9 +2914,9 @@ Haszno Score: **74**/100
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569289) – Costa Rica · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/569207) – Jamaica · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/551663) – Guatemala · **70**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551632) – Antigua and Barbuda · **72**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551605) – Dominican Republic · **72**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551571) – Guatemala · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551632) – Antigua and Barbuda · **70**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551605) – Dominican Republic · **70**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551571) – Guatemala · **70**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551501) – El Salvador · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551498) – Belize · **72**
 - [Medical Lab Report Holder - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/521315) – Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom · **50**
@@ -3590,7 +3589,7 @@ Haszno Score: **86**/100
 
 ## Productive Playhouse (15)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Ganda (Luganda) Language Project Contributor](https://haszno.com/hu/allasok/kulso/626947) – Uganda · **72**
 - [Tajik Language Project Contributor](https://haszno.com/hu/allasok/kulso/626853) – Tajikistan · **72**
@@ -3601,8 +3600,8 @@ Haszno Score: **72**/100
 - [Umbundu Language Project Contributor](https://haszno.com/hu/allasok/kulso/602780) – Angola · **72**
 - [Nepali Language Project Contributor](https://haszno.com/hu/allasok/kulso/569302) – Nepal · **72**
 - [Pashto Language Project Contributor](https://haszno.com/hu/allasok/kulso/569200) – Afghanistan · **72**
-- [Bilingual Project Contributor (Pashto / English)](https://haszno.com/hu/allasok/kulso/551644) – Afghanistan · **72**
-- [Lao Language Project Contributor](https://haszno.com/hu/allasok/kulso/551630) – Lao People's Democratic Republic · **72**
+- [Bilingual Project Contributor (Pashto / English)](https://haszno.com/hu/allasok/kulso/551644) – Afghanistan · **70**
+- [Lao Language Project Contributor](https://haszno.com/hu/allasok/kulso/551630) – Lao People's Democratic Republic · **70**
 - [Bilingual Project Contributor (Wolof / English)](https://haszno.com/hu/allasok/kulso/551535) – Senegal · **72**
 - [Mongolian Language Project Contributor](https://haszno.com/hu/allasok/kulso/538045) – Mongolia · **70**
 - [Bilingual Project Contributor (Somali / English)](https://haszno.com/hu/allasok/kulso/538040) – Somalia · **70**
@@ -4458,10 +4457,10 @@ Haszno Score: **70**/100
 
 ## Stranger Soccer (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Specialist, Operations](https://haszno.com/hu/allasok/kulso/569113) – Mexico, Philippines · **70**
-- [Operations Manager](https://haszno.com/hu/allasok/kulso/551618) – India, Kenya, Nigeria, Pakistan, Philippines · **70**
+- [Operations Manager](https://haszno.com/hu/allasok/kulso/551618) – India, Kenya, Nigeria, Pakistan, Philippines · **68**
 
 ## Stripe (1)
 

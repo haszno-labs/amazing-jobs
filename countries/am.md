@@ -1,6 +1,6 @@
 # Armenia – Örményország
 
-8 open jobs · 4 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+8 open jobs · 4 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@
 
 ## Codeex (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Java Engineer](https://haszno.com/hu/allasok/kulso/641752) – Yerevan, Armenia · **75**
+- [Java Engineer](https://haszno.com/hu/allasok/kulso/641752) – Yerevan, Armenia · **70**
 
 ## ContactLink Solutions (1)
 

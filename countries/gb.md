@@ -1585,9 +1585,9 @@ Haszno Score: **71**/100
 
 ## Cash Access UK (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Strategy &amp; Customer Analyst](https://haszno.com/hu/allasok/kulso/551636) – United Kingdom · **65**
+- [Senior Strategy &amp; Customer Analyst](https://haszno.com/hu/allasok/kulso/551636) – United Kingdom · **63**
 
 ## Cast UK Limited (1)
 
@@ -1948,9 +1948,9 @@ Haszno Score: **61**/100
 
 ## Colibri Digital (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/551581) – United Kingdom · **65**
+- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/551581) – United Kingdom · **63**
 
 ## Collective.work (1)
 
@@ -2753,9 +2753,9 @@ Haszno Score: **84**/100
 
 ## ELP Consult Ltd. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Technical Specialist in Molecular Biology or Protein Biochemistry(Mandarin speak](https://haszno.com/hu/allasok/kulso/684522) – United Kingdom · **81**
+- [Technical Specialist in Molecular Biology or Protein Biochemistry(Mandarin speak](https://haszno.com/hu/allasok/kulso/684522) – United Kingdom · **83**
 
 ## Empowering People (1)
 
@@ -3152,9 +3152,9 @@ Haszno Score: **77**/100
 
 ## Flutterwave (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Head, Enterprise Payments - Gaming &amp; Betting (Location flexible - Global)](https://haszno.com/hu/allasok/kulso/551631) – United Kingdom · **65**
+- [Head, Enterprise Payments - Gaming &amp; Betting (Location flexible - Global)](https://haszno.com/hu/allasok/kulso/551631) – United Kingdom · **63**
 
 ## Focus Search and Selection (2)
 

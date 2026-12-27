@@ -1,11 +1,12 @@
 # Pécs · Hungary – Magyarország
 
-41 open jobs · 31 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+43 open jobs · 33 companies · Haszno Score 80/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Unicredit Bank Zrt. – Pécs · **85** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/734137) – Concentrix – Pécs · **84** · 🆕
 - [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/737580) – Shell Pécs Zsolnay Vilmos utca 4. – Pécs · **78** · 🆕
 
@@ -14,6 +15,12 @@
 Haszno Score: **78**/100
 
 - [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Pécs · **78**
+
+## Bat Pecsi Dohanygyar Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Fenntarthatósági fejlesztési vezető](https://haszno.com/hu/allasok/kulso/740977) – Pécs · **78**
 
 ## Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság (1)
 
@@ -47,9 +54,9 @@ Haszno Score: **80**/100
 
 ## Elmu Halozati Eloszto Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **76**
+- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **81**
 
 ## EUTALENTS (1)
 
@@ -65,9 +72,9 @@ Haszno Score: **75**/100
 
 ## Harman Becker Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [MES Support Engineer](https://haszno.com/hu/allasok/kulso/358120) – Pécs · **73**
+- [MES Support Engineer](https://haszno.com/hu/allasok/kulso/358120) – Pécs · **78**
 
 ## Harman Professional Kft. (1)
 
@@ -147,9 +154,9 @@ Haszno Score: **91**/100
 
 ## Raben Trans European Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **81**/100
 
-- [Pécs - Telephelyvezető](https://haszno.com/hu/allasok/kulso/629854) – Pécs · **73**
+- [Pécs - Telephelyvezető](https://haszno.com/hu/allasok/kulso/629854) – Pécs · **81**
 
 ## Raiffeisen Bank Zrt. (1)
 
@@ -198,6 +205,12 @@ Haszno Score: **79**/100
 Haszno Score: **73**/100
 
 - [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **73**
+
+## Unicredit Bank Zrt. (1)
+
+Haszno Score: **85**/100
+
+- [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Pécs · **85** · 🆕
 
 ## Veolia (1)
 

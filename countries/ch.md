@@ -74,9 +74,9 @@ Haszno Score: **68**/100
 
 ## CXC (1)
 
-Haszno Score: **56**/100
+Haszno Score: **54**/100
 
-- [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – Switzerland · **56**
+- [Project Manager Customer Experience &amp; Operations](https://haszno.com/hu/allasok/kulso/545078) – Switzerland · **54**
 
 ## Daheim bleiben AG (2)
 
@@ -87,9 +87,9 @@ Haszno Score: **75**/100
 
 ## ELP Consult Ltd. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **81**
+- [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **83**
 
 ## Expleo Technology (1)
 

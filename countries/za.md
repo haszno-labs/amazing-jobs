@@ -1,14 +1,13 @@
 # South Africa – Dél-afrikai Köztársaság
 
-25 open jobs · 18 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+25 open jobs · 18 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738338) – Mindrift – South Africa · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738407) – Mindrift – South Africa · **77** · 🆕
-- [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – World Fuel Services – South Africa · **75** · 🆕
 
 ## 1Nebula (1)
 
@@ -24,9 +23,9 @@ Haszno Score: **80**/100
 
 ## Affinity International (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **65**
+- [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **63**
 
 ## Exclusively Remote (2)
 
@@ -123,4 +122,4 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – South Africa · **75** · 🆕
+- [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – South Africa · **75**

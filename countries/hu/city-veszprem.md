@@ -1,11 +1,13 @@
 # Veszprém · Hungary – Magyarország
 
-44 open jobs · 35 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+46 open jobs · 37 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/741137) – Euronics Vorosko Kft. – Veszprém · **85** · 🆕
+- [Junior SAP Projekt Támogató – Termelés &amp; Logisztika](https://haszno.com/hu/allasok/kulso/741000) – Magnum Icc Hungary Supply Kft. – Veszprém · **78** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Valeo – Veszprém · **80** · 🆕
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Valeo – Veszprém · **80** · 🆕
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Valeo – Veszprém · **80** · 🆕
@@ -52,6 +54,12 @@ Haszno Score: **81**/100
 
 - [Alállomási villanyszerelő](https://haszno.com/hu/allasok/kulso/546318) – Veszprém · **81**
 
+## Euronics Vorosko Kft. (1)
+
+Haszno Score: **85**/100
+
+- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/741137) – Veszprém · **85** · 🆕
+
 ## Filmlogistics B V Magyarországi Fióktelepe (1)
 
 Haszno Score: **78**/100
@@ -78,10 +86,10 @@ Haszno Score: **83**/100
 
 ## Jost Hungaria Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Méréstechnikus SQA](https://haszno.com/hu/allasok/kulso/546320) – Veszprém · **76**
-- [Raktáros targoncavezető](https://haszno.com/hu/allasok/kulso/491039) – Veszprém · **76**
+- [Raktáros targoncavezető](https://haszno.com/hu/allasok/kulso/491039) – Veszprém · **71**
 
 ## Kfc (1)
 
@@ -91,9 +99,9 @@ Haszno Score: **75**/100
 
 ## Komfort Bazis Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **78**
+- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **73**
 
 ## Krka Magyarország Kft. (1)
 
@@ -119,17 +127,23 @@ Haszno Score: **78**/100
 
 - [Csatlakozz a KFC csapatához - Veszprém Tesco DT - Diákmunka](https://haszno.com/hu/allasok/kulso/515986) – Veszprém · **78**
 
+## Magnum Icc Hungary Supply Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Junior SAP Projekt Támogató – Termelés &amp; Logisztika](https://haszno.com/hu/allasok/kulso/741000) – Veszprém · **78** · 🆕
+
 ## Medicare Zrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **88**
+- [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **83**
 
 ## Modivo Hungary Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Részmunkaidős eladó (Veszprém) (f/m)](https://haszno.com/hu/allasok/kulso/491038) – Veszprém · **76**
+- [Részmunkaidős eladó (Veszprém) (f/m)](https://haszno.com/hu/allasok/kulso/491038) – Veszprém · **71**
 
 ## OPSWAT (1)
 
@@ -198,12 +212,12 @@ Haszno Score: **79**/100
 
 ## Valeo Auto Electric Magyarország Kft. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Veszprém · **76**
 - [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Veszprém · **81**
 - [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/515948) – Veszprém · **76**
-- [Projektmérnök](https://haszno.com/hu/allasok/kulso/491042) – Veszprém · **76**
+- [Projektmérnök](https://haszno.com/hu/allasok/kulso/491042) – Veszprém · **71**
 
 ## Veszprem Megyei Buntetes Vegrehajtasi Intézet (1)
 
@@ -219,9 +233,9 @@ Haszno Score: **83**/100
 
 ## Veszpremi Foegyhazmegye (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [IT támogató munkatárs](https://haszno.com/hu/allasok/kulso/213057) – Veszprém · **62**
+- [IT támogató munkatárs](https://haszno.com/hu/allasok/kulso/213057) – Veszprém · **57**
 
 ## VÖRÖSKŐ Kft. (1)
 

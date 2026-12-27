@@ -1,8 +1,13 @@
 # Budaörs · Hungary – Magyarország
 
-49 open jobs · 30 companies · Haszno Score 79/100
+51 open jobs · 32 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/741038) – New Work Offices Zartkoruen Mukodo Reszvenytarsasag – Budaörs · **78** · 🆕
+- [Junior könyvelő](https://haszno.com/hu/allasok/kulso/741024) – Extor Holding Kft. – Budaörs · **78** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -39,6 +44,12 @@ Haszno Score: **83**/100
 Haszno Score: **73**/100
 
 - [Irodai asszisztens](https://haszno.com/hu/allasok/kulso/619601) – Budaörs · **73**
+
+## Extor Holding Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Junior könyvelő](https://haszno.com/hu/allasok/kulso/741024) – Budaörs · **78** · 🆕
 
 ## Flaga Hungaria Kft. (1)
 
@@ -113,9 +124,9 @@ Haszno Score: **86**/100
 
 ## Mercarius Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **83**
+- [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **78**
 
 ## Metro Kereskedelmi Kft. (1)
 
@@ -145,6 +156,12 @@ Haszno Score: **82**/100
 - [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **85**
 - [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/507702) – Budaörs · **78**
 
+## New Work Offices Zartkoruen Mukodo Reszvenytarsasag (1)
+
+Haszno Score: **78**/100
+
+- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/741038) – Budaörs · **78** · 🆕
+
 ## Pepco Hungary Kft. (1)
 
 Haszno Score: **88**/100
@@ -159,12 +176,12 @@ Haszno Score: **78**/100
 
 ## Tesco Global Zrt. (5)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Budaörs · remote · **85**
 - [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **83**
 - [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **83**
-- [Szakmai Gyakorlat - HR terület](https://haszno.com/hu/allasok/kulso/392383) – Budaörs · **75**
+- [Szakmai Gyakorlat - HR terület](https://haszno.com/hu/allasok/kulso/392383) – Budaörs · **70**
 - [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/392382) – Budaörs · **75**
 
 ## Tesco Magyarország (2)

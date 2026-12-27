@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pt.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T13:55:32.561Z</updated>
+  <updated>2026-12-27T18:11:32.141Z</updated>
+  <entry>
+    <title>General Counsel (remote) – Canonical</title>
+    <id>https://haszno.com/hu/allasok/kulso/740945</id>
+    <link href="https://haszno.com/hu/allasok/kulso/740945"/>
+    <published>2026-12-27T17:41:15.929Z</published>
+    <updated>2026-12-27T17:41:15.929Z</updated>
+    <summary>Lisbon, Portugal · remote · Haszno Score 79/100</summary>
+  </entry>
   <entry>
     <title>Generative AI Developer – Inetum</title>
     <id>https://haszno.com/hu/allasok/kulso/738523</id>
@@ -299,8 +307,8 @@
     <id>https://haszno.com/hu/allasok/kulso/641747</id>
     <link href="https://haszno.com/hu/allasok/kulso/641747"/>
     <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-21T00:00:00.000Z</updated>
-    <summary>Lisbon, Portugal · Haszno Score 77/100</summary>
+    <updated>2026-12-27T18:11:32.141Z</updated>
+    <summary>Lisbon, Portugal · Haszno Score 72/100</summary>
   </entry>
   <entry>
     <title>(Chief) Development Architect (f/m/d) for Agentic Tooling Team – SAP</title>
@@ -397,13 +405,5 @@
     <published>2026-12-18T16:33:14.000Z</published>
     <updated>2026-12-18T16:33:14.000Z</updated>
     <summary>Portugal · Haszno Score 65/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Kotlin Back-End Developer – Imaginary Cloud</title>
-    <id>https://haszno.com/hu/allasok/kulso/509199</id>
-    <link href="https://haszno.com/hu/allasok/kulso/509199"/>
-    <published>2026-12-18T15:23:22.000Z</published>
-    <updated>2026-12-26T20:11:34.985Z</updated>
-    <summary>Portugal · Haszno Score 68/100</summary>
   </entry>
 </feed>

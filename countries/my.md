@@ -73,9 +73,9 @@ Haszno Score: **76**/100
 
 ## Productive Playhouse (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Bilingual Project Contributor (Malay / English)](https://haszno.com/hu/allasok/kulso/551595) – Malaysia · **72**
+- [Bilingual Project Contributor (Malay / English)](https://haszno.com/hu/allasok/kulso/551595) – Malaysia · **70**
 - [Malay Language Project Contributor](https://haszno.com/hu/allasok/kulso/533838) – Malaysia · **70**
 
 ## Respond.io (1)

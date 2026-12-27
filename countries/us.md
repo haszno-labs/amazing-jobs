@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,579 open jobs · 6,728 companies · Haszno Score 72/100 · 🆕 137 new in 24 h
+9,579 open jobs · 6,728 companies · Haszno Score 72/100 · 🆕 119 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (137)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (119)
 
 - [Software Engineer - Applied AI](https://haszno.com/hu/allasok/kulso/738524) – Emerson – Austin, TX · **85** · 🆕
 - [F-35 Senior Systems Analyst \| Active Secret clearance](https://haszno.com/hu/allasok/kulso/738321) – General Dynamics Information Technology – United States · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Director, Monitoring, Evaluation, Accountability, and Learning - 2025948](https://haszno.com/hu/allasok/kulso/737380) – World Relief – United States · remote · **76** · 🆕
 - [AI-Native ERP Consultant](https://haszno.com/hu/allasok/kulso/737381) – Pine Services Group – United States · remote · **80** · 🆕
 - [Database Developer](https://haszno.com/hu/allasok/kulso/737382) – Oddball – United States · remote · **82** · 🆕
-- … 97 more, marked 🆕 in the company list (all parts)
+- … 79 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -721,7 +721,7 @@ Haszno Score: **74**/100
 - [SAP Platform Security Manager](https://haszno.com/hu/allasok/kulso/627004) – United States · **72**
 - [Talent &amp; Workforce Consultant - Health Industry](https://haszno.com/hu/allasok/kulso/622489) – United States · **72**
 - [SAP Retail Store Operations Technology Senior Manager](https://haszno.com/hu/allasok/kulso/573391) – United States · **72**
-- [Cyber Crisis &amp; Readiness Consultant](https://haszno.com/hu/allasok/kulso/551582) – United States · **72**
+- [Cyber Crisis &amp; Readiness Consultant](https://haszno.com/hu/allasok/kulso/551582) – United States · **70**
 - [Accenture Edge - Oracle Financials Lead](https://haszno.com/hu/allasok/kulso/551532) – United States · **72**
 - [Cybersecurity AI Forward Deployed Engineer Consultant](https://haszno.com/hu/allasok/kulso/521304) – United States · **70**
 - [Customer Experience &amp; Service Transformation Advisory Manager - Life Science](https://haszno.com/hu/allasok/kulso/504983) – United States · **70**
@@ -1105,7 +1105,7 @@ Haszno Score: **81**/100
 Haszno Score: **72**/100
 
 - [Product Marketing Lead](https://haszno.com/hu/allasok/kulso/662091) – United States · **77**
-- [Staff Technical Account Manager](https://haszno.com/hu/allasok/kulso/551625) – United States · **72**
+- [Staff Technical Account Manager](https://haszno.com/hu/allasok/kulso/551625) – United States · **70**
 - [Senior Director, Revenue Enablement](https://haszno.com/hu/allasok/kulso/538048) – United States · **70**
 - [Staff Software Engineer, Backend (Online Storage)](https://haszno.com/hu/allasok/kulso/529615) – United States · **70**
 
@@ -1404,9 +1404,9 @@ Haszno Score: **67**/100
 
 ## Algolia (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/551589) – United States · **70**
+- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/551589) – United States · **68**
 
 ## AlgoSec (1)
 
@@ -2095,9 +2095,9 @@ Haszno Score: **72**/100
 
 ## anecdotes (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Regional Sales Manager - US](https://haszno.com/hu/allasok/kulso/551594) – United States · **65**
+- [Regional Sales Manager - US](https://haszno.com/hu/allasok/kulso/551594) – United States · **63**
 
 ## Anewalt's Lawn and Landscape Inc. (1)
 
@@ -2205,8 +2205,8 @@ Haszno Score: **75**/100
 - [Member Enrollment Specialist - Remote](https://haszno.com/hu/allasok/kulso/707565) – United States · **75**
 - [Remote Client Experience Manager](https://haszno.com/hu/allasok/kulso/707555) – United States · **75**
 - [Remote Client Services Specialist](https://haszno.com/hu/allasok/kulso/707551) – United States · **75**
-- [Insurance Service Representative - Work From Home](https://haszno.com/hu/allasok/kulso/707424) – United States · **75** · 🆕
-- [Remote Client Enrollment Advisor](https://haszno.com/hu/allasok/kulso/707420) – United States · **75** · 🆕
+- [Insurance Service Representative - Work From Home](https://haszno.com/hu/allasok/kulso/707424) – United States · **75**
+- [Remote Client Enrollment Advisor](https://haszno.com/hu/allasok/kulso/707420) – United States · **75**
 - [Part-Time Policy Enrollment Specialist - Work From Home](https://haszno.com/hu/allasok/kulso/707412) – United States · **75** · 🆕
 - [Member Engagement Specialist - Work From Home](https://haszno.com/hu/allasok/kulso/697429) – United States · **75**
 - [Remote Client Intake Specialist](https://haszno.com/hu/allasok/kulso/697426) – United States · **75**
@@ -2514,9 +2514,9 @@ Haszno Score: **70**/100
 
 ## Arine (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Technical Support Analyst](https://haszno.com/hu/allasok/kulso/551588) – United States · **65**
+- [Technical Support Analyst](https://haszno.com/hu/allasok/kulso/551588) – United States · **63**
 
 ## AristaMD (1)
 
@@ -3302,7 +3302,7 @@ Haszno Score: **75**/100
 Haszno Score: **69**/100
 
 - [Director, Core Banking Transformation](https://haszno.com/hu/allasok/kulso/573510) – United States · **70**
-- [Tax Manager - Flow-Through](https://haszno.com/hu/allasok/kulso/551615) – United States · **70**
+- [Tax Manager - Flow-Through](https://haszno.com/hu/allasok/kulso/551615) – United States · **68**
 - [Lead Counsel, Litigation and Risk Management](https://haszno.com/hu/allasok/kulso/509214) – United States · **68**
 
 ## Baldomero Arreguin, Jr. (1)
@@ -5312,10 +5312,10 @@ Haszno Score: **74**/100
 
 ## Boomerang Health Care (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Director of Revenue Cycle Management, Healthcare](https://haszno.com/hu/allasok/kulso/680166) – United States · **73**
-- [Vice President of Revenue Cycle](https://haszno.com/hu/allasok/kulso/551591) – United States · **68**
+- [Vice President of Revenue Cycle](https://haszno.com/hu/allasok/kulso/551591) – United States · **66**
 
 ## Boost Media Group (1)
 

@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-12,025 open jobs · 2,632 companies · Haszno Score 73/100 · 🆕 189 new in 24 h
+12,025 open jobs · 2,632 companies · Haszno Score 73/100 · 🆕 184 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (189)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (184)
 
 - [Golvläggare](https://haszno.com/hu/allasok/kulso/739809) – Ölands Golv &amp; Kakel AB – Borgholm · **75** · 🆕
 - [Automationstekniker till Assemblin](https://haszno.com/hu/allasok/kulso/739808) – Talent(h)ify Group AB – Umeå · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Fjärrbilsförare](https://haszno.com/hu/allasok/kulso/738652) – Tjörnarps Buss &amp; Åkeri Aktiebolag – Eslöv · **69** · 🆕
 - [Truckförare med erfarenhet av skjutstativtruck!](https://haszno.com/hu/allasok/kulso/738651) – NearYou Sverige AB – Jönköping · **82** · 🆕
 - [Säljare till 3Butiken Marieberg](https://haszno.com/hu/allasok/kulso/738650) – HI3G Access AB – Örebro · **82** · 🆕
-- … 149 more, marked 🆕 in the company list (all parts)
+- … 144 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -3215,7 +3215,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **79**/100
 
-- [Säljare med områdesansvar – Jönköping \| Fast lön + provision](https://haszno.com/hu/allasok/kulso/705610) – Jönköping · **82** · 🆕
+- [Säljare med områdesansvar – Jönköping \| Fast lön + provision](https://haszno.com/hu/allasok/kulso/705610) – Jönköping · **82**
 - [Utförare tak- och fasadtvätt – Värmland \| Säsong 2027](https://haszno.com/hu/allasok/kulso/700921) – Karlstad · **78**
 - [Utförare tak- och fasadtvätt – Södra Stockholm \| Säsong 2027](https://haszno.com/hu/allasok/kulso/700920) – Huddinge · **78**
 - [Utförare tak- och fasadtvätt – Norra Stockholm \| Säsong 2027](https://haszno.com/hu/allasok/kulso/700919) – Sollentuna · **78**
@@ -3715,7 +3715,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Teamledare Lokalvård](https://haszno.com/hu/allasok/kulso/705612) – Kristianstad · **75** · 🆕
+- [Teamledare Lokalvård](https://haszno.com/hu/allasok/kulso/705612) – Kristianstad · **75**
 
 ## Capgemini Engineering Sverige AB (1)
 
@@ -4664,9 +4664,9 @@ Haszno Score: **75**/100
 
 ## Dermadent Sweclinic AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Tandläkare till DermaDent i Sundbyberg](https://haszno.com/hu/allasok/kulso/540895) – Sundbyberg · **70**
+- [Tandläkare till DermaDent i Sundbyberg](https://haszno.com/hu/allasok/kulso/540895) – Sundbyberg · **68**
 
 ## Despec Sweden AB (1)
 
@@ -5057,9 +5057,9 @@ Haszno Score: **70**/100
 
 ## Edins Byggkranar AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Ekonomiadministratör till Edins byggkranar](https://haszno.com/hu/allasok/kulso/540887) – Upplands-Bro · **72**
+- [Ekonomiadministratör till Edins byggkranar](https://haszno.com/hu/allasok/kulso/540887) – Upplands-Bro · **70**
 
 ## Edukatus Alliance AB (4)
 
@@ -5130,9 +5130,9 @@ Haszno Score: **72**/100
 
 ## Ekeby Tandläkarmottagning Kommanditbolag (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Senior AI-utvecklare Var med och forma framtidens tandvård på Ekebytand](https://haszno.com/hu/allasok/kulso/540894) – Uppsala · **64**
+- [Senior AI-utvecklare Var med och forma framtidens tandvård på Ekebytand](https://haszno.com/hu/allasok/kulso/540894) – Uppsala · **62**
 
 ## Ekerö kommun (1)
 
@@ -5241,16 +5241,16 @@ Haszno Score: **73**/100
 
 ## EMAJSI AB (8)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/552238) – Falkenberg · **77**
-- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540893) – Halmstad · **77**
-- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540892) – Falkenberg · **77**
-- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540891) – Varberg · **77**
-- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540890) – Kungsbacka · **77**
-- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540889) – Kungsbacka · **77**
-- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540886) – Varberg · **77**
-- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540884) – Halmstad · **77**
+- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540893) – Halmstad · **75**
+- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540892) – Falkenberg · **75**
+- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540891) – Varberg · **75**
+- [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540890) – Kungsbacka · **75**
+- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540889) – Kungsbacka · **75**
+- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540886) – Varberg · **75**
+- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540884) – Halmstad · **75**
 
 ## Emba Machinery Aktiebolag (4)
 
@@ -5452,7 +5452,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **79**/100
 
-- [Djurvårdare Nivå 3 eller Leg Djursjukskötare med intresse av exotiska adjur](https://haszno.com/hu/allasok/kulso/705613) – Linköping · **80** · 🆕
+- [Djurvårdare Nivå 3 eller Leg Djursjukskötare med intresse av exotiska adjur](https://haszno.com/hu/allasok/kulso/705613) – Linköping · **80**
 - [Legitimerad Djursjukskötare eller Djurvårdare nivå 3](https://haszno.com/hu/allasok/kulso/650899) – Linköping · **78**
 
 ## ERHOL AB (1)
@@ -6886,7 +6886,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Flytt &amp; Städ medarbetare till Teamet](https://haszno.com/hu/allasok/kulso/705603) – Norrköping · **77** · 🆕
+- [Flytt &amp; Städ medarbetare till Teamet](https://haszno.com/hu/allasok/kulso/705603) – Norrköping · **77**
 
 ## Frank Projektpartner AB (2)
 

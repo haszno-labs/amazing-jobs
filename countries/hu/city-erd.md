@@ -1,8 +1,12 @@
 # Érd · Hungary – Magyarország
 
-17 open jobs · 12 companies · Haszno Score 75/100
+18 open jobs · 13 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Targoncavezető-raktáros](https://haszno.com/hu/allasok/kulso/741085) – Prohuman Zrt. – Érd · **88** · 🆕
 
 ## Avl (1)
 
@@ -74,6 +78,12 @@ Haszno Score: **85**/100
 Haszno Score: **69**/100
 
 - [Operatív vezető](https://haszno.com/hu/allasok/kulso/150138) – Érd · **69**
+
+## Prohuman Zrt. (1)
+
+Haszno Score: **88**/100
+
+- [Targoncavezető-raktáros](https://haszno.com/hu/allasok/kulso/741085) – Érd · **88** · 🆕
 
 ## SZOCIÁLIS GONDOZÓ KÖZPONT (1)
 

@@ -1,8 +1,13 @@
 # Miskolc · Hungary – Magyarország
 
-66 open jobs · 28 companies · Haszno Score 82/100
+68 open jobs · 28 companies · Haszno Score 81/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Sanofi – Miskolc · **80** · 🆕
+- [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Sanofi – Miskolc · **80** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -174,10 +179,12 @@ Haszno Score: **78**/100
 - [Mentorált brigádvezető](https://haszno.com/hu/allasok/kulso/532546) – Miskolc · **81**
 - [Szervizpont technikus](https://haszno.com/hu/allasok/kulso/164098) – Miskolc · **74**
 
-## Sanofi (1)
+## Sanofi (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
+- [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Miskolc · **80** · 🆕
+- [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Miskolc · **80** · 🆕
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/687692) – Miskolc · **77**
 
 ## Ten Pao Electronics Hungary Kft. (1)

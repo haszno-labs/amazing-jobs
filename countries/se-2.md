@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,025 open jobs · 2,632 companies · Haszno Score 73/100 · 🆕 189 new in 24 h
+12,025 open jobs · 2,632 companies · Haszno Score 73/100 · 🆕 184 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1527,9 +1527,9 @@ Haszno Score: **67**/100
 
 ## Helsingborgs Sportgymnasium AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Lärare i idrott och träningsrelaterade ämnen](https://haszno.com/hu/allasok/kulso/540885) – Helsingborg · **72**
+- [Lärare i idrott och träningsrelaterade ämnen](https://haszno.com/hu/allasok/kulso/540885) – Helsingborg · **70**
 
 ## Hemfixarna Nordic AB (27)
 
@@ -4279,9 +4279,9 @@ Haszno Score: **72**/100
 
 ## Kry (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Endokrinolog till Krys digitala tjänst](https://haszno.com/hu/allasok/kulso/551635) – Sweden · **65**
+- [Endokrinolog till Krys digitala tjänst](https://haszno.com/hu/allasok/kulso/551635) – Sweden · **63**
 
 ## Kry Primärvård AB (7)
 

@@ -25,7 +25,7 @@ Haszno Score: **73**/100
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593046) – Bolivia · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582854) – Bolivia · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573494) – Bolivia · **72**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551572) – Bolivia · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551572) – Bolivia · **70**
 
 ## Neolytix (1)
 

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,579 open jobs · 6,728 companies · Haszno Score 72/100 · 🆕 137 new in 24 h
+9,579 open jobs · 6,728 companies · Haszno Score 72/100 · 🆕 119 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -131,7 +131,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **85**/100
 
-- [Manager, Key Accounts Team](https://haszno.com/hu/allasok/kulso/707429) – United States · **88** · 🆕
+- [Manager, Key Accounts Team](https://haszno.com/hu/allasok/kulso/707429) – United States · **88**
 - [Sr. Corporate Accounts Strategic Marketing Manager – Bioprocess](https://haszno.com/hu/allasok/kulso/517168) – United States · **81**
 
 ## ECORE International (1)
@@ -599,9 +599,9 @@ Haszno Score: **65**/100
 
 ## Employment Process Group (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Human Resources Generalist- remote with limited on-site 3 nationwide locations](https://haszno.com/hu/allasok/kulso/551633) – United States · **70**
+- [Human Resources Generalist- remote with limited on-site 3 nationwide locations](https://haszno.com/hu/allasok/kulso/551633) – United States · **68**
 - [KPI/SLA Performance and Data Manager](https://haszno.com/hu/allasok/kulso/534000) – United States · **68**
 
 ## Empower (10)
@@ -726,7 +726,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **74**/100
 
-- [Utilization Review RN](https://haszno.com/hu/allasok/kulso/707436) – United States · **77** · 🆕
+- [Utilization Review RN](https://haszno.com/hu/allasok/kulso/707436) – United States · **77**
 - [VP, Strategy](https://haszno.com/hu/allasok/kulso/671095) – United States · **77**
 - [Physician Coding Liaison](https://haszno.com/hu/allasok/kulso/609542) – United States · **72**
 - [Director, Virtual Utilization Review](https://haszno.com/hu/allasok/kulso/513263) – United States · **70**
@@ -1887,9 +1887,9 @@ Haszno Score: **65**/100
 
 ## FIS (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Architect Lead, Systematics](https://haszno.com/hu/allasok/kulso/551593) – United States · **73**
+- [Architect Lead, Systematics](https://haszno.com/hu/allasok/kulso/551593) – United States · **71**
 
 ## FiscalNote (1)
 
@@ -2175,7 +2175,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **77**/100
 
-- [VP of Sales, North America](https://haszno.com/hu/allasok/kulso/707440) – United States · **77** · 🆕
+- [VP of Sales, North America](https://haszno.com/hu/allasok/kulso/707440) – United States · **77**
 - [Vice President of Federal Sales](https://haszno.com/hu/allasok/kulso/671086) – United States · **77**
 
 ## Flowerland Garden Center Of Cleveland, Inc. (3)
@@ -5799,10 +5799,10 @@ Haszno Score: **79**/100
 
 ## Her Campus Media (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Her Campus Wellness Editorial Intern - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/551672) – United States · **68**
-- [Social Media &amp; Content Creation Intern - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/551584) – United States · **70**
+- [Social Media &amp; Content Creation Intern - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/551584) – United States · **68**
 - [Multimedia Producer Intern - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/538032) – United States · **68**
 - [Editorial Intern, Spoon University - Spring &amp; Summer 2027](https://haszno.com/hu/allasok/kulso/533921) – United States · **68**
 
@@ -6508,12 +6508,12 @@ Haszno Score: **62**/100
 Haszno Score: **75**/100
 
 - [Sr. Casualty Examiner Construction](https://haszno.com/hu/allasok/kulso/707522) – United States · **75**
-- [Project Manager](https://haszno.com/hu/allasok/kulso/707513) – United States · **75** · 🆕
-- [Process Design and Governance Specialist](https://haszno.com/hu/allasok/kulso/707470) – United States · **75** · 🆕
-- [Private Equity &amp; Real Estate Client Manager](https://haszno.com/hu/allasok/kulso/707450) – United States · **75** · 🆕
-- [Regulatory Operations Business Analyst](https://haszno.com/hu/allasok/kulso/707449) – United States · **75** · 🆕
-- [Business Services Support Team Leader](https://haszno.com/hu/allasok/kulso/707446) – United States · **75** · 🆕
-- [US Service Operations Leader](https://haszno.com/hu/allasok/kulso/707445) – United States · **75** · 🆕
+- [Project Manager](https://haszno.com/hu/allasok/kulso/707513) – United States · **75**
+- [Process Design and Governance Specialist](https://haszno.com/hu/allasok/kulso/707470) – United States · **75**
+- [Private Equity &amp; Real Estate Client Manager](https://haszno.com/hu/allasok/kulso/707450) – United States · **75**
+- [Regulatory Operations Business Analyst](https://haszno.com/hu/allasok/kulso/707449) – United States · **75**
+- [Business Services Support Team Leader](https://haszno.com/hu/allasok/kulso/707446) – United States · **75**
+- [US Service Operations Leader](https://haszno.com/hu/allasok/kulso/707445) – United States · **75**
 
 ## Howell Farming Company, Inc. (1)
 
@@ -7004,9 +7004,9 @@ Haszno Score: **68**/100
 
 ## Indegene Private limited (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Project Coordinator](https://haszno.com/hu/allasok/kulso/551579) – United States · **76**
+- [Project Coordinator](https://haszno.com/hu/allasok/kulso/551579) – United States · **74**
 
 ## Indelible Business Solutions (1)
 
@@ -7078,7 +7078,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Director, Revenue Cycle Management](https://haszno.com/hu/allasok/kulso/707443) – United States · **73** · 🆕
+- [Director, Revenue Cycle Management](https://haszno.com/hu/allasok/kulso/707443) – United States · **73**
 - [Coding Manager](https://haszno.com/hu/allasok/kulso/697427) – United States · **73**
 
 ## infisical (2)
@@ -7693,10 +7693,10 @@ Haszno Score: **75**/100
 
 ## Jabil (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [US Regional Quality Systems Manager- Growth Sites](https://haszno.com/hu/allasok/kulso/638042) – United States · **80**
-- [Technical Business Unit Manager - JDAS](https://haszno.com/hu/allasok/kulso/551626) – United States · **75**
+- [Technical Business Unit Manager - JDAS](https://haszno.com/hu/allasok/kulso/551626) – United States · **73**
 - [Business Unit Director](https://haszno.com/hu/allasok/kulso/538042) – United States · **73**
 
 ## Jack (1)
@@ -8810,9 +8810,9 @@ Haszno Score: **66**/100
 
 ## Jonathan Rose Companies (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Asset Manager - DC Metro Area](https://haszno.com/hu/allasok/kulso/551647) – United States · **65**
+- [Senior Asset Manager - DC Metro Area](https://haszno.com/hu/allasok/kulso/551647) – United States · **63**
 
 ## JONATHAN W VARNSON (1)
 
@@ -10078,9 +10078,9 @@ Haszno Score: **66**/100
 
 ## Know My HR, LLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Client Operations Coordinator](https://haszno.com/hu/allasok/kulso/551583) – United States · **73**
+- [Client Operations Coordinator](https://haszno.com/hu/allasok/kulso/551583) – United States · **71**
 
 ## KnowBe4, Inc. (3)
 
@@ -10154,9 +10154,9 @@ Haszno Score: **77**/100
 
 ## Koniag Government Services (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Sr. Proposal Manager](https://haszno.com/hu/allasok/kulso/551580) – United States · **72**
+- [Sr. Proposal Manager](https://haszno.com/hu/allasok/kulso/551580) – United States · **70**
 - [Data Management Specialist](https://haszno.com/hu/allasok/kulso/500753) – United States · **70**
 - [Senior MuleSoft API Engineer](https://haszno.com/hu/allasok/kulso/492439) – United States · **70**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/492364) – United States · **70**
@@ -11834,9 +11834,9 @@ Haszno Score: **67**/100
 
 ## Lockheed Martin Corporation (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Consultant Analyst Staff](https://haszno.com/hu/allasok/kulso/551640) – United States · **65**
+- [Consultant Analyst Staff](https://haszno.com/hu/allasok/kulso/551640) – United States · **63**
 
 ## Lockley Brothers Farm (1)
 
