@@ -1,11 +1,13 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,418 open jobs · 946 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+2,421 open jobs · 947 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
+- [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
 - [Junior DWH pre ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/723781) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
 - [Dátový inžinier pre platformu Rainbow (m/ž)](https://haszno.com/hu/allasok/kulso/723780) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [Architekt riešení biznis inteligencie (m/ž)](https://haszno.com/hu/allasok/kulso/723779) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
@@ -14,7 +16,6 @@
 - [Microsoft 365 architekt/ka](https://haszno.com/hu/allasok/kulso/723776) – Asseco Central Europe, a.s. – Bratislava · **84** · 🆕
 - [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Synpulse – Bratislava · remote · **77** · 🆕
 - [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **84** · 🆕
-- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Atlas Copco Group – Bratislava · remote · **78** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -130,9 +131,9 @@ Haszno Score: **66**/100
 
 ## Adient (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **80**
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **75**
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -518,7 +519,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Bratislava · remote · **78** · 🆕
+- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Bratislava · remote · **78**
 - [Inside Sales](https://haszno.com/hu/allasok/kulso/658717) – Bratislava · remote · **76**
 
 ## Atlas Copco s. r. o. (1)
@@ -1347,10 +1348,11 @@ Haszno Score: **66**/100
 - [Finance Controller](https://haszno.com/hu/allasok/kulso/594526) – Bratislava · **61**
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/566242) – Bratislava · **68**
 
-## Covestro (3)
+## Covestro (4)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **74** · 🆕
 - [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **76**
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **67**
 - [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **69**
@@ -5144,15 +5146,15 @@ Haszno Score: **72**/100
 
 ## PwC Slovakia (8)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **84**
+- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **79**
 - [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **77**
 - [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **75**
 - [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **73**
 - [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **77**
 - [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **75**
-- [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **82**
+- [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **77**
 - [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Bratislava · **77**
 
 ## Qualysoft Digital - Erika Brestenská - Fervora (1)
@@ -7145,6 +7147,13 @@ Haszno Score: **65**/100
 
 - [Optometristka/Optometrista](https://haszno.com/hu/allasok/kulso/595012) – ZOOM optika, s. r. o., Žitná, Bratislava · **65**
 - [Optometristka/Optometrista](https://haszno.com/hu/allasok/kulso/549370) – ZOOM optika, s. r. o., Žitná, Bratislava · **65**
+
+## Zurich Insurance (2)
+
+Haszno Score: **81**/100
+
+- [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **82** · 🆕
+- [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **80**
 
 ## Zurich Insurance Company Ltd, organizačná zložka (13)
 

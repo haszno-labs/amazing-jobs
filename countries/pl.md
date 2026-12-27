@@ -348,7 +348,7 @@ Haszno Score: **77**/100
 - [Senior Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/620919) – Poland · remote · **81**
 - [Staff Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/598423) – Poland · **75**
 - [Staff Backend Engineer, Performance Enablement](https://haszno.com/hu/allasok/kulso/435189) – Poland · remote · **76**
-- [Intermediate Backend Engineer](https://haszno.com/hu/allasok/kulso/426952) – Poland · remote · **74**
+- [Intermediate Backend Engineer](https://haszno.com/hu/allasok/kulso/426952) – Poland · remote · **71**
 - [Staff Backend Engineer, Trusted Agentic Development](https://haszno.com/hu/allasok/kulso/426946) – Poland · remote · **74**
 
 ## HEADSCOUT s.r.o. (1)

@@ -1,32 +1,10 @@
 # Sweden – Svédország
 
-11,959 open jobs · 2,619 companies · Haszno Score 73/100 · 🆕 147 new in 24 h
+11,940 open jobs · 2,619 companies · Haszno Score 73/100 · 🆕 137 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
-
-## Skövde kommun (17)
-
-Haszno Score: **70**/100
-
-- [Sommarjobb - sjuksköterskeassistent](https://haszno.com/hu/allasok/kulso/700569) – Skövde · **72**
-- [Sommarjobb - sjuksköterska](https://haszno.com/hu/allasok/kulso/700567) – Skövde · **72**
-- [Sommarjobb - rehabassistent](https://haszno.com/hu/allasok/kulso/700541) – Skövde · **72**
-- [Sommarjobb – legitimerad fysioterapeut](https://haszno.com/hu/allasok/kulso/700540) – Skövde · **72**
-- [Sommarjobb - legitimerad arbetsterapeut](https://haszno.com/hu/allasok/kulso/700539) – Skövde · **72**
-- [Svärtagårdsskolan söker resurslärare](https://haszno.com/hu/allasok/kulso/632763) – Skövde · **74**
-- [Stödassistent till Daglig verksamhet](https://haszno.com/hu/allasok/kulso/610498) – Skövde · **69**
-- [VVS ingenjör med styrkompetens](https://haszno.com/hu/allasok/kulso/610418) – Skövde · **69**
-- [Rydskolan söker speciallärare 100%](https://haszno.com/hu/allasok/kulso/607423) – Skövde · **69**
-- [Undersköterska till Hemtjänst Billingen](https://haszno.com/hu/allasok/kulso/584276) – Skövde · **69**
-- [Undersköterska till Ekedals äldreboende](https://haszno.com/hu/allasok/kulso/584275) – Skövde · **69**
-- [Sommarjobb inom äldreomsorg, funktionsstöd och socialpsykiatri](https://haszno.com/hu/allasok/kulso/578000) – Skövde · **74**
-- [Stödassistent till korttidshem LSS barn och unga](https://haszno.com/hu/allasok/kulso/577796) – Skövde · **69**
-- [Enhetschef utredning omsorg](https://haszno.com/hu/allasok/kulso/574277) – Skövde · **69**
-- [Fritidsledare](https://haszno.com/hu/allasok/kulso/574263) – Skövde · **69**
-- [Omsorgspersonal till Bemanningsenhetens poolverksamhet](https://haszno.com/hu/allasok/kulso/542813) – Skövde · **67**
-- [Driftingenjörer till Skövde VA](https://haszno.com/hu/allasok/kulso/542773) – Skövde · **67**
 
 ## Skövde Slakteri Aktiebolag (1)
 
@@ -390,7 +368,7 @@ Haszno Score: **69**/100
 
 - [Skogligt sommarjobb 2027](https://haszno.com/hu/allasok/kulso/575596) – Växjö · **69**
 
-## Sölvesborgs kommun (8)
+## Sölvesborgs kommun (7)
 
 Haszno Score: **71**/100
 
@@ -398,7 +376,6 @@ Haszno Score: **71**/100
 - [Speciallärare, Anpassad gymnasieskola](https://haszno.com/hu/allasok/kulso/610658) – Sölvesborg · **69**
 - [Socialsekreterare inom ekonomiskt bistånd](https://haszno.com/hu/allasok/kulso/610344) – Sölvesborg · **69**
 - [Semestervikarier till äldreomsorgen](https://haszno.com/hu/allasok/kulso/607992) – Sölvesborg · **74**
-- [Semestervikarier till äldreomsorgen](https://haszno.com/hu/allasok/kulso/575500) – Sölvesborg · **69**
 - [Semestervikarier till funktionsstöd](https://haszno.com/hu/allasok/kulso/575499) – Sölvesborg · **74**
 - [Projektledare mark och anläggning](https://haszno.com/hu/allasok/kulso/575498) – Sölvesborg · **69**
 - [Familjebehandlare Hemmaplansteamet](https://haszno.com/hu/allasok/kulso/542798) – Sölvesborg · **67**
@@ -3593,7 +3570,7 @@ Haszno Score: **64**/100
 
 - [Kyrkogårdsarbetare till begravningsverksamheten](https://haszno.com/hu/allasok/kulso/578045) – Söderhamn · **64**
 
-## Uppsala Universitet (22)
+## Uppsala Universitet (21)
 
 Haszno Score: **69**/100
 
@@ -3610,7 +3587,6 @@ Haszno Score: **69**/100
 - [Universitetslektor i medie- och kommunikationsvetenskap](https://haszno.com/hu/allasok/kulso/584045) – Uppsala · **69**
 - [Forskningsassistent](https://haszno.com/hu/allasok/kulso/583992) – Uppsala · **69**
 - [Doktorand i kemi med inriktning mot organisk kemi](https://haszno.com/hu/allasok/kulso/578221) – Uppsala · **69**
-- [Forskningsingenjör](https://haszno.com/hu/allasok/kulso/577951) – Uppsala · **69**
 - [Kursadministratör](https://haszno.com/hu/allasok/kulso/574192) – Uppsala · **69**
 - [Projektadministratör inom EU-projektet INTELLIGENT](https://haszno.com/hu/allasok/kulso/542871) – Uppsala · **67**
 - [Doktorand i tillämpad geofysik med fokus på DAS för mineralprospektering](https://haszno.com/hu/allasok/kulso/542682) – Uppsala · **67**
@@ -4299,7 +4275,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **68**/100
 
-- [Bartender](https://haszno.com/hu/allasok/kulso/695474) – Stockholm · **68** · 🆕
+- [Bartender](https://haszno.com/hu/allasok/kulso/695474) – Stockholm · **68**
 - [Kock](https://haszno.com/hu/allasok/kulso/694354) – Stockholm · **68**
 
 ## Växa Sverige Ekonomisk förening (7)

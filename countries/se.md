@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,959 open jobs · 2,619 companies · Haszno Score 73/100 · 🆕 147 new in 24 h
+11,940 open jobs · 2,619 companies · Haszno Score 73/100 · 🆕 137 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (147)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (137)
 
 - [Duktig Golvläggare sökes - trevliga kollegor och varierande projekt!](https://haszno.com/hu/allasok/kulso/735366) – DOER Bemanning AB – Göteborg · **82** · 🆕
 - [Duktig murare till trevlig frima](https://haszno.com/hu/allasok/kulso/735365) – DOER Bemanning AB – Göteborg · **82** · 🆕
@@ -48,7 +48,7 @@
 - [Servicetekniker sökes!](https://haszno.com/hu/allasok/kulso/733642) – Valcrest AB – Göteborg · **82** · 🆕
 - [Taxiförare sökes Timanställning vid behov (Uber &amp; Bolt)](https://haszno.com/hu/allasok/kulso/723830) – Safaro Transport AB – Göteborg · **76** · 🆕
 - [Taxiförare sökes till Safaro Transport AB](https://haszno.com/hu/allasok/kulso/723831) – Safaro Transport AB – Göteborg · **76** · 🆕
-- … 107 more, marked 🆕 in the company list (all parts)
+- … 97 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -338,7 +338,7 @@ Haszno Score: **65**/100
 
 - [Säsong tjänst växthus](https://haszno.com/hu/allasok/kulso/700470) – Sweden · **65**
 
-## AcadeMedia Support AB (44)
+## AcadeMedia Support AB (43)
 
 Haszno Score: **78**/100
 
@@ -374,7 +374,6 @@ Haszno Score: **78**/100
 - [Vi söker Socialpedagog till Innovitaskolan Rudan](https://haszno.com/hu/allasok/kulso/577906) – Haninge · **77**
 - [Praktiska Gymnasiet Gamlestaden söker en erfaren specialpedagog!](https://haszno.com/hu/allasok/kulso/577719) – Göteborg · **77**
 - [Klara Teoretiska gymnasium Malmö söker gymnasielärare i Engelska och](https://haszno.com/hu/allasok/kulso/577595) – Malmö · **77**
-- [Yrkeslärare inom dator- och kommunikationsteknik – El- och energiprogrammet](https://haszno.com/hu/allasok/kulso/577561) – Täby · **77**
 - [Engagerad mentor](https://haszno.com/hu/allasok/kulso/542883) – Lund · **75**
 - [Vi söker mentor till Drottning Blankas Gymnasieskola i Lund](https://haszno.com/hu/allasok/kulso/542872) – Lund · **75**
 - [Vi söker Lärare i fritidshemmet med behörighet i idrott och häls till](https://haszno.com/hu/allasok/kulso/542581) – Göteborg · **75**
@@ -726,9 +725,9 @@ Haszno Score: **70**/100
 
 ## ADLA TERAPI AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Leg. psykolog eller leg. psykoterapeut till Adla Psykoterapi](https://haszno.com/hu/allasok/kulso/540976) – Linköping · **72**
+- [Leg. psykolog eller leg. psykoterapeut till Adla Psykoterapi](https://haszno.com/hu/allasok/kulso/540976) – Linköping · **70**
 
 ## AdTract Sweden (1)
 
@@ -1128,11 +1127,11 @@ Haszno Score: **77**/100
 
 Haszno Score: **82**/100
 
-- [Gör skillnad i sommar i hemstädet på Aleva omsorg!](https://haszno.com/hu/allasok/kulso/695477) – Umeå · **82** · 🆕
-- [Ett sommarjobb att minnas - Holmsund](https://haszno.com/hu/allasok/kulso/695476) – Umeå · **82** · 🆕
-- [Ett sommarjobb att minnas - Nordmaling](https://haszno.com/hu/allasok/kulso/695473) – Nordmaling · **82** · 🆕
-- [Ett sommarjobb att minnas - Backen](https://haszno.com/hu/allasok/kulso/695472) – Umeå · **82** · 🆕
-- [Ett sommarjobb att minnas - Umeå](https://haszno.com/hu/allasok/kulso/695471) – Umeå · **82** · 🆕
+- [Gör skillnad i sommar i hemstädet på Aleva omsorg!](https://haszno.com/hu/allasok/kulso/695477) – Umeå · **82**
+- [Ett sommarjobb att minnas - Holmsund](https://haszno.com/hu/allasok/kulso/695476) – Umeå · **82**
+- [Ett sommarjobb att minnas - Nordmaling](https://haszno.com/hu/allasok/kulso/695473) – Nordmaling · **82**
+- [Ett sommarjobb att minnas - Backen](https://haszno.com/hu/allasok/kulso/695472) – Umeå · **82**
+- [Ett sommarjobb att minnas - Umeå](https://haszno.com/hu/allasok/kulso/695471) – Umeå · **82**
 
 ## Alfa Laval Technologies AB (3)
 
@@ -3211,7 +3210,7 @@ Haszno Score: **71**/100
 - [Gruppchef](https://haszno.com/hu/allasok/kulso/577691) – Botkyrka · **69**
 - [Specialundersköterskor till vård- och omsorgsboenden](https://haszno.com/hu/allasok/kulso/577566) – Botkyrka · **69**
 - [Lärare i tyska för årskurs 8-9 (vikariat, 35 % VT27)](https://haszno.com/hu/allasok/kulso/542725) – Botkyrka · **67**
-- [Behandlare/Case Manager sökes till Öppenvård vuxen](https://haszno.com/hu/allasok/kulso/540981) – Botkyrka · **69**
+- [Behandlare/Case Manager sökes till Öppenvård vuxen](https://haszno.com/hu/allasok/kulso/540981) – Botkyrka · **67**
 
 ## Boukefs Privatskola AB (1)
 
@@ -4112,7 +4111,7 @@ Haszno Score: **56**/100
 
 - [Software Engineer &amp; AI development](https://haszno.com/hu/allasok/kulso/509790) – Sweden · **56**
 
-## Combitech Aktiebolag (53)
+## Combitech Aktiebolag (52)
 
 Haszno Score: **69**/100
 
@@ -4157,7 +4156,6 @@ Haszno Score: **69**/100
 - [Tekniker](https://haszno.com/hu/allasok/kulso/577575) – Växjö · **69**
 - [Från radiosignaler till försvarsförmåga - vill du vara med?](https://haszno.com/hu/allasok/kulso/577574) – Växjö · **69**
 - [Senior teknikinformatör](https://haszno.com/hu/allasok/kulso/577573) – Växjö · **69**
-- [Analytiker Security Operation Center](https://haszno.com/hu/allasok/kulso/577572) – Växjö · **69**
 - [Konsultenhetschef inom säker kommunikation](https://haszno.com/hu/allasok/kulso/577571) – Växjö · **69**
 - [Affärsområdeschef EMC](https://haszno.com/hu/allasok/kulso/575665) – Mölndal · **69**
 - [Combitech Talent Program inom produktutveckling och mekanik](https://haszno.com/hu/allasok/kulso/543056) – Linköping · **67**
@@ -6357,12 +6355,11 @@ Haszno Score: **67**/100
 
 - [Vikariat i engelska och juridik](https://haszno.com/hu/allasok/kulso/700268) – Stockholm · **67**
 
-## Fonia AB (2)
+## Fonia AB (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [FONIA SÖKER FLER INNESÄLJARE - FASTLÖN+ PROVISION - UPPSALA](https://haszno.com/hu/allasok/kulso/639102) – Uppsala · **80**
-- [FONIA SÖKER FLER INNESÄLJARE - FASTLÖN+ PROVISION - UPPSALA](https://haszno.com/hu/allasok/kulso/575618) – Uppsala · **75**
 
 ## Fonus, ekonomisk förening (1)
 
@@ -6806,7 +6803,7 @@ Haszno Score: **79**/100
 - [HR Generalist till Intersolia i Halmstad](https://haszno.com/hu/allasok/kulso/584099) – Halmstad · **77**
 - [Redovisningsekonom till växande företag i Göteborg](https://haszno.com/hu/allasok/kulso/583978) – Göteborg · **77**
 
-## Framtiden i Sverige AB (29)
+## Framtiden i Sverige AB (28)
 
 Haszno Score: **78**/100
 
@@ -6829,7 +6826,6 @@ Haszno Score: **78**/100
 - [VA-Ingenjör till Dala Vatten och Avfall](https://haszno.com/hu/allasok/kulso/586978) – Falun · **77**
 - [PCB Layout Designer till spännande kund i Göteborg](https://haszno.com/hu/allasok/kulso/584285) – Göteborg · **77**
 - [Junior Elkraftstekniker till DEUTZ Nordic](https://haszno.com/hu/allasok/kulso/575660) – Järfälla · **79**
-- [VA-Ingenjör till Dala Vatten och Avfall](https://haszno.com/hu/allasok/kulso/575494) – Falun · **77**
 - [Produktansvarig till OEM Motor](https://haszno.com/hu/allasok/kulso/574155) – Tranås · **77**
 - [Produktionstekniker till globalt bolag](https://haszno.com/hu/allasok/kulso/574151) – Skövde · **77**
 - [Mjukvaruutvecklare inom inbyggda system till Västerås](https://haszno.com/hu/allasok/kulso/542694) – Västerås · **75**

@@ -1,15 +1,14 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-226 open jobs · 159 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+226 open jobs · 159 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Schaeffler – Debrecen · **82** · 🆕
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703528) – Kisalfoldi Mg Zrt. – Nagyszentjanos · **81** · 🆕
 - [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Smart Grid Solutions Kft. – Székesfehérvár · **78** · 🆕
-- [NPD engineer](https://haszno.com/hu/allasok/kulso/703596) – Job Szemelyzeti Tanacsado Kft. – Rétság · **81** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -113,9 +112,9 @@ Haszno Score: **89**/100
 
 ## Bosch Group (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Alkalmazásmérnök \| Application Engineer](https://haszno.com/hu/allasok/kulso/546198) – Hungary · **72**
+- [Alkalmazásmérnök \| Application Engineer](https://haszno.com/hu/allasok/kulso/546198) – Hungary · **70**
 
 ## Budapest Waterworks (1)
 
@@ -462,7 +461,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [NPD engineer](https://haszno.com/hu/allasok/kulso/703596) – Rétság · **81** · 🆕
+- [NPD engineer](https://haszno.com/hu/allasok/kulso/703596) – Rétság · **81**
 
 ## Johnson Electric Hungary Kft. (1)
 

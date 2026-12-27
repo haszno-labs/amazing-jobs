@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-393 open jobs · 229 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+391 open jobs · 228 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -260,12 +260,6 @@ Haszno Score: **81**/100
 Haszno Score: **69**/100
 
 - [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **69**
-
-## Cellcomp Kft. (1)
-
-Haszno Score: **70**/100
-
-- [KÖNYVELŐ](https://haszno.com/hu/allasok/kulso/487454) – Hungary · **70**
 
 ## Cfaa Kft. (1)
 
@@ -698,9 +692,9 @@ Haszno Score: **73**/100
 
 ## Intersnack Magyarország Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Media Manager CEE (Planning &amp; Investment)](https://haszno.com/hu/allasok/kulso/572042) – Budapest · **85**
+- [Media Manager CEE (Planning &amp; Investment)](https://haszno.com/hu/allasok/kulso/572042) – Budapest · **83**
 
 ## Ipackchem Kft. (1)
 
@@ -1431,12 +1425,11 @@ Haszno Score: **70**/100
 
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/254404) – Vác · **70**
 
-## Valeo (2)
+## Valeo (1)
 
-Haszno Score: **67**/100
+Haszno Score: **71**/100
 
 - [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **71**
-- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/446033) – Hungary · **62**
 
 ## Varga Istvan (1)
 

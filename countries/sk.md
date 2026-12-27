@@ -1,19 +1,19 @@
 # Slovakia – Szlovákia
 
-10,258 open jobs · 3,552 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
+10,261 open jobs · 3,552 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,361)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,351)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,418 | 9 |
-| [Košice](sk/city-kosice.md) | 515 | 1 |
-| [Nitra](sk/city-nitra.md) | 355 | 1 |
+| [Bratislava](sk/city-bratislava.md) | 2,421 | 10 |
+| [Košice](sk/city-kosice.md) | 516 | 1 |
+| [Nitra](sk/city-nitra.md) | 354 | 1 |
 | [Trnava](sk/city-trnava.md) | 272 | 1 |
 | [Žilina](sk/city-zilina.md) | 254 |  |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 183 |  |
@@ -21,9 +21,9 @@
 | [Trenčín](sk/city-trencin.md) | 148 |  |
 | [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 141 |  |
 | [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 139 |  |
-| [Petržalka](sk/city-petrzalka.md) | 129 |  |
+| [Petržalka](sk/city-petrzalka.md) | 128 |  |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 123 | 1 |
-| [Považská Bystrica](sk/city-povazska-bystrica.md) | 116 |  |
+| [Považská Bystrica](sk/city-povazska-bystrica.md) | 115 |  |
 | [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 104 |  |
 | [Zvolen](sk/city-zvolen.md) | 100 |  |
 | [Poprad](sk/city-poprad.md) | 99 |  |
@@ -55,10 +55,10 @@
 | [Hlohovec](sk/city-hlohovec.md) | 41 |  |
 | [Komárno](sk/city-komarno.md) | 41 |  |
 | [Dolný Kubín](sk/city-dolny-kubin.md) | 39 |  |
+| [Michalovce](sk/city-michalovce.md) | 39 |  |
 | [Vráble](sk/city-vrable.md) | 39 | 1 |
 | [Žiar nad Hronom](sk/city-ziar-nad-hronom.md) | 39 |  |
 | [Bánovce nad Bebravou](sk/city-banovce-nad-bebravou.md) | 38 |  |
-| [Michalovce](sk/city-michalovce.md) | 38 |  |
 | [Karlova Ves](sk/city-karlova-ves.md) | 35 |  |
 | [Prešovský kraj](sk/city-presovsky-kraj.md) | 35 |  |
 | [Rimavská Sobota](sk/city-rimavska-sobota.md) | 34 |  |
@@ -74,10 +74,10 @@
 | [Demänovská Dolina](sk/city-demanovska-dolina.md) | 27 |  |
 | [Veľký Meder](sk/city-velky-meder.md) | 27 |  |
 | [Myjava](sk/city-myjava.md) | 26 |  |
+| [Zlaté Moravce](sk/city-zlate-moravce.md) | 26 | 1 |
 | [Rožňava](sk/city-roznava.md) | 25 |  |
 | [Šamorín](sk/city-samorin.md) | 25 |  |
 | [Trebišov](sk/city-trebisov.md) | 25 |  |
-| [Zlaté Moravce](sk/city-zlate-moravce.md) | 25 |  |
 | [Horná Streda](sk/city-horna-streda.md) | 24 |  |
 | [Šurany](sk/city-surany.md) | 24 |  |
 | [Detva](sk/city-detva.md) | 23 |  |
@@ -111,17 +111,17 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 357 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,517 | 6 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,058 | 3 |
-| [Marketing](sk/sector-marketing.md) | 848 | 2 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 714 | 3 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,517 | 7 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,061 | 5 |
+| [Marketing](sk/sector-marketing.md) | 846 | 2 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 714 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 528 | 1 |
-| [IT](sk/sector-it.md) | 524 | 1 |
+| [IT](sk/sector-it.md) | 525 | 2 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 467 |  |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 461 | 3 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 281 | 2 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 238 |  |
-| [Logistics – Logisztika](sk/sector-logisztika.md) | 141 |  |
+| [Logistics – Logisztika](sk/sector-logisztika.md) | 142 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 113 |  |
 | [AI – MI](sk/sector-ai.md) | 57 |  |
@@ -133,8 +133,12 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
+- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
+- [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – AUTO EXTRA – Zlaté Moravce · **71** · 🆕
+- [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Canonical – Košice · remote · **81** · 🆕
+- [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
 - [Hľadáme skladníkov do modernej 3 zmennej výroby pri Trnave, mzda až 1580€.](https://haszno.com/hu/allasok/kulso/733890) – INDEX NOSLUŠ s.r.o. – Trnava · **78** · 🆕
 - [Nástup od januára 2027 - Pracuj na výrobe sedačiek do lietadiel – Senec, mzda až 1 349 €](https://haszno.com/hu/allasok/kulso/733887) – INDEX NOSLUŠ s.r.o. – Senec · **82** · 🆕
 - [Operátor/ka výroby s voľnými víkendmi \| Vráble](https://haszno.com/hu/allasok/kulso/733886) – INDEX NOSLUŠ s.r.o. – Vráble · **82** · 🆕
@@ -158,5 +162,3 @@
 - [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **84** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/706775) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/706776) – Mindrift – Slovakia · remote · **78** · 🆕
-- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Atlas Copco Group – Bratislava · remote · **78** · 🆕
-- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Hitachi Energy – Košice · **80** · 🆕

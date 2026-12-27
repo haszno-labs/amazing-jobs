@@ -1,11 +1,13 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,058 open jobs · 533 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+1,061 open jobs · 533 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Canonical – Košice · remote · **81** · 🆕
+- [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
 - [Hľadáš zmenu? Nastavovač foriem - teamleader v Zavare s platom od 1 750 € a voľnými víkendami!](https://haszno.com/hu/allasok/kulso/733878) – INDEX NOSLUŠ s.r.o. – Zavar · **80** · 🆕
 - [Property Manager \| Komerčné nehnuteľnosti pre PB Servis (M/Ž)](https://haszno.com/hu/allasok/kulso/723777) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **84** · 🆕
@@ -548,10 +550,11 @@ Haszno Score: **79**/100
 - [Konštruktér - projektant nosných konštrukcií stavieb - Nová pobočka v Ružomberku](https://haszno.com/hu/allasok/kulso/582513) – Hviezdoslavova, Ružomberok · **77**
 - [Konštruktér - projektant nosných konštrukcií stavieb](https://haszno.com/hu/allasok/kulso/565292) – Senecká cesta 1A, Šamorín · **80**
 
-## Canonical (3)
+## Canonical (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Košice · remote · **81** · 🆕
 - [Silicon Alliances Ecosystem Development Manager](https://haszno.com/hu/allasok/kulso/682990) – Bratislava · remote · **81**
 - [Senior Communications Manager - Analyst Relations](https://haszno.com/hu/allasok/kulso/653358) – Bratislava · remote · **79**
 - [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/653356) – Bratislava · remote · **77**
@@ -2538,9 +2541,9 @@ Haszno Score: **81**/100
 
 ## Plastics Academy (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Nitra Region · **75**
+- [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Nitra Region · **70**
 
 ## Pôdohospodárska Platobná Agentúra (2)
 
@@ -2689,10 +2692,10 @@ Haszno Score: **71**/100
 
 ## PwC Slovakia (6)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **78**
-- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **84**
+- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **79**
 - [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **75**
 - [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **73**
 - [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **77**
@@ -3449,11 +3452,11 @@ Haszno Score: **69**/100
 
 ## UNIQA Group Services (3)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
 - [Business Analyst Associate / Consultant Associate](https://haszno.com/hu/allasok/kulso/582419) – Remote work · **61**
 - [Business Analyst Professional/Consultant Professional](https://haszno.com/hu/allasok/kulso/582001) – Remote work · **61**
-- [Senior Consultant – Tungsten TotalAgility \| Fully remote \| 13th salary](https://haszno.com/hu/allasok/kulso/552195) – Prešov · remote · **73**
+- [Senior Consultant – Tungsten TotalAgility \| Fully remote \| 13th salary](https://haszno.com/hu/allasok/kulso/552195) – Prešov · remote · **78**
 
 ## Univerzita Komenského v Bratislave, Rektorát (1)
 
@@ -3709,11 +3712,13 @@ Haszno Score: **80**/100
 
 - [Koordinátor výrobnej prevádzky (m/ž)](https://haszno.com/hu/allasok/kulso/566277) – Krušovce-Topoľčany · **80**
 
-## Zurich Insurance (1)
+## Zurich Insurance (3)
 
-Haszno Score: **62**/100
+Haszno Score: **76**/100
 
-- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **62**
+- [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **82** · 🆕
+- [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **80**
+- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **65**
 
 ## Zurich Insurance Company Ltd, organizačná zložka (7)
 

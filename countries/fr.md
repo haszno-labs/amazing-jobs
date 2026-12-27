@@ -88,13 +88,13 @@ Haszno Score: **68**/100
 
 ## Alan (5)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Paris, Île-de-France, France · **73**
 - [Fullstack Software Engineer (x/f/m) - Growth](https://haszno.com/hu/allasok/kulso/588160) – France · remote · **71**
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/540349) – France · remote · **69**
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/540348) – France · remote · **69**
-- [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/426957) – France · remote · **71**
+- [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/426957) – France · remote · **68**
 
 ## Algolia (1)
 

@@ -6,6 +6,12 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## No Limit Logistics Kft. (1)
+
+Haszno Score: **71**/100
+
+- [Ügyfélszolgálati specialista/Diszpécser](https://haszno.com/hu/allasok/kulso/572090) – Biatorbágy · **71**
+
 ## Nobel Biocare (1)
 
 Haszno Score: **71**/100
@@ -313,7 +319,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/703681) – Veszprém · **70** · 🆕
+- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/703681) – Veszprém · **70**
 
 ## Ostorosbor Zrt. (1)
 
@@ -436,7 +442,7 @@ Haszno Score: **82**/100
 - [Műszaki értékesítési vezető](https://haszno.com/hu/allasok/kulso/672927) – Székesfehérvár · **95**
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Székesfehérvár · **83**
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Székesfehérvár · **83**
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **88**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **86**
 - [Senior Security Engineer – Infrastructure &amp; DevSecOps](https://haszno.com/hu/allasok/kulso/484040) – Hungary · **73**
 - [DevSecOps / Platform Security Engineer](https://haszno.com/hu/allasok/kulso/484039) – Hungary · **73**
 - [Műszaki/IT technikus](https://haszno.com/hu/allasok/kulso/426147) – Hungary · **73**
@@ -1031,7 +1037,7 @@ Haszno Score: **78**/100
 - [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **83**
 - [Vagyonőr](https://haszno.com/hu/allasok/kulso/341144) – Fuzesabony · **83**
 - [Fényező](https://haszno.com/hu/allasok/kulso/268328) – Budapest · **78**
-- [Jogi előadó](https://haszno.com/hu/allasok/kulso/192939) – Budapest · **78**
+- [Jogi előadó](https://haszno.com/hu/allasok/kulso/192939) – Budapest · **74**
 - [Toborzó](https://haszno.com/hu/allasok/kulso/178489) – Hatvan · **74**
 - [Szervizpont technikus](https://haszno.com/hu/allasok/kulso/164098) – Miskolc · **74**
 - [Fémalkatrész összeszerelő](https://haszno.com/hu/allasok/kulso/163974) – Gödöllő · **74**
@@ -1070,9 +1076,9 @@ Haszno Score: **72**/100
 
 ## Psp Siklossy Partner Vezetoi Tanacsado Korlátolt Felelősségű Társaság (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Szolnok · **73**
+- [Csomagolófólia üzletágvezető (gyártás/értékesítés, Szolnok térsége, német/angol)](https://haszno.com/hu/allasok/kulso/546212) – Szolnok · **71**
 
 ## Publicis Groupe Hungary (1)
 
@@ -1628,9 +1634,9 @@ Haszno Score: **75**/100
 
 ## Samsung Sdi Magyarország Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Létesítményi tűzoltó](https://haszno.com/hu/allasok/kulso/434364) – Göd · **81**
+- [Létesítményi tűzoltó](https://haszno.com/hu/allasok/kulso/434364) – Göd · **78**
 - [Koreai-magyar tolmács](https://haszno.com/hu/allasok/kulso/366651) – Göd · **78**
 
 ## Sandoz Hungária (4)
@@ -2054,9 +2060,9 @@ Haszno Score: **75**/100
 
 ## Sirowa Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/572088) – Budapest · **73**
+- [Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/572088) – Budapest · **71**
 
 ## Skin + Me (1)
 
@@ -3645,9 +3651,9 @@ Haszno Score: **74**/100
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/669297) – Budapest · **75**
 - [Szakápoló /gondozó](https://haszno.com/hu/allasok/kulso/467520) – Budapest · **73**
 
-## Valeo (9)
+## Valeo (8)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Veszprém · **80** · 🆕
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **80** · 🆕
@@ -3657,14 +3663,13 @@ Haszno Score: **74**/100
 - [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **71**
 - [Minőségbiztosítási mérnök (APU Quality Engineer)](https://haszno.com/hu/allasok/kulso/540341) – Hungary · **65**
 - [Minőségellenőr](https://haszno.com/hu/allasok/kulso/538701) – Hungary · **65**
-- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/446033) – Hungary · **62**
 
 ## Valeo Auto Electric Magyarország Kft. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Veszprém · **76**
-- [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Veszprém · **83**
+- [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Veszprém · **81**
 - [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/515948) – Veszprém · **76**
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/491042) – Veszprém · **76**
 

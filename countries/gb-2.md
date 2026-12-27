@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,626 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+4,625 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -740,7 +740,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Marketing &amp; BD Officer](https://haszno.com/hu/allasok/kulso/697335) – United Kingdom · **78** · 🆕
+- [Marketing &amp; BD Officer](https://haszno.com/hu/allasok/kulso/697335) – United Kingdom · **78**
 
 ## Sellick Partnership (3)
 
@@ -824,7 +824,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Director of Delivery](https://haszno.com/hu/allasok/kulso/697381) – United Kingdom · **78** · 🆕
+- [Director of Delivery](https://haszno.com/hu/allasok/kulso/697381) – United Kingdom · **78**
 
 ## Shorterm Group (1)
 
@@ -1389,7 +1389,7 @@ Haszno Score: **76**/100
 
 ## Temporal Technologies (8)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Senior Platform Architect, EMEA](https://haszno.com/hu/allasok/kulso/524900) – United Kingdom · remote · **78**
 - [Account Executive, Commercial New Logo](https://haszno.com/hu/allasok/kulso/484784) – United Kingdom · remote · **73**
@@ -1397,8 +1397,8 @@ Haszno Score: **74**/100
 - [Manager, Developer Advocacy (EMEA)](https://haszno.com/hu/allasok/kulso/484777) – United Kingdom · remote · **73**
 - [Senior Account Executive, Growth](https://haszno.com/hu/allasok/kulso/484776) – United Kingdom · remote · **73**
 - [Business Development Representative, EMEA](https://haszno.com/hu/allasok/kulso/468220) – United Kingdom · remote · **75**
-- [Senior Solutions Architect, Commercial](https://haszno.com/hu/allasok/kulso/426958) – United Kingdom · remote · **73**
-- [Senior Account Executive, FSI](https://haszno.com/hu/allasok/kulso/426954) – United Kingdom · remote · **73**
+- [Senior Solutions Architect, Commercial](https://haszno.com/hu/allasok/kulso/426958) – United Kingdom · remote · **70**
+- [Senior Account Executive, FSI](https://haszno.com/hu/allasok/kulso/426954) – United Kingdom · remote · **70**
 
 ## Tenth Revolution Group (4)
 

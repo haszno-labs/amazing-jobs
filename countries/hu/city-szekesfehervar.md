@@ -242,13 +242,13 @@ Haszno Score: **85**/100
 
 ## Pannonjob Kft. (10)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/672929) – Székesfehérvár · **95**
 - [Műszaki értékesítési vezető](https://haszno.com/hu/allasok/kulso/672927) – Székesfehérvár · **95**
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Székesfehérvár · **83**
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Székesfehérvár · **83**
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **88**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **86**
 - [Junior vállalati jogi munkatárs – német nyelvtudással](https://haszno.com/hu/allasok/kulso/366629) – Székesfehérvár · **83**
 - [Vállalati jogász](https://haszno.com/hu/allasok/kulso/366627) – Székesfehérvár · **83**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/212898) – Székesfehérvár · **78**

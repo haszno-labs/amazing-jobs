@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,959 open jobs · 2,619 companies · Haszno Score 73/100 · 🆕 147 new in 24 h
+11,940 open jobs · 2,619 companies · Haszno Score 73/100 · 🆕 137 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,9 +45,9 @@ Haszno Score: **77**/100
 
 ## Friskolan i Mariestad AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Rektor, Lillängsskolan i Mareistad](https://haszno.com/hu/allasok/kulso/540974) – Mariestad · **70**
+- [Rektor, Lillängsskolan i Mareistad](https://haszno.com/hu/allasok/kulso/540974) – Mariestad · **68**
 
 ## Friskolan Stellatus Ekonomisk förening (1)
 
@@ -360,8 +360,8 @@ Haszno Score: **75**/100
 - [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/697591) – Stockholm · **78** · 🆕
 - [Tjäna 35 000 SEK/M](https://haszno.com/hu/allasok/kulso/697587) – Stockholm · **78** · 🆕
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/697584) – Stockholm · **78** · 🆕
-- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695479) – Örebro · **78** · 🆕
-- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695475) – Malmö · **78** · 🆕
+- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695479) – Örebro · **78**
+- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695475) – Malmö · **78**
 - [Tjäna 35 000 SEK/M](https://haszno.com/hu/allasok/kulso/676383) – Stockholm · **78**
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/676381) – Stockholm · **78**
 - [Tjäna 30 000 SEK/M](https://haszno.com/hu/allasok/kulso/673051) – Malmö · **78**
@@ -382,8 +382,8 @@ Haszno Score: **75**/100
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/541148) – Malmö · **71**
 - [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/541121) – Stockholm · **71**
 - [Tjäna 30 000 SEK/M](https://haszno.com/hu/allasok/kulso/541105) – Stockholm · **71**
-- [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/540977) – Örebro · **73**
-- [Tjäna 50 000 SEK/M](https://haszno.com/hu/allasok/kulso/540973) – Malmö · **73**
+- [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/540977) – Örebro · **71**
+- [Tjäna 50 000 SEK/M](https://haszno.com/hu/allasok/kulso/540973) – Malmö · **71**
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/540971) – Malmö · **73**
 - [Tjäna 50 000 SEK/M](https://haszno.com/hu/allasok/kulso/540965) – Stockholm · **73**
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/540958) – Stockholm · **73**
@@ -679,7 +679,7 @@ Haszno Score: **77**/100
 
 - [Timvikarie till våra fem hunddagis](https://haszno.com/hu/allasok/kulso/578158) – Göteborg · **77**
 
-## GÖTEBORGS KOMMUN (145)
+## GÖTEBORGS KOMMUN (144)
 
 Haszno Score: **70**/100
 
@@ -800,7 +800,6 @@ Haszno Score: **70**/100
 - [Socialförvaltningen Sydväst söker behandlingsassistenter för timvikariat](https://haszno.com/hu/allasok/kulso/574444) – Göteborg · **74**
 - [Sjuksköterskor till kommunal primärvård på Redegatan i Sydväst](https://haszno.com/hu/allasok/kulso/574443) – Göteborg · **69**
 - [Stödpedagog till Elisedals boende med särskild service](https://haszno.com/hu/allasok/kulso/574440) – Göteborg · **69**
-- [Socialsekreterare äldre inom planeringsteam](https://haszno.com/hu/allasok/kulso/574421) – Göteborg · **69**
 - [Stödpedagog till Stortoppsgatans boende med särskild service](https://haszno.com/hu/allasok/kulso/574398) – Göteborg · **69**
 - [Sommarvikarie till boende med särskild service (BmSS) på Styrsö!](https://haszno.com/hu/allasok/kulso/574368) – Göteborg · **74**
 - [Metodutvecklare till Personligt stöd](https://haszno.com/hu/allasok/kulso/574358) – Göteborg · **69**
@@ -1275,7 +1274,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **68**/100
 
-- [Taxiförare](https://haszno.com/hu/allasok/kulso/695478) – Sweden · **68** · 🆕
+- [Taxiförare](https://haszno.com/hu/allasok/kulso/695478) – Sweden · **68**
 
 ## Hansson &amp; Russberg Aktiebolag (2)
 
@@ -1746,7 +1745,7 @@ Haszno Score: **75**/100
 
 - [Senior Sales Engineer, Nordics](https://haszno.com/hu/allasok/kulso/468223) – Sweden · remote · **75**
 
-## Hornbach Byggmarknad AB (11)
+## Hornbach Byggmarknad AB (10)
 
 Haszno Score: **77**/100
 
@@ -1757,7 +1756,6 @@ Haszno Score: **77**/100
 - [Visstid. Kundtjänstmedarbetare HORNBACH Huvudkontor](https://haszno.com/hu/allasok/kulso/590196) – Göteborg · **77**
 - [Visstis. Butiksmedarbetare Godsmottagning 30 tim/veckan 5 mån](https://haszno.com/hu/allasok/kulso/583942) – Sundbyberg · **77**
 - [Gruppledare Trädgårdsavdelningen](https://haszno.com/hu/allasok/kulso/580543) – Göteborg · **77**
-- [Gruppledare Trädgårdsavdelningen](https://haszno.com/hu/allasok/kulso/578154) – Göteborg · **77**
 - [Butiksmedarbetare Projekt-och servicecenter/Varuutlämning 30h/veckan](https://haszno.com/hu/allasok/kulso/578153) – Trollhättan · **75**
 - [PSC/Varuutlämning Heltid](https://haszno.com/hu/allasok/kulso/542432) – Jönköping · **75**
 - [Vikariat. Butiksmedarbetare Golv och Kakel 30 h/vecka](https://haszno.com/hu/allasok/kulso/541935) – Malmö · **75**
@@ -2264,7 +2262,7 @@ Haszno Score: **73**/100
 - [Är du en kökssäljare? Eller sugen på att bli det? IKEA Umeå](https://haszno.com/hu/allasok/kulso/608635) – Umeå · **69**
 - [Driftledare Customer Fulfilment (logistik) sales Co-worker, IKEA Umeå](https://haszno.com/hu/allasok/kulso/608630) – Umeå · **69**
 
-## Ikett Personalpartner AB (64)
+## Ikett Personalpartner AB (63)
 
 Haszno Score: **78**/100
 
@@ -2328,7 +2326,6 @@ Haszno Score: **78**/100
 - [Svarvare sökes till verkstadsföretag i Malmö](https://haszno.com/hu/allasok/kulso/577794) – Malmö · **77**
 - [Svetsare](https://haszno.com/hu/allasok/kulso/577667) – Ljungby · **77**
 - [Fordonselektriker](https://haszno.com/hu/allasok/kulso/577599) – Ronneby · **77**
-- [Lackerare](https://haszno.com/hu/allasok/kulso/575598) – Ljungby · **77**
 - [Lagerarbetare packning](https://haszno.com/hu/allasok/kulso/543098) – Landskrona · **75**
 - [Vi söker en verktygsmakare!](https://haszno.com/hu/allasok/kulso/541515) – Uppsala · **75**
 - [Produktionsassistent sökes till växande företag](https://haszno.com/hu/allasok/kulso/541353) – Landskrona · **75**
@@ -2659,18 +2656,15 @@ Haszno Score: **64**/100
 
 - [Souschef](https://haszno.com/hu/allasok/kulso/701607) – Gislaved · **64**
 
-## Isaksson Byggbemanning AB (8)
+## Isaksson Byggbemanning AB (5)
 
 Haszno Score: **77**/100
 
 - [Snickare Malmö](https://haszno.com/hu/allasok/kulso/610373) – Malmö · **77**
 - [Snickare Helsingborg](https://haszno.com/hu/allasok/kulso/610368) – Helsingborg · **77**
 - [Snickare Göteborg](https://haszno.com/hu/allasok/kulso/610361) – Göteborg · **77**
-- [Snickare Helsingborg](https://haszno.com/hu/allasok/kulso/577678) – Helsingborg · **77**
 - [Arbetsledare Nyproduktion](https://haszno.com/hu/allasok/kulso/577664) – Helsingborg · **77**
 - [Platschef till uppdrag i Helsingborg](https://haszno.com/hu/allasok/kulso/577661) – Helsingborg · **77**
-- [Snickare Göteborg](https://haszno.com/hu/allasok/kulso/577656) – Göteborg · **77**
-- [Snickare Malmö](https://haszno.com/hu/allasok/kulso/577652) – Malmö · **77**
 
 ## Isaksson Rekrytering &amp; Bemanning AB (7)
 
@@ -2702,14 +2696,13 @@ Haszno Score: **75**/100
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/615938) – Luleå · **75**
 - [Systemadministratör](https://haszno.com/hu/allasok/kulso/610307) – Luleå · **75**
 
-## Isolerab AB (4)
+## Isolerab AB (3)
 
 Haszno Score: **75**/100
 
 - [Försäljningschef - Gävle](https://haszno.com/hu/allasok/kulso/610725) – Gävle · **75**
 - [Försäljningschef - Södra Göteborg](https://haszno.com/hu/allasok/kulso/586856) – Göteborg · **75**
 - [Installatör Lösullsisolering C1 / C-körkort - Norrköping](https://haszno.com/hu/allasok/kulso/583736) – Norrköping · **75**
-- [Försäljningschef - Gävle](https://haszno.com/hu/allasok/kulso/575542) – Gävle · **75**
 
 ## ISS Facility Services AB (6)
 
@@ -5468,7 +5461,7 @@ Haszno Score: **67**/100
 - [Luleå stift söker stiftsdiakon](https://haszno.com/hu/allasok/kulso/584229) – Luleå · **67**
 - [Servicekoordinator till Luleå stift](https://haszno.com/hu/allasok/kulso/578200) – Luleå · **67**
 
-## Luleå Tekniska Universitet (31)
+## Luleå Tekniska Universitet (28)
 
 Haszno Score: **70**/100
 
@@ -5492,7 +5485,6 @@ Haszno Score: **70**/100
 - [Postdoc position in Robotics and Artificial Intelligence](https://haszno.com/hu/allasok/kulso/580196) – Luleå · **69**
 - [Postdoktor i robotik och artificiell intelligens](https://haszno.com/hu/allasok/kulso/580104) – Luleå · **69**
 - [Postdoktor i robotik och artificiell intelligens](https://haszno.com/hu/allasok/kulso/577820) – Luleå · **69**
-- [Postdoc position in Robotics and Artificial Intelligence](https://haszno.com/hu/allasok/kulso/577788) – Luleå · **69**
 - [Amanuens för Gruv och berganläggningsteknik](https://haszno.com/hu/allasok/kulso/577742) – Luleå · **69**
 - [Postdoktor i robotik och artificiell intelligens](https://haszno.com/hu/allasok/kulso/577620) – Luleå · **69**
 - [Förste forskningsingenjör i robotik och artificiell intelligens](https://haszno.com/hu/allasok/kulso/575713) – Luleå · **69**
@@ -5501,8 +5493,6 @@ Haszno Score: **70**/100
 - [PhD Student in Robotics and Artificial Intelligence](https://haszno.com/hu/allasok/kulso/575612) – Luleå · **69**
 - [Postdoktor i biokemisk processteknik](https://haszno.com/hu/allasok/kulso/542658) – Luleå · **67**
 - [Postdoc position in Biochemical Process Engineering](https://haszno.com/hu/allasok/kulso/542645) – Luleå · **67**
-- [Doktorand i robotik och artificiell intelligens](https://haszno.com/hu/allasok/kulso/541642) – Luleå · **67**
-- [PhD Student in Robotics and Artificial Intelligence](https://haszno.com/hu/allasok/kulso/541624) – Luleå · **67**
 
 ## Lulebo AB (2)
 
@@ -6024,9 +6014,9 @@ Haszno Score: **64**/100
 
 ## Matti Forsbergs Möbelindustri Aktiebolag (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Möbeltapetserare](https://haszno.com/hu/allasok/kulso/540978) – Sävsjö · **60**
+- [Möbeltapetserare](https://haszno.com/hu/allasok/kulso/540978) – Sävsjö · **58**
 
 ## Mawima Teknik AB (2)
 

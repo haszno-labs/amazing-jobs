@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,493 open jobs · 981 companies · Haszno Score 74/100 · 🆕 57 new in 24 h
+2,491 open jobs · 981 companies · Haszno Score 74/100 · 🆕 49 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (57)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
 
 - [Senior Investor Reporting Fund Industry](https://haszno.com/hu/allasok/kulso/731930) – coni+partner AG – Munich · **82** · 🆕
 - [Mitarbeiter Prozess- und Qualitätsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/731957) – FLC-GROUP – Essen · **69** · 🆕
@@ -46,7 +46,7 @@
 - [Founding Account Executive (DACH)](https://haszno.com/hu/allasok/kulso/707189) – Condukt – Germany · **76** · 🆕
 - [(Senior) M&amp;A Associate (w/m/d)](https://haszno.com/hu/allasok/kulso/707191) – Arsipa GmbH – Homeoffice, Remote · **84** · 🆕
 - [Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)](https://haszno.com/hu/allasok/kulso/707192) – Lamm HR GmbH – Landkreis Bergstraße, Hessen, Deutschland · **90** · 🆕
-- … 17 more, marked 🆕 in the company list (all parts)
+- … 9 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -1158,9 +1158,9 @@ Haszno Score: **75**/100
 
 ## Cashlink (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Compliance Manager (m/w/d) – Fokus MaRisk, Kryptoverwahrgeschäft &amp; Krypto](https://haszno.com/hu/allasok/kulso/538083) – Germany · **65**
+- [Senior Compliance Manager (m/w/d) – Fokus MaRisk, Kryptoverwahrgeschäft &amp; Krypto](https://haszno.com/hu/allasok/kulso/538083) – Germany · **63**
 
 ## Casovia s.r.o. (1)
 
@@ -2036,7 +2036,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Lead Development Representative - German Speaker](https://haszno.com/hu/allasok/kulso/697328) – Germany · **75** · 🆕
+- [Lead Development Representative - German Speaker](https://haszno.com/hu/allasok/kulso/697328) – Germany · **75**
 
 ## Eleve Talent (1)
 
@@ -3368,14 +3368,14 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Marketing Manager (m/w/d) – Performance Marketing, E-Commerce &amp; Content](https://haszno.com/hu/allasok/kulso/697388) – Germany · **70** · 🆕
+- [Marketing Manager (m/w/d) – Performance Marketing, E-Commerce &amp; Content](https://haszno.com/hu/allasok/kulso/697388) – Germany · **70**
 - [Marketing Manager (m/w/d) – Performance Marketing, E-Commerce &amp; Content](https://haszno.com/hu/allasok/kulso/622149) – Berlin, Remote · **76**
 
 ## Jetsupport (1)
 
 Haszno Score: **73**/100
 
-- [Regional Sales Director-Eastern Europe](https://haszno.com/hu/allasok/kulso/707206) – Germany · **73** · 🆕
+- [Regional Sales Director-Eastern Europe](https://haszno.com/hu/allasok/kulso/707206) – Germany · **73**
 
 ## Jobgether (16)
 
@@ -3702,12 +3702,12 @@ Haszno Score: **77**/100
 
 ## Levaris Capital (4)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Telefonvertrieb B2B / Kaltakquise (m/w/d) - M&amp;A - remote](https://haszno.com/hu/allasok/kulso/582892) – Germany · **68**
-- [Werkstudent Sales M&amp;A (m/w/d), remote](https://haszno.com/hu/allasok/kulso/537799) – Berlin, Remote · **67**
-- [Praktikum Sales M&amp;A (m/w/d)](https://haszno.com/hu/allasok/kulso/537798) – Berlin, Remote · **67**
-- [Sales Manager M&amp;A (m/w/d), remote](https://haszno.com/hu/allasok/kulso/537797) – Berlin, Remote · **69**
+- [Werkstudent Sales M&amp;A (m/w/d), remote](https://haszno.com/hu/allasok/kulso/537799) – Berlin, Remote · **65**
+- [Praktikum Sales M&amp;A (m/w/d)](https://haszno.com/hu/allasok/kulso/537798) – Berlin, Remote · **65**
+- [Sales Manager M&amp;A (m/w/d), remote](https://haszno.com/hu/allasok/kulso/537797) – Berlin, Remote · **67**
 
 ## Lever Implementation Training Environment (1)
 
@@ -4131,9 +4131,9 @@ Haszno Score: **76**/100
 
 ## Medi Spa GmbH (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Masseur/in (m/w/d) - Super Verdienst !](https://haszno.com/hu/allasok/kulso/537796) – Dortmund · **75**
+- [Masseur/in (m/w/d) - Super Verdienst !](https://haszno.com/hu/allasok/kulso/537796) – Dortmund · **73**
 
 ## Medialink Communications Consult s.r.o. (1)
 
@@ -4752,8 +4752,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Senior Project Manager (Intralogistics and Robotics)](https://haszno.com/hu/allasok/kulso/707205) – Dortmund · **76** · 🆕
-- [Senior Project Manager (Intralogistics and Robotics)](https://haszno.com/hu/allasok/kulso/707204) – Remote, Remote · **76** · 🆕
+- [Senior Project Manager (Intralogistics and Robotics)](https://haszno.com/hu/allasok/kulso/707205) – Dortmund · **76**
+- [Senior Project Manager (Intralogistics and Robotics)](https://haszno.com/hu/allasok/kulso/707204) – Remote, Remote · **76**
 
 ## Nord Security (1)
 
@@ -5223,12 +5223,11 @@ Haszno Score: **65**/100
 
 - [Account Executive](https://haszno.com/hu/allasok/kulso/513280) – Germany · **65**
 
-## Presales Unleashed GmbH (2)
+## Presales Unleashed GmbH (1)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/568910) – Berlin, Remote · **77**
-- [AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/492221) – Berlin, Remote · **75**
 
 ## prettyTELCO GmbH (2)
 
@@ -5528,12 +5527,11 @@ Haszno Score: **74**/100
 
 - [EVENT MANAGER (w/m/d)](https://haszno.com/hu/allasok/kulso/582639) – Frankfurt am Main · **74**
 
-## Researchgate (2)
+## Researchgate (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Senior Frontend Engineer - React](https://haszno.com/hu/allasok/kulso/731946) – Berlin · **78** · 🆕
-- [Senior Frontend Engineer - React](https://haszno.com/hu/allasok/kulso/573188) – Berlin · **73**
 
 ## resonads GmbH (3)
 
@@ -5809,9 +5807,9 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [UX/UI Designer (m/w/d) – E-Commerce &amp; CRO](https://haszno.com/hu/allasok/kulso/697424) – Germany · **75** · 🆕
-- [Mediengestalter (m/w/d) – Webdesign &amp; E-Commerce](https://haszno.com/hu/allasok/kulso/697418) – Germany · **75** · 🆕
-- [E-Commerce Manager (m/w/d) – Schwerpunkt Design &amp; CRO](https://haszno.com/hu/allasok/kulso/697411) – Germany · **75** · 🆕
+- [UX/UI Designer (m/w/d) – E-Commerce &amp; CRO](https://haszno.com/hu/allasok/kulso/697424) – Germany · **75**
+- [Mediengestalter (m/w/d) – Webdesign &amp; E-Commerce](https://haszno.com/hu/allasok/kulso/697418) – Germany · **75**
+- [E-Commerce Manager (m/w/d) – Schwerpunkt Design &amp; CRO](https://haszno.com/hu/allasok/kulso/697411) – Germany · **75**
 - [E-Commerce Manager (m/w/d) – Schwerpunkt Design &amp; CRO](https://haszno.com/hu/allasok/kulso/609305) – Berlin, Remote · **71**
 - [Mediengestalter (m/w/d) – Webdesign &amp; E-Commerce](https://haszno.com/hu/allasok/kulso/609304) – Berlin, Remote · **71**
 - [UX/UI Designer (m/w/d) – E-Commerce &amp; CRO](https://haszno.com/hu/allasok/kulso/609303) – Berlin, Remote · **71**
@@ -6485,9 +6483,9 @@ Haszno Score: **77**/100
 
 ## Taikonauten GmbH (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Senior UX Researcher (Mensch)](https://haszno.com/hu/allasok/kulso/537800) – Berlin · **74**
+- [Senior UX Researcher (Mensch)](https://haszno.com/hu/allasok/kulso/537800) – Berlin · **72**
 
 ## Taktile (4)
 

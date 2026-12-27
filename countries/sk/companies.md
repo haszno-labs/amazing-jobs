@@ -383,9 +383,9 @@ Haszno Score: **71**/100
 
 ## Adient (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **80**
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **75**
 - [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **75**
 
 ## Adient Slovakia s.r.o. (2)
@@ -1888,7 +1888,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Bratislava · remote · **78** · 🆕
+- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Bratislava · remote · **78**
 - [Inside Sales](https://haszno.com/hu/allasok/kulso/658717) – Bratislava · remote · **76**
 
 ## Atlas Copco s. r. o. (2)
@@ -2007,10 +2007,11 @@ Haszno Score: **69**/100
 - [Vedúci / vedúca servisu osobných vozidiel](https://haszno.com/hu/allasok/kulso/592242) – Rožňavská 28, Ružinov · **65**
 - [Autoklampiar](https://haszno.com/hu/allasok/kulso/566244) – Sadová 11, Spišská Nová Ves-Tarča · **72**
 
-## AUTO EXTRA (1)
+## AUTO EXTRA (2)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
+- [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – Zlaté Moravce · **71** · 🆕
 - [Prijímací technik v autorizovanom servise](https://haszno.com/hu/allasok/kulso/547328) – Továrenská, Zlaté Moravce · **69**
 
 ## Auto Gábriel, s r.o. Košice (1)
@@ -2296,10 +2297,10 @@ Haszno Score: **77**/100
 
 ## Axelera AI (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Technical Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/682985) – Slovakia · remote · **78**
-- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **76**
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **71**
 
 ## AXIS-DENT, s.r.o. (3)
 
@@ -3820,10 +3821,11 @@ Haszno Score: **70**/100
 
 - [Obchodný zástupca/Obchodná zástupkyňa pre Maďarsko (západná časť)](https://haszno.com/hu/allasok/kulso/595158) – Pri Šajbách 1, Bratislava · **70**
 
-## Canonical (9)
+## Canonical (10)
 
 Haszno Score: **81**/100
 
+- [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Košice · remote · **81** · 🆕
 - [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/698636) – Bratislava · remote · **79**
 - [Silicon Alliances Ecosystem Development Manager](https://haszno.com/hu/allasok/kulso/682990) – Bratislava · remote · **81**
 - [Software Alliances Director, EMEA](https://haszno.com/hu/allasok/kulso/682989) – Bratislava · remote · **83**
@@ -4778,10 +4780,11 @@ Haszno Score: **75**/100
 
 - [Farmaceut/ka](https://haszno.com/hu/allasok/kulso/554935) – Gbelce · **75**
 
-## Convatec (1)
+## Convatec (2)
 
-Haszno Score: **61**/100
+Haszno Score: **69**/100
 
+- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **76**
 - [Technician I](https://haszno.com/hu/allasok/kulso/461706) – Slovakia · **61**
 
 ## CoolPeople s. r. o. (1)
@@ -4905,10 +4908,11 @@ Haszno Score: **68**/100
 
 - [Skladník/ skladníčka - Expedient/Expedientka](https://haszno.com/hu/allasok/kulso/582501) – Dubnica nad Váhom · **68**
 
-## Covestro (3)
+## Covestro (4)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **74** · 🆕
 - [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **76**
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **67**
 - [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **69**
@@ -5361,11 +5365,11 @@ Haszno Score: **72**/100
 
 ## Danfoss (6)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **78**
-- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **80**
-- [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **78**
+- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **75**
+- [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **73**
 - [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **75**
 - [Logistics Specialist](https://haszno.com/hu/allasok/kulso/539813) – Slovakia · **65**
 - [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/539809) – Slovakia · **63**
@@ -7333,9 +7337,3 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **70**
-
-## EQUINOX, s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [Obchodno-technický(á) pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/585825) – Kremnička 3, Banská Bystrica · **72**

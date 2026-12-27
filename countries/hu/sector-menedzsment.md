@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-557 open jobs · 344 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+558 open jobs · 344 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -749,10 +749,10 @@ Haszno Score: **77**/100
 
 ## Foundever Magyarország Kft. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Bulgarian Customer Advisor](https://haszno.com/hu/allasok/kulso/426248) – Budapest · **78**
-- [Danish Customer Advisor](https://haszno.com/hu/allasok/kulso/426246) – Budapest · **76**
+- [Danish Customer Advisor](https://haszno.com/hu/allasok/kulso/426246) – Budapest · **73**
 - [Finnish Customer Advisor](https://haszno.com/hu/allasok/kulso/324449) – Budapest · **73**
 - [Croatian &amp; Slovenian Customer Advisor](https://haszno.com/hu/allasok/kulso/276679) – Budapest · **73**
 
@@ -925,10 +925,10 @@ Haszno Score: **68**/100
 
 ## Humanfield Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [NPI projektmenedzser](https://haszno.com/hu/allasok/kulso/324261) – Hungary · **75**
-- [Szarvasmarha szakmai menedzser](https://haszno.com/hu/allasok/kulso/185694) – Hungary · **70**
+- [Szarvasmarha szakmai menedzser](https://haszno.com/hu/allasok/kulso/185694) – Hungary · **66**
 
 ## Humania Hrs Group Zrt. (2)
 
@@ -1259,12 +1259,12 @@ Haszno Score: **84**/100
 
 ## Mbh Bank Nyrt. (15)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Univerzális tanácsadó - Gödöllő](https://haszno.com/hu/allasok/kulso/678549) – Gödöllő · **88**
 - [Univerzális tanácsadó - Nagyatád](https://haszno.com/hu/allasok/kulso/589154) – Nagyatad · **83**
 - [Univerzális tanácsadó - Hajdúsámson](https://haszno.com/hu/allasok/kulso/589153) – Hajdusamson · **83**
-- [Univerzális tanácsadó - Kisbér](https://haszno.com/hu/allasok/kulso/546222) – Kisber · **83**
+- [Univerzális tanácsadó - Kisbér](https://haszno.com/hu/allasok/kulso/546222) – Kisber · **81**
 - [Univerzális tanácsadó - Kapuvár](https://haszno.com/hu/allasok/kulso/546173) – Kapuvar · **88**
 - [Mikro- és kisvállalati specialista - Székesfehérvár](https://haszno.com/hu/allasok/kulso/546161) – Székesfehérvár · **88**
 - [Mikro- és kisvállalati specialista - Paks](https://haszno.com/hu/allasok/kulso/491015) – Paks · **86**
@@ -1272,7 +1272,7 @@ Haszno Score: **82**/100
 - [Univerzális tanácsadó - Hajdúböszörmény](https://haszno.com/hu/allasok/kulso/426099) – Hajdúböszörmény · **86**
 - [Fiókvezető - Hajdúböszörmény, Balmazújváros](https://haszno.com/hu/allasok/kulso/392317) – Hajdúböszörmény · **83**
 - [Mikro- és kisvállalati specialista - Szekszárd](https://haszno.com/hu/allasok/kulso/341225) – Szekszárd · **83**
-- [Kockázatkezelési Modellezési Elemző](https://haszno.com/hu/allasok/kulso/192972) – Hungary · **70**
+- [Kockázatkezelési Modellezési Elemző](https://haszno.com/hu/allasok/kulso/192972) – Hungary · **66**
 - [MFB Pont Specialista - Rákoskeresztúr](https://haszno.com/hu/allasok/kulso/178428) – Hungary · **74**
 - [Univerzális tanácsadó - Gyömrő](https://haszno.com/hu/allasok/kulso/171062) – Gyömrő · **74**
 - [Univerzális tanácsadó - Debrecen, Vár fiók](https://haszno.com/hu/allasok/kulso/157104) – Debrecen · **74**
@@ -1310,10 +1310,11 @@ Haszno Score: **75**/100
 
 - [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Kecskemét · **75**
 
-## Mind-Diák Iskolaszövetkezet (14)
+## Mind-Diák Iskolaszövetkezet (15)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Projektadminisztrációs gyakornok – Budapest XXII.](https://haszno.com/hu/allasok/kulso/736479) – Budapest XXII. kerület · **88**
 - [Vezetői és projektasszisztens – Budapest VI.](https://haszno.com/hu/allasok/kulso/709969) – Budapest VI. kerület · **88**
 - [Junior Business Analyst gyakornok – Budapest](https://haszno.com/hu/allasok/kulso/709959) – Budapest · **88**
 - [Üzleti folyamatokat támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/641843) – Taksony · **85**
@@ -2114,9 +2115,9 @@ Haszno Score: **80**/100
 
 ## Valeo Auto Electric Magyarország Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Veszprém · **83**
+- [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Veszprém · **81**
 
 ## Városgazda XVIII. kerület Nonprofit Zrt. (1)
 

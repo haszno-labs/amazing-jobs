@@ -1,6 +1,6 @@
 # Taiwan – Tajvan
 
-9 open jobs · 7 companies · Haszno Score 71/100
+9 open jobs · 7 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,9 +37,9 @@ Haszno Score: **74**/100
 
 ## Motive (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Manufacture Quality Engineer](https://haszno.com/hu/allasok/kulso/423399) – Taiwan · **70**
+- [Manufacture Quality Engineer](https://haszno.com/hu/allasok/kulso/423399) – Taiwan · **67**
 
 ## Salesforce (2)
 

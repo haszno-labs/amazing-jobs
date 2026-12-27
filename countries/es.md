@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-232 open jobs · 112 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+232 open jobs · 112 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [AI Automation Engineer (m/w) - Agentic AI &amp; Workflow &amp; Automation](https://haszno.com/hu/allasok/kulso/709955) – RIB Software – Madrid, Community of Madrid, Spain · remote · **71** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Mindrift – Spain · **77** · 🆕
@@ -12,7 +12,6 @@
 - [Product Designer UX/UI \| Jungle Design Industries](https://haszno.com/hu/allasok/kulso/707453) – JUNGLE 21, S.A. – Spain · **70** · 🆕
 - [ES - Coordinadores/as Locales](https://haszno.com/hu/allasok/kulso/697244) – WEP – Spain · **70** · 🆕
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/697303) – Open Assessment Technologies – Spain · **73** · 🆕
-- [Docente de Emprendimiento y Elaboración de Planes de Empresa – Aula Virtual](https://haszno.com/hu/allasok/kulso/697316) – Grupo Euroformac – Spain · **70** · 🆕
 
 ## 1NCE (1)
 
@@ -299,7 +298,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Docente de Emprendimiento y Elaboración de Planes de Empresa – Aula Virtual](https://haszno.com/hu/allasok/kulso/697316) – Spain · **70** · 🆕
+- [Docente de Emprendimiento y Elaboración de Planes de Empresa – Aula Virtual](https://haszno.com/hu/allasok/kulso/697316) – Spain · **70**
 
 ## Grupo NS (2)
 

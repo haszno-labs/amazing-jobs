@@ -47,10 +47,10 @@ Haszno Score: **88**/100
 
 ## Menton Jobs Kft. (2)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/589193) – Komárom · **83**
-- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/546223) – Komárom · **88**
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/546223) – Komárom · **86**
 
 ## Profession Hu Kft. (1)
 

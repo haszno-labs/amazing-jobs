@@ -1,27 +1,27 @@
 # Hungary – Magyarország
 
-4,523 open jobs · 1,813 companies · Haszno Score 77/100 · 🆕 91 new in 24 h
+4,523 open jobs · 1,813 companies · Haszno Score 77/100 · 🆕 87 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,583)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,571)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,588 | 30 |
+| [Budapest](hu/city-budapest.md) | 1,590 | 30 |
 | [Debrecen](hu/city-debrecen.md) | 116 | 7 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 83 | 4 |
 | [Győr](hu/city-gyor.md) | 69 | 1 |
 | [Miskolc](hu/city-miskolc.md) | 66 |  |
 | [Kecskemét](hu/city-kecskemet.md) | 52 | 1 |
 | [Budaörs](hu/city-budaors.md) | 49 | 1 |
-| [Veszprém](hu/city-veszprem.md) | 44 | 5 |
+| [Veszprém](hu/city-veszprem.md) | 44 | 4 |
 | [Szeged](hu/city-szeged.md) | 43 |  |
 | [Pécs](hu/city-pecs.md) | 41 | 1 |
-| [Nyíregyháza](hu/city-nyiregyhaza.md) | 38 | 1 |
+| [Nyíregyháza](hu/city-nyiregyhaza.md) | 38 |  |
 | [Zalaegerszeg](hu/city-zalaegerszeg.md) | 37 |  |
 | [Hatvan](hu/city-hatvan.md) | 34 |  |
 | [Szolnok](hu/city-szolnok.md) | 28 | 1 |
@@ -41,23 +41,23 @@
 | [Budapest XIII.](hu/city-budapest-xiii.md) | 16 |  |
 | [Paks](hu/city-paks.md) | 15 |  |
 | [Veresegyház](hu/city-veresegyhaz.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 1,011 | 26 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 915 | 11 |
+| [Other places – Többi település](hu/city-other.md) | 1,011 | 24 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 913 | 11 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 610 | 1 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 557 | 9 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 612 | 1 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 558 | 9 |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 459 | 5 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 393 | 8 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 378 | 13 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 391 | 8 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 378 | 12 |
 | [IT](hu/sector-it.md) | 377 | 8 |
-| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 350 | 2 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 309 | 7 |
+| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 350 | 1 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 310 | 6 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 292 | 4 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 226 | 4 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 226 | 3 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 191 | 3 |
 | [Marketing](hu/sector-marketing.md) | 176 | 3 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 171 | 5 |
@@ -71,7 +71,7 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 24 |  |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (91)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (87)
 
 - [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/735382) – Shapr3D – Budapest · **74** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Valeo – Veszprém · **80** · 🆕
@@ -113,4 +113,4 @@
 - [AI Safety Evaluator – German (Budapest, Hungary)](https://haszno.com/hu/allasok/kulso/709436) – Deccan AI – Budapest · remote · **78** · 🆕
 - [AI Safety Evaluator – French](https://haszno.com/hu/allasok/kulso/709435) – Deccan AI – Hungary · remote · **78** · 🆕
 - [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – CATL Debrecen – Debrecen · **76** · 🆕
-- … 51 more, marked 🆕 in [the company list](hu/companies.md)
+- … 47 more, marked 🆕 in [the company list](hu/companies.md)

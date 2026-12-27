@@ -1,6 +1,6 @@
 # Michalovce · Slovakia – Szlovákia
 
-38 open jobs · 28 companies · Haszno Score 73/100
+39 open jobs · 29 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,6 +15,12 @@ Haszno Score: **62**/100
 Haszno Score: **74**/100
 
 - [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/581878) – Michalovce · **74**
+
+## Convatec (1)
+
+Haszno Score: **76**/100
+
+- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **76**
 
 ## ELEKTROCONNECT, s.r.o. (1)
 

@@ -1,13 +1,12 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-350 open jobs · 242 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+350 open jobs · 242 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [HR generalista](https://haszno.com/hu/allasok/kulso/703593) – Beck And Partners Kft. – Rétság · **85** · 🆕
-- [Back Office és adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/703639) – Axpel Composite Hungary Kft. – Nyíregyháza · **86** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -80,7 +79,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **86**/100
 
-- [Back Office és adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/703639) – Nyíregyháza · **86** · 🆕
+- [Back Office és adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/703639) – Nyíregyháza · **86**
 
 ## Ayvens (1)
 
@@ -600,9 +599,9 @@ Haszno Score: **77**/100
 
 ## Hc Linear Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Vezetői asszisztens és irodai koordinátor](https://haszno.com/hu/allasok/kulso/434474) – Pécs · **81**
+- [Vezetői asszisztens és irodai koordinátor](https://haszno.com/hu/allasok/kulso/434474) – Pécs · **78**
 
 ## Hell Energy Magyarország Kft. (1)
 
@@ -1196,11 +1195,11 @@ Haszno Score: **90**/100
 
 ## Prohuman Zrt. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/571922) – Budapest · **83**
 - [FM Adminisztrátor](https://haszno.com/hu/allasok/kulso/475705) – Hungary · **73**
-- [Jogi előadó](https://haszno.com/hu/allasok/kulso/192939) – Budapest · **78**
+- [Jogi előadó](https://haszno.com/hu/allasok/kulso/192939) – Budapest · **74**
 - [Toborzó](https://haszno.com/hu/allasok/kulso/178489) – Hatvan · **74**
 
 ## Quickborn Consulting Hungary Kft. (2)

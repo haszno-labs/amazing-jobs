@@ -48,9 +48,9 @@ Haszno Score: **76**/100
 
 ## Armada (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Manufacturing Operations Manager- Modular Data Centers](https://haszno.com/hu/allasok/kulso/426959) – Ireland · remote · **75**
+- [Manufacturing Operations Manager- Modular Data Centers](https://haszno.com/hu/allasok/kulso/426959) – Ireland · remote · **72**
 
 ## Astronomer (1)
 

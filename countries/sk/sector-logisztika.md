@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-141 open jobs · 102 companies · Haszno Score 75/100
+142 open jobs · 103 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -78,6 +78,12 @@ Haszno Score: **81**/100
 
 - [WMS/JIS Training and Implementation Specialist- Automotive Logistics](https://haszno.com/hu/allasok/kulso/578880) – Trnava · **82**
 - [Procurement Manager (Road Transport)](https://haszno.com/hu/allasok/kulso/576512) – Trnava · **79**
+
+## Convatec (1)
+
+Haszno Score: **76**/100
+
+- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **76**
 
 ## Copo Slovakia s.r.o. (1)
 

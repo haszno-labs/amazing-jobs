@@ -1,16 +1,15 @@
 # Netherlands – Hollandia
 
-174 open jobs · 64 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+174 open jobs · 64 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Grafana Labs – Netherlands · remote · **80** · 🆕
 - [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Exotec – Netherlands · **75** · 🆕
 - [HR Operations Manager](https://haszno.com/hu/allasok/kulso/697291) – Exotec – Netherlands · **75** · 🆕
 - [Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX](https://haszno.com/hu/allasok/kulso/697290) – Exotec – Netherlands · **75** · 🆕
-- [Freelance E-Commerce Operations &amp; AI Manager - 25-30h/week](https://haszno.com/hu/allasok/kulso/697420) – Time to Hire – Netherlands · **70** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -84,7 +83,7 @@ Haszno Score: **75**/100
 Haszno Score: **74**/100
 
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/569182) – Netherlands · **72**
-- [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/538086) – Netherlands · **72**
+- [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/538086) – Netherlands · **70**
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/524901) – Netherlands · remote · **78**
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/508445) – Netherlands · remote · **75**
 
@@ -421,7 +420,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **70**/100
 
-- [Freelance E-Commerce Operations &amp; AI Manager - 25-30h/week](https://haszno.com/hu/allasok/kulso/697420) – Netherlands · **70** · 🆕
+- [Freelance E-Commerce Operations &amp; AI Manager - 25-30h/week](https://haszno.com/hu/allasok/kulso/697420) – Netherlands · **70**
 
 ## Umbrellia s. r. o. (1)
 

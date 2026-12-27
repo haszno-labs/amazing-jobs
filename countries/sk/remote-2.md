@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,361 open jobs · 1,247 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
+3,351 open jobs · 1,246 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -258,9 +258,9 @@ Haszno Score: **69**/100
 
 - [Corporate Development – M&amp;A Origination and Founder Relationships](https://haszno.com/hu/allasok/kulso/1727) – remote · **69**
 
-## Volga Partners (12)
+## Volga Partners (9)
 
-Haszno Score: **72**/100
+Haszno Score: **76**/100
 
 - [Slovenian L2 Expertise \| AI Language Specialist](https://haszno.com/hu/allasok/kulso/664629) – remote · **84**
 - [AI Language Specialist \| Danish L2 Expertise](https://haszno.com/hu/allasok/kulso/394066) – remote · **79**
@@ -271,9 +271,6 @@ Haszno Score: **72**/100
 - [AI Evaluators, T1 \| Manufacturing SME \| Engineers, Inventory Clerks, Supervisors](https://haszno.com/hu/allasok/kulso/276705) – remote · **67**
 - [AI Evaluators, T1 \| Finance &amp; Insurance SME - Customer Service Reps](https://haszno.com/hu/allasok/kulso/276694) – remote · **75**
 - [U.S. Gov. SME - AI Evaluator \| T1 (others)](https://haszno.com/hu/allasok/kulso/274062) – remote · **75**
-- [Mainland China Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator (US)](https://haszno.com/hu/allasok/kulso/191203) – remote · **60**
-- [Mainland China Corporate &amp; Regulatory Legal Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/188949) – remote · **60**
-- [Mainland China Labor &amp; Payroll Compliance Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/187675) – remote · **60**
 
 ## Volt Management Services Limited (1)
 
@@ -480,7 +477,7 @@ Haszno Score: **77**/100
 - [Senior Roaming Engineer](https://haszno.com/hu/allasok/kulso/567846) – remote · **81**
 - [Network Deployment &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/567840) – remote · **81**
 - [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/551694) – remote · **81**
-- [Market Services Customer Technical Project Manager](https://haszno.com/hu/allasok/kulso/538196) – remote · **83**
+- [Market Services Customer Technical Project Manager](https://haszno.com/hu/allasok/kulso/538196) – remote · **81**
 - [Senior PHP Symfony Developer](https://haszno.com/hu/allasok/kulso/531870) – remote · **76**
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/403577) – remote · **78**
 - [Subscriber Management - Integration Engineer](https://haszno.com/hu/allasok/kulso/394059) – remote · **78**
@@ -574,9 +571,9 @@ Haszno Score: **76**/100
 
 ## World Organization of the Scout Movement (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Officer, Project Management and Membership Development (maternity cover)](https://haszno.com/hu/allasok/kulso/536256) – remote · **71**
+- [Officer, Project Management and Membership Development (maternity cover)](https://haszno.com/hu/allasok/kulso/536256) – remote · **73**
 
 ## Worldwide Clinical Trials (6)
 

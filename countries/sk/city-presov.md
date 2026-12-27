@@ -676,10 +676,10 @@ Haszno Score: **72**/100
 
 ## UNIQA Group Services (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
 - [Referent/ka administratívy s nemeckým jazykom na úrovni B2 v Prešove](https://haszno.com/hu/allasok/kulso/556040) – Prešov · **64**
-- [Senior Consultant – Tungsten TotalAgility \| Fully remote \| 13th salary](https://haszno.com/hu/allasok/kulso/552195) – Prešov · remote · **73**
+- [Senior Consultant – Tungsten TotalAgility \| Fully remote \| 13th salary](https://haszno.com/hu/allasok/kulso/552195) – Prešov · remote · **78**
 
 ## Viera - Láska - Nádej, o.z. (1)
 

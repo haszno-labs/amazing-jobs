@@ -800,9 +800,9 @@ Haszno Score: **62**/100
 
 ## Msb Met Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Villamos üzemmérnök](https://haszno.com/hu/allasok/kulso/546314) – Balatonfüred · **73**
+- [Villamos üzemmérnök](https://haszno.com/hu/allasok/kulso/546314) – Balatonfüred · **71**
 
 ## MŰISZ Iskolaszövetkezet (7)
 

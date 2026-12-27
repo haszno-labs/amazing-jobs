@@ -1,17 +1,16 @@
 # India
 
-320 open jobs · 213 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+321 open jobs · 214 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – EXL – Noida, Uttar Pradesh, India · **74** · 🆕
 - [Senior Manager - Data Privacy &amp; Protection](https://haszno.com/hu/allasok/kulso/715333) – CoinDCX – Bengaluru, Karnataka, India · **73** · 🆕
 - [Airline Account Manager](https://haszno.com/hu/allasok/kulso/707397) – Freightos – India · **73** · 🆕
 - [Coupa Consultant](https://haszno.com/hu/allasok/kulso/707423) – Seisiunanalytics – India · **73** · 🆕
 - [Finance Executive (Work from Home) - JW Marriott Bengaluru Prestige Golfshire Re](https://haszno.com/hu/allasok/kulso/707428) – Marriott International – India · **78** · 🆕
-- [Video &amp; Image Curation Intern](https://haszno.com/hu/allasok/kulso/697392) – Unravel Technologies – India · **70** · 🆕
 
 ## 30 Sundays (1)
 
@@ -417,18 +416,18 @@ Haszno Score: **68**/100
 
 ## EXL (10)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – Noida, Uttar Pradesh, India · **74** · 🆕
 - [3628804-Executives](https://haszno.com/hu/allasok/kulso/715328) – Kochi, Kerala, India · **74**
 - [1984776-Manager](https://haszno.com/hu/allasok/kulso/685109) – Gurugram, Haryana, India · **72**
-- [Manager - Account Management](https://haszno.com/hu/allasok/kulso/538187) – India · **70**
-- [Treasury- A2](https://haszno.com/hu/allasok/kulso/538164) – India · **70**
-- [Senior Manager](https://haszno.com/hu/allasok/kulso/538151) – India · **70**
-- [Offshore Data Modeler](https://haszno.com/hu/allasok/kulso/538120) – India · **70**
-- [Business Analyst Offshore](https://haszno.com/hu/allasok/kulso/538119) – India · **70**
-- [Offshore Delivery Lead](https://haszno.com/hu/allasok/kulso/538116) – India · **70**
-- [Senior Executive](https://haszno.com/hu/allasok/kulso/538107) – India · **70**
+- [Manager - Account Management](https://haszno.com/hu/allasok/kulso/538187) – India · **68**
+- [Treasury- A2](https://haszno.com/hu/allasok/kulso/538164) – India · **68**
+- [Senior Manager](https://haszno.com/hu/allasok/kulso/538151) – India · **68**
+- [Offshore Data Modeler](https://haszno.com/hu/allasok/kulso/538120) – India · **68**
+- [Business Analyst Offshore](https://haszno.com/hu/allasok/kulso/538119) – India · **68**
+- [Offshore Delivery Lead](https://haszno.com/hu/allasok/kulso/538116) – India · **68**
+- [Senior Executive](https://haszno.com/hu/allasok/kulso/538107) – India · **68**
 
 ## EY (2)
 
@@ -531,11 +530,11 @@ Haszno Score: **65**/100
 
 ## GitLab (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/609621) – India · **75**
 - [Staff Software Engineer, AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/602797) – India · **75**
-- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – Bengaluru, Karnataka, India · remote · **81**
+- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – Bengaluru, Karnataka, India · remote · **76**
 
 ## Give (1)
 
@@ -1070,10 +1069,10 @@ Haszno Score: **76**/100
 
 ## RWS Group (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Search Engine Evaluator - Hindi (India)](https://haszno.com/hu/allasok/kulso/647954) – India · **77**
-- [AI Language Evaluators - Tamil (India)](https://haszno.com/hu/allasok/kulso/538084) – India · **72**
+- [AI Language Evaluators - Tamil (India)](https://haszno.com/hu/allasok/kulso/538084) – India · **70**
 
 ## Saaki Argus and Averil Consulting (1)
 
@@ -1293,7 +1292,13 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Video &amp; Image Curation Intern](https://haszno.com/hu/allasok/kulso/697392) – India · **70** · 🆕
+- [Video &amp; Image Curation Intern](https://haszno.com/hu/allasok/kulso/697392) – India · **70**
+
+## Uplers (1)
+
+Haszno Score: **75**/100
+
+- [Founding Full-Stack AI Engineer](https://haszno.com/hu/allasok/kulso/736475) – India · remote · **75**
 
 ## UST (1)
 

@@ -78,9 +78,9 @@ Haszno Score: **83**/100
 
 ## Bg Distribution Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Orvos és patikalátogató](https://haszno.com/hu/allasok/kulso/426123) – Hungary · **70**
+- [Orvos és patikalátogató](https://haszno.com/hu/allasok/kulso/426123) – Hungary · **67**
 
 ## Biogastro Kft. (1)
 

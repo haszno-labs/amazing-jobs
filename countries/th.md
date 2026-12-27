@@ -66,9 +66,9 @@ Haszno Score: **65**/100
 
 ## Rippling (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **68**
+- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **66**
 
 ## Strada Inc. (1)
 

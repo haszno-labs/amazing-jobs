@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-27 open jobs · 25 companies · Haszno Score 72/100
+27 open jobs · 25 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **60**/100
 
 ## Bain &amp; Company (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **74**
+- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **76**
 
 ## Binance (1)
 
@@ -68,9 +68,9 @@ Haszno Score: **69**/100
 
 ## DataRobot (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **74**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **69**
 
 ## Emirates Airlines (1)
 

@@ -1,14 +1,13 @@
 # Australia – Ausztrália
 
-91 open jobs · 64 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+92 open jobs · 65 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Jamf – Australia · remote · **78** · 🆕
 - [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Deloitte – Brisbane, Queensland, Australia · **76** · 🆕
-- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/706479) – Zscaler – Australia · remote · **85** · 🆕
 
 ## Actian (1)
 
@@ -159,9 +158,9 @@ Haszno Score: **75**/100
 
 ## EXL (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – Australia · **70**
+- [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – Australia · **68**
 
 ## ExtraHop (1)
 
@@ -308,6 +307,12 @@ Haszno Score: **68**/100
 - [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **68**
 - [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **68**
 
+## Scyne Advisory (1)
+
+Haszno Score: **71**/100
+
+- [AI Product Developer - Senior Associate / Manager](https://haszno.com/hu/allasok/kulso/736473) – Melbourne, Victoria, Australia · **71**
+
 ## ShiftCare (1)
 
 Haszno Score: **65**/100
@@ -417,6 +422,6 @@ Haszno Score: **76**/100
 
 Haszno Score: **83**/100
 
-- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/706479) – Australia · remote · **85** · 🆕
+- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/706479) – Australia · remote · **85**
 - [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Australia · remote · **85**
 - [Account Executive](https://haszno.com/hu/allasok/kulso/520851) – Australia · remote · **78**

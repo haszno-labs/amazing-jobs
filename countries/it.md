@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,173 open jobs · 1,088 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
+4,172 open jobs · 1,088 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6535,7 +6535,7 @@ Haszno Score: **60**/100
 - [SALES ENGINEER JUNIOR](https://haszno.com/hu/allasok/kulso/549227) – Modena (MO) · **58**
 - [UN/A ADDETTO/A AL PICKING SETTORE ABBIGLIAMENTO - CATEGORIA PROTETTA L.68/99](https://haszno.com/hu/allasok/kulso/548875) – Formigine (MO) · **60**
 
-## Orienta Filiale di Padova (19)
+## Orienta Filiale di Padova (18)
 
 Haszno Score: **64**/100
 
@@ -6555,7 +6555,6 @@ Haszno Score: **64**/100
 - [HR RECRUITER - STAGE](https://haszno.com/hu/allasok/kulso/614187) – Padova (PD) · **66**
 - [TIROCINIO TPV PSICOLOGIA - HR RECRUITING](https://haszno.com/hu/allasok/kulso/613795) – Padova (PD) · **66**
 - [TECNICO DI CANTIERE - SICUREZZA E CONTROLLI](https://haszno.com/hu/allasok/kulso/613794) – Montebelluna (TV) · **66**
-- [TECNICO DI CANTIERE - SICUREZZA E CONTROLLI](https://haszno.com/hu/allasok/kulso/566035) – Montebelluna (TV) · **64**
 - [RESPONSABILE OFFICINA](https://haszno.com/hu/allasok/kulso/566034) – Selvazzano Dentro (PD) · **64**
 - [IMPIEGATO/A - CAT. PROTETTA](https://haszno.com/hu/allasok/kulso/556758) – Rubano (PD) · **55**
 

@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,606 open jobs · 6,742 companies · Haszno Score 72/100 · 🆕 138 new in 24 h
+9,606 open jobs · 6,742 companies · Haszno Score 72/100 · 🆕 85 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (138)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (85)
 
 - [Frontier AI Engineer](https://haszno.com/hu/allasok/kulso/719251) – Postman – Seattle, WA · **74** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/708723) – Adonis – New York, NY · **75** · 🆕
@@ -48,7 +48,7 @@
 - [Cloud Network Engineer](https://haszno.com/hu/allasok/kulso/707564) – Leidos – United States · **77** · 🆕
 - [Senior Solution Engineer – Simulation and 3D, US](https://haszno.com/hu/allasok/kulso/707567) – Blackshark.ai – United States · **70** · 🆕
 - [Systems Administrator (Senior)](https://haszno.com/hu/allasok/kulso/707573) – Leidos – United States · **77** · 🆕
-- … 98 more, marked 🆕 in the company list (all parts)
+- … 45 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -721,11 +721,11 @@ Haszno Score: **81**/100
 Haszno Score: **74**/100
 
 - [Talent &amp; Workforce Industry &amp; Process Advisor Manager, Health Industry](https://haszno.com/hu/allasok/kulso/707400) – United States · **77** · 🆕
-- [SAP S/4 Record-to-Report (R2R) Consultant - Utilities](https://haszno.com/hu/allasok/kulso/697370) – United States · **77** · 🆕
-- [SAP Analytics Cloud (SAC) Planning &amp; Datasphere Consultant](https://haszno.com/hu/allasok/kulso/697369) – United States · **77** · 🆕
-- [Kinaxis Planning Solution Consultant - Consumer Goods](https://haszno.com/hu/allasok/kulso/697368) – United States · **77** · 🆕
-- [SAP IS-U ABAP Developer Consultant - Resources/Utilities](https://haszno.com/hu/allasok/kulso/697367) – United States · **77** · 🆕
-- [SAP Business Data Cloud (BDC) Consultant](https://haszno.com/hu/allasok/kulso/697307) – United States · **77** · 🆕
+- [SAP S/4 Record-to-Report (R2R) Consultant - Utilities](https://haszno.com/hu/allasok/kulso/697370) – United States · **77**
+- [SAP Analytics Cloud (SAC) Planning &amp; Datasphere Consultant](https://haszno.com/hu/allasok/kulso/697369) – United States · **77**
+- [Kinaxis Planning Solution Consultant - Consumer Goods](https://haszno.com/hu/allasok/kulso/697368) – United States · **77**
+- [SAP IS-U ABAP Developer Consultant - Resources/Utilities](https://haszno.com/hu/allasok/kulso/697367) – United States · **77**
+- [SAP Business Data Cloud (BDC) Consultant](https://haszno.com/hu/allasok/kulso/697307) – United States · **77**
 - [SAP Development Consultant - Resources/Energy](https://haszno.com/hu/allasok/kulso/697302) – United States · **77** · 🆕
 - [SAP Finance Specialist/Consultant - Energy](https://haszno.com/hu/allasok/kulso/697294) – United States · **77** · 🆕
 - [SAP SLO (DMLT, SNP, SLT) Consultant](https://haszno.com/hu/allasok/kulso/697288) – United States · **77** · 🆕
@@ -1758,10 +1758,10 @@ Haszno Score: **64**/100
 
 ## Ambient Enterprises (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Service Technician - Traveling](https://haszno.com/hu/allasok/kulso/538096) – United States · **68**
-- [D365 Solutions Architect](https://haszno.com/hu/allasok/kulso/538080) – United States · **68**
+- [Service Technician - Traveling](https://haszno.com/hu/allasok/kulso/538096) – United States · **66**
+- [D365 Solutions Architect](https://haszno.com/hu/allasok/kulso/538080) – United States · **66**
 
 ## Amentum (2)
 
@@ -2236,12 +2236,12 @@ Haszno Score: **75**/100
 - [Insurance Service Representative - Work From Home](https://haszno.com/hu/allasok/kulso/707424) – United States · **75** · 🆕
 - [Remote Client Enrollment Advisor](https://haszno.com/hu/allasok/kulso/707420) – United States · **75** · 🆕
 - [Part-Time Policy Enrollment Specialist - Work From Home](https://haszno.com/hu/allasok/kulso/707412) – United States · **75** · 🆕
-- [Member Engagement Specialist - Work From Home](https://haszno.com/hu/allasok/kulso/697429) – United States · **75** · 🆕
-- [Remote Client Intake Specialist](https://haszno.com/hu/allasok/kulso/697426) – United States · **75** · 🆕
-- [Remote Family Benefits Consultant](https://haszno.com/hu/allasok/kulso/697414) – United States · **75** · 🆕
-- [Remote Client Services Representative \| Flexible Schedule](https://haszno.com/hu/allasok/kulso/697393) – United States · **75** · 🆕
-- [Part-Time Client Care Specialist - Remote](https://haszno.com/hu/allasok/kulso/697378) – United States · **75** · 🆕
-- [Part-Time Family Services Advisor - Work From Home](https://haszno.com/hu/allasok/kulso/697332) – United States · **75** · 🆕
+- [Member Engagement Specialist - Work From Home](https://haszno.com/hu/allasok/kulso/697429) – United States · **75**
+- [Remote Client Intake Specialist](https://haszno.com/hu/allasok/kulso/697426) – United States · **75**
+- [Remote Family Benefits Consultant](https://haszno.com/hu/allasok/kulso/697414) – United States · **75**
+- [Remote Client Services Representative \| Flexible Schedule](https://haszno.com/hu/allasok/kulso/697393) – United States · **75**
+- [Part-Time Client Care Specialist - Remote](https://haszno.com/hu/allasok/kulso/697378) – United States · **75**
+- [Part-Time Family Services Advisor - Work From Home](https://haszno.com/hu/allasok/kulso/697332) – United States · **75**
 - [New Member Onboarding Specialist - Remote](https://haszno.com/hu/allasok/kulso/697258) – United States · **75** · 🆕
 - [Part-Time Client Experience Specialist - Remote](https://haszno.com/hu/allasok/kulso/697255) – United States · **75** · 🆕
 - [Part-Time Remote Enrollment Advisor](https://haszno.com/hu/allasok/kulso/697253) – United States · **75** · 🆕
@@ -2538,7 +2538,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Resume Sourcer](https://haszno.com/hu/allasok/kulso/697375) – United States · **70** · 🆕
+- [Resume Sourcer](https://haszno.com/hu/allasok/kulso/697375) – United States · **70**
 
 ## Arine (1)
 
@@ -2689,9 +2689,9 @@ Haszno Score: **74**/100
 
 ## Asahi Beer USA (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Commercial Strategy and Planning Director](https://haszno.com/hu/allasok/kulso/538100) – United States · **65**
+- [Commercial Strategy and Planning Director](https://haszno.com/hu/allasok/kulso/538100) – United States · **63**
 
 ## Asahi Kasei (1)
 
@@ -3226,7 +3226,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Sales Manager (Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/697318) – United States · **73** · 🆕
+- [Sales Manager (Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/697318) – United States · **73**
 
 ## B2C (1)
 
@@ -3292,9 +3292,9 @@ Haszno Score: **79**/100
 
 ## Bain &amp; Company (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Lead, AI Engineer](https://haszno.com/hu/allasok/kulso/696516) – Austin, TX · **76** · 🆕
+- [Lead, AI Engineer](https://haszno.com/hu/allasok/kulso/696516) – Austin, TX · **78** · 🆕
 
 ## Baird Orchards, LLC (1)
 
@@ -7148,7 +7148,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Batch Record Specialist](https://haszno.com/hu/allasok/kulso/697417) – United States · **70** · 🆕
+- [Batch Record Specialist](https://haszno.com/hu/allasok/kulso/697417) – United States · **70**
 
 ## Celerity Consulting Group (1)
 
@@ -10866,7 +10866,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **70**/100
 
-- [Insurance and Recovery \| Consultant / Senior Consultant](https://haszno.com/hu/allasok/kulso/697322) – United States · **70** · 🆕
+- [Insurance and Recovery \| Consultant / Senior Consultant](https://haszno.com/hu/allasok/kulso/697322) – United States · **70**
 
 ## Delta Crawfish Farm, Inc. (1)
 
@@ -11193,9 +11193,9 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/697402) – United States · **73** · 🆕
-- [Senior Vice President of Product](https://haszno.com/hu/allasok/kulso/697384) – United States · **73** · 🆕
-- [Enterprise Account Manager](https://haszno.com/hu/allasok/kulso/697344) – United States · **73** · 🆕
+- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/697402) – United States · **73**
+- [Senior Vice President of Product](https://haszno.com/hu/allasok/kulso/697384) – United States · **73**
+- [Enterprise Account Manager](https://haszno.com/hu/allasok/kulso/697344) – United States · **73**
 
 ## Diller Nursery, Inc. (2)
 

@@ -1,15 +1,8 @@
 # Pakistan – Pakisztán
 
-29 open jobs · 22 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+29 open jobs · 22 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
-
-- [CSR Intern](https://haszno.com/hu/allasok/kulso/697330) – B2B Realty – Pakistan · **73** · 🆕
-- [Customer Success Representative](https://haszno.com/hu/allasok/kulso/697340) – B2B Realty – Pakistan · **73** · 🆕
-- [Maintenance Coordinator Intern](https://haszno.com/hu/allasok/kulso/697341) – B2B Realty – Pakistan · **73** · 🆕
-- [Account Manager (Night Shift)](https://haszno.com/hu/allasok/kulso/697425) – VIDIZMO – Pakistan · **70** · 🆕
 
 ## AceCPAs (1)
 
@@ -33,9 +26,9 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Maintenance Coordinator Intern](https://haszno.com/hu/allasok/kulso/697341) – Pakistan · **73** · 🆕
-- [Customer Success Representative](https://haszno.com/hu/allasok/kulso/697340) – Pakistan · **73** · 🆕
-- [CSR Intern](https://haszno.com/hu/allasok/kulso/697330) – Pakistan · **73** · 🆕
+- [Maintenance Coordinator Intern](https://haszno.com/hu/allasok/kulso/697341) – Pakistan · **73**
+- [Customer Success Representative](https://haszno.com/hu/allasok/kulso/697340) – Pakistan · **73**
+- [CSR Intern](https://haszno.com/hu/allasok/kulso/697330) – Pakistan · **73**
 
 ## Colab (1)
 
@@ -130,7 +123,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Account Manager (Night Shift)](https://haszno.com/hu/allasok/kulso/697425) – Pakistan · **70** · 🆕
+- [Account Manager (Night Shift)](https://haszno.com/hu/allasok/kulso/697425) – Pakistan · **70**
 
 ## Volga Partners (1)
 

@@ -84,9 +84,9 @@ Haszno Score: **78**/100
 
 ## Linartech Autoszalon Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Autóápoló / Autómosó](https://haszno.com/hu/allasok/kulso/434515) – Szeged · **73**
+- [Autóápoló / Autómosó](https://haszno.com/hu/allasok/kulso/434515) – Szeged · **70**
 
 ## Lpp Hungary Kft. (2)
 
@@ -109,9 +109,9 @@ Haszno Score: **88**/100
 
 ## Mercarius Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Szerviztanácsadó (Munkafelvevő)](https://haszno.com/hu/allasok/kulso/434514) – Szeged · **78**
+- [Szerviztanácsadó (Munkafelvevő)](https://haszno.com/hu/allasok/kulso/434514) – Szeged · **75**
 - [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **80**
 
 ## Metrans Szeged Kft. (1)

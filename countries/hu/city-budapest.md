@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-1,588 open jobs · 690 companies · Haszno Score 79/100 · 🆕 30 new in 24 h
+1,590 open jobs · 690 companies · Haszno Score 79/100 · 🆕 30 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1290,9 +1290,9 @@ Haszno Score: **74**/100
 
 ## Doktor Medicina Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Kiemelt ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/572089) – Budapest · **73**
+- [Kiemelt ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/572089) – Budapest · **71**
 
 ## Dolce Mia Casa Kft. (1)
 
@@ -1832,10 +1832,10 @@ Haszno Score: **77**/100
 
 ## Foundever Magyarország Kft. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Bulgarian Customer Advisor](https://haszno.com/hu/allasok/kulso/426248) – Budapest · **78**
-- [Danish Customer Advisor](https://haszno.com/hu/allasok/kulso/426246) – Budapest · **76**
+- [Danish Customer Advisor](https://haszno.com/hu/allasok/kulso/426246) – Budapest · **73**
 - [Finnish Customer Advisor](https://haszno.com/hu/allasok/kulso/324449) – Budapest · **73**
 - [Croatian &amp; Slovenian Customer Advisor](https://haszno.com/hu/allasok/kulso/276679) – Budapest · **73**
 
@@ -2391,9 +2391,9 @@ Haszno Score: **78**/100
 
 ## Intersnack Magyarország Kft. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
-- [Media Manager CEE (Planning &amp; Investment)](https://haszno.com/hu/allasok/kulso/572042) – Budapest · **85**
+- [Media Manager CEE (Planning &amp; Investment)](https://haszno.com/hu/allasok/kulso/572042) – Budapest · **83**
 - [Social Media &amp; Content Manager CEE](https://haszno.com/hu/allasok/kulso/572039) – Budapest · **85**
 
 ## IQVIA (3)
@@ -2863,9 +2863,9 @@ Haszno Score: **83**/100
 
 ## Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [Közbeszerzési jogi szakértő](https://haszno.com/hu/allasok/kulso/185741) – Budapest · **65**
+- [Közbeszerzési jogi szakértő](https://haszno.com/hu/allasok/kulso/185741) – Budapest · **61**
 
 ## Magyar Allami Operahaz (1)
 
@@ -3168,10 +3168,12 @@ Haszno Score: **80**/100
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/660485) – Budapest · **85**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/426162) – Budapest · **75**
 
-## Mind-Diák Iskolaszövetkezet (32)
+## Mind-Diák Iskolaszövetkezet (34)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
+- [Projektadminisztrációs gyakornok – Budapest XXII.](https://haszno.com/hu/allasok/kulso/736479) – Budapest XXII. kerület · **88**
+- [Gyártásfejlesztő mérnök gyakornok – Budapest XXII.](https://haszno.com/hu/allasok/kulso/736478) – Budapest XXII. kerület · **88**
 - [Adminisztrátor könyvelési területen – Budapest XIII.](https://haszno.com/hu/allasok/kulso/709971) – Budapest XIII. kerület · **85**
 - [Könyvelő gyakornok – Budapest](https://haszno.com/hu/allasok/kulso/709970) – Budapest · **88**
 - [Vezetői és projektasszisztens – Budapest VI.](https://haszno.com/hu/allasok/kulso/709969) – Budapest VI. kerület · **88**
@@ -3859,7 +3861,7 @@ Haszno Score: **82**/100
 - [CNC Gépkezelő](https://haszno.com/hu/allasok/kulso/601385) – Budapest · **83**
 - [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/571922) – Budapest · **83**
 - [Fényező](https://haszno.com/hu/allasok/kulso/268328) – Budapest · **78**
-- [Jogi előadó](https://haszno.com/hu/allasok/kulso/192939) – Budapest · **78**
+- [Jogi előadó](https://haszno.com/hu/allasok/kulso/192939) – Budapest · **74**
 
 ## Prosec Kft. (1)
 
@@ -4246,9 +4248,9 @@ Haszno Score: **70**/100
 
 ## Sirowa Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/572088) – Budapest · **73**
+- [Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/572088) – Budapest · **71**
 
 ## Slovnaft (1)
 

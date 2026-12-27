@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-9,606 open jobs · 6,742 companies · Haszno Score 72/100 · 🆕 138 new in 24 h
+9,606 open jobs · 6,742 companies · Haszno Score 72/100 · 🆕 85 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
-
-## Stacy Burton Farms (1)
-
-Haszno Score: **66**/100
-
-- [Farm Worker](https://haszno.com/hu/allasok/kulso/705449) – Sunflower, MS · **66**
 
 ## Stadler Garden Centers, Inc. (1)
 
@@ -1053,7 +1047,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Senior Medical Writer](https://haszno.com/hu/allasok/kulso/697342) – United States · **70** · 🆕
+- [Senior Medical Writer](https://haszno.com/hu/allasok/kulso/697342) – United States · **70**
 
 ## Sysco (2)
 
@@ -1213,9 +1207,9 @@ Haszno Score: **73**/100
 
 ## TalkNY Therapy (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Recruiting and Onboarding Specialist](https://haszno.com/hu/allasok/kulso/538088) – United States · **65**
+- [Recruiting and Onboarding Specialist](https://haszno.com/hu/allasok/kulso/538088) – United States · **63**
 
 ## Talkspace (2)
 
@@ -2751,7 +2745,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **69**/100
 
-- [Junior Program Analyst](https://haszno.com/hu/allasok/kulso/538098) – United States · **70**
+- [Junior Program Analyst](https://haszno.com/hu/allasok/kulso/538098) – United States · **68**
 - [Engagement Lead / Project Manager](https://haszno.com/hu/allasok/kulso/538021) – United States · **70**
 - [Army 13F MOS Classroom Instructor](https://haszno.com/hu/allasok/kulso/533908) – United States · **68**
 - [Workforce Readiness &amp; Discovery Lead](https://haszno.com/hu/allasok/kulso/533876) – United States · **68**
@@ -2864,9 +2858,9 @@ Haszno Score: **65**/100
 
 ## TP-Link USA Corporation (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Director of Sales, Southeast Region](https://haszno.com/hu/allasok/kulso/538123) – United States · **68**
+- [Director of Sales, Southeast Region](https://haszno.com/hu/allasok/kulso/538123) – United States · **66**
 
 ## TPC Packaging Solutions (1)
 
@@ -4488,9 +4482,9 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Remote Care Manager (Bilingual)](https://haszno.com/hu/allasok/kulso/697372) – United States · **73** · 🆕
-- [Enrollment Specialist](https://haszno.com/hu/allasok/kulso/697320) – United States · **73** · 🆕
-- [Quality Improvement Project Manager - ACO &amp; Population Health RN](https://haszno.com/hu/allasok/kulso/697319) – United States · **73** · 🆕
+- [Remote Care Manager (Bilingual)](https://haszno.com/hu/allasok/kulso/697372) – United States · **73**
+- [Enrollment Specialist](https://haszno.com/hu/allasok/kulso/697320) – United States · **73**
+- [Quality Improvement Project Manager - ACO &amp; Population Health RN](https://haszno.com/hu/allasok/kulso/697319) – United States · **73**
 
 ## Village Capital (1)
 
@@ -6220,8 +6214,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Capacity, Benchmarking and Scaling Blueprint Architect](https://haszno.com/hu/allasok/kulso/697423) – United States · **73** · 🆕
-- [Managed Services Operations and Automation Lead](https://haszno.com/hu/allasok/kulso/697389) – United States · **73** · 🆕
+- [Capacity, Benchmarking and Scaling Blueprint Architect](https://haszno.com/hu/allasok/kulso/697423) – United States · **73**
+- [Managed Services Operations and Automation Lead](https://haszno.com/hu/allasok/kulso/697389) – United States · **73**
 
 ## Xsolla (1)
 
@@ -6547,7 +6541,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **71**/100
 
-- [Senior Manager, Corporate Development](https://haszno.com/hu/allasok/kulso/697371) – United States · **75** · 🆕
+- [Senior Manager, Corporate Development](https://haszno.com/hu/allasok/kulso/697371) – United States · **75**
 - [Principal Software Development Engineer, Design Systems (Web)](https://haszno.com/hu/allasok/kulso/609578) – United States · **70**
 - [Senior Software Development Engineer, FrontEnd](https://haszno.com/hu/allasok/kulso/521299) – United States · **68**
 

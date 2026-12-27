@@ -1,13 +1,12 @@
 # Switzerland – Svájc
 
-244 open jobs · 36 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+244 open jobs · 36 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Insurance Operations &amp; Clinical Trials Specialist (temp.…](https://haszno.com/hu/allasok/kulso/717445) – Roche – Elvetia · **74** · 🆕
-- [Fractional Director of Finance/Head of Finance](https://haszno.com/hu/allasok/kulso/697401) – Aztec Foundation – Switzerland · **70** · 🆕
 
 ## ABB (21)
 
@@ -59,7 +58,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Fractional Director of Finance/Head of Finance](https://haszno.com/hu/allasok/kulso/697401) – Switzerland · **70** · 🆕
+- [Fractional Director of Finance/Head of Finance](https://haszno.com/hu/allasok/kulso/697401) – Switzerland · **70**
 
 ## BucherInvest GmbH (1)
 

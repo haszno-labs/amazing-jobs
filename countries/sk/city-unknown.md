@@ -143,10 +143,10 @@ Haszno Score: **76**/100
 
 ## Axelera AI (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Technical Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/682985) – Slovakia · remote · **78**
-- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **76**
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **71**
 
 ## AYMO s.r.o. (1)
 
@@ -1648,6 +1648,6 @@ Haszno Score: **79**/100
 
 ## Zurich Insurance (1)
 
-Haszno Score: **62**/100
+Haszno Score: **65**/100
 
-- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **62**
+- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **65**

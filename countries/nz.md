@@ -1,19 +1,14 @@
 # New Zealand – Új-Zéland
 
-19 open jobs · 10 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+19 open jobs · 10 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Business Advisor (Build Your Own Portfolio)](https://haszno.com/hu/allasok/kulso/697353) – Bring On Monday – New Zealand · **70** · 🆕
-- [Community Stroke Navigator](https://haszno.com/hu/allasok/kulso/697398) – Stroke Aotearoa – New Zealand · **70** · 🆕
 
 ## Bring On Monday (1)
 
 Haszno Score: **70**/100
 
-- [Business Advisor (Build Your Own Portfolio)](https://haszno.com/hu/allasok/kulso/697353) – New Zealand · **70** · 🆕
+- [Business Advisor (Build Your Own Portfolio)](https://haszno.com/hu/allasok/kulso/697353) – New Zealand · **70**
 
 ## Crowdstrike (1)
 
@@ -70,7 +65,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Community Stroke Navigator](https://haszno.com/hu/allasok/kulso/697398) – New Zealand · **70** · 🆕
+- [Community Stroke Navigator](https://haszno.com/hu/allasok/kulso/697398) – New Zealand · **70**
 
 ## Xe.com (1)
 

@@ -198,12 +198,12 @@ Haszno Score: **90**/100
 
 ## Bosch Group (12)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/678627) – Maklar · **77**
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/546201) – Hungary · **70**
 - [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/546200) – Hungary · **70**
-- [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/546199) – Hungary · **72**
+- [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/546199) – Hungary · **70**
 - [Linux Szerver gyakornok](https://haszno.com/hu/allasok/kulso/517787) – Budapest, , Hungary · **64**
 - [Szoftverfejlesztő \| Software Developer](https://haszno.com/hu/allasok/kulso/507686) – Hungary · **75**
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/501432) – Hatvan, , Hungary · **64**
@@ -887,9 +887,9 @@ Haszno Score: **70**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/546223) – Komárom · **88**
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/546223) – Komárom · **86**
 
 ## Mind-Diák Iskolaszövetkezet (3)
 

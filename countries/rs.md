@@ -1,14 +1,13 @@
 # Serbia – Szerbia
 
-1,877 open jobs · 1,139 companies · Haszno Score 60/100 · 🆕 3 new in 24 h
+1,877 open jobs · 1,139 companies · Haszno Score 60/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Viša medicinska sestra/tehničar UKC...](https://haszno.com/hu/allasok/kulso/729612) – Partners &amp; Orka d.o.o. – Serbia · remote · **64** · 🆕
 - [Industrial Business Controller](https://haszno.com/hu/allasok/kulso/729611) – Streit Nova d.o.o. – Stara Pazova · **62** · 🆕
-- [Python Engineer – Data &amp; ML Pipelines](https://haszno.com/hu/allasok/kulso/697347) – BlueGrid D.O.O. – Serbia · **70** · 🆕
 
 ## 3M STR (1)
 
@@ -1062,7 +1061,7 @@ Haszno Score: **54**/100
 
 Haszno Score: **70**/100
 
-- [Python Engineer – Data &amp; ML Pipelines](https://haszno.com/hu/allasok/kulso/697347) – Serbia · **70** · 🆕
+- [Python Engineer – Data &amp; ML Pipelines](https://haszno.com/hu/allasok/kulso/697347) – Serbia · **70**
 
 ## Bluesky Global Nails d.o.o. (1)
 

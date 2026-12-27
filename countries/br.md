@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-321 open jobs · 197 companies · Haszno Score 71/100 · 🆕 13 new in 24 h
+321 open jobs · 197 companies · Haszno Score 71/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/707609) – TRM Labs – São Paulo, Brazil · **78** · 🆕
 - [Trip Support Advisor](https://haszno.com/hu/allasok/kulso/707425) – World Fuel Services – Brazil · **75** · 🆕
@@ -13,12 +13,6 @@
 - [Analista Contábil](https://haszno.com/hu/allasok/kulso/707590) – Afonso França Engenharia – Brazil · **70** · 🆕
 - [Principal Presales Engineer, Product Specialist](https://haszno.com/hu/allasok/kulso/706465) – Twilio – Brazil · remote · **82** · 🆕
 - [Presales Architect](https://haszno.com/hu/allasok/kulso/706466) – Twilio – Brazil · remote · **80** · 🆕
-- [Engenheiro de IA III](https://haszno.com/hu/allasok/kulso/697380) – Neoway – Brazil · **73** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Mindrift – Brazil · **77** · 🆕
-- [Software Engineer \| F&amp;I (Java, Spring Boot e React)](https://haszno.com/hu/allasok/kulso/697412) – DealerSpace – Brazil · **73** · 🆕
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/697413) – DealerSpace – Brazil · **73** · 🆕
-- [Analista de Engenharia de Software II](https://haszno.com/hu/allasok/kulso/697416) – Neoway – Brazil · **73** · 🆕
-- [Business Developer (BD)](https://haszno.com/hu/allasok/kulso/697422) – DealerSpace – Brazil · **73** · 🆕
 
 ## +A Educação (1)
 
@@ -372,9 +366,9 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Business Developer (BD)](https://haszno.com/hu/allasok/kulso/697422) – Brazil · **73** · 🆕
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/697413) – Brazil · **73** · 🆕
-- [Software Engineer \| F&amp;I (Java, Spring Boot e React)](https://haszno.com/hu/allasok/kulso/697412) – Brazil · **73** · 🆕
+- [Business Developer (BD)](https://haszno.com/hu/allasok/kulso/697422) – Brazil · **73**
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/697413) – Brazil · **73**
+- [Software Engineer \| F&amp;I (Java, Spring Boot e React)](https://haszno.com/hu/allasok/kulso/697412) – Brazil · **73**
 
 ## Description Ciklum (1)
 
@@ -842,7 +836,7 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707556) – Brazil · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Brazil · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Brazil · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573379) – Brazil · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551651) – Brazil · **72**
 
@@ -897,8 +891,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Analista de Engenharia de Software II](https://haszno.com/hu/allasok/kulso/697416) – Brazil · **73** · 🆕
-- [Engenheiro de IA III](https://haszno.com/hu/allasok/kulso/697380) – Brazil · **73** · 🆕
+- [Analista de Engenharia de Software II](https://haszno.com/hu/allasok/kulso/697416) – Brazil · **73**
+- [Engenheiro de IA III](https://haszno.com/hu/allasok/kulso/697380) – Brazil · **73**
 
 ## NIMBL (1)
 
@@ -926,9 +920,9 @@ Haszno Score: **65**/100
 
 ## NTConsult (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Desenvolvimento Java/Camunda Sênior](https://haszno.com/hu/allasok/kulso/538091) – Brazil · **70**
+- [Desenvolvimento Java/Camunda Sênior](https://haszno.com/hu/allasok/kulso/538091) – Brazil · **68**
 - [Desenvolvimento Back-end Java Sênior](https://haszno.com/hu/allasok/kulso/513366) – Brazil · **68**
 
 ## NTT DATA, Inc. (1)
@@ -1129,9 +1123,9 @@ Haszno Score: **65**/100
 
 ## Techifide (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Architect / BIM Specialist – CAD &amp; BIM Software Testing](https://haszno.com/hu/allasok/kulso/538118) – Brazil · **65**
+- [Architect / BIM Specialist – CAD &amp; BIM Software Testing](https://haszno.com/hu/allasok/kulso/538118) – Brazil · **63**
 
 ## Tenable (2)
 

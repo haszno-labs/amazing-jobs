@@ -1,13 +1,12 @@
 # Chile
 
-21 open jobs · 14 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+21 open jobs · 14 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707398) – Mindrift – Chile · **77** · 🆕
-- [Asistente Reclutamiento y Selección Reemplazo Vacaciones - Remoto Teletrabajo](https://haszno.com/hu/allasok/kulso/697390) – Pick Up Consultores SPA – Chile · **70** · 🆕
 
 ## BairesDev (1)
 
@@ -23,11 +22,11 @@ Haszno Score: **65**/100
 
 ## Blacksmith Agency (3)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
 - [Generative AI Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/644046) – Chile · remote · **72**
-- [Generative AI Engineer (Remote, Valparaiso)](https://haszno.com/hu/allasok/kulso/635893) – Chile · remote · **70**
-- [Generative AI Engineer (Remote, Concepcion)](https://haszno.com/hu/allasok/kulso/635891) – Chile · remote · **70**
+- [Generative AI Engineer (Remote, Valparaiso)](https://haszno.com/hu/allasok/kulso/635893) – Chile · remote · **65**
+- [Generative AI Engineer (Remote, Concepcion)](https://haszno.com/hu/allasok/kulso/635891) – Chile · remote · **65**
 
 ## Deloitte (1)
 
@@ -80,7 +79,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Asistente Reclutamiento y Selección Reemplazo Vacaciones - Remoto Teletrabajo](https://haszno.com/hu/allasok/kulso/697390) – Chile · **70** · 🆕
+- [Asistente Reclutamiento y Selección Reemplazo Vacaciones - Remoto Teletrabajo](https://haszno.com/hu/allasok/kulso/697390) – Chile · **70**
 
 ## Rebootmonkey (1)
 

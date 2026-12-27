@@ -1,18 +1,10 @@
 # Czechia – Csehország
 
-7,631 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+7,628 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## IF FACILITY a.s. (3)
-
-Haszno Score: **65**/100
-
-- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/563171) – Praha · **61**
-- [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/562141) – Bruntál · **65**
-- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/561093) – Praha · **68**
 
 ## IFE-CR,a.s. (1)
 
@@ -1988,12 +1980,11 @@ Haszno Score: **66**/100
 - [STRÁŽNÝ/STRÁŽNÁ](https://haszno.com/hu/allasok/kulso/563948) – Liberec · **67**
 - [Pracovnice úklidu/ pracovník úklidu](https://haszno.com/hu/allasok/kulso/560977) – Železný Brod · **68**
 
-## KC GASTRO s.r.o. (3)
+## KC GASTRO s.r.o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
 - [Pomocný kuchař](https://haszno.com/hu/allasok/kulso/635982) – Příbram · **73**
-- [Pomocný kuchař](https://haszno.com/hu/allasok/kulso/564870) – Příbram · **64**
 - [Pomocní kuchaři](https://haszno.com/hu/allasok/kulso/562305) – Opava · **65**
 
 ## KD TEC s.r.o. (1)
@@ -6076,7 +6067,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697415) – Czechia · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697415) – Czechia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593052) – Czechia · **72**
 
 ## Mindwell (1)
@@ -10381,3 +10372,21 @@ Haszno Score: **61**/100
 Haszno Score: **65**/100
 
 - [Účetní všeobecný m/ž](https://haszno.com/hu/allasok/kulso/558498) – Moravský Krumlov · **65**
+
+## REAL EXPERT BAUSERVIS s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Stavební údržbář/údržbářka budov a inženýrských děl](https://haszno.com/hu/allasok/kulso/558528) – Ostrava · **65**
+
+## Reas.cz (1)
+
+Haszno Score: **60**/100
+
+- [Account Manager pro Reas.cz](https://haszno.com/hu/allasok/kulso/544879) – Praha · **60**
+
+## Rebiere s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [svářeč](https://haszno.com/hu/allasok/kulso/560182) – Domažlice · **62**

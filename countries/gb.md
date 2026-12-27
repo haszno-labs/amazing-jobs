@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,626 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+4,625 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [AI Engineer I - Zonda - Glasgow, Scotland, United Kingdom](https://haszno.com/hu/allasok/kulso/709412) – CoStar – Glasgow, Scotland, UK · **73** · 🆕
 - [Strategic Pursuits Account Executive, UKI](https://haszno.com/hu/allasok/kulso/706236) – GitLab – United Kingdom · remote · **83** · 🆕
@@ -14,15 +14,6 @@
 - [Complaints Specialist, UK](https://haszno.com/hu/allasok/kulso/706241) – Lemonade – United Kingdom · remote · **76** · 🆕
 - [Actuary, UK](https://haszno.com/hu/allasok/kulso/706243) – Lemonade – United Kingdom · remote · **78** · 🆕
 - [Staff QE, Mobile](https://haszno.com/hu/allasok/kulso/706245) – AlphaSense – United Kingdom · remote · **83** · 🆕
-- [Marketing &amp; BD Officer](https://haszno.com/hu/allasok/kulso/697335) – Securys Limited – United Kingdom · **78** · 🆕
-- [ELEVATE Lead Development Representative (French Speaker)](https://haszno.com/hu/allasok/kulso/697336) – ELEVATE – United Kingdom · **75** · 🆕
-- [Lead Development Representative](https://haszno.com/hu/allasok/kulso/697337) – ELEVATE – United Kingdom · **75** · 🆕
-- [Revenue Generation Lead](https://haszno.com/hu/allasok/kulso/697346) – ELEVATE – Panama, United Kingdom · **75** · 🆕
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/697357) – ELEVATE – United Kingdom · **75** · 🆕
-- [School Relationships &amp; Operations Manager – Pamoja Education](https://haszno.com/hu/allasok/kulso/697361) – Faria Online Schools – United Kingdom · **73** · 🆕
-- [Director of Delivery](https://haszno.com/hu/allasok/kulso/697381) – Shero Commerce Inc. – United Kingdom · **78** · 🆕
-- [Business Development Consultant](https://haszno.com/hu/allasok/kulso/697385) – Faria Online Schools – United Kingdom · **73** · 🆕
-- [UK Venture Fellowship - Quantum](https://haszno.com/hu/allasok/kulso/697399) – Amadeus Capital Partners – United Kingdom · **70** · 🆕
 
 ## 1st Central (1)
 
@@ -533,7 +524,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [UK Venture Fellowship - Quantum](https://haszno.com/hu/allasok/kulso/697399) – United Kingdom · **70** · 🆕
+- [UK Venture Fellowship - Quantum](https://haszno.com/hu/allasok/kulso/697399) – United Kingdom · **70**
 
 ## Amarval Partners Ltd (3)
 
@@ -1806,14 +1797,13 @@ Haszno Score: **73**/100
 
 - [Business Manager](https://haszno.com/hu/allasok/kulso/602835) – United Kingdom · **73**
 
-## City Plumbing (5)
+## City Plumbing (4)
 
 Haszno Score: **77**/100
 
 - [3.5t Driver](https://haszno.com/hu/allasok/kulso/612797) – Aylesford · **78**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/607751) – Dover · **78**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/565847) – Reading · **76**
-- [Warehouse Assistant](https://haszno.com/hu/allasok/kulso/565208) – Reading · **76**
 - [Warehouse Assistant](https://haszno.com/hu/allasok/kulso/560262) – Reading · **76**
 
 ## Claires Court (1)
@@ -2711,10 +2701,10 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/697357) – United Kingdom · **75** · 🆕
-- [Revenue Generation Lead](https://haszno.com/hu/allasok/kulso/697346) – Panama, United Kingdom · **75** · 🆕
-- [Lead Development Representative](https://haszno.com/hu/allasok/kulso/697337) – United Kingdom · **75** · 🆕
-- [ELEVATE Lead Development Representative (French Speaker)](https://haszno.com/hu/allasok/kulso/697336) – United Kingdom · **75** · 🆕
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/697357) – United Kingdom · **75**
+- [Revenue Generation Lead](https://haszno.com/hu/allasok/kulso/697346) – Panama, United Kingdom · **75**
+- [Lead Development Representative](https://haszno.com/hu/allasok/kulso/697337) – United Kingdom · **75**
+- [ELEVATE Lead Development Representative (French Speaker)](https://haszno.com/hu/allasok/kulso/697336) – United Kingdom · **75**
 
 ## Elevate Recruitment Limited (1)
 
@@ -2955,8 +2945,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Business Development Consultant](https://haszno.com/hu/allasok/kulso/697385) – United Kingdom · **73** · 🆕
-- [School Relationships &amp; Operations Manager – Pamoja Education](https://haszno.com/hu/allasok/kulso/697361) – United Kingdom · **73** · 🆕
+- [Business Development Consultant](https://haszno.com/hu/allasok/kulso/697385) – United Kingdom · **73**
+- [School Relationships &amp; Operations Manager – Pamoja Education](https://haszno.com/hu/allasok/kulso/697361) – United Kingdom · **73**
 
 ## Farmfoods (4)
 
@@ -3394,9 +3384,9 @@ Haszno Score: **78**/100
 - [Senior Product Manager, Authentication](https://haszno.com/hu/allasok/kulso/504131) – United Kingdom · remote · **76**
 - [Staff Backend Engineer, SF Extensibility and Ecosystem](https://haszno.com/hu/allasok/kulso/453310) – UK Only · remote · **72**
 - [Senior Backend Engineer, GitLab Orbit](https://haszno.com/hu/allasok/kulso/436998) – UK Only · remote · **71**
-- [Engineering Manager, Switchboard](https://haszno.com/hu/allasok/kulso/426955) – United Kingdom · remote · **74**
-- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/426951) – United Kingdom · remote · **76**
-- [Senior Backend Engineer, GitLab Orbit](https://haszno.com/hu/allasok/kulso/426950) – United Kingdom · remote · **76**
+- [Engineering Manager, Switchboard](https://haszno.com/hu/allasok/kulso/426955) – United Kingdom · remote · **71**
+- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/426951) – United Kingdom · remote · **73**
+- [Senior Backend Engineer, GitLab Orbit](https://haszno.com/hu/allasok/kulso/426950) – United Kingdom · remote · **73**
 - [Staff Backend Engineer, SF Extensibility and Ecosystem](https://haszno.com/hu/allasok/kulso/426947) – United Kingdom · remote · **74**
 
 ## GKR International (2)
@@ -4488,9 +4478,9 @@ Haszno Score: **73**/100
 
 ## Janus Henderson Investors (1)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/536674) – United Kingdom · **61**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/536674) – United Kingdom · **59**
 
 ## JDS Recruitment (1)
 
@@ -6464,9 +6454,9 @@ Haszno Score: **86**/100
 
 ## PeopleCert (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Head of UK PRINCE2](https://haszno.com/hu/allasok/kulso/538121) – United Kingdom · **65**
+- [Head of UK PRINCE2](https://haszno.com/hu/allasok/kulso/538121) – United Kingdom · **63**
 
 ## Perfect Placement Uk Ltd (35)
 

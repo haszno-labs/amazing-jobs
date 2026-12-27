@@ -1,11 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-524 open jobs · 236 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+525 open jobs · 237 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **82** · 🆕
 
 ## 91 s.r.o. (1)
@@ -321,6 +322,12 @@ Haszno Score: **77**/100
 - [IT Specialist for simulation software (m/f/d)](https://haszno.com/hu/allasok/kulso/557520) – Púchov · **76**
 - [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/557377) – Púchov · **78**
 
+## Covestro (1)
+
+Haszno Score: **74**/100
+
+- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **74** · 🆕
+
 ## ČSOB Finančná skupina (9)
 
 Haszno Score: **72**/100
@@ -343,9 +350,9 @@ Haszno Score: **66**/100
 
 ## Danfoss (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **80**
+- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **75**
 
 ## Datacomp s.r.o. (1)
 

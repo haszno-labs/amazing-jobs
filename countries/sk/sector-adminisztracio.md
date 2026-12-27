@@ -46,9 +46,9 @@ Haszno Score: **75**/100
 
 ## Adient (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **80**
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **75**
 
 ## Adient Slovakia s.r.o. (1)
 

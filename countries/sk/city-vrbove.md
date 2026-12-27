@@ -1,14 +1,14 @@
 # Vrbové · Slovakia – Szlovákia
 
-20 open jobs · 4 companies · Haszno Score 79/100
+20 open jobs · 4 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Danfoss (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **80**
+- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **75**
 
 ## MAML trade s.r.o. (1)
 

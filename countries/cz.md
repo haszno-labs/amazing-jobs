@@ -1,16 +1,15 @@
 # Czechia – Csehország
 
-7,631 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+7,628 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Procesní inženýr pro automatizaci](https://haszno.com/hu/allasok/kulso/735338) – ManpowerGroup s.r.o. – Kraj Vysočina · **84** · 🆕
 - [Seřizovač/ka \| mzda 43 800 - 52 500 Kč \| náb. příspěvek 60 000 Kč](https://haszno.com/hu/allasok/kulso/735337) – HOFMANN WIZARD s.r.o. – Jihlava · **84** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697415) – Mindrift – Czechia · **77** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -1322,11 +1321,10 @@ Haszno Score: **58**/100
 
 - [Specialisté v oblasti logistiky](https://haszno.com/hu/allasok/kulso/564103) – Praha · **58**
 
-## Ambreasia s.r.o. (2)
+## Ambreasia s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [pracovník/pracovnice prádelny](https://haszno.com/hu/allasok/kulso/564802) – Domažlice · **61**
 - [pracovník/pracovnice prádelny](https://haszno.com/hu/allasok/kulso/559422) – Domažlice · **68**
 
 ## Amcor Flexibles Prostějov s.r.o. (1)
@@ -4905,11 +4903,10 @@ Haszno Score: **68**/100
 - [Svářeči](https://haszno.com/hu/allasok/kulso/560885) – Zlaté Hory · **68**
 - [Montážní dělníci výrobků z kombinovaných materiálů](https://haszno.com/hu/allasok/kulso/560880) – Zlaté Hory · **68**
 
-## CCS Česká společnost pro platební karty s.r.o. (2)
+## CCS Česká společnost pro platební karty s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [AP Financial Accountant](https://haszno.com/hu/allasok/kulso/564117) – Praha · **75**
 - [AP Financial Accountant](https://haszno.com/hu/allasok/kulso/562019) – Praha · **79**
 
 ## CSGM a.s. (1)
@@ -7424,11 +7421,11 @@ Haszno Score: **62**/100
 
 ## Esko (3)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/722301) – Prague, Czech Republic · remote · **78**
-- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593778) – Prague, Czech Republic · remote · **80**
-- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593771) – Jičín, Hradec Králové, Czech Republic · remote · **78**
+- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593778) – Prague, Czech Republic · remote · **75**
+- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593771) – Jičín, Hradec Králové, Czech Republic · remote · **73**
 
 ## ESM INVEST s.r.o. (1)
 
@@ -10662,3 +10659,11 @@ Haszno Score: **63**/100
 Haszno Score: **55**/100
 
 - [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **55**
+
+## IF FACILITY a.s. (3)
+
+Haszno Score: **65**/100
+
+- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/563171) – Praha · **61**
+- [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/562141) – Bruntál · **65**
+- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/561093) – Praha · **68**

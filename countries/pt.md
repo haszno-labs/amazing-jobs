@@ -1,14 +1,13 @@
 # Portugal – Portugália
 
-70 open jobs · 46 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+71 open jobs · 46 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/723827) – TAP Air Portugal – Portugalia · **64** · 🆕
 - [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Imaginary Cloud – Portugal · **75** · 🆕
-- [Android Developer](https://haszno.com/hu/allasok/kulso/697373) – Staq.io – Portugal · **70** · 🆕
 
 ## Accenture (1)
 
@@ -39,9 +38,9 @@ Haszno Score: **73**/100
 
 ## Bain &amp; Company (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Lisbon, Portugal · **76**
+- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Lisbon, Portugal · **78**
 
 ## Bitsight (1)
 
@@ -252,11 +251,12 @@ Haszno Score: **70**/100
 
 - [German-Speaking Customer Support Specialist - Remote in Portugal](https://haszno.com/hu/allasok/kulso/684510) – Portugal · **70**
 
-## SAP (1)
+## SAP (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [(Chief) Development Architect (f/m/d) for Agentic Tooling Team](https://haszno.com/hu/allasok/kulso/635889) – Oeiras, Lisbon, Portugal · **78**
+- [Agent Tooling Senior AI Developer](https://haszno.com/hu/allasok/kulso/736472) – Oeiras, Lisbon, Portugal · **78**
+- [(Chief) Development Architect (f/m/d) for Agentic Tooling Team](https://haszno.com/hu/allasok/kulso/635889) – Oeiras, Lisbon, Portugal · **73**
 
 ## SingleStore (1)
 
@@ -274,7 +274,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Android Developer](https://haszno.com/hu/allasok/kulso/697373) – Portugal · **70** · 🆕
+- [Android Developer](https://haszno.com/hu/allasok/kulso/697373) – Portugal · **70**
 
 ## TAP Air Portugal (4)
 

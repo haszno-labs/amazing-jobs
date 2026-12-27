@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-79 open jobs · 52 companies · Haszno Score 71/100 · 🆕 13 new in 24 h
+79 open jobs · 52 companies · Haszno Score 71/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Buscamos personas con discapacidad física trabaja desde casa como Asesor(a) de c](https://haszno.com/hu/allasok/kulso/707422) – EMTELCO S.A. – Colombia · **75** · 🆕
 - [Buscamos Asesores de Servicio al Cliente y/o recuperación de cartera / Trabajo d](https://haszno.com/hu/allasok/kulso/707439) – EMTELCO S.A. – Colombia · **75** · 🆕
@@ -18,7 +18,6 @@
 - [Buscamos Estudiantes en Áreas de Sistemas, Software para trabajar desde casa //](https://haszno.com/hu/allasok/kulso/697275) – EMTELCO S.A. – Colombia · **75** · 🆕
 - [Vendedor Call Center // Teletrabajo](https://haszno.com/hu/allasok/kulso/697277) – EMTELCO S.A. – Colombia · **75** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Mindrift – Colombia · **77** · 🆕
-- [SEO Analyst](https://haszno.com/hu/allasok/kulso/697362) – elev8.io – Colombia · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -90,7 +89,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [SEO Analyst](https://haszno.com/hu/allasok/kulso/697362) – Colombia · **75** · 🆕
+- [SEO Analyst](https://haszno.com/hu/allasok/kulso/697362) – Colombia · **75**
 
 ## EMTELCO S.A. (7)
 
@@ -112,9 +111,9 @@ Haszno Score: **65**/100
 
 ## ESM Prep (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [SAT Tutor – Math and Verbal](https://haszno.com/hu/allasok/kulso/538158) – Colombia · **65**
+- [SAT Tutor – Math and Verbal](https://haszno.com/hu/allasok/kulso/538158) – Colombia · **63**
 
 ## First Line Software (1)
 

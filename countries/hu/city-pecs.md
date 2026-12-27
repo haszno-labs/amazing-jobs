@@ -82,9 +82,9 @@ Haszno Score: **75**/100
 
 ## Hc Linear Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Vezetői asszisztens és irodai koordinátor](https://haszno.com/hu/allasok/kulso/434474) – Pécs · **81**
+- [Vezetői asszisztens és irodai koordinátor](https://haszno.com/hu/allasok/kulso/434474) – Pécs · **78**
 - [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **81**
 
 ## Korber Group (1)

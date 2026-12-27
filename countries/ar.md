@@ -1,17 +1,15 @@
 # Argentina – Argentína
 
-68 open jobs · 49 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+68 open jobs · 49 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Teleperformance – Argentina · **75** · 🆕
 - [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – Sovos – San Miguel de Tucumán, Tucumán, Argentina · **73** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Mindrift – Argentina · **77** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Mindrift – Argentina · **77** · 🆕
-- [PPC Specialist](https://haszno.com/hu/allasok/kulso/697352) – elev8.io – Argentina · **75** · 🆕
-- [Backlinks Analyst](https://haszno.com/hu/allasok/kulso/697379) – elev8.io – Argentina · **75** · 🆕
 
 ## Acclaro (1)
 
@@ -83,8 +81,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Backlinks Analyst](https://haszno.com/hu/allasok/kulso/697379) – Argentina · **75** · 🆕
-- [PPC Specialist](https://haszno.com/hu/allasok/kulso/697352) – Argentina · **75** · 🆕
+- [Backlinks Analyst](https://haszno.com/hu/allasok/kulso/697379) – Argentina · **75**
+- [PPC Specialist](https://haszno.com/hu/allasok/kulso/697352) – Argentina · **75**
 
 ## Elevenlabs (1)
 
@@ -322,6 +320,6 @@ Haszno Score: **56**/100
 
 ## Youtooz (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Argentina · **70**
+- [Production Artist, Vinyl (1-year contract)](https://haszno.com/hu/allasok/kulso/538109) – Argentina · **68**
