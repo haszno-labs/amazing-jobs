@@ -75,12 +75,12 @@ Haszno Score: **73**/100
 
 ## Emerson Process Management Mo Kft. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **83**
-- [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **81**
-- [Senior Project Scheduler](https://haszno.com/hu/allasok/kulso/507704) – Székesfehérvár · **76**
-- [Raktáros](https://haszno.com/hu/allasok/kulso/170968) – Székesfehérvár · **69**
+- [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **86**
+- [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **84**
+- [Senior Project Scheduler](https://haszno.com/hu/allasok/kulso/507704) – Székesfehérvár · **79**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/170968) – Székesfehérvár · **72**
 
 ## Fabian Kft. (1)
 
@@ -215,9 +215,9 @@ Haszno Score: **85**/100
 
 ## METRO Magyarország (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Hús értékesítési munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/671794) – Székesfehérvár · **82**
+- [Hús értékesítési munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/671794) – Székesfehérvár · **80**
 
 ## Norsk Hydro (3)
 
@@ -257,9 +257,9 @@ Haszno Score: **84**/100
 
 ## Patika Profi Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/524152) – Székesfehérvár · **71**
+- [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/524152) – Székesfehérvár · **73**
 
 ## Profession Services (2)
 
@@ -283,9 +283,9 @@ Haszno Score: **81**/100
 
 ## Rapko Door Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532392) – Székesfehérvár · **76**
+- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532392) – Székesfehérvár · **78**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 

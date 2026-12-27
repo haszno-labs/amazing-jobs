@@ -30,9 +30,9 @@ Haszno Score: **73**/100
 
 ## Hach (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Business Development Manager - After Market](https://haszno.com/hu/allasok/kulso/671123) – Vietnam · **75**
+- [Business Development Manager - After Market](https://haszno.com/hu/allasok/kulso/671123) – Vietnam · **70**
 
 ## ITR VN (1)
 

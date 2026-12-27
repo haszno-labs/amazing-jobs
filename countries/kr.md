@@ -24,9 +24,9 @@ Haszno Score: **75**/100
 
 ## Cohere (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Forward Deployed Engineer, Agentic Platform (Korea)](https://haszno.com/hu/allasok/kulso/579982) – Seoul, South Korea · remote · **71**
+- [Forward Deployed Engineer, Agentic Platform (Korea)](https://haszno.com/hu/allasok/kulso/579982) – Seoul, South Korea · remote · **73**
 
 ## Danaher (1)
 
@@ -57,9 +57,9 @@ Haszno Score: **76**/100
 
 ## Harper (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Backend Engineer (Python/LLM), Seoul (3–6 yrs, Equity) at a Salesforce-Backed $5B AI Company](https://haszno.com/hu/allasok/kulso/523517) – South Korea · **58**
+- [Backend Engineer (Python/LLM), Seoul (3–6 yrs, Equity) at a Salesforce-Backed $5B AI Company](https://haszno.com/hu/allasok/kulso/523517) – South Korea · **60**
 
 ## Hyundai AutoEver (1)
 

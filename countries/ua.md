@@ -10,10 +10,10 @@
 
 ## Alcor (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **73**
-- [Senior Software Engineer (Capture Tam, GO)](https://haszno.com/hu/allasok/kulso/521266) – Ukraine · **66**
+- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **75**
+- [Senior Software Engineer (Capture Tam, GO)](https://haszno.com/hu/allasok/kulso/521266) – Ukraine · **68**
 
 ## BetterMe (3)
 
@@ -52,9 +52,9 @@ Haszno Score: **65**/100
 
 ## CommIT (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – Ukraine · **72**
+- [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – Ukraine · **70**
 
 ## Description Ciklum (1)
 
@@ -64,10 +64,10 @@ Haszno Score: **72**/100
 
 ## EverAI (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **82**
-- [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **75**
+- [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **85**
+- [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **78**
 
 ## Fluent Trade Technologies (1)
 
@@ -102,10 +102,10 @@ Haszno Score: **72**/100
 
 ## Nextiva (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Technical Onboarding Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/670066) – Ukraine · remote · **84**
-- [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Ukraine · remote · **80**
+- [Technical Onboarding Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/670066) – Ukraine · remote · **82**
+- [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Ukraine · remote · **78**
 
 ## OSW Group (1)
 
@@ -140,9 +140,9 @@ Haszno Score: **74**/100
 
 ## Solidgate (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Junior Business Operations Manager](https://haszno.com/hu/allasok/kulso/426975) – Ukraine · remote · **77**
+- [Junior Business Operations Manager](https://haszno.com/hu/allasok/kulso/426975) – Ukraine · remote · **74**
 
 ## Tieto (2)
 
@@ -153,9 +153,9 @@ Haszno Score: **78**/100
 
 ## Uptech (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Rust Engineer](https://haszno.com/hu/allasok/kulso/521340) – Ukraine · **63**
+- [Rust Engineer](https://haszno.com/hu/allasok/kulso/521340) – Ukraine · **65**
 
 ## Valtech (1)
 

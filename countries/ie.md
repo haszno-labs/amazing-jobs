@@ -54,9 +54,9 @@ Haszno Score: **75**/100
 
 ## Astronomer (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/620937) – Ireland · remote · **78**
+- [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/620937) – Ireland · remote · **76**
 
 ## BJAK (1)
 
@@ -117,9 +117,9 @@ Haszno Score: **88**/100
 
 ## EverAI (1)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
-- [LLM Engineer — Post-Training (Remote - Ireland)](https://haszno.com/hu/allasok/kulso/591146) – Ireland · remote · **82**
+- [LLM Engineer — Post-Training (Remote - Ireland)](https://haszno.com/hu/allasok/kulso/591146) – Ireland · remote · **85**
 
 ## Fivetran (1)
 
@@ -144,9 +144,9 @@ Haszno Score: **74**/100
 
 ## Grifols (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Principal Biostatistician (Home Office, IE)](https://haszno.com/hu/allasok/kulso/529724) – Ireland · **63**
+- [Senior Principal Biostatistician (Home Office, IE)](https://haszno.com/hu/allasok/kulso/529724) – Ireland · **65**
 
 ## Huntress (4)
 

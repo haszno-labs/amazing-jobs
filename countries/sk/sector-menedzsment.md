@@ -1423,9 +1423,9 @@ Haszno Score: **71**/100
 
 ## Hewlett Packard Enterprise (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Backlog Management and Automation Intern](https://haszno.com/hu/allasok/kulso/579063) – Bratislava, Bratislavský kraj · **75**
+- [Backlog Management and Automation Intern](https://haszno.com/hu/allasok/kulso/579063) – Bratislava, Bratislavský kraj · **77**
 
 ## Hilti Slovakia spol. s r.o. (2)
 
@@ -2689,14 +2689,14 @@ Haszno Score: **71**/100
 
 ## PwC Slovakia (6)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **76**
-- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **82**
-- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **73**
-- [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **71**
-- [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **75**
-- [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **73**
+- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **78**
+- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **84**
+- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **75**
+- [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **73**
+- [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **77**
+- [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **75**
 
 ## radixal s.r.o. (1)
 
@@ -3197,14 +3197,14 @@ Haszno Score: **73**/100
 
 ## Swiss Re (6)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Senior Digital Risk Advisor (Hybrid option!](https://haszno.com/hu/allasok/kulso/587994) – Mlynské nivy 12, Bratislava · **73**
-- [Senior Business Manager (Hybrid)](https://haszno.com/hu/allasok/kulso/585476) – Twin City B, Mlynské nivy, Bratislava · **73**
-- [Governance Manager](https://haszno.com/hu/allasok/kulso/581849) – Mlynské nivy, Bratislava · **71**
-- [Senior Governance Manager](https://haszno.com/hu/allasok/kulso/581837) – Mlynské nivy, Bratislava · **71**
-- [Data &amp; Analytics Expert (hybrid)](https://haszno.com/hu/allasok/kulso/574530) – Mlynské nivy, Bratislava · **75**
-- [Data and Analytics Specialist (hybrid)](https://haszno.com/hu/allasok/kulso/555883) – Mlynské nivy, Bratislava · **71**
+- [Senior Digital Risk Advisor (Hybrid option!](https://haszno.com/hu/allasok/kulso/587994) – Mlynské nivy 12, Bratislava · **75**
+- [Senior Business Manager (Hybrid)](https://haszno.com/hu/allasok/kulso/585476) – Twin City B, Mlynské nivy, Bratislava · **75**
+- [Governance Manager](https://haszno.com/hu/allasok/kulso/581849) – Mlynské nivy, Bratislava · **73**
+- [Senior Governance Manager](https://haszno.com/hu/allasok/kulso/581837) – Mlynské nivy, Bratislava · **73**
+- [Data &amp; Analytics Expert (hybrid)](https://haszno.com/hu/allasok/kulso/574530) – Mlynské nivy, Bratislava · **77**
+- [Data and Analytics Specialist (hybrid)](https://haszno.com/hu/allasok/kulso/555883) – Mlynské nivy, Bratislava · **73**
 
 ## SYNERGIE (1)
 

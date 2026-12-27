@@ -118,9 +118,9 @@ Haszno Score: **70**/100
 
 ## TMA Proactive Partners (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Intermediate Intergration Developer](https://haszno.com/hu/allasok/kulso/533831) – South Africa · **63**
+- [Intermediate Intergration Developer](https://haszno.com/hu/allasok/kulso/533831) – South Africa · **65**
 
 ## World Fuel Services (1)
 

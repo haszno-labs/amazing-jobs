@@ -376,10 +376,10 @@ Haszno Score: **69**/100
 
 ## Mákvirág Étterem (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Mosogató/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575332) – Budapest XX. kerület · **69**
-- [Konyhai kisegítő/Mosogató](https://haszno.com/hu/allasok/kulso/536686) – Budapest · **67**
+- [Mosogató/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575332) – Budapest XX. kerület · **71**
+- [Konyhai kisegítő/Mosogató](https://haszno.com/hu/allasok/kulso/536686) – Budapest · **69**
 
 ## Marriott International (1)
 
@@ -403,9 +403,9 @@ Haszno Score: **81**/100
 
 ## Mega Logistic Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/641867) – Hajmas · **83**
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/641867) – Hajmas · **78**
 
 ## MEININGER Hotels (1)
 
@@ -415,9 +415,9 @@ Haszno Score: **70**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **75**
+- [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **78**
 
 ## Mind-Diák Iskolaszövetkezet (9)
 
@@ -507,9 +507,9 @@ Haszno Score: **76**/100
 
 ## Predor Systems Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Support technikus - Front desk](https://haszno.com/hu/allasok/kulso/532431) – Budapest · **79**
+- [Support technikus - Front desk](https://haszno.com/hu/allasok/kulso/532431) – Budapest · **81**
 
 ## Prodiák Iskolaszövetkezet (2)
 
@@ -534,9 +534,9 @@ Haszno Score: **76**/100
 
 ## Randstad Hungary (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Budapest · **76**
+- [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Budapest · **78**
 
 ## Remedios Magyarország Kft. (1)
 
@@ -582,9 +582,9 @@ Haszno Score: **69**/100
 
 ## Sun Palace Fitness Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Recepciós](https://haszno.com/hu/allasok/kulso/532494) – Hungary · **66**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/532494) – Hungary · **68**
 
 ## Szmore Burger Kft. (2)
 

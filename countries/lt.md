@@ -18,9 +18,9 @@ Haszno Score: **65**/100
 
 ## EverAI (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Affiliate Manager (Remote - Lithuania)](https://haszno.com/hu/allasok/kulso/476548) – Lithuania · remote · **75**
+- [Affiliate Manager (Remote - Lithuania)](https://haszno.com/hu/allasok/kulso/476548) – Lithuania · remote · **78**
 
 ## EY (1)
 

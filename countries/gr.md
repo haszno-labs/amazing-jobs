@@ -18,9 +18,9 @@ Haszno Score: **73**/100
 
 ## AI2CYBER (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [AI/RL Engineer (Only for GR Residents)](https://haszno.com/hu/allasok/kulso/489291) – Greece · **68**
+- [AI/RL Engineer (Only for GR Residents)](https://haszno.com/hu/allasok/kulso/489291) – Greece · **65**
 
 ## Brazino777 (1)
 
@@ -37,10 +37,10 @@ Haszno Score: **81**/100
 
 ## EverAI (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – Greece · remote · **82**
-- [Affiliate Manager (Remote - Greece)](https://haszno.com/hu/allasok/kulso/455574) – Greece · remote · **75**
+- [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – Greece · remote · **85**
+- [Affiliate Manager (Remote - Greece)](https://haszno.com/hu/allasok/kulso/455574) – Greece · remote · **78**
 
 ## iKnowHow S.A. (2)
 

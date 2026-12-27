@@ -1,10 +1,78 @@
 # Sweden – Svédország
 
-11,927 open jobs · 2,614 companies · Haszno Score 73/100 · 🆕 125 new in 24 h
+11,959 open jobs · 2,619 companies · Haszno Score 73/100 · 🆕 147 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
+
+## Skövde kommun (17)
+
+Haszno Score: **70**/100
+
+- [Sommarjobb - sjuksköterskeassistent](https://haszno.com/hu/allasok/kulso/700569) – Skövde · **72**
+- [Sommarjobb - sjuksköterska](https://haszno.com/hu/allasok/kulso/700567) – Skövde · **72**
+- [Sommarjobb - rehabassistent](https://haszno.com/hu/allasok/kulso/700541) – Skövde · **72**
+- [Sommarjobb – legitimerad fysioterapeut](https://haszno.com/hu/allasok/kulso/700540) – Skövde · **72**
+- [Sommarjobb - legitimerad arbetsterapeut](https://haszno.com/hu/allasok/kulso/700539) – Skövde · **72**
+- [Svärtagårdsskolan söker resurslärare](https://haszno.com/hu/allasok/kulso/632763) – Skövde · **74**
+- [Stödassistent till Daglig verksamhet](https://haszno.com/hu/allasok/kulso/610498) – Skövde · **69**
+- [VVS ingenjör med styrkompetens](https://haszno.com/hu/allasok/kulso/610418) – Skövde · **69**
+- [Rydskolan söker speciallärare 100%](https://haszno.com/hu/allasok/kulso/607423) – Skövde · **69**
+- [Undersköterska till Hemtjänst Billingen](https://haszno.com/hu/allasok/kulso/584276) – Skövde · **69**
+- [Undersköterska till Ekedals äldreboende](https://haszno.com/hu/allasok/kulso/584275) – Skövde · **69**
+- [Sommarjobb inom äldreomsorg, funktionsstöd och socialpsykiatri](https://haszno.com/hu/allasok/kulso/578000) – Skövde · **74**
+- [Stödassistent till korttidshem LSS barn och unga](https://haszno.com/hu/allasok/kulso/577796) – Skövde · **69**
+- [Enhetschef utredning omsorg](https://haszno.com/hu/allasok/kulso/574277) – Skövde · **69**
+- [Fritidsledare](https://haszno.com/hu/allasok/kulso/574263) – Skövde · **69**
+- [Omsorgspersonal till Bemanningsenhetens poolverksamhet](https://haszno.com/hu/allasok/kulso/542813) – Skövde · **67**
+- [Driftingenjörer till Skövde VA](https://haszno.com/hu/allasok/kulso/542773) – Skövde · **67**
+
+## Skövde Slakteri Aktiebolag (1)
+
+Haszno Score: **69**/100
+
+- [Sommarjobb Skövde Slakteri](https://haszno.com/hu/allasok/kulso/670544) – Skövde · **69**
+
+## Skruf Snus AB (1)
+
+Haszno Score: **70**/100
+
+- [Operational Technology Engineer](https://haszno.com/hu/allasok/kulso/542133) – Sävsjö · **70**
+
+## Skurups kommun (4)
+
+Haszno Score: **68**/100
+
+- [Stödassistenter till LSS-korttidsvistelse för barn och unga](https://haszno.com/hu/allasok/kulso/636297) – Skurup · **72**
+- [Lärare i svenska, engelska och SO, åk 1–6 Vikariat](https://haszno.com/hu/allasok/kulso/615464) – Skurup · **67**
+- [Vi söker två flexibla och självgående kockar till vår bemanningspool](https://haszno.com/hu/allasok/kulso/610381) – Skurup · **67**
+- [Handledare till Växt-huset med ansvar för vår återhämtningsträdgård](https://haszno.com/hu/allasok/kulso/593845) – Skurup · **67**
+
+## Sleep Good AB (1)
+
+Haszno Score: **63**/100
+
+- [Waynes Coffee pkhuset](https://haszno.com/hu/allasok/kulso/541058) – Stockholm · **63**
+
+## SM på vägen AB (1)
+
+Haszno Score: **68**/100
+
+- [Lastbilschaufför/ C- kort till Snabbgrossen i Årsta/Solna](https://haszno.com/hu/allasok/kulso/541767) – Stockholm · **68**
+
+## Smådjurskliniken Din Veterinär i Helsingborg Kommanditbolag (1)
+
+Haszno Score: **69**/100
+
+- [Legitimerad djursjukskötare eller Djurvåradre Nivå 3](https://haszno.com/hu/allasok/kulso/634639) – Helsingborg · **69**
+
+## Smart Parkering Sverige AB (2)
+
+Haszno Score: **75**/100
+
+- [IT-ansvarig till Smart Parkering med placeringsort Stockholm](https://haszno.com/hu/allasok/kulso/615473) – Botkyrka · **75**
+- [Kundservicemedarbetare sökes till Smart Parkering i Stockholm](https://haszno.com/hu/allasok/kulso/580551) – Botkyrka · **75**
 
 ## Smartare Rekrytering \@ Sverige AB (3)
 
@@ -339,7 +407,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Billackerare (slipare) sökes till Sörens Billack i Växjö](https://haszno.com/hu/allasok/kulso/694353) – Växjö · **75** · 🆕
+- [Billackerare (slipare) sökes till Sörens Billack i Växjö](https://haszno.com/hu/allasok/kulso/694353) – Växjö · **75**
 
 ## Sörmland Vatten och Avfall AB (3)
 
@@ -724,9 +792,9 @@ Haszno Score: **72**/100
 
 Haszno Score: **79**/100
 
-- [Extrajobb på lager - Västerås](https://haszno.com/hu/allasok/kulso/694362) – Västerås · **80** · 🆕
-- [Butiksmedarbetare (extrajobb) - Malmö](https://haszno.com/hu/allasok/kulso/694361) – Malmö · **82** · 🆕
-- [Butiksmedarbetare (extrajobb) - Linköping](https://haszno.com/hu/allasok/kulso/694360) – Linköping · **80** · 🆕
+- [Extrajobb på lager - Västerås](https://haszno.com/hu/allasok/kulso/694362) – Västerås · **80**
+- [Butiksmedarbetare (extrajobb) - Malmö](https://haszno.com/hu/allasok/kulso/694361) – Malmö · **82**
+- [Butiksmedarbetare (extrajobb) - Linköping](https://haszno.com/hu/allasok/kulso/694360) – Linköping · **80**
 - [Extrajobb inom kundservice - Distans/Hemifrån](https://haszno.com/hu/allasok/kulso/608375) – Sweden · **72**
 - [Extrajobb som admin – Distans/Hemifrån](https://haszno.com/hu/allasok/kulso/575514) – Sweden · **72**
 - [Extrajobb på lager - Uppsala](https://haszno.com/hu/allasok/kulso/575507) – Uppsala · **82**
@@ -1193,6 +1261,12 @@ Haszno Score: **75**/100
 - [Front Office Crew, Extra vid behov, -Home Hotel Magasinet Trelleborg](https://haszno.com/hu/allasok/kulso/593798) – Trelleborg · **80**
 - [Sous Chef \| NOR Brasserie](https://haszno.com/hu/allasok/kulso/542926) – Umeå · **73**
 - [Vi söker ny stjärna till Housekeeping på Home Hotel Drott](https://haszno.com/hu/allasok/kulso/542097) – Karlstad · **73**
+
+## Streetfood från Norrbotten AB (1)
+
+Haszno Score: **77**/100
+
+- [Restaurangmedarbetare extra](https://haszno.com/hu/allasok/kulso/735345) – Luleå · **77** · 🆕
 
 ## Strength In Motion Sweden AB (6)
 
@@ -3048,6 +3122,12 @@ Haszno Score: **73**/100
 - [Sommar- och extravikarier sökes till vår funktionshinderverksamhet](https://haszno.com/hu/allasok/kulso/606338) – Trosa · **74**
 - [Sommarjobba med oss i äldreomsorgen](https://haszno.com/hu/allasok/kulso/541850) – Trosa · **72**
 
+## Tröls på kajen AB (1)
+
+Haszno Score: **75**/100
+
+- [Kreativ och självgående kock med passion för matlagning - tillträde 11 jan](https://haszno.com/hu/allasok/kulso/735369) – Malmö · **75** · 🆕
+
 ## Tryg (2)
 
 Haszno Score: **74**/100
@@ -4184,10 +4264,10 @@ Haszno Score: **75**/100
 
 ## Vattenfall (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Application Operations Engineer / Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/671058) – Sweden · **73**
-- [Systemutvecklare - Regulated Asset Solutions](https://haszno.com/hu/allasok/kulso/525719) – Sweden · **66**
+- [Application Operations Engineer / Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/671058) – Sweden · **75**
+- [Systemutvecklare - Regulated Asset Solutions](https://haszno.com/hu/allasok/kulso/525719) – Sweden · **68**
 
 ## Vattenfall AB (21)
 
@@ -4220,7 +4300,7 @@ Haszno Score: **77**/100
 Haszno Score: **68**/100
 
 - [Bartender](https://haszno.com/hu/allasok/kulso/695474) – Stockholm · **68** · 🆕
-- [Kock](https://haszno.com/hu/allasok/kulso/694354) – Stockholm · **68** · 🆕
+- [Kock](https://haszno.com/hu/allasok/kulso/694354) – Stockholm · **68**
 
 ## Växa Sverige Ekonomisk förening (7)
 

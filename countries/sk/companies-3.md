@@ -1486,10 +1486,10 @@ Haszno Score: **79**/100
 
 ## MinebeaMitsumi Europe (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Advanced Development Engineer for Hardware Design for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/662177) – Košice · remote · **80**
-- [Advanced Hardware Design Engineer for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/526270) – Košice · remote · **73**
+- [Advanced Development Engineer for Hardware Design for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/662177) – Košice · remote · **82**
+- [Advanced Hardware Design Engineer for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/526270) – Košice · remote · **75**
 
 ## Minipivovar TATRAS, s. r. o. (1)
 
@@ -3493,9 +3493,9 @@ Haszno Score: **68**/100
 
 ## Otis Elevator Co. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **58**/100
 
-- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **61**
+- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **58**
 
 ## OTIS Výťahy s.r.o. (3)
 
@@ -5498,17 +5498,17 @@ Haszno Score: **72**/100
 
 ## PwC Slovakia (9)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **76**
-- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **82**
-- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **75**
-- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **73**
-- [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **71**
-- [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **75**
-- [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **73**
-- [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **80**
-- [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Bratislava · **75**
+- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **78**
+- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **84**
+- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **77**
+- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **75**
+- [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **73**
+- [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **77**
+- [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **75**
+- [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **82**
+- [Accounting Associate with German (m/f)](https://haszno.com/hu/allasok/kulso/526273) – Bratislava · **77**
 
 ## QLF Slovakia s. r. o. (2)
 

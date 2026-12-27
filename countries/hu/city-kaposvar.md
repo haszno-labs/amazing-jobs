@@ -1,12 +1,8 @@
 # Kaposvár · Hungary – Magyarország
 
-20 open jobs · 17 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+20 open jobs · 17 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Folyamatmérnök - Porfestő üzem](https://haszno.com/hu/allasok/kulso/703628) – Trenkwalder – Kaposvár · **77** · 🆕
 
 ## Adokontroll Bt. (1)
 
@@ -35,9 +31,9 @@ Haszno Score: **75**/100
 
 ## Job Force Iskolaszövetkezet (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **81**
+- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **83**
 
 ## K H Bank Zrt. (1)
 
@@ -105,7 +101,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Folyamatmérnök - Porfestő üzem](https://haszno.com/hu/allasok/kulso/703628) – Kaposvár · **77** · 🆕
+- [Folyamatmérnök - Porfestő üzem](https://haszno.com/hu/allasok/kulso/703628) – Kaposvár · **77**
 
 ## Vem Metal Kft. (1)
 

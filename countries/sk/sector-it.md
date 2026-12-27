@@ -1474,16 +1474,16 @@ Haszno Score: **71**/100
 
 ## Swiss Re (8)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Senior Cloud Engineer](https://haszno.com/hu/allasok/kulso/594864) – Twin City B, Mlynské nivy, Bratislava · **67**
-- [Lead Data Analytics Engineer](https://haszno.com/hu/allasok/kulso/592632) – Twin City B, Mlynské nivy, Bratislava · **71**
-- [Data Engineer / Group Sustainability/](https://haszno.com/hu/allasok/kulso/585152) – Twin City B, Mlynské nivy, Bratislava · **75**
-- [Technical Architect](https://haszno.com/hu/allasok/kulso/582016) – Twin City B, Mlynské nivy, Bratislava · **73**
-- [Data Analytics Engineer](https://haszno.com/hu/allasok/kulso/576835) – Twin City B, Mlynské nivy, Bratislava · **71**
-- [Kubernetes Platform Engineer](https://haszno.com/hu/allasok/kulso/576486) – Twin City B, Mlynské nivy, Bratislava · **71**
-- [Cloud Engineer - Managed Application Platform](https://haszno.com/hu/allasok/kulso/567046) – Twin City B, Mlynské nivy, Bratislava · **75**
-- [IT Resilience Technical Engineer (Hybrid option)](https://haszno.com/hu/allasok/kulso/557846) – Mlynské nivy 12, Bratislava · **75**
+- [Senior Cloud Engineer](https://haszno.com/hu/allasok/kulso/594864) – Twin City B, Mlynské nivy, Bratislava · **69**
+- [Lead Data Analytics Engineer](https://haszno.com/hu/allasok/kulso/592632) – Twin City B, Mlynské nivy, Bratislava · **73**
+- [Data Engineer / Group Sustainability/](https://haszno.com/hu/allasok/kulso/585152) – Twin City B, Mlynské nivy, Bratislava · **77**
+- [Technical Architect](https://haszno.com/hu/allasok/kulso/582016) – Twin City B, Mlynské nivy, Bratislava · **75**
+- [Data Analytics Engineer](https://haszno.com/hu/allasok/kulso/576835) – Twin City B, Mlynské nivy, Bratislava · **73**
+- [Kubernetes Platform Engineer](https://haszno.com/hu/allasok/kulso/576486) – Twin City B, Mlynské nivy, Bratislava · **73**
+- [Cloud Engineer - Managed Application Platform](https://haszno.com/hu/allasok/kulso/567046) – Twin City B, Mlynské nivy, Bratislava · **77**
+- [IT Resilience Technical Engineer (Hybrid option)](https://haszno.com/hu/allasok/kulso/557846) – Mlynské nivy 12, Bratislava · **77**
 
 ## SYNOT Games SK s. r. o. (2)
 

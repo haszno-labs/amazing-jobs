@@ -37,9 +37,9 @@ Haszno Score: **77**/100
 
 ## Erste Bank Hungary Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/490999) – Nyíregyháza · **78**
+- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/490999) – Nyíregyháza · **81**
 
 ## Hubner H Kft. (2)
 
@@ -75,9 +75,9 @@ Haszno Score: **84**/100
 
 ## Mf Credit Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/171082) – Nyíregyháza · **66**
+- [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/171082) – Nyíregyháza · **69**
 
 ## Michelin Hungaria Kft. (1)
 
@@ -148,9 +148,9 @@ Haszno Score: **82**/100
 
 ## Randstad Hungary (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **73**
+- [Energetikai gépész](https://haszno.com/hu/allasok/kulso/576389) – Nyíregyháza · **75**
 
 ## Stettin Hungaria Kft. (1)
 
@@ -160,9 +160,9 @@ Haszno Score: **78**/100
 
 ## Veolia Energia Magyarország Zrt. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Betanuló kazángépész](https://haszno.com/hu/allasok/kulso/171077) – Nyíregyháza · **69**
+- [Betanuló kazángépész](https://haszno.com/hu/allasok/kulso/171077) – Nyíregyháza · **72**
 
 ## Work Vox B V (2)
 

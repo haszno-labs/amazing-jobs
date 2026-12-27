@@ -1,10 +1,18 @@
 # Czechia – Csehország
 
-7,631 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
+7,631 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## IF FACILITY a.s. (3)
+
+Haszno Score: **65**/100
+
+- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/563171) – Praha · **61**
+- [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/562141) – Bruntál · **65**
+- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/561093) – Praha · **68**
 
 ## IFE-CR,a.s. (1)
 
@@ -4377,6 +4385,7 @@ Haszno Score: **58**/100
 
 Haszno Score: **78**/100
 
+- [Procesní inženýr pro automatizaci](https://haszno.com/hu/allasok/kulso/735338) – Kraj Vysočina · **84** · 🆕
 - [HR Generalist/Mzdová účetní](https://haszno.com/hu/allasok/kulso/694352) – Pardubický kraj · **82**
 - [Technolog se zaměřením na programování \| Plzeň](https://haszno.com/hu/allasok/kulso/690011) – Plzeňský kraj · **86**
 - [EHS Specialista](https://haszno.com/hu/allasok/kulso/650897) – Kraj Vysočina · **84**
@@ -4472,7 +4481,6 @@ Haszno Score: **78**/100
 - [Technický specialista stavebních reklamací - Olomouc](https://haszno.com/hu/allasok/kulso/544798) – Olomoucký kraj · **73**
 - [Průmyslový inženýr](https://haszno.com/hu/allasok/kulso/544797) – Plzeňský kraj · **77**
 - [Obráběč/ka kovů\| Až 50 000 \| Jednosměnný provoz](https://haszno.com/hu/allasok/kulso/544796) – Jihomoravský kraj · **73**
-- [Procesní inženýr pro automatizaci](https://haszno.com/hu/allasok/kulso/544795) – Kraj Vysočina · **75**
 - [Fyzioterapeut / Fyzioterapeutka \| Lázně Bělohrad \| Možnost práce v lázních i centru rehabilitace](https://haszno.com/hu/allasok/kulso/544594) – Královéhradecký kraj · **73**
 - [Polní pokusník](https://haszno.com/hu/allasok/kulso/544593) – Jihomoravský kraj · **73**
 - [Specialista technické dokumentace (Elektro) - absolventi vítáni](https://haszno.com/hu/allasok/kulso/544592) – Plzeňský kraj · **77**
@@ -6681,9 +6689,9 @@ Haszno Score: **70**/100
 
 ## MSD (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Senior Workday Configuration Specialist (Recruiting &amp; Talent )](https://haszno.com/hu/allasok/kulso/543499) – Praha · **71**
+- [Senior Workday Configuration Specialist (Recruiting &amp; Talent )](https://haszno.com/hu/allasok/kulso/543499) – Praha · **73**
 
 ## MSD Czech Republic s.r.o. (2)
 
@@ -10373,21 +10381,3 @@ Haszno Score: **61**/100
 Haszno Score: **65**/100
 
 - [Účetní všeobecný m/ž](https://haszno.com/hu/allasok/kulso/558498) – Moravský Krumlov · **65**
-
-## REAL EXPERT BAUSERVIS s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Stavební údržbář/údržbářka budov a inženýrských děl](https://haszno.com/hu/allasok/kulso/558528) – Ostrava · **65**
-
-## Reas.cz (1)
-
-Haszno Score: **60**/100
-
-- [Account Manager pro Reas.cz](https://haszno.com/hu/allasok/kulso/544879) – Praha · **60**
-
-## Rebiere s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [svářeč](https://haszno.com/hu/allasok/kulso/560182) – Domažlice · **62**

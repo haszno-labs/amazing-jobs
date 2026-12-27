@@ -56,9 +56,9 @@ Haszno Score: **85**/100
 
 ## Jabil Circuit Magyarország Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Junior treasury analyst](https://haszno.com/hu/allasok/kulso/532480) – Szombathely · **76**
+- [Junior treasury analyst](https://haszno.com/hu/allasok/kulso/532480) – Szombathely · **78**
 
 ## Lidl (1)
 
@@ -86,9 +86,9 @@ Haszno Score: **92**/100
 
 ## Rapko Door Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Szombathely - Árnyékolástechnikai beépítő partnereket keresünk](https://haszno.com/hu/allasok/kulso/532390) – Szombathely · **76**
+- [Szombathely - Árnyékolástechnikai beépítő partnereket keresünk](https://haszno.com/hu/allasok/kulso/532390) – Szombathely · **78**
 
 ## Schaeffler (2)
 

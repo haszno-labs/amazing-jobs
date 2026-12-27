@@ -54,9 +54,9 @@ Haszno Score: **73**/100
 
 ## Avl (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [IT Helpdesk specialist](https://haszno.com/hu/allasok/kulso/532435) – Érd · **63**
+- [IT Helpdesk specialist](https://haszno.com/hu/allasok/kulso/532435) – Érd · **65**
 
 ## Bebusch Hungaria Kft. (1)
 
@@ -140,9 +140,9 @@ Haszno Score: **79**/100
 
 ## Control System Ipari Automatizalas és Cnc Szerviz Korlátolt Felelősségű Tarsas (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Szervizkoordinátor / szerviz diszpécser](https://haszno.com/hu/allasok/kulso/524077) – Dunaharaszti · **76**
+- [Szervizkoordinátor / szerviz diszpécser](https://haszno.com/hu/allasok/kulso/524077) – Dunaharaszti · **78**
 
 ## Decathlon (1)
 
@@ -294,10 +294,10 @@ Haszno Score: **73**/100
 
 ## Gws Szolgáltató Iskolaszövetkezet (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Debrecen · **83**
-- [Ügyfélszolgálati diák - Tiszaug](https://haszno.com/hu/allasok/kulso/669333) – Tiszaug · **83**
+- [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Debrecen · **81**
+- [Ügyfélszolgálati diák - Tiszaug](https://haszno.com/hu/allasok/kulso/669333) – Tiszaug · **81**
 
 ## H Derma Kft. (1)
 
@@ -332,22 +332,22 @@ Haszno Score: **70**/100
 
 ## K H Bank Zrt. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
-- [telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/644077) – Budapest · **90**
+- [telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/644077) – Budapest · **88**
 - [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/499252) – Debrecen · **78**
 
 ## Kdb Bank Europa Zrt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Telefonos ügyfélszolgálati munkatárs (nem értékesítő)](https://haszno.com/hu/allasok/kulso/524096) – Budapest · **74**
+- [Telefonos ügyfélszolgálati munkatárs (nem értékesítő)](https://haszno.com/hu/allasok/kulso/524096) – Budapest · **76**
 
 ## Leadec Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **83**
+- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **78**
 
 ## Lvc Diamond Kft. (1)
 
@@ -383,9 +383,9 @@ Haszno Score: **74**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Szerviz munkafelvevő](https://haszno.com/hu/allasok/kulso/572086) – Hungary · **72**
+- [Szerviz munkafelvevő](https://haszno.com/hu/allasok/kulso/572086) – Hungary · **75**
 
 ## Mercarius Kft. (1)
 
@@ -628,9 +628,9 @@ Haszno Score: **71**/100
 
 ## Swiss Medical Services Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Recepciós és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/450612) – Budapest · **78**
+- [Recepciós és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/450612) – Budapest · **76**
 
 ## The HEINEKEN Company (1)
 
@@ -655,9 +655,9 @@ Haszno Score: **73**/100
 
 ## Trans Sped Container Logistic Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Fuvarszervező(diszpécser)-német nyelvtudással](https://haszno.com/hu/allasok/kulso/524241) – Budapest · **76**
+- [Fuvarszervező(diszpécser)-német nyelvtudással](https://haszno.com/hu/allasok/kulso/524241) – Budapest · **78**
 
 ## Transcom Hungary Kft. (4)
 
@@ -696,10 +696,10 @@ Haszno Score: **78**/100
 
 ## VELUX (4)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Dutch-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/658081) – Budapest · **80**
-- [Vevőszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/624261) – Budapest · **80**
+- [Vevőszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/624261) – Budapest · **75**
 - [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/591639) – Budapest · **71**
 - [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/540339) – Sopron · **71**
 

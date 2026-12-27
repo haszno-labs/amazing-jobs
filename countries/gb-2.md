@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,625 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+4,626 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -390,9 +390,9 @@ Haszno Score: **78**/100
 
 ## Ripjar (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Principal Engineer - Ripjar Screening](https://haszno.com/hu/allasok/kulso/521239) – United Kingdom · **63**
+- [Principal Engineer - Ripjar Screening](https://haszno.com/hu/allasok/kulso/521239) – United Kingdom · **65**
 
 ## Rise Technical Recruitment Limited (36)
 
@@ -600,10 +600,10 @@ Haszno Score: **76**/100
 
 ## Runware (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **77**
-- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/489240) – United Kingdom · **70**
+- [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **75**
+- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/489240) – United Kingdom · **68**
 
 ## Rutherford Briant (3)
 
@@ -1457,16 +1457,16 @@ Haszno Score: **83**/100
 
 ## The Adaptavist Group (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Services Project Manager](https://haszno.com/hu/allasok/kulso/525723) – United Kingdom · **63**
+- [Senior Services Project Manager](https://haszno.com/hu/allasok/kulso/525723) – United Kingdom · **65**
 
 ## The Ardonagh Group (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Digital Product Specialist](https://haszno.com/hu/allasok/kulso/657535) – United Kingdom · **75**
-- [Senior Network Lead](https://haszno.com/hu/allasok/kulso/593025) – United Kingdom · **70**
+- [Digital Product Specialist](https://haszno.com/hu/allasok/kulso/657535) – United Kingdom · **73**
+- [Senior Network Lead](https://haszno.com/hu/allasok/kulso/593025) – United Kingdom · **68**
 
 ## The Automobile Association (3)
 
@@ -1739,9 +1739,9 @@ Haszno Score: **77**/100
 
 ## Tin Can (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Country Manager, UK](https://haszno.com/hu/allasok/kulso/524899) – United Kingdom · remote · **71**
+- [Country Manager, UK](https://haszno.com/hu/allasok/kulso/524899) – United Kingdom · remote · **73**
 
 ## Tina Lacey Recruitment (1)
 
@@ -2082,10 +2082,10 @@ Haszno Score: **73**/100
 
 ## Varicent (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Account Executive - International](https://haszno.com/hu/allasok/kulso/426982) – United Kingdom · remote · **69**
-- [Account Executive - International (French Speaking)](https://haszno.com/hu/allasok/kulso/426978) – United Kingdom · remote · **69**
+- [Account Executive - International](https://haszno.com/hu/allasok/kulso/426982) – United Kingdom · remote · **66**
+- [Account Executive - International (French Speaking)](https://haszno.com/hu/allasok/kulso/426978) – United Kingdom · remote · **66**
 
 ## Veeam Software (2)
 
@@ -2330,9 +2330,9 @@ Haszno Score: **77**/100
 
 ## watchTowr (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/675576) – United Kingdom · **75**
+- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/675576) – United Kingdom · **70**
 
 ## Waterworks (1)
 

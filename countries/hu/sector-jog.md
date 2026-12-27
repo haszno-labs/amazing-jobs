@@ -44,9 +44,9 @@ Haszno Score: **68**/100
 
 ## Bkk Zrt. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
-- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/640322) – Budapest · **78**
+- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/640322) – Budapest · **80**
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/601340) – Hungary · **72**
 
 ## BlackRock (1)
@@ -88,9 +88,9 @@ Haszno Score: **72**/100
 
 ## Chargeblast (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Corporate Counsel](https://haszno.com/hu/allasok/kulso/523506) – Hungary · remote · **68**
+- [Corporate Counsel](https://haszno.com/hu/allasok/kulso/523506) – Hungary · remote · **70**
 
 ## China Construction Bank Europe S A Magyarországi Fióktelepe (1)
 
@@ -106,9 +106,9 @@ Haszno Score: **81**/100
 
 ## Egis Gyogyszergyar Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/525347) – Budapest · **81**
+- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/525347) – Budapest · **78**
 
 ## Egis Pharmaceuticals PLC (1)
 
@@ -221,9 +221,9 @@ Haszno Score: **70**/100
 
 ## Metro Kereskedelmi Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **78**
+- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **75**
 
 ## MOL Group (1)
 
@@ -259,9 +259,9 @@ Haszno Score: **75**/100
 
 ## Randstad Hungary (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Szenior jogi koordinátor](https://haszno.com/hu/allasok/kulso/524043) – Hungary · **67**
+- [Szenior jogi koordinátor](https://haszno.com/hu/allasok/kulso/524043) – Hungary · **69**
 
 ## Rendszerinformatika Zrt. (1)
 
@@ -314,9 +314,9 @@ Haszno Score: **93**/100
 
 ## Veolia Energia Magyarország Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **81**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **84**
 
 ## Vodafone (1)
 
@@ -326,9 +326,9 @@ Haszno Score: **63**/100
 
 ## VOIS (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **70**
+- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **67**
 
 ## WHC Ltd (1)
 

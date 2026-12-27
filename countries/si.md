@@ -31,12 +31,12 @@ Haszno Score: **59**/100
 
 ## AGADO d.o.o. (4)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Pravnik – pravno in poslovno svetovanje (m/ž) Ljubljana](https://haszno.com/hu/allasok/kulso/653574) – Ljubljana · **64**
-- [Delavec v pakirnici / skladišču (m/ž) - Slovenske Konjice](https://haszno.com/hu/allasok/kulso/547731) – Slovenske Konjice · **59**
-- [Kontrolor kakovosti v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/545263) – Novo Mesto · **57**
-- [Delo v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/544967) – Moravče · **62**
+- [Pravnik – pravno in poslovno svetovanje (m/ž) Ljubljana](https://haszno.com/hu/allasok/kulso/653574) – Ljubljana · **62**
+- [Delavec v pakirnici / skladišču (m/ž) - Slovenske Konjice](https://haszno.com/hu/allasok/kulso/547731) – Slovenske Konjice · **57**
+- [Kontrolor kakovosti v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/545263) – Novo Mesto · **55**
+- [Delo v proizvodnji (m/ž)](https://haszno.com/hu/allasok/kulso/544967) – Moravče · **60**
 
 ## Agencija I.Q. d.o.o. (1)
 
@@ -387,9 +387,9 @@ Haszno Score: **57**/100
 
 ## HRM rešitve d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Samostojni Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/549484) – Novo mesto · **57**
+- [Samostojni Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/549484) – Novo mesto · **54**
 
 ## IMP PUMPS, d.o.o. (2)
 
@@ -853,10 +853,10 @@ Haszno Score: **70**/100
 
 ## Personal center d.o.o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Čistilec/ka (m/ž)](https://haszno.com/hu/allasok/kulso/578284) – Osrednjeslovenska - LJ , Slovenija · **64**
-- [Čistilka/ec (m/ž)](https://haszno.com/hu/allasok/kulso/578281) – Osrednjeslovenska - LJ , Slovenija · **64**
+- [Čistilec/ka (m/ž)](https://haszno.com/hu/allasok/kulso/578284) – Osrednjeslovenska - LJ , Slovenija · **62**
+- [Čistilka/ec (m/ž)](https://haszno.com/hu/allasok/kulso/578281) – Osrednjeslovenska - LJ , Slovenija · **62**
 
 ## Perutnina Ptuj d.o.o. (5)
 
@@ -1573,12 +1573,12 @@ Haszno Score: **57**/100
 
 ## UVECTO d.o.o. (4)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Full stack razvijalec (m/ž)](https://haszno.com/hu/allasok/kulso/639242) – Komenda · **64**
-- [Vzdrževalec / Operativni sodelavec (m/ž)](https://haszno.com/hu/allasok/kulso/578280) – Komenda · **64**
-- [Skladiščni manipulant (m/ž)](https://haszno.com/hu/allasok/kulso/548342) – Kamnik · **59**
-- [Regionalni vizualni merchandiser (m/ž) – LELOSI Slovenija](https://haszno.com/hu/allasok/kulso/546099) – Komenda, Teren · **62**
+- [Full stack razvijalec (m/ž)](https://haszno.com/hu/allasok/kulso/639242) – Komenda · **62**
+- [Vzdrževalec / Operativni sodelavec (m/ž)](https://haszno.com/hu/allasok/kulso/578280) – Komenda · **62**
+- [Skladiščni manipulant (m/ž)](https://haszno.com/hu/allasok/kulso/548342) – Kamnik · **57**
+- [Regionalni vizualni merchandiser (m/ž) – LELOSI Slovenija](https://haszno.com/hu/allasok/kulso/546099) – Komenda, Teren · **60**
 
 ## VANCAS HOTEL d.o.o. (3)
 

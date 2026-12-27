@@ -76,9 +76,9 @@ Haszno Score: **79**/100
 
 ## Ewor (1)
 
-Haszno Score: **89**/100
+Haszno Score: **91**/100
 
-- [Agentic AI Co-Founder / Head of Product (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/654731) – Budapest, Hungary · remote · **89**
+- [Agentic AI Co-Founder / Head of Product (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/654731) – Budapest, Hungary · remote · **91**
 
 ## Hawk-Eye Innovations (1)
 
@@ -141,10 +141,10 @@ Haszno Score: **79**/100
 
 ## Poland and Central-Eastern Europe (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Senior Data Streaming Engineer](https://haszno.com/hu/allasok/kulso/583633) – Bulgaria; Czechia; Hungary; Moldavia; Other; Poland; Romania; Slovakia · **76**
-- [Mobile QA Manual (Budapest)](https://haszno.com/hu/allasok/kulso/583632) – Hungary · **77**
+- [Mobile QA Manual (Budapest)](https://haszno.com/hu/allasok/kulso/583632) – Hungary · **73**
 
 ## Raiffeisen Bank Polska S.A. (1)
 
@@ -162,8 +162,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
+- [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/735378) – Budapest · **78**
 - [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **78** · 🆕
-- [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/698103) – Budapest · **78**
 - [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **76**
 - [Junior AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/675329) – Budapest · **76**
 - [Product Builder - Agentic Supply Chain Planning](https://haszno.com/hu/allasok/kulso/675322) – Budapest · **78**

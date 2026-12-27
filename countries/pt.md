@@ -45,9 +45,9 @@ Haszno Score: **76**/100
 
 ## Bitsight (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Forward Deployed Engineer Consultant, Professional Services](https://haszno.com/hu/allasok/kulso/521265) – Portugal · **66**
+- [Forward Deployed Engineer Consultant, Professional Services](https://haszno.com/hu/allasok/kulso/521265) – Portugal · **68**
 
 ## BJAK (1)
 
@@ -134,9 +134,9 @@ Haszno Score: **72**/100
 
 ## EverAI (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Affiliate Manager (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/455579) – Portugal · remote · **75**
+- [Affiliate Manager (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/455579) – Portugal · remote · **78**
 
 ## FARFETCH (1)
 

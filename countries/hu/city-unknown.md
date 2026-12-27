@@ -42,9 +42,9 @@ Haszno Score: **73**/100
 
 ## adm Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/416157) – Hungary · remote · **75**
+- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/416157) – Hungary · remote · **72**
 
 ## Adverteyes (2)
 
@@ -207,9 +207,9 @@ Haszno Score: **70**/100
 
 ## Balatonszárszói Közös Önkormányzati Hivatal (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Titkársági- és igazgatási ügyintéző](https://haszno.com/hu/allasok/kulso/522994) – Hungary · **68**
+- [Titkársági- és igazgatási ügyintéző](https://haszno.com/hu/allasok/kulso/522994) – Hungary · **70**
 
 ## Bamboo Works (1)
 
@@ -232,10 +232,10 @@ Haszno Score: **65**/100
 
 ## Bardi Auto Zrt. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Értékesítő](https://haszno.com/hu/allasok/kulso/524253) – Hungary · **67**
-- [Kiszállító](https://haszno.com/hu/allasok/kulso/522993) – Hungary · **67**
+- [Értékesítő](https://haszno.com/hu/allasok/kulso/524253) – Hungary · **69**
+- [Kiszállító](https://haszno.com/hu/allasok/kulso/522993) – Hungary · **69**
 
 ## Baseee (1)
 
@@ -324,9 +324,9 @@ Haszno Score: **65**/100
 
 ## BizWorks (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Hunter Sales Partner](https://haszno.com/hu/allasok/kulso/534798) – Hungary · remote · **73**
+- [Hunter Sales Partner](https://haszno.com/hu/allasok/kulso/534798) – Hungary · remote · **75**
 
 ## Bkk Zrt. (16)
 
@@ -399,11 +399,11 @@ Haszno Score: **70**/100
 
 ## Bosch Group (13)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Karbantartási csoportvezető \| Maintenance Group Leader](https://haszno.com/hu/allasok/kulso/546202) – Hungary · **72**
-- [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/546201) – Hungary · **72**
-- [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/546200) – Hungary · **72**
+- [Karbantartási csoportvezető \| Maintenance Group Leader](https://haszno.com/hu/allasok/kulso/546202) – Hungary · **70**
+- [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/546201) – Hungary · **70**
+- [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/546200) – Hungary · **70**
 - [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/546199) – Hungary · **72**
 - [Alkalmazásmérnök \| Application Engineer](https://haszno.com/hu/allasok/kulso/546198) – Hungary · **72**
 - [Vám- és logisztikai specialista \| Customs and logistics specialist](https://haszno.com/hu/allasok/kulso/546197) – Hungary · **72**
@@ -477,9 +477,9 @@ Haszno Score: **61**/100
 
 ## Carbide Tools Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/532490) – Hungary · **68**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/532490) – Hungary · **70**
 
 ## Castrol (1)
 
@@ -508,15 +508,15 @@ Haszno Score: **71**/100
 
 ## Cellcomp Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [KÖNYVELŐ](https://haszno.com/hu/allasok/kulso/487454) – Hungary · **75**
+- [KÖNYVELŐ](https://haszno.com/hu/allasok/kulso/487454) – Hungary · **70**
 
 ## Cembra Money Bank AG (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Product Manager - all genders](https://haszno.com/hu/allasok/kulso/660520) – Hungary · **75**
+- [Senior Product Manager - all genders](https://haszno.com/hu/allasok/kulso/660520) – Hungary · **70**
 
 ## Centervill Kft. (1)
 
@@ -541,9 +541,9 @@ Haszno Score: **66**/100
 
 ## Chargeblast (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Corporate Counsel](https://haszno.com/hu/allasok/kulso/523506) – Hungary · remote · **68**
+- [Corporate Counsel](https://haszno.com/hu/allasok/kulso/523506) – Hungary · remote · **70**
 
 ## Cielo (1)
 
@@ -628,10 +628,10 @@ Haszno Score: **71**/100
 
 ## Culligan Hungary Kft. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [HoReCa Értékesítési Képviselő - Nyugat-Magyarország](https://haszno.com/hu/allasok/kulso/641899) – Hungary · **75**
-- [Telesales munkatárs](https://haszno.com/hu/allasok/kulso/426247) – Hungary · **68**
+- [Telesales munkatárs](https://haszno.com/hu/allasok/kulso/426247) – Hungary · **65**
 
 ## Curtiss Wright Antriebstechnik GmbH (1)
 
@@ -778,9 +778,9 @@ Haszno Score: **70**/100
 
 ## Dr. Répási Gábor e.v. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Áruszállító sofőr](https://haszno.com/hu/allasok/kulso/522990) – Hungary · **62**
+- [Áruszállító sofőr](https://haszno.com/hu/allasok/kulso/522990) – Hungary · **64**
 
 ## Drpg Kereskedemi és Szolgáltató Kft. (1)
 
@@ -803,9 +803,9 @@ Haszno Score: **79**/100
 
 ## E.ON Ügyfélszolgálati Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Adminisztratív munkatárs](https://haszno.com/hu/allasok/kulso/471157) – Hungary · **75**
+- [Adminisztratív munkatárs](https://haszno.com/hu/allasok/kulso/471157) – Hungary · **72**
 
 ## E2 Hungary Zrt. (1)
 
@@ -821,9 +821,9 @@ Haszno Score: **61**/100
 
 ## EF (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Finance Manager](https://haszno.com/hu/allasok/kulso/525327) – Hungary · **58**
+- [Finance Manager](https://haszno.com/hu/allasok/kulso/525327) – Hungary · **60**
 
 ## Egis Gyogyszergyar Zrt. (1)
 
@@ -887,19 +887,19 @@ Haszno Score: **56**/100
 
 ## Erste Bank Hungary Zrt. (4)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Bankfióki tanácsadó - Árkád](https://haszno.com/hu/allasok/kulso/678545) – Hungary · **77**
-- [Szenior operációs szakértő - Trade finance](https://haszno.com/hu/allasok/kulso/507730) – Hungary · **70**
-- [Hálózatüzemeltető rendszermérnök (Cisco)](https://haszno.com/hu/allasok/kulso/178509) – Hungary · **63**
-- [Telebankár - távmunkában is végezhető, teljes vagy részmunkaidős](https://haszno.com/hu/allasok/kulso/171029) – Hungary · **63**
+- [Bankfióki tanácsadó - Árkád](https://haszno.com/hu/allasok/kulso/678545) – Hungary · **80**
+- [Szenior operációs szakértő - Trade finance](https://haszno.com/hu/allasok/kulso/507730) – Hungary · **73**
+- [Hálózatüzemeltető rendszermérnök (Cisco)](https://haszno.com/hu/allasok/kulso/178509) – Hungary · **66**
+- [Telebankár - távmunkában is végezhető, teljes vagy részmunkaidős](https://haszno.com/hu/allasok/kulso/171029) – Hungary · **66**
 
 ## Erste Magyarország (2)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Szenior termékmenedzser - Otthon és Támogatások Squad](https://haszno.com/hu/allasok/kulso/525331) – Hungary · **59**
-- [Hitelezési tanácsadó - Pesti Partner Centrum](https://haszno.com/hu/allasok/kulso/525326) – Hungary · **65**
+- [Szenior termékmenedzser - Otthon és Támogatások Squad](https://haszno.com/hu/allasok/kulso/525331) – Hungary · **61**
+- [Hitelezési tanácsadó - Pesti Partner Centrum](https://haszno.com/hu/allasok/kulso/525326) – Hungary · **67**
 
 ## Esense (1)
 
@@ -925,10 +925,10 @@ Haszno Score: **70**/100
 
 ## EverAI (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Mid/Senior Talent Acquisition Specialist (Remote - Hungary)](https://haszno.com/hu/allasok/kulso/405597) – Hungary · remote · **68**
-- [Mid/Senior Talent Acquisition Specialist (Remote - Hungary)](https://haszno.com/hu/allasok/kulso/177533) – Hungary · remote · **69**
+- [Mid/Senior Talent Acquisition Specialist (Remote - Hungary)](https://haszno.com/hu/allasok/kulso/405597) – Hungary · remote · **71**
+- [Mid/Senior Talent Acquisition Specialist (Remote - Hungary)](https://haszno.com/hu/allasok/kulso/177533) – Hungary · remote · **72**
 
 ## Everbridge (4)
 
@@ -986,9 +986,9 @@ Haszno Score: **61**/100
 
 ## Festo (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [CNC Gépkezelő](https://haszno.com/hu/allasok/kulso/526791) – Hungary · **65**
+- [CNC Gépkezelő](https://haszno.com/hu/allasok/kulso/526791) – Hungary · **67**
 
 ## Finance And More Kft. (1)
 
@@ -1077,9 +1077,9 @@ Haszno Score: **65**/100
 
 ## Fressnapf International Business Services (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Business Intelligence (BI) Project Coordinator](https://haszno.com/hu/allasok/kulso/526793) – Hungary · **65**
+- [Business Intelligence (BI) Project Coordinator](https://haszno.com/hu/allasok/kulso/526793) – Hungary · **67**
 
 ## Fusion Consulting (5)
 
@@ -1093,9 +1093,9 @@ Haszno Score: **79**/100
 
 ## Ganz EEG Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/526801) – Hungary · **68**
+- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/526801) – Hungary · **70**
 
 ## Ganz Transzformator és Villamos Forgogepgyarto Zrt. (1)
 
@@ -1127,9 +1127,9 @@ Haszno Score: **74**/100
 
 ## General Building Ingatlanforgalmazo Építőipari Szolgáltató és Kereskedelmi Kft. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Munkálatvezető](https://haszno.com/hu/allasok/kulso/532386) – Hungary · **63**
+- [Munkálatvezető](https://haszno.com/hu/allasok/kulso/532386) – Hungary · **65**
 
 ## Generali (1)
 
@@ -1198,10 +1198,10 @@ Haszno Score: **73**/100
 
 ## Greehill Europe Kft. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Senior Fullstack Engineer](https://haszno.com/hu/allasok/kulso/669244) – Hungary · **73**
-- [Data Engineer — Data Platform](https://haszno.com/hu/allasok/kulso/532495) – Hungary · **66**
+- [Senior Fullstack Engineer](https://haszno.com/hu/allasok/kulso/669244) – Hungary · **75**
+- [Data Engineer — Data Platform](https://haszno.com/hu/allasok/kulso/532495) – Hungary · **68**
 
 ## Groupama Biztosito Zrt. (3)
 
@@ -1334,11 +1334,11 @@ Haszno Score: **67**/100
 
 ## HumanField Executive and Specialist Search (3)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Environmental Health Safety Specialist](https://haszno.com/hu/allasok/kulso/527310) – Hungary · **63**
-- [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/527307) – Hungary · **63**
-- [Payroll Manager](https://haszno.com/hu/allasok/kulso/526790) – Hungary · **65**
+- [Environmental Health Safety Specialist](https://haszno.com/hu/allasok/kulso/527310) – Hungary · **65**
+- [Human Resources Generalist](https://haszno.com/hu/allasok/kulso/527307) – Hungary · **65**
+- [Payroll Manager](https://haszno.com/hu/allasok/kulso/526790) – Hungary · **67**
 
 ## Humanfield Kft. (14)
 
@@ -1392,9 +1392,9 @@ Haszno Score: **66**/100
 
 ## IFF (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Analyst, People Operations (French Speaker)](https://haszno.com/hu/allasok/kulso/527311) – Hungary · remote · **69**
+- [Analyst, People Operations (French Speaker)](https://haszno.com/hu/allasok/kulso/527311) – Hungary · remote · **71**
 
 ## IMI (2)
 
@@ -1465,11 +1465,11 @@ Haszno Score: **56**/100
 
 ## Ipackchem Kft. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Collection Specialist (French language knowledge preferred)](https://haszno.com/hu/allasok/kulso/572073) – Hungary · **70**
-- [Regional EHS Manager - Polymer, EMEA/SEA](https://haszno.com/hu/allasok/kulso/571984) – Hungary · **70**
-- [Manager – Controllership, Manufacturing](https://haszno.com/hu/allasok/kulso/571983) – Hungary · **70**
+- [Collection Specialist (French language knowledge preferred)](https://haszno.com/hu/allasok/kulso/572073) – Hungary · **68**
+- [Regional EHS Manager - Polymer, EMEA/SEA](https://haszno.com/hu/allasok/kulso/571984) – Hungary · **68**
+- [Manager – Controllership, Manufacturing](https://haszno.com/hu/allasok/kulso/571983) – Hungary · **68**
 
 ## ISS International Hungary Kft. (1)
 
@@ -1500,15 +1500,15 @@ Haszno Score: **71**/100
 
 ## Job Force Iskolaszövetkezet (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/524230) – Hungary · **66**
+- [Kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/524230) – Hungary · **68**
 
 ## Job Szemelyzeti Tanacsado Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior/Medior Data Engineer](https://haszno.com/hu/allasok/kulso/619697) – Hungary · **70**
+- [Senior/Medior Data Engineer](https://haszno.com/hu/allasok/kulso/619697) – Hungary · **68**
 
 ## Jobcapital Kft. (1)
 
@@ -1525,9 +1525,9 @@ Haszno Score: **59**/100
 
 ## Kazincbarcikai Tankerületi Központ (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **65**
+- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **67**
 
 ## Kedrion Biopharma UK (1)
 
@@ -1579,9 +1579,9 @@ Haszno Score: **71**/100
 
 ## Knoblauch GmbH (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Verkäufer im Außendienst / Key Account Manager FUSO (m/w/d)](https://haszno.com/hu/allasok/kulso/527314) – Hungary · **64**
+- [Verkäufer im Außendienst / Key Account Manager FUSO (m/w/d)](https://haszno.com/hu/allasok/kulso/527314) – Hungary · **66**
 
 ## Kolmar Group AG (1)
 
@@ -1597,10 +1597,10 @@ Haszno Score: **75**/100
 
 ## Kong (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/2660) – Hungary · remote · **76**
-- [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/2659) – Hungary · remote · **76**
+- [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/2660) – Hungary · remote · **74**
+- [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/2659) – Hungary · remote · **74**
 
 ## Kostal Global Business Services Center Kft. (5)
 
@@ -1657,11 +1657,11 @@ Haszno Score: **62**/100
 
 ## Kraken (3)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **67**
-- [Head of Organic Growth, Kraken Pro](https://haszno.com/hu/allasok/kulso/539274) – Hungary · **61**
-- [Senior Software Engineer - Rust - Consumer Growth](https://haszno.com/hu/allasok/kulso/525329) – Hungary · **63**
+- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **65**
+- [Head of Organic Growth, Kraken Pro](https://haszno.com/hu/allasok/kulso/539274) – Hungary · **59**
+- [Senior Software Engineer - Rust - Consumer Growth](https://haszno.com/hu/allasok/kulso/525329) – Hungary · **61**
 
 ## Kronospan (1)
 
@@ -1671,15 +1671,15 @@ Haszno Score: **67**/100
 
 ## Kv Cad Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Épületgépész mérnök / konstruktőr](https://haszno.com/hu/allasok/kulso/532522) – Hungary · **68**
+- [Épületgépész mérnök / konstruktőr](https://haszno.com/hu/allasok/kulso/532522) – Hungary · **70**
 
 ## Kvv Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Fizikai csoportvezető](https://haszno.com/hu/allasok/kulso/687529) – Hungary · **75**
+- [Fizikai csoportvezető](https://haszno.com/hu/allasok/kulso/687529) – Hungary · **78**
 
 ## L'Oréal (1)
 
@@ -1852,9 +1852,9 @@ Haszno Score: **71**/100
 
 ## Matusz Vad Zrt. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **66**/100
 
-- [AI-prototípus-fejlesztő és adatbázis-migrációs projektmenedzser](https://haszno.com/hu/allasok/kulso/170985) – Hungary · **63**
+- [AI-prototípus-fejlesztő és adatbázis-migrációs projektmenedzser](https://haszno.com/hu/allasok/kulso/170985) – Hungary · **66**
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (4)
 
@@ -1908,12 +1908,12 @@ Haszno Score: **68**/100
 
 ## Menton Jobs Kft. (4)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Commercial Leader](https://haszno.com/hu/allasok/kulso/629804) – Hungary · **72**
-- [Szerviz munkafelvevő](https://haszno.com/hu/allasok/kulso/572086) – Hungary · **72**
-- [Kirendeltségvezető](https://haszno.com/hu/allasok/kulso/324354) – Hungary · **72**
-- [Üzletági értékesítő](https://haszno.com/hu/allasok/kulso/178464) – Hungary · **63**
+- [Commercial Leader](https://haszno.com/hu/allasok/kulso/629804) – Hungary · **75**
+- [Szerviz munkafelvevő](https://haszno.com/hu/allasok/kulso/572086) – Hungary · **75**
+- [Kirendeltségvezető](https://haszno.com/hu/allasok/kulso/324354) – Hungary · **75**
+- [Üzletági értékesítő](https://haszno.com/hu/allasok/kulso/178464) – Hungary · **66**
 
 ## Merck Life Science Kft. (1)
 
@@ -1942,9 +1942,9 @@ Haszno Score: **69**/100
 
 ## Midis Group (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/523505) – Hungary · **58**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/523505) – Hungary · **60**
 
 ## Mind-Diák Iskolaszövetkezet (10)
 
@@ -1984,9 +1984,9 @@ Haszno Score: **71**/100
 
 ## Mixpakk Kft (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Rámpás](https://haszno.com/hu/allasok/kulso/523524) – Hungary · **70**
+- [Rámpás](https://haszno.com/hu/allasok/kulso/523524) – Hungary · **72**
 
 ## Mohácsi Tankerületi Központ (1)
 
@@ -2030,16 +2030,16 @@ Haszno Score: **70**/100
 
 ## Msci Kft. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Technology Procurement Attorney](https://haszno.com/hu/allasok/kulso/650809) – Hungary · **73**
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/532499) – Hungary · **66**
+- [Technology Procurement Attorney](https://haszno.com/hu/allasok/kulso/650809) – Hungary · **75**
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/532499) – Hungary · **68**
 
 ## Msd Pharma Hungary Kft. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Regional Technical Manager Ruminants](https://haszno.com/hu/allasok/kulso/532398) – Hungary · **63**
+- [Regional Technical Manager Ruminants](https://haszno.com/hu/allasok/kulso/532398) – Hungary · **65**
 
 ## MSX International (1)
 
@@ -2100,9 +2100,9 @@ Haszno Score: **75**/100
 
 ## Naos Hungary Kft. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Orvos- és patikalátogató – Dermokozmetikum &amp; Prémium bőrápolás](https://haszno.com/hu/allasok/kulso/178454) – Hungary · **58**
+- [Orvos- és patikalátogató – Dermokozmetikum &amp; Prémium bőrápolás](https://haszno.com/hu/allasok/kulso/178454) – Hungary · **61**
 
 ## Natur Agro Hungaria Kft. (1)
 
@@ -2195,9 +2195,9 @@ Haszno Score: **70**/100
 
 ## Opus Cégcsoport (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/519428) – Hungary · **65**
+- [Energiaellenőr](https://haszno.com/hu/allasok/kulso/519428) – Hungary · **67**
 
 ## Overhaul Project Kft. (2)
 
@@ -2284,9 +2284,9 @@ Haszno Score: **70**/100
 
 ## Poland and Central-Eastern Europe (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Mobile QA Manual (Budapest)](https://haszno.com/hu/allasok/kulso/583632) – Hungary · **77**
+- [Mobile QA Manual (Budapest)](https://haszno.com/hu/allasok/kulso/583632) – Hungary · **73**
 
 ## Pont Systems Zrt. (1)
 
@@ -2382,8 +2382,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Szenior Karbantartó Technikus](https://haszno.com/hu/allasok/kulso/703668) – Hungary · **77** · 🆕
-- [Gépkezelő operátor - Vas megye, keleti régió](https://haszno.com/hu/allasok/kulso/703666) – Hungary · **77** · 🆕
+- [Szenior Karbantartó Technikus](https://haszno.com/hu/allasok/kulso/703668) – Hungary · **77**
+- [Gépkezelő operátor - Vas megye, keleti régió](https://haszno.com/hu/allasok/kulso/703666) – Hungary · **77**
 - [Fuvarszervező](https://haszno.com/hu/allasok/kulso/703583) – Hungary · **77**
 - [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/641897) – Hungary · **77**
 - [Targonca értékesítő](https://haszno.com/hu/allasok/kulso/629870) – Hungary · **72**
@@ -2451,11 +2451,11 @@ Haszno Score: **75**/100
 
 ## Randstad Hungary (3)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Forrasztó](https://haszno.com/hu/allasok/kulso/524046) – Hungary · **65**
-- [Szenior jogi koordinátor](https://haszno.com/hu/allasok/kulso/524043) – Hungary · **67**
-- [assortment &amp; category analyst](https://haszno.com/hu/allasok/kulso/524042) – Hungary · **63**
+- [Forrasztó](https://haszno.com/hu/allasok/kulso/524046) – Hungary · **67**
+- [Szenior jogi koordinátor](https://haszno.com/hu/allasok/kulso/524043) – Hungary · **69**
+- [assortment &amp; category analyst](https://haszno.com/hu/allasok/kulso/524042) – Hungary · **65**
 
 ## RDI Software Hungary (1)
 
@@ -2549,15 +2549,15 @@ Haszno Score: **54**/100
 
 ## Ruby Labs (1)
 
-Haszno Score: **84**/100
+Haszno Score: **80**/100
 
-- [Senior AI Creative Producer](https://haszno.com/hu/allasok/kulso/716695) – Hungary · remote · **84**
+- [Senior AI Creative Producer](https://haszno.com/hu/allasok/kulso/716695) – Hungary · remote · **80**
 
 ## Rudi Transport Kft. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Gépjárművezető CE](https://haszno.com/hu/allasok/kulso/523539) – Hungary · **63**
+- [Gépjárművezető CE](https://haszno.com/hu/allasok/kulso/523539) – Hungary · **65**
 
 ## Saga Foods Zrt. (1)
 
@@ -2625,9 +2625,9 @@ Haszno Score: **70**/100
 
 ## Sensirion AG (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **70**
+- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **65**
 
 ## SERVIER (1)
 
@@ -2789,10 +2789,10 @@ Haszno Score: **76**/100
 
 ## Sun Palace Fitness Kft. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Délutános / éjszakai takarító](https://haszno.com/hu/allasok/kulso/532496) – Hungary · **66**
-- [Recepciós](https://haszno.com/hu/allasok/kulso/532494) – Hungary · **66**
+- [Délutános / éjszakai takarító](https://haszno.com/hu/allasok/kulso/532496) – Hungary · **68**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/532494) – Hungary · **68**
 
 ## Suvoda (2)
 
@@ -2871,22 +2871,22 @@ Haszno Score: **62**/100
 
 ## T-P Clean Group Korlátolt Felelősségű Társaság (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Éjszakai takarítói munkalehetőség Észak-Kelet Magyarországon](https://haszno.com/hu/allasok/kulso/522977) – Hungary · **58**
+- [Éjszakai takarítói munkalehetőség Észak-Kelet Magyarországon](https://haszno.com/hu/allasok/kulso/522977) – Hungary · **60**
 
 ## TAKKT Group (2)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [General Ledger Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/524050) – Hungary · **61**
-- [IT Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/524045) – Hungary · **65**
+- [General Ledger Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/524050) – Hungary · **63**
+- [IT Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/524045) – Hungary · **67**
 
 ## TAPI (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/524047) – Hungary · **60**
+- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/524047) – Hungary · **62**
 
 ## Tavill Kisfesz Kft. (1)
 
@@ -2908,9 +2908,9 @@ Haszno Score: **77**/100
 
 ## Tesco Bst Zrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/532474) – Hungary · **71**
+- [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/532474) – Hungary · **73**
 
 ## Tessero (4)
 
@@ -2985,9 +2985,9 @@ Haszno Score: **70**/100
 
 ## TK Elevator (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Cash Application Specialist (German speaking)](https://haszno.com/hu/allasok/kulso/525332) – Hungary · **65**
+- [Cash Application Specialist (German speaking)](https://haszno.com/hu/allasok/kulso/525332) – Hungary · **67**
 
 ## Top Notch Consultancy (1)
 
@@ -3075,9 +3075,9 @@ Haszno Score: **69**/100
 
 ## UNION Biztosító (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Partner manager – alkusz támogató](https://haszno.com/hu/allasok/kulso/527312) – Hungary · **62**
+- [Partner manager – alkusz támogató](https://haszno.com/hu/allasok/kulso/527312) – Hungary · **64**
 
 ## Unique People (1)
 
@@ -3106,18 +3106,18 @@ Haszno Score: **60**/100
 
 ## Valeo (3)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [Minőségbiztosítási mérnök (APU Quality Engineer)](https://haszno.com/hu/allasok/kulso/540341) – Hungary · **65**
 - [Minőségellenőr](https://haszno.com/hu/allasok/kulso/538701) – Hungary · **65**
-- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/446033) – Hungary · **67**
+- [SMT könyvelő](https://haszno.com/hu/allasok/kulso/446033) – Hungary · **62**
 
 ## Vat Vakuumventile AG (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **75**
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **70**
+- [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **73**
+- [Development Engineer](https://haszno.com/hu/allasok/kulso/629831) – Hungary · **68**
 
 ## Veeva Systems (12)
 
@@ -3212,9 +3212,9 @@ Haszno Score: **79**/100
 
 ## Vorosvar Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Boltvezető](https://haszno.com/hu/allasok/kulso/524133) – Hungary · **68**
+- [Boltvezető](https://haszno.com/hu/allasok/kulso/524133) – Hungary · **70**
 
 ## Voxov Logistics Kft. (1)
 
@@ -3281,9 +3281,9 @@ Haszno Score: **62**/100
 
 ## wherewework Jobs (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Bankfióki tanácsadó - Bartók egység](https://haszno.com/hu/allasok/kulso/536137) – Hungary · **65**
+- [Bankfióki tanácsadó - Bartók egység](https://haszno.com/hu/allasok/kulso/536137) – Hungary · **67**
 
 ## Wise Payments Limited Magyarországi Fióktelepe (11)
 
@@ -3331,9 +3331,9 @@ Haszno Score: **80**/100
 
 ## Yusen Logistics (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Sales Manager - Ocean Freight Forwarding](https://haszno.com/hu/allasok/kulso/526788) – Hungary · **61**
+- [Sales Manager - Ocean Freight Forwarding](https://haszno.com/hu/allasok/kulso/526788) – Hungary · **63**
 
 ## Zala Cerealia Kft. (1)
 

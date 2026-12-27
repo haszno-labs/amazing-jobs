@@ -1,6 +1,6 @@
 # Georgia – Grúzia
 
-7 open jobs · 6 companies · Haszno Score 76/100
+7 open jobs · 6 companies · Haszno Score 77/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **75**/100
 
 ## EverAI (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [LLM Engineer — Post-Training (Remote - Georgia)](https://haszno.com/hu/allasok/kulso/517183) – Georgia · **70**
+- [LLM Engineer — Post-Training (Remote - Georgia)](https://haszno.com/hu/allasok/kulso/517183) – Georgia · **73**
 
 ## JobRack (1)
 

@@ -76,9 +76,9 @@ Haszno Score: **72**/100
 
 ## CI&amp;T (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [\[Job - 33063\] Senior Partner Account Manager, Colombia](https://haszno.com/hu/allasok/kulso/492542) – Colombia · **70**
+- [\[Job - 33063\] Senior Partner Account Manager, Colombia](https://haszno.com/hu/allasok/kulso/492542) – Colombia · **68**
 
 ## Dower People (1)
 
@@ -216,9 +216,9 @@ Haszno Score: **77**/100
 
 ## Peak Support (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Homecare Scheduling Coordinator \| Colombia](https://haszno.com/hu/allasok/kulso/533926) – Colombia · **63**
+- [Homecare Scheduling Coordinator \| Colombia](https://haszno.com/hu/allasok/kulso/533926) – Colombia · **65**
 
 ## Perle (1)
 
@@ -260,10 +260,10 @@ Haszno Score: **73**/100
 
 ## Siigo (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **73**
-- [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **66**
+- [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **75**
+- [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **68**
 
 ## SnappyCX (1)
 

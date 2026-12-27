@@ -36,9 +36,9 @@ Haszno Score: **82**/100
 
 ## DHL Express (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **74**
+- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **76**
 
 ## Doklado s.r.o. (1)
 
@@ -185,9 +185,9 @@ Haszno Score: **72**/100
 
 ## Swiss Re (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Business Analyst with AI Expertise, Customer Service](https://haszno.com/hu/allasok/kulso/580650) – Twin City B, Mlynské nivy, Bratislava · **71**
+- [Business Analyst with AI Expertise, Customer Service](https://haszno.com/hu/allasok/kulso/580650) – Twin City B, Mlynské nivy, Bratislava · **73**
 
 ## Torsus (1)
 

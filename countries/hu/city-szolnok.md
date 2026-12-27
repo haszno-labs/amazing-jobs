@@ -41,9 +41,9 @@ Haszno Score: **75**/100
 
 ## JYSK (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Üzletvezető gyakornok - Szigligeti, Szolnok](https://haszno.com/hu/allasok/kulso/490931) – Szolnok · **76**
+- [Üzletvezető gyakornok - Szigligeti, Szolnok](https://haszno.com/hu/allasok/kulso/490931) – Szolnok · **73**
 
 ## Kaiser Food Kft. (1)
 

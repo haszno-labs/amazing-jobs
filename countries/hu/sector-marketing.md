@@ -138,9 +138,9 @@ Haszno Score: **73**/100
 
 ## Cib Bank Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **80**
+- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **76**
 
 ## Clario (1)
 
@@ -368,9 +368,9 @@ Haszno Score: **75**/100
 
 ## Kraken (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **67**
+- [Staff Brand Designer - Consumer](https://haszno.com/hu/allasok/kulso/594498) – Hungary · **65**
 
 ## Larkin Lane Films Budapest Kft. (1)
 
@@ -400,9 +400,9 @@ Haszno Score: **78**/100
 
 ## Longevity Property Group Limited (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Marketinges](https://haszno.com/hu/allasok/kulso/524196) – Budapest · **71**
+- [Marketinges](https://haszno.com/hu/allasok/kulso/524196) – Budapest · **73**
 
 ## Lpp Hungary Kft. (1)
 
@@ -531,9 +531,9 @@ Haszno Score: **70**/100
 
 ## Naos Hungary Kft. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Orvos- és patikalátogató – Dermokozmetikum &amp; Prémium bőrápolás](https://haszno.com/hu/allasok/kulso/178454) – Hungary · **58**
+- [Orvos- és patikalátogató – Dermokozmetikum &amp; Prémium bőrápolás](https://haszno.com/hu/allasok/kulso/178454) – Hungary · **61**
 
 ## Nemzeti Kommunikációs Hivatal (1)
 
@@ -637,9 +637,9 @@ Haszno Score: **84**/100
 
 ## Rossmann Magyarország Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **83**
+- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **80**
 
 ## Royal Borhaz Europa Kft. (1)
 
@@ -655,9 +655,9 @@ Haszno Score: **70**/100
 
 ## Ruby Labs (1)
 
-Haszno Score: **84**/100
+Haszno Score: **80**/100
 
-- [Senior AI Creative Producer](https://haszno.com/hu/allasok/kulso/716695) – Hungary · remote · **84**
+- [Senior AI Creative Producer](https://haszno.com/hu/allasok/kulso/716695) – Hungary · remote · **80**
 
 ## Saic Motor Central And Eastern Europe Kft. (1)
 
@@ -686,9 +686,9 @@ Haszno Score: **73**/100
 
 ## Szerencsejatek Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [CRM kampánymenedzser](https://haszno.com/hu/allasok/kulso/349619) – Budapest · **73**
+- [CRM kampánymenedzser](https://haszno.com/hu/allasok/kulso/349619) – Budapest · **76**
 
 ## Tamasi Hus Kft. (1)
 

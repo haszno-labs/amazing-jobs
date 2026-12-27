@@ -1323,10 +1323,10 @@ Haszno Score: **70**/100
 
 ## Shoptet, s.r.o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Sales Team Lead pro Shoptet](https://haszno.com/hu/allasok/kulso/556484) – Bratislava · **78**
-- [Bussines Development Representative](https://haszno.com/hu/allasok/kulso/526266) – Slovakia · **59**
+- [Bussines Development Representative](https://haszno.com/hu/allasok/kulso/526266) – Slovakia · **61**
 
 ## SHP Group (1)
 

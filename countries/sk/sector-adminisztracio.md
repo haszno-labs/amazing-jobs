@@ -488,13 +488,13 @@ Haszno Score: **76**/100
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (5)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Referent/ka platieb s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/545613) – Košice · **73**
 - [T&amp;E Administrator/ Administratorka\: Bratislava](https://haszno.com/hu/allasok/kulso/544835) – Bratislavský kraj · **78**
 - [HR Product Manager Performance (with German) - BA](https://haszno.com/hu/allasok/kulso/544834) – Bratislava · **82**
 - [HR Product Manager Performance (with German) - KE](https://haszno.com/hu/allasok/kulso/544833) – Košice · **82**
-- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **71**
+- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **73**
 
 ## DHL Group (1)
 
@@ -913,15 +913,15 @@ Haszno Score: **74**/100
 
 ## Holcim (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521014) – Slovakia · **62**
+- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521014) – Slovakia · **64**
 
 ## Holcim Latinoamérica (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521015) – Slovakia · **68**
+- [Administrative Assistant](https://haszno.com/hu/allasok/kulso/521015) – Slovakia · **70**
 
 ## HoReCup, s.r.o. (1)
 
@@ -1998,9 +1998,9 @@ Haszno Score: **71**/100
 
 ## Slovak Chamber of Architects (1)
 
-Haszno Score: **52**/100
+Haszno Score: **54**/100
 
-- [Asistent/ka úradu a organizačná podpora vzdelávacích podujatí](https://haszno.com/hu/allasok/kulso/521013) – Slovakia · **52**
+- [Asistent/ka úradu a organizačná podpora vzdelávacích podujatí](https://haszno.com/hu/allasok/kulso/521013) – Slovakia · **54**
 
 ## Slovak Universal Studio s.r.o. (1)
 
@@ -2182,12 +2182,12 @@ Haszno Score: **72**/100
 
 ## Swiss Re (4)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Executive Assistant (Hybrid)](https://haszno.com/hu/allasok/kulso/592636) – Mlynské nivy, Bratislava · **69**
-- [Executive Assistant &amp; Operations Associate (Temporary role - Maternity Cover)](https://haszno.com/hu/allasok/kulso/566450) – Mlynské nivy, Bratislava · **69**
-- [Back Office Administrator with German](https://haszno.com/hu/allasok/kulso/556172) – Mlynské nivy 12, Bratislava · **74**
-- [Back Office Administrator with GERMAN](https://haszno.com/hu/allasok/kulso/521008) – Slovakia · **63**
+- [Executive Assistant (Hybrid)](https://haszno.com/hu/allasok/kulso/592636) – Mlynské nivy, Bratislava · **71**
+- [Executive Assistant &amp; Operations Associate (Temporary role - Maternity Cover)](https://haszno.com/hu/allasok/kulso/566450) – Mlynské nivy, Bratislava · **71**
+- [Back Office Administrator with German](https://haszno.com/hu/allasok/kulso/556172) – Mlynské nivy 12, Bratislava · **76**
+- [Back Office Administrator with GERMAN](https://haszno.com/hu/allasok/kulso/521008) – Slovakia · **65**
 
 ## SYNERGIE (2)
 

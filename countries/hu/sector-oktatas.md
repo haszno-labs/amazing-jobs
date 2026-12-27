@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-83 open jobs · 62 companies · Haszno Score 74/100
+83 open jobs · 62 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,10 +54,10 @@ Haszno Score: **80**/100
 
 ## Brit Magyar Oktatasert Alapítvány (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Budapest · **83**
-- [Testnevelő tanár](https://haszno.com/hu/allasok/kulso/178551) – Budapest · **69**
+- [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Budapest · **86**
+- [Testnevelő tanár](https://haszno.com/hu/allasok/kulso/178551) – Budapest · **72**
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)
 
@@ -227,10 +227,10 @@ Haszno Score: **78**/100
 
 ## Kazincbarcikai Tankerületi Központ (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **73**
-- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **65**
+- [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **75**
+- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **67**
 
 ## Kecskeméti Tankerületi Központ (1)
 
@@ -321,9 +321,9 @@ Haszno Score: **75**/100
 
 ## Schott Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **78**
+- [Termelési oktató - (m/f/d)\*](https://haszno.com/hu/allasok/kulso/475837) – Lukacshaza · **81**
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 
@@ -345,9 +345,9 @@ Haszno Score: **78**/100
 
 ## Székesfehérvári Tankerületi Központ (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **60**
+- [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **62**
 
 ## Szent Marton Waldorf Altalanos Iskola (1)
 
@@ -363,9 +363,9 @@ Haszno Score: **78**/100
 
 ## Tatabányai Tankerületi Központ (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710021) – Tata · **72**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710021) – Tata · **70**
 
 ## Teleki Blanka Kozgazdasagi Technikum (1)
 

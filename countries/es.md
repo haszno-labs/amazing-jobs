@@ -102,9 +102,9 @@ Haszno Score: **70**/100
 
 ## BeyondTrust (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Account Executive II](https://haszno.com/hu/allasok/kulso/496485) – Spain · **68**
+- [Account Executive II](https://haszno.com/hu/allasok/kulso/496485) – Spain · **65**
 
 ## BJAK (1)
 
@@ -157,9 +157,9 @@ Haszno Score: **70**/100
 
 ## Cremanski &amp; Company (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior GTM Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/521244) – Spain · **63**
+- [Senior GTM Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/521244) – Spain · **65**
 
 ## Cross River (1)
 
@@ -219,9 +219,9 @@ Haszno Score: **65**/100
 
 ## EverAI (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Affiliate Manager (Remote - Spain)](https://haszno.com/hu/allasok/kulso/455580) – Spain · remote · **75**
+- [Affiliate Manager (Remote - Spain)](https://haszno.com/hu/allasok/kulso/455580) – Spain · remote · **78**
 
 ## Exoticca (1)
 
@@ -255,9 +255,9 @@ Haszno Score: **75**/100
 
 ## Fistrek (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Spain · **70**
+- [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Spain · **65**
 
 ## Foundever (1)
 
@@ -361,10 +361,10 @@ Haszno Score: **70**/100
 
 ## IRIUM (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – Spain · **70**
-- [Especialista en Comunicaciones / Redes (Cisco)](https://haszno.com/hu/allasok/kulso/602950) – Spain · **70**
+- [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – Spain · **68**
+- [Especialista en Comunicaciones / Redes (Cisco)](https://haszno.com/hu/allasok/kulso/602950) – Spain · **68**
 
 ## Ironhack (1)
 
@@ -402,9 +402,9 @@ Haszno Score: **71**/100
 
 ## Lightspeed Commerce (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior Channel Manager - Spain](https://haszno.com/hu/allasok/kulso/426977) – Spain · remote · **71**
+- [Senior Channel Manager - Spain](https://haszno.com/hu/allasok/kulso/426977) – Spain · remote · **68**
 - [Senior Partner Development Manager - Hospitality Partnerships](https://haszno.com/hu/allasok/kulso/304612) – Spain · remote · **70**
 
 ## Logicalis Spain (1)
@@ -456,15 +456,15 @@ Haszno Score: **70**/100
 
 ## OCX (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Head of Post Production](https://haszno.com/hu/allasok/kulso/524053) – Spain · **58**
+- [Head of Post Production](https://haszno.com/hu/allasok/kulso/524053) – Spain · **60**
 
 ## OGA.ai (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/635310) – Camas, Andalusia, Spain · **69**
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/635310) – Camas, Andalusia, Spain · **64**
 
 ## Open Assessment Technologies (1)
 
@@ -559,9 +559,9 @@ Haszno Score: **81**/100
 
 ## Rentokil Initial (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Comercial Grandes Cuentas Regionales](https://haszno.com/hu/allasok/kulso/652725) – Spain · **73**
+- [Comercial Grandes Cuentas Regionales](https://haszno.com/hu/allasok/kulso/652725) – Spain · **75**
 
 ## RIB Software (1)
 
@@ -735,9 +735,9 @@ Haszno Score: **70**/100
 
 ## Utopia Co-Living (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Spain · **78**
+- [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Spain · **75**
 
 ## Valdera (1)
 
@@ -753,9 +753,9 @@ Haszno Score: **80**/100
 
 ## Verint (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/631321) – Spain · **70**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/631321) – Spain · **68**
 
 ## Viseven (1)
 

@@ -22,9 +22,9 @@ Haszno Score: **78**/100
 
 ## adm Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/416157) – Hungary · remote · **75**
+- [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/416157) – Hungary · remote · **72**
 
 ## Aeroplex Kozep Europai Legijarmu Muszaki Központ Kft. (1)
 
@@ -80,22 +80,22 @@ Haszno Score: **77**/100
 
 ## Balatonszárszói Közös Önkormányzati Hivatal (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Titkársági- és igazgatási ügyintéző](https://haszno.com/hu/allasok/kulso/522994) – Hungary · **68**
+- [Titkársági- és igazgatási ügyintéző](https://haszno.com/hu/allasok/kulso/522994) – Hungary · **70**
 
 ## Bardi Auto Zrt. (8)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Kiszállító](https://haszno.com/hu/allasok/kulso/640304) – Győr · **82**
-- [Külkereskedelmi adminisztrátor](https://haszno.com/hu/allasok/kulso/609026) – Budapest · **82**
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **80**
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **80**
-- [Kiszállító](https://haszno.com/hu/allasok/kulso/585203) – Mátészalka · **82**
-- [Értékesítő](https://haszno.com/hu/allasok/kulso/524253) – Hungary · **67**
-- [Kiszállító](https://haszno.com/hu/allasok/kulso/522993) – Hungary · **67**
-- [Értékesítő](https://haszno.com/hu/allasok/kulso/522982) – Eger · **75**
+- [Kiszállító](https://haszno.com/hu/allasok/kulso/640304) – Győr · **84**
+- [Külkereskedelmi adminisztrátor](https://haszno.com/hu/allasok/kulso/609026) – Budapest · **84**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **82**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **82**
+- [Kiszállító](https://haszno.com/hu/allasok/kulso/585203) – Mátészalka · **84**
+- [Értékesítő](https://haszno.com/hu/allasok/kulso/524253) – Hungary · **69**
+- [Kiszállító](https://haszno.com/hu/allasok/kulso/522993) – Hungary · **69**
+- [Értékesítő](https://haszno.com/hu/allasok/kulso/522982) – Eger · **77**
 
 ## Beled Város Önkormányzata (1)
 
@@ -125,15 +125,15 @@ Haszno Score: **81**/100
 
 ## Bkk Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **80**
+- [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **82**
 
 ## Bölcsesség Kezdete Óvoda, Általános Iskola és AMI (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/522985) – Bodrog · **66**
+- [Számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/522985) – Bodrog · **68**
 
 ## Budapest Fovaros Kormanyhivatala (2)
 
@@ -322,9 +322,9 @@ Haszno Score: **85**/100
 
 ## Egis Gyogyszergyar Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/525347) – Budapest · **81**
+- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/525347) – Budapest · **78**
 
 ## Egri Tankerületi Központ (1)
 
@@ -436,11 +436,11 @@ Haszno Score: **76**/100
 
 ## Gws Szolgáltató Iskolaszövetkezet (3)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Debrecen · **83**
-- [Ügyfélszolgálati diák - Tiszaug](https://haszno.com/hu/allasok/kulso/669333) – Tiszaug · **83**
-- [Társasjáték-összekészítő diákmunka](https://haszno.com/hu/allasok/kulso/660582) – Budapest · **83**
+- [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Debrecen · **81**
+- [Ügyfélszolgálati diák - Tiszaug](https://haszno.com/hu/allasok/kulso/669333) – Tiszaug · **81**
+- [Társasjáték-összekészítő diákmunka](https://haszno.com/hu/allasok/kulso/660582) – Budapest · **81**
 
 ## GYERMEKVÉDELMI KÖZPONT BARANYA MEGYE (1)
 
@@ -472,9 +472,9 @@ Haszno Score: **78**/100
 
 ## GYSEV Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Értékesítő](https://haszno.com/hu/allasok/kulso/524249) – Budapest · **76**
+- [Értékesítő](https://haszno.com/hu/allasok/kulso/524249) – Budapest · **78**
 
 ## HAMVAS BÉLA MŰVELŐDÉSI HÁZ ÉS KÖNYVTÁR (1)
 
@@ -502,18 +502,18 @@ Haszno Score: **68**/100
 
 ## Job Force Iskolaszövetkezet (4)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **81**
-- [Irodai host/hostess Pápa](https://haszno.com/hu/allasok/kulso/641905) – Pápa · **81**
-- [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **81**
-- [Kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/524230) – Hungary · **66**
+- [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **83**
+- [Irodai host/hostess Pápa](https://haszno.com/hu/allasok/kulso/641905) – Pápa · **83**
+- [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **83**
+- [Kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/524230) – Hungary · **68**
 
 ## Joker Karrier Iskolaszövetkezet (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Irodai munkatárs](https://haszno.com/hu/allasok/kulso/524084) – Budapest · **76**
+- [Irodai munkatárs](https://haszno.com/hu/allasok/kulso/524084) – Budapest · **78**
 
 ## Józsefvárosi Szociális Szolgáltató és Gyermekjóléti Központ (1)
 
@@ -536,11 +536,11 @@ Haszno Score: **81**/100
 
 ## Kazincbarcikai Tankerületi Központ (3)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **73**
-- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/575269) – Ormosbánya · **73**
-- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **65**
+- [fejlesztőpedagógus](https://haszno.com/hu/allasok/kulso/575286) – Kazincbarcika · **75**
+- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/575269) – Ormosbánya · **75**
+- [iskolatitkár](https://haszno.com/hu/allasok/kulso/522997) – Hungary · **67**
 
 ## Kecskeméti Tankerületi Központ (1)
 
@@ -611,9 +611,9 @@ Haszno Score: **82**/100
 
 ## Közép-Pesti Tankerületi Központ (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/579448) – Budapest · **78**
+- [gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/579448) – Budapest · **73**
 
 ## Kpmg Hungaria Kft. (1)
 
@@ -1080,9 +1080,9 @@ Haszno Score: **83**/100
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **68**
+- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **70**
 
 ## Orszagos Nepegeszsegugyi Intézet (1)
 
@@ -1118,9 +1118,9 @@ Haszno Score: **68**/100
 
 ## Pest Megyei Borostyán Egyesített Szociális Intézmény (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Tápiógyörgye · **68**
+- [Humánerő-gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/522448) – Tápiógyörgye · **70**
 
 ## Porsche Hungaria Kereskedelmi Kft. (1)
 
@@ -1178,9 +1178,9 @@ Haszno Score: **75**/100
 
 ## Sensirion AG (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **70**
+- [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **65**
 
 ## SERVIER (1)
 
@@ -1214,9 +1214,9 @@ Haszno Score: **73**/100
 
 ## Székesfehérvári Tankerületi Központ (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **60**
+- [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **62**
 
 ## Szentkirályi-Kékkúti Ásványvíz Kft. (2)
 
@@ -1269,10 +1269,10 @@ Haszno Score: **75**/100
 
 ## Tatabányai Tankerületi Központ (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710021) – Tata · **72**
-- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/686355) – Tata · **82**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710021) – Tata · **70**
+- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/686355) – Tata · **80**
 
 ## Tiszasas Községi Önkormányzat (1)
 

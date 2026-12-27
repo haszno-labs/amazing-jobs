@@ -6,9 +6,9 @@
 
 ## Believe (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Project Manager (Based in Lebanon, Egypt or Morocco)](https://haszno.com/hu/allasok/kulso/521309) – Egypt, Lebanon, Morocco · **63**
+- [Project Manager (Based in Lebanon, Egypt or Morocco)](https://haszno.com/hu/allasok/kulso/521309) – Egypt, Lebanon, Morocco · **65**
 
 ## BlackStone eIT (1)
 
@@ -37,9 +37,9 @@ Haszno Score: **79**/100
 
 ## Dentsply Sirona (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Business Development Manager - CTS (Egypt Home Office, EG, NA)](https://haszno.com/hu/allasok/kulso/529631) – Egypt · **63**
+- [Business Development Manager - CTS (Egypt Home Office, EG, NA)](https://haszno.com/hu/allasok/kulso/529631) – Egypt · **65**
 
 ## DigiHyre (1)
 

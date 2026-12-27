@@ -4716,9 +4716,9 @@ Haszno Score: **78**/100
 
 ## Confidential Company (1)
 
-Haszno Score: **54**/100
+Haszno Score: **56**/100
 
-- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **54**
+- [Payroll Lead](https://haszno.com/hu/allasok/kulso/526264) – Lozorno · **56**
 
 ## Constellium Automotive Žilina, s.r.o. (2)
 
@@ -5914,8 +5914,8 @@ Haszno Score: **79**/100
 - [Customer Finance Specialist (Croatian language)](https://haszno.com/hu/allasok/kulso/544827) – Bratislava · **80**
 - [Senior Process Manager for Credit Risk and Fraud management](https://haszno.com/hu/allasok/kulso/544825) – Košice · **82**
 - [AI SERVICES - Principal Python Engineer for Agentic AI /BA/](https://haszno.com/hu/allasok/kulso/544614) – Bratislava · **82**
-- [AI Product Manager – Intelligent Learning Experiences /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/539808) – Bratislava · **63**
-- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **71**
+- [AI Product Manager – Intelligent Learning Experiences /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/539808) – Bratislava · **65**
+- [HR Product Manager Performance with German /Bratislava/Košice](https://haszno.com/hu/allasok/kulso/526265) – Bratislava · **73**
 
 ## DeutschMann Internationale Spedition s.r.o. (1)
 
@@ -5956,10 +5956,10 @@ Haszno Score: **72**/100
 
 ## DHL Express (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **74**
-- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **59**
+- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **76**
+- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **61**
 
 ## DHL Group (16)
 
@@ -6400,9 +6400,9 @@ Haszno Score: **62**/100
 
 ## DP World (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **75**
+- [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **73**
 
 ## DP World Logistics Slovakia s. r. o. (2)
 

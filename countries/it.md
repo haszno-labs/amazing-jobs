@@ -1732,9 +1732,9 @@ Haszno Score: **69**/100
 
 ## Bitsight (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/626873) – Italy · **68**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/626873) – Italy · **70**
 
 ## C2C (1)
 
@@ -1965,9 +1965,9 @@ Haszno Score: **77**/100
 
 ## Dedalus (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Italy · **73**
+- [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Italy · **75**
 
 ## Deloitte (1)
 
@@ -2827,9 +2827,9 @@ Haszno Score: **67**/100
 
 ## EverAI (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Affiliate Manager (Remote - Italy)](https://haszno.com/hu/allasok/kulso/476544) – Italy · remote · **75**
+- [Affiliate Manager (Remote - Italy)](https://haszno.com/hu/allasok/kulso/476544) – Italy · remote · **78**
 
 ## Evonik Industries AG (1)
 
@@ -4197,9 +4197,9 @@ Haszno Score: **68**/100
 
 ## ISS International SpA (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **63**
+- [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **65**
 
 ## It's Prodigy (1)
 
@@ -4604,9 +4604,9 @@ Haszno Score: **70**/100
 
 ## Magna Financial (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Business Development - Italian Market](https://haszno.com/hu/allasok/kulso/534012) – Italy · **63**
+- [Senior Business Development - Italian Market](https://haszno.com/hu/allasok/kulso/534012) – Italy · **65**
 
 ## Manpower - 881 Core Onsite (2)
 

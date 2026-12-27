@@ -22,9 +22,9 @@ Haszno Score: **77**/100
 
 ## Hansa Invest Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Telepvezető-helyettes (Paks)](https://haszno.com/hu/allasok/kulso/703658) – Paks · **83**
+- [Telepvezető-helyettes (Paks)](https://haszno.com/hu/allasok/kulso/703658) – Paks · **78**
 
 ## Mbh Bank Nyrt. (1)
 

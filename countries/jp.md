@@ -1,12 +1,8 @@
 # Japan – Japán
 
-40 open jobs · 25 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+40 open jobs · 25 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Rakuten – Tokyo, Japan · **71** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -43,9 +39,9 @@ Haszno Score: **73**/100
 
 ## Cohere (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Tokyo, Japan · remote · **73**
+- [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Tokyo, Japan · remote · **75**
 
 ## Ember (1)
 
@@ -89,9 +85,9 @@ Haszno Score: **65**/100
 
 ## Intel Corporation (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Sr. Substrates Development and Ramp Engineer](https://haszno.com/hu/allasok/kulso/521267) – Japan · **66**
+- [Sr. Substrates Development and Ramp Engineer](https://haszno.com/hu/allasok/kulso/521267) – Japan · **68**
 
 ## Medtronic (1)
 
@@ -121,7 +117,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **71**/100
 
-- [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Tokyo, Japan · **71** · 🆕
+- [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Tokyo, Japan · **71**
 
 ## Salesforce (1)
 

@@ -1,6 +1,6 @@
 # New Zealand – Új-Zéland
 
-19 open jobs · 10 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+19 open jobs · 10 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,14 +23,14 @@ Haszno Score: **70**/100
 
 ## Datacom (6)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Senior Cybersecurity Incident Responder](https://haszno.com/hu/allasok/kulso/694242) – Wellington, New Zealand · **74**
-- [Cybersecurity Solutions Delivery Engineer](https://haszno.com/hu/allasok/kulso/641755) – Wellington, New Zealand · **78**
-- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641746) – Auckland, New Zealand · **76**
-- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/634239) – Christchurch, Canterbury, New Zealand · **71**
-- [Senior Developer .NET C\#](https://haszno.com/hu/allasok/kulso/524058) – New Zealand · **61**
-- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524057) – New Zealand · **63**
+- [Senior Cybersecurity Incident Responder](https://haszno.com/hu/allasok/kulso/694242) – Wellington, New Zealand · **76**
+- [Cybersecurity Solutions Delivery Engineer](https://haszno.com/hu/allasok/kulso/641755) – Wellington, New Zealand · **80**
+- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641746) – Auckland, New Zealand · **78**
+- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/634239) – Christchurch, Canterbury, New Zealand · **73**
+- [Senior Developer .NET C\#](https://haszno.com/hu/allasok/kulso/524058) – New Zealand · **63**
+- [Senior Software Engineer \| Datapay](https://haszno.com/hu/allasok/kulso/524057) – New Zealand · **65**
 
 ## Everlab (1)
 

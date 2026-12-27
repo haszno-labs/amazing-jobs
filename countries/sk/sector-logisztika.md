@@ -361,10 +361,10 @@ Haszno Score: **70**/100
 
 ## Lunys, s.r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
 - [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/557149) – Poprad · **82**
-- [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/521010) – Slovakia · **54**
+- [Administratívny pracovník v doprave - backoffice (m/ž)](https://haszno.com/hu/allasok/kulso/521010) – Slovakia · **56**
 
 ## ManpowerGroup Slovensko s.r.o. (3)
 

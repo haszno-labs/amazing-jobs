@@ -1,6 +1,6 @@
 # Croatia – Horvátország
 
-9 open jobs · 9 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+9 open jobs · 9 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,9 +16,9 @@ Haszno Score: **79**/100
 
 ## EverAI (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Mid/Senior Talent Acquisition Specialist (Remote - Croatia)](https://haszno.com/hu/allasok/kulso/500078) – Croatia · remote · **71**
+- [Mid/Senior Talent Acquisition Specialist (Remote - Croatia)](https://haszno.com/hu/allasok/kulso/500078) – Croatia · remote · **74**
 
 ## Global App Testing (1)
 

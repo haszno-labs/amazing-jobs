@@ -82,9 +82,9 @@ Haszno Score: **76**/100
 
 ## Festo (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Létesítménygazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/663238) – Budapest · **78**
+- [Létesítménygazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/663238) – Budapest · **80**
 
 ## Flex (1)
 
@@ -112,10 +112,10 @@ Haszno Score: **77**/100
 
 ## ITS Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – Budapest XXII. kerület · **82**
-- [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – Budapest XI. kerület · **79**
+- [Részmunkaidős takarító (Budatétény)](https://haszno.com/hu/allasok/kulso/638748) – Budapest XXII. kerület · **80**
+- [Részmunkaidős ruházati üzlet takarítás (11. kerület)](https://haszno.com/hu/allasok/kulso/638747) – Budapest XI. kerület · **77**
 
 ## Langved Kft. (1)
 
@@ -185,15 +185,15 @@ Haszno Score: **87**/100
 
 ## Sun Palace Fitness Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Délutános / éjszakai takarító](https://haszno.com/hu/allasok/kulso/532496) – Hungary · **66**
+- [Délutános / éjszakai takarító](https://haszno.com/hu/allasok/kulso/532496) – Hungary · **68**
 
 ## T-P Clean Group Korlátolt Felelősségű Társaság (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Éjszakai takarítói munkalehetőség Észak-Kelet Magyarországon](https://haszno.com/hu/allasok/kulso/522977) – Hungary · **58**
+- [Éjszakai takarítói munkalehetőség Észak-Kelet Magyarországon](https://haszno.com/hu/allasok/kulso/522977) – Hungary · **60**
 
 ## The St Regis Budapest Hotel (2)
 

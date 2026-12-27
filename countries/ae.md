@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-27 open jobs · 25 companies · Haszno Score 71/100
+27 open jobs · 25 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -86,9 +86,9 @@ Haszno Score: **64**/100
 
 ## EverAI (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Affiliate Manager (Remote - UAE)](https://haszno.com/hu/allasok/kulso/476770) – United Arab Emirates · remote · **75**
+- [Affiliate Manager (Remote - UAE)](https://haszno.com/hu/allasok/kulso/476770) – United Arab Emirates · remote · **78**
 
 ## ExtraHop (1)
 
@@ -110,9 +110,9 @@ Haszno Score: **77**/100
 
 ## Help AG (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Cyber Automation - AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/522970) – United Arab Emirates · **68**
+- [Cyber Automation - AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/522970) – United Arab Emirates · **70**
 
 ## Kong Inc. (1)
 

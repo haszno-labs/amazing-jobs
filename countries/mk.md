@@ -30,6 +30,6 @@ Haszno Score: **68**/100
 
 ## Verint (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Renewals Consultant](https://haszno.com/hu/allasok/kulso/631263) – North Macedonia · **70**
+- [Renewals Consultant](https://haszno.com/hu/allasok/kulso/631263) – North Macedonia · **68**

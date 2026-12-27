@@ -1,13 +1,15 @@
 # Czechia – Csehország
 
-7,631 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
+7,631 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Procesní inženýr pro automatizaci](https://haszno.com/hu/allasok/kulso/735338) – ManpowerGroup s.r.o. – Kraj Vysočina · **84** · 🆕
+- [Seřizovač/ka \| mzda 43 800 - 52 500 Kč \| náb. příspěvek 60 000 Kč](https://haszno.com/hu/allasok/kulso/735337) – HOFMANN WIZARD s.r.o. – Jihlava · **84** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697415) – Mindrift – Czechia · **77** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
@@ -4456,9 +4458,9 @@ Haszno Score: **57**/100
 
 ## Cohere (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Forward Deployed Engineer, Agentic Platform (Europe)](https://haszno.com/hu/allasok/kulso/674144) – Prague, Czech Republic · remote · **76**
+- [Forward Deployed Engineer, Agentic Platform (Europe)](https://haszno.com/hu/allasok/kulso/674144) – Prague, Czech Republic · remote · **78**
 
 ## Colognia press, a.s. (2)
 
@@ -7601,10 +7603,10 @@ Haszno Score: **53**/100
 
 ## EverAI (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/591149) – Czechia · remote · **82**
-- [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/517186) – Czechia · **70**
+- [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/591149) – Czechia · remote · **85**
+- [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/517186) – Czechia · **73**
 
 ## EVEREST GULMI s.r.o. (1)
 
@@ -9769,10 +9771,10 @@ Haszno Score: **57**/100
 
 ## Hewlett Packard Enterprise (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [AI &amp; Automation Intern – Product Engineering / NPI](https://haszno.com/hu/allasok/kulso/582236) – Kutna Hora, Czechia · **75**
-- [AI &amp; Automation Intern – Product Engineering / NPI](https://haszno.com/hu/allasok/kulso/548026) – Kutna Hora, Czechia · **75**
+- [AI &amp; Automation Intern – Product Engineering / NPI](https://haszno.com/hu/allasok/kulso/582236) – Kutna Hora, Czechia · **77**
+- [AI &amp; Automation Intern – Product Engineering / NPI](https://haszno.com/hu/allasok/kulso/548026) – Kutna Hora, Czechia · **77**
 
 ## HFJ s.r.o. (1)
 
@@ -9865,6 +9867,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
+- [Seřizovač/ka \| mzda 43 800 - 52 500 Kč \| náb. příspěvek 60 000 Kč](https://haszno.com/hu/allasok/kulso/735337) – Jihlava · **84** · 🆕
 - [Manipulant/ka na VZV, až 40 000 Kč, bez nočních a víkendů](https://haszno.com/hu/allasok/kulso/694351) – Rajhrad, Brno - venkov · **84**
 - [Přípravář lepení dveří - svoz z centra Brna, vhodné i bez praxe](https://haszno.com/hu/allasok/kulso/694350) – Brno · **84**
 - [Hlavní mechanik/čka textilních strojů, 1 směna, 13. mzda](https://haszno.com/hu/allasok/kulso/694349) – Brno · **82**
@@ -9931,7 +9934,6 @@ Haszno Score: **78**/100
 - [Obchodník/ice ve stavebnictví na HPP, náb. příspěvek 100 000 Kč](https://haszno.com/hu/allasok/kulso/546889) – Jihlava, Okres Jihlava · **77**
 - [️ Strojní zámečník/ice \| 2 směny \| 13. mzda \| možnost ubytování](https://haszno.com/hu/allasok/kulso/546888) – Jihlava · **73**
 - [Mechanik/čka opto-elektronických přístrojů \| náb. příspěvek 50 000 Kč](https://haszno.com/hu/allasok/kulso/546887) – Přerov · **70**
-- [Seřizovač/ka \| mzda 43 800 - 52 500 Kč \| náb. příspěvek 60 000 Kč](https://haszno.com/hu/allasok/kulso/546886) – Jihlava, Okres Jihlava · **75**
 - [Elektromechanik ve výrobě vzduchotechniky](https://haszno.com/hu/allasok/kulso/546885) – Hostomice, Okres Příbram · **75**
 - [Vedoucí personálního oddělení](https://haszno.com/hu/allasok/kulso/546884) – Plzeňský kraj · **75**
 - [Technik chladících okruhů / Pájení](https://haszno.com/hu/allasok/kulso/546708) – Hostomice, Okres Příbram · **73**
@@ -10660,11 +10662,3 @@ Haszno Score: **63**/100
 Haszno Score: **55**/100
 
 - [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **55**
-
-## IF FACILITY a.s. (3)
-
-Haszno Score: **65**/100
-
-- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/563171) – Praha · **61**
-- [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/562141) – Bruntál · **65**
-- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/561093) – Praha · **68**

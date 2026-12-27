@@ -117,12 +117,12 @@ Haszno Score: **69**/100
 
 ## Adecco Outsourcing d.o.o. (4)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Production Planner](https://haszno.com/hu/allasok/kulso/545434) – Stara Pazova · **62**
-- [B2B agent prodaje na poljskom jeziku](https://haszno.com/hu/allasok/kulso/544789) – Beograd · **62**
-- [Medical Sales Representative](https://haszno.com/hu/allasok/kulso/544569) – Beograd · **62**
-- [Rukovodilac kvaliteta i bezbednosti hrane](https://haszno.com/hu/allasok/kulso/544083) – Leskovac · **62**
+- [Production Planner](https://haszno.com/hu/allasok/kulso/545434) – Stara Pazova · **60**
+- [B2B agent prodaje na poljskom jeziku](https://haszno.com/hu/allasok/kulso/544789) – Beograd · **60**
+- [Medical Sales Representative](https://haszno.com/hu/allasok/kulso/544569) – Beograd · **60**
+- [Rukovodilac kvaliteta i bezbednosti hrane](https://haszno.com/hu/allasok/kulso/544083) – Leskovac · **60**
 
 ## Admira d.o.o. (1)
 
@@ -612,9 +612,9 @@ Haszno Score: **54**/100
 
 ## Atlas Security d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Službenik obezbeđenja u patrolnom timu](https://haszno.com/hu/allasok/kulso/552443) – Beograd · **57**
+- [Službenik obezbeđenja u patrolnom timu](https://haszno.com/hu/allasok/kulso/552443) – Beograd · **54**
 
 ## Atlas servis d.o.o. (1)
 
@@ -914,9 +914,9 @@ Haszno Score: **59**/100
 
 ## Beslać trans d.o.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Vozač C i E kategorije](https://haszno.com/hu/allasok/kulso/555238) – Beograd · **57**
+- [Vozač C i E kategorije](https://haszno.com/hu/allasok/kulso/555238) – Beograd · **54**
 
 ## Best Aveny (1)
 
@@ -1702,9 +1702,9 @@ Haszno Score: **59**/100
 
 ## Dom Avalska Oaza (1)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Negovatelj/Negovateljica](https://haszno.com/hu/allasok/kulso/546068) – Beograd · **60**
+- [Negovatelj/Negovateljica](https://haszno.com/hu/allasok/kulso/546068) – Beograd · **57**
 
 ## Dom Pentas d.o.o. (1)
 
@@ -2202,11 +2202,11 @@ Haszno Score: **59**/100
 
 ## EverAI (3)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [LLM Engineer — Post-Training (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/591144) – Serbia · remote · **82**
-- [LLM Engineer — Post-Training (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/517191) – Serbia · **70**
-- [Affiliate Manager (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/455572) – Serbia · remote · **75**
+- [LLM Engineer — Post-Training (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/591144) – Serbia · remote · **85**
+- [LLM Engineer — Post-Training (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/517191) – Serbia · **73**
+- [Affiliate Manager (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/455572) – Serbia · remote · **78**
 
 ## Evropa Lek Pharma d.o.o. (1)
 
@@ -2948,9 +2948,9 @@ Haszno Score: **59**/100
 
 ## HRS Recruitment Services (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [360 Recruitment Consultant / Konsultant...](https://haszno.com/hu/allasok/kulso/554325) – Beograd · **57**
+- [360 Recruitment Consultant / Konsultant...](https://haszno.com/hu/allasok/kulso/554325) – Beograd · **54**
 
 ## HTUP Park d.o.o. (1)
 
@@ -3901,9 +3901,9 @@ Haszno Score: **54**/100
 
 ## Mat-Real Estate d.o.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Električar](https://haszno.com/hu/allasok/kulso/549773) – Novi Sad · **60**
+- [Električar](https://haszno.com/hu/allasok/kulso/549773) – Novi Sad · **57**
 
 ## Matrix, Inc. (1)
 
@@ -6402,9 +6402,9 @@ Haszno Score: **59**/100
 
 ## Specijalna bolnica Sveti Vid (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Medicinska sestra/tehničar](https://haszno.com/hu/allasok/kulso/555550) – Beograd · **57**
+- [Medicinska sestra/tehničar](https://haszno.com/hu/allasok/kulso/555550) – Beograd · **54**
 
 ## Specijalna bolnica V Clinic (3)
 

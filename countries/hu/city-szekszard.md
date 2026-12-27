@@ -79,10 +79,10 @@ Haszno Score: **88**/100
 
 ## Rapko Door Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Értékesítő állás](https://haszno.com/hu/allasok/kulso/532389) – Szekszárd · **76**
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532385) – Szekszárd · **76**
+- [Értékesítő állás](https://haszno.com/hu/allasok/kulso/532389) – Szekszárd · **78**
+- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532385) – Szekszárd · **78**
 
 ## Samsonite Hungaria Kft. (1)
 

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,927 open jobs · 2,614 companies · Haszno Score 73/100 · 🆕 125 new in 24 h
+11,959 open jobs · 2,619 companies · Haszno Score 73/100 · 🆕 147 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1620,9 +1620,9 @@ Haszno Score: **75**/100
 
 ## HiQ (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Från smarta agenter till samhällsnytta](https://haszno.com/hu/allasok/kulso/635309) – Stockholm, Stockholm County, Sweden · **69**
+- [Från smarta agenter till samhällsnytta](https://haszno.com/hu/allasok/kulso/635309) – Stockholm, Stockholm County, Sweden · **64**
 
 ## HIREQ AB (1)
 
@@ -1985,9 +1985,9 @@ Haszno Score: **77**/100
 
 ## Human Solutions AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Maskinställare - A-Plast/A-Extrusion](https://haszno.com/hu/allasok/kulso/634404) – Uppvidinge · **77**
+- [Maskinställare - A-Plast/A-Extrusion](https://haszno.com/hu/allasok/kulso/634404) – Uppvidinge · **72**
 
 ## Human Talent North AB (1)
 
@@ -5382,6 +5382,13 @@ Haszno Score: **75**/100
 - [Trädgårdsarbetare](https://haszno.com/hu/allasok/kulso/701464) – Göteborg · **75**
 - [Trädgårdsanläggare](https://haszno.com/hu/allasok/kulso/701463) – Göteborg · **75**
 
+## LQ Beauty &amp; Trading AB (2)
+
+Haszno Score: **80**/100
+
+- [We are hiring Lash &amp; Brow Technician in Stockholm](https://haszno.com/hu/allasok/kulso/735370) – Stockholm · **80** · 🆕
+- [We are hiring Nail Technician in Stockholm](https://haszno.com/hu/allasok/kulso/735368) – Stockholm · **80** · 🆕
+
 ## LSS-Partner AB (2)
 
 Haszno Score: **79**/100
@@ -6628,6 +6635,12 @@ Haszno Score: **78**/100
 
 - [Maskinoperatör – förpackning](https://haszno.com/hu/allasok/kulso/636471) – Härryda · **80**
 - [Skärare inom grafisk produktion](https://haszno.com/hu/allasok/kulso/583996) – Härryda · **75**
+
+## Multisoft AB (1)
+
+Haszno Score: **77**/100
+
+- [Affärsutvecklare](https://haszno.com/hu/allasok/kulso/735367) – Stockholm · **77** · 🆕
 
 ## Munkedals kommun (4)
 

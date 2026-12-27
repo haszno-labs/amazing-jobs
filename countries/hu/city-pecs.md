@@ -89,9 +89,9 @@ Haszno Score: **81**/100
 
 ## Korber Group (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Konstruktőr](https://haszno.com/hu/allasok/kulso/532519) – Pécs · **63**
+- [Konstruktőr](https://haszno.com/hu/allasok/kulso/532519) – Pécs · **65**
 
 ## Lpp Hungary Kft. (1)
 
@@ -176,9 +176,9 @@ Haszno Score: **78**/100
 
 ## Si Energy Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Pénzügyi ügyféltanácsadó](https://haszno.com/hu/allasok/kulso/532510) – Pécs · **71**
+- [Pénzügyi ügyféltanácsadó](https://haszno.com/hu/allasok/kulso/532510) – Pécs · **73**
 
 ## Strauss Metal Kft. (1)
 
@@ -188,9 +188,9 @@ Haszno Score: **75**/100
 
 ## Szerencsejatek Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **76**
+- [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **79**
 
 ## Toyota Anyagmozgatas Magyarország Kft. (1)
 

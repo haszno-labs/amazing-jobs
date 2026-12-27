@@ -191,9 +191,9 @@ Haszno Score: **61**/100
 
 ## EverAI (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Affiliate Manager (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/476547) – Bulgaria · remote · **75**
+- [Affiliate Manager (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/476547) – Bulgaria · remote · **78**
 
 ## felmo Operations GmbH &amp; Co. KG (1)
 

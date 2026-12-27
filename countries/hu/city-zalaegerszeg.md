@@ -90,9 +90,9 @@ Haszno Score: **73**/100
 
 ## Praktiker (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [ELADÓ (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/522981) – Zalaegerszeg · **71**
+- [ELADÓ (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/522981) – Zalaegerszeg · **73**
 
 ## Real Hungaria Élelmiszer Kft. (1)
 
@@ -136,9 +136,9 @@ Haszno Score: **70**/100
 
 ## wherewework Jobs (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **80**
+- [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **77**
 
 ## Zalaegerszeg Megyei Jogú Város Polgármesteri Hivatala (1)
 

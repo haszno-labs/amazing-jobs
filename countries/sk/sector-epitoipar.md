@@ -376,9 +376,9 @@ Haszno Score: **70**/100
 
 ## Otis Elevator Co. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **58**/100
 
-- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **61**
+- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **58**
 
 ## POLYTEC Composites Slovakia s.r.o. (1)
 

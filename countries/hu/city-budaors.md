@@ -52,9 +52,9 @@ Haszno Score: **76**/100
 
 ## Geodis Hungary Logistics Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Szállítási adminisztrátor](https://haszno.com/hu/allasok/kulso/171054) – Budaörs · **69**
+- [Szállítási adminisztrátor](https://haszno.com/hu/allasok/kulso/171054) – Budaörs · **72**
 
 ## Kardex (1)
 
@@ -123,15 +123,15 @@ Haszno Score: **83**/100
 
 ## Metro Kereskedelmi Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **78**
+- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **75**
 
 ## METRO Magyarország (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Digitális értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/644133) – Budaörs · **82**
+- [Digitális értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/644133) – Budaörs · **80**
 
 ## Mind-Diák Iskolaszövetkezet (4)
 
@@ -173,10 +173,10 @@ Haszno Score: **80**/100
 
 ## Tesco Magyarország (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [CE Demand Planning Assistant](https://haszno.com/hu/allasok/kulso/643067) – Budaörs · remote · **78**
-- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **71**
+- [CE Demand Planning Assistant](https://haszno.com/hu/allasok/kulso/643067) – Budaörs · remote · **80**
+- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **73**
 
 ## TotalEnergies (1)
 
@@ -186,10 +186,10 @@ Haszno Score: **73**/100
 
 ## UPS (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **71**
-- [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **68**
+- [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **65**
 
 ## Veolia (4)
 
@@ -202,7 +202,7 @@ Haszno Score: **91**/100
 
 ## Veolia Energia Magyarország Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **81**
-- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **81**
+- [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **84**
+- [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **84**

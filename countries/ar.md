@@ -45,9 +45,9 @@ Haszno Score: **73**/100
 
 ## Avenga (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Argentina · **72**
+- [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Argentina · **70**
 
 ## Baufest (1)
 
@@ -69,15 +69,15 @@ Haszno Score: **73**/100
 
 ## CookUnity (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **77**
+- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **75**
 
 ## DHNN (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – Argentina · **63**
+- [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – Argentina · **65**
 
 ## elev8.io (2)
 
@@ -118,9 +118,9 @@ Haszno Score: **65**/100
 
 ## Halker Consulting (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **68**
+- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **70**
 
 ## Halter (5)
 
@@ -152,9 +152,9 @@ Haszno Score: **65**/100
 
 ## Kenny Habetz Injury Law (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **66**
+- [Claims Verification Leader (Contractor)](https://haszno.com/hu/allasok/kulso/529611) – Argentina · **68**
 
 ## Mindrift (5)
 
@@ -187,9 +187,9 @@ Haszno Score: **72**/100
 
 ## On City (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **63**
+- [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **65**
 
 ## OZ (1)
 
@@ -224,10 +224,10 @@ Haszno Score: **68**/100
 
 ## R/GA (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – Argentina · remote · **76**
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **69**
+- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – Argentina · remote · **78**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **71**
 
 ## R/GA Careers Page (1)
 

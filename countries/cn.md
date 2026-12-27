@@ -100,9 +100,9 @@ Haszno Score: **83**/100
 
 ## Chainlink Labs (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – China · **72**
+- [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – China · **70**
 
 ## ChinaNetCenter - The leading CDN &amp; IDC provider in China (3)
 
@@ -146,9 +146,9 @@ Haszno Score: **80**/100
 
 ## EverAI (1)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
-- [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – China · remote · **82**
+- [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – China · remote · **85**
 
 ## Fortive (1)
 
@@ -182,9 +182,9 @@ Haszno Score: **71**/100
 
 ## Orange Connex (1)
 
-Haszno Score: **54**/100
+Haszno Score: **56**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/524056) – China · **54**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/524056) – China · **56**
 
 ## Palmstreet (1)
 
@@ -264,9 +264,9 @@ Haszno Score: **77**/100
 
 ## Z1 Tech (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Account Manager - Programmatic Advertising (China)](https://haszno.com/hu/allasok/kulso/533862) – China · **63**
+- [Account Manager - Programmatic Advertising (China)](https://haszno.com/hu/allasok/kulso/533862) – China · **65**
 
 ## 北京汽车研究总院有限公司 (1)
 

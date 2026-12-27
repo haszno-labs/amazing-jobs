@@ -25,9 +25,9 @@
 
 ## Accenture France (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Développeur Python/AWS - H/F](https://haszno.com/hu/allasok/kulso/523518) – France · **56**
+- [Développeur Python/AWS - H/F](https://haszno.com/hu/allasok/kulso/523518) – France · **58**
 
 ## ACENSI (1)
 
@@ -37,11 +37,11 @@ Haszno Score: **69**/100
 
 ## Ad's up Consulting (3)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Consultant.e Senior SEO &amp; GEO - Paris ou full remote H/F](https://haszno.com/hu/allasok/kulso/525726) – France · **66**
-- [Team Leader SEO / GEO - Full remote (France) H/F](https://haszno.com/hu/allasok/kulso/525677) – France · **66**
-- [Consultant.e Senior SEO &amp; GEO - Full remote H/F](https://haszno.com/hu/allasok/kulso/525579) – France · **66**
+- [Consultant.e Senior SEO &amp; GEO - Paris ou full remote H/F](https://haszno.com/hu/allasok/kulso/525726) – France · **68**
+- [Team Leader SEO / GEO - Full remote (France) H/F](https://haszno.com/hu/allasok/kulso/525677) – France · **68**
+- [Consultant.e Senior SEO &amp; GEO - Full remote H/F](https://haszno.com/hu/allasok/kulso/525579) – France · **68**
 
 ## Advanced Machine Intelligence (3)
 
@@ -98,9 +98,9 @@ Haszno Score: **71**/100
 
 ## Algolia (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Enterprise Account Executive, DACH](https://haszno.com/hu/allasok/kulso/426962) – France · remote · **71**
+- [Enterprise Account Executive, DACH](https://haszno.com/hu/allasok/kulso/426962) – France · remote · **68**
 
 ## ALTEN (1)
 
@@ -154,9 +154,9 @@ Haszno Score: **68**/100
 
 ## Codex (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Manager &amp; Senior Manager](https://haszno.com/hu/allasok/kulso/619571) – Île-de-France, France · **67**
+- [Manager &amp; Senior Manager](https://haszno.com/hu/allasok/kulso/619571) – Île-de-France, France · **69**
 
 ## CODiLOG (1)
 
@@ -179,9 +179,9 @@ Haszno Score: **82**/100
 
 ## Dataiku (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/459847) – France · remote · **73**
+- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/459847) – France · remote · **71**
 
 ## Deloitte (2)
 
@@ -192,11 +192,11 @@ Haszno Score: **70**/100
 
 ## Dougs (3)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **68**
-- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **68**
-- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **66**
+- [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **70**
+- [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **70**
+- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **68**
 
 ## DSM (1)
 
@@ -238,9 +238,9 @@ Haszno Score: **62**/100
 
 ## EverAI (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Affiliate Manager (Remote - France)](https://haszno.com/hu/allasok/kulso/455576) – France · remote · **75**
+- [Affiliate Manager (Remote - France)](https://haszno.com/hu/allasok/kulso/455576) – France · remote · **78**
 
 ## Excelya (1)
 
@@ -341,9 +341,9 @@ Haszno Score: **72**/100
 
 ## Intuitive (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **75**
+- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **73**
 
 ## IR&amp;L Cloud Store (1)
 
@@ -384,10 +384,10 @@ Haszno Score: **73**/100
 
 ## Lightspeed Commerce (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Strategic Account Manager – Enterprise Hospitality (Lyon)](https://haszno.com/hu/allasok/kulso/435185) – France · remote · **75**
-- [Field Account Executive](https://haszno.com/hu/allasok/kulso/426971) – France · remote · **73**
+- [Field Account Executive](https://haszno.com/hu/allasok/kulso/426971) – France · remote · **70**
 
 ## LVMH Moët Hennessy Louis Vuitton SE (194)
 
@@ -596,9 +596,9 @@ Haszno Score: **67**/100
 
 ## Max Piccinini (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Coach Implémentation - H/F](https://haszno.com/hu/allasok/kulso/517239) – France · **68**
+- [Coach Implémentation - H/F](https://haszno.com/hu/allasok/kulso/517239) – France · **65**
 
 ## MEDvidi (1)
 
@@ -634,13 +634,13 @@ Haszno Score: **76**/100
 
 ## Mozilla (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – France · remote · **78**
 - [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **78**
 - [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **76**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/513304) – France · **70**
-- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/426970) – France · remote · **73**
+- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/426970) – France · remote · **70**
 
 ## Nabla (6)
 
@@ -1123,9 +1123,9 @@ Haszno Score: **70**/100
 
 ## SproClub (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Évaluateur jury \| Freelance (SAP EWM/PP/CO, Odoo, HubSpot, Salesforce, transform](https://haszno.com/hu/allasok/kulso/533915) – France · **63**
+- [Évaluateur jury \| Freelance (SAP EWM/PP/CO, Odoo, HubSpot, Salesforce, transform](https://haszno.com/hu/allasok/kulso/533915) – France · **65**
 
 ## Talent Quanta (3)
 
@@ -1144,11 +1144,11 @@ Haszno Score: **75**/100
 
 ## VosCours (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Professeur d'Anglais (FCE) - Travail Online Sans Expérience Requise](https://haszno.com/hu/allasok/kulso/513315) – France · **70**
-- [Job Étudiant - Professeur de Yoga - Emploi Saisonnier](https://haszno.com/hu/allasok/kulso/509269) – France · **70**
-- [Biologiste pour Donner des Cours Particuliers de Sciences](https://haszno.com/hu/allasok/kulso/509098) – France · **70**
+- [Professeur d'Anglais (FCE) - Travail Online Sans Expérience Requise](https://haszno.com/hu/allasok/kulso/513315) – France · **68**
+- [Job Étudiant - Professeur de Yoga - Emploi Saisonnier](https://haszno.com/hu/allasok/kulso/509269) – France · **68**
+- [Biologiste pour Donner des Cours Particuliers de Sciences](https://haszno.com/hu/allasok/kulso/509098) – France · **68**
 
 ## Waat (1)
 

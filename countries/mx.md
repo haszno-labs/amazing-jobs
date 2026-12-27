@@ -64,10 +64,10 @@ Haszno Score: **77**/100
 
 ## Axion (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [AI Solutions Director - Mexico](https://haszno.com/hu/allasok/kulso/525147) – Mexico · remote · **71**
-- [AI Deployment Strategist - Mexico](https://haszno.com/hu/allasok/kulso/525141) – Mexico · remote · **69**
+- [AI Solutions Director - Mexico](https://haszno.com/hu/allasok/kulso/525147) – Mexico · remote · **73**
+- [AI Deployment Strategist - Mexico](https://haszno.com/hu/allasok/kulso/525141) – Mexico · remote · **71**
 
 ## Baufest (1)
 
@@ -132,9 +132,9 @@ Haszno Score: **86**/100
 
 ## CommandLink (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Circuit Delivery Coordinator](https://haszno.com/hu/allasok/kulso/509247) – Mexico · **68**
+- [Circuit Delivery Coordinator](https://haszno.com/hu/allasok/kulso/509247) – Mexico · **65**
 
 ## Consultec-TI (2)
 
@@ -157,9 +157,9 @@ Haszno Score: **70**/100
 
 ## DaCodes (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [SR Full Stack Engineer \| PHP/Laravel &amp; Vue.js \| English Required \| MEXICO only](https://haszno.com/hu/allasok/kulso/622413) – Mexico · **70**
+- [SR Full Stack Engineer \| PHP/Laravel &amp; Vue.js \| English Required \| MEXICO only](https://haszno.com/hu/allasok/kulso/622413) – Mexico · **65**
 
 ## Dandy (3)
 
@@ -189,9 +189,9 @@ Haszno Score: **65**/100
 
 ## Elekta (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Education &amp; Training - Technical &amp; Clinical Training](https://haszno.com/hu/allasok/kulso/675639) – Mexico · **73**
+- [Education &amp; Training - Technical &amp; Clinical Training](https://haszno.com/hu/allasok/kulso/675639) – Mexico · **75**
 
 ## Elevenlabs (1)
 
@@ -235,9 +235,9 @@ Haszno Score: **70**/100
 
 ## GSB Solutions (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – Mexico · **75**
+- [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – Mexico · **70**
 
 ## Guesty (1)
 
@@ -265,9 +265,9 @@ Haszno Score: **78**/100
 
 ## Hyre (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Virtual Sales Representative – Inbound &amp; Virtual Estimates](https://haszno.com/hu/allasok/kulso/675628) – Mexico · **73**
+- [Virtual Sales Representative – Inbound &amp; Virtual Estimates](https://haszno.com/hu/allasok/kulso/675628) – Mexico · **75**
 
 ## ICON (1)
 
@@ -319,9 +319,9 @@ Haszno Score: **70**/100
 
 ## Kenny Habetz Injury Law (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Case Manager (Personal Injury) - Latin America](https://haszno.com/hu/allasok/kulso/529618) – Mexico · **66**
+- [Case Manager (Personal Injury) - Latin America](https://haszno.com/hu/allasok/kulso/529618) – Mexico · **68**
 
 ## Kinsta (1)
 
@@ -375,15 +375,15 @@ Haszno Score: **72**/100
 
 ## Nixtla (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [GTM Engineer](https://haszno.com/hu/allasok/kulso/529621) – Mexico · **68**
+- [GTM Engineer](https://haszno.com/hu/allasok/kulso/529621) – Mexico · **70**
 
 ## Onebeat (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Customer Success Manager Retail Tech](https://haszno.com/hu/allasok/kulso/534009) – Mexico · **63**
+- [Customer Success Manager Retail Tech](https://haszno.com/hu/allasok/kulso/534009) – Mexico · **65**
 
 ## Orb Group (1)
 
@@ -455,9 +455,9 @@ Haszno Score: **80**/100
 
 ## RetailNext (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Implementation Engineer](https://haszno.com/hu/allasok/kulso/521269) – Mexico · **63**
+- [Senior Implementation Engineer](https://haszno.com/hu/allasok/kulso/521269) – Mexico · **65**
 
 ## Samsara (9)
 

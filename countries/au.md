@@ -96,21 +96,21 @@ Haszno Score: **68**/100
 
 ## CAI (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – Australia · remote · **78**
+- [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – Australia · remote · **73**
 
 ## Chrysos Corporation (1)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
-- [Automation and AI Engineer](https://haszno.com/hu/allasok/kulso/522967) – Australia · **56**
+- [Automation and AI Engineer](https://haszno.com/hu/allasok/kulso/522967) – Australia · **58**
 
 ## Collibra (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **70**
+- [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **68**
 
 ## Concentrix (1)
 
@@ -126,11 +126,11 @@ Haszno Score: **70**/100
 
 ## Datacom (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641749) – Brisbane, Queensland, Australia · **76**
-- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **76**
-- [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **73**
+- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641749) – Brisbane, Queensland, Australia · **78**
+- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **78**
+- [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **75**
 
 ## Deccan AI (2)
 
@@ -303,16 +303,16 @@ Haszno Score: **76**/100
 
 ## Scale-X Solutions (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **66**
-- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **66**
+- [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **68**
+- [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **68**
 
 ## ShiftCare (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Platform Engineer](https://haszno.com/hu/allasok/kulso/521274) – Australia · **63**
+- [Senior Platform Engineer](https://haszno.com/hu/allasok/kulso/521274) – Australia · **65**
 
 ## Shura (1)
 

@@ -84,6 +84,6 @@ Haszno Score: **74**/100
 
 ## wherewework Jobs (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Gyártástervező mérnök - teljesítményelektronika előszerelés \| Line planner](https://haszno.com/hu/allasok/kulso/660394) – Hatvan · **82**
+- [Gyártástervező mérnök - teljesítményelektronika előszerelés \| Line planner](https://haszno.com/hu/allasok/kulso/660394) – Hatvan · **84**

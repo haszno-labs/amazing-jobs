@@ -973,9 +973,9 @@ Haszno Score: **76**/100
 
 ## localhost.company (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **68**
+- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **70**
 
 ## LONGLEGS s. r. o. (1)
 
@@ -1132,10 +1132,10 @@ Haszno Score: **79**/100
 
 ## MinebeaMitsumi Europe (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Advanced Development Engineer for Hardware Design for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/662177) – Košice · remote · **80**
-- [Advanced Hardware Design Engineer for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/526270) – Košice · remote · **73**
+- [Advanced Development Engineer for Hardware Design for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/662177) – Košice · remote · **82**
+- [Advanced Hardware Design Engineer for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/526270) – Košice · remote · **75**
 
 ## MO Group, s. r. o. (1)
 
@@ -1218,9 +1218,9 @@ Haszno Score: **67**/100
 
 ## Otis Elevator Co. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **58**/100
 
-- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **61**
+- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **58**
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (2)
 
@@ -1339,9 +1339,9 @@ Haszno Score: **77**/100
 
 ## PwC Slovakia (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **76**
+- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **78**
 
 ## Rafano s.r.o. (1)
 

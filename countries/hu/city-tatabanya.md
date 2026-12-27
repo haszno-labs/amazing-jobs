@@ -6,9 +6,9 @@
 
 ## Bardi Auto Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **80**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **82**
 
 ## Coloplast Hungary Kft. Tatabanya (1)
 
@@ -66,9 +66,9 @@ Haszno Score: **86**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **80**
+- [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **83**
 
 ## Nhsz Tatabanya Zrt. (1)
 

@@ -35,10 +35,10 @@ Haszno Score: **75**/100
 
 ## Bardi Auto Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Kiszállító](https://haszno.com/hu/allasok/kulso/640304) – Győr · **82**
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **80**
+- [Kiszállító](https://haszno.com/hu/allasok/kulso/640304) – Győr · **84**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **82**
 
 ## Bardon Bardon Kft. (1)
 
@@ -172,9 +172,9 @@ Haszno Score: **81**/100
 
 ## Hilti Group (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Ügyfélmenedzser (Account Manager) - Győr-Moson-Sopron/Komárom-Esztergom megye](https://haszno.com/hu/allasok/kulso/523526) – Győr · **66**
+- [Ügyfélmenedzser (Account Manager) - Győr-Moson-Sopron/Komárom-Esztergom megye](https://haszno.com/hu/allasok/kulso/523526) – Győr · **68**
 
 ## Hire-One Kft (1)
 
@@ -227,11 +227,11 @@ Haszno Score: **86**/100
 
 ## Matusz Vad Zrt. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
 - [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **90**
-- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **80**
-- [Adatbázis fejlesztő](https://haszno.com/hu/allasok/kulso/324369) – Győr · **75**
+- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **83**
+- [Adatbázis fejlesztő](https://haszno.com/hu/allasok/kulso/324369) – Győr · **78**
 
 ## Medicare Zrt. (1)
 
@@ -247,9 +247,9 @@ Haszno Score: **70**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **75**
+- [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **78**
 
 ## Mind-Diák Iskolaszövetkezet (3)
 
@@ -268,9 +268,9 @@ Haszno Score: **79**/100
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **68**
+- [gyermekfelügyelő](https://haszno.com/hu/allasok/kulso/522980) – Győr · **70**
 
 ## Otp Ingatlanpont Kft. (1)
 

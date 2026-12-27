@@ -90,9 +90,9 @@ Haszno Score: **74**/100
 
 ## commercetools (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior Named Account Executive](https://haszno.com/hu/allasok/kulso/647923) – Netherlands · **73**
+- [Senior Named Account Executive](https://haszno.com/hu/allasok/kulso/647923) – Netherlands · **75**
 
 ## COVEBO WORK OFFICE SP. Z O.O. (10)
 
@@ -342,9 +342,9 @@ Haszno Score: **73**/100
 
 ## Qargo (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **70**
+- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **73**
 
 ## Qblox (1)
 
@@ -493,9 +493,9 @@ Haszno Score: **67**/100
 
 ## werken bij Careyn (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Regisseur VPT](https://haszno.com/hu/allasok/kulso/529703) – Netherlands · **63**
+- [Regisseur VPT](https://haszno.com/hu/allasok/kulso/529703) – Netherlands · **65**
 
 ## Zscaler (4)
 

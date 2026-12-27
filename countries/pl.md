@@ -171,10 +171,10 @@ Haszno Score: **70**/100
 
 ## Avenga (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Poland · **72**
-- [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/533861) – Poland · **70**
+- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Poland · **70**
+- [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/533861) – Poland · **68**
 
 ## BeiGene (1)
 
@@ -234,9 +234,9 @@ Haszno Score: **73**/100
 
 ## CommIT (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Security Engineering Lead](https://haszno.com/hu/allasok/kulso/533912) – Poland · **70**
+- [Security Engineering Lead](https://haszno.com/hu/allasok/kulso/533912) – Poland · **68**
 
 ## ContactLink Solutions (1)
 
@@ -258,14 +258,14 @@ Haszno Score: **77**/100
 
 ## Digital Forms (6)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Poland · **77**
-- [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Poland · **77**
-- [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Poland · **77**
-- [iOS Developer (Mid)](https://haszno.com/hu/allasok/kulso/627017) – Poland · **72**
-- [Backend Developer (Mid)](https://haszno.com/hu/allasok/kulso/626872) – Poland · **72**
-- [React Native Developer (Senior)](https://haszno.com/hu/allasok/kulso/626824) – Poland · **72**
+- [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Poland · **75**
+- [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Poland · **75**
+- [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Poland · **75**
+- [iOS Developer (Mid)](https://haszno.com/hu/allasok/kulso/627017) – Poland · **70**
+- [Backend Developer (Mid)](https://haszno.com/hu/allasok/kulso/626872) – Poland · **70**
+- [React Native Developer (Senior)](https://haszno.com/hu/allasok/kulso/626824) – Poland · **70**
 
 ## Distro (1)
 
@@ -309,10 +309,10 @@ Haszno Score: **73**/100
 
 ## EverAI (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Mid/Senior Talent Acquisition Specialist (Remote - Poland)](https://haszno.com/hu/allasok/kulso/500081) – Poland · remote · **71**
-- [Affiliate Manager (Remote - Poland)](https://haszno.com/hu/allasok/kulso/455573) – Poland · remote · **75**
+- [Mid/Senior Talent Acquisition Specialist (Remote - Poland)](https://haszno.com/hu/allasok/kulso/500081) – Poland · remote · **74**
+- [Affiliate Manager (Remote - Poland)](https://haszno.com/hu/allasok/kulso/455573) – Poland · remote · **78**
 
 ## EY (1)
 
@@ -428,9 +428,9 @@ Haszno Score: **69**/100
 
 ## Kodland (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Poland \| Internal Sales Manager](https://haszno.com/hu/allasok/kulso/551497) – Poland · **72**
+- [Poland \| Internal Sales Manager](https://haszno.com/hu/allasok/kulso/551497) – Poland · **70**
 
 ## Ledgebrook (1)
 
@@ -755,9 +755,9 @@ Haszno Score: **80**/100
 
 ## OpenX (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Software Engineer IV (Python)](https://haszno.com/hu/allasok/kulso/521257) – Poland · **63**
+- [Senior Software Engineer IV (Python)](https://haszno.com/hu/allasok/kulso/521257) – Poland · **65**
 
 ## Orange Polska S.A. (14)
 
@@ -1016,11 +1016,11 @@ Haszno Score: **88**/100
 
 ## Sphera (3)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Manager, DevOps](https://haszno.com/hu/allasok/kulso/680128) – Poland · **77**
-- [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **77**
-- [Software Quality Engineer](https://haszno.com/hu/allasok/kulso/626924) – Poland · **72**
+- [Manager, DevOps](https://haszno.com/hu/allasok/kulso/680128) – Poland · **73**
+- [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **73**
+- [Software Quality Engineer](https://haszno.com/hu/allasok/kulso/626924) – Poland · **68**
 
 ## Sport Alliance GmbH (2)
 
@@ -1044,9 +1044,9 @@ Haszno Score: **74**/100
 
 ## Storware Sp. z o.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Java Developer - Backup Mastermind](https://haszno.com/hu/allasok/kulso/525706) – Poland · **71**
+- [Java Developer - Backup Mastermind](https://haszno.com/hu/allasok/kulso/525706) – Poland · **73**
 
 ## Strada (2)
 
@@ -1185,9 +1185,9 @@ Haszno Score: **70**/100
 
 ## Vonage (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Instructional Designer, Learning &amp; Development](https://haszno.com/hu/allasok/kulso/476570) – Poland · remote · **73**
+- [Instructional Designer, Learning &amp; Development](https://haszno.com/hu/allasok/kulso/476570) – Poland · remote · **70**
 
 ## Welo Global (2)
 

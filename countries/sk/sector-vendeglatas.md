@@ -110,9 +110,9 @@ Haszno Score: **66**/100
 
 ## DHL Express (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **59**
+- [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **61**
 
 ## EUROHOTEL a.s. (1)
 
@@ -302,9 +302,9 @@ Haszno Score: **79**/100
 
 ## localhost.company (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **68**
+- [Front Desk Office Assistant](https://haszno.com/hu/allasok/kulso/521007) – Košice · **70**
 
 ## MADOM TRADE s. r. o. (1)
 

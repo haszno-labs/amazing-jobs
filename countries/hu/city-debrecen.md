@@ -156,11 +156,11 @@ Haszno Score: **81**/100
 
 ## DP World (3)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **82**
-- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **84**
-- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **77**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **80**
+- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **82**
+- [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **75**
 
 ## Dp World Logistics Hungary Kft. (2)
 
@@ -205,9 +205,9 @@ Haszno Score: **78**/100
 
 ## Erste Bank Hungary Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Mikrovállalati tanácsadó - Debrecen](https://haszno.com/hu/allasok/kulso/392311) – Debrecen · **80**
+- [Mikrovállalati tanácsadó - Debrecen](https://haszno.com/hu/allasok/kulso/392311) – Debrecen · **83**
 
 ## EUTALENTS (1)
 
@@ -237,9 +237,9 @@ Haszno Score: **85**/100
 
 ## Gws Szolgáltató Iskolaszövetkezet (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Debrecen · **83**
+- [Hibabejelentés diák munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/669334) – Debrecen · **81**
 
 ## Haema Plasma Kft. (1)
 
@@ -268,9 +268,9 @@ Haszno Score: **75**/100
 
 ## Leadec Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **83**
+- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **78**
 
 ## Lvc Diamond Kft. (1)
 
@@ -319,10 +319,10 @@ Haszno Score: **88**/100
 
 ## Menton Jobs Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/546187) – Debrecen · **80**
-- [HR vezető - Debrecen](https://haszno.com/hu/allasok/kulso/261419) – Debrecen · **75**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/546187) – Debrecen · **83**
+- [HR vezető - Debrecen](https://haszno.com/hu/allasok/kulso/261419) – Debrecen · **78**
 
 ## Mind-Diák Iskolaszövetkezet (3)
 

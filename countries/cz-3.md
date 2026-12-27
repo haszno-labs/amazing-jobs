@@ -1,10 +1,28 @@
 # Czechia – Csehország
 
-7,631 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
+7,631 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## REAL EXPERT BAUSERVIS s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Stavební údržbář/údržbářka budov a inženýrských děl](https://haszno.com/hu/allasok/kulso/558528) – Ostrava · **65**
+
+## Reas.cz (1)
+
+Haszno Score: **60**/100
+
+- [Account Manager pro Reas.cz](https://haszno.com/hu/allasok/kulso/544879) – Praha · **60**
+
+## Rebiere s.r.o. (1)
+
+Haszno Score: **62**/100
+
+- [svářeč](https://haszno.com/hu/allasok/kulso/560182) – Domažlice · **62**
 
 ## ReCap Trade a.s. (1)
 
@@ -1602,12 +1620,12 @@ Haszno Score: **62**/100
 
 ## Shoptet (4)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Inbound Sales Consultant](https://haszno.com/hu/allasok/kulso/545243) – Praha · **67**
-- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/544640) – Praha · **65**
-- [Senior Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/543795) – Czechia · remote · **69**
-- [AI Staff UX Designer](https://haszno.com/hu/allasok/kulso/543279) – Praha · **69**
+- [Inbound Sales Consultant](https://haszno.com/hu/allasok/kulso/545243) – Praha · **69**
+- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/544640) – Praha · **67**
+- [Senior Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/543795) – Czechia · remote · **71**
+- [AI Staff UX Designer](https://haszno.com/hu/allasok/kulso/543279) – Praha · **71**
 
 ## SHYYKO s.r.o. (1)
 

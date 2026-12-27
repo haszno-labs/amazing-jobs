@@ -43,9 +43,9 @@ Haszno Score: **75**/100
 
 ## adesso Schweiz AG (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – Switzerland · **71**
+- [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – Switzerland · **73**
 
 ## autocentrum gmbh (3)
 
@@ -63,15 +63,15 @@ Haszno Score: **70**/100
 
 ## BucherInvest GmbH (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Praktikant/In HR](https://haszno.com/hu/allasok/kulso/504907) – Switzerland · **76**
+- [Praktikant/In HR](https://haszno.com/hu/allasok/kulso/504907) – Switzerland · **73**
 
 ## Cloudflare (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **66**
+- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **68**
 
 ## CXC (1)
 
@@ -118,9 +118,9 @@ Haszno Score: **82**/100
 
 ## Keyrock (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Compliance Officer / MLRO Switzerland &amp; Liechtenstein](https://haszno.com/hu/allasok/kulso/438907) – Switzerland · remote · **76**
+- [Compliance Officer / MLRO Switzerland &amp; Liechtenstein](https://haszno.com/hu/allasok/kulso/438907) – Switzerland · remote · **74**
 
 ## Luware (1)
 

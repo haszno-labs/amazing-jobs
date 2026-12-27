@@ -75,9 +75,9 @@ Haszno Score: **72**/100
 
 ## Dedalus (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Austria · **73**
+- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Austria · **75**
 
 ## ecosio (2)
 
@@ -141,9 +141,9 @@ Haszno Score: **79**/100
 
 ## EverAI (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Mid/Senior Talent Acquisition Specialist (Remote - Austria)](https://haszno.com/hu/allasok/kulso/500079) – Austria · remote · **71**
+- [Mid/Senior Talent Acquisition Specialist (Remote - Austria)](https://haszno.com/hu/allasok/kulso/500079) – Austria · remote · **74**
 
 ## FixDistribution s. r. o. (1)
 
@@ -262,9 +262,9 @@ Haszno Score: **67**/100
 
 ## MYFLEXBOX Austria GmbH (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **76**
+- [DevOps Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/569271) – Austria · **78**
 
 ## Nachhilfeunterricht (1)
 

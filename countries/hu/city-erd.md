@@ -6,9 +6,9 @@
 
 ## Avl (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [IT Helpdesk specialist](https://haszno.com/hu/allasok/kulso/532435) – Érd · **63**
+- [IT Helpdesk specialist](https://haszno.com/hu/allasok/kulso/532435) – Érd · **65**
 
 ## Bps Tanulok Egyesulete (1)
 
@@ -32,9 +32,9 @@ Haszno Score: **70**/100
 
 ## Eth Erd és Tersege Hulladekkezelesi Nonprofit Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/650737) – Érd · **83**
+- [Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/650737) – Érd · **78**
 
 ## Gasztvital Szolgáltató Kft. (1)
 

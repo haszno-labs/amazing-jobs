@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-52 open jobs · 33 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+52 open jobs · 33 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -90,9 +90,9 @@ Haszno Score: **78**/100
 
 ## Freudenberg Sealing Technologies Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **78**/100
 
-- [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Kecskemét · **86**
+- [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Kecskemét · **78**
 
 ## Fuyao Glass Eastern Europe Kft. (2)
 

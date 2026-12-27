@@ -1,22 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,587 open jobs · 1,285 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
+3,583 open jobs · 1,283 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TE Connectivity (5)
-
-Haszno Score: **77**/100
-
-- [Manager of Project Management &amp; Digital Solutions - Remote EMEA (M/F/D) (COLLEGN](https://haszno.com/hu/allasok/kulso/605697) – remote · **83**
-- [ASIC AMS Verification Engineer (m/f/d) - Remote Europe (\#, BE, DE, 12459)](https://haszno.com/hu/allasok/kulso/403575) – remote · **80**
-- [Field Application Engineer - Distribution (m/w/d) - REMOTE EMEA (\#, HE, DE, \#)](https://haszno.com/hu/allasok/kulso/290000) – remote · **74**
-- [Senior Manager (m/f/d) - Commercial Intelligence (REMOTE EMEA) (BENSHEIM, HE, DE](https://haszno.com/hu/allasok/kulso/266753) – remote · **76**
-- [Senior Manager (m/f/d) - EHS (Calw, BW, DE, 64625)](https://haszno.com/hu/allasok/kulso/57737) – remote · **74**
 
 ## Team Up Services (1)
 
@@ -295,9 +285,9 @@ Haszno Score: **72**/100
 
 ## TrackMan (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Junior B&amp;P sales representative](https://haszno.com/hu/allasok/kulso/493243) – remote · **80**
+- [Junior B&amp;P sales representative](https://haszno.com/hu/allasok/kulso/493243) – remote · **77**
 
 ## TrafficGuard (1)
 
@@ -597,9 +587,9 @@ Haszno Score: **76**/100
 
 ## Utopia Co-Living (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Permissions manager](https://haszno.com/hu/allasok/kulso/334892) – remote · **78**
+- [Permissions manager](https://haszno.com/hu/allasok/kulso/334892) – remote · **75**
 
 ## uvation (1)
 
@@ -1102,9 +1092,9 @@ Haszno Score: **85**/100
 
 ## Welyk (1)
 
-Haszno Score: **59**/100
+Haszno Score: **62**/100
 
-- [AI Product Manager \| Stealth Startup (Health)](https://haszno.com/hu/allasok/kulso/171133) – remote · **59**
+- [AI Product Manager \| Stealth Startup (Health)](https://haszno.com/hu/allasok/kulso/171133) – remote · **62**
 
 ## WeRobot - Beyond digital (2)
 
@@ -1155,9 +1145,9 @@ Haszno Score: **64**/100
 
 ## Wintermeyer Ventures (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **69**
+- [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **66**
 
 ## WIRE IT (20)
 
@@ -1462,9 +1452,9 @@ Haszno Score: **70**/100
 
 ## Zencore (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Principal Architect, AI/ML](https://haszno.com/hu/allasok/kulso/535189) – remote · **69**
+- [Principal Architect, AI/ML](https://haszno.com/hu/allasok/kulso/535189) – remote · **71**
 
 ## Zendrop (1)
 
