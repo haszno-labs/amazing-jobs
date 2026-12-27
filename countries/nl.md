@@ -45,9 +45,9 @@ Haszno Score: **73**/100
 
 ## Algolia (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/737190) – Netherlands · remote · **76**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/737190) – Netherlands · remote · **74**
 
 ## Arkipel (1)
 

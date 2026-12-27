@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-27 open jobs · 25 companies · Haszno Score 72/100
+27 open jobs · 25 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -92,9 +92,9 @@ Haszno Score: **78**/100
 
 ## ExtraHop (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/642859) – United Arab Emirates · remote · **80**
+- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/642859) – United Arab Emirates · remote · **78**
 
 ## ExtraHop Networks (1)
 

@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+104 open jobs · 63 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Halter – Australia · remote · **78** · 🆕
 - [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Halter – Australia · remote · **76** · 🆕
 - [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Jamf – Australia · remote · **78** · 🆕
 - [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Halter – Australia · remote · **78** · 🆕
@@ -207,10 +208,11 @@ Haszno Score: **81**/100
 
 - [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Australia · **81**
 
-## Halter (6)
+## Halter (7)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Australia · remote · **78** · 🆕
 - [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Australia · remote · **78** · 🆕
 - [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Australia · remote · **76** · 🆕
 - [Territory Manager (Charleville)](https://haszno.com/hu/allasok/kulso/696341) – Australia · remote · **76**
@@ -382,10 +384,10 @@ Haszno Score: **81**/100
 
 ## Talentful (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
 - [Senior GTM Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621168) – Australia · remote · **73**
-- [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Australia · remote · **78**
+- [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Australia · remote · **73**
 
 ## Temporal Technologies (1)
 

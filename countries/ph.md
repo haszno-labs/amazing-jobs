@@ -1,11 +1,12 @@
 # Philippines – Fülöp-szigetek
 
-162 open jobs · 104 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+163 open jobs · 104 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Senior Automation &amp; Process Specialist (pooling)](https://haszno.com/hu/allasok/kulso/742038) – Thumbtack – Philippines · remote · **82** · 🆕
 - [Engagement Specialist (Philippines)](https://haszno.com/hu/allasok/kulso/738346) – Argos Multilingual – Philippines · **70** · 🆕
 - [Solution Delivery &amp; Services Executive](https://haszno.com/hu/allasok/kulso/738426) – SWAT Mobility – Philippines · **70** · 🆕
 - [Marketing Director - Full Remote](https://haszno.com/hu/allasok/kulso/738470) – Cube Care – Philippines · **77** · 🆕
@@ -189,9 +190,9 @@ Haszno Score: **75**/100
 
 ## Exclusive Movers Removals &amp;\#038; Storage (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Part-Time Bookkeeper &amp; Job Costing Assistant (UK Removals Company)](https://haszno.com/hu/allasok/kulso/573063) – Philippines · remote · **66**
+- [Part-Time Bookkeeper &amp; Job Costing Assistant (UK Removals Company)](https://haszno.com/hu/allasok/kulso/573063) – Philippines · remote · **64**
 
 ## EXL (2)
 
@@ -487,12 +488,12 @@ Haszno Score: **40**/100
 
 ## Satellite Office (9)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Project Manager - Sales Operations &amp; Fulfillment](https://haszno.com/hu/allasok/kulso/652718) – Philippines · **77**
 - [Vendor Coordinator, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/652687) – Philippines · **77**
 - [Dispatcher, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/647853) – Philippines · **77**
-- [L1 Service Desk Agent](https://haszno.com/hu/allasok/kulso/551546) – Philippines · **72**
+- [L1 Service Desk Agent](https://haszno.com/hu/allasok/kulso/551546) – Philippines · **70**
 - [Client Payments and Reconciliation Coordinator](https://haszno.com/hu/allasok/kulso/538108) – Philippines · **70**
 - [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/521355) – Philippines · **70**
 - [Accounts Officer (Australian Workwear and Safety Franchise Group)](https://haszno.com/hu/allasok/kulso/517238) – Philippines · **70**
@@ -629,10 +630,11 @@ Haszno Score: **70**/100
 
 - [CRO &amp; Google Analytics Specialist](https://haszno.com/hu/allasok/kulso/647945) – Philippines · **70**
 
-## Thumbtack (1)
+## Thumbtack (2)
 
-Haszno Score: **75**/100
+Haszno Score: **79**/100
 
+- [Senior Automation &amp; Process Specialist (pooling)](https://haszno.com/hu/allasok/kulso/742038) – Philippines · remote · **82** · 🆕
 - [Senior Global Tax Specialist](https://haszno.com/hu/allasok/kulso/533430) – Philippines · remote · **75**
 
 ## Vector Outsourcing Solutions Phils. Inc. (1)

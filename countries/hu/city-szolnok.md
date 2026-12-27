@@ -1,6 +1,6 @@
 # Szolnok · Hungary – Magyarország
 
-29 open jobs · 22 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+27 open jobs · 20 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -50,12 +50,6 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Junior technológus](https://haszno.com/hu/allasok/kulso/546216) – Szolnok · **78**
-
-## Lospiti Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **68**
 
 ## Lpp Hungary Kft. (1)
 
@@ -134,12 +128,6 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [műszaki dolgozó - oktatástechnikai feladatok ellátására](https://haszno.com/hu/allasok/kulso/671719) – Szolnok · **75**
-
-## Trenkwalder (1)
-
-Haszno Score: **65**/100
-
-- [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/490933) – Szolnok · **65**
 
 ## World Express Freight Kft. (1)
 

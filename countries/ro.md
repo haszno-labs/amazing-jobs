@@ -1717,9 +1717,9 @@ Haszno Score: **69**/100
 
 ## FASTBIT SRL (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Network engineer](https://haszno.com/hu/allasok/kulso/552419) – Timișoara · **77**
+- [Network engineer](https://haszno.com/hu/allasok/kulso/552419) – Timișoara · **75**
 
 ## FASTVAT SERVICES S.R.L. (1)
 
@@ -1840,9 +1840,9 @@ Haszno Score: **72**/100
 
 ## Freudenberg Group (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Consultant Corporate Finance &amp; Data Modeling](https://haszno.com/hu/allasok/kulso/551510) – Romania · **68**
+- [Senior Consultant Corporate Finance &amp; Data Modeling](https://haszno.com/hu/allasok/kulso/551510) – Romania · **66**
 
 ## FROO ROMANIA RETAIL S.R.L (1)
 
@@ -2974,9 +2974,9 @@ Haszno Score: **69**/100
 
 ## NASTIBO S.R.L. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Curier / Livrator](https://haszno.com/hu/allasok/kulso/552420) – București · **59**
+- [Curier / Livrator](https://haszno.com/hu/allasok/kulso/552420) – București · **57**
 
 ## Nestlé (1)
 

@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-116 open jobs · 71 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+114 open jobs · 71 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -53,13 +53,12 @@ Haszno Score: **78**/100
 
 - [Eladó - JD Sports (Debrecen Fórum)](https://haszno.com/hu/allasok/kulso/490899) – Debrecen · **78**
 
-## Beck And Partners Kft. (3)
+## Beck And Partners Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/490907) – Debrecen · **78**
 - [Piaci Elemző](https://haszno.com/hu/allasok/kulso/490906) – Debrecen · **78**
-- [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/490905) – Debrecen · **73**
 
 ## BlackBelt Technology (1)
 
@@ -182,14 +181,13 @@ Haszno Score: **73**/100
 
 - [Üzletvezető-helyettes](https://haszno.com/hu/allasok/kulso/644083) – Debrecen · **73**
 
-## Ecopro Bm Hungary Zrt. (5)
+## Ecopro Bm Hungary Zrt. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Koreai-Magyar tolmács](https://haszno.com/hu/allasok/kulso/515940) – Debrecen · **83**
 - [Logisztikai specialista](https://haszno.com/hu/allasok/kulso/442329) – Debrecen · **78**
 - [Tűzvédelmi specialista](https://haszno.com/hu/allasok/kulso/426145) – Debrecen · **80**
-- [AP Operátor](https://haszno.com/hu/allasok/kulso/375404) – Debrecen · **70**
 - [Környezetvédelmi specialista](https://haszno.com/hu/allasok/kulso/332692) – Debrecen · **80**
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)

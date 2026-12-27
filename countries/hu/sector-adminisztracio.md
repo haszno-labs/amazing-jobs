@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-354 open jobs · 246 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+351 open jobs · 245 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -143,15 +143,14 @@ Haszno Score: **75**/100
 
 - [Ügyvezetői asszisztens](https://haszno.com/hu/allasok/kulso/324282) – Budapest · **75**
 
-## Beck And Partners Kft. (5)
+## Beck And Partners Kft. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
 - [HR generalista](https://haszno.com/hu/allasok/kulso/703593) – Rétság · **85**
 - [Védjegyelbíráló](https://haszno.com/hu/allasok/kulso/589090) – Hungary · **77**
 - [Vezetői asszisztens - HR feladatokkal](https://haszno.com/hu/allasok/kulso/507714) – Győr · **78**
 - [Adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/499239) – Hungary · **70**
-- [Senior HRBP](https://haszno.com/hu/allasok/kulso/475790) – Hungary · **65**
 
 ## Belváros Lipótváros Egészségügyi Szolgálat (1)
 
@@ -846,7 +845,7 @@ Haszno Score: **86**/100
 - [Két fő gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/575279) – Heréd · **86**
 - [gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/575273) – Lőrinci · **86**
 
-## Magyar Allamkincstar (12)
+## Magyar Allamkincstar (11)
 
 Haszno Score: **80**/100
 
@@ -859,7 +858,6 @@ Haszno Score: **80**/100
 - [RFP helyszíni ellenőrzési referens (Nyíregyháza)](https://haszno.com/hu/allasok/kulso/491003) – Nyíregyháza · **78**
 - [RFP helyszíni ellenőrzési referens (Tatabánya)](https://haszno.com/hu/allasok/kulso/490945) – Tatabánya · **78**
 - [MFP pályázati referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475710) – Kaposvár · **78**
-- [RFP elszámolás ellenőrzési referens (Salgótarján)](https://haszno.com/hu/allasok/kulso/475708) – Salgótarján · **73**
 - [Koordinációs referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475701) – Kaposvár · **78**
 - [Államháztartási hatósági referens](https://haszno.com/hu/allasok/kulso/459054) – Budapest · **83**
 
@@ -1384,17 +1382,11 @@ Haszno Score: **83**/100
 
 - [Műszaki asszisztens, épületüzemeltetés](https://haszno.com/hu/allasok/kulso/459105) – Budapest · **83**
 
-## Tesco Global Zrt. (1)
-
-Haszno Score: **70**/100
-
-- [Szakmai Gyakorlat - HR terület](https://haszno.com/hu/allasok/kulso/392383) – Budaörs · **70**
-
 ## Tesco Magyarország (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [CE Demand Planning Assistant](https://haszno.com/hu/allasok/kulso/643067) – Budaörs · remote · **80**
+- [CE Demand Planning Assistant](https://haszno.com/hu/allasok/kulso/643067) – Budaörs · remote · **75**
 
 ## TESCO STORES SR, a.s. (1)
 

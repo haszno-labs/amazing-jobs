@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ee.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T13:55:32.561Z</updated>
+  <updated>2026-12-27T19:07:12.290Z</updated>
   <entry>
     <title>Record POV videos at home, flexible schedule – Mindrift</title>
     <id>https://haszno.com/hu/allasok/kulso/738345</id>
@@ -21,6 +21,14 @@
     <published>2026-12-27T05:08:46.000Z</published>
     <updated>2026-12-27T05:08:46.000Z</updated>
     <summary>Estonia · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Raamatupidaja – Valga Vallavalitsus</title>
+    <id>https://haszno.com/hu/allasok/kulso/741142</id>
+    <link href="https://haszno.com/hu/allasok/kulso/741142"/>
+    <published>2026-12-27T00:00:00.000Z</published>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>Valga · Haszno Score 62/100</summary>
   </entry>
   <entry>
     <title>Руководитель по персоналу (HR Manager) — на период декретного отпуска – Ippon Group OÜ</title>
@@ -397,13 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Balearic Islands · Haszno Score 59/100</summary>
-  </entry>
-  <entry>
-    <title>E-poe tellimuste komplekteerija Raadi Selveris – Selver AS</title>
-    <id>https://haszno.com/hu/allasok/kulso/633248</id>
-    <link href="https://haszno.com/hu/allasok/kulso/633248"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Haszno Score 64/100</summary>
   </entry>
 </feed>

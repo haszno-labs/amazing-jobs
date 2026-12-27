@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-395 open jobs · 230 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+390 open jobs · 227 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Unicredit Bank Zrt. – Pécs · **85** · 🆕
 - [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Unicredit Bank Zrt. – Tatabánya · **85** · 🆕
@@ -13,7 +13,6 @@
 - [Országos kontroller](https://haszno.com/hu/allasok/kulso/727288) – HEINEKEN Hungária – Budapest · **77** · 🆕
 - [Controller (f/m/d)](https://haszno.com/hu/allasok/kulso/723941) – Axpo Group – Budapest · **71** · 🆕
 - [Collection &amp; Retention Lead – INSURANCE](https://haszno.com/hu/allasok/kulso/708712) – UNIQA Biztosító – Budapest · **80** · 🆕
-- [Statutory and Accounting Manager Assistant](https://haszno.com/hu/allasok/kulso/706654) – Viatris – Budapest · **81** · 🆕
 
 ## ABBYY (15)
 
@@ -58,12 +57,6 @@ Haszno Score: **85**/100
 Haszno Score: **72**/100
 
 - [Audit Coordinator (FTC)](https://haszno.com/hu/allasok/kulso/416157) – Hungary · remote · **72**
-
-## Aktual Bau Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Számviteli munkatárs](https://haszno.com/hu/allasok/kulso/213023) – Nyíregyháza · **65**
 
 ## ALDI (1)
 
@@ -438,15 +431,14 @@ Haszno Score: **70**/100
 
 - [Business Finance Analyst](https://haszno.com/hu/allasok/kulso/650858) – Hungary · **70**
 
-## Erste Bank Hungary Zrt. (5)
+## Erste Bank Hungary Zrt. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
 - [Bankfióki tanácsadó - Árkád](https://haszno.com/hu/allasok/kulso/678545) – Hungary · **80**
 - [Bankfióki hitelezési tanácsadó - Gyöngyös](https://haszno.com/hu/allasok/kulso/660573) – Gyöngyös · **88**
 - [Szenior operációs szakértő - Trade finance](https://haszno.com/hu/allasok/kulso/507730) – Hungary · **73**
 - [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/490999) – Nyíregyháza · **81**
-- [Telebankár - távmunkában is végezhető, teljes vagy részmunkaidős](https://haszno.com/hu/allasok/kulso/171029) – Hungary · **61**
 
 ## Erste Magyarország (1)
 
@@ -490,12 +482,6 @@ Haszno Score: **80**/100
 
 - [Junior bérszámfejtő - Budapest](https://haszno.com/hu/allasok/kulso/673591) – Budapest · **82**
 - [Senior Payroll Specialist - Budapest](https://haszno.com/hu/allasok/kulso/595367) – Budapest · **77**
-
-## Feintool System Parts Tokod Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Kontrolling vezető](https://haszno.com/hu/allasok/kulso/129128) – Tokod · **64**
 
 ## Fgsz Foldgazszallito Zrt. (1)
 
@@ -583,12 +569,6 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Treasury Specialist](https://haszno.com/hu/allasok/kulso/650864) – Recruitment · **75**
-
-## Grafton Recruitment (1)
-
-Haszno Score: **65**/100
-
-- [Könyvelő - Tatabánya](https://haszno.com/hu/allasok/kulso/490953) – Komárom · **65**
 
 ## Grant Thornton (2)
 
@@ -680,9 +660,9 @@ Haszno Score: **75**/100
 
 ## IcruitmenT (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Sap Finance Control Consultant](https://haszno.com/hu/allasok/kulso/643068) – Budapest Metropolitan Area · **77**
+- [Sap Finance Control Consultant](https://haszno.com/hu/allasok/kulso/643068) – Budapest Metropolitan Area · **72**
 
 ## Ict Europa Finance Zrt. (1)
 
@@ -1301,9 +1281,9 @@ Haszno Score: **82**/100
 
 ## Spice Communication Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/192999) – Budapest · **70**
+- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/192999) – Budapest · **66**
 
 ## Sps Germany GmbH Magyarországi Fióktelepe (3)
 
@@ -1395,12 +1375,11 @@ Haszno Score: **73**/100
 
 - [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **73**
 
-## Trenkwalder (3)
+## Trenkwalder (2)
 
 Haszno Score: **66**/100
 
 - [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **70**
-- [Főkönyvelő helyettes](https://haszno.com/hu/allasok/kulso/490957) – Rétság · **65**
 - [Pénzügyi Kontroller](https://haszno.com/hu/allasok/kulso/490913) – Hungary · **62**
 
 ## Tulip Interfaces (5)
@@ -1469,7 +1448,7 @@ Haszno Score: **93**/100
 
 Haszno Score: **82**/100
 
-- [Statutory and Accounting Manager Assistant](https://haszno.com/hu/allasok/kulso/706654) – Budapest · **81** · 🆕
+- [Statutory and Accounting Manager Assistant](https://haszno.com/hu/allasok/kulso/706654) – Budapest · **81**
 - [Payroll Specialist - Fixed-term](https://haszno.com/hu/allasok/kulso/706651) – Budapest · **85**
 - [Statutory Accounting and Controlling Manager](https://haszno.com/hu/allasok/kulso/706650) – Budapest · **79**
 

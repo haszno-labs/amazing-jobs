@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cn.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T18:11:32.141Z</updated>
+  <updated>2026-12-27T19:07:12.290Z</updated>
+  <entry>
+    <title>People Operations Coordinator – BJAK</title>
+    <id>https://haszno.com/hu/allasok/kulso/742040</id>
+    <link href="https://haszno.com/hu/allasok/kulso/742040"/>
+    <published>2026-12-27T10:40:50.000Z</published>
+    <updated>2026-12-27T10:40:50.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>People Operations Associate - Regional – BJAK</title>
+    <id>https://haszno.com/hu/allasok/kulso/742041</id>
+    <link href="https://haszno.com/hu/allasok/kulso/742041"/>
+    <published>2026-12-27T10:40:30.000Z</published>
+    <updated>2026-12-27T10:40:30.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
+  </entry>
   <entry>
     <title>Application Scientist – Danaher</title>
     <id>https://haszno.com/hu/allasok/kulso/738379</id>
@@ -363,8 +379,8 @@
     <id>https://haszno.com/hu/allasok/kulso/635314</id>
     <link href="https://haszno.com/hu/allasok/kulso/635314"/>
     <published>2026-12-23T10:42:19.015Z</published>
-    <updated>2026-12-23T10:42:19.015Z</updated>
-    <summary>Chengdu, Sichuan, China · Haszno Score 73/100</summary>
+    <updated>2026-12-27T19:07:12.290Z</updated>
+    <summary>Chengdu, Sichuan, China · Haszno Score 68/100</summary>
   </entry>
   <entry>
     <title>Regional Sales Manager – AbbVie</title>
@@ -389,21 +405,5 @@
     <published>2026-12-23T09:55:07.000Z</published>
     <updated>2026-12-27T13:55:32.561Z</updated>
     <summary>China · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>27届校招-后端开发工程师（C/C++/GO） – ChinaNetCenter - The leading CDN &amp; IDC provider in China</title>
-    <id>https://haszno.com/hu/allasok/kulso/634241</id>
-    <link href="https://haszno.com/hu/allasok/kulso/634241"/>
-    <published>2026-12-23T09:41:37.889Z</published>
-    <updated>2026-12-27T10:11:49.055Z</updated>
-    <summary>Xiamen, Fujian, China · Haszno Score 53/100</summary>
-  </entry>
-  <entry>
-    <title>Regional Marketing Mgr – Amgen</title>
-    <id>https://haszno.com/hu/allasok/kulso/638100</id>
-    <link href="https://haszno.com/hu/allasok/kulso/638100"/>
-    <published>2026-12-23T09:24:47.000Z</published>
-    <updated>2026-12-27T13:55:32.561Z</updated>
-    <summary>China · Haszno Score 72/100</summary>
   </entry>
 </feed>

@@ -1,6 +1,6 @@
 # Hatvan · Hungary – Magyarország
 
-34 open jobs · 10 companies · Haszno Score 82/100
+33 open jobs · 9 companies · Haszno Score 83/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,12 +38,6 @@ Haszno Score: **64**/100
 Haszno Score: **78**/100
 
 - [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/650852) – Hatvan · **78**
-
-## Dia Speed Egeszsegugyi és Szolgáltató Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Betegszállítói munkakör](https://haszno.com/hu/allasok/kulso/484022) – Hatvan · **68**
 
 ## Johnson Electric Hungary Kft. (1)
 

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,617 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+4,620 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2047,9 +2047,9 @@ Haszno Score: **75**/100
 
 ## UpGuard (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Sales Engineer (UK)](https://haszno.com/hu/allasok/kulso/476560) – United Kingdom · remote · **71**
+- [Sales Engineer (UK)](https://haszno.com/hu/allasok/kulso/476560) – United Kingdom · remote · **69**
 
 ## Uxbridge Employment Agency (1)
 

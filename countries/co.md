@@ -220,9 +220,9 @@ Haszno Score: **68**/100
 
 ## Mercado Libre (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Bogotá, Capital District, Colombia · **69**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/643084) – Bogotá, Capital District, Colombia · **64**
 
 ## Mercy Corps (1)
 

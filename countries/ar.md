@@ -160,13 +160,13 @@ Haszno Score: **68**/100
 
 ## Mindrift (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Argentina · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Argentina · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **72**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **72**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **72**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **70**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **70**
 
 ## Mitto (1)
 

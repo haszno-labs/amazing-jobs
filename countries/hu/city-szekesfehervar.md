@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-85 open jobs · 58 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+82 open jobs · 57 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,13 +15,6 @@
 Haszno Score: **81**/100
 
 - [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – Székesfehérvár · **81**
-
-## Adecco Kft. (2)
-
-Haszno Score: **73**/100
-
-- [Gépészeti karbantartó](https://haszno.com/hu/allasok/kulso/490880) – Székesfehérvár · **73**
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/490879) – Székesfehérvár · **73**
 
 ## Agromilk Co. ltd. (1)
 
@@ -251,9 +244,9 @@ Haszno Score: **85**/100
 
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **85**
 
-## Pannonjob Kft. (10)
+## Pannonjob Kft. (9)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/672929) – Székesfehérvár · **95**
 - [Műszaki értékesítési vezető](https://haszno.com/hu/allasok/kulso/672927) – Székesfehérvár · **95**
@@ -262,7 +255,6 @@ Haszno Score: **83**/100
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **86**
 - [Junior vállalati jogi munkatárs – német nyelvtudással](https://haszno.com/hu/allasok/kulso/366629) – Székesfehérvár · **83**
 - [Vállalati jogász](https://haszno.com/hu/allasok/kulso/366627) – Székesfehérvár · **83**
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/212898) – Székesfehérvár · **73**
 - [Senior stratégiai beszerző](https://haszno.com/hu/allasok/kulso/170973) – Székesfehérvár · **74**
 - [Rendszermérnök](https://haszno.com/hu/allasok/kulso/163989) – Székesfehérvár · **74**
 
@@ -374,9 +366,9 @@ Haszno Score: **78**/100
 
 ## WHC PERSONAL KFT. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Székesfehérvár, Mór és Siófok környéki álláslehetőségek (WHC012518)](https://haszno.com/hu/allasok/kulso/492143) – Székesfehérvár · **63**
+- [Székesfehérvár, Mór és Siófok környéki álláslehetőségek (WHC012518)](https://haszno.com/hu/allasok/kulso/492143) – Székesfehérvár · **58**
 
 ## Wk Hu Kft. (2)
 

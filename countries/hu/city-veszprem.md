@@ -1,16 +1,14 @@
 # Veszprém · Hungary – Magyarország
 
-46 open jobs · 37 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+42 open jobs · 35 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/741137) – Euronics Vorosko Kft. – Veszprém · **85** · 🆕
 - [Junior SAP Projekt Támogató – Termelés &amp; Logisztika](https://haszno.com/hu/allasok/kulso/741000) – Magnum Icc Hungary Supply Kft. – Veszprém · **78** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Valeo – Veszprém · **80** · 🆕
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Valeo – Veszprém · **80** · 🆕
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Valeo – Veszprém · **80** · 🆕
 
 ## AmRest Holdings SE (1)
 
@@ -84,12 +82,11 @@ Haszno Score: **83**/100
 
 - [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **83**
 
-## Jost Hungaria Kft. (2)
+## Jost Hungaria Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Méréstechnikus SQA](https://haszno.com/hu/allasok/kulso/546320) – Veszprém · **76**
-- [Raktáros targoncavezető](https://haszno.com/hu/allasok/kulso/491039) – Veszprém · **71**
 
 ## Kfc (1)
 
@@ -138,12 +135,6 @@ Haszno Score: **78**/100
 Haszno Score: **83**/100
 
 - [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **83**
-
-## Modivo Hungary Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Részmunkaidős eladó (Veszprém) (f/m)](https://haszno.com/hu/allasok/kulso/491038) – Veszprém · **71**
 
 ## OPSWAT (1)
 
@@ -204,20 +195,19 @@ Haszno Score: **81**/100
 Haszno Score: **79**/100
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Veszprém · **80** · 🆕
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **80** · 🆕
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **80** · 🆕
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **80**
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **80**
 - [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **82**
 - [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **80**
 - [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **71**
 
-## Valeo Auto Electric Magyarország Kft. (4)
+## Valeo Auto Electric Magyarország Kft. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Veszprém · **76**
 - [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Veszprém · **81**
 - [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/515948) – Veszprém · **76**
-- [Projektmérnök](https://haszno.com/hu/allasok/kulso/491042) – Veszprém · **71**
 
 ## Veszprem Megyei Buntetes Vegrehajtasi Intézet (1)
 
@@ -230,12 +220,6 @@ Haszno Score: **62**/100
 Haszno Score: **83**/100
 
 - [SZERVIZ- ÉS KARBANTARTÁS TÁMOGATÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/635897) – Veszprém · **83**
-
-## Veszpremi Foegyhazmegye (1)
-
-Haszno Score: **57**/100
-
-- [IT támogató munkatárs](https://haszno.com/hu/allasok/kulso/213057) – Veszprém · **57**
 
 ## VÖRÖSKŐ Kft. (1)
 

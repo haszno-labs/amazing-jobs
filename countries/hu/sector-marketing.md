@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-174 open jobs · 114 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+172 open jobs · 112 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -630,12 +630,6 @@ Haszno Score: **80**/100
 
 - [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **80**
 
-## Royal Borhaz Europa Kft. (1)
-
-Haszno Score: **57**/100
-
-- [Prémium értékesítő,vállalati reprezentációs tanácsadó](https://haszno.com/hu/allasok/kulso/212911) – Hungary · **57**
-
 ## Royal Traktor Zrt. (1)
 
 Haszno Score: **70**/100
@@ -672,12 +666,6 @@ Haszno Score: **73**/100
 Haszno Score: **76**/100
 
 - [CRM kampánymenedzser](https://haszno.com/hu/allasok/kulso/349619) – Budapest · **76**
-
-## Tamasi Hus Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Brand &amp; Trade Marketing Specialist](https://haszno.com/hu/allasok/kulso/129192) – Tamasi · **64**
 
 ## Tchibo Budapest Kft. (1)
 

@@ -204,9 +204,9 @@ Haszno Score: **75**/100
 
 ## Five9 (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Enterprise Sales Director](https://haszno.com/hu/allasok/kulso/621161) – Mexico · remote · **80**
+- [Enterprise Sales Director](https://haszno.com/hu/allasok/kulso/621161) – Mexico · remote · **75**
 
 ## Fortive (1)
 
@@ -332,9 +332,9 @@ Haszno Score: **70**/100
 
 ## Lingaro (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Scrum Master](https://haszno.com/hu/allasok/kulso/621159) – Mexico · remote · **78**
+- [Scrum Master](https://haszno.com/hu/allasok/kulso/621159) – Mexico · remote · **73**
 - [Service Level Manager](https://haszno.com/hu/allasok/kulso/591387) – Mexico · remote · **77**
 
 ## MaxiSend (3)

@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T17:11:40.912Z</updated>
+  <updated>2026-12-27T19:07:12.290Z</updated>
   <entry>
     <title>Web Editor &amp; PIM Specialist – Covestro</title>
     <id>https://haszno.com/hu/allasok/kulso/735951</id>
@@ -45,6 +45,14 @@
     <published>2026-12-27T02:32:47.000Z</published>
     <updated>2026-12-27T02:32:47.000Z</updated>
     <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Pediater/pediatrička – BONAMED s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/741139</id>
+    <link href="https://haszno.com/hu/allasok/kulso/741139"/>
+    <published>2026-12-27T00:00:00.000Z</published>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>Nálepkovo · Haszno Score 77/100</summary>
   </entry>
   <entry>
     <title>Vodič/ka nákladnej kontajnerovej dopravy, Dun. Streda a okolie do 50-100 km (čistá mzda od 1.400 EUR do 2.200 EUR) – GROPO Slovakia, s. r. o.</title>
@@ -397,13 +405,5 @@
     <published>2026-12-26T11:20:36.062Z</published>
     <updated>2026-12-26T11:20:36.062Z</updated>
     <summary>Bratislava · remote · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague) – Hitachi Energy</title>
-    <id>https://haszno.com/hu/allasok/kulso/694935</id>
-    <link href="https://haszno.com/hu/allasok/kulso/694935"/>
-    <published>2026-12-26T11:20:36.061Z</published>
-    <updated>2026-12-26T11:20:36.061Z</updated>
-    <summary>Košice · Haszno Score 80/100</summary>
   </entry>
 </feed>

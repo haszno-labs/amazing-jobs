@@ -1,6 +1,6 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-37 open jobs · 21 companies · Haszno Score 76/100
+34 open jobs · 18 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -82,23 +82,11 @@ Haszno Score: **81**/100
 
 - [Zalaegerszegi Contact Center ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575299) – Zalaegerszeg · **81**
 
-## Pernix Pharma Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Gyógyszergyártó operátor](https://haszno.com/hu/allasok/kulso/491053) – Zalaegerszeg · **68**
-
 ## Praktiker (1)
 
 Haszno Score: **73**/100
 
 - [ELADÓ (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/522981) – Zalaegerszeg · **73**
-
-## Real Hungaria Élelmiszer Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Árufeltöltő / Komissiózó (áruösszekészítő) -Zalaegerszeg](https://haszno.com/hu/allasok/kulso/491052) – Zalaegerszeg · **71**
 
 ## Rheinmetall (9)
 
@@ -119,12 +107,6 @@ Haszno Score: **75**/100
 Haszno Score: **81**/100
 
 - [Független Értékesítő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/44076) – Zalaegerszeg · **81**
-
-## Trend Phone Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/491049) – Zalaegerszeg · **68**
 
 ## Trenkwalder (3)
 

@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,576 open jobs · 1,280 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
+3,573 open jobs · 1,278 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -59,11 +59,10 @@ Haszno Score: **76**/100
 - [Operational Manager](https://haszno.com/hu/allasok/kulso/191198) – remote · **76**
 - [Detection &amp; Response Engineer](https://haszno.com/hu/allasok/kulso/1616) – remote · **72**
 
-## TechInsights (3)
+## TechInsights (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [AI Market Intelligence Senior Analyst](https://haszno.com/hu/allasok/kulso/442916) – remote · **67**
 - [Data Analyst - Remote Europe/UK](https://haszno.com/hu/allasok/kulso/138415) – remote · **72**
 - [Data Analyst - Remote USA](https://haszno.com/hu/allasok/kulso/137446) – remote · **72**
 
@@ -999,9 +998,9 @@ Haszno Score: **69**/100
 
 ## Wazo (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Product Engineer](https://haszno.com/hu/allasok/kulso/185242) – remote · **64**
+- [Product Engineer](https://haszno.com/hu/allasok/kulso/185242) – remote · **67**
 
 ## We are Tims (1)
 
@@ -1038,9 +1037,9 @@ Haszno Score: **72**/100
 
 ## Weflow (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Senior Platform Engineer (w/m/d) (remote within the EU)](https://haszno.com/hu/allasok/kulso/187674) – remote · **73**
+- [Senior Platform Engineer (w/m/d) (remote within the EU)](https://haszno.com/hu/allasok/kulso/187674) – remote · **69**
 
 ## Weiler Consult GmbH (1)
 

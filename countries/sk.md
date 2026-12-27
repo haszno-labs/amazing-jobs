@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,282 open jobs · 3,556 companies · Haszno Score 72/100 · 🆕 42 new in 24 h
+10,283 open jobs · 3,557 companies · Haszno Score 72/100 · 🆕 43 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,354)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,351)
 
 ## By city – Települések szerint
 
@@ -103,7 +103,7 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Zavar](sk/city-zavar.md) | 15 | 1 |
-| [Other places – Többi település](sk/city-other.md) | 1,643 | 5 |
+| [Other places – Többi település](sk/city-other.md) | 1,644 | 6 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 378 | 4 |
 
 ## By sector – Szakterület szerint
@@ -120,7 +120,7 @@
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 472 | 5 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 462 | 4 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 286 | 6 |
-| [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 238 |  |
+| [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 239 | 1 |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 142 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 113 |  |
@@ -133,13 +133,14 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (43)
 
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – AUTO EXTRA – Zlaté Moravce · **71** · 🆕
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Canonical – Košice · remote · **81** · 🆕
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
 - [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Bloomreach – Slovakia · remote · **78** · 🆕
+- [Pediater/pediatrička](https://haszno.com/hu/allasok/kulso/741139) – BONAMED s.r.o. – Nálepkovo · **77** · 🆕
 - [Vodič/ka nákladnej kontajnerovej dopravy, Dun. Streda a okolie do 50-100 km (čistá mzda od 1.400 EUR do 2.200 EUR)](https://haszno.com/hu/allasok/kulso/739797) – GROPO Slovakia, s. r. o. – Hlavná 45/62, Dunajská Streda · **71** · 🆕
 - [Obchodný zástupca / obchodná zástupkyňa MetLife – flexibilný čas a osobné zaškolenie](https://haszno.com/hu/allasok/kulso/739796) – MetLife Europe d.a.c., pobočka poisťovne z iného členského štátu – Slovakia · remote · **74** · 🆕
 - [AI lektor / AI lektorka (Claude, ChatGPT, automatizácie)](https://haszno.com/hu/allasok/kulso/739795) – Dataswans s. r. o. – Pribinova 25, Bratislava · **71** · 🆕
@@ -174,5 +175,4 @@
 - [Dátový inžinier pre platformu Rainbow (m/ž)](https://haszno.com/hu/allasok/kulso/723780) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [Architekt riešení biznis inteligencie (m/ž)](https://haszno.com/hu/allasok/kulso/723779) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [Manažér tímu Controlling a reporting pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/723778) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
-- [Property Manager \| Komerčné nehnuteľnosti pre PB Servis (M/Ž)](https://haszno.com/hu/allasok/kulso/723777) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
-- … 2 more, marked 🆕 in [the company list](sk/companies.md)
+- … 3 more, marked 🆕 in [the company list](sk/companies.md)

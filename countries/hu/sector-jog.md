@@ -315,9 +315,9 @@ Haszno Score: **84**/100
 
 ## Vodafone (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/550188) – Hungary · **63**
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/550188) – Hungary · **61**
 
 ## VOIS (1)
 

@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,643 open jobs
+1,644 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1731,6 +1731,10 @@
 - [Skladník - palič Košice (m/ž)](https://haszno.com/hu/allasok/kulso/575104) – RAVEN a. s. – Pri krásnej 3, Nad jazerom · **69**
 - [Administratívny pracovník skladového hospodárstva/ Administratívna pracovníčka skladového hospodárstva](https://haszno.com/hu/allasok/kulso/585674) – FRUCONA Košice, a.s. – FRUCONA Košice, a.s., Textilná, Nad jazerom · **72**
 - [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/594530) – Obchodná akadémia – Obchodná akadémia, Polárna, Nad jazerom · **58**
+
+## Nálepkovo (1)
+
+- [Pediater/pediatrička](https://haszno.com/hu/allasok/kulso/741139) – BONAMED s.r.o. – Nálepkovo · **77** · 🆕
 
 ## Národný onkologický ústav (1)
 

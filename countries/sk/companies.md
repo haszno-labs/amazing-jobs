@@ -3362,6 +3362,12 @@ Haszno Score: **68**/100
 
 - [Pomocný tlačiar/tlačiarka a prípravár/prípravárka](https://haszno.com/hu/allasok/kulso/594732) – Vinohrady 9, Nové Zámky-Pri Bani · **68**
 
+## BONAMED s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Pediater/pediatrička](https://haszno.com/hu/allasok/kulso/741139) – Nálepkovo · **77** · 🆕
+
 ## Bonaparte s. r. o. (1)
 
 Haszno Score: **67**/100

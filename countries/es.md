@@ -1,11 +1,12 @@
 # Spain – Spanyolország
 
-234 open jobs · 111 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+235 open jobs · 112 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Strategic Account Executive, Iberia](https://haszno.com/hu/allasok/kulso/741805) – Cresta – Spain · remote · **82** · 🆕
 - [Docente de Plan de Empresa y Emprendimiento-Online](https://haszno.com/hu/allasok/kulso/738355) – Grupo Euroformac – Spain · **73** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Mindrift – Spain · **77** · 🆕
 - [GRC Engineer](https://haszno.com/hu/allasok/kulso/737166) – Fever – Spain · remote · **80** · 🆕
@@ -13,7 +14,6 @@
 - [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/738481) – Checkmarx – Spain · **73** · 🆕
 - [Senior Data Analyst (Customer Success Operations)](https://haszno.com/hu/allasok/kulso/737179) – Docplanner – Spain · remote · **80** · 🆕
 - [AI Automation Engineer (m/w) - Agentic AI &amp; Workflow &amp; Automation](https://haszno.com/hu/allasok/kulso/709955) – RIB Software – Madrid, Community of Madrid, Spain · remote · **71** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Mindrift – Spain · **77** · 🆕
 
 ## 1NCE (1)
 
@@ -167,6 +167,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Senior GTM Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/521244) – Spain · **65**
+
+## Cresta (1)
+
+Haszno Score: **82**/100
+
+- [Strategic Account Executive, Iberia](https://haszno.com/hu/allasok/kulso/741805) – Spain · remote · **82** · 🆕
 
 ## Cross River (1)
 
@@ -430,14 +436,14 @@ Haszno Score: **70**/100
 
 ## Mindrift (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Spain · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Spain · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Spain · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Spain · **72**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Spain · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Spain · **70**
 
 ## Moniepoint (1)
 
@@ -527,11 +533,11 @@ Haszno Score: **85**/100
 
 ## Productive Playhouse (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Spain · **72**
 - [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **72**
-- [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Spain · **72**
+- [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Spain · **70**
 
 ## PSI CRO (1)
 

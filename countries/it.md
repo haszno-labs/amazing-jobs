@@ -1,17 +1,16 @@
 # Italy – Olaszország
 
-4,175 open jobs · 1,089 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
+4,175 open jobs · 1,089 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738351) – Mindrift – Italy · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738420) – Mindrift – Italy · **77** · 🆕
 - [Account Director, Southern Europe - Public Sector](https://haszno.com/hu/allasok/kulso/737182) – TRM Labs – Italy · remote · **76** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707410) – Mindrift – Italy · **77** · 🆕
 
 ## AB Lavoro (12)
 
@@ -5768,7 +5767,7 @@ Haszno Score: **76**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738420) – Italy · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738351) – Italy · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707410) – Italy · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707410) – Italy · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582822) – Italy · **72**
 
 ## MisterTemp' Agenzia per il Lavoro HQ (12)

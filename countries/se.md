@@ -1,13 +1,32 @@
 # Sweden – Svédország
 
-12,025 open jobs · 2,632 companies · Haszno Score 73/100 · 🆕 184 new in 24 h
+12,044 open jobs · 2,639 companies · Haszno Score 73/100 · 🆕 198 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (184)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (198)
 
+- [Enhetschef till Räddningstjänsten Storgöteborg](https://haszno.com/hu/allasok/kulso/741158) – GÖTEBORGS KOMMUN – Göteborg · **76** · 🆕
+- [VVS Montör, Fastighetskötare i Hässelby och Skärholmen](https://haszno.com/hu/allasok/kulso/741157) – Aeternum Holding AB – Stockholm · **78** · 🆕
+- [Ekonomi, Redovisning, Hyresadministration 75-100%](https://haszno.com/hu/allasok/kulso/741156) – Aeternum Holding AB – Stockholm · **80** · 🆕
+- [Larmplanerare till Räddningstjänsten Storgöteborg](https://haszno.com/hu/allasok/kulso/741155) – GÖTEBORGS KOMMUN – Göteborg · **76** · 🆕
+- [Teknisk Säljare](https://haszno.com/hu/allasok/kulso/741154) – Karisma Rekrytering AB – Örebro · **75** · 🆕
+- [2\:nd line Work place supporttekniker](https://haszno.com/hu/allasok/kulso/741153) – IT-bemanning Sverige AB – Stockholm · **77** · 🆕
+- [Team Member 70-100%](https://haszno.com/hu/allasok/kulso/741152) – Mister York AB – Gotland · **80** · 🆕
+- [Shift Leader](https://haszno.com/hu/allasok/kulso/741151) – Mister York AB – Gotland · **82** · 🆕
+- [McDonald's Småland söker vaktmästare](https://haszno.com/hu/allasok/kulso/741150) – Food Folk Sverige AB – Växjö · **84** · 🆕
+- [McDonald's 311 - Älmhult söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/741149) – Food Folk Sverige AB – Älmhult · **84** · 🆕
+- [Vi söker en frisör](https://haszno.com/hu/allasok/kulso/741148) – Krasniqi, Mirela – Örebro · **62** · 🆕
+- [McDonald's Ljungby söker sommarjobbare](https://haszno.com/hu/allasok/kulso/741147) – Food Folk Sverige AB – Ljungby · **84** · 🆕
+- [McDonald's Värnamo söker sommarjobbare/extrajobbare](https://haszno.com/hu/allasok/kulso/741146) – Food Folk Sverige AB – Värnamo · **84** · 🆕
+- [Ventilationstekniker](https://haszno.com/hu/allasok/kulso/741143) – Aeternum Holding AB – Danderyd · **78** · 🆕
+- [Servitör/bartender](https://haszno.com/hu/allasok/kulso/741144) – Bishop Scandinavia AB – Hässleholm · **70** · 🆕
+- [Taxi Driver KFK Nordic AB](https://haszno.com/hu/allasok/kulso/741159) – KFK Nordic AB – Göteborg · **77** · 🆕
+- [Butiksmedarbetere](https://haszno.com/hu/allasok/kulso/741145) – The Crazy Candy Store AB – Enköping · **80** · 🆕
+- [Enhetschef till Räddningstjänsten Storgöteborg](https://haszno.com/hu/allasok/kulso/741160) – GÖTEBORGS KOMMUN – Göteborg · **76** · 🆕
+- [Erfaren Serveringspersonal till Chako i Höganäs](https://haszno.com/hu/allasok/kulso/741161) – Mbohe AB – Höganäs · **73** · 🆕
 - [Golvläggare](https://haszno.com/hu/allasok/kulso/739809) – Ölands Golv &amp; Kakel AB – Borgholm · **75** · 🆕
 - [Automationstekniker till Assemblin](https://haszno.com/hu/allasok/kulso/739808) – Talent(h)ify Group AB – Umeå · **77** · 🆕
 - [Murare-fogfräsning och omfogning](https://haszno.com/hu/allasok/kulso/739807) – Bessvet Bygg i Göteborg AB – Göteborg · **70** · 🆕
@@ -29,26 +48,7 @@
 - [Mjukvaruutvecklare inom Embedded C/C++ i Jönköping](https://haszno.com/hu/allasok/kulso/738671) – Friday Väst AB – Linköping · **82** · 🆕
 - [Projektledare inom teknisk utveckling i Linköping](https://haszno.com/hu/allasok/kulso/738670) – Friday Väst AB – Linköping · **82** · 🆕
 - [3D Layout Designer](https://haszno.com/hu/allasok/kulso/738669) – Friday Väst AB – Linköping · **82** · 🆕
-- [Säljare Vilt &amp; Fisk - Eskilstuna / Strängnäs](https://haszno.com/hu/allasok/kulso/738668) – Viltbilen &amp; Gläntan AB – Eskilstuna · **82** · 🆕
-- [Säljare Vilt &amp; Fisk - Västerås](https://haszno.com/hu/allasok/kulso/738667) – Viltbilen &amp; Gläntan AB – Västerås · **82** · 🆕
-- [Säljare Vilt &amp; Fisk - Norrköping](https://haszno.com/hu/allasok/kulso/738666) – Viltbilen &amp; Gläntan AB – Norrköping · **82** · 🆕
-- [Säljare Vilt &amp; Fisk - Upplands Väsby](https://haszno.com/hu/allasok/kulso/738665) – Viltbilen &amp; Gläntan AB – Upplands Väsby · **82** · 🆕
-- [Säljare Vilt &amp; Fisk - Bromma](https://haszno.com/hu/allasok/kulso/738664) – Viltbilen &amp; Gläntan AB – Stockholm · **82** · 🆕
-- [Säljare Vilt &amp; Fisk - Skogås](https://haszno.com/hu/allasok/kulso/738663) – Viltbilen &amp; Gläntan AB – Stockholm · **82** · 🆕
-- [Säljare Vilt &amp; Fisk - Sollentuna](https://haszno.com/hu/allasok/kulso/738662) – Viltbilen &amp; Gläntan AB – Stockholm · **82** · 🆕
-- [Säljare Vilt &amp; Fisk - Nynäshamn](https://haszno.com/hu/allasok/kulso/738661) – Viltbilen &amp; Gläntan AB – Nynäshamn · **82** · 🆕
-- [Säljare Vilt &amp; Fisk - Täby](https://haszno.com/hu/allasok/kulso/738660) – Viltbilen &amp; Gläntan AB – Täby · **82** · 🆕
-- [Säljare Vilt &amp; Fisk - Värmdö](https://haszno.com/hu/allasok/kulso/738659) – Viltbilen &amp; Gläntan AB – Värmdö · **82** · 🆕
-- [Kock / Produktionsledare inom livsmedelsproduktion - Umeå](https://haszno.com/hu/allasok/kulso/738658) – Ingivelse AB – Umeå · **77** · 🆕
-- [Maskinoperatör!](https://haszno.com/hu/allasok/kulso/738657) – NearYou Sverige AB – Vetlanda · **82** · 🆕
-- [Operativ chef med fokus på ledarskap, effektivitet och lönsamhet](https://haszno.com/hu/allasok/kulso/738656) – NearYou Sverige AB – Värnamo · **82** · 🆕
-- [Administrativ innesäljare sökes!](https://haszno.com/hu/allasok/kulso/738655) – NearYou Sverige AB – Jönköping · **82** · 🆕
-- [Svetsare sökes!](https://haszno.com/hu/allasok/kulso/738654) – NearYou Sverige AB – Jönköping · **82** · 🆕
-- [Produktionsmedarbetare!](https://haszno.com/hu/allasok/kulso/738653) – NearYou Sverige AB – Jönköping · **82** · 🆕
-- [Fjärrbilsförare](https://haszno.com/hu/allasok/kulso/738652) – Tjörnarps Buss &amp; Åkeri Aktiebolag – Eslöv · **69** · 🆕
-- [Truckförare med erfarenhet av skjutstativtruck!](https://haszno.com/hu/allasok/kulso/738651) – NearYou Sverige AB – Jönköping · **82** · 🆕
-- [Säljare till 3Butiken Marieberg](https://haszno.com/hu/allasok/kulso/738650) – HI3G Access AB – Örebro · **82** · 🆕
-- … 144 more, marked 🆕 in the company list (all parts)
+- … 158 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -597,10 +597,10 @@ Haszno Score: **82**/100
 
 ## Adanella Entrepreneur AB (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Vikariat tjänst hos kund i Växjö](https://haszno.com/hu/allasok/kulso/552232) – Växjö · **80**
-- [Lokalvårdare i Lund sökes](https://haszno.com/hu/allasok/kulso/552231) – Lund · **80**
+- [Vikariat tjänst hos kund i Växjö](https://haszno.com/hu/allasok/kulso/552232) – Växjö · **78**
+- [Lokalvårdare i Lund sökes](https://haszno.com/hu/allasok/kulso/552231) – Lund · **78**
 
 ## adas kök handelsbolag (1)
 
@@ -746,6 +746,14 @@ Haszno Score: **72**/100
 Haszno Score: **67**/100
 
 - [Anställning som advokat / biträdande jurist](https://haszno.com/hu/allasok/kulso/636500) – Karlskrona · **67**
+
+## Aeternum Holding AB (3)
+
+Haszno Score: **79**/100
+
+- [VVS Montör, Fastighetskötare i Hässelby och Skärholmen](https://haszno.com/hu/allasok/kulso/741157) – Stockholm · **78** · 🆕
+- [Ekonomi, Redovisning, Hyresadministration 75-100%](https://haszno.com/hu/allasok/kulso/741156) – Stockholm · **80** · 🆕
+- [Ventilationstekniker](https://haszno.com/hu/allasok/kulso/741143) – Danderyd · **78** · 🆕
 
 ## AF Bygg Syd AB (1)
 
@@ -1833,9 +1841,9 @@ Haszno Score: **67**/100
 
 ## Arctic Paper Grycksbo AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Semesteravlösare 2027](https://haszno.com/hu/allasok/kulso/552233) – Falun · **72**
+- [Semesteravlösare 2027](https://haszno.com/hu/allasok/kulso/552233) – Falun · **70**
 
 ## Arctic Paper Munkedals Aktiebolag (1)
 
@@ -1983,7 +1991,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Sommerjob Askeviks Camping Sjötorp](https://haszno.com/hu/allasok/kulso/705609) – Mariestad · **75** · 🆕
+- [Sommerjob Askeviks Camping Sjötorp](https://haszno.com/hu/allasok/kulso/705609) – Mariestad · **75**
 
 ## Aspia AB (1)
 
@@ -2914,6 +2922,12 @@ Haszno Score: **78**/100
 Haszno Score: **72**/100
 
 - [Marknadskoordinator](https://haszno.com/hu/allasok/kulso/606851) – Linköping · **72**
+
+## Bishop Scandinavia AB (1)
+
+Haszno Score: **70**/100
+
+- [Servitör/bartender](https://haszno.com/hu/allasok/kulso/741144) – Hässleholm · **70** · 🆕
 
 ## Bitrefill (1)
 
@@ -5243,7 +5257,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/552238) – Falkenberg · **77**
+- [Automationstekniker till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/552238) – Falkenberg · **75**
 - [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540893) – Halmstad · **75**
 - [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540892) – Falkenberg · **75**
 - [Projektledare till Assemblin, Halland](https://haszno.com/hu/allasok/kulso/540891) – Varberg · **75**
@@ -6412,17 +6426,21 @@ Haszno Score: **64**/100
 
 - [Fonus söker Kundrådgivare/Ceremonivärd till kundområde Sydost](https://haszno.com/hu/allasok/kulso/577805) – Ljungby · **64**
 
-## Food Folk Sverige AB (7)
+## Food Folk Sverige AB (11)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [McDonald's Lund, Norra Fäladen söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/738677) – Lund · **82** · 🆕
-- [McDonald's Märsta söker blivande arbetsledare och skiftledare](https://haszno.com/hu/allasok/kulso/640431) – Sigtuna · **82**
-- [McDonald's Bålsta söker medarbetare som kan arbeta 10-20 tim/vecka](https://haszno.com/hu/allasok/kulso/632882) – Håbo · **82**
-- [McDonald's Barkarby söker medarbetare som kan arbeta 10-20 tim/vecka!](https://haszno.com/hu/allasok/kulso/632872) – Järfälla · **82**
-- [McDonald's Partille söker nya glada heltidare](https://haszno.com/hu/allasok/kulso/619843) – Partille · **77**
-- [McDonald's Varberg Nord söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/580066) – Varberg · **77**
-- [McDonald's Oskarshamn söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/540970) – Oskarshamn · **75**
+- [McDonald's Småland söker vaktmästare](https://haszno.com/hu/allasok/kulso/741150) – Växjö · **84** · 🆕
+- [McDonald's 311 - Älmhult söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/741149) – Älmhult · **84** · 🆕
+- [McDonald's Ljungby söker sommarjobbare](https://haszno.com/hu/allasok/kulso/741147) – Ljungby · **84** · 🆕
+- [McDonald's Värnamo söker sommarjobbare/extrajobbare](https://haszno.com/hu/allasok/kulso/741146) – Värnamo · **84** · 🆕
+- [McDonald's Lund, Norra Fäladen söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/738677) – Lund · **84** · 🆕
+- [McDonald's Märsta söker blivande arbetsledare och skiftledare](https://haszno.com/hu/allasok/kulso/640431) – Sigtuna · **84**
+- [McDonald's Bålsta söker medarbetare som kan arbeta 10-20 tim/vecka](https://haszno.com/hu/allasok/kulso/632882) – Håbo · **84**
+- [McDonald's Barkarby söker medarbetare som kan arbeta 10-20 tim/vecka!](https://haszno.com/hu/allasok/kulso/632872) – Järfälla · **84**
+- [McDonald's Partille söker nya glada heltidare](https://haszno.com/hu/allasok/kulso/619843) – Partille · **79**
+- [McDonald's Varberg Nord söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/580066) – Varberg · **79**
+- [McDonald's Oskarshamn söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/540970) – Oskarshamn · **77**
 
 ## Fordonsakademin Sverige AB (17)
 
@@ -6887,23 +6905,3 @@ Haszno Score: **78**/100
 Haszno Score: **77**/100
 
 - [Flytt &amp; Städ medarbetare till Teamet](https://haszno.com/hu/allasok/kulso/705603) – Norrköping · **77**
-
-## Frank Projektpartner AB (2)
-
-Haszno Score: **80**/100
-
-- [Projektledare bygg](https://haszno.com/hu/allasok/kulso/697583) – Stockholm · **80**
-- [Installationskonsult](https://haszno.com/hu/allasok/kulso/697582) – Stockholm · **80**
-
-## Fredriksons Verkstads Aktiebolag (1)
-
-Haszno Score: **64**/100
-
-- [Underhållstekniker](https://haszno.com/hu/allasok/kulso/606611) – Vadstena · **64**
-
-## Frejas AB (2)
-
-Haszno Score: **79**/100
-
-- [Trädgårdsskötare med gröna fingrar](https://haszno.com/hu/allasok/kulso/701199) – Strömstad · **78**
-- [Maskinförare ogräsbekämpning med hetvatten](https://haszno.com/hu/allasok/kulso/608514) – Karlsborg · **80**

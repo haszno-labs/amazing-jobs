@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pt.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T18:11:32.141Z</updated>
+  <updated>2026-12-27T19:07:12.290Z</updated>
   <entry>
     <title>General Counsel (remote) – Canonical</title>
     <id>https://haszno.com/hu/allasok/kulso/740945</id>
@@ -21,6 +21,22 @@
     <published>2026-12-27T13:40:41.423Z</published>
     <updated>2026-12-27T13:40:41.423Z</updated>
     <summary>Lisboa, Lisbon, Portugal · remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Business Travel Consultant - Hebrew - Portugal – TripActions</title>
+    <id>https://haszno.com/hu/allasok/kulso/741798</id>
+    <link href="https://haszno.com/hu/allasok/kulso/741798"/>
+    <published>2026-12-27T12:41:57.000Z</published>
+    <updated>2026-12-27T12:41:57.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Business Travel Consultant - English - Remote Portugal – TripActions</title>
+    <id>https://haszno.com/hu/allasok/kulso/741799</id>
+    <link href="https://haszno.com/hu/allasok/kulso/741799"/>
+    <published>2026-12-27T12:41:39.000Z</published>
+    <updated>2026-12-27T12:41:39.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
   </entry>
   <entry>
     <title>Record First-Person Videos of Everyday Tasks – Mindrift</title>
@@ -331,8 +347,8 @@
     <id>https://haszno.com/hu/allasok/kulso/552418</id>
     <link href="https://haszno.com/hu/allasok/kulso/552418"/>
     <published>2026-12-20T19:05:36.000Z</published>
-    <updated>2026-12-22T15:11:36.223Z</updated>
-    <summary>Portugalia · Haszno Score 78/100</summary>
+    <updated>2026-12-27T19:07:12.290Z</updated>
+    <summary>Portugalia · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>AI Engineer – HAVI</title>
@@ -389,21 +405,5 @@
     <published>2026-12-19T02:49:27.000Z</published>
     <updated>2026-12-26T07:11:43.708Z</updated>
     <summary>remote · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Software Engineer – SingleStore</title>
-    <id>https://haszno.com/hu/allasok/kulso/516725</id>
-    <link href="https://haszno.com/hu/allasok/kulso/516725"/>
-    <published>2026-12-19T02:48:46.000Z</published>
-    <updated>2026-12-26T11:11:40.191Z</updated>
-    <summary>remote · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Program Manager – Movilges</title>
-    <id>https://haszno.com/hu/allasok/kulso/509120</id>
-    <link href="https://haszno.com/hu/allasok/kulso/509120"/>
-    <published>2026-12-18T16:33:14.000Z</published>
-    <updated>2026-12-18T16:33:14.000Z</updated>
-    <summary>Portugal · Haszno Score 65/100</summary>
   </entry>
 </feed>

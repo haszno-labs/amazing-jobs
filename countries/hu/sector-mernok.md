@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-233 open jobs · 163 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+229 open jobs · 161 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -375,12 +375,6 @@ Haszno Score: **75**/100
 
 - [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Székesfehérvár · **75** · 🆕
 
-## Gyor Megyei Jogu Varos Utkezelo Szervezete (1)
-
-Haszno Score: **60**/100
-
-- [Közlekedésmérnök](https://haszno.com/hu/allasok/kulso/490897) – Győr · **60**
-
 ## Hajdu Infrastruktura Zrt. (1)
 
 Haszno Score: **73**/100
@@ -514,12 +508,6 @@ Haszno Score: **64**/100
 Haszno Score: **81**/100
 
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703528) – Nagyszentjanos · **81**
-
-## Kometa Zrt. (1)
-
-Haszno Score: **64**/100
-
-- [Környezetvédelmi munkatárs](https://haszno.com/hu/allasok/kulso/129171) – Kaposvár · **64**
 
 ## Korber Group (1)
 
@@ -935,14 +923,13 @@ Haszno Score: **73**/100
 
 - [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **73**
 
-## Trenkwalder (4)
+## Trenkwalder (3)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **77**
 - [Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/641837) – Balassagyarmat · **72**
 - [Automation Engineer](https://haszno.com/hu/allasok/kulso/641836) – Salgótarján · **72**
-- [Product Development Engineer](https://haszno.com/hu/allasok/kulso/490959) – Balassagyarmat · **65**
 
 ## TRIGO (1)
 
@@ -974,12 +961,11 @@ Haszno Score: **60**/100
 
 - [HVAC Design Engineer](https://haszno.com/hu/allasok/kulso/624982) – Hungary · **60**
 
-## Valeo Auto Electric Magyarország Kft. (2)
+## Valeo Auto Electric Magyarország Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Veszprém · **76**
-- [Projektmérnök](https://haszno.com/hu/allasok/kulso/491042) – Veszprém · **71**
 
 ## Vat Vakuumventile AG (2)
 

@@ -1,11 +1,13 @@
 # China – Kína
 
-78 open jobs · 48 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+80 open jobs · 48 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – BJAK – China · remote · **80** · 🆕
+- [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – BJAK – China · remote · **80** · 🆕
 - [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – Danaher – China · **80** · 🆕
 - [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – Amgen – China · **77** · 🆕
 - [Business Unit Head - China](https://haszno.com/hu/allasok/kulso/737388) – BJAK – China · remote · **76** · 🆕
@@ -67,10 +69,12 @@ Haszno Score: **75**/100
 
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75**
 
-## BJAK (15)
+## BJAK (17)
 
 Haszno Score: **78**/100
 
+- [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – China · remote · **80** · 🆕
+- [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – China · remote · **80** · 🆕
 - [Engineering Lead](https://haszno.com/hu/allasok/kulso/737464) – China · remote · **76** · 🆕
 - [CEO - AI Investing](https://haszno.com/hu/allasok/kulso/737451) – China · remote · **76** · 🆕
 - [CEO - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737450) – China · remote · **76** · 🆕
@@ -304,9 +308,9 @@ Haszno Score: **69**/100
 
 ## 友邦科技 (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – Chengdu, Sichuan, China · **73**
+- [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – Chengdu, Sichuan, China · **68**
 
 ## 成都创信信息技术有限公司 (2)
 

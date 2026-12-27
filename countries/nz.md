@@ -1,8 +1,12 @@
 # New Zealand – Új-Zéland
 
-19 open jobs · 10 companies · Haszno Score 72/100
+20 open jobs · 10 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Account Manager (Northland)](https://haszno.com/hu/allasok/kulso/742025) – Halter – New Zealand · remote · **76** · 🆕
 
 ## Bring On Monday (1)
 
@@ -33,10 +37,11 @@ Haszno Score: **70**/100
 
 - [Telehealth Doctor - Preventative Healthcare NZ](https://haszno.com/hu/allasok/kulso/661989) – New Zealand · **70**
 
-## Halter (5)
+## Halter (6)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Account Manager (Northland)](https://haszno.com/hu/allasok/kulso/742025) – New Zealand · remote · **76** · 🆕
 - [Strategic Sourcing Lead](https://haszno.com/hu/allasok/kulso/696344) – New Zealand · remote · **78**
 - [Enterprise Performance Manager (Canterbury)](https://haszno.com/hu/allasok/kulso/696343) – New Zealand · remote · **76**
 - [Enterprise Performance Manager (Beef)](https://haszno.com/hu/allasok/kulso/696342) – New Zealand · remote · **76**

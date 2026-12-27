@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-612 open jobs · 148 companies · Haszno Score 78/100
+611 open jobs · 148 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -394,7 +394,7 @@ Haszno Score: **81**/100
 - [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **81**
 - [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **81**
 
-## Furge Diak Iskolaszövetkezet (12)
+## Furge Diak Iskolaszövetkezet (11)
 
 Haszno Score: **80**/100
 
@@ -409,7 +409,6 @@ Haszno Score: **80**/100
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/499309) – Budapest · **78**
 - [HR toborzási gyakornok](https://haszno.com/hu/allasok/kulso/499308) – Budapest · **78**
 - [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/491000) – Petnehaza · **78**
-- [Beszerzési gyakornok](https://haszno.com/hu/allasok/kulso/490938) – Jaszarokszallas · **73**
 
 ## Gondozási Központ Szentendre (1)
 

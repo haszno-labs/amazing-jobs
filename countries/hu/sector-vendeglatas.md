@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-191 open jobs · 85 companies · Haszno Score 76/100
+188 open jobs · 82 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -80,12 +80,6 @@ Haszno Score: **81**/100
 
 - [kormányablak ügyintézői (front office) feladatok](https://haszno.com/hu/allasok/kulso/536675) – Budapest · **81**
 
-## Butter Layers Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Pék-cukrász](https://haszno.com/hu/allasok/kulso/129150) – Veresegyhaz · **64**
-
 ## Cafe Lucida Kft. (1)
 
 Haszno Score: **78**/100
@@ -155,12 +149,6 @@ Haszno Score: **82**/100
 Haszno Score: **73**/100
 
 - [Recepciós – Pácienskoordinátor](https://haszno.com/hu/allasok/kulso/499421) – Budapest · **73**
-
-## First Facility Kft. (1)
-
-Haszno Score: **57**/100
-
-- [Laboreszköz mosogató](https://haszno.com/hu/allasok/kulso/375403) – Hungary · **57**
 
 ## Fit Vital Force Kft. (1)
 
@@ -322,12 +310,6 @@ Haszno Score: **73**/100
 Haszno Score: **82**/100
 
 - [felszolgáló](https://haszno.com/hu/allasok/kulso/686373) – Budapest · **82**
-
-## Lospiti Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **68**
 
 ## Mads Marton Aron Iskolaszövetkezet (28)
 

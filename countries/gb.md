@@ -1,19 +1,24 @@
 # United Kingdom – Egyesült Királyság
 
-4,617 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+4,620 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Technical Manager (North)](https://haszno.com/hu/allasok/kulso/741797) – Ajax Systems – United Kingdom · remote · **82** · 🆕
+- [Senior Insurance Product Manager, UK Market](https://haszno.com/hu/allasok/kulso/741800) – Lemonade – United Kingdom · remote · **76** · 🆕
+- [Complaints Specialist, UK](https://haszno.com/hu/allasok/kulso/741801) – Lemonade – United Kingdom · remote · **76** · 🆕
+- [Analyst - FRENCH speaking](https://haszno.com/hu/allasok/kulso/741803) – Cision – United Kingdom · remote · **82** · 🆕
+- [Strategic Sales Director, EMEA](https://haszno.com/hu/allasok/kulso/741804) – Cresta – United Kingdom · remote · **84** · 🆕
 - [Major Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/737157) – GitLab – United Kingdom · remote · **83** · 🆕
 - [Incident Escalations Manager](https://haszno.com/hu/allasok/kulso/737160) – Ping Identity – United Kingdom · remote · **78** · 🆕
 - [Community Field Strategist- UK](https://haszno.com/hu/allasok/kulso/737163) – Huntress – United Kingdom · remote · **80** · 🆕
 - [Actuary, UK](https://haszno.com/hu/allasok/kulso/737165) – Lemonade – United Kingdom · remote · **78** · 🆕
 - [Actuarial Associate, UK](https://haszno.com/hu/allasok/kulso/737167) – Lemonade – United Kingdom · remote · **78** · 🆕
-- [Support Engineer I \| UK](https://haszno.com/hu/allasok/kulso/737172) – ExtraHop – United Kingdom · remote · **82** · 🆕
+- [Support Engineer I \| UK](https://haszno.com/hu/allasok/kulso/737172) – ExtraHop – United Kingdom · remote · **80** · 🆕
 - [Design Engineer - UK](https://haszno.com/hu/allasok/kulso/737178) – Ashby – United Kingdom · remote · **78** · 🆕
 - [AI Engineer I - Zonda - Glasgow, Scotland, United Kingdom](https://haszno.com/hu/allasok/kulso/709412) – CoStar – Glasgow, Scotland, UK · **73** · 🆕
 
@@ -369,10 +374,11 @@ Haszno Score: **74**/100
 - [Corporate Associate \| Peterborough](https://haszno.com/hu/allasok/kulso/555348) – Peterborough · **74**
 - [Residential Property Conveyancer](https://haszno.com/hu/allasok/kulso/555338) – Cambridge · **74**
 
-## Ajax Systems (6)
+## Ajax Systems (7)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Technical Manager (North)](https://haszno.com/hu/allasok/kulso/741797) – United Kingdom · remote · **82** · 🆕
 - [Business Development Manager (Greater Manchester, Cheshire &amp; Staffordshire)](https://haszno.com/hu/allasok/kulso/591153) – United Kingdom · remote · **80**
 - [Business Development Manager (West &amp; South Yorkshire)](https://haszno.com/hu/allasok/kulso/591150) – United Kingdom · remote · **80**
 - [Business Development Manager (Central &amp; West London, Oxon, Bucks &amp; Beds)](https://haszno.com/hu/allasok/kulso/508427) – United Kingdom · remote · **73**
@@ -1788,6 +1794,12 @@ Haszno Score: **71**/100
 
 - [IT Infrastructure Engineer - Azure - Stamford](https://haszno.com/hu/allasok/kulso/613099) – Stamford · **71**
 
+## Cision (1)
+
+Haszno Score: **82**/100
+
+- [Analyst - FRENCH speaking](https://haszno.com/hu/allasok/kulso/741803) – United Kingdom · remote · **82** · 🆕
+
 ## Citi (1)
 
 Haszno Score: **80**/100
@@ -2171,10 +2183,11 @@ Haszno Score: **71**/100
 
 - [Customer Marketing Manager](https://haszno.com/hu/allasok/kulso/619576) – London, England, UK · **71**
 
-## Cresta (2)
+## Cresta (3)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
+- [Strategic Sales Director, EMEA](https://haszno.com/hu/allasok/kulso/741804) – United Kingdom · remote · **84** · 🆕
 - [Forward Deployed Product Manager - AI Agent (EMEA)](https://haszno.com/hu/allasok/kulso/509082) – United Kingdom · **70**
 - [Manager, Sales Development - EMEA](https://haszno.com/hu/allasok/kulso/455601) – United Kingdom · remote · **77**
 
@@ -2258,9 +2271,9 @@ Haszno Score: **74**/100
 
 ## Cygnet Healthcare (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Bank Video Editor](https://haszno.com/hu/allasok/kulso/551561) – United Kingdom · **65**
+- [Bank Video Editor](https://haszno.com/hu/allasok/kulso/551561) – United Kingdom · **63**
 
 ## Danaher (1)
 
@@ -2319,9 +2332,9 @@ Haszno Score: **74**/100
 
 ## Davies North America (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Building Technician Subsidence](https://haszno.com/hu/allasok/kulso/551523) – United Kingdom · **68**
+- [Building Technician Subsidence](https://haszno.com/hu/allasok/kulso/551523) – United Kingdom · **66**
 
 ## DCS Recruitment (3)
 
@@ -2915,9 +2928,9 @@ Haszno Score: **70**/100
 
 ## ExtraHop (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Support Engineer I \| UK](https://haszno.com/hu/allasok/kulso/737172) – United Kingdom · remote · **82** · 🆕
+- [Support Engineer I \| UK](https://haszno.com/hu/allasok/kulso/737172) – United Kingdom · remote · **80** · 🆕
 
 ## EY (1)
 
@@ -4815,10 +4828,10 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
+- [Complaints Specialist, UK](https://haszno.com/hu/allasok/kulso/741801) – United Kingdom · remote · **76** · 🆕
+- [Senior Insurance Product Manager, UK Market](https://haszno.com/hu/allasok/kulso/741800) – United Kingdom · remote · **76** · 🆕
 - [Actuarial Associate, UK](https://haszno.com/hu/allasok/kulso/737167) – United Kingdom · remote · **78** · 🆕
 - [Actuary, UK](https://haszno.com/hu/allasok/kulso/737165) – United Kingdom · remote · **78** · 🆕
-- [Complaints Specialist, UK](https://haszno.com/hu/allasok/kulso/706241) – United Kingdom · remote · **76**
-- [Senior Insurance Product Manager, UK Market](https://haszno.com/hu/allasok/kulso/706240) – United Kingdom · remote · **76**
 
 ## Leonardo SpA (5)
 
@@ -6562,9 +6575,9 @@ Haszno Score: **76**/100
 
 ## Pets at Home Limited (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Customer Service Advisor - 12 Week FTC - Remote (Handforth, CHE, SK9 3RN)](https://haszno.com/hu/allasok/kulso/551541) – United Kingdom · **73**
+- [Customer Service Advisor - 12 Week FTC - Remote (Handforth, CHE, SK9 3RN)](https://haszno.com/hu/allasok/kulso/551541) – United Kingdom · **71**
 
 ## Philosophy Education Ltd (2)
 

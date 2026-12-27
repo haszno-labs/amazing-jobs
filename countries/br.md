@@ -68,7 +68,7 @@ Haszno Score: **72**/100
 - [AI Engineer Mid/Senior \| Remote](https://haszno.com/hu/allasok/kulso/638104) – Brazil · **72**
 - [BigData Data Analyst Specialist \| Remote](https://haszno.com/hu/allasok/kulso/638078) – Brazil · **72**
 - [AI Engineer Senior \| Remote](https://haszno.com/hu/allasok/kulso/626866) – Brazil · **72**
-- [Azure Databricks Data Engineer \| Mid](https://haszno.com/hu/allasok/kulso/551491) – Brazil · **72**
+- [Azure Databricks Data Engineer \| Mid](https://haszno.com/hu/allasok/kulso/551491) – Brazil · **70**
 - [Consultor Salesforce](https://haszno.com/hu/allasok/kulso/517273) – Brazil · **70**
 
 ## Akamai Technologies (2)
@@ -488,11 +488,11 @@ Haszno Score: **74**/100
 
 ## Fortive (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Database Administration](https://haszno.com/hu/allasok/kulso/573541) – Brazil · **75**
 - [Accounting Analyst](https://haszno.com/hu/allasok/kulso/573477) – Brazil · **75**
-- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/551493) – Brazil · **75**
+- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/551493) – Brazil · **73**
 
 ## Founder Institute (2)
 
@@ -1170,9 +1170,9 @@ Haszno Score: **65**/100
 
 ## USA The Nature Conservancy (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Aprendiz](https://haszno.com/hu/allasok/kulso/551543) – Brazil · **65**
+- [Aprendiz](https://haszno.com/hu/allasok/kulso/551543) – Brazil · **63**
 
 ## V.tal \| o futuro passa por aqui (1)
 

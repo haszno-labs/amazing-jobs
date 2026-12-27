@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-169 open jobs · 105 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+166 open jobs · 103 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -186,12 +186,6 @@ Haszno Score: **80**/100
 Haszno Score: **78**/100
 
 - [Higiénikus - Élelmiszerbiztonsági munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/241730) – Debrecen · **78**
-
-## Dia Speed Egeszsegugyi és Szolgáltató Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Betegszállítói munkakör](https://haszno.com/hu/allasok/kulso/484022) – Hatvan · **68**
 
 ## Diaverum Hungary Kft. (1)
 
@@ -503,27 +497,20 @@ Haszno Score: **67**/100
 
 - [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Salgótarján · **67**
 
-## Pater Barkanyi Janos Katolikus Ovoda Altalanos Iskola és Gimnazium (2)
+## Pater Barkanyi Janos Katolikus Ovoda Altalanos Iskola és Gimnazium (1)
 
-Haszno Score: **77**/100
+Haszno Score: **83**/100
 
 - [Logopédus](https://haszno.com/hu/allasok/kulso/703599) – Nogradsipek · **83**
-- [Logopédus](https://haszno.com/hu/allasok/kulso/490962) – Nogradsipek · **71**
-
-## Pernix Pharma Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Gyógyszergyártó operátor](https://haszno.com/hu/allasok/kulso/491053) – Zalaegerszeg · **68**
 
 ## Precision for Medicine (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Senior Medical Writer/Principal Medical Writer](https://haszno.com/hu/allasok/kulso/375820) – Hungary · remote · **78**
 - [Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/243405) – Hungary · remote · **78**
 - [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/156449) – Hungary · remote · **74**
-- [Clinical Project Manager / Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/156367) – Hungary · remote · **74**
+- [Clinical Project Manager / Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/156367) – Hungary · remote · **69**
 
 ## Precision Medicine Group (3)
 

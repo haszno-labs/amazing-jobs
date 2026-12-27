@@ -1,14 +1,13 @@
 # Türkiye – Törökország
 
-20 open jobs · 11 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+20 open jobs · 11 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Marketing &amp; Launch Lead, German Speaking (D2C E-Commerce)](https://haszno.com/hu/allasok/kulso/738383) – DigiHyre – Turkey · **73** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738447) – Mindrift – Turkey · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Mindrift – Turkey · **77** · 🆕
 
 ## Bentego (1)
 
@@ -65,17 +64,17 @@ Haszno Score: **74**/100
 Haszno Score: **74**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738447) – Turkey · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Turkey · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Turkey · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569163) – Turkey · **72**
 
 ## Simplyright GmbH (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Turkey · **85**
-- [100% Homeoffice\: Mitarbeiter/in Forderungsmanagement / Mahnwesen (m/w/d)](https://haszno.com/hu/allasok/kulso/551559) – Turkey · **80**
+- [100% Homeoffice\: Mitarbeiter/in Forderungsmanagement / Mahnwesen (m/w/d)](https://haszno.com/hu/allasok/kulso/551559) – Turkey · **78**
 - [100% Homeoffice Sales Manager (m/w/d) \| Fixgehalt + ungedeckelte Provision](https://haszno.com/hu/allasok/kulso/509161) – Turkey · **78**
 
 ## Welo Global (2)

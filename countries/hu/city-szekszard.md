@@ -1,6 +1,6 @@
 # Szekszárd · Hungary – Magyarország
 
-18 open jobs · 16 companies · Haszno Score 78/100
+17 open jobs · 15 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,12 +21,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Fröccsöntő gépbeállító](https://haszno.com/hu/allasok/kulso/442436) – Szekszárd · **73**
-
-## Cabtec Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Raktáros](https://haszno.com/hu/allasok/kulso/491013) – Szekszárd · **73**
 
 ## Interspar (1)
 

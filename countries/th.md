@@ -1,11 +1,12 @@
 # Thailand – Thaiföld
 
-23 open jobs · 13 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+24 open jobs · 13 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Accounting Specialist - Thailand](https://haszno.com/hu/allasok/kulso/742027) – Cloudbeds – Thailand · remote · **76** · 🆕
 - [Business Unit Head - AI Payments App](https://haszno.com/hu/allasok/kulso/737435) – BJAK – Thailand · remote · **76** · 🆕
 
 ## BJAK (6)
@@ -27,10 +28,11 @@ Haszno Score: **69**/100
 - [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Thailand · **70**
 - [Sales Executive (WFH based in Nakhon Phanom)](https://haszno.com/hu/allasok/kulso/496584) – Thailand · **68**
 
-## Cloudbeds (2)
+## Cloudbeds (3)
 
 Haszno Score: **77**/100
 
+- [Accounting Specialist - Thailand](https://haszno.com/hu/allasok/kulso/742027) – Thailand · remote · **76** · 🆕
 - [Advanced Support Coach - Thailand](https://haszno.com/hu/allasok/kulso/630855) – Thailand · remote · **76**
 - [Advanced Support Specialist - Payments, Thailand](https://haszno.com/hu/allasok/kulso/630832) – Thailand · remote · **78**
 

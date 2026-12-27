@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-71 open jobs · 52 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+69 open jobs · 50 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,12 +21,6 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Éttermi munkatárs](https://haszno.com/hu/allasok/kulso/515957) – Győr · **78**
-
-## Asmpt Magyarország Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/129070) – Győr · **64**
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -134,12 +128,6 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Hulladékudvar felügyelő](https://haszno.com/hu/allasok/kulso/601448) – Győr · **73**
-
-## Gyor Megyei Jogu Varos Utkezelo Szervezete (1)
-
-Haszno Score: **60**/100
-
-- [Közlekedésmérnök](https://haszno.com/hu/allasok/kulso/490897) – Győr · **60**
 
 ## Gyori Szakkepzesi Centrum (3)
 

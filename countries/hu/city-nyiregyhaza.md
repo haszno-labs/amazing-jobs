@@ -1,18 +1,12 @@
 # Nyíregyháza · Hungary – Magyarország
 
-39 open jobs · 25 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+35 open jobs · 22 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [AI koordinátor és IT adminisztrátor](https://haszno.com/hu/allasok/kulso/741002) – Hubner H Kft. – Nyíregyháza · **83** · 🆕
-
-## Aktual Bau Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Számviteli munkatárs](https://haszno.com/hu/allasok/kulso/213023) – Nyíregyháza · **65**
 
 ## Axpel Composite Hungary Kft. (2)
 
@@ -28,11 +22,10 @@ Haszno Score: **85**/100
 - [Haszonjármű értékesítő – Volkswagen Haszonjárművek](https://haszno.com/hu/allasok/kulso/703647) – Nyíregyháza · **85**
 - [Szerviztechnikus / Gépszerelő](https://haszno.com/hu/allasok/kulso/660483) – Nyíregyháza · **85**
 
-## Caip Hungary Intelligent Cockpit System Kft. (2)
+## Caip Hungary Intelligent Cockpit System Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Operátor (interior trim gyártás)](https://haszno.com/hu/allasok/kulso/491010) – Nyíregyháza · **71**
 - [Senior Finance &amp; Tax Accountant](https://haszno.com/hu/allasok/kulso/248673) – Nyíregyháza · **78**
 
 ## Erste Bank Hungary Zrt. (1)
@@ -80,12 +73,6 @@ Haszno Score: **69**/100
 
 - [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/171082) – Nyíregyháza · **69**
 
-## Michelin Hungaria Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/491007) – Nyíregyháza · **68**
-
 ## Minczer Laszlo Ferenc (1)
 
 Haszno Score: **68**/100
@@ -123,12 +110,6 @@ Haszno Score: **81**/100
 
 - [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **81**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/669312) – Nyíregyháza · **81**
-
-## Obi Hungary Retail Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Lapszabász - Nyíregyháza](https://haszno.com/hu/allasok/kulso/491008) – Nyíregyháza · **68**
 
 ## Opus Titasz Zrt. (2)
 

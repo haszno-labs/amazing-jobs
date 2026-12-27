@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-563 open jobs · 351 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+559 open jobs · 349 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1063,7 +1063,7 @@ Haszno Score: **71**/100
 
 - [Business System Leader /CI Manager](https://haszno.com/hu/allasok/kulso/567058) – Püspökladány · **71**
 
-## K H Bank Zrt. (11)
+## K H Bank Zrt. (10)
 
 Haszno Score: **81**/100
 
@@ -1074,7 +1074,6 @@ Haszno Score: **81**/100
 - [ügyfélponti tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/575322) – Kisvárda · **79**
 - [univerzális tanácsadó - Sárospatak](https://haszno.com/hu/allasok/kulso/532541) – Sarospatak · **78**
 - [ügyfélponti tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/507728) – Kisvarda · **78**
-- [univerzális tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/490989) – Kaposvár · **73**
 - [ügyfélponti tanácsadó - Gyömrő](https://haszno.com/hu/allasok/kulso/450626) – Gyömrő · **83**
 - [univerzális tanácsadó - Hódmezővásárhely](https://haszno.com/hu/allasok/kulso/450624) – Hódmezővásárhely · **78**
 - [univerzális tanácsadó - Mátészalka](https://haszno.com/hu/allasok/kulso/442426) – Mateszalka · **83**
@@ -1630,14 +1629,13 @@ Haszno Score: **70**/100
 
 - [KAMERASZOBA KOORDINÁTOR](https://haszno.com/hu/allasok/kulso/661743) – Alsónémedi · **70**
 
-## Pepco Hungary Kft. (4)
+## Pepco Hungary Kft. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **84**/100
 
 - [Csoportvezető (Esztergom)](https://haszno.com/hu/allasok/kulso/660607) – Esztergom · **88**
 - [Csoportvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/442430) – Szekszárd · **86**
 - [Csoportvezető (Tiszavasvári)](https://haszno.com/hu/allasok/kulso/276559) – Tiszavasvari · **78**
-- [Csoportvezető (Salgótarján)](https://haszno.com/hu/allasok/kulso/129134) – Salgótarján · **69**
 
 ## Pest Varmegyei és Erdi Kereskedelmi és Iparkamara (1)
 
@@ -1680,12 +1678,6 @@ Haszno Score: **79**/100
 Haszno Score: **82**/100
 
 - [Árumozgatási területvezető (Veszprém)](https://haszno.com/hu/allasok/kulso/644082) – Veszprém · **82**
-
-## Previo Hu Kft. (1)
-
-Haszno Score: **56**/100
-
-- [Üzletfejlesztési tanácsadó - Balaton, Délnyugat-Magyarország](https://haszno.com/hu/allasok/kulso/129167) – Hungary · **56**
 
 ## Primark (1)
 
@@ -1852,12 +1844,6 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Tervezési koordinátor](https://haszno.com/hu/allasok/kulso/248678) – Szekszárd · **75**
-
-## Sangsin Hungary Kft. (1)
-
-Haszno Score: **67**/100
-
-- [Maintenance manager](https://haszno.com/hu/allasok/kulso/129116) – Jászberény · **67**
 
 ## Sanofi (4)
 

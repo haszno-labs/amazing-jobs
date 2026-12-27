@@ -1,10 +1,41 @@
 # Sweden – Svédország
 
-12,025 open jobs · 2,632 companies · Haszno Score 73/100 · 🆕 184 new in 24 h
+12,044 open jobs · 2,639 companies · Haszno Score 73/100 · 🆕 198 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · **3** · [4](se-4.md)
+
+## MY CAB 2023 (1)
+
+Haszno Score: **55**/100
+
+- [DELTID TAXICHAUFFÖR](https://haszno.com/hu/allasok/kulso/541158) – Botkyrka · **55**
+
+## Myndigheten för civilt försvar (13)
+
+Haszno Score: **69**/100
+
+- [Sektionschef Övning](https://haszno.com/hu/allasok/kulso/633046) – Solna · **74**
+- [Nätverkstekniker inom IP/WAN](https://haszno.com/hu/allasok/kulso/615771) – Karlstad · **69**
+- [Radiolänkplanerare](https://haszno.com/hu/allasok/kulso/608600) – Solna · **69**
+- [Installationstekniker](https://haszno.com/hu/allasok/kulso/608589) – Solna · **69**
+- [Teknisk koordinator](https://haszno.com/hu/allasok/kulso/608569) – Karlstad · **69**
+- [Projektledare för EU-finansiering](https://haszno.com/hu/allasok/kulso/607589) – Karlstad · **69**
+- [Junior lärare brand och räddning](https://haszno.com/hu/allasok/kulso/587041) – Kramfors · **69**
+- [Drifttekniker NOC](https://haszno.com/hu/allasok/kulso/586691) – Solna · **69**
+- [Säkerhetsspecialist med inriktning fysisk säkerhet](https://haszno.com/hu/allasok/kulso/586605) – Karlstad · **69**
+- [Säkerhetsskyddsspecialist med inriktning säkerhetsskyddsavtal](https://haszno.com/hu/allasok/kulso/586595) – Karlstad · **69**
+- [Erfaren kommunikatör med kompetens inom kriskommunikation](https://haszno.com/hu/allasok/kulso/580214) – Solna · **69**
+- [Chef till Enheten för planering och uppföljning](https://haszno.com/hu/allasok/kulso/541522) – Solna · **67**
+- [Teknisk handläggare](https://haszno.com/hu/allasok/kulso/541248) – Karlstad · **67**
+
+## Myndigheten För Delaktighet (2)
+
+Haszno Score: **67**/100
+
+- [Utredare till avdelningen för utredning, vikariat](https://haszno.com/hu/allasok/kulso/615732) – Stockholm · **67**
+- [Erfaren kommunikatör som vill bidra till samhällsförändring](https://haszno.com/hu/allasok/kulso/584219) – Stockholm · **67**
 
 ## MYNDIGHETEN FÖR PSYKOLOGISKT FÖRSVAR (3)
 
@@ -134,9 +165,9 @@ Haszno Score: **67**/100
 
 ## Nature Cosmetic Group of Swedish Lapland AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Produktionsmedarbetare till c/o Gerd](https://haszno.com/hu/allasok/kulso/552235) – Jokkmokk · **72**
+- [Produktionsmedarbetare till c/o Gerd](https://haszno.com/hu/allasok/kulso/552235) – Jokkmokk · **70**
 
 ## Naturhistoriska Riksmuseet (2)
 

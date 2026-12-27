@@ -1,18 +1,17 @@
 # Singapore – Szingapúr
 
-72 open jobs · 50 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+73 open jobs · 50 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/739207) – SHIELD – Singapore · **65** · 🆕
+- [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – BJAK – Singapore · remote · **80** · 🆕
 - [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – GitLab – Singapore · remote · **83** · 🆕
 - [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – BJAK – Singapore · remote · **76** · 🆕
 - [Field &amp; Event Marketing Manager, APAC (Singapore)](https://haszno.com/hu/allasok/kulso/737392) – Deepgram – Singapore · remote · **74** · 🆕
 - [Manager, Client Analytics Partnerships](https://haszno.com/hu/allasok/kulso/737405) – StackAdapt – Singapore · remote · **78** · 🆕
-- [Territory Account Manager, Singapore](https://haszno.com/hu/allasok/kulso/707406) – Neat – Singapore · **73** · 🆕
-- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Vitol – Singapore · **65** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -26,10 +25,11 @@ Haszno Score: **76**/100
 
 - [Partnerships Sales Director - APAC](https://haszno.com/hu/allasok/kulso/520880) – Singapore · remote · **76**
 
-## BJAK (6)
+## BJAK (7)
 
 Haszno Score: **77**/100
 
+- [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – Singapore · remote · **80** · 🆕
 - [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – Singapore · remote · **76** · 🆕
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **78**
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **76**
@@ -115,10 +115,10 @@ Haszno Score: **76**/100
 
 ## GitLab (4)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – Singapore · remote · **83** · 🆕
-- [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **83**
+- [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **78**
 - [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – Singapore · remote · **78**
 - [Customer Success Engineer, Singapore](https://haszno.com/hu/allasok/kulso/533428) – Singapore · remote · **74**
 
@@ -181,7 +181,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Territory Account Manager, Singapore](https://haszno.com/hu/allasok/kulso/707406) – Singapore · **73** · 🆕
+- [Territory Account Manager, Singapore](https://haszno.com/hu/allasok/kulso/707406) – Singapore · **73**
 
 ## Nebius (2)
 
@@ -328,7 +328,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **65**/100
 
-- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Singapore · **65** · 🆕
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Singapore · **65**
 
 ## Zscaler (1)
 

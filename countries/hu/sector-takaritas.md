@@ -98,9 +98,9 @@ Haszno Score: **80**/100
 
 ## Flex (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Facilities Manager](https://haszno.com/hu/allasok/kulso/550189) – Hungary · **72**
+- [Facilities Manager](https://haszno.com/hu/allasok/kulso/550189) – Hungary · **70**
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
 

@@ -1,6 +1,6 @@
 # Kaposvár · Hungary – Magyarország
 
-21 open jobs · 18 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+17 open jobs · 14 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,12 +39,6 @@ Haszno Score: **83**/100
 
 - [Irodai host/hostess Kaposvár](https://haszno.com/hu/allasok/kulso/669275) – Kaposvár · **83**
 
-## K H Bank Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [univerzális tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/490989) – Kaposvár · **73**
-
 ## Kaposvári Tankerületi Központ (2)
 
 Haszno Score: **78**/100
@@ -63,12 +57,6 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Műhelyszerelő](https://haszno.com/hu/allasok/kulso/341206) – Kaposvár · **70**
-
-## Kometa Zrt. (1)
-
-Haszno Score: **64**/100
-
-- [Környezetvédelmi munkatárs](https://haszno.com/hu/allasok/kulso/129171) – Kaposvár · **64**
 
 ## Koto Autohaz Kft. (1)
 
@@ -95,12 +83,6 @@ Haszno Score: **80**/100
 
 - [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Kaposvár · **80**
 
-## Szigeti Co Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Betanított munka - CNC gépkezelő operátor](https://haszno.com/hu/allasok/kulso/475851) – Kaposvár · **68**
-
 ## Trenkwalder (1)
 
 Haszno Score: **77**/100
@@ -112,9 +94,3 @@ Haszno Score: **77**/100
 Haszno Score: **85**/100
 
 - [Fiókvezető - Kaposvár](https://haszno.com/hu/allasok/kulso/741077) – Kaposvár · **85** · 🆕
-
-## Vem Metal Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/490993) – Kaposvár · **68**

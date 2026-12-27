@@ -1,11 +1,12 @@
 # France – Franciaország
 
-708 open jobs · 91 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+709 open jobs · 92 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Technical Sales Specialist (Electrical Market)](https://haszno.com/hu/allasok/kulso/741795) – Ajax Systems – France · remote · **82** · 🆕
 - [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – Ping Identity – France · remote · **82** · 🆕
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – SEIDOR – France · **77** · 🆕
 - [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Coexya – Paris, Île-de-France, France · **76** · 🆕
@@ -82,6 +83,12 @@ Haszno Score: **68**/100
 - [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/618628) – Franta · remote · **67**
 - [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/618627) – Franta · remote · **67**
 
+## Ajax Systems (1)
+
+Haszno Score: **82**/100
+
+- [Technical Sales Specialist (Electrical Market)](https://haszno.com/hu/allasok/kulso/741795) – France · remote · **82** · 🆕
+
 ## Alan (4)
 
 Haszno Score: **71**/100
@@ -93,9 +100,9 @@ Haszno Score: **71**/100
 
 ## Algolia (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Solutions Architect](https://haszno.com/hu/allasok/kulso/737189) – France · remote · **76**
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/737189) – France · remote · **74**
 
 ## ALTEN (1)
 
@@ -602,9 +609,9 @@ Haszno Score: **70**/100
 
 ## MERITIS (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Ingénieur IA Générative - LLM et Agents (H/F)](https://haszno.com/hu/allasok/kulso/635307) – Valbonne, Provence-Alpes-Côte d'Azur, France · **71**
+- [Ingénieur IA Générative - LLM et Agents (H/F)](https://haszno.com/hu/allasok/kulso/635307) – Valbonne, Provence-Alpes-Côte d'Azur, France · **66**
 
 ## microDON (1)
 
@@ -1137,10 +1144,10 @@ Haszno Score: **73**/100
 
 ## TransPerfect (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – France · **75**
-- [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – France · **75**
+- [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – France · **73**
+- [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – France · **73**
 
 ## VosCours (3)
 

@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-24 open jobs · 22 companies · Haszno Score 75/100
+23 open jobs · 21 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -57,12 +57,6 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Hulladékudvar felügyelő](https://haszno.com/hu/allasok/kulso/601448) – Győr · **73**
-
-## Hajduboszormenyi Mezogazdasagi Zartkoruen Mukodo Reszvenytarsasag (1)
-
-Haszno Score: **71**/100
-
-- [Állategészségőr - inszeminátor](https://haszno.com/hu/allasok/kulso/426220) – Hajdúböszörmény · **71**
 
 ## Istroseed Zrt. (1)
 

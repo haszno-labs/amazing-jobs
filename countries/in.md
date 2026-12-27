@@ -1,10 +1,10 @@
 # India
 
-325 open jobs · 217 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
+325 open jobs · 217 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/739735) – Hitachi Energy – Bengaluru, Karnataka, India · **74** · 🆕
 - [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – EXL – Noida, Uttar Pradesh, India · **76** · 🆕
@@ -15,7 +15,6 @@
 - [Valuation Analyst](https://haszno.com/hu/allasok/kulso/738388) – World Business Lenders – India · **73** · 🆕
 - [Machine Learning Engineer I](https://haszno.com/hu/allasok/kulso/738478) – Clear Demand – India · **73** · 🆕
 - [Senior Manager - Data Privacy &amp; Protection](https://haszno.com/hu/allasok/kulso/715333) – CoinDCX – Bengaluru, Karnataka, India · **73** · 🆕
-- [Airline Account Manager](https://haszno.com/hu/allasok/kulso/707397) – Freightos – India · **73** · 🆕
 
 ## 30 Sundays (1)
 
@@ -506,7 +505,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **73**/100
 
-- [Airline Account Manager](https://haszno.com/hu/allasok/kulso/707397) – India · **73** · 🆕
+- [Airline Account Manager](https://haszno.com/hu/allasok/kulso/707397) – India · **73**
 
 ## Fresh Prints (1)
 
@@ -1257,9 +1256,9 @@ Haszno Score: **73**/100
 
 ## Teladoc Health (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Staff Software Engineer, Security](https://haszno.com/hu/allasok/kulso/551556) – India · **68**
+- [Staff Software Engineer, Security](https://haszno.com/hu/allasok/kulso/551556) – India · **66**
 
 ## Teradyne (1)
 

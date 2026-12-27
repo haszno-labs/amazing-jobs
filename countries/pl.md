@@ -136,9 +136,9 @@ Haszno Score: **70**/100
 
 ## Avenga (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Poland · **70**
+- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Poland · **68**
 - [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/533861) – Poland · **68**
 
 ## BeiGene (1)
@@ -393,9 +393,9 @@ Haszno Score: **69**/100
 
 ## Kodland (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Poland \| Internal Sales Manager](https://haszno.com/hu/allasok/kulso/551497) – Poland · **70**
+- [Poland \| Internal Sales Manager](https://haszno.com/hu/allasok/kulso/551497) – Poland · **68**
 
 ## Ledgebrook (1)
 
@@ -661,12 +661,12 @@ Haszno Score: **70**/100
 
 ## Mindrift (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738489) – Poland · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738425) – Poland · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738381) – Poland · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551506) – Poland · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551506) – Poland · **70**
 
 ## Mirek s.r.o. (1)
 

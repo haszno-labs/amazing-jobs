@@ -1,18 +1,19 @@
 # Portugal – Portugália
 
-76 open jobs · 47 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+78 open jobs · 48 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Canonical – Lisbon, Portugal · remote · **79** · 🆕
 - [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Inetum – Lisboa, Lisbon, Portugal · remote · **82** · 🆕
+- [Business Travel Consultant - Hebrew - Portugal](https://haszno.com/hu/allasok/kulso/741798) – TripActions – Portugal · remote · **82** · 🆕
+- [Business Travel Consultant - English - Remote Portugal](https://haszno.com/hu/allasok/kulso/741799) – TripActions – Portugal · remote · **82** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738392) – Mindrift – Portugal · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738405) – Mindrift – Portugal · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738468) – Mindrift – Portugal · **77** · 🆕
 - [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/723827) – TAP Air Portugal – Portugalia · **64** · 🆕
-- [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Imaginary Cloud – Portugal · **75** · 🆕
 
 ## Accenture (1)
 
@@ -139,7 +140,7 @@ Haszno Score: **72**/100
 - [EDP Professional Internship\_Subestações-Engenharia Norte](https://haszno.com/hu/allasok/kulso/622120) – Portugalia · **69**
 - [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**
 - [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **64**
-- [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **78**
+- [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **76**
 - [EDP Professional Internship\_Ventures](https://haszno.com/hu/allasok/kulso/548299) – Portugalia · **74**
 
 ## EverAI (1)
@@ -197,7 +198,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **72**/100
 
-- [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Portugal · **75** · 🆕
+- [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Portugal · **75**
 - [Senior Kotlin Back-End Developer](https://haszno.com/hu/allasok/kulso/509199) – Portugal · **68**
 
 ## Inetum (3)
@@ -312,6 +313,13 @@ Haszno Score: **82**/100
 Haszno Score: **65**/100
 
 - [Commission-Only Sales Agent — TLG Global (Worldwide / Remote)](https://haszno.com/hu/allasok/kulso/593041) – Portugal · **65**
+
+## TripActions (2)
+
+Haszno Score: **82**/100
+
+- [Business Travel Consultant - English - Remote Portugal](https://haszno.com/hu/allasok/kulso/741799) – Portugal · remote · **82** · 🆕
+- [Business Travel Consultant - Hebrew - Portugal](https://haszno.com/hu/allasok/kulso/741798) – Portugal · remote · **82** · 🆕
 
 ## Velocix Solutions USA Inc. (1)
 

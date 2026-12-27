@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-171 open jobs · 116 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+170 open jobs · 115 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -63,12 +63,6 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/475883) – Oroszlány · **73**
-
-## Beck And Partners Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Ügyfélszolgálati és Üzletfejlesztési Vezető](https://haszno.com/hu/allasok/kulso/490985) – Hungary · **65**
 
 ## Bio-Rad Laboratories (1)
 

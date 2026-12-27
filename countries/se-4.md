@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,025 open jobs · 2,632 companies · Haszno Score 73/100 · 🆕 184 new in 24 h
+12,044 open jobs · 2,639 companies · Haszno Score 73/100 · 🆕 198 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -332,8 +332,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **72**/100
 
-- [Utbildad barnskötare](https://haszno.com/hu/allasok/kulso/705606) – Uppsala · **72** · 🆕
-- [Förskollärare](https://haszno.com/hu/allasok/kulso/705605) – Uppsala · **72** · 🆕
+- [Utbildad barnskötare](https://haszno.com/hu/allasok/kulso/705606) – Uppsala · **72**
+- [Förskollärare](https://haszno.com/hu/allasok/kulso/705605) – Uppsala · **72**
 
 ## SOLTAK AB (1)
 
@@ -1113,11 +1113,11 @@ Haszno Score: **69**/100
 
 ## STIL Assistans AB (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Ordvitsande personlig assistent sökes till kvinna i Farsta](https://haszno.com/hu/allasok/kulso/638920) – Stockholm · **80**
 - [Personlig assistent sökes till man i Kalix – 36 timmar i veckan](https://haszno.com/hu/allasok/kulso/615616) – Kalix · **75**
-- [Rullstolsburen skådespelerska söker fler assistenter!](https://haszno.com/hu/allasok/kulso/552234) – Stockholm · **75**
+- [Rullstolsburen skådespelerska söker fler assistenter!](https://haszno.com/hu/allasok/kulso/552234) – Stockholm · **73**
 
 ## Stille AB (2)
 
@@ -1707,9 +1707,9 @@ Haszno Score: **67**/100
 
 ## Sveing AB (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Part-time cleaner (office); 25-50% position](https://haszno.com/hu/allasok/kulso/552236) – Stockholm · **76**
+- [Part-time cleaner (office); 25-50% position](https://haszno.com/hu/allasok/kulso/552236) – Stockholm · **74**
 
 ## Sveland Djurförsäkringar, ömsesidigt (1)
 
@@ -2631,11 +2631,12 @@ Haszno Score: **75**/100
 - [Säljare heltid Thansen Arninge](https://haszno.com/hu/allasok/kulso/607363) – Täby · **75**
 - [Biträdande Butikschef Thansen Arninge](https://haszno.com/hu/allasok/kulso/607318) – Täby · **75**
 
-## The Crazy Candy Store AB (1)
+## The Crazy Candy Store AB (2)
 
-Haszno Score: **72**/100
+Haszno Score: **78**/100
 
-- [Butiksmedarbetere](https://haszno.com/hu/allasok/kulso/615885) – Enköping · **72**
+- [Butiksmedarbetere](https://haszno.com/hu/allasok/kulso/741145) – Enköping · **80** · 🆕
+- [Butiksmedarbetere](https://haszno.com/hu/allasok/kulso/615885) – Enköping · **75**
 
 ## The Finance Family AB (2)
 
@@ -2795,9 +2796,9 @@ Haszno Score: **76**/100
 
 ## Tinas Konståkningsshop AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Butiksmedarbetare till konståkningsbutik i Uppsala extra vid behov](https://haszno.com/hu/allasok/kulso/552237) – Uppsala · **77**
+- [Butiksmedarbetare till konståkningsbutik i Uppsala extra vid behov](https://haszno.com/hu/allasok/kulso/552237) – Uppsala · **75**
 
 ## Tingsryds kommun (5)
 
@@ -5280,7 +5281,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Wist Last &amp; Buss söker tekniker till Arlandastad](https://haszno.com/hu/allasok/kulso/705607) – Sigtuna · **77** · 🆕
+- [Wist Last &amp; Buss söker tekniker till Arlandastad](https://haszno.com/hu/allasok/kulso/705607) – Sigtuna · **77**
 
 ## Wiströms Lantbruk Aktiebolag (1)
 

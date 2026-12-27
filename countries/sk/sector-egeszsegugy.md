@@ -1,8 +1,12 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-238 open jobs · 159 companies · Haszno Score 71/100
+239 open jobs · 160 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Pediater/pediatrička](https://haszno.com/hu/allasok/kulso/741139) – BONAMED s.r.o. – Nálepkovo · **77** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (2)
 
@@ -138,6 +142,12 @@ Haszno Score: **81**/100
 - [Sestra dialyzačného strediska (m/ž) - Bratislava Petržalka](https://haszno.com/hu/allasok/kulso/592003) – Antolská 3360/11, Petržalka · **79**
 - [Sestra dialyzačného strediska (m/ž) - Zlaté Moravce](https://haszno.com/hu/allasok/kulso/579280) – Zlaté Moravce · **79**
 - [Sestra dialyzačného strediska (Myjava)](https://haszno.com/hu/allasok/kulso/566010) – Myjava · **82**
+
+## BONAMED s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Pediater/pediatrička](https://haszno.com/hu/allasok/kulso/741139) – Nálepkovo · **77** · 🆕
 
 ## Casa Dental, s. r. o. (1)
 

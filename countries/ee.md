@@ -1,13 +1,14 @@
 # Estonia – Észtország
 
-1,063 open jobs · 356 companies · Haszno Score 57/100 · 🆕 2 new in 24 h
+1,064 open jobs · 356 companies · Haszno Score 57/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738345) – Mindrift – Estonia · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738474) – Mindrift – Estonia · **77** · 🆕
+- [Raamatupidaja](https://haszno.com/hu/allasok/kulso/741142) – Valga Vallavalitsus – Valga · **62** · 🆕
 
 ## 1OFFICE OÜ (1)
 
@@ -2783,11 +2784,12 @@ Haszno Score: **51**/100
 
 - [Digipõllumajanduse spetsialist](https://haszno.com/hu/allasok/kulso/611039) – Estonia · **51**
 
-## Valga Vallavalitsus (1)
+## Valga Vallavalitsus (2)
 
-Haszno Score: **54**/100
+Haszno Score: **60**/100
 
-- [Sotsiaalpedagoog](https://haszno.com/hu/allasok/kulso/611196) – Valga · **54**
+- [Raamatupidaja](https://haszno.com/hu/allasok/kulso/741142) – Valga · **62** · 🆕
+- [Sotsiaalpedagoog](https://haszno.com/hu/allasok/kulso/611196) – Valga · **57**
 
 ## Välisluureamet (4)
 

@@ -1,8 +1,12 @@
 # Greece – Görögország
 
-23 open jobs · 15 companies · Haszno Score 74/100
+24 open jobs · 16 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Technical Pre-Sales Engineer (Athens)](https://haszno.com/hu/allasok/kulso/741796) – Ajax Systems – Greece · remote · **82** · 🆕
 
 ## 3Y Health (1)
 
@@ -15,6 +19,12 @@ Haszno Score: **71**/100
 Haszno Score: **73**/100
 
 - [AI Value Engineering Analyst](https://haszno.com/hu/allasok/kulso/677983) – Athens, Attiki, Greece · **73**
+
+## Ajax Systems (1)
+
+Haszno Score: **82**/100
+
+- [Technical Pre-Sales Engineer (Athens)](https://haszno.com/hu/allasok/kulso/741796) – Greece · remote · **82** · 🆕
 
 ## Brazino777 (1)
 
