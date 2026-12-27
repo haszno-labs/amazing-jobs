@@ -1432,9 +1432,9 @@ Haszno Score: **71**/100
 
 ## Syneos Health India Private Limited (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Spécialiste en recrutement de patients Sr. - poste à distance - Contrat de 12 mo](https://haszno.com/hu/allasok/kulso/569116) – Canada · **83**
+- [Spécialiste en recrutement de patients Sr. - poste à distance - Contrat de 12 mo](https://haszno.com/hu/allasok/kulso/569116) – Canada · **81**
 
 ## Tailscale (2)
 

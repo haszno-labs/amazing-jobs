@@ -52,9 +52,9 @@ Haszno Score: **65**/100
 
 ## CommIT (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – Ukraine · **70**
+- [Senior Full Stack Engineer, Initiative Lead](https://haszno.com/hu/allasok/kulso/569114) – Ukraine · **68**
 
 ## Description Ciklum (1)
 

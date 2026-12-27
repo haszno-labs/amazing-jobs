@@ -718,9 +718,9 @@ Haszno Score: **70**/100
 
 ## Hoya Vision Care (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/743662) – Budapest · **73**
+- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/743662) – Budapest · **76**
 
 ## HR Energy Recruitment Agency (1)
 
@@ -917,9 +917,9 @@ Haszno Score: **62**/100
 
 ## Kramp (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/645979) – Budapest · **75**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/645979) – Budapest · **70**
 
 ## Le Sorelle Kereskedelmi és Szolgáltató Bt. (1)
 
@@ -1355,10 +1355,10 @@ Haszno Score: **65**/100
 
 ## Profession Services (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Patikalátogató területi képviselő (Pest Vármegye)](https://haszno.com/hu/allasok/kulso/619649) – Pest · **77**
-- [Műszaki értékesítő](https://haszno.com/hu/allasok/kulso/571972) – Budapest · **72**
+- [Műszaki értékesítő](https://haszno.com/hu/allasok/kulso/571972) – Budapest · **70**
 - [Műszaki értékesítő (Műanyagipar)](https://haszno.com/hu/allasok/kulso/507767) – Hungary · **70**
 
 ## Q Pharma Kft. (1)

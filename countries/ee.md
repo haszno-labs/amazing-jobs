@@ -1,13 +1,14 @@
 # Estonia – Észtország
 
-1,070 open jobs · 356 companies · Haszno Score 57/100 · 🆕 9 new in 24 h
+1,071 open jobs · 357 companies · Haszno Score 57/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738345) – Mindrift – Estonia · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738474) – Mindrift – Estonia · **77** · 🆕
+- [Noorsootöötaja](https://haszno.com/hu/allasok/kulso/744324) – Tallinna Kesklinna Sotsiaalkeskus – Estonia · **51** · 🆕
 - [CNC - paigutuspingi operaator](https://haszno.com/hu/allasok/kulso/743137) – Iron Baltic OÜ – Harju maakond · **64** · 🆕
 - [KEEVITAJA - KOOSTAJA](https://haszno.com/hu/allasok/kulso/743136) – Iron Baltic OÜ – Harju maakond · **54** · 🆕
 - [Laserlõikuspinkide operaator](https://haszno.com/hu/allasok/kulso/743135) – Iron Baltic OÜ – Harju maakond · **64** · 🆕
@@ -1337,7 +1338,7 @@ Haszno Score: **74**/100
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738345) – Estonia · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582895) – Estonia · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582830) – Estonia · **72**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569192) – Estonia · **72**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569192) – Estonia · **70**
 
 ## Morek IT OÜ (1)
 
@@ -2261,6 +2262,12 @@ Haszno Score: **46**/100
 Haszno Score: **51**/100
 
 - [Õpetaja jaanuar 2027](https://haszno.com/hu/allasok/kulso/610947) – Estonia · **51**
+
+## Tallinna Kesklinna Sotsiaalkeskus (1)
+
+Haszno Score: **51**/100
+
+- [Noorsootöötaja](https://haszno.com/hu/allasok/kulso/744324) – Estonia · **51** · 🆕
 
 ## Tallinna Kesklinna Vene Gümnaasium (2)
 

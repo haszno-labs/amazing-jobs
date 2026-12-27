@@ -4441,9 +4441,9 @@ Haszno Score: **60**/100
 
 ## knowmad mood (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Data Engineer (Microsoft Fabric)](https://haszno.com/hu/allasok/kulso/569154) – Italy · **72**
+- [Data Engineer (Microsoft Fabric)](https://haszno.com/hu/allasok/kulso/569154) – Italy · **70**
 
 ## La Risorsa Umana (1)
 

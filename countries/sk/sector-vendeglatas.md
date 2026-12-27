@@ -1,8 +1,12 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-122 open jobs · 80 companies · Haszno Score 72/100
+123 open jobs · 80 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [prevádzkový/á pracovník/čka, hotel v centre Košíc](https://haszno.com/hu/allasok/kulso/744321) – APLEND, s.r.o. – Košice · **82** · 🆕
 
 ## Accenture, s.r.o. (1)
 
@@ -28,11 +32,12 @@ Haszno Score: **63**/100
 
 - [Receptionist (m/f)](https://haszno.com/hu/allasok/kulso/594822) – Jurkovičova Tepláreň, Bratislava · **63**
 
-## APLEND, s.r.o. (1)
+## APLEND, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
-- [Recepčný/á - Hotel Ovruč, Štrbské Pleso](https://haszno.com/hu/allasok/kulso/555477) – Vysoké Tatry · **77**
+- [prevádzkový/á pracovník/čka, hotel v centre Košíc](https://haszno.com/hu/allasok/kulso/744321) – Košice · **82** · 🆕
+- [Recepčný/á - Hotel Ovruč, Štrbské Pleso](https://haszno.com/hu/allasok/kulso/555477) – Vysoké Tatry · **79**
 
 ## AVA Trade, s. r. o. (1)
 

@@ -268,9 +268,9 @@ Haszno Score: **80**/100
 
 ## Global Assistance Zrt. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Telefonos ügyfélszolgálati munkatárs (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/572082) – Hungary · **65**
+- [Telefonos ügyfélszolgálati munkatárs (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/572082) – Hungary · **63**
 
 ## Grafton (1)
 
@@ -414,9 +414,9 @@ Haszno Score: **77**/100
 
 ## MOL Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/540860) – Budapest · **75**
+- [B2C Ügyfélszolgálati Ügyintéző](https://haszno.com/hu/allasok/kulso/540860) – Budapest · **77**
 
 ## Mol Nyrt. (1)
 

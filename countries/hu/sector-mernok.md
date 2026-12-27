@@ -145,9 +145,9 @@ Haszno Score: **70**/100
 
 ## CATL Debrecen (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **76**
+- [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **78**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
@@ -189,9 +189,9 @@ Haszno Score: **73**/100
 
 ## Del Copy Bt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Nyomtató-és fénymásológép- szerviztechnikus](https://haszno.com/hu/allasok/kulso/434506) – Hungary · **70**
+- [Nyomtató-és fénymásológép- szerviztechnikus](https://haszno.com/hu/allasok/kulso/434506) – Hungary · **67**
 
 ## Deligo (2)
 
@@ -208,9 +208,9 @@ Haszno Score: **76**/100
 
 ## Dtg Cement Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Telephelyvezető / Műszaki vezető – Debrecen](https://haszno.com/hu/allasok/kulso/571989) – Debrecen · **78**
+- [Telephelyvezető / Műszaki vezető – Debrecen](https://haszno.com/hu/allasok/kulso/571989) – Debrecen · **76**
 
 ## Dunastyr Zrt. (1)
 
@@ -275,9 +275,9 @@ Haszno Score: **76**/100
 
 ## Faurecia (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Serial Life Quality Engineer](https://haszno.com/hu/allasok/kulso/567065) – Pecs Metropolitan Area · **73**
+- [Serial Life Quality Engineer](https://haszno.com/hu/allasok/kulso/567065) – Pecs Metropolitan Area · **71**
 
 ## Flextronics International Kft. (3)
 
@@ -592,15 +592,15 @@ Haszno Score: **81**/100
 
 ## MOL Group (7)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – Tiszaújváros · **78**
-- [Üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/681786) – Budapest · **82**
-- [Senior Production Technology Engineer](https://haszno.com/hu/allasok/kulso/681785) – Budapest · **80**
-- [Irányítástechnikai tervezőmérnök (Önálló tervező)](https://haszno.com/hu/allasok/kulso/681781) – Budapest · **82**
-- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – Százhalombatta · **75**
-- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – Százhalombatta · **75**
-- [Vezető üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/610153) – Budapest · **77**
+- [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – Tiszaújváros · **80**
+- [Üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/681786) – Budapest · **84**
+- [Senior Production Technology Engineer](https://haszno.com/hu/allasok/kulso/681785) – Budapest · **82**
+- [Irányítástechnikai tervezőmérnök (Önálló tervező)](https://haszno.com/hu/allasok/kulso/681781) – Budapest · **84**
+- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – Százhalombatta · **77**
+- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – Százhalombatta · **77**
+- [Vezető üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/610153) – Budapest · **79**
 
 ## Mol Nyrt. (1)
 
@@ -651,9 +651,9 @@ Haszno Score: **83**/100
 
 ## Omterra (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Process Automatization and Robotics Engineer Trainee](https://haszno.com/hu/allasok/kulso/710597) – Budapest · **74**
+- [Process Automatization and Robotics Engineer Trainee](https://haszno.com/hu/allasok/kulso/710597) – Budapest · **76**
 
 ## Orszagos Nepegeszsegugyi Intézet (1)
 

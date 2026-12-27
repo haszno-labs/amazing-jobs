@@ -598,9 +598,9 @@ Haszno Score: **64**/100
 
 ## Abax Health (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Patient Access Concierge- PRN Part-time](https://haszno.com/hu/allasok/kulso/569123) – United States · **65**
+- [Patient Access Concierge- PRN Part-time](https://haszno.com/hu/allasok/kulso/569123) – United States · **63**
 
 ## Abbott (9)
 
@@ -1740,9 +1740,9 @@ Haszno Score: **69**/100
 
 ## Ameresco (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/569189) – United States · **65**
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/569189) – United States · **63**
 
 ## American Avenue (1)
 
@@ -4998,10 +4998,10 @@ Haszno Score: **68**/100
 
 ## Bold Penguin (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Senior Software Engineer - Ruby on Rails](https://haszno.com/hu/allasok/kulso/569147) – United States · **70**
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/569144) – United States · **70**
+- [Senior Software Engineer - Ruby on Rails](https://haszno.com/hu/allasok/kulso/569147) – United States · **68**
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/569144) – United States · **68**
 - [Staff Software Engineer - Ruby on Rails](https://haszno.com/hu/allasok/kulso/538025) – United States · **68**
 - [Senior Backend/Data Engineer, Coverage Intelligence](https://haszno.com/hu/allasok/kulso/533909) – United States · **68**
 
@@ -6795,9 +6795,9 @@ Haszno Score: **68**/100
 
 ## CareHarmony (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Remote - Certified Diabetes Educator (CDE or CDCES) - RN - RDN - RD](https://haszno.com/hu/allasok/kulso/569140) – United States · **65**
+- [Remote - Certified Diabetes Educator (CDE or CDCES) - RN - RDN - RD](https://haszno.com/hu/allasok/kulso/569140) – United States · **63**
 
 ## Carenet Health (1)
 
@@ -6814,10 +6814,10 @@ Haszno Score: **70**/100
 
 ## Cargill (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Electrical &amp; Instrumentation Senior Project Engineer](https://haszno.com/hu/allasok/kulso/647876) – United States · **77**
-- [Business Development Representative (Open to remote in the US) (Wayzata, Minneso](https://haszno.com/hu/allasok/kulso/569119) – United States · **72**
+- [Business Development Representative (Open to remote in the US) (Wayzata, Minneso](https://haszno.com/hu/allasok/kulso/569119) – United States · **70**
 - [Electrical &amp; Instrumentation Senior Project Engineer (Wayzata, Minnesota, US Uni](https://haszno.com/hu/allasok/kulso/509238) – United States · **70**
 
 ## Carl D Bouldin (1)
@@ -9811,9 +9811,9 @@ Haszno Score: **75**/100
 
 ## CU Medicine (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Medical Coding Assistant](https://haszno.com/hu/allasok/kulso/569115) – United States · **65**
+- [Medical Coding Assistant](https://haszno.com/hu/allasok/kulso/569115) – United States · **63**
 
 ## Culbreath Ranches (1)
 
@@ -11210,9 +11210,9 @@ Haszno Score: **73**/100
 
 ## DISCO (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [VP of Channel Partnerships](https://haszno.com/hu/allasok/kulso/569186) – United States · **65**
+- [VP of Channel Partnerships](https://haszno.com/hu/allasok/kulso/569186) – United States · **63**
 
 ## Discord (2)
 

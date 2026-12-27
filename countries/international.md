@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,249 open jobs · 1,618 companies · Haszno Score 73/100 · 🆕 32 new in 24 h
+5,247 open jobs · 1,618 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
 - [Senior Hypervisor Engineer](https://haszno.com/hu/allasok/kulso/741671) – Nebius – remote · **79** · 🆕
 - [Sales Director, UK, Nordics &amp; EMEA Key Accounts](https://haszno.com/hu/allasok/kulso/737648) – Danaher – remote · **81** · 🆕
@@ -39,7 +39,6 @@
 - [Full Stack Web Engineer (Python &amp; React)](https://haszno.com/hu/allasok/kulso/737424) – Oowlish Technology – Argentina, Brazil, Mexico · remote · **84** · 🆕
 - [Head of Marketing](https://haszno.com/hu/allasok/kulso/733681) – Easyship – remote · **82** · 🆕
 - [API &amp; Integration Developer](https://haszno.com/hu/allasok/kulso/710286) – EUROPEAN DYNAMICS – remote · **85** · 🆕
-- [Platform / DevOps / SRE Engineer](https://haszno.com/hu/allasok/kulso/710287) – EUROPEAN DYNAMICS – remote · **85** · 🆕
 
 ## 1Password (10)
 
@@ -2200,7 +2199,7 @@ Haszno Score: **71**/100
 - [Program Associate, Superhot Rock Geothermal](https://haszno.com/hu/allasok/kulso/389758) – remote · **71**
 - [Senior Director, European Advocacy](https://haszno.com/hu/allasok/kulso/368740) – remote · **71**
 
-## Clera (23)
+## Clera (22)
 
 Haszno Score: **75**/100
 
@@ -2226,7 +2225,6 @@ Haszno Score: **75**/100
 - [Senior Mobile Engineer](https://haszno.com/hu/allasok/kulso/416152) – remote · **68**
 - [Senior Backend Engineer, Real-Time Data](https://haszno.com/hu/allasok/kulso/416148) – remote · **68**
 - [Founding GTM](https://haszno.com/hu/allasok/kulso/399301) – remote · **70**
-- [Finance Manager](https://haszno.com/hu/allasok/kulso/399291) – remote · **70**
 
 ## ClickHouse (4)
 
@@ -2313,9 +2311,9 @@ Haszno Score: **68**/100
 
 ## CloudPay (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Campaign Manager](https://haszno.com/hu/allasok/kulso/433352) – Hungary, Poland · remote · **76**
+- [Campaign Manager](https://haszno.com/hu/allasok/kulso/433352) – Hungary, Poland · remote · **73**
 
 ## CloudSpot GmbH (1)
 
@@ -3749,7 +3747,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Platform / DevOps / SRE Engineer](https://haszno.com/hu/allasok/kulso/710287) – remote · **85** · 🆕
+- [Platform / DevOps / SRE Engineer](https://haszno.com/hu/allasok/kulso/710287) – remote · **85**
 - [API &amp; Integration Developer](https://haszno.com/hu/allasok/kulso/710286) – remote · **85** · 🆕
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/706675) – remote · **85**
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/469065) – remote · **81**
@@ -4478,9 +4476,9 @@ Haszno Score: **71**/100
 
 ## Gepard Media (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [German Customer Support Agent (iGaming)](https://haszno.com/hu/allasok/kulso/50238) – remote · **69**
+- [German Customer Support Agent (iGaming)](https://haszno.com/hu/allasok/kulso/50238) – remote · **64**
 
 ## Gilytics AG (1)
 
@@ -4873,11 +4871,11 @@ Haszno Score: **66**/100
 
 ## HHHUB, UAB (3)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Senior Sales Executive - High-Risk Payments (EU)](https://haszno.com/hu/allasok/kulso/740750) – remote · **81**
-- [Account Manager – High-Risk Payments (EU)](https://haszno.com/hu/allasok/kulso/494035) – remote · **79**
-- [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/128710) – remote · **74**
+- [Account Manager – High-Risk Payments (EU)](https://haszno.com/hu/allasok/kulso/494035) – remote · **74**
+- [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/128710) – remote · **69**
 
 ## Hiflylabs (1)
 
@@ -6141,12 +6139,11 @@ Haszno Score: **83**/100
 
 - [Regional Sales Director, Central &amp; Eastern Europe](https://haszno.com/hu/allasok/kulso/468229) – Austria, Czechia, Poland · remote · **83**
 
-## Keyrock (3)
+## Keyrock (2)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Head of Risk](https://haszno.com/hu/allasok/kulso/438906) – remote · **70**
-- [Senior Rust Engineer - High Frequency Trading (HFT)](https://haszno.com/hu/allasok/kulso/399292) – remote · **67**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/2650) – remote · **70**
 
 ## Keywords Studios Plc (2)
@@ -6727,9 +6724,9 @@ Haszno Score: **76**/100
 
 ## Magnific (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Global BDR Manager - Remote, Europe](https://haszno.com/hu/allasok/kulso/594155) – remote · **78**
+- [Global BDR Manager - Remote, Europe](https://haszno.com/hu/allasok/kulso/594155) – remote · **76**
 
 ## Magnify (1)
 

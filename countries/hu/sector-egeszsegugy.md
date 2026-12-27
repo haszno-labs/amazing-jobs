@@ -112,9 +112,9 @@ Haszno Score: **92**/100
 
 ## Budapest Fovaros Kormanyhivatala (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Rehabilitációs orvosszakértő](https://haszno.com/hu/allasok/kulso/571955) – Budapest · **80**
+- [Rehabilitációs orvosszakértő](https://haszno.com/hu/allasok/kulso/571955) – Budapest · **78**
 - [Családvédelmi védőnő](https://haszno.com/hu/allasok/kulso/459062) – Budapest · **83**
 
 ## Budapesti Módszertani Szociális Központ és Intézményei (1)
@@ -245,9 +245,9 @@ Haszno Score: **65**/100
 
 ## Ferencvarosi Egeszsegugyi Szolgalat (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Bőrgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/571953) – Budapest · **65**
+- [Bőrgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/571953) – Budapest · **63**
 
 ## Ferencvárosi Szociális és Gyermekjóléti Intézmények Igazgatósága (1)
 

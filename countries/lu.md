@@ -75,7 +75,7 @@ Haszno Score: **69**/100
 - [Opérateur logistique (H/F)](https://haszno.com/hu/allasok/kulso/549080) – Luxemburg · **68**
 - [Gestionnaire Applications Informatiques Caisses &amp; Magasins…](https://haszno.com/hu/allasok/kulso/549079) – Luxemburg · **72**
 - [Technicien de maintenance \@Cactus SA](https://haszno.com/hu/allasok/kulso/548933) – Luxemburg · **70**
-- [Employé Polyvalent H/F (CFL Cactus Shoppi)](https://haszno.com/hu/allasok/kulso/548932) – Luxemburg · **70**
+- [Employé Polyvalent H/F (CFL Cactus Shoppi)](https://haszno.com/hu/allasok/kulso/548932) – Luxemburg · **65**
 - [Agent de production (M/F)](https://haszno.com/hu/allasok/kulso/548925) – Luxemburg · **65**
 
 ## ClimateCamp (2)
@@ -157,12 +157,12 @@ Haszno Score: **73**/100
 
 ## Post Luxembourg (6)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Stagiaire - Energy Monitoring et Performance énergétique…](https://haszno.com/hu/allasok/kulso/670662) – Luxemburg · **74**
 - [Coordinateur Maintenance Bâtiment](https://haszno.com/hu/allasok/kulso/622088) – Luxemburg · **69**
 - [Personal Data Protection Specialist](https://haszno.com/hu/allasok/kulso/610968) – Luxemburg · **74**
-- [DevOps - Network &amp; Voice](https://haszno.com/hu/allasok/kulso/557587) – Luxemburg · **72**
+- [DevOps - Network &amp; Voice](https://haszno.com/hu/allasok/kulso/557587) – Luxemburg · **67**
 - [DEEP - SOC Analyst L1](https://haszno.com/hu/allasok/kulso/545684) – Luxemburg · **72**
 - [DEEP - Consultant GRC](https://haszno.com/hu/allasok/kulso/545683) – Luxemburg · **72**
 

@@ -15,9 +15,9 @@
 
 ## AFRY (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior statikus tervező](https://haszno.com/hu/allasok/kulso/645978) – Budapest · **78**
+- [Senior statikus tervező](https://haszno.com/hu/allasok/kulso/645978) – Budapest · **73**
 
 ## Agc Glass Hungary Kft. (1)
 
@@ -252,9 +252,9 @@ Haszno Score: **73**/100
 
 ## Dauch (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Mechanikus karbantartó technikus](https://haszno.com/hu/allasok/kulso/594494) – Miskolc · **70**
+- [Mechanikus karbantartó technikus](https://haszno.com/hu/allasok/kulso/594494) – Miskolc · **73**
 
 ## Diamond Electric Kft. (1)
 
@@ -774,11 +774,11 @@ Haszno Score: **78**/100
 
 ## MOL Group (3)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – Budapest · **82**
-- [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – Százhalombatta · **82**
-- [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **82**
+- [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – Budapest · **84**
+- [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – Százhalombatta · **84**
+- [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **84**
 
 ## Molnar (1)
 

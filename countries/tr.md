@@ -67,7 +67,7 @@ Haszno Score: **74**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Turkey · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **72**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569163) – Turkey · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569163) – Turkey · **70**
 
 ## Simplyright GmbH (3)
 

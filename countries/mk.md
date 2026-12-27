@@ -1,6 +1,6 @@
 # North Macedonia – Észak-Macedónia
 
-5 open jobs · 5 companies · Haszno Score 71/100
+5 open jobs · 5 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **68**/100
 
 ## Valtech (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Flutter Engineer](https://haszno.com/hu/allasok/kulso/569183) – North Macedonia · **68**
+- [Senior Flutter Engineer](https://haszno.com/hu/allasok/kulso/569183) – North Macedonia · **66**
 
 ## Verint (1)
 

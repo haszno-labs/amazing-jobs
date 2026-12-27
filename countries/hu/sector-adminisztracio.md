@@ -211,9 +211,9 @@ Haszno Score: **78**/100
 
 ## Budapest Fovaros Kormanyhivatala (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [Közlekedési (útügyi hatósági) szakügyintéző](https://haszno.com/hu/allasok/kulso/589096) – Budapest · **85**
+- [Közlekedési (útügyi hatósági) szakügyintéző](https://haszno.com/hu/allasok/kulso/589096) – Budapest · **83**
 - [Kormányablak ügyintéző](https://haszno.com/hu/allasok/kulso/539826) – Budapest · **79**
 - [Információszabadsági jogi szakügyintéző](https://haszno.com/hu/allasok/kulso/499334) – Budapest · **83**
 - [Piacfelügyeleti ügyintéző](https://haszno.com/hu/allasok/kulso/459063) – Budapest · **83**
@@ -378,9 +378,9 @@ Haszno Score: **72**/100
 
 ## E2 Hungary Zrt. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [PMO Adminisztrátor](https://haszno.com/hu/allasok/kulso/494639) – Hungary · **68**
+- [PMO Adminisztrátor](https://haszno.com/hu/allasok/kulso/494639) – Hungary · **63**
 
 ## Eaton (1)
 
@@ -786,9 +786,9 @@ Haszno Score: **79**/100
 
 ## Közép-Pesti Tankerületi Központ (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/579448) – Budapest · **73**
+- [gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/579448) – Budapest · **68**
 
 ## Közszolgállás (1)
 
@@ -949,9 +949,9 @@ Haszno Score: **75**/100
 
 ## MET Group (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [PMO Adminisztrátor](https://haszno.com/hu/allasok/kulso/494638) – Hungary · **63**
+- [PMO Adminisztrátor](https://haszno.com/hu/allasok/kulso/494638) – Hungary · **58**
 - [Talent acquisition partner](https://haszno.com/hu/allasok/kulso/483563) – Hungary · remote · **74**
 
 ## Mind-Diák Iskolaszövetkezet (35)

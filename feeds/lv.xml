@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/lv.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-25T08:11:32.345Z</updated>
+  <updated>2026-12-27T23:11:35.683Z</updated>
   <entry>
     <title>Senior Digital Designer, FYUL Brand – FYUL</title>
     <id>https://haszno.com/hu/allasok/kulso/670974</id>
@@ -21,6 +21,22 @@
     <published>2026-12-23T21:27:43.000Z</published>
     <updated>2026-12-23T21:27:43.000Z</updated>
     <summary>Latvia · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Traktortehnikas vadītājs – Reģ. Nr. 41503002485</title>
+    <id>https://haszno.com/hu/allasok/kulso/744320</id>
+    <link href="https://haszno.com/hu/allasok/kulso/744320"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>Daugavpils · Haszno Score 62/100</summary>
+  </entry>
+  <entry>
+    <title>Santehniķis – Reģ. Nr. 41503002485</title>
+    <id>https://haszno.com/hu/allasok/kulso/744319</id>
+    <link href="https://haszno.com/hu/allasok/kulso/744319"/>
+    <published>2026-12-23T00:00:00.000Z</published>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>Daugavpils · Haszno Score 62/100</summary>
   </entry>
   <entry>
     <title>Pirmsskolas izglītības sporta skolotājs – Reģ. Nr. 90000074738</title>
@@ -389,21 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Rēzekne · Haszno Score 62/100</summary>
-  </entry>
-  <entry>
-    <title>Pavārs – Reģ. Nr. 90000025446</title>
-    <id>https://haszno.com/hu/allasok/kulso/653418</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653418"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Rēzekne · Haszno Score 62/100</summary>
-  </entry>
-  <entry>
-    <title>Jurists – Reģ. Nr. 90000041898</title>
-    <id>https://haszno.com/hu/allasok/kulso/653417</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653417"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Jelgava · Haszno Score 64/100</summary>
   </entry>
 </feed>

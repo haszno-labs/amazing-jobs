@@ -1,6 +1,6 @@
 # Latvia – Lettország
 
-903 open jobs · 248 companies · Haszno Score 59/100
+905 open jobs · 249 companies · Haszno Score 59/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -633,6 +633,13 @@ Haszno Score: **57**/100
 Haszno Score: **59**/100
 
 - [Jurists](https://haszno.com/hu/allasok/kulso/614949) – Ventspils · **59**
+
+## Reģ. Nr. 41503002485 (2)
+
+Haszno Score: **62**/100
+
+- [Traktortehnikas vadītājs](https://haszno.com/hu/allasok/kulso/744320) – Daugavpils · **62**
+- [Santehniķis](https://haszno.com/hu/allasok/kulso/744319) – Daugavpils · **62**
 
 ## Reģ. Nr. 41503014677 (4)
 

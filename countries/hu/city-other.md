@@ -365,7 +365,7 @@
 
 ## Bukkszenterzsebet (1)
 
-- [Textilipari műszaki szakértő, műszakvezető](https://haszno.com/hu/allasok/kulso/571988) – Napfeny Paplan Kft. – Bukkszenterzsebet · **73**
+- [Textilipari műszaki szakértő, műszakvezető](https://haszno.com/hu/allasok/kulso/571988) – Napfeny Paplan Kft. – Bukkszenterzsebet · **71**
 
 ## Bulgaria; Croatia; Cyprus; Estonia; Finland; Greece; Hungary; Ireland; Latvia; Lithuania; Malta; Moldova; Montenegro; North Macedonia; Poland; Romania; Slovakia; Slovenia; Sweden; Ukraine (1)
 
@@ -700,7 +700,7 @@
 
 ## Gomba (1)
 
-- [Üzemviteli Operátor](https://haszno.com/hu/allasok/kulso/638155) – MOL Group – Gomba · **77**
+- [Üzemviteli Operátor](https://haszno.com/hu/allasok/kulso/638155) – MOL Group – Gomba · **79**
 
 ## Gonyu (1)
 
@@ -1470,7 +1470,7 @@
 
 ## Pecs Metropolitan Area (1)
 
-- [Serial Life Quality Engineer](https://haszno.com/hu/allasok/kulso/567065) – Faurecia – Pecs Metropolitan Area · **73**
+- [Serial Life Quality Engineer](https://haszno.com/hu/allasok/kulso/567065) – Faurecia – Pecs Metropolitan Area · **71**
 
 ## Pecsvarad (2)
 
@@ -1669,7 +1669,7 @@
 ## Siófok (12)
 
 - [Likviditás és kockázatkezelő](https://haszno.com/hu/allasok/kulso/703624) – Fgsz Foldgazszallito Zrt. – Siófok · **81**
-- [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – MOL Group – Siófok · **82**
+- [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – MOL Group – Siófok · **84**
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641860) – Mav Palyamukodtetesi Zrt. – Siófok · **79**
 - [Beach Manager](https://haszno.com/hu/allasok/kulso/571941) – Plazs Nyar Kft. – Siófok · **76**
 - [Pultos](https://haszno.com/hu/allasok/kulso/572094) – Plazs Nyar Kft. – Siófok · **76**
@@ -1728,11 +1728,11 @@
 ## Százhalombatta (9)
 
 - [Értékesítési és vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/669328) – Rekord Nyilaszaro Centrum Kft. – Százhalombatta · **78**
-- [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – MOL Group – Százhalombatta · **82**
+- [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – MOL Group – Százhalombatta · **84**
 - [Műszerész](https://haszno.com/hu/allasok/kulso/629756) – Edvin Electric Kft. – Százhalombatta · **73**
-- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – MOL Group – Százhalombatta · **75**
-- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – MOL Group – Százhalombatta · **75**
-- [MDM és Katalógus Menedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/610150) – MOL Group – Százhalombatta · **75**
+- [Instrumentation &amp; Automation Discipline Engineer](https://haszno.com/hu/allasok/kulso/610156) – MOL Group – Százhalombatta · **77**
+- [Electrical Discipline Engineer](https://haszno.com/hu/allasok/kulso/610155) – MOL Group – Százhalombatta · **77**
+- [MDM és Katalógus Menedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/610150) – MOL Group – Százhalombatta · **77**
 - [Kirendeltségvezető (Százhalombatta)](https://haszno.com/hu/allasok/kulso/383846) – Civil Zrt. – Százhalombatta · **73**
 - [Környezetvédelmi koordinátor](https://haszno.com/hu/allasok/kulso/332696) – Dunastyr Zrt. – Százhalombatta · **75**
 - [Gyakorlati oktató – gépész](https://haszno.com/hu/allasok/kulso/300300) – Mol Nyrt. – Százhalombatta · **75**
@@ -1893,7 +1893,7 @@
 
 ## Tiszaújváros (11)
 
-- [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – MOL Group – Tiszaújváros · **78**
+- [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – MOL Group – Tiszaújváros · **80**
 - [Senior Operations Project Manager](https://haszno.com/hu/allasok/kulso/686425) – Jabil – Tiszaújváros · **85**
 - [Teszt folyamattechnikus I](https://haszno.com/hu/allasok/kulso/629875) – Jabil Circuit Hungary Contract Manufacturing Services Ltd. – Tiszaújváros · **73**
 - [Extruder gépkezelő](https://haszno.com/hu/allasok/kulso/629884) – Adecco Kft. – Tiszaújváros · **80**

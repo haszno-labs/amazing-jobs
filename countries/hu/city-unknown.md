@@ -661,9 +661,9 @@ Haszno Score: **78**/100
 
 ## Del Copy Bt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Nyomtató-és fénymásológép- szerviztechnikus](https://haszno.com/hu/allasok/kulso/434506) – Hungary · **70**
+- [Nyomtató-és fénymásológép- szerviztechnikus](https://haszno.com/hu/allasok/kulso/434506) – Hungary · **67**
 
 ## Deloitte AG (14)
 
@@ -780,9 +780,9 @@ Haszno Score: **72**/100
 
 ## E2 Hungary Zrt. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [PMO Adminisztrátor](https://haszno.com/hu/allasok/kulso/494639) – Hungary · **68**
+- [PMO Adminisztrátor](https://haszno.com/hu/allasok/kulso/494639) – Hungary · **63**
 
 ## Edupark Nonprofit Kft. (1)
 
@@ -1121,9 +1121,9 @@ Haszno Score: **68**/100
 
 ## Global Assistance Zrt. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Telefonos ügyfélszolgálati munkatárs (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/572082) – Hungary · **65**
+- [Telefonos ügyfélszolgálati munkatárs (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/572082) – Hungary · **63**
 
 ## Global Workforce Solutions Zrt. (1)
 
@@ -1867,9 +1867,9 @@ Haszno Score: **63**/100
 
 ## MET Group (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [PMO Adminisztrátor](https://haszno.com/hu/allasok/kulso/494638) – Hungary · **63**
+- [PMO Adminisztrátor](https://haszno.com/hu/allasok/kulso/494638) – Hungary · **58**
 - [Talent acquisition partner](https://haszno.com/hu/allasok/kulso/483563) – Hungary · remote · **74**
 
 ## Midis Group (1)
@@ -3116,7 +3116,7 @@ Haszno Score: **73**/100
 - [Hitelügyintéző-pénztáros ( World Mall)](https://haszno.com/hu/allasok/kulso/502987) – Hungary · **72**
 - [ÁRUHÁZI RAKTÁROS (WORLD MALL)](https://haszno.com/hu/allasok/kulso/502985) – Hungary · **72**
 - [Áruátvevő-árukiadó (1 műszakos)](https://haszno.com/hu/allasok/kulso/500511) – Hungary · **72**
-- [FUVARSZERVEZŐ ADMINISZTRÁTOR](https://haszno.com/hu/allasok/kulso/494642) – Hungary · **72**
+- [FUVARSZERVEZŐ ADMINISZTRÁTOR](https://haszno.com/hu/allasok/kulso/494642) – Hungary · **67**
 
 ## Wallis Motor Pest Kft. (1)
 

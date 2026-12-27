@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,249 open jobs · 1,618 companies · Haszno Score 73/100 · 🆕 32 new in 24 h
+5,247 open jobs · 1,618 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2744,12 +2744,12 @@ Haszno Score: **73**/100
 
 ## SE Ranking (4)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
 - [Let’s apply for future adventures!](https://haszno.com/hu/allasok/kulso/742713) – remote · **78**
 - [Lead Applied Scientist - AI Search &amp; Brand Intelligence](https://haszno.com/hu/allasok/kulso/391965) – remote · **82**
-- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/41197) – remote · **82**
-- [Sales Development Representative (US market)](https://haszno.com/hu/allasok/kulso/1647) – remote · **80**
+- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/41197) – remote · **77**
+- [Sales Development Representative (US market)](https://haszno.com/hu/allasok/kulso/1647) – remote · **75**
 
 ## SEARADAR (5)
 
@@ -2803,7 +2803,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Senior Enterprise Architect l European Commission - Remote in EU](https://haszno.com/hu/allasok/kulso/567841) – remote · **80**
+- [Senior Enterprise Architect l European Commission - Remote in EU](https://haszno.com/hu/allasok/kulso/567841) – remote · **78**
 - [Service Delivery Manager – European Institutions \| Remote (EU)](https://haszno.com/hu/allasok/kulso/551693) – remote · **80**
 - [Lead Business Analyst - Near site - Brussels / Luxembourg - European Commission](https://haszno.com/hu/allasok/kulso/492614) – remote · **76**
 - [Lead test automation specialist - Near site - Brussels / Luxembourg - European C](https://haszno.com/hu/allasok/kulso/483582) – remote · **76**
@@ -4171,12 +4171,12 @@ Haszno Score: **71**/100
 
 ## The Studio (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/501827) – remote · **77**
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/470966) – remote · **76**
 - [Graduate Sales &amp; Supply Chain Intern](https://haszno.com/hu/allasok/kulso/386294) – remote · **78**
-- [Junior Sourcing Representative (Europe)](https://haszno.com/hu/allasok/kulso/63) – remote · **70**
+- [Junior Sourcing Representative (Europe)](https://haszno.com/hu/allasok/kulso/63) – remote · **65**
 
 ## The Winter Companies (1)
 
@@ -4907,10 +4907,10 @@ Haszno Score: **74**/100
 
 ## Vetric (2)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Mobile Researchers - EMEA](https://haszno.com/hu/allasok/kulso/494017) – remote · **79**
-- [Mobile Reverse Engineer - EMEA](https://haszno.com/hu/allasok/kulso/31) – remote · **72**
+- [Mobile Researchers - EMEA](https://haszno.com/hu/allasok/kulso/494017) – remote · **74**
+- [Mobile Reverse Engineer - EMEA](https://haszno.com/hu/allasok/kulso/31) – remote · **67**
 
 ## Vetto (1)
 
@@ -5358,7 +5358,7 @@ Haszno Score: **77**/100
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/677190) – remote · **81**
 - [SAP R2R IT Demand](https://haszno.com/hu/allasok/kulso/650376) – remote · **83**
 - [Senior Roaming Engineer](https://haszno.com/hu/allasok/kulso/567846) – remote · **79**
-- [Network Deployment &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/567840) – remote · **81**
+- [Network Deployment &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/567840) – remote · **79**
 - [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/551694) – remote · **79**
 - [Market Services Customer Technical Project Manager](https://haszno.com/hu/allasok/kulso/538196) – remote · **81**
 - [Senior PHP Symfony Developer](https://haszno.com/hu/allasok/kulso/531870) – remote · **76**
@@ -5829,7 +5829,7 @@ Haszno Score: **80**/100
 
 ## Аrctic7 (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [⚪️ Software Architect — Network Router OS (Unix)](https://haszno.com/hu/allasok/kulso/330162) – remote · **73**
+- [⚪️ Software Architect — Network Router OS (Unix)](https://haszno.com/hu/allasok/kulso/330162) – remote · **68**
 - [🟢 Linux Systems Software Engineer](https://haszno.com/hu/allasok/kulso/327566) – remote · **69**

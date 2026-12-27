@@ -204,9 +204,9 @@ Haszno Score: **73**/100
 
 ## Butopêa (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Purchasing Manager – Toys Department \| Collaborating with Disney and Other Major Licensed Brands](https://haszno.com/hu/allasok/kulso/645977) – Budapest · **73**
+- [Purchasing Manager – Toys Department \| Collaborating with Disney and Other Major Licensed Brands](https://haszno.com/hu/allasok/kulso/645977) – Budapest · **68**
 
 ## Cabtec Kft. (2)
 
@@ -225,9 +225,9 @@ Haszno Score: **83**/100
 
 ## CATL Debrecen (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – Debrecen · **76**
+- [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – Debrecen · **78**
 
 ## CEVA Logistics (3)
 
@@ -272,9 +272,9 @@ Haszno Score: **69**/100
 
 ## Darwin Recruitment (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Transport/Logistics (Turkish) - Hungary](https://haszno.com/hu/allasok/kulso/643066) – Budapest · remote · **78**
+- [Transport/Logistics (Turkish) - Hungary](https://haszno.com/hu/allasok/kulso/643066) – Budapest · remote · **73**
 
 ## Decathlon (1)
 
@@ -1031,11 +1031,11 @@ Haszno Score: **72**/100
 
 ## MOL Group (4)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **80**
-- [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **80**
-- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/610149) – Budapest · **73**
+- [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **82**
+- [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **82**
+- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/610149) – Budapest · **75**
 - [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **75**
 
 ## Momax (1)
@@ -1116,9 +1116,9 @@ Haszno Score: **79**/100
 
 ## Omterra (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Targoncás (4 műszak) - XV. kerület](https://haszno.com/hu/allasok/kulso/694398) – Budapest · **82**
+- [Targoncás (4 műszak) - XV. kerület](https://haszno.com/hu/allasok/kulso/694398) – Budapest · **84**
 
 ## Orbico Hungary Kft. (1)
 
@@ -1479,11 +1479,11 @@ Haszno Score: **81**/100
 
 ## VÖRÖSKŐ Kft. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [ÁRUHÁZI RAKTÁROS (WORLD MALL)](https://haszno.com/hu/allasok/kulso/502985) – Hungary · **72**
 - [Áruátvevő-árukiadó (1 műszakos)](https://haszno.com/hu/allasok/kulso/500511) – Hungary · **72**
-- [FUVARSZERVEZŐ ADMINISZTRÁTOR](https://haszno.com/hu/allasok/kulso/494642) – Hungary · **72**
+- [FUVARSZERVEZŐ ADMINISZTRÁTOR](https://haszno.com/hu/allasok/kulso/494642) – Hungary · **67**
 
 ## Wewalka Kft. (1)
 

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,057 open jobs · 2,642 companies · Haszno Score 73/100 · 🆕 202 new in 24 h
+12,079 open jobs · 2,648 companies · Haszno Score 73/100 · 🆕 223 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -371,7 +371,7 @@ Haszno Score: **65**/100
 Haszno Score: **69**/100
 
 - [Gymnasielärare i design och bild till teknikprogrammet Polhemsskolan](https://haszno.com/hu/allasok/kulso/640470) – Gävle · **74**
-- [Elevassistent till Ulvsäterskolan](https://haszno.com/hu/allasok/kulso/633018) – Gävle · **74**
+- [Elevassistent till Ulvsäterskolan](https://haszno.com/hu/allasok/kulso/633018) – Gävle · **69**
 - [Stödassistent till Vuxenkortids LSS](https://haszno.com/hu/allasok/kulso/590168) – Gävle · **69**
 - [Yrkeslärare till VVS- och Fastighetsprogrammet Polhemsskolan](https://haszno.com/hu/allasok/kulso/583786) – Gävle · **69**
 - [Skoladministratör till anpassad grundskola](https://haszno.com/hu/allasok/kulso/580583) – Gävle · **69**
@@ -419,9 +419,9 @@ Haszno Score: **76**/100
 
 ## Gekås Ullared AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Quality &amp; Compliance Assistent till Gekås Ullared](https://haszno.com/hu/allasok/kulso/633022) – Falkenberg · **80**
+- [Quality &amp; Compliance Assistent till Gekås Ullared](https://haszno.com/hu/allasok/kulso/633022) – Falkenberg · **75**
 - [Vår- och sommarjobb 2027\: Restaurangmedarbetare till Gekås](https://haszno.com/hu/allasok/kulso/575674) – Falkenberg · **75**
 
 ## Gemkom Engineering and Machinery Filial (1)
@@ -613,10 +613,11 @@ Haszno Score: **80**/100
 - [Assistent sökes till man i Hägersten - Extra jobb](https://haszno.com/hu/allasok/kulso/541292) – Stockholm · **80**
 - [Personlig assistent sökes till aktiv kille i Nacka](https://haszno.com/hu/allasok/kulso/541265) – Nacka · **80**
 
-## God Assistans i Norr AB (5)
+## God Assistans i Norr AB (6)
 
 Haszno Score: **82**/100
 
+- [Personliga assistenter- dubbelassistans dygnet runt](https://haszno.com/hu/allasok/kulso/744329) – Skellefteå · **82** · 🆕
 - [Vi söker en personlig assistent som har kunskap om autism](https://haszno.com/hu/allasok/kulso/632628) – Skellefteå · **82**
 - [Personlig assistent till en aktiv 11-årig kille i Gnarp](https://haszno.com/hu/allasok/kulso/583913) – Nordanstig · **82**
 - [Personlig assistent till en aktiv 11-årig kille i Gnarp](https://haszno.com/hu/allasok/kulso/583906) – Sundsvall · **82**
@@ -1325,6 +1326,12 @@ Haszno Score: **75**/100
 
 - [Receptionist Höör / Hörby](https://haszno.com/hu/allasok/kulso/542407) – Höör · **75**
 
+## Hammar &amp; Co Handel AB (1)
+
+Haszno Score: **75**/100
+
+- [Kassapersonal](https://haszno.com/hu/allasok/kulso/744340) – Malmö · **75** · 🆕
+
 ## Hammarbygruppen vård omsorg AB (1)
 
 Haszno Score: **70**/100
@@ -2006,9 +2013,9 @@ Haszno Score: **66**/100
 
 ## HR-Utveckling Dalarna AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Vi söker Truckförare till vår samarbetspartner i Falun](https://haszno.com/hu/allasok/kulso/633052) – Falun · **77**
+- [Vi söker Truckförare till vår samarbetspartner i Falun](https://haszno.com/hu/allasok/kulso/633052) – Falun · **72**
 
 ## HRM Affärsutveckling i Stockholm AB (5)
 
@@ -2171,9 +2178,9 @@ Haszno Score: **64**/100
 
 ## Husläkarna i Linköping AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Kurator med KBT-kompetens/rehabsamordnare](https://haszno.com/hu/allasok/kulso/633045) – Linköping · **77**
+- [Kurator med KBT-kompetens/rehabsamordnare](https://haszno.com/hu/allasok/kulso/633045) – Linköping · **72**
 
 ## Husova Fastighet AB (1)
 
@@ -2380,10 +2387,10 @@ Haszno Score: **78**/100
 - [Maskinoperatör till StegoPlast](https://haszno.com/hu/allasok/kulso/634679) – Nyköping · **82**
 - [Snickare sökes till prefabproduktion](https://haszno.com/hu/allasok/kulso/634614) – Alingsås · **82**
 - [Vi växer i Kristianstad- bli vår nya rekryterare](https://haszno.com/hu/allasok/kulso/634578) – Kristianstad · **82**
-- [Kantpressare i Vänersborg](https://haszno.com/hu/allasok/kulso/633021) – Vänersborg · **82**
-- [OFAB söker manuellsvarvare](https://haszno.com/hu/allasok/kulso/633016) – Orust · **82**
-- [CNC-svarvare till växande industriföretag i Lidköping](https://haszno.com/hu/allasok/kulso/633015) – Lidköping · **82**
-- [CNC-operatörer nattskift](https://haszno.com/hu/allasok/kulso/633011) – Lidköping · **82**
+- [Kantpressare i Vänersborg](https://haszno.com/hu/allasok/kulso/633021) – Vänersborg · **77**
+- [OFAB söker manuellsvarvare](https://haszno.com/hu/allasok/kulso/633016) – Orust · **77**
+- [CNC-svarvare till växande industriföretag i Lidköping](https://haszno.com/hu/allasok/kulso/633015) – Lidköping · **77**
+- [CNC-operatörer nattskift](https://haszno.com/hu/allasok/kulso/633011) – Lidköping · **77**
 - [Printeroperatör till Finspång](https://haszno.com/hu/allasok/kulso/632917) – Finspång · **82**
 - [Mekaniker](https://haszno.com/hu/allasok/kulso/632868) – Örebro · **82**
 - [Maskinoperatör till Pulverevakuering/tvätt](https://haszno.com/hu/allasok/kulso/632829) – Finspång · **82**
@@ -2828,10 +2835,10 @@ Haszno Score: **75**/100
 
 ## ISS Facility Services AB (6)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Lokalvårdare till ISS i Kiruna](https://haszno.com/hu/allasok/kulso/636301) – Kiruna · **82**
-- [Lokalvårdare till ISS i Boden](https://haszno.com/hu/allasok/kulso/632998) – Boden · **82**
+- [Lokalvårdare till ISS i Boden](https://haszno.com/hu/allasok/kulso/632998) – Boden · **77**
 - [Besök och leveransmottagare](https://haszno.com/hu/allasok/kulso/607838) – Malmö · **77**
 - [Lokalvårdare till ISS i Umeå](https://haszno.com/hu/allasok/kulso/607364) – Umeå · **77**
 - [Lokalvårdare Rena rum städning till ISS i Umeå](https://haszno.com/hu/allasok/kulso/607327) – Umeå · **77**
@@ -2933,10 +2940,10 @@ Haszno Score: **62**/100
 
 ## Järfälla kommun (12)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Vikariat barnskötare till Fjällens föskola](https://haszno.com/hu/allasok/kulso/633071) – Järfälla · **69**
-- [Speciallärare, anpassad grundskola, Tallbohovskolan](https://haszno.com/hu/allasok/kulso/633036) – Järfälla · **74**
+- [Speciallärare, anpassad grundskola, Tallbohovskolan](https://haszno.com/hu/allasok/kulso/633036) – Järfälla · **69**
 - [Kvalitetschef](https://haszno.com/hu/allasok/kulso/632759) – Järfälla · **74**
 - [Verksamhetschefer till vård- och omsorgsboenden i Järfälla kommun](https://haszno.com/hu/allasok/kulso/615343) – Järfälla · **69**
 - [Gruppledare till mottagningsenheten Barn och unga](https://haszno.com/hu/allasok/kulso/587030) – Järfälla · **69**
@@ -3029,9 +3036,9 @@ Haszno Score: **64**/100
 
 ## JOAB Försäljnings Aktiebolag (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Operativ Inköpare](https://haszno.com/hu/allasok/kulso/633039) – Göteborg · **69**
+- [Operativ Inköpare](https://haszno.com/hu/allasok/kulso/633039) – Göteborg · **64**
 
 ## Job Solution Sweden Consulting AB (2)
 
@@ -4980,64 +4987,65 @@ Haszno Score: **79**/100
 - [Quality Assurance Manager](https://haszno.com/hu/allasok/kulso/541596) – Göteborg · **77**
 - [Quality &amp; Compliance Coordinator](https://haszno.com/hu/allasok/kulso/541344) – Göteborg · **77**
 
-## Lernia Bemanning AB (54)
+## Lernia Bemanning AB (55)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Sommarjobb \| Produktion &amp; Lager \| Roxtec \| Karlskrona/Ronneby](https://haszno.com/hu/allasok/kulso/701201) – Karlskrona · **80**
-- [Produktionsplanerare inom tillverkning \| Lernia \| Piteå](https://haszno.com/hu/allasok/kulso/638796) – Piteå · **82**
-- [CNC-operatör \| Lernia \| Vetlanda](https://haszno.com/hu/allasok/kulso/634623) – Vetlanda · **82**
-- [Skiftledare \| Lernia \| Halmstad](https://haszno.com/hu/allasok/kulso/632937) – Halmstad · **82**
-- [Mekaniker till Anrikningsverket i Boliden](https://haszno.com/hu/allasok/kulso/632757) – Skellefteå · **82**
-- [CNC-operatör \| Lernia \| Falköping](https://haszno.com/hu/allasok/kulso/632705) – Skövde · **82**
-- [Robotsvetsare \| Lernia \| Falköping](https://haszno.com/hu/allasok/kulso/632622) – Skövde · **82**
-- [Prooduktionsmedarbetare \| Lernia \| Oskarshamn](https://haszno.com/hu/allasok/kulso/632621) – Oskarshamn · **82**
-- [Snickare \| Lernia \| Vetlanda](https://haszno.com/hu/allasok/kulso/632620) – Vetlanda · **82**
-- [Spontanansökan \| Lernia \| Höglandet](https://haszno.com/hu/allasok/kulso/632619) – Vetlanda · **82**
-- [Industrilackerare \| Finish \| Storebro](https://haszno.com/hu/allasok/kulso/632618) – Vimmerby · **82**
-- [Underhållstekniker \| Lernia Bemanning \| Helsingborg](https://haszno.com/hu/allasok/kulso/615889) – Helsingborg · **77**
-- [CNC-operatör \| Lernia \| Ludvika](https://haszno.com/hu/allasok/kulso/615462) – Ludvika · **77**
-- [Svetsare \| Lernia \| Ludvika](https://haszno.com/hu/allasok/kulso/615461) – Ludvika · **77**
-- [Industriarbetare \| Lernia \| Ludvika](https://haszno.com/hu/allasok/kulso/615460) – Ludvika · **77**
-- [Kvalitetsspecialist (QMS) \| Lernia \| Vimmerby](https://haszno.com/hu/allasok/kulso/610691) – Vimmerby · **77**
-- [Produktionsplanerare \| Gnutti Carlo Group Sweden \| Södra Vi](https://haszno.com/hu/allasok/kulso/610690) – Vimmerby · **77**
-- [CNC-operatör \| Lernia \| Vimmerby](https://haszno.com/hu/allasok/kulso/610456) – Vimmerby · **77**
-- [Truckförare \| Lernia \| Vimmerby](https://haszno.com/hu/allasok/kulso/610455) – Vimmerby · **77**
-- [Operatör till FSW \| Hydro \| Finspång](https://haszno.com/hu/allasok/kulso/610454) – Finspång · **77**
-- [Produktionsmedarbetare \| Lernia \| Vimmerby](https://haszno.com/hu/allasok/kulso/610380) – Vimmerby · **77**
-- [HR-generalist \| Cibes Lift Group \| Gävle](https://haszno.com/hu/allasok/kulso/610301) – Gävle · **77**
-- [Lagerarbetare \| Lernia Bemanning \| Malmö](https://haszno.com/hu/allasok/kulso/608562) – Staffanstorp · **77**
-- [Packningsarbetare \| Lernia Bemanning &amp; Rekrytering \| Landskrona](https://haszno.com/hu/allasok/kulso/607991) – Landskrona · **77**
-- [Boliden söker Bergarbetare till Kristinebergsgruvan](https://haszno.com/hu/allasok/kulso/607707) – Skellefteå · **77**
-- [Mekaniker \| ES Power \| Örebro](https://haszno.com/hu/allasok/kulso/607196) – Örebro · **77**
-- [Instrument Technician \| Lernia Bemanning &amp; Rekrytering \| Västerås](https://haszno.com/hu/allasok/kulso/590219) – Västerås · **79**
-- [Electrical &amp; Automation Technician \| Lernia \| Västerås](https://haszno.com/hu/allasok/kulso/590218) – Västerås · **79**
-- [Produktionsarbetare \| Lernia \| Halmstad](https://haszno.com/hu/allasok/kulso/586790) – Halmstad · **77**
-- [Hjullastarchaufför\| Lernia \| Halmstad](https://haszno.com/hu/allasok/kulso/586594) – Halmstad · **77**
-- [Automation Engineer \| Lernia \| Skellefteå](https://haszno.com/hu/allasok/kulso/586593) – Skellefteå · **79**
-- [Inköpsadministratör \| Zeppelin \| Upplands Väsby](https://haszno.com/hu/allasok/kulso/586430) – Stockholm · **77**
-- [Maskinoperatör sökes till GCC Gasket Assembly på Alfa Laval](https://haszno.com/hu/allasok/kulso/586429) – Lund · **77**
-- [Montörer sökes till GCC Gasket Assembly på Alfa Laval](https://haszno.com/hu/allasok/kulso/586410) – Lund · **77**
-- [Mekaniker fasta anläggningar till Boliden Kankbergsgruvan](https://haszno.com/hu/allasok/kulso/584328) – Skellefteå · **77**
-- [Alfa Laval söker nu en maskinoperatör till GCC High Volume](https://haszno.com/hu/allasok/kulso/583846) – Lund · **77**
-- [Produktionsmedarbetare\| Lernia \| Landskrona](https://haszno.com/hu/allasok/kulso/583782) – Landskrona · **77**
-- [Alfa Laval söker lagermedarbetare till GCC Warehouse i Lund](https://haszno.com/hu/allasok/kulso/583734) – Lund · **77**
-- [Erfaren lagerarbetare med truckvana \| Lindab \| Piteå](https://haszno.com/hu/allasok/kulso/580306) – Piteå · **77**
-- [Rekryterare Talent Acquisition \| Lernia Bemanning &amp; Rekrytering \| Göteborg](https://haszno.com/hu/allasok/kulso/580112) – Göteborg · **77**
-- [Montör \| Lernia \| Kalmar](https://haszno.com/hu/allasok/kulso/578121) – Kalmar · **77**
-- [CNC-operatör \| Lernia \| Kalmar](https://haszno.com/hu/allasok/kulso/577823) – Kalmar · **77**
-- [LIA / Praktik inom Rekrytering &amp; Bemanning \| Lernia \| Oskarshamn / Vimmerby](https://haszno.com/hu/allasok/kulso/577755) – Oskarshamn · **77**
-- [Industriarbetare \| Lernia \| Växjö](https://haszno.com/hu/allasok/kulso/577697) – Växjö · **77**
-- [Industriarbetare \| Lernia \| Tingsryd](https://haszno.com/hu/allasok/kulso/577636) – Tingsryd · **77**
-- [Semestervikarier till Tarkett inom administration \| Lernia \| Ronneby](https://haszno.com/hu/allasok/kulso/552218) – Ronneby · **80**
-- [Semestervikarier till produktion och logistik Tarkett \| Lernia \| Ronneby](https://haszno.com/hu/allasok/kulso/552217) – Ronneby · **80**
-- [Boliden söker industrielektriker till Anrikningsverket](https://haszno.com/hu/allasok/kulso/542994) – Skellefteå · **75**
-- [Robotsvetsare \| Lernia \| Falköping](https://haszno.com/hu/allasok/kulso/542868) – Falköping · **75**
-- [Industrimedarbetare \| Lernia Bemanning &amp; Rekrytering \| Habo](https://haszno.com/hu/allasok/kulso/542812) – Habo · **75**
-- [CNC-operatör \| Lernia \| Falköping](https://haszno.com/hu/allasok/kulso/542628) – Falköping · **75**
-- [Boliden söker Automationstekniker till Kristinebergsgruvan](https://haszno.com/hu/allasok/kulso/542389) – Skellefteå · **75**
-- [Bemanningskonsulter \| Lernia Bemanning &amp; Rekrytering \| Helsingborg](https://haszno.com/hu/allasok/kulso/542087) – Helsingborg · **75**
-- [Industrimedarbetare \| Lernia \| Tidaholm](https://haszno.com/hu/allasok/kulso/541502) – Tidaholm · **75**
+- [Produktionsingenjör \| Lernia \| Umeå](https://haszno.com/hu/allasok/kulso/744341) – Umeå · **84** · 🆕
+- [Sommarjobb \| Produktion &amp; Lager \| Roxtec \| Karlskrona/Ronneby](https://haszno.com/hu/allasok/kulso/701201) – Karlskrona · **82**
+- [Produktionsplanerare inom tillverkning \| Lernia \| Piteå](https://haszno.com/hu/allasok/kulso/638796) – Piteå · **84**
+- [CNC-operatör \| Lernia \| Vetlanda](https://haszno.com/hu/allasok/kulso/634623) – Vetlanda · **84**
+- [Skiftledare \| Lernia \| Halmstad](https://haszno.com/hu/allasok/kulso/632937) – Halmstad · **84**
+- [Mekaniker till Anrikningsverket i Boliden](https://haszno.com/hu/allasok/kulso/632757) – Skellefteå · **84**
+- [CNC-operatör \| Lernia \| Falköping](https://haszno.com/hu/allasok/kulso/632705) – Skövde · **84**
+- [Robotsvetsare \| Lernia \| Falköping](https://haszno.com/hu/allasok/kulso/632622) – Skövde · **84**
+- [Prooduktionsmedarbetare \| Lernia \| Oskarshamn](https://haszno.com/hu/allasok/kulso/632621) – Oskarshamn · **84**
+- [Snickare \| Lernia \| Vetlanda](https://haszno.com/hu/allasok/kulso/632620) – Vetlanda · **84**
+- [Spontanansökan \| Lernia \| Höglandet](https://haszno.com/hu/allasok/kulso/632619) – Vetlanda · **84**
+- [Industrilackerare \| Finish \| Storebro](https://haszno.com/hu/allasok/kulso/632618) – Vimmerby · **84**
+- [Underhållstekniker \| Lernia Bemanning \| Helsingborg](https://haszno.com/hu/allasok/kulso/615889) – Helsingborg · **79**
+- [CNC-operatör \| Lernia \| Ludvika](https://haszno.com/hu/allasok/kulso/615462) – Ludvika · **79**
+- [Svetsare \| Lernia \| Ludvika](https://haszno.com/hu/allasok/kulso/615461) – Ludvika · **79**
+- [Industriarbetare \| Lernia \| Ludvika](https://haszno.com/hu/allasok/kulso/615460) – Ludvika · **79**
+- [Kvalitetsspecialist (QMS) \| Lernia \| Vimmerby](https://haszno.com/hu/allasok/kulso/610691) – Vimmerby · **79**
+- [Produktionsplanerare \| Gnutti Carlo Group Sweden \| Södra Vi](https://haszno.com/hu/allasok/kulso/610690) – Vimmerby · **79**
+- [CNC-operatör \| Lernia \| Vimmerby](https://haszno.com/hu/allasok/kulso/610456) – Vimmerby · **79**
+- [Truckförare \| Lernia \| Vimmerby](https://haszno.com/hu/allasok/kulso/610455) – Vimmerby · **79**
+- [Operatör till FSW \| Hydro \| Finspång](https://haszno.com/hu/allasok/kulso/610454) – Finspång · **79**
+- [Produktionsmedarbetare \| Lernia \| Vimmerby](https://haszno.com/hu/allasok/kulso/610380) – Vimmerby · **79**
+- [HR-generalist \| Cibes Lift Group \| Gävle](https://haszno.com/hu/allasok/kulso/610301) – Gävle · **79**
+- [Lagerarbetare \| Lernia Bemanning \| Malmö](https://haszno.com/hu/allasok/kulso/608562) – Staffanstorp · **79**
+- [Packningsarbetare \| Lernia Bemanning &amp; Rekrytering \| Landskrona](https://haszno.com/hu/allasok/kulso/607991) – Landskrona · **79**
+- [Boliden söker Bergarbetare till Kristinebergsgruvan](https://haszno.com/hu/allasok/kulso/607707) – Skellefteå · **79**
+- [Mekaniker \| ES Power \| Örebro](https://haszno.com/hu/allasok/kulso/607196) – Örebro · **79**
+- [Instrument Technician \| Lernia Bemanning &amp; Rekrytering \| Västerås](https://haszno.com/hu/allasok/kulso/590219) – Västerås · **81**
+- [Electrical &amp; Automation Technician \| Lernia \| Västerås](https://haszno.com/hu/allasok/kulso/590218) – Västerås · **81**
+- [Produktionsarbetare \| Lernia \| Halmstad](https://haszno.com/hu/allasok/kulso/586790) – Halmstad · **79**
+- [Hjullastarchaufför\| Lernia \| Halmstad](https://haszno.com/hu/allasok/kulso/586594) – Halmstad · **79**
+- [Automation Engineer \| Lernia \| Skellefteå](https://haszno.com/hu/allasok/kulso/586593) – Skellefteå · **81**
+- [Inköpsadministratör \| Zeppelin \| Upplands Väsby](https://haszno.com/hu/allasok/kulso/586430) – Stockholm · **79**
+- [Maskinoperatör sökes till GCC Gasket Assembly på Alfa Laval](https://haszno.com/hu/allasok/kulso/586429) – Lund · **79**
+- [Montörer sökes till GCC Gasket Assembly på Alfa Laval](https://haszno.com/hu/allasok/kulso/586410) – Lund · **79**
+- [Mekaniker fasta anläggningar till Boliden Kankbergsgruvan](https://haszno.com/hu/allasok/kulso/584328) – Skellefteå · **79**
+- [Alfa Laval söker nu en maskinoperatör till GCC High Volume](https://haszno.com/hu/allasok/kulso/583846) – Lund · **79**
+- [Produktionsmedarbetare\| Lernia \| Landskrona](https://haszno.com/hu/allasok/kulso/583782) – Landskrona · **79**
+- [Alfa Laval söker lagermedarbetare till GCC Warehouse i Lund](https://haszno.com/hu/allasok/kulso/583734) – Lund · **79**
+- [Erfaren lagerarbetare med truckvana \| Lindab \| Piteå](https://haszno.com/hu/allasok/kulso/580306) – Piteå · **79**
+- [Rekryterare Talent Acquisition \| Lernia Bemanning &amp; Rekrytering \| Göteborg](https://haszno.com/hu/allasok/kulso/580112) – Göteborg · **79**
+- [Montör \| Lernia \| Kalmar](https://haszno.com/hu/allasok/kulso/578121) – Kalmar · **79**
+- [CNC-operatör \| Lernia \| Kalmar](https://haszno.com/hu/allasok/kulso/577823) – Kalmar · **79**
+- [LIA / Praktik inom Rekrytering &amp; Bemanning \| Lernia \| Oskarshamn / Vimmerby](https://haszno.com/hu/allasok/kulso/577755) – Oskarshamn · **79**
+- [Industriarbetare \| Lernia \| Växjö](https://haszno.com/hu/allasok/kulso/577697) – Växjö · **79**
+- [Industriarbetare \| Lernia \| Tingsryd](https://haszno.com/hu/allasok/kulso/577636) – Tingsryd · **79**
+- [Semestervikarier till Tarkett inom administration \| Lernia \| Ronneby](https://haszno.com/hu/allasok/kulso/552218) – Ronneby · **82**
+- [Semestervikarier till produktion och logistik Tarkett \| Lernia \| Ronneby](https://haszno.com/hu/allasok/kulso/552217) – Ronneby · **82**
+- [Boliden söker industrielektriker till Anrikningsverket](https://haszno.com/hu/allasok/kulso/542994) – Skellefteå · **77**
+- [Robotsvetsare \| Lernia \| Falköping](https://haszno.com/hu/allasok/kulso/542868) – Falköping · **77**
+- [Industrimedarbetare \| Lernia Bemanning &amp; Rekrytering \| Habo](https://haszno.com/hu/allasok/kulso/542812) – Habo · **77**
+- [CNC-operatör \| Lernia \| Falköping](https://haszno.com/hu/allasok/kulso/542628) – Falköping · **77**
+- [Boliden söker Automationstekniker till Kristinebergsgruvan](https://haszno.com/hu/allasok/kulso/542389) – Skellefteå · **77**
+- [Bemanningskonsulter \| Lernia Bemanning &amp; Rekrytering \| Helsingborg](https://haszno.com/hu/allasok/kulso/542087) – Helsingborg · **77**
+- [Industrimedarbetare \| Lernia \| Tidaholm](https://haszno.com/hu/allasok/kulso/541502) – Tidaholm · **77**
 
 ## Lerums kommun (10)
 
@@ -5549,10 +5557,10 @@ Haszno Score: **70**/100
 
 ## Luftfartsverket (3)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Team Lead Flygsäkerhet (Systemsäkerhet)](https://haszno.com/hu/allasok/kulso/633029) – Svedala · **72**
-- [Leveransansvarig IT-handläggare](https://haszno.com/hu/allasok/kulso/633013) – Svedala · **72**
+- [Team Lead Flygsäkerhet (Systemsäkerhet)](https://haszno.com/hu/allasok/kulso/633029) – Svedala · **67**
+- [Leveransansvarig IT-handläggare](https://haszno.com/hu/allasok/kulso/633013) – Svedala · **67**
 - [AIM Operativ specialist](https://haszno.com/hu/allasok/kulso/541252) – Stockholm · **65**
 
 ## Luleå Hamn AB (1)
@@ -5821,14 +5829,14 @@ Haszno Score: **69**/100
 
 ## Lyten Ett AB (6)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Instrument Technician](https://haszno.com/hu/allasok/kulso/574483) – Skellefteå · **81**
-- [Quality Technician](https://haszno.com/hu/allasok/kulso/574482) – Skellefteå · **81**
-- [Quality Systems Engineer](https://haszno.com/hu/allasok/kulso/574481) – Skellefteå · **81**
-- [Automation Engineer](https://haszno.com/hu/allasok/kulso/574480) – Skellefteå · **79**
-- [Senior Production Quality Engineer](https://haszno.com/hu/allasok/kulso/574479) – Skellefteå · **79**
-- [Quality Control Engineer](https://haszno.com/hu/allasok/kulso/574478) – Skellefteå · **79**
+- [Instrument Technician](https://haszno.com/hu/allasok/kulso/574483) – Skellefteå · **79**
+- [Quality Technician](https://haszno.com/hu/allasok/kulso/574482) – Skellefteå · **79**
+- [Quality Systems Engineer](https://haszno.com/hu/allasok/kulso/574481) – Skellefteå · **79**
+- [Automation Engineer](https://haszno.com/hu/allasok/kulso/574480) – Skellefteå · **77**
+- [Senior Production Quality Engineer](https://haszno.com/hu/allasok/kulso/574479) – Skellefteå · **77**
+- [Quality Control Engineer](https://haszno.com/hu/allasok/kulso/574478) – Skellefteå · **77**
 
 ## m for solutions Holding AB (1)
 
@@ -5853,6 +5861,12 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Sales Manager Security and Defense](https://haszno.com/hu/allasok/kulso/638890) – Hofors · **77**
+
+## Madricki Vittles AB (1)
+
+Haszno Score: **77**/100
+
+- [TomToms Burrito](https://haszno.com/hu/allasok/kulso/744339) – Göteborg · **77** · 🆕
 
 ## Magelungen Utveckling AB (1)
 
@@ -5907,9 +5921,9 @@ Haszno Score: **67**/100
 
 ## Mälarenergi AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Elkraftsprojektör/beredare](https://haszno.com/hu/allasok/kulso/632999) – Västerås · **80**
+- [Elkraftsprojektör/beredare](https://haszno.com/hu/allasok/kulso/632999) – Västerås · **75**
 - [Affärsutvecklare inom koncernstrategi och utveckling](https://haszno.com/hu/allasok/kulso/615738) – Västerås · **75**
 
 ## Malmberg Energy AB (1)
@@ -6043,12 +6057,12 @@ Haszno Score: **66**/100
 
 ## Manpower Aktiebolag (9)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Maskinoperatör till ledande aktör inom färgindustrin \| Malmö](https://haszno.com/hu/allasok/kulso/700283) – Malmö · **72**
 - [Erfaren administratör till Ragn-Sells \| Skoghall, Värmland](https://haszno.com/hu/allasok/kulso/700282) – Karlstad · **72**
 - [Extrajobb inom lager till Blåkläder i Svenljunga \| Manpower](https://haszno.com/hu/allasok/kulso/700271) – Borås · **72**
-- [Affärsdriven kundservicemedarbetare \| Jämtkraft \| Östersund](https://haszno.com/hu/allasok/kulso/633056) – Östersund · **74**
+- [Affärsdriven kundservicemedarbetare \| Jämtkraft \| Östersund](https://haszno.com/hu/allasok/kulso/633056) – Östersund · **69**
 - [Operatörer till kund i Finspång \| Heltid](https://haszno.com/hu/allasok/kulso/632970) – Finspång · **74**
 - [Administratör \| Internationellt teknikföretag \| Linköping](https://haszno.com/hu/allasok/kulso/607987) – Linköping · **74**
 - [Supportkoordinator till internationellt företag \| Finspång](https://haszno.com/hu/allasok/kulso/586762) – Norrköping · **74**
@@ -6092,9 +6106,9 @@ Haszno Score: **67**/100
 
 ## Mark Bric Aktiebolag (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Produktionspersonal kvällsskift](https://haszno.com/hu/allasok/kulso/633034) – Lerum · **65**
+- [Produktionspersonal kvällsskift](https://haszno.com/hu/allasok/kulso/633034) – Lerum · **60**
 
 ## Markaryds kommun (1)
 
@@ -6684,25 +6698,3 @@ Haszno Score: **66**/100
 - [Rektor till Tillingeskolan](https://haszno.com/hu/allasok/kulso/607910) – Mönsterås · **67**
 - [Administratör förskola/fritidshem](https://haszno.com/hu/allasok/kulso/606731) – Mönsterås · **67**
 - [Lärare i svenska åk 7-9](https://haszno.com/hu/allasok/kulso/542116) – Mönsterås · **65**
-
-## Mörbylånga kommun (8)
-
-Haszno Score: **71**/100
-
-- [Sommarjobb 2027 \| Skådespelare/aktör \| Eketorps borg, Öland](https://haszno.com/hu/allasok/kulso/700880) – Mörbylånga · **72**
-- [Sommarjobb 2027 \| Butiks- och cafépersonal \| Eketorps borg, Öland](https://haszno.com/hu/allasok/kulso/700858) – Mörbylånga · **72**
-- [Sommarjobb 2027 \| Guide \| Eketorps borg, Öland](https://haszno.com/hu/allasok/kulso/700856) – Mörbylånga · **72**
-- [Semestervikarier till LSS-verksamhet, sommaren 2027](https://haszno.com/hu/allasok/kulso/700855) – Mörbylånga · **72**
-- [Sommarjobb för dig som är 16–17 år – gör skillnad för våra äldre!](https://haszno.com/hu/allasok/kulso/636424) – Mörbylånga · **69**
-- [Speciallärare mot svenska F-6 till Torslunda skola](https://haszno.com/hu/allasok/kulso/632910) – Mörbylånga · **74**
-- [Socialsekreterare inom ekonomiskt bistånd - gör skillnad med oss!](https://haszno.com/hu/allasok/kulso/575679) – Mörbylånga · **69**
-- [Fritidsledare till fritidsgårdssverksamheten i Mörbylånga kommun](https://haszno.com/hu/allasok/kulso/575656) – Mörbylånga · **69**
-
-## Mpya Finance AB (4)
-
-Haszno Score: **76**/100
-
-- [Redovisningschef till Biototal](https://haszno.com/hu/allasok/kulso/632666) – Linköping · **80**
-- [Senior Business Controller till Strömsholmen](https://haszno.com/hu/allasok/kulso/610315) – Tranås · **75**
-- [Ekonomiansvarig till producerande bolag i Kungälv](https://haszno.com/hu/allasok/kulso/607484) – Göteborg · **75**
-- [Redovisningsekonom till AB Sigfrid Stenberg i Jönköping](https://haszno.com/hu/allasok/kulso/543105) – Jönköping · **73**

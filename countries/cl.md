@@ -1,6 +1,6 @@
 # Chile
 
-23 open jobs · 14 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+23 open jobs · 14 companies · Haszno Score 70/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -70,7 +70,7 @@ Haszno Score: **74**/100
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707398) – Chile · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573392) – Chile · **72**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569130) – Chile · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569130) – Chile · **70**
 
 ## Perform (1)
 

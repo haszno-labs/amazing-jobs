@@ -1109,9 +1109,9 @@ Haszno Score: **75**/100
 
 ## EverQuote (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Director, Digital Agency Sales](https://haszno.com/hu/allasok/kulso/569174) – United States · **65**
+- [Director, Digital Agency Sales](https://haszno.com/hu/allasok/kulso/569174) – United States · **63**
 
 ## EVERSANA (3)
 
@@ -6901,9 +6901,9 @@ Haszno Score: **65**/100
 
 ## Independence Pet Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Telephony Architect](https://haszno.com/hu/allasok/kulso/569157) – United States · **65**
+- [Telephony Architect](https://haszno.com/hu/allasok/kulso/569157) – United States · **63**
 
 ## Independence Property Services, LLC (1)
 
@@ -11095,9 +11095,9 @@ Haszno Score: **65**/100
 
 ## Leggett &amp; Platt (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Sustainability Specialist (REMOTE, REMOTE, US)](https://haszno.com/hu/allasok/kulso/569179) – United States · **72**
+- [Sustainability Specialist (REMOTE, REMOTE, US)](https://haszno.com/hu/allasok/kulso/569179) – United States · **70**
 
 ## Legion (3)
 
@@ -12013,13 +12013,13 @@ Haszno Score: **67**/100
 
 ## Lyra Health (6)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [\[Contract\] Senior Fraud, Waste, and Abuse Operations Associate](https://haszno.com/hu/allasok/kulso/643370) – United States · **72**
 - [Director, Corporate Strategy](https://haszno.com/hu/allasok/kulso/643322) – United States · **72**
 - [Mental Health Therapist - Pediatric Experience - 1099 Contractor - Missouri](https://haszno.com/hu/allasok/kulso/582862) – United States · **72**
 - [Senior Actuary](https://haszno.com/hu/allasok/kulso/573399) – United States · **72**
-- [vIOP ASW Group Facilitator](https://haszno.com/hu/allasok/kulso/569122) – United States · **72**
+- [vIOP ASW Group Facilitator](https://haszno.com/hu/allasok/kulso/569122) – United States · **70**
 - [Data Integration Senior Associate](https://haszno.com/hu/allasok/kulso/504875) – United States · **70**
 
 ## Lyric, Inc. (1)

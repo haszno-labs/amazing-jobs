@@ -110,9 +110,9 @@ Haszno Score: **81**/100
 
 ## Garazs Varazs Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Budapest · **73**
+- [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Budapest · **71**
 
 ## Hungarocontrol Zrt. (1)
 

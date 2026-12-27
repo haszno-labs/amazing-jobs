@@ -221,10 +221,10 @@ Haszno Score: **75**/100
 
 ## MOL Group (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Group Compliance gyakornok](https://haszno.com/hu/allasok/kulso/740331) – Budapest · **78**
-- [AI Governance Expert](https://haszno.com/hu/allasok/kulso/673590) – Budapest · **82**
+- [Group Compliance gyakornok](https://haszno.com/hu/allasok/kulso/740331) – Budapest · **80**
+- [AI Governance Expert](https://haszno.com/hu/allasok/kulso/673590) – Budapest · **84**
 
 ## MŰISZ Iskolaszövetkezet (2)
 

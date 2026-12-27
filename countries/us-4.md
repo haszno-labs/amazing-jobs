@@ -406,9 +406,9 @@ Haszno Score: **66**/100
 
 ## Summit Tech Partners (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Founding Security Consultant](https://haszno.com/hu/allasok/kulso/569129) – United States · **65**
+- [Founding Security Consultant](https://haszno.com/hu/allasok/kulso/569129) – United States · **63**
 
 ## Summitt Forests Inc. (1)
 
@@ -1781,9 +1781,9 @@ Haszno Score: **71**/100
 
 ## The Medical College of Wisconsin, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Coding Practice Services Supervisor II](https://haszno.com/hu/allasok/kulso/569146) – United States · **73**
+- [Coding Practice Services Supervisor II](https://haszno.com/hu/allasok/kulso/569146) – United States · **71**
 
 ## The Metrolina Landscape Company (1)
 
@@ -1805,10 +1805,10 @@ Haszno Score: **70**/100
 
 ## The Ohio State University (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Sem Lecturer – Dept of Educational Studies/ ESSPED](https://haszno.com/hu/allasok/kulso/631205) – United States · **68**
-- [Senior Scheduling Coordinator](https://haszno.com/hu/allasok/kulso/569168) – United States · **68**
+- [Senior Scheduling Coordinator](https://haszno.com/hu/allasok/kulso/569168) – United States · **66**
 
 ## The Ordinary Fellow, LLC (1)
 
@@ -3599,10 +3599,10 @@ Haszno Score: **68**/100
 
 ## UOH UPS Inc (Ohio) (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Admin Assoc II Brokerage Tue-Fri 8a-430p Sat 7a-330p REMOTE LOCAL](https://haszno.com/hu/allasok/kulso/569199) – United States · **74**
-- [Admin Assoc II Brokerage Tue-Fri 9a-530p Sat 7a-330p REMOTE LOCAL](https://haszno.com/hu/allasok/kulso/569176) – United States · **76**
+- [Admin Assoc II Brokerage Tue-Fri 9a-530p Sat 7a-330p REMOTE LOCAL](https://haszno.com/hu/allasok/kulso/569176) – United States · **74**
 
 ## UpGuard (1)
 
@@ -3650,9 +3650,9 @@ Haszno Score: **70**/100
 
 ## US Cloud (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Desktop Administrator](https://haszno.com/hu/allasok/kulso/569136) – United States · **65**
+- [Desktop Administrator](https://haszno.com/hu/allasok/kulso/569136) – United States · **63**
 
 ## US Committee for Refugees and Immigrants (2)
 

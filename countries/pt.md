@@ -99,10 +99,10 @@ Haszno Score: **68**/100
 
 ## Critical Software (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Senior DevOps](https://haszno.com/hu/allasok/kulso/553957) – Portugalia · **74**
-- [Senior OT Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/552604) – Portugalia · **74**
+- [Senior OT Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/552604) – Portugalia · **69**
 
 ## Decskill (1)
 
@@ -129,7 +129,7 @@ Haszno Score: **72**/100
 
 - [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **76**
 - [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **74**
-- [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **74**
+- [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **69**
 - [EDP Professional Internship\_Sistemas Digitais e…](https://haszno.com/hu/allasok/kulso/622126) – Portugalia · **69**
 - [EDP Professional Internship\_Subestações-Engenharia Norte](https://haszno.com/hu/allasok/kulso/622120) – Portugalia · **69**
 - [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**

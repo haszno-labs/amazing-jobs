@@ -11,7 +11,7 @@
 Haszno Score: **70**/100
 
 - [Market Associate, Eastern US](https://haszno.com/hu/allasok/kulso/670977) – United States · **75**
-- [Associate Principal, Strategic Finance &amp; Analytics](https://haszno.com/hu/allasok/kulso/569159) – United States · **70**
+- [Associate Principal, Strategic Finance &amp; Analytics](https://haszno.com/hu/allasok/kulso/569159) – United States · **68**
 - [Market Coordinator, US East](https://haszno.com/hu/allasok/kulso/551508) – United States · **68**
 - [Account Executive, Sacramento](https://haszno.com/hu/allasok/kulso/533917) – United States · **68**
 
@@ -1179,9 +1179,9 @@ Haszno Score: **74**/100
 
 ## Metrea (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Airborne Sensor Operator (ASO), Aerial Firefighting Operations](https://haszno.com/hu/allasok/kulso/569165) – United States · **68**
+- [Airborne Sensor Operator (ASO), Aerial Firefighting Operations](https://haszno.com/hu/allasok/kulso/569165) – United States · **66**
 
 ## Metro Grounds Management, LLC (1)
 
@@ -3004,9 +3004,9 @@ Haszno Score: **65**/100
 
 ## Neolytix (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Fractional VP, Payer Contract Analytics](https://haszno.com/hu/allasok/kulso/569155) – United States · **68**
+- [Fractional VP, Payer Contract Analytics](https://haszno.com/hu/allasok/kulso/569155) – United States · **66**
 
 ## Neptune (1)
 
@@ -3112,9 +3112,9 @@ Haszno Score: **63**/100
 
 ## Network Connex (4)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Senior Project Manager - Data Center Infrastructure](https://haszno.com/hu/allasok/kulso/569135) – United States · **70**
+- [Senior Project Manager - Data Center Infrastructure](https://haszno.com/hu/allasok/kulso/569135) – United States · **68**
 - [Managing Director- Strategic Programs](https://haszno.com/hu/allasok/kulso/551514) – United States · **68**
 - [Senior RF Engineer – Small Cell &amp; DAS Deployment Support](https://haszno.com/hu/allasok/kulso/521292) – United States · **68**
 - [Marketing Specialist](https://haszno.com/hu/allasok/kulso/389591) – United States · **65**
@@ -3761,9 +3761,9 @@ Haszno Score: **70**/100
 
 ## NPR (National Public Radio) (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Senior Manager, Network Philanthropy - Leadership Tier](https://haszno.com/hu/allasok/kulso/569160) – United States · **68**
+- [Senior Manager, Network Philanthropy - Leadership Tier](https://haszno.com/hu/allasok/kulso/569160) – United States · **66**
 - [Senior Manager, Network Philanthropy - Collaboration, Music and Membership Tiers](https://haszno.com/hu/allasok/kulso/551621) – United States · **66**
 
 ## NS Nursery LLC (1)
@@ -3831,7 +3831,7 @@ Haszno Score: **70**/100
 
 ## NVIDIA (17)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior Software Engineer, System Validation - EDA Infrastructure](https://haszno.com/hu/allasok/kulso/742918) – United States · **77** · 🆕
 - [Enterprise ISV Account Manager](https://haszno.com/hu/allasok/kulso/666492) – United States · **77**
@@ -3839,11 +3839,11 @@ Haszno Score: **72**/100
 - [Senior Package Layout Engineer - Hardware](https://haszno.com/hu/allasok/kulso/569206) – United States · **70**
 - [Senior HPC Storage Engineer - EDA Infrastructure](https://haszno.com/hu/allasok/kulso/569204) – United States · **70**
 - [Open Source Platform Architect](https://haszno.com/hu/allasok/kulso/569201) – United States · **70**
-- [Senior Compute Platform Engineer, LSF - EDA Infrastructure](https://haszno.com/hu/allasok/kulso/569185) – United States · **72**
-- [Senior ASIC Verification Engineer](https://haszno.com/hu/allasok/kulso/569171) – United States · **72**
-- [Senior Math Libraries Engineer - Direct Sparse Solvers](https://haszno.com/hu/allasok/kulso/569170) – United States · **72**
-- [CUDA Distribution Technical Product Manager](https://haszno.com/hu/allasok/kulso/569164) – United States · **72**
-- [Senior ASIC Design Verification Infrastructure and Tools Engineer – GPU](https://haszno.com/hu/allasok/kulso/569162) – United States · **72**
+- [Senior Compute Platform Engineer, LSF - EDA Infrastructure](https://haszno.com/hu/allasok/kulso/569185) – United States · **70**
+- [Senior ASIC Verification Engineer](https://haszno.com/hu/allasok/kulso/569171) – United States · **70**
+- [Senior Math Libraries Engineer - Direct Sparse Solvers](https://haszno.com/hu/allasok/kulso/569170) – United States · **70**
+- [CUDA Distribution Technical Product Manager](https://haszno.com/hu/allasok/kulso/569164) – United States · **70**
+- [Senior ASIC Design Verification Infrastructure and Tools Engineer – GPU](https://haszno.com/hu/allasok/kulso/569162) – United States · **70**
 - [Senior Technical Program Manager, Open-Source GPU Kernel Libraries](https://haszno.com/hu/allasok/kulso/513307) – United States · **70**
 - [Account Manager, Healthcare - MedTech](https://haszno.com/hu/allasok/kulso/509137) – United States · **70**
 - [Solutions Architect, Public Sector](https://haszno.com/hu/allasok/kulso/504789) – United States · **70**
@@ -9115,9 +9115,9 @@ Haszno Score: **77**/100
 
 ## RSI Security (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [RFP Writer (Commission-Only Contract)](https://haszno.com/hu/allasok/kulso/569149) – United States · **65**
+- [RFP Writer (Commission-Only Contract)](https://haszno.com/hu/allasok/kulso/569149) – United States · **63**
 
 ## RSK Farms (1)
 
@@ -9157,7 +9157,7 @@ Haszno Score: **72**/100
 
 - [Manager Internal Data Management Inspection Auditor](https://haszno.com/hu/allasok/kulso/675733) – United States · **77**
 - [Senior Manager, Requirements and Capabilities/Business Development – Strategic D](https://haszno.com/hu/allasok/kulso/582849) – United States · **72**
-- [Supplier Risk &amp; Cybersecurity Leader](https://haszno.com/hu/allasok/kulso/569153) – United States · **72**
+- [Supplier Risk &amp; Cybersecurity Leader](https://haszno.com/hu/allasok/kulso/569153) – United States · **70**
 - [Senior Manager, Change Management Program Engagement Lead](https://haszno.com/hu/allasok/kulso/509197) – United States · **70**
 - [Supply Chain Data Analyst](https://haszno.com/hu/allasok/kulso/504910) – United States · **70**
 
@@ -12142,9 +12142,9 @@ Haszno Score: **65**/100
 
 ## Stanford University (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Sr. Finance Manager](https://haszno.com/hu/allasok/kulso/569133) – United States · **65**
+- [Sr. Finance Manager](https://haszno.com/hu/allasok/kulso/569133) – United States · **63**
 
 ## Stanley Black &amp; Decker (2)
 

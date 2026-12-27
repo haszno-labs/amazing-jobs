@@ -246,10 +246,10 @@ Haszno Score: **70**/100
 
 ## Dél-Budai Tankerületi Központ (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/646010) – Budapest · **80**
-- [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/579449) – Budapest · **78**
+- [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/579449) – Budapest · **73**
 
 ## Dél-Pesti Tankerületi Központ (1)
 
@@ -457,12 +457,12 @@ Haszno Score: **85**/100
 
 ## Győri Tankerületi Központ (5)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **84**
 - [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **74**
 - [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **84**
-- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **82**
+- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **77**
 - [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **77**
 
 ## GYSEV Zrt. (1)
@@ -606,9 +606,9 @@ Haszno Score: **82**/100
 
 ## Közép-Pesti Tankerületi Központ (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/579448) – Budapest · **73**
+- [gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/579448) – Budapest · **68**
 
 ## Kpmg Hungaria Kft. (1)
 

@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-24 open jobs · 18 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+24 open jobs · 18 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -80,9 +80,9 @@ Haszno Score: **70**/100
 
 ## NVIDIA (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Solutions Architect - AI Factory, South Africa](https://haszno.com/hu/allasok/kulso/569195) – South Africa · **72**
+- [Solutions Architect - AI Factory, South Africa](https://haszno.com/hu/allasok/kulso/569195) – South Africa · **70**
 
 ## Parexel (1)
 

@@ -7065,10 +7065,11 @@ Haszno Score: **79**/100
 - [Supervízor / Supervízorka maloobchodných predajní](https://haszno.com/hu/allasok/kulso/585541) – Nitra · **77**
 - [Predavač/ka M+ M TABAK Kaufland Zlaté Moravce](https://haszno.com/hu/allasok/kulso/546754) – Továrenská, Zlaté Moravce · **80**
 
-## M1 PARTNERS, s.r.o. (3)
+## M1 PARTNERS, s.r.o. (4)
 
 Haszno Score: **81**/100
 
+- [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/744323) – Staviteľská 3, Bratislava · **82** · 🆕
 - [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/743128) – Staviteľská 3, Bratislava · **82** · 🆕
 - [Manažér rozvoja obchodu B2B \| Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/717174) – Staviteľská, Bratislava · **80**
 - [Manažér rozvoja obchodu B2B \| Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/710067) – Staviteľská, Bratislava · **80**

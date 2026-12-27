@@ -121,9 +121,9 @@ Haszno Score: **73**/100
 
 ## Client Server (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/625001) – Humanes de Madrid, Community of Madrid, Spain · remote · **76**
+- [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/625001) – Humanes de Madrid, Community of Madrid, Spain · remote · **71**
 - [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/613218) – Madrid, Community of Madrid, Spain · remote · **71**
 
 ## CloudPay (1)
@@ -424,7 +424,7 @@ Haszno Score: **73**/100
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Spain · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **70**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Spain · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Spain · **70**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Spain · **70**
 
 ## Moniepoint (1)

@@ -84,9 +84,9 @@ Haszno Score: **75**/100
 
 ## Chainguard (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/569182) – Netherlands · **72**
+- [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/569182) – Netherlands · **70**
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/538086) – Netherlands · **70**
 - [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/524901) – Netherlands · remote · **78**
 - [Enterprise Sales Engineer](https://haszno.com/hu/allasok/kulso/508445) – Netherlands · remote · **75**

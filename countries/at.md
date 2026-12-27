@@ -391,7 +391,7 @@ Haszno Score: **70**/100
 
 ## SPAR Österreich (122)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Samstagskraft Verkauf (m/w/d) Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/683123) – Austria · **76**
 - [Verkäufer Obst &amp; Gemüse (m/w/d) 10-30 Std./Wo -…](https://haszno.com/hu/allasok/kulso/683121) – Austria · **76**
@@ -493,7 +493,7 @@ Haszno Score: **74**/100
 - [Mitarbeiter Lebensmittel / Trockensortiment (m/w/d),…](https://haszno.com/hu/allasok/kulso/546661) – Austria · **74**
 - [Mitarbeiter Kassa (m/w/d), 20 Std./Woche, IM56](https://haszno.com/hu/allasok/kulso/546660) – Austria · **74**
 - [Verkäufer Allrounder (m/w/d) 15 bis 38,5 Std./Wo - SPAR…](https://haszno.com/hu/allasok/kulso/546659) – Austria · **74**
-- [Abteilungsleitung Obst und Gemüse (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/546483) – Austria · **74**
+- [Abteilungsleitung Obst und Gemüse (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/546483) – Austria · **69**
 - [Mitarbeiter Frischdienst (m/w/d), 38,5 Std./Woche, IM33](https://haszno.com/hu/allasok/kulso/546482) – Austria · **74**
 - [Mitarbeiter Wareneingang (m/w/d)](https://haszno.com/hu/allasok/kulso/546481) – Austria · **74**
 - [Mitarbeiter Rechnungswesen (m/w/d) 30 Std./Wo](https://haszno.com/hu/allasok/kulso/546480) – Austria · **72**
@@ -507,7 +507,7 @@ Haszno Score: **74**/100
 - [Mitarbeiter Verkauf Lebensmittel (m/w/d) 30 Std.-38,5…](https://haszno.com/hu/allasok/kulso/546471) – Austria · **72**
 - [Mitarbeiter Verkauf Feinkost (m/w/d) 15 bis 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/546470) – Austria · **72**
 - [Verkäufer Allrounder (m/w/d) 20-38,5 Std./Wo - SPAR Mattle,…](https://haszno.com/hu/allasok/kulso/546469) – Austria · **72**
-- [Mitarbeiter Frischdienst (m/w/d), 20 Std./Woche, IM33](https://haszno.com/hu/allasok/kulso/546468) – Austria · **74**
+- [Mitarbeiter Frischdienst (m/w/d), 20 Std./Woche, IM33](https://haszno.com/hu/allasok/kulso/546468) – Austria · **69**
 - [Mitarbeiter Security (m/w/d)](https://haszno.com/hu/allasok/kulso/546467) – Austria · **74**
 - [Mitarbeiter Frischdienst (m/w/d), Geringfügig Samstag, IM33](https://haszno.com/hu/allasok/kulso/546466) – Austria · **74**
 - [Koch (m/w/d), 40 Std./Woche, IM48G](https://haszno.com/hu/allasok/kulso/546465) – Austria · **74**
@@ -556,14 +556,14 @@ Haszno Score: **68**/100
 
 ## Voestalpine (21)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Mitarbeiter\:in Inside Sales (Bereich Other Industries)](https://haszno.com/hu/allasok/kulso/717446) – Austria · **76** · 🆕
 - [Jira und Confluence Cloud Expert\:in](https://haszno.com/hu/allasok/kulso/622058) – Austria · **71**
 - [Teamleitung Personalabrechnung](https://haszno.com/hu/allasok/kulso/622056) – Austria · **69**
 - [Mitarbeiter\:in Inside Sales (Segment Industrials)](https://haszno.com/hu/allasok/kulso/622055) – Austria · **69**
 - [IT-Manager\:in Competence Unit Digital Track Solutions](https://haszno.com/hu/allasok/kulso/622054) – Austria · **69**
-- [Mitarbeiter\:in Forschung &amp; Entwicklung Lagertechnik](https://haszno.com/hu/allasok/kulso/620132) – Austria · **69**
+- [Mitarbeiter\:in Forschung &amp; Entwicklung Lagertechnik](https://haszno.com/hu/allasok/kulso/620132) – Austria · **64**
 - [Study &amp; Work On-Site Support](https://haszno.com/hu/allasok/kulso/620130) – Austria · **69**
 - [SAP Authorization Expert (m/w/d)](https://haszno.com/hu/allasok/kulso/617944) – Austria · **71**
 - [Global Master Data Manager for BP Supplier &amp; Material…](https://haszno.com/hu/allasok/kulso/617943) – Austria · **69**

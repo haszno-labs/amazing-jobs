@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ie.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T20:11:47.230Z</updated>
+  <updated>2026-12-27T23:11:35.683Z</updated>
   <entry>
     <title>Agent Platform Engineer – The Clorox Company</title>
     <id>https://haszno.com/hu/allasok/kulso/739734</id>
@@ -77,6 +77,14 @@
     <published>2026-12-25T05:13:14.000Z</published>
     <updated>2026-12-25T05:13:14.000Z</updated>
     <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Machine Learning Engineer – Workday</title>
+    <id>https://haszno.com/hu/allasok/kulso/744903</id>
+    <link href="https://haszno.com/hu/allasok/kulso/744903"/>
+    <published>2026-12-25T00:00:00.000Z</published>
+    <updated>2026-12-25T00:00:00.000Z</updated>
+    <summary>Dublin, County Dublin, Ireland · remote · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Financial Crime Compliance Analyst – Trolley</title>
@@ -397,13 +405,5 @@
     <published>2026-12-17T11:05:51.000Z</published>
     <updated>2026-12-25T01:11:35.397Z</updated>
     <summary>remote · Haszno Score 71/100</summary>
-  </entry>
-  <entry>
-    <title>People Technology Analyst | Ireland| Remote – Grafana Labs</title>
-    <id>https://haszno.com/hu/allasok/kulso/491742</id>
-    <link href="https://haszno.com/hu/allasok/kulso/491742"/>
-    <published>2026-12-17T11:03:37.000Z</published>
-    <updated>2026-12-25T13:11:29.141Z</updated>
-    <summary>remote · Haszno Score 75/100</summary>
   </entry>
 </feed>

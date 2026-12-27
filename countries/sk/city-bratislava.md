@@ -1,13 +1,15 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,431 open jobs · 951 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
+2,433 open jobs · 952 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
+- [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/744323) – M1 PARTNERS, s.r.o. – Staviteľská 3, Bratislava · **82** · 🆕
+- [Business / System Analyst (Junior - Medior)](https://haszno.com/hu/allasok/kulso/744322) – ParkDots s.r.o. – Bratislava · **81** · 🆕
 - [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/743128) – M1 PARTNERS, s.r.o. – Staviteľská 3, Bratislava · **82** · 🆕
 - [AI lektor / AI lektorka (Claude, ChatGPT, automatizácie)](https://haszno.com/hu/allasok/kulso/739795) – Dataswans s. r. o. – Pribinova 25, Bratislava · **71** · 🆕
 - [Operátor VÝROBY (m/ž) - PO-PIA (7-15\:30 hod) - STABILITA](https://haszno.com/hu/allasok/kulso/739793) – Manuvia, a. s. – Bratislava · **76** · 🆕
@@ -3644,10 +3646,11 @@ Haszno Score: **78**/100
 - [Očný optik a optometrista v DUOS](https://haszno.com/hu/allasok/kulso/587226) – Eurovea, Pribinova, Bratislava · **77**
 - [Očný lekár - oftalmológ v DUOS](https://haszno.com/hu/allasok/kulso/555734) – Dunajská 3, Bratislava · **78**
 
-## M1 PARTNERS, s.r.o. (3)
+## M1 PARTNERS, s.r.o. (4)
 
 Haszno Score: **81**/100
 
+- [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/744323) – Staviteľská 3, Bratislava · **82** · 🆕
 - [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/743128) – Staviteľská 3, Bratislava · **82** · 🆕
 - [Manažér rozvoja obchodu B2B \| Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/717174) – Staviteľská, Bratislava · **80**
 - [Manažér rozvoja obchodu B2B \| Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/710067) – Staviteľská, Bratislava · **80**
@@ -4670,6 +4673,12 @@ Haszno Score: **75**/100
 Haszno Score: **67**/100
 
 - [Office Star\: Hľadá sa komunikatívny/a recepčný/á na plný úväzok](https://haszno.com/hu/allasok/kulso/548777) – Bratislava · **67**
+
+## ParkDots s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [Business / System Analyst (Junior - Medior)](https://haszno.com/hu/allasok/kulso/744322) – Bratislava · **81** · 🆕
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (2)
 

@@ -150,11 +150,11 @@ Haszno Score: **85**/100
 
 ## Győri Tankerületi Központ (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **84**
 - [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **74**
-- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **82**
+- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **77**
 
 ## Harmonia Alapfoku Muveszeti Iskola (3)
 

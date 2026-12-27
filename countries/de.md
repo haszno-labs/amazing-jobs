@@ -344,7 +344,7 @@ Haszno Score: **72**/100
 - [Executive Assistant to the Chief Executive Officer (CEO) -…](https://haszno.com/hu/allasok/kulso/617859) – Germania · **71**
 - [Workplace Services Commercial Management intern / working…](https://haszno.com/hu/allasok/kulso/617808) – Germania · **69**
 - [Executive Consultant (m/f/d) - Allianz Consulting - Life…](https://haszno.com/hu/allasok/kulso/617791) – Germania · **73**
-- [Working Student / Intern "IT Governance" (m/f/x)](https://haszno.com/hu/allasok/kulso/617790) – Germania · **73**
+- [Working Student / Intern "IT Governance" (m/f/x)](https://haszno.com/hu/allasok/kulso/617790) – Germania · **68**
 - [Senior Manager Acquisition &amp; Sales (m/f/d)](https://haszno.com/hu/allasok/kulso/617789) – Germania · **73**
 - [Werkstudent im Bereich Betriebliche Altersversorgung (m/w/d)](https://haszno.com/hu/allasok/kulso/617706) – Germania · **69**
 - [Intern (m/f/d) in Investment Management Property/Casualty](https://haszno.com/hu/allasok/kulso/617705) – Germania · **73**
@@ -787,12 +787,12 @@ Haszno Score: **74**/100
 
 ## Beiersdorf (20)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Ausbildung Fachkraft für Lagerlogistik (w/m/d) 2027](https://haszno.com/hu/allasok/kulso/618032) – Germania · **64**
-- [Ausbildung Mechatroniker (w/m/d) 2027](https://haszno.com/hu/allasok/kulso/618031) – Germania · **69**
+- [Ausbildung Mechatroniker (w/m/d) 2027](https://haszno.com/hu/allasok/kulso/618031) – Germania · **64**
 - [Ausbildung Maschinen- und Anlagenführer (w/m/d) 2027](https://haszno.com/hu/allasok/kulso/618027) – Germania · **64**
-- [Payroll Specialist (w/m/d)](https://haszno.com/hu/allasok/kulso/616144) – Germania · **69**
+- [Payroll Specialist (w/m/d)](https://haszno.com/hu/allasok/kulso/616144) – Germania · **64**
 - [Pharmareferent Dermatologie - Region Hamburg /…](https://haszno.com/hu/allasok/kulso/612849) – Germania · **72**
 - [Pharmareferent Dermatologie - Region Jena / Thüringen /…](https://haszno.com/hu/allasok/kulso/612848) – Germania · **72**
 - [Mitarbeiter/-in Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/610964) – Germania · **72**
@@ -1925,9 +1925,9 @@ Haszno Score: **54**/100
 
 ## easybill GmbH (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Senior People Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/569161) – Germany · **78**
+- [Senior People Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/569161) – Germany · **76**
 - [Senior People Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/508946) – Berlin, Remote · **77**
 
 ## ECOVIS (5)
@@ -2264,9 +2264,9 @@ Haszno Score: **76**/100
 
 ## Evora IT Solutions (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [SAP Cloud ERP Pre-Sales Consultant – Finance (m/w/d)](https://haszno.com/hu/allasok/kulso/569166) – Germany · **70**
+- [SAP Cloud ERP Pre-Sales Consultant – Finance (m/w/d)](https://haszno.com/hu/allasok/kulso/569166) – Germany · **68**
 
 ## EWERK GROUP (3)
 
@@ -2941,9 +2941,9 @@ Haszno Score: **65**/100
 
 ## HIA Bau GmbH (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Schreibkraft / Digitales Baubüro(m/w/d) \| Bundesweit](https://haszno.com/hu/allasok/kulso/569118) – Germany · **73**
+- [Schreibkraft / Digitales Baubüro(m/w/d) \| Bundesweit](https://haszno.com/hu/allasok/kulso/569118) – Germany · **71**
 
 ## Hilobyaktiia (3)
 
@@ -3035,9 +3035,9 @@ Haszno Score: **69**/100
 
 ## Hrmony GmbH (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Werkstudent User Support (m/w/d), 15 bis 20 Std./Woche, deutschlandweit im Home](https://haszno.com/hu/allasok/kulso/569152) – Germany · **65**
+- [Werkstudent User Support (m/w/d), 15 bis 20 Std./Woche, deutschlandweit im Home](https://haszno.com/hu/allasok/kulso/569152) – Germany · **63**
 - [Werkstudent User Support (m/w/d), 15 bis 20 Std./Woche, deutschlandweit im Home Office](https://haszno.com/hu/allasok/kulso/508938) – Berlin, Remote · **76**
 
 ## HSM Personalservice GmbH &amp;Co.KG (1)
@@ -3362,7 +3362,7 @@ Haszno Score: **71**/100
 - [Entwicklungsingenieur (m/w/d) Elektrotechnik /…](https://haszno.com/hu/allasok/kulso/616145) – Germania · **69**
 - [Manager (m/w/d) Strategy &amp; Transformation](https://haszno.com/hu/allasok/kulso/611057) – Germania · **74**
 - [Mitarbeiter Vertriebsinnendienst (m/w/d)](https://haszno.com/hu/allasok/kulso/611052) – Germania · **74**
-- [AI Platform &amp; Automation Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/610963) – Germania · **74**
+- [AI Platform &amp; Automation Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/610963) – Germania · **69**
 - [Global Portfolio Manager Digital Products (m/w/d) -…](https://haszno.com/hu/allasok/kulso/608998) – Germania · **74**
 - [Systemingenieur / Systems Engineer (m/w/d) –…](https://haszno.com/hu/allasok/kulso/555049) – Germania · **72**
 - [Praktikum Trainings- &amp; Eventmanagement in der Jungheinrich…](https://haszno.com/hu/allasok/kulso/549297) – Germania · **72**
@@ -4150,9 +4150,9 @@ Haszno Score: **78**/100
 
 ## Mobil ISC GmbH (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [IT - System Engineer – Citrix &amp; Virtual Workplace (m/w/d)](https://haszno.com/hu/allasok/kulso/569158) – Germany · **73**
+- [IT - System Engineer – Citrix &amp; Virtual Workplace (m/w/d)](https://haszno.com/hu/allasok/kulso/569158) – Germany · **71**
 
 ## Moby Digg GmbH (1)
 
@@ -4651,10 +4651,10 @@ Haszno Score: **72**/100
 
 ## notara GmbH (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Junior Product Engineer (m/w/d) TS, React, Next.js &amp; AI 100% Remote](https://haszno.com/hu/allasok/kulso/568903) – Berlin, Remote · **77**
-- [Engineering Lead (m/w/d) TS, React, Next.js &amp; AI 100% Remote](https://haszno.com/hu/allasok/kulso/568902) – Berlin, Remote · **77**
+- [Junior Product Engineer (m/w/d) TS, React, Next.js &amp; AI 100% Remote](https://haszno.com/hu/allasok/kulso/568903) – Berlin, Remote · **75**
+- [Engineering Lead (m/w/d) TS, React, Next.js &amp; AI 100% Remote](https://haszno.com/hu/allasok/kulso/568902) – Berlin, Remote · **75**
 
 ## NVIDIA (1)
 
@@ -6839,10 +6839,10 @@ Haszno Score: **75**/100
 
 ## viatolea (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Growth Marketing Manager (m/w/d) – Denken. Bauen. Wachsen.](https://haszno.com/hu/allasok/kulso/568920) – Nuremberg · **67**
-- [Full-Stack Entwickler (m/w/d) – Flutter &amp; Java \| KI-getriebene Softwareentwicklung](https://haszno.com/hu/allasok/kulso/568904) – Nuremberg · **67**
+- [Full-Stack Entwickler (m/w/d) – Flutter &amp; Java \| KI-getriebene Softwareentwicklung](https://haszno.com/hu/allasok/kulso/568904) – Nuremberg · **65**
 
 ## Viessmann (1)
 

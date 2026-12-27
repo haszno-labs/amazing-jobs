@@ -1,14 +1,15 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,524 open jobs · 2,093 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
+4,525 open jobs · 2,093 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – AUTO EXTRA – Zlaté Moravce · **71** · 🆕
+- [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/744323) – M1 PARTNERS, s.r.o. – Staviteľská 3, Bratislava · **82** · 🆕
 - [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/743128) – M1 PARTNERS, s.r.o. – Staviteľská 3, Bratislava · **82** · 🆕
 - [Vodič/ka nákladnej kontajnerovej dopravy, Dun. Streda a okolie do 50-100 km (čistá mzda od 1.400 EUR do 2.200 EUR)](https://haszno.com/hu/allasok/kulso/739797) – GROPO Slovakia, s. r. o. – Hlavná 45/62, Dunajská Streda · **71** · 🆕
 - [Obchodný zástupca / obchodná zástupkyňa MetLife – flexibilný čas a osobné zaškolenie](https://haszno.com/hu/allasok/kulso/739796) – MetLife Europe d.a.c., pobočka poisťovne z iného členského štátu – Slovakia · remote · **74** · 🆕
@@ -749,10 +750,10 @@ Haszno Score: **76**/100
 
 ## APLEND, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Prevádzkový/á manažér/ka Rezort Starý Smokovec](https://haszno.com/hu/allasok/kulso/579446) – Koliba Kamzík, Starý Smokovec, Vysoké Tatry · **77**
-- [Kuchár/ka v reštauráciach spoločbosti APLEND, Vysoké Tatry](https://haszno.com/hu/allasok/kulso/554498) – Vysoké Tatry · **80**
+- [Prevádzkový/á manažér/ka Rezort Starý Smokovec](https://haszno.com/hu/allasok/kulso/579446) – Koliba Kamzík, Starý Smokovec, Vysoké Tatry · **79**
+- [Kuchár/ka v reštauráciach spoločbosti APLEND, Vysoké Tatry](https://haszno.com/hu/allasok/kulso/554498) – Vysoké Tatry · **82**
 
 ## APO Lékárna s.r.o. (1)
 
@@ -7748,10 +7749,11 @@ Haszno Score: **80**/100
 
 - [Predavač/ka M+ M TABAK Kaufland Zlaté Moravce](https://haszno.com/hu/allasok/kulso/546754) – Továrenská, Zlaté Moravce · **80**
 
-## M1 PARTNERS, s.r.o. (1)
+## M1 PARTNERS, s.r.o. (2)
 
 Haszno Score: **82**/100
 
+- [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/744323) – Staviteľská 3, Bratislava · **82** · 🆕
 - [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/743128) – Staviteľská 3, Bratislava · **82** · 🆕
 
 ## MAČAJ, a.s. (1)

@@ -1,11 +1,12 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-390 open jobs · 227 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+392 open jobs · 228 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Dauch – Miskolc · **76** · 🆕
 - [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Unicredit Bank Zrt. – Pécs · **85** · 🆕
 - [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Unicredit Bank Zrt. – Tatabánya · **85** · 🆕
 - [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/735382) – Shapr3D – Budapest · **74** · 🆕
@@ -255,9 +256,9 @@ Haszno Score: **81**/100
 
 ## CATL Debrecen (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **69**
+- [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **71**
 
 ## Cfaa Kft. (1)
 
@@ -324,6 +325,12 @@ Haszno Score: **79**/100
 
 - [SAP Payroll/HR (Romanian) - Hungary](https://haszno.com/hu/allasok/kulso/663804) – Budapest · remote · **80**
 - [SAP FI/CO &amp; Finance Lead (Czech/Slovak)](https://haszno.com/hu/allasok/kulso/663235) – Budapest · remote · **78**
+
+## Dauch (1)
+
+Haszno Score: **76**/100
+
+- [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **76** · 🆕
 
 ## Delivery Hero (3)
 
@@ -967,9 +974,9 @@ Haszno Score: **81**/100
 
 ## MiniCRM Zrt. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Accountant - German Speaking (Austrian GAAP)](https://haszno.com/hu/allasok/kulso/645976) – Budapest · **84**
+- [Accountant - German Speaking (Austrian GAAP)](https://haszno.com/hu/allasok/kulso/645976) – Budapest · **79**
 
 ## Mkb Bank Nyrt (1)
 
@@ -983,14 +990,15 @@ Haszno Score: **72**/100
 
 - [Bérszámfejtő és társadalombiztosítási ügyintéző](https://haszno.com/hu/allasok/kulso/157243) – Budapest · **72**
 
-## MOL Group (4)
+## MOL Group (5)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Finance Business Partner](https://haszno.com/hu/allasok/kulso/735373) – Budapest · **78**
-- [Personal Assistant to Group DS Asset and Investment Management VP](https://haszno.com/hu/allasok/kulso/734134) – Budapest · **82**
+- [International Mobility Data and Finance Specialist](https://haszno.com/hu/allasok/kulso/744885) – Budapest · **84**
+- [Finance Business Partner](https://haszno.com/hu/allasok/kulso/735373) – Budapest · **80**
+- [Personal Assistant to Group DS Asset and Investment Management VP](https://haszno.com/hu/allasok/kulso/734134) – Budapest · **84**
 - [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/663951) – Budapest · **82**
-- [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/610154) – Budapest · **75**
+- [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/610154) – Budapest · **77**
 
 ## MŰISZ Iskolaszövetkezet (6)
 

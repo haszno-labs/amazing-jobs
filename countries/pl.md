@@ -113,7 +113,7 @@ Haszno Score: **73**/100
 - [Front-end Software Engineer 2 (React)](https://haszno.com/hu/allasok/kulso/544736) – Polonia · **74**
 - [Brand &amp; Display Advertising Solutions - Senior Manager](https://haszno.com/hu/allasok/kulso/543995) – Polonia · **72**
 - [Senior Manager, Product &amp; Engineering](https://haszno.com/hu/allasok/kulso/543781) – Polonia · **76**
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/543576) – Polonia · **74**
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/543576) – Polonia · **69**
 
 ## Appfire (1)
 
@@ -368,7 +368,7 @@ Haszno Score: **74**/100
 - [Elektromonter](https://haszno.com/hu/allasok/kulso/548914) – Polonia · **74**
 - [Maszynista (operator) urządzeń energetycznych](https://haszno.com/hu/allasok/kulso/548913) – Polonia · **74**
 - [Robotnik gospodarczo-transportowy - umowa na 1/2 etatu](https://haszno.com/hu/allasok/kulso/548912) – Polonia · **74**
-- [Elektromonter urządzeń telekomunikacyjnych](https://haszno.com/hu/allasok/kulso/548911) – Polonia · **74**
+- [Elektromonter urządzeń telekomunikacyjnych](https://haszno.com/hu/allasok/kulso/548911) – Polonia · **69**
 - [Elektromechanik pod ziemią](https://haszno.com/hu/allasok/kulso/548910) – Polonia · **74**
 - [Kierowca autobusu](https://haszno.com/hu/allasok/kulso/544985) – Polonia · **74**
 - [Elektrolizerowy metali nieżelaznych - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544981) – Polonia · **74**
@@ -414,7 +414,7 @@ Haszno Score: **69**/100
 
 ## LPP (110)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Księgowy / Księgowa GL](https://haszno.com/hu/allasok/kulso/663960) – Polonia · **74**
 - [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / Retail Park…](https://haszno.com/hu/allasok/kulso/645426) – Polonia · **74**
@@ -467,7 +467,7 @@ Haszno Score: **71**/100
 - [PO Kierownika - Kierowniczki Salonu / Sinsay / Galeria…](https://haszno.com/hu/allasok/kulso/618160) – Polonia · **69**
 - [Manager Logistyki Europy Centralnej](https://haszno.com/hu/allasok/kulso/618159) – Polonia · **69**
 - [Lider – Liderka Zmiany / Sinsay / Power Center /…](https://haszno.com/hu/allasok/kulso/617699) – Polonia · **69**
-- [Lider – Liderka Zmiany / Sinsay / Rondo Wiatraczna /…](https://haszno.com/hu/allasok/kulso/617482) – Polonia · **69**
+- [Lider – Liderka Zmiany / Sinsay / Rondo Wiatraczna /…](https://haszno.com/hu/allasok/kulso/617482) – Polonia · **64**
 - [Elektromechanik / Elektromechaniczka utrzymania ruchu](https://haszno.com/hu/allasok/kulso/617397) – Polonia · **69**
 - [Dekorator – Dekoratorka / Reserved / City Center /…](https://haszno.com/hu/allasok/kulso/617292) – Polonia · **69**
 - [Sprzedawca - Sprzedawczyni 0,5 etatu / House / Arkadia /…](https://haszno.com/hu/allasok/kulso/616232) – Polonia · **64**
@@ -739,7 +739,7 @@ Haszno Score: **71**/100
 - [Konsultantka / Konsultant Orange - Smart Store (Galeria…](https://haszno.com/hu/allasok/kulso/557213) – Polonia · **72**
 - [Konsultant / Konsultantka Orange - salon firmowy w Zabrzu…](https://haszno.com/hu/allasok/kulso/557211) – Polonia · **72**
 - [Director of IT Architecture and Quality Engineering](https://haszno.com/hu/allasok/kulso/555649) – Polonia · **74**
-- [Senior Product Manager/Managerka](https://haszno.com/hu/allasok/kulso/553955) – Polonia · **72**
+- [Senior Product Manager/Managerka](https://haszno.com/hu/allasok/kulso/553955) – Polonia · **67**
 - [Reporting &amp; Controlling Analyst with French](https://haszno.com/hu/allasok/kulso/548684) – Polonia · **74**
 - [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/548508) – Polonia · **72**
 - [Starszy Specjalista / Starsza Specjalistka ds. uzgodnień…](https://haszno.com/hu/allasok/kulso/548507) – Polonia · **72**

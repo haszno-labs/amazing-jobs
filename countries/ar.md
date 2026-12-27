@@ -122,9 +122,9 @@ Haszno Score: **65**/100
 
 ## Halker Consulting (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **70**
+- [Mechanical Engineer](https://haszno.com/hu/allasok/kulso/569148) – Argentina · **68**
 
 ## Halter (5)
 
@@ -287,9 +287,9 @@ Haszno Score: **75**/100
 
 ## The Ward Law Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **70**
+- [Personal Injury Senior Case Manager](https://haszno.com/hu/allasok/kulso/569143) – Argentina · **68**
 
 ## Tort Experts (1)
 

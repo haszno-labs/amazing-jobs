@@ -69,12 +69,12 @@ Haszno Score: **69**/100
 
 ## CATL Debrecen (4)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – Debrecen · **76**
-- [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **76**
-- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **71**
-- [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **69**
+- [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – Debrecen · **78**
+- [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **78**
+- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **73**
+- [Accountant](https://haszno.com/hu/allasok/kulso/558370) – Debrecen · **71**
 
 ## CEE Chamber (2)
 
@@ -166,9 +166,9 @@ Haszno Score: **67**/100
 
 ## Dtg Cement Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Telephelyvezető / Műszaki vezető – Debrecen](https://haszno.com/hu/allasok/kulso/571989) – Debrecen · **78**
+- [Telephelyvezető / Műszaki vezető – Debrecen](https://haszno.com/hu/allasok/kulso/571989) – Debrecen · **76**
 
 ## Ecofamily (1)
 

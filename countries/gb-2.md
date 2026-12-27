@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,609 open jobs · 1,083 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+4,609 open jobs · 1,083 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1969,7 +1969,7 @@ Haszno Score: **73**/100
 
 ## Turning Point (8)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Recovery Support Worker](https://haszno.com/hu/allasok/kulso/651130) – Bognor Regis · **74**
 - [Non-Medical Prescriber Nurse NMP](https://haszno.com/hu/allasok/kulso/608661) – Slough · **71**
@@ -1978,7 +1978,7 @@ Haszno Score: **73**/100
 - [Drug and Alcohol Client Advisor](https://haszno.com/hu/allasok/kulso/550061) – Manchester · **69**
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **71**
 - [Advanced Recovery Practitioner Co-occurring Conditions](https://haszno.com/hu/allasok/kulso/549107) – Norwich · **71**
-- [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **78**
+- [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **73**
 
 ## Twilio (3)
 

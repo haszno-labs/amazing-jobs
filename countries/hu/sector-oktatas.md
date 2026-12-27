@@ -79,9 +79,9 @@ Haszno Score: **67**/100
 
 ## CATL Debrecen (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **71**
+- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **73**
 
 ## Ceglédi Tankerületi Központ (1)
 
@@ -115,10 +115,10 @@ Haszno Score: **75**/100
 
 ## Dél-Budai Tankerületi Központ (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/646010) – Budapest · **80**
-- [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/579449) – Budapest · **78**
+- [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/579449) – Budapest · **73**
 
 ## Diakszempont Altalanos Iskola és Gimnazium (1)
 

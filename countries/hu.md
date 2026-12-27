@@ -1,21 +1,21 @@
 # Hungary – Magyarország
 
-4,487 open jobs · 1,797 companies · Haszno Score 77/100 · 🆕 82 new in 24 h
+4,491 open jobs · 1,797 companies · Haszno Score 77/100 · 🆕 84 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,593)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,591)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,618 | 28 |
+| [Budapest](hu/city-budapest.md) | 1,621 | 29 |
 | [Debrecen](hu/city-debrecen.md) | 114 |  |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 81 | 2 |
 | [Győr](hu/city-gyor.md) | 69 | 1 |
-| [Miskolc](hu/city-miskolc.md) | 68 | 2 |
+| [Miskolc](hu/city-miskolc.md) | 69 | 3 |
 | [Kecskemét](hu/city-kecskemet.md) | 52 |  |
 | [Budaörs](hu/city-budaors.md) | 50 | 2 |
 | [Szeged](hu/city-szeged.md) | 46 | 2 |
@@ -48,9 +48,9 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 611 |  |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 562 | 14 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 564 | 15 |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 450 | 6 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 390 | 6 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 392 | 7 |
 | [IT](hu/sector-it.md) | 381 | 8 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 374 | 8 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 351 | 5 |
@@ -70,8 +70,10 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 23 |  |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (82)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (84)
 
+- [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Dauch – Miskolc · **76** · 🆕
+- [ISO Dokumentációs Koordinátor](https://haszno.com/hu/allasok/kulso/744890) – Hoya Vision Care – Budapest · **78** · 🆕
 - [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – DEPT® – Budapest · **82** · 🆕
 - [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Sanofi – Miskolc · **80** · 🆕
 - [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Sanofi – Miskolc · **80** · 🆕
@@ -110,6 +112,4 @@
 - [DevOps &amp; Cloud Engineer](https://haszno.com/hu/allasok/kulso/740995) – Shiwaforce Com Zrt. – Budapest · **81** · 🆕
 - [Konténerizációs szakmai irányító](https://haszno.com/hu/allasok/kulso/740997) – Mbh Bank Nyrt. – Hungary · **80** · 🆕
 - [Expansion manager (f/m)](https://haszno.com/hu/allasok/kulso/740961) – Modivo Hungary Kft. – Hungary · **75** · 🆕
-- [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Unicredit Bank Zrt. – Tatabánya · **85** · 🆕
-- [Fiókvezető - Kaposvár](https://haszno.com/hu/allasok/kulso/741077) – Unicredit Bank Zrt. – Kaposvár · **85** · 🆕
-- … 42 more, marked 🆕 in [the company list](hu/companies.md)
+- … 44 more, marked 🆕 in [the company list](hu/companies.md)

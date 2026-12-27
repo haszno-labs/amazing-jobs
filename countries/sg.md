@@ -211,9 +211,9 @@ Haszno Score: **66**/100
 
 ## NVIDIA (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Solution Architect, AI Compute Engineer - NVIS](https://haszno.com/hu/allasok/kulso/569177) – Singapore · **72**
+- [Senior Solution Architect, AI Compute Engineer - NVIS](https://haszno.com/hu/allasok/kulso/569177) – Singapore · **70**
 
 ## OKX (1)
 

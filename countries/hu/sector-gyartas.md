@@ -279,15 +279,15 @@ Haszno Score: **65**/100
 
 ## Delego Szemelyzeti Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/572069) – Tatabánya · **73**
+- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/572069) – Tatabánya · **71**
 
 ## Denso Gyártó Magyarország Korlátolt Felelősségű Társaság (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **73**
+- [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **71**
 
 ## Diehl Aviation Hungary Kft. (1)
 
@@ -397,9 +397,9 @@ Haszno Score: **75**/100
 
 ## Firetron Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Projekt előkészítő mérnök](https://haszno.com/hu/allasok/kulso/193039) – Budapest · **70**
+- [Projekt előkészítő mérnök](https://haszno.com/hu/allasok/kulso/193039) – Budapest · **66**
 
 ## Flaar Mernoki Tervezo és Szolgáltató Kft. (1)
 
@@ -743,9 +743,9 @@ Haszno Score: **72**/100
 
 ## MOL Group (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Üzemviteli Operátor](https://haszno.com/hu/allasok/kulso/638155) – Gomba · **77**
+- [Üzemviteli Operátor](https://haszno.com/hu/allasok/kulso/638155) – Gomba · **79**
 
 ## Mossbau Építőipari Kft. (1)
 
@@ -785,9 +785,9 @@ Haszno Score: **70**/100
 
 ## Napfeny Paplan Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Textilipari műszaki szakértő, műszakvezető](https://haszno.com/hu/allasok/kulso/571988) – Bukkszenterzsebet · **73**
+- [Textilipari műszaki szakértő, műszakvezető](https://haszno.com/hu/allasok/kulso/571988) – Bukkszenterzsebet · **71**
 
 ## Nemzeti Adó- és Vámhivatal Dél-budapesti Adó-és Vámigazgatósága (1)
 
@@ -804,10 +804,10 @@ Haszno Score: **80**/100
 
 ## Omterra (2)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [CNC gépkezelő (4 műszakos munkarend) - 15.kerület](https://haszno.com/hu/allasok/kulso/694402) – Budapest · **82**
-- [CNC gépkezelő (3 műszakos munkarend) - XV.kerület](https://haszno.com/hu/allasok/kulso/661746) – Budapest · **82**
+- [CNC gépkezelő (4 műszakos munkarend) - 15.kerület](https://haszno.com/hu/allasok/kulso/694402) – Budapest · **84**
+- [CNC gépkezelő (3 műszakos munkarend) - XV.kerület](https://haszno.com/hu/allasok/kulso/661746) – Budapest · **84**
 
 ## Opus Cégcsoport (2)
 

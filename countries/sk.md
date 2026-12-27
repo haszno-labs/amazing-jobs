@@ -1,18 +1,18 @@
 # Slovakia – Szlovákia
 
-10,285 open jobs · 3,557 companies · Haszno Score 72/100 · 🆕 46 new in 24 h
+10,288 open jobs · 3,558 companies · Haszno Score 72/100 · 🆕 49 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,371)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,370)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,431 | 18 |
-| [Košice](sk/city-kosice.md) | 517 | 2 |
+| [Bratislava](sk/city-bratislava.md) | 2,433 | 20 |
+| [Košice](sk/city-kosice.md) | 518 | 3 |
 | [Nitra](sk/city-nitra.md) | 354 | 1 |
 | [Trnava](sk/city-trnava.md) | 272 | 1 |
 | [Žilina](sk/city-zilina.md) | 256 | 2 |
@@ -111,8 +111,8 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 357 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,524 | 14 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,062 | 5 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,525 | 15 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,063 | 6 |
 | [Marketing](sk/sector-marketing.md) | 847 | 4 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 714 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 529 | 2 |
@@ -122,7 +122,7 @@
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 286 | 6 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 239 | 1 |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 142 |  |
-| [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
+| [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 123 | 1 |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 113 |  |
 | [AI – MI](sk/sector-ai.md) | 59 | 2 |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 45 |  |
@@ -133,13 +133,16 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (46)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
 
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – AUTO EXTRA – Zlaté Moravce · **71** · 🆕
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Canonical – Košice · remote · **81** · 🆕
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
 - [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Bloomreach – Slovakia · remote · **78** · 🆕
+- [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/744323) – M1 PARTNERS, s.r.o. – Staviteľská 3, Bratislava · **82** · 🆕
+- [Business / System Analyst (Junior - Medior)](https://haszno.com/hu/allasok/kulso/744322) – ParkDots s.r.o. – Bratislava · **81** · 🆕
+- [prevádzkový/á pracovník/čka, hotel v centre Košíc](https://haszno.com/hu/allasok/kulso/744321) – APLEND, s.r.o. – Košice · **82** · 🆕
 - [Naberáme vo veľkom • vodič VZV-skladník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/743131) – STAJAN Slovakia, s.r.o. – Nové Mesto nad Váhom · **82** · 🆕
 - [Elektrikári hláste sa • kontrolór-tester • mzda od 1.970€/mesiac + stravné 6,98€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/743130) – STAJAN Slovakia, s.r.o. – Nové Mesto nad Váhom · **82** · 🆕
 - [Skladník - vodič m/ž](https://haszno.com/hu/allasok/kulso/743128) – M1 PARTNERS, s.r.o. – Staviteľská 3, Bratislava · **82** · 🆕
@@ -172,7 +175,4 @@
 - [Pridaj sa do tímu skladníkov s VZV v Nitre - stabilná práca!](https://haszno.com/hu/allasok/kulso/733881) – INDEX NOSLUŠ s.r.o. – Novozámocká 185A, Dolné Krškany, Nitra · **80** · 🆕
 - [Voľné víkendy a zárobok až 1 500 EUR\: Operátor/Zvárač v Kráľovej nad Váhom](https://haszno.com/hu/allasok/kulso/733880) – INDEX NOSLUŠ s.r.o. – Kráľová nad Váhom · **82** · 🆕
 - [Hľadáš zmenu? Nastavovač foriem - teamleader v Zavare s platom od 1 750 € a voľnými víkendami!](https://haszno.com/hu/allasok/kulso/733878) – INDEX NOSLUŠ s.r.o. – Zavar · **80** · 🆕
-- [Vodič VZV do moderného skladu (Chocholná - Velčice)\: Zárobok až 1 350 €, voľné víkendy a firemný autobus](https://haszno.com/hu/allasok/kulso/733876) – INDEX NOSLUŠ s.r.o. – Chocholná-Velčice · **82** · 🆕
-- [HR asistent/ka](https://haszno.com/hu/allasok/kulso/723782) – GoodWill Recruitment, s.r.o. – Košický kraj · **84** · 🆕
-- [Junior DWH pre ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/723781) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
-- … 6 more, marked 🆕 in [the company list](sk/companies.md)
+- … 9 more, marked 🆕 in [the company list](sk/companies.md)

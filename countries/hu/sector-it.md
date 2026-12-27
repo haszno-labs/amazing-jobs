@@ -926,11 +926,11 @@ Haszno Score: **71**/100
 
 ## MOL Group (3)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Senior Infastructure Architect - End user computing and enterprise infrasructure (laptop, mobile) O365](https://haszno.com/hu/allasok/kulso/710595) – Budapest · **80**
-- [Junior BI Developer](https://haszno.com/hu/allasok/kulso/686965) – Budapest · **78**
-- [MDM és Katalógus Menedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/610150) – Százhalombatta · **75**
+- [Senior Infastructure Architect - End user computing and enterprise infrasructure (laptop, mobile) O365](https://haszno.com/hu/allasok/kulso/710595) – Budapest · **82**
+- [Junior BI Developer](https://haszno.com/hu/allasok/kulso/686965) – Budapest · **80**
+- [MDM és Katalógus Menedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/610150) – Százhalombatta · **77**
 
 ## Mol It Digital Gbs Kft. (1)
 
@@ -1375,9 +1375,9 @@ Haszno Score: **91**/100
 
 ## Turbine (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/645974) – Budapest · **76**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/645974) – Budapest · **71**
 
 ## Tuxera (1)
 

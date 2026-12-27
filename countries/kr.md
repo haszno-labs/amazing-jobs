@@ -1,11 +1,12 @@
 # South Korea – Dél-Korea
 
-29 open jobs · 15 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+30 open jobs · 16 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [ML Engineer (Product)](https://haszno.com/hu/allasok/kulso/744910) – Toss – Seoul, South Korea · **69** · 🆕
 - [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/737369) – GitLab – South Korea · remote · **83** · 🆕
 - [Data Sales Director, South Korea](https://haszno.com/hu/allasok/kulso/737423) – ICEYE – South Korea · remote · **78** · 🆕
 
@@ -103,6 +104,12 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Military Operations Expert - Korean speaker](https://haszno.com/hu/allasok/kulso/529698) – South Korea · **70**
+
+## Toss (1)
+
+Haszno Score: **69**/100
+
+- [ML Engineer (Product)](https://haszno.com/hu/allasok/kulso/744910) – Seoul, South Korea · **69** · 🆕
 
 ## Welo Global (4)
 

@@ -1,12 +1,13 @@
 # Košice · Slovakia – Szlovákia
 
-517 open jobs · 249 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+518 open jobs · 250 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Canonical – Košice · remote · **81** · 🆕
+- [prevádzkový/á pracovník/čka, hotel v centre Košíc](https://haszno.com/hu/allasok/kulso/744321) – APLEND, s.r.o. – Košice · **82** · 🆕
 - [Vedúci úseku](https://haszno.com/hu/allasok/kulso/736489) – McDonald's – Košice · **64** · 🆕
 
 ## + AN CARGO s.r.o. (1)
@@ -90,6 +91,12 @@ Haszno Score: **71**/100
 
 - [Obchodný zástupca pre kamerové systémy](https://haszno.com/hu/allasok/kulso/582025) – Čárskeho, Košice · **72**
 - [Servisný technik pre inovatívne technológie](https://haszno.com/hu/allasok/kulso/581955) – Košice · **70**
+
+## APLEND, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [prevádzkový/á pracovník/čka, hotel v centre Košíc](https://haszno.com/hu/allasok/kulso/744321) – Košice · **82** · 🆕
 
 ## AQUA PRO EUROPE, a.s. (1)
 

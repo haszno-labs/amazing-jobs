@@ -487,9 +487,9 @@ Haszno Score: **78**/100
 
 ## MOL Group (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – Budapest · **80**
+- [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – Budapest · **82**
 
 ## Mol Nyrt. (1)
 

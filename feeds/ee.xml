@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ee.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T21:11:49.790Z</updated>
+  <updated>2026-12-27T23:11:35.683Z</updated>
   <entry>
     <title>Record POV videos at home, flexible schedule – Mindrift</title>
     <id>https://haszno.com/hu/allasok/kulso/738345</id>
@@ -21,6 +21,14 @@
     <published>2026-12-27T05:08:46.000Z</published>
     <updated>2026-12-27T05:08:46.000Z</updated>
     <summary>Estonia · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Noorsootöötaja – Tallinna Kesklinna Sotsiaalkeskus</title>
+    <id>https://haszno.com/hu/allasok/kulso/744324</id>
+    <link href="https://haszno.com/hu/allasok/kulso/744324"/>
+    <published>2026-12-27T00:00:00.000Z</published>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>Haszno Score 51/100</summary>
   </entry>
   <entry>
     <title>CNC - paigutuspingi operaator – Iron Baltic OÜ</title>
@@ -397,13 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>remote · Haszno Score 62/100</summary>
-  </entry>
-  <entry>
-    <title>Põltsamaa Kultuurikeskuse direktor – PÕLTSAMAA VALLAVALITSUS</title>
-    <id>https://haszno.com/hu/allasok/kulso/634755</id>
-    <link href="https://haszno.com/hu/allasok/kulso/634755"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Põltsamaa vald · Haszno Score 59/100</summary>
   </entry>
 </feed>

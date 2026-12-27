@@ -389,9 +389,9 @@ Haszno Score: **65**/100
 
 ## Orb Group (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Weekend Platform Support Engineer](https://haszno.com/hu/allasok/kulso/569188) – Mexico · **65**
+- [Weekend Platform Support Engineer](https://haszno.com/hu/allasok/kulso/569188) – Mexico · **63**
 
 ## Pactiv Evergreen (1)
 

@@ -69,11 +69,11 @@ Haszno Score: **72**/100
 
 ## Colruyt Group (30)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Chauffeur C Machelen](https://haszno.com/hu/allasok/kulso/670663) – Belgia · **74**
 - [Entrepreneur salarié chez Spar](https://haszno.com/hu/allasok/kulso/622090) – Belgia · **69**
-- [Reliability &amp; Maintenance Engineer](https://haszno.com/hu/allasok/kulso/618095) – Belgia · **69**
+- [Reliability &amp; Maintenance Engineer](https://haszno.com/hu/allasok/kulso/618095) – Belgia · **64**
 - [Menuisier/monteur](https://haszno.com/hu/allasok/kulso/618094) – Belgia · **67**
 - [Boucher (Nuit) Délidis Gierle](https://haszno.com/hu/allasok/kulso/616164) – Belgia · **69**
 - [Boucher Sint-Gillis-Waas](https://haszno.com/hu/allasok/kulso/556136) – Belgia · **72**
@@ -82,17 +82,17 @@ Haszno Score: **71**/100
 - [Head of Marketing](https://haszno.com/hu/allasok/kulso/555637) – Belgia · **72**
 - [Boucher Sint-Niklaas](https://haszno.com/hu/allasok/kulso/555045) – Belgia · **72**
 - [Boucher Temse](https://haszno.com/hu/allasok/kulso/555044) – Belgia · **72**
-- [Chef d'équipe](https://haszno.com/hu/allasok/kulso/552768) – Belgia · **70**
+- [Chef d'équipe](https://haszno.com/hu/allasok/kulso/552768) – Belgia · **65**
 - [Technicien de maintenance en chauffage](https://haszno.com/hu/allasok/kulso/552767) – Belgia · **72**
 - [Property Manager](https://haszno.com/hu/allasok/kulso/552764) – Belgia · **72**
 - [Service Engineer Ghislenghien](https://haszno.com/hu/allasok/kulso/552609) – Belgia · **72**
 - [Boucher Kalmthout](https://haszno.com/hu/allasok/kulso/552608) – Belgia · **72**
 - [Technicien frigoriste - collaborateur d'atelier](https://haszno.com/hu/allasok/kulso/552605) – Belgia · **72**
 - [Responsable de département Bree - Maaseik](https://haszno.com/hu/allasok/kulso/549660) – Belgia · **67**
-- [Collaborateur en magasin Maaseik](https://haszno.com/hu/allasok/kulso/549476) – Belgia · **72**
-- [Senior IT Project Manager Store Sales](https://haszno.com/hu/allasok/kulso/549475) – Belgia · **72**
-- [Reliability &amp; Maintenance Engineer Fine Food](https://haszno.com/hu/allasok/kulso/549474) – Belgia · **72**
-- [Collaborateur en magasin Hasselt](https://haszno.com/hu/allasok/kulso/549470) – Belgia · **72**
+- [Collaborateur en magasin Maaseik](https://haszno.com/hu/allasok/kulso/549476) – Belgia · **67**
+- [Senior IT Project Manager Store Sales](https://haszno.com/hu/allasok/kulso/549475) – Belgia · **67**
+- [Reliability &amp; Maintenance Engineer Fine Food](https://haszno.com/hu/allasok/kulso/549474) – Belgia · **67**
+- [Collaborateur en magasin Hasselt](https://haszno.com/hu/allasok/kulso/549470) – Belgia · **67**
 - [Collaborateur en magasin Vorst-Laakdal](https://haszno.com/hu/allasok/kulso/549469) – Belgia · **72**
 - [Vendeur en boucherie St-Trond](https://haszno.com/hu/allasok/kulso/549467) – Belgia · **72**
 - [Collaborateur en magasin Tongres](https://haszno.com/hu/allasok/kulso/549461) – Belgia · **72**
@@ -219,7 +219,7 @@ Haszno Score: **73**/100
 - [Director, Drug Product](https://haszno.com/hu/allasok/kulso/616089) – Belgia · **71**
 - [Director, Project Management](https://haszno.com/hu/allasok/kulso/610970) – Belgia · **74**
 - [VP Quality Operations Synthetics (BE/IE)](https://haszno.com/hu/allasok/kulso/610969) – Belgia · **76**
-- [Experienced Sterilization Validation Engineer](https://haszno.com/hu/allasok/kulso/610966) – Belgia · **74**
+- [Experienced Sterilization Validation Engineer](https://haszno.com/hu/allasok/kulso/610966) – Belgia · **69**
 - [IMFT Technical Product Manager](https://haszno.com/hu/allasok/kulso/556135) – Belgia · **74**
 - [Principal Engineer Reliability Engineering](https://haszno.com/hu/allasok/kulso/556134) – Belgia · **67**
 - [PhD Position – Molecular Interactions in Pharmaceutical…](https://haszno.com/hu/allasok/kulso/555047) – Belgia · **76**
