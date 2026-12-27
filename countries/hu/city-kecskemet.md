@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-59 open jobs · 38 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+52 open jobs · 33 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -88,12 +88,11 @@ Haszno Score: **78**/100
 
 - [Termelési adminisztrátor](https://haszno.com/hu/allasok/kulso/687657) – Kecskemét · **78**
 
-## Freudenberg Sealing Technologies Kft. (2)
+## Freudenberg Sealing Technologies Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **86**/100
 
 - [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Kecskemét · **86**
-- [Felületbevonó operátor](https://haszno.com/hu/allasok/kulso/107867) – Kecskemét · **67**
 
 ## Fuyao Glass Eastern Europe Kft. (2)
 
@@ -126,19 +125,6 @@ Haszno Score: **77**/100
 
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/676918) – Kecskemét · **77**
 
-## Kesz Ipari Technologiak Kft. (1)
-
-Haszno Score: **68**/100
-
-- [villanyszerelő](https://haszno.com/hu/allasok/kulso/484112) – Kecskemét · **68**
-
-## Leadec Kft. (2)
-
-Haszno Score: **71**/100
-
-- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/475697) – Kecskemét · **71**
-- [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/475696) – Kecskemét · **71**
-
 ## Lipoti Pekseg Kft. (1)
 
 Haszno Score: **78**/100
@@ -159,11 +145,11 @@ Haszno Score: **85**/100
 
 ## Mercedes-Benz Group (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/687709) – Kecskemét · **80**
-- [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/663279) – Kecskemét · **82**
-- [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Kecskemét · **77**
+- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/687709) – Kecskemét · **78**
+- [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/663279) – Kecskemét · **80**
+- [Transzferárazásért felelős szakértő](https://haszno.com/hu/allasok/kulso/526799) – Kecskemét · **75**
 
 ## Meta Hungary Kft. (2)
 
@@ -183,12 +169,6 @@ Haszno Score: **75**/100
 Haszno Score: **80**/100
 
 - [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Kecskemét · **80**
-
-## Pizza Forte Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Pizza készítő (konyhai dolgozó)](https://haszno.com/hu/allasok/kulso/475852) – Kecskemét · **71**
 
 ## Raiffeisen Bank Zrt. (1)
 
@@ -220,12 +200,6 @@ Haszno Score: **81**/100
 
 - [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **81**
 
-## Szucs Pal (1)
-
-Haszno Score: **60**/100
-
-- [Eladó (Kecskemét)](https://haszno.com/hu/allasok/kulso/484114) – Kecskemét · **60**
-
 ## Trenkwalder (6)
 
 Haszno Score: **74**/100
@@ -250,9 +224,3 @@ Haszno Score: **83**/100
 Haszno Score: **80**/100
 
 - [Toborzási gyakornok (WHC022378)](https://haszno.com/hu/allasok/kulso/659331) – Kecskemét · **80**
-
-## Zavita Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Gépkocsivezető-áruszállító](https://haszno.com/hu/allasok/kulso/484115) – Kecskemét · **68**

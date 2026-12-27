@@ -1,13 +1,12 @@
 # Komárom · Hungary – Magyarország
 
-18 open jobs · 9 companies · Haszno Score 81/100 · 🆕 2 new in 24 h
+18 open jobs · 9 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/703576) – Mav Palyamukodtetesi Zrt. – Komárom · **88** · 🆕
-- [Kitérő lakatos (pályamunkás)](https://haszno.com/hu/allasok/kulso/703585) – Mav Palyamukodtetesi Zrt. – Komárom · **88** · 🆕
 
 ## Civil Zrt. (1)
 
@@ -43,7 +42,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **88**/100
 
-- [Kitérő lakatos (pályamunkás)](https://haszno.com/hu/allasok/kulso/703585) – Komárom · **88** · 🆕
+- [Kitérő lakatos (pályamunkás)](https://haszno.com/hu/allasok/kulso/703585) – Komárom · **88**
 - [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/703576) – Komárom · **88** · 🆕
 
 ## Menton Jobs Kft. (2)

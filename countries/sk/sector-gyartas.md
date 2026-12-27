@@ -1,8 +1,14 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-458 open jobs · 270 companies · Haszno Score 73/100
+461 open jobs · 270 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Operátor/ka výroby s voľnými víkendmi \| Vráble](https://haszno.com/hu/allasok/kulso/733886) – INDEX NOSLUŠ s.r.o. – Vráble · **82** · 🆕
+- [Nový rok, lepšia mzda! Operátor výroby s voľnými víkendmi a dopravou ZADARM](https://haszno.com/hu/allasok/kulso/733884) – INDEX NOSLUŠ s.r.o. – Krakovany · **82** · 🆕
+- [Voľné víkendy a zárobok až 1 500 EUR\: Operátor/Zvárač v Kráľovej nad Váhom](https://haszno.com/hu/allasok/kulso/733880) – INDEX NOSLUŠ s.r.o. – Kráľová nad Váhom · **82** · 🆕
 
 ## A. MAMUT, s. r. o. (1)
 
@@ -643,10 +649,13 @@ Haszno Score: **73**/100
 
 - [Hľadáme CNC sústružníka](https://haszno.com/hu/allasok/kulso/595319) – Šebešťanová 255, Považská Bystrica · **73**
 
-## INDEX NOSLUŠ s.r.o. (10)
+## INDEX NOSLUŠ s.r.o. (13)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [Operátor/ka výroby s voľnými víkendmi \| Vráble](https://haszno.com/hu/allasok/kulso/733886) – Vráble · **82** · 🆕
+- [Nový rok, lepšia mzda! Operátor výroby s voľnými víkendmi a dopravou ZADARM](https://haszno.com/hu/allasok/kulso/733884) – Krakovany · **82** · 🆕
+- [Voľné víkendy a zárobok až 1 500 EUR\: Operátor/Zvárač v Kráľovej nad Váhom](https://haszno.com/hu/allasok/kulso/733880) – Kráľová nad Váhom · **82** · 🆕
 - [Nový rok, nový začiatok v automotive! Hľadáme operátora/ku výroby do Záborského.](https://haszno.com/hu/allasok/kulso/694343) – Záborské · **82**
 - [Production operator - component assembly - with secured accommodation](https://haszno.com/hu/allasok/kulso/591005) – Nitra · **75**
 - [Hľadáme operátorov registratúrneho strediska s VZV v Senci. Mzda 1400€.](https://haszno.com/hu/allasok/kulso/578254) – Senec · **80**
@@ -1272,7 +1281,7 @@ Haszno Score: **72**/100
 
 - [Hľadáme brigádnikov do pekárne \| Výpomoc medzi sviatkami \| Balenie pečiva](https://haszno.com/hu/allasok/kulso/610854) – Žilina · **76**
 - [Operátor/ka výroby plastových obalov v Hornom Hričove s nástupom od januára 2027](https://haszno.com/hu/allasok/kulso/607521) – Horný Hričov · **76**
-- [Operátor/ka CNC frézy](https://haszno.com/hu/allasok/kulso/587223) – Terchová · **71**
+- [Operátor/ka CNC frézy](https://haszno.com/hu/allasok/kulso/587223) – Terchová · **66**
 - [Operátor/ka do zvarovne v Nitre s nástupom od nového roka na tri zmeny. Mzda aj 1550 EUR.](https://haszno.com/hu/allasok/kulso/587215) – Nitra · **71**
 - [Operátor/ka robotickej zváracej bunky. Mzda 1873 EUR.](https://haszno.com/hu/allasok/kulso/579078) – Záhorská Ves · **71**
 - [Operátor/ka CNC strojov](https://haszno.com/hu/allasok/kulso/575094) – Nižná · **71**

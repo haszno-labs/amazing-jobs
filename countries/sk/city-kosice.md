@@ -964,11 +964,11 @@ Haszno Score: **70**/100
 
 ## localhost s.r.o. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Application Security Engineer](https://haszno.com/hu/allasok/kulso/592614) – Košice · **79**
 - [Front Desk &amp; Office Assistant](https://haszno.com/hu/allasok/kulso/579007) – Košice · **79**
-- [Senior QA Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/545234) – Košice · **77**
+- [Senior QA Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/545234) – Košice · **72**
 - [Data Platform Support Engineer](https://haszno.com/hu/allasok/kulso/544644) – Košice · **75**
 
 ## localhost.company (1)

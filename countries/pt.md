@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-74 open jobs · 49 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+70 open jobs · 46 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -203,12 +203,6 @@ Haszno Score: **71**/100
 
 - [Technischer Kundensupport 2nd Level (m/w/d) Remote in Portugal](https://haszno.com/hu/allasok/kulso/504841) – Portugal · **71**
 
-## Jumpseller (1)
-
-Haszno Score: **60**/100
-
-- [International Business Development Manager](https://haszno.com/hu/allasok/kulso/485576) – Portugal · **60**
-
 ## Körber (1)
 
 Haszno Score: **70**/100
@@ -233,12 +227,6 @@ Haszno Score: **71**/100
 Haszno Score: **72**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Portugal · **72**
-
-## Mira (1)
-
-Haszno Score: **60**/100
-
-- [Senior Growth Product Manager](https://haszno.com/hu/allasok/kulso/485571) – Portugal · **60**
 
 ## Movilges (1)
 
@@ -288,12 +276,11 @@ Haszno Score: **70**/100
 
 - [Android Developer](https://haszno.com/hu/allasok/kulso/697373) – Portugal · **70** · 🆕
 
-## TAP Air Portugal (5)
+## TAP Air Portugal (4)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/723827) – Portugalia · **64** · 🆕
-- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/670602) – Portugalia · **64**
 - [TAP - Técnico de Manutenção de Aeronaves - Faro](https://haszno.com/hu/allasok/kulso/608856) – Portugalia · **74**
 - [TAP - Técnico de Manutenção Simuladores - LISBOA](https://haszno.com/hu/allasok/kulso/557330) – Portugalia · **72**
 - [TAP - Técnico de Manutenção Simuladores - TIRES](https://haszno.com/hu/allasok/kulso/557325) – Portugalia · **70**
@@ -310,12 +297,6 @@ Haszno Score: **82**/100
 Haszno Score: **65**/100
 
 - [Commission-Only Sales Agent — TLG Global (Worldwide / Remote)](https://haszno.com/hu/allasok/kulso/593041) – Portugal · **65**
-
-## UBQ Group (1)
-
-Haszno Score: **66**/100
-
-- [Python Finance Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/485518) – Portugal · **66**
 
 ## Velocix Solutions USA Inc. (1)
 

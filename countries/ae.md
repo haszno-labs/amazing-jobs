@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-31 open jobs · 28 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+27 open jobs · 25 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,12 +19,6 @@ Haszno Score: **82**/100
 Haszno Score: **60**/100
 
 - [AI ML -Lead Engineer I Dubai I Financial Services I Orient Insurance PJSC](https://haszno.com/hu/allasok/kulso/510822) – United Arab Emirates · **60**
-
-## Armada (1)
-
-Haszno Score: **68**/100
-
-- [Senior Customer Engineer Middle East, Oil &amp; Gas](https://haszno.com/hu/allasok/kulso/468478) – United Arab Emirates · remote · **68**
 
 ## Bain &amp; Company (1)
 
@@ -81,13 +75,6 @@ Haszno Score: **71**/100
 Haszno Score: **74**/100
 
 - [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **74**
-
-## Duncan &amp; Ross (2)
-
-Haszno Score: **53**/100
-
-- [SECURITY ENGINEER - CLOUD NATIVE (RUN &amp; MAINTAIN)](https://haszno.com/hu/allasok/kulso/485606) – United Arab Emirates · **53**
-- [SECURITY ARCHITECT - CLOUD NATIVE (CILIUM/ISOVALENT)](https://haszno.com/hu/allasok/kulso/481336) – United Arab Emirates · **53**
 
 ## Emirates Airlines (1)
 
@@ -166,12 +153,6 @@ Haszno Score: **72**/100
 Haszno Score: **76**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/655430) – Dubai, United Arab Emirates · **76**
-
-## Tether Operations Limited (1)
-
-Haszno Score: **76**/100
-
-- [Senior Compliance Specialist (Regulatory Compliance)](https://haszno.com/hu/allasok/kulso/485516) – United Arab Emirates · **76**
 
 ## Tufin (1)
 

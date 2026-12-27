@@ -1,8 +1,12 @@
 # Trnava · Slovakia – Szlovákia
 
-271 open jobs · 148 companies · Haszno Score 74/100
+272 open jobs · 148 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Hľadáme skladníkov do modernej 3 zmennej výroby pri Trnave, mzda až 1580€.](https://haszno.com/hu/allasok/kulso/733890) – INDEX NOSLUŠ s.r.o. – Trnava · **78** · 🆕
 
 ## 1.day s.r.o. (2)
 
@@ -428,10 +432,11 @@ Haszno Score: **80**/100
 - [Expert Process &amp; Technology Global SCM](https://haszno.com/hu/allasok/kulso/560015) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **83**
 - [Senior account manager](https://haszno.com/hu/allasok/kulso/560009) – Inalfa Roof Systems Slovakia s.r.o., Automobilová, Trnava · **85**
 
-## INDEX NOSLUŠ s.r.o. (4)
+## INDEX NOSLUŠ s.r.o. (5)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Hľadáme skladníkov do modernej 3 zmennej výroby pri Trnave, mzda až 1580€.](https://haszno.com/hu/allasok/kulso/733890) – Trnava · **78** · 🆕
 - [Prijímame logistov do modernej výroby pri Trnave. Skvelá mzda až 1520€.](https://haszno.com/hu/allasok/kulso/576688) – Trnava · **73**
 - [Zoraďovač a programátor CNC strojov (m/ž) - ubytovanie pri firme a mzda až 2 500 € mesačne](https://haszno.com/hu/allasok/kulso/549343) – Trnava · **71**
 - [Technik údržby (m/ž) s nástupom ihneď](https://haszno.com/hu/allasok/kulso/549340) – Trnava · **71**

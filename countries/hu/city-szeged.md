@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-47 open jobs · 41 companies · Haszno Score 76/100
+43 open jobs · 38 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -52,12 +52,6 @@ Haszno Score: **77**/100
 
 - [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **77**
 
-## Divian Mega Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Betanított munkatárs](https://haszno.com/hu/allasok/kulso/484166) – Szeged · **68**
-
 ## E Hungary Zrt. (1)
 
 Haszno Score: **78**/100
@@ -75,12 +69,6 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Ügyféltámogatási csoportvezető](https://haszno.com/hu/allasok/kulso/226472) – Szeged · **73**
-
-## Hansa Invest Zrt. (1)
-
-Haszno Score: **71**/100
-
-- [Hentes](https://haszno.com/hu/allasok/kulso/484158) – Szeged · **71**
 
 ## Home And People Kft. (1)
 
@@ -207,18 +195,11 @@ Haszno Score: **70**/100
 
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/383980) – Szeged · **70**
 
-## Sole Mizo Zrt. (1)
+## Szeged Megyei Jogu Varos Polgarmesteri Hivatala (1)
 
-Haszno Score: **68**/100
-
-- [Anyagraktáros](https://haszno.com/hu/allasok/kulso/484157) – Szeged · **68**
-
-## Szeged Megyei Jogu Varos Polgarmesteri Hivatala (2)
-
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
 - [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **78**
-- [Szent-Györgyi Albert Agóra - igazgató](https://haszno.com/hu/allasok/kulso/484059) – Szeged · **71**
 
 ## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
 

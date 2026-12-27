@@ -1,15 +1,8 @@
 # Taiwan – Tajvan
 
-11 open jobs · 8 companies · Haszno Score 70/100
+9 open jobs · 7 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## BJAK (2)
-
-Haszno Score: **68**/100
-
-- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/485596) – Taiwan · **68**
-- [Lead Engineer - Stock Trading App](https://haszno.com/hu/allasok/kulso/485519) – Taiwan · **68**
 
 ## Fiserv (1)
 

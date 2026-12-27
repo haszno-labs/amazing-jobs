@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-52 open jobs · 38 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+52 open jobs · 39 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -190,6 +190,12 @@ Haszno Score: **86**/100
 
 - [Business Development Manager (Automotive)](https://haszno.com/hu/allasok/kulso/612798) – Dublin · **86**
 
+## RNLI (1)
+
+Haszno Score: **76**/100
+
+- [Clinical Trainer (Coastal) Ireland Temporary up to 12 months](https://haszno.com/hu/allasok/kulso/734019) – Dublin · **76**
+
 ## Schindler UK (1)
 
 Haszno Score: **69**/100
@@ -226,12 +232,11 @@ Haszno Score: **74**/100
 
 - [Financial Crime Compliance Analyst](https://haszno.com/hu/allasok/kulso/665660) – Ireland · remote · **74**
 
-## Twilio (2)
+## Twilio (1)
 
-Haszno Score: **73**/100
+Haszno Score: **82**/100
 
 - [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **82**
-- [Staff Software Engineer (L4)](https://haszno.com/hu/allasok/kulso/422651) – Ireland · remote · **63**
 
 ## Valsoft Corporation (1)
 

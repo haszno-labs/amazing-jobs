@@ -48,7 +48,7 @@ Haszno Score: **73**/100
 
 - [Flottakezelő](https://haszno.com/hu/allasok/kulso/589122) – Szigetszentmiklós · **73**
 
-## Mateco Hungary Kft. (1)
+## Mateco-Hungary Kft. (1)
 
 Haszno Score: **86**/100
 

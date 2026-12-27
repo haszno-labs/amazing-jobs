@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-178 open jobs · 110 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+169 open jobs · 105 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,12 +33,6 @@ Haszno Score: **73**/100
 Haszno Score: **76**/100
 
 - [Sr. Clinical Research Associate (Hungary)](https://haszno.com/hu/allasok/kulso/468078) – Hungary · remote · **76**
-
-## Aranyalma Integralt Szocialis Intezmeny Fejer Varmegye (1)
-
-Haszno Score: **60**/100
-
-- [Ápoló](https://haszno.com/hu/allasok/kulso/467541) – Polgardi · **60**
 
 ## Atotal Insurtech Kft. (1)
 
@@ -354,12 +348,6 @@ Haszno Score: **78**/100
 
 - [Senior Territory Manager Orthopedics](https://haszno.com/hu/allasok/kulso/652390) – Budapest · **78**
 
-## Jozsefvarosi Szent Kozma Egeszsegugyi (1)
-
-Haszno Score: **60**/100
-
-- [Iskolaorvos](https://haszno.com/hu/allasok/kulso/484101) – Kozpont · **60**
-
 ## Kazincbarcikai Kórház (4)
 
 Haszno Score: **76**/100
@@ -398,12 +386,6 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Orvoslátogató (Békés/Csongrád vármegyék)](https://haszno.com/hu/allasok/kulso/507751) – Csongrad · **68**
-
-## Lebenshilfe im Landkreis Verden e.V. (1)
-
-Haszno Score: **53**/100
-
-- [Sozialpädagogischer Assistent, Erzieher oder Heilerziehungspfleger (m/w/d)](https://haszno.com/hu/allasok/kulso/457483) – Hungary · **53**
 
 ## Lifelancer (1)
 
@@ -501,27 +483,11 @@ Haszno Score: **63**/100
 
 - [Kereskedelmi képviselő - Patikalátogató (Gyógyszer divízió)](https://haszno.com/hu/allasok/kulso/546237) – Hungary · **63**
 
-## Nemzeti Dializis (1)
-
-Haszno Score: **60**/100
-
-- [Ápoló](https://haszno.com/hu/allasok/kulso/484128) – Kozpont · **60**
-
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 
 Haszno Score: **75**/100
 
 - [Gyógyszerengedélyezési referens](https://haszno.com/hu/allasok/kulso/375385) – Budapest · **75**
-
-## Oroshazi Dr Laszlo Elek Kórház és Rendelointezet (5)
-
-Haszno Score: **73**/100
-
-- [Belgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/484142) – Orosháza · **73**
-- [SBO orvos, szakorvos](https://haszno.com/hu/allasok/kulso/484141) – Orosháza · **73**
-- [Kardiológus szakorvos](https://haszno.com/hu/allasok/kulso/484140) – Orosháza · **73**
-- [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/484139) – Orosháza · **73**
-- [Neurológus szakorvos](https://haszno.com/hu/allasok/kulso/484138) – Orosháza · **73**
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 

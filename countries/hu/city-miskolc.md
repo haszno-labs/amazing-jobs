@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-70 open jobs · 32 companies · Haszno Score 81/100
+66 open jobs · 28 companies · Haszno Score 81/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -137,12 +137,6 @@ Haszno Score: **77**/100
 
 - [Éttermi munkatárs - Miskolc Pláza](https://haszno.com/hu/allasok/kulso/687691) – Miskolc · **77**
 
-## Magyar Allamkincstar (1)
-
-Haszno Score: **73**/100
-
-- [Illetményszámfejtési referens (Miskolc)](https://haszno.com/hu/allasok/kulso/475784) – Miskolc · **73**
-
 ## Mind-Diák Iskolaszövetkezet (7)
 
 Haszno Score: **78**/100
@@ -173,12 +167,6 @@ Haszno Score: **78**/100
 
 - [Eladó-pénztáros (Miskolc)](https://haszno.com/hu/allasok/kulso/276570) – Miskolc · **78**
 
-## Pizzavas Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Szakács](https://haszno.com/hu/allasok/kulso/483980) – Miskolc · **68**
-
 ## Prohuman Zrt. (2)
 
 Haszno Score: **78**/100
@@ -191,18 +179,6 @@ Haszno Score: **78**/100
 Haszno Score: **77**/100
 
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/687692) – Miskolc · **77**
-
-## Shell Hungary Kereskedelmi Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/484144) – Miskolc · **73**
-
-## Simpsec Kereskedelmi és Szolgáltató Kft. (1)
-
-Haszno Score: **68**/100
-
-- [JAVA fejlesztők](https://haszno.com/hu/allasok/kulso/484145) – Miskolc · **68**
 
 ## Ten Pao Electronics Hungary Kft. (1)
 

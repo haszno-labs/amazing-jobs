@@ -544,7 +544,7 @@ Haszno Score: **73**/100
 - [Lékař/lékařka L2/L3 na dětské oddělení](https://haszno.com/hu/allasok/kulso/574789) – U Nemocnice 980, Valašské Meziříčí 1 · **68**
 - [Lékař/ka - Oddělení ORL a chirurgie hlavy a krku \| Široká operativa a návaznost na KOC](https://haszno.com/hu/allasok/kulso/574759) – Purkyňova 2138, Nový Jičín 1, Nový Jičín · **77**
 
-## AGEL SK a.s. (150)
+## AGEL SK a.s. (149)
 
 Haszno Score: **79**/100
 
@@ -571,7 +571,6 @@ Haszno Score: **79**/100
 - [Sestra m/ž do nemocnice AGEL Lučenec n. o.](https://haszno.com/hu/allasok/kulso/594627) – Námestie Republiky, Lučenec · **75**
 - [Pridajte sa do nášho tímu - Opatrovateľ - Nemocnica AGEL Bratislava](https://haszno.com/hu/allasok/kulso/594535) – Ďumbierska 3i, Bratislava · **75**
 - [Lekár / Lekárka so špecializáciou Psychiater na ambulancii (M,Ž)](https://haszno.com/hu/allasok/kulso/594247) – Fakultná nemocnica AGEL Skalica, a.s., Koreszkova, Skalica · **75**
-- [Sestra (m/ž) - OAIM oddelenie\_Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/592803) – Zvolen · **73**
 - [Sestra/zdr. záchranár Urgentný príjem - Nemocnica AGEL Zvolen, a.s.](https://haszno.com/hu/allasok/kulso/592781) – Nemocnica Zvolen, Kuzmányho nábrežie, Zvolen · **73**
 - [Sestra/zdr. záchranár (m/ž) - Urgentný príjem](https://haszno.com/hu/allasok/kulso/592744) – Nemocnica AGEL Levice, SNP, Levice · **73**
 - [Sestra (m/ž) - Centrálne operačné sály](https://haszno.com/hu/allasok/kulso/592738) – Nemocnica AGEL Levice, SNP, Levice · **73**
@@ -1795,13 +1794,12 @@ Haszno Score: **75**/100
 - [Project Manager – Industrial Automation](https://haszno.com/hu/allasok/kulso/575741) – Univerzitná 8661/6a, Žilina · **75**
 - [Technik / technička automatizácie – servis a implementácia](https://haszno.com/hu/allasok/kulso/557753) – Žilina · **75**
 
-## Asseco Central Europe, a.s. (8)
+## Asseco Central Europe, a.s. (7)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
 - [Microsoft 365 architekt/ka](https://haszno.com/hu/allasok/kulso/723776) – Bratislava · **84** · 🆕
 - [Špecialista/špecialistka bezpečnosti vo vývoji SW](https://haszno.com/hu/allasok/kulso/608736) – Bratislava · **82**
-- [Microsoft 365 architekt/ka](https://haszno.com/hu/allasok/kulso/592802) – Bratislava · **75**
 - [Senior DevOps Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/585261) – Bratislava · **81**
 - [Production Support specialist and release manager - junior (m/ž)](https://haszno.com/hu/allasok/kulso/585133) – Bratislava · **81**
 - [Delivery / SDLC Project Manager (M/Ž)](https://haszno.com/hu/allasok/kulso/579089) – Bratislava · **79**
@@ -5018,7 +5016,7 @@ Haszno Score: **72**/100
 - [AUTOELEKTRIKÁŘ – UHERSKÝ BROD Ubytování zdarma \| Uherské Hradiště](https://haszno.com/hu/allasok/kulso/592734) – Uherský Brod · **73**
 - [Řidič kamionu po Evropě – ubytování zdarma – co slíbíme, to dodržíme!](https://haszno.com/hu/allasok/kulso/585693) – Uherský Brod · **71**
 
-## ČSOB Finančná skupina (87)
+## ČSOB Finančná skupina (82)
 
 Haszno Score: **72**/100
 
@@ -5048,11 +5046,6 @@ Haszno Score: **72**/100
 - [Klientsky pracovník pre Poštovú banku - Žilina (M/Ž)](https://haszno.com/hu/allasok/kulso/607498) – Žilina · **76**
 - [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/607497) – Čadca · **76**
 - [Business architekt pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/592402) – Bratislava · **65**
-- [Junior DWH pre ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/592348) – Bratislava · **67**
-- [Dátový inžinier pre platformu Rainbow (m/ž)](https://haszno.com/hu/allasok/kulso/592286) – Bratislava · **65**
-- [Architekt riešení biznis inteligencie (m/ž)](https://haszno.com/hu/allasok/kulso/592274) – Bratislava · **65**
-- [Manažér tímu Controlling a reporting pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/592195) – Bratislava · **65**
-- [Property Manager \| Komerčné nehnuteľnosti pre PB Servis (M/Ž)](https://haszno.com/hu/allasok/kulso/592066) – Bratislava · **65**
 - [Pracovník infolinky pre ČSOB Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/590417) – Zvolen · **71**
 - [Obchodný manažér pre východné Slovensko - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588233) – Košický kraj · **69**
 - [Obchodný manažér pre Martin a okolie - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/588232) – Žilinský kraj · **69**
@@ -5072,8 +5065,8 @@ Haszno Score: **72**/100
 - [Analytik zákazníckych kampaní (M/Ž)](https://haszno.com/hu/allasok/kulso/582264) – Bratislava · **69**
 - [Regionálny riaditeľ pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/579126) – Prešovský kraj, Košický kraj · **69**
 - [Klientsky pracovník pre Poštovú banku - Galanta (M/Ž)](https://haszno.com/hu/allasok/kulso/578992) – Galanta · **71**
-- [Klientsky pracovník pre Poštovú banku - Pezinok (M/Ž)](https://haszno.com/hu/allasok/kulso/578989) – Pezinok · **71**
-- [Klientsky pracovník pre Poštovú banku - Senica (M/Ž)](https://haszno.com/hu/allasok/kulso/578986) – Senica · **71**
+- [Klientsky pracovník pre Poštovú banku - Pezinok (M/Ž)](https://haszno.com/hu/allasok/kulso/578989) – Pezinok · **66**
+- [Klientsky pracovník pre Poštovú banku - Senica (M/Ž)](https://haszno.com/hu/allasok/kulso/578986) – Senica · **66**
 - [Klientsky pracovník pre Poštovú banku - Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/578984) – Zvolen · **71**
 - [Poradca senior - ČSOB Malacky (M/Ž)](https://haszno.com/hu/allasok/kulso/578968) – Malacky · **69**
 - [Účtovník pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/578302) – Bratislava · **74**
@@ -7328,3 +7321,27 @@ Haszno Score: **77**/100
 Haszno Score: **66**/100
 
 - [Hľadáme špecialistu pre bezpečnosť a regulačnú dokumentáciu kozmetiky](https://haszno.com/hu/allasok/kulso/579363) – Nitra · **66**
+
+## EOF, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Office/Admin assistant](https://haszno.com/hu/allasok/kulso/588127) – Trnava · **72**
+
+## EP Investment Advisors, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Dispečer železničnej prevádzky](https://haszno.com/hu/allasok/kulso/582305) – Kráľovský Chlmec, L. Kossutha 1233/99, Kráľovský Chlmec · **72**
+
+## EPC Global Solutions Slovakia, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **70**
+
+## EQUINOX, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Obchodno-technický(á) pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/585825) – Kremnička 3, Banská Bystrica · **72**

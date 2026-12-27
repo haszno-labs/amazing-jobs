@@ -1,6 +1,6 @@
 # France – Franciaország
 
-715 open jobs · 91 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+709 open jobs · 90 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -177,12 +177,11 @@ Haszno Score: **82**/100
 
 - [Vodič/ka MKD C+E do dvojosádky alebo dvojosádka \| Slovensko – Francúzsko – Slovensko](https://haszno.com/hu/allasok/kulso/574911) – Francúzsko · **82**
 
-## Dataiku (2)
+## Dataiku (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
 - [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/459847) – France · remote · **73**
-- [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/422666) – France · remote · **67**
 
 ## Deloitte (2)
 
@@ -390,7 +389,7 @@ Haszno Score: **74**/100
 - [Strategic Account Manager – Enterprise Hospitality (Lyon)](https://haszno.com/hu/allasok/kulso/435185) – France · remote · **75**
 - [Field Account Executive](https://haszno.com/hu/allasok/kulso/426971) – France · remote · **73**
 
-## LVMH Moët Hennessy Louis Vuitton SE (196)
+## LVMH Moët Hennessy Louis Vuitton SE (194)
 
 Haszno Score: **81**/100
 
@@ -567,14 +566,12 @@ Haszno Score: **81**/100
 - [TRAINING PROJECT MANAGER – TRAVEL RETAIL EUROPE](https://haszno.com/hu/allasok/kulso/549667) – Franta · **82**
 - [Stage - Assistant Communication Interne F/H](https://haszno.com/hu/allasok/kulso/549666) – Franta · **80**
 - [Berluti Stage - Assistant(e) Services Généraux (F/H)](https://haszno.com/hu/allasok/kulso/549665) – Franta · **82**
-- [Manager des Ventes (F/H) - Coulommiers - CDI 35H](https://haszno.com/hu/allasok/kulso/546462) – Franta · **80**
 - [CDD - Senior Global Paid Media Manager - F/H](https://haszno.com/hu/allasok/kulso/546461) – Franta · **82**
 - [STAGE- Assistant Chef de Produit NONA SOURCE - Septembre…](https://haszno.com/hu/allasok/kulso/546459) – Franta · **82**
 - [Stage – Assistant chef(fe) de projet – Circularité &amp; Climat…](https://haszno.com/hu/allasok/kulso/546098) – Franta · **82**
 - [DIGITAL BUYER (F/H/X)](https://haszno.com/hu/allasok/kulso/546097) – Franta · **82**
 - [Sommelier Mercier (F/H)](https://haszno.com/hu/allasok/kulso/546096) – Franta · **82**
 - [STAGE- Département des affaires sociales/administratif -…](https://haszno.com/hu/allasok/kulso/546095) – Franta · **82**
-- [STAGE– Assistant(e) Direction Financière Division Montres &amp;…](https://haszno.com/hu/allasok/kulso/546094) – Franta · **80**
 - [STAGE-E-commerce Experience Project Assistant- Septembre…](https://haszno.com/hu/allasok/kulso/546092) – Franta · **80**
 - [Collection Group Manager – Men's Leather Goods &amp;…](https://haszno.com/hu/allasok/kulso/546090) – Franta · **82**
 - [Stage – Assistant(e) VM GRAPHIC DESIGNER (F/H)](https://haszno.com/hu/allasok/kulso/546089) – Franta · **80**
@@ -1145,21 +1142,13 @@ Haszno Score: **75**/100
 - [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – France · **75**
 - [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – France · **75**
 
-## Volga Partners (1)
+## VosCours (3)
 
-Haszno Score: **65**/100
-
-- [French Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/481273) – France · **65**
-
-## VosCours (5)
-
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
 - [Professeur d'Anglais (FCE) - Travail Online Sans Expérience Requise](https://haszno.com/hu/allasok/kulso/513315) – France · **70**
 - [Job Étudiant - Professeur de Yoga - Emploi Saisonnier](https://haszno.com/hu/allasok/kulso/509269) – France · **70**
 - [Biologiste pour Donner des Cours Particuliers de Sciences](https://haszno.com/hu/allasok/kulso/509098) – France · **70**
-- [Télétravail - Soutien Scolaire et Aide Aux Devoirs Remise à Niveau](https://haszno.com/hu/allasok/kulso/485538) – France · **65**
-- [Professeur de Français - Enseignant cours particuliers FLE - Emploi en espèces](https://haszno.com/hu/allasok/kulso/481296) – France · **65**
 
 ## Waat (1)
 

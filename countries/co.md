@@ -1,6 +1,6 @@
 # Colombia – Kolumbia
 
-82 open jobs · 54 companies · Haszno Score 71/100 · 🆕 13 new in 24 h
+79 open jobs · 52 companies · Haszno Score 71/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,12 +31,6 @@ Haszno Score: **85**/100
 Haszno Score: **77**/100
 
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Colombia · **77**
-
-## AffiniPay (1)
-
-Haszno Score: **60**/100
-
-- [Financial Analyst, FP&amp;A](https://haszno.com/hu/allasok/kulso/481251) – Colombia · **60**
 
 ## Agentify (1)
 
@@ -226,12 +220,6 @@ Haszno Score: **63**/100
 
 - [Homecare Scheduling Coordinator \| Colombia](https://haszno.com/hu/allasok/kulso/533926) – Colombia · **63**
 
-## PERCEPTIO S.A.S (1)
-
-Haszno Score: **71**/100
-
-- [CONSULTOR SAP SD BILINGÜE](https://haszno.com/hu/allasok/kulso/481288) – Colombia · **71**
-
 ## Perle (1)
 
 Haszno Score: **70**/100
@@ -295,12 +283,11 @@ Haszno Score: **72**/100
 
 - [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **72**
 
-## SupportYourApp (2)
+## SupportYourApp (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
 - [(Fluent English) Marketplace Operations Specialist](https://haszno.com/hu/allasok/kulso/492446) – Colombia · **70**
-- [(English C1) Customer Support Consultant, Board &amp; Tabletop Games](https://haszno.com/hu/allasok/kulso/481260) – Colombia · **65**
 
 ## Sweetcarolinatravels (3)
 

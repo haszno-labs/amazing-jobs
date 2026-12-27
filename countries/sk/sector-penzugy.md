@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-282 open jobs · 132 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+281 open jobs · 132 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -161,7 +161,7 @@ Haszno Score: **57**/100
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/581852) – Bratislava · **57**
 - [Asset Accounting Intern (excellent opportunity for University students)](https://haszno.com/hu/allasok/kulso/555083) – Bratislava · **57**
 
-## ČSOB Finančná skupina (21)
+## ČSOB Finančná skupina (20)
 
 Haszno Score: **71**/100
 
@@ -169,14 +169,13 @@ Haszno Score: **71**/100
 - [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – Dolný Kubín · **76**
 - [Klientsky pracovník pre Poštovú banku - Žilina (M/Ž)](https://haszno.com/hu/allasok/kulso/607498) – Žilina · **76**
 - [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/607497) – Čadca · **76**
-- [Manažér tímu Controlling a reporting pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/592195) – Bratislava · **65**
 - [Vzťahový manažér pre Poštovú banku - región východ (M/Ž)](https://haszno.com/hu/allasok/kulso/585166) – Prešovský kraj, Košický kraj · **69**
 - [Vzťahový manažér pre Poštovú banku - región sever (M/Ž)](https://haszno.com/hu/allasok/kulso/585164) – Žilinský kraj · **69**
 - [Vzťahový manažér pre Poštovú banku - región západ (M/Ž)](https://haszno.com/hu/allasok/kulso/585163) – Bratislavský kraj, Trnavský kraj · **69**
 - [Vzťahový manažér pre Poštovú banku - región juh (M/Ž)](https://haszno.com/hu/allasok/kulso/585161) – Nitriansky kraj · **69**
 - [Klientsky pracovník pre Poštovú banku - Galanta (M/Ž)](https://haszno.com/hu/allasok/kulso/578992) – Galanta · **71**
-- [Klientsky pracovník pre Poštovú banku - Pezinok (M/Ž)](https://haszno.com/hu/allasok/kulso/578989) – Pezinok · **71**
-- [Klientsky pracovník pre Poštovú banku - Senica (M/Ž)](https://haszno.com/hu/allasok/kulso/578986) – Senica · **71**
+- [Klientsky pracovník pre Poštovú banku - Pezinok (M/Ž)](https://haszno.com/hu/allasok/kulso/578989) – Pezinok · **66**
+- [Klientsky pracovník pre Poštovú banku - Senica (M/Ž)](https://haszno.com/hu/allasok/kulso/578986) – Senica · **66**
 - [Klientsky pracovník pre Poštovú banku - Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/578984) – Zvolen · **71**
 - [Klientsky pracovník pre Poštovú banku - Svidník (M/Ž)](https://haszno.com/hu/allasok/kulso/576715) – Svidník · **66**
 - [Klientsky pracovník pre Poštovú banku - Stropkov (M/Ž)](https://haszno.com/hu/allasok/kulso/576714) – Stropkov · **71**

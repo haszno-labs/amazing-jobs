@@ -1,6 +1,6 @@
 # South Korea – Dél-Korea
 
-28 open jobs · 14 companies · Haszno Score 74/100
+27 open jobs · 14 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -92,12 +92,11 @@ Haszno Score: **70**/100
 
 - [Military Operations Expert - Korean speaker](https://haszno.com/hu/allasok/kulso/529698) – South Korea · **70**
 
-## Welo Global (5)
+## Welo Global (4)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/688742) – South Korea · remote · **81**
 - [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/593035) – South Korea · **75**
 - [English to Korean Linguist &amp; Copy Editor for UI, Product &amp; Marketing Content](https://haszno.com/hu/allasok/kulso/508678) – South Korea · remote · **76**
 - [MSR Project - Korean Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508676) – South Korea · remote · **74**
-- [English to Korean Linguist &amp; Copy Editor for UI, Product &amp; Marketing Content](https://haszno.com/hu/allasok/kulso/485483) – South Korea · **68**

@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-177 open jobs · 118 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+176 open jobs · 118 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -120,9 +120,9 @@ Haszno Score: **79**/100
 
 ## Castrol (1)
 
-Haszno Score: **87**/100
+Haszno Score: **89**/100
 
-- [Labelling Operations Lead](https://haszno.com/hu/allasok/kulso/603523) – Hungary - Budapest; Poland - Warsaw; Romania - Bucharest; Spain - Madrid; United Kingdom - Pangbourne · **87**
+- [Labelling Operations Lead](https://haszno.com/hu/allasok/kulso/603523) – Hungary - Budapest; Poland - Warsaw; Romania - Bucharest; Spain - Madrid; United Kingdom - Pangbourne · **89**
 
 ## Central Médiacsoport Zrt. (1)
 
@@ -150,10 +150,10 @@ Haszno Score: **71**/100
 
 ## Coca Cola Hbc Magyarország Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [External Communication Specialist](https://haszno.com/hu/allasok/kulso/426201) – Dunaharaszti · **78**
-- [Communication Administrator](https://haszno.com/hu/allasok/kulso/426200) – Dunaharaszti · **78**
+- [External Communication Specialist](https://haszno.com/hu/allasok/kulso/426201) – Dunaharaszti · **75**
+- [Communication Administrator](https://haszno.com/hu/allasok/kulso/426200) – Dunaharaszti · **75**
 
 ## Dana Limited (1)
 
@@ -507,14 +507,13 @@ Haszno Score: **55**/100
 
 - [Senior Strategic RFP Writer](https://haszno.com/hu/allasok/kulso/490368) – Hungary · **55**
 
-## MŰISZ Iskolaszövetkezet (6)
+## MŰISZ Iskolaszövetkezet (5)
 
 Haszno Score: **82**/100
 
 - [Diákmunka - Marketingasszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/669273) – Budapest · **85**
 - [Diákmunka - Grafikus gyakornok](https://haszno.com/hu/allasok/kulso/669271) – Budapest · **85**
 - [Diákmunka - Communications &amp; Brand Operations Intern](https://haszno.com/hu/allasok/kulso/515923) – Budapest · **78**
-- [Próbavásárlás](https://haszno.com/hu/allasok/kulso/471665) – Budapest 23. ker. · **78**
 - [Grafikus gyakornok](https://haszno.com/hu/allasok/kulso/405079) – Budapest 3. ker. · **81**
 - [Marketingasszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/371027) – Budapest 15. ker. · **83**
 

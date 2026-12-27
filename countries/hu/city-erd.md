@@ -1,6 +1,6 @@
 # Érd · Hungary – Magyarország
 
-18 open jobs · 12 companies · Haszno Score 76/100
+17 open jobs · 12 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,12 +30,11 @@ Haszno Score: **70**/100
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710042) – Érd · **70**
 - [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/710041) – Érd · **70**
 
-## Eth Erd és Tersege Hulladekkezelesi Nonprofit Kft. (2)
+## Eth Erd és Tersege Hulladekkezelesi Nonprofit Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **83**/100
 
 - [Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/650737) – Érd · **83**
-- [Mérlegkezelő](https://haszno.com/hu/allasok/kulso/467505) – Érd · **71**
 
 ## Gasztvital Szolgáltató Kft. (1)
 

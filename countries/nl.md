@@ -1,17 +1,16 @@
 # Netherlands – Hollandia
 
-176 open jobs · 65 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+173 open jobs · 63 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Grafana Labs – Netherlands · remote · **80** · 🆕
 - [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Exotec – Netherlands · **75** · 🆕
 - [HR Operations Manager](https://haszno.com/hu/allasok/kulso/697291) – Exotec – Netherlands · **75** · 🆕
 - [Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX](https://haszno.com/hu/allasok/kulso/697290) – Exotec – Netherlands · **75** · 🆕
 - [Freelance E-Commerce Operations &amp; AI Manager - 25-30h/week](https://haszno.com/hu/allasok/kulso/697420) – Time to Hire – Netherlands · **70** · 🆕
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/693695) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -110,17 +109,11 @@ Haszno Score: **75**/100
 - [Výroba betónovej zámkovej dlažby](https://haszno.com/hu/allasok/kulso/549161) – Gouda, Holandsko · **75**
 - [Zpracování objednávek - potravinářské výrobky](https://haszno.com/hu/allasok/kulso/548962) – Deventer, Nizozemsko · **79**
 
-## Danaher (1)
-
-Haszno Score: **68**/100
-
-- [Senior Director Quality](https://haszno.com/hu/allasok/kulso/481332) – Netherlands · **68**
-
 ## Deloitte (2)
 
 Haszno Score: **78**/100
 
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/693695) – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/693695) – Amsterdam, North Holland, Netherlands · remote · **80**
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **75**
 
 ## Duijndam Works (2)
@@ -202,13 +195,12 @@ Haszno Score: **61**/100
 
 - [Internship - Strategic Business Control](https://haszno.com/hu/allasok/kulso/618019) – Netherlands · **61**
 
-## Horizon3.ai (3)
+## Horizon3.ai (2)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
 - [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Netherlands · remote · **82**
 - [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Netherlands · remote · **82**
-- [Enterprise Account Executive, Netherlands](https://haszno.com/hu/allasok/kulso/422649) – Netherlands · remote · **67**
 
 ## Igepa Nederland B.V. (1)
 
@@ -386,12 +378,6 @@ Haszno Score: **72**/100
 Haszno Score: **78**/100
 
 - [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/696082) – Netherlands · remote · **78**
-
-## Sollit (1)
-
-Haszno Score: **60**/100
-
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/485579) – Netherlands · **60**
 
 ## Sopra Steria (2)
 

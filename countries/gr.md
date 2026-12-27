@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-26 open jobs · 17 companies · Haszno Score 73/100
+24 open jobs · 16 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,12 +16,11 @@ Haszno Score: **73**/100
 
 - [AI Value Engineering Analyst](https://haszno.com/hu/allasok/kulso/677983) – Athens, Attiki, Greece · **73**
 
-## AI2CYBER (2)
+## AI2CYBER (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
 - [AI/RL Engineer (Only for GR Residents)](https://haszno.com/hu/allasok/kulso/489291) – Greece · **68**
-- [Cyber Threat Intelligence (CTI) Analyst](https://haszno.com/hu/allasok/kulso/481342) – Greece · **63**
 
 ## Brazino777 (1)
 
@@ -35,12 +34,6 @@ Haszno Score: **81**/100
 
 - [Full Stack AI Developer \@ Thessaloniki \| Tax Technology Consulting](https://haszno.com/hu/allasok/kulso/684184) – Thessaloniki, Central Macedonia, Greece · **82**
 - [Full-Stack Developer \@ Thessaloniki](https://haszno.com/hu/allasok/kulso/684183) – Thessaloniki, Central Macedonia, Greece · **80**
-
-## EUROPEAN DYNAMICS (1)
-
-Haszno Score: **68**/100
-
-- [Senior Backend Engineer (Python)](https://haszno.com/hu/allasok/kulso/481414) – Greece · **68**
 
 ## EverAI (2)
 

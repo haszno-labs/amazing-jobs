@@ -1,6 +1,6 @@
 # Törökbálint · Hungary – Magyarország
 
-24 open jobs · 11 companies · Haszno Score 75/100
+23 open jobs · 10 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,12 +46,6 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Webshop munkatárs](https://haszno.com/hu/allasok/kulso/375393) – Törökbálint · **70**
-
-## Shell Hungary Kereskedelmi Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/484018) – Törökbálint · **73**
 
 ## Trend Butor Studio Kft. (1)
 

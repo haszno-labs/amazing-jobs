@@ -120,7 +120,7 @@ Haszno Score: **73**/100
 - [Industrial Controller (12 months Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/611156) – Luxemburg · **76**
 - [Customer Service Specialist (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/611143) – Luxemburg · **78**
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/557825) – Luxemburg · **75**
-- [Supply Management Analyst (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/557824) – Luxemburg · **71**
+- [Supply Management Analyst (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/557824) – Luxemburg · **66**
 - [Consumer and Shopper Understanding Specialist Africa-Levant](https://haszno.com/hu/allasok/kulso/557823) – Luxemburg · **66**
 - [INTERNSHIP Agri Competence Center (Starting from March)](https://haszno.com/hu/allasok/kulso/557822) – Luxemburg · **71**
 - [Procurement Controlling &amp; Reporting Manager](https://haszno.com/hu/allasok/kulso/557072) – Luxemburg · **76**

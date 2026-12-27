@@ -1,6 +1,6 @@
 # China – Kína
 
-71 open jobs · 45 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+68 open jobs · 45 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -63,9 +63,9 @@ Haszno Score: **75**/100
 
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75**
 
-## BJAK (13)
+## BJAK (10)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – China · remote · **78**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **78**
@@ -77,9 +77,6 @@ Haszno Score: **76**/100
 - [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/675127) – China · remote · **78**
 - [Recruiter (Global Hiring)](https://haszno.com/hu/allasok/kulso/675126) – China · remote · **78**
 - [Senior Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675125) – China · remote · **80**
-- [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/485547) – China · **68**
-- [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/485523) – China · **68**
-- [Engineering Manager - AI-Native Email App](https://haszno.com/hu/allasok/kulso/485478) – China · **68**
 
 ## Canonical (1)
 

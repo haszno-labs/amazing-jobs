@@ -1,6 +1,6 @@
 # Peru
 
-113 open jobs · 19 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+83 open jobs · 19 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -61,9 +61,9 @@ Haszno Score: **74**/100
 - [Trabaja desde casa/ Horario 9 a 6/ Descansa Domingos/ Asesor Comercial Claro Per](https://haszno.com/hu/allasok/kulso/513225) – Peru · **70**
 - [Remoto /Asesor de ventas Claro/Ingreso inmediato 1230 fijo mas 800 de comisión -](https://haszno.com/hu/allasok/kulso/489228) – Peru · **70**
 
-## Konecta Brasil (7)
+## Konecta Brasil (6)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
 - [Remoto!! Lima /Full time/Canales escritos/Trabaja desde casa/Turno Mañana/ Sueld](https://haszno.com/hu/allasok/kulso/662040) – Peru · **67**
 - [Asesores de ventas / turno mañana/ remoto Lima y Callao - Comisiones sin tope ha](https://haszno.com/hu/allasok/kulso/661978) – Peru · **77**
@@ -71,7 +71,6 @@ Haszno Score: **68**/100
 - [Piura/ Trabaja Remoto!!/ Full time 10am a 7pm/Asesor al comercial/Planilla Compl](https://haszno.com/hu/allasok/kulso/513342) – Peru · **60**
 - [Asesor de Ventas /Trabajo Remoto/Full Time Tarde/Planilla/ Sueldo Fijo + variabl](https://haszno.com/hu/allasok/kulso/513336) – Peru · **70**
 - [Trabaja con los mejores! Asesor de ventas / Trujillo/ Remoto/ Full time / Turno](https://haszno.com/hu/allasok/kulso/513333) – Peru · **70**
-- [Asesor comercial teletrabajo!! con tu propia pc / franja 9 a 8 todo es remoto /](https://haszno.com/hu/allasok/kulso/481357) – Peru · **55**
 
 ## Marketeros Agencia (1)
 
@@ -104,9 +103,9 @@ Haszno Score: **64**/100
 - [CONSULTORÍA SAP](https://haszno.com/hu/allasok/kulso/598603) – Peru · **60**
 - [CONSULTORÍA SAP WM y PS](https://haszno.com/hu/allasok/kulso/598596) – Peru · **70**
 
-## Partner Service SAC (69)
+## Partner Service SAC (40)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
 - [Asesores de Ventas Remoto / Sueldo hasta S/1,230 + Comisiones Ilimitadas - ¡Únet](https://haszno.com/hu/allasok/kulso/666516) – Peru · **85**
 - [Urgente / Trabaja 100º/º Remoto Gestión Back Office Tramitador de Portabilidad -](https://haszno.com/hu/allasok/kulso/666421) – Peru · **85**
@@ -148,35 +147,6 @@ Haszno Score: **76**/100
 - [Trabaja Desde Casa / Atención al Cliente Call Center / Sueldo Fijo Más Bonos / T](https://haszno.com/hu/allasok/kulso/489195) – Peru · **78**
 - [Trabajo remoto/Contamos con descanso fijo domingo/9am a 3pm - Sueldo fijo + bono](https://haszno.com/hu/allasok/kulso/489147) – Peru · **78**
 - [Home office/Claro busca asesores turno tarde con EXP/retenciones claro peru - Su](https://haszno.com/hu/allasok/kulso/489141) – Peru · **78**
-- [Trabaja Remoto CON EXP! Comisiones Ilimitadas / Descanso FIJO / Capacitación Cor](https://haszno.com/hu/allasok/kulso/485604) – Peru · **73**
-- [Asesor c/ experiencia home office portabilidad Claro Peru sueldo fijo+ comisione](https://haszno.com/hu/allasok/kulso/485563) – Peru · **73**
-- [Asesor de Contactados /Con experiencia 3 meses/Remoto - Bono+comisiones](https://haszno.com/hu/allasok/kulso/485557) – Peru · **73**
-- [Trabaja de lunes a sabado/Remoto/Contar con experiencia en call center - Bono+co](https://haszno.com/hu/allasok/kulso/485551) – Peru · **73**
-- [Descansa domingo/Trabaja desde casa para el operador claro/Fulltime o Semifull -](https://haszno.com/hu/allasok/kulso/485540) – Peru · **73**
-- [Asesor de Retenciones /Con experiencia 3 meses/Remoto - Bono+comisiones](https://haszno.com/hu/allasok/kulso/485530) – Peru · **73**
-- [Trabaja en call center desde casa sueldo fijo ingreso directo en asesor de cross](https://haszno.com/hu/allasok/kulso/485515) – Peru · **73**
-- [Trabajo virtual/ Remoto Asesores para Upgrade/ 6 Horas/ 8 Horas/ Ingreso fácil -](https://haszno.com/hu/allasok/kulso/485490) – Peru · **73**
-- [Ultimas vacantes/Asesores/Remoto Semi/ full / full time - Incentivos](https://haszno.com/hu/allasok/kulso/485477) – Peru · **73**
-- [Con/sin experiencia trabaja call center home office sueldo fijo+bonos+comisiones](https://haszno.com/hu/allasok/kulso/485448) – Peru · **73**
-- [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/485446) – Peru · **73**
-- [Trabaja en call center desde casa sueldo fijo ingreso directo asesor comercial](https://haszno.com/hu/allasok/kulso/485444) – Peru · **73**
-- [Con/sin experiencia trabaja call center en casa 6 o 8 hrs sueldo fijo+bonos+comi](https://haszno.com/hu/allasok/kulso/485432) – Peru · **73**
-- [Buscamos Asesores De Ventas Olas Trabaja 100porciento Remoto Y Crece Con Nosotro](https://haszno.com/hu/allasok/kulso/481447) – Peru · **73**
-- [Asesor/Atencion al cliente/Remoto/Ingreso directo horario part time /semi full/](https://haszno.com/hu/allasok/kulso/481420) – Peru · **73**
-- [Con experiencia trabaja en casa para renovacion Claro Peru sueldo fijo+ comision](https://haszno.com/hu/allasok/kulso/481413) – Peru · **73**
-- [Remoto full time/semi full /turno mañana - Incentivos](https://haszno.com/hu/allasok/kulso/481412) – Peru · **73**
-- [Asesor de ventas con Exp gana mas de 1600/ Horarios a elegir/ Comisiones + Bono](https://haszno.com/hu/allasok/kulso/481403) – Peru · **73**
-- [Claro busca asesores turno PM con EXP/Trabajo 100 remoto/Full y semi full - Suel](https://haszno.com/hu/allasok/kulso/481400) – Peru · **73**
-- [Trabaja desde casa!Gana s/1,230 + s/ 100 de Bono + comisiones ilimitadadas!Remot](https://haszno.com/hu/allasok/kulso/481379) – Peru · **73**
-- [Descanso domingo/buscamos asesores con experiencia/full o semi full - Sueldo fij](https://haszno.com/hu/allasok/kulso/481373) – Peru · **73**
-- [¡Trabaja desde Casa! Asesor de Ventas y Fidelización Call Center – S/ 1,230 + Co](https://haszno.com/hu/allasok/kulso/481347) – Peru · **73**
-- [Asesor telefónico! Trabaja desde casa!!! Remoto!!Bonos y Comisiones ilimitadas!!](https://haszno.com/hu/allasok/kulso/481319) – Peru · **63**
-- [Remoto!!Gana 1230 +comisiones!Full y Semi Full/Descansa domingo!Asesor de Portab](https://haszno.com/hu/allasok/kulso/481307) – Peru · **63**
-- [Asesor de ventas/Con experiencia 3 meses/Remoto - Bono+comisiones](https://haszno.com/hu/allasok/kulso/481297) – Peru · **73**
-- [Asesores/Trabaja Remoto/sueldo superior al mercado+ incentivos - Remoto](https://haszno.com/hu/allasok/kulso/481293) – Peru · **73**
-- [Trabaja de manera remota/Descanso fijo domingo/9 a 3/Claro con exp - Sueldo fijo](https://haszno.com/hu/allasok/kulso/481286) – Peru · **73**
-- [¡Buscamos Asesores De Ventas ! Trabaja 100 Remoto Y Crece Con Nosotros](https://haszno.com/hu/allasok/kulso/481263) – Peru · **73**
-- [Trabajo Remoto/ Asesores Upg Fija/ Trabaja en casa/ 6 Horas/ 8 Horas/ Ingreso ra](https://haszno.com/hu/allasok/kulso/481258) – Peru · **73**
 
 ## Perform (1)
 

@@ -1,6 +1,6 @@
 # Hong Kong SAR China – Hongkong KKT
 
-16 open jobs · 11 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+15 open jobs · 10 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,12 +60,6 @@ Haszno Score: **80**/100
 Haszno Score: **65**/100
 
 - [Sales solution Engineer](https://haszno.com/hu/allasok/kulso/509220) – Hong Kong · **65**
-
-## VaynerMedia (1)
-
-Haszno Score: **60**/100
-
-- [Senior Content Creator (Contract)](https://haszno.com/hu/allasok/kulso/481335) – Hong Kong · **60**
 
 ## Welo Global (1)
 

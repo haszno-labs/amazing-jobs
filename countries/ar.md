@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-69 open jobs · 50 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+68 open jobs · 49 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -240,12 +240,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – Argentina · **73**
-
-## Silver.dev (1)
-
-Haszno Score: **66**/100
-
-- [The Mobile First Company - Senior/Staff Mobile Engineer](https://haszno.com/hu/allasok/kulso/460066) – Argentina · remote · **66**
 
 ## Softtek (4)
 

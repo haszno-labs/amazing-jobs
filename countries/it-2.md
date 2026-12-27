@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,178 open jobs · 1,090 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
+4,173 open jobs · 1,088 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -149,15 +149,15 @@ Haszno Score: **67**/100
 
 ## Randstad Divisione Full HR Services - TERNA (9)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Sommelier](https://haszno.com/hu/allasok/kulso/546646) – provincia di Como · **72**
 - [Sous Chef](https://haszno.com/hu/allasok/kulso/546428) – provincia di Como · **72**
 - [Chef De Rang](https://haszno.com/hu/allasok/kulso/546427) – provincia di Como · **70**
-- [Concierge](https://haszno.com/hu/allasok/kulso/546026) – provincia di Como · **72**
-- [Front Office](https://haszno.com/hu/allasok/kulso/546025) – provincia di Como · **72**
+- [Concierge](https://haszno.com/hu/allasok/kulso/546026) – provincia di Como · **67**
+- [Front Office](https://haszno.com/hu/allasok/kulso/546025) – provincia di Como · **67**
 - [Chef de partie](https://haszno.com/hu/allasok/kulso/545847) – provincia di Como · **72**
-- [Centralinista - Apprendistato](https://haszno.com/hu/allasok/kulso/545846) – provincia di Como · **72**
+- [Centralinista - Apprendistato](https://haszno.com/hu/allasok/kulso/545846) – provincia di Como · **67**
 - [Bartender](https://haszno.com/hu/allasok/kulso/545845) – provincia di Como · **72**
 - [Barista](https://haszno.com/hu/allasok/kulso/545638) – provincia di Como · **72**
 
@@ -324,9 +324,9 @@ Haszno Score: **57**/100
 
 ## Randstad Filiale di Bra (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [MAGAZZINIERE (f / m / nb)](https://haszno.com/hu/allasok/kulso/613944) – provincia di Cuneo · **72**
+- [MAGAZZINIERE (f / m / nb)](https://haszno.com/hu/allasok/kulso/613944) – provincia di Cuneo · **67**
 - [TECNICO RIPARAZIONE CARRELLI ELEVATORI - JR (f/m/nb)](https://haszno.com/hu/allasok/kulso/556751) – provincia di Cuneo · **70**
 
 ## Randstad Filiale di Brescia Medical (2)
@@ -381,9 +381,9 @@ Haszno Score: **65**/100
 
 ## Randstad Filiale di Chivasso (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [addetto sala metrologica (M/F/NB)](https://haszno.com/hu/allasok/kulso/555933) – provincia di Torino · **70**
+- [addetto sala metrologica (M/F/NB)](https://haszno.com/hu/allasok/kulso/555933) – provincia di Torino · **65**
 - [Manutentore Elettromeccanico (M/F/NB)](https://haszno.com/hu/allasok/kulso/549823) – provincia di Torino · **68**
 
 ## Randstad Filiale di Città di Castello (PG) (1)
@@ -511,9 +511,9 @@ Haszno Score: **67**/100
 
 ## Randstad Filiale di Imola Saragat (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [impiegato ufficio spedizioni marittime e terrestri f/m/nb](https://haszno.com/hu/allasok/kulso/618432) – provincia di Bologna · **72**
+- [impiegato ufficio spedizioni marittime e terrestri f/m/nb](https://haszno.com/hu/allasok/kulso/618432) – provincia di Bologna · **67**
 - [impiegato commerciale estero f/m/nb](https://haszno.com/hu/allasok/kulso/549990) – provincia di Bologna · **68**
 - [Addetto Smaltatura - Laboratorio ceramico (M/F/NB)](https://haszno.com/hu/allasok/kulso/548055) – provincia di Bologna · **70**
 
@@ -1254,12 +1254,12 @@ Haszno Score: **61**/100
 
 ## Randstad Talent Selection Milano Finance (7)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Credit collector (f/m/nb)](https://haszno.com/hu/allasok/kulso/617097) – provincia di Milano · **76**
 - [Contabile (f/m/nb)](https://haszno.com/hu/allasok/kulso/617096) – provincia di Monza e della Brianza · **74**
 - [Contabile fornitori (f/m/nb)](https://haszno.com/hu/allasok/kulso/617090) – provincia di Milano · **76**
-- [Contabile (f/m/nb)](https://haszno.com/hu/allasok/kulso/616506) – provincia di Milano · **76**
+- [Contabile (f/m/nb)](https://haszno.com/hu/allasok/kulso/616506) – provincia di Milano · **71**
 - [Contabile fornitori (f/m/nb)](https://haszno.com/hu/allasok/kulso/616505) – provincia di Lecco · **76**
 - [Impiegato amministrativo contabile per studio notarile (f/m/nb)](https://haszno.com/hu/allasok/kulso/616286) – provincia di Monza e della Brianza · **74**
 - [Laureato giurusprudenza per studio notarile (f/m/nb)](https://haszno.com/hu/allasok/kulso/616173) – provincia di Monza e della Brianza · **74**
@@ -1311,10 +1311,10 @@ Haszno Score: **71**/100
 
 ## Randstad Talent Selection Rovigo (2)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Impiegato contabile](https://haszno.com/hu/allasok/kulso/612877) – provincia di Padova · **72**
-- [Addetto produzione categoria protetta](https://haszno.com/hu/allasok/kulso/543676) – provincia di Treviso · **70**
+- [Impiegato contabile](https://haszno.com/hu/allasok/kulso/612877) – provincia di Padova · **67**
+- [Addetto produzione categoria protetta](https://haszno.com/hu/allasok/kulso/543676) – provincia di Treviso · **65**
 
 ## Randstad Talent Selection San Bonifacio (2)
 
@@ -1523,9 +1523,9 @@ Haszno Score: **59**/100
 
 ## Relizont Filiale di Merate (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [operaio/operaia finta pelle](https://haszno.com/hu/allasok/kulso/612762) – Rogeno (LC) · **69**
+- [operaio/operaia finta pelle](https://haszno.com/hu/allasok/kulso/612762) – Rogeno (LC) · **64**
 
 ## Relizont Filiale di Milano Ovest (2)
 
@@ -1932,10 +1932,10 @@ Haszno Score: **62**/100
 
 ## Staff S.p.A. Filiale di Verona (2)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Addetto/a al magazzino e picking](https://haszno.com/hu/allasok/kulso/546412) – Nogarole Rocca (VR) · **68**
-- [Operaio/a alimentare](https://haszno.com/hu/allasok/kulso/546411) – Nogarole Rocca (VR) · **68**
+- [Addetto/a al magazzino e picking](https://haszno.com/hu/allasok/kulso/546412) – Nogarole Rocca (VR) · **63**
+- [Operaio/a alimentare](https://haszno.com/hu/allasok/kulso/546411) – Nogarole Rocca (VR) · **63**
 
 ## Staff S.p.A. Filiale GDO (4)
 

@@ -1,6 +1,6 @@
 # Nigeria – Nigéria
 
-6 open jobs · 5 companies · Haszno Score 70/100
+4 open jobs · 4 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,10 +27,3 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [HR Consultant](https://haszno.com/hu/allasok/kulso/648005) – Nigeria · **70**
-
-## Outcess (2)
-
-Haszno Score: **63**/100
-
-- [Data Entry Clerk](https://haszno.com/hu/allasok/kulso/485600) – Nigeria · **63**
-- [Virtual Executive Administrative Assistant](https://haszno.com/hu/allasok/kulso/485481) – Nigeria · **63**

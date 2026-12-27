@@ -1089,10 +1089,10 @@ Haszno Score: **70**/100
 
 ## Kaufland Slovenská republika v.o.s. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
 - [Recruitment asistent na polovičný úväzok - doba určitá (m/ž)](https://haszno.com/hu/allasok/kulso/636608) – Bratislava · **78**
-- [Asistent na odd. Kontroly kvality (m/ž)](https://haszno.com/hu/allasok/kulso/545395) – Bratislava · **73**
+- [Asistent na odd. Kontroly kvality (m/ž)](https://haszno.com/hu/allasok/kulso/545395) – Bratislava · **68**
 
 ## KLIMAVEX a.s. (1)
 

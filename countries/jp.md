@@ -1,6 +1,6 @@
 # Japan – Japán
 
-42 open jobs · 27 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+40 open jobs · 25 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,12 +41,6 @@ Haszno Score: **73**/100
 - [Support Delivery Manager](https://haszno.com/hu/allasok/kulso/573508) – Japan · **72**
 - [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Japan · **72**
 - [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **72**
-
-## BJAK (1)
-
-Haszno Score: **68**/100
-
-- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/485488) – Japan · **68**
 
 ## Cohere (1)
 
@@ -93,12 +87,6 @@ Haszno Score: **76**/100
 Haszno Score: **65**/100
 
 - [Data Science Engineer](https://haszno.com/hu/allasok/kulso/609479) – Japan · **65**
-
-## Instructure (1)
-
-Haszno Score: **67**/100
-
-- [Senior Marketing Manager, Japan](https://haszno.com/hu/allasok/kulso/460061) – Japan · remote · **67**
 
 ## Intel Corporation (1)
 

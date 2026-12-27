@@ -1,6 +1,6 @@
 # Békéscsaba · Hungary – Magyarország
 
-19 open jobs · 13 companies · Haszno Score 76/100
+17 open jobs · 13 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,11 +16,10 @@ Haszno Score: **70**/100
 
 - [Épületgépészeti projekt háttértámogató](https://haszno.com/hu/allasok/kulso/185683) – Békéscsaba · **70**
 
-## Hirschmann Car Communication Kft. (2)
+## Hirschmann Car Communication Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/484134) – Békéscsaba · **71**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/484133) – Békéscsaba · **76**
 
 ## Hovany Csoport (2)
@@ -48,12 +47,11 @@ Haszno Score: **78**/100
 
 - [RFP helyszíni ellenőrzési referens (Békéscsaba)](https://haszno.com/hu/allasok/kulso/499236) – Békéscsaba · **78**
 
-## Mbh Bank Nyrt. (4)
+## Mbh Bank Nyrt. (3)
 
 Haszno Score: **77**/100
 
 - [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572091) – Békéscsaba · **83**
-- [Univerzális tanácsadó - Békéscsaba (Hunyadi fiók)](https://haszno.com/hu/allasok/kulso/484136) – Békéscsaba · **76**
 - [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **74**
 - [CC Hitel munkatárs](https://haszno.com/hu/allasok/kulso/157105) – Békéscsaba · **74**
 

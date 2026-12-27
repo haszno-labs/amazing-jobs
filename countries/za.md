@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-25 open jobs · 20 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+24 open jobs · 19 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -115,12 +115,6 @@ Haszno Score: **70**/100
 - [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – South Africa · **75** · 🆕
 - [B2B Appointment Setter](https://haszno.com/hu/allasok/kulso/521374) – South Africa · **68**
 - [Medical Billing Coordinator](https://haszno.com/hu/allasok/kulso/509259) – South Africa · **68**
-
-## The Global Talent Co. (1)
-
-Haszno Score: **63**/100
-
-- [Field Sales Coordinator, AI (Johannesburg)](https://haszno.com/hu/allasok/kulso/485618) – South Africa · **63**
 
 ## TMA Proactive Partners (1)
 

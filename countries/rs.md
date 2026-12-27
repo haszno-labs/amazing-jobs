@@ -1,6 +1,6 @@
 # Serbia – Szerbia
 
-1,879 open jobs · 1,141 companies · Haszno Score 60/100 · 🆕 3 new in 24 h
+1,877 open jobs · 1,139 companies · Haszno Score 60/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -315,12 +315,6 @@ Haszno Score: **62**/100
 Haszno Score: **54**/100
 
 - [Predstavnik prodaje](https://haszno.com/hu/allasok/kulso/557480) – Beograd · **54**
-
-## Alimentiv (1)
-
-Haszno Score: **68**/100
-
-- [Sr Clinical Research Associate (Serbia)](https://haszno.com/hu/allasok/kulso/422670) – Serbia · remote · **68**
 
 ## All - Truck d.o.o. (1)
 
@@ -3786,12 +3780,6 @@ Haszno Score: **59**/100
 Haszno Score: **59**/100
 
 - [Client Relations Coordinator](https://haszno.com/hu/allasok/kulso/609131) – Serbia · remote · **59**
-
-## LVH Global (1)
-
-Haszno Score: **60**/100
-
-- [Guest Experience Planner](https://haszno.com/hu/allasok/kulso/481434) – Serbia · **60**
 
 ## M Plus Serbia d.o.o. (8)
 

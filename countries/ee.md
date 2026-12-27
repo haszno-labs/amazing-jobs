@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,060 open jobs · 357 companies · Haszno Score 57/100
+1,059 open jobs · 356 companies · Haszno Score 57/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -52,12 +52,6 @@ Haszno Score: **54**/100
 Haszno Score: **59**/100
 
 - [Õpetaja](https://haszno.com/hu/allasok/kulso/590375) – Harku vald · **59**
-
-## Aleph (1)
-
-Haszno Score: **63**/100
-
-- [Client Partner - ChatGPT Ads byAleph](https://haszno.com/hu/allasok/kulso/481376) – Estonia · **63**
 
 ## Alliance for Recruitment (2)
 
@@ -232,7 +226,7 @@ Haszno Score: **57**/100
 - [Senior Accountant (maternity cover)](https://haszno.com/hu/allasok/kulso/613356) – Estonia · **54**
 - [(Senior) Product Analyst, Rides Product (Parental Leave Cover)](https://haszno.com/hu/allasok/kulso/613355) – Estonia · remote · **62**
 - [Public Policy Manager, Baltics](https://haszno.com/hu/allasok/kulso/613354) – Estonia · remote · **62**
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/613351) – Estonia · **54**
+- [Senior Accountant](https://haszno.com/hu/allasok/kulso/613351) – Estonia · **49**
 - [Product Operations Specialist, Payments](https://haszno.com/hu/allasok/kulso/613348) – Estonia · **54**
 - [Senior Product Analyst, Driver Experience](https://haszno.com/hu/allasok/kulso/613294) – Estonia · remote · **62**
 - [Copy Editor](https://haszno.com/hu/allasok/kulso/613291) – Estonia · **54**
@@ -1719,7 +1713,7 @@ Haszno Score: **69**/100
 - [Kokk-pagar (sõidukompensatsioon) - Tabasalu Rimi Supermarket](https://haszno.com/hu/allasok/kulso/612242) – Estonia · **67**
 - [Teenindaja (tähtajaline leping) - Nurmenuku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/612154) – Estonia · **67**
 - [Teenindaja - Pärnu Kaubamajaka Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/612150) – Estonia · remote · **67**
-- [Kaubapaigutaja - Ülemiste Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/612133) – Estonia · **67**
+- [Kaubapaigutaja - Ülemiste Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/612133) – Estonia · **62**
 - [Teenindaja (värske osakond) (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/612057) – Estonia · **67**
 - [Kokk Rimi keskköögis / Повар в центральной кухне (договор подряда)](https://haszno.com/hu/allasok/kulso/612056) – Estonia · **67**
 - [Vahetuse vanem - Juhkentali Mini Rimi](https://haszno.com/hu/allasok/kulso/611863) – Estonia · **67**
@@ -1800,7 +1794,7 @@ Haszno Score: **65**/100
 - [Jalaravi õde](https://haszno.com/hu/allasok/kulso/592135) – Estonia · **62**
 - [Tegevusjuhendaja- noorsootöötaja](https://haszno.com/hu/allasok/kulso/592134) – Viljandimaa · **70**
 - [Sotsiaaltöötaja](https://haszno.com/hu/allasok/kulso/592133) – Estonia · **62**
-- [Puhastusteenindaja (0,5)](https://haszno.com/hu/allasok/kulso/592132) – Viljandimaa · **70**
+- [Puhastusteenindaja (0,5)](https://haszno.com/hu/allasok/kulso/592132) – Viljandimaa · **65**
 - [Sotsiaaltöötaja (HRK)](https://haszno.com/hu/allasok/kulso/592131) – Viljandimaa · **70**
 
 ## Saaremaa Vallavalitsus (2)

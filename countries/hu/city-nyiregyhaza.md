@@ -1,6 +1,6 @@
 # Nyíregyháza · Hungary – Magyarország
 
-39 open jobs · 26 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+38 open jobs · 25 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -98,12 +98,6 @@ Haszno Score: **83**/100
 - [HR gyakornok – Nyíregyháza](https://haszno.com/hu/allasok/kulso/709961) – Nyíregyháza · **88**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/559956) – Nyíregyháza · **77**
 
-## MVM Csoport (1)
-
-Haszno Score: **59**/100
-
-- [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/454421) – Nyíregyháza · **59**
-
 ## Mvm Ugyfelkapcsolati Kft. (1)
 
 Haszno Score: **78**/100
@@ -172,7 +166,7 @@ Haszno Score: **69**/100
 
 ## Work Vox B V (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/546282) – Nyíregyháza · **68**
-- [Pénzügyi, gazdasági vezető / Főkönyvelő](https://haszno.com/hu/allasok/kulso/546281) – Nyíregyháza · **68**
+- [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/546282) – Nyíregyháza · **66**
+- [Pénzügyi, gazdasági vezető / Főkönyvelő](https://haszno.com/hu/allasok/kulso/546281) – Nyíregyháza · **66**

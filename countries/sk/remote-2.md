@@ -1,110 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,401 open jobs · 1,256 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
+3,365 open jobs · 1,249 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Uptech Solution PTE Ltd (1)
-
-Haszno Score: **83**/100
-
-- [Sales Specialist](https://haszno.com/hu/allasok/kulso/484460) – remote · **83**
-
-## Usobi (1)
-
-Haszno Score: **71**/100
-
-- [Business Development Officer (High-Risk)](https://haszno.com/hu/allasok/kulso/425788) – remote · **71**
-
-## UTILITY PARTNERS GmbH (1)
-
-Haszno Score: **76**/100
-
-- [Consultant (m/w/d) Smart Metering](https://haszno.com/hu/allasok/kulso/2688) – remote · **76**
-
-## Utopia Co-Living (1)
-
-Haszno Score: **78**/100
-
-- [Permissions manager](https://haszno.com/hu/allasok/kulso/334892) – remote · **78**
-
-## uvation (1)
-
-Haszno Score: **73**/100
-
-- [Corporate Legal Consultant / Attorney](https://haszno.com/hu/allasok/kulso/442712) – remote · **73**
-
-## VALD (1)
-
-Haszno Score: **71**/100
-
-- [Technical Support Representative](https://haszno.com/hu/allasok/kulso/536625) – remote · **71**
-
-## Valdera (2)
-
-Haszno Score: **75**/100
-
-- [Senior Manager, Value Creation (Europe)](https://haszno.com/hu/allasok/kulso/305322) – remote · **75**
-- [Customer Success Manager (Europe)](https://haszno.com/hu/allasok/kulso/301514) – remote · **75**
-
-## Valkental (4)
-
-Haszno Score: **71**/100
-
-- [Video Editor (Cutter) - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/266744) – remote · **71**
-- [Junior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264924) – remote · **71**
-- [Senior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264409) – remote · **71**
-- [Performance Marketing Manager - Meta Ads / Senior Media Buyer (m/w/d)](https://haszno.com/hu/allasok/kulso/198036) – remote · **71**
-
-## Valsoft Corporation (4)
-
-Haszno Score: **76**/100
-
-- [Junior System Administrator](https://haszno.com/hu/allasok/kulso/656024) – remote · **85**
-- [Business Development Director (Europe) - Exeevo Lifesciences CRM](https://haszno.com/hu/allasok/kulso/19756) – remote · **74**
-- [Agentic Software Developer](https://haszno.com/hu/allasok/kulso/2372) – remote · **72**
-- [Tech Lead, Agentic Development](https://haszno.com/hu/allasok/kulso/2322) – remote · **72**
-
-## Valutico (2)
-
-Haszno Score: **75**/100
-
-- [Sales Development Representative (SDR) - Virtual Data Rooms\: Europe](https://haszno.com/hu/allasok/kulso/351672) – remote · **75**
-- [Account Executive - Virtual Data Rooms (Europe)](https://haszno.com/hu/allasok/kulso/351640) – remote · **75**
-
-## Vana Foundation (1)
-
-Haszno Score: **67**/100
-
-- [Developer Advocate / Wizard](https://haszno.com/hu/allasok/kulso/2207) – remote · **67**
-
-## Vantage Point (1)
-
-Haszno Score: **69**/100
-
-- [Business Development Representative - Central &amp; Eastern Europe](https://haszno.com/hu/allasok/kulso/679094) – remote · **69**
-
-## Vantive Health LLC (1)
-
-Haszno Score: **82**/100
-
-- [Senior Medical Affairs Manager EMEA – Acute Therapies (w/m/d)](https://haszno.com/hu/allasok/kulso/650374) – remote · **82**
-
-## VB Spine, LLC (1)
-
-Haszno Score: **82**/100
-
-- [Senior JD Edwards Analyst](https://haszno.com/hu/allasok/kulso/442097) – remote · **82**
-
-## vCluster Labs (1)
-
-Haszno Score: **76**/100
-
-- [EMEA Partnerships &amp; Ecosystems Leader](https://haszno.com/hu/allasok/kulso/225198) – remote · **76**
 
 ## Veeva Systems (40)
 
@@ -425,11 +327,10 @@ Haszno Score: **83**/100
 - [Chief of Staff (all genders)](https://haszno.com/hu/allasok/kulso/335449) – remote · **81**
 - [Senior Cloud Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/276972) – remote · **83**
 
-## Wavelength Network (2)
+## Wavelength Network (1)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
-- [Freelance Media &amp; Sports Lawyer](https://haszno.com/hu/allasok/kulso/436249) – remote · **66**
 - [Freelance Paralegal (Media &amp; IP)](https://haszno.com/hu/allasok/kulso/178615) – remote · **64**
 
 ## Wayflyer (4)
@@ -498,9 +399,9 @@ Haszno Score: **67**/100
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/2506) – remote · **67**
 
-## Welo Global (9)
+## Welo Global (8)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [English to German Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522355) – remote · **81**
 - [English to Polish Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522209) – remote · **81**
@@ -508,7 +409,6 @@ Haszno Score: **78**/100
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455437) – remote · **81**
 - [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **76**
 - [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **78**
-- [Spanish (Spain) to English Pharmacovigilance Linguist](https://haszno.com/hu/allasok/kulso/367304) – remote · **70**
 - [English to Serbian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/289992) – remote · **78**
 - [Shape the Future of AI — Czech Talent Hub](https://haszno.com/hu/allasok/kulso/228317) – remote · **76**
 
@@ -832,12 +732,11 @@ Haszno Score: **72**/100
 - [Senior AQA Engineer](https://haszno.com/hu/allasok/kulso/1753) – remote · **72**
 - [Senior Angular Developer](https://haszno.com/hu/allasok/kulso/1751) – remote · **72**
 
-## Zabota LLC (2)
+## Zabota LLC (1)
 
-Haszno Score: **81**/100
+Haszno Score: **86**/100
 
 - [Creative Strategist](https://haszno.com/hu/allasok/kulso/266759) – remote · **86**
-- [Creative Graphic Designer](https://haszno.com/hu/allasok/kulso/208509) – remote · **76**
 
 ## Zact (2)
 

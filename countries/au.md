@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-94 open jobs · 67 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+91 open jobs · 64 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -181,12 +181,6 @@ Haszno Score: **65**/100
 
 - [Junior DevOps Engineer](https://haszno.com/hu/allasok/kulso/517135) – Australia · **65**
 
-## Framestore (1)
-
-Haszno Score: **60**/100
-
-- [FX TD - Short Term](https://haszno.com/hu/allasok/kulso/485433) – Australia · **60**
-
 ## GitLab (3)
 
 Haszno Score: **78**/100
@@ -314,12 +308,6 @@ Haszno Score: **66**/100
 - [Bookeeper Admin - Xero Expert](https://haszno.com/hu/allasok/kulso/529768) – Australia · **66**
 - [AU DAYSHIFT, REMOTE - Admin/Bookkeeper](https://haszno.com/hu/allasok/kulso/529767) – Australia · **66**
 
-## Sensiba LLP (1)
-
-Haszno Score: **63**/100
-
-- [Product Engineer](https://haszno.com/hu/allasok/kulso/481346) – Australia · **63**
-
 ## ShiftCare (1)
 
 Haszno Score: **63**/100
@@ -412,12 +400,6 @@ Haszno Score: **71**/100
 Haszno Score: **81**/100
 
 - [MSR Project - Chinese Quality Control](https://haszno.com/hu/allasok/kulso/679569) – Australia · remote · **81**
-
-## Work With Us - UP Education (1)
-
-Haszno Score: **60**/100
-
-- [Health &amp; Safety Wellbeing Advisor](https://haszno.com/hu/allasok/kulso/481359) – Australia · **60**
 
 ## WorkWave (1)
 

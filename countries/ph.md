@@ -1,6 +1,6 @@
 # Philippines – Fülöp-szigetek
 
-171 open jobs · 112 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
+166 open jobs · 109 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -138,12 +138,6 @@ Haszno Score: **65**/100
 
 - [Client Experience Support Specialist](https://haszno.com/hu/allasok/kulso/602811) – Philippines · **65**
 
-## Cloudbeds (1)
-
-Haszno Score: **66**/100
-
-- [Accounting Specialist - Philippines](https://haszno.com/hu/allasok/kulso/460069) – Philippines · remote · **66**
-
 ## Cognizant (1)
 
 Haszno Score: **77**/100
@@ -271,12 +265,6 @@ Haszno Score: **65**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/622520) – Philippines · **65**
 
-## Fyfe (1)
-
-Haszno Score: **60**/100
-
-- [Senior Electrical Engineer](https://haszno.com/hu/allasok/kulso/481308) – Philippines · **60**
-
 ## Gloss (1)
 
 Haszno Score: **70**/100
@@ -301,25 +289,17 @@ Haszno Score: **70**/100
 
 - [Accounting and Finance Manager](https://haszno.com/hu/allasok/kulso/697397) – Philippines · **70** · 🆕
 
-## Inizio Medical (2)
-
-Haszno Score: **66**/100
-
-- [Medical Information Specialist - Team Lead (Licensed) -](https://haszno.com/hu/allasok/kulso/460068) – Philippines · remote · **66**
-- [Quality Analyst -](https://haszno.com/hu/allasok/kulso/460064) – Philippines · remote · **66**
-
 ## Innovative Restorations (1)
 
 Haszno Score: **65**/100
 
 - [Remote Paid Ads Manager](https://haszno.com/hu/allasok/kulso/569304) – Philippines · **65**
 
-## Instructure (2)
+## Instructure (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Team Lead, Accounts Payable](https://haszno.com/hu/allasok/kulso/537550) – Philippines · remote · **80**
-- [Procurement Ops Manager](https://haszno.com/hu/allasok/kulso/460063) – Philippines · remote · **73**
 
 ## Intelus Agency (1)
 

@@ -1,14 +1,8 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-27 open jobs · 25 companies · Haszno Score 74/100
+24 open jobs · 22 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## Ad Novas Tanacsado Kereskedelmi és Szolgáltató Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Részmunkaidős virágkötő](https://haszno.com/hu/allasok/kulso/484017) – Budapest · **68**
 
 ## Agroprodukt Zrt. (1)
 
@@ -113,18 +107,6 @@ Haszno Score: **75**/100
 Haszno Score: **81**/100
 
 - [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **81**
-
-## Pusztavami Tejszovetkezet Zrt. (1)
-
-Haszno Score: **71**/100
-
-- [Állatgondozó](https://haszno.com/hu/allasok/kulso/467508) – Pusztavam · **71**
-
-## Sasdi Agro Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Mezőgazdasági gépszerelő](https://haszno.com/hu/allasok/kulso/484129) – Sasd · **68**
 
 ## Staphyt Hungary Kft. (1)
 

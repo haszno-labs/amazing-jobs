@@ -1,6 +1,6 @@
 # Mexico – Mexikó
 
-156 open jobs · 104 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+147 open jobs · 100 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -108,12 +108,6 @@ Haszno Score: **73**/100
 
 - [Regional Product Manager](https://haszno.com/hu/allasok/kulso/689791) – Mexico · **73**
 
-## Capgemini Technology Services (1)
-
-Haszno Score: **63**/100
-
-- [Senior Full Stack Mobile Developer, Remote in México (Aguascalientes, MX)](https://haszno.com/hu/allasok/kulso/485567) – Mexico · **63**
-
 ## Caylent (1)
 
 Haszno Score: **69**/100
@@ -163,12 +157,11 @@ Haszno Score: **70**/100
 
 - [Aplicador de estudios estudios San Mateo Tlaltenango](https://haszno.com/hu/allasok/kulso/707549) – Mexico · **70** · 🆕
 
-## DaCodes (2)
+## DaCodes (1)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
 - [SR Full Stack Engineer \| PHP/Laravel &amp; Vue.js \| English Required \| MEXICO only](https://haszno.com/hu/allasok/kulso/622413) – Mexico · **70**
-- [Senior Salesforce Developer - Intermediate English (Mexico Only, No LATAM)](https://haszno.com/hu/allasok/kulso/481396) – Mexico · **63**
 
 ## Dandy (3)
 
@@ -272,12 +265,6 @@ Haszno Score: **78**/100
 
 - [Onboarding Specialist (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/684025) – Mexico · remote · **78**
 
-## Humand (1)
-
-Haszno Score: **60**/100
-
-- [Research Analyst \| Mexico](https://haszno.com/hu/allasok/kulso/485561) – Mexico · **60**
-
 ## Hyre (1)
 
 Haszno Score: **73**/100
@@ -314,18 +301,11 @@ Haszno Score: **73**/100
 
 - [Associate Global Quality Documentation](https://haszno.com/hu/allasok/kulso/684423) – Mexico · **73**
 
-## Instructure (2)
+## Instructure (1)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [CX Insights Analyst](https://haszno.com/hu/allasok/kulso/491943) – Mexico · remote · **76**
-- [Customer Service Operations Analyst](https://haszno.com/hu/allasok/kulso/460067) – Mexico · remote · **73**
-
-## Intagono (1)
-
-Haszno Score: **60**/100
-
-- [Diseñador motion para publicidad digital](https://haszno.com/hu/allasok/kulso/485570) – Mexico · **60**
 
 ## IT SCOUT (1)
 
@@ -450,15 +430,6 @@ Haszno Score: **82**/100
 Haszno Score: **70**/100
 
 - [Registered Nurse](https://haszno.com/hu/allasok/kulso/529672) – Mexico · **70**
-
-## Proper AI (4)
-
-Haszno Score: **66**/100
-
-- [Accountant II - Mexico remote](https://haszno.com/hu/allasok/kulso/468476) – Mexico · remote · **64**
-- [Accounting Manager - Mexico remote](https://haszno.com/hu/allasok/kulso/468461) – Mexico · remote · **68**
-- [General Accountant - Mexico remote](https://haszno.com/hu/allasok/kulso/468460) – Mexico · remote · **66**
-- [Senior Accountant - Mexico remote](https://haszno.com/hu/allasok/kulso/468458) – Mexico · remote · **66**
 
 ## RAB2B (1)
 

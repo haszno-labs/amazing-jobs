@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-392 open jobs · 228 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+390 open jobs · 228 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -249,10 +249,10 @@ Haszno Score: **83**/100
 
 ## Castrol (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Finance Data Operations Senior Analyst](https://haszno.com/hu/allasok/kulso/603520) – Hungary - Budapest · **74**
-- [ARC SME](https://haszno.com/hu/allasok/kulso/603518) – Hungary - Budapest · **84**
+- [Finance Data Operations Senior Analyst](https://haszno.com/hu/allasok/kulso/603520) – Hungary - Budapest · **76**
+- [ARC SME](https://haszno.com/hu/allasok/kulso/603518) – Hungary - Budapest · **86**
 
 ## CATL Debrecen (1)
 
@@ -773,16 +773,13 @@ Haszno Score: **65**/100
 
 - [Trade Finance Specialist](https://haszno.com/hu/allasok/kulso/619609) – Hungary · **65**
 
-## Kostal Global Business Services Center Kft. (6)
+## Kostal Global Business Services Center Kft. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/538698) – Budapest · remote · **71**
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/515960) – Hungary · **70**
 - [Intercompany Accountant](https://haszno.com/hu/allasok/kulso/515958) – Hungary · **70**
-- [Finance Trainee (Accounts Receivable)](https://haszno.com/hu/allasok/kulso/484077) – Hungary · **65**
-- [Global Compensation &amp; Benefits Specialist](https://haszno.com/hu/allasok/kulso/484075) – Hungary · **65**
-- [Finance Trainee (General Ledger)](https://haszno.com/hu/allasok/kulso/484074) – Hungary · **65**
 
 ## KOSTAL Group (4)
 
@@ -1006,10 +1003,11 @@ Haszno Score: **72**/100
 
 - [Bérszámfejtő és társadalombiztosítási ügyintéző](https://haszno.com/hu/allasok/kulso/157243) – Budapest · **72**
 
-## MOL Group (2)
+## MOL Group (3)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Personal Assistant to Group DS Asset and Investment Management VP](https://haszno.com/hu/allasok/kulso/734134) – Budapest · **82**
 - [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/663951) – Budapest · **82**
 - [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/610154) – Budapest · **75**
 
@@ -1522,9 +1520,9 @@ Haszno Score: **73**/100
 
 ## Work Vox B V (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Pénzügyi, gazdasági vezető / Főkönyvelő](https://haszno.com/hu/allasok/kulso/546281) – Nyíregyháza · **68**
+- [Pénzügyi, gazdasági vezető / Főkönyvelő](https://haszno.com/hu/allasok/kulso/546281) – Nyíregyháza · **66**
 
 ## Yadimen Consulting Limited (3)
 

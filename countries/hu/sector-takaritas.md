@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-47 open jobs · 35 companies · Haszno Score 78/100
+45 open jobs · 33 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -104,12 +104,6 @@ Haszno Score: **73**/100
 
 - [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Budapest · **73**
 
-## Green Shield Kereskedelmi és Szolgáltató Kft. (1)
-
-Haszno Score: **63**/100
-
-- [Vagyonőr](https://haszno.com/hu/allasok/kulso/484021) – Hungary · **63**
-
 ## Hungarocontrol Zrt. (1)
 
 Haszno Score: **77**/100
@@ -159,12 +153,6 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Inspektor](https://haszno.com/hu/allasok/kulso/284217) – Budapest · **75**
-
-## Nke Campus Xxi Nonprofit Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Épületfelelős](https://haszno.com/hu/allasok/kulso/483990) – Budapest · **68**
 
 ## Nyergesújfalu Város Önkormányzata (1)
 

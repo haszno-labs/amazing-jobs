@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-200 open jobs · 91 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+191 open jobs · 85 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -229,12 +229,6 @@ Haszno Score: **65**/100
 
 - [Mosogató - nyugdíjas](https://haszno.com/hu/allasok/kulso/601425) – Hungary · **65**
 
-## Gws Szolgáltató Iskolaszövetkezet (1)
-
-Haszno Score: **63**/100
-
-- [Reggeliztető felszolgáló (diák) - Diákmunka](https://haszno.com/hu/allasok/kulso/483972) – Hungary · **63**
-
 ## Helita Idegenforgalmi és Szallodafenntarto Korlátolt Felelősségű (1)
 
 Haszno Score: **70**/100
@@ -246,12 +240,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/572093) – Budapest · **73**
-
-## Hotel Ozon Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Marketingspecialista](https://haszno.com/hu/allasok/kulso/475828) – Gyöngyös · **68**
 
 ## Ihi Magyarország Zrt. (1)
 
@@ -347,9 +335,9 @@ Haszno Score: **73**/100
 
 - [Felszolgáló](https://haszno.com/hu/allasok/kulso/490934) – Szolnok · **73**
 
-## Mads Marton Aron Iskolaszövetkezet (29)
+## Mads Marton Aron Iskolaszövetkezet (28)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
 - [Diákmunka a Széna téri Starbucks-ban - légy te a kávézók lelke!](https://haszno.com/hu/allasok/kulso/687556) – Budapest · **85**
 - [Kávé, jófej csapat, laza hangulat - barista diákmunka a Mammut Starbucks-ban](https://haszno.com/hu/allasok/kulso/687555) – Budapest · **85**
@@ -379,7 +367,6 @@ Haszno Score: **82**/100
 - [Csatlakozz a KFC csapatához - Veszprém Tesco DT - Diákmunka](https://haszno.com/hu/allasok/kulso/515986) – Veszprém · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Kőbányai út](https://haszno.com/hu/allasok/kulso/515985) – Budapest · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Pólus Center](https://haszno.com/hu/allasok/kulso/515984) – Budapest · **78**
-- [Pultos diákmunka – Crazy Bubble Campona](https://haszno.com/hu/allasok/kulso/483977) – Budapest · **73**
 
 ## Magyar Kiraly Management Kft. (1)
 
@@ -482,12 +469,6 @@ Haszno Score: **75**/100
 
 - [szakács](https://haszno.com/hu/allasok/kulso/637766) – Celldömölk · **75**
 
-## Novotel Budapest City Budapest Congress Center (1)
-
-Haszno Score: **60**/100
-
-- [Deputy Housekeeping Manager](https://haszno.com/hu/allasok/kulso/483982) – Budapest · **60**
-
 ## Onobar Kft. (1)
 
 Haszno Score: **73**/100
@@ -511,31 +492,11 @@ Haszno Score: **78**/100
 
 - [Felszolgáló](https://haszno.com/hu/allasok/kulso/669396) – Kospallag · **78**
 
-## Pannon Work Iskolaszövetkezet (2)
-
-Haszno Score: **69**/100
-
-- [Kazincbarcika könyvűrúsítás Hostess - Diákmunka](https://haszno.com/hu/allasok/kulso/483983) – Kazincbarcika · **73**
-- [Kávébolti kisegítő - diákmunka](https://haszno.com/hu/allasok/kulso/483981) – Hungary · **65**
-
 ## Parizs Property Kft. (1)
 
 Haszno Score: **73**/100
 
 - [Éjszakai recepciós (Párisi Udvar Hotel Budapest)](https://haszno.com/hu/allasok/kulso/515996) – Budapest · **73**
-
-## Pizza Forte Kft. (2)
-
-Haszno Score: **67**/100
-
-- [Területi vezető](https://haszno.com/hu/allasok/kulso/483976) – Hungary · **63**
-- [Pizza készítő (konyhai dolgozó)](https://haszno.com/hu/allasok/kulso/475852) – Kecskemét · **71**
-
-## Pizzavas Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Szakács](https://haszno.com/hu/allasok/kulso/483980) – Miskolc · **68**
 
 ## Plazs Nyar Kft. (2)
 

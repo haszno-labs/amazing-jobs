@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-39 open jobs · 27 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+36 open jobs · 25 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -100,13 +100,12 @@ Haszno Score: **72**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551604) – Ukraine · **72**
 
-## Nextiva (3)
+## Nextiva (2)
 
-Haszno Score: **76**/100
+Haszno Score: **82**/100
 
 - [Technical Onboarding Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/670066) – Ukraine · remote · **84**
 - [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Ukraine · remote · **80**
-- [Customer Support Representative (Night Shift)](https://haszno.com/hu/allasok/kulso/422671) – Ukraine · remote · **65**
 
 ## OSW Group (1)
 
@@ -126,23 +125,11 @@ Haszno Score: **70**/100
 
 - [Language Lead - Polish (Ukraine)](https://haszno.com/hu/allasok/kulso/496498) – Ukraine · **70**
 
-## Precoro Inc (1)
-
-Haszno Score: **71**/100
-
-- [Product Marketing Lead (B2B SaaS)](https://haszno.com/hu/allasok/kulso/481360) – Ukraine · **71**
-
 ## PwC Ukraine (1)
 
 Haszno Score: **71**/100
 
 - [Senior AI Agent Engineer](https://haszno.com/hu/allasok/kulso/696518) – Lviv, Ukraine · **71** · 🆕
-
-## REW Technology (1)
-
-Haszno Score: **65**/100
-
-- [Service Desk Support Engineer](https://haszno.com/hu/allasok/kulso/485535) – Ukraine · **65**
 
 ## Sigma Software (2)
 

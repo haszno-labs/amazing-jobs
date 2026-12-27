@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-44 open jobs · 36 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+43 open jobs · 35 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,12 +34,6 @@ Haszno Score: **75**/100
 Haszno Score: **83**/100
 
 - [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **83**
-
-## Calippo Szallitmanyozasi Szolgáltató Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Nagybusz vezető](https://haszno.com/hu/allasok/kulso/467556) – Veszprém · **68**
 
 ## Cib Bank Zrt. (1)
 
@@ -206,7 +200,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Veszprém · **78**
+- [Teszt technikus](https://haszno.com/hu/allasok/kulso/546319) – Veszprém · **76**
 - [Csomagolási specialista](https://haszno.com/hu/allasok/kulso/546315) – Veszprém · **83**
 - [Gépbeállító technikus](https://haszno.com/hu/allasok/kulso/515948) – Veszprém · **76**
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/491042) – Veszprém · **76**

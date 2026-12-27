@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-22 open jobs · 17 companies · Haszno Score 71/100
+21 open jobs · 17 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,13 +10,12 @@ Haszno Score: **75**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/676907) – Jakarta, Indonesia · remote · **75**
 
-## BJAK (3)
+## BJAK (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/631216) – Indonesia · **75**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626882) – Indonesia · **75**
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/485472) – Indonesia · **68**
 
 ## Codekeeper (1)
 

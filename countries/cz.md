@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,632 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
+7,631 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1615,7 +1615,7 @@ Haszno Score: **67**/100
 
 - [Senior Backend Engineer, Actors](https://haszno.com/hu/allasok/kulso/545507) – Praha · **65**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/545506) – Praha · **65**
-- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/544893) – Praha · **65**
+- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/544893) – Praha · **60**
 - [Senior Search and Recommendations Engineer, Store](https://haszno.com/hu/allasok/kulso/544884) – Praha · remote · **65**
 - [Senior Marketing Analytics Engineer](https://haszno.com/hu/allasok/kulso/544128) – Praha · **69**
 - [Senior Product Manager, Unblocking](https://haszno.com/hu/allasok/kulso/543808) – Praha · **69**
@@ -2956,12 +2956,11 @@ Haszno Score: **64**/100
 
 - [AI Product Engineer - Buďte první, kdo přinese AI do GEOSANu](https://haszno.com/hu/allasok/kulso/543496) – Praha · **64**
 
-## Bloomreach (2)
+## Bloomreach (1)
 
-Haszno Score: **67**/100
+Haszno Score: **73**/100
 
 - [Senior Solutions Consultant](https://haszno.com/hu/allasok/kulso/484800) – Czechia · remote · **73**
-- [Senior Data Scientist - Personalization &amp; Predictions](https://haszno.com/hu/allasok/kulso/422659) – Czechia · remote · **61**
 
 ## Bludspeed s.r.o. (1)
 
@@ -7140,7 +7139,7 @@ Haszno Score: **67**/100
 Haszno Score: **72**/100
 
 - [Security Engineer (Platform / DevSecOps) 🚀](https://haszno.com/hu/allasok/kulso/579995) – Praha · **73**
-- [Senior Python Developer – asynchronní real-time data 🚀](https://haszno.com/hu/allasok/kulso/545518) – Praha · **70**
+- [Senior Python Developer – asynchronní real-time data 🚀](https://haszno.com/hu/allasok/kulso/545518) – Praha · **65**
 - [Data Engineer 🚀](https://haszno.com/hu/allasok/kulso/544876) – Praha · **73**
 - [Trading Performance Analyst 🚀](https://haszno.com/hu/allasok/kulso/544634) – Praha · **73**
 - [Senior Fullstack Engineer 🚀](https://haszno.com/hu/allasok/kulso/544628) – Praha · **73**
@@ -7312,10 +7311,10 @@ Haszno Score: **73**/100
 
 ## Epico International .s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
 - [Sales Representative CS+EN](https://haszno.com/hu/allasok/kulso/610291) – Praha · **80**
-- [Production &amp; Sourcing Specialist - Apple Accessories](https://haszno.com/hu/allasok/kulso/545230) – Praha · **71**
+- [Production &amp; Sourcing Specialist - Apple Accessories](https://haszno.com/hu/allasok/kulso/545230) – Praha · **66**
 
 ## Epifany s.r.o. (2)
 
@@ -10661,3 +10660,11 @@ Haszno Score: **63**/100
 Haszno Score: **55**/100
 
 - [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **55**
+
+## IF FACILITY a.s. (3)
+
+Haszno Score: **65**/100
+
+- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/563171) – Praha · **61**
+- [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/562141) – Bruntál · **65**
+- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/561093) – Praha · **68**

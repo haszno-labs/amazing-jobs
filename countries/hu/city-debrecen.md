@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-118 open jobs · 73 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+116 open jobs · 71 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -398,12 +398,6 @@ Haszno Score: **74**/100
 
 - [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - DEBRECEN](https://haszno.com/hu/allasok/kulso/129075) – Debrecen · **74**
 
-## Saubermacher Kristaly Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **68**
-
 ## Schaeffler (4)
 
 Haszno Score: **80**/100
@@ -457,12 +451,6 @@ Haszno Score: **76**/100
 
 - [Konyhai kolléga](https://haszno.com/hu/allasok/kulso/601466) – Debrecen · **76**
 - [Pultos kolléga](https://haszno.com/hu/allasok/kulso/601429) – Debrecen · **76**
-
-## Trans Sped Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Karbantartó (Debrecen)](https://haszno.com/hu/allasok/kulso/122067) – Debrecen · **64**
 
 ## Tranzit Ker Zrt. (2)
 

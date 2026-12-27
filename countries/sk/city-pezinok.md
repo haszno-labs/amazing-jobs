@@ -1,6 +1,6 @@
 # Pezinok · Slovakia – Szlovákia
 
-47 open jobs · 35 companies · Haszno Score 72/100
+47 open jobs · 35 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,9 +42,9 @@ Haszno Score: **78**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Klientsky pracovník pre Poštovú banku - Pezinok (M/Ž)](https://haszno.com/hu/allasok/kulso/578989) – Pezinok · **71**
+- [Klientsky pracovník pre Poštovú banku - Pezinok (M/Ž)](https://haszno.com/hu/allasok/kulso/578989) – Pezinok · **66**
 
 ## Family Dental Care s. r. o. (1)
 

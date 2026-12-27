@@ -1,6 +1,6 @@
 # Belgium
 
-249 open jobs · 41 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+247 open jobs · 40 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -121,7 +121,7 @@ Haszno Score: **65**/100
 
 - [Traducteurs Spécialisés dans la Traduction Institutionnelle](https://haszno.com/hu/allasok/kulso/469036) – Belgium · **65**
 
-## Elia Group (18)
+## Elia Group (17)
 
 Haszno Score: **74**/100
 
@@ -130,7 +130,6 @@ Haszno Score: **74**/100
 - [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Belgia · **76**
 - [Demand &amp; Configuration Expert](https://haszno.com/hu/allasok/kulso/683095) – Belgia · **76**
 - [Product Manager Grid Connection Methodology](https://haszno.com/hu/allasok/kulso/683082) – Belgia · **76**
-- [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/622089) – Belgia · **71**
 - [Product Owner for Engineering Solutions](https://haszno.com/hu/allasok/kulso/622037) – Belgia · **69**
 - [Expert GIS / AIS](https://haszno.com/hu/allasok/kulso/618093) – Belgia · **73**
 - [Technician](https://haszno.com/hu/allasok/kulso/617393) – Belgia · **69**
@@ -173,12 +172,6 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [Lead Project Manager](https://haszno.com/hu/allasok/kulso/500800) – Belgium · **70**
-
-## Horizon3.ai (1)
-
-Haszno Score: **67**/100
-
-- [Enterprise Account Executive, Belgium](https://haszno.com/hu/allasok/kulso/422653) – Belgium · remote · **67**
 
 ## imec (1)
 
