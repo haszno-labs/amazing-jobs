@@ -8581,10 +8581,10 @@ Haszno Score: **66**/100
 
 ## Codal (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Conversion Rate Optimization Strategist](https://haszno.com/hu/allasok/kulso/694247) – Chicago, IL · **74**
-- [Account Executive - Digital Transformation](https://haszno.com/hu/allasok/kulso/634235) – Chicago, IL · **74**
+- [Account Executive - Digital Transformation](https://haszno.com/hu/allasok/kulso/634235) – Chicago, IL · **69**
 
 ## CodePath (1)
 

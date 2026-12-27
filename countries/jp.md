@@ -1,13 +1,12 @@
 # Japan – Japán
 
-40 open jobs · 25 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+40 open jobs · 25 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Rakuten – Tokyo, Japan · **71** · 🆕
-- [New Business Account Executive](https://haszno.com/hu/allasok/kulso/706491) – Twilio – Japan · remote · **80** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -75,10 +74,10 @@ Haszno Score: **73**/100
 
 ## GitLab (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **76**
-- [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **78**
+- [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **76**
 - [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **76**
 - [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/492400) – Japan · **73**
 
@@ -146,7 +145,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [New Business Account Executive](https://haszno.com/hu/allasok/kulso/706491) – Japan · remote · **80** · 🆕
+- [New Business Account Executive](https://haszno.com/hu/allasok/kulso/706491) – Japan · remote · **80**
 - [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/512765) – Japan · remote · **73**
 
 ## Vercel (1)

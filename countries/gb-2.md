@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,625 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+4,625 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -651,7 +651,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Staff Engineer - Telematics](https://haszno.com/hu/allasok/kulso/706250) – United Kingdom · remote · **78** · 🆕
+- [Staff Engineer - Telematics](https://haszno.com/hu/allasok/kulso/706250) – United Kingdom · remote · **78**
 - [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/696080) – United Kingdom · remote · **80**
 - [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **77**
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **77**
@@ -1994,8 +1994,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **80**/100
 
-- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/706251) – United Kingdom · remote · **80** · 🆕
-- [Director, New Business Sales North](https://haszno.com/hu/allasok/kulso/706249) – United Kingdom · remote · **82** · 🆕
+- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/706251) – United Kingdom · remote · **80**
+- [Director, New Business Sales North](https://haszno.com/hu/allasok/kulso/706249) – United Kingdom · remote · **82**
 - [Director, New Business Sales North](https://haszno.com/hu/allasok/kulso/637978) – United Kingdom · **77**
 
 ## TXP Technology x People (1)

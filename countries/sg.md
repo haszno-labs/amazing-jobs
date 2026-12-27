@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-66 open jobs · 47 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+67 open jobs · 48 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,6 +55,12 @@ Haszno Score: **65**/100
 Haszno Score: **76**/100
 
 - [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Singapore · remote · **76**
+
+## Codex Solutions (1)
+
+Haszno Score: **65**/100
+
+- [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/735206) – Singapore · **65**
 
 ## Crowdstrike (4)
 
@@ -173,9 +179,9 @@ Haszno Score: **85**/100
 
 ## Nethermind (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Singapore · remote · **68**
+- [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Singapore · remote · **66**
 
 ## NVIDIA (1)
 

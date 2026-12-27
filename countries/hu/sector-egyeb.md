@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-161 open jobs · 99 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+162 open jobs · 100 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Agromilk Co. ltd. – Székesfehérvár · **85** · 🆕
 - [Scandinavian (Swedish, Norwegian, Danish, Finnish) Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/734136) – EPTA GROUP – Budapest · **74** · 🆕
 - [Internship Future Opportunities](https://haszno.com/hu/allasok/kulso/734135) – EPTA GROUP – Budapest · **74** · 🆕
 - [Ausbildung zum Werkzeugmechaniker (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/713968) – Schmitt + Meissner GmbH – Dömös · **78** · 🆕
@@ -40,6 +41,12 @@ Haszno Score: **80**/100
 
 - [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/644151) – Budapest · **82**
 - [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/507684) – Budapest · **78**
+
+## Agromilk Co. ltd. (1)
+
+Haszno Score: **85**/100
+
+- [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Székesfehérvár · **85** · 🆕
 
 ## BABY DIREKT s.r.o. (2)
 

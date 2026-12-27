@@ -1,6 +1,6 @@
 # Slovakia – Szlovákia
 
-10,259 open jobs · 3,553 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
+10,258 open jobs · 3,552 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
@@ -104,14 +104,14 @@
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Zavar](sk/city-zavar.md) | 15 | 1 |
 | [Other places – Többi település](sk/city-other.md) | 1,641 | 4 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 376 | 4 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 375 | 4 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 357 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,518 | 6 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,517 | 6 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,058 | 3 |
 | [Marketing](sk/sector-marketing.md) | 848 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 714 | 3 |

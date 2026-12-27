@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-4,508 open jobs · 1,807 companies · Haszno Score 77/100 · 🆕 89 new in 24 h
+4,516 open jobs · 1,810 companies · Haszno Score 77/100 · 🆕 91 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -11,9 +11,9 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,576 | 24 |
+| [Budapest](hu/city-budapest.md) | 1,582 | 28 |
 | [Debrecen](hu/city-debrecen.md) | 116 | 7 |
-| [Székesfehérvár](hu/city-szekesfehervar.md) | 81 | 3 |
+| [Székesfehérvár](hu/city-szekesfehervar.md) | 83 | 4 |
 | [Győr](hu/city-gyor.md) | 69 | 1 |
 | [Miskolc](hu/city-miskolc.md) | 66 |  |
 | [Kecskemét](hu/city-kecskemet.md) | 52 | 1 |
@@ -25,7 +25,7 @@
 | [Zalaegerszeg](hu/city-zalaegerszeg.md) | 37 |  |
 | [Hatvan](hu/city-hatvan.md) | 34 |  |
 | [Szolnok](hu/city-szolnok.md) | 28 | 1 |
-| [Szombathely](hu/city-szombathely.md) | 26 | 2 |
+| [Szombathely](hu/city-szombathely.md) | 26 | 1 |
 | [Vecsés](hu/city-vecses.md) | 26 |  |
 | [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 23 |  |
 | [Törökbálint](hu/city-torokbalint.md) | 23 |  |
@@ -41,28 +41,28 @@
 | [Budapest XIII.](hu/city-budapest-xiii.md) | 16 |  |
 | [Paks](hu/city-paks.md) | 15 |  |
 | [Veresegyház](hu/city-veresegyhaz.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 1,011 | 27 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 915 | 14 |
+| [Other places – Többi település](hu/city-other.md) | 1,011 | 26 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 915 | 13 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 610 | 1 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 554 | 9 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 457 | 4 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 555 | 9 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 459 | 5 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 390 | 7 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 377 | 13 |
-| [IT](hu/sector-it.md) | 374 | 5 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 377 | 12 |
+| [IT](hu/sector-it.md) | 376 | 7 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 350 | 2 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 307 | 8 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 292 | 6 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 226 | 5 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 309 | 9 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 292 | 5 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 226 | 4 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 191 | 3 |
 | [Marketing](hu/sector-marketing.md) | 176 | 3 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 171 | 5 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 169 | 1 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 161 | 8 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 162 | 9 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 83 |  |
 | [Legal – Jog](hu/sector-jog.md) | 64 |  |
 | [AI – MI](hu/sector-ai.md) | 49 | 2 |
@@ -71,8 +71,13 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 24 |  |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (89)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (91)
 
+- [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735201) – DXC Technology – Budapest · **84** · 🆕
+- [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735200) – DXC Technology – Budapest · **84** · 🆕
+- [Sales Manager - Hungary and Bulgaria](https://haszno.com/hu/allasok/kulso/735199) – DNV – Budapest · **74** · 🆕
+- [License Owner / Operator, Budapest](https://haszno.com/hu/allasok/kulso/735198) – Stranger Soccer – Budapest · **76** · 🆕
+- [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Agromilk Co. ltd. – Székesfehérvár · **85** · 🆕
 - [German-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/734138) – Unisys – Budapest · **85** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/734137) – Concentrix – Pécs · **84** · 🆕
 - [Scandinavian (Swedish, Norwegian, Danish, Finnish) Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/734136) – EPTA GROUP – Budapest · **74** · 🆕
@@ -108,9 +113,4 @@
 - [Order Manager Trainee](https://haszno.com/hu/allasok/kulso/708149) – Omterra – Budapest · **82** · 🆕
 - [Senior AI Automation Engineer (n8n, Make, Python/JavaScript)](https://haszno.com/hu/allasok/kulso/726825) – Bamboo Works – Hungary · remote · **75** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/709438) – Mindrift – Hungary · remote · **78** · 🆕
-- [Statutory and Accounting Manager Assistant](https://haszno.com/hu/allasok/kulso/706654) – Viatris – Budapest · **81** · 🆕
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Valeo – Veszprém · **80** · 🆕
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Valeo – Veszprém · **80** · 🆕
-- [CRM Menedzser](https://haszno.com/hu/allasok/kulso/703489) – Processhunt Kft. – Pest · **83** · 🆕
-- [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – MOL Group – Budapest · **80** · 🆕
-- … 49 more, marked 🆕 in [the company list](hu/companies.md)
+- … 51 more, marked 🆕 in [the company list](hu/companies.md)

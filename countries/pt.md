@@ -140,9 +140,9 @@ Haszno Score: **75**/100
 
 ## FARFETCH (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/537337) – Portugal · remote · **71**
+- [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/537337) – Portugal · remote · **69**
 
 ## Flosum (1)
 

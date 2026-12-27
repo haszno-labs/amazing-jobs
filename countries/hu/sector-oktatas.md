@@ -307,10 +307,10 @@ Haszno Score: **70**/100
 
 ## Rgm Solution Kft. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
 - [Papíripari és csomagolástechnológiai szakoktató](https://haszno.com/hu/allasok/kulso/417711) – Hungary · **65**
-- [Villamosmérnök szakoktató](https://haszno.com/hu/allasok/kulso/192974) – Hungary · **65**
+- [Villamosmérnök szakoktató](https://haszno.com/hu/allasok/kulso/192974) – Hungary · **61**
 
 ## Sárospataki Tankerületi Központ (2)
 

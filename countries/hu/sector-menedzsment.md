@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-554 open jobs · 341 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+555 open jobs · 342 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -573,11 +573,11 @@ Haszno Score: **76**/100
 
 ## Ebury (3)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/672363) – Budapest · **78**
 - [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/667053) – Budapest · **91**
-- [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/530284) – Budapest · **82**
+- [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/530284) – Budapest · **77**
 
 ## Ecseg Farm Kft. (1)
 
@@ -961,6 +961,12 @@ Haszno Score: **81**/100
 Haszno Score: **86**/100
 
 - [Guest Experience Manager](https://haszno.com/hu/allasok/kulso/650877) – Budapest · **86**
+
+## IMI (1)
+
+Haszno Score: **79**/100
+
+- [Technical Services Lead – Operational Service](https://haszno.com/hu/allasok/kulso/735194) – Budapest · **79**
 
 ## INFUSE (6)
 
@@ -1399,9 +1405,9 @@ Haszno Score: **78**/100
 
 ## Mvm Services Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/426161) – Budapest · **78**
+- [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/426161) – Budapest · **75**
 
 ## n8n (1)
 
@@ -2205,14 +2211,14 @@ Haszno Score: **82**/100
 
 ## Wise (6)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Senior Operations Solutions Specialist](https://haszno.com/hu/allasok/kulso/577460) – Budapest · **84**
 - [Payment Operations Team Lead (Global Processing)](https://haszno.com/hu/allasok/kulso/577459) – Budapest · **89**
 - [FinCrime Operations Team Lead (AML Investigations)](https://haszno.com/hu/allasok/kulso/577453) – Budapest · **81**
 - [Privacy Operations Lead](https://haszno.com/hu/allasok/kulso/577451) – Budapest · **82**
 - [Privacy Operations Specialist](https://haszno.com/hu/allasok/kulso/577450) – Budapest · **82**
-- [KYC Operations Team Lead-Consumer](https://haszno.com/hu/allasok/kulso/577449) – Budapest · **84**
+- [KYC Operations Team Lead-Consumer](https://haszno.com/hu/allasok/kulso/577449) – Budapest · **80**
 
 ## Wise Payments Limited Magyarországi Fióktelepe (5)
 

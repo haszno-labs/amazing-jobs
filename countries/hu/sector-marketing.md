@@ -233,14 +233,14 @@ Haszno Score: **78**/100
 
 ## Formlabs (10)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
 - [Trade Show Specialist](https://haszno.com/hu/allasok/kulso/648567) – Budapest, Hungary · **94**
 - [Senior Event Marketing Specialist](https://haszno.com/hu/allasok/kulso/648555) – Budapest, Hungary · **92**
 - [Junior Event Marketing Specialist](https://haszno.com/hu/allasok/kulso/648551) – Budapest, Hungary · **92**
 - [Field Marketing Specialist (Events)](https://haszno.com/hu/allasok/kulso/648547) – Budapest, Hungary · **88**
 - [Event Marketing Manager](https://haszno.com/hu/allasok/kulso/648546) – Budapest, Hungary · **94**
-- [Senior Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/633714) – Budapest · **85**
+- [Senior Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/633714) – Budapest · **80**
 - [Senior Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/604612) – Budapest, Hungary · **98**
 - [Email Content Specialist](https://haszno.com/hu/allasok/kulso/373180) – Budapest, Hungary · **93**
 - [Senior Events Marketing Specialist (Maternity Cover)](https://haszno.com/hu/allasok/kulso/44034) – Budapest, Hungary · **78**
@@ -248,12 +248,12 @@ Haszno Score: **89**/100
 
 ## Four Seasons (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/644091) – Budapest · **76**
 - [Social Media Executive](https://haszno.com/hu/allasok/kulso/644081) – Budapest · **76**
 - [Social Media Executive](https://haszno.com/hu/allasok/kulso/633723) – Budapest · **76**
-- [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/633722) – Budapest · **76**
+- [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/633722) – Budapest · **71**
 
 ## Fundamenta Lakaskassza Zrt. (1)
 
@@ -294,15 +294,15 @@ Haszno Score: **81**/100
 
 ## Henkel (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Brand Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/633721) – Budapest · **78**
+- [Brand Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/633721) – Budapest · **73**
 
 ## Hiflylabs (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Senior UI Designer](https://haszno.com/hu/allasok/kulso/569875) – Budapest · **86**
+- [Senior UI Designer](https://haszno.com/hu/allasok/kulso/569875) – Budapest · **83**
 
 ## High 5 Games (1)
 
@@ -467,9 +467,9 @@ Haszno Score: **79**/100
 
 ## MOBILFOX (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/595371) – Budapest · **73**
+- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/595371) – Budapest · **68**
 
 ## MOBILIZE Talent Acquisition (1)
 
@@ -667,9 +667,9 @@ Haszno Score: **75**/100
 
 ## Sandoz Hungária (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/633717) – Budapest · **78**
+- [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/633717) – Budapest · **73**
 - [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Budapest · **78**
 
 ## Sports Direct (1)

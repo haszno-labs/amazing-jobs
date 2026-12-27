@@ -1,11 +1,12 @@
 # Canada – Kanada
 
-422 open jobs · 259 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
+423 open jobs · 259 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
+- [Manager, Privacy](https://haszno.com/hu/allasok/kulso/735210) – Cogeco Connexion – Montreal, Quebec, Canada · **78** · 🆕
 - [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/708722) – PSP Investments \| Investissements PSP – Montreal, Quebec, Canada · **69** · 🆕
 - [Remote Benefits Solutions Consultant](https://haszno.com/hu/allasok/kulso/707414) – AO Central – Canada · **75** · 🆕
 - [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – BMO – Canada · **70** · 🆕
@@ -362,11 +363,12 @@ Haszno Score: **70**/100
 
 - [Director, Engineering Enablement](https://haszno.com/hu/allasok/kulso/671090) – Canada · **70**
 
-## Cogeco Connexion (1)
+## Cogeco Connexion (2)
 
-Haszno Score: **69**/100
+Haszno Score: **75**/100
 
-- [Chapter Lead, Business Support Systems](https://haszno.com/hu/allasok/kulso/703493) – Burlington, Ontario, Canada · **69**
+- [Manager, Privacy](https://haszno.com/hu/allasok/kulso/735210) – Montreal, Quebec, Canada · **78** · 🆕
+- [Chapter Lead, Business Support Systems](https://haszno.com/hu/allasok/kulso/703493) – Burlington, Ontario, Canada · **72**
 
 ## Cognizant (2)
 

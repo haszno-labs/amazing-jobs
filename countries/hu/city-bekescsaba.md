@@ -49,9 +49,9 @@ Haszno Score: **78**/100
 
 ## Mbh Bank Nyrt. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572091) – Békéscsaba · **83**
+- [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572091) – Békéscsaba · **81**
 - [CC Service Kimenő munkatárs](https://haszno.com/hu/allasok/kulso/157256) – Békéscsaba · **74**
 - [CC Hitel munkatárs](https://haszno.com/hu/allasok/kulso/157105) – Békéscsaba · **74**
 

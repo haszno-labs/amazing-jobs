@@ -2736,9 +2736,9 @@ Haszno Score: **54**/100
 
 ## Twilio (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Software Engineer (L2) Supernetwork](https://haszno.com/hu/allasok/kulso/537334) – Estonia · remote · **82**
+- [Software Engineer (L2) Supernetwork](https://haszno.com/hu/allasok/kulso/537334) – Estonia · remote · **80**
 
 ## Unic Management OÜ (1)
 

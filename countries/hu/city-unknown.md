@@ -1761,9 +1761,9 @@ Haszno Score: **73**/100
 
 ## Lidea Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Területi képviselő (agrár végzettséggel)](https://haszno.com/hu/allasok/kulso/434366) – Hungary · **73**
+- [Területi képviselő (agrár végzettséggel)](https://haszno.com/hu/allasok/kulso/434366) – Hungary · **70**
 
 ## Lidl (2)
 
@@ -1879,9 +1879,9 @@ Haszno Score: **65**/100
 
 ## Mbh Bank Nyrt. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572092) – Hungary · **75**
+- [Telefonos pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/572092) – Hungary · **73**
 - [Kockázatkezelési Modellezési Elemző](https://haszno.com/hu/allasok/kulso/192972) – Hungary · **70**
 - [MFB Pont Specialista - Rákoskeresztúr](https://haszno.com/hu/allasok/kulso/178428) – Hungary · **74**
 
@@ -1929,9 +1929,9 @@ Haszno Score: **70**/100
 
 ## Mertcontrol Metric Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Mintavevő (minőségellenőr)](https://haszno.com/hu/allasok/kulso/546289) – Hungary · **65**
+- [Mintavevő (minőségellenőr)](https://haszno.com/hu/allasok/kulso/546289) – Hungary · **63**
 
 ## MET Group (2)
 
@@ -2384,11 +2384,11 @@ Haszno Score: **73**/100
 
 - [Szenior Karbantartó Technikus](https://haszno.com/hu/allasok/kulso/703668) – Hungary · **77** · 🆕
 - [Gépkezelő operátor - Vas megye, keleti régió](https://haszno.com/hu/allasok/kulso/703666) – Hungary · **77** · 🆕
-- [Fuvarszervező](https://haszno.com/hu/allasok/kulso/703583) – Hungary · **77** · 🆕
+- [Fuvarszervező](https://haszno.com/hu/allasok/kulso/703583) – Hungary · **77**
 - [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/641897) – Hungary · **77**
 - [Targonca értékesítő](https://haszno.com/hu/allasok/kulso/629870) – Hungary · **72**
 - [Épületgépész csőszerelő](https://haszno.com/hu/allasok/kulso/629734) – Hungary · **72**
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/546224) – Hungary · **72**
+- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/546224) – Hungary · **70**
 - [Műszaki értékesítő (Műanyagipar)](https://haszno.com/hu/allasok/kulso/507767) – Hungary · **70**
 - [Beszállítói minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/491046) – Hungary · **70**
 - [Élelmiszeripari előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/491033) – Hungary · **70**
@@ -2490,10 +2490,10 @@ Haszno Score: **70**/100
 
 ## Rgm Solution Kft. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
 - [Papíripari és csomagolástechnológiai szakoktató](https://haszno.com/hu/allasok/kulso/417711) – Hungary · **65**
-- [Villamosmérnök szakoktató](https://haszno.com/hu/allasok/kulso/192974) – Hungary · **65**
+- [Villamosmérnök szakoktató](https://haszno.com/hu/allasok/kulso/192974) – Hungary · **61**
 
 ## Richter Gedeon Nyrt. (3)
 

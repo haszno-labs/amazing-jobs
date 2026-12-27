@@ -57,9 +57,9 @@ Haszno Score: **80**/100
 
 ## Capyx (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Cybersecurity &amp; AI Experts (Medior, Senior, Expert)](https://haszno.com/hu/allasok/kulso/589026) – Brussels, Brussels Region, Belgium · **65**
+- [Cybersecurity &amp; AI Experts (Medior, Senior, Expert)](https://haszno.com/hu/allasok/kulso/589026) – Brussels, Brussels Region, Belgium · **60**
 
 ## Car Specialist, s. r. o. (2)
 

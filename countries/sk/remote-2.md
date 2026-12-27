@@ -710,12 +710,12 @@ Haszno Score: **74**/100
 
 ## Yourhosting (4)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Medior DevOps Engineer](https://haszno.com/hu/allasok/kulso/536389) – remote · **72**
-- [Technisch Support Medewerker](https://haszno.com/hu/allasok/kulso/535841) – remote · **72**
-- [Klantenservice medewerker ICT](https://haszno.com/hu/allasok/kulso/535370) – remote · **72**
-- [Technische Klantenservice medewerker](https://haszno.com/hu/allasok/kulso/534674) – remote · **72**
+- [Medior DevOps Engineer](https://haszno.com/hu/allasok/kulso/536389) – remote · **74**
+- [Technisch Support Medewerker](https://haszno.com/hu/allasok/kulso/535841) – remote · **74**
+- [Klantenservice medewerker ICT](https://haszno.com/hu/allasok/kulso/535370) – remote · **74**
+- [Technische Klantenservice medewerker](https://haszno.com/hu/allasok/kulso/534674) – remote · **74**
 
 ## Yousign (1)
 

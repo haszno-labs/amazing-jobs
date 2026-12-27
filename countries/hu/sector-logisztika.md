@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-377 open jobs · 231 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+377 open jobs · 231 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Arrow Electronics – Budapest · **73** · 🆕
 - [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – DS Smith – Győr · **80** · 🆕
@@ -18,7 +18,6 @@
 - [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Pannon Work Iskolaszövetkezet – Zala · **85** · 🆕
 - [Maintenance Planner](https://haszno.com/hu/allasok/kulso/703677) – Huntsman Corporation Hungary Zrt. – Petfurdo · **78** · 🆕
 - [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/703681) – Orszagos Verellato Szolgalat – Veszprém · **70** · 🆕
-- [Fuvarszervező](https://haszno.com/hu/allasok/kulso/703583) – Profession Services – Hungary · **77** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -1194,7 +1193,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Fuvarszervező](https://haszno.com/hu/allasok/kulso/703583) – Hungary · **77** · 🆕
+- [Fuvarszervező](https://haszno.com/hu/allasok/kulso/703583) – Hungary · **77**
 - [Targonca értékesítő](https://haszno.com/hu/allasok/kulso/629870) – Hungary · **72**
 - [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/546251) – Gyál · **77**
 
@@ -1247,9 +1246,9 @@ Haszno Score: **73**/100
 
 ## Rosenberger Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Kategória beszerző](https://haszno.com/hu/allasok/kulso/546214) – Jaszarokszallas · **78**
+- [Kategória beszerző](https://haszno.com/hu/allasok/kulso/546214) – Jaszarokszallas · **76**
 
 ## Rossmann HU (2)
 

@@ -4538,9 +4538,9 @@ Haszno Score: **69**/100
 
 ## VITAFARM SRL (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Angajam Farmacist in orasul Ocna Mures Jud. Alba](https://haszno.com/hu/allasok/kulso/543009) – Ocna Mureș · **77**
+- [Angajam Farmacist in orasul Ocna Mures Jud. Alba](https://haszno.com/hu/allasok/kulso/543009) – Ocna Mureș · **75**
 
 ## Vodafone (1)
 

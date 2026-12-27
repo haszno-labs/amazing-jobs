@@ -234,9 +234,9 @@ Haszno Score: **74**/100
 
 ## Twilio (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **82**
+- [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **80**
 
 ## Valsoft Corporation (1)
 

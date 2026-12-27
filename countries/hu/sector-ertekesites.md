@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-457 open jobs · 263 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+459 open jobs · 265 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Sales Manager - Hungary and Bulgaria](https://haszno.com/hu/allasok/kulso/735199) – DNV – Budapest · **74** · 🆕
 - [Director of Sales](https://haszno.com/hu/allasok/kulso/727290) – Four Seasons – Budapest · **76** · 🆕
 - [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Teya – Székesfehérvár · **81** · 🆕
 - [Területi értékesítési tanácsadó – Budapest/Balaton](https://haszno.com/hu/allasok/kulso/703504) – Bidfood Hungary Kft. – Budapest · **78** · 🆕
@@ -71,9 +72,9 @@ Haszno Score: **81**/100
 
 ## Alfa Laval (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/633716) – Budapest · **76**
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/633716) – Budapest · **71**
 
 ## Aprocikk Kft. (1)
 
@@ -427,6 +428,12 @@ Haszno Score: **67**/100
 - [LEGYÉL BOLTI KISEGÍTŐ BUDAPESTEN!](https://haszno.com/hu/allasok/kulso/639150) – Budapest · **72**
 - [LEGYÉL TE IS A SZENTENDREI SINSAY TAGJA BOLTI KISEGÍTŐ POZÍCIÓBAN!](https://haszno.com/hu/allasok/kulso/639138) – Pest · **70**
 
+## DNV (1)
+
+Haszno Score: **74**/100
+
+- [Sales Manager - Hungary and Bulgaria](https://haszno.com/hu/allasok/kulso/735199) – Budapest · **74** · 🆕
+
 ## Doktor Domus Kft. (1)
 
 Haszno Score: **70**/100
@@ -454,18 +461,24 @@ Haszno Score: **70**/100
 
 ## dunnhumby (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Senior Client Partner](https://haszno.com/hu/allasok/kulso/594529) – Budapest · **76**
+- [Senior Client Partner](https://haszno.com/hu/allasok/kulso/594529) – Budapest · **73**
+
+## DXC Technology (1)
+
+Haszno Score: **82**/100
+
+- [Senior SAP Sales &amp; Distribution (SD) Consultant](https://haszno.com/hu/allasok/kulso/735193) – Budapest · **82**
 
 ## Ebury (4)
 
-Haszno Score: **87**/100
+Haszno Score: **84**/100
 
 - [Senior FX Sales Specialist](https://haszno.com/hu/allasok/kulso/667056) – Budapest · **89**
 - [FX Sales Associate](https://haszno.com/hu/allasok/kulso/667054) – Budapest · **91**
-- [Senior FX Sales Executive](https://haszno.com/hu/allasok/kulso/530287) – Budapest · **84**
-- [FX Sales Associate](https://haszno.com/hu/allasok/kulso/530285) – Budapest · **82**
+- [Senior FX Sales Executive](https://haszno.com/hu/allasok/kulso/530287) – Budapest · **79**
+- [FX Sales Associate](https://haszno.com/hu/allasok/kulso/530285) – Budapest · **77**
 
 ## Ecofamily (1)
 

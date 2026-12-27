@@ -8000,9 +8000,9 @@ Haszno Score: **65**/100
 
 ## olinn services s. r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Finance &amp; Vacation Rentals manager / specialist](https://haszno.com/hu/allasok/kulso/544624) – Praha · **64**
+- [Finance &amp; Vacation Rentals manager / specialist](https://haszno.com/hu/allasok/kulso/544624) – Praha · **60**
 
 ## OLIYNYK Grup s.r.o. (1)
 
@@ -8049,9 +8049,9 @@ Haszno Score: **62**/100
 
 ## Omnicom Media Group Czech, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Social Ads Specialist - HPP doba neurčitá](https://haszno.com/hu/allasok/kulso/544623) – Praha · **72**
+- [Social Ads Specialist - HPP doba neurčitá](https://haszno.com/hu/allasok/kulso/544623) – Praha · **68**
 
 ## Ondřej Blaščák (3)
 

@@ -1,16 +1,15 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-226 open jobs · 159 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+226 open jobs · 159 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Schaeffler – Debrecen · **82** · 🆕
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703528) – Kisalfoldi Mg Zrt. – Nagyszentjanos · **81** · 🆕
 - [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Smart Grid Solutions Kft. – Székesfehérvár · **78** · 🆕
 - [NPD engineer](https://haszno.com/hu/allasok/kulso/703596) – Job Szemelyzeti Tanacsado Kft. – Rétság · **83** · 🆕
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Trenkwalder – Szombathely · **77** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -773,9 +772,9 @@ Haszno Score: **82**/100
 
 ## Schott Hungary Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Metrológiai mérnök (m/f/d)\*](https://haszno.com/hu/allasok/kulso/546303) – Lukacshaza · **85**
+- [Metrológiai mérnök (m/f/d)\*](https://haszno.com/hu/allasok/kulso/546303) – Lukacshaza · **83**
 
 ## Semmelweis Egyetem Biztonsagtechnikai Igazgatosag (1)
 
@@ -910,7 +909,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **77** · 🆕
+- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **77**
 - [Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/641837) – Balassagyarmat · **77**
 - [Automation Engineer](https://haszno.com/hu/allasok/kulso/641836) – Salgótarján · **77**
 - [Product Development Engineer](https://haszno.com/hu/allasok/kulso/490959) – Balassagyarmat · **70**

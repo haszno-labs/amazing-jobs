@@ -2,12 +2,6 @@
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
-
-Haszno Score: **83**/100
-
-- [SrCAS](https://haszno.com/hu/allasok/kulso/473258) – Slovakia · remote · **83**
-
 ## A&amp;A Telepartners s. r. o. (2)
 
 Haszno Score: **69**/100

@@ -1,13 +1,12 @@
 # Szombathely · Hungary – Magyarország
 
-26 open jobs · 19 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+26 open jobs · 19 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/713970) – Schaeffler – Szombathely · **80** · 🆕
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Trenkwalder – Szombathely · **77** · 🆕
 
 ## Aladdin Medical Kft. (1)
 
@@ -100,10 +99,10 @@ Haszno Score: **81**/100
 
 ## Schaeffler Savaria Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/546305) – Szombathely · **74**
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Szombathely · **81**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Szombathely · **79**
 
 ## Tdk Hungary Components Kft. (2)
 
@@ -116,7 +115,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **77**/100
 
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **77** · 🆕
+- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **77**
 
 ## Vitra Factory Kft. (1)
 

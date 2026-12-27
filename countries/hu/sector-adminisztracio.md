@@ -887,9 +887,9 @@ Haszno Score: **73**/100
 
 ## Master Good Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Bér- és tb ügyintéző](https://haszno.com/hu/allasok/kulso/546279) – Kisvarda · **78**
+- [Bér- és tb ügyintéző](https://haszno.com/hu/allasok/kulso/546279) – Kisvarda · **76**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
@@ -931,9 +931,9 @@ Haszno Score: **75**/100
 
 ## Mercarius Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [HR Business Partner](https://haszno.com/hu/allasok/kulso/426162) – Budapest · **78**
+- [HR Business Partner](https://haszno.com/hu/allasok/kulso/426162) – Budapest · **75**
 
 ## MET Group (2)
 

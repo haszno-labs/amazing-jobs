@@ -506,9 +506,9 @@ Haszno Score: **74**/100
 
 ## Flex (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Sorocaba, São Paulo, Brazil · **79**
+- [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Sorocaba, São Paulo, Brazil · **74**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/520893) – Brazil · remote · **74**
 
 ## Fortive (3)

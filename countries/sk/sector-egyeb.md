@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,518 open jobs · 2,089 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+4,517 open jobs · 2,088 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -63,12 +63,6 @@ Haszno Score: **61**/100
 Haszno Score: **68**/100
 
 - [Prevádzkový manažér/prevádzková manažérka](https://haszno.com/hu/allasok/kulso/596040) – Špitálska 4, Bratislava · **68**
-
-## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
-
-Haszno Score: **83**/100
-
-- [SrCAS](https://haszno.com/hu/allasok/kulso/473258) – Slovakia · remote · **83**
 
 ## A - STUDIO s.r.o. (1)
 

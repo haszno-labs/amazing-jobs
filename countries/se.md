@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,927 open jobs · 2,614 companies · Haszno Score 73/100 · 🆕 129 new in 24 h
+11,927 open jobs · 2,614 companies · Haszno Score 73/100 · 🆕 125 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (129)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (125)
 
 - [Expressarbetare till Pipers AB](https://haszno.com/hu/allasok/kulso/733637) – PIPERS AB – Stockholm · **76** · 🆕
 - [Timanställd köks- och cateringpersonal](https://haszno.com/hu/allasok/kulso/733635) – Enjel städ – Kävlinge · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Semestervikariat Pedagogisk handledare till A Kristianstad (timanställning)](https://haszno.com/hu/allasok/kulso/710083) – Kriminalvården – Kristianstad · **74** · 🆕
 - [Semestervikariat Pedagogisk handledare till H Kristianstad (timanställning)](https://haszno.com/hu/allasok/kulso/710084) – Kriminalvården – Kristianstad · **74** · 🆕
 - [Semestervikariat Pedagogisk handledare Anstalten Lindåsa ( Timanställning)](https://haszno.com/hu/allasok/kulso/710085) – Kriminalvården – Kristianstad · **74** · 🆕
-- … 89 more, marked 🆕 in the company list (all parts)
+- … 85 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -2481,7 +2481,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **67**/100
 
-- [Budbilsförare](https://haszno.com/hu/allasok/kulso/694366) – Sweden · **67** · 🆕
+- [Budbilsförare](https://haszno.com/hu/allasok/kulso/694366) – Sweden · **67**
 
 ## Barnmorskegruppen MAMA MIA Aktiebolag (1)
 
@@ -4762,9 +4762,9 @@ Haszno Score: **70**/100
 
 ## DM assistans (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Personlig Assistans](https://haszno.com/hu/allasok/kulso/541000) – Malmö · **62**
+- [Personlig Assistans](https://haszno.com/hu/allasok/kulso/541000) – Malmö · **60**
 
 ## DM TAK AB (1)
 

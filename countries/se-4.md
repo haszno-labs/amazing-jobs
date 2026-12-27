@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,927 open jobs · 2,614 companies · Haszno Score 73/100 · 🆕 129 new in 24 h
+11,927 open jobs · 2,614 companies · Haszno Score 73/100 · 🆕 125 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2603,7 +2603,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **76**/100
 
-- [Skogsröjning säsong 2027](https://haszno.com/hu/allasok/kulso/694367) – Ånge · **76** · 🆕
+- [Skogsröjning säsong 2027](https://haszno.com/hu/allasok/kulso/694367) – Ånge · **76**
 - [Skogsplantering](https://haszno.com/hu/allasok/kulso/690964) – Sundsvall · **76**
 
 ## Tinas Konståkningsshop AB (1)

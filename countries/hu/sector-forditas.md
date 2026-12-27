@@ -87,9 +87,9 @@ Haszno Score: **56**/100
 
 ## KPMG Global Services Hungary (1)
 
-Haszno Score: **89**/100
+Haszno Score: **91**/100
 
-- [Talent Pool for Spanish Speakers](https://haszno.com/hu/allasok/kulso/648607) – Budapest, Hungary · **89**
+- [Talent Pool for Spanish Speakers](https://haszno.com/hu/allasok/kulso/648607) – Budapest, Hungary · **91**
 
 ## Lifted (an Upwork Company) (1)
 

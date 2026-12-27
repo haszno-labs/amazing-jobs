@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-307 open jobs · 194 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+309 open jobs · 194 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [License Owner / Operator, Budapest](https://haszno.com/hu/allasok/kulso/735198) – Stranger Soccer – Budapest · **76** · 🆕
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/713970) – Schaeffler – Szombathely · **80** · 🆕
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708710) – FORNETTI GROUP – Kiskunfélegyháza · **78** · 🆕
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – FORNETTI GROUP – Kecskemét · **78** · 🆕
@@ -762,9 +763,9 @@ Haszno Score: **86**/100
 
 ## Mertcontrol Metric Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Mintavevő (minőségellenőr)](https://haszno.com/hu/allasok/kulso/546289) – Hungary · **65**
+- [Mintavevő (minőségellenőr)](https://haszno.com/hu/allasok/kulso/546289) – Hungary · **63**
 
 ## Michelin Hungaria Kft. (1)
 
@@ -849,10 +850,11 @@ Haszno Score: **86**/100
 
 - [adóellenőr I. (I/B)](https://haszno.com/hu/allasok/kulso/671750) – Budapest · **86**
 
-## Norsk Hydro (1)
+## Norsk Hydro (2)
 
 Haszno Score: **80**/100
 
+- [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **80**
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **80**
 
 ## Obi Hungary Retail Kft. (1)
@@ -1024,10 +1026,10 @@ Haszno Score: **76**/100
 
 ## Schaeffler Savaria Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/546305) – Szombathely · **74**
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Szombathely · **81**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Szombathely · **79**
 
 ## Schott Hungary Kft. (3)
 
@@ -1087,11 +1089,12 @@ Haszno Score: **78**/100
 
 - [Vevői minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/392331) – Gyöngyös · **78**
 
-## Stranger Soccer (1)
+## Stranger Soccer (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [License Owner / Operator, Budapest](https://haszno.com/hu/allasok/kulso/679763) – Budapest · **74**
+- [License Owner / Operator, Budapest](https://haszno.com/hu/allasok/kulso/735198) – Budapest · **76** · 🆕
+- [License Owner / Operator, Budapest](https://haszno.com/hu/allasok/kulso/679763) – Budapest · **76**
 
 ## Supratec Membrane Kft. (1)
 

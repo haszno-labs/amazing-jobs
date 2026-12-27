@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,493 open jobs · 981 companies · Haszno Score 74/100 · 🆕 61 new in 24 h
+2,493 open jobs · 981 companies · Haszno Score 74/100 · 🆕 58 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (61)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (58)
 
 - [Senior Investor Reporting Fund Industry](https://haszno.com/hu/allasok/kulso/731930) – coni+partner AG – Munich · **77** · 🆕
 - [Mitarbeiter Prozess- und Qualitätsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/731957) – FLC-GROUP – Essen · **69** · 🆕
@@ -46,7 +46,7 @@
 - [Founding Account Executive (DACH)](https://haszno.com/hu/allasok/kulso/707189) – Condukt – Germany · **76** · 🆕
 - [(Senior) M&amp;A Associate (w/m/d)](https://haszno.com/hu/allasok/kulso/707191) – Arsipa GmbH – Homeoffice, Remote · **84** · 🆕
 - [Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)](https://haszno.com/hu/allasok/kulso/707192) – Lamm HR GmbH – Landkreis Bergstraße, Hessen, Deutschland · **90** · 🆕
-- … 21 more, marked 🆕 in the company list (all parts)
+- … 18 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -523,7 +523,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Praktikant\*in Brand &amp; Product Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/697043) – Berlin , Berlin, Germany · **82** · 🆕
+- [Praktikant\*in Brand &amp; Product Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/697043) – Berlin , Berlin, Germany · **82**
 - [Praktikant\*in Brand &amp; Product Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/602577) – Berlin , Berlin, Germany · **77**
 
 ## Amplitude (2)
@@ -1795,7 +1795,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **75**/100
 
-- [Senior People Partner (all genders)](https://haszno.com/hu/allasok/kulso/697042) – Berlin, Berlin, Germany · **80** · 🆕
+- [Senior People Partner (all genders)](https://haszno.com/hu/allasok/kulso/697042) – Berlin, Berlin, Germany · **80**
 - [(Senior) Technical Partnerships Manager - Corporate Travel (all genders)](https://haszno.com/hu/allasok/kulso/551555) – Germany · **78**
 - [Lead Technical Product Manager, Rail Integrations (all genders)](https://haszno.com/hu/allasok/kulso/485243) – Remote job, Remote · **73**
 - [Senior Application Security Engineer (all genders)](https://haszno.com/hu/allasok/kulso/485242) – Remote job, Remote · **75**
@@ -2558,9 +2558,9 @@ Haszno Score: **73**/100
 
 ## Founders Factory (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Co-Founder &amp; CTO \| AI &amp; ML Startup](https://haszno.com/hu/allasok/kulso/537806) – Berlin · **68**
+- [Co-Founder &amp; CTO \| AI &amp; ML Startup](https://haszno.com/hu/allasok/kulso/537806) – Berlin · **66**
 
 ## Frank Hoffmann Konserven GmbH (1)
 
@@ -2851,11 +2851,11 @@ Haszno Score: **66**/100
 
 ## Gusti Leder GmbH (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Verkäuferin (m/w/d) - Werkstudent](https://haszno.com/hu/allasok/kulso/626641) – Potsdam, Brandenburg, Deutschland · **86**
 - [Verkäuferin (m/w/d) - Werkstudent](https://haszno.com/hu/allasok/kulso/598244) – Stralsund, Mecklenburg-Vorpommern, Deutschland · **81**
-- [Verkäuferin / Weihnachtsaushilfe (m/w/d) – Pop-up-Store / Teilzeit / Werkstudent](https://haszno.com/hu/allasok/kulso/537810) – Freiburg im Breisgau, Baden-Württemberg, Deutschland · **81**
+- [Verkäuferin / Weihnachtsaushilfe (m/w/d) – Pop-up-Store / Teilzeit / Werkstudent](https://haszno.com/hu/allasok/kulso/537810) – Freiburg im Breisgau, Baden-Württemberg, Deutschland · **79**
 - [Verkäuferin (m/w/d) - Werkstudent](https://haszno.com/hu/allasok/kulso/500557) – Bamberg, Bayern, Deutschland · **79**
 
 ## H&amp;G Hansen &amp; Gieraths EDV Vertriebsgesellschaft mbH (2)
@@ -3075,15 +3075,15 @@ Haszno Score: **74**/100
 
 ## Honeysales (7)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Sales Development Representative (Werkstudent/Teilzeit, Berlin)](https://haszno.com/hu/allasok/kulso/176649) – Berlin · **79**
-- [Sales Development Representative (hybrid, Berlin)](https://haszno.com/hu/allasok/kulso/176648) – Berlin · **79**
-- [Product Manager](https://haszno.com/hu/allasok/kulso/176647) – Berlin, Remote · **77**
-- [Founders Associate Working Student (hybrid, Berlin)](https://haszno.com/hu/allasok/kulso/176646) – Berlin · **79**
-- [Content Creation Social Media (Werkstudent/Teilzeit, Berlin)](https://haszno.com/hu/allasok/kulso/176645) – Berlin · **79**
-- [Account Manager (m/w/d, Berlin)](https://haszno.com/hu/allasok/kulso/176644) – Berlin · **81**
-- [Account Executive (m/w/d, Berlin)](https://haszno.com/hu/allasok/kulso/176643) – Berlin · **67**
+- [Sales Development Representative (Werkstudent/Teilzeit, Berlin)](https://haszno.com/hu/allasok/kulso/176649) – Berlin · **82**
+- [Sales Development Representative (hybrid, Berlin)](https://haszno.com/hu/allasok/kulso/176648) – Berlin · **82**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/176647) – Berlin, Remote · **80**
+- [Founders Associate Working Student (hybrid, Berlin)](https://haszno.com/hu/allasok/kulso/176646) – Berlin · **82**
+- [Content Creation Social Media (Werkstudent/Teilzeit, Berlin)](https://haszno.com/hu/allasok/kulso/176645) – Berlin · **82**
+- [Account Manager (m/w/d, Berlin)](https://haszno.com/hu/allasok/kulso/176644) – Berlin · **84**
+- [Account Executive (m/w/d, Berlin)](https://haszno.com/hu/allasok/kulso/176643) – Berlin · **70**
 
 ## Hopae (1)
 
@@ -4175,11 +4175,11 @@ Haszno Score: **68**/100
 
 ## Mercura (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Chief of Staff](https://haszno.com/hu/allasok/kulso/602574) – Munich · **73**
-- [Founding Talent Recruiter](https://haszno.com/hu/allasok/kulso/537809) – Munich · **71**
-- [Founder's Associate (Product &amp; Operations)](https://haszno.com/hu/allasok/kulso/537808) – Munich · **73**
+- [Founding Talent Recruiter](https://haszno.com/hu/allasok/kulso/537809) – Munich · **69**
+- [Founder's Associate (Product &amp; Operations)](https://haszno.com/hu/allasok/kulso/537808) – Munich · **71**
 
 ## MGRP (1)
 
@@ -5081,13 +5081,13 @@ Haszno Score: **73**/100
 
 Haszno Score: **69**/100
 
-- [Strategy &amp; Operations - (m/w/d) - Germany 🇩🇪](https://haszno.com/hu/allasok/kulso/697041) – Berlin Office · **69** · 🆕
+- [Strategy &amp; Operations - (m/w/d) - Germany 🇩🇪](https://haszno.com/hu/allasok/kulso/697041) – Berlin Office · **69**
 
 ## Perk (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Senior Partner Manager (German speaking)](https://haszno.com/hu/allasok/kulso/537807) – Berlin · **66**
+- [Senior Partner Manager (German speaking)](https://haszno.com/hu/allasok/kulso/537807) – Berlin · **64**
 
 ## Perle (1)
 
@@ -7290,9 +7290,9 @@ Haszno Score: **72**/100
 
 - [Senior Social Media Manager (Mensch)](https://haszno.com/hu/allasok/kulso/689018) – Cologne · **76**
 - [Werkstudent Social Media &amp; Content Creation (Mensch)](https://haszno.com/hu/allasok/kulso/657220) – Dusseldorf · **76**
-- [Associate Director Partner Investment (Mensch)](https://haszno.com/hu/allasok/kulso/537804) – Dusseldorf · **73**
-- [Senior Consultant Media (Mensch)](https://haszno.com/hu/allasok/kulso/537803) – Munich · **73**
-- [Senior Consultant Media (Mensch)](https://haszno.com/hu/allasok/kulso/537802) – Hamburg · **73**
+- [Associate Director Partner Investment (Mensch)](https://haszno.com/hu/allasok/kulso/537804) – Dusseldorf · **71**
+- [Senior Consultant Media (Mensch)](https://haszno.com/hu/allasok/kulso/537803) – Munich · **71**
+- [Senior Consultant Media (Mensch)](https://haszno.com/hu/allasok/kulso/537802) – Hamburg · **71**
 - [Associate Director / Team Lead Media Consulting (Mensch) Gaming &amp; Entertainment](https://haszno.com/hu/allasok/kulso/508981) – Frankfurt · **71**
 - [Director Data Strategy (Mensch)](https://haszno.com/hu/allasok/kulso/508980) – Dusseldorf; Frankfurt; Hamburg; Munich · **69**
 - [Senior Consultant Data Strategy (Mensch)](https://haszno.com/hu/allasok/kulso/508979) – Dusseldorf; Frankfurt; Munich · **71**

@@ -16,9 +16,9 @@ Haszno Score: **75**/100
 
 ## Canonical (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [IBM Global Alliance Director](https://haszno.com/hu/allasok/kulso/634244) – Quito, Pichincha, Ecuador · remote · **81**
+- [IBM Global Alliance Director](https://haszno.com/hu/allasok/kulso/634244) – Quito, Pichincha, Ecuador · remote · **76**
 
 ## Falcon Funded (1)
 

@@ -1694,10 +1694,10 @@ Haszno Score: **64**/100
 
 ## ShopFully (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/661243) – Italy · remote · **76**
-- [Performance Marketing Specialist (12-month Contract)](https://haszno.com/hu/allasok/kulso/537339) – Italy · remote · **80**
+- [Performance Marketing Specialist (12-month Contract)](https://haszno.com/hu/allasok/kulso/537339) – Italy · remote · **78**
 
 ## Sicuritalia (4)
 

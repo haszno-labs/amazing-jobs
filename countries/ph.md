@@ -297,9 +297,9 @@ Haszno Score: **65**/100
 
 ## Instructure (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Team Lead, Accounts Payable](https://haszno.com/hu/allasok/kulso/537550) – Philippines · remote · **80**
+- [Team Lead, Accounts Payable](https://haszno.com/hu/allasok/kulso/537550) – Philippines · remote · **78**
 
 ## Intelus Agency (1)
 
@@ -405,9 +405,9 @@ Haszno Score: **65**/100
 
 ## One Click LCA (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Renewals Desk Team Lead for sustainability SaaS](https://haszno.com/hu/allasok/kulso/680095) – Philippines · **75**
+- [Renewals Desk Team Lead for sustainability SaaS](https://haszno.com/hu/allasok/kulso/680095) – Philippines · **77**
 
 ## Origo BPO (1)
 
@@ -501,9 +501,9 @@ Haszno Score: **75**/100
 
 ## Rundoo (1)
 
-Haszno Score: **42**/100
+Haszno Score: **40**/100
 
-- [Data Lead](https://haszno.com/hu/allasok/kulso/537548) – Philippines · remote · **42**
+- [Data Lead](https://haszno.com/hu/allasok/kulso/537548) – Philippines · remote · **40**
 
 ## Satellite Office (9)
 

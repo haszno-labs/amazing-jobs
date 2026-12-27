@@ -69,9 +69,9 @@ Haszno Score: **73**/100
 
 ## CookUnity (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **79**
+- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **77**
 
 ## DHNN (1)
 

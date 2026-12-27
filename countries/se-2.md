@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,927 open jobs · 2,614 companies · Haszno Score 73/100 · 🆕 129 new in 24 h
+11,927 open jobs · 2,614 companies · Haszno Score 73/100 · 🆕 125 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1099,9 +1099,9 @@ Haszno Score: **80**/100
 
 ## H2B Lokalbyggarna AB (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Träarbetare - snickare med yrkesbevis](https://haszno.com/hu/allasok/kulso/541001) – Varberg · **65**
+- [Träarbetare - snickare med yrkesbevis](https://haszno.com/hu/allasok/kulso/541001) – Varberg · **63**
 
 ## Habo kommun (3)
 
@@ -4795,9 +4795,9 @@ Haszno Score: **64**/100
 
 ## Lecura AB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Manlig personlig assistent sökes Örebro 50%](https://haszno.com/hu/allasok/kulso/541002) – Örebro · **75**
+- [Manlig personlig assistent sökes Örebro 50%](https://haszno.com/hu/allasok/kulso/541002) – Örebro · **73**
 
 ## Lekebergs kommun (4)
 
@@ -6492,10 +6492,10 @@ Haszno Score: **72**/100
 
 ## Mozilla (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Certificate Authority Program Steward](https://haszno.com/hu/allasok/kulso/696094) – Sweden · remote · **80**
-- [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/537340) – Sweden · remote · **78**
+- [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/537340) – Sweden · remote · **76**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529757) – Sweden · **70**
 
 ## Möllstrands Trafikskola AB (2)

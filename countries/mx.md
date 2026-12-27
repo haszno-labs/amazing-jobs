@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-147 open jobs · 100 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+147 open jobs · 100 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – MaxiSend – Mexico · **73** · 🆕
 - [Ejecutivo de Ventas](https://haszno.com/hu/allasok/kulso/707437) – Grupak – Mexico · **70** · 🆕
@@ -15,8 +15,6 @@
 - [Business Development Manager - Industrial Services, USA Market](https://haszno.com/hu/allasok/kulso/707563) – Lideres en Ventas – Mexico · **70** · 🆕
 - [Analista Sr. De BI - Home Office](https://haszno.com/hu/allasok/kulso/707579) – MaxiSend – Mexico · **73** · 🆕
 - [HR Manager](https://haszno.com/hu/allasok/kulso/707586) – IT SCOUT – Mexico · **70** · 🆕
-- [Technical Account Manager (Mexico)](https://haszno.com/hu/allasok/kulso/706493) – Samsara – Mexico · remote · **76** · 🆕
-- [Sales Engineer, SE Desk- Mexico](https://haszno.com/hu/allasok/kulso/706494) – Samsara – Mexico · remote · **80** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -465,8 +463,8 @@ Haszno Score: **63**/100
 
 Haszno Score: **76**/100
 
-- [Sales Engineer, SE Desk- Mexico](https://haszno.com/hu/allasok/kulso/706494) – Mexico · remote · **80** · 🆕
-- [Technical Account Manager (Mexico)](https://haszno.com/hu/allasok/kulso/706493) – Mexico · remote · **76** · 🆕
+- [Sales Engineer, SE Desk- Mexico](https://haszno.com/hu/allasok/kulso/706494) – Mexico · remote · **80**
+- [Technical Account Manager (Mexico)](https://haszno.com/hu/allasok/kulso/706493) – Mexico · remote · **76**
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/696321) – Mexico · remote · **76**
 - [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/696320) – Mexico · remote · **80**
 - [Collections Analyst I](https://haszno.com/hu/allasok/kulso/688746) – Mexico · remote · **78**

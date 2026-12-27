@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,587 open jobs · 1,285 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
+3,587 open jobs · 1,285 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -107,15 +107,15 @@ Haszno Score: **76**/100
 
 ## Testlio (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Principal Software Architect](https://haszno.com/hu/allasok/kulso/537207) – remote · **69**
+- [Principal Software Architect](https://haszno.com/hu/allasok/kulso/537207) – remote · **67**
 
 ## Tether Operations Limited (8)
 
 Haszno Score: **84**/100
 
-- [AI Researcher (100% remote - Worldwide)](https://haszno.com/hu/allasok/kulso/535059) – remote · **91**
+- [AI Researcher (100% remote - Worldwide)](https://haszno.com/hu/allasok/kulso/535059) – remote · **89**
 - [AI Filmmaker (100% Remote Worldwide)](https://haszno.com/hu/allasok/kulso/425796) – remote · **89**
 - [Regulatory Affairs and Licensing- Francophone Africa Lead](https://haszno.com/hu/allasok/kulso/334856) – remote · **86**
 - [Senior Devops Engineer (100% Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/161826) – remote · **82**
@@ -376,10 +376,10 @@ Haszno Score: **78**/100
 
 ## TRG Research and Development (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/672523) – remote · **80**
-- [Marketing Team Lead (B2G &amp; B2B Enterprise)](https://haszno.com/hu/allasok/kulso/305342) – remote · **71**
+- [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/672523) – remote · **78**
+- [Marketing Team Lead (B2G &amp; B2B Enterprise)](https://haszno.com/hu/allasok/kulso/305342) – remote · **69**
 
 ## Tricentis (1)
 
@@ -501,11 +501,11 @@ Haszno Score: **73**/100
 
 ## Twtspain (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Data Expert position (remote, EU-based) – International client](https://haszno.com/hu/allasok/kulso/507805) – remote · **81**
 - [Horizontal activities, tooling, documentation and support Architect, remote (EU)](https://haszno.com/hu/allasok/kulso/2646) – remote · **74**
-- [Senior BI Developer/Architect - Europe- International client](https://haszno.com/hu/allasok/kulso/2629) – remote · **72**
+- [Senior BI Developer/Architect - Europe- International client](https://haszno.com/hu/allasok/kulso/2629) – remote · **67**
 - [EU - Architect / Analyst (AA) - Ayesa - 1896](https://haszno.com/hu/allasok/kulso/2628) – remote · **72**
 - [Cybersecurity IT Specialist, EU (100% remote) - International client](https://haszno.com/hu/allasok/kulso/2504) – remote · **74**
 
@@ -1401,12 +1401,12 @@ Haszno Score: **74**/100
 
 ## Yourhosting (4)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Medior DevOps Engineer](https://haszno.com/hu/allasok/kulso/536389) – remote · **72**
-- [Technisch Support Medewerker](https://haszno.com/hu/allasok/kulso/535841) – remote · **72**
-- [Klantenservice medewerker ICT](https://haszno.com/hu/allasok/kulso/535370) – remote · **72**
-- [Technische Klantenservice medewerker](https://haszno.com/hu/allasok/kulso/534674) – remote · **72**
+- [Medior DevOps Engineer](https://haszno.com/hu/allasok/kulso/536389) – remote · **74**
+- [Technisch Support Medewerker](https://haszno.com/hu/allasok/kulso/535841) – remote · **74**
+- [Klantenservice medewerker ICT](https://haszno.com/hu/allasok/kulso/535370) – remote · **74**
+- [Technische Klantenservice medewerker](https://haszno.com/hu/allasok/kulso/534674) – remote · **74**
 
 ## Yousign (1)
 

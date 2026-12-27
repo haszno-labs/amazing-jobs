@@ -749,9 +749,9 @@ Haszno Score: **65**/100
 
 ## OpenAI (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Account Director, Central and Eastern Europe / Ukraine](https://haszno.com/hu/allasok/kulso/537331) – Poland · remote · **82**
+- [Account Director, Central and Eastern Europe / Ukraine](https://haszno.com/hu/allasok/kulso/537331) – Poland · remote · **80**
 
 ## OpenX (1)
 

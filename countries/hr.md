@@ -1,8 +1,18 @@
 # Croatia – Horvátország
 
-8 open jobs · 8 companies · Haszno Score 69/100
+9 open jobs · 9 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/735211) – Canonical – Zagreb, Croatia · remote · **79** · 🆕
+
+## Canonical (1)
+
+Haszno Score: **79**/100
+
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/735211) – Zagreb, Croatia · remote · **79** · 🆕
 
 ## EverAI (1)
 

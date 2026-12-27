@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-173 open jobs · 63 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+174 open jobs · 64 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -171,11 +171,11 @@ Haszno Score: **70**/100
 
 ## GitLab (6)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **83**
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – Netherlands · **75**
-- [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **81**
+- [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **79**
 - [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **74**
 - [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **76**
 - [Solutions Architect - NL](https://haszno.com/hu/allasok/kulso/426948) – Netherlands · remote · **76**
@@ -225,6 +225,12 @@ Haszno Score: **59**/100
 Haszno Score: **69**/100
 
 - [Opatrovateľ/ka / Zdravotná sestra v Holandsku \| Nurse/Caregiver for the Netherlands](https://haszno.com/hu/allasok/kulso/574947) – Holandsko · **69**
+
+## JEX (1)
+
+Haszno Score: **69**/100
+
+- [Senior Back-end Developer (.NET / C\#)](https://haszno.com/hu/allasok/kulso/735208) – Rotterdam, South Holland, Netherlands · **69**
 
 ## Job Partners s. r. o. (2)
 
@@ -298,11 +304,11 @@ Haszno Score: **70**/100
 
 ## Mozilla (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Netherlands · **77**
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **72**
-- [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **80**
+- [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **78**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **70**
 
 ## NewCold (1)

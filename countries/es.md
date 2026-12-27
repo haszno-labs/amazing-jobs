@@ -276,9 +276,9 @@ Haszno Score: **75**/100
 
 ## GitLab (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/550806) – Spain · remote · **83**
+- [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/550806) – Spain · remote · **81**
 - [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/534005) – Spain · **73**
 - [Strategic Account Executive - Spain](https://haszno.com/hu/allasok/kulso/435181) – Spain · remote · **78**
 

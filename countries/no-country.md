@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,663 open jobs · 713 companies · Haszno Score 74/100 · 🆕 44 new in 24 h
+1,665 open jobs · 715 companies · Haszno Score 74/100 · 🆕 43 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (43)
 
 - [Engineer, AI/ML](https://haszno.com/hu/allasok/kulso/730818) – Carnival Corporation – Miami, FL · remote · **71** · 🆕
 - [Advanced AI Software Engineer](https://haszno.com/hu/allasok/kulso/725208) – Honeywell Technologies – Phoenix, AZ · **80** · 🆕
@@ -46,7 +46,7 @@
 - [Consultancy for the Design of PACT's Protected Areas Conservation Financing Plan](https://haszno.com/hu/allasok/kulso/697394) – PACT Belize – Belize · **73** · 🆕
 - [Funding Opportunity Notice 2026-2027 Secondary Investments](https://haszno.com/hu/allasok/kulso/697400) – PACT Belize – Belize · **73** · 🆕
 - [Development of Data Quality Assurance Framework and Protocols for PACT (Individu](https://haszno.com/hu/allasok/kulso/697406) – PACT Belize – Belize · **73** · 🆕
-- … 4 more, marked 🆕 in the company list (all parts)
+- … 3 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -236,9 +236,9 @@ Haszno Score: **73**/100
 
 ## alixpartners (1)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
-- [Management Berater\:in - AI &amp; Data (m/w/d)](https://haszno.com/hu/allasok/kulso/537805) · **58**
+- [Management Berater\:in - AI &amp; Data (m/w/d)](https://haszno.com/hu/allasok/kulso/537805) · **56**
 
 ## All Right (1)
 
@@ -1039,6 +1039,12 @@ Haszno Score: **72**/100
 - [Founding GTM Lead](https://haszno.com/hu/allasok/kulso/631365) – Poland, Serbia · **72**
 - [Founding B2B Sales Lead, AI](https://haszno.com/hu/allasok/kulso/626835) – Bermuda, Canada, Greenland, Saint Pierre and Miquelon, United States · **72**
 
+## Cleveland-Cliffs (1)
+
+Haszno Score: **75**/100
+
+- [Senior Integration Services Engineer](https://haszno.com/hu/allasok/kulso/735207) – East Chicago, IN · **75**
+
 ## Climate-KIC (1)
 
 Haszno Score: **65**/100
@@ -1444,7 +1450,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Head of Business Sales ABC](https://haszno.com/hu/allasok/kulso/694250) – Willemstad, Curacao · **78** · 🆕
+- [Head of Business Sales ABC](https://haszno.com/hu/allasok/kulso/694250) – Willemstad, Curacao · **78**
 - [Sales Manager ABC](https://haszno.com/hu/allasok/kulso/589028) – Willemstad, Curacao · **71**
 
 ## Dijital Team Pty Ltd (1)
@@ -3223,9 +3229,9 @@ Haszno Score: **65**/100
 
 ## One Click LCA (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Account Manager (Asia)](https://haszno.com/hu/allasok/kulso/680100) – Hong Kong, India, Singapore · **75**
+- [Account Manager (Asia)](https://haszno.com/hu/allasok/kulso/680100) – Hong Kong, India, Singapore · **77**
 
 ## One World Global Services (2)
 
@@ -4441,10 +4447,10 @@ Haszno Score: **70**/100
 
 ## Stranger Soccer (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Specialist, Operations](https://haszno.com/hu/allasok/kulso/569113) – Mexico, Philippines · **68**
-- [Operations Manager](https://haszno.com/hu/allasok/kulso/551618) – India, Kenya, Nigeria, Pakistan, Philippines · **68**
+- [Specialist, Operations](https://haszno.com/hu/allasok/kulso/569113) – Mexico, Philippines · **70**
+- [Operations Manager](https://haszno.com/hu/allasok/kulso/551618) – India, Kenya, Nigeria, Pakistan, Philippines · **70**
 
 ## Stripe (1)
 
@@ -4824,9 +4830,9 @@ Haszno Score: **65**/100
 
 ## TRG Research and Development (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Sales Director (B2G, Law Enforcement - APAC)](https://haszno.com/hu/allasok/kulso/643393) – American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, I · **77**
+- [Sales Director (B2G, Law Enforcement - APAC)](https://haszno.com/hu/allasok/kulso/643393) – American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, I · **75**
 
 ## Tribe Wellness Sales, Inc. (1)
 
@@ -5214,6 +5220,12 @@ Haszno Score: **74**/100
 - [Senior Clinician, Clinical Assessment Technologies (UK/Europe)](https://haszno.com/hu/allasok/kulso/675710) – Bulgaria, Croatia, Poland, Romania, Serbia, Spain, United Kingdom · **77**
 - [Senior Project Manager - Cardiovascular/Obesity](https://haszno.com/hu/allasok/kulso/626909) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domin · **72**
 - [Associate Director, Digital Marketing US/UK](https://haszno.com/hu/allasok/kulso/551679) – United Kingdom, United States · **72**
+
+## Xcel Energy (1)
+
+Haszno Score: **77**/100
+
+- [Engagement Manager](https://haszno.com/hu/allasok/kulso/735203) – Greater Amarillo Area · **77**
 
 ## XiFin, Inc. (1)
 

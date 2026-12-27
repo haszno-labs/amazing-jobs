@@ -96,9 +96,9 @@ Haszno Score: **88**/100
 
 ## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [LAKOSSÁGI TANÁCSADÓ - TATABÁNYA](https://haszno.com/hu/allasok/kulso/426249) – Tatabánya · **86**
+- [LAKOSSÁGI TANÁCSADÓ - TATABÁNYA](https://haszno.com/hu/allasok/kulso/426249) – Tatabánya · **83**
 
 ## Sinbon Hungary Kft. (1)
 

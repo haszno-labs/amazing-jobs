@@ -119,12 +119,6 @@ Haszno Score: **68**/100
 
 - [Prevádzkový manažér/prevádzková manažérka](https://haszno.com/hu/allasok/kulso/596040) – Špitálska 4, Bratislava · **68**
 
-## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
-
-Haszno Score: **83**/100
-
-- [SrCAS](https://haszno.com/hu/allasok/kulso/473258) – Slovakia · remote · **83**
-
 ## A - STUDIO s.r.o. (1)
 
 Haszno Score: **75**/100
