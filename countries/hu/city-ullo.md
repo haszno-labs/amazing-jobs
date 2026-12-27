@@ -51,7 +51,7 @@ Haszno Score: **81**/100
 
 ## Spar Magyarország Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [Göngyöleg raktári munkatárs (Üllő)](https://haszno.com/hu/allasok/kulso/546254) – Üllő · **88**
+- [Göngyöleg raktári munkatárs (Üllő)](https://haszno.com/hu/allasok/kulso/546254) – Üllő · **86**
 - [Áru-összekészítő/komissiózó (Üllő)](https://haszno.com/hu/allasok/kulso/268335) – Üllő · **78**

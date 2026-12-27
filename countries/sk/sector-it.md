@@ -1,13 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-525 open jobs · 237 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+525 open jobs · 237 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
-- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **82** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -1596,7 +1595,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **71**/100
 
-- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – Nitra Region · **82** · 🆕
+- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – Nitra Region · **82**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/608809) – Remote work · **66**
 - [SAP Developer (Abap, Java &amp; SAP Fiori)](https://haszno.com/hu/allasok/kulso/607508) – Remote work · **66**
 

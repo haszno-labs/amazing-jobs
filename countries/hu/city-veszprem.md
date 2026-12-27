@@ -1,15 +1,14 @@
 # Veszprém · Hungary – Magyarország
 
-44 open jobs · 35 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+44 open jobs · 35 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Valeo – Veszprém · **80** · 🆕
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Valeo – Veszprém · **80** · 🆕
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Valeo – Veszprém · **80** · 🆕
-- [Szakács](https://haszno.com/hu/allasok/kulso/703673) – Gast Kft. – Veszprém · **78** · 🆕
 
 ## AmRest Holdings SE (1)
 
@@ -69,7 +68,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/703673) – Veszprém · **78** · 🆕
+- [Szakács](https://haszno.com/hu/allasok/kulso/703673) – Veszprém · **78**
 
 ## Job Force Iskolaszövetkezet (1)
 

@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-152 open jobs · 101 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+152 open jobs · 101 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Pactiv Evergreen – Mexico · **70** · 🆕
 - [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – MaxiSend – Mexico · **73** · 🆕
@@ -20,8 +20,6 @@
 - [Aplicador de estudios estudios San Mateo Tlaltenango](https://haszno.com/hu/allasok/kulso/707549) – CCS - Consulta, Capacita y Selecciona – Mexico · **70** · 🆕
 - [Copywriter](https://haszno.com/hu/allasok/kulso/707558) – Grupo Caliente – Mexico · **70** · 🆕
 - [Business Development Manager - Industrial Services, USA Market](https://haszno.com/hu/allasok/kulso/707563) – Lideres en Ventas – Mexico · **70** · 🆕
-- [Analista Sr. De BI - Home Office](https://haszno.com/hu/allasok/kulso/707579) – MaxiSend – Mexico · **73** · 🆕
-- [HR Manager](https://haszno.com/hu/allasok/kulso/707586) – IT SCOUT – Mexico · **73** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -313,7 +311,7 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [VIP Customer Support Specialist - Spanish and English](https://haszno.com/hu/allasok/kulso/738445) – Mexico · **73** · 🆕
-- [HR Manager](https://haszno.com/hu/allasok/kulso/707586) – Mexico · **73** · 🆕
+- [HR Manager](https://haszno.com/hu/allasok/kulso/707586) – Mexico · **73**
 
 ## Ituran (1)
 
@@ -351,7 +349,7 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – Mexico · **73** · 🆕
-- [Analista Sr. De BI - Home Office](https://haszno.com/hu/allasok/kulso/707579) – Mexico · **73** · 🆕
+- [Analista Sr. De BI - Home Office](https://haszno.com/hu/allasok/kulso/707579) – Mexico · **73**
 - [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – Mexico · **73** · 🆕
 
 ## micro1 (1)

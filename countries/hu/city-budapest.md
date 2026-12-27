@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-1,597 open jobs · 692 companies · Haszno Score 79/100 · 🆕 28 new in 24 h
+1,596 open jobs · 691 companies · Haszno Score 79/100 · 🆕 28 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -185,9 +185,9 @@ Haszno Score: **76**/100
 
 ## Agigent Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/572010) – Budapest · **73**
+- [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/572010) – Budapest · **71**
 
 ## Agroinform Media Kft. (1)
 
@@ -474,7 +474,7 @@ Haszno Score: **78**/100
 
 - [Területi értékesítési tanácsadó – Budapest/Balaton](https://haszno.com/hu/allasok/kulso/703504) – Budapest · **78** · 🆕
 
-## Bio-Rad Laboratories, Inc. (2)
+## Bio-Rad Laboratories (2)
 
 Haszno Score: **75**/100
 
@@ -1344,12 +1344,12 @@ Haszno Score: **75**/100
 
 ## Dreher Sorgyarak Zrt. (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Kazángépész-Energiaellátási rendszergazda](https://haszno.com/hu/allasok/kulso/645236) – Budapest · **78**
 - [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/624986) – Budapest · **73**
 - [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/619782) – Budapest · **78**
-- [Packaging Line Manager](https://haszno.com/hu/allasok/kulso/426142) – Budapest · **81**
+- [Packaging Line Manager](https://haszno.com/hu/allasok/kulso/426142) – Budapest · **78**
 - [Értékesítési adminisztrátor](https://haszno.com/hu/allasok/kulso/400798) – Budapest · **73**
 
 ## DS Smith (1)
@@ -2980,9 +2980,9 @@ Haszno Score: **72**/100
 
 ## Malom Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/185679) – Budapest · **70**
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/185679) – Budapest · **66**
 
 ## Mandi Bt. (1)
 
@@ -3023,12 +3023,6 @@ Haszno Score: **87**/100
 Haszno Score: **70**/100
 
 - [Szállítmányozási vezető](https://haszno.com/hu/allasok/kulso/307917) – Budapest · **70**
-
-## Mastercard (1)
-
-Haszno Score: **63**/100
-
-- [Associate Consultant Intern, Summer 2027 – Budapest, Hungary](https://haszno.com/hu/allasok/kulso/462743) – Budapest · **63**
 
 ## Matchmaking (1)
 
@@ -3243,9 +3237,9 @@ Haszno Score: **68**/100
 
 ## Mobilredfox Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/572036) – Budapest · **83**
+- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/572036) – Budapest · **81**
 - [E-commerce Growth Manager](https://haszno.com/hu/allasok/kulso/499290) – Budapest · **76**
 
 ## Modivo Hungary Kft. (1)
@@ -3854,9 +3848,9 @@ Haszno Score: **86**/100
 
 ## Profession Services (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Senior könyvelő](https://haszno.com/hu/allasok/kulso/572077) – Budapest · **77**
+- [Senior könyvelő](https://haszno.com/hu/allasok/kulso/572077) – Budapest · **75**
 - [Műszaki értékesítő](https://haszno.com/hu/allasok/kulso/571972) – Budapest · **72**
 - [Bérszámfejtő és tb ügyintéző](https://haszno.com/hu/allasok/kulso/524158) – Budapest · **75**
 
@@ -4241,9 +4235,9 @@ Haszno Score: **75**/100
 
 ## Siemens Mobility Korlátolt Felelősségű Társaság (5)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [EHS Manager in Project (EHSMiP) – EL](https://haszno.com/hu/allasok/kulso/426146) – Budapest · **83**
+- [EHS Manager in Project (EHSMiP) – EL](https://haszno.com/hu/allasok/kulso/426146) – Budapest · **80**
 - [C++ Software Developer (Core System &amp; Electrical Engineering) - EL](https://haszno.com/hu/allasok/kulso/234182) – Budapest · **80**
 - [Software Engineer - IIC/OMC](https://haszno.com/hu/allasok/kulso/234180) – Budapest · **80**
 - [Electrical Engineer - EL](https://haszno.com/hu/allasok/kulso/234083) – Budapest · **80**

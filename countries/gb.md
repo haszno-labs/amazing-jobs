@@ -1960,9 +1960,9 @@ Haszno Score: **69**/100
 
 ## Collen Construction (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI Applications Engineer/Specialist](https://haszno.com/hu/allasok/kulso/640334) – City Of London, England, UK · **73**
+- [AI Applications Engineer/Specialist](https://haszno.com/hu/allasok/kulso/640334) – City Of London, England, UK · **68**
 
 ## Communicate Recruitment Solutions LTD (1)
 

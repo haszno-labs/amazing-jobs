@@ -97,9 +97,9 @@ Haszno Score: **87**/100
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Termelési oktató](https://haszno.com/hu/allasok/kulso/192970) – Debrecen · **75**
+- [Termelési oktató](https://haszno.com/hu/allasok/kulso/192970) – Debrecen · **71**
 
 ## DATAPAO (1)
 
@@ -181,9 +181,9 @@ Haszno Score: **76**/100
 
 ## Győri Tankerületi Központ (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **72**
+- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **74**
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (3)
 

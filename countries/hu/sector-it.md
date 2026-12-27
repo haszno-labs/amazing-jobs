@@ -125,10 +125,10 @@ Haszno Score: **65**/100
 
 ## Bkk Zrt. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Mobilitási Data Science Munkatárs](https://haszno.com/hu/allasok/kulso/629825) – Hungary · **77**
-- [Közlekedésinformatikai projektszakértő](https://haszno.com/hu/allasok/kulso/572009) – Hungary · **72**
+- [Közlekedésinformatikai projektszakértő](https://haszno.com/hu/allasok/kulso/572009) – Hungary · **70**
 - [Data Platform Engineer](https://haszno.com/hu/allasok/kulso/475798) – Hungary · **70**
 
 ## Bkm Budapesti Kozmuvek Nonprofit Zartkoruen Mukodo Reszvenytarsasag (2)
@@ -898,9 +898,9 @@ Haszno Score: **83**/100
 
 ## Mito (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Digital Analyst Freelancer](https://haszno.com/hu/allasok/kulso/551699) – Hungary · remote · **71**
+- [Digital Analyst Freelancer](https://haszno.com/hu/allasok/kulso/551699) – Hungary · remote · **69**
 
 ## MOL Group (3)
 

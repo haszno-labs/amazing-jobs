@@ -1,16 +1,15 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,061 open jobs · 533 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+1,061 open jobs · 533 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Canonical – Košice · remote · **81** · 🆕
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
 - [Hľadáš zmenu? Nastavovač foriem - teamleader v Zavare s platom od 1 750 € a voľnými víkendami!](https://haszno.com/hu/allasok/kulso/733878) – INDEX NOSLUŠ s.r.o. – Zavar · **80** · 🆕
 - [Property Manager \| Komerčné nehnuteľnosti pre PB Servis (M/Ž)](https://haszno.com/hu/allasok/kulso/723777) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
-- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **84** · 🆕
 
 ## 3 Energy SK, s.r.o. (2)
 
@@ -787,9 +786,9 @@ Haszno Score: **84**/100
 
 ## Dell Technologies (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **65**
+- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **63**
 
 ## Deloitte (5)
 
@@ -1733,7 +1732,7 @@ Haszno Score: **72**/100
 Haszno Score: **79**/100
 
 - [KBS Document Management Associate (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/720883) – Bratislava · **80**
-- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – Bratislava · **84** · 🆕
+- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – Bratislava · **84**
 - [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **84**
 - [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **69**
 

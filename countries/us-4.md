@@ -1,10 +1,17 @@
 # United States – Egyesült Államok
 
-9,541 open jobs · 6,694 companies · Haszno Score 72/100 · 🆕 162 new in 24 h
+9,543 open jobs · 6,696 companies · Haszno Score 72/100 · 🆕 146 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
+
+## Stellus Rx (2)
+
+Haszno Score: **68**/100
+
+- [Population Health Pharmacist - Spanish Speaking](https://haszno.com/hu/allasok/kulso/517101) – United States · **68**
+- [Population Health Pharmacy Technician I - Spanish Speaking](https://haszno.com/hu/allasok/kulso/513231) – United States · **68**
 
 ## STEPHEN CARR PROPERTY SERVICES LLC (2)
 
@@ -4415,8 +4422,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Community Outreach Specialist (Evergreen)](https://haszno.com/hu/allasok/kulso/737488) – United States · remote · **80** · 🆕
-- [Director, Enhanced Care Management](https://haszno.com/hu/allasok/kulso/737484) – United States · remote · **78** · 🆕
+- [Community Outreach Specialist (Evergreen)](https://haszno.com/hu/allasok/kulso/737488) – United States · remote · **80**
+- [Director, Enhanced Care Management](https://haszno.com/hu/allasok/kulso/737484) – United States · remote · **78**
 - [Sr. Human Resources Business Partner](https://haszno.com/hu/allasok/kulso/656907) – United States · remote · **78**
 - [Case Manager](https://haszno.com/hu/allasok/kulso/520852) – United States · remote · **73**
 

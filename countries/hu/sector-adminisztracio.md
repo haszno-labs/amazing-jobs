@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-350 open jobs · 242 companies · Haszno Score 76/100
+349 open jobs · 242 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -157,7 +157,7 @@ Haszno Score: **70**/100
 
 - [Vevőkoordinációs asszisztens](https://haszno.com/hu/allasok/kulso/619605) – Hungary · **70**
 
-## Bio-Rad Laboratories, Inc. (1)
+## Bio-Rad Laboratories (1)
 
 Haszno Score: **78**/100
 
@@ -241,12 +241,11 @@ Haszno Score: **81**/100
 
 - [HR generalista](https://haszno.com/hu/allasok/kulso/546301) – Celldomolk · **81**
 
-## Ceva Santé Animale (2)
+## Ceva Santé Animale (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
 - [Toborzó Gyakornok](https://haszno.com/hu/allasok/kulso/506065) – Hungary · **66**
-- [Toborzó Gyakornok](https://haszno.com/hu/allasok/kulso/490363) – Hungary · **61**
 
 ## Cielo (1)
 
@@ -576,9 +575,9 @@ Haszno Score: **67**/100
 
 ## Győri Tankerületi Központ (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **82**
+- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **84**
 
 ## Haier Magyarország Hutogepgyarto Kft. (1)
 

@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,541 open jobs · 6,694 companies · Haszno Score 72/100 · 🆕 162 new in 24 h
+9,543 open jobs · 6,696 companies · Haszno Score 72/100 · 🆕 146 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (162)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (146)
 
 - [Software Engineer - Applied AI](https://haszno.com/hu/allasok/kulso/738524) – Emerson – Austin, TX · **85** · 🆕
 - [F-35 Senior Systems Analyst \| Active Secret clearance](https://haszno.com/hu/allasok/kulso/738321) – General Dynamics Information Technology – United States · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Director, Monitoring, Evaluation, Accountability, and Learning - 2025948](https://haszno.com/hu/allasok/kulso/737380) – World Relief – United States · remote · **76** · 🆕
 - [AI-Native ERP Consultant](https://haszno.com/hu/allasok/kulso/737381) – Pine Services Group – United States · remote · **80** · 🆕
 - [Database Developer](https://haszno.com/hu/allasok/kulso/737382) – Oddball – United States · remote · **82** · 🆕
-- … 122 more, marked 🆕 in the company list (all parts)
+- … 106 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -2747,7 +2747,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Bilingual Customer Care Representative](https://haszno.com/hu/allasok/kulso/707584) – United States · **70** · 🆕
+- [Bilingual Customer Care Representative](https://haszno.com/hu/allasok/kulso/707584) – United States · **70**
 
 ## ASSYST (1)
 
@@ -4491,7 +4491,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Senior Solution Engineer – Simulation and 3D, US](https://haszno.com/hu/allasok/kulso/707567) – United States · **73** · 🆕
+- [Senior Solution Engineer – Simulation and 3D, US](https://haszno.com/hu/allasok/kulso/707567) – United States · **73**
 
 ## BlackSky (1)
 
@@ -5876,7 +5876,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Senior Implementation Analyst](https://haszno.com/hu/allasok/kulso/737493) – United States · remote · **77** · 🆕
+- [Senior Implementation Analyst](https://haszno.com/hu/allasok/kulso/737493) – United States · remote · **77**
 
 ## Britt B LeBlanc (1)
 
@@ -6291,7 +6291,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **83**/100
 
-- [Staff Software Engineer, iOS](https://haszno.com/hu/allasok/kulso/737487) – United States · remote · **86** · 🆕
+- [Staff Software Engineer, iOS](https://haszno.com/hu/allasok/kulso/737487) – United States · remote · **86**
 - [Staff Software Engineer, Android](https://haszno.com/hu/allasok/kulso/512777) – United States · remote · **79**
 
 ## Button Farms General Partnership (1)
@@ -7617,7 +7617,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Clinical Administrator (Part-Time)](https://haszno.com/hu/allasok/kulso/737483) – United States · remote · **75** · 🆕
+- [Clinical Administrator (Part-Time)](https://haszno.com/hu/allasok/kulso/737483) – United States · remote · **75**
 
 ## Chase Holsten (1)
 
@@ -8059,7 +8059,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Tech Strategy &amp; Ops Partner](https://haszno.com/hu/allasok/kulso/707592) – United States · **70** · 🆕
+- [Tech Strategy &amp; Ops Partner](https://haszno.com/hu/allasok/kulso/707592) – United States · **70**
 
 ## Cityscape Design LLC (1)
 
@@ -9046,8 +9046,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **74**/100
 
-- [Director, Cash Management and Corporate Liquidity](https://haszno.com/hu/allasok/kulso/737489) – United States · remote · **76** · 🆕
-- [Senior Manager – Software Engineering (REF\# ME0826)](https://haszno.com/hu/allasok/kulso/737485) – United States · remote · **78** · 🆕
+- [Director, Cash Management and Corporate Liquidity](https://haszno.com/hu/allasok/kulso/737489) – United States · remote · **76**
+- [Senior Manager – Software Engineering (REF\# ME0826)](https://haszno.com/hu/allasok/kulso/737485) – United States · remote · **78**
 - [Senior Key Account Manager (Financial Institutions) – North America](https://haszno.com/hu/allasok/kulso/626863) – United States · **68**
 
 ## Converge Technology Solutions (1)

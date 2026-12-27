@@ -5652,7 +5652,7 @@ Haszno Score: **64**/100
 
 - [Data Scientist - Applied AI](https://haszno.com/hu/allasok/kulso/553416) – Bratislava · **64**
 - [Senior Data &amp; AI Integration Engineer](https://haszno.com/hu/allasok/kulso/553415) – Bratislava · **64**
-- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **65**
+- [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **63**
 
 ## Deloitte (15)
 

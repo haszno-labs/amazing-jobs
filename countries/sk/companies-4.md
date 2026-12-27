@@ -6,13 +6,6 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4** · [5](companies-5.md)
 
-## Seesame, s.r.o. (2)
-
-Haszno Score: **78**/100
-
-- [Account Manager \| Consumer &amp; Reputation Impact Team](https://haszno.com/hu/allasok/kulso/584431) – Mlynské nivy 48, Bratislava · **80**
-- [Senior Public Affairs Manager / Account Director](https://haszno.com/hu/allasok/kulso/580680) – Mlynské nivy 48, Ružinov, Bratislava · **75**
-
 ## Segula Slovensko s.r.o. (4)
 
 Haszno Score: **80**/100
@@ -2665,7 +2658,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Bratislava · remote · **77** · 🆕
+- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Bratislava · remote · **77**
 
 ## Synpulse Slovakia s.r.o. (3)
 
@@ -4412,7 +4405,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **65**/100
 
-- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – Nitra Region · **82** · 🆕
+- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – Nitra Region · **82**
 - [Anaplan Model Builder – Finance \| 4 days home office \| 13th salary \| International team in Vienna](https://haszno.com/hu/allasok/kulso/640300) – Bratislava · **82**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/608809) – Remote work · **66**
 - [SAP Developer (Abap, Java &amp; SAP Fiori)](https://haszno.com/hu/allasok/kulso/607508) – Remote work · **66**
@@ -6642,3 +6635,13 @@ Haszno Score: **60**/100
 Haszno Score: **65**/100
 
 - [Čašníčka](https://haszno.com/hu/allasok/kulso/548590) – Zverovka, Zuberec · **65**
+
+## Zvolenská mliekareň s.r.o. (5)
+
+Haszno Score: **77**/100
+
+- [Špecialista /špecialistka pre PPWR, EPR a ESG (vhodné aj pre absolventov)](https://haszno.com/hu/allasok/kulso/592567) – Zvolen · **73**
+- [Potravinársky technológ / technologička vývoja a výskumu (junior)](https://haszno.com/hu/allasok/kulso/592236) – T. G. Masaryka 8580, Zvolen · **75**
+- [Operátor/operátorka fermentácie ( ovládanie práce na PC je nutnosťou)](https://haszno.com/hu/allasok/kulso/587925) – Zvolen · **79**
+- [Plánovač/ plánovačka výroby.](https://haszno.com/hu/allasok/kulso/585845) – Zvolen · **79**
+- [Laborantka/laborant](https://haszno.com/hu/allasok/kulso/576845) – Zvolen · **79**

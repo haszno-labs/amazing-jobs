@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-171 open jobs · 115 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+168 open jobs · 114 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,13 +68,11 @@ Haszno Score: **70**/100
 
 - [Ügyfélszolgálati és Üzletfejlesztési Vezető](https://haszno.com/hu/allasok/kulso/490985) – Hungary · **70**
 
-## Bio-Rad Laboratories, Inc. (3)
+## Bio-Rad Laboratories (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
 - [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Budapest · **71**
-- [Customer Service Representative – Customer Relationship Management - English-speaking](https://haszno.com/hu/allasok/kulso/490346) – Hungary · **66**
-- [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/462750) – Hungary · **66**
 
 ## Borondy Zsuzsanna Erzsebet (1)
 
@@ -305,9 +303,9 @@ Haszno Score: **73**/100
 
 ## Harman Becker Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Production Planning &amp; Customer Service Manager](https://haszno.com/hu/allasok/kulso/426144) – Székesfehérvár · **81**
+- [Production Planning &amp; Customer Service Manager](https://haszno.com/hu/allasok/kulso/426144) – Székesfehérvár · **78**
 
 ## INFUSE (2)
 
@@ -587,12 +585,6 @@ Haszno Score: **72**/100
 Haszno Score: **64**/100
 
 - [Customer Support Representative with Hungarian](https://haszno.com/hu/allasok/kulso/441724) – Hungary · remote · **64**
-
-## ShopFully (1)
-
-Haszno Score: **54**/100
-
-- [International Partner Development Manager (Account &amp; Client Success) - Maternity Cover](https://haszno.com/hu/allasok/kulso/462753) – Hungary · **54**
 
 ## Signal Computer Kft. (1)
 

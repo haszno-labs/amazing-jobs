@@ -1,16 +1,17 @@
 # Czechia – Csehország
 
-7,631 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+7,632 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Senior Full-stack Developer (TypeScript/Node.JS) - Webcams](https://haszno.com/hu/allasok/kulso/736487) – Windy.com – Praha · **69** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738385) – Mindrift – Czechia · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738401) – Mindrift – Czechia · **77** · 🆕
+- [Provozní elektrikář \| Rakovník \| Výrobní firma](https://haszno.com/hu/allasok/kulso/739748) – ManpowerGroup s.r.o. – Středočeský kraj · **86** · 🆕
 - [Procesní inženýr pro automatizaci](https://haszno.com/hu/allasok/kulso/735338) – ManpowerGroup s.r.o. – Kraj Vysočina · **84** · 🆕
 - [Seřizovač/ka \| mzda 43 800 - 52 500 Kč \| náb. příspěvek 60 000 Kč](https://haszno.com/hu/allasok/kulso/735337) – HOFMANN WIZARD s.r.o. – Jihlava · **84** · 🆕
 
@@ -10656,9 +10657,3 @@ Haszno Score: **68**/100
 Haszno Score: **63**/100
 
 - [Ruční montážník kosmetických komponentů (M/Ž) - domácí práce](https://haszno.com/hu/allasok/kulso/558805) – Mladá Vožice · **63**
-
-## IdStory (1)
-
-Haszno Score: **55**/100
-
-- [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **55**

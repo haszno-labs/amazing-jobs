@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,541 open jobs · 6,694 companies · Haszno Score 72/100 · 🆕 162 new in 24 h
+9,543 open jobs · 6,696 companies · Haszno Score 72/100 · 🆕 146 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2252,9 +2252,9 @@ Haszno Score: **80**/100
 
 ## Motus (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI &amp; Automation Engineer, Revenue Operations](https://haszno.com/hu/allasok/kulso/640337) – Chicago, IL · **73**
+- [AI &amp; Automation Engineer, Revenue Operations](https://haszno.com/hu/allasok/kulso/640337) – Chicago, IL · **68**
 
 ## Mounier Farms LLC (1)
 
@@ -8913,6 +8913,12 @@ Haszno Score: **62**/100
 
 - [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/704349) – Hereford, TX · **62**
 
+## Roku (1)
+
+Haszno Score: **75**/100
+
+- [Senior AI Transformation Engineer](https://haszno.com/hu/allasok/kulso/739731) – Austin, TX · remote · **75**
+
 ## Rolling Stone Feedyard LLC (1)
 
 Haszno Score: **77**/100
@@ -10251,7 +10257,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [IT Security Engineer III/AI App Tester](https://haszno.com/hu/allasok/kulso/707589) – United States · **77** · 🆕
+- [IT Security Engineer III/AI App Tester](https://haszno.com/hu/allasok/kulso/707589) – United States · **77**
 - [Claims Examiner - Liability \| General and Product Liability \| Jurisdiction\: All](https://haszno.com/hu/allasok/kulso/684488) – United States · **77**
 - [General Liability Claims Examiner](https://haszno.com/hu/allasok/kulso/684422) – United States · **77**
 - [Claims Examiner WC \| Jurisdiction\: SE States\| Licensing\: Required](https://haszno.com/hu/allasok/kulso/666393) – United States · **77**
@@ -11088,6 +11094,12 @@ Haszno Score: **65**/100
 
 - [HRIS Analyst (Workday)](https://haszno.com/hu/allasok/kulso/631227) – United States · **65**
 
+## Skydance (1)
+
+Haszno Score: **73**/100
+
+- [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/739732) – New York, NY · **73**
+
 ## SKYGEN (1)
 
 Haszno Score: **70**/100
@@ -11451,7 +11463,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Senior Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/737491) – United States · remote · **74** · 🆕
+- [Senior Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/737491) – United States · remote · **74**
 - [Associate Sales Engineer](https://haszno.com/hu/allasok/kulso/652077) – United States · remote · **76**
 - [Sales Engineer, Strategic/Key Accounts](https://haszno.com/hu/allasok/kulso/652073) – United States · remote · **76**
 
@@ -12288,10 +12300,3 @@ Haszno Score: **74**/100
 Haszno Score: **73**/100
 
 - [Ranch worker](https://haszno.com/hu/allasok/kulso/701731) – Priddy, TX · **73**
-
-## Stellus Rx (2)
-
-Haszno Score: **68**/100
-
-- [Population Health Pharmacist - Spanish Speaking](https://haszno.com/hu/allasok/kulso/517101) – United States · **68**
-- [Population Health Pharmacy Technician I - Spanish Speaking](https://haszno.com/hu/allasok/kulso/513231) – United States · **68**

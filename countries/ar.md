@@ -1,15 +1,13 @@
 # Argentina – Argentína
 
-70 open jobs · 51 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+70 open jobs · 51 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Administrativa/o de Call Turnos y Reclamos](https://haszno.com/hu/allasok/kulso/738462) – Viasano Salud – Argentina · **70** · 🆕
 - [Generalista RRHH guardia / Tucumán](https://haszno.com/hu/allasok/kulso/738488) – Grupo Ceta – Argentina · **70** · 🆕
-- [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Teleperformance – Argentina · **75** · 🆕
-- [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – Sovos – San Miguel de Tucumán, Tucumán, Argentina · **73** · 🆕
 
 ## Acclaro (1)
 
@@ -209,9 +207,9 @@ Haszno Score: **70**/100
 
 ## Pomelo (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **69**
+- [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **64**
 
 ## Power Digital Marketing (2)
 
@@ -264,7 +262,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **73**/100
 
-- [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – San Miguel de Tucumán, Tucumán, Argentina · **73** · 🆕
+- [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – San Miguel de Tucumán, Tucumán, Argentina · **73**
 
 ## Spyrosoft Ltd (1)
 
@@ -290,7 +288,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Argentina · **75** · 🆕
+- [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Argentina · **75**
 
 ## The Ward Law Group (1)
 

@@ -234,9 +234,9 @@ Haszno Score: **74**/100
 
 ## Cool Airconditional Nyrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Épületgépészeti projekt háttértámogató](https://haszno.com/hu/allasok/kulso/185683) – Békéscsaba · **70**
+- [Épületgépészeti projekt háttértámogató](https://haszno.com/hu/allasok/kulso/185683) – Békéscsaba · **66**
 
 ## Czencz és Tarsai Szolgáltató és Kereskedelmi Kft. (1)
 
@@ -492,10 +492,10 @@ Haszno Score: **76**/100
 
 ## Győri Tankerületi Központ (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **82**
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **75**
+- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **84**
+- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **77**
 
 ## Haier Kereskedelmi Hutestechnika Kft. (1)
 
@@ -911,11 +911,11 @@ Haszno Score: **73**/100
 
 ## Prohuman Zrt. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Épületkarbantartási koordinátor (Azonnali kezdéssel)](https://haszno.com/hu/allasok/kulso/687531) – Kornye · **88**
 - [Tűzőlakatos](https://haszno.com/hu/allasok/kulso/601384) – Gödöllő · **83**
-- [Szárazépítő](https://haszno.com/hu/allasok/kulso/426218) – Hungary · **73**
+- [Szárazépítő](https://haszno.com/hu/allasok/kulso/426218) – Hungary · **70**
 - [Burkoló](https://haszno.com/hu/allasok/kulso/157231) – Hungary · **66**
 
 ## Purpoint Kft. (1)

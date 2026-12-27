@@ -1745,7 +1745,7 @@
 
 ## Nitra Region (5)
 
-- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **82** · 🆕
+- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **82**
 - [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Plastics Academy – Nitra Region · **70**
 - [Tech Lead / Lead .NET Developer – interná enterprise aplikácia (C\#, .NET, SQL, IIS)](https://haszno.com/hu/allasok/kulso/552203) – UNIQA CZ – Nitra Region · **67**
 - [Laborant - výskumno-vývojový pracovník](https://haszno.com/hu/allasok/kulso/582152) – ADIVIT Slovakia s.r.o. – Nitra Region · **74**

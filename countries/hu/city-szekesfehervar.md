@@ -118,9 +118,9 @@ Haszno Score: **69**/100
 
 ## Harman Becker Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Production Planning &amp; Customer Service Manager](https://haszno.com/hu/allasok/kulso/426144) – Székesfehérvár · **81**
+- [Production Planning &amp; Customer Service Manager](https://haszno.com/hu/allasok/kulso/426144) – Székesfehérvár · **78**
 - [AME Test Engineer](https://haszno.com/hu/allasok/kulso/358170) – Székesfehérvár · **73**
 
 ## Howmet Aerospace (2)

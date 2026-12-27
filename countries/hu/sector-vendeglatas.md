@@ -1,12 +1,8 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-191 open jobs · 85 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+191 open jobs · 85 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Szakács](https://haszno.com/hu/allasok/kulso/703673) – Gast Kft. – Veszprém · **78** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -205,7 +201,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/703673) – Veszprém · **78** · 🆕
+- [Szakács](https://haszno.com/hu/allasok/kulso/703673) – Veszprém · **78**
 
 ## Gasztvital Szolgáltató Kft. (1)
 

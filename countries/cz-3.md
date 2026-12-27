@@ -1,10 +1,22 @@
 # Czechia – Csehország
 
-7,631 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+7,632 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## RCK s.r.o. (1)
+
+Haszno Score: **57**/100
+
+- [Zedník (m/ž)](https://haszno.com/hu/allasok/kulso/559529) – Czechia · **57**
+
+## REAGA s.r.o. (1)
+
+Haszno Score: **61**/100
+
+- [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/564691) – Benešov · **61**
 
 ## Real Este CZ s.r.o. (1)
 

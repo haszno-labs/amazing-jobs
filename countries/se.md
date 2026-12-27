@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-12,008 open jobs · 2,626 companies · Haszno Score 73/100 · 🆕 188 new in 24 h
+12,008 open jobs · 2,626 companies · Haszno Score 73/100 · 🆕 182 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (188)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (182)
 
 - [Erfaren Projektledare till Teknisk Industriverksamhet](https://haszno.com/hu/allasok/kulso/738672) – Friday Väst AB – Linköping · **82** · 🆕
 - [Mjukvaruutvecklare inom Embedded C/C++ i Jönköping](https://haszno.com/hu/allasok/kulso/738671) – Friday Väst AB – Linköping · **82** · 🆕
@@ -48,7 +48,7 @@
 - [.NET-utvecklare till Tekniskt Bolag i Jönköping](https://haszno.com/hu/allasok/kulso/738674) – Friday Väst AB – Linköping · **82** · 🆕
 - [Koordinator och kundtjänst - Perfect Activity](https://haszno.com/hu/allasok/kulso/738675) – Perfect Group in Sweden AB – Kungsbacka · **77** · 🆕
 - [Legitimerad sjuksköterska till klinik på Södermalm – heltid](https://haszno.com/hu/allasok/kulso/738676) – Energy Staffing &amp; Advisement Sweden AB – Stockholm · **80** · 🆕
-- … 148 more, marked 🆕 in the company list (all parts)
+- … 142 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -2945,9 +2945,9 @@ Haszno Score: **65**/100
 
 ## Blå Huset Hotell Umeå AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Kock Gotthards Krog](https://haszno.com/hu/allasok/kulso/540903) – Umeå · **72**
+- [Kock Gotthards Krog](https://haszno.com/hu/allasok/kulso/540903) – Umeå · **70**
 
 ## Blekinge Tekniska Högskola (2)
 
@@ -3968,7 +3968,7 @@ Haszno Score: **77**/100
 - [Bästa extra jobbet i Kungälv - tjäna pengar där festen är!](https://haszno.com/hu/allasok/kulso/584161) – Kungälv · **77**
 - [Bästa extra jobbet i Stenungsund - tjäna pengar där festen är!](https://haszno.com/hu/allasok/kulso/584150) – Stenungsund · **77**
 - [Bästa extra jobbet i Strömstad - tjäna pengar där festen är!](https://haszno.com/hu/allasok/kulso/584145) – Strömstad · **77**
-- [Blackjackdealer till Umeå](https://haszno.com/hu/allasok/kulso/540904) – Umeå · **77**
+- [Blackjackdealer till Umeå](https://haszno.com/hu/allasok/kulso/540904) – Umeå · **75**
 
 ## ChopChop AB (3)
 
@@ -5278,7 +5278,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [B2B-säljare till Emploify\: ansvar från första samtal till avtal](https://haszno.com/hu/allasok/kulso/701895) – Stockholm · **77** · 🆕
+- [B2B-säljare till Emploify\: ansvar från första samtal till avtal](https://haszno.com/hu/allasok/kulso/701895) – Stockholm · **77**
 
 ## Empower Group AB (1)
 
@@ -5448,7 +5448,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **76**/100
 
-- [Digital Solutions Engineer](https://haszno.com/hu/allasok/kulso/698653) – Stockholm, Stockholm County, Sweden · **76** · 🆕
+- [Digital Solutions Engineer](https://haszno.com/hu/allasok/kulso/698653) – Stockholm, Stockholm County, Sweden · **76**
 
 ## Ericsson AB (11)
 
@@ -5722,9 +5722,9 @@ Haszno Score: **77**/100
 
 ## EvolVET AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Smådjursveterinär till Djurnärhälsan i Mark](https://haszno.com/hu/allasok/kulso/540905) – Mark · **72**
+- [Smådjursveterinär till Djurnärhälsan i Mark](https://haszno.com/hu/allasok/kulso/540905) – Mark · **70**
 
 ## Exact Czech s.r.o. (1)
 

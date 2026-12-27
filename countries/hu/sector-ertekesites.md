@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-461 open jobs · 266 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+459 open jobs · 264 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Sales Manager - Hungary and Bulgaria](https://haszno.com/hu/allasok/kulso/735199) – DNV – Budapest · **74** · 🆕
 - [Director of Sales](https://haszno.com/hu/allasok/kulso/727290) – Four Seasons – Budapest · **76** · 🆕
@@ -12,7 +12,6 @@
 - [Sales Associate](https://haszno.com/hu/allasok/kulso/737581) – Michael Kors – Budapest · **75** · 🆕
 - [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/737580) – Shell Pécs Zsolnay Vilmos utca 4. – Pécs · **78** · 🆕
 - [Területi értékesítési tanácsadó – Budapest/Balaton](https://haszno.com/hu/allasok/kulso/703504) – Bidfood Hungary Kft. – Budapest · **78** · 🆕
-- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Pepco Hungary Kft. – Budaörs · **88** · 🆕
 
 ## ABB (1)
 
@@ -135,10 +134,10 @@ Haszno Score: **60**/100
 
 ## Bardi Auto Zrt. (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **82**
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **82**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **77**
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/524253) – Hungary · **69**
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/522982) – Eger · **77**
 - [Értékesítő(Kecskemét)](https://haszno.com/hu/allasok/kulso/254372) – Kecskemét · **75**
@@ -652,12 +651,6 @@ Haszno Score: **75**/100
 
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/673585) – Budapest · **75**
 
-## GE HealthCare (1)
-
-Haszno Score: **65**/100
-
-- [Service Sales Apprentice](https://haszno.com/hu/allasok/kulso/462744) – Hungary · **65**
-
 ## Generali (1)
 
 Haszno Score: **65**/100
@@ -707,12 +700,6 @@ Haszno Score: **78**/100
 Haszno Score: **64**/100
 
 - [Ruházati eladó-pénztáros](https://haszno.com/hu/allasok/kulso/497708) – Hungary · **64**
-
-## Hell Energy Magyarország Kft. (1)
-
-Haszno Score: **70**/100
-
-- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/490345) – Hungary · **70**
 
 ## Hilti Group (1)
 
@@ -1241,10 +1228,10 @@ Haszno Score: **69**/100
 
 ## Penny Market Kft. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [ELADÓ-PÉNZTÁROS (GÖD)](https://haszno.com/hu/allasok/kulso/546248) – Göd · **85**
-- [ELADÓ-PÉNZTÁROS (ALBERTIRSA)](https://haszno.com/hu/allasok/kulso/546247) – Albertirsa · **85**
+- [ELADÓ-PÉNZTÁROS (GÖD)](https://haszno.com/hu/allasok/kulso/546248) – Göd · **83**
+- [ELADÓ-PÉNZTÁROS (ALBERTIRSA)](https://haszno.com/hu/allasok/kulso/546247) – Albertirsa · **83**
 - [ÜZLETVEZETŐ (BALASSAGYARMAT)](https://haszno.com/hu/allasok/kulso/507770) – Balassagyarmat · **78**
 - [ELADÓ-PÉNZTÁROS (PÁSZTÓ)](https://haszno.com/hu/allasok/kulso/442386) – Paszto · **80**
 
@@ -1252,9 +1239,9 @@ Haszno Score: **82**/100
 
 Haszno Score: **79**/100
 
-- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **88** · 🆕
+- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **88**
 - [Eladó-pénztáros (Mezőkövácsháza)](https://haszno.com/hu/allasok/kulso/629864) – Mezokovacshaza · **83**
-- [Eladó-pénztáros (Maglód)](https://haszno.com/hu/allasok/kulso/546255) – Maglod · **88**
+- [Eladó-pénztáros (Maglód)](https://haszno.com/hu/allasok/kulso/546255) – Maglod · **86**
 - [Eladó-pénztáros (Pilisvörösvár)](https://haszno.com/hu/allasok/kulso/546246) – Pilisvörösvár · **83**
 - [Eladó-pénztáros (Balatonalmádi)](https://haszno.com/hu/allasok/kulso/491036) – Balatonalmadi · **86**
 - [Eladó-pénztáros (Győr)](https://haszno.com/hu/allasok/kulso/490887) – Győr · **86**

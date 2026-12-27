@@ -1,16 +1,15 @@
 # Philippines – Fülöp-szigetek
 
-162 open jobs · 104 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
+162 open jobs · 104 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Engagement Specialist (Philippines)](https://haszno.com/hu/allasok/kulso/738346) – Argos Multilingual – Philippines · **70** · 🆕
 - [Solution Delivery &amp; Services Executive](https://haszno.com/hu/allasok/kulso/738426) – SWAT Mobility – Philippines · **70** · 🆕
 - [Marketing Director - Full Remote](https://haszno.com/hu/allasok/kulso/738470) – Cube Care – Philippines · **77** · 🆕
 - [Human Resources Generalist - Full Remote](https://haszno.com/hu/allasok/kulso/707489) – Cube Care – Philippines · **77** · 🆕
-- [Property Manager - Full Remote](https://haszno.com/hu/allasok/kulso/707571) – Cube Care – Philippines · **77** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -155,7 +154,7 @@ Haszno Score: **73**/100
 Haszno Score: **74**/100
 
 - [Marketing Director - Full Remote](https://haszno.com/hu/allasok/kulso/738470) – Philippines · **77** · 🆕
-- [Property Manager - Full Remote](https://haszno.com/hu/allasok/kulso/707571) – Philippines · **77** · 🆕
+- [Property Manager - Full Remote](https://haszno.com/hu/allasok/kulso/707571) – Philippines · **77**
 - [Human Resources Generalist - Full Remote](https://haszno.com/hu/allasok/kulso/707489) – Philippines · **77** · 🆕
 - [Project Assistant - Full Remote](https://haszno.com/hu/allasok/kulso/697355) – Philippines · **77**
 - [Human Resources Generalist - Full Remote](https://haszno.com/hu/allasok/kulso/517226) – Philippines · **70**

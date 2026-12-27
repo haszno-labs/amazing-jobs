@@ -1,6 +1,6 @@
 # Békéscsaba · Hungary – Magyarország
 
-17 open jobs · 13 companies · Haszno Score 76/100
+17 open jobs · 13 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **70**/100
 
 ## Cool Airconditional Nyrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Épületgépészeti projekt háttértámogató](https://haszno.com/hu/allasok/kulso/185683) – Békéscsaba · **70**
+- [Épületgépészeti projekt háttértámogató](https://haszno.com/hu/allasok/kulso/185683) – Békéscsaba · **66**
 
 ## Hirschmann Car Communication Kft. (1)
 

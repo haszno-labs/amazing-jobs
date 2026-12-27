@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-428 open jobs · 259 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+428 open jobs · 259 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Manager, Privacy](https://haszno.com/hu/allasok/kulso/735210) – Cogeco Connexion – Montreal, Quebec, Canada · **78** · 🆕
 - [Home-Based Insurance Representative](https://haszno.com/hu/allasok/kulso/738436) – AO Central – Canada · **75** · 🆕
@@ -22,8 +22,6 @@
 - [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – BMO – Canada · **70** · 🆕
 - [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – AO Central – Canada · **75** · 🆕
 - [Virtual Policyholder Support Representative](https://haszno.com/hu/allasok/kulso/707560) – AO Central – Canada · **75** · 🆕
-- [Sr People Partner](https://haszno.com/hu/allasok/kulso/737486) – Vantage – Canada · remote · **82** · 🆕
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/737490) – Vantage – Canada · remote · **84** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -1590,8 +1588,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/737490) – Canada · remote · **84** · 🆕
-- [Sr People Partner](https://haszno.com/hu/allasok/kulso/737486) – Canada · remote · **82** · 🆕
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/737490) – Canada · remote · **84**
+- [Sr People Partner](https://haszno.com/hu/allasok/kulso/737486) – Canada · remote · **82**
 - [Senior Engineer](https://haszno.com/hu/allasok/kulso/520849) – Canada · remote · **77**
 - [Staff Engineer](https://haszno.com/hu/allasok/kulso/520847) – Canada · remote · **73**
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/520841) – Canada · remote · **77**

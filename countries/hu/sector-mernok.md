@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-226 open jobs · 159 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+226 open jobs · 159 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -221,9 +221,9 @@ Haszno Score: **85**/100
 
 ## Ecopro Bm Hungary Zrt. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Tűzvédelmi specialista](https://haszno.com/hu/allasok/kulso/426145) – Debrecen · **83**
+- [Tűzvédelmi specialista](https://haszno.com/hu/allasok/kulso/426145) – Debrecen · **80**
 - [Környezetvédelmi specialista](https://haszno.com/hu/allasok/kulso/332692) – Debrecen · **80**
 
 ## Egis Gyogyszergyar Zrt. (1)
@@ -793,9 +793,9 @@ Haszno Score: **90**/100
 
 ## Siemens Mobility Korlátolt Felelősségű Társaság (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [EHS Manager in Project (EHSMiP) – EL](https://haszno.com/hu/allasok/kulso/426146) – Budapest · **83**
+- [EHS Manager in Project (EHSMiP) – EL](https://haszno.com/hu/allasok/kulso/426146) – Budapest · **80**
 - [Electrical Engineer - EL](https://haszno.com/hu/allasok/kulso/234083) – Budapest · **80**
 - [Technical Documentation Engineer - EL](https://haszno.com/hu/allasok/kulso/234082) – Budapest · **80**
 
@@ -837,10 +837,10 @@ Haszno Score: **75**/100
 
 ## Starjobs Magyarország Kft. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Laboratóriumi technikus](https://haszno.com/hu/allasok/kulso/571960) – Kiralyegyhaza · **74**
-- [Munka- és tűzvédelmi koordinátor](https://haszno.com/hu/allasok/kulso/546252) – Hungary · **73**
+- [Munka- és tűzvédelmi koordinátor](https://haszno.com/hu/allasok/kulso/546252) – Hungary · **71**
 
 ## STÍN KOVO s.r.o. (1)
 

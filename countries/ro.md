@@ -1,6 +1,6 @@
 # Romania – Románia
 
-1,978 open jobs · 532 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
+1,979 open jobs · 533 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3388,6 +3388,12 @@ Haszno Score: **79**/100
 Haszno Score: **72**/100
 
 - [Lucrator comercial Fashion House Pallady](https://haszno.com/hu/allasok/kulso/621704) – București · **72**
+
+## PwC Romania (1)
+
+Haszno Score: **73**/100
+
+- [Intelligent Automation Developer](https://haszno.com/hu/allasok/kulso/739727) – Bucharest, Romania · **73**
 
 ## Pythian (1)
 

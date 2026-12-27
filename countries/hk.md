@@ -1,6 +1,6 @@
 # Hong Kong SAR China – Hongkong KKT
 
-24 open jobs · 12 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+25 open jobs · 13 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -62,6 +62,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738482) – Hong Kong · **73** · 🆕
+
+## Lalamove (1)
+
+Haszno Score: **76**/100
+
+- [Workplace Automation Engineer](https://haszno.com/hu/allasok/kulso/739728) – Hong Kong, Hong Kong SAR · **76**
 
 ## Madison Pearl (1)
 

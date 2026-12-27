@@ -105,9 +105,9 @@ Haszno Score: **78**/100
 
 ## Biotech GmbH Magyarországi Fióktelepe (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Tisztatéri csomagoló](https://haszno.com/hu/allasok/kulso/426221) – Diosd · **73**
+- [Tisztatéri csomagoló](https://haszno.com/hu/allasok/kulso/426221) – Diosd · **70**
 
 ## Bkk Zrt. (1)
 

@@ -1,11 +1,12 @@
 # India
 
-324 open jobs · 216 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
+325 open jobs · 217 companies · Haszno Score 72/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/739735) – Hitachi Energy – Bengaluru, Karnataka, India · **74** · 🆕
 - [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – EXL – Noida, Uttar Pradesh, India · **76** · 🆕
 - [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – EXL – Noida, Uttar Pradesh, India · **74** · 🆕
 - [Director Business Development Strategic Accounts](https://haszno.com/hu/allasok/kulso/738363) – Weekday – India · **70** · 🆕
@@ -464,9 +465,9 @@ Haszno Score: **70**/100
 
 ## Flix (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Process Automation Developer – AI &amp; n8n (m/f/d)](https://haszno.com/hu/allasok/kulso/640335) – Gurugram, Haryana, India · **76**
+- [Process Automation Developer – AI &amp; n8n (m/f/d)](https://haszno.com/hu/allasok/kulso/640335) – Gurugram, Haryana, India · **71**
 
 ## FlyFlat (1)
 
@@ -523,9 +524,9 @@ Haszno Score: **66**/100
 
 ## GE HealthCare (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Senior AI Engineer – Intelligent Automation](https://haszno.com/hu/allasok/kulso/640330) – Bengaluru, Karnataka, India · **83**
+- [Senior AI Engineer – Intelligent Automation](https://haszno.com/hu/allasok/kulso/640330) – Bengaluru, Karnataka, India · **78**
 
 ## Genpact (3)
 
@@ -587,6 +588,12 @@ Haszno Score: **71**/100
 - [Customer Support Representative I](https://haszno.com/hu/allasok/kulso/643328) – India · **73**
 - [Revenue Operations Analyst II](https://haszno.com/hu/allasok/kulso/638003) – India · **73**
 - [Sr. Product Strategy &amp; Growth Manager (Expansion)](https://haszno.com/hu/allasok/kulso/602922) – India · **68**
+
+## Hitachi Energy (1)
+
+Haszno Score: **74**/100
+
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/739735) – Bengaluru, Karnataka, India · **74** · 🆕
 
 ## HRS Group (1)
 
@@ -1270,9 +1277,9 @@ Haszno Score: **70**/100
 
 ## TP (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605760) – Gurugram, Haryana, India · **73**
+- [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605760) – Gurugram, Haryana, India · **76**
 
 ## Translate By Humans (1)
 

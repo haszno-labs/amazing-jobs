@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-178 open jobs · 118 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+173 open jobs · 114 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -193,12 +193,6 @@ Haszno Score: **70**/100
 Haszno Score: **68**/100
 
 - [Présgép beállító](https://haszno.com/hu/allasok/kulso/629836) – Hungary · **68**
-
-## Eli Lilly (1)
-
-Haszno Score: **53**/100
-
-- [Consumer Marketing Manager Hungary](https://haszno.com/hu/allasok/kulso/490349) – Hungary · **53**
 
 ## Enloyd Kft. (1)
 
@@ -432,9 +426,9 @@ Haszno Score: **70**/100
 
 ## Malom Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/185679) – Budapest · **70**
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/185679) – Budapest · **66**
 
 ## MANGO (1)
 
@@ -481,9 +475,9 @@ Haszno Score: **73**/100
 
 ## Mobilredfox Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/572036) – Budapest · **83**
+- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/572036) – Budapest · **81**
 
 ## Mokeropt Zrt. (1)
 
@@ -502,12 +496,6 @@ Haszno Score: **80**/100
 Haszno Score: **78**/100
 
 - [Junior International Communications Expert](https://haszno.com/hu/allasok/kulso/524200) – Budapest · **78**
-
-## Morgan Stanley (1)
-
-Haszno Score: **50**/100
-
-- [Senior Strategic RFP Writer](https://haszno.com/hu/allasok/kulso/490368) – Hungary · **50**
 
 ## MŰISZ Iskolaszövetkezet (5)
 
@@ -674,12 +662,6 @@ Haszno Score: **76**/100
 - [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/633717) – Budapest · **73**
 - [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Budapest · **78**
 
-## Sports Direct (1)
-
-Haszno Score: **58**/100
-
-- [Marketing Executive](https://haszno.com/hu/allasok/kulso/462741) – Hungary · **58**
-
 ## Superz Perfume Kft. (1)
 
 Haszno Score: **73**/100
@@ -734,13 +716,6 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [Social &amp; Content Marketing Manager](https://haszno.com/hu/allasok/kulso/601358) – Budapest · **73**
-
-## WHC Heads (2)
-
-Haszno Score: **64**/100
-
-- [Brand Manager](https://haszno.com/hu/allasok/kulso/490350) – Hungary · **64**
-- [Junior Brand Manager](https://haszno.com/hu/allasok/kulso/490348) – Hungary · **64**
 
 ## WHC Reloc (1)
 

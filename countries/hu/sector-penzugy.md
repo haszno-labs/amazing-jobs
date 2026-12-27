@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-391 open jobs · 228 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+390 open jobs · 227 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -507,12 +507,6 @@ Haszno Score: **80**/100
 
 - [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672926) – Debrecen · **80**
 - [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672360) – Budapest · **80**
-
-## Ford Motor Company (1)
-
-Haszno Score: **59**/100
-
-- [Senior Finance Analyst - Netherlands](https://haszno.com/hu/allasok/kulso/490352) – Hungary · **59**
 
 ## Ford Petrányi (1)
 
@@ -1159,9 +1153,9 @@ Haszno Score: **84**/100
 
 ## Profession Services (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Senior könyvelő](https://haszno.com/hu/allasok/kulso/572077) – Budapest · **77**
+- [Senior könyvelő](https://haszno.com/hu/allasok/kulso/572077) – Budapest · **75**
 - [Bérszámfejtő és tb ügyintéző](https://haszno.com/hu/allasok/kulso/524158) – Budapest · **75**
 
 ## Prohuman Zrt. (2)

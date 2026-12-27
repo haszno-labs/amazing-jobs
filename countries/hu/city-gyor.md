@@ -35,10 +35,10 @@ Haszno Score: **75**/100
 
 ## Bardi Auto Zrt. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/640304) – Győr · **84**
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **82**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **77**
 
 ## Bardon Bardon Kft. (1)
 
@@ -162,11 +162,11 @@ Haszno Score: **85**/100
 
 ## Győri Tankerületi Központ (3)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **82**
-- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **72**
-- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **80**
+- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **84**
+- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **74**
+- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **82**
 
 ## Harmonia Alapfoku Muveszeti Iskola (3)
 

@@ -1,6 +1,6 @@
 # Slovakia – Szlovákia
 
-10,268 open jobs · 3,553 companies · Haszno Score 72/100 · 🆕 32 new in 24 h
+10,268 open jobs · 3,553 companies · Haszno Score 72/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
@@ -11,7 +11,7 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,424 | 13 |
+| [Bratislava](sk/city-bratislava.md) | 2,424 | 11 |
 | [Košice](sk/city-kosice.md) | 517 | 2 |
 | [Nitra](sk/city-nitra.md) | 354 | 1 |
 | [Trnava](sk/city-trnava.md) | 272 | 1 |
@@ -103,8 +103,8 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Zavar](sk/city-zavar.md) | 15 | 1 |
-| [Other places – Többi település](sk/city-other.md) | 1,642 | 5 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 376 | 3 |
+| [Other places – Többi település](sk/city-other.md) | 1,642 | 4 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 376 | 2 |
 
 ## By sector – Szakterület szerint
 
@@ -112,28 +112,28 @@
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 357 |  |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,519 | 9 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,061 | 5 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,061 | 4 |
 | [Marketing](sk/sector-marketing.md) | 846 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 714 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 529 | 2 |
-| [IT](sk/sector-it.md) | 525 | 2 |
+| [IT](sk/sector-it.md) | 525 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 470 | 3 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 461 | 3 |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 281 | 2 |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 281 | 1 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 238 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 142 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 113 |  |
 | [AI – MI](sk/sector-ai.md) | 58 | 1 |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 45 |  |
-| [Translation – Fordítás](sk/sector-forditas.md) | 36 | 2 |
+| [Translation – Fordítás](sk/sector-forditas.md) | 36 | 1 |
 | [Education – Oktatás](sk/sector-oktatas.md) | 30 |  |
 | [Legal – Jog](sk/sector-jog.md) | 29 |  |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 26 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – AUTO EXTRA – Zlaté Moravce · **71** · 🆕
@@ -163,7 +163,3 @@
 - [Property Manager \| Komerčné nehnuteľnosti pre PB Servis (M/Ž)](https://haszno.com/hu/allasok/kulso/723777) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [Microsoft 365 architekt/ka](https://haszno.com/hu/allasok/kulso/723776) – Asseco Central Europe, a.s. – Bratislava · **84** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/721569) – Mindrift – Slovakia · remote · **78** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/706774) – Mindrift – Slovakia · remote · **78** · 🆕
-- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **82** · 🆕
-- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Synpulse – Bratislava · remote · **77** · 🆕
-- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **84** · 🆕

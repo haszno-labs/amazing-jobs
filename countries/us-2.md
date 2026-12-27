@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,541 open jobs · 6,694 companies · Haszno Score 72/100 · 🆕 162 new in 24 h
+9,543 open jobs · 6,696 companies · Haszno Score 72/100 · 🆕 146 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -687,7 +687,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [SDR](https://haszno.com/hu/allasok/kulso/737492) – United States · remote · **80** · 🆕
+- [SDR](https://haszno.com/hu/allasok/kulso/737492) – United States · remote · **80**
 - [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/533452) – United States · remote · **69**
 
 ## Enveda (1)
@@ -3327,7 +3327,7 @@ Haszno Score: **71**/100
 
 - [Test Engineer Principal (Security)](https://haszno.com/hu/allasok/kulso/738456) – United States · **77** · 🆕
 - [F-35 Senior Systems Analyst \| Active Secret clearance](https://haszno.com/hu/allasok/kulso/738321) – United States · **77** · 🆕
-- [Solutions Architect Sr Principal](https://haszno.com/hu/allasok/kulso/707578) – United States · **77** · 🆕
+- [Solutions Architect Sr Principal](https://haszno.com/hu/allasok/kulso/707578) – United States · **77**
 - [Functional Business Analyst / Product Owner (CMS)](https://haszno.com/hu/allasok/kulso/707554) – United States · **77** · 🆕
 - [Trainer - SME](https://haszno.com/hu/allasok/kulso/675716) – United States · **77**
 - [ERP Analyst Principal - Oracle EHR](https://haszno.com/hu/allasok/kulso/671033) – United States · **77**
@@ -6685,7 +6685,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Territory Sales Associate (Dublin, OH, US, 43017)](https://haszno.com/hu/allasok/kulso/707588) – United States · **70** · 🆕
+- [Territory Sales Associate (Dublin, OH, US, 43017)](https://haszno.com/hu/allasok/kulso/707588) – United States · **70**
 
 ## I &amp; S Furrer Farms Inc (1)
 
@@ -11182,7 +11182,7 @@ Haszno Score: **74**/100
 - [Cloud Solutions Subject Matter Expert (Senior)](https://haszno.com/hu/allasok/kulso/738408) – United States · **77** · 🆕
 - [MBSE Engineer](https://haszno.com/hu/allasok/kulso/738364) – United States · **77** · 🆕
 - [Senior Space Solutions Architect](https://haszno.com/hu/allasok/kulso/738350) – United States · **77** · 🆕
-- [Systems Administrator (Senior)](https://haszno.com/hu/allasok/kulso/707573) – United States · **77** · 🆕
+- [Systems Administrator (Senior)](https://haszno.com/hu/allasok/kulso/707573) – United States · **77**
 - [Cloud Network Engineer](https://haszno.com/hu/allasok/kulso/707564) – United States · **77** · 🆕
 - [Backup &amp; Storage Administrator](https://haszno.com/hu/allasok/kulso/707539) – United States · **77** · 🆕
 - [Tier 1 Customer Service Representative](https://haszno.com/hu/allasok/kulso/697326) – United States · **77**

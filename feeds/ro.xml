@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T15:11:32.056Z</updated>
+  <updated>2026-12-27T16:11:49.034Z</updated>
   <entry>
     <title>Trade Activator - Philip Morris - Targoviste – Interbrands</title>
     <id>https://haszno.com/hu/allasok/kulso/738633</id>
@@ -287,6 +287,14 @@
     <summary>București · Haszno Score 72/100</summary>
   </entry>
   <entry>
+    <title>Intelligent Automation Developer – PwC Romania</title>
+    <id>https://haszno.com/hu/allasok/kulso/739727</id>
+    <link href="https://haszno.com/hu/allasok/kulso/739727"/>
+    <published>2026-12-26T00:00:00.000Z</published>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>Bucharest, Romania · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
     <title>Psihologi Clinicieni – ID INTELLIGENCE SRL</title>
     <id>https://haszno.com/hu/allasok/kulso/683060</id>
     <link href="https://haszno.com/hu/allasok/kulso/683060"/>
@@ -397,13 +405,5 @@
     <published>2026-12-25T22:18:42.000Z</published>
     <updated>2026-12-25T22:18:42.000Z</updated>
     <summary>Botoșani · Haszno Score 68/100</summary>
-  </entry>
-  <entry>
-    <title>SQL &amp; BI Developer – NEW BUSINESS DIMENSIONS S.R.L.</title>
-    <id>https://haszno.com/hu/allasok/kulso/683074</id>
-    <link href="https://haszno.com/hu/allasok/kulso/683074"/>
-    <published>2026-12-25T22:18:39.000Z</published>
-    <updated>2026-12-25T22:18:39.000Z</updated>
-    <summary>București · Haszno Score 76/100</summary>
   </entry>
 </feed>

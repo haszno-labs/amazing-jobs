@@ -1,10 +1,16 @@
 # Czechia – Csehország
 
-7,631 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+7,632 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## IdStory (1)
+
+Haszno Score: **55**/100
+
+- [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **55**
 
 ## IF FACILITY a.s. (3)
 
@@ -4380,10 +4386,11 @@ Haszno Score: **58**/100
 
 - [kuchaři (m+ž)](https://haszno.com/hu/allasok/kulso/564039) – Dobřichovice · **58**
 
-## ManpowerGroup s.r.o. (321)
+## ManpowerGroup s.r.o. (322)
 
 Haszno Score: **78**/100
 
+- [Provozní elektrikář \| Rakovník \| Výrobní firma](https://haszno.com/hu/allasok/kulso/739748) – Středočeský kraj · **86** · 🆕
 - [Procesní inženýr pro automatizaci](https://haszno.com/hu/allasok/kulso/735338) – Kraj Vysočina · **84** · 🆕
 - [HR Generalist/Mzdová účetní](https://haszno.com/hu/allasok/kulso/694352) – Pardubický kraj · **82**
 - [Technolog se zaměřením na programování \| Plzeň](https://haszno.com/hu/allasok/kulso/690011) – Plzeňský kraj · **86**
@@ -10364,15 +10371,3 @@ Haszno Score: **68**/100
 Haszno Score: **72**/100
 
 - [Sytem IT Admin (Junior / Medior)](https://haszno.com/hu/allasok/kulso/543275) – Praha · **72**
-
-## RCK s.r.o. (1)
-
-Haszno Score: **57**/100
-
-- [Zedník (m/ž)](https://haszno.com/hu/allasok/kulso/559529) – Czechia · **57**
-
-## REAGA s.r.o. (1)
-
-Haszno Score: **61**/100
-
-- [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/564691) – Benešov · **61**

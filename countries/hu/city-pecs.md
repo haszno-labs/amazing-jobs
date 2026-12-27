@@ -1,6 +1,6 @@
 # Pécs · Hungary – Magyarország
 
-42 open jobs · 32 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+41 open jobs · 31 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -62,12 +62,6 @@ Haszno Score: **76**/100
 Haszno Score: **75**/100
 
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/434476) – Pécs · **75**
-
-## Harman (1)
-
-Haszno Score: **61**/100
-
-- [Production Manager - Pécs](https://haszno.com/hu/allasok/kulso/490367) – Pécs · **61**
 
 ## Harman Becker Kft. (1)
 

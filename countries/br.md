@@ -1,11 +1,12 @@
 # Brazil – Brazília
 
-312 open jobs · 194 companies · Haszno Score 71/100 · 🆕 9 new in 24 h
+313 open jobs · 195 companies · Haszno Score 71/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [AI Developer – Legal Services](https://haszno.com/hu/allasok/kulso/739736) – Virtustant – Brazil · remote · **73** · 🆕
 - [Senior Full-Stack Software Engineer (React, Node.js, TypeScript)](https://haszno.com/hu/allasok/kulso/738486) – Exadel – Brazil · **77** · 🆕
 - [Regional Growth Manger (Brazil)](https://haszno.com/hu/allasok/kulso/738490) – Tangem AG – Brazil · **78** · 🆕
 - [Senior Forward Deployed Engineer — Data Engineering &amp; AI](https://haszno.com/hu/allasok/kulso/737422) – Oowlish Technology – Brazil · remote · **82** · 🆕
@@ -14,7 +15,6 @@
 - [Trip Support Advisor](https://haszno.com/hu/allasok/kulso/707425) – World Fuel Services – Brazil · **75** · 🆕
 - [Clone\: Desenvolvedor Clipper/PlSql Sênior](https://haszno.com/hu/allasok/kulso/707435) – Starta – Brazil · **75** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707556) – Mindrift – Brazil · **77** · 🆕
-- [Analista Contábil](https://haszno.com/hu/allasok/kulso/707590) – Afonso França Engenharia – Brazil · **70** · 🆕
 
 ## +A Educação (1)
 
@@ -60,7 +60,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Analista Contábil](https://haszno.com/hu/allasok/kulso/707590) – Brazil · **70** · 🆕
+- [Analista Contábil](https://haszno.com/hu/allasok/kulso/707590) – Brazil · **70**
 
 ## AIR (7)
 
@@ -1011,9 +1011,9 @@ Haszno Score: **70**/100
 
 ## Saint-Gobain Brasil (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Especialista de MLOps (Automação e Inteligência de Dados)](https://haszno.com/hu/allasok/kulso/640333) – São Paulo, Brazil · **71**
+- [Especialista de MLOps (Automação e Inteligência de Dados)](https://haszno.com/hu/allasok/kulso/640333) – São Paulo, Brazil · **66**
 
 ## Samsung Electronics (1)
 
@@ -1233,6 +1233,12 @@ Haszno Score: **72**/100
 Haszno Score: **60**/100
 
 - [PROJETISTA ELETRICO](https://haszno.com/hu/allasok/kulso/684485) – Brazil · **60**
+
+## Virtustant (1)
+
+Haszno Score: **73**/100
+
+- [AI Developer – Legal Services](https://haszno.com/hu/allasok/kulso/739736) – Brazil · remote · **73** · 🆕
 
 ## VONBZ (1)
 

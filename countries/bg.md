@@ -1,12 +1,13 @@
 # Bulgaria – Bulgária
 
-1,254 open jobs · 450 companies · Haszno Score 58/100 · 🆕 3 new in 24 h
+1,256 open jobs · 452 companies · Haszno Score 58/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Mindrift – Bulgaria · **77** · 🆕
+- [Международен Шофьор](https://haszno.com/hu/allasok/kulso/739749) – ДИЛИ МАР ЕООД – Bulgaria · **51** · 🆕
 - [Senior Solution Engineer (Presales) - Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/737184) – Appfire – Bulgaria · remote · **78** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Mindrift – Bulgaria · **77** · 🆕
 
@@ -496,6 +497,12 @@ Haszno Score: **64**/100
 - [Customer Consultant – with Included Italian Language Training (B1 Level)](https://haszno.com/hu/allasok/kulso/544851) – София · **65**
 - [Customer Consultant – with Included Spanish Language Training (B2 Level)](https://haszno.com/hu/allasok/kulso/544850) – София · **65**
 - [Customer Consultant – with Included Spanish Language Training (B1 Level)](https://haszno.com/hu/allasok/kulso/544849) – София · **65**
+
+## Tieto (1)
+
+Haszno Score: **78**/100
+
+- [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/739729) – Plovdiv, Bulgaria · **78**
 
 ## Ucha.se / Уча.се (1)
 
@@ -1348,6 +1355,12 @@ Haszno Score: **54**/100
 Haszno Score: **54**/100
 
 - [Оператор на Профилираща машина в паркетно производство](https://haszno.com/hu/allasok/kulso/546508) – Пловдив · **54**
+
+## ДИЛИ МАР ЕООД (1)
+
+Haszno Score: **51**/100
+
+- [Международен Шофьор](https://haszno.com/hu/allasok/kulso/739749) – Bulgaria · **51** · 🆕
 
 ## ДИНИ ОТС ООД (1)
 

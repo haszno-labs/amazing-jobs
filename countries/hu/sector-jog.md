@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-64 open jobs · 56 companies · Haszno Score 75/100
+63 open jobs · 55 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -163,12 +163,6 @@ Haszno Score: **69**/100
 Haszno Score: **81**/100
 
 - [Közbeszerzési jogi munkatárs](https://haszno.com/hu/allasok/kulso/499336) – Budapest · **81**
-
-## L'Oréal (1)
-
-Haszno Score: **57**/100
-
-- [Legal &amp; Compliance Counsel/DPO with Hungarian](https://haszno.com/hu/allasok/kulso/490351) – Hungary · **57**
 
 ## Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara (1)
 

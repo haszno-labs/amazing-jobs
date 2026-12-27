@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-559 open jobs · 345 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+553 open jobs · 343 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -67,9 +67,9 @@ Haszno Score: **73**/100
 
 ## Agigent Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/572010) – Budapest · **73**
+- [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/572010) – Budapest · **71**
 
 ## Aktiv Magyarország Nonprofit Kft. (1)
 
@@ -293,12 +293,11 @@ Haszno Score: **74**/100
 
 - [Management Assistant (all genders, fixed-term, 2 years)](https://haszno.com/hu/allasok/kulso/658695) – Budapest · remote · **74**
 
-## BT Group (2)
+## BT Group (1)
 
-Haszno Score: **72**/100
+Haszno Score: **79**/100
 
 - [Product Manager](https://haszno.com/hu/allasok/kulso/585797) – Budapest · **79**
-- [Product Manager](https://haszno.com/hu/allasok/kulso/490347) – Hungary · **64**
 
 ## Budapest Airport Zrt. (1)
 
@@ -553,9 +552,9 @@ Haszno Score: **76**/100
 
 ## Dreher Sorgyarak Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Packaging Line Manager](https://haszno.com/hu/allasok/kulso/426142) – Budapest · **81**
+- [Packaging Line Manager](https://haszno.com/hu/allasok/kulso/426142) – Budapest · **78**
 
 ## Dsv Hungaria Kft. (1)
 
@@ -838,12 +837,6 @@ Haszno Score: **84**/100
 Haszno Score: **78**/100
 
 - [Telepvezető-helyettes (Paks)](https://haszno.com/hu/allasok/kulso/703658) – Paks · **78**
-
-## Harman (1)
-
-Haszno Score: **61**/100
-
-- [Production Manager - Pécs](https://haszno.com/hu/allasok/kulso/490367) – Pécs · **61**
 
 ## Haworth Schweiz AG (1)
 
@@ -1218,12 +1211,6 @@ Haszno Score: **71**/100
 
 - [Product Manager](https://haszno.com/hu/allasok/kulso/644147) – Budapest · remote · **71**
 
-## Mastercard (1)
-
-Haszno Score: **63**/100
-
-- [Associate Consultant Intern, Summer 2027 – Budapest, Hungary](https://haszno.com/hu/allasok/kulso/462743) – Budapest · **63**
-
 ## Matchmaking (1)
 
 Haszno Score: **75**/100
@@ -1353,16 +1340,15 @@ Haszno Score: **81**/100
 - [Projektmenedzser](https://haszno.com/hu/allasok/kulso/660469) – Budapest · **83**
 - [Visszaváltó automata szakértő](https://haszno.com/hu/allasok/kulso/332697) – Budapest · **78**
 
-## MOL Group (6)
+## MOL Group (5)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Data Lake Product Owner](https://haszno.com/hu/allasok/kulso/681783) – Budapest · **80**
 - [Digital Product &amp; Omnichannel Intern](https://haszno.com/hu/allasok/kulso/676901) – Budapest · **76**
 - [Irányítási Rendszerek és Folyamatfejlesztési szakértő](https://haszno.com/hu/allasok/kulso/673592) – Budapest · **80**
 - [Cash Management Szakértő](https://haszno.com/hu/allasok/kulso/660418) – Budapest · **84**
 - [Ventures Project Manager](https://haszno.com/hu/allasok/kulso/640593) – Budapest · **78**
-- [Business Support &amp; Team Assistant](https://haszno.com/hu/allasok/kulso/462747) – Hungary · **62**
 
 ## Mol Nyrt. (1)
 
@@ -1781,12 +1767,11 @@ Haszno Score: **86**/100
 
 - [Szenior TAO tanácsadó](https://haszno.com/hu/allasok/kulso/678687) – Budapest · **86**
 
-## RTL (2)
+## RTL (1)
 
 Haszno Score: **61**/100
 
 - [Integrated Campaign Team Leader](https://haszno.com/hu/allasok/kulso/551263) – Hungary · **61**
-- [RTL+ Product Coordinator](https://haszno.com/hu/allasok/kulso/462742) – Hungary · **60**
 
 ## RTL Magyarország (1)
 
@@ -2026,14 +2011,13 @@ Haszno Score: **64**/100
 
 - [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **64**
 
-## Thermo Fisher Scientific (4)
+## Thermo Fisher Scientific (3)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
 - [FSP Central Monitoring Operations Manager](https://haszno.com/hu/allasok/kulso/698102) – Budapest · **80**
 - [Global Study Manager/Lead - FSP - EMEA](https://haszno.com/hu/allasok/kulso/696508) – Hungary · **74**
 - [Study Manager - FSP - EMEA](https://haszno.com/hu/allasok/kulso/567060) – Hungary · **65**
-- [Senior Manager, Commercial Analytics &amp; Reporting](https://haszno.com/hu/allasok/kulso/490359) – Hungary · **60**
 
 ## Thyssenkrupp Components Technology Hungary Kft. (3)
 

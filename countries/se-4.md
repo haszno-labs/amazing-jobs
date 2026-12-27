@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,008 open jobs · 2,626 companies · Haszno Score 73/100 · 🆕 188 new in 24 h
+12,008 open jobs · 2,626 companies · Haszno Score 73/100 · 🆕 182 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -301,9 +301,9 @@ Haszno Score: **70**/100
 
 ## Sonik cab AB (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [taxiförare](https://haszno.com/hu/allasok/kulso/540907) – Sweden · **60**
+- [taxiförare](https://haszno.com/hu/allasok/kulso/540907) – Sweden · **58**
 
 ## Sophiahemmet Rehab Center Aktiebolag (1)
 
@@ -5116,9 +5116,9 @@ Haszno Score: **62**/100
 
 Haszno Score: **80**/100
 
-- [Truckförare till tillverkande industri](https://haszno.com/hu/allasok/kulso/701894) – Markaryd · **82** · 🆕
-- [Erfaren truckförare sökes till industriverksamhet](https://haszno.com/hu/allasok/kulso/701868) – Ljungby · **82** · 🆕
-- [Truckförare med erfarenhet av B1 och B3 sökes!](https://haszno.com/hu/allasok/kulso/701867) – Örkelljunga · **82** · 🆕
+- [Truckförare till tillverkande industri](https://haszno.com/hu/allasok/kulso/701894) – Markaryd · **82**
+- [Erfaren truckförare sökes till industriverksamhet](https://haszno.com/hu/allasok/kulso/701868) – Ljungby · **82**
+- [Truckförare med erfarenhet av B1 och B3 sökes!](https://haszno.com/hu/allasok/kulso/701867) – Örkelljunga · **82**
 - [Tekniskt intresserad montör till tillverkande industri](https://haszno.com/hu/allasok/kulso/701866) – Markaryd · **82** · 🆕
 - [Praktiskt lagd och tekniskt nyfiken? Bli montör!](https://haszno.com/hu/allasok/kulso/701864) – Ljungby · **82** · 🆕
 - [Händig montör med intresse för teknik och mekanik](https://haszno.com/hu/allasok/kulso/701863) – Örkelljunga · **82** · 🆕

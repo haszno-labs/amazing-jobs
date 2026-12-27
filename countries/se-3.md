@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,008 open jobs · 2,626 companies · Haszno Score 73/100 · 🆕 188 new in 24 h
+12,008 open jobs · 2,626 companies · Haszno Score 73/100 · 🆕 182 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -5315,7 +5315,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Erfarna kockar till Sandviks Brygga – sommarsäsongen 2027](https://haszno.com/hu/allasok/kulso/700339) – Borgholm · **77** · 🆕
+- [Erfarna kockar till Sandviks Brygga – sommarsäsongen 2027](https://haszno.com/hu/allasok/kulso/700339) – Borgholm · **77**
 
 ## Sapori fristadstorget AB (1)
 
@@ -5914,10 +5914,10 @@ Haszno Score: **77**/100
 
 ## Skånsk Bingo AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Bingovärd](https://haszno.com/hu/allasok/kulso/623110) – Lund · **80**
-- [Bingovärd](https://haszno.com/hu/allasok/kulso/540906) – Lund · **75**
+- [Bingovärd](https://haszno.com/hu/allasok/kulso/540906) – Lund · **73**
 
 ## Skanska SK a.s. (1)
 
