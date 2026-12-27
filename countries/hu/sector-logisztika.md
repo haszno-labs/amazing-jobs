@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-378 open jobs · 231 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+378 open jobs · 231 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Valeo – Veszprém · **80** · 🆕
 - [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Arrow Electronics – Budapest · **73** · 🆕
@@ -15,7 +15,6 @@
 - [Vasúti járművezető és munkagépkezelő](https://haszno.com/hu/allasok/kulso/703562) – Mav Palyamukodtetesi Zrt. – Jaszkiser · **88** · 🆕
 - [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/703576) – Mav Palyamukodtetesi Zrt. – Komárom · **88** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Givaudan – Makó · **78** · 🆕
-- [Alkatrész értékesítő / Raktáros](https://haszno.com/hu/allasok/kulso/703541) – Volvo Hungaria Kft. – Polgar · **81** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -583,11 +582,11 @@ Haszno Score: **81**/100
 
 ## Harman (3)
 
-Haszno Score: **49**/100
+Haszno Score: **45**/100
 
 - [Category Manager - Direct Material Procurement](https://haszno.com/hu/allasok/kulso/551270) – Hungary · **59**
-- [Production Planning &amp; Scheduling](https://haszno.com/hu/allasok/kulso/490366) – Hungary · **45**
-- [Shipping Coordinator](https://haszno.com/hu/allasok/kulso/490365) – Hungary · **42**
+- [Production Planning &amp; Scheduling](https://haszno.com/hu/allasok/kulso/490366) – Hungary · **40**
+- [Shipping Coordinator](https://haszno.com/hu/allasok/kulso/490365) – Hungary · **37**
 
 ## Havi Logistics Kft. (2)
 
@@ -604,9 +603,9 @@ Haszno Score: **70**/100
 
 ## Hill International Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/426223) – Biatorbágy · **78**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/426223) – Biatorbágy · **75**
 
 ## Hirschmann Car Communication Kft. (1)
 
@@ -660,9 +659,9 @@ Haszno Score: **78**/100
 
 ## Huperion Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Raktáros-árukiadó](https://haszno.com/hu/allasok/kulso/426224) – Nyíregyháza · **78**
+- [Raktáros-árukiadó](https://haszno.com/hu/allasok/kulso/426224) – Nyíregyháza · **75**
 
 ## Idomsoft Zrt. (1)
 
@@ -936,9 +935,9 @@ Haszno Score: **73**/100
 
 ## Mav Szolgáltató Központ Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Raktárvezető](https://haszno.com/hu/allasok/kulso/426110) – Fót · **78**
+- [Raktárvezető](https://haszno.com/hu/allasok/kulso/426110) – Fót · **75**
 
 ## Meh Zrt. (2)
 
@@ -962,9 +961,9 @@ Haszno Score: **88**/100
 
 ## Menton Jobs Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/546187) – Debrecen · **83**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/546187) – Debrecen · **81**
 - [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **83**
 
 ## Metrans Szeged Kft. (1)
@@ -1160,9 +1159,9 @@ Haszno Score: **76**/100
 
 ## Poppe Potthoff Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Logisztikai projektfelelős](https://haszno.com/hu/allasok/kulso/426113) – Hungary · **73**
+- [Logisztikai projektfelelős](https://haszno.com/hu/allasok/kulso/426113) – Hungary · **70**
 
 ## POSTAAUTÓ DUNA ZRT. (2)
 
@@ -1347,9 +1346,9 @@ Haszno Score: **71**/100
 
 ## Szerencsejatek Zrt. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Beszerzési szakértő](https://haszno.com/hu/allasok/kulso/426112) – Budapest · **84**
+- [Beszerzési szakértő](https://haszno.com/hu/allasok/kulso/426112) – Budapest · **81**
 
 ## Szigno Team Kereskedelmi és Szolgáltató Kft. (2)
 
@@ -1471,7 +1470,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **81**/100
 
-- [Alkatrész értékesítő / Raktáros](https://haszno.com/hu/allasok/kulso/703541) – Polgar · **81** · 🆕
+- [Alkatrész értékesítő / Raktáros](https://haszno.com/hu/allasok/kulso/703541) – Polgar · **81**
 
 ## VÖRÖSKŐ Kft. (3)
 

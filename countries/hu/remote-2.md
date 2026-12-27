@@ -674,9 +674,9 @@ Haszno Score: **82**/100
 
 ## vCluster Labs (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [EMEA Partnerships &amp; Ecosystems Leader](https://haszno.com/hu/allasok/kulso/225198) – remote · **76**
+- [EMEA Partnerships &amp; Ecosystems Leader](https://haszno.com/hu/allasok/kulso/225198) – remote · **71**
 
 ## Veeva Systems (40)
 

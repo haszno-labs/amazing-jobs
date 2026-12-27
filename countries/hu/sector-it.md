@@ -1,16 +1,15 @@
 # IT · Hungary – Magyarország
 
-377 open jobs · 219 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+378 open jobs · 220 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Medior IT Project Manager](https://haszno.com/hu/allasok/kulso/735380) – PwC Hungary – Budapest · remote · **80** · 🆕
 - [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735201) – DXC Technology – Budapest · **84** · 🆕
 - [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735200) – DXC Technology – Budapest · **84** · 🆕
 - [C++ Senior Software Engineer - Linux Kernel](https://haszno.com/hu/allasok/kulso/730697) – Arista Networks – Hungary · remote · **81** · 🆕
-- [PLC Programozó Villamosmérnök](https://haszno.com/hu/allasok/kulso/703523) – Adecco Kft. – Sopron · **85** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -30,7 +29,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **82**/100
 
-- [PLC Programozó Villamosmérnök](https://haszno.com/hu/allasok/kulso/703523) – Sopron · **85** · 🆕
+- [PLC Programozó Villamosmérnök](https://haszno.com/hu/allasok/kulso/703523) – Sopron · **85**
 - [Data analyst](https://haszno.com/hu/allasok/kulso/499332) – Budapest · **78**
 
 ## Adverteyes (1)
@@ -347,9 +346,9 @@ Haszno Score: **63**/100
 
 ## Diatron Medicinai Instrumentumok Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [.NET developer](https://haszno.com/hu/allasok/kulso/572013) – Budapest · **78**
+- [.NET developer](https://haszno.com/hu/allasok/kulso/572013) – Budapest · **76**
 - [Klinikai kémiai analizátor tesztelő](https://haszno.com/hu/allasok/kulso/234136) – Budapest · **78**
 
 ## Digital Service Group (1)
@@ -386,9 +385,9 @@ Haszno Score: **76**/100
 
 ## Eaton (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Supplier Development Engineering Manager](https://haszno.com/hu/allasok/kulso/426069) – Budapest · **70**
+- [Supplier Development Engineering Manager](https://haszno.com/hu/allasok/kulso/426069) – Budapest · **67**
 
 ## ecosio (1)
 
@@ -665,6 +664,12 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [IT Recruitment Specialista](https://haszno.com/hu/allasok/kulso/459186) – Budapest · **73**
+
+## JLR (1)
+
+Haszno Score: **78**/100
+
+- [Test Engineer-Vehicle Charging](https://haszno.com/hu/allasok/kulso/739189) – Budapest · **78**
 
 ## Job Szemelyzeti Tanacsado Kft. (1)
 
@@ -1028,7 +1033,7 @@ Haszno Score: **73**/100
 
 - [Senior Security Engineer – Infrastructure &amp; DevSecOps](https://haszno.com/hu/allasok/kulso/484040) – Hungary · **73**
 - [DevSecOps / Platform Security Engineer](https://haszno.com/hu/allasok/kulso/484039) – Hungary · **73**
-- [Műszaki/IT technikus](https://haszno.com/hu/allasok/kulso/426147) – Hungary · **73**
+- [Műszaki/IT technikus](https://haszno.com/hu/allasok/kulso/426147) – Hungary · **70**
 - [Rendszermérnök](https://haszno.com/hu/allasok/kulso/163989) – Székesfehérvár · **74**
 
 ## Peridot Capital Solutions Hungary Services Kft. (1)
@@ -1419,9 +1424,9 @@ Haszno Score: **84**/100
 
 ## wherewework Jobs (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – Törökbálint · **82**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – Törökbálint · **77**
 
 ## Wise (5)
 
@@ -1465,9 +1470,9 @@ Haszno Score: **76**/100
 
 ## Yettel Hungary (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/572012) – Törökbálint · **72**
+- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/572012) – Törökbálint · **70**
 - [Data Scientist Expert](https://haszno.com/hu/allasok/kulso/475797) – Törökbálint · **70**
 
 ## Yext (1)

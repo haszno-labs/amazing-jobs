@@ -83,9 +83,9 @@ Haszno Score: **91**/100
 
 ## Hawk-Eye Innovations (1)
 
-Haszno Score: **82**/100
+Haszno Score: **78**/100
 
-- [Senior Full Stack Engineer - DemTech](https://haszno.com/hu/allasok/kulso/563814) – Hungary, Budapest · remote · **82**
+- [Senior Full Stack Engineer - DemTech](https://haszno.com/hu/allasok/kulso/563814) – Hungary, Budapest · remote · **78**
 
 ## Hiflylabs (4)
 

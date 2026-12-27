@@ -1,11 +1,12 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-292 open jobs · 199 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+293 open jobs · 199 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/739197) – Processhunt Kft. – Pest · **88** · 🆕
 - [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Mav Palyamukodtetesi Zrt. – Debrecen · **88** · 🆕
 - [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/703563) – Mav Palyamukodtetesi Zrt. – Szolnok · **88** · 🆕
 
@@ -160,9 +161,9 @@ Haszno Score: **73**/100
 
 ## Bodrogi Bau Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Építésvezető / Művezető](https://haszno.com/hu/allasok/kulso/185684) – Budapest · **70**
+- [Építésvezető / Művezető](https://haszno.com/hu/allasok/kulso/185684) – Budapest · **66**
 
 ## Bosch (7)
 
@@ -373,9 +374,9 @@ Haszno Score: **70**/100
 
 ## Fabian Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/546154) – Székesfehérvár · **73**
+- [Autószerelő](https://haszno.com/hu/allasok/kulso/546154) – Székesfehérvár · **71**
 
 ## Faddikorr Tartalygyarto Femfelszoro és Gepgyarto Javito Kft. (1)
 
@@ -585,15 +586,15 @@ Haszno Score: **70**/100
 
 ## Klima Centrum Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Klíma hibajavítási / Karbantartási koordinátor](https://haszno.com/hu/allasok/kulso/426070) – Budapest · **78**
+- [Klíma hibajavítási / Karbantartási koordinátor](https://haszno.com/hu/allasok/kulso/426070) – Budapest · **75**
 
 ## Knorr (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Szerelő munkatárs](https://haszno.com/hu/allasok/kulso/426222) – Bremse · **65**
+- [Szerelő munkatárs](https://haszno.com/hu/allasok/kulso/426222) – Bremse · **62**
 
 ## Koka Kft. (1)
 
@@ -884,10 +885,11 @@ Haszno Score: **78**/100
 
 - [Vízvezeték szerelő](https://haszno.com/hu/allasok/kulso/641903) – Pápa · **78**
 
-## Processhunt Kft. (1)
+## Processhunt Kft. (2)
 
 Haszno Score: **88**/100
 
+- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/739197) – Pest · **88** · 🆕
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/709976) – Budapest · **88**
 
 ## Prodiák Iskolaszövetkezet (1)
@@ -1077,9 +1079,9 @@ Haszno Score: **62**/100
 
 ## Stadler Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Vasúti járműszerelő](https://haszno.com/hu/allasok/kulso/546209) – Szolnok · **78**
+- [Vasúti járműszerelő](https://haszno.com/hu/allasok/kulso/546209) – Szolnok · **76**
 
 ## Stadler Szolnok Kft. (1)
 
@@ -1289,9 +1291,9 @@ Haszno Score: **72**/100
 
 ## wherewework Jobs (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Villamos karbantartó technikus / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660399) – Miskolc · **84**
 - [Villamos karbantartó technikus (eBike területre) / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660397) – Miskolc · **84**
-- [Villamos karbantartó mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/639764) – Miskolc · **82**
+- [Villamos karbantartó mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/639764) – Miskolc · **77**
 - [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **77**

@@ -1,17 +1,16 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-310 open jobs · 194 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+310 open jobs · 194 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [License Owner / Operator, Budapest](https://haszno.com/hu/allasok/kulso/735198) – Stranger Soccer – Budapest · **76** · 🆕
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/713970) – Schaeffler – Szombathely · **80** · 🆕
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708710) – FORNETTI GROUP – Kiskunfélegyháza · **78** · 🆕
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – FORNETTI GROUP – Kecskemét · **78** · 🆕
 - [CNC üzemvezető – műszaki és termelési vezető](https://haszno.com/hu/allasok/kulso/703606) – Premium Parts Design Kft. – Szentendre · **78** · 🆕
-- [Dagasztó](https://haszno.com/hu/allasok/kulso/703543) – Adecco Kft. – Debrecen · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -23,7 +22,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **79**/100
 
-- [Dagasztó](https://haszno.com/hu/allasok/kulso/703543) – Debrecen · **85** · 🆕
+- [Dagasztó](https://haszno.com/hu/allasok/kulso/703543) – Debrecen · **85**
 - [Beszállítói minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/678522) – Hungary · **77**
 - [Gyártásközi ellenőr](https://haszno.com/hu/allasok/kulso/629885) – Tiszaújváros · **80**
 - [Extruder gépkezelő](https://haszno.com/hu/allasok/kulso/629884) – Tiszaújváros · **80**
@@ -628,9 +627,9 @@ Haszno Score: **78**/100
 
 ## Kfc (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Műszakvezető - Bag](https://haszno.com/hu/allasok/kulso/572105) – Bag · **72**
+- [Műszakvezető - Bag](https://haszno.com/hu/allasok/kulso/572105) – Bag · **70**
 
 ## Komandor Lux Kereskedelmi és Szolgáltató Kft. (2)
 

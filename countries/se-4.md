@@ -1,10 +1,52 @@
 # Sweden – Svédország
 
-11,964 open jobs · 2,621 companies · Haszno Score 73/100 · 🆕 147 new in 24 h
+12,008 open jobs · 2,626 companies · Haszno Score 73/100 · 🆕 188 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
+
+## Skogsstyrelsen (5)
+
+Haszno Score: **69**/100
+
+- [Skogskonsulent med naturvårdskompetens till Västerbottens inland](https://haszno.com/hu/allasok/kulso/580387) – Lycksele · **69**
+- [Skogskonsulent med naturvårdskompetens till Västerbottens inland](https://haszno.com/hu/allasok/kulso/577684) – Storuman · **69**
+- [Skogskonsulent med naturvårdskompetens till Västerbottens inland](https://haszno.com/hu/allasok/kulso/577670) – Sorsele · **69**
+- [Skogskonsulent med naturvårdskompetens till Västerbottens inland](https://haszno.com/hu/allasok/kulso/577657) – Vilhelmina · **69**
+- [Skogskonsulent med naturvårdskompetens till Västerbottens inland](https://haszno.com/hu/allasok/kulso/577645) – Åsele · **69**
+
+## Skolfastigheter i Stockholm Aktiebolag SISAB (1)
+
+Haszno Score: **64**/100
+
+- [Teknisk förvaltare mark](https://haszno.com/hu/allasok/kulso/606647) – Stockholm · **64**
+
+## Skolfood i Göteborg Aktiebolag (2)
+
+Haszno Score: **70**/100
+
+- [Specialkost Kock - Göteborg Angered](https://haszno.com/hu/allasok/kulso/575543) – Göteborg · **72**
+- [Kock med ansvar för varmkök - Göteborg Angered](https://haszno.com/hu/allasok/kulso/575522) – Göteborg · **67**
+
+## Skolforskningsinst (2)
+
+Haszno Score: **67**/100
+
+- [Vi söker en forskare/projektledare med inriktning mot kognition och lärande](https://haszno.com/hu/allasok/kulso/615487) – Stockholm · **67**
+- [Vi söker erfaren forskare/projektledare inriktning metaanalys](https://haszno.com/hu/allasok/kulso/610382) – Stockholm · **67**
+
+## Skolia AB (1)
+
+Haszno Score: **68**/100
+
+- [Skolsköterska till Skolia](https://haszno.com/hu/allasok/kulso/542929) – Malmö · **68**
+
+## Skoogs Bränsle Aktiebolag (1)
+
+Haszno Score: **64**/100
+
+- [Verkstadsansvarig till Skoogs Bränsle i Piteå](https://haszno.com/hu/allasok/kulso/605915) – Piteå · **64**
 
 ## Sköllersta församling (1)
 
@@ -177,10 +219,10 @@ Haszno Score: **74**/100
 
 ## Solar Sverige Aktiebolag (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Teknisk innesäljare](https://haszno.com/hu/allasok/kulso/580546) – Örebro · **67**
-- [Butikssäljare](https://haszno.com/hu/allasok/kulso/540949) – Gällivare · **67**
+- [Butikssäljare](https://haszno.com/hu/allasok/kulso/540949) – Gällivare · **65**
 
 ## Sollefteå kommun (5)
 
@@ -2450,9 +2492,9 @@ Haszno Score: **75**/100
 
 ## TELL Collection AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Köksmästare till Björka Brygghus](https://haszno.com/hu/allasok/kulso/540948) – Mora · **72**
+- [Köksmästare till Björka Brygghus](https://haszno.com/hu/allasok/kulso/540948) – Mora · **70**
 
 ## Tellusgruppen AB (4)
 
@@ -2719,6 +2761,12 @@ Haszno Score: **75**/100
 
 - [Junior controller \| Tiohundra](https://haszno.com/hu/allasok/kulso/580110) – Norrtälje · **75**
 - [Servicedesktekniker \| Tiohundra](https://haszno.com/hu/allasok/kulso/577840) – Norrtälje · **75**
+
+## Tjörnarps Buss &amp; Åkeri Aktiebolag (1)
+
+Haszno Score: **69**/100
+
+- [Fjärrbilsförare](https://haszno.com/hu/allasok/kulso/738652) – Eslöv · **69** · 🆕
 
 ## Tjörns kommun (9)
 
@@ -4461,7 +4509,7 @@ Haszno Score: **81**/100
 - [Network Engineer – Cisco and Fortinet Large-Scale Rollout](https://haszno.com/hu/allasok/kulso/641975) – Stockholm · **86**
 - [Kubernetes &amp; AI/MLOps Engineer – Model Deployment &amp; Monitoring](https://haszno.com/hu/allasok/kulso/641974) – Uppsala · **82**
 - [Data &amp; Analytics Lead – Master Data, BI &amp; Data Warehouse](https://haszno.com/hu/allasok/kulso/641973) – Stockholm · **84**
-- [Android Developer – AOSP, Kotlin &amp; Vehicle Integration](https://haszno.com/hu/allasok/kulso/638914) – Göteborg · **84**
+- [Android Developer – AOSP, Kotlin &amp; Vehicle Integration](https://haszno.com/hu/allasok/kulso/638914) – Göteborg · **79**
 - [C++ Software Developer – Sensor Signal Processing for Automated Driving](https://haszno.com/hu/allasok/kulso/615648) – Södertälje · **77**
 - [Software Engineer – C++ Backend &amp; Cloud Migration](https://haszno.com/hu/allasok/kulso/607667) – Göteborg · **77**
 - [Senior Data Engineer – Microsoft Fabric &amp; Lakehouse Platform](https://haszno.com/hu/allasok/kulso/606105) – Stockholm · **77**
@@ -4586,10 +4634,20 @@ Haszno Score: **70**/100
 
 - [Verksamhetschef sökes till Gotland](https://haszno.com/hu/allasok/kulso/541103) – Gotland · **70**
 
-## Viltbilen &amp; Gläntan AB (5)
+## Viltbilen &amp; Gläntan AB (15)
 
 Haszno Score: **82**/100
 
+- [Säljare Vilt &amp; Fisk - Eskilstuna / Strängnäs](https://haszno.com/hu/allasok/kulso/738668) – Eskilstuna · **82** · 🆕
+- [Säljare Vilt &amp; Fisk - Västerås](https://haszno.com/hu/allasok/kulso/738667) – Västerås · **82** · 🆕
+- [Säljare Vilt &amp; Fisk - Norrköping](https://haszno.com/hu/allasok/kulso/738666) – Norrköping · **82** · 🆕
+- [Säljare Vilt &amp; Fisk - Upplands Väsby](https://haszno.com/hu/allasok/kulso/738665) – Upplands Väsby · **82** · 🆕
+- [Säljare Vilt &amp; Fisk - Bromma](https://haszno.com/hu/allasok/kulso/738664) – Stockholm · **82** · 🆕
+- [Säljare Vilt &amp; Fisk - Skogås](https://haszno.com/hu/allasok/kulso/738663) – Stockholm · **82** · 🆕
+- [Säljare Vilt &amp; Fisk - Sollentuna](https://haszno.com/hu/allasok/kulso/738662) – Stockholm · **82** · 🆕
+- [Säljare Vilt &amp; Fisk - Nynäshamn](https://haszno.com/hu/allasok/kulso/738661) – Nynäshamn · **82** · 🆕
+- [Säljare Vilt &amp; Fisk - Täby](https://haszno.com/hu/allasok/kulso/738660) – Täby · **82** · 🆕
+- [Säljare Vilt &amp; Fisk - Värmdö](https://haszno.com/hu/allasok/kulso/738659) – Värmdö · **82** · 🆕
 - [Säljare Vilt &amp; Fisk - Åkersberga / Vaxholm](https://haszno.com/hu/allasok/kulso/636599) – Österåker · **82**
 - [Säljare Vilt &amp; Fisk - Järfälla](https://haszno.com/hu/allasok/kulso/636585) – Stockholm · **82**
 - [Säljare Vilt &amp; Fisk - Danderyd/Enebyberg](https://haszno.com/hu/allasok/kulso/636581) – Stockholm · **82**

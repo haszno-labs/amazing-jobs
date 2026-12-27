@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-4,529 open jobs · 1,813 companies · Haszno Score 77/100 · 🆕 76 new in 24 h
+4,533 open jobs · 1,814 companies · Haszno Score 77/100 · 🆕 65 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -11,8 +11,8 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,594 | 29 |
-| [Debrecen](hu/city-debrecen.md) | 116 | 7 |
+| [Budapest](hu/city-budapest.md) | 1,597 | 28 |
+| [Debrecen](hu/city-debrecen.md) | 116 | 3 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 84 | 2 |
 | [Győr](hu/city-gyor.md) | 70 | 1 |
 | [Miskolc](hu/city-miskolc.md) | 66 |  |
@@ -41,7 +41,7 @@
 | [Budapest XIII.](hu/city-budapest-xiii.md) | 16 |  |
 | [Paks](hu/city-paks.md) | 15 |  |
 | [Veresegyház](hu/city-veresegyhaz.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 1,011 | 17 |
+| [Other places – Többi település](hu/city-other.md) | 1,012 | 11 |
 | [Place not given – Hely nincs megadva](hu/city-unknown.md) | 912 | 9 |
 
 ## By sector – Szakterület szerint
@@ -49,30 +49,31 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 612 |  |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 558 | 7 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 559 | 7 |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 461 | 7 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 391 | 7 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 378 | 10 |
-| [IT](hu/sector-it.md) | 377 | 5 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 391 | 6 |
+| [IT](hu/sector-it.md) | 378 | 4 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 378 | 9 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 350 |  |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 310 | 6 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 292 | 2 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 226 | 2 |
-| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 191 | 3 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 310 | 5 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 293 | 3 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 226 | 1 |
+| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 191 | 1 |
 | [Marketing](hu/sector-marketing.md) | 178 | 3 |
-| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 171 | 5 |
+| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 171 | 3 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 169 | 1 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 163 | 8 |
-| [Education – Oktatás](hu/sector-oktatas.md) | 83 |  |
+| [Other – Egyéb](hu/sector-egyeb.md) | 163 | 6 |
+| [Education – Oktatás](hu/sector-oktatas.md) | 84 |  |
 | [Legal – Jog](hu/sector-jog.md) | 64 |  |
 | [AI – MI](hu/sector-ai.md) | 50 | 2 |
 | [Cleaning – Takarítás](hu/sector-takaritas.md) | 45 |  |
-| [Translation – Fordítás](hu/sector-forditas.md) | 42 | 8 |
+| [Translation – Fordítás](hu/sector-forditas.md) | 42 | 7 |
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 24 |  |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 6 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (76)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (65)
 
+- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/739197) – Processhunt Kft. – Pest · **88** · 🆕
 - [Spanish/Portuguese Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/738166) – EPTA GROUP – Budapest · **76** · 🆕
 - [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/735382) – Shapr3D – Budapest · **74** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Valeo – Veszprém · **80** · 🆕
@@ -112,5 +113,4 @@
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708710) – FORNETTI GROUP – Kiskunfélegyháza · **78** · 🆕
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – FORNETTI GROUP – Kecskemét · **78** · 🆕
 - [AI Safety Evaluator – Italian](https://haszno.com/hu/allasok/kulso/709433) – Deccan AI – Hungary · remote · **78** · 🆕
-- [AI Safety Evaluator – German (Budapest, Hungary)](https://haszno.com/hu/allasok/kulso/709436) – Deccan AI – Budapest · remote · **78** · 🆕
-- … 36 more, marked 🆕 in [the company list](hu/companies.md)
+- … 25 more, marked 🆕 in [the company list](hu/companies.md)

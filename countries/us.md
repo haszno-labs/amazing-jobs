@@ -1606,8 +1606,8 @@ Haszno Score: **76**/100
 - [Associate Account Executive, Strategics](https://haszno.com/hu/allasok/kulso/598430) – United States · **75**
 - [Director, Integrated Campaign Strategy &amp; Planning](https://haszno.com/hu/allasok/kulso/573013) – United States · remote · **76**
 - [Manager of Accounting](https://haszno.com/hu/allasok/kulso/551677) – United States · **75**
-- [Account Director, Corporate (Energy and Industrials)](https://haszno.com/hu/allasok/kulso/551043) – United States · remote · **80**
-- [Digital Customer Success Manager, Corporate](https://haszno.com/hu/allasok/kulso/551037) – United States · remote · **76**
+- [Account Director, Corporate (Energy and Industrials)](https://haszno.com/hu/allasok/kulso/551043) – United States · remote · **78**
+- [Digital Customer Success Manager, Corporate](https://haszno.com/hu/allasok/kulso/551037) – United States · remote · **74**
 - [Account Executive, Government &amp; Public Sector](https://haszno.com/hu/allasok/kulso/533470) – United States · remote · **74**
 
 ## Alstede Farms, LLC (1)
@@ -4970,10 +4970,10 @@ Haszno Score: **76**/100
 
 ## Bogaard Group International (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Security Systems Solutions Engineer](https://haszno.com/hu/allasok/kulso/573010) – United States · remote · **69**
-- [Physical Security Systems Administrator](https://haszno.com/hu/allasok/kulso/551040) – United States · remote · **71**
+- [Physical Security Systems Administrator](https://haszno.com/hu/allasok/kulso/551040) – United States · remote · **69**
 
 ## BOLD (1)
 

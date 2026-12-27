@@ -85,9 +85,9 @@ Haszno Score: **69**/100
 
 ## Backaldrin Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Adminisztrációs koordinátor](https://haszno.com/hu/allasok/kulso/571923) – Szigetszentmiklós · **73**
+- [Adminisztrációs koordinátor](https://haszno.com/hu/allasok/kulso/571923) – Szigetszentmiklós · **71**
 
 ## Bajai Szakképzési Centrum (3)
 
@@ -243,10 +243,10 @@ Haszno Score: **81**/100
 
 ## Ceva Santé Animale (2)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [Toborzó Gyakornok](https://haszno.com/hu/allasok/kulso/506065) – Hungary · **66**
-- [Toborzó Gyakornok](https://haszno.com/hu/allasok/kulso/490363) – Hungary · **66**
+- [Toborzó Gyakornok](https://haszno.com/hu/allasok/kulso/490363) – Hungary · **61**
 
 ## Cielo (1)
 
@@ -256,9 +256,9 @@ Haszno Score: **71**/100
 
 ## Cloud Network Technology Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **86**
+- [GS assistant](https://haszno.com/hu/allasok/kulso/426225) – Komárom · **83**
 
 ## Clutter (1)
 
@@ -324,9 +324,9 @@ Haszno Score: **75**/100
 
 ## Dfds Logistics Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Senior vámügyintéző](https://haszno.com/hu/allasok/kulso/426111) – Budapest · **73**
+- [Senior vámügyintéző](https://haszno.com/hu/allasok/kulso/426111) – Budapest · **70**
 
 ## Dhl Supply Chain Magyarország Kft. (1)
 
@@ -440,10 +440,10 @@ Haszno Score: **71**/100
 
 ## EverAI (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
 - [Mid/Senior Talent Acquisition Specialist (Remote - Hungary)](https://haszno.com/hu/allasok/kulso/405597) – Hungary · remote · **71**
-- [Mid/Senior Talent Acquisition Specialist (Remote - Hungary)](https://haszno.com/hu/allasok/kulso/177533) – Hungary · remote · **72**
+- [Mid/Senior Talent Acquisition Specialist (Remote - Hungary)](https://haszno.com/hu/allasok/kulso/177533) – Hungary · remote · **67**
 
 ## Expeditors (2)
 
@@ -816,9 +816,9 @@ Haszno Score: **78**/100
 
 ## Lidl Magyarország (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Head of HR Services](https://haszno.com/hu/allasok/kulso/639760) – Budapest · **78**
+- [Head of HR Services](https://haszno.com/hu/allasok/kulso/639760) – Budapest · **73**
 
 ## LÖRINCI KÖZÖS ÖNKORMÁNYZATI HIVATAL (2)
 
@@ -1193,7 +1193,7 @@ Haszno Score: **90**/100
 
 Haszno Score: **76**/100
 
-- [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/571922) – Budapest · **83**
+- [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/571922) – Budapest · **81**
 - [FM Adminisztrátor](https://haszno.com/hu/allasok/kulso/475705) – Hungary · **73**
 - [Jogi előadó](https://haszno.com/hu/allasok/kulso/192939) – Budapest · **74**
 - [Toborzó](https://haszno.com/hu/allasok/kulso/178489) – Hatvan · **74**

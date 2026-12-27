@@ -6,9 +6,9 @@
 
 ## Backaldrin Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Adminisztrációs koordinátor](https://haszno.com/hu/allasok/kulso/571923) – Szigetszentmiklós · **73**
+- [Adminisztrációs koordinátor](https://haszno.com/hu/allasok/kulso/571923) – Szigetszentmiklós · **71**
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (2)
 

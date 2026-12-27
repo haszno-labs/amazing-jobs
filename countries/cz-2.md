@@ -9763,9 +9763,9 @@ Haszno Score: **70**/100
 
 ## Prochazka &amp; Partners s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Architekt – ArchViz &amp; interaktivní 3D prezentace](https://haszno.com/hu/allasok/kulso/544620) – Praha · **75**
+- [Architekt – ArchViz &amp; interaktivní 3D prezentace](https://haszno.com/hu/allasok/kulso/544620) – Praha · **71**
 - [Senior SEO &amp; AI Search specialista (AEO/GEO)](https://haszno.com/hu/allasok/kulso/542153) – Praha · **78**
 
 ## ProDomax s.r.o. (1)

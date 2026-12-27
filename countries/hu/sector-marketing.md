@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-178 open jobs · 118 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+178 open jobs · 118 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -196,9 +196,9 @@ Haszno Score: **68**/100
 
 ## Eli Lilly (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Consumer Marketing Manager Hungary](https://haszno.com/hu/allasok/kulso/490349) – Hungary · **58**
+- [Consumer Marketing Manager Hungary](https://haszno.com/hu/allasok/kulso/490349) – Hungary · **53**
 
 ## Enloyd Kft. (1)
 
@@ -505,9 +505,9 @@ Haszno Score: **78**/100
 
 ## Morgan Stanley (1)
 
-Haszno Score: **55**/100
+Haszno Score: **50**/100
 
-- [Senior Strategic RFP Writer](https://haszno.com/hu/allasok/kulso/490368) – Hungary · **55**
+- [Senior Strategic RFP Writer](https://haszno.com/hu/allasok/kulso/490368) – Hungary · **50**
 
 ## MŰISZ Iskolaszövetkezet (5)
 
@@ -676,9 +676,9 @@ Haszno Score: **76**/100
 
 ## Sports Direct (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Marketing Executive](https://haszno.com/hu/allasok/kulso/462741) – Hungary · **63**
+- [Marketing Executive](https://haszno.com/hu/allasok/kulso/462741) – Hungary · **58**
 
 ## Superz Perfume Kft. (1)
 
@@ -737,10 +737,10 @@ Haszno Score: **73**/100
 
 ## WHC Heads (2)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Brand Manager](https://haszno.com/hu/allasok/kulso/490350) – Hungary · **69**
-- [Junior Brand Manager](https://haszno.com/hu/allasok/kulso/490348) – Hungary · **69**
+- [Brand Manager](https://haszno.com/hu/allasok/kulso/490350) – Hungary · **64**
+- [Junior Brand Manager](https://haszno.com/hu/allasok/kulso/490348) – Hungary · **64**
 
 ## WHC Reloc (1)
 

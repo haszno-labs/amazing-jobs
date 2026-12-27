@@ -1,10 +1,10 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-42 open jobs · 23 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+42 open jobs · 23 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/716901) – Mindrift – Hungary · remote · **78** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/716903) – Mindrift – Hungary · remote · **78** · 🆕
@@ -13,7 +13,6 @@
 - [AI Safety Evaluator – German (Budapest, Hungary)](https://haszno.com/hu/allasok/kulso/709436) – Deccan AI – Budapest · remote · **78** · 🆕
 - [AI Safety Evaluator – French](https://haszno.com/hu/allasok/kulso/709435) – Deccan AI – Hungary · remote · **78** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/709438) – Mindrift – Hungary · remote · **78** · 🆕
-- [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Thermo Fisher Scientific – Budapest · **82** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -143,7 +142,7 @@ Haszno Score: **87**/100
 Haszno Score: **82**/100
 
 - [Service Support Specialist - English Speaker](https://haszno.com/hu/allasok/kulso/708143) – Budapest · **82**
-- [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Budapest · **82** · 🆕
+- [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Budapest · **82**
 
 ## TransPerfect (2)
 

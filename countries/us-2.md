@@ -673,9 +673,9 @@ Haszno Score: **70**/100
 
 ## Ent (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Forward Deployed Engineer, East](https://haszno.com/hu/allasok/kulso/551036) – United States · remote · **67**
+- [Forward Deployed Engineer, East](https://haszno.com/hu/allasok/kulso/551036) – United States · remote · **65**
 
 ## Entefy (1)
 
@@ -7170,10 +7170,10 @@ Haszno Score: **70**/100
 
 ## Intro (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Video Editor, Social Media (Contract)](https://haszno.com/hu/allasok/kulso/551041) – United States · remote · **69**
-- [Brand Designer, Marketing (Contract)](https://haszno.com/hu/allasok/kulso/551035) – United States · remote · **69**
+- [Video Editor, Social Media (Contract)](https://haszno.com/hu/allasok/kulso/551041) – United States · remote · **67**
+- [Brand Designer, Marketing (Contract)](https://haszno.com/hu/allasok/kulso/551035) – United States · remote · **67**
 
 ## Invisible Technologies (3)
 
@@ -11963,9 +11963,9 @@ Haszno Score: **71**/100
 
 ## Luma Health (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Sr. Customer Success Executive](https://haszno.com/hu/allasok/kulso/551039) – United States · remote · **68**
+- [Sr. Customer Success Executive](https://haszno.com/hu/allasok/kulso/551039) – United States · remote · **66**
 
 ## Lumen Technologies (5)
 

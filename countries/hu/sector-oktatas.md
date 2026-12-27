@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-83 open jobs · 62 companies · Haszno Score 75/100
+84 open jobs · 63 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -304,6 +304,12 @@ Haszno Score: **81**/100
 Haszno Score: **70**/100
 
 - [Lakásotthon nevelő](https://haszno.com/hu/allasok/kulso/341209) – Kethely · **70**
+
+## RETAILORS (1)
+
+Haszno Score: **78**/100
+
+- [Nike - Coach Budapest](https://haszno.com/hu/allasok/kulso/739190) – Budapest · **78**
 
 ## Rgm Solution Kft. (2)
 

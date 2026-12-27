@@ -1,10 +1,10 @@
 # Other – Egyéb · Hungary – Magyarország
 
-163 open jobs · 100 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+163 open jobs · 100 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Spanish/Portuguese Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/738166) – EPTA GROUP – Budapest · **76** · 🆕
 - [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Agromilk Co. ltd. – Székesfehérvár · **85** · 🆕
@@ -12,8 +12,6 @@
 - [Ausbildung zum Werkzeugmechaniker (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/713968) – Schmitt + Meissner GmbH – Dömös · **78** · 🆕
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Mav Palyamukodtetesi Zrt. – Veroce · **88** · 🆕
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Mav Palyamukodtetesi Zrt. – Vacratot · **88** · 🆕
-- [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Mav Palyamukodtetesi Zrt. – Tokod · **88** · 🆕
-- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Schaeffler – Debrecen · **78** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -159,9 +157,9 @@ Haszno Score: **78**/100
 
 ## Ceva Santé Animale (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [- copy](https://haszno.com/hu/allasok/kulso/490364) – Hungary · **66**
+- [- copy](https://haszno.com/hu/allasok/kulso/490364) – Hungary · **61**
 
 ## Commsignia (1)
 
@@ -423,7 +421,7 @@ Haszno Score: **88**/100
 
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Vacratot · **88** · 🆕
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Veroce · **88** · 🆕
-- [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Tokod · **88** · 🆕
+- [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Tokod · **88**
 
 ## MAVIR Hungarian Transmission Operator Co. (1)
 
@@ -577,7 +575,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **78** · 🆕
+- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **78**
 
 ## Schmitt + Meissner GmbH (2)
 

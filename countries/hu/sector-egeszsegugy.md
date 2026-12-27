@@ -225,9 +225,9 @@ Haszno Score: **88**/100
 
 ## Eurofins Medserv Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Szövettani szakasszisztens](https://haszno.com/hu/allasok/kulso/571958) – Budapest · **73**
+- [Szövettani szakasszisztens](https://haszno.com/hu/allasok/kulso/571958) – Budapest · **71**
 
 ## Ezust Evek Idosek Otthona Nonprofit Kft. (1)
 
@@ -273,10 +273,10 @@ Haszno Score: **76**/100
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
 - [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **81**
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **86**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **81**
 
 ## Glaxosmithkline Biologicals Kft. (1)
 
@@ -556,9 +556,9 @@ Haszno Score: **79**/100
 
 ## Santen (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Orvoslátogató (Medical Representative)](https://haszno.com/hu/allasok/kulso/490344) – Hungary · **60**
+- [Orvoslátogató (Medical Representative)](https://haszno.com/hu/allasok/kulso/490344) – Hungary · **55**
 
 ## Sarvari Szent Laszlo Kórház (1)
 

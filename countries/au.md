@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Halter – Australia · remote · **76** · 🆕
 - [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Jamf – Australia · remote · **78** · 🆕
@@ -20,8 +20,6 @@
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737465) – BJAK – Australia · remote · **76** · 🆕
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737480) – BJAK – Australia · remote · **76** · 🆕
 - [Senior Sales Manager (NSW)](https://haszno.com/hu/allasok/kulso/737482) – StackAdapt – Australia · remote · **76** · 🆕
-- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Jamf – Australia · remote · **78** · 🆕
-- [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Deloitte – Brisbane, Queensland, Australia · **76** · 🆕
 
 ## Actian (1)
 
@@ -164,7 +162,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Brisbane, Queensland, Australia · **76** · 🆕
+- [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Brisbane, Queensland, Australia · **76**
 
 ## Dropbox (1)
 
@@ -253,7 +251,7 @@ Haszno Score: **71**/100
 Haszno Score: **76**/100
 
 - [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Australia · remote · **78** · 🆕
-- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Australia · remote · **78** · 🆕
+- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Australia · remote · **78**
 - [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Australia · remote · **73**
 
 ## Kasada (2)

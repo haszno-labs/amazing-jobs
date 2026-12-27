@@ -8941,9 +8941,9 @@ Haszno Score: **68**/100
 
 ## Get24 (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Chief Business Officer – posuň GET24 z desítek micromarketů na stovky](https://haszno.com/hu/allasok/kulso/544630) – Praha · **66**
+- [Chief Business Officer – posuň GET24 z desítek micromarketů na stovky](https://haszno.com/hu/allasok/kulso/544630) – Praha · **62**
 
 ## GF mount s.r.o. (1)
 

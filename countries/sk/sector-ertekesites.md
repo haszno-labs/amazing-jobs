@@ -1258,9 +1258,9 @@ Haszno Score: **71**/100
 
 ## RETAILORS (1)
 
-Haszno Score: **58**/100
+Haszno Score: **63**/100
 
-- [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **58**
+- [Nike - Athlete (sales associate)](https://haszno.com/hu/allasok/kulso/536655) – Slovakia · **63**
 
 ## Riešenia, spol. s r.o. (1)
 

@@ -1,15 +1,21 @@
 # Sweden – Svédország
 
-11,964 open jobs · 2,621 companies · Haszno Score 73/100 · 🆕 147 new in 24 h
+12,008 open jobs · 2,626 companies · Haszno Score 73/100 · 🆕 188 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
 
-## Friday Väst AB (32)
+## Friday Väst AB (38)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [.NET-utvecklare till Tekniskt Bolag i Jönköping](https://haszno.com/hu/allasok/kulso/738674) – Linköping · **82** · 🆕
+- [CNC-programmerare / CAM-beredare sökes!](https://haszno.com/hu/allasok/kulso/738673) – Linköping · **82** · 🆕
+- [Erfaren Projektledare till Teknisk Industriverksamhet](https://haszno.com/hu/allasok/kulso/738672) – Linköping · **82** · 🆕
+- [Mjukvaruutvecklare inom Embedded C/C++ i Jönköping](https://haszno.com/hu/allasok/kulso/738671) – Linköping · **82** · 🆕
+- [Projektledare inom teknisk utveckling i Linköping](https://haszno.com/hu/allasok/kulso/738670) – Linköping · **82** · 🆕
+- [3D Layout Designer](https://haszno.com/hu/allasok/kulso/738669) – Linköping · **82** · 🆕
 - [Operativ Inköpare till Tekniskt Bolag!](https://haszno.com/hu/allasok/kulso/640430) – Göteborg · **82**
 - [Senior Full Stack Developer to an International Technology Company](https://haszno.com/hu/allasok/kulso/636279) – Göteborg · **86**
 - [Applikationsingenjör inom Automation till Internationellt Teknikföretag](https://haszno.com/hu/allasok/kulso/634641) – Göteborg · **82**
@@ -364,7 +370,7 @@ Haszno Score: **76**/100
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/736496) – Stockholm · **78** · 🆕
 - [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/697591) – Stockholm · **78**
 - [Tjäna 35 000 SEK/M](https://haszno.com/hu/allasok/kulso/697587) – Stockholm · **78**
-- [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/697584) – Stockholm · **78** · 🆕
+- [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/697584) – Stockholm · **78**
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695479) – Örebro · **78**
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695475) – Malmö · **78**
 - [Tjäna 35 000 SEK/M](https://haszno.com/hu/allasok/kulso/676383) – Stockholm · **78**
@@ -1612,14 +1618,15 @@ Haszno Score: **77**/100
 - [Inköpare - konsult 12 månader med start omgående](https://haszno.com/hu/allasok/kulso/700175) – Stockholm · **78**
 - [Ekonomichef till scaleup-bolag](https://haszno.com/hu/allasok/kulso/607825) – Stockholm · **75**
 
-## HI3G Access AB (4)
+## HI3G Access AB (5)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Säljare till 3Butiken Överby, timanställning](https://haszno.com/hu/allasok/kulso/638785) – Trollhättan · **80**
-- [Sourcing Manager](https://haszno.com/hu/allasok/kulso/607699) – Stockholm · **75**
-- [Privacy Advisor](https://haszno.com/hu/allasok/kulso/543048) – Stockholm · **73**
-- [CRM Manager till Hallon](https://haszno.com/hu/allasok/kulso/543047) – Stockholm · **73**
+- [Säljare till 3Butiken Marieberg](https://haszno.com/hu/allasok/kulso/738650) – Örebro · **82** · 🆕
+- [Säljare till 3Butiken Överby, timanställning](https://haszno.com/hu/allasok/kulso/638785) – Trollhättan · **82**
+- [Sourcing Manager](https://haszno.com/hu/allasok/kulso/607699) – Stockholm · **77**
+- [Privacy Advisor](https://haszno.com/hu/allasok/kulso/543048) – Stockholm · **75**
+- [CRM Manager till Hallon](https://haszno.com/hu/allasok/kulso/543047) – Stockholm · **75**
 
 ## HiQ (1)
 
@@ -2450,6 +2457,12 @@ Haszno Score: **72**/100
 Haszno Score: **77**/100
 
 - [Praktikant/LIA inom rekrytering till Infuse Talent i Stockholm](https://haszno.com/hu/allasok/kulso/615412) – Stockholm · **77**
+
+## Ingivelse AB (1)
+
+Haszno Score: **77**/100
+
+- [Kock / Produktionsledare inom livsmedelsproduktion - Umeå](https://haszno.com/hu/allasok/kulso/738658) – Umeå · **77** · 🆕
 
 ## Ingka AB (1)
 
@@ -3681,9 +3694,9 @@ Haszno Score: **68**/100
 
 ## Klobogård AB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Sommarjobb på Lyckesand – café- och kioskmedarbetare sommaren 2027](https://haszno.com/hu/allasok/kulso/540942) – Borgholm · **75**
+- [Sommarjobb på Lyckesand – café- och kioskmedarbetare sommaren 2027](https://haszno.com/hu/allasok/kulso/540942) – Borgholm · **73**
 
 ## KMÖ TRANSPORTSERVICE (1)
 
@@ -4552,10 +4565,10 @@ Haszno Score: **70**/100
 
 ## Länsförsäkringar Göteborg och Bohuslän (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Innesäljare till LF Trygghetstjänster](https://haszno.com/hu/allasok/kulso/552223) – Göteborg · **67**
-- [Säkerhetsanalytiker till LF Trygghetstjänster](https://haszno.com/hu/allasok/kulso/540943) – Göteborg · **67**
+- [Säkerhetsanalytiker till LF Trygghetstjänster](https://haszno.com/hu/allasok/kulso/540943) – Göteborg · **65**
 
 ## Länsförsäkringar Norrbotten (1)
 
@@ -5894,9 +5907,9 @@ Haszno Score: **68**/100
 
 ## MANNTO AB (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Afghansk kock](https://haszno.com/hu/allasok/kulso/540945) – Stockholm · **68**
+- [Afghansk kock](https://haszno.com/hu/allasok/kulso/540945) – Stockholm · **66**
 
 ## Manpower Aktiebolag (9)
 

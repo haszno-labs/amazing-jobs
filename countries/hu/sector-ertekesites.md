@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-461 open jobs · 266 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+461 open jobs · 266 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -242,9 +242,9 @@ Haszno Score: **56**/100
 
 ## Bravosincord Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Sales manager Munkatárs](https://haszno.com/hu/allasok/kulso/426137) – Budapest · **78**
+- [Sales manager Munkatárs](https://haszno.com/hu/allasok/kulso/426137) – Budapest · **75**
 
 ## By Tomorrow Kereskedelmi Kft. (1)
 
@@ -635,10 +635,10 @@ Haszno Score: **73**/100
 
 ## Fressnapf Hungaria Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Boltvezető helyettes - Szolnok](https://haszno.com/hu/allasok/kulso/641817) – Szolnok · **83**
-- [Boltvezető helyettes - Budapest, Váci út](https://haszno.com/hu/allasok/kulso/426134) – Budapest · **81**
+- [Boltvezető helyettes - Budapest, Váci út](https://haszno.com/hu/allasok/kulso/426134) – Budapest · **78**
 
 ## Fusion Consulting (1)
 
@@ -654,9 +654,9 @@ Haszno Score: **75**/100
 
 ## GE HealthCare (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Service Sales Apprentice](https://haszno.com/hu/allasok/kulso/462744) – Hungary · **70**
+- [Service Sales Apprentice](https://haszno.com/hu/allasok/kulso/462744) – Hungary · **65**
 
 ## Generali (1)
 
@@ -710,9 +710,9 @@ Haszno Score: **64**/100
 
 ## Hell Energy Magyarország Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/490345) – Hungary · **75**
+- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/490345) – Hungary · **70**
 
 ## Hilti Group (1)
 
@@ -1404,14 +1404,14 @@ Haszno Score: **81**/100
 
 ## Raiffeisen Bank Zrt. (7)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [HELYSZÍNI ÉRTÉKESÍTŐ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/703656) – Szekszárd · **88**
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Szekszárd · **88**
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - TISZAÚJVÁROS](https://haszno.com/hu/allasok/kulso/571933) – Tiszaújváros · **83**
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - KISKUNFÉLEGYHÁZA](https://haszno.com/hu/allasok/kulso/571932) – Kiskunfélegyháza · **83**
-- [HELYSZÍNI ÉRTÉKESÍTŐ - BERETTYÓÚJFALU](https://haszno.com/hu/allasok/kulso/546186) – Berettyoujfalu · **88**
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/546156) – Székesfehérvár · **88**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - TISZAÚJVÁROS](https://haszno.com/hu/allasok/kulso/571933) – Tiszaújváros · **81**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - KISKUNFÉLEGYHÁZA](https://haszno.com/hu/allasok/kulso/571932) – Kiskunfélegyháza · **81**
+- [HELYSZÍNI ÉRTÉKESÍTŐ - BERETTYÓÚJFALU](https://haszno.com/hu/allasok/kulso/546186) – Berettyoujfalu · **86**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/546156) – Székesfehérvár · **86**
 - [PROJEKTFINANSZÍROZÁSI ÜZLETKÖTŐ](https://haszno.com/hu/allasok/kulso/499253) – Budapest · **86**
 
 ## Rapko Door Kft. (2)
@@ -1767,9 +1767,9 @@ Haszno Score: **78**/100
 
 ## wherewework Jobs (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Head of Digital Sales](https://haszno.com/hu/allasok/kulso/639759) – Törökbálint · **80**
+- [Head of Digital Sales](https://haszno.com/hu/allasok/kulso/639759) – Törökbálint · **75**
 
 ## Wk Hu Kft. (1)
 

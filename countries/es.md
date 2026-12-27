@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-233 open jobs · 110 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+234 open jobs · 111 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -90,6 +90,12 @@ Haszno Score: **69**/100
 Haszno Score: **70**/100
 
 - [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Spain · **70**
+
+## AXA (1)
+
+Haszno Score: **69**/100
+
+- [Ingeniero/a Soluciones IA\_Madrid](https://haszno.com/hu/allasok/kulso/739200) – Madrid, Community of Madrid, Spain · **69**
 
 ## Baufest (1)
 

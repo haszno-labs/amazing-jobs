@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,617 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+4,617 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Major Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/737157) – GitLab – United Kingdom · remote · **83** · 🆕
 - [Incident Escalations Manager](https://haszno.com/hu/allasok/kulso/737160) – Ping Identity – United Kingdom · remote · **78** · 🆕
@@ -16,7 +16,6 @@
 - [Support Engineer I \| UK](https://haszno.com/hu/allasok/kulso/737172) – ExtraHop – United Kingdom · remote · **82** · 🆕
 - [Design Engineer - UK](https://haszno.com/hu/allasok/kulso/737178) – Ashby – United Kingdom · remote · **78** · 🆕
 - [AI Engineer I - Zonda - Glasgow, Scotland, United Kingdom](https://haszno.com/hu/allasok/kulso/709412) – CoStar – Glasgow, Scotland, UK · **73** · 🆕
-- [Strategic Pursuits Account Executive, UKI](https://haszno.com/hu/allasok/kulso/706236) – GitLab – United Kingdom · remote · **83** · 🆕
 
 ## 1st Central (1)
 
@@ -3380,7 +3379,7 @@ Haszno Score: **84**/100
 Haszno Score: **79**/100
 
 - [Major Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/737157) – United Kingdom · remote · **83** · 🆕
-- [Strategic Pursuits Account Executive, UKI](https://haszno.com/hu/allasok/kulso/706236) – United Kingdom · remote · **83** · 🆕
+- [Strategic Pursuits Account Executive, UKI](https://haszno.com/hu/allasok/kulso/706236) – United Kingdom · remote · **83**
 - [Engineering Manager, Trigger and Catalogue](https://haszno.com/hu/allasok/kulso/693698) – UK Only · remote · **81**
 - [Senior Staff SRE, Architecture Engineering\: Hosted Runners](https://haszno.com/hu/allasok/kulso/688518) – United Kingdom · remote · **83**
 - [Staff Backend Engineer (Go), Async](https://haszno.com/hu/allasok/kulso/688517) – United Kingdom · remote · **85**

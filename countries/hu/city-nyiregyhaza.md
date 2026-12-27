@@ -46,9 +46,9 @@ Haszno Score: **81**/100
 
 ## Huperion Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Raktáros-árukiadó](https://haszno.com/hu/allasok/kulso/426224) – Nyíregyháza · **78**
+- [Raktáros-árukiadó](https://haszno.com/hu/allasok/kulso/426224) – Nyíregyháza · **75**
 
 ## Idomsoft Zrt. (2)
 

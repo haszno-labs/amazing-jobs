@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-71 open jobs · 49 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+72 open jobs · 50 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/739207) – SHIELD – Singapore · **65** · 🆕
 - [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – GitLab – Singapore · remote · **83** · 🆕
 - [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – BJAK – Singapore · remote · **76** · 🆕
 - [Field &amp; Event Marketing Manager, APAC (Singapore)](https://haszno.com/hu/allasok/kulso/737392) – Deepgram – Singapore · remote · **74** · 🆕
@@ -90,9 +91,9 @@ Haszno Score: **65**/100
 
 ## EY (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – Singapore · **69**
+- [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – Singapore · **67**
 
 ## Filigran (1)
 
@@ -269,6 +270,12 @@ Haszno Score: **68**/100
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/673597) – Singapore · **68**
 - [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Singapore · **68**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Singapore · **68**
+
+## SHIELD (1)
+
+Haszno Score: **65**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/739207) – Singapore · **65** · 🆕
 
 ## StackAdapt (1)
 

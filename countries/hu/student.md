@@ -388,10 +388,10 @@ Haszno Score: **76**/100
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (3)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **81**
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **86**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **81**
 - [Takarító](https://haszno.com/hu/allasok/kulso/595970) – Budapest · **81**
 
 ## Furge Diak Iskolaszövetkezet (12)

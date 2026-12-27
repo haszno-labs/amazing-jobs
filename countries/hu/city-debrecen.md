@@ -1,26 +1,22 @@
 # Debrecen · Hungary – Magyarország
 
-116 open jobs · 71 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+116 open jobs · 71 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Schaeffler – Debrecen · **82** · 🆕
 - [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – CATL Debrecen – Debrecen · **76** · 🆕
 - [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Mav Palyamukodtetesi Zrt. – Debrecen · **88** · 🆕
-- [Dagasztó](https://haszno.com/hu/allasok/kulso/703543) – Adecco Kft. – Debrecen · **85** · 🆕
-- [Cukrász / Senior cukrász](https://haszno.com/hu/allasok/kulso/703545) – Adecco Kft. – Debrecen · **85** · 🆕
-- [Posztvezető cukrász](https://haszno.com/hu/allasok/kulso/703546) – Adecco Kft. – Debrecen · **85** · 🆕
-- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Schaeffler – Debrecen · **78** · 🆕
 
 ## Adecco Kft. (3)
 
 Haszno Score: **85**/100
 
-- [Posztvezető cukrász](https://haszno.com/hu/allasok/kulso/703546) – Debrecen · **85** · 🆕
-- [Cukrász / Senior cukrász](https://haszno.com/hu/allasok/kulso/703545) – Debrecen · **85** · 🆕
-- [Dagasztó](https://haszno.com/hu/allasok/kulso/703543) – Debrecen · **85** · 🆕
+- [Posztvezető cukrász](https://haszno.com/hu/allasok/kulso/703546) – Debrecen · **85**
+- [Cukrász / Senior cukrász](https://haszno.com/hu/allasok/kulso/703545) – Debrecen · **85**
+- [Dagasztó](https://haszno.com/hu/allasok/kulso/703543) – Debrecen · **85**
 
 ## ALDI (1)
 
@@ -319,9 +315,9 @@ Haszno Score: **88**/100
 
 ## Menton Jobs Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/546187) – Debrecen · **83**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/546187) – Debrecen · **81**
 - [HR vezető - Debrecen](https://haszno.com/hu/allasok/kulso/261419) – Debrecen · **78**
 
 ## Mind-Diák Iskolaszövetkezet (3)
@@ -403,7 +399,7 @@ Haszno Score: **74**/100
 Haszno Score: **80**/100
 
 - [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Debrecen · **82** · 🆕
-- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **78** · 🆕
+- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **78**
 - [Villamos karbantartó - Karbantartás területen](https://haszno.com/hu/allasok/kulso/696504) – Debrecen · **80**
 - [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **80**
 

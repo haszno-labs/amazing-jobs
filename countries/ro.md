@@ -1,11 +1,12 @@
 # Romania – Románia
 
-1,977 open jobs · 531 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
+1,978 open jobs · 532 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
+- [Trade Activator - Philip Morris - Targoviste](https://haszno.com/hu/allasok/kulso/738633) – Interbrands – Târgoviște (Dâmbovița) · **69** · 🆕
 - [AWS Connect Engineer](https://haszno.com/hu/allasok/kulso/738472) – AllCloud – Romania · **70** · 🆕
 - [Lucrător comercial](https://haszno.com/hu/allasok/kulso/710145) – CONREGALIZ S.R.L. – Constanța · **70** · 🆕
 - [Șofer](https://haszno.com/hu/allasok/kulso/710146) – CONREGALIZ S.R.L. – Constanța · **70** · 🆕
@@ -36,7 +37,6 @@
 - [VIE - Buyer with French/English (m/f)](https://haszno.com/hu/allasok/kulso/710179) – Alstom – Cluj-Napoca · **78** · 🆕
 - [Manager dezvoltare filtrare apa - FLUIDO](https://haszno.com/hu/allasok/kulso/710180) – FRACTION SRL – București · **77** · 🆕
 - [Fotograf](https://haszno.com/hu/allasok/kulso/710181) – IRIS PHOTO STUDIO S.R.L. – București · **69** · 🆕
-- [PERSONAL BIROU - ASISTENT VANZARI](https://haszno.com/hu/allasok/kulso/710182) – SURUB TRADE SRL – Târgu Mureș · **77** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -2294,6 +2294,12 @@ Haszno Score: **75**/100
 
 - [Reprezentant vanzari](https://haszno.com/hu/allasok/kulso/608694) – Bacău · **75**
 
+## Interbrands (1)
+
+Haszno Score: **69**/100
+
+- [Trade Activator - Philip Morris - Targoviste](https://haszno.com/hu/allasok/kulso/738633) – Târgoviște (Dâmbovița) · **69** · 🆕
+
 ## Interbrands Orbico (1)
 
 Haszno Score: **62**/100
@@ -4158,7 +4164,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [PERSONAL BIROU - ASISTENT VANZARI](https://haszno.com/hu/allasok/kulso/710182) – Târgu Mureș · **77** · 🆕
+- [PERSONAL BIROU - ASISTENT VANZARI](https://haszno.com/hu/allasok/kulso/710182) – Târgu Mureș · **77**
 
 ## Syneos Health India Private Limited (1)
 

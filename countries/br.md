@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-312 open jobs · 194 companies · Haszno Score 71/100 · 🆕 11 new in 24 h
+312 open jobs · 194 companies · Haszno Score 71/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Senior Full-Stack Software Engineer (React, Node.js, TypeScript)](https://haszno.com/hu/allasok/kulso/738486) – Exadel – Brazil · **77** · 🆕
 - [Regional Growth Manger (Brazil)](https://haszno.com/hu/allasok/kulso/738490) – Tangem AG – Brazil · **78** · 🆕
@@ -15,8 +15,6 @@
 - [Clone\: Desenvolvedor Clipper/PlSql Sênior](https://haszno.com/hu/allasok/kulso/707435) – Starta – Brazil · **75** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707556) – Mindrift – Brazil · **77** · 🆕
 - [Analista Contábil](https://haszno.com/hu/allasok/kulso/707590) – Afonso França Engenharia – Brazil · **70** · 🆕
-- [Principal Presales Engineer, Product Specialist](https://haszno.com/hu/allasok/kulso/706465) – Twilio – Brazil · remote · **82** · 🆕
-- [Presales Architect](https://haszno.com/hu/allasok/kulso/706466) – Twilio – Brazil · remote · **80** · 🆕
 
 ## +A Educação (1)
 
@@ -1158,8 +1156,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Presales Architect](https://haszno.com/hu/allasok/kulso/706466) – Brazil · remote · **80** · 🆕
-- [Principal Presales Engineer, Product Specialist](https://haszno.com/hu/allasok/kulso/706465) – Brazil · remote · **82** · 🆕
+- [Presales Architect](https://haszno.com/hu/allasok/kulso/706466) – Brazil · remote · **80**
+- [Principal Presales Engineer, Product Specialist](https://haszno.com/hu/allasok/kulso/706465) – Brazil · remote · **82**
 
 ## UNIAO SOCIAL CAMILIANA (1)
 

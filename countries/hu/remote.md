@@ -2269,14 +2269,14 @@ Haszno Score: **73**/100
 
 ## David Kennedy Recruitment (8)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Mid-Level Performance Marketer – Mainstream &amp; RTB](https://haszno.com/hu/allasok/kulso/511930) – remote · **83**
 - [Affiliate Manager (German)](https://haszno.com/hu/allasok/kulso/509304) – remote · **85**
 - [Junior Performance Marketer - Mainstream &amp; RTB](https://haszno.com/hu/allasok/kulso/506503) – remote · **83**
 - [Senior Performance Marketer - Mainstream &amp; RTB](https://haszno.com/hu/allasok/kulso/506502) – remote · **81**
 - [Security Lead](https://haszno.com/hu/allasok/kulso/309316) – remote · **80**
-- [Mid/Senior AI LLM Engineer](https://haszno.com/hu/allasok/kulso/300574) – remote · **80**
+- [Mid/Senior AI LLM Engineer](https://haszno.com/hu/allasok/kulso/300574) – remote · **75**
 - [Senior Affiliate Manager](https://haszno.com/hu/allasok/kulso/7390) – remote · **71**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/1675) – remote · **76**
 
@@ -2559,9 +2559,9 @@ Haszno Score: **74**/100
 
 ## Driivz (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Channel Manager](https://haszno.com/hu/allasok/kulso/184814) – remote · **67**
+- [Channel Manager](https://haszno.com/hu/allasok/kulso/184814) – remote · **63**
 
 ## Drivetrain (2)
 
@@ -3917,10 +3917,10 @@ Haszno Score: **76**/100
 
 ## Hugo Schenk UG (haftungsbeschränkt) (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Recruiter (m/f/d) - Nearshore &amp; Contracting - 100% Remote within the EU](https://haszno.com/hu/allasok/kulso/518371) – remote · **84**
-- [E-Mobility/Energy Talent Sourcer (m/f/d) with Focus on the Polish Market \| Freel](https://haszno.com/hu/allasok/kulso/184818) – remote · **83**
+- [E-Mobility/Energy Talent Sourcer (m/f/d) with Focus on the Polish Market \| Freel](https://haszno.com/hu/allasok/kulso/184818) – remote · **79**
 
 ## HumanIT Digital Consulting (1)
 
@@ -4471,10 +4471,10 @@ Haszno Score: **67**/100
 
 ## Just Hiring (2)
 
-Haszno Score: **61**/100
+Haszno Score: **64**/100
 
-- [Google Ads Manager / SEA Manager (m/w/d) \| 100 % Remote \| Fünfstelliges Monatsge](https://haszno.com/hu/allasok/kulso/185871) – remote · **57**
-- [Copywriter (m/w/d) Direct Response, 100 % Remote](https://haszno.com/hu/allasok/kulso/181602) – remote · **65**
+- [Google Ads Manager / SEA Manager (m/w/d) \| 100 % Remote \| Fünfstelliges Monatsge](https://haszno.com/hu/allasok/kulso/185871) – remote · **60**
+- [Copywriter (m/w/d) Direct Response, 100 % Remote](https://haszno.com/hu/allasok/kulso/181602) – remote · **68**
 
 ## Just Slots (1)
 
@@ -4947,9 +4947,9 @@ Haszno Score: **71**/100
 
 ## Lxera (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/427761) – remote · **77**
+- [Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/427761) – remote · **74**
 
 ## Machina Labs (1)
 
@@ -5006,9 +5006,9 @@ Haszno Score: **80**/100
 
 ## Mainwebsolutions (1)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [SEO/SEA Werkstudent (m/w/d) mit Fokus auf Sichtbarkeit in KI-Suchen (Remote oder](https://haszno.com/hu/allasok/kulso/427763) – remote · **66**
+- [SEO/SEA Werkstudent (m/w/d) mit Fokus auf Sichtbarkeit in KI-Suchen (Remote oder](https://haszno.com/hu/allasok/kulso/427763) – remote · **63**
 
 ## Major League Hacking (1)
 
@@ -5286,7 +5286,7 @@ Haszno Score: **63**/100
 - [Accounting Question Writer - Fully Remote \| Upto $29/hr](https://haszno.com/hu/allasok/kulso/442797) – remote · **58**
 - [GPU Programming Expert - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/438184) – remote · **58**
 - [Computational Biologist - Fully Remote \| Up to $110/hr](https://haszno.com/hu/allasok/kulso/436251) – remote · **63**
-- [C Software Developer - Fully Remote \| Upto $130/task Task based](https://haszno.com/hu/allasok/kulso/427762) – remote · **58**
+- [C Software Developer - Fully Remote \| Upto $130/task Task based](https://haszno.com/hu/allasok/kulso/427762) – remote · **55**
 - [Accounting Specialist - Fully Remote \| Upto $47/hr](https://haszno.com/hu/allasok/kulso/427752) – remote · **61**
 - [Information Security Analyst](https://haszno.com/hu/allasok/kulso/425800) – remote · **80**
 - [German Transcription Auditor - Fully Remote \| Up to $41/hr](https://haszno.com/hu/allasok/kulso/425793) – remote · **63**
@@ -6725,11 +6725,11 @@ Haszno Score: **74**/100
 
 ## People Can Fly (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Senior AI Designer](https://haszno.com/hu/allasok/kulso/698278) – remote · **81**
 - [Senior Animator with gameplay focus](https://haszno.com/hu/allasok/kulso/668319) – remote · **81**
-- [Senior Gameplay Animator](https://haszno.com/hu/allasok/kulso/639662) – remote · **81**
+- [Senior Gameplay Animator](https://haszno.com/hu/allasok/kulso/639662) – remote · **76**
 - [Senior UI Artist](https://haszno.com/hu/allasok/kulso/75318) – remote · **74**
 
 ## Percona (2)
@@ -7974,12 +7974,12 @@ Haszno Score: **71**/100
 
 ## Software Mind (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Sr. Sales Executive - Banking, Financial Services, and Insurance, Europe](https://haszno.com/hu/allasok/kulso/486995) – remote · **80**
 - [Sr. Sales Executive - Media &amp; Entertainment, Europe](https://haszno.com/hu/allasok/kulso/214244) – remote · **77**
 - [\[GFA\] Senior Full-stack Software Engineer (Angular + Nest.js)](https://haszno.com/hu/allasok/kulso/191196) – remote · **77**
-- [\[GFA\] Senior Full-stack Software Engineer (Nest.js/Node.js + React)](https://haszno.com/hu/allasok/kulso/184815) – remote · **72**
+- [\[GFA\] Senior Full-stack Software Engineer (Nest.js/Node.js + React)](https://haszno.com/hu/allasok/kulso/184815) – remote · **68**
 
 ## Softworld (1)
 
@@ -8262,9 +8262,9 @@ Haszno Score: **73**/100
 
 ## Sumsub (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Solutions Engineer (EMEA)](https://haszno.com/hu/allasok/kulso/49333) – remote · **74**
+- [Solutions Engineer (EMEA)](https://haszno.com/hu/allasok/kulso/49333) – remote · **69**
 
 ## Supabase (2)
 

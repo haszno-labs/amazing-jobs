@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T13:11:34.893Z</updated>
+  <updated>2026-12-27T15:11:32.056Z</updated>
+  <entry>
+    <title>AI Engineer – SHIELD</title>
+    <id>https://haszno.com/hu/allasok/kulso/739207</id>
+    <link href="https://haszno.com/hu/allasok/kulso/739207"/>
+    <published>2026-12-27T14:40:37.092Z</published>
+    <updated>2026-12-27T14:40:37.092Z</updated>
+    <summary>Haszno Score 65/100</summary>
+  </entry>
   <entry>
     <title>Senior Solutions Architect (Singapore) – GitLab</title>
     <id>https://haszno.com/hu/allasok/kulso/737368</id>
@@ -397,13 +405,5 @@
     <published>2026-12-21T22:57:08.000Z</published>
     <updated>2026-12-26T02:11:40.945Z</updated>
     <summary>Singapore · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Enterprise Account Executive – Orca-AI</title>
-    <id>https://haszno.com/hu/allasok/kulso/582813</id>
-    <link href="https://haszno.com/hu/allasok/kulso/582813"/>
-    <published>2026-12-21T12:17:45.000Z</published>
-    <updated>2026-12-25T20:11:31.329Z</updated>
-    <summary>Singapore · Haszno Score 65/100</summary>
   </entry>
 </feed>

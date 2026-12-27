@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,964 open jobs · 2,621 companies · Haszno Score 73/100 · 🆕 147 new in 24 h
+12,008 open jobs · 2,626 companies · Haszno Score 73/100 · 🆕 188 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -203,10 +203,22 @@ Haszno Score: **79**/100
 - [Data Engineer (Retail Portfolio Management)](https://haszno.com/hu/allasok/kulso/541066) – Stockholm · **79**
 - [Teknisk projektledare Skolinspektionen sökes!](https://haszno.com/hu/allasok/kulso/541065) – Stockholm · **75**
 
-## NearYou Sverige AB (22)
+## NearYou Sverige AB (34)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
+- [Maskinoperatör!](https://haszno.com/hu/allasok/kulso/738657) – Vetlanda · **82** · 🆕
+- [Operativ chef med fokus på ledarskap, effektivitet och lönsamhet](https://haszno.com/hu/allasok/kulso/738656) – Värnamo · **82** · 🆕
+- [Administrativ innesäljare sökes!](https://haszno.com/hu/allasok/kulso/738655) – Jönköping · **82** · 🆕
+- [Svetsare sökes!](https://haszno.com/hu/allasok/kulso/738654) – Jönköping · **82** · 🆕
+- [Produktionsmedarbetare!](https://haszno.com/hu/allasok/kulso/738653) – Jönköping · **82** · 🆕
+- [Truckförare med erfarenhet av skjutstativtruck!](https://haszno.com/hu/allasok/kulso/738651) – Jönköping · **82** · 🆕
+- [Bilinredare med erfarenhet av bilelektronik!](https://haszno.com/hu/allasok/kulso/738649) – Jönköping · **82** · 🆕
+- [Maskinoperatör/Gjutare sökes till långsiktigt uppdrag.](https://haszno.com/hu/allasok/kulso/738648) – Jönköping · **82** · 🆕
+- [Truckförare sökes – erfarenhet krävs!](https://haszno.com/hu/allasok/kulso/738647) – Vetlanda · **82** · 🆕
+- [Maskinoperatör!](https://haszno.com/hu/allasok/kulso/738646) – Jönköping · **82** · 🆕
+- [Truckförare till logistikverksamhet!](https://haszno.com/hu/allasok/kulso/738645) – Vetlanda · **82** · 🆕
+- [Vi söker produktionsmedarbetare!](https://haszno.com/hu/allasok/kulso/738644) – Vetlanda · **82** · 🆕
 - [Maskinoperatörer på deltid till Halmstad](https://haszno.com/hu/allasok/kulso/700180) – Halmstad · **80**
 - [Kvalitetstekniker](https://haszno.com/hu/allasok/kulso/636511) – Uddevalla · **82**
 - [Vi söker truckförare!](https://haszno.com/hu/allasok/kulso/636253) – Skövde · **82**
@@ -2256,6 +2268,12 @@ Haszno Score: **78**/100
 
 - [Manager inom revision](https://haszno.com/hu/allasok/kulso/640499) – Stockholm · **80**
 - [Financial Controller / Senior Accountant till internationell koncern](https://haszno.com/hu/allasok/kulso/608626) – Stockholm · **75**
+
+## Perfect Group in Sweden AB (1)
+
+Haszno Score: **77**/100
+
+- [Koordinator och kundtjänst - Perfect Activity](https://haszno.com/hu/allasok/kulso/738675) – Kungsbacka · **77** · 🆕
 
 ## Performiq AB (13)
 
@@ -4705,11 +4723,12 @@ Haszno Score: **70**/100
 - [Socialsekreterare omsorg och LSS](https://haszno.com/hu/allasok/kulso/636415) – Robertsfors · **72**
 - [Gitarr och ensemblelärare](https://haszno.com/hu/allasok/kulso/580570) – Robertsfors · **67**
 
-## Rodin Industri AB (1)
+## Rodin Industri AB (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Svetsare/Industrimontör](https://haszno.com/hu/allasok/kulso/736500) – Kristianstad · **77** · 🆕
+- [Maskinmontör/ industrimekaniker](https://haszno.com/hu/allasok/kulso/738678) – Kristianstad · **80** · 🆕
+- [Svetsare/Industrimontör](https://haszno.com/hu/allasok/kulso/736500) – Kristianstad · **80** · 🆕
 
 ## Roi Rekrytering Sverige AB (4)
 
@@ -5526,6 +5545,12 @@ Haszno Score: **59**/100
 
 - [Affärsutvecklare (B2B-telefonförsäljning, 100 % distans)](https://haszno.com/hu/allasok/kulso/677955) – Sweden · **59**
 
+## Segerbergs Svets &amp; Mekanik AB (1)
+
+Haszno Score: **77**/100
+
+- [Maskinoperatör / Svetsare](https://haszno.com/hu/allasok/kulso/738643) – Helsingborg · **77** · 🆕
+
 ## SEIE AB (6)
 
 Haszno Score: **76**/100
@@ -5614,9 +5639,9 @@ Haszno Score: **77**/100
 
 ## Shamaskraft AB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Taxiförare Sökes (Deltid)](https://haszno.com/hu/allasok/kulso/540947) – Sigtuna · **75**
+- [Taxiförare Sökes (Deltid)](https://haszno.com/hu/allasok/kulso/540947) – Sigtuna · **73**
 
 ## Shave N Cut YASSIN (1)
 
@@ -6043,45 +6068,3 @@ Haszno Score: **82**/100
 - [Senior C++ Developer – Sensor Signal Processing for Automated Driving](https://haszno.com/hu/allasok/kulso/641941) – Södertälje · **84**
 - [Junior Supply Chain &amp; Procurement Consultant](https://haszno.com/hu/allasok/kulso/641937) – Lund · **80**
 - [Supplier Management Analyst](https://haszno.com/hu/allasok/kulso/641933) – Lund · **82**
-
-## Skogsstyrelsen (5)
-
-Haszno Score: **69**/100
-
-- [Skogskonsulent med naturvårdskompetens till Västerbottens inland](https://haszno.com/hu/allasok/kulso/580387) – Lycksele · **69**
-- [Skogskonsulent med naturvårdskompetens till Västerbottens inland](https://haszno.com/hu/allasok/kulso/577684) – Storuman · **69**
-- [Skogskonsulent med naturvårdskompetens till Västerbottens inland](https://haszno.com/hu/allasok/kulso/577670) – Sorsele · **69**
-- [Skogskonsulent med naturvårdskompetens till Västerbottens inland](https://haszno.com/hu/allasok/kulso/577657) – Vilhelmina · **69**
-- [Skogskonsulent med naturvårdskompetens till Västerbottens inland](https://haszno.com/hu/allasok/kulso/577645) – Åsele · **69**
-
-## Skolfastigheter i Stockholm Aktiebolag SISAB (1)
-
-Haszno Score: **64**/100
-
-- [Teknisk förvaltare mark](https://haszno.com/hu/allasok/kulso/606647) – Stockholm · **64**
-
-## Skolfood i Göteborg Aktiebolag (2)
-
-Haszno Score: **70**/100
-
-- [Specialkost Kock - Göteborg Angered](https://haszno.com/hu/allasok/kulso/575543) – Göteborg · **72**
-- [Kock med ansvar för varmkök - Göteborg Angered](https://haszno.com/hu/allasok/kulso/575522) – Göteborg · **67**
-
-## Skolforskningsinst (2)
-
-Haszno Score: **67**/100
-
-- [Vi söker en forskare/projektledare med inriktning mot kognition och lärande](https://haszno.com/hu/allasok/kulso/615487) – Stockholm · **67**
-- [Vi söker erfaren forskare/projektledare inriktning metaanalys](https://haszno.com/hu/allasok/kulso/610382) – Stockholm · **67**
-
-## Skolia AB (1)
-
-Haszno Score: **68**/100
-
-- [Skolsköterska till Skolia](https://haszno.com/hu/allasok/kulso/542929) – Malmö · **68**
-
-## Skoogs Bränsle Aktiebolag (1)
-
-Haszno Score: **64**/100
-
-- [Verkstadsansvarig till Skoogs Bränsle i Piteå](https://haszno.com/hu/allasok/kulso/605915) – Piteå · **64**

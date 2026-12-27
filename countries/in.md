@@ -1,6 +1,6 @@
 # India
 
-323 open jobs · 215 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
+324 open jobs · 216 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1099,6 +1099,12 @@ Haszno Score: **72**/100
 Haszno Score: **65**/100
 
 - [Trainee - Digital Item set-up](https://haszno.com/hu/allasok/kulso/496631) – India · **65**
+
+## SAP (1)
+
+Haszno Score: **76**/100
+
+- [Senior Machine Learning Engineer - INT ABS – API Business Services](https://haszno.com/hu/allasok/kulso/739204) – Bengaluru, Karnataka, India · **76**
 
 ## Sapiens (1)
 

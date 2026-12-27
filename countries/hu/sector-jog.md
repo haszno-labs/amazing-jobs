@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-64 open jobs · 56 companies · Haszno Score 76/100
+64 open jobs · 56 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -94,9 +94,9 @@ Haszno Score: **70**/100
 
 ## China Construction Bank Europe S A Magyarországi Fióktelepe (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Compliance Officer](https://haszno.com/hu/allasok/kulso/185805) – Budapest · **70**
+- [Compliance Officer](https://haszno.com/hu/allasok/kulso/185805) – Budapest · **66**
 
 ## Dynata (1)
 
@@ -166,9 +166,9 @@ Haszno Score: **81**/100
 
 ## L'Oréal (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Legal &amp; Compliance Counsel/DPO with Hungarian](https://haszno.com/hu/allasok/kulso/490351) – Hungary · **62**
+- [Legal &amp; Compliance Counsel/DPO with Hungarian](https://haszno.com/hu/allasok/kulso/490351) – Hungary · **57**
 
 ## Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara (1)
 

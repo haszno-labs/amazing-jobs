@@ -597,9 +597,9 @@ Haszno Score: **75**/100
 
 ## FirstPrinciples (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Member of Technical Staff, Engineering](https://haszno.com/hu/allasok/kulso/551038) – Canada · remote · **78**
+- [Member of Technical Staff, Engineering](https://haszno.com/hu/allasok/kulso/551038) – Canada · remote · **76**
 
 ## Foci Solutions Inc. (1)
 
