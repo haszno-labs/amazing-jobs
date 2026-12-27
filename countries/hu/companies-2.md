@@ -6,6 +6,19 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## Nisz Nemzeti Infokommunikacios Szolgáltató Zartkoruen Mukodo Reszvenyta (2)
+
+Haszno Score: **69**/100
+
+- [PKI ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/619778) – Budapest · **70**
+- [VIP technológiai támogató](https://haszno.com/hu/allasok/kulso/507682) – Budapest · **68**
+
+## Nitrogenmuvek Zrt. (1)
+
+Haszno Score: **75**/100
+
+- [Műszaki beszerzési vezető](https://haszno.com/hu/allasok/kulso/341250) – Petfurdo · **75**
+
 ## Nn Biztosito Zrt. (1)
 
 Haszno Score: **70**/100
@@ -166,10 +179,10 @@ Haszno Score: **65**/100
 
 ## Off Highway Hungary Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Festő operátor](https://haszno.com/hu/allasok/kulso/546178) – Győr · **74**
-- [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **81**
+- [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **79**
 
 ## OKTATÁSI ÉS GYERMEKÜGYI MINISZTÉRIUM (1)
 
@@ -430,7 +443,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **81**/100
 
-- [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Zala · **85** · 🆕
+- [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Zala · **85**
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **85**
 - [Leltározó - diákmunka](https://haszno.com/hu/allasok/kulso/660578) – Hungary · **77**
 - [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Kaposvár · **80**
@@ -2087,7 +2100,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Székesfehérvár · **78** · 🆕
+- [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Székesfehérvár · **78**
 
 ## Smart Kontakt Zrt. (1)
 
@@ -3101,7 +3114,7 @@ Haszno Score: **75**/100
 - [Service Support Specialist - English Speaker](https://haszno.com/hu/allasok/kulso/708143) – Budapest · **82**
 - [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Budapest · **82** · 🆕
 - [FSP Central Monitoring Operations Manager](https://haszno.com/hu/allasok/kulso/698102) – Budapest · **80**
-- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **72** · 🆕
+- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **72**
 - [Global Study Manager/Lead - FSP - EMEA](https://haszno.com/hu/allasok/kulso/696508) – Hungary · **74**
 - [Regulatory Affairs Manager (Global Clinical Trial Applications)](https://haszno.com/hu/allasok/kulso/696500) – Budapest · **84**
 - [Sr Customer Service Representative - Spanish Speaker](https://haszno.com/hu/allasok/kulso/624268) – Budapest · **82**
@@ -4137,9 +4150,9 @@ Haszno Score: **63**/100
 
 ## WHC Reloc (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Présüzemi technikus](https://haszno.com/hu/allasok/kulso/638157) – Szigetszentmiklós · **75**
+- [Présüzemi technikus](https://haszno.com/hu/allasok/kulso/638157) – Szigetszentmiklós · **70**
 
 ## WHC Senior (1)
 
@@ -4149,7 +4162,7 @@ Haszno Score: **73**/100
 
 ## wherewework Jobs (21)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Targoncavezető / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/661745) – Miskolc · **82**
 - [Demand planning intern](https://haszno.com/hu/allasok/kulso/661744) – Budapest · remote · **84**
@@ -4166,8 +4179,8 @@ Haszno Score: **81**/100
 - [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/639761) – Törökbálint · **80**
 - [Head of Digital Sales](https://haszno.com/hu/allasok/kulso/639759) – Törökbálint · **80**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/639757) – Törökbálint · **80**
-- [Motorsori gépbeállító /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/638161) – Miskolc · **84**
-- [CNC operátor - Servocom terület](https://haszno.com/hu/allasok/kulso/638158) – Maklár · **84**
+- [Motorsori gépbeállító /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/638161) – Miskolc · **79**
+- [CNC operátor - Servocom terület](https://haszno.com/hu/allasok/kulso/638158) – Maklár · **79**
 - [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **77**
 - [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/595364) – Budapest · remote · **77**
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **79**
@@ -4423,9 +4436,9 @@ Haszno Score: **70**/100
 
 ## Zf Chassis Modules Hungary Kft. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Logistics engineer](https://haszno.com/hu/allasok/kulso/546189) – Debrecen · **78**
+- [Logistics engineer](https://haszno.com/hu/allasok/kulso/546189) – Debrecen · **76**
 - [Senior HR generalist](https://haszno.com/hu/allasok/kulso/375330) – Debrecen · **73**
 - [Performance controller](https://haszno.com/hu/allasok/kulso/234255) – Debrecen · **73**
 

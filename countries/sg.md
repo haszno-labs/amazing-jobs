@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-72 open jobs · 50 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+71 open jobs · 49 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -287,12 +287,6 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **73**
-
-## Tester Work (1)
-
-Haszno Score: **71**/100
-
-- [QA Testers wanted in Singapore!](https://haszno.com/hu/allasok/kulso/489215) – Singapore · **71**
 
 ## TikTok (3)
 

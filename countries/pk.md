@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-29 open jobs · 22 companies · Haszno Score 72/100
+28 open jobs · 22 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -74,13 +74,12 @@ Haszno Score: **73**/100
 
 - [Head of Graphic Designer](https://haszno.com/hu/allasok/kulso/675588) – Pakistan · **73**
 
-## Mashreq (3)
+## Mashreq (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Pakistan · **77**
 - [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **70**
-- [Senior Manager, Capital Management](https://haszno.com/hu/allasok/kulso/489164) – Pakistan · **70**
 
 ## Mindrift (1)
 

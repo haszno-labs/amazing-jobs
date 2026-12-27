@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-378 open jobs · 231 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+378 open jobs · 231 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Valeo – Veszprém · **80** · 🆕
 - [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Arrow Electronics – Budapest · **73** · 🆕
@@ -16,7 +16,6 @@
 - [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/703576) – Mav Palyamukodtetesi Zrt. – Komárom · **88** · 🆕
 - [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Givaudan – Makó · **78** · 🆕
 - [Alkatrész értékesítő / Raktáros](https://haszno.com/hu/allasok/kulso/703541) – Volvo Hungaria Kft. – Polgar · **81** · 🆕
-- [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Pannon Work Iskolaszövetkezet – Zala · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -1062,9 +1061,9 @@ Haszno Score: **85**/100
 
 ## Ni Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Raktári műszakvezető](https://haszno.com/hu/allasok/kulso/546190) – Debrecen · **73**
+- [Raktári műszakvezető](https://haszno.com/hu/allasok/kulso/546190) – Debrecen · **71**
 
 ## Nitrogenmuvek Zrt. (1)
 
@@ -1100,9 +1099,9 @@ Haszno Score: **78**/100
 
 ## Off Highway Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **81**
+- [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **79**
 
 ## Omterra (1)
 
@@ -1138,7 +1137,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **85**/100
 
-- [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Zala · **85** · 🆕
+- [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Zala · **85**
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **85**
 
 ## Pannonjob Kft. (1)
@@ -1547,6 +1546,6 @@ Haszno Score: **60**/100
 
 ## Zf Chassis Modules Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Logistics engineer](https://haszno.com/hu/allasok/kulso/546189) – Debrecen · **78**
+- [Logistics engineer](https://haszno.com/hu/allasok/kulso/546189) – Debrecen · **76**

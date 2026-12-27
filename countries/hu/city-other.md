@@ -134,7 +134,7 @@
 
 ## Balatonlelle (1)
 
-- [CNC gépkezelő és programozó ( Balatonlelle )](https://haszno.com/hu/allasok/kulso/703626) – Forum Plussz Kft. – Balatonlelle · **78** · 🆕
+- [CNC gépkezelő és programozó ( Balatonlelle )](https://haszno.com/hu/allasok/kulso/703626) – Forum Plussz Kft. – Balatonlelle · **78**
 
 ## Balatonmariafurdo (1)
 
@@ -695,7 +695,7 @@
 - [Mechanikus szerelő](https://haszno.com/hu/allasok/kulso/650777) – Kuka Hungaria Kft. – Fuzesgyarmat · **83**
 - [Gyártásfejlesztési mérnök gyakornok](https://haszno.com/hu/allasok/kulso/638761) – Mind-Diák Iskolaszövetkezet – Füzesgyarmat · **82**
 - [Villanyszerelő (Electrical operator 4)](https://haszno.com/hu/allasok/kulso/655419) – Kuka Systems GMBH Branch Office Paris – Füzesgyarmat · **84**
-- [Elektromos operátor (Electrical operator)](https://haszno.com/hu/allasok/kulso/638152) – Kuka Systems GMBH Branch Office Paris – Füzesgyarmat · **86**
+- [Elektromos operátor (Electrical operator)](https://haszno.com/hu/allasok/kulso/638152) – Kuka Systems GMBH Branch Office Paris – Füzesgyarmat · **81**
 - [HR Generalist](https://haszno.com/hu/allasok/kulso/572001) – Kuka Business Service Kft. – Fuzesgyarmat · **71**
 - [Épület-és gépkarbantartó](https://haszno.com/hu/allasok/kulso/484137) – Kuka Hungaria Kft. – Fuzesgyarmat · **81**
 - [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565143) – Mind-Diák Iskolaszövetkezet – Füzesgyarmat · **77**
@@ -707,7 +707,7 @@
 
 ## Gomba (1)
 
-- [Üzemviteli Operátor](https://haszno.com/hu/allasok/kulso/638155) – MOL Group – Gomba · **82**
+- [Üzemviteli Operátor](https://haszno.com/hu/allasok/kulso/638155) – MOL Group – Gomba · **77**
 
 ## Gonyu (1)
 
@@ -1106,7 +1106,7 @@
 ## Kornye (10)
 
 - [Épületkarbantartási koordinátor (Azonnali kezdéssel)](https://haszno.com/hu/allasok/kulso/687531) – Prohuman Zrt. – Kornye · **88**
-- [Csomagoló operátor](https://haszno.com/hu/allasok/kulso/638160) – Henkel – Környe · **80**
+- [Csomagoló operátor](https://haszno.com/hu/allasok/kulso/638160) – Henkel – Környe · **75**
 - [Csomagoló operátor](https://haszno.com/hu/allasok/kulso/634362) – Henkel – Környe · **80**
 - [Adminisztrációs diákmunka](https://haszno.com/hu/allasok/kulso/571909) – Pannon Work Iskolaszövetkezet – Kornye · **80**
 - [Adminisztratív diákmunka](https://haszno.com/hu/allasok/kulso/571910) – Pannon Work Iskolaszövetkezet – Kornye · **80**
@@ -1132,7 +1132,7 @@
 
 - [Higiéniai munkatárs - Körmend, Remetei Filep u. 2. (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644704) – Lidl – Körmend · **82**
 - [Bolti dolgozó - Körmend, Dr. Remetei Filep utca 2. (6 és 4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644078) – Lidl – Körmend · **84**
-- [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Egis Pharmaceuticals PLC – Körmend · **88**
+- [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Egis Pharmaceuticals PLC – Körmend · **83**
 - [Minőségirányító mérnök](https://haszno.com/hu/allasok/kulso/546304) – Egis Gyogyszergyar Zrt. – Kormend · **83**
 - [Üzletvezető-helyettes (Körmend) (f/m)](https://haszno.com/hu/allasok/kulso/491030) – Modivo Hungary Kft. – Kormend · **76**
 
@@ -1270,7 +1270,7 @@
 
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/585203) – Bardi Auto Zrt. – Mátészalka · **84**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/575354) – FrieslandCampina – Mátészalka · **73**
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – FrieslandCampina – Mátészalka · **78**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – FrieslandCampina – Mátészalka · **73**
 - [univerzális tanácsadó - Mátészalka](https://haszno.com/hu/allasok/kulso/442426) – K H Bank Zrt. – Mateszalka · **83**
 
 ## Mélykút (1)
@@ -1484,7 +1484,7 @@
 - [Irodai host/hostess Pápa](https://haszno.com/hu/allasok/kulso/641905) – Job Force Iskolaszövetkezet – Pápa · **83**
 - [Advanced Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/635299) – Yanfeng – Pápa · **74**
 - [Senior Industrial Engineer](https://haszno.com/hu/allasok/kulso/635298) – Yanfeng – Pápa · **71**
-- [Titkársági és földügyi ügyintéző](https://haszno.com/hu/allasok/kulso/546310) – Agromnia Holding Szövetkezet – Pápa · **78**
+- [Titkársági és földügyi ügyintéző](https://haszno.com/hu/allasok/kulso/546310) – Agromnia Holding Szövetkezet – Pápa · **76**
 - [Bolti eladó (Pápa)](https://haszno.com/hu/allasok/kulso/497706) – ALDI – Pápa · **77**
 - [HR ügyintéző](https://haszno.com/hu/allasok/kulso/358257) – Papai Vizmu Zrt. – Pápa · **70**
 
@@ -1706,7 +1706,7 @@
 
 ## Siófok (13)
 
-- [Likviditás és kockázatkezelő](https://haszno.com/hu/allasok/kulso/703624) – Fgsz Foldgazszallito Zrt. – Siófok · **81** · 🆕
+- [Likviditás és kockázatkezelő](https://haszno.com/hu/allasok/kulso/703624) – Fgsz Foldgazszallito Zrt. – Siófok · **81**
 - [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – MOL Group – Siófok · **82**
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641860) – Mav Palyamukodtetesi Zrt. – Siófok · **84**
 - [Beach Manager](https://haszno.com/hu/allasok/kulso/571941) – Plazs Nyar Kft. – Siófok · **76**
@@ -2074,7 +2074,7 @@
 
 ## Zala (1)
 
-- [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Pannon Work Iskolaszövetkezet – Zala · **85** · 🆕
+- [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Pannon Work Iskolaszövetkezet – Zala · **85**
 
 ## Zalakaros (1)
 

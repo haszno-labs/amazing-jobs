@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,220 open jobs · 1,607 companies · Haszno Score 73/100 · 🆕 65 new in 24 h
+5,218 open jobs · 1,606 companies · Haszno Score 73/100 · 🆕 64 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -424,9 +424,9 @@ Haszno Score: **86**/100
 
 ## Monetum Group AG (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Business Development / Sales](https://haszno.com/hu/allasok/kulso/183580) – remote · **70**
+- [Business Development / Sales](https://haszno.com/hu/allasok/kulso/183580) – remote · **73**
 
 ## MoneyGram (1)
 
@@ -3534,12 +3534,12 @@ Haszno Score: **79**/100
 - [Senior Contracts Manager](https://haszno.com/hu/allasok/kulso/569852) – Remote, Global · **80**
 - [Account Executive (ASEAN)](https://haszno.com/hu/allasok/kulso/569851) – Remote, Global · **86**
 - [Product Manager - Spark](https://haszno.com/hu/allasok/kulso/569850) – Remote, Global · **84**
-- [Product Manager - Administration &amp; Governance](https://haszno.com/hu/allasok/kulso/569849) – Remote, Global · **84**
-- [Software Engineer - AI Tooling Infrastructure](https://haszno.com/hu/allasok/kulso/569848) – Remote, Global · **82**
+- [Product Manager - Administration &amp; Governance](https://haszno.com/hu/allasok/kulso/569849) – Remote, Global · **79**
+- [Software Engineer - AI Tooling Infrastructure](https://haszno.com/hu/allasok/kulso/569848) – Remote, Global · **77**
 - [Engineering Productivity Engineer](https://haszno.com/hu/allasok/kulso/569847) – Remote, Global · **82**
 - [Legal Operations Specialist](https://haszno.com/hu/allasok/kulso/569846) – Remote, Global · **81**
 - [Developer Relations Engineer](https://haszno.com/hu/allasok/kulso/569845) – Remote, Global · **86**
-- [Data API Engineer](https://haszno.com/hu/allasok/kulso/569844) – Remote, Global · **79**
+- [Data API Engineer](https://haszno.com/hu/allasok/kulso/569844) – Remote, Global · **74**
 - [Engineering Manager - Realtime](https://haszno.com/hu/allasok/kulso/569843) – Remote, Global · **82**
 - [Senior Developer Relations, Twitter Brand Rep](https://haszno.com/hu/allasok/kulso/569842) – Remote, Global · **86**
 - [Storage Platform Engineer](https://haszno.com/hu/allasok/kulso/569841) – Remote, Global · **82**
@@ -5505,12 +5505,11 @@ Haszno Score: **60**/100
 
 - [Agentforce AI Maestro](https://haszno.com/hu/allasok/kulso/442657) – remote · **60**
 
-## Xentral ERP Software (2)
+## Xentral ERP Software (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
 - [Werkstudent (m/w/d) Customer Success Ops - Remote](https://haszno.com/hu/allasok/kulso/479978) – remote · **73**
-- [HR Business Partner (m/f/d)](https://haszno.com/hu/allasok/kulso/299786) – remote · **68**
 
 ## Xeratech Robotics (2)
 

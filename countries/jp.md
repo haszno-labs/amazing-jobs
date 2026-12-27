@@ -1,12 +1,13 @@
 # Japan – Japán
 
-42 open jobs · 26 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+43 open jobs · 27 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – GitLab – Japan · remote · **81** · 🆕
+- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738453) – Freightos – Japan · **73** · 🆕
 - [Business Unit Head, Japan](https://haszno.com/hu/allasok/kulso/737391) – BJAK – Japan · remote · **76** · 🆕
 
 ## Acquia, Inc. (1)
@@ -71,6 +72,12 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Senior Account Executive, Japan](https://haszno.com/hu/allasok/kulso/537575) – Japan · remote · **73**
+
+## Freightos (1)
+
+Haszno Score: **73**/100
+
+- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738453) – Japan · **73** · 🆕
 
 ## FunkyCorp (2)
 

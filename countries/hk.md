@@ -1,12 +1,13 @@
 # Hong Kong SAR China – Hongkong KKT
 
-23 open jobs · 11 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+24 open jobs · 12 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Head of Finance](https://haszno.com/hu/allasok/kulso/737373) – BJAK – Hong Kong SAR China · remote · **80** · 🆕
+- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738482) – Freightos – Hong Kong · **73** · 🆕
 - [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – OKX – Hong Kong, Hong Kong SAR · **83** · 🆕
 - [Business Unit Head, Hong Kong](https://haszno.com/hu/allasok/kulso/737436) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
 - [Business Unit Head - Travel FX App](https://haszno.com/hu/allasok/kulso/737439) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
@@ -55,6 +56,12 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Account Director](https://haszno.com/hu/allasok/kulso/652713) – Hong Kong · **70**
+
+## Freightos (1)
+
+Haszno Score: **73**/100
+
+- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738482) – Hong Kong · **73** · 🆕
 
 ## Madison Pearl (1)
 

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,619 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+4,617 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3522,12 +3522,11 @@ Haszno Score: **79**/100
 - [Financial Planner](https://haszno.com/hu/allasok/kulso/621344) – Harpenden · **78**
 - [Financial Planner](https://haszno.com/hu/allasok/kulso/620236) – London · **78**
 
-## Growth Partner &amp; Consultancy Limited (2)
+## Growth Partner &amp; Consultancy Limited (1)
 
 Haszno Score: **76**/100
 
 - [Senior Strategic Growth Partner](https://haszno.com/hu/allasok/kulso/492479) – United Kingdom · **76**
-- [Senior Account Manager](https://haszno.com/hu/allasok/kulso/489202) – United Kingdom · **76**
 
 ## GXO Logistics (10)
 
@@ -4201,10 +4200,10 @@ Haszno Score: **77**/100
 
 ## Impact HR (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Payroll Consultant](https://haszno.com/hu/allasok/kulso/643363) – United Kingdom · **73**
-- [HR Advisor](https://haszno.com/hu/allasok/kulso/638102) – United Kingdom · **73**
+- [HR Advisor](https://haszno.com/hu/allasok/kulso/638102) – United Kingdom · **68**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/626932) – United Kingdom · **68**
 
 ## IMPRESSION RECRUITMENT LIMITED (1)
@@ -4219,13 +4218,12 @@ Haszno Score: **67**/100
 
 - [Accounts Payable Clerk](https://haszno.com/hu/allasok/kulso/554710) – Oxford · **67**
 
-## Inizio (3)
+## Inizio (2)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
 - [Community Team Leader IV Nurse](https://haszno.com/hu/allasok/kulso/616266) – Birmingham · **82**
 - [Community Team Leader IV Nurse](https://haszno.com/hu/allasok/kulso/616193) – Coventry · **82**
-- [Scientific Director - Publications](https://haszno.com/hu/allasok/kulso/489222) – United Kingdom · **68**
 
 ## Insight Enterprises, Inc. (1)
 
@@ -4516,10 +4514,11 @@ Haszno Score: **73**/100
 
 - [Part Time Practice Bookkeeper](https://haszno.com/hu/allasok/kulso/617151) – Wokingham · **73**
 
-## JPMorganChase (1)
+## JPMorganChase (2)
 
 Haszno Score: **76**/100
 
+- [Sr. Lead Software Engineer - Python, AWS, AI](https://haszno.com/hu/allasok/kulso/738515) – Glasgow, Scotland, UK · **76**
 - [AIML Python Developer - Software Engineer III](https://haszno.com/hu/allasok/kulso/728438) – Glasgow, Scotland, UK · **76**
 
 ## Jump IT Recruitment Solutions Ltd (2)
@@ -6943,9 +6942,9 @@ Haszno Score: **79**/100
 
 ## PSI CRO (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Full stack .NET Developer (Data Management solutions)](https://haszno.com/hu/allasok/kulso/638108) – United Kingdom · **80**
+- [Full stack .NET Developer (Data Management solutions)](https://haszno.com/hu/allasok/kulso/638108) – United Kingdom · **75**
 - [Clinical Lead Project Manager](https://haszno.com/hu/allasok/kulso/622414) – United Kingdom · **75**
 
 ## Purchasing Professionals Ltd (1)

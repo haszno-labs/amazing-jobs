@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,619 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+4,617 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -598,12 +598,11 @@ Haszno Score: **76**/100
 - [Sales Support Administrator](https://haszno.com/hu/allasok/kulso/612205) – St. Mellons · **76**
 - [Client Relations Manager](https://haszno.com/hu/allasok/kulso/611292) – Yeovil · **76**
 
-## Runware (2)
+## Runware (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Compute Capacity Lead](https://haszno.com/hu/allasok/kulso/666384) – United Kingdom · **75**
-- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/489240) – United Kingdom · **68**
 
 ## Rutherford Briant (3)
 

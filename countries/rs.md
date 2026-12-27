@@ -1,11 +1,12 @@
 # Serbia – Szerbia
 
-1,877 open jobs · 1,139 companies · Haszno Score 60/100 · 🆕 2 new in 24 h
+1,878 open jobs · 1,139 companies · Haszno Score 60/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738414) – Mindrift – Serbia · **77** · 🆕
 - [Viša medicinska sestra/tehničar UKC...](https://haszno.com/hu/allasok/kulso/729612) – Partners &amp; Orka d.o.o. – Serbia · remote · **64** · 🆕
 - [Industrial Business Controller](https://haszno.com/hu/allasok/kulso/729611) – Streit Nova d.o.o. – Stara Pazova · **62** · 🆕
 
@@ -4109,10 +4110,11 @@ Haszno Score: **57**/100
 
 - [Šivač](https://haszno.com/hu/allasok/kulso/547408) – Beograd · **57**
 
-## Mindrift (2)
+## Mindrift (3)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738414) – Serbia · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/593049) – Serbia · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582833) – Serbia · **72**
 

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,966 open jobs · 2,623 companies · Haszno Score 73/100 · 🆕 159 new in 24 h
+11,964 open jobs · 2,621 companies · Haszno Score 73/100 · 🆕 147 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -362,8 +362,8 @@ Haszno Score: **76**/100
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/736499) – Malmö · **78** · 🆕
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/736498) – Malmö · **78** · 🆕
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/736496) – Stockholm · **78** · 🆕
-- [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/697591) – Stockholm · **78** · 🆕
-- [Tjäna 35 000 SEK/M](https://haszno.com/hu/allasok/kulso/697587) – Stockholm · **78** · 🆕
+- [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/697591) – Stockholm · **78**
+- [Tjäna 35 000 SEK/M](https://haszno.com/hu/allasok/kulso/697587) – Stockholm · **78**
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/697584) – Stockholm · **78** · 🆕
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695479) – Örebro · **78**
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695475) – Malmö · **78**
@@ -390,7 +390,7 @@ Haszno Score: **76**/100
 - [Tjäna 50 000 SEK/M](https://haszno.com/hu/allasok/kulso/540973) – Malmö · **71**
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/540971) – Malmö · **71**
 - [Tjäna 50 000 SEK/M](https://haszno.com/hu/allasok/kulso/540965) – Stockholm · **71**
-- [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/540958) – Stockholm · **73**
+- [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/540958) – Stockholm · **71**
 
 ## Ghali, Tahsin Farhan (1)
 
@@ -1810,7 +1810,7 @@ Haszno Score: **73**/100
 - [Sommartjänst\: Barceptionist](https://haszno.com/hu/allasok/kulso/701807) – Varberg · **73**
 - [Sommartjänst\: Gelato Severini](https://haszno.com/hu/allasok/kulso/701806) – Varberg · **73**
 - [Sommartjänst\: Servis &amp; runner](https://haszno.com/hu/allasok/kulso/701804) – Varberg · **73**
-- [Sommartjänst\: Driftsansvarig](https://haszno.com/hu/allasok/kulso/540959) – Varberg · **78**
+- [Sommartjänst\: Driftsansvarig](https://haszno.com/hu/allasok/kulso/540959) – Varberg · **76**
 
 ## Hovdegruppens Fika AB (1)
 
@@ -3443,9 +3443,9 @@ Haszno Score: **69**/100
 
 ## Karlsson, Karl Bertil (1)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
-- [Fastighetsskötsel, utveckling och underhåll](https://haszno.com/hu/allasok/kulso/540954) – Nordmaling · **57**
+- [Fastighetsskötsel, utveckling och underhåll](https://haszno.com/hu/allasok/kulso/540954) – Nordmaling · **55**
 
 ## Karlstads Energi Aktiebolag (3)
 

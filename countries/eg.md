@@ -1,6 +1,6 @@
 # Egypt – Egyiptom
 
-20 open jobs · 18 companies · Haszno Score 70/100
+20 open jobs · 18 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,9 +43,9 @@ Haszno Score: **65**/100
 
 ## DigiHyre (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Senior E-Commerce Marketing Manager (German Speaking, Remote)](https://haszno.com/hu/allasok/kulso/652712) – Egypt · **70**
+- [Senior E-Commerce Marketing Manager (German Speaking, Remote)](https://haszno.com/hu/allasok/kulso/652712) – Egypt · **73**
 
 ## Docusign (2)
 

@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-104 open jobs · 64 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -319,12 +319,6 @@ Haszno Score: **78**/100
 Haszno Score: **83**/100
 
 - [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/737408) – Australia · remote · **83** · 🆕
-
-## Rimini Street, Inc (1)
-
-Haszno Score: **76**/100
-
-- [Sr. Solution Engineer, AMS](https://haszno.com/hu/allasok/kulso/489305) – Australia · **76**
 
 ## Scale-X Solutions (2)
 

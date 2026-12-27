@@ -10,9 +10,9 @@
 
 ## ABB (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **82**
+- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **77**
 
 ## Acps Automotive Kft. (1)
 

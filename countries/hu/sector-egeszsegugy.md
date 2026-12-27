@@ -212,9 +212,9 @@ Haszno Score: **76**/100
 
 ## Egis Pharmaceuticals PLC (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Körmend · **88**
+- [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Körmend · **83**
 
 ## Észak-Pesti Centrumkórház-Honvédkórház (2)
 

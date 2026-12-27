@@ -1,14 +1,13 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-226 open jobs · 159 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+226 open jobs · 159 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Schaeffler – Debrecen · **82** · 🆕
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703528) – Kisalfoldi Mg Zrt. – Nagyszentjanos · **81** · 🆕
-- [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Smart Grid Solutions Kft. – Székesfehérvár · **78** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -805,7 +804,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Székesfehérvár · **78** · 🆕
+- [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Székesfehérvár · **78**
 
 ## Sodexo Services Kft. (1)
 

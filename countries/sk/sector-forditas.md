@@ -1,15 +1,14 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-36 open jobs · 23 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+36 open jobs · 23 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/721569) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/706774) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/706775) – Mindrift – Slovakia · remote · **78** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/706776) – Mindrift – Slovakia · remote · **78** · 🆕
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -80,7 +79,7 @@ Haszno Score: **69**/100
 Haszno Score: **78**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/721569) – Slovakia · remote · **78** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/706776) – Slovakia · remote · **78** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/706776) – Slovakia · remote · **78**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/706775) – Slovakia · remote · **78** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/706774) – Slovakia · remote · **78** · 🆕
 

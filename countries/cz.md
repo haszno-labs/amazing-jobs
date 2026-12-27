@@ -1,14 +1,16 @@
 # Czechia – Csehország
 
-7,629 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+7,631 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Senior Full-stack Developer (TypeScript/Node.JS) - Webcams](https://haszno.com/hu/allasok/kulso/736487) – Windy.com – Praha · **69** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738385) – Mindrift – Czechia · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738401) – Mindrift – Czechia · **77** · 🆕
 - [Procesní inženýr pro automatizaci](https://haszno.com/hu/allasok/kulso/735338) – ManpowerGroup s.r.o. – Kraj Vysočina · **84** · 🆕
 - [Seřizovač/ka \| mzda 43 800 - 52 500 Kč \| náb. příspěvek 60 000 Kč](https://haszno.com/hu/allasok/kulso/735337) – HOFMANN WIZARD s.r.o. – Jihlava · **84** · 🆕
 

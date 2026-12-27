@@ -1,11 +1,13 @@
 # Türkiye – Törökország
 
-18 open jobs · 10 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+20 open jobs · 11 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Senior Marketing &amp; Launch Lead, German Speaking (D2C E-Commerce)](https://haszno.com/hu/allasok/kulso/738383) – DigiHyre – Turkey · **73** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738447) – Mindrift – Turkey · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Mindrift – Turkey · **77** · 🆕
 
 ## Bentego (1)
@@ -25,6 +27,12 @@ Haszno Score: **72**/100
 Haszno Score: **72**/100
 
 - [100% Home Office Nederlandstalige Klantadviseur - Inbound vanuit Antalya](https://haszno.com/hu/allasok/kulso/609489) – Turkey · **72**
+
+## DigiHyre (1)
+
+Haszno Score: **73**/100
+
+- [Senior Marketing &amp; Launch Lead, German Speaking (D2C E-Commerce)](https://haszno.com/hu/allasok/kulso/738383) – Turkey · **73** · 🆕
 
 ## EverAI (3)
 
@@ -52,10 +60,11 @@ Haszno Score: **74**/100
 
 - [Senior AI/LLM Engineer (Python) - Remote](https://haszno.com/hu/allasok/kulso/655970) – Istanbul, Türkiye · remote · **74**
 
-## Mindrift (4)
+## Mindrift (5)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738447) – Turkey · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Turkey · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **72**

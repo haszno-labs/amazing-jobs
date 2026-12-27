@@ -468,10 +468,10 @@ Haszno Score: **78**/100
 
 ## FrieslandCampina (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/575354) – Mátészalka · **73**
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – Mátészalka · **78**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – Mátészalka · **73**
 
 ## Fuyao Glass Eastern Europe Kft. (1)
 
@@ -542,9 +542,9 @@ Haszno Score: **75**/100
 
 ## Henkel (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Csomagoló operátor](https://haszno.com/hu/allasok/kulso/638160) – Környe · **80**
+- [Csomagoló operátor](https://haszno.com/hu/allasok/kulso/638160) – Környe · **75**
 - [Csomagoló operátor](https://haszno.com/hu/allasok/kulso/634362) – Környe · **80**
 
 ## Hm Arzenal Zrt. (1)
@@ -647,9 +647,9 @@ Haszno Score: **76**/100
 
 ## Kuka Systems GMBH Branch Office Paris (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Elektromos operátor (Electrical operator)](https://haszno.com/hu/allasok/kulso/638152) – Füzesgyarmat · **86**
+- [Elektromos operátor (Electrical operator)](https://haszno.com/hu/allasok/kulso/638152) – Füzesgyarmat · **81**
 
 ## Kurz Plast Kft. (1)
 
@@ -796,9 +796,9 @@ Haszno Score: **72**/100
 
 ## MOL Group (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Üzemviteli Operátor](https://haszno.com/hu/allasok/kulso/638155) – Gomba · **82**
+- [Üzemviteli Operátor](https://haszno.com/hu/allasok/kulso/638155) – Gomba · **77**
 
 ## Mossbau Építőipari Kft. (1)
 
@@ -1282,10 +1282,10 @@ Haszno Score: **78**/100
 
 ## wherewework Jobs (2)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Motorsori gépbeállító /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/638161) – Miskolc · **84**
-- [CNC operátor - Servocom terület](https://haszno.com/hu/allasok/kulso/638158) – Maklár · **84**
+- [Motorsori gépbeállító /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/638161) – Miskolc · **79**
+- [CNC operátor - Servocom terület](https://haszno.com/hu/allasok/kulso/638158) – Maklár · **79**
 
 ## Ziehl Abegg Kft. (1)
 

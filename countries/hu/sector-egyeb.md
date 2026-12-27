@@ -1,20 +1,19 @@
 # Other – Egyéb · Hungary – Magyarország
 
-162 open jobs · 100 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+163 open jobs · 100 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Spanish/Portuguese Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/738166) – EPTA GROUP – Budapest · **76** · 🆕
 - [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Agromilk Co. ltd. – Székesfehérvár · **85** · 🆕
-- [Scandinavian (Swedish, Norwegian, Danish, Finnish) Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/734136) – EPTA GROUP – Budapest · **74** · 🆕
-- [Internship Future Opportunities](https://haszno.com/hu/allasok/kulso/734135) – EPTA GROUP – Budapest · **74** · 🆕
+- [Internship Future Opportunities](https://haszno.com/hu/allasok/kulso/734135) – EPTA GROUP – Budapest · **76** · 🆕
 - [Ausbildung zum Werkzeugmechaniker (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/713968) – Schmitt + Meissner GmbH – Dömös · **78** · 🆕
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Mav Palyamukodtetesi Zrt. – Veroce · **88** · 🆕
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Mav Palyamukodtetesi Zrt. – Vacratot · **88** · 🆕
 - [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Mav Palyamukodtetesi Zrt. – Tokod · **88** · 🆕
 - [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Schaeffler – Debrecen · **78** · 🆕
-- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Thermo Fisher Scientific – Hungary · **72** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -24,9 +23,9 @@ Haszno Score: **62**/100
 
 ## ABB (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **82**
+- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **77**
 
 ## Action Gérontologique (2)
 
@@ -265,12 +264,13 @@ Haszno Score: **75**/100
 
 - [Gazdasági munkatárs](https://haszno.com/hu/allasok/kulso/548158) – Hungary · **75**
 
-## EPTA GROUP (2)
+## EPTA GROUP (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Scandinavian (Swedish, Norwegian, Danish, Finnish) Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/734136) – Budapest · **74** · 🆕
-- [Internship Future Opportunities](https://haszno.com/hu/allasok/kulso/734135) – Budapest · **74** · 🆕
+- [Spanish/Portuguese Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/738166) – Budapest · **76** · 🆕
+- [Scandinavian (Swedish, Norwegian, Danish, Finnish) Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/734136) – Budapest · **76**
+- [Internship Future Opportunities](https://haszno.com/hu/allasok/kulso/734135) – Budapest · **76** · 🆕
 
 ## Farkasgyepűi Tüdőgyógyintézet (1)
 
@@ -626,7 +626,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **72**/100
 
-- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **72** · 🆕
+- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **72**
 
 ## Tiszasas Községi Önkormányzat (1)
 

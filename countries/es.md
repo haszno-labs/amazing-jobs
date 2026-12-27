@@ -1,13 +1,16 @@
 # Spain – Spanyolország
 
-234 open jobs · 112 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+233 open jobs · 110 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Docente de Plan de Empresa y Emprendimiento-Online](https://haszno.com/hu/allasok/kulso/738355) – Grupo Euroformac – Spain · **73** · 🆕
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Mindrift – Spain · **77** · 🆕
 - [GRC Engineer](https://haszno.com/hu/allasok/kulso/737166) – Fever – Spain · remote · **80** · 🆕
 - [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/737168) – Fever – Spain · remote · **78** · 🆕
+- [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/738481) – Checkmarx – Spain · **73** · 🆕
 - [Senior Data Analyst (Customer Success Operations)](https://haszno.com/hu/allasok/kulso/737179) – Docplanner – Spain · remote · **80** · 🆕
 - [AI Automation Engineer (m/w) - Agentic AI &amp; Workflow &amp; Automation](https://haszno.com/hu/allasok/kulso/709955) – RIB Software – Madrid, Community of Madrid, Spain · remote · **71** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Mindrift – Spain · **77** · 🆕
@@ -94,12 +97,6 @@ Haszno Score: **73**/100
 
 - [Information Security &amp; GRC Consultant](https://haszno.com/hu/allasok/kulso/533960) – Spain · **73**
 
-## BeiGene (1)
-
-Haszno Score: **70**/100
-
-- [Senior Manager, Business Analytics &amp; Insights](https://haszno.com/hu/allasok/kulso/489162) – Spain · **70**
-
 ## BeyondTrust (1)
 
 Haszno Score: **65**/100
@@ -117,6 +114,12 @@ Haszno Score: **74**/100
 Haszno Score: **80**/100
 
 - [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Madrid, Community of Madrid, Spain · remote · **80**
+
+## Checkmarx (1)
+
+Haszno Score: **73**/100
+
+- [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/738481) – Spain · **73** · 🆕
 
 ## Client Server (2)
 
@@ -230,12 +233,11 @@ Haszno Score: **65**/100
 
 - [Software Engineer (NodeJS)](https://haszno.com/hu/allasok/kulso/509190) – Spain · **65**
 
-## Experience IT (2)
+## Experience IT (1)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Ingeniero/a DevOps Junior. 100% Remoto. Inglés B2](https://haszno.com/hu/allasok/kulso/602855) – Spain · **70**
-- [Consultor/a SAP S/4HANA EAM \| PM. Remoto](https://haszno.com/hu/allasok/kulso/489248) – Spain · **68**
 
 ## Falcon Funded (1)
 
@@ -270,10 +272,10 @@ Haszno Score: **73**/100
 
 ## Fusion Consulting (4)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Spain · **77**
-- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/638148) – Spain · **77**
+- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/638148) – Spain · **72**
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/627013) – Spain · **72**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Spain · **72**
 
@@ -298,11 +300,12 @@ Haszno Score: **75**/100
 - [Staff AI Engineer, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/591142) – Spain · remote · **78**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/491732) – Spain · remote · **71**
 
-## Grupo Euroformac (1)
+## Grupo Euroformac (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Docente de Emprendimiento y Elaboración de Planes de Empresa – Aula Virtual](https://haszno.com/hu/allasok/kulso/697316) – Spain · **70**
+- [Docente de Plan de Empresa y Emprendimiento-Online](https://haszno.com/hu/allasok/kulso/738355) – Spain · **73** · 🆕
+- [Docente de Emprendimiento y Elaboración de Planes de Empresa – Aula Virtual](https://haszno.com/hu/allasok/kulso/697316) – Spain · **73**
 
 ## Grupo NS (2)
 
@@ -323,12 +326,6 @@ Haszno Score: **78**/100
 
 - [Senior Machine Learning Engineer, Pricing &amp; Customization](https://haszno.com/hu/allasok/kulso/620936) – Spain · remote · **78**
 
-## Humaneva Group (1)
-
-Haszno Score: **68**/100
-
-- [Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/489137) – Spain · **68**
-
 ## IBER - CARGO, spol. s r.o. (1)
 
 Haszno Score: **60**/100
@@ -344,9 +341,9 @@ Haszno Score: **74**/100
 
 ## Inetum (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Consultor/a Senior SAP EWM](https://haszno.com/hu/allasok/kulso/602926) – Spain · **70**
+- [Consultor/a Senior SAP EWM](https://haszno.com/hu/allasok/kulso/602926) – Spain · **72**
 
 ## Initium Software (2)
 
@@ -389,10 +386,10 @@ Haszno Score: **70**/100
 
 ## knowmad mood (5)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Java Software Developer + Inglés (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/638066) – Spain · **77**
-- [AWS Cloud Operations Engineer (100% Remoto)](https://haszno.com/hu/allasok/kulso/638056) – Spain · **77**
+- [Java Software Developer + Inglés (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/638066) – Spain · **72**
+- [AWS Cloud Operations Engineer (100% Remoto)](https://haszno.com/hu/allasok/kulso/638056) – Spain · **72**
 - [Java Software Engineer (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/517247) – Spain · **70**
 - [Principal Architect + IA Generativa (100% Remoto)](https://haszno.com/hu/allasok/kulso/513216) – Spain · **70**
 - [Junior Java Developer + IA \| 100% Remoto](https://haszno.com/hu/allasok/kulso/504791) – Spain · **70**
@@ -427,10 +424,11 @@ Haszno Score: **70**/100
 
 - [\#6 - NYB - Infrastructure SME](https://haszno.com/hu/allasok/kulso/647892) – Spain · **70**
 
-## Mindrift (5)
+## Mindrift (6)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Spain · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Spain · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **72**
@@ -525,10 +523,10 @@ Haszno Score: **85**/100
 
 ## Productive Playhouse (3)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Spain · **77**
-- [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **77**
+- [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Spain · **72**
+- [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **72**
 - [Bilingual Project Contributor (Galician / English)](https://haszno.com/hu/allasok/kulso/551547) – Spain · **72**
 
 ## PSI CRO (1)
@@ -585,9 +583,9 @@ Haszno Score: **66**/100
 
 ## SCI Serviclients (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Programador Senior Java - Teletrabajo](https://haszno.com/hu/allasok/kulso/638092) – Spain · **70**
+- [Programador Senior Java - Teletrabajo](https://haszno.com/hu/allasok/kulso/638092) – Spain · **65**
 
 ## SDG Group (1)
 
@@ -770,12 +768,6 @@ Haszno Score: **73**/100
 Haszno Score: **67**/100
 
 - [Ingenierx IA](https://haszno.com/hu/allasok/kulso/639771) – Vigo, Galicia, Spain · **67**
-
-## Volga Partners (1)
-
-Haszno Score: **70**/100
-
-- [AI Performance Evaluator, Film, Theatre &amp; Animation \| French Language Expertise](https://haszno.com/hu/allasok/kulso/489198) – Spain · **70**
 
 ## Wellhub (2)
 

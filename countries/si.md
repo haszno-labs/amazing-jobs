@@ -151,9 +151,9 @@ Haszno Score: **57**/100
 
 ## Danfoss (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [AI Developer, Agents](https://haszno.com/hu/allasok/kulso/595893) – Ljubljana, Slovenia · **78**
+- [AI Developer, Agents](https://haszno.com/hu/allasok/kulso/595893) – Ljubljana, Slovenia · **73**
 
 ## DOBRODEJ d.o.o. (1)
 

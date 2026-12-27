@@ -1,12 +1,13 @@
 # France – Franciaország
 
-707 open jobs · 91 companies · Haszno Score 74/100 · 🆕 17 new in 24 h
+707 open jobs · 91 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – Ping Identity – France · remote · **82** · 🆕
+- [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – SEIDOR – France · **77** · 🆕
 - [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Coexya – Paris, Île-de-France, France · **76** · 🆕
 - [Collection Group Manager – Men's Leather Goods &amp;…](https://haszno.com/hu/allasok/kulso/710136) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
 - [STAGE-E-commerce Experience Project Assistant- Septembre…](https://haszno.com/hu/allasok/kulso/710137) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
@@ -145,12 +146,11 @@ Haszno Score: **76**/100
 
 - [Business Consultant](https://haszno.com/hu/allasok/kulso/513253) – France · **76**
 
-## Cloud Software Group (2)
+## Cloud Software Group (1)
 
 Haszno Score: **68**/100
 
 - [Principal Application Development Engineer](https://haszno.com/hu/allasok/kulso/521289) – France · **68**
-- [Senior Education Content Developer](https://haszno.com/hu/allasok/kulso/489312) – France · **68**
 
 ## Codex (1)
 
@@ -259,9 +259,9 @@ Haszno Score: **76**/100
 
 ## Fusion Consulting (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638093) – France · **77**
+- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638093) – France · **72**
 
 ## Galadrim (1)
 
@@ -341,9 +341,9 @@ Haszno Score: **72**/100
 
 ## Intuitive (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **73**
+- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **68**
 
 ## IR&amp;L Cloud Store (1)
 
@@ -642,11 +642,11 @@ Haszno Score: **76**/100
 
 ## Nabla (6)
 
-Haszno Score: **87**/100
+Haszno Score: **85**/100
 
 - [Senior back-end engineer](https://haszno.com/hu/allasok/kulso/518898) – Paris office · remote · **92**
-- [Sales Development Representative, SMB &amp; Primary Care - France](https://haszno.com/hu/allasok/kulso/198431) – Paris · **87**
-- [Customer Success Specialist - France](https://haszno.com/hu/allasok/kulso/198430) – Paris · **87**
+- [Sales Development Representative, SMB &amp; Primary Care - France](https://haszno.com/hu/allasok/kulso/198431) – Paris · **83**
+- [Customer Success Specialist - France](https://haszno.com/hu/allasok/kulso/198430) – Paris · **83**
 - [Marketing GTM France - Internship](https://haszno.com/hu/allasok/kulso/198429) – Paris office · **83**
 - [Senior full stack engineer](https://haszno.com/hu/allasok/kulso/162205) – Paris office, Paris · remote · **87**
 - [Senior Application Security Engineer](https://haszno.com/hu/allasok/kulso/162204) – Paris office, France\: Remote · **84**
@@ -1053,10 +1053,11 @@ Haszno Score: **65**/100
 
 - [Responsable Architecture &amp; Coordination Workato (F/H)](https://haszno.com/hu/allasok/kulso/496443) – France · **65**
 
-## SEIDOR (6)
+## SEIDOR (7)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – France · **77** · 🆕
 - [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – France · **77** · 🆕
 - [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – France · **77**
 - [Developer](https://haszno.com/hu/allasok/kulso/521346) – France · **70**

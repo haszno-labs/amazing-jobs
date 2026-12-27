@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-558 open jobs · 344 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+558 open jobs · 344 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [IRÁNYÍTÁSTECHNIKAI SZERELÉSVEZETŐ](https://haszno.com/hu/allasok/kulso/727287) – SCADA GROUP – Nagyhegyes · **70** · 🆕
 - [SUPERVISOR](https://haszno.com/hu/allasok/kulso/723943) – AutoZone – Tab · **72** · 🆕
@@ -13,7 +13,6 @@
 - [Senior Analyst Internal Controls (F/M/X)](https://haszno.com/hu/allasok/kulso/710612) – Mondelēz International – Budapest · **84** · 🆕
 - [Order Manager Trainee](https://haszno.com/hu/allasok/kulso/708149) – Omterra – Budapest · **82** · 🆕
 - [CRM Menedzser](https://haszno.com/hu/allasok/kulso/703489) – Processhunt Kft. – Pest · **83** · 🆕
-- [Lease Administration Analyst](https://haszno.com/hu/allasok/kulso/696532) – Cushman Wakefield Kft. – Budapest · **82** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -443,7 +442,7 @@ Haszno Score: **65**/100
 Haszno Score: **78**/100
 
 - [Lease Abstraction Senior Analyst (1 day per week in the office](https://haszno.com/hu/allasok/kulso/708142) – Budapest · **82**
-- [Lease Administration Analyst](https://haszno.com/hu/allasok/kulso/696532) – Budapest · **82** · 🆕
+- [Lease Administration Analyst](https://haszno.com/hu/allasok/kulso/696532) – Budapest · **82**
 - [Data &amp; Transformation Project Manager, EMEA (French Language)](https://haszno.com/hu/allasok/kulso/650705) – Hungary · **77**
 - [AP/AR Analyst (Junior to Senior) - (1 day per week in the office)](https://haszno.com/hu/allasok/kulso/575346) – Budapest · **77**
 - [Workplace Analyst - Client Delivery](https://haszno.com/hu/allasok/kulso/515917) – Hungary · **70**
@@ -636,9 +635,9 @@ Haszno Score: **78**/100
 
 ## Eszfk Nonprofit Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Üzleti elemző](https://haszno.com/hu/allasok/kulso/572014) – Budapest · **78**
+- [Üzleti elemző](https://haszno.com/hu/allasok/kulso/572014) – Budapest · **76**
 
 ## Eth Erd és Tersege Hulladekkezelesi Nonprofit Kft. (1)
 

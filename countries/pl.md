@@ -1,11 +1,14 @@
 # Poland – Lengyelország
 
-676 open jobs · 98 companies · Haszno Score 73/100 · 🆕 77 new in 24 h
+676 open jobs · 97 companies · Haszno Score 73/100 · 🆕 80 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (77)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (80)
 
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738381) – Mindrift – Poland · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738425) – Mindrift – Poland · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738489) – Mindrift – Poland · **77** · 🆕
 - [Product Manager - Product Catalog](https://haszno.com/hu/allasok/kulso/717447) – Allegro – Polonia · **74** · 🆕
 - [Assistant VIP Relationship Manager](https://haszno.com/hu/allasok/kulso/737181) – OKX – Poland · remote · **81** · 🆕
 - [Korepetytor / nauczyciel angielskiego – praca zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707452) – Tus Media Poland – Poland · **75** · 🆕
@@ -43,10 +46,7 @@
 - [Nauczyciel biologii - praca zdalna dodatkowa / korepetycje online](https://haszno.com/hu/allasok/kulso/707490) – Tus Media Poland – Poland · **75** · 🆕
 - [Nauczyciel języka chińskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707491) – Tus Media Poland – Poland · **75** · 🆕
 - [Nauczyciel języka japońskiego - praca zdalna / dobre stawki](https://haszno.com/hu/allasok/kulso/707493) – Tus Media Poland – Poland · **75** · 🆕
-- [Trener komunikacji / nauczyciel rozwoju umiejętności komunikacyjnych / praca onl](https://haszno.com/hu/allasok/kulso/707492) – Tus Media Poland – Poland · **75** · 🆕
-- [Korepetytor historii - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707495) – Tus Media Poland – Poland · **75** · 🆕
-- [Nauczyciel / Korepetytor filmu i produkcji audiowizualnej](https://haszno.com/hu/allasok/kulso/707494) – Tus Media Poland – Poland · **75** · 🆕
-- … 37 more, marked 🆕 in the company list (all parts)
+- … 40 more, marked 🆕 in the company list (all parts)
 
 ## Affirm (1)
 
@@ -54,7 +54,7 @@ Haszno Score: **70**/100
 
 - [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/496435) – Poland · **70**
 
-## Akamai Technologies (22)
+## Akamai Technologies (21)
 
 Haszno Score: **72**/100
 
@@ -79,7 +79,6 @@ Haszno Score: **72**/100
 - [Engineering Manager - Remote - Poland](https://haszno.com/hu/allasok/kulso/573466) – Poland · **72**
 - [Network Engineer II - Remote/Poland](https://haszno.com/hu/allasok/kulso/573429) – Poland · **72**
 - [Technical Account Manager](https://haszno.com/hu/allasok/kulso/500805) – Poland · **70**
-- [Senior Strategy &amp; Operations Analyst](https://haszno.com/hu/allasok/kulso/489238) – Poland · **70**
 
 ## Alimentiv (2)
 
@@ -332,12 +331,6 @@ Haszno Score: **72**/100
 
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631260) – Poland · **72**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582818) – Poland · **72**
-
-## GE Vernova (1)
-
-Haszno Score: **70**/100
-
-- [Senior Application Engineer](https://haszno.com/hu/allasok/kulso/489281) – Poland · **70**
 
 ## GitLab (6)
 
@@ -693,10 +686,13 @@ Haszno Score: **70**/100
 - [Strategic Partnerships Director](https://haszno.com/hu/allasok/kulso/573488) – Poland · **70**
 - [Sales/Account Executive](https://haszno.com/hu/allasok/kulso/573463) – Poland · **70**
 
-## Mindrift (1)
+## Mindrift (4)
 
-Haszno Score: **72**/100
+Haszno Score: **76**/100
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738489) – Poland · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738425) – Poland · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738381) – Poland · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551506) – Poland · **72**
 
 ## Mirek s.r.o. (1)
@@ -1028,12 +1024,11 @@ Haszno Score: **71**/100
 - [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **73**
 - [Software Quality Engineer](https://haszno.com/hu/allasok/kulso/626924) – Poland · **68**
 
-## Sport Alliance GmbH (2)
+## Sport Alliance GmbH (1)
 
 Haszno Score: **76**/100
 
 - [Senior Backend Software Engineer – Stripe POS Integration (m/f/d)](https://haszno.com/hu/allasok/kulso/521258) – Poland · **76**
-- [Collections Specialist (m/f/d)](https://haszno.com/hu/allasok/kulso/489132) – Poland · **76**
 
 ## Spyrosoft Ltd (2)
 
@@ -1056,9 +1051,9 @@ Haszno Score: **73**/100
 
 ## Strada (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Payroll Service Manager UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/638143) – Poland · **80**
+- [Payroll Service Manager UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/638143) – Poland · **75**
 - [Junior HR &amp; Payroll Specialist (Swiss Payroll)](https://haszno.com/hu/allasok/kulso/631336) – Poland · **75**
 
 ## Surventis Surface Treatment Hungária Kft., organizačná zložka (2)

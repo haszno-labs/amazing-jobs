@@ -1,11 +1,14 @@
 # Chile
 
-21 open jobs · 14 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+23 open jobs · 14 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Asistente Reclutamiento y Selección Reemplazo Remoto](https://haszno.com/hu/allasok/kulso/738389) – Pick Up Consultores SPA – Chile · **73** · 🆕
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738437) – Mindrift – Chile · **77** · 🆕
+- [Monitora o Monitor de Cámaras](https://haszno.com/hu/allasok/kulso/738483) – Logística S.A. – Chile · **70** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707398) – Mindrift – Chile · **77** · 🆕
 
 ## BairesDev (1)
@@ -34,12 +37,6 @@ Haszno Score: **61**/100
 
 - [Desarrolladores/as Full Stack - Python/CodeGPT](https://haszno.com/hu/allasok/kulso/523519) – Chile · **61**
 
-## Fundación de Beneficencia Hogar de Cristo (1)
-
-Haszno Score: **65**/100
-
-- [Psicologo en practica reclutamiento y seleccion - Teletrabajo](https://haszno.com/hu/allasok/kulso/489224) – Chile · **65**
-
 ## GEA Internacional (1)
 
 Haszno Score: **77**/100
@@ -60,10 +57,17 @@ Haszno Score: **75**/100
 
 - [HR Specialist](https://haszno.com/hu/allasok/kulso/662116) – Chile · **75**
 
-## Mindrift (4)
+## Logística S.A. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
+- [Monitora o Monitor de Cámaras](https://haszno.com/hu/allasok/kulso/738483) – Chile · **70** · 🆕
+
+## Mindrift (5)
+
+Haszno Score: **74**/100
+
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738437) – Chile · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707398) – Chile · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573392) – Chile · **72**
@@ -75,11 +79,12 @@ Haszno Score: **74**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/652410) – Santiago, Santiago Metropolitan Region, Chile · remote · **74**
 
-## Pick Up Consultores SPA (1)
+## Pick Up Consultores SPA (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Asistente Reclutamiento y Selección Reemplazo Vacaciones - Remoto Teletrabajo](https://haszno.com/hu/allasok/kulso/697390) – Chile · **70**
+- [Asistente Reclutamiento y Selección Reemplazo Remoto](https://haszno.com/hu/allasok/kulso/738389) – Chile · **73** · 🆕
+- [Asistente Reclutamiento y Selección Reemplazo Vacaciones - Remoto Teletrabajo](https://haszno.com/hu/allasok/kulso/697390) – Chile · **73**
 
 ## Rebootmonkey (1)
 

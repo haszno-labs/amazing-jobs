@@ -1,12 +1,13 @@
 # Croatia – Horvátország
 
-9 open jobs · 9 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+10 open jobs · 9 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/735211) – Canonical – Zagreb, Croatia · remote · **79** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738356) – Mindrift – Croatia · **77** · 🆕
 
 ## Canonical (1)
 
@@ -26,10 +27,11 @@ Haszno Score: **70**/100
 
 - [QA Tester\: Test Real Apps, Flexible Hours](https://haszno.com/hu/allasok/kulso/598426) – Croatia · **70**
 
-## Mindrift (1)
+## Mindrift (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738356) – Croatia · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/582831) – Croatia · **72**
 
 ## Newfire Global Partners (1)

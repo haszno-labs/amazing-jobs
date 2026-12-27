@@ -1,11 +1,15 @@
 # Portugal – Portugália
 
-71 open jobs · 46 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+75 open jobs · 46 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Inetum – Lisboa, Lisbon, Portugal · remote · **82** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738392) – Mindrift – Portugal · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738405) – Mindrift – Portugal · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738468) – Mindrift – Portugal · **77** · 🆕
 - [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/723827) – TAP Air Portugal – Portugalia · **64** · 🆕
 - [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Imaginary Cloud – Portugal · **75** · 🆕
 
@@ -151,9 +155,9 @@ Haszno Score: **77**/100
 
 ## Fusion Consulting (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Portugal · **77**
+- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Portugal · **72**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **72**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/598425) – Portugal · **72**
 
@@ -172,9 +176,9 @@ Haszno Score: **73**/100
 
 ## HAVI (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/538711) – Portugal · remote · **68**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/538711) – Portugal · remote · **66**
 
 ## ICON (1)
 
@@ -189,12 +193,13 @@ Haszno Score: **72**/100
 - [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Portugal · **75** · 🆕
 - [Senior Kotlin Back-End Developer](https://haszno.com/hu/allasok/kulso/509199) – Portugal · **68**
 
-## Inetum (2)
+## Inetum (3)
 
-Haszno Score: **69**/100
+Haszno Score: **75**/100
 
-- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **70**
-- [SharePoint / Microsoft 365 Consultant](https://haszno.com/hu/allasok/kulso/496634) – Portugal · **68**
+- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Lisboa, Lisbon, Portugal · remote · **82** · 🆕
+- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **72**
+- [SharePoint / Microsoft 365 Consultant](https://haszno.com/hu/allasok/kulso/496634) – Portugal · **70**
 
 ## Job Traveler (1)
 
@@ -221,10 +226,13 @@ Haszno Score: **71**/100
 
 - [Engenheiro Agrónomo (M/F)](https://haszno.com/hu/allasok/kulso/504925) – Portugal · **71**
 
-## Mindrift (1)
+## Mindrift (4)
 
-Haszno Score: **72**/100
+Haszno Score: **76**/100
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738468) – Portugal · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738405) – Portugal · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738392) – Portugal · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Portugal · **72**
 
 ## Movilges (1)

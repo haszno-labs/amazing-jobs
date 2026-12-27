@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,629 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+7,631 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6071,10 +6071,12 @@ Haszno Score: **65**/100
 - [Head of Sales &amp; Marketing (e-commerce)](https://haszno.com/hu/allasok/kulso/545514) – Brno · **60**
 - [Seniorní obchodník pro B2B \| Pomáhej zavedeným firmám získat náskok proti konkurenci 🚀](https://haszno.com/hu/allasok/kulso/543287) – Brno · **69**
 
-## Mindrift (2)
+## Mindrift (4)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738401) – Czechia · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738385) – Czechia · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697415) – Czechia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593052) – Czechia · **72**
 
@@ -6410,10 +6412,10 @@ Haszno Score: **47**/100
 
 ## Monixa (2)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [AI Implementation Engineer – LLM, RAG &amp; Agents](https://haszno.com/hu/allasok/kulso/544622) – Praha · **67**
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/544621) – Praha · **69**
+- [AI Implementation Engineer – LLM, RAG &amp; Agents](https://haszno.com/hu/allasok/kulso/544622) – Praha · **63**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/544621) – Praha · **65**
 
 ## Monjas s.r.o. (4)
 
@@ -10374,15 +10376,3 @@ Haszno Score: **57**/100
 Haszno Score: **61**/100
 
 - [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/564691) – Benešov · **61**
-
-## Real Este CZ s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Účetní všeobecný m/ž](https://haszno.com/hu/allasok/kulso/558498) – Moravský Krumlov · **65**
-
-## REAL EXPERT BAUSERVIS s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Stavební údržbář/údržbářka budov a inženýrských děl](https://haszno.com/hu/allasok/kulso/558528) – Ostrava · **65**

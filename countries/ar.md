@@ -1,11 +1,13 @@
 # Argentina – Argentína
 
-68 open jobs · 49 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+70 open jobs · 51 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Administrativa/o de Call Turnos y Reclamos](https://haszno.com/hu/allasok/kulso/738462) – Viasano Salud – Argentina · **70** · 🆕
+- [Generalista RRHH guardia / Tucumán](https://haszno.com/hu/allasok/kulso/738488) – Grupo Ceta – Argentina · **70** · 🆕
 - [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Teleperformance – Argentina · **75** · 🆕
 - [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – Sovos – San Miguel de Tucumán, Tucumán, Argentina · **73** · 🆕
 
@@ -105,6 +107,12 @@ Haszno Score: **78**/100
 Haszno Score: **65**/100
 
 - [Software Engineer / Analytics Engineer](https://haszno.com/hu/allasok/kulso/582863) – Argentina · **65**
+
+## Grupo Ceta (1)
+
+Haszno Score: **70**/100
+
+- [Generalista RRHH guardia / Tucumán](https://haszno.com/hu/allasok/kulso/738488) – Argentina · **70** · 🆕
 
 ## Grupo Pose (1)
 
@@ -301,6 +309,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Líder de Recursos Humanos](https://haszno.com/hu/allasok/kulso/517177) – Argentina · **65**
+
+## Viasano Salud (1)
+
+Haszno Score: **70**/100
+
+- [Administrativa/o de Call Turnos y Reclamos](https://haszno.com/hu/allasok/kulso/738462) – Argentina · **70** · 🆕
 
 ## Welo Global (3)
 

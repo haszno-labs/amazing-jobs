@@ -1,11 +1,13 @@
 # South Africa – Dél-afrikai Köztársaság
 
-24 open jobs · 19 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+25 open jobs · 18 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738338) – Mindrift – South Africa · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738407) – Mindrift – South Africa · **77** · 🆕
 - [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – World Fuel Services – South Africa · **75** · 🆕
 
 ## 1Nebula (1)
@@ -45,12 +47,6 @@ Haszno Score: **70**/100
 
 - [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – South Africa · **70**
 
-## Jadeclass Education (1)
-
-Haszno Score: **65**/100
-
-- [Online Math Teacher](https://haszno.com/hu/allasok/kulso/489277) – South Africa · **65**
-
 ## Job Mobz (1)
 
 Haszno Score: **75**/100
@@ -63,10 +59,12 @@ Haszno Score: **76**/100
 
 - [Amazon Account Health and Case Management Specialist (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/582879) – South Africa · **76**
 
-## Mindrift (2)
+## Mindrift (4)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738407) – South Africa · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738338) – South Africa · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593048) – South Africa · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573378) – South Africa · **72**
 

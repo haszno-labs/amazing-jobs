@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-176 open jobs · 118 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+178 open jobs · 118 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -214,14 +214,16 @@ Haszno Score: **70**/100
 
 ## Eu Jobs Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Toborzási marketing specialista](https://haszno.com/hu/allasok/kulso/185857) – Budapest · **70**
+- [Toborzási marketing specialista](https://haszno.com/hu/allasok/kulso/185857) – Budapest · **66**
 
-## EUTALENTS (2)
+## EUTALENTS (4)
 
 Haszno Score: **76**/100
 
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738161) – Győr · **76**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **76**
 - [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/696503) – Debrecen · **76**
 - [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **76**
 
@@ -742,9 +744,9 @@ Haszno Score: **69**/100
 
 ## WHC Reloc (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Présüzemi technikus](https://haszno.com/hu/allasok/kulso/638157) – Szigetszentmiklós · **75**
+- [Présüzemi technikus](https://haszno.com/hu/allasok/kulso/638157) – Szigetszentmiklós · **70**
 
 ## Wing Zrt. (1)
 

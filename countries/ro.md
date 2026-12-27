@@ -1,11 +1,12 @@
 # Romania – Románia
 
-1,976 open jobs · 530 companies · Haszno Score 72/100 · 🆕 30 new in 24 h
+1,977 open jobs · 531 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
+- [AWS Connect Engineer](https://haszno.com/hu/allasok/kulso/738472) – AllCloud – Romania · **70** · 🆕
 - [Lucrător comercial](https://haszno.com/hu/allasok/kulso/710145) – CONREGALIZ S.R.L. – Constanța · **70** · 🆕
 - [Șofer](https://haszno.com/hu/allasok/kulso/710146) – CONREGALIZ S.R.L. – Constanța · **70** · 🆕
 - [Cofetar](https://haszno.com/hu/allasok/kulso/710147) – CONREGALIZ S.R.L. – Constanța · **72** · 🆕
@@ -256,6 +257,12 @@ Haszno Score: **69**/100
 Haszno Score: **82**/100
 
 - [Pre-Sales Engineer Romania](https://haszno.com/hu/allasok/kulso/679329) – Romania · remote · **82**
+
+## AllCloud (1)
+
+Haszno Score: **70**/100
+
+- [AWS Connect Engineer](https://haszno.com/hu/allasok/kulso/738472) – Romania · **70** · 🆕
 
 ## ALPIN SUN SRL (5)
 
@@ -3484,9 +3491,9 @@ Haszno Score: **67**/100
 
 ## Regnology (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/638125) – Romania · **75**
+- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/638125) – Romania · **70**
 
 ## Remote Labs SRL (24)
 

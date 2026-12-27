@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,580 open jobs · 1,280 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
+3,578 open jobs · 1,279 companies · Haszno Score 73/100 · 🆕 32 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -8,8 +8,9 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 **1** · [2](remote-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
+- [Sales Director, UK, Nordics &amp; EMEA Key Accounts](https://haszno.com/hu/allasok/kulso/737648) – Danaher – remote · **81** · 🆕
 - [Principal Biostatistician - Biomarker - Anywhere in Europe](https://haszno.com/hu/allasok/kulso/735952) – Syneos Health India Private Limited – remote · **91** · 🆕
 - [Community Field Strategist - Ireland](https://haszno.com/hu/allasok/kulso/737032) – Huntress – remote · **80** · 🆕
 - [Bilingual Content Analyst - Fully Remote \| Upto $20/hr Part-time](https://haszno.com/hu/allasok/kulso/733075) – Mercor – remote · **61** · 🆕
@@ -2201,10 +2202,11 @@ Haszno Score: **73**/100
 - [Service Desk Agent (German Speaking)](https://haszno.com/hu/allasok/kulso/654653) – remote · **71**
 - [Service Desk Agent (Deutsch, Französisch, Remote, EU) (m/w/d)](https://haszno.com/hu/allasok/kulso/228336) – remote · **75**
 
-## Danaher (5)
+## Danaher (6)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Sales Director, UK, Nordics &amp; EMEA Key Accounts](https://haszno.com/hu/allasok/kulso/737648) – remote · **81** · 🆕
 - [Senior Director, Platform Engineering](https://haszno.com/hu/allasok/kulso/385554) – remote · **78**
 - [Senior Director, Enterprise Infrastructure &amp; Operations Business Office](https://haszno.com/hu/allasok/kulso/385544) – remote · **76**
 - [Senior Manager, Business Development, Clinical Solutions - EMEA](https://haszno.com/hu/allasok/kulso/243340) – remote · **76**
@@ -2258,12 +2260,6 @@ Haszno Score: **68**/100
 Haszno Score: **72**/100
 
 - [Senior Partner Manager - Alliances (DACH)](https://haszno.com/hu/allasok/kulso/420383) – Europe · remote · **72**
-
-## Dataroid (1)
-
-Haszno Score: **73**/100
-
-- [Enterprise Sales Executive – Europe](https://haszno.com/hu/allasok/kulso/2684) – remote · **73**
 
 ## Datrix (1)
 
@@ -4746,7 +4742,7 @@ Haszno Score: **87**/100
 
 - [(Senior) Sales Development Manager (m/f/x) - B2B Growth](https://haszno.com/hu/allasok/kulso/631933) – remote · **90**
 - [Performance Marketing Manager (m/f/x) – B2B Growth](https://haszno.com/hu/allasok/kulso/631931) – remote · **88**
-- [CRM &amp; Operations Intern (m/f/d)](https://haszno.com/hu/allasok/kulso/551701) – remote · **88**
+- [CRM &amp; Operations Intern (m/f/d)](https://haszno.com/hu/allasok/kulso/551701) – remote · **86**
 - [Praktikant\:in Qualitätsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/535066) – remote · **82**
 
 ## LatticeFlow (1)
@@ -5220,7 +5216,7 @@ Haszno Score: **75**/100
 - [Online GZ-Psycholoog - Mindshift English](https://haszno.com/hu/allasok/kulso/535256) – remote · **76**
 - [Gz-psycholoog/Regiebehandelaar Online](https://haszno.com/hu/allasok/kulso/534786) – remote · **74**
 
-## Mercor (511)
+## Mercor (510)
 
 Haszno Score: **63**/100
 
@@ -5528,7 +5524,7 @@ Haszno Score: **63**/100
 - [Audiobook Reviewer - Fully Remote \| Upto $20/hr](https://haszno.com/hu/allasok/kulso/236037) – remote · **60**
 - [Bilingual Science PhD - Fully Remote \| Upto $54/hr Part-time](https://haszno.com/hu/allasok/kulso/236026) – remote · **55**
 - [Clinical Reviewer - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/236001) – remote · **53**
-- [Cyber Security Analyst \| Upto $2150 Part-time](https://haszno.com/hu/allasok/kulso/234690) – remote · **57**
+- [Cyber Security Analyst \| Upto $2150 Part-time](https://haszno.com/hu/allasok/kulso/234690) – remote · **62**
 - [Biology PhD Expert - Fully Remote \| Upto $42/hr Part-time](https://haszno.com/hu/allasok/kulso/234652) – remote · **55**
 - [Linguistic QA Expert - Fully Remote \| Upto $18/hr](https://haszno.com/hu/allasok/kulso/234637) – remote · **55**
 - [German Language Auditor - AI Trainer](https://haszno.com/hu/allasok/kulso/234633) – remote · **50**
@@ -5542,7 +5538,7 @@ Haszno Score: **63**/100
 - [AI Safety Expert - Red Team - AI Trainer](https://haszno.com/hu/allasok/kulso/234614) – remote · **50**
 - [Deck Production Evaluator - Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/234609) – remote · **55**
 - [Korean Language QA - Fully Remote \| Upto $25/hr](https://haszno.com/hu/allasok/kulso/234607) – remote · **55**
-- [Finance Professional - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/234604) – remote · **53**
+- [Finance Professional - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/234604) – remote · **58**
 - [Backend Engineer - AI Coding Agent](https://haszno.com/hu/allasok/kulso/234603) – remote · **70**
 - [Customer Success Engineer - AI SaaS](https://haszno.com/hu/allasok/kulso/234598) – remote · **70**
 - [Compliance Expert - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/234597) – remote · **55**
@@ -5680,7 +5676,6 @@ Haszno Score: **63**/100
 - [Adversarial AI Specialist - Fully Remote \| Upto $22/hr](https://haszno.com/hu/allasok/kulso/228449) – remote · **55**
 - [Actuarial Analyst - Fully Remote \| Upto $80/hr](https://haszno.com/hu/allasok/kulso/228374) – remote · **60**
 - [Biology Expert - Fully Remote \| Up to $75/hr](https://haszno.com/hu/allasok/kulso/228372) – remote · **60**
-- [Cyber Security Analyst \| Upto $2150 Part-time](https://haszno.com/hu/allasok/kulso/228349) – remote · **62**
 - [CPA Consultant - Fully Remote](https://haszno.com/hu/allasok/kulso/228348) – remote · **70**
 - [Integration Engineer - Fully Remote \| Up to $120/hr](https://haszno.com/hu/allasok/kulso/228320) – remote · **60**
 - [Atomic Physicist - Fully Remote \| Up to $110/hr](https://haszno.com/hu/allasok/kulso/228318) – remote · **60**
@@ -5900,9 +5895,9 @@ Haszno Score: **86**/100
 
 ## Monetum Group AG (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Business Development / Sales](https://haszno.com/hu/allasok/kulso/183580) – remote · **70**
+- [Business Development / Sales](https://haszno.com/hu/allasok/kulso/183580) – remote · **73**
 
 ## MoneyGram (1)
 

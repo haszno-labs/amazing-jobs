@@ -1,6 +1,6 @@
 # Kenya
 
-4 open jobs · 4 companies · Haszno Score 71/100
+4 open jobs · 4 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,6 +24,6 @@ Haszno Score: **73**/100
 
 ## Socomec Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Sales Engineer](https://haszno.com/hu/allasok/kulso/638082) – Kenya · **70**
+- [Sales Engineer](https://haszno.com/hu/allasok/kulso/638082) – Kenya · **65**

@@ -1,16 +1,10 @@
 # Sweden – Svédország
 
-11,966 open jobs · 2,623 companies · Haszno Score 73/100 · 🆕 159 new in 24 h
+11,964 open jobs · 2,621 companies · Haszno Score 73/100 · 🆕 147 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
-
-## Skoogs Bränsle Aktiebolag (1)
-
-Haszno Score: **64**/100
-
-- [Verkstadsansvarig till Skoogs Bränsle i Piteå](https://haszno.com/hu/allasok/kulso/605915) – Piteå · **64**
 
 ## Sköllersta församling (1)
 
@@ -3184,12 +3178,6 @@ Haszno Score: **64**/100
 
 - [Energirådgivare/konsult till TS relations på distans!](https://haszno.com/hu/allasok/kulso/586461) – Sweden · **64**
 
-## TSMG (1)
-
-Haszno Score: **73**/100
-
-- [Swedish Voice Recording Participant – Remote Opportunity](https://haszno.com/hu/allasok/kulso/489229) – Sweden · **73**
-
 ## TT Kreativ Trädgård AB (1)
 
 Haszno Score: **72**/100
@@ -3565,10 +3553,10 @@ Haszno Score: **69**/100
 
 ## Uppsala Jobb Poll AB (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Kontaktpersoner sökes i Tierp/Örbyhus området](https://haszno.com/hu/allasok/kulso/540962) – Tierp · **76**
-- [Kontaktperson sökes Eskilstuna](https://haszno.com/hu/allasok/kulso/540961) – Eskilstuna · **78**
+- [Kontaktperson sökes Eskilstuna](https://haszno.com/hu/allasok/kulso/540961) – Eskilstuna · **76**
 
 ## Uppsala kommun (27)
 
@@ -4262,7 +4250,7 @@ Haszno Score: **70**/100
 - [Registrator, Närhälsan Kansliavdelning](https://haszno.com/hu/allasok/kulso/541592) – Göteborg · **67**
 - [Specialistläkare Allmänmedicin, Närhälsan Dalaberg vårdcentral](https://haszno.com/hu/allasok/kulso/541423) – Uddevalla · **67**
 - [Enhetschef till Hälso- och sjukvårdstjänster Utveckling](https://haszno.com/hu/allasok/kulso/541015) – Göteborg · **67**
-- [Processledare till Område Måltider (Vikariat)](https://haszno.com/hu/allasok/kulso/540952) – Göteborg · **69**
+- [Processledare till Område Måltider (Vikariat)](https://haszno.com/hu/allasok/kulso/540952) – Göteborg · **67**
 
 ## Västtrafik AB (1)
 
@@ -5079,11 +5067,11 @@ Haszno Score: **80**/100
 - [Erfaren svetsare till tillverkande industri](https://haszno.com/hu/allasok/kulso/701861) – Markaryd · **82** · 🆕
 - [Vi söker skickliga svetsare till industrin!](https://haszno.com/hu/allasok/kulso/701859) – Ljungby · **82** · 🆕
 - [Svetsare med känsla för kvalitet och precision](https://haszno.com/hu/allasok/kulso/701858) – Örkelljunga · **82** · 🆕
-- [Teknisk maskinoperatör](https://haszno.com/hu/allasok/kulso/697596) – Växjö · **82** · 🆕
-- [Driven CNC-operatör till tillverkande industri](https://haszno.com/hu/allasok/kulso/697595) – Växjö · **80** · 🆕
-- [Engagerade operatörer sökes till företag söder om Ljungby](https://haszno.com/hu/allasok/kulso/697592) – Ljungby · **82** · 🆕
-- [Operatör med känsla för teknik och kvalitet](https://haszno.com/hu/allasok/kulso/697590) – Markaryd · **82** · 🆕
-- [Operatör med känsla för underhåll och mekanik sökes!](https://haszno.com/hu/allasok/kulso/697589) – Örkelljunga · **82** · 🆕
+- [Teknisk maskinoperatör](https://haszno.com/hu/allasok/kulso/697596) – Växjö · **82**
+- [Driven CNC-operatör till tillverkande industri](https://haszno.com/hu/allasok/kulso/697595) – Växjö · **80**
+- [Engagerade operatörer sökes till företag söder om Ljungby](https://haszno.com/hu/allasok/kulso/697592) – Ljungby · **82**
+- [Operatör med känsla för teknik och kvalitet](https://haszno.com/hu/allasok/kulso/697590) – Markaryd · **82**
+- [Operatör med känsla för underhåll och mekanik sökes!](https://haszno.com/hu/allasok/kulso/697589) – Örkelljunga · **82**
 - [Eftermarknadsansvarig till Svensk Husproduktion](https://haszno.com/hu/allasok/kulso/677960) – Haninge · **82**
 - [Löneadministratör](https://haszno.com/hu/allasok/kulso/677959) – Kristianstad · **82**
 - [Fabrikschef till välrenommerad husfabrik](https://haszno.com/hu/allasok/kulso/677956) – Bromölla · **82**

@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,268 open jobs · 3,553 companies · Haszno Score 72/100 · 🆕 34 new in 24 h
+10,268 open jobs · 3,553 companies · Haszno Score 72/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,358)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,356)
 
 ## By city – Települések szerint
 
@@ -104,7 +104,7 @@
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Zavar](sk/city-zavar.md) | 15 | 1 |
 | [Other places – Többi település](sk/city-other.md) | 1,642 | 5 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 376 | 5 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 376 | 4 |
 
 ## By sector – Szakterület szerint
 
@@ -126,14 +126,14 @@
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 113 |  |
 | [AI – MI](sk/sector-ai.md) | 58 | 1 |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 45 |  |
-| [Translation – Fordítás](sk/sector-forditas.md) | 36 | 4 |
+| [Translation – Fordítás](sk/sector-forditas.md) | 36 | 3 |
 | [Education – Oktatás](sk/sector-oktatas.md) | 30 |  |
 | [Legal – Jog](sk/sector-jog.md) | 29 |  |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 26 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – AUTO EXTRA – Zlaté Moravce · **71** · 🆕
@@ -168,4 +168,3 @@
 - [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Synpulse – Bratislava · remote · **77** · 🆕
 - [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **84** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/706775) – Mindrift – Slovakia · remote · **78** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/706776) – Mindrift – Slovakia · remote · **78** · 🆕

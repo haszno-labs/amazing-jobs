@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-24 open jobs · 16 companies · Haszno Score 74/100
+23 open jobs · 15 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,12 +15,6 @@ Haszno Score: **71**/100
 Haszno Score: **73**/100
 
 - [AI Value Engineering Analyst](https://haszno.com/hu/allasok/kulso/677983) – Athens, Attiki, Greece · **73**
-
-## AI2CYBER (1)
-
-Haszno Score: **65**/100
-
-- [AI/RL Engineer (Only for GR Residents)](https://haszno.com/hu/allasok/kulso/489291) – Greece · **65**
 
 ## Brazino777 (1)
 

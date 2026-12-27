@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-11,966 open jobs · 2,623 companies · Haszno Score 73/100 · 🆕 159 new in 24 h
+11,964 open jobs · 2,621 companies · Haszno Score 73/100 · 🆕 147 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (159)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (147)
 
 - [Sushikock och köksbiträde](https://haszno.com/hu/allasok/kulso/736501) – BHWS SWEDEN AB – Härryda · **70** · 🆕
 - [Svetsare/Industrimontör](https://haszno.com/hu/allasok/kulso/736500) – Rodin Industri AB – Kristianstad · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Psykiatrisjuksköterska \|Västerås 2027 \|Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/735356) – Palmelind Konsult AB – Västerås · **80** · 🆕
 - [Leg. Sjuksköterska till Linköping 2027 \|Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/735355) – Palmelind Konsult AB – Linköping · **80** · 🆕
 - [Anestesisjuksköterska \| Linköping 2027 \| Magnifiq Kompetens](https://haszno.com/hu/allasok/kulso/735354) – Palmelind Konsult AB – Linköping · **80** · 🆕
-- … 119 more, marked 🆕 in the company list (all parts)
+- … 107 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -1580,9 +1580,9 @@ Haszno Score: **64**/100
 
 ## Andrum vegetarisk (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [serveringspersonal och kassabiträden](https://haszno.com/hu/allasok/kulso/540951) – Göteborg · **60**
+- [serveringspersonal och kassabiträden](https://haszno.com/hu/allasok/kulso/540951) – Göteborg · **58**
 
 ## Aneby kommun (1)
 
@@ -4014,9 +4014,9 @@ Haszno Score: **72**/100
 
 ## Cleaning Support Sweden AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Lokalvårdare Specialen](https://haszno.com/hu/allasok/kulso/540960) – Växjö · **72**
+- [Lokalvårdare Specialen](https://haszno.com/hu/allasok/kulso/540960) – Växjö · **70**
 
 ## Cleverex Bemanning AB (1)
 

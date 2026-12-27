@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,966 open jobs · 2,623 companies · Haszno Score 73/100 · 🆕 159 new in 24 h
+11,964 open jobs · 2,621 companies · Haszno Score 73/100 · 🆕 147 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2310,15 +2310,15 @@ Haszno Score: **56**/100
 
 ## PersonalUthyrning, Logistik &amp; Service Anderstorp AB (7)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Industrimedarbetare till Ljungby](https://haszno.com/hu/allasok/kulso/578047) – Ljungby · **75**
 - [PULS söker Pressoperatörer till Ljungby](https://haszno.com/hu/allasok/kulso/578011) – Ljungby · **77**
 - [PULS söker Underhållstekniker till Ljungby](https://haszno.com/hu/allasok/kulso/578007) – Ljungby · **77**
-- [Erfaren skjutstativförare sökes!](https://haszno.com/hu/allasok/kulso/540957) – Jönköping · **75**
-- [Vi söker CNC-operatörer](https://haszno.com/hu/allasok/kulso/540956) – Jönköping · **77**
-- [Vi söker erfaren svetsare till kund i Vaggeryd!](https://haszno.com/hu/allasok/kulso/540955) – Jönköping · **75**
-- [Vi söker ställare!](https://haszno.com/hu/allasok/kulso/540953) – Jönköping · **75**
+- [Erfaren skjutstativförare sökes!](https://haszno.com/hu/allasok/kulso/540957) – Jönköping · **73**
+- [Vi söker CNC-operatörer](https://haszno.com/hu/allasok/kulso/540956) – Jönköping · **75**
+- [Vi söker erfaren svetsare till kund i Vaggeryd!](https://haszno.com/hu/allasok/kulso/540955) – Jönköping · **73**
+- [Vi söker ställare!](https://haszno.com/hu/allasok/kulso/540953) – Jönköping · **73**
 
 ## Perstorp Holding AB (2)
 
@@ -2399,7 +2399,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **75**/100
 
-- [Vikariat](https://haszno.com/hu/allasok/kulso/697593) – Borlänge · **75** · 🆕
+- [Vikariat](https://haszno.com/hu/allasok/kulso/697593) – Borlänge · **75**
 
 ## Placitum AB (1)
 
@@ -2956,8 +2956,8 @@ Haszno Score: **79**/100
 
 Haszno Score: **72**/100
 
-- [Account manager - Stockholm - Upscale Sales Nordic AB](https://haszno.com/hu/allasok/kulso/697586) – Stockholm · **72** · 🆕
-- [Account manager - Stockholm - Upscale Sales start Januari!](https://haszno.com/hu/allasok/kulso/697585) – Stockholm · **72** · 🆕
+- [Account manager - Stockholm - Upscale Sales Nordic AB](https://haszno.com/hu/allasok/kulso/697586) – Stockholm · **72**
+- [Account manager - Stockholm - Upscale Sales start Januari!](https://haszno.com/hu/allasok/kulso/697585) – Stockholm · **72**
 
 ## Purple Rekrytering &amp; Interim AB (4)
 
@@ -3177,7 +3177,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [leverans och installation av vitvaror](https://haszno.com/hu/allasok/kulso/697588) – Hudiksvall · **75** · 🆕
+- [leverans och installation av vitvaror](https://haszno.com/hu/allasok/kulso/697588) – Hudiksvall · **75**
 
 ## Ragnar Lundborg Consulting AB (1)
 
@@ -4466,12 +4466,6 @@ Haszno Score: **72**/100
 
 - [Resesamordnare för regelbundet återkommande resor](https://haszno.com/hu/allasok/kulso/610432) – Lund · **72**
 
-## Responda Group (1)
-
-Haszno Score: **65**/100
-
-- [Säljande kundservicemedarbetare – Distansarbete](https://haszno.com/hu/allasok/kulso/489316) – Sweden · **65**
-
 ## Responda Group AB (1)
 
 Haszno Score: **77**/100
@@ -4489,7 +4483,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Heltid Pizzabagare till Pazzi Vasastan Neapolitansk pizza i Stockholm](https://haszno.com/hu/allasok/kulso/697594) – Stockholm · **75** · 🆕
+- [Heltid Pizzabagare till Pazzi Vasastan Neapolitansk pizza i Stockholm](https://haszno.com/hu/allasok/kulso/697594) – Stockholm · **75**
 
 ## Restaurang Hubertus Aktiebolag (1)
 
@@ -6085,3 +6079,9 @@ Haszno Score: **67**/100
 Haszno Score: **68**/100
 
 - [Skolsköterska till Skolia](https://haszno.com/hu/allasok/kulso/542929) – Malmö · **68**
+
+## Skoogs Bränsle Aktiebolag (1)
+
+Haszno Score: **64**/100
+
+- [Verkstadsansvarig till Skoogs Bränsle i Piteå](https://haszno.com/hu/allasok/kulso/605915) – Piteå · **64**

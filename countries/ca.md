@@ -1,12 +1,18 @@
 # Canada – Kanada
 
-426 open jobs · 258 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+428 open jobs · 259 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Manager, Privacy](https://haszno.com/hu/allasok/kulso/735210) – Cogeco Connexion – Montreal, Quebec, Canada · **78** · 🆕
+- [Home-Based Insurance Representative](https://haszno.com/hu/allasok/kulso/738436) – AO Central – Canada · **75** · 🆕
+- [Design Services Consultant](https://haszno.com/hu/allasok/kulso/738455) – Staples – Canada · **70** · 🆕
+- [Virtual Benefits Advisor](https://haszno.com/hu/allasok/kulso/738458) – AO Central – Canada · **75** · 🆕
+- [Remote Policyholder Services Representative](https://haszno.com/hu/allasok/kulso/738463) – AO Central – Canada · **75** · 🆕
+- [Football - Mental Performance Lead](https://haszno.com/hu/allasok/kulso/738493) – Canada Soccer – Canada · **70** · 🆕
+- [Principal Technical Program Manager (Compliance &amp; Return)](https://haszno.com/hu/allasok/kulso/738513) – Vertex Inc. – Canada · **85** · 🆕
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/737417) – PolicyMe – Canada · remote · **78** · 🆕
 - [Senior IT Manager](https://haszno.com/hu/allasok/kulso/737418) – PolicyMe – Canada · remote · **80** · 🆕
 - [Technical Consultant, D365 Finance &amp; Operations](https://haszno.com/hu/allasok/kulso/737420) – Long View Systems – Canada · remote · **74** · 🆕
@@ -116,10 +122,13 @@ Haszno Score: **77**/100
 - [Community Engagement Manager, Data Centres (Canada)](https://haszno.com/hu/allasok/kulso/630858) – Canada · remote · **76**
 - [Transaction Manager, Canada](https://haszno.com/hu/allasok/kulso/630844) – Canada · remote · **78**
 
-## AO Central (20)
+## AO Central (23)
 
 Haszno Score: **75**/100
 
+- [Remote Policyholder Services Representative](https://haszno.com/hu/allasok/kulso/738463) – Canada · **75** · 🆕
+- [Virtual Benefits Advisor](https://haszno.com/hu/allasok/kulso/738458) – Canada · **75** · 🆕
+- [Home-Based Insurance Representative](https://haszno.com/hu/allasok/kulso/738436) – Canada · **75** · 🆕
 - [Virtual Policyholder Support Representative](https://haszno.com/hu/allasok/kulso/707560) – Canada · **75** · 🆕
 - [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – Canada · **75** · 🆕
 - [Remote Benefits Solutions Consultant](https://haszno.com/hu/allasok/kulso/707414) – Canada · **75** · 🆕
@@ -253,6 +262,12 @@ Haszno Score: **70**/100
 
 - [Senior Physical Design Engineer](https://haszno.com/hu/allasok/kulso/675681) – Canada · **70**
 
+## Canada Soccer (1)
+
+Haszno Score: **70**/100
+
+- [Football - Mental Performance Lead](https://haszno.com/hu/allasok/kulso/738493) – Canada · **70** · 🆕
+
 ## Canadian Climate Institute (1)
 
 Haszno Score: **70**/100
@@ -282,12 +297,6 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [HR Generalist](https://haszno.com/hu/allasok/kulso/500790) – Canada · **70**
-
-## Centre for Addiction and Mental Health (1)
-
-Haszno Score: **65**/100
-
-- [Responder (Bilingual) - 988 Hub](https://haszno.com/hu/allasok/kulso/489185) – Canada · **65**
 
 ## Centrilogic (1)
 
@@ -767,12 +776,11 @@ Haszno Score: **68**/100
 
 - [Senior Account Manager, Distributors, US/CAN](https://haszno.com/hu/allasok/kulso/609508) – Canada · **68**
 
-## Innodata (2)
+## Innodata (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Gen AI Engineer](https://haszno.com/hu/allasok/kulso/638146) – Canada · **75**
-- [Copy of Generative AI Associate Spanish Speaking - Flexible Hours](https://haszno.com/hu/allasok/kulso/489223) – Canada · **68**
+- [Gen AI Engineer](https://haszno.com/hu/allasok/kulso/638146) – Canada · **70**
 
 ## Innovation Federal Credit Union (1)
 
@@ -878,9 +886,9 @@ Haszno Score: **85**/100
 
 ## Language Trainers (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Online Icelandic language tutor (MST) \| ID 1140867](https://haszno.com/hu/allasok/kulso/638091) – Canada · **70**
+- [Online Icelandic language tutor (MST) \| ID 1140867](https://haszno.com/hu/allasok/kulso/638091) – Canada · **65**
 
 ## League (1)
 
@@ -1421,6 +1429,12 @@ Haszno Score: **70**/100
 - [Senior Oracle WebLogic/Fusion Middleware Administrator](https://haszno.com/hu/allasok/kulso/573556) – Canada · **70**
 - [Program Management Information Systems (PMIS) Coordinator](https://haszno.com/hu/allasok/kulso/573474) – Canada · **70**
 
+## Staples (1)
+
+Haszno Score: **70**/100
+
+- [Design Services Consultant](https://haszno.com/hu/allasok/kulso/738455) – Canada · **70** · 🆕
+
 ## StoreForce (1)
 
 Haszno Score: **65**/100
@@ -1438,12 +1452,6 @@ Haszno Score: **68**/100
 Haszno Score: **71**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655972) – Toronto, Ontario, Canada · **71**
-
-## Sync.com (1)
-
-Haszno Score: **65**/100
-
-- [Senior Desktop Software Developer](https://haszno.com/hu/allasok/kulso/489302) – Canada · **65**
 
 ## Syneos Health India Private Limited (1)
 
@@ -1609,9 +1617,15 @@ Haszno Score: **65**/100
 
 ## Versaterm (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Manager, Renewals](https://haszno.com/hu/allasok/kulso/529590) – Canada · **65**
+- [Manager, Renewals](https://haszno.com/hu/allasok/kulso/529590) – Canada · **68**
+
+## Vertex Inc. (1)
+
+Haszno Score: **85**/100
+
+- [Principal Technical Program Manager (Compliance &amp; Return)](https://haszno.com/hu/allasok/kulso/738513) – Canada · **85** · 🆕
 
 ## Vessi (1)
 
@@ -1625,13 +1639,12 @@ Haszno Score: **73**/100
 
 - [Virtual Admin Assistant - Canada](https://haszno.com/hu/allasok/kulso/609502) – Canada · **73**
 
-## Walmart - Internal (3)
+## Walmart - Internal (2)
 
 Haszno Score: **70**/100
 
 - [Manager, Real Estate Procurement - Retail Fixtures](https://haszno.com/hu/allasok/kulso/492546) – Canada · **70**
 - [Manager, Supply Chain Management (IC)](https://haszno.com/hu/allasok/kulso/492455) – Canada · **70**
-- [Merchant (Kids Fashion, Seasonal &amp; Accessories)](https://haszno.com/hu/allasok/kulso/489274) – Canada · **70**
 
 ## WaterAid (1)
 
@@ -1689,9 +1702,9 @@ Haszno Score: **74**/100
 
 ## Yaqeen Institute (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Copywriter](https://haszno.com/hu/allasok/kulso/638107) – Canada · **70**
+- [Copywriter](https://haszno.com/hu/allasok/kulso/638107) – Canada · **65**
 
 ## Yelp, Inc (1)
 

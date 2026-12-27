@@ -36,9 +36,9 @@ Haszno Score: **78**/100
 
 ## Equi Sound Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Állatorvosi asszisztens](https://haszno.com/hu/allasok/kulso/571962) – Budapest · **73**
+- [Állatorvosi asszisztens](https://haszno.com/hu/allasok/kulso/571962) – Budapest · **71**
 
 ## Europe Tanacsado Kft. (1)
 

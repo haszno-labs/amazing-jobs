@@ -1,11 +1,12 @@
 # Austria – Ausztria
 
-347 open jobs · 50 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+348 open jobs · 51 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Senior Solution Engineer – Simulation and 3D, Europe](https://haszno.com/hu/allasok/kulso/738494) – Blackshark.ai – Austria · **73** · 🆕
 - [Mitarbeiter\:in Inside Sales (Bereich Other Industries)](https://haszno.com/hu/allasok/kulso/717446) – Voestalpine – Austria · **76** · 🆕
 - [Presales Solution Designer für ICT-Lösungen (w/m/d)](https://haszno.com/hu/allasok/kulso/717448) – A1 Telekom Austria – Austria · **74** · 🆕
 
@@ -66,6 +67,12 @@ Haszno Score: **75**/100
 - [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **76**
 - [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Austria · remote · **74**
 
+## Blackshark.ai (1)
+
+Haszno Score: **73**/100
+
+- [Senior Solution Engineer – Simulation and 3D, Europe](https://haszno.com/hu/allasok/kulso/738494) – Austria · **73** · 🆕
+
 ## COSMO CONSULT (2)
 
 Haszno Score: **72**/100
@@ -75,9 +82,9 @@ Haszno Score: **72**/100
 
 ## Dedalus (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Austria · **75**
+- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Austria · **77**
 
 ## ecosio (2)
 

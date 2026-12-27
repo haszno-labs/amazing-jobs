@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/br.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T13:11:34.893Z</updated>
+  <updated>2026-12-27T13:55:32.561Z</updated>
+  <entry>
+    <title>Senior Full-Stack Software Engineer (React, Node.js, TypeScript) – Exadel</title>
+    <id>https://haszno.com/hu/allasok/kulso/738486</id>
+    <link href="https://haszno.com/hu/allasok/kulso/738486"/>
+    <published>2026-12-27T04:24:59.000Z</published>
+    <updated>2026-12-27T04:24:59.000Z</updated>
+    <summary>Brazil · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Regional Growth Manger (Brazil) – Tangem AG</title>
+    <id>https://haszno.com/hu/allasok/kulso/738490</id>
+    <link href="https://haszno.com/hu/allasok/kulso/738490"/>
+    <published>2026-12-27T04:17:10.000Z</published>
+    <updated>2026-12-27T04:17:10.000Z</updated>
+    <summary>Brazil · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Senior Forward Deployed Engineer — Data Engineering &amp; AI – Oowlish Technology</title>
     <id>https://haszno.com/hu/allasok/kulso/737422</id>
@@ -307,8 +323,8 @@
     <id>https://haszno.com/hu/allasok/kulso/675664</id>
     <link href="https://haszno.com/hu/allasok/kulso/675664"/>
     <published>2026-12-25T11:18:22.000Z</published>
-    <updated>2026-12-27T11:11:38.560Z</updated>
-    <summary>Brazil · Haszno Score 75/100</summary>
+    <updated>2026-12-27T13:55:32.561Z</updated>
+    <summary>Brazil · Haszno Score 77/100</summary>
   </entry>
   <entry>
     <title>Pessoa Analista de Suporte de Infraestrutura de TI - Suporte N1 (Remoto) - Afi – Starian</title>
@@ -389,21 +405,5 @@
     <published>2026-12-25T06:03:24.000Z</published>
     <updated>2026-12-25T06:03:24.000Z</updated>
     <summary>Brazil · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Engenheiro(a) de Software Sênior – Back-end Python + IA (MCP) – Lyncas</title>
-    <id>https://haszno.com/hu/allasok/kulso/671075</id>
-    <link href="https://haszno.com/hu/allasok/kulso/671075"/>
-    <published>2026-12-25T05:59:35.000Z</published>
-    <updated>2026-12-25T05:59:35.000Z</updated>
-    <summary>Brazil · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Analista Jurídico Mediação / Administrativo - SEM OAB – LBCA - Lee, Brock, Camargo Advogados</title>
-    <id>https://haszno.com/hu/allasok/kulso/671104</id>
-    <link href="https://haszno.com/hu/allasok/kulso/671104"/>
-    <published>2026-12-25T05:47:23.000Z</published>
-    <updated>2026-12-27T11:11:38.560Z</updated>
-    <summary>Brazil · Haszno Score 75/100</summary>
   </entry>
 </feed>

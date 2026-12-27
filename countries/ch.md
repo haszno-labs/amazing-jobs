@@ -421,9 +421,9 @@ Haszno Score: **70**/100
 
 ## Workiva (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Lead Account Executive - Switzerland](https://haszno.com/hu/allasok/kulso/638062) – Switzerland · **77**
+- [Lead Account Executive - Switzerland](https://haszno.com/hu/allasok/kulso/638062) – Switzerland · **72**
 
 ## yellowshark AG (2)
 

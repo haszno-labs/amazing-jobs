@@ -202,9 +202,9 @@ Haszno Score: **67**/100
 
 ## EPTA GROUP (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Danish Speaking Customer Service &amp; Administration Specialist](https://haszno.com/hu/allasok/kulso/694401) – Budapest · **76**
+- [Danish Speaking Customer Service &amp; Administration Specialist](https://haszno.com/hu/allasok/kulso/694401) – Budapest · **78**
 
 ## Erd és Tersege Vizikozmu Kft. (1)
 

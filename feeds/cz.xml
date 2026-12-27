@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T13:11:34.893Z</updated>
+  <updated>2026-12-27T13:55:32.561Z</updated>
   <entry>
     <title>Senior Full-stack Developer (TypeScript/Node.JS) - Webcams – Windy.com</title>
     <id>https://haszno.com/hu/allasok/kulso/736487</id>
@@ -13,6 +13,22 @@
     <published>2026-12-27T12:03:26.000Z</published>
     <updated>2026-12-27T12:03:26.000Z</updated>
     <summary>Praha · Haszno Score 69/100</summary>
+  </entry>
+  <entry>
+    <title>Record First-Person Videos of Everyday Tasks – Mindrift</title>
+    <id>https://haszno.com/hu/allasok/kulso/738385</id>
+    <link href="https://haszno.com/hu/allasok/kulso/738385"/>
+    <published>2026-12-27T08:29:00.000Z</published>
+    <updated>2026-12-27T08:29:00.000Z</updated>
+    <summary>Czechia · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Remote POV video recording, choose your own hours – Mindrift</title>
+    <id>https://haszno.com/hu/allasok/kulso/738401</id>
+    <link href="https://haszno.com/hu/allasok/kulso/738401"/>
+    <published>2026-12-27T07:49:28.000Z</published>
+    <updated>2026-12-27T07:49:28.000Z</updated>
+    <summary>Czechia · Haszno Score 77/100</summary>
   </entry>
   <entry>
     <title>Procesní inženýr pro automatizaci – ManpowerGroup s.r.o.</title>
@@ -389,21 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Brno · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Strojník-kolový bagr ( m/ž ) – Jan Hurych</title>
-    <id>https://haszno.com/hu/allasok/kulso/653504</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653504"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Polná · Haszno Score 62/100</summary>
-  </entry>
-  <entry>
-    <title>asistent/ka pedagoga v MŠ – Základní škola a Mateřská škola Bečváry, okres Kolín</title>
-    <id>https://haszno.com/hu/allasok/kulso/653503</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653503"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Bečváry · Haszno Score 59/100</summary>
   </entry>
 </feed>

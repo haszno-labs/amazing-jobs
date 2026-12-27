@@ -1,15 +1,13 @@
 # Székesfehérvár · Hungary – Magyarország
 
-83 open jobs · 56 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+84 open jobs · 57 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Agromilk Co. ltd. – Székesfehérvár · **85** · 🆕
 - [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Teya – Székesfehérvár · **81** · 🆕
-- [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Smart Grid Solutions Kft. – Székesfehérvár · **78** · 🆕
-- [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – ASSA ABLOY Group – Székesfehérvár · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -46,7 +44,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – Székesfehérvár · **78** · 🆕
+- [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – Székesfehérvár · **78**
 - [Irodavezető](https://haszno.com/hu/allasok/kulso/658690) – Székesfehérvár · **78**
 
 ## Axial Kft. (1)
@@ -81,6 +79,12 @@ Haszno Score: **80**/100
 - [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **84**
 - [Senior Project Scheduler](https://haszno.com/hu/allasok/kulso/507704) – Székesfehérvár · **79**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/170968) – Székesfehérvár · **72**
+
+## EUTALENTS (1)
+
+Haszno Score: **76**/100
+
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **76**
 
 ## Fabian Kft. (1)
 
@@ -297,7 +301,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Székesfehérvár · **78** · 🆕
+- [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Székesfehérvár · **78**
 
 ## Spektrum (1)
 

@@ -1,13 +1,17 @@
 # Mexico – Mexikó
 
-149 open jobs · 100 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+152 open jobs · 101 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Pactiv Evergreen – Mexico · **70** · 🆕
+- [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – MaxiSend – Mexico · **73** · 🆕
+- [Remote Release Train Engineer (Mexico, MEX, MX)](https://haszno.com/hu/allasok/kulso/738397) – NTT DATA – Mexico · **77** · 🆕
 - [Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/737375) – Dropbox – Mexico · remote · **80** · 🆕
 - [Account Manager (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/737376) – Housecall Pro – Mexico · remote · **76** · 🆕
+- [VIP Customer Support Specialist - Spanish and English](https://haszno.com/hu/allasok/kulso/738445) – IT SCOUT – Mexico · **73** · 🆕
 - [Business Analyst (Mexico Based) - Global Services Company](https://haszno.com/hu/allasok/kulso/737410) – Truelogic – Mexico · remote · **80** · 🆕
 - [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – MaxiSend – Mexico · **73** · 🆕
 - [Ejecutivo de Ventas](https://haszno.com/hu/allasok/kulso/707437) – Grupak – Mexico · **70** · 🆕
@@ -17,7 +21,7 @@
 - [Copywriter](https://haszno.com/hu/allasok/kulso/707558) – Grupo Caliente – Mexico · **70** · 🆕
 - [Business Development Manager - Industrial Services, USA Market](https://haszno.com/hu/allasok/kulso/707563) – Lideres en Ventas – Mexico · **70** · 🆕
 - [Analista Sr. De BI - Home Office](https://haszno.com/hu/allasok/kulso/707579) – MaxiSend – Mexico · **73** · 🆕
-- [HR Manager](https://haszno.com/hu/allasok/kulso/707586) – IT SCOUT – Mexico · **70** · 🆕
+- [HR Manager](https://haszno.com/hu/allasok/kulso/707586) – IT SCOUT – Mexico · **73** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -120,12 +124,6 @@ Haszno Score: **69**/100
 Haszno Score: **70**/100
 
 - [Insurance Sales Representative](https://haszno.com/hu/allasok/kulso/675607) – Mexico · **70**
-
-## Circana (1)
-
-Haszno Score: **73**/100
-
-- [Media Analytics Analyst – Global Solutions Delivery - Mexico](https://haszno.com/hu/allasok/kulso/489250) – Mexico · **73**
 
 ## Cloudflare, Inc. (1)
 
@@ -310,11 +308,12 @@ Haszno Score: **76**/100
 
 - [CX Insights Analyst](https://haszno.com/hu/allasok/kulso/491943) – Mexico · remote · **76**
 
-## IT SCOUT (1)
+## IT SCOUT (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [HR Manager](https://haszno.com/hu/allasok/kulso/707586) – Mexico · **70** · 🆕
+- [VIP Customer Support Specialist - Spanish and English](https://haszno.com/hu/allasok/kulso/738445) – Mexico · **73** · 🆕
+- [HR Manager](https://haszno.com/hu/allasok/kulso/707586) – Mexico · **73** · 🆕
 
 ## Ituran (1)
 
@@ -347,10 +346,11 @@ Haszno Score: **78**/100
 - [Scrum Master](https://haszno.com/hu/allasok/kulso/621159) – Mexico · remote · **78**
 - [Service Level Manager](https://haszno.com/hu/allasok/kulso/591387) – Mexico · remote · **77**
 
-## MaxiSend (2)
+## MaxiSend (3)
 
 Haszno Score: **73**/100
 
+- [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – Mexico · **73** · 🆕
 - [Analista Sr. De BI - Home Office](https://haszno.com/hu/allasok/kulso/707579) – Mexico · **73** · 🆕
 - [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – Mexico · **73** · 🆕
 
@@ -384,6 +384,12 @@ Haszno Score: **70**/100
 
 - [GTM Engineer](https://haszno.com/hu/allasok/kulso/529621) – Mexico · **70**
 
+## NTT DATA (1)
+
+Haszno Score: **77**/100
+
+- [Remote Release Train Engineer (Mexico, MEX, MX)](https://haszno.com/hu/allasok/kulso/738397) – Mexico · **77** · 🆕
+
 ## Onebeat (1)
 
 Haszno Score: **65**/100
@@ -395,6 +401,12 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [Weekend Platform Support Engineer](https://haszno.com/hu/allasok/kulso/569188) – Mexico · **65**
+
+## Pactiv Evergreen (1)
+
+Haszno Score: **70**/100
+
+- [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Mexico · **70** · 🆕
 
 ## Palmstreet (2)
 
@@ -454,9 +466,9 @@ Haszno Score: **73**/100
 
 ## Respond.io (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Business Development Representative (NA - Spanish speaker)](https://haszno.com/hu/allasok/kulso/638064) – Mexico · **80**
+- [Business Development Representative (NA - Spanish speaker)](https://haszno.com/hu/allasok/kulso/638064) – Mexico · **75**
 
 ## RetailNext (1)
 
@@ -564,9 +576,9 @@ Haszno Score: **65**/100
 
 ## Trend Micro (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Mexico · **73**
+- [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Mexico · **68**
 
 ## Truelogic (3)
 

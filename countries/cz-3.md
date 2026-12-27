@@ -1,10 +1,22 @@
 # Czechia – Csehország
 
-7,629 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+7,631 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## Real Este CZ s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Účetní všeobecný m/ž](https://haszno.com/hu/allasok/kulso/558498) – Moravský Krumlov · **65**
+
+## REAL EXPERT BAUSERVIS s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Stavební údržbář/údržbářka budov a inženýrských děl](https://haszno.com/hu/allasok/kulso/558528) – Ostrava · **65**
 
 ## Reas.cz (1)
 

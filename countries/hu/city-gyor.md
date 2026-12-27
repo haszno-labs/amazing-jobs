@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-69 open jobs · 50 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+70 open jobs · 51 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -108,6 +108,12 @@ Haszno Score: **76**/100
 Haszno Score: **75**/100
 
 - [Vezetői Back Office és projektmenedzser](https://haszno.com/hu/allasok/kulso/392299) – Győr · **75**
+
+## EUTALENTS (1)
+
+Haszno Score: **76**/100
+
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738161) – Győr · **76**
 
 ## Flowtrio Kft. (2)
 
@@ -261,10 +267,10 @@ Haszno Score: **81**/100
 
 ## Off Highway Hungary Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Festő operátor](https://haszno.com/hu/allasok/kulso/546178) – Győr · **74**
-- [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **81**
+- [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **79**
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 
