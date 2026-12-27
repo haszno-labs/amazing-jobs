@@ -365,9 +365,9 @@ Haszno Score: **78**/100
 
 ## Koncz Medikids Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Ápoló](https://haszno.com/hu/allasok/kulso/426122) – Érd · **73**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/426122) – Érd · **70**
 
 ## Koppanyvolgye Idosek Otthona és Apolasi Központ Nonprofit Kft. (1)
 
@@ -621,9 +621,9 @@ Haszno Score: **76**/100
 
 ## Szent Lorinc Patika Bt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/571963) – Budapest · **73**
+- [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/571963) – Budapest · **71**
 
 ## Szep és Ep Fog Fogaszati Kft. (1)
 
@@ -633,9 +633,9 @@ Haszno Score: **73**/100
 
 ## Tech People Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Safety Evaluation and Risk Management Physician (LV)](https://haszno.com/hu/allasok/kulso/571964) – Budapest · **83**
+- [Safety Evaluation and Risk Management Physician (LV)](https://haszno.com/hu/allasok/kulso/571964) – Budapest · **81**
 
 ## Telemedi (1)
 

@@ -288,9 +288,9 @@ Haszno Score: **62**/100
 
 ## Hc Linear Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **81**
+- [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **78**
 
 ## Henkel (1)
 
@@ -336,9 +336,9 @@ Haszno Score: **75**/100
 
 ## Intersnack Magyarország Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Social Media &amp; Content Manager CEE](https://haszno.com/hu/allasok/kulso/572039) – Budapest · **85**
+- [Social Media &amp; Content Manager CEE](https://haszno.com/hu/allasok/kulso/572039) – Budapest · **83**
 
 ## Janus Henderson Investors (2)
 
@@ -624,10 +624,10 @@ Haszno Score: **88**/100
 
 ## Roche (2)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Regional Digital Campaign Expert (Maternity Cover)](https://haszno.com/hu/allasok/kulso/539281) – Hungary · **65**
-- [Digital Campaign Specialist](https://haszno.com/hu/allasok/kulso/539276) – Hungary · **61**
+- [Regional Digital Campaign Expert (Maternity Cover)](https://haszno.com/hu/allasok/kulso/539281) – Hungary · **67**
+- [Digital Campaign Specialist](https://haszno.com/hu/allasok/kulso/539276) – Hungary · **63**
 
 ## Rossmann HU (1)
 

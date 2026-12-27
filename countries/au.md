@@ -1,11 +1,25 @@
 # Australia – Ausztrália
 
-92 open jobs · 65 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+104 open jobs · 64 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Halter – Australia · remote · **76** · 🆕
+- [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Jamf – Australia · remote · **78** · 🆕
+- [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Halter – Australia · remote · **78** · 🆕
+- [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/737408) – Precision Medicine Group – Australia · remote · **83** · 🆕
+- [GTM Systems Architect - APAC](https://haszno.com/hu/allasok/kulso/737409) – Elevenlabs – Australia · remote · **82** · 🆕
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737441) – BJAK – Australia · remote · **78** · 🆕
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/737442) – BJAK – Australia · remote · **78** · 🆕
+- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/737443) – BJAK – Australia · remote · **78** · 🆕
+- [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737446) – BJAK – Australia · remote · **78** · 🆕
+- [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/737447) – BJAK – Australia · remote · **78** · 🆕
+- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/737449) – BJAK – Australia · remote · **78** · 🆕
+- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737465) – BJAK – Australia · remote · **76** · 🆕
+- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737480) – BJAK – Australia · remote · **76** · 🆕
+- [Senior Sales Manager (NSW)](https://haszno.com/hu/allasok/kulso/737482) – StackAdapt – Australia · remote · **76** · 🆕
 - [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Jamf – Australia · remote · **78** · 🆕
 - [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Deloitte – Brisbane, Queensland, Australia · **76** · 🆕
 
@@ -77,10 +91,18 @@ Haszno Score: **75**/100
 
 - [Site Reliability Engineer (Australia, Remote)](https://haszno.com/hu/allasok/kulso/533426) – Australia · remote · **75**
 
-## BJAK (5)
+## BJAK (13)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737480) – Australia · remote · **76** · 🆕
+- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737465) – Australia · remote · **76** · 🆕
+- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/737449) – Australia · remote · **78** · 🆕
+- [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/737447) – Australia · remote · **78** · 🆕
+- [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737446) – Australia · remote · **78** · 🆕
+- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/737443) – Australia · remote · **78** · 🆕
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/737442) – Australia · remote · **78** · 🆕
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737441) – Australia · remote · **78** · 🆕
 - [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/688767) – Australia · remote · **76**
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – Australia · remote · **76**
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – Australia · remote · **76**
@@ -150,10 +172,11 @@ Haszno Score: **80**/100
 
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/665894) – Australia · remote · **80**
 
-## Elevenlabs (1)
+## Elevenlabs (2)
 
-Haszno Score: **75**/100
+Haszno Score: **79**/100
 
+- [GTM Systems Architect - APAC](https://haszno.com/hu/allasok/kulso/737409) – Australia · remote · **82** · 🆕
 - [Public Sector Partnerships - Australia](https://haszno.com/hu/allasok/kulso/476768) – Australia · remote · **75**
 
 ## EXL (1)
@@ -161,12 +184,6 @@ Haszno Score: **75**/100
 Haszno Score: **68**/100
 
 - [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – Australia · **68**
-
-## ExtraHop (1)
-
-Haszno Score: **77**/100
-
-- [Senior Service Delivery Coordinator](https://haszno.com/hu/allasok/kulso/476836) – Australia · remote · **77**
 
 ## FICO (1)
 
@@ -194,10 +211,12 @@ Haszno Score: **81**/100
 
 - [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Australia · **81**
 
-## Halter (4)
+## Halter (6)
 
 Haszno Score: **76**/100
 
+- [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Australia · remote · **78** · 🆕
+- [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Australia · remote · **76** · 🆕
 - [Territory Manager (Charleville)](https://haszno.com/hu/allasok/kulso/696341) – Australia · remote · **76**
 - [Territory Manager (Bundaberg)](https://haszno.com/hu/allasok/kulso/696340) – Australia · remote · **76**
 - [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Australia · remote · **76**
@@ -225,16 +244,17 @@ Haszno Score: **78**/100
 
 ## infisical (1)
 
+Haszno Score: **71**/100
+
+- [Solutions Engineer (ANZ)](https://haszno.com/hu/allasok/kulso/621170) – Australia · remote · **71**
+
+## Jamf (3)
+
 Haszno Score: **76**/100
 
-- [Solutions Engineer (ANZ)](https://haszno.com/hu/allasok/kulso/621170) – Australia · remote · **76**
-
-## Jamf (2)
-
-Haszno Score: **78**/100
-
+- [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Australia · remote · **78** · 🆕
 - [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Australia · remote · **78** · 🆕
-- [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Australia · remote · **78**
+- [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Australia · remote · **73**
 
 ## Kasada (2)
 
@@ -294,6 +314,12 @@ Haszno Score: **78**/100
 
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/652683) – Australia · **78**
 
+## Precision Medicine Group (1)
+
+Haszno Score: **83**/100
+
+- [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/737408) – Australia · remote · **83** · 🆕
+
 ## Rimini Street, Inc (1)
 
 Haszno Score: **76**/100
@@ -350,10 +376,11 @@ Haszno Score: **68**/100
 - [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – Australia · **68**
 - [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – Australia · **68**
 
-## StackAdapt (1)
+## StackAdapt (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
+- [Senior Sales Manager (NSW)](https://haszno.com/hu/allasok/kulso/737482) – Australia · remote · **76** · 🆕
 - [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – Australia · remote · **71**
 
 ## Syneos Health India Private Limited (2)
@@ -365,9 +392,9 @@ Haszno Score: **81**/100
 
 ## Talentful (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior GTM Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621168) – Australia · remote · **78**
+- [Senior GTM Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621168) – Australia · remote · **73**
 - [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Australia · remote · **78**
 
 ## Temporal Technologies (1)
@@ -387,12 +414,6 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Australia · **70**
-
-## UpGuard (1)
-
-Haszno Score: **73**/100
-
-- [IT Operations Analyst](https://haszno.com/hu/allasok/kulso/476838) – Australia · remote · **73**
 
 ## Vivanti Consulting (1)
 

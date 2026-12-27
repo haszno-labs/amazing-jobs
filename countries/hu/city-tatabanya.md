@@ -72,9 +72,9 @@ Haszno Score: **83**/100
 
 ## Nhsz Tatabanya Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [IT üzemeltetési és fejlesztési koordinátor](https://haszno.com/hu/allasok/kulso/426171) – Tatabánya · **78**
+- [IT üzemeltetési és fejlesztési koordinátor](https://haszno.com/hu/allasok/kulso/426171) – Tatabánya · **75**
 
 ## Pannon Work Iskolaszövetkezet (1)
 

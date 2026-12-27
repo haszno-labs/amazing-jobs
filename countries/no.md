@@ -1,14 +1,24 @@
 # Norway – Norvégia
 
-16 open jobs · 9 companies · Haszno Score 73/100
+17 open jobs · 10 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/737161) – Armada – Norway · remote · **78** · 🆕
 
 ## Accenture Nordics (1)
 
 Haszno Score: **71**/100
 
 - [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/637763) – Oslo, Norway · **71**
+
+## Armada (1)
+
+Haszno Score: **78**/100
+
+- [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/737161) – Norway · remote · **78** · 🆕
 
 ## Atlas Taxi AS (1)
 

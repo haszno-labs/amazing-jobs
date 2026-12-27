@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T11:11:38.560Z</updated>
+  <updated>2026-12-27T13:11:34.893Z</updated>
+  <entry>
+    <title>Senior Full-stack Developer (TypeScript/Node.JS) - Webcams – Windy.com</title>
+    <id>https://haszno.com/hu/allasok/kulso/736487</id>
+    <link href="https://haszno.com/hu/allasok/kulso/736487"/>
+    <published>2026-12-27T12:03:26.000Z</published>
+    <updated>2026-12-27T12:03:26.000Z</updated>
+    <summary>Praha · Haszno Score 69/100</summary>
+  </entry>
   <entry>
     <title>Procesní inženýr pro automatizaci – ManpowerGroup s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/735338</id>
@@ -397,13 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Bečváry · Haszno Score 59/100</summary>
-  </entry>
-  <entry>
-    <title>Mzdová/ý účetní – VIVACO s.r.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/653502</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653502"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Olomouc · Haszno Score 73/100</summary>
   </entry>
 </feed>

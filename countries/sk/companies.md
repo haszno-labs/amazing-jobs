@@ -4,7 +4,7 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-**1** · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md)
+**1** · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (3)
 
@@ -39,14 +39,17 @@ Haszno Score: **59**/100
 
 - [Systémový administrátor / systémová administrátorka](https://haszno.com/hu/allasok/kulso/578329) – Bratislava · **59**
 
-## 1.day s.r.o. (4)
+## 1.day s.r.o. (7)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
-- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/585730) – Trnava · **77**
-- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/576661) – Šurany · **77**
-- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/576658) – Senica · **77**
-- [Asistent/ka predaja](https://haszno.com/hu/allasok/kulso/566322) – Trnava · **78**
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736492) – Bratislava · **84** · 🆕
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736491) – Hlohovec · **84** · 🆕
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736490) – Palárikovo · **84** · 🆕
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/585730) – Trnava · **79**
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/576661) – Šurany · **79**
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/576658) – Senica · **79**
+- [Asistent/ka predaja](https://haszno.com/hu/allasok/kulso/566322) – Trnava · **80**
 
 ## 3 Energy SK, s.r.o. (3)
 
@@ -3273,10 +3276,11 @@ Haszno Score: **69**/100
 
 - [Recepčná/ý, klientský poradca](https://haszno.com/hu/allasok/kulso/566235) – Galanta · **69**
 
-## Bloomreach (1)
+## Bloomreach (2)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
+- [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Slovakia · remote · **78** · 🆕
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **65**
 
 ## BMZ a.s. (1)
@@ -7319,21 +7323,3 @@ Haszno Score: **77**/100
 Haszno Score: **66**/100
 
 - [Hľadáme špecialistu pre bezpečnosť a regulačnú dokumentáciu kozmetiky](https://haszno.com/hu/allasok/kulso/579363) – Nitra · **66**
-
-## EOF, s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [Office/Admin assistant](https://haszno.com/hu/allasok/kulso/588127) – Trnava · **72**
-
-## EP Investment Advisors, s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [Dispečer železničnej prevádzky](https://haszno.com/hu/allasok/kulso/582305) – Kráľovský Chlmec, L. Kossutha 1233/99, Kráľovský Chlmec · **72**
-
-## EPC Global Solutions Slovakia, s.r.o. (1)
-
-Haszno Score: **70**/100
-
-- [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **70**

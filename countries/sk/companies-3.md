@@ -4,7 +4,21 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-[1](companies.md) · [2](companies-2.md) · **3** · [4](companies-4.md)
+[1](companies.md) · [2](companies-2.md) · **3** · [4](companies-4.md) · [5](companies-5.md)
+
+## Management Solutions, s.r.o. (2)
+
+Haszno Score: **77**/100
+
+- [Operátor výroby - Giraltovce M/Ž](https://haszno.com/hu/allasok/kulso/557375) – Giraltovce · **76**
+- [Mechanik do autorizovaného servisu - Bardejov](https://haszno.com/hu/allasok/kulso/554653) – Bardejov · **78**
+
+## MANGO (2)
+
+Haszno Score: **69**/100
+
+- [Predajný poradca / Predajná poradkyňa – MANGO Bratislava](https://haszno.com/hu/allasok/kulso/576686) – Bratislava · **69**
+- [Predajný poradca / Predajná poradkyňa – MANGO Košice](https://haszno.com/hu/allasok/kulso/557746) – Košice · **69**
 
 ## ManpowerGroup Slovensko s.r.o. (106)
 
@@ -632,10 +646,11 @@ Haszno Score: **77**/100
 
 - [Hlavný účtovník (m/ž)](https://haszno.com/hu/allasok/kulso/609049) – Dunajská Streda · **77**
 
-## McDonald's (11)
+## McDonald's (12)
 
-Haszno Score: **58**/100
+Haszno Score: **59**/100
 
+- [Vedúci úseku](https://haszno.com/hu/allasok/kulso/736489) – Košice · **64** · 🆕
 - [Staň sa súčasťou Mcdonald´s Banská Bystrica - Práca na plný úväzok](https://haszno.com/hu/allasok/kulso/587072) – Banská Bystrica · **64**
 - [Diaľničný McDonald's D1 Lúka hľadá kolegov/kolegyne na plný alebo skrátený úväzok od 1150€](https://haszno.com/hu/allasok/kulso/555603) – Lúka · **50**
 - [Brigáda pre študentov v McDonald's D1 Triblavina od 6,75 €/hod.](https://haszno.com/hu/allasok/kulso/555593) – Bratislava · **55**
@@ -5084,10 +5099,10 @@ Haszno Score: **76**/100
 
 ## Productive Playhouse (2)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Bilingual Project Contributor (Slovak / English)](https://haszno.com/hu/allasok/kulso/571504) – Slovakia · remote · **80**
-- [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Slovakia · remote · **77**
+- [Bilingual Project Contributor (Slovak / English)](https://haszno.com/hu/allasok/kulso/571504) – Slovakia · remote · **75**
+- [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Slovakia · remote · **75**
 
 ## PROENERGS s.r.o. (1)
 
@@ -6123,9 +6138,9 @@ Haszno Score: **57**/100
 
 ## Roche (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **69**
+- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **71**
 
 ## ROCKWOOL Slovensko, s.r.o. (1)
 
@@ -6759,19 +6774,3 @@ Haszno Score: **60**/100
 Haszno Score: **62**/100
 
 - [Operátor/ka monitorovacieho strediska](https://haszno.com/hu/allasok/kulso/594930) – Ružinov · **62**
-
-## Seesame, s.r.o. (2)
-
-Haszno Score: **78**/100
-
-- [Account Manager \| Consumer &amp; Reputation Impact Team](https://haszno.com/hu/allasok/kulso/584431) – Mlynské nivy 48, Bratislava · **80**
-- [Senior Public Affairs Manager / Account Director](https://haszno.com/hu/allasok/kulso/580680) – Mlynské nivy 48, Ružinov, Bratislava · **75**
-
-## Segula Slovensko s.r.o. (4)
-
-Haszno Score: **80**/100
-
-- [Logistics Project Manager](https://haszno.com/hu/allasok/kulso/585410) – Piešťany · **77**
-- [Material Flow &amp; Industrial Logistics Engineer](https://haszno.com/hu/allasok/kulso/584524) – Bratislava · **79**
-- [Paint Process Engineer](https://haszno.com/hu/allasok/kulso/582306) – Bratislavský kraj · **81**
-- [Senior Logistics Project Engineer – Warehouse Design &amp; Automation](https://haszno.com/hu/allasok/kulso/544821) – Horná Streda · **82**

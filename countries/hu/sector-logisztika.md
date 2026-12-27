@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-378 open jobs · 231 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+378 open jobs · 231 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Valeo – Veszprém · **80** · 🆕
 - [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Arrow Electronics – Budapest · **73** · 🆕
@@ -17,7 +17,6 @@
 - [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Givaudan – Makó · **78** · 🆕
 - [Alkatrész értékesítő / Raktáros](https://haszno.com/hu/allasok/kulso/703541) – Volvo Hungaria Kft. – Polgar · **81** · 🆕
 - [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Pannon Work Iskolaszövetkezet – Zala · **85** · 🆕
-- [Maintenance Planner](https://haszno.com/hu/allasok/kulso/703677) – Huntsman Corporation Hungary Zrt. – Petfurdo · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -106,9 +105,9 @@ Haszno Score: **70**/100
 
 ## Axial Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Székesfehérvár · **83**
+- [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Székesfehérvár · **81**
 
 ## Axiom Technologies (1)
 
@@ -658,7 +657,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Maintenance Planner](https://haszno.com/hu/allasok/kulso/703677) – Petfurdo · **78** · 🆕
+- [Maintenance Planner](https://haszno.com/hu/allasok/kulso/703677) – Petfurdo · **78**
 
 ## Huperion Kft. (1)
 
@@ -1343,9 +1342,9 @@ Haszno Score: **84**/100
 
 ## Stx Horseboxes Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/546162) – Székesfehérvár · **73**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/546162) – Székesfehérvár · **71**
 
 ## Szerencsejatek Zrt. (1)
 

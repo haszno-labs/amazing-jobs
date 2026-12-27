@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-377 open jobs · 220 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+377 open jobs · 220 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Medior IT Project Manager](https://haszno.com/hu/allasok/kulso/735380) – PwC Hungary – Budapest · remote · **80** · 🆕
 - [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735201) – DXC Technology – Budapest · **84** · 🆕
@@ -12,8 +12,6 @@
 - [C++ Senior Software Engineer - Linux Kernel](https://haszno.com/hu/allasok/kulso/730697) – Arista Networks – Hungary · remote · **81** · 🆕
 - [PLC Programozó Villamosmérnök](https://haszno.com/hu/allasok/kulso/703523) – Adecco Kft. – Sopron · **85** · 🆕
 - [CNC gépkezelő és programozó ( Balatonlelle )](https://haszno.com/hu/allasok/kulso/703626) – Forum Plussz Kft. – Balatonlelle · **78** · 🆕
-- [IT On-site Support Specialist – Jászfényszaru](https://haszno.com/hu/allasok/kulso/703568) – Cleverant Kft. – Jászfényszaru · **78** · 🆕
-- [Senior Data Engineer Managed Services (m/f/d) Data Platform Operations – German speaking](https://haszno.com/hu/allasok/kulso/696506) – x1F – Budapest · remote · **78** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -268,7 +266,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [IT On-site Support Specialist – Jászfényszaru](https://haszno.com/hu/allasok/kulso/703568) – Jászfényszaru · **78** · 🆕
+- [IT On-site Support Specialist – Jászfényszaru](https://haszno.com/hu/allasok/kulso/703568) – Jászfényszaru · **78**
 
 ## Club Tihany Zrt. (1)
 
@@ -986,7 +984,7 @@ Haszno Score: **75**/100
 - [SAP Service Delivery Manager](https://haszno.com/hu/allasok/kulso/103602) – Hungary · remote · **70**
 - [SAP PS Consultant](https://haszno.com/hu/allasok/kulso/2664) – Hungary · remote · **72**
 - [SAP QM Consultant](https://haszno.com/hu/allasok/kulso/2143) – Hungary · remote · **70**
-- [Senior Linux Engineer with German](https://haszno.com/hu/allasok/kulso/1709) – Hungary · remote · **72**
+- [Senior Linux Engineer with German](https://haszno.com/hu/allasok/kulso/1709) – Hungary · remote · **67**
 
 ## Neuron Automation (1)
 
@@ -996,9 +994,9 @@ Haszno Score: **75**/100
 
 ## Nhsz Tatabanya Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [IT üzemeltetési és fejlesztési koordinátor](https://haszno.com/hu/allasok/kulso/426171) – Tatabánya · **78**
+- [IT üzemeltetési és fejlesztési koordinátor](https://haszno.com/hu/allasok/kulso/426171) – Tatabánya · **75**
 
 ## Nisz Nemzeti Infokommunikacios Szolgáltató Zartkoruen Mukodo Reszvenyta (1)
 
@@ -1467,7 +1465,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **76**/100
 
-- [Senior Data Engineer Managed Services (m/f/d) Data Platform Operations – German speaking](https://haszno.com/hu/allasok/kulso/696506) – Budapest · remote · **78** · 🆕
+- [Senior Data Engineer Managed Services (m/f/d) Data Platform Operations – German speaking](https://haszno.com/hu/allasok/kulso/696506) – Budapest · remote · **78**
 - [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – Budapest · remote · **78**
 - [Solution Architect Microsoft (m/w/d) – German speaking](https://haszno.com/hu/allasok/kulso/567056) – Budapest · remote · **73**
 

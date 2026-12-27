@@ -177,9 +177,9 @@ Haszno Score: **76**/100
 
 ## E Hungary Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/572087) – Szeged · **78**
+- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/572087) – Szeged · **76**
 - [Szenior ügyfélszolgálati szakértő](https://haszno.com/hu/allasok/kulso/324447) – Budapest · **78**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
@@ -383,9 +383,9 @@ Haszno Score: **74**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Szerviz munkafelvevő](https://haszno.com/hu/allasok/kulso/572086) – Hungary · **75**
+- [Szerviz munkafelvevő](https://haszno.com/hu/allasok/kulso/572086) – Hungary · **73**
 
 ## Mercarius Kft. (1)
 

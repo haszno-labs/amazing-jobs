@@ -38,10 +38,10 @@ Haszno Score: **85**/100
 
 ## AGCO Corporation (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Receptionist](https://haszno.com/hu/allasok/kulso/644118) – Budapest · **78**
-- [Receptionist](https://haszno.com/hu/allasok/kulso/637745) – Budapest · **78**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/637745) – Budapest · **73**
 
 ## Alsónémedi Önkormányzati Konyha (1)
 
@@ -273,22 +273,22 @@ Haszno Score: **75**/100
 
 ## JLL (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Receptionist](https://haszno.com/hu/allasok/kulso/659315) – Budapest · **80**
-- [Receptionist](https://haszno.com/hu/allasok/kulso/637753) – Budapest · **76**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/637753) – Budapest · **71**
 
 ## Kerekegyházi Közös Önkormányzati Hivatal (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [szakács](https://haszno.com/hu/allasok/kulso/595190) – Kerekegyháza · **81**
+- [szakács](https://haszno.com/hu/allasok/kulso/595190) – Kerekegyháza · **76**
 
 ## KESZTHELYI KÓRHÁZ (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **86**
+- [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **81**
 - [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **81**
 
 ## Kfc (27)

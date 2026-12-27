@@ -1,15 +1,14 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-292 open jobs · 199 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+292 open jobs · 199 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Mav Palyamukodtetesi Zrt. – Debrecen · **88** · 🆕
 - [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/703563) – Mav Palyamukodtetesi Zrt. – Szolnok · **88** · 🆕
 - [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – ASSA ABLOY Group – Székesfehérvár · **78** · 🆕
-- [Betonelemgyártó](https://haszno.com/hu/allasok/kulso/703663) – Leier Hungaria Kft. – Janoshaza · **83** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -670,7 +669,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **83**/100
 
-- [Betonelemgyártó](https://haszno.com/hu/allasok/kulso/703663) – Janoshaza · **83** · 🆕
+- [Betonelemgyártó](https://haszno.com/hu/allasok/kulso/703663) – Janoshaza · **83**
 
 ## Libri (1)
 
@@ -837,9 +836,9 @@ Haszno Score: **78**/100
 
 ## Off Highway Hungary Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Festő operátor](https://haszno.com/hu/allasok/kulso/546178) – Győr · **76**
+- [Festő operátor](https://haszno.com/hu/allasok/kulso/546178) – Győr · **74**
 
 ## Opus Titasz Zrt. (2)
 

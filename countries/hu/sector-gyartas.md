@@ -276,9 +276,9 @@ Haszno Score: **76**/100
 
 ## Dana Hungary Gyártó Kft. Pt (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Minőségbiztosítási technikus](https://haszno.com/hu/allasok/kulso/546176) – Győr · **78**
+- [Minőségbiztosítási technikus](https://haszno.com/hu/allasok/kulso/546176) – Győr · **76**
 
 ## Danubius Hotels Zrt. (1)
 
@@ -331,9 +331,9 @@ Haszno Score: **78**/100
 
 ## E S T M Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/546312) – Monostorapati · **86**
+- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/546312) – Monostorapati · **84**
 - [Minőségbiztosítási munkatárs](https://haszno.com/hu/allasok/kulso/129224) – Monostorapati · **72**
 
 ## Ecopro Bm Hungary Zrt. (1)
@@ -1011,10 +1011,10 @@ Haszno Score: **73**/100
 
 ## Schaeffler (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/713970) – Szombathely · **80** · 🆕
-- [Forgácsoló](https://haszno.com/hu/allasok/kulso/537769) – Hungary · **67**
+- [Forgácsoló](https://haszno.com/hu/allasok/kulso/537769) – Hungary · **65**
 
 ## Schaeffler Debrecen Kft. (1)
 

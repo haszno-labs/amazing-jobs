@@ -76,10 +76,10 @@ Haszno Score: **73**/100
 
 ## Mashreq (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Pakistan · **77**
-- [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **72**
+- [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **70**
 - [Senior Manager, Capital Management](https://haszno.com/hu/allasok/kulso/489164) – Pakistan · **70**
 
 ## Mindrift (1)

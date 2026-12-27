@@ -651,11 +651,11 @@ Haszno Score: **62**/100
 
 ## CS Outsource (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Guest Relations Specialist](https://haszno.com/hu/allasok/kulso/734129) – Hungary · remote · **76**
 - [Virtual Assistant](https://haszno.com/hu/allasok/kulso/708704) – Hungary · remote · **78**
-- [Virtual Assistant](https://haszno.com/hu/allasok/kulso/637751) – Hungary · **70**
+- [Virtual Assistant](https://haszno.com/hu/allasok/kulso/637751) – Hungary · **65**
 
 ## Daniella Kft. (1)
 
@@ -1608,11 +1608,11 @@ Haszno Score: **70**/100
 
 ## KOSTAL Group (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Global Compensation &amp; Benefits Specialist](https://haszno.com/hu/allasok/kulso/523504) – Hungary · **61**
 - [Senior Solution Architect - E-Mobility (m/f/d)](https://haszno.com/hu/allasok/kulso/411927) – Hungary · remote · **75**
-- [Global Compensation &amp; Benefits Specialist](https://haszno.com/hu/allasok/kulso/183579) – Hungary · remote · **75**
+- [Global Compensation &amp; Benefits Specialist](https://haszno.com/hu/allasok/kulso/183579) – Hungary · remote · **71**
 
 ## Közszolgállás (1)
 
@@ -1902,10 +1902,10 @@ Haszno Score: **68**/100
 
 ## Menton Jobs Kft. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Commercial Leader](https://haszno.com/hu/allasok/kulso/629804) – Hungary · **75**
-- [Szerviz munkafelvevő](https://haszno.com/hu/allasok/kulso/572086) – Hungary · **75**
+- [Szerviz munkafelvevő](https://haszno.com/hu/allasok/kulso/572086) – Hungary · **73**
 - [Kirendeltségvezető](https://haszno.com/hu/allasok/kulso/324354) – Hungary · **75**
 - [Üzletági értékesítő](https://haszno.com/hu/allasok/kulso/178464) – Hungary · **66**
 
@@ -2090,7 +2090,7 @@ Haszno Score: **75**/100
 - [SAP Service Delivery Manager](https://haszno.com/hu/allasok/kulso/103602) – Hungary · remote · **70**
 - [SAP PS Consultant](https://haszno.com/hu/allasok/kulso/2664) – Hungary · remote · **72**
 - [SAP QM Consultant](https://haszno.com/hu/allasok/kulso/2143) – Hungary · remote · **70**
-- [Senior Linux Engineer with German](https://haszno.com/hu/allasok/kulso/1709) – Hungary · remote · **72**
+- [Senior Linux Engineer with German](https://haszno.com/hu/allasok/kulso/1709) – Hungary · remote · **67**
 
 ## Naos Hungary Kft. (1)
 
@@ -2499,10 +2499,10 @@ Haszno Score: **69**/100
 
 ## Roche (2)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Regional Digital Campaign Expert (Maternity Cover)](https://haszno.com/hu/allasok/kulso/539281) – Hungary · **65**
-- [Digital Campaign Specialist](https://haszno.com/hu/allasok/kulso/539276) – Hungary · **61**
+- [Regional Digital Campaign Expert (Maternity Cover)](https://haszno.com/hu/allasok/kulso/539281) – Hungary · **67**
+- [Digital Campaign Specialist](https://haszno.com/hu/allasok/kulso/539276) – Hungary · **63**
 
 ## Roland Berger (1)
 
@@ -2572,7 +2572,7 @@ Haszno Score: **66**/100
 - [Senior CMC Material &amp; Documentation Flow Manager](https://haszno.com/hu/allasok/kulso/551285) – Hungary · **64**
 - [Trial Disclosure Manager](https://haszno.com/hu/allasok/kulso/551284) – Hungary · **66**
 - [R&amp;D Business Process Specialist](https://haszno.com/hu/allasok/kulso/551283) – Hungary · **64**
-- [Talent Sourcing Partner (French Speaking)](https://haszno.com/hu/allasok/kulso/537768) – Hungary · **69**
+- [Talent Sourcing Partner (French Speaking)](https://haszno.com/hu/allasok/kulso/537768) – Hungary · **67**
 - [Domain Engineer](https://haszno.com/hu/allasok/kulso/537762) – Hungary · **67**
 
 ## Santen (1)
@@ -2601,9 +2601,9 @@ Haszno Score: **70**/100
 
 ## Schaeffler (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Forgácsoló](https://haszno.com/hu/allasok/kulso/537769) – Hungary · **67**
+- [Forgácsoló](https://haszno.com/hu/allasok/kulso/537769) – Hungary · **65**
 
 ## Schneider Electric (1)
 
@@ -2947,7 +2947,7 @@ Haszno Score: **67**/100
 Haszno Score: **68**/100
 
 - [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **72** · 🆕
-- [Global Study Manager/Lead - FSP - EMEA](https://haszno.com/hu/allasok/kulso/696508) – Hungary · **74** · 🆕
+- [Global Study Manager/Lead - FSP - EMEA](https://haszno.com/hu/allasok/kulso/696508) – Hungary · **74**
 - [Study Manager - FSP - EMEA](https://haszno.com/hu/allasok/kulso/567060) – Hungary · **65**
 - [Customer Service Representative – Italian Speaker](https://haszno.com/hu/allasok/kulso/537761) – Hungary · **65**
 - [Senior Manager, Commercial Analytics &amp; Reporting](https://haszno.com/hu/allasok/kulso/490359) – Hungary · **65**

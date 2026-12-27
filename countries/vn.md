@@ -1,8 +1,15 @@
 # Vietnam – Vietnám
 
-10 open jobs · 10 companies · Haszno Score 74/100
+14 open jobs · 11 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+
+- [Business Unit Head, Vietnam](https://haszno.com/hu/allasok/kulso/737374) – BJAK – Vietnam · remote · **76** · 🆕
+- [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/737437) – BJAK – Vietnam · remote · **76** · 🆕
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737445) – BJAK – Vietnam · remote · **78** · 🆕
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/737448) – BJAK – Vietnam · remote · **78** · 🆕
 
 ## Aghanim (1)
 
@@ -15,6 +22,15 @@ Haszno Score: **80**/100
 Haszno Score: **80**/100
 
 - [ETC, Key Account Executive, All Genders](https://haszno.com/hu/allasok/kulso/715330) – Ho Chi Minh City, Vietnam · **80**
+
+## BJAK (4)
+
+Haszno Score: **77**/100
+
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/737448) – Vietnam · remote · **78** · 🆕
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737445) – Vietnam · remote · **78** · 🆕
+- [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/737437) – Vietnam · remote · **76** · 🆕
+- [Business Unit Head, Vietnam](https://haszno.com/hu/allasok/kulso/737374) – Vietnam · remote · **76** · 🆕
 
 ## Cosmox (1)
 

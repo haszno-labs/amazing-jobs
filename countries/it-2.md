@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,172 open jobs · 1,088 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
+4,173 open jobs · 1,089 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2674,6 +2674,12 @@ Haszno Score: **61**/100
 - [OPERATORI ADDETTI ALLA CLEAN ROOM\_ACERRA (NA)](https://haszno.com/hu/allasok/kulso/619919) – Acerra (NA) · **62**
 - [ADDETTO/A ALLA GESTIONE E-COMMERCE\_ARZANO (NA)](https://haszno.com/hu/allasok/kulso/555581) – Arzano (NA) · **60**
 - [RESPONSABILE AMMINISTRATIVO/A\_NAPOLI (NA)](https://haszno.com/hu/allasok/kulso/552365) – provincia di Napoli · **60**
+
+## TRM Labs (1)
+
+Haszno Score: **76**/100
+
+- [Account Director, Southern Europe - Public Sector](https://haszno.com/hu/allasok/kulso/737182) – Italy · remote · **76** · 🆕
 
 ## Tufin (1)
 

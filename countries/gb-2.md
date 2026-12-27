@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,625 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+4,619 open jobs · 1,089 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1387,9 +1387,9 @@ Haszno Score: **76**/100
 - [Project Controller](https://haszno.com/hu/allasok/kulso/545821) – Luton · **78**
 - [Principal Network Engineer](https://haszno.com/hu/allasok/kulso/545820) – London · **74**
 
-## Temporal Technologies (8)
+## Temporal Technologies (6)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Senior Platform Architect, EMEA](https://haszno.com/hu/allasok/kulso/524900) – United Kingdom · remote · **78**
 - [Account Executive, Commercial New Logo](https://haszno.com/hu/allasok/kulso/484784) – United Kingdom · remote · **73**
@@ -1397,8 +1397,6 @@ Haszno Score: **73**/100
 - [Manager, Developer Advocacy (EMEA)](https://haszno.com/hu/allasok/kulso/484777) – United Kingdom · remote · **73**
 - [Senior Account Executive, Growth](https://haszno.com/hu/allasok/kulso/484776) – United Kingdom · remote · **73**
 - [Business Development Representative, EMEA](https://haszno.com/hu/allasok/kulso/468220) – United Kingdom · remote · **75**
-- [Senior Solutions Architect, Commercial](https://haszno.com/hu/allasok/kulso/426958) – United Kingdom · remote · **70**
-- [Senior Account Executive, FSI](https://haszno.com/hu/allasok/kulso/426954) – United Kingdom · remote · **70**
 
 ## Tenth Revolution Group (4)
 
@@ -2079,13 +2077,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Agentic Engineer \| Belfast \| Graduate to Mid-Level (0-5 years experience)](https://haszno.com/hu/allasok/kulso/673604) – Belfast, Northern Ireland, UK · **73**
-
-## Varicent (2)
-
-Haszno Score: **66**/100
-
-- [Account Executive - International](https://haszno.com/hu/allasok/kulso/426982) – United Kingdom · remote · **66**
-- [Account Executive - International (French Speaking)](https://haszno.com/hu/allasok/kulso/426978) – United Kingdom · remote · **66**
 
 ## Veeam Software (2)
 

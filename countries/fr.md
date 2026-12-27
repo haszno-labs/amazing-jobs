@@ -1,11 +1,12 @@
 # France – Franciaország
 
-709 open jobs · 90 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+707 open jobs · 91 companies · Haszno Score 74/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – Ping Identity – France · remote · **82** · 🆕
 - [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Coexya – Paris, Île-de-France, France · **76** · 🆕
 - [Collection Group Manager – Men's Leather Goods &amp;…](https://haszno.com/hu/allasok/kulso/710136) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
 - [STAGE-E-commerce Experience Project Assistant- Septembre…](https://haszno.com/hu/allasok/kulso/710137) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
@@ -20,8 +21,8 @@
 - [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – SEIDOR – France · **77** · 🆕
 - [Mandataire en assurance H/F](https://haszno.com/hu/allasok/kulso/707517) – Skiill – France · **73** · 🆕
 - [Consultant en recrutement H/F](https://haszno.com/hu/allasok/kulso/707528) – Skiill – France · **73** · 🆕
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/737189) – Algolia – France · remote · **76** · 🆕
 - [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Deloitte – Grenoble, Auvergne-Rhône-Alpes, France · **78** · 🆕
-- [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – SEIDOR – France · **77** · 🆕
 
 ## Accenture France (1)
 
@@ -86,21 +87,20 @@ Haszno Score: **68**/100
 - [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/618628) – Franta · remote · **67**
 - [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/618627) – Franta · remote · **67**
 
-## Alan (5)
+## Alan (4)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
 - [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Paris, Île-de-France, France · **73**
 - [Fullstack Software Engineer (x/f/m) - Growth](https://haszno.com/hu/allasok/kulso/588160) – France · remote · **71**
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/540349) – France · remote · **69**
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/540348) – France · remote · **69**
-- [Field Marketing Manager](https://haszno.com/hu/allasok/kulso/426957) – France · remote · **68**
 
 ## Algolia (1)
 
-Haszno Score: **68**/100
+Haszno Score: **76**/100
 
-- [Enterprise Account Executive, DACH](https://haszno.com/hu/allasok/kulso/426962) – France · remote · **68**
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/737189) – France · remote · **76** · 🆕
 
 ## ALTEN (1)
 
@@ -382,12 +382,11 @@ Haszno Score: **73**/100
 - [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – France · **73**
 - [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – France · **73**
 
-## Lightspeed Commerce (2)
+## Lightspeed Commerce (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Strategic Account Manager – Enterprise Hospitality (Lyon)](https://haszno.com/hu/allasok/kulso/435185) – France · remote · **75**
-- [Field Account Executive](https://haszno.com/hu/allasok/kulso/426971) – France · remote · **70**
 
 ## LVMH Moët Hennessy Louis Vuitton SE (194)
 
@@ -632,15 +631,14 @@ Haszno Score: **76**/100
 
 - [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/613887) – Hauts-de-France · **76**
 
-## Mozilla (5)
+## Mozilla (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – France · remote · **78**
 - [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **78**
 - [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **76**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/513304) – France · **70**
-- [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/426970) – France · remote · **70**
 
 ## Nabla (6)
 
@@ -649,7 +647,7 @@ Haszno Score: **87**/100
 - [Senior back-end engineer](https://haszno.com/hu/allasok/kulso/518898) – Paris office · remote · **92**
 - [Sales Development Representative, SMB &amp; Primary Care - France](https://haszno.com/hu/allasok/kulso/198431) – Paris · **87**
 - [Customer Success Specialist - France](https://haszno.com/hu/allasok/kulso/198430) – Paris · **87**
-- [Marketing GTM France - Internship](https://haszno.com/hu/allasok/kulso/198429) – Paris office · **87**
+- [Marketing GTM France - Internship](https://haszno.com/hu/allasok/kulso/198429) – Paris office · **83**
 - [Senior full stack engineer](https://haszno.com/hu/allasok/kulso/162205) – Paris office, Paris · remote · **87**
 - [Senior Application Security Engineer](https://haszno.com/hu/allasok/kulso/162204) – Paris office, France\: Remote · **84**
 
@@ -950,6 +948,12 @@ Haszno Score: **73**/100
 
 - [Talent Acquisition Manager GTM](https://haszno.com/hu/allasok/kulso/500809) – France · **73**
 
+## Ping Identity (1)
+
+Haszno Score: **82**/100
+
+- [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – France · remote · **82** · 🆕
+
 ## Q-Tech (1)
 
 Haszno Score: **70**/100
@@ -1054,7 +1058,7 @@ Haszno Score: **65**/100
 Haszno Score: **72**/100
 
 - [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – France · **77** · 🆕
-- [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – France · **77** · 🆕
+- [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – France · **77**
 - [Developer](https://haszno.com/hu/allasok/kulso/521346) – France · **70**
 - [DevOps Expert](https://haszno.com/hu/allasok/kulso/521334) – France · **70**
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/521330) – France · **70**

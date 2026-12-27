@@ -1,12 +1,21 @@
 # Hong Kong SAR China – Hongkong KKT
 
-15 open jobs · 10 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+23 open jobs · 11 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Head of Finance](https://haszno.com/hu/allasok/kulso/737373) – BJAK – Hong Kong SAR China · remote · **80** · 🆕
 - [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – OKX – Hong Kong, Hong Kong SAR · **83** · 🆕
+- [Business Unit Head, Hong Kong](https://haszno.com/hu/allasok/kulso/737436) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
+- [Business Unit Head - Travel FX App](https://haszno.com/hu/allasok/kulso/737439) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
+- [Business Unit Head - Stock Trading App](https://haszno.com/hu/allasok/kulso/737440) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
+- [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/737452) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
+- [CEO - AI Finance](https://haszno.com/hu/allasok/kulso/737453) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737454) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737478) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
+- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/737481) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -14,12 +23,11 @@ Haszno Score: **62**/100
 
 - [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Hong Kong · **62**
 
-## Animoca Brands Limited (2)
+## Animoca Brands (1)
 
-Haszno Score: **71**/100
+Haszno Score: **65**/100
 
 - [Data Platform &amp; Product Analytics Engineer](https://haszno.com/hu/allasok/kulso/492375) – Hong Kong · **65**
-- [Data Platform &amp; Product Analytics Engineer](https://haszno.com/hu/allasok/kulso/476834) – Hong Kong SAR China · remote · **76**
 
 ## Binance (2)
 
@@ -27,6 +35,20 @@ Haszno Score: **80**/100
 
 - [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Hong Kong SAR China · remote · **82**
 - [Binance Accelerator Program - VIP Sales operation](https://haszno.com/hu/allasok/kulso/572980) – Hong Kong SAR China · remote · **77**
+
+## BJAK (9)
+
+Haszno Score: **76**/100
+
+- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/737481) – Hong Kong SAR China · remote · **76** · 🆕
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737478) – Hong Kong SAR China · remote · **76** · 🆕
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737454) – Hong Kong SAR China · remote · **76** · 🆕
+- [CEO - AI Finance](https://haszno.com/hu/allasok/kulso/737453) – Hong Kong SAR China · remote · **76** · 🆕
+- [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/737452) – Hong Kong SAR China · remote · **76** · 🆕
+- [Business Unit Head - Stock Trading App](https://haszno.com/hu/allasok/kulso/737440) – Hong Kong SAR China · remote · **76** · 🆕
+- [Business Unit Head - Travel FX App](https://haszno.com/hu/allasok/kulso/737439) – Hong Kong SAR China · remote · **76** · 🆕
+- [Business Unit Head, Hong Kong](https://haszno.com/hu/allasok/kulso/737436) – Hong Kong SAR China · remote · **76** · 🆕
+- [Head of Finance](https://haszno.com/hu/allasok/kulso/737373) – Hong Kong SAR China · remote · **80** · 🆕
 
 ## Comply365 (1)
 

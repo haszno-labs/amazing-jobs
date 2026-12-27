@@ -1,12 +1,13 @@
 # Pécs · Hungary – Magyarország
 
-41 open jobs · 31 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+42 open jobs · 32 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/734137) – Concentrix – Pécs · **84** · 🆕
+- [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/737580) – Shell Pécs Zsolnay Vilmos utca 4. – Pécs · **78** · 🆕
 
 ## Aprocikk Kft. (1)
 
@@ -82,10 +83,10 @@ Haszno Score: **75**/100
 
 ## Hc Linear Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Vezetői asszisztens és irodai koordinátor](https://haszno.com/hu/allasok/kulso/434474) – Pécs · **78**
-- [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **81**
+- [Marketingkommunikációs koordinátor](https://haszno.com/hu/allasok/kulso/426196) – Pécs · **78**
 
 ## Korber Group (1)
 
@@ -173,6 +174,12 @@ Haszno Score: **76**/100
 Haszno Score: **78**/100
 
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532512) – Pécs · **78**
+
+## Shell Pécs Zsolnay Vilmos utca 4. (1)
+
+Haszno Score: **78**/100
+
+- [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/737580) – Pécs · **78** · 🆕
 
 ## Si Energy Kereskedelmi és Szolgáltató Kft. (1)
 

@@ -1,10 +1,50 @@
 # Sweden – Svédország
 
-11,940 open jobs · 2,619 companies · Haszno Score 73/100 · 🆕 137 new in 24 h
+11,966 open jobs · 2,623 companies · Haszno Score 73/100 · 🆕 159 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
+
+## Skoogs Bränsle Aktiebolag (1)
+
+Haszno Score: **64**/100
+
+- [Verkstadsansvarig till Skoogs Bränsle i Piteå](https://haszno.com/hu/allasok/kulso/605915) – Piteå · **64**
+
+## Sköllersta församling (1)
+
+Haszno Score: **62**/100
+
+- [Säsongsarbetare kyrkogård 2027](https://haszno.com/hu/allasok/kulso/701352) – Hallsberg · **62**
+
+## Sköna fötter - ute i skogen (1)
+
+Haszno Score: **57**/100
+
+- [Medicinsk fotvård](https://haszno.com/hu/allasok/kulso/606743) – Strängnäs · **57**
+
+## Skövde kommun (17)
+
+Haszno Score: **70**/100
+
+- [Sommarjobb - sjuksköterskeassistent](https://haszno.com/hu/allasok/kulso/700569) – Skövde · **72**
+- [Sommarjobb - sjuksköterska](https://haszno.com/hu/allasok/kulso/700567) – Skövde · **72**
+- [Sommarjobb - rehabassistent](https://haszno.com/hu/allasok/kulso/700541) – Skövde · **72**
+- [Sommarjobb – legitimerad fysioterapeut](https://haszno.com/hu/allasok/kulso/700540) – Skövde · **72**
+- [Sommarjobb - legitimerad arbetsterapeut](https://haszno.com/hu/allasok/kulso/700539) – Skövde · **72**
+- [Svärtagårdsskolan söker resurslärare](https://haszno.com/hu/allasok/kulso/632763) – Skövde · **74**
+- [Stödassistent till Daglig verksamhet](https://haszno.com/hu/allasok/kulso/610498) – Skövde · **69**
+- [VVS ingenjör med styrkompetens](https://haszno.com/hu/allasok/kulso/610418) – Skövde · **69**
+- [Rydskolan söker speciallärare 100%](https://haszno.com/hu/allasok/kulso/607423) – Skövde · **69**
+- [Undersköterska till Hemtjänst Billingen](https://haszno.com/hu/allasok/kulso/584276) – Skövde · **69**
+- [Undersköterska till Ekedals äldreboende](https://haszno.com/hu/allasok/kulso/584275) – Skövde · **69**
+- [Sommarjobb inom äldreomsorg, funktionsstöd och socialpsykiatri](https://haszno.com/hu/allasok/kulso/578000) – Skövde · **74**
+- [Stödassistent till korttidshem LSS barn och unga](https://haszno.com/hu/allasok/kulso/577796) – Skövde · **69**
+- [Enhetschef utredning omsorg](https://haszno.com/hu/allasok/kulso/574277) – Skövde · **69**
+- [Fritidsledare](https://haszno.com/hu/allasok/kulso/574263) – Skövde · **69**
+- [Omsorgspersonal till Bemanningsenhetens poolverksamhet](https://haszno.com/hu/allasok/kulso/542813) – Skövde · **67**
+- [Driftingenjörer till Skövde VA](https://haszno.com/hu/allasok/kulso/542773) – Skövde · **67**
 
 ## Skövde Slakteri Aktiebolag (1)
 
@@ -310,6 +350,12 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [AFIS-personal till South Lapland Airport](https://haszno.com/hu/allasok/kulso/640407) – Vilhelmina · **77**
+
+## Southside Pub i Stockholm AB (1)
+
+Haszno Score: **70**/100
+
+- [Servitör/servitris/runners till irländsk pub](https://haszno.com/hu/allasok/kulso/736502) – Stockholm · **70** · 🆕
 
 ## Söderhamns kommun (3)
 
@@ -781,7 +827,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **69**/100
 
-- [Företagssköterska till Stegeholm i Västervik](https://haszno.com/hu/allasok/kulso/695468) – Västervik · **69** · 🆕
+- [Företagssköterska till Stegeholm i Västervik](https://haszno.com/hu/allasok/kulso/695468) – Västervik · **69**
 
 ## Stegra AB (1)
 
@@ -858,9 +904,9 @@ Haszno Score: **77**/100
 
 ## Stewarts Kylservice Aktiebolag (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Kyltekniker](https://haszno.com/hu/allasok/kulso/624413) – Ale · **62**
+- [Kyltekniker](https://haszno.com/hu/allasok/kulso/624413) – Ale · **57**
 
 ## Stift Årsta Gård (1)
 
@@ -1699,7 +1745,7 @@ Haszno Score: **68**/100
 - [Aspirant inom byggledning Stockholm - transmission](https://haszno.com/hu/allasok/kulso/541748) – Sundbyberg · **67**
 - [Processledare för kapaciteter](https://haszno.com/hu/allasok/kulso/541729) – Sundbyberg · **67**
 - [Aspirant inom byggledning Göteborg - transmission](https://haszno.com/hu/allasok/kulso/541679) – Göteborg · **67**
-- [Beredskapsspecialist](https://haszno.com/hu/allasok/kulso/540966) – Sundbyberg · **69**
+- [Beredskapsspecialist](https://haszno.com/hu/allasok/kulso/540966) – Sundbyberg · **67**
 
 ## Svenska N'ergy AB (7)
 
@@ -3433,7 +3479,7 @@ Haszno Score: **79**/100
 - [Förbättringsledare till Spinova](https://haszno.com/hu/allasok/kulso/638991) – Torsås · **82**
 - [Produktionsplanerare](https://haszno.com/hu/allasok/kulso/632669) – Vimmerby · **82**
 - [Kockar för extraarbete till Kårservice](https://haszno.com/hu/allasok/kulso/624420) – Linköping · **82**
-- [Köksmästare till Kårservice](https://haszno.com/hu/allasok/kulso/624419) – Linköping · **82**
+- [Köksmästare till Kårservice](https://haszno.com/hu/allasok/kulso/624419) – Linköping · **77**
 - [Area manager](https://haszno.com/hu/allasok/kulso/615564) – Vimmerby · **77**
 - [Kvalitetsledare till internationellt industriföretag](https://haszno.com/hu/allasok/kulso/615556) – Vimmerby · **77**
 - [Avdelningschef](https://haszno.com/hu/allasok/kulso/615516) – Kinda · **77**
@@ -3519,9 +3565,9 @@ Haszno Score: **69**/100
 
 ## Uppsala Jobb Poll AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Kontaktpersoner sökes i Tierp/Örbyhus området](https://haszno.com/hu/allasok/kulso/540962) – Tierp · **78**
+- [Kontaktpersoner sökes i Tierp/Örbyhus området](https://haszno.com/hu/allasok/kulso/540962) – Tierp · **76**
 - [Kontaktperson sökes Eskilstuna](https://haszno.com/hu/allasok/kulso/540961) – Eskilstuna · **78**
 
 ## Uppsala kommun (27)

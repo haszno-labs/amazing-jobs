@@ -1,16 +1,21 @@
 # China – Kína
 
-68 open jobs · 45 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+74 open jobs · 46 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Business Unit Head - China](https://haszno.com/hu/allasok/kulso/737388) – BJAK – China · remote · **76** · 🆕
+- [Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/737407) – Precision Medicine Group – China · remote · **83** · 🆕
+- [Business Unit Head - Wealth Management App](https://haszno.com/hu/allasok/kulso/737438) – BJAK – China · remote · **76** · 🆕
+- [CEO - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737450) – BJAK – China · remote · **76** · 🆕
+- [CEO - AI Investing](https://haszno.com/hu/allasok/kulso/737451) – BJAK – China · remote · **76** · 🆕
+- [Engineering Lead](https://haszno.com/hu/allasok/kulso/737464) – BJAK – China · remote · **76** · 🆕
 - [HRBP](https://haszno.com/hu/allasok/kulso/703502) – CAXA – Beijing, China · **70** · 🆕
 - [区域总监](https://haszno.com/hu/allasok/kulso/703501) – CAXA – Ningbo, Zhejiang, China · **70** · 🆕
 - [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – CAXA – Ningbo, Zhejiang, China · **70** · 🆕
 - [AI Agent开发工程师](https://haszno.com/hu/allasok/kulso/697455) – 北京汽车研究总院有限公司 – Beijing, China · **69** · 🆕
-- [IoT Field Engineer - China &amp; Region](https://haszno.com/hu/allasok/kulso/706477) – Canonical – China · remote · **83** · 🆕
 
 ## ABB (1)
 
@@ -63,10 +68,15 @@ Haszno Score: **75**/100
 
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75**
 
-## BJAK (10)
+## BJAK (15)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
+- [Engineering Lead](https://haszno.com/hu/allasok/kulso/737464) – China · remote · **76** · 🆕
+- [CEO - AI Investing](https://haszno.com/hu/allasok/kulso/737451) – China · remote · **76** · 🆕
+- [CEO - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737450) – China · remote · **76** · 🆕
+- [Business Unit Head - Wealth Management App](https://haszno.com/hu/allasok/kulso/737438) – China · remote · **76** · 🆕
+- [Business Unit Head - China](https://haszno.com/hu/allasok/kulso/737388) – China · remote · **76** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – China · remote · **78**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **78**
 - [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **80**
@@ -82,7 +92,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **83**/100
 
-- [IoT Field Engineer - China &amp; Region](https://haszno.com/hu/allasok/kulso/706477) – China · remote · **83** · 🆕
+- [IoT Field Engineer - China &amp; Region](https://haszno.com/hu/allasok/kulso/706477) – China · remote · **83**
 
 ## CAXA (3)
 
@@ -197,6 +207,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – China · **70**
+
+## Precision Medicine Group (1)
+
+Haszno Score: **83**/100
+
+- [Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/737407) – China · remote · **83** · 🆕
 
 ## RMG Talent (1)
 

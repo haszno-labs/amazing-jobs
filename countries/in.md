@@ -1,11 +1,12 @@
 # India
 
-321 open jobs · 214 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+322 open jobs · 214 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – EXL – Noida, Uttar Pradesh, India · **76** · 🆕
 - [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – EXL – Noida, Uttar Pradesh, India · **74** · 🆕
 - [Senior Manager - Data Privacy &amp; Protection](https://haszno.com/hu/allasok/kulso/715333) – CoinDCX – Bengaluru, Karnataka, India · **73** · 🆕
 - [Airline Account Manager](https://haszno.com/hu/allasok/kulso/707397) – Freightos – India · **73** · 🆕
@@ -414,10 +415,11 @@ Haszno Score: **68**/100
 
 - [Sr. Developer Azure App](https://haszno.com/hu/allasok/kulso/504819) – India · **68**
 
-## EXL (10)
+## EXL (11)
 
 Haszno Score: **70**/100
 
+- [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – Noida, Uttar Pradesh, India · **76** · 🆕
 - [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – Noida, Uttar Pradesh, India · **74** · 🆕
 - [3628804-Executives](https://haszno.com/hu/allasok/kulso/715328) – Kochi, Kerala, India · **74**
 - [1984776-Manager](https://haszno.com/hu/allasok/kulso/685109) – Gurugram, Haryana, India · **72**
@@ -1006,17 +1008,17 @@ Haszno Score: **68**/100
 
 ## Productive Playhouse (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Punjabi Language Project Contributor](https://haszno.com/hu/allasok/kulso/602960) – India · **72**
 - [Chhattisgarhi Language Project Contributor](https://haszno.com/hu/allasok/kulso/602938) – India · **72**
-- [Bilingual Project Contributor (Bhojpuri / English)](https://haszno.com/hu/allasok/kulso/538011) – India · **72**
+- [Bilingual Project Contributor (Bhojpuri / English)](https://haszno.com/hu/allasok/kulso/538011) – India · **70**
 
 ## Pythian (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Oracle Database Consultant](https://haszno.com/hu/allasok/kulso/538055) – India · **68**
+- [Oracle Database Consultant](https://haszno.com/hu/allasok/kulso/538055) – India · **66**
 
 ## Qualcomm (1)
 
@@ -1351,9 +1353,9 @@ Haszno Score: **74**/100
 
 ## Walmart - Internal (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [DISTINGUISHED, SOFTWARE ENGINEER](https://haszno.com/hu/allasok/kulso/537993) – India · **62**
+- [DISTINGUISHED, SOFTWARE ENGINEER](https://haszno.com/hu/allasok/kulso/537993) – India · **60**
 
 ## WebEngage (7)
 

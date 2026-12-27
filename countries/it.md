@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,172 open jobs · 1,088 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
+4,173 open jobs · 1,089 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,8 +8,8 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Account Director, Southern Europe - Public Sector](https://haszno.com/hu/allasok/kulso/737182) – TRM Labs – Italy · remote · **76** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707410) – Mindrift – Italy · **77** · 🆕
-- [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/697262) – Checkmarx – Italy · **70** · 🆕
 
 ## AB Lavoro (12)
 
@@ -1107,7 +1107,7 @@ Haszno Score: **79**/100
 - [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Italy · remote · **82**
 - [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Italy · remote · **82**
 - [Pre-Sales Engineer (Sicilia)](https://haszno.com/hu/allasok/kulso/679330) – Italy · remote · **82**
-- [Area Sales Manager Central Italy (Lazio and Abruzzo)](https://haszno.com/hu/allasok/kulso/516741) – Italy · remote · **80**
+- [Area Sales Manager Central Italy (Lazio and Abruzzo)](https://haszno.com/hu/allasok/kulso/516741) – Italy · remote · **75**
 - [Area Sales Manager (Toscana,Umbria and Marche)](https://haszno.com/hu/allasok/kulso/455605) – Italy · remote · **75**
 - [Area Sales Manager (Veneto and Sardinia)](https://haszno.com/hu/allasok/kulso/455603) – Italy · remote · **75**
 
@@ -1752,7 +1752,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/697262) – Italy · **70** · 🆕
+- [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/697262) – Italy · **70**
 
 ## Click Risorse Srl (1)
 
@@ -4571,15 +4571,15 @@ Haszno Score: **75**/100
 
 ## Lexroom (7)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Field Account Executive \| Italian Market (Genova)](https://haszno.com/hu/allasok/kulso/637301) – Italy · remote · **84**
 - [Field Account Executive \| Italian Market (Roma)](https://haszno.com/hu/allasok/kulso/637297) – Italy · remote · **84**
 - [Field Account Executive \| Italian Market (Treviso)](https://haszno.com/hu/allasok/kulso/508426) – Italy · remote · **77**
 - [Field Account Executive \| Italian Market (Verona/Padova)](https://haszno.com/hu/allasok/kulso/476540) – Italy · remote · **77**
-- [Field Account Executive \| Italian Market (Firenze)](https://haszno.com/hu/allasok/kulso/426945) – Italy · remote · **77**
-- [Field Account Executive \| Italian Market (Napoli)](https://haszno.com/hu/allasok/kulso/426944) – Italy · remote · **77**
-- [Field Account Executive \| Italian Market (Torino)](https://haszno.com/hu/allasok/kulso/426943) – Italy · remote · **77**
+- [Field Account Executive \| Italian Market (Firenze)](https://haszno.com/hu/allasok/kulso/426945) – Italy · remote · **74**
+- [Field Account Executive \| Italian Market (Napoli)](https://haszno.com/hu/allasok/kulso/426944) – Italy · remote · **74**
+- [Field Account Executive \| Italian Market (Torino)](https://haszno.com/hu/allasok/kulso/426943) – Italy · remote · **74**
 
 ## Link HR (1)
 

@@ -18,9 +18,9 @@ Haszno Score: **80**/100
 
 ## Productive Playhouse (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Latvian Language Project Contributor](https://haszno.com/hu/allasok/kulso/538056) – Latvia · **72**
+- [Latvian Language Project Contributor](https://haszno.com/hu/allasok/kulso/538056) – Latvia · **70**
 
 ## Reģ. Nr. 2919902697 (1)
 
@@ -51,7 +51,7 @@ Haszno Score: **60**/100
 
 ## Reģ. Nr. 40003052790 (12)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/653447) – Rīga · **64**
 - [Kurjers](https://haszno.com/hu/allasok/kulso/653446) – Valmiera · **64**
@@ -60,7 +60,7 @@ Haszno Score: **61**/100
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/589855) – Rīga · **59**
 - [Informācijas tehnoloģiju struktūrvienības vadītājs /direktors](https://haszno.com/hu/allasok/kulso/589854) – Lidosta "Rīga" · **59**
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/589640) – Rīga · **59**
-- [Finanšu direktors](https://haszno.com/hu/allasok/kulso/589585) – Lidosta "Rīga" · **59**
+- [Finanšu direktors](https://haszno.com/hu/allasok/kulso/589585) – Lidosta "Rīga" · **54**
 - [Skaitļošanas sistēmu analītiķis](https://haszno.com/hu/allasok/kulso/589532) – Lidosta "Rīga" · **59**
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/589439) – Ogre · **62**
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/589438) – Jūrmala · **62**
@@ -99,11 +99,11 @@ Haszno Score: **55**/100
 
 ## Reģ. Nr. 40003220000 (4)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Ārstniecības iestādes klientu un pacientu reģistrators](https://haszno.com/hu/allasok/kulso/653423) – Jūrmala · **62**
 - [Finanšu direktors](https://haszno.com/hu/allasok/kulso/653422) – Jūrmala · **62**
-- [Virtuves darbinieks](https://haszno.com/hu/allasok/kulso/589652) – Jūrmala · **57**
+- [Virtuves darbinieks](https://haszno.com/hu/allasok/kulso/589652) – Jūrmala · **52**
 - [Apkopējs](https://haszno.com/hu/allasok/kulso/589222) – Jūrmala · **60**
 
 ## Reģ. Nr. 40003246194 (1)
@@ -190,7 +190,7 @@ Haszno Score: **58**/100
 
 - [Sētnieks](https://haszno.com/hu/allasok/kulso/653444) – Rīga · **64**
 - [Sanitārs](https://haszno.com/hu/allasok/kulso/653443) – Rīga · **64**
-- [Sanitārs](https://haszno.com/hu/allasok/kulso/635945) – Rīga · **64**
+- [Sanitārs](https://haszno.com/hu/allasok/kulso/635945) – Rīga · **59**
 - [Psihiatrs](https://haszno.com/hu/allasok/kulso/590041) – Rīga · **55**
 - [Narkologs](https://haszno.com/hu/allasok/kulso/590040) – Rīga · **55**
 - [Kardiologs](https://haszno.com/hu/allasok/kulso/590039) – Rīga · **55**

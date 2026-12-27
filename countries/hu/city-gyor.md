@@ -74,9 +74,9 @@ Haszno Score: **78**/100
 
 ## Dana Hungary Gyártó Kft. Pt (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Minőségbiztosítási technikus](https://haszno.com/hu/allasok/kulso/546176) – Győr · **78**
+- [Minőségbiztosítási technikus](https://haszno.com/hu/allasok/kulso/546176) – Győr · **76**
 
 ## Dana Limited (1)
 
@@ -261,9 +261,9 @@ Haszno Score: **81**/100
 
 ## Off Highway Hungary Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Festő operátor](https://haszno.com/hu/allasok/kulso/546178) – Győr · **76**
+- [Festő operátor](https://haszno.com/hu/allasok/kulso/546178) – Győr · **74**
 - [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **81**
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)

@@ -156,10 +156,10 @@ Haszno Score: **81**/100
 
 ## DP World (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **80**
-- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **82**
+- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **77**
 - [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **75**
 
 ## Dp World Logistics Hungary Kft. (2)

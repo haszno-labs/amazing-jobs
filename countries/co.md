@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-79 open jobs · 52 companies · Haszno Score 71/100 · 🆕 12 new in 24 h
+79 open jobs · 52 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Buscamos personas con discapacidad física trabaja desde casa como Asesor(a) de c](https://haszno.com/hu/allasok/kulso/707422) – EMTELCO S.A. – Colombia · **75** · 🆕
 - [Buscamos Asesores de Servicio al Cliente y/o recuperación de cartera / Trabajo d](https://haszno.com/hu/allasok/kulso/707439) – EMTELCO S.A. – Colombia · **75** · 🆕
@@ -14,10 +14,6 @@
 - [Analista de Reclutamiento Masivo (Remoto)](https://haszno.com/hu/allasok/kulso/707548) – Dower People – Colombia · **70** · 🆕
 - [Buscamos Asesores de Servicio al Cliente trabajo desde casa - Descansa Domingos](https://haszno.com/hu/allasok/kulso/707550) – EMTELCO S.A. – Colombia · **75** · 🆕
 - [Asesor de retenciones//Trabajo en casa - Lunes a Sábado](https://haszno.com/hu/allasok/kulso/707559) – EMTELCO S.A. – Colombia · **75** · 🆕
-- [Desarrollador Backend Java](https://haszno.com/hu/allasok/kulso/697254) – NTT DATA – Colombia · **77** · 🆕
-- [Buscamos Estudiantes en Áreas de Sistemas, Software para trabajar desde casa //](https://haszno.com/hu/allasok/kulso/697275) – EMTELCO S.A. – Colombia · **75** · 🆕
-- [Vendedor Call Center // Teletrabajo](https://haszno.com/hu/allasok/kulso/697277) – EMTELCO S.A. – Colombia · **75** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Mindrift – Colombia · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -100,8 +96,8 @@ Haszno Score: **75**/100
 - [Trabaja desde CASA/ Descansa domingos y festivos](https://haszno.com/hu/allasok/kulso/707447) – Colombia · **75** · 🆕
 - [Buscamos Asesores de Servicio al Cliente y/o recuperación de cartera / Trabajo d](https://haszno.com/hu/allasok/kulso/707439) – Colombia · **75** · 🆕
 - [Buscamos personas con discapacidad física trabaja desde casa como Asesor(a) de c](https://haszno.com/hu/allasok/kulso/707422) – Colombia · **75** · 🆕
-- [Vendedor Call Center // Teletrabajo](https://haszno.com/hu/allasok/kulso/697277) – Colombia · **75** · 🆕
-- [Buscamos Estudiantes en Áreas de Sistemas, Software para trabajar desde casa //](https://haszno.com/hu/allasok/kulso/697275) – Colombia · **75** · 🆕
+- [Vendedor Call Center // Teletrabajo](https://haszno.com/hu/allasok/kulso/697277) – Colombia · **75**
+- [Buscamos Estudiantes en Áreas de Sistemas, Software para trabajar desde casa //](https://haszno.com/hu/allasok/kulso/697275) – Colombia · **75**
 
 ## Equisoft (1)
 
@@ -195,7 +191,7 @@ Haszno Score: **70**/100
 Haszno Score: **74**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707477) – Colombia · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Colombia · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Colombia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582820) – Colombia · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/569138) – Colombia · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/551641) – Colombia · **72**
@@ -211,7 +207,7 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [Líder de Inteligencia Artificial - Machine Learning](https://haszno.com/hu/allasok/kulso/707448) – Colombia · **77** · 🆕
-- [Desarrollador Backend Java](https://haszno.com/hu/allasok/kulso/697254) – Colombia · **77** · 🆕
+- [Desarrollador Backend Java](https://haszno.com/hu/allasok/kulso/697254) – Colombia · **77**
 
 ## Peak Support (1)
 

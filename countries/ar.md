@@ -1,15 +1,13 @@
 # Argentina – Argentína
 
-68 open jobs · 49 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+68 open jobs · 49 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Teleperformance – Argentina · **75** · 🆕
 - [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – Sovos – San Miguel de Tucumán, Tucumán, Argentina · **73** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Mindrift – Argentina · **77** · 🆕
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Mindrift – Argentina · **77** · 🆕
 
 ## Acclaro (1)
 
@@ -122,13 +120,13 @@ Haszno Score: **70**/100
 
 ## Halter (5)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
 - [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Argentina · remote · **76**
-- [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Argentina · remote · **78**
-- [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Argentina · remote · **78**
-- [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Argentina · remote · **78**
-- [Head of Sales, Mesopotamia](https://haszno.com/hu/allasok/kulso/602363) – Argentina · remote · **78**
+- [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Argentina · remote · **73**
+- [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Argentina · remote · **73**
+- [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Argentina · remote · **73**
+- [Head of Sales, Mesopotamia](https://haszno.com/hu/allasok/kulso/602363) – Argentina · remote · **73**
 
 ## Happy Agencies (1)
 
@@ -158,8 +156,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **74**/100
 
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Argentina · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Argentina · **77** · 🆕
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Argentina · **77**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Argentina · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **72**

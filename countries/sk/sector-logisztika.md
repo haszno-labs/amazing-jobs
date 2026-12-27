@@ -191,9 +191,9 @@ Haszno Score: **81**/100
 
 ## EPC Global Solutions Slovakia, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **70**
+- [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **73**
 
 ## EUROtruck, s.r.o. (2)
 

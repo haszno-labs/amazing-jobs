@@ -10,10 +10,10 @@
 
 ## 1.day s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/585730) – Trnava · **77**
-- [Asistent/ka predaja](https://haszno.com/hu/allasok/kulso/566322) – Trnava · **78**
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/585730) – Trnava · **79**
+- [Asistent/ka predaja](https://haszno.com/hu/allasok/kulso/566322) – Trnava · **80**
 
 ## A&amp;A Telepartners s. r. o. (1)
 

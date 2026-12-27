@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,641 open jobs
+1,642 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2059,8 +2059,9 @@
 
 - [Chovateľ / chovateľka hydiny](https://haszno.com/hu/allasok/kulso/594907) – Farma HYZA a.s. – Padáň · **66**
 
-## Palárikovo (1)
+## Palárikovo (2)
 
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736490) – 1.day s.r.o. – Palárikovo · **84** · 🆕
 - [Farmaceut/farmaceutka](https://haszno.com/hu/allasok/kulso/595079) – M &amp; P med., s.r.o. – Štúrova 89, Palárikovo · **66**
 
 ## Papradno (1)

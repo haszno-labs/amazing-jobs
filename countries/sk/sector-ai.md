@@ -1,8 +1,12 @@
 # AI – MI · Slovakia – Szlovákia
 
-57 open jobs · 37 companies · Haszno Score 72/100
+58 open jobs · 38 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Bloomreach – Slovakia · remote · **78** · 🆕
 
 ## ableneo Slovensko s.r.o. (1)
 
@@ -27,6 +31,12 @@ Haszno Score: **71**/100
 Haszno Score: **75**/100
 
 - [Senior AI-assisted Full-stack Application Developer (m/w) – on-site](https://haszno.com/hu/allasok/kulso/582434) – Bučany · **75**
+
+## Bloomreach (1)
+
+Haszno Score: **78**/100
+
+- [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Slovakia · remote · **78** · 🆕
 
 ## Caterpillar Slovakia, s. r. o. (2)
 

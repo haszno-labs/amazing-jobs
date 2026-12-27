@@ -1,12 +1,58 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,571 open jobs · 1,282 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+3,580 open jobs · 1,280 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## TD SYNNEX (5)
+
+Haszno Score: **78**/100
+
+- [AI and Cloud Security Analyst](https://haszno.com/hu/allasok/kulso/678838) – remote · **80**
+- [AI and Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/678837) – remote · **78**
+- [Microsoft Security Commercial Lead Europe](https://haszno.com/hu/allasok/kulso/650378) – remote · **82**
+- [SAP BW / BDC Developer (Data Engineer – SAP Data &amp; BI) (m/f/d)](https://haszno.com/hu/allasok/kulso/444227) – remote · **75**
+- [Compliance Analyst - Europe](https://haszno.com/hu/allasok/kulso/444111) – remote · **76**
+
+## TE Connectivity (5)
+
+Haszno Score: **76**/100
+
+- [Manager of Project Management &amp; Digital Solutions - Remote EMEA (M/F/D) (COLLEGN](https://haszno.com/hu/allasok/kulso/605697) – remote · **78**
+- [ASIC AMS Verification Engineer (m/f/d) - Remote Europe (\#, BE, DE, 12459)](https://haszno.com/hu/allasok/kulso/403575) – remote · **80**
+- [Field Application Engineer - Distribution (m/w/d) - REMOTE EMEA (\#, HE, DE, \#)](https://haszno.com/hu/allasok/kulso/290000) – remote · **74**
+- [Senior Manager (m/f/d) - Commercial Intelligence (REMOTE EMEA) (BENSHEIM, HE, DE](https://haszno.com/hu/allasok/kulso/266753) – remote · **76**
+- [Senior Manager (m/f/d) - EHS (Calw, BW, DE, 64625)](https://haszno.com/hu/allasok/kulso/57737) – remote · **74**
+
+## Team Up Services (1)
+
+Haszno Score: **73**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/352292) – remote · **73**
+
+## team.blue (8)
+
+Haszno Score: **78**/100
+
+- [Risk Manager](https://haszno.com/hu/allasok/kulso/625028) – remote · **83**
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/622539) – remote · **81**
+- [AI, R&amp;D and Emerging Technology Lead](https://haszno.com/hu/allasok/kulso/571404) – remote · **79**
+- [Head of Strategic Commercial Projects](https://haszno.com/hu/allasok/kulso/567843) – remote · **81**
+- [Talent Acquisition and HR Lead - Part time](https://haszno.com/hu/allasok/kulso/483599) – remote · **79**
+- [Influencer Partnerships Manager](https://haszno.com/hu/allasok/kulso/385765) – remote · **76**
+- [Backend Engineer](https://haszno.com/hu/allasok/kulso/385762) – remote · **76**
+- [Full Stack Marketer](https://haszno.com/hu/allasok/kulso/103597) – remote · **72**
+
+## Teampilot (2)
+
+Haszno Score: **74**/100
+
+- [Backend Developer (Progress OpenEdge / ABL)](https://haszno.com/hu/allasok/kulso/477379) – remote · **76**
+- [SAP Consultant – FS-PM &amp; FS-CD Specialists (Designers &amp; Developers)](https://haszno.com/hu/allasok/kulso/293828) – remote · **71**
 
 ## TECCODD (2)
 
@@ -90,9 +136,9 @@ Haszno Score: **84**/100
 
 ## tetrapy GmbH (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [EU Kooperations-Arzt/Ärztin für telemedizinische Behandlungen mit medizinischem](https://haszno.com/hu/allasok/kulso/183577) – remote · **76**
+- [EU Kooperations-Arzt/Ärztin für telemedizinische Behandlungen mit medizinischem](https://haszno.com/hu/allasok/kulso/183577) – remote · **72**
 
 ## THE AD.GENCY GmbH (1)
 
@@ -552,12 +598,6 @@ Haszno Score: **71**/100
 
 - [Business Development Officer (High-Risk)](https://haszno.com/hu/allasok/kulso/425788) – remote · **71**
 
-## UTILITY PARTNERS GmbH (1)
-
-Haszno Score: **76**/100
-
-- [Consultant (m/w/d) Smart Metering](https://haszno.com/hu/allasok/kulso/2688) – remote · **76**
-
 ## Utopia Co-Living (1)
 
 Haszno Score: **75**/100
@@ -792,9 +832,9 @@ Haszno Score: **76**/100
 
 ## vHive (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Operations AI Specialist](https://haszno.com/hu/allasok/kulso/538192) – remote · **71**
+- [Operations AI Specialist](https://haszno.com/hu/allasok/kulso/538192) – remote · **69**
 
 ## ViaBill (2)
 

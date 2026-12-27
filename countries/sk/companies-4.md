@@ -4,7 +4,23 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-[1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4**
+[1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4** · [5](companies-5.md)
+
+## Seesame, s.r.o. (2)
+
+Haszno Score: **78**/100
+
+- [Account Manager \| Consumer &amp; Reputation Impact Team](https://haszno.com/hu/allasok/kulso/584431) – Mlynské nivy 48, Bratislava · **80**
+- [Senior Public Affairs Manager / Account Director](https://haszno.com/hu/allasok/kulso/580680) – Mlynské nivy 48, Ružinov, Bratislava · **75**
+
+## Segula Slovensko s.r.o. (4)
+
+Haszno Score: **80**/100
+
+- [Logistics Project Manager](https://haszno.com/hu/allasok/kulso/585410) – Piešťany · **77**
+- [Material Flow &amp; Industrial Logistics Engineer](https://haszno.com/hu/allasok/kulso/584524) – Bratislava · **79**
+- [Paint Process Engineer](https://haszno.com/hu/allasok/kulso/582306) – Bratislavský kraj · **81**
+- [Senior Logistics Project Engineer – Warehouse Design &amp; Automation](https://haszno.com/hu/allasok/kulso/544821) – Horná Streda · **82**
 
 ## SEISA Europe, s.r.o. (1)
 
@@ -2561,6 +2577,12 @@ Haszno Score: **74**/100
 Haszno Score: **72**/100
 
 - [Sales &amp; Presales Specialist – Servery a datová úložiště](https://haszno.com/hu/allasok/kulso/576654) – Pluhová 3133/10A, Nové Mesto, Bratislava · **72**
+
+## SYDNEY ANGEL s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Kaderník / kaderníčka](https://haszno.com/hu/allasok/kulso/736493) – Tomášikova, Bratislava · **77** · 🆕
 
 ## Sympatia Group ® (2)
 
@@ -6620,19 +6642,3 @@ Haszno Score: **60**/100
 Haszno Score: **65**/100
 
 - [Čašníčka](https://haszno.com/hu/allasok/kulso/548590) – Zverovka, Zuberec · **65**
-
-## Zvolenská mliekareň s.r.o. (5)
-
-Haszno Score: **77**/100
-
-- [Špecialista /špecialistka pre PPWR, EPR a ESG (vhodné aj pre absolventov)](https://haszno.com/hu/allasok/kulso/592567) – Zvolen · **73**
-- [Potravinársky technológ / technologička vývoja a výskumu (junior)](https://haszno.com/hu/allasok/kulso/592236) – T. G. Masaryka 8580, Zvolen · **75**
-- [Operátor/operátorka fermentácie ( ovládanie práce na PC je nutnosťou)](https://haszno.com/hu/allasok/kulso/587925) – Zvolen · **79**
-- [Plánovač/ plánovačka výroby.](https://haszno.com/hu/allasok/kulso/585845) – Zvolen · **79**
-- [Laborantka/laborant](https://haszno.com/hu/allasok/kulso/576845) – Zvolen · **79**
-
-## ZSS Nestor o.z. (1)
-
-Haszno Score: **67**/100
-
-- [Opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/565005) – Stred 449, Zázrivá · **67**

@@ -1,14 +1,13 @@
 # Philippines – Fülöp-szigetek
 
-166 open jobs · 109 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+165 open jobs · 108 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Human Resources Generalist - Full Remote](https://haszno.com/hu/allasok/kulso/707489) – Cube Care – Philippines · **77** · 🆕
 - [Property Manager - Full Remote](https://haszno.com/hu/allasok/kulso/707571) – Cube Care – Philippines · **77** · 🆕
-- [NOC Engineer](https://haszno.com/hu/allasok/kulso/697287) – 8x8 – Philippines · **70** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -20,7 +19,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [NOC Engineer](https://haszno.com/hu/allasok/kulso/697287) – Philippines · **70** · 🆕
+- [NOC Engineer](https://haszno.com/hu/allasok/kulso/697287) – Philippines · **70**
 
 ## Acadsoc (2)
 
@@ -143,9 +142,9 @@ Haszno Score: **77**/100
 
 ## Concentrix (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Senior Quality Evaluator](https://haszno.com/hu/allasok/kulso/538028) – Philippines · **72**
+- [Senior Quality Evaluator](https://haszno.com/hu/allasok/kulso/538028) – Philippines · **70**
 - [Business Analyst II](https://haszno.com/hu/allasok/kulso/496474) – Philippines · **70**
 
 ## CrossCountry Consulting (1)
@@ -366,9 +365,9 @@ Haszno Score: **65**/100
 
 ## Motorola Solutions (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Solutions Specialist I](https://haszno.com/hu/allasok/kulso/538029) – Philippines · **72**
+- [Solutions Specialist I](https://haszno.com/hu/allasok/kulso/538029) – Philippines · **70**
 
 ## Nagarro (1)
 
@@ -645,12 +644,6 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Senior Global Tax Specialist](https://haszno.com/hu/allasok/kulso/533430) – Philippines · remote · **75**
-
-## UpGuard (1)
-
-Haszno Score: **73**/100
-
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/476833) – Philippines · remote · **73**
 
 ## Vector Outsourcing Solutions Phils. Inc. (1)
 

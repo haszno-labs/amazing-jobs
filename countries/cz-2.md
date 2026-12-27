@@ -1,10 +1,18 @@
 # Czechia – Csehország
 
-7,628 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
+7,629 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## IF FACILITY a.s. (3)
+
+Haszno Score: **65**/100
+
+- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/563171) – Praha · **61**
+- [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/562141) – Bruntál · **65**
+- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/561093) – Praha · **68**
 
 ## IFE-CR,a.s. (1)
 
@@ -14,9 +22,9 @@ Haszno Score: **64**/100
 
 ## IGKIM STAV s.r.o. (1)
 
-Haszno Score: **54**/100
+Haszno Score: **49**/100
 
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/561203) – Czechia · **54**
+- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/561203) – Czechia · **49**
 
 ## Igor Rjabov (1)
 
@@ -1241,9 +1249,9 @@ Haszno Score: **68**/100
 
 ## JISTAB,a.s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [obsluha čerpací stanice (m+ž)](https://haszno.com/hu/allasok/kulso/559498) – Horoměřice · **65**
+- [obsluha čerpací stanice (m+ž)](https://haszno.com/hu/allasok/kulso/559498) – Horoměřice · **60**
 
 ## Jitka Bernklauová (1)
 
@@ -2278,10 +2286,10 @@ Haszno Score: **68**/100
 
 ## KOČORVA s.r.o. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [Obsluha strojů a zařízení na betonové výrobky](https://haszno.com/hu/allasok/kulso/564356) – Hulín · **64**
-- [Obsluha strojů a zařízení na betonové výrobky](https://haszno.com/hu/allasok/kulso/560744) – Pardubice · **68**
+- [Obsluha strojů a zařízení na betonové výrobky](https://haszno.com/hu/allasok/kulso/560744) – Pardubice · **63**
 
 ## KODAP Jablonec, s.r.o. (1)
 
@@ -2502,9 +2510,9 @@ Haszno Score: **78**/100
 
 ## KORD Praha s.r.o. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Ruční baliči, plniči a etiketovači](https://haszno.com/hu/allasok/kulso/563595) – Praha · **58**
+- [Ruční baliči, plniči a etiketovači](https://haszno.com/hu/allasok/kulso/563595) – Praha · **53**
 
 ## Koritensky a.s. (2)
 
@@ -3648,10 +3656,10 @@ Haszno Score: **62**/100
 
 ## LINTAR CZECH s.r.o. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
 - [Dělníci ve výrobě - obsluha návěsu](https://haszno.com/hu/allasok/kulso/562902) – Vodňany · **65**
-- [Zpracovatel masa (m/ž)](https://haszno.com/hu/allasok/kulso/560084) – Modřice · **65**
+- [Zpracovatel masa (m/ž)](https://haszno.com/hu/allasok/kulso/560084) – Modřice · **60**
 
 ## Lintar RENT CAR s.r.o. (3)
 
@@ -6638,9 +6646,9 @@ Haszno Score: **62**/100
 
 ## MS Personnel Outsourcing s.r.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Dělníci v oblasti výstavby budov](https://haszno.com/hu/allasok/kulso/559387) – Czechia · **57**
+- [Dělníci v oblasti výstavby budov](https://haszno.com/hu/allasok/kulso/559387) – Czechia · **52**
 
 ## MS steel s.r.o. (1)
 
@@ -6656,15 +6664,15 @@ Haszno Score: **65**/100
 
 ## MS-TEK Logistic s.r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Skladníci, obsluha manipulačních vozíků](https://haszno.com/hu/allasok/kulso/561423) – Pardubice · **62**
+- [Skladníci, obsluha manipulačních vozíků](https://haszno.com/hu/allasok/kulso/561423) – Pardubice · **57**
 
 ## MS.Personnel Agency s.r.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Pomocní dělníci ve výrobě](https://haszno.com/hu/allasok/kulso/559285) – Czechia · **57**
+- [Pomocní dělníci ve výrobě](https://haszno.com/hu/allasok/kulso/559285) – Czechia · **52**
 
 ## MSA rail, s.r.o. (1)
 
@@ -7569,9 +7577,9 @@ Haszno Score: **65**/100
 
 ## Novanta Medical s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Montážní dělník/dělnice](https://haszno.com/hu/allasok/kulso/559573) – Přelouč · **65**
+- [Montážní dělník/dělnice](https://haszno.com/hu/allasok/kulso/559573) – Přelouč · **60**
 
 ## Novares CZ Cerhovice s.r.o. (1)
 
@@ -8511,9 +8519,9 @@ Haszno Score: **57**/100
 
 ## Pavel Ondráček (1)
 
-Haszno Score: **54**/100
+Haszno Score: **49**/100
 
-- [Číšníci a servírky](https://haszno.com/hu/allasok/kulso/562067) – Praha · **54**
+- [Číšníci a servírky](https://haszno.com/hu/allasok/kulso/562067) – Praha · **49**
 
 ## Pavel Rolf autodoprava s.r.o. (1)
 
@@ -9242,24 +9250,24 @@ Haszno Score: **62**/100
 
 ## POKROV CZECHINVEST s.r.o. (18)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [oblsuha strojů na zpracování a konzervování masa a ryb (m+ž)](https://haszno.com/hu/allasok/kulso/564527) – Rudná · **63**
-- [oblsuha strojů na výrobu pečiva, čokolády a cukrovinek (m+ž)](https://haszno.com/hu/allasok/kulso/564526) – Chrášťany · **63**
-- [oblsuha strojů na výrobu pečiva, čokolády a cukrovinek (m+ž)](https://haszno.com/hu/allasok/kulso/564471) – Chrášťany · **63**
-- [oblsuha strojů na výrobu pečiva, čokolády a cukrovinek (m+ž)](https://haszno.com/hu/allasok/kulso/564228) – Chrášťany · **63**
+- [oblsuha strojů na zpracování a konzervování masa a ryb (m+ž)](https://haszno.com/hu/allasok/kulso/564527) – Rudná · **58**
+- [oblsuha strojů na výrobu pečiva, čokolády a cukrovinek (m+ž)](https://haszno.com/hu/allasok/kulso/564526) – Chrášťany · **58**
+- [oblsuha strojů na výrobu pečiva, čokolády a cukrovinek (m+ž)](https://haszno.com/hu/allasok/kulso/564471) – Chrášťany · **58**
+- [oblsuha strojů na výrobu pečiva, čokolády a cukrovinek (m+ž)](https://haszno.com/hu/allasok/kulso/564228) – Chrášťany · **58**
 - [Ostatní zpracovatelé masa, ryb a příbuzní pracovníci (M/Ž)](https://haszno.com/hu/allasok/kulso/563372) – Mirovice · **66**
-- [obsluha strojů na výrobu pečiva, čokolády a cukrovinek (m+ž)](https://haszno.com/hu/allasok/kulso/562915) – Chrášťany · **67**
-- [Skladníci](https://haszno.com/hu/allasok/kulso/561863) – Hostivice · **67**
+- [obsluha strojů na výrobu pečiva, čokolády a cukrovinek (m+ž)](https://haszno.com/hu/allasok/kulso/562915) – Chrášťany · **62**
+- [Skladníci](https://haszno.com/hu/allasok/kulso/561863) – Hostivice · **62**
 - [Zpracovatelé ovoce, zeleniny a příbuzných produktů (m+ž)](https://haszno.com/hu/allasok/kulso/561799) – Čelákovice · **67**
-- [skladníci, oblsuha manipulačních výrobků (m+ž)](https://haszno.com/hu/allasok/kulso/561103) – Hostivice · **67**
+- [skladníci, oblsuha manipulačních výrobků (m+ž)](https://haszno.com/hu/allasok/kulso/561103) – Hostivice · **62**
 - [skladníci, oblsuha manipulačních výrobků (m+ž)](https://haszno.com/hu/allasok/kulso/561102) – Hostivice · **67**
-- [oblsuha v zařízeních rychlého občerstvení (m+ž)](https://haszno.com/hu/allasok/kulso/561100) – Rudná · **67**
-- [oblsuha v zařízeních rychlého občerstvení (m+ž)](https://haszno.com/hu/allasok/kulso/560488) – Chrášťany · **67**
-- [obsluha strojů na výrobu pečiva, čokolády a cukrovinek (m+ž)](https://haszno.com/hu/allasok/kulso/560098) – Chrášťany · **67**
-- [obsluha strojů na zpracování a konzervování masa a ryb (m+ž)](https://haszno.com/hu/allasok/kulso/559611) – Rudná · **70**
-- [skladníci, oblsuha manipulačních výrobků (m+ž)](https://haszno.com/hu/allasok/kulso/559571) – Hostivice · **70**
-- [skladníci, oblsuha manipulačních výrobků (m+ž)](https://haszno.com/hu/allasok/kulso/558770) – Hostivice · **70**
+- [oblsuha v zařízeních rychlého občerstvení (m+ž)](https://haszno.com/hu/allasok/kulso/561100) – Rudná · **62**
+- [oblsuha v zařízeních rychlého občerstvení (m+ž)](https://haszno.com/hu/allasok/kulso/560488) – Chrášťany · **62**
+- [obsluha strojů na výrobu pečiva, čokolády a cukrovinek (m+ž)](https://haszno.com/hu/allasok/kulso/560098) – Chrášťany · **62**
+- [obsluha strojů na zpracování a konzervování masa a ryb (m+ž)](https://haszno.com/hu/allasok/kulso/559611) – Rudná · **65**
+- [skladníci, oblsuha manipulačních výrobků (m+ž)](https://haszno.com/hu/allasok/kulso/559571) – Hostivice · **65**
+- [skladníci, oblsuha manipulačních výrobků (m+ž)](https://haszno.com/hu/allasok/kulso/558770) – Hostivice · **65**
 - [Ostatní zpracovatelé masa, ryb a příbuzní pracovníci (M/Ž)](https://haszno.com/hu/allasok/kulso/558730) – Mirovice · **73**
 - [Ostatní zpracovatelé masa, ryb a příbuzní pracovníci (M/Ž)](https://haszno.com/hu/allasok/kulso/558510) – Mirovice · **73**
 
@@ -10378,15 +10386,3 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [Stavební údržbář/údržbářka budov a inženýrských děl](https://haszno.com/hu/allasok/kulso/558528) – Ostrava · **65**
-
-## Reas.cz (1)
-
-Haszno Score: **60**/100
-
-- [Account Manager pro Reas.cz](https://haszno.com/hu/allasok/kulso/544879) – Praha · **60**
-
-## Rebiere s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [svářeč](https://haszno.com/hu/allasok/kulso/560182) – Domažlice · **62**

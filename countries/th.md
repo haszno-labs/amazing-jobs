@@ -1,17 +1,21 @@
 # Thailand – Thaiföld
 
-21 open jobs · 13 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+23 open jobs · 13 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Business Unit Head - AI Payments App](https://haszno.com/hu/allasok/kulso/737435) – BJAK – Thailand · remote · **76** · 🆕
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/737479) – BJAK – Thailand · remote · **76** · 🆕
 - [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/707587) – Freightos – Thailand · **73** · 🆕
 
-## BJAK (4)
+## BJAK (6)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/737479) – Thailand · remote · **76** · 🆕
+- [Business Unit Head - AI Payments App](https://haszno.com/hu/allasok/kulso/737435) – Thailand · remote · **76** · 🆕
 - [Product Manager - AI Neobank App](https://haszno.com/hu/allasok/kulso/688770) – Thailand · remote · **76**
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/688768) – Thailand · remote · **76**
 - [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Thailand · remote · **76**

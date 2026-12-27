@@ -1,6 +1,6 @@
 # Croatia – Horvátország
 
-9 open jobs · 9 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+9 open jobs · 9 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,9 +34,9 @@ Haszno Score: **72**/100
 
 ## Newfire Global Partners (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior AQA Engineer](https://haszno.com/hu/allasok/kulso/538053) – Croatia · **68**
+- [Senior AQA Engineer](https://haszno.com/hu/allasok/kulso/538053) – Croatia · **66**
 
 ## Productive Playhouse (1)
 

@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/fr.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T02:19:43.630Z</updated>
+  <updated>2026-12-27T13:11:34.893Z</updated>
+  <entry>
+    <title>Director, Sales Engineering (Southern Europe) – Ping Identity</title>
+    <id>https://haszno.com/hu/allasok/kulso/737162</id>
+    <link href="https://haszno.com/hu/allasok/kulso/737162"/>
+    <published>2026-12-27T07:40:46.000Z</published>
+    <updated>2026-12-27T07:40:46.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
   <entry>
     <title>Concepteur éditique F/H – Coexya</title>
     <id>https://haszno.com/hu/allasok/kulso/715334</id>
@@ -117,6 +125,14 @@
     <published>2026-12-26T17:10:23.000Z</published>
     <updated>2026-12-26T17:10:23.000Z</updated>
     <summary>France · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Solutions Architect – Algolia</title>
+    <id>https://haszno.com/hu/allasok/kulso/737189</id>
+    <link href="https://haszno.com/hu/allasok/kulso/737189"/>
+    <published>2026-12-26T17:00:57.000Z</published>
+    <updated>2026-12-26T17:00:57.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>AI Engineer / Scientist confirmé F/H – Deloitte</title>
@@ -388,22 +404,6 @@
     <link href="https://haszno.com/hu/allasok/kulso/670600"/>
     <published>2026-12-25T03:51:34.000Z</published>
     <updated>2026-12-25T03:51:34.000Z</updated>
-    <summary>Franta · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Consultant Chef de projet technique – Sondes et collecte F/H – Orange S.A. France</title>
-    <id>https://haszno.com/hu/allasok/kulso/670601</id>
-    <link href="https://haszno.com/hu/allasok/kulso/670601"/>
-    <published>2026-12-25T03:50:32.000Z</published>
-    <updated>2026-12-25T03:50:32.000Z</updated>
-    <summary>Franta · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Chargé d'analyse de données F/H – Orange S.A. France</title>
-    <id>https://haszno.com/hu/allasok/kulso/670603</id>
-    <link href="https://haszno.com/hu/allasok/kulso/670603"/>
-    <published>2026-12-25T03:46:09.000Z</published>
-    <updated>2026-12-25T03:46:09.000Z</updated>
     <summary>Franta · Haszno Score 74/100</summary>
   </entry>
 </feed>

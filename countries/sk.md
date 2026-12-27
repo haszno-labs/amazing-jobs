@@ -1,18 +1,18 @@
 # Slovakia – Szlovákia
 
-10,261 open jobs · 3,552 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
+10,268 open jobs · 3,553 companies · Haszno Score 72/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
-- [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,351)
+- [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,358)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,421 | 10 |
-| [Košice](sk/city-kosice.md) | 516 | 1 |
+| [Bratislava](sk/city-bratislava.md) | 2,424 | 13 |
+| [Košice](sk/city-kosice.md) | 517 | 2 |
 | [Nitra](sk/city-nitra.md) | 354 | 1 |
 | [Trnava](sk/city-trnava.md) | 272 | 1 |
 | [Žilina](sk/city-zilina.md) | 254 |  |
@@ -51,8 +51,8 @@
 | [Pezinok](sk/city-pezinok.md) | 47 |  |
 | [Ružomberok](sk/city-ruzomberok.md) | 45 |  |
 | [Senica](sk/city-senica.md) | 43 |  |
+| [Hlohovec](sk/city-hlohovec.md) | 42 | 1 |
 | [Valaliky](sk/city-valaliky.md) | 42 |  |
-| [Hlohovec](sk/city-hlohovec.md) | 41 |  |
 | [Komárno](sk/city-komarno.md) | 41 |  |
 | [Dolný Kubín](sk/city-dolny-kubin.md) | 39 |  |
 | [Michalovce](sk/city-michalovce.md) | 39 |  |
@@ -103,28 +103,28 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Zavar](sk/city-zavar.md) | 15 | 1 |
-| [Other places – Többi település](sk/city-other.md) | 1,641 | 4 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 375 | 4 |
+| [Other places – Többi település](sk/city-other.md) | 1,642 | 5 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 376 | 5 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 357 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,517 | 7 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,519 | 9 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,061 | 5 |
 | [Marketing](sk/sector-marketing.md) | 846 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 714 | 1 |
-| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 528 | 1 |
+| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 529 | 2 |
 | [IT](sk/sector-it.md) | 525 | 2 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 467 |  |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 470 | 3 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 461 | 3 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 281 | 2 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 238 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 142 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 113 |  |
-| [AI – MI](sk/sector-ai.md) | 57 |  |
+| [AI – MI](sk/sector-ai.md) | 58 | 1 |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 45 |  |
 | [Translation – Fordítás](sk/sector-forditas.md) | 36 | 4 |
 | [Education – Oktatás](sk/sector-oktatas.md) | 30 |  |
@@ -133,12 +133,19 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – AUTO EXTRA – Zlaté Moravce · **71** · 🆕
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Canonical – Košice · remote · **81** · 🆕
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
+- [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Bloomreach – Slovakia · remote · **78** · 🆕
+- [Kaderník / kaderníčka](https://haszno.com/hu/allasok/kulso/736493) – SYDNEY ANGEL s.r.o. – Tomášikova, Bratislava · **77** · 🆕
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736492) – 1.day s.r.o. – Bratislava · **84** · 🆕
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736491) – 1.day s.r.o. – Hlohovec · **84** · 🆕
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736490) – 1.day s.r.o. – Palárikovo · **84** · 🆕
+- [Vedúci úseku](https://haszno.com/hu/allasok/kulso/736489) – McDonald's – Košice · **64** · 🆕
+- [Ekonomický referent / ekonomická referentka – financie a sklad](https://haszno.com/hu/allasok/kulso/736488) – EPC Global Solutions Slovakia, s.r.o. – Digital Park II, Einsteinova, Petržalka, Bratislava · **80** · 🆕
 - [Hľadáme skladníkov do modernej 3 zmennej výroby pri Trnave, mzda až 1580€.](https://haszno.com/hu/allasok/kulso/733890) – INDEX NOSLUŠ s.r.o. – Trnava · **78** · 🆕
 - [Nástup od januára 2027 - Pracuj na výrobe sedačiek do lietadiel – Senec, mzda až 1 349 €](https://haszno.com/hu/allasok/kulso/733887) – INDEX NOSLUŠ s.r.o. – Senec · **82** · 🆕
 - [Operátor/ka výroby s voľnými víkendmi \| Vráble](https://haszno.com/hu/allasok/kulso/733886) – INDEX NOSLUŠ s.r.o. – Vráble · **82** · 🆕

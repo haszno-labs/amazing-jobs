@@ -1,8 +1,13 @@
 # South Korea – Dél-Korea
 
-27 open jobs · 14 companies · Haszno Score 75/100
+29 open jobs · 15 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/737369) – GitLab – South Korea · remote · **83** · 🆕
+- [Data Sales Director, South Korea](https://haszno.com/hu/allasok/kulso/737423) – ICEYE – South Korea · remote · **78** · 🆕
 
 ## Aghanim (1)
 
@@ -40,10 +45,11 @@ Haszno Score: **71**/100
 
 - [Creator &amp; Social Marketing Manager](https://haszno.com/hu/allasok/kulso/525145) – South Korea · remote · **71**
 
-## GitLab (4)
+## GitLab (5)
 
 Haszno Score: **80**/100
 
+- [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/737369) – South Korea · remote · **83** · 🆕
 - [Enterprise Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/688787) – South Korea · remote · **83**
 - [Senior Regional Marketing Manager](https://haszno.com/hu/allasok/kulso/688785) – South Korea · remote · **81**
 - [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – South Korea · remote · **78**
@@ -72,6 +78,12 @@ Haszno Score: **69**/100
 Haszno Score: **77**/100
 
 - [NPU Deep Learning Compiler Engineer](https://haszno.com/hu/allasok/kulso/677985) – Seongnam, Gyeonggi, South Korea · **77**
+
+## ICEYE (1)
+
+Haszno Score: **78**/100
+
+- [Data Sales Director, South Korea](https://haszno.com/hu/allasok/kulso/737423) – South Korea · remote · **78** · 🆕
 
 ## Karrot (1)
 

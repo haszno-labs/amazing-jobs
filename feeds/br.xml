@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/br.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T11:11:38.560Z</updated>
+  <updated>2026-12-27T13:11:34.893Z</updated>
+  <entry>
+    <title>Senior Forward Deployed Engineer — Data Engineering &amp; AI – Oowlish Technology</title>
+    <id>https://haszno.com/hu/allasok/kulso/737422</id>
+    <link href="https://haszno.com/hu/allasok/kulso/737422"/>
+    <published>2026-12-27T00:37:49.000Z</published>
+    <updated>2026-12-27T00:37:49.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Solutions Architect, LATAM Public Sector – GitLab</title>
+    <id>https://haszno.com/hu/allasok/kulso/737444</id>
+    <link href="https://haszno.com/hu/allasok/kulso/737444"/>
+    <published>2026-12-26T22:41:41.000Z</published>
+    <updated>2026-12-26T22:41:41.000Z</updated>
+    <summary>remote · Haszno Score 83/100</summary>
+  </entry>
   <entry>
     <title>Senior Software Engineer, AI Engineer (Brazil) – TRM Labs</title>
     <id>https://haszno.com/hu/allasok/kulso/707609</id>
@@ -389,21 +405,5 @@
     <published>2026-12-25T05:47:23.000Z</published>
     <updated>2026-12-27T11:11:38.560Z</updated>
     <summary>Brazil · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>3836: SAP SD Sênior – mazzatech</title>
-    <id>https://haszno.com/hu/allasok/kulso/671113</id>
-    <link href="https://haszno.com/hu/allasok/kulso/671113"/>
-    <published>2026-12-25T05:41:45.000Z</published>
-    <updated>2026-12-25T05:41:45.000Z</updated>
-    <summary>Brazil · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>MJV Bootcamp | AI Builders – MJV INNOVATION</title>
-    <id>https://haszno.com/hu/allasok/kulso/671132</id>
-    <link href="https://haszno.com/hu/allasok/kulso/671132"/>
-    <published>2026-12-25T05:33:49.000Z</published>
-    <updated>2026-12-25T05:33:49.000Z</updated>
-    <summary>Brazil · Haszno Score 73/100</summary>
   </entry>
 </feed>

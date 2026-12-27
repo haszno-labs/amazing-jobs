@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ie.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T11:11:38.560Z</updated>
+  <updated>2026-12-27T13:11:34.893Z</updated>
   <entry>
     <title>Sr. AI Developer – OpenText</title>
     <id>https://haszno.com/hu/allasok/kulso/728445</id>
@@ -21,6 +21,14 @@
     <published>2026-12-26T18:05:30.000Z</published>
     <updated>2026-12-26T18:05:30.000Z</updated>
     <summary>Ireland · Haszno Score 88/100</summary>
+  </entry>
+  <entry>
+    <title>Product Owner, Technical - AI Stockbroking – BJAK</title>
+    <id>https://haszno.com/hu/allasok/kulso/737188</id>
+    <link href="https://haszno.com/hu/allasok/kulso/737188"/>
+    <published>2026-12-26T17:01:16.000Z</published>
+    <updated>2026-12-26T17:01:16.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Enterprise Account Executive – Blackline Systems Inc</title>
@@ -397,13 +405,5 @@
     <published>2026-12-15T09:12:35.000Z</published>
     <updated>2026-12-23T01:44:33.277Z</updated>
     <summary>remote · Haszno Score 69/100</summary>
-  </entry>
-  <entry>
-    <title>Technical Manager (Ireland) – Ajax Systems</title>
-    <id>https://haszno.com/hu/allasok/kulso/455587</id>
-    <link href="https://haszno.com/hu/allasok/kulso/455587"/>
-    <published>2026-12-15T03:25:05.000Z</published>
-    <updated>2026-12-23T01:44:33.277Z</updated>
-    <summary>remote · Haszno Score 75/100</summary>
   </entry>
 </feed>

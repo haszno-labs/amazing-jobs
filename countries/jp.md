@@ -1,8 +1,13 @@
 # Japan – Japán
 
-40 open jobs · 25 companies · Haszno Score 73/100
+42 open jobs · 26 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – GitLab – Japan · remote · **81** · 🆕
+- [Business Unit Head, Japan](https://haszno.com/hu/allasok/kulso/737391) – BJAK – Japan · remote · **76** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -37,6 +42,12 @@ Haszno Score: **73**/100
 - [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Japan · **72**
 - [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **72**
 
+## BJAK (1)
+
+Haszno Score: **76**/100
+
+- [Business Unit Head, Japan](https://haszno.com/hu/allasok/kulso/737391) – Japan · remote · **76** · 🆕
+
 ## Cohere (1)
 
 Haszno Score: **75**/100
@@ -68,10 +79,11 @@ Haszno Score: **73**/100
 - [Localization Quality Controller - Korean - Project-based Freelance Position](https://haszno.com/hu/allasok/kulso/573522) – Japan · **73**
 - [Freelance English - Korean or Japanese - Korean Linguist](https://haszno.com/hu/allasok/kulso/573521) – Japan · **73**
 
-## GitLab (4)
+## GitLab (5)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – Japan · remote · **81** · 🆕
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **76**
 - [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **76**
 - [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **76**

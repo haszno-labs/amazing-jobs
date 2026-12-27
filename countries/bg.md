@@ -1,14 +1,14 @@
 # Bulgaria – Bulgária
 
-1,254 open jobs · 451 companies · Haszno Score 58/100 · 🆕 3 new in 24 h
+1,255 open jobs · 451 companies · Haszno Score 58/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Senior Solution Engineer (Presales) - Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/737184) – Appfire – Bulgaria · remote · **78** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Mindrift – Bulgaria · **77** · 🆕
 - [DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/706235) – Smartsheet – Bulgaria · remote · **78** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Mindrift – Bulgaria · **77** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -16,10 +16,11 @@ Haszno Score: **57**/100
 
 - [Хигиенист](https://haszno.com/hu/allasok/kulso/543188) – София · **57**
 
-## Appfire (2)
+## Appfire (3)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Senior Solution Engineer (Presales) - Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/737184) – Bulgaria · remote · **78** · 🆕
 - [Senior Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/524888) – Bulgaria · remote · **78**
 - [Senior Deal Desk Analyst](https://haszno.com/hu/allasok/kulso/504139) – Bulgaria · remote · **71**
 
@@ -325,7 +326,7 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Bulgaria · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Bulgaria · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Bulgaria · **77**
 
 ## MMDSmart Ltd (2)
 

@@ -1,11 +1,12 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-528 open jobs · 406 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+529 open jobs · 407 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Ekonomický referent / ekonomická referentka – financie a sklad](https://haszno.com/hu/allasok/kulso/736488) – EPC Global Solutions Slovakia, s.r.o. – Digital Park II, Einsteinova, Petržalka, Bratislava · **80** · 🆕
 - [HR asistent/ka](https://haszno.com/hu/allasok/kulso/723782) – GoodWill Recruitment, s.r.o. – Košický kraj · **84** · 🆕
 
 ## 1 Click, s. r. o. (1)
@@ -16,9 +17,9 @@ Haszno Score: **59**/100
 
 ## 1.day s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Asistent/ka predaja](https://haszno.com/hu/allasok/kulso/566322) – Trnava · **78**
+- [Asistent/ka predaja](https://haszno.com/hu/allasok/kulso/566322) – Trnava · **80**
 
 ## 33 Invest s.r.o. (1)
 
@@ -585,6 +586,12 @@ Haszno Score: **70**/100
 Haszno Score: **72**/100
 
 - [Office/Admin assistant](https://haszno.com/hu/allasok/kulso/588127) – Trnava · **72**
+
+## EPC Global Solutions Slovakia, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Ekonomický referent / ekonomická referentka – financie a sklad](https://haszno.com/hu/allasok/kulso/736488) – Digital Park II, Einsteinova, Petržalka, Bratislava · **80** · 🆕
 
 ## ERNI (Slovakia) s.r.o. (1)
 

@@ -1,13 +1,14 @@
 # Czechia – Csehország
 
-7,628 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
+7,629 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Senior Full-stack Developer (TypeScript/Node.JS) - Webcams](https://haszno.com/hu/allasok/kulso/736487) – Windy.com – Praha · **69** · 🆕
 - [Procesní inženýr pro automatizaci](https://haszno.com/hu/allasok/kulso/735338) – ManpowerGroup s.r.o. – Kraj Vysočina · **84** · 🆕
 - [Seřizovač/ka \| mzda 43 800 - 52 500 Kč \| náb. příspěvek 60 000 Kč](https://haszno.com/hu/allasok/kulso/735337) – HOFMANN WIZARD s.r.o. – Jihlava · **84** · 🆕
 
@@ -173,9 +174,9 @@ Haszno Score: **61**/100
 
 ## A-SWIT s.r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Asistentka prodeje a expedice](https://haszno.com/hu/allasok/kulso/560389) – Praha · **62**
+- [Asistentka prodeje a expedice](https://haszno.com/hu/allasok/kulso/560389) – Praha · **57**
 
 ## A-Z PREZIP a.s. (9)
 
@@ -1124,22 +1125,22 @@ Haszno Score: **62**/100
 
 ## ALMAX WORK-Group, družstvo (14)
 
-Haszno Score: **59**/100
+Haszno Score: **55**/100
 
-- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/564518) – Chrášťany · **55**
+- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/564518) – Chrášťany · **50**
 - [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/564470) – Chrášťany · **55**
-- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/562926) – Chrášťany · **59**
-- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/561097) – Chrášťany · **59**
-- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/561096) – Chrášťany · **59**
-- [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/561095) – Chrášťany · **59**
-- [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/560793) – Chrášťany · **59**
-- [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/560792) – Chrášťany · **59**
-- [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/560790) – Chrášťany · **59**
-- [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/560789) – Chrášťany · **59**
+- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/562926) – Chrášťany · **54**
+- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/561097) – Chrášťany · **54**
+- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/561096) – Chrášťany · **54**
+- [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/561095) – Chrášťany · **54**
+- [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/560793) – Chrášťany · **54**
+- [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/560792) – Chrášťany · **54**
+- [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/560790) – Chrášťany · **54**
+- [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/560789) – Chrášťany · **54**
 - [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/560788) – Chrášťany · **59**
-- [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/559610) – Chrášťany · **62**
-- [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/559572) – Chrášťany · **62**
-- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/558773) – Chrášťany · **62**
+- [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/559610) – Chrášťany · **57**
+- [pomocný skladník (m+ž)](https://haszno.com/hu/allasok/kulso/559572) – Chrášťany · **57**
+- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/558773) – Chrášťany · **57**
 
 ## ALMET, a. s. (2)
 
@@ -1660,10 +1661,10 @@ Haszno Score: **60**/100
 
 ## AQC WORKFORCE s.r.o. (2)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
 - [Elektromechanici elektrických zařízení v dopravních prostředcích](https://haszno.com/hu/allasok/kulso/564477) – Praha · **61**
-- [operátor ve skladu (m+ž)](https://haszno.com/hu/allasok/kulso/562417) – Dobrovíz · **65**
+- [operátor ve skladu (m+ž)](https://haszno.com/hu/allasok/kulso/562417) – Dobrovíz · **60**
 
 ## AQUAPAY s.r.o. (1)
 
@@ -1679,12 +1680,12 @@ Haszno Score: **67**/100
 
 ## AR Winner s.r.o. (4)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
 - [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/636110) – Praha · **70**
 - [Dělníci v oblasti výstavby a údržby budov (93130)](https://haszno.com/hu/allasok/kulso/615307) – Praha · **61**
 - [Dělníci v oblasti výstavby a údržby budov (93130)](https://haszno.com/hu/allasok/kulso/564978) – Praha · **61**
-- [Dělníci v oblasti výstavby budov](https://haszno.com/hu/allasok/kulso/562041) – Praha · **65**
+- [Dělníci v oblasti výstavby budov](https://haszno.com/hu/allasok/kulso/562041) – Praha · **60**
 
 ## ARADOR GROUP s.r.o. (1)
 
@@ -1859,9 +1860,9 @@ Haszno Score: **71**/100
 
 ## Asistent Group s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Operátor/ka výroby - Obsluha strojů na výrobu a zpracování výrobků z plastu](https://haszno.com/hu/allasok/kulso/559613) – Kostěnice · **71**
+- [Operátor/ka výroby - Obsluha strojů na výrobu a zpracování výrobků z plastu](https://haszno.com/hu/allasok/kulso/559613) – Kostěnice · **66**
 
 ## ASSA ABLOY Opening Solutions CZ s.r.o. (3)
 
@@ -2619,23 +2620,23 @@ Haszno Score: **65**/100
 
 ## Beaugency s.r.o. (15)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/564525) – Chrášťany · **63**
-- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/564469) – Chrášťany · **63**
-- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/564224) – Chrášťany · **63**
-- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/564218) – Chrášťany · **63**
+- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/564525) – Chrášťany · **58**
+- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/564469) – Chrášťany · **58**
+- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/564224) – Chrášťany · **58**
+- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/564218) – Chrášťany · **58**
 - [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/562911) – Chrášťany · **67**
-- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/562910) – Chrášťany · **67**
-- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/562908) – Chrášťany · **67**
+- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/562910) – Chrášťany · **62**
+- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/562908) – Chrášťany · **62**
 - [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/562163) – Chrášťany · **67**
-- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/562162) – Chrášťany · **67**
-- [Skladníci (m/ž)](https://haszno.com/hu/allasok/kulso/561861) – Chrášťany · **67**
-- [Skladníci (m/ž)](https://haszno.com/hu/allasok/kulso/561099) – Chrášťany · **67**
-- [Skladníci (m/ž)](https://haszno.com/hu/allasok/kulso/560791) – Chrášťany · **67**
-- [Skladníci (m/ž)](https://haszno.com/hu/allasok/kulso/560493) – Chrášťany · **67**
+- [skladníci, obsluha manipulačních vozíků (m+ž)](https://haszno.com/hu/allasok/kulso/562162) – Chrášťany · **62**
+- [Skladníci (m/ž)](https://haszno.com/hu/allasok/kulso/561861) – Chrášťany · **62**
+- [Skladníci (m/ž)](https://haszno.com/hu/allasok/kulso/561099) – Chrášťany · **62**
+- [Skladníci (m/ž)](https://haszno.com/hu/allasok/kulso/560791) – Chrášťany · **62**
+- [Skladníci (m/ž)](https://haszno.com/hu/allasok/kulso/560493) – Chrášťany · **62**
 - [Skladníci (m/ž)](https://haszno.com/hu/allasok/kulso/560490) – Chrášťany · **67**
-- [Skladníci (m/ž)](https://haszno.com/hu/allasok/kulso/559568) – Chrášťany · **70**
+- [Skladníci (m/ž)](https://haszno.com/hu/allasok/kulso/559568) – Chrášťany · **65**
 
 ## BEDNÁŘ UH, s.r.o. (1)
 
@@ -5822,9 +5823,9 @@ Haszno Score: **75**/100
 
 ## DLS Delivery and Logistic Solutions s.r.o. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/563597) – Chrášťany · **58**
+- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/563597) – Chrášťany · **53**
 
 ## DM - trading company s.r.o. (1)
 
@@ -8394,15 +8395,15 @@ Haszno Score: **63**/100
 
 ## FORTUNA HOLDING s.r.o. (7)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
 - [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/560471) – Praha-západ · **67**
 - [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/560470) – Praha-západ · **67**
-- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/560469) – Praha-západ · **67**
-- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/559162) – Chrášťany · **70**
-- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/559161) – Chrášťany · **70**
-- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/559159) – Chrášťany · **70**
-- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/559158) – Chrášťany · **70**
+- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/560469) – Praha-západ · **62**
+- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/559162) – Chrášťany · **65**
+- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/559161) – Chrášťany · **65**
+- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/559159) – Chrášťany · **65**
+- [pomocní skladníci (m+ž)](https://haszno.com/hu/allasok/kulso/559158) – Chrášťany · **65**
 
 ## Fosalli s.r.o. (1)
 
@@ -9026,9 +9027,9 @@ Haszno Score: **62**/100
 
 ## GLOBAL RECYCLING a.s. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [FAKTURANT/FAKTURANTKA](https://haszno.com/hu/allasok/kulso/563558) – Klenovice na Hané · **64**
+- [FAKTURANT/FAKTURANTKA](https://haszno.com/hu/allasok/kulso/563558) – Klenovice na Hané · **59**
 
 ## Global Services s.r.o. (1)
 
@@ -9101,12 +9102,12 @@ Haszno Score: **62**/100
 
 ## Golden Century s.r.o. (6)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/653543) – Praha · **72**
 - [Uklízeči a pomocníci v ubytovacích a vzdělávacích zařízeních (m+ž)](https://haszno.com/hu/allasok/kulso/560698) – Kozojedy · **67**
-- [Uklízeči a pomocníci v ubytovacích a vzdělávacích zařízeních (m/ž)](https://haszno.com/hu/allasok/kulso/560478) – Sněžné · **67**
-- [Uklízeči a pomocníci v ubytovacích a vzdělávacích zařízeních (m/ž)](https://haszno.com/hu/allasok/kulso/560476) – Sněžné · **67**
+- [Uklízeči a pomocníci v ubytovacích a vzdělávacích zařízeních (m/ž)](https://haszno.com/hu/allasok/kulso/560478) – Sněžné · **62**
+- [Uklízeči a pomocníci v ubytovacích a vzdělávacích zařízeních (m/ž)](https://haszno.com/hu/allasok/kulso/560476) – Sněžné · **62**
 - [DĚLNÍCI](https://haszno.com/hu/allasok/kulso/559804) – Praha · **67**
 - [Betonáři, železobetonáři a příbuzní pracovníci](https://haszno.com/hu/allasok/kulso/559076) – Czechia · **65**
 
@@ -10659,11 +10660,3 @@ Haszno Score: **63**/100
 Haszno Score: **55**/100
 
 - [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **55**
-
-## IF FACILITY a.s. (3)
-
-Haszno Score: **65**/100
-
-- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/563171) – Praha · **61**
-- [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/562141) – Bruntál · **65**
-- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/561093) – Praha · **68**

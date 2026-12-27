@@ -1,12 +1,8 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-350 open jobs · 242 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+350 open jobs · 242 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [HR generalista](https://haszno.com/hu/allasok/kulso/703593) – Beck And Partners Kft. – Rétság · **85** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -143,7 +139,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [HR generalista](https://haszno.com/hu/allasok/kulso/703593) – Rétság · **85** · 🆕
+- [HR generalista](https://haszno.com/hu/allasok/kulso/703593) – Rétság · **85**
 - [Védjegyelbíráló](https://haszno.com/hu/allasok/kulso/589090) – Hungary · **77**
 - [Vezetői asszisztens - HR feladatokkal](https://haszno.com/hu/allasok/kulso/507714) – Győr · **78**
 - [Adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/499239) – Hungary · **70**
@@ -296,10 +292,10 @@ Haszno Score: **77**/100
 
 ## CS Outsource (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Virtual Assistant](https://haszno.com/hu/allasok/kulso/708704) – Hungary · remote · **78**
-- [Virtual Assistant](https://haszno.com/hu/allasok/kulso/637751) – Hungary · **70**
+- [Virtual Assistant](https://haszno.com/hu/allasok/kulso/637751) – Hungary · **65**
 
 ## Csobánkai Polgármesteri Hivatal (2)
 
@@ -407,9 +403,9 @@ Haszno Score: **69**/100
 
 ## Energy, Ports &amp; Projects - Blue Water Shipping (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Bliv vores nye Administrative Trainee](https://haszno.com/hu/allasok/kulso/637747) – Dömös · **67**
+- [Bliv vores nye Administrative Trainee](https://haszno.com/hu/allasok/kulso/637747) – Dömös · **62**
 
 ## Eotvos Lorand Tudomanyegyetem Kancellaria (1)
 
@@ -681,9 +677,9 @@ Haszno Score: **78**/100
 
 ## International Justice Mission (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Administrative Associate, Hungary](https://haszno.com/hu/allasok/kulso/637746) – Budapest · remote · **75**
+- [Administrative Associate, Hungary](https://haszno.com/hu/allasok/kulso/637746) – Budapest · remote · **70**
 
 ## Iron Mountain Magyarország Kft. (1)
 
@@ -784,9 +780,9 @@ Haszno Score: **62**/100
 
 ## Kuka Business Service Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [HR Generalist](https://haszno.com/hu/allasok/kulso/572001) – Fuzesgyarmat · **73**
+- [HR Generalist](https://haszno.com/hu/allasok/kulso/572001) – Fuzesgyarmat · **71**
 
 ## Kyndryl (1)
 
@@ -1169,9 +1165,9 @@ Haszno Score: **70**/100
 
 ## Police Headquarters of Hajdú-Bihar County (Hajdú-Bihar Vármegyei Rendőr-főkapitányság) (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Beosztás\: leltározó - ügyviteli segédelőadó](https://haszno.com/hu/allasok/kulso/637752) – Budapest · **77**
+- [Beosztás\: leltározó - ügyviteli segédelőadó](https://haszno.com/hu/allasok/kulso/637752) – Budapest · **72**
 
 ## Praktiker (2)
 
@@ -1247,9 +1243,9 @@ Haszno Score: **72**/100
 
 ## Sanofi (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Talent Sourcing Partner (French Speaking)](https://haszno.com/hu/allasok/kulso/537768) – Hungary · **69**
+- [Talent Sourcing Partner (French Speaking)](https://haszno.com/hu/allasok/kulso/537768) – Hungary · **67**
 
 ## Schaeffler Motion Technologies Debrecen Kft. (1)
 
@@ -1320,9 +1316,9 @@ Haszno Score: **73**/100
 
 ## Szerencsejatek Zrt. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Felsővezetői asszisztens](https://haszno.com/hu/allasok/kulso/637748) – Budapest · **88**
+- [Felsővezetői asszisztens](https://haszno.com/hu/allasok/kulso/637748) – Budapest · **83**
 - [Asszisztens](https://haszno.com/hu/allasok/kulso/540861) – Budapest · **81**
 - [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **79**
 
@@ -1453,9 +1449,9 @@ Haszno Score: **80**/100
 
 ## UNIQA Biztosító (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Back office munkatárs](https://haszno.com/hu/allasok/kulso/637749) – Budapest · **80**
+- [Back office munkatárs](https://haszno.com/hu/allasok/kulso/637749) – Budapest · **75**
 
 ## Uvaterv Zrt. (1)
 

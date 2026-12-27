@@ -1,13 +1,16 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,421 open jobs · 947 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
+2,424 open jobs · 950 companies · Haszno Score 72/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
+- [Kaderník / kaderníčka](https://haszno.com/hu/allasok/kulso/736493) – SYDNEY ANGEL s.r.o. – Tomášikova, Bratislava · **77** · 🆕
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736492) – 1.day s.r.o. – Bratislava · **84** · 🆕
+- [Ekonomický referent / ekonomická referentka – financie a sklad](https://haszno.com/hu/allasok/kulso/736488) – EPC Global Solutions Slovakia, s.r.o. – Digital Park II, Einsteinova, Petržalka, Bratislava · **80** · 🆕
 - [Junior DWH pre ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/723781) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
 - [Dátový inžinier pre platformu Rainbow (m/ž)](https://haszno.com/hu/allasok/kulso/723780) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [Architekt riešení biznis inteligencie (m/ž)](https://haszno.com/hu/allasok/kulso/723779) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
@@ -22,6 +25,12 @@
 Haszno Score: **59**/100
 
 - [Systémový administrátor / systémová administrátorka](https://haszno.com/hu/allasok/kulso/578329) – Bratislava · **59**
+
+## 1.day s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736492) – Bratislava · **84** · 🆕
 
 ## 4JUSTICE advokátska kancelária, s. r. o. (1)
 
@@ -1957,6 +1966,12 @@ Haszno Score: **80**/100
 Haszno Score: **74**/100
 
 - [Projektant / Projektantka TZB (technické zariadenia budov)](https://haszno.com/hu/allasok/kulso/579103) – Račianska 96, Bratislava · **74**
+
+## EPC Global Solutions Slovakia, s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Ekonomický referent / ekonomická referentka – financie a sklad](https://haszno.com/hu/allasok/kulso/736488) – Digital Park II, Einsteinova, Petržalka, Bratislava · **80** · 🆕
 
 ## EQUITA (4)
 
@@ -6191,6 +6206,12 @@ Haszno Score: **74**/100
 Haszno Score: **72**/100
 
 - [Sales &amp; Presales Specialist – Servery a datová úložiště](https://haszno.com/hu/allasok/kulso/576654) – Pluhová 3133/10A, Nové Mesto, Bratislava · **72**
+
+## SYDNEY ANGEL s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Kaderník / kaderníčka](https://haszno.com/hu/allasok/kulso/736493) – Tomášikova, Bratislava · **77** · 🆕
 
 ## Sympatia Group ® (1)
 

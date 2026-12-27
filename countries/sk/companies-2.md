@@ -4,7 +4,26 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-[1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md)
+[1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
+
+## EOF, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Office/Admin assistant](https://haszno.com/hu/allasok/kulso/588127) – Trnava · **72**
+
+## EP Investment Advisors, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Dispečer železničnej prevádzky](https://haszno.com/hu/allasok/kulso/582305) – Kráľovský Chlmec, L. Kossutha 1233/99, Kráľovský Chlmec · **72**
+
+## EPC Global Solutions Slovakia, s.r.o. (2)
+
+Haszno Score: **77**/100
+
+- [Ekonomický referent / ekonomická referentka – financie a sklad](https://haszno.com/hu/allasok/kulso/736488) – Digital Park II, Einsteinova, Petržalka, Bratislava · **80** · 🆕
+- [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **73**
 
 ## EQUINOX, s.r.o. (1)
 
@@ -7279,17 +7298,3 @@ Haszno Score: **78**/100
 Haszno Score: **68**/100
 
 - [Pridajte sa k nášmu tímu! Hľadáme šikovnú zdravotnú sestru alebo zubnú asistentku/asistenta s láskou k pacientom!](https://haszno.com/hu/allasok/kulso/592549) – Prievozská, Bratislava · **68**
-
-## Management Solutions, s.r.o. (2)
-
-Haszno Score: **77**/100
-
-- [Operátor výroby - Giraltovce M/Ž](https://haszno.com/hu/allasok/kulso/557375) – Giraltovce · **76**
-- [Mechanik do autorizovaného servisu - Bardejov](https://haszno.com/hu/allasok/kulso/554653) – Bardejov · **78**
-
-## MANGO (2)
-
-Haszno Score: **69**/100
-
-- [Predajný poradca / Predajná poradkyňa – MANGO Bratislava](https://haszno.com/hu/allasok/kulso/576686) – Bratislava · **69**
-- [Predajný poradca / Predajná poradkyňa – MANGO Košice](https://haszno.com/hu/allasok/kulso/557746) – Košice · **69**

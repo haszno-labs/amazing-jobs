@@ -1,11 +1,14 @@
 # Mexico – Mexikó
 
-147 open jobs · 100 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+149 open jobs · 100 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/737375) – Dropbox – Mexico · remote · **80** · 🆕
+- [Account Manager (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/737376) – Housecall Pro – Mexico · remote · **76** · 🆕
+- [Business Analyst (Mexico Based) - Global Services Company](https://haszno.com/hu/allasok/kulso/737410) – Truelogic – Mexico · remote · **80** · 🆕
 - [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – MaxiSend – Mexico · **73** · 🆕
 - [Ejecutivo de Ventas](https://haszno.com/hu/allasok/kulso/707437) – Grupak – Mexico · **70** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707520) – Mindrift – Mexico · **77** · 🆕
@@ -175,10 +178,11 @@ Haszno Score: **68**/100
 
 - [Future Talent \@ DiDi - Human Resources Opportunities Mex](https://haszno.com/hu/allasok/kulso/598493) – Mexico · **68**
 
-## Dropbox (1)
+## Dropbox (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
+- [Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/737375) – Mexico · remote · **80** · 🆕
 - [Application Security Engineer](https://haszno.com/hu/allasok/kulso/525143) – Mexico · remote · **73**
 
 ## DYOPATH (1)
@@ -253,14 +257,15 @@ Haszno Score: **75**/100
 
 ## Horizon3.ai (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Mid-Enterprise Account Executive, Mexico City](https://haszno.com/hu/allasok/kulso/439157) – Mexico · remote · **80**
+- [Mid-Enterprise Account Executive, Mexico City](https://haszno.com/hu/allasok/kulso/439157) – Mexico · remote · **75**
 
-## Housecall Pro (1)
+## Housecall Pro (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
+- [Account Manager (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/737376) – Mexico · remote · **76** · 🆕
 - [Onboarding Specialist (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/684025) – Mexico · remote · **78**
 
 ## Hyre (1)
@@ -514,9 +519,9 @@ Haszno Score: **70**/100
 
 ## Strada (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Project Manager \| Cloud &amp; Payroll Implementation](https://haszno.com/hu/allasok/kulso/538054) – Mexico · **75**
+- [Project Manager \| Cloud &amp; Payroll Implementation](https://haszno.com/hu/allasok/kulso/538054) – Mexico · **73**
 
 ## SupportYourApp (2)
 
@@ -565,11 +570,11 @@ Haszno Score: **73**/100
 
 ## Truelogic (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Business Analyst (Mexico Based) - Global Services Company](https://haszno.com/hu/allasok/kulso/737410) – Mexico · remote · **80** · 🆕
 - [Senior Design Systems Designer - Advertising](https://haszno.com/hu/allasok/kulso/684036) – Mexico · remote · **82**
 - [Senior Production Designer - Advertising](https://haszno.com/hu/allasok/kulso/684035) – Mexico · remote · **80**
-- [Senior Full-stack Engineer (Java/Go) - Media (Mexico)](https://haszno.com/hu/allasok/kulso/476835) – Mexico · remote · **75**
 
 ## Turn (1)
 
@@ -618,10 +623,10 @@ Haszno Score: **73**/100
 
 ## Welo Global (6)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Mexico · remote · **83**
-- [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **81**
+- [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **76**
 - [AIS Operations Specialist](https://haszno.com/hu/allasok/kulso/508683) – Mexico · remote · **78**
 - [Hydrus - Voice Contributor - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/500319) – Mexico · remote · **74**
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/500314) – Mexico · remote · **76**

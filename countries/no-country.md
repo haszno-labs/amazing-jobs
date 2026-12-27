@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,667 open jobs · 715 companies · Haszno Score 74/100 · 🆕 29 new in 24 h
+1,667 open jobs · 715 companies · Haszno Score 74/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Engineer, Sr Engineer, IT AI](https://haszno.com/hu/allasok/kulso/735936) – American Airlines – Fort Worth, TX · **76** · 🆕
 - [Engineer, AI/ML](https://haszno.com/hu/allasok/kulso/730818) – Carnival Corporation – Miami, FL · remote · **71** · 🆕
@@ -27,14 +27,6 @@
 - [Junior Artist Manager / Influencer Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/707199) – Lionflence – Mülheim · **74** · 🆕
 - [Senior Artist Manager / Influencer Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/707198) – Lionflence – Mülheim · **74** · 🆕
 - [Artist Manager / Influencer Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/707197) – Lionflence – Mülheim · **74** · 🆕
-- [B2B Lead Gen Specialist - Lebanon-based Remote Work](https://haszno.com/hu/allasok/kulso/697245) – Cube Care – Lebanon · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697252) – Mindrift – Costa Rica · **77** · 🆕
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697260) – Mindrift – Honduras · **77** · 🆕
-- [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/696520) – Deloitte – Pittsburgh, PA · **78** · 🆕
-- [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/696519) – Deloitte – Greater Indianapolis · **78** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/697271) – Mindrift – Antigua and Barbuda · **77** · 🆕
-- [Enterprise Account Executive, New Business Development](https://haszno.com/hu/allasok/kulso/697273) – Acceleration Partners – Germany, United Kingdom, United States · **73** · 🆕
-- [Business Developer Leader](https://haszno.com/hu/allasok/kulso/697292) – Exotec – Austria, Germany, Netherlands · **75** · 🆕
 
 ## 2innovate (1)
 
@@ -78,7 +70,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **71**/100
 
-- [Enterprise Account Executive, New Business Development](https://haszno.com/hu/allasok/kulso/697273) – Germany, United Kingdom, United States · **73** · 🆕
+- [Enterprise Account Executive, New Business Development](https://haszno.com/hu/allasok/kulso/697273) – Germany, United Kingdom, United States · **73**
 - [Account Executive, Influencer Marketing](https://haszno.com/hu/allasok/kulso/626627) · **68**
 
 ## ACI Worldwide (1)
@@ -254,7 +246,7 @@ Haszno Score: **85**/100
 - [Senior Software Engineer – Agent Experiences](https://haszno.com/hu/allasok/kulso/627617) – Remote - Americas, Europe · **83**
 - [Senior Software Engineer – Agent Developer Platform](https://haszno.com/hu/allasok/kulso/627616) – Remote - Europe, Americas · **85**
 - [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/627615) – Remote - EMEA · **92**
-- [Senior Product Engineer - Growth](https://haszno.com/hu/allasok/kulso/627614) – Remote - North America - Europe · **83**
+- [Senior Product Engineer - Growth](https://haszno.com/hu/allasok/kulso/627614) – Remote - North America - Europe · **80**
 - [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/627613) – Remote - EMEA · **81**
 - [Non-Financial Regulatory Reporting Manager](https://haszno.com/hu/allasok/kulso/627612) – Global - Remote North America · **91**
 - [Marketing Manager - Market Data](https://haszno.com/hu/allasok/kulso/627611) – Remote - Europe · **79**
@@ -475,9 +467,9 @@ Haszno Score: **71**/100
 
 ## Autodesk (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Sr. Manager Sales Strategy &amp; Planning](https://haszno.com/hu/allasok/kulso/538010) – India, Singapore · **70**
+- [Sr. Manager Sales Strategy &amp; Planning](https://haszno.com/hu/allasok/kulso/538010) – India, Singapore · **68**
 - [Executive Recruiter](https://haszno.com/hu/allasok/kulso/496572) – Canada, United States · **68**
 
 ## autoscout24 (4)
@@ -846,11 +838,11 @@ Haszno Score: **70**/100
 
 ## Capital One (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/725190) – McLean, VA · **80**
 - [AI Engineer 5 (Gen AI SDK\: Agentic AI, Guardrails, Evaluation)](https://haszno.com/hu/allasok/kulso/644696) – McLean, VA · **80**
-- [AI Engineer 5 (AI Foundations\: Evaluations and Agentic Workflows)](https://haszno.com/hu/allasok/kulso/594831) – McLean, VA · **78**
+- [AI Engineer 5 (AI Foundations\: Evaluations and Agentic Workflows)](https://haszno.com/hu/allasok/kulso/594831) – McLean, VA · **73**
 
 ## Capitole (1)
 
@@ -1236,7 +1228,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [B2B Lead Gen Specialist - Lebanon-based Remote Work](https://haszno.com/hu/allasok/kulso/697245) – Lebanon · **77** · 🆕
+- [B2B Lead Gen Specialist - Lebanon-based Remote Work](https://haszno.com/hu/allasok/kulso/697245) – Lebanon · **77**
 - [Sales Team Manager (B2B) - Lebanon-based Remote Work](https://haszno.com/hu/allasok/kulso/521361) – Lebanon · **70**
 - [B2B Appointment Setter/Cold Caller/Sales Representative - Lebanon-based Remote W](https://haszno.com/hu/allasok/kulso/517251) – Lebanon · **70**
 
@@ -1358,8 +1350,8 @@ Haszno Score: **78**/100
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702962) – Bellevue, WA · **78**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702961) – Dallas, TX · **78**
 - [Senior Generative AI Engineer III - Federal Health &amp; State &amp; Local](https://haszno.com/hu/allasok/kulso/698124) – Greater Sacramento · **78** · 🆕
-- [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/696520) – Pittsburgh, PA · **78** · 🆕
-- [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/696519) – Greater Indianapolis · **78** · 🆕
+- [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/696520) – Pittsburgh, PA · **78**
+- [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/696519) – Greater Indianapolis · **78**
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/694919) – San Diego, CA · **78**
 - [Manager, Product Engineering &amp; Development - Full-Stack Builder](https://haszno.com/hu/allasok/kulso/693694) – Greater St. John's Metropolitan Area · **78**
 - [Cyber Manager\: AI Security, Identity](https://haszno.com/hu/allasok/kulso/693686) – Las Vegas, NV · **78**
@@ -1672,11 +1664,11 @@ Haszno Score: **70**/100
 
 ## Evlo AI (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/686990) – San Diego, CA · **78**
-- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/605759) – Minneapolis, MN · **75**
-- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/555812) – Washington, DC · **75**
+- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/686990) – San Diego, CA · **80**
+- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/605759) – Minneapolis, MN · **77**
+- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/555812) – Washington, DC · **77**
 - [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/537779) · **69**
 
 ## Ewor (4)
@@ -1708,7 +1700,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Business Developer Leader](https://haszno.com/hu/allasok/kulso/697292) – Austria, Germany, Netherlands · **75** · 🆕
+- [Business Developer Leader](https://haszno.com/hu/allasok/kulso/697292) – Austria, Germany, Netherlands · **75**
 
 ## Explorer Hotels &amp; Oberstdorf Resort (1)
 
@@ -1732,10 +1724,10 @@ Haszno Score: **75**/100
 
 ## Finom (2)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Data Platform Lead](https://haszno.com/hu/allasok/kulso/551316) · **65**
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/551315) · **63**
+- [Data Platform Lead](https://haszno.com/hu/allasok/kulso/551316) · **63**
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/551315) · **61**
 
 ## Fisher Phillips (1)
 
@@ -1926,7 +1918,7 @@ Haszno Score: **75**/100
 
 - [Staff Product Designer, AI Models](https://haszno.com/hu/allasok/kulso/638036) – Israel, Poland, United Kingdom · **80**
 - [Principal Product Manager, AI Software Factory](https://haszno.com/hu/allasok/kulso/622488) – Ireland, United Kingdom · **75**
-- [Renewals Manager - Benelux](https://haszno.com/hu/allasok/kulso/538012) – Ireland, United Kingdom · **75**
+- [Renewals Manager - Benelux](https://haszno.com/hu/allasok/kulso/538012) – Ireland, United Kingdom · **73**
 - [Senior Backend Engineer (Python), AI Platform\: AI Model Services](https://haszno.com/hu/allasok/kulso/529651) – Poland, United Kingdom · **73**
 - [Senior UX Designer, Marketing](https://haszno.com/hu/allasok/kulso/509088) – Canada, United States · **73**
 - [Senior Renewals Manager - Germany](https://haszno.com/hu/allasok/kulso/489196) – France, Germany, Ireland, Spain, United Kingdom · **73**
@@ -2212,10 +2204,10 @@ Haszno Score: **68**/100
 
 ## inDrive (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Head of Alternativa - inVision](https://haszno.com/hu/allasok/kulso/551620) – Kazakhstan · **68**
-- [Recruiter - inVision](https://haszno.com/hu/allasok/kulso/538035) – Kazakhstan · **68**
+- [Recruiter - inVision](https://haszno.com/hu/allasok/kulso/538035) – Kazakhstan · **66**
 
 ## Infoya (1)
 
@@ -2872,9 +2864,9 @@ Haszno Score: **72**/100
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707566) – Belize · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697409) – Jamaica · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697349) – Fiji · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/697271) – Antigua and Barbuda · **77** · 🆕
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697260) – Honduras · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697252) – Costa Rica · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/697271) – Antigua and Barbuda · **77**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697260) – Honduras · **77**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697252) – Costa Rica · **77**
 - [Get Paid to Record Everyday Activities \| English or Spanish](https://haszno.com/hu/allasok/kulso/657566) – Ethiopia · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593047) – Costa Rica · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/582885) – Kiribati · **72**
@@ -2939,9 +2931,9 @@ Haszno Score: **72**/100
 
 ## Monks (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/621165) – remote · **73**
+- [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/621165) – remote · **68**
 
 ## Morgan Stanley (1)
 
@@ -3577,9 +3569,9 @@ Haszno Score: **72**/100
 - [Bilingual Project Contributor (Pashto / English)](https://haszno.com/hu/allasok/kulso/551644) – Afghanistan · **72**
 - [Lao Language Project Contributor](https://haszno.com/hu/allasok/kulso/551630) – Lao People's Democratic Republic · **72**
 - [Bilingual Project Contributor (Wolof / English)](https://haszno.com/hu/allasok/kulso/551535) – Senegal · **72**
-- [Mongolian Language Project Contributor](https://haszno.com/hu/allasok/kulso/538045) – Mongolia · **72**
-- [Bilingual Project Contributor (Somali / English)](https://haszno.com/hu/allasok/kulso/538040) – Somalia · **72**
-- [Bilingual Project Contributor (Mongolian / English)](https://haszno.com/hu/allasok/kulso/538015) – Mongolia · **72**
+- [Mongolian Language Project Contributor](https://haszno.com/hu/allasok/kulso/538045) – Mongolia · **70**
+- [Bilingual Project Contributor (Somali / English)](https://haszno.com/hu/allasok/kulso/538040) – Somalia · **70**
+- [Bilingual Project Contributor (Mongolian / English)](https://haszno.com/hu/allasok/kulso/538015) – Mongolia · **70**
 
 ## Progressive Labs (1)
 
@@ -3762,9 +3754,9 @@ Haszno Score: **68**/100
 
 ## Redwoodsoftware (1)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
-- [Strategic Alliances Director](https://haszno.com/hu/allasok/kulso/551307) · **58**
+- [Strategic Alliances Director](https://haszno.com/hu/allasok/kulso/551307) · **56**
 
 ## Regnology (2)
 
@@ -4292,7 +4284,7 @@ Haszno Score: **75**/100
 Haszno Score: **71**/100
 
 - [\[8SO\] Senior Infrastructure Engineer – Entra, LDAP &amp; PKI](https://haszno.com/hu/allasok/kulso/622456) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **72**
-- [\[8SN\] Tech Lead — HRSD L3 Support Hub](https://haszno.com/hu/allasok/kulso/538057) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **72**
+- [\[8SN\] Tech Lead — HRSD L3 Support Hub](https://haszno.com/hu/allasok/kulso/538057) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **70**
 - [\[8SN\] Software Engineer HRSD L3 Support](https://haszno.com/hu/allasok/kulso/500884) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **70**
 
 ## Solon Capital Partners (1)
@@ -4895,16 +4887,16 @@ Haszno Score: **71**/100
 
 ## Ultratendency (8)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Resident Solutions Architect – Databricks (m/f/d)](https://haszno.com/hu/allasok/kulso/689015) – Magdeburg, Saxony-Anhalt · **74**
 - [Senior Solutions Consultant – Databricks (m/f/d)](https://haszno.com/hu/allasok/kulso/689012) – Magdeburg, Saxony-Anhalt · **74**
 - [Agentic Databricks Engineer – Data Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/657216) – Magdeburg, Saxony-Anhalt · **74**
 - [Databricks Resident Solutions Architect (m/f/\*)](https://haszno.com/hu/allasok/kulso/609319) – Magdeburg, Saxony-Anhalt · **73**
 - [Senior Databricks Consulting Engineer (m/f/\*)](https://haszno.com/hu/allasok/kulso/609318) – Magdeburg, Saxony-Anhalt · **73**
-- [Business Development &amp; Alliances Lead – Databricks, EMEA (m/w/\*)](https://haszno.com/hu/allasok/kulso/551314) – Magdeburg, Saxony-Anhalt · **73**
-- [Data Engineer (m/f/\*)](https://haszno.com/hu/allasok/kulso/551313) – Magdeburg, Saxony-Anhalt · **75**
-- [Senior Technical Project Manager – Databricks Client Projects (m/f/d)](https://haszno.com/hu/allasok/kulso/551312) – Magdeburg, Saxony-Anhalt · **73**
+- [Business Development &amp; Alliances Lead – Databricks, EMEA (m/w/\*)](https://haszno.com/hu/allasok/kulso/551314) – Magdeburg, Saxony-Anhalt · **71**
+- [Data Engineer (m/f/\*)](https://haszno.com/hu/allasok/kulso/551313) – Magdeburg, Saxony-Anhalt · **73**
+- [Senior Technical Project Manager – Databricks Client Projects (m/f/d)](https://haszno.com/hu/allasok/kulso/551312) – Magdeburg, Saxony-Anhalt · **71**
 
 ## Unio Digital (1)
 
@@ -5118,9 +5110,9 @@ Haszno Score: **70**/100
 
 ## Webcreek (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Customer Experience Research &amp; Insights Analyst (NPS &amp; Qualtrics)](https://haszno.com/hu/allasok/kulso/538064) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **65**
+- [Senior Customer Experience Research &amp; Insights Analyst (NPS &amp; Qualtrics)](https://haszno.com/hu/allasok/kulso/538064) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **63**
 
 ## Wego Pte Ltd (1)
 

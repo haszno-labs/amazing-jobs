@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,976 open jobs · 530 companies · Haszno Score 72/100 · 🆕 33 new in 24 h
+1,976 open jobs · 530 companies · Haszno Score 72/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
 - [Lucrător comercial](https://haszno.com/hu/allasok/kulso/710145) – CONREGALIZ S.R.L. – Constanța · **70** · 🆕
 - [Șofer](https://haszno.com/hu/allasok/kulso/710146) – CONREGALIZ S.R.L. – Constanța · **70** · 🆕
@@ -36,9 +36,6 @@
 - [Manager dezvoltare filtrare apa - FLUIDO](https://haszno.com/hu/allasok/kulso/710180) – FRACTION SRL – București · **77** · 🆕
 - [Fotograf](https://haszno.com/hu/allasok/kulso/710181) – IRIS PHOTO STUDIO S.R.L. – București · **69** · 🆕
 - [PERSONAL BIROU - ASISTENT VANZARI](https://haszno.com/hu/allasok/kulso/710182) – SURUB TRADE SRL – Târgu Mureș · **77** · 🆕
-- [Consilier vanzari part-time/full-time](https://haszno.com/hu/allasok/kulso/710183) – FABRECON ROMANIA LIMITED S.R.L. – București · **77** · 🆕
-- [Director Achizitii](https://haszno.com/hu/allasok/kulso/710184) – Regata – Romania · remote · **72** · 🆕
-- [Head of Accounting](https://haszno.com/hu/allasok/kulso/710185) – Regata – București · **72** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -1698,7 +1695,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Consilier vanzari part-time/full-time](https://haszno.com/hu/allasok/kulso/710183) – București · **77** · 🆕
+- [Consilier vanzari part-time/full-time](https://haszno.com/hu/allasok/kulso/710183) – București · **77**
 
 ## Farmaciile Catena (2)
 
@@ -3475,8 +3472,8 @@ Haszno Score: **57**/100
 
 Haszno Score: **72**/100
 
-- [Head of Accounting](https://haszno.com/hu/allasok/kulso/710185) – București · **72** · 🆕
-- [Director Achizitii](https://haszno.com/hu/allasok/kulso/710184) – Romania · remote · **72** · 🆕
+- [Head of Accounting](https://haszno.com/hu/allasok/kulso/710185) – București · **72**
+- [Director Achizitii](https://haszno.com/hu/allasok/kulso/710184) – Romania · remote · **72**
 - [Area Sales Manager](https://haszno.com/hu/allasok/kulso/556423) – București · **72**
 
 ## Regina Maria (1)

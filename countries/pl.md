@@ -1,12 +1,13 @@
 # Poland – Lengyelország
 
-675 open jobs · 97 companies · Haszno Score 73/100 · 🆕 75 new in 24 h
+676 open jobs · 98 companies · Haszno Score 73/100 · 🆕 77 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (75)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (77)
 
 - [Product Manager - Product Catalog](https://haszno.com/hu/allasok/kulso/717447) – Allegro – Polonia · **74** · 🆕
+- [Assistant VIP Relationship Manager](https://haszno.com/hu/allasok/kulso/737181) – OKX – Poland · remote · **81** · 🆕
 - [Korepetytor / nauczyciel angielskiego – praca zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707452) – Tus Media Poland – Poland · **75** · 🆕
 - [Korepetytor biologii - praca zdalna / przygotowanie do matury](https://haszno.com/hu/allasok/kulso/707454) – Tus Media Poland – Poland · **75** · 🆕
 - [Nauczyciel / Korepetytor niemieckiego – praca online / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707455) – Tus Media Poland – Poland · **75** · 🆕
@@ -45,8 +46,7 @@
 - [Trener komunikacji / nauczyciel rozwoju umiejętności komunikacyjnych / praca onl](https://haszno.com/hu/allasok/kulso/707492) – Tus Media Poland – Poland · **75** · 🆕
 - [Korepetytor historii - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707495) – Tus Media Poland – Poland · **75** · 🆕
 - [Nauczyciel / Korepetytor filmu i produkcji audiowizualnej](https://haszno.com/hu/allasok/kulso/707494) – Tus Media Poland – Poland · **75** · 🆕
-- [Korepetytor programowania dla dorosłych](https://haszno.com/hu/allasok/kulso/707496) – Tus Media Poland – Poland · **75** · 🆕
-- … 35 more, marked 🆕 in the company list (all parts)
+- … 37 more, marked 🆕 in the company list (all parts)
 
 ## Affirm (1)
 
@@ -339,17 +339,16 @@ Haszno Score: **70**/100
 
 - [Senior Application Engineer](https://haszno.com/hu/allasok/kulso/489281) – Poland · **70**
 
-## GitLab (7)
+## GitLab (6)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Staff Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/696089) – Poland · remote · **81**
 - [Staff Software Engineer, Security Platform\: Dependency Firewall and Build Security](https://haszno.com/hu/allasok/kulso/696088) – Poland · remote · **81**
 - [Senior Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/620919) – Poland · remote · **81**
 - [Staff Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/598423) – Poland · **75**
 - [Staff Backend Engineer, Performance Enablement](https://haszno.com/hu/allasok/kulso/435189) – Poland · remote · **76**
-- [Intermediate Backend Engineer](https://haszno.com/hu/allasok/kulso/426952) – Poland · remote · **71**
-- [Staff Backend Engineer, Trusted Agentic Development](https://haszno.com/hu/allasok/kulso/426946) – Poland · remote · **74**
+- [Staff Backend Engineer, Trusted Agentic Development](https://haszno.com/hu/allasok/kulso/426946) – Poland · remote · **71**
 
 ## HEADSCOUT s.r.o. (1)
 
@@ -359,9 +358,9 @@ Haszno Score: **79**/100
 
 ## Housecall Pro (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Software Engineer II - Poland](https://haszno.com/hu/allasok/kulso/516737) – Poland · remote · **78**
+- [Software Engineer II - Poland](https://haszno.com/hu/allasok/kulso/516737) – Poland · remote · **73**
 
 ## ICON (1)
 
@@ -438,10 +437,11 @@ Haszno Score: **70**/100
 
 - [Underwriting Excellence Associate](https://haszno.com/hu/allasok/kulso/622506) – Poland · **70**
 
-## Lingaro (3)
+## Lingaro (4)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
+- [Smart Manufacturing Consultant (Hands-on IT/OT + Cloud)](https://haszno.com/hu/allasok/kulso/737186) – Poland · remote · **66** · 🆕
 - [Senior Products Portfolio &amp; Program Lead - T&amp;W](https://haszno.com/hu/allasok/kulso/674882) – Poland · remote · **80**
 - [Data Engineering Tech Lead - freelance](https://haszno.com/hu/allasok/kulso/591147) – Poland · remote · **80**
 - [Azure Data Architect - freelance](https://haszno.com/hu/allasok/kulso/455568) – Poland · remote · **73**
@@ -747,6 +747,12 @@ Haszno Score: **65**/100
 
 - [FP&amp;A Intern](https://haszno.com/hu/allasok/kulso/496550) – Poland · **65**
 
+## OKX (1)
+
+Haszno Score: **81**/100
+
+- [Assistant VIP Relationship Manager](https://haszno.com/hu/allasok/kulso/737181) – Poland · remote · **81** · 🆕
+
 ## OpenAI (1)
 
 Haszno Score: **80**/100
@@ -786,9 +792,9 @@ Haszno Score: **62**/100
 
 ## OSW Group (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Technical Support Engineer - Poland](https://haszno.com/hu/allasok/kulso/537991) – Poland · **68**
+- [Technical Support Engineer - Poland](https://haszno.com/hu/allasok/kulso/537991) – Poland · **66**
 
 ## OX Security (1)
 

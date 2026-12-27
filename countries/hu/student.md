@@ -550,9 +550,9 @@ Haszno Score: **77**/100
 
 ## Kerekegyházi Közös Önkormányzati Hivatal (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [szakács](https://haszno.com/hu/allasok/kulso/595190) – Kerekegyháza · **81**
+- [szakács](https://haszno.com/hu/allasok/kulso/595190) – Kerekegyháza · **76**
 
 ## KÉSZENLÉTI RENDŐRSÉG (2)
 
@@ -569,9 +569,9 @@ Haszno Score: **73**/100
 
 ## KESZTHELYI KÓRHÁZ (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **86**
+- [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **81**
 - [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **81**
 
 ## Kozlekedesi és Beruhazasi Miniszterium (2)

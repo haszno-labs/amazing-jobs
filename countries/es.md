@@ -1,17 +1,18 @@
 # Spain – Spanyolország
 
-232 open jobs · 112 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+234 open jobs · 112 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [GRC Engineer](https://haszno.com/hu/allasok/kulso/737166) – Fever – Spain · remote · **80** · 🆕
+- [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/737168) – Fever – Spain · remote · **78** · 🆕
+- [Senior Data Analyst (Customer Success Operations)](https://haszno.com/hu/allasok/kulso/737179) – Docplanner – Spain · remote · **80** · 🆕
 - [AI Automation Engineer (m/w) - Agentic AI &amp; Workflow &amp; Automation](https://haszno.com/hu/allasok/kulso/709955) – RIB Software – Madrid, Community of Madrid, Spain · remote · **71** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Mindrift – Spain · **77** · 🆕
 - [Business Developer Senior - Marché Espagnol 🇪🇸](https://haszno.com/hu/allasok/kulso/707451) – Ad4screen – Spain · **70** · 🆕
 - [Product Designer UX/UI \| Jungle Design Industries](https://haszno.com/hu/allasok/kulso/707453) – JUNGLE 21, S.A. – Spain · **70** · 🆕
-- [ES - Coordinadores/as Locales](https://haszno.com/hu/allasok/kulso/697244) – WEP – Spain · **70** · 🆕
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/697303) – Open Assessment Technologies – Spain · **73** · 🆕
 
 ## 1NCE (1)
 
@@ -196,10 +197,11 @@ Haszno Score: **77**/100
 
 - [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Spain · **77**
 
-## Docplanner (3)
+## Docplanner (4)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Senior Data Analyst (Customer Success Operations)](https://haszno.com/hu/allasok/kulso/737179) – Spain · remote · **80** · 🆕
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/642612) – Spain · remote · **78**
 - [Global Senior Sales Operations Growth Specialist](https://haszno.com/hu/allasok/kulso/516720) – Spain · remote · **76**
 - [Senior Engineering Manager – Payments (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/459841) – Spain · remote · **73**
@@ -241,10 +243,12 @@ Haszno Score: **75**/100
 
 - [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Spain · **75**
 
-## Fever (6)
+## Fever (8)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/737168) – Spain · remote · **78** · 🆕
+- [GRC Engineer](https://haszno.com/hu/allasok/kulso/737166) – Spain · remote · **80** · 🆕
 - [Customer Service Agent\: Korean (00\:00 am- 8\:00am)](https://haszno.com/hu/allasok/kulso/572739) – Spain · remote · **82**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/484789) – Spain · remote · **77**
 - [Staff Product Design Engineer — Data](https://haszno.com/hu/allasok/kulso/484788) – Spain · remote · **71**
@@ -399,11 +403,10 @@ Haszno Score: **71**/100
 
 - [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Barcelona, Catalonia, Spain · remote · **71**
 
-## Lightspeed Commerce (2)
+## Lightspeed Commerce (1)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
-- [Senior Channel Manager - Spain](https://haszno.com/hu/allasok/kulso/426977) – Spain · remote · **68**
 - [Senior Partner Development Manager - Hospitality Partnerships](https://haszno.com/hu/allasok/kulso/304612) – Spain · remote · **70**
 
 ## Logicalis Spain (1)
@@ -469,7 +472,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **73**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/697303) – Spain · **73** · 🆕
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/697303) – Spain · **73**
 
 ## OpenAI (1)
 
@@ -797,7 +800,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [ES - Coordinadores/as Locales](https://haszno.com/hu/allasok/kulso/697244) – Spain · **70** · 🆕
+- [ES - Coordinadores/as Locales](https://haszno.com/hu/allasok/kulso/697244) – Spain · **70**
 
 ## Zone &amp;\#038; Co (1)
 

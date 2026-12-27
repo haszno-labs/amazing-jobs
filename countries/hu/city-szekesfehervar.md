@@ -51,9 +51,9 @@ Haszno Score: **78**/100
 
 ## Axial Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Székesfehérvár · **83**
+- [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Székesfehérvár · **81**
 
 ## Beck And Partners Kft. (1)
 
@@ -202,9 +202,9 @@ Haszno Score: **88**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Mikro- és kisvállalati specialista - Székesfehérvár](https://haszno.com/hu/allasok/kulso/546161) – Székesfehérvár · **88**
+- [Mikro- és kisvállalati specialista - Székesfehérvár](https://haszno.com/hu/allasok/kulso/546161) – Székesfehérvár · **86**
 
 ## Medicare Zrt. (2)
 
@@ -307,9 +307,9 @@ Haszno Score: **84**/100
 
 ## Stx Horseboxes Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/546162) – Székesfehérvár · **73**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/546162) – Székesfehérvár · **71**
 
 ## Supratec Membrane Kft. (1)
 

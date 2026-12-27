@@ -217,10 +217,11 @@ Haszno Score: **76**/100
 - [SAP FiCo Consultant](https://haszno.com/hu/allasok/kulso/579031) – Remote work · **75**
 - [AI &amp; Big Data Engineer](https://haszno.com/hu/allasok/kulso/555716) – Slovakia · remote · **76**
 
-## Bloomreach (1)
+## Bloomreach (2)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
+- [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Slovakia · remote · **78** · 🆕
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **65**
 
 ## BONISPOL, s.r.o. (1)
@@ -1153,10 +1154,10 @@ Haszno Score: **74**/100
 
 ## Productive Playhouse (2)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Bilingual Project Contributor (Slovak / English)](https://haszno.com/hu/allasok/kulso/571504) – Slovakia · remote · **80**
-- [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Slovakia · remote · **77**
+- [Bilingual Project Contributor (Slovak / English)](https://haszno.com/hu/allasok/kulso/571504) – Slovakia · remote · **75**
+- [Slovak Language Project Contributor](https://haszno.com/hu/allasok/kulso/538291) – Slovakia · remote · **75**
 
 ## PROPLUSCO spol. s r. o. (1)
 
@@ -1237,9 +1238,9 @@ Haszno Score: **58**/100
 
 ## Roche (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **69**
+- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **71**
 
 ## ROTHLEHNER pracovné plošiny s.r.o. (1)
 

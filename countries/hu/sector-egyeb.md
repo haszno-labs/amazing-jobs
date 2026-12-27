@@ -111,9 +111,9 @@ Haszno Score: **75**/100
 
 ## Bonafarm Csoport (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Szentes · **76**
+- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Szentes · **71**
 
 ## Bosch (1)
 
@@ -242,9 +242,9 @@ Haszno Score: **70**/100
 
 ## DP World (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **82**
+- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **77**
 - [Line Runner](https://haszno.com/hu/allasok/kulso/576384) – Debrecen · **75**
 
 ## DŘEVO - PALETY - VLK s. r. o. (1)

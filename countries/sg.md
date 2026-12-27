@@ -1,13 +1,18 @@
 # Singapore – Szingapúr
 
-67 open jobs · 48 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+72 open jobs · 50 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – GitLab – Singapore · remote · **83** · 🆕
+- [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – BJAK – Singapore · remote · **76** · 🆕
+- [Field &amp; Event Marketing Manager, APAC (Singapore)](https://haszno.com/hu/allasok/kulso/737392) – Deepgram – Singapore · remote · **74** · 🆕
+- [Manager, Client Analytics Partnerships](https://haszno.com/hu/allasok/kulso/737405) – StackAdapt – Singapore · remote · **78** · 🆕
 - [Territory Account Manager, Singapore](https://haszno.com/hu/allasok/kulso/707406) – Neat – Singapore · **73** · 🆕
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Vitol – Singapore · **65** · 🆕
+- [Service Desk Technician Tier 1](https://haszno.com/hu/allasok/kulso/737477) – Nebius – Singapore · remote · **85** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -21,10 +26,11 @@ Haszno Score: **76**/100
 
 - [Partnerships Sales Director - APAC](https://haszno.com/hu/allasok/kulso/520880) – Singapore · remote · **76**
 
-## BJAK (5)
+## BJAK (6)
 
 Haszno Score: **77**/100
 
+- [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – Singapore · remote · **76** · 🆕
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **78**
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **76**
 - [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **78**
@@ -70,6 +76,12 @@ Haszno Score: **76**/100
 - [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Singapore · **77**
 - [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Singapore · **72**
 
+## Deepgram (1)
+
+Haszno Score: **74**/100
+
+- [Field &amp; Event Marketing Manager, APAC (Singapore)](https://haszno.com/hu/allasok/kulso/737392) – Singapore · remote · **74** · 🆕
+
 ## Elliott Moss Consulting (1)
 
 Haszno Score: **65**/100
@@ -101,10 +113,11 @@ Haszno Score: **76**/100
 - [Delivery Manager](https://haszno.com/hu/allasok/kulso/598574) – Singapore · **76**
 - [G23 - DevSecOps (StackOps)](https://haszno.com/hu/allasok/kulso/598571) – Singapore · **76**
 
-## GitLab (3)
+## GitLab (4)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
+- [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – Singapore · remote · **83** · 🆕
 - [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **83**
 - [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – Singapore · remote · **78**
 - [Customer Success Engineer, Singapore](https://haszno.com/hu/allasok/kulso/533428) – Singapore · remote · **74**
@@ -170,10 +183,11 @@ Haszno Score: **73**/100
 
 - [Territory Account Manager, Singapore](https://haszno.com/hu/allasok/kulso/707406) – Singapore · **73** · 🆕
 
-## Nebius (1)
+## Nebius (2)
 
 Haszno Score: **85**/100
 
+- [Service Desk Technician Tier 1](https://haszno.com/hu/allasok/kulso/737477) – Singapore · remote · **85** · 🆕
 - [Senior Customer AI Engineer - Token Factory](https://haszno.com/hu/allasok/kulso/706478) – Singapore · remote · **85**
 
 ## Nethermind (1)
@@ -255,6 +269,12 @@ Haszno Score: **68**/100
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/673597) – Singapore · **68**
 - [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Singapore · **68**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Singapore · **68**
+
+## StackAdapt (1)
+
+Haszno Score: **78**/100
+
+- [Manager, Client Analytics Partnerships](https://haszno.com/hu/allasok/kulso/737405) – Singapore · remote · **78** · 🆕
 
 ## State Street (1)
 

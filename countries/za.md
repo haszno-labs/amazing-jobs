@@ -1,13 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-24 open jobs · 19 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+24 open jobs · 19 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – World Fuel Services – South Africa · **75** · 🆕
-- [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – ReWorks Solutions – South Africa · **75** · 🆕
 
 ## 1Nebula (1)
 
@@ -112,7 +111,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – South Africa · **75** · 🆕
+- [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – South Africa · **75**
 - [B2B Appointment Setter](https://haszno.com/hu/allasok/kulso/521374) – South Africa · **68**
 - [Medical Billing Coordinator](https://haszno.com/hu/allasok/kulso/509259) – South Africa · **68**
 

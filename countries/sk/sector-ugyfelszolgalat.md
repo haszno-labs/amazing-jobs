@@ -155,9 +155,9 @@ Haszno Score: **78**/100
 
 ## Roche (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **69**
+- [Customer Support, Field &amp; Application Services Lead - Slovakia](https://haszno.com/hu/allasok/kulso/536662) – Slovakia · remote · **71**
 
 ## Silcotec Europe (SK) s. r. o. (1)
 

@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/in.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T11:11:38.560Z</updated>
+  <updated>2026-12-27T13:11:34.893Z</updated>
+  <entry>
+    <title>Agentic/AI engineers with Claude/code/LLM skills1 – EXL</title>
+    <id>https://haszno.com/hu/allasok/kulso/737577</id>
+    <link href="https://haszno.com/hu/allasok/kulso/737577"/>
+    <published>2026-12-27T12:44:13.394Z</published>
+    <updated>2026-12-27T12:44:13.394Z</updated>
+    <summary>Noida, Uttar Pradesh, India · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>Associate - LCNC Engineer – EXL</title>
     <id>https://haszno.com/hu/allasok/kulso/735212</id>
@@ -397,13 +405,5 @@
     <published>2026-12-25T00:00:00.000Z</published>
     <updated>2026-12-27T02:19:43.630Z</updated>
     <summary>Noida, Uttar Pradesh, India · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Lead Prompt Engineer – Persistent Systems</title>
-    <id>https://haszno.com/hu/allasok/kulso/695446</id>
-    <link href="https://haszno.com/hu/allasok/kulso/695446"/>
-    <published>2026-12-25T00:00:00.000Z</published>
-    <updated>2026-12-25T00:00:00.000Z</updated>
-    <summary>Hyderabad, Telangana, India · Haszno Score 74/100</summary>
   </entry>
 </feed>

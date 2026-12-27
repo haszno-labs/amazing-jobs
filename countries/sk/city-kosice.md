@@ -1,12 +1,13 @@
 # Košice · Slovakia – Szlovákia
 
-516 open jobs · 248 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+517 open jobs · 249 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Canonical – Košice · remote · **81** · 🆕
+- [Vedúci úseku](https://haszno.com/hu/allasok/kulso/736489) – McDonald's – Košice · **64** · 🆕
 
 ## + AN CARGO s.r.o. (1)
 
@@ -1064,6 +1065,12 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Hľadáme skúseného zvárača - zámočníka do stabilnej firmy](https://haszno.com/hu/allasok/kulso/567201) – Košice · **78**
+
+## McDonald's (1)
+
+Haszno Score: **64**/100
+
+- [Vedúci úseku](https://haszno.com/hu/allasok/kulso/736489) – Košice · **64** · 🆕
 
 ## Medirex Group (2)
 

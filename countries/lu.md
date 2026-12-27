@@ -1,13 +1,12 @@
 # Luxembourg – Luxemburg
 
-164 open jobs · 16 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+164 open jobs · 16 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Process Safety Management Lead (413014)](https://haszno.com/hu/allasok/kulso/723828) – ArcelorMittal – Luxemburg · **74** · 🆕
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/697304) – Open Assessment Technologies – Luxembourg · **73** · 🆕
 
 ## Amazon (22)
 
@@ -154,7 +153,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/697304) – Luxembourg · **73** · 🆕
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/697304) – Luxembourg · **73**
 
 ## Post Luxembourg (6)
 

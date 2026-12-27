@@ -1,8 +1,18 @@
 # Hlohovec · Slovakia – Szlovákia
 
-41 open jobs · 21 companies · Haszno Score 73/100
+42 open jobs · 22 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736491) – 1.day s.r.o. – Hlohovec · **84** · 🆕
+
+## 1.day s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736491) – Hlohovec · **84** · 🆕
 
 ## AGEL SK a.s. (1)
 
