@@ -104,9 +104,9 @@ Haszno Score: **70**/100
 
 ## Detský Babylon (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Lektor/animátor](https://haszno.com/hu/allasok/kulso/574978) – Banskobystrický kraj, Trenčiansky kraj, Nitriansky kraj · **69**
+- [Lektor/animátor](https://haszno.com/hu/allasok/kulso/574978) – Banskobystrický kraj, Trenčiansky kraj, Nitriansky kraj · **66**
 
 ## DHL Express (1)
 
@@ -129,9 +129,9 @@ Haszno Score: **67**/100
 
 ## FBS-SK s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Recepčný/ Recepčná Hotel \*\*\* Strachan Family Jasná](https://haszno.com/hu/allasok/kulso/574683) – Demänovská Dolina 200, Demänovská Dolina · **69**
+- [Recepčný/ Recepčná Hotel \*\*\* Strachan Family Jasná](https://haszno.com/hu/allasok/kulso/574683) – Demänovská Dolina 200, Demänovská Dolina · **66**
 
 ## FLOREN, a.s. (1)
 
@@ -447,10 +447,10 @@ Haszno Score: **68**/100
 
 ## Tatry mountain resorts, a.s. (13)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Recepčná/ný hotel SKI](https://haszno.com/hu/allasok/kulso/633287) – Demänovská dolina, Demänovská Dolina · **82**
-- [Brigáda – starostlivosť o hotel a izby Hotela Pošta v Jasnej](https://haszno.com/hu/allasok/kulso/592291) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **79**
+- [Brigáda – starostlivosť o hotel a izby Hotela Pošta v Jasnej](https://haszno.com/hu/allasok/kulso/592291) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **75**
 - [Hotelový manažér/ka pre Grandhotel Praha Tatranská Lomnica](https://haszno.com/hu/allasok/kulso/590393) – Grandhotel Praha\*\*\*\* Tatranská Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **79**
 - [Zimná brigáda - Čašník/čka - Barman/ka Hotel Pošta Jasná](https://haszno.com/hu/allasok/kulso/588227) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **75**
 - [Zástupca/zástupkyňa šéfkuchára - vedúci/a zmeny pre hotel FIS Štrbské Pleso](https://haszno.com/hu/allasok/kulso/585612) – Hotel FIS, K Vodopádom, Vysoké Tatry-Štrbské Pleso · **79**

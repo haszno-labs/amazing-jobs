@@ -125,9 +125,9 @@ Haszno Score: **84**/100
 
 ## Manuvia, a. s. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Procesný inžinier pre štíhlu výrobu (m/ž)](https://haszno.com/hu/allasok/kulso/545617) – Nové Mesto nad Váhom · **71**
+- [Procesný inžinier pre štíhlu výrobu (m/ž)](https://haszno.com/hu/allasok/kulso/545617) – Nové Mesto nad Váhom · **67**
 - [CNC programátor (m/ž)](https://haszno.com/hu/allasok/kulso/545382) – Nové Mesto nad Váhom · **71**
 
 ## Masterwork Corp s. r. o. (2)
@@ -275,9 +275,9 @@ Haszno Score: **72**/100
 
 ## VIDLIČKA, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Predajca náhradných dielov, skladník (ž/m)](https://haszno.com/hu/allasok/kulso/592059) – Piešťanská 67, Nové Mesto nad Váhom · **72**
+- [Predajca náhradných dielov, skladník (ž/m)](https://haszno.com/hu/allasok/kulso/592059) – Piešťanská 67, Nové Mesto nad Váhom · **68**
 
 ## WERCHEM, spol. s r.o. (2)
 

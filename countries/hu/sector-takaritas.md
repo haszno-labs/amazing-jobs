@@ -12,9 +12,9 @@ Haszno Score: **88**/100
 
 ## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **73**
+- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **71**
 
 ## Amerikai Egyesult Allamok Nagykovetsege (1)
 
@@ -58,9 +58,9 @@ Haszno Score: **75**/100
 
 ## Debreceni Tankerületi Központ (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [kisegítő dolgozó (takarító)](https://haszno.com/hu/allasok/kulso/575277) – Debrecen · **77**
+- [kisegítő dolgozó (takarító)](https://haszno.com/hu/allasok/kulso/575277) – Debrecen · **75**
 
 ## Dél-Pesti Tankerületi Központ (1)
 
@@ -197,9 +197,9 @@ Haszno Score: **87**/100
 
 ## Sun Palace Fitness Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Délutános / éjszakai takarító](https://haszno.com/hu/allasok/kulso/532496) – Hungary · **68**
+- [Délutános / éjszakai takarító](https://haszno.com/hu/allasok/kulso/532496) – Hungary · **66**
 
 ## T-P Clean Group Korlátolt Felelősségű Társaság (1)
 

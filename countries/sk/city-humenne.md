@@ -1,18 +1,14 @@
 # Humenné · Slovakia – Szlovákia
 
-22 open jobs · 17 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+22 open jobs · 17 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Zvárač CO2/TIG (m/ž)](https://haszno.com/hu/allasok/kulso/697578) – ANDRITZ Slovakia s.r.o. – Humenné · **84** · 🆕
 
 ## ANDRITZ Slovakia s.r.o. (4)
 
 Haszno Score: **79**/100
 
-- [Zvárač CO2/TIG (m/ž)](https://haszno.com/hu/allasok/kulso/697578) – Humenné · **84** · 🆕
+- [Zvárač CO2/TIG (m/ž)](https://haszno.com/hu/allasok/kulso/697578) – Humenné · **84**
 - [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/582449) – Humenné · **75**
 - [Senior Method Engineer/Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/582238) – Humenné · **79**
 - [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/582211) – Humenné · **79**
@@ -79,10 +75,10 @@ Haszno Score: **77**/100
 
 ## PLASTOBAL SK s. r. o. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Skladník/čka - v sklade PLASTOBAL Jasenov](https://haszno.com/hu/allasok/kulso/574733) – Humenné · **71**
-- [Vedúci dopravy a špeditér (m/ž) – riadenie vlastného vozového parku PLASTOBAL](https://haszno.com/hu/allasok/kulso/574675) – Humenné · **72**
+- [Vedúci dopravy a špeditér (m/ž) – riadenie vlastného vozového parku PLASTOBAL](https://haszno.com/hu/allasok/kulso/574675) – Humenné · **69**
 - [Vodič/čka kamiónu v PLASTOBALE – SK/CZ \| Víkendy doma](https://haszno.com/hu/allasok/kulso/566016) – Humenné · **74**
 
 ## Prima banka Slovensko, a.s. (1)

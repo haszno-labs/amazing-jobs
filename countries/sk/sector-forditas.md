@@ -1,15 +1,14 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-36 open jobs · 23 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+36 open jobs · 23 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/706774) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/706775) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/706776) – Mindrift – Slovakia · remote · **78** · 🆕
-- [Lektor/lektorka účtovníctva, daní a miezd pre Akadémiu účtovníctva](https://haszno.com/hu/allasok/kulso/703700) – VZDELAJ SA s. r. o. – Slovakia · remote · **79** · 🆕
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -19,9 +18,9 @@ Haszno Score: **81**/100
 
 ## Animateam Slovensko s. r. o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Lektor / Lektorka krúžkov v škôlkach](https://haszno.com/hu/allasok/kulso/574575) – Slovakia · **63**
+- [Lektor / Lektorka krúžkov v škôlkach](https://haszno.com/hu/allasok/kulso/574575) – Slovakia · **61**
 
 ## Duálna akadémia,z.z.p.o. (1)
 
@@ -135,10 +134,10 @@ Haszno Score: **79**/100
 
 ## Veselá veda Slovensko o.z. (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Lektor/ka krúžkov Veselá veda Púchov, ZŠ Mládežnícka, streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/609103) – Púchov · **76**
-- [Lektor/ka krúžkov Veselá veda Topoľčany](https://haszno.com/hu/allasok/kulso/592100) – Topoľčany · **69**
+- [Lektor/ka krúžkov Veselá veda Topoľčany](https://haszno.com/hu/allasok/kulso/592100) – Topoľčany · **65**
 - [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **71**
 - [Lektor/ka krúžkov Veselá veda Trenčín, ZŠ Na dolinách streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/585100) – Trenčín · **71**
 - [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **74**
@@ -153,7 +152,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **79**/100
 
-- [Lektor/lektorka účtovníctva, daní a miezd pre Akadémiu účtovníctva](https://haszno.com/hu/allasok/kulso/703700) – Slovakia · remote · **79** · 🆕
+- [Lektor/lektorka účtovníctva, daní a miezd pre Akadémiu účtovníctva](https://haszno.com/hu/allasok/kulso/703700) – Slovakia · remote · **79**
 
 ## Welo Global (2)
 

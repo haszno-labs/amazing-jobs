@@ -26,12 +26,12 @@ Haszno Score: **75**/100
 
 ## AR CONSULT&amp;PARTNERS Ltd (5)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
 - [Заварчици MIG / MAG 135, WIG 141,Е -111 - Германия](https://haszno.com/hu/allasok/kulso/556351) – Bulgaria · **62**
 - [Автомонтьори на Леки автомобили/ Германия](https://haszno.com/hu/allasok/kulso/556216) – Bulgaria · **62**
 - [Автомонтьори на Товарни автомобили / Германия](https://haszno.com/hu/allasok/kulso/556053) – Bulgaria · **62**
-- [Шлайфисти на отливки в Леярна / Германия](https://haszno.com/hu/allasok/kulso/555773) – Bulgaria · **62**
+- [Шлайфисти на отливки в Леярна / Германия](https://haszno.com/hu/allasok/kulso/555773) – Bulgaria · **59**
 - [Работници в Селско-стопанският сектор / Германия](https://haszno.com/hu/allasok/kulso/555167) – Bulgaria · **62**
 
 ## Avenga (1)

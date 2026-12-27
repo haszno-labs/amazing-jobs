@@ -1,27 +1,27 @@
 # Kežmarok · Slovakia – Szlovákia
 
-17 open jobs · 7 companies · Haszno Score 75/100
+17 open jobs · 7 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## AGEL SK a.s. (8)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Pridajte sa k nám ako internista/ka a získajte atraktívny náborový príspevok!](https://haszno.com/hu/allasok/kulso/592594) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **75**
-- [Prijímame absolventov/ky ale aj atestovaných/né lekárov/ ky na detské oddelenie v Nemocnici Dr. Vojtecha Alexandra v Kežmarku, n.o.](https://haszno.com/hu/allasok/kulso/592593) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **79**
-- [Pracovná príležitosť pre sestru (m/ž) oddelenia dlhodobo chorých v Kežmarku](https://haszno.com/hu/allasok/kulso/592589) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **79**
-- [Pracuj ako sestra (m/ž) na internom oddelení – získaš náborový bonus a skvelé podmienky!](https://haszno.com/hu/allasok/kulso/592588) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **79**
-- [Práca pre Lekára/Lekárku bez špecializácie - Interné oddelenie](https://haszno.com/hu/allasok/kulso/592580) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **77**
-- [Sestra (m/ž) na centrálne operačné sály - Nemocnica Dr. Vojtecha Alexandra v Kežmarku n.o.](https://haszno.com/hu/allasok/kulso/592579) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **79**
-- [Prijímame absolventov/ky ale aj atestovaných/né lekárov/ ky na OAIM v Nemocnici Dr. Vojtecha Alexandra v Kežmarku n.o.](https://haszno.com/hu/allasok/kulso/592578) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **79**
+- [Pridajte sa k nám ako internista/ka a získajte atraktívny náborový príspevok!](https://haszno.com/hu/allasok/kulso/592594) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **71**
+- [Prijímame absolventov/ky ale aj atestovaných/né lekárov/ ky na detské oddelenie v Nemocnici Dr. Vojtecha Alexandra v Kežmarku, n.o.](https://haszno.com/hu/allasok/kulso/592593) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **75**
+- [Pracovná príležitosť pre sestru (m/ž) oddelenia dlhodobo chorých v Kežmarku](https://haszno.com/hu/allasok/kulso/592589) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **75**
+- [Pracuj ako sestra (m/ž) na internom oddelení – získaš náborový bonus a skvelé podmienky!](https://haszno.com/hu/allasok/kulso/592588) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **75**
+- [Práca pre Lekára/Lekárku bez špecializácie - Interné oddelenie](https://haszno.com/hu/allasok/kulso/592580) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **73**
+- [Sestra (m/ž) na centrálne operačné sály - Nemocnica Dr. Vojtecha Alexandra v Kežmarku n.o.](https://haszno.com/hu/allasok/kulso/592579) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **75**
+- [Prijímame absolventov/ky ale aj atestovaných/né lekárov/ ky na OAIM v Nemocnici Dr. Vojtecha Alexandra v Kežmarku n.o.](https://haszno.com/hu/allasok/kulso/592578) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **75**
 - [Pracovná ponuka pre zdravotníckeho laboranta/laborantku v biochémii - AGEL Lab, Kežmarok - Zástup počas MD/RD](https://haszno.com/hu/allasok/kulso/581822) – Nemocnica Dr.Vojtecha Alexandra v Kežmarku, n.o., Huncovská, Kežmarok · **79**
 
 ## BUILDING ROOFS s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Pomocný pracovník pri realizácii striech](https://haszno.com/hu/allasok/kulso/592554) – Kežmarok · **66**
+- [Pomocný pracovník pri realizácii striech](https://haszno.com/hu/allasok/kulso/592554) – Kežmarok · **62**
 
 ## Hengstler, s.r.o. (4)
 

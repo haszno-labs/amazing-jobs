@@ -1,12 +1,8 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-141 open jobs · 102 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+141 open jobs · 102 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Logistics &amp; Operations Coordinator (non - automotive)](https://haszno.com/hu/allasok/kulso/698714) – NEEDLE RECRUITMENT s.r.o. – Nitra · **82** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
@@ -103,9 +99,9 @@ Haszno Score: **74**/100
 
 ## DACHSER Slovakia a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Skladník / Manipulačný pracovník v logistickom parku Lozorno - EUROHUB (M/Ž)](https://haszno.com/hu/allasok/kulso/591019) – DACHSER Slovakia a.s., Lozorno · **69**
+- [Skladník / Manipulačný pracovník v logistickom parku Lozorno - EUROHUB (M/Ž)](https://haszno.com/hu/allasok/kulso/591019) – DACHSER Slovakia a.s., Lozorno · **65**
 
 ## Danfoss (1)
 
@@ -242,9 +238,9 @@ Haszno Score: **81**/100
 
 ## GreenChem SK, s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Supply chain administrator - Plánovač/ka cisternových závozov](https://haszno.com/hu/allasok/kulso/582546) – Nobelova 34, Bratislava · **76**
+- [Supply chain administrator - Plánovač/ka cisternových závozov](https://haszno.com/hu/allasok/kulso/582546) – Nobelova 34, Bratislava · **79**
 
 ## Hanon Systems Slovakia s.r.o. (1)
 
@@ -386,9 +382,9 @@ Haszno Score: **82**/100
 
 ## MAYSER Slovakia s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Supply Chain Manager (Výrobný závod)](https://haszno.com/hu/allasok/kulso/592238) – Rožňava · **67**
+- [Supply Chain Manager (Výrobný závod)](https://haszno.com/hu/allasok/kulso/592238) – Rožňava · **63**
 
 ## Mela-Feed Group Kft. (1)
 
@@ -418,7 +414,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **82**/100
 
-- [Logistics &amp; Operations Coordinator (non - automotive)](https://haszno.com/hu/allasok/kulso/698714) – Nitra · **82** · 🆕
+- [Logistics &amp; Operations Coordinator (non - automotive)](https://haszno.com/hu/allasok/kulso/698714) – Nitra · **82**
 
 ## O.K. SHOOTING Security, s.r.o. (1)
 

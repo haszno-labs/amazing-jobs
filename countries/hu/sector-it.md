@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-375 open jobs · 221 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+376 open jobs · 221 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -559,10 +559,10 @@ Haszno Score: **70**/100
 
 ## Greehill Europe Kft. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Senior Fullstack Engineer](https://haszno.com/hu/allasok/kulso/669244) – Hungary · **73**
-- [Data Engineer — Data Platform](https://haszno.com/hu/allasok/kulso/532495) – Hungary · **68**
+- [Data Engineer — Data Platform](https://haszno.com/hu/allasok/kulso/532495) – Hungary · **66**
 
 ## Griffsoft Zrt. (1)
 
@@ -647,10 +647,10 @@ Haszno Score: **89**/100
 
 ## Instructure Hungary Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Application Security Engineer](https://haszno.com/hu/allasok/kulso/650800) – Hungary · **75**
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/532497) – Hungary · **70**
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/532497) – Hungary · **68**
 
 ## Itech Consult AG (1)
 
@@ -895,10 +895,11 @@ Haszno Score: **71**/100
 
 - [Digital Analyst Freelancer](https://haszno.com/hu/allasok/kulso/551699) – Hungary · remote · **71**
 
-## MOL Group (2)
+## MOL Group (3)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Senior Infastructure Architect - End user computing and enterprise infrasructure (laptop, mobile) O365](https://haszno.com/hu/allasok/kulso/710595) – Budapest · **80**
 - [Junior BI Developer](https://haszno.com/hu/allasok/kulso/686965) – Budapest · **78**
 - [MDM és Katalógus Menedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/610150) – Százhalombatta · **75**
 
@@ -937,9 +938,9 @@ Haszno Score: **88**/100
 
 ## Msci Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/532499) – Hungary · **68**
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/532499) – Hungary · **66**
 
 ## MŰISZ Iskolaszövetkezet (5)
 

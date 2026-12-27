@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-51 open jobs · 38 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+51 open jobs · 38 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -171,9 +171,9 @@ Haszno Score: **69**/100
 
 ## OpenText (2)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
-- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/624274) – Cork, County Cork, Ireland · **67**
+- [Lead AI Developer](https://haszno.com/hu/allasok/kulso/624274) – Cork, County Cork, Ireland · **65**
 - [Lead AI Developer](https://haszno.com/hu/allasok/kulso/583520) – Cork, County Cork, Ireland · **65**
 
 ## Reddit (1)
@@ -226,10 +226,10 @@ Haszno Score: **74**/100
 
 ## Twilio (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **82**
-- [Staff Software Engineer (L4)](https://haszno.com/hu/allasok/kulso/422651) – Ireland · remote · **71**
+- [Staff Software Engineer (L4)](https://haszno.com/hu/allasok/kulso/422651) – Ireland · remote · **66**
 
 ## Valsoft Corporation (1)
 

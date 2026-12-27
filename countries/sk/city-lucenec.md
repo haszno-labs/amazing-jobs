@@ -25,9 +25,9 @@ Haszno Score: **69**/100
 
 ## Call4U s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Telefonický operátor/ka pre call centrum Lučenec](https://haszno.com/hu/allasok/kulso/592279) – Lučenec · **74**
+- [Telefonický operátor/ka pre call centrum Lučenec](https://haszno.com/hu/allasok/kulso/592279) – Lučenec · **70**
 
 ## Centrum pre deti a rodiny Lučenec (1)
 
@@ -73,9 +73,9 @@ Haszno Score: **79**/100
 
 ## MABE TRADE s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Asistentka predaja/Maďarský trh](https://haszno.com/hu/allasok/kulso/592285) – Lučenec · **72**
+- [Asistentka predaja/Maďarský trh](https://haszno.com/hu/allasok/kulso/592285) – Lučenec · **68**
 
 ## Mela-Feed Group Kft. (1)
 

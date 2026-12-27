@@ -1,12 +1,8 @@
 # Karlova Ves · Slovakia – Szlovákia
 
-35 open jobs · 25 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+35 open jobs · 25 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Nul Nul hľadá čašníka - čašníčku](https://haszno.com/hu/allasok/kulso/697579) – The Dots s. r. o. – Borská 1, Karlova Ves · **71** · 🆕
 
 ## ant s.r.o. (2)
 
@@ -56,15 +52,15 @@ Haszno Score: **70**/100
 
 ## FIBI TMS s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/592547) – Gymnázium, Ladislava Sáru, Karlova Ves · **70**
+- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/592547) – Gymnázium, Ladislava Sáru, Karlova Ves · **66**
 
 ## Inštitút pre pracovnú rehabilitáciu občanov so ZP (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Kuchár/Kuchárka v školskej jedálni](https://haszno.com/hu/allasok/kulso/592537) – Mokrohájska cesta 1, Karlova Ves · **67**
+- [Kuchár/Kuchárka v školskej jedálni](https://haszno.com/hu/allasok/kulso/592537) – Mokrohájska cesta 1, Karlova Ves · **63**
 - [Vedúci/a prevádzkovo-technického úseku](https://haszno.com/hu/allasok/kulso/582230) – Mokrohájska cesta 1, Karlova Ves · **69**
 - [Psychológ/ psychologička školský v SOŠ](https://haszno.com/hu/allasok/kulso/582225) – Mokrohájska cesta 1, Karlova Ves · **69**
 
@@ -141,7 +137,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **71**/100
 
-- [Nul Nul hľadá čašníka - čašníčku](https://haszno.com/hu/allasok/kulso/697579) – Borská 1, Karlova Ves · **71** · 🆕
+- [Nul Nul hľadá čašníka - čašníčku](https://haszno.com/hu/allasok/kulso/697579) – Borská 1, Karlova Ves · **71**
 
 ## TIMAC-AGRO SLOVAKIA s.r.o. (1)
 

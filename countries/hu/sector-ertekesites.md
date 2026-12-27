@@ -1,15 +1,14 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-467 open jobs · 268 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+467 open jobs · 268 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Területi értékesítési tanácsadó – Budapest/Balaton](https://haszno.com/hu/allasok/kulso/703504) – Bidfood Hungary Kft. – Budapest · **78** · 🆕
 - [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Pepco Hungary Kft. – Budaörs · **88** · 🆕
 - [Business Development Consultant](https://haszno.com/hu/allasok/kulso/687638) – Trenkwalder – Hungary · **69** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/687565) – Shell Hungary Kereskedelmi Zrt. – Hungary · **77** · 🆕
 
 ## ABB (1)
 
@@ -426,9 +425,9 @@ Haszno Score: **73**/100
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (5)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [ROXFORTI HANGULAT AZ ÉV VÉGÉIG - BOLTI ELADÓT KERESÜNK!](https://haszno.com/hu/allasok/kulso/639220) – Budapest · **63**
+- [ROXFORTI HANGULAT AZ ÉV VÉGÉIG - BOLTI ELADÓT KERESÜNK!](https://haszno.com/hu/allasok/kulso/639220) – Budapest · **60**
 - [DOLGOZZ BUDAPESTEN BOLTI KISEGÍTŐKÉNT A TÉLI SZEZONBAN!](https://haszno.com/hu/allasok/kulso/639213) – Budapest · **67**
 - [BOLTI KISEGÍTÉS AZ ADVENTI IDŐSZAKBAN VIDÉKI NAGYVÁROSOKBAN!](https://haszno.com/hu/allasok/kulso/639211) – Budapest · **67**
 - [LEGYÉL BOLTI KISEGÍTŐ BUDAPESTEN!](https://haszno.com/hu/allasok/kulso/639150) – Budapest · **72**
@@ -1072,9 +1071,9 @@ Haszno Score: **78**/100
 
 ## Medison Pharma (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Manager, Market Research &amp; Business Development, European Partner Markets](https://haszno.com/hu/allasok/kulso/610151) – Budapest · **70**
+- [Manager, Market Research &amp; Business Development, European Partner Markets](https://haszno.com/hu/allasok/kulso/610151) – Budapest · **68**
 
 ## Melinda Steel Kft. (1)
 
@@ -1349,9 +1348,9 @@ Haszno Score: **84**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Sales Manager / Business Development Manager – Maďarský trh (B2B) (m,f)](https://haszno.com/hu/allasok/kulso/574567) – Maďarsko · **82**
+- [Sales Manager / Business Development Manager – Maďarský trh (B2B) (m,f)](https://haszno.com/hu/allasok/kulso/574567) – Maďarsko · **80**
 
 ## Pro Coffee Gear (1)
 
@@ -1367,9 +1366,9 @@ Haszno Score: **69**/100
 
 ## Prodiák Iskolaszövetkezet (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Hosszú távú bolti kisegítés a Premier Outletben](https://haszno.com/hu/allasok/kulso/500509) – Hungary · **75**
+- [Hosszú távú bolti kisegítés a Premier Outletben](https://haszno.com/hu/allasok/kulso/500509) – Hungary · **72**
 
 ## Profession Hu Kft. (1)
 
@@ -1423,10 +1422,10 @@ Haszno Score: **86**/100
 
 ## Rapko Door Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Értékesítő állás](https://haszno.com/hu/allasok/kulso/532389) – Szekszárd · **78**
-- [Üzletvezető - Jászberény](https://haszno.com/hu/allasok/kulso/532387) – Jászberény · **78**
+- [Értékesítő állás](https://haszno.com/hu/allasok/kulso/532389) – Szekszárd · **76**
+- [Üzletvezető - Jászberény](https://haszno.com/hu/allasok/kulso/532387) – Jászberény · **76**
 
 ## Reed Magyarország Kft. (1)
 
@@ -1501,14 +1500,14 @@ Haszno Score: **76**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (13)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/687565) – Hungary · **77** · 🆕
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/687565) – Hungary · **77**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/669392) – Nagykoros · **85**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532512) – Pécs · **80**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532422) – Kecskemét · **80**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532419) – Csorna · **80**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532418) – Kiskunfélegyháza · **80**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532512) – Pécs · **78**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532422) – Kecskemét · **78**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532419) – Csorna · **78**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532418) – Kiskunfélegyháza · **78**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516032) – Szeged · **78**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516031) – Székesfehérvár · **78**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516027) – Budaörs · **78**
@@ -1519,9 +1518,9 @@ Haszno Score: **79**/100
 
 ## Shell Pécs Zsolnay Vilmos utca 4. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Eladói munkalehetőség benzinkúton](https://haszno.com/hu/allasok/kulso/567327) – Szigetvár · **78**
+- [Eladói munkalehetőség benzinkúton](https://haszno.com/hu/allasok/kulso/567327) – Szigetvár · **76**
 - [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/471145) – Hungary · **63**
 
 ## Shiwaforce (1)

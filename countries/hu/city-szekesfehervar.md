@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-79 open jobs · 54 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+80 open jobs · 55 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -163,6 +163,12 @@ Haszno Score: **78**/100
 
 - [Játszóház- üzletvezető](https://haszno.com/hu/allasok/kulso/641764) – Székesfehérvár · **78**
 
+## Kyndryl (1)
+
+Haszno Score: **71**/100
+
+- [HR Services Specialist with French or Spanish](https://haszno.com/hu/allasok/kulso/710051) – Székesfehérvár · **71**
+
 ## Lidl (1)
 
 Haszno Score: **84**/100
@@ -269,9 +275,9 @@ Haszno Score: **81**/100
 
 ## Rapko Door Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532392) – Székesfehérvár · **78**
+- [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532392) – Székesfehérvár · **76**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 

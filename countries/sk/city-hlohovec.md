@@ -37,20 +37,20 @@ Haszno Score: **71**/100
 
 ## GPV Austria Cable GmbH, organizačná zložka Slovensko (6)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Inžinier / Inžinierka výrobných zariadení](https://haszno.com/hu/allasok/kulso/609132) – Priemyselná 1187/1A, Šulekovo, Hlohovec · **84**
 - [Junior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/609129) – Priemyselná, Šulekovo, Hlohovec · **84**
 - [Pracovník/Pracovníčka v sklade](https://haszno.com/hu/allasok/kulso/609128) – Priemyselná, Šulekovo, Hlohovec · **84**
 - [Senior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/609127) – Priemyselná, Šulekovo, Hlohovec · **84**
 - [Výrobný operátor/operátorka na obsluhu strihacích strojov](https://haszno.com/hu/allasok/kulso/592638) – Priemyselná, Šulekovo, Hlohovec · **75**
-- [Plánovač/Plánovačka vo výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/592151) – Priemyselná 1187/1A, Šulekovo, Hlohovec · **79**
+- [Plánovač/Plánovačka vo výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/592151) – Priemyselná 1187/1A, Šulekovo, Hlohovec · **75**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Práca v stabilnej spoločnosti v Hlohovci na 12-hodinové zmeny, prax nie je potrebná.](https://haszno.com/hu/allasok/kulso/574994) – Hlohovec · **76**
+- [Práca v stabilnej spoločnosti v Hlohovci na 12-hodinové zmeny, prax nie je potrebná.](https://haszno.com/hu/allasok/kulso/574994) – Hlohovec · **73**
 
 ## JobWave s. r. o. (1)
 
@@ -89,10 +89,10 @@ Haszno Score: **69**/100
 
 ## OPmobility (7)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Technik/Technička údržby na lisovni](https://haszno.com/hu/allasok/kulso/593872) – Priemyselná 1, Šulekovo, Hlohovec · **76**
-- [Technik/technička automatizovaných skladových systémov na víkendovej zmene](https://haszno.com/hu/allasok/kulso/574558) – Priemyselná 1, Šulekovo, Hlohovec · **76**
+- [Technik/technička automatizovaných skladových systémov na víkendovej zmene](https://haszno.com/hu/allasok/kulso/574558) – Priemyselná 1, Šulekovo, Hlohovec · **74**
 - [Continuous Improvement Manager (M/F)](https://haszno.com/hu/allasok/kulso/567027) – Hlohovec · **76**
 - [Inžinier/ka vývoja vstrekovacích foriem a nástrojov (m/ž)](https://haszno.com/hu/allasok/kulso/557758) – Hlohovec · **69**
 - [Production Operator (m/f)](https://haszno.com/hu/allasok/kulso/556024) – Hlohovec · **76**
@@ -134,9 +134,9 @@ Haszno Score: **67**/100
 
 ## SMARTSHOP 4ka (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Špecialista/ka predaja pre predajňu Hlohovec](https://haszno.com/hu/allasok/kulso/592503) – Hlohovec · **62**
+- [Špecialista/ka predaja pre predajňu Hlohovec](https://haszno.com/hu/allasok/kulso/592503) – Hlohovec · **58**
 
 ## Textile House for EURO TRADE, s.r.o. (1)
 

@@ -61,10 +61,10 @@ Haszno Score: **72**/100
 
 ## Dell Technologies (2)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Data Scientist - Applied AI](https://haszno.com/hu/allasok/kulso/553416) – Bratislava · **62**
-- [Senior Data &amp; AI Integration Engineer](https://haszno.com/hu/allasok/kulso/553415) – Bratislava · **62**
+- [Data Scientist - Applied AI](https://haszno.com/hu/allasok/kulso/553416) – Bratislava · **64**
+- [Senior Data &amp; AI Integration Engineer](https://haszno.com/hu/allasok/kulso/553415) – Bratislava · **64**
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (8)
 

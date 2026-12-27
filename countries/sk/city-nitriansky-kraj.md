@@ -1,6 +1,6 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-138 open jobs · 91 companies · Haszno Score 73/100
+139 open jobs · 92 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **77**/100
 
 ## Agrobiosfer, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Chceš predávať produkty, ktoré menia moderné poľnohospodárstvo, a k tomu mať víkendy len pre seba? Poď robiť obchodného zástupcu pre Agrobiosfer.](https://haszno.com/hu/allasok/kulso/592534) – Trenčiansky kraj, Trnavský kraj, Nitriansky kraj · **72**
+- [Chceš predávať produkty, ktoré menia moderné poľnohospodárstvo, a k tomu mať víkendy len pre seba? Poď robiť obchodného zástupcu pre Agrobiosfer.](https://haszno.com/hu/allasok/kulso/592534) – Trenčiansky kraj, Trnavský kraj, Nitriansky kraj · **68**
 
 ## ALARIS Czech Republic s.r.o. (1)
 
@@ -31,9 +31,9 @@ Haszno Score: **79**/100
 
 ## ANDRITZ Slovakia s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Junior Site Technician](https://haszno.com/hu/allasok/kulso/592244) – Nitriansky kraj · **77**
+- [Junior Site Technician](https://haszno.com/hu/allasok/kulso/592244) – Nitriansky kraj · **73**
 
 ## ANJA AGROTECHNIK, s. r. o. (1)
 
@@ -130,9 +130,9 @@ Haszno Score: **79**/100
 
 ## Detský Babylon (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Lektor/animátor](https://haszno.com/hu/allasok/kulso/574978) – Banskobystrický kraj, Trenčiansky kraj, Nitriansky kraj · **69**
+- [Lektor/animátor](https://haszno.com/hu/allasok/kulso/574978) – Banskobystrický kraj, Trenčiansky kraj, Nitriansky kraj · **66**
 
 ## DIECÉZNA CHARITA NITRA (1)
 
@@ -284,9 +284,9 @@ Haszno Score: **79**/100
 
 ## Kofola a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Obchodný zástupca/zástupkyňa Retail (m/ž) špecialista moderný trh Trnavský, Nitriansky a juhozápad Trenč. kraja - zástup počas PN, materskej dovolenky](https://haszno.com/hu/allasok/kulso/574979) – Trenčiansky kraj, Trnavský kraj, Nitriansky kraj · **80**
+- [Obchodný zástupca/zástupkyňa Retail (m/ž) špecialista moderný trh Trnavský, Nitriansky a juhozápad Trenč. kraja - zástup počas PN, materskej dovolenky](https://haszno.com/hu/allasok/kulso/574979) – Trenčiansky kraj, Trnavský kraj, Nitriansky kraj · **77**
 
 ## KOLIBA HORECA s.r.o. (1)
 
@@ -380,9 +380,9 @@ Haszno Score: **82**/100
 
 ## MedSynthesis s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Medicínsky/ka reprezentant/ka - ortopédia a traumatológia](https://haszno.com/hu/allasok/kulso/592202) – Bratislavský kraj, Nitriansky kraj · **74**
+- [Medicínsky/ka reprezentant/ka - ortopédia a traumatológia](https://haszno.com/hu/allasok/kulso/592202) – Bratislavský kraj, Nitriansky kraj · **70**
 
 ## MS Express s.r.o. (1)
 
@@ -392,11 +392,11 @@ Haszno Score: **68**/100
 
 ## Muehlbauer Technologies s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Hľadáme End test špecialistu/tku na oživovanie strojov](https://haszno.com/hu/allasok/kulso/567252) – Nitriansky kraj · **82**
 - [Mechanik/Mechanička - pracujte v perspektívnej a modernej spoločnosti!](https://haszno.com/hu/allasok/kulso/567050) – Nitriansky kraj · **75**
-- [Elektrotechnik/Elektrotechnička - pozícia pre absolventov aj skúsených. Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/567049) – Nitriansky kraj · **79**
+- [Elektrotechnik/Elektrotechnička - pozícia pre absolventov aj skúsených. Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/567049) – Nitriansky kraj · **75**
 
 ## NonStop Consulting Ltd (1)
 
@@ -437,9 +437,9 @@ Haszno Score: **77**/100
 
 ## PPA CONTROLL, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Technik MaR (m/ž)](https://haszno.com/hu/allasok/kulso/591588) – Trnavský kraj, Nitriansky kraj · **79**
+- [Technik MaR (m/ž)](https://haszno.com/hu/allasok/kulso/591588) – Trnavský kraj, Nitriansky kraj · **75**
 
 ## Premedix (1)
 
@@ -452,6 +452,12 @@ Haszno Score: **67**/100
 Haszno Score: **72**/100
 
 - [Vodič MKD – Španielsko/Taliansko (C+E)](https://haszno.com/hu/allasok/kulso/576652) – Nitriansky kraj · **72**
+
+## RANK CONSULTING, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Obchodný manager s tieniacou technikou pre západné Slovensko](https://haszno.com/hu/allasok/kulso/710068) – Trenčiansky kraj, Trnavský kraj, Nitriansky kraj · **82**
 
 ## REGINA IMPORT, s.r.o. (1)
 
@@ -492,9 +498,9 @@ Haszno Score: **74**/100
 
 ## Solutions HR Specialists (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Obchodný zástupca / Obchodná zástupkyňa pre produkty auto-moto - Nitriansky kraj](https://haszno.com/hu/allasok/kulso/592239) – Nitriansky kraj · **67**
+- [Obchodný zástupca / Obchodná zástupkyňa pre produkty auto-moto - Nitriansky kraj](https://haszno.com/hu/allasok/kulso/592239) – Nitriansky kraj · **63**
 
 ## ST. NICOLAUS Group a.s. (1)
 
@@ -546,10 +552,10 @@ Haszno Score: **82**/100
 
 ## TRIGON Consulting s.r.o. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Elektronický inžinier – vývoj a návrh PCB M/Ž](https://haszno.com/hu/allasok/kulso/595062) – Nitriansky kraj · **73**
-- [Area Sales Manager M/Ž](https://haszno.com/hu/allasok/kulso/592207) – Banskobystrický kraj, Žilinský kraj, Nitriansky kraj · **79**
+- [Area Sales Manager M/Ž](https://haszno.com/hu/allasok/kulso/592207) – Banskobystrický kraj, Žilinský kraj, Nitriansky kraj · **75**
 - [B2B Sales Manager (m/ž)](https://haszno.com/hu/allasok/kulso/591668) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **77**
 - [Obchodný zástupca pre FMCG segment \| Nitriansky kraj (m/ž)](https://haszno.com/hu/allasok/kulso/579057) – Nitriansky kraj · **77**
 
@@ -561,9 +567,9 @@ Haszno Score: **76**/100
 
 ## VERY GOODIES SK s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Key account manager Vending - západné Slovensko](https://haszno.com/hu/allasok/kulso/592289) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **69**
+- [Key account manager Vending - západné Slovensko](https://haszno.com/hu/allasok/kulso/592289) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **65**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

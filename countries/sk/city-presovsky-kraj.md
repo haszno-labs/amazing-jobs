@@ -1,6 +1,6 @@
 # Prešovský kraj · Slovakia – Szlovákia
 
-35 open jobs · 24 companies · Haszno Score 75/100
+35 open jobs · 24 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -111,10 +111,10 @@ Haszno Score: **77**/100
 
 ## Persona Grata HR s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/609047) – Prešovský kraj · **84**
-- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/592164) – Prešovský kraj · **79**
+- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/592164) – Prešovský kraj · **75**
 
 ## Pharmonia s.r.o. (2)
 
@@ -131,9 +131,9 @@ Haszno Score: **79**/100
 
 ## SLOVAK PROPERTY GROUP a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Hlavný/á stavbyvedúci/a](https://haszno.com/hu/allasok/kulso/592571) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **79**
+- [Hlavný/á stavbyvedúci/a](https://haszno.com/hu/allasok/kulso/592571) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **75**
 
 ## Sociálna poisťovňa, ústredie (1)
 
@@ -149,9 +149,9 @@ Haszno Score: **71**/100
 
 ## TOBI TEAN s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Tesár, Pomocník, Betonár](https://haszno.com/hu/allasok/kulso/592597) – Banskobystrický kraj, Prešovský kraj · **75**
+- [Tesár, Pomocník, Betonár](https://haszno.com/hu/allasok/kulso/592597) – Banskobystrický kraj, Prešovský kraj · **71**
 
 ## VEDOS, s.r.o. (1)
 

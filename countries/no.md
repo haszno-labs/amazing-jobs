@@ -26,9 +26,9 @@ Haszno Score: **76**/100
 
 ## Cognite (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Business Development Director – Supply Chain Center of Excellence (CoE)](https://haszno.com/hu/allasok/kulso/422658) – Norway · remote · **71**
+- [Business Development Director – Supply Chain Center of Excellence (CoE)](https://haszno.com/hu/allasok/kulso/422658) – Norway · remote · **66**
 
 ## Genius Sports (1)
 

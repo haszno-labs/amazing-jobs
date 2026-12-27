@@ -1,14 +1,14 @@
 # Poprad · Slovakia – Szlovákia
 
-99 open jobs · 71 companies · Haszno Score 73/100
+99 open jobs · 71 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## AmiNet s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Event/kongres manažér/ka](https://haszno.com/hu/allasok/kulso/574553) – Poprad · **77**
+- [Event/kongres manažér/ka](https://haszno.com/hu/allasok/kulso/574553) – Poprad · **75**
 
 ## Aureola s.r.o. (2)
 

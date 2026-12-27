@@ -19,10 +19,10 @@ Haszno Score: **72**/100
 
 ## Mobis Slovakia s.r.o. (13)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Safety špecialista/ka](https://haszno.com/hu/allasok/kulso/608939) – MOBIS ulica, Gbeľany · **84**
-- [Špecialista/ka plánovania výroby](https://haszno.com/hu/allasok/kulso/592497) – Mobis Slovakia s.r.o., Gbeľany · **79**
+- [Špecialista/ka plánovania výroby](https://haszno.com/hu/allasok/kulso/592497) – Mobis Slovakia s.r.o., Gbeľany · **75**
 - [Inžinier/ka elektronickej diagnostiky Senior](https://haszno.com/hu/allasok/kulso/588307) – Mobis Slovakia s.r.o., Gbeľany · **79**
 - [Špecialista/ka logistiky](https://haszno.com/hu/allasok/kulso/587172) – Mobis Slovakia s.r.o., Gbeľany · **79**
 - [Nákupca/Nákupkyňa](https://haszno.com/hu/allasok/kulso/585656) – Gbeľany · **79**

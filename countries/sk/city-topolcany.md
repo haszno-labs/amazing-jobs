@@ -1,6 +1,6 @@
 # Topoľčany · Slovakia – Szlovákia
 
-55 open jobs · 30 companies · Haszno Score 73/100
+55 open jobs · 30 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -94,8 +94,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [Analytik/-čka nákladov](https://haszno.com/hu/allasok/kulso/544183) – Topolčany · **71**
-- [Špecialista/-tka funkčnej bezpečnosti](https://haszno.com/hu/allasok/kulso/544182) – Topolčany · **69**
+- [Analytik/-čka nákladov](https://haszno.com/hu/allasok/kulso/544183) – Topolčany · **67**
+- [Špecialista/-tka funkčnej bezpečnosti](https://haszno.com/hu/allasok/kulso/544182) – Topolčany · **65**
 - [Logistický inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/543941) – Topolčany · **69**
 - [Inžinier/Inžinierka dodávateľskej kvality](https://haszno.com/hu/allasok/kulso/543920) – Topolčany · **71**
 - [Inžinier/Inžinierka plánovania kvality](https://haszno.com/hu/allasok/kulso/543544) – Topolčany · **71**
@@ -172,9 +172,9 @@ Haszno Score: **69**/100
 
 ## Veselá veda Slovensko o.z. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Lektor/ka krúžkov Veselá veda Topoľčany](https://haszno.com/hu/allasok/kulso/592100) – Topoľčany · **69**
+- [Lektor/ka krúžkov Veselá veda Topoľčany](https://haszno.com/hu/allasok/kulso/592100) – Topoľčany · **65**
 
 ## Volvo Group Slovakia, s.r.o. (1)
 

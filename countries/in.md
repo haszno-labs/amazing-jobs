@@ -306,9 +306,9 @@ Haszno Score: **65**/100
 
 ## Cornerstone OnDemand (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Hyderabad, Telangana, India · **66**
+- [Associate AI Engineer](https://haszno.com/hu/allasok/kulso/592328) – Hyderabad, Telangana, India · **64**
 
 ## Crowdstrike (1)
 
@@ -390,11 +390,11 @@ Haszno Score: **65**/100
 
 ## Ecolab (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/708182) – Bengaluru East, Karnataka, India · **76**
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **75**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **71**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **73**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **69**
 - [Sr.AI Engineer](https://haszno.com/hu/allasok/kulso/582136) – Bengaluru East, Karnataka, India · **69**
 
 ## Ensemble Health Partners (1)
@@ -611,9 +611,9 @@ Haszno Score: **73**/100
 
 ## HRS Group (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Agentic AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586385) – Sahibzada Ajit Singh Nagar, Punjab, India · **64**
+- [Agentic AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586385) – Sahibzada Ajit Singh Nagar, Punjab, India · **62**
 
 ## Hudson Valley Systems (2)
 
@@ -834,9 +834,9 @@ Haszno Score: **73**/100
 
 ## Morgan Stanley (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/536147) – Mumbai, Maharashtra, India · remote · **75**
+- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/536147) – Mumbai, Maharashtra, India · remote · **73**
 - [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/506572) – India · remote · **73**
 
 ## Motive (2)

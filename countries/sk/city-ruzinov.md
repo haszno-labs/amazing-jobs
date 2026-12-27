@@ -1,12 +1,8 @@
 # Ružinov · Slovakia – Szlovákia
 
-95 open jobs · 77 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+95 open jobs · 77 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – SHP SK s.r.o., odštěpný závod – Galvaniho 16615/15b, Ružinov · **79** · 🆕
 
 ## AGEL SK a.s. (2)
 
@@ -24,9 +20,9 @@ Haszno Score: **64**/100
 
 ## AUTO - IMPEX spol. s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Vedúci / vedúca servisu osobných vozidiel](https://haszno.com/hu/allasok/kulso/592242) – Rožňavská 28, Ružinov · **69**
+- [Vedúci / vedúca servisu osobných vozidiel](https://haszno.com/hu/allasok/kulso/592242) – Rožňavská 28, Ružinov · **65**
 
 ## BANDI VAMOS SK s.r.o. (1)
 
@@ -117,9 +113,9 @@ Haszno Score: **77**/100
 
 ## Copy.sk, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Brigáda vo výrobe – balenie a expedícia (Bratislava / Trnava)](https://haszno.com/hu/allasok/kulso/592055) – Plynárenská 3F, Ružinov · **70**
+- [Brigáda vo výrobe – balenie a expedícia (Bratislava / Trnava)](https://haszno.com/hu/allasok/kulso/592055) – Plynárenská 3F, Ružinov · **66**
 
 ## CORIS-BRATISLAVA, a.s. (1)
 
@@ -329,9 +325,9 @@ Haszno Score: **68**/100
 
 ## ProSmile Clinic, s. r. o. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Hľadáme zubného lekára/lekárku s ambíciou neustále rásť a pôsobiť na špičkovej klinike - rozširujeme tím](https://haszno.com/hu/allasok/kulso/592545) – Mlynské nivy 49, Ružinov · **69**
+- [Hľadáme zubného lekára/lekárku s ambíciou neustále rásť a pôsobiť na špičkovej klinike - rozširujeme tím](https://haszno.com/hu/allasok/kulso/592545) – Mlynské nivy 49, Ružinov · **65**
 - [Správca / Správkyňa prevádzok a technickej údržby](https://haszno.com/hu/allasok/kulso/585752) – ProSmile Clinic, Mlynské nivy, Ružinov · **67**
 - [Hľadáme milú a usmievavú posilu na recepciu. Rozširujeme tím a na našu stomatologickú kliniku hľadáme práve Teba!](https://haszno.com/hu/allasok/kulso/574587) – Mlynské nivy 49, Ružinov · **72**
 
@@ -357,7 +353,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **79**/100
 
-- [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – Galvaniho 16615/15b, Ružinov · **79** · 🆕
+- [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – Galvaniho 16615/15b, Ružinov · **79**
 
 ## Shvets clinic s. r. o. (1)
 
@@ -465,9 +461,9 @@ Haszno Score: **79**/100
 
 ## WESTech, spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Key Account Manager – Retail/etail](https://haszno.com/hu/allasok/kulso/592114) – Galvaniho 7, Ružinov · **64**
+- [Key Account Manager – Retail/etail](https://haszno.com/hu/allasok/kulso/592114) – Galvaniho 7, Ružinov · **60**
 
 ## XXXLutz (1)
 

@@ -63,9 +63,9 @@ Haszno Score: **79**/100
 
 ## EC Pharmacies s. r. o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Farmaceut/farmaceutka v Komárne do novej lekárne (nástupný bonus\: 3000 EUR)](https://haszno.com/hu/allasok/kulso/592057) – Komárno · **71**
+- [Farmaceut/farmaceutka v Komárne do novej lekárne (nástupný bonus\: 3000 EUR)](https://haszno.com/hu/allasok/kulso/592057) – Komárno · **67**
 - [Farmaceutický laborant/laborantka do novej lekárne v Komárne](https://haszno.com/hu/allasok/kulso/554936) – Komárno · **71**
 
 ## FEAG Slovakia s.r.o. (1)
@@ -191,6 +191,6 @@ Haszno Score: **72**/100
 
 ## Západoslovenská energetika, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Samostatný elektrotechnik prevádzky VN, NN (m/ž) – Komárno](https://haszno.com/hu/allasok/kulso/588270) – Komárno · **77**
+- [Samostatný elektrotechnik prevádzky VN, NN (m/ž) – Komárno](https://haszno.com/hu/allasok/kulso/588270) – Komárno · **73**

@@ -1,6 +1,6 @@
 # Levice · Slovakia – Szlovákia
 
-94 open jobs · 36 companies · Haszno Score 75/100
+95 open jobs · 36 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,16 +12,16 @@ Haszno Score: **62**/100
 
 ## AGEL SK a.s. (16)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Sestra/zdr. záchranár (m/ž) - Urgentný príjem](https://haszno.com/hu/allasok/kulso/592744) – Nemocnica AGEL Levice, SNP, Levice · **73**
 - [Sestra (m/ž) - Centrálne operačné sály](https://haszno.com/hu/allasok/kulso/592738) – Nemocnica AGEL Levice, SNP, Levice · **73**
-- [Hľadáme sestru (m/ž) na úsek anestézie a intenzívnej medicíny / operačných sál – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/592592) – Nemocnica AGEL Levice, SNP, Levice · **79**
-- [Hľadáme praktickú sestru – asistenta (m/ž) na Oddelenie anestéziológie a intenzívnej medicíny (OAIM) – úsek lôžkového oddelenia, Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/592591) – Nemocnica AGEL Levice, SNP, Levice · **79**
-- [Staňte sa súčasťou nášho tímu ako Sestra (m/ž) na JIS – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/592587) – Nemocnica AGEL Levice, SNP, Levice · **79**
-- [Hľadáme Sestru (m/ž) do Domu ošetrovateľskej starostlivosti – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/592586) – Nemocnica AGEL Levice, SNP, Levice · **79**
-- [Hľadáme Sestru (m/ž) na oddelenie dlhodobo chorých v Nemocnici AGEL Levice](https://haszno.com/hu/allasok/kulso/592585) – Nemocnica AGEL Levice, SNP, Levice · **79**
-- [Staňte sa súčasťou nášho tímu – hľadáme Sestru (m/ž) na neonatologické oddelenie v Nemocnici AGEL Levice](https://haszno.com/hu/allasok/kulso/592584) – Nemocnica AGEL Levice, SNP, Levice · **79**
+- [Hľadáme sestru (m/ž) na úsek anestézie a intenzívnej medicíny / operačných sál – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/592592) – Nemocnica AGEL Levice, SNP, Levice · **75**
+- [Hľadáme praktickú sestru – asistenta (m/ž) na Oddelenie anestéziológie a intenzívnej medicíny (OAIM) – úsek lôžkového oddelenia, Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/592591) – Nemocnica AGEL Levice, SNP, Levice · **75**
+- [Staňte sa súčasťou nášho tímu ako Sestra (m/ž) na JIS – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/592587) – Nemocnica AGEL Levice, SNP, Levice · **75**
+- [Hľadáme Sestru (m/ž) do Domu ošetrovateľskej starostlivosti – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/592586) – Nemocnica AGEL Levice, SNP, Levice · **75**
+- [Hľadáme Sestru (m/ž) na oddelenie dlhodobo chorých v Nemocnici AGEL Levice](https://haszno.com/hu/allasok/kulso/592585) – Nemocnica AGEL Levice, SNP, Levice · **75**
+- [Staňte sa súčasťou nášho tímu – hľadáme Sestru (m/ž) na neonatologické oddelenie v Nemocnici AGEL Levice](https://haszno.com/hu/allasok/kulso/592584) – Nemocnica AGEL Levice, SNP, Levice · **75**
 - [Kuchár/Kuchárka (m/ž)](https://haszno.com/hu/allasok/kulso/591661) – Nemocnica AGEL Levice, SNP, Levice · **79**
 - [Hľadáme praktickú sestru – asistenta (m/ž) na Oddelenie fyziatrie, balneológie a liečebnej rehabilitácie (FRO) – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/588344) – Nemocnica AGEL Levice, SNP, Levice · **79**
 - [Hľadáme praktickú sestru – asistenta (m/ž) na Oddelenie dlhodobo chorých (ODCH) – Nemocnica AGEL Levice](https://haszno.com/hu/allasok/kulso/588343) – Nemocnica AGEL Levice, SNP, Levice · **79**
@@ -80,11 +80,12 @@ Haszno Score: **76**/100
 - [Mechanik/Mechanička údržby - elektro a MaR](https://haszno.com/hu/allasok/kulso/576352) – Levice · **77**
 - [Technológ obrábania / Technologička obrábania](https://haszno.com/hu/allasok/kulso/575227) – Levice · **77**
 
-## EC Pharmacies s. r. o. (1)
+## EC Pharmacies s. r. o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Zodpovedný farmaceut/Zodpovedná farmaceutka v Leviciach](https://haszno.com/hu/allasok/kulso/592058) – Levice · **69**
+- [Farmaceut/farmaceutka v Leviciach do novej lekárne (nástupný bonus\: 3000 EUR)](https://haszno.com/hu/allasok/kulso/710069) – Levice · **76**
+- [Zodpovedný farmaceut/Zodpovedná farmaceutka v Leviciach](https://haszno.com/hu/allasok/kulso/592058) – Levice · **65**
 
 ## EKOFLUID, s.r.o. (4)
 
@@ -103,12 +104,12 @@ Haszno Score: **60**/100
 
 ## FARMOL SLOVAKIA, s.r.o. (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Linkový technik / technička](https://haszno.com/hu/allasok/kulso/609219) – Levice · **75**
 - [Technik / Technička údržby s vyhláškou (m/ž)](https://haszno.com/hu/allasok/kulso/595140) – Levice · **75**
 - [Technik - údržbár](https://haszno.com/hu/allasok/kulso/595139) – Levice · **75**
-- [Manufacturing Process Engineer](https://haszno.com/hu/allasok/kulso/592601) – Levice · **77**
+- [Manufacturing Process Engineer](https://haszno.com/hu/allasok/kulso/592601) – Levice · **73**
 - [Kontrolór/kontrolórka kvality](https://haszno.com/hu/allasok/kulso/579373) – Levice · **79**
 
 ## Gymnázium Andreja Vrábla, Mierová 5, Levice (1)

@@ -1,6 +1,6 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-58 open jobs · 47 companies · Haszno Score 73/100
+58 open jobs · 47 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -61,9 +61,9 @@ Haszno Score: **82**/100
 
 ## Compo Látky SK s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Obchodno-administratívna pracovník](https://haszno.com/hu/allasok/kulso/592228) – Nové Zámky · **64**
+- [Obchodno-administratívna pracovník](https://haszno.com/hu/allasok/kulso/592228) – Nové Zámky · **60**
 
 ## DAMI - TZB, spol. s r.o. (1)
 
@@ -161,9 +161,9 @@ Haszno Score: **79**/100
 
 ## Mgr. Katarína Muchová (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Administratívny/a pracovník/a](https://haszno.com/hu/allasok/kulso/592397) – Svätoplukova 7, Nové Zámky · **66**
+- [Administratívny/a pracovník/a](https://haszno.com/hu/allasok/kulso/592397) – Svätoplukova 7, Nové Zámky · **62**
 
 ## Motory International, s.r.o. (2)
 
@@ -192,9 +192,9 @@ Haszno Score: **78**/100
 
 ## NEWMAN Group, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Vedúci/a zmeny (Team Leader) – automotive výroba, Nové Zámky](https://haszno.com/hu/allasok/kulso/592109) – Nové Zámky · **74**
+- [Vedúci/a zmeny (Team Leader) – automotive výroba, Nové Zámky](https://haszno.com/hu/allasok/kulso/592109) – Nové Zámky · **70**
 
 ## OSRAM, a.s. (2)
 

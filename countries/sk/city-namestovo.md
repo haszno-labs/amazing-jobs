@@ -1,15 +1,15 @@
 # Námestovo · Slovakia – Szlovákia
 
-21 open jobs · 11 companies · Haszno Score 75/100
+21 open jobs · 11 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## CRH services s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/609158) – CTPark Námestovo spol. s r.o., Námestovo · **76**
-- [Kuchár](https://haszno.com/hu/allasok/kulso/592555) – CTPark Námestovo spol. s r.o., Námestovo · **75**
+- [Kuchár](https://haszno.com/hu/allasok/kulso/592555) – CTPark Námestovo spol. s r.o., Námestovo · **71**
 
 ## DSI DATA, a. s. (1)
 
@@ -19,9 +19,9 @@ Haszno Score: **67**/100
 
 ## ELMAR - SK, s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Kuchár na prípravu Fast - Food-u](https://haszno.com/hu/allasok/kulso/592292) – Námestovo · **75**
+- [Kuchár na prípravu Fast - Food-u](https://haszno.com/hu/allasok/kulso/592292) – Námestovo · **71**
 - [Upratovačka - Cez víkendy - Brigáda](https://haszno.com/hu/allasok/kulso/578956) – Námestovo · **77**
 
 ## ELSPOL - SK, s. r. o. (1)

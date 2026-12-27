@@ -1,6 +1,6 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-74 open jobs · 45 companies · Haszno Score 73/100
+73 open jobs · 44 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,9 +36,9 @@ Haszno Score: **74**/100
 
 ## Centrum podporných služieb BBSK (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Referent/ka pre rozpočet a financovanie](https://haszno.com/hu/allasok/kulso/587849) – Banskobystrický kraj · **69**
+- [Referent/ka pre rozpočet a financovanie](https://haszno.com/hu/allasok/kulso/587849) – Banskobystrický kraj · **65**
 - [Finančný analytik / finančná analytička](https://haszno.com/hu/allasok/kulso/587140) – Banskobystrický kraj · **67**
 
 ## Chytrá organizace s.r.o. (1)
@@ -160,10 +160,10 @@ Haszno Score: **71**/100
 
 ## Persona Grata HR s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/609048) – Banskobystrický kraj · **84**
-- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/592169) – Banskobystrický kraj · **79**
+- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/592169) – Banskobystrický kraj · **75**
 
 ## QUICKSEAL INTERNATIONAL (1)
 
@@ -269,7 +269,7 @@ Haszno Score: **77**/100
 
 - [Vedúci tímu elektroúdržby M/Ž](https://haszno.com/hu/allasok/kulso/592645) – Banskobystrický kraj · **73**
 - [Údržbár M/Ž - práca na jednu smenu](https://haszno.com/hu/allasok/kulso/592642) – Banskobystrický kraj · **73**
-- [Pracovník expedície – pokojná práca v rodinnej firme M/Ž](https://haszno.com/hu/allasok/kulso/592230) – Banskobystrický kraj · **77**
+- [Pracovník expedície – pokojná práca v rodinnej firme M/Ž](https://haszno.com/hu/allasok/kulso/592230) – Banskobystrický kraj · **73**
 - [Technik údržby (M/Ž)](https://haszno.com/hu/allasok/kulso/588483) – Banskobystrický kraj · **77**
 - [Konštruktér prémiových nadstavieb M/Ž](https://haszno.com/hu/allasok/kulso/588080) – Banskobystrický kraj · **77**
 - [Hlavný majster – líder tímu v modernej a čistej výrobe M/Ž](https://haszno.com/hu/allasok/kulso/587908) – Banskobystrický kraj · **77**
@@ -284,12 +284,6 @@ Haszno Score: **77**/100
 Haszno Score: **69**/100
 
 - [Obchodný zástupca pre Rimavskú Sobotu a okolie](https://haszno.com/hu/allasok/kulso/554360) – Banskobystrický kraj · **69**
-
-## Z - TRADE SK s. r. o. (1)
-
-Haszno Score: **71**/100
-
-- [Obchodní zástupce (m/ž) pro Nitranský, Banskobystrický, Trnavský kraj](https://haszno.com/hu/allasok/kulso/608938) – Banskobystrický kraj, Trnavský kraj, Nitranský kraj · **71**
 
 ## Záchranná zdravotná služba Bratislava (1)
 

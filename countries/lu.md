@@ -61,7 +61,7 @@ Haszno Score: **79**/100
 - [VIE - Collateral Management Officer H/F](https://haszno.com/hu/allasok/kulso/616157) – Luxemburg · **77**
 - [VIE - Business Coordinator - Custody &amp; Cash Clearing H/F](https://haszno.com/hu/allasok/kulso/557454) – Luxemburg · **80**
 - [STAGE - Regulatory Reporting Officer M/F H/F](https://haszno.com/hu/allasok/kulso/556131) – Luxemburg · **80**
-- [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – Luxemburg · **86**
+- [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – Luxemburg · **84**
 
 ## Cactus (9)
 
@@ -86,9 +86,9 @@ Haszno Score: **78**/100
 
 ## Deloitte (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **63**
+- [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **61**
 
 ## Ferrero International S.A. (46)
 

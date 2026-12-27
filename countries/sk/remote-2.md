@@ -1,12 +1,24 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,400 open jobs · 1,256 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+3,401 open jobs · 1,256 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## uvation (1)
+
+Haszno Score: **73**/100
+
+- [Corporate Legal Consultant / Attorney](https://haszno.com/hu/allasok/kulso/442712) – remote · **73**
+
+## VALD (1)
+
+Haszno Score: **73**/100
+
+- [Technical Support Representative](https://haszno.com/hu/allasok/kulso/536625) – remote · **73**
 
 ## Valdera (2)
 
@@ -464,7 +476,7 @@ Haszno Score: **67**/100
 
 ## Welo Global (9)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [English to German Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522355) – remote · **81**
 - [English to Polish Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522209) – remote · **81**
@@ -472,7 +484,7 @@ Haszno Score: **79**/100
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455437) – remote · **81**
 - [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **76**
 - [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **78**
-- [Spanish (Spain) to English Pharmacovigilance Linguist](https://haszno.com/hu/allasok/kulso/367304) – remote · **75**
+- [Spanish (Spain) to English Pharmacovigilance Linguist](https://haszno.com/hu/allasok/kulso/367304) – remote · **70**
 - [English to Serbian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/289992) – remote · **78**
 - [Shape the Future of AI — Czech Talent Hub](https://haszno.com/hu/allasok/kulso/228317) – remote · **76**
 
@@ -644,11 +656,11 @@ Haszno Score: **73**/100
 
 ## Worldwide Clinical Trials (6)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [TMF Operations Associate II -Fixed term (Europe)](https://haszno.com/hu/allasok/kulso/634787) – remote · **80**
 - [Director, CNS Therapeutic Lead (Europe)](https://haszno.com/hu/allasok/kulso/571407) – remote · **80**
-- [Project Manager - Metabolic/Liver Diseases or Digestive Diseases (Europe)](https://haszno.com/hu/allasok/kulso/505060) – remote · **78**
+- [Project Manager - Metabolic/Liver Diseases or Digestive Diseases (Europe)](https://haszno.com/hu/allasok/kulso/505060) – remote · **73**
 - [Senior Clinical Trial Manager - Oncology (Europe)](https://haszno.com/hu/allasok/kulso/474907) – remote · **78**
 - [Category Vendor Manager (Europe/LATAM)](https://haszno.com/hu/allasok/kulso/300769) – remote · **75**
 - [Manager, Regulatory Affairs (Europe)](https://haszno.com/hu/allasok/kulso/266728) – remote · **75**

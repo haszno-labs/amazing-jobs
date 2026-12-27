@@ -1,14 +1,13 @@
 # Budaörs · Hungary – Magyarország
 
-50 open jobs · 30 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
+50 open jobs · 30 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Pepco Hungary Kft. – Budaörs · **88** · 🆕
 - [Pizza Hut Budaörs Auchan – pörgős csapat, rugalmas beosztás! - Diákmunka](https://haszno.com/hu/allasok/kulso/687518) – Mads Marton Aron Iskolaszövetkezet – Budaörs · **85** · 🆕
-- [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Mind-Diák Iskolaszövetkezet – Budaörs · **88** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -139,7 +138,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **80**/100
 
-- [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **88** · 🆕
+- [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **88**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632458) – Budaörs · **78**
 - [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **75**
 - [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **78**

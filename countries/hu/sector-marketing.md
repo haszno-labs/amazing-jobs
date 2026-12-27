@@ -1,15 +1,14 @@
 # Marketing · Hungary – Magyarország
 
-177 open jobs · 117 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+176 open jobs · 117 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – MOL Group – Budapest · **80** · 🆕
 - [Associate, Product Marketing Production](https://haszno.com/hu/allasok/kulso/703487) – Janus Henderson Investors – Budapest · **80** · 🆕
 - [Associate, Email Marketing Specialist](https://haszno.com/hu/allasok/kulso/703486) – Janus Henderson Investors – Budapest · **80** · 🆕
-- [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Mind-Diák Iskolaszövetkezet – Budaörs · **88** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -458,7 +457,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **79**/100
 
-- [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **88** · 🆕
+- [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **88**
 - [Marketing adminisztrátor - diákmunka](https://haszno.com/hu/allasok/kulso/572031) – Törökbálint · **80**
 - [Marketing adminisztrátor](https://haszno.com/hu/allasok/kulso/565140) – Törökbálint · **78**
 - [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **75**
@@ -508,7 +507,7 @@ Haszno Score: **55**/100
 
 - [Senior Strategic RFP Writer](https://haszno.com/hu/allasok/kulso/490368) – Hungary · **55**
 
-## MŰISZ Iskolaszövetkezet (7)
+## MŰISZ Iskolaszövetkezet (6)
 
 Haszno Score: **82**/100
 
@@ -518,7 +517,6 @@ Haszno Score: **82**/100
 - [Próbavásárlás](https://haszno.com/hu/allasok/kulso/471665) – Budapest 23. ker. · **78**
 - [Grafikus gyakornok](https://haszno.com/hu/allasok/kulso/405079) – Budapest 3. ker. · **81**
 - [Marketingasszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/371027) – Budapest 15. ker. · **83**
-- [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/360409) – Budapest IX. kerület · **83**
 
 ## n8n (1)
 

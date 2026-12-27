@@ -1,6 +1,6 @@
 # Stará Turá · Slovakia – Szlovákia
 
-23 open jobs · 9 companies · Haszno Score 72/100
+23 open jobs · 9 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,9 +33,9 @@ Haszno Score: **79**/100
 
 ## CHIRANA T.Injecta, a. s. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Kontrolór/ka kvality vo výrobe zdravotníckych pomôcok \| Stabilná práca v Starej Turej](https://haszno.com/hu/allasok/kulso/592559) – Námestie doktora Alberta Schweitzera, Stará Turá · **69**
+- [Kontrolór/ka kvality vo výrobe zdravotníckych pomôcok \| Stabilná práca v Starej Turej](https://haszno.com/hu/allasok/kulso/592559) – Námestie doktora Alberta Schweitzera, Stará Turá · **65**
 - [Technik/čka správy budov](https://haszno.com/hu/allasok/kulso/585664) – Námestie doktora Alberta Schweitzera, Stará Turá · **67**
 - [Projektový/á manažér/ka](https://haszno.com/hu/allasok/kulso/579369) – Námestie doktora Alberta Schweitzera, Stará Turá · **69**
 
@@ -54,12 +54,12 @@ Haszno Score: **77**/100
 
 ## Honeywell Technologies (9)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Stážista/ka - podpora pre technické oddelenie](https://haszno.com/hu/allasok/kulso/610867) – Nám. Dr. A. Schweitzera, Stará Turá · **74**
 - [Senior inžinier vstrekovacích foriem](https://haszno.com/hu/allasok/kulso/595103) – Námestie doktora Alberta Schweitzera, Stará Turá · **65**
-- [Nastavovač vstrekolisov / Technik ISC](https://haszno.com/hu/allasok/kulso/592565) – Námestie doktora Alberta Schweitzera, Stará Turá · **71**
-- [Manipulačný pracovník/čka](https://haszno.com/hu/allasok/kulso/592561) – Námestie doktora Alberta Schweitzera, Stará Turá · **71**
+- [Nastavovač vstrekolisov / Technik ISC](https://haszno.com/hu/allasok/kulso/592565) – Námestie doktora Alberta Schweitzera, Stará Turá · **67**
+- [Manipulačný pracovník/čka](https://haszno.com/hu/allasok/kulso/592561) – Námestie doktora Alberta Schweitzera, Stará Turá · **67**
 - [Senior Supervízor Výroby](https://haszno.com/hu/allasok/kulso/579070) – Nám. Dr. A. Schweitzera, Stará Turá · **71**
 - [Stážista/ka - podpora pre logistiku](https://haszno.com/hu/allasok/kulso/576306) – Nám. Dr. A. Schweitzera, Stará Turá · **66**
 - [Stážista/ka - podpora pre účtovníctvo a controlling](https://haszno.com/hu/allasok/kulso/576303) – Nám. Dr. A. Schweitzera, Stará Turá · **71**

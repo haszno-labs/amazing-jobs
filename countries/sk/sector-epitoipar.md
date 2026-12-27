@@ -37,9 +37,9 @@ Haszno Score: **69**/100
 
 ## ANDRITZ Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/592276) – Trenčiansky kraj · **79**
+- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/592276) – Trenčiansky kraj · **75**
 
 ## ANJA AGROTECHNIK, s. r. o. (1)
 
@@ -224,15 +224,15 @@ Haszno Score: **66**/100
 
 ## iklimatizacie.sk (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Montážny/Servisný technik, klimatizácia, tepelné čerpadlo](https://haszno.com/hu/allasok/kulso/567092) – Bratislavský kraj, Trnavský kraj · **69**
+- [Montážny/Servisný technik, klimatizácia, tepelné čerpadlo](https://haszno.com/hu/allasok/kulso/567092) – Bratislavský kraj, Trnavský kraj · **66**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Stabilné zamestnanie - hľadáme šikovných betonárov na živnosť](https://haszno.com/hu/allasok/kulso/574997) – Modra · **73**
+- [Stabilné zamestnanie - hľadáme šikovných betonárov na živnosť](https://haszno.com/hu/allasok/kulso/574997) – Modra · **70**
 
 ## Inter Cars Slovenská republika s.r.o. (1)
 
@@ -400,9 +400,9 @@ Haszno Score: **75**/100
 
 ## R4U s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Servisný technik / technička priemyselného chladenia](https://haszno.com/hu/allasok/kulso/592148) – Slovakia · **66**
+- [Servisný technik / technička priemyselného chladenia](https://haszno.com/hu/allasok/kulso/592148) – Slovakia · **62**
 
 ## RAVEN a. s. (1)
 
@@ -488,10 +488,10 @@ Haszno Score: **65**/100
 
 ## Stores inSPORTline SK, s. r. o. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Servisný technik, elektrotechnik inSPORTline Košice](https://haszno.com/hu/allasok/kulso/609199) – Košický kraj · **65**
-- [Servisný technik, elektrotechnik inSPORTline Bratislava](https://haszno.com/hu/allasok/kulso/592399) – Bratislavský kraj · **69**
+- [Servisný technik, elektrotechnik inSPORTline Bratislava](https://haszno.com/hu/allasok/kulso/592399) – Bratislavský kraj · **65**
 - [Servisný technik, elektrotechnik inSPORTline Bratislava](https://haszno.com/hu/allasok/kulso/556699) – Bratislavský kraj · **72**
 
 ## STRABAG (1)
@@ -508,9 +508,9 @@ Haszno Score: **69**/100
 
 ## THG Elektro s. r. o. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **57**/100
 
-- [Betonár](https://haszno.com/hu/allasok/kulso/592564) – Slovakia · **61**
+- [Betonár](https://haszno.com/hu/allasok/kulso/592564) – Slovakia · **57**
 
 ## TM Sport s.r.o. (1)
 
@@ -520,9 +520,9 @@ Haszno Score: **72**/100
 
 ## TOBI TEAN s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Tesár, Pomocník, Betonár](https://haszno.com/hu/allasok/kulso/592597) – Banskobystrický kraj, Prešovský kraj · **75**
+- [Tesár, Pomocník, Betonár](https://haszno.com/hu/allasok/kulso/592597) – Banskobystrický kraj, Prešovský kraj · **71**
 
 ## TRANSFER \| Personálna agentúra (1)
 

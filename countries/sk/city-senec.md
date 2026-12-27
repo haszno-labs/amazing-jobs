@@ -102,9 +102,9 @@ Haszno Score: **69**/100
 
 ## DUOS očná ambulancia - MUDr. Stanislava Bírócziová s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Očný lekár / oftalmológ – DUOS očná ambulancia](https://haszno.com/hu/allasok/kulso/555876) – Senec · **77**
+- [Očný lekár / oftalmológ – DUOS očná ambulancia](https://haszno.com/hu/allasok/kulso/555876) – Senec · **73**
 
 ## ELETECHNIK s.r.o. (1)
 

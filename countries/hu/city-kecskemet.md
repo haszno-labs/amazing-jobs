@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-58 open jobs · 38 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+59 open jobs · 38 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,10 +21,11 @@ Haszno Score: **78**/100
 
 - [Indirekt beszerző, Kecskemét](https://haszno.com/hu/allasok/kulso/475732) – Kecskemét · **78**
 
-## Bács-Kiskun Megyei Kormányhivatal (2)
+## Bács-Kiskun Megyei Kormányhivatal (3)
 
-Haszno Score: **85**/100
+Haszno Score: **86**/100
 
+- [műszaki ellenőrzési feladatok](https://haszno.com/hu/allasok/kulso/710008) – Kecskemét · **88**
 - [jármű műszaki vizsgabiztosi feladat](https://haszno.com/hu/allasok/kulso/671717) – Kecskemét · **88**
 - [osztályvezetői feladatok](https://haszno.com/hu/allasok/kulso/575295) – Kecskemét · **81**
 
@@ -116,9 +117,9 @@ Haszno Score: **75**/100
 
 ## Intézmény- és Piacfenntartó Szervezet (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Piacfelügyelő](https://haszno.com/hu/allasok/kulso/575284) – Kecskemét · **70**
+- [Piacfelügyelő](https://haszno.com/hu/allasok/kulso/575284) – Kecskemét · **68**
 
 ## Kecskeméti Tankerületi Központ (1)
 
@@ -204,9 +205,9 @@ Haszno Score: **70**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532422) – Kecskemét · **80**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532422) – Kecskemét · **78**
 
 ## Smp Hungary (1)
 

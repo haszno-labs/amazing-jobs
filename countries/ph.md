@@ -1,6 +1,6 @@
 # Philippines – Fülöp-szigetek
 
-171 open jobs · 112 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+171 open jobs · 112 companies · Haszno Score 71/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -131,9 +131,9 @@ Haszno Score: **70**/100
 
 ## ClickUp (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/602396) – Philippines · remote · **78**
+- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/602396) – Philippines · remote · **73**
 
 ## Clinch (1)
 
@@ -143,9 +143,9 @@ Haszno Score: **65**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Accounting Specialist - Philippines](https://haszno.com/hu/allasok/kulso/460069) – Philippines · remote · **71**
+- [Accounting Specialist - Philippines](https://haszno.com/hu/allasok/kulso/460069) – Philippines · remote · **66**
 
 ## Cognizant (1)
 
@@ -306,10 +306,10 @@ Haszno Score: **70**/100
 
 ## Inizio Medical (2)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Medical Information Specialist - Team Lead (Licensed) -](https://haszno.com/hu/allasok/kulso/460068) – Philippines · remote · **71**
-- [Quality Analyst -](https://haszno.com/hu/allasok/kulso/460064) – Philippines · remote · **71**
+- [Medical Information Specialist - Team Lead (Licensed) -](https://haszno.com/hu/allasok/kulso/460068) – Philippines · remote · **66**
+- [Quality Analyst -](https://haszno.com/hu/allasok/kulso/460064) – Philippines · remote · **66**
 
 ## Innovative Restorations (1)
 
@@ -319,10 +319,10 @@ Haszno Score: **65**/100
 
 ## Instructure (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Team Lead, Accounts Payable](https://haszno.com/hu/allasok/kulso/537550) – Philippines · remote · **80**
-- [Procurement Ops Manager](https://haszno.com/hu/allasok/kulso/460063) – Philippines · remote · **78**
+- [Procurement Ops Manager](https://haszno.com/hu/allasok/kulso/460063) – Philippines · remote · **73**
 
 ## Intelus Agency (1)
 

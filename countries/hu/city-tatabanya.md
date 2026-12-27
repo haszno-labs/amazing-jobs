@@ -1,12 +1,8 @@
 # Tatabánya · Hungary – Magyarország
 
-21 open jobs · 20 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+21 open jobs · 20 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Karbantartó](https://haszno.com/hu/allasok/kulso/703589) – Ignacz Busz Kereskedelmi Fuvarozo és Szolgáltató Kft. – Tatabánya · **78** · 🆕
 
 ## Bardi Auto Zrt. (1)
 
@@ -36,7 +32,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Karbantartó](https://haszno.com/hu/allasok/kulso/703589) – Tatabánya · **78** · 🆕
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/703589) – Tatabánya · **78**
 
 ## K H Bank Zrt. (1)
 

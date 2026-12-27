@@ -1,6 +1,6 @@
 # Stará Ľubovňa · Slovakia – Szlovákia
 
-20 open jobs · 15 companies · Haszno Score 72/100
+20 open jobs · 15 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -58,9 +58,9 @@ Haszno Score: **66**/100
 
 ## LKQ SK s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Obchodný zástupca/zástupkyňa pobočka Stará Ľubovňa](https://haszno.com/hu/allasok/kulso/592336) – Stará Ľubovňa · **77**
+- [Obchodný zástupca/zástupkyňa pobočka Stará Ľubovňa](https://haszno.com/hu/allasok/kulso/592336) – Stará Ľubovňa · **73**
 
 ## OFTADENT s.r.o. (2)
 

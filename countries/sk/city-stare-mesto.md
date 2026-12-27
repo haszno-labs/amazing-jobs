@@ -1,12 +1,8 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-33 open jobs · 29 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+34 open jobs · 29 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Staňte sa súčasťou nášho tímu ako čašník/čka, v atraktívnej novej prevádzke Knešel na Zámockých schodoch!](https://haszno.com/hu/allasok/kulso/698716) – Prvý Šenk s. r. o. – Zámocké schody, Staré Mesto · **71** · 🆕
 
 ## Advokátska kancelária Kucek &amp; Partners, s.r.o. (1)
 
@@ -70,9 +66,9 @@ Haszno Score: **74**/100
 
 ## Doklado s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Manažér zákazníckej podpory a infolinky](https://haszno.com/hu/allasok/kulso/592271) – Tallerova, Staré Mesto · **77**
+- [Manažér zákazníckej podpory a infolinky](https://haszno.com/hu/allasok/kulso/592271) – Tallerova, Staré Mesto · **73**
 
 ## Emineo Partners - financial services, s.r.o. (1)
 
@@ -101,9 +97,9 @@ Haszno Score: **78**/100
 
 ## Huawei Technologies (Czech) s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [IT Solution Sales Specialist](https://haszno.com/hu/allasok/kulso/592384) – Bottova 7939/2a, Staré Mesto · **76**
+- [IT Solution Sales Specialist](https://haszno.com/hu/allasok/kulso/592384) – Bottova 7939/2a, Staré Mesto · **72**
 
 ## Magistrát hlavného mesta SR Bratislavy (1)
 
@@ -150,17 +146,18 @@ Haszno Score: **72**/100
 
 - [Nelej len víno, vytváraj atmosféru. Pridaj sa do tímu vinárne šum!](https://haszno.com/hu/allasok/kulso/582424) – Mäsiarska 430/8, Staré Mesto · **72**
 
-## Prvý Šenk s. r. o. (1)
+## Prvý Šenk s. r. o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Staňte sa súčasťou nášho tímu ako čašník/čka, v atraktívnej novej prevádzke Knešel na Zámockých schodoch!](https://haszno.com/hu/allasok/kulso/698716) – Zámocké schody, Staré Mesto · **71** · 🆕
+- [Staňte sa súčasťou nášho tímu ako Floor Manager/ka, v atraktívnej prevádzke Knešel na Zámockých schodoch!](https://haszno.com/hu/allasok/kulso/710073) – Zámocké schody, Staré Mesto · **74**
+- [Staňte sa súčasťou nášho tímu ako čašník/čka, v atraktívnej novej prevádzke Knešel na Zámockých schodoch!](https://haszno.com/hu/allasok/kulso/698716) – Zámocké schody, Staré Mesto · **74**
 
 ## Súkromná materská škola Gan Menachem (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Kuchár v materskej škole](https://haszno.com/hu/allasok/kulso/574991) – Staré Mesto, Bratislava I · **67**
+- [Kuchár v materskej škole](https://haszno.com/hu/allasok/kulso/574991) – Staré Mesto, Bratislava I · **64**
 
 ## TPA Slovensko (1)
 

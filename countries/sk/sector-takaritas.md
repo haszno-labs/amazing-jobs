@@ -114,8 +114,8 @@ Haszno Score: **82**/100
 
 ## TECHNICKÁ INŠPEKCIA (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Inšpektor/inšpektorka elektrických zariadení - pracovisko Košice](https://haszno.com/hu/allasok/kulso/592284) – Prešovský kraj, Košický kraj · **69**
+- [Inšpektor/inšpektorka elektrických zariadení - pracovisko Košice](https://haszno.com/hu/allasok/kulso/592284) – Prešovský kraj, Košický kraj · **65**
 - [Inšpektor/inšpektorka zdvíhacích zariadení - pracovisko Košice](https://haszno.com/hu/allasok/kulso/585190) – Prešovský kraj, Košický kraj · **69**
 - [Inšpektor/inšpektorka pre stavebne činnosti a dokumentáciu - pracovisko Bratislava](https://haszno.com/hu/allasok/kulso/547889) – Bratislavský kraj, Nitriansky kraj · **72**

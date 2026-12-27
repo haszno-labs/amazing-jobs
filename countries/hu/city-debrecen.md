@@ -125,9 +125,9 @@ Haszno Score: **75**/100
 
 ## Debreceni Tankerületi Központ (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [kisegítő dolgozó (takarító)](https://haszno.com/hu/allasok/kulso/575277) – Debrecen · **77**
+- [kisegítő dolgozó (takarító)](https://haszno.com/hu/allasok/kulso/575277) – Debrecen · **75**
 
 ## Debreceni Vizmu Zrt. (2)
 

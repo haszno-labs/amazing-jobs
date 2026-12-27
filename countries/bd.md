@@ -10,9 +10,9 @@
 
 ## Bangladesh Software Solution (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/558388) – Dhaka, Bangladesh · **68**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/558388) – Dhaka, Bangladesh · **66**
 
 ## DataCrunch (1)
 

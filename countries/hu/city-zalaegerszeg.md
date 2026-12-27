@@ -51,12 +51,12 @@ Haszno Score: **80**/100
 
 ## Integrity Maganklinika Kft. (4)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Zalaegerszeg · **76**
-- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Zalaegerszeg · **76**
-- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Zalaegerszeg · **76**
-- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **76**
+- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Zalaegerszeg · **74**
+- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Zalaegerszeg · **74**
+- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Zalaegerszeg · **74**
+- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **74**
 
 ## Inter Cars Hungaria Kft. (1)
 
@@ -142,6 +142,6 @@ Haszno Score: **80**/100
 
 ## Zalaegerszeg Megyei Jogú Város Polgármesteri Hivatala (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [IGAZGATÓ (MAGASABB VEZETŐ)](https://haszno.com/hu/allasok/kulso/575291) – Zalaegerszeg · **78**
+- [IGAZGATÓ (MAGASABB VEZETŐ)](https://haszno.com/hu/allasok/kulso/575291) – Zalaegerszeg · **76**

@@ -1,23 +1,12 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-173 open jobs · 107 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+177 open jobs · 110 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Fogorvos](https://haszno.com/hu/allasok/kulso/703554) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
-- [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Affidea Group Kft. – Hungary · **73** · 🆕
-- [Fül- Orr- Gégész szakorvos](https://haszno.com/hu/allasok/kulso/703555) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
-- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/703632) – Nagyatadi Kórház – Nagyatad · **81** · 🆕
-- [Egészségügyi szakasszisztens](https://haszno.com/hu/allasok/kulso/703556) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
-- [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Affidea Group Kft. – Hungary · **73** · 🆕
-- [Kardiológus szakasszisztens](https://haszno.com/hu/allasok/kulso/703558) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
-- [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Affidea Group Kft. – Hungary · **73** · 🆕
-- [Fogászati szakasszisztens](https://haszno.com/hu/allasok/kulso/703560) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
-- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sarvari Szent Laszlo Kórház – Sárvár · **78** · 🆕
-- [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/703633) – Nagyatadi Kórház – Nagyatad · **81** · 🆕
-- [Logopédus](https://haszno.com/hu/allasok/kulso/703599) – Pater Barkanyi Janos Katolikus Ovoda Altalanos Iskola és Gimnazium – Nogradsipek · **83** · 🆕
+- [Felnőtt SZAKÁPOLÓ / ÁPOLÓ](https://haszno.com/hu/allasok/kulso/710611) – Mozgássérültek Budapesti Egyesülete / Budapest Association of People with Disabilities – Budapest · **85** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -35,15 +24,15 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Hungary · **73** · 🆕
-- [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Hungary · **73** · 🆕
-- [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Hungary · **73** · 🆕
+- [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Hungary · **73**
+- [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Hungary · **73**
+- [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Hungary · **73**
 
 ## Alimentiv (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Sr. Clinical Research Associate (Hungary)](https://haszno.com/hu/allasok/kulso/468078) – Hungary · remote · **81**
+- [Sr. Clinical Research Associate (Hungary)](https://haszno.com/hu/allasok/kulso/468078) – Hungary · remote · **76**
 
 ## Aranyalma Integralt Szocialis Intezmeny Fejer Varmegye (1)
 
@@ -86,6 +75,12 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Szakorvoslátogató](https://haszno.com/hu/allasok/kulso/660597) – Hungary · **77**
+
+## Beled Város Önkormányzata (1)
+
+Haszno Score: **83**/100
+
+- [felnőtt háziorvos](https://haszno.com/hu/allasok/kulso/710045) – Beled · **83**
 
 ## Bg Distribution Hungary Kft. (1)
 
@@ -241,9 +236,9 @@ Haszno Score: **73**/100
 
 ## Ezust Evek Idosek Otthona Nonprofit Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Szociális gondozó és takarítói (szobalány)](https://haszno.com/hu/allasok/kulso/532500) – Madaras · **73**
+- [Szociális gondozó és takarítói (szobalány)](https://haszno.com/hu/allasok/kulso/532500) – Madaras · **71**
 
 ## Fagron Magyarország Kft. (1)
 
@@ -265,9 +260,9 @@ Haszno Score: **65**/100
 
 ## Ferencvárosi Szociális és Gyermekjóléti Intézmények Igazgatósága (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Klub vezető(terápiás munkatárs)-Idősek nappali ellátása](https://haszno.com/hu/allasok/kulso/575282) – Budapest · **77**
+- [Klub vezető(terápiás munkatárs)-Idősek nappali ellátása](https://haszno.com/hu/allasok/kulso/575282) – Budapest · **75**
 
 ## Fovarosi Önkormányzat Kamaraerdei Uti Idosek Otthona (1)
 
@@ -283,10 +278,10 @@ Haszno Score: **76**/100
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (2)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **81**
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **88**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **86**
 
 ## Glaxosmithkline Biologicals Kft. (1)
 
@@ -333,17 +328,24 @@ Haszno Score: **74**/100
 
 ## Integrity Maganklinika Kft. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Zalaegerszeg · **76**
-- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Zalaegerszeg · **76**
-- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Zalaegerszeg · **76**
+- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Zalaegerszeg · **74**
+- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Zalaegerszeg · **74**
+- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Zalaegerszeg · **74**
 
 ## intellect (1)
 
 Haszno Score: **78**/100
 
 - [Clinical Provider - Hungary](https://haszno.com/hu/allasok/kulso/334890) – Hungary · remote · **78**
+
+## IQVIA (2)
+
+Haszno Score: **79**/100
+
+- [Clinical Trial Manager - Iqvia Biotech - Immuno-oncology](https://haszno.com/hu/allasok/kulso/710046) – Budapest · remote · **78**
+- [Global Study Leadership - Clinical Lead - Inmunology &amp; Internal Medicine](https://haszno.com/hu/allasok/kulso/710035) – Budapest · remote · **80**
 
 ## Johnson &amp; Johnson MedTech (1)
 
@@ -430,11 +432,11 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [Fogászati szakasszisztens](https://haszno.com/hu/allasok/kulso/703560) – Hatvan · **83** · 🆕
-- [Kardiológus szakasszisztens](https://haszno.com/hu/allasok/kulso/703558) – Hatvan · **83** · 🆕
-- [Egészségügyi szakasszisztens](https://haszno.com/hu/allasok/kulso/703556) – Hatvan · **83** · 🆕
-- [Fül- Orr- Gégész szakorvos](https://haszno.com/hu/allasok/kulso/703555) – Hatvan · **83** · 🆕
-- [Fogorvos](https://haszno.com/hu/allasok/kulso/703554) – Hatvan · **83** · 🆕
+- [Fogászati szakasszisztens](https://haszno.com/hu/allasok/kulso/703560) – Hatvan · **83**
+- [Kardiológus szakasszisztens](https://haszno.com/hu/allasok/kulso/703558) – Hatvan · **83**
+- [Egészségügyi szakasszisztens](https://haszno.com/hu/allasok/kulso/703556) – Hatvan · **83**
+- [Fül- Orr- Gégész szakorvos](https://haszno.com/hu/allasok/kulso/703555) – Hatvan · **83**
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/703554) – Hatvan · **83**
 
 ## Medicare Zrt. (14)
 
@@ -479,12 +481,18 @@ Haszno Score: **73**/100
 
 - [Laboratórium asszisztens](https://haszno.com/hu/allasok/kulso/475834) – Szeged · **73**
 
+## Mozgássérültek Budapesti Egyesülete / Budapest Association of People with Disabilities (1)
+
+Haszno Score: **85**/100
+
+- [Felnőtt SZAKÁPOLÓ / ÁPOLÓ](https://haszno.com/hu/allasok/kulso/710611) – Budapest · **85** · 🆕
+
 ## Nagyatadi Kórház (2)
 
 Haszno Score: **81**/100
 
-- [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/703633) – Nagyatad · **81** · 🆕
-- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/703632) – Nagyatad · **81** · 🆕
+- [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/703633) – Nagyatad · **81**
+- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/703632) – Nagyatad · **81**
 
 ## Naturland Magyarország Kft. (1)
 
@@ -530,7 +538,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **80**/100
 
-- [Logopédus](https://haszno.com/hu/allasok/kulso/703599) – Nogradsipek · **83** · 🆕
+- [Logopédus](https://haszno.com/hu/allasok/kulso/703599) – Nogradsipek · **83**
 - [Logopédus](https://haszno.com/hu/allasok/kulso/490962) – Nogradsipek · **76**
 
 ## Pernix Pharma Kft. (1)
@@ -589,7 +597,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **78**/100
 
-- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sárvár · **78** · 🆕
+- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sárvár · **78**
 
 ## Semmelweis Egyetem Neurologiai Klinika (1)
 

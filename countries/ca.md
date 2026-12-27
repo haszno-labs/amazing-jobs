@@ -270,9 +270,9 @@ Haszno Score: **70**/100
 
 ## Brafton (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [SEO Strategist - Canada](https://haszno.com/hu/allasok/kulso/602417) – Canada · remote · **84**
+- [SEO Strategist - Canada](https://haszno.com/hu/allasok/kulso/602417) – Canada · remote · **79**
 - [Full Stack Developer (Frontend-Focused) - Canada](https://haszno.com/hu/allasok/kulso/533461) – Canada · remote · **77**
 - [Digital Experience Specialist - Canada](https://haszno.com/hu/allasok/kulso/485035) – Canada · remote · **71**
 
@@ -862,7 +862,7 @@ Haszno Score: **78**/100
 - [Sr. MarTech Platform Strategist, Integrated Programs](https://haszno.com/hu/allasok/kulso/630787) – Canada · remote · **78**
 - [Staff Software Engineer, Ads Data Platform](https://haszno.com/hu/allasok/kulso/630786) – Canada · remote · **80**
 - [Staff Software Engineer, Developer Experience](https://haszno.com/hu/allasok/kulso/630785) – Canada · remote · **80**
-- [Director, AI Solutions Strategy &amp; Planning](https://haszno.com/hu/allasok/kulso/591396) – Canada · remote · **78**
+- [Director, AI Solutions Strategy &amp; Planning](https://haszno.com/hu/allasok/kulso/591396) – Canada · remote · **73**
 
 ## Ipsos (1)
 
@@ -898,11 +898,11 @@ Haszno Score: **68**/100
 
 ## Jobber (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Staff Service Designer](https://haszno.com/hu/allasok/kulso/647409) – Canada · remote · **74**
 - [Manager, Customer Analytics (Sales &amp; Marketing)](https://haszno.com/hu/allasok/kulso/647406) – Canada · remote · **74**
-- [Staff Product Manager, Fintech New Bets](https://haszno.com/hu/allasok/kulso/602422) – Canada · remote · **74**
+- [Staff Product Manager, Fintech New Bets](https://haszno.com/hu/allasok/kulso/602422) – Canada · remote · **69**
 - [Senior Product Manager, Customer Experience](https://haszno.com/hu/allasok/kulso/573019) – Canada · remote · **69**
 
 ## Jonas Software (1)
@@ -1140,9 +1140,9 @@ Haszno Score: **78**/100
 
 ## National Bank of Canada (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Développeur principal ingénierie IA](https://haszno.com/hu/allasok/kulso/595887) – Montreal, Quebec, Canada · **72**
+- [Développeur principal ingénierie IA](https://haszno.com/hu/allasok/kulso/595887) – Montreal, Quebec, Canada · **70**
 
 ## National General Management Corp (1)
 
@@ -1300,16 +1300,16 @@ Haszno Score: **73**/100
 
 ## PolicyMe (8)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Bilingual Licensed Insurance Advisor](https://haszno.com/hu/allasok/kulso/533478) – Canada · remote · **75**
 - [Bilingual Quebec Licensed Insurance Advisor](https://haszno.com/hu/allasok/kulso/533477) – Canada · remote · **75**
 - [Home &amp; Auto Insurance Broker](https://haszno.com/hu/allasok/kulso/476800) – Canada · remote · **71**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/476794) – Canada · remote · **71**
-- [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/468488) – Canada · remote · **71**
-- [Customer Success Specialist](https://haszno.com/hu/allasok/kulso/468486) – Canada · remote · **75**
-- [Growth Marketing Engineer](https://haszno.com/hu/allasok/kulso/468472) – Canada · remote · **73**
-- [Growth Associate](https://haszno.com/hu/allasok/kulso/468467) – Canada · remote · **73**
+- [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/468488) – Canada · remote · **66**
+- [Customer Success Specialist](https://haszno.com/hu/allasok/kulso/468486) – Canada · remote · **70**
+- [Growth Marketing Engineer](https://haszno.com/hu/allasok/kulso/468472) – Canada · remote · **68**
+- [Growth Associate](https://haszno.com/hu/allasok/kulso/468467) – Canada · remote · **68**
 
 ## Postmedia Network Inc. (1)
 
@@ -1381,9 +1381,9 @@ Haszno Score: **73**/100
 
 ## Sadie (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Ingénieur.e IA I \| AI Engineer I](https://haszno.com/hu/allasok/kulso/539292) – Saint-Laurent, Quebec, Canada · **66**
+- [Ingénieur.e IA I \| AI Engineer I](https://haszno.com/hu/allasok/kulso/539292) – Saint-Laurent, Quebec, Canada · **64**
 
 ## Samsara (3)
 
@@ -1450,11 +1450,11 @@ Haszno Score: **73**/100
 
 ## SOCi (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Manager, Customer Success - Property](https://haszno.com/hu/allasok/kulso/642858) – Canada · remote · **80**
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/642846) – Canada · remote · **78**
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602423) – Canada · remote · **76**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602423) – Canada · remote · **71**
 
 ## Sodexo Canada Ltd (1)
 

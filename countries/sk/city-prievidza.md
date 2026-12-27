@@ -48,9 +48,9 @@ Haszno Score: **74**/100
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Asistent predaja (Prievidza)](https://haszno.com/hu/allasok/kulso/541435) – Prievidza · **82**
+- [Asistent predaja (Prievidza)](https://haszno.com/hu/allasok/kulso/541435) – Prievidza · **80**
 
 ## DSI DATA, a. s. (1)
 
@@ -116,9 +116,9 @@ Haszno Score: **76**/100
 
 ## Ing. Dušan Baranec N.B.D. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Špecialista/ka predaja](https://haszno.com/hu/allasok/kulso/574982) – Košovská cesta 23, Priemyselný obvod, Prievidza · **69**
+- [Špecialista/ka predaja](https://haszno.com/hu/allasok/kulso/574982) – Košovská cesta 23, Priemyselný obvod, Prievidza · **66**
 
 ## JRJ Company, s. r. o. (1)
 
@@ -248,9 +248,9 @@ Haszno Score: **69**/100
 
 ## URBIS - predaj a servis, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Predavač/ka lesnej a záhradnej techniky značiek Husqvarna, STIHL a HONDA](https://haszno.com/hu/allasok/kulso/591016) – Šumperská 50, Prievidza · **64**
+- [Predavač/ka lesnej a záhradnej techniky značiek Husqvarna, STIHL a HONDA](https://haszno.com/hu/allasok/kulso/591016) – Šumperská 50, Prievidza · **60**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

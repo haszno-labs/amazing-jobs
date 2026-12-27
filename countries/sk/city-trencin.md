@@ -48,10 +48,10 @@ Haszno Score: **72**/100
 
 ## BILLA s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Obchodný pracovník (ž/m) - Trenčín, Vinohrady](https://haszno.com/hu/allasok/kulso/592701) – Trenčín · **73**
-- [Obchodný pracovník (ž/m) - skrátený úväzok (práca počas víkendov) - Trenčín](https://haszno.com/hu/allasok/kulso/592196) – Trenčín · **77**
+- [Obchodný pracovník (ž/m) - skrátený úväzok (práca počas víkendov) - Trenčín](https://haszno.com/hu/allasok/kulso/592196) – Trenčín · **73**
 - [Brigádnik (ž/m)- Trenčín, Vinohrady - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/585530) – Trenčín · **77**
 
 ## BizLink System Integration Solutions s.r.o. (1)
@@ -86,9 +86,9 @@ Haszno Score: **60**/100
 
 ## DL Lauko, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Referent / referentka oddelení](https://haszno.com/hu/allasok/kulso/592110) – Ľudovíta Stárka 2614, Zlatovce, Trenčín · **72**
+- [Referent / referentka oddelení](https://haszno.com/hu/allasok/kulso/592110) – Ľudovíta Stárka 2614, Zlatovce, Trenčín · **68**
 
 ## ELINPRA, s.r.o. (1)
 
@@ -121,9 +121,9 @@ Haszno Score: **69**/100
 
 ## FINES, a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Referent/referentka predaja - predajňa Trenčín](https://haszno.com/hu/allasok/kulso/574992) – Trenčín · **80**
+- [Referent/referentka predaja - predajňa Trenčín](https://haszno.com/hu/allasok/kulso/574992) – Trenčín · **77**
 
 ## Fischer TireTech Slovakia, s. r. o. (2)
 
@@ -134,9 +134,9 @@ Haszno Score: **68**/100
 
 ## FMC - dialyzačné služby, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Sestra dialyzačného strediska Trenčín](https://haszno.com/hu/allasok/kulso/592158) – Legionárska 28, Trenčín · **79**
+- [Sestra dialyzačného strediska Trenčín](https://haszno.com/hu/allasok/kulso/592158) – Legionárska 28, Trenčín · **75**
 
 ## FOKUS očná optika, a.s. (1)
 
@@ -164,9 +164,9 @@ Haszno Score: **72**/100
 
 ## GRANDIAN, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Koordinátor klientských zmien](https://haszno.com/hu/allasok/kulso/574569) – Trenčín · **69**
+- [Koordinátor klientských zmien](https://haszno.com/hu/allasok/kulso/574569) – Trenčín · **67**
 
 ## Green Renewable Energy Company j.s.a. (7)
 
@@ -200,9 +200,9 @@ Haszno Score: **62**/100
 
 ## HRC Slovakia, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Administratívna pracovníčka/pracovník pre obchodné oddelenie/práca na čiastkový úväzok](https://haszno.com/hu/allasok/kulso/591598) – Trenčín · **72**
+- [Administratívna pracovníčka/pracovník pre obchodné oddelenie/práca na čiastkový úväzok](https://haszno.com/hu/allasok/kulso/591598) – Trenčín · **68**
 
 ## IBO s.r.o. (1)
 
@@ -301,10 +301,10 @@ Haszno Score: **74**/100
 
 ## mBank S.A., pobočka zahraničnej banky (2)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Staň sa osobným bankárom v mBank \| Trenčín](https://haszno.com/hu/allasok/kulso/591592) – Trenčín · **70**
-- [Špecialista/ka na hypotéky \| mBank Trenčín](https://haszno.com/hu/allasok/kulso/591589) – Trenčín · **70**
+- [Staň sa osobným bankárom v mBank \| Trenčín](https://haszno.com/hu/allasok/kulso/591592) – Trenčín · **66**
+- [Špecialista/ka na hypotéky \| mBank Trenčín](https://haszno.com/hu/allasok/kulso/591589) – Trenčín · **66**
 
 ## Medixx s. r. o. (1)
 
@@ -576,9 +576,9 @@ Haszno Score: **77**/100
 
 ## VALAKO s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Barman/čašník (m/ž) - brigádnik (m/ž)](https://haszno.com/hu/allasok/kulso/574557) – OC MAX Trenčín, Gen. M. R. Štefánika, Trenčín · **75**
+- [Barman/čašník (m/ž) - brigádnik (m/ž)](https://haszno.com/hu/allasok/kulso/574557) – OC MAX Trenčín, Gen. M. R. Štefánika, Trenčín · **73**
 
 ## Veeser Plastic Slovakia k.s. (2)
 
@@ -595,11 +595,11 @@ Haszno Score: **71**/100
 
 ## Virtual Reality Media, a.s. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [C++, Unreal Engine Software Developer/ka - Medior](https://haszno.com/hu/allasok/kulso/592553) – Rybárska 1, Trenčín · **77**
-- [Electronics Development Engineer m/ž](https://haszno.com/hu/allasok/kulso/592543) – Rybárska 1, Trenčín · **77**
-- [Desktop Application Developer/ka (C\#NET, WPF)](https://haszno.com/hu/allasok/kulso/592532) – Rybárska, Trenčín · **77**
+- [C++, Unreal Engine Software Developer/ka - Medior](https://haszno.com/hu/allasok/kulso/592553) – Rybárska 1, Trenčín · **73**
+- [Electronics Development Engineer m/ž](https://haszno.com/hu/allasok/kulso/592543) – Rybárska 1, Trenčín · **73**
+- [Desktop Application Developer/ka (C\#NET, WPF)](https://haszno.com/hu/allasok/kulso/592532) – Rybárska, Trenčín · **73**
 - [Asistent/ asistentka výkonného riaditeľa](https://haszno.com/hu/allasok/kulso/579400) – Rybárska 1, Trenčín · **75**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)

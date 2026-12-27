@@ -65,9 +65,9 @@ Haszno Score: **71**/100
 
 ## DAISY-ELEKTRO, spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Vodič/vodička nákladného vozidla a obsluha HR](https://haszno.com/hu/allasok/kulso/592204) – Galanta · **66**
+- [Vodič/vodička nákladného vozidla a obsluha HR](https://haszno.com/hu/allasok/kulso/592204) – Galanta · **62**
 
 ## Danucem Slovensko a.s. (2)
 

@@ -22,9 +22,9 @@ Haszno Score: **69**/100
 
 ## Cord Blood Center Laboratories, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Administratívny pracovník v oddelení služieb zákazníkom](https://haszno.com/hu/allasok/kulso/592234) – Dúbravka · **74**
+- [Administratívny pracovník v oddelení služieb zákazníkom](https://haszno.com/hu/allasok/kulso/592234) – Dúbravka · **70**
 
 ## CSSpKM pre deti a dospelých (1)
 

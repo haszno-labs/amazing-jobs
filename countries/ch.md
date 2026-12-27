@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-240 open jobs · 37 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+244 open jobs · 37 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -192,10 +192,11 @@ Haszno Score: **73**/100
 
 - [Regional Sales Manager- Public Sector](https://haszno.com/hu/allasok/kulso/509092) – Switzerland · **73**
 
-## Roche (68)
+## Roche (69)
 
 Haszno Score: **72**/100
 
+- [Administrative Business Partner (Temporary for 2 years)](https://haszno.com/hu/allasok/kulso/710117) – Elvetia · **72**
 - [Packaging &amp; Distribution Engineer (temporary, Digital…](https://haszno.com/hu/allasok/kulso/708873) – Elvetia · **76**
 - [Bioassay Laboratory Associate (2-Year Temporary Contract,…](https://haszno.com/hu/allasok/kulso/708871) – Elvetia · **76**
 - [Head Chef – Restaurant Panorama (m/w/d), 100%](https://haszno.com/hu/allasok/kulso/670614) – Elvetia · **74**
@@ -373,10 +374,13 @@ Haszno Score: **68**/100
 
 - [Vodič kamiónu skupiny C+E (2 týždeň práca+2 týždeň voľno)](https://haszno.com/hu/allasok/kulso/592440) – Industriestrasse 13, 3210 Kerzers, Švajčiarsko · **68**
 
-## UBS (24)
+## UBS (27)
 
 Haszno Score: **72**/100
 
+- [Proxy Voting - Securities Specialist (temp 6 months)](https://haszno.com/hu/allasok/kulso/710127) – Elvetia · **71**
+- [Proxy Voting - Securities Specialist (temporary)](https://haszno.com/hu/allasok/kulso/710126) – Elvetia · **71**
+- [Project Support – Fund Migration 80-100%- Temporary…](https://haszno.com/hu/allasok/kulso/710116) – Elvetia · **74**
 - [Conseiller-ère Clientèle privée Affluent - Fribourg](https://haszno.com/hu/allasok/kulso/633521) – Elvetia · **74**
 - [Contact Center Platform AI Lead, 80-100%](https://haszno.com/hu/allasok/kulso/633445) – Elvetia · **76**
 - [Privatkundenberater/in Affluent Rapperswil, 80 - 100%](https://haszno.com/hu/allasok/kulso/633442) – Elvetia · **74**
@@ -398,7 +402,7 @@ Haszno Score: **72**/100
 - [Relationship Manager](https://haszno.com/hu/allasok/kulso/546079) – Elvetia · **74**
 - [Desk Head Arabian Gulf](https://haszno.com/hu/allasok/kulso/545886) – Elvetia · **76**
 - [Associate Program - Client Advisor WM France &amp; Belgium](https://haszno.com/hu/allasok/kulso/545294) – Elvetia · **74**
-- [Cash Manager Private Clients - Lausanne (80-100%)](https://haszno.com/hu/allasok/kulso/543793) – Elvetia · **74**
+- [Cash Manager Private Clients - Lausanne (80-100%)](https://haszno.com/hu/allasok/kulso/543793) – Elvetia · **72**
 - [Client Manager Outbound - 40% - 80%](https://haszno.com/hu/allasok/kulso/543578) – Elvetia · **74**
 - [Event Attendant (hourly paid)](https://haszno.com/hu/allasok/kulso/543361) – Elvetia · **74**
 

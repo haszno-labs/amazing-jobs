@@ -13,9 +13,9 @@ Haszno Score: **73**/100
 
 ## ANDRITZ Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/592276) – Trenčiansky kraj · **79**
+- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/592276) – Trenčiansky kraj · **75**
 
 ## ANTES GM, spol. s r.o. (1)
 
@@ -231,9 +231,9 @@ Haszno Score: **79**/100
 
 ## REAL - K, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [RealK\_Záskokár - Obsluha na čerpacej stanici (hlavne Svinná, Trenčín, Stará Turá a Veľké Rovné )](https://haszno.com/hu/allasok/kulso/578337) – Trenčiansky kraj · **77**
+- [RealK\_Záskokár - Obsluha na čerpacej stanici (hlavne Svinná, Trenčín, Stará Turá a Veľké Rovné )](https://haszno.com/hu/allasok/kulso/578337) – Trenčiansky kraj · **73**
 
 ## REWA-TECH, s.r.o. (3)
 
@@ -257,15 +257,15 @@ Haszno Score: **74**/100
 
 ## Solutions HR Specialists (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Regionálny manažér / Regionálna manažérka predaja pre technické produkty - región ZA &amp; TN](https://haszno.com/hu/allasok/kulso/592054) – Žilinský kraj, Trenčiansky kraj · **67**
+- [Regionálny manažér / Regionálna manažérka predaja pre technické produkty - región ZA &amp; TN](https://haszno.com/hu/allasok/kulso/592054) – Žilinský kraj, Trenčiansky kraj · **63**
 
 ## SPAREX SK, spol. s r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Obchodný/á zástupca/zástupkyňa pre servis nákladných vozidiel a predaj ND](https://haszno.com/hu/allasok/kulso/585395) – Trenčiansky kraj · **69**
+- [Obchodný/á zástupca/zástupkyňa pre servis nákladných vozidiel a predaj ND](https://haszno.com/hu/allasok/kulso/585395) – Trenčiansky kraj · **65**
 
 ## Special Service International SK s.r.o. (1)
 

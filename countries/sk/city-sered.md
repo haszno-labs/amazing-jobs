@@ -99,9 +99,9 @@ Haszno Score: **67**/100
 
 ## Lidl Slovenská republika, s.r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Brigáda pre študenta v sklade (m/ž), Sereď](https://haszno.com/hu/allasok/kulso/543299) – Sereď · **67**
+- [Brigáda pre študenta v sklade (m/ž), Sereď](https://haszno.com/hu/allasok/kulso/543299) – Sereď · **65**
 
 ## ManpowerGroup Slovensko s.r.o. (4)
 
@@ -176,9 +176,9 @@ Haszno Score: **77**/100
 
 ## TRANSFER \| Personálna agentúra (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Práca so sladkosťami na jednu/dve zmeny ! Doprava TT GA SA zabezpečená + \*\*pravidelné zálohy\*\*](https://haszno.com/hu/allasok/kulso/592396) – Sereď · **69**
+- [Práca so sladkosťami na jednu/dve zmeny ! Doprava TT GA SA zabezpečená + \*\*pravidelné zálohy\*\*](https://haszno.com/hu/allasok/kulso/592396) – Sereď · **65**
 - [Poď si na pár týždňov privyrobiť do skladu so sladkosťami v Seredi, doprava TT GA SA zabezpečená ! !](https://haszno.com/hu/allasok/kulso/547325) – Sereď · **72**
 
 ## Veolia Energia Slovensko, a. s. (1)

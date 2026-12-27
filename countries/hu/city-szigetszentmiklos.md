@@ -85,9 +85,9 @@ Haszno Score: **75**/100
 
 ## Szigetszentmiklósi Tankerületi Központ (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Karbantartó](https://haszno.com/hu/allasok/kulso/595969) – Szigetszentmiklós · **75**
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/595969) – Szigetszentmiklós · **73**
 
 ## TR, part of the Trifast plc group (1)
 

@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-319 open jobs · 204 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+320 open jobs · 205 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708710) – FORNETTI GROUP – Kiskunfélegyháza · **78** · 🆕
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – FORNETTI GROUP – Kecskemét · **78** · 🆕
@@ -14,13 +14,6 @@
 - [Folyamatmérnök - Porfestő üzem](https://haszno.com/hu/allasok/kulso/703628) – Trenkwalder – Kaposvár · **77** · 🆕
 - [Gépkezelő operátor - Vas megye, keleti régió](https://haszno.com/hu/allasok/kulso/703666) – Profession Services – Hungary · **77** · 🆕
 - [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/703572) – Trenkwalder – Jaszarokszallas · **77** · 🆕
-- [Gyártáselőkészítő, kalkulátor](https://haszno.com/hu/allasok/kulso/687642) – Reactor Kereskedelmi és Szolgáltató Kft. – Hungary · **73** · 🆕
-- [Gépi forgácsoló(esztergályos területre)](https://haszno.com/hu/allasok/kulso/687683) – Boss Hungaria Kft. – Sarospatak · **83** · 🆕
-- [Termeléstámogató mérnök gyakornok – Veresegyház](https://haszno.com/hu/allasok/kulso/709962) – Mind-Diák Iskolaszövetkezet – Veresegyház · **88** · 🆕
-- [Shroud termeléstámogató mérnök gyakornok (Veresegyház)](https://haszno.com/hu/allasok/kulso/707623) – Mind-Diák Iskolaszövetkezet – Veresegyház · **88** · 🆕
-- [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/707622) – Mind-Diák Iskolaszövetkezet – Budapest X. · **92** · 🆕
-- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/703698) – Humán Centrum Kft. – Gyál · **90** · 🆕
-- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/683022) – Humán Centrum Kft. – Gyál · **84** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -103,9 +96,9 @@ Haszno Score: **81**/100
 
 ## Beres Erdeszeti Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Motorfűrész gépkezelő](https://haszno.com/hu/allasok/kulso/417729) – Karcag · **73**
+- [Motorfűrész gépkezelő](https://haszno.com/hu/allasok/kulso/417729) – Karcag · **70**
 
 ## Bericap Zarodastechnikai Cikkeket Gyártó Beteti Társaság (1)
 
@@ -170,7 +163,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **83**/100
 
-- [Gépi forgácsoló(esztergályos területre)](https://haszno.com/hu/allasok/kulso/687683) – Sarospatak · **83** · 🆕
+- [Gépi forgácsoló(esztergályos területre)](https://haszno.com/hu/allasok/kulso/687683) – Sarospatak · **83**
 
 ## Bridgestone Tatabanya Kft. (1)
 
@@ -230,9 +223,9 @@ Haszno Score: **78**/100
 
 ## Ceva Santé Animale (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **78**
+- [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **76**
 - [Gyártási technikus (12 órás)](https://haszno.com/hu/allasok/kulso/635301) – Budapest · **80**
 - [Technikus – Vadonatúj vakcinagyártó és liofilizáló üzem](https://haszno.com/hu/allasok/kulso/576385) – Budapest · **73**
 
@@ -641,8 +634,8 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/703698) – Gyál · **90** · 🆕
-- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/683022) – Gyál · **84** · 🆕
+- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/703698) – Gyál · **90**
+- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/683022) – Gyál · **84**
 - [Nyugdíjas betanított munkatárs](https://haszno.com/hu/allasok/kulso/560339) – Budapest IV. · **74**
 - [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/560336) – Maklár · **77**
 - [Fémipari betanított munka](https://haszno.com/hu/allasok/kulso/560003) – Marcali · **72**
@@ -827,9 +820,9 @@ Haszno Score: **76**/100
 
 ## Mercedes-Benz Manufacturing Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
-- [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/661738) – Greater Kecskemet Area · **83**
+- [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/661738) – Greater Kecskemet Area · **86**
 
 ## Mertcontrol Metric Kft. (1)
 
@@ -847,9 +840,9 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Termeléstámogató mérnök gyakornok – Veresegyház](https://haszno.com/hu/allasok/kulso/709962) – Veresegyház · **88** · 🆕
-- [Shroud termeléstámogató mérnök gyakornok (Veresegyház)](https://haszno.com/hu/allasok/kulso/707623) – Veresegyház · **88** · 🆕
-- [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/707622) – Budapest X. · **92** · 🆕
+- [Termeléstámogató mérnök gyakornok – Veresegyház](https://haszno.com/hu/allasok/kulso/709962) – Veresegyház · **88**
+- [Shroud termeléstámogató mérnök gyakornok (Veresegyház)](https://haszno.com/hu/allasok/kulso/707623) – Veresegyház · **88**
+- [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/707622) – Budapest X. · **92**
 - [Gyártási és összeszerelési diák munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/660611) – Szeged · **85**
 - [Gyártásfejlesztési mérnök gyakornok](https://haszno.com/hu/allasok/kulso/638761) – Füzesgyarmat · **82**
 - [Összeszerelő](https://haszno.com/hu/allasok/kulso/577478) – Budapest X. · **80**
@@ -1058,7 +1051,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Gyártáselőkészítő, kalkulátor](https://haszno.com/hu/allasok/kulso/687642) – Hungary · **73** · 🆕
+- [Gyártáselőkészítő, kalkulátor](https://haszno.com/hu/allasok/kulso/687642) – Hungary · **73**
 
 ## Real Hungaria Élelmiszer Kft. (1)
 
@@ -1136,6 +1129,12 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Gyártósori operátor](https://haszno.com/hu/allasok/kulso/687655) – Kecskemét · **70**
+
+## Sony (1)
+
+Haszno Score: **75**/100
+
+- [Warranty Provision &amp; BI Specialist](https://haszno.com/hu/allasok/kulso/710038) – Budapest · **75**
 
 ## Sopron Holding Vagyonkezelo Zrt. (1)
 
@@ -1270,9 +1269,9 @@ Haszno Score: **75**/100
 
 ## Ujvari Forgacsolomuhely Ipari és Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/532502) – Akaszto · **73**
+- [Gépi forgácsoló](https://haszno.com/hu/allasok/kulso/532502) – Akaszto · **71**
 
 ## Unique People (1)
 

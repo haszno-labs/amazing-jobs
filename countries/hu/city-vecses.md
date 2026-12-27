@@ -53,10 +53,10 @@ Haszno Score: **78**/100
 
 ## Expeditors (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/575283) – Vecsés · **73**
-- [Tengeri export ügyintéző](https://haszno.com/hu/allasok/kulso/575271) – Vecsés · **73**
+- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/575283) – Vecsés · **71**
+- [Tengeri export ügyintéző](https://haszno.com/hu/allasok/kulso/575271) – Vecsés · **71**
 
 ## Fresh Corner Restaurants Kft. (2)
 

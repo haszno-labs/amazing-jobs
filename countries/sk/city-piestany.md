@@ -1,6 +1,6 @@
 # Piešťany · Slovakia – Szlovákia
 
-97 open jobs · 43 companies · Haszno Score 72/100
+98 open jobs · 43 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,10 +35,10 @@ Haszno Score: **67**/100
 
 ## ARRIVA (4)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Opravár motorových vozidiel \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/587853) – Piešťany · **71**
-- [Opravár motorových vozidiel - Autoelektrikár \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/587852) – Piešťany · **71**
+- [Opravár motorových vozidiel \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/587853) – Piešťany · **67**
+- [Opravár motorových vozidiel - Autoelektrikár \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/587852) – Piešťany · **67**
 - [SENIOR Opravár motorových vozidiel \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/587122) – Piešťany · **73**
 - [SENIOR Opravár motorových vozidiel - Autoelektrikár \| Nástupný bonus 1000 € (M/Ž)](https://haszno.com/hu/allasok/kulso/587118) – Piešťany · **73**
 
@@ -248,10 +248,11 @@ Haszno Score: **76**/100
 - [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/557643) – Piešťany · **77**
 - [Masér](https://haszno.com/hu/allasok/kulso/554639) – Piešťany · **80**
 
-## SPIRIT s.r.o. (1)
+## SPIRIT s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
+- [Piešťany - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 360€ bonus až 100 €](https://haszno.com/hu/allasok/kulso/710072) – Piešťany · **84**
 - [Piešťany - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1300 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/594982) – Piešťany · **75**
 
 ## SPORTISIMO s.r.o. (1)

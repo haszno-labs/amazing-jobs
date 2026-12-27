@@ -567,10 +567,10 @@ Haszno Score: **68**/100
 
 ## GitLab (4)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/602399) – Brazil · remote · **81**
-- [Strategic Account Executive, Financial Services - Brazil](https://haszno.com/hu/allasok/kulso/602398) – Brazil · remote · **81**
+- [Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/602399) – Brazil · remote · **76**
+- [Strategic Account Executive, Financial Services - Brazil](https://haszno.com/hu/allasok/kulso/602398) – Brazil · remote · **76**
 - [Public Sector Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/520896) – Brazil · remote · **74**
 - [Renewals Manager - LATAM](https://haszno.com/hu/allasok/kulso/520832) – Brazil · remote · **74**
 
@@ -934,9 +934,9 @@ Haszno Score: **65**/100
 
 ## Neo4j (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Sr. Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/460065) – Brazil · remote · **77**
+- [Sr. Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/460065) – Brazil · remote · **72**
 
 ## Neoway (2)
 
@@ -1017,10 +1017,10 @@ Haszno Score: **65**/100
 
 ## Perform (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/639774) – São Paulo, Brazil · remote · **76**
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/585434) – São Paulo, Brazil · remote · **69**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/585434) – São Paulo, Brazil · remote · **67**
 
 ## Pitang (1)
 

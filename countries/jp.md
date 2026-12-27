@@ -82,9 +82,9 @@ Haszno Score: **73**/100
 
 ## GitLab (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **81**
+- [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **76**
 - [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **78**
 - [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **76**
 - [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/492400) – Japan · **73**
@@ -97,9 +97,9 @@ Haszno Score: **65**/100
 
 ## Instructure (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Senior Marketing Manager, Japan](https://haszno.com/hu/allasok/kulso/460061) – Japan · remote · **72**
+- [Senior Marketing Manager, Japan](https://haszno.com/hu/allasok/kulso/460061) – Japan · remote · **67**
 
 ## Intel Corporation (1)
 

@@ -1,21 +1,16 @@
 # Other – Egyéb · Hungary – Magyarország
 
-153 open jobs · 94 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+157 open jobs · 97 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Mav Palyamukodtetesi Zrt. – Veroce · **88** · 🆕
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Mav Palyamukodtetesi Zrt. – Vacratot · **88** · 🆕
 - [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Mav Palyamukodtetesi Zrt. – Tokod · **88** · 🆕
 - [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Schaeffler – Debrecen · **78** · 🆕
 - [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Thermo Fisher Scientific – Hungary · **72** · 🆕
-- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
-- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Budapest · **77** · 🆕
-- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
-- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Medical Egeszsegcentrum Kft. – Hatvan · **83** · 🆕
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -29,11 +24,12 @@ Haszno Score: **82**/100
 
 - [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **82**
 
-## Action Gérontologique (1)
+## Action Gérontologique (2)
 
-Haszno Score: **55**/100
+Haszno Score: **58**/100
 
-- [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **55**
+- [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **58**
+- [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **58**
 
 ## Adecco Kft. (2)
 
@@ -69,9 +65,9 @@ Haszno Score: **68**/100
 
 ## Birjáni Önkormányzat (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [falugondnok (tartósan távol lévő közalkalmazott helyettesítésére)](https://haszno.com/hu/allasok/kulso/575275) – Birján · **83**
+- [falugondnok (tartósan távol lévő közalkalmazott helyettesítésére)](https://haszno.com/hu/allasok/kulso/575275) – Birján · **81**
 
 ## Bkk Zrt. (6)
 
@@ -121,6 +117,12 @@ Haszno Score: **78**/100
 
 - [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Szentgyorgyvolgy · **78**
 
+## Budapest Főváros XIV. Kerület Zuglói Polgármesteri Hivatal (1)
+
+Haszno Score: **85**/100
+
+- [aljegyző](https://haszno.com/hu/allasok/kulso/710006) – Budapest · **85**
+
 ## Budapesti Módszertani Szociális Központ és Intézményei (1)
 
 Haszno Score: **80**/100
@@ -162,7 +164,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **77**/100
 
-- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **77** · 🆕
+- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **77**
 
 ## Darwin Recruitment (1)
 
@@ -176,6 +178,12 @@ Haszno Score: **80**/100
 
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **77**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **82**
+
+## Deutsche Telekom (1)
+
+Haszno Score: **69**/100
+
+- [Aktuelle Jobangebote weltweit](https://haszno.com/hu/allasok/kulso/710020) – Budapest · **69**
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (22)
 
@@ -267,9 +275,9 @@ Haszno Score: **75**/100
 
 ## Gondozási Központ Szentendre (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [konyhás-ebédosztó](https://haszno.com/hu/allasok/kulso/575287) – Szentendre · **75**
+- [konyhás-ebédosztó](https://haszno.com/hu/allasok/kulso/575287) – Szentendre · **73**
 
 ## Grafton Recruitment (2)
 
@@ -292,15 +300,15 @@ Haszno Score: **75**/100
 
 ## Győri Tankerületi Központ (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **82**
+- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **80**
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (1)
 
 Haszno Score: **81**/100
 
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **81** · 🆕
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **81**
 
 ## Howmet Aerospace (1)
 
@@ -318,9 +326,9 @@ Haszno Score: **78**/100
 
 ## Intézmény- és Piacfenntartó Szervezet (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Piacfelügyelő](https://haszno.com/hu/allasok/kulso/575284) – Kecskemét · **70**
+- [Piacfelügyelő](https://haszno.com/hu/allasok/kulso/575284) – Kecskemét · **68**
 
 ## Jobmate (1)
 
@@ -404,15 +412,21 @@ Haszno Score: **77**/100
 
 Haszno Score: **83**/100
 
-- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Hatvan · **83** · 🆕
-- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Hatvan · **83** · 🆕
-- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Hatvan · **83** · 🆕
+- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Hatvan · **83**
+- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Hatvan · **83**
+- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Hatvan · **83**
 
 ## Mercedes-Benz Group (1)
 
 Haszno Score: **80**/100
 
 - [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/687709) – Kecskemét · **80**
+
+## Mercedes-Benz Manufacturing Hungary Kft. (1)
+
+Haszno Score: **84**/100
+
+- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/710594) – Greater Kecskemet Area · **84**
 
 ## Mind-Diák Iskolaszövetkezet (9)
 
@@ -568,9 +582,9 @@ Haszno Score: **78**/100
 
 ## Tamási Tankerületi Központ (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [kisegítő dolgozó](https://haszno.com/hu/allasok/kulso/575272) – Iregszemcse · **67**
+- [kisegítő dolgozó](https://haszno.com/hu/allasok/kulso/575272) – Iregszemcse · **65**
 
 ## Tessero (1)
 
@@ -592,9 +606,9 @@ Haszno Score: **72**/100
 
 ## Tiszasas Községi Önkormányzat (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Család- és Gyermekjóléti Szolgálat](https://haszno.com/hu/allasok/kulso/575278) – Tiszasas · **78**
+- [Család- és Gyermekjóléti Szolgálat](https://haszno.com/hu/allasok/kulso/575278) – Tiszasas · **76**
 
 ## TRIDELTA CAMPUS HERMSDORF (2)
 

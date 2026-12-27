@@ -46,11 +46,11 @@ Haszno Score: **71**/100
 
 ## GitLab (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Enterprise Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/688787) – South Korea · remote · **83**
 - [Senior Regional Marketing Manager](https://haszno.com/hu/allasok/kulso/688785) – South Korea · remote · **81**
-- [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – South Korea · remote · **83**
+- [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – South Korea · remote · **78**
 - [Senior Solutions Architect (South Korea)](https://haszno.com/hu/allasok/kulso/537543) – South Korea · remote · **78**
 
 ## Google (1)

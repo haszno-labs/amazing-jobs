@@ -56,9 +56,9 @@ Haszno Score: **79**/100
 
 ## Exact Forestall s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Kontrola kvality v Zlatých Moravciach - 11€ / hodina](https://haszno.com/hu/allasok/kulso/592153) – Zlaté Moravce · **77**
+- [Kontrola kvality v Zlatých Moravciach - 11€ / hodina](https://haszno.com/hu/allasok/kulso/592153) – Zlaté Moravce · **73**
 
 ## FENESTRA Sk, spol. s r.o. (2)
 
@@ -69,9 +69,9 @@ Haszno Score: **70**/100
 
 ## JZPVK - Company s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Projektový manažér – príprava stavieb, rozpočty a tendre](https://haszno.com/hu/allasok/kulso/574679) – Zlaté Moravce · **77**
+- [Projektový manažér – príprava stavieb, rozpočty a tendre](https://haszno.com/hu/allasok/kulso/574679) – Zlaté Moravce · **74**
 
 ## KTL ZM a.s. (1)
 

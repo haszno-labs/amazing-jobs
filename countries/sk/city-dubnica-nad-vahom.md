@@ -1,16 +1,16 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-78 open jobs · 39 companies · Haszno Score 73/100
+78 open jobs · 39 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## APIS Plastic Slovakia s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
-- [Mechanik/ka, údržbár/ka](https://haszno.com/hu/allasok/kulso/592546) – Dubnica nad Váhom · **77**
-- [Nastavovač/ka vstrekolisov 3 zmeny](https://haszno.com/hu/allasok/kulso/592334) – Dubnica nad Váhom · **77**
-- [IT programátor (m/ž)](https://haszno.com/hu/allasok/kulso/592330) – Dubnica nad Váhom · **79**
+- [Mechanik/ka, údržbár/ka](https://haszno.com/hu/allasok/kulso/592546) – Dubnica nad Váhom · **73**
+- [Nastavovač/ka vstrekolisov 3 zmeny](https://haszno.com/hu/allasok/kulso/592334) – Dubnica nad Váhom · **73**
+- [IT programátor (m/ž)](https://haszno.com/hu/allasok/kulso/592330) – Dubnica nad Váhom · **75**
 
 ## B&amp;T Partners s.r.o. (1)
 
@@ -66,9 +66,9 @@ Haszno Score: **77**/100
 
 ## Danfoss Power Solutions a.s. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/592346) – Dubnica nad Váhom · **79**
+- [Špecialista/Špecialistka pre medzinárodný obchod a colnú oblasť](https://haszno.com/hu/allasok/kulso/592346) – Dubnica nad Váhom · **75**
 - [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/590466) – Dubnica nad Váhom · **79**
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
@@ -142,10 +142,10 @@ Haszno Score: **71**/100
 
 ## LEONI Wiring Systems Slovakia, spol. s r.o. (4)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Expert/ka Components Designer/ka (m/ž)](https://haszno.com/hu/allasok/kulso/592223) – Dubnica nad Váhom · **69**
-- [Components Designer/ka (m/ž)](https://haszno.com/hu/allasok/kulso/592222) – Dubnica nad Váhom · **69**
+- [Expert/ka Components Designer/ka (m/ž)](https://haszno.com/hu/allasok/kulso/592223) – Dubnica nad Váhom · **65**
+- [Components Designer/ka (m/ž)](https://haszno.com/hu/allasok/kulso/592222) – Dubnica nad Váhom · **65**
 - [Účtovník / Účtovníčka (m/f/d)](https://haszno.com/hu/allasok/kulso/579138) – Dubnica nad Váhom · **67**
 - [Purchasing Master Data Administration (m/f/d)](https://haszno.com/hu/allasok/kulso/575731) – Dubnica nad Váhom · **71**
 

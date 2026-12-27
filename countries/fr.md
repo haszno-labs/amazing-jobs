@@ -1,11 +1,20 @@
 # France – Franciaország
 
-703 open jobs · 91 companies · Haszno Score 74/100 · 🆕 26 new in 24 h
+714 open jobs · 91 companies · Haszno Score 74/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
+- [Collection Group Manager – Men's Leather Goods &amp;…](https://haszno.com/hu/allasok/kulso/710136) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
+- [STAGE-E-commerce Experience Project Assistant- Septembre…](https://haszno.com/hu/allasok/kulso/710137) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [STAGE– Assistant(e) Direction Financière Division Montres &amp;…](https://haszno.com/hu/allasok/kulso/710138) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
+- [CDD - Senior Global Paid Media Manager - F/H](https://haszno.com/hu/allasok/kulso/710139) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [CDI - Responsable Sécurité Incendie (F/H) - Le Bon Marché](https://haszno.com/hu/allasok/kulso/710140) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
+- [Stage - Assistant(e) Chef.fe de Projet Data Science (F/H) –…](https://haszno.com/hu/allasok/kulso/710141) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
+- [Manager des Ventes (F/H) - Coulommiers - CDI 35H](https://haszno.com/hu/allasok/kulso/710142) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
+- [Stage – Assistant.e Chef.fe de Produit Beauté (F/H) –…](https://haszno.com/hu/allasok/kulso/710143) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
+- [Stage – Assistant.e Chef.fe de Produit Parfum (F/H) –…](https://haszno.com/hu/allasok/kulso/710144) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
 - [Senior AI Architect – Journey Management &amp; AI](https://haszno.com/hu/allasok/kulso/707433) – Genesys – France · **75** · 🆕
 - [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – SEIDOR – France · **77** · 🆕
 - [Mandataire en assurance H/F](https://haszno.com/hu/allasok/kulso/707517) – Skiill – France · **73** · 🆕
@@ -28,10 +37,6 @@
 - [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – Mozilla – France · remote · **78** · 🆕
 - [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/686449) – RMT Labs – Franta · remote · **72** · 🆕
 - [Lead Back-End Developer (Python / Django)](https://haszno.com/hu/allasok/kulso/687819) – Remote Labs SRL – Franta · **82** · 🆕
-- [Chef de projet évènementiel stagiaire F/H](https://haszno.com/hu/allasok/kulso/683055) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- [Stage - Assistant.e Approvisionnements (F/H)](https://haszno.com/hu/allasok/kulso/683056) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- [INTERNSHIP – IMAGE ASSISTANT (F/H/X) - APRIL 2027](https://haszno.com/hu/allasok/kulso/683057) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
-- [Stage – Assistant(e) Développement PAP Broderie(F/H) Mars…](https://haszno.com/hu/allasok/kulso/683058) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 
 ## Accenture France (1)
 
@@ -138,9 +143,9 @@ Haszno Score: **65**/100
 
 ## BIOCODEX (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **67**
+- [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **65**
 - [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **57**
 
 ## BJAK (1)
@@ -188,10 +193,10 @@ Haszno Score: **82**/100
 
 ## Dataiku (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/459847) – France · remote · **73**
-- [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/422666) – France · remote · **75**
+- [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/422666) – France · remote · **70**
 
 ## Deloitte (2)
 
@@ -399,10 +404,21 @@ Haszno Score: **74**/100
 - [Strategic Account Manager – Enterprise Hospitality (Lyon)](https://haszno.com/hu/allasok/kulso/435185) – France · remote · **75**
 - [Field Account Executive](https://haszno.com/hu/allasok/kulso/426971) – France · remote · **73**
 
-## LVMH Moët Hennessy Louis Vuitton SE (185)
+## LVMH Moët Hennessy Louis Vuitton SE (196)
 
 Haszno Score: **81**/100
 
+- [Stock Control Administrator - H/F](https://haszno.com/hu/allasok/kulso/710151) – Franta · **84**
+- [Stage – Assistant.e Chef.fe de Produit Parfum (F/H) –…](https://haszno.com/hu/allasok/kulso/710144) – Franta · **82** · 🆕
+- [Stage – Assistant.e Chef.fe de Produit Beauté (F/H) –…](https://haszno.com/hu/allasok/kulso/710143) – Franta · **82** · 🆕
+- [Manager des Ventes (F/H) - Coulommiers - CDI 35H](https://haszno.com/hu/allasok/kulso/710142) – Franta · **82** · 🆕
+- [Stage - Assistant(e) Chef.fe de Projet Data Science (F/H) –…](https://haszno.com/hu/allasok/kulso/710141) – Franta · **82** · 🆕
+- [CDI - Responsable Sécurité Incendie (F/H) - Le Bon Marché](https://haszno.com/hu/allasok/kulso/710140) – Franta · **84** · 🆕
+- [CDD - Senior Global Paid Media Manager - F/H](https://haszno.com/hu/allasok/kulso/710139) – Franta · **84** · 🆕
+- [STAGE– Assistant(e) Direction Financière Division Montres &amp;…](https://haszno.com/hu/allasok/kulso/710138) – Franta · **82** · 🆕
+- [STAGE-E-commerce Experience Project Assistant- Septembre…](https://haszno.com/hu/allasok/kulso/710137) – Franta · **84** · 🆕
+- [Collection Group Manager – Men's Leather Goods &amp;…](https://haszno.com/hu/allasok/kulso/710136) – Franta · **82** · 🆕
+- [DISTRIBUTION PLANNER EME - TEMPORARY (JANUARY– JUNE 2027) /…](https://haszno.com/hu/allasok/kulso/710128) – Franta · **79**
 - [Juriste senior (F/H)](https://haszno.com/hu/allasok/kulso/683113) – Franta · **84**
 - [Responsable du pilotage opérationnel – Transformation…](https://haszno.com/hu/allasok/kulso/683112) – Franta · **82**
 - [CDD - Architecte Pôle Nouveaux Projets - Samaritaine– F/H](https://haszno.com/hu/allasok/kulso/683111) – Franta · **84**
@@ -421,10 +437,10 @@ Haszno Score: **81**/100
 - [Head of Marketing EMEA](https://haszno.com/hu/allasok/kulso/683098) – Franta · **84**
 - [Stage – Assistant.e Chef.fe de Produit Joaillerie (F/H) –…](https://haszno.com/hu/allasok/kulso/683079) – Franta · **82**
 - [Stage Assistant.e Merchandising EMEA - Joaillerie &amp;…](https://haszno.com/hu/allasok/kulso/683078) – Franta · **82**
-- [Stage – Assistant(e) Développement PAP Broderie(F/H) Mars…](https://haszno.com/hu/allasok/kulso/683058) – Franta · **84** · 🆕
-- [INTERNSHIP – IMAGE ASSISTANT (F/H/X) - APRIL 2027](https://haszno.com/hu/allasok/kulso/683057) – Franta · **86** · 🆕
-- [Stage - Assistant.e Approvisionnements (F/H)](https://haszno.com/hu/allasok/kulso/683056) – Franta · **84** · 🆕
-- [Chef de projet évènementiel stagiaire F/H](https://haszno.com/hu/allasok/kulso/683055) – Franta · **84** · 🆕
+- [Stage – Assistant(e) Développement PAP Broderie(F/H) Mars…](https://haszno.com/hu/allasok/kulso/683058) – Franta · **84**
+- [INTERNSHIP – IMAGE ASSISTANT (F/H/X) - APRIL 2027](https://haszno.com/hu/allasok/kulso/683057) – Franta · **86**
+- [Stage - Assistant.e Approvisionnements (F/H)](https://haszno.com/hu/allasok/kulso/683056) – Franta · **84**
+- [Chef de projet évènementiel stagiaire F/H](https://haszno.com/hu/allasok/kulso/683055) – Franta · **84**
 - [Stage - Management de la Qualité Fournisseurs – Division…](https://haszno.com/hu/allasok/kulso/622105) – Franta · **77**
 - [Stage - Assistant·e Chef·fe de projet Omnichannel…](https://haszno.com/hu/allasok/kulso/622104) – Franta · **79**
 - [Stage - Assistant·e Chef·fe de projet Omni-Retail &amp; CRM -…](https://haszno.com/hu/allasok/kulso/622103) – Franta · **79**
@@ -621,9 +637,9 @@ Haszno Score: **70**/100
 
 ## Mirakl (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Agent Builder](https://haszno.com/hu/allasok/kulso/595888) – Paris, Île-de-France, France · **69**
+- [Agent Builder](https://haszno.com/hu/allasok/kulso/595888) – Paris, Île-de-France, France · **67**
 - [AI Engineer, Agentic Software Development](https://haszno.com/hu/allasok/kulso/558385) – Bordeaux, Nouvelle-Aquitaine, France · **65**
 - [Agent Builder](https://haszno.com/hu/allasok/kulso/558381) – Bordeaux, Nouvelle-Aquitaine, France · **67**
 
@@ -928,8 +944,8 @@ Haszno Score: **72**/100
 - [Stage - Chargé de recrutement et de projets RH F/H](https://haszno.com/hu/allasok/kulso/544733) – Franta · **74**
 - [Stage - Chargé de projets Marketing Digital &amp; IA Générative…](https://haszno.com/hu/allasok/kulso/544732) – Franta · **72**
 - [Stage 4/6 mois - Chargé de projet Automatisation et DevOps…](https://haszno.com/hu/allasok/kulso/544731) – Franta · **72**
-- [Consultant Manager - Excellence Omnicanale F/H](https://haszno.com/hu/allasok/kulso/543784) – Franta · **74**
-- [CDD Conducteur travaux – Chargé d'affaires F/H](https://haszno.com/hu/allasok/kulso/543777) – Franta · **74**
+- [Consultant Manager - Excellence Omnicanale F/H](https://haszno.com/hu/allasok/kulso/543784) – Franta · **72**
+- [CDD Conducteur travaux – Chargé d'affaires F/H](https://haszno.com/hu/allasok/kulso/543777) – Franta · **72**
 - [Stage F/H — Analyse de l'évolution des logiciels et de…](https://haszno.com/hu/allasok/kulso/543366) – Franta · **74**
 
 ## Palo Alto Networks (2)
@@ -1083,11 +1099,11 @@ Haszno Score: **73**/100
 
 ## Skillbourg (11)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/621480) – Franta · remote · **73**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/621479) – Franta · remote · **73**
-- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/543785) – Franta · remote · **72**
+- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/543785) – Franta · remote · **70**
 - [Assistant administratif Senior (H/F)](https://haszno.com/hu/allasok/kulso/543593) – Franta · **74**
 - [Office Manager confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543592) – Franta · remote · **72**
 - [Assistant administratif confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543364) – Franta · remote · **72**
@@ -1167,11 +1183,11 @@ Haszno Score: **65**/100
 
 ## Welo Global (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – France · remote · **81**
 - [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – France · remote · **63**
-- [MSR Project - French (France) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508433) – France · remote · **79**
+- [MSR Project - French (France) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508433) – France · remote · **74**
 
 ## Welocalize (1)
 

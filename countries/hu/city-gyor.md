@@ -1,13 +1,12 @@
 # Győr · Hungary – Magyarország
 
-70 open jobs · 50 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+70 open jobs · 50 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – DS Smith – Győr · **80** · 🆕
-- [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Mind-Diák Iskolaszövetkezet – Győr · **88** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -157,11 +156,11 @@ Haszno Score: **85**/100
 
 ## Győri Tankerületi Központ (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **82**
 - [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **72**
-- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **82**
+- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **80**
 
 ## Harmonia Alapfoku Muveszeti Iskola (3)
 
@@ -257,7 +256,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **81**/100
 
-- [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Győr · **88** · 🆕
+- [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Győr · **88**
 - [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/564024) – Győr · **77**
 - [Műszaki ügyintéző - diákmunka](https://haszno.com/hu/allasok/kulso/507707) – Győr · **78**
 

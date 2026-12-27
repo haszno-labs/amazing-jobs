@@ -1,17 +1,15 @@
 # Italy – Olaszország
 
-4,178 open jobs · 1,090 companies · Haszno Score 66/100 · 🆕 4 new in 24 h
+4,178 open jobs · 1,090 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707410) – Mindrift – Italy · **77** · 🆕
 - [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/697262) – Checkmarx – Italy · **70** · 🆕
-- [Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/686446) – Adecco Talent Attraction – provincia di Milano · **74** · 🆕
-- [ADDETT\* TINTURA](https://haszno.com/hu/allasok/kulso/686445) – Gi Group SpA Filiale di Biella – provincia di Biella · **64** · 🆕
 
 ## AB Lavoro (12)
 
@@ -280,7 +278,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **72**/100
 
-- [Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/686446) – provincia di Milano · **74** · 🆕
+- [Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/686446) – provincia di Milano · **74**
 - [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/641921) – provincia di Lucca · **62**
 - [Montatore meccanico – Categorie protette (art. 1 / art. 18 L. 68/99)](https://haszno.com/hu/allasok/kulso/636639) – provincia di Roma · **76**
 - [Add. alla sistemazione pezzi su telai](https://haszno.com/hu/allasok/kulso/636638) – provincia di Chieti · **76**
@@ -1104,7 +1102,7 @@ Haszno Score: **60**/100
 
 ## Ajax Systems (7)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Italy · remote · **82**
 - [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Italy · remote · **82**
@@ -1112,7 +1110,7 @@ Haszno Score: **79**/100
 - [Area Sales Manager Central Italy (Lazio and Abruzzo)](https://haszno.com/hu/allasok/kulso/516741) – Italy · remote · **80**
 - [Area Sales Manager (Toscana,Umbria and Marche)](https://haszno.com/hu/allasok/kulso/455605) – Italy · remote · **75**
 - [Area Sales Manager (Veneto and Sardinia)](https://haszno.com/hu/allasok/kulso/455603) – Italy · remote · **75**
-- [Channel Sales Manager North-Central Italy](https://haszno.com/hu/allasok/kulso/422667) – Italy · remote · **75**
+- [Channel Sales Manager North-Central Italy](https://haszno.com/hu/allasok/kulso/422667) – Italy · remote · **70**
 
 ## Akamai Technologies (1)
 
@@ -2939,7 +2937,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **67**/100
 
-- [ADDETT\* TINTURA](https://haszno.com/hu/allasok/kulso/686445) – provincia di Biella · **64** · 🆕
+- [ADDETT\* TINTURA](https://haszno.com/hu/allasok/kulso/686445) – provincia di Biella · **64**
 - [addetto all'imbottigliamento](https://haszno.com/hu/allasok/kulso/555412) – provincia di Biella · **72**
 - [ADDETTA/ADDETTO MENSA\_PART TIME 15 ORE](https://haszno.com/hu/allasok/kulso/545168) – provincia di Biella · **62**
 - [AIUTO CUOCO/AIUTO CUOCA\_PART TIME\_20ORE](https://haszno.com/hu/allasok/kulso/544750) – provincia di Biella · **62**
@@ -3430,9 +3428,9 @@ Haszno Score: **65**/100
 
 ## Gi Group SpA Filiale di Palazzolo sull'Oglio (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [SERRAMENTISTA](https://haszno.com/hu/allasok/kulso/542029) – provincia di Brescia · **59**
+- [SERRAMENTISTA](https://haszno.com/hu/allasok/kulso/542029) – provincia di Brescia · **57**
 
 ## Gi Group SpA Filiale di Parma Mentana (4)
 
@@ -5809,9 +5807,9 @@ Haszno Score: **73**/100
 
 ## Nearform (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/422650) – Italy · remote · **73**
+- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/422650) – Italy · remote · **68**
 
 ## Negri &amp; Associati (1)
 

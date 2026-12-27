@@ -488,16 +488,16 @@ Haszno Score: **75**/100
 
 ## TECHNICKÁ INŠPEKCIA (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Inšpektor/inšpektorka elektrických zariadení - pracovisko Košice](https://haszno.com/hu/allasok/kulso/592284) – Prešovský kraj, Košický kraj · **69**
+- [Inšpektor/inšpektorka elektrických zariadení - pracovisko Košice](https://haszno.com/hu/allasok/kulso/592284) – Prešovský kraj, Košický kraj · **65**
 - [Inšpektor/inšpektorka zdvíhacích zariadení - pracovisko Košice](https://haszno.com/hu/allasok/kulso/585190) – Prešovský kraj, Košický kraj · **69**
 
 ## THG Elektro s. r. o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Strojník rýpadiel](https://haszno.com/hu/allasok/kulso/592531) – Košický kraj · **69**
+- [Strojník rýpadiel](https://haszno.com/hu/allasok/kulso/592531) – Košický kraj · **65**
 - [Referent dopravy](https://haszno.com/hu/allasok/kulso/587936) – Košický kraj · **69**
 
 ## TRANSFER \| Personálna agentúra (4)
@@ -541,9 +541,9 @@ Haszno Score: **82**/100
 
 ## VENDING, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Obsluha predajných (kávových a snackových) automatov pre Košice a Trebišov](https://haszno.com/hu/allasok/kulso/592243) – Košický kraj · **77**
+- [Obsluha predajných (kávových a snackových) automatov pre Košice a Trebišov](https://haszno.com/hu/allasok/kulso/592243) – Košický kraj · **73**
 
 ## VIJOFEL group s.r.o. (1)
 

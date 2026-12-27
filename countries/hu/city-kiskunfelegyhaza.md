@@ -1,6 +1,6 @@
 # Kiskunfélegyháza · Hungary – Magyarország
 
-15 open jobs · 10 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+15 open jobs · 10 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -62,10 +62,10 @@ Haszno Score: **73**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/532504) – Kiskunfélegyháza · **80**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532418) – Kiskunfélegyháza · **80**
+- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/532504) – Kiskunfélegyháza · **78**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/532418) – Kiskunfélegyháza · **78**
 
 ## WHC Diák Iskolaszövetkezet (1)
 

@@ -23,9 +23,9 @@ Haszno Score: **60**/100
 
 ## Armada (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Customer Engineer Middle East, Oil &amp; Gas](https://haszno.com/hu/allasok/kulso/468478) – United Arab Emirates · remote · **73**
+- [Senior Customer Engineer Middle East, Oil &amp; Gas](https://haszno.com/hu/allasok/kulso/468478) – United Arab Emirates · remote · **68**
 
 ## Bain &amp; Company (1)
 
@@ -79,9 +79,9 @@ Haszno Score: **71**/100
 
 ## DataRobot (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **76**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **74**
 
 ## Duncan &amp; Ross (2)
 

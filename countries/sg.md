@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-72 open jobs · 48 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+72 open jobs · 48 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -102,10 +102,10 @@ Haszno Score: **76**/100
 
 ## GitLab (3)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **83**
-- [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – Singapore · remote · **83**
+- [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – Singapore · remote · **78**
 - [Customer Success Engineer, Singapore](https://haszno.com/hu/allasok/kulso/533428) – Singapore · remote · **76**
 
 ## GovTech Singapore (2)
@@ -130,9 +130,9 @@ Haszno Score: **69**/100
 
 ## Higgsfield (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Strategic Account Executive, Singapore — Advertising and Entertainment](https://haszno.com/hu/allasok/kulso/460070) – Singapore · remote · **69**
+- [Strategic Account Executive, Singapore — Advertising and Entertainment](https://haszno.com/hu/allasok/kulso/460070) – Singapore · remote · **64**
 
 ## HubSpot (1)
 
@@ -196,9 +196,9 @@ Haszno Score: **72**/100
 
 ## OKX (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior/Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/619574) – Singapore · **68**
+- [Senior/Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/619574) – Singapore · **66**
 
 ## Orca-AI (1)
 

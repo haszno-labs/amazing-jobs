@@ -1,13 +1,12 @@
 # Nyíregyháza · Hungary – Magyarország
 
-39 open jobs · 26 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+39 open jobs · 26 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Back Office és adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/703639) – Axpel Composite Hungary Kft. – Nyíregyháza · **86** · 🆕
-- [HR gyakornok – Nyíregyháza](https://haszno.com/hu/allasok/kulso/709961) – Mind-Diák Iskolaszövetkezet – Nyíregyháza · **88** · 🆕
 
 ## Aktual Bau Kft. (1)
 
@@ -96,7 +95,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [HR gyakornok – Nyíregyháza](https://haszno.com/hu/allasok/kulso/709961) – Nyíregyháza · **88** · 🆕
+- [HR gyakornok – Nyíregyháza](https://haszno.com/hu/allasok/kulso/709961) – Nyíregyháza · **88**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/559956) – Nyíregyháza · **77**
 
 ## MVM Csoport (1)

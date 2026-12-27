@@ -2401,10 +2401,10 @@ Haszno Score: **74**/100
 
 ## Welo Global (2)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [MSR Project - English (United Kingdom) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508435) – United Kingdom · remote · **79**
-- [MSR Project - English (United Kingdom) Quality Control](https://haszno.com/hu/allasok/kulso/508434) – United Kingdom · remote · **79**
+- [MSR Project - English (United Kingdom) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508435) – United Kingdom · remote · **74**
+- [MSR Project - English (United Kingdom) Quality Control](https://haszno.com/hu/allasok/kulso/508434) – United Kingdom · remote · **74**
 
 ## Wesleyan (2)
 

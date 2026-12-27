@@ -181,9 +181,9 @@ Haszno Score: **78**/100
 
 ## Perform (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/567326) – Lima, Peru · remote · **71**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/567326) – Lima, Peru · remote · **69**
 
 ## Publicis Groupe (3)
 

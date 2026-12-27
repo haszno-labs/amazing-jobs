@@ -1,12 +1,8 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-26 open jobs · 24 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+26 open jobs · 24 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Le Sorelle Kereskedelmi és Szolgáltató Bt. – Hungary · **73** · 🆕
 
 ## Ad Novas Tanacsado Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -90,7 +86,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Hungary · **73** · 🆕
+- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Hungary · **73**
 
 ## Lidea Hungary Kft. (1)
 

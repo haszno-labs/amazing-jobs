@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,803 open jobs · 6,820 companies · Haszno Score 72/100 · 🆕 298 new in 24 h
+9,803 open jobs · 6,820 companies · Haszno Score 72/100 · 🆕 288 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,14 +8,14 @@
 
 ## Solace (7)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Head of Strategic Partnerships](https://haszno.com/hu/allasok/kulso/706473) – United States · remote · **76** · 🆕
 - [Analytics Engineer](https://haszno.com/hu/allasok/kulso/706468) – United States · remote · **78** · 🆕
-- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/591376) – United States · remote · **80**
-- [Product Counsel](https://haszno.com/hu/allasok/kulso/591372) – United States · remote · **78**
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/591369) – United States · remote · **78**
-- [Compliance Program Manager](https://haszno.com/hu/allasok/kulso/591368) – United States · remote · **78**
+- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/591376) – United States · remote · **75**
+- [Product Counsel](https://haszno.com/hu/allasok/kulso/591372) – United States · remote · **73**
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/591369) – United States · remote · **73**
+- [Compliance Program Manager](https://haszno.com/hu/allasok/kulso/591368) – United States · remote · **73**
 - [Telehealth Physician](https://haszno.com/hu/allasok/kulso/573059) – United States · remote · **73**
 
 ## Solairus Aviation (1)
@@ -711,7 +711,7 @@ Haszno Score: **79**/100
 
 ## StackAdapt (10)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Lead Sales Engineer](https://haszno.com/hu/allasok/kulso/675103) – United States · remote · **78**
 - [Director, Data Partnerships](https://haszno.com/hu/allasok/kulso/537592) – United States · remote · **75**
@@ -721,8 +721,8 @@ Haszno Score: **74**/100
 - [Account Manager, PNW](https://haszno.com/hu/allasok/kulso/504376) – United States · remote · **71**
 - [Account Executive - New York](https://haszno.com/hu/allasok/kulso/472549) – United States · remote · **75**
 - [Account Executive - Southwest](https://haszno.com/hu/allasok/kulso/472545) – United States · remote · **75**
-- [Director, Client Analytics Partnerships](https://haszno.com/hu/allasok/kulso/468475) – United States · remote · **69**
-- [Director, Agency Development](https://haszno.com/hu/allasok/kulso/468473) – United States · remote · **75**
+- [Director, Client Analytics Partnerships](https://haszno.com/hu/allasok/kulso/468475) – United States · remote · **64**
+- [Director, Agency Development](https://haszno.com/hu/allasok/kulso/468473) – United States · remote · **70**
 
 ## Stacy Burton Farms (1)
 
@@ -1921,9 +1921,9 @@ Haszno Score: **77**/100
 
 ## Tala (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Manager, Machine Learning Engineering](https://haszno.com/hu/allasok/kulso/602413) – United States · remote · **80**
+- [Manager, Machine Learning Engineering](https://haszno.com/hu/allasok/kulso/602413) – United States · remote · **75**
 
 ## Talent Leverage (1)
 
@@ -2193,9 +2193,9 @@ Haszno Score: **65**/100
 
 ## Ted Kautzman (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Range Livestock Herder](https://haszno.com/hu/allasok/kulso/699859) – Capitol, MT · **73**
+- [Range Livestock Herder](https://haszno.com/hu/allasok/kulso/699859) – Capitol, MT · **71**
 
 ## Ted Kretschmann (1)
 
@@ -2308,10 +2308,10 @@ Haszno Score: **67**/100
 
 ## Tenable (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Commercial Territory Manager](https://haszno.com/hu/allasok/kulso/533467) – United States · remote · **75**
-- [Services Architect](https://haszno.com/hu/allasok/kulso/468465) – United States · remote · **71**
+- [Services Architect](https://haszno.com/hu/allasok/kulso/468465) – United States · remote · **66**
 
 ## Tendo (2)
 
@@ -3086,10 +3086,10 @@ Haszno Score: **68**/100
 
 ## Thriveworks (3)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://haszno.com/hu/allasok/kulso/602424) – United States · remote · **78**
-- [Part Time Remote Licensed Talk Therapist - Fee For Service](https://haszno.com/hu/allasok/kulso/602416) – United States · remote · **78**
+- [Part Time Remote Psychiatric Nurse Practitioner - Fee For Service](https://haszno.com/hu/allasok/kulso/602424) – United States · remote · **73**
+- [Part Time Remote Licensed Talk Therapist - Fee For Service](https://haszno.com/hu/allasok/kulso/602416) – United States · remote · **73**
 - [Director, Enterprise &amp; Partner Marketing](https://haszno.com/hu/allasok/kulso/525613) – United States · **66**
 
 ## Throne Labs (1)
@@ -4154,7 +4154,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Software Developer](https://haszno.com/hu/allasok/kulso/688757) – United States · remote · **78** · 🆕
+- [Software Developer](https://haszno.com/hu/allasok/kulso/688757) – United States · remote · **78**
 - [Computer and Information Systems Manager](https://haszno.com/hu/allasok/kulso/670315) – United States · remote · **78**
 
 ## Tucker Farms Partnership (1)
@@ -4894,9 +4894,9 @@ Haszno Score: **73**/100
 
 ## Van Beek Dairy (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [General Farm/Irrigation Worker](https://haszno.com/hu/allasok/kulso/699858) – Jerome, ID · **64**
+- [General Farm/Irrigation Worker](https://haszno.com/hu/allasok/kulso/699858) – Jerome, ID · **62**
 
 ## Van Buren Farms II (1)
 
@@ -5419,10 +5419,10 @@ Haszno Score: **67**/100
 
 ## Vonage (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Enterprise Account Director, New Business (API/CPaaS)](https://haszno.com/hu/allasok/kulso/468480) – United States · remote · **73**
-- [Mid-Market Account Executive, New Business (API/CPaaS)](https://haszno.com/hu/allasok/kulso/468479) – United States · remote · **71**
+- [Enterprise Account Director, New Business (API/CPaaS)](https://haszno.com/hu/allasok/kulso/468480) – United States · remote · **68**
+- [Mid-Market Account Executive, New Business (API/CPaaS)](https://haszno.com/hu/allasok/kulso/468479) – United States · remote · **66**
 
 ## Voting Rights Lab (1)
 
@@ -6882,7 +6882,7 @@ Haszno Score: **74**/100
 Haszno Score: **75**/100
 
 - [Manager, Technical Account Management](https://haszno.com/hu/allasok/kulso/662013) – United States · **77**
-- [Associate Director, B2B Strategy](https://haszno.com/hu/allasok/kulso/602421) – United States · remote · **82**
+- [Associate Director, B2B Strategy](https://haszno.com/hu/allasok/kulso/602421) – United States · remote · **77**
 - [Director, Paid Search](https://haszno.com/hu/allasok/kulso/573002) – United States · remote · **73**
 - [Senior Manager, Paid Search B2B](https://haszno.com/hu/allasok/kulso/572994) – United States · remote · **73**
 - [Senior Director, B2B Media Strategy](https://haszno.com/hu/allasok/kulso/572990) – United States · remote · **73**

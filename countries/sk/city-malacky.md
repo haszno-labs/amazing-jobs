@@ -27,9 +27,9 @@ Haszno Score: **75**/100
 
 ## AUTO-ŠENY s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Automechanik/automechanička](https://haszno.com/hu/allasok/kulso/579304) – Priemyselná 5353, Malacky · **72**
+- [Automechanik/automechanička](https://haszno.com/hu/allasok/kulso/579304) – Priemyselná 5353, Malacky · **68**
 
 ## AVA Trade, s. r. o. (1)
 

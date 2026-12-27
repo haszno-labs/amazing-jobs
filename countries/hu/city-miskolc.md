@@ -1,12 +1,8 @@
 # Miskolc · Hungary – Magyarország
 
-70 open jobs · 32 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
+70 open jobs · 32 companies · Haszno Score 81/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola – Miskolc · **81** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -64,9 +60,9 @@ Haszno Score: **83**/100
 
 ## Dauch (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Mechanikus karbantartó technikus](https://haszno.com/hu/allasok/kulso/594494) – Miskolc · **72**
+- [Mechanikus karbantartó technikus](https://haszno.com/hu/allasok/kulso/594494) – Miskolc · **70**
 
 ## Deichmann (1)
 
@@ -90,7 +86,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **81**/100
 
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **81** · 🆕
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **81**
 - [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **81**
 - [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **81**
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **81**

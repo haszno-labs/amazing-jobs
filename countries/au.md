@@ -362,9 +362,9 @@ Haszno Score: **68**/100
 
 ## StackAdapt (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – Australia · remote · **76**
+- [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – Australia · remote · **71**
 
 ## Syneos Health India Private Limited (2)
 

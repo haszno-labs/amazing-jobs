@@ -197,9 +197,9 @@ Haszno Score: **65**/100
 
 ## RK Ademma s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/592211) – Ružomberok · **74**
+- [Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/592211) – Ružomberok · **70**
 
 ## RK SPIRIT, s.r.o. (1)
 

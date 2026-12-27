@@ -324,10 +324,10 @@ Haszno Score: **73**/100
 
 ## Instructure (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [CX Insights Analyst](https://haszno.com/hu/allasok/kulso/491943) – Mexico · remote · **76**
-- [Customer Service Operations Analyst](https://haszno.com/hu/allasok/kulso/460067) – Mexico · remote · **78**
+- [Customer Service Operations Analyst](https://haszno.com/hu/allasok/kulso/460067) – Mexico · remote · **73**
 
 ## Intagono (1)
 
@@ -367,10 +367,10 @@ Haszno Score: **70**/100
 
 ## Lingaro (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Scrum Master](https://haszno.com/hu/allasok/kulso/621159) – Mexico · remote · **78**
-- [Service Level Manager](https://haszno.com/hu/allasok/kulso/591387) – Mexico · remote · **82**
+- [Service Level Manager](https://haszno.com/hu/allasok/kulso/591387) – Mexico · remote · **77**
 
 ## MaxiSend (2)
 
@@ -461,9 +461,9 @@ Haszno Score: **70**/100
 
 ## Proper AI (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Accountant II - Mexico remote](https://haszno.com/hu/allasok/kulso/468476) – Mexico · remote · **69**
+- [Accountant II - Mexico remote](https://haszno.com/hu/allasok/kulso/468476) – Mexico · remote · **64**
 - [Accounting Manager - Mexico remote](https://haszno.com/hu/allasok/kulso/468461) – Mexico · remote · **73**
 - [General Accountant - Mexico remote](https://haszno.com/hu/allasok/kulso/468460) – Mexico · remote · **71**
 - [Senior Accountant - Mexico remote](https://haszno.com/hu/allasok/kulso/468458) – Mexico · remote · **71**

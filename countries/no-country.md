@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,708 open jobs · 740 companies · Haszno Score 74/100 · 🆕 71 new in 24 h
+1,710 open jobs · 741 companies · Haszno Score 74/100 · 🆕 69 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (71)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (69)
 
 - [Senior Software Engineer, AI/ML GenAI, Google Cloud AI](https://haszno.com/hu/allasok/kulso/708721) – Google – Kirkland, WA · **78** · 🆕
 - [Principal Software Engineer Agents for Good](https://haszno.com/hu/allasok/kulso/707608) – Blackbaud – Charleston, SC · remote · **76** · 🆕
@@ -46,7 +46,7 @@
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697409) – Mindrift – Jamaica · **77** · 🆕
 - [Lead, AI Engineer](https://haszno.com/hu/allasok/kulso/695455) – Bain &amp; Company – Atlanta, GA · **76** · 🆕
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/694919) – Deloitte – San Diego, CA · **78** · 🆕
-- … 31 more, marked 🆕 in the company list (all parts)
+- … 29 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -179,7 +179,7 @@ Haszno Score: **64**/100
 - [Data Analist Sourcing](https://haszno.com/hu/allasok/kulso/545462) · **64**
 - [Director Sales Retail Media Services](https://haszno.com/hu/allasok/kulso/545460) · **64**
 - [Stage Data Analist Sourcing Intelligence](https://haszno.com/hu/allasok/kulso/545455) · **64**
-- [Total Rewards Consultant](https://haszno.com/hu/allasok/kulso/544005) · **68**
+- [Total Rewards Consultant](https://haszno.com/hu/allasok/kulso/544005) · **66**
 
 ## Akademie der Kulturen NRW (1)
 
@@ -880,11 +880,11 @@ Haszno Score: **68**/100
 
 ## Capital One (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/675337) – McLean, VA · **80**
 - [AI Engineer 5 (Gen AI SDK\: Agentic AI, Guardrails, Evaluation)](https://haszno.com/hu/allasok/kulso/644696) – McLean, VA · **80**
-- [AI Engineer 5 (AI Foundations\: Evaluations and Agentic Workflows)](https://haszno.com/hu/allasok/kulso/594831) – McLean, VA · **80**
+- [AI Engineer 5 (AI Foundations\: Evaluations and Agentic Workflows)](https://haszno.com/hu/allasok/kulso/594831) – McLean, VA · **78**
 
 ## Capitole (1)
 
@@ -1380,11 +1380,12 @@ Haszno Score: **70**/100
 
 - [Account Executive](https://haszno.com/hu/allasok/kulso/489189) – Bahrain · **70**
 
-## Dell Technologies (1)
+## Dell Technologies (2)
 
-Haszno Score: **63**/100
+Haszno Score: **72**/100
 
-- [Senior Principal Software Engineer - Agentic AI Development-IT](https://haszno.com/hu/allasok/kulso/506575) · **63**
+- [Product and Solutions Specialist - AI Services Sales - Central &amp; Eastern Europe (CEE)](https://haszno.com/hu/allasok/kulso/711784) – Almaty, Kazakhstan · **78**
+- [Senior Principal Software Engineer - Agentic AI Development-IT](https://haszno.com/hu/allasok/kulso/506575) · **65**
 
 ## Deloitte (62)
 
@@ -1401,7 +1402,7 @@ Haszno Score: **78**/100
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/694919) – San Diego, CA · **78** · 🆕
 - [Manager, Product Engineering &amp; Development - Full-Stack Builder](https://haszno.com/hu/allasok/kulso/693694) – Greater St. John's Metropolitan Area · **78**
 - [Cyber Manager\: AI Security, Identity](https://haszno.com/hu/allasok/kulso/693686) – Las Vegas, NV · **78**
-- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/684189) – Miami, FL · **78** · 🆕
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/684189) – Miami, FL · **78**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/684188) – Denver, CO · **80**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/684187) – Miami, FL · **80**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/684186) – Miami-Fort Lauderdale Area · **80**
@@ -1788,9 +1789,9 @@ Haszno Score: **64**/100
 
 ## Fisher Phillips (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [AI Solutions &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/625552) – Atlanta, GA · **70**
+- [AI Solutions &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/625552) – Atlanta, GA · **68**
 
 ## FlavorCloud (1)
 
@@ -2239,6 +2240,12 @@ Haszno Score: **80**/100
 - [Vertriebscoach / Sales Coach für Handwerksunternehmer (m/w/d)](https://haszno.com/hu/allasok/kulso/622202) – Solingen · **80**
 - [Content Strategist &amp; Creator – Social Media (m/w/d)](https://haszno.com/hu/allasok/kulso/622200) – Solingen · **80**
 
+## Hyra (1)
+
+Haszno Score: **69**/100
+
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/711782) – Rotterdam and The Hague · **69**
+
 ## Hyre (1)
 
 Haszno Score: **68**/100
@@ -2330,7 +2337,7 @@ Haszno Score: **66**/100
 - [Internship\: AI adoption consultant](https://haszno.com/hu/allasok/kulso/545458) · **66**
 - [Product Owner – Operational Excellence \| Collections](https://haszno.com/hu/allasok/kulso/545456) · **64**
 - [Product Owner for Savings](https://haszno.com/hu/allasok/kulso/545304) · **64**
-- [Meewerkstage Marketing ING Private Banking](https://haszno.com/hu/allasok/kulso/543776) · **66**
+- [Meewerkstage Marketing ING Private Banking](https://haszno.com/hu/allasok/kulso/543776) · **64**
 
 ## Ingenieurbüro Fokus Versorgung GmbH (2)
 
@@ -2423,9 +2430,9 @@ Haszno Score: **82**/100
 
 ## Janus Henderson Investors (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/552213) – Denver, CO · **69**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/552213) – Denver, CO · **67**
 
 ## Jerry (1)
 
@@ -2639,10 +2646,10 @@ Haszno Score: **74**/100
 
 ## Kobie (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/643082) – Indianapolis, IN · remote · **78**
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/622111) – St. Petersburg, FL · remote · **73**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/622111) – St. Petersburg, FL · remote · **71**
 
 ## Kodland (3)
 
@@ -2771,10 +2778,10 @@ Haszno Score: **67**/100
 
 ## Lenovo (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/574938) – Morrisville, NC · **75**
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/539824) – Morrisville, NC · **80**
+- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/574938) – Morrisville, NC · **73**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/539824) – Morrisville, NC · **78**
 
 ## LichtBlick eMobility GmbH (1)
 
@@ -3424,10 +3431,10 @@ Haszno Score: **68**/100
 
 ## orcristtechnologies (2)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Data Platform Engineer](https://haszno.com/hu/allasok/kulso/533654) · **65**
-- [Software Engineer/Architect](https://haszno.com/hu/allasok/kulso/533653) · **63**
+- [Data Platform Engineer](https://haszno.com/hu/allasok/kulso/533654) · **63**
+- [Software Engineer/Architect](https://haszno.com/hu/allasok/kulso/533653) · **61**
 
 ## Orion (1)
 
@@ -4185,7 +4192,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **74**/100
 
-- [Core Account Executive - DACH](https://haszno.com/hu/allasok/kulso/689051) · **70** · 🆕
+- [Core Account Executive - DACH](https://haszno.com/hu/allasok/kulso/689051) · **70**
 - [Enterprise Core Sales Engineer - DACH](https://haszno.com/hu/allasok/kulso/679996) – Austria, Germany, Switzerland · **77**
 
 ## SAP (4)
@@ -4845,14 +4852,14 @@ Haszno Score: **64**/100
 - [Senior Data Engineer - Power Forecasting](https://haszno.com/hu/allasok/kulso/548496) · **64**
 - [Technisch Manager Greenfield](https://haszno.com/hu/allasok/kulso/544730) · **64**
 - [Contract Manager](https://haszno.com/hu/allasok/kulso/544729) · **64**
-- [Systems &amp; Markets Policy Advisor Transparency](https://haszno.com/hu/allasok/kulso/543772) · **66**
+- [Systems &amp; Markets Policy Advisor Transparency](https://haszno.com/hu/allasok/kulso/543772) · **64**
 - [Energy System Scenario Developer](https://haszno.com/hu/allasok/kulso/543011) · **66**
 
 ## Thales (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [AI Engineer - Graduate](https://haszno.com/hu/allasok/kulso/639773) – Orlando, FL · **75**
+- [AI Engineer - Graduate](https://haszno.com/hu/allasok/kulso/639773) – Orlando, FL · **73**
 
 ## That! Company (1)
 

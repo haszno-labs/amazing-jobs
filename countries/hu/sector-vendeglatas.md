@@ -1,10 +1,10 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-199 open jobs · 90 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+200 open jobs · 91 companies · Haszno Score 76/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Szakács](https://haszno.com/hu/allasok/kulso/703673) – Gast Kft. – Veszprém · **78** · 🆕
 - [Cukrász / Senior cukrász](https://haszno.com/hu/allasok/kulso/703545) – Adecco Kft. – Debrecen · **85** · 🆕
@@ -20,7 +20,6 @@
 - [Pizza Hut diákmunka – suli mellé, rugalmasan! - Köki Terminál](https://haszno.com/hu/allasok/kulso/687516) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Pizza Hut Budaörs Auchan – pörgős csapat, rugalmas beosztás! - Diákmunka](https://haszno.com/hu/allasok/kulso/687518) – Mads Marton Aron Iskolaszövetkezet – Budaörs · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Aréna Mall](https://haszno.com/hu/allasok/kulso/687517) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
-- [Recepciós és iroda koordinátor – Budapest XI.](https://haszno.com/hu/allasok/kulso/707625) – Mind-Diák Iskolaszövetkezet – Budapest XI. kerület · **88** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -279,9 +278,9 @@ Haszno Score: **73**/100
 
 ## Integrity Maganklinika Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **76**
+- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **74**
 
 ## ISS International Hungary Kft. (1)
 
@@ -304,16 +303,16 @@ Haszno Score: **78**/100
 
 ## Kerekegyházi Közös Önkormányzati Hivatal (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [szakács](https://haszno.com/hu/allasok/kulso/595190) – Kerekegyháza · **83**
+- [szakács](https://haszno.com/hu/allasok/kulso/595190) – Kerekegyháza · **81**
 
 ## KESZTHELYI KÓRHÁZ (2)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **88**
-- [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **83**
+- [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **86**
+- [konyhai kisegítő](https://haszno.com/hu/allasok/kulso/575276) – Keszthely · **81**
 
 ## Kfc (27)
 
@@ -347,7 +346,7 @@ Haszno Score: **74**/100
 - [Éttermi munkatárs - Győr](https://haszno.com/hu/allasok/kulso/442309) – Győr · **75**
 - [Éttermi munkatárs - Székesfehérvár](https://haszno.com/hu/allasok/kulso/442295) – Székesfehérvár · **75**
 
-## Kozbeszerzesi és Ellatasi Foigazgatosag (1)
+## Közbeszerzési és Ellátási Főigazgatóság (1)
 
 Haszno Score: **82**/100
 
@@ -448,9 +447,9 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Recepciós és iroda koordinátor – Budapest XI.](https://haszno.com/hu/allasok/kulso/707625) – Budapest XI. kerület · **88** · 🆕
+- [Recepciós és iroda koordinátor – Budapest XI.](https://haszno.com/hu/allasok/kulso/707625) – Budapest XI. kerület · **88**
 - [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575468) – Budapest VII. · **78**
-- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575465) – Budapest III. · **77**
+- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575465) – Budapest III. · **75**
 - [Pultos és felszolgáló](https://haszno.com/hu/allasok/kulso/565145) – Budapest XIII. · **70**
 - [Pultos](https://haszno.com/hu/allasok/kulso/565132) – Malom Központ · **73**
 - [Recepciós és iroda koordinátor](https://haszno.com/hu/allasok/kulso/564985) – Budapest XI. · **79**
@@ -595,6 +594,12 @@ Haszno Score: **79**/100
 
 - [Felszolgáló - Anantara New York Palace Hotel\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/640594) – Budapest · **79**
 
+## Ressources Numériques (1)
+
+Haszno Score: **58**/100
+
+- [Chef du service télécommunication, systèmes et réseaux (H/F)](https://haszno.com/hu/allasok/kulso/710055) – Vác · **58**
+
 ## Rmc Medical Zrt. (1)
 
 Haszno Score: **78**/100
@@ -627,9 +632,9 @@ Haszno Score: **69**/100
 
 ## Sun Palace Fitness Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Recepciós](https://haszno.com/hu/allasok/kulso/532494) – Hungary · **68**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/532494) – Hungary · **66**
 
 ## Szmore Burger Kft. (2)
 

@@ -29,9 +29,9 @@ Haszno Score: **72**/100
 
 ## EverAI (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [LLM Engineer — Post-Training (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/591388) – Türkiye · remote · **82**
+- [LLM Engineer — Post-Training (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/591388) – Türkiye · remote · **77**
 - [LLM Engineer — Post-Training (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/517282) – Turkey · **70**
 - [Affiliate Manager (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/476763) – Türkiye · remote · **75**
 

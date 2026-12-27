@@ -1,6 +1,6 @@
 # Skalica · Slovakia – Szlovákia
 
-27 open jobs · 11 companies · Haszno Score 76/100
+28 open jobs · 12 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -79,6 +79,12 @@ Haszno Score: **78**/100
 
 - [Input Quality Teamleader](https://haszno.com/hu/allasok/kulso/587124) – Skalica · **77**
 - [Senior Group Production Engineer -temporary contract](https://haszno.com/hu/allasok/kulso/587109) – Skalica · **79**
+
+## SPIRIT s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Skalica - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 360 € a možný bonus 100 €](https://haszno.com/hu/allasok/kulso/710071) – Skalica · **84**
 
 ## TM Sport s.r.o. (1)
 

@@ -481,9 +481,9 @@ Haszno Score: **78**/100
 
 ## Alimentiv (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Clinical Operations Process Manager](https://haszno.com/hu/allasok/kulso/508443) – United Kingdom · remote · **83**
+- [Clinical Operations Process Manager](https://haszno.com/hu/allasok/kulso/508443) – United Kingdom · remote · **78**
 
 ## All Care (GB) Ltd. (18)
 
@@ -1966,9 +1966,9 @@ Haszno Score: **79**/100
 
 ## CODA Technology Services (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [IT Service Desk Support Engineer](https://haszno.com/hu/allasok/kulso/589022) – City Of Peterborough, England, UK · remote · **62**
+- [IT Service Desk Support Engineer](https://haszno.com/hu/allasok/kulso/589022) – City Of Peterborough, England, UK · remote · **60**
 
 ## Codan Limited (1)
 
@@ -2210,11 +2210,11 @@ Haszno Score: **71**/100
 
 ## Cresta (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Forward Deployed Product Manager - AI Agent (EMEA)](https://haszno.com/hu/allasok/kulso/509082) – United Kingdom · **70**
 - [Manager, Sales Development - EMEA](https://haszno.com/hu/allasok/kulso/455601) – United Kingdom · remote · **77**
-- [Senior Forward Deployed Engineer (AI Agent) - UK](https://haszno.com/hu/allasok/kulso/422669) – United Kingdom · remote · **73**
+- [Senior Forward Deployed Engineer (AI Agent) - UK](https://haszno.com/hu/allasok/kulso/422669) – United Kingdom · remote · **68**
 
 ## Crimson Education (1)
 
@@ -2815,9 +2815,9 @@ Haszno Score: **73**/100
 
 ## Energy Exemplar (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Regional Sales Director - EMEA](https://haszno.com/hu/allasok/kulso/422648) – United Kingdom · remote · **70**
+- [Regional Sales Director - EMEA](https://haszno.com/hu/allasok/kulso/422648) – United Kingdom · remote · **65**
 
 ## Enham Trust (4)
 
@@ -3027,16 +3027,16 @@ Haszno Score: **76**/100
 
 ## Feedzai (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Engineering Manager - Performance &amp; Reliability](https://haszno.com/hu/allasok/kulso/576730) – UK Only · remote · **76**
+- [Engineering Manager - Performance &amp; Reliability](https://haszno.com/hu/allasok/kulso/576730) – UK Only · remote · **74**
 - [Engineering Manager - Performance &amp; Reliability](https://haszno.com/hu/allasok/kulso/504149) – United Kingdom · remote · **69**
 
 ## Fever (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Assistant Site Manager - Events (Bristol)](https://haszno.com/hu/allasok/kulso/422656) – United Kingdom · remote · **73**
+- [Assistant Site Manager - Events (Bristol)](https://haszno.com/hu/allasok/kulso/422656) – United Kingdom · remote · **68**
 
 ## Fieldfisher (3)
 
@@ -3442,7 +3442,7 @@ Haszno Score: **78**/100
 - [Engineering Manager, Architecture Engineering](https://haszno.com/hu/allasok/kulso/504134) – United Kingdom · remote · **76**
 - [Senior Product Manager, Authentication](https://haszno.com/hu/allasok/kulso/504131) – United Kingdom · remote · **76**
 - [Staff Backend Engineer, SF Extensibility and Ecosystem](https://haszno.com/hu/allasok/kulso/453310) – UK Only · remote · **72**
-- [Senior Backend Engineer, GitLab Orbit](https://haszno.com/hu/allasok/kulso/436998) – UK Only · remote · **74**
+- [Senior Backend Engineer, GitLab Orbit](https://haszno.com/hu/allasok/kulso/436998) – UK Only · remote · **71**
 - [Engineering Manager, Switchboard](https://haszno.com/hu/allasok/kulso/426955) – United Kingdom · remote · **74**
 - [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/426951) – United Kingdom · remote · **76**
 - [Senior Backend Engineer, GitLab Orbit](https://haszno.com/hu/allasok/kulso/426950) – United Kingdom · remote · **76**
@@ -5896,12 +5896,12 @@ Haszno Score: **77**/100
 
 ## Nearform (4)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Technical Lead - Golang](https://haszno.com/hu/allasok/kulso/455592) – United Kingdom · remote · **75**
 - [Head of People](https://haszno.com/hu/allasok/kulso/455571) – United Kingdom · remote · **73**
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/422652) – United Kingdom · remote · **75**
-- [Senior Software Engineer - Golang](https://haszno.com/hu/allasok/kulso/422647) – United Kingdom · remote · **75**
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/422652) – United Kingdom · remote · **70**
+- [Senior Software Engineer - Golang](https://haszno.com/hu/allasok/kulso/422647) – United Kingdom · remote · **70**
 
 ## NearTech Search (1)
 
@@ -6012,9 +6012,9 @@ Haszno Score: **76**/100
 
 ## Nivoda (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Salesforce Developer](https://haszno.com/hu/allasok/kulso/422663) – United Kingdom · remote · **69**
+- [Salesforce Developer](https://haszno.com/hu/allasok/kulso/422663) – United Kingdom · remote · **64**
 
 ## Niyaa People (1)
 

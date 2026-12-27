@@ -25,9 +25,9 @@ Haszno Score: **78**/100
 
 ## Bytový podnik Myjava spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Bytový technik / Bytová technička](https://haszno.com/hu/allasok/kulso/592107) – Myjava · **66**
+- [Bytový technik / Bytová technička](https://haszno.com/hu/allasok/kulso/592107) – Myjava · **62**
 
 ## Kaufland Slovenská republika v.o.s. (2)
 
@@ -86,9 +86,9 @@ Haszno Score: **70**/100
 
 ## SMARTSHOP 4ka (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Špecialista/ka predaja pre predajňu Myjava](https://haszno.com/hu/allasok/kulso/592200) – Myjava · **67**
+- [Špecialista/ka predaja pre predajňu Myjava](https://haszno.com/hu/allasok/kulso/592200) – Myjava · **63**
 
 ## SUBTIL Slovakia, s.r.o. (1)
 

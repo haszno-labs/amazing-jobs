@@ -244,9 +244,9 @@ Haszno Score: **73**/100
 
 ## Silver.dev (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [The Mobile First Company - Senior/Staff Mobile Engineer](https://haszno.com/hu/allasok/kulso/460066) – Argentina · remote · **71**
+- [The Mobile First Company - Senior/Staff Mobile Engineer](https://haszno.com/hu/allasok/kulso/460066) – Argentina · remote · **66**
 
 ## Softtek (4)
 
