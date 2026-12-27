@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-157 open jobs · 97 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+158 open jobs · 97 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Ausbildung zum Werkzeugmechaniker (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/713968) – Schmitt + Meissner GmbH – Dömös · **78** · 🆕
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Mav Palyamukodtetesi Zrt. – Veroce · **88** · 🆕
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Mav Palyamukodtetesi Zrt. – Vacratot · **88** · 🆕
 - [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Mav Palyamukodtetesi Zrt. – Tokod · **88** · 🆕
@@ -556,11 +557,12 @@ Haszno Score: **78**/100
 
 - [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **78** · 🆕
 
-## Schmitt + Meissner GmbH (1)
+## Schmitt + Meissner GmbH (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Ausbildung zum Kunststoff- und Kautschuktechnologen (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/672935) – Dömös · **77**
+- [Ausbildung zum Werkzeugmechaniker (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/713968) – Dömös · **78** · 🆕
+- [Ausbildung zum Kunststoff- und Kautschuktechnologen (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/672935) – Dömös · **80**
 
 ## Semmelweis University (1)
 

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,907 open jobs · 2,611 companies · Haszno Score 74/100 · 🆕 119 new in 24 h
+11,921 open jobs · 2,614 companies · Haszno Score 74/100 · 🆕 130 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -250,6 +250,13 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Gårda Kakel söker markarbetare](https://haszno.com/hu/allasok/kulso/584295) – Göteborg · **68**
+
+## Gardinova AB (2)
+
+Haszno Score: **70**/100
+
+- [Gardinmontör](https://haszno.com/hu/allasok/kulso/717284) – Solna · **70** · 🆕
+- [Händig person till vår ateljé och lager](https://haszno.com/hu/allasok/kulso/717283) – Huddinge · **70** · 🆕
 
 ## Gasol Esset AB (1)
 
@@ -1889,11 +1896,11 @@ Haszno Score: **72**/100
 
 ## Höörs kommun (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Specialpedagog till Ringsjöskolan](https://haszno.com/hu/allasok/kulso/624423) – Höör · **72**
 - [Stödpedagog till LSS-boende i Höör](https://haszno.com/hu/allasok/kulso/577669) – Höör · **67**
-- [Rektor till förskola i Höör](https://haszno.com/hu/allasok/kulso/541007) – Höör · **67**
+- [Rektor till förskola i Höör](https://haszno.com/hu/allasok/kulso/541007) – Höör · **65**
 
 ## HR-Utveckling Dalarna AB (1)
 
@@ -4442,6 +4449,12 @@ Haszno Score: **76**/100
 - [La Pizza söker studenter!](https://haszno.com/hu/allasok/kulso/670546) – Helsingborg · **78**
 - [Pizzabagare sökes](https://haszno.com/hu/allasok/kulso/670545) – Helsingborg · **73**
 
+## Laganda Assistans AB (1)
+
+Haszno Score: **69**/100
+
+- [personlig assistans](https://haszno.com/hu/allasok/kulso/717294) – Gävle · **69** · 🆕
+
 ## Laglappen AB (3)
 
 Haszno Score: **74**/100
@@ -4947,10 +4960,11 @@ Haszno Score: **68**/100
 
 - [Ställningsmontörer till Libergs Sweden](https://haszno.com/hu/allasok/kulso/605804) – Örebro · **68**
 
-## Lidingö kommun (3)
+## Lidingö kommun (4)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
+- [Utvecklingsinriktad barnsekreterare till familjehemsvården](https://haszno.com/hu/allasok/kulso/717286) – Lidingö · **72** · 🆕
 - [Diabetes- och fritidsresurs](https://haszno.com/hu/allasok/kulso/605945) – Lidingö · **67**
 - [Elev- och fritidsresurs](https://haszno.com/hu/allasok/kulso/605940) – Lidingö · **67**
 - [Socialsekreterare till ekonomiskt bistånd](https://haszno.com/hu/allasok/kulso/605845) – Lidingö · **67**
@@ -5072,10 +5086,11 @@ Haszno Score: **73**/100
 - [Region försäljningschef](https://haszno.com/hu/allasok/kulso/575640) – Örnsköldsvik · **75**
 - [Regional teknisk support sökes](https://haszno.com/hu/allasok/kulso/542925) – Sweden · **65**
 
-## Lindesbergs kommun (5)
+## Lindesbergs kommun (6)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Semestervikarier inom Funktionsstöd](https://haszno.com/hu/allasok/kulso/717281) – Lindesberg · **74** · 🆕
 - [Arbetsledare VA Ledningsnät](https://haszno.com/hu/allasok/kulso/634505) – Lindesberg · **74**
 - [Resurspedagog till Hagabackens skola](https://haszno.com/hu/allasok/kulso/607374) – Lindesberg · **69**
 - [Socionom till skolsocialt team](https://haszno.com/hu/allasok/kulso/607203) – Lindesberg · **69**
@@ -5961,10 +5976,11 @@ Haszno Score: **74**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/577527) – Malmö · **74**
 
-## Marks kommun (10)
+## Marks kommun (11)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
+- [Stödassistent till LSS-boendet Lunnaliden i Horred](https://haszno.com/hu/allasok/kulso/717288) – Mark · **74** · 🆕
 - [Tim.-/Sommarvikarie inom vård och omsorg 2027](https://haszno.com/hu/allasok/kulso/700385) – Mark · **72**
 - [Lärare 4.6, Tingvallaskolan](https://haszno.com/hu/allasok/kulso/634724) – Mark · **74**
 - [Specialistundersköterska till kortidsboendet Kinnaborg](https://haszno.com/hu/allasok/kulso/607881) – Mark · **69**

@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,628 open jobs · 1,293 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
+3,627 open jobs · 1,292 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -1308,9 +1308,9 @@ Haszno Score: **78**/100
 
 ## WorkNomads (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Genesys Cloud Developer](https://haszno.com/hu/allasok/kulso/321718) – remote · **72**
+- [Genesys Cloud Developer](https://haszno.com/hu/allasok/kulso/321718) – remote · **67**
 
 ## Workpay (1)
 

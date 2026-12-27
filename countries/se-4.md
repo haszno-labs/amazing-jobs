@@ -1,10 +1,29 @@
 # Sweden – Svédország
 
-11,907 open jobs · 2,611 companies · Haszno Score 74/100 · 🆕 119 new in 24 h
+11,921 open jobs · 2,614 companies · Haszno Score 74/100 · 🆕 130 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
+
+## Smith, Sienna (2)
+
+Haszno Score: **61**/100
+
+- [Erfaren B2B-säljare - med hög intjäningspotential](https://haszno.com/hu/allasok/kulso/659348) – Sweden · **64**
+- [LIA-praktik\: B2B-säljare(4 platser, på distans)](https://haszno.com/hu/allasok/kulso/541064) – Sweden · **57**
+
+## Snöstjärnan Hotell AB (1)
+
+Haszno Score: **75**/100
+
+- [Vi söker kock till Storlien](https://haszno.com/hu/allasok/kulso/632997) – Åre · **75**
+
+## Social och pedagogisk utveckling Sverige AB (1)
+
+Haszno Score: **77**/100
+
+- [Sveriges trevligaste assistansjobb](https://haszno.com/hu/allasok/kulso/677953) – Lund · **77**
 
 ## Socialstyrelsen (8)
 
@@ -3657,12 +3676,13 @@ Haszno Score: **80**/100
 - [CE-chaufför sökes till lördagsjobb!](https://haszno.com/hu/allasok/kulso/640399) – Göteborg · **80**
 - [CE-chaufför sökes till heltidsuppdrag!](https://haszno.com/hu/allasok/kulso/640395) – Göteborg · **80**
 
-## Valdemarsviks kommun (4)
+## Valdemarsviks kommun (5)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Lärare i trä- och metallslöjd till Vammarskolan](https://haszno.com/hu/allasok/kulso/584304) – Valdemarsvik · **67**
-- [Elevassistent till Vammarskolan](https://haszno.com/hu/allasok/kulso/584303) – Valdemarsvik · **67**
+- [Biståndhandläggare](https://haszno.com/hu/allasok/kulso/717285) – Valdemarsvik · **74** · 🆕
+- [Lärare i trä- och metallslöjd till Vammarskolan](https://haszno.com/hu/allasok/kulso/584304) – Valdemarsvik · **69**
+- [Elevassistent till Vammarskolan](https://haszno.com/hu/allasok/kulso/584303) – Valdemarsvik · **69**
 - [Undersköterska till Hemtjänst Valdemarsvik](https://haszno.com/hu/allasok/kulso/541157) – Valdemarsvik · **63**
 - [Undersköterska till nattpatrullen i Valdemarsvik](https://haszno.com/hu/allasok/kulso/541156) – Valdemarsvik · **65**
 
@@ -5242,14 +5262,14 @@ Haszno Score: **75**/100
 
 ## Ystad kommun (6)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Sommarjobba som badvärd vid Ystad Arena Bad och Nybrostrandsbadet](https://haszno.com/hu/allasok/kulso/700730) – Ystad · **72**
 - [Musiklärare till Köpingebro skola](https://haszno.com/hu/allasok/kulso/607091) – Ystad · **69**
 - [Hälsa- och sjukvårdsenheten söker Sjuksköterskor!](https://haszno.com/hu/allasok/kulso/583850) – Ystad · **69**
 - [Sommarvikarier till äldreomsorgen och LSS – Ystads kommun](https://haszno.com/hu/allasok/kulso/575523) – Ystad · **69**
 - [GIS-ingenjör](https://haszno.com/hu/allasok/kulso/574250) – Ystad · **69**
-- [Undersköterskor till Ystads hemtjänst](https://haszno.com/hu/allasok/kulso/541006) – Ystad · **69**
+- [Undersköterskor till Ystads hemtjänst](https://haszno.com/hu/allasok/kulso/541006) – Ystad · **67**
 
 ## Yum Yum City AB (1)
 

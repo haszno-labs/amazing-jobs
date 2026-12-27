@@ -1878,10 +1878,10 @@ Haszno Score: **72**/100
 
 ## Freudenberg Group (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Senior Consultant Corporate Finance &amp; Data Modeling](https://haszno.com/hu/allasok/kulso/551510) – Romania · **70**
-- [Senior Consultant Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/481314) – Romania · **68**
+- [Senior Consultant Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/481314) – Romania · **63**
 
 ## FROO ROMANIA RETAIL S.R.L (1)
 
@@ -3386,9 +3386,9 @@ Haszno Score: **74**/100
 
 ## Principal33 Solutions (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/481267) – Romania · **68**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/481267) – Romania · **63**
 
 ## Prisum Healthcare (1)
 

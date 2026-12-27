@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-79 open jobs · 61 companies · Haszno Score 74/100
+83 open jobs · 62 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,11 +32,11 @@ Haszno Score: **70**/100
 
 ## Bernath Kalman Reformatus Gimnazium (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Vác · **83**
 - [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **81**
-- [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **81**
+- [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **78**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **74**
 
 ## Bone Teaching Kft. (1)
@@ -126,6 +126,14 @@ Haszno Score: **75**/100
 
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/234216) – Budapest · **75**
 
+## Dunaújvárosi Tankerületi Központ (3)
+
+Haszno Score: **78**/100
+
+- [Német nyelv-bármely szakos tanár](https://haszno.com/hu/allasok/kulso/716694) – Sárkeresztúr · **78**
+- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/716693) – Sárkeresztúr · **78**
+- [Magyar nyelv és irodalom szakos tanár](https://haszno.com/hu/allasok/kulso/716692) – Sárkeresztúr · **78**
+
 ## Eduforyou Szakkepzo Iskola és Technikum (1)
 
 Haszno Score: **70**/100
@@ -138,10 +146,11 @@ Haszno Score: **61**/100
 
 - [Villanyszerelő oktató (villamosmérnök/elektronikai technikus)](https://haszno.com/hu/allasok/kulso/143140) – Hungary · **61**
 
-## Érdi Tankerületi Központ (2)
+## Érdi Tankerületi Központ (3)
 
 Haszno Score: **70**/100
 
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/716737) – Érd · **70**
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710042) – Érd · **70**
 - [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/710041) – Érd · **70**
 

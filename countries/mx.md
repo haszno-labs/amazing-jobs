@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-156 open jobs · 104 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
+156 open jobs · 104 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – MaxiSend – Mexico · **73** · 🆕
 - [Ejecutivo de Ventas](https://haszno.com/hu/allasok/kulso/707437) – Grupak – Mexico · **70** · 🆕
@@ -23,8 +23,6 @@
 - [Líder de Business Intelligence](https://haszno.com/hu/allasok/kulso/689731) – Ituran – Mexico · **70** · 🆕
 - [Customer Engineering Manager](https://haszno.com/hu/allasok/kulso/696325) – Cloudflare, Inc. – Mexico · remote · **86** · 🆕
 - [Regional Product Manager](https://haszno.com/hu/allasok/kulso/689791) – Brazino777 – Mexico · **73** · 🆕
-- [Billing Operations Analyst 1](https://haszno.com/hu/allasok/kulso/688745) – Twilio – Mexico · remote · **80** · 🆕
-- [Collections Analyst I](https://haszno.com/hu/allasok/kulso/688746) – Samsara – Mexico · remote · **78** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -93,9 +91,9 @@ Haszno Score: **70**/100
 
 ## Berlitz (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/626831) – Mexico · **75**
+- [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/626831) – Mexico · **70**
 - [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622493) – Mexico · **70**
 
 ## Bizmoni Corp. (1)
@@ -154,10 +152,10 @@ Haszno Score: **68**/100
 
 ## Consultec-TI (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Backend Developer .NET – SQL](https://haszno.com/hu/allasok/kulso/643311) – Mexico · **73**
-- [QA Analyst](https://haszno.com/hu/allasok/kulso/626829) – Mexico · **73**
+- [QA Analyst](https://haszno.com/hu/allasok/kulso/626829) – Mexico · **68**
 
 ## Coupa Software, Inc. (1)
 
@@ -173,10 +171,10 @@ Haszno Score: **70**/100
 
 ## DaCodes (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [SR Full Stack Engineer \| PHP/Laravel &amp; Vue.js \| English Required \| MEXICO only](https://haszno.com/hu/allasok/kulso/622413) – Mexico · **70**
-- [Senior Salesforce Developer - Intermediate English (Mexico Only, No LATAM)](https://haszno.com/hu/allasok/kulso/481396) – Mexico · **68**
+- [Senior Salesforce Developer - Intermediate English (Mexico Only, No LATAM)](https://haszno.com/hu/allasok/kulso/481396) – Mexico · **63**
 
 ## Dandy (3)
 
@@ -411,9 +409,9 @@ Haszno Score: **68**/100
 
 ## Onebeat (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Customer Success Manager Retail Tech](https://haszno.com/hu/allasok/kulso/534009) – Mexico · **65**
+- [Customer Success Manager Retail Tech](https://haszno.com/hu/allasok/kulso/534009) – Mexico · **63**
 
 ## Orb Group (1)
 
@@ -506,7 +504,7 @@ Haszno Score: **76**/100
 - [Technical Account Manager (Mexico)](https://haszno.com/hu/allasok/kulso/706493) – Mexico · remote · **76** · 🆕
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/696321) – Mexico · remote · **76** · 🆕
 - [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/696320) – Mexico · remote · **80** · 🆕
-- [Collections Analyst I](https://haszno.com/hu/allasok/kulso/688746) – Mexico · remote · **78** · 🆕
+- [Collections Analyst I](https://haszno.com/hu/allasok/kulso/688746) – Mexico · remote · **78**
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/684001) – Mexico · remote · **80**
 - [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Mexico · **77**
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/602945) – Mexico · **72**
@@ -620,7 +618,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **76**/100
 
-- [Billing Operations Analyst 1](https://haszno.com/hu/allasok/kulso/688745) – Mexico · remote · **80** · 🆕
+- [Billing Operations Analyst 1](https://haszno.com/hu/allasok/kulso/688745) – Mexico · remote · **80**
 - [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/573561) – Mexico · **72**
 
 ## V4C.ai (1)
@@ -686,9 +684,9 @@ Haszno Score: **65**/100
 
 ## Zaelab (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Front-End Developer](https://haszno.com/hu/allasok/kulso/626860) – Mexico · **70**
+- [Senior Front-End Developer](https://haszno.com/hu/allasok/kulso/626860) – Mexico · **65**
 
 ## Zulay Kitchen (1)
 

@@ -158,10 +158,10 @@ Haszno Score: **74**/100
 
 ## Gopuff (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
 - [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **76**
-- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **75**
+- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **70**
 
 ## Guesty (1)
 
@@ -297,9 +297,9 @@ Haszno Score: **70**/100
 
 ## Tether Operations Limited (2)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
-- [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/626918) – Portugal · **88**
+- [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/626918) – Portugal · **83**
 - [Applied Protocol Cryptographer (100% remote)](https://haszno.com/hu/allasok/kulso/517089) – Portugal · **81**
 
 ## TLG Global (1)

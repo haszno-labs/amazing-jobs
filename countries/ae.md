@@ -85,10 +85,10 @@ Haszno Score: **74**/100
 
 ## Duncan &amp; Ross (2)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
 - [SECURITY ENGINEER - CLOUD NATIVE (RUN &amp; MAINTAIN)](https://haszno.com/hu/allasok/kulso/485606) – United Arab Emirates · **58**
-- [SECURITY ARCHITECT - CLOUD NATIVE (CILIUM/ISOVALENT)](https://haszno.com/hu/allasok/kulso/481336) – United Arab Emirates · **58**
+- [SECURITY ARCHITECT - CLOUD NATIVE (CILIUM/ISOVALENT)](https://haszno.com/hu/allasok/kulso/481336) – United Arab Emirates · **53**
 
 ## Emirates Airlines (1)
 
@@ -176,6 +176,6 @@ Haszno Score: **81**/100
 
 ## Tufin (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – United Arab Emirates · **75**
+- [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – United Arab Emirates · **70**

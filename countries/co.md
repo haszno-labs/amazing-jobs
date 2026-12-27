@@ -34,9 +34,9 @@ Haszno Score: **77**/100
 
 ## AffiniPay (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Financial Analyst, FP&amp;A](https://haszno.com/hu/allasok/kulso/481251) – Colombia · **65**
+- [Financial Analyst, FP&amp;A](https://haszno.com/hu/allasok/kulso/481251) – Colombia · **60**
 
 ## Agentify (1)
 
@@ -228,9 +228,9 @@ Haszno Score: **65**/100
 
 ## PERCEPTIO S.A.S (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [CONSULTOR SAP SD BILINGÜE](https://haszno.com/hu/allasok/kulso/481288) – Colombia · **76**
+- [CONSULTOR SAP SD BILINGÜE](https://haszno.com/hu/allasok/kulso/481288) – Colombia · **71**
 
 ## Perle (1)
 
@@ -297,10 +297,10 @@ Haszno Score: **77**/100
 
 ## SupportYourApp (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [(Fluent English) Marketplace Operations Specialist](https://haszno.com/hu/allasok/kulso/492446) – Colombia · **70**
-- [(English C1) Customer Support Consultant, Board &amp; Tabletop Games](https://haszno.com/hu/allasok/kulso/481260) – Colombia · **70**
+- [(English C1) Customer Support Consultant, Board &amp; Tabletop Games](https://haszno.com/hu/allasok/kulso/481260) – Colombia · **65**
 
 ## Sweetcarolinatravels (3)
 

@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-176 open jobs · 117 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+177 open jobs · 118 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -536,7 +536,7 @@ Haszno Score: **58**/100
 
 - [Orvos- és patikalátogató – Dermokozmetikum &amp; Prémium bőrápolás](https://haszno.com/hu/allasok/kulso/178454) – Hungary · **58**
 
-## Nemzeti Kommunikacios Hivatal (1)
+## Nemzeti Kommunikációs Hivatal (1)
 
 Haszno Score: **73**/100
 
@@ -653,6 +653,12 @@ Haszno Score: **62**/100
 Haszno Score: **70**/100
 
 - [Marketing szakember](https://haszno.com/hu/allasok/kulso/300281) – Kecskemét · **70**
+
+## Ruby Labs (1)
+
+Haszno Score: **84**/100
+
+- [Senior AI Creative Producer](https://haszno.com/hu/allasok/kulso/716695) – Hungary · remote · **84**
 
 ## Saic Motor Central And Eastern Europe Kft. (1)
 

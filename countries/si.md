@@ -1,12 +1,8 @@
 # Slovenia – Szlovénia
 
-1,014 open jobs · 145 companies · Haszno Score 61/100 · 🆕 1 new in 24 h
+1,014 open jobs · 145 companies · Haszno Score 61/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/685113) – Celtra – Ljubljana, Slovenia · remote · **75** · 🆕
 
 ## Adria Mobil, d.o.o. (2)
 
@@ -125,7 +121,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **75**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/685113) – Ljubljana, Slovenia · remote · **75** · 🆕
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/685113) – Ljubljana, Slovenia · remote · **75**
 
 ## Cinkarna Celje d.d. (8)
 

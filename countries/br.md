@@ -77,7 +77,7 @@ Haszno Score: **75**/100
 - [Analista Funcional Salesforce Sr](https://haszno.com/hu/allasok/kulso/638111) – Brazil · **77**
 - [AI Engineer Mid/Senior \| Remote](https://haszno.com/hu/allasok/kulso/638104) – Brazil · **77**
 - [BigData Data Analyst Specialist \| Remote](https://haszno.com/hu/allasok/kulso/638078) – Brazil · **77**
-- [AI Engineer Senior \| Remote](https://haszno.com/hu/allasok/kulso/626866) – Brazil · **77**
+- [AI Engineer Senior \| Remote](https://haszno.com/hu/allasok/kulso/626866) – Brazil · **72**
 - [Azure Databricks Data Engineer \| Mid](https://haszno.com/hu/allasok/kulso/551491) – Brazil · **72**
 - [Consultor Salesforce](https://haszno.com/hu/allasok/kulso/517273) – Brazil · **70**
 
@@ -455,11 +455,11 @@ Haszno Score: **75**/100
 
 ## Emiteai Solucoes em Tecnologia Ltda (4)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
 - [SDR Especialista – Auditoria de Fretes](https://haszno.com/hu/allasok/kulso/662108) – Brazil · **73**
-- [Especialista em Cloud e Plataforma (SRE/DevOps Engineer Sênior)](https://haszno.com/hu/allasok/kulso/626899) – Brazil · **73**
-- [Coordenador de Desenvolvimento de Software (Engineering Manager](https://haszno.com/hu/allasok/kulso/626890) – Brazil · **73**
+- [Especialista em Cloud e Plataforma (SRE/DevOps Engineer Sênior)](https://haszno.com/hu/allasok/kulso/626899) – Brazil · **68**
+- [Coordenador de Desenvolvimento de Software (Engineering Manager](https://haszno.com/hu/allasok/kulso/626890) – Brazil · **68**
 - [Executivo de Expansão (Farmer)](https://haszno.com/hu/allasok/kulso/622338) – Brazil · **68**
 
 ## Enterprise Software Solutions (1)
@@ -642,10 +642,10 @@ Haszno Score: **73**/100
 
 ## GX2 Tecnologia (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [🚀 \| Salesforce Developer \| Senior](https://haszno.com/hu/allasok/kulso/569117) – Brazil · **68**
-- [🚀 \| Full Stack Developer with Generative AI Experience \| Senior](https://haszno.com/hu/allasok/kulso/534004) – Brazil · **68**
+- [🚀 \| Full Stack Developer with Generative AI Experience \| Senior](https://haszno.com/hu/allasok/kulso/534004) – Brazil · **66**
 - [🚀 \| Snowflake Data Engineer \| Senior](https://haszno.com/hu/allasok/kulso/533874) – Brazil · **68**
 
 ## Hand Talk (3)
@@ -827,10 +827,10 @@ Haszno Score: **70**/100
 
 ## M3 USA (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Market Research Associate (Polish Speaking) - Remote](https://haszno.com/hu/allasok/kulso/496566) – Brazil · **68**
-- [Panel Content Manager](https://haszno.com/hu/allasok/kulso/481352) – Brazil · **68**
+- [Panel Content Manager](https://haszno.com/hu/allasok/kulso/481352) – Brazil · **63**
 
 ## Machine Learning Reply (1)
 
@@ -965,10 +965,10 @@ Haszno Score: **65**/100
 
 ## NSTECH (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Product Manager Sênior](https://haszno.com/hu/allasok/kulso/509263) – Brazil · **68**
-- [Analista de Implantação SR](https://haszno.com/hu/allasok/kulso/481399) – Brazil · **68**
+- [Analista de Implantação SR](https://haszno.com/hu/allasok/kulso/481399) – Brazil · **63**
 
 ## NTConsult (2)
 
@@ -1057,10 +1057,10 @@ Haszno Score: **63**/100
 
 ## Quartile (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Advertising Solutions Engineer](https://haszno.com/hu/allasok/kulso/492549) – Brazil · **68**
-- [Strategist, TikTok Shop](https://haszno.com/hu/allasok/kulso/481366) – Brazil · **68**
+- [Strategist, TikTok Shop](https://haszno.com/hu/allasok/kulso/481366) – Brazil · **63**
 
 ## Radix (4)
 
@@ -1109,9 +1109,9 @@ Haszno Score: **63**/100
 
 ## Sensedia (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Arquiteto de Solução \| Consultoria (14204)](https://haszno.com/hu/allasok/kulso/481416) – Brazil · **65**
+- [Arquiteto de Solução \| Consultoria (14204)](https://haszno.com/hu/allasok/kulso/481416) – Brazil · **60**
 
 ## Sicredi (2)
 
@@ -1303,10 +1303,10 @@ Haszno Score: **70**/100
 
 ## Vetta Tecnologia (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Analista DevOps Pleno](https://haszno.com/hu/allasok/kulso/626998) – Brazil · **73**
-- [Estagiário em TI](https://haszno.com/hu/allasok/kulso/626945) – Brazil · **73**
+- [Analista DevOps Pleno](https://haszno.com/hu/allasok/kulso/626998) – Brazil · **68**
+- [Estagiário em TI](https://haszno.com/hu/allasok/kulso/626945) – Brazil · **68**
 
 ## VExpenses (2)
 
@@ -1387,6 +1387,6 @@ Haszno Score: **68**/100
 
 ## Zeitview (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Operations Coordinator (LATAM - Wind Vertical)](https://haszno.com/hu/allasok/kulso/534001) – Brazil · **65**
+- [Operations Coordinator (LATAM - Wind Vertical)](https://haszno.com/hu/allasok/kulso/534001) – Brazil · **63**

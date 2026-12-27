@@ -481,9 +481,9 @@ Haszno Score: **73**/100
 
 ## ecosio (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish](https://haszno.com/hu/allasok/kulso/472771) – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia, France - Remote · **78**
+- [Pre-sales Technical EDI Solutions Engineer (f/m/d) - with German or Spanish](https://haszno.com/hu/allasok/kulso/472771) – Austria, Spain, UK, Italy, Hungary, Portugal, Croatia, France - Remote · **73**
 
 ## Ekszer Webaruhaz Kft. (1)
 

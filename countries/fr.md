@@ -1,11 +1,12 @@
 # France – Franciaország
 
-714 open jobs · 91 companies · Haszno Score 74/100 · 🆕 31 new in 24 h
+715 open jobs · 91 companies · Haszno Score 74/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
+- [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Coexya – Paris, Île-de-France, France · **76** · 🆕
 - [Collection Group Manager – Men's Leather Goods &amp;…](https://haszno.com/hu/allasok/kulso/710136) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
 - [STAGE-E-commerce Experience Project Assistant- Septembre…](https://haszno.com/hu/allasok/kulso/710137) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [STAGE– Assistant(e) Direction Financière Division Montres &amp;…](https://haszno.com/hu/allasok/kulso/710138) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
@@ -35,8 +36,6 @@
 - [consultant](https://haszno.com/hu/allasok/kulso/689853) – Sopra Steria – France · **77** · 🆕
 - [My Job For Spain](https://haszno.com/hu/allasok/kulso/689854) – Sopra Steria – France · **77** · 🆕
 - [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – Mozilla – France · remote · **78** · 🆕
-- [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/686449) – RMT Labs – Franta · remote · **72** · 🆕
-- [Lead Back-End Developer (Python / Django)](https://haszno.com/hu/allasok/kulso/687819) – Remote Labs SRL – Franta · **82** · 🆕
 
 ## Accenture France (1)
 
@@ -143,10 +142,10 @@ Haszno Score: **65**/100
 
 ## BIOCODEX (2)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **65**
-- [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **57**
+- [VSI AQ-IT Manager - All genders](https://haszno.com/hu/allasok/kulso/589020) – Gentilly, Île-de-France, France · **67**
+- [Responsable Développement Clinique Maladies Rares - Tous genres](https://haszno.com/hu/allasok/kulso/524060) – France · **59**
 
 ## BJAK (1)
 
@@ -179,11 +178,12 @@ Haszno Score: **64**/100
 
 - [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – Cesson-Sévigné, Brittany, France · **64**
 
-## Coexya (1)
+## Coexya (2)
 
-Haszno Score: **58**/100
+Haszno Score: **69**/100
 
-- [Développeur Java F/H](https://haszno.com/hu/allasok/kulso/545073) – France · **58**
+- [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Paris, Île-de-France, France · **76** · 🆕
+- [Développeur Java F/H](https://haszno.com/hu/allasok/kulso/545073) – France · **61**
 
 ## Comextrans, s.r.o. (1)
 
@@ -946,7 +946,7 @@ Haszno Score: **72**/100
 - [Stage 4/6 mois - Chargé de projet Automatisation et DevOps…](https://haszno.com/hu/allasok/kulso/544731) – Franta · **72**
 - [Consultant Manager - Excellence Omnicanale F/H](https://haszno.com/hu/allasok/kulso/543784) – Franta · **72**
 - [CDD Conducteur travaux – Chargé d'affaires F/H](https://haszno.com/hu/allasok/kulso/543777) – Franta · **72**
-- [Stage F/H — Analyse de l'évolution des logiciels et de…](https://haszno.com/hu/allasok/kulso/543366) – Franta · **74**
+- [Stage F/H — Analyse de l'évolution des logiciels et de…](https://haszno.com/hu/allasok/kulso/543366) – Franta · **72**
 
 ## Palo Alto Networks (2)
 
@@ -969,21 +969,21 @@ Haszno Score: **73**/100
 
 ## Q-Tech (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Regional Sales Manager – France](https://haszno.com/hu/allasok/kulso/626905) – France · **75**
+- [Regional Sales Manager – France](https://haszno.com/hu/allasok/kulso/626905) – France · **70**
 
 ## Remote Labs SRL (1)
 
 Haszno Score: **82**/100
 
-- [Lead Back-End Developer (Python / Django)](https://haszno.com/hu/allasok/kulso/687819) – Franta · **82** · 🆕
+- [Lead Back-End Developer (Python / Django)](https://haszno.com/hu/allasok/kulso/687819) – Franta · **82**
 
 ## RMT Labs (62)
 
 Haszno Score: **69**/100
 
-- [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/686449) – Franta · remote · **72** · 🆕
+- [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/686449) – Franta · remote · **72**
 - [Ingénieur IA générative (LLM) Junior (H/F)](https://haszno.com/hu/allasok/kulso/622097) – Franta · **71**
 - [Coordinateur recrutement Junior (H/F)](https://haszno.com/hu/allasok/kulso/621551) – Franta · remote · **67**
 - [Business Developer Junior (H/F)](https://haszno.com/hu/allasok/kulso/621550) – Franta · remote · **67**
@@ -1099,19 +1099,19 @@ Haszno Score: **73**/100
 
 ## Skillbourg (11)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/621480) – Franta · remote · **73**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/621479) – Franta · remote · **73**
 - [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/543785) – Franta · remote · **70**
-- [Assistant administratif Senior (H/F)](https://haszno.com/hu/allasok/kulso/543593) – Franta · **74**
-- [Office Manager confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543592) – Franta · remote · **72**
-- [Assistant administratif confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543364) – Franta · remote · **72**
-- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/543363) – Franta · remote · **72**
-- [Assistant administratif Junior (H/F)](https://haszno.com/hu/allasok/kulso/543362) – Franta · remote · **72**
-- [Responsable administratif (H/F)](https://haszno.com/hu/allasok/kulso/543358) – Franta · remote · **72**
-- [Assistant achats confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543031) – Franta · **74**
-- [Assistant de direction confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543017) – Franta · remote · **72**
+- [Assistant administratif Senior (H/F)](https://haszno.com/hu/allasok/kulso/543593) – Franta · **72**
+- [Office Manager confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543592) – Franta · remote · **70**
+- [Assistant administratif confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543364) – Franta · remote · **70**
+- [Gestionnaire back-office Junior (H/F)](https://haszno.com/hu/allasok/kulso/543363) – Franta · remote · **70**
+- [Assistant administratif Junior (H/F)](https://haszno.com/hu/allasok/kulso/543362) – Franta · remote · **70**
+- [Responsable administratif (H/F)](https://haszno.com/hu/allasok/kulso/543358) – Franta · remote · **70**
+- [Assistant achats confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543031) – Franta · **72**
+- [Assistant de direction confirmé (H/F)](https://haszno.com/hu/allasok/kulso/543017) – Franta · remote · **70**
 
 ## Sopra Steria (13)
 
@@ -1161,19 +1161,19 @@ Haszno Score: **75**/100
 
 ## Volga Partners (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [French Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/481273) – France · **70**
+- [French Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/481273) – France · **65**
 
 ## VosCours (5)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Professeur d'Anglais (FCE) - Travail Online Sans Expérience Requise](https://haszno.com/hu/allasok/kulso/513315) – France · **70**
 - [Job Étudiant - Professeur de Yoga - Emploi Saisonnier](https://haszno.com/hu/allasok/kulso/509269) – France · **70**
 - [Biologiste pour Donner des Cours Particuliers de Sciences](https://haszno.com/hu/allasok/kulso/509098) – France · **70**
 - [Télétravail - Soutien Scolaire et Aide Aux Devoirs Remise à Niveau](https://haszno.com/hu/allasok/kulso/485538) – France · **70**
-- [Professeur de Français - Enseignant cours particuliers FLE - Emploi en espèces](https://haszno.com/hu/allasok/kulso/481296) – France · **70**
+- [Professeur de Français - Enseignant cours particuliers FLE - Emploi en espèces](https://haszno.com/hu/allasok/kulso/481296) – France · **65**
 
 ## Waat (1)
 

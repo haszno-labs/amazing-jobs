@@ -76,9 +76,9 @@ Haszno Score: **79**/100
 
 ## DHNN (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – Argentina · **65**
+- [Visual Designer - (Freelance)](https://haszno.com/hu/allasok/kulso/534028) – Argentina · **63**
 
 ## elev8.io (2)
 

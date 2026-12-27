@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,907 open jobs · 2,611 companies · Haszno Score 74/100 · 🆕 119 new in 24 h
+11,921 open jobs · 2,614 companies · Haszno Score 74/100 · 🆕 130 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -840,14 +840,19 @@ Haszno Score: **70**/100
 
 - [Massageterapeut / receptionist](https://haszno.com/hu/allasok/kulso/583778) – Malmö · **70**
 
-## Norrtälje kommun (4)
+## Norrtälje kommun (9)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Skolsköterska Norrtälje kommun 100%](https://haszno.com/hu/allasok/kulso/636421) – Norrtälje · **72**
-- [Socialsekreterare Vuxenenheten](https://haszno.com/hu/allasok/kulso/633081) – Norrtälje · **72**
-- [Modersmålslärare/studiehandledare](https://haszno.com/hu/allasok/kulso/615522) – Norrtälje · **72**
-- [Administratör till socialförvaltningen](https://haszno.com/hu/allasok/kulso/574294) – Norrtälje · **67**
+- [Brandman Norrtälje deltid](https://haszno.com/hu/allasok/kulso/717293) – Norrtälje · **74** · 🆕
+- [Brandman Hallstavik](https://haszno.com/hu/allasok/kulso/717292) – Norrtälje · **74** · 🆕
+- [Brandman Älmsta](https://haszno.com/hu/allasok/kulso/717291) – Norrtälje · **74** · 🆕
+- [Brandman Blidö](https://haszno.com/hu/allasok/kulso/717290) – Norrtälje · **74** · 🆕
+- [Brandman Rimbo](https://haszno.com/hu/allasok/kulso/717289) – Norrtälje · **74** · 🆕
+- [Skolsköterska Norrtälje kommun 100%](https://haszno.com/hu/allasok/kulso/636421) – Norrtälje · **74**
+- [Socialsekreterare Vuxenenheten](https://haszno.com/hu/allasok/kulso/633081) – Norrtälje · **74**
+- [Modersmålslärare/studiehandledare](https://haszno.com/hu/allasok/kulso/615522) – Norrtälje · **74**
+- [Administratör till socialförvaltningen](https://haszno.com/hu/allasok/kulso/574294) – Norrtälje · **69**
 
 ## Norrtälje vatten och avfall AB (1)
 
@@ -2022,7 +2027,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **67**/100
 
-- [Receptionist](https://haszno.com/hu/allasok/kulso/685269) – Helsingborg · **67** · 🆕
+- [Receptionist](https://haszno.com/hu/allasok/kulso/685269) – Helsingborg · **67**
 
 ## Paradiskompaniet AB (4)
 
@@ -3810,10 +3815,11 @@ Haszno Score: **72**/100
 - [USKA/omvårdnadsassistent, sommarvik hälso- och sjukvården](https://haszno.com/hu/allasok/kulso/541341) – Linköping · **72**
 - [Biomedicinsk analytiker till Vårdcentralen Ryd](https://haszno.com/hu/allasok/kulso/541216) – Linköping · **67**
 
-## REGION SKÅNE (103)
+## REGION SKÅNE (104)
 
 Haszno Score: **71**/100
 
+- [Sjuksköterskor, timanställning, till LARO i Malmö](https://haszno.com/hu/allasok/kulso/717287) – Malmö · **74** · 🆕
 - [Diabetessjuksköterska till Vårdcentralen Norra Fäladen i Lund](https://haszno.com/hu/allasok/kulso/640482) – Lund · **74**
 - [Underläkare till Vårdcentralen Löddeköpinge](https://haszno.com/hu/allasok/kulso/640387) – Kävlinge · **74**
 - [Distriktsläkare i allmänmedicin till Vårdcentralen Löddeköpinge](https://haszno.com/hu/allasok/kulso/640386) – Kävlinge · **74**
@@ -6136,22 +6142,3 @@ Haszno Score: **66**/100
 - [Sommarvikarier till Omsorgen](https://haszno.com/hu/allasok/kulso/701604) – Smedjebacken · **67**
 - [Familjebehandlare](https://haszno.com/hu/allasok/kulso/542329) – Smedjebacken · **65**
 - [Förskollärare till Fridhems förskola](https://haszno.com/hu/allasok/kulso/542232) – Smedjebacken · **65**
-
-## Smith, Sienna (2)
-
-Haszno Score: **61**/100
-
-- [Erfaren B2B-säljare - med hög intjäningspotential](https://haszno.com/hu/allasok/kulso/659348) – Sweden · **64**
-- [LIA-praktik\: B2B-säljare(4 platser, på distans)](https://haszno.com/hu/allasok/kulso/541064) – Sweden · **57**
-
-## Snöstjärnan Hotell AB (1)
-
-Haszno Score: **75**/100
-
-- [Vi söker kock till Storlien](https://haszno.com/hu/allasok/kulso/632997) – Åre · **75**
-
-## Social och pedagogisk utveckling Sverige AB (1)
-
-Haszno Score: **77**/100
-
-- [Sveriges trevligaste assistansjobb](https://haszno.com/hu/allasok/kulso/677953) – Lund · **77**

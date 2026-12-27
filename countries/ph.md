@@ -85,13 +85,13 @@ Haszno Score: **77**/100
 
 ## BJAK (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – Philippines · remote · **76**
 - [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **76**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Philippines · **80**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Philippines · **80**
-- [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/626836) – Philippines · **80**
+- [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/626836) – Philippines · **75**
 
 ## Boogie Consulting &amp; Projects (1)
 
@@ -218,10 +218,10 @@ Haszno Score: **66**/100
 
 ## EXL (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Lead Assistant Manager \| Sapphire \| Financial Analyst \| Shared Services](https://haszno.com/hu/allasok/kulso/538175) – Philippines · **72**
-- [AssistantManager](https://haszno.com/hu/allasok/kulso/538160) – Philippines · **72**
+- [Lead Assistant Manager \| Sapphire \| Financial Analyst \| Shared Services](https://haszno.com/hu/allasok/kulso/538175) – Philippines · **70**
+- [AssistantManager](https://haszno.com/hu/allasok/kulso/538160) – Philippines · **70**
 
 ## Expedock (2)
 
@@ -276,9 +276,9 @@ Haszno Score: **65**/100
 
 ## Fyfe (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Senior Electrical Engineer](https://haszno.com/hu/allasok/kulso/481308) – Philippines · **65**
+- [Senior Electrical Engineer](https://haszno.com/hu/allasok/kulso/481308) – Philippines · **60**
 
 ## Gloss (1)
 
@@ -380,9 +380,9 @@ Haszno Score: **80**/100
 
 ## LiveAboard.com BV (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Rates and Availability Agent](https://haszno.com/hu/allasok/kulso/626974) – Philippines · **78**
+- [Rates and Availability Agent](https://haszno.com/hu/allasok/kulso/626974) – Philippines · **73**
 
 ## Med-Metrix (1)
 

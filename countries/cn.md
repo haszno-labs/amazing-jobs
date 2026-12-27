@@ -1,10 +1,10 @@
 # China – Kína
 
-71 open jobs · 45 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+71 open jobs · 45 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [HRBP](https://haszno.com/hu/allasok/kulso/703502) – CAXA – Beijing, China · **70** · 🆕
 - [区域总监](https://haszno.com/hu/allasok/kulso/703501) – CAXA – Ningbo, Zhejiang, China · **70** · 🆕
@@ -12,7 +12,6 @@
 - [AI Agent开发工程师](https://haszno.com/hu/allasok/kulso/697455) – 北京汽车研究总院有限公司 – Beijing, China · **69** · 🆕
 - [IoT Field Engineer - China &amp; Region](https://haszno.com/hu/allasok/kulso/706477) – Canonical – China · remote · **83** · 🆕
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – Welo Global – China · remote · **83** · 🆕
-- [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – 成都创信信息技术有限公司 – Qingdao, Shandong, China · **78** · 🆕
 
 ## ABB (1)
 
@@ -105,9 +104,9 @@ Haszno Score: **83**/100
 
 ## Chainlink Labs (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – China · **77**
+- [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – China · **72**
 
 ## ChinaNetCenter - The leading CDN &amp; IDC provider in China (3)
 
@@ -131,10 +130,10 @@ Haszno Score: **73**/100
 
 ## Danaher (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **80**
-- [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **80**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **75**
 - [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **73**
 
 ## Deloitte (1)
@@ -254,9 +253,9 @@ Haszno Score: **70**/100
 
 ## Watts Water Technologies (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – China · **70**
+- [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – China · **65**
 
 ## Welo Global (4)
 
@@ -290,7 +289,7 @@ Haszno Score: **73**/100
 Haszno Score: **74**/100
 
 - [Machine Learning AI 工程师](https://haszno.com/hu/allasok/kulso/694241) – Qingdao, Shandong, China · **70**
-- [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – Qingdao, Shandong, China · **78** · 🆕
+- [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – Qingdao, Shandong, China · **78**
 
 ## 立邦中国 (1)
 

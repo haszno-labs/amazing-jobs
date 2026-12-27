@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,639 open jobs · 1,100 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
+4,639 open jobs · 1,100 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -584,9 +584,9 @@ Haszno Score: **84**/100
 
 ## RSA Security (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Senior Consultant, Product Program Management](https://haszno.com/hu/allasok/kulso/481283) – United Kingdom · **65**
+- [Senior Consultant, Product Program Management](https://haszno.com/hu/allasok/kulso/481283) – United Kingdom · **60**
 
 ## Rubax (3)
 
@@ -1228,9 +1228,9 @@ Haszno Score: **71**/100
 
 ## Suvoda (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Project Delivery Manager](https://haszno.com/hu/allasok/kulso/626895) – United Kingdom · **75**
+- [Project Delivery Manager](https://haszno.com/hu/allasok/kulso/626895) – United Kingdom · **70**
 
 ## Sweetcarolinatravels (7)
 
@@ -1317,9 +1317,9 @@ Haszno Score: **81**/100
 
 ## Talogy (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533999) – United Kingdom · **70**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533999) – United Kingdom · **68**
 
 ## Tate &amp; Harriss - Property Recruitment (1)
 
@@ -1475,11 +1475,11 @@ Haszno Score: **63**/100
 
 ## The Ardonagh Group (3)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Digital Product Specialist](https://haszno.com/hu/allasok/kulso/657535) – United Kingdom · **75**
 - [Senior Network Lead](https://haszno.com/hu/allasok/kulso/593025) – United Kingdom · **70**
-- [Placement Support Executive -Remote](https://haszno.com/hu/allasok/kulso/481316) – United Kingdom · **68**
+- [Placement Support Executive -Remote](https://haszno.com/hu/allasok/kulso/481316) – United Kingdom · **63**
 
 ## The Automobile Association (3)
 
@@ -2031,9 +2031,9 @@ Haszno Score: **73**/100
 
 ## uMed (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Backend Engineer](https://haszno.com/hu/allasok/kulso/481259) – United Kingdom · **65**
+- [Backend Engineer](https://haszno.com/hu/allasok/kulso/481259) – United Kingdom · **60**
 
 ## UnderwriteMe (1)
 

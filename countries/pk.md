@@ -13,9 +13,9 @@
 
 ## AceCPAs (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Accounting Training &amp; Onboarding Specialist (QuickBooks &amp; AI)](https://haszno.com/hu/allasok/kulso/533976) – Pakistan · **65**
+- [Accounting Training &amp; Onboarding Specialist (QuickBooks &amp; AI)](https://haszno.com/hu/allasok/kulso/533976) – Pakistan · **63**
 
 ## Any Where Talent (1)
 

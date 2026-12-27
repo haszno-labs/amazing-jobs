@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-562 open jobs · 347 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+564 open jobs · 349 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Kárrendezési koordinátor](https://haszno.com/hu/allasok/kulso/713969) – Scania Magyarország – Budapest · **77** · 🆕
 - [Senior Analyst Internal Controls (F/M/X)](https://haszno.com/hu/allasok/kulso/710612) – Mondelēz International – Budapest · **84** · 🆕
 - [Order Manager Trainee](https://haszno.com/hu/allasok/kulso/708149) – Omterra – Budapest · **82** · 🆕
 - [CRM Menedzser](https://haszno.com/hu/allasok/kulso/703489) – Processhunt Kft. – Pest · **83** · 🆕
@@ -437,6 +438,12 @@ Haszno Score: **78**/100
 - [Data &amp; Transformation Project Manager, EMEA (French Language)](https://haszno.com/hu/allasok/kulso/650705) – Hungary · **77**
 - [AP/AR Analyst (Junior to Senior) - (1 day per week in the office)](https://haszno.com/hu/allasok/kulso/575346) – Budapest · **77**
 - [Workplace Analyst - Client Delivery](https://haszno.com/hu/allasok/kulso/515917) – Hungary · **70**
+
+## Csongrád-Csanád Megyei Kormányhivatal (1)
+
+Haszno Score: **83**/100
+
+- [osztályvezető](https://haszno.com/hu/allasok/kulso/716622) – Makó · **83**
 
 ## Dalmand Zrt. (1)
 
@@ -1840,6 +1847,12 @@ Haszno Score: **67**/100
 Haszno Score: **73**/100
 
 - [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **73**
+
+## Scania Magyarország (1)
+
+Haszno Score: **77**/100
+
+- [Kárrendezési koordinátor](https://haszno.com/hu/allasok/kulso/713969) – Budapest · **77** · 🆕
 
 ## Securitas (1)
 

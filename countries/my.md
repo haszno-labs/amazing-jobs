@@ -23,10 +23,10 @@ Haszno Score: **70**/100
 
 ## BJAK (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Malaysia · **80**
-- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Malaysia · **80**
+- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Malaysia · **75**
 
 ## CONFIDENTIAL (1)
 
@@ -60,9 +60,9 @@ Haszno Score: **75**/100
 
 ## Pavebank (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Malaysia · **81**
+- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Malaysia · **76**
 
 ## Productive Playhouse (2)
 

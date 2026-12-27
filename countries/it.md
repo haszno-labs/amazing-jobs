@@ -1733,9 +1733,9 @@ Haszno Score: **69**/100
 
 ## Bitsight (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/626873) – Italy · **73**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/626873) – Italy · **68**
 
 ## C2C (1)
 
@@ -1745,9 +1745,9 @@ Haszno Score: **57**/100
 
 ## Cargobeamer (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Sales Manager (m/w/d) für Italien](https://haszno.com/hu/allasok/kulso/481408) – Italy · **65**
+- [Sales Manager (m/w/d) für Italien](https://haszno.com/hu/allasok/kulso/481408) – Italy · **60**
 
 ## CESPIM S.r.l. (1)
 
@@ -4613,9 +4613,9 @@ Haszno Score: **70**/100
 
 ## Magna Financial (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Business Development - Italian Market](https://haszno.com/hu/allasok/kulso/534012) – Italy · **65**
+- [Senior Business Development - Italian Market](https://haszno.com/hu/allasok/kulso/534012) – Italy · **63**
 
 ## Manpower - 881 Core Onsite (2)
 

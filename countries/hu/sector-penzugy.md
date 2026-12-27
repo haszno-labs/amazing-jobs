@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-388 open jobs · 225 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+389 open jobs · 226 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1039,6 +1039,12 @@ Haszno Score: **78**/100
 Haszno Score: **86**/100
 
 - [pénzügyi szakreferens, pénztáros](https://haszno.com/hu/allasok/kulso/686375) – Budapest · **86**
+
+## Nemzeti Kommunikációs Hivatal (1)
+
+Haszno Score: **85**/100
+
+- [Számviteli referens](https://haszno.com/hu/allasok/kulso/716448) – Budapest · **85**
 
 ## Norsk Hydro (1)
 

@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,639 open jobs · 1,100 companies · Haszno Score 77/100 · 🆕 31 new in 24 h
+4,639 open jobs · 1,100 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
 - [AI Engineer I - Zonda - Glasgow, Scotland, United Kingdom](https://haszno.com/hu/allasok/kulso/709412) – CoStar – Glasgow, Scotland, UK · **73** · 🆕
 - [Strategic Pursuits Account Executive, UKI](https://haszno.com/hu/allasok/kulso/706236) – GitLab – United Kingdom · remote · **83** · 🆕
@@ -37,8 +37,6 @@
 - [Senior Solutions Engineer, Enterprise](https://haszno.com/hu/allasok/kulso/688507) – Tailscale – United Kingdom · remote · **82** · 🆕
 - [FDE](https://haszno.com/hu/allasok/kulso/688508) – Tailscale – United Kingdom · remote · **80** · 🆕
 - [Senior Technical Support Engineer, EMEA](https://haszno.com/hu/allasok/kulso/688509) – Horizon3.ai – United Kingdom · remote · **82** · 🆕
-- [Actuarial Associate, UK](https://haszno.com/hu/allasok/kulso/688511) – Lemonade – United Kingdom · remote · **78** · 🆕
-- [Manager, EMEA Community (Contract)](https://haszno.com/hu/allasok/kulso/688515) – Reddit – United Kingdom · remote · **82** · 🆕
 
 ## 1st Central (1)
 
@@ -883,9 +881,9 @@ Haszno Score: **70**/100
 
 ## Aura IT Solutions (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Network &amp; Systems Administrator](https://haszno.com/hu/allasok/kulso/534027) – United Kingdom · **65**
+- [Network &amp; Systems Administrator](https://haszno.com/hu/allasok/kulso/534027) – United Kingdom · **63**
 
 ## Australasian Recruitment Company (5)
 
@@ -1150,9 +1148,9 @@ Haszno Score: **65**/100
 
 ## BJAK (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Head of Compliance and Risk (UK)](https://haszno.com/hu/allasok/kulso/626843) – United Kingdom · **80**
+- [Head of Compliance and Risk (UK)](https://haszno.com/hu/allasok/kulso/626843) – United Kingdom · **75**
 - [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/485566) – United Kingdom · **73**
 
 ## Blockaid (1)
@@ -1984,10 +1982,10 @@ Haszno Score: **61**/100
 
 ## Colibri Digital (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/551581) – United Kingdom · **70**
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/481274) – United Kingdom · **68**
+- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/481274) – United Kingdom · **63**
 
 ## Collective.work (1)
 
@@ -2224,9 +2222,9 @@ Haszno Score: **78**/100
 
 ## CrispyVoice GmbH (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [CTO &amp; Co-Founder](https://haszno.com/hu/allasok/kulso/481395) – United Kingdom · **73**
+- [CTO &amp; Co-Founder](https://haszno.com/hu/allasok/kulso/481395) – United Kingdom · **68**
 
 ## Crone Corkill (1)
 
@@ -2282,9 +2280,9 @@ Haszno Score: **75**/100
 
 ## Cutover (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Director, Partner Sales](https://haszno.com/hu/allasok/kulso/534002) – United Kingdom · **68**
+- [Director, Partner Sales](https://haszno.com/hu/allasok/kulso/534002) – United Kingdom · **66**
 
 ## Cygnet (9)
 
@@ -3504,14 +3502,14 @@ Haszno Score: **74**/100
 
 ## Grafana Labs (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Senior Observability Architect \| UK \| Remote](https://haszno.com/hu/allasok/kulso/591148) – United Kingdom · remote · **78**
 - [Staff AI Engineer, Grafana AI/ML \| United Kingdom \| Remote](https://haszno.com/hu/allasok/kulso/591140) – United Kingdom · remote · **78**
 - [People Technology Analyst \| United Kingdom \| Remote](https://haszno.com/hu/allasok/kulso/491739) – United Kingdom · remote · **75**
 - [Sales Development Representative \| UK \| Remote](https://haszno.com/hu/allasok/kulso/491735) – United Kingdom · remote · **71**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| UK \| Remote](https://haszno.com/hu/allasok/kulso/491730) – United Kingdom · remote · **71**
-- [Senior Solutions Engineer \| UK \| Remote](https://haszno.com/hu/allasok/kulso/481430) – United Kingdom · **70**
+- [Senior Solutions Engineer \| UK \| Remote](https://haszno.com/hu/allasok/kulso/481430) – United Kingdom · **65**
 
 ## Grafton Banks Limited (1)
 
@@ -4249,11 +4247,11 @@ Haszno Score: **77**/100
 
 ## Impact HR (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Payroll Consultant](https://haszno.com/hu/allasok/kulso/643363) – United Kingdom · **73**
 - [HR Advisor](https://haszno.com/hu/allasok/kulso/638102) – United Kingdom · **73**
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/626932) – United Kingdom · **73**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/626932) – United Kingdom · **68**
 
 ## IMPRESSION RECRUITMENT LIMITED (1)
 
@@ -4868,7 +4866,7 @@ Haszno Score: **77**/100
 - [Actuary, UK](https://haszno.com/hu/allasok/kulso/706243) – United Kingdom · remote · **78** · 🆕
 - [Complaints Specialist, UK](https://haszno.com/hu/allasok/kulso/706241) – United Kingdom · remote · **76** · 🆕
 - [Senior Insurance Product Manager, UK Market](https://haszno.com/hu/allasok/kulso/706240) – United Kingdom · remote · **76** · 🆕
-- [Actuarial Associate, UK](https://haszno.com/hu/allasok/kulso/688511) – United Kingdom · remote · **78** · 🆕
+- [Actuarial Associate, UK](https://haszno.com/hu/allasok/kulso/688511) – United Kingdom · remote · **78**
 
 ## Leonardo SpA (5)
 
@@ -6420,9 +6418,9 @@ Haszno Score: **71**/100
 
 ## Pavebank (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Senior Trader](https://haszno.com/hu/allasok/kulso/626846) – United Kingdom · **81**
+- [Senior Trader](https://haszno.com/hu/allasok/kulso/626846) – United Kingdom · **76**
 
 ## Pear recruitment (1)
 
@@ -7006,9 +7004,9 @@ Haszno Score: **78**/100
 
 ## Public Library of Science (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [PLOS Medicine Associate Editor-12 month FTC](https://haszno.com/hu/allasok/kulso/481320) – United Kingdom · **65**
+- [PLOS Medicine Associate Editor-12 month FTC](https://haszno.com/hu/allasok/kulso/481320) – United Kingdom · **60**
 
 ## Purchasing Professionals Ltd (1)
 
@@ -7415,7 +7413,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **82**/100
 
-- [Manager, EMEA Community (Contract)](https://haszno.com/hu/allasok/kulso/688515) – United Kingdom · remote · **82** · 🆕
+- [Manager, EMEA Community (Contract)](https://haszno.com/hu/allasok/kulso/688515) – United Kingdom · remote · **82**
 
 ## RedTech Recruitment (1)
 

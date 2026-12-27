@@ -55,9 +55,9 @@ Haszno Score: **59**/100
 
 ## Aleph (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Client Partner - ChatGPT Ads byAleph](https://haszno.com/hu/allasok/kulso/481376) – Estonia · **68**
+- [Client Partner - ChatGPT Ads byAleph](https://haszno.com/hu/allasok/kulso/481376) – Estonia · **63**
 
 ## Alliance for Recruitment (2)
 

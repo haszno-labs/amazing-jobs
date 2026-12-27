@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,629 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
+7,631 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1672,10 +1672,12 @@ Haszno Score: **60**/100
 - [ŘIDIČI/KY NÁKLADNÍCH AUTOMOBILŮ (kromě tahačů)](https://haszno.com/hu/allasok/kulso/561625) – Czechia · **60**
 - [ŘIDIČ/KA TAHAČŮ](https://haszno.com/hu/allasok/kulso/560208) – Czechia · **60**
 
-## SilBi COMPANY s.r.o. (2)
+## SilBi COMPANY s.r.o. (4)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
+- [HĽADÁME ADMINISTRATÍVNEHO PRACOVNÍKA / PRACOVNÍČKU Medzinárodný nábor zamestnancov z tretích krajín – Nemecko](https://haszno.com/hu/allasok/kulso/717179) – Czechia · remote · **84**
+- [Obchodný zástupca pre Nemecko](https://haszno.com/hu/allasok/kulso/717178) – Czechia · remote · **84**
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – NEMECKO](https://haszno.com/hu/allasok/kulso/685267) – Czechia · remote · **82**
 - [HĽADÁME EXTERNÉHO NÁBORÁRA – SRBI A UKRAJINCI](https://haszno.com/hu/allasok/kulso/685266) – Czechia · remote · **84**
 

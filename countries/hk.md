@@ -1,12 +1,12 @@
 # Hong Kong SAR China – Hongkong KKT
 
-14 open jobs · 11 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+16 open jobs · 11 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Ads Quality Rater - Cantonese (Hong Kong)](https://haszno.com/hu/allasok/kulso/688748) – Welo Global – Hong Kong SAR China · remote · **63** · 🆕
+- [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – OKX – Hong Kong, Hong Kong SAR · **83** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -46,10 +46,12 @@ Haszno Score: **70**/100
 
 - [Distribution Corporate Account Manager](https://haszno.com/hu/allasok/kulso/643380) – Hong Kong · **70**
 
-## OKX (2)
+## OKX (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – Hong Kong, Hong Kong SAR · **83** · 🆕
+- [Senior Staff Software Engineer, Trading Service (C++)](https://haszno.com/hu/allasok/kulso/715331) – Hong Kong, Hong Kong SAR · **79**
 - [Senior Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/660444) – Hong Kong, Hong Kong SAR · **79**
 - [Senior Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/641753) – Hong Kong, Hong Kong SAR · **79**
 
@@ -61,15 +63,15 @@ Haszno Score: **65**/100
 
 ## VaynerMedia (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Senior Content Creator (Contract)](https://haszno.com/hu/allasok/kulso/481335) – Hong Kong · **65**
+- [Senior Content Creator (Contract)](https://haszno.com/hu/allasok/kulso/481335) – Hong Kong · **60**
 
 ## Welo Global (1)
 
 Haszno Score: **63**/100
 
-- [Ads Quality Rater - Cantonese (Hong Kong)](https://haszno.com/hu/allasok/kulso/688748) – Hong Kong SAR China · remote · **63** · 🆕
+- [Ads Quality Rater - Cantonese (Hong Kong)](https://haszno.com/hu/allasok/kulso/688748) – Hong Kong SAR China · remote · **63**
 
 ## Zscaler (1)
 

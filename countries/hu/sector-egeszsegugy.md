@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-177 open jobs · 110 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+178 open jobs · 110 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -147,10 +147,11 @@ Haszno Score: **76**/100
 - [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/499276) – Cegléd · **76**
 - [Oxyológus szakorvos](https://haszno.com/hu/allasok/kulso/499270) – Cegléd · **76**
 
-## Ceva Santé Animale (2)
+## Ceva Santé Animale (3)
 
 Haszno Score: **75**/100
 
+- [GID Laboráns](https://haszno.com/hu/allasok/kulso/716751) – Budapest · **75**
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/676920) – Budapest · **75**
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/676280) – Budapest · **75**
 

@@ -1,11 +1,13 @@
 # Budapest · Hungary – Magyarország
 
-1,568 open jobs · 684 companies · Haszno Score 79/100 · 🆕 25 new in 24 h
+1,573 open jobs · 685 companies · Haszno Score 79/100 · 🆕 27 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
+- [Kárrendezési koordinátor](https://haszno.com/hu/allasok/kulso/713969) – Scania Magyarország – Budapest · **77** · 🆕
+- [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – SAP – Budapest · **78** · 🆕
 - [Senior Analyst Internal Controls (F/M/X)](https://haszno.com/hu/allasok/kulso/710612) – Mondelēz International – Budapest · **84** · 🆕
 - [Felnőtt SZAKÁPOLÓ / ÁPOLÓ](https://haszno.com/hu/allasok/kulso/710611) – Mozgássérültek Budapesti Egyesülete / Budapest Association of People with Disabilities – Budapest · **85** · 🆕
 - [Collection &amp; Retention Lead – INSURANCE](https://haszno.com/hu/allasok/kulso/708712) – UNIQA Biztosító – Budapest · **80** · 🆕
@@ -849,10 +851,11 @@ Haszno Score: **75**/100
 - [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/645982) – Budapest · **76**
 - [Credit and Trade Loan Analyst](https://haszno.com/hu/allasok/kulso/641735) – Budapest · **74**
 
-## Ceva Santé Animale (7)
+## Ceva Santé Animale (8)
 
 Haszno Score: **76**/100
 
+- [GID Laboráns](https://haszno.com/hu/allasok/kulso/716751) – Budapest · **75**
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/676920) – Budapest · **75**
 - [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/676281) – Budapest · **73**
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/676280) – Budapest · **75**
@@ -3416,10 +3419,11 @@ Haszno Score: **79**/100
 - [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261237) – Budapest · **75**
 - [Osztályvezető](https://haszno.com/hu/allasok/kulso/261236) – Budapest · **75**
 
-## Nemzeti Kommunikacios Hivatal (1)
+## Nemzeti Kommunikációs Hivatal (2)
 
-Haszno Score: **73**/100
+Haszno Score: **79**/100
 
+- [Számviteli referens](https://haszno.com/hu/allasok/kulso/716448) – Budapest · **85**
 - [Senior kommunikációs referens](https://haszno.com/hu/allasok/kulso/619726) – Budapest · **73**
 
 ## Nemzeti Közszolgálati Egyetem (1)
@@ -4073,10 +4077,11 @@ Haszno Score: **74**/100
 - [Customer Contact Management Team Lead (German Speaking)](https://haszno.com/hu/allasok/kulso/551279) – Budapest · **73**
 - [Sales Order Management Senior Analyst (German speaking)](https://haszno.com/hu/allasok/kulso/551277) – Budapest · **73**
 
-## SAP (10)
+## SAP (11)
 
 Haszno Score: **76**/100
 
+- [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **78** · 🆕
 - [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/698103) – Budapest · **78**
 - [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **76**
 - [Junior AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/675329) – Budapest · **76**
@@ -4087,6 +4092,12 @@ Haszno Score: **76**/100
 - [Junior Machine Learning Engineer -Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/625006) – Budapest · **78**
 - [AI Adoption &amp; Change Lead](https://haszno.com/hu/allasok/kulso/611981) – Budapest · **71**
 - [AI Finance Engineer](https://haszno.com/hu/allasok/kulso/611980) – Budapest · **71**
+
+## Scania Magyarország (1)
+
+Haszno Score: **77**/100
+
+- [Kárrendezési koordinátor](https://haszno.com/hu/allasok/kulso/713969) – Budapest · **77** · 🆕
 
 ## Sciengineer Kft. (2)
 
@@ -4281,10 +4292,11 @@ Haszno Score: **75**/100
 
 - [Warranty Provision &amp; BI Specialist](https://haszno.com/hu/allasok/kulso/710038) – Budapest · **75**
 
-## Soroksári Buci Pékség (5)
+## Soroksári Buci Pékség (6)
 
 Haszno Score: **78**/100
 
+- [Pék](https://haszno.com/hu/allasok/kulso/716739) – Budapest · **76**
 - [Süteményes pék](https://haszno.com/hu/allasok/kulso/689899) – Budapest · **76**
 - [Cukrász](https://haszno.com/hu/allasok/kulso/686381) – Budapest · **76**
 - [Pék — éjszakai műszak](https://haszno.com/hu/allasok/kulso/686379) – Budapest · **76**

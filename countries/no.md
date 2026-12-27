@@ -1,6 +1,6 @@
 # Norway – Norvégia
 
-18 open jobs · 11 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+18 open jobs · 11 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,9 +60,9 @@ Haszno Score: **77**/100
 
 ## TSMG (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Norwegian Voice Recording Participant – Remote Opportunity](https://haszno.com/hu/allasok/kulso/481323) – Norway · **73**
+- [Norwegian Voice Recording Participant – Remote Opportunity](https://haszno.com/hu/allasok/kulso/481323) – Norway · **68**
 
 ## Universal Consulting s.r.o. (4)
 

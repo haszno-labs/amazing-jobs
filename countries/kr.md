@@ -24,7 +24,7 @@ Haszno Score: **79**/100
 - [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/631330) – South Korea · **80**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631289) – South Korea · **80**
 - [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/631266) – South Korea · **80**
-- [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/626864) – South Korea · **80**
+- [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/626864) – South Korea · **75**
 
 ## Cohere (1)
 

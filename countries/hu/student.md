@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-610 open jobs · 144 companies · Haszno Score 78/100 · 🆕 13 new in 24 h
+617 open jobs · 148 companies · Haszno Score 78/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -236,6 +236,12 @@ Haszno Score: **83**/100
 
 - [igazgatási ügyintéző](https://haszno.com/hu/allasok/kulso/644070) – Csobánka · **83**
 
+## Csongrád-Csanád Megyei Kormányhivatal (1)
+
+Haszno Score: **83**/100
+
+- [osztályvezető](https://haszno.com/hu/allasok/kulso/716622) – Makó · **83**
+
 ## Csömör Nagyközség Önkormányzata (1)
 
 Haszno Score: **81**/100
@@ -312,6 +318,14 @@ Haszno Score: **68**/100
 - [ÜGESS BE AZ ÚJÉVBE A KINCSEM PARKBAN!](https://haszno.com/hu/allasok/kulso/639136) – Budapest · **72**
 - [HR GYAKORNOKOT KERESÜNK EGY DEBRECENI IRODÁBA, JANUÁRI KEZDÉSSEL!](https://haszno.com/hu/allasok/kulso/639135) – Hajdú-Bihar · **63**
 
+## Dunaújvárosi Tankerületi Központ (3)
+
+Haszno Score: **78**/100
+
+- [Német nyelv-bármely szakos tanár](https://haszno.com/hu/allasok/kulso/716694) – Sárkeresztúr · **78**
+- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/716693) – Sárkeresztúr · **78**
+- [Magyar nyelv és irodalom szakos tanár](https://haszno.com/hu/allasok/kulso/716692) – Sárkeresztúr · **78**
+
 ## Eco Energy Group Kft. (1)
 
 Haszno Score: **85**/100
@@ -337,10 +351,11 @@ Haszno Score: **79**/100
 - [Gazdasági munkatárs](https://haszno.com/hu/allasok/kulso/548158) – Hungary · **75**
 - [Kereskedelmi asszisztens - Budaörs](https://haszno.com/hu/allasok/kulso/502979) – Budaörs · **83**
 
-## Érdi Tankerületi Központ (2)
+## Érdi Tankerületi Központ (3)
 
 Haszno Score: **70**/100
 
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/716737) – Érd · **70**
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710042) – Érd · **70**
 - [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/710041) – Érd · **70**
 
@@ -1037,6 +1052,12 @@ Haszno Score: **86**/100
 - [Osztályvezető (Növény- és Talajvédelmi Nemzeti Referencia Laboratórium)](https://haszno.com/hu/allasok/kulso/686972) – Velence · **86**
 - [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/585209) – Budapest · **86**
 
+## Nemzeti Kommunikációs Hivatal (1)
+
+Haszno Score: **85**/100
+
+- [Számviteli referens](https://haszno.com/hu/allasok/kulso/716448) – Budapest · **85**
+
 ## Nemzeti Közszolgálati Egyetem (1)
 
 Haszno Score: **85**/100
@@ -1196,6 +1217,12 @@ Haszno Score: **65**/100
 Haszno Score: **76**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/519243) – Hungary · remote · **76**
+
+## Suzuki (1)
+
+Haszno Score: **77**/100
+
+- [Operátor (Összeszerelő üzem)](https://haszno.com/hu/allasok/kulso/716618) – Esztergom · **77**
 
 ## Szederinda Óvoda és Konyha (1)
 

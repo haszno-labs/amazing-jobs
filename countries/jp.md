@@ -121,9 +121,9 @@ Haszno Score: **72**/100
 
 ## One World Global Services (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626903) – Japan · **77**
+- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626903) – Japan · **72**
 
 ## Precision Medicine Group (1)
 

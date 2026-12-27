@@ -1,13 +1,12 @@
 # Türkiye – Törökország
 
-18 open jobs · 10 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+18 open jobs · 10 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Mindrift – Turkey · **77** · 🆕
-- [Ads Quality Rater - Farsi (Turkey)](https://haszno.com/hu/allasok/kulso/688747) – Welo Global – Türkiye · remote · **63** · 🆕
 
 ## Bentego (1)
 
@@ -74,5 +73,5 @@ Haszno Score: **81**/100
 
 Haszno Score: **69**/100
 
-- [Ads Quality Rater - Farsi (Turkey)](https://haszno.com/hu/allasok/kulso/688747) – Türkiye · remote · **63** · 🆕
+- [Ads Quality Rater - Farsi (Turkey)](https://haszno.com/hu/allasok/kulso/688747) – Türkiye · remote · **63**
 - [Bellatrix\: English &gt; Turkish Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/508681) – Türkiye · remote · **74**

@@ -37,9 +37,9 @@ Haszno Score: **77**/100
 
 ## Datadog (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/534003) – Thailand · **72**
+- [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/534003) – Thailand · **70**
 - [Strategic Account Executive (Thailand Market)](https://haszno.com/hu/allasok/kulso/512766) – Thailand · remote · **75**
 
 ## Freightos (1)
@@ -56,9 +56,9 @@ Haszno Score: **71**/100
 
 ## Osotspa (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Thailand · **75**
+- [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Thailand · **70**
 - [Customer Network Executive](https://haszno.com/hu/allasok/kulso/517152) – Thailand · **68**
 
 ## Recruitment CoSourcing (1)

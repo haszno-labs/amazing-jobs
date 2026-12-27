@@ -162,9 +162,9 @@ Haszno Score: **75**/100
 
 ## EXL (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – Australia · **72**
+- [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – Australia · **70**
 
 ## ExtraHop (1)
 
@@ -262,10 +262,10 @@ Haszno Score: **77**/100
 
 ## LINC Education (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – Australia · **73**
-- [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – Australia · **73**
+- [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – Australia · **68**
 
 ## MedHealth (1)
 
@@ -281,9 +281,9 @@ Haszno Score: **78**/100
 
 ## One World Global Services (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – Australia · **77**
+- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – Australia · **72**
 
 ## Parexel (1)
 
@@ -319,9 +319,9 @@ Haszno Score: **66**/100
 
 ## Sensiba LLP (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Product Engineer](https://haszno.com/hu/allasok/kulso/481346) – Australia · **68**
+- [Product Engineer](https://haszno.com/hu/allasok/kulso/481346) – Australia · **63**
 
 ## ShiftCare (1)
 
@@ -418,9 +418,9 @@ Haszno Score: **81**/100
 
 ## Work With Us - UP Education (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Health &amp; Safety Wellbeing Advisor](https://haszno.com/hu/allasok/kulso/481359) – Australia · **65**
+- [Health &amp; Safety Wellbeing Advisor](https://haszno.com/hu/allasok/kulso/481359) – Australia · **60**
 
 ## WorkWave (1)
 

@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-244 open jobs · 115 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+244 open jobs · 115 companies · Haszno Score 72/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -239,9 +239,9 @@ Haszno Score: **65**/100
 
 ## Ethikos (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Freelance AI &amp; Workforce Transformation Partner](https://haszno.com/hu/allasok/kulso/481354) – Spain · **68**
+- [Freelance AI &amp; Workforce Transformation Partner](https://haszno.com/hu/allasok/kulso/481354) – Spain · **63**
 
 ## EverAI (1)
 
@@ -283,10 +283,10 @@ Haszno Score: **73**/100
 
 ## Fistrek (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Spain · **70**
-- [Responsable de Servicios IAM/PAM – Ciberseguridad \| Sector Bancario (Remoto)](https://haszno.com/hu/allasok/kulso/481261) – Spain · **68**
+- [Responsable de Servicios IAM/PAM – Ciberseguridad \| Sector Bancario (Remoto)](https://haszno.com/hu/allasok/kulso/481261) – Spain · **63**
 
 ## Foundever (1)
 
@@ -296,19 +296,19 @@ Haszno Score: **73**/100
 
 ## Fusion Consulting (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Spain · **77**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/638148) – Spain · **77**
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/627013) – Spain · **77**
+- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/627013) – Spain · **72**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Spain · **72**
 
 ## GitLab (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/550806) – Spain · remote · **83**
-- [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/534005) – Spain · **75**
+- [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/534005) – Spain · **73**
 - [Strategic Account Executive - Spain](https://haszno.com/hu/allasok/kulso/435181) – Spain · remote · **78**
 
 ## Global Omnium (1)
@@ -383,9 +383,9 @@ Haszno Score: **74**/100
 
 ## International University of La Rioja (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Docentes para el Máster en Inteligencia de Negocio](https://haszno.com/hu/allasok/kulso/481313) – Spain · **68**
+- [Docentes para el Máster en Inteligencia de Negocio](https://haszno.com/hu/allasok/kulso/481313) – Spain · **63**
 
 ## IQVIA (2)
 
@@ -428,7 +428,7 @@ Haszno Score: **72**/100
 - [Java Software Engineer (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/517247) – Spain · **70**
 - [Principal Architect + IA Generativa (100% Remoto)](https://haszno.com/hu/allasok/kulso/513216) – Spain · **70**
 - [Junior Java Developer + IA \| 100% Remoto](https://haszno.com/hu/allasok/kulso/504791) – Spain · **70**
-- [Senior Java Software Engineer \| 100% Remoto](https://haszno.com/hu/allasok/kulso/481384) – Spain · **70**
+- [Senior Java Software Engineer \| 100% Remoto](https://haszno.com/hu/allasok/kulso/481384) – Spain · **65**
 
 ## Lifebit (1)
 
@@ -643,7 +643,7 @@ Haszno Score: **78**/100
 
 ## Skillbourg (48)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Java Developer](https://haszno.com/hu/allasok/kulso/621468) – Spania · remote · **73**
 - [Marketing Manager](https://haszno.com/hu/allasok/kulso/621467) – Spania · remote · **73**
@@ -674,25 +674,25 @@ Haszno Score: **72**/100
 - [Desarrollador Full-Stack Junior](https://haszno.com/hu/allasok/kulso/543789) – Spania · **70**
 - [Especialista SEO/SEM Junior](https://haszno.com/hu/allasok/kulso/543779) – Spania · remote · **70**
 - [Técnico de cuentas a pagar y cobrar](https://haszno.com/hu/allasok/kulso/543778) – Spania · **70**
-- [Responsable financiero](https://haszno.com/hu/allasok/kulso/543590) – Spania · **72**
-- [Data Engineer Junior](https://haszno.com/hu/allasok/kulso/543589) – Spania · remote · **72**
-- [Contable](https://haszno.com/hu/allasok/kulso/543588) – Spania · **72**
-- [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/543579) – Spania · remote · **72**
-- [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/543575) – Spania · remote · **72**
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/543573) – Spania · remote · **72**
-- [Controller financiero](https://haszno.com/hu/allasok/kulso/543572) – Spania · **72**
-- [Técnico de nóminas](https://haszno.com/hu/allasok/kulso/543570) – Spania · remote · **72**
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/543368) – Spania · **72**
-- [Controller financiero](https://haszno.com/hu/allasok/kulso/543359) – Spania · remote · **72**
-- [Content Manager](https://haszno.com/hu/allasok/kulso/543357) – Spania · remote · **72**
-- [Content Manager](https://haszno.com/hu/allasok/kulso/543356) – Spania · remote · **72**
-- [Técnico de cuentas a pagar y cobrar](https://haszno.com/hu/allasok/kulso/543353) – Spania · remote · **72**
-- [Data Engineer Senior](https://haszno.com/hu/allasok/kulso/543350) – Spania · remote · **72**
-- [Técnico de cuentas a pagar y cobrar Junior](https://haszno.com/hu/allasok/kulso/543349) – Spania · **72**
-- [Contable Junior](https://haszno.com/hu/allasok/kulso/543348) – Spania · remote · **72**
-- [Técnico de cuentas a pagar y cobrar Junior](https://haszno.com/hu/allasok/kulso/543033) – Spania · remote · **72**
-- [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/543030) – Spania · remote · **72**
-- [Técnico de soporte informático Senior](https://haszno.com/hu/allasok/kulso/543016) – Spania · remote · **72**
+- [Responsable financiero](https://haszno.com/hu/allasok/kulso/543590) – Spania · **70**
+- [Data Engineer Junior](https://haszno.com/hu/allasok/kulso/543589) – Spania · remote · **70**
+- [Contable](https://haszno.com/hu/allasok/kulso/543588) – Spania · **70**
+- [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/543579) – Spania · remote · **70**
+- [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/543575) – Spania · remote · **70**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/543573) – Spania · remote · **70**
+- [Controller financiero](https://haszno.com/hu/allasok/kulso/543572) – Spania · **70**
+- [Técnico de nóminas](https://haszno.com/hu/allasok/kulso/543570) – Spania · remote · **70**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/543368) – Spania · **70**
+- [Controller financiero](https://haszno.com/hu/allasok/kulso/543359) – Spania · remote · **70**
+- [Content Manager](https://haszno.com/hu/allasok/kulso/543357) – Spania · remote · **70**
+- [Content Manager](https://haszno.com/hu/allasok/kulso/543356) – Spania · remote · **70**
+- [Técnico de cuentas a pagar y cobrar](https://haszno.com/hu/allasok/kulso/543353) – Spania · remote · **70**
+- [Data Engineer Senior](https://haszno.com/hu/allasok/kulso/543350) – Spania · remote · **70**
+- [Técnico de cuentas a pagar y cobrar Junior](https://haszno.com/hu/allasok/kulso/543349) – Spania · **70**
+- [Contable Junior](https://haszno.com/hu/allasok/kulso/543348) – Spania · remote · **70**
+- [Técnico de cuentas a pagar y cobrar Junior](https://haszno.com/hu/allasok/kulso/543033) – Spania · remote · **70**
+- [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/543030) – Spania · remote · **70**
+- [Técnico de soporte informático Senior](https://haszno.com/hu/allasok/kulso/543016) – Spania · remote · **70**
 
 ## Sopra Steria (14)
 
@@ -771,10 +771,10 @@ Haszno Score: **70**/100
 
 ## Utopia Co-Living (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Lead Interior Designer](https://haszno.com/hu/allasok/kulso/684442) – Spain · **78**
-- [Procurement Manager for Construction and FF&amp;E](https://haszno.com/hu/allasok/kulso/481369) – Spain · **71**
+- [Procurement Manager for Construction and FF&amp;E](https://haszno.com/hu/allasok/kulso/481369) – Spain · **66**
 
 ## Valdera (1)
 
@@ -808,12 +808,12 @@ Haszno Score: **67**/100
 
 ## Volga Partners (4)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
 - [AI Performance Evaluator, Film, Theatre &amp; Animation \| French Language Expertise](https://haszno.com/hu/allasok/kulso/489198) – Spain · **70**
-- [AI Performance Evaluator, Film, Theatre &amp; Animation \| Castilian Spanish Language](https://haszno.com/hu/allasok/kulso/481432) – Spain · **70**
-- [AI Performance Evaluator, Film, Theatre &amp; Animation \| German Language Expertise](https://haszno.com/hu/allasok/kulso/481257) – Spain · **70**
-- [AI Performance Evaluator, Film, Theatre &amp; Animation \| Italian Language Expertise](https://haszno.com/hu/allasok/kulso/481254) – Spain · **70**
+- [AI Performance Evaluator, Film, Theatre &amp; Animation \| Castilian Spanish Language](https://haszno.com/hu/allasok/kulso/481432) – Spain · **65**
+- [AI Performance Evaluator, Film, Theatre &amp; Animation \| German Language Expertise](https://haszno.com/hu/allasok/kulso/481257) – Spain · **65**
+- [AI Performance Evaluator, Film, Theatre &amp; Animation \| Italian Language Expertise](https://haszno.com/hu/allasok/kulso/481254) – Spain · **65**
 
 ## Wellhub (2)
 

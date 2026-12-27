@@ -128,9 +128,9 @@ Haszno Score: **70**/100
 
 ## Precoro Inc (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Product Marketing Lead (B2B SaaS)](https://haszno.com/hu/allasok/kulso/481360) – Ukraine · **76**
+- [Product Marketing Lead (B2B SaaS)](https://haszno.com/hu/allasok/kulso/481360) – Ukraine · **71**
 
 ## PwC Ukraine (1)
 

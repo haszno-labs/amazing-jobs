@@ -1,6 +1,6 @@
 # Vietnam – Vietnám
 
-11 open jobs · 9 companies · Haszno Score 74/100
+13 open jobs · 11 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **80**/100
 
 - [Customer Success Producer (Vietnam)](https://haszno.com/hu/allasok/kulso/688782) – Vietnam · remote · **80**
+
+## BIOCODEX (1)
+
+Haszno Score: **80**/100
+
+- [ETC, Key Account Executive, All Genders](https://haszno.com/hu/allasok/kulso/715330) – Ho Chi Minh City, Vietnam · **80**
 
 ## BJAK (3)
 
@@ -23,6 +29,12 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Compliance Specialist](https://haszno.com/hu/allasok/kulso/660435) – Ho Chi Minh City, Vietnam · **75**
+
+## Crossian (1)
+
+Haszno Score: **73**/100
+
+- [Associate Decision Scientist (Data Science) - Meta Performance](https://haszno.com/hu/allasok/kulso/715326) – Ho Chi Minh City, Vietnam · **73**
 
 ## Hach (1)
 

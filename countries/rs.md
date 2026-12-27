@@ -3788,9 +3788,9 @@ Haszno Score: **59**/100
 
 ## LVH Global (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Guest Experience Planner](https://haszno.com/hu/allasok/kulso/481434) – Serbia · **65**
+- [Guest Experience Planner](https://haszno.com/hu/allasok/kulso/481434) – Serbia · **60**
 
 ## M Plus Serbia d.o.o. (8)
 
@@ -6586,10 +6586,10 @@ Haszno Score: **57**/100
 
 ## Syneos Health India Private Limited (3)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
 - [Patient Reimbursement Coordinator - Serbia](https://haszno.com/hu/allasok/kulso/662069) – Serbia · **88**
-- [Clinical Trial Manager II or Senior - Regional or Global - Serbia](https://haszno.com/hu/allasok/kulso/626915) – Serbia · **88**
+- [Clinical Trial Manager II or Senior - Regional or Global - Serbia](https://haszno.com/hu/allasok/kulso/626915) – Serbia · **83**
 - [SSU &amp; Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or](https://haszno.com/hu/allasok/kulso/500737) – Serbia · **81**
 
 ## SZ Student Novi Sad (5)

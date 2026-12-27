@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-320 open jobs · 205 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+323 open jobs · 206 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/713970) – Schaeffler – Szombathely · **80** · 🆕
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708710) – FORNETTI GROUP – Kiskunfélegyháza · **78** · 🆕
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – FORNETTI GROUP – Kecskemét · **78** · 🆕
 - [CNC üzemvezető – műszaki és termelési vezető](https://haszno.com/hu/allasok/kulso/703606) – Premium Parts Design Kft. – Szentendre · **78** · 🆕
@@ -1079,10 +1080,11 @@ Haszno Score: **73**/100
 
 - [Take off operátor](https://haszno.com/hu/allasok/kulso/490925) – Halmajugra · **73**
 
-## Schaeffler (1)
+## Schaeffler (2)
 
-Haszno Score: **67**/100
+Haszno Score: **74**/100
 
+- [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/713970) – Szombathely · **80** · 🆕
 - [Forgácsoló](https://haszno.com/hu/allasok/kulso/537769) – Hungary · **67**
 
 ## Schaeffler Debrecen Kft. (1)
@@ -1142,10 +1144,11 @@ Haszno Score: **73**/100
 
 - [Parkoló ellenőr](https://haszno.com/hu/allasok/kulso/467542) – Sopron · **73**
 
-## Soroksári Buci Pékség (2)
+## Soroksári Buci Pékség (3)
 
 Haszno Score: **76**/100
 
+- [Pék](https://haszno.com/hu/allasok/kulso/716739) – Budapest · **76**
 - [Süteményes pék](https://haszno.com/hu/allasok/kulso/689899) – Budapest · **76**
 - [Pék — éjszakai műszak](https://haszno.com/hu/allasok/kulso/686379) – Budapest · **76**
 
@@ -1172,6 +1175,12 @@ Haszno Score: **74**/100
 Haszno Score: **78**/100
 
 - [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Székesfehérvár · **78**
+
+## Suzuki (1)
+
+Haszno Score: **77**/100
+
+- [Operátor (Összeszerelő üzem)](https://haszno.com/hu/allasok/kulso/716618) – Esztergom · **77**
 
 ## Szigeti Co Kft. (1)
 

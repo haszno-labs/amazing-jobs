@@ -52,9 +52,9 @@ Haszno Score: **73**/100
 
 ## Arkipel (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Platform Lead at Arkipel](https://haszno.com/hu/allasok/kulso/626907) – Netherlands · **70**
+- [Platform Lead at Arkipel](https://haszno.com/hu/allasok/kulso/626907) – Netherlands · **65**
 
 ## ATENA (2)
 
@@ -115,9 +115,9 @@ Haszno Score: **75**/100
 
 ## Danaher (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Director Quality](https://haszno.com/hu/allasok/kulso/481332) – Netherlands · **73**
+- [Senior Director Quality](https://haszno.com/hu/allasok/kulso/481332) – Netherlands · **68**
 
 ## Deloitte (2)
 

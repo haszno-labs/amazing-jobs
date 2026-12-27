@@ -12,10 +12,10 @@ Haszno Score: **75**/100
 
 ## BJAK (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/631216) – Indonesia · **80**
-- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626882) – Indonesia · **80**
+- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626882) – Indonesia · **75**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/485472) – Indonesia · **73**
 
 ## Codekeeper (1)
@@ -82,9 +82,9 @@ Haszno Score: **70**/100
 
 ## Shippit (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Indonesia · **73**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Indonesia · **68**
 - [Platform Engineer](https://haszno.com/hu/allasok/kulso/609466) – Indonesia · **68**
 
 ## Tether Operations Limited (1)

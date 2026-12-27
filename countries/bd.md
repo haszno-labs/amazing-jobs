@@ -1,12 +1,8 @@
 # Bangladesh – Banglades
 
-5 open jobs · 5 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+5 open jobs · 5 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/685111) – DataCrunch – Gulshan, Dhaka, Bangladesh · **73** · 🆕
 
 ## Bangladesh Software Solution (1)
 
@@ -18,7 +14,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **73**/100
 
-- [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/685111) – Gulshan, Dhaka, Bangladesh · **73** · 🆕
+- [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/685111) – Gulshan, Dhaka, Bangladesh · **73**
 
 ## Keeal (1)
 

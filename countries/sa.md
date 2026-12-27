@@ -1,6 +1,6 @@
 # Saudi Arabia – Szaúd-Arábia
 
-7 open jobs · 5 companies · Haszno Score 74/100
+7 open jobs · 5 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **73**/100
 
 ## dell (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Principal Engineer, Solutions Architecture](https://haszno.com/hu/allasok/kulso/481381) – Saudi Arabia · **70**
+- [Principal Engineer, Solutions Architecture](https://haszno.com/hu/allasok/kulso/481381) – Saudi Arabia · **65**
 
 ## Jobgether (1)
 

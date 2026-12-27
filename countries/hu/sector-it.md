@@ -239,9 +239,9 @@ Haszno Score: **76**/100
 
 ## CapsLock (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [IT Systems Engineer](https://haszno.com/hu/allasok/kulso/102721) – Hungary · remote · **74**
+- [IT Systems Engineer](https://haszno.com/hu/allasok/kulso/102721) – Hungary · remote · **69**
 
 ## Central Médiacsoport Zrt. (1)
 
