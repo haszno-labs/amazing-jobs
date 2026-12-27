@@ -1,12 +1,8 @@
 # Szolnok · Hungary – Magyarország
 
-28 open jobs · 21 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+28 open jobs · 21 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/703563) – Mav Palyamukodtetesi Zrt. – Szolnok · **88** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -94,7 +90,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **88**/100
 
-- [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/703563) – Szolnok · **88** · 🆕
+- [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/703563) – Szolnok · **88**
 
 ## OTP Bank (1)
 

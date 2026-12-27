@@ -106,6 +106,6 @@ Haszno Score: **70**/100
 
 ## Wego Pte Ltd (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/551688) – Indonesia · **76**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/551688) – Indonesia · **74**

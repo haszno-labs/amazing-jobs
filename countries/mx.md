@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-152 open jobs · 101 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+152 open jobs · 101 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Pactiv Evergreen – Mexico · **70** · 🆕
 - [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – MaxiSend – Mexico · **73** · 🆕
@@ -15,11 +15,6 @@
 - [Business Analyst (Mexico Based) - Global Services Company](https://haszno.com/hu/allasok/kulso/737410) – Truelogic – Mexico · remote · **80** · 🆕
 - [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – MaxiSend – Mexico · **73** · 🆕
 - [Ejecutivo de Ventas](https://haszno.com/hu/allasok/kulso/707437) – Grupak – Mexico · **70** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707520) – Mindrift – Mexico · **77** · 🆕
-- [Product Manager](https://haszno.com/hu/allasok/kulso/707533) – Applaudo – Mexico · **77** · 🆕
-- [Aplicador de estudios estudios San Mateo Tlaltenango](https://haszno.com/hu/allasok/kulso/707549) – CCS - Consulta, Capacita y Selecciona – Mexico · **70** · 🆕
-- [Copywriter](https://haszno.com/hu/allasok/kulso/707558) – Grupo Caliente – Mexico · **70** · 🆕
-- [Business Development Manager - Industrial Services, USA Market](https://haszno.com/hu/allasok/kulso/707563) – Lideres en Ventas – Mexico · **70** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -65,7 +60,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/707533) – Mexico · **77** · 🆕
+- [Product Manager](https://haszno.com/hu/allasok/kulso/707533) – Mexico · **77**
 
 ## Axion (2)
 
@@ -152,7 +147,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **70**/100
 
-- [Aplicador de estudios estudios San Mateo Tlaltenango](https://haszno.com/hu/allasok/kulso/707549) – Mexico · **70** · 🆕
+- [Aplicador de estudios estudios San Mateo Tlaltenango](https://haszno.com/hu/allasok/kulso/707549) – Mexico · **70**
 
 ## DaCodes (1)
 
@@ -231,7 +226,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Copywriter](https://haszno.com/hu/allasok/kulso/707558) – Mexico · **70** · 🆕
+- [Copywriter](https://haszno.com/hu/allasok/kulso/707558) – Mexico · **70**
 
 ## GSB Solutions (1)
 
@@ -335,7 +330,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Manager - Industrial Services, USA Market](https://haszno.com/hu/allasok/kulso/707563) – Mexico · **70** · 🆕
+- [Business Development Manager - Industrial Services, USA Market](https://haszno.com/hu/allasok/kulso/707563) – Mexico · **70**
 
 ## Lingaro (2)
 
@@ -362,7 +357,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707520) – Mexico · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707520) – Mexico · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593045) – Mexico · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mexico · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573400) – Mexico · **72**

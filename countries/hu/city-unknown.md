@@ -671,7 +671,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **69**
+- [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **67**
 - [Senior Transfer Pricing Advisor](https://haszno.com/hu/allasok/kulso/523510) – Hungary · **67**
 - [Senior Assistant / Assistant Manager, Audit &amp; Assurance Insurance](https://haszno.com/hu/allasok/kulso/507725) – Hungary · **70**
 - [Senior Consultant, Banking Technology](https://haszno.com/hu/allasok/kulso/507724) – Hungary · **70**
@@ -2337,13 +2337,13 @@ Haszno Score: **73**/100
 
 ## Prohuman Zrt. (7)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [FM területi vezető](https://haszno.com/hu/allasok/kulso/629724) – Hungary · **75**
 - [Medior bérszámfejtő](https://haszno.com/hu/allasok/kulso/589214) – Hungary · **75**
 - [FM Adminisztrátor](https://haszno.com/hu/allasok/kulso/475705) – Hungary · **73**
 - [Autóbuszvezető](https://haszno.com/hu/allasok/kulso/450643) – Hungary · **73**
-- [Junior Könyvelő](https://haszno.com/hu/allasok/kulso/426228) – Hungary · **78**
+- [Junior Könyvelő](https://haszno.com/hu/allasok/kulso/426228) – Hungary · **75**
 - [Szárazépítő](https://haszno.com/hu/allasok/kulso/426218) – Hungary · **70**
 - [Burkoló](https://haszno.com/hu/allasok/kulso/157231) – Hungary · **66**
 

@@ -2293,9 +2293,9 @@ Haszno Score: **71**/100
 
 ## Vitalograph (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Global Portfolio Manager – comPAS PFT Solutions (UK)](https://haszno.com/hu/allasok/kulso/551680) – United Kingdom · **65**
+- [Global Portfolio Manager – comPAS PFT Solutions (UK)](https://haszno.com/hu/allasok/kulso/551680) – United Kingdom · **63**
 
 ## VOX Consultants (1)
 

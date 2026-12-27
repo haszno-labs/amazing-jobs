@@ -96,9 +96,9 @@ Haszno Score: **78**/100
 
 ## Fuyao Glass Eastern Europe Kft. (2)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/623729) – Kecskemét · **88**
+- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/623729) – Kecskemét · **83**
 - [Gyártósori operátor (bővítés miatt)](https://haszno.com/hu/allasok/kulso/589217) – Kecskemét · **88**
 
 ## Hora Hungary Kft. (1)

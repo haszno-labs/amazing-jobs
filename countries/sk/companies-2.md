@@ -6,6 +6,22 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
+## ENVIRAL, a.s. (5)
+
+Haszno Score: **77**/100
+
+- [Údržbár elektro - trainee (M/Ž)](https://haszno.com/hu/allasok/kulso/596070) – Leopoldov · **75**
+- [ERP Business analytik (M/Ž)](https://haszno.com/hu/allasok/kulso/595219) – Leopoldov · **73**
+- [Zmenový údržbár - mechanik (M/Ž)](https://haszno.com/hu/allasok/kulso/587980) – Leopoldov-Slovlik · **79**
+- [Zmenový elektrikár (M/Ž)](https://haszno.com/hu/allasok/kulso/576451) – Leopoldov-Slovlik · **79**
+- [Hlavný účtovník / Hlavná účtovníčka](https://haszno.com/hu/allasok/kulso/576364) – Leopoldov-Slovlik · **79**
+
+## ENVIROTREE s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Hľadáme špecialistu pre bezpečnosť a regulačnú dokumentáciu kozmetiky](https://haszno.com/hu/allasok/kulso/579363) – Nitra · **66**
+
 ## EOF, s.r.o. (1)
 
 Haszno Score: **72**/100
@@ -2365,6 +2381,12 @@ Haszno Score: **72**/100
 Haszno Score: **74**/100
 
 - [Medior IT Analytik](https://haszno.com/hu/allasok/kulso/576579) – Bratislava · **74**
+
+## GROPO Slovakia, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Vodič/ka nákladnej kontajnerovej dopravy, Dun. Streda a okolie do 50-100 km (čistá mzda od 1.400 EUR do 2.200 EUR)](https://haszno.com/hu/allasok/kulso/739797) – Hlavná 45/62, Dunajská Streda · **71** · 🆕
 
 ## GROTTO TRADE s. r. o. (1)
 
@@ -7279,22 +7301,3 @@ Haszno Score: **74**/100
 
 - [Chemický/á technológ/ička lakovne](https://haszno.com/hu/allasok/kulso/592116) – MAN Components s.r.o., Partizánska, Bánovce nad Bebravou · **71**
 - [Koncepčný/á plánovač/ka vstupnej logistiky](https://haszno.com/hu/allasok/kulso/585859) – Martin · **77**
-
-## MAN Truck &amp; Bus Slovakia s.r.o. (8)
-
-Haszno Score: **78**/100
-
-- [Autoelektrikár (m/ž) nákladných vozidiel MAN - otvárame nový vlastný servis MAN v Nitre!](https://haszno.com/hu/allasok/kulso/585610) – Nitra · **79**
-- [Dielenský majster (m/ž) - otvárame nový vlastný servis MAN v Nitre!](https://haszno.com/hu/allasok/kulso/585608) – Nitra · **77**
-- [Prijímací technik (m/ž) - otvárame nový vlastný servis MAN v Nitre!](https://haszno.com/hu/allasok/kulso/585602) – Nitra · **77**
-- [Skladník náhradných dielov (m/ž) - otvárame nový vlastný servis MAN v Nitre!](https://haszno.com/hu/allasok/kulso/585599) – Nitra · **77**
-- [Autoelektrikár (m/ž) nákladných vozidiel MAN Prešov](https://haszno.com/hu/allasok/kulso/585583) – Prešov · **81**
-- [Automechanik (m/ž) nákladných vozidiel MAN Prešov](https://haszno.com/hu/allasok/kulso/585581) – Prešov · **79**
-- [Automechanik (m/ž) nákladných vozidiel MAN - Nové Zámky - Získaj náborový príspevok vo výške 2000€](https://haszno.com/hu/allasok/kulso/585544) – Nové Zámky · **79**
-- [Automechanik (m/ž) nákladných vozidiel MAN - otvárame nový vlastný servis MAN v Nitre!](https://haszno.com/hu/allasok/kulso/585513) – Nitra · **77**
-
-## MANADENT s.r.o. (1)
-
-Haszno Score: **68**/100
-
-- [Pridajte sa k nášmu tímu! Hľadáme šikovnú zdravotnú sestru alebo zubnú asistentku/asistenta s láskou k pacientom!](https://haszno.com/hu/allasok/kulso/592549) – Prievozská, Bratislava · **68**

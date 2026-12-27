@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-553 open jobs · 343 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+554 open jobs · 344 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Owner Information Coordinator](https://haszno.com/hu/allasok/kulso/740334) – Ford Magyarország – Szentendre · **78** · 🆕
 - [IRÁNYÍTÁSTECHNIKAI SZERELÉSVEZETŐ](https://haszno.com/hu/allasok/kulso/727287) – SCADA GROUP – Nagyhegyes · **70** · 🆕
 - [SUPERVISOR](https://haszno.com/hu/allasok/kulso/723943) – AutoZone – Tab · **72** · 🆕
 - [Folyamatirányítási vezető/Process Automation Manager](https://haszno.com/hu/allasok/kulso/723942) – EUROAPI – Budapest · **80** · 🆕
@@ -295,9 +296,9 @@ Haszno Score: **74**/100
 
 ## BT Group (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/585797) – Budapest · **79**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/585797) – Budapest · **77**
 
 ## Budapest Airport Zrt. (1)
 
@@ -730,6 +731,12 @@ Haszno Score: **80**/100
 Haszno Score: **71**/100
 
 - [Strategy &amp; Project Management Intern](https://haszno.com/hu/allasok/kulso/583505) – Budapest · **71**
+
+## Ford Magyarország (1)
+
+Haszno Score: **78**/100
+
+- [Owner Information Coordinator](https://haszno.com/hu/allasok/kulso/740334) – Szentendre · **78** · 🆕
 
 ## Formlabs (1)
 
@@ -1213,9 +1220,9 @@ Haszno Score: **71**/100
 
 ## Matchmaking (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Co-General Manager](https://haszno.com/hu/allasok/kulso/640591) – Budapest · **75**
+- [Co-General Manager](https://haszno.com/hu/allasok/kulso/640591) – Budapest · **70**
 
 ## Mav Palyamukodtetesi Zrt. (2)
 
@@ -1342,13 +1349,13 @@ Haszno Score: **81**/100
 
 ## MOL Group (5)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Data Lake Product Owner](https://haszno.com/hu/allasok/kulso/681783) – Budapest · **80**
 - [Digital Product &amp; Omnichannel Intern](https://haszno.com/hu/allasok/kulso/676901) – Budapest · **76**
 - [Irányítási Rendszerek és Folyamatfejlesztési szakértő](https://haszno.com/hu/allasok/kulso/673592) – Budapest · **80**
 - [Cash Management Szakértő](https://haszno.com/hu/allasok/kulso/660418) – Budapest · **84**
-- [Ventures Project Manager](https://haszno.com/hu/allasok/kulso/640593) – Budapest · **78**
+- [Ventures Project Manager](https://haszno.com/hu/allasok/kulso/640593) – Budapest · **73**
 
 ## Mol Nyrt. (1)
 
@@ -1377,9 +1384,9 @@ Haszno Score: **84**/100
 
 ## MVM (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Upstream projektmenedzser](https://haszno.com/hu/allasok/kulso/640592) – Budapest · **82**
+- [Upstream projektmenedzser](https://haszno.com/hu/allasok/kulso/640592) – Budapest · **77**
 - [Upstream projekt támogatási szakértő](https://haszno.com/hu/allasok/kulso/610148) – Budapest · **77**
 
 ## Mvm Egi Zrt. (1)
@@ -1523,9 +1530,9 @@ Haszno Score: **78**/100
 
 ## OTP Bank (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
-- [Univerzális tanácsadó - 1094 Budapest, Ferenc körút 13.](https://haszno.com/hu/allasok/kulso/640328) – Budapest · **86**
+- [Univerzális tanácsadó - 1094 Budapest, Ferenc körút 13.](https://haszno.com/hu/allasok/kulso/640328) – Budapest · **81**
 - [Univerzális tanácsadó-Vásárosnamény](https://haszno.com/hu/allasok/kulso/619618) – Vasarosnameny · **83**
 - [Univerzális tanácsadó - Hajdúnánás](https://haszno.com/hu/allasok/kulso/575301) – Hajdúnánás · **79**
 - [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **83**

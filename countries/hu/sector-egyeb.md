@@ -457,11 +457,11 @@ Haszno Score: **77**/100
 
 ## MOL Group (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Polimer szegmens menedzsment üzlettámogatási gyakornok](https://haszno.com/hu/allasok/kulso/708141) – Budapest · **78**
 - [Group Job Architecture &amp; Design Expert](https://haszno.com/hu/allasok/kulso/681787) – Budapest · **80**
-- [Kockázatkezelési gyakornok](https://haszno.com/hu/allasok/kulso/640590) – Budapest · **78**
+- [Kockázatkezelési gyakornok](https://haszno.com/hu/allasok/kulso/640590) – Budapest · **73**
 
 ## Monori Polgármesteri Hivatal (1)
 

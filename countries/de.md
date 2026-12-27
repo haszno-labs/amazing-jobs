@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,426 open jobs · 955 companies · Haszno Score 74/100 · 🆕 62 new in 24 h
+2,426 open jobs · 955 companies · Haszno Score 74/100 · 🆕 56 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (62)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (56)
 
 - [Regional Sales Manager, Engaged](https://haszno.com/hu/allasok/kulso/738327) – Palo Alto Networks – Germany · **80** · 🆕
 - [Senior Ruby Backend Engineer – Path to Backend Team Lead (m/w/d)](https://haszno.com/hu/allasok/kulso/738354) – Hypofriend GmbH – Germany · **73** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Electronic Warfare Engineer](https://haszno.com/hu/allasok/kulso/731941) – Hypersonica – Munich · **78** · 🆕
 - [Senior Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/731940) – Hypersonica – Munich · **80** · 🆕
 - [Senior Frontend Engineer - React](https://haszno.com/hu/allasok/kulso/731946) – Researchgate – Berlin · **76** · 🆕
-- … 22 more, marked 🆕 in the company list (all parts)
+- … 16 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -877,7 +877,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/737187) – Germany · remote · **76** · 🆕
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/737187) – Germany · remote · **76**
 - [Product Lead - AI Neobank App](https://haszno.com/hu/allasok/kulso/683784) – Germany · remote · **76**
 - [iOS Developer](https://haszno.com/hu/allasok/kulso/572742) – Germany · remote · **76**
 - [Android Software Engineer](https://haszno.com/hu/allasok/kulso/572741) – Germany · remote · **76**
@@ -4012,8 +4012,8 @@ Haszno Score: **68**/100
 
 - [Stellvertretende Fachliche Leitung Physiotherapie (m/w/d)](https://haszno.com/hu/allasok/kulso/535595) – Praxis Charlottenburg (Berlin 1) · **80**
 - [Partnermanager Ärztenetzwerk (m/w/d) – Teilzeit (20 Stunden / Woche)](https://haszno.com/hu/allasok/kulso/240157) – Praxis Mitte (Berlin 2), Praxis Charlottenburg (Berlin 1), Praxis Prenzlauer Berg (Berlin 3), Praxis Neukölln (Berlin 4) · **77**
-- [Recruiter (m/w/d)](https://haszno.com/hu/allasok/kulso/188562) – HQ, Remote, Praxis Mitte (Berlin 2), Praxis Charlottenburg (Berlin 1), Praxis Prenzlauer Berg (Berlin 3), Praxis Neukölln (Berlin 4) · **77**
-- [Launch &amp;amp; Operations Manager Praxisbetrieb (m/w/d)](https://haszno.com/hu/allasok/kulso/188549) – HQ, Praxis Mitte (Berlin 2), Praxis Charlottenburg (Berlin 1), Praxis Prenzlauer Berg (Berlin 3), Praxis Neukölln (Berlin 4) · **77**
+- [Recruiter (m/w/d)](https://haszno.com/hu/allasok/kulso/188562) – HQ, Remote, Praxis Mitte (Berlin 2), Praxis Charlottenburg (Berlin 1), Praxis Prenzlauer Berg (Berlin 3), Praxis Neukölln (Berlin 4) · **73**
+- [Launch &amp;amp; Operations Manager Praxisbetrieb (m/w/d)](https://haszno.com/hu/allasok/kulso/188549) – HQ, Praxis Mitte (Berlin 2), Praxis Charlottenburg (Berlin 1), Praxis Prenzlauer Berg (Berlin 3), Praxis Neukölln (Berlin 4) · **73**
 - [Werkstudent Social Media Content (m/w/d)](https://haszno.com/hu/allasok/kulso/176670) – HQ, Praxis Mitte (Berlin 2), Praxis Charlottenburg (Berlin 1), Praxis Prenzlauer Berg (Berlin 3), Praxis Neukölln (Berlin 4) · **70**
 - [Praktikant / Werkstudent (m/w/d) Founders Office](https://haszno.com/hu/allasok/kulso/176668) – HQ · **70**
 - [Praktikant / Werkstudent (m/w/d) – Research &amp;amp; Treatment Innovation](https://haszno.com/hu/allasok/kulso/176667) – HQ, Remote · **70**
@@ -4358,7 +4358,7 @@ Haszno Score: **83**/100
 - [Manager, Deployment Strategists - EMEA](https://haszno.com/hu/allasok/kulso/518854) – Germany · remote · **86**
 - [Head of Enterprise Product](https://haszno.com/hu/allasok/kulso/518853) – Germany · remote · **80**
 - [Staff Platform Engineer, Agentic Engineering](https://haszno.com/hu/allasok/kulso/518852) – Germany · remote · **84**
-- [Group Product Manager - AI Experience](https://haszno.com/hu/allasok/kulso/518851) – Germany · remote · **88**
+- [Group Product Manager - AI Experience](https://haszno.com/hu/allasok/kulso/518851) – Germany · remote · **84**
 - [Head of Global Enterprise Renewals (EMEA - Remote)](https://haszno.com/hu/allasok/kulso/518850) – Germany · remote · **82**
 - [Manager, Customer Success (Remote - EMEA)](https://haszno.com/hu/allasok/kulso/518849) – Germany · remote · **82**
 - [Enterprise Account Executive, Major Accounts (DACH - Remote Europe)](https://haszno.com/hu/allasok/kulso/518847) – Germany · remote · **82**
@@ -5134,9 +5134,9 @@ Haszno Score: **74**/100
 
 ## Productive Playhouse (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Ukrainian Language Project Contributor](https://haszno.com/hu/allasok/kulso/551668) – Germany · **72**
+- [Ukrainian Language Project Contributor](https://haszno.com/hu/allasok/kulso/551668) – Germany · **70**
 
 ## proetzl executive search (1)
 
@@ -5970,8 +5970,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Lead Sales Development (w/m/d) - intern](https://haszno.com/hu/allasok/kulso/707544) – Germany · **75** · 🆕
-- [Senior SAP Projektleiter (w/m/d) – S/4HANA Transformation &amp; Public Cloud - inter](https://haszno.com/hu/allasok/kulso/707542) – Germany · **75** · 🆕
+- [Lead Sales Development (w/m/d) - intern](https://haszno.com/hu/allasok/kulso/707544) – Germany · **75**
+- [Senior SAP Projektleiter (w/m/d) – S/4HANA Transformation &amp; Public Cloud - inter](https://haszno.com/hu/allasok/kulso/707542) – Germany · **75**
 - [Sales Development Manager (w/m/d) - intern](https://haszno.com/hu/allasok/kulso/468876) – Germany · **73**
 - [SAP Public Cloud Consultant (w/m/d) - intern](https://haszno.com/hu/allasok/kulso/334207) – Germany · **70**
 
@@ -6512,9 +6512,9 @@ Haszno Score: **79**/100
 
 Haszno Score: **74**/100
 
-- [Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand](https://haszno.com/hu/allasok/kulso/707188) – Berlin, Remote · **74** · 🆕
-- [Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand](https://haszno.com/hu/allasok/kulso/707187) – Berlin, Remote · **74** · 🆕
-- [Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand](https://haszno.com/hu/allasok/kulso/707186) – Berlin, Remote · **74** · 🆕
+- [Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand](https://haszno.com/hu/allasok/kulso/707188) – Berlin, Remote · **74**
+- [Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand](https://haszno.com/hu/allasok/kulso/707187) – Berlin, Remote · **74**
+- [Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand](https://haszno.com/hu/allasok/kulso/707186) – Berlin, Remote · **74**
 
 ## think about IT GmbH (2)
 

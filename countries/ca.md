@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-428 open jobs · 259 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+428 open jobs · 259 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Manager, Privacy](https://haszno.com/hu/allasok/kulso/735210) – Cogeco Connexion – Montreal, Quebec, Canada · **78** · 🆕
 - [Home-Based Insurance Representative](https://haszno.com/hu/allasok/kulso/738436) – AO Central – Canada · **75** · 🆕
@@ -21,7 +21,6 @@
 - [Remote Benefits Solutions Consultant](https://haszno.com/hu/allasok/kulso/707414) – AO Central – Canada · **75** · 🆕
 - [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – BMO – Canada · **70** · 🆕
 - [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – AO Central – Canada · **75** · 🆕
-- [Virtual Policyholder Support Representative](https://haszno.com/hu/allasok/kulso/707560) – AO Central – Canada · **75** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -127,7 +126,7 @@ Haszno Score: **75**/100
 - [Remote Policyholder Services Representative](https://haszno.com/hu/allasok/kulso/738463) – Canada · **75** · 🆕
 - [Virtual Benefits Advisor](https://haszno.com/hu/allasok/kulso/738458) – Canada · **75** · 🆕
 - [Home-Based Insurance Representative](https://haszno.com/hu/allasok/kulso/738436) – Canada · **75** · 🆕
-- [Virtual Policyholder Support Representative](https://haszno.com/hu/allasok/kulso/707560) – Canada · **75** · 🆕
+- [Virtual Policyholder Support Representative](https://haszno.com/hu/allasok/kulso/707560) – Canada · **75**
 - [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – Canada · **75** · 🆕
 - [Remote Benefits Solutions Consultant](https://haszno.com/hu/allasok/kulso/707414) – Canada · **75** · 🆕
 - [Part-Time Benefits Coordinator - Work From Home](https://haszno.com/hu/allasok/kulso/697276) – Canada · **75**
@@ -1321,7 +1320,7 @@ Haszno Score: **64**/100
 Haszno Score: **71**/100
 
 - [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/569301) – Canada · **72**
-- [Senior Applied Scientist](https://haszno.com/hu/allasok/kulso/551655) – Canada · **72**
+- [Senior Applied Scientist](https://haszno.com/hu/allasok/kulso/551655) – Canada · **70**
 - [Senior Software Engineer I](https://haszno.com/hu/allasok/kulso/521306) – Canada · **70**
 
 ## Sargent &amp; Lundy (1)

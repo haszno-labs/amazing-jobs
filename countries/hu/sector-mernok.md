@@ -1,11 +1,12 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-226 open jobs · 159 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+228 open jobs · 161 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Grundfos Pumps – Székesfehérvár · **75** · 🆕
 - [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Schaeffler – Debrecen · **82** · 🆕
 
 ## Adecco Kft. (2)
@@ -288,6 +289,12 @@ Haszno Score: **73**/100
 
 - [Levegőtisztaság-védelmi mérnök és projektkoordinátor](https://haszno.com/hu/allasok/kulso/619587) – Budapest · **73**
 
+## Ford Magyarország (1)
+
+Haszno Score: **80**/100
+
+- [Service Publications Engineer – Ford Alliances (Geely &amp; Renault)](https://haszno.com/hu/allasok/kulso/740326) – Szentendre · **80**
+
 ## Formlabs (1)
 
 Haszno Score: **85**/100
@@ -350,6 +357,12 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Környezetvédelmi technikus](https://haszno.com/hu/allasok/kulso/660471) – Budapest · **78**
+
+## Grundfos Pumps (1)
+
+Haszno Score: **75**/100
+
+- [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Székesfehérvár · **75** · 🆕
 
 ## Gyor Megyei Jogu Varos Utkezelo Szervezete (1)
 
@@ -529,9 +542,9 @@ Haszno Score: **75**/100
 
 ## Mars (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Junior EHS Engineer](https://haszno.com/hu/allasok/kulso/640597) – Greater Szeged Area · **75**
+- [Junior EHS Engineer](https://haszno.com/hu/allasok/kulso/640597) – Greater Szeged Area · **70**
 
 ## Matusz Vad Zrt. (1)
 

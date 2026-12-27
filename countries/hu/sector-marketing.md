@@ -571,9 +571,9 @@ Haszno Score: **67**/100
 
 ## PENNY Hungary (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/640596) – Alsónémedi · **70**
+- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/640596) – Alsónémedi · **65**
 
 ## Pharma Print Kft. (1)
 

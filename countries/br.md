@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-313 open jobs · 195 companies · Haszno Score 71/100 · 🆕 9 new in 24 h
+313 open jobs · 195 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [AI Developer – Legal Services](https://haszno.com/hu/allasok/kulso/739736) – Virtustant – Brazil · remote · **73** · 🆕
 - [Senior Full-Stack Software Engineer (React, Node.js, TypeScript)](https://haszno.com/hu/allasok/kulso/738486) – Exadel – Brazil · **77** · 🆕
@@ -14,7 +14,6 @@
 - [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/707609) – TRM Labs – São Paulo, Brazil · **78** · 🆕
 - [Trip Support Advisor](https://haszno.com/hu/allasok/kulso/707425) – World Fuel Services – Brazil · **75** · 🆕
 - [Clone\: Desenvolvedor Clipper/PlSql Sênior](https://haszno.com/hu/allasok/kulso/707435) – Starta – Brazil · **75** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707556) – Mindrift – Brazil · **77** · 🆕
 
 ## +A Educação (1)
 
@@ -227,9 +226,9 @@ Haszno Score: **76**/100
 
 ## Brivia (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Revisor(a) de Texto - Remoto](https://haszno.com/hu/allasok/kulso/551654) – Brazil · **65**
+- [Revisor(a) de Texto - Remoto](https://haszno.com/hu/allasok/kulso/551654) – Brazil · **63**
 
 ## BRQ (1)
 
@@ -386,9 +385,9 @@ Haszno Score: **76**/100
 
 ## Domvs IT (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Desenvolvedor(a) Full Stack Sênior](https://haszno.com/hu/allasok/kulso/551673) – Brazil · **65**
+- [Desenvolvedor(a) Full Stack Sênior](https://haszno.com/hu/allasok/kulso/551673) – Brazil · **63**
 
 ## e-Core (1)
 
@@ -818,12 +817,12 @@ Haszno Score: **65**/100
 
 ## Mindrift (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707556) – Brazil · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707556) – Brazil · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Brazil · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573379) – Brazil · **72**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551651) – Brazil · **72**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551651) – Brazil · **70**
 
 ## MJV INNOVATION (2)
 

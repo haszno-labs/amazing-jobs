@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,979 open jobs · 533 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
+1,979 open jobs · 533 companies · Haszno Score 72/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
 - [Trade Activator - Philip Morris - Targoviste](https://haszno.com/hu/allasok/kulso/738633) – Interbrands – Târgoviște (Dâmbovița) · **69** · 🆕
 - [AWS Connect Engineer](https://haszno.com/hu/allasok/kulso/738472) – AllCloud – Romania · **70** · 🆕
@@ -36,7 +36,6 @@
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/710178) – Airbus – București · **78** · 🆕
 - [VIE - Buyer with French/English (m/f)](https://haszno.com/hu/allasok/kulso/710179) – Alstom – Cluj-Napoca · **78** · 🆕
 - [Manager dezvoltare filtrare apa - FLUIDO](https://haszno.com/hu/allasok/kulso/710180) – FRACTION SRL – București · **77** · 🆕
-- [Fotograf](https://haszno.com/hu/allasok/kulso/710181) – IRIS PHOTO STUDIO S.R.L. – București · **69** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -2335,7 +2334,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **69**/100
 
-- [Fotograf](https://haszno.com/hu/allasok/kulso/710181) – București · **69** · 🆕
+- [Fotograf](https://haszno.com/hu/allasok/kulso/710181) – București · **69**
 
 ## IRON MOUNTAIN SRL (3)
 

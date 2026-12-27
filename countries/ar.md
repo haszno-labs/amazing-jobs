@@ -41,9 +41,9 @@ Haszno Score: **73**/100
 
 ## Avenga (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Argentina · **70**
+- [Senior Application Support &amp; Maintenance](https://haszno.com/hu/allasok/kulso/551658) – Argentina · **68**
 
 ## Baufest (1)
 

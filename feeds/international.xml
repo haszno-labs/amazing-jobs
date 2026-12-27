@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T13:55:32.561Z</updated>
+  <updated>2026-12-27T17:11:40.912Z</updated>
   <entry>
     <title>Sales Director, UK, Nordics &amp; EMEA Key Accounts – Danaher</title>
     <id>https://haszno.com/hu/allasok/kulso/737648</id>
@@ -231,6 +231,14 @@
     <summary>remote · Haszno Score 71/100</summary>
   </entry>
   <entry>
+    <title>Power BI Architect – futureproof</title>
+    <id>https://haszno.com/hu/allasok/kulso/740294</id>
+    <link href="https://haszno.com/hu/allasok/kulso/740294"/>
+    <published>2026-12-26T21:31:22.000Z</published>
+    <updated>2026-12-26T21:31:22.000Z</updated>
+    <summary>remote · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
     <title>Freelance Senior Software Engineer (Ruby on Rails) M/F/X – Trustpair</title>
     <id>https://haszno.com/hu/allasok/kulso/733894</id>
     <link href="https://haszno.com/hu/allasok/kulso/733894"/>
@@ -397,13 +405,5 @@
     <published>2026-12-26T18:09:27.000Z</published>
     <updated>2026-12-26T18:09:27.000Z</updated>
     <summary>remote · Haszno Score 91/100</summary>
-  </entry>
-  <entry>
-    <title>Site Reliability Engineer in Network Infrastructure – Nebius</title>
-    <id>https://haszno.com/hu/allasok/kulso/737043</id>
-    <link href="https://haszno.com/hu/allasok/kulso/737043"/>
-    <published>2026-12-26T18:01:12.000Z</published>
-    <updated>2026-12-26T18:01:12.000Z</updated>
-    <summary>remote · Haszno Score 81/100</summary>
   </entry>
 </feed>

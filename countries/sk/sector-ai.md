@@ -1,12 +1,13 @@
 # AI – MI · Slovakia – Szlovákia
 
-58 open jobs · 38 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+59 open jobs · 39 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Bloomreach – Slovakia · remote · **78** · 🆕
+- [AI lektor / AI lektorka (Claude, ChatGPT, automatizácie)](https://haszno.com/hu/allasok/kulso/739795) – Dataswans s. r. o. – Pribinova 25, Bratislava · **71** · 🆕
 
 ## ableneo Slovensko s.r.o. (1)
 
@@ -68,6 +69,12 @@ Haszno Score: **69**/100
 Haszno Score: **72**/100
 
 - [Embedded Software Engineer C/C++ \| Application layer (M/F)](https://haszno.com/hu/allasok/kulso/585676) – Košice · **72**
+
+## Dataswans s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [AI lektor / AI lektorka (Claude, ChatGPT, automatizácie)](https://haszno.com/hu/allasok/kulso/739795) – Pribinova 25, Bratislava · **71** · 🆕
 
 ## Dell Technologies (2)
 

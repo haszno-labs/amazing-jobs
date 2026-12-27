@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-1,012 open jobs
+1,014 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -61,7 +61,7 @@
 - [KAMERASZOBA KOORDINÁTOR](https://haszno.com/hu/allasok/kulso/644075) – PENNY – Alsónémedi · **74**
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/589140) – Beck And Partners Kft. – Alsónémedi · **80**
 - [Vállalati jogász](https://haszno.com/hu/allasok/kulso/601338) – Gls General Logistics Systems Hungary Kft. – Alsónémedi · **83**
-- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/640596) – PENNY Hungary – Alsónémedi · **70**
+- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/640596) – PENNY Hungary – Alsónémedi · **65**
 - [Senior bérszámfejtési és TB-i ügyintéző (LV)](https://haszno.com/hu/allasok/kulso/572003) – Tech People Hungary Kft. – Alsónémedi · **81**
 - [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/522986) – PENNY – Alsónémedi · **67**
 - [TOBORZÁSI ÉS KIVÁLASZTÁSI CSOPORTVEZETŐ](https://haszno.com/hu/allasok/kulso/324347) – Penny Market Kft. – Alsónémedi · **75**
@@ -176,7 +176,7 @@
 - [Pakoló – Diákmunka (Biatorbágy)](https://haszno.com/hu/allasok/kulso/499382) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Biatorbágy · **78**
 - [Autószerelő - Biatorbágy](https://haszno.com/hu/allasok/kulso/434381) – Scania Hungaria Kft. – Biatorbágy · **81**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/426223) – Hill International Kft. – Biatorbágy · **75**
-- [ERP System Administrator](https://haszno.com/hu/allasok/kulso/185721) – Scania Hungaria Kft. – Biatorbágy · **73**
+- [ERP System Administrator](https://haszno.com/hu/allasok/kulso/185721) – Scania Hungaria Kft. – Biatorbágy · **69**
 - [Diszpécser](https://haszno.com/hu/allasok/kulso/136129) – Rudi Transport Kft. – Biatorbágy · **72**
 
 ## Biatorbagy FC (2)
@@ -440,7 +440,7 @@
 
 - [Gyorséttermi diákmunka a KFC-ben - Csömör Auchan DT](https://haszno.com/hu/allasok/kulso/629707) – Mads Marton Aron Iskolaszövetkezet – Csomor · **85**
 - [Belső biztonsági munkatárs](https://haszno.com/hu/allasok/kulso/601406) – Auchan Mh Magyarország Kft. – Csomor · **78**
-- [gondnok-karbantartó](https://haszno.com/hu/allasok/kulso/623733) – Csömör Nagyközség Önkormányzata – Csömör · **81**
+- [gondnok-karbantartó](https://haszno.com/hu/allasok/kulso/623733) – Csömör Nagyközség Önkormányzata – Csömör · **76**
 - [Process Engineer/Manufacturing Leader/Production Manager Traineeship Program](https://haszno.com/hu/allasok/kulso/332746) – Procter Gamble Hyginett Kft. Csomor – Csomor · **70**
 
 ## Csongrad (5)
@@ -536,7 +536,7 @@
 
 - [Raktári visszáru- és áruátvételi munkatárs](https://haszno.com/hu/allasok/kulso/678563) – Dorko – Dunakeszi · **70**
 - [Technikus – Orvostechnikai rendszerek](https://haszno.com/hu/allasok/kulso/589085) – Control X Medical Zrt. – Dunakeszi · **73**
-- [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Global Meat Kft. – Dunakeszi · **81**
+- [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Global Meat Kft. – Dunakeszi · **76**
 - [Beszerző](https://haszno.com/hu/allasok/kulso/524110) – Galvanize Nutrition Kft. – Dunakeszi · **73**
 - [Logisztikai Folyamatfejlesztési Szakértő](https://haszno.com/hu/allasok/kulso/507693) – Ba Ha Ma S Kft. – Dunakeszi · **78**
 - [Komissziózás és árufeltöltés Dunakeszin](https://haszno.com/hu/allasok/kulso/499386) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Dunakeszi · **78**
@@ -741,7 +741,7 @@
 
 ## Greater Szeged Area (1)
 
-- [Junior EHS Engineer](https://haszno.com/hu/allasok/kulso/640597) – Mars – Greater Szeged Area · **75**
+- [Junior EHS Engineer](https://haszno.com/hu/allasok/kulso/640597) – Mars – Greater Szeged Area · **70**
 
 ## Gyál (9)
 
@@ -952,7 +952,7 @@
 
 ## Jaszkiser (1)
 
-- [Vasúti járművezető és munkagépkezelő](https://haszno.com/hu/allasok/kulso/703562) – Mav Palyamukodtetesi Zrt. – Jaszkiser · **88** · 🆕
+- [Vasúti járművezető és munkagépkezelő](https://haszno.com/hu/allasok/kulso/703562) – Mav Palyamukodtetesi Zrt. – Jaszkiser · **88**
 
 ## Jaszszentlaszlo (1)
 
@@ -1231,7 +1231,7 @@
 
 ## Makó (3)
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Givaudan – Makó · **78** · 🆕
+- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Givaudan – Makó · **78**
 - [osztályvezető](https://haszno.com/hu/allasok/kulso/716622) – Csongrád-Csanád Megyei Kormányhivatal – Makó · **83**
 - [Turisztikai referens és Marketing manager](https://haszno.com/hu/allasok/kulso/383976) – Makoi Szolgáltató Nonprofit Zrt. – Makó · **70**
 
@@ -1558,7 +1558,7 @@
 
 ## Pilisvörösvár (1)
 
-- [Eladó-pénztáros (Pilisvörösvár)](https://haszno.com/hu/allasok/kulso/546246) – Pepco Hungary Kft. – Pilisvörösvár · **83**
+- [Eladó-pénztáros (Pilisvörösvár)](https://haszno.com/hu/allasok/kulso/546246) – Pepco Hungary Kft. – Pilisvörösvár · **81**
 
 ## Pilisszentivan (1)
 
@@ -1576,7 +1576,7 @@
 
 ## Pomáz (1)
 
-- [karbantartó](https://haszno.com/hu/allasok/kulso/623734) – Váci Tankerületi Központ – Pomáz · **74**
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623734) – Váci Tankerületi Központ – Pomáz · **69**
 
 ## Püspökladány (1)
 
@@ -1785,9 +1785,11 @@
 - [Gát- és csatornaőr](https://haszno.com/hu/allasok/kulso/644080) – Körös-Vidéki Vízügyi Igazgatóság – Szeghalom · **77**
 - [Eladó-pénztáros (Szeghalom)](https://haszno.com/hu/allasok/kulso/276560) – Pepco Hungary Kft. – Szeghalom · **78**
 
-## Szentendre (3)
+## Szentendre (5)
 
-- [CNC üzemvezető – műszaki és termelési vezető](https://haszno.com/hu/allasok/kulso/703606) – Premium Parts Design Kft. – Szentendre · **78** · 🆕
+- [Owner Information Coordinator](https://haszno.com/hu/allasok/kulso/740334) – Ford Magyarország – Szentendre · **78** · 🆕
+- [CNC üzemvezető – műszaki és termelési vezető](https://haszno.com/hu/allasok/kulso/703606) – Premium Parts Design Kft. – Szentendre · **78**
+- [Service Publications Engineer – Ford Alliances (Geely &amp; Renault)](https://haszno.com/hu/allasok/kulso/740326) – Ford Magyarország – Szentendre · **80**
 - [konyhás-ebédosztó](https://haszno.com/hu/allasok/kulso/575287) – Gondozási Központ Szentendre – Szentendre · **73**
 - [Gépészmérnök gyakornok](https://haszno.com/hu/allasok/kulso/360407) – MŰISZ Iskolaszövetkezet – Szentendre · **83**
 

@@ -1,10 +1,156 @@
 # United States – Egyesült Államok
 
-9,543 open jobs · 6,696 companies · Haszno Score 72/100 · 🆕 146 new in 24 h
+9,579 open jobs · 6,728 companies · Haszno Score 72/100 · 🆕 137 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
+
+## Stanford Medicine Children's Health (1)
+
+Haszno Score: **65**/100
+
+- [Senior Unified Communications Engineer](https://haszno.com/hu/allasok/kulso/500881) – United States · **65**
+
+## Stanford University (1)
+
+Haszno Score: **65**/100
+
+- [Sr. Finance Manager](https://haszno.com/hu/allasok/kulso/569133) – United States · **65**
+
+## Stanley Black &amp; Decker (2)
+
+Haszno Score: **76**/100
+
+- [Sustainability Data &amp; Reporting Specialist](https://haszno.com/hu/allasok/kulso/666396) – United States · **78**
+- [Sales Operations &amp; Business Development Specialist](https://haszno.com/hu/allasok/kulso/609551) – United States · **73**
+
+## Stanley Cary Inc. (1)
+
+Haszno Score: **68**/100
+
+- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/704176) – Nashville, TN · **68**
+
+## Stanley Isaac (1)
+
+Haszno Score: **67**/100
+
+- [General Farm/Irrigation Worker](https://haszno.com/hu/allasok/kulso/739782) – Bruneau, ID · **67**
+
+## Stantec (7)
+
+Haszno Score: **70**/100
+
+- [Subcontracts Administrator](https://haszno.com/hu/allasok/kulso/573550) – United States · **70**
+- [Rail Safety Program Specialist](https://haszno.com/hu/allasok/kulso/573514) – United States · **70**
+- [Civil Engineering Project Manager - Mission Critical](https://haszno.com/hu/allasok/kulso/573496) – United States · **70**
+- [Project Manager (Routing &amp; Siting)](https://haszno.com/hu/allasok/kulso/573487) – United States · **70**
+- [Civil Engineering Technician - Mission Critical](https://haszno.com/hu/allasok/kulso/573475) – United States · **70**
+- [Facility Assessor/Inspector (Remote/Temporary)](https://haszno.com/hu/allasok/kulso/573472) – United States · **70**
+- [Civil Engineer - Mission Critical](https://haszno.com/hu/allasok/kulso/573469) – United States · **70**
+
+## Starbucks (1)
+
+Haszno Score: **68**/100
+
+- [cybersecurity threat detection and response engineer, senior (Remote, US)](https://haszno.com/hu/allasok/kulso/631174) – United States · **68**
+
+## Stardog (1)
+
+Haszno Score: **70**/100
+
+- [Solution Architect - US](https://haszno.com/hu/allasok/kulso/657476) – United States · **70**
+
+## Starfish Partners (1)
+
+Haszno Score: **65**/100
+
+- [Legal Recruiter](https://haszno.com/hu/allasok/kulso/469032) – United States · **65**
+
+## Starkville Country Club (1)
+
+Haszno Score: **65**/100
+
+- [Golf Course Maintenance](https://haszno.com/hu/allasok/kulso/700144) – Starkville, MS · **65**
+
+## Starlims Corporation (1)
+
+Haszno Score: **65**/100
+
+- [Senior Software Engineer - MODA](https://haszno.com/hu/allasok/kulso/551610) – United States · **65**
+
+## START Center for Cancer Research (2)
+
+Haszno Score: **68**/100
+
+- [Regulatory Operations Specialist](https://haszno.com/hu/allasok/kulso/602883) – United States · **68**
+- [Manager, TA Sourcing &amp; Compensation](https://haszno.com/hu/allasok/kulso/602881) – United States · **68**
+
+## STASI BROS ASPHALT CORP (1)
+
+Haszno Score: **65**/100
+
+- [General laborer](https://haszno.com/hu/allasok/kulso/704501) – Westbury, NY · **65**
+
+## State Street Investment Management (1)
+
+Haszno Score: **73**/100
+
+- [AI Engineer – Agentic Systems, Officer - State Street Investment Management](https://haszno.com/hu/allasok/kulso/661754) – Boston, MA · **73**
+
+## Stateline Crop Consultants, Inc. (1)
+
+Haszno Score: **72**/100
+
+- [Farm Worker](https://haszno.com/hu/allasok/kulso/705572) – Cedaredge, CO · **72**
+
+## Stayer's Quality Queen Bees Inc. (1)
+
+Haszno Score: **77**/100
+
+- [Farmworkers, Farm &amp; Ranch Animals](https://haszno.com/hu/allasok/kulso/699795) – Palo Cedro, CA · **77**
+
+## Steampunk (1)
+
+Haszno Score: **65**/100
+
+- [Backend Software Engineer](https://haszno.com/hu/allasok/kulso/496526) – United States · **65**
+
+## Stedman Farms (1)
+
+Haszno Score: **64**/100
+
+- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/703917) – Glenfield, ND · **64**
+
+## STEEL PLANT COMPANY LLC (1)
+
+Haszno Score: **75**/100
+
+- [Farmworker Labor](https://haszno.com/hu/allasok/kulso/700630) – Gleason, TN · **75**
+
+## Steele Apiaries, LLLP (1)
+
+Haszno Score: **63**/100
+
+- [Beekeeper](https://haszno.com/hu/allasok/kulso/701830) – Eagle, ID · **63**
+
+## SteerBridge (1)
+
+Haszno Score: **70**/100
+
+- [Database Administrator](https://haszno.com/hu/allasok/kulso/591418) – United States · remote · **70**
+
+## Steers and Ears, LLC (1)
+
+Haszno Score: **74**/100
+
+- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/705279) – Alma Center, WI · **74**
+
+## Stegemoller Land &amp; Cattle LLC (1)
+
+Haszno Score: **73**/100
+
+- [Ranch worker](https://haszno.com/hu/allasok/kulso/701731) – Priddy, TX · **73**
 
 ## Stellus Rx (2)
 
@@ -3874,6 +4020,12 @@ Haszno Score: **67**/100
 
 - [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/701556) – Frederick, OK · **67**
 
+## Van Deusen Ranch, Inc. (1)
+
+Haszno Score: **75**/100
+
+- [Farm/Irrigation/Livestock Worker](https://haszno.com/hu/allasok/kulso/739754) – Emmett, ID · **75**
+
 ## Vandendriessche Bros LLC (1)
 
 Haszno Score: **72**/100
@@ -4303,6 +4455,12 @@ Haszno Score: **71**/100
 
 - [Mortgage Loan Processor](https://haszno.com/hu/allasok/kulso/638023) – United States · **73**
 - [Senior Collateral Underwriter](https://haszno.com/hu/allasok/kulso/627002) – United States · **68**
+
+## Vision Enterprises LLC (1)
+
+Haszno Score: **77**/100
+
+- [Farm and Ranch](https://haszno.com/hu/allasok/kulso/739766) – Miles City, MT · **77**
 
 ## Visser Custom Farming, LLC (1)
 
@@ -5173,6 +5331,12 @@ Haszno Score: **75**/100
 
 - [Farm/Irrigation/Livestock Worker](https://haszno.com/hu/allasok/kulso/698815) – Paul, ID · **75**
 
+## Whitewater Farms (1)
+
+Haszno Score: **71**/100
+
+- [General Farm Laborer](https://haszno.com/hu/allasok/kulso/739760) – Elfrida, AZ · **71**
+
 ## Whiting Drier Farms Inc (1)
 
 Haszno Score: **72**/100
@@ -5340,6 +5504,12 @@ Haszno Score: **75**/100
 Haszno Score: **69**/100
 
 - [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/698808) – McCrory, AR · **69**
+
+## William C. &amp; Gina M. Asay Farms Partnership (1)
+
+Haszno Score: **67**/100
+
+- [Farm/Irrigation/Livestock Worker](https://haszno.com/hu/allasok/kulso/739783) – Forsyth, MT · **67**
 
 ## William Carey International University (1)
 

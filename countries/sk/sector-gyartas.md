@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-461 open jobs · 270 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+462 open jobs · 270 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Operátor VÝROBY (m/ž) - PO-PIA (7-15\:30 hod) - STABILITA](https://haszno.com/hu/allasok/kulso/739793) – Manuvia, a. s. – Bratislava · **76** · 🆕
 - [Operátor/ka výroby s voľnými víkendmi \| Vráble](https://haszno.com/hu/allasok/kulso/733886) – INDEX NOSLUŠ s.r.o. – Vráble · **82** · 🆕
 - [Nový rok, lepšia mzda! Operátor výroby s voľnými víkendmi a dopravou ZADARM](https://haszno.com/hu/allasok/kulso/733884) – INDEX NOSLUŠ s.r.o. – Krakovany · **82** · 🆕
 - [Voľné víkendy a zárobok až 1 500 EUR\: Operátor/Zvárač v Kráľovej nad Váhom](https://haszno.com/hu/allasok/kulso/733880) – INDEX NOSLUŠ s.r.o. – Kráľová nad Váhom · **82** · 🆕
@@ -927,10 +928,11 @@ Haszno Score: **78**/100
 - [Operátor/operátorka výroby a balenia](https://haszno.com/hu/allasok/kulso/576509) – Čadca · **77**
 - [Production Operator (Male/Female) for a Three-Shift Operation! Suitable for Foreign Workers as Well.](https://haszno.com/hu/allasok/kulso/555890) – Trnava · **86**
 
-## Manuvia, a. s. (19)
+## Manuvia, a. s. (20)
 
 Haszno Score: **70**/100
 
+- [Operátor VÝROBY (m/ž) - PO-PIA (7-15\:30 hod) - STABILITA](https://haszno.com/hu/allasok/kulso/739793) – Bratislava · **76** · 🆕
 - [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/671807) – Dubnica nad Váhom, okres Ilava · **74**
 - [Operátor Lisu aj pre absolventov (m,ž)](https://haszno.com/hu/allasok/kulso/641136) – Košice · **76**
 - [Pracuj ako operátor/operátorka v Čachticiach!](https://haszno.com/hu/allasok/kulso/585745) – Trenčiansky kraj · **69**

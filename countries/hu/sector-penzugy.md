@@ -1,17 +1,16 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-390 open jobs · 227 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+391 open jobs · 228 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/735382) – Shapr3D – Budapest · **74** · 🆕
 - [Országos kontroller](https://haszno.com/hu/allasok/kulso/727288) – HEINEKEN Hungária – Budapest · **77** · 🆕
 - [Controller (f/m/d)](https://haszno.com/hu/allasok/kulso/723941) – Axpo Group – Budapest · **71** · 🆕
 - [Collection &amp; Retention Lead – INSURANCE](https://haszno.com/hu/allasok/kulso/708712) – UNIQA Biztosító – Budapest · **80** · 🆕
 - [Statutory and Accounting Manager Assistant](https://haszno.com/hu/allasok/kulso/706654) – Viatris – Budapest · **81** · 🆕
-- [Associate Analyst - Finalta Banking](https://haszno.com/hu/allasok/kulso/702958) – Finalta by McKinsey – Budapest · **73** · 🆕
 
 ## ABBYY (15)
 
@@ -68,6 +67,12 @@ Haszno Score: **70**/100
 Haszno Score: **80**/100
 
 - [GBS CI Assistant\_I2D Finance](https://haszno.com/hu/allasok/kulso/659329) – Budapest · remote · **80**
+
+## Allucent (1)
+
+Haszno Score: **75**/100
+
+- [Site Contract &amp; Budget Manager (Europe)](https://haszno.com/hu/allasok/kulso/740333) – Budapest · remote · **75**
 
 ## Álmosdi Közös Önkormányzati Hivatal (1)
 
@@ -493,7 +498,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Associate Analyst - Finalta Banking](https://haszno.com/hu/allasok/kulso/702958) – Budapest · **73** · 🆕
+- [Associate Analyst - Finalta Banking](https://haszno.com/hu/allasok/kulso/702958) – Budapest · **73**
 
 ## Finance And More Kft. (1)
 
@@ -1018,9 +1023,9 @@ Haszno Score: **65**/100
 
 ## MVM (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Proprietary trader – balkan markets](https://haszno.com/hu/allasok/kulso/640589) – Budapest · **78**
+- [Proprietary trader – balkan markets](https://haszno.com/hu/allasok/kulso/640589) – Budapest · **73**
 
 ## Mvm Informatika Zrt. (2)
 
@@ -1160,10 +1165,10 @@ Haszno Score: **75**/100
 
 ## Prohuman Zrt. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Medior bérszámfejtő](https://haszno.com/hu/allasok/kulso/589214) – Hungary · **75**
-- [Junior Könyvelő](https://haszno.com/hu/allasok/kulso/426228) – Hungary · **78**
+- [Junior Könyvelő](https://haszno.com/hu/allasok/kulso/426228) – Hungary · **75**
 
 ## PwC Hungary (1)
 
@@ -1198,9 +1203,9 @@ Haszno Score: **71**/100
 
 ## Recruby Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Kontroller](https://haszno.com/hu/allasok/kulso/426229) – Budapest · **73**
+- [Kontroller](https://haszno.com/hu/allasok/kulso/426229) – Budapest · **70**
 
 ## Rossmann HU (1)
 

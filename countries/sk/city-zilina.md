@@ -1,8 +1,13 @@
 # Žilina · Slovakia – Szlovákia
 
-254 open jobs · 153 companies · Haszno Score 72/100
+256 open jobs · 153 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [.NET/C\# vývojár (m/ž) - finančný sektor, STABILITA Firmy](https://haszno.com/hu/allasok/kulso/739788) – Manuvia, a. s. – Žilina · **74** · 🆕
+- [Manažér IT bezpečnosti (m/ž) - FINANCE sektor - STABILITA](https://haszno.com/hu/allasok/kulso/739787) – Manuvia, a. s. – Žilina · **76** · 🆕
 
 ## 3 Energy SK, s.r.o. (3)
 
@@ -453,10 +458,12 @@ Haszno Score: **84**/100
 
 - [Hlavný účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/615945) – Žilina · **84**
 
-## Manuvia, a. s. (3)
+## Manuvia, a. s. (5)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [.NET/C\# vývojár (m/ž) - finančný sektor, STABILITA Firmy](https://haszno.com/hu/allasok/kulso/739788) – Žilina · **74** · 🆕
+- [Manažér IT bezpečnosti (m/ž) - FINANCE sektor - STABILITA](https://haszno.com/hu/allasok/kulso/739787) – Žilina · **76** · 🆕
 - [IT Security Specialist / Junior-Mid Cybersecurity Analyst (m/ž)](https://haszno.com/hu/allasok/kulso/640571) – Žilina · **78**
 - [Prémiový bankový poradca (m/ž) – až 12 platov navyše na odmenách!](https://haszno.com/hu/allasok/kulso/545783) – Žilina · **71**
 - [Účtovník (m/ž) - stavebný sektor](https://haszno.com/hu/allasok/kulso/545381) – Žilina · **71**

@@ -852,9 +852,9 @@ Haszno Score: **79**/100
 
 ## Mav Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Informatikai szolgáltatás fejlesztés vezető](https://haszno.com/hu/allasok/kulso/572007) – Budapest · **78**
+- [Informatikai szolgáltatás fejlesztés vezető](https://haszno.com/hu/allasok/kulso/572007) – Budapest · **76**
 
 ## MAVIR ZRt. (2)
 
@@ -1126,9 +1126,9 @@ Haszno Score: **78**/100
 
 ## Scania Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [ERP System Administrator](https://haszno.com/hu/allasok/kulso/185721) – Biatorbágy · **73**
+- [ERP System Administrator](https://haszno.com/hu/allasok/kulso/185721) – Biatorbágy · **69**
 
 ## Selexa Kft. (1)
 

@@ -6,6 +6,69 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4** · [5](companies-5.md)
 
+## SCHNEIDER ELECTRIC SLOVAKIA, spol. s r.o. (2)
+
+Haszno Score: **73**/100
+
+- [Project Logistic Coordinator](https://haszno.com/hu/allasok/kulso/576847) – Karadžičova 16, Ružinov · **73**
+- [Services Team Assistant](https://haszno.com/hu/allasok/kulso/556840) – Karadžičova 16, Ružinov, Bratislava · **72**
+
+## Schneider Electric Systems Slovakia s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Cybersecurity Senior Engineer](https://haszno.com/hu/allasok/kulso/592631) – Karadžičova 16, Ružinov, Bratislava · **70**
+
+## Schwarzwasser Medica, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Zdravotná sestra vo všeobecnej ambulancii](https://haszno.com/hu/allasok/kulso/544606) – Bernolákovo · **75**
+
+## ŠČOTKA, a.s. (7)
+
+Haszno Score: **76**/100
+
+- [Mechanik/montér (m/ž)](https://haszno.com/hu/allasok/kulso/596036) – Považská Teplá 529, Považská Teplá, Považská Bystrica · **75**
+- [Elekromechanik/elektromontér (m/ž)](https://haszno.com/hu/allasok/kulso/596035) – Považská Teplá 529, Považská Teplá, Považská Bystrica · **75**
+- [Údržbár/údržbárka](https://haszno.com/hu/allasok/kulso/595092) – Považská Teplá 531, Považská Teplá, Považská Bystrica · **75**
+- [Prevádzkový a obchodný riaditeľ/Prevádzková a obchodná riaditeľka](https://haszno.com/hu/allasok/kulso/595057) – Považská Teplá 529, Považská Teplá, Považská Bystrica · **73**
+- [Vedúci stavebného oddelenia/Vedúca stavebného oddelenia](https://haszno.com/hu/allasok/kulso/579136) – Považská Teplá 531, Považská Teplá, Považská Bystrica · **79**
+- [Montážnik oceľových konštrukcií/Montážnica oceľových konštrukcií](https://haszno.com/hu/allasok/kulso/576838) – Považská Teplá 531, Považská Teplá, Považská Bystrica · **79**
+- [Zvárač CO2/Zváračka CO2](https://haszno.com/hu/allasok/kulso/576356) – Považská Teplá 531, Považská Teplá, Považská Bystrica · **79**
+
+## SDS - Smart Delivery Service SK, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Hľadáme Obchodného manažéra pre región Banskej Bystrice - Rozvíjajte svoju kariéru v dynamickej a rastúcej spoločnosti!](https://haszno.com/hu/allasok/kulso/594898) – Banskobystrický kraj · **70**
+
+## SE Bordnetze - Slovakia s.r.o. (2)
+
+Haszno Score: **75**/100
+
+- [Pracovník/čka kalkulačnej kancelárie a programovania](https://haszno.com/hu/allasok/kulso/592498) – Novozámocká 67, Horné Krškany, Nitra · **73**
+- [Controller](https://haszno.com/hu/allasok/kulso/585731) – Novozámocká, Horné Krškany, Nitra · **77**
+
+## Seasons s.r.o. (1)
+
+Haszno Score: **60**/100
+
+- [Vodiči do dvoj-osádky na chladiarenskú súpravu (DAF XG s frigo návesom Schmitz)](https://haszno.com/hu/allasok/kulso/592010) – Slovakia · **60**
+
+## SECURITON Servis, spol. s r.o. (1)
+
+Haszno Score: **62**/100
+
+- [Operátor/ka monitorovacieho strediska](https://haszno.com/hu/allasok/kulso/594930) – Ružinov · **62**
+
+## Seesame, s.r.o. (2)
+
+Haszno Score: **78**/100
+
+- [Account Manager \| Consumer &amp; Reputation Impact Team](https://haszno.com/hu/allasok/kulso/584431) – Mlynské nivy 48, Bratislava · **80**
+- [Senior Public Affairs Manager / Account Director](https://haszno.com/hu/allasok/kulso/580680) – Mlynské nivy 48, Ružinov, Bratislava · **75**
+
 ## Segula Slovensko s.r.o. (4)
 
 Haszno Score: **80**/100
@@ -6579,69 +6642,3 @@ Haszno Score: **79**/100
 Haszno Score: **68**/100
 
 - [Hľadáme zubnú asistentku / asistenta](https://haszno.com/hu/allasok/kulso/585721) – Báhoň · **68**
-
-## ZUBGA s.r.o. (1)
-
-Haszno Score: **75**/100
-
-- [Hľadáme zdravotnú sestru / zdravotníckeho asistenta(-tku) / zubného asistenta (-tku) do ambulancie v Galante](https://haszno.com/hu/allasok/kulso/557379) – Galanta · **75**
-
-## ZUBNÉ AMBULANCIE LONGAUER, s.r.o. (1)
-
-Haszno Score: **63**/100
-
-- [Zubný lekár](https://haszno.com/hu/allasok/kulso/567151) – Zvolen · **63**
-
-## ZUKAMAL s.r.o. (1)
-
-Haszno Score: **68**/100
-
-- [Stavbyvedúci (Výstavby a rekonštrukcie budov) západné SR s možnosťou ubytovania](https://haszno.com/hu/allasok/kulso/587899) – Bratislavský kraj · **68**
-
-## Zurich Insurance (3)
-
-Haszno Score: **76**/100
-
-- [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **82** · 🆕
-- [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **80**
-- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **65**
-
-## Zurich Insurance Company Ltd, organizačná zložka (13)
-
-Haszno Score: **82**/100
-
-- [IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/633293) – Bratislava · **88**
-- [Data Engineer with Databricks](https://haszno.com/hu/allasok/kulso/619800) – Bratislava · **84**
-- [Pricing Analyst](https://haszno.com/hu/allasok/kulso/608733) – Bratislava · **84**
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/545612) – Bratislava · **79**
-- [Quantitative Solutions Designer](https://haszno.com/hu/allasok/kulso/545599) – Bratislava · **79**
-- [Senior Quantitative Solutions Designer 1](https://haszno.com/hu/allasok/kulso/545598) – Bratislava · **79**
-- [Senior IFRS 17 Actuarial Analyst for group project 1](https://haszno.com/hu/allasok/kulso/545403) – Bratislava · **83**
-- [Data Engineer with Python](https://haszno.com/hu/allasok/kulso/545216) – Bratislava · **81**
-- [Junior Pricing Analyst with R](https://haszno.com/hu/allasok/kulso/545069) – Bratislava · **79**
-- [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/544829) – Bratislava · **84**
-- [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/544823) – Bratislava · **86**
-- [ANAPLAN Model Builder FP&amp;A](https://haszno.com/hu/allasok/kulso/544619) – Bratislava · **82**
-- [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/544615) – Bratislava · **84**
-
-## Zuzana Javůrková (1)
-
-Haszno Score: **60**/100
-
-- [Farmaceut/Farmaceutka](https://haszno.com/hu/allasok/kulso/595322) – Hlučín · **60**
-
-## Zuzana Valeková - MARICA (1)
-
-Haszno Score: **65**/100
-
-- [Čašníčka](https://haszno.com/hu/allasok/kulso/548590) – Zverovka, Zuberec · **65**
-
-## Zvolenská mliekareň s.r.o. (5)
-
-Haszno Score: **77**/100
-
-- [Špecialista /špecialistka pre PPWR, EPR a ESG (vhodné aj pre absolventov)](https://haszno.com/hu/allasok/kulso/592567) – Zvolen · **73**
-- [Potravinársky technológ / technologička vývoja a výskumu (junior)](https://haszno.com/hu/allasok/kulso/592236) – T. G. Masaryka 8580, Zvolen · **75**
-- [Operátor/operátorka fermentácie ( ovládanie práce na PC je nutnosťou)](https://haszno.com/hu/allasok/kulso/587925) – Zvolen · **79**
-- [Plánovač/ plánovačka výroby.](https://haszno.com/hu/allasok/kulso/585845) – Zvolen · **79**
-- [Laborantka/laborant](https://haszno.com/hu/allasok/kulso/576845) – Zvolen · **79**

@@ -1,10 +1,35 @@
 # Sweden – Svédország
 
-12,008 open jobs · 2,626 companies · Haszno Score 73/100 · 🆕 182 new in 24 h
+12,025 open jobs · 2,632 companies · Haszno Score 73/100 · 🆕 189 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
+
+## Fresenius Kabi AB (8)
+
+Haszno Score: **77**/100
+
+- [Produktionstekniker till Fresenius Kabi](https://haszno.com/hu/allasok/kulso/639066) – Uppsala · **82**
+- [Laborant](https://haszno.com/hu/allasok/kulso/615641) – Upplands-Bro · **77**
+- [Laboratorieingenjör](https://haszno.com/hu/allasok/kulso/610529) – Uppsala · **77**
+- [Senior Production Planner](https://haszno.com/hu/allasok/kulso/608051) – Uppsala · **77**
+- [Valideringsingenjör](https://haszno.com/hu/allasok/kulso/608002) – Uppsala · **77**
+- [Kvalitetsspecialist](https://haszno.com/hu/allasok/kulso/580025) – Uppsala · **77**
+- [Manager Controlling – Fresenius Kabi](https://haszno.com/hu/allasok/kulso/542490) – Uppsala · **75**
+- [Produktspecialist Pharma - Norrland](https://haszno.com/hu/allasok/kulso/541661) – Uppsala · **75**
+
+## Fresh Solution i Linköping AB (1)
+
+Haszno Score: **70**/100
+
+- [Städ och renhållning](https://haszno.com/hu/allasok/kulso/574310) – Linköping · **70**
+
+## Fri Assistans STHLM AB (1)
+
+Haszno Score: **75**/100
+
+- [Konstnär med MS på Södermalm söker tim.vikarie.](https://haszno.com/hu/allasok/kulso/700277) – Stockholm · **75**
 
 ## Friday Väst AB (38)
 
@@ -1119,6 +1144,12 @@ Haszno Score: **67**/100
 - [Stödpedagog till LSS korttidsboende för barn och ungdomar](https://haszno.com/hu/allasok/kulso/610811) – Habo · **67**
 - [Skolsköterska](https://haszno.com/hu/allasok/kulso/605852) – Habo · **67**
 - [Kock](https://haszno.com/hu/allasok/kulso/583940) – Habo · **67**
+
+## Haga Göstorp Psykiatri AB (1)
+
+Haszno Score: **77**/100
+
+- [Nattpersonal till Hagagården – undersköterska](https://haszno.com/hu/allasok/kulso/739813) – Båstad · **77** · 🆕
 
 ## Hagens Systems AB (1)
 
@@ -2596,6 +2627,12 @@ Haszno Score: **83**/100
 - [Java Cloud Developer](https://haszno.com/hu/allasok/kulso/610602) – Göteborg · **79**
 - [DevSecOps &amp; CI/CD Technical Lead](https://haszno.com/hu/allasok/kulso/610534) – Göteborg · **77**
 - [Electronics Design Engineer– MedTech](https://haszno.com/hu/allasok/kulso/542838) – Göteborg · **79**
+
+## Intellident AB (1)
+
+Haszno Score: **77**/100
+
+- [Vi söker en tandhygienist till en modern tandläkarklinik i Eskilstuna](https://haszno.com/hu/allasok/kulso/739811) – Eskilstuna · **77** · 🆕
 
 ## Intensogruppen AB (3)
 
@@ -5763,9 +5800,9 @@ Haszno Score: **72**/100
 
 ## MäklarOfferter Sverige AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [AI &amp; XEO Growth Lead (SEO, GEO &amp; AEO) organisk tillväxt med AI](https://haszno.com/hu/allasok/kulso/540896) – Stockholm · **72**
+- [AI &amp; XEO Growth Lead (SEO, GEO &amp; AEO) organisk tillväxt med AI](https://haszno.com/hu/allasok/kulso/540896) – Stockholm · **70**
 
 ## Malå kommun (3)
 
@@ -6688,44 +6725,3 @@ Haszno Score: **67**/100
 
 - [Utredare till avdelningen för utredning, vikariat](https://haszno.com/hu/allasok/kulso/615732) – Stockholm · **67**
 - [Erfaren kommunikatör som vill bidra till samhällsförändring](https://haszno.com/hu/allasok/kulso/584219) – Stockholm · **67**
-
-## MYNDIGHETEN FÖR PSYKOLOGISKT FÖRSVAR (3)
-
-Haszno Score: **67**/100
-
-- [Analytiker - vikariat](https://haszno.com/hu/allasok/kulso/610566) – Solna · **67**
-- [Enhetschef](https://haszno.com/hu/allasok/kulso/575620) – Karlstad · **67**
-- [Enhetschef](https://haszno.com/hu/allasok/kulso/575553) – Solna · **67**
-
-## Myndigheten för säkerhet och integritetsskydd (2)
-
-Haszno Score: **67**/100
-
-- [Kommunikatör till Myndigheten för säkerhet och integritetsskydd](https://haszno.com/hu/allasok/kulso/607943) – Stockholm · **67**
-- [Kontorsansvarig till Myndigheten för säkerhet och integritetsskydd](https://haszno.com/hu/allasok/kulso/607904) – Stockholm · **67**
-
-## Myndigheten För Tillgängliga Medier (3)
-
-Haszno Score: **66**/100
-
-- [UX-designer](https://haszno.com/hu/allasok/kulso/615643) – Malmö · **67**
-- [Systemutvecklare med fokus på test och kvalitetssäkring](https://haszno.com/hu/allasok/kulso/615562) – Malmö · **67**
-- [Bibliotekarie](https://haszno.com/hu/allasok/kulso/542277) – Malmö · **65**
-
-## MyNewsdesk AB (1)
-
-Haszno Score: **81**/100
-
-- [Operations Specialist, Media Intelligence - Stockholm or Copenhagen](https://haszno.com/hu/allasok/kulso/645393) – Stockholm · **81**
-
-## MYRA Restaurang AB (1)
-
-Haszno Score: **75**/100
-
-- [Kock till MYRA i Duved/Åre Vintersäsong](https://haszno.com/hu/allasok/kulso/708864) – Åre · **75** · 🆕
-
-## Myrins Textil AB (1)
-
-Haszno Score: **72**/100
-
-- [Butikssäljare i tygbutik](https://haszno.com/hu/allasok/kulso/607878) – Kungsbacka · **72**

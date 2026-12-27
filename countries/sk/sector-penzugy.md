@@ -1,11 +1,16 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-281 open jobs · 132 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+286 open jobs · 132 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [OSOBNÝ bankár (m/ž) - pre Stabilnú TOP banku na trhu](https://haszno.com/hu/allasok/kulso/739792) – Manuvia, a. s. – Bratislava · **76** · 🆕
+- [Privátny INVESTIČNÝ bankár (m/ž) - až 12 platov navyše na ODMENÁCH](https://haszno.com/hu/allasok/kulso/739791) – Manuvia, a. s. – Bratislava · **76** · 🆕
+- [PREMIUM bankár (m/ž) na pobočku banky (+ až 12 platov na ODMENÁCH)](https://haszno.com/hu/allasok/kulso/739790) – Manuvia, a. s. – Bratislava · **76** · 🆕
+- [Manažér IT bezpečnosti (m/ž) - FINANCE sektor - STABILITA](https://haszno.com/hu/allasok/kulso/739787) – Manuvia, a. s. – Žilina · **76** · 🆕
+- [KAPITÁLOVÉ a finančné trhy - Teamleader na CENTRALU banky (m/ž)](https://haszno.com/hu/allasok/kulso/739786) – Manuvia, a. s. – Bratislava · **76** · 🆕
 - [Manažér tímu Controlling a reporting pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/723778) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 
 ## Adient (1)
@@ -456,10 +461,15 @@ Haszno Score: **85**/100
 - [Business Controller](https://haszno.com/hu/allasok/kulso/615947) – Dunajská Streda · **86**
 - [GL Accountant](https://haszno.com/hu/allasok/kulso/615944) – Rimavská Sobota · **84**
 
-## Manuvia, a. s. (4)
+## Manuvia, a. s. (9)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [OSOBNÝ bankár (m/ž) - pre Stabilnú TOP banku na trhu](https://haszno.com/hu/allasok/kulso/739792) – Bratislava · **76** · 🆕
+- [Privátny INVESTIČNÝ bankár (m/ž) - až 12 platov navyše na ODMENÁCH](https://haszno.com/hu/allasok/kulso/739791) – Bratislava · **76** · 🆕
+- [PREMIUM bankár (m/ž) na pobočku banky (+ až 12 platov na ODMENÁCH)](https://haszno.com/hu/allasok/kulso/739790) – Bratislava · **76** · 🆕
+- [Manažér IT bezpečnosti (m/ž) - FINANCE sektor - STABILITA](https://haszno.com/hu/allasok/kulso/739787) – Žilina · **76** · 🆕
+- [KAPITÁLOVÉ a finančné trhy - Teamleader na CENTRALU banky (m/ž)](https://haszno.com/hu/allasok/kulso/739786) – Bratislava · **76** · 🆕
 - [Privátny Investičný bankár - Poprad (m/ž)](https://haszno.com/hu/allasok/kulso/636616) – Poprad, okres Poprad · **76**
 - [Senior Financial Controller pre výrobnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/615957) – Veľký Meder · **76**
 - [Samostatný HR&amp;Payroll špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/545398) – Ružomberok · **71**

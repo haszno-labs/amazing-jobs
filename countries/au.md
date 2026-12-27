@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+103 open jobs · 63 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Halter – Australia · remote · **76** · 🆕
 - [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Jamf – Australia · remote · **78** · 🆕
@@ -18,8 +18,6 @@
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/737447) – BJAK – Australia · remote · **78** · 🆕
 - [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/737449) – BJAK – Australia · remote · **78** · 🆕
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737465) – BJAK – Australia · remote · **76** · 🆕
-- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737480) – BJAK – Australia · remote · **76** · 🆕
-- [Senior Sales Manager (NSW)](https://haszno.com/hu/allasok/kulso/737482) – StackAdapt – Australia · remote · **76** · 🆕
 
 ## Actian (1)
 
@@ -93,7 +91,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737480) – Australia · remote · **76** · 🆕
+- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737480) – Australia · remote · **76**
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737465) – Australia · remote · **76** · 🆕
 - [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/737449) – Australia · remote · **78** · 🆕
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/737447) – Australia · remote · **78** · 🆕
@@ -263,10 +261,10 @@ Haszno Score: **69**/100
 
 ## Kinsta (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/661500) – Australia · remote · **82**
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **72**
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **70**
 
 ## LINC Education (2)
 
@@ -372,7 +370,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **74**/100
 
-- [Senior Sales Manager (NSW)](https://haszno.com/hu/allasok/kulso/737482) – Australia · remote · **76** · 🆕
+- [Senior Sales Manager (NSW)](https://haszno.com/hu/allasok/kulso/737482) – Australia · remote · **76**
 - [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – Australia · remote · **71**
 
 ## Syneos Health India Private Limited (2)

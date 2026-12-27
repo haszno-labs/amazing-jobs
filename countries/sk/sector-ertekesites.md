@@ -1,11 +1,13 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-470 open jobs · 243 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+472 open jobs · 243 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Senior CATEGORY manager (m/ž) - segment FMCG - RETAIL](https://haszno.com/hu/allasok/kulso/739794) – Manuvia, a. s. – Bratislavský kraj · **76** · 🆕
+- [Zástupca PREDAJNE (m/ž)-MALOOBCHOD -Komárno/Kolárovo/Štúrovo](https://haszno.com/hu/allasok/kulso/739789) – Manuvia, a. s. – Štúrova, Kolárovo · **76** · 🆕
 - [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736492) – 1.day s.r.o. – Bratislava · **84** · 🆕
 - [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736491) – 1.day s.r.o. – Hlohovec · **84** · 🆕
 - [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736490) – 1.day s.r.o. – Palárikovo · **84** · 🆕
@@ -960,10 +962,12 @@ Haszno Score: **80**/100
 - [Industry Business Development Manager with Slovak and English](https://haszno.com/hu/allasok/kulso/585520) – Bratislavský kraj · **77**
 - [Zarobte 1660€ brutto mesačne s Manpower pre Amazon. K tomu kopec benefitov, doprava až na pracovisko zadarmo a strava za 1€](https://haszno.com/hu/allasok/kulso/552568) – Sereď · **82**
 
-## Manuvia, a. s. (2)
+## Manuvia, a. s. (4)
 
 Haszno Score: **76**/100
 
+- [Senior CATEGORY manager (m/ž) - segment FMCG - RETAIL](https://haszno.com/hu/allasok/kulso/739794) – Bratislavský kraj · **76** · 🆕
+- [Zástupca PREDAJNE (m/ž)-MALOOBCHOD -Komárno/Kolárovo/Štúrovo](https://haszno.com/hu/allasok/kulso/739789) – Štúrova, Kolárovo · **76** · 🆕
 - [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/636617) – Košický kraj · **78**
 - [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/545605) – Bratislavský kraj · **73**
 

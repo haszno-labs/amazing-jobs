@@ -1,13 +1,19 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,424 open jobs · 950 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
+2,430 open jobs · 951 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
+- [AI lektor / AI lektorka (Claude, ChatGPT, automatizácie)](https://haszno.com/hu/allasok/kulso/739795) – Dataswans s. r. o. – Pribinova 25, Bratislava · **71** · 🆕
+- [Operátor VÝROBY (m/ž) - PO-PIA (7-15\:30 hod) - STABILITA](https://haszno.com/hu/allasok/kulso/739793) – Manuvia, a. s. – Bratislava · **76** · 🆕
+- [OSOBNÝ bankár (m/ž) - pre Stabilnú TOP banku na trhu](https://haszno.com/hu/allasok/kulso/739792) – Manuvia, a. s. – Bratislava · **76** · 🆕
+- [Privátny INVESTIČNÝ bankár (m/ž) - až 12 platov navyše na ODMENÁCH](https://haszno.com/hu/allasok/kulso/739791) – Manuvia, a. s. – Bratislava · **76** · 🆕
+- [PREMIUM bankár (m/ž) na pobočku banky (+ až 12 platov na ODMENÁCH)](https://haszno.com/hu/allasok/kulso/739790) – Manuvia, a. s. – Bratislava · **76** · 🆕
+- [KAPITÁLOVÉ a finančné trhy - Teamleader na CENTRALU banky (m/ž)](https://haszno.com/hu/allasok/kulso/739786) – Manuvia, a. s. – Bratislava · **76** · 🆕
 - [Kaderník / kaderníčka](https://haszno.com/hu/allasok/kulso/736493) – SYDNEY ANGEL s.r.o. – Tomášikova, Bratislava · **77** · 🆕
 - [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736492) – 1.day s.r.o. – Bratislava · **84** · 🆕
 - [Ekonomický referent / ekonomická referentka – financie a sklad](https://haszno.com/hu/allasok/kulso/736488) – EPC Global Solutions Slovakia, s.r.o. – Digital Park II, Einsteinova, Petržalka, Bratislava · **80** · 🆕
@@ -1535,6 +1541,12 @@ Haszno Score: **80**/100
 Haszno Score: **62**/100
 
 - [Junior systémový administrátor/systémová administrátorka](https://haszno.com/hu/allasok/kulso/546919) – Námestie Mateja Korvína, Bratislava · **62**
+
+## Dataswans s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [AI lektor / AI lektorka (Claude, ChatGPT, automatizácie)](https://haszno.com/hu/allasok/kulso/739795) – Pribinova 25, Bratislava · **71** · 🆕
 
 ## DC MEDICAL s.r.o. (1)
 
@@ -3694,10 +3706,15 @@ Haszno Score: **79**/100
 - [Corporate Records Administrator](https://haszno.com/hu/allasok/kulso/557048) – Bratislava · **82**
 - [Špecialista fakturácie / Billing Specialist](https://haszno.com/hu/allasok/kulso/554914) – Bratislava · **84**
 
-## Manuvia, a. s. (14)
+## Manuvia, a. s. (19)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Operátor VÝROBY (m/ž) - PO-PIA (7-15\:30 hod) - STABILITA](https://haszno.com/hu/allasok/kulso/739793) – Bratislava · **76** · 🆕
+- [OSOBNÝ bankár (m/ž) - pre Stabilnú TOP banku na trhu](https://haszno.com/hu/allasok/kulso/739792) – Bratislava · **76** · 🆕
+- [Privátny INVESTIČNÝ bankár (m/ž) - až 12 platov navyše na ODMENÁCH](https://haszno.com/hu/allasok/kulso/739791) – Bratislava · **76** · 🆕
+- [PREMIUM bankár (m/ž) na pobočku banky (+ až 12 platov na ODMENÁCH)](https://haszno.com/hu/allasok/kulso/739790) – Bratislava · **76** · 🆕
+- [KAPITÁLOVÉ a finančné trhy - Teamleader na CENTRALU banky (m/ž)](https://haszno.com/hu/allasok/kulso/739786) – Bratislava · **76** · 🆕
 - [Produktový špecialista – platobné karty (m/ž)](https://haszno.com/hu/allasok/kulso/640574) – Bratislava · **78**
 - [Distribúcia - vodič (m,ž) - BA -rozvoz](https://haszno.com/hu/allasok/kulso/619797) – Bratislava, Košický kraj · **74**
 - [Prípravár stavieb a areálov (m/ž)](https://haszno.com/hu/allasok/kulso/545785) – Bratislava · **71**

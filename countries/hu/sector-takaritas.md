@@ -197,9 +197,9 @@ Haszno Score: **60**/100
 
 ## The St Regis Budapest Hotel (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Executive housekeeper](https://haszno.com/hu/allasok/kulso/434329) – Budapest · **73**
+- [Executive housekeeper](https://haszno.com/hu/allasok/kulso/434329) – Budapest · **70**
 - [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/276658) – Budapest · **70**
 
 ## Tovabb Elni Egyesulet (1)

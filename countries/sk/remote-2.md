@@ -1,12 +1,18 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,356 open jobs · 1,243 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+3,357 open jobs · 1,243 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## vCluster Labs (1)
+
+Haszno Score: **71**/100
+
+- [EMEA Partnerships &amp; Ecosystems Leader](https://haszno.com/hu/allasok/kulso/225198) – remote · **71**
 
 ## Veeva Systems (40)
 
@@ -274,9 +280,9 @@ Haszno Score: **76**/100
 
 ## Volt Management Services Limited (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Internal Auditor Role](https://haszno.com/hu/allasok/kulso/425824) – remote · **81**
+- [Internal Auditor Role](https://haszno.com/hu/allasok/kulso/425824) – remote · **78**
 
 ## Volue (1)
 
@@ -417,10 +423,10 @@ Haszno Score: **62**/100
 
 ## WeRobot - Beyond digital (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Projektmanager / Assistenz Geschäftsführung(m/w/d)](https://haszno.com/hu/allasok/kulso/441110) – remote · **74**
-- [Microsoft Dynamics &amp; Power Platform Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/427755) – remote · **74**
+- [Microsoft Dynamics &amp; Power Platform Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/427755) – remote · **71**
 
 ## WeSki (1)
 
@@ -476,7 +482,7 @@ Haszno Score: **77**/100
 - [SAP R2R IT Demand](https://haszno.com/hu/allasok/kulso/650376) – remote · **83**
 - [Senior Roaming Engineer](https://haszno.com/hu/allasok/kulso/567846) – remote · **81**
 - [Network Deployment &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/567840) – remote · **81**
-- [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/551694) – remote · **81**
+- [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/551694) – remote · **79**
 - [Market Services Customer Technical Project Manager](https://haszno.com/hu/allasok/kulso/538196) – remote · **81**
 - [Senior PHP Symfony Developer](https://haszno.com/hu/allasok/kulso/531870) – remote · **76**
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/403577) – remote · **78**
@@ -501,17 +507,17 @@ Haszno Score: **74**/100
 
 ## WISE INTEGRATION (3)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Freelance Senior FLEXCUBE System Analyst (B2B Contract)](https://haszno.com/hu/allasok/kulso/2658) – remote · **72**
+- [Freelance Senior FLEXCUBE System Analyst (B2B Contract)](https://haszno.com/hu/allasok/kulso/2658) – remote · **67**
 - [Product Owner (Fintech experienced)\_cards aquiring CONTRACT (EU only)](https://haszno.com/hu/allasok/kulso/2655) – remote · **67**
 - [Freelance Mid/Senior Analytics Engineer (EU citizenship (preferably Lithuania))](https://haszno.com/hu/allasok/kulso/2620) – remote · **67**
 
 ## Wolcen Studio (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Senior Lighting Artist](https://haszno.com/hu/allasok/kulso/427753) – remote · **76**
+- [Senior Lighting Artist](https://haszno.com/hu/allasok/kulso/427753) – remote · **73**
 - [Creator Relations Manager](https://haszno.com/hu/allasok/kulso/419883) – remote · **73**
 - [Generalist Environment Artist](https://haszno.com/hu/allasok/kulso/411926) – remote · **75**
 

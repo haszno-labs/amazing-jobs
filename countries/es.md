@@ -420,9 +420,9 @@ Haszno Score: **65**/100
 
 ## Magnific (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Marketing Operations Specialist](https://haszno.com/hu/allasok/kulso/551686) – Spain · **70**
+- [Senior Marketing Operations Specialist](https://haszno.com/hu/allasok/kulso/551686) – Spain · **68**
 
 ## Manbau (1)
 

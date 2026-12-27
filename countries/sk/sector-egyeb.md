@@ -1,14 +1,18 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,519 open jobs · 2,090 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+4,523 open jobs · 2,092 companies · Haszno Score 72/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – AUTO EXTRA – Zlaté Moravce · **71** · 🆕
+- [Vodič/ka nákladnej kontajnerovej dopravy, Dun. Streda a okolie do 50-100 km (čistá mzda od 1.400 EUR do 2.200 EUR)](https://haszno.com/hu/allasok/kulso/739797) – GROPO Slovakia, s. r. o. – Hlavná 45/62, Dunajská Streda · **71** · 🆕
+- [Obchodný zástupca / obchodná zástupkyňa MetLife – flexibilný čas a osobné zaškolenie](https://haszno.com/hu/allasok/kulso/739796) – MetLife Europe d.a.c., pobočka poisťovne z iného členského štátu – Slovakia · remote · **74** · 🆕
+- [.NET/C\# vývojár (m/ž) - finančný sektor, STABILITA Firmy](https://haszno.com/hu/allasok/kulso/739788) – Manuvia, a. s. – Žilina · **74** · 🆕
+- [Nová posila do tímu Nekonečno (Bratislava – Eurovea)](https://haszno.com/hu/allasok/kulso/739784) – 42 s. r. o. – Eurovea, Pribinova, Ružinov · **69** · 🆕
 - [Kaderník / kaderníčka](https://haszno.com/hu/allasok/kulso/736493) – SYDNEY ANGEL s.r.o. – Tomášikova, Bratislava · **77** · 🆕
 - [Vedúci úseku](https://haszno.com/hu/allasok/kulso/736489) – McDonald's – Košice · **64** · 🆕
 - [Hľadáme skladníkov do modernej 3 zmennej výroby pri Trnave, mzda až 1580€.](https://haszno.com/hu/allasok/kulso/733890) – INDEX NOSLUŠ s.r.o. – Trnava · **78** · 🆕
@@ -54,6 +58,12 @@ Haszno Score: **60**/100
 Haszno Score: **74**/100
 
 - [Rozvážaj nákupy pre Tesco v Žiline na IČO - 90 € denne, sprepitné a nástupný bonus!](https://haszno.com/hu/allasok/kulso/582411) – Žilinský kraj · **74**
+
+## 42 s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Nová posila do tímu Nekonečno (Bratislava – Eurovea)](https://haszno.com/hu/allasok/kulso/739784) – Eurovea, Pribinova, Ružinov · **69** · 🆕
 
 ## 365DentalCare s. r. o. (1)
 
@@ -5127,6 +5137,12 @@ Haszno Score: **72**/100
 - [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/546551) – Trenčín · **72**
 - [Pracovník nákupu/pracovníčka nákupu](https://haszno.com/hu/allasok/kulso/546548) – Trenčín · **72**
 
+## GROPO Slovakia, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Vodič/ka nákladnej kontajnerovej dopravy, Dun. Streda a okolie do 50-100 km (čistá mzda od 1.400 EUR do 2.200 EUR)](https://haszno.com/hu/allasok/kulso/739797) – Hlavná 45/62, Dunajská Streda · **71** · 🆕
+
 ## GROTTO TRADE s. r. o. (1)
 
 Haszno Score: **63**/100
@@ -7912,10 +7928,11 @@ Haszno Score: **78**/100
 - [Senior Nákupca/Nákupkyňa vo výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/546373) – Veľký Krtíš · **80**
 - [Máte technické myslenie a obchodného ducha? Staňte sa Manažérom/Manžérkou MTZ](https://haszno.com/hu/allasok/kulso/546370) – Žilinský kraj · **84**
 
-## Manuvia, a. s. (27)
+## Manuvia, a. s. (28)
 
 Haszno Score: **69**/100
 
+- [.NET/C\# vývojár (m/ž) - finančný sektor, STABILITA Firmy](https://haszno.com/hu/allasok/kulso/739788) – Žilina · **74** · 🆕
 - [Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/636612) – Humenné, okres Humenné · **76**
 - [Pomocný pracovník - Krompachy (m,ž)](https://haszno.com/hu/allasok/kulso/636611) – Krompachy, Košický kraj · **76**
 - [Skladník - picker (m,ž) - 12 hod-](https://haszno.com/hu/allasok/kulso/636609) – Kechnec, okres Košice - okolie · **76**

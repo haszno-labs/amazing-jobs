@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-376 open jobs · 231 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+376 open jobs · 231 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Valeo – Veszprém · **80** · 🆕
 - [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Arrow Electronics – Budapest · **73** · 🆕
@@ -12,9 +12,6 @@
 - [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – CATL Debrecen – Debrecen · **76** · 🆕
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Valeo – Veszprém · **80** · 🆕
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Valeo – Veszprém · **80** · 🆕
-- [Vasúti járművezető és munkagépkezelő](https://haszno.com/hu/allasok/kulso/703562) – Mav Palyamukodtetesi Zrt. – Jaszkiser · **88** · 🆕
-- [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/703576) – Mav Palyamukodtetesi Zrt. – Komárom · **88** · 🆕
-- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Givaudan – Makó · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -24,9 +21,9 @@ Haszno Score: **76**/100
 
 ## A.P. Moller - Maersk (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Intermodal Planner](https://haszno.com/hu/allasok/kulso/640598) – Budapest · **75**
+- [Intermodal Planner](https://haszno.com/hu/allasok/kulso/640598) – Budapest · **70**
 
 ## ABBYY (1)
 
@@ -535,14 +532,14 @@ Haszno Score: **80**/100
 
 Haszno Score: **76**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Makó · **78** · 🆕
+- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Makó · **78**
 - [IM&amp;S R&amp;F Operational Buyer (German-Speaking)](https://haszno.com/hu/allasok/kulso/658072) – Budapest · **74**
 
 ## Global Meat Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Dunakeszi · **81**
+- [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Dunakeszi · **76**
 
 ## Gold Dekor Kft. (1)
 
@@ -922,8 +919,8 @@ Haszno Score: **87**/100
 
 Haszno Score: **88**/100
 
-- [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/703576) – Komárom · **88** · 🆕
-- [Vasúti járművezető és munkagépkezelő](https://haszno.com/hu/allasok/kulso/703562) – Jaszkiser · **88** · 🆕
+- [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/703576) – Komárom · **88**
+- [Vasúti járművezető és munkagépkezelő](https://haszno.com/hu/allasok/kulso/703562) – Jaszkiser · **88**
 
 ## Mav Szemelyszallitasi Zrt. (1)
 

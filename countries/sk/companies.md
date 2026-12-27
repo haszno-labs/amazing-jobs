@@ -91,6 +91,12 @@ Haszno Score: **70**/100
 
 - [Asistentka predaja - Fashion - premiové značky](https://haszno.com/hu/allasok/kulso/585733) – Obchodné Centrum Optima, Moldavská cesta 32, Košice · **70**
 
+## 42 s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Nová posila do tímu Nekonečno (Bratislava – Eurovea)](https://haszno.com/hu/allasok/kulso/739784) – Eurovea, Pribinova, Ružinov · **69** · 🆕
+
 ## 91 s.r.o. (1)
 
 Haszno Score: **70**/100
@@ -5484,6 +5490,12 @@ Haszno Score: **68**/100
 
 - [Globálny špecialista procesov vstrekovania plastov (M / Ž)](https://haszno.com/hu/allasok/kulso/594632) – Datamars Slovakia s. r. o., Dolné hony, Nitra · **68**
 
+## Dataswans s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [AI lektor / AI lektorka (Claude, ChatGPT, automatizácie)](https://haszno.com/hu/allasok/kulso/739795) – Pribinova 25, Bratislava · **71** · 🆕
+
 ## Davetec s.r.o. (1)
 
 Haszno Score: **70**/100
@@ -7307,19 +7319,3 @@ Haszno Score: **77**/100
 Haszno Score: **60**/100
 
 - [Hľadáme šikovného vodiča skupiny C+E\: Staňte sa súčasťou nášho tímu a získajte skvelé výhody!](https://haszno.com/hu/allasok/kulso/595210) – ŠM Veľký Dvor 9668/16, Trnava · **60**
-
-## ENVIRAL, a.s. (5)
-
-Haszno Score: **77**/100
-
-- [Údržbár elektro - trainee (M/Ž)](https://haszno.com/hu/allasok/kulso/596070) – Leopoldov · **75**
-- [ERP Business analytik (M/Ž)](https://haszno.com/hu/allasok/kulso/595219) – Leopoldov · **73**
-- [Zmenový údržbár - mechanik (M/Ž)](https://haszno.com/hu/allasok/kulso/587980) – Leopoldov-Slovlik · **79**
-- [Zmenový elektrikár (M/Ž)](https://haszno.com/hu/allasok/kulso/576451) – Leopoldov-Slovlik · **79**
-- [Hlavný účtovník / Hlavná účtovníčka](https://haszno.com/hu/allasok/kulso/576364) – Leopoldov-Slovlik · **79**
-
-## ENVIROTREE s. r. o. (1)
-
-Haszno Score: **66**/100
-
-- [Hľadáme špecialistu pre bezpečnosť a regulačnú dokumentáciu kozmetiky](https://haszno.com/hu/allasok/kulso/579363) – Nitra · **66**

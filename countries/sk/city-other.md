@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,642 open jobs
+1,643 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1062,8 +1062,9 @@
 - [Zmenový/á elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/567232) – Röchling Automotive Slovakia s. r. o. – Rakoľuby, Kočovce-Rakoľuby · **69**
 - [Skladník/čka čistý príjem v priemere 1 156 EUR](https://haszno.com/hu/allasok/kulso/567164) – Euro Pool System Slovakia s. r. o. – Kočovce-Rakoľuby · **67**
 
-## Kolárovo (12)
+## Kolárovo (13)
 
+- [Zástupca PREDAJNE (m/ž)-MALOOBCHOD -Komárno/Kolárovo/Štúrovo](https://haszno.com/hu/allasok/kulso/739789) – Manuvia, a. s. – Štúrova, Kolárovo · **76** · 🆕
 - [Špecialista/ka kvality pre stroje a zariadenia](https://haszno.com/hu/allasok/kulso/584420) – KROMBERG &amp; Schubert s.r.o. – Kolárovo · **81**
 - [Hľadáme hlavného účtovníka/hlavnú účtovníčku (m/ž) do výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/548957) – KolArms s.r.o. – Kolárovo · **77**
 - [Farmaceut/Farmaceutka (M/Ž) - Kolárovo (8 hod. zmeny PO - PIA)](https://haszno.com/hu/allasok/kulso/557293) – BENU / PHOENIX – Kolárovo · **74**

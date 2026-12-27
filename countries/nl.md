@@ -1,13 +1,13 @@
 # Netherlands – Hollandia
 
-176 open jobs · 65 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+177 open jobs · 65 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/740345) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
 - [Strategic Account Executive Netherlands](https://haszno.com/hu/allasok/kulso/737156) – GitLab – Netherlands · remote · **81** · 🆕
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/737190) – Algolia – Netherlands · remote · **76** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -47,7 +47,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/737190) – Netherlands · remote · **76** · 🆕
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/737190) – Netherlands · remote · **76**
 
 ## Arkipel (1)
 
@@ -112,12 +112,13 @@ Haszno Score: **75**/100
 - [Výroba betónovej zámkovej dlažby](https://haszno.com/hu/allasok/kulso/549161) – Gouda, Holandsko · **75**
 - [Zpracování objednávek - potravinářské výrobky](https://haszno.com/hu/allasok/kulso/548962) – Deventer, Nizozemsko · **79**
 
-## Deloitte (2)
+## Deloitte (3)
 
 Haszno Score: **78**/100
 
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/740345) – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/693695) – Amsterdam, North Holland, Netherlands · remote · **80**
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **75**
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **73**
 
 ## Duijndam Works (2)
 

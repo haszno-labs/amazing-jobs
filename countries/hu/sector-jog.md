@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-63 open jobs · 55 companies · Haszno Score 76/100
+64 open jobs · 55 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -219,10 +219,11 @@ Haszno Score: **75**/100
 
 - [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **75**
 
-## MOL Group (1)
+## MOL Group (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
+- [Group Compliance gyakornok](https://haszno.com/hu/allasok/kulso/740331) – Budapest · **78**
 - [AI Governance Expert](https://haszno.com/hu/allasok/kulso/673590) – Budapest · **82**
 
 ## MŰISZ Iskolaszövetkezet (2)

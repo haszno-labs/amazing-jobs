@@ -1,10 +1,51 @@
 # Sweden – Svédország
 
-12,008 open jobs · 2,626 companies · Haszno Score 73/100 · 🆕 182 new in 24 h
+12,025 open jobs · 2,632 companies · Haszno Score 73/100 · 🆕 189 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · **3** · [4](se-4.md)
+
+## MYNDIGHETEN FÖR PSYKOLOGISKT FÖRSVAR (3)
+
+Haszno Score: **67**/100
+
+- [Analytiker - vikariat](https://haszno.com/hu/allasok/kulso/610566) – Solna · **67**
+- [Enhetschef](https://haszno.com/hu/allasok/kulso/575620) – Karlstad · **67**
+- [Enhetschef](https://haszno.com/hu/allasok/kulso/575553) – Solna · **67**
+
+## Myndigheten för säkerhet och integritetsskydd (2)
+
+Haszno Score: **67**/100
+
+- [Kommunikatör till Myndigheten för säkerhet och integritetsskydd](https://haszno.com/hu/allasok/kulso/607943) – Stockholm · **67**
+- [Kontorsansvarig till Myndigheten för säkerhet och integritetsskydd](https://haszno.com/hu/allasok/kulso/607904) – Stockholm · **67**
+
+## Myndigheten För Tillgängliga Medier (3)
+
+Haszno Score: **66**/100
+
+- [UX-designer](https://haszno.com/hu/allasok/kulso/615643) – Malmö · **67**
+- [Systemutvecklare med fokus på test och kvalitetssäkring](https://haszno.com/hu/allasok/kulso/615562) – Malmö · **67**
+- [Bibliotekarie](https://haszno.com/hu/allasok/kulso/542277) – Malmö · **65**
+
+## MyNewsdesk AB (1)
+
+Haszno Score: **81**/100
+
+- [Operations Specialist, Media Intelligence - Stockholm or Copenhagen](https://haszno.com/hu/allasok/kulso/645393) – Stockholm · **81**
+
+## MYRA Restaurang AB (1)
+
+Haszno Score: **75**/100
+
+- [Kock till MYRA i Duved/Åre Vintersäsong](https://haszno.com/hu/allasok/kulso/708864) – Åre · **75** · 🆕
+
+## Myrins Textil AB (1)
+
+Haszno Score: **72**/100
+
+- [Butikssäljare i tygbutik](https://haszno.com/hu/allasok/kulso/607878) – Kungsbacka · **72**
 
 ## Nacka kommun (15)
 
@@ -203,10 +244,11 @@ Haszno Score: **79**/100
 - [Data Engineer (Retail Portfolio Management)](https://haszno.com/hu/allasok/kulso/541066) – Stockholm · **79**
 - [Teknisk projektledare Skolinspektionen sökes!](https://haszno.com/hu/allasok/kulso/541065) – Stockholm · **75**
 
-## NearYou Sverige AB (34)
+## NearYou Sverige AB (35)
 
 Haszno Score: **79**/100
 
+- [Vi söker en positiv och ansvarstagande medarbetare till Trakt Forest Hotel!](https://haszno.com/hu/allasok/kulso/739814) – Vetlanda · **82** · 🆕
 - [Maskinoperatör!](https://haszno.com/hu/allasok/kulso/738657) – Vetlanda · **82** · 🆕
 - [Operativ chef med fokus på ledarskap, effektivitet och lönsamhet](https://haszno.com/hu/allasok/kulso/738656) – Värnamo · **82** · 🆕
 - [Administrativ innesäljare sökes!](https://haszno.com/hu/allasok/kulso/738655) – Jönköping · **82** · 🆕
@@ -765,7 +807,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Emhetschef sökes till Björknäsgårdens äldreboende](https://haszno.com/hu/allasok/kulso/701865) – Boden · **82** · 🆕
+- [Emhetschef sökes till Björknäsgårdens äldreboende](https://haszno.com/hu/allasok/kulso/701865) – Boden · **82**
 - [Specialistundersköterska välfärdsteknik sökes till Golife äldreboende](https://haszno.com/hu/allasok/kulso/632933) – Mölndal · **82**
 - [Sjuksköterska sökes till Björknäsgårdens äldreboende](https://haszno.com/hu/allasok/kulso/632497) – Boden · **82**
 - [Undersköterska/vårdbiträde sökes till Björknäsgårdens äldreboende](https://haszno.com/hu/allasok/kulso/632473) – Boden · **82**
@@ -1209,7 +1251,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **65**/100
 
-- [rivare med heta arbeten kort. flytande svenska är ett krav](https://haszno.com/hu/allasok/kulso/700167) – Sweden · **65** · 🆕
+- [rivare med heta arbeten kort. flytande svenska är ett krav](https://haszno.com/hu/allasok/kulso/700167) – Sweden · **65**
 
 ## Oak Consultant Group AB (1)
 
@@ -1611,9 +1653,9 @@ Haszno Score: **72**/100
 
 ## Orion säkerhet AB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [VI SÖKER ORDNINGSVAKTER](https://haszno.com/hu/allasok/kulso/540899) – Stockholm · **75**
+- [VI SÖKER ORDNINGSVAKTER](https://haszno.com/hu/allasok/kulso/540899) – Stockholm · **73**
 
 ## Orkla Foods Sverige AB (10)
 
@@ -1749,6 +1791,12 @@ Haszno Score: **77**/100
 Haszno Score: **74**/100
 
 - [Business Continuity Officer](https://haszno.com/hu/allasok/kulso/607637) – Stockholm · **74**
+
+## Ölands Golv &amp; Kakel AB (1)
+
+Haszno Score: **75**/100
+
+- [Golvläggare](https://haszno.com/hu/allasok/kulso/739809) – Borgholm · **75** · 🆕
 
 ## Ömangruppen Svenska AB (1)
 
@@ -6020,51 +6068,3 @@ Haszno Score: **62**/100
 Haszno Score: **64**/100
 
 - [Servicetekniker Södra Sverige](https://haszno.com/hu/allasok/kulso/607191) – Landskrona · **64**
-
-## Skill Kompetenspartner AB (35)
-
-Haszno Score: **78**/100
-
-- [Technical Facility Coordinator till Saab Aeronautics](https://haszno.com/hu/allasok/kulso/639010) – Linköping · **82**
-- [Planning Coordinator till Saab Aeronautics](https://haszno.com/hu/allasok/kulso/639004) – Linköping · **82**
-- [Säljare till OEM Automatic Göteborg](https://haszno.com/hu/allasok/kulso/638809) – Göteborg · **82**
-- [Mekaniker till Gränges](https://haszno.com/hu/allasok/kulso/634558) – Finspång · **82**
-- [Servicetekniker till Åhmans Traktorcentrum AB](https://haszno.com/hu/allasok/kulso/633053) – Norrköping · **82**
-- [Industrielektriker till Gränges i Finspång](https://haszno.com/hu/allasok/kulso/633044) – Finspång · **82**
-- [CNC tekniker / Svarvare till Saltängen i Norrköping](https://haszno.com/hu/allasok/kulso/633041) – Norrköping · **82**
-- [Lagerarbetare till Linköpings Logistikcenter](https://haszno.com/hu/allasok/kulso/633026) – Linköping · **82**
-- [Redovisningsekonom till RemaSawco](https://haszno.com/hu/allasok/kulso/632951) – Linköping · **82**
-- [Produktionsplanerare för kund i Skaraborg](https://haszno.com/hu/allasok/kulso/615852) – Töreboda · **75**
-- [UH och fastighetstekniker i Skaraborg](https://haszno.com/hu/allasok/kulso/615795) – Mariestad · **75**
-- [Huvudplanerare till Saab i Linköping](https://haszno.com/hu/allasok/kulso/615774) – Linköping · **77**
-- [Ekonomiassistent till Saab](https://haszno.com/hu/allasok/kulso/615620) – Linköping · **77**
-- [Teknikintresserad produktionstestare till Saab Dynamics](https://haszno.com/hu/allasok/kulso/615553) – Linköping · **77**
-- [Huvudplanerare till Hardford](https://haszno.com/hu/allasok/kulso/610564) – Linköping · **77**
-- [CNC operatör till Borghamns Stenförädling](https://haszno.com/hu/allasok/kulso/610433) – Vadstena · **77**
-- [Utveklingsingenjör inom elkonstruktion till ledande gasturbintillverkare](https://haszno.com/hu/allasok/kulso/610296) – Finspång · **82**
-- [Komposittekniker till Saab Aeronautics](https://haszno.com/hu/allasok/kulso/608166) – Linköping · **77**
-- [Fastighetsskötare inriktning måleri till Brandtornet](https://haszno.com/hu/allasok/kulso/607994) – Jönköping · **77**
-- [Skill söker svetsare till kund i Kvänum](https://haszno.com/hu/allasok/kulso/607952) – Vara · **77**
-- [Data Solutions Engineer at Autocom](https://haszno.com/hu/allasok/kulso/607894) – Trollhättan · **79**
-- [Verksamhetskoordinator inom SAP](https://haszno.com/hu/allasok/kulso/606944) – Norrköping · **82**
-- [Vi söker en beredare till gasturbintillverkare!](https://haszno.com/hu/allasok/kulso/606663) – Finspång · **77**
-- [Grafisk Reproduktionstekniker till Saab](https://haszno.com/hu/allasok/kulso/586765) – Linköping · **77**
-- [Skill söker lagermedarbetare till Saab, Linköping](https://haszno.com/hu/allasok/kulso/586596) – Linköping · **77**
-- [Produktionsplanerare till Saab Dynamics](https://haszno.com/hu/allasok/kulso/586502) – Linköping · **77**
-- [Exportspeditör till internationellt industriföretag](https://haszno.com/hu/allasok/kulso/583938) – Finspång · **77**
-- [Sommarvikarier till Svensk Plaståtervinning!](https://haszno.com/hu/allasok/kulso/583828) – Motala · **82**
-- [Elmontörer till JohSjö Industriautomatik](https://haszno.com/hu/allasok/kulso/578044) – Norrköping · **77**
-- [Operatör till FLIR](https://haszno.com/hu/allasok/kulso/577543) – Täby · **77**
-- [Löneadministratör till Toyota Material Handling Manufacturing Sweden](https://haszno.com/hu/allasok/kulso/574124) – Mjölby · **77**
-- [Aerospace Engineer till GKN Aerospace](https://haszno.com/hu/allasok/kulso/542751) – Trollhättan · **75**
-- [Ekonomiassistent till väletablerat företag i Jönköping](https://haszno.com/hu/allasok/kulso/542537) – Jönköping · **75**
-- [Supplier Quality Assurance (SQA) till Saab](https://haszno.com/hu/allasok/kulso/542202) – Göteborg · **75**
-- [Logistikutvecklare till Saab](https://haszno.com/hu/allasok/kulso/541829) – Göteborg · **75**
-
-## SkillHuset Sweden AB (3)
-
-Haszno Score: **82**/100
-
-- [Senior C++ Developer – Sensor Signal Processing for Automated Driving](https://haszno.com/hu/allasok/kulso/641941) – Södertälje · **84**
-- [Junior Supply Chain &amp; Procurement Consultant](https://haszno.com/hu/allasok/kulso/641937) – Lund · **80**
-- [Supplier Management Analyst](https://haszno.com/hu/allasok/kulso/641933) – Lund · **82**

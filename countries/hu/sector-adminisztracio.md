@@ -192,9 +192,9 @@ Haszno Score: **64**/100
 
 ## BT Group (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [HR Business Partner](https://haszno.com/hu/allasok/kulso/686374) – Budapest · **88**
+- [HR Business Partner](https://haszno.com/hu/allasok/kulso/686374) – Budapest · **86**
 
 ## Budakalaszi Polgarmesteri Hivatal (1)
 
@@ -495,9 +495,9 @@ Haszno Score: **70**/100
 
 ## Ford Magyarország (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Talent Acquisition Coordinator](https://haszno.com/hu/allasok/kulso/658689) – Budapest · **77**
+- [Talent Acquisition Coordinator](https://haszno.com/hu/allasok/kulso/658689) – Budapest · **80**
 
 ## Formlabs (1)
 

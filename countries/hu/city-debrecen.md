@@ -1,14 +1,13 @@
 # Debrecen · Hungary – Magyarország
 
-116 open jobs · 71 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+116 open jobs · 71 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Schaeffler – Debrecen · **82** · 🆕
 - [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – CATL Debrecen – Debrecen · **76** · 🆕
-- [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Mav Palyamukodtetesi Zrt. – Debrecen · **88** · 🆕
 
 ## Adecco Kft. (3)
 
@@ -284,7 +283,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **86**/100
 
-- [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Debrecen · **88** · 🆕
+- [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Debrecen · **88**
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641792) – Debrecen · **84**
 
 ## Mbh Bank Nyrt. (1)

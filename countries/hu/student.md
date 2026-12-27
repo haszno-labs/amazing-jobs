@@ -228,9 +228,9 @@ Haszno Score: **83**/100
 
 ## Csömör Nagyközség Önkormányzata (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [gondnok-karbantartó](https://haszno.com/hu/allasok/kulso/623733) – Csömör · **81**
+- [gondnok-karbantartó](https://haszno.com/hu/allasok/kulso/623733) – Csömör · **76**
 
 ## Debreceni Javítóintézet (1)
 
@@ -1225,9 +1225,9 @@ Haszno Score: **86**/100
 
 ## Szigetszentmiklósi Tankerületi Központ (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Karbantartó](https://haszno.com/hu/allasok/kulso/595969) – Szigetszentmiklós · **73**
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/595969) – Szigetszentmiklós · **68**
 
 ## SZILVÁSVÁRAD KÖZSÉG ÖNKORMÁNYZATA (1)
 
@@ -1317,9 +1317,9 @@ Haszno Score: **85**/100
 
 ## Váci Tankerületi Központ (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [karbantartó](https://haszno.com/hu/allasok/kulso/623734) – Pomáz · **74**
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623734) – Pomáz · **69**
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **73**
 
 ## VAS MEGYEI KORMÁNYHIVATAL (1)

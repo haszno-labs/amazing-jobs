@@ -1,15 +1,14 @@
 # Bulgaria – Bulgária
 
-1,256 open jobs · 452 companies · Haszno Score 58/100 · 🆕 4 new in 24 h
+1,256 open jobs · 452 companies · Haszno Score 58/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Mindrift – Bulgaria · **77** · 🆕
 - [Международен Шофьор](https://haszno.com/hu/allasok/kulso/739749) – ДИЛИ МАР ЕООД – Bulgaria · **51** · 🆕
 - [Senior Solution Engineer (Presales) - Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/737184) – Appfire – Bulgaria · remote · **78** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Mindrift – Bulgaria · **77** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -320,7 +319,7 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Bulgaria · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Bulgaria · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Bulgaria · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Bulgaria · **77**
 
 ## MMDSmart Ltd (2)
@@ -438,9 +437,9 @@ Haszno Score: **54**/100
 
 ## SupportYourApp (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [(C1 English) Cloud Support Engineer (remotely)](https://haszno.com/hu/allasok/kulso/551678) – Bulgaria · **72**
+- [(C1 English) Cloud Support Engineer (remotely)](https://haszno.com/hu/allasok/kulso/551678) – Bulgaria · **70**
 
 ## T AND S TRADING BULGARIA EOOD (1)
 

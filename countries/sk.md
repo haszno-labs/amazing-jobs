@@ -1,25 +1,25 @@
 # Slovakia – Szlovákia
 
-10,268 open jobs · 3,553 companies · Haszno Score 72/100 · 🆕 28 new in 24 h
+10,282 open jobs · 3,556 companies · Haszno Score 72/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,356)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,357)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,424 | 11 |
+| [Bratislava](sk/city-bratislava.md) | 2,430 | 17 |
 | [Košice](sk/city-kosice.md) | 517 | 2 |
 | [Nitra](sk/city-nitra.md) | 354 | 1 |
 | [Trnava](sk/city-trnava.md) | 272 | 1 |
-| [Žilina](sk/city-zilina.md) | 254 |  |
+| [Žilina](sk/city-zilina.md) | 256 | 2 |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 183 |  |
 | [Prešov](sk/city-presov.md) | 182 |  |
 | [Trenčín](sk/city-trencin.md) | 148 |  |
-| [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 141 |  |
+| [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 142 | 1 |
 | [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 139 |  |
 | [Petržalka](sk/city-petrzalka.md) | 128 |  |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 123 | 1 |
@@ -28,10 +28,10 @@
 | [Zvolen](sk/city-zvolen.md) | 100 |  |
 | [Poprad](sk/city-poprad.md) | 99 |  |
 | [Piešťany](sk/city-piestany.md) | 98 |  |
+| [Ružinov](sk/city-ruzinov.md) | 96 | 1 |
 | [Levice](sk/city-levice.md) | 95 |  |
-| [Ružinov](sk/city-ruzinov.md) | 95 |  |
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 92 |  |
-| [Dunajská Streda](sk/city-dunajska-streda.md) | 88 |  |
+| [Dunajská Streda](sk/city-dunajska-streda.md) | 89 | 1 |
 | [Senec](sk/city-senec.md) | 84 | 2 |
 | [Dubnica nad Váhom](sk/city-dubnica-nad-vahom.md) | 78 |  |
 | [Liptovský Mikuláš](sk/city-liptovsky-mikulas.md) | 75 |  |
@@ -103,28 +103,28 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Zavar](sk/city-zavar.md) | 15 | 1 |
-| [Other places – Többi település](sk/city-other.md) | 1,642 | 4 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 376 | 2 |
+| [Other places – Többi település](sk/city-other.md) | 1,643 | 5 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 378 | 4 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 357 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,519 | 9 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,061 | 4 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,523 | 13 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,062 | 5 |
 | [Marketing](sk/sector-marketing.md) | 846 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 714 | 1 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 529 | 2 |
 | [IT](sk/sector-it.md) | 525 | 1 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 470 | 3 |
-| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 461 | 3 |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 281 | 1 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 472 | 5 |
+| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 462 | 4 |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 286 | 6 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 238 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 142 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 113 |  |
-| [AI – MI](sk/sector-ai.md) | 58 | 1 |
+| [AI – MI](sk/sector-ai.md) | 59 | 2 |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 45 |  |
 | [Translation – Fordítás](sk/sector-forditas.md) | 36 | 1 |
 | [Education – Oktatás](sk/sector-oktatas.md) | 30 |  |
@@ -133,13 +133,27 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
 
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – AUTO EXTRA – Zlaté Moravce · **71** · 🆕
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Canonical – Košice · remote · **81** · 🆕
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
 - [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Bloomreach – Slovakia · remote · **78** · 🆕
+- [Vodič/ka nákladnej kontajnerovej dopravy, Dun. Streda a okolie do 50-100 km (čistá mzda od 1.400 EUR do 2.200 EUR)](https://haszno.com/hu/allasok/kulso/739797) – GROPO Slovakia, s. r. o. – Hlavná 45/62, Dunajská Streda · **71** · 🆕
+- [Obchodný zástupca / obchodná zástupkyňa MetLife – flexibilný čas a osobné zaškolenie](https://haszno.com/hu/allasok/kulso/739796) – MetLife Europe d.a.c., pobočka poisťovne z iného členského štátu – Slovakia · remote · **74** · 🆕
+- [AI lektor / AI lektorka (Claude, ChatGPT, automatizácie)](https://haszno.com/hu/allasok/kulso/739795) – Dataswans s. r. o. – Pribinova 25, Bratislava · **71** · 🆕
+- [Senior CATEGORY manager (m/ž) - segment FMCG - RETAIL](https://haszno.com/hu/allasok/kulso/739794) – Manuvia, a. s. – Bratislavský kraj · **76** · 🆕
+- [Operátor VÝROBY (m/ž) - PO-PIA (7-15\:30 hod) - STABILITA](https://haszno.com/hu/allasok/kulso/739793) – Manuvia, a. s. – Bratislava · **76** · 🆕
+- [OSOBNÝ bankár (m/ž) - pre Stabilnú TOP banku na trhu](https://haszno.com/hu/allasok/kulso/739792) – Manuvia, a. s. – Bratislava · **76** · 🆕
+- [Privátny INVESTIČNÝ bankár (m/ž) - až 12 platov navyše na ODMENÁCH](https://haszno.com/hu/allasok/kulso/739791) – Manuvia, a. s. – Bratislava · **76** · 🆕
+- [PREMIUM bankár (m/ž) na pobočku banky (+ až 12 platov na ODMENÁCH)](https://haszno.com/hu/allasok/kulso/739790) – Manuvia, a. s. – Bratislava · **76** · 🆕
+- [Zástupca PREDAJNE (m/ž)-MALOOBCHOD -Komárno/Kolárovo/Štúrovo](https://haszno.com/hu/allasok/kulso/739789) – Manuvia, a. s. – Štúrova, Kolárovo · **76** · 🆕
+- [.NET/C\# vývojár (m/ž) - finančný sektor, STABILITA Firmy](https://haszno.com/hu/allasok/kulso/739788) – Manuvia, a. s. – Žilina · **74** · 🆕
+- [Manažér IT bezpečnosti (m/ž) - FINANCE sektor - STABILITA](https://haszno.com/hu/allasok/kulso/739787) – Manuvia, a. s. – Žilina · **76** · 🆕
+- [KAPITÁLOVÉ a finančné trhy - Teamleader na CENTRALU banky (m/ž)](https://haszno.com/hu/allasok/kulso/739786) – Manuvia, a. s. – Bratislava · **76** · 🆕
+- [Network Security Specialista (m/ž) -zScaler, Zero Trust)](https://haszno.com/hu/allasok/kulso/739785) – Manuvia, a. s. – Slovakia · **68** · 🆕
+- [Nová posila do tímu Nekonečno (Bratislava – Eurovea)](https://haszno.com/hu/allasok/kulso/739784) – 42 s. r. o. – Eurovea, Pribinova, Ružinov · **69** · 🆕
 - [Kaderník / kaderníčka](https://haszno.com/hu/allasok/kulso/736493) – SYDNEY ANGEL s.r.o. – Tomášikova, Bratislava · **77** · 🆕
 - [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736492) – 1.day s.r.o. – Bratislava · **84** · 🆕
 - [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736491) – 1.day s.r.o. – Hlohovec · **84** · 🆕
@@ -161,5 +175,4 @@
 - [Architekt riešení biznis inteligencie (m/ž)](https://haszno.com/hu/allasok/kulso/723779) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [Manažér tímu Controlling a reporting pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/723778) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [Property Manager \| Komerčné nehnuteľnosti pre PB Servis (M/Ž)](https://haszno.com/hu/allasok/kulso/723777) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
-- [Microsoft 365 architekt/ka](https://haszno.com/hu/allasok/kulso/723776) – Asseco Central Europe, a.s. – Bratislava · **84** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/721569) – Mindrift – Slovakia · remote · **78** · 🆕
+- … 2 more, marked 🆕 in [the company list](sk/companies.md)

@@ -1,8 +1,12 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-88 open jobs · 48 companies · Haszno Score 75/100
+89 open jobs · 49 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Vodič/ka nákladnej kontajnerovej dopravy, Dun. Streda a okolie do 50-100 km (čistá mzda od 1.400 EUR do 2.200 EUR)](https://haszno.com/hu/allasok/kulso/739797) – GROPO Slovakia, s. r. o. – Hlavná 45/62, Dunajská Streda · **71** · 🆕
 
 ## AMBROPEK, spol. s r.o. (1)
 
@@ -101,6 +105,12 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Marketingový manažér](https://haszno.com/hu/allasok/kulso/587174) – Dunajská Streda · **77**
+
+## GROPO Slovakia, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Vodič/ka nákladnej kontajnerovej dopravy, Dun. Streda a okolie do 50-100 km (čistá mzda od 1.400 EUR do 2.200 EUR)](https://haszno.com/hu/allasok/kulso/739797) – Hlavná 45/62, Dunajská Streda · **71** · 🆕
 
 ## HEADSCOUT s.r.o. (1)
 

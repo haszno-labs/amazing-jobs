@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-107 open jobs · 55 companies · Haszno Score 72/100 · 🆕 37 new in 24 h
+107 open jobs · 55 companies · Haszno Score 72/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (37)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Mindrift – Colombia · **77** · 🆕
 - [Auxiliar de Monitoreo de Servicios y Transacciones](https://haszno.com/hu/allasok/kulso/738344) – Beneficiar Entidad Cooperativa – Colombia · **70** · 🆕
@@ -40,9 +40,6 @@
 - [Trabaja desde CASA/ Descansa domingos y festivos](https://haszno.com/hu/allasok/kulso/707447) – EMTELCO S.A. – Colombia · **75** · 🆕
 - [Líder de Inteligencia Artificial - Machine Learning](https://haszno.com/hu/allasok/kulso/707448) – NTT DATA – Colombia · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707477) – Mindrift – Colombia · **77** · 🆕
-- [Analista de Reclutamiento Masivo (Remoto)](https://haszno.com/hu/allasok/kulso/707548) – Dower People – Colombia · **70** · 🆕
-- [Buscamos Asesores de Servicio al Cliente trabajo desde casa - Descansa Domingos](https://haszno.com/hu/allasok/kulso/707550) – EMTELCO S.A. – Colombia · **75** · 🆕
-- [Asesor de retenciones//Trabajo en casa - Lunes a Sábado](https://haszno.com/hu/allasok/kulso/707559) – EMTELCO S.A. – Colombia · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -115,7 +112,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Analista de Reclutamiento Masivo (Remoto)](https://haszno.com/hu/allasok/kulso/707548) – Colombia · **70** · 🆕
+- [Analista de Reclutamiento Masivo (Remoto)](https://haszno.com/hu/allasok/kulso/707548) – Colombia · **70**
 
 ## elev8.io (1)
 
@@ -137,8 +134,8 @@ Haszno Score: **75**/100
 - [Buscamos Bachilleres con experiencia en Soporte Técnico // Teletrabajo - Bachill](https://haszno.com/hu/allasok/kulso/738366) – Colombia · **75** · 🆕
 - [Ventas Call Center // Teletrabajo //Medellín](https://haszno.com/hu/allasok/kulso/738359) – Colombia · **75** · 🆕
 - [Asesor Comercial // Medellín](https://haszno.com/hu/allasok/kulso/738357) – Colombia · **75** · 🆕
-- [Asesor de retenciones//Trabajo en casa - Lunes a Sábado](https://haszno.com/hu/allasok/kulso/707559) – Colombia · **75** · 🆕
-- [Buscamos Asesores de Servicio al Cliente trabajo desde casa - Descansa Domingos](https://haszno.com/hu/allasok/kulso/707550) – Colombia · **75** · 🆕
+- [Asesor de retenciones//Trabajo en casa - Lunes a Sábado](https://haszno.com/hu/allasok/kulso/707559) – Colombia · **75**
+- [Buscamos Asesores de Servicio al Cliente trabajo desde casa - Descansa Domingos](https://haszno.com/hu/allasok/kulso/707550) – Colombia · **75**
 - [Trabaja desde CASA/ Descansa domingos y festivos](https://haszno.com/hu/allasok/kulso/707447) – Colombia · **75** · 🆕
 - [Buscamos Asesores de Servicio al Cliente y/o recuperación de cartera / Trabajo d](https://haszno.com/hu/allasok/kulso/707439) – Colombia · **75** · 🆕
 - [Buscamos personas con discapacidad física trabaja desde casa como Asesor(a) de c](https://haszno.com/hu/allasok/kulso/707422) – Colombia · **75** · 🆕

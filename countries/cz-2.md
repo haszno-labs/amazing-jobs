@@ -5991,9 +5991,9 @@ Haszno Score: **53**/100
 
 ## MIDU Games (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Hledáme obchodníka, který prodá zážitek](https://haszno.com/hu/allasok/kulso/544394) – Czechia · remote · **64**
+- [Hledáme obchodníka, který prodá zážitek](https://haszno.com/hu/allasok/kulso/544394) – Czechia · remote · **60**
 
 ## MIGA Food s.r.o. (1)
 

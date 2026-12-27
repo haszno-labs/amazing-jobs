@@ -1,10 +1,10 @@
 # France – Franciaország
 
-707 open jobs · 91 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
+707 open jobs · 91 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – Ping Identity – France · remote · **82** · 🆕
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – SEIDOR – France · **77** · 🆕
@@ -21,9 +21,6 @@
 - [Senior AI Architect – Journey Management &amp; AI](https://haszno.com/hu/allasok/kulso/707433) – Genesys – France · **75** · 🆕
 - [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – SEIDOR – France · **77** · 🆕
 - [Mandataire en assurance H/F](https://haszno.com/hu/allasok/kulso/707517) – Skiill – France · **73** · 🆕
-- [Consultant en recrutement H/F](https://haszno.com/hu/allasok/kulso/707528) – Skiill – France · **73** · 🆕
-- [Solutions Architect](https://haszno.com/hu/allasok/kulso/737189) – Algolia – France · remote · **76** · 🆕
-- [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Deloitte – Grenoble, Auvergne-Rhône-Alpes, France · **78** · 🆕
 
 ## Accenture France (1)
 
@@ -101,7 +98,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [Solutions Architect](https://haszno.com/hu/allasok/kulso/737189) – France · remote · **76** · 🆕
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/737189) – France · remote · **76**
 
 ## ALTEN (1)
 
@@ -187,7 +184,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Grenoble, Auvergne-Rhône-Alpes, France · **78** · 🆕
+- [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Grenoble, Auvergne-Rhône-Alpes, France · **78**
 - [Senior AI Software Engineer (F/H)](https://haszno.com/hu/allasok/kulso/523515) – France · **61**
 
 ## Dougs (3)
@@ -1082,7 +1079,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Consultant en recrutement H/F](https://haszno.com/hu/allasok/kulso/707528) – France · **73** · 🆕
+- [Consultant en recrutement H/F](https://haszno.com/hu/allasok/kulso/707528) – France · **73**
 - [Mandataire en assurance H/F](https://haszno.com/hu/allasok/kulso/707517) – France · **73** · 🆕
 
 ## Skillbourg (11)

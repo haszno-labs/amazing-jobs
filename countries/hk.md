@@ -1,10 +1,10 @@
 # Hong Kong SAR China – Hongkong KKT
 
-25 open jobs · 13 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+25 open jobs · 13 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Head of Finance](https://haszno.com/hu/allasok/kulso/737373) – BJAK – Hong Kong SAR China · remote · **80** · 🆕
 - [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738482) – Freightos – Hong Kong · **73** · 🆕
@@ -15,8 +15,6 @@
 - [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/737452) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
 - [CEO - AI Finance](https://haszno.com/hu/allasok/kulso/737453) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737454) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
-- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737478) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
-- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/737481) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -41,8 +39,8 @@ Haszno Score: **80**/100
 
 Haszno Score: **76**/100
 
-- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/737481) – Hong Kong SAR China · remote · **76** · 🆕
-- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737478) – Hong Kong SAR China · remote · **76** · 🆕
+- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/737481) – Hong Kong SAR China · remote · **76**
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737478) – Hong Kong SAR China · remote · **76**
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737454) – Hong Kong SAR China · remote · **76** · 🆕
 - [CEO - AI Finance](https://haszno.com/hu/allasok/kulso/737453) – Hong Kong SAR China · remote · **76** · 🆕
 - [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/737452) – Hong Kong SAR China · remote · **76** · 🆕

@@ -879,10 +879,11 @@ Haszno Score: **70**/100
 - [Vedúci/vedúca stavebnej výroby I Slovensko](https://haszno.com/hu/allasok/kulso/584234) – Slovakia · **74**
 - [Stavbyvedúci / Stavbyvedúca – energetické stavby](https://haszno.com/hu/allasok/kulso/582396) – Slovakia · **71**
 
-## Manuvia, a. s. (2)
+## Manuvia, a. s. (3)
 
 Haszno Score: **69**/100
 
+- [Network Security Specialista (m/ž) -zScaler, Zero Trust)](https://haszno.com/hu/allasok/kulso/739785) – Slovakia · **68** · 🆕
 - [IT Infrastructure Team Lead (Linux) (m/ž)](https://haszno.com/hu/allasok/kulso/640572) – Slovakia · **70**
 - [Microsoft Intune Administrator - iOS, iPadOS &amp; Android (m/ž)](https://haszno.com/hu/allasok/kulso/640569) – Slovakia · **68**
 
@@ -906,10 +907,11 @@ Haszno Score: **69**/100
 
 - [Predajca pyrotechniky v stánku - brigáda (p1084)](https://haszno.com/hu/allasok/kulso/588055) – Slovakia · **69**
 
-## MetLife Europe d.a.c., pobočka poisťovne z iného členského štátu (1)
+## MetLife Europe d.a.c., pobočka poisťovne z iného členského štátu (2)
 
-Haszno Score: **61**/100
+Haszno Score: **68**/100
 
+- [Obchodný zástupca / obchodná zástupkyňa MetLife – flexibilný čas a osobné zaškolenie](https://haszno.com/hu/allasok/kulso/739796) – Slovakia · remote · **74** · 🆕
 - [Finančný konzultant / Finančná konzultantka](https://haszno.com/hu/allasok/kulso/574990) – Slovakia · **61**
 
 ## Mgr. Peter Prezbruch, advokát (1)

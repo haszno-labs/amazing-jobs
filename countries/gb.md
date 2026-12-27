@@ -2358,9 +2358,9 @@ Haszno Score: **76**/100
 
 ## Deloitte (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641208) – Birmingham, AL · **80**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641208) – Birmingham, AL · **75**
 - [Manager, AI and Prompting, Digital Procurement](https://haszno.com/hu/allasok/kulso/544905) – Manchester · **74**
 
 ## Dennis and Robinson T/A Paula Rosa Manhattan (1)
@@ -6743,9 +6743,9 @@ Haszno Score: **74**/100
 
 ## Praktika (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [GTM Recruiter](https://haszno.com/hu/allasok/kulso/551662) – United Kingdom · **65**
+- [GTM Recruiter](https://haszno.com/hu/allasok/kulso/551662) – United Kingdom · **63**
 
 ## PRATAP PARTNERSHIP LTD (1)
 

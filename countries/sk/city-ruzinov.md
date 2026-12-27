@@ -1,8 +1,18 @@
 # Ružinov · Slovakia – Szlovákia
 
-95 open jobs · 77 companies · Haszno Score 71/100
+96 open jobs · 78 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Nová posila do tímu Nekonečno (Bratislava – Eurovea)](https://haszno.com/hu/allasok/kulso/739784) – 42 s. r. o. – Eurovea, Pribinova, Ružinov · **69** · 🆕
+
+## 42 s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Nová posila do tímu Nekonečno (Bratislava – Eurovea)](https://haszno.com/hu/allasok/kulso/739784) – Eurovea, Pribinova, Ružinov · **69** · 🆕
 
 ## AGEL SK a.s. (2)
 

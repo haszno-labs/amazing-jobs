@@ -1,14 +1,13 @@
 # Belgium
 
-247 open jobs · 40 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+247 open jobs · 40 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/723829) – Elia Group – Belgia · **76** · 🆕
 - [Technical Product Owner](https://haszno.com/hu/allasok/kulso/729607) – Elia Group – Belgia · **76** · 🆕
-- [Key Account Manager - Northern Africa](https://haszno.com/hu/allasok/kulso/707546) – eCarsTrade – Belgium · **78** · 🆕
 
 ## AB InBev (12)
 
@@ -113,7 +112,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **78**/100
 
-- [Key Account Manager - Northern Africa](https://haszno.com/hu/allasok/kulso/707546) – Belgium · **78** · 🆕
+- [Key Account Manager - Northern Africa](https://haszno.com/hu/allasok/kulso/707546) – Belgium · **78**
 
 ## ELAN Languages (1)
 

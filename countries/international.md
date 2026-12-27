@@ -36,6 +36,7 @@
 - [API &amp; Integration Developer](https://haszno.com/hu/allasok/kulso/710286) – EUROPEAN DYNAMICS – remote · **85** · 🆕
 - [Platform / DevOps / SRE Engineer](https://haszno.com/hu/allasok/kulso/710287) – EUROPEAN DYNAMICS – remote · **85** · 🆕
 - [Product Engineer (Mobile)](https://haszno.com/hu/allasok/kulso/710288) – Rounds – remote · **71** · 🆕
+- [Power BI Architect](https://haszno.com/hu/allasok/kulso/740294) – futureproof – remote · **83** · 🆕
 - [Freelance Senior Software Engineer (Ruby on Rails) M/F/X](https://haszno.com/hu/allasok/kulso/733894) – Trustpair – remote · **71** · 🆕
 - [LaTeX Specialist - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/733717) – Invisible Technologies – remote · **53** · 🆕
 - [Senior Solutions Architect, EMEA](https://haszno.com/hu/allasok/kulso/730658) – McGaw – remote · **82** · 🆕
@@ -47,7 +48,6 @@
 - [Chief Technology Officer (CTO)](https://haszno.com/hu/allasok/kulso/709432) – Birdfeed AI – remote · **76** · 🆕
 - [Chief Operating Officer (COO)](https://haszno.com/hu/allasok/kulso/709431) – Birdfeed AI – remote · **74** · 🆕
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/709437) – Everything – remote · **67** · 🆕
-- [Staff Product Security Engineer (Security)](https://haszno.com/hu/allasok/kulso/737183) – Phantom – Canada, United Kingdom, United States · remote · **80** · 🆕
 - … 17 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (10)
@@ -1067,9 +1067,9 @@ Haszno Score: **70**/100
 
 ## Avantor (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Quality Process Manager](https://haszno.com/hu/allasok/kulso/442015) – remote · **67**
+- [Quality Process Manager](https://haszno.com/hu/allasok/kulso/442015) – remote · **62**
 
 ## Avenga (1)
 
@@ -1184,7 +1184,7 @@ Haszno Score: **74**/100
 
 - [Japanese Conversation Partner (AI Training) - 日本語グループ会話の収録(AI学習用)](https://haszno.com/hu/allasok/kulso/525765) – remote · **78**
 - [Spanish Conversation Partner (AI Training) - Grabación de conversaciones grupale](https://haszno.com/hu/allasok/kulso/427758) – remote · **73**
-- [Mandarin Chinese Conversation Partner (AI Training) - 普通话小组对话录制(用于AI训练)](https://haszno.com/hu/allasok/kulso/427754) – remote · **78**
+- [Mandarin Chinese Conversation Partner (AI Training) - 普通话小组对话录制(用于AI训练)](https://haszno.com/hu/allasok/kulso/427754) – remote · **75**
 - [Bengali Conversation Partner (AI Training) - এআই প্রশিক্ষণের জন্য বাংলায় গ্রুপ](https://haszno.com/hu/allasok/kulso/423472) – remote · **73**
 - [Thai Conversation Partner (AI Training) - บันทึกเสียงการพูดคุยเป็นกลุ่มภาษาไทย เ](https://haszno.com/hu/allasok/kulso/419891) – remote · **75**
 - [Tamil Conversation Partner (AI Training) - தமிழில் குழு உரையாடல் ஒலிப்பதிவு (AI-](https://haszno.com/hu/allasok/kulso/416145) – remote · **71**
@@ -1807,7 +1807,7 @@ Haszno Score: **75**/100
 - [Engineering Director - Business Data](https://haszno.com/hu/allasok/kulso/444334) – remote · **70**
 - [Engineering Director - Commercial Systems](https://haszno.com/hu/allasok/kulso/444333) – remote · **70**
 - [Sales Development Representative (Arabic Speaker)](https://haszno.com/hu/allasok/kulso/444310) – remote · **72**
-- [Software Engineer, Automotive and Industrial Architecture](https://haszno.com/hu/allasok/kulso/444248) – remote · **79**
+- [Software Engineer, Automotive and Industrial Architecture](https://haszno.com/hu/allasok/kulso/444248) – remote · **76**
 - [Embedded Devices Software Solution Sales Account Manager](https://haszno.com/hu/allasok/kulso/444201) – remote · **76**
 - [Legal Counsel - Regulatory Compliance, Product and Privacy](https://haszno.com/hu/allasok/kulso/444179) – remote · **74**
 - [Marketing Team Lead](https://haszno.com/hu/allasok/kulso/444171) – remote · **70**
@@ -2426,9 +2426,9 @@ Haszno Score: **73**/100
 
 ## Concentrix (1)
 
-Haszno Score: **61**/100
+Haszno Score: **58**/100
 
-- [Sr. Server Engineer](https://haszno.com/hu/allasok/kulso/433566) – remote · **61**
+- [Sr. Server Engineer](https://haszno.com/hu/allasok/kulso/433566) – remote · **58**
 
 ## Consensys (12)
 
@@ -2587,14 +2587,14 @@ Haszno Score: **67**/100
 
 ## Crosslake Technologies (6)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [M&amp;A Integration and Carve-Out Practitioner](https://haszno.com/hu/allasok/kulso/351629) – remote · **75**
 - [Transformation and Change Management Consultant](https://haszno.com/hu/allasok/kulso/267573) – remote · **77**
 - [Enterprise Systems Consultant](https://haszno.com/hu/allasok/kulso/243437) – remote · **77**
 - [Tech Architect Practitioner](https://haszno.com/hu/allasok/kulso/228312) – remote · **75**
 - [Head of Data Practitioner](https://haszno.com/hu/allasok/kulso/228260) – remote · **77**
-- [AI / ML Consultant](https://haszno.com/hu/allasok/kulso/208511) – remote · **73**
+- [AI / ML Consultant](https://haszno.com/hu/allasok/kulso/208511) – remote · **69**
 
 ## Crossover (1)
 
@@ -2737,10 +2737,10 @@ Haszno Score: **78**/100
 
 ## CXM Direct LLC (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Social Media Lead](https://haszno.com/hu/allasok/kulso/442251) – remote · **81**
-- [Payment Integrations &amp; Technical QA Manager](https://haszno.com/hu/allasok/kulso/208512) – remote · **81**
+- [Payment Integrations &amp; Technical QA Manager](https://haszno.com/hu/allasok/kulso/208512) – remote · **77**
 
 ## Cyber Staff (1)
 
@@ -3613,7 +3613,7 @@ Haszno Score: **75**/100
 - [Senior Commercial Counsel](https://haszno.com/hu/allasok/kulso/642857) – Canada, United States · remote · **81**
 - [Regional Sales Director ANZ](https://haszno.com/hu/allasok/kulso/525142) – Australia, New Zealand · remote · **74**
 - [Lead Energy Market Analyst](https://haszno.com/hu/allasok/kulso/459849) – Germany, United Kingdom · remote · **74**
-- [Director, Revenue Marketing, EMEA &amp; APAC](https://haszno.com/hu/allasok/kulso/199789) – remote · **76**
+- [Director, Revenue Marketing, EMEA &amp; APAC](https://haszno.com/hu/allasok/kulso/199789) – remote · **72**
 - [Regional Sales Director - EMEA](https://haszno.com/hu/allasok/kulso/87184) – remote · **72**
 
 ## Engineered Intelligence Inc. (1)
@@ -3939,9 +3939,9 @@ Haszno Score: **78**/100
 
 ## Feather (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Growth Marketing Manager - Affiliates &amp; Partnerships (Maternity cover) (f/m/x)](https://haszno.com/hu/allasok/kulso/425794) – remote · **79**
+- [Growth Marketing Manager - Affiliates &amp; Partnerships (Maternity cover) (f/m/x)](https://haszno.com/hu/allasok/kulso/425794) – remote · **76**
 - [Senior Operations specialist - P&amp;C claims (f/m/x)](https://haszno.com/hu/allasok/kulso/162235) – remote · **72**
 
 ## Featherless AI (3)
@@ -4306,10 +4306,11 @@ Haszno Score: **71**/100
 - [Sales Manager-EUROPE-Worxmart (Global Outsourcing platform and solutions)](https://haszno.com/hu/allasok/kulso/2246) – remote · **70**
 - [General Manager – B2C SaaS (Fully Remote)](https://haszno.com/hu/allasok/kulso/2221) – remote · **72**
 
-## futureproof (10)
+## futureproof (11)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Power BI Architect](https://haszno.com/hu/allasok/kulso/740294) – remote · **83** · 🆕
 - [Cognigy AI Developer](https://haszno.com/hu/allasok/kulso/518143) – remote · **83**
 - [Senior IT Infrastructure Project Manager – Active Directory / Windows Server Upg](https://haszno.com/hu/allasok/kulso/419885) – remote · **82**
 - [Siemens PM / Technical Manager – Manufacturing IT/OT](https://haszno.com/hu/allasok/kulso/297850) – remote · **75**
@@ -5154,9 +5155,9 @@ Haszno Score: **70**/100
 
 ## iDelsoft (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Business Analyst (Europe or LATAM, Remote)](https://haszno.com/hu/allasok/kulso/425795) – remote · **78**
+- [Business Analyst (Europe or LATAM, Remote)](https://haszno.com/hu/allasok/kulso/425795) – remote · **75**
 - [Senior Database Engineer - PostgreSQL, MySQL (Europe)](https://haszno.com/hu/allasok/kulso/375028) – remote · **71**
 - [Software Engineer - GDPR/CCPA (Europe)](https://haszno.com/hu/allasok/kulso/368726) – remote · **77**
 - [Full Stack Developer - UX (Europe)](https://haszno.com/hu/allasok/kulso/368717) – remote · **75**
@@ -5357,9 +5358,9 @@ Haszno Score: **74**/100
 
 ## Intero Integrity Services (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Senior Integrity Engineer](https://haszno.com/hu/allasok/kulso/539700) – remote · **69**
+- [Senior Integrity Engineer](https://haszno.com/hu/allasok/kulso/539700) – remote · **71**
 
 ## Interpetrol Group (1)
 
@@ -5400,9 +5401,9 @@ Haszno Score: **68**/100
 
 - [Senior Security Operations Engineer (Europe Remote)](https://haszno.com/hu/allasok/kulso/243394) – remote · **68**
 
-## Invisible Technologies (184)
+## Invisible Technologies (183)
 
-Haszno Score: **49**/100
+Haszno Score: **48**/100
 
 - [LaTeX Specialist - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/733717) – remote · **53** · 🆕
 - [Photographer Specialist](https://haszno.com/hu/allasok/kulso/535364) – remote · **69**
@@ -5464,7 +5465,6 @@ Haszno Score: **49**/100
 - [Arabic Voice Actor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/444329) – remote · **46**
 - [Romanian Voice Actor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/444328) – remote · **46**
 - [Russian Voice Actor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/444327) – remote · **46**
-- [Welsh Voice Actor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/444326) – remote · **46**
 - [Finnish Voice Actor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/444325) – remote · **46**
 - [Czech Voice Actor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/444324) – remote · **46**
 - [Estonian Voice Actor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/444323) – remote · **46**
@@ -5484,29 +5484,29 @@ Haszno Score: **49**/100
 - [French Audio Evaluations Specialist - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/444123) – remote · **46**
 - [Portuguese Audio Evaluations Specialist - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/444122) – remote · **46**
 - [Italian Audio Evaluations Specialist - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/444121) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Catalan) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442886) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Czech) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442885) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Canadian French) - Freelance AI Trainer P](https://haszno.com/hu/allasok/kulso/442884) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Gujarati) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442883) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Icelandic) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442882) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Kazakh) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442881) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Korean) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442880) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Lithuanian) - Freelance AI Trainer Projec](https://haszno.com/hu/allasok/kulso/442879) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Macedonian) - Freelance AI Trainer Projec](https://haszno.com/hu/allasok/kulso/442878) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Māori) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442877) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Nepali) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442876) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Norwegian) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442875) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Polish) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442874) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Punjabi) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442873) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Serbian) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442872) – remote · **49**
+- [Language Alignment &amp; Resource Partner (Catalan) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442886) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Czech) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442885) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Canadian French) - Freelance AI Trainer P](https://haszno.com/hu/allasok/kulso/442884) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Gujarati) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442883) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Icelandic) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442882) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Kazakh) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442881) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Korean) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442880) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Lithuanian) - Freelance AI Trainer Projec](https://haszno.com/hu/allasok/kulso/442879) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Macedonian) - Freelance AI Trainer Projec](https://haszno.com/hu/allasok/kulso/442878) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Māori) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442877) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Nepali) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442876) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Norwegian) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442875) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Polish) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442874) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Punjabi) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442873) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Serbian) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442872) – remote · **46**
 - [Language Alignment &amp; Resource Partner (Amharic) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442871) – remote · **46**
-- [Language Alignment &amp; Resource Partner (Latvian) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442870) – remote · **49**
-- [Language Alignment &amp; Resource Partner (Brazilian Portuguese) - Freelance AI Trai](https://haszno.com/hu/allasok/kulso/442869) – remote · **69**
+- [Language Alignment &amp; Resource Partner (Latvian) - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442870) – remote · **46**
+- [Language Alignment &amp; Resource Partner (Brazilian Portuguese) - Freelance AI Trai](https://haszno.com/hu/allasok/kulso/442869) – remote · **66**
 - [Kubernetes AI Task Auditor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442029) – remote · **56**
 - [SWE-Bench AI Task Auditor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442028) – remote · **56**
 - [AWS Trainium/NKI (TRN) AI Task Auditor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442026) – remote · **56**
 - [GPU Kernels AI Task Auditor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442025) – remote · **56**
-- [AI-Assisted Developer Workflows (Trace) AI Task Auditor - Freelance AI Trainer P](https://haszno.com/hu/allasok/kulso/442024) – remote · **59**
+- [AI-Assisted Developer Workflows (Trace) AI Task Auditor - Freelance AI Trainer P](https://haszno.com/hu/allasok/kulso/442024) – remote · **56**
 - [AWS Serverless &amp; IaC AI Task Auditor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442023) – remote · **56**
 - [Machine Learning (ML) AI Task Auditor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442022) – remote · **56**
 - [CVE &amp; Application Security AI Task Auditor - Freelance AI Trainer Project](https://haszno.com/hu/allasok/kulso/442021) – remote · **56**
@@ -5749,7 +5749,7 @@ Haszno Score: **76**/100
 - [Senior Azure Cloud Engineer](https://haszno.com/hu/allasok/kulso/516278) – remote · **81**
 - [Senior Embedded Linux / Android Camera Engineer](https://haszno.com/hu/allasok/kulso/442742) – Hungary, Poland, Ukraine · remote · **74**
 - [Sales Director - Healthcare](https://haszno.com/hu/allasok/kulso/442733) – remote · **74**
-- [IC Lead Engineer Automation Engineering](https://haszno.com/hu/allasok/kulso/425818) – remote · **83**
+- [IC Lead Engineer Automation Engineering](https://haszno.com/hu/allasok/kulso/425818) – remote · **80**
 - [Senior C++/Python Software Development Engineer](https://haszno.com/hu/allasok/kulso/310899) – remote · **80**
 - [Senior Multimedia Engineer (GStreamer)](https://haszno.com/hu/allasok/kulso/150625) – Hungary, Poland, Ukraine · remote · **74**
 - [Senior Camera BSP &amp; Middleware Engineer (Android BSP Engineer)](https://haszno.com/hu/allasok/kulso/108481) – Hungary, Poland, Ukraine · remote · **74**
@@ -5925,9 +5925,9 @@ Haszno Score: **67**/100
 
 ## Just Hiring (2)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Google Ads Manager / SEA Manager (m/w/d) \| 100 % Remote \| Fünfstelliges Monatsge](https://haszno.com/hu/allasok/kulso/185871) – remote · **60**
+- [Google Ads Manager / SEA Manager (m/w/d) \| 100 % Remote \| Fünfstelliges Monatsge](https://haszno.com/hu/allasok/kulso/185871) – remote · **56**
 - [Copywriter (m/w/d) Direct Response, 100 % Remote](https://haszno.com/hu/allasok/kulso/181602) – remote · **68**
 
 ## Just Slots (1)
@@ -6165,9 +6165,9 @@ Haszno Score: **76**/100
 
 ## KMC Solutions Inc (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [XTN-C111369 \| CUSTOMER SUCESS MANAGER](https://haszno.com/hu/allasok/kulso/185239) – remote · **72**
+- [XTN-C111369 \| CUSTOMER SUCESS MANAGER](https://haszno.com/hu/allasok/kulso/185239) – remote · **75**
 
 ## KNIME AG (1)
 
@@ -6413,7 +6413,7 @@ Haszno Score: **76**/100
 - [Senior / Clinical Data Manager - UK/Europe - Remote](https://haszno.com/hu/allasok/kulso/283349) – remote · **78**
 - [Product Expert - Clinical Operations](https://haszno.com/hu/allasok/kulso/283348) – remote · **80**
 - [Implementation Consultant - Commercial (Remote or Onsite)](https://haszno.com/hu/allasok/kulso/279973) – remote · **80**
-- [Product Expert – Veeva RIM Submissions, Archive, and Publishing](https://haszno.com/hu/allasok/kulso/199787) – remote · **80**
+- [Product Expert – Veeva RIM Submissions, Archive, and Publishing](https://haszno.com/hu/allasok/kulso/199787) – remote · **76**
 - [Medical Director, Gastroenterology, Celiac Focus](https://haszno.com/hu/allasok/kulso/185874) – remote · **72**
 - [General Manager Academic Accounts Enterprise Solutions International (f/m/d)](https://haszno.com/hu/allasok/kulso/134423) – remote · **70**
 - [Indirect Contracting Team Leader (f/m/d) Pharmaceutical Diagnostics](https://haszno.com/hu/allasok/kulso/129630) – remote · **76**
@@ -6638,9 +6638,9 @@ Haszno Score: **74**/100
 
 ## Machina Labs (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Director, Defense Business Development – Europe &amp; Middle East](https://haszno.com/hu/allasok/kulso/425823) – remote · **73**
+- [Director, Defense Business Development – Europe &amp; Middle East](https://haszno.com/hu/allasok/kulso/425823) – remote · **70**
 
 ## Machinio (1)
 
@@ -6998,8 +6998,8 @@ Haszno Score: **63**/100
 - [Computational Biologist - Fully Remote \| Up to $110/hr](https://haszno.com/hu/allasok/kulso/436251) – remote · **63**
 - [C Software Developer - Fully Remote \| Upto $130/task Task based](https://haszno.com/hu/allasok/kulso/427762) – remote · **55**
 - [Accounting Specialist - Fully Remote \| Upto $47/hr](https://haszno.com/hu/allasok/kulso/427752) – remote · **61**
-- [Information Security Analyst](https://haszno.com/hu/allasok/kulso/425800) – remote · **80**
-- [German Transcription Auditor - Fully Remote \| Up to $41/hr](https://haszno.com/hu/allasok/kulso/425793) – remote · **63**
+- [Information Security Analyst](https://haszno.com/hu/allasok/kulso/425800) – remote · **77**
+- [German Transcription Auditor - Fully Remote \| Up to $41/hr](https://haszno.com/hu/allasok/kulso/425793) – remote · **60**
 - [Go Engineer - Codebase Expert](https://haszno.com/hu/allasok/kulso/411941) – remote · **75**
 - [Legal Diligence Specialist - Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/411937) – remote · **55**
 - [Compliance Specialist - Fully Remote \| Upto $120/hr](https://haszno.com/hu/allasok/kulso/410937) – remote · **53**
