@@ -6,9 +6,9 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/716901) – Mindrift – Hungary · remote · **71** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/716903) – Mindrift – Hungary · remote · **71** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/716904) – Mindrift – Hungary · remote · **71** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/716901) – Mindrift – Hungary · remote · **78** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/716903) – Mindrift – Hungary · remote · **78** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/716904) – Mindrift – Hungary · remote · **78** · 🆕
 - [AI Safety Evaluator – Italian](https://haszno.com/hu/allasok/kulso/709433) – Deccan AI – Hungary · remote · **78** · 🆕
 - [AI Safety Evaluator – German (Budapest, Hungary)](https://haszno.com/hu/allasok/kulso/709436) – Deccan AI – Budapest · remote · **78** · 🆕
 - [AI Safety Evaluator – French](https://haszno.com/hu/allasok/kulso/709435) – Deccan AI – Hungary · remote · **78** · 🆕
@@ -99,11 +99,11 @@ Haszno Score: **79**/100
 
 ## Mindrift (7)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/716904) – Hungary · remote · **71** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/716903) – Hungary · remote · **71** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/716901) – Hungary · remote · **71** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/716904) – Hungary · remote · **78** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/716903) – Hungary · remote · **78** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/716901) – Hungary · remote · **78** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/709438) – Hungary · remote · **78** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582995) – Hungary · remote · **78**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/578351) – Hungary · remote · **78**

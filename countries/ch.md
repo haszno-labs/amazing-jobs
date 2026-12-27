@@ -69,9 +69,9 @@ Haszno Score: **76**/100
 
 ## Cloudflare (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **68**
+- [Customer Engineer, Majors](https://haszno.com/hu/allasok/kulso/533867) – Switzerland · **66**
 
 ## CXC (1)
 
@@ -94,9 +94,9 @@ Haszno Score: **81**/100
 
 ## Eth (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Collaboration Manager – HPC and AI for Industry](https://haszno.com/hu/allasok/kulso/475795) – Zurich · **65**
+- [Collaboration Manager – HPC and AI for Industry](https://haszno.com/hu/allasok/kulso/475795) – Zurich · **60**
 
 ## Expleo Technology (1)
 
@@ -173,7 +173,7 @@ Haszno Score: **72**/100
 - [Head of Connected Consumer Experience](https://haszno.com/hu/allasok/kulso/545885) – Elvetia · **72**
 - [Manufacturing Management Intern](https://haszno.com/hu/allasok/kulso/545285) – Elvetia · **74**
 - [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/545284) – Elvetia · **74**
-- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **69**
+- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **67**
 
 ## Neural Concept (1)
 

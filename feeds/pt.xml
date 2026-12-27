@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pt.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T02:19:43.630Z</updated>
+  <updated>2026-12-27T08:17:54.316Z</updated>
+  <entry>
+    <title>TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY… – TAP Air Portugal</title>
+    <id>https://haszno.com/hu/allasok/kulso/723827</id>
+    <link href="https://haszno.com/hu/allasok/kulso/723827"/>
+    <published>2026-12-27T03:55:40.000Z</published>
+    <updated>2026-12-27T03:55:40.000Z</updated>
+    <summary>Portugalia · Haszno Score 64/100</summary>
+  </entry>
   <entry>
     <title>Senior Front-End Developer (Angular) – Imaginary Cloud</title>
     <id>https://haszno.com/hu/allasok/kulso/707417</id>
@@ -85,6 +93,14 @@
     <published>2026-12-24T02:31:55.000Z</published>
     <updated>2026-12-25T11:02:09.156Z</updated>
     <summary>Portugal · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>AI / Machine Learning Engineer (Full Remote) – Adentis Portugal</title>
+    <id>https://haszno.com/hu/allasok/kulso/730810</id>
+    <link href="https://haszno.com/hu/allasok/kulso/730810"/>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <summary>Lisbon, Portugal · remote · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Agentic AI Engineer (Full Remote) – Adentis Portugal</title>
@@ -389,21 +405,5 @@
     <published>2026-12-18T04:51:09.000Z</published>
     <updated>2026-12-18T04:51:09.000Z</updated>
     <summary>Portugal · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>International Creative Writer with Portuguese (Portugal) – LocalEyes</title>
-    <id>https://haszno.com/hu/allasok/kulso/500802</id>
-    <link href="https://haszno.com/hu/allasok/kulso/500802"/>
-    <published>2026-12-18T04:46:11.000Z</published>
-    <updated>2026-12-18T04:46:11.000Z</updated>
-    <summary>Portugal · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Onboarding Coach – Cloudbeds</title>
-    <id>https://haszno.com/hu/allasok/kulso/500087</id>
-    <link href="https://haszno.com/hu/allasok/kulso/500087"/>
-    <published>2026-12-18T02:28:54.000Z</published>
-    <updated>2026-12-26T01:11:34.900Z</updated>
-    <summary>remote · Haszno Score 69/100</summary>
   </entry>
 </feed>

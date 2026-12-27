@@ -1,12 +1,13 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,056 open jobs · 533 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+1,058 open jobs · 533 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **82** · 🆕
+- [Property Manager \| Komerčné nehnuteľnosti pre PB Servis (M/Ž)](https://haszno.com/hu/allasok/kulso/723777) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
+- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **84** · 🆕
 
 ## 3 Energy SK, s.r.o. (2)
 
@@ -699,10 +700,11 @@ Haszno Score: **80**/100
 
 - [Líder / Líderka výroby](https://haszno.com/hu/allasok/kulso/553744) – Oravská Lesná · **80**
 
-## ČSOB Finančná skupina (10)
+## ČSOB Finančná skupina (11)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Property Manager \| Komerčné nehnuteľnosti pre PB Servis (M/Ž)](https://haszno.com/hu/allasok/kulso/723777) – Bratislava · **74** · 🆕
 - [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/685265) – Bratislava · **74**
 - [Špecialista pre riadenie aktív a pasív (ALM) - ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/639157) – Bratislava · **74**
 - [PPC špecialista ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/608726) – Bratislava · **74**
@@ -1722,13 +1724,14 @@ Haszno Score: **72**/100
 
 - [Senior Product &amp; System Coordinator Bratislava](https://haszno.com/hu/allasok/kulso/579027) – Digital Park II, Einsteinova, Petržalka · **72**
 
-## KONE (3)
+## KONE (4)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – Bratislava · **82** · 🆕
-- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **82**
-- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **67**
+- [KBS Document Management Associate (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/720883) – Bratislava · **80**
+- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – Bratislava · **84** · 🆕
+- [Process Associate with Italian language (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/673619) – Bratislava · **84**
+- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **69**
 
 ## KONE Business Services (5)
 

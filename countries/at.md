@@ -1,6 +1,6 @@
 # Austria – Ausztria
 
-347 open jobs · 50 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+347 open jobs · 50 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -57,14 +57,14 @@ Haszno Score: **71**/100
 
 ## BJAK (6)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – Austria · remote · **76**
 - [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Austria · remote · **76**
-- [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **76**
-- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **76**
-- [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **78**
-- [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Austria · remote · **76**
+- [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **74**
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **74**
+- [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **76**
+- [iOS Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533166) – Austria · remote · **74**
 
 ## COSMO CONSULT (2)
 

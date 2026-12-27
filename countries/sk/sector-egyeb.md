@@ -1,10 +1,16 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,514 open jobs · 2,089 companies · Haszno Score 72/100
+4,518 open jobs · 2,089 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Junior DWH pre ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/723781) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
+- [Architekt riešení biznis inteligencie (m/ž)](https://haszno.com/hu/allasok/kulso/723779) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
+- [Microsoft 365 architekt/ka](https://haszno.com/hu/allasok/kulso/723776) – Asseco Central Europe, a.s. – Bratislava · **84** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -940,10 +946,11 @@ Haszno Score: **77**/100
 - [Zdravotný laborant / Zdravotná laborantka – Nové high-tech nemocničné laboratórium!](https://haszno.com/hu/allasok/kulso/555202) – Bratislava · **77**
 - [Zdravotnícky laborant / laborantka – Nové high-tech nemocničné laboratórium!](https://haszno.com/hu/allasok/kulso/549153) – Bratislava · **77**
 
-## Asseco Central Europe, a.s. (1)
+## Asseco Central Europe, a.s. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
+- [Microsoft 365 architekt/ka](https://haszno.com/hu/allasok/kulso/723776) – Bratislava · **84** · 🆕
 - [Microsoft 365 architekt/ka](https://haszno.com/hu/allasok/kulso/592802) – Bratislava · **75**
 
 ## AT Europe s. r. o. (1)
@@ -2732,10 +2739,12 @@ Haszno Score: **73**/100
 
 - [AUTOELEKTRIKÁŘ – UHERSKÝ BROD Ubytování zdarma \| Uherské Hradiště](https://haszno.com/hu/allasok/kulso/592734) – Uherský Brod · **73**
 
-## ČSOB Finančná skupina (37)
+## ČSOB Finančná skupina (39)
 
 Haszno Score: **72**/100
 
+- [Junior DWH pre ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/723781) – Bratislava · **76** · 🆕
+- [Architekt riešení biznis inteligencie (m/ž)](https://haszno.com/hu/allasok/kulso/723779) – Bratislava · **74** · 🆕
 - [Poradca senior - ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639169) – Bratislava · **74**
 - [Poradca – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639168) – Bratislava · **74**
 - [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/639167) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **76**
@@ -8341,23 +8350,3 @@ Haszno Score: **63**/100
 Haszno Score: **67**/100
 
 - [vedúci/vedúca oddelenia sociálnych vecí](https://haszno.com/hu/allasok/kulso/579434) – Hlavná 50/16, Dunajská Streda · **67**
-
-## Mesto Liptovský Mikuláš (1)
-
-Haszno Score: **65**/100
-
-- [Vedúci/ vedúca oddelenia životného prostredia a poľnohospodárstva](https://haszno.com/hu/allasok/kulso/594884) – Liptovský Mikuláš · **65**
-
-## Mesto Nitra (2)
-
-Haszno Score: **68**/100
-
-- [Vedúci Útvaru komunikácie a propagácie Mesto Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/579386) – Štefánikova trieda, Nitra · **67**
-- [Riaditeľ/riaditeľka Kreatívneho centra Nitra, Mesto Nitra](https://haszno.com/hu/allasok/kulso/575174) – Nitra · **69**
-
-## Mesto Partizánske (2)
-
-Haszno Score: **63**/100
-
-- [opatrovateľ/ka](https://haszno.com/hu/allasok/kulso/596026) – Družstevná 833, Partizánske · **61**
-- [Účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/578332) – Mestský úrad Partizánske, Námestie Slovenského národného povstania, Partizánske · **65**

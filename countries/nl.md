@@ -1,10 +1,10 @@
 # Netherlands – Hollandia
 
-176 open jobs · 65 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+176 open jobs · 65 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Grafana Labs – Netherlands · remote · **80** · 🆕
 - [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Exotec – Netherlands · **75** · 🆕
@@ -12,9 +12,6 @@
 - [Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX](https://haszno.com/hu/allasok/kulso/697290) – Exotec – Netherlands · **75** · 🆕
 - [Freelance E-Commerce Operations &amp; AI Manager - 25-30h/week](https://haszno.com/hu/allasok/kulso/697420) – Time to Hire – Netherlands · **70** · 🆕
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/693695) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
-- [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/696082) – Samsara – Netherlands · remote · **78** · 🆕
-- [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Sopra Steria – Netherlands · **67** · 🆕
-- [Test\_621](https://haszno.com/hu/allasok/kulso/689806) – Sopra Steria – Netherlands · **77** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -78,9 +75,9 @@ Haszno Score: **65**/100
 
 ## BJAK (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **78**
+- [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **76**
 - [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **74**
 
 ## Chainguard (4)
@@ -207,11 +204,11 @@ Haszno Score: **61**/100
 
 ## Horizon3.ai (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Sales Development Representative, Iberia](https://haszno.com/hu/allasok/kulso/630520) – Netherlands · remote · **82**
 - [Sales Development Representative, META](https://haszno.com/hu/allasok/kulso/620931) – Netherlands · remote · **82**
-- [Enterprise Account Executive, Netherlands](https://haszno.com/hu/allasok/kulso/422649) – Netherlands · remote · **70**
+- [Enterprise Account Executive, Netherlands](https://haszno.com/hu/allasok/kulso/422649) – Netherlands · remote · **67**
 
 ## Igepa Nederland B.V. (1)
 
@@ -366,9 +363,9 @@ Haszno Score: **75**/100
 
 ## Reddit (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Community Manager, Dutch Speaking (Contract)](https://haszno.com/hu/allasok/kulso/533177) – Netherlands · remote · **78**
+- [Community Manager, Dutch Speaking (Contract)](https://haszno.com/hu/allasok/kulso/533177) – Netherlands · remote · **76**
 
 ## ReliaQuest (1)
 
@@ -388,20 +385,20 @@ Haszno Score: **72**/100
 
 Haszno Score: **78**/100
 
-- [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/696082) – Netherlands · remote · **78** · 🆕
+- [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/696082) – Netherlands · remote · **78**
 
 ## Sollit (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/485579) – Netherlands · **65**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/485579) – Netherlands · **60**
 
 ## Sopra Steria (2)
 
 Haszno Score: **72**/100
 
-- [Test\_621](https://haszno.com/hu/allasok/kulso/689806) – Netherlands · **77** · 🆕
-- [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Netherlands · **67** · 🆕
+- [Test\_621](https://haszno.com/hu/allasok/kulso/689806) – Netherlands · **77**
+- [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Netherlands · **67**
 
 ## Speechify (1)
 
@@ -473,9 +470,9 @@ Haszno Score: **74**/100
 
 ## Veeam Software (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/533907) – Netherlands · **72**
+- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/533907) – Netherlands · **70**
 - [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/524890) – Netherlands · remote · **78**
 
 ## VluchtelingenWerk \| Vrijwilligers (1)

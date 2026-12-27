@@ -70,9 +70,9 @@ Haszno Score: **66**/100
 
 ## Budapest Fovaros Kormanyhivatala (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/450713) – Budapest · **83**
+- [Jogász](https://haszno.com/hu/allasok/kulso/450713) – Budapest · **78**
 
 ## Budapest Iii Ker Obuda Bekasmegyer Onkormanyzata Koltsegvetesi Szerveket Ki (1)
 
@@ -112,9 +112,9 @@ Haszno Score: **81**/100
 
 ## Egis Pharmaceuticals PLC (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **71**
+- [Szabadalmi ügyvivő](https://haszno.com/hu/allasok/kulso/527306) – Hungary · **73**
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
@@ -172,9 +172,9 @@ Haszno Score: **62**/100
 
 ## Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Közbeszerzési jogi szakértő](https://haszno.com/hu/allasok/kulso/185741) – Budapest · **70**
+- [Közbeszerzési jogi szakértő](https://haszno.com/hu/allasok/kulso/185741) – Budapest · **65**
 
 ## Magyar Allami Operahaz (1)
 

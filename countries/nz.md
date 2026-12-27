@@ -1,17 +1,13 @@
 # New Zealand – Új-Zéland
 
-20 open jobs · 10 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+20 open jobs · 10 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Business Advisor (Build Your Own Portfolio)](https://haszno.com/hu/allasok/kulso/697353) – Bring On Monday – New Zealand · **70** · 🆕
 - [Community Stroke Navigator](https://haszno.com/hu/allasok/kulso/697398) – Stroke Aotearoa – New Zealand · **70** · 🆕
-- [Territory Manager (Mid-Canterbury)](https://haszno.com/hu/allasok/kulso/696339) – Halter – New Zealand · remote · **76** · 🆕
-- [Enterprise Performance Manager (Beef)](https://haszno.com/hu/allasok/kulso/696342) – Halter – New Zealand · remote · **76** · 🆕
-- [Enterprise Performance Manager (Canterbury)](https://haszno.com/hu/allasok/kulso/696343) – Halter – New Zealand · remote · **76** · 🆕
-- [Strategic Sourcing Lead](https://haszno.com/hu/allasok/kulso/696344) – Halter – New Zealand · remote · **78** · 🆕
 
 ## Bring On Monday (1)
 
@@ -21,10 +17,10 @@ Haszno Score: **70**/100
 
 ## Crowdstrike (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Sr. Corporate Account Executive (Remote, NZD)](https://haszno.com/hu/allasok/kulso/504929) – New Zealand · **70**
-- [Sr. Corporate Account Manager (Remote, NZD)](https://haszno.com/hu/allasok/kulso/485599) – New Zealand · **70**
+- [Sr. Corporate Account Manager (Remote, NZD)](https://haszno.com/hu/allasok/kulso/485599) – New Zealand · **65**
 
 ## Datacom (6)
 
@@ -47,10 +43,10 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Strategic Sourcing Lead](https://haszno.com/hu/allasok/kulso/696344) – New Zealand · remote · **78** · 🆕
-- [Enterprise Performance Manager (Canterbury)](https://haszno.com/hu/allasok/kulso/696343) – New Zealand · remote · **76** · 🆕
-- [Enterprise Performance Manager (Beef)](https://haszno.com/hu/allasok/kulso/696342) – New Zealand · remote · **76** · 🆕
-- [Territory Manager (Mid-Canterbury)](https://haszno.com/hu/allasok/kulso/696339) – New Zealand · remote · **76** · 🆕
+- [Strategic Sourcing Lead](https://haszno.com/hu/allasok/kulso/696344) – New Zealand · remote · **78**
+- [Enterprise Performance Manager (Canterbury)](https://haszno.com/hu/allasok/kulso/696343) – New Zealand · remote · **76**
+- [Enterprise Performance Manager (Beef)](https://haszno.com/hu/allasok/kulso/696342) – New Zealand · remote · **76**
+- [Territory Manager (Mid-Canterbury)](https://haszno.com/hu/allasok/kulso/696339) – New Zealand · remote · **76**
 - [Corporate Sales Manager (Enterprise, NZ)](https://haszno.com/hu/allasok/kulso/573041) – New Zealand · remote · **71**
 
 ## HighlightTA (1)

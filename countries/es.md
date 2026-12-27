@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-244 open jobs · 115 companies · Haszno Score 72/100 · 🆕 21 new in 24 h
+244 open jobs · 115 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [AI Automation Engineer (m/w) - Agentic AI &amp; Workflow &amp; Automation](https://haszno.com/hu/allasok/kulso/709955) – RIB Software – Madrid, Community of Madrid, Spain · remote · **71** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Mindrift – Spain · **77** · 🆕
@@ -13,20 +13,6 @@
 - [ES - Coordinadores/as Locales](https://haszno.com/hu/allasok/kulso/697244) – WEP – Spain · **70** · 🆕
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/697303) – Open Assessment Technologies – Spain · **73** · 🆕
 - [Docente de Emprendimiento y Elaboración de Planes de Empresa – Aula Virtual](https://haszno.com/hu/allasok/kulso/697316) – Grupo Euroformac – Spain · **70** · 🆕
-- [Programador/a Senior Java (Sevilla)](https://haszno.com/hu/allasok/kulso/689765) – Sopra Steria – Spain · **77** · 🆕
-- [Programador Cobol con francés](https://haszno.com/hu/allasok/kulso/689778) – Sopra Steria – Spain · **77** · 🆕
-- [My Test Job for SBS Spain](https://haszno.com/hu/allasok/kulso/689782) – Sopra Steria – Spain · **77** · 🆕
-- [Programador/a java prueba](https://haszno.com/hu/allasok/kulso/689795) – Sopra Steria – Spain · **77** · 🆕
-- [Freelance Pharma &amp; Life Sciences Marketing Writer](https://haszno.com/hu/allasok/kulso/689797) – Viseven – Spain · **73** · 🆕
-- [Programador Junior](https://haszno.com/hu/allasok/kulso/689801) – Sopra Steria – Spain · **77** · 🆕
-- [Coordinador/a Calidad](https://haszno.com/hu/allasok/kulso/689808) – Sopra Steria – Spain · **77** · 🆕
-- [PRUEBA ANDREA](https://haszno.com/hu/allasok/kulso/689816) – Sopra Steria – Spain · **67** · 🆕
-- [Analista Programador/a Java](https://haszno.com/hu/allasok/kulso/689819) – Sopra Steria – Spain · **77** · 🆕
-- [My Test Job for SSG SPAIN - 26.06.2024](https://haszno.com/hu/allasok/kulso/689818) – Sopra Steria – Spain · **77** · 🆕
-- [PRUEBA ESTHER](https://haszno.com/hu/allasok/kulso/689840) – Sopra Steria – Spain · **67** · 🆕
-- [Soporte Técnico con francés](https://haszno.com/hu/allasok/kulso/689842) – Sopra Steria – Spain · **77** · 🆕
-- [Programador](https://haszno.com/hu/allasok/kulso/689849) – Sopra Steria – Spain · **77** · 🆕
-- [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/696095) – Welo Global – Spain · remote · **81** · 🆕
 
 ## 1NCE (1)
 
@@ -85,9 +71,9 @@ Haszno Score: **65**/100
 
 ## Ajax Systems (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Business Development Manager in Spain (Fire Market)](https://haszno.com/hu/allasok/kulso/422668) – Spain · remote · **68**
+- [Business Development Manager in Spain (Fire Market)](https://haszno.com/hu/allasok/kulso/422668) – Spain · remote · **65**
 
 ## Akamai Technologies (1)
 
@@ -110,9 +96,9 @@ Haszno Score: **70**/100
 
 ## Baufest (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Information Security &amp; GRC Consultant](https://haszno.com/hu/allasok/kulso/533960) – Spain · **75**
+- [Information Security &amp; GRC Consultant](https://haszno.com/hu/allasok/kulso/533960) – Spain · **73**
 
 ## BeiGene (1)
 
@@ -270,7 +256,7 @@ Haszno Score: **75**/100
 
 ## Fever (8)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Customer Service Agent\: Korean (00\:00 am- 8\:00am)](https://haszno.com/hu/allasok/kulso/572739) – Spain · remote · **82**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/484789) – Spain · remote · **77**
@@ -278,8 +264,8 @@ Haszno Score: **73**/100
 - [Senior Analytics Engineer (Data Modeling &amp; BI)](https://haszno.com/hu/allasok/kulso/435188) – Spain · remote · **73**
 - [Senior PHP/Wordpress Developer](https://haszno.com/hu/allasok/kulso/435186) – Spain · remote · **75**
 - [Senior Product Engineer](https://haszno.com/hu/allasok/kulso/435180) – Spain · remote · **73**
-- [Client Director, Sponsorship Sales](https://haszno.com/hu/allasok/kulso/422655) – Spain · remote · **66**
-- [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/422654) – Spain · remote · **68**
+- [Client Director, Sponsorship Sales](https://haszno.com/hu/allasok/kulso/422655) – Spain · remote · **63**
+- [Lead AI Engineer](https://haszno.com/hu/allasok/kulso/422654) – Spain · remote · **65**
 
 ## Fistrek (2)
 
@@ -396,9 +382,9 @@ Haszno Score: **70**/100
 
 ## IRIUM (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – Spain · **75**
+- [Desarrollador .NET](https://haszno.com/hu/allasok/kulso/631280) – Spain · **70**
 - [Especialista en Comunicaciones / Redes (Cisco)](https://haszno.com/hu/allasok/kulso/602950) – Spain · **70**
 
 ## Ironhack (1)
@@ -698,26 +684,26 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Programador](https://haszno.com/hu/allasok/kulso/689849) – Spain · **77** · 🆕
-- [Soporte Técnico con francés](https://haszno.com/hu/allasok/kulso/689842) – Spain · **77** · 🆕
-- [PRUEBA ESTHER](https://haszno.com/hu/allasok/kulso/689840) – Spain · **67** · 🆕
-- [Analista Programador/a Java](https://haszno.com/hu/allasok/kulso/689819) – Spain · **77** · 🆕
-- [My Test Job for SSG SPAIN - 26.06.2024](https://haszno.com/hu/allasok/kulso/689818) – Spain · **77** · 🆕
-- [PRUEBA ANDREA](https://haszno.com/hu/allasok/kulso/689816) – Spain · **67** · 🆕
-- [Coordinador/a Calidad](https://haszno.com/hu/allasok/kulso/689808) – Spain · **77** · 🆕
-- [Programador Junior](https://haszno.com/hu/allasok/kulso/689801) – Spain · **77** · 🆕
-- [Programador/a java prueba](https://haszno.com/hu/allasok/kulso/689795) – Spain · **77** · 🆕
-- [My Test Job for SBS Spain](https://haszno.com/hu/allasok/kulso/689782) – Spain · **77** · 🆕
-- [Programador Cobol con francés](https://haszno.com/hu/allasok/kulso/689778) – Spain · **77** · 🆕
-- [Programador/a Senior Java (Sevilla)](https://haszno.com/hu/allasok/kulso/689765) – Spain · **77** · 🆕
+- [Programador](https://haszno.com/hu/allasok/kulso/689849) – Spain · **77**
+- [Soporte Técnico con francés](https://haszno.com/hu/allasok/kulso/689842) – Spain · **77**
+- [PRUEBA ESTHER](https://haszno.com/hu/allasok/kulso/689840) – Spain · **67**
+- [Analista Programador/a Java](https://haszno.com/hu/allasok/kulso/689819) – Spain · **77**
+- [My Test Job for SSG SPAIN - 26.06.2024](https://haszno.com/hu/allasok/kulso/689818) – Spain · **77**
+- [PRUEBA ANDREA](https://haszno.com/hu/allasok/kulso/689816) – Spain · **67**
+- [Coordinador/a Calidad](https://haszno.com/hu/allasok/kulso/689808) – Spain · **77**
+- [Programador Junior](https://haszno.com/hu/allasok/kulso/689801) – Spain · **77**
+- [Programador/a java prueba](https://haszno.com/hu/allasok/kulso/689795) – Spain · **77**
+- [My Test Job for SBS Spain](https://haszno.com/hu/allasok/kulso/689782) – Spain · **77**
+- [Programador Cobol con francés](https://haszno.com/hu/allasok/kulso/689778) – Spain · **77**
+- [Programador/a Senior Java (Sevilla)](https://haszno.com/hu/allasok/kulso/689765) – Spain · **77**
 - [Analista Programador/a Natural](https://haszno.com/hu/allasok/kulso/602929) – Spain · **72**
 - [Desarrollador/a Apis con Apigee](https://haszno.com/hu/allasok/kulso/504962) – Spain · **70**
 
 ## SoSafe (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Application Security Engineer (m/f/d) - Spain](https://haszno.com/hu/allasok/kulso/631253) – Spain · **77**
+- [Application Security Engineer (m/f/d) - Spain](https://haszno.com/hu/allasok/kulso/631253) – Spain · **72**
 - [Corporate Sales Development Representative Spain](https://haszno.com/hu/allasok/kulso/517275) – Spain · **70**
 
 ## Superside (1)
@@ -756,11 +742,11 @@ Haszno Score: **73**/100
 
 ## Tusclasesparticulares (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **73**
 - [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **73**
-- [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Spain · **73**
+- [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Spain · **68**
 - [Docente de Educación Secundaria – Clases de Refuerzo](https://haszno.com/hu/allasok/kulso/598558) – Spain · **68**
 
 ## Twilio (1)
@@ -790,15 +776,15 @@ Haszno Score: **80**/100
 
 ## Verint (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/631321) – Spain · **75**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/631321) – Spain · **70**
 
 ## Viseven (1)
 
 Haszno Score: **73**/100
 
-- [Freelance Pharma &amp; Life Sciences Marketing Writer](https://haszno.com/hu/allasok/kulso/689797) – Spain · **73** · 🆕
+- [Freelance Pharma &amp; Life Sciences Marketing Writer](https://haszno.com/hu/allasok/kulso/689797) – Spain · **73**
 
 ## Vitae Consultores (1)
 
@@ -824,16 +810,16 @@ Haszno Score: **75**/100
 
 ## Welo Global (8)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/696095) – Spain · remote · **81** · 🆕
+- [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/696095) – Spain · remote · **81**
 - [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/602783) – Spain · **75**
 - [Alpheratz Project - Catalan (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572730) – Spain · remote · **81**
 - [Alpheratz Project - Galician (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572729) – Spain · remote · **81**
 - [Alpheratz Project - Valencia (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572727) – Spain · remote · **81**
-- [MSR Project - Spanish (Spain) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508430) – Spain · remote · **79**
+- [MSR Project - Spanish (Spain) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508430) – Spain · remote · **74**
 - [Andromeda Delta - Audio Transcription Adjudicator V2 - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/435182) – Spain · remote · **74**
-- [Andromeda Delta - Audio Transcription Rater V2 - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/422661) – Spain · remote · **69**
+- [Andromeda Delta - Audio Transcription Rater V2 - Spanish (Spain)](https://haszno.com/hu/allasok/kulso/422661) – Spain · remote · **66**
 
 ## WEP (1)
 

@@ -361,10 +361,10 @@ Haszno Score: **74**/100
 
 ## Description Ciklum (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **82**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **77**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **75**
 
 ## Deutsche Telekom IT Solutions Slovakia (1)
 
@@ -747,9 +747,9 @@ Haszno Score: **61**/100
 
 ## KONE (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **67**
+- [Process Associate with Italian (KONE Business Services) F/M](https://haszno.com/hu/allasok/kulso/521011) – Slovakia · **69**
 
 ## KOPEMI s. r. o. (1)
 
@@ -923,10 +923,11 @@ Haszno Score: **66**/100
 
 - [Administratívny asistent / administratívna asistentka – práca z domu popri štúdiu](https://haszno.com/hu/allasok/kulso/582384) – Slovakia · remote · **66**
 
-## Mindrift (4)
+## Mindrift (5)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/721569) – Slovakia · remote · **71** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/706776) – Slovakia · remote · **78** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/706775) – Slovakia · remote · **78** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/706774) – Slovakia · remote · **78** · 🆕

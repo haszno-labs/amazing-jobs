@@ -138,9 +138,9 @@ Haszno Score: **73**/100
 
 ## Cib Bank Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **85**
+- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **80**
 
 ## Clario (1)
 
@@ -190,9 +190,9 @@ Haszno Score: **70**/100
 
 ## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Présgép beállító](https://haszno.com/hu/allasok/kulso/629836) – Hungary · **73**
+- [Présgép beállító](https://haszno.com/hu/allasok/kulso/629836) – Hungary · **68**
 
 ## Eli Lilly (1)
 
@@ -248,12 +248,12 @@ Haszno Score: **89**/100
 
 ## Four Seasons (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/644091) – Budapest · **74**
-- [Social Media Executive](https://haszno.com/hu/allasok/kulso/644081) – Budapest · **74**
-- [Social Media Executive](https://haszno.com/hu/allasok/kulso/633723) – Budapest · **74**
-- [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/633722) – Budapest · **74**
+- [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/644091) – Budapest · **76**
+- [Social Media Executive](https://haszno.com/hu/allasok/kulso/644081) – Budapest · **76**
+- [Social Media Executive](https://haszno.com/hu/allasok/kulso/633723) – Budapest · **76**
+- [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/633722) – Budapest · **76**
 
 ## Fundamenta Lakaskassza Zrt. (1)
 
@@ -349,10 +349,10 @@ Haszno Score: **80**/100
 
 ## K H Bank Zrt. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [prémium banki tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/507727) – Kisvarda · **78**
-- [prémium banki tanácsadó - Tiszakécske](https://haszno.com/hu/allasok/kulso/254335) – Tiszakecske · **80**
+- [prémium banki tanácsadó - Tiszakécske](https://haszno.com/hu/allasok/kulso/254335) – Tiszakecske · **75**
 
 ## Keskeny és Tarsai Kft. (1)
 
@@ -424,9 +424,9 @@ Haszno Score: **80**/100
 
 ## Makoi Szolgáltató Nonprofit Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Turisztikai referens és Marketing manager](https://haszno.com/hu/allasok/kulso/383976) – Makó · **75**
+- [Turisztikai referens és Marketing manager](https://haszno.com/hu/allasok/kulso/383976) – Makó · **70**
 
 ## Malom Kft. (1)
 
@@ -448,10 +448,10 @@ Haszno Score: **71**/100
 
 ## Meta Hungary Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
 - [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Kecskemét · **83**
-- [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **78**
+- [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **73**
 
 ## Mind-Diák Iskolaszövetkezet (7)
 
@@ -550,11 +550,11 @@ Haszno Score: **81**/100
 
 ## Opella (3)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Brand Communication &amp; Content Lead, CEE](https://haszno.com/hu/allasok/kulso/676897) – Budapest · **76**
-- [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Budapest · **76**
-- [Brand Manager](https://haszno.com/hu/allasok/kulso/539277) – Hungary · **47**
+- [Brand Communication &amp; Content Lead, CEE](https://haszno.com/hu/allasok/kulso/676897) – Budapest · **78**
+- [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Budapest · **78**
+- [Brand Manager](https://haszno.com/hu/allasok/kulso/539277) – Hungary · **49**
 
 ## Orszagos Nepegeszsegugyi Intézet (1)
 

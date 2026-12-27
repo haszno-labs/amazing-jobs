@@ -1,10 +1,10 @@
 # Argentina – Argentína
 
-69 open jobs · 50 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+69 open jobs · 50 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Teleperformance – Argentina · **75** · 🆕
 - [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – Sovos – San Miguel de Tucumán, Tucumán, Argentina · **73** · 🆕
@@ -12,7 +12,6 @@
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Mindrift – Argentina · **77** · 🆕
 - [PPC Specialist](https://haszno.com/hu/allasok/kulso/697352) – elev8.io – Argentina · **75** · 🆕
 - [Backlinks Analyst](https://haszno.com/hu/allasok/kulso/697379) – elev8.io – Argentina · **75** · 🆕
-- [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Allata – Argentina · **70** · 🆕
 
 ## Acclaro (1)
 
@@ -30,7 +29,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Argentina · **70** · 🆕
+- [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Argentina · **70**
 
 ## Anyone AI (1)
 
@@ -89,9 +88,9 @@ Haszno Score: **75**/100
 
 ## Elevenlabs (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **77**
+- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **75**
 
 ## EMCD (1)
 
@@ -225,10 +224,10 @@ Haszno Score: **68**/100
 
 ## R/GA (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/652069) – Argentina · remote · **76**
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **71**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/533421) – Argentina · remote · **69**
 
 ## R/GA Careers Page (1)
 

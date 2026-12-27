@@ -6,6 +6,15 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4**
 
+## Segula Slovensko s.r.o. (4)
+
+Haszno Score: **80**/100
+
+- [Logistics Project Manager](https://haszno.com/hu/allasok/kulso/585410) – Piešťany · **77**
+- [Material Flow &amp; Industrial Logistics Engineer](https://haszno.com/hu/allasok/kulso/584524) – Bratislava · **79**
+- [Paint Process Engineer](https://haszno.com/hu/allasok/kulso/582306) – Bratislavský kraj · **81**
+- [Senior Logistics Project Engineer – Warehouse Design &amp; Automation](https://haszno.com/hu/allasok/kulso/544821) – Horná Streda · **82**
+
 ## SEISA Europe, s.r.o. (1)
 
 Haszno Score: **70**/100
@@ -4852,10 +4861,11 @@ Haszno Score: **72**/100
 - [Asistent/ka predaja Karl Lagerfeld Aupark](https://haszno.com/hu/allasok/kulso/552745) – Einsteinova, Petržalka · **72**
 - [Asistent/ka predaja Camel Active Aupark](https://haszno.com/hu/allasok/kulso/552743) – Einsteinova, Petržalka · **72**
 
-## Vertiv (7)
+## Vertiv (8)
 
 Haszno Score: **77**/100
 
+- [Inventory and Products Specialist](https://haszno.com/hu/allasok/kulso/731863) – Nové Mesto nad Váhom · **78**
 - [Global VOS Deployment Specialist](https://haszno.com/hu/allasok/kulso/677432) – Nové Mesto nad Váhom · **76**
 - [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Nové Mesto nad Váhom · **80**
 - [Procurement Program Manager PowerSkid](https://haszno.com/hu/allasok/kulso/677426) – Nové Mesto nad Váhom · **80**

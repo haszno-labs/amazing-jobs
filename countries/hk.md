@@ -10,9 +10,9 @@
 
 ## Agilent Technologies (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Hong Kong · **67**
+- [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Hong Kong · **62**
 
 ## Animoca Brands Limited (2)
 

@@ -1,10 +1,26 @@
 # Sweden – Svédország
 
-11,921 open jobs · 2,614 companies · Haszno Score 74/100 · 🆕 130 new in 24 h
+11,929 open jobs · 2,616 companies · Haszno Score 74/100 · 🆕 132 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
+
+## Smartare Rekrytering \@ Sverige AB (3)
+
+Haszno Score: **80**/100
+
+- [Tandläkare till ÖKKCs specialisttandvårdsklinik](https://haszno.com/hu/allasok/kulso/638908) – Örebro · **80**
+- [Tandhygienist till ÖKKCs specialisttandvårdsklinik](https://haszno.com/hu/allasok/kulso/638905) – Örebro · **80**
+- [Erfaren miljökonsult i Stockholm](https://haszno.com/hu/allasok/kulso/638902) – Stockholm · **80**
+
+## Smedjebackens kommun (3)
+
+Haszno Score: **66**/100
+
+- [Sommarvikarier till Omsorgen](https://haszno.com/hu/allasok/kulso/701604) – Smedjebacken · **67**
+- [Familjebehandlare](https://haszno.com/hu/allasok/kulso/542329) – Smedjebacken · **65**
+- [Förskollärare till Fridhems förskola](https://haszno.com/hu/allasok/kulso/542232) – Smedjebacken · **65**
 
 ## Smith, Sienna (2)
 
@@ -177,11 +193,11 @@ Haszno Score: **64**/100
 
 Haszno Score: **77**/100
 
-- [Utvecklare C++](https://haszno.com/hu/allasok/kulso/689837) – Sweden · **77** · 🆕
-- [Systemutvecklare .NET](https://haszno.com/hu/allasok/kulso/689836) – Sweden · **77** · 🆕
-- [Senior Supply Chain Management Specialist Microsoft Dynamics 365 F&amp;O](https://haszno.com/hu/allasok/kulso/689817) – Sweden · **77** · 🆕
-- [My Test Job for Sweden](https://haszno.com/hu/allasok/kulso/689805) – Sweden · **77** · 🆕
-- [Accelerate 2027 Test för annons](https://haszno.com/hu/allasok/kulso/689780) – Sweden · **77** · 🆕
+- [Utvecklare C++](https://haszno.com/hu/allasok/kulso/689837) – Sweden · **77**
+- [Systemutvecklare .NET](https://haszno.com/hu/allasok/kulso/689836) – Sweden · **77**
+- [Senior Supply Chain Management Specialist Microsoft Dynamics 365 F&amp;O](https://haszno.com/hu/allasok/kulso/689817) – Sweden · **77**
+- [My Test Job for Sweden](https://haszno.com/hu/allasok/kulso/689805) – Sweden · **77**
+- [Accelerate 2027 Test för annons](https://haszno.com/hu/allasok/kulso/689780) – Sweden · **77**
 
 ## Soros Consulting AB (42)
 
@@ -3669,22 +3685,25 @@ Haszno Score: **71**/100
 - [Sjuksköterska till Vaggeryds kommun](https://haszno.com/hu/allasok/kulso/542457) – Vaggeryd · **67**
 - [Mark- och exploateringsingenjör](https://haszno.com/hu/allasok/kulso/542426) – Vaggeryd · **67**
 
-## Valcrest AB (2)
+## Valcrest AB (5)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [CE-chaufför sökes till lördagsjobb!](https://haszno.com/hu/allasok/kulso/640399) – Göteborg · **80**
-- [CE-chaufför sökes till heltidsuppdrag!](https://haszno.com/hu/allasok/kulso/640395) – Göteborg · **80**
+- [Servicetekniker sökes!](https://haszno.com/hu/allasok/kulso/733642) – Göteborg · **82** · 🆕
+- [Montör - tunga fordon](https://haszno.com/hu/allasok/kulso/733640) – Göteborg · **82** · 🆕
+- [Kategoriansvarig inköpare med upphandlingsvana](https://haszno.com/hu/allasok/kulso/733638) – Göteborg · **82** · 🆕
+- [CE-chaufför sökes till lördagsjobb!](https://haszno.com/hu/allasok/kulso/640399) – Göteborg · **82**
+- [CE-chaufför sökes till heltidsuppdrag!](https://haszno.com/hu/allasok/kulso/640395) – Göteborg · **82**
 
 ## Valdemarsviks kommun (5)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
 - [Biståndhandläggare](https://haszno.com/hu/allasok/kulso/717285) – Valdemarsvik · **74** · 🆕
 - [Lärare i trä- och metallslöjd till Vammarskolan](https://haszno.com/hu/allasok/kulso/584304) – Valdemarsvik · **69**
 - [Elevassistent till Vammarskolan](https://haszno.com/hu/allasok/kulso/584303) – Valdemarsvik · **69**
-- [Undersköterska till Hemtjänst Valdemarsvik](https://haszno.com/hu/allasok/kulso/541157) – Valdemarsvik · **63**
-- [Undersköterska till nattpatrullen i Valdemarsvik](https://haszno.com/hu/allasok/kulso/541156) – Valdemarsvik · **65**
+- [Undersköterska till Hemtjänst Valdemarsvik](https://haszno.com/hu/allasok/kulso/541157) – Valdemarsvik · **65**
+- [Undersköterska till nattpatrullen i Valdemarsvik](https://haszno.com/hu/allasok/kulso/541156) – Valdemarsvik · **67**
 
 ## Vallentuna kommun (12)
 
@@ -4322,9 +4341,9 @@ Haszno Score: **77**/100
 
 ## Verint (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Account Executive, Enterprise](https://haszno.com/hu/allasok/kulso/485560) – Sweden · **68**
+- [Account Executive, Enterprise](https://haszno.com/hu/allasok/kulso/485560) – Sweden · **63**
 
 ## Verisure Sverige AB (9)
 

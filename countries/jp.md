@@ -1,14 +1,13 @@
 # Japan – Japán
 
-42 open jobs · 27 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+42 open jobs · 27 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Rakuten – Tokyo, Japan · **71** · 🆕
 - [New Business Account Executive](https://haszno.com/hu/allasok/kulso/706491) – Twilio – Japan · remote · **80** · 🆕
-- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Welo Global – Japan · remote · **81** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -45,9 +44,9 @@ Haszno Score: **73**/100
 
 ## BJAK (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/485488) – Japan · **73**
+- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/485488) – Japan · **68**
 
 ## Cohere (1)
 
@@ -69,9 +68,9 @@ Haszno Score: **65**/100
 
 ## Filigran (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Account Executive, Japan](https://haszno.com/hu/allasok/kulso/537575) – Japan · remote · **75**
+- [Senior Account Executive, Japan](https://haszno.com/hu/allasok/kulso/537575) – Japan · remote · **73**
 
 ## FunkyCorp (2)
 
@@ -127,9 +126,9 @@ Haszno Score: **72**/100
 
 ## Precision Medicine Group (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Safety Specialist/Safety Lead](https://haszno.com/hu/allasok/kulso/533456) – Japan · remote · **78**
+- [Safety Specialist/Safety Lead](https://haszno.com/hu/allasok/kulso/533456) – Japan · remote · **76**
 
 ## Rakuten (1)
 
@@ -172,7 +171,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Japan · remote · **81** · 🆕
+- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Japan · remote · **81**
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Japan · **75**
 
 ## Whistle (1)

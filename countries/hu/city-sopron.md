@@ -1,6 +1,6 @@
 # Sopron · Hungary – Magyarország
 
-15 open jobs · 12 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+15 open jobs · 12 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,10 +17,10 @@ Haszno Score: **85**/100
 
 ## Aqua Filt Viz és Uszodatechnikai Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
 - [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/484085) – Sopron · **81**
-- [Szerelő](https://haszno.com/hu/allasok/kulso/484023) – Sopron · **76**
+- [Szerelő](https://haszno.com/hu/allasok/kulso/484023) – Sopron · **71**
 
 ## Eventus Sopron Kft. (1)
 
@@ -48,9 +48,9 @@ Haszno Score: **77**/100
 
 ## Sopron Holding Vagyonkezelo Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Parkoló ellenőr](https://haszno.com/hu/allasok/kulso/467542) – Sopron · **73**
+- [Parkoló ellenőr](https://haszno.com/hu/allasok/kulso/467542) – Sopron · **68**
 
 ## Soproni Vizmu Zrt. (1)
 

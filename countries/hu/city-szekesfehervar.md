@@ -1,14 +1,14 @@
 # Székesfehérvár · Hungary – Magyarország
 
-80 open jobs · 55 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+81 open jobs · 55 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Teya – Székesfehérvár · **81** · 🆕
 - [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Smart Grid Solutions Kft. – Székesfehérvár · **78** · 🆕
 - [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – ASSA ABLOY Group – Székesfehérvár · **78** · 🆕
-- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Howmet Aerospace – Székesfehérvár · **71** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -31,9 +31,9 @@ Haszno Score: **78**/100
 
 ## Arconic Kofem Mill Products Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **78**
+- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **73**
 
 ## ASSA ABLOY Group (2)
 
@@ -116,7 +116,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **71** · 🆕
+- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **71**
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **74**
 
 ## Howmet Kofem Kft. Shared Services (3)
@@ -238,7 +238,7 @@ Haszno Score: **84**/100
 
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/672929) – Székesfehérvár · **95**
 - [Műszaki értékesítési vezető](https://haszno.com/hu/allasok/kulso/672927) – Székesfehérvár · **95**
-- [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Székesfehérvár · **88**
+- [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Székesfehérvár · **83**
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Székesfehérvár · **83**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **88**
 - [Junior vállalati jogi munkatárs – német nyelvtudással](https://haszno.com/hu/allasok/kulso/366629) – Székesfehérvár · **83**
@@ -309,10 +309,11 @@ Haszno Score: **78**/100
 
 - [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Székesfehérvár · **78**
 
-## Teya (1)
+## Teya (2)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
+- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **81** · 🆕
 - [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/44077) – Székesfehérvár · **86**
 
 ## Teya Hungary Zrt. (1)

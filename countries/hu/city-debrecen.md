@@ -274,9 +274,9 @@ Haszno Score: **83**/100
 
 ## Lvc Diamond Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **78**
+- [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **73**
 
 ## Magyar Allamkincstar (1)
 
@@ -400,9 +400,9 @@ Haszno Score: **74**/100
 
 ## Saubermacher Kristaly Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **73**
+- [Operatív koordinátor (Debrecen)](https://haszno.com/hu/allasok/kulso/459017) – Debrecen · **68**
 
 ## Schaeffler (4)
 
@@ -460,15 +460,15 @@ Haszno Score: **76**/100
 
 ## Trans Sped Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Karbantartó (Debrecen)](https://haszno.com/hu/allasok/kulso/122067) – Debrecen · **69**
+- [Karbantartó (Debrecen)](https://haszno.com/hu/allasok/kulso/122067) – Debrecen · **64**
 
 ## Tranzit Ker Zrt. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **86**
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **81**
 - [Munkaügyi, bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/248578) – Debrecen · **81**
 
 ## Trenkwalder (1)
@@ -485,9 +485,9 @@ Haszno Score: **77**/100
 
 ## Univill Trade Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Villanyszerelő munkatárs](https://haszno.com/hu/allasok/kulso/409204) – Debrecen · **75**
+- [Villanyszerelő munkatárs](https://haszno.com/hu/allasok/kulso/409204) – Debrecen · **70**
 
 ## Zf Chassis Modules Hungary Kft. (3)
 

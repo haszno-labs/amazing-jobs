@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,631 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
+7,632 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2958,10 +2958,10 @@ Haszno Score: **64**/100
 
 ## Bloomreach (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Senior Solutions Consultant](https://haszno.com/hu/allasok/kulso/484800) – Czechia · remote · **73**
-- [Senior Data Scientist - Personalization &amp; Predictions](https://haszno.com/hu/allasok/kulso/422659) – Czechia · remote · **64**
+- [Senior Data Scientist - Personalization &amp; Predictions](https://haszno.com/hu/allasok/kulso/422659) – Czechia · remote · **61**
 
 ## Bludspeed s.r.o. (1)
 
@@ -7421,10 +7421,11 @@ Haszno Score: **62**/100
 
 - [Pekař/ka](https://haszno.com/hu/allasok/kulso/561161) – Praha · **62**
 
-## Esko (2)
+## Esko (3)
 
 Haszno Score: **79**/100
 
+- [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/722301) – Prague, Czech Republic · remote · **78**
 - [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593778) – Prague, Czech Republic · remote · **80**
 - [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593771) – Jičín, Hradec Králové, Czech Republic · remote · **78**
 
@@ -10657,14 +10658,6 @@ Haszno Score: **63**/100
 
 ## IdStory (1)
 
-Haszno Score: **59**/100
+Haszno Score: **55**/100
 
-- [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **59**
-
-## IF FACILITY a.s. (3)
-
-Haszno Score: **65**/100
-
-- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/563171) – Praha · **61**
-- [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/562141) – Bruntál · **65**
-- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/561093) – Praha · **68**
+- [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **55**

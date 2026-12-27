@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-523 open jobs · 235 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+524 open jobs · 236 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -368,10 +368,10 @@ Haszno Score: **61**/100
 
 ## Description Ciklum (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **82**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **77**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **75**
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (6)
 
@@ -1022,6 +1022,12 @@ Haszno Score: **81**/100
 
 - [Machine Software Developer (m/f)](https://haszno.com/hu/allasok/kulso/582540) – Nitra · **81**
 - [SAP Developer (M/F)](https://haszno.com/hu/allasok/kulso/582491) – Nitra · **81**
+
+## Multitude (1)
+
+Haszno Score: **77**/100
+
+- [Senior IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/720879) – Bratislava · remote · **77**
 
 ## N I K É , spol. s r.o. (1)
 

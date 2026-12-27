@@ -52,15 +52,15 @@ Haszno Score: **76**/100
 
 ## Applaudo (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **77**
+- [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **72**
 
 ## Aprende Institute (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Practicante Universitario Finanzas Virtual](https://haszno.com/hu/allasok/kulso/533966) – Colombia · **70**
+- [Practicante Universitario Finanzas Virtual](https://haszno.com/hu/allasok/kulso/533966) – Colombia · **68**
 
 ## Auxis (1)
 
@@ -76,9 +76,9 @@ Haszno Score: **65**/100
 
 ## Check Point Software (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **77**
+- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **72**
 
 ## CI&amp;T (1)
 
@@ -222,9 +222,9 @@ Haszno Score: **77**/100
 
 ## Peak Support (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Homecare Scheduling Coordinator \| Colombia](https://haszno.com/hu/allasok/kulso/533926) – Colombia · **65**
+- [Homecare Scheduling Coordinator \| Colombia](https://haszno.com/hu/allasok/kulso/533926) – Colombia · **63**
 
 ## PERCEPTIO S.A.S (1)
 
@@ -291,9 +291,9 @@ Haszno Score: **70**/100
 
 ## Stefanini (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **77**
+- [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **72**
 
 ## SupportYourApp (2)
 

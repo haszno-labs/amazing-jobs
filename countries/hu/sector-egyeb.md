@@ -72,13 +72,13 @@ Haszno Score: **81**/100
 
 ## Bkk Zrt. (6)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
 - [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/659325) – Budapest · **76**
-- [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Hungary · **77**
-- [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Hungary · **77**
-- [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Hungary · **77**
-- [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Hungary · **77**
+- [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Hungary · **72**
+- [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Hungary · **72**
+- [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Hungary · **72**
+- [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Hungary · **72**
 - [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **80**
 
 ## BlackBelt (2)
@@ -240,9 +240,9 @@ Haszno Score: **50**/100
 
 ## Egis Pharmaceuticals PLC (1)
 
-Haszno Score: **88**/100
+Haszno Score: **90**/100
 
-- [Junior törzskönyvező dokumentátor](https://haszno.com/hu/allasok/kulso/696502) – Budapest · **88**
+- [Junior törzskönyvező dokumentátor](https://haszno.com/hu/allasok/kulso/696502) – Budapest · **90**
 
 ## Envirotis Holding Zrt. (1)
 

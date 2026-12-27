@@ -60,9 +60,9 @@ Haszno Score: **83**/100
 
 ## Mikro Roll Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/546292) – Szekszárd · **78**
+- [Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/546292) – Szekszárd · **76**
 
 ## Pepco Hungary Kft. (1)
 

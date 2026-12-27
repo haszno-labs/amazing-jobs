@@ -1,11 +1,12 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-281 open jobs · 132 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+282 open jobs · 132 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Manažér tímu Controlling a reporting pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/723778) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
 - [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Synpulse – Bratislava · remote · **77** · 🆕
 
 ## Adient (1)
@@ -160,10 +161,11 @@ Haszno Score: **57**/100
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/581852) – Bratislava · **57**
 - [Asset Accounting Intern (excellent opportunity for University students)](https://haszno.com/hu/allasok/kulso/555083) – Bratislava · **57**
 
-## ČSOB Finančná skupina (20)
+## ČSOB Finančná skupina (21)
 
 Haszno Score: **71**/100
 
+- [Manažér tímu Controlling a reporting pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/723778) – Bratislava · **74** · 🆕
 - [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – Dolný Kubín · **76**
 - [Klientsky pracovník pre Poštovú banku - Žilina (M/Ž)](https://haszno.com/hu/allasok/kulso/607498) – Žilina · **76**
 - [Klientsky pracovník pre Poštovú banku - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/607497) – Čadca · **76**

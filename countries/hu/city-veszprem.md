@@ -37,9 +37,9 @@ Haszno Score: **83**/100
 
 ## Calippo Szallitmanyozasi Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Nagybusz vezető](https://haszno.com/hu/allasok/kulso/467556) – Veszprém · **73**
+- [Nagybusz vezető](https://haszno.com/hu/allasok/kulso/467556) – Veszprém · **68**
 
 ## Cib Bank Zrt. (1)
 
@@ -85,9 +85,9 @@ Haszno Score: **81**/100
 
 ## Jost Hungaria Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Méréstechnikus SQA](https://haszno.com/hu/allasok/kulso/546320) – Veszprém · **78**
+- [Méréstechnikus SQA](https://haszno.com/hu/allasok/kulso/546320) – Veszprém · **76**
 - [Raktáros targoncavezető](https://haszno.com/hu/allasok/kulso/491039) – Veszprém · **76**
 
 ## Kfc (1)

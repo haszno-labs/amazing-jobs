@@ -1110,7 +1110,7 @@ Haszno Score: **78**/100
 - [Area Sales Manager Central Italy (Lazio and Abruzzo)](https://haszno.com/hu/allasok/kulso/516741) – Italy · remote · **80**
 - [Area Sales Manager (Toscana,Umbria and Marche)](https://haszno.com/hu/allasok/kulso/455605) – Italy · remote · **75**
 - [Area Sales Manager (Veneto and Sardinia)](https://haszno.com/hu/allasok/kulso/455603) – Italy · remote · **75**
-- [Channel Sales Manager North-Central Italy](https://haszno.com/hu/allasok/kulso/422667) – Italy · remote · **70**
+- [Channel Sales Manager North-Central Italy](https://haszno.com/hu/allasok/kulso/422667) – Italy · remote · **67**
 
 ## Akamai Technologies (1)
 
@@ -4204,9 +4204,9 @@ Haszno Score: **69**/100
 
 ## ISS International SpA (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **65**
+- [Oil and Gas Document Controller](https://haszno.com/hu/allasok/kulso/533839) – Italy · **63**
 
 ## It's Prodigy (1)
 
@@ -4565,7 +4565,7 @@ Haszno Score: **50**/100
 
 ## LeTueLezioni (10)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **77**
 - [Copy of Traduttore per Lezioni di Inglese - Preparazione FCE](https://haszno.com/hu/allasok/kulso/671096) – Italy · **77**
@@ -4575,16 +4575,16 @@ Haszno Score: **74**/100
 - [Cercasi Filologo per Lezioni di Greco e Letteratura Greca](https://haszno.com/hu/allasok/kulso/569251) – Italy · **72**
 - [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **70**
 - [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **70**
-- [Insegnante per Lezioni di Musica e Canto](https://haszno.com/hu/allasok/kulso/485558) – Italy · **70**
-- [Insegnante di Informatica di Base - Smart Working](https://haszno.com/hu/allasok/kulso/485462) – Italy · **70**
+- [Insegnante per Lezioni di Musica e Canto](https://haszno.com/hu/allasok/kulso/485558) – Italy · **65**
+- [Insegnante di Informatica di Base - Smart Working](https://haszno.com/hu/allasok/kulso/485462) – Italy · **65**
 
 ## Lexroom (7)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Field Account Executive \| Italian Market (Genova)](https://haszno.com/hu/allasok/kulso/637301) – Italy · remote · **84**
 - [Field Account Executive \| Italian Market (Roma)](https://haszno.com/hu/allasok/kulso/637297) – Italy · remote · **84**
-- [Field Account Executive \| Italian Market (Treviso)](https://haszno.com/hu/allasok/kulso/508426) – Italy · remote · **82**
+- [Field Account Executive \| Italian Market (Treviso)](https://haszno.com/hu/allasok/kulso/508426) – Italy · remote · **77**
 - [Field Account Executive \| Italian Market (Verona/Padova)](https://haszno.com/hu/allasok/kulso/476540) – Italy · remote · **77**
 - [Field Account Executive \| Italian Market (Firenze)](https://haszno.com/hu/allasok/kulso/426945) – Italy · remote · **77**
 - [Field Account Executive \| Italian Market (Napoli)](https://haszno.com/hu/allasok/kulso/426944) – Italy · remote · **77**
@@ -5807,9 +5807,9 @@ Haszno Score: **73**/100
 
 ## Nearform (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/422650) – Italy · remote · **68**
+- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/422650) – Italy · remote · **65**
 
 ## Negri &amp; Associati (1)
 

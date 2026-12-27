@@ -1,10 +1,10 @@
 # France – Franciaország
 
-715 open jobs · 91 companies · Haszno Score 74/100 · 🆕 30 new in 24 h
+715 open jobs · 91 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Coexya – Paris, Île-de-France, France · **76** · 🆕
 - [Collection Group Manager – Men's Leather Goods &amp;…](https://haszno.com/hu/allasok/kulso/710136) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
@@ -22,20 +22,6 @@
 - [Consultant en recrutement H/F](https://haszno.com/hu/allasok/kulso/707528) – Skiill – France · **73** · 🆕
 - [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Deloitte – Grenoble, Auvergne-Rhône-Alpes, France · **78** · 🆕
 - [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – SEIDOR – France · **77** · 🆕
-- [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – Sopra Steria – France · **67** · 🆕
-- [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – Sopra Steria – France · **77** · 🆕
-- [Ingénieur Systèmes - SG](https://haszno.com/hu/allasok/kulso/689769) – Sopra Steria – France · **77** · 🆕
-- [Cooptation - Sopra Banking Software](https://haszno.com/hu/allasok/kulso/689768) – Sopra Steria – France · **77** · 🆕
-- [Mon offre d'emploi trop génial de formation](https://haszno.com/hu/allasok/kulso/689776) – Sopra Steria – France · **77** · 🆕
-- [Hiring Manager - Sopra Steria Germany](https://haszno.com/hu/allasok/kulso/689793) – Sopra Steria – France · **77** · 🆕
-- [Java/Angular Module Lead](https://haszno.com/hu/allasok/kulso/689798) – Sopra Steria – France · **77** · 🆕
-- [dev java 2](https://haszno.com/hu/allasok/kulso/689815) – Sopra Steria – France · **77** · 🆕
-- [RS Ingénieur Cloud - Paris](https://haszno.com/hu/allasok/kulso/689832) – Sopra Steria – France · **77** · 🆕
-- [Manager Architecte Entreprise](https://haszno.com/hu/allasok/kulso/689830) – Sopra Steria – France · **77** · 🆕
-- [Ingénieur cloud](https://haszno.com/hu/allasok/kulso/689834) – Sopra Steria – France · **77** · 🆕
-- [consultant](https://haszno.com/hu/allasok/kulso/689853) – Sopra Steria – France · **77** · 🆕
-- [My Job For Spain](https://haszno.com/hu/allasok/kulso/689854) – Sopra Steria – France · **77** · 🆕
-- [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – Mozilla – France · remote · **78** · 🆕
 
 ## Accenture France (1)
 
@@ -193,10 +179,10 @@ Haszno Score: **82**/100
 
 ## Dataiku (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/459847) – France · remote · **73**
-- [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/422666) – France · remote · **70**
+- [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/422666) – France · remote · **67**
 
 ## Deloitte (2)
 
@@ -207,11 +193,11 @@ Haszno Score: **70**/100
 
 ## Dougs (3)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **73**
+- [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **68**
 - [Gestionnaire de Paie Activations H/F](https://haszno.com/hu/allasok/kulso/569217) – France · **68**
-- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **68**
+- [Expert-comptable H/F](https://haszno.com/hu/allasok/kulso/533887) – France · **66**
 
 ## DSM (1)
 
@@ -265,12 +251,12 @@ Haszno Score: **70**/100
 
 ## Filigran (4)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
 - [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **78**
-- [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **78**
-- [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **78**
-- [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **80**
+- [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **76**
+- [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **76**
+- [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **75**
 
 ## Fusion Consulting (1)
 
@@ -653,7 +639,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – France · remote · **78** · 🆕
+- [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – France · remote · **78**
 - [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **78**
 - [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **76**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/513304) – France · **70**
@@ -1117,19 +1103,19 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [My Job For Spain](https://haszno.com/hu/allasok/kulso/689854) – France · **77** · 🆕
-- [consultant](https://haszno.com/hu/allasok/kulso/689853) – France · **77** · 🆕
-- [Ingénieur cloud](https://haszno.com/hu/allasok/kulso/689834) – France · **77** · 🆕
-- [RS Ingénieur Cloud - Paris](https://haszno.com/hu/allasok/kulso/689832) – France · **77** · 🆕
-- [Manager Architecte Entreprise](https://haszno.com/hu/allasok/kulso/689830) – France · **77** · 🆕
-- [dev java 2](https://haszno.com/hu/allasok/kulso/689815) – France · **77** · 🆕
-- [Java/Angular Module Lead](https://haszno.com/hu/allasok/kulso/689798) – France · **77** · 🆕
-- [Hiring Manager - Sopra Steria Germany](https://haszno.com/hu/allasok/kulso/689793) – France · **77** · 🆕
-- [Mon offre d'emploi trop génial de formation](https://haszno.com/hu/allasok/kulso/689776) – France · **77** · 🆕
-- [Ingénieur Systèmes - SG](https://haszno.com/hu/allasok/kulso/689769) – France · **77** · 🆕
-- [Cooptation - Sopra Banking Software](https://haszno.com/hu/allasok/kulso/689768) – France · **77** · 🆕
-- [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – France · **77** · 🆕
-- [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – France · **67** · 🆕
+- [My Job For Spain](https://haszno.com/hu/allasok/kulso/689854) – France · **77**
+- [consultant](https://haszno.com/hu/allasok/kulso/689853) – France · **77**
+- [Ingénieur cloud](https://haszno.com/hu/allasok/kulso/689834) – France · **77**
+- [RS Ingénieur Cloud - Paris](https://haszno.com/hu/allasok/kulso/689832) – France · **77**
+- [Manager Architecte Entreprise](https://haszno.com/hu/allasok/kulso/689830) – France · **77**
+- [dev java 2](https://haszno.com/hu/allasok/kulso/689815) – France · **77**
+- [Java/Angular Module Lead](https://haszno.com/hu/allasok/kulso/689798) – France · **77**
+- [Hiring Manager - Sopra Steria Germany](https://haszno.com/hu/allasok/kulso/689793) – France · **77**
+- [Mon offre d'emploi trop génial de formation](https://haszno.com/hu/allasok/kulso/689776) – France · **77**
+- [Ingénieur Systèmes - SG](https://haszno.com/hu/allasok/kulso/689769) – France · **77**
+- [Cooptation - Sopra Banking Software](https://haszno.com/hu/allasok/kulso/689768) – France · **77**
+- [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – France · **77**
+- [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – France · **67**
 
 ## Speechify (2)
 
@@ -1140,9 +1126,9 @@ Haszno Score: **70**/100
 
 ## SproClub (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Évaluateur jury \| Freelance (SAP EWM/PP/CO, Odoo, HubSpot, Salesforce, transform](https://haszno.com/hu/allasok/kulso/533915) – France · **65**
+- [Évaluateur jury \| Freelance (SAP EWM/PP/CO, Odoo, HubSpot, Salesforce, transform](https://haszno.com/hu/allasok/kulso/533915) – France · **63**
 
 ## Talent Quanta (3)
 
@@ -1167,12 +1153,12 @@ Haszno Score: **65**/100
 
 ## VosCours (5)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Professeur d'Anglais (FCE) - Travail Online Sans Expérience Requise](https://haszno.com/hu/allasok/kulso/513315) – France · **70**
 - [Job Étudiant - Professeur de Yoga - Emploi Saisonnier](https://haszno.com/hu/allasok/kulso/509269) – France · **70**
 - [Biologiste pour Donner des Cours Particuliers de Sciences](https://haszno.com/hu/allasok/kulso/509098) – France · **70**
-- [Télétravail - Soutien Scolaire et Aide Aux Devoirs Remise à Niveau](https://haszno.com/hu/allasok/kulso/485538) – France · **70**
+- [Télétravail - Soutien Scolaire et Aide Aux Devoirs Remise à Niveau](https://haszno.com/hu/allasok/kulso/485538) – France · **65**
 - [Professeur de Français - Enseignant cours particuliers FLE - Emploi en espèces](https://haszno.com/hu/allasok/kulso/481296) – France · **65**
 
 ## Waat (1)

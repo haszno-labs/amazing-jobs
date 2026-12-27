@@ -447,9 +447,9 @@ Haszno Score: **80**/100
 
 ## ARCA ROMANIA S.R.L. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Inginer productie](https://haszno.com/hu/allasok/kulso/543010) – Blăgești (Bacău) · **69**
+- [Inginer productie](https://haszno.com/hu/allasok/kulso/543010) – Blăgești (Bacău) · **67**
 
 ## ARRISE LIVE S.R.L. (1)
 
@@ -1142,9 +1142,9 @@ Haszno Score: **70**/100
 
 ## Data Edge (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Cloud Full- Stack Java Developer](https://haszno.com/hu/allasok/kulso/533854) – Romania · **70**
+- [Cloud Full- Stack Java Developer](https://haszno.com/hu/allasok/kulso/533854) – Romania · **68**
 
 ## DEDEMAN (2)
 
@@ -1641,9 +1641,9 @@ Haszno Score: **72**/100
 
 ## Ergomed (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Associate, Regulatory &amp; PV Network](https://haszno.com/hu/allasok/kulso/485466) – Romania · **73**
+- [Senior Associate, Regulatory &amp; PV Network](https://haszno.com/hu/allasok/kulso/485466) – Romania · **68**
 
 ## Ericsson (6)
 
@@ -4581,9 +4581,9 @@ Haszno Score: **67**/100
 
 ## Volga Partners (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [French Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/485574) – Morocco, Romania, Tunisia · **70**
+- [French Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/485574) – Morocco, Romania, Tunisia · **65**
 
 ## WEBERBAU SRL (1)
 

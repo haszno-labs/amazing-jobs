@@ -1795,10 +1795,11 @@ Haszno Score: **75**/100
 - [Project Manager – Industrial Automation](https://haszno.com/hu/allasok/kulso/575741) – Univerzitná 8661/6a, Žilina · **75**
 - [Technik / technička automatizácie – servis a implementácia](https://haszno.com/hu/allasok/kulso/557753) – Žilina · **75**
 
-## Asseco Central Europe, a.s. (7)
+## Asseco Central Europe, a.s. (8)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Microsoft 365 architekt/ka](https://haszno.com/hu/allasok/kulso/723776) – Bratislava · **84** · 🆕
 - [Špecialista/špecialistka bezpečnosti vo vývoji SW](https://haszno.com/hu/allasok/kulso/608736) – Bratislava · **82**
 - [Microsoft 365 architekt/ka](https://haszno.com/hu/allasok/kulso/592802) – Bratislava · **75**
 - [Senior DevOps Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/585261) – Bratislava · **81**
@@ -5017,10 +5018,15 @@ Haszno Score: **72**/100
 - [AUTOELEKTRIKÁŘ – UHERSKÝ BROD Ubytování zdarma \| Uherské Hradiště](https://haszno.com/hu/allasok/kulso/592734) – Uherský Brod · **73**
 - [Řidič kamionu po Evropě – ubytování zdarma – co slíbíme, to dodržíme!](https://haszno.com/hu/allasok/kulso/585693) – Uherský Brod · **71**
 
-## ČSOB Finančná skupina (82)
+## ČSOB Finančná skupina (87)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Junior DWH pre ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/723781) – Bratislava · **76** · 🆕
+- [Dátový inžinier pre platformu Rainbow (m/ž)](https://haszno.com/hu/allasok/kulso/723780) – Bratislava · **74** · 🆕
+- [Architekt riešení biznis inteligencie (m/ž)](https://haszno.com/hu/allasok/kulso/723779) – Bratislava · **74** · 🆕
+- [Manažér tímu Controlling a reporting pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/723778) – Bratislava · **74** · 🆕
+- [Property Manager \| Komerčné nehnuteľnosti pre PB Servis (M/Ž)](https://haszno.com/hu/allasok/kulso/723777) – Bratislava · **74** · 🆕
 - [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/685265) – Bratislava · **74**
 - [Aplikačný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/650944) – Bratislava · **74**
 - [Prémiový bankár – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639170) – Bratislava · **76**
@@ -5834,10 +5840,10 @@ Haszno Score: **61**/100
 
 ## Description Ciklum (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/571502) – Slovakia · remote · **82**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **77**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/535159) – Slovakia · remote · **75**
 
 ## Desma Slovakia s.r.o. (1)
 
@@ -7322,27 +7328,3 @@ Haszno Score: **77**/100
 Haszno Score: **66**/100
 
 - [Hľadáme špecialistu pre bezpečnosť a regulačnú dokumentáciu kozmetiky](https://haszno.com/hu/allasok/kulso/579363) – Nitra · **66**
-
-## EOF, s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [Office/Admin assistant](https://haszno.com/hu/allasok/kulso/588127) – Trnava · **72**
-
-## EP Investment Advisors, s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [Dispečer železničnej prevádzky](https://haszno.com/hu/allasok/kulso/582305) – Kráľovský Chlmec, L. Kossutha 1233/99, Kráľovský Chlmec · **72**
-
-## EPC Global Solutions Slovakia, s.r.o. (1)
-
-Haszno Score: **70**/100
-
-- [Warehouse Associate/ Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/582520) – Gogoľova 18, Petržalka · **70**
-
-## EQUINOX, s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [Obchodno-technický(á) pracovník/pracovníčka](https://haszno.com/hu/allasok/kulso/585825) – Kremnička 3, Banská Bystrica · **72**

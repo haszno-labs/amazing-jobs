@@ -1,11 +1,12 @@
 # Ireland – Írország
 
-51 open jobs · 38 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+52 open jobs · 38 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – OpenText – Cork, County Cork, Ireland · **72** · 🆕
 - [Senior Account Manager](https://haszno.com/hu/allasok/kulso/707426) – Ecolab Inc. – Ireland · **88** · 🆕
 
 ## 8 West Consulting (1)
@@ -169,10 +170,11 @@ Haszno Score: **69**/100
 - [Technical Director](https://haszno.com/hu/allasok/kulso/455602) – Ireland · remote · **69**
 - [Senior Technical Director](https://haszno.com/hu/allasok/kulso/455569) – Ireland · remote · **69**
 
-## OpenText (2)
+## OpenText (3)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
+- [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – Cork, County Cork, Ireland · **72** · 🆕
 - [Lead AI Developer](https://haszno.com/hu/allasok/kulso/624274) – Cork, County Cork, Ireland · **65**
 - [Lead AI Developer](https://haszno.com/hu/allasok/kulso/583520) – Cork, County Cork, Ireland · **65**
 
@@ -226,10 +228,10 @@ Haszno Score: **74**/100
 
 ## Twilio (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Software Engineer Supernetwork](https://haszno.com/hu/allasok/kulso/537324) – Ireland · remote · **82**
-- [Staff Software Engineer (L4)](https://haszno.com/hu/allasok/kulso/422651) – Ireland · remote · **66**
+- [Staff Software Engineer (L4)](https://haszno.com/hu/allasok/kulso/422651) – Ireland · remote · **63**
 
 ## Valsoft Corporation (1)
 
@@ -239,9 +241,9 @@ Haszno Score: **73**/100
 
 ## Wrike (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Solutions Architect](https://haszno.com/hu/allasok/kulso/631270) – Ireland · **80**
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/631270) – Ireland · **75**
 
 ## Zeelo (1)
 

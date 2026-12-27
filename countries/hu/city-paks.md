@@ -47,9 +47,9 @@ Haszno Score: **75**/100
 
 ## Mvm Informatika Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Kontrolling szakértő](https://haszno.com/hu/allasok/kulso/546291) – Paks · **83**
+- [Kontrolling szakértő](https://haszno.com/hu/allasok/kulso/546291) – Paks · **81**
 - [Junior desktop szakértő](https://haszno.com/hu/allasok/kulso/341227) – Paks · **78**
 
 ## Real Hungaria Élelmiszer Kft. (1)

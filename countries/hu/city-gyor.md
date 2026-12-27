@@ -124,9 +124,9 @@ Haszno Score: **75**/100
 
 ## Gyhg Nonprofit Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Hulladékudvar felügyelő](https://haszno.com/hu/allasok/kulso/601448) – Győr · **78**
+- [Hulladékudvar felügyelő](https://haszno.com/hu/allasok/kulso/601448) – Győr · **73**
 
 ## Gyor Megyei Jogu Varos Utkezelo Szervezete (1)
 
@@ -184,10 +184,10 @@ Haszno Score: **78**/100
 
 ## Intersnack Magyarország Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Szállítási ügyintéző](https://haszno.com/hu/allasok/kulso/475730) – Győr · **83**
-- [Minőségügyi vezető (Élelmiszeripar)](https://haszno.com/hu/allasok/kulso/434368) – Győr · **78**
+- [Minőségügyi vezető (Élelmiszeripar)](https://haszno.com/hu/allasok/kulso/434368) – Győr · **75**
 
 ## Kfc (1)
 
@@ -221,10 +221,10 @@ Haszno Score: **83**/100
 
 ## Mateco Hungary Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **86**
-- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **76**
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/484025) – Győr · **71**
 
 ## Matusz Vad Zrt. (3)
 

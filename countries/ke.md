@@ -1,6 +1,6 @@
 # Kenya
 
-4 open jobs · 4 companies · Haszno Score 72/100
+4 open jobs · 4 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **70**/100
 
 ## Career Directions Limited (CDL) (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Remote Account Manager(Real Estate Transaction Closing)](https://haszno.com/hu/allasok/kulso/631230) – Kenya · **78**
+- [Remote Account Manager(Real Estate Transaction Closing)](https://haszno.com/hu/allasok/kulso/631230) – Kenya · **73**
 
 ## Socomec Group (1)
 

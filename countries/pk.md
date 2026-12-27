@@ -109,10 +109,10 @@ Haszno Score: **70**/100
 
 ## Motive (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Pakistan · **77**
-- [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **77**
+- [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **72**
 
 ## Productive Playhouse (1)
 

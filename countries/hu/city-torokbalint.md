@@ -18,9 +18,9 @@ Haszno Score: **78**/100
 
 ## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629760) – Törökbálint · **81**
+- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629760) – Törökbálint · **76**
 
 ## Flamstop Kft. (1)
 
@@ -49,9 +49,9 @@ Haszno Score: **70**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/484018) – Törökbálint · **78**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/484018) – Törökbálint · **73**
 
 ## Trend Butor Studio Kft. (1)
 

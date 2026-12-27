@@ -268,9 +268,9 @@ Haszno Score: **75**/100
 
 ## KONE (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **76**
+- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **78**
 
 ## LiftTechnik s.r.o. (1)
 

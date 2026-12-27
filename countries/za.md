@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-25 open jobs · 20 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+25 open jobs · 20 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,9 +17,9 @@ Haszno Score: **70**/100
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Clinincal Trial Coordinator](https://haszno.com/hu/allasok/kulso/631176) – South Africa · **85**
+- [Clinincal Trial Coordinator](https://haszno.com/hu/allasok/kulso/631176) – South Africa · **80**
 
 ## Affinity International (1)
 
@@ -97,10 +97,10 @@ Haszno Score: **80**/100
 
 ## Productive Playhouse (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Northern Sotho (Sepedi) Language Project Contributor](https://haszno.com/hu/allasok/kulso/602804) – South Africa · **72**
-- [Bilingual Project Contributor (Northern Sotho (Sepedi) / English)](https://haszno.com/hu/allasok/kulso/533899) – South Africa · **72**
+- [Bilingual Project Contributor (Northern Sotho (Sepedi) / English)](https://haszno.com/hu/allasok/kulso/533899) – South Africa · **70**
 
 ## QuickTeam (1)
 
@@ -118,15 +118,15 @@ Haszno Score: **70**/100
 
 ## The Global Talent Co. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Field Sales Coordinator, AI (Johannesburg)](https://haszno.com/hu/allasok/kulso/485618) – South Africa · **68**
+- [Field Sales Coordinator, AI (Johannesburg)](https://haszno.com/hu/allasok/kulso/485618) – South Africa · **63**
 
 ## TMA Proactive Partners (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Intermediate Intergration Developer](https://haszno.com/hu/allasok/kulso/533831) – South Africa · **65**
+- [Intermediate Intergration Developer](https://haszno.com/hu/allasok/kulso/533831) – South Africa · **63**
 
 ## World Fuel Services (1)
 

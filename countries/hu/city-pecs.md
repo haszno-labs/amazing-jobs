@@ -1,6 +1,6 @@
 # Pécs · Hungary – Magyarország
 
-43 open jobs · 32 companies · Haszno Score 79/100
+43 open jobs · 32 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,10 +12,10 @@ Haszno Score: **78**/100
 
 ## Besel Schwaeller Kapcsoloberendezesek Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Betanított munkás](https://haszno.com/hu/allasok/kulso/484121) – Pécs · **76**
-- [Megváltozott munkaképességű betanított munkás](https://haszno.com/hu/allasok/kulso/484120) – Pécs · **76**
+- [Betanított munkás](https://haszno.com/hu/allasok/kulso/484121) – Pécs · **71**
+- [Megváltozott munkaképességű betanított munkás](https://haszno.com/hu/allasok/kulso/484120) – Pécs · **71**
 
 ## Boda Autovillamossagi Ipari Kereskedelmi és Szolgáltató Korlátolt Felelosegu Társaság (1)
 
@@ -25,9 +25,9 @@ Haszno Score: **73**/100
 
 ## Cnc Partner Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Pécs · **78**
+- [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Pécs · **73**
 
 ## Concentrix (4)
 
@@ -97,10 +97,10 @@ Haszno Score: **63**/100
 
 ## Lpp Hungary Kft. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
 - [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **88**
-- [Eladó Pécs Retail Park új üzlet SINSAY (teljes és részmunkaidő)](https://haszno.com/hu/allasok/kulso/484119) – Pécs · **81**
+- [Eladó Pécs Retail Park új üzlet SINSAY (teljes és részmunkaidő)](https://haszno.com/hu/allasok/kulso/484119) – Pécs · **76**
 
 ## Magyar Allamkincstar (1)
 
@@ -134,16 +134,16 @@ Haszno Score: **83**/100
 
 ## Padthaiwokbar Kft. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Pécs · **85**
-- [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Pécs · **85**
+- [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Pécs · **80**
+- [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Pécs · **80**
 
 ## Prec Tech Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Pécs · **78**
+- [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Pécs · **73**
 
 ## Prodiák Iskolaszövetkezet (3)
 
@@ -155,9 +155,9 @@ Haszno Score: **91**/100
 
 ## Raben Trans European Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Pécs - Telephelyvezető](https://haszno.com/hu/allasok/kulso/629854) – Pécs · **78**
+- [Pécs - Telephelyvezető](https://haszno.com/hu/allasok/kulso/629854) – Pécs · **73**
 
 ## Raiffeisen Bank Zrt. (1)
 
@@ -167,9 +167,9 @@ Haszno Score: **88**/100
 
 ## Seiren Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **81**
+- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **76**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
@@ -197,9 +197,9 @@ Haszno Score: **76**/100
 
 ## Toyota Anyagmozgatas Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **78**
+- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **73**
 
 ## Veolia (1)
 

@@ -1,8 +1,12 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-525 open jobs · 405 companies · Haszno Score 72/100
+528 open jobs · 406 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [HR asistent/ka](https://haszno.com/hu/allasok/kulso/723782) – GoodWill Recruitment, s.r.o. – Košický kraj · **84** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -714,11 +718,13 @@ Haszno Score: **74**/100
 
 - [Asistent/ka predaja šperkov a hodiniek v OC Južanka Trenčín, FRANK s.r.o.](https://haszno.com/hu/allasok/kulso/591710) – OZC Južanka, Generála Svobodu, Trenčín-Sídlisko Juh · **74**
 
-## Frasers Group (1)
+## Frasers Group (3)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Asistent/ka Predaja na plný úväzok 38,75 hod./týž - Bratislava](https://haszno.com/hu/allasok/kulso/673612) – Bratislava · **71**
+- [Asistent/ka Predaja na skrátený úväzok 35 hod./týž – Sports Direct - Bratlislava - Slovakia](https://haszno.com/hu/allasok/kulso/720885) – Bratislava · **74**
+- [Asistent predaja na čiastočný úväzok 10-35 hod/týždeň - Bratislava](https://haszno.com/hu/allasok/kulso/720881) – Bratislava · **74**
+- [Asistent/ka Predaja na plný úväzok 38,75 hod./týž - Bratislava](https://haszno.com/hu/allasok/kulso/673612) – Bratislava · **74**
 
 ## Fronius Österreich (1)
 
@@ -805,6 +811,12 @@ Haszno Score: **79**/100
 
 - [Administratívny pracovník/čka - správa zmlúv a starostlivosť o existujúcich zákazníkov - GOLEMTECH](https://haszno.com/hu/allasok/kulso/587838) – Trnavská 20, Cífer · **79**
 - [Administratívno-technický asistent/ka - fakturácia, pokladničné systémy a platobné terminály - PEGAPROX](https://haszno.com/hu/allasok/kulso/587832) – Trnavská 20, Cífer · **79**
+
+## GoodWill Recruitment, s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [HR asistent/ka](https://haszno.com/hu/allasok/kulso/723782) – Košický kraj · **84** · 🆕
 
 ## GPV Austria Cable GmbH, organizačná zložka Slovensko (1)
 

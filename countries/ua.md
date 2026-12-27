@@ -32,9 +32,9 @@ Haszno Score: **75**/100
 
 ## Boosta (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Ukraine · **80**
+- [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Ukraine · **75**
 - [Junior Quality and Billing Operations Specialist \| Edlight](https://haszno.com/hu/allasok/kulso/551659) – Ukraine · **75**
 - [VIP Manager \| Partner Company](https://haszno.com/hu/allasok/kulso/517087) – Ukraine · **73**
 
@@ -102,11 +102,11 @@ Haszno Score: **72**/100
 
 ## Nextiva (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Technical Onboarding Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/670066) – Ukraine · remote · **84**
 - [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Ukraine · remote · **80**
-- [Customer Support Representative (Night Shift)](https://haszno.com/hu/allasok/kulso/422671) – Ukraine · remote · **68**
+- [Customer Support Representative (Night Shift)](https://haszno.com/hu/allasok/kulso/422671) – Ukraine · remote · **65**
 
 ## OSW Group (1)
 
@@ -140,9 +140,9 @@ Haszno Score: **71**/100
 
 ## REW Technology (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Service Desk Support Engineer](https://haszno.com/hu/allasok/kulso/485535) – Ukraine · **70**
+- [Service Desk Support Engineer](https://haszno.com/hu/allasok/kulso/485535) – Ukraine · **65**
 
 ## Sigma Software (2)
 

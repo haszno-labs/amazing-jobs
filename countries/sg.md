@@ -24,17 +24,17 @@ Haszno Score: **76**/100
 
 ## BJAK (9)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **78**
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **76**
 - [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **78**
 - [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Singapore · remote · **76**
 - [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Singapore · remote · **76**
-- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/485603) – Singapore · **73**
-- [Lead Engineer (Singapore)](https://haszno.com/hu/allasok/kulso/485589) – Singapore · **73**
-- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/485549) – Singapore · **73**
-- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/485514) – Singapore · **73**
+- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/485603) – Singapore · **68**
+- [Lead Engineer (Singapore)](https://haszno.com/hu/allasok/kulso/485589) – Singapore · **68**
+- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/485549) – Singapore · **68**
+- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/485514) – Singapore · **68**
 
 ## ByteDance (1)
 
@@ -83,9 +83,9 @@ Haszno Score: **69**/100
 
 ## Filigran (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Account Executive, ASEAN](https://haszno.com/hu/allasok/kulso/537568) – Singapore · remote · **75**
+- [Senior Account Executive, ASEAN](https://haszno.com/hu/allasok/kulso/537568) – Singapore · remote · **73**
 
 ## Forcepoint (1)
 
@@ -102,11 +102,11 @@ Haszno Score: **76**/100
 
 ## GitLab (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **83**
 - [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – Singapore · remote · **78**
-- [Customer Success Engineer, Singapore](https://haszno.com/hu/allasok/kulso/533428) – Singapore · remote · **76**
+- [Customer Success Engineer, Singapore](https://haszno.com/hu/allasok/kulso/533428) – Singapore · remote · **74**
 
 ## GovTech Singapore (2)
 
@@ -117,10 +117,10 @@ Haszno Score: **67**/100
 
 ## Grafana Labs (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
 - [Strategic Channel Manager \| Asia Coverage \| Singapore Based](https://haszno.com/hu/allasok/kulso/491978) – Singapore · remote · **73**
-- [Strategic Channel Manager \| Asia Coverage \| Singapore Based](https://haszno.com/hu/allasok/kulso/485441) – Singapore · **70**
+- [Strategic Channel Manager \| Asia Coverage \| Singapore Based](https://haszno.com/hu/allasok/kulso/485441) – Singapore · **65**
 
 ## H2O.ai (1)
 
@@ -154,9 +154,9 @@ Haszno Score: **73**/100
 
 ## Market Leaders (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Client Success Manager](https://haszno.com/hu/allasok/kulso/533830) – Singapore · **65**
+- [Client Success Manager](https://haszno.com/hu/allasok/kulso/533830) – Singapore · **63**
 
 ## Michael Page (1)
 
@@ -290,10 +290,10 @@ Haszno Score: **68**/100
 
 ## Twilio (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/533425) – Singapore · remote · **75**
-- [Senior Manager, Strategic Accounts Asia](https://haszno.com/hu/allasok/kulso/533423) – Singapore · remote · **73**
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/533425) – Singapore · remote · **73**
+- [Senior Manager, Strategic Accounts Asia](https://haszno.com/hu/allasok/kulso/533423) – Singapore · remote · **71**
 - [Presales Architect](https://haszno.com/hu/allasok/kulso/513267) – Singapore · **70**
 - [Demand Creation Regional Campaign Marketing Manager](https://haszno.com/hu/allasok/kulso/512768) – Singapore · remote · **71**
 

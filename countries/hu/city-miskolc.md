@@ -18,9 +18,9 @@ Haszno Score: **78**/100
 
 ## Beck And Partners Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Miskolc · **85**
+- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Miskolc · **80**
 
 ## Bosch (19)
 
@@ -48,9 +48,9 @@ Haszno Score: **88**/100
 
 ## Boseg Trade Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **75**
+- [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **70**
 
 ## Continental Dohanyipari Zrt. (1)
 
@@ -112,11 +112,11 @@ Haszno Score: **71**/100
 
 ## Joyson Safety Systems Hungary Kft. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Miskolc · **83**
 - [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **76**
-- [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **78**
+- [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **73**
 
 ## K H Bank Zrt. (2)
 
@@ -139,9 +139,9 @@ Haszno Score: **77**/100
 
 ## Magyar Allamkincstar (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Illetményszámfejtési referens (Miskolc)](https://haszno.com/hu/allasok/kulso/475784) – Miskolc · **78**
+- [Illetményszámfejtési referens (Miskolc)](https://haszno.com/hu/allasok/kulso/475784) – Miskolc · **73**
 
 ## Mind-Diák Iskolaszövetkezet (7)
 
@@ -169,15 +169,15 @@ Haszno Score: **86**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Eladó-pénztáros (Miskolc)](https://haszno.com/hu/allasok/kulso/276570) – Miskolc · **83**
+- [Eladó-pénztáros (Miskolc)](https://haszno.com/hu/allasok/kulso/276570) – Miskolc · **78**
 
 ## Pizzavas Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/483980) – Miskolc · **73**
+- [Szakács](https://haszno.com/hu/allasok/kulso/483980) – Miskolc · **68**
 
 ## Prohuman Zrt. (2)
 
@@ -194,15 +194,15 @@ Haszno Score: **77**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/484144) – Miskolc · **78**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/484144) – Miskolc · **73**
 
 ## Simpsec Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [JAVA fejlesztők](https://haszno.com/hu/allasok/kulso/484145) – Miskolc · **73**
+- [JAVA fejlesztők](https://haszno.com/hu/allasok/kulso/484145) – Miskolc · **68**
 
 ## Ten Pao Electronics Hungary Kft. (1)
 

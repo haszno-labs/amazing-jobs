@@ -32,16 +32,16 @@ Haszno Score: **70**/100
 
 ## Eth Erd és Tersege Hulladekkezelesi Nonprofit Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/650737) – Érd · **83**
-- [Mérlegkezelő](https://haszno.com/hu/allasok/kulso/467505) – Érd · **76**
+- [Mérlegkezelő](https://haszno.com/hu/allasok/kulso/467505) – Érd · **71**
 
 ## Gasztvital Szolgáltató Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Élelmezésvezető](https://haszno.com/hu/allasok/kulso/483975) – Érd · **78**
+- [Élelmezésvezető](https://haszno.com/hu/allasok/kulso/483975) – Érd · **73**
 
 ## Kfc (1)
 

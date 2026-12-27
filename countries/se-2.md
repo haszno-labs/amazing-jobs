@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,921 open jobs · 2,614 companies · Haszno Score 74/100 · 🆕 130 new in 24 h
+11,929 open jobs · 2,616 companies · Haszno Score 74/100 · 🆕 132 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -253,10 +253,10 @@ Haszno Score: **68**/100
 
 ## Gardinova AB (2)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
-- [Gardinmontör](https://haszno.com/hu/allasok/kulso/717284) – Solna · **70** · 🆕
-- [Händig person till vår ateljé och lager](https://haszno.com/hu/allasok/kulso/717283) – Huddinge · **70** · 🆕
+- [Gardinmontör](https://haszno.com/hu/allasok/kulso/717284) – Solna · **78** · 🆕
+- [Händig person till vår ateljé och lager](https://haszno.com/hu/allasok/kulso/717283) – Huddinge · **78** · 🆕
 
 ## Gasol Esset AB (1)
 
@@ -2628,9 +2628,9 @@ Haszno Score: **64**/100
 
 ## Intertek (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Revisionsledare inom Livsmedel](https://haszno.com/hu/allasok/kulso/485443) – Sweden · **71**
+- [Revisionsledare inom Livsmedel](https://haszno.com/hu/allasok/kulso/485443) – Sweden · **66**
 
 ## Invici AB (1)
 
@@ -4451,9 +4451,9 @@ Haszno Score: **76**/100
 
 ## Laganda Assistans AB (1)
 
-Haszno Score: **69**/100
+Haszno Score: **77**/100
 
-- [personlig assistans](https://haszno.com/hu/allasok/kulso/717294) – Gävle · **69** · 🆕
+- [personlig assistans](https://haszno.com/hu/allasok/kulso/717294) – Gävle · **77** · 🆕
 
 ## Laglappen AB (3)
 
@@ -6500,7 +6500,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **76**/100
 
-- [Certificate Authority Program Steward](https://haszno.com/hu/allasok/kulso/696094) – Sweden · remote · **80** · 🆕
+- [Certificate Authority Program Steward](https://haszno.com/hu/allasok/kulso/696094) – Sweden · remote · **80**
 - [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/537340) – Sweden · remote · **78**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529757) – Sweden · **70**
 

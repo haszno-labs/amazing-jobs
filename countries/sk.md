@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,245 open jobs · 3,552 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+10,258 open jobs · 3,553 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,400)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,401)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,414 | 3 |
+| [Bratislava](sk/city-bratislava.md) | 2,424 | 9 |
 | [Košice](sk/city-kosice.md) | 515 | 1 |
 | [Nitra](sk/city-nitra.md) | 354 |  |
 | [Trnava](sk/city-trnava.md) | 271 |  |
@@ -22,9 +22,9 @@
 | [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 141 |  |
 | [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 139 |  |
 | [Petržalka](sk/city-petrzalka.md) | 129 |  |
-| [Košický kraj](sk/city-kosicky-kraj.md) | 122 |  |
+| [Košický kraj](sk/city-kosicky-kraj.md) | 123 | 1 |
 | [Považská Bystrica](sk/city-povazska-bystrica.md) | 116 |  |
-| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 103 |  |
+| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 104 |  |
 | [Zvolen](sk/city-zvolen.md) | 101 |  |
 | [Poprad](sk/city-poprad.md) | 99 |  |
 | [Piešťany](sk/city-piestany.md) | 98 |  |
@@ -103,41 +103,49 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,652 | 1 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 376 | 3 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 377 | 4 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 357 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,514 |  |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,056 | 1 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,518 | 3 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,058 | 2 |
 | [Marketing](sk/sector-marketing.md) | 846 |  |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 714 | 2 |
-| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 525 |  |
-| [IT](sk/sector-it.md) | 523 | 1 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 715 | 3 |
+| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 528 | 1 |
+| [IT](sk/sector-it.md) | 524 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 467 |  |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 458 |  |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 281 | 1 |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 282 | 2 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 239 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 141 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 122 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 113 |  |
 | [AI – MI](sk/sector-ai.md) | 57 |  |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 45 |  |
-| [Translation – Fordítás](sk/sector-forditas.md) | 36 | 3 |
+| [Translation – Fordítás](sk/sector-forditas.md) | 37 | 4 |
 | [Education – Oktatás](sk/sector-oktatas.md) | 30 |  |
 | [Legal – Jog](sk/sector-jog.md) | 29 |  |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 26 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [HR asistent/ka](https://haszno.com/hu/allasok/kulso/723782) – GoodWill Recruitment, s.r.o. – Košický kraj · **84** · 🆕
+- [Junior DWH pre ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/723781) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
+- [Dátový inžinier pre platformu Rainbow (m/ž)](https://haszno.com/hu/allasok/kulso/723780) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
+- [Architekt riešení biznis inteligencie (m/ž)](https://haszno.com/hu/allasok/kulso/723779) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
+- [Manažér tímu Controlling a reporting pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/723778) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
+- [Property Manager \| Komerčné nehnuteľnosti pre PB Servis (M/Ž)](https://haszno.com/hu/allasok/kulso/723777) – ČSOB Finančná skupina – Bratislava · **74** · 🆕
+- [Microsoft 365 architekt/ka](https://haszno.com/hu/allasok/kulso/723776) – Asseco Central Europe, a.s. – Bratislava · **84** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/721569) – Mindrift – Slovakia · remote · **71** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/706774) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **82** · 🆕
 - [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Synpulse – Bratislava · remote · **77** · 🆕
-- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **82** · 🆕
+- [People&amp;Communication Services Agent with English and Dutch (KONE BUSINESS SERVICES) F/M](https://haszno.com/hu/allasok/kulso/698641) – KONE – Bratislava · **84** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/706775) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/706776) – Mindrift – Slovakia · remote · **78** · 🆕
 - [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Atlas Copco Group – Bratislava · remote · **78** · 🆕

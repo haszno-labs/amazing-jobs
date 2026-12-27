@@ -42,9 +42,9 @@ Haszno Score: **73**/100
 
 ## niederwieser (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Technical Sales Manager Nordics (m/f/d)](https://haszno.com/hu/allasok/kulso/533864) – Denmark · **65**
+- [Technical Sales Manager Nordics (m/f/d)](https://haszno.com/hu/allasok/kulso/533864) – Denmark · **63**
 
 ## Palo Alto Networks (1)
 

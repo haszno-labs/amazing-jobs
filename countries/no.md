@@ -1,16 +1,8 @@
 # Norway – Norvégia
 
-18 open jobs · 11 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+18 open jobs · 11 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
-
-- [Java Developer Norway](https://haszno.com/hu/allasok/kulso/689772) – Sopra Steria – Norway · **77** · 🆕
-- [Project Management - DPS - Oslo](https://haszno.com/hu/allasok/kulso/689800) – Sopra Steria – Norway · **77** · 🆕
-- [Grad 2025 TEST Sikkerhetsklarering 16.12.2024](https://haszno.com/hu/allasok/kulso/689811) – Sopra Steria – Norway · **77** · 🆕
-- [Business Analyst Norway](https://haszno.com/hu/allasok/kulso/689824) – Sopra Steria – Norway · **77** · 🆕
-- [Test Screening Question Gender](https://haszno.com/hu/allasok/kulso/689857) – Sopra Steria – Norway · **77** · 🆕
 
 ## Accenture Nordics (1)
 
@@ -26,9 +18,9 @@ Haszno Score: **76**/100
 
 ## Cognite (1)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [Business Development Director – Supply Chain Center of Excellence (CoE)](https://haszno.com/hu/allasok/kulso/422658) – Norway · remote · **66**
+- [Business Development Director – Supply Chain Center of Excellence (CoE)](https://haszno.com/hu/allasok/kulso/422658) – Norway · remote · **63**
 
 ## Genius Sports (1)
 
@@ -52,11 +44,11 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Test Screening Question Gender](https://haszno.com/hu/allasok/kulso/689857) – Norway · **77** · 🆕
-- [Business Analyst Norway](https://haszno.com/hu/allasok/kulso/689824) – Norway · **77** · 🆕
-- [Grad 2025 TEST Sikkerhetsklarering 16.12.2024](https://haszno.com/hu/allasok/kulso/689811) – Norway · **77** · 🆕
-- [Project Management - DPS - Oslo](https://haszno.com/hu/allasok/kulso/689800) – Norway · **77** · 🆕
-- [Java Developer Norway](https://haszno.com/hu/allasok/kulso/689772) – Norway · **77** · 🆕
+- [Test Screening Question Gender](https://haszno.com/hu/allasok/kulso/689857) – Norway · **77**
+- [Business Analyst Norway](https://haszno.com/hu/allasok/kulso/689824) – Norway · **77**
+- [Grad 2025 TEST Sikkerhetsklarering 16.12.2024](https://haszno.com/hu/allasok/kulso/689811) – Norway · **77**
+- [Project Management - DPS - Oslo](https://haszno.com/hu/allasok/kulso/689800) – Norway · **77**
+- [Java Developer Norway](https://haszno.com/hu/allasok/kulso/689772) – Norway · **77**
 
 ## TSMG (1)
 

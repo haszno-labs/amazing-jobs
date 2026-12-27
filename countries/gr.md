@@ -1,12 +1,8 @@
 # Greece – Görögország
 
-26 open jobs · 17 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+26 open jobs · 17 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Front-End Developer (Remote/Mid-Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/689694) – Keyvoto – Greece · **73** · 🆕
 
 ## 3Y Health (1)
 
@@ -70,7 +66,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Front-End Developer (Remote/Mid-Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/689694) – Greece · **73** · 🆕
+- [Front-End Developer (Remote/Mid-Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/689694) – Greece · **73**
 - [Front-End Developer (Remote/Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/680053) – Greece · **73**
 - [.Net Developer (Remote/Senior Level)](https://haszno.com/hu/allasok/kulso/680005) – Greece · **73**
 

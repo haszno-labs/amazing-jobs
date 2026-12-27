@@ -1,11 +1,12 @@
 # Portugal – Portugália
 
-72 open jobs · 49 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+74 open jobs · 49 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/723827) – TAP Air Portugal – Portugalia · **64** · 🆕
 - [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Imaginary Cloud – Portugal · **75** · 🆕
 - [Android Developer](https://haszno.com/hu/allasok/kulso/697373) – Staq.io – Portugal · **70** · 🆕
 
@@ -15,10 +16,11 @@ Haszno Score: **75**/100
 
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/576627) – Lisbon, Portugal · **75**
 
-## Adentis Portugal (3)
+## Adentis Portugal (4)
 
 Haszno Score: **77**/100
 
+- [AI / Machine Learning Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/730810) – Lisbon, Portugal · remote · **76**
 - [Agentic AI Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/694915) – Lisbon, Portugal · remote · **76**
 - [AI Automation &amp; Agent Integration Engineer (Full Remote)](https://haszno.com/hu/allasok/kulso/689862) – Lisbon, Portugal · remote · **76**
 - [Generative AI Engineer - LLMs / RAG (Full Remote)](https://haszno.com/hu/allasok/kulso/662693) – Lisbon, Portugal · remote · **78**
@@ -118,7 +120,7 @@ Haszno Score: **73**/100
 
 ## EDP S.A. (9)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **76**
 - [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **74**
@@ -126,7 +128,7 @@ Haszno Score: **73**/100
 - [EDP Professional Internship\_Sistemas Digitais e…](https://haszno.com/hu/allasok/kulso/622126) – Portugalia · **69**
 - [EDP Professional Internship\_Subestações-Engenharia Norte](https://haszno.com/hu/allasok/kulso/622120) – Portugalia · **69**
 - [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**
-- [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **67**
+- [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **64**
 - [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **78**
 - [EDP Professional Internship\_Ventures](https://haszno.com/hu/allasok/kulso/548299) – Portugalia · **74**
 
@@ -203,9 +205,9 @@ Haszno Score: **71**/100
 
 ## Jumpseller (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [International Business Development Manager](https://haszno.com/hu/allasok/kulso/485576) – Portugal · **65**
+- [International Business Development Manager](https://haszno.com/hu/allasok/kulso/485576) – Portugal · **60**
 
 ## Körber (1)
 
@@ -234,9 +236,9 @@ Haszno Score: **72**/100
 
 ## Mira (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Senior Growth Product Manager](https://haszno.com/hu/allasok/kulso/485571) – Portugal · **65**
+- [Senior Growth Product Manager](https://haszno.com/hu/allasok/kulso/485571) – Portugal · **60**
 
 ## Movilges (1)
 
@@ -286,10 +288,11 @@ Haszno Score: **70**/100
 
 - [Android Developer](https://haszno.com/hu/allasok/kulso/697373) – Portugal · **70** · 🆕
 
-## TAP Air Portugal (4)
+## TAP Air Portugal (5)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
+- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/723827) – Portugalia · **64** · 🆕
 - [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/670602) – Portugalia · **64**
 - [TAP - Técnico de Manutenção de Aeronaves - Faro](https://haszno.com/hu/allasok/kulso/608856) – Portugalia · **74**
 - [TAP - Técnico de Manutenção Simuladores - LISBOA](https://haszno.com/hu/allasok/kulso/557330) – Portugalia · **72**
@@ -310,9 +313,9 @@ Haszno Score: **65**/100
 
 ## UBQ Group (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Python Finance Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/485518) – Portugal · **71**
+- [Python Finance Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/485518) – Portugal · **66**
 
 ## Velocix Solutions USA Inc. (1)
 

@@ -1,18 +1,25 @@
 # AI – MI · Hungary – Magyarország
 
-49 open jobs · 33 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+50 open jobs · 34 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – SAP – Budapest · **78** · 🆕
+- [Senior AI Automation Engineer (n8n, Make, Python/JavaScript)](https://haszno.com/hu/allasok/kulso/726825) – Bamboo Works – Hungary · remote · **75** · 🆕
 
 ## Axelera AI (1)
 
 Haszno Score: **76**/100
 
 - [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/644153) – Hungary · remote · **76**
+
+## Bamboo Works (1)
+
+Haszno Score: **75**/100
+
+- [Senior AI Automation Engineer (n8n, Make, Python/JavaScript)](https://haszno.com/hu/allasok/kulso/726825) – Hungary · remote · **75** · 🆕
 
 ## Betsson (1)
 
@@ -30,9 +37,9 @@ Haszno Score: **86**/100
 
 ## Bosch Group (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/486082) – Budapest, , Hungary · **64**
+- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/486082) – Budapest, , Hungary · **59**
 
 ## Cast AI (1)
 

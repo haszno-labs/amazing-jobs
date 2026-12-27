@@ -1,6 +1,6 @@
 # Vietnam – Vietnám
 
-13 open jobs · 11 companies · Haszno Score 74/100
+13 open jobs · 11 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,11 +18,11 @@ Haszno Score: **80**/100
 
 ## BJAK (3)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/485613) – Vietnam · **73**
-- [Engineering Manager - AI-Native Email App](https://haszno.com/hu/allasok/kulso/485505) – Vietnam · **73**
-- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/485487) – Vietnam · **73**
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/485613) – Vietnam · **68**
+- [Engineering Manager - AI-Native Email App](https://haszno.com/hu/allasok/kulso/485505) – Vietnam · **68**
+- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/485487) – Vietnam · **68**
 
 ## Cosmox (1)
 

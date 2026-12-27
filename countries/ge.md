@@ -1,6 +1,6 @@
 # Georgia – Grúzia
 
-7 open jobs · 6 companies · Haszno Score 78/100
+7 open jobs · 6 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,10 +30,10 @@ Haszno Score: **72**/100
 
 ## Pavebank (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [IT Operations Specialist](https://haszno.com/hu/allasok/kulso/631310) – Georgia · **81**
-- [Client Operations Specialist](https://haszno.com/hu/allasok/kulso/631200) – Georgia · **81**
+- [IT Operations Specialist](https://haszno.com/hu/allasok/kulso/631310) – Georgia · **76**
+- [Client Operations Specialist](https://haszno.com/hu/allasok/kulso/631200) – Georgia · **76**
 
 ## Tether Operations Limited (1)
 

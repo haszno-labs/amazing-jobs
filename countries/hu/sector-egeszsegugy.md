@@ -36,9 +36,9 @@ Haszno Score: **76**/100
 
 ## Aranyalma Integralt Szocialis Intezmeny Fejer Varmegye (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Ápoló](https://haszno.com/hu/allasok/kulso/467541) – Polgardi · **65**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/467541) – Polgardi · **60**
 
 ## Atotal Insurtech Kft. (1)
 
@@ -218,9 +218,9 @@ Haszno Score: **76**/100
 
 ## Egis Pharmaceuticals PLC (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Körmend · **86**
+- [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Körmend · **88**
 
 ## Észak-Pesti Centrumkórház-Honvédkórház (2)
 
@@ -356,9 +356,9 @@ Haszno Score: **78**/100
 
 ## Jozsefvarosi Szent Kozma Egeszsegugyi (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Iskolaorvos](https://haszno.com/hu/allasok/kulso/484101) – Kozpont · **65**
+- [Iskolaorvos](https://haszno.com/hu/allasok/kulso/484101) – Kozpont · **60**
 
 ## Kazincbarcikai Kórház (4)
 
@@ -401,9 +401,9 @@ Haszno Score: **68**/100
 
 ## Lebenshilfe im Landkreis Verden e.V. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Sozialpädagogischer Assistent, Erzieher oder Heilerziehungspfleger (m/w/d)](https://haszno.com/hu/allasok/kulso/457483) – Hungary · **58**
+- [Sozialpädagogischer Assistent, Erzieher oder Heilerziehungspfleger (m/w/d)](https://haszno.com/hu/allasok/kulso/457483) – Hungary · **53**
 
 ## Lifelancer (1)
 
@@ -413,9 +413,9 @@ Haszno Score: **76**/100
 
 ## Lsm Empatia Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Hungary · **70**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Hungary · **65**
 
 ## Mach Karriere als Mensch\_Faire une carrière empreinte d'humanité\_Fai una carriera piena di umanità (1)
 
@@ -503,25 +503,25 @@ Haszno Score: **63**/100
 
 ## Nemzeti Dializis (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Ápoló](https://haszno.com/hu/allasok/kulso/484128) – Kozpont · **65**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/484128) – Kozpont · **60**
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Gyógyszerengedélyezési referens](https://haszno.com/hu/allasok/kulso/375385) – Budapest · **80**
+- [Gyógyszerengedélyezési referens](https://haszno.com/hu/allasok/kulso/375385) – Budapest · **75**
 
 ## Oroshazi Dr Laszlo Elek Kórház és Rendelointezet (5)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Belgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/484142) – Orosháza · **78**
-- [SBO orvos, szakorvos](https://haszno.com/hu/allasok/kulso/484141) – Orosháza · **78**
-- [Kardiológus szakorvos](https://haszno.com/hu/allasok/kulso/484140) – Orosháza · **78**
-- [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/484139) – Orosháza · **78**
-- [Neurológus szakorvos](https://haszno.com/hu/allasok/kulso/484138) – Orosháza · **78**
+- [Belgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/484142) – Orosháza · **73**
+- [SBO orvos, szakorvos](https://haszno.com/hu/allasok/kulso/484141) – Orosháza · **73**
+- [Kardiológus szakorvos](https://haszno.com/hu/allasok/kulso/484140) – Orosháza · **73**
+- [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/484139) – Orosháza · **73**
+- [Neurológus szakorvos](https://haszno.com/hu/allasok/kulso/484138) – Orosháza · **73**
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 
@@ -640,9 +640,9 @@ Haszno Score: **80**/100
 
 ## Szent Borbala Otthon Nonprofit Kozhasznu Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Komlo · **78**
+- [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Komlo · **73**
 
 ## Szent Damjan Gorogkatolikus Kórház (4)
 
@@ -679,10 +679,10 @@ Haszno Score: **77**/100
 
 ## Teva (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
 - [Orvoslátogató (Veszprém és Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641820) – Veszprém · **65**
-- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/619638) – Hungary · **65**
+- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/619638) – Hungary · **60**
 
 ## Thermo Fisher Scientific (1)
 

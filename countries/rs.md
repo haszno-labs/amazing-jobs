@@ -1,13 +1,14 @@
 # Serbia – Szerbia
 
-1,874 open jobs · 1,139 companies · Haszno Score 60/100 · 🆕 2 new in 24 h
+1,879 open jobs · 1,141 companies · Haszno Score 60/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Viša medicinska sestra/tehničar UKC...](https://haszno.com/hu/allasok/kulso/729612) – Partners &amp; Orka d.o.o. – Serbia · remote · **64** · 🆕
+- [Industrial Business Controller](https://haszno.com/hu/allasok/kulso/729611) – Streit Nova d.o.o. – Stara Pazova · **62** · 🆕
 - [Python Engineer – Data &amp; ML Pipelines](https://haszno.com/hu/allasok/kulso/697347) – BlueGrid D.O.O. – Serbia · **70** · 🆕
-- [AI Solutions Engineer - Agents &amp; Automation](https://haszno.com/hu/allasok/kulso/689803) – HeadQuarters – Serbia · **75** · 🆕
 
 ## 3M STR (1)
 
@@ -317,9 +318,9 @@ Haszno Score: **54**/100
 
 ## Alimentiv (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Sr Clinical Research Associate (Serbia)](https://haszno.com/hu/allasok/kulso/422670) – Serbia · remote · **71**
+- [Sr Clinical Research Associate (Serbia)](https://haszno.com/hu/allasok/kulso/422670) – Serbia · remote · **68**
 
 ## All - Truck d.o.o. (1)
 
@@ -2855,7 +2856,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **75**/100
 
-- [AI Solutions Engineer - Agents &amp; Automation](https://haszno.com/hu/allasok/kulso/689803) – Serbia · **75** · 🆕
+- [AI Solutions Engineer - Agents &amp; Automation](https://haszno.com/hu/allasok/kulso/689803) – Serbia · **75**
 
 ## Hemofarm a.d. (8)
 
@@ -4958,10 +4959,11 @@ Haszno Score: **57**/100
 
 - [Noćni čuvar na gradilištu](https://haszno.com/hu/allasok/kulso/544771) – Beograd · **57**
 
-## Partners &amp; Orka d.o.o. (45)
+## Partners &amp; Orka d.o.o. (46)
 
 Haszno Score: **63**/100
 
+- [Viša medicinska sestra/tehničar UKC...](https://haszno.com/hu/allasok/kulso/729612) – Serbia · remote · **64** · 🆕
 - [Agent korisničke podrške za nemački jezik...](https://haszno.com/hu/allasok/kulso/687827) – Beograd · **64**
 - [Cevar - monter (Slovenija - Austrija)](https://haszno.com/hu/allasok/kulso/687815) – Serbia · remote · **64**
 - [Električar jake struje (Slovenija -...](https://haszno.com/hu/allasok/kulso/687813) – Serbia · remote · **64**
@@ -5769,11 +5771,12 @@ Haszno Score: **57**/100
 
 - [Projektant – razvojnik](https://haszno.com/hu/allasok/kulso/553486) – Serbia · remote · **57**
 
-## Repro Market d.o.o. (1)
+## Repro Market d.o.o. (2)
 
-Haszno Score: **57**/100
+Haszno Score: **61**/100
 
-- [Računovođa - pomoćnik knjigovođe](https://haszno.com/hu/allasok/kulso/546848) – Beograd · **57**
+- [Vozač](https://haszno.com/hu/allasok/kulso/729608) – Beograd · **62**
+- [Računovođa - pomoćnik knjigovođe](https://haszno.com/hu/allasok/kulso/546848) – Beograd · **60**
 
 ## Restoran Durmitor (1)
 
@@ -6264,6 +6267,12 @@ Haszno Score: **54**/100
 
 - [Medical Representative / Medicinski...](https://haszno.com/hu/allasok/kulso/560244) – Beograd · **54**
 
+## Smile Moment (1)
+
+Haszno Score: **59**/100
+
+- [Stomatološki tehničar/sestra](https://haszno.com/hu/allasok/kulso/729609) – Beograd · **59**
+
 ## Smurfit Westrock d.o.o. (2)
 
 Haszno Score: **60**/100
@@ -6502,11 +6511,12 @@ Haszno Score: **57**/100
 
 - [Tehničar na proceni pri otkupu i prodaji...](https://haszno.com/hu/allasok/kulso/543201) – Gornji Milanovac · **57**
 
-## Streit Nova d.o.o. (1)
+## Streit Nova d.o.o. (2)
 
-Haszno Score: **57**/100
+Haszno Score: **61**/100
 
-- [Higijeničar/ka](https://haszno.com/hu/allasok/kulso/544343) – Stara Pazova · **57**
+- [Industrial Business Controller](https://haszno.com/hu/allasok/kulso/729611) – Stara Pazova · **62** · 🆕
+- [Higijeničar/ka](https://haszno.com/hu/allasok/kulso/544343) – Stara Pazova · **60**
 
 ## Stridon group d.o.o. (1)
 
@@ -7525,6 +7535,12 @@ Haszno Score: **61**/100
 - [Administration Specialist (Carrier Setup...](https://haszno.com/hu/allasok/kulso/633562) – Serbia · remote · **62**
 - [Track &amp; Trace Operator](https://haszno.com/hu/allasok/kulso/605991) – Beograd · **62**
 - [Regulatory Systems Specialist (USA...](https://haszno.com/hu/allasok/kulso/543652) – Serbia · remote · **60**
+
+## Zere -Zemax d.o.o. (1)
+
+Haszno Score: **59**/100
+
+- [Šef Gradilišta](https://haszno.com/hu/allasok/kulso/729610) – Beograd · **59**
 
 ## ZG Lighting SRB d.o.o. (1)
 

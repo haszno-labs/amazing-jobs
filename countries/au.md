@@ -1,17 +1,14 @@
 # Australia – Ausztrália
 
-94 open jobs · 67 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+94 open jobs · 67 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Jamf – Australia · remote · **78** · 🆕
 - [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Deloitte – Brisbane, Queensland, Australia · **76** · 🆕
 - [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/706479) – Zscaler – Australia · remote · **85** · 🆕
-- [Business Development Representative, Australia](https://haszno.com/hu/allasok/kulso/696326) – GitLab – Australia · remote · **83** · 🆕
-- [Territory Manager (Bundaberg)](https://haszno.com/hu/allasok/kulso/696340) – Halter – Australia · remote · **76** · 🆕
-- [Territory Manager (Charleville)](https://haszno.com/hu/allasok/kulso/696341) – Halter – Australia · remote · **76** · 🆕
 
 ## Actian (1)
 
@@ -77,9 +74,9 @@ Haszno Score: **65**/100
 
 ## Axon (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Site Reliability Engineer (Australia, Remote)](https://haszno.com/hu/allasok/kulso/533426) – Australia · remote · **77**
+- [Site Reliability Engineer (Australia, Remote)](https://haszno.com/hu/allasok/kulso/533426) – Australia · remote · **75**
 
 ## BJAK (5)
 
@@ -186,17 +183,17 @@ Haszno Score: **65**/100
 
 ## Framestore (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [FX TD - Short Term](https://haszno.com/hu/allasok/kulso/485433) – Australia · **65**
+- [FX TD - Short Term](https://haszno.com/hu/allasok/kulso/485433) – Australia · **60**
 
 ## GitLab (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Business Development Representative, Australia](https://haszno.com/hu/allasok/kulso/696326) – Australia · remote · **83** · 🆕
-- [Customer Success Architect, Australia](https://haszno.com/hu/allasok/kulso/533429) – Australia · remote · **76**
-- [Strategic Enterprise Account Executive (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/533427) – Australia · remote · **78**
+- [Business Development Representative, Australia](https://haszno.com/hu/allasok/kulso/696326) – Australia · remote · **83**
+- [Customer Success Architect, Australia](https://haszno.com/hu/allasok/kulso/533429) – Australia · remote · **74**
+- [Strategic Enterprise Account Executive (Sydney or Melbourne)](https://haszno.com/hu/allasok/kulso/533427) – Australia · remote · **76**
 
 ## Grondia (CampOne GmbH) (1)
 
@@ -208,8 +205,8 @@ Haszno Score: **81**/100
 
 Haszno Score: **76**/100
 
-- [Territory Manager (Charleville)](https://haszno.com/hu/allasok/kulso/696341) – Australia · remote · **76** · 🆕
-- [Territory Manager (Bundaberg)](https://haszno.com/hu/allasok/kulso/696340) – Australia · remote · **76** · 🆕
+- [Territory Manager (Charleville)](https://haszno.com/hu/allasok/kulso/696341) – Australia · remote · **76**
+- [Territory Manager (Bundaberg)](https://haszno.com/hu/allasok/kulso/696340) – Australia · remote · **76**
 - [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Australia · remote · **76**
 - [Territory Manager (Taroom)](https://haszno.com/hu/allasok/kulso/670303) – Australia · remote · **76**
 
@@ -262,9 +259,9 @@ Haszno Score: **77**/100
 
 ## LINC Education (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – Australia · **73**
+- [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – Australia · **68**
 - [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – Australia · **68**
 
 ## MedHealth (1)

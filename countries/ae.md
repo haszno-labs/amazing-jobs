@@ -1,13 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-31 open jobs · 28 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+31 open jobs · 28 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Forward Deployed Engineer - Curveglass](https://haszno.com/hu/allasok/kulso/706495) – AE Studio – United Arab Emirates · remote · **82** · 🆕
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/696345) – Kong Inc. – United Arab Emirates · remote · **88** · 🆕
 
 ## AE Studio (1)
 
@@ -85,9 +84,9 @@ Haszno Score: **74**/100
 
 ## Duncan &amp; Ross (2)
 
-Haszno Score: **56**/100
+Haszno Score: **53**/100
 
-- [SECURITY ENGINEER - CLOUD NATIVE (RUN &amp; MAINTAIN)](https://haszno.com/hu/allasok/kulso/485606) – United Arab Emirates · **58**
+- [SECURITY ENGINEER - CLOUD NATIVE (RUN &amp; MAINTAIN)](https://haszno.com/hu/allasok/kulso/485606) – United Arab Emirates · **53**
 - [SECURITY ARCHITECT - CLOUD NATIVE (CILIUM/ISOVALENT)](https://haszno.com/hu/allasok/kulso/481336) – United Arab Emirates · **53**
 
 ## Emirates Airlines (1)
@@ -116,9 +115,9 @@ Haszno Score: **80**/100
 
 ## ExtraHop Networks (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/631180) – United Arab Emirates · **70**
+- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/631180) – United Arab Emirates · **65**
 
 ## GE Vernova (1)
 
@@ -136,7 +135,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **88**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/696345) – United Arab Emirates · remote · **88** · 🆕
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/696345) – United Arab Emirates · remote · **88**
 
 ## Lloyds Ventures (1)
 
@@ -170,9 +169,9 @@ Haszno Score: **76**/100
 
 ## Tether Operations Limited (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Senior Compliance Specialist (Regulatory Compliance)](https://haszno.com/hu/allasok/kulso/485516) – United Arab Emirates · **81**
+- [Senior Compliance Specialist (Regulatory Compliance)](https://haszno.com/hu/allasok/kulso/485516) – United Arab Emirates · **76**
 
 ## Tufin (1)
 

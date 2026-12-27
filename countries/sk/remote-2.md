@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,400 open jobs · 1,255 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
+3,401 open jobs · 1,256 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -8,11 +8,41 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 [1](remote.md) · **2**
 
-## VALD (1)
+## Uptech Solution PTE Ltd (1)
+
+Haszno Score: **83**/100
+
+- [Sales Specialist](https://haszno.com/hu/allasok/kulso/484460) – remote · **83**
+
+## Usobi (1)
+
+Haszno Score: **71**/100
+
+- [Business Development Officer (High-Risk)](https://haszno.com/hu/allasok/kulso/425788) – remote · **71**
+
+## UTILITY PARTNERS GmbH (1)
+
+Haszno Score: **76**/100
+
+- [Consultant (m/w/d) Smart Metering](https://haszno.com/hu/allasok/kulso/2688) – remote · **76**
+
+## Utopia Co-Living (1)
+
+Haszno Score: **78**/100
+
+- [Permissions manager](https://haszno.com/hu/allasok/kulso/334892) – remote · **78**
+
+## uvation (1)
 
 Haszno Score: **73**/100
 
-- [Technical Support Representative](https://haszno.com/hu/allasok/kulso/536625) – remote · **73**
+- [Corporate Legal Consultant / Attorney](https://haszno.com/hu/allasok/kulso/442712) – remote · **73**
+
+## VALD (1)
+
+Haszno Score: **71**/100
+
+- [Technical Support Representative](https://haszno.com/hu/allasok/kulso/536625) – remote · **71**
 
 ## Valdera (2)
 
@@ -168,9 +198,9 @@ Haszno Score: **70**/100
 
 ## Versus Trade (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [SMM &amp; Community Specialist](https://haszno.com/hu/allasok/kulso/327564) – remote · **74**
+- [SMM &amp; Community Specialist](https://haszno.com/hu/allasok/kulso/327564) – remote · **69**
 
 ## Vertex Inc. (1)
 
@@ -262,11 +292,11 @@ Haszno Score: **75**/100
 
 ## Victoria Metrics Inc (6)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Senior Solution Engineer (Observability &amp; Linux, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/677181) – remote · **93**
 - [Senior Solution Engineer (Observability, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/639672) – remote · **93**
-- [Cloud &amp; Strategic Partnerships Manager (EMEA, Remote)](https://haszno.com/hu/allasok/kulso/423490) – remote · **87**
+- [Cloud &amp; Strategic Partnerships Manager (EMEA, Remote)](https://haszno.com/hu/allasok/kulso/423490) – remote · **84**
 - [Software Engineer - VictoriaTraces Team (Remote, EMEA/APAC)](https://haszno.com/hu/allasok/kulso/243452) – remote · **84**
 - [Revenue Operations Lead (EMEA, Remote)](https://haszno.com/hu/allasok/kulso/191208) – remote · **82**
 - [Senior Enterprise Account Executive (Remote, EMEA)](https://haszno.com/hu/allasok/kulso/2286) – remote · **80**
@@ -306,9 +336,9 @@ Haszno Score: **75**/100
 
 ## Virtuozzo (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Senior Product Manager, New Services](https://haszno.com/hu/allasok/kulso/419887) – remote · **76**
+- [Senior Product Manager, New Services](https://haszno.com/hu/allasok/kulso/419887) – remote · **73**
 - [Procurement Lead](https://haszno.com/hu/allasok/kulso/305330) – remote · **71**
 
 ## VMRay (4)
@@ -397,10 +427,10 @@ Haszno Score: **83**/100
 
 ## Wavelength Network (2)
 
-Haszno Score: **72**/100
+Haszno Score: **65**/100
 
-- [Freelance Media &amp; Sports Lawyer](https://haszno.com/hu/allasok/kulso/436249) – remote · **71**
-- [Freelance Paralegal (Media &amp; IP)](https://haszno.com/hu/allasok/kulso/178615) – remote · **73**
+- [Freelance Media &amp; Sports Lawyer](https://haszno.com/hu/allasok/kulso/436249) – remote · **66**
+- [Freelance Paralegal (Media &amp; IP)](https://haszno.com/hu/allasok/kulso/178615) – remote · **64**
 
 ## Wayflyer (4)
 
@@ -543,7 +573,7 @@ Haszno Score: **69**/100
 
 ## WIRE IT (20)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/677190) – remote · **81**
 - [SAP R2R IT Demand](https://haszno.com/hu/allasok/kulso/650376) – remote · **83**
@@ -551,7 +581,7 @@ Haszno Score: **78**/100
 - [Network Deployment &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/567840) – remote · **81**
 - [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/551694) – remote · **81**
 - [Market Services Customer Technical Project Manager](https://haszno.com/hu/allasok/kulso/538196) – remote · **83**
-- [Senior PHP Symfony Developer](https://haszno.com/hu/allasok/kulso/531870) – remote · **83**
+- [Senior PHP Symfony Developer](https://haszno.com/hu/allasok/kulso/531870) – remote · **76**
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/403577) – remote · **78**
 - [Subscriber Management - Integration Engineer](https://haszno.com/hu/allasok/kulso/394059) – remote · **78**
 - [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/394057) – remote · **73**
@@ -582,10 +612,10 @@ Haszno Score: **72**/100
 
 ## Wolcen Studio (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Senior Lighting Artist](https://haszno.com/hu/allasok/kulso/427753) – remote · **76**
-- [Creator Relations Manager](https://haszno.com/hu/allasok/kulso/419883) – remote · **76**
+- [Creator Relations Manager](https://haszno.com/hu/allasok/kulso/419883) – remote · **73**
 - [Generalist Environment Artist](https://haszno.com/hu/allasok/kulso/411926) – remote · **75**
 
 ## Woloyem (1)
@@ -644,9 +674,9 @@ Haszno Score: **76**/100
 
 ## World Organization of the Scout Movement (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Officer, Project Management and Membership Development (maternity cover)](https://haszno.com/hu/allasok/kulso/536256) – remote · **73**
+- [Officer, Project Management and Membership Development (maternity cover)](https://haszno.com/hu/allasok/kulso/536256) – remote · **71**
 
 ## Worldwide Clinical Trials (6)
 
@@ -780,12 +810,12 @@ Haszno Score: **74**/100
 
 ## Yourhosting (4)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Medior DevOps Engineer](https://haszno.com/hu/allasok/kulso/536389) – remote · **74**
-- [Technisch Support Medewerker](https://haszno.com/hu/allasok/kulso/535841) – remote · **74**
-- [Klantenservice medewerker ICT](https://haszno.com/hu/allasok/kulso/535370) – remote · **74**
-- [Technische Klantenservice medewerker](https://haszno.com/hu/allasok/kulso/534674) – remote · **74**
+- [Medior DevOps Engineer](https://haszno.com/hu/allasok/kulso/536389) – remote · **72**
+- [Technisch Support Medewerker](https://haszno.com/hu/allasok/kulso/535841) – remote · **72**
+- [Klantenservice medewerker ICT](https://haszno.com/hu/allasok/kulso/535370) – remote · **72**
+- [Technische Klantenservice medewerker](https://haszno.com/hu/allasok/kulso/534674) – remote · **72**
 
 ## Yousign (1)
 
@@ -804,10 +834,10 @@ Haszno Score: **72**/100
 
 ## Zabota LLC (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
 - [Creative Strategist](https://haszno.com/hu/allasok/kulso/266759) – remote · **86**
-- [Creative Graphic Designer](https://haszno.com/hu/allasok/kulso/208509) – remote · **81**
+- [Creative Graphic Designer](https://haszno.com/hu/allasok/kulso/208509) – remote · **76**
 
 ## Zact (2)
 

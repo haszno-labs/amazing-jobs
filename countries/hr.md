@@ -1,6 +1,6 @@
 # Croatia – Horvátország
 
-10 open jobs · 9 companies · Haszno Score 69/100
+10 open jobs · 9 companies · Haszno Score 68/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **70**/100
 
 ## Leggett &amp; Platt (2)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Senior Business Analyst - Supply Chain (REMOTE, Other/Not Applicable, HR)](https://haszno.com/hu/allasok/kulso/485425) – Croatia · **70**
+- [Senior Business Analyst - Supply Chain (REMOTE, Other/Not Applicable, HR)](https://haszno.com/hu/allasok/kulso/485425) – Croatia · **65**
 - [Senior Business Analyst - Finance (REMOTE, Other/Not Applicable, HR)](https://haszno.com/hu/allasok/kulso/481289) – Croatia · **65**
 
 ## Mindrift (1)
@@ -37,9 +37,9 @@ Haszno Score: **68**/100
 
 ## Productive Playhouse (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Croatian Language Project Contributor](https://haszno.com/hu/allasok/kulso/533900) – Croatia · **72**
+- [Croatian Language Project Contributor](https://haszno.com/hu/allasok/kulso/533900) – Croatia · **70**
 
 ## SALAX, D.O.O. (1)
 

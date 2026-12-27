@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-11,921 open jobs · 2,614 companies · Haszno Score 74/100 · 🆕 130 new in 24 h
+11,929 open jobs · 2,616 companies · Haszno Score 74/100 · 🆕 132 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2334,10 +2334,11 @@ Haszno Score: **64**/100
 
 - [Arbetsledare](https://haszno.com/hu/allasok/kulso/575633) – Örnsköldsvik · **64**
 
-## PIPERS AB (1)
+## PIPERS AB (2)
 
-Haszno Score: **68**/100
+Haszno Score: **72**/100
 
+- [Expressarbetare till Pipers AB](https://haszno.com/hu/allasok/kulso/733637) – Stockholm · **76** · 🆕
 - [Expressarbetare till Pipers AB](https://haszno.com/hu/allasok/kulso/574185) – Stockholm · **68**
 
 ## Piteå kommun (10)
@@ -4995,6 +4996,13 @@ Haszno Score: **77**/100
 
 - [Personlig assistent sökes till glad 17 årig kille](https://haszno.com/hu/allasok/kulso/587010) – Norrköping · **77**
 
+## Safaro Transport AB (2)
+
+Haszno Score: **76**/100
+
+- [Taxiförare sökes till Safaro Transport AB](https://haszno.com/hu/allasok/kulso/723831) – Göteborg · **76** · 🆕
+- [Taxiförare sökes Timanställning vid behov (Uber &amp; Bolt)](https://haszno.com/hu/allasok/kulso/723830) – Göteborg · **76** · 🆕
+
 ## Safemind (1)
 
 Haszno Score: **62**/100
@@ -6126,19 +6134,3 @@ Haszno Score: **78**/100
 
 - [IT-ansvarig till Smart Parkering med placeringsort Stockholm](https://haszno.com/hu/allasok/kulso/615473) – Botkyrka · **80**
 - [Kundservicemedarbetare sökes till Smart Parkering i Stockholm](https://haszno.com/hu/allasok/kulso/580551) – Botkyrka · **75**
-
-## Smartare Rekrytering \@ Sverige AB (3)
-
-Haszno Score: **80**/100
-
-- [Tandläkare till ÖKKCs specialisttandvårdsklinik](https://haszno.com/hu/allasok/kulso/638908) – Örebro · **80**
-- [Tandhygienist till ÖKKCs specialisttandvårdsklinik](https://haszno.com/hu/allasok/kulso/638905) – Örebro · **80**
-- [Erfaren miljökonsult i Stockholm](https://haszno.com/hu/allasok/kulso/638902) – Stockholm · **80**
-
-## Smedjebackens kommun (3)
-
-Haszno Score: **66**/100
-
-- [Sommarvikarier till Omsorgen](https://haszno.com/hu/allasok/kulso/701604) – Smedjebacken · **67**
-- [Familjebehandlare](https://haszno.com/hu/allasok/kulso/542329) – Smedjebacken · **65**
-- [Förskollärare till Fridhems förskola](https://haszno.com/hu/allasok/kulso/542232) – Smedjebacken · **65**

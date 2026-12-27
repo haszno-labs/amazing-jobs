@@ -17,9 +17,9 @@ Haszno Score: **75**/100
 
 ## CommIT (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Backend Developer](https://haszno.com/hu/allasok/kulso/485544) – Armenia · **70**
+- [Senior Backend Developer](https://haszno.com/hu/allasok/kulso/485544) – Armenia · **65**
 
 ## ContactLink Solutions (1)
 

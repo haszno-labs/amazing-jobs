@@ -1,15 +1,14 @@
 # Belgium
 
-247 open jobs · 41 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+249 open jobs · 41 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/723829) – Elia Group – Belgia · **76** · 🆕
+- [Technical Product Owner](https://haszno.com/hu/allasok/kulso/729607) – Elia Group – Belgia · **76** · 🆕
 - [Key Account Manager - Northern Africa](https://haszno.com/hu/allasok/kulso/707546) – eCarsTrade – Belgium · **78** · 🆕
-- [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Sopra Steria – Belgium · **77** · 🆕
-- [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Ping Identity – Belgium · remote · **82** · 🆕
-- [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Elia Group – Belgia · **76** · 🆕
 
 ## AB InBev (12)
 
@@ -122,11 +121,13 @@ Haszno Score: **65**/100
 
 - [Traducteurs Spécialisés dans la Traduction Institutionnelle](https://haszno.com/hu/allasok/kulso/469036) – Belgium · **65**
 
-## Elia Group (16)
+## Elia Group (18)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
-- [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Belgia · **76** · 🆕
+- [Technical Product Owner](https://haszno.com/hu/allasok/kulso/729607) – Belgia · **76** · 🆕
+- [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/723829) – Belgia · **76** · 🆕
+- [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Belgia · **76**
 - [Demand &amp; Configuration Expert](https://haszno.com/hu/allasok/kulso/683095) – Belgia · **76**
 - [Product Manager Grid Connection Methodology](https://haszno.com/hu/allasok/kulso/683082) – Belgia · **76**
 - [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/622089) – Belgia · **71**
@@ -163,9 +164,9 @@ Haszno Score: **77**/100
 
 ## Fusion Consulting (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631185) – Belgium · **77**
+- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631185) – Belgium · **72**
 
 ## GE Vernova (1)
 
@@ -175,9 +176,9 @@ Haszno Score: **70**/100
 
 ## Horizon3.ai (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Enterprise Account Executive, Belgium](https://haszno.com/hu/allasok/kulso/422653) – Belgium · remote · **70**
+- [Enterprise Account Executive, Belgium](https://haszno.com/hu/allasok/kulso/422653) – Belgium · remote · **67**
 
 ## imec (1)
 
@@ -243,9 +244,9 @@ Haszno Score: **73**/100
 
 ## KPMG Australia (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [IN\|KDN KRC\|Belgium \|Senior – Non FS – BLR](https://haszno.com/hu/allasok/kulso/631362) – Belgium · **70**
+- [IN\|KDN KRC\|Belgium \|Senior – Non FS – BLR](https://haszno.com/hu/allasok/kulso/631362) – Belgium · **65**
 
 ## MMbau SK, s. r. o. (1)
 
@@ -276,7 +277,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **82**/100
 
-- [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Belgium · remote · **82** · 🆕
+- [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Belgium · remote · **82**
 
 ## Plasmidsaurus (1)
 
@@ -378,7 +379,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Belgium · **77** · 🆕
+- [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Belgium · **77**
 
 ## Syensqo (6)
 

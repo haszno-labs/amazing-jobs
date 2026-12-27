@@ -1,6 +1,6 @@
 # Hatvan · Hungary – Magyarország
 
-34 open jobs · 10 companies · Haszno Score 83/100
+34 open jobs · 10 companies · Haszno Score 82/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -78,9 +78,9 @@ Haszno Score: **78**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
-- [Toborzó](https://haszno.com/hu/allasok/kulso/178489) – Hatvan · **78**
+- [Toborzó](https://haszno.com/hu/allasok/kulso/178489) – Hatvan · **74**
 
 ## wherewework Jobs (1)
 

@@ -1,15 +1,14 @@
 # Bulgaria – Bulgária
 
-1,255 open jobs · 452 companies · Haszno Score 58/100 · 🆕 4 new in 24 h
+1,255 open jobs · 452 companies · Haszno Score 58/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Mindrift – Bulgaria · **77** · 🆕
 - [DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/706235) – Smartsheet – Bulgaria · remote · **78** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Mindrift – Bulgaria · **77** · 🆕
-- [BG\_TEST\_Java Developer (m-f-d)](https://haszno.com/hu/allasok/kulso/689788) – Sopra Steria – Bulgaria · **77** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -36,9 +35,9 @@ Haszno Score: **61**/100
 
 ## Avenga (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Full Stack Developer (.NET &amp; React)](https://haszno.com/hu/allasok/kulso/485575) – Bulgaria · **70**
+- [Senior Full Stack Developer (.NET &amp; React)](https://haszno.com/hu/allasok/kulso/485575) – Bulgaria · **65**
 
 ## Ay-Packing GmbH (1)
 
@@ -439,7 +438,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [BG\_TEST\_Java Developer (m-f-d)](https://haszno.com/hu/allasok/kulso/689788) – Bulgaria · **77** · 🆕
+- [BG\_TEST\_Java Developer (m-f-d)](https://haszno.com/hu/allasok/kulso/689788) – Bulgaria · **77**
 
 ## SportsDirect.com Bulgaria EOOD (1)
 

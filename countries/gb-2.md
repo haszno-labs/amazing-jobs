@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,639 open jobs · 1,100 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
+4,640 open jobs · 1,101 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -641,7 +641,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Lead GTM Engineer](https://haszno.com/hu/allasok/kulso/689722) – United Kingdom · **78** · 🆕
+- [Lead GTM Engineer](https://haszno.com/hu/allasok/kulso/689722) – United Kingdom · **78**
 
 ## Salt Search (4)
 
@@ -657,7 +657,7 @@ Haszno Score: **77**/100
 Haszno Score: **75**/100
 
 - [Staff Engineer - Telematics](https://haszno.com/hu/allasok/kulso/706250) – United Kingdom · remote · **78** · 🆕
-- [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/696080) – United Kingdom · remote · **80** · 🆕
+- [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/696080) – United Kingdom · remote · **80**
 - [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **77**
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **77**
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – United Kingdom · **77**
@@ -909,9 +909,9 @@ Haszno Score: **74**/100
 
 ## SmartestEnergy (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Head of Sales](https://haszno.com/hu/allasok/kulso/485572) – United Kingdom · **65**
+- [Head of Sales](https://haszno.com/hu/allasok/kulso/485572) – United Kingdom · **60**
 
 ## Smartkarma (1)
 
@@ -1198,9 +1198,9 @@ Haszno Score: **83**/100
 
 ## Supabase (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Developer Relations Engineer (London, UK)](https://haszno.com/hu/allasok/kulso/533178) – United Kingdom · remote · **82**
+- [Developer Relations Engineer (London, UK)](https://haszno.com/hu/allasok/kulso/533178) – United Kingdom · remote · **80**
 
 ## Surecall Recruitment (1)
 
@@ -1246,10 +1246,10 @@ Haszno Score: **75**/100
 
 ## Swoogo (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/665662) – United Kingdom · remote · **76**
-- [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/631312) – United Kingdom · **73**
+- [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/631312) – United Kingdom · **68**
 
 ## Syneos Health India Private Limited (1)
 
@@ -1288,8 +1288,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [FDE](https://haszno.com/hu/allasok/kulso/688508) – United Kingdom · remote · **80** · 🆕
-- [Senior Solutions Engineer, Enterprise](https://haszno.com/hu/allasok/kulso/688507) – United Kingdom · remote · **82** · 🆕
+- [FDE](https://haszno.com/hu/allasok/kulso/688508) – United Kingdom · remote · **80**
+- [Senior Solutions Engineer, Enterprise](https://haszno.com/hu/allasok/kulso/688507) – United Kingdom · remote · **82**
 - [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620928) – United Kingdom · remote · **82**
 - [Enterprise Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620922) – United Kingdom · remote · **80**
 - [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/598435) – United Kingdom · **72**
@@ -1422,10 +1422,10 @@ Haszno Score: **73**/100
 
 ## Terac (2)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Power Grid Operators\: Review A Fictional Texas Grid Scenario](https://haszno.com/hu/allasok/kulso/631241) – United Kingdom · **77**
-- [Business Decision Makers\: Survey on B2B Payment Solutions](https://haszno.com/hu/allasok/kulso/485564) – United Kingdom · **70**
+- [Power Grid Operators\: Review A Fictional Texas Grid Scenario](https://haszno.com/hu/allasok/kulso/631241) – United Kingdom · **72**
+- [Business Decision Makers\: Survey on B2B Payment Solutions](https://haszno.com/hu/allasok/kulso/485564) – United Kingdom · **65**
 
 ## Terry Parris Associates Ltd (1)
 
@@ -1516,9 +1516,9 @@ Haszno Score: **75**/100
 
 ## The Config Team (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [SAP Production Planning (SAP PP) Specialist](https://haszno.com/hu/allasok/kulso/485497) – United Kingdom · **65**
+- [SAP Production Planning (SAP PP) Specialist](https://haszno.com/hu/allasok/kulso/485497) – United Kingdom · **60**
 
 ## The Curve Group (4)
 
@@ -1579,9 +1579,9 @@ Haszno Score: **75**/100
 
 ## The Growth Foundation (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Lead Creative Strategist](https://haszno.com/hu/allasok/kulso/631186) – United Kingdom · **70**
+- [Lead Creative Strategist](https://haszno.com/hu/allasok/kulso/631186) – United Kingdom · **65**
 
 ## The Hex Group (2)
 

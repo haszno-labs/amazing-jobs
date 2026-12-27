@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-21 open jobs · 17 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+21 open jobs · 17 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,9 +23,9 @@ Haszno Score: **70**/100
 
 ## BJAK (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Malaysia · **80**
+- [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Malaysia · **75**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Malaysia · **75**
 
 ## CONFIDENTIAL (1)
@@ -66,10 +66,10 @@ Haszno Score: **76**/100
 
 ## Productive Playhouse (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Bilingual Project Contributor (Malay / English)](https://haszno.com/hu/allasok/kulso/551595) – Malaysia · **72**
-- [Malay Language Project Contributor](https://haszno.com/hu/allasok/kulso/533838) – Malaysia · **72**
+- [Malay Language Project Contributor](https://haszno.com/hu/allasok/kulso/533838) – Malaysia · **70**
 
 ## Respond.io (1)
 

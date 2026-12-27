@@ -1,12 +1,8 @@
 # South Korea – Dél-Korea
 
-28 open jobs · 14 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+28 open jobs · 14 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/688742) – Welo Global – South Korea · remote · **81** · 🆕
 
 ## Aghanim (1)
 
@@ -16,14 +12,14 @@ Haszno Score: **80**/100
 
 ## BJAK (7)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
 - [Mobile UI Designer](https://haszno.com/hu/allasok/kulso/684014) – South Korea · remote · **76**
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631337) – South Korea · **80**
-- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/631333) – South Korea · **80**
-- [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/631330) – South Korea · **80**
-- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631289) – South Korea · **80**
-- [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/631266) – South Korea · **80**
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631337) – South Korea · **75**
+- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/631333) – South Korea · **75**
+- [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/631330) – South Korea · **75**
+- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631289) – South Korea · **75**
+- [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/631266) – South Korea · **75**
 - [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/626864) – South Korea · **75**
 
 ## Cohere (1)
@@ -98,10 +94,10 @@ Haszno Score: **70**/100
 
 ## Welo Global (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/688742) – South Korea · remote · **81** · 🆕
+- [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/688742) – South Korea · remote · **81**
 - [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/593035) – South Korea · **75**
 - [English to Korean Linguist &amp; Copy Editor for UI, Product &amp; Marketing Content](https://haszno.com/hu/allasok/kulso/508678) – South Korea · remote · **76**
 - [MSR Project - Korean Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508676) – South Korea · remote · **74**
-- [English to Korean Linguist &amp; Copy Editor for UI, Product &amp; Marketing Content](https://haszno.com/hu/allasok/kulso/485483) – South Korea · **73**
+- [English to Korean Linguist &amp; Copy Editor for UI, Product &amp; Marketing Content](https://haszno.com/hu/allasok/kulso/485483) – South Korea · **68**
