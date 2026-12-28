@@ -1,10 +1,10 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,485 open jobs · 964 companies · Haszno Score 73/100 · 🆕 45 new in 24 h
+2,490 open jobs · 965 companies · Haszno Score 73/100 · 🆕 50 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (50)
 
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/759458) – UNIQA 4WARD – Bratislava · remote · **75** · 🆕
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Canonical – Bratislava · remote · **79** · 🆕
@@ -12,6 +12,11 @@
 - [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Dalux – Bratislava · **73** · 🆕
 - [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
 - [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
+- [Skladník s VZV – Devínska Nová Ves - ubytovanie a doprava zabezpečená (p001)](https://haszno.com/hu/allasok/kulso/759500) – MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku – Bratislava · **86** · 🆕
+- [Kurič - údržbár (muž/žena)](https://haszno.com/hu/allasok/kulso/759499) – Centrum účelových zariadení – Drotárska cesta 46, Bratislava · **78** · 🆕
+- [Automechanik/Automechanička – Divízia autobusov](https://haszno.com/hu/allasok/kulso/759496) – Dopravný podnik Bratislava, akciová spoločnosť – Bratislava · **66** · 🆕
+- [Technik/technička BOZP](https://haszno.com/hu/allasok/kulso/759495) – Dopravný podnik Bratislava, akciová spoločnosť – Bratislava · **66** · 🆕
+- [Autoelektrikár/ka – divízia autobusov](https://haszno.com/hu/allasok/kulso/759494) – Dopravný podnik Bratislava, akciová spoločnosť – Bratislava · **66** · 🆕
 - [Pomôžte nám udržiavať SND čisté. Staňte sa súčasťou upratovacieho tímu Slovenského národného divadla.](https://haszno.com/hu/allasok/kulso/758096) – Slovenské národné divadlo – Pribinova 17, Bratislava · **76** · 🆕
 - [Projektant – pozemné alebo vodohospodárske stavby](https://haszno.com/hu/allasok/kulso/758095) – ČOVDESIGN, s.r.o. – Strojnícka, Bratislava · **79** · 🆕
 - [Zdravotnícky laborant/ka - laboratórium patologickej anatómie BA](https://haszno.com/hu/allasok/kulso/758086) – Unilabs Slovensko, s. r. o. – Bratislava · **76** · 🆕
@@ -41,12 +46,7 @@
 - [Vodič retraku s platným VZV preukazom na jednu zmenu v Bratislave! (Ref. č.\: 496829)](https://haszno.com/hu/allasok/kulso/753860) – PROPLUSCO spol. s r. o. – Bratislava · **78** · 🆕
 - [Predavač obsluhovaného úseku (M/Ž) TERNO Bratislava - Petržalka- Staňte sa súčasťou novej predajne na Jasovskej ulici](https://haszno.com/hu/allasok/kulso/753858) – TERNO real estate s.r.o. – Bratislava · **86** · 🆕
 - [Predavač obsluhovaného úseku (M/Ž) Terno Bratislava - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/753856) – TERNO real estate s.r.o. – Bratislava · **86** · 🆕
-- [Realitný maklér \| Realitná maklérka - aj začiatočník](https://haszno.com/hu/allasok/kulso/752479) – TODATI s. r. o. – Ševčenkova 34, Petržalka, Bratislava · **61** · 🆕
-- [Projektant/Technický architekt (m/ž) - program REVIT (Ref. č.\: A4646)](https://haszno.com/hu/allasok/kulso/752476) – Manuvia, a. s. – Bratislava · **78** · 🆕
-- [Skladník / vodič – sklad a rozvoz tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/752475) – Manuvia, a. s. – Bratislava · **78** · 🆕
-- [Riaditeľ/riaditeľka Zážitkového centra vedy AURELIUM](https://haszno.com/hu/allasok/kulso/752472) – CVTI SR – Bojnická, Bratislava · **80** · 🆕
-- [Skús niečo nové\: hľadáme kolegyne na oddelenie kontroly kvality výrobkov. Priemerná mzda 1330€/mesiac.](https://haszno.com/hu/allasok/kulso/752471) – INDEX NOSLUŠ s.r.o. – Agátová, Bratislava · **82** · 🆕
-- … 5 more, marked 🆕 in the company list (all parts)
+- … 10 more, marked 🆕 in the company list (all parts)
 
 ## 1 Click, s. r. o. (1)
 
@@ -1213,6 +1213,12 @@ Haszno Score: **66**/100
 
 - [Opatrovateľka/opatrovateľ](https://haszno.com/hu/allasok/kulso/582188) – Podbrezovská 28, Bratislava · **66**
 
+## Centrum účelových zariadení (1)
+
+Haszno Score: **78**/100
+
+- [Kurič - údržbár (muž/žena)](https://haszno.com/hu/allasok/kulso/759499) – Drotárska cesta 46, Bratislava · **78** · 🆕
+
 ## Čerpacie stanice OMV Slovensko (2)
 
 Haszno Score: **62**/100
@@ -1883,10 +1889,13 @@ Haszno Score: **67**/100
 - [Junior mzdový účtovník/Junior mzdová účtovníčka](https://haszno.com/hu/allasok/kulso/585660) – Bratislava · **67**
 - [Senior mzdový účtovník/Senior mzdová účtovníčka](https://haszno.com/hu/allasok/kulso/585325) – Bratislava · **67**
 
-## Dopravný podnik Bratislava, akciová spoločnosť (8)
+## Dopravný podnik Bratislava, akciová spoločnosť (11)
 
-Haszno Score: **63**/100
+Haszno Score: **64**/100
 
+- [Automechanik/Automechanička – Divízia autobusov](https://haszno.com/hu/allasok/kulso/759496) – Bratislava · **66** · 🆕
+- [Technik/technička BOZP](https://haszno.com/hu/allasok/kulso/759495) – Bratislava · **66** · 🆕
+- [Autoelektrikár/ka – divízia autobusov](https://haszno.com/hu/allasok/kulso/759494) – Bratislava · **66** · 🆕
 - [Staňte sa vodičom/vodičkou autobusu – vodičák sk. D zabezpečíme my](https://haszno.com/hu/allasok/kulso/607520) – Bratislava · **66**
 - [Autoelektrikár/ka – divízia autobusov](https://haszno.com/hu/allasok/kulso/590366) – Bratislava · **61**
 - [Automechanik/Automechanička – Divízia autobusov](https://haszno.com/hu/allasok/kulso/590365) – Bratislava · **61**
@@ -1916,10 +1925,10 @@ Haszno Score: **57**/100
 
 ## Dr. Martin - Zubná klinika (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Pediatrická sestra - detská poliklinika Dr. Martinko](https://haszno.com/hu/allasok/kulso/594456) – Zuzany Chalupovej, Bratislava · **65**
-- [Finančný kontrolór / Finančná kontrolórka](https://haszno.com/hu/allasok/kulso/591006) – Westend Gate, Dúbravská cesta, Karlova Ves, Bratislava · **69**
+- [Pediatrická sestra - detská poliklinika Dr. Martinko](https://haszno.com/hu/allasok/kulso/594456) – Zuzany Chalupovej, Bratislava · **67**
+- [Finančný kontrolór / Finančná kontrolórka](https://haszno.com/hu/allasok/kulso/591006) – Westend Gate, Dúbravská cesta, Karlova Ves, Bratislava · **71**
 
 ## DT LEGAL, s.r.o. (2)
 
@@ -3877,10 +3886,11 @@ Haszno Score: **69**/100
 
 - [Business Controller (m/ž)](https://haszno.com/hu/allasok/kulso/553899) – Bratislava · **69**
 
-## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (2)
+## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (3)
 
 Haszno Score: **86**/100
 
+- [Skladník s VZV – Devínska Nová Ves - ubytovanie a doprava zabezpečená (p001)](https://haszno.com/hu/allasok/kulso/759500) – Bratislava · **86** · 🆕
 - [Manipulant v sklade – Bratislava \| doprava a ubytovanie zabezpečené (p002)](https://haszno.com/hu/allasok/kulso/755471) – Bratislava · **86** · 🆕
 - [Stavbyvedúci / Senior technik TZB – Bratislava (p1094)](https://haszno.com/hu/allasok/kulso/633655) – Bratislava · **86**
 

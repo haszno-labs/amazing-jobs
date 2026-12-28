@@ -1,14 +1,14 @@
 # Székesfehérvár · Hungary – Magyarország
 
-80 open jobs · 55 companies · Haszno Score 78/100
+80 open jobs · 55 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## A Credit Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – Székesfehérvár · **81**
+- [Projektmenedzser/Projektvezető](https://haszno.com/hu/allasok/kulso/589035) – Székesfehérvár · **79**
 
 ## Agromilk Co. ltd. (1)
 
@@ -119,11 +119,11 @@ Haszno Score: **78**/100
 
 ## Howmet Aerospace (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **78**
 - [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **71**
-- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **74**
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **69**
 
 ## Howmet Kofem Kft. Shared Services (3)
 
@@ -159,9 +159,9 @@ Haszno Score: **83**/100
 
 ## Kfc (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Éttermi munkatárs - Székesfehérvár](https://haszno.com/hu/allasok/kulso/442295) – Székesfehérvár · **75**
+- [Éttermi munkatárs - Székesfehérvár](https://haszno.com/hu/allasok/kulso/442295) – Székesfehérvár · **72**
 
 ## Ki Takarit Kft. (1)
 
@@ -214,11 +214,11 @@ Haszno Score: **82**/100
 
 ## Norsk Hydro (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **82**
 - [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **82**
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **82**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **77**
 - [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **73**
 
 ## Ozon Kft. (2)

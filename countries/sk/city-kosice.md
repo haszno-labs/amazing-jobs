@@ -1,11 +1,12 @@
 # Košice · Slovakia – Szlovákia
 
-524 open jobs · 250 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+525 open jobs · 251 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Recepcia hotela – Guest Relations Specialist \| Hotel Dália Košice](https://haszno.com/hu/allasok/kulso/759490) – Eco-friendly Hotel Dália – Košice · **71** · 🆕
 - [Predavač/ka na úseku mäsa a mäsových výrobkov, Železiarenská 80, Košice - Šaca](https://haszno.com/hu/allasok/kulso/758094) – LABAŠ s.r.o. – Košice · **86** · 🆕
 - [Predavač/ka na úseku mäsa a mäsových výrobkov, Košice](https://haszno.com/hu/allasok/kulso/756862) – LABAŠ s.r.o. – Košice · **86** · 🆕
 - [Generálny riaditeľ Dopravného podniku mesta Košice, a.s.](https://haszno.com/hu/allasok/kulso/755473) – Mesto Košice – Košice · **72** · 🆕
@@ -481,6 +482,12 @@ Haszno Score: **68**/100
 Haszno Score: **77**/100
 
 - [Rozpočtár pozemných stavieb \| Košice (m/ž)](https://haszno.com/hu/allasok/kulso/594692) – Štúrova, Košice · **77**
+
+## Eco-friendly Hotel Dália (1)
+
+Haszno Score: **71**/100
+
+- [Recepcia hotela – Guest Relations Specialist \| Hotel Dália Košice](https://haszno.com/hu/allasok/kulso/759490) – Košice · **71** · 🆕
 
 ## EDYMAX Job Management a.s. (1)
 

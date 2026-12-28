@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Idomsoft Zrt. – Nyíregyháza · **81** · 🆕
+- [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – IdomSoft Zrt. – Nyíregyháza · **84** · 🆕
 
 ## Axpel Composite Hungary Kft. (2)
 
@@ -42,11 +42,11 @@ Haszno Score: **75**/100
 
 - [Raktáros-árukiadó](https://haszno.com/hu/allasok/kulso/426224) – Nyíregyháza · **75**
 
-## Idomsoft Zrt. (3)
+## IdomSoft Zrt. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Nyíregyháza · **81** · 🆕
+- [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Nyíregyháza · **84** · 🆕
 - [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/442427) – Nyíregyháza · **78**
 - [Létesítmény- és flottaüzemeltető](https://haszno.com/hu/allasok/kulso/292455) – Nyíregyháza · **73**
 

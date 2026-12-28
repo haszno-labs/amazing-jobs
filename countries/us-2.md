@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 371 new in 24 h
+9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 353 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -205,7 +205,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **69**/100
 
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/746663) – United States · remote · **69** · 🆕
+- [Senior Accountant](https://haszno.com/hu/allasok/kulso/746663) – United States · remote · **69**
 
 ## Eilers Farms Partnership (1)
 
@@ -3668,8 +3668,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **79**/100
 
-- [Candidate Experience Specialist, Contractor (AMER)](https://haszno.com/hu/allasok/kulso/746659) – United States · remote · **83** · 🆕
-- [Customer Success Architect](https://haszno.com/hu/allasok/kulso/746655) – United States · remote · **81** · 🆕
+- [Candidate Experience Specialist, Contractor (AMER)](https://haszno.com/hu/allasok/kulso/746659) – United States · remote · **83**
+- [Customer Success Architect](https://haszno.com/hu/allasok/kulso/746655) – United States · remote · **81**
 - [Commercial Account Executive, Financial Services - US Midwest](https://haszno.com/hu/allasok/kulso/679567) – United States · remote · **83**
 - [Commercial Account Executive - Mid-Market, East](https://haszno.com/hu/allasok/kulso/679562) – United States · remote · **83**
 - [Corporate Development Director](https://haszno.com/hu/allasok/kulso/679559) – United States · remote · **83**

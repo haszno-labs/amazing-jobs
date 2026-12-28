@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T15:11:54.611Z</updated>
+  <updated>2026-12-28T17:11:40.462Z</updated>
   <entry>
     <title>Office Account Manager – Futuro Invest</title>
     <id>https://haszno.com/hu/allasok/kulso/758072</id>
@@ -45,6 +45,14 @@
     <published>2026-12-28T08:15:33.000Z</published>
     <updated>2026-12-28T08:15:33.000Z</updated>
     <summary>remote · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Konstruktér - menší česká firma – ManpowerGroup s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/759479</id>
+    <link href="https://haszno.com/hu/allasok/kulso/759479"/>
+    <published>2026-12-28T00:00:00.000Z</published>
+    <updated>2026-12-28T00:00:00.000Z</updated>
+    <summary>Středočeský kraj · Haszno Score 84/100</summary>
   </entry>
   <entry>
     <title>Práca na doma cez sociálne siete aj pre mamičky na materskej, popri práci – Júlia Mikolášová</title>
@@ -397,13 +405,5 @@
     <published>2026-12-24T00:00:00.000Z</published>
     <updated>2026-12-28T10:11:40.129Z</updated>
     <summary>Jihočeský kraj · Haszno Score 84/100</summary>
-  </entry>
-  <entry>
-    <title>Specialista/specialistka kybernetické bezpečnosti – Solvertech</title>
-    <id>https://haszno.com/hu/allasok/kulso/638768</id>
-    <link href="https://haszno.com/hu/allasok/kulso/638768"/>
-    <published>2026-12-23T14:07:27.000Z</published>
-    <updated>2026-12-23T14:07:27.000Z</updated>
-    <summary>Zašová · Haszno Score 69/100</summary>
   </entry>
 </feed>

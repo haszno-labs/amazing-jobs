@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,655 open jobs
+1,657 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1683,7 +1683,7 @@
 - [Učiteľ/učiteľka chémie na SŠ](https://haszno.com/hu/allasok/kulso/579267) – Stredná odborná škola vinársko - ovocinárska – Modra · **62**
 - [Obchodný pracovník (ž/m) - Modra](https://haszno.com/hu/allasok/kulso/588046) – BILLA s.r.o. – Modra · **79**
 - [Senior Controller m/ž](https://haszno.com/hu/allasok/kulso/590460) – hameln rds s. r. o. – Modra · **71**
-- [Predavač/ka v obchode s potravinami - predajňa Modra, Pezinok](https://haszno.com/hu/allasok/kulso/592530) – Ko.Ma.Co-sk s.r.o. – Modra · **68**
+- [Predavač/ka v obchode s potravinami - predajňa Modra, Pezinok](https://haszno.com/hu/allasok/kulso/592530) – Ko.Ma.Co-sk s.r.o. – Modra · **71**
 - [Skladník/Skladníčka elektrotechnických súčiastok](https://haszno.com/hu/allasok/kulso/592350) – BITTNER AUDIO s.r.o. – Modra · **64**
 - [Hľadáme skúseného hlavného účtovníka pre stabilnú firmu](https://haszno.com/hu/allasok/kulso/585692) – H&amp;O Group – Modra · **65**
 - [Špecialista oddelenia (ž/m) - Modra](https://haszno.com/hu/allasok/kulso/594469) – BILLA s.r.o. – Modra · **75**
@@ -3210,8 +3210,9 @@
 - [Projektový manažér/ka Junior](https://haszno.com/hu/allasok/kulso/579157) – SKARTEK s.r.o. – Vlčkovce · **79**
 - [Asistent/tka v administratíve](https://haszno.com/hu/allasok/kulso/579153) – SKARTEK s.r.o. – Vlčkovce 474, Vlčkovce · **77**
 
-## Vlkanová (11)
+## Vlkanová (12)
 
+- [Zoraďovač/ka na CNC senior - 4000€](https://haszno.com/hu/allasok/kulso/759504) – GEVORKYAN, a.s. – Továrenská, Vlkanová · **84** · 🆕
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/633547) – Hanjoo Light Metal s. r. o. – Matuškova 48, Vlkanová · **74**
 - [Operátor/Operátorka odlievacích liniek - nízkotlakové odlievanie hliníka](https://haszno.com/hu/allasok/kulso/633546) – Hanjoo Light Metal s. r. o. – Vlkanová · **74**
 - [Elektromechanik/Elektromechanička výrobných zariadení](https://haszno.com/hu/allasok/kulso/633545) – Hanjoo Light Metal s. r. o. – Vlkanová · **74**
@@ -3222,7 +3223,7 @@
 - [Hľadáme do tímu Elektro - údržbára/údržbárku Vlkanová / 1400€ - 2200€](https://haszno.com/hu/allasok/kulso/575419) – ECS Slovensko s.r.o. – Vlkanová · **76**
 - [Majster/ka oddelenia balenie/práca na zmeny](https://haszno.com/hu/allasok/kulso/575379) – GEVORKYAN, a.s. – Továrenská, Vlkanová · **79**
 - [Operátor/ka výroby (rôzne oddelenia) - manipulant/ka s VZV](https://haszno.com/hu/allasok/kulso/595084) – GEVORKYAN, a.s. – Továrenská, Vlkanová · **70**
-- [Nastavovač/ka na lisoch (1800-2600€](https://haszno.com/hu/allasok/kulso/594791) – GEVORKYAN, a.s. – Továrenská, Vlkanová · **70**
+- [Nastavovač/ka na lisoch (1800-2600€](https://haszno.com/hu/allasok/kulso/594791) – GEVORKYAN, a.s. – Továrenská, Vlkanová · **75**
 
 ## Vrakuňa (2)
 
@@ -3421,6 +3422,10 @@
 ## Závadka nad Hronom (1)
 
 - [Kalkulant/Kalkulantka v strojárskej výrobe](https://haszno.com/hu/allasok/kulso/582413) – METICON, a.s. – Osloboditeľov 128, Závadka nad Hronom · **72**
+
+## Závod (1)
+
+- [Skladanie nábytku vo výrobe](https://haszno.com/hu/allasok/kulso/759498) – DAMONAX, s.r.o. – Závod · **77** · 🆕
 
 ## Zázrivá (1)
 

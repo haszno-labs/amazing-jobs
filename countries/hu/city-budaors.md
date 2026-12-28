@@ -70,10 +70,10 @@ Haszno Score: **77**/100
 
 ## Kfc (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Éttermi munkatárs - Budaörs Auchan](https://haszno.com/hu/allasok/kulso/442392) – Budaörs · **75**
-- [Éttermi munkatárs - Budaörs Tesco Autós Étterem](https://haszno.com/hu/allasok/kulso/442391) – Budaörs · **75**
+- [Éttermi munkatárs - Budaörs Auchan](https://haszno.com/hu/allasok/kulso/442392) – Budaörs · **72**
+- [Éttermi munkatárs - Budaörs Tesco Autós Étterem](https://haszno.com/hu/allasok/kulso/442391) – Budaörs · **72**
 
 ## Kontron Hungary (1)
 

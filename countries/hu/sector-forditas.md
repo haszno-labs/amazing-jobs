@@ -1,6 +1,6 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-43 open jobs · 23 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+43 open jobs · 23 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -48,9 +48,9 @@ Haszno Score: **81**/100
 
 ## foodora (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Vendor Operations Coordinator - Czech Speaker](https://haszno.com/hu/allasok/kulso/659359) – Budapest · **82**
+- [Vendor Operations Coordinator - Czech Speaker](https://haszno.com/hu/allasok/kulso/659359) – Budapest · **77**
 - [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/537763) – Hungary · **67**
 
 ## GE HealthCare (1)

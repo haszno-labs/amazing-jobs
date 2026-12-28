@@ -1,11 +1,12 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-128 open jobs · 82 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+129 open jobs · 83 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Recepcia hotela – Guest Relations Specialist \| Hotel Dália Košice](https://haszno.com/hu/allasok/kulso/759490) – Eco-friendly Hotel Dália – Košice · **71** · 🆕
 - [Front Office Agent in 4\* Park Inn by Radisson Danube Hotel (Full-time employment contract)](https://haszno.com/hu/allasok/kulso/756914) – Danube Hotel Operations s. r. o. – Park Inn by Radisson Danube Bratislava, Rybné námestie, Bratislava · **80** · 🆕
 - [Barista I MONDIEU](https://haszno.com/hu/allasok/kulso/755470) – Tucana Group s. r. o. – Bratislava · **72** · 🆕
 - [Barman/ka hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/755459) – SOREA, spol. s r.o. – Tatranská Lomnica, Vysoké Tatry · **78** · 🆕
@@ -123,6 +124,12 @@ Haszno Score: **68**/100
 Haszno Score: **61**/100
 
 - [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **61**
+
+## Eco-friendly Hotel Dália (1)
+
+Haszno Score: **71**/100
+
+- [Recepcia hotela – Guest Relations Specialist \| Hotel Dália Košice](https://haszno.com/hu/allasok/kulso/759490) – Košice · **71** · 🆕
 
 ## EUROHOTEL a.s. (1)
 

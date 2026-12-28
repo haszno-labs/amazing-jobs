@@ -43,9 +43,9 @@ Haszno Score: **73**/100
 
 ## Kfc (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Éttermi munkatárs - Érd](https://haszno.com/hu/allasok/kulso/442393) – Érd · **75**
+- [Éttermi munkatárs - Érd](https://haszno.com/hu/allasok/kulso/442393) – Érd · **72**
 
 ## Koncz Medikids Kft. (1)
 

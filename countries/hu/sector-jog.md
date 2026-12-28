@@ -272,9 +272,9 @@ Haszno Score: **77**/100
 
 ## Tmf Magyarország Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Senior Legal and Entity Management Officer](https://haszno.com/hu/allasok/kulso/450714) – Budapest · **81**
+- [Senior Legal and Entity Management Officer](https://haszno.com/hu/allasok/kulso/450714) – Budapest · **78**
 - [Legal and Entity Management Officer - GEM](https://haszno.com/hu/allasok/kulso/375354) – Budapest · **73**
 
 ## Unicredit Bank Zrt. (1)

@@ -1,11 +1,12 @@
 # Győr · Hungary – Magyarország
 
-70 open jobs · 50 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+71 open jobs · 51 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Application Engineer - Pulse Inverters (PWR) / HV Systems (m/f/d)](https://haszno.com/hu/allasok/kulso/760257) – SEGULA Technologies – Győr · **73** · 🆕
 - [Karbantartó](https://haszno.com/hu/allasok/kulso/750215) – Gyori Szakkepzesi Centrum – Győr · **83** · 🆕
 - [Plant Finance Leader](https://haszno.com/hu/allasok/kulso/754792) – Eaton – Győr · **80** · 🆕
 
@@ -81,10 +82,10 @@ Haszno Score: **75**/100
 
 ## Deutsche Bahn (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Pályázói adatbázis](https://haszno.com/hu/allasok/kulso/696501) – Győr · **74**
-- [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **78**
+- [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **73**
 
 ## DS Smith (1)
 
@@ -193,9 +194,9 @@ Haszno Score: **79**/100
 
 ## Kfc (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Éttermi munkatárs - Győr](https://haszno.com/hu/allasok/kulso/442309) – Győr · **75**
+- [Éttermi munkatárs - Győr](https://haszno.com/hu/allasok/kulso/442309) – Győr · **72**
 
 ## Kodano Kft. (1)
 
@@ -303,6 +304,12 @@ Haszno Score: **81**/100
 Haszno Score: **92**/100
 
 - [Gyakornok \| Karbantartás \| Műszaki terület](https://haszno.com/hu/allasok/kulso/635900) – Győr · **92**
+
+## SEGULA Technologies (1)
+
+Haszno Score: **73**/100
+
+- [Application Engineer - Pulse Inverters (PWR) / HV Systems (m/f/d)](https://haszno.com/hu/allasok/kulso/760257) – Győr · **73** · 🆕
 
 ## Teya (2)
 

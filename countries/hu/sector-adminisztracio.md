@@ -136,10 +136,10 @@ Haszno Score: **78**/100
 
 ## Bardi Auto Zrt. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Külkereskedelmi adminisztrátor](https://haszno.com/hu/allasok/kulso/609026) – Budapest · **82**
-- [Külkereskedelmi adminisztrátor(Budapest)](https://haszno.com/hu/allasok/kulso/589164) – Budapest · **85**
+- [Külkereskedelmi adminisztrátor](https://haszno.com/hu/allasok/kulso/609026) – Budapest · **77**
+- [Külkereskedelmi adminisztrátor(Budapest)](https://haszno.com/hu/allasok/kulso/589164) – Budapest · **83**
 - [HR Business Partner(Budapest)](https://haszno.com/hu/allasok/kulso/358256) – Budapest · **80**
 
 ## Bay Zoltan Kozhasznu Nonprofit Kft. (1)
@@ -297,9 +297,9 @@ Haszno Score: **83**/100
 
 ## Clutter (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Irattáros](https://haszno.com/hu/allasok/kulso/659326) – Gyál · **67**
+- [Irattáros](https://haszno.com/hu/allasok/kulso/659326) – Gyál · **62**
 
 ## Coloplast Hungary Kft. Tatabanya (1)
 
@@ -1063,7 +1063,7 @@ Haszno Score: **86**/100
 Haszno Score: **82**/100
 
 - [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/589049) – Budapest · **83**
-- [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/585209) – Budapest · **79**
+- [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/585209) – Budapest · **81**
 - [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/459137) – Budapest · **83**
 
 ## Nemzeti Közszolgálati Egyetem (1)

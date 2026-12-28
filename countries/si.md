@@ -1,11 +1,18 @@
 # Slovenia – Szlovénia
 
-1,041 open jobs · 146 companies · Haszno Score 62/100 · 🆕 33 new in 24 h
+1,048 open jobs · 146 companies · Haszno Score 62/100 · 🆕 40 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
 
+- [Vzdrževalec objektov in naprav (m/ž)](https://haszno.com/hu/allasok/kulso/759489) – Spar Slovenija d.o.o. – Osrednjeslovenska in Gorenjska regija · **66** · 🆕
+- [Prodajalec (m/ž) SPAR Kranj Zoisova](https://haszno.com/hu/allasok/kulso/759488) – Spar Slovenija d.o.o. – Kranj · **66** · 🆕
+- [Pakirec (m/ž)](https://haszno.com/hu/allasok/kulso/759487) – Hlebček d.o.o. – Pragersko · **66** · 🆕
+- [Pomočnik v sl](https://haszno.com/hu/allasok/kulso/759486) – Hlebček d.o.o. – Pragersko, Pragersko · **66** · 🆕
+- [Pomožna dela v slaščičarni (m/ž)](https://haszno.com/hu/allasok/kulso/759485) – Hlebček d.o.o. – Pragersko, Pragersko · **66** · 🆕
+- [Sestavljalec komponent m/ž/d](https://haszno.com/hu/allasok/kulso/759484) – Kariera d.o.o. – Savinjska · **66** · 🆕
+- [Voznik prodajalec (m/ž)](https://haszno.com/hu/allasok/kulso/759483) – Hlebček d.o.o. – Pragersko, terensko delo po vnaprej določenih terenih (predvsem območje podravske regije ) · **66** · 🆕
 - [Skladiščnik (m/ž)](https://haszno.com/hu/allasok/kulso/755523) – Lango d.o.o – Vodice - Vodice · **59** · 🆕
 - [Receptor (m/ž)](https://haszno.com/hu/allasok/kulso/755522) – Novo investicije d.o.o. – Ljubljana, Casino ADMIRAL Ljubljana Center · **64** · 🆕
 - [PRODAJALCI (m/ž) v Hipermarketu Rudnik](https://haszno.com/hu/allasok/kulso/755521) – Poslovni sistem Mercator d.o.o. – Ljubljana · **66** · 🆕
@@ -419,12 +426,16 @@ Haszno Score: **63**/100
 - [Natakar (m/ž)](https://haszno.com/hu/allasok/kulso/545910) – Kranjska Gora · **64**
 - [Kuhar (m/ž)](https://haszno.com/hu/allasok/kulso/545720) – Kranjska Gora · **64**
 
-## Hlebček d.o.o. (2)
+## Hlebček d.o.o. (6)
 
-Haszno Score: **59**/100
+Haszno Score: **64**/100
 
-- [Samostojni živilski tehnolog za pekarstvo (m/ž)](https://haszno.com/hu/allasok/kulso/549483) – Pragersko, Pragersko · **59**
-- [Pomočnik v pekarni (m/ž)](https://haszno.com/hu/allasok/kulso/548347) – Pragersko, Pragersko · **59**
+- [Pakirec (m/ž)](https://haszno.com/hu/allasok/kulso/759487) – Pragersko · **66** · 🆕
+- [Pomočnik v sl](https://haszno.com/hu/allasok/kulso/759486) – Pragersko, Pragersko · **66** · 🆕
+- [Pomožna dela v slaščičarni (m/ž)](https://haszno.com/hu/allasok/kulso/759485) – Pragersko, Pragersko · **66** · 🆕
+- [Voznik prodajalec (m/ž)](https://haszno.com/hu/allasok/kulso/759483) – Pragersko, terensko delo po vnaprej določenih terenih (predvsem območje podravske regije ) · **66** · 🆕
+- [Samostojni živilski tehnolog za pekarstvo (m/ž)](https://haszno.com/hu/allasok/kulso/549483) – Pragersko, Pragersko · **61**
+- [Pomočnik v pekarni (m/ž)](https://haszno.com/hu/allasok/kulso/548347) – Pragersko, Pragersko · **61**
 
 ## HRM rešitve d.o.o. (1)
 
@@ -583,10 +594,11 @@ Haszno Score: **59**/100
 
 - [Vodja tehnične službe (m/ž)](https://haszno.com/hu/allasok/kulso/656018) – Ljutomer · **59**
 
-## Kariera d.o.o. (108)
+## Kariera d.o.o. (109)
 
 Haszno Score: **63**/100
 
+- [Sestavljalec komponent m/ž/d](https://haszno.com/hu/allasok/kulso/759484) – Savinjska · **66** · 🆕
 - [Terenski delavec – vzdrževalec cest m/ž/d](https://haszno.com/hu/allasok/kulso/752460) – Podravska · **66** · 🆕
 - [Proizvodni delavec m/ž/d](https://haszno.com/hu/allasok/kulso/752459) – Savinjska · **66** · 🆕
 - [Transporter m/ž/d](https://haszno.com/hu/allasok/kulso/752458) – Savinjska · **66** · 🆕
@@ -1241,10 +1253,12 @@ Haszno Score: **62**/100
 - [Razvijalec/-ka programske opreme - Java/ sistemi za upravljanje z energijo (m/ž)](https://haszno.com/hu/allasok/kulso/544957) – Ljubljana · **62**
 - [Strokovni sodelavec za tehnično podporo (m/ž)](https://haszno.com/hu/allasok/kulso/544713) – Ljubljana · **62**
 
-## Spar Slovenija d.o.o. (38)
+## Spar Slovenija d.o.o. (40)
 
 Haszno Score: **64**/100
 
+- [Vzdrževalec objektov in naprav (m/ž)](https://haszno.com/hu/allasok/kulso/759489) – Osrednjeslovenska in Gorenjska regija · **66** · 🆕
+- [Prodajalec (m/ž) SPAR Kranj Zoisova](https://haszno.com/hu/allasok/kulso/759488) – Kranj · **66** · 🆕
 - [Samostojni strokovni sodelavec za gospodarjenje s prodajnimi policami (m/ž)](https://haszno.com/hu/allasok/kulso/656014) – Uprava družbe SPAR v Ljubljani · **66**
 - [Strokovni sodelavec v oddelku napredne analitike (m/ž)](https://haszno.com/hu/allasok/kulso/656013) – Uprava družbe SPAR v Ljubljani · **66**
 - [Prodajalec (m/ž) SPAR Kranjska Gora](https://haszno.com/hu/allasok/kulso/641164) – Kranjska Gora · **66**

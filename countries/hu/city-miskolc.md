@@ -79,9 +79,9 @@ Haszno Score: **71**/100
 
 ## DHL Supply Chain (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/659361) – Miskolc · **76**
+- [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/659361) – Miskolc · **71**
 
 ## Fogarasi Ép-Gépész Kft. (1)
 

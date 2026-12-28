@@ -4265,10 +4265,11 @@ Haszno Score: **72**/100
 - [Projektová asistentka / Projektový asistent v CSČ SAV (na dohodu)](https://haszno.com/hu/allasok/kulso/585300) – Dúbravská cesta, Karlova Ves · **69**
 - [Rozpočtár/ka v CSČ SAV](https://haszno.com/hu/allasok/kulso/566463) – Dúbravská cesta 9, Karlova Ves · **74**
 
-## Centrum účelových zariadení (6)
+## Centrum účelových zariadení (7)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
+- [Kurič - údržbár (muž/žena)](https://haszno.com/hu/allasok/kulso/759499) – Drotárska cesta 46, Bratislava · **78** · 🆕
 - [Samostatný odborný referent skladník / skladníčka F&amp;B segment Gastro](https://haszno.com/hu/allasok/kulso/609189) – Smrekovec, Donovaly · **64**
 - [Pomocná sila v kuchyni](https://haszno.com/hu/allasok/kulso/595129) – Smrekovec, Donovaly · **64**
 - [Zmenový kuchár/ kuchárka](https://haszno.com/hu/allasok/kulso/595122) – Smrekovec, Donovaly · **64**
@@ -5424,6 +5425,12 @@ Haszno Score: **78**/100
 - [Recepčná/Recepčný pre Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/582167) – Demänovská Dolina · **77**
 - [Wellness manažér/manažérka pre prémiový horský rezort v rámci Accor - Swissôtel Damian Jasna](https://haszno.com/hu/allasok/kulso/582106) – Demänovská Dolina · **77**
 
+## DAMONAX, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Skladanie nábytku vo výrobe](https://haszno.com/hu/allasok/kulso/759498) – Závod · **77** · 🆕
+
 ## DanCzek Bratislava, s.r.o. (1)
 
 Haszno Score: **72**/100
@@ -6421,10 +6428,13 @@ Haszno Score: **64**/100
 - [Hlavný/hlavná stavbyvedúci/stavbyvedúca-vodohospodárska stavba](https://haszno.com/hu/allasok/kulso/585341) – Prešovský kraj · **67**
 - [Senior mzdový účtovník/Senior mzdová účtovníčka](https://haszno.com/hu/allasok/kulso/585325) – Bratislava · **67**
 
-## Dopravný podnik Bratislava, akciová spoločnosť (16)
+## Dopravný podnik Bratislava, akciová spoločnosť (19)
 
 Haszno Score: **62**/100
 
+- [Automechanik/Automechanička – Divízia autobusov](https://haszno.com/hu/allasok/kulso/759496) – Bratislava · **66** · 🆕
+- [Technik/technička BOZP](https://haszno.com/hu/allasok/kulso/759495) – Bratislava · **66** · 🆕
+- [Autoelektrikár/ka – divízia autobusov](https://haszno.com/hu/allasok/kulso/759494) – Bratislava · **66** · 🆕
 - [Staňte sa vodičom/vodičkou autobusu – vodičák sk. D zabezpečíme my](https://haszno.com/hu/allasok/kulso/607520) – Bratislava · **66**
 - [Technik/technička BOZP](https://haszno.com/hu/allasok/kulso/594897) – Bratislavský kraj · **52**
 - [Autoelektrikár/ka – divízia autobusov](https://haszno.com/hu/allasok/kulso/590366) – Bratislava · **61**
@@ -6525,14 +6535,15 @@ Haszno Score: **71**/100
 - [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/588477) – Rusovská cesta 50, Petržalka · **71**
 - [Zazmluvnená klinika hľadá Zubný lekár / Zubná lekárka \| Nové mikroskopy ZEISS, 3D CBCT/RTG MyRay Hyperion X9 Pro](https://haszno.com/hu/allasok/kulso/548747) – Rusovská cesta 50, Petržalka · **71**
 
-## Dr. Martin - Zubná klinika (4)
+## Dr. Martin - Zubná klinika (5)
 
-Haszno Score: **64**/100
+Haszno Score: **68**/100
 
-- [Pediatrická sestra - detská poliklinika Dr. Martinko](https://haszno.com/hu/allasok/kulso/594456) – Zuzany Chalupovej, Bratislava · **65**
-- [Zubný lekár/zubná lekárka – po rokoch voľné miesto na klinike Dr. Martin, Antolská - plat do 15.000 euro](https://haszno.com/hu/allasok/kulso/592442) – Antolská, Petržalka · **53**
-- [Finančný kontrolór / Finančná kontrolórka](https://haszno.com/hu/allasok/kulso/591006) – Westend Gate, Dúbravská cesta, Karlova Ves, Bratislava · **69**
-- [Dentálna hygienička/hygienik - Dr. Martin Trnava](https://haszno.com/hu/allasok/kulso/587998) – Trnava · **69**
+- [Zubný asistent / Zdravotnícky asistent - Piešťany](https://haszno.com/hu/allasok/kulso/759506) – Piešťany · **74** · 🆕
+- [Pediatrická sestra - detská poliklinika Dr. Martinko](https://haszno.com/hu/allasok/kulso/594456) – Zuzany Chalupovej, Bratislava · **67**
+- [Zubný lekár/zubná lekárka – po rokoch voľné miesto na klinike Dr. Martin, Antolská - plat do 15.000 euro](https://haszno.com/hu/allasok/kulso/592442) – Antolská, Petržalka · **55**
+- [Finančný kontrolór / Finančná kontrolórka](https://haszno.com/hu/allasok/kulso/591006) – Westend Gate, Dúbravská cesta, Karlova Ves, Bratislava · **71**
+- [Dentálna hygienička/hygienik - Dr. Martin Trnava](https://haszno.com/hu/allasok/kulso/587998) – Trnava · **71**
 
 ## DR. OPTIK SK s.r.o. (1)
 
@@ -6874,6 +6885,12 @@ Haszno Score: **76**/100
 
 - [Projektový manažér / stavbyvedúci – fotovoltické elektrárne pre firmy M/Ž](https://haszno.com/hu/allasok/kulso/548235) – Slovakia · remote · **76**
 - [Referent/ka legalizačného tímu – fakturácia a dotácie](https://haszno.com/hu/allasok/kulso/548105) – Priemyselná 2, Priemyselný obvod, Prievidza · **76**
+
+## Eco-friendly Hotel Dália (1)
+
+Haszno Score: **71**/100
+
+- [Recepcia hotela – Guest Relations Specialist \| Hotel Dália Košice](https://haszno.com/hu/allasok/kulso/759490) – Košice · **71** · 🆕
 
 ## Eco-Pack Logistics s.r.o. (1)
 
@@ -7284,30 +7301,3 @@ Haszno Score: **67**/100
 Haszno Score: **64**/100
 
 - [Aplikačný a implementačný technik/technička FindEMM](https://haszno.com/hu/allasok/kulso/585715) – Bratislavský kraj · **64**
-
-## EMPARK s.r.o. (2)
-
-Haszno Score: **78**/100
-
-- [Hľadáme pomocného pracovníka na stavbu s možnosťou dlhodobej spolupráce](https://haszno.com/hu/allasok/kulso/587169) – Modranka, Trnava · **77**
-- [Elektromechanik / Servisný technik](https://haszno.com/hu/allasok/kulso/552257) – EMPARK, Seredská, Modranka, Trnava · **79**
-
-## empea, s.r.o. (1)
-
-Haszno Score: **81**/100
-
-- [Key Account Manager/ka FMCG](https://haszno.com/hu/allasok/kulso/608719) – Bratislava · **81**
-
-## EMPIRE SK s. r. o. (1)
-
-Haszno Score: **66**/100
-
-- [Lektor/ka - nemecký, anglický, španielsky, taliansky alebo slovenský jazyk](https://haszno.com/hu/allasok/kulso/588429) – Empire, myhive Tower, Vajnorská, Bratislava · **66**
-
-## EMPIRIA Maráček s. r. o. (3)
-
-Haszno Score: **75**/100
-
-- [Predajca (m/ž) - voda, kúrenie, plyn - Empiria Express Banská Bystrica - jedna zmena](https://haszno.com/hu/allasok/kulso/633606) – Banská Bystrica · **76**
-- [Predajca (m/ž) - voda, kúrenie, plyn - Empiria Express Žilina - jedna zmena](https://haszno.com/hu/allasok/kulso/557519) – M. R. Štefánika, Žilina · **74**
-- [Skladník s VZV, práca na zakladači - Piešťany - jedna zmena](https://haszno.com/hu/allasok/kulso/546920) – Priemyselná 12, Piešťany · **74**

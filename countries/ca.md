@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-416 open jobs · 254 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
+414 open jobs · 253 companies · Haszno Score 72/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Analyste principal(e) en cybersécurité \| Senior Cybersecurity Analyst](https://haszno.com/hu/allasok/kulso/757672) – Kinessor – Canada · **70** · 🆕
 - [Senior Manager, U.S. Tax](https://haszno.com/hu/allasok/kulso/757774) – Harris – Canada · **77** · 🆕
@@ -13,7 +13,6 @@
 - [Ingénieur(e) senior en IA appliquée](https://haszno.com/hu/allasok/kulso/751470) – PSP Investments \| Investissements PSP – Montreal, Quebec, Canada · **72** · 🆕
 - [Data Center Electrical Commissioning - Project Manager](https://haszno.com/hu/allasok/kulso/752231) – Veolia – Canada · **77** · 🆕
 - [Senior Data Center Project Manager, Electrical Commissioning](https://haszno.com/hu/allasok/kulso/752233) – Veolia – Canada · **77** · 🆕
-- [Software Engineer, AI](https://haszno.com/hu/allasok/kulso/750145) – Asana – Vancouver, British Columbia, Canada · remote · **80** · 🆕
 - [Customer Support Representative (Eastern Time)](https://haszno.com/hu/allasok/kulso/752264) – Guusto – Canada · **73** · 🆕
 - [Senior Security Engineer (Application Security)](https://haszno.com/hu/allasok/kulso/752269) – Guusto – Canada · **73** · 🆕
 - [Customer Support Representative (Pacific Time)](https://haszno.com/hu/allasok/kulso/752270) – Guusto – Canada · **73** · 🆕
@@ -28,9 +27,6 @@
 - [Cybersecurity Vulnerability Engineer](https://haszno.com/hu/allasok/kulso/747719) – Thales – Canada · **73** · 🆕
 - [Product Engagement Manager](https://haszno.com/hu/allasok/kulso/747755) – Mindtickle – Canada · **70** · 🆕
 - [Contract Staff Software Engineer – Bug Burndown, Firefox](https://haszno.com/hu/allasok/kulso/746648) – Mozilla – Canada · remote · **78** · 🆕
-- [Founding Engineer](https://haszno.com/hu/allasok/kulso/746666) – 3Y Health – Canada · remote · **82** · 🆕
-- [Senior Manager/Director, Utility Relations](https://haszno.com/hu/allasok/kulso/746670) – Voltera Power – Canada · remote · **78** · 🆕
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/746672) – 3Y Health – Canada · remote · **82** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -42,8 +38,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **82**/100
 
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/746672) – Canada · remote · **82** · 🆕
-- [Founding Engineer](https://haszno.com/hu/allasok/kulso/746666) – Canada · remote · **82** · 🆕
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/746672) – Canada · remote · **82**
+- [Founding Engineer](https://haszno.com/hu/allasok/kulso/746666) – Canada · remote · **82**
 
 ## 6ix (3)
 
@@ -188,7 +184,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **80**/100
 
-- [Software Engineer, AI](https://haszno.com/hu/allasok/kulso/750145) – Vancouver, British Columbia, Canada · remote · **80** · 🆕
+- [Software Engineer, AI](https://haszno.com/hu/allasok/kulso/750145) – Vancouver, British Columbia, Canada · remote · **80**
 
 ## Autocorp.ai (1)
 
@@ -361,13 +357,6 @@ Haszno Score: **75**/100
 
 - [Manager, Privacy](https://haszno.com/hu/allasok/kulso/735210) – Montreal, Quebec, Canada · **78**
 - [Chapter Lead, Business Support Systems](https://haszno.com/hu/allasok/kulso/703493) – Burlington, Ontario, Canada · **72**
-
-## Cognizant (2)
-
-Haszno Score: **66**/100
-
-- [Senior AI Engineer – Python, LLM &amp; Agentic AI](https://haszno.com/hu/allasok/kulso/506571) – Canada · remote · **66**
-- [Senior AI / Python Engineer](https://haszno.com/hu/allasok/kulso/506570) – Canada · remote · **66**
 
 ## commonsku (1)
 
@@ -1621,7 +1610,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Senior Manager/Director, Utility Relations](https://haszno.com/hu/allasok/kulso/746670) – Canada · remote · **78** · 🆕
+- [Senior Manager/Director, Utility Relations](https://haszno.com/hu/allasok/kulso/746670) – Canada · remote · **78**
 
 ## WaterAid (1)
 

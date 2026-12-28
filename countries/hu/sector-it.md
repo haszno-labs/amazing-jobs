@@ -1,14 +1,15 @@
 # IT · Hungary – Magyarország
 
-377 open jobs · 220 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+378 open jobs · 220 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Solution Architect](https://haszno.com/hu/allasok/kulso/760256) – IdomSoft Zrt. – 13th district of Budapest · **86** · 🆕
 - [Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/757455) – Elevenlabs – Hungary · remote · **82** · 🆕
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – OPSWAT – Veszprém · **78** · 🆕
-- [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Idomsoft Zrt. – Nyíregyháza · **81** · 🆕
+- [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – IdomSoft Zrt. – Nyíregyháza · **84** · 🆕
 - [Staff Platform Engineer - EU](https://haszno.com/hu/allasok/kulso/747378) – Ashby – Budapest · remote · **78** · 🆕
 - [BIM/CAD Developer](https://haszno.com/hu/allasok/kulso/750153) – Innovative Software Solutions Kft. – Dunakeszi · **81** · 🆕
 - [Python fejlesztő (Python, Django)](https://haszno.com/hu/allasok/kulso/750154) – Innovative Software Solutions Kft. – Dunakeszi · **81** · 🆕
@@ -88,9 +89,9 @@ Haszno Score: **78**/100
 
 ## Autowallis Nyrt. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Azure Data Engineer](https://haszno.com/hu/allasok/kulso/601325) – Hungary · **65**
+- [Azure Data Engineer](https://haszno.com/hu/allasok/kulso/601325) – Hungary · **63**
 
 ## BairesDev (1)
 
@@ -637,11 +638,12 @@ Haszno Score: **80**/100
 - [IT biztonsági szakértő GRC területre](https://haszno.com/hu/allasok/kulso/507649) – Budapest · **83**
 - [System Engineer / Rendszermérnök](https://haszno.com/hu/allasok/kulso/307835) – Budapest · **80**
 
-## Idomsoft Zrt. (2)
+## IdomSoft Zrt. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Nyíregyháza · **81** · 🆕
+- [Solution Architect](https://haszno.com/hu/allasok/kulso/760256) – 13th district of Budapest · **86** · 🆕
+- [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Nyíregyháza · **84** · 🆕
 - [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/442427) – Nyíregyháza · **78**
 
 ## IMI (1)

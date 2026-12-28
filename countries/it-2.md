@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,199 open jobs · 1,093 companies · Haszno Score 68/100 · 🆕 2 new in 24 h
+4,208 open jobs · 1,095 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -673,9 +673,9 @@ Haszno Score: **69**/100
 
 ## Randstad Filiale di Novi Construction (1)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
-- [STAGE UFFICIO TECNICO - DISEGNATORE CAD (f/m/nb) anche studenti alla prima esperienza](https://haszno.com/hu/allasok/kulso/752441) – provincia di Alessandria · **67**
+- [STAGE UFFICIO TECNICO - DISEGNATORE CAD (f/m/nb) anche studenti alla prima esperienza](https://haszno.com/hu/allasok/kulso/759509) – provincia di Alessandria · **72** · 🆕
 
 ## Randstad Filiale di Novi Ligure (AL) (1)
 

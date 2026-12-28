@@ -89,9 +89,9 @@ Haszno Score: **73**/100
 
 ## Kfc (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **75**
+- [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **72**
 
 ## Komfort Bazis Kft. (1)
 

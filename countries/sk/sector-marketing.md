@@ -1,11 +1,13 @@
 # Marketing · Slovakia – Szlovákia
 
-856 open jobs · 504 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+858 open jobs · 504 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Začnite nový rok v novej práci! Hľadáme Operátora / Operátorku montáže](https://haszno.com/hu/allasok/kulso/759493) – INDEX NOSLUŠ s.r.o. – Prešov · **84** · 🆕
+- [Vstúpte do nového roka so stabilnou prácou. Hľadáme Operátora / Operátorku CNC strojov](https://haszno.com/hu/allasok/kulso/759491) – INDEX NOSLUŠ s.r.o. – Prešov · **86** · 🆕
 - [Práca na doma cez sociálne siete aj pre mamičky na materskej, popri práci](https://haszno.com/hu/allasok/kulso/758097) – Júlia Mikolášová – Slovakia · remote · **62** · 🆕
 - [Obchodný manažér – rozvoj nových obchodných príležitostí (m/ž)](https://haszno.com/hu/allasok/kulso/755461) – W&amp;K Industrietechnik s.r.o. – Slovakia · **84** · 🆕
 - [Pracovná príležitosť pre zootechnika na farme nosníc v Bernolákove](https://haszno.com/hu/allasok/kulso/755458) – Polnovakia Agrar, s.r.o. – Trnavská 1, Bernolákovo · **80** · 🆕
@@ -1197,10 +1199,12 @@ Haszno Score: **70**/100
 
 - [Práca pre automechanika/čku v stabilnej firme s možnosťou odborného rastu](https://haszno.com/hu/allasok/kulso/592629) – Bratislava Servis, Panónska cesta, Petržalka · **70**
 
-## INDEX NOSLUŠ s.r.o. (25)
+## INDEX NOSLUŠ s.r.o. (27)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Začnite nový rok v novej práci! Hľadáme Operátora / Operátorku montáže](https://haszno.com/hu/allasok/kulso/759493) – Prešov · **84** · 🆕
+- [Vstúpte do nového roka so stabilnou prácou. Hľadáme Operátora / Operátorku CNC strojov](https://haszno.com/hu/allasok/kulso/759491) – Prešov · **86** · 🆕
 - [Nový rok 2027 v novej práci\: Operátor/ka výroby v Nitre (Zárobok až 1 430 €!)](https://haszno.com/hu/allasok/kulso/755457) – Nitra · **84** · 🆕
 - [Operátor výroby / Lisár (Vráble) – Stabilná práca bez praxe, zaškolíme vás!](https://haszno.com/hu/allasok/kulso/755455) – Vráble · **82** · 🆕
 - [TOP práca len na 1 zmenu v Senci? Len ranné + doprava z Pezinka zdarma, práca vhodnejšia pre mužov!](https://haszno.com/hu/allasok/kulso/733882) – Logistický park Senec, Senec · **86**

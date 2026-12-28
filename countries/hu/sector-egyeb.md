@@ -1,16 +1,17 @@
 # Other – Egyéb · Hungary – Magyarország
 
-171 open jobs · 103 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+173 open jobs · 105 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Kiválasztási szakember](https://haszno.com/hu/allasok/kulso/755444) – Debreceni Tankerületi Központ – Debrecen Metropolitan Area · **76** · 🆕
 - [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – EPTA GROUP – Budapest · **78** · 🆕
 - [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/754767) – Everbridge – Hungary · remote · **87** · 🆕
 - [GEBÄUDEREINIGER/ HAUS-MEISTER (m/w/d)](https://haszno.com/hu/allasok/kulso/749102) – HRS Reinigungsservice GmbH – Und · **75** · 🆕
 - [Sorting and Incubation](https://haszno.com/hu/allasok/kulso/745766) – Nestlé – Bük · **80** · 🆕
+- [Anyuka vagy és visszatérnél a munka világába? Itt a helyed nálunk!!!](https://haszno.com/hu/allasok/kulso/760260) – Smart Ingatlan – Budapest XV. kerület · **63** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -310,10 +311,10 @@ Haszno Score: **70**/100
 
 ## Grafton Recruitment (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **74**
-- [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **71**
+- [Great Leaders Don't Just Build Teams – They Build Something Extraordinary!](https://haszno.com/hu/allasok/kulso/587237) – Budapest · **69**
 
 ## Groupama (1)
 
@@ -341,10 +342,10 @@ Haszno Score: **83**/100
 
 ## Howmet Aerospace (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **78**
-- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **74**
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **69**
 
 ## HRS Reinigungsservice GmbH (1)
 
@@ -543,6 +544,12 @@ Haszno Score: **81**/100
 
 - [Kockázatkezelő munkatárs – vállalati üzletág](https://haszno.com/hu/allasok/kulso/640302) – Budapest · **81**
 
+## Photon Energy Group (1)
+
+Haszno Score: **75**/100
+
+- [Senior Power Originator](https://haszno.com/hu/allasok/kulso/760252) – Budapest · **75**
+
 ## Pokorny industries s.r.o. (2)
 
 Haszno Score: **77**/100
@@ -611,6 +618,12 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **65**
+
+## Smart Ingatlan (1)
+
+Haszno Score: **63**/100
+
+- [Anyuka vagy és visszatérnél a munka világába? Itt a helyed nálunk!!!](https://haszno.com/hu/allasok/kulso/760260) – Budapest XV. kerület · **63** · 🆕
 
 ## Syneos Health Commercial Solutions (1)
 

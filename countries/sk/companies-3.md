@@ -6,6 +6,30 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · **3** · [4](companies-4.md) · [5](companies-5.md)
 
+## Madonan services, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Strojník v živočíšnej výrobe](https://haszno.com/hu/allasok/kulso/549717) – Kľačany · **75**
+
+## MAFRESTAV, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Staňte sa kľúčovou osobou nášho tímu ako office manager](https://haszno.com/hu/allasok/kulso/607512) – Nižná Šebastová, Prešov · **69**
+
+## Magda Zámečníková (1)
+
+Haszno Score: **57**/100
+
+- [Klientský špecialista Agentúrnej kancelárie Allianz Pezinok, Bratislava](https://haszno.com/hu/allasok/kulso/595333) – OC Plus, Holubyho 28, Pezinok · **57**
+
+## Magic Print s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Servisný technik/technička tlačiarní a kopírok](https://haszno.com/hu/allasok/kulso/579254) – Bratislavský kraj · **76**
+
 ## Magistrát hlavného mesta SR Bratislavy (10)
 
 Haszno Score: **74**/100
@@ -133,6 +157,13 @@ Haszno Score: **68**/100
 - [Elektrotechnika – elektroprojektant](https://haszno.com/hu/allasok/kulso/595054) – Košice · **68**
 - [Logista/Logistka, skladník/skladníčka](https://haszno.com/hu/allasok/kulso/594968) – Košice · **66**
 - [Technik realizácie/stavbyvedúci - Junior](https://haszno.com/hu/allasok/kulso/594966) – Košice · **68**
+
+## Malacky Dent s.r.o. (2)
+
+Haszno Score: **81**/100
+
+- [Zubný asistent / asistentka](https://haszno.com/hu/allasok/kulso/759505) – Zámocká 8, Malacky · **82** · 🆕
+- [Hľadáme usmievavú osobu na recepciu do tímu novej kliniky](https://haszno.com/hu/allasok/kulso/759503) – Zámocká 8, Malacky · **80** · 🆕
 
 ## Maladinovo s.r.o. (3)
 
@@ -755,10 +786,11 @@ Haszno Score: **74**/100
 
 - [Skladník, asistent predaja - aj výpomoc](https://haszno.com/hu/allasok/kulso/575410) – Poprad · **74**
 
-## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (33)
+## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (34)
 
 Haszno Score: **79**/100
 
+- [Skladník s VZV – Devínska Nová Ves - ubytovanie a doprava zabezpečená (p001)](https://haszno.com/hu/allasok/kulso/759500) – Bratislava · **86** · 🆕
 - [Manipulant v sklade – Bratislava \| doprava a ubytovanie zabezpečené (p002)](https://haszno.com/hu/allasok/kulso/755471) – Bratislava · **86** · 🆕
 - [Stavbyvedúci / Senior technik TZB – Bratislava (p1094)](https://haszno.com/hu/allasok/kulso/633655) – Bratislava · **86**
 - [Senior manager / Vedúci skladu / hutnícky materiál / (P1095)](https://haszno.com/hu/allasok/kulso/633540) – Senec · **82**
@@ -2894,10 +2926,11 @@ Haszno Score: **73**/100
 - [Manažér/manažérka cyklopredajne Velocity Westend](https://haszno.com/hu/allasok/kulso/554066) – Westend Plazza, Lamačská cesta, Karlova Ves · **74**
 - [Servisný technik bicyklov vo Velocity](https://haszno.com/hu/allasok/kulso/545985) – Medveďovej 1A, Petržalka · **72**
 
-## NEW YORKER Slovakia, s.r.o. (13)
+## NEW YORKER Slovakia, s.r.o. (14)
 
 Haszno Score: **80**/100
 
+- [Asistent/ka predaja - NEW YORKER - Lučenec - STOP.SHOP](https://haszno.com/hu/allasok/kulso/759492) – Lučenec · **82** · 🆕
 - [Asistent/ka predaja - NEW YORKER - Bratislava - OC AUPARK](https://haszno.com/hu/allasok/kulso/756912) – Bratislava · **82** · 🆕
 - [Asistent/ka predaja - skladnik/ca NEW YORKER - OC Laugaricio Trenčín](https://haszno.com/hu/allasok/kulso/651039) – Trenčiansky kraj · **86**
 - [Asistent/ka predaja - NEW YORKER - Nitra (OC Mlyny)](https://haszno.com/hu/allasok/kulso/609122) – Nitra · **80**
@@ -6589,51 +6622,3 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Zmenový/á elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/567232) – Rakoľuby, Kočovce-Rakoľuby · **68**
-
-## Rödl Outsourcing, s. r. o. (1)
-
-Haszno Score: **66**/100
-
-- [Senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/591746) – Landererova, Bratislava · **66**
-
-## RR Slovakia a.s. (1)
-
-Haszno Score: **61**/100
-
-- [CNC obrábač/obrábačka kovov](https://haszno.com/hu/allasok/kulso/609220) – Zvolen · **61**
-
-## RS Mansory s.r.o. (1)
-
-Haszno Score: **58**/100
-
-- [Realitný maklér - Práca snov](https://haszno.com/hu/allasok/kulso/594543) – Žilinský kraj · **58**
-
-## RSBA, s.r.o (1)
-
-Haszno Score: **77**/100
-
-- [Supervízor / Supervízorka upratovacích služieb – Zvolen](https://haszno.com/hu/allasok/kulso/651143) – Banskobystrický kraj · **77**
-
-## RSM SK s. r. o. (1)
-
-Haszno Score: **66**/100
-
-- [Senior Tax Consultant pre medzinárodných klientov M/Ž](https://haszno.com/hu/allasok/kulso/585414) – Galvaniho, Bratislava · **66**
-
-## Rubix Slovakia s.r.o. (1)
-
-Haszno Score: **73**/100
-
-- [Admin – pomocná sila v učtárni](https://haszno.com/hu/allasok/kulso/566362) – Bánovská cesta 13, Žilina · **73**
-
-## RUMAPEX s. r. o. (1)
-
-Haszno Score: **69**/100
-
-- [Pracovník autopožičovňe](https://haszno.com/hu/allasok/kulso/580605) – Šúrovce · **69**
-
-## RUPPENTHAL, spol. s r.o. (1)
-
-Haszno Score: **69**/100
-
-- [Vodič/ka medzinárodnej kamiónovej prepravy](https://haszno.com/hu/allasok/kulso/639182) – Dunajská Streda · **69**

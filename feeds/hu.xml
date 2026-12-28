@@ -5,7 +5,31 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T16:11:40.136Z</updated>
+  <updated>2026-12-28T17:11:40.462Z</updated>
+  <entry>
+    <title>Megújuló és innováció-technológiai erősáramú tervezőmérnök – MVM</title>
+    <id>https://haszno.com/hu/allasok/kulso/760258</id>
+    <link href="https://haszno.com/hu/allasok/kulso/760258"/>
+    <published>2026-12-28T16:23:39.314Z</published>
+    <updated>2026-12-28T16:23:39.314Z</updated>
+    <summary>Budapest · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Application Engineer - Pulse Inverters (PWR) / HV Systems (m/f/d) – SEGULA Technologies</title>
+    <id>https://haszno.com/hu/allasok/kulso/760257</id>
+    <link href="https://haszno.com/hu/allasok/kulso/760257"/>
+    <published>2026-12-28T16:23:39.313Z</published>
+    <updated>2026-12-28T16:23:39.313Z</updated>
+    <summary>Győr · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Solution Architect – IdomSoft Zrt.</title>
+    <id>https://haszno.com/hu/allasok/kulso/760256</id>
+    <link href="https://haszno.com/hu/allasok/kulso/760256"/>
+    <published>2026-12-28T16:23:39.313Z</published>
+    <updated>2026-12-28T16:23:39.313Z</updated>
+    <summary>13th district of Budapest · Haszno Score 86/100</summary>
+  </entry>
   <entry>
     <title>Infrastructure Security Engineer – Elevenlabs</title>
     <id>https://haszno.com/hu/allasok/kulso/757455</id>
@@ -39,12 +63,12 @@
     <summary>Budapest · remote · Haszno Score 73/100</summary>
   </entry>
   <entry>
-    <title>Mobile Application Developer (Android/iOS) – Idomsoft Zrt.</title>
+    <title>Mobile Application Developer (Android/iOS) – IdomSoft Zrt.</title>
     <id>https://haszno.com/hu/allasok/kulso/755446</id>
     <link href="https://haszno.com/hu/allasok/kulso/755446"/>
     <published>2026-12-28T12:20:37.015Z</published>
-    <updated>2026-12-28T12:20:37.015Z</updated>
-    <summary>Nyíregyháza · Haszno Score 81/100</summary>
+    <updated>2026-12-28T17:11:40.462Z</updated>
+    <summary>Nyíregyháza · Haszno Score 84/100</summary>
   </entry>
   <entry>
     <title>Biztonsági és reziliencia vezető – UNIQA Biztosító</title>
@@ -381,29 +405,5 @@
     <published>2026-12-28T00:46:30.000Z</published>
     <updated>2026-12-28T00:46:30.000Z</updated>
     <summary>Biatorbágy · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Operátor – Beraman Hungary Ipari Szolgáltató Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/750217</id>
-    <link href="https://haszno.com/hu/allasok/kulso/750217"/>
-    <published>2026-12-28T00:46:28.000Z</published>
-    <updated>2026-12-28T00:46:28.000Z</updated>
-    <summary>Mór · Haszno Score 81/100</summary>
-  </entry>
-  <entry>
-    <title>Táblás/betanított pék – Gere Istvan Sutodeje Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/750296</id>
-    <link href="https://haszno.com/hu/allasok/kulso/750296"/>
-    <published>2026-12-28T00:46:05.000Z</published>
-    <updated>2026-12-28T00:46:05.000Z</updated>
-    <summary>Szigethalom · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Településtervező munkatárs — Budapest – Mlr Studio Tervezo és Lebonyolito Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/750260</id>
-    <link href="https://haszno.com/hu/allasok/kulso/750260"/>
-    <published>2026-12-28T00:45:35.000Z</published>
-    <updated>2026-12-28T00:45:35.000Z</updated>
-    <summary>Budapest · Haszno Score 81/100</summary>
   </entry>
 </feed>

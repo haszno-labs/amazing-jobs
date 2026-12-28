@@ -1,14 +1,17 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-480 open jobs · 248 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
+483 open jobs · 248 companies · Haszno Score 75/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Dalux – Bratislava · **73** · 🆕
 - [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
 - [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **82** · 🆕
+- [Predavač/ka v obchode s potravinami - predajňa Cífer](https://haszno.com/hu/allasok/kulso/759502) – Ko.Ma.Co-sk s.r.o. – Trnava · **80** · 🆕
+- [Nové miesta. Pridaj sa k nášmu tímu ako IQOS Sales Expert/ka (Handlová, Trenčín)](https://haszno.com/hu/allasok/kulso/759497) – Greg Hamm, s. r. o. – Trenčiansky kraj · **76** · 🆕
+- [Asistent/ka predaja - NEW YORKER - Lučenec - STOP.SHOP](https://haszno.com/hu/allasok/kulso/759492) – NEW YORKER Slovakia, s.r.o. – Lučenec · **82** · 🆕
 - [Sales Support (m/ž)](https://haszno.com/hu/allasok/kulso/756891) – Packeta Slovakia s.r.o. – Bratislava · **72** · 🆕
 - [Zástupca vedúceho predajne (M/Ž) TERNO - Lehnice](https://haszno.com/hu/allasok/kulso/756885) – TERNO real estate s.r.o. – Lehnice · **86** · 🆕
 - [Vedúci predajne (M/Ž) Terno Láb](https://haszno.com/hu/allasok/kulso/756883) – TERNO real estate s.r.o. – Láb · **86** · 🆕
@@ -606,10 +609,11 @@ Haszno Score: **57**/100
 
 - [Account Executive](https://haszno.com/hu/allasok/kulso/594867) – Buzinská, Šaca · **57**
 
-## Greg Hamm, s. r. o. (10)
+## Greg Hamm, s. r. o. (11)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Nové miesta. Pridaj sa k nášmu tímu ako IQOS Sales Expert/ka (Handlová, Trenčín)](https://haszno.com/hu/allasok/kulso/759497) – Trenčiansky kraj · **76** · 🆕
 - [IQOS Sales Activator Expert/ka (Bratislava a okolie)](https://haszno.com/hu/allasok/kulso/578342) – Bratislava · **76**
 - [NOVÉ MIESTA. Pridaj sa k nášmu tímu ako IQOS Sales Expert/ka (Revúca)](https://haszno.com/hu/allasok/kulso/549347) – Revúca · **69**
 - [NOVÉ MIESTA. Pridaj sa k nášmu tímu ako IQOS Sales Expert/ka (Handlová, Trenčín)](https://haszno.com/hu/allasok/kulso/549346) – Handlová · **67**
@@ -828,11 +832,12 @@ Haszno Score: **77**/100
 
 - [Hľadáš brigádu? Brigáduj na našej predajni a zarob si počas celého roka!](https://haszno.com/hu/allasok/kulso/574841) – Bratislava · **77**
 
-## Ko.Ma.Co-sk s.r.o. (1)
+## Ko.Ma.Co-sk s.r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **76**/100
 
-- [Predavač/ka v obchode s potravinami - predajňa Modra, Pezinok](https://haszno.com/hu/allasok/kulso/592530) – Modra · **68**
+- [Predavač/ka v obchode s potravinami - predajňa Cífer](https://haszno.com/hu/allasok/kulso/759502) – Trnava · **80** · 🆕
+- [Predavač/ka v obchode s potravinami - predajňa Modra, Pezinok](https://haszno.com/hu/allasok/kulso/592530) – Modra · **71**
 
 ## Kofola a.s. (1)
 
@@ -1115,10 +1120,11 @@ Haszno Score: **74**/100
 
 - [Manažér/manažérka cyklopredajne Velocity Westend](https://haszno.com/hu/allasok/kulso/554066) – Westend Plazza, Lamačská cesta, Karlova Ves · **74**
 
-## NEW YORKER Slovakia, s.r.o. (2)
+## NEW YORKER Slovakia, s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Asistent/ka predaja - NEW YORKER - Lučenec - STOP.SHOP](https://haszno.com/hu/allasok/kulso/759492) – Lučenec · **82** · 🆕
 - [Vedúci/a predajne - NEW YORKER - Liptovský Mikuláš (Stop Shop)](https://haszno.com/hu/allasok/kulso/582483) – Liptovský Mikuláš · **76**
 - [Asistent/ka predaja - NEW YORKER - Nové Zámky (Stop.shop)](https://haszno.com/hu/allasok/kulso/549729) – Nové Zámky · **80**
 

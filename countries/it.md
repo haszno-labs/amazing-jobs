@@ -1,14 +1,17 @@
 # Italy – Olaszország
 
-4,199 open jobs · 1,093 companies · Haszno Score 68/100 · 🆕 2 new in 24 h
+4,208 open jobs · 1,095 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/757781) – Equixly – Italy · **73** · 🆕
+- [STAGE UFFICIO TECNICO - DISEGNATORE CAD (f/m/nb) anche studenti alla prima esperienza](https://haszno.com/hu/allasok/kulso/759509) – Randstad Filiale di Novi Construction – provincia di Alessandria · **72** · 🆕
+- [CAMERIERI/E PER SERVIZI EXTRA - MILANO](https://haszno.com/hu/allasok/kulso/759508) – Adecco Talent Attraction – provincia di Milano · **66** · 🆕
+- [SHOWROOM SELLER STAGIONALE - MILANO/PARIGI](https://haszno.com/hu/allasok/kulso/759507) – Gi Group SpA Filiale di Milano Filzi – provincia di Milano · **62** · 🆕
 - [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – LeTueLezioni – Italy · **77** · 🆕
 
 ## AB Lavoro (12)
@@ -274,10 +277,15 @@ Haszno Score: **70**/100
 - [Hse Assistant Marghera (VE)](https://haszno.com/hu/allasok/kulso/546809) – Spinea (VE) · **74**
 - [Magazziniere patente C Marghera (Ve)](https://haszno.com/hu/allasok/kulso/546024) – Spinea (VE) · **74**
 
-## Adecco Talent Attraction (453)
+## Adecco Talent Attraction (458)
 
 Haszno Score: **73**/100
 
+- [COMMESSO/A - TURNI EXTRA](https://haszno.com/hu/allasok/kulso/759515) – provincia di Firenze · **59**
+- [COMMESSO/A - TURNI EXTRA](https://haszno.com/hu/allasok/kulso/759513) – provincia di Brescia · **59**
+- [COMMESSO/A - TURNI EXTRA - MILANO NORD E HINTERLAND](https://haszno.com/hu/allasok/kulso/759511) – provincia di Milano · **61**
+- [COMMESSO/A - TURNI EXTRA - MILANO SUD E HINTERLAND](https://haszno.com/hu/allasok/kulso/759510) – provincia di Milano · **61**
+- [CAMERIERI/E PER SERVIZI EXTRA - MILANO](https://haszno.com/hu/allasok/kulso/759508) – provincia di Milano · **66** · 🆕
 - [COMMESSO/A - TURNI EXTRA - MILANO EST E HINTERLAND](https://haszno.com/hu/allasok/kulso/758082) – provincia di Milano · **61**
 - [Commesso/a turni extra Bolzano](https://haszno.com/hu/allasok/kulso/758081) – provincia di Bolzano - Bozen · **71**
 - [ADDETTI/E ALL'INVENTARIO - A CHIAMATA](https://haszno.com/hu/allasok/kulso/758080) – provincia di Rieti · **59**
@@ -2893,6 +2901,12 @@ Haszno Score: **69**/100
 
 - [Manutentore elettromeccanico](https://haszno.com/hu/allasok/kulso/613531) – provincia di Siena · **69**
 
+## Gi Group - Hirevo Office Emilia Centro (1)
+
+Haszno Score: **64**/100
+
+- [Retail Marketing Specialist - temporary contract](https://haszno.com/hu/allasok/kulso/759514) – provincia di Modena · **64**
+
 ## Gi Group - RPO CV (4)
 
 Haszno Score: **72**/100
@@ -3104,10 +3118,11 @@ Haszno Score: **59**/100
 
 - [TECNICO SENIOR CONTROLLO QUALITA' E LABORATORIO](https://haszno.com/hu/allasok/kulso/549805) – provincia di Como · **59**
 
-## Gi Group SpA Filiale di Firenze Pertini (9)
+## Gi Group SpA Filiale di Firenze Pertini (10)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
+- [PERSONALE A CHIAMATA PER EVENTI/FESTIVITA' NATALIZIE-CAPODANNO](https://haszno.com/hu/allasok/kulso/759516) – provincia di Firenze · **61**
 - [AGENTE DI COMMERCIO](https://haszno.com/hu/allasok/kulso/618876) – provincia di Firenze · **66**
 - [Tecnico di Assistenza Field Service](https://haszno.com/hu/allasok/kulso/617886) – provincia di Firenze · **76**
 - [Specialista di Assistenza Tecnica – Visione Artificiale](https://haszno.com/hu/allasok/kulso/613532) – provincia di Firenze · **76**
@@ -3259,10 +3274,11 @@ Haszno Score: **72**/100
 - [Geometra tecnico](https://haszno.com/hu/allasok/kulso/614263) – provincia di Brescia · **72**
 - [ARC MANAGER - centrale operativa](https://haszno.com/hu/allasok/kulso/613713) – provincia di Brescia · **72**
 
-## Gi Group SpA Filiale di Milano Filzi (3)
+## Gi Group SpA Filiale di Milano Filzi (4)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
+- [SHOWROOM SELLER STAGIONALE - MILANO/PARIGI](https://haszno.com/hu/allasok/kulso/759507) – provincia di Milano · **62** · 🆕
 - [Stock Keeper\_ Luxury Boutique](https://haszno.com/hu/allasok/kulso/619984) – provincia di Milano · **76**
 - [Boutique Manager \_ High Watches Luxury Boutique](https://haszno.com/hu/allasok/kulso/612679) – provincia di Milano · **74**
 - [Customer Care SPAGNOLO](https://haszno.com/hu/allasok/kulso/556084) – provincia di Milano · **72**
@@ -4916,6 +4932,12 @@ Haszno Score: **69**/100
 - [Addetto produzione](https://haszno.com/hu/allasok/kulso/565646) – provincia di Varese · **72**
 - [Addetto fonderia](https://haszno.com/hu/allasok/kulso/549992) – provincia di Varese · **72**
 - [ADDETTI CATERING](https://haszno.com/hu/allasok/kulso/549219) – provincia di Varese · **62**
+
+## Manpower GENOVA S.VINCENZO Bus Profess (1)
+
+Haszno Score: **64**/100
+
+- [Gara Temp ANAS 2027](https://haszno.com/hu/allasok/kulso/759512) – provincia di Genova · **64**
 
 ## Manpower GENOVA Sanvincenzo (HUB) (3)
 

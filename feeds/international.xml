@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T16:11:40.136Z</updated>
+  <updated>2026-12-28T17:11:40.462Z</updated>
   <entry>
     <title>Software Engineer (JavaScript, Node.js) – Trimble</title>
     <id>https://haszno.com/hu/allasok/kulso/759113</id>
@@ -335,6 +335,14 @@
     <summary>remote · Haszno Score 73/100</summary>
   </entry>
   <entry>
+    <title>Enterprise Sales Executive – Europe – Dataroid</title>
+    <id>https://haszno.com/hu/allasok/kulso/759866</id>
+    <link href="https://haszno.com/hu/allasok/kulso/759866"/>
+    <published>2026-12-27T19:30:38.000Z</published>
+    <updated>2026-12-27T19:30:38.000Z</updated>
+    <summary>remote · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
     <title>Staff Software Engineer, Delivery Engineering – CircleCI</title>
     <id>https://haszno.com/hu/allasok/kulso/758909</id>
     <link href="https://haszno.com/hu/allasok/kulso/758909"/>
@@ -397,13 +405,5 @@
     <published>2026-12-27T10:42:27.000Z</published>
     <updated>2026-12-27T10:42:27.000Z</updated>
     <summary>remote · Haszno Score 82/100</summary>
-  </entry>
-  <entry>
-    <title>Principal Biostatistician - Biomarker - Anywhere in Europe – Syneos Health India Private Limited</title>
-    <id>https://haszno.com/hu/allasok/kulso/735952</id>
-    <link href="https://haszno.com/hu/allasok/kulso/735952"/>
-    <published>2026-12-27T10:13:15.000Z</published>
-    <updated>2026-12-27T10:13:15.000Z</updated>
-    <summary>remote · Haszno Score 91/100</summary>
   </entry>
 </feed>

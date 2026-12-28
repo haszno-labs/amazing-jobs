@@ -210,9 +210,9 @@ Haszno Score: **80**/100
 
 ## Welo Global (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Generative AI Analyst \| Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/444139) – Hungary · remote · **81**
+- [Generative AI Analyst \| Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/444139) – Hungary · remote · **78**
 
 ## WorldQuant (1)
 

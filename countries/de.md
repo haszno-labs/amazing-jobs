@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,356 open jobs · 889 companies · Haszno Score 75/100 · 🆕 112 new in 24 h
+2,356 open jobs · 889 companies · Haszno Score 75/100 · 🆕 111 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (112)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (111)
 
 - [Cloud AI &amp; Data Engineer – Snowflake m/w/d - remote - deutschlandweit](https://haszno.com/hu/allasok/kulso/757668) – 23DATA GmbH – Germany · **81** · 🆕
 - [Data &amp; AI Consultant all Levels - Financial Services m/w/d - remote - deutschlan](https://haszno.com/hu/allasok/kulso/757669) – 23DATA GmbH – Germany · **81** · 🆕
@@ -46,7 +46,7 @@
 - [Rechtsanwalt (m/w/d) auf selbständiger Basis u.a Versicherungsrecht / Arbeitsrec](https://haszno.com/hu/allasok/kulso/752230) – Kanzlei Dawood – Germany · **70** · 🆕
 - [Sales Solutions Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/756408) – Apaleo – Germany · remote · **82** · 🆕
 - [Onboarding Manager, DACH (f/m/d)](https://haszno.com/hu/allasok/kulso/756409) – Apaleo – Germany · remote · **82** · 🆕
-- … 72 more, marked 🆕 in the company list (all parts)
+- … 71 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (5)
 
@@ -1393,11 +1393,11 @@ Haszno Score: **79**/100
 - [Senior Cloud Platform Engineer – Data &amp; AI (m/w/d)](https://haszno.com/hu/allasok/kulso/609265) – Frankfurt am Main · **79**
 - [Java Developer – Camunda &amp; BPMN (m/w/d)](https://haszno.com/hu/allasok/kulso/609264) – Cologne · **79**
 - [Generative AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/609259) – Frankfurt am Main · **79**
-- [AI Engineer – Generative AI &amp; LLM (m/w/d)](https://haszno.com/hu/allasok/kulso/592838) – Munich · **79**
-- [AI Engineer – Generative AI &amp; LLM (m/w/d)](https://haszno.com/hu/allasok/kulso/592837) – Berlin · **79**
-- [Senior Data Engineer (Databricks) (m/w/d)](https://haszno.com/hu/allasok/kulso/592834) – Berlin · **79**
-- [Senior Data Engineer (Databricks) (m/w/d)](https://haszno.com/hu/allasok/kulso/592832) – Stuttgart · **79**
-- [Werkstudent Recruiting – Talent Acquisition (m/w/d)](https://haszno.com/hu/allasok/kulso/592831) – Frankfurt am Main · **79**
+- [AI Engineer – Generative AI &amp; LLM (m/w/d)](https://haszno.com/hu/allasok/kulso/592838) – Munich · **77**
+- [AI Engineer – Generative AI &amp; LLM (m/w/d)](https://haszno.com/hu/allasok/kulso/592837) – Berlin · **77**
+- [Senior Data Engineer (Databricks) (m/w/d)](https://haszno.com/hu/allasok/kulso/592834) – Berlin · **77**
+- [Senior Data Engineer (Databricks) (m/w/d)](https://haszno.com/hu/allasok/kulso/592832) – Stuttgart · **77**
+- [Werkstudent Recruiting – Talent Acquisition (m/w/d)](https://haszno.com/hu/allasok/kulso/592831) – Frankfurt am Main · **77**
 
 ## Comhard Gesellschaft für Bildung und Personalentwicklung mbH (1)
 
@@ -5259,9 +5259,9 @@ Haszno Score: **69**/100
 
 ## samedi GmbH (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [(Junior) Teamlead Support (m/w/d)](https://haszno.com/hu/allasok/kulso/592924) – Berlin · **75**
+- [(Junior) Teamlead Support (m/w/d)](https://haszno.com/hu/allasok/kulso/592924) – Berlin · **73**
 - [Finance Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/592841) – Berlin · **73**
 
 ## Samsara (9)
@@ -6496,7 +6496,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **77**/100
 
-- [Global Product Manager - Machine Vision (m/f/d)](https://haszno.com/hu/allasok/kulso/742733) – Berlin, Remote · **77** · 🆕
+- [Global Product Manager - Machine Vision (m/f/d)](https://haszno.com/hu/allasok/kulso/742733) – Berlin, Remote · **77**
 
 ## VISPIRON GmbH (1)
 
@@ -6683,9 +6683,9 @@ Haszno Score: **69**/100
 
 ## Withers &amp; Rogers (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Rechtsanwalt / Attorney at Law (m/f/d) - IP Litigation](https://haszno.com/hu/allasok/kulso/612599) – Munich · **73**
+- [Rechtsanwalt / Attorney at Law (m/f/d) - IP Litigation](https://haszno.com/hu/allasok/kulso/612599) – Munich · **71**
 
 ## Wolt (1)
 
@@ -6834,9 +6834,9 @@ Haszno Score: **75**/100
 
 ## ZweiDigital GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Performance Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/592836) – Frankfurt am Main · **72**
+- [Senior Performance Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/592836) – Frankfurt am Main · **70**
 
 ## Zscaler (6)
 

@@ -1,11 +1,13 @@
 # Estonia – Észtország
 
-1,067 open jobs · 358 companies · Haszno Score 56/100 · 🆕 53 new in 24 h
+1,069 open jobs · 358 companies · Haszno Score 57/100 · 🆕 55 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (53)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (55)
 
+- [Abi- ja pikapäevarühma õpetaja (1,0 koormus, lapsehoolduspuhkuse ajaks)](https://haszno.com/hu/allasok/kulso/759482) – Kurtna Kool – Kurtna · **62** · 🆕
+- [Laotöötaja-tõstukijuht](https://haszno.com/hu/allasok/kulso/759481) – Tallink Grupp AS – Estonia · **62** · 🆕
 - [E-teenuste ja infosüsteemide spetsialist](https://haszno.com/hu/allasok/kulso/758110) – Saaremaa Vallavalitsus – Estonia · **56** · 🆕
 - [IT-tehnik](https://haszno.com/hu/allasok/kulso/758109) – Saaremaa Vallavalitsus – Estonia · **56** · 🆕
 - [Tegevusterapeut](https://haszno.com/hu/allasok/kulso/758108) – Narva Haigla SA\* – Narva · **72** · 🆕
@@ -44,9 +46,7 @@
 - [Büroojuht](https://haszno.com/hu/allasok/kulso/753883) – CV-Online värbamisteenused – Estonia · **56** · 🆕
 - [Chief Data Officer](https://haszno.com/hu/allasok/kulso/753882) – ESTO AS – Estonia · remote · **70** · 🆕
 - [Group Head of Compliance](https://haszno.com/hu/allasok/kulso/753881) – ESTO AS – Estonia · remote · **70** · 🆕
-- [Senior Security Architect](https://haszno.com/hu/allasok/kulso/753880) – Bigbank AS – Estonia · **64** · 🆕
-- [Group CFO (Askend)](https://haszno.com/hu/allasok/kulso/753879) – Fontes PMP – Estonia · **56** · 🆕
-- … 13 more, marked 🆕 in the company list (all parts)
+- … 15 more, marked 🆕 in the company list (all parts)
 
 ## 1OFFICE OÜ (1)
 
@@ -1152,11 +1152,12 @@ Haszno Score: **49**/100
 - [Müügiesindaja](https://haszno.com/hu/allasok/kulso/612312) – Estonia · **49**
 - [Tootmiskoordinaator](https://haszno.com/hu/allasok/kulso/612310) – Estonia · **49**
 
-## Kurtna Kool (1)
+## Kurtna Kool (2)
 
-Haszno Score: **46**/100
+Haszno Score: **56**/100
 
-- [Klassiõpetaja (0,7 koormusega)](https://haszno.com/hu/allasok/kulso/612240) – Estonia · **46**
+- [Abi- ja pikapäevarühma õpetaja (1,0 koormus, lapsehoolduspuhkuse ajaks)](https://haszno.com/hu/allasok/kulso/759482) – Kurtna · **62** · 🆕
+- [Klassiõpetaja (0,7 koormusega)](https://haszno.com/hu/allasok/kulso/612240) – Estonia · **49**
 
 ## Lääne-Harju Vallavalitsus (2)
 
@@ -2250,10 +2251,11 @@ Haszno Score: **57**/100
 
 - [Pearaamatupidaja hulgi- ja jaemüügiettevõttesse](https://haszno.com/hu/allasok/kulso/592020) – Estonia · remote · **57**
 
-## Tallink Grupp AS (3)
+## Tallink Grupp AS (4)
 
-Haszno Score: **60**/100
+Haszno Score: **61**/100
 
+- [Laotöötaja-tõstukijuht](https://haszno.com/hu/allasok/kulso/759481) – Estonia · **62** · 🆕
 - [Klienditeenindaja Tartu Lõunakeskuse Burger Kingi](https://haszno.com/hu/allasok/kulso/592187) – Estonia · **60**
 - [Klienditeenindaja Burger King Laagri restorani](https://haszno.com/hu/allasok/kulso/591674) – Estonia · **60**
 - [Tallink hotellide vastuvõtu tiimijuht](https://haszno.com/hu/allasok/kulso/590335) – Estonia · **60**

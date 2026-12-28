@@ -1,12 +1,13 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-724 open jobs · 370 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+725 open jobs · 370 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75** · 🆕
+- [Technik/technička BOZP](https://haszno.com/hu/allasok/kulso/759495) – Dopravný podnik Bratislava, akciová spoločnosť – Bratislava · **66** · 🆕
 - [Zdravotnícky laborant/ka - Centrálne laboratórium BA (hemat.,biochémia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/758083) – Unilabs Slovensko, s. r. o. – Bratislava-Dúbravka 1187/, Bratislava · **78** · 🆕
 - [Strojný konštruktér/konštruktérka](https://haszno.com/hu/allasok/kulso/756902) – VIPO a. s. – Partizánske · **72** · 🆕
 - [Technik/Technička údržby - elektro](https://haszno.com/hu/allasok/kulso/756896) – MEGGLE Slovakia s. r. o. – Studená 35, Bratislava · **78** · 🆕
@@ -497,10 +498,11 @@ Haszno Score: **75**/100
 
 - [Zkušební technik (ČR, svět) - vhodné pro absolventy!](https://haszno.com/hu/allasok/kulso/588228) – Tylova 1, Plzeň 3-Jižní Předměstí · **75**
 
-## Dopravný podnik Bratislava, akciová spoločnosť (1)
+## Dopravný podnik Bratislava, akciová spoločnosť (2)
 
-Haszno Score: **52**/100
+Haszno Score: **59**/100
 
+- [Technik/technička BOZP](https://haszno.com/hu/allasok/kulso/759495) – Bratislava · **66** · 🆕
 - [Technik/technička BOZP](https://haszno.com/hu/allasok/kulso/594897) – Bratislavský kraj · **52**
 
 ## Dopravný podnik mesta Žiliny s.r.o. (1)

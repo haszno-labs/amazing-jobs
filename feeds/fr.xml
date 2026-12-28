@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/fr.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T12:12:14.460Z</updated>
+  <updated>2026-12-28T17:11:40.462Z</updated>
+  <entry>
+    <title>Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech – Theodo</title>
+    <id>https://haszno.com/hu/allasok/kulso/760272</id>
+    <link href="https://haszno.com/hu/allasok/kulso/760272"/>
+    <published>2026-12-28T16:42:31.116Z</published>
+    <updated>2026-12-28T16:42:31.116Z</updated>
+    <summary>Paris, Île-de-France, France · Haszno Score 72/100</summary>
+  </entry>
   <entry>
     <title>Stage - Assistant(e) Chargé de recrutement &amp; projets rh… – LVMH Moët Hennessy Louis Vuitton SE</title>
     <id>https://haszno.com/hu/allasok/kulso/745733</id>
@@ -343,6 +351,14 @@
     <summary>Franta · Haszno Score 86/100</summary>
   </entry>
   <entry>
+    <title>AI Engineer / Scientist confirmé F/H – Deloitte</title>
+    <id>https://haszno.com/hu/allasok/kulso/760270</id>
+    <link href="https://haszno.com/hu/allasok/kulso/760270"/>
+    <published>2026-12-26T00:00:00.000Z</published>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>Lyon, Auvergne-Rhône-Alpes, France · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
     <title>Lead, AI Engineering (m/f/d) – Bain &amp; Company</title>
     <id>https://haszno.com/hu/allasok/kulso/755377</id>
     <link href="https://haszno.com/hu/allasok/kulso/755377"/>
@@ -389,21 +405,5 @@
     <published>2026-12-25T18:27:08.000Z</published>
     <updated>2026-12-25T18:27:08.000Z</updated>
     <summary>France · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Lead Brand Designer – BJAK</title>
-    <id>https://haszno.com/hu/allasok/kulso/683786</id>
-    <link href="https://haszno.com/hu/allasok/kulso/683786"/>
-    <published>2026-12-25T18:22:02.000Z</published>
-    <updated>2026-12-26T07:11:43.708Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>CHARGE DE FACTURATION H/F – Hubency</title>
-    <id>https://haszno.com/hu/allasok/kulso/675686</id>
-    <link href="https://haszno.com/hu/allasok/kulso/675686"/>
-    <published>2026-12-25T11:02:04.000Z</published>
-    <updated>2026-12-25T11:02:04.000Z</updated>
-    <summary>France · Haszno Score 60/100</summary>
   </entry>
 </feed>

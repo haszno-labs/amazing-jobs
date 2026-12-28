@@ -1,10 +1,16 @@
 # Czechia – Csehország
 
-7,628 open jobs · 4,454 companies · Haszno Score 68/100 · 🆕 11 new in 24 h
+7,629 open jobs · 4,454 companies · Haszno Score 68/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## ICOM transport a.s. (1)
+
+Haszno Score: **66**/100
+
+- [Řidič kamionu MKD (M/Ž)](https://haszno.com/hu/allasok/kulso/561850) – Czechia · **66**
 
 ## IDC CEMA s.r.o. (1)
 
@@ -4424,10 +4430,11 @@ Haszno Score: **60**/100
 
 - [kuchaři (m+ž)](https://haszno.com/hu/allasok/kulso/564039) – Dobřichovice · **60**
 
-## ManpowerGroup s.r.o. (322)
+## ManpowerGroup s.r.o. (323)
 
 Haszno Score: **80**/100
 
+- [Konstruktér - menší česká firma](https://haszno.com/hu/allasok/kulso/759479) – Středočeský kraj · **84** · 🆕
 - [Stavbyvedoucí – pozemní/liniový](https://haszno.com/hu/allasok/kulso/753833) – Kraj Vysočina · **84** · 🆕
 - [Provozní elektrikář \| Rakovník \| Výrobní firma](https://haszno.com/hu/allasok/kulso/739748) – Středočeský kraj · **88**
 - [Procesní inženýr pro automatizaci](https://haszno.com/hu/allasok/kulso/735338) – Kraj Vysočina · **86**
@@ -10379,10 +10386,3 @@ Haszno Score: **56**/100
 Haszno Score: **64**/100
 
 - [zpracovatelé ovoce, zeleniny a příbuzných produktů M/Ž](https://haszno.com/hu/allasok/kulso/560846) – Bzenec · **64**
-
-## Rapasol CZ s.r.o. (2)
-
-Haszno Score: **76**/100
-
-- [Warehouse operator (m/ž)](https://haszno.com/hu/allasok/kulso/562228) – Rajhrad · **73**
-- [montážní dělník - operátor výroby (m/ž)](https://haszno.com/hu/allasok/kulso/558817) – Velemyšleves · **78**

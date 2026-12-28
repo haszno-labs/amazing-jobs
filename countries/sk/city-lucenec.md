@@ -1,8 +1,12 @@
 # Lučenec · Slovakia – Szlovákia
 
-29 open jobs · 27 companies · Haszno Score 71/100
+30 open jobs · 28 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Asistent/ka predaja - NEW YORKER - Lučenec - STOP.SHOP](https://haszno.com/hu/allasok/kulso/759492) – NEW YORKER Slovakia, s.r.o. – Lučenec · **82** · 🆕
 
 ## AGEL SK a.s. (2)
 
@@ -107,6 +111,12 @@ Haszno Score: **74**/100
 Haszno Score: **68**/100
 
 - [Čašníčka / Čašník \| TPP \| 7€h \| Moja Srdcovka Lučenec](https://haszno.com/hu/allasok/kulso/566342) – Lučenec · **68**
+
+## NEW YORKER Slovakia, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Asistent/ka predaja - NEW YORKER - Lučenec - STOP.SHOP](https://haszno.com/hu/allasok/kulso/759492) – Lučenec · **82** · 🆕
 
 ## OMEGA Lekáreň (1)
 

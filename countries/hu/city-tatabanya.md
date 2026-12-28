@@ -36,9 +36,9 @@ Haszno Score: **78**/100
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [ügyfélszerzési specialista - TATABÁNYA](https://haszno.com/hu/allasok/kulso/589146) – Tatabánya · **85**
+- [ügyfélszerzési specialista - TATABÁNYA](https://haszno.com/hu/allasok/kulso/589146) – Tatabánya · **83**
 
 ## KEYENCE CORPORATION (1)
 

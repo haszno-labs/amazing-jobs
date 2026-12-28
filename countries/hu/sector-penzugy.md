@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-385 open jobs · 231 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+386 open jobs · 231 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -374,9 +374,9 @@ Haszno Score: **67**/100
 
 ## DS Smith (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/587236) – Budapest · **69**
+- [Főkönyvelő](https://haszno.com/hu/allasok/kulso/587236) – Budapest · **67**
 
 ## Duna Aszfalt Zrt. (2)
 
@@ -764,10 +764,11 @@ Haszno Score: **65**/100
 
 - [Trade Finance Specialist](https://haszno.com/hu/allasok/kulso/619609) – Hungary · **65**
 
-## Kostal Global Business Services Center Kft. (3)
+## Kostal Global Business Services Center Kft. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [Global Compensation &amp; Benefits Specialist](https://haszno.com/hu/allasok/kulso/760250) – Budapest · **78**
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/538698) – Budapest · remote · **73**
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/515960) – Hungary · **70**
 - [Intercompany Accountant](https://haszno.com/hu/allasok/kulso/515958) – Hungary · **70**
@@ -1449,9 +1450,9 @@ Haszno Score: **62**/100
 
 ## Veeva Systems (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/450317) – Hungary · remote · **83**
+- [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/450317) – Hungary · remote · **80**
 - [Junior Statutory Reporting Accountant](https://haszno.com/hu/allasok/kulso/351659) – Hungary · remote · **80**
 - [Lead Consultant/Program Lead](https://haszno.com/hu/allasok/kulso/351652) – Hungary · remote · **80**
 

@@ -1,11 +1,12 @@
 # Trnava · Slovakia – Szlovákia
 
-274 open jobs · 148 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+275 open jobs · 149 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Predavač/ka v obchode s potravinami - predajňa Cífer](https://haszno.com/hu/allasok/kulso/759502) – Ko.Ma.Co-sk s.r.o. – Trnava · **80** · 🆕
 - [Vedúci Zmeny (m/ž) \| Mohito \| CITY ARENA \| TPP](https://haszno.com/hu/allasok/kulso/756880) – LPP Slovakia, s.r.o. – Trnava · **86** · 🆕
 - [Miluješ autá a chceš zarábať skvelé peniaze? Pridaj sa k nám - mzda až 1620€.](https://haszno.com/hu/allasok/kulso/752467) – INDEX NOSLUŠ s.r.o. – Trnava · **80** · 🆕
 
@@ -244,9 +245,9 @@ Haszno Score: **71**/100
 
 ## Dr. Martin - Zubná klinika (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Dentálna hygienička/hygienik - Dr. Martin Trnava](https://haszno.com/hu/allasok/kulso/587998) – Trnava · **69**
+- [Dentálna hygienička/hygienik - Dr. Martin Trnava](https://haszno.com/hu/allasok/kulso/587998) – Trnava · **71**
 
 ## DRAFTCOM s.r.o. (5)
 
@@ -479,6 +480,12 @@ Haszno Score: **81**/100
 Haszno Score: **76**/100
 
 - [Pracovník prevádzky (m/ž) - obchodný dom v Trnave (Trstínska)](https://haszno.com/hu/allasok/kulso/544841) – Trnava · **76**
+
+## Ko.Ma.Co-sk s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [Predavač/ka v obchode s potravinami - predajňa Cífer](https://haszno.com/hu/allasok/kulso/759502) – Trnava · **80** · 🆕
 
 ## KONN s.r.o. (1)
 

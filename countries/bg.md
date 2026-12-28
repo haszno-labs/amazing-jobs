@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,202 open jobs · 427 companies · Haszno Score 60/100 · 🆕 2 new in 24 h
+1,201 open jobs · 426 companies · Haszno Score 60/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -348,12 +348,6 @@ Haszno Score: **64**/100
 Haszno Score: **51**/100
 
 - [Камериер/ка](https://haszno.com/hu/allasok/kulso/544038) – Bulgaria · **51**
-
-## SAP (1)
-
-Haszno Score: **58**/100
-
-- [Senior Application AI Engineer - SAP Globalization AI](https://haszno.com/hu/allasok/kulso/506576) – Bulgaria · **58**
 
 ## SCT-LTD (1)
 

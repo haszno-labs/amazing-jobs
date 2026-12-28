@@ -1,10 +1,40 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,610 open jobs · 2,124 companies · Haszno Score 73/100 · 🆕 75 new in 24 h
+4,616 open jobs · 2,126 companies · Haszno Score 73/100 · 🆕 81 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
+
+## MATADOR Automotive Vráble, a.s. (13)
+
+Haszno Score: **80**/100
+
+- [Expedient/ka](https://haszno.com/hu/allasok/kulso/595179) – Vráble · **72**
+- [Zoraďovač lisov](https://haszno.com/hu/allasok/kulso/594619) – Vráble · **77**
+- [Majster/Majsterka výroby - Automotive](https://haszno.com/hu/allasok/kulso/588176) – Nitra · **81**
+- [Technológ / Technologička lisovania](https://haszno.com/hu/allasok/kulso/587809) – Vráble · **81**
+- [Výrobný skladník - vodič VZV](https://haszno.com/hu/allasok/kulso/587808) – Vráble · **81**
+- [Expedient/ka v strojárskom priemysle v Automotive](https://haszno.com/hu/allasok/kulso/585536) – Nitra · **79**
+- [Dokladač/ka / Zásobovač/ka výroby](https://haszno.com/hu/allasok/kulso/585253) – Nitra · **81**
+- [Prevádzkový zámočník - údržbár nástrojov](https://haszno.com/hu/allasok/kulso/582357) – Vráble · **81**
+- [Nástrojár/ka - brúsič/ka na guľato](https://haszno.com/hu/allasok/kulso/582354) – Vráble · **81**
+- [Zoraďovač/Zoraďovačka](https://haszno.com/hu/allasok/kulso/580677) – Nitra · **79**
+- [Nástrojár/ka](https://haszno.com/hu/allasok/kulso/575395) – Nitra · **81**
+- [Výrobný skladník/skladníčka](https://haszno.com/hu/allasok/kulso/557392) – Nitra · **84**
+- [Tímlíder(ka) dodávateľského a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/545994) – Vráble · **84**
+
+## Matej Hrošovský (1)
+
+Haszno Score: **65**/100
+
+- [Čašník / Čašníčka do pohostinstva Na Rohu](https://haszno.com/hu/allasok/kulso/587100) – 1. mája 21, Žilina · **65**
+
+## MATERASSO Slovakia s.r.o (1)
+
+Haszno Score: **79**/100
+
+- [Hlavná účtovníčka / hlavný účtovník](https://haszno.com/hu/allasok/kulso/582348) – Oravské Veselé · **79**
 
 ## Materiálovotechnologická fakulta STU so sídlom v Trnave (1)
 
@@ -12,10 +42,11 @@ Haszno Score: **57**/100
 
 - [Odborný pracovník/pracovníčka pre verejné obstarávanie](https://haszno.com/hu/allasok/kulso/595087) – MTF STU, Jána Bottu, Trnava · **57**
 
-## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (10)
+## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (11)
 
 Haszno Score: **79**/100
 
+- [Skladník s VZV – Devínska Nová Ves - ubytovanie a doprava zabezpečená (p001)](https://haszno.com/hu/allasok/kulso/759500) – Bratislava · **86** · 🆕
 - [Manipulant v sklade – Bratislava \| doprava a ubytovanie zabezpečené (p002)](https://haszno.com/hu/allasok/kulso/755471) – Bratislava · **86** · 🆕
 - [Balenie čokoládových výrobkov (p1069)](https://haszno.com/hu/allasok/kulso/592807) – Cífer · **75**
 - [Skladník VZV - Čachtice (p1083)](https://haszno.com/hu/allasok/kulso/592685) – Čachtice · **75**

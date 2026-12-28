@@ -179,9 +179,9 @@ Haszno Score: **82**/100
 
 ## Rise Technical Recruitment Limited (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Business Development Manager (Automotive)](https://haszno.com/hu/allasok/kulso/612798) – Dublin · **88**
+- [Business Development Manager (Automotive)](https://haszno.com/hu/allasok/kulso/612798) – Dublin · **86**
 
 ## RNLI (1)
 
@@ -215,9 +215,9 @@ Haszno Score: **69**/100
 
 ## The Portfolio Group (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior Customer Service Agent](https://haszno.com/hu/allasok/kulso/611993) – Dublin · **78**
+- [Senior Customer Service Agent](https://haszno.com/hu/allasok/kulso/611993) – Dublin · **76**
 
 ## Tines (1)
 

@@ -1,18 +1,19 @@
 # Czechia – Csehország
 
-7,628 open jobs · 4,454 companies · Haszno Score 68/100 · 🆕 11 new in 24 h
+7,629 open jobs · 4,454 companies · Haszno Score 68/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Office Account Manager](https://haszno.com/hu/allasok/kulso/758072) – Futuro Invest – Praha · **59** · 🆕
 - [💬 Head of Security \| Hands-on Security Lead - Dotykačka](https://haszno.com/hu/allasok/kulso/758073) – Dotykačka ČR s.r.o. – Praha · **77** · 🆕
 - [Technical Support Engineer \| Pomoz nám měnit budoucnost zemědělství!](https://haszno.com/hu/allasok/kulso/755397) – ULLMANNA – Brno · **69** · 🆕
 - [Senior Fullstack Developer PHP Symfony &amp; Vue 3 (Full-Remote, Hradec Králové výhodou)](https://haszno.com/hu/allasok/kulso/755396) – recruitis.io s.r.o. – Hradec Králové · **77** · 🆕
 - [Administrátor/ka obsahu na portálu pro dospělé](https://haszno.com/hu/allasok/kulso/753828) – Scrumworks, s.r.o. – Czechia · remote · **77** · 🆕
+- [Konstruktér - menší česká firma](https://haszno.com/hu/allasok/kulso/759479) – ManpowerGroup s.r.o. – Středočeský kraj · **84** · 🆕
 - [Práca na doma cez sociálne siete aj pre mamičky na materskej, popri práci](https://haszno.com/hu/allasok/kulso/758076) – Júlia Mikolášová – Czechia · remote · **62** · 🆕
 - [HR Specialist](https://haszno.com/hu/allasok/kulso/758075) – PŘEDVÝBĚR.CZ a.s. – Praha · **84** · 🆕
 - [Strojní montér/ka️ \| 1 směna \| nábor. příspěvek 40 000 Kč](https://haszno.com/hu/allasok/kulso/753836) – HOFMANN WIZARD s.r.o. – Hulín, Okres Kroměříž · **84** · 🆕
@@ -364,7 +365,7 @@ Haszno Score: **79**/100
 - [PPC Specialist\: Milionové rozpočty, pestré značky a vlastní AI tools](https://haszno.com/hu/allasok/kulso/586407) – Praha · **80**
 - [🚀 Social Ads Specialist \| Spravuj kampaně pro velké hráče](https://haszno.com/hu/allasok/kulso/579994) – Praha · **80**
 - [Marketing Consultant \| Full-funnel strategie a rozvoj lídrů trhu](https://haszno.com/hu/allasok/kulso/543796) – Praha · **77**
-- [Konzultant pro CDP Bloomreach\: ovládni marketingovou „formuli 1“](https://haszno.com/hu/allasok/kulso/542146) – Praha · **80**
+- [Konzultant pro CDP Bloomreach\: ovládni marketingovou „formuli 1“](https://haszno.com/hu/allasok/kulso/542146) – Praha · **77**
 
 ## ACP Traductera, a.s. (1)
 
@@ -10629,9 +10630,3 @@ Haszno Score: **70**/100
 Haszno Score: **64**/100
 
 - [Dělník v oblasti výstavby budov](https://haszno.com/hu/allasok/kulso/562272) – Ústí nad Orlicí · **64**
-
-## ICOM transport a.s. (1)
-
-Haszno Score: **66**/100
-
-- [Řidič kamionu MKD (M/Ž)](https://haszno.com/hu/allasok/kulso/561850) – Czechia · **66**

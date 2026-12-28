@@ -13,10 +13,10 @@
 
 ## ABB (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – China · **77** · 🆕
-- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – Xiamen, Fujian, China · **75**
+- [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – Xiamen, Fujian, China · **73**
 
 ## Abbott (2)
 

@@ -657,9 +657,9 @@ Haszno Score: **82**/100
 
 ## Kuka Systems GMBH Branch Office Paris (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Villanyszerelő (Electrical operator 4)](https://haszno.com/hu/allasok/kulso/655419) – Füzesgyarmat · **84**
+- [Villanyszerelő (Electrical operator 4)](https://haszno.com/hu/allasok/kulso/655419) – Füzesgyarmat · **79**
 
 ## Kupmet Kft. (1)
 
@@ -815,12 +815,12 @@ Haszno Score: **78**/100
 
 ## MOL Group (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Karbantartás tervező mérnök (forgógépes terület)](https://haszno.com/hu/allasok/kulso/748516) – Tiszaújváros · **80**
 - [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – Budapest · **84**
 - [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – Százhalombatta · **84**
-- [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **84**
+- [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **79**
 
 ## Molnar (1)
 

@@ -14,9 +14,9 @@
 
 ## A Credit Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Beszerző](https://haszno.com/hu/allasok/kulso/589165) – Mór · **76**
+- [Beszerző](https://haszno.com/hu/allasok/kulso/589165) – Mór · **74**
 
 ## A.P. Moller - Maersk (1)
 
@@ -200,9 +200,9 @@ Haszno Score: **83**/100
 
 ## Burgonya és Mas Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Sofőr, gépjárművezető](https://haszno.com/hu/allasok/kulso/589066) – Budapest · **73**
+- [Sofőr, gépjárművezető](https://haszno.com/hu/allasok/kulso/589066) – Budapest · **71**
 
 ## Butopêa (1)
 
@@ -306,9 +306,9 @@ Haszno Score: **86**/100
 
 ## Deutsche Bahn (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **78**
+- [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **73**
 
 ## Dhl Express Hungary Forwarding And Services LLC (1)
 
@@ -318,9 +318,9 @@ Haszno Score: **65**/100
 
 ## DHL Supply Chain (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/659361) – Miskolc · **76**
+- [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/659361) – Miskolc · **71**
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (4)
 
@@ -658,7 +658,7 @@ Haszno Score: **78**/100
 
 - [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/741086) – Kiskunfélegyháza · **78**
 
-## Idomsoft Zrt. (1)
+## IdomSoft Zrt. (1)
 
 Haszno Score: **73**/100
 
@@ -855,7 +855,7 @@ Haszno Score: **80**/100
 
 - [Wolt futár diákmunka – Mosónmagyaróváron, suli mellett](https://haszno.com/hu/allasok/kulso/601390) – Hungary · **80**
 - [Wolt futár diákmunka – Suli mellett, Sopronba](https://haszno.com/hu/allasok/kulso/601389) – Hungary · **80**
-- [Wolt futár diákmunka – Suli mellett, Tata](https://haszno.com/hu/allasok/kulso/601388) – Tata · **80**
+- [Wolt futár diákmunka – Suli mellett, Tata](https://haszno.com/hu/allasok/kulso/601388) – Hungary · **80**
 
 ## Magyar Posta Zrt. (3)
 
@@ -1484,9 +1484,9 @@ Haszno Score: **72**/100
 
 ## Wizz Air (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Indirect Procurement Manager - Aircraft Maintenance](https://haszno.com/hu/allasok/kulso/620216) – Budapest · **73**
+- [Indirect Procurement Manager - Aircraft Maintenance](https://haszno.com/hu/allasok/kulso/620216) – Budapest · **75**
 
 ## Wolt (1)
 

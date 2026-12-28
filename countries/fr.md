@@ -1,11 +1,12 @@
 # France – Franciaország
 
-708 open jobs · 88 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+710 open jobs · 89 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech](https://haszno.com/hu/allasok/kulso/760272) – Theodo – Paris, Île-de-France, France · **72** · 🆕
 - [Stage - Assistant(e) Chargé de recrutement &amp; projets rh…](https://haszno.com/hu/allasok/kulso/745733) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage - Assistant(e) Amélioration Continue Transports &amp;…](https://haszno.com/hu/allasok/kulso/745734) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – Samsara – France · **77** · 🆕
@@ -81,9 +82,9 @@ Haszno Score: **82**/100
 
 ## Alan (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Paris, Île-de-France, France · **73**
+- [Design Ops](https://haszno.com/hu/allasok/kulso/588162) – Paris, Île-de-France, France · **71**
 - [Fullstack Software Engineer (x/f/m) - Growth](https://haszno.com/hu/allasok/kulso/588160) – France · remote · **71**
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/540349) – France · remote · **69**
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/540348) – France · remote · **69**
@@ -175,10 +176,11 @@ Haszno Score: **71**/100
 
 - [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/459847) – France · remote · **71**
 
-## Deloitte (2)
+## Deloitte (3)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
+- [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/760270) – Lyon, Auvergne-Rhône-Alpes, France · **76**
 - [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Grenoble, Auvergne-Rhône-Alpes, France · **78**
 - [Senior AI Software Engineer (F/H)](https://haszno.com/hu/allasok/kulso/523515) – France · **61**
 
@@ -1116,6 +1118,12 @@ Haszno Score: **73**/100
 - [QA Automation Engineer – France](https://haszno.com/hu/allasok/kulso/616463) – Franta · remote · **73**
 - [Python Developer – France](https://haszno.com/hu/allasok/kulso/616460) – Franta · remote · **73**
 - [DevOps Engineer – France](https://haszno.com/hu/allasok/kulso/616458) – Franta · remote · **73**
+
+## Theodo (1)
+
+Haszno Score: **72**/100
+
+- [Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech](https://haszno.com/hu/allasok/kulso/760272) – Paris, Île-de-France, France · **72** · 🆕
 
 ## TransPerfect (2)
 

@@ -1,10 +1,17 @@
 # Czechia – Csehország
 
-7,628 open jobs · 4,454 companies · Haszno Score 68/100 · 🆕 11 new in 24 h
+7,629 open jobs · 4,454 companies · Haszno Score 68/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## Rapasol CZ s.r.o. (2)
+
+Haszno Score: **76**/100
+
+- [Warehouse operator (m/ž)](https://haszno.com/hu/allasok/kulso/562228) – Rajhrad · **73**
+- [montážní dělník - operátor výroby (m/ž)](https://haszno.com/hu/allasok/kulso/558817) – Velemyšleves · **78**
 
 ## RAPO BRNO, s.r.o. (2)
 

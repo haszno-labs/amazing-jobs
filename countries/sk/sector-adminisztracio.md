@@ -1,11 +1,13 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-543 open jobs · 414 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+545 open jobs · 416 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Zubný asistent / Zdravotnícky asistent - Piešťany](https://haszno.com/hu/allasok/kulso/759506) – Dr. Martin - Zubná klinika – Piešťany · **74** · 🆕
+- [Zubný asistent / asistentka](https://haszno.com/hu/allasok/kulso/759505) – Malacky Dent s.r.o. – Zámocká 8, Malacky · **82** · 🆕
 - [Asistent/ka ekonomiky a prevádzky zdravotníckych zariadení](https://haszno.com/hu/allasok/kulso/758091) – Diamond Medical, s.r.o. – Nové Zámky · **79** · 🆕
 - [Asistent/asistentka predaja - novinový stánok SANDOKAN Nitra](https://haszno.com/hu/allasok/kulso/758087) – MEDIAPRESS Bratislava a.s. – Sandokan, Jurkovičova, Nitra · **77** · 🆕
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/758085) – Unilabs Slovensko, s. r. o. – Bratislava · **78** · 🆕
@@ -543,6 +545,12 @@ Haszno Score: **68**/100
 Haszno Score: **72**/100
 
 - [Administrátor/administrátorka](https://haszno.com/hu/allasok/kulso/585333) – Bratislava · **72**
+
+## Dr. Martin - Zubná klinika (1)
+
+Haszno Score: **74**/100
+
+- [Zubný asistent / Zdravotnícky asistent - Piešťany](https://haszno.com/hu/allasok/kulso/759506) – Piešťany · **74** · 🆕
 
 ## DSN s. r. o. (1)
 
@@ -1295,6 +1303,12 @@ Haszno Score: **77**/100
 Haszno Score: **71**/100
 
 - [Administratívny asistent/ka - Trainee](https://haszno.com/hu/allasok/kulso/578960) – Námestovo · **71**
+
+## Malacky Dent s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Zubný asistent / asistentka](https://haszno.com/hu/allasok/kulso/759505) – Zámocká 8, Malacky · **82** · 🆕
 
 ## MANADENT s.r.o. (1)
 

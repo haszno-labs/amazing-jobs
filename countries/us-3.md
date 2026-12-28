@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 371 new in 24 h
+9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 353 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3257,7 +3257,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Sr. Marketing Manager, Events](https://haszno.com/hu/allasok/kulso/746662) – United States · remote · **73** · 🆕
+- [Sr. Marketing Manager, Events](https://haszno.com/hu/allasok/kulso/746662) – United States · remote · **73**
 
 ## Nextiva (1)
 
@@ -3736,7 +3736,7 @@ Haszno Score: **78**/100
 Haszno Score: **72**/100
 
 - [Senior Software Engineer Aerial Platform](https://haszno.com/hu/allasok/kulso/747688) – United States · **77** · 🆕
-- [Senior Software Engineer, System Validation - EDA Infrastructure](https://haszno.com/hu/allasok/kulso/742918) – United States · **77** · 🆕
+- [Senior Software Engineer, System Validation - EDA Infrastructure](https://haszno.com/hu/allasok/kulso/742918) – United States · **77**
 - [Enterprise ISV Account Manager](https://haszno.com/hu/allasok/kulso/666492) – United States · **77**
 - [Senior Solutions Architect, Large Scale AI Inference](https://haszno.com/hu/allasok/kulso/609454) – United States · **72**
 - [Senior Package Layout Engineer - Hardware](https://haszno.com/hu/allasok/kulso/569206) – United States · **70**
@@ -4427,9 +4427,9 @@ Haszno Score: **74**/100
 
 Haszno Score: **81**/100
 
-- [Senior Product Designer, Design Systems](https://haszno.com/hu/allasok/kulso/746661) – United States · remote · **82** · 🆕
-- [Senior Product Manager, Member Coverage &amp; Support](https://haszno.com/hu/allasok/kulso/746657) – United States · remote · **82** · 🆕
-- [Senior Software Engineer, Cloud Infrastructure / SRE](https://haszno.com/hu/allasok/kulso/746654) – United States · remote · **82** · 🆕
+- [Senior Product Designer, Design Systems](https://haszno.com/hu/allasok/kulso/746661) – United States · remote · **82**
+- [Senior Product Manager, Member Coverage &amp; Support](https://haszno.com/hu/allasok/kulso/746657) – United States · remote · **82**
+- [Senior Software Engineer, Cloud Infrastructure / SRE](https://haszno.com/hu/allasok/kulso/746654) – United States · remote · **82**
 - [Associate, Strategic Finance](https://haszno.com/hu/allasok/kulso/737469) – United States · remote · **82**
 - [Group Product Manager, Lucie Platform](https://haszno.com/hu/allasok/kulso/737468) – United States · remote · **82**
 - [Manager, Service Transformation](https://haszno.com/hu/allasok/kulso/737467) – United States · remote · **82**
@@ -4503,8 +4503,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [Business Manager, Product Pricing &amp; Forecasting](https://haszno.com/hu/allasok/kulso/746660) – United States · remote · **72** · 🆕
-- [Business Operations Lead](https://haszno.com/hu/allasok/kulso/746656) – United States · remote · **72** · 🆕
+- [Business Manager, Product Pricing &amp; Forecasting](https://haszno.com/hu/allasok/kulso/746660) – United States · remote · **72**
+- [Business Operations Lead](https://haszno.com/hu/allasok/kulso/746656) – United States · remote · **72**
 
 ## Oura Health Ltd (3)
 
@@ -5818,8 +5818,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [GTM Recruiter](https://haszno.com/hu/allasok/kulso/746669) – United States · remote · **76** · 🆕
-- [Technical Recruiter - Specialized Eng](https://haszno.com/hu/allasok/kulso/746664) – United States · remote · **80** · 🆕
+- [GTM Recruiter](https://haszno.com/hu/allasok/kulso/746669) – United States · remote · **76**
+- [Technical Recruiter - Specialized Eng](https://haszno.com/hu/allasok/kulso/746664) – United States · remote · **80**
 - [Security Analyst, Third-Party Ecosystem Risk Management](https://haszno.com/hu/allasok/kulso/533443) – United States · remote · **69**
 
 ## Planet Technologies (1)
@@ -9682,7 +9682,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Sr. Contracts Manager - Renewable Energy](https://haszno.com/hu/allasok/kulso/746668) – United States · remote · **73** · 🆕
+- [Sr. Contracts Manager - Renewable Energy](https://haszno.com/hu/allasok/kulso/746668) – United States · remote · **73**
 
 ## SB Harvesting, Inc. (1)
 
@@ -9723,10 +9723,10 @@ Haszno Score: **68**/100
 
 ## ScaleOps (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [VP of Channels and Alliances](https://haszno.com/hu/allasok/kulso/602915) – United States · **68**
-- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/593024) – United States · **68**
+- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/593024) – United States · **66**
 
 ## Scallion Farms Partnership (1)
 
@@ -10330,11 +10330,11 @@ Haszno Score: **68**/100
 
 ## SGS (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Senior Product Manager IATF 16949](https://haszno.com/hu/allasok/kulso/662105) – United States · **77**
 - [Sr Director, Business Development, NAM Agri Trade Services](https://haszno.com/hu/allasok/kulso/626849) – United States · **72**
-- [Regional Sales Manager, Aviation](https://haszno.com/hu/allasok/kulso/593023) – United States · **72**
+- [Regional Sales Manager, Aviation](https://haszno.com/hu/allasok/kulso/593023) – United States · **70**
 
 ## SH MASONRY (1)
 
@@ -12232,3 +12232,9 @@ Haszno Score: **69**/100
 Haszno Score: **66**/100
 
 - [Farm Worker](https://haszno.com/hu/allasok/kulso/704288) – Wynne, AR · **66**
+
+## STEVE'S LAWNS INC (1)
+
+Haszno Score: **68**/100
+
+- [Landscape laborer](https://haszno.com/hu/allasok/kulso/704682) – Chestnut Ridge, NY · **68**

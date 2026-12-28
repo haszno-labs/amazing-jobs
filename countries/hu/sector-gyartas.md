@@ -19,9 +19,9 @@
 
 ## A Credit Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Beszállítói minőségügyi mérnök(SQE)](https://haszno.com/hu/allasok/kulso/589192) – Mór · **76**
+- [Beszállítói minőségügyi mérnök(SQE)](https://haszno.com/hu/allasok/kulso/589192) – Mór · **74**
 
 ## ABACUS MEDICINE (1)
 
@@ -320,12 +320,12 @@ Haszno Score: **79**/100
 
 ## Egis Pharmaceuticals PLC (4)
 
-Haszno Score: **92**/100
+Haszno Score: **90**/100
 
 - [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/753153) – Budapest · **90** · 🆕
 - [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Budapest · **92** · 🆕
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/745758) – Budapest · **92**
-- [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/659356) – Budapest · **92**
+- [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/659356) – Budapest · **87**
 
 ## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -792,10 +792,10 @@ Haszno Score: **86**/100
 
 ## Norsk Hydro (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **82**
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **82**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **77**
 
 ## Omterra (2)
 

@@ -6,6 +6,54 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4** · [5](companies-5.md)
 
+## Rödl Outsourcing, s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/591746) – Landererova, Bratislava · **66**
+
+## RR Slovakia a.s. (1)
+
+Haszno Score: **61**/100
+
+- [CNC obrábač/obrábačka kovov](https://haszno.com/hu/allasok/kulso/609220) – Zvolen · **61**
+
+## RS Mansory s.r.o. (1)
+
+Haszno Score: **58**/100
+
+- [Realitný maklér - Práca snov](https://haszno.com/hu/allasok/kulso/594543) – Žilinský kraj · **58**
+
+## RSBA, s.r.o (1)
+
+Haszno Score: **77**/100
+
+- [Supervízor / Supervízorka upratovacích služieb – Zvolen](https://haszno.com/hu/allasok/kulso/651143) – Banskobystrický kraj · **77**
+
+## RSM SK s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Senior Tax Consultant pre medzinárodných klientov M/Ž](https://haszno.com/hu/allasok/kulso/585414) – Galvaniho, Bratislava · **66**
+
+## Rubix Slovakia s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Admin – pomocná sila v učtárni](https://haszno.com/hu/allasok/kulso/566362) – Bánovská cesta 13, Žilina · **73**
+
+## RUMAPEX s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Pracovník autopožičovňe](https://haszno.com/hu/allasok/kulso/580605) – Šúrovce · **69**
+
+## RUPPENTHAL, spol. s r.o. (1)
+
+Haszno Score: **69**/100
+
+- [Vodič/ka medzinárodnej kamiónovej prepravy](https://haszno.com/hu/allasok/kulso/639182) – Dunajská Streda · **69**
+
 ## Ružinovský domov seniorov (3)
 
 Haszno Score: **68**/100
@@ -6724,17 +6772,3 @@ Haszno Score: **62**/100
 Haszno Score: **58**/100
 
 - [špeciálny pedagóg/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/592776) – Základná škola, Šarfická, Blatné · **58**
-
-## Základná škola, Ščasného 22, Nitra (2)
-
-Haszno Score: **69**/100
-
-- [Špeciálny/a pedagóg/ička](https://haszno.com/hu/allasok/kulso/555473) – Základná škola, Sčasného, Dražovce, Nitra · **68**
-- [Učiteľ/ka ZŠ (2.stupeň)](https://haszno.com/hu/allasok/kulso/554204) – Sčasného 22, Nitra-Dražovce · **70**
-
-## Základná škola, Železničná 14, Bratislava (2)
-
-Haszno Score: **59**/100
-
-- [Učiteľka/Učiteľ 1.stupňa](https://haszno.com/hu/allasok/kulso/594974) – Železničná 14, Bratislava · **58**
-- [Učiteľ/Učiteľka 2. stupňa](https://haszno.com/hu/allasok/kulso/594970) – Železničná 14, Bratislava · **60**

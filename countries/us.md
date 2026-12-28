@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 371 new in 24 h
+9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 353 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (371)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (353)
 
 - [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/757658) – RFOptix – United States · **70** · 🆕
 - [Digital Growth &amp; Advertising Consultant – Work From Home](https://haszno.com/hu/allasok/kulso/757661) – M I Enterprise – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/757737) – Mutual Of Omaha – United States · **75** · 🆕
 - [Director - Solution Train Engineer](https://haszno.com/hu/allasok/kulso/757738) – Mutual Of Omaha – United States · **75** · 🆕
 - [Manager FDS Development](https://haszno.com/hu/allasok/kulso/757739) – Mutual Of Omaha – United States · **75** · 🆕
-- … 331 more, marked 🆕 in the company list (all parts)
+- … 313 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -5861,8 +5861,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **76**/100
 
-- [Senior Manager, Finance &amp; Strategy - Expansion](https://haszno.com/hu/allasok/kulso/746671) – United States · remote · **76** · 🆕
-- [Head of Sales Enablement](https://haszno.com/hu/allasok/kulso/746665) – United States · remote · **76** · 🆕
+- [Senior Manager, Finance &amp; Strategy - Expansion](https://haszno.com/hu/allasok/kulso/746671) – United States · remote · **76**
+- [Head of Sales Enablement](https://haszno.com/hu/allasok/kulso/746665) – United States · remote · **76**
 - [Account Executive](https://haszno.com/hu/allasok/kulso/670319) – United States · remote · **76**
 - [Senior AI Software Engineer, Product](https://haszno.com/hu/allasok/kulso/670313) – United States · remote · **76**
 
@@ -6507,8 +6507,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Director of Client Engagement - Building Commissioning](https://haszno.com/hu/allasok/kulso/746673) – United States · remote · **74** · 🆕
-- [HRIS Technical Administrator](https://haszno.com/hu/allasok/kulso/746667) – United States · remote · **76** · 🆕
+- [Director of Client Engagement - Building Commissioning](https://haszno.com/hu/allasok/kulso/746673) – United States · remote · **74**
+- [HRIS Technical Administrator](https://haszno.com/hu/allasok/kulso/746667) – United States · remote · **76**
 
 ## CAI Software (1)
 
@@ -8531,7 +8531,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **77**/100
 
-- [Senior Vice President of Marketing](https://haszno.com/hu/allasok/kulso/746658) – United States · remote · **80** · 🆕
+- [Senior Vice President of Marketing](https://haszno.com/hu/allasok/kulso/746658) – United States · remote · **80**
 - [Cobalt Core Pentester - US Remote-Only](https://haszno.com/hu/allasok/kulso/637529) – United States · remote · **73**
 - [Senior Channel Account Manager, US](https://haszno.com/hu/allasok/kulso/637526) – United States · remote · **79**
 - [Senior Technical Product Manager](https://haszno.com/hu/allasok/kulso/637524) – United States · remote · **75**
@@ -10734,7 +10734,7 @@ Haszno Score: **76**/100
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/740337) – Seattle, WA · **78**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/734651) – Austin, TX · **78**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702967) – Los Angeles, CA · **78**
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659866) – Austin, TX · **80**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659866) – Austin, TX · **75**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641206) – New York, NY · **75**
 - [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/641201) – Chicago, IL · **75**
 - [Manager, AI Risk &amp; Validation](https://haszno.com/hu/allasok/kulso/588158) – Los Angeles, CA · **71**

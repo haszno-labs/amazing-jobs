@@ -132,9 +132,9 @@ Haszno Score: **71**/100
 
 ## Dr. Martin - Zubná klinika (1)
 
-Haszno Score: **53**/100
+Haszno Score: **55**/100
 
-- [Zubný lekár/zubná lekárka – po rokoch voľné miesto na klinike Dr. Martin, Antolská - plat do 15.000 euro](https://haszno.com/hu/allasok/kulso/592442) – Antolská, Petržalka · **53**
+- [Zubný lekár/zubná lekárka – po rokoch voľné miesto na klinike Dr. Martin, Antolská - plat do 15.000 euro](https://haszno.com/hu/allasok/kulso/592442) – Antolská, Petržalka · **55**
 
 ## DTW, s.r.o. (2)
 

@@ -1,14 +1,15 @@
 # Netherlands – Hollandia
 
-176 open jobs · 65 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+178 open jobs · 65 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Práca v sklade so značkovým oblečením, kozmetikou a elektronikou! Mzda až do 3 506€ mes. Nástup 11.1.2027 – miesta sa rýchlo míňajú, neváhaj!](https://haszno.com/hu/allasok/kulso/759501) – Joxfy s. r. o. – Netherlands · **70** · 🆕
+- [Práca v sklade so značkovým oblečením, kozmetikou a elektronikou! Mzda až do 3 506€ mes. Nástup 11.1.2027 – miesta sa rýchlo míňajú, neváhaj!](https://haszno.com/hu/allasok/kulso/759480) – Joxfy s. r. o. – Netherlands · **70** · 🆕
 - [AI &amp; Automation Engineer - PLC Banen](https://haszno.com/hu/allasok/kulso/745506) – Jobster – Eindhoven, North Brabant, Netherlands · **74** · 🆕
 - [Automation Engineer RPA &amp; AI - PLC Banen](https://haszno.com/hu/allasok/kulso/745505) – Jobster – Utrecht, Netherlands · **74** · 🆕
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/740345) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -117,7 +118,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/740345) – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
+- [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/740345) – Amsterdam, North Holland, Netherlands · remote · **80**
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/540352) – Netherlands · remote · **73**
 
 ## Duijndam Works (2)
@@ -250,10 +251,12 @@ Haszno Score: **74**/100
 - [AI &amp; Automation Engineer - PLC Banen](https://haszno.com/hu/allasok/kulso/745506) – Eindhoven, North Brabant, Netherlands · **74** · 🆕
 - [Automation Engineer RPA &amp; AI - PLC Banen](https://haszno.com/hu/allasok/kulso/745505) – Utrecht, Netherlands · **74** · 🆕
 
-## Joxfy s. r. o. (12)
+## Joxfy s. r. o. (14)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
+- [Práca v sklade so značkovým oblečením, kozmetikou a elektronikou! Mzda až do 3 506€ mes. Nástup 11.1.2027 – miesta sa rýchlo míňajú, neváhaj!](https://haszno.com/hu/allasok/kulso/759501) – Netherlands · **70** · 🆕
+- [Práca v sklade so značkovým oblečením, kozmetikou a elektronikou! Mzda až do 3 506€ mes. Nástup 11.1.2027 – miesta sa rýchlo míňajú, neváhaj!](https://haszno.com/hu/allasok/kulso/759480) – Netherlands · **70** · 🆕
 - [Jednoduchá výroba a balenie croissantov, škoricových roliek a iného pečiva. Zárobok až 2895€ + nadčasy. Pre páry a aj bez praxe! Stačí ti základná AJ.](https://haszno.com/hu/allasok/kulso/591025) – Netherlands · **61**
 - [Práca v sklade DPD! Zarob až 3 183€ mesačne! Triedenie balíkov, teplé pracovné prostredie, možnosť nadčasov a super kolektív. Práca aj počas decembra.](https://haszno.com/hu/allasok/kulso/582394) – Holandsko · **73**
 - [Je čas zarobiť viac! Práca v sklade so sladkosťami, drogériou, potravinami a nápojmi. Pracuj na 3 zmeny a zarábaj bomby. Mzda až do 3550€ mesačne!](https://haszno.com/hu/allasok/kulso/582390) – Holandsko · **73**

@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,016 open jobs · 551 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
+2,016 open jobs · 551 companies · Haszno Score 73/100 · 🆕 43 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (43)
 
 - [REFERENT COMERT EXTERIOR](https://haszno.com/hu/allasok/kulso/758111) – SC INFOMED FLUIDS SRL – București · **77** · 🆕
 - [SOFER DISTRIBUTIE](https://haszno.com/hu/allasok/kulso/758112) – INFOMED FLUIDS SRL – București · **75** · 🆕
@@ -46,7 +46,7 @@
 - [Lead-Software-Engineer](https://haszno.com/hu/allasok/kulso/744361) – LSEG – București · **78** · 🆕
 - [Principal Network Test Engineer](https://haszno.com/hu/allasok/kulso/744362) – LSEG – București · **78** · 🆕
 - [Tech Lead (Supervizor productie)](https://haszno.com/hu/allasok/kulso/744363) – DRÄXLMAIER Group – Timișoara · **76** · 🆕
-- … 4 more, marked 🆕 in the company list (all parts)
+- … 3 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -1491,9 +1491,9 @@ Haszno Score: **69**/100
 
 ## ELECTRO-ALFA INTERNATIONAL S.A. (3)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
-- [Manager Calitate Fabrici](https://haszno.com/hu/allasok/kulso/613993) – Botoșani · **68**
+- [Manager Calitate Fabrici](https://haszno.com/hu/allasok/kulso/613993) – Botoșani · **65**
 - [Responsabil Calitate Furnizori](https://haszno.com/hu/allasok/kulso/612835) – Iași (Iași) · **70**
 - [MARKETING SPECIALIST](https://haszno.com/hu/allasok/kulso/612456) – Cernavodă · **60**
 
@@ -2433,7 +2433,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **81**/100
 
-- [Day Shift Truck Planner ( Transport Coordinator )](https://haszno.com/hu/allasok/kulso/744367) – București · **81** · 🆕
+- [Day Shift Truck Planner ( Transport Coordinator )](https://haszno.com/hu/allasok/kulso/744367) – București · **81**
 
 ## JOBCONSULT S.R.L. (14)
 
