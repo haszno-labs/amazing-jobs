@@ -11,13 +11,13 @@ Haszno Score: **69**/100
 - [Predajca náhradných dielov a príslušenstva v autoservise (m/ž)](https://haszno.com/hu/allasok/kulso/587857) – Žilinská cesta, Piešťany · **67**
 - [Vedúci predaja náhradných dielov a príslušenstva v autoservise (m/ž)](https://haszno.com/hu/allasok/kulso/587193) – Žilinská cesta, Piešťany · **71**
 - [Autoklampiar - karosár (Škoda/Seat/VW)](https://haszno.com/hu/allasok/kulso/582368) – Žilinská cesta, Piešťany · **69**
-- [Upratovač/ka - prevádzka Piešťany](https://haszno.com/hu/allasok/kulso/567280) – ARAVER a.s., Piešťany - autorizovaný predaj a servis Škoda, Volkswagen, Piešťany · **70**
+- [Upratovač/ka - prevádzka Piešťany](https://haszno.com/hu/allasok/kulso/567280) – ARAVER a.s., Piešťany - autorizovaný predaj a servis Škoda, Volkswagen, Piešťany · **67**
 
 ## Action Slovakia s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Zástupca/-kyňa vedúceho predajne - Action Piešťany](https://haszno.com/hu/allasok/kulso/574646) – Piešťany · **70**
+- [Zástupca/-kyňa vedúceho predajne - Action Piešťany](https://haszno.com/hu/allasok/kulso/574646) – Piešťany · **67**
 
 ## Almo Group Transport (1)
 
@@ -158,9 +158,9 @@ Haszno Score: **73**/100
 
 ## MICHELL, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Brigádnička/brigádnik do predajne s módou Michell Fashion do OC AUPARK Piešťany](https://haszno.com/hu/allasok/kulso/567198) – Aupark Piešťany, Nitrianska, Piešťany · **74**
+- [Brigádnička/brigádnik do predajne s módou Michell Fashion do OC AUPARK Piešťany](https://haszno.com/hu/allasok/kulso/567198) – Aupark Piešťany, Nitrianska, Piešťany · **71**
 
 ## MM Job družstvo (1)
 
@@ -263,16 +263,16 @@ Haszno Score: **75**/100
 
 ## STAKOTRA MANUFACTURING, s.r.o. (8)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Geodet/Geodetka](https://haszno.com/hu/allasok/kulso/595047) – Piešťany · **75**
 - [Strojný zámočník/dispečer - strojná zámočníčka/dispečerka](https://haszno.com/hu/allasok/kulso/582553) – Piešťany · **79**
 - [Obrábač/Obrábačka kovov](https://haszno.com/hu/allasok/kulso/576771) – Piešťany · **79**
-- [Strojný zámočník / Strojná zámočníčka](https://haszno.com/hu/allasok/kulso/574820) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **82**
-- [Programátor / Programátorka CNC obrábacieho centra](https://haszno.com/hu/allasok/kulso/574819) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **82**
-- [Projektový manažér / Projektová manažérka](https://haszno.com/hu/allasok/kulso/574817) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **82**
-- [Zvárač / Zváračka MAG + TIG](https://haszno.com/hu/allasok/kulso/574816) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **82**
-- [Programátor/Programátorka, Obsluha zváracieho robota](https://haszno.com/hu/allasok/kulso/574812) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **82**
+- [Strojný zámočník / Strojná zámočníčka](https://haszno.com/hu/allasok/kulso/574820) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **79**
+- [Programátor / Programátorka CNC obrábacieho centra](https://haszno.com/hu/allasok/kulso/574819) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **79**
+- [Projektový manažér / Projektová manažérka](https://haszno.com/hu/allasok/kulso/574817) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **79**
+- [Zvárač / Zváračka MAG + TIG](https://haszno.com/hu/allasok/kulso/574816) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **79**
+- [Programátor/Programátorka, Obsluha zváracieho robota](https://haszno.com/hu/allasok/kulso/574812) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **79**
 
 ## Talent Solutions, s.r.o. (2)
 

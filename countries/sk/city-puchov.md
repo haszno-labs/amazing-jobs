@@ -48,11 +48,11 @@ Haszno Score: **65**/100
 
 ## Leadec s. r. o. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Čistič priemyselných technológií m/ž- Púchov](https://haszno.com/hu/allasok/kulso/574507) – Terézie Vansovej 1054/45, Horné Kočkovce, Púchov · **70**
-- [Čistič - upratovačka - Púchov](https://haszno.com/hu/allasok/kulso/574506) – Terézie Vansovej 1045/45, Horné Kočkovce, Púchov · **70**
-- [Čistič - upratovač m/ž - Študent/ka na dohodu - Púchov](https://haszno.com/hu/allasok/kulso/574500) – Terézie Vansovej 1045/54, Horné Kočkovce, Púchov · **70**
+- [Čistič priemyselných technológií m/ž- Púchov](https://haszno.com/hu/allasok/kulso/574507) – Terézie Vansovej 1054/45, Horné Kočkovce, Púchov · **68**
+- [Čistič - upratovačka - Púchov](https://haszno.com/hu/allasok/kulso/574506) – Terézie Vansovej 1045/45, Horné Kočkovce, Púchov · **68**
+- [Čistič - upratovač m/ž - Študent/ka na dohodu - Púchov](https://haszno.com/hu/allasok/kulso/574500) – Terézie Vansovej 1045/54, Horné Kočkovce, Púchov · **68**
 
 ## Mäsokombinát Púchov, a.s. (1)
 
@@ -80,6 +80,6 @@ Haszno Score: **79**/100
 
 ## Veselá veda Slovensko o.z. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Lektor/ka krúžkov Veselá veda Púchov, ZŠ Mládežnícka, streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/609103) – Púchov · **76**
+- [Lektor/ka krúžkov Veselá veda Púchov, ZŠ Mládežnícka, streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/609103) – Púchov · **74**

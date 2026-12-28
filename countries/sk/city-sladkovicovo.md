@@ -1,6 +1,6 @@
 # Sládkovičovo · Slovakia – Szlovákia
 
-15 open jobs · 7 companies · Haszno Score 76/100
+15 open jobs · 7 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,12 +41,12 @@ Haszno Score: **79**/100
 
 ## POLYTEC Composites Slovakia s.r.o. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Nástrojár (m/ž)](https://haszno.com/hu/allasok/kulso/608952) – Veľkoúľanská cesta 1051, Sládkovičovo · **82**
+- [Nástrojár (m/ž)](https://haszno.com/hu/allasok/kulso/608952) – Veľkoúľanská cesta 1051, Sládkovičovo · **80**
 - [Logistický inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/594825) – POLYTEC COMPOSITES Slovakia s.r.o., Veľkoúľanská, Sládkovičovo · **73**
 - [Koordinátor Supply Chain (m/ž)](https://haszno.com/hu/allasok/kulso/582116) – Veľkoúľanská cesta 1051, Sládkovičovo · **77**
-- [Elektroúdržbár (m/ž)](https://haszno.com/hu/allasok/kulso/574658) – Veľkoúľanská cesta 1051, Sládkovičovo · **80**
+- [Elektroúdržbár (m/ž)](https://haszno.com/hu/allasok/kulso/574658) – Veľkoúľanská cesta 1051, Sládkovičovo · **77**
 
 ## SLOVMEDIA SK s.r.o. (1)
 

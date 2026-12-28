@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-104 open jobs · 63 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+104 open jobs · 63 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Halter – Australia · remote · **78** · 🆕
 - [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Halter – Australia · remote · **76** · 🆕
@@ -12,9 +12,6 @@
 - [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Halter – Australia · remote · **78** · 🆕
 - [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/737408) – Precision Medicine Group – Australia · remote · **83** · 🆕
 - [GTM Systems Architect - APAC](https://haszno.com/hu/allasok/kulso/737409) – Elevenlabs – Australia · remote · **82** · 🆕
-- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737441) – BJAK – Australia · remote · **78** · 🆕
-- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/737442) – BJAK – Australia · remote · **78** · 🆕
-- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/737443) – BJAK – Australia · remote · **78** · 🆕
 
 ## Actian (1)
 
@@ -93,9 +90,9 @@ Haszno Score: **77**/100
 - [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/737449) – Australia · remote · **78**
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/737447) – Australia · remote · **78**
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737446) – Australia · remote · **78**
-- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/737443) – Australia · remote · **78** · 🆕
-- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/737442) – Australia · remote · **78** · 🆕
-- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737441) – Australia · remote · **78** · 🆕
+- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/737443) – Australia · remote · **78**
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/737442) – Australia · remote · **78**
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737441) – Australia · remote · **78**
 - [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/688767) – Australia · remote · **76**
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – Australia · remote · **76**
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – Australia · remote · **76**
@@ -140,10 +137,10 @@ Haszno Score: **70**/100
 
 ## Datacom (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641749) – Brisbane, Queensland, Australia · **73**
-- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **73**
+- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641749) – Brisbane, Queensland, Australia · **71**
+- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **71**
 - [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **75**
 
 ## Deccan AI (2)

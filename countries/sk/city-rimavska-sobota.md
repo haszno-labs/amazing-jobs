@@ -1,6 +1,6 @@
 # Rimavská Sobota · Slovakia – Szlovákia
 
-34 open jobs · 23 companies · Haszno Score 72/100
+34 open jobs · 23 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -62,9 +62,9 @@ Haszno Score: **84**/100
 
 ## MIMESIS NÁBYTOK, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Práca vo výrobe nábytku – Rimavská Sobota (MIMESIS s.r.o.)](https://haszno.com/hu/allasok/kulso/587090) – Rimavská Sobota · **79**
+- [Práca vo výrobe nábytku – Rimavská Sobota (MIMESIS s.r.o.)](https://haszno.com/hu/allasok/kulso/587090) – Rimavská Sobota · **77**
 
 ## Modivo Slovakia, s. r. o. (2)
 
@@ -122,10 +122,10 @@ Haszno Score: **78**/100
 
 ## TAURIS, a.s. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Junior personálny referent / referentka - zastupovanie počas MD a RD](https://haszno.com/hu/allasok/kulso/615965) – Potravinárska 6, Rimavská Sobota · **84**
-- [Pomocný kuchár /ka](https://haszno.com/hu/allasok/kulso/567187) – Potravinárska 6, Rimavská Sobota · **82**
+- [Pomocný kuchár /ka](https://haszno.com/hu/allasok/kulso/567187) – Potravinárska 6, Rimavská Sobota · **79**
 
 ## TE Connectivity Slovakia s.r.o (2)
 
@@ -142,9 +142,9 @@ Haszno Score: **64**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Poradca/Poradkyňa klienta Rimavská Sobota](https://haszno.com/hu/allasok/kulso/567199) – Rimavská Sobota · **76**
+- [Poradca/Poradkyňa klienta Rimavská Sobota](https://haszno.com/hu/allasok/kulso/567199) – Rimavská Sobota · **73**
 
 ## YURA ELTEC Corporation Slovakia, s.r.o. (2)
 

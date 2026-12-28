@@ -10,9 +10,9 @@
 
 ## Axelera AI (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/644153) – Hungary · remote · **71**
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/644153) – Hungary · remote · **69**
 
 ## Bamboo Works (1)
 
@@ -154,9 +154,9 @@ Haszno Score: **77**/100
 
 ## Rogue Credit Union (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/659231) – Medford, OR · **73**
+- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/659231) – Medford, OR · **71**
 
 ## SAP (6)
 

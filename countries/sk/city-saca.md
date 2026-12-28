@@ -101,9 +101,9 @@ Haszno Score: **78**/100
 
 ## SAKER, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Pracovník dvora](https://haszno.com/hu/allasok/kulso/574836) – Cesta do Hanisky, Šaca · **80**
+- [Pracovník dvora](https://haszno.com/hu/allasok/kulso/574836) – Cesta do Hanisky, Šaca · **77**
 
 ## Strojzvar BaP spol. s r.o. (1)
 

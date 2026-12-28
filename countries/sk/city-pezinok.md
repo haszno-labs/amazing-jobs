@@ -34,11 +34,11 @@ Haszno Score: **65**/100
 
 ## Copo Slovakia s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Technik/Technička údržby výrobných liniek](https://haszno.com/hu/allasok/kulso/585397) – Drevárska 23/1649, Pezinok · **77**
 - [Logistic Teamleader - Máte logistiku v krvi? Pridajte sa k nám!](https://haszno.com/hu/allasok/kulso/582291) – Drevárska 23/1649, Pezinok · **77**
-- [Hľadáme šikovného skladníka/skladníčku s VZV! Pridajte sa k nám!](https://haszno.com/hu/allasok/kulso/574604) – Pezinok · **80**
+- [Hľadáme šikovného skladníka/skladníčku s VZV! Pridajte sa k nám!](https://haszno.com/hu/allasok/kulso/574604) – Pezinok · **77**
 
 ## ČSOB Finančná skupina (1)
 
@@ -126,9 +126,9 @@ Haszno Score: **75**/100
 
 ## Mimi a Monty, o.z. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [učiteľ nemeckého jazyka](https://haszno.com/hu/allasok/kulso/567167) – Rozálka, Pezinok · **65**
+- [učiteľ nemeckého jazyka](https://haszno.com/hu/allasok/kulso/567167) – Rozálka, Pezinok · **62**
 
 ## Ministerstvo vnútra SR (1)
 

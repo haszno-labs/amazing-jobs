@@ -51,9 +51,9 @@ Haszno Score: **69**/100
 
 ## Čerpacie stanice OMV Slovensko (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Pracovník ČS](https://haszno.com/hu/allasok/kulso/574869) – Poprad · **57**
+- [Pracovník ČS](https://haszno.com/hu/allasok/kulso/574869) – Poprad · **54**
 
 ## ČSOB Finančná skupina (2)
 
@@ -70,9 +70,9 @@ Haszno Score: **67**/100
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Odborný predajca (Poprad)](https://haszno.com/hu/allasok/kulso/592012) – Poprad · **77**
+- [Odborný predajca (Poprad)](https://haszno.com/hu/allasok/kulso/592012) – Poprad · **73**
 
 ## DENTAKRA s.r.o. (1)
 
@@ -88,9 +88,9 @@ Haszno Score: **72**/100
 
 ## Exact Forestall s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Pracovník/pracovníčka logistiky s VZV - 9€ / hodina](https://haszno.com/hu/allasok/kulso/566352) – Poprad · **80**
+- [Pracovník/pracovníčka logistiky s VZV - 9€ / hodina](https://haszno.com/hu/allasok/kulso/566352) – Poprad · **77**
 
 ## GMT projekt, spol. s r.o. (1)
 
@@ -119,9 +119,9 @@ Haszno Score: **72**/100
 
 ## Hossa family, s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Údržbár/Údržbárka](https://haszno.com/hu/allasok/kulso/578886) – Priemyselná 4947, Matejovce, Poprad · **74**
+- [Údržbár/Údržbárka](https://haszno.com/hu/allasok/kulso/578886) – Priemyselná 4947, Matejovce, Poprad · **72**
 
 ## Hotel Mamut s. r. o. (1)
 
@@ -161,15 +161,15 @@ Haszno Score: **69**/100
 
 ## Kidsfun s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Animátor/ka pre deti](https://haszno.com/hu/allasok/kulso/609167) – Poprad · **79**
+- [Animátor/ka pre deti](https://haszno.com/hu/allasok/kulso/609167) – Poprad · **77**
 
 ## Klinika Plastika s. r. o. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Hľadáme odborného zástupcu/zástupkyňu - anestéziológa / anestéziologičku](https://haszno.com/hu/allasok/kulso/609125) – Poprad · **72**
+- [Hľadáme odborného zástupcu/zástupkyňu - anestéziológa / anestéziologičku](https://haszno.com/hu/allasok/kulso/609125) – Poprad · **70**
 - [Hľadáme zodpovednú upratovačku/upratovača.](https://haszno.com/hu/allasok/kulso/549132) – Poprad · **69**
 - [Marketingový manažér / manažérka pre AurelClinic](https://haszno.com/hu/allasok/kulso/545988) – Poprad · **72**
 
@@ -454,6 +454,6 @@ Haszno Score: **71**/100
 
 ## Zinc Euro, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Referent/referentka správy pohľadávok](https://haszno.com/hu/allasok/kulso/567315) – Karpatská 15, Poprad · **77**
+- [Referent/referentka správy pohľadávok](https://haszno.com/hu/allasok/kulso/567315) – Karpatská 15, Poprad · **74**

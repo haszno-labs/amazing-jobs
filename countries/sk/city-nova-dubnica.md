@@ -6,9 +6,9 @@
 
 ## ATALIAN SK s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Upratovač - Dubnica nad Váhom](https://haszno.com/hu/allasok/kulso/566364) – Ulica na Hlinách, Nová Dubnica · **72**
+- [Upratovač - Dubnica nad Váhom](https://haszno.com/hu/allasok/kulso/566364) – Ulica na Hlinách, Nová Dubnica · **69**
 
 ## BILLA s.r.o. (1)
 
@@ -58,11 +58,11 @@ Haszno Score: **74**/100
 
 ## NEWAYS SLOVAKIA, a.s. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Výrobný inžinier](https://haszno.com/hu/allasok/kulso/592447) – Trenčianska 864/68, Nová Dubnica · **71**
 - [Operátor v elektrovýrobe](https://haszno.com/hu/allasok/kulso/590395) – Ulica na Hlinách 998/7, Nová Dubnica · **77**
-- [Servisný technik I / II](https://haszno.com/hu/allasok/kulso/567229) – Ulica na Hlinách 998/7, Nová Dubnica · **80**
+- [Servisný technik I / II](https://haszno.com/hu/allasok/kulso/567229) – Ulica na Hlinách 998/7, Nová Dubnica · **77**
 - [Operatívny nákupca](https://haszno.com/hu/allasok/kulso/553906) – Ulica na Hlinách 998/7, Nová Dubnica · **80**
 
 ## Sassalbo SK, s.r.o. (1)

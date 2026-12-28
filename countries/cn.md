@@ -1,10 +1,10 @@
 # China – Kína
 
-81 open jobs · 49 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+81 open jobs · 49 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – BJAK – China · remote · **80** · 🆕
 - [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – BJAK – China · remote · **80** · 🆕
@@ -12,7 +12,6 @@
 - [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – Amgen – China · **77** · 🆕
 - [Business Unit Head - China](https://haszno.com/hu/allasok/kulso/737388) – BJAK – China · remote · **76** · 🆕
 - [Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/737407) – Precision Medicine Group – China · remote · **83** · 🆕
-- [Business Unit Head - Wealth Management App](https://haszno.com/hu/allasok/kulso/737438) – BJAK – China · remote · **76** · 🆕
 
 ## ABB (1)
 
@@ -75,7 +74,7 @@ Haszno Score: **78**/100
 - [Engineering Lead](https://haszno.com/hu/allasok/kulso/737464) – China · remote · **76**
 - [CEO - AI Investing](https://haszno.com/hu/allasok/kulso/737451) – China · remote · **76**
 - [CEO - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737450) – China · remote · **76**
-- [Business Unit Head - Wealth Management App](https://haszno.com/hu/allasok/kulso/737438) – China · remote · **76** · 🆕
+- [Business Unit Head - Wealth Management App](https://haszno.com/hu/allasok/kulso/737438) – China · remote · **76**
 - [Business Unit Head - China](https://haszno.com/hu/allasok/kulso/737388) – China · remote · **76** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – China · remote · **78**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **78**
@@ -157,9 +156,9 @@ Haszno Score: **73**/100
 
 ## Ergomed (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Pharmacovigilance Assistant - English and Chinese language required](https://haszno.com/hu/allasok/kulso/637981) – China · **75**
+- [Pharmacovigilance Assistant - English and Chinese language required](https://haszno.com/hu/allasok/kulso/637981) – China · **73**
 
 ## EverAI (1)
 

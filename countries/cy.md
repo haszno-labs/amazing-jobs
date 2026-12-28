@@ -65,6 +65,6 @@ Haszno Score: **71**/100
 
 ## T.F.Z Zensation Spa and Wellness Ltd (1)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
-- [Massage Therapist](https://haszno.com/hu/allasok/kulso/592047) – Zensation Spa, Georgiou 'A, Germasogeia, Cyprus · **78**
+- [Massage Therapist](https://haszno.com/hu/allasok/kulso/592047) – Zensation Spa, Georgiou 'A, Germasogeia, Cyprus · **74**

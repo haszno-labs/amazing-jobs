@@ -105,10 +105,10 @@ Haszno Score: **76**/100
 
 ## VPS Vysoké Tatry, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Vedúci/vedúca dopravy](https://haszno.com/hu/allasok/kulso/633286) – Vysoké Tatry · **76**
-- [Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/584248) – Vysoké Tatry · **78**
+- [Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/584248) – Vysoké Tatry · **76**
 
 ## ZAR, a.s. (1)
 

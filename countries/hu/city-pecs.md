@@ -1,14 +1,13 @@
 # Pécs · Hungary – Magyarország
 
-43 open jobs · 33 companies · Haszno Score 80/100 · 🆕 3 new in 24 h
+43 open jobs · 33 companies · Haszno Score 80/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Unicredit Bank Zrt. – Pécs · **85** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/734137) – Concentrix – Pécs · **84** · 🆕
-- [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/737580) – Shell Pécs Zsolnay Vilmos utca 4. – Pécs · **78** · 🆕
 
 ## Aprocikk Kft. (1)
 
@@ -36,21 +35,21 @@ Haszno Score: **73**/100
 
 ## Concentrix (5)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/734137) – Pécs · **84** · 🆕
 - [Német nyelvű ügyfélszolgálati munkatárs (m/w/d) - PÉCS](https://haszno.com/hu/allasok/kulso/734132) – Pécs · **84**
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/624270) – Pécs · remote · **75**
-- [Ügyféltanácsadó (m/w/d) app support területén német nyelvtudással - hibrid](https://haszno.com/hu/allasok/kulso/593759) – Pécs · **84**
-- [1st Level Helpdesk munkatárs (német) - E-Health szoftver](https://haszno.com/hu/allasok/kulso/593753) – Pécs · **84**
+- [Ügyféltanácsadó (m/w/d) app support területén német nyelvtudással - hibrid](https://haszno.com/hu/allasok/kulso/593759) – Pécs · **82**
+- [1st Level Helpdesk munkatárs (német) - E-Health szoftver](https://haszno.com/hu/allasok/kulso/593753) – Pécs · **82**
 
 ## Decathlon (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Vevőszolgálati munkatárs - Pécs](https://haszno.com/hu/allasok/kulso/644016) – Pécs · **80**
-- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **77**
-- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **82**
+- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **75**
+- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **80**
 
 ## Elmu Halozati Eloszto Kft. (1)
 
@@ -180,7 +179,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/737580) – Pécs · **78** · 🆕
+- [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/737580) – Pécs · **78**
 
 ## Si Energy Kereskedelmi és Szolgáltató Kft. (1)
 

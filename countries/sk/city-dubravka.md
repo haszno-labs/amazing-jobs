@@ -44,7 +44,7 @@ Haszno Score: **71**/100
 
 - [Fyzioterapeut/ka v zariadení pre seniorov GERION Dúbravka](https://haszno.com/hu/allasok/kulso/585712) – Kpt. Jána Rašu, Dúbravka · **69**
 - [Vedúca sestra v úplne novom Zariadení pre seniorov GERION Dúbravka](https://haszno.com/hu/allasok/kulso/582340) – Kpt. Jána Rašu 2, Dúbravka · **69**
-- [Inštruktor/ka sociálnej rehabilitácie v Domove seniorov GERION](https://haszno.com/hu/allasok/kulso/578890) – Kpt. Jána Rašu, Dúbravka · **74**
+- [Inštruktor/ka sociálnej rehabilitácie v Domove seniorov GERION](https://haszno.com/hu/allasok/kulso/578890) – Kpt. Jána Rašu, Dúbravka · **72**
 - [Opatrovateľ/ ka v Domove pre seniorov GERION - Dúbravka](https://haszno.com/hu/allasok/kulso/567079) – Kapitána Jána Rašu, Dúbravka · **72**
 
 ## Dúbravská oáza pokoja a oddychu n.o. (2)
@@ -99,9 +99,9 @@ Haszno Score: **69**/100
 
 ## PAUL GREGORY s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Kuchár / smenový kuchár / kuchár na varenie denného menu /pomocná sila do kuchyne/ pomocný kuchár / vyberte si tu správnu pozíciu pre vás](https://haszno.com/hu/allasok/kulso/574868) – Gregory Pizza &amp; Restaurant, Dúbravka · **65**
+- [Kuchár / smenový kuchár / kuchár na varenie denného menu /pomocná sila do kuchyne/ pomocný kuchár / vyberte si tu správnu pozíciu pre vás](https://haszno.com/hu/allasok/kulso/574868) – Gregory Pizza &amp; Restaurant, Dúbravka · **62**
 
 ## Todos Bratislava s.r.o. (1)
 

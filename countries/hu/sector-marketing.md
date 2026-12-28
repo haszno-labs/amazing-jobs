@@ -73,10 +73,10 @@ Haszno Score: **70**/100
 
 ## BioTech Usa Kft (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Social Media Manager](https://haszno.com/hu/allasok/kulso/601361) – Hungary · **68**
-- [Social Media Manager](https://haszno.com/hu/allasok/kulso/585204) – Budapest · **86**
+- [Social Media Manager](https://haszno.com/hu/allasok/kulso/585204) – Budapest · **84**
 
 ## Bosch (3)
 
@@ -271,10 +271,10 @@ Haszno Score: **66**/100
 
 ## Grafton Recruitment (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Be Part of Something New! Brand-New Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/654118) – Budapest · **76**
-- [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **75**
+- [Be Part of Something New! Brand-New Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/654118) – Budapest · **74**
+- [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **73**
 
 ## HAMVAS BÉLA MŰVELŐDÉSI HÁZ ÉS KÖNYVTÁR (1)
 
@@ -414,9 +414,9 @@ Haszno Score: **75**/100
 
 ## MailerLite (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/585796) – Budapest · remote · **80**
+- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/585796) – Budapest · remote · **78**
 
 ## Makoi Szolgáltató Nonprofit Zrt. (1)
 
@@ -463,9 +463,9 @@ Haszno Score: **79**/100
 
 ## MOBILFOX (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/595371) – Budapest · **68**
+- [Chief Marketing Officer (CMO)](https://haszno.com/hu/allasok/kulso/595371) – Budapest · **66**
 
 ## MOBILIZE Talent Acquisition (1)
 
@@ -572,9 +572,9 @@ Haszno Score: **67**/100
 
 ## PENNY Hungary (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/640596) – Alsónémedi · **65**
+- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/640596) – Alsónémedi · **63**
 
 ## Pharma Print Kft. (1)
 
@@ -622,9 +622,9 @@ Haszno Score: **65**/100
 
 ## Rossmann HU (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **84**
+- [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **82**
 
 ## Rossmann Magyarország Kft. (1)
 
@@ -652,10 +652,10 @@ Haszno Score: **75**/100
 
 ## Sandoz Hungária (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/633717) – Budapest · **73**
-- [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Budapest · **73**
+- [Marketing Assistant Biosimilars &amp; Specialty](https://haszno.com/hu/allasok/kulso/633717) – Budapest · **71**
+- [Retail Marketing Assistant](https://haszno.com/hu/allasok/kulso/581804) – Budapest · **71**
 
 ## Superz Perfume Kft. (1)
 
@@ -708,9 +708,9 @@ Haszno Score: **73**/100
 
 ## WHC Reloc (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Présüzemi technikus](https://haszno.com/hu/allasok/kulso/638157) – Szigetszentmiklós · **70**
+- [Présüzemi technikus](https://haszno.com/hu/allasok/kulso/638157) – Szigetszentmiklós · **68**
 
 ## Wing Zrt. (1)
 

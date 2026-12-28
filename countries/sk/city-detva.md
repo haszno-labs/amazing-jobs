@@ -20,13 +20,13 @@ Haszno Score: **76**/100
 
 ## Chropynska Slovakia a. s. (5)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Zvárač/ka kovov - Ustavovanie](https://haszno.com/hu/allasok/kulso/609140) – Detva · **76**
-- [Zvárač/ka kovov - Zváranie](https://haszno.com/hu/allasok/kulso/609139) – Detva · **76**
-- [Horizotkár/ka NC](https://haszno.com/hu/allasok/kulso/609068) – Detva · **76**
-- [Kvalitár/ka, kontrolór/ka v strojárskej výrobe - Junior](https://haszno.com/hu/allasok/kulso/584393) – Detva · **76**
-- [CNC Frézar/ka](https://haszno.com/hu/allasok/kulso/578339) – Detva · **76**
+- [Zvárač/ka kovov - Ustavovanie](https://haszno.com/hu/allasok/kulso/609140) – Detva · **74**
+- [Zvárač/ka kovov - Zváranie](https://haszno.com/hu/allasok/kulso/609139) – Detva · **74**
+- [Horizotkár/ka NC](https://haszno.com/hu/allasok/kulso/609068) – Detva · **74**
+- [Kvalitár/ka, kontrolór/ka v strojárskej výrobe - Junior](https://haszno.com/hu/allasok/kulso/584393) – Detva · **74**
+- [CNC Frézar/ka](https://haszno.com/hu/allasok/kulso/578339) – Detva · **74**
 
 ## IPM Industries, s.r.o. (2)
 
@@ -56,10 +56,10 @@ Haszno Score: **68**/100
 
 ## PPS Group a.s. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Technológ zvárania (m/ž) - Stabilná výrobná spoločnosť](https://haszno.com/hu/allasok/kulso/574636) – Detva · **80**
-- [Technológ povrchových úprav a montáže (m/ž) - Stabilná výrobná spoločnosť](https://haszno.com/hu/allasok/kulso/574620) – Detva · **80**
+- [Technológ zvárania (m/ž) - Stabilná výrobná spoločnosť](https://haszno.com/hu/allasok/kulso/574636) – Detva · **77**
+- [Technológ povrchových úprav a montáže (m/ž) - Stabilná výrobná spoločnosť](https://haszno.com/hu/allasok/kulso/574620) – Detva · **77**
 - [Konštruktér (m/ž) - Stabilná výrobná spoločnosť](https://haszno.com/hu/allasok/kulso/552260) – Detva · **77**
 
 ## Slavia Medical 3, s. r. o. (2)
@@ -78,6 +78,6 @@ Haszno Score: **63**/100
 
 ## TEDi Betriebs s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Vedúca / Vedúci maloobchodnej predajne TEDi - Detva](https://haszno.com/hu/allasok/kulso/574589) – Detva · **82**
+- [Vedúca / Vedúci maloobchodnej predajne TEDi - Detva](https://haszno.com/hu/allasok/kulso/574589) – Detva · **79**

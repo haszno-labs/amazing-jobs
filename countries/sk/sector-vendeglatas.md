@@ -1,18 +1,14 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-123 open jobs · 80 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+123 open jobs · 80 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [prevádzkový/á pracovník/čka, hotel v centre Košíc](https://haszno.com/hu/allasok/kulso/744321) – APLEND, s.r.o. – Košice · **82** · 🆕
-
 ## Accenture, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Receptionist (part-time for students)](https://haszno.com/hu/allasok/kulso/574630) – Bratislava · **82**
+- [Receptionist (part-time for students)](https://haszno.com/hu/allasok/kulso/574630) – Bratislava · **79**
 
 ## ALEXIK, s. r. o. (1)
 
@@ -36,7 +32,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **81**/100
 
-- [prevádzkový/á pracovník/čka, hotel v centre Košíc](https://haszno.com/hu/allasok/kulso/744321) – Košice · **82** · 🆕
+- [prevádzkový/á pracovník/čka, hotel v centre Košíc](https://haszno.com/hu/allasok/kulso/744321) – Košice · **82**
 - [Recepčný/á - Hotel Ovruč, Štrbské Pleso](https://haszno.com/hu/allasok/kulso/555477) – Vysoké Tatry · **79**
 
 ## AVA Trade, s. r. o. (1)
@@ -226,9 +222,9 @@ Haszno Score: **77**/100
 
 ## Insignia Lifestyle Services s. r. o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Senior Travel Operations Agent – Travel experience needed](https://haszno.com/hu/allasok/kulso/578333) – Digital Park I, Petržalka · **82**
+- [Senior Travel Operations Agent – Travel experience needed](https://haszno.com/hu/allasok/kulso/578333) – Digital Park I, Petržalka · **80**
 - [Operations Agent – Travel experience needed](https://haszno.com/hu/allasok/kulso/555896) – Digital Park I, Petržalka · **80**
 
 ## Ja Som Boss s.r.o. (1)
@@ -270,9 +266,9 @@ Haszno Score: **74**/100
 
 ## Kidsfun s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Animátor/ka pre deti](https://haszno.com/hu/allasok/kulso/609167) – Poprad · **79**
+- [Animátor/ka pre deti](https://haszno.com/hu/allasok/kulso/609167) – Poprad · **77**
 
 ## Kváskovo s. r. o. (1)
 
@@ -463,8 +459,8 @@ Haszno Score: **78**/100
 - [Čašník / čašníčka - Vedúci / vedúca zmeny pre hotel FIS Štrbské Pleso](https://haszno.com/hu/allasok/kulso/585130) – Hotel FIS, K Vodopádom, Vysoké Tatry-Štrbské Pleso · **79**
 - [Chyžný/chyžná Hotel FIS Štrbské Pleso](https://haszno.com/hu/allasok/kulso/585129) – Hotel FIS, K Vodopádom, Vysoké Tatry-Štrbské Pleso · **77**
 - [Zimná Brigáda\: Masér/ka – horský Hotel SRDIEČKO](https://haszno.com/hu/allasok/kulso/575364) – Brezno · **77**
-- [Pomocná sila do kuchyne (m/ž) horský Hotel Srdiečko](https://haszno.com/hu/allasok/kulso/574653) – Hotel Srdiečko\*\*\*, Brezno · **78**
-- [Pomocná sila do kuchyne (m/ž) Hotel Pošta 4\*](https://haszno.com/hu/allasok/kulso/574595) – Hotel Pošta, Demänovská Dolina · **80**
+- [Pomocná sila do kuchyne (m/ž) horský Hotel Srdiečko](https://haszno.com/hu/allasok/kulso/574653) – Hotel Srdiečko\*\*\*, Brezno · **75**
+- [Pomocná sila do kuchyne (m/ž) Hotel Pošta 4\*](https://haszno.com/hu/allasok/kulso/574595) – Hotel Pošta, Demänovská Dolina · **77**
 - [Pracovník/pracovníčka v gastre - reštaurácie Panoráma alebo Pizza &amp; Pasta, Vysoké Tatry](https://haszno.com/hu/allasok/kulso/554917) – Vysoké Tatry · **82**
 - [Recepcia – Hotel Pošta, Jasná](https://haszno.com/hu/allasok/kulso/554062) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **80**
 
@@ -476,12 +472,12 @@ Haszno Score: **74**/100
 
 ## TRINITY HOTELS, s.r.o. (6)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Head of F&amp;B m/ž - Atrium Hotel, Nový Smokovec](https://haszno.com/hu/allasok/kulso/651140) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **82**
 - [Head of F&amp;B m/ž - Atrium Hotel, Nový Smokovec](https://haszno.com/hu/allasok/kulso/595236) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **68**
-- [Rozdávaj úsmevy s nami! Hľadáme animátora/animátorku do MiniMe, detského kútika v Hoteli SITNO \*\*\*\*](https://haszno.com/hu/allasok/kulso/584249) – Hotel Sitno, Vyhne · **84**
-- [À la carte kuchár / kuchárka v hoteli Sitno\*\*\*\* vo Vyhniach](https://haszno.com/hu/allasok/kulso/584245) – Hotel Sitno, Vyhne · **84**
+- [Rozdávaj úsmevy s nami! Hľadáme animátora/animátorku do MiniMe, detského kútika v Hoteli SITNO \*\*\*\*](https://haszno.com/hu/allasok/kulso/584249) – Hotel Sitno, Vyhne · **82**
+- [À la carte kuchár / kuchárka v hoteli Sitno\*\*\*\* vo Vyhniach](https://haszno.com/hu/allasok/kulso/584245) – Hotel Sitno, Vyhne · **82**
 - [Zástupca/kyňa vedúcej chyžných a upratovačiek (zástup Gazdinej Housekeeping) - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/576596) – Atrium Hotel, Nový Smokovec, Starý Smokovec, Vysoké Tatry · **79**
 - [Barman/ka, čašník/čka - Hotel Atrium, Nový Smokovec](https://haszno.com/hu/allasok/kulso/555733) – Vysoké Tatry-Starý Smokovec · **74**
 

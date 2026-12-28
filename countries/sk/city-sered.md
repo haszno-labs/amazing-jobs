@@ -55,11 +55,11 @@ Haszno Score: **78**/100
 
 ## I.D.C. Holding, a.s. (9)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Samostatný operator, nastavovač strojov - Sedita, Sereď](https://haszno.com/hu/allasok/kulso/594776) – Sereď · **75**
 - [Výrobný pracovník/čka do kmeňa v Sedite, Sereď – Stabilná práca a skvelé benefity!](https://haszno.com/hu/allasok/kulso/594775) – Sereď · **75**
-- [Key Account Manager, SEDITA Sereď](https://haszno.com/hu/allasok/kulso/584235) – Sereď · **84**
+- [Key Account Manager, SEDITA Sereď](https://haszno.com/hu/allasok/kulso/584235) – Sereď · **82**
 - [Vedúci/a Zákazníckeho servisu Sedita Sereď](https://haszno.com/hu/allasok/kulso/581893) – Sereď · **79**
 - [Technik dopravy, Sedita Sereď](https://haszno.com/hu/allasok/kulso/579087) – Sereď · **79**
 - [Master data specialist](https://haszno.com/hu/allasok/kulso/579067) – Sereď · **79**
@@ -81,9 +81,9 @@ Haszno Score: **57**/100
 
 ## JYSK s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Asistent/ka predaja v novej predajni JYSK Sereď 1280 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/567237) – Sereď · **82**
+- [Asistent/ka predaja v novej predajni JYSK Sereď 1280 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/567237) – Sereď · **79**
 
 ## LAMA SK a. s. (1)
 
@@ -128,10 +128,10 @@ Haszno Score: **74**/100
 
 ## SLOVATYS, spol. s r. o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
 - [Pracovník/pracovníčka vo výrobe](https://haszno.com/hu/allasok/kulso/595325) – Sereď · **58**
-- [Vodič/vodička na rozvoz tovaru](https://haszno.com/hu/allasok/kulso/574655) – Niklová 55, Sereď · **70**
+- [Vodič/vodička na rozvoz tovaru](https://haszno.com/hu/allasok/kulso/574655) – Niklová 55, Sereď · **67**
 
 ## SLOVCLEAN a.s. (1)
 
@@ -147,10 +147,10 @@ Haszno Score: **67**/100
 
 ## SLOVENSKÉ CUKROVARY, s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Vedúci technického oddelenia a údržby (m/ž)](https://haszno.com/hu/allasok/kulso/578996) – Sereď · **72**
-- [Technik údržby automatizovaných baliacich liniek (m/ž)](https://haszno.com/hu/allasok/kulso/567220) – Sereď · **73**
+- [Technik údržby automatizovaných baliacich liniek (m/ž)](https://haszno.com/hu/allasok/kulso/567220) – Sereď · **70**
 
 ## SOLID LIGAS s.r.o. (1)
 
@@ -183,9 +183,9 @@ Haszno Score: **69**/100
 
 ## Veolia Energia Slovensko, a. s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Technik(čka) - Údržbár(ka)](https://haszno.com/hu/allasok/kulso/578865) – Sereď · **76**
+- [Technik(čka) - Údržbár(ka)](https://haszno.com/hu/allasok/kulso/578865) – Sereď · **74**
 
 ## Wangjin Europe s. r. o. (2)
 

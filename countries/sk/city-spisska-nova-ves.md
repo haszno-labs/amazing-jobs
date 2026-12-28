@@ -19,9 +19,9 @@ Haszno Score: **82**/100
 
 ## Bonaparte s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Obsluha čerpacej stanice Orlen Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/574689) – ORLEN, Radlinského, Spišská Nová Ves · **67**
+- [Obsluha čerpacej stanice Orlen Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/574689) – ORLEN, Radlinského, Spišská Nová Ves · **64**
 
 ## COCO juice s. r. o. (1)
 
@@ -197,9 +197,9 @@ Haszno Score: **63**/100
 
 ## VMD Consulting s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Špecialista/špecialistka zákazníckej podpory a administratívy – sezónna posila s možnosťou trvalého zamestnania a zvýšením mzdy po sezóne](https://haszno.com/hu/allasok/kulso/548936) – Letná 49, Spišská Nová Ves · **77**
+- [Špecialista/špecialistka zákazníckej podpory a administratívy – sezónna posila s možnosťou trvalého zamestnania a zvýšením mzdy po sezóne](https://haszno.com/hu/allasok/kulso/548936) – Letná 49, Spišská Nová Ves · **74**
 
 ## Záložňa Breva (1)
 

@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-188 open jobs · 82 companies · Haszno Score 76/100
+186 open jobs · 82 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,10 +32,10 @@ Haszno Score: **85**/100
 
 ## AGCO Corporation (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Receptionist](https://haszno.com/hu/allasok/kulso/644118) – Budapest · **78**
-- [Receptionist](https://haszno.com/hu/allasok/kulso/637745) – Budapest · **73**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/644118) – Budapest · **76**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/637745) – Budapest · **71**
 
 ## Alsónémedi Önkormányzati Konyha (1)
 
@@ -128,7 +128,7 @@ Haszno Score: **66**/100
 - [Légy barista a Starbucksban, kezdj azonnal és építs karriert!](https://haszno.com/hu/allasok/kulso/639226) – Budapest · **70**
 - [DIÁKMUNKA GYORSÉTTEREMBEN – CSATLAKOZZ HOZZÁNK!](https://haszno.com/hu/allasok/kulso/639224) – Budapest · **63**
 - [Dolgozz, fejlődj, pizzázz - vár az egri és győri Pizza Hut étterem!](https://haszno.com/hu/allasok/kulso/639214) – Heves · **63**
-- [Dolgozz éttermi kisegítőként egy tokaji étteremben!](https://haszno.com/hu/allasok/kulso/639151) – Borsod-Abaúj-Zemplén · **72**
+- [Dolgozz éttermi kisegítőként egy tokaji étteremben!](https://haszno.com/hu/allasok/kulso/639151) – Borsod-Abaúj-Zemplén · **70**
 - [SZERETED A PÖRGÉST? VÁR A DUNAKESZI MCDONALD'S® ÉTTEREM!](https://haszno.com/hu/allasok/kulso/639145) – Budapest · **63**
 
 ## education (1)
@@ -255,9 +255,9 @@ Haszno Score: **75**/100
 
 ## JLL (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Receptionist](https://haszno.com/hu/allasok/kulso/659315) – Budapest · **80**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/659315) – Budapest · **78**
 - [Receptionist](https://haszno.com/hu/allasok/kulso/637753) – Budapest · **71**
 
 ## Kerekegyházi Közös Önkormányzati Hivatal (1)
@@ -359,9 +359,9 @@ Haszno Score: **70**/100
 
 ## Marriott International (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Barista](https://haszno.com/hu/allasok/kulso/659324) – Budapest · remote · **83**
+- [Barista](https://haszno.com/hu/allasok/kulso/659324) – Budapest · remote · **81**
 
 ## McDonald's (3)
 
@@ -395,16 +395,14 @@ Haszno Score: **78**/100
 
 - [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **78**
 
-## Mind-Diák Iskolaszövetkezet (9)
+## Mind-Diák Iskolaszövetkezet (7)
 
 Haszno Score: **77**/100
 
 - [Recepciós és iroda koordinátor – Budapest XI.](https://haszno.com/hu/allasok/kulso/707625) – Budapest XI. kerület · **88**
-- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575468) – Budapest VII. · **78**
+- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575468) – Budapest VII. · **76**
 - [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575465) – Budapest III. · **75**
 - [Pultos és felszolgáló](https://haszno.com/hu/allasok/kulso/565145) – Budapest XIII. · **70**
-- [Pultos](https://haszno.com/hu/allasok/kulso/565132) – Malom Központ · **73**
-- [Recepciós és iroda koordinátor](https://haszno.com/hu/allasok/kulso/564985) – Budapest XI. · **79**
 - [Recepciós](https://haszno.com/hu/allasok/kulso/562053) – Budapest IX. · **80**
 - [Recepciós](https://haszno.com/hu/allasok/kulso/559940) – Budapest VI. · **78**
 - [Recepciós - diákmunka](https://haszno.com/hu/allasok/kulso/515927) – Hungary · **70**
@@ -516,9 +514,9 @@ Haszno Score: **73**/100
 
 ## Remedios Magyarország Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Felszolgáló - Anantara New York Palace Hotel\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/640594) – Budapest · **74**
+- [Felszolgáló - Anantara New York Palace Hotel\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/640594) – Budapest · **72**
 
 ## Ressources Numériques (1)
 
@@ -552,9 +550,9 @@ Haszno Score: **76**/100
 
 ## St Trinity Property Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **69**
+- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **67**
 
 ## Sun Palace Fitness Kft. (1)
 

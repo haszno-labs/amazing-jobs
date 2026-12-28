@@ -12,9 +12,9 @@ Haszno Score: **78**/100
 
 ## BMW Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **70**
+- [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **68**
 
 ## Bosch (2)
 
@@ -116,6 +116,6 @@ Haszno Score: **80**/100
 
 ## wherewework Jobs (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **79**
+- [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/591644) – Vecsés · **77**

@@ -1,6 +1,6 @@
 # Dolný Kubín · Slovakia – Szlovákia
 
-39 open jobs · 23 companies · Haszno Score 73/100
+39 open jobs · 23 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -40,10 +40,10 @@ Haszno Score: **76**/100
 
 ## COOP Jednota (2)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Zástupca/kyňa vedúcej Supermarket COOP Jednota Dolný Kubín - Brezovec](https://haszno.com/hu/allasok/kulso/567257) – Dolný Kubín · **62**
-- [Predavač/pokladník - predavačka/pokladníčka COOP Jednota Dolný Kubín - Brezovec](https://haszno.com/hu/allasok/kulso/567256) – Dolný Kubín · **62**
+- [Zástupca/kyňa vedúcej Supermarket COOP Jednota Dolný Kubín - Brezovec](https://haszno.com/hu/allasok/kulso/567257) – Dolný Kubín · **59**
+- [Predavač/pokladník - predavačka/pokladníčka COOP Jednota Dolný Kubín - Brezovec](https://haszno.com/hu/allasok/kulso/567256) – Dolný Kubín · **59**
 
 ## ČSOB Finančná skupina (2)
 
@@ -95,10 +95,10 @@ Haszno Score: **66**/100
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Plánovač/ Plánovačka výroby](https://haszno.com/hu/allasok/kulso/594853) – Dolný Kubín · **73**
-- [Špecialista/Špecialistka finančného controllingu](https://haszno.com/hu/allasok/kulso/574590) – Dolný Kubín · **84**
+- [Špecialista/Špecialistka finančného controllingu](https://haszno.com/hu/allasok/kulso/574590) – Dolný Kubín · **81**
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
 
@@ -154,6 +154,6 @@ Haszno Score: **73**/100
 
 ## Železnice Slovenskej republiky (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Návestný majster/Návestná majsterka Dolný Kubín](https://haszno.com/hu/allasok/kulso/593871) – Dolný Kubín · **76**
+- [Návestný majster/Návestná majsterka Dolný Kubín](https://haszno.com/hu/allasok/kulso/593871) – Dolný Kubín · **74**

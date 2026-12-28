@@ -1,11 +1,13 @@
 # Netherlands – Hollandia
 
-176 open jobs · 65 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+178 open jobs · 66 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [AI &amp; Automation Engineer - PLC Banen](https://haszno.com/hu/allasok/kulso/745506) – Jobster – Eindhoven, North Brabant, Netherlands · **74** · 🆕
+- [Automation Engineer RPA &amp; AI - PLC Banen](https://haszno.com/hu/allasok/kulso/745505) – Jobster – Utrecht, Netherlands · **74** · 🆕
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/740345) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
 - [Strategic Account Executive Netherlands](https://haszno.com/hu/allasok/kulso/737156) – GitLab – Netherlands · remote · **81** · 🆕
 
@@ -57,10 +59,10 @@ Haszno Score: **65**/100
 
 ## ATENA (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Práca vo výrobe v Holandsku](https://haszno.com/hu/allasok/kulso/585794) – Holandsko · **69**
-- [Opatrovateľka - Holandsko plat od 2050€ do 2200€](https://haszno.com/hu/allasok/kulso/574549) – Holandsko · **76**
+- [Opatrovateľka - Holandsko plat od 2050€ do 2200€](https://haszno.com/hu/allasok/kulso/574549) – Holandsko · **74**
 
 ## Axon (2)
 
@@ -226,9 +228,9 @@ Haszno Score: **59**/100
 
 ## International Comprehensive Care Association (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Opatrovateľ/ka / Zdravotná sestra v Holandsku \| Nurse/Caregiver for the Netherlands](https://haszno.com/hu/allasok/kulso/574947) – Holandsko · **69**
+- [Opatrovateľ/ka / Zdravotná sestra v Holandsku \| Nurse/Caregiver for the Netherlands](https://haszno.com/hu/allasok/kulso/574947) – Holandsko · **66**
 
 ## JEX (1)
 
@@ -242,6 +244,13 @@ Haszno Score: **71**/100
 
 - [Práca s kvetmi v Holandsku? \| Motivujúci zárobok + bonusy \| Viac info v popise](https://haszno.com/hu/allasok/kulso/575060) – Holandsko · **69**
 - [Práca Holandsko sklady? Motivujúci zárobok + Bonusy za zodpovednosť. Viac info v popise.](https://haszno.com/hu/allasok/kulso/552248) – Holandsko · **72**
+
+## Jobster (2)
+
+Haszno Score: **74**/100
+
+- [AI &amp; Automation Engineer - PLC Banen](https://haszno.com/hu/allasok/kulso/745506) – Eindhoven, North Brabant, Netherlands · **74** · 🆕
+- [Automation Engineer RPA &amp; AI - PLC Banen](https://haszno.com/hu/allasok/kulso/745505) – Utrecht, Netherlands · **74** · 🆕
 
 ## Joxfy s. r. o. (12)
 
@@ -317,9 +326,9 @@ Haszno Score: **74**/100
 
 ## NewCold (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [OpenEdge Software Developer](https://haszno.com/hu/allasok/kulso/654673) – Breda, North Brabant, Netherlands · **71**
+- [OpenEdge Software Developer](https://haszno.com/hu/allasok/kulso/654673) – Breda, North Brabant, Netherlands · **69**
 
 ## OKX (1)
 
@@ -435,7 +444,7 @@ Haszno Score: **66**/100
 
 ## Universal Consulting s.r.o. (26)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Práca v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Nástup možný ASAP \| UC](https://haszno.com/hu/allasok/kulso/595043) – Netherlands · **60**
 - [Hľadáte výborne platenú prácu v Holandsku? \| Order picker - Hollander \| Mzda od 16,93 €h + príplatky \| Garancia hodín \| UC](https://haszno.com/hu/allasok/kulso/594505) – Holandsko · **75**
@@ -447,21 +456,21 @@ Haszno Score: **74**/100
 - [Sklady - Amsterdam \| Práca od Januára 2027 \| Budeš pracovať za zvýšenú mzdu! \| Naši kolegovia k dispozícií na mieste \| Výhody len v UC](https://haszno.com/hu/allasok/kulso/585281) – Amsterdam, Holandsko · **79**
 - [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/578999) – Holandsko · **79**
 - [Sklady/haly/skleníky - Amsterdam a okolie \| Práca od Januára 2027 \| Budeš pracovať za zvýšenú mzdu! \| Naši kolegovia k dispozícií na mieste \| UC](https://haszno.com/hu/allasok/kulso/575211) – Amsterdam, Holandsko · **79**
-- [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Bez poplatkov agentúre \| UC](https://haszno.com/hu/allasok/kulso/567226) – Netherlands · **72**
+- [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Bez poplatkov agentúre \| UC](https://haszno.com/hu/allasok/kulso/567226) – Netherlands · **69**
 - [Práca v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Nástup možný ASAP \| UC](https://haszno.com/hu/allasok/kulso/549374) – Netherlands · **60**
 - [Hľadáte výborne platenú prácu v Holandsku? \| Order picker - Hollander \| Mzda od 16,93 €h + príplatky \| Garancia hodín \| UC](https://haszno.com/hu/allasok/kulso/549168) – Holandsko · **75**
 - [Pracuj na letisku Schiphol v Amsterdame s možnosťou brigády aj dlhodobo \| Od 15,52 €hod až do 23,28 €hod. \| UC](https://haszno.com/hu/allasok/kulso/549162) – Netherlands · **67**
 - [Sklady - Amsterdam \| od Januára pracuješ za zvýšenú mzdu \| Práca aj počas Vianoc \| naši slovenskí kolegovia sú ti k dispozícií na mieste \| UC](https://haszno.com/hu/allasok/kulso/549160) – Amsterdam, Holandsko · **75**
 - [Práca s cibuľkami kvetov \| Stačia ti základy AJ \| Kúsok od Amsterdamu \| CZ koordinátorka na mieste \| nástup ešte pred Vianocami \| Výhody len v UC](https://haszno.com/hu/allasok/kulso/548965) – Holandsko · **75**
-- [Práca v skladoch a výrobe \| možnosť samostatnej izby \| Nástup možný od Januára 2027\| kozmetika, oblečenie a iné \| vhodné pre páry \| UC](https://haszno.com/hu/allasok/kulso/548937) – Netherlands · **74**
+- [Práca v skladoch a výrobe \| možnosť samostatnej izby \| Nástup možný od Januára 2027\| kozmetika, oblečenie a iné \| vhodné pre páry \| UC](https://haszno.com/hu/allasok/kulso/548937) – Netherlands · **71**
 - [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Nástup možný ASAP \| UC](https://haszno.com/hu/allasok/kulso/548743) – Netherlands · **69**
 - [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/548589) – Netherlands · **74**
 - [Práca v skladoch a výrobe \| možnosť samostatnej izby \| kozmetika, oblečenie, umelecké produkty \| vhodné pre páry \| UC](https://haszno.com/hu/allasok/kulso/548580) – Holandsko · **79**
 - [Sklady - Amsterdam \| Práca od Januára 2027 \| Budeš pracovať za zvýšenú mzdu! \| Naši kolegovia k dispozícií na mieste \| Výhody len v UC](https://haszno.com/hu/allasok/kulso/548205) – Amsterdam, Holandsko · **79**
 - [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/547877) – Holandsko · **79**
 - [Sklady/haly/skleníky - Amsterdam a okolie \| Práca od Januára 2027 \| Budeš pracovať za zvýšenú mzdu! \| Naši kolegovia k dispozícií na mieste \| UC](https://haszno.com/hu/allasok/kulso/547858) – Amsterdam, Holandsko · **79**
-- [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Bez poplatkov agentúre \| UC](https://haszno.com/hu/allasok/kulso/547665) – Netherlands · **72**
-- [Práca v skladoch a výrobe \| možnosť samostatnej izby \| Nástup možný od Januára 2027\| kozmetika, oblečenie a iné \| vhodné pre páry \| UC](https://haszno.com/hu/allasok/kulso/547296) – Netherlands · **74**
+- [Pracuj v Amsterdame na letisku Schiphol \| Baggage Handler &amp; Ramp Agent \| Výborná mzda od 16,91 €h až do 25,36€h \| Bez poplatkov agentúre \| UC](https://haszno.com/hu/allasok/kulso/547665) – Netherlands · **69**
+- [Práca v skladoch a výrobe \| možnosť samostatnej izby \| Nástup možný od Januára 2027\| kozmetika, oblečenie a iné \| vhodné pre páry \| UC](https://haszno.com/hu/allasok/kulso/547296) – Netherlands · **71**
 - [Zaplatených 8 hodín, aj keď skončíš skôr! \| Vykladanie kontajnerov v Holandsku \|Bez jazyka, česká koordinátorka priamo na mieste \| UC](https://haszno.com/hu/allasok/kulso/547293) – Netherlands · **74**
 
 ## Veeam Software (2)

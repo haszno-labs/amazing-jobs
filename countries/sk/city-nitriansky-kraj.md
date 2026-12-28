@@ -271,10 +271,10 @@ Haszno Score: **77**/100
 
 ## JEDEN RODIČ, n.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Asistent/ka pre podporu rodiny - terénna práca s rodičmi detí v ranom veku](https://haszno.com/hu/allasok/kulso/609166) – Banskobystrický kraj, Žilinský kraj, Nitriansky kraj · **72**
-- [Mentor/ka asistentov pre podporu rodiny - rodičia detí v ranom veku](https://haszno.com/hu/allasok/kulso/609163) – Banskobystrický kraj, Žilinský kraj, Nitriansky kraj · **72**
+- [Asistent/ka pre podporu rodiny - terénna práca s rodičmi detí v ranom veku](https://haszno.com/hu/allasok/kulso/609166) – Banskobystrický kraj, Žilinský kraj, Nitriansky kraj · **70**
+- [Mentor/ka asistentov pre podporu rodiny - rodičia detí v ranom veku](https://haszno.com/hu/allasok/kulso/609163) – Banskobystrický kraj, Žilinský kraj, Nitriansky kraj · **70**
 
 ## KAMI PROFIT, s.r.o. (1)
 
@@ -309,9 +309,9 @@ Haszno Score: **71**/100
 
 ## Linde Material Handling Slovenská republika s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Regionálny predajca/kyňa manipulačnej techniky, Nitriansky kraj](https://haszno.com/hu/allasok/kulso/578345) – Nitriansky kraj · **82**
+- [Regionálny predajca/kyňa manipulačnej techniky, Nitriansky kraj](https://haszno.com/hu/allasok/kulso/578345) – Nitriansky kraj · **80**
 
 ## Lindström, s.r.o. (1)
 
@@ -329,7 +329,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **68**/100
 
-- [Obchodník/Obchodníčka pre NR kraj (stavebníctvo)](https://haszno.com/hu/allasok/kulso/584239) – Nitriansky kraj · **74**
+- [Obchodník/Obchodníčka pre NR kraj (stavebníctvo)](https://haszno.com/hu/allasok/kulso/584239) – Nitriansky kraj · **72**
 - [Stavbyvedúci/a elektroinštalácií](https://haszno.com/hu/allasok/kulso/544407) – Nitriansky kraj · **60**
 - [Technik/čka údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/544403) – Nitriansky kraj · **60**
 - [Projektový/á manažér/ka - HVAC](https://haszno.com/hu/allasok/kulso/544395) – Nitriansky kraj · **60**
@@ -342,7 +342,7 @@ Haszno Score: **68**/100
 - [Nastavovač/ka foriem a výrobných procesov](https://haszno.com/hu/allasok/kulso/543730) – Nitriansky kraj · **69**
 - [Technik/Technička údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/543721) – Nitriansky kraj · **69**
 - [Technik/Technička údržby výrobných zariadení - víkendová zmena](https://haszno.com/hu/allasok/kulso/543534) – Nitriansky kraj · **69**
-- [Nástrojár/ka pre vstrekovacie formy - víkendové zmeny](https://haszno.com/hu/allasok/kulso/542907) – Nitriansky kraj · **72**
+- [Nástrojár/ka pre vstrekovacie formy - víkendové zmeny](https://haszno.com/hu/allasok/kulso/542907) – Nitriansky kraj · **69**
 - [Obchodník/-čka pre NR región](https://haszno.com/hu/allasok/kulso/542896) – Nitriansky kraj · **72**
 - [Materiálový špecialista/Materiálová špecialistka na plasty](https://haszno.com/hu/allasok/kulso/541453) – Nitriansky kraj · **72**
 - [Vedúci/vedúca laboratória](https://haszno.com/hu/allasok/kulso/541449) – Nitriansky kraj · **72**
@@ -392,9 +392,9 @@ Haszno Score: **68**/100
 
 ## Muehlbauer Technologies s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Hľadáme End test špecialistu/tku na oživovanie strojov](https://haszno.com/hu/allasok/kulso/567252) – Nitriansky kraj · **82**
+- [Hľadáme End test špecialistu/tku na oživovanie strojov](https://haszno.com/hu/allasok/kulso/567252) – Nitriansky kraj · **79**
 - [Mechanik/Mechanička - pracujte v perspektívnej a modernej spoločnosti!](https://haszno.com/hu/allasok/kulso/567050) – Nitriansky kraj · **70**
 - [Elektrotechnik/Elektrotechnička - pozícia pre absolventov aj skúsených. Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/567049) – Nitriansky kraj · **75**
 
@@ -486,9 +486,9 @@ Haszno Score: **74**/100
 
 ## Slovexperta, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Senior Manažér/ka pre spoluprácu so zmluvnými servismi](https://haszno.com/hu/allasok/kulso/587088) – Banskobystrický kraj, Nitriansky kraj · **82**
+- [Senior Manažér/ka pre spoluprácu so zmluvnými servismi](https://haszno.com/hu/allasok/kulso/587088) – Banskobystrický kraj, Nitriansky kraj · **80**
 
 ## Sociálna poisťovňa, ústredie (1)
 
@@ -561,9 +561,9 @@ Haszno Score: **76**/100
 
 ## Veríme v Zábavu, s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Montážnik exteriérových zariadení - živnosť](https://haszno.com/hu/allasok/kulso/574878) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **76**
+- [Montážnik exteriérových zariadení - živnosť](https://haszno.com/hu/allasok/kulso/574878) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **73**
 
 ## VERY GOODIES SK s. r. o. (1)
 

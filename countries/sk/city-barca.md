@@ -1,6 +1,6 @@
 # Barca · Slovakia – Szlovákia
 
-19 open jobs · 10 companies · Haszno Score 71/100
+19 open jobs · 10 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,9 +36,9 @@ Haszno Score: **84**/100
 
 ## Load Control International SK s. r. o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Aircraft Load Control Agent / Administrative Office Agent](https://haszno.com/hu/allasok/kulso/574853) – Medzinárodné letisko Košice - Kosice International Airport, K letisku, Barca · **75**
+- [Aircraft Load Control Agent / Administrative Office Agent](https://haszno.com/hu/allasok/kulso/574853) – Medzinárodné letisko Košice - Kosice International Airport, K letisku, Barca · **72**
 
 ## Minebea AccessSolutions Slovakia s. r. o. (1)
 
@@ -54,21 +54,21 @@ Haszno Score: **77**/100
 
 ## Uniconn Technology Slovakia s. r. o. (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Technik / Technička kvality v novej automotive výrobe pri letisku v Košiciach](https://haszno.com/hu/allasok/kulso/578920) – Bahýľova, Barca · **69**
-- [Operátor / Operátorka výroby pri letisku v Košiciach](https://haszno.com/hu/allasok/kulso/574943) – Bahýľova, Barca · **70**
+- [Operátor / Operátorka výroby pri letisku v Košiciach](https://haszno.com/hu/allasok/kulso/574943) – Bahýľova, Barca · **67**
 - [Inžinier/ka systémov kvality](https://haszno.com/hu/allasok/kulso/567101) – Bahýľova 1658, Barca · **72**
 - [Project Quality Lead](https://haszno.com/hu/allasok/kulso/567096) – Bahýľova 1658, Barca · **72**
 
 ## Xinquan Slovakia Automotive Trim s. r. o. (7)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/574945) – K letisku, Barca · **71**
 - [Nástrojár/Nástrojárka](https://haszno.com/hu/allasok/kulso/574941) – K letisku, Barca · **60**
-- [Materiálový plánovač/Materiálová plánovačka](https://haszno.com/hu/allasok/kulso/574927) – K letisku, Barca · **74**
+- [Materiálový plánovač/Materiálová plánovačka](https://haszno.com/hu/allasok/kulso/574927) – K letisku, Barca · **71**
 - [Technik/Technička kvality](https://haszno.com/hu/allasok/kulso/574919) – K letisku, Barca · **69**
-- [Supervízor/Supervízorka výroby](https://haszno.com/hu/allasok/kulso/574907) – K letisku, Barca · **74**
-- [Vedúci/Vedúca nástrojárne](https://haszno.com/hu/allasok/kulso/574901) – K letisku, Barca · **74**
+- [Supervízor/Supervízorka výroby](https://haszno.com/hu/allasok/kulso/574907) – K letisku, Barca · **71**
+- [Vedúci/Vedúca nástrojárne](https://haszno.com/hu/allasok/kulso/574901) – K letisku, Barca · **71**
 - [Inventúrny pracovník/Inventúrna pracovníčka skladu](https://haszno.com/hu/allasok/kulso/574887) – K letisku, Barca · **71**

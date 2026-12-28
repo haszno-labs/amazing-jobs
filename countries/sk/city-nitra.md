@@ -1,12 +1,8 @@
 # Nitra · Slovakia – Szlovákia
 
-354 open jobs · 183 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+354 open jobs · 183 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Pridaj sa do tímu skladníkov s VZV v Nitre - stabilná práca!](https://haszno.com/hu/allasok/kulso/733881) – INDEX NOSLUŠ s.r.o. – Novozámocká 185A, Dolné Krškany, Nitra · **80** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (3)
 
@@ -48,9 +44,9 @@ Haszno Score: **79**/100
 
 ## Alca plast, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Skladník/čka - vodič/ka](https://haszno.com/hu/allasok/kulso/584256) – Nitra · **75**
+- [Skladník/čka - vodič/ka](https://haszno.com/hu/allasok/kulso/584256) – Nitra · **73**
 
 ## Arch Telecom (1)
 
@@ -60,9 +56,9 @@ Haszno Score: **64**/100
 
 ## Architektonická kancelária Csanda-Piterka, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Projektant pozemných stavieb](https://haszno.com/hu/allasok/kulso/574798) – Nitra · **75**
+- [Projektant pozemných stavieb](https://haszno.com/hu/allasok/kulso/574798) – Nitra · **72**
 
 ## ARRIVA (2)
 
@@ -150,9 +146,9 @@ Haszno Score: **75**/100
 
 ## CARS SERVICE, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Autoklampiar/karosár - plne vybavené karosárske a lakovnícke centrum](https://haszno.com/hu/allasok/kulso/609070) – Rastislavova 2, Mlynárce, Nitra · **77**
+- [Autoklampiar/karosár - plne vybavené karosárske a lakovnícke centrum](https://haszno.com/hu/allasok/kulso/609070) – Rastislavova 2, Mlynárce, Nitra · **75**
 
 ## Cavo Automotive Slovakia s.r.o. (1)
 
@@ -315,9 +311,9 @@ Haszno Score: **66**/100
 
 ## EUROFIT GROUP (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Technik/Technička údržby](https://haszno.com/hu/allasok/kulso/587103) – Nitra · **71**
+- [Technik/Technička údržby](https://haszno.com/hu/allasok/kulso/587103) – Nitra · **69**
 
 ## EUROPERSONAL (1)
 
@@ -327,11 +323,11 @@ Haszno Score: **69**/100
 
 ## Fakultná nemocnica Nitra (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [pracovník/pracovníčka údržby](https://haszno.com/hu/allasok/kulso/587231) – Špitálska 6, Nitra · **69**
 - [Systémový/á alebo network administrátor/administrátorka](https://haszno.com/hu/allasok/kulso/574770) – Špitálska, Nitra · **67**
-- [Primár/primárka Kardiológia II, Kardiologická klinika](https://haszno.com/hu/allasok/kulso/574645) – Špitálska, Nitra · **70**
+- [Primár/primárka Kardiológia II, Kardiologická klinika](https://haszno.com/hu/allasok/kulso/574645) – Špitálska, Nitra · **67**
 - [Sestra (nepretržitá prevádzka , operačné sály) - náborový príspevok](https://haszno.com/hu/allasok/kulso/557498) – Špitálska, Nitra · **72**
 
 ## FARGUELL Nitra s.r.o. (5)
@@ -364,14 +360,14 @@ Haszno Score: **80**/100
 
 ## Formel D Slovakia s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Pridajte sa k nám ako kontrolór kvality (m/ž)](https://haszno.com/hu/allasok/kulso/567034) – Nitra · **80**
-- [Hľadáme šikovných lakovníkov pre automobilový priemysel (m/ž)](https://haszno.com/hu/allasok/kulso/566355) – Nitra · **80**
+- [Hľadáme šikovných lakovníkov pre automobilový priemysel (m/ž)](https://haszno.com/hu/allasok/kulso/566355) – Nitra · **77**
 
 ## Foxconn Slovakia, spol. s r.o. (10)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [Technický školiteľ (m/ž)](https://haszno.com/hu/allasok/kulso/608449) – Nitra · **64**
 - [Inžinier testovania a uvádzania požiarnych systémov do prevádzky (m/ž)](https://haszno.com/hu/allasok/kulso/607509) – Nitra · **64**
@@ -381,8 +377,8 @@ Haszno Score: **61**/100
 - [Montážny pracovník (m/ž)](https://haszno.com/hu/allasok/kulso/555590) – Nitra · **55**
 - [Inžinier dodávateľskej kvality (m/ž)](https://haszno.com/hu/allasok/kulso/555189) – Nitra · **59**
 - [Vedúci tímu elektrického testovania a kvality (m/ž)](https://haszno.com/hu/allasok/kulso/555075) – Nitra · **59**
-- [Industrial Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/554928) – Nitra · **62**
-- [Elektrický inžinier – testovanie a uvádzanie zariadení do prevádzky (m/ž)](https://haszno.com/hu/allasok/kulso/554927) – Nitra · **62**
+- [Industrial Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/554928) – Nitra · **59**
+- [Elektrický inžinier – testovanie a uvádzanie zariadení do prevádzky (m/ž)](https://haszno.com/hu/allasok/kulso/554927) – Nitra · **59**
 
 ## G-TEKT Slovakia, s.r.o. (2)
 
@@ -406,9 +402,9 @@ Haszno Score: **69**/100
 
 ## Geis SK s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Dispečer/ka - Nitra](https://haszno.com/hu/allasok/kulso/574491) – Nitra · **82**
+- [Dispečer/ka - Nitra](https://haszno.com/hu/allasok/kulso/574491) – Nitra · **80**
 
 ## Gestamp Nitra, s. r. o. (1)
 
@@ -418,10 +414,10 @@ Haszno Score: **69**/100
 
 ## Grafton Slovakia s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Accounting Team Leader / Vedúci účtovného tímu](https://haszno.com/hu/allasok/kulso/582248) – Nitra · **77**
-- [Nastavovač/-ka výrobných strojov \| Nitra \| Priemerná mzda až 1 710 € + ubytovné](https://haszno.com/hu/allasok/kulso/578315) – Nitra · **84**
+- [Nastavovač/-ka výrobných strojov \| Nitra \| Priemerná mzda až 1 710 € + ubytovné](https://haszno.com/hu/allasok/kulso/578315) – Nitra · **82**
 
 ## GTH catering s.r.o. (1)
 
@@ -449,9 +445,9 @@ Haszno Score: **66**/100
 
 ## HAGARD\: HAL, spol. s r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Referent/-ka pre vývoj a správu firemnej AI](https://haszno.com/hu/allasok/kulso/584400) – Nitra · **71**
+- [Referent/-ka pre vývoj a správu firemnej AI](https://haszno.com/hu/allasok/kulso/584400) – Nitra · **69**
 
 ## HEADSCOUT s.r.o. (1)
 
@@ -480,17 +476,17 @@ Haszno Score: **79**/100
 
 ## INDEX NOSLUŠ s.r.o. (9)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Pridaj sa do tímu skladníkov s VZV v Nitre - stabilná práca!](https://haszno.com/hu/allasok/kulso/733881) – Novozámocká 185A, Dolné Krškany, Nitra · **80** · 🆕
+- [Pridaj sa do tímu skladníkov s VZV v Nitre - stabilná práca!](https://haszno.com/hu/allasok/kulso/733881) – Novozámocká 185A, Dolné Krškany, Nitra · **80**
 - [Hľadáme šikovných skladníkov závodu v Nitre - 3 zmeny, víkendy voľné!](https://haszno.com/hu/allasok/kulso/608722) – Novozámocká 185A, Dolné Krškany, Nitra · **80**
 - [Production operator - component assembly - with secured accommodation](https://haszno.com/hu/allasok/kulso/591005) – Nitra · **75**
 - [Recruiter/recruiterka v personálnej agentúre](https://haszno.com/hu/allasok/kulso/585500) – Nitra · **79**
 - [Poď na brigádu - nočné triedenie balíkov v Nitre!](https://haszno.com/hu/allasok/kulso/580668) – Nitra · **68**
-- [Poď pracovať ako operátor/ka v automotive v Nitre\: Práca bez víkendov so stabilným príjmom!](https://haszno.com/hu/allasok/kulso/578306) – Nitra - Dolné Krškany, Nitra · **82**
+- [Poď pracovať ako operátor/ka v automotive v Nitre\: Práca bez víkendov so stabilným príjmom!](https://haszno.com/hu/allasok/kulso/578306) – Nitra - Dolné Krškany, Nitra · **80**
 - [Picker e-shopových objednávok v Nitre na 1 zmenu](https://haszno.com/hu/allasok/kulso/575245) – Nitra · **68**
 - [Nový rok 2027 v novej práci\: Operátor/ka výroby v Nitre (Zárobok až 1 430 €!)](https://haszno.com/hu/allasok/kulso/574995) – Nitra · **77**
-- [SKLADNÍK s VZV (m/ž) – práca na 2 zmeny bez nočných - nástup do kmeňa](https://haszno.com/hu/allasok/kulso/554929) – Nitra · **80**
+- [SKLADNÍK s VZV (m/ž) – práca na 2 zmeny bez nočných - nástup do kmeňa](https://haszno.com/hu/allasok/kulso/554929) – Nitra · **77**
 
 ## Inditex Slovakia, s. r. o. (1)
 
@@ -521,7 +517,7 @@ Haszno Score: **67**/100
 Haszno Score: **73**/100
 
 - [Technik/čka údržby](https://haszno.com/hu/allasok/kulso/585786) – Nitra · **71**
-- [Výrobný pracovník / operátor/operátorka](https://haszno.com/hu/allasok/kulso/574968) – Nitra · **74**
+- [Výrobný pracovník / operátor/operátorka](https://haszno.com/hu/allasok/kulso/574968) – Nitra · **71**
 - [Retušér/ka vzhľadových a funkčných chýb na lakovni](https://haszno.com/hu/allasok/kulso/554658) – Nitra · **74**
 - [Automechanik/čka](https://haszno.com/hu/allasok/kulso/554656) – Nitra · **74**
 
@@ -602,9 +598,9 @@ Haszno Score: **68**/100
 
 ## LAMA SK a. s. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Údržbár Metro Nitra](https://haszno.com/hu/allasok/kulso/609052) – Nitra · **72**
+- [Údržbár Metro Nitra](https://haszno.com/hu/allasok/kulso/609052) – Nitra · **70**
 - [Bezpečnostný pracovník na objekty a obchodné prevádzky v Nitre](https://haszno.com/hu/allasok/kulso/585126) – Nitra · **69**
 - [Upratovač/upratovačka v obchodnom reťazci Metro Nitra](https://haszno.com/hu/allasok/kulso/575180) – Nitra · **69**
 
@@ -622,9 +618,9 @@ Haszno Score: **69**/100
 
 ## LPP Slovakia, s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Manažér Prevádzky (m/ž) \| SINSAY \| SHOPLAND \| TPP](https://haszno.com/hu/allasok/kulso/587067) – Nitra · **84**
+- [Manažér Prevádzky (m/ž) \| SINSAY \| SHOPLAND \| TPP](https://haszno.com/hu/allasok/kulso/587067) – Nitra · **82**
 
 ## Lugera &amp; Maklér spol.s r.o. (9)
 
@@ -632,13 +628,13 @@ Haszno Score: **69**/100
 
 - [Sales Development Engineer](https://haszno.com/hu/allasok/kulso/694345) – Nitra · **76**
 - [Špecialista/Špecialistka metrológie](https://haszno.com/hu/allasok/kulso/633292) – Nitra · **74**
-- [PLC Inžinier/-ka pre priemyselnú automatizáciu](https://haszno.com/hu/allasok/kulso/580600) – Nitra · **74**
+- [PLC Inžinier/-ka pre priemyselnú automatizáciu](https://haszno.com/hu/allasok/kulso/580600) – Nitra · **72**
 - [Senior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/544408) – Nitra · **58**
 - [Junior Tool Engineer/-ka](https://haszno.com/hu/allasok/kulso/544400) – Nitra · **62**
 - [APQP špecialista/špecialistka](https://haszno.com/hu/allasok/kulso/543737) – Nitra · **69**
 - [Projektový manažér/Projektová manažérka](https://haszno.com/hu/allasok/kulso/543733) – Nitra · **69**
 - [Nastavovač/ka vo výrobe](https://haszno.com/hu/allasok/kulso/543527) – Nitra · **69**
-- [Nástrojár/ka pre výrobné nástroje](https://haszno.com/hu/allasok/kulso/542906) – Nitra · **72**
+- [Nástrojár/ka pre výrobné nástroje](https://haszno.com/hu/allasok/kulso/542906) – Nitra · **69**
 
 ## LUTO Group SK, s.r.o. (3)
 
@@ -717,11 +713,11 @@ Haszno Score: **67**/100
 
 ## MERKURY SHOP s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Predajca/Predajkyňa - Merkury Market Nitra](https://haszno.com/hu/allasok/kulso/576846) – Nitra · **77**
-- [Hlavný sklad - Merkury Market Nitra](https://haszno.com/hu/allasok/kulso/574896) – Nitra · **80**
-- [Zástupca/Zástupkyňa vedúceho predajne Merkury Market v Nitre](https://haszno.com/hu/allasok/kulso/574534) – Nitra · **82**
+- [Hlavný sklad - Merkury Market Nitra](https://haszno.com/hu/allasok/kulso/574896) – Nitra · **77**
+- [Zástupca/Zástupkyňa vedúceho predajne Merkury Market v Nitre](https://haszno.com/hu/allasok/kulso/574534) – Nitra · **80**
 - [Upratovanie predajne na 20 hod. týždenne - Merkury Market Nitra](https://haszno.com/hu/allasok/kulso/566488) – Nitra · **78**
 
 ## Mesto Nitra (2)
@@ -759,10 +755,10 @@ Haszno Score: **64**/100
 
 ## Modivo Slovakia, s. r. o. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
 - [Hľadáme Team Leadera pre HalfPrice v OC Promenada (m/ž)](https://haszno.com/hu/allasok/kulso/594991) – Nitra · **65**
-- [Predavač (M/Ž) na skrátený úväzok 20h týždenne v predajni obuvi CCC Nitra Centro](https://haszno.com/hu/allasok/kulso/567154) – Nitra · **67**
+- [Predavač (M/Ž) na skrátený úväzok 20h týždenne v predajni obuvi CCC Nitra Centro](https://haszno.com/hu/allasok/kulso/567154) – Nitra · **64**
 
 ## MOTO JAS, s.r.o. (1)
 
@@ -786,10 +782,10 @@ Haszno Score: **78**/100
 - [Hľadáme skúseného/ú teamleadra/teamleaderku pre náš softvérový tím](https://haszno.com/hu/allasok/kulso/585357) – Nitra · **77**
 - [Zvárač- zámočník MIG, MAG, TIG (M/Ž)](https://haszno.com/hu/allasok/kulso/585355) – Nitra · **77**
 - [Pridajte sa k nášmu CNC tímu\: CNC Frézar/ Frézarka](https://haszno.com/hu/allasok/kulso/585316) – Nitra · **77**
-- [Welding Engineer (M/F) with IWE certificate](https://haszno.com/hu/allasok/kulso/584436) – Nitra · **88**
+- [Welding Engineer (M/F) with IWE certificate](https://haszno.com/hu/allasok/kulso/584436) – Nitra · **86**
 - [Machine Software Developer (m/f)](https://haszno.com/hu/allasok/kulso/582540) – Nitra · **81**
 - [SAP Developer (M/F)](https://haszno.com/hu/allasok/kulso/582491) – Nitra · **81**
-- [Inžinier/ka zákazníckej kvality v strojárskej spoločnosti](https://haszno.com/hu/allasok/kulso/574973) – Nitra · **82**
+- [Inžinier/ka zákazníckej kvality v strojárskej spoločnosti](https://haszno.com/hu/allasok/kulso/574973) – Nitra · **79**
 - [Procesný inžinier/ka](https://haszno.com/hu/allasok/kulso/574883) – Nitra · **70**
 - [Servisný technik obrábacích technológií](https://haszno.com/hu/allasok/kulso/567095) – Nitra · **75**
 - [CNC Sústružník / Sústružníčka](https://haszno.com/hu/allasok/kulso/567029) – Nitra · **77**
@@ -818,11 +814,11 @@ Haszno Score: **74**/100
 
 ## NEW YORKER Slovakia, s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Asistent/ka predaja - NEW YORKER - Nitra (OC Mlyny)](https://haszno.com/hu/allasok/kulso/609122) – Nitra · **80**
-- [VŠ študenti/tky - Brigádnici/čky - NEW Yorker - Nitra - OC Mlyny(predavač/ka)](https://haszno.com/hu/allasok/kulso/609119) – Nitra · **82**
-- [Asistent/ka predaja - New Yorker - Nitra (OC PROMENADA MALL)](https://haszno.com/hu/allasok/kulso/574846) – Nitra · **78**
+- [Asistent/ka predaja - NEW YORKER - Nitra (OC Mlyny)](https://haszno.com/hu/allasok/kulso/609122) – Nitra · **78**
+- [VŠ študenti/tky - Brigádnici/čky - NEW Yorker - Nitra - OC Mlyny(predavač/ka)](https://haszno.com/hu/allasok/kulso/609119) – Nitra · **80**
+- [Asistent/ka predaja - New Yorker - Nitra (OC PROMENADA MALL)](https://haszno.com/hu/allasok/kulso/574846) – Nitra · **75**
 
 ## Nitrianska teplárenská spoločnosť, a.s. (2)
 
@@ -845,9 +841,9 @@ Haszno Score: **81**/100
 
 ## Noris Trans, s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Vodič/Kurier, závoz samoobslužných Z-boxov - Nitra](https://haszno.com/hu/allasok/kulso/567145) – Nitra · **72**
+- [Vodič/Kurier, závoz samoobslužných Z-boxov - Nitra](https://haszno.com/hu/allasok/kulso/567145) – Nitra · **69**
 
 ## OK AMBULANCIA, a. s. (1)
 
@@ -884,9 +880,9 @@ Haszno Score: **58**/100
 
 ## Penta Hospitals SK, a. s. (9)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Asistent hygieny práce / špecialista hygieny práce - Nitra - (m/ž)](https://haszno.com/hu/allasok/kulso/567107) – Nitra · **72**
+- [Asistent hygieny práce / špecialista hygieny práce - Nitra - (m/ž)](https://haszno.com/hu/allasok/kulso/567107) – Nitra · **69**
 - [Lekár (špecialista) – Neurológ - PLK ProCare Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/567071) – Nitra · **74**
 - [Lekár (špecialista) - Vnútorné lekárstvo - PLK ProCare Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/567069) – Nitra · **74**
 - [Lekár (špecialista) - Všeobecné lekárstvo pre dospelých - PLK ProCare Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/567068) – Nitra · **74**
@@ -898,9 +894,9 @@ Haszno Score: **74**/100
 
 ## Persona Grata HR s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Neurológ pre dospelých (M/Ž)](https://haszno.com/hu/allasok/kulso/609040) – Nitra · **82**
+- [Neurológ pre dospelých (M/Ž)](https://haszno.com/hu/allasok/kulso/609040) – Nitra · **80**
 
 ## PERSONALITY, s.r.o. (7)
 
@@ -943,9 +939,9 @@ Haszno Score: **60**/100
 
 ## PRIMACLIMA, a.s. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Hľadáme asistenta / asistentku do našej spoločnosti](https://haszno.com/hu/allasok/kulso/567190) – Nitra · **80**
+- [Hľadáme asistenta / asistentku do našej spoločnosti](https://haszno.com/hu/allasok/kulso/567190) – Nitra · **77**
 - [Skúšobný technik /Overovač tachografov](https://haszno.com/hu/allasok/kulso/566283) – Nitra · **78**
 
 ## PROPLUSCO spol. s r. o. (4)
@@ -959,15 +955,15 @@ Haszno Score: **73**/100
 
 ## Prva ručna autoumyvaren s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Získajte prácu v autoumývárni a pracujte v príjemnom tíme](https://haszno.com/hu/allasok/kulso/567271) – Nitra · **75**
+- [Získajte prácu v autoumývárni a pracujte v príjemnom tíme](https://haszno.com/hu/allasok/kulso/567271) – Nitra · **72**
 
 ## Raiffeisen Informatik SK s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Product Owner Credit Card Processing Platform Infrastructure and Security Operations](https://haszno.com/hu/allasok/kulso/590248) – Nitra · **72**
+- [Product Owner Credit Card Processing Platform Infrastructure and Security Operations](https://haszno.com/hu/allasok/kulso/590248) – Nitra · **70**
 
 ## Regus (1)
 
@@ -1044,9 +1040,9 @@ Haszno Score: **75**/100
 
 ## Slovenská inšpekcia životného prostredia (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Štátny/á radca/radkyňa - inšpektor/ka životného prostredia v Nitre](https://haszno.com/hu/allasok/kulso/567224) – Nitra · **76**
+- [Štátny/á radca/radkyňa - inšpektor/ka životného prostredia v Nitre](https://haszno.com/hu/allasok/kulso/567224) – Nitra · **73**
 
 ## Slovenská poľnohospodárska univerzita (1)
 
@@ -1133,9 +1129,9 @@ Haszno Score: **67**/100
 
 ## Terra Moda, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Asistent predaja - TERRANOVA, Nitra](https://haszno.com/hu/allasok/kulso/574877) – Mlyny, Štefánikova trieda, Nitra · **77**
+- [Asistent predaja - TERRANOVA, Nitra](https://haszno.com/hu/allasok/kulso/574877) – Mlyny, Štefánikova trieda, Nitra · **74**
 
 ## TP Sante s. r. o. (3)
 
@@ -1201,21 +1197,21 @@ Haszno Score: **62**/100
 
 ## Uti s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Riaditeľ/ka výrobného úseku](https://haszno.com/hu/allasok/kulso/584427) – Nitra · **77**
+- [Riaditeľ/ka výrobného úseku](https://haszno.com/hu/allasok/kulso/584427) – Nitra · **75**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Poradca/Poradkyňa klienta región - oblasť Nitra](https://haszno.com/hu/allasok/kulso/567179) – Nitra · **76**
+- [Poradca/Poradkyňa klienta región - oblasť Nitra](https://haszno.com/hu/allasok/kulso/567179) – Nitra · **73**
 
 ## WARAGOD s.r.o. (5)
 
 Haszno Score: **80**/100
 
-- [Predajca pre Army, Taktiku a Outdoor (Airsoft / Military nadšenec)](https://haszno.com/hu/allasok/kulso/609145) – Bratislavská 21, Nitra · **84**
+- [Predajca pre Army, Taktiku a Outdoor (Airsoft / Military nadšenec)](https://haszno.com/hu/allasok/kulso/609145) – Bratislavská 21, Nitra · **82**
 - [Administratívny pracovník do skladu - na dobu určitú 2-3 mesiace](https://haszno.com/hu/allasok/kulso/582104) – Murgašova 2, Nitra · **79**
 - [Skladník (Výrobný pracovník/Picker/Packer)](https://haszno.com/hu/allasok/kulso/576604) – Murgašova 2, Nitra · **79**
 - [Vedúci špecializovanej predajne / Odborný poradca (Waragod &amp; Katsudo)](https://haszno.com/hu/allasok/kulso/576595) – Bratislavská 2640/9, Nitra · **79**
@@ -1272,7 +1268,7 @@ Haszno Score: **66**/100
 
 ## Západoslovenská energetika, a.s. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Supervízor tímu akvizičného predaja (telesales linka) (m/ž)](https://haszno.com/hu/allasok/kulso/587076) – Nitra · **82**
-- [Predajca energetických služieb (m/ž)](https://haszno.com/hu/allasok/kulso/587073) – Nitra · **86**
+- [Supervízor tímu akvizičného predaja (telesales linka) (m/ž)](https://haszno.com/hu/allasok/kulso/587076) – Nitra · **80**
+- [Predajca energetických služieb (m/ž)](https://haszno.com/hu/allasok/kulso/587073) – Nitra · **84**

@@ -6,9 +6,9 @@
 
 ## Amcor Containers &amp; Closures (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Business Controller](https://haszno.com/hu/allasok/kulso/584437) – Veľký Meder · **71**
+- [Business Controller](https://haszno.com/hu/allasok/kulso/584437) – Veľký Meder · **69**
 
 ## BILLA s.r.o. (1)
 
@@ -60,14 +60,14 @@ Haszno Score: **62**/100
 
 ## MOTOKOM SLOVAKIA s. r. o. (7)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Skladník / Skladníčka (Obsluha RVZ, VZV)](https://haszno.com/hu/allasok/kulso/608901) – Veľký Meder · **76**
 - [Údržbár/ka strojov a zariadení / elektrikár/ka](https://haszno.com/hu/allasok/kulso/608900) – Okočská 72, Veľký Meder · **76**
 - [Plant Buyer](https://haszno.com/hu/allasok/kulso/608863) – Okočská 72, Veľký Meder · **78**
 - [Technik údržby / Technička údržby](https://haszno.com/hu/allasok/kulso/582527) – Okočská, Veľký Meder · **71**
 - [Vedúci/a údržby nástrojov](https://haszno.com/hu/allasok/kulso/576764) – Okočská 72, Veľký Meder · **69**
-- [Nástrojár/ka lisovne](https://haszno.com/hu/allasok/kulso/574967) – Okočská 72, Veľký Meder · **74**
+- [Nástrojár/ka lisovne](https://haszno.com/hu/allasok/kulso/574967) – Okočská 72, Veľký Meder · **71**
 - [Upratovač/ka](https://haszno.com/hu/allasok/kulso/552406) – Veľký Meder · **72**
 
 ## NonStop Consulting Ltd (1)

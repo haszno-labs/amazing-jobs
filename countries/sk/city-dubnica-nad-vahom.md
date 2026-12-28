@@ -29,7 +29,7 @@ Haszno Score: **69**/100
 Haszno Score: **78**/100
 
 - [Vývojový technik (m/ž)](https://haszno.com/hu/allasok/kulso/585356) – Dubnica nad Váhom · **77**
-- [Cyber SecOps Leader](https://haszno.com/hu/allasok/kulso/584414) – Dubnica nad Váhom · **82**
+- [Cyber SecOps Leader](https://haszno.com/hu/allasok/kulso/584414) – Dubnica nad Váhom · **80**
 - [Manažér nákupu (m/ž)](https://haszno.com/hu/allasok/kulso/581923) – Dubnica nad Váhom · **77**
 - [Personálny špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/581915) – Dubnica nad Váhom · **77**
 
@@ -59,9 +59,9 @@ Haszno Score: **70**/100
 
 ## Danfoss (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **73**
+- [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **71**
 - [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **75**
 
 ## Danfoss Power Solutions a.s. (2)
@@ -73,9 +73,9 @@ Haszno Score: **77**/100
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Odborný predajca (Dubnica nad Váhom)](https://haszno.com/hu/allasok/kulso/592013) – Dubnica nad Váhom · **77**
+- [Odborný predajca (Dubnica nad Váhom)](https://haszno.com/hu/allasok/kulso/592013) – Dubnica nad Váhom · **73**
 
 ## Delta Electronics (Slovakia), s.r.o. (1)
 
@@ -117,9 +117,9 @@ Haszno Score: **77**/100
 
 ## HILKA Point, a. s. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Autoelektrikár / Autoelektrikárka – Automechanik / Automechanička](https://haszno.com/hu/allasok/kulso/587104) – Dubnica nad Váhom · **74**
+- [Autoelektrikár / Autoelektrikárka – Automechanik / Automechanička](https://haszno.com/hu/allasok/kulso/587104) – Dubnica nad Váhom · **72**
 - [Prijímací technik v autorizovanom servise Škoda, Citroen, Hongqi](https://haszno.com/hu/allasok/kulso/582582) – Dubnica nad Váhom · **69**
 
 ## KONŠTRUKTA - Defence, a. s. (1)
@@ -181,9 +181,9 @@ Haszno Score: **68**/100
 
 ## P&amp;P Construction s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Hľadáme lakovača (mokré lakovanie) – Dubnica nad Váhom, až 1600€ !!/HPP/IČO !](https://haszno.com/hu/allasok/kulso/578346) – Dubnica nad Váhom · **72**
+- [Hľadáme lakovača (mokré lakovanie) – Dubnica nad Váhom, až 1600€ !!/HPP/IČO !](https://haszno.com/hu/allasok/kulso/578346) – Dubnica nad Váhom · **70**
 - [Hľadáme šikovného lakovníka – Dubnica nad Váhom/HPP/IČO/3 zmeny !](https://haszno.com/hu/allasok/kulso/549539) – Dubnica nad Váhom · **78**
 
 ## PEOPABLE, s. r. o. (1)
@@ -194,9 +194,9 @@ Haszno Score: **67**/100
 
 ## Poke House Dubnica s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Hľadáme skúseného čašníka/čku do priateľského kolektívu](https://haszno.com/hu/allasok/kulso/567203) – Poke House Dubnica, Dubová, Dubnica nad Váhom · **67**
+- [Hľadáme skúseného čašníka/čku do priateľského kolektívu](https://haszno.com/hu/allasok/kulso/567203) – Poke House Dubnica, Dubová, Dubnica nad Váhom · **64**
 
 ## Porsche Werkzeugbau s. r. o. (3)
 
@@ -229,9 +229,9 @@ Haszno Score: **67**/100
 
 ## STV Machinery a. s. (9)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Ustavovač na zvarovni](https://haszno.com/hu/allasok/kulso/609080) – Továrenská 1, Dubnica nad Váhom · **76**
+- [Ustavovač na zvarovni](https://haszno.com/hu/allasok/kulso/609080) – Továrenská 1, Dubnica nad Váhom · **74**
 - [IT špecialista / IT administrátor (m/ž) junior v stabilnej strojárenskej spoločnosti](https://haszno.com/hu/allasok/kulso/585458) – Továrenská 1, Dubnica nad Váhom · **71**
 - [Senior IT špecialista / IT administrátor (m/ž) v stabilnej strojárenskej spoločnosti](https://haszno.com/hu/allasok/kulso/585457) – Továrenská 1, Dubnica nad Váhom · **71**
 - [Viazač bremien / viazačka bremien (obslužné činnosti)](https://haszno.com/hu/allasok/kulso/575096) – Továrenská 1, Dubnica nad Váhom · **71**
@@ -259,8 +259,8 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [IT technik/čka – junior](https://haszno.com/hu/allasok/kulso/580604) – Továrenská 4201/50, Dubnica nad Váhom · **76**
-- [IT technik/čka – medior](https://haszno.com/hu/allasok/kulso/580594) – Továrenská 4201/50, Dubnica nad Váhom · **74**
+- [IT technik/čka – junior](https://haszno.com/hu/allasok/kulso/580604) – Továrenská 4201/50, Dubnica nad Váhom · **74**
+- [IT technik/čka – medior](https://haszno.com/hu/allasok/kulso/580594) – Továrenská 4201/50, Dubnica nad Váhom · **72**
 - [Telemarketingový pracovník/čka - divízia GPS monitoring](https://haszno.com/hu/allasok/kulso/578979) – Továrenská 4201/50, Dubnica nad Váhom · **69**
 - [Nákupca/nákupkyňa - zabezpečovacie technológie](https://haszno.com/hu/allasok/kulso/566472) – Továrenská 4201/50, Dubnica nad Váhom · **74**
 - [Predajca/kyňa bezpečnostných technológií](https://haszno.com/hu/allasok/kulso/549715) – Továrenská 4201/50, Dubnica nad Váhom · **74**
@@ -273,6 +273,6 @@ Haszno Score: **75**/100
 
 ## WHC Slovakia s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Finančný Riaditeľ / Riaditeľka - Chief Financial Officer (CFO)](https://haszno.com/hu/allasok/kulso/578251) – Dubnica nad Váhom · **82**
+- [Finančný Riaditeľ / Riaditeľka - Chief Financial Officer (CFO)](https://haszno.com/hu/allasok/kulso/578251) – Dubnica nad Váhom · **80**

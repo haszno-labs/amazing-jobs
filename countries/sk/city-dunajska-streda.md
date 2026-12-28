@@ -1,12 +1,8 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-89 open jobs · 49 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+89 open jobs · 49 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Vodič/ka nákladnej kontajnerovej dopravy, Dun. Streda a okolie do 50-100 km (čistá mzda od 1.400 EUR do 2.200 EUR)](https://haszno.com/hu/allasok/kulso/739797) – GROPO Slovakia, s. r. o. – Hlavná 45/62, Dunajská Streda · **71** · 🆕
 
 ## AMBROPEK, spol. s r.o. (1)
 
@@ -58,9 +54,9 @@ Haszno Score: **66**/100
 
 ## DEICHMANN-OBUV SK s.r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Práca v sklade](https://haszno.com/hu/allasok/kulso/574644) – Dunajská Streda · **70**
+- [Práca v sklade](https://haszno.com/hu/allasok/kulso/574644) – Dunajská Streda · **67**
 - [Brigáda v logistickom centre](https://haszno.com/hu/allasok/kulso/566011) – Dunajská Streda · **70**
 
 ## DS-CAR s.r.o. (1)
@@ -83,9 +79,9 @@ Haszno Score: **77**/100
 
 ## DUOS Clinic - MUDr. Lucia Achsová s. r. o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Zdravotná sestra (Bc., Mgr., DiS.) – očná ambulancia DUOS Dunajská Streda](https://haszno.com/hu/allasok/kulso/567266) – Povodská cesta, Dunajská Streda · **72**
+- [Zdravotná sestra (Bc., Mgr., DiS.) – očná ambulancia DUOS Dunajská Streda](https://haszno.com/hu/allasok/kulso/567266) – Povodská cesta, Dunajská Streda · **69**
 - [Očný lekár / oftalmológ – DUOS očná ambulancia Dunajská Streda](https://haszno.com/hu/allasok/kulso/553430) – Dunajská Streda · **72**
 
 ## Eco 3 Energy spol. s r. o. (1)
@@ -96,9 +92,9 @@ Haszno Score: **66**/100
 
 ## EUROPROJEKTDS-PLUS s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Administratívna pracovníčka v stavebnej firme](https://haszno.com/hu/allasok/kulso/567234) – Dunajská Streda · **77**
+- [Administratívna pracovníčka v stavebnej firme](https://haszno.com/hu/allasok/kulso/567234) – Dunajská Streda · **74**
 
 ## Grafton Slovakia s.r.o. (1)
 
@@ -110,7 +106,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **71**/100
 
-- [Vodič/ka nákladnej kontajnerovej dopravy, Dun. Streda a okolie do 50-100 km (čistá mzda od 1.400 EUR do 2.200 EUR)](https://haszno.com/hu/allasok/kulso/739797) – Hlavná 45/62, Dunajská Streda · **71** · 🆕
+- [Vodič/ka nákladnej kontajnerovej dopravy, Dun. Streda a okolie do 50-100 km (čistá mzda od 1.400 EUR do 2.200 EUR)](https://haszno.com/hu/allasok/kulso/739797) – Hlavná 45/62, Dunajská Streda · **71**
 
 ## HEADSCOUT s.r.o. (1)
 
@@ -184,9 +180,9 @@ Haszno Score: **69**/100
 
 ## McCarter a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Hlavný účtovník (m/ž)](https://haszno.com/hu/allasok/kulso/609049) – Dunajská Streda · **77**
+- [Hlavný účtovník (m/ž)](https://haszno.com/hu/allasok/kulso/609049) – Dunajská Streda · **75**
 
 ## McDonald's (1)
 
@@ -216,10 +212,10 @@ Haszno Score: **68**/100
 
 ## MINIT SLOVAKIA, spol. s r. o. (6)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Koordinátor BOZP a bezpečnosti prevádzky](https://haszno.com/hu/allasok/kulso/587082) – Dunajská Streda · **76**
-- [Koordinátor/ka čistiacich prác](https://haszno.com/hu/allasok/kulso/584419) – Dunajská Streda · **76**
+- [Koordinátor BOZP a bezpečnosti prevádzky](https://haszno.com/hu/allasok/kulso/587082) – Dunajská Streda · **74**
+- [Koordinátor/ka čistiacich prác](https://haszno.com/hu/allasok/kulso/584419) – Dunajská Streda · **74**
 - [Údržbár - elektrotechnik](https://haszno.com/hu/allasok/kulso/556321) – Dunajská Streda · **74**
 - [Strojník / strojníčka na baliacej linke](https://haszno.com/hu/allasok/kulso/555895) – Dunajská Streda · **74**
 - [Inžinier/ka kvality (Quality Engineer)](https://haszno.com/hu/allasok/kulso/554775) – Dunajská Streda · **74**

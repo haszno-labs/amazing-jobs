@@ -68,9 +68,9 @@ Haszno Score: **77**/100
 
 ## KOVOBEL, a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Skladník](https://haszno.com/hu/allasok/kulso/609173) – Železničná 1418/164, Senica · **80**
+- [Skladník](https://haszno.com/hu/allasok/kulso/609173) – Železničná 1418/164, Senica · **78**
 
 ## Lekárne Dr.Max (1)
 
@@ -149,15 +149,15 @@ Haszno Score: **72**/100
 Haszno Score: **81**/100
 
 - [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – Senica · **84**
-- [Group Heat Pump Coordinator for Supply Chain](https://haszno.com/hu/allasok/kulso/608903) – Senica · **88**
+- [Group Heat Pump Coordinator for Supply Chain](https://haszno.com/hu/allasok/kulso/608903) – Senica · **86**
 - [Skladník, navážač](https://haszno.com/hu/allasok/kulso/582027) – Senica · **79**
-- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **83**
+- [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/575726) – Senica · **81**
 - [Group Heat pump Coordinator](https://haszno.com/hu/allasok/kulso/566460) – Senica · **74**
 - [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/566432) – Senica · **79**
 - [Group Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/566391) – Senica · **83**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Poradca/Poradkyňa podnikateľa Senica](https://haszno.com/hu/allasok/kulso/574490) – Senica · **80**
+- [Poradca/Poradkyňa podnikateľa Senica](https://haszno.com/hu/allasok/kulso/574490) – Senica · **78**

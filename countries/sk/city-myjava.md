@@ -98,9 +98,9 @@ Haszno Score: **63**/100
 
 ## SYNERGIE (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Strojník v Myjave – získaj 2 000 € náborový príspevok, mesačnú mzdu 1 680 € a ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/580590) – Myjava · **76**
+- [Strojník v Myjave – získaj 2 000 € náborový príspevok, mesačnú mzdu 1 680 € a ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/580590) – Myjava · **74**
 
 ## Talent Solutions, s.r.o. (1)
 

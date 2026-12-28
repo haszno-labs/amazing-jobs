@@ -689,9 +689,9 @@ Haszno Score: **69**/100
 
 ## Lefosse (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [AI Engineer \| Engenharia de Inteligência Artificial](https://haszno.com/hu/allasok/kulso/613223) – São Paulo, Brazil · **71**
+- [AI Engineer \| Engenharia de Inteligência Artificial](https://haszno.com/hu/allasok/kulso/613223) – São Paulo, Brazil · **69**
 
 ## Libbs Farmacêutica (Oficial) (1)
 
@@ -970,9 +970,9 @@ Haszno Score: **70**/100
 
 ## Saint-Gobain Brasil (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Especialista de MLOps (Automação e Inteligência de Dados)](https://haszno.com/hu/allasok/kulso/640333) – São Paulo, Brazil · **66**
+- [Especialista de MLOps (Automação e Inteligência de Dados)](https://haszno.com/hu/allasok/kulso/640333) – São Paulo, Brazil · **64**
 
 ## Samsung Electronics (1)
 

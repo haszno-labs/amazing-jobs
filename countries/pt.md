@@ -32,9 +32,9 @@ Haszno Score: **77**/100
 
 ## Air Apps (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/613216) – Lisbon, Portugal · remote · **70**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/613216) – Lisbon, Portugal · remote · **68**
 
 ## Aleyant Systems LLC (1)
 
@@ -87,9 +87,9 @@ Haszno Score: **69**/100
 
 ## Codit (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Azure Developer (.NET &amp; C\#)](https://haszno.com/hu/allasok/kulso/641747) – Lisbon, Portugal · **72**
+- [Senior Azure Developer (.NET &amp; C\#)](https://haszno.com/hu/allasok/kulso/641747) – Lisbon, Portugal · **70**
 
 ## Connexall (1)
 
@@ -257,10 +257,10 @@ Haszno Score: **70**/100
 
 ## SAP (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Agent Tooling Senior AI Developer](https://haszno.com/hu/allasok/kulso/736472) – Oeiras, Lisbon, Portugal · **78**
-- [(Chief) Development Architect (f/m/d) for Agentic Tooling Team](https://haszno.com/hu/allasok/kulso/635889) – Oeiras, Lisbon, Portugal · **73**
+- [(Chief) Development Architect (f/m/d) for Agentic Tooling Team](https://haszno.com/hu/allasok/kulso/635889) – Oeiras, Lisbon, Portugal · **71**
 
 ## SingleStore (1)
 

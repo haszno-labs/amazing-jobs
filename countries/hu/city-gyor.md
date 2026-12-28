@@ -29,10 +29,10 @@ Haszno Score: **75**/100
 
 ## Bardi Auto Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/640304) – Győr · **84**
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **77**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **75**
 
 ## Bardon Bardon Kft. (1)
 
@@ -80,10 +80,10 @@ Haszno Score: **75**/100
 
 ## Deutsche Bahn (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Pályázói adatbázis](https://haszno.com/hu/allasok/kulso/696501) – Győr · **74**
-- [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **80**
+- [Mozdonyvezető](https://haszno.com/hu/allasok/kulso/659360) – Győr · **78**
 
 ## DS Smith (1)
 
@@ -221,9 +221,9 @@ Haszno Score: **86**/100
 
 ## Matusz Vad Zrt. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **85**
+- [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **83**
 - [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **83**
 - [Adatbázis fejlesztő](https://haszno.com/hu/allasok/kulso/324369) – Győr · **78**
 

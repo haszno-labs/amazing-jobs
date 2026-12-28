@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,247 open jobs · 1,618 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
+5,244 open jobs · 1,617 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -988,7 +988,7 @@ Haszno Score: **85**/100
 
 - [Solution Engineer for Space Applications](https://haszno.com/hu/allasok/kulso/673622) – remote · **85**
 
-## OKX (23)
+## OKX (22)
 
 Haszno Score: **75**/100
 
@@ -1012,7 +1012,6 @@ Haszno Score: **75**/100
 - [Social &amp; Motion Brand Designer](https://haszno.com/hu/allasok/kulso/276704) – remote · **78**
 - [Principal Product Manager - Simple Trading](https://haszno.com/hu/allasok/kulso/243367) – remote · **78**
 - [Senior Compliance Manager, Derivatives Trade Reporting](https://haszno.com/hu/allasok/kulso/16419) – remote · **74**
-- [Head of Tax Information Reporting](https://haszno.com/hu/allasok/kulso/2674) – remote · **72**
 - [Head of Tax Information Reporting](https://haszno.com/hu/allasok/kulso/2437) – remote · **72**
 - [Senior Talent Acquisition Manager](https://haszno.com/hu/allasok/kulso/2141) – remote · **72**
 
@@ -1130,9 +1129,9 @@ Haszno Score: **67**/100
 
 ## OpenNebula Systems (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Senior Cloud Systems Engineer – Service Operations](https://haszno.com/hu/allasok/kulso/188950) – remote · **66**
+- [Senior Cloud Systems Engineer – Service Operations](https://haszno.com/hu/allasok/kulso/188950) – remote · **69**
 
 ## OpenProject GmbH (1)
 
@@ -1329,11 +1328,11 @@ Haszno Score: **76**/100
 
 ## Paired (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Video Editor for a US DTC Brand](https://haszno.com/hu/allasok/kulso/368749) – remote · **71**
 - [Creative Strategist for a US DTC Brand](https://haszno.com/hu/allasok/kulso/368731) – remote · **71**
-- [Senior Creative Strategist for a EU Marketing Agency (Remote, EU/LATAM)](https://haszno.com/hu/allasok/kulso/189289) – remote · **71**
+- [Senior Creative Strategist for a EU Marketing Agency (Remote, EU/LATAM)](https://haszno.com/hu/allasok/kulso/189289) – remote · **67**
 
 ## Palo Alto Networks (5)
 
@@ -1840,9 +1839,9 @@ Haszno Score: **73**/100
 
 ## ProChema GmbH (1)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
-- [SENIOR MANAGER Polymer Processing &amp; Rubber Compounding Europe / HQ Vienna or Hom](https://haszno.com/hu/allasok/kulso/189295) – remote · **78**
+- [SENIOR MANAGER Polymer Processing &amp; Rubber Compounding Europe / HQ Vienna or Hom](https://haszno.com/hu/allasok/kulso/189295) – remote · **74**
 
 ## Product People (3)
 
@@ -2059,6 +2058,12 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Vodič dodávky na dva dni v týždni, odchod z Nitry](https://haszno.com/hu/allasok/kulso/594260) – Maďarsko, Rumunsko · **73**
+
+## RapidDev (1)
+
+Haszno Score: **71**/100
+
+- [Sales Engineer](https://haszno.com/hu/allasok/kulso/744986) – remote · **71** · 🆕
 
 ## RapidFort, Inc. (1)
 
@@ -2884,12 +2889,6 @@ Haszno Score: **75**/100
 
 - [Sr. Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/742047) – Canada, United States · remote · **75** · 🆕
 
-## Servebolt.com (1)
-
-Haszno Score: **69**/100
-
-- [Senior Systems Engineer](https://haszno.com/hu/allasok/kulso/2676) – remote · **69**
-
 ## Settled Love (1)
 
 Haszno Score: **71**/100
@@ -3665,7 +3664,7 @@ Haszno Score: **86**/100
 
 - [Principal Biostatistician - Biomarker - Anywhere in Europe](https://haszno.com/hu/allasok/kulso/735952) – remote · **91** · 🆕
 - [Senior Medical Editor - Copy Editing + QC - Regulatory (EMEA Home Based)](https://haszno.com/hu/allasok/kulso/703369) – remote · **91**
-- [Senior or Principal Medical Writer - Entire EU - Strong submissions experience](https://haszno.com/hu/allasok/kulso/571411) – remote · **91**
+- [Senior or Principal Medical Writer - Entire EU - Strong submissions experience](https://haszno.com/hu/allasok/kulso/571411) – remote · **89**
 - [Principal Statistician Oncology with Submission Experience](https://haszno.com/hu/allasok/kulso/442745) – remote · **82**
 - [Principal Biostatistician/ Sr Biostatistician (R/Rshiny - EMEA BASED) - Pipeline](https://haszno.com/hu/allasok/kulso/425789) – remote · **86**
 - [Principal Biostatistician - Phase II/III Oncology studies - Sponsor dedicated -](https://haszno.com/hu/allasok/kulso/416160) – remote · **86**
@@ -3760,12 +3759,6 @@ Haszno Score: **73**/100
 - [Paid Media Creative Strategist (Africa/Europe)](https://haszno.com/hu/allasok/kulso/1971) – remote · **72**
 - [Graphic Designer (Africa/Europe)](https://haszno.com/hu/allasok/kulso/1961) – remote · **70**
 - [Graphic Designer (Africa/Europe) (DTC)](https://haszno.com/hu/allasok/kulso/1758) – remote · **70**
-
-## Talent Inc. (1)
-
-Haszno Score: **78**/100
-
-- [International Delivery Manager](https://haszno.com/hu/allasok/kulso/243385) – remote · **78**
 
 ## Talent Journey (2)
 
@@ -5203,9 +5196,9 @@ Haszno Score: **72**/100
 
 ## Weflow (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Senior Platform Engineer (w/m/d) (remote within the EU)](https://haszno.com/hu/allasok/kulso/187674) – remote · **69**
+- [Senior Platform Engineer (w/m/d) (remote within the EU)](https://haszno.com/hu/allasok/kulso/187674) – remote · **72**
 
 ## Weiler Consult GmbH (1)
 
@@ -5829,7 +5822,7 @@ Haszno Score: **80**/100
 
 ## Аrctic7 (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
 - [⚪️ Software Architect — Network Router OS (Unix)](https://haszno.com/hu/allasok/kulso/330162) – remote · **68**
-- [🟢 Linux Systems Software Engineer](https://haszno.com/hu/allasok/kulso/327566) – remote · **69**
+- [🟢 Linux Systems Software Engineer](https://haszno.com/hu/allasok/kulso/327566) – remote · **64**

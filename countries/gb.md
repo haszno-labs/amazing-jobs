@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,609 open jobs · 1,083 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+4,610 open jobs · 1,084 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1751,9 +1751,9 @@ Haszno Score: **75**/100
 
 ## Chubb (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/594838) – London, England, UK · **70**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/594838) – London, England, UK · **68**
 
 ## Churchill Howard Limited (1)
 
@@ -1965,9 +1965,9 @@ Haszno Score: **69**/100
 
 ## Collen Construction (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [AI Applications Engineer/Specialist](https://haszno.com/hu/allasok/kulso/640334) – City Of London, England, UK · **68**
+- [AI Applications Engineer/Specialist](https://haszno.com/hu/allasok/kulso/640334) – City Of London, England, UK · **66**
 
 ## Communicate Recruitment Solutions LTD (1)
 
@@ -2037,9 +2037,9 @@ Haszno Score: **69**/100
 
 ## ConnexAI (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Data Scientist - Machine Learning &amp; Mathematical Modelling](https://haszno.com/hu/allasok/kulso/589025) – Manchester Area, United Kingdom · **66**
+- [Data Scientist - Machine Learning &amp; Mathematical Modelling](https://haszno.com/hu/allasok/kulso/589025) – Manchester Area, United Kingdom · **64**
 
 ## Consortium Professional Recruitment (1)
 
@@ -2418,9 +2418,9 @@ Haszno Score: **77**/100
 
 ## Digital Waffle (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/653395) – London Area, United Kingdom · **75**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/653395) – London Area, United Kingdom · **73**
 
 ## DistroKid (1)
 
@@ -3196,9 +3196,9 @@ Haszno Score: **74**/100
 
 ## Forward Role Recruitment (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/625548) – Lancashire, England, UK · **66**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/625548) – Lancashire, England, UK · **64**
 
 ## Fote (3)
 
@@ -3369,7 +3369,7 @@ Haszno Score: **84**/100
 
 ## GitLab (17)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Major Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/737157) – United Kingdom · remote · **83** · 🆕
 - [Strategic Pursuits Account Executive, UKI](https://haszno.com/hu/allasok/kulso/706236) – United Kingdom · remote · **83**
@@ -3385,7 +3385,7 @@ Haszno Score: **79**/100
 - [Associate Backend Engineer](https://haszno.com/hu/allasok/kulso/504136) – United Kingdom · remote · **74**
 - [Engineering Manager, Architecture Engineering](https://haszno.com/hu/allasok/kulso/504134) – United Kingdom · remote · **76**
 - [Senior Product Manager, Authentication](https://haszno.com/hu/allasok/kulso/504131) – United Kingdom · remote · **76**
-- [Staff Backend Engineer, SF Extensibility and Ecosystem](https://haszno.com/hu/allasok/kulso/453310) – UK Only · remote · **72**
+- [Staff Backend Engineer, SF Extensibility and Ecosystem](https://haszno.com/hu/allasok/kulso/453310) – UK Only · remote · **69**
 - [Senior Backend Engineer, GitLab Orbit](https://haszno.com/hu/allasok/kulso/436998) – UK Only · remote · **71**
 - [Staff Backend Engineer, SF Extensibility and Ecosystem](https://haszno.com/hu/allasok/kulso/426947) – United Kingdom · remote · **71**
 
@@ -3665,10 +3665,10 @@ Haszno Score: **81**/100
 
 ## Hawksworth (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Senior AI &amp; Automation Engineer (Agentic AI) -Investment Banking - £125k to £140k+ Great Package - London Hybrid](https://haszno.com/hu/allasok/kulso/614887) – London Area, United Kingdom · **69**
-- [AI &amp; Automation Engineer (Agentic AI) - Investment / Trading industry - London / Hybrid - £120 - £140k](https://haszno.com/hu/allasok/kulso/586391) – London Area, United Kingdom · remote · **73**
+- [AI &amp; Automation Engineer (Agentic AI) - Investment / Trading industry - London / Hybrid - £120 - £140k](https://haszno.com/hu/allasok/kulso/586391) – London Area, United Kingdom · remote · **71**
 
 ## Hays Specialist Recruitment Limited (140)
 
@@ -4806,6 +4806,12 @@ Haszno Score: **77**/100
 - [Senior Insurance Product Manager, UK Market](https://haszno.com/hu/allasok/kulso/741800) – United Kingdom · remote · **76** · 🆕
 - [Actuarial Associate, UK](https://haszno.com/hu/allasok/kulso/737167) – United Kingdom · remote · **78** · 🆕
 - [Actuary, UK](https://haszno.com/hu/allasok/kulso/737165) – United Kingdom · remote · **78** · 🆕
+
+## Lenovo (1)
+
+Haszno Score: **76**/100
+
+- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/745501) – Farnborough, England, UK · **76**
 
 ## Leonardo SpA (5)
 

@@ -170,9 +170,9 @@ Haszno Score: **72**/100
 
 ## Neural Concept (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Lead Product Quality Engineer &amp; Test Automation](https://haszno.com/hu/allasok/kulso/634238) – Lausanne, Vaud, Switzerland · **68**
+- [Lead Product Quality Engineer &amp; Test Automation](https://haszno.com/hu/allasok/kulso/634238) – Lausanne, Vaud, Switzerland · **66**
 
 ## OTTO'S AG (1)
 

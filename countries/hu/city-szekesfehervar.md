@@ -1,13 +1,12 @@
 # Székesfehérvár · Hungary – Magyarország
 
-81 open jobs · 56 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+81 open jobs · 56 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Agromilk Co. ltd. – Székesfehérvár · **85** · 🆕
-- [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Grundfos Pumps – Székesfehérvár · **75** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -107,7 +106,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Székesfehérvár · **75** · 🆕
+- [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Székesfehérvár · **75**
 
 ## Hanon Systems Hungary Kft. Szekesfehervar (1)
 
@@ -175,15 +174,15 @@ Haszno Score: **78**/100
 
 ## Kyndryl (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [HR Services Specialist with French or Spanish](https://haszno.com/hu/allasok/kulso/710051) – Székesfehérvár · **71**
+- [HR Services Specialist with French or Spanish](https://haszno.com/hu/allasok/kulso/710051) – Székesfehérvár · **68**
 
 ## Lidl (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Bolti dolgozó - Székesfehérvár, Farkasvermi köz 1. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644109) – Székesfehérvár · **84**
+- [Bolti dolgozó - Székesfehérvár, Farkasvermi köz 1. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644109) – Székesfehérvár · **82**
 
 ## Magyar Kiraly Management Kft. (1)
 

@@ -14,8 +14,8 @@ Haszno Score: **67**/100
 
 Haszno Score: **72**/100
 
-- [Technik údržby - elektrikár](https://haszno.com/hu/allasok/kulso/609180) – Bánovce nad Bebravou · **76**
-- [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/609179) – Bánovce nad Bebravou · **76**
+- [Technik údržby - elektrikár](https://haszno.com/hu/allasok/kulso/609180) – Bánovce nad Bebravou · **74**
+- [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/609179) – Bánovce nad Bebravou · **74**
 - [Denný majster/ka - Lakovňa](https://haszno.com/hu/allasok/kulso/587159) – Bánovce nad Bebravou · **69**
 - [Denný majster/ka - Montáž](https://haszno.com/hu/allasok/kulso/585855) – Bánovce nad Bebravou · **69**
 - [Technik/čka BOZP a PO](https://haszno.com/hu/allasok/kulso/582046) – Bánovce nad Bebravou · **71**
@@ -57,9 +57,9 @@ Haszno Score: **73**/100
 
 ## HELLA (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Skladový/-á špecialista/-ka](https://haszno.com/hu/allasok/kulso/567290) – Bánovce nad Bebravou · **72**
+- [Skladový/-á špecialista/-ka](https://haszno.com/hu/allasok/kulso/567290) – Bánovce nad Bebravou · **69**
 
 ## Hörmann Automotive Slovakia s.r.o. (4)
 
@@ -68,7 +68,7 @@ Haszno Score: **76**/100
 - [Inžinier / Inžinierka kvality - nástupný bonus 500 €](https://haszno.com/hu/allasok/kulso/595116) – Bánovce nad Bebravou · **73**
 - [Kontrolór/ka kvality - 3D meranie – nástupný bonus 500€](https://haszno.com/hu/allasok/kulso/595085) – Bánovce nad Bebravou · **73**
 - [Pridajte sa k nám ako Hlavný/á Účtovník/čka a získajte nástupný bonus 500€](https://haszno.com/hu/allasok/kulso/579211) – Partizánska 73, Bánovce nad Bebravou · **77**
-- [Operátor/Operátorka CNC strojov - nástupný bonus 500 €](https://haszno.com/hu/allasok/kulso/578860) – Bánovce nad Bebravou · **82**
+- [Operátor/Operátorka CNC strojov - nástupný bonus 500 €](https://haszno.com/hu/allasok/kulso/578860) – Bánovce nad Bebravou · **80**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
@@ -115,10 +115,10 @@ Haszno Score: **68**/100
 
 ## MTA SLOVAKIA s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Špecialista pre kamerové systémy (m/ž)](https://haszno.com/hu/allasok/kulso/587071) – MTA Slovakia s.r.o., Horné Ozorovce, Bánovce nad Bebravou · **82**
-- [Procesný inžinier vstrekovania plastov (m/ž)](https://haszno.com/hu/allasok/kulso/574616) – MTA Slovakia s.r.o., Horné Ozorovce, Bánovce nad Bebravou · **82**
+- [Špecialista pre kamerové systémy (m/ž)](https://haszno.com/hu/allasok/kulso/587071) – MTA Slovakia s.r.o., Horné Ozorovce, Bánovce nad Bebravou · **80**
+- [Procesný inžinier vstrekovania plastov (m/ž)](https://haszno.com/hu/allasok/kulso/574616) – MTA Slovakia s.r.o., Horné Ozorovce, Bánovce nad Bebravou · **79**
 
 ## PD Uhrovec (1)
 

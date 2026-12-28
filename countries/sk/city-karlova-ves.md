@@ -1,15 +1,15 @@
 # Karlova Ves · Slovakia – Szlovákia
 
-35 open jobs · 25 companies · Haszno Score 70/100
+35 open jobs · 25 companies · Haszno Score 69/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## ant s.r.o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Obchodný manažér/ka - stroje pre potrubné systémy v Bratislave](https://haszno.com/hu/allasok/kulso/595184) – Staré Grunty, Karlova Ves · **68**
-- [Servisný technik / čka– stabilný pracovný čas 7\:30–16\:30, piatky skrátené!](https://haszno.com/hu/allasok/kulso/574806) – Staré Grunty, Karlova Ves · **80**
+- [Servisný technik / čka– stabilný pracovný čas 7\:30–16\:30, piatky skrátené!](https://haszno.com/hu/allasok/kulso/574806) – Staré Grunty, Karlova Ves · **77**
 
 ## BAUPOINT, s. r. o. (1)
 
@@ -79,9 +79,9 @@ Haszno Score: **66**/100
 
 ## N I K É , spol. s r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Špecialistka/Špecialista Zákazníckej podpory (nie aktívny predaj produktov)](https://haszno.com/hu/allasok/kulso/584429) – Ilkovičova, Karlova Ves · **72**
+- [Špecialistka/Špecialista Zákazníckej podpory (nie aktívny predaj produktov)](https://haszno.com/hu/allasok/kulso/584429) – Ilkovičova, Karlova Ves · **70**
 
 ## NEW VELO s. r. o. (1)
 
@@ -141,9 +141,9 @@ Haszno Score: **71**/100
 
 ## TIMAC-AGRO SLOVAKIA s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Business Controller \| Buď partnerom manažmentu](https://haszno.com/hu/allasok/kulso/609084) – Lamačská cesta 3b, Karlova Ves · **77**
+- [Business Controller \| Buď partnerom manažmentu](https://haszno.com/hu/allasok/kulso/609084) – Lamačská cesta 3b, Karlova Ves · **75**
 
 ## TURINI s. r. o. (2)
 

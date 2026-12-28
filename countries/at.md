@@ -275,9 +275,9 @@ Haszno Score: **75**/100
 
 ## Navy Federal Credit Union (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [AI Engineer (Agentic AI)](https://haszno.com/hu/allasok/kulso/658702) – Vienna, VA · **73**
+- [AI Engineer (Agentic AI)](https://haszno.com/hu/allasok/kulso/658702) – Vienna, VA · **71**
 
 ## ÖBB (36)
 
@@ -379,9 +379,9 @@ Haszno Score: **81**/100
 
 ## SALESIANER MIETTEX s. r. o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Vodič sk. C - zásobovanie hotelov v Bratislave (m/ž)](https://haszno.com/hu/allasok/kulso/574504) – Bratislavský kraj, Rakúsko · **76**
+- [Vodič sk. C - zásobovanie hotelov v Bratislave (m/ž)](https://haszno.com/hu/allasok/kulso/574504) – Bratislavský kraj, Rakúsko · **74**
 
 ## SEPS, a.s. (1)
 

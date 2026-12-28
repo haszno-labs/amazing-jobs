@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-54 open jobs · 40 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+55 open jobs · 41 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -85,6 +85,12 @@ Haszno Score: **64**/100
 
 - [Senior Customer Success Manager - bilingual EN/FR](https://haszno.com/hu/allasok/kulso/500082) – Ireland · remote · **64**
 
+## Crowdstrike (1)
+
+Haszno Score: **74**/100
+
+- [Sr. Automation Engineer (Remote)](https://haszno.com/hu/allasok/kulso/745502) – Greater Dublin · remote · **74**
+
 ## Dr.Shane Cadden (2)
 
 Haszno Score: **71**/100
@@ -100,9 +106,9 @@ Haszno Score: **78**/100
 
 ## Dun &amp; Bradstreet (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Graduate AI Software Engineer](https://haszno.com/hu/allasok/kulso/610160) – Dublin, County Dublin, Ireland · **70**
+- [Graduate AI Software Engineer](https://haszno.com/hu/allasok/kulso/610160) – Dublin, County Dublin, Ireland · **68**
 
 ## Ecolab Inc. (1)
 
@@ -199,9 +205,9 @@ Haszno Score: **69**/100
 
 ## SMBC Group (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [AI &amp; Software Delivery Automation Engineer](https://haszno.com/hu/allasok/kulso/625549) – Tralee, County Kerry, Ireland · remote · **66**
+- [AI &amp; Software Delivery Automation Engineer](https://haszno.com/hu/allasok/kulso/625549) – Tralee, County Kerry, Ireland · remote · **64**
 
 ## Speechify (1)
 

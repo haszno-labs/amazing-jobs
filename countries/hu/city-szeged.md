@@ -47,9 +47,9 @@ Haszno Score: **78**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **80**
+- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **78**
 
 ## Cib Bank Zrt. (1)
 

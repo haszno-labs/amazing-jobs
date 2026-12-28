@@ -1,17 +1,16 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-231 open jobs · 163 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+231 open jobs · 163 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Sanofi – Miskolc · **80** · 🆕
 - [Alkalmazástechnikus](https://haszno.com/hu/allasok/kulso/741123) – Carsystem Hungaria Kft. – Hungary · **70** · 🆕
 - [Lebonyolító mérnök – árszakértés és költségelemzés](https://haszno.com/hu/allasok/kulso/740958) – Mav Palyamukodtetesi Zrt. – Budapest · **88** · 🆕
 - [Beruházási mérnök](https://haszno.com/hu/allasok/kulso/740959) – Mav Palyamukodtetesi Zrt. – Budapest · **88** · 🆕
 - [Méréstechnikus](https://haszno.com/hu/allasok/kulso/741101) – Ksh Bt. – Nyul · **78** · 🆕
-- [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Grundfos Pumps – Székesfehérvár · **75** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -307,9 +306,9 @@ Haszno Score: **80**/100
 
 ## Formlabs (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Product Engineer, Early Career (Budapest, HU)](https://haszno.com/hu/allasok/kulso/639762) – Budapest · **85**
+- [Product Engineer, Early Career (Budapest, HU)](https://haszno.com/hu/allasok/kulso/639762) – Budapest · **83**
 
 ## Fovarosi Vizmuvek Zrt. (3)
 
@@ -372,7 +371,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Székesfehérvár · **75** · 🆕
+- [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Székesfehérvár · **75**
 
 ## Hajdu Infrastruktura Zrt. (1)
 
@@ -580,13 +579,13 @@ Haszno Score: **88**/100
 
 ## Mind-Diák Iskolaszövetkezet (7)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [EHS gyakornok – Taksony](https://haszno.com/hu/allasok/kulso/707621) – Taksony · **90**
 - [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565143) – Füzesgyarmat · **77**
 - [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565138) – Taksony · **77**
 - [K+F gyakornok](https://haszno.com/hu/allasok/kulso/564006) – Oroszlány · **79**
-- [Környezetvédelmi gyakornok](https://haszno.com/hu/allasok/kulso/559953) – Veresegyház · **76**
+- [Környezetvédelmi gyakornok](https://haszno.com/hu/allasok/kulso/559953) – Veresegyház · **73**
 - [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/559947) – Veresegyház · **80**
 - [K+F gyakornok](https://haszno.com/hu/allasok/kulso/405088) – Oroszlány · **85**
 
@@ -962,9 +961,9 @@ Haszno Score: **76**/100
 
 ## Utopia Design (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [HVAC Design Engineer](https://haszno.com/hu/allasok/kulso/624982) – Hungary · **60**
+- [HVAC Design Engineer](https://haszno.com/hu/allasok/kulso/624982) – Hungary · **58**
 
 ## Valeo Auto Electric Magyarország Kft. (1)
 
@@ -1016,9 +1015,9 @@ Haszno Score: **66**/100
 
 ## WHC Heads (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – Veresegyház · **84**
+- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – Veresegyház · **82**
 
 ## wherewework Jobs (2)
 
@@ -1054,7 +1053,7 @@ Haszno Score: **70**/100
 
 ## Yanfeng (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Advanced Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/635299) – Pápa · **74**
-- [Senior Industrial Engineer](https://haszno.com/hu/allasok/kulso/635298) – Pápa · **71**
+- [Advanced Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/635299) – Pápa · **72**
+- [Senior Industrial Engineer](https://haszno.com/hu/allasok/kulso/635298) – Pápa · **69**

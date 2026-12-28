@@ -10,9 +10,9 @@
 
 ## Bardi Auto Zrt. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **82**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **80**
 
 ## Coloplast Hungary Kft. Tatabanya (1)
 
@@ -94,9 +94,9 @@ Haszno Score: **83**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [KKV ÜGYFÉLREFERENS - TATABÁNYA](https://haszno.com/hu/allasok/kulso/645366) – Tatabánya · **83**
+- [KKV ÜGYFÉLREFERENS - TATABÁNYA](https://haszno.com/hu/allasok/kulso/645366) – Tatabánya · **81**
 
 ## Raiffeisen Bank Zrt. (1)
 

@@ -48,9 +48,9 @@ Haszno Score: **70**/100
 
 ## SALAX, D.O.O. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Skladiščnik m/ž](https://haszno.com/hu/allasok/kulso/584380) – Zagreb, Hrvaška · **64**
+- [Skladiščnik m/ž](https://haszno.com/hu/allasok/kulso/584380) – Zagreb, Hrvaška · **62**
 
 ## Welo Global (1)
 

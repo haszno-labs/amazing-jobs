@@ -36,15 +36,15 @@ Haszno Score: **71**/100
 
 ## BAM - EKO a.s. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Čašník/Čašníčka - Historická kaviareň-cukráreň Konditorei Kormuth, centrum BA](https://haszno.com/hu/allasok/kulso/609072) – Sedlárska, Staré Mesto · **80**
+- [Čašník/Čašníčka - Historická kaviareň-cukráreň Konditorei Kormuth, centrum BA](https://haszno.com/hu/allasok/kulso/609072) – Sedlárska, Staré Mesto · **78**
 
 ## BNP Paribas Cardif Poisťovna, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Team Leader/Team Leaderka likvidácie poistných udalostí](https://haszno.com/hu/allasok/kulso/580602) – Bottova 7939/2a, Staré Mesto · **77**
+- [Team Leader/Team Leaderka likvidácie poistných udalostí](https://haszno.com/hu/allasok/kulso/580602) – Bottova 7939/2a, Staré Mesto · **75**
 
 ## CONCEPT CLINIC (1)
 
@@ -78,9 +78,9 @@ Haszno Score: **77**/100
 
 ## Eneida s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Masér/Masérka](https://haszno.com/hu/allasok/kulso/574690) – Konventná 6, Staré Mesto · **67**
+- [Masér/Masérka](https://haszno.com/hu/allasok/kulso/574690) – Konventná 6, Staré Mesto · **64**
 
 ## FIVESTARLIVING s.r.o. (1)
 
@@ -90,9 +90,9 @@ Haszno Score: **72**/100
 
 ## Hodinářství Bechyně s.r.o., organizačná zložka (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Predajný asistent / Predajná asistentka](https://haszno.com/hu/allasok/kulso/556174) – Hviezdoslavovo námestie 225/26, Staré Mesto · **78**
+- [Predajný asistent / Predajná asistentka](https://haszno.com/hu/allasok/kulso/556174) – Hviezdoslavovo námestie 225/26, Staré Mesto · **75**
 - [Predajný asistent / Predajná asistentka Senior](https://haszno.com/hu/allasok/kulso/556026) – Hviezdoslavovo námestie 225/26, Staré Mesto · **78**
 
 ## Huawei Technologies (Czech) s.r.o. (1)
@@ -109,9 +109,9 @@ Haszno Score: **74**/100
 
 ## Mediale s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Asistent predaja - Ardielo papiernictvo v OC Stanica Košice](https://haszno.com/hu/allasok/kulso/574599) – Železničná stanica Košice, Staničné námestie, Staré Mesto · **67**
+- [Asistent predaja - Ardielo papiernictvo v OC Stanica Košice](https://haszno.com/hu/allasok/kulso/574599) – Železničná stanica Košice, Staničné námestie, Staré Mesto · **64**
 
 ## Mr. Mo 420 s. r. o. (1)
 
@@ -173,9 +173,9 @@ Haszno Score: **72**/100
 
 ## Veľvyslanectvo Slovinskej republiky (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Lokálny vodič/Lokálna vodička](https://haszno.com/hu/allasok/kulso/609108) – Ventúrska 5, Staré Mesto · **74**
+- [Lokálny vodič/Lokálna vodička](https://haszno.com/hu/allasok/kulso/609108) – Ventúrska 5, Staré Mesto · **72**
 
 ## Zipser Balcanica (1)
 

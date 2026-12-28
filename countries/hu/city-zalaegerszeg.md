@@ -72,9 +72,9 @@ Haszno Score: **83**/100
 
 ## Lidl (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Higiéniai munkatárs - Zalaegerszeg, Platán sor 6/A (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644108) – Zalaegerszeg · **82**
+- [Higiéniai munkatárs - Zalaegerszeg, Platán sor 6/A (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644108) – Zalaegerszeg · **80**
 
 ## OTP Bank (1)
 
@@ -118,9 +118,9 @@ Haszno Score: **70**/100
 
 ## wherewework Jobs (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **77**
+- [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **75**
 
 ## Zalaegerszeg Megyei Jogú Város Polgármesteri Hivatala (1)
 

@@ -136,9 +136,9 @@ Haszno Score: **75**/100
 
 ## METRO Magyarország (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Digitális értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/644133) – Budaörs · **75**
+- [Digitális értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/644133) – Budaörs · **73**
 
 ## Mind-Diák Iskolaszövetkezet (4)
 
@@ -185,9 +185,9 @@ Haszno Score: **82**/100
 
 ## Tesco Magyarország (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [CE Demand Planning Assistant](https://haszno.com/hu/allasok/kulso/643067) – Budaörs · remote · **75**
+- [CE Demand Planning Assistant](https://haszno.com/hu/allasok/kulso/643067) – Budaörs · remote · **73**
 - [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/525330) – Budaörs · remote · **73**
 
 ## TotalEnergies (1)
@@ -205,9 +205,9 @@ Haszno Score: **68**/100
 
 ## Veolia (4)
 
-Haszno Score: **90**/100
+Haszno Score: **89**/100
 
-- [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **79**
+- [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **77**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **93**
 - [Riporting munkatárs](https://haszno.com/hu/allasok/kulso/583611) – Budaörs · **93**
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **93**

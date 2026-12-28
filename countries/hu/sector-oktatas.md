@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-84 open jobs · 63 companies · Haszno Score 75/100
+85 open jobs · 63 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -115,9 +115,9 @@ Haszno Score: **75**/100
 
 ## Dél-Budai Tankerületi Központ (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/646010) – Budapest · **80**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/646010) – Budapest · **78**
 - [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/579449) – Budapest · **73**
 
 ## Diakszempont Altalanos Iskola és Gimnazium (1)
@@ -162,9 +162,9 @@ Haszno Score: **81**/100
 
 ## Fortes Education (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Early Years Arabic Teacher (UAE National)](https://haszno.com/hu/allasok/kulso/652387) – Dömös · **71**
+- [Early Years Arabic Teacher (UAE National)](https://haszno.com/hu/allasok/kulso/652387) – Dömös · **69**
 
 ## Furge Diak Iskolaszövetkezet (2)
 
@@ -367,10 +367,11 @@ Haszno Score: **78**/100
 
 - [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabánya · **78**
 
-## Tatabányai Tankerületi Központ (1)
+## Tatabányai Tankerületi Központ (2)
 
 Haszno Score: **70**/100
 
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/745562) – Esztergom · **70**
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710021) – Tata · **70**
 
 ## Teleki Blanka Kozgazdasagi Technikum (1)

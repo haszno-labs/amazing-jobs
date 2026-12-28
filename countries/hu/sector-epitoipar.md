@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-282 open jobs · 194 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+281 open jobs · 194 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,9 +15,9 @@
 
 ## AFRY (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior statikus tervező](https://haszno.com/hu/allasok/kulso/645978) – Budapest · **73**
+- [Senior statikus tervező](https://haszno.com/hu/allasok/kulso/645978) – Budapest · **71**
 
 ## Agc Glass Hungary Kft. (1)
 
@@ -204,9 +204,9 @@ Haszno Score: **70**/100
 
 ## Ceva Santé Animale (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Karbantartási Mérnök Gyakornok](https://haszno.com/hu/allasok/kulso/658078) – Budapest · **78**
+- [Karbantartási Mérnök Gyakornok](https://haszno.com/hu/allasok/kulso/658078) – Budapest · **76**
 
 ## Cj Foods Hungary Kft. (1)
 
@@ -429,9 +429,9 @@ Haszno Score: **75**/100
 
 ## Fuyao Glass Eastern Europe Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/623729) – Kecskemét · **83**
+- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/623729) – Kecskemét · **81**
 
 ## Gaal Auto Kft. (1)
 
@@ -533,13 +533,12 @@ Haszno Score: **71**/100
 
 - [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **71**
 
-## Humán Centrum Kft. (3)
+## Humán Centrum Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/560338) – Miskolc · **81**
 - [Villamosmérnök](https://haszno.com/hu/allasok/kulso/560000) – Esztergom · **81**
-- [Elektromos szerelő](https://haszno.com/hu/allasok/kulso/559991) – Nyírbátor · **79**
 
 ## Humanfield Kft. (1)
 
@@ -701,9 +700,9 @@ Haszno Score: **86**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
 
-Haszno Score: **87**/100
+Haszno Score: **85**/100
 
-- [Műszerész (távközlési területre)](https://haszno.com/hu/allasok/kulso/586395) – Hungary · **87**
+- [Műszerész (távközlési területre)](https://haszno.com/hu/allasok/kulso/586395) – Hungary · **85**
 
 ## Mav Palyamukodtetesi Zrt. (13)
 
@@ -1015,9 +1014,9 @@ Haszno Score: **76**/100
 
 ## Semmelweis University (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [segédmunkás-Szent Rókus Klinikai Tömbigazgatóság](https://haszno.com/hu/allasok/kulso/644712) – Budapest · **77**
+- [segédmunkás-Szent Rókus Klinikai Tömbigazgatóság](https://haszno.com/hu/allasok/kulso/644712) – Budapest · **75**
 
 ## Sharp Invest Kft. (1)
 
@@ -1258,9 +1257,9 @@ Haszno Score: **72**/100
 
 ## wherewework Jobs (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Villamos karbantartó technikus / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660399) – Miskolc · **84**
 - [Villamos karbantartó technikus (eBike területre) / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660397) – Miskolc · **84**
 - [Villamos karbantartó mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/639764) – Miskolc · **77**
-- [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **77**
+- [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **75**

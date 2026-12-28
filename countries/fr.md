@@ -1,25 +1,16 @@
 # France – Franciaország
 
-711 open jobs · 93 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+711 open jobs · 93 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – Samsara – France · **77** · 🆕
 - [Technical Sales Specialist (Electrical Market)](https://haszno.com/hu/allasok/kulso/741795) – Ajax Systems – France · remote · **82** · 🆕
 - [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – Ping Identity – France · remote · **82** · 🆕
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – SEIDOR – France · **77** · 🆕
 - [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Coexya – Paris, Île-de-France, France · **76** · 🆕
-- [Collection Group Manager – Men's Leather Goods &amp;…](https://haszno.com/hu/allasok/kulso/710136) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
-- [STAGE-E-commerce Experience Project Assistant- Septembre…](https://haszno.com/hu/allasok/kulso/710137) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- [STAGE– Assistant(e) Direction Financière Division Montres &amp;…](https://haszno.com/hu/allasok/kulso/710138) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
-- [CDD - Senior Global Paid Media Manager - F/H](https://haszno.com/hu/allasok/kulso/710139) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- [CDI - Responsable Sécurité Incendie (F/H) - Le Bon Marché](https://haszno.com/hu/allasok/kulso/710140) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- [Stage - Assistant(e) Chef.fe de Projet Data Science (F/H) –…](https://haszno.com/hu/allasok/kulso/710141) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
-- [Manager des Ventes (F/H) - Coulommiers - CDI 35H](https://haszno.com/hu/allasok/kulso/710142) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
-- [Stage – Assistant.e Chef.fe de Produit Beauté (F/H) –…](https://haszno.com/hu/allasok/kulso/710143) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
-- [Stage – Assistant.e Chef.fe de Produit Parfum (F/H) –…](https://haszno.com/hu/allasok/kulso/710144) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **82** · 🆕
 
 ## Accenture France (1)
 
@@ -157,9 +148,9 @@ Haszno Score: **68**/100
 
 ## Codex (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Manager &amp; Senior Manager](https://haszno.com/hu/allasok/kulso/619571) – Île-de-France, France · **69**
+- [Manager &amp; Senior Manager](https://haszno.com/hu/allasok/kulso/619571) – Île-de-France, France · **67**
 
 ## CODiLOG (1)
 
@@ -176,9 +167,9 @@ Haszno Score: **69**/100
 
 ## Comextrans, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Vodič/ka MKD C+E do dvojosádky alebo dvojosádka \| Slovensko – Francúzsko – Slovensko](https://haszno.com/hu/allasok/kulso/574911) – Francúzsko · **82**
+- [Vodič/ka MKD C+E do dvojosádky alebo dvojosádka \| Slovensko – Francúzsko – Slovensko](https://haszno.com/hu/allasok/kulso/574911) – Francúzsko · **79**
 
 ## Dataiku (1)
 
@@ -268,9 +259,9 @@ Haszno Score: **72**/100
 
 ## Galadrim (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/658701) – Paris, Île-de-France, France · **69**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/658701) – Paris, Île-de-France, France · **67**
 
 ## Genesys (1)
 
@@ -396,15 +387,15 @@ Haszno Score: **75**/100
 Haszno Score: **80**/100
 
 - [Stock Control Administrator - H/F](https://haszno.com/hu/allasok/kulso/710151) – Franta · **84**
-- [Stage – Assistant.e Chef.fe de Produit Parfum (F/H) –…](https://haszno.com/hu/allasok/kulso/710144) – Franta · **82** · 🆕
-- [Stage – Assistant.e Chef.fe de Produit Beauté (F/H) –…](https://haszno.com/hu/allasok/kulso/710143) – Franta · **82** · 🆕
-- [Manager des Ventes (F/H) - Coulommiers - CDI 35H](https://haszno.com/hu/allasok/kulso/710142) – Franta · **82** · 🆕
-- [Stage - Assistant(e) Chef.fe de Projet Data Science (F/H) –…](https://haszno.com/hu/allasok/kulso/710141) – Franta · **82** · 🆕
-- [CDI - Responsable Sécurité Incendie (F/H) - Le Bon Marché](https://haszno.com/hu/allasok/kulso/710140) – Franta · **84** · 🆕
-- [CDD - Senior Global Paid Media Manager - F/H](https://haszno.com/hu/allasok/kulso/710139) – Franta · **84** · 🆕
-- [STAGE– Assistant(e) Direction Financière Division Montres &amp;…](https://haszno.com/hu/allasok/kulso/710138) – Franta · **82** · 🆕
-- [STAGE-E-commerce Experience Project Assistant- Septembre…](https://haszno.com/hu/allasok/kulso/710137) – Franta · **84** · 🆕
-- [Collection Group Manager – Men's Leather Goods &amp;…](https://haszno.com/hu/allasok/kulso/710136) – Franta · **82** · 🆕
+- [Stage – Assistant.e Chef.fe de Produit Parfum (F/H) –…](https://haszno.com/hu/allasok/kulso/710144) – Franta · **82**
+- [Stage – Assistant.e Chef.fe de Produit Beauté (F/H) –…](https://haszno.com/hu/allasok/kulso/710143) – Franta · **82**
+- [Manager des Ventes (F/H) - Coulommiers - CDI 35H](https://haszno.com/hu/allasok/kulso/710142) – Franta · **82**
+- [Stage - Assistant(e) Chef.fe de Projet Data Science (F/H) –…](https://haszno.com/hu/allasok/kulso/710141) – Franta · **82**
+- [CDI - Responsable Sécurité Incendie (F/H) - Le Bon Marché](https://haszno.com/hu/allasok/kulso/710140) – Franta · **84**
+- [CDD - Senior Global Paid Media Manager - F/H](https://haszno.com/hu/allasok/kulso/710139) – Franta · **84**
+- [STAGE– Assistant(e) Direction Financière Division Montres &amp;…](https://haszno.com/hu/allasok/kulso/710138) – Franta · **82**
+- [STAGE-E-commerce Experience Project Assistant- Septembre…](https://haszno.com/hu/allasok/kulso/710137) – Franta · **84**
+- [Collection Group Manager – Men's Leather Goods &amp;…](https://haszno.com/hu/allasok/kulso/710136) – Franta · **82**
 - [DISTRIBUTION PLANNER EME - TEMPORARY (JANUARY– JUNE 2027) /…](https://haszno.com/hu/allasok/kulso/710128) – Franta · **79**
 - [Juriste senior (F/H)](https://haszno.com/hu/allasok/kulso/683113) – Franta · **84**
 - [Responsable du pilotage opérationnel – Transformation…](https://haszno.com/hu/allasok/kulso/683112) – Franta · **82**
@@ -616,9 +607,9 @@ Haszno Score: **70**/100
 
 ## MERITIS (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Ingénieur IA Générative - LLM et Agents (H/F)](https://haszno.com/hu/allasok/kulso/635307) – Valbonne, Provence-Alpes-Côte d'Azur, France · **66**
+- [Ingénieur IA Générative - LLM et Agents (H/F)](https://haszno.com/hu/allasok/kulso/635307) – Valbonne, Provence-Alpes-Côte d'Azur, France · **64**
 
 ## microDON (1)
 

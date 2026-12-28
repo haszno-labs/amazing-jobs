@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-166 open jobs · 103 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+165 open jobs · 102 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -340,9 +340,9 @@ Haszno Score: **79**/100
 
 ## Johnson &amp; Johnson MedTech (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior Territory Manager Orthopedics](https://haszno.com/hu/allasok/kulso/652390) – Budapest · **78**
+- [Senior Territory Manager Orthopedics](https://haszno.com/hu/allasok/kulso/652390) – Budapest · **76**
 
 ## Kazincbarcikai Kórház (4)
 
@@ -397,9 +397,9 @@ Haszno Score: **65**/100
 
 ## Mach Karriere als Mensch\_Faire une carrière empreinte d'humanité\_Fai una carriera piena di umanità (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Dipl. Pflegefachperson als Spitex Case ManagerIn Psychiatrie (Spitex Case Manager Psychiatrie)](https://haszno.com/hu/allasok/kulso/652388) – Aba · **71**
+- [Dipl. Pflegefachperson als Spitex Case ManagerIn Psychiatrie (Spitex Case Manager Psychiatrie)](https://haszno.com/hu/allasok/kulso/652388) – Aba · **69**
 
 ## Magyar Máltai Szeretetszolgálat – ÉAR (1)
 
@@ -447,12 +447,6 @@ Haszno Score: **88**/100
 Haszno Score: **85**/100
 
 - [2 fő Gondozó](https://haszno.com/hu/allasok/kulso/639781) – Mélykút · **85**
-
-## Mind-Diák Iskolaszövetkezet (1)
-
-Haszno Score: **73**/100
-
-- [Medical Operations Trainee](https://haszno.com/hu/allasok/kulso/564989) – Budapest · **73**
 
 ## Molekularis Ujjlenyomat Kutato Központ Nonprofit Kft. (1)
 
@@ -563,10 +557,10 @@ Haszno Score: **73**/100
 
 ## Semmelweis University (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [orvosírnok-Orvosi Képalkotó Klinika](https://haszno.com/hu/allasok/kulso/674191) – Budapest · **82**
-- [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **82**
+- [szakképzett ápoló](https://haszno.com/hu/allasok/kulso/622145) – Budapest · **80**
 - [takarító-Gyógyszerésztudományi Kar-Hőgyes Tömb és Knézits Tömb](https://haszno.com/hu/allasok/kulso/575336) – Budapest · **75**
 
 ## Skin + Me (1)

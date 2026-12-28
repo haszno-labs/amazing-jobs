@@ -6,9 +6,9 @@
 
 ## ABB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **77**
+- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **75**
 
 ## Acps Automotive Kft. (1)
 
@@ -92,10 +92,10 @@ Haszno Score: **78**/100
 
 ## Fuyao Glass Eastern Europe Kft. (2)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/623729) – Kecskemét · **83**
-- [Gyártósori operátor (bővítés miatt)](https://haszno.com/hu/allasok/kulso/589217) – Kecskemét · **88**
+- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/623729) – Kecskemét · **81**
+- [Gyártósori operátor (bővítés miatt)](https://haszno.com/hu/allasok/kulso/589217) – Kecskemét · **86**
 
 ## Hora Hungary Kft. (1)
 
@@ -217,6 +217,6 @@ Haszno Score: **83**/100
 
 ## WHC Diák Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Toborzási gyakornok (WHC022378)](https://haszno.com/hu/allasok/kulso/659331) – Kecskemét · **80**
+- [Toborzási gyakornok (WHC022378)](https://haszno.com/hu/allasok/kulso/659331) – Kecskemét · **78**

@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,175 open jobs · 1,089 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+4,174 open jobs · 1,088 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -525,9 +525,9 @@ Haszno Score: **67**/100
 
 ## Randstad Filiale di Lamezia Terme (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Verniciatori](https://haszno.com/hu/allasok/kulso/580007) – provincia di Vibo Valentia · **69**
+- [Verniciatori](https://haszno.com/hu/allasok/kulso/580007) – provincia di Vibo Valentia · **67**
 
 ## Randstad Filiale di Lecco (1)
 
@@ -746,9 +746,9 @@ Haszno Score: **65**/100
 
 ## Randstad Filiale di Pesaro (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Operaio sui Macchinari CNC (m/f/nb)](https://haszno.com/hu/allasok/kulso/577765) – provincia di Pesaro Urbino · **67**
+- [Operaio sui Macchinari CNC (m/f/nb)](https://haszno.com/hu/allasok/kulso/577765) – provincia di Pesaro Urbino · **65**
 
 ## Randstad Filiale di Pesaro Wood District (2)
 
@@ -1167,9 +1167,9 @@ Haszno Score: **67**/100
 
 ## Randstad Professionals Technical &amp; Engineering (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Site Manager eolico](https://haszno.com/hu/allasok/kulso/577770) – in Provincia di Avellino · **69**
+- [Site Manager eolico](https://haszno.com/hu/allasok/kulso/577770) – in Provincia di Avellino · **67**
 
 ## Randstad Selezioni Delivery Center (7)
 
@@ -1483,9 +1483,9 @@ Haszno Score: **59**/100
 
 ## Relizont Filiale di Bologna (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [TUTOR](https://haszno.com/hu/allasok/kulso/580002) – Rimini (RN) · **64**
+- [TUTOR](https://haszno.com/hu/allasok/kulso/580002) – Rimini (RN) · **62**
 
 ## Relizont Filiale di Brescia (6)
 
@@ -1781,9 +1781,9 @@ Haszno Score: **57**/100
 
 ## Staff S.p.A. Filiale di Bergamo (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Picking / magazzino](https://haszno.com/hu/allasok/kulso/577771) – Albano Sant'Alessandro (BG) · **72**
+- [Picking / magazzino](https://haszno.com/hu/allasok/kulso/577771) – Albano Sant'Alessandro (BG) · **70**
 - [Operai/e ciclo continuo](https://haszno.com/hu/allasok/kulso/552523) – Verdellino (BG) · **63**
 
 ## Staff S.p.A. Filiale di Busto Arsizio (2)
@@ -1817,9 +1817,9 @@ Haszno Score: **69**/100
 
 ## Staff S.p.A. Filiale di Lucca (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Magazziniere](https://haszno.com/hu/allasok/kulso/583640) – Lucca (LU) · **69**
+- [Magazziniere](https://haszno.com/hu/allasok/kulso/583640) – Lucca (LU) · **67**
 
 ## Staff S.p.A. Filiale di Magenta (2)
 
@@ -2711,7 +2711,7 @@ Haszno Score: **64**/100
 - [Camerieri di sala - evento a Rimini 15 Gennaio](https://haszno.com/hu/allasok/kulso/611238) – Rimini · **67**
 - [Camerieri di sala - fiera a Vicenza 15 Gennaio](https://haszno.com/hu/allasok/kulso/611233) – Vicenza · **67**
 - [IMPIEGATA/O SPEDIZIONI](https://haszno.com/hu/allasok/kulso/610908) – Capranica Prenestina,in Provincia di Roma,Roma · **64**
-- [OPERAIO MECCANICO A GIORNATA](https://haszno.com/hu/allasok/kulso/583639) – Cisano Bergamasco,in Provincia di Bergamo,in Provincia di Lecco · **64**
+- [OPERAIO MECCANICO A GIORNATA](https://haszno.com/hu/allasok/kulso/583639) – Cisano Bergamasco,in Provincia di Bergamo,in Provincia di Lecco · **62**
 - [Cuoco - ristorante zona Prato (PO)](https://haszno.com/hu/allasok/kulso/566049) – Prato · **72**
 - [OPERATORE FISCALE](https://haszno.com/hu/allasok/kulso/565641) – Milano · **64**
 - [Facchino di Hotel - con automunito - Mestre (VE)](https://haszno.com/hu/allasok/kulso/565630) – Venezia · **70**

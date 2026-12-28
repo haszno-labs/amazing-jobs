@@ -37,9 +37,9 @@ Haszno Score: **65**/100
 
 ## Čerpacie stanice OMV Slovensko (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Pracovník v obsluhe čerpacej stanice OMV Lučenec](https://haszno.com/hu/allasok/kulso/609153) – Lučenec · **64**
+- [Pracovník v obsluhe čerpacej stanice OMV Lučenec](https://haszno.com/hu/allasok/kulso/609153) – Lučenec · **62**
 
 ## Člen koncernu AGROFERT (1)
 
@@ -104,9 +104,9 @@ Haszno Score: **72**/100
 
 ## Moja Srdcovka (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Čašníčka / Čašník \| TPP \| 7€h \| Moja Srdcovka Lučenec](https://haszno.com/hu/allasok/kulso/566342) – Lučenec · **69**
+- [Čašníčka / Čašník \| TPP \| 7€h \| Moja Srdcovka Lučenec](https://haszno.com/hu/allasok/kulso/566342) – Lučenec · **66**
 
 ## OMEGA Lekáreň (1)
 
@@ -122,9 +122,9 @@ Haszno Score: **59**/100
 
 ## PLANEO (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Predajca/predajkyňa elektrospotrebičov v PLANEO Lučenec](https://haszno.com/hu/allasok/kulso/609155) – PLANEO Elektro, Námestie Republiky, Lučenec · **74**
+- [Predajca/predajkyňa elektrospotrebičov v PLANEO Lučenec](https://haszno.com/hu/allasok/kulso/609155) – PLANEO Elektro, Námestie Republiky, Lučenec · **72**
 
 ## Prima banka Slovensko, a.s. (1)
 
@@ -152,9 +152,9 @@ Haszno Score: **64**/100
 
 ## Úrad pre dohľad nad zdravotnou starostlivosťou (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Sanitár/sanitárka](https://haszno.com/hu/allasok/kulso/587074) – Lučenec · **76**
+- [Sanitár/sanitárka](https://haszno.com/hu/allasok/kulso/587074) – Lučenec · **74**
 
 ## Veolia Energia Slovensko, a. s. (1)
 

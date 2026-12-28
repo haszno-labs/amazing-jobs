@@ -18,9 +18,9 @@ Haszno Score: **58**/100
 
 ## Armáda spásy na Slovensku (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Terénny sociálny pracovník / pracovníčka pre cieľovú skupinu ľudia bez domova - Nové Zámky](https://haszno.com/hu/allasok/kulso/567180) – M. R. Štefánika 54, Nové Zámky · **70**
+- [Terénny sociálny pracovník / pracovníčka pre cieľovú skupinu ľudia bez domova - Nové Zámky](https://haszno.com/hu/allasok/kulso/567180) – M. R. Štefánika 54, Nové Zámky · **67**
 
 ## Autocentrum AAA Auto a. s. (1)
 
@@ -55,9 +55,9 @@ Haszno Score: **59**/100
 
 ## CIKAUTXO SK s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Formár/formárka](https://haszno.com/hu/allasok/kulso/584406) – Nové Zámky · **82**
+- [Formár/formárka](https://haszno.com/hu/allasok/kulso/584406) – Nové Zámky · **80**
 
 ## Compo Látky SK s. r. o. (1)
 
@@ -180,9 +180,9 @@ Haszno Score: **70**/100
 
 ## NELAPEK s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Nočný vrátnik](https://haszno.com/hu/allasok/kulso/574580) – Vinohrady 9727/3D, Pri Bani, Nové Zámky · **71**
+- [Nočný vrátnik](https://haszno.com/hu/allasok/kulso/574580) – Vinohrady 9727/3D, Pri Bani, Nové Zámky · **68**
 
 ## NEW YORKER Slovakia, s.r.o. (1)
 
@@ -224,9 +224,9 @@ Haszno Score: **77**/100
 
 ## Peter Szkokan (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Hľadáme spoľahlivého administratívneho pracovníka do dynamického tímu](https://haszno.com/hu/allasok/kulso/574705) – Nové Zámky · **71**
+- [Hľadáme spoľahlivého administratívneho pracovníka do dynamického tímu](https://haszno.com/hu/allasok/kulso/574705) – Nové Zámky · **68**
 
 ## QUICK TRANS s.r.o. (1)
 

@@ -73,15 +73,15 @@ Haszno Score: **75**/100
 
 ## Deichmann (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **76**
+- [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **74**
 
 ## DHL Supply Chain (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/659361) – Miskolc · **78**
+- [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/659361) – Miskolc · **76**
 
 ## Fogarasi Ép-Gépész Kft. (1)
 

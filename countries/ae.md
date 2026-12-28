@@ -36,9 +36,9 @@ Haszno Score: **75**/100
 
 ## Brain Co. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **69**
+- [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **67**
 
 ## Core42 (1)
 

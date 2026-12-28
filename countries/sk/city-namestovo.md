@@ -6,9 +6,9 @@
 
 ## CRH services s.r.o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/609158) – CTPark Námestovo spol. s r.o., Námestovo · **76**
+- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/609158) – CTPark Námestovo spol. s r.o., Námestovo · **74**
 - [Kuchár](https://haszno.com/hu/allasok/kulso/592555) – CTPark Námestovo spol. s r.o., Námestovo · **71**
 
 ## DSI DATA, a. s. (1)
@@ -56,10 +56,10 @@ Haszno Score: **71**/100
 
 ## MAHLE Thermal and Fluid Systems Slovakia s. r. o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Administratívny asistent/ka - Trainee](https://haszno.com/hu/allasok/kulso/578960) – Námestovo · **69**
-- [Trainee na oddelení kvality](https://haszno.com/hu/allasok/kulso/567153) – MAHLE Thermal and Fluid Systems Slovakia s.r.o., Námestovo · **72**
+- [Trainee na oddelení kvality](https://haszno.com/hu/allasok/kulso/567153) – MAHLE Thermal and Fluid Systems Slovakia s.r.o., Námestovo · **69**
 
 ## PRIMAWOOD s.r.o. (1)
 
@@ -69,10 +69,10 @@ Haszno Score: **63**/100
 
 ## Yanfeng International Automotive Technology Slovakia s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Procesný inžinier - výrobná technológia Assembly (m/ž)](https://haszno.com/hu/allasok/kulso/594267) – Námestovo · **75**
-- [Technik kvality (m/ž)](https://haszno.com/hu/allasok/kulso/567235) – Námestovo · **82**
+- [Technik kvality (m/ž)](https://haszno.com/hu/allasok/kulso/567235) – Námestovo · **79**
 
 ## Žilinský samosprávny kraj (1)
 

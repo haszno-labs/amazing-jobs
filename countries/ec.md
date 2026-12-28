@@ -10,9 +10,9 @@
 
 ## BairesDev (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/625551) – Ecuador · remote · **75**
+- [AI Automation Engineer - Remote Work](https://haszno.com/hu/allasok/kulso/625551) – Ecuador · remote · **73**
 
 ## Canonical (1)
 

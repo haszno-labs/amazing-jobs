@@ -35,10 +35,10 @@ Haszno Score: **77**/100
 
 ## B+N Referencia Zrt. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Gondnok (XI.kerület)](https://haszno.com/hu/allasok/kulso/623731) – Budapest XI. kerület · **86**
-- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **81**
+- [Gondnok (XI.kerület)](https://haszno.com/hu/allasok/kulso/623731) – Budapest XI. kerület · **84**
+- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **79**
 
 ## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
 
@@ -48,9 +48,9 @@ Haszno Score: **83**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **80**
+- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **78**
 
 ## Civil Zrt. (3)
 

@@ -1,11 +1,12 @@
 # Country not given – Ország nincs megadva
 
-1,684 open jobs · 704 companies · Haszno Score 74/100 · 🆕 42 new in 24 h
+1,688 open jobs · 707 companies · Haszno Score 74/100 · 🆕 43 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (43)
 
+- [AI Reimagination Engineer](https://haszno.com/hu/allasok/kulso/745507) – Micron Technology – Boise, ID · **77** · 🆕
 - [Jr AI Engineer](https://haszno.com/hu/allasok/kulso/744909) – Ancile Inc – Dallas, TX · **81** · 🆕
 - [Senior AI/ML Engineer - Agentic AI](https://haszno.com/hu/allasok/kulso/743710) – SAP – Newport Beach, CA · **80** · 🆕
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/743709) – Deloitte – Denver, CO · **78** · 🆕
@@ -45,8 +46,7 @@
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738477) – Mindrift – Belize · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738484) – Mindrift – Dominican Republic · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738497) – Mindrift – Costa Rica · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738500) – Mindrift – Guatemala · **77** · 🆕
-- … 2 more, marked 🆕 in the company list (all parts)
+- … 3 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -59,6 +59,12 @@ Haszno Score: **70**/100
 Haszno Score: **76**/100
 
 - [Sales Representative (LATAM)](https://haszno.com/hu/allasok/kulso/533950) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **76**
+
+## 84.51˚ (1)
+
+Haszno Score: **75**/100
+
+- [Lead Software Engineer, AI (P4577)](https://haszno.com/hu/allasok/kulso/745503) – Cincinnati, OH · **75**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (3)
 
@@ -122,9 +128,9 @@ Haszno Score: **80**/100
 
 ## Acunor (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/594835) – Dallas, TX · **70**
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/594835) – Dallas, TX · **68**
 
 ## Adistec (1)
 
@@ -844,10 +850,10 @@ Haszno Score: **70**/100
 
 ## Capital One (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)](https://haszno.com/hu/allasok/kulso/725190) – McLean, VA · **80**
-- [AI Engineer 5 (Gen AI SDK\: Agentic AI, Guardrails, Evaluation)](https://haszno.com/hu/allasok/kulso/644696) – McLean, VA · **75**
+- [AI Engineer 5 (Gen AI SDK\: Agentic AI, Guardrails, Evaluation)](https://haszno.com/hu/allasok/kulso/644696) – McLean, VA · **73**
 - [AI Engineer 5 (AI Foundations\: Evaluations and Agentic Workflows)](https://haszno.com/hu/allasok/kulso/594831) – McLean, VA · **73**
 
 ## Capitole (1)
@@ -997,15 +1003,15 @@ Haszno Score: **82**/100
 
 ## City National Bank of Florida (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Machine Learning Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/605756) – Coral Gables, FL · **83**
+- [Machine Learning Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/605756) – Coral Gables, FL · **81**
 
 ## Clay (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Software Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/637758) – New York City Metropolitan Area · **74**
+- [Software Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/637758) – New York City Metropolitan Area · **72**
 
 ## Clearwater Analytics (1)
 
@@ -2089,6 +2095,12 @@ Haszno Score: **71**/100
 
 - [Sales Development Representative DACH - befristet auf 12 Monate (all genders)](https://haszno.com/hu/allasok/kulso/626659) – Flensburg · **71**
 
+## Hologic, Inc. (1)
+
+Haszno Score: **79**/100
+
+- [Senior Applied AI Engineer](https://haszno.com/hu/allasok/kulso/745499) – Marlborough, MA · **79**
+
 ## Honeywell Technologies (1)
 
 Haszno Score: **80**/100
@@ -2536,9 +2548,9 @@ Haszno Score: **76**/100
 
 ## Kobie (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/643082) – Indianapolis, IN · remote · **73**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/643082) – Indianapolis, IN · remote · **71**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/622111) – St. Petersburg, FL · remote · **71**
 
 ## Kodland (2)
@@ -2855,6 +2867,12 @@ Haszno Score: **70**/100
 
 - [Video Data Entry Specialist (LATAM)](https://haszno.com/hu/allasok/kulso/517091) – Argentina, Brazil, Chile, Colombia, Mexico, Peru · **69**
 - [Spectrum Auction Strategist (Auction Expert)](https://haszno.com/hu/allasok/kulso/368218) – Canada, United States · **70**
+
+## Micron Technology (1)
+
+Haszno Score: **77**/100
+
+- [AI Reimagination Engineer](https://haszno.com/hu/allasok/kulso/745507) – Boise, ID · **77** · 🆕
 
 ## Mindrift (44)
 
@@ -3659,9 +3677,9 @@ Haszno Score: **75**/100
 
 ## PwC Middle East (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [AI Engineer Associate, Deals](https://haszno.com/hu/allasok/kulso/624272) – Amman, Jordan · **73**
+- [AI Engineer Associate, Deals](https://haszno.com/hu/allasok/kulso/624272) – Amman, Jordan · **71**
 
 ## Qemetica Deutschland GmbH (1)
 
@@ -4539,10 +4557,11 @@ Haszno Score: **70**/100
 
 - [Lead AI Engineer - Advanced AI (Gen AI, Agentic Workflows, ML Ops)(Remote Or Hybrid)](https://haszno.com/hu/allasok/kulso/536148) – remote · **70**
 
-## Tata Consultancy Services (2)
+## Tata Consultancy Services (3)
 
 Haszno Score: **79**/100
 
+- [Engineer](https://haszno.com/hu/allasok/kulso/745504) – Pittsburgh, PA · **78**
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/743704) – Newark, DE · **80**
 - [AI Engineer/Forward engineer](https://haszno.com/hu/allasok/kulso/686992) – Phoenix, AZ · **78**
 

@@ -1,6 +1,6 @@
 # Prievidza · Slovakia – Szlovákia
 
-55 open jobs · 46 companies · Haszno Score 73/100
+55 open jobs · 46 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,15 +18,15 @@ Haszno Score: **74**/100
 
 ## Bistro.sk, s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Kuriér pre Bistro.sk v Prievidzi](https://haszno.com/hu/allasok/kulso/574796) – Prievidza · **74**
+- [Kuriér pre Bistro.sk v Prievidzi](https://haszno.com/hu/allasok/kulso/574796) – Prievidza · **71**
 
 ## BOZPO, s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Asistent/Asistentka životného prostredia](https://haszno.com/hu/allasok/kulso/609138) – Prievidza · **81**
+- [Asistent/Asistentka životného prostredia](https://haszno.com/hu/allasok/kulso/609138) – Prievidza · **79**
 
 ## Brose Prievidza, spol. s r.o. (1)
 
@@ -36,9 +36,9 @@ Haszno Score: **66**/100
 
 ## Daffer spol. s r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Asistent/ka personálneho oddelenia a administratívy Daffer, Prievidza](https://haszno.com/hu/allasok/kulso/574915) – Včelárska, Prievidza · **72**
+- [Asistent/ka personálneho oddelenia a administratívy Daffer, Prievidza](https://haszno.com/hu/allasok/kulso/574915) – Včelárska, Prievidza · **69**
 
 ## DAK s.r.o. (1)
 
@@ -97,10 +97,10 @@ Haszno Score: **59**/100
 
 ## HILKA Point, a. s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Predajca náhradných dielov- skladník v autorizovanom servise](https://haszno.com/hu/allasok/kulso/591862) – Nedožerská cesta 46, Močidlá, Prievidza · **69**
-- [Vedúci /a autorizovaného servisu a predaja nových vozidiel.](https://haszno.com/hu/allasok/kulso/587084) – Nedožerská cesta 44, Močidlá, Prievidza · **76**
+- [Vedúci /a autorizovaného servisu a predaja nových vozidiel.](https://haszno.com/hu/allasok/kulso/587084) – Nedožerská cesta 44, Močidlá, Prievidza · **74**
 
 ## HRman s.r.o. (1)
 
@@ -128,9 +128,9 @@ Haszno Score: **64**/100
 
 ## Kaufland Slovenská republika v.o.s. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Vedúci oddelenia (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/580595) – Prievidza · **76**
+- [Vedúci oddelenia (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/580595) – Prievidza · **74**
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/545610) – Prievidza · **71**
 
 ## KOVOK PRIEVIDZA, s.r.o. (1)
@@ -166,15 +166,15 @@ Haszno Score: **66**/100
 
 ## MICHELL, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Brigádnička/brigádnik do predajne s módou Michell Fashion do OC KORZO v Prievidzi](https://haszno.com/hu/allasok/kulso/567189) – OC KORZO, Nábrežná, Prievidza · **74**
+- [Brigádnička/brigádnik do predajne s módou Michell Fashion do OC KORZO v Prievidzi](https://haszno.com/hu/allasok/kulso/567189) – OC KORZO, Nábrežná, Prievidza · **71**
 
 ## Nestlé Slovensko s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Skladník/-čka](https://haszno.com/hu/allasok/kulso/580584) – Prievidza · **70**
+- [Skladník/-čka](https://haszno.com/hu/allasok/kulso/580584) – Prievidza · **68**
 
 ## PARADIGMA, s.r.o. (1)
 
@@ -236,9 +236,9 @@ Haszno Score: **77**/100
 
 ## Strojárne Prievidza s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Zámočník/Zámočníčka/Zvárač/Zváračka](https://haszno.com/hu/allasok/kulso/567305) – Prievidza · **75**
+- [Zámočník/Zámočníčka/Zvárač/Zváračka](https://haszno.com/hu/allasok/kulso/567305) – Prievidza · **72**
 
 ## UNIPHARMA - 1. slovenská lekárnická akciová spoločnosť (1)
 

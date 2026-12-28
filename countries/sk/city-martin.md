@@ -133,9 +133,9 @@ Haszno Score: **64**/100
 
 ## KŘÍŽ DENTAL CLINIC, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Zubný asistent / asistentka/zdravotná sestra](https://haszno.com/hu/allasok/kulso/609164) – Východná 22, Záturčie, Martin · **79**
+- [Zubný asistent / asistentka/zdravotná sestra](https://haszno.com/hu/allasok/kulso/609164) – Východná 22, Záturčie, Martin · **77**
 
 ## Lekárne Dr.Max (1)
 
@@ -231,10 +231,10 @@ Haszno Score: **75**/100
 
 ## PROPLUSCO spol. s r. o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **76**
-- [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **72**
+- [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **69**
 
 ## SLOVCLEAN a.s. (1)
 
@@ -324,11 +324,11 @@ Haszno Score: **60**/100
 
 ## Wia Slovakia s. r. o. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Špecialista/Špecialistka PLC](https://haszno.com/hu/allasok/kulso/592205) – Martin · **65**
 - [Údržbár / údržbárka budov - zameranie elektro a technické zariadenia](https://haszno.com/hu/allasok/kulso/585142) – Martin · **69**
-- [Operátor skladu a internej logistiky](https://haszno.com/hu/allasok/kulso/567261) – Martin · **72**
+- [Operátor skladu a internej logistiky](https://haszno.com/hu/allasok/kulso/567261) – Martin · **69**
 
 ## Wineservice, s. r. o (1)
 

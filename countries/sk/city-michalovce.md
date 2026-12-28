@@ -24,9 +24,9 @@ Haszno Score: **76**/100
 
 ## ELEKTROCONNECT, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Kontrolór/Kontrolórka kvality](https://haszno.com/hu/allasok/kulso/574670) – Michalovce · **75**
+- [Kontrolór/Kontrolórka kvality](https://haszno.com/hu/allasok/kulso/574670) – Michalovce · **72**
 
 ## EXIsport, s.r.o. (1)
 
@@ -48,10 +48,10 @@ Haszno Score: **62**/100
 
 ## Kerex s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Prípravár výroby](https://haszno.com/hu/allasok/kulso/587942) – Stavbárov, Michalovce · **75**
-- [Zvárač CO2](https://haszno.com/hu/allasok/kulso/574852) – Michalovce · **76**
+- [Zvárač CO2](https://haszno.com/hu/allasok/kulso/574852) – Michalovce · **73**
 
 ## KUBA-JODA s.r.o. (1)
 
@@ -85,10 +85,10 @@ Haszno Score: **79**/100
 
 ## Manuvia, a. s. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Michalovce \: Pracuj ako operátor/ka výroby zdravotníckych pomôcok - možná mzda až 1250 eur mesačne brutto (4790\*5.003)](https://haszno.com/hu/allasok/kulso/585443) – Michalovce · **71**
-- [Vedúci zmeny/teamleader Michalovce (m/ž)](https://haszno.com/hu/allasok/kulso/578238) – Michalovce, okres Michalovce · **76**
+- [Vedúci zmeny/teamleader Michalovce (m/ž)](https://haszno.com/hu/allasok/kulso/578238) – Michalovce, okres Michalovce · **74**
 - [Operátor/ka výroby v Michalovciach – Začni nový rok s novou prácou (nástup od januára)](https://haszno.com/hu/allasok/kulso/575154) – Michalovce · **69**
 
 ## ORION TRANS EUROPE s.r.o. (1)
@@ -172,9 +172,9 @@ Haszno Score: **64**/100
 
 ## XLSK nábytok, s.r.o (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Vedúci prevádzky v tréningu - MÖBELIX Michalovce](https://haszno.com/hu/allasok/kulso/554926) – Michalovce, okres Michalovce · **82**
+- [Vedúci prevádzky v tréningu - MÖBELIX Michalovce](https://haszno.com/hu/allasok/kulso/554926) – Michalovce, okres Michalovce · **79**
 
 ## Zberné suroviny Žilina a.s. (1)
 

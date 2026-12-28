@@ -107,9 +107,9 @@ Haszno Score: **66**/100
 
 ## Rímskokatolícka cirkev Biskupstvo Rožňava (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Administratívny pracovník](https://haszno.com/hu/allasok/kulso/578324) – Námestie baníkov, Rožňava · **69**
+- [Administratívny pracovník](https://haszno.com/hu/allasok/kulso/578324) – Námestie baníkov, Rožňava · **67**
 
 ## Záložňa Breva (1)
 

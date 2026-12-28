@@ -1,14 +1,14 @@
 # Qatar – Katar
 
-2 open jobs · 2 companies · Haszno Score 69/100
+2 open jobs · 2 companies · Haszno Score 68/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## malomatia (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Engineer - AI](https://haszno.com/hu/allasok/kulso/583526) – Doha, Qatar · **68**
+- [Engineer - AI](https://haszno.com/hu/allasok/kulso/583526) – Doha, Qatar · **66**
 
 ## PPL Dynamics (1)
 

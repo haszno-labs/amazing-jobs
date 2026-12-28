@@ -57,9 +57,9 @@ Haszno Score: **78**/100
 
 ## Lidl (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Üzletvezető - Szombathely és környéke 80 km-es körzetben (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644121) – Szombathely · **84**
+- [Üzletvezető - Szombathely és környéke 80 km-es körzetben (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644121) – Szombathely · **82**
 
 ## Meh Zrt. (1)
 
@@ -81,11 +81,11 @@ Haszno Score: **78**/100
 
 ## Schaeffler (3)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/740930) – Szombathely · **82** · 🆕
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/713970) – Szombathely · **82** · 🆕
-- [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **84**
+- [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **82**
 
 ## Schaeffler Savaria Kft. (2)
 

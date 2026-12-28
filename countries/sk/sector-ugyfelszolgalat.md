@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-45 open jobs · 34 companies · Haszno Score 73/100
+45 open jobs · 34 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -69,9 +69,9 @@ Haszno Score: **74**/100
 
 ## HEADSCOUT s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Customer service manager](https://haszno.com/hu/allasok/kulso/609073) – Bratislava · **82**
+- [Customer service manager](https://haszno.com/hu/allasok/kulso/609073) – Bratislava · **80**
 
 ## Herbal Life s.r.o. (1)
 
@@ -87,10 +87,10 @@ Haszno Score: **64**/100
 
 ## ING Hubs Slovakia (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Intern for Client Services UK team (for students only)](https://haszno.com/hu/allasok/kulso/609006) – Plynárenská 7, Ružinov, Bratislava · **78**
-- [L1 Support Administrator](https://haszno.com/hu/allasok/kulso/587086) – Plynárenská, Bratislava · **78**
+- [Intern for Client Services UK team (for students only)](https://haszno.com/hu/allasok/kulso/609006) – Plynárenská 7, Ružinov, Bratislava · **76**
+- [L1 Support Administrator](https://haszno.com/hu/allasok/kulso/587086) – Plynárenská, Bratislava · **76**
 
 ## KLARSTEIN (Berlin Brands Group) (4)
 
@@ -103,9 +103,9 @@ Haszno Score: **75**/100
 
 ## LEGRAND Slovensko, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – Nivy Tower, Mlynské nivy, Ružinov · **82**
+- [Customer Service Specialist (m/ž) - Logistika (zástup MD/RD)](https://haszno.com/hu/allasok/kulso/584439) – Nivy Tower, Mlynské nivy, Ružinov · **80**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Education – Oktatás · Slovakia – Szlovákia
 
-30 open jobs · 25 companies · Haszno Score 71/100
+30 open jobs · 25 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,15 +34,15 @@ Haszno Score: **65**/100
 
 ## DEUTSCHE SCHULE BRATISLAVA (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Pedagogický asistent/pedagogická asistentka](https://haszno.com/hu/allasok/kulso/567191) – Bárdošova 33, Bratislava · **72**
+- [Pedagogický asistent/pedagogická asistentka](https://haszno.com/hu/allasok/kulso/567191) – Bárdošova 33, Bratislava · **69**
 
 ## DÔVERA zdravotná poisťovňa, a. s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Learning&amp;Development Partner](https://haszno.com/hu/allasok/kulso/608909) – Bratislava · **74**
+- [Learning&amp;Development Partner](https://haszno.com/hu/allasok/kulso/608909) – Bratislava · **72**
 
 ## Erste Digital GmbH (1)
 
@@ -52,9 +52,9 @@ Haszno Score: **70**/100
 
 ## JEDEN RODIČ, n.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Mentor/ka asistentov pre podporu rodiny - rodičia detí v ranom veku](https://haszno.com/hu/allasok/kulso/609163) – Banskobystrický kraj, Žilinský kraj, Nitriansky kraj · **72**
+- [Mentor/ka asistentov pre podporu rodiny - rodičia detí v ranom veku](https://haszno.com/hu/allasok/kulso/609163) – Banskobystrický kraj, Žilinský kraj, Nitriansky kraj · **70**
 
 ## Komunita Kráľovnej pokoja (1)
 

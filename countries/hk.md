@@ -1,18 +1,15 @@
 # Hong Kong SAR China – Hongkong KKT
 
-25 open jobs · 12 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+25 open jobs · 12 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [People Operations Specialist - Regional](https://haszno.com/hu/allasok/kulso/742042) – BJAK – Hong Kong SAR China · remote · **80** · 🆕
 - [Head of Finance](https://haszno.com/hu/allasok/kulso/737373) – BJAK – Hong Kong SAR China · remote · **80** · 🆕
 - [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738482) – Freightos – Hong Kong · **73** · 🆕
 - [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – OKX – Hong Kong, Hong Kong SAR · **83** · 🆕
-- [Business Unit Head, Hong Kong](https://haszno.com/hu/allasok/kulso/737436) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
-- [Business Unit Head - Travel FX App](https://haszno.com/hu/allasok/kulso/737439) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
-- [Business Unit Head - Stock Trading App](https://haszno.com/hu/allasok/kulso/737440) – BJAK – Hong Kong SAR China · remote · **76** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -37,9 +34,9 @@ Haszno Score: **77**/100
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737454) – Hong Kong SAR China · remote · **76**
 - [CEO - AI Finance](https://haszno.com/hu/allasok/kulso/737453) – Hong Kong SAR China · remote · **76**
 - [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/737452) – Hong Kong SAR China · remote · **76**
-- [Business Unit Head - Stock Trading App](https://haszno.com/hu/allasok/kulso/737440) – Hong Kong SAR China · remote · **76** · 🆕
-- [Business Unit Head - Travel FX App](https://haszno.com/hu/allasok/kulso/737439) – Hong Kong SAR China · remote · **76** · 🆕
-- [Business Unit Head, Hong Kong](https://haszno.com/hu/allasok/kulso/737436) – Hong Kong SAR China · remote · **76** · 🆕
+- [Business Unit Head - Stock Trading App](https://haszno.com/hu/allasok/kulso/737440) – Hong Kong SAR China · remote · **76**
+- [Business Unit Head - Travel FX App](https://haszno.com/hu/allasok/kulso/737439) – Hong Kong SAR China · remote · **76**
+- [Business Unit Head, Hong Kong](https://haszno.com/hu/allasok/kulso/737436) – Hong Kong SAR China · remote · **76**
 - [Head of Finance](https://haszno.com/hu/allasok/kulso/737373) – Hong Kong SAR China · remote · **80** · 🆕
 
 ## Comply365 (1)
@@ -62,9 +59,9 @@ Haszno Score: **76**/100
 
 ## Madison Pearl (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/582141) – Hong Kong, Hong Kong SAR · **66**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/582141) – Hong Kong, Hong Kong SAR · **64**
 
 ## NXP Semiconductors (1)
 

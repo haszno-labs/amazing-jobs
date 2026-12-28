@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ie.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T23:11:35.683Z</updated>
+  <updated>2026-12-28T00:11:35.868Z</updated>
   <entry>
     <title>Agent Platform Engineer – The Clorox Company</title>
     <id>https://haszno.com/hu/allasok/kulso/739734</id>
@@ -77,6 +77,14 @@
     <published>2026-12-25T05:13:14.000Z</published>
     <updated>2026-12-25T05:13:14.000Z</updated>
     <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Sr. Automation Engineer (Remote) – Crowdstrike</title>
+    <id>https://haszno.com/hu/allasok/kulso/745502</id>
+    <link href="https://haszno.com/hu/allasok/kulso/745502"/>
+    <published>2026-12-25T00:00:00.000Z</published>
+    <updated>2026-12-25T00:00:00.000Z</updated>
+    <summary>Greater Dublin · remote · Haszno Score 74/100</summary>
   </entry>
   <entry>
     <title>Senior Machine Learning Engineer – Workday</title>
@@ -283,16 +291,16 @@
     <id>https://haszno.com/hu/allasok/kulso/625549</id>
     <link href="https://haszno.com/hu/allasok/kulso/625549"/>
     <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-26T23:59:21.718Z</updated>
-    <summary>Tralee, County Kerry, Ireland · remote · Haszno Score 66/100</summary>
+    <updated>2026-12-28T00:11:35.868Z</updated>
+    <summary>Tralee, County Kerry, Ireland · remote · Haszno Score 64/100</summary>
   </entry>
   <entry>
     <title>Graduate AI Software Engineer – Dun &amp; Bradstreet</title>
     <id>https://haszno.com/hu/allasok/kulso/610160</id>
     <link href="https://haszno.com/hu/allasok/kulso/610160"/>
     <published>2026-12-21T00:00:00.000Z</published>
-    <updated>2026-12-26T14:11:43.243Z</updated>
-    <summary>Dublin, County Dublin, Ireland · Haszno Score 70/100</summary>
+    <updated>2026-12-28T00:11:35.868Z</updated>
+    <summary>Dublin, County Dublin, Ireland · Haszno Score 68/100</summary>
   </entry>
   <entry>
     <title>Software Engineer Supernetwork – Twilio</title>
@@ -397,13 +405,5 @@
     <published>2026-12-17T22:03:49.000Z</published>
     <updated>2026-12-17T22:03:49.000Z</updated>
     <summary>Ireland · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote – Grafana Labs</title>
-    <id>https://haszno.com/hu/allasok/kulso/491733</id>
-    <link href="https://haszno.com/hu/allasok/kulso/491733"/>
-    <published>2026-12-17T11:05:51.000Z</published>
-    <updated>2026-12-25T01:11:35.397Z</updated>
-    <summary>remote · Haszno Score 71/100</summary>
   </entry>
 </feed>

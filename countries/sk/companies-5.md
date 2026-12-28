@@ -29,9 +29,9 @@ Haszno Score: **75**/100
 
 ## ZUBNÉ AMBULANCIE LONGAUER, s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **60**/100
 
-- [Zubný lekár](https://haszno.com/hu/allasok/kulso/567151) – Zvolen · **63**
+- [Zubný lekár](https://haszno.com/hu/allasok/kulso/567151) – Zvolen · **60**
 
 ## ZUKAMAL s.r.o. (1)
 

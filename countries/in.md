@@ -241,9 +241,9 @@ Haszno Score: **83**/100
 
 ## Codal (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Senior Software Engineer - Python](https://haszno.com/hu/allasok/kulso/619570) – Ahmedabad, Gujarat, India · **69**
+- [Senior Software Engineer - Python](https://haszno.com/hu/allasok/kulso/619570) – Ahmedabad, Gujarat, India · **67**
 
 ## Codeflix Consultancy Services Pvt Ltd (1)
 
@@ -394,10 +394,10 @@ Haszno Score: **79**/100
 
 ## Ergomed (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Pigment Developer](https://haszno.com/hu/allasok/kulso/638103) – India · **75**
-- [Senior System/Cloud Engineer (Immediate Joiners Preferred)](https://haszno.com/hu/allasok/kulso/521241) – India · **73**
+- [Pigment Developer](https://haszno.com/hu/allasok/kulso/638103) – India · **73**
+- [Senior System/Cloud Engineer (Immediate Joiners Preferred)](https://haszno.com/hu/allasok/kulso/521241) – India · **71**
 
 ## ERIC Robotics (1)
 
@@ -533,7 +533,7 @@ Haszno Score: **75**/100
 
 - [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/609621) – India · **75**
 - [Staff Software Engineer, AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/602797) – India · **75**
-- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – Bengaluru, Karnataka, India · remote · **76**
+- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – Bengaluru, Karnataka, India · remote · **74**
 
 ## Give (1)
 
@@ -1099,9 +1099,9 @@ Haszno Score: **76**/100
 
 ## Sapiens (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605758) – Bengaluru, Karnataka, India · **78**
+- [Senior Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605758) – Bengaluru, Karnataka, India · **76**
 
 ## SCIKIQ (1)
 
@@ -1260,9 +1260,9 @@ Haszno Score: **70**/100
 
 ## TP (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605760) – Gurugram, Haryana, India · **76**
+- [Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605760) – Gurugram, Haryana, India · **74**
 
 ## Translate By Humans (1)
 

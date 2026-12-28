@@ -24,9 +24,9 @@ Haszno Score: **74**/100
 
 ## Lummini Expedition s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Staňte sa lídrom montážnych tímov a pracujte pohodlne z kancelárie](https://haszno.com/hu/allasok/kulso/567174) – Brezno · **71**
+- [Staňte sa lídrom montážnych tímov a pracujte pohodlne z kancelárie](https://haszno.com/hu/allasok/kulso/567174) – Brezno · **68**
 
 ## Mesto Brezno (1)
 
@@ -36,9 +36,9 @@ Haszno Score: **64**/100
 
 ## PLANEO (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Predajca/predajkyňa elektrospotrebičov v PLANEO Brezno](https://haszno.com/hu/allasok/kulso/609135) – Brezno · **74**
+- [Predajca/predajkyňa elektrospotrebičov v PLANEO Brezno](https://haszno.com/hu/allasok/kulso/609135) – Brezno · **72**
 
 ## Poľnohospodárske družstvo "Ďumbier" (2)
 
@@ -55,11 +55,11 @@ Haszno Score: **79**/100
 
 ## Tatry mountain resorts, a.s. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [HĽADÁME POSILU DO TÍMU TATRY MOTION - Predaj/Obsluha požičovne](https://haszno.com/hu/allasok/kulso/585636) – Tatry Motion - CHopok JUH, Brezno · **72**
 - [Zimná Brigáda\: Masér/ka – horský Hotel SRDIEČKO](https://haszno.com/hu/allasok/kulso/575364) – Brezno · **77**
-- [Pomocná sila do kuchyne (m/ž) horský Hotel Srdiečko](https://haszno.com/hu/allasok/kulso/574653) – Hotel Srdiečko\*\*\*, Brezno · **78**
+- [Pomocná sila do kuchyne (m/ž) horský Hotel Srdiečko](https://haszno.com/hu/allasok/kulso/574653) – Hotel Srdiečko\*\*\*, Brezno · **75**
 
 ## Útulok Tuláčik (2)
 

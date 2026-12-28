@@ -6,9 +6,9 @@
 
 ## A-Centrum (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Hlavný kuchár,ka](https://haszno.com/hu/allasok/kulso/575011) – Brnianska 4, Malacky · **66**
+- [Hlavný kuchár,ka](https://haszno.com/hu/allasok/kulso/575011) – Brnianska 4, Malacky · **62**
 
 ## Adriána Hmiráková (1)
 
@@ -115,12 +115,12 @@ Haszno Score: **77**/100
 
 ## IDEAL Automotive Malacky, s. r. o. (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Leader disponentov](https://haszno.com/hu/allasok/kulso/608948) – Malacky · **76**
+- [Leader disponentov](https://haszno.com/hu/allasok/kulso/608948) – Malacky · **74**
 - [Kontrolór/ka vstupnej kvality v 2.zmennej prevádzke](https://haszno.com/hu/allasok/kulso/594938) – Malacky · **67**
 - [Hľadáme skúseného vodiča / vodičku VZV - retrák + VNA, mzda 1.330 eur](https://haszno.com/hu/allasok/kulso/585545) – Malacky · **71**
-- [Teamleader na oddelení logistiky](https://haszno.com/hu/allasok/kulso/567274) – Malacky · **74**
+- [Teamleader na oddelení logistiky](https://haszno.com/hu/allasok/kulso/567274) – Malacky · **71**
 - [Hľadáme skúseného nástrojára / nástrojárku foriem a prípravkov](https://haszno.com/hu/allasok/kulso/565788) – Malacky · **74**
 
 ## IKEA Industry Slovakia s. r. o. (1)
@@ -189,9 +189,9 @@ Haszno Score: **65**/100
 
 ## NAY a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Špecialista/ka skladu a výdaja pre NAY(Malacky)](https://haszno.com/hu/allasok/kulso/567159) – Malacky · **82**
+- [Špecialista/ka skladu a výdaja pre NAY(Malacky)](https://haszno.com/hu/allasok/kulso/567159) – Malacky · **79**
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
@@ -245,9 +245,9 @@ Haszno Score: **76**/100
 
 ## Takko Fashion Slovakia s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Predavačka v obchode s oblečením Malacky - 50% úväzok](https://haszno.com/hu/allasok/kulso/567149) – Malacky · **68**
+- [Predavačka v obchode s oblečením Malacky - 50% úväzok](https://haszno.com/hu/allasok/kulso/567149) – Malacky · **65**
 
 ## TESCO STORES SR, a.s. (2)
 

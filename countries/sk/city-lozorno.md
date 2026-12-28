@@ -107,9 +107,9 @@ Haszno Score: **71**/100
 
 ## SYNERGIE (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Skladník s VZV v Lozorne na jednu zmenu so mzdou 1668 € mesačne + skvelé bonusy](https://haszno.com/hu/allasok/kulso/580603) – Lozorno · **76**
+- [Skladník s VZV v Lozorne na jednu zmenu so mzdou 1668 € mesačne + skvelé bonusy](https://haszno.com/hu/allasok/kulso/580603) – Lozorno · **74**
 
 ## Webasto Convertibles Slovakia s.r.o. (1)
 

@@ -108,6 +108,6 @@ Haszno Score: **72**/100
 
 ## WHC Reloc (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Présüzemi technikus](https://haszno.com/hu/allasok/kulso/638157) – Szigetszentmiklós · **70**
+- [Présüzemi technikus](https://haszno.com/hu/allasok/kulso/638157) – Szigetszentmiklós · **68**

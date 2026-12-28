@@ -712,9 +712,9 @@ Haszno Score: **73**/100
 
 ## KFS GROUP (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/189291) – Hungary · remote · **72**
+- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/189291) – Hungary · remote · **68**
 
 ## Kong (2)
 
@@ -926,11 +926,11 @@ Haszno Score: **71**/100
 
 ## MOL Group (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Senior Infastructure Architect - End user computing and enterprise infrasructure (laptop, mobile) O365](https://haszno.com/hu/allasok/kulso/710595) – Budapest · **82**
 - [Junior BI Developer](https://haszno.com/hu/allasok/kulso/686965) – Budapest · **80**
-- [MDM és Katalógus Menedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/610150) – Százhalombatta · **77**
+- [MDM és Katalógus Menedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/610150) – Százhalombatta · **75**
 
 ## Mol It Digital Gbs Kft. (1)
 
@@ -1103,10 +1103,10 @@ Haszno Score: **85**/100
 
 ## Randstad Hungary (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Head of IT Captive Center](https://haszno.com/hu/allasok/kulso/583513) – Budapest · **75**
-- [SAP SD inhouse consultant](https://haszno.com/hu/allasok/kulso/583510) – Budapest · remote · **77**
+- [Head of IT Captive Center](https://haszno.com/hu/allasok/kulso/583513) – Budapest · **73**
+- [SAP SD inhouse consultant](https://haszno.com/hu/allasok/kulso/583510) – Budapest · remote · **75**
 
 ## Re Glass Kft. (1)
 
@@ -1182,9 +1182,9 @@ Haszno Score: **75**/100
 
 ## Siemens (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Software Tester - ZSI127](https://haszno.com/hu/allasok/kulso/646008) – Budapest · **80**
+- [Software Tester - ZSI127](https://haszno.com/hu/allasok/kulso/646008) – Budapest · **78**
 
 ## Siemens Mobility Korlátolt Felelősségű Társaság (2)
 
@@ -1295,9 +1295,9 @@ Haszno Score: **83**/100
 
 ## TechnoLynx (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Junior Software R&amp;D Engineer](https://haszno.com/hu/allasok/kulso/658079) – Budapest · remote · **73**
+- [Junior Software R&amp;D Engineer](https://haszno.com/hu/allasok/kulso/658079) – Budapest · remote · **71**
 
 ## TechTree (3)
 
@@ -1309,9 +1309,9 @@ Haszno Score: **77**/100
 
 ## Techwave Hungary (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [SAP ABAP Developer(SD-FI)](https://haszno.com/hu/allasok/kulso/643070) – Budapest · remote · **68**
+- [SAP ABAP Developer(SD-FI)](https://haszno.com/hu/allasok/kulso/643070) – Budapest · remote · **66**
 
 ## Tessero (1)
 
@@ -1321,9 +1321,9 @@ Haszno Score: **73**/100
 
 ## Tester Work (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [App Testers wanted in Hungary!](https://haszno.com/hu/allasok/kulso/131027) – Hungary · remote · **70**
+- [App Testers wanted in Hungary!](https://haszno.com/hu/allasok/kulso/131027) – Hungary · remote · **67**
 
 ## Tether Operations Limited (2)
 
@@ -1340,11 +1340,11 @@ Haszno Score: **80**/100
 
 ## TopTalents (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Engineering Lead (Java / Backend)](https://haszno.com/hu/allasok/kulso/593758) – Budapest · **74**
-- [Senior Java Architect](https://haszno.com/hu/allasok/kulso/593756) – Budapest · **76**
-- [Java Tech Lead (Fintech – Hibrid - Contractor)](https://haszno.com/hu/allasok/kulso/593746) – Budapest · **78**
+- [Engineering Lead (Java / Backend)](https://haszno.com/hu/allasok/kulso/593758) – Budapest · **72**
+- [Senior Java Architect](https://haszno.com/hu/allasok/kulso/593756) – Budapest · **74**
+- [Java Tech Lead (Fintech – Hibrid - Contractor)](https://haszno.com/hu/allasok/kulso/593746) – Budapest · **76**
 
 ## Trenkwalder (1)
 
@@ -1360,9 +1360,9 @@ Haszno Score: **77**/100
 
 ## TRIGO (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Consulting &amp; Engineering Manager](https://haszno.com/hu/allasok/kulso/583509) – Budapest · **75**
+- [Consulting &amp; Engineering Manager](https://haszno.com/hu/allasok/kulso/583509) – Budapest · **73**
 
 ## Tulip Interfaces (4)
 
@@ -1440,9 +1440,9 @@ Haszno Score: **73**/100
 
 ## WHC Heads (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Rendszermérnök Csoportvezető](https://haszno.com/hu/allasok/kulso/625015) – Budapest IX. kerület · remote · **84**
+- [Rendszermérnök Csoportvezető](https://haszno.com/hu/allasok/kulso/625015) – Budapest IX. kerület · remote · **82**
 
 ## wherewework Jobs (1)
 
@@ -1505,8 +1505,8 @@ Haszno Score: **84**/100
 
 ## Zocks (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/611979) – Budapest · remote · **74**
-- [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/581805) – Budapest · remote · **76**
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/611979) – Budapest · remote · **72**
+- [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/581805) – Budapest · remote · **74**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/44088) – Budapest · **75**

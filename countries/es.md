@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-232 open jobs · 109 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+232 open jobs · 109 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Strategic Account Executive, Iberia](https://haszno.com/hu/allasok/kulso/741805) – Cresta – Spain · remote · **82** · 🆕
 - [Docente de Plan de Empresa y Emprendimiento-Online](https://haszno.com/hu/allasok/kulso/738355) – Grupo Euroformac – Spain · **73** · 🆕
@@ -13,7 +13,6 @@
 - [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/737168) – Fever – Spain · remote · **78** · 🆕
 - [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/738481) – Checkmarx – Spain · **73** · 🆕
 - [Senior Data Analyst (Customer Success Operations)](https://haszno.com/hu/allasok/kulso/737179) – Docplanner – Spain · remote · **80** · 🆕
-- [AI Automation Engineer (m/w) - Agentic AI &amp; Workflow &amp; Automation](https://haszno.com/hu/allasok/kulso/709955) – RIB Software – Madrid, Community of Madrid, Spain · remote · **71** · 🆕
 
 ## 1NCE (1)
 
@@ -23,9 +22,9 @@ Haszno Score: **63**/100
 
 ## 011h (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/595895) – Barcelona, Catalonia, Spain · **64**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/595895) – Barcelona, Catalonia, Spain · **62**
 
 ## 360Learning (1)
 
@@ -121,10 +120,10 @@ Haszno Score: **73**/100
 
 ## Client Server (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/625001) – Humanes de Madrid, Community of Madrid, Spain · remote · **71**
-- [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/613218) – Madrid, Community of Madrid, Spain · remote · **71**
+- [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/625001) – Humanes de Madrid, Community of Madrid, Spain · remote · **69**
+- [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/613218) – Madrid, Community of Madrid, Spain · remote · **69**
 
 ## CloudPay (1)
 
@@ -146,9 +145,9 @@ Haszno Score: **65**/100
 
 ## COMEXI GROUP (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Helpdesk Software Engineer](https://haszno.com/hu/allasok/kulso/654674) – Riudellots de la Selva, Catalonia, Spain · **69**
+- [Helpdesk Software Engineer](https://haszno.com/hu/allasok/kulso/654674) – Riudellots de la Selva, Catalonia, Spain · **67**
 
 ## Cremanski &amp; Company (1)
 
@@ -559,7 +558,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **71**/100
 
-- [AI Automation Engineer (m/w) - Agentic AI &amp; Workflow &amp; Automation](https://haszno.com/hu/allasok/kulso/709955) – Madrid, Community of Madrid, Spain · remote · **71** · 🆕
+- [AI Automation Engineer (m/w) - Agentic AI &amp; Workflow &amp; Automation](https://haszno.com/hu/allasok/kulso/709955) – Madrid, Community of Madrid, Spain · remote · **71**
 
 ## RWS Group (1)
 
@@ -757,9 +756,9 @@ Haszno Score: **73**/100
 
 ## Vitae Consultores (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Ingenierx IA](https://haszno.com/hu/allasok/kulso/639771) – Vigo, Galicia, Spain · **67**
+- [Ingenierx IA](https://haszno.com/hu/allasok/kulso/639771) – Vigo, Galicia, Spain · **65**
 
 ## Wellhub (2)
 

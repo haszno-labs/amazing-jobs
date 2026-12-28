@@ -1,6 +1,6 @@
 # Humenné · Slovakia – Szlovákia
 
-22 open jobs · 17 companies · Haszno Score 74/100
+22 open jobs · 17 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -63,9 +63,9 @@ Haszno Score: **76**/100
 
 ## MECOM GROUP s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Koordinátor/ka dopravy](https://haszno.com/hu/allasok/kulso/578303) – Humenné · **82**
+- [Koordinátor/ka dopravy](https://haszno.com/hu/allasok/kulso/578303) – Humenné · **80**
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
@@ -95,9 +95,9 @@ Haszno Score: **73**/100
 
 ## Tytex Slovakia s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Obsluha šitia a balenia](https://haszno.com/hu/allasok/kulso/567183) – Humenné · **75**
+- [Obsluha šitia a balenia](https://haszno.com/hu/allasok/kulso/567183) – Humenné · **72**
 
 ## Veolia Energetické služby Slovensko, a. s. (1)
 

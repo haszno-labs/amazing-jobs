@@ -1,6 +1,6 @@
 # Malta – Málta
 
-16 open jobs · 3 companies · Haszno Score 69/100
+16 open jobs · 3 companies · Haszno Score 68/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,9 +28,9 @@ Haszno Score: **71**/100
 
 ## Reģ. Nr. 40900041769 (4)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Virsseržants /bocmanis (jūras spēkos)](https://haszno.com/hu/allasok/kulso/589483) – Malta · **60**
-- [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/589482) – Malta · **60**
-- [Izglītības programmas/ nodaļas DIREKTORS/ VADĪTĀJS](https://haszno.com/hu/allasok/kulso/589481) – Malta · **60**
+- [Virsseržants /bocmanis (jūras spēkos)](https://haszno.com/hu/allasok/kulso/589483) – Malta · **57**
+- [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/589482) – Malta · **57**
+- [Izglītības programmas/ nodaļas DIREKTORS/ VADĪTĀJS](https://haszno.com/hu/allasok/kulso/589481) – Malta · **57**
 - [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589307) – Malta · **60**
