@@ -1197,11 +1197,11 @@ Haszno Score: **65**/100
 
 ## Sprinto (3)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [HR Operations Manager](https://haszno.com/hu/allasok/kulso/657509) – India · **77**
-- [Talent Acquisition Intern](https://haszno.com/hu/allasok/kulso/638114) – India · **72**
-- [Senior Full-stack Engineer - Remote](https://haszno.com/hu/allasok/kulso/513355) – India · **70**
+- [HR Operations Manager](https://haszno.com/hu/allasok/kulso/657509) – India · **80**
+- [Talent Acquisition Intern](https://haszno.com/hu/allasok/kulso/638114) – India · **75**
+- [Senior Full-stack Engineer - Remote](https://haszno.com/hu/allasok/kulso/513355) – India · **73**
 
 ## SproutsAI, Inc. (1)
 

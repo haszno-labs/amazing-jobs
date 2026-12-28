@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-282 open jobs · 194 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+281 open jobs · 193 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -658,12 +658,6 @@ Haszno Score: **62**/100
 Haszno Score: **83**/100
 
 - [Betonelemgyártó](https://haszno.com/hu/allasok/kulso/703663) – Janoshaza · **83**
-
-## Libri (1)
-
-Haszno Score: **68**/100
-
-- [Beruházási és karbantartási koordinátor](https://haszno.com/hu/allasok/kulso/497701) – Hungary · **68**
 
 ## Luna Park East Kft. (1)
 

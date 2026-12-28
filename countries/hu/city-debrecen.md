@@ -94,7 +94,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **76**/100
 
-- [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/571978) – Debrecen · **80**
+- [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/571978) – Debrecen · **78**
 - [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/300223) – Debrecen · **80**
 - [Raktári kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/248577) – Debrecen · **80**
 - [Termelési oktató](https://haszno.com/hu/allasok/kulso/192970) – Debrecen · **71**

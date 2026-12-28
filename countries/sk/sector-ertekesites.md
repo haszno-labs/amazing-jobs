@@ -1,8 +1,13 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-472 open jobs · 243 companies · Haszno Score 73/100
+475 open jobs · 246 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
+- [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **82** · 🆕
 
 ## 1.day s.r.o. (6)
 
@@ -744,6 +749,12 @@ Haszno Score: **76**/100
 - [SMB Sales Manager – Apple Business](https://haszno.com/hu/allasok/kulso/591849) – Panenská, Bratislava · **75**
 - [Retail Store Manager](https://haszno.com/hu/allasok/kulso/585762) – Bratislava · **75**
 - [Apple Expert/Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/556179) – OC Laugaricio, Trenčín · **78**
+
+## iSTYLE Slovakia (1)
+
+Haszno Score: **73**/100
+
+- [Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/748559) – Bratislava · **73**
 
 ## JAKAB Komárom, s. r. o. (1)
 
@@ -1595,6 +1606,12 @@ Haszno Score: **78**/100
 
 - [Telesales konzultant/ka nadštandardný zárobok, istota TPP, stabilný tím“](https://haszno.com/hu/allasok/kulso/681910) – Mäsiarska 432/12, Košice · **78**
 
+## UNIQA Group Services (1)
+
+Haszno Score: **82**/100
+
+- [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – Nitra Region · **82** · 🆕
+
 ## UNITED BRANDS SLOVAKIA, s.r.o. (1)
 
 Haszno Score: **65**/100
@@ -1637,6 +1654,12 @@ Haszno Score: **76**/100
 Haszno Score: **65**/100
 
 - [Key account manager Vending - západné Slovensko](https://haszno.com/hu/allasok/kulso/592289) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **65**
+
+## Victaulic (1)
+
+Haszno Score: **75**/100
+
+- [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Bratislava · **75** · 🆕
 
 ## Volvo Car Slovakia s. r. o. (1)
 

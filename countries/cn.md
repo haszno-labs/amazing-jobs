@@ -1,10 +1,10 @@
 # China – Kína
 
-83 open jobs · 48 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+83 open jobs · 48 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – CAXA – Beijing, China · **72** · 🆕
 - [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – ABB – China · **77** · 🆕
@@ -14,7 +14,6 @@
 - [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – Danaher – China · **80** · 🆕
 - [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – Amgen – China · **77** · 🆕
 - [Business Unit Head - China](https://haszno.com/hu/allasok/kulso/737388) – BJAK – China · remote · **76** · 🆕
-- [Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/737407) – Precision Medicine Group – China · remote · **83** · 🆕
 
 ## ABB (2)
 
@@ -224,7 +223,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **83**/100
 
-- [Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/737407) – China · remote · **83** · 🆕
+- [Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/737407) – China · remote · **83**
 
 ## Qualcomm (1)
 

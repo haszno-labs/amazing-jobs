@@ -1,12 +1,8 @@
 # Ukraine – Ukrajna
 
-33 open jobs · 22 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+33 open jobs · 22 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738511) – Mindrift – Ukraine · **77** · 🆕
 
 ## Alcor (2)
 
@@ -91,7 +87,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **74**/100
 
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738511) – Ukraine · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738511) – Ukraine · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551604) – Ukraine · **70**
 
 ## Nextiva (2)

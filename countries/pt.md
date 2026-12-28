@@ -1,10 +1,10 @@
 # Portugal – Portugália
 
-74 open jobs · 45 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+74 open jobs · 45 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Canonical – Lisbon, Portugal · remote · **79** · 🆕
 - [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Inetum – Lisboa, Lisbon, Portugal · remote · **82** · 🆕
@@ -13,7 +13,6 @@
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738392) – Mindrift – Portugal · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738405) – Mindrift – Portugal · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738468) – Mindrift – Portugal · **77** · 🆕
-- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/723827) – TAP Air Portugal – Portugalia · **64** · 🆕
 
 ## Accenture (1)
 
@@ -283,7 +282,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/723827) – Portugalia · **64** · 🆕
+- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/723827) – Portugalia · **64**
 - [TAP - Técnico de Manutenção de Aeronaves - Faro](https://haszno.com/hu/allasok/kulso/608856) – Portugalia · **74**
 - [TAP - Técnico de Manutenção Simuladores - LISBOA](https://haszno.com/hu/allasok/kulso/557330) – Portugalia · **72**
 - [TAP - Técnico de Manutenção Simuladores - TIRES](https://haszno.com/hu/allasok/kulso/557325) – Portugalia · **70**

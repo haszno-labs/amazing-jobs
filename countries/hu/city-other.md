@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-1,002 open jobs
+1,000 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -807,13 +807,12 @@
 - [Szakács](https://haszno.com/hu/allasok/kulso/641785) – Sapex Duett Kft. – Hajdusamson · **73**
 - [Univerzális tanácsadó - Hajdúsámson](https://haszno.com/hu/allasok/kulso/589153) – Mbh Bank Nyrt. – Hajdusamson · **88**
 
-## Hajdúszoboszló (8)
+## Hajdúszoboszló (7)
 
 - [Gazdasági igazgató](https://haszno.com/hu/allasok/kulso/741019) – Leier Hungaria Kft. – Hajdúszoboszló · **83** · 🆕
 - [Jövedelem és TB elszámolási munkatárs](https://haszno.com/hu/allasok/kulso/660630) – Optesz Opus Zrt. – Hajdúszoboszló · **83**
 - [Gyógypedagógus (értelmileg akadályozottak pedagógiája szakirányon)](https://haszno.com/hu/allasok/kulso/686433) – Berettyóújfalui Tankerületi Központ – Hajdúszoboszló · **70**
 - [Számviteli beszámolási munkatárs](https://haszno.com/hu/allasok/kulso/515966) – Optesz Opus Zrt. – Hajdúszoboszló · **81**
-- [Bolti dolgozó - Hajdúszoboszló, Dózsa György út 62. (6,4 órás munkarend)](https://haszno.com/hu/allasok/kulso/497707) – Lidl – Hajdúszoboszló · **72**
 - [Recepciós](https://haszno.com/hu/allasok/kulso/349491) – Geotherm Udulo Kft. – Hajdúszoboszló · **78**
 - [Vendéglátó Manager](https://haszno.com/hu/allasok/kulso/300342) – Geotherm Udulo Kft. – Hajdúszoboszló · **78**
 - [Étterem vezető/Teremfőnök](https://haszno.com/hu/allasok/kulso/284190) – Geotherm Udulo Kft. – Hajdúszoboszló · **78**
@@ -1439,14 +1438,13 @@
 
 - [Nemzetközi tehergépkocsi vezető](https://haszno.com/hu/allasok/kulso/703643) – Varda Garden Kereskedelmi és Szolgáltató Kft. – Pap · **78**
 
-## Pápa (7)
+## Pápa (6)
 
 - [Vízvezeték szerelő](https://haszno.com/hu/allasok/kulso/641903) – Papai Hus Kft. – Pápa · **73**
 - [Irodai host/hostess Pápa](https://haszno.com/hu/allasok/kulso/641905) – Job Force Iskolaszövetkezet – Pápa · **83**
 - [Advanced Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/635299) – Yanfeng – Pápa · **72**
 - [Senior Industrial Engineer](https://haszno.com/hu/allasok/kulso/635298) – Yanfeng – Pápa · **69**
 - [Titkársági és földügyi ügyintéző](https://haszno.com/hu/allasok/kulso/546310) – Agromnia Holding Szövetkezet – Pápa · **76**
-- [Bolti eladó (Pápa)](https://haszno.com/hu/allasok/kulso/497706) – ALDI – Pápa · **72**
 - [HR ügyintéző](https://haszno.com/hu/allasok/kulso/358257) – Papai Vizmu Zrt. – Pápa · **75**
 
 ## Paszto (1)

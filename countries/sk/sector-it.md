@@ -1,11 +1,12 @@
 # IT · Slovakia – Szlovákia
 
-525 open jobs · 237 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+527 open jobs · 239 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 
 ## 91 s.r.o. (1)
@@ -264,9 +265,9 @@ Haszno Score: **68**/100
 
 ## Ciklum (1)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/584535) – Remote work · **69**
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/584535) – Remote work · **73**
 
 ## Cisco (1)
 
@@ -560,6 +561,12 @@ Haszno Score: **79**/100
 
 - [Senior IT analytik / analytička pre verejný sektor](https://haszno.com/hu/allasok/kulso/585854) – Bratislava · **79**
 
+## EY (1)
+
+Haszno Score: **84**/100
+
+- [SAP Integration Consultant (SAP Integration Suite / SAP PI/PO)](https://haszno.com/hu/allasok/kulso/748558) – Žilina · remote · **84**
+
 ## EY – Ernst &amp; Young (10)
 
 Haszno Score: **70**/100
@@ -593,6 +600,12 @@ Haszno Score: **80**/100
 Haszno Score: **68**/100
 
 - [Fullstack Developer (React / Python / SQL / Snowflake) (m/f/d)](https://haszno.com/hu/allasok/kulso/554503) – Košice · **68**
+
+## Frequentis (1)
+
+Haszno Score: **76**/100
+
+- [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Bratislava · **76** · 🆕
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (4)
 

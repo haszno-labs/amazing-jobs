@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-107 open jobs · 55 companies · Haszno Score 72/100 · 🆕 34 new in 24 h
+107 open jobs · 55 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
 - [FY27 Intern - Business Development/Sales intern - Colombia Remote](https://haszno.com/hu/allasok/kulso/747637) – Qualcomm – Colombia · **75** · 🆕
 - [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – HIGHSCALE – Colombia · **70** · 🆕
@@ -37,9 +37,6 @@
 - [Desarrollador Java Senior (Angular / React)](https://haszno.com/hu/allasok/kulso/738459) – NTT DATA – Colombia · **77** · 🆕
 - [Desarrollador Fullstack (Java 11 + Angular)](https://haszno.com/hu/allasok/kulso/738467) – NTT DATA – Colombia · **77** · 🆕
 - [Ingeniero de Datos Junior](https://haszno.com/hu/allasok/kulso/738471) – NTT DATA – Colombia · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738495) – Mindrift – Colombia · **77** · 🆕
-- [Buscamos Asesores de Servicio Canales Digitales Teletrabajo](https://haszno.com/hu/allasok/kulso/738509) – EMTELCO S.A. – Colombia · **75** · 🆕
-- [Analista BackOffice horario españa - ciudades principales](https://haszno.com/hu/allasok/kulso/738510) – NTT DATA – Colombia · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -118,7 +115,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Buscamos Asesores de Servicio Canales Digitales Teletrabajo](https://haszno.com/hu/allasok/kulso/738509) – Colombia · **75** · 🆕
+- [Buscamos Asesores de Servicio Canales Digitales Teletrabajo](https://haszno.com/hu/allasok/kulso/738509) – Colombia · **75**
 - [Buscamos Asesores Recuperación de Cartera / Trabajo desde casa - Domingo a domin](https://haszno.com/hu/allasok/kulso/738454) – Colombia · **75** · 🆕
 - [Asesor de Ventas // Teletrabajo](https://haszno.com/hu/allasok/kulso/738421) – Colombia · **75** · 🆕
 - [Asesores de Servicio al Cliente](https://haszno.com/hu/allasok/kulso/738411) – Colombia · **75** · 🆕
@@ -238,7 +235,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738495) – Colombia · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738495) – Colombia · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Colombia · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707477) – Colombia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Colombia · **77**
@@ -256,7 +253,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Analista BackOffice horario españa - ciudades principales](https://haszno.com/hu/allasok/kulso/738510) – Colombia · **77** · 🆕
+- [Analista BackOffice horario españa - ciudades principales](https://haszno.com/hu/allasok/kulso/738510) – Colombia · **77**
 - [Ingeniero de Datos Junior](https://haszno.com/hu/allasok/kulso/738471) – Colombia · **77** · 🆕
 - [Desarrollador Fullstack (Java 11 + Angular)](https://haszno.com/hu/allasok/kulso/738467) – Colombia · **77** · 🆕
 - [Desarrollador Java Senior (Angular / React)](https://haszno.com/hu/allasok/kulso/738459) – Colombia · **77** · 🆕

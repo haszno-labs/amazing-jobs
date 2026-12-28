@@ -1,6 +1,6 @@
 # Žilina · Slovakia – Szlovákia
 
-256 open jobs · 153 companies · Haszno Score 71/100
+257 open jobs · 154 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -245,6 +245,12 @@ Haszno Score: **55**/100
 Haszno Score: **68**/100
 
 - [Samostatná účtovníčka / junior účtovník](https://haszno.com/hu/allasok/kulso/592452) – Žilina · **68**
+
+## EY (1)
+
+Haszno Score: **84**/100
+
+- [SAP Integration Consultant (SAP Integration Suite / SAP PI/PO)](https://haszno.com/hu/allasok/kulso/748558) – Žilina · remote · **84**
 
 ## EY – Ernst &amp; Young (3)
 

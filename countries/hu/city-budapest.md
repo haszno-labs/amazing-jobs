@@ -403,7 +403,7 @@ Haszno Score: **79**/100
 
 - [Külkereskedelmi adminisztrátor](https://haszno.com/hu/allasok/kulso/609026) – Budapest · **82**
 - [Külkereskedelmi adminisztrátor(Budapest)](https://haszno.com/hu/allasok/kulso/589164) – Budapest · **85**
-- [Mechatronikai technikus(Budapest)](https://haszno.com/hu/allasok/kulso/571940) – Budapest · **80**
+- [Mechatronikai technikus(Budapest)](https://haszno.com/hu/allasok/kulso/571940) – Budapest · **78**
 - [Marketing asszisztens(Budapest)](https://haszno.com/hu/allasok/kulso/459104) – Budapest · **83**
 - [HR Business Partner(Budapest)](https://haszno.com/hu/allasok/kulso/358256) – Budapest · **80**
 - [Marketing manager(Budapest)](https://haszno.com/hu/allasok/kulso/349617) – Budapest · **75**
@@ -2251,9 +2251,9 @@ Haszno Score: **82**/100
 
 ## Hotel Garam Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/572093) – Budapest · **73**
+- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/572093) – Budapest · **71**
 
 ## Hoya Vision Care (2)
 
@@ -2977,9 +2977,9 @@ Haszno Score: **80**/100
 
 ## Magyar Posta Zrt. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Segédmotoros kézbesítő](https://haszno.com/hu/allasok/kulso/572062) – Budapest · **80**
+- [Segédmotoros kézbesítő](https://haszno.com/hu/allasok/kulso/572062) – Budapest · **78**
 - [Jogtanácsos (Munkajogi terület)](https://haszno.com/hu/allasok/kulso/450720) – Budapest · **78**
 
 ## Magyar Testnevelesi és Sporttudomanyi Egyetem (1)

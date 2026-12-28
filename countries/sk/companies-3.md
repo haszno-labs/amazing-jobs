@@ -6,6 +6,15 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · **3** · [4](companies-4.md) · [5](companies-5.md)
 
+## MAKS-D s.r.o. (4)
+
+Haszno Score: **73**/100
+
+- [Rozpočtár](https://haszno.com/hu/allasok/kulso/595055) – Košice · **73**
+- [Elektrotechnika – elektroprojektant](https://haszno.com/hu/allasok/kulso/595054) – Košice · **73**
+- [Logista/Logistka, skladník/skladníčka](https://haszno.com/hu/allasok/kulso/594968) – Košice · **71**
+- [Technik realizácie/stavbyvedúci - Junior](https://haszno.com/hu/allasok/kulso/594966) – Košice · **73**
+
 ## Maladinovo s.r.o. (3)
 
 Haszno Score: **75**/100

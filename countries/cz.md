@@ -4300,10 +4300,10 @@ Haszno Score: **74**/100
 
 ## Ciklum (2)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/543804) – Praha · **69**
-- [Lead Go Engineer](https://haszno.com/hu/allasok/kulso/543803) – Praha · **69**
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/543804) – Praha · **73**
+- [Lead Go Engineer](https://haszno.com/hu/allasok/kulso/543803) – Praha · **73**
 
 ## CIMI s.r.o. (3)
 

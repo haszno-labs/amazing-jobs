@@ -1,10 +1,10 @@
 # Singapore – Szingapúr
 
-76 open jobs · 52 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+76 open jobs · 52 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – KPMG Singapore – Singapore · **65** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/739207) – SHIELD – Singapore · **65** · 🆕
@@ -12,7 +12,6 @@
 - [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – GitLab – Singapore · remote · **83** · 🆕
 - [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – BJAK – Singapore · remote · **76** · 🆕
 - [Field &amp; Event Marketing Manager, APAC (Singapore)](https://haszno.com/hu/allasok/kulso/737392) – Deepgram – Singapore · remote · **74** · 🆕
-- [Manager, Client Analytics Partnerships](https://haszno.com/hu/allasok/kulso/737405) – StackAdapt – Singapore · remote · **78** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -293,7 +292,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Manager, Client Analytics Partnerships](https://haszno.com/hu/allasok/kulso/737405) – Singapore · remote · **78** · 🆕
+- [Manager, Client Analytics Partnerships](https://haszno.com/hu/allasok/kulso/737405) – Singapore · remote · **78**
 
 ## State Street (1)
 

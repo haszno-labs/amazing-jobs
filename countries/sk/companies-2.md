@@ -603,10 +603,11 @@ Haszno Score: **62**/100
 
 - [Obchodný manažér pre západné Slovensko](https://haszno.com/hu/allasok/kulso/594635) – Slovakia · **62**
 
-## EY (2)
+## EY (3)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [SAP Integration Consultant (SAP Integration Suite / SAP PI/PO)](https://haszno.com/hu/allasok/kulso/748558) – Žilina · remote · **84**
 - [Senior Transfer Pricing Consultant](https://haszno.com/hu/allasok/kulso/662180) – Bratislava · remote · **82**
 - [Junior Statistician / Econometrician for the Credit Risk Team](https://haszno.com/hu/allasok/kulso/579973) – Bratislava · **75**
 
@@ -1415,11 +1416,12 @@ Haszno Score: **66**/100
 
 - [Lektorka/lektor v centre vzdelávania Freedu](https://haszno.com/hu/allasok/kulso/582534) – WESTEND TOWER, Dúbravská cesta, Karlova Ves, Bratislava · **66**
 
-## Frequentis (1)
+## Frequentis (2)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **70**
+- [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Bratislava · **76** · 🆕
+- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **73**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (9)
 
@@ -4165,10 +4167,11 @@ Haszno Score: **80**/100
 - [Tlačiar/výroba etikiet - prevádzka Trebatice](https://haszno.com/hu/allasok/kulso/556045) – Trebatice · **80**
 - [Operátor,-ka vo výrobe/ sekač,-ka etikiet](https://haszno.com/hu/allasok/kulso/556038) – Družstevná 549/7, Trebatice · **80**
 
-## IQVIA (1)
+## IQVIA (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [Senior Clinical Trials Regulatory Manager](https://haszno.com/hu/allasok/kulso/748557) – Bratislava · **78**
 - [Site Activation Specialist](https://haszno.com/hu/allasok/kulso/574521) – Bratislava · **75**
 
 ## IRDistribution, a. s. (1)
@@ -4233,6 +4236,12 @@ Haszno Score: **76**/100
 - [Retail Store Manager](https://haszno.com/hu/allasok/kulso/585762) – Bratislava · **75**
 - [Servisný technik (Certified Technician)](https://haszno.com/hu/allasok/kulso/579248) – Bratislava · **77**
 - [Apple Expert/Retail Sales Executive - iSTYLE (Apple Premium Partner)](https://haszno.com/hu/allasok/kulso/556179) – OC Laugaricio, Trenčín · **78**
+
+## iSTYLE Slovakia (1)
+
+Haszno Score: **73**/100
+
+- [Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/748559) – Bratislava · **73**
 
 ## IT - svet mladých, o.z. (5)
 
@@ -7289,12 +7298,3 @@ Haszno Score: **64**/100
 Haszno Score: **60**/100
 
 - [Učiteľky v MŠ a brigádnička](https://haszno.com/hu/allasok/kulso/594472) – Bratislavský kraj · **60**
-
-## MAKS-D s.r.o. (4)
-
-Haszno Score: **73**/100
-
-- [Rozpočtár](https://haszno.com/hu/allasok/kulso/595055) – Košice · **73**
-- [Elektrotechnika – elektroprojektant](https://haszno.com/hu/allasok/kulso/595054) – Košice · **73**
-- [Logista/Logistka, skladník/skladníčka](https://haszno.com/hu/allasok/kulso/594968) – Košice · **71**
-- [Technik realizácie/stavbyvedúci - Junior](https://haszno.com/hu/allasok/kulso/594966) – Košice · **73**

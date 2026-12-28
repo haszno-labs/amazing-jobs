@@ -1,6 +1,6 @@
 # Education – Oktatás · Slovakia – Szlovákia
 
-30 open jobs · 25 companies · Haszno Score 70/100
+31 open jobs · 25 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -116,10 +116,11 @@ Haszno Score: **67**/100
 
 - [Špeciálny pedagóg/špeciálna pedagogička v ZŠ](https://haszno.com/hu/allasok/kulso/547125) – Borinská 23, Lamač · **67**
 
-## TESCO STORES SR, a.s. (1)
+## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
+- [Trainer](https://haszno.com/hu/allasok/kulso/748561) – Bratislava · remote · **80**
 - [Trainer](https://haszno.com/hu/allasok/kulso/557163) – Bratislava · **70**
 
 ## The British International School Bratislava (1)

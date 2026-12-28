@@ -1,11 +1,13 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,439 open jobs · 955 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+2,445 open jobs · 958 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
+- [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
 
@@ -1220,6 +1222,12 @@ Haszno Score: **63**/100
 - [Recepčná / Koordinátorka pacientskej starostlivosti na klinike](https://haszno.com/hu/allasok/kulso/596050) – Mýtna 48, Bratislava · **60**
 - [Lekár špecialista – Angiológ / Cievny chirurg (flexibilný rozsah práce)](https://haszno.com/hu/allasok/kulso/591595) – Mýtna 48, Bratislava · **65**
 
+## Ciklum (1)
+
+Haszno Score: **80**/100
+
+- [Senior Logic Design Engineer](https://haszno.com/hu/allasok/kulso/748560) – Bratislava · remote · **80**
+
 ## Cisco (2)
 
 Haszno Score: **77**/100
@@ -2383,11 +2391,12 @@ Haszno Score: **66**/100
 
 - [Lektorka/lektor v centre vzdelávania Freedu](https://haszno.com/hu/allasok/kulso/582534) – WESTEND TOWER, Dúbravská cesta, Karlova Ves, Bratislava · **66**
 
-## Frequentis (1)
+## Frequentis (2)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **70**
+- [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Bratislava · **76** · 🆕
+- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **73**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (7)
 
@@ -2939,10 +2948,11 @@ Haszno Score: **60**/100
 
 - [Hľadáme do IPčka talentovaných odborníkov a odborníčky v oblasti psychológie a sociálnej práce. Staň sa súčasťou nášho tímu.](https://haszno.com/hu/allasok/kulso/592736) – Na vŕšku 6, Bratislava · **60**
 
-## IQVIA (1)
+## IQVIA (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [Senior Clinical Trials Regulatory Manager](https://haszno.com/hu/allasok/kulso/748557) – Bratislava · **78**
 - [Site Activation Specialist](https://haszno.com/hu/allasok/kulso/574521) – Bratislava · **75**
 
 ## IRDistribution, a. s. (1)
@@ -2985,6 +2995,12 @@ Haszno Score: **76**/100
 - [SMB Sales Manager – Apple Business](https://haszno.com/hu/allasok/kulso/591849) – Panenská, Bratislava · **75**
 - [Retail Store Manager](https://haszno.com/hu/allasok/kulso/585762) – Bratislava · **75**
 - [Servisný technik (Certified Technician)](https://haszno.com/hu/allasok/kulso/579248) – Bratislava · **77**
+
+## iSTYLE Slovakia (1)
+
+Haszno Score: **73**/100
+
+- [Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/748559) – Bratislava · **73**
 
 ## IT - svet mladých, o.z. (1)
 
@@ -6477,12 +6493,13 @@ Haszno Score: **79**/100
 - [Zástupca vedúceho predajne (M/Ž) TERNO Bratislava - Vrakuňa](https://haszno.com/hu/allasok/kulso/554786) – Bratislava · **82**
 - [Zástupca vedúceho predajne (M/Ž) TERNO Bratislava - Rača](https://haszno.com/hu/allasok/kulso/553418) – Bratislava · **82**
 
-## TESCO STORES SR, a.s. (14)
+## TESCO STORES SR, a.s. (15)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
-- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **71**
-- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/644008) – Bratislava · **71**
+- [Trainer](https://haszno.com/hu/allasok/kulso/748561) – Bratislava · remote · **80**
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **73**
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Obchodná](https://haszno.com/hu/allasok/kulso/644008) – Bratislava · **73**
 - [Asistent/ka predaja zákazníkom -Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/633294) – Bratislava · **72**
 - [Vedúci/a zmeny v tréningu pre Tesco Supermarket Hálova](https://haszno.com/hu/allasok/kulso/595177) – Bratislava · **58**
 - [Asistent/ka pre Tesco Expres Rajecká - hľadáme kolegov do novootváranej prevádzky](https://haszno.com/hu/allasok/kulso/594634) – Bratislava · **63**
@@ -6847,6 +6864,12 @@ Haszno Score: **77**/100
 
 - [Odhadca nehnuteľností pre slovenský trh](https://haszno.com/hu/allasok/kulso/545218) – Gorkého 205/3, Bratislava · **75**
 - [Office manager/ka](https://haszno.com/hu/allasok/kulso/544610) – Gorkého 205/3, Bratislava · **78**
+
+## Victaulic (1)
+
+Haszno Score: **75**/100
+
+- [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Bratislava · **75** · 🆕
 
 ## Victory sport, spol. s r.o. (1)
 

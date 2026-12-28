@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-86 open jobs · 64 companies · Haszno Score 74/100
+85 open jobs · 63 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -206,12 +206,6 @@ Haszno Score: **81**/100
 - [Népzenetanár](https://haszno.com/hu/allasok/kulso/650845) – Győr · **81**
 - [Zongoratanár](https://haszno.com/hu/allasok/kulso/650844) – Győr · **81**
 - [Gitártanár](https://haszno.com/hu/allasok/kulso/650843) – Győr · **81**
-
-## Idesüss Bölcsőde (1)
-
-Haszno Score: **61**/100
-
-- [Kisgyermeknevelő](https://haszno.com/hu/allasok/kulso/497700) – Hungary · **61**
 
 ## Ii Janos Pal Katolikus Altalanos Iskola és Ovoda (1)
 

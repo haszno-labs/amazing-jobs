@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-349 open jobs · 244 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+344 open jobs · 239 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -369,12 +369,6 @@ Haszno Score: **75**/100
 Haszno Score: **83**/100
 
 - [Adminisztrátor](https://haszno.com/hu/allasok/kulso/741062) – Tiszakecske · **83** · 🆕
-
-## E.ON Ügyfélszolgálati Kft. (1)
-
-Haszno Score: **67**/100
-
-- [Adminisztratív munkatárs](https://haszno.com/hu/allasok/kulso/471157) – Hungary · **67**
 
 ## Eaton (1)
 
@@ -784,12 +778,6 @@ Haszno Score: **68**/100
 
 - [gyógypedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/579448) – Budapest · **68**
 
-## Közszolgállás (1)
-
-Haszno Score: **57**/100
-
-- [Létesítményfejlesztési ügyintéző](https://haszno.com/hu/allasok/kulso/497698) – Hungary · **57**
-
 ## Kuka Business Service Kft. (1)
 
 Haszno Score: **71**/100
@@ -1068,12 +1056,6 @@ Haszno Score: **74**/100
 
 - [Jogi referens](https://haszno.com/hu/allasok/kulso/710040) – Budapest · **77**
 - [Fejezeti gazdálkodási referens](https://haszno.com/hu/allasok/kulso/358128) – Budapest · **70**
-
-## Nestro Hungária Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Irodai ügyintéző munkatársat keresünk](https://haszno.com/hu/allasok/kulso/471146) – Hungary · **65**
 
 ## Nexus Management Kft. (1)
 
@@ -1478,12 +1460,6 @@ Haszno Score: **87**/100
 - [Környezetvédelmi referens](https://haszno.com/hu/allasok/kulso/583616) – Pécs · **91**
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/583610) – Budaörs · **93**
 
-## Vis Verum Kft (1)
-
-Haszno Score: **73**/100
-
-- [HR koordinátor](https://haszno.com/hu/allasok/kulso/497702) – Hungary · **73**
-
 ## VÖRÖSKŐ Kft. (1)
 
 Haszno Score: **80**/100
@@ -1513,12 +1489,6 @@ Haszno Score: **64**/100
 Haszno Score: **80**/100
 
 - [Team Assistant](https://haszno.com/hu/allasok/kulso/644096) – Veresegyház · **80**
-
-## WHC PERSONAL KFT. (1)
-
-Haszno Score: **57**/100
-
-- [Irodai adminisztrátor (WHC014242)](https://haszno.com/hu/allasok/kulso/494643) – Hungary · **57**
 
 ## wherewework Jobs (1)
 

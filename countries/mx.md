@@ -246,9 +246,9 @@ Haszno Score: **75**/100
 
 ## Horizon3.ai (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Mid-Enterprise Account Executive, Mexico City](https://haszno.com/hu/allasok/kulso/439157) – Mexico · remote · **75**
+- [Mid-Enterprise Account Executive, Mexico City](https://haszno.com/hu/allasok/kulso/439157) – Mexico · remote · **72**
 
 ## Housecall Pro (2)
 

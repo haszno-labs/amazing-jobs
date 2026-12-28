@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-174 open jobs · 112 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+173 open jobs · 111 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -277,12 +277,6 @@ Haszno Score: **74**/100
 - [Be Part of Something New! Brand-New Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/654118) – Budapest · **74**
 - [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **73**
 
-## HAMVAS BÉLA MŰVELŐDÉSI HÁZ ÉS KÖNYVTÁR (1)
-
-Haszno Score: **57**/100
-
-- [közművelődési munkatárs](https://haszno.com/hu/allasok/kulso/497715) – Hungary · **57**
-
 ## Hc Linear Kft. (1)
 
 Haszno Score: **78**/100
@@ -403,9 +397,9 @@ Haszno Score: **73**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **83**
+- [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **81**
 
 ## Luxoya Paris Kft. (1)
 
@@ -629,9 +623,9 @@ Haszno Score: **82**/100
 
 ## Rossmann Magyarország Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **80**
+- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **78**
 
 ## Royal Traktor Zrt. (1)
 

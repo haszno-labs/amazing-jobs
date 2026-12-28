@@ -45,7 +45,7 @@ Haszno Score: **82**/100
 - [Kontroller](https://haszno.com/hu/allasok/kulso/601400) – Üllő · **80**
 - [CRM vezető](https://haszno.com/hu/allasok/kulso/601354) – Üllő · **80**
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Üllő · **85**
-- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **80**
+- [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **78**
 - [Árazási koordinátor](https://haszno.com/hu/allasok/kulso/459130) – Üllő · **83**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/450695) – Üllő · **78**
 

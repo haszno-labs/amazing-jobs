@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,614 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
+4,614 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Online Portuguese Tutor - Set Your Own Class Prices, Part Time](https://haszno.com/hu/allasok/kulso/747615) – FindTutors – United Kingdom · **70** · 🆕
 - [Senior Applied Scientist (Researcher) – Pricing](https://haszno.com/hu/allasok/kulso/747639) – inDrive – United Kingdom · **75** · 🆕
@@ -30,7 +30,6 @@
 - [Community Field Strategist- UK](https://haszno.com/hu/allasok/kulso/737163) – Huntress – United Kingdom · remote · **80** · 🆕
 - [Actuary, UK](https://haszno.com/hu/allasok/kulso/737165) – Lemonade – United Kingdom · remote · **78** · 🆕
 - [Actuarial Associate, UK](https://haszno.com/hu/allasok/kulso/737167) – Lemonade – United Kingdom · remote · **78** · 🆕
-- [Support Engineer I \| UK](https://haszno.com/hu/allasok/kulso/737172) – ExtraHop – United Kingdom · remote · **80** · 🆕
 
 ## 1st Central (1)
 
@@ -2933,7 +2932,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Support Engineer I \| UK](https://haszno.com/hu/allasok/kulso/737172) – United Kingdom · remote · **80** · 🆕
+- [Support Engineer I \| UK](https://haszno.com/hu/allasok/kulso/737172) – United Kingdom · remote · **80**
 
 ## EY (1)
 
@@ -4541,10 +4540,10 @@ Haszno Score: **73**/100
 
 ## JPMorganChase (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Sr. Lead Software Engineer - Python, AWS, AI](https://haszno.com/hu/allasok/kulso/738515) – Glasgow, Scotland, UK · **76**
-- [AIML Python Developer - Software Engineer III](https://haszno.com/hu/allasok/kulso/728438) – Glasgow, Scotland, UK · **76**
+- [Sr. Lead Software Engineer - Python, AWS, AI](https://haszno.com/hu/allasok/kulso/738515) – Glasgow, Scotland, UK · **78**
+- [AIML Python Developer - Software Engineer III](https://haszno.com/hu/allasok/kulso/728438) – Glasgow, Scotland, UK · **78**
 
 ## Jump IT Recruitment Solutions Ltd (2)
 

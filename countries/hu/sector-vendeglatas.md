@@ -219,9 +219,9 @@ Haszno Score: **70**/100
 
 ## Hotel Garam Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/572093) – Budapest · **73**
+- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/572093) – Budapest · **71**
 
 ## Ihi Magyarország Zrt. (1)
 

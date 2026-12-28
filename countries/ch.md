@@ -113,9 +113,9 @@ Haszno Score: **82**/100
 
 ## Keyrock (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Compliance Officer / MLRO Switzerland &amp; Liechtenstein](https://haszno.com/hu/allasok/kulso/438907) – Switzerland · remote · **74**
+- [Compliance Officer / MLRO Switzerland &amp; Liechtenstein](https://haszno.com/hu/allasok/kulso/438907) – Switzerland · remote · **71**
 
 ## Luware (1)
 

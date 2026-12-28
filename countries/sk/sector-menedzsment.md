@@ -1199,9 +1199,9 @@ Haszno Score: **64**/100
 
 ## Frequentis (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **70**
+- [Technical Solution Manager](https://haszno.com/hu/allasok/kulso/579970) – Bratislava · remote · **73**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (1)
 

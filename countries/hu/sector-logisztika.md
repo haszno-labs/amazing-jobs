@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-370 open jobs · 234 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+368 open jobs · 233 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -641,9 +641,9 @@ Haszno Score: **76**/100
 
 ## Humanfield Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Nemzetközi beszerzési specialista](https://haszno.com/hu/allasok/kulso/571939) – Hungary · **75**
+- [Nemzetközi beszerzési specialista](https://haszno.com/hu/allasok/kulso/571939) – Hungary · **73**
 - [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/392302) – Hungary · **70**
 
 ## HunGast (1)
@@ -883,10 +883,10 @@ Haszno Score: **80**/100
 
 ## Magyar Posta Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Körzeti helyettes kézbesítő](https://haszno.com/hu/allasok/kulso/641886) – Szekszárd · **80**
-- [Segédmotoros kézbesítő](https://haszno.com/hu/allasok/kulso/572062) – Budapest · **80**
+- [Segédmotoros kézbesítő](https://haszno.com/hu/allasok/kulso/572062) – Budapest · **78**
 
 ## Mákvirág Étterem (1)
 
@@ -1177,12 +1177,11 @@ Haszno Score: **70**/100
 
 - [Logisztikai projektfelelős](https://haszno.com/hu/allasok/kulso/426113) – Hungary · **70**
 
-## POSTAAUTÓ DUNA ZRT. (2)
+## POSTAAUTÓ DUNA ZRT. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **86**/100
 
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/659259) – Esztergom · **86**
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/497711) – Hungary · **68**
 
 ## Precipart SA (1)
 
@@ -1542,12 +1541,6 @@ Haszno Score: **73**/100
 Haszno Score: **86**/100
 
 - [Shift Lead - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/155314) – Budapest, Hungary · **86**
-
-## ZEISS Group (1)
-
-Haszno Score: **55**/100
-
-- [Rendelésfelvevő](https://haszno.com/hu/allasok/kulso/497714) – Hungary · **55**
 
 ## Zf Chassis Modules Hungary Kft. (1)
 

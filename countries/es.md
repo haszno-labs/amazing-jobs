@@ -464,9 +464,9 @@ Haszno Score: **76**/100
 
 ## Parsec Automation Corp. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Pre-Sales Solutions Engineer (EU)](https://haszno.com/hu/allasok/kulso/583528) – Remote (Europe) · **78**
+- [Pre-Sales Solutions Engineer (EU)](https://haszno.com/hu/allasok/kulso/583528) – Remote (Europe) · **81**
 
 ## Ping Identity (1)
 

@@ -1,11 +1,12 @@
 # Peru
 
-65 open jobs · 21 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+66 open jobs · 21 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Generative AI Engineer (Remote, Lima)](https://haszno.com/hu/allasok/kulso/749083) – Blacksmith Agency – Peru · remote · **74** · 🆕
 - [Remoto!!Gana 1230 +comisiones!/Descansa domingo!L A V 9am a 6pm!Capacitacion de](https://haszno.com/hu/allasok/kulso/747589) – Partner Service SAC – Peru · **75** · 🆕
 - [Asesor telefónico! Trabaja desde casa!!! Remoto!!Bonos y Comisiones ilimitadas!!](https://haszno.com/hu/allasok/kulso/747596) – Partner Service SAC – Peru · **75** · 🆕
 - [Asesor Financiero/ Alfin banco / Trabajo Remoto - Descansa Domingo y Feriados](https://haszno.com/hu/allasok/kulso/742926) – Partner Service SAC – Peru · **85** · 🆕
@@ -19,7 +20,6 @@
 - [Analista de Contabilidad NIIFs - Hibrido FullTime](https://haszno.com/hu/allasok/kulso/738434) – Ferco Medical SAC – Peru · **78** · 🆕
 - [Solo Tramitador de portabilidad / Concretar la venta remoto / turno tarde full y](https://haszno.com/hu/allasok/kulso/738475) – Partner Service SAC – Peru · **85** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738476) – Mindrift – Peru · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738498) – Mindrift – Peru · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -55,11 +55,12 @@ Haszno Score: **80**/100
 - [AI Automation Engineer - Remote Work \| REF\#313076](https://haszno.com/hu/allasok/kulso/653392) – Lima, Peru · remote · **80**
 - [Machine Learning Engineer - Remote Work \| REF\#295167](https://haszno.com/hu/allasok/kulso/645999) – Cajamarca, Peru · remote · **80**
 
-## Blacksmith Agency (1)
+## Blacksmith Agency (2)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
-- [AI Agent Engineer (Remote, Chiclayo)](https://haszno.com/hu/allasok/kulso/644045) – Peru · remote · **67**
+- [Generative AI Engineer (Remote, Lima)](https://haszno.com/hu/allasok/kulso/749083) – Peru · remote · **74** · 🆕
+- [AI Agent Engineer (Remote, Chiclayo)](https://haszno.com/hu/allasok/kulso/644045) – Peru · remote · **69**
 
 ## Chamba Talent Sociedad Anonima Cerrada (1)
 
@@ -122,7 +123,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738498) – Peru · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738498) – Peru · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738476) – Peru · **77** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738342) – Peru · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551638) – Peru · **70**

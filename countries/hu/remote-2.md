@@ -1,56 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,572 open jobs · 1,279 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+3,556 open jobs · 1,275 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Terraformation (1)
-
-Haszno Score: **69**/100
-
-- [Global Head, Commercialization](https://haszno.com/hu/allasok/kulso/162238) – remote · **69**
-
-## Terrific (3)
-
-Haszno Score: **69**/100
-
-- [Commerce Integrations Lead / Sales Engineer](https://haszno.com/hu/allasok/kulso/442011) – remote · **70**
-- [Product Engineer — Monetization &amp; Commerce Data](https://haszno.com/hu/allasok/kulso/108474) – remote · **68**
-- [Sales Engineer / Commerce Integrations Lead](https://haszno.com/hu/allasok/kulso/2310) – remote · **70**
-
-## tesa (1)
-
-Haszno Score: **76**/100
-
-- [Business Development Engineer - Packaging Innovation - Europe](https://haszno.com/hu/allasok/kulso/667951) – remote · **76**
-
-## Testlio (1)
-
-Haszno Score: **67**/100
-
-- [Principal Software Architect](https://haszno.com/hu/allasok/kulso/537207) – remote · **67**
-
-## Tether Operations Limited (7)
-
-Haszno Score: **84**/100
-
-- [AI Researcher (100% remote - Worldwide)](https://haszno.com/hu/allasok/kulso/535059) – remote · **89**
-- [AI Filmmaker (100% Remote Worldwide)](https://haszno.com/hu/allasok/kulso/425796) – remote · **86**
-- [Regulatory Affairs and Licensing- Francophone Africa Lead](https://haszno.com/hu/allasok/kulso/334856) – remote · **86**
-- [Senior Devops Engineer (100% Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/161826) – remote · **82**
-- [Technical Content Creator - Pear/ Bare/ P2P (Remote / Europe)](https://haszno.com/hu/allasok/kulso/2447) – remote · **82**
-- [AI Research Engineer (Agentic Reinforcement Learning) - 100% Remote Worldwide](https://haszno.com/hu/allasok/kulso/2240) – remote · **82**
-- [Product Engineering Lead, Keet (100% Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/1952) – Belgium, Brazil, Hungary · remote · **80**
-
-## tetrapy GmbH (1)
-
-Haszno Score: **75**/100
-
-- [EU Kooperations-Arzt/Ärztin für telemedizinische Behandlungen mit medizinischem](https://haszno.com/hu/allasok/kulso/183577) – remote · **75**
 
 ## THE AD.GENCY GmbH (1)
 
@@ -137,9 +93,9 @@ Haszno Score: **74**/100
 
 ## Thomson Reuters (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Assistant General Counsel](https://haszno.com/hu/allasok/kulso/576729) – Europe · remote · **74**
+- [Assistant General Counsel](https://haszno.com/hu/allasok/kulso/576729) – Europe · remote · **76**
 
 ## ThreatDown (1)
 
@@ -202,7 +158,7 @@ Haszno Score: **76**/100
 
 - [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/499931) – remote · **75**
 - [SVP, Product](https://haszno.com/hu/allasok/kulso/499930) – remote · **75**
-- [Enterprise Sales Executive, AI Solutions](https://haszno.com/hu/allasok/kulso/438733) – remote · **78**
+- [Enterprise Sales Executive, AI Solutions](https://haszno.com/hu/allasok/kulso/438733) – remote · **75**
 - [SVP, Product](https://haszno.com/hu/allasok/kulso/67245) – remote · **72**
 - [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/67174) – remote · **72**
 - [Vice President, International Enterprise](https://haszno.com/hu/allasok/kulso/44096) – Europe, Middle East, Africa, Asia Pacific · remote · **84**
@@ -913,12 +869,12 @@ Haszno Score: **64**/100
 
 ## Wayflyer (4)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
 - [Senior Product Designer](https://haszno.com/hu/allasok/kulso/455433) – remote · **71**
-- [Backend Software Engineer](https://haszno.com/hu/allasok/kulso/438732) – remote · **67**
-- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/438731) – remote · **67**
-- [Frontend Software Engineer](https://haszno.com/hu/allasok/kulso/438730) – remote · **69**
+- [Backend Software Engineer](https://haszno.com/hu/allasok/kulso/438732) – remote · **64**
+- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/438731) – remote · **64**
+- [Frontend Software Engineer](https://haszno.com/hu/allasok/kulso/438730) – remote · **66**
 
 ## Wazo (1)
 

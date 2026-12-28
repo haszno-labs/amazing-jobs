@@ -251,10 +251,10 @@ Haszno Score: **72**/100
 
 ## Ciklum (2)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/584535) – Remote work · **69**
-- [Go Engineer](https://haszno.com/hu/allasok/kulso/584533) – Remote work · **69**
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/584535) – Remote work · **73**
+- [Go Engineer](https://haszno.com/hu/allasok/kulso/584533) – Remote work · **73**
 
 ## Civitta (1)
 
@@ -1443,9 +1443,9 @@ Haszno Score: **81**/100
 
 ## TESCO STORES SR, a.s. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **61**
+- [Asistent/ka](https://haszno.com/hu/allasok/kulso/521012) – Slovakia · **63**
 
 ## Tessero Czech Republic s.r.o. (1)
 

@@ -4424,12 +4424,13 @@ Haszno Score: **79**/100
 - [Formár/formárka](https://haszno.com/hu/allasok/kulso/584406) – Nové Zámky · **80**
 - [Technik/technička údržby](https://haszno.com/hu/allasok/kulso/567193) – Budovateľská 6, Nové Zámky-Dolná kapsa · **77**
 
-## Ciklum (2)
+## Ciklum (3)
 
-Haszno Score: **69**/100
+Haszno Score: **75**/100
 
-- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/584535) – Remote work · **69**
-- [Go Engineer](https://haszno.com/hu/allasok/kulso/584533) – Remote work · **69**
+- [Senior Logic Design Engineer](https://haszno.com/hu/allasok/kulso/748560) – Bratislava · remote · **80**
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/584535) – Remote work · **73**
+- [Go Engineer](https://haszno.com/hu/allasok/kulso/584533) – Remote work · **73**
 
 ## CIMBAĽÁK s.r.o. (5)
 

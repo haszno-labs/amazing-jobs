@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-241 open jobs · 162 companies · Haszno Score 70/100
+242 open jobs · 163 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -458,6 +458,12 @@ Haszno Score: **68**/100
 Haszno Score: **69**/100
 
 - [Psychológ/ psychologička školský v SOŠ](https://haszno.com/hu/allasok/kulso/582225) – Mokrohájska cesta 1, Karlova Ves · **69**
+
+## IQVIA (1)
+
+Haszno Score: **78**/100
+
+- [Senior Clinical Trials Regulatory Manager](https://haszno.com/hu/allasok/kulso/748557) – Bratislava · **78**
 
 ## KAMIMEDICAL, s.r.o. (1)
 

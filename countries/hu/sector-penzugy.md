@@ -663,9 +663,9 @@ Haszno Score: **67**/100
 
 ## Humanfield Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Kontroller](https://haszno.com/hu/allasok/kulso/572070) – Hungary · **75**
+- [Kontroller](https://haszno.com/hu/allasok/kulso/572070) – Hungary · **73**
 
 ## IcruitmenT (1)
 

@@ -1,69 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,351 open jobs · 1,243 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+3,335 open jobs · 1,239 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Veeva Systems (40)
-
-Haszno Score: **80**/100
-
-- [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/662285) – remote · **85**
-- [Consultant - Clinical Operations (Remote - Europe)](https://haszno.com/hu/allasok/kulso/654624) – remote · **80**
-- [Implementation Consultant - Software](https://haszno.com/hu/allasok/kulso/392009) – remote · **80**
-- [Implementation Consultant - Marketing &amp; Medical Software](https://haszno.com/hu/allasok/kulso/375007) – remote · **80**
-- [Consultant - Marketing Software](https://haszno.com/hu/allasok/kulso/351683) – remote · **80**
-- [Manager Data Extraction - OpenData EMEA](https://haszno.com/hu/allasok/kulso/351679) – remote · **82**
-- [Senior Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/351675) – remote · **80**
-- [Master Class - Business Consultant - Life Sciences Quality (Denmark)](https://haszno.com/hu/allasok/kulso/351673) – remote · **80**
-- [Master Class - Business Consultant - Life Sciences Commercial (France)](https://haszno.com/hu/allasok/kulso/351670) – remote · **80**
-- [Consultant - Marketing Software](https://haszno.com/hu/allasok/kulso/351666) – remote · **80**
-- [Proposal Manager - Europe](https://haszno.com/hu/allasok/kulso/351663) – remote · **80**
-- [Migration Consultant](https://haszno.com/hu/allasok/kulso/351662) – remote · **80**
-- [Master Class - Business Consultant - Life Sciences Quality (France)](https://haszno.com/hu/allasok/kulso/351658) – remote · **80**
-- [Senior Consultant - Architect](https://haszno.com/hu/allasok/kulso/351657) – remote · **80**
-- [Master Class - Business Consultant - Life Sciences R&amp;D (France)](https://haszno.com/hu/allasok/kulso/351655) – remote · **80**
-- [Product Expert - Clinical Operations](https://haszno.com/hu/allasok/kulso/351654) – remote · **80**
-- [Master Class - Business Consultant - Life Sciences Content (Spain)](https://haszno.com/hu/allasok/kulso/351653) – remote · **80**
-- [Master Class - Business Consultant - Life Sciences Analytics (Denmark)](https://haszno.com/hu/allasok/kulso/351650) – remote · **80**
-- [Lead Consultant / Project Manager - Quality Cloud](https://haszno.com/hu/allasok/kulso/351648) – remote · **80**
-- [Implementation Consultant RIM](https://haszno.com/hu/allasok/kulso/351646) – remote · **80**
-- [IT Consultant - System Analyst - Cloud CRM](https://haszno.com/hu/allasok/kulso/351644) – remote · **80**
-- [Solution Consultant - Veeva Safety](https://haszno.com/hu/allasok/kulso/351637) – remote · **80**
-- [Senior Implementation Consultant - Marketing &amp; Medical Software](https://haszno.com/hu/allasok/kulso/351635) – remote · **80**
-- [Senior Implementation Consultant - RIMS](https://haszno.com/hu/allasok/kulso/334868) – remote · **80**
-- [Product Expert – Veeva RIM Submissions, Archive, and Publishing](https://haszno.com/hu/allasok/kulso/334852) – remote · **80**
-- [Senior Consultant - Commercial Architecture](https://haszno.com/hu/allasok/kulso/334834) – remote · **80**
-- [Implementation Consultant - Commercial (Remote or Onsite)](https://haszno.com/hu/allasok/kulso/334832) – remote · **80**
-- [Master Class - Business Consultant - Life Sciences R&amp;D (Germany)](https://haszno.com/hu/allasok/kulso/334823) – remote · **80**
-- [Master Class - Business Consultant - Life Sciences R&amp;D (Denmark)](https://haszno.com/hu/allasok/kulso/324213) – remote · **80**
-- [IT Consultant - Solutions Architect - Cloud CRM](https://haszno.com/hu/allasok/kulso/324212) – remote · **80**
-- [Senior Consultant - Marketing Software](https://haszno.com/hu/allasok/kulso/324211) – remote · **80**
-- [Data Scientist - Analytics Business Consulting](https://haszno.com/hu/allasok/kulso/324210) – remote · **80**
-- [Senior Consultant - Medtech QMS Complaints](https://haszno.com/hu/allasok/kulso/324205) – remote · **80**
-- [Master Class - Business Consultant - Life Sciences Quality (Germany)](https://haszno.com/hu/allasok/kulso/324203) – remote · **80**
-- [Associate Consultant - Entry-Level Technology Consulting](https://haszno.com/hu/allasok/kulso/293839) – remote · **80**
-- [Master Class - Business Consultant - Life Sciences Consulting](https://haszno.com/hu/allasok/kulso/293832) – remote · **80**
-- [Product Expert - Vault Safety](https://haszno.com/hu/allasok/kulso/68303) – remote · **76**
-- [Customer Success Manager - Pharmacovigilance](https://haszno.com/hu/allasok/kulso/2610) – remote · **76**
-- [Customer Success Manager - Pharmacovigilance](https://haszno.com/hu/allasok/kulso/2479) – remote · **76**
-- [Account Partner - Veeva Basics (Existing Customers)](https://haszno.com/hu/allasok/kulso/2208) – remote · **76**
-
-## Vega (1)
-
-Haszno Score: **73**/100
-
-- [Regional Sales Manager, DACH](https://haszno.com/hu/allasok/kulso/657573) – remote · **73**
-
-## Velixo (1)
-
-Haszno Score: **72**/100
-
-- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/406636) – remote · **72**
 
 ## Velsera (1)
 
@@ -331,12 +274,12 @@ Haszno Score: **64**/100
 
 ## Wayflyer (4)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
 - [Senior Product Designer](https://haszno.com/hu/allasok/kulso/455433) – remote · **71**
-- [Backend Software Engineer](https://haszno.com/hu/allasok/kulso/438732) – remote · **67**
-- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/438731) – remote · **67**
-- [Frontend Software Engineer](https://haszno.com/hu/allasok/kulso/438730) – remote · **69**
+- [Backend Software Engineer](https://haszno.com/hu/allasok/kulso/438732) – remote · **64**
+- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/438731) – remote · **64**
+- [Frontend Software Engineer](https://haszno.com/hu/allasok/kulso/438730) – remote · **66**
 
 ## Wazo (1)
 

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 274 new in 24 h
+9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 270 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2916,7 +2916,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Recruiter](https://haszno.com/hu/allasok/kulso/738499) – United States · **70** · 🆕
+- [Recruiter](https://haszno.com/hu/allasok/kulso/738499) – United States · **70**
 
 ## Trident Seafoods Corporation (1)
 
@@ -4105,7 +4105,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/738496) – United States · **75** · 🆕
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/738496) – United States · **75**
 
 ## Verse (1)
 

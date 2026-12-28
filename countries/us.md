@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 274 new in 24 h
+9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 270 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (274)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (270)
 
 - [Junior Game Developer](https://haszno.com/hu/allasok/kulso/747587) – RealityJam – United States · **70** · 🆕
 - [Remote Registered Dietitian (1099) \| Training Provided \| Evenings &amp; Weekends](https://haszno.com/hu/allasok/kulso/747590) – Allara Health – United States · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Senior Director Regulatory Affairs, CMC](https://haszno.com/hu/allasok/kulso/747640) – BeiGene – United States · **77** · 🆕
 - [Principal Solutions Architect, AI](https://haszno.com/hu/allasok/kulso/747638) – Trend Micro – United States · **73** · 🆕
 - [Senior Financial Analyst - Strategic Finance](https://haszno.com/hu/allasok/kulso/747647) – Sphera – United States · **75** · 🆕
-- … 234 more, marked 🆕 in the company list (all parts)
+- … 230 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 

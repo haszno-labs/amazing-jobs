@@ -1,15 +1,14 @@
 # Austria – Ausztria
 
-348 open jobs · 50 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+348 open jobs · 50 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Pflichtpraktikant\:in Arbeitsfähigkeit &amp; Gesundheit](https://haszno.com/hu/allasok/kulso/747920) – ÖBB – Austria · **76** · 🆕
 - [Werkstudent\:in Central Support (19,25 Stunden/Woche)](https://haszno.com/hu/allasok/kulso/747917) – ÖBB – Austria · **76** · 🆕
 - [Studentische Aushilfe - Legal Servus Media](https://haszno.com/hu/allasok/kulso/747918) – Red Bull GmbH – Austria · **84** · 🆕
-- [Senior Solution Engineer – Simulation and 3D, Europe](https://haszno.com/hu/allasok/kulso/738494) – Blackshark.ai – Austria · **73** · 🆕
 
 ## A1 Telekom Austria (11)
 
@@ -72,7 +71,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Senior Solution Engineer – Simulation and 3D, Europe](https://haszno.com/hu/allasok/kulso/738494) – Austria · **73** · 🆕
+- [Senior Solution Engineer – Simulation and 3D, Europe](https://haszno.com/hu/allasok/kulso/738494) – Austria · **73**
 
 ## COSMO CONSULT (2)
 

@@ -55,9 +55,9 @@ Haszno Score: **88**/100
 
 ## Bardi Auto Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Mechatronikai technikus(Budapest)](https://haszno.com/hu/allasok/kulso/571940) – Budapest · **80**
+- [Mechatronikai technikus(Budapest)](https://haszno.com/hu/allasok/kulso/571940) – Budapest · **78**
 
 ## Bbox Solutions Kft. (1)
 

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,264 open jobs · 2,666 companies · Haszno Score 74/100 · 🆕 398 new in 24 h
+12,264 open jobs · 2,666 companies · Haszno Score 74/100 · 🆕 396 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -5719,8 +5719,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **76**/100
 
-- [Taxiförare sökes till Safaro Transport AB](https://haszno.com/hu/allasok/kulso/723831) – Göteborg · **76** · 🆕
-- [Taxiförare sökes Timanställning vid behov (Uber &amp; Bolt)](https://haszno.com/hu/allasok/kulso/723830) – Göteborg · **76** · 🆕
+- [Taxiförare sökes till Safaro Transport AB](https://haszno.com/hu/allasok/kulso/723831) – Göteborg · **76**
+- [Taxiförare sökes Timanställning vid behov (Uber &amp; Bolt)](https://haszno.com/hu/allasok/kulso/723830) – Göteborg · **76**
 
 ## Safemind (1)
 

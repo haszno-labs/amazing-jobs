@@ -1,21 +1,21 @@
 # Slovakia – Szlovákia
 
-10,313 open jobs · 3,569 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+10,321 open jobs · 3,571 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,351)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,335)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,439 | 2 |
+| [Bratislava](sk/city-bratislava.md) | 2,445 | 4 |
 | [Košice](sk/city-kosice.md) | 518 | 1 |
 | [Nitra](sk/city-nitra.md) | 354 |  |
 | [Trnava](sk/city-trnava.md) | 272 |  |
-| [Žilina](sk/city-zilina.md) | 256 |  |
+| [Žilina](sk/city-zilina.md) | 257 |  |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 183 |  |
 | [Prešov](sk/city-presov.md) | 182 |  |
 | [Trenčín](sk/city-trencin.md) | 148 |  |
@@ -103,7 +103,7 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Zavar](sk/city-zavar.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,647 |  |
+| [Other places – Többi település](sk/city-other.md) | 1,648 | 1 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 382 |  |
 
 ## By sector – Szakterület szerint
@@ -114,27 +114,30 @@
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,542 | 1 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,065 | 2 |
 | [Marketing](sk/sector-marketing.md) | 847 |  |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 714 |  |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 715 |  |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 530 |  |
-| [IT](sk/sector-it.md) | 525 | 1 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 472 |  |
+| [IT](sk/sector-it.md) | 527 | 2 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 475 | 2 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 463 |  |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 286 |  |
-| [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 241 |  |
+| [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 242 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 142 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 123 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 114 |  |
 | [AI – MI](sk/sector-ai.md) | 59 |  |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 46 |  |
 | [Translation – Fordítás](sk/sector-forditas.md) | 36 |  |
-| [Education – Oktatás](sk/sector-oktatas.md) | 30 |  |
+| [Education – Oktatás](sk/sector-oktatas.md) | 31 |  |
 | [Legal – Jog](sk/sector-jog.md) | 29 |  |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 26 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
+- [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
+- [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **82** · 🆕
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – AUTO EXTRA – Zlaté Moravce · **71** · 🆕
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Canonical – Košice · remote · **81** · 🆕

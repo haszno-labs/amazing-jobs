@@ -1,18 +1,14 @@
 # Australia – Ausztrália
 
-103 open jobs · 64 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+103 open jobs · 64 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Radiologist - Remote Reporting](https://haszno.com/hu/allasok/kulso/747628) – I-MED Radiology – Australia · **70** · 🆕
 - [Minecraft Blockbuster Animator](https://haszno.com/hu/allasok/kulso/747770) – Spawnpoint Media – Australia · **70** · 🆕
 - [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Halter – Australia · remote · **78** · 🆕
-- [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Halter – Australia · remote · **76** · 🆕
-- [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Jamf – Australia · remote · **78** · 🆕
-- [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Halter – Australia · remote · **78** · 🆕
-- [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/737408) – Precision Medicine Group – Australia · remote · **83** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -199,8 +195,8 @@ Haszno Score: **81**/100
 Haszno Score: **77**/100
 
 - [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Australia · remote · **78** · 🆕
-- [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Australia · remote · **78** · 🆕
-- [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Australia · remote · **76** · 🆕
+- [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Australia · remote · **78**
+- [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Australia · remote · **76**
 - [Territory Manager (Charleville)](https://haszno.com/hu/allasok/kulso/696341) – Australia · remote · **76**
 - [Territory Manager (Bundaberg)](https://haszno.com/hu/allasok/kulso/696340) – Australia · remote · **76**
 - [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Australia · remote · **76**
@@ -242,7 +238,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Australia · remote · **78** · 🆕
+- [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Australia · remote · **78**
 - [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Australia · remote · **78**
 - [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Australia · remote · **73**
 
@@ -308,7 +304,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **83**/100
 
-- [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/737408) – Australia · remote · **83** · 🆕
+- [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/737408) – Australia · remote · **83**
 
 ## Scale-X Solutions (2)
 

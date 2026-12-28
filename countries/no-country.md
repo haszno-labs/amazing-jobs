@@ -1,11 +1,13 @@
 # Country not given – Ország nincs megadva
 
-1,687 open jobs · 710 companies · Haszno Score 74/100 · 🆕 63 new in 24 h
+1,690 open jobs · 711 companies · Haszno Score 74/100 · 🆕 62 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (63)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (62)
 
+- [Senior Lead Software Engineer - Python - AI/LLM](https://haszno.com/hu/allasok/kulso/749084) – JPMorganChase – Plano, TX · **78** · 🆕
+- [Senior Software Engineer – AI &amp; Agentic Engineering](https://haszno.com/hu/allasok/kulso/749082) – The Hartford India – Greater Hyderabad Area · **73** · 🆕
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/746858) – Deloitte – Denver, CO · **78** · 🆕
 - [AI Reimagination Engineer](https://haszno.com/hu/allasok/kulso/745507) – Micron Technology – Boise, ID · **77** · 🆕
 - [Global Communications Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/747380) – BMZ Battery Solutions GmbH – Karlstein am Main · **88** · 🆕
@@ -30,7 +32,7 @@
 - [Video Editor &amp; Social Media Specialist (LK)](https://haszno.com/hu/allasok/kulso/747774) – Unique Genius – Sri Lanka · **70** · 🆕
 - [Senior AI/ML Engineer - Agentic AI](https://haszno.com/hu/allasok/kulso/743710) – SAP – Newport Beach, CA · **80** · 🆕
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/743709) – Deloitte – Denver, CO · **78** · 🆕
-- [Lead Software Engineer, AI](https://haszno.com/hu/allasok/kulso/743124) – Thomson Reuters – Eagan, MN · **76** · 🆕
+- [Lead Software Engineer, AI](https://haszno.com/hu/allasok/kulso/743124) – Thomson Reuters – Eagan, MN · **78** · 🆕
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/743123) – Deloitte – Miami, FL · **78** · 🆕
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/742222) – Deloitte – Greater Sacramento · **78** · 🆕
 - [Forward Deployed Engineer – SAP (f/m/d)](https://haszno.com/hu/allasok/kulso/747414) – Qorelo – Berlin, with travel across DACH · **76** · 🆕
@@ -44,9 +46,7 @@
 - [B2B Meta Ads &amp; Creative Lead](https://haszno.com/hu/allasok/kulso/742935) – Scalify – Moldova, Ukraine · **73** · 🆕
 - [Business Development Representative - ANZ (AU)](https://haszno.com/hu/allasok/kulso/738320) – The Descartes – Australia, New Zealand · **70** · 🆕
 - [Management Associate (m/w/d)](https://haszno.com/hu/allasok/kulso/738167) – Dr. Borsche GmbH – Hagen · **79** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738334) – Mindrift – Antigua and Barbuda · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738335) – Mindrift – Jamaica · **77** · 🆕
-- … 23 more, marked 🆕 in the company list (all parts)
+- … 22 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -850,10 +850,10 @@ Haszno Score: **88**/100
 
 ## Canonical (4)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
 - [Manager of Enterprise Open Source Sales Team](https://haszno.com/hu/allasok/kulso/619578) – Belize City, Belize · **75**
-- [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://haszno.com/hu/allasok/kulso/510875) – Home based - Worldwide · remote · **92**
+- [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://haszno.com/hu/allasok/kulso/510875) – Home based - Worldwide · remote · **96**
 - [Golang Engineering Manager, Commercial Systems](https://haszno.com/hu/allasok/kulso/509141) – Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Bur · **73**
 - [Senior Site Reliability Engineer - Public Cloud](https://haszno.com/hu/allasok/kulso/415612) – Home Based - Americas; Home based - EMEA · remote · **89**
 
@@ -1762,10 +1762,11 @@ Haszno Score: **68**/100
 
 - [Performance Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/592909) – Fischen · **68**
 
-## EY (4)
+## EY (5)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
+- [Senior Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/749076) · **68**
 - [Attorney - Independent Contractor - U.S Business Immigration - Remote from U.S o](https://haszno.com/hu/allasok/kulso/747659) – Canada, United States · **77** · 🆕
 - [Software Engineer (AI Agentic Solutions) - Finance transformation - EY Mauritius](https://haszno.com/hu/allasok/kulso/676291) – Ébène, Moka, Mauritius · **80**
 - [Service Delivery Center-AI Developer-Senior](https://haszno.com/hu/allasok/kulso/673606) – Dallas, TX · **80**
@@ -2411,12 +2412,13 @@ Haszno Score: **79**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/645275) – Amman, Jordan · **79**
 
-## JPMorganChase (2)
+## JPMorganChase (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Software Engineer III-Gen AI/RAG/Python](https://haszno.com/hu/allasok/kulso/719252) – Jersey City, NJ · **76**
-- [Lead Machine Learning Engineer - Generative AI and Agent Platforms](https://haszno.com/hu/allasok/kulso/605754) – Jersey City, NJ · **71**
+- [Senior Lead Software Engineer - Python - AI/LLM](https://haszno.com/hu/allasok/kulso/749084) – Plano, TX · **78** · 🆕
+- [Software Engineer III-Gen AI/RAG/Python](https://haszno.com/hu/allasok/kulso/719252) – Jersey City, NJ · **78**
+- [Lead Machine Learning Engineer - Generative AI and Agent Platforms](https://haszno.com/hu/allasok/kulso/605754) – Jersey City, NJ · **73**
 
 ## JustMarkets (9)
 
@@ -2786,7 +2788,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **70**/100
 
-- [Performance Marketing Specialist – Therapists &amp; Coaches](https://haszno.com/hu/allasok/kulso/738512) – Australia, Canada, United Kingdom, United States · **70** · 🆕
+- [Performance Marketing Specialist – Therapists &amp; Coaches](https://haszno.com/hu/allasok/kulso/738512) – Australia, Canada, United Kingdom, United States · **70**
 
 ## Mark43 (1)
 
@@ -2871,11 +2873,11 @@ Haszno Score: **87**/100
 
 ## Metrea (3)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [First Officer DHC-8](https://haszno.com/hu/allasok/kulso/600294) – Remote - EMEA · **80**
-- [DCH-8 Captain](https://haszno.com/hu/allasok/kulso/600293) – Remote - EMEA · **87**
-- [Captain DHC-8](https://haszno.com/hu/allasok/kulso/600292) – Remote - EMEA · **80**
+- [First Officer DHC-8](https://haszno.com/hu/allasok/kulso/600294) – Remote - EMEA · **82**
+- [DCH-8 Captain](https://haszno.com/hu/allasok/kulso/600293) – Remote - EMEA · **89**
+- [Captain DHC-8](https://haszno.com/hu/allasok/kulso/600292) – Remote - EMEA · **82**
 
 ## mewssystems (2)
 
@@ -2901,8 +2903,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738500) – Guatemala · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738497) – Costa Rica · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738500) – Guatemala · **77**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738497) – Costa Rica · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738484) – Dominican Republic · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738477) – Belize · **77** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738464) – Panama · **77** · 🆕
@@ -4005,7 +4007,7 @@ Haszno Score: **64**/100
 - [Technologist &amp; AD Project Leader X-Ray Components](https://haszno.com/hu/allasok/kulso/608850) · **68**
 - [Internship System Test Automation](https://haszno.com/hu/allasok/kulso/608843) · **62**
 - [Intern](https://haszno.com/hu/allasok/kulso/608841) · **57**
-- [Supply Chain Quality Engineer](https://haszno.com/hu/allasok/kulso/574518) · **68**
+- [Supply Chain Quality Engineer](https://haszno.com/hu/allasok/kulso/574518) · **66**
 - [Grooming &amp; Beauty Consumer Experience &amp; Innovation Leader](https://haszno.com/hu/allasok/kulso/557331) · **66**
 - [Internship\: Global Health Economics, Market Access &amp;…](https://haszno.com/hu/allasok/kulso/557327) · **64**
 - [Quality Compliance Specialist](https://haszno.com/hu/allasok/kulso/557326) · **64**
@@ -4187,9 +4189,9 @@ Haszno Score: **60**/100
 
 ## Skaylink (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior Security Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/573184) – Garching bei München, Bayern · **71**
+- [Senior Security Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/573184) – Garching bei München, Bayern · **69**
 
 ## Skdse (1)
 
@@ -4748,6 +4750,12 @@ Haszno Score: **75**/100
 
 - [Contract Manager](https://haszno.com/hu/allasok/kulso/516883) – Munich, Germany or Bordeaux, France · **75**
 
+## The Hartford India (1)
+
+Haszno Score: **73**/100
+
+- [Senior Software Engineer – AI &amp; Agentic Engineering](https://haszno.com/hu/allasok/kulso/749082) – Greater Hyderabad Area · **73** · 🆕
+
 ## The Studio (1)
 
 Haszno Score: **75**/100
@@ -4774,10 +4782,10 @@ Haszno Score: **60**/100
 
 ## Thomson Reuters (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Lead Software Engineer, AI](https://haszno.com/hu/allasok/kulso/743124) – Eagan, MN · **76** · 🆕
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/728428) – Ann Arbor, MI · **78**
+- [Lead Software Engineer, AI](https://haszno.com/hu/allasok/kulso/743124) – Eagan, MN · **78** · 🆕
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/728428) – Ann Arbor, MI · **80**
 
 ## Thorit (1)
 

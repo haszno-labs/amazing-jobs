@@ -1600,10 +1600,10 @@ Haszno Score: **73**/100
 
 ## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **67**/100
 
 - [Pekár/ka pre Tesco Malacky (Ref. č.\: 4025)](https://haszno.com/hu/allasok/kulso/557515) – Malacky · **70**
-- [PEKÁR/KA pre Tesco Malacky](https://haszno.com/hu/allasok/kulso/504570) – Malacky · **61**
+- [PEKÁR/KA pre Tesco Malacky](https://haszno.com/hu/allasok/kulso/504570) – Malacky · **63**
 
 ## TESEC, s.r.o. (1)
 

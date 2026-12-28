@@ -112,9 +112,9 @@ Haszno Score: **70**/100
 
 ## Lpp Hungary Kft. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **83**
+- [Commercial (Visual Merchandiser) Szeged RESERVED](https://haszno.com/hu/allasok/kulso/572032) – Szeged · **81**
 - [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **81**
 
 ## Magyarországi Kis- és Középvállalkozások Egyesülete (1)
@@ -171,9 +171,9 @@ Haszno Score: **87**/100
 
 ## Mvm Demasz Aramhalozati Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Üzemirányító - Szeged](https://haszno.com/hu/allasok/kulso/434504) – Szeged · **81**
+- [Üzemirányító - Szeged](https://haszno.com/hu/allasok/kulso/434504) – Szeged · **78**
 
 ## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
 

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 274 new in 24 h
+9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 270 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1030,7 +1030,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **77**/100
 
-- [Animation Performance Consultant - Expert](https://haszno.com/hu/allasok/kulso/738501) – United States · **77** · 🆕
+- [Animation Performance Consultant - Expert](https://haszno.com/hu/allasok/kulso/738501) – United States · **77**
 
 ## Mercury (4)
 
@@ -1172,9 +1172,9 @@ Haszno Score: **74**/100
 
 ## Metrea (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Airborne Sensor Operator (ASO), Aerial Firefighting Operations](https://haszno.com/hu/allasok/kulso/569165) – United States · **66**
+- [Airborne Sensor Operator (ASO), Aerial Firefighting Operations](https://haszno.com/hu/allasok/kulso/569165) – United States · **68**
 
 ## Metro Grounds Management, LLC (1)
 
@@ -4011,7 +4011,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Event Manager, Webinars and Conferences](https://haszno.com/hu/allasok/kulso/738492) – United States · **73** · 🆕
+- [Event Manager, Webinars and Conferences](https://haszno.com/hu/allasok/kulso/738492) – United States · **73**
 - [Enterprise Account Executive, Expansion](https://haszno.com/hu/allasok/kulso/738433) – United States · **73** · 🆕
 - [Account Executive, Enterprise](https://haszno.com/hu/allasok/kulso/689693) – United States · **73**
 - [Account Executive, Mid-Market](https://haszno.com/hu/allasok/kulso/689692) – United States · **73**
@@ -11902,9 +11902,9 @@ Haszno Score: **68**/100
 
 ## Sprinto (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Commercial SDR - US](https://haszno.com/hu/allasok/kulso/647843) – United States · **77**
+- [Commercial SDR - US](https://haszno.com/hu/allasok/kulso/647843) – United States · **80**
 
 ## SprintRay (2)
 

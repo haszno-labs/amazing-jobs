@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-451 open jobs · 267 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+444 open jobs · 263 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -61,14 +61,13 @@ Haszno Score: **78**/100
 
 - [Belső értékesítő](https://haszno.com/hu/allasok/kulso/515975) – Vecsés · **78**
 
-## ALDI (4)
+## ALDI (3)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Bolti eladó (Kiskunhalas)](https://haszno.com/hu/allasok/kulso/635319) – Kiskunhalas · **84**
 - [Bolti eladó (Szentes)](https://haszno.com/hu/allasok/kulso/635317) – Szentes · **79**
 - [Bolti eladó (Budapest)](https://haszno.com/hu/allasok/kulso/592757) – Budapest · **77**
-- [Bolti eladó (Pápa)](https://haszno.com/hu/allasok/kulso/497706) – Pápa · **72**
 
 ## Alfa Laval (1)
 
@@ -299,12 +298,6 @@ Haszno Score: **75**/100
 
 - [Üzletfejlesztési képviselő - Kiskereskedelem - Budapest](https://haszno.com/hu/allasok/kulso/300219) – Budapest · **75**
 
-## Coca-Cola HBC (1)
-
-Haszno Score: **64**/100
-
-- [Üzletfejlesztési képviselő - Dél-Dunántúli régió - HoReCa](https://haszno.com/hu/allasok/kulso/490354) – Hungary · **64**
-
 ## Colibri Kft. (1)
 
 Haszno Score: **65**/100
@@ -531,12 +524,6 @@ Haszno Score: **80**/100
 
 - [Field Sales Representative](https://haszno.com/hu/allasok/kulso/641740) – Budapest · **80**
 
-## Esense (1)
-
-Haszno Score: **59**/100
-
-- [Bejövő hívást fogadó értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/497716) – Hungary · **59**
-
 ## Eurofins (1)
 
 Haszno Score: **86**/100
@@ -691,12 +678,6 @@ Haszno Score: **78**/100
 
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/524249) – Budapest · **78**
 
-## HÁDA (1)
-
-Haszno Score: **59**/100
-
-- [Ruházati eladó-pénztáros](https://haszno.com/hu/allasok/kulso/497708) – Hungary · **59**
-
 ## Helo Kft. (1)
 
 Haszno Score: **78**/100
@@ -761,9 +742,9 @@ Haszno Score: **61**/100
 
 ## Humanfield Kft. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Area Sales Manager (Nyugat-Magyarország)](https://haszno.com/hu/allasok/kulso/571969) – Hungary · **75**
+- [Area Sales Manager (Nyugat-Magyarország)](https://haszno.com/hu/allasok/kulso/571969) – Hungary · **73**
 - [Területi képviselő (Dunántúl)](https://haszno.com/hu/allasok/kulso/185695) – Hungary · **66**
 
 ## Hustler Marketing (1)
@@ -956,9 +937,9 @@ Haszno Score: **78**/100
 
 - [KÖKI Könyvesbolti eladó határozott időre](https://haszno.com/hu/allasok/kulso/592758) – Budapest · **78**
 
-## Lidl (18)
+## Lidl (17)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
 - [2. Üzletvezető-helyettes - Barcs, Erkel F. utca 2. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/659322) – Barcs · **82**
 - [Bolti dolgozó - Keszthely, Tapolcai u. 45/a. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644711) – Keszthely · **82**
@@ -977,7 +958,6 @@ Haszno Score: **82**/100
 - [Bolti dolgozó - Budapest XVII. Pesti út 2. (8,7,6,5,4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644058) – Budapest · **84**
 - [Bolti dolgozó- Budapest XVII.ker, Pesti út 237/H (8,6,5,4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644057) – Budapest · **84**
 - [Bolti dolgozó- Kistarcsa, Szabadság útja 60. (8,6,5,4 órás munkaidő](https://haszno.com/hu/allasok/kulso/644056) – Kistarcsa · **84**
-- [Bolti dolgozó - Hajdúszoboszló, Dózsa György út 62. (6,4 órás munkarend)](https://haszno.com/hu/allasok/kulso/497707) – Hajdúszoboszló · **72**
 
 ## Lpp Hungary Kft. (6)
 
@@ -1502,13 +1482,12 @@ Haszno Score: **79**/100
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516025) – Tata · **78**
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/499282) – Veszprém · **78**
 
-## Shell Pécs Zsolnay Vilmos utca 4. (3)
+## Shell Pécs Zsolnay Vilmos utca 4. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **75**/100
 
 - [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/737580) – Pécs · **78**
 - [Eladói munkalehetőség benzinkúton](https://haszno.com/hu/allasok/kulso/567327) – Szigetvár · **71**
-- [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/471145) – Hungary · **58**
 
 ## Shiwaforce (1)
 
@@ -1596,12 +1575,6 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [E-commerce Operations Manager](https://haszno.com/hu/allasok/kulso/524174) – Budapest · **73**
-
-## Tabak Team Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Dohánybolti eladó - Oroszlány](https://haszno.com/hu/allasok/kulso/497709) – Oroszlány · **73**
 
 ## Tech People Hungary Kft. (1)
 
