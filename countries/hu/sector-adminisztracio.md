@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-340 open jobs · 240 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+341 open jobs · 240 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,6 +8,7 @@
 
 - [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/750333) – Civil Rendszertechnika Kft. – Budapest · **83** · 🆕
 - [HR Operations Analyst](https://haszno.com/hu/allasok/kulso/750152) – Msci Kft. – Hungary · **77** · 🆕
+- [Adminisztratív asszisztens](https://haszno.com/hu/allasok/kulso/755394) – Mind-Diák Iskolaszövetkezet – Budapest VI. · **79** · 🆕
 - [Munkaügyi ügyintéző](https://haszno.com/hu/allasok/kulso/754786) – Bischitz Johanna – Budapest · **77** · 🆕
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/753832) – Mind-Diák Iskolaszövetkezet – Békéscsaba · **84** · 🆕
 - [Adminisztrátor](https://haszno.com/hu/allasok/kulso/753829) – Mind-Diák Iskolaszövetkezet – Magyarország · **77** · 🆕
@@ -16,7 +17,6 @@
 - [Vámügyintéző](https://haszno.com/hu/allasok/kulso/741088) – Pepco Hungary Kft. – Gyál · **88** · 🆕
 - [Titkárságvezető](https://haszno.com/hu/allasok/kulso/741061) – Waberer S International Nyrt. – Budapest · **78** · 🆕
 - [Adminisztrátor](https://haszno.com/hu/allasok/kulso/741062) – Duna Aszfalt Zrt. – Tiszakecske · **83** · 🆕
-- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/741137) – Euronics Vorosko Kft. – Veszprém · **81** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -298,9 +298,9 @@ Haszno Score: **67**/100
 
 ## Coloplast Hungary Kft. Tatabanya (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [HR specialista](https://haszno.com/hu/allasok/kulso/589215) – Tatabánya · **78**
+- [HR specialista](https://haszno.com/hu/allasok/kulso/589215) – Tatabánya · **76**
 
 ## Computacenter Services Kft. (1)
 
@@ -453,7 +453,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **81**/100
 
-- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/741137) – Veszprém · **81** · 🆕
+- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/741137) – Veszprém · **81**
 
 ## Europe Tanacsado Kft. (2)
 
@@ -538,9 +538,9 @@ Haszno Score: **78**/100
 
 ## Foxpost Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Recruitment Specialist (Blue-Collar)](https://haszno.com/hu/allasok/kulso/589216) – Budapest · **80**
+- [Recruitment Specialist (Blue-Collar)](https://haszno.com/hu/allasok/kulso/589216) – Budapest · **78**
 
 ## Fusion Consulting (1)
 
@@ -943,10 +943,11 @@ Haszno Score: **71**/100
 
 - [Talent acquisition partner](https://haszno.com/hu/allasok/kulso/483563) – Hungary · remote · **71**
 
-## Mind-Diák Iskolaszövetkezet (36)
+## Mind-Diák Iskolaszövetkezet (37)
 
 Haszno Score: **81**/100
 
+- [Adminisztratív asszisztens](https://haszno.com/hu/allasok/kulso/755394) – Budapest VI. · **79** · 🆕
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/753832) – Békéscsaba · **84** · 🆕
 - [Adminisztrátor](https://haszno.com/hu/allasok/kulso/753829) – Magyarország · **77** · 🆕
 - [Adminisztrátor könyvelési területen – Budapest XIII.](https://haszno.com/hu/allasok/kulso/709971) – Budapest XIII. kerület · **85**

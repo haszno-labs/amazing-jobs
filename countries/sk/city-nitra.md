@@ -1,11 +1,15 @@
 # Nitra · Slovakia – Szlovákia
 
-358 open jobs · 186 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+362 open jobs · 186 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Vodič/ka vo výrobe s W1 v Nitre na 2 zmeny s platom aj 1537 EUR. Nástup od januára 2027](https://haszno.com/hu/allasok/kulso/755465) – PROPLUSCO spol. s r. o. – Nitra · **78** · 🆕
+- [Operátor/ka do zvarovne v Nitre s nástupom od nového roka na tri zmeny. Mzda aj 1550 EUR.](https://haszno.com/hu/allasok/kulso/755463) – PROPLUSCO spol. s r. o. – Nitra · **78** · 🆕
+- [Nový rok 2027 v novej práci\: Operátor/ka výroby v Nitre (Zárobok až 1 430 €!)](https://haszno.com/hu/allasok/kulso/755457) – INDEX NOSLUŠ s.r.o. – Nitra · **84** · 🆕
+- [Brigádnik vo výrobe v Nitre](https://haszno.com/hu/allasok/kulso/755456) – INDEX NOSLUŠ s.r.o. – Nitra · **80** · 🆕
 - [Kontrolór, kontrolórka výkonov na cestách I. II. a III.triedy](https://haszno.com/hu/allasok/kulso/753866) – Regionálna správa a údržba ciest Nitra a.s. – Štúrova 147, Mlynárce, Nitra · **77** · 🆕
 - [Sanitár/ka na kardiologickom oddelení](https://haszno.com/hu/allasok/kulso/752485) – KARDIOCENTRUM NITRA s.r.o. – Nitra · **79** · 🆕
 
@@ -486,10 +490,12 @@ Haszno Score: **79**/100
 
 - [Farmaceut/Farmaceutka - Nitra](https://haszno.com/hu/allasok/kulso/639172) – Nitra · **79**
 
-## INDEX NOSLUŠ s.r.o. (9)
+## INDEX NOSLUŠ s.r.o. (11)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Nový rok 2027 v novej práci\: Operátor/ka výroby v Nitre (Zárobok až 1 430 €!)](https://haszno.com/hu/allasok/kulso/755457) – Nitra · **84** · 🆕
+- [Brigádnik vo výrobe v Nitre](https://haszno.com/hu/allasok/kulso/755456) – Nitra · **80** · 🆕
 - [Pridaj sa do tímu skladníkov s VZV v Nitre - stabilná práca!](https://haszno.com/hu/allasok/kulso/733881) – Novozámocká 185A, Dolné Krškany, Nitra · **82**
 - [Hľadáme šikovných skladníkov závodu v Nitre - 3 zmeny, víkendy voľné!](https://haszno.com/hu/allasok/kulso/608722) – Novozámocká 185A, Dolné Krškany, Nitra · **82**
 - [Production operator - component assembly - with secured accommodation](https://haszno.com/hu/allasok/kulso/591005) – Nitra · **77**
@@ -962,10 +968,12 @@ Haszno Score: **80**/100
 - [Hľadáme asistenta / asistentku do našej spoločnosti](https://haszno.com/hu/allasok/kulso/567190) – Nitra · **79**
 - [Skúšobný technik /Overovač tachografov](https://haszno.com/hu/allasok/kulso/566283) – Nitra · **80**
 
-## PROPLUSCO spol. s r. o. (4)
+## PROPLUSCO spol. s r. o. (6)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Vodič/ka vo výrobe s W1 v Nitre na 2 zmeny s platom aj 1537 EUR. Nástup od januára 2027](https://haszno.com/hu/allasok/kulso/755465) – Nitra · **78** · 🆕
+- [Operátor/ka do zvarovne v Nitre s nástupom od nového roka na tri zmeny. Mzda aj 1550 EUR.](https://haszno.com/hu/allasok/kulso/755463) – Nitra · **78** · 🆕
 - [Technická obsluha výrobných zariadení v Nitre. Mzda aj 2000 EUR a ďalšie benefity.](https://haszno.com/hu/allasok/kulso/636621) – Nitra · **78**
 - [Operátor/ka do zvarovne v Nitre s nástupom od nového roka na tri zmeny. Mzda aj 1550 EUR.](https://haszno.com/hu/allasok/kulso/587215) – Nitra · **73**
 - [Vodič/ka vo výrobe s W1 v Nitre na 2 zmeny s platom aj 1537 EUR. Nástup od januára 2027](https://haszno.com/hu/allasok/kulso/587207) – Nitra · **73**
@@ -1221,9 +1229,9 @@ Haszno Score: **62**/100
 
 ## Uti s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Riaditeľ/ka výrobného úseku](https://haszno.com/hu/allasok/kulso/584427) – Nitra · **75**
+- [Riaditeľ/ka výrobného úseku](https://haszno.com/hu/allasok/kulso/584427) – Nitra · **78**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

@@ -1,6 +1,6 @@
 # Israel – Izrael
 
-16 open jobs · 12 companies · Haszno Score 72/100
+16 open jobs · 12 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,9 +21,9 @@ Haszno Score: **73**/100
 
 ## Instacart (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Senior Engineering Manager, CV Platform](https://haszno.com/hu/allasok/kulso/491982) – Israel · remote · **71**
+- [Senior Engineering Manager, CV Platform](https://haszno.com/hu/allasok/kulso/491982) – Israel · remote · **66**
 
 ## LightForce (1)
 

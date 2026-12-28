@@ -1353,10 +1353,11 @@ Haszno Score: **79**/100
 - [Kuchár-ka](https://haszno.com/hu/allasok/kulso/753897) – Námestie osloboditeľov, Košice · **78** · 🆕
 - [Čašník](https://haszno.com/hu/allasok/kulso/753872) – Námestie osloboditeľov, Košice · **80** · 🆕
 
-## ANDRITZ Slovakia s.r.o. (14)
+## ANDRITZ Slovakia s.r.o. (15)
 
 Haszno Score: **81**/100
 
+- [Project Engineer for Excitation Projects (m/f)](https://haszno.com/hu/allasok/kulso/755462) – Spišská Nová Ves · **90** · 🆕
 - [Zvárač CO2/TIG (m/ž)](https://haszno.com/hu/allasok/kulso/697578) – Humenné · **86**
 - [Zvárač CO2/TIG (m/ž) - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/697577) – Spišská Nová Ves · **86**
 - [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/592276) – Trenčiansky kraj · **77**
@@ -1435,10 +1436,10 @@ Haszno Score: **69**/100
 
 ## ANTIK Telecom s.r.o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
 - [Obchodný zástupca pre kamerové systémy](https://haszno.com/hu/allasok/kulso/582025) – Čárskeho, Košice · **72**
-- [Servisný technik pre inovatívne technológie](https://haszno.com/hu/allasok/kulso/581955) – Košice · **70**
+- [Servisný technik pre inovatívne technológie](https://haszno.com/hu/allasok/kulso/581955) – Košice · **75**
 
 ## Apertia Tech s.ro. (1)
 
@@ -1565,10 +1566,10 @@ Haszno Score: **64**/100
 
 ## ARBET - WORKS, s. r. o. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **65**/100
 
-- [Stavebný technik/čka - Asistent/ka stavbyvedúceho](https://haszno.com/hu/allasok/kulso/609209) – Žilinský kraj, Trnavský kraj, Prešovský kraj · **60**
-- [Projektový/a manažér/ka pre developerské projekty](https://haszno.com/hu/allasok/kulso/609208) – Dolný Kubín · **60**
+- [Stavebný technik/čka - Asistent/ka stavbyvedúceho](https://haszno.com/hu/allasok/kulso/609209) – Žilinský kraj, Trnavský kraj, Prešovský kraj · **65**
+- [Projektový/a manažér/ka pre developerské projekty](https://haszno.com/hu/allasok/kulso/609208) – Dolný Kubín · **65**
 
 ## Arch Telecom (1)
 
@@ -2559,6 +2560,12 @@ Haszno Score: **77**/100
 - [Hľadáme recepčnú do nášho tímu](https://haszno.com/hu/allasok/kulso/588404) – Farského, Petržalka · **77**
 - [Hľadáme lekára dermatológa alebo chirurga do novej privátnej kliniky](https://haszno.com/hu/allasok/kulso/585687) – Bratislava · **77**
 
+## Barbora Birošová (1)
+
+Haszno Score: **71**/100
+
+- [Obchodný/á manažér/ka / Team Leader](https://haszno.com/hu/allasok/kulso/755451) – Slovakia · remote · **71** · 🆕
+
 ## Barco Slovakia, s.r.o. (1)
 
 Haszno Score: **79**/100
@@ -3076,10 +3083,11 @@ Haszno Score: **66**/100
 
 - [Upratovač/upratovačka](https://haszno.com/hu/allasok/kulso/579222) – Haanova 28, Petržalka · **66**
 
-## BILLA s.r.o. (94)
+## BILLA s.r.o. (95)
 
 Haszno Score: **78**/100
 
+- [Zástupca vedúceho predajne senior (ž/m)- Prešov](https://haszno.com/hu/allasok/kulso/755472) – Prešov · **84** · 🆕
 - [Špecialista oddelenia (m/ž) - Myjava](https://haszno.com/hu/allasok/kulso/641134) – Myjava · **84**
 - [Špecialista oddelenia (ž/m) - Senica](https://haszno.com/hu/allasok/kulso/641132) – Senica · **84**
 - [Špecialista oddelenia (ž/m) - Štúrovo](https://haszno.com/hu/allasok/kulso/640588) – Štúrovo · **84**
@@ -7305,15 +7313,3 @@ Haszno Score: **66**/100
 Haszno Score: **77**/100
 
 - [Projektant/ka elektro](https://haszno.com/hu/allasok/kulso/564288) – Bystrická cesta 5646, Ružomberok · **77**
-
-## Energetická Agentúra Smart Regiónu PSK (1)
-
-Haszno Score: **66**/100
-
-- [Revízny technik / revízna technička plynových a tlakových zariadení](https://haszno.com/hu/allasok/kulso/588503) – Prešovský kraj · **66**
-
-## Energie2, a.s. (1)
-
-Haszno Score: **64**/100
-
-- [Manager B2B](https://haszno.com/hu/allasok/kulso/587181) – Slovakia · **64**

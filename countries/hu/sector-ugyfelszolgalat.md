@@ -28,13 +28,13 @@ Haszno Score: **70**/100
 
 ## AetherCore (5)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [French Service Desk Analyst Work from Home in Hungary!](https://haszno.com/hu/allasok/kulso/293848) – Hungary · remote · **73**
-- [Customer Care Specialist (Dutch), Hungary](https://haszno.com/hu/allasok/kulso/283353) – Hungary · remote · **77**
-- [Customer Care Specialist (German), Hungary](https://haszno.com/hu/allasok/kulso/283343) – Hungary · remote · **75**
-- [Customer Care Specialist (French), Hungary](https://haszno.com/hu/allasok/kulso/279967) – Hungary · remote · **75**
-- [Hungarian Speaker customer support agent FULL REMOTE freelance](https://haszno.com/hu/allasok/kulso/203737) – Hungary · remote · **73**
+- [French Service Desk Analyst Work from Home in Hungary!](https://haszno.com/hu/allasok/kulso/293848) – Hungary · remote · **76**
+- [Customer Care Specialist (Dutch), Hungary](https://haszno.com/hu/allasok/kulso/283353) – Hungary · remote · **80**
+- [Customer Care Specialist (German), Hungary](https://haszno.com/hu/allasok/kulso/283343) – Hungary · remote · **78**
+- [Customer Care Specialist (French), Hungary](https://haszno.com/hu/allasok/kulso/279967) – Hungary · remote · **78**
+- [Hungarian Speaker customer support agent FULL REMOTE freelance](https://haszno.com/hu/allasok/kulso/203737) – Hungary · remote · **76**
 
 ## Alarm Trade Kft. (1)
 

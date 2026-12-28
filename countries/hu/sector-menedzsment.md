@@ -1,11 +1,13 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-581 open jobs · 363 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+585 open jobs · 366 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/755447) – Empiric – Budapest · remote · **73** · 🆕
+- [Biztonsági és reziliencia vezető](https://haszno.com/hu/allasok/kulso/755445) – UNIQA Biztosító – Budapest · **76** · 🆕
 - [Group Explosives Operations Manager](https://haszno.com/hu/allasok/kulso/750321) – Wilhelm AG – Hungary · **70** · 🆕
 - [Director QA Operations](https://haszno.com/hu/allasok/kulso/750322) – Johnson Johnson AG – Hungary · **70** · 🆕
 - [Global Pricing Lead, Global Pricing &amp; Innovative Contracting](https://haszno.com/hu/allasok/kulso/750220) – Abbott AG – Hungary · **70** · 🆕
@@ -137,9 +139,9 @@ Haszno Score: **73**/100
 
 ## Antal Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Gazdasági vezető](https://haszno.com/hu/allasok/kulso/442472) – Keszthely · **78**
+- [Gazdasági vezető](https://haszno.com/hu/allasok/kulso/442472) – Keszthely · **75**
 
 ## Apex Tool Group Hungaria Kft. (1)
 
@@ -385,10 +387,11 @@ Haszno Score: **65**/100
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/629795) – Hungary · **65**
 
-## Canonical (3)
+## Canonical (4)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Director of Talent Analytics](https://haszno.com/hu/allasok/kulso/755440) – Budapest · remote · **81**
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/682446) – Budapest · remote · **81**
 - [Alliances &amp; Channels Leader](https://haszno.com/hu/allasok/kulso/676264) – Budapest · remote · **75**
 - [Storytelling and narrative lead](https://haszno.com/hu/allasok/kulso/655427) – Budapest · remote · **77**
@@ -651,6 +654,12 @@ Haszno Score: **81**/100
 Haszno Score: **79**/100
 
 - [Senior Project Scheduler](https://haszno.com/hu/allasok/kulso/507704) – Székesfehérvár · **79**
+
+## Empiric (1)
+
+Haszno Score: **73**/100
+
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/755447) – Budapest · remote · **73** · 🆕
 
 ## EPAM Systems (1)
 
@@ -1992,6 +2001,12 @@ Haszno Score: **75**/100
 
 - [Senior Executive Associate](https://haszno.com/hu/allasok/kulso/658691) – Budapest · **75**
 
+## Skydance (1)
+
+Haszno Score: **78**/100
+
+- [Senior Analyst, Master Data Governance Group](https://haszno.com/hu/allasok/kulso/755439) – Budapest · remote · **78**
+
 ## Smarthome Kft. (1)
 
 Haszno Score: **75**/100
@@ -2213,6 +2228,12 @@ Haszno Score: **82**/100
 Haszno Score: **64**/100
 
 - [Partner manager – alkusz támogató](https://haszno.com/hu/allasok/kulso/527312) – Hungary · **64**
+
+## UNIQA Biztosító (1)
+
+Haszno Score: **76**/100
+
+- [Biztonsági és reziliencia vezető](https://haszno.com/hu/allasok/kulso/755445) – Budapest · **76** · 🆕
 
 ## University of Debrecen (1)
 

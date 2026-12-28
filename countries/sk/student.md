@@ -1,11 +1,13 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-360 open jobs · 221 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+362 open jobs · 221 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Brigádnik vo výrobe v Nitre](https://haszno.com/hu/allasok/kulso/755456) – INDEX NOSLUŠ s.r.o. – Nitra · **80** · 🆕
+- [Januárové inventúry \| Bratislava a okolie \| Školenie už zajtra 29.12.!](https://haszno.com/hu/allasok/kulso/755452) – PROPLUSCO spol. s r. o. – Bratislava · **76** · 🆕
 - [Brigáda pre študentov /tky VŠ s maďarským jazykom](https://haszno.com/hu/allasok/kulso/753859) – Deutsche Telekom Services Europe Slovakia s.r.o. – Košice · **77** · 🆕
 - [Hľadáme posily na triedenie odpadu vo výrobnej firme \| Martin](https://haszno.com/hu/allasok/kulso/753857) – PROPLUSCO spol. s r. o. – Martin · **78** · 🆕
 - [Brigáda v novootvorenom McDonald´s Levice, ktorú si vieš prispôsobiť!](https://haszno.com/hu/allasok/kulso/753853) – McDonald's – Levice · **66** · 🆕
@@ -598,10 +600,11 @@ Haszno Score: **66**/100
 
 - [Recepčný/á – Hurricane Factory](https://haszno.com/hu/allasok/kulso/588211) – Liptovský Mikuláš · **66**
 
-## INDEX NOSLUŠ s.r.o. (12)
+## INDEX NOSLUŠ s.r.o. (13)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Brigádnik vo výrobe v Nitre](https://haszno.com/hu/allasok/kulso/755456) – Nitra · **80** · 🆕
 - [Balíky sa samé neroztriedia! Hľadáme práve Teba do Levoče!](https://haszno.com/hu/allasok/kulso/608450) – Levoča · **82**
 - [Ponúkame skvelú brigádu v Doľanoch. Týždenné vyplácanie.](https://haszno.com/hu/allasok/kulso/581863) – Pezinok · **67**
 - [Super brigáda vo Zvolene! Sklad plný balíkov hľadá práve teba! Pridaj sa!](https://haszno.com/hu/allasok/kulso/581779) – Zvolen · **70**
@@ -1045,10 +1048,11 @@ Haszno Score: **73**/100
 
 - [Upratovač / upratovačka](https://haszno.com/hu/allasok/kulso/585412) – Trnavská cesta, Bratislava · **73**
 
-## PROPLUSCO spol. s r. o. (28)
+## PROPLUSCO spol. s r. o. (29)
 
 Haszno Score: **71**/100
 
+- [Januárové inventúry \| Bratislava a okolie \| Školenie už zajtra 29.12.!](https://haszno.com/hu/allasok/kulso/755452) – Bratislava · **76** · 🆕
 - [Hľadáme posily na triedenie odpadu vo výrobnej firme \| Martin](https://haszno.com/hu/allasok/kulso/753857) – Martin · **78** · 🆕
 - [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **78**
 - [Hľadáme brigádnikov do pekárne \| Výpomoc medzi sviatkami \| Balenie pečiva](https://haszno.com/hu/allasok/kulso/610854) – Žilina · **78**

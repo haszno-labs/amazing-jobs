@@ -585,10 +585,10 @@ Haszno Score: **73**/100
 
 ## Welo Global (2)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/593037) – Austria · **75**
-- [Ads Quality Rater – German (Austria)](https://haszno.com/hu/allasok/kulso/516730) – Austria · remote · **57**
+- [Ads Quality Rater – German (Austria)](https://haszno.com/hu/allasok/kulso/516730) – Austria · remote · **52**
 
 ## Wesconi s.r.o. (1)
 

@@ -1,13 +1,23 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,569 open jobs · 2,111 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
+4,579 open jobs · 2,113 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
 
+- [Generálny riaditeľ Dopravného podniku mesta Košice, a.s.](https://haszno.com/hu/allasok/kulso/755473) – Mesto Košice – Košice · **72** · 🆕
+- [Manipulant v sklade – Bratislava \| doprava a ubytovanie zabezpečené (p002)](https://haszno.com/hu/allasok/kulso/755471) – MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku – Bratislava · **86** · 🆕
+- [Elektrošpecialista/tka pre NAY (Martin, OC Turiec)](https://haszno.com/hu/allasok/kulso/755469) – NAY a.s. – Obchodné centrum Turiec 4, Martin · **86** · 🆕
+- [Kuchár \| MONDIEU](https://haszno.com/hu/allasok/kulso/755468) – Tucana Group s. r. o. – Bratislava · **74** · 🆕
+- [Predavač/ka na úseku mäsa a mäsových výrobkov, OC Justičná, Prešov](https://haszno.com/hu/allasok/kulso/755467) – LABAŠ s.r.o. – Prešov · **86** · 🆕
+- [Hľadáme skladníka/skladníčku s VZV \| Gbeľany \| Nástup Február (Ref. č.\: 491603)](https://haszno.com/hu/allasok/kulso/755466) – PROPLUSCO spol. s r. o. – Žilinský kraj · **78** · 🆕
+- [Vodič/ka vo výrobe s W1 v Nitre na 2 zmeny s platom aj 1537 EUR. Nástup od januára 2027](https://haszno.com/hu/allasok/kulso/755465) – PROPLUSCO spol. s r. o. – Nitra · **78** · 🆕
+- [Montážnik/montážnička – montáže, rozvoz a sklad (zamestnanec alebo externá firma)](https://haszno.com/hu/allasok/kulso/755464) – LIBRE design &amp; interior, s.r.o. – Bardejov · **82** · 🆕
+- [Brigádnik vo výrobe v Nitre](https://haszno.com/hu/allasok/kulso/755456) – INDEX NOSLUŠ s.r.o. – Nitra · **80** · 🆕
+- [Januárové inventúry \| Bratislava a okolie \| Školenie už zajtra 29.12.!](https://haszno.com/hu/allasok/kulso/755452) – PROPLUSCO spol. s r. o. – Bratislava · **76** · 🆕
 - [Čašník /Čašníčka](https://haszno.com/hu/allasok/kulso/753899) – U Septima 335, s.r.o. – Velické námestie, Poprad-Veľká · **73** · 🆕
 - [Očný lekár/lekárka - oftalmológ/oftalmologička](https://haszno.com/hu/allasok/kulso/753898) – iClinic plus s.r.o. – Bratislava · **82** · 🆕
 - [Kuchár-ka](https://haszno.com/hu/allasok/kulso/753897) – Andiamo Taverna, s.r.o. – Námestie osloboditeľov, Košice · **78** · 🆕
@@ -5917,10 +5927,11 @@ Haszno Score: **76**/100
 - [Maliar/natierač - ž/m](https://haszno.com/hu/allasok/kulso/588089) – Incheba Expo Bratislava, Petržalka · **77**
 - [Kurič m/ž](https://haszno.com/hu/allasok/kulso/588088) – Viedenská cesta 7, Petržalka · **75**
 
-## INDEX NOSLUŠ s.r.o. (36)
+## INDEX NOSLUŠ s.r.o. (37)
 
 Haszno Score: **78**/100
 
+- [Brigádnik vo výrobe v Nitre](https://haszno.com/hu/allasok/kulso/755456) – Nitra · **80** · 🆕
 - [Skús niečo nové\: hľadáme kolegyne na oddelenie kontroly kvality výrobkov. Priemerná mzda 1330€/mesiac.](https://haszno.com/hu/allasok/kulso/752471) – Agátová, Bratislava · **82** · 🆕
 - [Tvoja kariéra za volantom krásnych a nových aut začína tu!](https://haszno.com/hu/allasok/kulso/752468) – Zavar · **80** · 🆕
 - [Miluješ autá a chceš zarábať skvelé peniaze? Pridaj sa k nám - mzda až 1620€.](https://haszno.com/hu/allasok/kulso/752467) – Trnava · **80** · 🆕
@@ -7080,10 +7091,11 @@ Haszno Score: **69**/100
 - [Vodič - šofér v strešnom centre LAD plus Trnava, nad 3,5 t a obsluha auta s hydraulickou rukou.](https://haszno.com/hu/allasok/kulso/582048) – Trnava · **69**
 - [Obchodný zástupca v strešnom centre L.A.D. plus, s.r.o. Trnava](https://haszno.com/hu/allasok/kulso/582019) – Zlievarenská 8, Trnava · **69**
 
-## LABAŠ s.r.o. (15)
+## LABAŠ s.r.o. (16)
 
 Haszno Score: **81**/100
 
+- [Predavač/ka na úseku mäsa a mäsových výrobkov, OC Justičná, Prešov](https://haszno.com/hu/allasok/kulso/755467) – Prešov · **86** · 🆕
 - [Predavač/ka na úseku mäsa a mäsových výrobkov, Náborový bonus 300 €, Košice](https://haszno.com/hu/allasok/kulso/594555) – Košice · **77**
 - [Skladník ( m/ž )](https://haszno.com/hu/allasok/kulso/585507) – Košice · **81**
 - [Vedúci/a odd. mäsa Fresh Plus, Košice](https://haszno.com/hu/allasok/kulso/585479) – Košice · **81**
@@ -7429,6 +7441,12 @@ Haszno Score: **77**/100
 
 - [Vodič/vodička sk. C ( možnosť zárobku do 2 200€ )](https://haszno.com/hu/allasok/kulso/582298) – Dolný Hričov · **77**
 - [Hľadáme šikovného skladníka - LIBEX Bytča (m/ž)](https://haszno.com/hu/allasok/kulso/575756) – Bytča · **77**
+
+## LIBRE design &amp; interior, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Montážnik/montážnička – montáže, rozvoz a sklad (zamestnanec alebo externá firma)](https://haszno.com/hu/allasok/kulso/755464) – Bardejov · **82** · 🆕
 
 ## Lidl Slovenská republika, s.r.o. (4)
 
@@ -8022,7 +8040,7 @@ Haszno Score: **79**/100
 
 ## Manuvia, a. s. (30)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Skladník / vodič – sklad a rozvoz tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/752475) – Bratislava · **78** · 🆕
 - [Senior daňový konzultant – nepriame dane (DPH) m/ž](https://haszno.com/hu/allasok/kulso/752474) – Slovakia · **72** · 🆕
@@ -8049,7 +8067,7 @@ Haszno Score: **71**/100
 - [Zástupca vedúceho pre obchodný reťazec - Dunajská Streda (M/Ž)](https://haszno.com/hu/allasok/kulso/545220) – Dunajská Streda · **71**
 - [Analytik PCB dosiek (m/ž)](https://haszno.com/hu/allasok/kulso/545207) – Kechnec, Košice · **73**
 - [Testovanie kontrola finálnych produktov (m,ž)](https://haszno.com/hu/allasok/kulso/545067) – Košice · **68**
-- [Elektromechanik (m/ž), Zlaté Moravce](https://haszno.com/hu/allasok/kulso/545062) – Nitriansky kraj · **68**
+- [Elektromechanik (m/ž), Zlaté Moravce](https://haszno.com/hu/allasok/kulso/545062) – Nitriansky kraj · **73**
 - [Údržbár lisov (m/ž)](https://haszno.com/hu/allasok/kulso/545056) – Prešov · **73**
 - [Skladník - picker (m,ž) Košice](https://haszno.com/hu/allasok/kulso/545045) – Kechnec, okres Košice - okolie · **71**
 - [Nastavovanie lisov (M/Ž)](https://haszno.com/hu/allasok/kulso/544837) – Nitriansky kraj · **74**
@@ -8211,10 +8229,11 @@ Haszno Score: **57**/100
 
 - [Odborný pracovník/pracovníčka pre verejné obstarávanie](https://haszno.com/hu/allasok/kulso/595087) – MTF STU, Jána Bottu, Trnava · **57**
 
-## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (9)
+## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (10)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Manipulant v sklade – Bratislava \| doprava a ubytovanie zabezpečené (p002)](https://haszno.com/hu/allasok/kulso/755471) – Bratislava · **86** · 🆕
 - [Balenie čokoládových výrobkov (p1069)](https://haszno.com/hu/allasok/kulso/592807) – Cífer · **75**
 - [Skladník VZV - Čachtice (p1083)](https://haszno.com/hu/allasok/kulso/592685) – Čachtice · **75**
 - [Skladník s platným VZV preukazom v Malackách. Doprava zabezpečená. (p557)](https://haszno.com/hu/allasok/kulso/590316) – Malacky · **79**
@@ -8254,45 +8273,3 @@ Haszno Score: **77**/100
 Haszno Score: **75**/100
 
 - [Hlavný účtovník (m/ž)](https://haszno.com/hu/allasok/kulso/609049) – Dunajská Streda · **75**
-
-## McDonald's (12)
-
-Haszno Score: **60**/100
-
-- [Brigáda v novootvorenom McDonald´s Levice, ktorú si vieš prispôsobiť!](https://haszno.com/hu/allasok/kulso/753853) – Levice · **66** · 🆕
-- [Vedúci úseku](https://haszno.com/hu/allasok/kulso/736489) – Košice · **66**
-- [Diaľničný McDonald's D1 Lúka hľadá kolegov/kolegyne na plný alebo skrátený úväzok od 1150€](https://haszno.com/hu/allasok/kulso/555603) – Lúka · **52**
-- [Brigáda pre študentov v McDonald's D1 Triblavina od 6,75 €/hod.](https://haszno.com/hu/allasok/kulso/555593) – Bratislava · **52**
-- [Plný úväzok McDonald's Triblavina , Bernolákovo od 1250€](https://haszno.com/hu/allasok/kulso/555592) – Bratislava · **52**
-- [Diaľničný McDonald's D1 Lúka hľadá brigádnikov/brigádničky od 6,85€ / hod](https://haszno.com/hu/allasok/kulso/555475) – Lúka · **61**
-- [McDonald's Crew](https://haszno.com/hu/allasok/kulso/555197) – Dunajská Streda · **61**
-- [Brigáda pre študentov/študentky v McDonald's Galanta](https://haszno.com/hu/allasok/kulso/555190) – Galanta · **61**
-- [Brigáda v McDonald´s diaľničnú prevádzku Nová Polhora/ priemerná mzda 577€](https://haszno.com/hu/allasok/kulso/554934) – Nová Polhora · **61**
-- [Plný úväzok McDonald's TRIBLAVINA , Bernolákovo od 1250€](https://haszno.com/hu/allasok/kulso/554933) – Bratislava · **61**
-- [Brigáda pre študentov v McDonald's D1 TRIBLAVINA od 6,75 €/hod.](https://haszno.com/hu/allasok/kulso/554932) – Bratislava · **61**
-- [Diaľničný McDonald's D1 Lúka hľadá baristov/baristky na plný / skrátený úväzok od 1150€](https://haszno.com/hu/allasok/kulso/554763) – Lúka · **64**
-
-## MD - AIR, s.r.o. (1)
-
-Haszno Score: **79**/100
-
-- [Chladiar, elektrikár, klimatizačných, chladiacich zariadení, vzt. zariadení](https://haszno.com/hu/allasok/kulso/555082) – MD - AIR, s.r.o., Liptovský Mikuláš · **79**
-
-## MD-MAX s. r. o. (1)
-
-Haszno Score: **66**/100
-
-- [Majster/majsterka výroby oceľových konštrukcií](https://haszno.com/hu/allasok/kulso/560017) – Robotnícka 4357, Považská Bystrica · **66**
-
-## MEDEKO CAST s.r.o. (1)
-
-Haszno Score: **77**/100
-
-- [Zámočník/čka (dvojzmenná prevádzka)](https://haszno.com/hu/allasok/kulso/556574) – Medeko Cast s.r.o., Precision Castings, hall M6, Považské Podhradie, Považská Bystrica · **77**
-
-## Mediaprint - Kapa Pressegrosso, a.s. (2)
-
-Haszno Score: **72**/100
-
-- [Skladový robotník/robotníčka v remitende](https://haszno.com/hu/allasok/kulso/596068) – Stará Vajnorská 9, Bratislava · **66**
-- [Skladový robotník/robotníčka - Depo](https://haszno.com/hu/allasok/kulso/566187) – Bratislava · **78**

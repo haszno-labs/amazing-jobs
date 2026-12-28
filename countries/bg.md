@@ -1,11 +1,12 @@
 # Bulgaria – Bulgária
 
-1,201 open jobs · 427 companies · Haszno Score 60/100 · 🆕 1 new in 24 h
+1,202 open jobs · 427 companies · Haszno Score 60/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/756405) – GoDaddy – Bulgaria · remote · **78** · 🆕
 - [Principal Engineer- Agentic Development](https://haszno.com/hu/allasok/kulso/747690) – FICO – Bulgaria · **77** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
@@ -205,10 +206,11 @@ Haszno Score: **61**/100
 
 - [Supplier Sourcing Manager (remote/hybrid)](https://haszno.com/hu/allasok/kulso/547941) – София · **61**
 
-## GoDaddy (2)
+## GoDaddy (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
+- [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/756405) – Bulgaria · remote · **78** · 🆕
 - [Sales Development Representative II](https://haszno.com/hu/allasok/kulso/665663) – Bulgaria · remote · **82**
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/620910) – Bulgaria · remote · **80**
 

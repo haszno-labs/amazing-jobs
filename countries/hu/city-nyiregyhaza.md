@@ -1,8 +1,12 @@
 # Nyíregyháza · Hungary – Magyarország
 
-33 open jobs · 21 companies · Haszno Score 78/100
+34 open jobs · 21 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Idomsoft Zrt. – Nyíregyháza · **81** · 🆕
 
 ## Axpel Composite Hungary Kft. (2)
 
@@ -38,10 +42,11 @@ Haszno Score: **75**/100
 
 - [Raktáros-árukiadó](https://haszno.com/hu/allasok/kulso/426224) – Nyíregyháza · **75**
 
-## Idomsoft Zrt. (2)
+## Idomsoft Zrt. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Nyíregyháza · **81** · 🆕
 - [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/442427) – Nyíregyháza · **78**
 - [Létesítmény- és flottaüzemeltető](https://haszno.com/hu/allasok/kulso/292455) – Nyíregyháza · **73**
 

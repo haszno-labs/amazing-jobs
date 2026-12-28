@@ -1,12 +1,13 @@
 # IT · Slovakia – Szlovákia
 
-529 open jobs · 241 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+530 open jobs · 242 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
+- [IT špecialista/ka \| Infraštruktúra &amp; firemné systémy](https://haszno.com/hu/allasok/kulso/755450) – Uti s.r.o. – Žilinský kraj · **80** · 🆕
 - [Senior Data Engineer (Python \| SQL \| Azure Databricks)](https://haszno.com/hu/allasok/kulso/753868) – UNIQA 4WARD, organizačná zložka – Bratislava · **71** · 🆕
 - [Medior System Engineer – SCCM / MECM](https://haszno.com/hu/allasok/kulso/753867) – NATEK SLOVAKIA, s.r.o. – Košice · **86** · 🆕
 
@@ -1638,6 +1639,12 @@ Haszno Score: **78**/100
 - [IT Security Specialist s nemčinou (m/ž)](https://haszno.com/hu/allasok/kulso/594910) – Bratislava · **72**
 - [Backup &amp; Recovery Engineer – Platform SRE](https://haszno.com/hu/allasok/kulso/588447) – Bratislava · **81**
 - [Cyber Security Analyst – SOC &amp; Threat Hunting](https://haszno.com/hu/allasok/kulso/580669) – Bratislava · **81**
+
+## Uti s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [IT špecialista/ka \| Infraštruktúra &amp; firemné systémy](https://haszno.com/hu/allasok/kulso/755450) – Žilinský kraj · **80** · 🆕
 
 ## valYOU s. r. o. (1)
 

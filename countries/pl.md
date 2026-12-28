@@ -1,12 +1,13 @@
 # Poland – Lengyelország
 
-670 open jobs · 93 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+671 open jobs · 94 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Senior AI Software Developer (Python &amp; Cloud) (All Genders)](https://haszno.com/hu/allasok/kulso/755383) – Schaeffler – Wrocław, Dolnośląskie, Poland · remote · **84** · 🆕
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://haszno.com/hu/allasok/kulso/756410) – Dropbox – Poland · remote · **80** · 🆕
 - [Senior BI Analyst](https://haszno.com/hu/allasok/kulso/752265) – Consilio LLC – Poland · **85** · 🆕
 - [Senior Python Developer](https://haszno.com/hu/allasok/kulso/752400) – CompatibL – Poland · **70** · 🆕
 - [INSURANCE - Project Manager/Business Analyst (Mid / Senior) – German Speaking](https://haszno.com/hu/allasok/kulso/747667) – Spyrosoft Ltd – Poland · **85** · 🆕
@@ -253,6 +254,12 @@ Haszno Score: **76**/100
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/642615) – Poland · remote · **78**
 - [Engineering Director (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/620902) – Poland · remote · **78**
 - [Senior Engineering Manager – Payments (100% Remote within Poland)](https://haszno.com/hu/allasok/kulso/459842) – Poland · remote · **73**
+
+## Dropbox (1)
+
+Haszno Score: **80**/100
+
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://haszno.com/hu/allasok/kulso/756410) – Poland · remote · **80** · 🆕
 
 ## EAGERDEVS.COM (1)
 
@@ -1135,10 +1142,10 @@ Haszno Score: **70**/100
 
 ## Welo Global (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Alpheratz Project - Polish (Poland) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572728) – Poland · remote · **79**
-- [Ads Quality Rater – Język polski (Polska)](https://haszno.com/hu/allasok/kulso/516729) – Poland · remote · **57**
+- [Ads Quality Rater – Język polski (Polska)](https://haszno.com/hu/allasok/kulso/516729) – Poland · remote · **52**
 
 ## Welocalize (1)
 

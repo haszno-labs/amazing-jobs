@@ -1,12 +1,13 @@
 # Singapore – Szingapúr
 
-80 open jobs · 54 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+81 open jobs · 54 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/754782) – Zurich Insurance – Singapore · **72** · 🆕
+- [ASEAN Partnerships Manager](https://haszno.com/hu/allasok/kulso/756636) – Temporal Technologies – Singapore · remote · **82** · 🆕
 - [Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start](https://haszno.com/hu/allasok/kulso/750149) – ByteDance – Singapore · **68** · 🆕
 - [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://haszno.com/hu/allasok/kulso/751214) – Semgrep – Singapore · remote · **75** · 🆕
 - [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – KPMG Singapore – Singapore · **65** · 🆕
@@ -26,15 +27,15 @@ Haszno Score: **76**/100
 
 ## BJAK (7)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – Singapore · remote · **80**
 - [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – Singapore · remote · **76**
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **78**
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **76**
 - [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **78**
-- [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Singapore · remote · **76**
-- [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Singapore · remote · **76**
+- [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Singapore · remote · **71**
+- [Founder's Office Lead](https://haszno.com/hu/allasok/kulso/630774) – Singapore · remote · **71**
 
 ## ByteDance (2)
 
@@ -45,9 +46,9 @@ Haszno Score: **68**/100
 
 ## Chainguard (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Singapore · remote · **82**
+- [Enterprise Sales Engineer - Singapore](https://haszno.com/hu/allasok/kulso/637519) – Singapore · remote · **77**
 
 ## Changi Airport Group (1)
 
@@ -223,9 +224,9 @@ Haszno Score: **70**/100
 
 ## Orca-AI (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/582813) – Singapore · **65**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/582813) – Singapore · **63**
 
 ## Paddle (1)
 
@@ -307,10 +308,11 @@ Haszno Score: **65**/100
 
 - [Vice President – Product Manager, Fund Accounting and Fund Administration APAC (](https://haszno.com/hu/allasok/kulso/509226) – Singapore · **65**
 
-## Temporal Technologies (1)
+## Temporal Technologies (2)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
+- [ASEAN Partnerships Manager](https://haszno.com/hu/allasok/kulso/756636) – Singapore · remote · **82** · 🆕
 - [Senior Developer Success Engineer, APJ](https://haszno.com/hu/allasok/kulso/520857) – Singapore · remote · **73**
 
 ## TikTok (4)

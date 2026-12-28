@@ -1,10 +1,17 @@
 # Czechia – Csehország
 
-7,622 open jobs · 4,449 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
+7,624 open jobs · 4,451 companies · Haszno Score 68/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## IDS - Inženýrské a dopravní stavby Olomouc a.s. (2)
+
+Haszno Score: **70**/100
+
+- [Svářeči](https://haszno.com/hu/allasok/kulso/561720) – Olomouc · **73**
+- [Tesaři](https://haszno.com/hu/allasok/kulso/561001) – Olomouc · **67**
 
 ## IDSC, spol. s r.o. (1)
 
@@ -10383,15 +10390,3 @@ Haszno Score: **56**/100
 Haszno Score: **63**/100
 
 - [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/564691) – Benešov · **63**
-
-## Real Este CZ s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Účetní všeobecný m/ž](https://haszno.com/hu/allasok/kulso/558498) – Moravský Krumlov · **67**
-
-## REAL EXPERT BAUSERVIS s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Stavební údržbář/údržbářka budov a inženýrských děl](https://haszno.com/hu/allasok/kulso/558528) – Ostrava · **67**

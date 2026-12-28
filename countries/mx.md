@@ -1,11 +1,12 @@
 # Mexico – Mexikó
 
-148 open jobs · 97 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+149 open jobs · 97 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Senior Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/756635) – Dropbox – Mexico · remote · **80** · 🆕
 - [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Welo Global – Mexico · **80** · 🆕
 
 ## Acceleration Partners (1)
@@ -161,10 +162,11 @@ Haszno Score: **68**/100
 
 - [Future Talent \@ DiDi - Human Resources Opportunities Mex](https://haszno.com/hu/allasok/kulso/598493) – Mexico · **68**
 
-## Dropbox (2)
+## Dropbox (3)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Senior Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/756635) – Mexico · remote · **80** · 🆕
 - [Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/737375) – Mexico · remote · **80**
 - [Application Security Engineer](https://haszno.com/hu/allasok/kulso/525143) – Mexico · remote · **73**
 

@@ -21,10 +21,10 @@ Haszno Score: **68**/100
 
 ## Binance (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
 - [Customer Service Representative ( Ukrainian &amp; English)](https://haszno.com/hu/allasok/kulso/491750) – Ukraine · remote · **77**
-- [General Manager, Ukraine](https://haszno.com/hu/allasok/kulso/443154) – Ukraine · remote · **70**
+- [General Manager, Ukraine](https://haszno.com/hu/allasok/kulso/443154) – Ukraine · remote · **65**
 
 ## Boosta (3)
 

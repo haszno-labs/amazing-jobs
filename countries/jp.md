@@ -1,12 +1,14 @@
 # Japan – Japán
 
-44 open jobs · 29 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+46 open jobs · 31 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Colt Technology Services – Tokyo, Japan · remote · **76** · 🆕
+- [Enterprise Account Executive, Acquisition \| Tokyo, Japan](https://haszno.com/hu/allasok/kulso/756658) – Grafana Labs – Japan · remote · **80** · 🆕
+- [Japan Marketing Manager](https://haszno.com/hu/allasok/kulso/756660) – Cresta – Japan · remote · **82** · 🆕
 - [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – UpGuard – Japan · remote · **76** · 🆕
 - [Solution Engineer, Japan (m/f/d)](https://haszno.com/hu/allasok/kulso/747661) – Chaos – Japan · **70** · 🆕
 
@@ -67,6 +69,12 @@ Haszno Score: **76**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Tokyo, Japan · remote · **76** · 🆕
 
+## Cresta (1)
+
+Haszno Score: **82**/100
+
+- [Japan Marketing Manager](https://haszno.com/hu/allasok/kulso/756660) – Japan · remote · **82** · 🆕
+
 ## Executive Language Training (1)
 
 Haszno Score: **65**/100
@@ -100,6 +108,12 @@ Haszno Score: **77**/100
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **76**
 - [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **76**
 - [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **76**
+
+## Grafana Labs (1)
+
+Haszno Score: **80**/100
+
+- [Enterprise Account Executive, Acquisition \| Tokyo, Japan](https://haszno.com/hu/allasok/kulso/756658) – Japan · remote · **80** · 🆕
 
 ## Hyred (1)
 

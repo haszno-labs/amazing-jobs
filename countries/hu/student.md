@@ -1,12 +1,14 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-590 open jobs · 159 companies · Haszno Score 79/100 · 🆕 6 new in 24 h
+593 open jobs · 159 companies · Haszno Score 79/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Hétvégi éttermi áruszállító - Diákmunka](https://haszno.com/hu/allasok/kulso/750290) – Tudatos Diak Iskolaszövetkezet – Hungary · **73** · 🆕
+- [Adminisztratív asszisztens](https://haszno.com/hu/allasok/kulso/755394) – Mind-Diák Iskolaszövetkezet – Budapest VI. · **79** · 🆕
+- [Gyakornok (Épületelem-Árnyékolástechnika-Nyílászáró kivitelezési projektek)](https://haszno.com/hu/allasok/kulso/755393) – Mind-Diák Iskolaszövetkezet – Bonyhád · **82** · 🆕
 - [Munkaügyi ügyintéző](https://haszno.com/hu/allasok/kulso/754786) – Bischitz Johanna – Budapest · **77** · 🆕
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/753832) – Mind-Diák Iskolaszövetkezet – Békéscsaba · **84** · 🆕
 - [Asztalosüzemi kisegítő](https://haszno.com/hu/allasok/kulso/753831) – Mind-Diák Iskolaszövetkezet – Kecskemét · **84** · 🆕
@@ -248,9 +250,9 @@ Haszno Score: **75**/100
 
 ## Debreceni Tankerületi Központ (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [kisegítő dolgozó (takarító)](https://haszno.com/hu/allasok/kulso/575277) – Debrecen · **72**
+- [kisegítő dolgozó (takarító)](https://haszno.com/hu/allasok/kulso/575277) – Debrecen · **75**
 
 ## Dél-Budai Tankerületi Központ (2)
 
@@ -777,10 +779,13 @@ Haszno Score: **75**/100
 
 - [nappali ellátás szakmai vezető](https://haszno.com/hu/allasok/kulso/754809) – Mezőcsát · **75**
 
-## Mind-Diák Iskolaszövetkezet (160)
+## Mind-Diák Iskolaszövetkezet (163)
 
 Haszno Score: **80**/100
 
+- [Medical Operations Trainee](https://haszno.com/hu/allasok/kulso/755395) – Budapest · **71**
+- [Adminisztratív asszisztens](https://haszno.com/hu/allasok/kulso/755394) – Budapest VI. · **79** · 🆕
+- [Gyakornok (Épületelem-Árnyékolástechnika-Nyílászáró kivitelezési projektek)](https://haszno.com/hu/allasok/kulso/755393) – Bonyhád · **82** · 🆕
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/753832) – Békéscsaba · **84** · 🆕
 - [Asztalosüzemi kisegítő](https://haszno.com/hu/allasok/kulso/753831) – Kecskemét · **84** · 🆕
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/753830) – Kecskemét · **77** · 🆕

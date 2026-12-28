@@ -1,12 +1,13 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-718 open jobs · 370 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+719 open jobs · 370 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75** · 🆕
+- [Project Engineer for Excitation Projects (m/f)](https://haszno.com/hu/allasok/kulso/755462) – ANDRITZ Slovakia s.r.o. – Spišská Nová Ves · **90** · 🆕
 - [Technik/čka BOZP a OPP pre výrobnú spoločnosť](https://haszno.com/hu/allasok/kulso/753870) – SLOVAK INDUSTRIAL GROUP VIHORLAT s.r.o. – Továrenská 6, Michalovce · **77** · 🆕
 
 ## 3 Energy SK, s.r.o. (1)
@@ -102,10 +103,11 @@ Haszno Score: **76**/100
 
 - [Zdravotnícky laborant/ka na Oddelenie klinickej mikrobiológie](https://haszno.com/hu/allasok/kulso/566363) – Andreja Žarnova 11, Trnava · **76**
 
-## ANDRITZ Slovakia s.r.o. (3)
+## ANDRITZ Slovakia s.r.o. (4)
 
-Haszno Score: **76**/100
+Haszno Score: **80**/100
 
+- [Project Engineer for Excitation Projects (m/f)](https://haszno.com/hu/allasok/kulso/755462) – Spišská Nová Ves · **90** · 🆕
 - [Junior Site Technician](https://haszno.com/hu/allasok/kulso/592244) – Nitriansky kraj · **75**
 - [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/582449) – Humenné · **72**
 - [Senior Method Engineer/Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/582238) – Humenné · **81**
@@ -136,9 +138,9 @@ Haszno Score: **77**/100
 
 ## ARBET - WORKS, s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **65**/100
 
-- [Stavebný technik/čka - Asistent/ka stavbyvedúceho](https://haszno.com/hu/allasok/kulso/609209) – Žilinský kraj, Trnavský kraj, Prešovský kraj · **60**
+- [Stavebný technik/čka - Asistent/ka stavbyvedúceho](https://haszno.com/hu/allasok/kulso/609209) – Žilinský kraj, Trnavský kraj, Prešovský kraj · **65**
 
 ## Asseco CEIT, a.s. (1)
 
@@ -1332,7 +1334,7 @@ Haszno Score: **72**/100
 - [Inžinier pre starostlivosť o zákaznícku kvalitu (m/ž)](https://haszno.com/hu/allasok/kulso/545603) – Košický kraj · **73**
 - [Inžinier kvality strojárskej výroby (m/ž)](https://haszno.com/hu/allasok/kulso/545402) – Prešov · **75**
 - [Servisný inžinier laserových strojov (m/ž)](https://haszno.com/hu/allasok/kulso/545400) – Košický kraj · **73**
-- [Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/545387) – Nitriansky kraj · **68**
+- [Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/545387) – Nitriansky kraj · **73**
 - [Technik(m,ž) kvality vo výrobe 12 hod zmeny](https://haszno.com/hu/allasok/kulso/545223) – Kechnec, okres Košice - okolie · **73**
 - [Inžinier údržby (m/ž)](https://haszno.com/hu/allasok/kulso/545215) – Košice · **73**
 - [Inžinier údržby (m/ž)](https://haszno.com/hu/allasok/kulso/545214) – Košický kraj · **73**
@@ -2375,12 +2377,12 @@ Haszno Score: **75**/100
 
 ## Vertiv (4)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Nové Mesto nad Váhom · **80**
-- [Electrical Engineer](https://haszno.com/hu/allasok/kulso/677425) – Nové Mesto nad Váhom · **82**
-- [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **71**
-- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **71**
+- [EHS Specialist](https://haszno.com/hu/allasok/kulso/677431) – Nové Mesto nad Váhom · **82**
+- [Electrical Engineer](https://haszno.com/hu/allasok/kulso/677425) – Nové Mesto nad Váhom · **84**
+- [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **73**
+- [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **73**
 
 ## Vertiv Slovakia, a. s. (8)
 

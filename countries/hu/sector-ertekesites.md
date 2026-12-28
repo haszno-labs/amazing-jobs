@@ -51,9 +51,9 @@ Haszno Score: **76**/100
 
 ## AetherCore (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Remote Outbound Sales Representative – Hospitality Platform (Freelancer))](https://haszno.com/hu/allasok/kulso/207027) – Hungary · remote · **77**
+- [Remote Outbound Sales Representative – Hospitality Platform (Freelancer))](https://haszno.com/hu/allasok/kulso/207027) – Hungary · remote · **80**
 
 ## Agrovario Kft. (1)
 
@@ -366,9 +366,9 @@ Haszno Score: **77**/100
 
 ## DEKRA Technology &amp; Services (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Senior Salesforce Developer / IT Architect (B2B Commerce)](https://haszno.com/hu/allasok/kulso/747371) – Budapest · **73**
+- [Senior Salesforce Developer / IT Architect (B2B Commerce)](https://haszno.com/hu/allasok/kulso/747371) – Budapest · **76**
 
 ## Delivery Hero (6)
 

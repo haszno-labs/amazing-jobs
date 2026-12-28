@@ -1,12 +1,14 @@
 # Australia – Ausztrália
 
-102 open jobs · 64 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+104 open jobs · 65 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Regional Sales Manager (North Queensland)](https://haszno.com/hu/allasok/kulso/756637) – Halter – Australia · remote · **76** · 🆕
 - [AI-Native Product Engineer](https://haszno.com/hu/allasok/kulso/752257) – Canibuild Au Pty Ltd – Australia · **81** · 🆕
+- [Implementation Specialist, Professional Services](https://haszno.com/hu/allasok/kulso/756657) – Commvault – Australia · remote · **78** · 🆕
 - [Radiologist - Remote Reporting](https://haszno.com/hu/allasok/kulso/747628) – I-MED Radiology – Australia · **70** · 🆕
 - [Minecraft Blockbuster Animator](https://haszno.com/hu/allasok/kulso/747770) – Spawnpoint Media – Australia · **70** · 🆕
 - [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Halter – Australia · remote · **78** · 🆕
@@ -121,6 +123,12 @@ Haszno Score: **68**/100
 
 - [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **68**
 
+## Commvault (1)
+
+Haszno Score: **78**/100
+
+- [Implementation Specialist, Professional Services](https://haszno.com/hu/allasok/kulso/756657) – Australia · remote · **78** · 🆕
+
 ## Crowdstrike (1)
 
 Haszno Score: **70**/100
@@ -191,10 +199,11 @@ Haszno Score: **81**/100
 
 - [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Australia · **81**
 
-## Halter (7)
+## Halter (8)
 
 Haszno Score: **77**/100
 
+- [Regional Sales Manager (North Queensland)](https://haszno.com/hu/allasok/kulso/756637) – Australia · remote · **76** · 🆕
 - [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Australia · remote · **78** · 🆕
 - [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Australia · remote · **78**
 - [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Australia · remote · **76**
@@ -245,9 +254,9 @@ Haszno Score: **76**/100
 
 ## Kasada (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Automation Engineer](https://haszno.com/hu/allasok/kulso/491983) – Australia · remote · **69**
+- [Automation Engineer](https://haszno.com/hu/allasok/kulso/491983) – Australia · remote · **64**
 
 ## Kinsta (2)
 

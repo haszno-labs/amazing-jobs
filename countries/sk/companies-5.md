@@ -6,6 +6,53 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
+## Zbor väzenskej a justičnej stráže (14)
+
+Haszno Score: **63**/100
+
+- [Samostatný strážny úseku eskortnej a špeciálnej činnosti oddelenia ochrany](https://haszno.com/hu/allasok/kulso/633556) – Žilina · **66**
+- [Kuchár/Kuchárka](https://haszno.com/hu/allasok/kulso/633486) – Banská Bystrica · **66**
+- [Pedagóg/pedagogička oddelenia výkonu väzby a výkonu trestu v ÚVV a ÚVTOS Banská Bystrica](https://haszno.com/hu/allasok/kulso/595193) – Banská Bystrica · **55**
+- [IT Integračný analytik/ Integračná analytička](https://haszno.com/hu/allasok/kulso/594602) – Bratislava · **63**
+- [Praktický lekár/lekárka pre dospelých atestovaný v ÚVTOS a ÚVV Leopoldov](https://haszno.com/hu/allasok/kulso/594585) – Leopoldov · **60**
+- [Stavebný technik/stavebná technička úseku stavebno-prevázkových činností a energetiky oddelenia logistiky](https://haszno.com/hu/allasok/kulso/585842) – Želiezovce · **61**
+- [Referent režimu úseku režimovej činnosti oddelenia výkonu trestu Ústavu na výkon trestu odňatia slobody Želiezovce](https://haszno.com/hu/allasok/kulso/582244) – Želiezovce · **64**
+- [Lekár referátu lekárskej starostlivosti zdravotníckeho zariadenia Ústavu na výkon trestu odňatia slobody Želiezovce](https://haszno.com/hu/allasok/kulso/582243) – Želiezovce · **61**
+- [Psychológ/psychologička](https://haszno.com/hu/allasok/kulso/580626) – Banská Bystrica · **61**
+- [Lekár zdravotníckeho zariadenia - vhodné aj pre absolventa](https://haszno.com/hu/allasok/kulso/579246) – Sučany · **61**
+- [Lekár/lekárka (v rôznych špecializačných odboroch)](https://haszno.com/hu/allasok/kulso/567150) – Trenčín · **64**
+- [Kuchár/Kuchárka](https://haszno.com/hu/allasok/kulso/564299) – Bratislava · **64**
+- [Kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/556706) – Trenčín · **64**
+- [Pracovník údržby / pracovníčka údržby](https://haszno.com/hu/allasok/kulso/556702) – Trenčín · **67**
+
+## ZDRAVÝ ŽIVOT, s.r.o. (2)
+
+Haszno Score: **76**/100
+
+- [Recepčná / Recepčný](https://haszno.com/hu/allasok/kulso/591718) – Uniklinika kardinála Korca, Nábrežná, Prievidza · **77**
+- [Farmaceut / Farmaceutka](https://haszno.com/hu/allasok/kulso/587965) – Lekáreň Uniklinika, Nábrežná, Prievidza · **75**
+
+## Zebra Technologies Slovakia s.r.o. (3)
+
+Haszno Score: **67**/100
+
+- [Embedded Linux Platform Engineer](https://haszno.com/hu/allasok/kulso/615952) – Bratislava · **70**
+- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/615951) – Bratislava · **70**
+- [Experienced Embedded Linux Developer](https://haszno.com/hu/allasok/kulso/581905) – Bratislava · **60**
+
+## Železiarne Podbrezová a.s. (2)
+
+Haszno Score: **78**/100
+
+- [Zamestnanec/kyňa hutníckej výroby (operátor/ka výroby)](https://haszno.com/hu/allasok/kulso/576438) – Podbrezová · **77**
+- [Elektrikár elektrotechnik (m/ž)](https://haszno.com/hu/allasok/kulso/576437) – Podbrezová · **79**
+
+## Železiarstvo Puškáš, s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Predavač/ka](https://haszno.com/hu/allasok/kulso/579134) – Pekárenská 8, Michalovce · **76**
+
 ## Železnice Slovenskej republiky (31)
 
 Haszno Score: **74**/100
@@ -214,12 +261,12 @@ Haszno Score: **64**/100
 
 ## ZOS Krajné, n.o. (4)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Opatrovateľ/opatrovateľka](https://haszno.com/hu/allasok/kulso/609247) – ZOS Krajné, n.o., Krajné · **60**
+- [Opatrovateľ/opatrovateľka](https://haszno.com/hu/allasok/kulso/609247) – ZOS Krajné, n.o., Krajné · **65**
 - [Účtovník/ účtovníčka - nezisková organizácia](https://haszno.com/hu/allasok/kulso/608866) – Krajné · **74**
-- [Zdravotná sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596101) – Krajné 292, Krajné · **60**
-- [Praktická sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596091) – ZOS Krajné, n.o., Krajné · **60**
+- [Zdravotná sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596101) – Krajné 292, Krajné · **65**
+- [Praktická sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596091) – ZOS Krajné, n.o., Krajné · **65**
 
 ## ŽOS Trnava, a.s. (11)
 

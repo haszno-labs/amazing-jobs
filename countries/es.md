@@ -1,12 +1,14 @@
 # Spain – Spanyolország
 
-223 open jobs · 105 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+225 open jobs · 106 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [AI ENGINEER](https://haszno.com/hu/allasok/kulso/752432) – Gobik – Yecla, Región de Murcia, Spain · **69** · 🆕
+- [Staff Solutions Engineer](https://haszno.com/hu/allasok/kulso/756414) – Kong Inc. – Spain · remote · **90** · 🆕
+- [AppSec Engineer](https://haszno.com/hu/allasok/kulso/756416) – Fever – Spain · remote · **80** · 🆕
 - [Customer Success Manager (Spanish speaker)](https://haszno.com/hu/allasok/kulso/752324) – Claroty – Spain · **75** · 🆕
 - [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/747702) – CTI – Spain · **70** · 🆕
 - [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Tusclasesparticulares – Spain · **75** · 🆕
@@ -234,10 +236,11 @@ Haszno Score: **73**/100
 
 - [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Spain · **73**
 
-## Fever (5)
+## Fever (6)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [AppSec Engineer](https://haszno.com/hu/allasok/kulso/756416) – Spain · remote · **80** · 🆕
 - [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/737168) – Spain · remote · **78**
 - [GRC Engineer](https://haszno.com/hu/allasok/kulso/737166) – Spain · remote · **80**
 - [Customer Service Agent\: Korean (00\:00 am- 8\:00am)](https://haszno.com/hu/allasok/kulso/572739) – Spain · remote · **80**
@@ -371,6 +374,12 @@ Haszno Score: **71**/100
 - [Java Software Engineer (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/517247) – Spain · **70**
 - [Principal Architect + IA Generativa (100% Remoto)](https://haszno.com/hu/allasok/kulso/513216) – Spain · **70**
 - [Junior Java Developer + IA \| 100% Remoto](https://haszno.com/hu/allasok/kulso/504791) – Spain · **70**
+
+## Kong Inc. (1)
+
+Haszno Score: **90**/100
+
+- [Staff Solutions Engineer](https://haszno.com/hu/allasok/kulso/756414) – Spain · remote · **90** · 🆕
 
 ## Lifebit (1)
 

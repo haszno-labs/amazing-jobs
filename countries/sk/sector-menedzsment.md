@@ -1,13 +1,15 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,073 open jobs · 537 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+1,075 open jobs · 539 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Legend – Bratislava · **76** · 🆕
 - [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Siemens – Žilina · remote · **80** · 🆕
+- [Obchodný/á manažér/ka / Team Leader](https://haszno.com/hu/allasok/kulso/755451) – Barbora Birošová – Slovakia · remote · **71** · 🆕
+- [Projektový manažér \| Strategické projekty](https://haszno.com/hu/allasok/kulso/755449) – Unilabs Slovensko, s. r. o. – Digital Park II, Einsteinova 23, Petržalka, Bratislava · **76** · 🆕
 - [Špecialista/ka skladu a výdaja pre NAY (Skalica)](https://haszno.com/hu/allasok/kulso/753865) – NAY a.s. – Mallého 57, Skalica · **86** · 🆕
 - [Špecialista/ka zákazníckeho centra - Liptovský Mikuláš - zmenová prevádzka](https://haszno.com/hu/allasok/kulso/753861) – UniCredit Bank Czech Republic and Slovakia, a. s. – Liptovský Mikuláš · **84** · 🆕
 - [Špecialista pre ISO manažment a certifikácie m/ž ( BA/NR/ZA/KE)](https://haszno.com/hu/allasok/kulso/752477) – Manuvia, a. s. – Slovakia · **68** · 🆕
@@ -201,9 +203,9 @@ Haszno Score: **64**/100
 
 ## ARBET - WORKS, s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **65**/100
 
-- [Projektový/a manažér/ka pre developerské projekty](https://haszno.com/hu/allasok/kulso/609208) – Dolný Kubín · **60**
+- [Projektový/a manažér/ka pre developerské projekty](https://haszno.com/hu/allasok/kulso/609208) – Dolný Kubín · **65**
 
 ## ARCH&amp;CRAFTS s.r.o. (1)
 
@@ -344,6 +346,12 @@ Haszno Score: **86**/100
 Haszno Score: **74**/100
 
 - [Manažér / manažérka digitálnej transformácie – senior](https://haszno.com/hu/allasok/kulso/557277) – Banská Bystrica · **74**
+
+## Barbora Birošová (1)
+
+Haszno Score: **71**/100
+
+- [Obchodný/á manažér/ka / Team Leader](https://haszno.com/hu/allasok/kulso/755451) – Slovakia · remote · **71** · 🆕
 
 ## base.com (1)
 
@@ -2089,9 +2097,9 @@ Haszno Score: **69**/100
 
 ## Mesto Košice (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Vedúci/Vedúca referátu rozvoja a transformácie majetku](https://haszno.com/hu/allasok/kulso/582260) – Trieda SNP, Košice · **64**
+- [Vedúci/Vedúca referátu rozvoja a transformácie majetku](https://haszno.com/hu/allasok/kulso/582260) – Trieda SNP, Košice · **67**
 
 ## Mesto Poprad (1)
 
@@ -3469,6 +3477,12 @@ Haszno Score: **83**/100
 - [Špecialista/ka zákazníckeho centra - Liptovský Mikuláš - zmenová prevádzka](https://haszno.com/hu/allasok/kulso/753861) – Liptovský Mikuláš · **84** · 🆕
 - [Vzťahový/á manažér/ka Small Business - Galanta - doba určitá](https://haszno.com/hu/allasok/kulso/566249) – Galanta · **82**
 
+## Unilabs Slovensko, s. r. o. (1)
+
+Haszno Score: **76**/100
+
+- [Projektový manažér \| Strategické projekty](https://haszno.com/hu/allasok/kulso/755449) – Digital Park II, Einsteinova 23, Petržalka, Bratislava · **76** · 🆕
+
 ## UNIQA (3)
 
 Haszno Score: **71**/100
@@ -3537,9 +3551,9 @@ Haszno Score: **62**/100
 
 ## Vertiv (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Global VOS Deployment Manager](https://haszno.com/hu/allasok/kulso/752008) – Nové Mesto nad Váhom · **76**
+- [Global VOS Deployment Manager](https://haszno.com/hu/allasok/kulso/752008) – Nové Mesto nad Váhom · **78**
 
 ## Vertiv Slovakia, a. s. (8)
 

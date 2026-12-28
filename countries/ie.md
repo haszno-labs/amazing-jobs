@@ -187,9 +187,9 @@ Haszno Score: **76**/100
 
 ## Schindler UK (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [New Installations Sales Executive](https://haszno.com/hu/allasok/kulso/618598) – Dublin · **69**
+- [New Installations Sales Executive](https://haszno.com/hu/allasok/kulso/618598) – Dublin · **67**
 
 ## SMBC Group (1)
 

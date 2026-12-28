@@ -1066,7 +1066,7 @@ Haszno Score: **62**/100
 
 ## ZOS Krajné, n.o. (2)
 
-Haszno Score: **60**/100
+Haszno Score: **65**/100
 
-- [Zdravotná sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596101) – Krajné 292, Krajné · **60**
-- [Praktická sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596091) – ZOS Krajné, n.o., Krajné · **60**
+- [Zdravotná sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596101) – Krajné 292, Krajné · **65**
+- [Praktická sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596091) – ZOS Krajné, n.o., Krajné · **65**

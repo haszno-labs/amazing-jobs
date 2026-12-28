@@ -6,9 +6,9 @@
 
 ## ARBET - WORKS, s. r. o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **65**/100
 
-- [Projektový/a manažér/ka pre developerské projekty](https://haszno.com/hu/allasok/kulso/609208) – Dolný Kubín · **60**
+- [Projektový/a manažér/ka pre developerské projekty](https://haszno.com/hu/allasok/kulso/609208) – Dolný Kubín · **65**
 
 ## ARRIVA (1)
 

@@ -1,11 +1,12 @@
 # Martin · Slovakia – Szlovákia
 
-70 open jobs · 55 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+71 open jobs · 56 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Elektrošpecialista/tka pre NAY (Martin, OC Turiec)](https://haszno.com/hu/allasok/kulso/755469) – NAY a.s. – Obchodné centrum Turiec 4, Martin · **86** · 🆕
 - [Hľadáme posily na triedenie odpadu vo výrobnej firme \| Martin](https://haszno.com/hu/allasok/kulso/753857) – PROPLUSCO spol. s r. o. – Martin · **78** · 🆕
 
 ## AUTOTECHNA BARÁNEK, s.r.o. (1)
@@ -213,6 +214,12 @@ Haszno Score: **67**/100
 Haszno Score: **69**/100
 
 - [Lekár/ka v odbernom centre Martin](https://haszno.com/hu/allasok/kulso/581888) – Martin · **69**
+
+## NAY a.s. (1)
+
+Haszno Score: **86**/100
+
+- [Elektrošpecialista/tka pre NAY (Martin, OC Turiec)](https://haszno.com/hu/allasok/kulso/755469) – Obchodné centrum Turiec 4, Martin · **86** · 🆕
 
 ## NEW YORKER Slovakia, s.r.o. (1)
 

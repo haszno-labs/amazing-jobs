@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/es.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T11:11:43.265Z</updated>
+  <updated>2026-12-28T12:22:07.280Z</updated>
   <entry>
     <title>AI ENGINEER – Gobik</title>
     <id>https://haszno.com/hu/allasok/kulso/752432</id>
@@ -13,6 +13,22 @@
     <published>2026-12-28T07:44:48.114Z</published>
     <updated>2026-12-28T07:44:48.114Z</updated>
     <summary>Yecla, Región de Murcia, Spain · Haszno Score 69/100</summary>
+  </entry>
+  <entry>
+    <title>Staff Solutions Engineer – Kong Inc.</title>
+    <id>https://haszno.com/hu/allasok/kulso/756414</id>
+    <link href="https://haszno.com/hu/allasok/kulso/756414"/>
+    <published>2026-12-28T04:51:36.000Z</published>
+    <updated>2026-12-28T04:51:36.000Z</updated>
+    <summary>remote · Haszno Score 90/100</summary>
+  </entry>
+  <entry>
+    <title>AppSec Engineer – Fever</title>
+    <id>https://haszno.com/hu/allasok/kulso/756416</id>
+    <link href="https://haszno.com/hu/allasok/kulso/756416"/>
+    <published>2026-12-28T03:56:05.000Z</published>
+    <updated>2026-12-28T03:56:05.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Customer Success Manager (Spanish speaker) – Claroty</title>
@@ -389,21 +405,5 @@
     <published>2026-12-25T00:00:00.000Z</published>
     <updated>2026-12-25T00:00:00.000Z</updated>
     <summary>Madrid, Community of Madrid, Spain · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>AI Engineer – TomTom</title>
-    <id>https://haszno.com/hu/allasok/kulso/681797</id>
-    <link href="https://haszno.com/hu/allasok/kulso/681797"/>
-    <published>2026-12-25T00:00:00.000Z</published>
-    <updated>2026-12-27T08:17:54.316Z</updated>
-    <summary>Madrid, Community of Madrid, Spain · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Cyber Security Engineer (SOC) – Arsys</title>
-    <id>https://haszno.com/hu/allasok/kulso/662100</id>
-    <link href="https://haszno.com/hu/allasok/kulso/662100"/>
-    <published>2026-12-24T18:22:47.000Z</published>
-    <updated>2026-12-24T18:22:47.000Z</updated>
-    <summary>Spain · Haszno Score 70/100</summary>
   </entry>
 </feed>

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,647 open jobs · 1,098 companies · Haszno Score 78/100 · 🆕 27 new in 24 h
+4,652 open jobs · 1,099 companies · Haszno Score 78/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -98,7 +98,7 @@ Haszno Score: **78**/100
 - [Payroll Officer](https://haszno.com/hu/allasok/kulso/618748) – York · **80**
 - [Credit Controller](https://haszno.com/hu/allasok/kulso/618746) – Cardiff · **76**
 - [Credit Controller](https://haszno.com/hu/allasok/kulso/618694) – Bradford · **76**
-- [Marketing Events Manager](https://haszno.com/hu/allasok/kulso/618538) – Surbiton · **80**
+- [Marketing Events Manager](https://haszno.com/hu/allasok/kulso/618538) – Surbiton · **78**
 - [Electrical Installation Lecturer](https://haszno.com/hu/allasok/kulso/618374) – Southampton · **78**
 - [Digital Marketing &amp; E-Commerce Specialist](https://haszno.com/hu/allasok/kulso/618317) – Redhill · **78**
 - [Carpentry and Joinery Trainer / Assessor](https://haszno.com/hu/allasok/kulso/618310) – Bromley · **78**
@@ -411,8 +411,8 @@ Haszno Score: **86**/100
 - [Solar Electrician](https://haszno.com/hu/allasok/kulso/651002) – Luton · **84**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/620098) – Bedfordshire · **86**
 - [Assembly Fitter ( Full Industry Training )](https://haszno.com/hu/allasok/kulso/618989) – Leeds · **86**
-- [Project Manager](https://haszno.com/hu/allasok/kulso/618545) – Nottingham · **86**
-- [QA Engineer](https://haszno.com/hu/allasok/kulso/618531) – Nottingham · **88**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/618545) – Nottingham · **84**
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/618531) – Nottingham · **86**
 - [Graduate Design Engineer](https://haszno.com/hu/allasok/kulso/618468) – Nottingham · **88**
 - [Quality Inspector (Progression into Quality Engineer)](https://haszno.com/hu/allasok/kulso/618466) – Stonehouse · **88**
 - [Technical Author](https://haszno.com/hu/allasok/kulso/618449) – Bristol · **84**
@@ -1026,7 +1026,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [HPLC Analyst](https://haszno.com/hu/allasok/kulso/618536) – Billingham · **76**
+- [HPLC Analyst](https://haszno.com/hu/allasok/kulso/618536) – Billingham · **74**
 - [Senior SOC Analyst](https://haszno.com/hu/allasok/kulso/618446) – London · **74**
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/557021) – County Durham · **76**
 
@@ -1263,9 +1263,9 @@ Haszno Score: **88**/100
 
 ## Synergy Plus Recruitment Ltd (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Curtain Seamstress](https://haszno.com/hu/allasok/kulso/618673) – Milton Keynes · **83**
+- [Curtain Seamstress](https://haszno.com/hu/allasok/kulso/618673) – Milton Keynes · **81**
 
 ## Synthesia (2)
 
@@ -1818,9 +1818,9 @@ Haszno Score: **75**/100
 
 ## Trace \| Expert Accountancy &amp; Finance Recruitment (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Fund Financial Accountant](https://haszno.com/hu/allasok/kulso/618600) – London · **80**
+- [Fund Financial Accountant](https://haszno.com/hu/allasok/kulso/618600) – London · **78**
 - [Interim Regulatory Reporting Controller](https://haszno.com/hu/allasok/kulso/557024) – London · **78**
 - [REG Reporting Analyst](https://haszno.com/hu/allasok/kulso/544057) – London · **76**
 
@@ -2054,11 +2054,11 @@ Haszno Score: **74**/100
 
 ## UPERGY (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/618534) – Solihull · **74**
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/618533) – Solihull · **72**
-- [Internal Sales](https://haszno.com/hu/allasok/kulso/618532) – Solihull · **78**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/618534) – Solihull · **72**
+- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/618533) – Solihull · **70**
+- [Internal Sales](https://haszno.com/hu/allasok/kulso/618532) – Solihull · **76**
 
 ## UpGuard (1)
 
@@ -2461,18 +2461,18 @@ Haszno Score: **75**/100
 
 ## Wise Monkey Recruitment ltd (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [New Business Development Manager](https://haszno.com/hu/allasok/kulso/618601) – Maidstone · **77**
+- [New Business Development Manager](https://haszno.com/hu/allasok/kulso/618601) – Maidstone · **75**
 
 ## Wissen Technology (4)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [DevOps and Security Engineer(Cyber)](https://haszno.com/hu/allasok/kulso/618529) – Glasgow · **71**
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/618528) – London · **72**
-- [Java Developer](https://haszno.com/hu/allasok/kulso/618526) – London · **72**
-- [Java Developer](https://haszno.com/hu/allasok/kulso/618525) – London · **70**
+- [DevOps and Security Engineer(Cyber)](https://haszno.com/hu/allasok/kulso/618529) – Glasgow · **69**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/618528) – London · **70**
+- [Java Developer](https://haszno.com/hu/allasok/kulso/618526) – London · **70**
+- [Java Developer](https://haszno.com/hu/allasok/kulso/618525) – London · **68**
 
 ## Witherslack Group (14)
 
@@ -2571,12 +2571,12 @@ Haszno Score: **85**/100
 
 ## Worth Recruiting - Property Industry Recruitment (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Sales Valuer](https://haszno.com/hu/allasok/kulso/618837) – Bishop's Stortford · **76**
 - [Senior Sales Negotiator](https://haszno.com/hu/allasok/kulso/618747) – Wokingham · **76**
-- [Senior Sales Negotiator](https://haszno.com/hu/allasok/kulso/618675) – Bracknell · **78**
-- [Senior Sales Negotiator / Lister](https://haszno.com/hu/allasok/kulso/618597) – London · **78**
+- [Senior Sales Negotiator](https://haszno.com/hu/allasok/kulso/618675) – Bracknell · **76**
+- [Senior Sales Negotiator / Lister](https://haszno.com/hu/allasok/kulso/618597) – London · **76**
 - [Senior Sales Negotiator](https://haszno.com/hu/allasok/kulso/618456) – Harrow · **78**
 
 ## WSH Group (7)

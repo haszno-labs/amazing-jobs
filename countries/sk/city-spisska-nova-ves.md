@@ -1,13 +1,18 @@
 # Spišská Nová Ves · Slovakia – Szlovákia
 
-48 open jobs · 31 companies · Haszno Score 72/100
+49 open jobs · 31 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## ANDRITZ Slovakia s.r.o. (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-Haszno Score: **82**/100
+- [Project Engineer for Excitation Projects (m/f)](https://haszno.com/hu/allasok/kulso/755462) – ANDRITZ Slovakia s.r.o. – Spišská Nová Ves · **90** · 🆕
 
+## ANDRITZ Slovakia s.r.o. (3)
+
+Haszno Score: **84**/100
+
+- [Project Engineer for Excitation Projects (m/f)](https://haszno.com/hu/allasok/kulso/755462) – Spišská Nová Ves · **90** · 🆕
 - [Zvárač CO2/TIG (m/ž) - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/697577) – Spišská Nová Ves · **86**
 - [Commercial Contract Manager](https://haszno.com/hu/allasok/kulso/585689) – Spišská Nová Ves · **77**
 

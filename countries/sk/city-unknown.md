@@ -161,6 +161,12 @@ Haszno Score: **73**/100
 - [Full Stack Engineer (React &amp; Python) - Remote Work](https://haszno.com/hu/allasok/kulso/526272) – Slovakia · remote · **73**
 - [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/526271) – Slovakia · remote · **73**
 
+## Barbora Birošová (1)
+
+Haszno Score: **71**/100
+
+- [Obchodný/á manažér/ka / Team Leader](https://haszno.com/hu/allasok/kulso/755451) – Slovakia · remote · **71** · 🆕
+
 ## Bardusch Slovakia s. r. o. (1)
 
 Haszno Score: **56**/100
@@ -1592,6 +1598,12 @@ Haszno Score: **63**/100
 Haszno Score: **79**/100
 
 - [Lektor/lektorka účtovníctva, daní a miezd pre Akadémiu účtovníctva](https://haszno.com/hu/allasok/kulso/703700) – Slovakia · remote · **79**
+
+## W&amp;K Industrietechnik s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Obchodný manažér – rozvoj nových obchodných príležitostí (m/ž)](https://haszno.com/hu/allasok/kulso/755461) – Slovakia · **84** · 🆕
 
 ## WAMM s.r.o. (1)
 

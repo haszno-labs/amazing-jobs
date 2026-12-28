@@ -1,8 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-28 open jobs · 25 companies · Haszno Score 71/100
+29 open jobs · 26 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Account Executive (Education) - ROMENA](https://haszno.com/hu/allasok/kulso/756659) – Instructure – United Arab Emirates · remote · **83** · 🆕
 
 ## AE Studio (1)
 
@@ -24,9 +28,9 @@ Haszno Score: **76**/100
 
 ## Binance (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Deputy Regulatory Compliance Officer - ADGM](https://haszno.com/hu/allasok/kulso/491998) – United Arab Emirates · remote · **75**
+- [Deputy Regulatory Compliance Officer - ADGM](https://haszno.com/hu/allasok/kulso/491998) – United Arab Emirates · remote · **70**
 
 ## BlackStone eIT (1)
 
@@ -114,6 +118,12 @@ Haszno Score: **77**/100
 Haszno Score: **70**/100
 
 - [Cyber Automation - AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/522970) – United Arab Emirates · **70**
+
+## Instructure (1)
+
+Haszno Score: **83**/100
+
+- [Senior Account Executive (Education) - ROMENA](https://haszno.com/hu/allasok/kulso/756659) – United Arab Emirates · remote · **83** · 🆕
 
 ## Kong Inc. (1)
 

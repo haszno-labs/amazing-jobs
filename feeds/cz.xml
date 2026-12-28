@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T12:12:14.460Z</updated>
+  <updated>2026-12-28T12:22:07.280Z</updated>
+  <entry>
+    <title>Technical Support Engineer | Pomoz nám měnit budoucnost zemědělství! – ULLMANNA</title>
+    <id>https://haszno.com/hu/allasok/kulso/755397</id>
+    <link href="https://haszno.com/hu/allasok/kulso/755397"/>
+    <published>2026-12-28T12:08:42.000Z</published>
+    <updated>2026-12-28T12:08:42.000Z</updated>
+    <summary>Brno · Haszno Score 69/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Fullstack Developer PHP Symfony &amp; Vue 3 (Full-Remote, Hradec Králové výhodou) – recruitis.io s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/755396</id>
+    <link href="https://haszno.com/hu/allasok/kulso/755396"/>
+    <published>2026-12-28T11:39:01.000Z</published>
+    <updated>2026-12-28T11:39:01.000Z</updated>
+    <summary>Hradec Králové · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>Administrátor/ka obsahu na portálu pro dospělé – Scrumworks, s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/753828</id>
@@ -389,21 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Praha · Haszno Score 67/100</summary>
-  </entry>
-  <entry>
-    <title>AI / Agent Engineer – UNIQA CZ</title>
-    <id>https://haszno.com/hu/allasok/kulso/655975</id>
-    <link href="https://haszno.com/hu/allasok/kulso/655975"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-28T11:11:43.265Z</updated>
-    <summary>Brno, South Moravia, Czech Republic · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>strážný, vrátný (m/ž) – HOK plus, spol. s r.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/653515</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653515"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Poříčany · Haszno Score 59/100</summary>
   </entry>
 </feed>

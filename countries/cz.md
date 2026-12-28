@@ -1,13 +1,15 @@
 # Czechia – Csehország
 
-7,622 open jobs · 4,449 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
+7,624 open jobs · 4,451 companies · Haszno Score 68/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Technical Support Engineer \| Pomoz nám měnit budoucnost zemědělství!](https://haszno.com/hu/allasok/kulso/755397) – ULLMANNA – Brno · **69** · 🆕
+- [Senior Fullstack Developer PHP Symfony &amp; Vue 3 (Full-Remote, Hradec Králové výhodou)](https://haszno.com/hu/allasok/kulso/755396) – recruitis.io s.r.o. – Hradec Králové · **77** · 🆕
 - [Administrátor/ka obsahu na portálu pro dospělé](https://haszno.com/hu/allasok/kulso/753828) – Scrumworks, s.r.o. – Czechia · remote · **77** · 🆕
 - [Strojní montér/ka️ \| 1 směna \| nábor. příspěvek 40 000 Kč](https://haszno.com/hu/allasok/kulso/753836) – HOFMANN WIZARD s.r.o. – Hulín, Okres Kroměříž · **84** · 🆕
 - [️ Obsluha kotelny (M/Ž)️ - 13. mzda, až 45 000](https://haszno.com/hu/allasok/kulso/753835) – HOFMANN WIZARD s.r.o. – Brno · **86** · 🆕
@@ -10644,10 +10646,3 @@ Haszno Score: **63**/100
 Haszno Score: **74**/100
 
 - [B2B obchodník pro Serviqo – software pro servisní firmy a vývoj na míru](https://haszno.com/hu/allasok/kulso/544139) – Praha · **74**
-
-## IDS - Inženýrské a dopravní stavby Olomouc a.s. (2)
-
-Haszno Score: **70**/100
-
-- [Svářeči](https://haszno.com/hu/allasok/kulso/561720) – Olomouc · **73**
-- [Tesaři](https://haszno.com/hu/allasok/kulso/561001) – Olomouc · **67**

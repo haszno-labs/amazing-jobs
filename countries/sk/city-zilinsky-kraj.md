@@ -1,8 +1,13 @@
 # Žilinský kraj · Slovakia – Szlovákia
 
-62 open jobs · 45 companies · Haszno Score 75/100
+64 open jobs · 47 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Hľadáme skladníka/skladníčku s VZV \| Gbeľany \| Nástup Február (Ref. č.\: 491603)](https://haszno.com/hu/allasok/kulso/755466) – PROPLUSCO spol. s r. o. – Žilinský kraj · **78** · 🆕
+- [IT špecialista/ka \| Infraštruktúra &amp; firemné systémy](https://haszno.com/hu/allasok/kulso/755450) – Uti s.r.o. – Žilinský kraj · **80** · 🆕
 
 ## 21 Consult Group s.r.o. (1)
 
@@ -199,6 +204,12 @@ Haszno Score: **79**/100
 - [Hľadáme jednotlivcov aj skupiny elektromontérov so zápalom pre techniku a precíznosť, paragraf 23 (m+ž)](https://haszno.com/hu/allasok/kulso/574621) – Banskobystrický kraj, Žilinský kraj · **79**
 - [Stavebný majstri vítaní – spoľahlivá práca s perspektívou rastu, zemné a výkopové práce(m+ž)](https://haszno.com/hu/allasok/kulso/574618) – Banskobystrický kraj, Žilinský kraj · **79**
 
+## PROPLUSCO spol. s r. o. (1)
+
+Haszno Score: **78**/100
+
+- [Hľadáme skladníka/skladníčku s VZV \| Gbeľany \| Nástup Február (Ref. č.\: 491603)](https://haszno.com/hu/allasok/kulso/755466) – Žilinský kraj · **78** · 🆕
+
 ## RS Mansory s.r.o. (1)
 
 Haszno Score: **58**/100
@@ -259,6 +270,12 @@ Haszno Score: **67**/100
 Haszno Score: **79**/100
 
 - [Obchodný zástupca pre stredné Slovensko M/Ž](https://haszno.com/hu/allasok/kulso/567259) – Banskobystrický kraj, Žilinský kraj · **79**
+
+## Uti s.r.o. (1)
+
+Haszno Score: **80**/100
+
+- [IT špecialista/ka \| Infraštruktúra &amp; firemné systémy](https://haszno.com/hu/allasok/kulso/755450) – Žilinský kraj · **80** · 🆕
 
 ## VÁHOSTAV, a.s. (2)
 

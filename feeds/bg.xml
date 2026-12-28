@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/bg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T11:11:43.265Z</updated>
+  <updated>2026-12-28T12:22:07.280Z</updated>
+  <entry>
+    <title>Principal Site Reliability Engineer – GoDaddy</title>
+    <id>https://haszno.com/hu/allasok/kulso/756405</id>
+    <link href="https://haszno.com/hu/allasok/kulso/756405"/>
+    <published>2026-12-28T08:15:21.000Z</published>
+    <updated>2026-12-28T08:15:21.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Principal Engineer- Agentic Development – FICO</title>
     <id>https://haszno.com/hu/allasok/kulso/747690</id>
@@ -397,13 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-28T11:11:43.265Z</updated>
     <summary>Пазарджик · Haszno Score 64/100</summary>
-  </entry>
-  <entry>
-    <title>Механик на тежкотоварни автомобили – Миген ЕООД</title>
-    <id>https://haszno.com/hu/allasok/kulso/633203</id>
-    <link href="https://haszno.com/hu/allasok/kulso/633203"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Haszno Score 51/100</summary>
   </entry>
 </feed>

@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T12:12:14.460Z</updated>
+  <updated>2026-12-28T12:22:07.280Z</updated>
   <entry>
     <title>Senior AI Software Developer (Python &amp; Cloud) (All Genders) – Schaeffler</title>
     <id>https://haszno.com/hu/allasok/kulso/755383</id>
@@ -13,6 +13,14 @@
     <published>2026-12-28T11:44:44.245Z</published>
     <updated>2026-12-28T11:44:44.245Z</updated>
     <summary>Wrocław, Dolnośląskie, Poland · remote · Haszno Score 84/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Atlassian Cloud Engineer, Jira Service Management – Dropbox</title>
+    <id>https://haszno.com/hu/allasok/kulso/756410</id>
+    <link href="https://haszno.com/hu/allasok/kulso/756410"/>
+    <published>2026-12-28T05:17:04.000Z</published>
+    <updated>2026-12-28T05:17:04.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Senior BI Analyst – Consilio LLC</title>
@@ -396,14 +404,6 @@
     <link href="https://haszno.com/hu/allasok/kulso/707491"/>
     <published>2026-12-26T17:15:42.000Z</published>
     <updated>2026-12-26T17:15:42.000Z</updated>
-    <summary>Poland · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Nauczyciel języka japońskiego - praca zdalna / dobre stawki – Tus Media Poland</title>
-    <id>https://haszno.com/hu/allasok/kulso/707493</id>
-    <link href="https://haszno.com/hu/allasok/kulso/707493"/>
-    <published>2026-12-26T17:15:34.000Z</published>
-    <updated>2026-12-26T17:15:34.000Z</updated>
     <summary>Poland · Haszno Score 75/100</summary>
   </entry>
 </feed>

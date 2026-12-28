@@ -1,11 +1,12 @@
 # Romania – Románia
 
-2,013 open jobs · 548 companies · Haszno Score 73/100 · 🆕 48 new in 24 h
+2,014 open jobs · 549 companies · Haszno Score 73/100 · 🆕 48 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
 
+- [Barman Grupul Kronwell](https://haszno.com/hu/allasok/kulso/755448) – Kronwell Group – Brașov · **69** · 🆕
 - [Asistent de Farmacie Timisoara](https://haszno.com/hu/allasok/kulso/753874) – Dona – Timișoara · **76** · 🆕
 - [Seasonal Category Manager](https://haszno.com/hu/allasok/kulso/753873) – Aurora Multimarket – București · **74** · 🆕
 - [Agent Imobiliar](https://haszno.com/hu/allasok/kulso/750351) – NAPOCA IMOBILIARE – Cluj-Napoca · **61** · 🆕
@@ -45,7 +46,6 @@
 - [Tech Lead (Supervizor productie)](https://haszno.com/hu/allasok/kulso/744363) – DRÄXLMAIER Group – Timișoara · **76** · 🆕
 - [Head of Manufacturing Line Planning](https://haszno.com/hu/allasok/kulso/744364) – DRÄXLMAIER Group – Satu Mare (Satu Mare) · **76** · 🆕
 - [Learning Coordinator with French](https://haszno.com/hu/allasok/kulso/744365) – Alstom – Cluj-Napoca · **76** · 🆕
-- [Record to Report Analyst](https://haszno.com/hu/allasok/kulso/744366) – Alstom – Cluj-Napoca · **76** · 🆕
 - … 8 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
@@ -113,7 +113,7 @@ Haszno Score: **83**/100
 - [Data entry specialist](https://haszno.com/hu/allasok/kulso/613981) – București · **79**
 - [Operator alocare plăți](https://haszno.com/hu/allasok/kulso/613974) – București · **79**
 - [Tehnician electromecanic](https://haszno.com/hu/allasok/kulso/613912) – Brașov · **79**
-- [Accounts Payable Senior Clerk](https://haszno.com/hu/allasok/kulso/612551) – București · **84**
+- [Accounts Payable Senior Clerk](https://haszno.com/hu/allasok/kulso/612551) – București · **82**
 - [Contabil Junior](https://haszno.com/hu/allasok/kulso/612541) – Bistrița (Bistrița-Năsăud) · **84**
 - [Quality assurance manager](https://haszno.com/hu/allasok/kulso/612537) – Bistrița (Bistrița-Năsăud) · **88**
 - [Plant Manager](https://haszno.com/hu/allasok/kulso/612532) – Bistrița (Bistrița-Năsăud) · **86**
@@ -1208,9 +1208,9 @@ Haszno Score: **77**/100
 
 ## DENTOP CLINIC S.R.L. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Operator call-center](https://haszno.com/hu/allasok/kulso/612550) – București · **62**
+- [Operator call-center](https://haszno.com/hu/allasok/kulso/612550) – București · **60**
 
 ## DEPANERO (1)
 
@@ -1696,7 +1696,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **69**/100
 
-- [Consultant Relații Clienți &amp; Suport Comercial – Remote](https://haszno.com/hu/allasok/kulso/744372) – București · remote · **69** · 🆕
+- [Consultant Relații Clienți &amp; Suport Comercial – Remote](https://haszno.com/hu/allasok/kulso/744372) – București · remote · **69**
 
 ## EURO PARTS DISTRIBUTION S.R.L. (1)
 
@@ -2541,6 +2541,12 @@ Haszno Score: **67**/100
 Haszno Score: **69**/100
 
 - [Responsabil mediu](https://haszno.com/hu/allasok/kulso/607168) – Sibiu · **69**
+
+## Kronwell Group (1)
+
+Haszno Score: **69**/100
+
+- [Barman Grupul Kronwell](https://haszno.com/hu/allasok/kulso/755448) – Brașov · **69** · 🆕
 
 ## KUNDEN BROKER COMPANIE DE BROKERAJ S.R.L. (1)
 

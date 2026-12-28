@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,189 open jobs · 1,091 companies · Haszno Score 68/100 · 🆕 1 new in 24 h
+4,195 open jobs · 1,091 companies · Haszno Score 68/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -273,10 +273,14 @@ Haszno Score: **70**/100
 - [Hse Assistant Marghera (VE)](https://haszno.com/hu/allasok/kulso/546809) – Spinea (VE) · **74**
 - [Magazziniere patente C Marghera (Ve)](https://haszno.com/hu/allasok/kulso/546024) – Spinea (VE) · **74**
 
-## Adecco Talent Attraction (446)
+## Adecco Talent Attraction (450)
 
 Haszno Score: **74**/100
 
+- [Operaia confezionamento (stagionale + sgravio)](https://haszno.com/hu/allasok/kulso/755428) – provincia di Varese · **74**
+- [Operaia confezionamento (stagionale + sgravio)](https://haszno.com/hu/allasok/kulso/755427) – provincia di Varese · **74**
+- [Impiegato/a front office a chiamata](https://haszno.com/hu/allasok/kulso/755425) – provincia di Ferrara · **74**
+- [RECEPTIONIST BACK UP – CONTRATTO A CHIAMATA](https://haszno.com/hu/allasok/kulso/755423) – provincia di Milano · **64**
 - [Operaio di produzione stagionale - lavanderia](https://haszno.com/hu/allasok/kulso/753841) – provincia di Valle d'Aosta · **74**
 - [Commesso/a Negozio di Abbigliamento a chiamata - MARCIANISE](https://haszno.com/hu/allasok/kulso/750350) – provincia di Caserta · **74**
 - [Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/686446) – provincia di Milano · **76**
@@ -1103,14 +1107,14 @@ Haszno Score: **62**/100
 
 ## Ajax Systems (6)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Italy · remote · **82**
 - [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Italy · remote · **82**
 - [Pre-Sales Engineer (Sicilia)](https://haszno.com/hu/allasok/kulso/679330) – Italy · remote · **82**
 - [Area Sales Manager Central Italy (Lazio and Abruzzo)](https://haszno.com/hu/allasok/kulso/516741) – Italy · remote · **75**
-- [Area Sales Manager (Toscana,Umbria and Marche)](https://haszno.com/hu/allasok/kulso/455605) – Italy · remote · **75**
-- [Area Sales Manager (Veneto and Sardinia)](https://haszno.com/hu/allasok/kulso/455603) – Italy · remote · **75**
+- [Area Sales Manager (Toscana,Umbria and Marche)](https://haszno.com/hu/allasok/kulso/455605) – Italy · remote · **70**
+- [Area Sales Manager (Veneto and Sardinia)](https://haszno.com/hu/allasok/kulso/455603) – Italy · remote · **70**
 
 ## Akamai Technologies (1)
 
@@ -3808,10 +3812,11 @@ Haszno Score: **57**/100
 
 - [IT SPECIALIST L.68/99](https://haszno.com/hu/allasok/kulso/580004) – Cernusco sul Naviglio (MI) · **57**
 
-## Hosco.com (28)
+## Hosco.com (29)
 
 Haszno Score: **74**/100
 
+- [Manutentore – Settore Hospitality (Extra a chiamata)](https://haszno.com/hu/allasok/kulso/755426) – Roma (RM) · **74**
 - [Concierge - Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/753840) – Firenze (FI) · **74**
 - [Guest Relations Agent - Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/753839) – Firenze (FI) · **74**
 - [Guest Services Agent - Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/753838) – Firenze (FI) · **74**
@@ -4582,12 +4587,12 @@ Haszno Score: **74**/100
 
 ## Lexroom (4)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Field Account Executive \| Italian Market (Genova)](https://haszno.com/hu/allasok/kulso/637301) – Italy · remote · **84**
 - [Field Account Executive \| Italian Market (Roma)](https://haszno.com/hu/allasok/kulso/637297) – Italy · remote · **84**
 - [Field Account Executive \| Italian Market (Treviso)](https://haszno.com/hu/allasok/kulso/508426) – Italy · remote · **77**
-- [Field Account Executive \| Italian Market (Verona/Padova)](https://haszno.com/hu/allasok/kulso/476540) – Italy · remote · **77**
+- [Field Account Executive \| Italian Market (Verona/Padova)](https://haszno.com/hu/allasok/kulso/476540) – Italy · remote · **72**
 
 ## Link HR (1)
 

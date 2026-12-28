@@ -1,11 +1,12 @@
 # Košice · Slovakia – Szlovákia
 
-522 open jobs · 251 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+523 open jobs · 251 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Generálny riaditeľ Dopravného podniku mesta Košice, a.s.](https://haszno.com/hu/allasok/kulso/755473) – Mesto Košice – Košice · **72** · 🆕
 - [Kuchár-ka](https://haszno.com/hu/allasok/kulso/753897) – Andiamo Taverna, s.r.o. – Námestie osloboditeľov, Košice · **78** · 🆕
 - [Čašník](https://haszno.com/hu/allasok/kulso/753872) – Andiamo Taverna, s.r.o. – Námestie osloboditeľov, Košice · **80** · 🆕
 - [Medior System Engineer – SCCM / MECM](https://haszno.com/hu/allasok/kulso/753867) – NATEK SLOVAKIA, s.r.o. – Košice · **86** · 🆕
@@ -96,10 +97,10 @@ Haszno Score: **79**/100
 
 ## ANTIK Telecom s.r.o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
 - [Obchodný zástupca pre kamerové systémy](https://haszno.com/hu/allasok/kulso/582025) – Čárskeho, Košice · **72**
-- [Servisný technik pre inovatívne technológie](https://haszno.com/hu/allasok/kulso/581955) – Košice · **70**
+- [Servisný technik pre inovatívne technológie](https://haszno.com/hu/allasok/kulso/581955) – Košice · **75**
 
 ## APLEND, s.r.o. (1)
 
@@ -1104,11 +1105,12 @@ Haszno Score: **80**/100
 - [Pokladník/Pokladníčka - Merkury Market Košice](https://haszno.com/hu/allasok/kulso/579266) – Košice · **81**
 - [Predajca/Predajkyňa - Merkury Market Košice](https://haszno.com/hu/allasok/kulso/576883) – Košice · **79**
 
-## Mesto Košice (1)
+## Mesto Košice (2)
 
-Haszno Score: **64**/100
+Haszno Score: **70**/100
 
-- [Vedúci/Vedúca referátu rozvoja a transformácie majetku](https://haszno.com/hu/allasok/kulso/582260) – Trieda SNP, Košice · **64**
+- [Generálny riaditeľ Dopravného podniku mesta Košice, a.s.](https://haszno.com/hu/allasok/kulso/755473) – Košice · **72** · 🆕
+- [Vedúci/Vedúca referátu rozvoja a transformácie majetku](https://haszno.com/hu/allasok/kulso/582260) – Trieda SNP, Košice · **67**
 
 ## METRO Cash &amp; Carry SR s. r. o. (1)
 

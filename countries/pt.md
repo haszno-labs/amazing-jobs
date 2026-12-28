@@ -65,10 +65,10 @@ Haszno Score: **79**/100
 
 ## Capital on Tap (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Team Lead Software Engineer](https://haszno.com/hu/allasok/kulso/455607) – Portugal · remote · **71**
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/455606) – Portugal · remote · **73**
+- [Team Lead Software Engineer](https://haszno.com/hu/allasok/kulso/455607) – Portugal · remote · **66**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/455606) – Portugal · remote · **68**
 
 ## Cloudbeds (1)
 

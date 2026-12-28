@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,189 open jobs · 1,091 companies · Haszno Score 68/100 · 🆕 1 new in 24 h
+4,195 open jobs · 1,091 companies · Haszno Score 68/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2701,10 +2701,11 @@ Haszno Score: **68**/100
 
 - [Inside Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/509267) – Italy · **68**
 
-## Umana spa (38)
+## Umana spa (39)
 
 Haszno Score: **66**/100
 
+- [STUDENTI UNIVERSITARI - SETTORE AEROPORTUALE](https://haszno.com/hu/allasok/kulso/755424) – in Provincia di Varese,Lonate Pozzolo,Varese · **60**
 - [OPERAIO ADDETTO ALLO STAMPAGGIO PLASTICO](https://haszno.com/hu/allasok/kulso/618445) – Ronco Briantino,in Provincia di Monza e della Brianza,in Provincia di Lecco,in Provincia di Bergamo · **66**
 - [OPERAIO METALMECCANICO TRE TURNI](https://haszno.com/hu/allasok/kulso/618424) – Verderio Superiore,Verderio Inferiore,in Provincia di Lecco,in Provincia di Monza e della Brianza,in Provincia di Bergamo · **66**
 - [OPERAIO ALIMENTARE - DUE TURNI](https://haszno.com/hu/allasok/kulso/618365) – Casatenovo,in Provincia di Lecco,in Provincia di Monza e della Brianza,in Provincia di Bergamo · **66**

@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/au.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T08:11:37.331Z</updated>
+  <updated>2026-12-28T12:22:07.280Z</updated>
+  <entry>
+    <title>Regional Sales Manager (North Queensland) – Halter</title>
+    <id>https://haszno.com/hu/allasok/kulso/756637</id>
+    <link href="https://haszno.com/hu/allasok/kulso/756637"/>
+    <published>2026-12-28T07:58:08.000Z</published>
+    <updated>2026-12-28T07:58:08.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>AI-Native Product Engineer – Canibuild Au Pty Ltd</title>
     <id>https://haszno.com/hu/allasok/kulso/752257</id>
@@ -13,6 +21,14 @@
     <published>2026-12-28T05:28:53.000Z</published>
     <updated>2026-12-28T05:28:53.000Z</updated>
     <summary>Australia · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Implementation Specialist, Professional Services – Commvault</title>
+    <id>https://haszno.com/hu/allasok/kulso/756657</id>
+    <link href="https://haszno.com/hu/allasok/kulso/756657"/>
+    <published>2026-12-28T05:11:42.000Z</published>
+    <updated>2026-12-28T05:11:42.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Radiologist - Remote Reporting – I-MED Radiology</title>
@@ -389,21 +405,5 @@
     <published>2026-12-24T13:02:22.000Z</published>
     <updated>2026-12-24T13:02:22.000Z</updated>
     <summary>Australia · Haszno Score 81/100</summary>
-  </entry>
-  <entry>
-    <title>Technical Sales Specialist – Anton Paar USA</title>
-    <id>https://haszno.com/hu/allasok/kulso/657425</id>
-    <link href="https://haszno.com/hu/allasok/kulso/657425"/>
-    <published>2026-12-24T12:54:54.000Z</published>
-    <updated>2026-12-24T12:54:54.000Z</updated>
-    <summary>Australia · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Business Development Representative – Kinsta</title>
-    <id>https://haszno.com/hu/allasok/kulso/661500</id>
-    <link href="https://haszno.com/hu/allasok/kulso/661500"/>
-    <published>2026-12-24T12:11:01.000Z</published>
-    <updated>2026-12-25T07:11:52.785Z</updated>
-    <summary>remote · Haszno Score 82/100</summary>
   </entry>
 </feed>

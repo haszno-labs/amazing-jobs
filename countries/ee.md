@@ -1,11 +1,20 @@
 # Estonia – Észtország
 
-1,045 open jobs · 354 companies · Haszno Score 56/100 · 🆕 31 new in 24 h
+1,054 open jobs · 356 companies · Haszno Score 56/100 · 🆕 40 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
 
+- [Platvormiinsener](https://haszno.com/hu/allasok/kulso/755437) – Kaitseressursside Amet – Estonia · **56** · 🆕
+- [Busside ja väikebusside valdkonnajuht](https://haszno.com/hu/allasok/kulso/755436) – KB AUTO EESTI OÜ – Estonia · **51** · 🆕
+- [Dokumendihaldur](https://haszno.com/hu/allasok/kulso/755435) – Kaitseressursside Amet – Estonia · **56** · 🆕
+- [Puhastusteenindaja Padise perearstikeskusese](https://haszno.com/hu/allasok/kulso/755434) – MEDICUM – Lääne-Harju vald · **59** · 🆕
+- [Skandinaavia keele oskusega kindlustustoe spetsialist](https://haszno.com/hu/allasok/kulso/755433) – If P&amp;C Insurance AS – Estonia · remote · **70** · 🆕
+- [Eripedagoog (0,5 koormusega)](https://haszno.com/hu/allasok/kulso/755432) – Lagedi Kool – Rae vald · **62** · 🆕
+- [ELEKTROONIKASEADMETE KOOSTAJA](https://haszno.com/hu/allasok/kulso/755431) – Manpower – Estonia · **48** · 🆕
+- [Arst palliatiivravi keskusesse](https://haszno.com/hu/allasok/kulso/755430) – Põhja-Eesti Regionaalhaigla SA – Tallinn · **72** · 🆕
+- [Arst õendusabi keskusesse](https://haszno.com/hu/allasok/kulso/755429) – Põhja-Eesti Regionaalhaigla SA – Tallinn · **72** · 🆕
 - [Wind turbine service technician](https://haszno.com/hu/allasok/kulso/753896) – Nordex Energy SE &amp; Co. KG, Estonia Branch – Estonia · **59** · 🆕
 - [Kaupluse laopidaja (sõidukompensatsioon) - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/753895) – Rimi Eesti Food AS – Estonia · **72** · 🆕
 - [ERP süsteemianalüütik-konsultant](https://haszno.com/hu/allasok/kulso/753894) – OIXIO Digital AS – Estonia · **62** · 🆕
@@ -823,11 +832,12 @@ Haszno Score: **51**/100
 
 - [Hooldaja Ravi/Magdaleena üksusesse](https://haszno.com/hu/allasok/kulso/611033) – Estonia · **51**
 
-## If P&amp;C Insurance AS (1)
+## If P&amp;C Insurance AS (2)
 
-Haszno Score: **62**/100
+Haszno Score: **68**/100
 
-- [Senior Finance Business Partner](https://haszno.com/hu/allasok/kulso/685273) – Estonia · remote · **62**
+- [Skandinaavia keele oskusega kindlustustoe spetsialist](https://haszno.com/hu/allasok/kulso/755433) – Estonia · remote · **70** · 🆕
+- [Senior Finance Business Partner](https://haszno.com/hu/allasok/kulso/685273) – Estonia · remote · **65**
 
 ## IMS Solutions OÜ (1)
 
@@ -953,10 +963,12 @@ Haszno Score: **52**/100
 - [Müüja - klienditeenindaja - Tähesaju JYSK](https://haszno.com/hu/allasok/kulso/591891) – Estonia · **52**
 - [Osakonna vastutav - Viljandi - (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/591733) – Estonia · **52**
 
-## Kaitseressursside Amet (63)
+## Kaitseressursside Amet (65)
 
 Haszno Score: **53**/100
 
+- [Platvormiinsener](https://haszno.com/hu/allasok/kulso/755437) – Estonia · **56** · 🆕
+- [Dokumendihaldur](https://haszno.com/hu/allasok/kulso/755435) – Estonia · **56** · 🆕
 - [Diviisi Kulujuht](https://haszno.com/hu/allasok/kulso/752453) – Estonia · **56** · 🆕
 - [Staabiallohvitser](https://haszno.com/hu/allasok/kulso/752452) – Estonia · **56** · 🆕
 - [Staabiohvitser](https://haszno.com/hu/allasok/kulso/752451) – Estonia · **56** · 🆕
@@ -1032,6 +1044,12 @@ Haszno Score: **49**/100
 Haszno Score: **54**/100
 
 - [Strategic Buyer](https://haszno.com/hu/allasok/kulso/590385) – Estonia · remote · **54**
+
+## KB AUTO EESTI OÜ (1)
+
+Haszno Score: **51**/100
+
+- [Busside ja väikebusside valdkonnajuht](https://haszno.com/hu/allasok/kulso/755436) – Estonia · **51** · 🆕
 
 ## Keeni Põhikool (1)
 
@@ -1144,11 +1162,12 @@ Haszno Score: **59**/100
 - [Sotsiaaltööspetsialist (eestkoste ja erihoolekanne)](https://haszno.com/hu/allasok/kulso/591736) – Lääne-Harju vald · **60**
 - [Nõunik, projekteerimistingimuste ja detailplaneeringute menetlemine](https://haszno.com/hu/allasok/kulso/590426) – Lääne-Harju vald · **57**
 
-## Lagedi Kool (1)
+## Lagedi Kool (2)
 
-Haszno Score: **54**/100
+Haszno Score: **60**/100
 
-- [Lasteaia abiõpetaja](https://haszno.com/hu/allasok/kulso/611856) – Rae vald · **54**
+- [Eripedagoog (0,5 koormusega)](https://haszno.com/hu/allasok/kulso/755432) – Rae vald · **62** · 🆕
+- [Lasteaia abiõpetaja](https://haszno.com/hu/allasok/kulso/611856) – Rae vald · **57**
 
 ## LARSEN KAUBANDUSE OÜ (1)
 
@@ -1282,10 +1301,11 @@ Haszno Score: **51**/100
 - [Tollikontrolli osakonna juhataja](https://haszno.com/hu/allasok/kulso/592416) – Estonia · **49**
 - [Jurist](https://haszno.com/hu/allasok/kulso/591627) – Estonia · **52**
 
-## Manpower (4)
+## Manpower (5)
 
-Haszno Score: **53**/100
+Haszno Score: **52**/100
 
+- [ELEKTROONIKASEADMETE KOOSTAJA](https://haszno.com/hu/allasok/kulso/755431) – Estonia · **48** · 🆕
 - [Montöör/ Монтажник](https://haszno.com/hu/allasok/kulso/633229) – Estonia · **58**
 - [Ehitusdokumentatsiooni insener](https://haszno.com/hu/allasok/kulso/592463) – Estonia · **53**
 - [SALES SOLUTIONS MANAGER](https://haszno.com/hu/allasok/kulso/591581) – Estonia · **46**
@@ -1334,6 +1354,12 @@ Haszno Score: **52**/100
 - [Vahetuse vanem Türi Maximas](https://haszno.com/hu/allasok/kulso/591929) – Estonia · **54**
 - [Puu- ja köögivilja kvaliteedispetsialist](https://haszno.com/hu/allasok/kulso/590474) – Estonia · **54**
 - [Veokorraldaja Maxima Logistikakeskuses](https://haszno.com/hu/allasok/kulso/590473) – Estonia · **54**
+
+## MEDICUM (1)
+
+Haszno Score: **59**/100
+
+- [Puhastusteenindaja Padise perearstikeskusese](https://haszno.com/hu/allasok/kulso/755434) – Lääne-Harju vald · **59** · 🆕
 
 ## Mediq Eesti OÜ (1)
 
@@ -1592,10 +1618,12 @@ Haszno Score: **58**/100
 - [Software Engineer (Data Delivery)](https://haszno.com/hu/allasok/kulso/591984) – Estonia · remote · **59**
 - [QA Engineer](https://haszno.com/hu/allasok/kulso/591672) – Estonia · **51**
 
-## Põhja-Eesti Regionaalhaigla SA (13)
+## Põhja-Eesti Regionaalhaigla SA (15)
 
 Haszno Score: **69**/100
 
+- [Arst palliatiivravi keskusesse](https://haszno.com/hu/allasok/kulso/755430) – Tallinn · **72** · 🆕
+- [Arst õendusabi keskusesse](https://haszno.com/hu/allasok/kulso/755429) – Tallinn · **72** · 🆕
 - [Õendusjuht hospiitsosakonda](https://haszno.com/hu/allasok/kulso/752448) – Tallinn · **72** · 🆕
 - [Arst taastusravi keskusesse](https://haszno.com/hu/allasok/kulso/752447) – Tallinn · **72** · 🆕
 - [Õendusjuht taastusravi keskusesse](https://haszno.com/hu/allasok/kulso/612052) – Tallinn · **67**

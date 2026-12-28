@@ -616,9 +616,9 @@ Haszno Score: **83**/100
 
 ## Vertiv (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Procurement Program Manager PowerSkid](https://haszno.com/hu/allasok/kulso/677426) – Nové Mesto nad Váhom · **80**
+- [Procurement Program Manager PowerSkid](https://haszno.com/hu/allasok/kulso/677426) – Nové Mesto nad Váhom · **82**
 
 ## Vertiv Slovakia, a. s. (3)
 

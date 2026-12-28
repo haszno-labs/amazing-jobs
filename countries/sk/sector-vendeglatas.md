@@ -1,8 +1,15 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-123 open jobs · 80 companies · Haszno Score 73/100
+127 open jobs · 82 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+
+- [Barista I MONDIEU](https://haszno.com/hu/allasok/kulso/755470) – Tucana Group s. r. o. – Bratislava · **72** · 🆕
+- [Barman/ka hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/755459) – SOREA, spol. s r.o. – Tatranská Lomnica, Vysoké Tatry · **78** · 🆕
+- [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755453) – LIBRE design &amp; interior, s.r.o. – Žilina · **82** · 🆕
+- [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755398) – LIBRE design &amp; interior, s.r.o. – Žilina · **82** · 🆕
 
 ## Accenture, s.r.o. (1)
 
@@ -289,6 +296,13 @@ Haszno Score: **73**/100
 
 - [Hlavný čašník / hlavná čašníčka – Hotel Javorna (MXM, spol. s r. o.)](https://haszno.com/hu/allasok/kulso/582397) – Sabinov · **73**
 
+## LIBRE design &amp; interior, s.r.o. (2)
+
+Haszno Score: **82**/100
+
+- [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755453) – Žilina · **82** · 🆕
+- [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755398) – Žilina · **82** · 🆕
+
 ## Lipa Rezort s. r. o. (1)
 
 Haszno Score: **62**/100
@@ -431,13 +445,14 @@ Haszno Score: **71**/100
 
 - [Barista/baristka, Asistent/ka predaja](https://haszno.com/hu/allasok/kulso/579127) – Bratislava · **71**
 
-## SOREA, spol. s r.o. (3)
+## SOREA, spol. s r.o. (4)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Pomocná sila v kuchyni m/ž hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/588048) – Tatranská Lomnica, Vysoké Tatry · **71**
-- [Kuchár/kuchárka hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/588047) – Tatranská Lomnica, Vysoké Tatry · **71**
-- [Pomocná sila m/ž hotel SOREA Hutník](https://haszno.com/hu/allasok/kulso/554649) – Tatranské Matliare, Vysoké Tatry · **74**
+- [Barman/ka hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/755459) – Tatranská Lomnica, Vysoké Tatry · **78** · 🆕
+- [Pomocná sila v kuchyni m/ž hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/588048) – Tatranská Lomnica, Vysoké Tatry · **73**
+- [Kuchár/kuchárka hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/588047) – Tatranská Lomnica, Vysoké Tatry · **73**
+- [Pomocná sila m/ž hotel SOREA Hutník](https://haszno.com/hu/allasok/kulso/554649) – Tatranské Matliare, Vysoké Tatry · **76**
 
 ## Starbucks (2)
 
@@ -486,6 +501,12 @@ Haszno Score: **80**/100
 Haszno Score: **55**/100
 
 - [Hlavný čašník/čašníčka,Barista/baristka](https://haszno.com/hu/allasok/kulso/609212) – Trojičné námestie, Trnava · **55**
+
+## Tucana Group s. r. o. (1)
+
+Haszno Score: **72**/100
+
+- [Barista I MONDIEU](https://haszno.com/hu/allasok/kulso/755470) – Bratislava · **72** · 🆕
 
 ## Vrátna Dolina, s.r.o. (1)
 

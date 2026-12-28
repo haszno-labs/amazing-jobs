@@ -61,9 +61,9 @@ Haszno Score: **69**/100
 
 ## ANTIK Telecom s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Servisný technik pre inovatívne technológie](https://haszno.com/hu/allasok/kulso/581955) – Košice · **70**
+- [Servisný technik pre inovatívne technológie](https://haszno.com/hu/allasok/kulso/581955) – Košice · **75**
 
 ## ARMOVŇA Galanta s. r. o. (1)
 

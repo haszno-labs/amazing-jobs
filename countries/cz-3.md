@@ -1,10 +1,22 @@
 # Czechia – Csehország
 
-7,622 open jobs · 4,449 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
+7,624 open jobs · 4,451 companies · Haszno Score 68/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## Real Este CZ s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [Účetní všeobecný m/ž](https://haszno.com/hu/allasok/kulso/558498) – Moravský Krumlov · **67**
+
+## REAL EXPERT BAUSERVIS s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [Stavební údržbář/údržbářka budov a inženýrských děl](https://haszno.com/hu/allasok/kulso/558528) – Ostrava · **67**
 
 ## Reas.cz (1)
 
@@ -49,6 +61,12 @@ Haszno Score: **67**/100
 Haszno Score: **77**/100
 
 - [MISTR PROVOZU - MANIPULAČNÍ DĚLNÍK Temelín (m/ž)](https://haszno.com/hu/allasok/kulso/558944) – Temelín · **77**
+
+## recruitis.io s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Senior Fullstack Developer PHP Symfony &amp; Vue 3 (Full-Remote, Hradec Králové výhodou)](https://haszno.com/hu/allasok/kulso/755396) – Hradec Králové · **77** · 🆕
 
 ## Red Hat Czech s.r.o. (1)
 
@@ -5413,6 +5431,12 @@ Haszno Score: **75**/100
 
 - [Chief Commercial Officer](https://haszno.com/hu/allasok/kulso/545240) – Praha · **70**
 - [Sales Consultant uLékaře.cz](https://haszno.com/hu/allasok/kulso/540881) – Praha · **80**
+
+## ULLMANNA (1)
+
+Haszno Score: **69**/100
+
+- [Technical Support Engineer \| Pomoz nám měnit budoucnost zemědělství!](https://haszno.com/hu/allasok/kulso/755397) – Brno · **69** · 🆕
 
 ## ULTRA MARINE EUROPE s.r.o. (1)
 

@@ -1,12 +1,13 @@
 # Philippines – Fülöp-szigetek
 
-168 open jobs · 97 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+169 open jobs · 97 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Senior Commercial Estimator](https://haszno.com/hu/allasok/kulso/752236) – Boomering Inc – Philippines · **81** · 🆕
+- [Workforce Management Planning Analyst (pooling)](https://haszno.com/hu/allasok/kulso/756661) – Thumbtack – Philippines · remote · **84** · 🆕
 - [Support Analyst](https://haszno.com/hu/allasok/kulso/752320) – Voyager Internet – Philippines · **70** · 🆕
 - [E-commerce Digital Marketing Associate](https://haszno.com/hu/allasok/kulso/747588) – Boomering Inc – Philippines · **81** · 🆕
 - [HR Generalist (US experience required)](https://haszno.com/hu/allasok/kulso/747673) – Remote Raven – Philippines · **73** · 🆕
@@ -612,10 +613,11 @@ Haszno Score: **65**/100
 
 - [CRO &amp; Google Analytics Specialist](https://haszno.com/hu/allasok/kulso/647945) – Philippines · **65**
 
-## Thumbtack (2)
+## Thumbtack (3)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Workforce Management Planning Analyst (pooling)](https://haszno.com/hu/allasok/kulso/756661) – Philippines · remote · **84** · 🆕
 - [Senior Automation &amp; Process Specialist (pooling)](https://haszno.com/hu/allasok/kulso/742038) – Philippines · remote · **82**
 - [Senior Global Tax Specialist](https://haszno.com/hu/allasok/kulso/533430) – Philippines · remote · **75**
 

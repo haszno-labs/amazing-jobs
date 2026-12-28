@@ -1,12 +1,14 @@
 # Žilina · Slovakia – Szlovákia
 
-258 open jobs · 155 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+260 open jobs · 156 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Siemens – Žilina · remote · **80** · 🆕
+- [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755453) – LIBRE design &amp; interior, s.r.o. – Žilina · **82** · 🆕
+- [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755398) – LIBRE design &amp; interior, s.r.o. – Žilina · **82** · 🆕
 
 ## 3 Energy SK, s.r.o. (3)
 
@@ -419,6 +421,13 @@ Haszno Score: **63**/100
 Haszno Score: **77**/100
 
 - [Advokát/ka](https://haszno.com/hu/allasok/kulso/579245) – Žilina · **77**
+
+## LIBRE design &amp; interior, s.r.o. (2)
+
+Haszno Score: **82**/100
+
+- [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755453) – Žilina · **82** · 🆕
+- [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755398) – Žilina · **82** · 🆕
 
 ## Lidl Slovenská republika, s.r.o. (1)
 

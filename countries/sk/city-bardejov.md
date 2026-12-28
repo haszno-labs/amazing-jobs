@@ -1,8 +1,12 @@
 # Bardejov · Slovakia – Szlovákia
 
-29 open jobs · 25 companies · Haszno Score 72/100
+30 open jobs · 26 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Montážnik/montážnička – montáže, rozvoz a sklad (zamestnanec alebo externá firma)](https://haszno.com/hu/allasok/kulso/755464) – LIBRE design &amp; interior, s.r.o. – Bardejov · **82** · 🆕
 
 ## AGEL SK a.s. (1)
 
@@ -72,6 +76,12 @@ Haszno Score: **72**/100
 Haszno Score: **67**/100
 
 - [Obrábač kovov sústružník, zoraďovač CNC (Hydraulic SK, s.r.o.)](https://haszno.com/hu/allasok/kulso/592662) – Bardejov · **67**
+
+## LIBRE design &amp; interior, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Montážnik/montážnička – montáže, rozvoz a sklad (zamestnanec alebo externá firma)](https://haszno.com/hu/allasok/kulso/755464) – Bardejov · **82** · 🆕
 
 ## Management Solutions, s.r.o. (1)
 
