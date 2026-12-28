@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-42 open jobs · 35 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+43 open jobs · 35 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -136,11 +136,12 @@ Haszno Score: **83**/100
 
 - [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **83**
 
-## OPSWAT (1)
+## OPSWAT (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **80**
+- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/749100) – Veszprém · **74**
+- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **82**
 
 ## Orszagos Verellato Szolgalat (1)
 

@@ -1,10 +1,10 @@
 # India
 
-316 open jobs · 215 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
+316 open jobs · 215 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Oracle Programmer (1)](https://haszno.com/hu/allasok/kulso/747800) – Excelya – Bengaluru, Karnataka, India · **80** · 🆕
 - [ServiceNow Senior Technical Consultant - ITSM](https://haszno.com/hu/allasok/kulso/747616) – AHEAD – India · **73** · 🆕
@@ -15,13 +15,12 @@
 - [Customer Success Manager (CSM)](https://haszno.com/hu/allasok/kulso/747727) – Nestifytech Solutions Private Limited – India · **78** · 🆕
 - [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/747759) – Firework – India · **70** · 🆕
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/739735) – Hitachi Energy – Bengaluru, Karnataka, India · **74** · 🆕
-- [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – EXL – Noida, Uttar Pradesh, India · **76** · 🆕
-- [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – EXL – Noida, Uttar Pradesh, India · **74** · 🆕
+- [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – EXL – Noida, Uttar Pradesh, India · **78** · 🆕
+- [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – EXL – Noida, Uttar Pradesh, India · **76** · 🆕
 - [Director Business Development Strategic Accounts](https://haszno.com/hu/allasok/kulso/738363) – Weekday – India · **70** · 🆕
 - [Machine Learning Engineer - Internship](https://haszno.com/hu/allasok/kulso/738370) – Clear Demand – India · **73** · 🆕
 - [AI Platform Architect (Teradyne, India) (Remote, India, IN)](https://haszno.com/hu/allasok/kulso/738382) – Teradyne – India · **73** · 🆕
 - [Valuation Analyst](https://haszno.com/hu/allasok/kulso/738388) – World Business Lenders – India · **73** · 🆕
-- [Machine Learning Engineer I](https://haszno.com/hu/allasok/kulso/738478) – Clear Demand – India · **73** · 🆕
 
 ## 30 Sundays (1)
 
@@ -115,10 +114,10 @@ Haszno Score: **68**/100
 
 ## Archer (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [AI / ML Engineer (Large Language Models, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/594833) – Pune Division, Maharashtra, India · **69**
-- [AI / ML Engineer (Generative AI, Prompt Engineering, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/555817) – Bengaluru, Karnataka, India · **69**
+- [AI / ML Engineer (Large Language Models, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/594833) – Pune Division, Maharashtra, India · **71**
+- [AI / ML Engineer (Generative AI, Prompt Engineering, 5-7 yrs)](https://haszno.com/hu/allasok/kulso/555817) – Bengaluru, Karnataka, India · **71**
 
 ## Aries Solutions (1)
 
@@ -229,7 +228,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Machine Learning Engineer I](https://haszno.com/hu/allasok/kulso/738478) – India · **73** · 🆕
+- [Machine Learning Engineer I](https://haszno.com/hu/allasok/kulso/738478) – India · **73**
 - [Machine Learning Engineer - Internship](https://haszno.com/hu/allasok/kulso/738370) – India · **73** · 🆕
 
 ## Clixxo Broadband Private Limited (1)
@@ -378,12 +377,12 @@ Haszno Score: **65**/100
 
 ## Ecolab (4)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/708182) – Bengaluru East, Karnataka, India · **76**
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **73**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **69**
-- [Sr.AI Engineer](https://haszno.com/hu/allasok/kulso/582136) – Bengaluru East, Karnataka, India · **69**
+- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/708182) – Bengaluru East, Karnataka, India · **78**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **75**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605753) – Bengaluru East, Karnataka, India · **71**
+- [Sr.AI Engineer](https://haszno.com/hu/allasok/kulso/582136) – Bengaluru East, Karnataka, India · **71**
 
 ## ePlus inc. (1)
 
@@ -425,19 +424,19 @@ Haszno Score: **80**/100
 
 ## EXL (11)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – Noida, Uttar Pradesh, India · **76** · 🆕
-- [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – Noida, Uttar Pradesh, India · **74** · 🆕
-- [3628804-Executives](https://haszno.com/hu/allasok/kulso/715328) – Kochi, Kerala, India · **74**
-- [1984776-Manager](https://haszno.com/hu/allasok/kulso/685109) – Gurugram, Haryana, India · **72**
-- [Manager - Account Management](https://haszno.com/hu/allasok/kulso/538187) – India · **68**
-- [Treasury- A2](https://haszno.com/hu/allasok/kulso/538164) – India · **68**
-- [Senior Manager](https://haszno.com/hu/allasok/kulso/538151) – India · **68**
-- [Offshore Data Modeler](https://haszno.com/hu/allasok/kulso/538120) – India · **68**
-- [Business Analyst Offshore](https://haszno.com/hu/allasok/kulso/538119) – India · **68**
-- [Offshore Delivery Lead](https://haszno.com/hu/allasok/kulso/538116) – India · **68**
-- [Senior Executive](https://haszno.com/hu/allasok/kulso/538107) – India · **68**
+- [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – Noida, Uttar Pradesh, India · **78** · 🆕
+- [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – Noida, Uttar Pradesh, India · **76** · 🆕
+- [3628804-Executives](https://haszno.com/hu/allasok/kulso/715328) – Kochi, Kerala, India · **76**
+- [1984776-Manager](https://haszno.com/hu/allasok/kulso/685109) – Gurugram, Haryana, India · **74**
+- [Manager - Account Management](https://haszno.com/hu/allasok/kulso/538187) – India · **70**
+- [Treasury- A2](https://haszno.com/hu/allasok/kulso/538164) – India · **70**
+- [Senior Manager](https://haszno.com/hu/allasok/kulso/538151) – India · **70**
+- [Offshore Data Modeler](https://haszno.com/hu/allasok/kulso/538120) – India · **70**
+- [Business Analyst Offshore](https://haszno.com/hu/allasok/kulso/538119) – India · **70**
+- [Offshore Delivery Lead](https://haszno.com/hu/allasok/kulso/538116) – India · **70**
+- [Senior Executive](https://haszno.com/hu/allasok/kulso/538107) – India · **70**
 
 ## EY (2)
 

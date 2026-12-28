@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T02:11:32.474Z</updated>
+  <updated>2026-12-28T05:11:38.621Z</updated>
+  <entry>
+    <title>Senior Mainframe Support Engineer – DXC Technology</title>
+    <id>https://haszno.com/hu/allasok/kulso/749103</id>
+    <link href="https://haszno.com/hu/allasok/kulso/749103"/>
+    <published>2026-12-28T04:21:34.379Z</published>
+    <updated>2026-12-28T04:21:34.379Z</updated>
+    <summary>Budapest · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>GEBÄUDEREINIGER/ HAUS-MEISTER (m/w/d) – HRS Reinigungsservice GmbH</title>
+    <id>https://haszno.com/hu/allasok/kulso/749102</id>
+    <link href="https://haszno.com/hu/allasok/kulso/749102"/>
+    <published>2026-12-28T04:21:34.367Z</published>
+    <updated>2026-12-28T04:21:34.367Z</updated>
+    <summary>Und · Haszno Score 75/100</summary>
+  </entry>
   <entry>
     <title>Staff Platform Engineer - EU – Ashby</title>
     <id>https://haszno.com/hu/allasok/kulso/747378</id>
@@ -389,21 +405,5 @@
     <published>2026-12-27T12:55:05.000Z</published>
     <updated>2026-12-27T12:55:05.000Z</updated>
     <summary>Kaposvár · Haszno Score 85/100</summary>
-  </entry>
-  <entry>
-    <title>Építőipari Projektmenedzser / Építésvezető – Ekisz Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/740962</id>
-    <link href="https://haszno.com/hu/allasok/kulso/740962"/>
-    <published>2026-12-27T12:50:07.000Z</published>
-    <updated>2026-12-27T12:50:07.000Z</updated>
-    <summary>Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>IT rendszergazda – Interfa Butoripari Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/740998</id>
-    <link href="https://haszno.com/hu/allasok/kulso/740998"/>
-    <published>2026-12-27T12:25:07.000Z</published>
-    <updated>2026-12-27T12:25:07.000Z</updated>
-    <summary>Szany · Haszno Score 83/100</summary>
   </entry>
 </feed>

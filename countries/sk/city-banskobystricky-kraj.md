@@ -49,9 +49,9 @@ Haszno Score: **71**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/639167) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **76**
+- [Reprezentant ČSOB Poisťovne pre stredné Slovensko (M/Ž)](https://haszno.com/hu/allasok/kulso/639167) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **78**
 
 ## Förch Slovensko s.r.o. (1)
 

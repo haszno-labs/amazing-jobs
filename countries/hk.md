@@ -1,16 +1,15 @@
 # Hong Kong SAR China – Hongkong KKT
 
-27 open jobs · 12 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+27 open jobs · 12 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Principal/Senior Software Engineer, Mobile, CEX](https://haszno.com/hu/allasok/kulso/747799) – OKX – Hong Kong, Hong Kong SAR · **81** · 🆕
 - [Product Manager / Director, Structured Products](https://haszno.com/hu/allasok/kulso/747798) – OKX – Hong Kong, Hong Kong SAR · **79** · 🆕
 - [People Operations Specialist - Regional](https://haszno.com/hu/allasok/kulso/742042) – BJAK – Hong Kong SAR China · remote · **80** · 🆕
 - [Head of Finance](https://haszno.com/hu/allasok/kulso/737373) – BJAK – Hong Kong SAR China · remote · **80** · 🆕
-- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738482) – Freightos – Hong Kong · **73** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -50,7 +49,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738482) – Hong Kong · **73** · 🆕
+- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738482) – Hong Kong · **73**
 
 ## Lalamove (1)
 

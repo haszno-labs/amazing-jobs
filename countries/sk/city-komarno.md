@@ -49,10 +49,10 @@ Haszno Score: **77**/100
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Poradca - ČSOB Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/575212) – Komárno · **64**
-- [Klientsky pracovník pre Poštovú banku - Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/557156) – Komárno · **74**
+- [Poradca - ČSOB Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/575212) – Komárno · **66**
+- [Klientsky pracovník pre Poštovú banku - Komárno (M/Ž)](https://haszno.com/hu/allasok/kulso/557156) – Komárno · **76**
 
 ## Duna Electronics, s.r.o. (2)
 

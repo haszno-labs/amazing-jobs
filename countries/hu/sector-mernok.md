@@ -1,11 +1,12 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-234 open jobs · 163 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+235 open jobs · 164 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/749103) – DXC Technology – Budapest · **82** · 🆕
 - [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Sanofi – Miskolc · **80** · 🆕
 - [Alkalmazástechnikus](https://haszno.com/hu/allasok/kulso/741123) – Carsystem Hungaria Kft. – Hungary · **70** · 🆕
 - [Lebonyolító mérnök – árszakértés és költségelemzés](https://haszno.com/hu/allasok/kulso/740958) – Mav Palyamukodtetesi Zrt. – Budapest · **88** · 🆕
@@ -217,6 +218,12 @@ Haszno Score: **76**/100
 Haszno Score: **75**/100
 
 - [Környezetvédelmi koordinátor](https://haszno.com/hu/allasok/kulso/332696) – Százhalombatta · **75**
+
+## DXC Technology (1)
+
+Haszno Score: **82**/100
+
+- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/749103) – Budapest · **82** · 🆕
 
 ## E80 Group (1)
 

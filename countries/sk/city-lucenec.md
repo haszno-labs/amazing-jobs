@@ -49,9 +49,9 @@ Haszno Score: **71**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/546915) – Lučenec · **72**
+- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Lučenec (M/Ž)](https://haszno.com/hu/allasok/kulso/546915) – Lučenec · **74**
 
 ## H &amp; M Hennes &amp; Mauritz SK s.r.o. (1)
 

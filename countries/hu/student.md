@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-602 open jobs · 147 companies · Haszno Score 78/100
+603 open jobs · 148 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,6 +9,12 @@
 Haszno Score: **68**/100
 
 - [családsegítő](https://haszno.com/hu/allasok/kulso/575296) – Lenti · **68**
+
+## Abai Fórum Étterem (1)
+
+Haszno Score: **77**/100
+
+- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/749627) – Aba · **77**
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -783,7 +789,7 @@ Haszno Score: **79**/100
 - [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/575467) – Budapest XII. kerület · **78**
 - [Áruszállító segéd](https://haszno.com/hu/allasok/kulso/575466) – Budapest XIII. · **78**
 - [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575465) – Budapest III. · **75**
-- [Marketing adminisztrátor - diákmunka](https://haszno.com/hu/allasok/kulso/572031) – Törökbálint · **80**
+- [Marketing adminisztrátor - diákmunka](https://haszno.com/hu/allasok/kulso/572031) – Törökbálint · **78**
 - [Pénztáros és árufeltöltő](https://haszno.com/hu/allasok/kulso/565149) – Dunaharaszti · **70**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/565148) – Soroksár · **78**
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/565147) – Budapest XI. · **70**
@@ -1074,15 +1080,15 @@ Haszno Score: **77**/100
 
 ## Pannon Work Iskolaszövetkezet (8)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Zala · **85**
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **85**
 - [Leltározó - diákmunka](https://haszno.com/hu/allasok/kulso/660578) – Hungary · **77**
 - [E-Sport Streamer - Diákmunka](https://haszno.com/hu/allasok/kulso/601350) – Kaposvár · **80**
-- [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Tatabánya · **80**
-- [Adminisztratív diákmunka](https://haszno.com/hu/allasok/kulso/571910) – Kornye · **80**
-- [Adminisztrációs diákmunka](https://haszno.com/hu/allasok/kulso/571909) – Kornye · **80**
+- [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Tatabánya · **78**
+- [Adminisztratív diákmunka](https://haszno.com/hu/allasok/kulso/571910) – Kornye · **78**
+- [Adminisztrációs diákmunka](https://haszno.com/hu/allasok/kulso/571909) – Kornye · **78**
 - [Karbantartó gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/524204) – Győr · **78**
 
 ## Pappas Auto Magyarország Kft. (2)

@@ -557,11 +557,11 @@ Haszno Score: **73**/100
 
 ## EXL (3)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/538167) – Canada · **68**
-- [Sr Product Manager](https://haszno.com/hu/allasok/kulso/538135) – Canada · **68**
-- [Data Product Analyst](https://haszno.com/hu/allasok/kulso/538133) – Canada · **68**
+- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/538167) – Canada · **70**
+- [Sr Product Manager](https://haszno.com/hu/allasok/kulso/538135) – Canada · **70**
+- [Data Product Analyst](https://haszno.com/hu/allasok/kulso/538133) – Canada · **70**
 
 ## EY (1)
 

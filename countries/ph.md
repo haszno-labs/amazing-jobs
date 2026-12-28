@@ -225,10 +225,10 @@ Haszno Score: **64**/100
 
 ## EXL (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Lead Assistant Manager \| Sapphire \| Financial Analyst \| Shared Services](https://haszno.com/hu/allasok/kulso/538175) – Philippines · **68**
-- [AssistantManager](https://haszno.com/hu/allasok/kulso/538160) – Philippines · **68**
+- [Lead Assistant Manager \| Sapphire \| Financial Analyst \| Shared Services](https://haszno.com/hu/allasok/kulso/538175) – Philippines · **70**
+- [AssistantManager](https://haszno.com/hu/allasok/kulso/538160) – Philippines · **70**
 
 ## Expedock (2)
 

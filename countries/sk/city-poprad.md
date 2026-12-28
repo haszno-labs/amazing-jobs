@@ -57,10 +57,10 @@ Haszno Score: **54**/100
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Obchodník pre Poprad - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/584498) – Poprad · **69**
-- [Sales Support Specialist pre pobočku ČSOB Leasing Poprad (M/Ž)](https://haszno.com/hu/allasok/kulso/575425) – Poprad · **69**
+- [Obchodník pre Poprad - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/584498) – Poprad · **71**
+- [Sales Support Specialist pre pobočku ČSOB Leasing Poprad (M/Ž)](https://haszno.com/hu/allasok/kulso/575425) – Poprad · **71**
 
 ## Decathlon SK s. r. o. (1)
 

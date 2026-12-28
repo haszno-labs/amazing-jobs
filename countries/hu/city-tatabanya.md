@@ -82,9 +82,9 @@ Haszno Score: **75**/100
 
 ## Pannon Work Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Tatabánya · **80**
+- [Betanított operátor - Diákmunka](https://haszno.com/hu/allasok/kulso/571977) – Tatabánya · **78**
 
 ## Pepco Hungary Kft. (1)
 

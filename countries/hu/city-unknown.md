@@ -630,9 +630,9 @@ Haszno Score: **69**/100
 
 ## Danubius Hotels Zrt. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Munkaruha- és mosodai munkatárs](https://haszno.com/hu/allasok/kulso/572061) – Hungary · **65**
+- [Munkaruha- és mosodai munkatárs](https://haszno.com/hu/allasok/kulso/572061) – Hungary · **63**
 
 ## Decathlon (1)
 
@@ -1274,9 +1274,9 @@ Haszno Score: **81**/100
 
 ## ICF Tech Hungary Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [QA Engineer](https://haszno.com/hu/allasok/kulso/37) – Hungary · remote · **77**
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/37) – Hungary · remote · **72**
 
 ## Idak Food Group AG (1)
 
@@ -2526,9 +2526,9 @@ Haszno Score: **69**/100
 
 ## Sobi (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Patient Journey Director CEE-Russia-Japan](https://haszno.com/hu/allasok/kulso/16420) – Hungary · remote · **74**
+- [Patient Journey Director CEE-Russia-Japan](https://haszno.com/hu/allasok/kulso/16420) – Hungary · remote · **72**
 
 ## Sodexo Services Kft. (1)
 
@@ -2834,7 +2834,7 @@ Haszno Score: **66**/100
 - [Network &amp; Security Engineering Manager](https://haszno.com/hu/allasok/kulso/619703) – Hungary · **64**
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/619671) – Hungary · **64**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/601379) – Hungary · **64**
-- [Toborzó Diák](https://haszno.com/hu/allasok/kulso/571990) – Hungary · **64**
+- [Toborzó Diák](https://haszno.com/hu/allasok/kulso/571990) – Hungary · **62**
 - [Csomagoló](https://haszno.com/hu/allasok/kulso/499377) – Hungary · **62**
 - [Pénzügyi Kontroller](https://haszno.com/hu/allasok/kulso/490913) – Hungary · **62**
 

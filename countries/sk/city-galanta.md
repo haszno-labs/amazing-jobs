@@ -59,9 +59,9 @@ Haszno Score: **64**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Klientsky pracovník pre Poštovú banku - Galanta (M/Ž)](https://haszno.com/hu/allasok/kulso/578992) – Galanta · **71**
+- [Klientsky pracovník pre Poštovú banku - Galanta (M/Ž)](https://haszno.com/hu/allasok/kulso/578992) – Galanta · **73**
 
 ## DAISY-ELEKTRO, spol. s r.o. (1)
 

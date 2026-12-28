@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,690 open jobs · 711 companies · Haszno Score 74/100 · 🆕 62 new in 24 h
+1,690 open jobs · 711 companies · Haszno Score 74/100 · 🆕 60 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (62)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (60)
 
 - [Senior Lead Software Engineer - Python - AI/LLM](https://haszno.com/hu/allasok/kulso/749084) – JPMorganChase – Plano, TX · **78** · 🆕
 - [Senior Software Engineer – AI &amp; Agentic Engineering](https://haszno.com/hu/allasok/kulso/749082) – The Hartford India – Greater Hyderabad Area · **73** · 🆕
@@ -46,7 +46,7 @@
 - [B2B Meta Ads &amp; Creative Lead](https://haszno.com/hu/allasok/kulso/742935) – Scalify – Moldova, Ukraine · **73** · 🆕
 - [Business Development Representative - ANZ (AU)](https://haszno.com/hu/allasok/kulso/738320) – The Descartes – Australia, New Zealand · **70** · 🆕
 - [Management Associate (m/w/d)](https://haszno.com/hu/allasok/kulso/738167) – Dr. Borsche GmbH – Hagen · **79** · 🆕
-- … 22 more, marked 🆕 in the company list (all parts)
+- … 20 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -400,9 +400,9 @@ Haszno Score: **68**/100
 
 ## Archer (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Lead Large Language Model Engineer](https://haszno.com/hu/allasok/kulso/696512) – Tampa, FL · **76**
+- [Lead Large Language Model Engineer](https://haszno.com/hu/allasok/kulso/696512) – Tampa, FL · **78**
 
 ## Ardap Care GmbH (1)
 
@@ -2905,8 +2905,8 @@ Haszno Score: **74**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738500) – Guatemala · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738497) – Costa Rica · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738484) – Dominican Republic · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738477) – Belize · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738484) – Dominican Republic · **77**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738477) – Belize · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738464) – Panama · **77** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738442) – El Salvador · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738441) – Costa Rica · **77** · 🆕
@@ -3337,9 +3337,9 @@ Haszno Score: **62**/100
 
 ## OPSWAT (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Global Head of Supply Chain](https://haszno.com/hu/allasok/kulso/599774) – Singapore- Remote; Tampa, Florida, United States; Veszprém, Veszprém, Hungary · **78**
+- [Global Head of Supply Chain](https://haszno.com/hu/allasok/kulso/599774) – Singapore- Remote; Tampa, Florida, United States; Veszprém, Veszprém, Hungary · **80**
 
 ## Optigrün international AG (1)
 

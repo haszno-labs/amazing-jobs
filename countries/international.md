@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,186 open jobs · 1,607 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
+5,183 open jobs · 1,606 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -929,7 +929,7 @@ Haszno Score: **75**/100
 - [Mid-Market Customer Success Manager - EMEA (German speaking)](https://haszno.com/hu/allasok/kulso/499924) – remote · **76**
 - [Senior DevSecOps Engineer](https://haszno.com/hu/allasok/kulso/468081) – remote · **71**
 - [Senior Security Platform Engineer - Secure Delivery](https://haszno.com/hu/allasok/kulso/468079) – remote · **71**
-- [Manager of Implementations, High Touch - EMEA](https://haszno.com/hu/allasok/kulso/438727) – remote · **71**
+- [Manager of Implementations, High Touch - EMEA](https://haszno.com/hu/allasok/kulso/438727) – remote · **68**
 
 ## AsiaLocalize (2)
 
@@ -1545,14 +1545,13 @@ Haszno Score: **67**/100
 
 - [Senior Customer Success Manager (m/f/d) - DACH](https://haszno.com/hu/allasok/kulso/1960) – remote · **67**
 
-## Boosta (5)
+## Boosta (4)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
 - [Junior CRM Specialist \| Partner Company](https://haszno.com/hu/allasok/kulso/298270) – remote · **75**
 - [Media Buying Team Lead \| Partner Company](https://haszno.com/hu/allasok/kulso/166640) – remote · **69**
 - [Growth Product Manager \| Uplift](https://haszno.com/hu/allasok/kulso/82687) – remote · **69**
-- [UAC Media Buyer (Freelance) \| Yeep](https://haszno.com/hu/allasok/kulso/2403) – remote · **65**
 - [Middle SEO Specialist](https://haszno.com/hu/allasok/kulso/90) – remote · **73**
 
 ## bored panda (6)
@@ -4754,10 +4753,10 @@ Haszno Score: **78**/100
 
 ## Hedepy (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [SEO &amp; GEO Manager](https://haszno.com/hu/allasok/kulso/283379) – remote · **76**
-- [B2B Marketing Specialist for Hungary](https://haszno.com/hu/allasok/kulso/17405) – remote · **72**
+- [B2B Marketing Specialist for Hungary](https://haszno.com/hu/allasok/kulso/17405) – remote · **67**
 
 ## Hedera Dx (1)
 
@@ -6517,9 +6516,9 @@ Haszno Score: **64**/100
 
 ## Loadsmart (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Marketing Demand Generation Manager, Europe](https://haszno.com/hu/allasok/kulso/438905) – Poland, United Kingdom · remote · **71**
+- [Marketing Demand Generation Manager, Europe](https://haszno.com/hu/allasok/kulso/438905) – Poland, United Kingdom · remote · **68**
 
 ## LocalEyes (10)
 
@@ -6567,7 +6566,7 @@ Haszno Score: **80**/100
 - [SAP GRC and Security Architect](https://haszno.com/hu/allasok/kulso/194994) – remote · **80**
 - [Senior Databricks AI Engineer](https://haszno.com/hu/allasok/kulso/194990) – remote · **78**
 - [SAP EPPM Architect](https://haszno.com/hu/allasok/kulso/192436) – remote · **76**
-- [SAP ESG Architect](https://haszno.com/hu/allasok/kulso/192420) – remote · **78**
+- [SAP ESG Architect](https://haszno.com/hu/allasok/kulso/192420) – remote · **74**
 - [Citrix Platform Engineer - AWS &amp; DevOps](https://haszno.com/hu/allasok/kulso/2464) – remote · **74**
 
 ## Loopring (1)

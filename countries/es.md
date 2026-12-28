@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-222 open jobs · 103 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+222 open jobs · 103 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/747702) – CTI – Spain · **70** · 🆕
 - [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Tusclasesparticulares – Spain · **75** · 🆕
@@ -14,7 +14,6 @@
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Mindrift – Spain · **77** · 🆕
 - [GRC Engineer](https://haszno.com/hu/allasok/kulso/737166) – Fever – Spain · remote · **80** · 🆕
 - [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/737168) – Fever – Spain · remote · **78** · 🆕
-- [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/738481) – Checkmarx – Spain · **73** · 🆕
 
 ## 1NCE (1)
 
@@ -100,7 +99,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **73**/100
 
-- [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/738481) – Spain · **73** · 🆕
+- [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/738481) – Spain · **73**
 
 ## Client Server (2)
 

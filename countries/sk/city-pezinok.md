@@ -42,9 +42,9 @@ Haszno Score: **77**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Klientsky pracovník pre Poštovú banku - Pezinok (M/Ž)](https://haszno.com/hu/allasok/kulso/578989) – Pezinok · **66**
+- [Klientsky pracovník pre Poštovú banku - Pezinok (M/Ž)](https://haszno.com/hu/allasok/kulso/578989) – Pezinok · **68**
 
 ## Family Dental Care s. r. o. (1)
 

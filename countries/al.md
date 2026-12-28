@@ -1,12 +1,8 @@
 # Albania – Albánia
 
-7 open jobs · 4 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+7 open jobs · 4 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738491) – Mindrift – Albania · **77** · 🆕
 
 ## Deloitte (1)
 
@@ -18,7 +14,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738491) – Albania · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738491) – Albania · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707553) – Albania · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697419) – Albania · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551576) – Albania · **70**

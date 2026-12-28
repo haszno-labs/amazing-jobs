@@ -1,13 +1,14 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,445 open jobs · 958 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+2,445 open jobs · 958 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
 - [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
+- [Business architekt pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/749092) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
 
@@ -1404,43 +1405,43 @@ Haszno Score: **71**/100
 
 ## ČSOB Finančná skupina (35)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Junior DWH pre ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/723781) – Bratislava · **76**
-- [Dátový inžinier pre platformu Rainbow (m/ž)](https://haszno.com/hu/allasok/kulso/723780) – Bratislava · **74**
-- [Architekt riešení biznis inteligencie (m/ž)](https://haszno.com/hu/allasok/kulso/723779) – Bratislava · **74**
-- [Manažér tímu Controlling a reporting pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/723778) – Bratislava · **74**
-- [Property Manager \| Komerčné nehnuteľnosti pre PB Servis (M/Ž)](https://haszno.com/hu/allasok/kulso/723777) – Bratislava · **74**
-- [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/685265) – Bratislava · **74**
-- [Aplikačný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/650944) – Bratislava · **74**
-- [Prémiový bankár – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639170) – Bratislava · **76**
-- [Poradca senior - ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639169) – Bratislava · **74**
-- [Poradca – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639168) – Bratislava · **74**
-- [Špecialista pre riadenie aktív a pasív (ALM) - ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/639157) – Bratislava · **74**
-- [Brigádnik pre divíziu viazaných finančných agentov ČSOB Poisťovňa (M/Ž)](https://haszno.com/hu/allasok/kulso/636628) – Bratislava · **74**
-- [Účtovník pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/625545) – Bratislava · **71**
-- [PPC špecialista ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/608726) – Bratislava · **74**
-- [Business architekt pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/592402) – Bratislava · **65**
-- [Pracovník infolinky pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/587765) – Bratislava · **71**
-- [Senior metodik účtovníctva pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/585128) – Bratislava · **69**
-- [IT analytik pre digitálne kanály (M/Ž)](https://haszno.com/hu/allasok/kulso/584462) – Bratislava · **69**
-- [Android developer pre ČSOB SmartBanking (M/Ž)](https://haszno.com/hu/allasok/kulso/584461) – Bratislava · **69**
-- [iOS developer pre ČSOB SmartBanking (M/Ž)](https://haszno.com/hu/allasok/kulso/584460) – Bratislava · **71**
-- [Business aplikačný administrátor pre SmartSlužby+ v ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/582341) – Bratislava · **69**
-- [Product owner pre oblasť inovácií (M/Ž)](https://haszno.com/hu/allasok/kulso/582336) – Bratislava · **69**
-- [Analytik zákazníckych kampaní (M/Ž)](https://haszno.com/hu/allasok/kulso/582264) – Bratislava · **69**
-- [Účtovník pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/578302) – Bratislava · **72**
-- [IT analytik pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/578256) – Bratislava · **72**
-- [ICT Business analytik pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/578253) – Bratislava · **72**
-- [Špecialista odmeňovania a benefitov pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/576570) – Bratislava · **71**
-- [Solution Architect pre oblasť digitálneho vývoja (m/ž)](https://haszno.com/hu/allasok/kulso/574999) – Bratislava · **71**
-- [Špecialista riadenia rizík pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/574998) – Bratislava · **69**
-- [Špecialista riadenia ICT rizík a bezpečnostnej governance (M/Ž)](https://haszno.com/hu/allasok/kulso/574643) – Bratislava · **69**
-- [Fullstack Java developer pre vývoj webových riešení (m/ž)](https://haszno.com/hu/allasok/kulso/574487) – Bratislava · **72**
-- [Java developer pre vývoj mobilného bankovníctva (m/ž)](https://haszno.com/hu/allasok/kulso/574486) – Bratislava · **72**
-- [Senior Projektový manažér pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/557634) – Bratislava · **69**
-- [Helpdesk pre pobočky v ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/557381) – Bratislava · **74**
-- [Expert pre oblasť účtovníctva a finančného reportingu pre ČSOB Poisťovni (M/Ž)](https://haszno.com/hu/allasok/kulso/541443) – Bratislava · **72**
+- [Business architekt pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/749092) – Bratislava · **76** · 🆕
+- [Junior DWH pre ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/723781) – Bratislava · **78**
+- [Dátový inžinier pre platformu Rainbow (m/ž)](https://haszno.com/hu/allasok/kulso/723780) – Bratislava · **76**
+- [Architekt riešení biznis inteligencie (m/ž)](https://haszno.com/hu/allasok/kulso/723779) – Bratislava · **76**
+- [Manažér tímu Controlling a reporting pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/723778) – Bratislava · **76**
+- [Property Manager \| Komerčné nehnuteľnosti pre PB Servis (M/Ž)](https://haszno.com/hu/allasok/kulso/723777) – Bratislava · **76**
+- [Release Coordinator ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/685265) – Bratislava · **76**
+- [Aplikačný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/650944) – Bratislava · **76**
+- [Prémiový bankár – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639170) – Bratislava · **78**
+- [Poradca senior - ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639169) – Bratislava · **76**
+- [Poradca – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639168) – Bratislava · **76**
+- [Špecialista pre riadenie aktív a pasív (ALM) - ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/639157) – Bratislava · **76**
+- [Brigádnik pre divíziu viazaných finančných agentov ČSOB Poisťovňa (M/Ž)](https://haszno.com/hu/allasok/kulso/636628) – Bratislava · **76**
+- [Účtovník pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/625545) – Bratislava · **73**
+- [PPC špecialista ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/608726) – Bratislava · **76**
+- [Pracovník infolinky pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/587765) – Bratislava · **73**
+- [Senior metodik účtovníctva pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/585128) – Bratislava · **71**
+- [IT analytik pre digitálne kanály (M/Ž)](https://haszno.com/hu/allasok/kulso/584462) – Bratislava · **71**
+- [Android developer pre ČSOB SmartBanking (M/Ž)](https://haszno.com/hu/allasok/kulso/584461) – Bratislava · **71**
+- [iOS developer pre ČSOB SmartBanking (M/Ž)](https://haszno.com/hu/allasok/kulso/584460) – Bratislava · **73**
+- [Business aplikačný administrátor pre SmartSlužby+ v ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/582341) – Bratislava · **71**
+- [Product owner pre oblasť inovácií (M/Ž)](https://haszno.com/hu/allasok/kulso/582336) – Bratislava · **71**
+- [Analytik zákazníckych kampaní (M/Ž)](https://haszno.com/hu/allasok/kulso/582264) – Bratislava · **71**
+- [Účtovník pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/578302) – Bratislava · **74**
+- [IT analytik pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/578256) – Bratislava · **74**
+- [ICT Business analytik pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/578253) – Bratislava · **74**
+- [Špecialista odmeňovania a benefitov pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/576570) – Bratislava · **73**
+- [Solution Architect pre oblasť digitálneho vývoja (m/ž)](https://haszno.com/hu/allasok/kulso/574999) – Bratislava · **73**
+- [Špecialista riadenia rizík pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/574998) – Bratislava · **71**
+- [Špecialista riadenia ICT rizík a bezpečnostnej governance (M/Ž)](https://haszno.com/hu/allasok/kulso/574643) – Bratislava · **71**
+- [Fullstack Java developer pre vývoj webových riešení (m/ž)](https://haszno.com/hu/allasok/kulso/574487) – Bratislava · **74**
+- [Java developer pre vývoj mobilného bankovníctva (m/ž)](https://haszno.com/hu/allasok/kulso/574486) – Bratislava · **74**
+- [Senior Projektový manažér pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/557634) – Bratislava · **71**
+- [Helpdesk pre pobočky v ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/557381) – Bratislava · **76**
+- [Expert pre oblasť účtovníctva a finančného reportingu pre ČSOB Poisťovni (M/Ž)](https://haszno.com/hu/allasok/kulso/541443) – Bratislava · **74**
 
 ## Cushman &amp; Wakefield Slovensko s.r.o. (2)
 

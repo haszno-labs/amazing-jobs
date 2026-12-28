@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,009 open jobs · 546 companies · Haszno Score 72/100 · 🆕 48 new in 24 h
+2,009 open jobs · 546 companies · Haszno Score 72/100 · 🆕 47 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
 
 - [C++ Software Engineer Cluj-Napoca](https://haszno.com/hu/allasok/kulso/745735) – TODAY SOFTWARE SOLUTIONS SRL – Cluj-Napoca · **84** · 🆕
 - [ML Solutions Engineer](https://haszno.com/hu/allasok/kulso/745736) – BYTEX ENGINEERING SRL – Romania · remote · **82** · 🆕
@@ -46,7 +46,7 @@
 - [Reprezentant vanzari echipamente HoReCa](https://haszno.com/hu/allasok/kulso/744368) – MAXIGEL Romania – București · **71** · 🆕
 - [Coding Expert, AI Trainer](https://haszno.com/hu/allasok/kulso/742931) – Wintermeyer Ventures – Romania · **55** · 🆕
 - [Trade Activator - Philip Morris - Targoviste](https://haszno.com/hu/allasok/kulso/738633) – Interbrands – Târgoviște (Dâmbovița) · **72** · 🆕
-- … 8 more, marked 🆕 in the company list (all parts)
+- … 7 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -274,7 +274,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **70**/100
 
-- [AWS Connect Engineer](https://haszno.com/hu/allasok/kulso/738472) – Romania · **70** · 🆕
+- [AWS Connect Engineer](https://haszno.com/hu/allasok/kulso/738472) – Romania · **70**
 
 ## ALPIN SUN SRL (5)
 
@@ -643,9 +643,9 @@ Haszno Score: **75**/100
 
 ## BARDI AUTO SRL (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Manager punct lucru (Piese auto)](https://haszno.com/hu/allasok/kulso/613264) – Baia Mare · **71**
+- [Manager punct lucru (Piese auto)](https://haszno.com/hu/allasok/kulso/613264) – Baia Mare · **68**
 - [Manager punct lucru (Piese auto)](https://haszno.com/hu/allasok/kulso/613263) – București · **71**
 
 ## BDS RO SPORT S.R.L. (1)
@@ -1001,7 +1001,7 @@ Haszno Score: **58**/100
 - [Project Controller &amp; Business Analyst](https://haszno.com/hu/allasok/kulso/616080) – București · **66**
 - [Instructor de Inot &amp; Salvamar – 40% din fiecare abonament](https://haszno.com/hu/allasok/kulso/616072) – București · **47**
 - [Director Vanzari](https://haszno.com/hu/allasok/kulso/613998) – Craiova · **59**
-- [ASISTENT MANAGER](https://haszno.com/hu/allasok/kulso/613265) – Oradea · **50**
+- [ASISTENT MANAGER](https://haszno.com/hu/allasok/kulso/613265) – Oradea · **47**
 - [CONSILIER JURIDIC DEFINITIV](https://haszno.com/hu/allasok/kulso/612953) – Oradea · **52**
 - [Sudor in Sibiu](https://haszno.com/hu/allasok/kulso/556801) – Sibiu · **58**
 - [Agent vanzari-echipamente de ambalat](https://haszno.com/hu/allasok/kulso/556675) – Brașov · **62**

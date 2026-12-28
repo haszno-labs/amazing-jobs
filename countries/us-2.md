@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 270 new in 24 h
+9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 256 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -229,7 +229,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Telecom Tax Staff II](https://haszno.com/hu/allasok/kulso/738480) – United States · **73** · 🆕
+- [Telecom Tax Staff II](https://haszno.com/hu/allasok/kulso/738480) – United States · **73**
 - [Senior Accountant - Outsourced Accounting Services – Healthcare Team](https://haszno.com/hu/allasok/kulso/675698) – United States · **73**
 
 ## Eklabre Corp (1)
@@ -1172,57 +1172,57 @@ Haszno Score: **65**/100
 
 ## EXL (49)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [VP, Marketing Solutions Strategy &amp; Client Services Lead](https://haszno.com/hu/allasok/kulso/675676) – United States · **75**
-- [GCP Data Engineer](https://haszno.com/hu/allasok/kulso/602928) – United States · **70**
-- [Production Engineer](https://haszno.com/hu/allasok/kulso/538189) – United States · **68**
-- [Diagnosis-Related Group (DRG) Manager](https://haszno.com/hu/allasok/kulso/538188) – United States · **68**
-- [VP2 Product &amp; Strategy - Decision.ai](https://haszno.com/hu/allasok/kulso/538186) – United States · **68**
-- [Coordinator - PT](https://haszno.com/hu/allasok/kulso/538185) – United States · **68**
-- [Payment Integrity Subject Matter Expert - Inpatient/Outpatient](https://haszno.com/hu/allasok/kulso/538184) – United States · **68**
-- [Quality Analyst &amp; Trainer for Home Health](https://haszno.com/hu/allasok/kulso/538183) – United States · **68**
-- [Vice President Payment Integrity - Innovations &amp; Solutions](https://haszno.com/hu/allasok/kulso/538182) – United States · **68**
-- [Senior Marketing Analytics Consultant](https://haszno.com/hu/allasok/kulso/538181) – United States · **68**
-- [Vice President Account Management](https://haszno.com/hu/allasok/kulso/538180) – United States · **68**
-- [Phone Auditor - Remote](https://haszno.com/hu/allasok/kulso/538179) – United States · **68**
-- [Master Premium Insurance Auditor - Remote](https://haszno.com/hu/allasok/kulso/538178) – United States · **68**
-- [Software Architect – Healthcare AI &amp; Cloud Solutions](https://haszno.com/hu/allasok/kulso/538177) – United States · **68**
-- [Temp- Onboarding and Operations Coordinator](https://haszno.com/hu/allasok/kulso/538176) – United States · **68**
-- [Senior Manager - APR DRG Concept Development Analyst](https://haszno.com/hu/allasok/kulso/538174) – United States · **68**
-- [Assistant Vice President of Quality – Payment Integrity, Healthcare](https://haszno.com/hu/allasok/kulso/538172) – United States · **68**
-- [Collections Analytics Manager – Credit Cards](https://haszno.com/hu/allasok/kulso/538171) – United States · **68**
-- [Training Manager - Premium Audit](https://haszno.com/hu/allasok/kulso/538169) – United States · **68**
-- [VP Sales](https://haszno.com/hu/allasok/kulso/538168) – United States · **68**
-- [Diagnosis-Related Group (DRG) Auditor III](https://haszno.com/hu/allasok/kulso/538166) – United States · **68**
-- [Provider Engagement Project Manager](https://haszno.com/hu/allasok/kulso/538165) – United States · **68**
-- [Full Stack Product Engineer](https://haszno.com/hu/allasok/kulso/538163) – United States · **68**
-- [Vice President Sales Support (Payment Integrity)](https://haszno.com/hu/allasok/kulso/538162) – United States · **68**
-- [Senior Actuarial Analyst](https://haszno.com/hu/allasok/kulso/538161) – United States · **68**
-- [Tier II Coordinator](https://haszno.com/hu/allasok/kulso/538159) – United States · **68**
-- [Life &amp; Annuity Transformation Leader, TPA - VP2](https://haszno.com/hu/allasok/kulso/538157) – United States · **68**
-- [Sr. Healthcare Data Analyst](https://haszno.com/hu/allasok/kulso/538156) – United States · **68**
-- [AWS Engineer](https://haszno.com/hu/allasok/kulso/538154) – United States · **68**
-- [Auditor II](https://haszno.com/hu/allasok/kulso/538153) – United States · **68**
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/538150) – United States · **68**
-- [AVP-Solution Architect](https://haszno.com/hu/allasok/kulso/538149) – United States · **68**
-- [Junior Subrogation Specialist](https://haszno.com/hu/allasok/kulso/538148) – United States · **68**
-- [Training Coordinator, Healthcare](https://haszno.com/hu/allasok/kulso/538147) – United States · **68**
-- [Payment Integrity Concept Development SME](https://haszno.com/hu/allasok/kulso/538146) – United States · **68**
-- [Technical Recruiter - Data Management](https://haszno.com/hu/allasok/kulso/538145) – United States · **68**
-- [Clinical Validation Audit Quality Manager](https://haszno.com/hu/allasok/kulso/538144) – United States · **68**
-- [Senior Engagement Manager - Program Management](https://haszno.com/hu/allasok/kulso/538143) – United States · **68**
-- [VP Client Partner - Large Banks Client Focus](https://haszno.com/hu/allasok/kulso/538139) – United States · **68**
-- [Senior Elite Premium Insurance Auditor](https://haszno.com/hu/allasok/kulso/538138) – United States · **68**
-- [Loss Control Reviewer (Part Time)](https://haszno.com/hu/allasok/kulso/538136) – United States · **68**
-- [Quality Analyst - Clinical Validation Auditor (CVA), Healthcare](https://haszno.com/hu/allasok/kulso/538131) – United States · **68**
-- [DRG Quality Analyst IV - Healthcare](https://haszno.com/hu/allasok/kulso/538130) – United States · **68**
-- [VP New Business Sales - selling into client F&amp;A Departments](https://haszno.com/hu/allasok/kulso/538129) – United States · **68**
-- [Vice President, Applied AI Growth – Healthcare Markets](https://haszno.com/hu/allasok/kulso/538128) – United States · **68**
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/538127) – United States · **68**
-- [CRM Manager](https://haszno.com/hu/allasok/kulso/538126) – United States · **68**
-- [Senior Paralegal – Corporate Governance and Equity Administration](https://haszno.com/hu/allasok/kulso/538125) – United States · **68**
-- [Diagnosis-Related Group (DRG) - Auditor III, Healthcare](https://haszno.com/hu/allasok/kulso/538103) – United States · **68**
+- [VP, Marketing Solutions Strategy &amp; Client Services Lead](https://haszno.com/hu/allasok/kulso/675676) – United States · **77**
+- [GCP Data Engineer](https://haszno.com/hu/allasok/kulso/602928) – United States · **72**
+- [Production Engineer](https://haszno.com/hu/allasok/kulso/538189) – United States · **70**
+- [Diagnosis-Related Group (DRG) Manager](https://haszno.com/hu/allasok/kulso/538188) – United States · **70**
+- [VP2 Product &amp; Strategy - Decision.ai](https://haszno.com/hu/allasok/kulso/538186) – United States · **70**
+- [Coordinator - PT](https://haszno.com/hu/allasok/kulso/538185) – United States · **70**
+- [Payment Integrity Subject Matter Expert - Inpatient/Outpatient](https://haszno.com/hu/allasok/kulso/538184) – United States · **70**
+- [Quality Analyst &amp; Trainer for Home Health](https://haszno.com/hu/allasok/kulso/538183) – United States · **70**
+- [Vice President Payment Integrity - Innovations &amp; Solutions](https://haszno.com/hu/allasok/kulso/538182) – United States · **70**
+- [Senior Marketing Analytics Consultant](https://haszno.com/hu/allasok/kulso/538181) – United States · **70**
+- [Vice President Account Management](https://haszno.com/hu/allasok/kulso/538180) – United States · **70**
+- [Phone Auditor - Remote](https://haszno.com/hu/allasok/kulso/538179) – United States · **70**
+- [Master Premium Insurance Auditor - Remote](https://haszno.com/hu/allasok/kulso/538178) – United States · **70**
+- [Software Architect – Healthcare AI &amp; Cloud Solutions](https://haszno.com/hu/allasok/kulso/538177) – United States · **70**
+- [Temp- Onboarding and Operations Coordinator](https://haszno.com/hu/allasok/kulso/538176) – United States · **70**
+- [Senior Manager - APR DRG Concept Development Analyst](https://haszno.com/hu/allasok/kulso/538174) – United States · **70**
+- [Assistant Vice President of Quality – Payment Integrity, Healthcare](https://haszno.com/hu/allasok/kulso/538172) – United States · **70**
+- [Collections Analytics Manager – Credit Cards](https://haszno.com/hu/allasok/kulso/538171) – United States · **70**
+- [Training Manager - Premium Audit](https://haszno.com/hu/allasok/kulso/538169) – United States · **70**
+- [VP Sales](https://haszno.com/hu/allasok/kulso/538168) – United States · **70**
+- [Diagnosis-Related Group (DRG) Auditor III](https://haszno.com/hu/allasok/kulso/538166) – United States · **70**
+- [Provider Engagement Project Manager](https://haszno.com/hu/allasok/kulso/538165) – United States · **70**
+- [Full Stack Product Engineer](https://haszno.com/hu/allasok/kulso/538163) – United States · **70**
+- [Vice President Sales Support (Payment Integrity)](https://haszno.com/hu/allasok/kulso/538162) – United States · **70**
+- [Senior Actuarial Analyst](https://haszno.com/hu/allasok/kulso/538161) – United States · **70**
+- [Tier II Coordinator](https://haszno.com/hu/allasok/kulso/538159) – United States · **70**
+- [Life &amp; Annuity Transformation Leader, TPA - VP2](https://haszno.com/hu/allasok/kulso/538157) – United States · **70**
+- [Sr. Healthcare Data Analyst](https://haszno.com/hu/allasok/kulso/538156) – United States · **70**
+- [AWS Engineer](https://haszno.com/hu/allasok/kulso/538154) – United States · **70**
+- [Auditor II](https://haszno.com/hu/allasok/kulso/538153) – United States · **70**
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/538150) – United States · **70**
+- [AVP-Solution Architect](https://haszno.com/hu/allasok/kulso/538149) – United States · **70**
+- [Junior Subrogation Specialist](https://haszno.com/hu/allasok/kulso/538148) – United States · **70**
+- [Training Coordinator, Healthcare](https://haszno.com/hu/allasok/kulso/538147) – United States · **70**
+- [Payment Integrity Concept Development SME](https://haszno.com/hu/allasok/kulso/538146) – United States · **70**
+- [Technical Recruiter - Data Management](https://haszno.com/hu/allasok/kulso/538145) – United States · **70**
+- [Clinical Validation Audit Quality Manager](https://haszno.com/hu/allasok/kulso/538144) – United States · **70**
+- [Senior Engagement Manager - Program Management](https://haszno.com/hu/allasok/kulso/538143) – United States · **70**
+- [VP Client Partner - Large Banks Client Focus](https://haszno.com/hu/allasok/kulso/538139) – United States · **70**
+- [Senior Elite Premium Insurance Auditor](https://haszno.com/hu/allasok/kulso/538138) – United States · **70**
+- [Loss Control Reviewer (Part Time)](https://haszno.com/hu/allasok/kulso/538136) – United States · **70**
+- [Quality Analyst - Clinical Validation Auditor (CVA), Healthcare](https://haszno.com/hu/allasok/kulso/538131) – United States · **70**
+- [DRG Quality Analyst IV - Healthcare](https://haszno.com/hu/allasok/kulso/538130) – United States · **70**
+- [VP New Business Sales - selling into client F&amp;A Departments](https://haszno.com/hu/allasok/kulso/538129) – United States · **70**
+- [Vice President, Applied AI Growth – Healthcare Markets](https://haszno.com/hu/allasok/kulso/538128) – United States · **70**
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/538127) – United States · **70**
+- [CRM Manager](https://haszno.com/hu/allasok/kulso/538126) – United States · **70**
+- [Senior Paralegal – Corporate Governance and Equity Administration](https://haszno.com/hu/allasok/kulso/538125) – United States · **70**
+- [Diagnosis-Related Group (DRG) - Auditor III, Healthcare](https://haszno.com/hu/allasok/kulso/538103) – United States · **70**
 
 ## EXOL (1)
 
@@ -9758,7 +9758,7 @@ Haszno Score: **74**/100
 Haszno Score: **75**/100
 
 - [Work-From-Home Life Insurance Agent \| Overland Park](https://haszno.com/hu/allasok/kulso/742925) – United States · **77** · 🆕
-- [Work From Home Life Insurance Agent - Vancouver](https://haszno.com/hu/allasok/kulso/738487) – United States · **77** · 🆕
+- [Work From Home Life Insurance Agent - Vancouver](https://haszno.com/hu/allasok/kulso/738487) – United States · **77**
 - [Work-From-Home Life Insurance Agent \| Providence](https://haszno.com/hu/allasok/kulso/738431) – United States · **77** · 🆕
 - [Life Insurance Agent - Remote \| Montgomery](https://haszno.com/hu/allasok/kulso/738430) – United States · **77** · 🆕
 - [Remote Life Insurance Agent \| Mobile](https://haszno.com/hu/allasok/kulso/738322) – United States · **77** · 🆕
@@ -10113,8 +10113,8 @@ Haszno Score: **68**/100
 Haszno Score: **74**/100
 
 - [Product Manager - Growth (technical or ex-product engineer)](https://haszno.com/hu/allasok/kulso/746631) – United States · remote · **74** · 🆕
-- [Backend Engineer - senior hire](https://haszno.com/hu/allasok/kulso/737399) – United States · remote · **74** · 🆕
-- [Customer Experience - 5th hire, build with AI](https://haszno.com/hu/allasok/kulso/737395) – United States · remote · **74** · 🆕
+- [Backend Engineer - senior hire](https://haszno.com/hu/allasok/kulso/737399) – United States · remote · **74**
+- [Customer Experience - 5th hire, build with AI](https://haszno.com/hu/allasok/kulso/737395) – United States · remote · **74**
 
 ## Kramer (1)
 
@@ -11183,7 +11183,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **74**/100
 
-- [Operations Subject Matter Expert (Senior)](https://haszno.com/hu/allasok/kulso/738479) – United States · **77** · 🆕
+- [Operations Subject Matter Expert (Senior)](https://haszno.com/hu/allasok/kulso/738479) – United States · **77**
 - [Network Engineer](https://haszno.com/hu/allasok/kulso/738432) – United States · **77** · 🆕
 - [Database Administrator (Senior)](https://haszno.com/hu/allasok/kulso/738423) – United States · **77** · 🆕
 - [Cloud Database Specialist / Data Architect](https://haszno.com/hu/allasok/kulso/738416) – United States · **77** · 🆕

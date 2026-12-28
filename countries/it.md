@@ -1959,10 +1959,10 @@ Haszno Score: **80**/100
 
 ## Datadog (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Enterprise Sales Engineer - Italy](https://haszno.com/hu/allasok/kulso/476561) – Italy · remote · **77**
-- [Director, Enterprise Sales (Italy)](https://haszno.com/hu/allasok/kulso/438902) – Italy · remote · **77**
+- [Director, Enterprise Sales (Italy)](https://haszno.com/hu/allasok/kulso/438902) – Italy · remote · **74**
 
 ## Dedalus (1)
 

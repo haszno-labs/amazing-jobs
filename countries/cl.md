@@ -1,14 +1,13 @@
 # Chile
 
-23 open jobs · 14 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+23 open jobs · 14 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Asistente Reclutamiento y Selección Reemplazo Remoto](https://haszno.com/hu/allasok/kulso/738389) – Pick Up Consultores SPA – Chile · **73** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738437) – Mindrift – Chile · **77** · 🆕
-- [Monitora o Monitor de Cámaras](https://haszno.com/hu/allasok/kulso/738483) – Logística S.A. – Chile · **70** · 🆕
 
 ## BairesDev (1)
 
@@ -60,7 +59,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Monitora o Monitor de Cámaras](https://haszno.com/hu/allasok/kulso/738483) – Chile · **70** · 🆕
+- [Monitora o Monitor de Cámaras](https://haszno.com/hu/allasok/kulso/738483) – Chile · **70**
 
 ## Mindrift (5)
 

@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 270 new in 24 h
+9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 256 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (270)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (256)
 
 - [Junior Game Developer](https://haszno.com/hu/allasok/kulso/747587) – RealityJam – United States · **70** · 🆕
 - [Remote Registered Dietitian (1099) \| Training Provided \| Evenings &amp; Weekends](https://haszno.com/hu/allasok/kulso/747590) – Allara Health – United States · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Senior Director Regulatory Affairs, CMC](https://haszno.com/hu/allasok/kulso/747640) – BeiGene – United States · **77** · 🆕
 - [Principal Solutions Architect, AI](https://haszno.com/hu/allasok/kulso/747638) – Trend Micro – United States · **73** · 🆕
 - [Senior Financial Analyst - Strategic Finance](https://haszno.com/hu/allasok/kulso/747647) – Sphera – United States · **75** · 🆕
-- … 230 more, marked 🆕 in the company list (all parts)
+- … 216 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -2427,9 +2427,9 @@ Haszno Score: **68**/100
 
 ## Archer (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/706671) – Austin, TX · remote · **74**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/706671) – Austin, TX · remote · **76**
 
 ## Archive (1)
 
@@ -8465,8 +8465,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **74**/100
 
-- [Enterprise Account Manager](https://haszno.com/hu/allasok/kulso/737400) – United States · remote · **74** · 🆕
-- [Lead Field &amp; Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/737396) – United States · remote · **74** · 🆕
+- [Enterprise Account Manager](https://haszno.com/hu/allasok/kulso/737400) – United States · remote · **74**
+- [Lead Field &amp; Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/737396) – United States · remote · **74**
 
 ## Clover Farms (1)
 
@@ -11044,7 +11044,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **81**/100
 
-- [Remote – MIP Accounting Software Project Manager (Fund Accounting, Government)](https://haszno.com/hu/allasok/kulso/738473) – United States · **81** · 🆕
+- [Remote – MIP Accounting Software Project Manager (Fund Accounting, Government)](https://haszno.com/hu/allasok/kulso/738473) – United States · **81**
 - [Remote – Database Engineer (API Middle Tier / MIP Accounting Integration, Govern](https://haszno.com/hu/allasok/kulso/738365) – United States · **81** · 🆕
 
 ## Diamond C Ranch (1)

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,264 open jobs · 2,666 companies · Haszno Score 74/100 · 🆕 396 new in 24 h
+12,265 open jobs · 2,667 companies · Haszno Score 74/100 · 🆕 397 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -5379,6 +5379,12 @@ Haszno Score: **70**/100
 - [Specialpedagog till Robertsfors kommun](https://haszno.com/hu/allasok/kulso/636493) – Robertsfors · **72**
 - [Socialsekreterare omsorg och LSS](https://haszno.com/hu/allasok/kulso/636415) – Robertsfors · **72**
 - [Gitarr och ensemblelärare](https://haszno.com/hu/allasok/kulso/580570) – Robertsfors · **67**
+
+## Robin Delselius i Nacka AB (1)
+
+Haszno Score: **77**/100
+
+- [Helgbagare sökes - Robin Delselius Bageri](https://haszno.com/hu/allasok/kulso/749614) – Nacka · **77** · 🆕
 
 ## Rodin Industri AB (2)
 

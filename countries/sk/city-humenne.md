@@ -21,9 +21,9 @@ Haszno Score: **74**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Klientsky pracovník pre Poštovú banku - Humenné (M/Ž)](https://haszno.com/hu/allasok/kulso/576709) – Humenné · **71**
+- [Klientsky pracovník pre Poštovú banku - Humenné (M/Ž)](https://haszno.com/hu/allasok/kulso/576709) – Humenné · **73**
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 

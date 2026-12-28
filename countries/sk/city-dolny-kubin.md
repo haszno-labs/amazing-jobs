@@ -1,6 +1,6 @@
 # Dolný Kubín · Slovakia – Szlovákia
 
-39 open jobs · 23 companies · Haszno Score 72/100
+39 open jobs · 23 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -47,10 +47,10 @@ Haszno Score: **59**/100
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – Dolný Kubín · **76**
-- [Poradca - ČSOB Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/546922) – Dolný Kubín · **72**
+- [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – Dolný Kubín · **78**
+- [Poradca - ČSOB Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/546922) – Dolný Kubín · **74**
 
 ## FONTANA, a.s. (2)
 

@@ -331,9 +331,9 @@ Haszno Score: **69**/100
 
 ## OKX (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Community Manager](https://haszno.com/hu/allasok/kulso/438903) – Netherlands · remote · **74**
+- [Community Manager](https://haszno.com/hu/allasok/kulso/438903) – Netherlands · remote · **71**
 
 ## OTTO Work Force Slovakia s.r.o. (6)
 

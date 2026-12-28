@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-395 open jobs · 228 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+398 open jobs · 231 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Szakmai vezető - Bérszámfejtési csoport](https://haszno.com/hu/allasok/kulso/747377) – EY – Budapest · **82** · 🆕
 - [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Dauch – Miskolc · **76** · 🆕
@@ -13,7 +13,6 @@
 - [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/735382) – Shapr3D – Budapest · **74** · 🆕
 - [Junior könyvelő](https://haszno.com/hu/allasok/kulso/741024) – Extor Holding Kft. – Budaörs · **78** · 🆕
 - [Országos kontroller](https://haszno.com/hu/allasok/kulso/727288) – HEINEKEN Hungária – Budapest · **77** · 🆕
-- [Controller (f/m/d)](https://haszno.com/hu/allasok/kulso/723941) – Axpo Group – Budapest · **71** · 🆕
 
 ## ABBYY (15)
 
@@ -136,7 +135,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **71**/100
 
-- [Controller (f/m/d)](https://haszno.com/hu/allasok/kulso/723941) – Budapest · **71** · 🆕
+- [Controller (f/m/d)](https://haszno.com/hu/allasok/kulso/723941) – Budapest · **71**
 
 ## Bakonykarszt Zrt. (1)
 
@@ -266,6 +265,12 @@ Haszno Score: **71**/100
 Haszno Score: **73**/100
 
 - [Mérlegképes könyvelő](https://haszno.com/hu/allasok/kulso/524232) – Budapest · **73**
+
+## Chart Industries, Inc. (1)
+
+Haszno Score: **83**/100
+
+- [Senior Corporate Accountant](https://haszno.com/hu/allasok/kulso/749101) – Budapest · **83**
 
 ## Chimpex Hungaria Kft. (1)
 
@@ -516,6 +521,12 @@ Haszno Score: **80**/100
 
 - [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672926) – Debrecen · **80**
 - [Spanish speaking Statutory Accounting Specialist](https://haszno.com/hu/allasok/kulso/672360) – Budapest · **80**
+
+## Ford Magyarország (1)
+
+Haszno Score: **80**/100
+
+- [Finance Analyst - France](https://haszno.com/hu/allasok/kulso/749098) – Szentendre · **80**
 
 ## Ford Petrányi (1)
 
@@ -1017,9 +1028,9 @@ Haszno Score: **85**/100
 
 ## Mv Suisse Conseil S (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Supplementary Health Insurance Advisor](https://haszno.com/hu/allasok/kulso/571924) – Rl · **65**
+- [Supplementary Health Insurance Advisor](https://haszno.com/hu/allasok/kulso/571924) – Rl · **63**
 
 ## MVM (1)
 
@@ -1340,6 +1351,12 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/532474) – Hungary · **73**
+
+## Tesco Magyarország (1)
+
+Haszno Score: **78**/100
+
+- [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/749095) – Budapest · remote · **78**
 
 ## TESCO STORES SR, a.s. (3)
 

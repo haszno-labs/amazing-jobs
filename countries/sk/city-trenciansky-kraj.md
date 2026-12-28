@@ -73,9 +73,9 @@ Haszno Score: **79**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Vzťahový manažér pre externé siete - ČSOB Poisťovňa (M/Ž)](https://haszno.com/hu/allasok/kulso/574640) – Bratislavský kraj, Trenčiansky kraj · **73**
+- [Vzťahový manažér pre externé siete - ČSOB Poisťovňa (M/Ž)](https://haszno.com/hu/allasok/kulso/574640) – Bratislavský kraj, Trenčiansky kraj · **75**
 
 ## DVA PLUS, s.r.o. (1)
 

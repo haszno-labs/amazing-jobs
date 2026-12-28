@@ -37,9 +37,9 @@ Haszno Score: **69**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Vzťahový manažér pre Poštovú banku - región západ (M/Ž)](https://haszno.com/hu/allasok/kulso/585163) – Bratislavský kraj, Trnavský kraj · **69**
+- [Vzťahový manažér pre Poštovú banku - región západ (M/Ž)](https://haszno.com/hu/allasok/kulso/585163) – Bratislavský kraj, Trnavský kraj · **71**
 
 ## DanCzek Bratislava, s.r.o. (1)
 

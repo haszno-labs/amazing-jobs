@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-51 open jobs · 34 companies · Haszno Score 78/100
+52 open jobs · 34 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -105,9 +105,9 @@ Haszno Score: **78**/100
 
 ## ICF Tech Hungary Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [QA Engineer](https://haszno.com/hu/allasok/kulso/37) – Hungary · remote · **77**
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/37) – Hungary · remote · **72**
 
 ## Idak Food Group AG (1)
 
@@ -134,12 +134,13 @@ Haszno Score: **80**/100
 - [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/559954) – Budapest II. · **75**
 - [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/405085) – Budapest II. kerület · **85**
 
-## OPSWAT (2)
+## OPSWAT (3)
 
 Haszno Score: **79**/100
 
-- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **80**
-- [AI Engineer, Employee Products](https://haszno.com/hu/allasok/kulso/599771) – Budapest, Hungary · **78**
+- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/749100) – Veszprém · **74**
+- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **82**
+- [AI Engineer, Employee Products](https://haszno.com/hu/allasok/kulso/599771) – Budapest, Hungary · **80**
 
 ## Poland and Central-Eastern Europe (2)
 

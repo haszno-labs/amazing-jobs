@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,490 open jobs · 943 companies · Haszno Score 74/100 · 🆕 152 new in 24 h
+2,490 open jobs · 943 companies · Haszno Score 74/100 · 🆕 151 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (152)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (151)
 
 - [Sales Manager\:in Business Development (m/w/d)](https://haszno.com/hu/allasok/kulso/747382) – SalesPotentials – Berlin, Remote · **69** · 🆕
 - [Social Media Marketing](https://haszno.com/hu/allasok/kulso/747381) – Medienberatung Blome – Berlin, Remote · **71** · 🆕
@@ -46,7 +46,7 @@
 - [IT Operations Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/747415) – Stealthrocketrystartup – Germany · **72** · 🆕
 - [Engineering Fellowship](https://haszno.com/hu/allasok/kulso/747420) – Augustus – Berlin · **76** · 🆕
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/747419) – Augustus – Berlin · **74** · 🆕
-- … 112 more, marked 🆕 in the company list (all parts)
+- … 111 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -1621,12 +1621,12 @@ Haszno Score: **76**/100
 
 ## Datadog (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Partner Manager - Channels (Central EMEA)](https://haszno.com/hu/allasok/kulso/516872) – Remote, Remote · **77**
 - [Senior Sales Engineer - Majors (Germany)](https://haszno.com/hu/allasok/kulso/512525) – Germany · remote · **75**
 - [Senior Partner Manager - Alliances (DACH)](https://haszno.com/hu/allasok/kulso/476557) – Germany · remote · **77**
-- [Director, Enterprise Sales (Germany)](https://haszno.com/hu/allasok/kulso/438904) – Germany · remote · **77**
+- [Director, Enterprise Sales (Germany)](https://haszno.com/hu/allasok/kulso/438904) – Germany · remote · **74**
 
 ## Dataguard (1)
 
@@ -2446,7 +2446,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **69**/100
 
-- [Mitarbeiter Prozess- und Qualitätsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/731957) – Essen · **69** · 🆕
+- [Mitarbeiter Prozess- und Qualitätsmanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/731957) – Essen · **69**
 
 ## fleetster (2)
 

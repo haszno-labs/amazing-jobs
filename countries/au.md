@@ -160,9 +160,9 @@ Haszno Score: **82**/100
 
 ## EXL (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – Australia · **68**
+- [1-1 Marketing Production Specialist](https://haszno.com/hu/allasok/kulso/538105) – Australia · **70**
 
 ## FICO (1)
 

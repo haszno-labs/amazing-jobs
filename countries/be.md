@@ -1,11 +1,12 @@
 # Belgium
 
-248 open jobs · 40 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+249 open jobs · 40 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Environment, Health and Safety Senior Director](https://haszno.com/hu/allasok/kulso/749094) – Umicore – Belgia · **76** · 🆕
 - [O&amp;O Project Chemist Tech&amp;Techn MW Proces](https://haszno.com/hu/allasok/kulso/747921) – Umicore – Belgia · **76** · 🆕
 
 ## AB InBev (12)
@@ -398,10 +399,11 @@ Haszno Score: **68**/100
 
 - [Warehouse](https://haszno.com/hu/allasok/kulso/560014) – Nazareth, 9810 Nazareth-De Pinte, Belgium · **68**
 
-## Umicore (26)
+## Umicore (27)
 
 Haszno Score: **73**/100
 
+- [Environment, Health and Safety Senior Director](https://haszno.com/hu/allasok/kulso/749094) – Belgia · **76** · 🆕
 - [O&amp;O Project Chemist Tech&amp;Techn MW Proces](https://haszno.com/hu/allasok/kulso/747921) – Belgia · **76** · 🆕
 - [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Belgia · **76**
 - [O&amp;O Project Chemist Technisch EOM](https://haszno.com/hu/allasok/kulso/622063) – Belgia · **71**

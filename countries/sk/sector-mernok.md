@@ -416,10 +416,10 @@ Haszno Score: **77**/100
 
 ## ČSOB Finančná skupina (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Dátový inžinier pre platformu Rainbow (m/ž)](https://haszno.com/hu/allasok/kulso/723780) – Bratislava · **74**
-- [Aplikačný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/650944) – Bratislava · **74**
+- [Dátový inžinier pre platformu Rainbow (m/ž)](https://haszno.com/hu/allasok/kulso/723780) – Bratislava · **76**
+- [Aplikačný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/650944) – Bratislava · **76**
 
 ## CVTI SR (2)
 

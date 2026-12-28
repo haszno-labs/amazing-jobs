@@ -1,18 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,556 open jobs · 1,275 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+3,553 open jobs · 1,274 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## THE AD.GENCY GmbH (1)
-
-Haszno Score: **69**/100
-
-- [Creative Strategist (m/w/d)](https://haszno.com/hu/allasok/kulso/433339) – remote · **69**
 
 ## The Agile Monkeys (1)
 
@@ -154,7 +148,7 @@ Haszno Score: **72**/100
 
 ## Toptal (7)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/499931) – remote · **75**
 - [SVP, Product](https://haszno.com/hu/allasok/kulso/499930) – remote · **75**
@@ -162,7 +156,7 @@ Haszno Score: **76**/100
 - [SVP, Product](https://haszno.com/hu/allasok/kulso/67245) – remote · **72**
 - [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/67174) – remote · **72**
 - [Vice President, International Enterprise](https://haszno.com/hu/allasok/kulso/44096) – Europe, Middle East, Africa, Asia Pacific · remote · **84**
-- [Vice President, International](https://haszno.com/hu/allasok/kulso/2389) – remote · **76**
+- [Vice President, International](https://haszno.com/hu/allasok/kulso/2389) – remote · **71**
 
 ## TraceLink (2)
 
@@ -276,14 +270,13 @@ Haszno Score: **63**/100
 
 - [Value Chain Refinery Optimization Consulting Opportunities (Haverly GRTMPS)](https://haszno.com/hu/allasok/kulso/491285) – remote · **63**
 
-## Tripledot Studios (4)
+## Tripledot Studios (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Fraud Analyst](https://haszno.com/hu/allasok/kulso/256455) – remote · **76**
 - [Product Manager - Lion Studios](https://haszno.com/hu/allasok/kulso/256390) – remote · **76**
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/248876) – remote · **76**
-- [Ad Monetisation Analyst](https://haszno.com/hu/allasok/kulso/2383) – remote · **67**
 
 ## TripleTen (1)
 
@@ -395,9 +388,9 @@ Haszno Score: **71**/100
 
 ## UBQ Group (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [SOC Lead (08\:00–17\:00 UTC)](https://haszno.com/hu/allasok/kulso/24) – remote · **74**
+- [SOC Lead (08\:00–17\:00 UTC)](https://haszno.com/hu/allasok/kulso/24) – remote · **71**
 
 ## Ucademy (1)
 

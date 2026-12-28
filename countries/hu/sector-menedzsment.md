@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-567 open jobs · 351 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+567 open jobs · 351 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [ISO Dokumentációs Koordinátor](https://haszno.com/hu/allasok/kulso/744890) – Hoya Vision Care – Budapest · **78** · 🆕
 - [Owner Information Coordinator](https://haszno.com/hu/allasok/kulso/740334) – Ford Magyarország – Szentendre · **78** · 🆕
@@ -16,8 +16,6 @@
 - [Étkeztetési koordinátor (Püspökladány)](https://haszno.com/hu/allasok/kulso/741102) – Baptista Tevekeny Szeretet Misszio – Puspokladany · **75** · 🆕
 - [Roncsolásmentes anyagvizsgálati vezető](https://haszno.com/hu/allasok/kulso/741105) – Alstom Hungary Kft. – Matranovak · **78** · 🆕
 - [IRÁNYÍTÁSTECHNIKAI SZERELÉSVEZETŐ](https://haszno.com/hu/allasok/kulso/727287) – SCADA GROUP – Nagyhegyes · **70** · 🆕
-- [SUPERVISOR](https://haszno.com/hu/allasok/kulso/723943) – AutoZone – Tab · **72** · 🆕
-- [Folyamatirányítási vezető/Process Automation Manager](https://haszno.com/hu/allasok/kulso/723942) – EUROAPI – Budapest · **80** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -153,7 +151,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **72**/100
 
-- [SUPERVISOR](https://haszno.com/hu/allasok/kulso/723943) – Tab · **72** · 🆕
+- [SUPERVISOR](https://haszno.com/hu/allasok/kulso/723943) – Tab · **72**
 
 ## Axpel Composite Hungary Kft. (1)
 
@@ -679,7 +677,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Folyamatirányítási vezető/Process Automation Manager](https://haszno.com/hu/allasok/kulso/723942) – Budapest · **80** · 🆕
+- [Folyamatirányítási vezető/Process Automation Manager](https://haszno.com/hu/allasok/kulso/723942) – Budapest · **80**
 - [Head of Operational Excellence](https://haszno.com/hu/allasok/kulso/644157) – Budapest · **74**
 
 ## Eurofins (1)

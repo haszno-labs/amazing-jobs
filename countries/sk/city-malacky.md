@@ -51,9 +51,9 @@ Haszno Score: **78**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Poradca senior - ČSOB Malacky (M/Ž)](https://haszno.com/hu/allasok/kulso/578968) – Malacky · **69**
+- [Poradca senior - ČSOB Malacky (M/Ž)](https://haszno.com/hu/allasok/kulso/578968) – Malacky · **71**
 
 ## D.A. PRESS, spol. s r.o. (1)
 

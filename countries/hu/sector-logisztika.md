@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-368 open jobs · 233 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+369 open jobs · 234 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Supply chain team leader](https://haszno.com/hu/allasok/kulso/741084) – Tk Accelis Materials Hungary Zrt. – Győr · **78** · 🆕
 - [Senior Production Planner](https://haszno.com/hu/allasok/kulso/741122) – Filtrona Filters Kft. – Szigetszentmiklós · **83** · 🆕
@@ -13,7 +13,6 @@
 - [Beszerzési szakértő](https://haszno.com/hu/allasok/kulso/741090) – Mvm Matra Energia Zrt. – Visonta · **78** · 🆕
 - [Konténerizációs szakmai irányító](https://haszno.com/hu/allasok/kulso/740997) – Mbh Bank Nyrt. – Hungary · **80** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Valeo – Veszprém · **80** · 🆕
-- [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Arrow Electronics – Budapest · **73** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -26,6 +25,12 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Intermodal Planner](https://haszno.com/hu/allasok/kulso/640598) – Budapest · **70**
+
+## Abai Fórum Étterem (1)
+
+Haszno Score: **77**/100
+
+- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/749627) – Aba · **77**
 
 ## ABBYY (1)
 
@@ -80,7 +85,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Budapest · **73** · 🆕
+- [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Budapest · **73**
 
 ## Auchan Retail Magyarország (1)
 

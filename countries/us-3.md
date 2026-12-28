@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 270 new in 24 h
+9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 256 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2901,9 +2901,9 @@ Haszno Score: **65**/100
 
 Haszno Score: **83**/100
 
-- [Internal Control Business Partner](https://haszno.com/hu/allasok/kulso/737402) – United States · remote · **83** · 🆕
-- [Lead Software Systems Engineer - GPU Performance](https://haszno.com/hu/allasok/kulso/737398) – United States · remote · **83** · 🆕
-- [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/737394) – United States · remote · **81** · 🆕
+- [Internal Control Business Partner](https://haszno.com/hu/allasok/kulso/737402) – United States · remote · **83**
+- [Lead Software Systems Engineer - GPU Performance](https://haszno.com/hu/allasok/kulso/737398) – United States · remote · **83**
+- [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/737394) – United States · remote · **81**
 - [Infrastructure Software Engineer](https://haszno.com/hu/allasok/kulso/684008) – United States · remote · **85**
 
 ## Nebraska Kansas Spreaders (1)
@@ -12105,9 +12105,9 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Staff AI Research Engineer](https://haszno.com/hu/allasok/kulso/737401) – United States · remote · **74** · 🆕
-- [Welding Sales Manager](https://haszno.com/hu/allasok/kulso/737397) – United States · remote · **76** · 🆕
-- [Director of Growth](https://haszno.com/hu/allasok/kulso/737393) – United States · remote · **76** · 🆕
+- [Staff AI Research Engineer](https://haszno.com/hu/allasok/kulso/737401) – United States · remote · **74**
+- [Welding Sales Manager](https://haszno.com/hu/allasok/kulso/737397) – United States · remote · **76**
+- [Director of Growth](https://haszno.com/hu/allasok/kulso/737393) – United States · remote · **76**
 
 ## StandardAero (2)
 

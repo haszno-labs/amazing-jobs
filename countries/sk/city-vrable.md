@@ -27,9 +27,9 @@ Haszno Score: **75**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Klientsky pracovník pre Poštovú banku - Vráble (M/Ž)](https://haszno.com/hu/allasok/kulso/575197) – Vráble · **71**
+- [Klientsky pracovník pre Poštovú banku - Vráble (M/Ž)](https://haszno.com/hu/allasok/kulso/575197) – Vráble · **73**
 
 ## D.C.G. DELTA Consulting Group s.r.o. (1)
 

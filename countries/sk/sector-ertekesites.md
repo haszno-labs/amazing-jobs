@@ -338,9 +338,9 @@ Haszno Score: **71**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Sales Support Specialist pre pobočku ČSOB Leasing Poprad (M/Ž)](https://haszno.com/hu/allasok/kulso/575425) – Poprad · **69**
+- [Sales Support Specialist pre pobočku ČSOB Leasing Poprad (M/Ž)](https://haszno.com/hu/allasok/kulso/575425) – Poprad · **71**
 
 ## CURADEN Slovakia s.r.o. (1)
 

@@ -1,11 +1,12 @@
 # Budapest · Hungary – Magyarország
 
-1,630 open jobs · 700 companies · Haszno Score 79/100 · 🆕 27 new in 24 h
+1,633 open jobs · 702 companies · Haszno Score 79/100 · 🆕 25 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
+- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/749103) – DXC Technology – Budapest · **82** · 🆕
 - [Staff Platform Engineer - EU](https://haszno.com/hu/allasok/kulso/747378) – Ashby – Budapest · remote · **78** · 🆕
 - [Szakmai vezető - Bérszámfejtési csoport](https://haszno.com/hu/allasok/kulso/747377) – EY – Budapest · **82** · 🆕
 - [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
@@ -30,9 +31,6 @@
 - [Internship Future Opportunities](https://haszno.com/hu/allasok/kulso/734135) – EPTA GROUP – Budapest · **76** · 🆕
 - [Director of Sales](https://haszno.com/hu/allasok/kulso/727290) – Four Seasons – Budapest · **76** · 🆕
 - [Országos kontroller](https://haszno.com/hu/allasok/kulso/727288) – HEINEKEN Hungária – Budapest · **77** · 🆕
-- [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Arrow Electronics – Budapest · **73** · 🆕
-- [Folyamatirányítási vezető/Process Automation Manager](https://haszno.com/hu/allasok/kulso/723942) – EUROAPI – Budapest · **80** · 🆕
-- [Controller (f/m/d)](https://haszno.com/hu/allasok/kulso/723941) – Axpo Group – Budapest · **71** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -304,7 +302,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Budapest · **73** · 🆕
+- [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Budapest · **73**
 
 ## Arteus Invest Zrt. (1)
 
@@ -364,7 +362,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **71**/100
 
-- [Controller (f/m/d)](https://haszno.com/hu/allasok/kulso/723941) – Budapest · **71** · 🆕
+- [Controller (f/m/d)](https://haszno.com/hu/allasok/kulso/723941) – Budapest · **71**
 
 ## Ayvens (1)
 
@@ -898,6 +896,12 @@ Haszno Score: **73**/100
 
 - [Értékesítő – energetikai terület](https://haszno.com/hu/allasok/kulso/475706) – Budapest · **73**
 
+## Chart Industries, Inc. (1)
+
+Haszno Score: **83**/100
+
+- [Senior Corporate Accountant](https://haszno.com/hu/allasok/kulso/749101) – Budapest · **83**
+
 ## Cheppers Szolgáltató Zrt. (1)
 
 Haszno Score: **78**/100
@@ -1395,10 +1399,11 @@ Haszno Score: **73**/100
 
 - [Senior Client Partner](https://haszno.com/hu/allasok/kulso/594529) – Budapest · **73**
 
-## DXC Technology (4)
+## DXC Technology (5)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
+- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/749103) – Budapest · **82** · 🆕
 - [Junior SAP Logistics Consultant](https://haszno.com/hu/allasok/kulso/738162) – Budapest · **80**
 - [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735201) – Budapest · **84** · 🆕
 - [SAP FI-CO System Analyst](https://haszno.com/hu/allasok/kulso/735200) – Budapest · **84** · 🆕
@@ -1616,7 +1621,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **75**/100
 
-- [Folyamatirányítási vezető/Process Automation Manager](https://haszno.com/hu/allasok/kulso/723942) – Budapest · **80** · 🆕
+- [Folyamatirányítási vezető/Process Automation Manager](https://haszno.com/hu/allasok/kulso/723942) – Budapest · **80**
 - [Head of Operational Excellence](https://haszno.com/hu/allasok/kulso/644157) – Budapest · **74**
 - [IT On site support technician](https://haszno.com/hu/allasok/kulso/644155) – Budapest · **71**
 - [IT On site support technician](https://haszno.com/hu/allasok/kulso/644018) – Budapest · **76**
@@ -3688,10 +3693,10 @@ Haszno Score: **76**/100
 
 ## OPSWAT (2)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/599773) – Budapest, Hungary · **87**
-- [AI Engineer, Employee Products](https://haszno.com/hu/allasok/kulso/599771) – Budapest, Hungary · **78**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/599773) – Budapest, Hungary · **89**
+- [AI Engineer, Employee Products](https://haszno.com/hu/allasok/kulso/599771) – Budapest, Hungary · **80**
 
 ## Orbico Hungary Kft. (1)
 
@@ -4633,6 +4638,12 @@ Haszno Score: **71**/100
 Haszno Score: **83**/100
 
 - [Buying Operations Specialist](https://haszno.com/hu/allasok/kulso/687622) – Budapest · **83**
+
+## Tesco Magyarország (1)
+
+Haszno Score: **78**/100
+
+- [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/749095) – Budapest · remote · **78**
 
 ## TESCO STORES SR, a.s. (5)
 

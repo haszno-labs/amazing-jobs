@@ -1101,10 +1101,10 @@ Haszno Score: **70**/100
 
 ## Pannon Work Iskolaszövetkezet (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Adminisztratív diákmunka](https://haszno.com/hu/allasok/kulso/571910) – Kornye · **80**
-- [Adminisztrációs diákmunka](https://haszno.com/hu/allasok/kulso/571909) – Kornye · **80**
+- [Adminisztratív diákmunka](https://haszno.com/hu/allasok/kulso/571910) – Kornye · **78**
+- [Adminisztrációs diákmunka](https://haszno.com/hu/allasok/kulso/571909) – Kornye · **78**
 
 ## Papai Vizmu Zrt. (1)
 
@@ -1410,7 +1410,7 @@ Haszno Score: **81**/100
 Haszno Score: **70**/100
 
 - [Hr generalista (kontrolling fókusz)](https://haszno.com/hu/allasok/kulso/641818) – Jászfényszaru · **77**
-- [Toborzó Diák](https://haszno.com/hu/allasok/kulso/571990) – Hungary · **64**
+- [Toborzó Diák](https://haszno.com/hu/allasok/kulso/571990) – Hungary · **62**
 - [HR Service referens](https://haszno.com/hu/allasok/kulso/524149) – Zalaegerszeg · **70**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **70**
 - [Hr Manager](https://haszno.com/hu/allasok/kulso/490958) – Rétság · **70**

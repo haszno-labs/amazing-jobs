@@ -19,9 +19,9 @@ Haszno Score: **70**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/546914) – Rožňava · **72**
+- [Majte svoj plat vo vlastných rukách ako Poradca pre pobočku Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/546914) – Rožňava · **74**
 
 ## DarKA Medic s.r.o. (1)
 

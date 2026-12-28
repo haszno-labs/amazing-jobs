@@ -1,17 +1,15 @@
 # Brazil – Brazília
 
-301 open jobs · 190 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
+301 open jobs · 190 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [ServiceNow Developer](https://haszno.com/hu/allasok/kulso/747669) – Cloud People – Brazil · **70** · 🆕
 - [Front end Engineer \[Brazil\]](https://haszno.com/hu/allasok/kulso/747777) – Arena Analytics – Brazil · **70** · 🆕
 - [Auditor Líder Rainforest](https://haszno.com/hu/allasok/kulso/747786) – QIMA – Brazil · **70** · 🆕
 - [AI Developer – Legal Services](https://haszno.com/hu/allasok/kulso/739736) – Virtustant – Brazil · remote · **73** · 🆕
-- [Senior Full-Stack Software Engineer (React, Node.js, TypeScript)](https://haszno.com/hu/allasok/kulso/738486) – Exadel – Brazil · **77** · 🆕
-- [Regional Growth Manger (Brazil)](https://haszno.com/hu/allasok/kulso/738490) – Tangem AG – Brazil · **78** · 🆕
 
 ## 3Y Health (1)
 
@@ -442,7 +440,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Senior Full-Stack Software Engineer (React, Node.js, TypeScript)](https://haszno.com/hu/allasok/kulso/738486) – Brazil · **77** · 🆕
+- [Senior Full-Stack Software Engineer (React, Node.js, TypeScript)](https://haszno.com/hu/allasok/kulso/738486) – Brazil · **77**
 - [Lead DevOps Software Engineer](https://haszno.com/hu/allasok/kulso/675664) – Brazil · **77**
 - [Product DevOps Engineer (Azure, Terraform, AKS)](https://haszno.com/hu/allasok/kulso/657427) – Brazil · **77**
 
@@ -1066,7 +1064,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Regional Growth Manger (Brazil)](https://haszno.com/hu/allasok/kulso/738490) – Brazil · **78** · 🆕
+- [Regional Growth Manger (Brazil)](https://haszno.com/hu/allasok/kulso/738490) – Brazil · **78**
 
 ## Tec2cloud (1)
 

@@ -1052,9 +1052,9 @@ Haszno Score: **73**/100
 
 ## OPSWAT (1)
 
-Haszno Score: **87**/100
+Haszno Score: **89**/100
 
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/599773) – Budapest, Hungary · **87**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/599773) – Budapest, Hungary · **89**
 
 ## Pannonjob Kft. (4)
 

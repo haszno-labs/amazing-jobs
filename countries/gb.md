@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,614 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+4,615 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2297,11 +2297,11 @@ Haszno Score: **72**/100
 
 ## Datadog (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Major Account Manager (UK)](https://haszno.com/hu/allasok/kulso/484780) – United Kingdom · remote · **77**
 - [Principal GSI Partner Manager - Accenture (EMEA)](https://haszno.com/hu/allasok/kulso/468241) – United Kingdom · remote · **77**
-- [Director, Enterprise Sales (Public Sector)](https://haszno.com/hu/allasok/kulso/438901) – United Kingdom · remote · **77**
+- [Director, Enterprise Sales (Public Sector)](https://haszno.com/hu/allasok/kulso/438901) – United Kingdom · remote · **74**
 
 ## DataX Connect (1)
 
@@ -6661,15 +6661,16 @@ Haszno Score: **87**/100
 - [Multi Skilled Maintenance Engineer](https://haszno.com/hu/allasok/kulso/557689) – County Durham · **84**
 - [Mechanical Maintenance Engineer](https://haszno.com/hu/allasok/kulso/555845) – Romsey · **84**
 
-## PLANET RECRUITMENT SERVICES LTD (5)
+## PLANET RECRUITMENT SERVICES LTD (6)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
-- [Sales Executive](https://haszno.com/hu/allasok/kulso/565950) – Kidlington · **80**
-- [Vehicle Technician](https://haszno.com/hu/allasok/kulso/565701) – Kidlington · **84**
-- [Maintenance Operative](https://haszno.com/hu/allasok/kulso/555980) – Oxfordshire · **82**
-- [Modern Microsoft Project Engineer](https://haszno.com/hu/allasok/kulso/555686) – Manchester · **84**
-- [Electrician](https://haszno.com/hu/allasok/kulso/555351) – Oxfordshire · **84**
+- [General Operative (Seasonal work)](https://haszno.com/hu/allasok/kulso/749093) – Hayes · **86**
+- [Sales Executive](https://haszno.com/hu/allasok/kulso/565950) – Kidlington · **82**
+- [Vehicle Technician](https://haszno.com/hu/allasok/kulso/565701) – Kidlington · **86**
+- [Maintenance Operative](https://haszno.com/hu/allasok/kulso/555980) – Oxfordshire · **84**
+- [Modern Microsoft Project Engineer](https://haszno.com/hu/allasok/kulso/555686) – Manchester · **86**
+- [Electrician](https://haszno.com/hu/allasok/kulso/555351) – Oxfordshire · **86**
 
 ## Platinum Recruitment Group (1)
 
