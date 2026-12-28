@@ -1,8 +1,13 @@
 # Thailand – Thaiföld
 
-22 open jobs · 13 companies · Haszno Score 72/100
+24 open jobs · 15 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Order Management Analyst II (Remote Night Shift) (TH)](https://haszno.com/hu/allasok/kulso/763097) – Seagate Technology, LLC – Thailand · **78** · 🆕
+- [Asia Manager](https://haszno.com/hu/allasok/kulso/763134) – GSG Impact – Thailand · **70** · 🆕
 
 ## BJAK (5)
 
@@ -42,6 +47,12 @@ Haszno Score: **73**/100
 
 - [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/707587) – Thailand · **73**
 
+## GSG Impact (1)
+
+Haszno Score: **70**/100
+
+- [Asia Manager](https://haszno.com/hu/allasok/kulso/763134) – Thailand · **70** · 🆕
+
 ## Halter (1)
 
 Haszno Score: **71**/100
@@ -66,6 +77,12 @@ Haszno Score: **65**/100
 Haszno Score: **68**/100
 
 - [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **68**
+
+## Seagate Technology, LLC (1)
+
+Haszno Score: **78**/100
+
+- [Order Management Analyst II (Remote Night Shift) (TH)](https://haszno.com/hu/allasok/kulso/763097) – Thailand · **78** · 🆕
 
 ## Strada Inc. (1)
 

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,642 open jobs · 1,095 companies · Haszno Score 77/100 · 🆕 35 new in 24 h
+4,640 open jobs · 1,094 companies · Haszno Score 77/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -234,7 +234,7 @@ Haszno Score: **77**/100
 - [Software Developer](https://haszno.com/hu/allasok/kulso/608662) – Devizes · **78**
 - [Internal Communications Manager - Financial Services](https://haszno.com/hu/allasok/kulso/607760) – Milton Keynes · remote · **78**
 - [Azure Solution Architect](https://haszno.com/hu/allasok/kulso/606239) – London · **64**
-- [Cyber Security Engineer](https://haszno.com/hu/allasok/kulso/606219) – London · **80**
+- [Cyber Security Engineer](https://haszno.com/hu/allasok/kulso/606219) – London · **78**
 - [Treasury Team Leader](https://haszno.com/hu/allasok/kulso/566056) – Liverpool · **76**
 - [Senior Finance Manager](https://haszno.com/hu/allasok/kulso/565961) – Sittingbourne · **76**
 - [Senior Finance Manager](https://haszno.com/hu/allasok/kulso/565956) – Maidstone · **76**
@@ -299,9 +299,9 @@ Haszno Score: **76**/100
 
 ## Regal Brooke Limited (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Graduate Financial Advisor – The Shard, London](https://haszno.com/hu/allasok/kulso/606216) – London · **81**
+- [Graduate Financial Advisor – The Shard, London](https://haszno.com/hu/allasok/kulso/606216) – London · **79**
 
 ## Regent College London (2)
 
@@ -1238,14 +1238,14 @@ Haszno Score: **70**/100
 
 ## Sweetcarolinatravels (7)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/675705) – United Kingdom · **75**
 - [Remote Client Support Representative - Travel](https://haszno.com/hu/allasok/kulso/675650) – United Kingdom · **75**
 - [Journey Experience Consultant](https://haszno.com/hu/allasok/kulso/671048) – United Kingdom · **75**
 - [Remote Travel Customer Representative](https://haszno.com/hu/allasok/kulso/670979) – United Kingdom · **75**
-- [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **75**
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – United Kingdom · **75**
+- [Luxury Travel Curator](https://haszno.com/hu/allasok/kulso/662152) – United Kingdom · **70**
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – United Kingdom · **70**
 - [Global Itinerary Specialist](https://haszno.com/hu/allasok/kulso/657516) – United Kingdom · **70**
 
 ## Swoogo (2)
@@ -2170,12 +2170,6 @@ Haszno Score: **77**/100
 
 - [Senior Automation Engineer](https://haszno.com/hu/allasok/kulso/553525) – Edinburgh · remote · **77**
 
-## Vertex Inc. (1)
-
-Haszno Score: **78**/100
-
-- [Business Development Representative-UK](https://haszno.com/hu/allasok/kulso/509258) – United Kingdom · **78**
-
 ## vertex-it-solutions (1)
 
 Haszno Score: **73**/100
@@ -2532,12 +2526,6 @@ Haszno Score: **69**/100
 - [Technical Sales Assistant](https://haszno.com/hu/allasok/kulso/616494) – Derby · **67**
 - [Driver LCV B](https://haszno.com/hu/allasok/kulso/608658) – Milton Keynes · **72**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/608650) – Southend-on-Sea · **69**
-
-## Wolters Kluwer (1)
-
-Haszno Score: **73**/100
-
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/509114) – United Kingdom · **73**
 
 ## Womens Aid (1)
 

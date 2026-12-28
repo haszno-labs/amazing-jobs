@@ -4502,9 +4502,9 @@ Haszno Score: **71**/100
 
 ## Cisco (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Junior Software Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/662173) – Bratislava · **80**
+- [Junior Software Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/662173) – Bratislava · **75**
 - [Junior Software Engineer - Webex - Slovakia](https://haszno.com/hu/allasok/kulso/579968) – Bratislava · **73**
 
 ## City Dental Clinic s.r.o. (2)
@@ -4564,10 +4564,11 @@ Haszno Score: **79**/100
 - [Elektroúdržbár/Elektroúdržbárka](https://haszno.com/hu/allasok/kulso/587928) – Rastislavova 12, Mlynárce, Nitra · **77**
 - [Nástrojár/ka v kovovýrobe](https://haszno.com/hu/allasok/kulso/587098) – Rastislavova 12, Nitra-Mlynárce · **80**
 
-## Clarios (12)
+## Clarios (13)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
+- [Revenue Operations Analyst](https://haszno.com/hu/allasok/kulso/762803) – Bratislava · **84**
 - [Business Continuity Manager](https://haszno.com/hu/allasok/kulso/593888) – Bratislava · **57**
 - [Data and AI Cloud Architect](https://haszno.com/hu/allasok/kulso/592709) – Bratislava · **57**
 - [Identity Security Architect](https://haszno.com/hu/allasok/kulso/592706) – Bratislava · **57**
@@ -4777,6 +4778,12 @@ Haszno Score: **60**/100
 Haszno Score: **76**/100
 
 - [Predavač/ka v značkovej predajni GARMIN - dočasný zástup](https://haszno.com/hu/allasok/kulso/567194) – Bratislava-Avion, Ivanská cesta, Ružinov · **76**
+
+## Concentrix (1)
+
+Haszno Score: **70**/100
+
+- [Poradca zákazníckej podpory s maďarčinou a slovenčinou alebo angličtinou](https://haszno.com/hu/allasok/kulso/762801) – Slovakia · **70**
 
 ## CONCEPT CLINIC (1)
 
@@ -5761,11 +5768,11 @@ Haszno Score: **64**/100
 
 ## Deloitte (17)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
 - [(Junior) SAP HCM Payroll Consultant – Slovakia](https://haszno.com/hu/allasok/kulso/755356) – Košice · **80**
 - [(Junior) SAP HCM Payroll Consultant – Slovakia](https://haszno.com/hu/allasok/kulso/755355) – Bratislava · **80**
-- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/662174) – Bratislava · **78**
+- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/662174) – Bratislava · **73**
 - [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **75**
 - [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **75**
 - [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **66**
@@ -5779,7 +5786,7 @@ Haszno Score: **66**/100
 - [Order &amp; Billing Specialist with French (Senior Consultant)](https://haszno.com/hu/allasok/kulso/567078) – Bratislava · **61**
 - [Order &amp; Billing Consultant with French](https://haszno.com/hu/allasok/kulso/567074) – Bratislava · **61**
 - [Booking &amp; Billing Consultant with German (6-month contract)](https://haszno.com/hu/allasok/kulso/548421) – Bratislava · **64**
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **65**
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **60**
 
 ## Delta Electronics (Slovakia), s.r.o. (5)
 
@@ -6071,9 +6078,9 @@ Haszno Score: **72**/100
 
 ## DHL Express (2)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **71**
+- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **76**
 - [Receptionist KSC (Male / Female)](https://haszno.com/hu/allasok/kulso/521016) – Slovakia · **61**
 
 ## DHL Group (16)
@@ -7291,10 +7298,3 @@ Haszno Score: **69**/100
 Haszno Score: **62**/100
 
 - [Asistent/ka predaja v bytovom textile OC MAX](https://haszno.com/hu/allasok/kulso/590400) – ZOC Max, Prielohy, Žilina-Solinky · **62**
-
-## Emineo Partners - financial services, s.r.o. (2)
-
-Haszno Score: **79**/100
-
-- [Senior daňový/á konzultant/konzultantka](https://haszno.com/hu/allasok/kulso/623069) – Hviezdoslavovo námestie, Bratislava · **80**
-- [Office manager](https://haszno.com/hu/allasok/kulso/588086) – Hviezdoslavovo námestie, Staré Mesto · **77**

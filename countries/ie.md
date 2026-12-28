@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-53 open jobs · 41 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+52 open jobs · 40 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,10 +16,10 @@ Haszno Score: **65**/100
 
 ## Action1 (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/671038) – Ireland · **78**
-- [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Ireland · **78**
+- [Full-Stack Team Lead](https://haszno.com/hu/allasok/kulso/662031) – Ireland · **73**
 
 ## Ajax Systems (1)
 
@@ -149,12 +149,6 @@ Haszno Score: **80**/100
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/620924) – Ireland · remote · **84**
 - [Sales Engineer III](https://haszno.com/hu/allasok/kulso/620918) – Ireland · remote · **78**
 - [Technical Account Manager I](https://haszno.com/hu/allasok/kulso/620914) – Ireland · remote · **78**
-
-## Mackin Talent (1)
-
-Haszno Score: **65**/100
-
-- [Compliance Manager](https://haszno.com/hu/allasok/kulso/509232) – Ireland · **65**
 
 ## Nearform (1)
 

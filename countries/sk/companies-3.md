@@ -6,6 +6,12 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · **3** · [4](companies-4.md) · [5](companies-5.md)
 
+## madarasdental s. r. o. (1)
+
+Haszno Score: **62**/100
+
+- [Zubný/Zdravotnícky asistent, Sestra v stomatologickej ambulancii, študent/ka zubného lekárstva, študent/ka SZŠ](https://haszno.com/hu/allasok/kulso/584481) – Tupého 38, Bratislava · **62**
+
 ## MADERNA s.r.o. (2)
 
 Haszno Score: **80**/100
@@ -1210,10 +1216,10 @@ Haszno Score: **81**/100
 
 ## Merck Group (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Lead Data Engineer / Architect (all genders) 1](https://haszno.com/hu/allasok/kulso/694933) – Bratislava · remote · **78**
-- [SSO &amp; Keycloak Expert (all genders)](https://haszno.com/hu/allasok/kulso/662171) – Bratislava · remote · **78**
+- [SSO &amp; Keycloak Expert (all genders)](https://haszno.com/hu/allasok/kulso/662171) – Bratislava · remote · **73**
 
 ## Merck Sharp &amp; Dohme, s.r.o. (1)
 
@@ -1768,9 +1774,9 @@ Haszno Score: **80**/100
 
 ## MinebeaMitsumi Europe (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Advanced Development Engineer for Hardware Design for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/662177) – Košice · remote · **82**
+- [Advanced Development Engineer for Hardware Design for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/662177) – Košice · remote · **77**
 - [Advanced Hardware Design Engineer for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/526270) – Košice · remote · **75**
 
 ## Minipivovar TATRAS, s. r. o. (1)
@@ -2616,6 +2622,13 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Sestra do zubnej ambulancie](https://haszno.com/hu/allasok/kulso/574578) – Veľké Zálužie · **75**
+
+## NATEK (2)
+
+Haszno Score: **78**/100
+
+- [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – Kosice · **78** · 🆕
+- [Junior Sales Order Manager](https://haszno.com/hu/allasok/kulso/762806) – Kosice · remote · **78** · 🆕
 
 ## NATEK SLOVAKIA, s.r.o. (5)
 
@@ -4297,9 +4310,9 @@ Haszno Score: **72**/100
 
 ## Penta Real Estate, a. s. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Senior Treasurer / Treasurer](https://haszno.com/hu/allasok/kulso/662175) – Bratislava · **69**
+- [Senior Treasurer / Treasurer](https://haszno.com/hu/allasok/kulso/662175) – Bratislava · **64**
 - [Staňte sa kľúčovým Správcom/-kyňou našich bytových domov](https://haszno.com/hu/allasok/kulso/608868) – Bratislava · **76**
 - [Senior Treasurer / Treasurer](https://haszno.com/hu/allasok/kulso/548774) – Digital Park II, Einsteinova, Petržalka · **72**
 
@@ -5853,12 +5866,12 @@ Haszno Score: **74**/100
 
 ## PwC Slovakia (9)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **78**
+- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **73**
 - [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **77**
-- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **77**
-- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **75**
+- [Finance Operations Specialist with German (m/f)](https://haszno.com/hu/allasok/kulso/593740) – Bratislava · **75**
+- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593739) – Bratislava · **73**
 - [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/593737) – Bratislava · **73**
 - [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593736) – Bratislava · **77**
 - [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/593735) – Bratislava · **75**
@@ -6608,22 +6621,3 @@ Haszno Score: **76**/100
 Haszno Score: **74**/100
 
 - [Servisný pracovník zdvíhacích zariadení (výťahy)](https://haszno.com/hu/allasok/kulso/585401) – Bratislava · **74**
-
-## ROVA-SK a.s. (2)
-
-Haszno Score: **82**/100
-
-- [Obchodný zástupca/Obchodná zástupkyňa pre strešné krytiny](https://haszno.com/hu/allasok/kulso/633603) – Jamník, Jamník, Spišská Nová Ves · **84**
-- [Obsluha linky](https://haszno.com/hu/allasok/kulso/565897) – Jamník, Košický kraj · **80**
-
-## Row &amp; Slide s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [Marketing Consultant](https://haszno.com/hu/allasok/kulso/592018) – Košice · **72**
-
-## Royal Bays s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [Marketing, Events &amp; Client Relations Specialist](https://haszno.com/hu/allasok/kulso/585112) – Royal Bays Golf Club &amp; Bar, Royal Bays, Stará Vajnorská 11, Bratislava · **72**

@@ -1,11 +1,13 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-483 open jobs · 248 companies · Haszno Score 75/100 · 🆕 15 new in 24 h
+486 open jobs · 250 companies · Haszno Score 75/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – NATEK – Kosice · **78** · 🆕
+- [Junior Sales Order Manager](https://haszno.com/hu/allasok/kulso/762806) – NATEK – Kosice · remote · **78** · 🆕
 - [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Dalux – Bratislava · **73** · 🆕
 - [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
 - [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **82** · 🆕
@@ -291,6 +293,12 @@ Haszno Score: **80**/100
 Haszno Score: **74**/100
 
 - [Obchodný zástupca / Sales manager - HORECA](https://haszno.com/hu/allasok/kulso/582233) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **74**
+
+## Clarios (1)
+
+Haszno Score: **84**/100
+
+- [Revenue Operations Analyst](https://haszno.com/hu/allasok/kulso/762803) – Bratislava · **84**
 
 ## Člen koncernu AGROFERT (1)
 
@@ -1077,6 +1085,13 @@ Haszno Score: **59**/100
 Haszno Score: **71**/100
 
 - [Vedúci/Vedúca predajne (m/ž) Banská Bystrica - Müller Drogérie Slovensko s.r.o](https://haszno.com/hu/allasok/kulso/591009) – Europa Shopping Center, Na Troskách, Banská Bystrica · **71**
+
+## NATEK (2)
+
+Haszno Score: **78**/100
+
+- [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – Kosice · **78** · 🆕
+- [Junior Sales Order Manager](https://haszno.com/hu/allasok/kulso/762806) – Kosice · remote · **78** · 🆕
 
 ## NATEK SLOVAKIA, s.r.o. (1)
 

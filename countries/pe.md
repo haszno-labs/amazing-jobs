@@ -1,6 +1,6 @@
 # Peru
 
-72 open jobs · 21 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+71 open jobs · 21 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -89,11 +89,11 @@ Haszno Score: **72**/100
 
 ## Konecta Brasil (7)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Remoto!! Chiclayo/Atención al cliente/Turno mañana/S/1230 + variable - Chiclayo/](https://haszno.com/hu/allasok/kulso/738375) – Peru · **67**
-- [Remoto!! Lima /Full time/Canales escritos/Trabaja desde casa/Turno Mañana/ Sueld](https://haszno.com/hu/allasok/kulso/662040) – Peru · **67**
-- [Asesores de ventas / turno mañana/ remoto Lima y Callao - Comisiones sin tope ha](https://haszno.com/hu/allasok/kulso/661978) – Peru · **77**
+- [Remoto!! Lima /Full time/Canales escritos/Trabaja desde casa/Turno Mañana/ Sueld](https://haszno.com/hu/allasok/kulso/662040) – Peru · **62**
+- [Asesores de ventas / turno mañana/ remoto Lima y Callao - Comisiones sin tope ha](https://haszno.com/hu/allasok/kulso/661978) – Peru · **72**
 - [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Peru · **72**
 - [Piura/ Trabaja Remoto!!/ Full time 10am a 7pm/Asesor al comercial/Planilla Compl](https://haszno.com/hu/allasok/kulso/513342) – Peru · **60**
 - [Asesor de Ventas /Trabajo Remoto/Full Time Tarde/Planilla/ Sueldo Fijo + variabl](https://haszno.com/hu/allasok/kulso/513336) – Peru · **70**
@@ -138,9 +138,9 @@ Haszno Score: **64**/100
 - [CONSULTORÍA SAP](https://haszno.com/hu/allasok/kulso/598603) – Peru · **60**
 - [CONSULTORÍA SAP WM y PS](https://haszno.com/hu/allasok/kulso/598596) – Peru · **70**
 
-## Partner Service SAC (17)
+## Partner Service SAC (16)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [¡Campaña Ventas 123 Remoto! / Turnos Tarde / Full Time y Semi Full / Comisiones](https://haszno.com/hu/allasok/kulso/757786) – Peru · **85** · 🆕
 - [Asesor de ventas rubro financiero para Alfin / capa corta / sáb hasta las 3pm -](https://haszno.com/hu/allasok/kulso/752225) – Peru · **85** · 🆕
@@ -150,15 +150,14 @@ Haszno Score: **81**/100
 - [Solo Tramitador de portabilidad / Concretar la venta remoto / turno tarde full y](https://haszno.com/hu/allasok/kulso/738475) – Peru · **85**
 - [Asesores de Ventas Remoto / Sueldo hasta S/1,230 + Comisiones Ilimitadas - ¡Únet](https://haszno.com/hu/allasok/kulso/666516) – Peru · **85**
 - [Urgente / Trabaja 100º/º Remoto Gestión Back Office Tramitador de Portabilidad -](https://haszno.com/hu/allasok/kulso/666421) – Peru · **85**
-- [Gana S/1,230 + Bonos Asesores de Ventas Migraciones - ¡Sueldo Fijo + comisiones](https://haszno.com/hu/allasok/kulso/662093) – Peru · **85**
-- [Buscamos Asesores Y Teleoperadores De Ventas](https://haszno.com/hu/allasok/kulso/661975) – Peru · **85**
+- [Gana S/1,230 + Bonos Asesores de Ventas Migraciones - ¡Sueldo Fijo + comisiones](https://haszno.com/hu/allasok/kulso/662093) – Peru · **80**
+- [Buscamos Asesores Y Teleoperadores De Ventas](https://haszno.com/hu/allasok/kulso/661975) – Peru · **80**
 - [100 º/º Remoto / Tramitador de Portabilidad desde Casa / Gestiòn Back Office - S](https://haszno.com/hu/allasok/kulso/657467) – Peru · **80**
 - [trabajo R E M O T O/ Asesor en call ¡Capacitación turno tarde! - capacitaciones](https://haszno.com/hu/allasok/kulso/647864) – Peru · **80**
 - [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Peru · **80**
 - [Asesor Financiero Alfin Banco Remoto!!! - Con experiencia](https://haszno.com/hu/allasok/kulso/517216) – Peru · **68**
 - [Comisiones Ilimitadas / Trabaja desde Casa / Capacitación corta](https://haszno.com/hu/allasok/kulso/517110) – Peru · **78**
 - [Asesores remoto para claro/Atención al cliente/Con experiencia/Full y semi - Sue](https://haszno.com/hu/allasok/kulso/517104) – Peru · **78**
-- [Trabaja desde casa Home office /Asesor de Ventas / Trabaja solo 6 horas/ - Lima](https://haszno.com/hu/allasok/kulso/509134) – Peru · **78**
 
 ## Perform (1)
 

@@ -1,11 +1,15 @@
 # South Africa – Dél-afrikai Köztársaság
 
-29 open jobs · 21 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+32 open jobs · 23 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Team Lead - Purchasing \| US Healthcare \| EST Hours \| Remote](https://haszno.com/hu/allasok/kulso/763005) – ISTA Personnel Solutions – South Africa · **70** · 🆕
+- [Operations Specialist / AI Automation Specialist / AI Data Engineer](https://haszno.com/hu/allasok/kulso/763032) – Bateman Collective – South Africa · **70** · 🆕
+- [Rewards Program Administrator](https://haszno.com/hu/allasok/kulso/763038) – World Fuel Services – South Africa · **75** · 🆕
+- [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/763043) – ReWorks Solutions – South Africa · **75** · 🆕
 - [Sales Team leader](https://haszno.com/hu/allasok/kulso/757788) – Veolia – South Africa · **77** · 🆕
 - [Product Support Specialist I](https://haszno.com/hu/allasok/kulso/752232) – 2U – South Africa · **73** · 🆕
 - [Appointment Setter (B2B)](https://haszno.com/hu/allasok/kulso/752262) – Mediboost – South Africa · **70** · 🆕
@@ -36,6 +40,12 @@ Haszno Score: **65**/100
 
 - [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **65**
 
+## Bateman Collective (1)
+
+Haszno Score: **70**/100
+
+- [Operations Specialist / AI Automation Specialist / AI Data Engineer](https://haszno.com/hu/allasok/kulso/763032) – South Africa · **70** · 🆕
+
 ## Exclusively Remote (3)
 
 Haszno Score: **71**/100
@@ -55,6 +65,12 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – South Africa · **70**
+
+## ISTA Personnel Solutions (1)
+
+Haszno Score: **70**/100
+
+- [Team Lead - Purchasing \| US Healthcare \| EST Hours \| Remote](https://haszno.com/hu/allasok/kulso/763005) – South Africa · **70** · 🆕
 
 ## Job Mobz (1)
 
@@ -122,11 +138,11 @@ Haszno Score: **65**/100
 
 ## ReWorks Solutions (3)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
+- [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/763043) – South Africa · **75** · 🆕
 - [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – South Africa · **75**
 - [B2B Appointment Setter](https://haszno.com/hu/allasok/kulso/521374) – South Africa · **68**
-- [Medical Billing Coordinator](https://haszno.com/hu/allasok/kulso/509259) – South Africa · **68**
 
 ## TMA Proactive Partners (1)
 
@@ -140,8 +156,9 @@ Haszno Score: **77**/100
 
 - [Sales Team leader](https://haszno.com/hu/allasok/kulso/757788) – South Africa · **77** · 🆕
 
-## World Fuel Services (1)
+## World Fuel Services (2)
 
 Haszno Score: **75**/100
 
+- [Rewards Program Administrator](https://haszno.com/hu/allasok/kulso/763038) – South Africa · **75** · 🆕
 - [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – South Africa · **75**

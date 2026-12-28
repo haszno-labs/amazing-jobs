@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-977 open jobs
+979 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1154,11 +1154,13 @@
 
 - [gazdálkodási ügyintéző](https://haszno.com/hu/allasok/kulso/575273) – LÖRINCI KÖZÖS ÖNKORMÁNYZATI HIVATAL – Lőrinci · **83**
 
-## Lukacshaza (12)
+## Lukacshaza (14)
 
 - [Global Category Manager (m/f/d)\*](https://haszno.com/hu/allasok/kulso/762273) – SCHOTT Pharma – Lukácsháza · **75** · 🆕
 - [Global Category Manager (m/f/d)\*](https://haszno.com/hu/allasok/kulso/760855) – Schott Hungary Kft. – Lukacshaza · **88** · 🆕
 - [Gépmester (m/f/d)\*](https://haszno.com/hu/allasok/kulso/760992) – Schott Hungary Kft. – Lukacshaza · **88** · 🆕
+- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/763241) – SCHOTT – Lukácsháza · **78** · 🆕
+- [Project Buyer (m/f/d)\*](https://haszno.com/hu/allasok/kulso/763240) – SCHOTT – Lukácsháza · **78** · 🆕
 - [Global Category Manager (m/f/d)\*](https://haszno.com/hu/allasok/kulso/761046) – SCHOTT – Lukácsháza · **78** · 🆕
 - [Mérőeszköz-technikus (m/f/d)\*](https://haszno.com/hu/allasok/kulso/761033) – SCHOTT – Lukácsháza · **80** · 🆕
 - [Csomagoló / Vizuális ellenőr (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589194) – Schott Hungary Kft. – Lukacshaza · **86**

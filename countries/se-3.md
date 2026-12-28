@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-13,544 open jobs · 2,874 companies · Haszno Score 75/100 · 🆕 1,567 new in 24 h
+13,543 open jobs · 2,873 companies · Haszno Score 75/100 · 🆕 1,558 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1875,9 +1875,9 @@ Haszno Score: **70**/100
 
 ## Nacka Konsulterna AB (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Senior redovisningskonsult till Nacka Konsulterna – helt på distans](https://haszno.com/hu/allasok/kulso/593855) – Sweden · **64**
+- [Senior redovisningskonsult till Nacka Konsulterna – helt på distans](https://haszno.com/hu/allasok/kulso/593855) – Sweden · **62**
 
 ## Naidas AB (1)
 
@@ -2601,8 +2601,8 @@ Haszno Score: **64**/100
 
 Haszno Score: **83**/100
 
-- [CNC-operatör](https://haszno.com/hu/allasok/kulso/743146) – Valdemarsvik · **84** · 🆕
-- [Produktionstekniker](https://haszno.com/hu/allasok/kulso/743145) – Valdemarsvik · **84** · 🆕
+- [CNC-operatör](https://haszno.com/hu/allasok/kulso/743146) – Valdemarsvik · **84**
+- [Produktionstekniker](https://haszno.com/hu/allasok/kulso/743145) – Valdemarsvik · **84**
 - [Lastbilschaufför CE](https://haszno.com/hu/allasok/kulso/656005) – Södertälje · **82**
 - [Erfaren Truckförare till logistikkund i Norrköping!](https://haszno.com/hu/allasok/kulso/656003) – Norrköping · **84**
 - [Lagerchef till verksamhet i Linköping](https://haszno.com/hu/allasok/kulso/656002) – Linköping · **84**
@@ -4972,7 +4972,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Sjuksköterskekonsulter till Norge](https://haszno.com/hu/allasok/kulso/593863) – Örebro · **75**
+- [Sjuksköterskekonsulter till Norge](https://haszno.com/hu/allasok/kulso/593863) – Örebro · **73**
 - [Socionom till konsultuppdrag](https://haszno.com/hu/allasok/kulso/586865) – Borlänge · **73**
 - [Socionom till konsultuppdrag](https://haszno.com/hu/allasok/kulso/586862) – Malmö · **73**
 - [Sjuksköterska till konsultuppdrag](https://haszno.com/hu/allasok/kulso/586852) – Piteå · **73**

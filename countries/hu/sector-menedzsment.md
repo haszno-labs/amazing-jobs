@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-592 open jobs · 373 companies · Haszno Score 77/100 · 🆕 25 new in 24 h
+593 open jobs · 373 companies · Haszno Score 77/100 · 🆕 26 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
 - [License Owner, Budapest](https://haszno.com/hu/allasok/kulso/762277) – Stranger Soccer – Budapest · **80** · 🆕
 - [Global Category Manager (m/f/d)\*](https://haszno.com/hu/allasok/kulso/762273) – SCHOTT Pharma – Lukácsháza · **75** · 🆕
@@ -25,6 +25,7 @@
 - [Hybrid Infrastructure Program Manager](https://haszno.com/hu/allasok/kulso/750150) – Msci Kft. – Hungary · **77** · 🆕
 - [Product Governance and Controls Specialist](https://haszno.com/hu/allasok/kulso/750225) – Msci Kft. – Hungary · **77** · 🆕
 - [Vice President - Sustainability &amp; Climate Product Management](https://haszno.com/hu/allasok/kulso/750156) – Msci Kft. – Hungary · **77** · 🆕
+- [Workday Functional Consultant - Absence / Time Tracking \| Budapest](https://haszno.com/hu/allasok/kulso/763247) – Deloitte AG – Budapest · **84** · 🆕
 - [Head of Policy](https://haszno.com/hu/allasok/kulso/761055) – Erste Group Bank – Budapest · **81** · 🆕
 - [Global Category Manager (m/f/d)\*](https://haszno.com/hu/allasok/kulso/761046) – SCHOTT – Lukácsháza · **78** · 🆕
 - [GTM Strategy &amp; Operations Manager, EMEA](https://haszno.com/hu/allasok/kulso/758024) – n8n – Hungary · remote · **78** · 🆕
@@ -535,10 +536,11 @@ Haszno Score: **88**/100
 - [Senior Workforce Management Analyst](https://haszno.com/hu/allasok/kulso/563861) – Budapest · **81**
 - [Senior POS Integration Specialist](https://haszno.com/hu/allasok/kulso/563859) – Budapest · **88**
 
-## Deloitte AG (6)
+## Deloitte AG (7)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
+- [Workday Functional Consultant - Absence / Time Tracking \| Budapest](https://haszno.com/hu/allasok/kulso/763247) – Budapest · **84** · 🆕
 - [Senior Transfer Pricing Advisor](https://haszno.com/hu/allasok/kulso/523510) – Hungary · **67**
 - [Senior / Assistant Manager, Large &amp; Complex Audit - Geneva](https://haszno.com/hu/allasok/kulso/507678) – Hungary · **70**
 - [Crisis &amp; Resilience Manager, Cyber Risk Services](https://haszno.com/hu/allasok/kulso/507676) – Hungary · **70**
@@ -2124,9 +2126,9 @@ Haszno Score: **76**/100
 
 ## Svajci Allamszovetseg Nagykovetsege (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Betriebsleiter/-in](https://haszno.com/hu/allasok/kulso/601477) – Budapest · **70**
+- [Betriebsleiter/-in](https://haszno.com/hu/allasok/kulso/601477) – Budapest · **68**
 
 ## Szent Gyorgyi Albert Agora (1)
 

@@ -39,6 +39,6 @@ Haszno Score: **74**/100
 
 ## Rebootmonkey (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Delivery Manager (Datacenter Field Services) - Ecuador](https://haszno.com/hu/allasok/kulso/662145) – Ecuador · **75**
+- [Delivery Manager (Datacenter Field Services) - Ecuador](https://haszno.com/hu/allasok/kulso/662145) – Ecuador · **70**

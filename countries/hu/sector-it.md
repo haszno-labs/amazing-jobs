@@ -533,9 +533,9 @@ Haszno Score: **66**/100
 
 ## Fliff (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Python Engineer, Integration](https://haszno.com/hu/allasok/kulso/603661) – Hungary · remote · **68**
+- [Senior Python Engineer, Integration](https://haszno.com/hu/allasok/kulso/603661) – Hungary · remote · **66**
 
 ## Formlabs (15)
 

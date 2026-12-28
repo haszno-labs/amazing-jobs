@@ -1,11 +1,13 @@
 # Switzerland – Svájc
 
-242 open jobs · 33 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+243 open jobs · 34 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Sales Development Representative (m/w/d) 🔥 Dein Karrieresprungbrett im B2B SaaS](https://haszno.com/hu/allasok/kulso/763003) – ANGEHEUERT – Switzerland · **73** · 🆕
+- [Vertriebspartner – Investor Relations &amp; Private Markets (m/w/d)](https://haszno.com/hu/allasok/kulso/763129) – Genferberg Group – Switzerland · **70** · 🆕
 - [Zwei nebenamtliche Richter/innen mit Hauptsprache Deutsch (Mobil und Homeoffice,](https://haszno.com/hu/allasok/kulso/752275) – Bundesamt für Bauten und Logistik BBL – Switzerland · **73** · 🆕
 - [System-Architekt (Zollikofen, mobiles Arbeiten, CH)](https://haszno.com/hu/allasok/kulso/752274) – Bundesamt für Bauten und Logistik BBL – Switzerland · **73** · 🆕
 
@@ -46,6 +48,12 @@ Haszno Score: **77**/100
 Haszno Score: **71**/100
 
 - [Java Spring Boot Software Engineer (all genders)](https://haszno.com/hu/allasok/kulso/540350) – Switzerland · **71**
+
+## ANGEHEUERT (1)
+
+Haszno Score: **73**/100
+
+- [Sales Development Representative (m/w/d) 🔥 Dein Karrieresprungbrett im B2B SaaS](https://haszno.com/hu/allasok/kulso/763003) – Switzerland · **73** · 🆕
 
 ## autocentrum gmbh (3)
 
@@ -98,6 +106,12 @@ Haszno Score: **83**/100
 Haszno Score: **74**/100
 
 - [Elektrikári do Švajčiarska](https://haszno.com/hu/allasok/kulso/579335) – Švajčiarsko · **74**
+
+## Genferberg Group (1)
+
+Haszno Score: **70**/100
+
+- [Vertriebspartner – Investor Relations &amp; Private Markets (m/w/d)](https://haszno.com/hu/allasok/kulso/763129) – Switzerland · **70** · 🆕
 
 ## H1 (1)
 
@@ -169,12 +183,6 @@ Haszno Score: **66**/100
 Haszno Score: **81**/100
 
 - [AI Application Engineer 100%](https://haszno.com/hu/allasok/kulso/683005) – Sursee, Lucerne, Switzerland · **81**
-
-## Palo Alto Networks (1)
-
-Haszno Score: **73**/100
-
-- [Regional Sales Manager- Public Sector](https://haszno.com/hu/allasok/kulso/509092) – Switzerland · **73**
 
 ## Roche (70)
 

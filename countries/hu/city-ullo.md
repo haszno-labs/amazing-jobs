@@ -32,10 +32,10 @@ Haszno Score: **73**/100
 
 ## Rossmann HU (4)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Infrastruktúra és IT-beszerzés vezető, Informatika](https://haszno.com/hu/allasok/kulso/761059) – Üllő · **84** · 🆕
-- [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **82**
+- [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **77**
 - [Kontroller, Pénzügy](https://haszno.com/hu/allasok/kulso/614858) – Üllő · **75**
 - [Karbantartási csoportvezető, Logisztikai iroda](https://haszno.com/hu/allasok/kulso/593755) – Üllő · **77**
 

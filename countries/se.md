@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-13,544 open jobs · 2,874 companies · Haszno Score 75/100 · 🆕 1,567 new in 24 h
+13,543 open jobs · 2,873 companies · Haszno Score 75/100 · 🆕 1,558 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md) · [5](se-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,567)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1,558)
 
 - [Tech Lead backend i Java och .NET (Malmö)](https://haszno.com/hu/allasok/kulso/761142) – Soros Consulting AB – Malmö · **82** · 🆕
 - [Senior konsult Kubernetes och MLOps (Uppsala)](https://haszno.com/hu/allasok/kulso/761141) – Soros Consulting AB – Uppsala · **84** · 🆕
@@ -48,7 +48,7 @@
 - [Coach till Data Återbruket Daglig Verksamhet](https://haszno.com/hu/allasok/kulso/761153) – Nytida AB – Stockholm · **84** · 🆕
 - [Lastbilschaufför C-körkort \| Lernia \| Göteborg](https://haszno.com/hu/allasok/kulso/761154) – Lernia Bemanning AB – Göteborg · **84** · 🆕
 - [Operations Manager till Nice Garden](https://haszno.com/hu/allasok/kulso/761155) – Recruitive AB – Malmö · **84** · 🆕
-- … 1,527 more, marked 🆕 in the company list (all parts)
+- … 1,518 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -2428,7 +2428,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **69**/100
 
-- [Butikssäljare fackhandel](https://haszno.com/hu/allasok/kulso/743144) – Arvika · **69** · 🆕
+- [Butikssäljare fackhandel](https://haszno.com/hu/allasok/kulso/743144) – Arvika · **69**
 
 ## Aura Personal AB (6)
 
@@ -2600,12 +2600,12 @@ Haszno Score: **77**/100
 
 ## Axima AB (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Servicetekniker ATV, park- skog- och grönytemaskiner](https://haszno.com/hu/allasok/kulso/619830) – Flen · **75**
-- [Verkmästare Axima Högsby](https://haszno.com/hu/allasok/kulso/593857) – Högsby · **75**
-- [Säljare lantbruksmaskiner Axima Högsby](https://haszno.com/hu/allasok/kulso/593854) – Högsby · **75**
-- [Servicetekniker Axima Högsby](https://haszno.com/hu/allasok/kulso/593851) – Högsby · **75**
+- [Verkmästare Axima Högsby](https://haszno.com/hu/allasok/kulso/593857) – Högsby · **73**
+- [Säljare lantbruksmaskiner Axima Högsby](https://haszno.com/hu/allasok/kulso/593854) – Högsby · **73**
+- [Servicetekniker Axima Högsby](https://haszno.com/hu/allasok/kulso/593851) – Högsby · **73**
 
 ## Axis Communications Aktiebolag (12)
 
@@ -3300,12 +3300,6 @@ Haszno Score: **80**/100
 Haszno Score: **70**/100
 
 - [Servitör/bartender](https://haszno.com/hu/allasok/kulso/741144) – Hässleholm · **70**
-
-## Bitrefill (1)
-
-Haszno Score: **71**/100
-
-- [Lightning Developer](https://haszno.com/hu/allasok/kulso/509254) – Sweden · **71**
 
 ## BJAK (3)
 
@@ -5930,9 +5924,9 @@ Haszno Score: **70**/100
 
 ## Energicenter Södra AB (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Nu söker vi en MÖTESBOKARE till EC HEALTH CLUB Kristianstad](https://haszno.com/hu/allasok/kulso/593834) – Kristianstad · **75**
+- [Nu söker vi en MÖTESBOKARE till EC HEALTH CLUB Kristianstad](https://haszno.com/hu/allasok/kulso/593834) – Kristianstad · **73**
 - [Platsansvarig EC HEALTH CLUB Tomelilla](https://haszno.com/hu/allasok/kulso/586418) – Tomelilla · **73**
 
 ## Energikontor Norr AB (2)
@@ -6439,7 +6433,7 @@ Haszno Score: **80**/100
 - [Informations- och säkerhetsansvarig](https://haszno.com/hu/allasok/kulso/606429) – Katrineholm · **79**
 - [Hydraultekniker \| Olsbergs Hydraulics \| Eksjö](https://haszno.com/hu/allasok/kulso/605924) – Eksjö · **79**
 - [Logistics Project Professional \| Finspång](https://haszno.com/hu/allasok/kulso/605799) – Finspång · **79**
-- [Head of People &amp; Culture \| Gimmersta Wallpaper AB \| Borås](https://haszno.com/hu/allasok/kulso/593846) – Borås · **79**
+- [Head of People &amp; Culture \| Gimmersta Wallpaper AB \| Borås](https://haszno.com/hu/allasok/kulso/593846) – Borås · **77**
 - [Driftchef till Prezero](https://haszno.com/hu/allasok/kulso/587021) – Nacka · **77**
 - [Projektsupport \| Karlskoga \| Jefferson Wells](https://haszno.com/hu/allasok/kulso/584208) – Karlskoga · **77**
 - [Ekonomichef till Karlshamns Hamn AB](https://haszno.com/hu/allasok/kulso/578224) – Karlshamn · **77**
@@ -6693,7 +6687,7 @@ Haszno Score: **81**/100
 - [Organisationskonsult till Feelgood i Dalarna](https://haszno.com/hu/allasok/kulso/747980) – Falun · **84** · 🆕
 - [Fysioterapeut till Feelgood i Falun](https://haszno.com/hu/allasok/kulso/745732) – Falun · **84** · 🆕
 - [Fysioterapeut till Feelgood i Örebro och Karlskoga](https://haszno.com/hu/allasok/kulso/745610) – Örebro · **84** · 🆕
-- [Specialistläkare till Feelgood i Uppsala](https://haszno.com/hu/allasok/kulso/743143) – Uppsala · **84** · 🆕
+- [Specialistläkare till Feelgood i Uppsala](https://haszno.com/hu/allasok/kulso/743143) – Uppsala · **84**
 - [Sjuksköterska eller företagssköterska till Feelgood i Uppsala](https://haszno.com/hu/allasok/kulso/739800) – Uppsala · **84**
 - [Företagssjuksköterska med fokus på hälso- och arbetsmiljöutveckling](https://haszno.com/hu/allasok/kulso/639050) – Hässleholm · **84**
 - [Företagssköterska till Feelgood i Lund/Malmö](https://haszno.com/hu/allasok/kulso/615856) – Lund · **79**
@@ -6793,9 +6787,9 @@ Haszno Score: **69**/100
 
 ## Finkan i Västervik AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Hotell Fängelset söker receptionist i Västervik!](https://haszno.com/hu/allasok/kulso/593861) – Västervik · **77**
+- [Hotell Fängelset söker receptionist i Västervik!](https://haszno.com/hu/allasok/kulso/593861) – Västervik · **75**
 
 ## Finnlines Ship Management Aktiebolag (1)
 
@@ -6895,3 +6889,11 @@ Haszno Score: **82**/100
 Haszno Score: **64**/100
 
 - [Serviceinriktad Biluthyrare/Bilvårdare till Hertz](https://haszno.com/hu/allasok/kulso/607731) – Malmö · **64**
+
+## Fiskarhedenvillan AB (3)
+
+Haszno Score: **73**/100
+
+- [Fiskarhedenvillan söker agent/säljare till Norrköping/Linköping](https://haszno.com/hu/allasok/kulso/584040) – Norrköping · **73**
+- [Vill du bli Fiskarhedenvillans nya CFO?](https://haszno.com/hu/allasok/kulso/584036) – Borlänge · **73**
+- [Fiskarhedenvillan söker Projektledare för Småhusproduktion](https://haszno.com/hu/allasok/kulso/584013) – Kiruna · **73**

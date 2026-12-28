@@ -54,9 +54,9 @@ Haszno Score: **74**/100
 
 ## Freudenberg Filtration Technologies (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Global Transfer Pricing Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/662172) – Nové Mesto nad Váhom · remote · **75**
+- [Global Transfer Pricing Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/662172) – Nové Mesto nad Váhom · remote · **70**
 
 ## Greatech Mechatronics (Slovakia) s.r.o. (2)
 

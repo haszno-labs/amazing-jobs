@@ -1,16 +1,15 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-155 open jobs · 101 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+155 open jobs · 101 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Parodontológus szakorvos a Czinkóczky Implant Központban](https://haszno.com/hu/allasok/kulso/760797) – Czinkóczky Implant Központ – 13th district of Budapest · **75** · 🆕
 - [Massage Therapist](https://haszno.com/hu/allasok/kulso/760794) – W Hotels – Budapest · remote · **75** · 🆕
 - [Szociális gondozó-ápoló](https://haszno.com/hu/allasok/kulso/760879) – Reformatus Szeretetszolgalat – Debrecen · **75** · 🆕
 - [Szociális gondozó-ápoló](https://haszno.com/hu/allasok/kulso/760880) – Reformatus Szeretetszolgalat – Budapest · **75** · 🆕
-- [Clinical Trial Manager l or ll, Home based Hungary](https://haszno.com/hu/allasok/kulso/758897) – Syneos Health India Private Limited – Hungary · remote · **89** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -164,9 +163,9 @@ Haszno Score: **70**/100
 
 ## Cogstate (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **78**
+- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **76**
 
 ## Czinkóczky Implant Központ (1)
 
@@ -569,7 +568,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **89**/100
 
-- [Clinical Trial Manager l or ll, Home based Hungary](https://haszno.com/hu/allasok/kulso/758897) – Hungary · remote · **89** · 🆕
+- [Clinical Trial Manager l or ll, Home based Hungary](https://haszno.com/hu/allasok/kulso/758897) – Hungary · remote · **89**
 
 ## Szent Borbala Otthon Nonprofit Kozhasznu Kft. (1)
 

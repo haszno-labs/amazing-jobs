@@ -1,18 +1,10 @@
 # Sweden – Svédország
 
-13,544 open jobs · 2,874 companies · Haszno Score 75/100 · 🆕 1,567 new in 24 h
+13,543 open jobs · 2,873 companies · Haszno Score 75/100 · 🆕 1,558 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md) · [5](se-5.md)
-
-## Fiskarhedenvillan AB (3)
-
-Haszno Score: **73**/100
-
-- [Fiskarhedenvillan söker agent/säljare till Norrköping/Linköping](https://haszno.com/hu/allasok/kulso/584040) – Norrköping · **73**
-- [Vill du bli Fiskarhedenvillans nya CFO?](https://haszno.com/hu/allasok/kulso/584036) – Borlänge · **73**
-- [Fiskarhedenvillan söker Projektledare för Småhusproduktion](https://haszno.com/hu/allasok/kulso/584013) – Kiruna · **73**
 
 ## Fiskeby Board AB (1)
 
@@ -248,10 +240,10 @@ Haszno Score: **64**/100
 
 Haszno Score: **83**/100
 
-- [McDonald's - Gislaved Smålandia söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/743150) – Gislaved · **84** · 🆕
-- [McDonald's Växjö, Norremark söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/743149) – Växjö · **84** · 🆕
-- [McDonald's Eksjö söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/743148) – Eksjö · **84** · 🆕
-- [McDonald's Löddeköpinge söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/743147) – Kävlinge · **84** · 🆕
+- [McDonald's - Gislaved Smålandia söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/743150) – Gislaved · **84**
+- [McDonald's Växjö, Norremark söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/743149) – Växjö · **84**
+- [McDonald's Eksjö söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/743148) – Eksjö · **84**
+- [McDonald's Löddeköpinge söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/743147) – Kävlinge · **84**
 - [McDonald's Småland söker vaktmästare](https://haszno.com/hu/allasok/kulso/741150) – Växjö · **84**
 - [McDonald's 311 - Älmhult söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/741149) – Älmhult · **84**
 - [McDonald's Ljungby söker sommarjobbare](https://haszno.com/hu/allasok/kulso/741147) – Ljungby · **84**
@@ -565,7 +557,7 @@ Haszno Score: **71**/100
 
 ## Försvarets Radioanstalt (11)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Teknisk underrättelseanalytiker, OSINT](https://haszno.com/hu/allasok/kulso/758346) – Stockholm · **76** · 🆕
 - [Samordnare till Nationellt cybersäkerhetscenter](https://haszno.com/hu/allasok/kulso/758235) – Stockholm · **76** · 🆕
@@ -573,7 +565,7 @@ Haszno Score: **73**/100
 - [Hackers för Sveriges säkerhet](https://haszno.com/hu/allasok/kulso/747929) – Stockholm · **76** · 🆕
 - [Cybersäkerhetsspecialist AI](https://haszno.com/hu/allasok/kulso/636269) – Stockholm · **76**
 - [Enhetschef till Cyberavdelningen](https://haszno.com/hu/allasok/kulso/608336) – Stockholm · **71**
-- [Systemutvecklare för Cyberoperationer](https://haszno.com/hu/allasok/kulso/593859) – Stockholm · **71**
+- [Systemutvecklare för Cyberoperationer](https://haszno.com/hu/allasok/kulso/593859) – Stockholm · **69**
 - [Säkerhetsskyddschef och Kontorschef](https://haszno.com/hu/allasok/kulso/590144) – Stockholm · **69**
 - [Systemekonom med förvaltningsansvar](https://haszno.com/hu/allasok/kulso/586678) – Stockholm · **69**
 - [Enhetschef till Verksamhetsnära HR-Enhet](https://haszno.com/hu/allasok/kulso/586534) – Stockholm · **69**
@@ -1135,9 +1127,9 @@ Haszno Score: **78**/100
 
 ## Gasol Esset AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [BUTIKS BITRÄDE / GASOL BITRÄDE](https://haszno.com/hu/allasok/kulso/593864) – Örkelljunga · **72**
+- [BUTIKS BITRÄDE / GASOL BITRÄDE](https://haszno.com/hu/allasok/kulso/593864) – Örkelljunga · **70**
 
 ## gastrolink AB (1)
 
@@ -2012,9 +2004,9 @@ Haszno Score: **77**/100
 
 ## GZ Ropsten AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Butikssäljare 70%](https://haszno.com/hu/allasok/kulso/593868) – Nynäshamn · **72**
+- [Butikssäljare 70%](https://haszno.com/hu/allasok/kulso/593868) – Nynäshamn · **70**
 
 ## Gymjouren i Göteborg AB (1)
 
@@ -2030,7 +2022,7 @@ Haszno Score: **64**/100
 
 ## H &amp; M Hennes &amp; Mauritz GBC AB (14)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Business Developer - Operational Excellence](https://haszno.com/hu/allasok/kulso/640522) – Stockholm · **86**
 - [Learning Experience Designer to Tech Academy](https://haszno.com/hu/allasok/kulso/640507) – Stockholm · **84**
@@ -2042,9 +2034,9 @@ Haszno Score: **82**/100
 - [Commercial Business Analyst - Sales Market Sweden](https://haszno.com/hu/allasok/kulso/615628) – Stockholm · **79**
 - [Senior Data Analyst](https://haszno.com/hu/allasok/kulso/615614) – Stockholm · **79**
 - [Solution Architect - People](https://haszno.com/hu/allasok/kulso/615597) – Stockholm · **81**
-- [Store Manager in Malmö - Permanent contract](https://haszno.com/hu/allasok/kulso/593841) – Malmö · **79**
-- [Commercial Space Business Analyst - Sales Market Sweden](https://haszno.com/hu/allasok/kulso/593836) – Stockholm · **81**
-- [Sample Coordinator - H&amp;M Creative Studios](https://haszno.com/hu/allasok/kulso/593833) – Stockholm · **79**
+- [Store Manager in Malmö - Permanent contract](https://haszno.com/hu/allasok/kulso/593841) – Malmö · **77**
+- [Commercial Space Business Analyst - Sales Market Sweden](https://haszno.com/hu/allasok/kulso/593836) – Stockholm · **79**
+- [Sample Coordinator - H&amp;M Creative Studios](https://haszno.com/hu/allasok/kulso/593833) – Stockholm · **77**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/590240) – Stockholm · **79**
 
 ## H I JURISTBYRÅ AB (2)
@@ -2872,9 +2864,9 @@ Haszno Score: **75**/100
 
 ## Hovdegruppens Fika AB (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Kafé/Restaurangbiträde](https://haszno.com/hu/allasok/kulso/593830) – Härjedalen · **73**
+- [Kafé/Restaurangbiträde](https://haszno.com/hu/allasok/kulso/593830) – Härjedalen · **71**
 
 ## Hoverla AB (1)
 
@@ -3212,7 +3204,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **69**/100
 
-- [Lokalvård](https://haszno.com/hu/allasok/kulso/743140) – Sweden · **69** · 🆕
+- [Lokalvård](https://haszno.com/hu/allasok/kulso/743140) – Sweden · **69**
 
 ## Hylte kommun (2)
 
@@ -6037,7 +6029,7 @@ Haszno Score: **69**/100
 Haszno Score: **68**/100
 
 - [Ekonomichef till Länsstyrelsen i Örebro](https://haszno.com/hu/allasok/kulso/605966) – Örebro · **69**
-- [Vattenvårdshandläggare med inriktning mot kraftverk och dammar](https://haszno.com/hu/allasok/kulso/593837) – Örebro · **69**
+- [Vattenvårdshandläggare med inriktning mot kraftverk och dammar](https://haszno.com/hu/allasok/kulso/593837) – Örebro · **67**
 - [Länsledningskoordinator](https://haszno.com/hu/allasok/kulso/583927) – Örebro · **67**
 - [Registratorer med gedigen erfarenhet och vilja att växa i sin yrkesroll](https://haszno.com/hu/allasok/kulso/541343) – Örebro · **67**
 
@@ -6162,9 +6154,9 @@ Haszno Score: **75**/100
 
 ## Larsson, Göran (1)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
-- [Djurskötare](https://haszno.com/hu/allasok/kulso/593848) – Kristinehamn · **57**
+- [Djurskötare](https://haszno.com/hu/allasok/kulso/593848) – Kristinehamn · **55**
 
 ## Laxå kommun (1)
 

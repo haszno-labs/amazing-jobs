@@ -1,11 +1,13 @@
 # Japan – Japán
 
-45 open jobs · 29 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+47 open jobs · 29 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Game Server Developer](https://haszno.com/hu/allasok/kulso/763057) – Keywords Studios Plc – Japan · **85** · 🆕
+- [3D キャラクターアーティスト](https://haszno.com/hu/allasok/kulso/763101) – Keywords Studios Plc – Japan · **85** · 🆕
 - [エフェクトアーティスト (VFX)](https://haszno.com/hu/allasok/kulso/757682) – Keywords Studios Plc – Japan · **85** · 🆕
 - [テクニカルアーティスト](https://haszno.com/hu/allasok/kulso/757695) – Keywords Studios Plc – Japan · **85** · 🆕
 - [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Colt Technology Services – Tokyo, Japan · remote · **76** · 🆕
@@ -129,10 +131,12 @@ Haszno Score: **68**/100
 
 - [Sr. Substrates Development and Ramp Engineer](https://haszno.com/hu/allasok/kulso/521267) – Japan · **68**
 
-## Keywords Studios Plc (2)
+## Keywords Studios Plc (4)
 
 Haszno Score: **85**/100
 
+- [3D キャラクターアーティスト](https://haszno.com/hu/allasok/kulso/763101) – Japan · **85** · 🆕
+- [Game Server Developer](https://haszno.com/hu/allasok/kulso/763057) – Japan · **85** · 🆕
 - [テクニカルアーティスト](https://haszno.com/hu/allasok/kulso/757695) – Japan · **85** · 🆕
 - [エフェクトアーティスト (VFX)](https://haszno.com/hu/allasok/kulso/757682) – Japan · **85** · 🆕
 

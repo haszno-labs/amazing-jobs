@@ -2320,9 +2320,9 @@ Haszno Score: **63**/100
 
 ## Flosum (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Serbia)](https://haszno.com/hu/allasok/kulso/662038) – Serbia · **77**
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Serbia)](https://haszno.com/hu/allasok/kulso/662038) – Serbia · **72**
 
 ## Flying Cargo YU d.o.o. (1)
 
@@ -6565,9 +6565,9 @@ Haszno Score: **59**/100
 
 ## Syneos Health India Private Limited (2)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Patient Reimbursement Coordinator - Serbia](https://haszno.com/hu/allasok/kulso/662069) – Serbia · **88**
+- [Patient Reimbursement Coordinator - Serbia](https://haszno.com/hu/allasok/kulso/662069) – Serbia · **83**
 - [Clinical Trial Manager II or Senior - Regional or Global - Serbia](https://haszno.com/hu/allasok/kulso/626915) – Serbia · **83**
 
 ## SZ Student Novi Sad (5)

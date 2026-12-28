@@ -53,9 +53,9 @@ Haszno Score: **79**/100
 
 ## Deloitte (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/662174) – Bratislava · **78**
+- [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/662174) – Bratislava · **73**
 - [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/636670) – Bratislava · **66**
 
 ## Evolveum s. r. o. (1)

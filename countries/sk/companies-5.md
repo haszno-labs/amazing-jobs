@@ -6,6 +6,25 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
+## Základná škola s materskou školou, Riazanská 75, 831 03 Bratislava (2)
+
+Haszno Score: **71**/100
+
+- [Školský špeciálny pedagóg/Školská špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/575744) – Základná škola s materskou školou, Riazanská, Bratislava · **71**
+- [Učiteľka/Učiteľ 1.stupňa](https://haszno.com/hu/allasok/kulso/574829) – Riazanská, Bratislava · **71**
+
+## Základná škola s materskou školou, Ulica P. Dobšinského 746/5, Prievidza (1)
+
+Haszno Score: **71**/100
+
+- [učiteľ](https://haszno.com/hu/allasok/kulso/556841) – P. Dobšinského 746/5, Prievidza · **71**
+
+## Základná škola, Dlhé Hony 1, Trenčín (1)
+
+Haszno Score: **66**/100
+
+- [Učiteľ/učiteľka biológie](https://haszno.com/hu/allasok/kulso/585103) – Základná Škola Dlhé Hony, Dlhé Hony, Trenčín · **66**
+
 ## Základná škola, Gaštanová ulica, Žilina (1)
 
 Haszno Score: **55**/100

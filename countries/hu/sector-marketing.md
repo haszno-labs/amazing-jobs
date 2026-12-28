@@ -37,9 +37,9 @@ Haszno Score: **70**/100
 
 ## AsiaLocalize (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/601691) – Hungary · remote · **80**
+- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/601691) – Hungary · remote · **78**
 
 ## Bardi Auto (2)
 
@@ -613,9 +613,9 @@ Haszno Score: **69**/100
 
 ## Rossmann HU (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **82**
+- [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **77**
 
 ## Rossmann Magyarország Kft. (1)
 

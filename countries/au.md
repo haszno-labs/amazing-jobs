@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-103 open jobs · 64 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+104 open jobs · 65 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [ID 1149786 Language teacher - Online Estonian](https://haszno.com/hu/allasok/kulso/763055) – Language Trainers – Australia · **73** · 🆕
 - [Account Executive, Growth (APAC)](https://haszno.com/hu/allasok/kulso/762062) – FullStory – Australia · remote · **73** · 🆕
 - [Regional Sales Manager (North Queensland)](https://haszno.com/hu/allasok/kulso/756637) – Halter – Australia · remote · **76** · 🆕
 - [AI-Native Product Engineer](https://haszno.com/hu/allasok/kulso/752257) – Canibuild Au Pty Ltd – Australia · **81** · 🆕
@@ -258,6 +259,12 @@ Haszno Score: **76**/100
 
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/661500) – Australia · remote · **82**
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/551656) – Australia · **70**
+
+## Language Trainers (1)
+
+Haszno Score: **73**/100
+
+- [ID 1149786 Language teacher - Online Estonian](https://haszno.com/hu/allasok/kulso/763055) – Australia · **73** · 🆕
 
 ## LINC Education (2)
 

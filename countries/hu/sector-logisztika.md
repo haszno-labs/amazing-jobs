@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-348 open jobs · 227 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+349 open jobs · 228 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Senior Demand Planner](https://haszno.com/hu/allasok/kulso/760858) – Media Markt Magyarország Kft. – Budapest · **78** · 🆕
 - [Tengeren túli szállítmányozási ügyintéző](https://haszno.com/hu/allasok/kulso/760859) – Adam Transport Services Kft. – Budapest · **78** · 🆕
@@ -15,6 +15,7 @@
 - [Logisztikai operátor I.](https://haszno.com/hu/allasok/kulso/750212) – Magyar Posta Zrt. – Ecser · **85** · 🆕
 - [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Tanci Szolgáltató és Kereskedelmi Kft. – Szeged · **81** · 🆕
 - [Applikációs futár](https://haszno.com/hu/allasok/kulso/750232) – Junula Rapido Kft. – Hungary · **70** · 🆕
+- [Project Buyer (m/f/d)\*](https://haszno.com/hu/allasok/kulso/763240) – SCHOTT – Lukácsháza · **78** · 🆕
 - [Autóbuszvezető (tanfolyamos)](https://haszno.com/hu/allasok/kulso/761061) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Herceghalom · **90** · 🆕
 - [Eladó - raktáros - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/761036) – JYSK – Zalaegerszeg · **82** · 🆕
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/754783) – POSTAAUTÓ DUNA ZRT. – Zalaegerszeg · **84** · 🆕
@@ -1233,6 +1234,12 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **77**
+
+## SCHOTT (1)
+
+Haszno Score: **78**/100
+
+- [Project Buyer (m/f/d)\*](https://haszno.com/hu/allasok/kulso/763240) – Lukácsháza · **78** · 🆕
 
 ## Sezako Hungary Kft. (1)
 

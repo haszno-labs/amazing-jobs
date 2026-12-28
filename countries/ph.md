@@ -1,11 +1,14 @@
 # Philippines – Fülöp-szigetek
 
-174 open jobs · 99 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
+174 open jobs · 98 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
+- [Insurance Contracting Administrator](https://haszno.com/hu/allasok/kulso/763095) – Phil-Am Insurance LLC – Philippines · **78** · 🆕
+- [Medical Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763109) – Vector Outsourcing Solutions Phils. Inc. – Philippines · **81** · 🆕
+- [Medical Billing Supervisor (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763147) – Vector Outsourcing Solutions Phils. Inc. – Philippines · **81** · 🆕
 - [Tech Support Specialist I (Spanish Bilingual)](https://haszno.com/hu/allasok/kulso/762059) – Palmetto Clean Technology – Philippines · remote · **71** · 🆕
 - [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/762060) – Kinsta – Philippines · remote · **80** · 🆕
 - [Dental Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/757698) – Vector Outsourcing Solutions Phils. Inc. – Philippines · **81** · 🆕
@@ -71,12 +74,6 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Senior Software Engineer / Solutions Architect](https://haszno.com/hu/allasok/kulso/643321) – Philippines · **65**
-
-## Bada (1)
-
-Haszno Score: **65**/100
-
-- [Real Estate Virtual Assistant](https://haszno.com/hu/allasok/kulso/509165) – Philippines · **65**
 
 ## BEL USA (1)
 
@@ -168,7 +165,7 @@ Haszno Score: **68**/100
 
 - [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – Philippines · remote · **68**
 
-## Cube Care (15)
+## Cube Care (14)
 
 Haszno Score: **76**/100
 
@@ -186,7 +183,6 @@ Haszno Score: **76**/100
 - [Project Assistant - Full Remote](https://haszno.com/hu/allasok/kulso/697355) – Philippines · **77**
 - [Human Resources Generalist - Full Remote](https://haszno.com/hu/allasok/kulso/517226) – Philippines · **70**
 - [Sales Team Manager (B2B) - Full Remote](https://haszno.com/hu/allasok/kulso/517166) – Philippines · **70**
-- [Marketing Director - Full Remote](https://haszno.com/hu/allasok/kulso/509183) – Philippines · **70**
 
 ## Deluxe (1)
 
@@ -418,6 +414,12 @@ Haszno Score: **71**/100
 
 - [Tech Support Specialist I (Spanish Bilingual)](https://haszno.com/hu/allasok/kulso/762059) – Philippines · remote · **71** · 🆕
 
+## Phil-Am Insurance LLC (1)
+
+Haszno Score: **78**/100
+
+- [Insurance Contracting Administrator](https://haszno.com/hu/allasok/kulso/763095) – Philippines · **78** · 🆕
+
 ## PLACE (3)
 
 Haszno Score: **69**/100
@@ -504,12 +506,6 @@ Haszno Score: **71**/100
 - [Accounts Officer (Australian Workwear and Safety Franchise Group)](https://haszno.com/hu/allasok/kulso/517238) – Philippines · **70**
 - [Midweight Graphic Designer and Photo Retoucher (WFH)](https://haszno.com/hu/allasok/kulso/517138) – Philippines · **70**
 
-## Scale Virtually (1)
-
-Haszno Score: **65**/100
-
-- [Senior Executive Assistant &amp; Client Success Operations Manager](https://haszno.com/hu/allasok/kulso/509268) – Philippines · **65**
-
 ## Scalify (2)
 
 Haszno Score: **73**/100
@@ -550,9 +546,9 @@ Haszno Score: **71**/100
 
 ## Staff Outsource Solutions (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Telemarketer (PH)](https://haszno.com/hu/allasok/kulso/662088) – Philippines · **78**
+- [Telemarketer (PH)](https://haszno.com/hu/allasok/kulso/662088) – Philippines · **73**
 
 ## Staffing for Doctors (3)
 
@@ -645,10 +641,12 @@ Haszno Score: **77**/100
 - [Foods Philippines Regional Channel and Distributor Manager – Visayas](https://haszno.com/hu/allasok/kulso/757705) – Philippines · **77** · 🆕
 - [Foods Philippines Regional Channel Distribution Manager -GMA](https://haszno.com/hu/allasok/kulso/757704) – Philippines · **77** · 🆕
 
-## Vector Outsourcing Solutions Phils. Inc. (2)
+## Vector Outsourcing Solutions Phils. Inc. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Medical Billing Supervisor (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763147) – Philippines · **81** · 🆕
+- [Medical Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763109) – Philippines · **81** · 🆕
 - [Dental Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/757698) – Philippines · **81** · 🆕
 - [Medical Billing Manager \| Work from Home](https://haszno.com/hu/allasok/kulso/647845) – Philippines · **76**
 

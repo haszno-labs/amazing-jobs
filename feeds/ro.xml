@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T15:11:54.611Z</updated>
+  <updated>2026-12-28T20:11:44.947Z</updated>
+  <entry>
+    <title>Senior Data Engineer – HyPlus Technology GmbH</title>
+    <id>https://haszno.com/hu/allasok/kulso/763002</id>
+    <link href="https://haszno.com/hu/allasok/kulso/763002"/>
+    <published>2026-12-28T18:55:33.000Z</published>
+    <updated>2026-12-28T18:55:33.000Z</updated>
+    <summary>Romania · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
+    <title>Data Analyst – HyPlus Technology GmbH</title>
+    <id>https://haszno.com/hu/allasok/kulso/763006</id>
+    <link href="https://haszno.com/hu/allasok/kulso/763006"/>
+    <published>2026-12-28T18:53:30.000Z</published>
+    <updated>2026-12-28T18:53:30.000Z</updated>
+    <summary>Romania · Haszno Score 83/100</summary>
+  </entry>
   <entry>
     <title>REFERENT COMERT EXTERIOR – SC INFOMED FLUIDS SRL</title>
     <id>https://haszno.com/hu/allasok/kulso/758111</id>
@@ -389,21 +405,5 @@
     <published>2026-12-27T13:14:20.000Z</published>
     <updated>2026-12-27T13:14:20.000Z</updated>
     <summary>Brașov · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Area Sales Manager - divizia Philip Morris - Iasi – Interbrands</title>
-    <id>https://haszno.com/hu/allasok/kulso/744370</id>
-    <link href="https://haszno.com/hu/allasok/kulso/744370"/>
-    <published>2026-12-27T13:12:48.000Z</published>
-    <updated>2026-12-27T13:12:48.000Z</updated>
-    <summary>Iași (Iași) · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Trade Activator - Philip Morris - Focsani – Interbrands</title>
-    <id>https://haszno.com/hu/allasok/kulso/744371</id>
-    <link href="https://haszno.com/hu/allasok/kulso/744371"/>
-    <published>2026-12-27T13:11:45.000Z</published>
-    <updated>2026-12-27T13:11:45.000Z</updated>
-    <summary>Focșani · Haszno Score 72/100</summary>
   </entry>
 </feed>

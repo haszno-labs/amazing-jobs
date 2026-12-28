@@ -36,9 +36,9 @@ Haszno Score: **84**/100
 
 ## DHL Express (1)
 
-Haszno Score: **71**/100
+Haszno Score: **76**/100
 
-- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **71**
+- [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **76**
 
 ## Doklado s.r.o. (1)
 
@@ -215,9 +215,9 @@ Haszno Score: **81**/100
 
 ## Wolt (1)
 
-Haszno Score: **80**/100
+Haszno Score: **85**/100
 
-- [Customer Support Associate (Full-time, Remote)](https://haszno.com/hu/allasok/kulso/644005) – Košice · remote · **80**
+- [Customer Support Associate (Full-time, Remote)](https://haszno.com/hu/allasok/kulso/762799) – Košice · remote · **85**
 
 ## Wolt Slovensko s. r. o. (1)
 

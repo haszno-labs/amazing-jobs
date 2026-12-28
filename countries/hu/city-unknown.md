@@ -147,9 +147,9 @@ Haszno Score: **70**/100
 
 ## AsiaLocalize (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/601691) – Hungary · remote · **80**
+- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/601691) – Hungary · remote · **78**
 
 ## AstraZeneca (1)
 
@@ -547,9 +547,9 @@ Haszno Score: **75**/100
 
 ## Cogstate (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **78**
+- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **76**
 
 ## Colibri Kft. (1)
 
@@ -937,9 +937,9 @@ Haszno Score: **70**/100
 
 ## Fliff (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Python Engineer, Integration](https://haszno.com/hu/allasok/kulso/603661) – Hungary · remote · **68**
+- [Senior Python Engineer, Integration](https://haszno.com/hu/allasok/kulso/603661) – Hungary · remote · **66**
 
 ## Focus Consulting Kft. (1)
 
@@ -2567,7 +2567,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **89**/100
 
-- [Clinical Trial Manager l or ll, Home based Hungary](https://haszno.com/hu/allasok/kulso/758897) – Hungary · remote · **89** · 🆕
+- [Clinical Trial Manager l or ll, Home based Hungary](https://haszno.com/hu/allasok/kulso/758897) – Hungary · remote · **89**
 
 ## Syngenta (1)
 

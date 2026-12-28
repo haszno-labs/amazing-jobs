@@ -61,9 +61,9 @@ Haszno Score: **65**/100
 
 ## Rebootmonkey (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Delivery Manager (Datacenter Field Services) - Indonesia](https://haszno.com/hu/allasok/kulso/662142) – Indonesia · **75**
+- [Delivery Manager (Datacenter Field Services) - Indonesia](https://haszno.com/hu/allasok/kulso/662142) – Indonesia · **70**
 
 ## Shiji Group (1)
 

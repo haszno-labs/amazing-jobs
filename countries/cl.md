@@ -1,6 +1,6 @@
 # Chile
 
-24 open jobs · 14 companies · Haszno Score 70/100
+23 open jobs · 13 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -47,9 +47,9 @@ Haszno Score: **68**/100
 
 ## Learntastic (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [HR Specialist](https://haszno.com/hu/allasok/kulso/662116) – Chile · **75**
+- [HR Specialist](https://haszno.com/hu/allasok/kulso/662116) – Chile · **70**
 
 ## Logística S.A. (1)
 
@@ -82,18 +82,12 @@ Haszno Score: **73**/100
 
 ## Rebootmonkey (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Delivery Manager (Datacenter Field Services) - Chile](https://haszno.com/hu/allasok/kulso/662143) – Chile · **75**
+- [Delivery Manager (Datacenter Field Services) - Chile](https://haszno.com/hu/allasok/kulso/662143) – Chile · **70**
 
 ## Salfa Rent (1)
 
 Haszno Score: **56**/100
 
 - [Ingeniero IA](https://haszno.com/hu/allasok/kulso/539291) – Chile · **56**
-
-## Tenpo (1)
-
-Haszno Score: **65**/100
-
-- [Ingeniero/a RPA](https://haszno.com/hu/allasok/kulso/509153) – Chile · **65**

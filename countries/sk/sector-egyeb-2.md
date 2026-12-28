@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,619 open jobs · 2,127 companies · Haszno Score 73/100 · 🆕 84 new in 24 h
+4,620 open jobs · 2,128 companies · Haszno Score 73/100 · 🆕 85 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -241,9 +241,9 @@ Haszno Score: **81**/100
 
 ## Merck Group (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [SSO &amp; Keycloak Expert (all genders)](https://haszno.com/hu/allasok/kulso/662171) – Bratislava · remote · **78**
+- [SSO &amp; Keycloak Expert (all genders)](https://haszno.com/hu/allasok/kulso/662171) – Bratislava · remote · **73**
 
 ## Mercurius Pro, o. c. p., a. s. (3)
 
@@ -1891,9 +1891,9 @@ Haszno Score: **72**/100
 
 ## Penta Real Estate, a. s. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Senior Treasurer / Treasurer](https://haszno.com/hu/allasok/kulso/662175) – Bratislava · **69**
+- [Senior Treasurer / Treasurer](https://haszno.com/hu/allasok/kulso/662175) – Bratislava · **64**
 - [Staňte sa kľúčovým Správcom/-kyňou našich bytových domov](https://haszno.com/hu/allasok/kulso/608868) – Bratislava · **76**
 - [Senior Treasurer / Treasurer](https://haszno.com/hu/allasok/kulso/548774) – Digital Park II, Einsteinova, Petržalka · **72**
 

@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,203 open jobs · 428 companies · Haszno Score 60/100 · 🆕 3 new in 24 h
+1,202 open jobs · 428 companies · Haszno Score 60/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -299,12 +299,11 @@ Haszno Score: **77**/100
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Bulgaria · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Bulgaria · **77**
 
-## MMDSmart Ltd (2)
+## MMDSmart Ltd (1)
 
 Haszno Score: **76**/100
 
 - [Telecom SIP Engineer](https://haszno.com/hu/allasok/kulso/521348) – Bulgaria · **76**
-- [Junior Support Engineer](https://haszno.com/hu/allasok/kulso/509158) – Bulgaria · **76**
 
 ## MV Reinigungsservice GmbH (1)
 

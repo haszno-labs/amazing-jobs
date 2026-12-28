@@ -1,18 +1,18 @@
 # Slovakia – Szlovákia
 
-10,486 open jobs · 3,610 companies · Haszno Score 73/100 · 🆕 189 new in 24 h
+10,492 open jobs · 3,612 companies · Haszno Score 73/100 · 🆕 193 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,261)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,322)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,495 | 55 |
-| [Košice](sk/city-kosice.md) | 525 | 9 |
+| [Bratislava](sk/city-bratislava.md) | 2,498 | 56 |
+| [Košice](sk/city-kosice.md) | 527 | 11 |
 | [Nitra](sk/city-nitra.md) | 366 | 13 |
 | [Trnava](sk/city-trnava.md) | 276 | 4 |
 | [Žilina](sk/city-zilina.md) | 261 | 4 |
@@ -29,7 +29,7 @@
 | [Piešťany](sk/city-piestany.md) | 100 | 2 |
 | [Poprad](sk/city-poprad.md) | 100 | 1 |
 | [Levice](sk/city-levice.md) | 97 | 1 |
-| [Ružinov](sk/city-ruzinov.md) | 96 |  |
+| [Ružinov](sk/city-ruzinov.md) | 96 | 1 |
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 93 | 1 |
 | [Dunajská Streda](sk/city-dunajska-streda.md) | 89 |  |
 | [Senec](sk/city-senec.md) | 86 | 2 |
@@ -105,21 +105,21 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,657 | 31 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 383 | 8 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 384 | 8 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 366 | 9 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,619 | 84 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 367 | 10 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,620 | 85 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,080 | 15 |
 | [Marketing](sk/sector-marketing.md) | 863 | 19 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 725 | 10 |
-| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 546 | 16 |
+| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 547 | 16 |
 | [IT](sk/sector-it.md) | 534 | 10 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 483 | 15 |
-| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 467 | 7 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 486 | 17 |
+| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 468 | 8 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 289 | 1 |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 243 | 2 |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 144 | 2 |
@@ -134,8 +134,12 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (189)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (193)
 
+- [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – NATEK – Kosice · **78** · 🆕
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/762807) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
+- [Junior Sales Order Manager](https://haszno.com/hu/allasok/kulso/762806) – NATEK – Kosice · remote · **78** · 🆕
+- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – TESCO STORES SR, a.s. – Bratislava · **76** · 🆕
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/759458) – UNIQA 4WARD – Bratislava · remote · **75** · 🆕
 - [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75** · 🆕
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Canonical – Bratislava · remote · **79** · 🆕
@@ -172,8 +176,4 @@
 - [Asistent/ka predaja - NEW YORKER - Lučenec - STOP.SHOP](https://haszno.com/hu/allasok/kulso/759492) – NEW YORKER Slovakia, s.r.o. – Lučenec · **82** · 🆕
 - [Vstúpte do nového roka so stabilnou prácou. Hľadáme Operátora / Operátorku CNC strojov](https://haszno.com/hu/allasok/kulso/759491) – INDEX NOSLUŠ s.r.o. – Prešov · **86** · 🆕
 - [Recepcia hotela – Guest Relations Specialist \| Hotel Dália Košice](https://haszno.com/hu/allasok/kulso/759490) – Eco-friendly Hotel Dália – Košice · **71** · 🆕
-- [Práca na doma cez sociálne siete aj pre mamičky na materskej, popri práci](https://haszno.com/hu/allasok/kulso/758097) – Júlia Mikolášová – Slovakia · remote · **62** · 🆕
-- [Pomôžte nám udržiavať SND čisté. Staňte sa súčasťou upratovacieho tímu Slovenského národného divadla.](https://haszno.com/hu/allasok/kulso/758096) – Slovenské národné divadlo – Pribinova 17, Bratislava · **76** · 🆕
-- [Projektant – pozemné alebo vodohospodárske stavby](https://haszno.com/hu/allasok/kulso/758095) – ČOVDESIGN, s.r.o. – Strojnícka, Bratislava · **79** · 🆕
-- [Predavač/ka na úseku mäsa a mäsových výrobkov, Železiarenská 80, Košice - Šaca](https://haszno.com/hu/allasok/kulso/758094) – LABAŠ s.r.o. – Košice · **86** · 🆕
-- … 149 more, marked 🆕 in [the company list](sk/companies.md)
+- … 153 more, marked 🆕 in [the company list](sk/companies.md)

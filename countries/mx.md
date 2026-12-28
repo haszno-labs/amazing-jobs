@@ -1,6 +1,6 @@
 # Mexico – Mexikó
 
-146 open jobs · 96 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+142 open jobs · 92 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -112,12 +112,6 @@ Haszno Score: **86**/100
 
 - [Customer Engineering Manager](https://haszno.com/hu/allasok/kulso/696325) – Mexico · remote · **86**
 
-## CommandLink (1)
-
-Haszno Score: **65**/100
-
-- [Circuit Delivery Coordinator](https://haszno.com/hu/allasok/kulso/509247) – Mexico · **65**
-
 ## Consultec-TI (2)
 
 Haszno Score: **68**/100
@@ -218,15 +212,15 @@ Haszno Score: **70**/100
 
 ## GSB Solutions (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – Mexico · **70**
+- [SAP SuccessFactors Employee Central Payroll (ECP) Senior Consultant \| Remote in](https://haszno.com/hu/allasok/kulso/662154) – Mexico · **65**
 
 ## Guesty (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Shield Operations Manager](https://haszno.com/hu/allasok/kulso/662115) – Mexico · **73**
+- [Shield Operations Manager](https://haszno.com/hu/allasok/kulso/662115) – Mexico · **68**
 
 ## HomeLight (1)
 
@@ -474,12 +468,6 @@ Haszno Score: **68**/100
 
 - [BOILERMAN](https://haszno.com/hu/allasok/kulso/525644) – Mexico · **68**
 
-## Space Dinosaurs (1)
-
-Haszno Score: **65**/100
-
-- [Senior Shopify Engineer](https://haszno.com/hu/allasok/kulso/509145) – Mexico · **65**
-
 ## Sterlington, PLLC (1)
 
 Haszno Score: **70**/100
@@ -494,16 +482,16 @@ Haszno Score: **73**/100
 
 ## SupportYourApp (2)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
-- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **68**
-- [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **68**
+- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **73**
+- [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **73**
 
 ## Sweetcarolinatravels (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/661997) – Mexico · **75**
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/661997) – Mexico · **70**
 
 ## Tala (2)
 
@@ -517,12 +505,6 @@ Haszno Score: **76**/100
 Haszno Score: **65**/100
 
 - [Cyber Operations Analyst II](https://haszno.com/hu/allasok/kulso/602958) – Mexico · **65**
-
-## Tive (1)
-
-Haszno Score: **65**/100
-
-- [Outbound Sales Development Representative](https://haszno.com/hu/allasok/kulso/509178) – Mexico · **65**
 
 ## Trend Micro (1)
 
@@ -551,17 +533,11 @@ Haszno Score: **75**/100
 - [Billing Operations Analyst 1](https://haszno.com/hu/allasok/kulso/688745) – Mexico · remote · **80**
 - [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/573561) – Mexico · **70**
 
-## V4C.ai (1)
-
-Haszno Score: **68**/100
-
-- [Associate Data Engineer - Mexico](https://haszno.com/hu/allasok/kulso/509207) – Mexico · **68**
-
 ## Veralto (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Field Service Technician - Overnight Travel Required 5 Days per Week](https://haszno.com/hu/allasok/kulso/662168) – Mexico · **70**
+- [Field Service Technician - Overnight Travel Required 5 Days per Week](https://haszno.com/hu/allasok/kulso/662168) – Mexico · **65**
 
 ## Virtual Construction Assistants (2)
 

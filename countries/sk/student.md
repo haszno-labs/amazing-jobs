@@ -1,11 +1,12 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-366 open jobs · 225 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
+367 open jobs · 225 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – TESCO STORES SR, a.s. – Bratislava · **76** · 🆕
 - [Zdravotná sestra - ortopedická ambulancia](https://haszno.com/hu/allasok/kulso/761107) – ORTIS, s. r. o. – Špitálska 10, Nitra · **69** · 🆕
 - [Recepcia hotela – Guest Relations Specialist \| Hotel Dália Košice](https://haszno.com/hu/allasok/kulso/759490) – Eco-friendly Hotel Dália – Košice · **71** · 🆕
 - [Študentská brigáda- Lektor/ka digitálnych zručností pre deti](https://haszno.com/hu/allasok/kulso/756916) – Logiscool Senec – Vajanského 57, Senec · **69** · 🆕
@@ -1355,10 +1356,11 @@ Haszno Score: **68**/100
 
 - [Brigádnik/študent +18 (m/ž) - maloobchodnej predajne TEDi (OC MAX Nitra)](https://haszno.com/hu/allasok/kulso/596017) – Nitra · **68**
 
-## TESCO STORES SR, a.s. (1)
+## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
+- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **76** · 🆕
 - [Brigádnik/Čka na oddelenie TESCO Mobile pre Tesco Zlaté Piesky - vhodné pre študentov VŠ](https://haszno.com/hu/allasok/kulso/576495) – Bratislava · **69**
 
 ## Textile House for EURO TRADE, s.r.o. (3)

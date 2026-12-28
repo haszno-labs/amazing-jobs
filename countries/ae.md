@@ -1,11 +1,13 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-28 open jobs · 25 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+30 open jobs · 27 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Account Coordinator - UAE](https://haszno.com/hu/allasok/kulso/763041) – Corpay – United Arab Emirates · **75** · 🆕
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/763083) – BRD Holding – United Arab Emirates · **73** · 🆕
 - [Principal Consultant - AI Infrastructure Services](https://haszno.com/hu/allasok/kulso/757775) – dell – United Arab Emirates · **75** · 🆕
 - [Senior Account Executive (Education) - ROMENA](https://haszno.com/hu/allasok/kulso/756659) – Instructure – United Arab Emirates · remote · **83** · 🆕
 
@@ -23,15 +25,15 @@ Haszno Score: **60**/100
 
 ## Bain &amp; Company (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **76**
+- [Staff Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/662696) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **71**
 
 ## BlackStone eIT (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/662107) – United Arab Emirates · **75**
+- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/662107) – United Arab Emirates · **70**
 
 ## Brain Co. (1)
 
@@ -39,11 +41,23 @@ Haszno Score: **69**/100
 
 - [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **69**
 
+## BRD Holding (1)
+
+Haszno Score: **73**/100
+
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/763083) – United Arab Emirates · **73** · 🆕
+
 ## Core42 (1)
 
 Haszno Score: **68**/100
 
 - [AI Architect](https://haszno.com/hu/allasok/kulso/644049) – Abu Dhabi Emirate, United Arab Emirates · **68**
+
+## Corpay (1)
+
+Haszno Score: **75**/100
+
+- [Account Coordinator - UAE](https://haszno.com/hu/allasok/kulso/763041) – United Arab Emirates · **75** · 🆕
 
 ## CPX (4)
 

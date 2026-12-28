@@ -1,12 +1,19 @@
 # France – Franciaország
 
-711 open jobs · 90 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+716 open jobs · 91 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – ALTEN – Paris, Île-de-France, France · **74** · 🆕
+- [Infirmier libéral - Formateur](https://haszno.com/hu/allasok/kulso/763069) – Walter Learning – France · **75** · 🆕
+- [Formateur - ACACED](https://haszno.com/hu/allasok/kulso/763071) – Walter Learning – France · **75** · 🆕
+- [Formateur - Podologue - Bilan Diagnostic du Coureur](https://haszno.com/hu/allasok/kulso/763072) – Walter Learning – France · **75** · 🆕
+- [Formateur - Masseur-kinésithérapeute - Épaule](https://haszno.com/hu/allasok/kulso/763073) – Walter Learning – France · **75** · 🆕
+- [Formateur - Bilan de Soins Infirmiers (BSI)](https://haszno.com/hu/allasok/kulso/763074) – Walter Learning – France · **75** · 🆕
+- [Jury d'examen - Intelligence Artificielle Générative](https://haszno.com/hu/allasok/kulso/763075) – Walter Learning – France · **75** · 🆕
+- [Chirurgien-Dentiste Formateur (Dermatologie buccale)](https://haszno.com/hu/allasok/kulso/763082) – Walter Learning – France · **75** · 🆕
 - [Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech](https://haszno.com/hu/allasok/kulso/760272) – Theodo – Paris, Île-de-France, France · **72** · 🆕
 - [Stage - Assistant(e) Chargé de recrutement &amp; projets rh…](https://haszno.com/hu/allasok/kulso/745733) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage - Assistant(e) Amélioration Continue Transports &amp;…](https://haszno.com/hu/allasok/kulso/745734) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
@@ -226,9 +233,9 @@ Haszno Score: **88**/100
 
 ## Eduneo (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – France · **70**
+- [Télévendeur expérimenté 100% télétravail H/F](https://haszno.com/hu/allasok/kulso/662046) – France · **65**
 
 ## Elevenlabs (1)
 
@@ -371,10 +378,10 @@ Haszno Score: **65**/100
 
 ## Liberkeys par Crédit Mutuel Arkéa (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – France · **73**
-- [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – France · **73**
+- [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – France · **68**
+- [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – France · **68**
 
 ## LVMH Moët Hennessy Louis Vuitton SE (196)
 
@@ -579,9 +586,9 @@ Haszno Score: **82**/100
 
 ## marcus evans (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Freelance Corporate Facilitator — Leadership &amp; Management](https://haszno.com/hu/allasok/kulso/321584) – France · **67**
+- [Freelance Corporate Facilitator — Leadership &amp; Management](https://haszno.com/hu/allasok/kulso/321584) – France · **62**
 
 ## Max Piccinini (1)
 
@@ -1138,19 +1145,29 @@ Haszno Score: **73**/100
 - [Computational Linguist – German - France](https://haszno.com/hu/allasok/kulso/551565) – France · **73**
 - [Computational Linguist – Chinese (Simplified) - France](https://haszno.com/hu/allasok/kulso/551550) – France · **73**
 
-## VosCours (3)
+## VosCours (1)
 
 Haszno Score: **68**/100
 
 - [Professeur d'Anglais (FCE) - Travail Online Sans Expérience Requise](https://haszno.com/hu/allasok/kulso/513315) – France · **68**
-- [Job Étudiant - Professeur de Yoga - Emploi Saisonnier](https://haszno.com/hu/allasok/kulso/509269) – France · **68**
-- [Biologiste pour Donner des Cours Particuliers de Sciences](https://haszno.com/hu/allasok/kulso/509098) – France · **68**
 
 ## Waat (1)
 
 Haszno Score: **65**/100
 
 - [Chargé d'affaires F/H - Toulouse](https://haszno.com/hu/allasok/kulso/622492) – France · **65**
+
+## Walter Learning (7)
+
+Haszno Score: **75**/100
+
+- [Chirurgien-Dentiste Formateur (Dermatologie buccale)](https://haszno.com/hu/allasok/kulso/763082) – France · **75** · 🆕
+- [Jury d'examen - Intelligence Artificielle Générative](https://haszno.com/hu/allasok/kulso/763075) – France · **75** · 🆕
+- [Formateur - Bilan de Soins Infirmiers (BSI)](https://haszno.com/hu/allasok/kulso/763074) – France · **75** · 🆕
+- [Formateur - Masseur-kinésithérapeute - Épaule](https://haszno.com/hu/allasok/kulso/763073) – France · **75** · 🆕
+- [Formateur - Podologue - Bilan Diagnostic du Coureur](https://haszno.com/hu/allasok/kulso/763072) – France · **75** · 🆕
+- [Formateur - ACACED](https://haszno.com/hu/allasok/kulso/763071) – France · **75** · 🆕
+- [Infirmier libéral - Formateur](https://haszno.com/hu/allasok/kulso/763069) – France · **75** · 🆕
 
 ## Welo Global (3)
 

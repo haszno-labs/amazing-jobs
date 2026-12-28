@@ -1,17 +1,17 @@
 # Hungary – Magyarország
 
-4,495 open jobs · 1,818 companies · Haszno Score 77/100 · 🆕 205 new in 24 h
+4,499 open jobs · 1,818 companies · Haszno Score 77/100 · 🆕 208 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,475)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,536)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,683 | 76 |
+| [Budapest](hu/city-budapest.md) | 1,684 | 77 |
 | [Debrecen](hu/city-debrecen.md) | 109 | 7 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 74 |  |
 | [Miskolc](hu/city-miskolc.md) | 71 | 1 |
@@ -21,7 +21,7 @@
 | [Budaörs](hu/city-budaors.md) | 49 | 2 |
 | [Pécs](hu/city-pecs.md) | 45 | 2 |
 | [Veszprém](hu/city-veszprem.md) | 44 | 2 |
-| [Nyíregyháza](hu/city-nyiregyhaza.md) | 35 | 2 |
+| [Nyíregyháza](hu/city-nyiregyhaza.md) | 36 | 3 |
 | [Zalaegerszeg](hu/city-zalaegerszeg.md) | 35 | 2 |
 | [Hatvan](hu/city-hatvan.md) | 31 | 1 |
 | [Szolnok](hu/city-szolnok.md) | 28 | 2 |
@@ -43,28 +43,28 @@
 | [Kaposvár](hu/city-kaposvar.md) | 15 |  |
 | [Kiskunfélegyháza](hu/city-kiskunfelegyhaza.md) | 15 |  |
 | [Vác](hu/city-vac.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 977 | 57 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 807 | 31 |
+| [Other places – Többi település](hu/city-other.md) | 979 | 59 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 807 | 30 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 604 | 32 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 592 | 25 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 605 | 33 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 593 | 26 |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 429 | 22 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 391 | 19 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 392 | 20 |
 | [IT](hu/sector-it.md) | 386 | 21 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 348 | 13 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 349 | 14 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 337 | 14 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 286 | 12 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 284 | 17 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 245 | 14 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 188 | 6 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 178 | 11 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 179 | 12 |
 | [Marketing](hu/sector-marketing.md) | 170 | 4 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 170 | 6 |
-| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 155 | 5 |
+| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 155 | 4 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 90 | 6 |
 | [Legal – Jog](hu/sector-jog.md) | 64 |  |
 | [Cleaning – Takarítás](hu/sector-takaritas.md) | 55 | 8 |
@@ -73,7 +73,7 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 25 |  |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 7 | 1 |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (205)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (208)
 
 - [License Owner, Budapest](https://haszno.com/hu/allasok/kulso/762277) – Stranger Soccer – Budapest · **80** · 🆕
 - [General specialist (with recruitment focus)](https://haszno.com/hu/allasok/kulso/762276) – BYD Hungary – Szeged · **80** · 🆕
@@ -115,4 +115,4 @@
 - [Minőségbiztosítási mérnök (Quality Engineer)](https://haszno.com/hu/allasok/kulso/760818) – Prysmian Mkm Magyar Kabel Muvek Kft. – Kistelek · **81** · 🆕
 - [Konyhai kisegítő munkatárs](https://haszno.com/hu/allasok/kulso/760988) – Rebati Group Kft. – Pilisvörösvár · **78** · 🆕
 - [Fémipari Betanított Munkatárs](https://haszno.com/hu/allasok/kulso/760989) – Hefal Kft. – Budapest · **78** · 🆕
-- … 165 more, marked 🆕 in [the company list](hu/companies.md)
+- … 168 more, marked 🆕 in [the company list](hu/companies.md)

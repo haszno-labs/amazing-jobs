@@ -1,11 +1,13 @@
 # Egypt – Egyiptom
 
-23 open jobs · 19 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+25 open jobs · 21 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/763206) – Cleopatra Hospitals Group – Cairo, Egypt · **73** · 🆕
+- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/763016) – Lamdax – Egypt · **70** · 🆕
 - [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Deloitte – Cairo, Egypt · **80** · 🆕
 - [AI/ML Developer](https://haszno.com/hu/allasok/kulso/744908) – TP – Cairo, Egypt · **78** · 🆕
 - [Media Buyer (GCC Market) – Remote](https://haszno.com/hu/allasok/kulso/747648) – Borders &amp; Gates – Egypt · **70** · 🆕
@@ -28,6 +30,12 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [Media Buyer (GCC Market) – Remote](https://haszno.com/hu/allasok/kulso/747648) – Egypt · **70** · 🆕
+
+## Cleopatra Hospitals Group (1)
+
+Haszno Score: **73**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/763206) – Cairo, Egypt · **73** · 🆕
 
 ## Community Phone (1)
 
@@ -70,9 +78,15 @@ Haszno Score: **68**/100
 
 ## FullStack (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Senior AI Engineer - Agentic Node &amp; TypeScript - Remote - Egypt](https://haszno.com/hu/allasok/kulso/674140) – Port Said, Bur Sa'id, Egypt · remote · **74**
+- [Senior AI Engineer - Agentic Node &amp; TypeScript - Remote - Egypt](https://haszno.com/hu/allasok/kulso/674140) – Port Said, Bur Sa'id, Egypt · remote · **76**
+
+## Lamdax (1)
+
+Haszno Score: **70**/100
+
+- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/763016) – Egypt · **70** · 🆕
 
 ## Mozn (1)
 
@@ -106,9 +120,9 @@ Haszno Score: **70**/100
 
 ## Rebootmonkey (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [IT Hardware Purchaser](https://haszno.com/hu/allasok/kulso/662150) – Egypt · **75**
+- [IT Hardware Purchaser](https://haszno.com/hu/allasok/kulso/662150) – Egypt · **70**
 
 ## Robusta Technology Group (1)
 
@@ -125,6 +139,6 @@ Haszno Score: **77**/100
 
 ## webook.com (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/661998) – Egypt · **70**
+- [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/661998) – Egypt · **65**

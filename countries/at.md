@@ -45,10 +45,10 @@ Haszno Score: **73**/100
 - [Schichtleiter\:in Stabfertigung (m/w/d)](https://haszno.com/hu/allasok/kulso/617701) – Austria · **71**
 - [Customer Service Clerk/Sachbearbeiter\:in Customer Service](https://haszno.com/hu/allasok/kulso/617547) – Austria · **66**
 - [Aktivteilkonstrukteur Generator (m/w/d)](https://haszno.com/hu/allasok/kulso/614126) – Austria · **66**
-- [Supervisor / Obermonteur für die Montage von Generatoren…](https://haszno.com/hu/allasok/kulso/612352) – Austria · **76**
-- [Chief Engineer - Electrical Engineering](https://haszno.com/hu/allasok/kulso/612348) – Austria · **76**
-- [Instandhaltungstechniker - Infrastruktur (m/w/d)](https://haszno.com/hu/allasok/kulso/612346) – Austria · **76**
-- [Project Manager (m/w/d) für Infrastruktur, Maschinen und…](https://haszno.com/hu/allasok/kulso/612343) – Austria · **76**
+- [Supervisor / Obermonteur für die Montage von Generatoren…](https://haszno.com/hu/allasok/kulso/612352) – Austria · **74**
+- [Chief Engineer - Electrical Engineering](https://haszno.com/hu/allasok/kulso/612348) – Austria · **74**
+- [Instandhaltungstechniker - Infrastruktur (m/w/d)](https://haszno.com/hu/allasok/kulso/612346) – Austria · **74**
+- [Project Manager (m/w/d) für Infrastruktur, Maschinen und…](https://haszno.com/hu/allasok/kulso/612343) – Austria · **74**
 - [Service Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/556953) – Austria · **76**
 - [Installation Planner (m/w/d)](https://haszno.com/hu/allasok/kulso/556288) – Austria · **74**
 - [Bachelor's or Master's Thesis in Numerical Electromagnetics…](https://haszno.com/hu/allasok/kulso/555964) – Austria · **76**
@@ -83,9 +83,9 @@ Haszno Score: **72**/100
 
 ## Dedalus (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Austria · **77**
+- [Service Delivery Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/662044) – Austria · **72**
 
 ## ecosio (2)
 
@@ -352,7 +352,7 @@ Haszno Score: **77**/100
 
 ## Red Bull GmbH (26)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Studentische Aushilfe - Legal Servus Media](https://haszno.com/hu/allasok/kulso/747918) – Austria · **84** · 🆕
 - [Working Student Knowledge Management](https://haszno.com/hu/allasok/kulso/710112) – Austria · **84**
@@ -367,11 +367,11 @@ Haszno Score: **84**/100
 - [Logistics Sustainability Specialist](https://haszno.com/hu/allasok/kulso/616159) – Austria · **81**
 - [Shop Assistant - 30 Stunden](https://haszno.com/hu/allasok/kulso/614091) – Austria · **79**
 - [Legal Counsel Brand Enforcement Europe](https://haszno.com/hu/allasok/kulso/614090) – Austria · **81**
-- [Praktikum Kommunikation Red Bull Österreich](https://haszno.com/hu/allasok/kulso/612334) – Austria · **82**
-- [Raw Material and Trims Specialist - AlphaTauri](https://haszno.com/hu/allasok/kulso/612333) – Austria · **88**
-- [International Key Account Manager - Discount](https://haszno.com/hu/allasok/kulso/612227) – Austria · **86**
-- [Senior Talent Acquisition Operations Specialist](https://haszno.com/hu/allasok/kulso/612224) – Austria · **86**
-- [Automation Specialist- Team Rottensteiner](https://haszno.com/hu/allasok/kulso/612223) – Austria · **86**
+- [Praktikum Kommunikation Red Bull Österreich](https://haszno.com/hu/allasok/kulso/612334) – Austria · **80**
+- [Raw Material and Trims Specialist - AlphaTauri](https://haszno.com/hu/allasok/kulso/612333) – Austria · **86**
+- [International Key Account Manager - Discount](https://haszno.com/hu/allasok/kulso/612227) – Austria · **84**
+- [Senior Talent Acquisition Operations Specialist](https://haszno.com/hu/allasok/kulso/612224) – Austria · **84**
+- [Automation Specialist- Team Rottensteiner](https://haszno.com/hu/allasok/kulso/612223) – Austria · **84**
 - [Team Lead Olfactometry &amp; Sensory](https://haszno.com/hu/allasok/kulso/556949) – Austria · **82**
 - [Internship International Off Premise Field Sales](https://haszno.com/hu/allasok/kulso/556946) – Austria · **84**
 - [Internship Portfolio Management Finance](https://haszno.com/hu/allasok/kulso/556285) – Austria · **84**

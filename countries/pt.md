@@ -1,11 +1,12 @@
 # Portugal – Portugália
 
-71 open jobs · 44 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+70 open jobs · 44 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Application Support Consultant (North America Work Hours)](https://haszno.com/hu/allasok/kulso/763114) – Unit4 – Portugal · **70** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Moniepoint – Portugal · **77** · 🆕
 - [Customer Service Representative ( Polish &amp; English)](https://haszno.com/hu/allasok/kulso/761804) – Binance – Portugal · remote · **84** · 🆕
 - [Editorial Production Manager](https://haszno.com/hu/allasok/kulso/752288) – Kairos Labs – Portugal · **70** · 🆕
@@ -119,14 +120,14 @@ Haszno Score: **68**/100
 
 ## EDP S.A. (9)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **78**
 - [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **76**
 - [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **71**
 - [EDP Professional Internship\_Sistemas Digitais e…](https://haszno.com/hu/allasok/kulso/622126) – Portugalia · **66**
 - [EDP Professional Internship\_Subestações-Engenharia Norte](https://haszno.com/hu/allasok/kulso/622120) – Portugalia · **66**
-- [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **76**
+- [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**
 - [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **66**
 - [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **78**
 - [EDP Professional Internship\_Ventures](https://haszno.com/hu/allasok/kulso/548299) – Portugalia · **76**
@@ -145,9 +146,9 @@ Haszno Score: **71**/100
 
 ## Flosum (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Portugal · **77**
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Portugal · **72**
 
 ## Fusion Consulting (3)
 
@@ -166,9 +167,9 @@ Haszno Score: **73**/100
 
 ## Guesty (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/662007) – Portugal · **73**
+- [Professional Services Consultant](https://haszno.com/hu/allasok/kulso/662007) – Portugal · **68**
 
 ## HAVI (1)
 
@@ -182,12 +183,11 @@ Haszno Score: **72**/100
 
 - [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – Portugal · **72**
 
-## Imaginary Cloud (2)
+## Imaginary Cloud (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Portugal · **75**
-- [Senior Kotlin Back-End Developer](https://haszno.com/hu/allasok/kulso/509199) – Portugal · **68**
+- [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Portugal · **70**
 
 ## Inetum (2)
 
@@ -222,12 +222,6 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Portugal · **77** · 🆕
-
-## Movilges (1)
-
-Haszno Score: **65**/100
-
-- [Senior Program Manager](https://haszno.com/hu/allasok/kulso/509120) – Portugal · **65**
 
 ## NOS (1)
 
@@ -294,6 +288,12 @@ Haszno Score: **82**/100
 
 - [Business Travel Consultant - English - Remote Portugal](https://haszno.com/hu/allasok/kulso/741799) – Portugal · remote · **82**
 - [Business Travel Consultant - Hebrew - Portugal](https://haszno.com/hu/allasok/kulso/741798) – Portugal · remote · **82**
+
+## Unit4 (1)
+
+Haszno Score: **70**/100
+
+- [Application Support Consultant (North America Work Hours)](https://haszno.com/hu/allasok/kulso/763114) – Portugal · **70** · 🆕
 
 ## Velocix Solutions USA Inc. (1)
 

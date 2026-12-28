@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,683 open jobs · 721 companies · Haszno Score 79/100 · 🆕 76 new in 24 h
+1,684 open jobs · 721 companies · Haszno Score 79/100 · 🆕 77 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (76)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (77)
 
 - [License Owner, Budapest](https://haszno.com/hu/allasok/kulso/762277) – Stranger Soccer – Budapest · **80** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/762275) – Fusion Consulting – Budapest · **80** · 🆕
@@ -46,7 +46,7 @@
 - [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – EPTA GROUP – Budapest · **78** · 🆕
 - [Senior könyvelő](https://haszno.com/hu/allasok/kulso/760919) – Griffsoft Zrt. – Budapest · **83** · 🆕
 - [Közbeszerzési menedzser](https://haszno.com/hu/allasok/kulso/760941) – Varosliget Zrt. – Budapest · **81** · 🆕
-- … 36 more, marked 🆕 in the company list (all parts)
+- … 37 more, marked 🆕 in the company list (all parts)
 
 ## A.P. Moller - Maersk (1)
 
@@ -1169,10 +1169,11 @@ Haszno Score: **86**/100
 - [Service Operations Coordinator - German speaker](https://haszno.com/hu/allasok/kulso/517790) – Budapest, , Hungary · **64**
 - [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/517789) – Budapest, , Hungary · **64**
 
-## Deloitte AG (1)
+## Deloitte AG (2)
 
 Haszno Score: **84**/100
 
+- [Workday Functional Consultant - Absence / Time Tracking \| Budapest](https://haszno.com/hu/allasok/kulso/763247) – Budapest · **84** · 🆕
 - [Attorney - Specialized in Commercial Dispute Resolution and Tax Controversy](https://haszno.com/hu/allasok/kulso/693662) – Budapest · **84**
 
 ## Delta Group Nyrt. (1)
@@ -4621,9 +4622,9 @@ Haszno Score: **78**/100
 
 ## Svajci Allamszovetseg Nagykovetsege (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Betriebsleiter/-in](https://haszno.com/hu/allasok/kulso/601477) – Budapest · **70**
+- [Betriebsleiter/-in](https://haszno.com/hu/allasok/kulso/601477) – Budapest · **68**
 
 ## SwiconGroup (1)
 

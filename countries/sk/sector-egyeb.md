@@ -1,13 +1,14 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,619 open jobs · 2,127 companies · Haszno Score 73/100 · 🆕 84 new in 24 h
+4,620 open jobs · 2,128 companies · Haszno Score 73/100 · 🆕 85 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (84)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (85)
 
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/762807) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
 - [Vnútorná a vonkajšia obsluha čerpacej stanice SHELL -Bajkalská /Popradská /mzda až do výšky 1500€](https://haszno.com/hu/allasok/kulso/761115) – SCARIS s.r. o. – Bratislava · **76** · 🆕
 - [Profesionálne náhradné rodičovstvo – osoba vykonávajúca profesionálnu náhradnú starostlivosť](https://haszno.com/hu/allasok/kulso/761114) – Centrum pre deti a rodiny Piešťany – Slovakia · remote · **71** · 🆕
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Poprade (Wolkera)](https://haszno.com/hu/allasok/kulso/761108) – Kaufland Slovenská republika v.o.s. – Poprad · **78** · 🆕
@@ -47,8 +48,7 @@
 - [Nastavovanie lisov (M/Ž)](https://haszno.com/hu/allasok/kulso/756876) – Manuvia, a. s. – Nitriansky kraj · **76** · 🆕
 - [Zvárač s možnosťou ubytovania (m/ž)](https://haszno.com/hu/allasok/kulso/756875) – Manuvia, a. s. – Nitra · **78** · 🆕
 - [Personalista/tka](https://haszno.com/hu/allasok/kulso/756872) – Manuvia, a. s. – Nové Zámky · **78** · 🆕
-- [Rozpočtár / Kalkulant stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/756871) – Manuvia, a. s. – Nitra · **78** · 🆕
-- … 44 more, marked 🆕 in the company list (all parts)
+- … 45 more, marked 🆕 in the company list (all parts)
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -2674,6 +2674,12 @@ Haszno Score: **76**/100
 Haszno Score: **51**/100
 
 - [Lakýrnik / Lakýrnička](https://haszno.com/hu/allasok/kulso/587863) – Športová 475/475, Sebedražie · **51**
+
+## Concentrix (1)
+
+Haszno Score: **70**/100
+
+- [Poradca zákazníckej podpory s maďarčinou a slovenčinou alebo angličtinou](https://haszno.com/hu/allasok/kulso/762801) – Slovakia · **70**
 
 ## CONFED SLOVAKIA s.r.o. (1)
 
@@ -5627,7 +5633,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **64**/100
 
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/673620) – Ružinov · **64**
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/762807) – Ružinov · **64** · 🆕
 
 ## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (1)
 

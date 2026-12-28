@@ -302,6 +302,12 @@ Haszno Score: **72**/100
 - [Vodič/ka vnútroštátnej dopravy C+E \| KAUFLAND](https://haszno.com/hu/allasok/kulso/574910) – Slovakia · **73**
 - [Vodič/ka C+E \| Slovensko - Česko - Slovensko](https://haszno.com/hu/allasok/kulso/574854) – Slovakia · **73**
 
+## Concentrix (1)
+
+Haszno Score: **70**/100
+
+- [Poradca zákazníckej podpory s maďarčinou a slovenčinou alebo angličtinou](https://haszno.com/hu/allasok/kulso/762801) – Slovakia · **70**
+
 ## CONTEG, spol. s r.o. (1)
 
 Haszno Score: **64**/100
@@ -338,9 +344,9 @@ Haszno Score: **63**/100
 
 ## Deloitte (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **65**
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **60**
 
 ## Demeters s.r.o. (1)
 

@@ -1,12 +1,14 @@
 # India
 
-321 open jobs · 215 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
+317 open jobs · 212 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
+- [Project Manager](https://haszno.com/hu/allasok/kulso/763045) – Civica – India · **70** · 🆕
 - [AI/ML Engineer (Python &amp; AI Automation) \| Indore, In-house \| 0–1.5 years](https://haszno.com/hu/allasok/kulso/759467) – ASHWARYA INFOTECH – Indore, Madhya Pradesh, India · **59** · 🆕
+- [SLIMS Technical Consultant](https://haszno.com/hu/allasok/kulso/763148) – Agilent Technologies – India · **77** · 🆕
 - [Principal Consultant - Supply Chain Planning](https://haszno.com/hu/allasok/kulso/757657) – Simbus Technologies Pvt Ltd – India · **78** · 🆕
 - [TA Consultant](https://haszno.com/hu/allasok/kulso/757692) – BrowserStack – India · **73** · 🆕
 - [Associate Partner Acceleration Lead](https://haszno.com/hu/allasok/kulso/757691) – Red Hat – India · **73** · 🆕
@@ -62,10 +64,11 @@ Haszno Score: **76**/100
 - [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/663276) – Hyderabad, Telangana, India · **76**
 - [AI / ML Engineer](https://haszno.com/hu/allasok/kulso/637760) – Bengaluru, Karnataka, India · **76**
 
-## Agilent Technologies (2)
+## Agilent Technologies (3)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [SLIMS Technical Consultant](https://haszno.com/hu/allasok/kulso/763148) – India · **77** · 🆕
 - [Senior Global Compensation Analyst](https://haszno.com/hu/allasok/kulso/680130) – India · **77**
 - [Remote Engineer](https://haszno.com/hu/allasok/kulso/517185) – India · **70**
 
@@ -75,12 +78,6 @@ Haszno Score: **73**/100
 
 - [Senior Engineer – AWS (FinOps)](https://haszno.com/hu/allasok/kulso/747657) – India · **73** · 🆕
 - [ServiceNow Senior Technical Consultant - ITSM](https://haszno.com/hu/allasok/kulso/747616) – India · **73** · 🆕
-
-## AIT Worldwide Logistics (1)
-
-Haszno Score: **68**/100
-
-- [Assistant/Deputy Manager – Air Export](https://haszno.com/hu/allasok/kulso/509105) – India · **68**
 
 ## Akamai Technologies (3)
 
@@ -101,12 +98,6 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Senior Engineering Manager - Product Platforms](https://haszno.com/hu/allasok/kulso/598495) – India · **75**
-
-## Altisource (1)
-
-Haszno Score: **65**/100
-
-- [Senior Residential Sales Consultant](https://haszno.com/hu/allasok/kulso/509125) – India · **65**
 
 ## AmbaFlex (1)
 
@@ -240,6 +231,12 @@ Haszno Score: **78**/100
 
 - [Quality Assurance and User Acceptance Testing Analyst](https://haszno.com/hu/allasok/kulso/675655) – India · **78**
 
+## Civica (1)
+
+Haszno Score: **70**/100
+
+- [Project Manager](https://haszno.com/hu/allasok/kulso/763045) – India · **70** · 🆕
+
 ## Claroty (1)
 
 Haszno Score: **75**/100
@@ -327,10 +324,10 @@ Haszno Score: **77**/100
 
 ## CrucialLogics (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [HyperCare Consultant - M365](https://haszno.com/hu/allasok/kulso/675748) – India · **75**
-- [HyperCare Consultant - Intune (India)](https://haszno.com/hu/allasok/kulso/662051) – India · **75**
+- [HyperCare Consultant - Intune (India)](https://haszno.com/hu/allasok/kulso/662051) – India · **70**
 - [HyperCare Consultant - Microsoft Defender for Endpoint](https://haszno.com/hu/allasok/kulso/521394) – India · **68**
 
 ## Cytel (1)
@@ -434,9 +431,9 @@ Haszno Score: **62**/100
 
 ## Eurofins (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Infrastructure Windows IT System Engineer](https://haszno.com/hu/allasok/kulso/662049) – India · **77**
+- [Infrastructure Windows IT System Engineer](https://haszno.com/hu/allasok/kulso/662049) – India · **72**
 - [Infrastructure IT Database Engineer](https://haszno.com/hu/allasok/kulso/652689) – India · **72**
 
 ## Excelya (1)
@@ -480,10 +477,10 @@ Haszno Score: **73**/100
 
 ## First Advantage (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Customer Success Analyst (Mumbai/Bangalore)](https://haszno.com/hu/allasok/kulso/675720) – India · **75**
-- [Consumer Disputes Specialist](https://haszno.com/hu/allasok/kulso/662030) – India · **75**
+- [Consumer Disputes Specialist](https://haszno.com/hu/allasok/kulso/662030) – India · **70**
 
 ## Flexiple (1)
 
@@ -496,12 +493,6 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Process Automation Developer – AI &amp; n8n (m/f/d)](https://haszno.com/hu/allasok/kulso/640335) – Gurugram, Haryana, India · **71**
-
-## FlyFlat (1)
-
-Haszno Score: **65**/100
-
-- [Trip Fulfillment Team Member- India](https://haszno.com/hu/allasok/kulso/509094) – India · **65**
 
 ## Forbes (1)
 
@@ -519,9 +510,9 @@ Haszno Score: **74**/100
 
 ## Fortrea (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – India · **80**
+- [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – India · **75**
 
 ## Freightos (1)
 
@@ -549,11 +540,11 @@ Haszno Score: **78**/100
 
 ## Genpact (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Sr. Tech Lead, Cybersecurity 4D](https://haszno.com/hu/allasok/kulso/622431) – India · **72**
 - [Sr. Architect, Cybersecurity 3](https://haszno.com/hu/allasok/kulso/521290) – India · **70**
-- [Leader, Cybersecurity 2](https://haszno.com/hu/allasok/kulso/521285) – India · **75**
+- [Leader, Cybersecurity 2](https://haszno.com/hu/allasok/kulso/521285) – India · **70**
 
 ## Ghost VFX (1)
 
@@ -593,12 +584,11 @@ Haszno Score: **71**/100
 
 - [Python AI Developer](https://haszno.com/hu/allasok/kulso/687508) – Bhopal, Madhya Pradesh, India · **71**
 
-## Harris (2)
+## Harris (1)
 
 Haszno Score: **70**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/569282) – India · **70**
-- [Associate Corporate Counsel](https://haszno.com/hu/allasok/kulso/509126) – India · **70**
 
 ## HighLevel (4)
 
@@ -760,9 +750,9 @@ Haszno Score: **75**/100
 
 ## Lux Decor Collection (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – India · **73**
+- [Brand &amp; Content Lead, Snugel](https://haszno.com/hu/allasok/kulso/661981) – India · **68**
 
 ## Mactores (2)
 
@@ -810,13 +800,12 @@ Haszno Score: **70**/100
 
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/671022) – India · **70**
 
-## Mondelēz International (3)
+## Mondelēz International (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Project Intern, MDS](https://haszno.com/hu/allasok/kulso/757703) – India · **77** · 🆕
 - [Platform Engineer, MDS SAP Security](https://haszno.com/hu/allasok/kulso/666494) – India · **77**
-- [Sales Executive - Omni - Bhubaneswar - East Omni](https://haszno.com/hu/allasok/kulso/509242) – India · **70**
 
 ## MoneyGram (1)
 
@@ -1006,12 +995,6 @@ Haszno Score: **65**/100
 
 - [Supplier Operations Advisor](https://haszno.com/hu/allasok/kulso/305247) – India · **65**
 
-## PriceLabs (1)
-
-Haszno Score: **68**/100
-
-- [Associate Lead - Finance](https://haszno.com/hu/allasok/kulso/509203) – India · **68**
-
 ## Productive Playhouse (3)
 
 Haszno Score: **71**/100
@@ -1096,10 +1079,10 @@ Haszno Score: **58**/100
 
 ## Sage (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Senior Executive Learning Resources (LR) Marketing](https://haszno.com/hu/allasok/kulso/670958) – India · **75**
-- [Associate Managing Editor](https://haszno.com/hu/allasok/kulso/468997) – India · **68**
+- [Associate Managing Editor](https://haszno.com/hu/allasok/kulso/468997) – India · **73**
 
 ## SAP (1)
 

@@ -1470,9 +1470,9 @@ Haszno Score: **81**/100
 
 ## MinebeaMitsumi Europe (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Advanced Development Engineer for Hardware Design for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/662177) – Košice · remote · **82**
+- [Advanced Development Engineer for Hardware Design for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/662177) – Košice · remote · **77**
 - [Advanced Hardware Design Engineer for MinebeaMitsumi development centre Košice (m/f/d)](https://haszno.com/hu/allasok/kulso/526270) – Košice · remote · **75**
 
 ## MINIT SLOVAKIA, spol. s r. o. (2)

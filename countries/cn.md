@@ -1,11 +1,12 @@
 # China – Kína
 
-90 open jobs · 52 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+91 open jobs · 52 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – Amgen – China · **77** · 🆕
 - [JMP-Cost Control Business Partner (ME)](https://haszno.com/hu/allasok/kulso/757675) – Bosch Group – China · **77** · 🆕
 - [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – BJAK – China · remote · **76** · 🆕
 - [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – CAXA – Beijing, China · **72** · 🆕
@@ -58,10 +59,11 @@ Haszno Score: **72**/100
 - [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Beijing, China · **74**
 - [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Beijing, China · **69**
 
-## Amgen (2)
+## Amgen (3)
 
 Haszno Score: **75**/100
 
+- [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – China · **77** · 🆕
 - [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – China · **77**
 - [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – China · **72**
 

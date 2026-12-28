@@ -1,11 +1,12 @@
 # Belgium
 
-249 open jobs · 40 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+250 open jobs · 40 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Artemis AI Data Rater - French (Belgium)](https://haszno.com/hu/allasok/kulso/763086) – Welo Global – Belgium, Morocco · **80** · 🆕
 - [Account Manager Acquisition Small-Medium Accounts Limburg](https://haszno.com/hu/allasok/kulso/757789) – Veolia – Belgium · **77** · 🆕
 - [Environment, Health and Safety Senior Director](https://haszno.com/hu/allasok/kulso/749094) – Umicore – Belgia · **76** · 🆕
 - [O&amp;O Project Chemist Tech&amp;Techn MW Proces](https://haszno.com/hu/allasok/kulso/747921) – Umicore – Belgia · **76** · 🆕
@@ -37,11 +38,11 @@ Haszno Score: **69**/100
 
 ## Altia (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Belgium · **73**
 - [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Belgium · **73**
-- [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Belgium · **73**
+- [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Belgium · **68**
 
 ## ATENA (1)
 
@@ -453,8 +454,9 @@ Haszno Score: **77**/100
 
 - [Account Manager Acquisition Small-Medium Accounts Limburg](https://haszno.com/hu/allasok/kulso/757789) – Belgium · **77** · 🆕
 
-## Welo Global (1)
+## Welo Global (2)
 
-Haszno Score: **61**/100
+Haszno Score: **71**/100
 
+- [Artemis AI Data Rater - French (Belgium)](https://haszno.com/hu/allasok/kulso/763086) – Belgium, Morocco · **80** · 🆕
 - [Ads Quality Rater - Dutch (Belgium)](https://haszno.com/hu/allasok/kulso/572750) – Belgium · remote · **61**

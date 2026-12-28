@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-391 open jobs · 236 companies · Haszno Score 78/100 · 🆕 19 new in 24 h
+392 open jobs · 237 companies · Haszno Score 78/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [PRIVATE BANKING TANÁCSADÓ - BUDAPEST](https://haszno.com/hu/allasok/kulso/762274) – Raiffeisen Bankengruppe – Budapest · **83** · 🆕
 - [Senior Swiss Payroll Specialist](https://haszno.com/hu/allasok/kulso/760795) – EY – Budapest · **84** · 🆕
@@ -22,6 +22,7 @@
 - [Szakmai vezető - Bérszámfejtési csoport](https://haszno.com/hu/allasok/kulso/747377) – EY – Budapest · **82** · 🆕
 - [International Tax Controller](https://haszno.com/hu/allasok/kulso/750223) – Msci Kft. – Hungary · **77** · 🆕
 - [Run Rate Auditor](https://haszno.com/hu/allasok/kulso/750224) – Msci Kft. – Hungary · **77** · 🆕
+- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Raiffeisen Bank Polska S.A. – Nyíregyháza · **88** · 🆕
 - [Plant Finance Leader](https://haszno.com/hu/allasok/kulso/754792) – Eaton – Győr · **80** · 🆕
 - [Könyvelő-adminisztrátor](https://haszno.com/hu/allasok/kulso/750227) – Lajos Husker Kft. – Hungary · **70** · 🆕
 - [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Dauch – Miskolc · **76** · 🆕
@@ -1214,6 +1215,12 @@ Haszno Score: **77**/100
 Haszno Score: **80**/100
 
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/735379) – Budapest · **80**
+
+## Raiffeisen Bank Polska S.A. (1)
+
+Haszno Score: **88**/100
+
+- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **88** · 🆕
 
 ## Raiffeisen Bank Zrt. (10)
 

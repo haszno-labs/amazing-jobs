@@ -1,14 +1,15 @@
 # United Kingdom – Egyesült Királyság
 
-4,642 open jobs · 1,095 companies · Haszno Score 77/100 · 🆕 35 new in 24 h
+4,640 open jobs · 1,094 companies · Haszno Score 77/100 · 🆕 36 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
 
 - [Senior Lead - AI Engineer - LLM's and Agents](https://haszno.com/hu/allasok/kulso/762284) – RES – Kings Langley, England, UK · **71** · 🆕
+- [Senior / Principal Product Manager (m/f/d) - US Marketplace Experience](https://haszno.com/hu/allasok/kulso/763092) – Chrono24 – United Kingdom · **73** · 🆕
 - [Senior Financial Control Analyst, 9 Month Fixed Term Contract](https://haszno.com/hu/allasok/kulso/761802) – Monzo – United Kingdom · remote · **80** · 🆕
 - [Mechanical Engineer (Land)](https://haszno.com/hu/allasok/kulso/757659) – RC Fornax PLC – United Kingdom · **78** · 🆕
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/757671) – Orca Security – United Kingdom · **70** · 🆕
@@ -1023,8 +1024,8 @@ Haszno Score: **76**/100
 - [Care Assistant - Bank - Care Home](https://haszno.com/hu/allasok/kulso/617763) – Great Yarmouth · **74**
 - [Care Assistant - Care Home](https://haszno.com/hu/allasok/kulso/617762) – Basingstoke · **76**
 - [Activities Coordinator - Care Home](https://haszno.com/hu/allasok/kulso/613886) – Basingstoke · **78**
-- [Night Nurse RGN](https://haszno.com/hu/allasok/kulso/606221) – Brackley · **82**
-- [Activities Assistant - Care Home](https://haszno.com/hu/allasok/kulso/606220) – Tarporley · **80**
+- [Night Nurse RGN](https://haszno.com/hu/allasok/kulso/606221) – Brackley · **80**
+- [Activities Assistant - Care Home](https://haszno.com/hu/allasok/kulso/606220) – Tarporley · **78**
 - [Care Assistant - Bank - Care Home](https://haszno.com/hu/allasok/kulso/562709) – Newport · **74**
 - [Care Assistant - Bank - Care Home](https://haszno.com/hu/allasok/kulso/562707) – Dumfries · **74**
 - [Peripatetic Chef](https://haszno.com/hu/allasok/kulso/562702) – Guildford · **74**
@@ -1794,6 +1795,12 @@ Haszno Score: **77**/100
 - [Administrator](https://haszno.com/hu/allasok/kulso/564497) – Harwich · **78**
 - [Administration Officer](https://haszno.com/hu/allasok/kulso/557036) – Machynlleth · **76**
 
+## Chrono24 (1)
+
+Haszno Score: **73**/100
+
+- [Senior / Principal Product Manager (m/f/d) - US Marketplace Experience](https://haszno.com/hu/allasok/kulso/763092) – United Kingdom · **73** · 🆕
+
 ## Chubb (1)
 
 Haszno Score: **68**/100
@@ -1867,10 +1874,10 @@ Haszno Score: **71**/100
 
 ## Clayton Davies Ltd (3)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
-- [Compliance Officer](https://haszno.com/hu/allasok/kulso/606218) – London · **86**
-- [Paraplanner](https://haszno.com/hu/allasok/kulso/606217) – Glasgow · remote · **88**
+- [Compliance Officer](https://haszno.com/hu/allasok/kulso/606218) – London · **84**
+- [Paraplanner](https://haszno.com/hu/allasok/kulso/606217) – Glasgow · remote · **86**
 - [Compliance File Checker](https://haszno.com/hu/allasok/kulso/554561) – Manchester · remote · **84**
 
 ## Clayton Legal (7)
@@ -2131,7 +2138,7 @@ Haszno Score: **73**/100
 
 ## Costa Coffee (23)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Store Manager - College Green Bristol](https://haszno.com/hu/allasok/kulso/651123) – Bristol · **80**
 - [Barista Maestro Lincoln Valentine](https://haszno.com/hu/allasok/kulso/621649) – Lincoln · **80**
@@ -2140,8 +2147,8 @@ Haszno Score: **78**/100
 - [Barista Maestro](https://haszno.com/hu/allasok/kulso/616490) – Rayleigh · **78**
 - [Barista Part time, fix term contract 12h](https://haszno.com/hu/allasok/kulso/613822) – London · **78**
 - [Team leader](https://haszno.com/hu/allasok/kulso/612891) – Fort William · **78**
-- [Barista/Team member](https://haszno.com/hu/allasok/kulso/606223) – Bristol · **80**
-- [Barista](https://haszno.com/hu/allasok/kulso/606222) – Aylesbury · **80**
+- [Barista/Team member](https://haszno.com/hu/allasok/kulso/606223) – Bristol · **78**
+- [Barista](https://haszno.com/hu/allasok/kulso/606222) – Aylesbury · **78**
 - [Store Manager - St Albans St Peters](https://haszno.com/hu/allasok/kulso/555118) – St. Albans · **78**
 - [Barista Maestro](https://haszno.com/hu/allasok/kulso/555117) – Winchester · **73**
 - [Barista Maestro](https://haszno.com/hu/allasok/kulso/554409) – Lichfield · **73**
@@ -2209,18 +2216,17 @@ Haszno Score: **66**/100
 
 - [Customer Marketing Manager](https://haszno.com/hu/allasok/kulso/619576) – London, England, UK · **66**
 
-## Cresta (2)
+## Cresta (1)
 
-Haszno Score: **77**/100
+Haszno Score: **84**/100
 
 - [Strategic Sales Director, EMEA](https://haszno.com/hu/allasok/kulso/741804) – United Kingdom · remote · **84**
-- [Forward Deployed Product Manager - AI Agent (EMEA)](https://haszno.com/hu/allasok/kulso/509082) – United Kingdom · **70**
 
 ## Crimson Education (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [UK Oxbridge Former Admissions Officer](https://haszno.com/hu/allasok/kulso/661995) – United Kingdom · **78**
+- [UK Oxbridge Former Admissions Officer](https://haszno.com/hu/allasok/kulso/661995) – United Kingdom · **73**
 
 ## Crone Corkill (1)
 
@@ -3393,9 +3399,9 @@ Haszno Score: **67**/100
 
 ## Generation UK &amp; Ireland (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Global C&amp;I Lead, Digital Learning Solutions (12-month Fixed-term/Remote)](https://haszno.com/hu/allasok/kulso/662077) – United Kingdom · **77**
+- [Global C&amp;I Lead, Digital Learning Solutions (12-month Fixed-term/Remote)](https://haszno.com/hu/allasok/kulso/662077) – United Kingdom · **72**
 
 ## Genuine Parts Company (4)
 

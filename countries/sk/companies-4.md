@@ -6,6 +6,25 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4** · [5](companies-5.md)
 
+## ROVA-SK a.s. (2)
+
+Haszno Score: **82**/100
+
+- [Obchodný zástupca/Obchodná zástupkyňa pre strešné krytiny](https://haszno.com/hu/allasok/kulso/633603) – Jamník, Jamník, Spišská Nová Ves · **84**
+- [Obsluha linky](https://haszno.com/hu/allasok/kulso/565897) – Jamník, Košický kraj · **80**
+
+## Row &amp; Slide s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Marketing Consultant](https://haszno.com/hu/allasok/kulso/592018) – Košice · **72**
+
+## Royal Bays s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Marketing, Events &amp; Client Relations Specialist](https://haszno.com/hu/allasok/kulso/585112) – Royal Bays Golf Club &amp; Bar, Royal Bays, Stará Vajnorská 11, Bratislava · **72**
+
 ## ROZVOJOVÁ AGENTÚRA Banskobystrického samosprávneho kraja, n. o. (3)
 
 Haszno Score: **73**/100
@@ -3891,10 +3910,12 @@ Haszno Score: **70**/100
 
 - [Dentálna hygienička](https://haszno.com/hu/allasok/kulso/650955) – Duchnovičovo námestie 1, Prešov · **70**
 
-## TESCO STORES SR, a.s. (29)
+## TESCO STORES SR, a.s. (31)
 
 Haszno Score: **70**/100
 
+- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **76** · 🆕
+- [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Námestie Hraničiarov](https://haszno.com/hu/allasok/kulso/762800) – Bratislava · **78**
 - [Asistent/ka predaja pre Tesco Expres Rajecká](https://haszno.com/hu/allasok/kulso/755460) – Bratislava · **74** · 🆕
 - [Trainer](https://haszno.com/hu/allasok/kulso/748561) – Bratislava · remote · **80**
 - [ASISTENT/KA PREDAJA ZÁKAZNÍKOM pre Tesco Expres Záhorská Bystrica](https://haszno.com/hu/allasok/kulso/644014) – Bratislava · **73**
@@ -6412,9 +6433,9 @@ Haszno Score: **74**/100
 
 ## Wolt (2)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Customer Support Associate (Full-time, Remote)](https://haszno.com/hu/allasok/kulso/644005) – Košice · remote · **80**
+- [Customer Support Associate (Full-time, Remote)](https://haszno.com/hu/allasok/kulso/762799) – Košice · remote · **85**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/574524) – Bratislava · **72**
 
 ## Wolt Slovensko s. r. o. (6)
@@ -6739,22 +6760,3 @@ Haszno Score: **66**/100
 Haszno Score: **58**/100
 
 - [Učiteľ/ka biológia - fyzika, II. stupeň základnej školy](https://haszno.com/hu/allasok/kulso/592691) – Základná škola, Na Hôrke, Nitra · **58**
-
-## Základná škola s materskou školou, Riazanská 75, 831 03 Bratislava (2)
-
-Haszno Score: **71**/100
-
-- [Školský špeciálny pedagóg/Školská špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/575744) – Základná škola s materskou školou, Riazanská, Bratislava · **71**
-- [Učiteľka/Učiteľ 1.stupňa](https://haszno.com/hu/allasok/kulso/574829) – Riazanská, Bratislava · **71**
-
-## Základná škola s materskou školou, Ulica P. Dobšinského 746/5, Prievidza (1)
-
-Haszno Score: **71**/100
-
-- [učiteľ](https://haszno.com/hu/allasok/kulso/556841) – P. Dobšinského 746/5, Prievidza · **71**
-
-## Základná škola, Dlhé Hony 1, Trenčín (1)
-
-Haszno Score: **66**/100
-
-- [Učiteľ/učiteľka biológie](https://haszno.com/hu/allasok/kulso/585103) – Základná Škola Dlhé Hony, Dlhé Hony, Trenčín · **66**

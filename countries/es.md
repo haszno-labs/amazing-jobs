@@ -1,12 +1,18 @@
 # Spain – Spanyolország
 
-225 open jobs · 108 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+227 open jobs · 106 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Growth Manager](https://haszno.com/hu/allasok/kulso/763010) – Product Hackers – Spain · **75** · 🆕
+- [Growth Strategist](https://haszno.com/hu/allasok/kulso/763012) – Product Hackers – Spain · **75** · 🆕
+- [AI &amp; Growth Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763013) – Product Hackers – Spain · **75** · 🆕
 - [Ingeniero/a de IA (LLM, RAG y agentes)](https://haszno.com/hu/allasok/kulso/762285) – Runmake Business – Alicante, Valencian Community, Spain · **69** · 🆕
+- [Growth Specialist - CRM &amp; Marketing Automation 👩🏻 💻 \[España\]](https://haszno.com/hu/allasok/kulso/763051) – Product Hackers – Spain · **75** · 🆕
+- [GEO Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763050) – Product Hackers – Spain · **75** · 🆕
+- [Solution Consultant, Iberia](https://haszno.com/hu/allasok/kulso/763087) – Omilia – Spain · **78** · 🆕
 - [AI ENGINEER](https://haszno.com/hu/allasok/kulso/752432) – Gobik – Yecla, Región de Murcia, Spain · **69** · 🆕
 - [IT BUSINESS PARTNER OPERACIONES \#6560](https://haszno.com/hu/allasok/kulso/757787) – Growing Up – Spain · **60** · 🆕
 - [Staff Solutions Engineer](https://haszno.com/hu/allasok/kulso/756414) – Kong Inc. – Spain · remote · **90** · 🆕
@@ -74,9 +80,9 @@ Haszno Score: **76**/100
 
 ## Arsys (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Spain · **70**
+- [Cyber Security Engineer (SOC)](https://haszno.com/hu/allasok/kulso/662100) – Spain · **65**
 
 ## AXA (1)
 
@@ -132,12 +138,6 @@ Haszno Score: **69**/100
 Haszno Score: **70**/100
 
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/521286) – Spain · **70**
-
-## Club GLOBALS (1)
-
-Haszno Score: **65**/100
-
-- [GLOBALS Marketing &amp; Community Development Lead (Freelance - Part time)](https://haszno.com/hu/allasok/kulso/509156) – Spain · **65**
 
 ## COMEXI GROUP (1)
 
@@ -220,12 +220,6 @@ Haszno Score: **78**/100
 
 - [Affiliate Manager (Remote - Spain)](https://haszno.com/hu/allasok/kulso/455580) – Spain · remote · **78**
 
-## Exoticca (1)
-
-Haszno Score: **65**/100
-
-- [Software Engineer (NodeJS)](https://haszno.com/hu/allasok/kulso/509190) – Spain · **65**
-
 ## Experience IT (1)
 
 Haszno Score: **65**/100
@@ -254,12 +248,6 @@ Haszno Score: **78**/100
 Haszno Score: **65**/100
 
 - [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Spain · **65**
-
-## Foundever (1)
-
-Haszno Score: **73**/100
-
-- [W\@H - Teleoperador/a Atención al cliente - Chino + inglés + español - Gestión de](https://haszno.com/hu/allasok/kulso/509248) – Spain · **73**
 
 ## Fusion Consulting (4)
 
@@ -444,9 +432,9 @@ Haszno Score: **71**/100
 
 ## Nombre (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Spain · **70**
+- [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Spain · **65**
 
 ## OCX (1)
 
@@ -459,6 +447,12 @@ Haszno Score: **60**/100
 Haszno Score: **64**/100
 
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/635310) – Camas, Andalusia, Spain · **64**
+
+## Omilia (1)
+
+Haszno Score: **78**/100
+
+- [Solution Consultant, Iberia](https://haszno.com/hu/allasok/kulso/763087) – Spain · **78** · 🆕
 
 ## Open Assessment Technologies (1)
 
@@ -502,6 +496,16 @@ Haszno Score: **75**/100
 Haszno Score: **85**/100
 
 - [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/683783) – Spain · remote · **85**
+
+## Product Hackers (5)
+
+Haszno Score: **75**/100
+
+- [Growth Specialist - CRM &amp; Marketing Automation 👩🏻 💻 \[España\]](https://haszno.com/hu/allasok/kulso/763051) – Spain · **75** · 🆕
+- [GEO Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763050) – Spain · **75** · 🆕
+- [AI &amp; Growth Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763013) – Spain · **75** · 🆕
+- [Growth Strategist](https://haszno.com/hu/allasok/kulso/763012) – Spain · **75** · 🆕
+- [Growth Manager](https://haszno.com/hu/allasok/kulso/763010) – Spain · **75** · 🆕
 
 ## Productive Playhouse (3)
 
@@ -577,9 +581,9 @@ Haszno Score: **65**/100
 
 ## SDG Group (1)
 
-Haszno Score: **62**/100
+Haszno Score: **67**/100
 
-- [Data Architect](https://haszno.com/hu/allasok/kulso/334226) – Spain · **62**
+- [Data Architect](https://haszno.com/hu/allasok/kulso/334226) – Spain · **67**
 
 ## Sierra (1)
 
@@ -708,12 +712,6 @@ Haszno Score: **71**/100
 - [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **70**
 - [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Spain · **70**
 - [Docente de Educación Secundaria – Clases de Refuerzo](https://haszno.com/hu/allasok/kulso/598558) – Spain · **70**
-
-## Twilio (1)
-
-Haszno Score: **70**/100
-
-- [Strategic Account Executive (German Speaking)](https://haszno.com/hu/allasok/kulso/509107) – Spain · **70**
 
 ## Utopia Co-Living (1)
 

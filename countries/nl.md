@@ -1,11 +1,12 @@
 # Netherlands – Hollandia
 
-178 open jobs · 65 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+179 open jobs · 66 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Sr. Account Executive, Expansion (Netherlands) \[Supplemental\]](https://haszno.com/hu/allasok/kulso/763154) – Autodesk – Netherlands · **75** · 🆕
 - [Práca v sklade so značkovým oblečením, kozmetikou a elektronikou! Mzda až do 3 506€ mes. Nástup 11.1.2027 – miesta sa rýchlo míňajú, neváhaj!](https://haszno.com/hu/allasok/kulso/759501) – Joxfy s. r. o. – Netherlands · **70** · 🆕
 - [Práca v sklade so značkovým oblečením, kozmetikou a elektronikou! Mzda až do 3 506€ mes. Nástup 11.1.2027 – miesta sa rýchlo míňajú, neváhaj!](https://haszno.com/hu/allasok/kulso/759480) – Joxfy s. r. o. – Netherlands · **70** · 🆕
 - [AI &amp; Automation Engineer - PLC Banen](https://haszno.com/hu/allasok/kulso/745506) – Jobster – Eindhoven, North Brabant, Netherlands · **74** · 🆕
@@ -40,10 +41,10 @@ Haszno Score: **65**/100
 
 ## Alfa1 Group (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [group9 Pipeline](https://haszno.com/hu/allasok/kulso/662140) – Netherlands · **73**
-- [Test automation engineer met 4+ jaar ervaring (32-40 uur)](https://haszno.com/hu/allasok/kulso/662125) – Netherlands · **73**
+- [group9 Pipeline](https://haszno.com/hu/allasok/kulso/662140) – Netherlands · **68**
+- [Test automation engineer met 4+ jaar ervaring (32-40 uur)](https://haszno.com/hu/allasok/kulso/662125) – Netherlands · **68**
 
 ## Algolia (1)
 
@@ -63,6 +64,12 @@ Haszno Score: **74**/100
 
 - [Práca vo výrobe v Holandsku](https://haszno.com/hu/allasok/kulso/585794) – Holandsko · **71**
 - [Opatrovateľka - Holandsko plat od 2050€ do 2200€](https://haszno.com/hu/allasok/kulso/574549) – Holandsko · **76**
+
+## Autodesk (1)
+
+Haszno Score: **75**/100
+
+- [Sr. Account Executive, Expansion (Netherlands) \[Supplemental\]](https://haszno.com/hu/allasok/kulso/763154) – Netherlands · **75** · 🆕
 
 ## Axon (2)
 
@@ -164,9 +171,9 @@ Haszno Score: **75**/100
 
 ## Flosum (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Netherlands)](https://haszno.com/hu/allasok/kulso/662014) – Netherlands · **77**
+- [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Netherlands)](https://haszno.com/hu/allasok/kulso/662014) – Netherlands · **72**
 
 ## Futurewhiz (1)
 
@@ -215,9 +222,9 @@ Haszno Score: **64**/100
 
 ## INDG (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [CGI Automotive Artist (3Ds Max &amp; V-Ray)](https://haszno.com/hu/allasok/kulso/321589) – Netherlands · **73**
+- [CGI Automotive Artist (3Ds Max &amp; V-Ray)](https://haszno.com/hu/allasok/kulso/321589) – Netherlands · **68**
 
 ## ING Group (1)
 
@@ -272,9 +279,9 @@ Haszno Score: **68**/100
 
 ## Keolis Nederland B.V. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [(Afstudeer)Stage Voertuigdata &amp; Predictive Maintenance](https://haszno.com/hu/allasok/kulso/662095) – Netherlands · **70**
+- [(Afstudeer)Stage Voertuigdata &amp; Predictive Maintenance](https://haszno.com/hu/allasok/kulso/662095) – Netherlands · **65**
 
 ## LogIQ (4)
 
@@ -362,10 +369,10 @@ Haszno Score: **70**/100
 
 ## Rebootmonkey (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [DCT Recruitment Specialist (EMEA Timezone)](https://haszno.com/hu/allasok/kulso/662163) – Netherlands · **75**
-- [Sales Development Representative — Datacenter Services (Americas Timezone)](https://haszno.com/hu/allasok/kulso/662126) – Netherlands · **75**
+- [DCT Recruitment Specialist (EMEA Timezone)](https://haszno.com/hu/allasok/kulso/662163) – Netherlands · **70**
+- [Sales Development Representative — Datacenter Services (Americas Timezone)](https://haszno.com/hu/allasok/kulso/662126) – Netherlands · **70**
 
 ## Reddit (1)
 

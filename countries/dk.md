@@ -1,12 +1,19 @@
 # Denmark – Dánia
 
-14 open jobs · 13 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+15 open jobs · 14 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Business Development Manager (Nordic)](https://haszno.com/hu/allasok/kulso/763140) – be one solutions – Denmark · **70** · 🆕
 - [Landbrugsassurandør til Jylland Nord](https://haszno.com/hu/allasok/kulso/757777) – If Insurance – Denmark · **70** · 🆕
+
+## be one solutions (1)
+
+Haszno Score: **70**/100
+
+- [Business Development Manager (Nordic)](https://haszno.com/hu/allasok/kulso/763140) – Denmark · **70** · 🆕
 
 ## Columbus (1)
 

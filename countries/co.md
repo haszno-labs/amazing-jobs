@@ -1,11 +1,12 @@
 # Colombia – Kolumbia
 
-104 open jobs · 52 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+102 open jobs · 49 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [ESPECIALISTA DE SOPORTE CLINICO](https://haszno.com/hu/allasok/kulso/763108) – Abbott – Colombia · **67** · 🆕
 - [FY27 Intern - Business Development/Sales intern - Colombia Remote](https://haszno.com/hu/allasok/kulso/747637) – Qualcomm – Colombia · **75** · 🆕
 - [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – HIGHSCALE – Colombia · **70** · 🆕
 - [Project Manager, Digital Marketing](https://haszno.com/hu/allasok/kulso/747745) – Power Digital Marketing – Colombia · **77** · 🆕
@@ -16,17 +17,12 @@ Haszno Score: **80**/100
 
 - [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – Colombia · **80**
 
-## Abbott (1)
+## Abbott (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
+- [ESPECIALISTA DE SOPORTE CLINICO](https://haszno.com/hu/allasok/kulso/763108) – Colombia · **67** · 🆕
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Colombia · **77**
-
-## AppGate Cybersecurity, Inc. (1)
-
-Haszno Score: **76**/100
-
-- [Cloud Engineer](https://haszno.com/hu/allasok/kulso/509131) – Colombia · **76**
 
 ## Applaudo (2)
 
@@ -234,12 +230,6 @@ Haszno Score: **65**/100
 
 - [Homecare Scheduling Coordinator \| Colombia](https://haszno.com/hu/allasok/kulso/533926) – Colombia · **65**
 
-## Perle (1)
-
-Haszno Score: **68**/100
-
-- [Freelance Transcriptionist - Spanish (Colombia)](https://haszno.com/hu/allasok/kulso/509090) – Colombia · **68**
-
 ## Power Digital Marketing (1)
 
 Haszno Score: **77**/100
@@ -301,11 +291,11 @@ Haszno Score: **72**/100
 
 ## Sweetcarolinatravels (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/666404) – Colombia · **75**
 - [Exploration Advisor](https://haszno.com/hu/allasok/kulso/666370) – Colombia · **75**
-- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Colombia · **75**
+- [Remote Travel Advisor](https://haszno.com/hu/allasok/kulso/662053) – Colombia · **70**
 
 ## TaskUs (1)
 
@@ -315,15 +305,9 @@ Haszno Score: **70**/100
 
 ## TeamTalent (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – Colombia · **60**
-
-## teleperformance.com (1)
-
-Haszno Score: **68**/100
-
-- [Interpreter - Bilingual - nacicwh](https://haszno.com/hu/allasok/kulso/509110) – Colombia · **68**
+- [¡BUSCAMOS PRACTICANTE \| PLANEACION/ INGENIERIA INDUSTRIAL/PROCESOS\]](https://haszno.com/hu/allasok/kulso/662004) – Colombia · **55**
 
 ## TGP (1)
 
@@ -345,10 +329,10 @@ Haszno Score: **65**/100
 
 ## The Ward Law Group (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **75**
-- [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **75**
+- [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **70**
 
 ## TripleTen (1)
 

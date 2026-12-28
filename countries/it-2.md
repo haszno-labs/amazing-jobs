@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,210 open jobs · 1,095 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
+4,208 open jobs · 1,093 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2695,12 +2695,6 @@ Haszno Score: **63**/100
 Haszno Score: **76**/100
 
 - [Account Director, Southern Europe - Public Sector](https://haszno.com/hu/allasok/kulso/737182) – Italy · remote · **76**
-
-## Tufin (1)
-
-Haszno Score: **68**/100
-
-- [Inside Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/509267) – Italy · **68**
 
 ## Umana spa (39)
 

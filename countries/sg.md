@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-82 open jobs · 54 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+81 open jobs · 53 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -249,9 +249,9 @@ Haszno Score: **75**/100
 
 ## Quadmark (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Singapore · **73**
+- [AI Technical Enablement Specialist](https://haszno.com/hu/allasok/kulso/662025) – Singapore · **68**
 
 ## Quantum Machines (1)
 
@@ -302,12 +302,6 @@ Haszno Score: **65**/100
 Haszno Score: **78**/100
 
 - [Manager, Client Analytics Partnerships](https://haszno.com/hu/allasok/kulso/737405) – Singapore · remote · **78**
-
-## State Street (1)
-
-Haszno Score: **65**/100
-
-- [Vice President – Product Manager, Fund Accounting and Fund Administration APAC (](https://haszno.com/hu/allasok/kulso/509226) – Singapore · **65**
 
 ## Temporal Technologies (2)
 

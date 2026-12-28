@@ -689,9 +689,9 @@ Haszno Score: **78**/100
 
 ## AsiaLocalize (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/601691) – Hungary · remote · **80**
+- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/601691) – Hungary · remote · **78**
 
 ## ASSA ABLOY Group (2)
 
@@ -2417,9 +2417,9 @@ Haszno Score: **70**/100
 
 ## Cogstate (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **78**
+- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **76**
 
 ## Colibri Kft. (1)
 
@@ -2890,10 +2890,11 @@ Haszno Score: **73**/100
 
 - [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/650852) – Hatvan · **73**
 
-## Deloitte AG (12)
+## Deloitte AG (13)
 
 Haszno Score: **72**/100
 
+- [Workday Functional Consultant - Absence / Time Tracking \| Budapest](https://haszno.com/hu/allasok/kulso/763247) – Budapest · **84** · 🆕
 - [Attorney - Specialized in Commercial Dispute Resolution and Tax Controversy](https://haszno.com/hu/allasok/kulso/693662) – Budapest · **84**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/655429) – Portland, OR · **80**
 - [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **67**
@@ -4360,9 +4361,9 @@ Haszno Score: **84**/100
 
 ## Fliff (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Python Engineer, Integration](https://haszno.com/hu/allasok/kulso/603661) – Hungary · remote · **68**
+- [Senior Python Engineer, Integration](https://haszno.com/hu/allasok/kulso/603661) – Hungary · remote · **66**
 
 ## Flowserve Corporation (3)
 
@@ -9160,9 +9161,3 @@ Haszno Score: **69**/100
 Haszno Score: **75**/100
 
 - [Műszaki beszerzési vezető](https://haszno.com/hu/allasok/kulso/341250) – Petfurdo · **75**
-
-## Nn Biztosito Zrt. (1)
-
-Haszno Score: **70**/100
-
-- [Contact center munkatárs](https://haszno.com/hu/allasok/kulso/316089) – Budapest · **70**

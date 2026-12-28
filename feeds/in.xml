@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/in.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T18:11:32.716Z</updated>
+  <updated>2026-12-28T20:11:44.947Z</updated>
+  <entry>
+    <title>Project Manager – Civica</title>
+    <id>https://haszno.com/hu/allasok/kulso/763045</id>
+    <link href="https://haszno.com/hu/allasok/kulso/763045"/>
+    <published>2026-12-28T18:21:42.000Z</published>
+    <updated>2026-12-28T18:21:42.000Z</updated>
+    <summary>India · Haszno Score 70/100</summary>
+  </entry>
   <entry>
     <title>AI/ML Engineer (Python &amp; AI Automation) | Indore, In-house | 0–1.5 years – ASHWARYA INFOTECH</title>
     <id>https://haszno.com/hu/allasok/kulso/759467</id>
@@ -13,6 +21,14 @@
     <published>2026-12-28T15:45:25.109Z</published>
     <updated>2026-12-28T15:45:25.109Z</updated>
     <summary>Indore, Madhya Pradesh, India · Haszno Score 59/100</summary>
+  </entry>
+  <entry>
+    <title>SLIMS Technical Consultant – Agilent Technologies</title>
+    <id>https://haszno.com/hu/allasok/kulso/763148</id>
+    <link href="https://haszno.com/hu/allasok/kulso/763148"/>
+    <published>2026-12-28T13:17:07.000Z</published>
+    <updated>2026-12-28T13:17:07.000Z</updated>
+    <summary>India · Haszno Score 77/100</summary>
   </entry>
   <entry>
     <title>Principal Consultant - Supply Chain Planning – Simbus Technologies Pvt Ltd</title>
@@ -389,21 +405,5 @@
     <published>2026-12-25T21:31:46.000Z</published>
     <updated>2026-12-25T21:31:46.000Z</updated>
     <summary>India · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Founding Product Marketing Lead – Parallel</title>
-    <id>https://haszno.com/hu/allasok/kulso/684554</id>
-    <link href="https://haszno.com/hu/allasok/kulso/684554"/>
-    <published>2026-12-25T21:31:21.000Z</published>
-    <updated>2026-12-27T11:11:38.560Z</updated>
-    <summary>India · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Medical Writer I (CTT) – Syneos Health India Private Limited</title>
-    <id>https://haszno.com/hu/allasok/kulso/684561</id>
-    <link href="https://haszno.com/hu/allasok/kulso/684561"/>
-    <published>2026-12-25T21:31:20.000Z</published>
-    <updated>2026-12-25T21:31:20.000Z</updated>
-    <summary>India · Haszno Score 88/100</summary>
   </entry>
 </feed>

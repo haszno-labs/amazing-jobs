@@ -1,11 +1,12 @@
 # Argentina – Argentína
 
-63 open jobs · 46 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+63 open jobs · 46 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Ingeniero de Automatización e IA — Legal Tech](https://haszno.com/hu/allasok/kulso/763031) – Cashea – Argentina · **70** · 🆕
 - [Commercial Manager (EPP)](https://haszno.com/hu/allasok/kulso/752224) – Veolia – Argentina · **77** · 🆕
 - [Reserving &amp; Capital Analyst](https://haszno.com/hu/allasok/kulso/752268) – Relm Insurance – Argentina · **70** · 🆕
 
@@ -44,6 +45,12 @@ Haszno Score: **68**/100
 Haszno Score: **70**/100
 
 - [Senior .Net Developer](https://haszno.com/hu/allasok/kulso/305243) – Argentina · **70**
+
+## Cashea (1)
+
+Haszno Score: **70**/100
+
+- [Ingeniero de Automatización e IA — Legal Tech](https://haszno.com/hu/allasok/kulso/763031) – Argentina · **70** · 🆕
 
 ## Caylent (1)
 
@@ -106,12 +113,6 @@ Haszno Score: **73**/100
 
 - [Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS](https://haszno.com/hu/allasok/kulso/742937) – Argentina · **73**
 - [Generalista RRHH guardia / Tucumán](https://haszno.com/hu/allasok/kulso/738488) – Argentina · **73**
-
-## Grupo Pose (1)
-
-Haszno Score: **65**/100
-
-- [Desarrollador fullstack](https://haszno.com/hu/allasok/kulso/509083) – Argentina · **65**
 
 ## Halker Consulting (1)
 
@@ -190,9 +191,9 @@ Haszno Score: **75**/100
 
 ## R/GA Careers Page (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/662016) – Argentina · **70**
+- [Associate Director, Program Management](https://haszno.com/hu/allasok/kulso/662016) – Argentina · **65**
 
 ## RAB2B (1)
 
@@ -241,10 +242,10 @@ Haszno Score: **81**/100
 
 ## Sweetcarolinatravels (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Argentina · **75**
-- [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **75**
+- [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **70**
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **70**
 
 ## Teleperformance (1)

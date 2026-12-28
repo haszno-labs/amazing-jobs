@@ -57,9 +57,9 @@ Haszno Score: **70**/100
 
 ## Rebootmonkey (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Delivery Manager (Datacenter Field Services) - Vietnam](https://haszno.com/hu/allasok/kulso/662160) – Vietnam · **75**
+- [Delivery Manager (Datacenter Field Services) - Vietnam](https://haszno.com/hu/allasok/kulso/662160) – Vietnam · **70**
 
 ## Sava Meta (1)
 

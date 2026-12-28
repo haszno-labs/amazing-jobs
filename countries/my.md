@@ -1,8 +1,12 @@
 # Malaysia – Malajzia
 
-20 open jobs · 16 companies · Haszno Score 71/100
+20 open jobs · 16 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Manager, Coating (KL)](https://haszno.com/hu/allasok/kulso/763146) – Elsa Talent Solutions Sdn. Bhd. – Malaysia · **70** · 🆕
 
 ## Akamai Technologies (2)
 
@@ -35,6 +39,12 @@ Haszno Score: **68**/100
 Haszno Score: **78**/100
 
 - [Export Account Manager (APAC)](https://haszno.com/hu/allasok/kulso/738323) – Malaysia · **78**
+
+## Elsa Talent Solutions Sdn. Bhd. (1)
+
+Haszno Score: **70**/100
+
+- [Manager, Coating (KL)](https://haszno.com/hu/allasok/kulso/763146) – Malaysia · **70** · 🆕
 
 ## Neat (1)
 
@@ -79,12 +89,6 @@ Haszno Score: **68**/100
 
 - [VIP Account Manager](https://haszno.com/hu/allasok/kulso/648019) – Malaysia · **68**
 - [Admin Executive](https://haszno.com/hu/allasok/kulso/648016) – Malaysia · **68**
-
-## Spiralyze (1)
-
-Haszno Score: **68**/100
-
-- [Project Manager](https://haszno.com/hu/allasok/kulso/509170) – Malaysia · **68**
 
 ## Streamline Studios (1)
 

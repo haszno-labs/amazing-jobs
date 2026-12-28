@@ -49,9 +49,9 @@ Haszno Score: **67**/100
 
 ## Cisco (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Junior Software Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/662173) – Bratislava · **80**
+- [Junior Software Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/662173) – Bratislava · **75**
 
 ## Cloudbeds (1)
 

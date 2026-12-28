@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,210 open jobs · 1,095 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
+4,208 open jobs · 1,093 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,7 +8,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/757781) – Equixly – Italy · **73** · 🆕
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/757781) – Equixly – Italy · **75** · 🆕
 - [STAGE UFFICIO TECNICO - DISEGNATORE CAD (f/m/nb) anche studenti alla prima esperienza](https://haszno.com/hu/allasok/kulso/759509) – Randstad Filiale di Novi Construction – provincia di Alessandria · **72** · 🆕
 - [CAMERIERI/E PER SERVIZI EXTRA - MILANO](https://haszno.com/hu/allasok/kulso/759508) – Adecco Talent Attraction – provincia di Milano · **66** · 🆕
 - [SHOWROOM SELLER STAGIONALE - MILANO/PARIGI](https://haszno.com/hu/allasok/kulso/759507) – Gi Group SpA Filiale di Milano Filzi – provincia di Milano · **62** · 🆕
@@ -1980,9 +1980,9 @@ Haszno Score: **77**/100
 
 ## Dedalus (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Italy · **77**
+- [Database Administrator MariaDB](https://haszno.com/hu/allasok/kulso/662060) – Italy · **72**
 
 ## Deloitte (1)
 
@@ -2364,9 +2364,9 @@ Haszno Score: **67**/100
 
 ## Equixly (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/757781) – Italy · **73** · 🆕
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/757781) – Italy · **75** · 🆕
 
 ## Etjca SpA Alessandria (2)
 
@@ -4251,9 +4251,9 @@ Haszno Score: **65**/100
 
 ## It's Prodigy (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – Italy · **60**
+- [SALES - AGENTE DI VENDITA](https://haszno.com/hu/allasok/kulso/662117) – Italy · **55**
 
 ## Iziwork SpA (46)
 
@@ -4631,12 +4631,6 @@ Haszno Score: **82**/100
 Haszno Score: **59**/100
 
 - [EXPORT AREA MANAGER \| USA &amp; CANADA](https://haszno.com/hu/allasok/kulso/616005) – Vicenza (VI) · **59**
-
-## LocalEyes (1)
-
-Haszno Score: **70**/100
-
-- [Translators with English to Italian (Life Sciences)](https://haszno.com/hu/allasok/kulso/509111) – Italy · **70**
 
 ## Logical Job (4)
 
@@ -5845,9 +5839,9 @@ Haszno Score: **57**/100
 
 ## N2JSoft (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Growth Marketer - Italian Market](https://haszno.com/hu/allasok/kulso/489293) – Italy · **73**
+- [Growth Marketer - Italian Market](https://haszno.com/hu/allasok/kulso/489293) – Italy · **68**
 
 ## Negri &amp; Associati (1)
 
