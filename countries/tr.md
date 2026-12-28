@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-20 open jobs · 11 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+19 open jobs · 10 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,12 +46,6 @@ Haszno Score: **77**/100
 
 - [Accounts Payable Process Analyst](https://haszno.com/hu/allasok/kulso/671106) – Turkey · **77**
 
-## Hardal (1)
-
-Haszno Score: **68**/100
-
-- [Full-Cycle Account Executive](https://haszno.com/hu/allasok/kulso/500831) – Turkey · **68**
-
 ## Kake (1)
 
 Haszno Score: **74**/100
@@ -70,10 +64,10 @@ Haszno Score: **73**/100
 
 ## Simplyright GmbH (4)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Remote Sachbearbeiter/in Forderungsmanagement (Inbound &amp; Outbound) (m/w/d)](https://haszno.com/hu/allasok/kulso/747732) – Turkey · **85** · 🆕
-- [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Turkey · **85**
+- [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Turkey · **80**
 - [100% Homeoffice\: Mitarbeiter/in Forderungsmanagement / Mahnwesen (m/w/d)](https://haszno.com/hu/allasok/kulso/551559) – Turkey · **78**
 - [100% Homeoffice Sales Manager (m/w/d) \| Fixgehalt + ungedeckelte Provision](https://haszno.com/hu/allasok/kulso/509161) – Turkey · **78**
 

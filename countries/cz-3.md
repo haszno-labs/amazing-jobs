@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,620 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+7,620 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -477,11 +477,11 @@ Haszno Score: **63**/100
 
 ## RoboTwin (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Market Builder pro špičkovou robotiku 🤖 (Business Development, EU)](https://haszno.com/hu/allasok/kulso/575453) – Praha · **72**
-- [Partner Catalysta pro špičkovou robotiku 🤖 (Technical Partner Manager, CZ &amp; EU)](https://haszno.com/hu/allasok/kulso/575452) – Praha · **72**
-- [Forward Deployed Engineer – Robotika 🤖 (Aplikační inženýr, CZ &amp; EU)](https://haszno.com/hu/allasok/kulso/575451) – Praha · **72**
+- [Market Builder pro špičkovou robotiku 🤖 (Business Development, EU)](https://haszno.com/hu/allasok/kulso/575453) – Praha · **70**
+- [Partner Catalysta pro špičkovou robotiku 🤖 (Technical Partner Manager, CZ &amp; EU)](https://haszno.com/hu/allasok/kulso/575452) – Praha · **70**
+- [Forward Deployed Engineer – Robotika 🤖 (Aplikační inženýr, CZ &amp; EU)](https://haszno.com/hu/allasok/kulso/575451) – Praha · **70**
 
 ## ROC - Galvanik s.r.o. (5)
 

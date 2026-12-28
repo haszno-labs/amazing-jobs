@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-572 open jobs · 147 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+567 open jobs · 146 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -125,9 +125,9 @@ Haszno Score: **76**/100
 
 ## Bkk Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **80**
+- [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **75**
 
 ## Bölcsesség Kezdete Óvoda, Általános Iskola és AMI (1)
 
@@ -522,12 +522,11 @@ Haszno Score: **76**/100
 
 - [szakács](https://haszno.com/hu/allasok/kulso/595190) – Kerekegyháza · **76**
 
-## KÉSZENLÉTI RENDŐRSÉG (2)
+## KÉSZENLÉTI RENDŐRSÉG (1)
 
-Haszno Score: **70**/100
+Haszno Score: **80**/100
 
 - [leltározó - ügyviteli segédelőadó](https://haszno.com/hu/allasok/kulso/674157) – Budapest · **80**
-- [raktáros](https://haszno.com/hu/allasok/kulso/474167) – Hungary · **60**
 
 ## KESZTHELYI ÉLETFA ÓVODA ÉS BÖLCSŐDE (1)
 
@@ -1086,9 +1085,9 @@ Haszno Score: **70**/100
 
 - [Kommunikációs gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/316033) – Budapest · **70**
 
-## Prodiák Iskolaszövetkezet (15)
+## Prodiák Iskolaszövetkezet (12)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
 - [Pub &amp; Beer Experience Coordinator - Diákmunka](https://haszno.com/hu/allasok/kulso/678536) – Hungary · **75**
 - [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **92**
@@ -1098,9 +1097,6 @@ Haszno Score: **80**/100
 - [Gyakornok \| Karbantartás \| Műszaki terület](https://haszno.com/hu/allasok/kulso/635900) – Győr · **92**
 - [Mérnök gyakornok\_Kőszeg](https://haszno.com/hu/allasok/kulso/635899) – Kőszeg · **92**
 - [Telefonos ügyfélszolgálati diákmunka](https://haszno.com/hu/allasok/kulso/508864) – Hungary · **75**
-- [Gyakornok \| PT-2 Központi Bemi Raktár és Szerszámélező \| Technikai Szolgáltatások](https://haszno.com/hu/allasok/kulso/500510) – Hungary · **69**
-- [Hosszú távú bolti kisegítés a Premier Outletben](https://haszno.com/hu/allasok/kulso/500509) – Hungary · **67**
-- [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/500508) – Hungary · **67**
 - [Pakolós diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/500491) – Hungary · **75**
 - [Egyszerű diákmunka fiúknak](https://haszno.com/hu/allasok/kulso/485201) – Hungary · **75**
 - [Gyorséttermi kisegítés - Diákmunka](https://haszno.com/hu/allasok/kulso/483971) – Hungary · **68**
@@ -1139,12 +1135,6 @@ Haszno Score: **75**/100
 Haszno Score: **65**/100
 
 - [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **65**
-
-## SERVIER (1)
-
-Haszno Score: **60**/100
-
-- [Szenior GDP minőségbiztosító (RP)](https://haszno.com/hu/allasok/kulso/474166) – Hungary · **60**
 
 ## Stylers Group (1)
 

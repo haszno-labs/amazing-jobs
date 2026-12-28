@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T06:11:39.340Z</updated>
+  <updated>2026-12-28T08:11:37.331Z</updated>
   <entry>
     <title>Senior Mainframe Support Engineer – DXC Technology</title>
     <id>https://haszno.com/hu/allasok/kulso/749103</id>
@@ -109,6 +109,14 @@
     <published>2026-12-28T04:01:21.000Z</published>
     <updated>2026-12-28T04:01:21.000Z</updated>
     <summary>Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Python Engineer – AI Agents for B2B Sales – enmit</title>
+    <id>https://haszno.com/hu/allasok/kulso/752319</id>
+    <link href="https://haszno.com/hu/allasok/kulso/752319"/>
+    <published>2026-12-28T03:41:50.000Z</published>
+    <updated>2026-12-28T03:41:50.000Z</updated>
+    <summary>Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Staff Platform Engineer - EU – Ashby</title>
@@ -397,13 +405,5 @@
     <published>2026-12-28T00:21:15.899Z</published>
     <updated>2026-12-28T00:21:15.899Z</updated>
     <summary>Bük · Haszno Score 80/100</summary>
-  </entry>
-  <entry>
-    <title>Szolgáltató üzem energetikai gépkezelő – Egis Pharmaceuticals PLC</title>
-    <id>https://haszno.com/hu/allasok/kulso/745765</id>
-    <link href="https://haszno.com/hu/allasok/kulso/745765"/>
-    <published>2026-12-28T00:21:15.899Z</published>
-    <updated>2026-12-28T00:21:15.899Z</updated>
-    <summary>Budapest · Haszno Score 92/100</summary>
   </entry>
 </feed>

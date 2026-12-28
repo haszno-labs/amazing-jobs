@@ -70,11 +70,11 @@ Haszno Score: **65**/100
 
 ## Crowdstrike (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Threat Emulation &amp; Exposure Consultant](https://haszno.com/hu/allasok/kulso/675641) – Singapore · **77**
 - [Strategic Advisory Services Senior Consultant (Remote, SGP)](https://haszno.com/hu/allasok/kulso/675574) – Singapore · **77**
-- [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Singapore · **77**
+- [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Singapore · **72**
 - [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Singapore · **70**
 
 ## Deepgram (1)
@@ -333,16 +333,16 @@ Haszno Score: **71**/100
 
 ## User Experience Researchers Pte Ltd (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Solutions Architect](https://haszno.com/hu/allasok/kulso/647844) – Singapore · **81**
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/647844) – Singapore · **76**
 - [Backend Engineer](https://haszno.com/hu/allasok/kulso/602907) – Singapore · **76**
 
 ## Vertis Digital (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Singapore · **73**
+- [Intern - Business Analyst](https://haszno.com/hu/allasok/kulso/647833) – Singapore · **68**
 
 ## Vitol (1)
 

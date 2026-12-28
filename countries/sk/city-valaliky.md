@@ -20,12 +20,12 @@ Haszno Score: **75**/100
 
 ## OPmobility (4)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Operátor/Operátorka výroby - buď pri štarte nového projektu](https://haszno.com/hu/allasok/kulso/595096) – Valaliky · **67**
-- [Customer Quality Engineer (M/F)](https://haszno.com/hu/allasok/kulso/594733) – Valaliky · **69**
-- [Pracovník/pracovníčka internej logistiky](https://haszno.com/hu/allasok/kulso/582395) – Valaliky Industrial Park, Valaliky · **69**
-- [Koordinátor/Koordinátorka skladu](https://haszno.com/hu/allasok/kulso/576403) – Valaliky · **71**
+- [Operátor/Operátorka výroby - buď pri štarte nového projektu](https://haszno.com/hu/allasok/kulso/595096) – Valaliky · **69**
+- [Customer Quality Engineer (M/F)](https://haszno.com/hu/allasok/kulso/594733) – Valaliky · **71**
+- [Pracovník/pracovníčka internej logistiky](https://haszno.com/hu/allasok/kulso/582395) – Valaliky Industrial Park, Valaliky · **71**
+- [Koordinátor/Koordinátorka skladu](https://haszno.com/hu/allasok/kulso/576403) – Valaliky · **73**
 
 ## Volvo Car Slovakia s. r. o. (34)
 

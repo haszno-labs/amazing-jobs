@@ -56,9 +56,9 @@ Haszno Score: **65**/100
 
 ## DigiHyre (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior E-Commerce Marketing Manager (German Speaking, Remote)](https://haszno.com/hu/allasok/kulso/652712) – Egypt · **73**
+- [Senior E-Commerce Marketing Manager (German Speaking, Remote)](https://haszno.com/hu/allasok/kulso/652712) – Egypt · **68**
 
 ## Docusign (2)
 
@@ -93,9 +93,9 @@ Haszno Score: **73**/100
 
 ## RayaCX (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [IT Service desk support](https://haszno.com/hu/allasok/kulso/647894) – Egypt · **70**
+- [IT Service desk support](https://haszno.com/hu/allasok/kulso/647894) – Egypt · **65**
 
 ## RE Partners (1)
 
@@ -111,9 +111,9 @@ Haszno Score: **75**/100
 
 ## Robusta Technology Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior React Engineer (TypeScript) - 6 to 12 months - Immediate Hire](https://haszno.com/hu/allasok/kulso/652636) – Egypt · **70**
+- [Senior React Engineer (TypeScript) - 6 to 12 months - Immediate Hire](https://haszno.com/hu/allasok/kulso/652636) – Egypt · **65**
 
 ## TP (2)
 

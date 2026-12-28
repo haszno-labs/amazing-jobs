@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-475 open jobs · 246 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+476 open jobs · 247 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Dalux – Bratislava · **73** · 🆕
 - [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
 - [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **82** · 🆕
 
@@ -70,9 +71,9 @@ Haszno Score: **81**/100
 
 ## Alfa Laval (2)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **74**
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **69**
 - [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **61**
 
 ## AlfaPro spol. s r.o. (1)
@@ -372,6 +373,12 @@ Haszno Score: **73**/100
 Haszno Score: **57**/100
 
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/587865) – Karlova Ves, Bratislava · **57**
+
+## Dalux (1)
+
+Haszno Score: **73**/100
+
+- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Bratislava · **73** · 🆕
 
 ## De Jong Slovakia, s. r. o. (1)
 

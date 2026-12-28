@@ -1,6 +1,6 @@
 # Belgium
 
-249 open jobs · 40 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+248 open jobs · 39 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -165,12 +165,6 @@ Haszno Score: **77**/100
 Haszno Score: **72**/100
 
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631185) – Belgium · **72**
-
-## GE Vernova (1)
-
-Haszno Score: **70**/100
-
-- [Lead Project Manager](https://haszno.com/hu/allasok/kulso/500800) – Belgium · **70**
 
 ## imec (1)
 

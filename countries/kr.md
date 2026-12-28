@@ -35,9 +35,9 @@ Haszno Score: **73**/100
 
 ## Danaher (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/647873) – South Korea · **80**
+- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/647873) – South Korea · **75**
 
 ## Duolingo (1)
 

@@ -1,17 +1,16 @@
 # Portugal – Portugália
 
-74 open jobs · 45 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+72 open jobs · 44 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Editorial Production Manager](https://haszno.com/hu/allasok/kulso/752288) – Kairos Labs – Portugal · **70** · 🆕
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Canonical – Lisbon, Portugal · remote · **79** · 🆕
 - [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Inetum – Lisboa, Lisbon, Portugal · remote · **82** · 🆕
 - [Business Travel Consultant - Hebrew - Portugal](https://haszno.com/hu/allasok/kulso/741798) – TripActions – Portugal · remote · **82** · 🆕
 - [Business Travel Consultant - English - Remote Portugal](https://haszno.com/hu/allasok/kulso/741799) – TripActions – Portugal · remote · **82** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738392) – Mindrift – Portugal · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738405) – Mindrift – Portugal · **77** · 🆕
 
 ## Accenture (1)
 
@@ -33,12 +32,6 @@ Haszno Score: **77**/100
 Haszno Score: **68**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/613216) – Lisbon, Portugal · remote · **68**
-
-## Aleyant Systems LLC (1)
-
-Haszno Score: **73**/100
-
-- [Senior Software Engineer C\#](https://haszno.com/hu/allasok/kulso/500791) – Portugal · **73**
 
 ## Bain &amp; Company (1)
 
@@ -117,9 +110,9 @@ Haszno Score: **74**/100
 
 ## EDP (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Automation AI Engineer Expert](https://haszno.com/hu/allasok/kulso/653391) – Lisbon, Portugal · **73**
+- [Automation AI Engineer Expert](https://haszno.com/hu/allasok/kulso/653391) – Lisbon, Portugal · **68**
 
 ## EDP S.A. (9)
 
@@ -182,9 +175,9 @@ Haszno Score: **66**/100
 
 ## ICON (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – Portugal · **77**
+- [Clinical Trial Associate](https://haszno.com/hu/allasok/kulso/652710) – Portugal · **72**
 
 ## Imaginary Cloud (2)
 
@@ -206,18 +199,17 @@ Haszno Score: **71**/100
 
 - [Technischer Kundensupport 2nd Level (m/w/d) Remote in Portugal](https://haszno.com/hu/allasok/kulso/504841) – Portugal · **71**
 
+## Kairos Labs (1)
+
+Haszno Score: **70**/100
+
+- [Editorial Production Manager](https://haszno.com/hu/allasok/kulso/752288) – Portugal · **70** · 🆕
+
 ## Körber (1)
 
 Haszno Score: **70**/100
 
 - [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **70**
-
-## LocalEyes (2)
-
-Haszno Score: **70**/100
-
-- [International Creative Writer with Portuguese (Portugal)](https://haszno.com/hu/allasok/kulso/500802) – Portugal · **70**
-- [Post-Editors with Portuguese-Portugal (Remote for Freelancers)](https://haszno.com/hu/allasok/kulso/500794) – Portugal · **70**
 
 ## LUZA Group (1)
 
@@ -230,8 +222,8 @@ Haszno Score: **71**/100
 Haszno Score: **76**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738468) – Portugal · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738405) – Portugal · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738392) – Portugal · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738405) – Portugal · **77**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738392) – Portugal · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Portugal · **72**
 
 ## Movilges (1)

@@ -1,11 +1,13 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,065 open jobs · 534 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+1,069 open jobs · 536 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Legend – Bratislava · **76** · 🆕
+- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Siemens – Žilina · remote · **80** · 🆕
 - [Business architekt pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/749092) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Canonical – Košice · remote · **81** · 🆕
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Zurich Insurance – Bratislava · **82** · 🆕
@@ -1807,11 +1809,12 @@ Haszno Score: **69**/100
 - [AME Manager - FMEA/DFA/DFM](https://haszno.com/hu/allasok/kulso/592770) – Trnava region · **67**
 - [Senior Material Analyst - Automotive](https://haszno.com/hu/allasok/kulso/582490) – Plavecký Štvrtok · **71**
 
-## Legend (1)
+## Legend (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **73**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Bratislava · **76** · 🆕
+- [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **76**
 
 ## Lekárne Dr.Max (1)
 
@@ -2004,9 +2007,9 @@ Haszno Score: **69**/100
 
 ## MARKÍZA - SLOVAKIA, spol. s r.o. (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Senior Art Director (M/Ž)](https://haszno.com/hu/allasok/kulso/653352) – Záhorská Bystrica · **73**
+- [Senior Art Director (M/Ž)](https://haszno.com/hu/allasok/kulso/653352) – Záhorská Bystrica · **68**
 - [Senior Art Director (M/Ž)](https://haszno.com/hu/allasok/kulso/623062) – Bratislava · **72**
 - [Digital Traffic Manager (m/ž)](https://haszno.com/hu/allasok/kulso/592609) – Bratislava · **63**
 - [News Content Coordinator (m/ž)](https://haszno.com/hu/allasok/kulso/557518) – Bratislavský kraj · **68**
@@ -2392,10 +2395,10 @@ Haszno Score: **77**/100
 
 ## OPmobility (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Koordinátor/Koordinátorka skladu](https://haszno.com/hu/allasok/kulso/576403) – Valaliky · **71**
-- [Continuous Improvement Manager (M/F)](https://haszno.com/hu/allasok/kulso/567027) – Hlohovec · **76**
+- [Koordinátor/Koordinátorka skladu](https://haszno.com/hu/allasok/kulso/576403) – Valaliky · **73**
+- [Continuous Improvement Manager (M/F)](https://haszno.com/hu/allasok/kulso/567027) – Hlohovec · **78**
 
 ## Orange Slovensko, a.s. (2)
 
@@ -2891,6 +2894,13 @@ Haszno Score: **82**/100
 Haszno Score: **79**/100
 
 - [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – Galvaniho 16615/15b, Ružinov · **79**
+
+## Siemens (2)
+
+Haszno Score: **78**/100
+
+- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Žilina · remote · **80** · 🆕
+- [Technický špecialista/tka - mechanik/čka](https://haszno.com/hu/allasok/kulso/752010) – Bratislava · **76**
 
 ## Siemens Slovensko (12)
 
@@ -3513,6 +3523,12 @@ Haszno Score: **74**/100
 Haszno Score: **60**/100
 
 - [Elektrotechnik – inžinier/projektant](https://haszno.com/hu/allasok/kulso/574787) – Bratislava · **60**
+
+## Vertiv (1)
+
+Haszno Score: **76**/100
+
+- [Global VOS Deployment Manager](https://haszno.com/hu/allasok/kulso/752008) – Nové Mesto nad Váhom · **76**
 
 ## Vertiv Slovakia, a. s. (8)
 

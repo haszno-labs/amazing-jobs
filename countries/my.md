@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-21 open jobs · 17 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+20 open jobs · 16 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -107,9 +107,3 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [Senior Specialist, AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/683007) – Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · **75**
-
-## Volga Partners (1)
-
-Haszno Score: **70**/100
-
-- [Japanese Language, Labor &amp; Payroll HR Compliance Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/500762) – Malaysia · **70**

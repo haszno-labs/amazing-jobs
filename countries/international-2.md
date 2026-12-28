@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,168 open jobs · 1,601 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
+5,162 open jobs · 1,599 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,7 +43,7 @@ Haszno Score: **73**/100
 - [Automotive Design Lead, Machined Parts and GD&amp;T](https://haszno.com/hu/allasok/kulso/454870) – remote · **79**
 - [Cryptanalysis Expert](https://haszno.com/hu/allasok/kulso/445487) – remote · **81**
 - [Associate Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/442672) – remote · **72**
-- [Education Practitioner - Learning &amp; Assessment Specialist](https://haszno.com/hu/allasok/kulso/441704) – remote · **74**
+- [Education Practitioner - Learning &amp; Assessment Specialist](https://haszno.com/hu/allasok/kulso/441704) – remote · **71**
 - [Gravador(a) de Vídeos com Smartphone](https://haszno.com/hu/allasok/kulso/437031) – remote · **74**
 - [Legal Expert (Sports Law)](https://haszno.com/hu/allasok/kulso/429825) – remote · **76**
 - [Legal Expert (Tax Law)](https://haszno.com/hu/allasok/kulso/429824) – remote · **76**
@@ -919,9 +919,9 @@ Haszno Score: **80**/100
 
 ## NVISO (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Microsoft Purview Senior Consultant](https://haszno.com/hu/allasok/kulso/185872) – remote · **69**
+- [Microsoft Purview Senior Consultant](https://haszno.com/hu/allasok/kulso/185872) – remote · **72**
 
 ## Oakode (5)
 
@@ -1442,10 +1442,10 @@ Haszno Score: **68**/100
 
 ## Perry Street Software (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Senior Ruby Developer (EU/LatAm/NA)](https://haszno.com/hu/allasok/kulso/244767) – remote · **77**
-- [Senior Mobile Developer (iOS/Android) (Latam/NA)](https://haszno.com/hu/allasok/kulso/192365) – remote · **71**
+- [Senior Ruby Developer (EU/LatAm/NA)](https://haszno.com/hu/allasok/kulso/244767) – remote · **80**
+- [Senior Mobile Developer (iOS/Android) (Latam/NA)](https://haszno.com/hu/allasok/kulso/192365) – remote · **74**
 
 ## Phaidra (1)
 
@@ -2190,9 +2190,9 @@ Haszno Score: **79**/100
 
 ## Remote Raven (1)
 
-Haszno Score: **63**/100
+Haszno Score: **60**/100
 
-- [Current Openings](https://haszno.com/hu/allasok/kulso/453308) – remote · **63**
+- [Current Openings](https://haszno.com/hu/allasok/kulso/453308) – remote · **60**
 
 ## Remote VA (1)
 
@@ -3239,15 +3239,14 @@ Haszno Score: **79**/100
 - [Operations Director, Payments](https://haszno.com/hu/allasok/kulso/228331) – remote · **78**
 - [Senior Commercial Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/3439) – remote · **67**
 
-## Spotify (6)
+## Spotify (5)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Senior Product Manager - Audiobooks Format Foundations](https://haszno.com/hu/allasok/kulso/602146) – Sweden, United Kingdom · remote · **82**
 - [Senior Web Engineer - Subscriptions](https://haszno.com/hu/allasok/kulso/602023) – remote · **82**
 - [Senior C++/iOS Engineer - User Platform](https://haszno.com/hu/allasok/kulso/516734) – Sweden, United Kingdom · remote · **75**
 - [Senior Fullstack Engineer](https://haszno.com/hu/allasok/kulso/516732) – Sweden, United Kingdom · remote · **80**
-- [Fullstack Engineer - Subscriptions](https://haszno.com/hu/allasok/kulso/442785) – remote · **73**
 - [Research Scientist - Generative Audio](https://haszno.com/hu/allasok/kulso/435018) – remote · **70**
 
 ## SpotMe (2)
@@ -3280,12 +3279,6 @@ Haszno Score: **72**/100
 Haszno Score: **72**/100
 
 - [Director of Underground Explorers Program](https://haszno.com/hu/allasok/kulso/159201) – remote · **72**
-
-## Spyrosoft Ltd (1)
-
-Haszno Score: **80**/100
-
-- [Regular/Senior Salesforce Developer – Agentforce (EMEA)](https://haszno.com/hu/allasok/kulso/2653) – remote · **80**
 
 ## SSI (1)
 
@@ -3633,9 +3626,9 @@ Haszno Score: **62**/100
 
 ## Synthesia (2)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/653400) – Europe · remote · **67**
+- [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/653400) – Europe · remote · **62**
 - [Engineering Director](https://haszno.com/hu/allasok/kulso/631905) – Europe · remote · **62**
 
 ## Synthlane Technologies Private Limited (1)

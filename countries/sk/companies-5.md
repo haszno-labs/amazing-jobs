@@ -6,6 +6,31 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
+## Zipser Balcanica (1)
+
+Haszno Score: **59**/100
+
+- [Prémiové nehnuteľnosti&amp;investície pri mori](https://haszno.com/hu/allasok/kulso/587992) – Sky Park Bratislava, Čulenova, Staré Mesto · **59**
+
+## ŽIVOT, n. o. (1)
+
+Haszno Score: **69**/100
+
+- [Opatrovateľ v pobytových zariadeniach pre staršie osoby](https://haszno.com/hu/allasok/kulso/565877) – Spišské Hanušovce 176, Spišské Hanušovce · **69**
+
+## ZIZA s.r.o. (2)
+
+Haszno Score: **79**/100
+
+- [Hľadá sa Obchodník do Tímu](https://haszno.com/hu/allasok/kulso/579311) – Slovakia · remote · **79**
+- [Obchodný zástupca - zástupkyňa](https://haszno.com/hu/allasok/kulso/579077) – Nivy Tower, Mlynské nivy, Ružinov, Bratislava · **79**
+
+## ZKW (1)
+
+Haszno Score: **64**/100
+
+- [Design Engineer – Expert (m/ž)](https://haszno.com/hu/allasok/kulso/586380) – Topoľčany · **64**
+
 ## ZKW Slovakia s.r.o. (4)
 
 Haszno Score: **79**/100

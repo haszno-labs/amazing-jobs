@@ -1,8 +1,12 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-142 open jobs · 103 companies · Haszno Score 74/100
+143 open jobs · 104 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Supply Chain &amp; Packaging Engineer](https://haszno.com/hu/allasok/kulso/752015) – OPmobility – Lozorno · remote · **84** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
@@ -434,6 +438,12 @@ Haszno Score: **71**/100
 
 - [Parts Specialist-3](https://haszno.com/hu/allasok/kulso/673611) – Záhor · **78**
 - [Parts Specialist](https://haszno.com/hu/allasok/kulso/536656) – Slovakia · **63**
+
+## OPmobility (1)
+
+Haszno Score: **84**/100
+
+- [Supply Chain &amp; Packaging Engineer](https://haszno.com/hu/allasok/kulso/752015) – Lozorno · remote · **84** · 🆕
 
 ## ORION TRANS EUROPE s.r.o. (1)
 

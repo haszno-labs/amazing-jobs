@@ -1,28 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,540 open jobs · 1,270 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+3,534 open jobs · 1,268 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## The Emmes Company, LLC (4)
-
-Haszno Score: **84**/100
-
-- [Associate Project Delivery Manager (Ophthalmology) - OptymEdge](https://haszno.com/hu/allasok/kulso/462024) – remote · **84**
-- [Principal Statistical Programmer](https://haszno.com/hu/allasok/kulso/457657) – remote · **84**
-- [Associate Director Biostatistics](https://haszno.com/hu/allasok/kulso/450960) – remote · **84**
-- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/450313) – remote · **84**
-
-## The Flex (2)
-
-Haszno Score: **74**/100
-
-- [Part-Time Virtual Travel Assistant &amp; Affiliate Recruiter Management (A)](https://haszno.com/hu/allasok/kulso/499934) – remote · **74**
-- [Part-time Virtual Travel Assistant (Kri)](https://haszno.com/hu/allasok/kulso/499933) – remote · **74**
 
 ## The Global Talent Co. (2)
 

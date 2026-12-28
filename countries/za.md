@@ -1,19 +1,28 @@
 # South Africa – Dél-afrikai Köztársaság
 
-24 open jobs · 18 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+28 open jobs · 20 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Product Support Specialist I](https://haszno.com/hu/allasok/kulso/752232) – 2U – South Africa · **73** · 🆕
+- [Appointment Setter (B2B)](https://haszno.com/hu/allasok/kulso/752262) – Mediboost – South Africa · **70** · 🆕
+- [Clinical Trial Operations Lead](https://haszno.com/hu/allasok/kulso/752263) – Exclusively Remote – South Africa · **73** · 🆕
+- [Part-Time Admin](https://haszno.com/hu/allasok/kulso/752380) – Exclusively Remote – South Africa · **73** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738338) – Mindrift – South Africa · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738407) – Mindrift – South Africa · **77** · 🆕
 
 ## 1Nebula (1)
 
 Haszno Score: **65**/100
 
 - [Intermediate Software Support Engineer](https://haszno.com/hu/allasok/kulso/647973) – South Africa · **65**
+
+## 2U (1)
+
+Haszno Score: **73**/100
+
+- [Product Support Specialist I](https://haszno.com/hu/allasok/kulso/752232) – South Africa · **73** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -27,11 +36,13 @@ Haszno Score: **63**/100
 
 - [Executive Assistant / Administrative Coordinator (Client Success)](https://haszno.com/hu/allasok/kulso/551575) – South Africa · **63**
 
-## Exclusively Remote (1)
+## Exclusively Remote (3)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **75**
+- [Part-Time Admin](https://haszno.com/hu/allasok/kulso/752380) – South Africa · **73** · 🆕
+- [Clinical Trial Operations Lead](https://haszno.com/hu/allasok/kulso/752263) – South Africa · **73** · 🆕
+- [Service Desk Dispatcher](https://haszno.com/hu/allasok/kulso/652714) – South Africa · **68**
 
 ## Flight Centre Travel Group (1)
 
@@ -53,15 +64,21 @@ Haszno Score: **75**/100
 
 ## JWC Distribution Inc. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Amazon Account Health and Case Management Specialist (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/582879) – South Africa · **76**
+- [Amazon Account Health and Case Management Specialist (Remote, South Africa)](https://haszno.com/hu/allasok/kulso/582879) – South Africa · **74**
+
+## Mediboost (1)
+
+Haszno Score: **70**/100
+
+- [Appointment Setter (B2B)](https://haszno.com/hu/allasok/kulso/752262) – South Africa · **70** · 🆕
 
 ## Mindrift (4)
 
 Haszno Score: **74**/100
 
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738407) – South Africa · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738407) – South Africa · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738338) – South Africa · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593048) – South Africa · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573378) – South Africa · **70**

@@ -1659,9 +1659,9 @@ Haszno Score: **77**/100
 
 ## OPmobility (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Brigáda v HR tíme pre študenta VŠ](https://haszno.com/hu/allasok/kulso/594265) – Priemyselná 1, Hlohovec-Šulekovo · **67**
+- [Brigáda v HR tíme pre študenta VŠ](https://haszno.com/hu/allasok/kulso/594265) – Priemyselná 1, Hlohovec-Šulekovo · **69**
 
 ## Opsus (1)
 

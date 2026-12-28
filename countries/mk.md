@@ -1,14 +1,14 @@
 # North Macedonia – Észak-Macedónia
 
-5 open jobs · 5 companies · Haszno Score 70/100
+5 open jobs · 5 companies · Haszno Score 69/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## CapsLock (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/647887) – North Macedonia · **80**
+- [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/647887) – North Macedonia · **75**
 
 ## Init Norway (1)
 

@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,620 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+7,620 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6064,7 +6064,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **76**/100
 
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738401) – Czechia · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738401) – Czechia · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738385) – Czechia · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697415) – Czechia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593052) – Czechia · **72**

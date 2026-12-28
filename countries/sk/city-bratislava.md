@@ -1,11 +1,13 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,448 open jobs · 958 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+2,452 open jobs · 959 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Legend – Bratislava · **76** · 🆕
+- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Dalux – Bratislava · **73** · 🆕
 - [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
 - [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
 - [právny expert/právna expertka hospodárskych činností na dobu určitú](https://haszno.com/hu/allasok/kulso/750345) – Národná banka Slovenska – Bratislava · **84** · 🆕
@@ -261,10 +263,10 @@ Haszno Score: **79**/100
 
 ## Alfa Laval (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **80**
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **74**
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **69**
 
 ## Aliter Technologies, a.s. (4)
 
@@ -1366,12 +1368,12 @@ Haszno Score: **66**/100
 
 ## Covestro (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **74** · 🆕
 - [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **76**
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **67**
-- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **69**
+- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **67**
 
 ## Covestro (Slovakia) Services s. r. o. (4)
 
@@ -1512,6 +1514,12 @@ Haszno Score: **57**/100
 Haszno Score: **72**/100
 
 - [Obsluha čerpacej stanice DALIOIL - Vajnory](https://haszno.com/hu/allasok/kulso/566310) – Púchovská, Bratislava · **72**
+
+## Dalux (1)
+
+Haszno Score: **73**/100
+
+- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Bratislava · **73** · 🆕
 
 ## DaneTax, s.r.o. (1)
 
@@ -1894,9 +1902,9 @@ Haszno Score: **66**/100
 
 ## dunnhumby (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **76**
+- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **71**
 
 ## DYNAMIK HOLDING, a.s. (1)
 
@@ -2028,7 +2036,7 @@ Haszno Score: **61**/100
 
 - [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/694932) – Bratislava · **76**
 - [Senior Product Manager - Identity Security (m/f/n)](https://haszno.com/hu/allasok/kulso/662176) – Bratislava · **78**
-- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **76**
+- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **71**
 - [Senior Global e-Commerce Technical Analyst and Team Leader (m/f/n)](https://haszno.com/hu/allasok/kulso/651135) – Bratislava · **64**
 - [Security Monitoring Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/636673) – Bratislava · **64**
 - [Experienced UX Designer (m/f/n)](https://haszno.com/hu/allasok/kulso/608895) – Bratislava · **64**
@@ -3473,11 +3481,12 @@ Haszno Score: **76**/100
 
 - [Advokátsky koncipient](https://haszno.com/hu/allasok/kulso/582583) – Bajkalská, Bratislava · **76**
 
-## Legend (1)
+## Legend (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **73**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Bratislava · **76** · 🆕
+- [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **76**
 
 ## Legendhotels Slovakia, s.r.o. (3)
 
@@ -4555,9 +4564,9 @@ Haszno Score: **74**/100
 
 ## Orange (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Digital Optimization Specialist (ž/m)](https://haszno.com/hu/allasok/kulso/653351) – Bratislava · **72**
+- [Digital Optimization Specialist (ž/m)](https://haszno.com/hu/allasok/kulso/653351) – Bratislava · **67**
 
 ## Orange Slovensko, a.s. (15)
 
@@ -5550,11 +5559,13 @@ Haszno Score: **67**/100
 
 - [Zubný asistent / Zdravotná sestra](https://haszno.com/hu/allasok/kulso/555474) – Drieňová 1g, Bratislava · **67**
 
-## Siemens (1)
+## Siemens (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Servisný technik/technička a programátor/ka PLC systémov v oblasti HVAC aplikácií](https://haszno.com/hu/allasok/kulso/655961) – Bratislava · **74**
+- [Technický špecialista/tka - mechanik/čka](https://haszno.com/hu/allasok/kulso/752010) – Bratislava · **76**
+- [Pomocný pracovník v servise lokomotív (ž/m)](https://haszno.com/hu/allasok/kulso/752007) – Bratislava · **76**
+- [Servisný technik/technička a programátor/ka PLC systémov v oblasti HVAC aplikácií](https://haszno.com/hu/allasok/kulso/655961) – Bratislava · **76**
 
 ## Siemens Healthcare s. r. o. (2)
 

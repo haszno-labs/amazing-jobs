@@ -1,11 +1,13 @@
 # Argentina – Argentína
 
-67 open jobs · 48 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+67 open jobs · 48 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Commercial Manager (EPP)](https://haszno.com/hu/allasok/kulso/752224) – Veolia – Argentina · **77** · 🆕
+- [Reserving &amp; Capital Analyst](https://haszno.com/hu/allasok/kulso/752268) – Relm Insurance – Argentina · **70** · 🆕
 - [Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS](https://haszno.com/hu/allasok/kulso/742937) – Grupo Ceta – Argentina · **73** · 🆕
 
 ## Acclaro (1)
@@ -181,23 +183,11 @@ Haszno Score: **65**/100
 
 - [On City selecciona Analista de Mora Tardía con conocimientos en Compliance](https://haszno.com/hu/allasok/kulso/529622) – Argentina · **65**
 
-## Perle (1)
-
-Haszno Score: **70**/100
-
-- [Freelance Transcriptionist - Spanish (Argentina)](https://haszno.com/hu/allasok/kulso/500786) – Argentina · **70**
-
 ## Pomelo (1)
 
 Haszno Score: **64**/100
 
 - [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **64**
-
-## Power Digital Marketing (1)
-
-Haszno Score: **70**/100
-
-- [Paid Advertising Strategist](https://haszno.com/hu/allasok/kulso/500773) – Argentina · **70**
 
 ## Quality Ai (1)
 
@@ -223,6 +213,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – Argentina · **73**
+
+## Relm Insurance (1)
+
+Haszno Score: **70**/100
+
+- [Reserving &amp; Capital Analyst](https://haszno.com/hu/allasok/kulso/752268) – Argentina · **70** · 🆕
 
 ## Softtek (4)
 
@@ -288,6 +284,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Líder de Recursos Humanos](https://haszno.com/hu/allasok/kulso/517177) – Argentina · **65**
+
+## Veolia (1)
+
+Haszno Score: **77**/100
+
+- [Commercial Manager (EPP)](https://haszno.com/hu/allasok/kulso/752224) – Argentina · **77** · 🆕
 
 ## Viasano Salud (1)
 

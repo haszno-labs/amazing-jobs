@@ -237,9 +237,9 @@ Haszno Score: **75**/100
 
 ## Siemens (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [西门子数字化工业集团 Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/687504) – Chengdu, Sichuan, China · **72**
+- [西门子数字化工业集团 Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/687504) – Chengdu, Sichuan, China · **74**
 
 ## STEMCELL Technologies Inc. (1)
 

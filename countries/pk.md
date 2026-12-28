@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-29 open jobs · 22 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+28 open jobs · 21 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -68,9 +68,9 @@ Haszno Score: **65**/100
 
 ## JWC Distribution Inc. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Amazon Account Health and Case Management Specialist (Remote, Pakistan)](https://haszno.com/hu/allasok/kulso/582877) – Pakistan · **76**
+- [Amazon Account Health and Case Management Specialist (Remote, Pakistan)](https://haszno.com/hu/allasok/kulso/582877) – Pakistan · **74**
 
 ## Lux Decor Collection (1)
 
@@ -128,12 +128,6 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Account Manager (Night Shift)](https://haszno.com/hu/allasok/kulso/697425) – Pakistan · **70**
-
-## Volga Partners (1)
-
-Haszno Score: **70**/100
-
-- [AI Evaluator - Musicologists, Music Theorists, Research (3-7 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/500778) – Pakistan · **70**
 
 ## We Are Working (1)
 

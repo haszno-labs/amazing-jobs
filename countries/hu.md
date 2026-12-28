@@ -1,11 +1,11 @@
 # Hungary – Magyarország
 
-4,434 open jobs · 1,788 companies · Haszno Score 77/100 · 🆕 131 new in 24 h
+4,419 open jobs · 1,787 companies · Haszno Score 77/100 · 🆕 131 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,540)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,534)
 
 ## By city – Települések szerint
 
@@ -41,23 +41,23 @@
 | [Oroszlány](hu/city-oroszlany.md) | 16 |  |
 | [Kiskunfélegyháza](hu/city-kiskunfelegyhaza.md) | 15 | 1 |
 | [Vác](hu/city-vac.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 972 | 33 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 847 | 31 |
+| [Other places – Többi település](hu/city-other.md) | 972 | 32 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 832 | 32 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 572 | 1 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 575 | 16 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 432 | 9 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 567 | 1 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 575 | 15 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 432 | 10 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 386 | 9 |
 | [IT](hu/sector-it.md) | 373 | 12 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 362 | 11 |
-| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 333 | 8 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 351 | 11 |
+| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 332 | 8 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 290 | 16 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 286 | 11 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 240 | 10 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 284 | 11 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 239 | 10 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 185 | 9 |
 | [Marketing](hu/sector-marketing.md) | 169 | 5 |
 | [Other – Egyéb](hu/sector-egyeb.md) | 166 | 5 |
@@ -86,6 +86,7 @@
 - [Fegyveres Biztonsági Őr (Százhalombatta)](https://haszno.com/hu/allasok/kulso/750288) – Civil Zrt. – Százhalombatta · **85** · 🆕
 - [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Menton Jobs Kft. – Veszprém · **88** · 🆕
 - [Hétvégi éttermi áruszállító - Diákmunka](https://haszno.com/hu/allasok/kulso/750290) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
+- [Senior Python Engineer – AI Agents for B2B Sales](https://haszno.com/hu/allasok/kulso/752319) – enmit – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **73** · 🆕
 - [Staff Platform Engineer - EU](https://haszno.com/hu/allasok/kulso/747378) – Ashby – Budapest · remote · **78** · 🆕
 - [Szakmai vezető - Bérszámfejtési csoport](https://haszno.com/hu/allasok/kulso/747377) – EY – Budapest · **82** · 🆕
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750291) – Vitanika Karbantarto és Szolgáltató Zrt. – Érd · **81** · 🆕
@@ -112,5 +113,4 @@
 - [Településtervező munkatárs — Budapest](https://haszno.com/hu/allasok/kulso/750260) – Mlr Studio Tervezo és Lebonyolito Kft. – Budapest · **81** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/750218) – Eszo Kft. – Ercsi · **81** · 🆕
 - [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/750219) – Beraman Hungary Ipari Szolgáltató Kft. – Hungary · **73** · 🆕
-- [Szobaasszony](https://haszno.com/hu/allasok/kulso/750245) – Kenese Marina Port Zrt. – Balatonkenese · **78** · 🆕
 - … 91 more, marked 🆕 in [the company list](hu/companies.md)

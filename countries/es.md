@@ -1,11 +1,13 @@
 # Spain – Spanyolország
 
-222 open jobs · 103 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+223 open jobs · 105 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [AI ENGINEER](https://haszno.com/hu/allasok/kulso/752432) – Gobik – Yecla, Región de Murcia, Spain · **69** · 🆕
+- [Customer Success Manager (Spanish speaker)](https://haszno.com/hu/allasok/kulso/752324) – Claroty – Spain · **75** · 🆕
 - [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/747702) – CTI – Spain · **70** · 🆕
 - [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Tusclasesparticulares – Spain · **75** · 🆕
 - [Senior Account Manager in SaaS/AI Startup DACH f/m/d](https://haszno.com/hu/allasok/kulso/747731) – Pult – Spain · **70** · 🆕
@@ -62,6 +64,12 @@ Haszno Score: **69**/100
 - [Fullstack Software Engineer (x/f/m) - Mo Companion](https://haszno.com/hu/allasok/kulso/576625) – Spain · remote · **69**
 - [Fullstack Software Engineer (x/f/m) - Mo Medical](https://haszno.com/hu/allasok/kulso/576622) – Spain · remote · **69**
 
+## Alvarez &amp; Marsal (1)
+
+Haszno Score: **76**/100
+
+- [AI Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/752430) – Madrid, Community of Madrid, Spain · **76**
+
 ## Arsys (1)
 
 Haszno Score: **70**/100
@@ -97,6 +105,12 @@ Haszno Score: **80**/100
 Haszno Score: **73**/100
 
 - [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/738481) – Spain · **73**
+
+## Claroty (1)
+
+Haszno Score: **75**/100
+
+- [Customer Success Manager (Spanish speaker)](https://haszno.com/hu/allasok/kulso/752324) – Spain · **75** · 🆕
 
 ## Client Server (2)
 
@@ -246,9 +260,9 @@ Haszno Score: **73**/100
 
 ## Fusion Consulting (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Spain · **77**
+- [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Spain · **72**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/638148) – Spain · **72**
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/627013) – Spain · **72**
 - [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582810) – Spain · **72**
@@ -265,6 +279,12 @@ Haszno Score: **77**/100
 Haszno Score: **69**/100
 
 - [AI Software Engineer](https://haszno.com/hu/allasok/kulso/663824) – Valencia, Valencian Community, Spain · **69**
+
+## Gobik (1)
+
+Haszno Score: **69**/100
+
+- [AI ENGINEER](https://haszno.com/hu/allasok/kulso/752432) – Yecla, Región de Murcia, Spain · **69** · 🆕
 
 ## Grafana Labs (2)
 
@@ -307,9 +327,9 @@ Haszno Score: **60**/100
 
 ## ICON (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/652709) – Spain · **77**
+- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/652709) – Spain · **72**
 - [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/517243) – Spain · **70**
 
 ## Inetum (1)
@@ -324,13 +344,6 @@ Haszno Score: **71**/100
 
 - [Solution Architect – SPM Telco / TSOM](https://haszno.com/hu/allasok/kulso/647980) – Spain · **72**
 - [IoT Engineer](https://haszno.com/hu/allasok/kulso/529749) – Spain · **70**
-
-## IQVIA (2)
-
-Haszno Score: **70**/100
-
-- [Data Analyst French Native Speaker (Python &amp; SQL) - Spain Remote](https://haszno.com/hu/allasok/kulso/500851) – Spain · **70**
-- [Clinical Trial Manager](https://haszno.com/hu/allasok/kulso/500835) – Spain · **70**
 
 ## IRIUM (2)
 
@@ -387,9 +400,9 @@ Haszno Score: **70**/100
 
 ## Manbau (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [\#6 - NYB - Infrastructure SME](https://haszno.com/hu/allasok/kulso/647892) – Spain · **70**
+- [\#6 - NYB - Infrastructure SME](https://haszno.com/hu/allasok/kulso/647892) – Spain · **65**
 
 ## Mindrift (6)
 
@@ -520,9 +533,9 @@ Haszno Score: **80**/100
 
 ## Rentokil Initial (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Comercial Grandes Cuentas Regionales](https://haszno.com/hu/allasok/kulso/652725) – Spain · **75**
+- [Comercial Grandes Cuentas Regionales](https://haszno.com/hu/allasok/kulso/652725) – Spain · **70**
 
 ## RIB Software (1)
 

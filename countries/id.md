@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-18 open jobs · 15 companies · Haszno Score 71/100
+17 open jobs · 15 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,12 +35,11 @@ Haszno Score: **65**/100
 
 - [Senior Compliance Officer](https://haszno.com/hu/allasok/kulso/598500) – Indonesia · **65**
 
-## Game5Mobile (2)
+## Game5Mobile (1)
 
 Haszno Score: **68**/100
 
 - [Lead Game Developer](https://haszno.com/hu/allasok/kulso/569279) – Indonesia · **68**
-- [Game Artist](https://haszno.com/hu/allasok/kulso/500817) – Indonesia · **68**
 
 ## Lifted (an Upwork Company) (1)
 

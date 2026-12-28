@@ -1014,10 +1014,10 @@ Haszno Score: **66**/100
 
 ## Alfa Laval (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **80**
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **74**
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **69**
 - [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **61**
 
 ## Alfacable Slovakia s. r. o. (1)
@@ -4948,12 +4948,12 @@ Haszno Score: **63**/100
 
 ## Covestro (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **74** · 🆕
 - [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **76**
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **67**
-- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **69**
+- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **67**
 
 ## Covestro (Slovakia) Services s. r. o. (4)
 
@@ -5351,6 +5351,12 @@ Haszno Score: **69**/100
 Haszno Score: **72**/100
 
 - [Skladník - vodič VZV vo výrobnej hale nábytku](https://haszno.com/hu/allasok/kulso/585783) – Bziny · **72**
+
+## Dalux (1)
+
+Haszno Score: **73**/100
+
+- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Bratislava · **73** · 🆕
 
 ## DAMANY s.r.o. (1)
 
@@ -5986,9 +5992,9 @@ Haszno Score: **65**/100
 
 ## Dexfinity (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Interim CMO · povedieš marketing e-shopov s obratom 1 až 5 mil. €](https://haszno.com/hu/allasok/kulso/635847) – Bratislava Metropolitan Area · remote · **67**
+- [Interim CMO · povedieš marketing e-shopov s obratom 1 až 5 mil. €](https://haszno.com/hu/allasok/kulso/635847) – Bratislava Metropolitan Area · remote · **62**
 
 ## DEXIS SLOVAKIA s.r.o. (1)
 
@@ -6673,9 +6679,9 @@ Haszno Score: **77**/100
 
 ## dunnhumby (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **76**
+- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **71**
 
 ## DUOS Clinic - MUDr. Lucia Achsová s. r. o. (2)
 
@@ -7326,9 +7332,3 @@ Haszno Score: **68**/100
 - [CNC programátor/ka plechových dielov](https://haszno.com/hu/allasok/kulso/588097) – Nymburk · **65**
 - [AI Software Development Moveworks / ServiceNow](https://haszno.com/hu/allasok/kulso/574793) – Remote work · **71**
 - [Zvárač/-ka](https://haszno.com/hu/allasok/kulso/553581) – Nymburk · **68**
-
-## ENPECO a.s. (1)
-
-Haszno Score: **74**/100
-
-- [Projektant / Projektantka TZB (technické zariadenia budov)](https://haszno.com/hu/allasok/kulso/579103) – Račianska 96, Bratislava · **74**

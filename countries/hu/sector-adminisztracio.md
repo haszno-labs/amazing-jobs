@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-333 open jobs · 235 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+332 open jobs · 234 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1386,12 +1386,6 @@ Haszno Score: **69**/100
 - [Toborzó Diák](https://haszno.com/hu/allasok/kulso/571990) – Hungary · **62**
 - [HR Service referens](https://haszno.com/hu/allasok/kulso/524149) – Zalaegerszeg · **70**
 - [HR Business Partner](https://haszno.com/hu/allasok/kulso/524148) – Zalaegerszeg · **70**
-
-## TSIT Hungary Kft. (1)
-
-Haszno Score: **63**/100
-
-- [Vámügyintéző](https://haszno.com/hu/allasok/kulso/474165) – Hungary · **63**
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 

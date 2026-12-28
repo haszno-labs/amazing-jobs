@@ -640,7 +640,7 @@
 ## FE (2)
 
 - [Területi képviselő - Dunaújváros és vonzáskörzete](https://haszno.com/hu/allasok/kulso/644103) – Szentkirályi-Kékkúti Ásványvíz Kft. – FE · **79**
-- [Technológus](https://haszno.com/hu/allasok/kulso/593783) – VT METAL KFT. – FE · **83**
+- [Technológus](https://haszno.com/hu/allasok/kulso/593783) – VT METAL KFT. – FE · **78**
 
 ## Fejér (1)
 
@@ -1223,7 +1223,7 @@
 
 ## Matranovak (1)
 
-- [Roncsolásmentes anyagvizsgálati vezető](https://haszno.com/hu/allasok/kulso/741105) – Alstom Hungary Kft. – Matranovak · **78** · 🆕
+- [Roncsolásmentes anyagvizsgálati vezető](https://haszno.com/hu/allasok/kulso/741105) – Alstom Hungary Kft. – Matranovak · **78**
 
 ## Mélykút (1)
 

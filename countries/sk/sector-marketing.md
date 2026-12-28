@@ -610,9 +610,9 @@ Haszno Score: **78**/100
 
 ## Dexfinity (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Interim CMO · povedieš marketing e-shopov s obratom 1 až 5 mil. €](https://haszno.com/hu/allasok/kulso/635847) – Bratislava Metropolitan Area · remote · **67**
+- [Interim CMO · povedieš marketing e-shopov s obratom 1 až 5 mil. €](https://haszno.com/hu/allasok/kulso/635847) – Bratislava Metropolitan Area · remote · **62**
 
 ## DHL Group (1)
 
@@ -681,9 +681,9 @@ Haszno Score: **75**/100
 
 ## dunnhumby (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **76**
+- [Media Planning Associate](https://haszno.com/hu/allasok/kulso/635849) – Bratislava · **71**
 
 ## DYNAMIK HOLDING, a.s. (2)
 
@@ -777,9 +777,9 @@ Haszno Score: **67**/100
 
 ## ESET, spol. s r.o. (5)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
-- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **76**
+- [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/653355) – Bratislava · **71**
 - [Experienced UX Designer (m/f/n)](https://haszno.com/hu/allasok/kulso/608895) – Bratislava · **64**
 - [Senior Customer Journey &amp; Marketing Automation Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/567135) – Bratislava · **62**
 - [Total Rewards and Organizational Design Specialist (m/f/n)](https://haszno.com/hu/allasok/kulso/546745) – Bratislava · **62**

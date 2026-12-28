@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,619 open jobs · 1,091 companies · Haszno Score 77/100 · 🆕 25 new in 24 h
+4,623 open jobs · 1,095 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -896,9 +896,9 @@ Haszno Score: **74**/100
 
 ## Smartkarma (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Independent Quantitative Analyst](https://haszno.com/hu/allasok/kulso/647897) – United Kingdom · **70**
+- [Independent Quantitative Analyst](https://haszno.com/hu/allasok/kulso/647897) – United Kingdom · **65**
 
 ## Smartsearch Recruitment (1)
 
@@ -1106,6 +1106,12 @@ Haszno Score: **69**/100
 Haszno Score: **67**/100
 
 - [Bar Team Member Bar Team Member](https://haszno.com/hu/allasok/kulso/553530) – Crowborough · **67**
+
+## StorMagic (1)
+
+Haszno Score: **75**/100
+
+- [Global Head of Sales Engineering](https://haszno.com/hu/allasok/kulso/752312) – United Kingdom · **75** · 🆕
 
 ## STORMX RECRUITMENT LIMITED (3)
 

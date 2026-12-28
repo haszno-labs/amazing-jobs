@@ -1,8 +1,12 @@
 # Žilina · Slovakia – Szlovákia
 
-257 open jobs · 154 companies · Haszno Score 71/100
+258 open jobs · 155 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Siemens – Žilina · remote · **80** · 🆕
 
 ## 3 Energy SK, s.r.o. (3)
 
@@ -761,6 +765,12 @@ Haszno Score: **67**/100
 Haszno Score: **73**/100
 
 - [Zubný lekár/lekárka](https://haszno.com/hu/allasok/kulso/592724) – Aupark Žilina, Veľká Okružná, Žilina · **73**
+
+## Siemens (1)
+
+Haszno Score: **80**/100
+
+- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Žilina · remote · **80** · 🆕
 
 ## Siemens Slovensko (18)
 

@@ -1,12 +1,14 @@
 # Philippines – Fülöp-szigetek
 
-171 open jobs · 100 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+168 open jobs · 97 companies · Haszno Score 72/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
-- [E-commerce Digital Marketing Associate](https://haszno.com/hu/allasok/kulso/747588) – Boomering Inc – Philippines · **78** · 🆕
+- [Senior Commercial Estimator](https://haszno.com/hu/allasok/kulso/752236) – Boomering Inc – Philippines · **81** · 🆕
+- [Support Analyst](https://haszno.com/hu/allasok/kulso/752320) – Voyager Internet – Philippines · **70** · 🆕
+- [E-commerce Digital Marketing Associate](https://haszno.com/hu/allasok/kulso/747588) – Boomering Inc – Philippines · **81** · 🆕
 - [HR Generalist (US experience required)](https://haszno.com/hu/allasok/kulso/747673) – Remote Raven – Philippines · **75** · 🆕
 - [Supply Chain and International Procurement Specialist - Full-Time Remote](https://haszno.com/hu/allasok/kulso/747708) – Cube Care – Philippines · **77** · 🆕
 - [B2B Sales Representative - Full Remote](https://haszno.com/hu/allasok/kulso/747711) – Cube Care – Philippines · **77** · 🆕
@@ -55,12 +57,6 @@ Haszno Score: **73**/100
 
 - [Inside Sales Manager](https://haszno.com/hu/allasok/kulso/680092) – Philippines · **73**
 
-## Arboreal Management (1)
-
-Haszno Score: **65**/100
-
-- [Accounting Manager — AI &amp; Automation](https://haszno.com/hu/allasok/kulso/500739) – Philippines · **65**
-
 ## Argos Multilingual (1)
 
 Haszno Score: **70**/100
@@ -107,11 +103,12 @@ Haszno Score: **65**/100
 
 - [Appointment Setter (Construction &amp; Home Improvement)](https://haszno.com/hu/allasok/kulso/609510) – Philippines · **65**
 
-## Boomering Inc (1)
+## Boomering Inc (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [E-commerce Digital Marketing Associate](https://haszno.com/hu/allasok/kulso/747588) – Philippines · **78** · 🆕
+- [Senior Commercial Estimator](https://haszno.com/hu/allasok/kulso/752236) – Philippines · **81** · 🆕
+- [E-commerce Digital Marketing Associate](https://haszno.com/hu/allasok/kulso/747588) – Philippines · **81** · 🆕
 
 ## C9 Staff (1)
 
@@ -209,11 +206,11 @@ Haszno Score: **73**/100
 
 ## Evernest (3)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652669) – Philippines · **75**
-- [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652658) – Philippines · **75**
-- [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652645) – Philippines · **75**
+- [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652669) – Philippines · **70**
+- [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652658) – Philippines · **70**
+- [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652645) – Philippines · **70**
 
 ## Exclusive Movers Removals &amp;\#038; Storage (1)
 
@@ -246,12 +243,6 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [Product Specialist](https://haszno.com/hu/allasok/kulso/631237) – Philippines · **75**
-
-## Foundever (1)
-
-Haszno Score: **73**/100
-
-- [CX Enablement Specialist (Remote, Any Location, PH)](https://haszno.com/hu/allasok/kulso/500770) – Philippines · **73**
 
 ## Foundry for Good (7)
 
@@ -382,12 +373,6 @@ Haszno Score: **73**/100
 
 - [Production Designer](https://haszno.com/hu/allasok/kulso/529743) – Philippines · **73**
 
-## Netziah (1)
-
-Haszno Score: **65**/100
-
-- [Junior Video Editor (Remote – Philippines)](https://haszno.com/hu/allasok/kulso/500896) – Philippines · **65**
-
 ## Offshore 247 Pty Ltd (1)
 
 Haszno Score: **78**/100
@@ -417,12 +402,6 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Philippines · **65**
-
-## Pacvue (1)
-
-Haszno Score: **65**/100
-
-- [Accounts Receivable Specialist](https://haszno.com/hu/allasok/kulso/500818) – Philippines · **65**
 
 ## PLACE (3)
 
@@ -465,9 +444,9 @@ Haszno Score: **67**/100
 
 ## RecruitNest Consulting (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [IAM Tester](https://haszno.com/hu/allasok/kulso/652728) – Philippines · **70**
+- [IAM Tester](https://haszno.com/hu/allasok/kulso/652728) – Philippines · **65**
 
 ## Remote Raven (2)
 
@@ -497,19 +476,18 @@ Haszno Score: **40**/100
 
 - [Data Lead](https://haszno.com/hu/allasok/kulso/537548) – Philippines · remote · **40**
 
-## Satellite Office (9)
+## Satellite Office (8)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Project Manager - Sales Operations &amp; Fulfillment](https://haszno.com/hu/allasok/kulso/652718) – Philippines · **77**
-- [Vendor Coordinator, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/652687) – Philippines · **77**
-- [Dispatcher, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/647853) – Philippines · **77**
+- [Project Manager - Sales Operations &amp; Fulfillment](https://haszno.com/hu/allasok/kulso/652718) – Philippines · **72**
+- [Vendor Coordinator, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/652687) – Philippines · **72**
+- [Dispatcher, Facilities Maintenance (WFH)](https://haszno.com/hu/allasok/kulso/647853) – Philippines · **72**
 - [L1 Service Desk Agent](https://haszno.com/hu/allasok/kulso/551546) – Philippines · **70**
 - [Client Payments and Reconciliation Coordinator](https://haszno.com/hu/allasok/kulso/538108) – Philippines · **70**
 - [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/521355) – Philippines · **70**
 - [Accounts Officer (Australian Workwear and Safety Franchise Group)](https://haszno.com/hu/allasok/kulso/517238) – Philippines · **70**
 - [Midweight Graphic Designer and Photo Retoucher (WFH)](https://haszno.com/hu/allasok/kulso/517138) – Philippines · **70**
-- [\[InfoTrust\] L2 SOC Analyst](https://haszno.com/hu/allasok/kulso/500899) – Philippines · **70**
 
 ## Scale Virtually (1)
 
@@ -538,9 +516,9 @@ Haszno Score: **70**/100
 
 ## Snapscale (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Customer Service Representative (Spanish Bilingual) - Remote](https://haszno.com/hu/allasok/kulso/647888) – Philippines · **70**
+- [Customer Service Representative (Spanish Bilingual) - Remote](https://haszno.com/hu/allasok/kulso/647888) – Philippines · **65**
 
 ## Sonic Electronix (1)
 
@@ -645,9 +623,9 @@ Haszno Score: **79**/100
 
 ## Vector Outsourcing Solutions Phils. Inc. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Medical Billing Manager \| Work from Home](https://haszno.com/hu/allasok/kulso/647845) – Philippines · **78**
+- [Medical Billing Manager \| Work from Home](https://haszno.com/hu/allasok/kulso/647845) – Philippines · **73**
 
 ## VENZA (1)
 
@@ -660,6 +638,12 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [Client Services Representative - Philippines](https://haszno.com/hu/allasok/kulso/622362) – Philippines · **65**
+
+## Voyager Internet (1)
+
+Haszno Score: **70**/100
+
+- [Support Analyst](https://haszno.com/hu/allasok/kulso/752320) – Philippines · **70** · 🆕
 
 ## Who Gives A Crap (3)
 

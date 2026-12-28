@@ -1,17 +1,14 @@
 # Mexico – Mexikó
 
-149 open jobs · 98 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+148 open jobs · 97 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Welo Global – Mexico · **80** · 🆕
 - [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Pactiv Evergreen – Mexico · **70** · 🆕
 - [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – MaxiSend – Mexico · **73** · 🆕
-- [Remote Release Train Engineer (Mexico, MEX, MX)](https://haszno.com/hu/allasok/kulso/738397) – NTT DATA – Mexico · **77** · 🆕
-- [Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/737375) – Dropbox – Mexico · remote · **80** · 🆕
-- [Account Manager (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/737376) – Housecall Pro – Mexico · remote · **76** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -170,7 +167,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/737375) – Mexico · remote · **80** · 🆕
+- [Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/737375) – Mexico · remote · **80**
 - [Application Security Engineer](https://haszno.com/hu/allasok/kulso/525143) – Mexico · remote · **73**
 
 ## DYOPATH (1)
@@ -193,13 +190,13 @@ Haszno Score: **75**/100
 
 ## Evernest (5)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652662) – Mexico · **75**
-- [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652654) – Mexico · **75**
-- [Director of Property Accounting](https://haszno.com/hu/allasok/kulso/652651) – Mexico · **75**
-- [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652648) – Mexico · **75**
-- [ITM Turn Coordinator](https://haszno.com/hu/allasok/kulso/652641) – Mexico · **75**
+- [Assistant Property Manager](https://haszno.com/hu/allasok/kulso/652662) – Mexico · **70**
+- [ITM Resident Services Coordinator](https://haszno.com/hu/allasok/kulso/652654) – Mexico · **70**
+- [Director of Property Accounting](https://haszno.com/hu/allasok/kulso/652651) – Mexico · **70**
+- [Institutional Property Services Coordinator](https://haszno.com/hu/allasok/kulso/652648) – Mexico · **70**
+- [ITM Turn Coordinator](https://haszno.com/hu/allasok/kulso/652641) – Mexico · **70**
 
 ## Five9 (1)
 
@@ -253,7 +250,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Account Manager (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/737376) – Mexico · remote · **76** · 🆕
+- [Account Manager (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/737376) – Mexico · remote · **76**
 - [Onboarding Specialist (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/684025) – Mexico · remote · **78**
 
 ## Hyre (1)
@@ -264,9 +261,9 @@ Haszno Score: **75**/100
 
 ## ICON (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – Mexico · **77**
+- [Clinical Trial Supply Manager](https://haszno.com/hu/allasok/kulso/652708) – Mexico · **72**
 
 ## Illumina (1)
 
@@ -350,7 +347,7 @@ Haszno Score: **72**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707520) – Mexico · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593045) – Mexico · **72**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mexico · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mexico · **70**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573400) – Mexico · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573383) – Mexico · **70**
 
@@ -372,7 +369,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Remote Release Train Engineer (Mexico, MEX, MX)](https://haszno.com/hu/allasok/kulso/738397) – Mexico · **77** · 🆕
+- [Remote Release Train Engineer (Mexico, MEX, MX)](https://haszno.com/hu/allasok/kulso/738397) – Mexico · **77**
 
 ## Onebeat (1)
 
@@ -401,9 +398,9 @@ Haszno Score: **78**/100
 
 ## Peek (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Dev Sec Ops Engineer](https://haszno.com/hu/allasok/kulso/598416) – Mexico · **65**
+- [Dev Sec Ops Engineer](https://haszno.com/hu/allasok/kulso/598416) – Mexico · **68**
 
 ## Perle (1)
 
@@ -435,12 +432,6 @@ Haszno Score: **73**/100
 Haszno Score: **65**/100
 
 - [Ejecutivo PYME](https://haszno.com/hu/allasok/kulso/647979) – Mexico · **65**
-
-## Remote People (1)
-
-Haszno Score: **73**/100
-
-- [Payroll Specialist Mexico](https://haszno.com/hu/allasok/kulso/500880) – Mexico · **73**
 
 ## Respond.io (1)
 
@@ -580,10 +571,10 @@ Haszno Score: **70**/100
 
 ## Virtual Construction Assistants (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Accounting Assistant (Construction) - Bilingual (Spanish and English)](https://haszno.com/hu/allasok/kulso/670972) – Mexico · **73**
-- [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Mexico · **73**
+- [Accounting Assistant (Construction)](https://haszno.com/hu/allasok/kulso/652693) – Mexico · **68**
 
 ## Volga Partners (1)
 

@@ -1,8 +1,13 @@
 # Switzerland – Svájc
 
-243 open jobs · 35 companies · Haszno Score 73/100
+244 open jobs · 35 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Zwei nebenamtliche Richter/innen mit Hauptsprache Deutsch (Mobil und Homeoffice,](https://haszno.com/hu/allasok/kulso/752275) – Bundesamt für Bauten und Logistik BBL – Switzerland · **73** · 🆕
+- [System-Architekt (Zollikofen, mobiles Arbeiten, CH)](https://haszno.com/hu/allasok/kulso/752274) – Bundesamt für Bauten und Logistik BBL – Switzerland · **73** · 🆕
 
 ## ABB (21)
 
@@ -61,6 +66,13 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Praktikant/In HR](https://haszno.com/hu/allasok/kulso/504907) – Switzerland · **73**
+
+## Bundesamt für Bauten und Logistik BBL (2)
+
+Haszno Score: **73**/100
+
+- [Zwei nebenamtliche Richter/innen mit Hauptsprache Deutsch (Mobil und Homeoffice,](https://haszno.com/hu/allasok/kulso/752275) – Switzerland · **73** · 🆕
+- [System-Architekt (Zollikofen, mobiles Arbeiten, CH)](https://haszno.com/hu/allasok/kulso/752274) – Switzerland · **73** · 🆕
 
 ## Cloudflare (1)
 
@@ -402,12 +414,6 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Senior Account Executive, Commercial Accounts](https://haszno.com/hu/allasok/kulso/504144) – Switzerland · remote · **73**
-
-## Volga Partners (1)
-
-Haszno Score: **70**/100
-
-- [French Language \| Legal Subject Matter Expert (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/500813) – Switzerland · **70**
 
 ## Workiva (1)
 

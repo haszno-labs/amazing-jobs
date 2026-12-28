@@ -1,11 +1,13 @@
 # Poland – Lengyelország
 
-670 open jobs · 92 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+669 open jobs · 92 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Senior BI Analyst](https://haszno.com/hu/allasok/kulso/752265) – Consilio LLC – Poland · **85** · 🆕
+- [Senior Python Developer](https://haszno.com/hu/allasok/kulso/752400) – CompatibL – Poland · **70** · 🆕
 - [INSURANCE - Project Manager/Business Analyst (Mid / Senior) – German Speaking](https://haszno.com/hu/allasok/kulso/747667) – Spyrosoft Ltd – Poland · **88** · 🆕
 - [Integration Support Engineer (Azure)](https://haszno.com/hu/allasok/kulso/747672) – Spyrosoft Ltd – Poland · **88** · 🆕
 - [Senior Business Analyst with manufacturing/production experience](https://haszno.com/hu/allasok/kulso/747671) – Spyrosoft Ltd – Poland · **88** · 🆕
@@ -21,7 +23,7 @@ Haszno Score: **70**/100
 
 - [Data Scientist / AI Engineer](https://haszno.com/hu/allasok/kulso/747773) – Poland · **70** · 🆕
 
-## Akamai Technologies (21)
+## Akamai Technologies (20)
 
 Haszno Score: **70**/100
 
@@ -45,7 +47,6 @@ Haszno Score: **70**/100
 - [Senior Architect (Security) - Remote - Poland](https://haszno.com/hu/allasok/kulso/573480) – Poland · **70**
 - [Engineering Manager - Remote - Poland](https://haszno.com/hu/allasok/kulso/573466) – Poland · **70**
 - [Network Engineer II - Remote/Poland](https://haszno.com/hu/allasok/kulso/573429) – Poland · **70**
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/500805) – Poland · **70**
 
 ## Alimentiv (2)
 
@@ -142,12 +143,6 @@ Haszno Score: **68**/100
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/551524) – Poland · **68**
 - [Principal Security Engineer](https://haszno.com/hu/allasok/kulso/533861) – Poland · **68**
 
-## BeiGene (1)
-
-Haszno Score: **70**/100
-
-- [Senior Analyst, Threat &amp; Exposure Management](https://haszno.com/hu/allasok/kulso/500801) – Poland · **70**
-
 ## BJAK (1)
 
 Haszno Score: **76**/100
@@ -203,6 +198,18 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Security Engineering Lead](https://haszno.com/hu/allasok/kulso/533912) – Poland · **68**
+
+## CompatibL (1)
+
+Haszno Score: **70**/100
+
+- [Senior Python Developer](https://haszno.com/hu/allasok/kulso/752400) – Poland · **70** · 🆕
+
+## Consilio LLC (1)
+
+Haszno Score: **85**/100
+
+- [Senior BI Analyst](https://haszno.com/hu/allasok/kulso/752265) – Poland · **85** · 🆕
 
 ## ContactLink Solutions (1)
 
@@ -320,12 +327,6 @@ Haszno Score: **79**/100
 Haszno Score: **73**/100
 
 - [Software Engineer II - Poland](https://haszno.com/hu/allasok/kulso/516737) – Poland · remote · **73**
-
-## ICON (1)
-
-Haszno Score: **70**/100
-
-- [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/500849) – Poland · **70**
 
 ## Infotree Global Solutions (1)
 

@@ -143,10 +143,10 @@ Haszno Score: **66**/100
 
 ## Covestro (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **67**
-- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **69**
+- [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **67**
 
 ## Covestro (Slovakia) Services s. r. o. (3)
 

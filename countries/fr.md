@@ -1,16 +1,15 @@
 # France – Franciaország
 
-708 open jobs · 88 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+707 open jobs · 87 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Stage - Assistant(e) Chargé de recrutement &amp; projets rh…](https://haszno.com/hu/allasok/kulso/745733) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage - Assistant(e) Amélioration Continue Transports &amp;…](https://haszno.com/hu/allasok/kulso/745734) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – Samsara – France · **77** · 🆕
 - [Technical Sales Specialist (Electrical Market)](https://haszno.com/hu/allasok/kulso/741795) – Ajax Systems – France · remote · **82** · 🆕
-- [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – Ping Identity – France · remote · **82** · 🆕
 
 ## Accenture France (1)
 
@@ -95,12 +94,6 @@ Haszno Score: **71**/100
 Haszno Score: **78**/100
 
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/737189) – France · remote · **78**
-
-## ALTEN (1)
-
-Haszno Score: **68**/100
-
-- [Product Owner Data (H/F)](https://haszno.com/hu/allasok/kulso/500924) – France · **68**
 
 ## ASI ® (1)
 
@@ -295,6 +288,12 @@ Haszno Score: **74**/100
 Haszno Score: **65**/100
 
 - [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – France · **65**
+
+## Groupe SII (1)
+
+Haszno Score: **69**/100
+
+- [Forward Deployed AI Engineer (FDE)](https://haszno.com/hu/allasok/kulso/752425) – Aix-en-Provence, Provence-Alpes-Côte d'Azur, France · **69**
 
 ## Harmattan AI (1)
 
@@ -926,17 +925,11 @@ Haszno Score: **66**/100
 
 - [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **66**
 
-## Pigment (1)
-
-Haszno Score: **73**/100
-
-- [Talent Acquisition Manager GTM](https://haszno.com/hu/allasok/kulso/500809) – France · **73**
-
 ## Ping Identity (1)
 
 Haszno Score: **82**/100
 
-- [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – France · remote · **82** · 🆕
+- [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – France · remote · **82**
 
 ## Q-Tech (1)
 

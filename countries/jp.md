@@ -81,10 +81,10 @@ Haszno Score: **73**/100
 
 ## FunkyCorp (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Localization Quality Controller - Korean - Project-based Freelance Position](https://haszno.com/hu/allasok/kulso/573522) – Japan · **71**
-- [Freelance English - Korean or Japanese - Korean Linguist](https://haszno.com/hu/allasok/kulso/573521) – Japan · **71**
+- [Localization Quality Controller - Korean - Project-based Freelance Position](https://haszno.com/hu/allasok/kulso/573522) – Japan · **73**
+- [Freelance English - Korean or Japanese - Korean Linguist](https://haszno.com/hu/allasok/kulso/573521) – Japan · **73**
 
 ## GitLab (4)
 

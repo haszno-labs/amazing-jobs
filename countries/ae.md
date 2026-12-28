@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-26 open jobs · 24 companies · Haszno Score 71/100
+27 open jobs · 25 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -71,6 +71,12 @@ Haszno Score: **71**/100
 Haszno Score: **69**/100
 
 - [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **69**
+
+## Elite HR Consultancy (1)
+
+Haszno Score: **73**/100
+
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/752429) – Abu Dhabi Emirate, United Arab Emirates · **73**
 
 ## Emirates Airlines (1)
 

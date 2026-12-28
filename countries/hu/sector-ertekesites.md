@@ -1,12 +1,13 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-432 open jobs · 256 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+432 open jobs · 256 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Telesales munkatárs](https://haszno.com/hu/allasok/kulso/750231) – Culligan Hungary Kft. – Hungary · **75** · 🆕
+- [Senior Python Engineer – AI Agents for B2B Sales](https://haszno.com/hu/allasok/kulso/752319) – enmit – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **73** · 🆕
 - [Revenue Accountant](https://haszno.com/hu/allasok/kulso/750221) – Msci Kft. – Hungary · **77** · 🆕
 - [Head of Subscription Revenue](https://haszno.com/hu/allasok/kulso/750222) – Msci Kft. – Hungary · **77** · 🆕
 - [VP of Sales — Hungary](https://haszno.com/hu/allasok/kulso/750157) – Cheppers Szolgáltató Zrt. – Hungary · **73** · 🆕
@@ -381,9 +382,9 @@ Haszno Score: **87**/100
 
 ## Delta Group Nyrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Pre-Sales Mérnök – Szolgáltatás Értékesítés](https://haszno.com/hu/allasok/kulso/653407) – Budapest · **81**
+- [Pre-Sales Mérnök – Szolgáltatás Értékesítés](https://haszno.com/hu/allasok/kulso/653407) – Budapest · **76**
 
 ## Devop.One (1)
 
@@ -487,6 +488,12 @@ Haszno Score: **73**/100
 Haszno Score: **86**/100
 
 - [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **86**
+
+## enmit (1)
+
+Haszno Score: **73**/100
+
+- [Senior Python Engineer – AI Agents for B2B Sales](https://haszno.com/hu/allasok/kulso/752319) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **73** · 🆕
 
 ## Envirotis Holding Zrt. (1)
 
@@ -1301,12 +1308,6 @@ Haszno Score: **69**/100
 Haszno Score: **77**/100
 
 - [Future Key Account Manager Program](https://haszno.com/hu/allasok/kulso/743666) – Budapest · **77**
-
-## Prodiák Iskolaszövetkezet (1)
-
-Haszno Score: **67**/100
-
-- [Hosszú távú bolti kisegítés a Premier Outletben](https://haszno.com/hu/allasok/kulso/500509) – Hungary · **67**
 
 ## Profession Hu Kft. (1)
 

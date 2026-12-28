@@ -1,6 +1,6 @@
 # Lithuania – Litvánia
 
-7 open jobs · 7 companies · Haszno Score 70/100
+6 open jobs · 6 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -9,12 +9,6 @@
 Haszno Score: **75**/100
 
 - [Partner Technology Strategist – AI &amp; Azure (junior)](https://haszno.com/hu/allasok/kulso/662015) – Lithuania · **75**
-
-## Eldorado.gg (1)
-
-Haszno Score: **65**/100
-
-- [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/500869) – Lithuania · **65**
 
 ## EverAI (1)
 

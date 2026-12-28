@@ -508,7 +508,7 @@ Haszno Score: **84**/100
 
 ## Bkk Zrt. (9)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Senior HR generalista](https://haszno.com/hu/allasok/kulso/660431) – Budapest · **82**
 - [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/660419) – Budapest · **80**
@@ -516,8 +516,8 @@ Haszno Score: **78**/100
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/640322) – Budapest · **78**
 - [Közlekedésszakmai kapcsolatokért felelős vezető](https://haszno.com/hu/allasok/kulso/593757) – Budapest · **80**
 - [Jegyellenőr, Metró Jegyellenőr](https://haszno.com/hu/allasok/kulso/593751) – Budapest · **82**
-- [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **80**
-- [Várostérségi tájékoztatási koordinátor](https://haszno.com/hu/allasok/kulso/585207) – Budapest · **76**
+- [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **75**
+- [Várostérségi tájékoztatási koordinátor](https://haszno.com/hu/allasok/kulso/585207) – Budapest · **71**
 - [Portfólió koordinátor](https://haszno.com/hu/allasok/kulso/525346) – Budapest · **71**
 
 ## Bkm Budapesti Kozmuvek Nonprofit Zartkoruen Mukodo Reszvenytarsasag (2)
@@ -1159,9 +1159,9 @@ Haszno Score: **84**/100
 
 ## Delta Group Nyrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Pre-Sales Mérnök – Szolgáltatás Értékesítés](https://haszno.com/hu/allasok/kulso/653407) – Budapest · **81**
+- [Pre-Sales Mérnök – Szolgáltatás Értékesítés](https://haszno.com/hu/allasok/kulso/653407) – Budapest · **76**
 
 ## DEPT® (35)
 
@@ -3372,9 +3372,9 @@ Haszno Score: **84**/100
 
 ## MONTANA Tudásmenedzsment Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [IT Szerviz mérnök / Szerviztechnikus](https://haszno.com/hu/allasok/kulso/614889) – Budapest · **85**
+- [IT Szerviz mérnök / Szerviztechnikus](https://haszno.com/hu/allasok/kulso/614889) – Budapest · **80**
 
 ## Mozgássérültek Budapesti Egyesülete / Budapest Association of People with Disabilities (1)
 
@@ -4280,9 +4280,9 @@ Haszno Score: **79**/100
 
 ## Siemens (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Software Tester - ZSI127](https://haszno.com/hu/allasok/kulso/646008) – Budapest · **78**
+- [Software Tester - ZSI127](https://haszno.com/hu/allasok/kulso/646008) – Budapest · **80**
 
 ## Siemens Healthineers (1)
 
@@ -4909,9 +4909,9 @@ Haszno Score: **75**/100
 
 ## Vajda Papír Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Fuvarszervező](https://haszno.com/hu/allasok/kulso/585205) – Budapest · **83**
+- [Fuvarszervező](https://haszno.com/hu/allasok/kulso/585205) – Budapest · **78**
 
 ## Vakok Allami Intezete (3)
 

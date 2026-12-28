@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-240 open jobs · 167 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+239 open jobs · 166 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -128,12 +128,6 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Senior beruházási mérnök](https://haszno.com/hu/allasok/kulso/694404) – Budapest · **71**
-
-## BYD Hungary (1)
-
-Haszno Score: **56**/100
-
-- [Termékminőségi mérnök (Product Quality Engineer)](https://haszno.com/hu/allasok/kulso/500500) – Hungary · **56**
 
 ## Canonical (1)
 

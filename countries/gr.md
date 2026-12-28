@@ -108,6 +108,6 @@ Haszno Score: **73**/100
 
 ## Μητροπολιτικό Κολλέγιο (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Dissertation Supervisors \| Επόπτες Πτυχιακών και Διπλωματικών Εργασιών](https://haszno.com/hu/allasok/kulso/652650) – Greece · **70**
+- [Dissertation Supervisors \| Επόπτες Πτυχιακών και Διπλωματικών Εργασιών](https://haszno.com/hu/allasok/kulso/652650) – Greece · **65**

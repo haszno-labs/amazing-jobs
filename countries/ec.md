@@ -30,11 +30,11 @@ Haszno Score: **68**/100
 
 ## Mindrift (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738449) – Ecuador · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697261) – Ecuador · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582891) – Ecuador · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582891) – Ecuador · **70**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582838) – Ecuador · **72**
 
 ## Rebootmonkey (1)

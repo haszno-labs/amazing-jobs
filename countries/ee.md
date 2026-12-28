@@ -258,9 +258,9 @@ Haszno Score: **46**/100
 
 ## CapsLock (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Finance Director](https://haszno.com/hu/allasok/kulso/647883) – Estonia · **80**
+- [Finance Director](https://haszno.com/hu/allasok/kulso/647883) – Estonia · **75**
 
 ## Centalion Estonia AS (1)
 
@@ -1297,11 +1297,11 @@ Haszno Score: **69**/100
 
 ## Mindrift (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738474) – Estonia · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738345) – Estonia · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582895) – Estonia · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582895) – Estonia · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582830) – Estonia · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569192) – Estonia · **70**
 

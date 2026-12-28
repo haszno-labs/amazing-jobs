@@ -1,14 +1,13 @@
 # Serbia – Szerbia
 
-1,872 open jobs · 1,134 companies · Haszno Score 59/100 · 🆕 3 new in 24 h
+1,870 open jobs · 1,133 companies · Haszno Score 59/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Finance Officer](https://haszno.com/hu/allasok/kulso/750342) – Ogranak Etihad Airways – Beograd · **59** · 🆕
 - [IQOS prodajni savetnik](https://haszno.com/hu/allasok/kulso/750341) – Adecco Outsourcing d.o.o. – Ada · **66** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738414) – Mindrift – Serbia · **77** · 🆕
 
 ## 3M STR (1)
 
@@ -1350,9 +1349,9 @@ Haszno Score: **62**/100
 
 ## CloudLinux (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Unified Support Engineer (remote work)](https://haszno.com/hu/allasok/kulso/582881) – Serbia · **65**
+- [Unified Support Engineer (remote work)](https://haszno.com/hu/allasok/kulso/582881) – Serbia · **63**
 
 ## Coca-Cola HBC (4)
 
@@ -4089,7 +4088,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **74**/100
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738414) – Serbia · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738414) – Serbia · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/593049) – Serbia · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582833) – Serbia · **72**
 
@@ -6558,13 +6557,12 @@ Haszno Score: **57**/100
 
 - [Bravar - zavarivač](https://haszno.com/hu/allasok/kulso/544778) – Alibunar · **57**
 
-## Syneos Health India Private Limited (3)
+## Syneos Health India Private Limited (2)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
 - [Patient Reimbursement Coordinator - Serbia](https://haszno.com/hu/allasok/kulso/662069) – Serbia · **88**
 - [Clinical Trial Manager II or Senior - Regional or Global - Serbia](https://haszno.com/hu/allasok/kulso/626915) – Serbia · **83**
-- [SSU &amp; Regulatory Coordinator (Contract Management Assistant) – Italian, Czech or](https://haszno.com/hu/allasok/kulso/500737) – Serbia · **81**
 
 ## SZ Student Novi Sad (5)
 
@@ -7285,12 +7283,6 @@ Haszno Score: **57**/100
 Haszno Score: **59**/100
 
 - [Vozač CE kategorije](https://haszno.com/hu/allasok/kulso/651701) – Ruma · **59**
-
-## Volga Partners (1)
-
-Haszno Score: **70**/100
-
-- [Russian Language \| Labor &amp; Payroll HR Compliance Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/500822) – Serbia · **70**
 
 ## Vukcars (1)
 

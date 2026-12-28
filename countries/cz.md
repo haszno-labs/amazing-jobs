@@ -1,16 +1,15 @@
 # Czechia – Csehország
 
-7,620 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+7,620 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Full-stack Developer (TypeScript/Node.JS) - Webcams](https://haszno.com/hu/allasok/kulso/736487) – Windy.com – Praha · **69** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738385) – Mindrift – Czechia · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738401) – Mindrift – Czechia · **77** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -2601,10 +2600,10 @@ Haszno Score: **54**/100
 
 ## Be a Future s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Kvalita není náhoda – hledáme Test QA Leada](https://haszno.com/hu/allasok/kulso/544138) – Praha · **75**
-- [Senior IT analytik](https://haszno.com/hu/allasok/kulso/542154) – Praha · **78**
+- [Senior IT analytik](https://haszno.com/hu/allasok/kulso/542154) – Praha · **75**
 
 ## Beach club Harcov - Liberec, z.s. (1)
 
@@ -9354,9 +9353,9 @@ Haszno Score: **67**/100
 
 ## Guardsix (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/543273) – Brno · **71**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/543273) – Brno · **68**
 
 ## Gulfo vetero s.r.o. (1)
 

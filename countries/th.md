@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-23 open jobs · 13 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+22 open jobs · 13 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,7 +8,7 @@
 
 - [Accounting Specialist - Thailand](https://haszno.com/hu/allasok/kulso/742027) – Cloudbeds – Thailand · remote · **76** · 🆕
 
-## BJAK (6)
+## BJAK (5)
 
 Haszno Score: **75**/100
 
@@ -17,7 +17,6 @@ Haszno Score: **75**/100
 - [Product Manager - AI Neobank App](https://haszno.com/hu/allasok/kulso/688770) – Thailand · remote · **76**
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/688768) – Thailand · remote · **76**
 - [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Thailand · remote · **71**
-- [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/500910) – Thailand · **73**
 
 ## Cartrack (2)
 

@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-286 open jobs · 177 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+284 open jobs · 175 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -146,9 +146,9 @@ Haszno Score: **90**/100
 
 ## Bosch Group (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/501433) – Hatvan, , Hungary · **64**
+- [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/501433) – Hatvan, , Hungary · **59**
 
 ## Boss Hungaria Kft. (1)
 
@@ -185,12 +185,6 @@ Haszno Score: **70**/100
 Haszno Score: **85**/100
 
 - [Operátor-gépkezelő (Extrakció)](https://haszno.com/hu/allasok/kulso/589197) – Martfu · **85**
-
-## BYD Hungary (1)
-
-Haszno Score: **56**/100
-
-- [Kimenő minőségellenőr (Outgoing Quality Control)](https://haszno.com/hu/allasok/kulso/500498) – Hungary · **56**
 
 ## Cabtec Kft. (2)
 
@@ -954,12 +948,6 @@ Haszno Score: **88**/100
 - [Operátor (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589195) – Lukacshaza · **88**
 - [Csomagoló / Vizuális ellenőr (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589194) – Lukacshaza · **88**
 
-## SERVIER (1)
-
-Haszno Score: **60**/100
-
-- [Szenior GDP minőségbiztosító (RP)](https://haszno.com/hu/allasok/kulso/474166) – Hungary · **60**
-
 ## Sharp Invest Kft. (1)
 
 Haszno Score: **81**/100
@@ -1166,9 +1154,9 @@ Haszno Score: **70**/100
 
 ## VT METAL KFT. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Technológus](https://haszno.com/hu/allasok/kulso/593783) – FE · **83**
+- [Technológus](https://haszno.com/hu/allasok/kulso/593783) – FE · **78**
 
 ## Warema Pt Hungary Kft. (1)
 

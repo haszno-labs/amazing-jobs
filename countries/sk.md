@@ -1,21 +1,21 @@
 # Slovakia – Szlovákia
 
-10,324 open jobs · 3,571 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
+10,331 open jobs · 3,572 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,323)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,318)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,448 | 8 |
+| [Bratislava](sk/city-bratislava.md) | 2,452 | 10 |
 | [Košice](sk/city-kosice.md) | 518 | 1 |
 | [Nitra](sk/city-nitra.md) | 354 |  |
 | [Trnava](sk/city-trnava.md) | 272 |  |
-| [Žilina](sk/city-zilina.md) | 257 |  |
+| [Žilina](sk/city-zilina.md) | 258 | 1 |
 | [Banská Bystrica](sk/city-banska-bystrica.md) | 183 |  |
 | [Prešov](sk/city-presov.md) | 182 |  |
 | [Trenčín](sk/city-trencin.md) | 148 |  |
@@ -24,7 +24,7 @@
 | [Petržalka](sk/city-petrzalka.md) | 128 |  |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 123 |  |
 | [Považská Bystrica](sk/city-povazska-bystrica.md) | 115 |  |
-| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 106 |  |
+| [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 107 |  |
 | [Zvolen](sk/city-zvolen.md) | 100 |  |
 | [Poprad](sk/city-poprad.md) | 99 |  |
 | [Piešťany](sk/city-piestany.md) | 98 |  |
@@ -67,9 +67,9 @@
 | [Devínska Nová Ves](sk/city-devinska-nova-ves.md) | 30 |  |
 | [Dúbravka](sk/city-dubravka.md) | 30 |  |
 | [Bardejov](sk/city-bardejov.md) | 29 |  |
+| [Lozorno](sk/city-lozorno.md) | 29 | 1 |
 | [Lučenec](sk/city-lucenec.md) | 29 |  |
 | [Skalica](sk/city-skalica.md) | 29 |  |
-| [Lozorno](sk/city-lozorno.md) | 28 |  |
 | [Vysoké Tatry](sk/city-vysoke-tatry.md) | 28 |  |
 | [Demänovská Dolina](sk/city-demanovska-dolina.md) | 27 |  |
 | [Veľký Meder](sk/city-velky-meder.md) | 27 |  |
@@ -111,17 +111,17 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 358 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,542 | 1 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,065 | 3 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,543 | 1 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,069 | 5 |
 | [Marketing](sk/sector-marketing.md) | 849 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 715 |  |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 531 | 1 |
 | [IT](sk/sector-it.md) | 527 | 2 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 475 | 2 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 476 | 3 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 463 |  |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 286 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 242 |  |
-| [Logistics – Logisztika](sk/sector-logisztika.md) | 142 |  |
+| [Logistics – Logisztika](sk/sector-logisztika.md) | 143 | 1 |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 123 |  |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 114 |  |
 | [AI – MI](sk/sector-ai.md) | 59 |  |
@@ -133,8 +133,12 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Legend – Bratislava · **76** · 🆕
+- [Supply Chain &amp; Packaging Engineer](https://haszno.com/hu/allasok/kulso/752015) – OPmobility – Lozorno · remote · **84** · 🆕
+- [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Siemens – Žilina · remote · **80** · 🆕
+- [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Dalux – Bratislava · **73** · 🆕
 - [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
 - [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
 - [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **82** · 🆕

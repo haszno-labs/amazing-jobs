@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-103 open jobs · 64 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+102 open jobs · 64 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [AI-Native Product Engineer](https://haszno.com/hu/allasok/kulso/752257) – Canibuild Au Pty Ltd – Australia · **81** · 🆕
 - [Radiologist - Remote Reporting](https://haszno.com/hu/allasok/kulso/747628) – I-MED Radiology – Australia · **70** · 🆕
 - [Minecraft Blockbuster Animator](https://haszno.com/hu/allasok/kulso/747770) – Spawnpoint Media – Australia · **70** · 🆕
 - [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Halter – Australia · remote · **78** · 🆕
@@ -102,6 +103,12 @@ Haszno Score: **76**/100
 
 - [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – Australia · remote · **76**
 
+## Canibuild Au Pty Ltd (1)
+
+Haszno Score: **81**/100
+
+- [AI-Native Product Engineer](https://haszno.com/hu/allasok/kulso/752257) – Australia · **81** · 🆕
+
 ## Chrysos Corporation (1)
 
 Haszno Score: **58**/100
@@ -113,12 +120,6 @@ Haszno Score: **58**/100
 Haszno Score: **68**/100
 
 - [Director, Professional Services](https://haszno.com/hu/allasok/kulso/529712) – Australia · **68**
-
-## Concentrix (1)
-
-Haszno Score: **70**/100
-
-- [Auslan Video Interpreter](https://haszno.com/hu/allasok/kulso/500774) – Australia · **70**
 
 ## Crowdstrike (1)
 
@@ -242,11 +243,10 @@ Haszno Score: **76**/100
 - [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Australia · remote · **78**
 - [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Australia · remote · **73**
 
-## Kasada (2)
+## Kasada (1)
 
 Haszno Score: **69**/100
 
-- [Automation Engineer](https://haszno.com/hu/allasok/kulso/500750) – Australia · **68**
 - [Automation Engineer](https://haszno.com/hu/allasok/kulso/491983) – Australia · remote · **69**
 
 ## Kinsta (2)
@@ -265,9 +265,9 @@ Haszno Score: **68**/100
 
 ## MedHealth (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Injury Management Specialist](https://haszno.com/hu/allasok/kulso/647866) – Australia · **70**
+- [Injury Management Specialist](https://haszno.com/hu/allasok/kulso/647866) – Australia · **65**
 
 ## Merit Medical Systems, Inc. (1)
 
@@ -289,16 +289,16 @@ Haszno Score: **80**/100
 
 ## Permhunt (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Lead IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/671128) – Australia · **73**
-- [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Australia · **73**
+- [Senior IT Support Engineer (Australia)](https://haszno.com/hu/allasok/kulso/652682) – Australia · **68**
 
 ## Pont3 Pty Ltd (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [HR Business Partner](https://haszno.com/hu/allasok/kulso/652683) – Australia · **78**
+- [HR Business Partner](https://haszno.com/hu/allasok/kulso/652683) – Australia · **73**
 
 ## Precision Medicine Group (1)
 
@@ -391,9 +391,9 @@ Haszno Score: **75**/100
 
 ## TeraRecon, Inc. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Regional Sales Manager, Australia](https://haszno.com/hu/allasok/kulso/652657) – Australia · **78**
+- [Regional Sales Manager, Australia](https://haszno.com/hu/allasok/kulso/652657) – Australia · **73**
 
 ## Thread Recruitment (1)
 
