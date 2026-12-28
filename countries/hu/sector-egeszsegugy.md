@@ -166,9 +166,9 @@ Haszno Score: **70**/100
 
 ## Cogstate (1)
 
-Haszno Score: **82**/100
+Haszno Score: **78**/100
 
-- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **82**
+- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **78**
 
 ## Delirest Magyarország Kft. (1)
 

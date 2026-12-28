@@ -52,11 +52,11 @@ Haszno Score: **73**/100
 
 ## Duvenbeck Immo Kft. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/450611) – Kecskemét · **76**
+- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/450611) – Kecskemét · **73**
 - [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/218915) – Kecskemét · **78**
-- [Termelési műszakvezető](https://haszno.com/hu/allasok/kulso/200232) – Kecskemét · **73**
+- [Termelési műszakvezető](https://haszno.com/hu/allasok/kulso/200232) – Kecskemét · **69**
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
@@ -222,6 +222,6 @@ Haszno Score: **83**/100
 
 ## WHC Diák Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Toborzási gyakornok (WHC022378)](https://haszno.com/hu/allasok/kulso/659331) – Kecskemét · **80**
+- [Toborzási gyakornok (WHC022378)](https://haszno.com/hu/allasok/kulso/659331) – Kecskemét · **75**

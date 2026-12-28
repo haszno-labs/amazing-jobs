@@ -2791,9 +2791,9 @@ Haszno Score: **72**/100
 
 ## Trimble (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/684440) – United States · **75**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/684440) – United States · **77**
 
 ## Trinity Contracting Company (1)
 

@@ -24,19 +24,19 @@ Haszno Score: **78**/100
 
 ## Lidl (5)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Területi értékesítési vezető - Közép- és Dél-Magyarország](https://haszno.com/hu/allasok/kulso/644095) – Kiskunfélegyháza · **82**
-- [Raktári adminisztrátor - Zöldség-gyümölcs terület (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/609027) – Kiskunfélegyháza · **82**
+- [Raktári adminisztrátor - Zöldség-gyümölcs terület (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/609027) – Kiskunfélegyháza · **77**
 - [Hűtőházi targoncavezető Kiskunfélegyháza (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575353) – Kiskunfélegyháza · **75**
 - [Raktári dolgozó - Hűtőházi áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575330) – Kiskunfélegyháza · **77**
 - [Raktári dolgozó - Zöldség-gyümölcs áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/522984) – Kiskunfélegyháza · **77**
 
 ## Lidl Magyarország (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Raktári adminisztrátor - Zöldség-gyümölcs terület - Kiskunfélegyháza](https://haszno.com/hu/allasok/kulso/589168) – Kiskunfélegyháza · **73**
+- [Raktári adminisztrátor - Zöldség-gyümölcs terület - Kiskunfélegyháza](https://haszno.com/hu/allasok/kulso/589168) – Kiskunfélegyháza · **71**
 
 ## McDonald's (1)
 

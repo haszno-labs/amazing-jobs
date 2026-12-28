@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,016 open jobs · 551 companies · Haszno Score 73/100 · 🆕 45 new in 24 h
+2,016 open jobs · 551 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
 
 - [REFERENT COMERT EXTERIOR](https://haszno.com/hu/allasok/kulso/758111) – SC INFOMED FLUIDS SRL – București · **77** · 🆕
 - [SOFER DISTRIBUTIE](https://haszno.com/hu/allasok/kulso/758112) – INFOMED FLUIDS SRL – București · **75** · 🆕
@@ -46,7 +46,7 @@
 - [Lead-Software-Engineer](https://haszno.com/hu/allasok/kulso/744361) – LSEG – București · **78** · 🆕
 - [Principal Network Test Engineer](https://haszno.com/hu/allasok/kulso/744362) – LSEG – București · **78** · 🆕
 - [Tech Lead (Supervizor productie)](https://haszno.com/hu/allasok/kulso/744363) – DRÄXLMAIER Group – Timișoara · **76** · 🆕
-- … 5 more, marked 🆕 in the company list (all parts)
+- … 4 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -629,7 +629,7 @@ Haszno Score: **71**/100
 Haszno Score: **73**/100
 
 - [Sef Agentie](https://haszno.com/hu/allasok/kulso/616235) – Timișoara · **69**
-- [Area Sales Manager (Buzau-Vrancea-Bacau) \@BT Direct IFN SA](https://haszno.com/hu/allasok/kulso/612432) – Bacău · **74**
+- [Area Sales Manager (Buzau-Vrancea-Bacau) \@BT Direct IFN SA](https://haszno.com/hu/allasok/kulso/612432) – Bacău · **72**
 - [Sef agentie](https://haszno.com/hu/allasok/kulso/608765) – Comănești (Bacău) · **74**
 - [Manager Relatii Clienti Agribusiness](https://haszno.com/hu/allasok/kulso/608711) – Galați (Galați) · **74**
 - [Analist Credite Corporate](https://haszno.com/hu/allasok/kulso/608096) – Craiova · **74**
@@ -784,9 +784,9 @@ Haszno Score: **81**/100
 
 ## C&amp;A COMPANY IMPEX SRL (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Expert achizitii](https://haszno.com/hu/allasok/kulso/612951) – București · **71**
+- [Expert achizitii](https://haszno.com/hu/allasok/kulso/612951) – București · **68**
 
 ## C&amp;M JELER SRL (1)
 
@@ -2414,7 +2414,7 @@ Haszno Score: **79**/100
 
 - [Billing Analyst with German language](https://haszno.com/hu/allasok/kulso/618554) – Cluj-Napoca · **79**
 - [Operator introducere, validare si prelucrare date cu Limba Spaniolă](https://haszno.com/hu/allasok/kulso/616219) – Cluj-Napoca · **75**
-- [Customer Excellence Representative with French](https://haszno.com/hu/allasok/kulso/612436) – Cluj-Napoca · **84**
+- [Customer Excellence Representative with French](https://haszno.com/hu/allasok/kulso/612436) – Cluj-Napoca · **82**
 
 ## Iuvare Academy (2)
 
@@ -2637,10 +2637,10 @@ Haszno Score: **67**/100
 
 ## Libra Internet Bank (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Manager Relatii cu Clientii IMM - Sucursala Timisoara](https://haszno.com/hu/allasok/kulso/633320) – Timișoara · **80**
-- [Reporting Specialist - Divizia Administrarea Riscurilor](https://haszno.com/hu/allasok/kulso/612950) – București · **78**
+- [Reporting Specialist - Divizia Administrarea Riscurilor](https://haszno.com/hu/allasok/kulso/612950) – București · **75**
 
 ## LIBRA INTERNET BANK SA (1)
 
@@ -2880,7 +2880,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **71**/100
 
-- [Reprezentant vanzari echipamente HoReCa](https://haszno.com/hu/allasok/kulso/744368) – București · **71** · 🆕
+- [Reprezentant vanzari echipamente HoReCa](https://haszno.com/hu/allasok/kulso/744368) – București · **71**
 
 ## MCC ESTATES CAPITAL S.R.L. (1)
 
@@ -2896,10 +2896,10 @@ Haszno Score: **57**/100
 
 ## MedLife (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Asistent medical - Medicina muncii - BA Glass](https://haszno.com/hu/allasok/kulso/618562) – București · **69**
-- [Account Manager MedLife Polisano - Sibiu](https://haszno.com/hu/allasok/kulso/612433) – Sibiu · **74**
+- [Account Manager MedLife Polisano - Sibiu](https://haszno.com/hu/allasok/kulso/612433) – Sibiu · **72**
 - [Asistent Medical Generalist - Clinicile MedLife](https://haszno.com/hu/allasok/kulso/556436) – București · **72**
 
 ## Mega Image (1)
@@ -3447,9 +3447,9 @@ Haszno Score: **64**/100
 
 ## PROFESSIONAL DENTIST SRL (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Patient Care \| Professional Dentist \| Clinică stomatologică Iaşi](https://haszno.com/hu/allasok/kulso/612356) – Iași (Iași) · **77**
+- [Patient Care \| Professional Dentist \| Clinică stomatologică Iaşi](https://haszno.com/hu/allasok/kulso/612356) – Iași (Iași) · **75**
 
 ## PROFI ROM FOOD SRL (2)
 
@@ -4633,9 +4633,9 @@ Haszno Score: **67**/100
 
 ## Vienna Insurance Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Senior Business Analyst \_ Digital Insurance](https://haszno.com/hu/allasok/kulso/612434) – București · **69**
+- [Senior Business Analyst \_ Digital Insurance](https://haszno.com/hu/allasok/kulso/612434) – București · **67**
 
 ## VIRTUAL IMOBILIARE S.R.L. (1)
 
@@ -4770,9 +4770,9 @@ Haszno Score: **64**/100
 
 ## XXXLutz Mobilier Militari (1)
 
-Haszno Score: **57**/100
+Haszno Score: **55**/100
 
-- [LUCRATORI DEPOZIT MILITARI , PALLADY, DRAGOMIRESTI](https://haszno.com/hu/allasok/kulso/612435) – București · **57**
+- [LUCRATORI DEPOZIT MILITARI , PALLADY, DRAGOMIRESTI](https://haszno.com/hu/allasok/kulso/612435) – București · **55**
 
 ## Yazaki (3)
 

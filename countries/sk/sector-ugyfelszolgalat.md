@@ -100,10 +100,10 @@ Haszno Score: **78**/100
 
 ## KLARSTEIN (Berlin Brands Group) (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Customer Support Agent for Czech Republic](https://haszno.com/hu/allasok/kulso/651038) – Remote work · **78**
-- [Customer Support for Czech Republic](https://haszno.com/hu/allasok/kulso/644012) – Bratislava · remote · **78**
+- [Customer Support for Czech Republic](https://haszno.com/hu/allasok/kulso/644012) – Bratislava · remote · **73**
 - [Customer Support Agent for Germany](https://haszno.com/hu/allasok/kulso/567031) – Remote work · **76**
 - [Customer Support Agent for France](https://haszno.com/hu/allasok/kulso/550095) – Remote work · **76**
 

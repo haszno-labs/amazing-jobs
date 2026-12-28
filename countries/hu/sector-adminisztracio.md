@@ -335,9 +335,9 @@ Haszno Score: **79**/100
 
 ## Debreceni Vizmu Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Mélyépítési előadó](https://haszno.com/hu/allasok/kulso/589128) – Debrecen · **83**
+- [Mélyépítési előadó](https://haszno.com/hu/allasok/kulso/589128) – Debrecen · **81**
 
 ## Delivery Hero (1)
 
@@ -673,9 +673,9 @@ Haszno Score: **69**/100
 
 ## Immobilia Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Irodai asszisztens / adminisztrátor](https://haszno.com/hu/allasok/kulso/589137) – Budapest · **78**
+- [Irodai asszisztens / adminisztrátor](https://haszno.com/hu/allasok/kulso/589137) – Budapest · **76**
 
 ## Indotek Group (2)
 
@@ -776,9 +776,9 @@ Haszno Score: **73**/100
 
 ## KÖRÖSLADÁNYI POLGÁRMESTERI HIVATAL (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [szociális ügyintéző](https://haszno.com/hu/allasok/kulso/644112) – Körösladány · **81**
+- [szociális ügyintéző](https://haszno.com/hu/allasok/kulso/644112) – Körösladány · **76**
 
 ## Közbeszerzési és Ellátási Főigazgatóság (2)
 
@@ -1226,9 +1226,9 @@ Haszno Score: **81**/100
 
 ## Reformatus Szeretetszolgalat (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/601404) – Budapest · **70**
+- [Gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/601404) – Budapest · **68**
 
 ## Rohlik Group (1)
 
@@ -1269,9 +1269,9 @@ Haszno Score: **73**/100
 
 ## Schneider Autohaz Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Szerviz asszisztens](https://haszno.com/hu/allasok/kulso/589070) – Nagykanizsa · **78**
+- [Szerviz asszisztens](https://haszno.com/hu/allasok/kulso/589070) – Nagykanizsa · **76**
 
 ## Schott Hungary Kft. (1)
 
@@ -1476,9 +1476,9 @@ Haszno Score: **83**/100
 
 ## VÖRÖSKŐ Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/644124) – Veszprém · **80**
+- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/644124) – Veszprém · **75**
 
 ## Waberer S International Nyrt. (1)
 
@@ -1488,9 +1488,9 @@ Haszno Score: **78**/100
 
 ## WHC Diák Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Toborzási gyakornok (WHC022378)](https://haszno.com/hu/allasok/kulso/659331) – Kecskemét · **80**
+- [Toborzási gyakornok (WHC022378)](https://haszno.com/hu/allasok/kulso/659331) – Kecskemét · **75**
 
 ## WHC Family (1)
 

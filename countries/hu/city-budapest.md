@@ -179,9 +179,9 @@ Haszno Score: **71**/100
 
 ## AGCO Corporation (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Receptionist](https://haszno.com/hu/allasok/kulso/644118) – Budapest · **76**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/644118) – Budapest · **71**
 - [Receptionist](https://haszno.com/hu/allasok/kulso/637745) – Budapest · **71**
 
 ## Agigent Zrt. (1)
@@ -204,9 +204,9 @@ Haszno Score: **76**/100
 
 ## ALDI (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [GBS CI Assistant\_I2D Finance](https://haszno.com/hu/allasok/kulso/659329) – Budapest · remote · **78**
+- [GBS CI Assistant\_I2D Finance](https://haszno.com/hu/allasok/kulso/659329) – Budapest · remote · **73**
 - [Bolti eladó (Budapest)](https://haszno.com/hu/allasok/kulso/592757) – Budapest · **77**
 
 ## Alfa Laval (1)
@@ -515,7 +515,7 @@ Haszno Score: **77**/100
 
 - [Senior HR generalista](https://haszno.com/hu/allasok/kulso/660431) – Budapest · **82**
 - [IT biztonsági architect](https://haszno.com/hu/allasok/kulso/660419) – Budapest · **80**
-- [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/659325) – Budapest · **76**
+- [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/659325) – Budapest · **71**
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/640322) – Budapest · **78**
 - [Közlekedésszakmai kapcsolatokért felelős vezető](https://haszno.com/hu/allasok/kulso/593757) – Budapest · **80**
 - [Jegyellenőr, Metró Jegyellenőr](https://haszno.com/hu/allasok/kulso/593751) – Budapest · **82**
@@ -555,11 +555,11 @@ Haszno Score: **76**/100
 
 ## Bluprintx (3)
 
-Haszno Score: **87**/100
+Haszno Score: **85**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/658132) – Budapest, Hungary · **85**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/658132) – Budapest, Hungary · **82**
 - [Adobe Workfront &amp; Workfront Fusion Contractor](https://haszno.com/hu/allasok/kulso/658131) – Budapest, Hungary · remote · **95**
-- [Senior Data Engineer, Customer &amp; Data](https://haszno.com/hu/allasok/kulso/658130) – Budapest, Hungary · remote · **81**
+- [Senior Data Engineer, Customer &amp; Data](https://haszno.com/hu/allasok/kulso/658130) – Budapest, Hungary · remote · **78**
 
 ## Bmd Rendszerhaz Kft. (1)
 
@@ -2219,9 +2219,9 @@ Haszno Score: **70**/100
 
 ## Helloparks Partnership C V Magyarországi Fióktelepe (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Development Analyst](https://haszno.com/hu/allasok/kulso/589037) – Budapest · **83**
+- [Development Analyst](https://haszno.com/hu/allasok/kulso/589037) – Budapest · **81**
 
 ## Helpers Finance Kft. (1)
 
@@ -2386,9 +2386,9 @@ Haszno Score: **77**/100
 
 ## Ik Hotels Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Restaurant &amp; Bar Manager](https://haszno.com/hu/allasok/kulso/601431) – Budapest · **78**
+- [Restaurant &amp; Bar Manager](https://haszno.com/hu/allasok/kulso/601431) – Budapest · **76**
 
 ## IKEA (1)
 
@@ -2416,9 +2416,9 @@ Haszno Score: **79**/100
 
 ## Immobilia Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Irodai asszisztens / adminisztrátor](https://haszno.com/hu/allasok/kulso/589137) – Budapest · **78**
+- [Irodai asszisztens / adminisztrátor](https://haszno.com/hu/allasok/kulso/589137) – Budapest · **76**
 
 ## Indotek Group (3)
 
@@ -3083,9 +3083,9 @@ Haszno Score: **75**/100
 
 ## Marriott International (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Barista](https://haszno.com/hu/allasok/kulso/659324) – Budapest · remote · **81**
+- [Barista](https://haszno.com/hu/allasok/kulso/659324) – Budapest · remote · **76**
 
 ## Marshmallow (4)
 
@@ -3119,9 +3119,9 @@ Haszno Score: **83**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (6)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
-- [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **90**
+- [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **85**
 - [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **87**
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **85**
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/575348) – Budapest · **85**
@@ -3142,9 +3142,9 @@ Haszno Score: **85**/100
 
 ## Mav Szemelyszallitasi Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [HÉV járművezető tanuló](https://haszno.com/hu/allasok/kulso/589069) – Budapest · **73**
+- [HÉV járművezető tanuló](https://haszno.com/hu/allasok/kulso/589069) – Budapest · **71**
 
 ## Mav Szolgáltató Központ Zrt. (8)
 
@@ -3784,7 +3784,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **79**/100
 
-- [éttermi dolgozó (wok-előkészítő) - ALLEE](https://haszno.com/hu/allasok/kulso/589068) – Budapest · **80**
+- [éttermi dolgozó (wok-előkészítő) - ALLEE](https://haszno.com/hu/allasok/kulso/589068) – Budapest · **78**
 - [éttermi dolgozó (wok-előkészítő) Buda](https://haszno.com/hu/allasok/kulso/532415) – Budapest · **83**
 - [Étteremvezető-helyettes - Budapest](https://haszno.com/hu/allasok/kulso/434331) – Budapest · **75**
 
@@ -3802,15 +3802,15 @@ Haszno Score: **73**/100
 
 ## Parizsi Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Ruházati eladó](https://haszno.com/hu/allasok/kulso/589072) – Budapest · **73**
+- [Ruházati eladó](https://haszno.com/hu/allasok/kulso/589072) – Budapest · **71**
 
 ## Pedrano Hazepito Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Épületvillamossági csoportvezető](https://haszno.com/hu/allasok/kulso/589130) – Budapest · **78**
+- [Épületvillamossági csoportvezető](https://haszno.com/hu/allasok/kulso/589130) – Budapest · **76**
 
 ## Peek &amp; Cloppenburg\* B.V. &amp; Co. KG, Düsseldorf (1)
 
@@ -3915,9 +3915,9 @@ Haszno Score: **75**/100
 
 ## Primark (4)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
-- [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/595957) – Budapest · **91**
+- [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/595957) – Budapest · **89**
 - [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/569884) – Budapest · **83**
 - [Manager - Vezető](https://haszno.com/hu/allasok/kulso/569883) – Budapest · **82**
 - [Deputy Store Director - Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/569882) – Budapest · **82**
@@ -4083,9 +4083,9 @@ Haszno Score: **84**/100
 
 ## Reformatus Szeretetszolgalat (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/601404) – Budapest · **70**
+- [Gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/601404) – Budapest · **68**
 
 ## regio játék (1)
 
@@ -4163,9 +4163,9 @@ Haszno Score: **83**/100
 
 ## Rsm Hungary Konyvvizsgalo Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Audit senior](https://haszno.com/hu/allasok/kulso/601403) – Budapest · **73**
+- [Audit senior](https://haszno.com/hu/allasok/kulso/601403) – Budapest · **71**
 
 ## Rsm Hungary Zrt. (2)
 
@@ -4242,10 +4242,10 @@ Haszno Score: **80**/100
 
 ## Sciengineer Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Sales controller](https://haszno.com/hu/allasok/kulso/601402) – Budapest · **76**
-- [Renewal Sales &amp; Customer Success Specialist](https://haszno.com/hu/allasok/kulso/589121) – Budapest · **81**
+- [Sales controller](https://haszno.com/hu/allasok/kulso/601402) – Budapest · **74**
+- [Renewal Sales &amp; Customer Success Specialist](https://haszno.com/hu/allasok/kulso/589121) – Budapest · **79**
 
 ## Selexa Kft. (1)
 
@@ -5118,9 +5118,9 @@ Haszno Score: **73**/100
 
 ## WHC Senior (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Raktári kisegítő -cimkéző (WHC071172)](https://haszno.com/hu/allasok/kulso/644100) – Budapest XXI. kerület · **71**
+- [Raktári kisegítő -cimkéző (WHC071172)](https://haszno.com/hu/allasok/kulso/644100) – Budapest XXI. kerület · **66**
 
 ## wherewework Jobs (3)
 

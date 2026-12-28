@@ -142,9 +142,9 @@ Haszno Score: **79**/100
 
 ## Atlas Copco Group (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Inside Sales](https://haszno.com/hu/allasok/kulso/658717) – Bratislava · remote · **76**
+- [Inside Sales](https://haszno.com/hu/allasok/kulso/658717) – Bratislava · remote · **71**
 
 ## Atlas Copco s. r. o. (1)
 
@@ -420,10 +420,10 @@ Haszno Score: **77**/100
 
 ## Deloitte (3)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **80**
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **80**
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **75**
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **75**
 - [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/576304) – Bratislava · **61**
 
 ## DER KURIER Slovakia, spol. s r.o. (1)

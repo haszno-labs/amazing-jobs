@@ -1729,10 +1729,10 @@ Haszno Score: **75**/100
 
 ## Miratech (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Amazon Connect &amp; GenAI Solutions Architect](https://haszno.com/hu/allasok/kulso/643304) – United States · **72**
-- [Site Reliability Engineer - AWS &amp; Observability](https://haszno.com/hu/allasok/kulso/593028) – United States · **72**
+- [Site Reliability Engineer - AWS &amp; Observability](https://haszno.com/hu/allasok/kulso/593028) – United States · **70**
 
 ## Mirum Pharmaceuticals (5)
 

@@ -1,15 +1,15 @@
 # Egypt – Egyiptom
 
-22 open jobs · 19 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+23 open jobs · 19 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Deloitte – Cairo, Egypt · **80** · 🆕
 - [AI/ML Developer](https://haszno.com/hu/allasok/kulso/744908) – TP – Cairo, Egypt · **78** · 🆕
 - [Media Buyer (GCC Market) – Remote](https://haszno.com/hu/allasok/kulso/747648) – Borders &amp; Gates – Egypt · **70** · 🆕
 - [Procurement Officer (Remote - Egypt)](https://haszno.com/hu/allasok/kulso/747682) – Mozn – Egypt · **70** · 🆕
-- [AI &amp; Automation Analyst](https://haszno.com/hu/allasok/kulso/739733) – TP – Cairo, Egypt · **76** · 🆕
 
 ## Believe (1)
 
@@ -41,10 +41,11 @@ Haszno Score: **70**/100
 
 - [Operation Manager - Egypt](https://haszno.com/hu/allasok/kulso/680097) – Egypt · **70**
 
-## Deloitte (2)
+## Deloitte (3)
 
 Haszno Score: **79**/100
 
+- [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Cairo, Egypt · **80** · 🆕
 - [Deloitte Innovation Hub I Senior AI/ ML Engineer, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672400) – Cairo, Egypt · **80**
 - [Deloitte Innovation Hub I AI / ML Engineering Tech Lead, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/672397) – Cairo, Egypt · **78**
 
@@ -120,7 +121,7 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [AI/ML Developer](https://haszno.com/hu/allasok/kulso/744908) – Cairo, Egypt · **78** · 🆕
-- [AI &amp; Automation Analyst](https://haszno.com/hu/allasok/kulso/739733) – Cairo, Egypt · **76** · 🆕
+- [AI &amp; Automation Analyst](https://haszno.com/hu/allasok/kulso/739733) – Cairo, Egypt · **76**
 
 ## webook.com (1)
 

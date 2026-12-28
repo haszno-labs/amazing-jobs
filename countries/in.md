@@ -1,11 +1,12 @@
 # India
 
-320 open jobs · 216 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
+321 open jobs · 217 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
+- [AI/ML Engineer (Python &amp; AI Automation) \| Indore, In-house \| 0–1.5 years](https://haszno.com/hu/allasok/kulso/759467) – ASHWARYA INFOTECH – Indore, Madhya Pradesh, India · **59** · 🆕
 - [Principal Consultant - Supply Chain Planning](https://haszno.com/hu/allasok/kulso/757657) – Simbus Technologies Pvt Ltd – India · **78** · 🆕
 - [TA Consultant](https://haszno.com/hu/allasok/kulso/757692) – BrowserStack – India · **73** · 🆕
 - [Associate Partner Acceleration Lead](https://haszno.com/hu/allasok/kulso/757691) – Red Hat – India · **73** · 🆕
@@ -28,7 +29,6 @@
 - [Consultant](https://haszno.com/hu/allasok/kulso/747720) – Veeva Systems – India · **80** · 🆕
 - [Customer Success Manager (CSM)](https://haszno.com/hu/allasok/kulso/747727) – Nestifytech Solutions Private Limited – India · **78** · 🆕
 - [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/747759) – Firework – India · **73** · 🆕
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/739735) – Hitachi Energy – Bengaluru, Karnataka, India · **74** · 🆕
 
 ## 30 Sundays (1)
 
@@ -133,6 +133,12 @@ Haszno Score: **75**/100
 
 - [IT Business Analyst II](https://haszno.com/hu/allasok/kulso/657517) – India · **75**
 - [Salesforce Support Engineer (Techno Functional)](https://haszno.com/hu/allasok/kulso/631363) – India · **75**
+
+## ASHWARYA INFOTECH (1)
+
+Haszno Score: **59**/100
+
+- [AI/ML Engineer (Python &amp; AI Automation) \| Indore, In-house \| 0–1.5 years](https://haszno.com/hu/allasok/kulso/759467) – Indore, Madhya Pradesh, India · **59** · 🆕
 
 ## Assurant (2)
 
@@ -605,7 +611,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **74**/100
 
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/739735) – Bengaluru, Karnataka, India · **74** · 🆕
+- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/739735) – Bengaluru, Karnataka, India · **74**
 
 ## HRS Group (1)
 

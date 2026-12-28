@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,643 open jobs · 679 companies · Haszno Score 74/100 · 🆕 77 new in 24 h
+1,643 open jobs · 679 companies · Haszno Score 74/100 · 🆕 73 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (77)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (73)
 
 - [Senior Machine Learning Engineer – NLP/LLM](https://haszno.com/hu/allasok/kulso/758943) – Thomson Reuters – Ann Arbor, MI · remote · **82** · 🆕
 - [A/AI Machine Learning Engineering Sr](https://haszno.com/hu/allasok/kulso/757869) – Lockheed Martin – Littleton, CO · **80** · 🆕
@@ -46,7 +46,7 @@
 - [Sigma Reporting Specialist (Contract, Remote Europe)](https://haszno.com/hu/allasok/kulso/752299) – Billigence – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **75** · 🆕
 - [Regional Sales Director](https://haszno.com/hu/allasok/kulso/752301) – StorMagic – Canada, United States · **75** · 🆕
 - [Congress Registration Manager (US, Virtual, NOAM)](https://haszno.com/hu/allasok/kulso/752307) – BCD Travel – Canada, United States · **77** · 🆕
-- … 37 more, marked 🆕 in the company list (all parts)
+- … 33 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -883,9 +883,9 @@ Haszno Score: **69**/100
 
 ## Captify (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Senior Full Stack Engineer - Verve for Advertisers (VFA) (contract)](https://haszno.com/hu/allasok/kulso/600290) – Worldwide – Remote · **88**
+- [Senior Full Stack Engineer - Verve for Advertisers (VFA) (contract)](https://haszno.com/hu/allasok/kulso/600290) – Worldwide – Remote · **86**
 
 ## Carex Consulting Group (2)
 
@@ -1085,9 +1085,9 @@ Haszno Score: **75**/100
 
 ## Cognizant (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [UiPath Senior Automation Engineer](https://haszno.com/hu/allasok/kulso/653394) – Greater Kuala Lumpur · **80**
+- [UiPath Senior Automation Engineer](https://haszno.com/hu/allasok/kulso/653394) – Greater Kuala Lumpur · **75**
 - [Senior Agentic AI Integration &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/522972) – remote · **75**
 
 ## COMC (1)
@@ -1117,9 +1117,9 @@ Haszno Score: **86**/100
 
 ## Conagra Brands (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Developer, Business Automation](https://haszno.com/hu/allasok/kulso/659230) – Omaha, NE · **73**
+- [Senior Developer, Business Automation](https://haszno.com/hu/allasok/kulso/659230) – Omaha, NE · **68**
 
 ## Concentrix (2)
 
@@ -1324,7 +1324,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Senior Account Executive - DACH](https://haszno.com/hu/allasok/kulso/742734) – Austria, Switzerland · **73** · 🆕
+- [Senior Account Executive - DACH](https://haszno.com/hu/allasok/kulso/742734) – Austria, Switzerland · **73**
 
 ## Dedalus (1)
 
@@ -1346,10 +1346,10 @@ Haszno Score: **84**/100
 
 ## Dell Technologies (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
 - [Product and Solutions Specialist - AI Services Sales - Central &amp; Eastern Europe (CEE)](https://haszno.com/hu/allasok/kulso/711784) – Almaty, Kazakhstan · **78**
-- [Senior Principal Software Engineer - Agentic AI Development-IT](https://haszno.com/hu/allasok/kulso/506575) · **65**
+- [Senior Principal Software Engineer - Agentic AI Development-IT](https://haszno.com/hu/allasok/kulso/506575) · **60**
 
 ## Deloitte (88)
 
@@ -1964,9 +1964,9 @@ Haszno Score: **87**/100
 
 ## Halliburton (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [AI Engineer, Agent Platform (Professional - Senior - Principal)](https://haszno.com/hu/allasok/kulso/506578) · **62**
+- [AI Engineer, Agent Platform (Professional - Senior - Principal)](https://haszno.com/hu/allasok/kulso/506578) · **57**
 
 ## Handball Magdeburg GmbH (1)
 
@@ -2099,9 +2099,9 @@ Haszno Score: **61**/100
 
 ## hubside - Die Recruitingwerkstatt (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [IT Application Manager ERP &amp; SAP (m/w/d) Support und Systembetreuung](https://haszno.com/hu/allasok/kulso/592866) – Isny im Allgäu · **71**
+- [IT Application Manager ERP &amp; SAP (m/w/d) Support und Systembetreuung](https://haszno.com/hu/allasok/kulso/592866) – Isny im Allgäu · **69**
 
 ## Human Agency (1)
 
@@ -2805,7 +2805,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [AI Reimagination Engineer](https://haszno.com/hu/allasok/kulso/745507) – Boise, ID · **77** · 🆕
+- [AI Reimagination Engineer](https://haszno.com/hu/allasok/kulso/745507) – Boise, ID · **77**
 
 ## Mindrift (44)
 
@@ -3012,7 +3012,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **76**/100
 
-- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/742737) · **77** · 🆕
+- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/742737) · **77**
 - [Research and Science Editor](https://haszno.com/hu/allasok/kulso/644673) – Remote - Europe · **82**
 - [Editorial Partnerships Lead](https://haszno.com/hu/allasok/kulso/644666) – Remote - Europe · **82**
 - [Technical Project Manager (Managed Kubernetes)](https://haszno.com/hu/allasok/kulso/594729) – Remote - Europe · **77**
@@ -3062,7 +3062,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **71**/100
 
-- [Account Executive, Southern Europe](https://haszno.com/hu/allasok/kulso/742739) – +/-1 Central European Time · **71** · 🆕
+- [Account Executive, Southern Europe](https://haszno.com/hu/allasok/kulso/742739) – +/-1 Central European Time · **71**
 
 ## NetForemost, Inc (1)
 
@@ -3946,14 +3946,14 @@ Haszno Score: **74**/100
 
 ## SAP (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Principal AI Developer, Industry AI](https://haszno.com/hu/allasok/kulso/750148) – Palo Alto, CA · remote · **82** · 🆕
 - [Senior AI/ML Engineer - Agentic AI](https://haszno.com/hu/allasok/kulso/743710) – Newport Beach, CA · **80** · 🆕
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/637764) – Palo Alto, CA · **78**
 - [Senior AI Engineer (Developer) - Autonomous Compliance Foundation](https://haszno.com/hu/allasok/kulso/526274) – Greater São Paulo Area · **71**
 - [AI Engineer (Developer) - Autonomous Compliance Foundation](https://haszno.com/hu/allasok/kulso/509788) – Greater São Paulo Area · **71**
-- [Senior AI Application Engineering](https://haszno.com/hu/allasok/kulso/506573) · **61**
+- [Senior AI Application Engineering](https://haszno.com/hu/allasok/kulso/506573) · **56**
 
 ## Scalify (2)
 
@@ -4235,9 +4235,9 @@ Haszno Score: **81**/100
 
 ## Sparkasse im Landkreis Cham (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Mitarbeiter im Kundenservice-Center (m/w/d)](https://haszno.com/hu/allasok/kulso/592869) – Cham · **66**
+- [Mitarbeiter im Kundenservice-Center (m/w/d)](https://haszno.com/hu/allasok/kulso/592869) – Cham · **64**
 
 ## Spaulding Ridge (2)
 
@@ -4261,16 +4261,16 @@ Haszno Score: **68**/100
 
 ## Sporty Group (8)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [User Acquisition Manager](https://haszno.com/hu/allasok/kulso/586403) – EMEA · remote · **85**
-- [Senior Business Manager - Verifications &amp; Messaging](https://haszno.com/hu/allasok/kulso/586402) – EMEA - Remote · **94**
-- [Lead Full-stack Engineer](https://haszno.com/hu/allasok/kulso/586401) – EMEA · remote · **87**
-- [Information Security Lead](https://haszno.com/hu/allasok/kulso/586400) – EMEA · remote · **89**
-- [Full-Stack Engineer](https://haszno.com/hu/allasok/kulso/586399) – EMEA · remote · **85**
-- [Blue Team Security Specialist](https://haszno.com/hu/allasok/kulso/586398) – EMEA - Remote · **85**
-- [Associate Legal Counsel](https://haszno.com/hu/allasok/kulso/586397) – Global - Remote · **87**
-- [Applied AI Engineer (LLM)](https://haszno.com/hu/allasok/kulso/586396) – EMEA · remote · **89**
+- [User Acquisition Manager](https://haszno.com/hu/allasok/kulso/586403) – EMEA · remote · **82**
+- [Senior Business Manager - Verifications &amp; Messaging](https://haszno.com/hu/allasok/kulso/586402) – EMEA - Remote · **91**
+- [Lead Full-stack Engineer](https://haszno.com/hu/allasok/kulso/586401) – EMEA · remote · **84**
+- [Information Security Lead](https://haszno.com/hu/allasok/kulso/586400) – EMEA · remote · **86**
+- [Full-Stack Engineer](https://haszno.com/hu/allasok/kulso/586399) – EMEA · remote · **82**
+- [Blue Team Security Specialist](https://haszno.com/hu/allasok/kulso/586398) – EMEA - Remote · **82**
+- [Associate Legal Counsel](https://haszno.com/hu/allasok/kulso/586397) – Global - Remote · **84**
+- [Applied AI Engineer (LLM)](https://haszno.com/hu/allasok/kulso/586396) – EMEA · remote · **86**
 
 ## SpotMe (1)
 
@@ -4846,12 +4846,12 @@ Haszno Score: **73**/100
 
 ## Verve (4)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Account Executive (m/w/d)](https://haszno.com/hu/allasok/kulso/626648) · **59**
-- [Director, Strategic Partnerships (DACH)](https://haszno.com/hu/allasok/kulso/626647) · **65**
-- [Senior Sales Manager - Media (m/w/d)](https://haszno.com/hu/allasok/kulso/626646) · **59**
-- [Senior Machine Learning Engineer – Verve for Advertisers (VFA)](https://haszno.com/hu/allasok/kulso/586394) – Worldwide - remote · **78**
+- [Account Executive (m/w/d)](https://haszno.com/hu/allasok/kulso/626648) · **61**
+- [Director, Strategic Partnerships (DACH)](https://haszno.com/hu/allasok/kulso/626647) · **67**
+- [Senior Sales Manager - Media (m/w/d)](https://haszno.com/hu/allasok/kulso/626646) · **61**
+- [Senior Machine Learning Engineer – Verve for Advertisers (VFA)](https://haszno.com/hu/allasok/kulso/586394) – Worldwide - remote · **80**
 
 ## VGW EU (1)
 

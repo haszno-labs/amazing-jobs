@@ -351,9 +351,9 @@ Haszno Score: **75**/100
 
 ## Deutsche Telekom IT Solutions Slovakia (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **71**
+- [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **69**
 
 ## DHL Express (1)
 

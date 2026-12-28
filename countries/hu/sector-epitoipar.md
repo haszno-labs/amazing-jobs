@@ -854,10 +854,10 @@ Haszno Score: **83**/100
 
 ## Mvm Emasz Aramhalozati Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Villanyszerelő - Sárospatak (Encs telephely)](https://haszno.com/hu/allasok/kulso/629886) – Encs · **78**
-- [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Eger · **83**
+- [Karbantartási szerelő](https://haszno.com/hu/allasok/kulso/589067) – Eger · **81**
 
 ## Nemzeti Adó- és Vámhivatal Gazdasági Ellátó Igazgatósága (1)
 

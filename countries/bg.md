@@ -351,9 +351,9 @@ Haszno Score: **51**/100
 
 ## SAP (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Senior Application AI Engineer - SAP Globalization AI](https://haszno.com/hu/allasok/kulso/506576) – Bulgaria · **63**
+- [Senior Application AI Engineer - SAP Globalization AI](https://haszno.com/hu/allasok/kulso/506576) – Bulgaria · **58**
 
 ## SCT-LTD (1)
 

@@ -7462,9 +7462,9 @@ Haszno Score: **70**/100
 
 ## Estate Launcher s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Full-stack developer (TypeScript, React, Next.js), nový AI produkt](https://haszno.com/hu/allasok/kulso/542156) – Praha · **77**
+- [Full-stack developer (TypeScript, React, Next.js), nový AI produkt](https://haszno.com/hu/allasok/kulso/542156) – Praha · **74**
 
 ## Ethereals United s.r.o. (2)
 

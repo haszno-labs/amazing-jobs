@@ -1,6 +1,6 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-22 open jobs · 15 companies · Haszno Score 78/100
+22 open jobs · 15 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,9 +38,9 @@ Haszno Score: **82**/100
 
 ## Huniroyal Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Flottakezelő](https://haszno.com/hu/allasok/kulso/589122) – Szigetszentmiklós · **73**
+- [Flottakezelő](https://haszno.com/hu/allasok/kulso/589122) – Szigetszentmiklós · **71**
 
 ## Mateco-Hungary Kft. (1)
 

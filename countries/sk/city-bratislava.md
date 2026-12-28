@@ -1,11 +1,12 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,484 open jobs · 963 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
+2,485 open jobs · 964 companies · Haszno Score 73/100 · 🆕 45 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
 
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/759458) – UNIQA 4WARD – Bratislava · remote · **75** · 🆕
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Canonical – Bratislava · remote · **79** · 🆕
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Legend – Bratislava · **76** · 🆕
 - [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Dalux – Bratislava · **73** · 🆕
@@ -45,8 +46,7 @@
 - [Skladník / vodič – sklad a rozvoz tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/752475) – Manuvia, a. s. – Bratislava · **78** · 🆕
 - [Riaditeľ/riaditeľka Zážitkového centra vedy AURELIUM](https://haszno.com/hu/allasok/kulso/752472) – CVTI SR – Bojnická, Bratislava · **80** · 🆕
 - [Skús niečo nové\: hľadáme kolegyne na oddelenie kontroly kvality výrobkov. Priemerná mzda 1330€/mesiac.](https://haszno.com/hu/allasok/kulso/752471) – INDEX NOSLUŠ s.r.o. – Agátová, Bratislava · **82** · 🆕
-- [Asistent/ka zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/752464) – O2 Slovakia, s.r.o. – Bratislava · **74** · 🆕
-- … 4 more, marked 🆕 in the company list (all parts)
+- … 5 more, marked 🆕 in the company list (all parts)
 
 ## 1 Click, s. r. o. (1)
 
@@ -355,9 +355,9 @@ Haszno Score: **67**/100
 
 ## Amazon (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Analyst in Tax Operations, Product Classification Services - Tax Engine](https://haszno.com/hu/allasok/kulso/658721) – Bratislava · **78**
+- [Analyst in Tax Operations, Product Classification Services - Tax Engine](https://haszno.com/hu/allasok/kulso/658721) – Bratislava · **73**
 
 ## Amazon Europe (4)
 
@@ -560,10 +560,10 @@ Haszno Score: **72**/100
 
 ## Atlas Copco Group (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Bratislava · remote · **78**
-- [Inside Sales](https://haszno.com/hu/allasok/kulso/658717) – Bratislava · remote · **76**
+- [Inside Sales](https://haszno.com/hu/allasok/kulso/658717) – Bratislava · remote · **71**
 
 ## Atlas Copco s. r. o. (1)
 
@@ -3358,9 +3358,9 @@ Haszno Score: **79**/100
 
 ## KLARSTEIN (Berlin Brands Group) (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Customer Support for Czech Republic](https://haszno.com/hu/allasok/kulso/644012) – Bratislava · remote · **78**
+- [Customer Support for Czech Republic](https://haszno.com/hu/allasok/kulso/644012) – Bratislava · remote · **73**
 - [Accounts Receivable Accountant - SAP](https://haszno.com/hu/allasok/kulso/587902) – Bratislava · **73**
 - [Accounts Payable Accountant SAP GUI/SAP 4 HANA](https://haszno.com/hu/allasok/kulso/582051) – Bratislava · **77**
 - [Brand &amp; Social Lead](https://haszno.com/hu/allasok/kulso/578343) – Bratislava · **76**
@@ -5363,9 +5363,9 @@ Haszno Score: **70**/100
 
 ## Regus (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Community Associate Trainee (Part-time)](https://haszno.com/hu/allasok/kulso/658719) – Bratislava · **72**
+- [Community Associate Trainee (Part-time)](https://haszno.com/hu/allasok/kulso/658719) – Bratislava · **67**
 
 ## Reprofit Slovakia, a.s. (1)
 
@@ -5949,7 +5949,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **72**/100
 
-- [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – Bratislava · **78**
+- [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – Bratislava · **73**
 - [Mechanik strojov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/655960) – Bratislava · **73**
 - [Mechanik/-čka analyzačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655959) – Bratislava · **73**
 - [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **73**
@@ -6820,6 +6820,12 @@ Haszno Score: **72**/100
 - [Tréner predaja poistenia](https://haszno.com/hu/allasok/kulso/557848) – Krasovského 3986/15, Petržalka, Bratislava · **71**
 - [Manažér/ka korporátneho obchodu](https://haszno.com/hu/allasok/kulso/548769) – Krasovského 3986/15, Petržalka, Bratislava · **74**
 
+## UNIQA 4WARD (1)
+
+Haszno Score: **75**/100
+
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/759458) – Bratislava · remote · **75** · 🆕
+
 ## UNIQA 4WARD, organizačná zložka (1)
 
 Haszno Score: **71**/100
@@ -6834,9 +6840,9 @@ Haszno Score: **80**/100
 
 ## Unique People Košice (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Bratislava · remote · **68**
+- [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Bratislava · remote · **66**
 
 ## UNITAS Group, s. r. o. (1)
 

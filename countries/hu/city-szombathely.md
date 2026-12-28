@@ -56,9 +56,9 @@ Haszno Score: **78**/100
 
 ## Lidl (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Üzletvezető - Szombathely és környéke 80 km-es körzetben (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644121) – Szombathely · **82**
+- [Üzletvezető - Szombathely és környéke 80 km-es körzetben (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644121) – Szombathely · **77**
 
 ## Meh Zrt. (1)
 

@@ -371,9 +371,9 @@ Haszno Score: **80**/100
 
 ## Duvenbeck Immo Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/450611) – Kecskemét · **76**
+- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/450611) – Kecskemét · **73**
 
 ## Dvz Spedition Kft. (1)
 
@@ -581,9 +581,9 @@ Haszno Score: **56**/100
 
 ## Havi Logistics Kft. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Szállítási koordinátor](https://haszno.com/hu/allasok/kulso/450642) – Hungary · **68**
+- [Szállítási koordinátor](https://haszno.com/hu/allasok/kulso/450642) – Hungary · **65**
 - [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/218883) – Hungary · **70**
 
 ## Henkel Magyarország Operations Kft. (1)
@@ -636,9 +636,9 @@ Haszno Score: **70**/100
 
 ## Huniroyal Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Flottakezelő](https://haszno.com/hu/allasok/kulso/589122) – Szigetszentmiklós · **73**
+- [Flottakezelő](https://haszno.com/hu/allasok/kulso/589122) – Szigetszentmiklós · **71**
 
 ## Huntsman Corporation Hungary Zrt. (1)
 
@@ -811,9 +811,9 @@ Haszno Score: **76**/100
 
 ## Lidl (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Raktári adminisztrátor - Zöldség-gyümölcs terület (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/609027) – Kiskunfélegyháza · **82**
+- [Raktári adminisztrátor - Zöldség-gyümölcs terület (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/609027) – Kiskunfélegyháza · **77**
 - [Hűtőházi targoncavezető Kiskunfélegyháza (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575353) – Kiskunfélegyháza · **75**
 - [Raktári dolgozó - Hűtőházi áruösszekészítő (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/575330) – Kiskunfélegyháza · **77**
 - [Raktári dolgozó - Göngyöleg terület (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/523529) – Hungary · **69**
@@ -821,15 +821,15 @@ Haszno Score: **76**/100
 
 ## Lidl Magyarország (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Raktári adminisztrátor - Zöldség-gyümölcs terület - Kiskunfélegyháza](https://haszno.com/hu/allasok/kulso/589168) – Kiskunfélegyháza · **73**
+- [Raktári adminisztrátor - Zöldség-gyümölcs terület - Kiskunfélegyháza](https://haszno.com/hu/allasok/kulso/589168) – Kiskunfélegyháza · **71**
 
 ## Lime Kiraly Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Gépkocsivezető, kiszállító](https://haszno.com/hu/allasok/kulso/589071) – Hungary · **65**
+- [Gépkocsivezető, kiszállító](https://haszno.com/hu/allasok/kulso/589071) – Hungary · **63**
 
 ## Linde Gaz Magyarország Zrt. (1)
 
@@ -912,9 +912,9 @@ Haszno Score: **88**/100
 
 ## Mav Szemelyszallitasi Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [HÉV járművezető tanuló](https://haszno.com/hu/allasok/kulso/589069) – Budapest · **73**
+- [HÉV járművezető tanuló](https://haszno.com/hu/allasok/kulso/589069) – Budapest · **71**
 
 ## Mav Szolgáltató Központ Zrt. (1)
 
@@ -1149,9 +1149,9 @@ Haszno Score: **84**/100
 
 ## Precipart SA (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Supply Chain Manager, Europe](https://haszno.com/hu/allasok/kulso/589103) – Hungary · **65**
+- [Supply Chain Manager, Europe](https://haszno.com/hu/allasok/kulso/589103) – Hungary · **63**
 
 ## Prodiák Iskolaszövetkezet (3)
 
@@ -1171,10 +1171,10 @@ Haszno Score: **75**/100
 
 ## Prohuman Zrt. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Targoncavezető-raktáros](https://haszno.com/hu/allasok/kulso/741085) – Érd · **88**
-- [Autóbuszvezető](https://haszno.com/hu/allasok/kulso/450643) – Hungary · **73**
+- [Autóbuszvezető](https://haszno.com/hu/allasok/kulso/450643) – Hungary · **70**
 
 ## Publicis Groupe Hungary (1)
 
@@ -1250,9 +1250,9 @@ Haszno Score: **77**/100
 
 ## Smoking Acc International Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/442328) – Debrecen · **78**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/442328) – Debrecen · **75**
 
 ## SofMedica (1)
 
@@ -1459,9 +1459,9 @@ Haszno Score: **78**/100
 
 ## WHC Senior (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Raktári kisegítő -cimkéző (WHC071172)](https://haszno.com/hu/allasok/kulso/644100) – Budapest XXI. kerület · **71**
+- [Raktári kisegítő -cimkéző (WHC071172)](https://haszno.com/hu/allasok/kulso/644100) – Budapest XXI. kerület · **66**
 
 ## wherewework Jobs (2)
 

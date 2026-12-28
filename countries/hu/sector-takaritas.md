@@ -138,9 +138,9 @@ Haszno Score: **79**/100
 
 ## Langved Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **78**
+- [Facilities manager/ Létesítmény felelős](https://haszno.com/hu/allasok/kulso/589038) – Pilisszentivan · **76**
 
 ## Linartech Autoszalon Kft. (1)
 

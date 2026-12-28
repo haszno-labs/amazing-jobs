@@ -113,9 +113,9 @@ Haszno Score: **75**/100
 
 ## Debreceni Vizmu Zrt. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Mélyépítési előadó](https://haszno.com/hu/allasok/kulso/589128) – Debrecen · **83**
+- [Mélyépítési előadó](https://haszno.com/hu/allasok/kulso/589128) – Debrecen · **81**
 - [Belső ellenőrzési és folyamatmenedzsment koordinátor](https://haszno.com/hu/allasok/kulso/467406) – Debrecen · **81**
 
 ## Delirest Magyarország Kft. (1)
@@ -126,9 +126,9 @@ Haszno Score: **78**/100
 
 ## Derek Bt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Éttermi munkatárs - (Food Truck)](https://haszno.com/hu/allasok/kulso/442325) – Debrecen · **78**
+- [Éttermi munkatárs - (Food Truck)](https://haszno.com/hu/allasok/kulso/442325) – Debrecen · **75**
 
 ## Dhl Supply Chain Magyarország Kft. (1)
 
@@ -402,9 +402,9 @@ Haszno Score: **75**/100
 
 ## Smoking Acc International Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/442328) – Debrecen · **78**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/442328) – Debrecen · **75**
 
 ## Strama-MPS (1)
 

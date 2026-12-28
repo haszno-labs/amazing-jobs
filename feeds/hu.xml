@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T14:11:57.265Z</updated>
+  <updated>2026-12-28T16:11:40.136Z</updated>
   <entry>
     <title>Infrastructure Security Engineer – Elevenlabs</title>
     <id>https://haszno.com/hu/allasok/kulso/757455</id>
@@ -61,14 +61,6 @@
     <published>2026-12-28T12:20:37.014Z</published>
     <updated>2026-12-28T12:20:37.014Z</updated>
     <summary>Debrecen Metropolitan Area · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Software Engineer (JavaScript, Node.js) – Trimble</title>
-    <id>https://haszno.com/hu/allasok/kulso/757677</id>
-    <link href="https://haszno.com/hu/allasok/kulso/757677"/>
-    <published>2026-12-28T11:47:10.000Z</published>
-    <updated>2026-12-28T11:47:10.000Z</updated>
-    <summary>Hungary, Portugal, Spain · Haszno Score 75/100</summary>
   </entry>
   <entry>
     <title>100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch – Concentrix</title>
@@ -405,5 +397,13 @@
     <published>2026-12-28T00:46:05.000Z</published>
     <updated>2026-12-28T00:46:05.000Z</updated>
     <summary>Szigethalom · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Településtervező munkatárs — Budapest – Mlr Studio Tervezo és Lebonyolito Kft.</title>
+    <id>https://haszno.com/hu/allasok/kulso/750260</id>
+    <link href="https://haszno.com/hu/allasok/kulso/750260"/>
+    <published>2026-12-28T00:45:35.000Z</published>
+    <updated>2026-12-28T00:45:35.000Z</updated>
+    <summary>Budapest · Haszno Score 81/100</summary>
   </entry>
 </feed>

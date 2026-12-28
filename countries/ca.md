@@ -364,10 +364,10 @@ Haszno Score: **75**/100
 
 ## Cognizant (2)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Senior AI Engineer – Python, LLM &amp; Agentic AI](https://haszno.com/hu/allasok/kulso/506571) – Canada · remote · **71**
-- [Senior AI / Python Engineer](https://haszno.com/hu/allasok/kulso/506570) – Canada · remote · **71**
+- [Senior AI Engineer – Python, LLM &amp; Agentic AI](https://haszno.com/hu/allasok/kulso/506571) – Canada · remote · **66**
+- [Senior AI / Python Engineer](https://haszno.com/hu/allasok/kulso/506570) – Canada · remote · **66**
 
 ## commonsku (1)
 
@@ -1014,9 +1014,9 @@ Haszno Score: **70**/100
 
 ## Miratech (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Junior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659228) – Canada, NC · remote · **82**
+- [Junior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/659228) – Canada, NC · remote · **77**
 - [Senior Back-End Java Engineer (CX domain)](https://haszno.com/hu/allasok/kulso/652688) – Canada · **72**
 - [Site Reliability Engineer - AWS &amp; Observability](https://haszno.com/hu/allasok/kulso/622507) – Canada · **72**
 
@@ -1519,9 +1519,9 @@ Haszno Score: **51**/100
 
 ## Trimble (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/638014) – Canada · **70**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/638014) – Canada · **72**
 
 ## Trolley (3)
 

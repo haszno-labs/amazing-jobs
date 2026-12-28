@@ -1,12 +1,8 @@
 # Legal – Jog · Hungary – Magyarország
 
-63 open jobs · 54 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+62 open jobs · 53 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Head of Regulatory Affairs-Europe ( Digital Assets &amp; Fintech exposure)](https://haszno.com/hu/allasok/kulso/747666) – Tether Operations Limited – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **88** · 🆕
 
 ## Abacus Medicine Group (2)
 
@@ -273,12 +269,6 @@ Haszno Score: **72**/100
 Haszno Score: **77**/100
 
 - [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/694399) – Budapest · remote · **77**
-
-## Tether Operations Limited (1)
-
-Haszno Score: **88**/100
-
-- [Head of Regulatory Affairs-Europe ( Digital Assets &amp; Fintech exposure)](https://haszno.com/hu/allasok/kulso/747666) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **88** · 🆕
 
 ## Tmf Magyarország Kft. (2)
 

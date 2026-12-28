@@ -290,9 +290,9 @@ Haszno Score: **78**/100
 
 ## INFUSE (1)
 
-Haszno Score: **44**/100
+Haszno Score: **42**/100
 
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628151) – Hungary · **44**
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628151) – Hungary · **42**
 
 ## Intergal Development Kft. (1)
 

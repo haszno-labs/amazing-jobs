@@ -8612,11 +8612,11 @@ Haszno Score: **65**/100
 
 ## Cogstate (3)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [Director, Clinical Science, Psychiatry](https://haszno.com/hu/allasok/kulso/746641) – United States · remote · **82** · 🆕
-- [Manager, Rater Services](https://haszno.com/hu/allasok/kulso/746637) – United States · remote · **80** · 🆕
-- [Senior Project Manager, Clinical Trials](https://haszno.com/hu/allasok/kulso/746634) – United States · remote · **78** · 🆕
+- [Director, Clinical Science, Psychiatry](https://haszno.com/hu/allasok/kulso/746641) – United States · remote · **78** · 🆕
+- [Manager, Rater Services](https://haszno.com/hu/allasok/kulso/746637) – United States · remote · **76** · 🆕
+- [Senior Project Manager, Clinical Trials](https://haszno.com/hu/allasok/kulso/746634) – United States · remote · **74** · 🆕
 
 ## Cohen Veterans Network (1)
 
@@ -11823,7 +11823,7 @@ Haszno Score: **69**/100
 Haszno Score: **71**/100
 
 - [Manager Consulting](https://haszno.com/hu/allasok/kulso/602931) – United States · **72**
-- [Dynatrace Software Engineering](https://haszno.com/hu/allasok/kulso/593029) – United States · **72**
+- [Dynatrace Software Engineering](https://haszno.com/hu/allasok/kulso/593029) – United States · **70**
 - [Director - Software Delivery Leader - P&amp;C Insurance](https://haszno.com/hu/allasok/kulso/521270) – United States · **70**
 
 ## Dycom Industries Inc (11)

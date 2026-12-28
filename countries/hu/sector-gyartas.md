@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-287 open jobs · 177 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+287 open jobs · 177 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/757454) – Abacus Medicine Group – Budapest · **80** · 🆕
 - [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/753153) – Egis Pharmaceuticals PLC – Budapest · **90** · 🆕
@@ -16,7 +16,6 @@
 - [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/750219) – Beraman Hungary Ipari Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/740930) – Schaeffler – Szombathely · **82** · 🆕
-- [LNG ship operator](https://haszno.com/hu/allasok/kulso/741114) – Mvm Onenergy Zrt. – Hungary · **70** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -188,9 +187,9 @@ Haszno Score: **70**/100
 
 ## Bunge Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Operátor-gépkezelő (Extrakció)](https://haszno.com/hu/allasok/kulso/589197) – Martfu · **85**
+- [Operátor-gépkezelő (Extrakció)](https://haszno.com/hu/allasok/kulso/589197) – Martfu · **83**
 
 ## Cabtec Kft. (2)
 
@@ -295,10 +294,10 @@ Haszno Score: **73**/100
 
 ## Duvenbeck Immo Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/218915) – Kecskemét · **78**
-- [Termelési műszakvezető](https://haszno.com/hu/allasok/kulso/200232) – Kecskemét · **73**
+- [Termelési műszakvezető](https://haszno.com/hu/allasok/kulso/200232) – Kecskemét · **69**
 
 ## Dynamit Nobel Defence Hungary Zrt. (1)
 
@@ -777,7 +776,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **70**/100
 
-- [LNG ship operator](https://haszno.com/hu/allasok/kulso/741114) – Hungary · **70** · 🆕
+- [LNG ship operator](https://haszno.com/hu/allasok/kulso/741114) – Hungary · **70**
 
 ## Napfeny Paplan Kft. (1)
 
@@ -955,11 +954,11 @@ Haszno Score: **79**/100
 
 ## Schott Hungary Kft. (3)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Gépkezelő (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589196) – Lukacshaza · **88**
-- [Operátor (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589195) – Lukacshaza · **88**
-- [Csomagoló / Vizuális ellenőr (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589194) – Lukacshaza · **88**
+- [Gépkezelő (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589196) – Lukacshaza · **86**
+- [Operátor (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589195) – Lukacshaza · **86**
+- [Csomagoló / Vizuális ellenőr (m/f/d)\*](https://haszno.com/hu/allasok/kulso/589194) – Lukacshaza · **86**
 
 ## Sharp Invest Kft. (1)
 

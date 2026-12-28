@@ -399,10 +399,10 @@ Haszno Score: **73**/100
 
 ## Deloitte (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [(Junior) SAP HCM Payroll Consultant – Slovakia](https://haszno.com/hu/allasok/kulso/755356) – Košice · **80**
-- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **80**
+- [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **75**
 
 ## DENTAL CLINIC GOLD s.r.o. (1)
 

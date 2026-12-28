@@ -47,11 +47,11 @@ Haszno Score: **81**/100
 
 ## Decathlon (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Vevőszolgálati munkatárs - Pécs](https://haszno.com/hu/allasok/kulso/644016) – Pécs · **80**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **75**
-- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **80**
+- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **75**
 
 ## Elmu Halozati Eloszto Kft. (1)
 

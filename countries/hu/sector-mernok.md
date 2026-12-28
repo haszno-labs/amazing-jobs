@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-240 open jobs · 167 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+239 open jobs · 166 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -583,9 +583,9 @@ Haszno Score: **82**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Teszt technikus](https://haszno.com/hu/allasok/kulso/589193) – Komárom · **88**
+- [Teszt technikus](https://haszno.com/hu/allasok/kulso/589193) – Komárom · **86**
 
 ## Mind-Diák Iskolaszövetkezet (7)
 
@@ -746,9 +746,9 @@ Haszno Score: **92**/100
 
 ## Profession Services (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Junior Project Proposal Engineer – German speaking](https://haszno.com/hu/allasok/kulso/442300) – Székesfehérvár · **75**
+- [Junior Project Proposal Engineer – German speaking](https://haszno.com/hu/allasok/kulso/442300) – Székesfehérvár · **72**
 - [Műszaki Igazgató](https://haszno.com/hu/allasok/kulso/375239) – Zanka · **72**
 - [Elektronikai technikus](https://haszno.com/hu/allasok/kulso/276583) – Hungary · **72**
 
@@ -929,15 +929,9 @@ Haszno Score: **75**/100
 
 ## Ten Pao Electronics Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Miskolc · **73**
-
-## thyssenkrupp (1)
-
-Haszno Score: **62**/100
-
-- [Szenzorfejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479456) – Hungary · **62**
+- [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Miskolc · **71**
 
 ## Tipographic Kft. (1)
 

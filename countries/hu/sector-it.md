@@ -1,15 +1,14 @@
 # IT · Hungary – Magyarország
 
-380 open jobs · 222 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+377 open jobs · 220 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/757455) – Elevenlabs – Hungary · remote · **82** · 🆕
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – OPSWAT – Veszprém · **78** · 🆕
 - [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Idomsoft Zrt. – Nyíregyháza · **81** · 🆕
-- [Software Engineer (JavaScript, Node.js)](https://haszno.com/hu/allasok/kulso/757677) – Trimble – Hungary, Portugal, Spain · **75** · 🆕
 - [Staff Platform Engineer - EU](https://haszno.com/hu/allasok/kulso/747378) – Ashby – Budapest · remote · **78** · 🆕
 - [BIM/CAD Developer](https://haszno.com/hu/allasok/kulso/750153) – Innovative Software Solutions Kft. – Dunakeszi · **81** · 🆕
 - [Python fejlesztő (Python, Django)](https://haszno.com/hu/allasok/kulso/750154) – Innovative Software Solutions Kft. – Dunakeszi · **81** · 🆕
@@ -166,9 +165,9 @@ Haszno Score: **71**/100
 
 ## Bluprintx (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Senior Data Engineer, Customer &amp; Data](https://haszno.com/hu/allasok/kulso/658130) – Budapest, Hungary · remote · **81**
+- [Senior Data Engineer, Customer &amp; Data](https://haszno.com/hu/allasok/kulso/658130) – Budapest, Hungary · remote · **78**
 
 ## Bmd Rendszerhaz Kft. (1)
 
@@ -1353,12 +1352,6 @@ Haszno Score: **73**/100
 
 - [Consulting &amp; Engineering Manager](https://haszno.com/hu/allasok/kulso/583509) – Budapest · **73**
 
-## Trimble (1)
-
-Haszno Score: **75**/100
-
-- [Software Engineer (JavaScript, Node.js)](https://haszno.com/hu/allasok/kulso/757677) – Hungary, Portugal, Spain · **75** · 🆕
-
 ## Tulip Interfaces (4)
 
 Haszno Score: **91**/100
@@ -1425,13 +1418,6 @@ Haszno Score: **68**/100
 
 - [IT projektvezető partner](https://haszno.com/hu/allasok/kulso/601499) – Hungary · **68**
 - [Szenior menedzsment és informatikai tanácsadó](https://haszno.com/hu/allasok/kulso/601394) – Hungary · **68**
-
-## VÖRÖSKŐ Kft. (2)
-
-Haszno Score: **68**/100
-
-- [PHP fejlesztő](https://haszno.com/hu/allasok/kulso/506062) – Hungary · **68**
-- [Frontend fejlesztő](https://haszno.com/hu/allasok/kulso/506061) – Hungary · **68**
 
 ## WHC Heads (1)
 

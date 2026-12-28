@@ -1580,9 +1580,9 @@ Haszno Score: **79**/100
 
 ## SLOVNAFT, a.s. (20)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – Bratislava · **78**
+- [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – Bratislava · **73**
 - [Mechanik strojov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/655960) – Bratislava · **73**
 - [Mechanik/-čka analyzačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655959) – Bratislava · **73**
 - [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **73**
@@ -4093,9 +4093,9 @@ Haszno Score: **74**/100
 
 ## TLS Logistics, s.r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Dispečer kamionovej dopravy](https://haszno.com/hu/allasok/kulso/658718) – Greater Banska Bystrica Area · **59**
+- [Dispečer kamionovej dopravy](https://haszno.com/hu/allasok/kulso/658718) – Greater Banska Bystrica Area · **54**
 - [Hľadáme skúseného dispečera do tímu kamiónovej dopravy](https://haszno.com/hu/allasok/kulso/609154) – Sládkovičova 29, Banská Bystrica · **77**
 
 ## TM Sport s.r.o. (1)
@@ -4913,6 +4913,12 @@ Haszno Score: **73**/100
 - [AI Cloud DevOps Specialist(k)a – UNIQA CZ/SK](https://haszno.com/hu/allasok/kulso/553885) – Krasovského 15, Petržalka · **76**
 - [Manažér/ka korporátneho obchodu](https://haszno.com/hu/allasok/kulso/548769) – Krasovského 3986/15, Petržalka, Bratislava · **74**
 
+## UNIQA 4WARD (1)
+
+Haszno Score: **75**/100
+
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/759458) – Bratislava · remote · **75** · 🆕
+
 ## UNIQA 4WARD, organizačná zložka (1)
 
 Haszno Score: **71**/100
@@ -4966,9 +4972,9 @@ Haszno Score: **76**/100
 
 ## Unique People Košice (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Bratislava · remote · **68**
+- [Senior Software Tester s nemčinou - Bratislava (Manuálny aj automatizovaný testing, Playwright)](https://haszno.com/hu/allasok/kulso/586383) – Bratislava · remote · **66**
 
 ## UNITAS Group, s. r. o. (1)
 
@@ -6202,9 +6208,9 @@ Haszno Score: **77**/100
 
 ## Wesconi s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Interim Purchasing &amp; Logistics Lead](https://haszno.com/hu/allasok/kulso/658716) – Banska Bystrica · **73**
+- [Interim Purchasing &amp; Logistics Lead](https://haszno.com/hu/allasok/kulso/658716) – Banska Bystrica · **68**
 - [Plant Manager](https://haszno.com/hu/allasok/kulso/579240) – Nitriansky kraj · **79**
 
 ## WEST BUSSINES, s.r.o. (1)

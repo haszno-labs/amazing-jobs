@@ -282,9 +282,9 @@ Haszno Score: **70**/100
 
 ## Bluprintx (1)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/658132) – Budapest, Hungary · **85**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/658132) – Budapest, Hungary · **82**
 
 ## Borondy Zsuzsanna Erzsebet (1)
 
@@ -921,9 +921,9 @@ Haszno Score: **81**/100
 
 ## Helloparks Partnership C V Magyarországi Fióktelepe (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Development Analyst](https://haszno.com/hu/allasok/kulso/589037) – Budapest · **83**
+- [Development Analyst](https://haszno.com/hu/allasok/kulso/589037) – Budapest · **81**
 - [Client Relationship Manager](https://haszno.com/hu/allasok/kulso/261228) – Hungary · **70**
 
 ## Hiflylabs (4)
@@ -1018,9 +1018,9 @@ Haszno Score: **83**/100
 
 ## Hunland Group Holding Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Telepi koordinátor - Takácsi](https://haszno.com/hu/allasok/kulso/593750) – Bugyi · **79**
+- [Telepi koordinátor - Takácsi](https://haszno.com/hu/allasok/kulso/593750) – Bugyi · **74**
 
 ## Ihi Magyarország Zrt. (1)
 
@@ -1108,7 +1108,7 @@ Haszno Score: **70**/100
 
 ## K H Bank Zrt. (10)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [ügyfélszerzési specialista - Budapest, XIV., AJTÓSI DÜRER SOR](https://haszno.com/hu/allasok/kulso/660574) – Budapest · **85**
 - [ügyfélponti tanácsadó - KAPUVÁR](https://haszno.com/hu/allasok/kulso/650718) – Kapuvar · **80**
@@ -1117,8 +1117,8 @@ Haszno Score: **81**/100
 - [ügyfélponti tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/575322) – Kisvárda · **81**
 - [univerzális tanácsadó - Sárospatak](https://haszno.com/hu/allasok/kulso/532541) – Sarospatak · **78**
 - [ügyfélponti tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/507728) – Kisvarda · **78**
-- [ügyfélponti tanácsadó - Gyömrő](https://haszno.com/hu/allasok/kulso/450626) – Gyömrő · **83**
-- [univerzális tanácsadó - Hódmezővásárhely](https://haszno.com/hu/allasok/kulso/450624) – Hódmezővásárhely · **78**
+- [ügyfélponti tanácsadó - Gyömrő](https://haszno.com/hu/allasok/kulso/450626) – Gyömrő · **80**
+- [univerzális tanácsadó - Hódmezővásárhely](https://haszno.com/hu/allasok/kulso/450624) – Hódmezővásárhely · **75**
 - [univerzális tanácsadó - Mátészalka](https://haszno.com/hu/allasok/kulso/442426) – Mateszalka · **80**
 
 ## K H Biztosito Zartkoruen Mukodo Reszvenytarsasag (1)
@@ -1624,9 +1624,9 @@ Haszno Score: **70**/100
 
 ## Oeko Tex AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [PRODUCT OWNER](https://haszno.com/hu/allasok/kulso/601332) – Hungary · **65**
+- [PRODUCT OWNER](https://haszno.com/hu/allasok/kulso/601332) – Hungary · **63**
 
 ## OKTATÁSI ÉS GYERMEKÜGYI MINISZTÉRIUM (1)
 
@@ -1698,9 +1698,9 @@ Haszno Score: **73**/100
 
 ## Pedrano Hazepito Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Épületvillamossági csoportvezető](https://haszno.com/hu/allasok/kulso/589130) – Budapest · **78**
+- [Épületvillamossági csoportvezető](https://haszno.com/hu/allasok/kulso/589130) – Budapest · **76**
 
 ## PENNY (1)
 

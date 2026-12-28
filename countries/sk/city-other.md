@@ -737,7 +737,7 @@
 
 ## Greater Banska Bystrica Area (1)
 
-- [Dispečer kamionovej dopravy](https://haszno.com/hu/allasok/kulso/658718) – TLS Logistics, s.r.o. – Greater Banska Bystrica Area · **59**
+- [Dispečer kamionovej dopravy](https://haszno.com/hu/allasok/kulso/658718) – TLS Logistics, s.r.o. – Greater Banska Bystrica Area · **54**
 
 ## Gúta (4)
 

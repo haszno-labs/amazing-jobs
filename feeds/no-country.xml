@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T15:11:54.611Z</updated>
+  <updated>2026-12-28T16:11:40.136Z</updated>
   <entry>
     <title>Senior Machine Learning Engineer – NLP/LLM – Thomson Reuters</title>
     <id>https://haszno.com/hu/allasok/kulso/758943</id>
@@ -383,14 +383,6 @@
     <summary>Denver, CO · Haszno Score 78/100</summary>
   </entry>
   <entry>
-    <title>AI Reimagination Engineer – Micron Technology</title>
-    <id>https://haszno.com/hu/allasok/kulso/745507</id>
-    <link href="https://haszno.com/hu/allasok/kulso/745507"/>
-    <published>2026-12-27T23:44:04.873Z</published>
-    <updated>2026-12-27T23:44:04.873Z</updated>
-    <summary>Boise, ID · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
     <title>Global Communications Manager (m/f/d) – BMZ Battery Solutions GmbH</title>
     <id>https://haszno.com/hu/allasok/kulso/747380</id>
     <link href="https://haszno.com/hu/allasok/kulso/747380"/>
@@ -405,5 +397,13 @@
     <published>2026-12-27T22:40:27.445Z</published>
     <updated>2026-12-27T22:40:27.445Z</updated>
     <summary>Dallas, TX · Haszno Score 81/100</summary>
+  </entry>
+  <entry>
+    <title>Customer &amp; Product Manager (CPM) (m/f/d) – BMZ Battery Solutions GmbH</title>
+    <id>https://haszno.com/hu/allasok/kulso/747383</id>
+    <link href="https://haszno.com/hu/allasok/kulso/747383"/>
+    <published>2026-12-27T22:30:31.000Z</published>
+    <updated>2026-12-27T22:30:31.000Z</updated>
+    <summary>Karlstein am Main · Haszno Score 88/100</summary>
   </entry>
 </feed>

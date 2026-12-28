@@ -177,9 +177,9 @@ Haszno Score: **68**/100
 
 ## Lidl (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Bolti dolgozó - Székesfehérvár, Farkasvermi köz 1. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644109) – Székesfehérvár · **82**
+- [Bolti dolgozó - Székesfehérvár, Farkasvermi köz 1. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644109) – Székesfehérvár · **77**
 
 ## Magyar Posta Zrt. (1)
 
@@ -255,10 +255,10 @@ Haszno Score: **73**/100
 
 ## Profession Services (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Order handler](https://haszno.com/hu/allasok/kulso/524246) – Székesfehérvár · **70**
-- [Junior Project Proposal Engineer – German speaking](https://haszno.com/hu/allasok/kulso/442300) – Székesfehérvár · **75**
+- [Junior Project Proposal Engineer – German speaking](https://haszno.com/hu/allasok/kulso/442300) – Székesfehérvár · **72**
 
 ## Rack Auto Kft. (1)
 

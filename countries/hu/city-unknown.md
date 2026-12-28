@@ -478,12 +478,6 @@ Haszno Score: **65**/100
 
 - [FP&amp;A Cost Management Lead](https://haszno.com/hu/allasok/kulso/523507) – Hungary · **65**
 
-## Ceglédi Tankerületi Központ (1)
-
-Haszno Score: **59**/100
-
-- [Gyógypedagógus/ autizmus spektrum szakirányú végzettség](https://haszno.com/hu/allasok/kulso/479455) – Hungary · **59**
-
 ## Ceh Zrt. (2)
 
 Haszno Score: **71**/100
@@ -560,9 +554,9 @@ Haszno Score: **75**/100
 
 ## Cogstate (1)
 
-Haszno Score: **82**/100
+Haszno Score: **78**/100
 
-- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **82**
+- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **78**
 
 ## Colibri Kft. (1)
 
@@ -1168,9 +1162,9 @@ Haszno Score: **67**/100
 
 ## Havi Logistics Kft. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Szállítási koordinátor](https://haszno.com/hu/allasok/kulso/450642) – Hungary · **68**
+- [Szállítási koordinátor](https://haszno.com/hu/allasok/kulso/450642) – Hungary · **65**
 - [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/218883) – Hungary · **70**
 
 ## Haworth Schweiz AG (1)
@@ -1318,7 +1312,7 @@ Haszno Score: **39**/100
 - [Middle Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628154) – Hungary · **41**
 - [Client Success Representative (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628153) – Hungary · **39**
 - [Client Success, Content Solutions (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628152) – Hungary · **39**
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628151) – Hungary · **44**
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628151) – Hungary · **42**
 
 ## Instructure Hungary Kft. (2)
 
@@ -1661,9 +1655,9 @@ Haszno Score: **76**/100
 
 ## Lime Kiraly Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Gépkocsivezető, kiszállító](https://haszno.com/hu/allasok/kulso/589071) – Hungary · **65**
+- [Gépkocsivezető, kiszállító](https://haszno.com/hu/allasok/kulso/589071) – Hungary · **63**
 
 ## Lpp Hungary Kft. (1)
 
@@ -1946,7 +1940,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [LNG ship operator](https://haszno.com/hu/allasok/kulso/741114) – Hungary · **70** · 🆕
+- [LNG ship operator](https://haszno.com/hu/allasok/kulso/741114) – Hungary · **70**
 
 ## Mylife Diabetes Care AG (1)
 
@@ -2035,9 +2029,9 @@ Haszno Score: **71**/100
 
 ## Oeko Tex AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [PRODUCT OWNER](https://haszno.com/hu/allasok/kulso/601332) – Hungary · **65**
+- [PRODUCT OWNER](https://haszno.com/hu/allasok/kulso/601332) – Hungary · **63**
 
 ## Oms Retail Kft. (2)
 
@@ -2185,9 +2179,9 @@ Haszno Score: **61**/100
 
 ## Precipart SA (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Supply Chain Manager, Europe](https://haszno.com/hu/allasok/kulso/589103) – Hungary · **65**
+- [Supply Chain Manager, Europe](https://haszno.com/hu/allasok/kulso/589103) – Hungary · **63**
 
 ## Precision for Medicine (4)
 
@@ -2253,12 +2247,12 @@ Haszno Score: **74**/100
 
 ## Prohuman Zrt. (7)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [FM területi vezető](https://haszno.com/hu/allasok/kulso/629724) – Hungary · **75**
 - [Medior bérszámfejtő](https://haszno.com/hu/allasok/kulso/589214) – Hungary · **78**
 - [FM Adminisztrátor](https://haszno.com/hu/allasok/kulso/475705) – Hungary · **73**
-- [Autóbuszvezető](https://haszno.com/hu/allasok/kulso/450643) – Hungary · **73**
+- [Autóbuszvezető](https://haszno.com/hu/allasok/kulso/450643) – Hungary · **70**
 - [Junior Könyvelő](https://haszno.com/hu/allasok/kulso/426228) – Hungary · **75**
 - [Szárazépítő](https://haszno.com/hu/allasok/kulso/426218) – Hungary · **70**
 - [Burkoló](https://haszno.com/hu/allasok/kulso/157231) – Hungary · **66**
@@ -2722,11 +2716,10 @@ Haszno Score: **67**/100
 
 - [App Testers wanted in Hungary!](https://haszno.com/hu/allasok/kulso/131027) – Hungary · remote · **67**
 
-## Tether Operations Limited (4)
+## Tether Operations Limited (3)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
-- [Head of Regulatory Affairs-Europe ( Digital Assets &amp; Fintech exposure)](https://haszno.com/hu/allasok/kulso/747666) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **88** · 🆕
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/551275) – Hungary · remote · **84**
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/525779) – Hungary · remote · **89**
 - [HRIS &amp; People Technology Operations Specialist](https://haszno.com/hu/allasok/kulso/95233) – Hungary · remote · **82**
@@ -2752,12 +2745,6 @@ Haszno Score: **69**/100
 Haszno Score: **75**/100
 
 - [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598214) – Hungary · **75**
-
-## thyssenkrupp (1)
-
-Haszno Score: **62**/100
-
-- [Szenzorfejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479456) – Hungary · **62**
 
 ## Thyssenkrupp Components Technology Hungary Kft. (2)
 
@@ -2819,12 +2806,6 @@ Haszno Score: **67**/100
 Haszno Score: **67**/100
 
 - [Lakkozási Technológiai Mérnök](https://haszno.com/hu/allasok/kulso/524048) – Hungary · **67**
-
-## Trimble (1)
-
-Haszno Score: **75**/100
-
-- [Software Engineer (JavaScript, Node.js)](https://haszno.com/hu/allasok/kulso/757677) – Hungary, Portugal, Spain · **75** · 🆕
 
 ## TSMG (4)
 
@@ -2985,13 +2966,6 @@ Haszno Score: **70**/100
 Haszno Score: **63**/100
 
 - [Spedíciós vezető](https://haszno.com/hu/allasok/kulso/589169) – Hungary · **63**
-
-## VÖRÖSKŐ Kft. (2)
-
-Haszno Score: **68**/100
-
-- [PHP fejlesztő](https://haszno.com/hu/allasok/kulso/506062) – Hungary · **68**
-- [Frontend fejlesztő](https://haszno.com/hu/allasok/kulso/506061) – Hungary · **68**
 
 ## Wallis Motor Pest Kft. (1)
 

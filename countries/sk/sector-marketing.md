@@ -2435,11 +2435,11 @@ Haszno Score: **73**/100
 
 ## Regus (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/673616) – Nitra · **72**
 - [Community Associate Trainee](https://haszno.com/hu/allasok/kulso/658720) – Žilina · **72**
-- [Community Associate Trainee (Part-time)](https://haszno.com/hu/allasok/kulso/658719) – Bratislava · **72**
+- [Community Associate Trainee (Part-time)](https://haszno.com/hu/allasok/kulso/658719) – Bratislava · **67**
 
 ## RENOVIN s.r.o. (1)
 

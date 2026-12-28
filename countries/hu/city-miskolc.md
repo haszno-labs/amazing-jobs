@@ -198,9 +198,9 @@ Haszno Score: **79**/100
 
 ## Ten Pao Electronics Hungary Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Miskolc · **73**
+- [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Miskolc · **71**
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 

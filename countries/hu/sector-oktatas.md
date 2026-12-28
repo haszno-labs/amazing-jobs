@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-91 open jobs · 65 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+90 open jobs · 64 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -89,12 +89,6 @@ Haszno Score: **67**/100
 Haszno Score: **73**/100
 
 - [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **73**
-
-## Ceglédi Tankerületi Központ (1)
-
-Haszno Score: **59**/100
-
-- [Gyógypedagógus/ autizmus spektrum szakirányú végzettség](https://haszno.com/hu/allasok/kulso/479455) – Hungary · **59**
 
 ## Cloudbeds (1)
 

@@ -157,9 +157,9 @@ Haszno Score: **77**/100
 
 ## Rogue Credit Union (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/659231) – Medford, OR · **71**
+- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/659231) – Medford, OR · **66**
 
 ## SAP (6)
 

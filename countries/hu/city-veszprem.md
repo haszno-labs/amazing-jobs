@@ -107,9 +107,9 @@ Haszno Score: **68**/100
 
 ## Lidl (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Bolti dolgozó - Veszprém, Észak-keleti útgyűrű 2. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644116) – Veszprém · **82**
+- [Bolti dolgozó - Veszprém, Észak-keleti útgyűrű 2. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644116) – Veszprém · **77**
 
 ## Lpp Hungary Kft. (1)
 
@@ -224,6 +224,6 @@ Haszno Score: **83**/100
 
 ## VÖRÖSKŐ Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/644124) – Veszprém · **80**
+- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/644124) – Veszprém · **75**

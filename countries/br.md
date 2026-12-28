@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-297 open jobs · 184 companies · Haszno Score 71/100 · 🆕 18 new in 24 h
+297 open jobs · 184 companies · Haszno Score 71/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Engenheiro de IA (Senior)](https://haszno.com/hu/allasok/kulso/758941) – EY – Blumenau, Santa Catarina, Brazil · **76** · 🆕
 - [Vistoriador de Prévia - Acompanhada](https://haszno.com/hu/allasok/kulso/757676) – PLANETUN TECNOLOGIA DA INFORMACAO – Brazil · **70** · 🆕
@@ -23,7 +23,6 @@
 - [ServiceNow Developer](https://haszno.com/hu/allasok/kulso/747669) – Cloud People – Brazil · **70** · 🆕
 - [Front end Engineer \[Brazil\]](https://haszno.com/hu/allasok/kulso/747777) – Arena Analytics – Brazil · **70** · 🆕
 - [Auditor Líder Rainforest](https://haszno.com/hu/allasok/kulso/747786) – QIMA – Brazil · **70** · 🆕
-- [AI Developer – Legal Services](https://haszno.com/hu/allasok/kulso/739736) – Virtustant – Brazil · remote · **73** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -1078,10 +1077,10 @@ Haszno Score: **65**/100
 
 ## TRM Labs (4)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/707609) – São Paulo, Brazil · **78**
-- [Software Engineer, Marketing AI &amp; Automation](https://haszno.com/hu/allasok/kulso/659227) – São Paulo, Brazil · **76**
+- [Software Engineer, Marketing AI &amp; Automation](https://haszno.com/hu/allasok/kulso/659227) – São Paulo, Brazil · **71**
 - [Senior Data Scientist, Full Stack (Brazil)](https://haszno.com/hu/allasok/kulso/520894) – Brazil · remote · **77**
 - [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/520891) – Brazil · remote · **71**
 
@@ -1170,7 +1169,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **73**/100
 
-- [AI Developer – Legal Services](https://haszno.com/hu/allasok/kulso/739736) – Brazil · remote · **73** · 🆕
+- [AI Developer – Legal Services](https://haszno.com/hu/allasok/kulso/739736) – Brazil · remote · **73**
 
 ## VONBZ (1)
 

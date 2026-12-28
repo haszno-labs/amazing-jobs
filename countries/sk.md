@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,459 open jobs · 3,604 companies · Haszno Score 73/100 · 🆕 162 new in 24 h
+10,460 open jobs · 3,605 companies · Haszno Score 73/100 · 🆕 163 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,301)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,293)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,484 | 44 |
+| [Bratislava](sk/city-bratislava.md) | 2,485 | 45 |
 | [Košice](sk/city-kosice.md) | 524 | 8 |
 | [Nitra](sk/city-nitra.md) | 365 | 12 |
 | [Trnava](sk/city-trnava.md) | 274 | 2 |
@@ -117,7 +117,7 @@
 | [Marketing](sk/sector-marketing.md) | 856 | 12 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 724 | 9 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 543 | 13 |
-| [IT](sk/sector-it.md) | 533 | 9 |
+| [IT](sk/sector-it.md) | 534 | 10 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 480 | 12 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 466 | 6 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 289 | 1 |
@@ -134,8 +134,9 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (162)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (163)
 
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/759458) – UNIQA 4WARD – Bratislava · remote · **75** · 🆕
 - [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75** · 🆕
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Canonical – Bratislava · remote · **79** · 🆕
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Legend – Bratislava · **76** · 🆕
@@ -175,5 +176,4 @@
 - [Projektový manážér/manažérka](https://haszno.com/hu/allasok/kulso/756903) – VIPO a. s. – Partizánske · **72** · 🆕
 - [Strojný konštruktér/konštruktérka](https://haszno.com/hu/allasok/kulso/756902) – VIPO a. s. – Partizánske · **72** · 🆕
 - [IT špecialista/špecialistka](https://haszno.com/hu/allasok/kulso/756901) – VIPO a. s. – Partizánske · **72** · 🆕
-- [Oftalmológ](https://haszno.com/hu/allasok/kulso/756900) – PATRIX Quality s. r. o. – Humenné · **65** · 🆕
-- … 122 more, marked 🆕 in [the company list](sk/companies.md)
+- … 123 more, marked 🆕 in [the company list](sk/companies.md)
