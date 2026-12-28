@@ -6,6 +6,18 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4** · [5](companies-5.md)
 
+## ROTOX s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Servisný technik / -čka](https://haszno.com/hu/allasok/kulso/549877) – Trnavský kraj · **76**
+
+## Rova - servis, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Servisný pracovník zdvíhacích zariadení (výťahy)](https://haszno.com/hu/allasok/kulso/585401) – Bratislava · **74**
+
 ## ROVA-SK a.s. (2)
 
 Haszno Score: **82**/100
@@ -3952,11 +3964,12 @@ Haszno Score: **74**/100
 
 - [Asistentka/asistent predaja v predajni Tescoma v Bratislave OC Bory](https://haszno.com/hu/allasok/kulso/579178) – Bratislava · **74**
 
-## TESEC, s.r.o. (1)
+## TESEC, s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **80**/100
 
-- [Nastavovač/ka aplikátorov, strojov (mimo CNC strojov)](https://haszno.com/hu/allasok/kulso/579353) – Kremnička 87, Banská Bystrica · **72**
+- [Majster/majsterka výroby](https://haszno.com/hu/allasok/kulso/763298) – Ružomberok · **82** · 🆕
+- [Nastavovač/ka aplikátorov, strojov (mimo CNC strojov)](https://haszno.com/hu/allasok/kulso/579353) – Kremnička 87, Banská Bystrica · **77**
 
 ## Tessero Czech Republic s.r.o. (1)
 
@@ -6748,15 +6761,3 @@ Haszno Score: **64**/100
 Haszno Score: **57**/100
 
 - [Vychovávateľ](https://haszno.com/hu/allasok/kulso/594923) – Bratislava · **57**
-
-## Základná škola s materskou školou, Hlavná 293, Častá (1)
-
-Haszno Score: **66**/100
-
-- [učiteľ/učiteľka pre I. stupeň ZŠ](https://haszno.com/hu/allasok/kulso/582338) – Základná škola s materskou školou, Hlavná, Častá · **66**
-
-## Základná škola s materskou školou, Na Hôrke 30, Nitra (1)
-
-Haszno Score: **58**/100
-
-- [Učiteľ/ka biológia - fyzika, II. stupeň základnej školy](https://haszno.com/hu/allasok/kulso/592691) – Základná škola, Na Hôrke, Nitra · **58**

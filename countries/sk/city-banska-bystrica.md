@@ -716,9 +716,9 @@ Haszno Score: **83**/100
 
 ## TESEC, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
-- [Nastavovač/ka aplikátorov, strojov (mimo CNC strojov)](https://haszno.com/hu/allasok/kulso/579353) – Kremnička 87, Banská Bystrica · **72**
+- [Nastavovač/ka aplikátorov, strojov (mimo CNC strojov)](https://haszno.com/hu/allasok/kulso/579353) – Kremnička 87, Banská Bystrica · **77**
 
 ## TINRON, s.r.o. (1)
 

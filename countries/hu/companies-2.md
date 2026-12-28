@@ -6,18 +6,6 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
-## Nn Biztosito Zrt. (1)
-
-Haszno Score: **70**/100
-
-- [Contact center munkatárs](https://haszno.com/hu/allasok/kulso/316089) – Budapest · **70**
-
-## No Limit Logistics Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Ügyfélszolgálati specialista/Diszpécser](https://haszno.com/hu/allasok/kulso/572090) – Biatorbágy · **73**
-
 ## Nobel Biocare (1)
 
 Haszno Score: **71**/100
@@ -1661,17 +1649,19 @@ Haszno Score: **73**/100
 - [Talent Sourcing Partner (French Speaking)](https://haszno.com/hu/allasok/kulso/537768) – Hungary · **67**
 - [Domain Engineer](https://haszno.com/hu/allasok/kulso/537762) – Hungary · **67**
 
-## SAP (12)
+## SAP (14)
 
 Haszno Score: **75**/100
 
+- [AI Platform Engineer, ML Engineering — Site Reliability](https://haszno.com/hu/allasok/kulso/763855) – Budapest · **78**
+- [AI Platform Engineer Expert, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/763854) – Budapest · **78**
 - [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/735378) – Budapest · **78**
 - [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **78**
 - [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **76**
 - [Junior AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/675329) – Budapest · **76**
 - [Product Builder - Agentic Supply Chain Planning](https://haszno.com/hu/allasok/kulso/675322) – Budapest · **78**
 - [AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/663240) – Budapest · **76**
-- [AI &amp; Business Intelligence Data Engineer](https://haszno.com/hu/allasok/kulso/663232) – Budapest · **78**
+- [AI &amp; Business Intelligence Data Engineer](https://haszno.com/hu/allasok/kulso/663232) – Budapest · **73**
 - [Application Engineer - Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/641732) – Budapest · **73**
 - [Junior Machine Learning Engineer -Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/625006) – Budapest · **78**
 - [AI Adoption &amp; Change Lead](https://haszno.com/hu/allasok/kulso/611981) – Budapest · **71**
@@ -3062,9 +3052,9 @@ Haszno Score: **67**/100
 
 ## The Magnum Ice Cream Company (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **64**
+- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **62**
 
 ## The St Regis Budapest Hotel (3)
 

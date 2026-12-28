@@ -2183,9 +2183,9 @@ Haszno Score: **71**/100
 
 ## The Magnum Ice Cream Company (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **64**
+- [Mitigation Coordinator Ice Cream](https://haszno.com/hu/allasok/kulso/594503) – Budapest · **62**
 
 ## Thermo Fisher Scientific (3)
 

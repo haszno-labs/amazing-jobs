@@ -115,9 +115,9 @@ Haszno Score: **71**/100
 
 ## Sigma Software (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **72**
+- [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **70**
 
 ## Tieto (2)
 

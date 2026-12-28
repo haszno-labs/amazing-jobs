@@ -2472,8 +2472,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **76**/100
 
-- [Maintenance Worker](https://haszno.com/hu/allasok/kulso/651126) – Wolverhampton · **78**
-- [Senior Administrator](https://haszno.com/hu/allasok/kulso/651124) – Bradford · **80**
+- [Maintenance Worker](https://haszno.com/hu/allasok/kulso/651126) – Wolverhampton · **73**
+- [Senior Administrator](https://haszno.com/hu/allasok/kulso/651124) – Bradford · **75**
 - [Senior Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633414) – Hartlepool · **78**
 - [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633413) – Hartlepool · **76**
 - [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/617075) – Stockton-on-Tees · **74**
@@ -2630,9 +2630,9 @@ Haszno Score: **77**/100
 
 ## Xsolla (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/693701) – UK Only · remote · **80**
+- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/693701) – UK Only · remote · **78**
 
 ## Yell Ltd (1)
 

@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,492 open jobs · 3,612 companies · Haszno Score 73/100 · 🆕 193 new in 24 h
+10,495 open jobs · 3,612 companies · Haszno Score 73/100 · 🆕 196 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,322)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,325)
 
 ## By city – Települések szerint
 
@@ -49,7 +49,7 @@
 | [Galanta](sk/city-galanta.md) | 48 | 1 |
 | [Kechnec](sk/city-kechnec.md) | 48 | 1 |
 | [Pezinok](sk/city-pezinok.md) | 48 | 1 |
-| [Ružomberok](sk/city-ruzomberok.md) | 45 |  |
+| [Ružomberok](sk/city-ruzomberok.md) | 46 | 1 |
 | [Senica](sk/city-senica.md) | 43 |  |
 | [Hlohovec](sk/city-hlohovec.md) | 42 |  |
 | [Valaliky](sk/city-valaliky.md) | 42 |  |
@@ -104,7 +104,7 @@
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,657 | 31 |
+| [Other places – Többi település](sk/city-other.md) | 1,659 | 33 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 384 | 8 |
 
 ## By sector – Szakterület szerint
@@ -112,7 +112,7 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 367 | 10 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,620 | 85 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,623 | 88 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,080 | 15 |
 | [Marketing](sk/sector-marketing.md) | 863 | 19 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 725 | 10 |
@@ -134,7 +134,7 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (193)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (196)
 
 - [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – NATEK – Kosice · **78** · 🆕
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/762807) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
@@ -150,6 +150,9 @@
 - [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
 - [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
 - [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **82** · 🆕
+- [Krupiér/Krupiérka](https://haszno.com/hu/allasok/kulso/763300) – K-BET 7, s.r.o. – Kajot Intacto, Jána Hollého, Šaštín-Stráže-Šaštín · **84** · 🆕
+- [Čašník / čašníčka](https://haszno.com/hu/allasok/kulso/763299) – Hotel Bankov, a. s. – Dolný Bankov, Sever · **82** · 🆕
+- [Majster/majsterka výroby](https://haszno.com/hu/allasok/kulso/763298) – TESEC, s.r.o. – Ružomberok · **82** · 🆕
 - [Vnútorná a vonkajšia obsluha čerpacej stanice SHELL -Bajkalská /Popradská /mzda až do výšky 1500€](https://haszno.com/hu/allasok/kulso/761115) – SCARIS s.r. o. – Bratislava · **76** · 🆕
 - [Profesionálne náhradné rodičovstvo – osoba vykonávajúca profesionálnu náhradnú starostlivosť](https://haszno.com/hu/allasok/kulso/761114) – Centrum pre deti a rodiny Piešťany – Slovakia · remote · **71** · 🆕
 - [Social Media Specialist &amp; Design Expert](https://haszno.com/hu/allasok/kulso/761113) – Covestro (Slovakia) Services s. r. o. – Bratislava · **66** · 🆕
@@ -173,7 +176,4 @@
 - [Technik/technička BOZP](https://haszno.com/hu/allasok/kulso/759495) – Dopravný podnik Bratislava, akciová spoločnosť – Bratislava · **66** · 🆕
 - [Autoelektrikár/ka – divízia autobusov](https://haszno.com/hu/allasok/kulso/759494) – Dopravný podnik Bratislava, akciová spoločnosť – Bratislava · **66** · 🆕
 - [Začnite nový rok v novej práci! Hľadáme Operátora / Operátorku montáže](https://haszno.com/hu/allasok/kulso/759493) – INDEX NOSLUŠ s.r.o. – Prešov · **84** · 🆕
-- [Asistent/ka predaja - NEW YORKER - Lučenec - STOP.SHOP](https://haszno.com/hu/allasok/kulso/759492) – NEW YORKER Slovakia, s.r.o. – Lučenec · **82** · 🆕
-- [Vstúpte do nového roka so stabilnou prácou. Hľadáme Operátora / Operátorku CNC strojov](https://haszno.com/hu/allasok/kulso/759491) – INDEX NOSLUŠ s.r.o. – Prešov · **86** · 🆕
-- [Recepcia hotela – Guest Relations Specialist \| Hotel Dália Košice](https://haszno.com/hu/allasok/kulso/759490) – Eco-friendly Hotel Dália – Košice · **71** · 🆕
-- … 153 more, marked 🆕 in [the company list](sk/companies.md)
+- … 156 more, marked 🆕 in [the company list](sk/companies.md)

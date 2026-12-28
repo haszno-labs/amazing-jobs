@@ -1,6 +1,6 @@
 # AI – MI · Hungary – Magyarország
 
-52 open jobs · 34 companies · Haszno Score 78/100
+54 open jobs · 34 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -161,10 +161,12 @@ Haszno Score: **66**/100
 
 - [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/659231) – Medford, OR · **66**
 
-## SAP (6)
+## SAP (8)
 
 Haszno Score: **77**/100
 
+- [AI Platform Engineer, ML Engineering — Site Reliability](https://haszno.com/hu/allasok/kulso/763855) – Budapest · **78**
+- [AI Platform Engineer Expert, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/763854) – Budapest · **78**
 - [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/735378) – Budapest · **78**
 - [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **78**
 - [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **76**

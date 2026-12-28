@@ -1,11 +1,20 @@
 # Austria – Ausztria
 
-349 open jobs · 51 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+357 open jobs · 51 companies · Haszno Score 75/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [International Key Account Manager - Discount](https://haszno.com/hu/allasok/kulso/763330) – Red Bull GmbH – Austria · **86** · 🆕
+- [Team Assistant - Athlete Performance Center](https://haszno.com/hu/allasok/kulso/763331) – Red Bull GmbH – Austria · **84** · 🆕
+- [Senior Trademark Prosecution Attorney](https://haszno.com/hu/allasok/kulso/763332) – Red Bull GmbH – Austria · **88** · 🆕
+- [Legal Counsel Brand Enforcement Europe](https://haszno.com/hu/allasok/kulso/763333) – Red Bull GmbH – Austria · **86** · 🆕
+- [Media Platform Solutions Architect](https://haszno.com/hu/allasok/kulso/763334) – Red Bull GmbH – Austria · **86** · 🆕
+- [ESG-Berater\:in für Unternehmenskund\:innen](https://haszno.com/hu/allasok/kulso/763341) – Erste Group – Austria · **76** · 🆕
+- [Lehre zur/zum Bankkauffrau/-mann ab August 2027](https://haszno.com/hu/allasok/kulso/763343) – Erste Group – Austria · **76** · 🆕
+- [Leitung Marketing und Kommunikation (w \| m \| d)](https://haszno.com/hu/allasok/kulso/763344) – Erste Group – Austria · **76** · 🆕
+- [Facility Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/763345) – Erste Group – Austria · **76** · 🆕
 - [Pflichtpraktikant\:in Arbeitsfähigkeit &amp; Gesundheit](https://haszno.com/hu/allasok/kulso/747920) – ÖBB – Austria · **76** · 🆕
 - [Werkstudent\:in Central Support (19,25 Stunden/Woche)](https://haszno.com/hu/allasok/kulso/747917) – ÖBB – Austria · **76** · 🆕
 - [Studentische Aushilfe - Legal Servus Media](https://haszno.com/hu/allasok/kulso/747918) – Red Bull GmbH – Austria · **84** · 🆕
@@ -100,10 +109,14 @@ Haszno Score: **71**/100
 
 - [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – Rankweil, Vorarlberg, Austria · **71**
 
-## Erste Group (36)
+## Erste Group (40)
 
 Haszno Score: **74**/100
 
+- [Facility Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/763345) – Austria · **76** · 🆕
+- [Leitung Marketing und Kommunikation (w \| m \| d)](https://haszno.com/hu/allasok/kulso/763344) – Austria · **76** · 🆕
+- [Lehre zur/zum Bankkauffrau/-mann ab August 2027](https://haszno.com/hu/allasok/kulso/763343) – Austria · **76** · 🆕
+- [ESG-Berater\:in für Unternehmenskund\:innen](https://haszno.com/hu/allasok/kulso/763341) – Austria · **76** · 🆕
 - [Summer Analyst 2027 - Investment Division (all genders)](https://haszno.com/hu/allasok/kulso/623154) – Austria · **78**
 - [PrivatkundenberaterIn](https://haszno.com/hu/allasok/kulso/622029) – Austria · **71**
 - [Fund Manager - Fixed Income Credits](https://haszno.com/hu/allasok/kulso/622027) – Austria · **73**
@@ -350,10 +363,15 @@ Haszno Score: **77**/100
 - [Práce v zámeckém hotelu v Rakousku – recepční, pomocný kuchař/ka, samostatný kuchař/ka](https://haszno.com/hu/allasok/kulso/581907) – Baden, Rakúsko · **79**
 - [MICE Sales &amp; Operations Manager / Koordinator (m/w/d)](https://haszno.com/hu/allasok/kulso/576288) – Baden, Österreich · **73**
 
-## Red Bull GmbH (26)
+## Red Bull GmbH (30)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
+- [Media Platform Solutions Architect](https://haszno.com/hu/allasok/kulso/763334) – Austria · **86** · 🆕
+- [Legal Counsel Brand Enforcement Europe](https://haszno.com/hu/allasok/kulso/763333) – Austria · **86** · 🆕
+- [Senior Trademark Prosecution Attorney](https://haszno.com/hu/allasok/kulso/763332) – Austria · **88** · 🆕
+- [Team Assistant - Athlete Performance Center](https://haszno.com/hu/allasok/kulso/763331) – Austria · **84** · 🆕
+- [International Key Account Manager - Discount](https://haszno.com/hu/allasok/kulso/763330) – Austria · **86** · 🆕
 - [Studentische Aushilfe - Legal Servus Media](https://haszno.com/hu/allasok/kulso/747918) – Austria · **84** · 🆕
 - [Working Student Knowledge Management](https://haszno.com/hu/allasok/kulso/710112) – Austria · **84**
 - [Working Student Manufacturing](https://haszno.com/hu/allasok/kulso/710111) – Austria · **86**
@@ -366,7 +384,6 @@ Haszno Score: **83**/100
 - [HR Data &amp; Planning Specialist](https://haszno.com/hu/allasok/kulso/618089) – Austria · **79**
 - [Logistics Sustainability Specialist](https://haszno.com/hu/allasok/kulso/616159) – Austria · **81**
 - [Shop Assistant - 30 Stunden](https://haszno.com/hu/allasok/kulso/614091) – Austria · **79**
-- [Legal Counsel Brand Enforcement Europe](https://haszno.com/hu/allasok/kulso/614090) – Austria · **81**
 - [Praktikum Kommunikation Red Bull Österreich](https://haszno.com/hu/allasok/kulso/612334) – Austria · **80**
 - [Raw Material and Trims Specialist - AlphaTauri](https://haszno.com/hu/allasok/kulso/612333) – Austria · **86**
 - [International Key Account Manager - Discount](https://haszno.com/hu/allasok/kulso/612227) – Austria · **84**
@@ -458,11 +475,11 @@ Haszno Score: **75**/100
 - [Koch (m/w/d), 40 Std./Woche, IM46G](https://haszno.com/hu/allasok/kulso/621557) – Austria · **73**
 - [Abteilungsleitung Verkauf Feinkost (m/w/d) 38,5 Std./Wo](https://haszno.com/hu/allasok/kulso/621555) – Austria · **73**
 - [Verkäufer Allrounder (m/w/d) 20-38,5 Std./Wo - SPAR…](https://haszno.com/hu/allasok/kulso/621547) – Austria · **71**
-- [Verkäufer Feinkost (m/w/d) 20 Std./Wo - 3470 Kirchberg am…](https://haszno.com/hu/allasok/kulso/612024) – Austria · **78**
-- [LKW Fahrer (m/w/d), 20 - 40 Std./Woche, IM71B](https://haszno.com/hu/allasok/kulso/612023) – Austria · **78**
-- [Mitarbeiter Büro mit Kassenaufsichtstätigkeiten (m/w/d), 30…](https://haszno.com/hu/allasok/kulso/612022) – Austria · **78**
-- [Verkäufer Feinkost (m/w/d) 20 Std./Wo - 3071 Böheimkirchen,…](https://haszno.com/hu/allasok/kulso/612021) – Austria · **78**
-- [Stellvertretende Filialleitung in Ausbildung (m/w/d) 38,5…](https://haszno.com/hu/allasok/kulso/612020) – Austria · **78**
+- [Verkäufer Feinkost (m/w/d) 20 Std./Wo - 3470 Kirchberg am…](https://haszno.com/hu/allasok/kulso/612024) – Austria · **76**
+- [LKW Fahrer (m/w/d), 20 - 40 Std./Woche, IM71B](https://haszno.com/hu/allasok/kulso/612023) – Austria · **76**
+- [Mitarbeiter Büro mit Kassenaufsichtstätigkeiten (m/w/d), 30…](https://haszno.com/hu/allasok/kulso/612022) – Austria · **76**
+- [Verkäufer Feinkost (m/w/d) 20 Std./Wo - 3071 Böheimkirchen,…](https://haszno.com/hu/allasok/kulso/612021) – Austria · **76**
+- [Stellvertretende Filialleitung in Ausbildung (m/w/d) 38,5…](https://haszno.com/hu/allasok/kulso/612020) – Austria · **76**
 - [Experte Bestandscontrolling und ERP-Prozesse (m/w/d)](https://haszno.com/hu/allasok/kulso/612019) – Austria · **76**
 - [Verkäufer Feinkost (m/w/d) 30 Std./Wo - 1030 Wien,…](https://haszno.com/hu/allasok/kulso/612018) – Austria · **78**
 - [Verkäufer Feinkost (m/w/d) 30 Std./Wo - 2524 Teesdorf, Wr.…](https://haszno.com/hu/allasok/kulso/612017) – Austria · **78**

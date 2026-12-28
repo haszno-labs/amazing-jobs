@@ -1,10 +1,22 @@
 # United States – Egyesült Államok
 
-9,495 open jobs · 6,632 companies · Haszno Score 72/100 · 🆕 412 new in 24 h
+9,496 open jobs · 6,632 companies · Haszno Score 72/100 · 🆕 402 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
+
+## StoneWorks Masonry, LLC (1)
+
+Haszno Score: **70**/100
+
+- [Construction Laborer](https://haszno.com/hu/allasok/kulso/704821) – Ketchum, ID · **70**
+
+## STONEY BROOK GARDENS (1)
+
+Haszno Score: **63**/100
+
+- [Landscape laborer](https://haszno.com/hu/allasok/kulso/700656) – Cape Neddick, ME · **63**
 
 ## STONEY BROOK LANDSCAPING LLC (2)
 
@@ -3274,8 +3286,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Events Manager](https://haszno.com/hu/allasok/kulso/746623) – United States · remote · **76** · 🆕
-- [Operations Analyst](https://haszno.com/hu/allasok/kulso/746618) – United States · remote · **78** · 🆕
+- [Events Manager](https://haszno.com/hu/allasok/kulso/746623) – United States · remote · **76**
+- [Operations Analyst](https://haszno.com/hu/allasok/kulso/746618) – United States · remote · **78**
 
 ## United Concrete Company (1)
 

@@ -1,8 +1,12 @@
 # Ružomberok · Slovakia – Szlovákia
 
-45 open jobs · 39 companies · Haszno Score 71/100
+46 open jobs · 40 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Majster/majsterka výroby](https://haszno.com/hu/allasok/kulso/763298) – TESEC, s.r.o. – Ružomberok · **82** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -224,6 +228,12 @@ Haszno Score: **64**/100
 Haszno Score: **65**/100
 
 - [Servisný technik požiarno-technických zariadení](https://haszno.com/hu/allasok/kulso/609237) – Ružomberok · **65**
+
+## TESEC, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Majster/majsterka výroby](https://haszno.com/hu/allasok/kulso/763298) – Ružomberok · **82** · 🆕
 
 ## TRANSFER \| Personálna agentúra (1)
 

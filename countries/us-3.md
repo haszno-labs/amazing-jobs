@@ -1,10 +1,17 @@
 # United States – Egyesült Államok
 
-9,495 open jobs · 6,632 companies · Haszno Score 72/100 · 🆕 412 new in 24 h
+9,496 open jobs · 6,632 companies · Haszno Score 72/100 · 🆕 402 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · **3** · [4](us-4.md)
+
+## Manifest Law (2)
+
+Haszno Score: **77**/100
+
+- [Senior Business Immigration Attorney - Enterprise Accounts](https://haszno.com/hu/allasok/kulso/652086) – United States · remote · **76**
+- [Business Immigration Attorney - Enterprise Accounts](https://haszno.com/hu/allasok/kulso/652081) – United States · remote · **78**
 
 ## Manor Gardens, LLC (1)
 
@@ -5812,8 +5819,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Staff Platform Engineer](https://haszno.com/hu/allasok/kulso/746619) – United States · remote · **76** · 🆕
-- [Head of Machine Learning](https://haszno.com/hu/allasok/kulso/746614) – United States · remote · **78** · 🆕
+- [Staff Platform Engineer](https://haszno.com/hu/allasok/kulso/746619) – United States · remote · **76**
+- [Head of Machine Learning](https://haszno.com/hu/allasok/kulso/746614) – United States · remote · **78**
 - [Staff Applied AI Engineer](https://haszno.com/hu/allasok/kulso/737461) – United States · remote · **78**
 - [Trust &amp; Safety Lead, Education](https://haszno.com/hu/allasok/kulso/665886) – United States · remote · **78**
 - [Product Operations Manager](https://haszno.com/hu/allasok/kulso/665879) – United States · remote · **80**
@@ -12229,15 +12236,3 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/699703) – Shelbyville, TN · **65**
-
-## StoneWorks Masonry, LLC (1)
-
-Haszno Score: **70**/100
-
-- [Construction Laborer](https://haszno.com/hu/allasok/kulso/704821) – Ketchum, ID · **70**
-
-## STONEY BROOK GARDENS (1)
-
-Haszno Score: **63**/100
-
-- [Landscape laborer](https://haszno.com/hu/allasok/kulso/700656) – Cape Neddick, ME · **63**

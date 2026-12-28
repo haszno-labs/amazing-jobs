@@ -123,9 +123,9 @@ Haszno Score: **80**/100
 
 ## Aleph (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [Client Solutions Manager - ChatGPT Ads by Aleph](https://haszno.com/hu/allasok/kulso/509798) – Slovakia · **59**
+- [Client Solutions Manager - ChatGPT Ads by Aleph](https://haszno.com/hu/allasok/kulso/509798) – Slovakia · **54**
 
 ## ALEX PETERSON s.r.o. (1)
 

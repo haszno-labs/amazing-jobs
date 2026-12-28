@@ -1,11 +1,12 @@
 # India
 
-317 open jobs · 212 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
+318 open jobs · 213 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
+- [Artificial Intelligence Developer](https://haszno.com/hu/allasok/kulso/763896) – Kaufman Rossin – Bengaluru, Karnataka, India · **71** · 🆕
 - [Project Manager](https://haszno.com/hu/allasok/kulso/763045) – Civica – India · **70** · 🆕
 - [AI/ML Engineer (Python &amp; AI Automation) \| Indore, In-house \| 0–1.5 years](https://haszno.com/hu/allasok/kulso/759467) – ASHWARYA INFOTECH – Indore, Madhya Pradesh, India · **59** · 🆕
 - [SLIMS Technical Consultant](https://haszno.com/hu/allasok/kulso/763148) – Agilent Technologies – India · **77** · 🆕
@@ -694,6 +695,12 @@ Haszno Score: **74**/100
 Haszno Score: **80**/100
 
 - [Senior GCP Engineer – Terraform &amp; Technical Coordination \| 100% Remote (India)](https://haszno.com/hu/allasok/kulso/680162) – India · **80**
+
+## Kaufman Rossin (1)
+
+Haszno Score: **71**/100
+
+- [Artificial Intelligence Developer](https://haszno.com/hu/allasok/kulso/763896) – Bengaluru, Karnataka, India · **71** · 🆕
 
 ## KodeKloud (1)
 

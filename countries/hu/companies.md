@@ -2934,7 +2934,7 @@ Haszno Score: **85**/100
 - [Social Content Creative](https://haszno.com/hu/allasok/kulso/747376) – Budapest · **80**
 - [Programme Director](https://haszno.com/hu/allasok/kulso/747373) – Budapest · **78**
 - [Shopify Developer](https://haszno.com/hu/allasok/kulso/747370) – Budapest · **84**
-- [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – Budapest · **82** · 🆕
+- [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – Budapest · **82**
 - [Motion Design Lead](https://haszno.com/hu/allasok/kulso/743668) – Budapest · **80**
 - [CRM Consultant](https://haszno.com/hu/allasok/kulso/709394) – Budapest · **84**
 - [Media Planner](https://haszno.com/hu/allasok/kulso/703483) – Budapest · **84**
@@ -3136,9 +3136,9 @@ Haszno Score: **73**/100
 
 ## Digital Service Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/663236) – Budapest · **73**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/663236) – Budapest · **68**
 
 ## DITEP Marx Dormoy (1)
 
@@ -3701,12 +3701,6 @@ Haszno Score: **76**/100
 - [Cost controller](https://haszno.com/hu/allasok/kulso/316075) – Budapest · **76**
 - [Marketing menedzser - PPC fókusszal (Onsite, Kecskemét)](https://haszno.com/hu/allasok/kulso/234209) – Kecskemét · **81**
 - [Építésvezető (Site Manager)](https://haszno.com/hu/allasok/kulso/143036) – Budapest · **72**
-
-## enmit (1)
-
-Haszno Score: **73**/100
-
-- [Senior Python Engineer – AI Agents for B2B Sales](https://haszno.com/hu/allasok/kulso/752319) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **73** · 🆕
 
 ## Envirotis Holding Zrt. (2)
 
@@ -6146,10 +6140,10 @@ Haszno Score: **80**/100
 
 ## Istroseed Zrt. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Területi képviselő Észak-Nyugat Magyarország](https://haszno.com/hu/allasok/kulso/450671) – Hungary · **73**
-- [Vetőmag Promóter/Értékesítés támogató](https://haszno.com/hu/allasok/kulso/450670) – Hungary · **73**
+- [Területi képviselő Észak-Nyugat Magyarország](https://haszno.com/hu/allasok/kulso/450671) – Hungary · **70**
+- [Vetőmag Promóter/Értékesítés támogató](https://haszno.com/hu/allasok/kulso/450670) – Hungary · **70**
 
 ## ITC WORLDWIDE (1)
 
@@ -6437,9 +6431,9 @@ Haszno Score: **74**/100
 
 ## Katholische Kirche in Oberösterreich (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Dömös · **66**
+- [Referent\:in für Firmpastoral/Firmvorbereitung](https://haszno.com/hu/allasok/kulso/594502) – Dömös · **64**
 
 ## Kav Nonprofit Kft. (1)
 
@@ -9161,3 +9155,15 @@ Haszno Score: **69**/100
 Haszno Score: **75**/100
 
 - [Műszaki beszerzési vezető](https://haszno.com/hu/allasok/kulso/341250) – Petfurdo · **75**
+
+## Nn Biztosito Zrt. (1)
+
+Haszno Score: **70**/100
+
+- [Contact center munkatárs](https://haszno.com/hu/allasok/kulso/316089) – Budapest · **70**
+
+## No Limit Logistics Kft. (1)
+
+Haszno Score: **73**/100
+
+- [Ügyfélszolgálati specialista/Diszpécser](https://haszno.com/hu/allasok/kulso/572090) – Biatorbágy · **73**

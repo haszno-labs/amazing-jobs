@@ -1463,9 +1463,9 @@ Haszno Score: **62**/100
 
 ## Foxelli Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **73**
+- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **68**
 
 ## FOXXX GROUP, s. r. o. (1)
 
@@ -3374,12 +3374,13 @@ Haszno Score: **74**/100
 
 - [Recepčný/á v hoteli Aréna, TPP, Dohoda](https://haszno.com/hu/allasok/kulso/588152) – Nerudova 12, Košice · **74**
 
-## Hotel Bankov, a. s. (2)
+## Hotel Bankov, a. s. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Kuchár / Kuchárka](https://haszno.com/hu/allasok/kulso/747991) – Hotel Bankov Košice\*\*\*\*, Sever · **80**
-- [Raňajkový čašník](https://haszno.com/hu/allasok/kulso/588369) – Dolný Bankov, Sever · **77**
+- [Čašník / čašníčka](https://haszno.com/hu/allasok/kulso/763299) – Dolný Bankov, Sever · **82** · 🆕
+- [Kuchár / Kuchárka](https://haszno.com/hu/allasok/kulso/747991) – Hotel Bankov Košice\*\*\*\*, Sever · **82**
+- [Raňajkový čašník](https://haszno.com/hu/allasok/kulso/588369) – Dolný Bankov, Sever · **79**
 
 ## HOTEL CROCUS ŠTRBSKÉ PLESO, a.s. (2)
 
@@ -4909,10 +4910,11 @@ Haszno Score: **68**/100
 - [Upratovač/ka](https://haszno.com/hu/allasok/kulso/595170) – Košice · **62**
 - [Barista/baristka](https://haszno.com/hu/allasok/kulso/557500) – Kasárne/Kulturpark, Kukučínova, Košice · **74**
 
-## K-BET 7, s.r.o. (2)
+## K-BET 7, s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
+- [Krupiér/Krupiérka](https://haszno.com/hu/allasok/kulso/763300) – Kajot Intacto, Jána Hollého, Šaštín-Stráže-Šaštín · **84** · 🆕
 - [Krupiér/ka](https://haszno.com/hu/allasok/kulso/579433) – Kajot Intacto Košice, Moldavská, Moldavská, Košice · **74**
 - [Krupiér/ka](https://haszno.com/hu/allasok/kulso/575076) – Kajot Intacto, Jána Hollého, Šaštín-Stráže-Šaštín · **79**
 
@@ -5861,9 +5863,9 @@ Haszno Score: **68**/100
 
 ## KRAUSE Holding a.s. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **64**
+- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **59**
 
 ## KRAUSE s. r. o. (1)
 
@@ -6410,12 +6412,12 @@ Haszno Score: **66**/100
 
 ## Lenovo (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **78**
 - [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **73**
 - [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **65**
-- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **61**
+- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **56**
 
 ## Lenovo (Slovakia) s.r.o. (10)
 
@@ -7334,16 +7336,3 @@ Haszno Score: **72**/100
 Haszno Score: **68**/100
 
 - [Asistentka predaja/Maďarský trh](https://haszno.com/hu/allasok/kulso/592285) – Lučenec · **68**
-
-## MAČAJ, a.s. (1)
-
-Haszno Score: **76**/100
-
-- [Samostatný účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/575747) – Kostolná pri Dunaji · **76**
-
-## MACH HYDINA BUDMERICE, s.r.o. (2)
-
-Haszno Score: **66**/100
-
-- [Údržbár/ka - elektrikár/ka](https://haszno.com/hu/allasok/kulso/595317) – Častá · **66**
-- [Údržbár/ka](https://haszno.com/hu/allasok/kulso/595313) – Častá · **66**

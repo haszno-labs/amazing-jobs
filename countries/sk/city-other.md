@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,657 open jobs
+1,659 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2477,8 +2477,9 @@
 
 - [Strojník/strojníčka na kŕmenie do živočíšnej výroby (Poľnohospodárske družstvo Hlohovec)](https://haszno.com/hu/allasok/kulso/590253) – Lepšia Práca – Sasinkovo · **69**
 
-## Šaštín-Stráže-Šaštín (1)
+## Šaštín-Stráže-Šaštín (2)
 
+- [Krupiér/Krupiérka](https://haszno.com/hu/allasok/kulso/763300) – K-BET 7, s.r.o. – Kajot Intacto, Jána Hollého, Šaštín-Stráže-Šaštín · **84** · 🆕
 - [Krupiér/ka](https://haszno.com/hu/allasok/kulso/575076) – K-BET 7, s.r.o. – Kajot Intacto, Jána Hollého, Šaštín-Stráže-Šaštín · **79**
 
 ## Sebechleby (1)
@@ -2519,12 +2520,13 @@
 - [Administratívny/a asistent/ka na HR oddelení](https://haszno.com/hu/allasok/kulso/585085) – Zhongding Rubber-Plastic (Slovak) Co., s. r. o. – Sereď-Nový majer · **71**
 - [Senior technik údržby](https://haszno.com/hu/allasok/kulso/595180) – Woory Slovakia s.r.o. – Sereď-Nový majer · **63**
 
-## Sever (4)
+## Sever (5)
 
-- [Kuchár / Kuchárka](https://haszno.com/hu/allasok/kulso/747991) – Hotel Bankov, a. s. – Hotel Bankov Košice\*\*\*\*, Sever · **80**
+- [Čašník / čašníčka](https://haszno.com/hu/allasok/kulso/763299) – Hotel Bankov, a. s. – Dolný Bankov, Sever · **82** · 🆕
+- [Kuchár / Kuchárka](https://haszno.com/hu/allasok/kulso/747991) – Hotel Bankov, a. s. – Hotel Bankov Košice\*\*\*\*, Sever · **82**
 - [referent/referentka kancelárie starostu](https://haszno.com/hu/allasok/kulso/574708) – Mestská časť Košice - Sever – Miestny úrad mestská časť Košice - Sever, Festivalové námestie, Sever · **68**
 - [Prevádzkový technik/Prevádzková technička elektroúdržby, kotolní a záložných zdrojov](https://haszno.com/hu/allasok/kulso/585663) – Univerzita veterinárskeho lekárstva a farmácie v Košiciach – Univerzita veterinárskeho lekárstva a farmácie v Košiciach, Komenského, Sever · **66**
-- [Raňajkový čašník](https://haszno.com/hu/allasok/kulso/588369) – Hotel Bankov, a. s. – Dolný Bankov, Sever · **77**
+- [Raňajkový čašník](https://haszno.com/hu/allasok/kulso/588369) – Hotel Bankov, a. s. – Dolný Bankov, Sever · **79**
 
 ## Sídlisko Ťahanovce (1)
 

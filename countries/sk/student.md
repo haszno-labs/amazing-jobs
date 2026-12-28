@@ -589,9 +589,9 @@ Haszno Score: **66**/100
 
 ## Hotel Bankov, a. s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Raňajkový čašník](https://haszno.com/hu/allasok/kulso/588369) – Dolný Bankov, Sever · **77**
+- [Raňajkový čašník](https://haszno.com/hu/allasok/kulso/588369) – Dolný Bankov, Sever · **79**
 
 ## HOTEL CROCUS ŠTRBSKÉ PLESO, a.s. (1)
 

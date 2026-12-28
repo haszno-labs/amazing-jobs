@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,620 open jobs · 2,128 companies · Haszno Score 73/100 · 🆕 85 new in 24 h
+4,623 open jobs · 2,129 companies · Haszno Score 73/100 · 🆕 88 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -5225,6 +5225,12 @@ Haszno Score: **67**/100
 - [Pomocný pracovník/čka na upratovanie - skrátený úväzok 25 hod /týž. pre Tesco Bardejov](https://haszno.com/hu/allasok/kulso/574746) – Bardejov · **64**
 - [Tímlíder/ka pre Tesco Bratislava](https://haszno.com/hu/allasok/kulso/567249) – Bratislava · **69**
 - [Pomocný Pracovník/čka na upratovanie pre Tesco Trenčín](https://haszno.com/hu/allasok/kulso/553413) – Trenčín · **72**
+
+## TESEC, s.r.o. (1)
+
+Haszno Score: **82**/100
+
+- [Majster/majsterka výroby](https://haszno.com/hu/allasok/kulso/763298) – Ružomberok · **82** · 🆕
 
 ## TETIS,s.r.o. (2)
 

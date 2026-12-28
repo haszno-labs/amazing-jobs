@@ -1,11 +1,12 @@
 # Poland – Lengyelország
 
-674 open jobs · 95 companies · Haszno Score 75/100 · 🆕 16 new in 24 h
+675 open jobs · 95 companies · Haszno Score 75/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Konsultant / Konsultantka Infolinii LUX MED](https://haszno.com/hu/allasok/kulso/763336) – Lux Med – Polonia · **76** · 🆕
 - [Junior Software Engineer \| Remote](https://haszno.com/hu/allasok/kulso/763100) – 360dialog – Poland · **75** · 🆕
 - [Senior AI-Native Engineer \| Remote](https://haszno.com/hu/allasok/kulso/763103) – 360dialog – Poland · **75** · 🆕
 - [Senior Community Marketing Manager (with Tech Background) \| Remote](https://haszno.com/hu/allasok/kulso/763106) – 360dialog – Poland · **75** · 🆕
@@ -509,22 +510,22 @@ Haszno Score: **72**/100
 - [Lider – Liderka Zmiany / Sinsay / Retail Park / Suchedniów…](https://haszno.com/hu/allasok/kulso/616227) – Polonia · **71**
 - [Junior Engineering Manager (IT Core)](https://haszno.com/hu/allasok/kulso/616226) – Polonia · **71**
 - [Lider – Liderka Zmiany 0,75 etatu / Sinsay / Zodiak /…](https://haszno.com/hu/allasok/kulso/616225) – Polonia · **71**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / City Park…](https://haszno.com/hu/allasok/kulso/612112) – Polonia · **76**
-- [Sprzedawca - Sprzedawczyni 0,5 etatu / Sinsay / A Centrum…](https://haszno.com/hu/allasok/kulso/612111) – Polonia · **76**
-- [Sprzedawca - Sprzedawczyni 0,75/0,5 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/612110) – Polonia · **76**
-- [PO Lidera – Liderki Zmiany / Sinsay / Retail Park / Wolbrom](https://haszno.com/hu/allasok/kulso/612109) – Polonia · **76**
-- [Graphic Designer (Sinsay E-Commerce)](https://haszno.com/hu/allasok/kulso/612108) – Polonia · **76**
-- [Lider – Liderka Zmiany / Sinsay / Smart Park / Zgorzelec](https://haszno.com/hu/allasok/kulso/612035) – Polonia · **76**
-- [Kierownik – Kierowniczka Salonu / Sinsay / Retail Park /…](https://haszno.com/hu/allasok/kulso/612034) – Polonia · **76**
-- [Price&amp;Promotion Specialist](https://haszno.com/hu/allasok/kulso/612033) – Polonia · **76**
-- [Sprzedawca – Sprzedawczyni 0,38 etatu / Sinsay /Power…](https://haszno.com/hu/allasok/kulso/612032) – Polonia · **76**
-- [Sprzedawca – Sprzedawczyni 0,5 etatu / House / Galeria…](https://haszno.com/hu/allasok/kulso/612031) – Polonia · **76**
-- [Kierownik – Kierowniczka Salonu / Sinsay / Gdańsk](https://haszno.com/hu/allasok/kulso/612030) – Polonia · **76**
-- [Lider – Liderka Zmiany / Sinsay / Gemini Park / Tychy](https://haszno.com/hu/allasok/kulso/612029) – Polonia · **76**
-- [Sprzedawca - Sprzedawczyni 0,25 etatu / House / Sonata Park…](https://haszno.com/hu/allasok/kulso/612028) – Polonia · **76**
-- [Sprzedawca – Sprzedawczyni 0,75/0,5/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/612027) – Polonia · **76**
-- [Specjalista / Specjalistka ds. generowania obrazów AI](https://haszno.com/hu/allasok/kulso/612026) – Polonia · **76**
-- [Lider – Liderka Zmiany / Sinsay / Galeria Renova / Warszawa](https://haszno.com/hu/allasok/kulso/612025) – Polonia · **76**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / Sinsay / City Park…](https://haszno.com/hu/allasok/kulso/612112) – Polonia · **74**
+- [Sprzedawca - Sprzedawczyni 0,5 etatu / Sinsay / A Centrum…](https://haszno.com/hu/allasok/kulso/612111) – Polonia · **74**
+- [Sprzedawca - Sprzedawczyni 0,75/0,5 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/612110) – Polonia · **74**
+- [PO Lidera – Liderki Zmiany / Sinsay / Retail Park / Wolbrom](https://haszno.com/hu/allasok/kulso/612109) – Polonia · **74**
+- [Graphic Designer (Sinsay E-Commerce)](https://haszno.com/hu/allasok/kulso/612108) – Polonia · **74**
+- [Lider – Liderka Zmiany / Sinsay / Smart Park / Zgorzelec](https://haszno.com/hu/allasok/kulso/612035) – Polonia · **74**
+- [Kierownik – Kierowniczka Salonu / Sinsay / Retail Park /…](https://haszno.com/hu/allasok/kulso/612034) – Polonia · **74**
+- [Price&amp;Promotion Specialist](https://haszno.com/hu/allasok/kulso/612033) – Polonia · **74**
+- [Sprzedawca – Sprzedawczyni 0,38 etatu / Sinsay /Power…](https://haszno.com/hu/allasok/kulso/612032) – Polonia · **74**
+- [Sprzedawca – Sprzedawczyni 0,5 etatu / House / Galeria…](https://haszno.com/hu/allasok/kulso/612031) – Polonia · **74**
+- [Kierownik – Kierowniczka Salonu / Sinsay / Gdańsk](https://haszno.com/hu/allasok/kulso/612030) – Polonia · **74**
+- [Lider – Liderka Zmiany / Sinsay / Gemini Park / Tychy](https://haszno.com/hu/allasok/kulso/612029) – Polonia · **74**
+- [Sprzedawca - Sprzedawczyni 0,25 etatu / House / Sonata Park…](https://haszno.com/hu/allasok/kulso/612028) – Polonia · **74**
+- [Sprzedawca – Sprzedawczyni 0,75/0,5/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/612027) – Polonia · **74**
+- [Specjalista / Specjalistka ds. generowania obrazów AI](https://haszno.com/hu/allasok/kulso/612026) – Polonia · **74**
+- [Lider – Liderka Zmiany / Sinsay / Galeria Renova / Warszawa](https://haszno.com/hu/allasok/kulso/612025) – Polonia · **74**
 - [Sprzedawca - Sprzedawczyni / Sinsay / Park Handlowy Aviator…](https://haszno.com/hu/allasok/kulso/555804) – Polonia · **69**
 - [Visual Merchandising Specialist](https://haszno.com/hu/allasok/kulso/555803) – Polonia · **74**
 - [Lider – Liderka Zmiany / Sinsay / Europa Centralna / Gliwice](https://haszno.com/hu/allasok/kulso/555790) – Polonia · **74**
@@ -558,10 +559,11 @@ Haszno Score: **72**/100
 - [Brygadzista / Brygadzistka](https://haszno.com/hu/allasok/kulso/546663) – Polonia · **74**
 - [Sprzedawca - Sprzedawczyni 0,5/0,38/0,25 etatu / Sinsay /…](https://haszno.com/hu/allasok/kulso/546662) – Polonia · **74**
 
-## Lux Med (113)
+## Lux Med (114)
 
 Haszno Score: **72**/100
 
+- [Konsultant / Konsultantka Infolinii LUX MED](https://haszno.com/hu/allasok/kulso/763336) – Polonia · **76** · 🆕
 - [Dentysta / Dentystka (pedodoncja)](https://haszno.com/hu/allasok/kulso/645466) – Polonia · **76**
 - [Dentysta / Dentystka Kraków](https://haszno.com/hu/allasok/kulso/645465) – Polonia · **76**
 - [Dentysta / Dentystka (endodoncja)](https://haszno.com/hu/allasok/kulso/645464) – Polonia · **76**

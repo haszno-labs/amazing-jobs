@@ -277,11 +277,11 @@ Haszno Score: **78**/100
 
 ## AbbVie (3)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
 - [Customer Excellence Strategy Manager CZ/SK](https://haszno.com/hu/allasok/kulso/581902) – Karadžičova 7243/10, Bratislava · **74**
-- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **65**
-- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **65**
+- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **60**
+- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **60**
 
 ## ableneo Slovensko s.r.o. (1)
 
@@ -971,10 +971,10 @@ Haszno Score: **61**/100
 
 ## Aleph (2)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Client Solutions Manager - ChatGPT Ads by Aleph](https://haszno.com/hu/allasok/kulso/509798) – Slovakia · **59**
-- [Client Solutions Manager - Google Ads](https://haszno.com/hu/allasok/kulso/509797) – Slovakia · remote · **75**
+- [Client Solutions Manager - ChatGPT Ads by Aleph](https://haszno.com/hu/allasok/kulso/509798) – Slovakia · **54**
+- [Client Solutions Manager - Google Ads](https://haszno.com/hu/allasok/kulso/509797) – Slovakia · remote · **70**
 
 ## ALEX PETERSON s.r.o. (12)
 
@@ -1013,11 +1013,11 @@ Haszno Score: **68**/100
 
 ## Alfa Laval (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **75**
 - [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **69**
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **61**
+- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **56**
 
 ## Alfacable Slovakia s. r. o. (1)
 
@@ -5786,7 +5786,7 @@ Haszno Score: **65**/100
 - [Order &amp; Billing Specialist with French (Senior Consultant)](https://haszno.com/hu/allasok/kulso/567078) – Bratislava · **61**
 - [Order &amp; Billing Consultant with French](https://haszno.com/hu/allasok/kulso/567074) – Bratislava · **61**
 - [Booking &amp; Billing Consultant with German (6-month contract)](https://haszno.com/hu/allasok/kulso/548421) – Bratislava · **64**
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **60**
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **60**
 
 ## Delta Electronics (Slovakia), s.r.o. (5)
 

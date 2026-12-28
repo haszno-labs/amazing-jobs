@@ -1,11 +1,12 @@
 # Canada – Kanada
 
-409 open jobs · 248 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
+410 open jobs · 249 companies · Haszno Score 72/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
+- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/763894) – Softchoice – Greater Toronto Area, Canada · **73** · 🆕
 - [Software Engineer, AI Systems (Canada)](https://haszno.com/hu/allasok/kulso/763023) – AI Fund – Canada · **75** · 🆕
 - [Software Developer](https://haszno.com/hu/allasok/kulso/763037) – Helm Operations – Canada · **70** · 🆕
 - [Case Manager, Academic Integrity and Accountability](https://haszno.com/hu/allasok/kulso/763113) – University of Maryland Global Campus – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **70** · 🆕
@@ -1314,6 +1315,12 @@ Haszno Score: **73**/100
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/642846) – Canada · remote · **73**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602423) – Canada · remote · **71**
 
+## Softchoice (1)
+
+Haszno Score: **73**/100
+
+- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/763894) – Greater Toronto Area, Canada · **73** · 🆕
+
 ## Sonatype (1)
 
 Haszno Score: **73**/100
@@ -1387,9 +1394,9 @@ Haszno Score: **75**/100
 
 ## Tata Consultancy Services (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/507588) – Canada · **61**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/507588) – Canada · **63**
 
 ## Tekion (1)
 

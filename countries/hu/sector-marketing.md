@@ -1,15 +1,14 @@
 # Marketing · Hungary – Magyarország
 
-170 open jobs · 109 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+170 open jobs · 109 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Marketing Manager](https://haszno.com/hu/allasok/kulso/760964) – Hanza Team Kft. – Debrecen · **78** · 🆕
 - [Digital Campaign Delivery Specialist](https://haszno.com/hu/allasok/kulso/761047) – Roche – Budapest · **78** · 🆕
 - [Kommunikációs specialista (f/m/div)](https://haszno.com/hu/allasok/kulso/750179) – Infineon Technologies Bipolaris Kft. – Cegléd · **78** · 🆕
-- [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – DEPT® – Budapest · **82** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -142,7 +141,7 @@ Haszno Score: **75**/100
 Haszno Score: **85**/100
 
 - [Social Content Creative](https://haszno.com/hu/allasok/kulso/747376) – Budapest · **80**
-- [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – Budapest · **82** · 🆕
+- [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – Budapest · **82**
 - [Senior PPC (Paid Search) Consultant](https://haszno.com/hu/allasok/kulso/688962) – Budapest · **88**
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/657112) – Budapest · **75**
 - [UX Designer (mid-level)](https://haszno.com/hu/allasok/kulso/603000) – Zagreb, Budapest, Split · **86**

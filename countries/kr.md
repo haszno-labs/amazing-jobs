@@ -1,12 +1,13 @@
 # South Korea – Dél-Korea
 
-30 open jobs · 16 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+31 open jobs · 16 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-- [ML Engineer (Product)](https://haszno.com/hu/allasok/kulso/744910) – Toss – Seoul, South Korea · **69** · 🆕
+- [AI Engineer (Brain, AIOC)](https://haszno.com/hu/allasok/kulso/763892) – Toss – Seoul, South Korea · **72** · 🆕
+- [ML Engineer (Product)](https://haszno.com/hu/allasok/kulso/744910) – Toss – Seoul, South Korea · **72** · 🆕
 
 ## Aghanim (1)
 
@@ -103,11 +104,12 @@ Haszno Score: **70**/100
 
 - [Military Operations Expert - Korean speaker](https://haszno.com/hu/allasok/kulso/529698) – South Korea · **70**
 
-## Toss (1)
+## Toss (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [ML Engineer (Product)](https://haszno.com/hu/allasok/kulso/744910) – Seoul, South Korea · **69** · 🆕
+- [AI Engineer (Brain, AIOC)](https://haszno.com/hu/allasok/kulso/763892) – Seoul, South Korea · **72** · 🆕
+- [ML Engineer (Product)](https://haszno.com/hu/allasok/kulso/744910) – Seoul, South Korea · **72** · 🆕
 
 ## Welo Global (4)
 

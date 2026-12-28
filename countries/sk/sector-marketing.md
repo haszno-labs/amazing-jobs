@@ -53,9 +53,9 @@ Haszno Score: **71**/100
 
 ## AbbVie (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **65**
+- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **60**
 
 ## Action Slovakia s.r.o. (1)
 
@@ -153,9 +153,9 @@ Haszno Score: **66**/100
 
 ## Aleph (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Client Solutions Manager - Google Ads](https://haszno.com/hu/allasok/kulso/509797) – Slovakia · remote · **75**
+- [Client Solutions Manager - Google Ads](https://haszno.com/hu/allasok/kulso/509797) – Slovakia · remote · **70**
 
 ## Alexia Clinic s.r.o. (1)
 
@@ -613,7 +613,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **60**/100
 
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509796) – Slovakia · **60**
+- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **60**
 
 ## Demeters s.r.o. (1)
 
@@ -1508,9 +1508,9 @@ Haszno Score: **71**/100
 
 ## KRAUSE Holding a.s. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **64**
+- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **59**
 
 ## KRAUSE s. r. o. (1)
 
@@ -1563,9 +1563,9 @@ Haszno Score: **78**/100
 
 ## Lenovo (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **61**
+- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **56**
 
 ## LEONI Wiring Systems Slovakia, spol. s r.o. (2)
 

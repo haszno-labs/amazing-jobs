@@ -10,12 +10,12 @@
 
 ## BairesDev (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Generative AI Engineer (RAG) - Remote Work](https://haszno.com/hu/allasok/kulso/762288) – Bolivia · remote · **80** · 🆕
 - [Senior Full Stack AI Engineer - Remote Work \| REF\#312927](https://haszno.com/hu/allasok/kulso/677997) – Bolivia · remote · **80**
 - [Python Generative AI Engineer (Amazon Bedrock) - Remote Work \| REF\#313050](https://haszno.com/hu/allasok/kulso/663828) – La Paz, Bolivia · remote · **80**
-- [Generative AI Engineer (RAG) - Remote work \| REF\#312931](https://haszno.com/hu/allasok/kulso/663274) – Bolivia · remote · **80**
+- [Generative AI Engineer (RAG) - Remote work \| REF\#312931](https://haszno.com/hu/allasok/kulso/663274) – Bolivia · remote · **75**
 
 ## Mindrift (5)
 

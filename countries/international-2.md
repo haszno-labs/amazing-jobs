@@ -1,17 +1,15 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,119 open jobs · 1,585 companies · Haszno Score 73/100 · 🆕 42 new in 24 h
+5,119 open jobs · 1,586 companies · Haszno Score 73/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](international.md) · **2**
 
-## micro1 (259)
+## micro1 (257)
 
 Haszno Score: **74**/100
 
-- [5-Axis &amp; Mill-Turn CAM Expert (Autodesk Fusion)](https://haszno.com/hu/allasok/kulso/763145) – Remote (worldwide) · **76** · 🆕
-- [General Counsel](https://haszno.com/hu/allasok/kulso/763110) – Remote (worldwide) · **80** · 🆕
 - [Engineering PhD](https://haszno.com/hu/allasok/kulso/763039) – Remote (worldwide) · **76** · 🆕
 - [General Counsel](https://haszno.com/hu/allasok/kulso/761171) – remote · **83** · 🆕
 - [Senior Industrial Trades and Maintenance Expert](https://haszno.com/hu/allasok/kulso/758880) – remote · **83** · 🆕
@@ -27,7 +25,7 @@ Haszno Score: **74**/100
 - [Domain Researcher, Finance (M&amp;A)](https://haszno.com/hu/allasok/kulso/601696) – remote · **81**
 - [Junior Lawyer](https://haszno.com/hu/allasok/kulso/601687) – remote · **81**
 - [Senior Marine Cargo and Draft Surveyor](https://haszno.com/hu/allasok/kulso/601682) – remote · **81**
-- [Professional Photographer – Sony A1 II or a7R VI (Remote, Project-Based)](https://haszno.com/hu/allasok/kulso/595847) – remote · **81**
+- [Professional Photographer – Sony A1 II or a7R VI (Remote, Project-Based)](https://haszno.com/hu/allasok/kulso/595847) – remote · **79**
 - [Backend Engineer](https://haszno.com/hu/allasok/kulso/519874) – remote · **76**
 - [Medical Writer (Pharmaceutical)](https://haszno.com/hu/allasok/kulso/519869) – remote · **79**
 - [Audit and Controls Reviewer](https://haszno.com/hu/allasok/kulso/513823) – remote · **71**
@@ -2018,11 +2016,10 @@ Haszno Score: **73**/100
 
 - [Vodič dodávky na dva dni v týždni, odchod z Nitry](https://haszno.com/hu/allasok/kulso/594260) – Maďarsko, Rumunsko · **73**
 
-## RapidDev (3)
+## RapidDev (2)
 
 Haszno Score: **74**/100
 
-- [PPC specialist (Google, Meta Ads)](https://haszno.com/hu/allasok/kulso/763124) – Remote (worldwide) · **73** · 🆕
 - [PPC specialist (Google, Meta Ads)](https://haszno.com/hu/allasok/kulso/761172) – remote · **74** · 🆕
 - [Sales Engineer](https://haszno.com/hu/allasok/kulso/744986) – remote · **74** · 🆕
 
@@ -2176,9 +2173,9 @@ Haszno Score: **77**/100
 
 ## Reign (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [GTM Lead – Europe (Ecommerce &amp; Payments)](https://haszno.com/hu/allasok/kulso/446948) – remote · **69**
+- [GTM Lead – Europe (Ecommerce &amp; Payments)](https://haszno.com/hu/allasok/kulso/446948) – remote · **66**
 
 ## Reinsurance Group of America (1)
 
@@ -2904,9 +2901,9 @@ Haszno Score: **78**/100
 
 ## Sigma Software (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/643502) – remote · **78**
+- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/643502) – remote · **76**
 
 ## Sika AG (2)
 
@@ -3796,10 +3793,10 @@ Haszno Score: **77**/100
 
 ## Talogy (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [AI Senior Software Engineer](https://haszno.com/hu/allasok/kulso/461489) – remote · **78**
-- [AI Engineering Lead](https://haszno.com/hu/allasok/kulso/446839) – remote · **78**
+- [AI Engineering Lead](https://haszno.com/hu/allasok/kulso/446839) – remote · **75**
 
 ## Tameson (2)
 
@@ -4435,9 +4432,9 @@ Haszno Score: **78**/100
 
 ## TubeScience-Labs (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Software Engineer - Europe \[remote\]](https://haszno.com/hu/allasok/kulso/595293) – Croatia, Czech Republic, Estonia, Hungary, Latvia, Lithuania, Poland, Romania, Slovakia · **77**
+- [Software Engineer - Europe \[remote\]](https://haszno.com/hu/allasok/kulso/595293) – Croatia, Czech Republic, Estonia, Hungary, Latvia, Lithuania, Poland, Romania, Slovakia · **79**
 
 ## Tucuvi (1)
 
@@ -5541,9 +5538,9 @@ Haszno Score: **72**/100
 
 ## Xsolla (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/673623) – remote · **80**
+- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/673623) – remote · **78**
 
 ## XTEL (4)
 

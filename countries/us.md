@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,495 open jobs · 6,632 companies · Haszno Score 72/100 · 🆕 412 new in 24 h
+9,496 open jobs · 6,632 companies · Haszno Score 72/100 · 🆕 402 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (412)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (402)
 
 - [Director of Technology Alliances (OEM and Embedded Integrations)](https://haszno.com/hu/allasok/kulso/762999) – Quilr Inc. – United States · **81** · 🆕
 - [Field CTO, Financial Services AI Infrastructure](https://haszno.com/hu/allasok/kulso/763000) – Nebius – United States · **80** · 🆕
@@ -48,7 +48,7 @@
 - [Technical Delivery Manager - Integrations](https://haszno.com/hu/allasok/kulso/763126) – Field Nation – United States · **73** · 🆕
 - [Head of Corporate Development](https://haszno.com/hu/allasok/kulso/763127) – Field Nation – United States · **73** · 🆕
 - [Onboarding Specialist](https://haszno.com/hu/allasok/kulso/763128) – Field Nation – United States · **73** · 🆕
-- … 372 more, marked 🆕 in the company list (all parts)
+- … 362 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -691,8 +691,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Marketing Coordinator, West Virginia](https://haszno.com/hu/allasok/kulso/746621) – United States · remote · **78** · 🆕
-- [Virtual Special Education Teacher](https://haszno.com/hu/allasok/kulso/746616) – United States · remote · **74** · 🆕
+- [Marketing Coordinator, West Virginia](https://haszno.com/hu/allasok/kulso/746621) – United States · remote · **78**
+- [Virtual Special Education Teacher](https://haszno.com/hu/allasok/kulso/746616) – United States · remote · **74**
 
 ## Accelint (1)
 
@@ -4422,8 +4422,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Client Account Manager](https://haszno.com/hu/allasok/kulso/746620) – United States · remote · **74** · 🆕
-- [Client Success Manager](https://haszno.com/hu/allasok/kulso/746615) – United States · remote · **76** · 🆕
+- [Client Account Manager](https://haszno.com/hu/allasok/kulso/746620) – United States · remote · **74**
+- [Client Success Manager](https://haszno.com/hu/allasok/kulso/746615) – United States · remote · **76**
 
 ## Blackhawk Cattle Company (1)
 
@@ -10754,8 +10754,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **82**/100
 
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/746622) – United States · remote · **84** · 🆕
-- [Senior Product Manager, AI Adoption &amp; Growth](https://haszno.com/hu/allasok/kulso/746617) – United States · remote · **86** · 🆕
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/746622) – United States · remote · **84**
+- [Senior Product Manager, AI Adoption &amp; Growth](https://haszno.com/hu/allasok/kulso/746617) – United States · remote · **86**
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/591411) – United States · remote · **77**
 
 ## Demaray Harvesting &amp; Trucking LLC (1)

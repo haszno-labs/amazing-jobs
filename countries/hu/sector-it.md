@@ -379,9 +379,9 @@ Haszno Score: **77**/100
 
 ## Digital Service Group (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/663236) – Budapest · **73**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/663236) – Budapest · **68**
 
 ## Dr Oetker Kft. (1)
 
@@ -1159,9 +1159,9 @@ Haszno Score: **86**/100
 
 ## SAP (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [AI &amp; Business Intelligence Data Engineer](https://haszno.com/hu/allasok/kulso/663232) – Budapest · **78**
+- [AI &amp; Business Intelligence Data Engineer](https://haszno.com/hu/allasok/kulso/663232) – Budapest · **73**
 
 ## Scania Hungaria Kft. (1)
 

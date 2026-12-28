@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,495 open jobs · 6,632 companies · Haszno Score 72/100 · 🆕 412 new in 24 h
+9,496 open jobs · 6,632 companies · Haszno Score 72/100 · 🆕 402 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1018,10 +1018,11 @@ Haszno Score: **75**/100
 
 - [Associate AI Software Engineer](https://haszno.com/hu/allasok/kulso/756642) – United States · remote · **75** · 🆕
 
-## Evlo AI (3)
+## Evlo AI (4)
 
 Haszno Score: **80**/100
 
+- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/763887) – Austin, TX · **80**
 - [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/687509) – Chicago, IL · **82**
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/682464) – Boston, MA · **80**
 - [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/623724) – Boston, MA · **77**
@@ -3601,9 +3602,9 @@ Haszno Score: **65**/100
 
 ## GiveDirectly (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Manager, Philanthropy](https://haszno.com/hu/allasok/kulso/533998) – United States · **70**
+- [Senior Manager, Philanthropy](https://haszno.com/hu/allasok/kulso/533998) – United States · **68**
 
 ## Glacier (1)
 
@@ -12188,10 +12189,10 @@ Haszno Score: **66**/100
 
 ## MaintainX (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Project and Program Manager, Marketing Brand Creative](https://haszno.com/hu/allasok/kulso/652052) – United States · remote · **76**
-- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/623727) – Austin, TX · **78**
+- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/623727) – Austin, TX · **73**
 - [Inside Sales Representative - Enterprise](https://haszno.com/hu/allasok/kulso/602394) – United States · remote · **75**
 - [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/602393) – United States · remote · **75**
 - [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/594836) – San Francisco, CA · **71**
@@ -12300,10 +12301,3 @@ Haszno Score: **72**/100
 - [Senior Backend Application Engineer](https://haszno.com/hu/allasok/kulso/537582) – United States · remote · **71**
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/500307) – United States · remote · **73**
 - [Business Operations Associate](https://haszno.com/hu/allasok/kulso/500304) – United States · remote · **73**
-
-## Manifest Law (2)
-
-Haszno Score: **77**/100
-
-- [Senior Business Immigration Attorney - Enterprise Accounts](https://haszno.com/hu/allasok/kulso/652086) – United States · remote · **76**
-- [Business Immigration Attorney - Enterprise Accounts](https://haszno.com/hu/allasok/kulso/652081) – United States · remote · **78**

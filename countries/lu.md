@@ -1,11 +1,12 @@
 # Luxembourg – Luxemburg
 
-165 open jobs · 16 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+166 open jobs · 16 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Sales Distributor Management Levante](https://haszno.com/hu/allasok/kulso/763342) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 - [Growth Marketing &amp; Business Operations Associate](https://haszno.com/hu/allasok/kulso/747919) – Talent Quanta – Luxemburg · **78** · 🆕
 
 ## Amazon (22)
@@ -91,10 +92,11 @@ Haszno Score: **61**/100
 
 - [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **61**
 
-## Ferrero International S.A. (46)
+## Ferrero International S.A. (47)
 
 Haszno Score: **75**/100
 
+- [Sales Distributor Management Levante](https://haszno.com/hu/allasok/kulso/763342) – Luxemburg · **78** · 🆕
 - [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/680709) – Luxemburg · **78**
 - [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/680708) – Luxemburg · **78**
 - [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/662723) – Luxemburg · **78**

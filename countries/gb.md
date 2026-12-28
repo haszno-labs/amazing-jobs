@@ -2011,9 +2011,9 @@ Haszno Score: **65**/100
 
 ## Collective.work (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI Engineer - Permanent](https://haszno.com/hu/allasok/kulso/623725) – London, England, UK · **69**
+- [AI Engineer - Permanent](https://haszno.com/hu/allasok/kulso/623725) – London, England, UK · **64**
 
 ## Collen Construction (1)
 
@@ -2631,7 +2631,7 @@ Haszno Score: **75**/100
 - [Temp/Contract, Research Analyst, Recruitment/Executive Search/Headhunting, London](https://haszno.com/hu/allasok/kulso/651104) – London · **78**
 - [Vice President - Financial Risk Advisory](https://haszno.com/hu/allasok/kulso/651020) – London · **78**
 - [Quant Researcher - Macro; Futures / FX - Man Group plc](https://haszno.com/hu/allasok/kulso/651019) – London · **76**
-- [Treasury Analyst- 6 month Contract](https://haszno.com/hu/allasok/kulso/651018) – London · **78**
+- [Treasury Analyst- 6 month Contract](https://haszno.com/hu/allasok/kulso/651018) – London · **73**
 - [Financial Crime Risk Advisory Manager - Macquarie Group](https://haszno.com/hu/allasok/kulso/651016) – London · **78**
 - [KDB Developer Contract Fixed Income E-Trading Investment Bank](https://haszno.com/hu/allasok/kulso/651015) – London · **78**
 - [Junior Forex Trader - Entry-Level - City Investment Solutions](https://haszno.com/hu/allasok/kulso/651014) – London · **80**

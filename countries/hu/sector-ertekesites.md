@@ -1,14 +1,13 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-429 open jobs · 247 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+428 open jobs · 246 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Telefonos értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/761013) – Natural Pharmaceuticals Kft. – Budapest · **78** · 🆕
 - [Telesales munkatárs](https://haszno.com/hu/allasok/kulso/750231) – Culligan Hungary Kft. – Hungary · **75** · 🆕
-- [Senior Python Engineer – AI Agents for B2B Sales](https://haszno.com/hu/allasok/kulso/752319) – enmit – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **73** · 🆕
 - [Revenue Accountant](https://haszno.com/hu/allasok/kulso/750221) – Msci Kft. – Hungary · **77** · 🆕
 - [Head of Subscription Revenue](https://haszno.com/hu/allasok/kulso/750222) – Msci Kft. – Hungary · **77** · 🆕
 - [VP of Sales — Hungary](https://haszno.com/hu/allasok/kulso/750157) – Cheppers Szolgáltató Zrt. – Hungary · **73** · 🆕
@@ -485,12 +484,6 @@ Haszno Score: **81**/100
 
 - [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **81**
 
-## enmit (1)
-
-Haszno Score: **73**/100
-
-- [Senior Python Engineer – AI Agents for B2B Sales](https://haszno.com/hu/allasok/kulso/752319) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **73** · 🆕
-
 ## Envirotis Holding Zrt. (1)
 
 Haszno Score: **83**/100
@@ -773,9 +766,9 @@ Haszno Score: **67**/100
 
 ## Istroseed Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Területi képviselő Észak-Nyugat Magyarország](https://haszno.com/hu/allasok/kulso/450671) – Hungary · **73**
+- [Területi képviselő Észak-Nyugat Magyarország](https://haszno.com/hu/allasok/kulso/450671) – Hungary · **70**
 
 ## Job Force Iskolaszövetkezet (3)
 

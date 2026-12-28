@@ -1,12 +1,32 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,536 open jobs · 1,262 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
+3,539 open jobs · 1,263 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Terrific (3)
+
+Haszno Score: **68**/100
+
+- [Commerce Integrations Lead / Sales Engineer](https://haszno.com/hu/allasok/kulso/442011) – remote · **70**
+- [Product Engineer — Monetization &amp; Commerce Data](https://haszno.com/hu/allasok/kulso/108474) – remote · **63**
+- [Sales Engineer / Commerce Integrations Lead](https://haszno.com/hu/allasok/kulso/2310) – remote · **70**
+
+## tesa (1)
+
+Haszno Score: **76**/100
+
+- [Business Development Engineer - Packaging Innovation - Europe](https://haszno.com/hu/allasok/kulso/667951) – remote · **76**
+
+## Testlio (1)
+
+Haszno Score: **69**/100
+
+- [Principal Software Architect](https://haszno.com/hu/allasok/kulso/537207) – remote · **69**
 
 ## Tether Operations Limited (8)
 
@@ -1191,9 +1211,9 @@ Haszno Score: **73**/100
 
 ## Xsolla (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/673623) – remote · **80**
+- [Program Manager, Shop Builder](https://haszno.com/hu/allasok/kulso/673623) – remote · **78**
 
 ## XTEL (4)
 
