@@ -66,9 +66,9 @@ Haszno Score: **75**/100
 
 ## THE AD.GENCY GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Creative Strategist (m/w/d)](https://haszno.com/hu/allasok/kulso/433339) – remote · **72**
+- [Creative Strategist (m/w/d)](https://haszno.com/hu/allasok/kulso/433339) – remote · **69**
 
 ## The Agile Monkeys (1)
 
@@ -419,10 +419,10 @@ Haszno Score: **76**/100
 
 ## Tulip Interfaces (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Continuous Improvement Project Manager](https://haszno.com/hu/allasok/kulso/595962) – EMEA - Remote · **85**
-- [Customer Success Manager, General Manufacturing](https://haszno.com/hu/allasok/kulso/433338) – remote · **85**
+- [Customer Success Manager, General Manufacturing](https://haszno.com/hu/allasok/kulso/433338) – remote · **82**
 - [Senior Customer Success Manager, Life Sciences](https://haszno.com/hu/allasok/kulso/2463) – remote · **76**
 
 ## Turing (2)
@@ -1139,11 +1139,11 @@ Haszno Score: **75**/100
 
 ## Wolters Kluwer (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/702362) – remote · **83**
-- [Principal Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/292314) – remote · **76**
-- [Customer Success Manager - EMEA (Brightflag)](https://haszno.com/hu/allasok/kulso/47) – remote · **70**
+- [Senior Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/702362) – remote · **85**
+- [Principal Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/292314) – remote · **78**
+- [Customer Success Manager - EMEA (Brightflag)](https://haszno.com/hu/allasok/kulso/47) – remote · **72**
 
 ## WorkMotion (1)
 

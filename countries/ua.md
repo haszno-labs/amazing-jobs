@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-34 open jobs · 23 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+33 open jobs · 22 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -112,12 +112,6 @@ Haszno Score: **68**/100
 Haszno Score: **64**/100
 
 - [Senior AI Prompt Engineer](https://haszno.com/hu/allasok/kulso/552208) – Ukraine · remote · **64**
-
-## Perle (1)
-
-Haszno Score: **70**/100
-
-- [Language Lead - Polish (Ukraine)](https://haszno.com/hu/allasok/kulso/496498) – Ukraine · **70**
 
 ## PwC Ukraine (1)
 

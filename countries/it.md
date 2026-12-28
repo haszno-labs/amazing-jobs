@@ -1,13 +1,14 @@
 # Italy – Olaszország
 
-4,170 open jobs · 1,087 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
+4,171 open jobs · 1,087 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – LeTueLezioni – Italy · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738351) – Mindrift – Italy · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738420) – Mindrift – Italy · **77** · 🆕
 
@@ -4550,10 +4551,11 @@ Haszno Score: **50**/100
 
 - [OSS CLINICA BRA](https://haszno.com/hu/allasok/kulso/557268) – Bra,in Provincia di Cuneo · **50**
 
-## LeTueLezioni (8)
+## LeTueLezioni (9)
 
 Haszno Score: **74**/100
 
+- [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – Italy · **77** · 🆕
 - [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **77**
 - [Copy of Traduttore per Lezioni di Inglese - Preparazione FCE](https://haszno.com/hu/allasok/kulso/671096) – Italy · **77**
 - [Insegnante Privato di Excel - Part Time](https://haszno.com/hu/allasok/kulso/671078) – Italy · **77**

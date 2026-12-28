@@ -1892,7 +1892,7 @@ Haszno Score: **78**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/716904) – Hungary · remote · **78**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/716903) – Hungary · remote · **78**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/716901) – Hungary · remote · **78** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/716901) – Hungary · remote · **78**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/709438) – Hungary · remote · **78**
 
 ## Mirelite Mirsa Zrt. (1)
@@ -2805,10 +2805,11 @@ Haszno Score: **67**/100
 
 - [App Testers wanted in Hungary!](https://haszno.com/hu/allasok/kulso/131027) – Hungary · remote · **67**
 
-## Tether Operations Limited (3)
+## Tether Operations Limited (4)
 
-Haszno Score: **85**/100
+Haszno Score: **86**/100
 
+- [Head of Regulatory Affairs-Europe ( Digital Assets &amp; Fintech exposure)](https://haszno.com/hu/allasok/kulso/747666) – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **88** · 🆕
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/551275) – Hungary · remote · **84**
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/525779) – Hungary · remote · **89**
 - [HRIS &amp; People Technology Operations Specialist](https://haszno.com/hu/allasok/kulso/95233) – Hungary · remote · **82**

@@ -1,14 +1,8 @@
 # Latvia – Lettország
 
-870 open jobs · 239 companies · Haszno Score 59/100
+869 open jobs · 238 companies · Haszno Score 59/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## AppXite (1)
-
-Haszno Score: **68**/100
-
-- [Senior Microsoft Consultant](https://haszno.com/hu/allasok/kulso/496614) – Latvia · **68**
 
 ## FYUL (1)
 
@@ -2065,6 +2059,6 @@ Haszno Score: **57**/100
 
 ## Revpanda (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/647988) – Latvia · **70**
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/647988) – Latvia · **65**

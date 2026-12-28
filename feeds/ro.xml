@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T01:11:39.195Z</updated>
+  <updated>2026-12-28T02:11:32.474Z</updated>
   <entry>
     <title>C++ Software Engineer Cluj-Napoca – TODAY SOFTWARE SOLUTIONS SRL</title>
     <id>https://haszno.com/hu/allasok/kulso/745735</id>
@@ -125,6 +125,14 @@
     <published>2026-12-27T22:17:26.000Z</published>
     <updated>2026-12-27T22:17:26.000Z</updated>
     <summary>Brașov · Haszno Score 59/100</summary>
+  </entry>
+  <entry>
+    <title>eCommerce Tracking &amp; Data Insights Manager/Specialist (German speaking) – Holycode</title>
+    <id>https://haszno.com/hu/allasok/kulso/747694</id>
+    <link href="https://haszno.com/hu/allasok/kulso/747694"/>
+    <published>2026-12-27T21:49:04.000Z</published>
+    <updated>2026-12-27T21:49:04.000Z</updated>
+    <summary>Romania · Haszno Score 70/100</summary>
   </entry>
   <entry>
     <title>Mechanical Eng. – Schaeffler</title>
@@ -397,13 +405,5 @@
     <published>2026-12-26T22:20:26.000Z</published>
     <updated>2026-12-26T22:20:26.000Z</updated>
     <summary>Constanța · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Cofetar – CONREGALIZ S.R.L.</title>
-    <id>https://haszno.com/hu/allasok/kulso/710147</id>
-    <link href="https://haszno.com/hu/allasok/kulso/710147"/>
-    <published>2026-12-26T22:20:14.000Z</published>
-    <updated>2026-12-26T22:20:14.000Z</updated>
-    <summary>Constanța · Haszno Score 72/100</summary>
   </entry>
 </feed>

@@ -1,14 +1,14 @@
 # Taiwan – Tajvan
 
-9 open jobs · 7 companies · Haszno Score 70/100
+9 open jobs · 7 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Fiserv (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Technical Consultant](https://haszno.com/hu/allasok/kulso/671119) – Taiwan · **73**
+- [Technical Consultant](https://haszno.com/hu/allasok/kulso/671119) – Taiwan · **75**
 
 ## GE Vernova (1)
 

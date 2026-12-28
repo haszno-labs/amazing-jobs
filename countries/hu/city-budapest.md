@@ -1,11 +1,13 @@
 # Budapest · Hungary – Magyarország
 
-1,621 open jobs · 698 companies · Haszno Score 79/100 · 🆕 27 new in 24 h
+1,628 open jobs · 700 companies · Haszno Score 79/100 · 🆕 27 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
+- [Staff Platform Engineer - EU](https://haszno.com/hu/allasok/kulso/747378) – Ashby – Budapest · remote · **78** · 🆕
+- [Szakmai vezető - Bérszámfejtési csoport](https://haszno.com/hu/allasok/kulso/747377) – EY – Budapest · **82** · 🆕
 - [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
 - [ISO Dokumentációs Koordinátor](https://haszno.com/hu/allasok/kulso/744890) – Hoya Vision Care – Budapest · **78** · 🆕
 - [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – DEPT® – Budapest · **82** · 🆕
@@ -31,8 +33,6 @@
 - [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Arrow Electronics – Budapest · **73** · 🆕
 - [Folyamatirányítási vezető/Process Automation Manager](https://haszno.com/hu/allasok/kulso/723942) – EUROAPI – Budapest · **80** · 🆕
 - [Controller (f/m/d)](https://haszno.com/hu/allasok/kulso/723941) – Axpo Group – Budapest · **71** · 🆕
-- [Kárrendezési koordinátor](https://haszno.com/hu/allasok/kulso/713969) – Scania Magyarország – Budapest · **80** · 🆕
-- [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – SAP – Budapest · **78** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -317,6 +317,12 @@ Haszno Score: **70**/100
 Haszno Score: **67**/100
 
 - [Elektrikus-Energiaellátási rendszergazda](https://haszno.com/hu/allasok/kulso/358245) – Budapest · **67**
+
+## Ashby (1)
+
+Haszno Score: **78**/100
+
+- [Staff Platform Engineer - EU](https://haszno.com/hu/allasok/kulso/747378) – Budapest · remote · **78** · 🆕
 
 ## AstraZeneca (1)
 
@@ -1095,6 +1101,12 @@ Haszno Score: **76**/100
 
 - [Eladó](https://haszno.com/hu/allasok/kulso/659251) – Budapest · **76**
 
+## DEKRA Technology &amp; Services (1)
+
+Haszno Score: **73**/100
+
+- [Senior Salesforce Developer / IT Architect (B2B Commerce)](https://haszno.com/hu/allasok/kulso/747371) – Budapest · **73**
+
 ## Dél-Budai Tankerületi Központ (2)
 
 Haszno Score: **76**/100
@@ -1156,10 +1168,13 @@ Haszno Score: **81**/100
 
 - [Pre-Sales Mérnök – Szolgáltatás Értékesítés](https://haszno.com/hu/allasok/kulso/653407) – Budapest · **81**
 
-## DEPT® (32)
+## DEPT® (35)
 
 Haszno Score: **86**/100
 
+- [Social Content Creative](https://haszno.com/hu/allasok/kulso/747376) – Budapest · **80**
+- [Programme Director](https://haszno.com/hu/allasok/kulso/747373) – Budapest · **78**
+- [Shopify Developer](https://haszno.com/hu/allasok/kulso/747370) – Budapest · **84**
 - [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – Budapest · **82** · 🆕
 - [Motion Design Lead](https://haszno.com/hu/allasok/kulso/743668) – Budapest · **80**
 - [CRM Consultant](https://haszno.com/hu/allasok/kulso/709394) – Budapest · **84**
@@ -1395,10 +1410,11 @@ Haszno Score: **78**/100
 
 - [Szenior ügyfélszolgálati szakértő](https://haszno.com/hu/allasok/kulso/324447) – Budapest · **78**
 
-## Eaton (4)
+## Eaton (5)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [HR Services Payroll Analyst - French speaker](https://haszno.com/hu/allasok/kulso/747372) – Budapest · **80**
 - [EMEA Projects Document Controller](https://haszno.com/hu/allasok/kulso/708144) – Budapest · **80**
 - [CI Lead - HR EMEA](https://haszno.com/hu/allasok/kulso/686437) – Budapest · **80**
 - [Supplier Development Engineering Manager](https://haszno.com/hu/allasok/kulso/426069) – Budapest · **67**
@@ -1659,10 +1675,11 @@ Haszno Score: **73**/100
 
 - [Információbiztonsági szabályozási és kontroll szakértő](https://haszno.com/hu/allasok/kulso/619711) – Budapest · **73**
 
-## EY (4)
+## EY (5)
 
 Haszno Score: **79**/100
 
+- [Szakmai vezető - Bérszámfejtési csoport](https://haszno.com/hu/allasok/kulso/747377) – Budapest · **82** · 🆕
 - [Junior bérszámfejtő - Budapest](https://haszno.com/hu/allasok/kulso/673591) – Budapest · **82**
 - [IT Audit Manager](https://haszno.com/hu/allasok/kulso/654120) – Budapest · **84**
 - [Senior Payroll Specialist - Budapest](https://haszno.com/hu/allasok/kulso/595367) – Budapest · **77**
@@ -4151,7 +4168,7 @@ Haszno Score: **76**/100
 Haszno Score: **76**/100
 
 - [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/735378) – Budapest · **78**
-- [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **78** · 🆕
+- [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **78**
 - [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **76**
 - [Junior AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/675329) – Budapest · **76**
 - [Product Builder - Agentic Supply Chain Planning](https://haszno.com/hu/allasok/kulso/675322) – Budapest · **78**
@@ -4167,7 +4184,7 @@ Haszno Score: **76**/100
 Haszno Score: **80**/100
 
 - [Service Advisor specialised for the crash repair](https://haszno.com/hu/allasok/kulso/744886) – Budapest · **80**
-- [Kárrendezési koordinátor](https://haszno.com/hu/allasok/kulso/713969) – Budapest · **80** · 🆕
+- [Kárrendezési koordinátor](https://haszno.com/hu/allasok/kulso/713969) – Budapest · **80**
 
 ## Sciengineer Kft. (2)
 
@@ -5068,7 +5085,7 @@ Haszno Score: **85**/100
 
 - [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/708706) – Budapest · **87**
 - [Associate, DashOS](https://haszno.com/hu/allasok/kulso/456916) – Budapest, Hungary · **89**
-- [Senior Ads &amp; Promotions Sales Manager](https://haszno.com/hu/allasok/kulso/263969) – Budapest, Hungary · **82**
+- [Senior Ads &amp; Promotions Sales Manager](https://haszno.com/hu/allasok/kulso/263969) – Budapest, Hungary · **77**
 - [Sales Manager, DashOS](https://haszno.com/hu/allasok/kulso/191148) – Budapest, Hungary · **85**
 - [Shift Lead - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/155314) – Budapest, Hungary · **86**
 - [Team lead, People Services](https://haszno.com/hu/allasok/kulso/44023) – Budapest, Hungary · **82**

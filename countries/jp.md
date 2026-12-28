@@ -1,11 +1,12 @@
 # Japan – Japán
 
-41 open jobs · 26 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+42 open jobs · 27 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Solution Engineer, Japan (m/f/d)](https://haszno.com/hu/allasok/kulso/747661) – Chaos – Japan · **70** · 🆕
 - [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – GitLab – Japan · remote · **81** · 🆕
 - [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738453) – Freightos – Japan · **73** · 🆕
 - [Business Unit Head, Japan](https://haszno.com/hu/allasok/kulso/737391) – BJAK – Japan · remote · **76** · 🆕
@@ -48,6 +49,12 @@ Haszno Score: **73**/100
 Haszno Score: **76**/100
 
 - [Business Unit Head, Japan](https://haszno.com/hu/allasok/kulso/737391) – Japan · remote · **76** · 🆕
+
+## Chaos (1)
+
+Haszno Score: **70**/100
+
+- [Solution Engineer, Japan (m/f/d)](https://haszno.com/hu/allasok/kulso/747661) – Japan · **70** · 🆕
 
 ## Cohere (1)
 

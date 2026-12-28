@@ -674,6 +674,12 @@ Haszno Score: **70**/100
 
 - [Strategic Sourcing Specialist (Mandarin Speaker)](https://haszno.com/hu/allasok/kulso/267577) – Hungary · remote · **70**
 
+## Ashby (1)
+
+Haszno Score: **78**/100
+
+- [Staff Platform Engineer - EU](https://haszno.com/hu/allasok/kulso/747378) – Budapest · remote · **78** · 🆕
+
 ## AsiaLocalize (1)
 
 Haszno Score: **80**/100
@@ -2071,7 +2077,7 @@ Haszno Score: **82**/100
 - [Transport Manager EMEA](https://haszno.com/hu/allasok/kulso/603527) – Hungary - Budapest · **82**
 - [Supply and DRP Planner](https://haszno.com/hu/allasok/kulso/603526) – Hungary - Budapest · **84**
 - [Senior Customer Service Representative Romanian Speaking](https://haszno.com/hu/allasok/kulso/603525) – Hungary - Budapest · **80**
-- [Senior Customer Service Representative - Italian (Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/603524) – Hungary - Budapest · **89**
+- [Senior Customer Service Representative - Italian (Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/603524) – Hungary - Budapest · **86**
 - [Labelling Operations Lead](https://haszno.com/hu/allasok/kulso/603523) – Hungary - Budapest; Poland - Warsaw; Romania - Bucharest; Spain - Madrid; United Kingdom - Pangbourne · **89**
 - [Head of Customer Operations](https://haszno.com/hu/allasok/kulso/603522) – Hungary - Budapest · **84**
 - [FP&amp;A Cost Management Lead](https://haszno.com/hu/allasok/kulso/603521) – Hungary - Budapest · **91**
@@ -2807,6 +2813,12 @@ Haszno Score: **77**/100
 
 - [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **77**
 
+## DEKRA Technology &amp; Services (1)
+
+Haszno Score: **73**/100
+
+- [Senior Salesforce Developer / IT Architect (B2B Commerce)](https://haszno.com/hu/allasok/kulso/747371) – Budapest · **73**
+
 ## Del Copy Bt. (1)
 
 Haszno Score: **67**/100
@@ -2921,10 +2933,13 @@ Haszno Score: **71**/100
 
 - [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **71**
 
-## DEPT® (34)
+## DEPT® (37)
 
 Haszno Score: **85**/100
 
+- [Social Content Creative](https://haszno.com/hu/allasok/kulso/747376) – Budapest · **80**
+- [Programme Director](https://haszno.com/hu/allasok/kulso/747373) – Budapest · **78**
+- [Shopify Developer](https://haszno.com/hu/allasok/kulso/747370) – Budapest · **84**
 - [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – Budapest · **82** · 🆕
 - [Motion Design Lead](https://haszno.com/hu/allasok/kulso/743668) – Budapest · **80**
 - [CRM Consultant](https://haszno.com/hu/allasok/kulso/709394) – Budapest · **84**
@@ -3440,10 +3455,11 @@ Haszno Score: **73**/100
 
 - [Resident Automation Engineer - Budapest / Dunaföldvár](https://haszno.com/hu/allasok/kulso/709386) – Dunaföldvár · **73**
 
-## Eaton (4)
+## Eaton (5)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [HR Services Payroll Analyst - French speaker](https://haszno.com/hu/allasok/kulso/747372) – Budapest · **80**
 - [EMEA Projects Document Controller](https://haszno.com/hu/allasok/kulso/708144) – Budapest · **80**
 - [CI Lead - HR EMEA](https://haszno.com/hu/allasok/kulso/686437) – Budapest · **80**
 - [Supplier Development Engineering Manager](https://haszno.com/hu/allasok/kulso/426069) – Budapest · **67**
@@ -4078,10 +4094,11 @@ Haszno Score: **78**/100
 
 - [Junior könyvelő](https://haszno.com/hu/allasok/kulso/741024) – Budaörs · **78** · 🆕
 
-## EY (5)
+## EY (6)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Szakmai vezető - Bérszámfejtési csoport](https://haszno.com/hu/allasok/kulso/747377) – Budapest · **82** · 🆕
 - [Junior bérszámfejtő - Budapest](https://haszno.com/hu/allasok/kulso/673591) – Budapest · **82**
 - [IT Audit Manager](https://haszno.com/hu/allasok/kulso/654120) – Budapest · **84**
 - [Senior Payroll Specialist - Budapest](https://haszno.com/hu/allasok/kulso/595367) – Budapest · **77**
@@ -8382,7 +8399,7 @@ Haszno Score: **78**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/716904) – Hungary · remote · **78**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/716903) – Hungary · remote · **78**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/716901) – Hungary · remote · **78** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/716901) – Hungary · remote · **78**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/709438) – Hungary · remote · **78**
 
 ## MiniCRM Zrt. (2)
@@ -9147,13 +9164,3 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/641793) – Debrecen · **73**
-
-## Norsk Hydro (5)
-
-Haszno Score: **80**/100
-
-- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **82**
-- [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **82**
-- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **82**
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **82**
-- [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **73**

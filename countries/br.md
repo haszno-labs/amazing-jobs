@@ -1,11 +1,14 @@
 # Brazil – Brazília
 
-301 open jobs · 188 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+301 open jobs · 190 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [ServiceNow Developer](https://haszno.com/hu/allasok/kulso/747669) – Cloud People – Brazil · **70** · 🆕
+- [Front end Engineer \[Brazil\]](https://haszno.com/hu/allasok/kulso/747777) – Arena Analytics – Brazil · **70** · 🆕
+- [Auditor Líder Rainforest](https://haszno.com/hu/allasok/kulso/747786) – QIMA – Brazil · **70** · 🆕
 - [AI Developer – Legal Services](https://haszno.com/hu/allasok/kulso/739736) – Virtustant – Brazil · remote · **73** · 🆕
 - [Senior Full-Stack Software Engineer (React, Node.js, TypeScript)](https://haszno.com/hu/allasok/kulso/738486) – Exadel – Brazil · **77** · 🆕
 - [Regional Growth Manger (Brazil)](https://haszno.com/hu/allasok/kulso/738490) – Tangem AG – Brazil · **78** · 🆕
@@ -107,6 +110,12 @@ Haszno Score: **70**/100
 
 - [Pessoa Desenvolvedora .NET e React Sênior com Inglês Fluente](https://haszno.com/hu/allasok/kulso/666368) – Brazil · **70**
 
+## Arena Analytics (1)
+
+Haszno Score: **70**/100
+
+- [Front end Engineer \[Brazil\]](https://haszno.com/hu/allasok/kulso/747777) – Brazil · **70** · 🆕
+
 ## Articul8 (1)
 
 Haszno Score: **66**/100
@@ -115,16 +124,15 @@ Haszno Score: **66**/100
 
 ## ARVORE (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [TALENTS' BANK \| ARVORE Immersive Experiences](https://haszno.com/hu/allasok/kulso/647986) – Brazil · **70**
+- [TALENTS' BANK \| ARVORE Immersive Experiences](https://haszno.com/hu/allasok/kulso/647986) – Brazil · **65**
 
-## Asaas (2)
+## Asaas (1)
 
 Haszno Score: **68**/100
 
 - [AI Product Analyst Pleno](https://haszno.com/hu/allasok/kulso/513349) – Brazil · **68**
-- [Analista de Employer Branding Sênior - Redes Sociais](https://haszno.com/hu/allasok/kulso/496493) – Brazil · **68**
 
 ## Associação Nova Escola (2)
 
@@ -253,6 +261,12 @@ Haszno Score: **70**/100
 
 - [\[Job - 33125\] Software Architect, Brazil](https://haszno.com/hu/allasok/kulso/609472) – Brazil · **70**
 - [\[Job-32979\] Senior .NET Developer](https://haszno.com/hu/allasok/kulso/582803) – Brazil · **70**
+
+## Cloud People (1)
+
+Haszno Score: **70**/100
+
+- [ServiceNow Developer](https://haszno.com/hu/allasok/kulso/747669) – Brazil · **70** · 🆕
 
 ## CloudPay (1)
 
@@ -731,12 +745,6 @@ Haszno Score: **70**/100
 
 - [Engenheiro(a) de Software Sênior – Back-end Python + IA (MCP)](https://haszno.com/hu/allasok/kulso/671075) – Brazil · **70**
 
-## M3 USA (1)
-
-Haszno Score: **65**/100
-
-- [Market Research Associate (Polish Speaking) - Remote](https://haszno.com/hu/allasok/kulso/496566) – Brazil · **65**
-
 ## Machine Learning Reply (1)
 
 Haszno Score: **68**/100
@@ -929,18 +937,23 @@ Haszno Score: **70**/100
 
 - [Analista de Geração de Leads Pleno \| 2 Vagas](https://haszno.com/hu/allasok/kulso/675755) – Brazil · **70**
 
-## Power Digital Marketing (2)
+## Power Digital Marketing (1)
 
 Haszno Score: **70**/100
 
 - [Programmatic Media Strategist](https://haszno.com/hu/allasok/kulso/504951) – Brazil · **70**
-- [Email Strategist](https://haszno.com/hu/allasok/kulso/496598) – Brazil · **70**
 
 ## Premiersoft (1)
 
 Haszno Score: **65**/100
 
 - [Desenvolvedor Flutter Sênior \| Remoto](https://haszno.com/hu/allasok/kulso/517155) – Brazil · **65**
+
+## QIMA (1)
+
+Haszno Score: **70**/100
+
+- [Auditor Líder Rainforest](https://haszno.com/hu/allasok/kulso/747786) – Brazil · **70** · 🆕
 
 ## Quality Digital (3)
 
@@ -1069,9 +1082,9 @@ Haszno Score: **63**/100
 
 ## The Faculty (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Online Portuguese &amp; English Teacher - Remote Position (Brazil)](https://haszno.com/hu/allasok/kulso/647976) – Brazil · **70**
+- [Online Portuguese &amp; English Teacher - Remote Position (Brazil)](https://haszno.com/hu/allasok/kulso/647976) – Brazil · **65**
 
 ## TownSq (1)
 

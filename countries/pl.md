@@ -1,23 +1,27 @@
 # Poland – Lengyelország
 
-671 open jobs · 95 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+671 open jobs · 93 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [INSURANCE - Project Manager/Business Analyst (Mid / Senior) – German Speaking](https://haszno.com/hu/allasok/kulso/747667) – Spyrosoft Ltd – Poland · **88** · 🆕
+- [Integration Support Engineer (Azure)](https://haszno.com/hu/allasok/kulso/747672) – Spyrosoft Ltd – Poland · **88** · 🆕
+- [Senior Business Analyst with manufacturing/production experience](https://haszno.com/hu/allasok/kulso/747671) – Spyrosoft Ltd – Poland · **88** · 🆕
+- [Snowflake Architect](https://haszno.com/hu/allasok/kulso/747765) – Infotree Global Solutions – Poland · **70** · 🆕
+- [Data Scientist / AI Engineer](https://haszno.com/hu/allasok/kulso/747773) – Addepto – Poland · **70** · 🆕
 - [Lead Engineer](https://haszno.com/hu/allasok/kulso/740946) – Euroclear – Cracow, Małopolskie, Poland · remote · **78** · 🆕
 - [Lead Engineer](https://haszno.com/hu/allasok/kulso/740944) – Euroclear – Cracow, Małopolskie, Poland · remote · **76** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738381) – Mindrift – Poland · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738425) – Mindrift – Poland · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738489) – Mindrift – Poland · **77** · 🆕
-- [Product Manager - Product Catalog](https://haszno.com/hu/allasok/kulso/717447) – Allegro – Polonia · **74** · 🆕
 
-## Affirm (1)
+## Addepto (1)
 
 Haszno Score: **70**/100
 
-- [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/496435) – Poland · **70**
+- [Data Scientist / AI Engineer](https://haszno.com/hu/allasok/kulso/747773) – Poland · **70** · 🆕
 
 ## Akamai Technologies (21)
 
@@ -56,7 +60,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **73**/100
 
-- [Product Manager - Product Catalog](https://haszno.com/hu/allasok/kulso/717447) – Polonia · **74** · 🆕
+- [Product Manager - Product Catalog](https://haszno.com/hu/allasok/kulso/717447) – Polonia · **74**
 - [Senior Internal Communication Specialist](https://haszno.com/hu/allasok/kulso/670667) – Polonia · **78**
 - [UX Designer](https://haszno.com/hu/allasok/kulso/652396) – Polonia · **74**
 - [Junior Delivery Returns and Claims Specialist](https://haszno.com/hu/allasok/kulso/652365) – Polonia · **76**
@@ -325,7 +329,13 @@ Haszno Score: **70**/100
 
 - [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/500849) – Poland · **70**
 
-## InPost (8)
+## Infotree Global Solutions (1)
+
+Haszno Score: **70**/100
+
+- [Snowflake Architect](https://haszno.com/hu/allasok/kulso/747765) – Poland · **70** · 🆕
+
+## InPost (7)
 
 Haszno Score: **72**/100
 
@@ -336,7 +346,6 @@ Haszno Score: **72**/100
 - [Operator Magazynowy/Operatorka Magazynowa](https://haszno.com/hu/allasok/kulso/617303) – Polonia · **73**
 - [Wsparcie operacji w obszarze logistyki zwrotnej](https://haszno.com/hu/allasok/kulso/549084) – Polonia · **74**
 - [System Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/521237) – Poland · **70**
-- [Engineering Program Manager](https://haszno.com/hu/allasok/kulso/496470) – Poland · **70**
 
 ## Intuition Machines (1)
 
@@ -700,12 +709,6 @@ Haszno Score: **80**/100
 
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/674881) – Poland · remote · **80**
 
-## O-I (1)
-
-Haszno Score: **65**/100
-
-- [FP&amp;A Intern](https://haszno.com/hu/allasok/kulso/496550) – Poland · **65**
-
 ## OKX (1)
 
 Haszno Score: **81**/100
@@ -772,12 +775,6 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Senior Statistical Programmer - FSP](https://haszno.com/hu/allasok/kulso/638041) – Poland · **75**
-
-## Perle (1)
-
-Haszno Score: **70**/100
-
-- [Language Lead - Polish (Poland)](https://haszno.com/hu/allasok/kulso/496471) – Poland · **70**
 
 ## PKO Bank Polski (73)
 
@@ -883,7 +880,7 @@ Haszno Score: **80**/100
 - [Software Architect – Poland](https://haszno.com/hu/allasok/kulso/618408) – Polonia · remote · **79**
 - [Senior Java Developer – Poland](https://haszno.com/hu/allasok/kulso/618404) – Polonia · remote · **79**
 - [Fractional Android Developer (Kotlin) – Poland](https://haszno.com/hu/allasok/kulso/557577) – Polonia · remote · **81**
-- [Data Engineer – Poland](https://haszno.com/hu/allasok/kulso/557453) – Polonia · remote · **82**
+- [Data Engineer – Poland](https://haszno.com/hu/allasok/kulso/557453) – Polonia · remote · **79**
 
 ## Revvity (1)
 
@@ -980,11 +977,11 @@ Haszno Score: **88**/100
 
 ## Sphera (3)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Manager, DevOps](https://haszno.com/hu/allasok/kulso/680128) – Poland · **73**
-- [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **73**
-- [Software Quality Engineer](https://haszno.com/hu/allasok/kulso/626924) – Poland · **68**
+- [Manager, DevOps](https://haszno.com/hu/allasok/kulso/680128) – Poland · **75**
+- [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **75**
+- [Software Quality Engineer](https://haszno.com/hu/allasok/kulso/626924) – Poland · **70**
 
 ## Sport Alliance GmbH (1)
 
@@ -992,10 +989,13 @@ Haszno Score: **76**/100
 
 - [Senior Backend Software Engineer – Stripe POS Integration (m/f/d)](https://haszno.com/hu/allasok/kulso/521258) – Poland · **76**
 
-## Spyrosoft Ltd (2)
+## Spyrosoft Ltd (5)
 
-Haszno Score: **81**/100
+Haszno Score: **85**/100
 
+- [Integration Support Engineer (Azure)](https://haszno.com/hu/allasok/kulso/747672) – Poland · **88** · 🆕
+- [Senior Business Analyst with manufacturing/production experience](https://haszno.com/hu/allasok/kulso/747671) – Poland · **88** · 🆕
+- [INSURANCE - Project Manager/Business Analyst (Mid / Senior) – German Speaking](https://haszno.com/hu/allasok/kulso/747667) – Poland · **88** · 🆕
 - [Senior BI Developer (Looker / GCP)](https://haszno.com/hu/allasok/kulso/504903) – Poland · **81**
 - [Senior Data Engineer (BigQuery/GCP)](https://haszno.com/hu/allasok/kulso/504847) – Poland · **81**
 
@@ -1024,12 +1024,6 @@ Haszno Score: **77**/100
 
 - [Regional Sales Manager – Export Hub West](https://haszno.com/hu/allasok/kulso/579228) – Poland · **77**
 - [Regional Sales Manager – Export Hub West](https://haszno.com/hu/allasok/kulso/547881) – Poland · **77**
-
-## SwingDev (1)
-
-Haszno Score: **65**/100
-
-- [IT Systems Administrator](https://haszno.com/hu/allasok/kulso/496490) – Poland · **65**
 
 ## Syneos Health India Private Limited (1)
 
@@ -1142,9 +1136,9 @@ Haszno Score: **70**/100
 
 ## Welo Global (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Alpheratz Project - Polish (Poland) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572728) – Poland · remote · **81**
+- [Alpheratz Project - Polish (Poland) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572728) – Poland · remote · **79**
 - [Ads Quality Rater – Język polski (Polska)](https://haszno.com/hu/allasok/kulso/516729) – Poland · remote · **57**
 
 ## Welocalize (1)

@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-69 open jobs · 50 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+67 open jobs · 48 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -97,9 +97,9 @@ Haszno Score: **73**/100
 
 ## Enterprise Management Solutions, Inc. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Argentina · **78**
+- [Medical Biller &amp; Coder 8 – Remote (Argentina)](https://haszno.com/hu/allasok/kulso/647919) – Argentina · **73**
 
 ## Grow UP HR (1)
 
@@ -141,18 +141,6 @@ Haszno Score: **74**/100
 Haszno Score: **68**/100
 
 - [Salesforce Administrator - Advanced English Speakers - Argentina](https://haszno.com/hu/allasok/kulso/598534) – Argentina · **68**
-
-## Heinsohn Business Technology (1)
-
-Haszno Score: **65**/100
-
-- [M365 IT Security Admin / Information Security Administrator](https://haszno.com/hu/allasok/kulso/496480) – Argentina · **65**
-
-## HyperGuest (1)
-
-Haszno Score: **65**/100
-
-- [Supply Account Manager - Argentina](https://haszno.com/hu/allasok/kulso/496484) – Argentina · **65**
 
 ## Kenny Habetz Injury Law (1)
 

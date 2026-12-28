@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-451 open jobs · 266 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+452 open jobs · 267 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -386,6 +386,12 @@ Haszno Score: **72**/100
 Haszno Score: **77**/100
 
 - [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **77**
+
+## DEKRA Technology &amp; Services (1)
+
+Haszno Score: **73**/100
+
+- [Senior Salesforce Developer / IT Architect (B2B Commerce)](https://haszno.com/hu/allasok/kulso/747371) – Budapest · **73**
 
 ## Delivery Hero (6)
 
@@ -1761,10 +1767,10 @@ Haszno Score: **73**/100
 
 ## Wolt (4)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/708706) – Budapest · **87**
-- [Senior Ads &amp; Promotions Sales Manager](https://haszno.com/hu/allasok/kulso/263969) – Budapest, Hungary · **82**
+- [Senior Ads &amp; Promotions Sales Manager](https://haszno.com/hu/allasok/kulso/263969) – Budapest, Hungary · **77**
 - [Sales Manager, DashOS](https://haszno.com/hu/allasok/kulso/191148) – Budapest, Hungary · **85**
 - [Bolti munkatárs - Wolt Market Budapest](https://haszno.com/hu/allasok/kulso/44017) – Budapest, Hungary · **86**
 

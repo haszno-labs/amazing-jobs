@@ -1,6 +1,6 @@
 # Uruguay
 
-2 open jobs · 2 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+1 open jobs · 1 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,9 +13,3 @@
 Haszno Score: **77**/100
 
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738358) – Uruguay · **77** · 🆕
-
-## Newsweek (1)
-
-Haszno Score: **70**/100
-
-- [Frontend Software Engineer](https://haszno.com/hu/allasok/kulso/496596) – Uruguay · **70**

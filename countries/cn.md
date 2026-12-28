@@ -1,11 +1,14 @@
 # China – Kína
 
-81 open jobs · 49 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+83 open jobs · 48 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – CAXA – Beijing, China · **72** · 🆕
+- [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – ABB – China · **77** · 🆕
+- [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – AbbVie – China · **77** · 🆕
 - [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – BJAK – China · remote · **80** · 🆕
 - [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – BJAK – China · remote · **80** · 🆕
 - [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – Danaher – China · **80** · 🆕
@@ -13,10 +16,11 @@
 - [Business Unit Head - China](https://haszno.com/hu/allasok/kulso/737388) – BJAK – China · remote · **76** · 🆕
 - [Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/737407) – Precision Medicine Group – China · remote · **83** · 🆕
 
-## ABB (1)
+## ABB (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – China · **77** · 🆕
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – Xiamen, Fujian, China · **75**
 
 ## Abbott (2)
@@ -26,10 +30,11 @@ Haszno Score: **72**/100
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **72**
 - [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **72**
 
-## AbbVie (2)
+## AbbVie (3)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – China · **77** · 🆕
 - [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **72**
 - [Sr. District Manager](https://haszno.com/hu/allasok/kulso/504891) – China · **70**
 
@@ -99,10 +104,11 @@ Haszno Score: **83**/100
 
 - [IoT Field Engineer - China &amp; Region](https://haszno.com/hu/allasok/kulso/706477) – China · remote · **83**
 
-## CAXA (3)
+## CAXA (4)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – Beijing, China · **72** · 🆕
 - [HRBP](https://haszno.com/hu/allasok/kulso/703502) – Beijing, China · **70**
 - [区域总监](https://haszno.com/hu/allasok/kulso/703501) – Ningbo, Zhejiang, China · **70**
 - [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – Ningbo, Zhejiang, China · **70**
@@ -210,9 +216,9 @@ Haszno Score: **56**/100
 
 ## PeopleScope (Asia) (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – China · **70**
+- [Business Development Representative (Remote from Shenzhen, Guongzhou, Foshan)](https://haszno.com/hu/allasok/kulso/647937) – China · **65**
 
 ## Precision Medicine Group (1)
 
@@ -222,9 +228,9 @@ Haszno Score: **83**/100
 
 ## Qualcomm (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [GenAI Software Engineer](https://haszno.com/hu/allasok/kulso/738517) – Shanghai, China · **76**
+- [GenAI Software Engineer](https://haszno.com/hu/allasok/kulso/738517) – Shanghai, China · **78**
 
 ## RMG Talent (1)
 
@@ -274,12 +280,6 @@ Haszno Score: **60**/100
 Haszno Score: **74**/100
 
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/744243) – Wuhan, Hubei, China · **74**
-
-## Volga Partners (1)
-
-Haszno Score: **70**/100
-
-- [Chinese Language \| Legal Subject Matter Expert (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/496630) – China · **70**
 
 ## Watts Water Technologies (1)
 

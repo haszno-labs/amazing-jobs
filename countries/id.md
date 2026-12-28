@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-20 open jobs · 17 companies · Haszno Score 71/100
+18 open jobs · 15 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -66,12 +66,6 @@ Haszno Score: **75**/100
 
 - [Delivery Manager (Datacenter Field Services) - Indonesia](https://haszno.com/hu/allasok/kulso/662142) – Indonesia · **75**
 
-## Salescode.ai (1)
-
-Haszno Score: **65**/100
-
-- [Sales Development Representa,ve (SDR)](https://haszno.com/hu/allasok/kulso/496541) – Indonesia · **65**
-
 ## Shiji Group (1)
 
 Haszno Score: **70**/100
@@ -96,12 +90,6 @@ Haszno Score: **83**/100
 Haszno Score: **65**/100
 
 - [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **65**
-
-## Volga Partners (1)
-
-Haszno Score: **70**/100
-
-- [Indonesian Language \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/496517) – Indonesia · **70**
 
 ## Wego Pte Ltd (1)
 

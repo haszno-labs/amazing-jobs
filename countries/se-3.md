@@ -1,18 +1,10 @@
 # Sweden – Svédország
 
-12,205 open jobs · 2,664 companies · Haszno Score 74/100 · 🆕 353 new in 24 h
+12,205 open jobs · 2,664 companies · Haszno Score 74/100 · 🆕 340 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · **3** · [4](se-4.md)
-
-## Metsä Tissue AB (3)
-
-Haszno Score: **78**/100
-
-- [Sommarjobba som maskinoperatör på Metsä i Mariestad](https://haszno.com/hu/allasok/kulso/634699) – Mariestad · **80**
-- [Sommarjobba på Metsä Tissue i Smålandsbruken!](https://haszno.com/hu/allasok/kulso/615496) – Vetlanda · **80**
-- [Interim Planning Manager](https://haszno.com/hu/allasok/kulso/608235) – Mariestad · **75**
 
 ## Mh Enterprises AB (4)
 
@@ -438,10 +430,10 @@ Haszno Score: **75**/100
 
 ## Mullsjö kommun (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Sommarjobb 2027 - Vård och omsorg](https://haszno.com/hu/allasok/kulso/700933) – Mullsjö · **70**
-- [TSI Samordnare](https://haszno.com/hu/allasok/kulso/574260) – Mullsjö · **67**
+- [TSI Samordnare](https://haszno.com/hu/allasok/kulso/574260) – Mullsjö · **65**
 
 ## Multi Sport Construction Stockholm AB (1)
 
@@ -1416,15 +1408,15 @@ Haszno Score: **70**/100
 
 Haszno Score: **72**/100
 
-- [Brandman Norrtälje deltid](https://haszno.com/hu/allasok/kulso/717293) – Norrtälje · **74** · 🆕
-- [Brandman Hallstavik](https://haszno.com/hu/allasok/kulso/717292) – Norrtälje · **74** · 🆕
-- [Brandman Älmsta](https://haszno.com/hu/allasok/kulso/717291) – Norrtälje · **74** · 🆕
-- [Brandman Blidö](https://haszno.com/hu/allasok/kulso/717290) – Norrtälje · **74** · 🆕
-- [Brandman Rimbo](https://haszno.com/hu/allasok/kulso/717289) – Norrtälje · **74** · 🆕
+- [Brandman Norrtälje deltid](https://haszno.com/hu/allasok/kulso/717293) – Norrtälje · **74**
+- [Brandman Hallstavik](https://haszno.com/hu/allasok/kulso/717292) – Norrtälje · **74**
+- [Brandman Älmsta](https://haszno.com/hu/allasok/kulso/717291) – Norrtälje · **74**
+- [Brandman Blidö](https://haszno.com/hu/allasok/kulso/717290) – Norrtälje · **74**
+- [Brandman Rimbo](https://haszno.com/hu/allasok/kulso/717289) – Norrtälje · **74**
 - [Skolsköterska Norrtälje kommun 100%](https://haszno.com/hu/allasok/kulso/636421) – Norrtälje · **74**
 - [Socialsekreterare Vuxenenheten](https://haszno.com/hu/allasok/kulso/633081) – Norrtälje · **69**
 - [Modersmålslärare/studiehandledare](https://haszno.com/hu/allasok/kulso/615522) – Norrtälje · **69**
-- [Administratör till socialförvaltningen](https://haszno.com/hu/allasok/kulso/574294) – Norrtälje · **69**
+- [Administratör till socialförvaltningen](https://haszno.com/hu/allasok/kulso/574294) – Norrtälje · **67**
 
 ## Norrtälje vatten och avfall AB (1)
 
@@ -4102,8 +4094,8 @@ Haszno Score: **70**/100
 - [BI-utvecklare inom datalager och SSAS Tabular till Sussa](https://haszno.com/hu/allasok/kulso/586703) – Gävle · **69**
 - [Strategisk analytiker till Strategisk styrning](https://haszno.com/hu/allasok/kulso/583876) – Gävle · **69**
 - [Transformationsledare till Strategisk styrning](https://haszno.com/hu/allasok/kulso/583848) – Gävle · **69**
-- [Barnsjuksköterska till barnmottagningen](https://haszno.com/hu/allasok/kulso/574276) – Gävle · **69**
-- [Undersköterska till infektionsavdelning](https://haszno.com/hu/allasok/kulso/574249) – Gävle · **69**
+- [Barnsjuksköterska till barnmottagningen](https://haszno.com/hu/allasok/kulso/574276) – Gävle · **67**
+- [Undersköterska till infektionsavdelning](https://haszno.com/hu/allasok/kulso/574249) – Gävle · **67**
 - [Enhetschef Serviceenheten](https://haszno.com/hu/allasok/kulso/574146) – Bollnäs · **69**
 - [Lönehandläggare med inriktning mot analys och system](https://haszno.com/hu/allasok/kulso/542913) – Söderhamn · **67**
 - [Biträdande vårdenhetschef till närvårdsavdelning Ljusdal](https://haszno.com/hu/allasok/kulso/542800) – Ljusdal · **67**
@@ -4456,7 +4448,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Sjuksköterskor, timanställning, till LARO i Malmö](https://haszno.com/hu/allasok/kulso/717287) – Malmö · **74** · 🆕
+- [Sjuksköterskor, timanställning, till LARO i Malmö](https://haszno.com/hu/allasok/kulso/717287) – Malmö · **74**
 - [Diabetessjuksköterska till Vårdcentralen Norra Fäladen i Lund](https://haszno.com/hu/allasok/kulso/640482) – Lund · **74**
 - [Underläkare till Vårdcentralen Löddeköpinge](https://haszno.com/hu/allasok/kulso/640387) – Kävlinge · **74**
 - [Distriktsläkare i allmänmedicin till Vårdcentralen Löddeköpinge](https://haszno.com/hu/allasok/kulso/640386) – Kävlinge · **74**
@@ -4535,8 +4527,8 @@ Haszno Score: **70**/100
 - [Specialistläkare i allmänmedicin, vikariat, VC Bunkeflo, Malmö](https://haszno.com/hu/allasok/kulso/577772) – Malmö · **69**
 - [Sjuksköterska till Akutmottagning vuxenpsykiatri i Lund](https://haszno.com/hu/allasok/kulso/575678) – Lund · **69**
 - [Psykiatrisjuksköterska till Akutmottagning vuxenpsykiatri i Lund](https://haszno.com/hu/allasok/kulso/575552) – Lund · **69**
-- [Teamledare till centrallager, Regionservice](https://haszno.com/hu/allasok/kulso/574295) – Burlöv · **69**
-- [Sjuksköterska till Laro-mottagning i Kristianstad](https://haszno.com/hu/allasok/kulso/574262) – Kristianstad · **69**
+- [Teamledare till centrallager, Regionservice](https://haszno.com/hu/allasok/kulso/574295) – Burlöv · **67**
+- [Sjuksköterska till Laro-mottagning i Kristianstad](https://haszno.com/hu/allasok/kulso/574262) – Kristianstad · **67**
 - [Säkerhetsspecialister civilt försvar, civil beredskap, RSA, Skånetrafiken](https://haszno.com/hu/allasok/kulso/574232) – Hässleholm · **69**
 - [Medicinsk sekreterare till Vårdcentralen Måsen i Lund](https://haszno.com/hu/allasok/kulso/543079) – Lund · **67**
 - [Medicinsk sekreterare till VO barn och ungdom i Kristianstad](https://haszno.com/hu/allasok/kulso/543063) – Kristianstad · **67**
@@ -4881,10 +4873,10 @@ Haszno Score: **69**/100
 - [Undersköterska/skötare SPOT Psykiatriska kliniken Umeå](https://haszno.com/hu/allasok/kulso/577699) – Umeå · **69**
 - [Specialistläkare i allmänmedicin, Mariehems hälsocentral Umeå](https://haszno.com/hu/allasok/kulso/577603) – Umeå · **69**
 - [Medicinsk sekreterare, Laboratoriemedicin, Klinisk genetik i Umeå](https://haszno.com/hu/allasok/kulso/577564) – Umeå · **69**
-- [Undersköterska](https://haszno.com/hu/allasok/kulso/574308) – Umeå · **69**
-- [Sjuksköterska, Lung-och allergimottagningen, Medicincentrum, Umeå](https://haszno.com/hu/allasok/kulso/574280) – Umeå · **69**
-- [BI-utvecklare inom datalager och SSAS Tabular till Sussa](https://haszno.com/hu/allasok/kulso/574270) – Umeå · **69**
-- [Kurator Psykiatriska akut-och bedömningsmottagningen i Umeå](https://haszno.com/hu/allasok/kulso/574265) – Umeå · **69**
+- [Undersköterska](https://haszno.com/hu/allasok/kulso/574308) – Umeå · **67**
+- [Sjuksköterska, Lung-och allergimottagningen, Medicincentrum, Umeå](https://haszno.com/hu/allasok/kulso/574280) – Umeå · **67**
+- [BI-utvecklare inom datalager och SSAS Tabular till Sussa](https://haszno.com/hu/allasok/kulso/574270) – Umeå · **67**
+- [Kurator Psykiatriska akut-och bedömningsmottagningen i Umeå](https://haszno.com/hu/allasok/kulso/574265) – Umeå · **67**
 - [Fysioterapeut, Robertsfors/Sävar Hälsocentral](https://haszno.com/hu/allasok/kulso/543049) – Robertsfors · **67**
 - [Hälso- och sjukvårdskurator, Medicincentrum, Umeå](https://haszno.com/hu/allasok/kulso/542737) – Umeå · **67**
 - [Verksamhetsutvecklare till Klinisk patologi, Umeå](https://haszno.com/hu/allasok/kulso/542460) – Umeå · **67**
@@ -4942,7 +4934,7 @@ Haszno Score: **71**/100
 - [Laboratorieassistent till Laboratoriemedicin, Sommar 2027](https://haszno.com/hu/allasok/kulso/577872) – Sundsvall · **74**
 - [Ekonomikonsult till Ekonomistöd, Sundsvall/Härnösand](https://haszno.com/hu/allasok/kulso/577860) – Sundsvall · **69**
 - [Ekonomikonsult till Ekonomistöd, Sundsvall/Härnösand](https://haszno.com/hu/allasok/kulso/577850) – Härnösand · **69**
-- [BI-utvecklare inom datalager och SSAS Tabular till Sussa](https://haszno.com/hu/allasok/kulso/574246) – Sundsvall · **69**
+- [BI-utvecklare inom datalager och SSAS Tabular till Sussa](https://haszno.com/hu/allasok/kulso/574246) – Sundsvall · **67**
 - [Regionöverläkare till Region Västernorrland](https://haszno.com/hu/allasok/kulso/543164) – Härnösand · **67**
 - [Regionöverläkare till Region Västernorrland](https://haszno.com/hu/allasok/kulso/543125) – Sundsvall · **67**
 - [Regionöverläkare till Region Västernorrland](https://haszno.com/hu/allasok/kulso/543115) – Örnsköldsvik · **67**
@@ -5342,10 +5334,10 @@ Haszno Score: **69**/100
 
 ## Ronneby kommun (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Rehabassistent till semestervikariat](https://haszno.com/hu/allasok/kulso/580117) – Ronneby · **72**
-- [Semestervikariat som Turistinformatör](https://haszno.com/hu/allasok/kulso/574251) – Ronneby · **72**
+- [Semestervikariat som Turistinformatör](https://haszno.com/hu/allasok/kulso/574251) – Ronneby · **70**
 - [Biståndshandläggare](https://haszno.com/hu/allasok/kulso/542255) – Ronneby · **65**
 - [Biståndshandläggare semestervik](https://haszno.com/hu/allasok/kulso/542089) – Ronneby · **70**
 
@@ -5425,9 +5417,9 @@ Haszno Score: **72**/100
 
 ## RWS Group (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Generative Audio Evaluation - Swedish (Sweden)](https://haszno.com/hu/allasok/kulso/647951) – Sweden · **77**
+- [Generative Audio Evaluation - Swedish (Sweden)](https://haszno.com/hu/allasok/kulso/647951) – Sweden · **72**
 
 ## Ryds Bilglas AB (2)
 

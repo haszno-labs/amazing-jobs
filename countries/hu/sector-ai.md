@@ -1,12 +1,8 @@
 # AI – MI · Hungary – Magyarország
 
-50 open jobs · 33 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+51 open jobs · 34 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – SAP – Budapest · **78** · 🆕
 
 ## Axelera AI (1)
 
@@ -64,6 +60,12 @@ Haszno Score: **74**/100
 
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/655429) – Portland, OR · **80**
 - [AI developer](https://haszno.com/hu/allasok/kulso/540351) – Hungary · **67**
+
+## DEPT® (1)
+
+Haszno Score: **84**/100
+
+- [Shopify Developer](https://haszno.com/hu/allasok/kulso/747370) – Budapest · **84**
 
 ## Esko (4)
 
@@ -163,7 +165,7 @@ Haszno Score: **71**/100
 Haszno Score: **77**/100
 
 - [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/735378) – Budapest · **78**
-- [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **78** · 🆕
+- [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **78**
 - [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **76**
 - [Junior AI Developer – Agents &amp; Agentic Workflows (f/m/d)](https://haszno.com/hu/allasok/kulso/675329) – Budapest · **76**
 - [Product Builder - Agentic Supply Chain Planning](https://haszno.com/hu/allasok/kulso/675322) – Budapest · **78**

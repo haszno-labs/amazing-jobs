@@ -83,10 +83,10 @@ Haszno Score: **86**/100
 
 ## Castrol (3)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Senior Customer Service Representative Romanian Speaking](https://haszno.com/hu/allasok/kulso/603525) – Hungary - Budapest · **80**
-- [Senior Customer Service Representative - Italian (Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/603524) – Hungary - Budapest · **89**
+- [Senior Customer Service Representative - Italian (Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/603524) – Hungary - Budapest · **86**
 - [Customer Service Representative (Regional Key Account Management) - German speaking - Fixed Term](https://haszno.com/hu/allasok/kulso/603519) – Hungary - Budapest · **82**
 
 ## Cityfood Magyarország Kft. (1)

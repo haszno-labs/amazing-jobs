@@ -1,11 +1,12 @@
 # Mexico – Mexikó
 
-152 open jobs · 101 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+149 open jobs · 98 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Welo Global – Mexico · **80** · 🆕
 - [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Pactiv Evergreen – Mexico · **70** · 🆕
 - [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – MaxiSend – Mexico · **73** · 🆕
 - [Remote Release Train Engineer (Mexico, MEX, MX)](https://haszno.com/hu/allasok/kulso/738397) – NTT DATA – Mexico · **77** · 🆕
@@ -418,12 +419,6 @@ Haszno Score: **70**/100
 
 - [Language Lead - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/504794) – Mexico · **70**
 
-## Power Digital Marketing (1)
-
-Haszno Score: **70**/100
-
-- [Email Strategist](https://haszno.com/hu/allasok/kulso/496481) – Mexico · **70**
-
 ## Precision Medicine Group (2)
 
 Haszno Score: **79**/100
@@ -445,9 +440,9 @@ Haszno Score: **73**/100
 
 ## Red Amigo DAL S.A.P.I. de C.V. S.O.F.O.M. E.N.R (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Ejecutivo PYME](https://haszno.com/hu/allasok/kulso/647979) – Mexico · **70**
+- [Ejecutivo PYME](https://haszno.com/hu/allasok/kulso/647979) – Mexico · **65**
 
 ## Remote People (1)
 
@@ -480,12 +475,6 @@ Haszno Score: **76**/100
 - [Senior Customer Success Manager](https://haszno.com/hu/allasok/kulso/679985) – Mexico · **77**
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/602945) – Mexico · **72**
 - [Sr. Product Marketing Manager](https://haszno.com/hu/allasok/kulso/491945) – Mexico · remote · **69**
-
-## ShakaCode (1)
-
-Haszno Score: **65**/100
-
-- [Passionate Rust Software Developer](https://haszno.com/hu/allasok/kulso/496511) – Mexico · **65**
 
 ## Softtek (4)
 
@@ -539,12 +528,6 @@ Haszno Score: **75**/100
 
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/661997) – Mexico · **75**
 
-## Tablet Hotels - The Hotel Experts at MICHELIN (1)
-
-Haszno Score: **65**/100
-
-- [Travel Specialist (Bilingual English &amp; Italian)](https://haszno.com/hu/allasok/kulso/496590) – Mexico · **65**
-
 ## Tala (2)
 
 Haszno Score: **80**/100
@@ -552,12 +535,11 @@ Haszno Score: **80**/100
 - [Lead Product Analyst](https://haszno.com/hu/allasok/kulso/679573) – Mexico · remote · **80**
 - [Senior SecOps Engineer](https://haszno.com/hu/allasok/kulso/679572) – Mexico · remote · **80**
 
-## The Nielsen Company (2)
+## The Nielsen Company (1)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Cyber Operations Analyst II](https://haszno.com/hu/allasok/kulso/602958) – Mexico · **70**
-- [Senior Vulnerability Management Security Engineer](https://haszno.com/hu/allasok/kulso/496464) – Mexico · **68**
 
 ## Tive (1)
 
@@ -624,10 +606,11 @@ Haszno Score: **73**/100
 - [Virtual Assistant - Group Product Manager (Consumer Fintech)](https://haszno.com/hu/allasok/kulso/657456) – Mexico · **73**
 - [Media Buyer (Lead Generation)](https://haszno.com/hu/allasok/kulso/657455) – Mexico · **73**
 
-## Welo Global (6)
+## Welo Global (7)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Mexico · **80** · 🆕
 - [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Mexico · remote · **83**
 - [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **76**
 - [AIS Operations Specialist](https://haszno.com/hu/allasok/kulso/508683) – Mexico · remote · **78**

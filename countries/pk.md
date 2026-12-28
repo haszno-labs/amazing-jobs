@@ -1,8 +1,12 @@
 # Pakistan – Pakisztán
 
-28 open jobs · 22 companies · Haszno Score 71/100
+29 open jobs · 22 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/747598) – Motive – Pakistan · **77** · 🆕
 
 ## AceCPAs (1)
 
@@ -12,9 +16,9 @@ Haszno Score: **65**/100
 
 ## Any Where Talent (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Collection Specialist](https://haszno.com/hu/allasok/kulso/647970) – Pakistan · **70**
+- [Collection Specialist](https://haszno.com/hu/allasok/kulso/647970) – Pakistan · **65**
 
 ## AutoLeap (1)
 
@@ -99,10 +103,11 @@ Haszno Score: **70**/100
 
 - [Telemedicine Associate Doctor (MBBS) - Remote](https://haszno.com/hu/allasok/kulso/666478) – Pakistan · **70**
 
-## Motive (2)
+## Motive (3)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
+- [Implementation Consultant](https://haszno.com/hu/allasok/kulso/747598) – Pakistan · **77** · 🆕
 - [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Pakistan · **72**
 - [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **72**
 

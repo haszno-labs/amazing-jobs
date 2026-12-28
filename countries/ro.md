@@ -1,10 +1,10 @@
 # Romania – Románia
 
-2,008 open jobs · 545 companies · Haszno Score 72/100 · 🆕 47 new in 24 h
+2,009 open jobs · 546 companies · Haszno Score 72/100 · 🆕 48 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (48)
 
 - [C++ Software Engineer Cluj-Napoca](https://haszno.com/hu/allasok/kulso/745735) – TODAY SOFTWARE SOLUTIONS SRL – Cluj-Napoca · **84** · 🆕
 - [ML Solutions Engineer](https://haszno.com/hu/allasok/kulso/745736) – BYTEX ENGINEERING SRL – Romania · remote · **82** · 🆕
@@ -21,6 +21,7 @@
 - [Front Desk Officer](https://haszno.com/hu/allasok/kulso/745747) – ID INTELLIGENCE SRL – București · **82** · 🆕
 - [Șofer profesionist camion pentru transport international.](https://haszno.com/hu/allasok/kulso/745748) – AIGI WORK AGENCY SRL – Buzău · **76** · 🆕
 - [Inginer constructor](https://haszno.com/hu/allasok/kulso/745749) – CONFORT MOROSANU CONSTRUCT S.R.L. – Brașov · **59** · 🆕
+- [eCommerce Tracking &amp; Data Insights Manager/Specialist (German speaking)](https://haszno.com/hu/allasok/kulso/747694) – Holycode – Romania · **70** · 🆕
 - [Mechanical Eng.](https://haszno.com/hu/allasok/kulso/744347) – Schaeffler – Brașov · **84** · 🆕
 - [Senior Full-Stack FinOps Engineer](https://haszno.com/hu/allasok/kulso/744348) – LSEG – București · **76** · 🆕
 - [AI Validator](https://haszno.com/hu/allasok/kulso/744349) – LSEG – București · **78** · 🆕
@@ -45,8 +46,7 @@
 - [Reprezentant vanzari echipamente HoReCa](https://haszno.com/hu/allasok/kulso/744368) – MAXIGEL Romania – București · **71** · 🆕
 - [Coding Expert, AI Trainer](https://haszno.com/hu/allasok/kulso/742931) – Wintermeyer Ventures – Romania · **55** · 🆕
 - [Trade Activator - Philip Morris - Targoviste](https://haszno.com/hu/allasok/kulso/738633) – Interbrands – Târgoviște (Dâmbovița) · **72** · 🆕
-- [Trade Activator - Philip Morris - Brasov](https://haszno.com/hu/allasok/kulso/744369) – Interbrands – Brașov · **72** · 🆕
-- … 7 more, marked 🆕 in the company list (all parts)
+- … 8 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -2185,6 +2185,12 @@ Haszno Score: **67**/100
 
 - [Operator depozit Ghimbav](https://haszno.com/hu/allasok/kulso/556807) – Brașov · **67**
 
+## Holycode (1)
+
+Haszno Score: **70**/100
+
+- [eCommerce Tracking &amp; Data Insights Manager/Specialist (German speaking)](https://haszno.com/hu/allasok/kulso/747694) – Romania · **70** · 🆕
+
 ## Honeywell (42)
 
 Haszno Score: **74**/100
@@ -3609,9 +3615,9 @@ Haszno Score: **79**/100
 - [Fractional VP Engineering](https://haszno.com/hu/allasok/kulso/557467) – București · remote · **79**
 - [Fractional Accessibility Tester](https://haszno.com/hu/allasok/kulso/557466) – București · remote · **79**
 - [Fractional Legacy Modernisation Consultant](https://haszno.com/hu/allasok/kulso/557459) – București · remote · **79**
-- [Software Architect](https://haszno.com/hu/allasok/kulso/557455) – București · remote · **82**
-- [.NET Developer](https://haszno.com/hu/allasok/kulso/557450) – București · remote · **84**
-- [Java Developer](https://haszno.com/hu/allasok/kulso/557448) – București · remote · **84**
+- [Software Architect](https://haszno.com/hu/allasok/kulso/557455) – București · remote · **79**
+- [.NET Developer](https://haszno.com/hu/allasok/kulso/557450) – București · remote · **81**
+- [Java Developer](https://haszno.com/hu/allasok/kulso/557448) – București · remote · **81**
 
 ## Renault Group (5)
 

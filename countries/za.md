@@ -11,9 +11,9 @@
 
 ## 1Nebula (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Intermediate Software Support Engineer](https://haszno.com/hu/allasok/kulso/647973) – South Africa · **70**
+- [Intermediate Software Support Engineer](https://haszno.com/hu/allasok/kulso/647973) – South Africa · **65**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 

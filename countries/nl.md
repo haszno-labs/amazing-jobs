@@ -95,9 +95,9 @@ Haszno Score: **73**/100
 
 ## commercetools (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Named Account Executive](https://haszno.com/hu/allasok/kulso/647923) – Netherlands · **75**
+- [Senior Named Account Executive](https://haszno.com/hu/allasok/kulso/647923) – Netherlands · **70**
 
 ## COVEBO WORK OFFICE SP. Z O.O. (10)
 
@@ -316,9 +316,9 @@ Haszno Score: **70**/100
 
 ## Mozilla (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Netherlands · **77**
+- [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/647922) – Netherlands · **72**
 - [Staff Product Manager – Firefox Enterprise](https://haszno.com/hu/allasok/kulso/593031) – Netherlands · **72**
 - [Senior Software Engineer, DOM LWS](https://haszno.com/hu/allasok/kulso/537326) – Netherlands · remote · **78**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529769) – Netherlands · **70**

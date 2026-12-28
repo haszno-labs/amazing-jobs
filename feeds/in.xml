@@ -5,7 +5,71 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/in.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T22:11:58.568Z</updated>
+  <updated>2026-12-28T02:11:32.474Z</updated>
+  <entry>
+    <title>Oracle Programmer (1) – Excelya</title>
+    <id>https://haszno.com/hu/allasok/kulso/747800</id>
+    <link href="https://haszno.com/hu/allasok/kulso/747800"/>
+    <published>2026-12-28T01:41:29.741Z</published>
+    <updated>2026-12-28T01:41:29.741Z</updated>
+    <summary>Bengaluru, Karnataka, India · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>ServiceNow Senior Technical Consultant - ITSM – AHEAD</title>
+    <id>https://haszno.com/hu/allasok/kulso/747616</id>
+    <link href="https://haszno.com/hu/allasok/kulso/747616"/>
+    <published>2026-12-27T21:50:04.000Z</published>
+    <updated>2026-12-27T21:50:04.000Z</updated>
+    <summary>India · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Engineer – AWS (FinOps) – AHEAD</title>
+    <id>https://haszno.com/hu/allasok/kulso/747657</id>
+    <link href="https://haszno.com/hu/allasok/kulso/747657"/>
+    <published>2026-12-27T21:49:21.000Z</published>
+    <updated>2026-12-27T21:49:21.000Z</updated>
+    <summary>India · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Italian Language Interpreter – Datamark, Inc.</title>
+    <id>https://haszno.com/hu/allasok/kulso/747698</id>
+    <link href="https://haszno.com/hu/allasok/kulso/747698"/>
+    <published>2026-12-27T21:48:54.000Z</published>
+    <updated>2026-12-27T21:48:54.000Z</updated>
+    <summary>India · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>SAP SF (CPI) - Senior Consultant – Rolling Arrays</title>
+    <id>https://haszno.com/hu/allasok/kulso/747709</id>
+    <link href="https://haszno.com/hu/allasok/kulso/747709"/>
+    <published>2026-12-27T21:37:25.000Z</published>
+    <updated>2026-12-27T21:37:25.000Z</updated>
+    <summary>India · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Consultant – Veeva Systems</title>
+    <id>https://haszno.com/hu/allasok/kulso/747720</id>
+    <link href="https://haszno.com/hu/allasok/kulso/747720"/>
+    <published>2026-12-27T21:34:43.000Z</published>
+    <updated>2026-12-27T21:34:43.000Z</updated>
+    <summary>India · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Customer Success Manager (CSM) – Nestifytech Solutions Private Limited</title>
+    <id>https://haszno.com/hu/allasok/kulso/747727</id>
+    <link href="https://haszno.com/hu/allasok/kulso/747727"/>
+    <published>2026-12-27T21:31:43.000Z</published>
+    <updated>2026-12-27T21:31:43.000Z</updated>
+    <summary>India · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Sr. Customer Success Manager – Firework</title>
+    <id>https://haszno.com/hu/allasok/kulso/747759</id>
+    <link href="https://haszno.com/hu/allasok/kulso/747759"/>
+    <published>2026-12-27T21:24:53.000Z</published>
+    <updated>2026-12-27T21:24:53.000Z</updated>
+    <summary>India · Haszno Score 70/100</summary>
+  </entry>
   <entry>
     <title>AI Automation Engineer – Hitachi Energy</title>
     <id>https://haszno.com/hu/allasok/kulso/739735</id>
@@ -69,14 +133,6 @@
     <published>2026-12-27T04:58:12.000Z</published>
     <updated>2026-12-27T04:58:12.000Z</updated>
     <summary>India · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Manager - Data Privacy &amp; Protection – CoinDCX</title>
-    <id>https://haszno.com/hu/allasok/kulso/715333</id>
-    <link href="https://haszno.com/hu/allasok/kulso/715333"/>
-    <published>2026-12-27T01:43:46.793Z</published>
-    <updated>2026-12-27T01:43:46.793Z</updated>
-    <summary>Bengaluru, Karnataka, India · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Airline Account Manager – Freightos</title>
@@ -165,6 +221,14 @@
     <published>2026-12-26T06:11:07.000Z</published>
     <updated>2026-12-26T06:11:07.000Z</updated>
     <summary>India · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Manager - Data Privacy &amp; Protection – CoinDCX</title>
+    <id>https://haszno.com/hu/allasok/kulso/715333</id>
+    <link href="https://haszno.com/hu/allasok/kulso/715333"/>
+    <published>2026-12-26T00:00:00.000Z</published>
+    <updated>2026-12-28T02:11:32.474Z</updated>
+    <summary>Bengaluru, Karnataka, India · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Senior Statistical Programmer FSP – Cytel</title>
@@ -341,69 +405,5 @@
     <published>2026-12-25T07:05:16.000Z</published>
     <updated>2026-12-25T07:05:16.000Z</updated>
     <summary>India · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Executive Learning Resources (LR) Marketing – Sage</title>
-    <id>https://haszno.com/hu/allasok/kulso/670958</id>
-    <link href="https://haszno.com/hu/allasok/kulso/670958"/>
-    <published>2026-12-25T06:56:31.000Z</published>
-    <updated>2026-12-25T06:56:31.000Z</updated>
-    <summary>India · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Content Specialist – Delta Exchange</title>
-    <id>https://haszno.com/hu/allasok/kulso/670984</id>
-    <link href="https://haszno.com/hu/allasok/kulso/670984"/>
-    <published>2026-12-25T06:43:41.000Z</published>
-    <updated>2026-12-25T06:43:41.000Z</updated>
-    <summary>India · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Product Manager – intellect</title>
-    <id>https://haszno.com/hu/allasok/kulso/671012</id>
-    <link href="https://haszno.com/hu/allasok/kulso/671012"/>
-    <published>2026-12-25T06:33:26.000Z</published>
-    <updated>2026-12-25T06:33:26.000Z</updated>
-    <summary>India · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Sales Specialist – Signify</title>
-    <id>https://haszno.com/hu/allasok/kulso/671016</id>
-    <link href="https://haszno.com/hu/allasok/kulso/671016"/>
-    <published>2026-12-25T06:30:35.000Z</published>
-    <updated>2026-12-25T06:30:35.000Z</updated>
-    <summary>India · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Site Reliability Engineer – Momentum Financial Services Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/671022</id>
-    <link href="https://haszno.com/hu/allasok/kulso/671022"/>
-    <published>2026-12-25T06:28:17.000Z</published>
-    <updated>2026-12-25T06:28:17.000Z</updated>
-    <summary>India · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Business Analyst – Matrix Global</title>
-    <id>https://haszno.com/hu/allasok/kulso/671057</id>
-    <link href="https://haszno.com/hu/allasok/kulso/671057"/>
-    <published>2026-12-25T06:05:24.000Z</published>
-    <updated>2026-12-25T06:05:24.000Z</updated>
-    <summary>India · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Regulatory Affairs Consultant, Biologics- CMC Post Approval Variations – Parexel</title>
-    <id>https://haszno.com/hu/allasok/kulso/671093</id>
-    <link href="https://haszno.com/hu/allasok/kulso/671093"/>
-    <published>2026-12-25T05:54:13.000Z</published>
-    <updated>2026-12-25T05:54:13.000Z</updated>
-    <summary>India · Haszno Score 80/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Machine Learning Engineer - INT ABS – API Business Services – SAP</title>
-    <id>https://haszno.com/hu/allasok/kulso/739204</id>
-    <link href="https://haszno.com/hu/allasok/kulso/739204"/>
-    <published>2026-12-25T00:00:00.000Z</published>
-    <updated>2026-12-25T00:00:00.000Z</updated>
-    <summary>Bengaluru, Karnataka, India · Haszno Score 76/100</summary>
   </entry>
 </feed>

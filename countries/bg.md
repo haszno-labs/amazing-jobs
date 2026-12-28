@@ -1,11 +1,12 @@
 # Bulgaria – Bulgária
 
-1,200 open jobs · 426 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
+1,201 open jobs · 427 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Principal Engineer- Agentic Development](https://haszno.com/hu/allasok/kulso/747690) – FICO – Bulgaria · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Mindrift – Bulgaria · **77** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
@@ -192,6 +193,12 @@ Haszno Score: **78**/100
 Haszno Score: **61**/100
 
 - [Mobile Veterinarian (m/f/d) – Relocation to Germany!](https://haszno.com/hu/allasok/kulso/550165) – Bulgaria · **61**
+
+## FICO (1)
+
+Haszno Score: **77**/100
+
+- [Principal Engineer- Agentic Development](https://haszno.com/hu/allasok/kulso/747690) – Bulgaria · **77** · 🆕
 
 ## Galera Plants S.R.L. (1)
 

@@ -1,12 +1,14 @@
 # Egypt – Egyiptom
 
-22 open jobs · 19 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+22 open jobs · 19 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [AI/ML Developer](https://haszno.com/hu/allasok/kulso/744908) – TP – Cairo, Egypt · **78** · 🆕
+- [Media Buyer (GCC Market) – Remote](https://haszno.com/hu/allasok/kulso/747648) – Borders &amp; Gates – Egypt · **70** · 🆕
+- [Procurement Officer (Remote - Egypt)](https://haszno.com/hu/allasok/kulso/747682) – Mozn – Egypt · **70** · 🆕
 - [AI &amp; Automation Analyst](https://haszno.com/hu/allasok/kulso/739733) – TP – Cairo, Egypt · **76** · 🆕
 
 ## Believe (1)
@@ -20,6 +22,12 @@ Haszno Score: **65**/100
 Haszno Score: **68**/100
 
 - [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/513365) – Egypt · **68**
+
+## Borders &amp; Gates (1)
+
+Haszno Score: **70**/100
+
+- [Media Buyer (GCC Market) – Remote](https://haszno.com/hu/allasok/kulso/747648) – Egypt · **70** · 🆕
 
 ## Community Phone (1)
 
@@ -65,17 +73,11 @@ Haszno Score: **74**/100
 
 - [Senior AI Engineer - Agentic Node &amp; TypeScript - Remote - Egypt](https://haszno.com/hu/allasok/kulso/674140) – Port Said, Bur Sa'id, Egypt · remote · **74**
 
-## Mashreq (1)
+## Mozn (1)
 
 Haszno Score: **70**/100
 
-- [Lead– Fixed Income (Mashreq Global Network)](https://haszno.com/hu/allasok/kulso/496618) – Egypt · **70**
-
-## Mozn (1)
-
-Haszno Score: **65**/100
-
-- [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/496611) – Egypt · **65**
+- [Procurement Officer (Remote - Egypt)](https://haszno.com/hu/allasok/kulso/747682) – Egypt · **70** · 🆕
 
 ## Palo Alto Networks (1)
 

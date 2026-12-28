@@ -998,9 +998,9 @@ Haszno Score: **54**/100
 
 ## RWS Group (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [AI Conversation Recording Contributor - Slovenian (Slovenia)](https://haszno.com/hu/allasok/kulso/647940) – Slovenia · **77**
+- [AI Conversation Recording Contributor - Slovenian (Slovenia)](https://haszno.com/hu/allasok/kulso/647940) – Slovenia · **72**
 
 ## SALAX, D.O.O. (42)
 

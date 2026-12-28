@@ -1,10 +1,10 @@
 # France – Franciaország
 
-710 open jobs · 90 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+708 open jobs · 88 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Stage - Assistant(e) Chargé de recrutement &amp; projets rh…](https://haszno.com/hu/allasok/kulso/745733) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage - Assistant(e) Amélioration Continue Transports &amp;…](https://haszno.com/hu/allasok/kulso/745734) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
@@ -12,7 +12,6 @@
 - [Technical Sales Specialist (Electrical Market)](https://haszno.com/hu/allasok/kulso/741795) – Ajax Systems – France · remote · **82** · 🆕
 - [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – Ping Identity – France · remote · **82** · 🆕
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – SEIDOR – France · **77** · 🆕
-- [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Coexya – Paris, Île-de-France, France · **76** · 🆕
 
 ## Accenture France (1)
 
@@ -162,10 +161,10 @@ Haszno Score: **64**/100
 
 ## Coexya (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Paris, Île-de-France, France · **76** · 🆕
-- [Développeur Java F/H](https://haszno.com/hu/allasok/kulso/545073) – France · **61**
+- [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Paris, Île-de-France, France · **78**
+- [Développeur Java F/H](https://haszno.com/hu/allasok/kulso/545073) – France · **63**
 
 ## Comextrans, s.r.o. (1)
 
@@ -240,9 +239,9 @@ Haszno Score: **78**/100
 
 ## Excelya (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Market Access &amp; International Pricing Consultant](https://haszno.com/hu/allasok/kulso/477280) – France · **70**
+- [Market Access &amp; International Pricing Consultant](https://haszno.com/hu/allasok/kulso/477280) – France · **73**
 
 ## Filigran (4)
 
@@ -297,12 +296,6 @@ Haszno Score: **74**/100
 Haszno Score: **65**/100
 
 - [CDI - Directeur Achats Europe - H/F](https://haszno.com/hu/allasok/kulso/637966) – France · **65**
-
-## HarbisonWalker International (1)
-
-Haszno Score: **65**/100
-
-- [Key Account Manager Foundry - GMSA](https://haszno.com/hu/allasok/kulso/496441) – France · **65**
 
 ## Harmattan AI (1)
 
@@ -605,9 +598,9 @@ Haszno Score: **64**/100
 
 ## microDON (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Chef de projet Stratégie (mécénat de compétences)](https://haszno.com/hu/allasok/kulso/647924) – France · **70**
+- [Chef de projet Stratégie (mécénat de compétences)](https://haszno.com/hu/allasok/kulso/647924) – France · **65**
 
 ## Mirakl (3)
 
@@ -1039,12 +1032,6 @@ Haszno Score: **74**/100
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **77**
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **71**
 - [Customer Success Account Manager, Mid-Market](https://haszno.com/hu/allasok/kulso/455566) – France · remote · **71**
-
-## Scalian (1)
-
-Haszno Score: **65**/100
-
-- [Responsable Architecture &amp; Coordination Workato (F/H)](https://haszno.com/hu/allasok/kulso/496443) – France · **65**
 
 ## SEIDOR (7)
 

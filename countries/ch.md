@@ -230,7 +230,7 @@ Haszno Score: **74**/100
 - [Praktikum für Studierende\: Drug Substance Manufacturing im…](https://haszno.com/hu/allasok/kulso/608937) – Elvetia · **76**
 - [IT Infrastructure Engineer - RDT Workforce Enablement](https://haszno.com/hu/allasok/kulso/608936) – Elvetia · **78**
 - [Global Engagement Manager](https://haszno.com/hu/allasok/kulso/608935) – Elvetia · **76**
-- [Project Leader - Urinalysis &amp; cobas ultra integrated…](https://haszno.com/hu/allasok/kulso/557457) – Elvetia · **74**
+- [Project Leader - Urinalysis &amp; cobas ultra integrated…](https://haszno.com/hu/allasok/kulso/557457) – Elvetia · **71**
 - [Treasury Specialist](https://haszno.com/hu/allasok/kulso/556144) – Elvetia · **74**
 - [Global Lead Building Technology](https://haszno.com/hu/allasok/kulso/556143) – Elvetia · **74**
 - [Restaurantfachfrau / Restaurantfachmann EFZ, Barista…](https://haszno.com/hu/allasok/kulso/556142) – Elvetia · **74**

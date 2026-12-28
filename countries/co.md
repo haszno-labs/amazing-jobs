@@ -1,11 +1,14 @@
 # Colombia – Kolumbia
 
-104 open jobs · 52 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
+107 open jobs · 55 companies · Haszno Score 72/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
+- [FY27 Intern - Business Development/Sales intern - Colombia Remote](https://haszno.com/hu/allasok/kulso/747637) – Qualcomm – Colombia · **75** · 🆕
+- [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – HIGHSCALE – Colombia · **70** · 🆕
+- [Project Manager, Digital Marketing](https://haszno.com/hu/allasok/kulso/747745) – Power Digital Marketing – Colombia · **77** · 🆕
 - [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Siigo – Colombia · **75** · 🆕
 - [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Siigo – Colombia · **75** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Mindrift – Colombia · **77** · 🆕
@@ -195,6 +198,12 @@ Haszno Score: **68**/100
 - [Sales Representative (Remote/Colombia)](https://haszno.com/hu/allasok/kulso/598517) – Colombia · **68**
 - [HubSpot Specialist - Remote - Colombia](https://haszno.com/hu/allasok/kulso/598503) – Colombia · **68**
 
+## HIGHSCALE (1)
+
+Haszno Score: **70**/100
+
+- [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – Colombia · **70** · 🆕
+
 ## Immiland Canada (1)
 
 Haszno Score: **68**/100
@@ -280,6 +289,12 @@ Haszno Score: **70**/100
 
 - [Freelance Transcriptionist - Spanish (Colombia)](https://haszno.com/hu/allasok/kulso/509090) – Colombia · **70**
 
+## Power Digital Marketing (1)
+
+Haszno Score: **77**/100
+
+- [Project Manager, Digital Marketing](https://haszno.com/hu/allasok/kulso/747745) – Colombia · **77** · 🆕
+
 ## Publicis Groupe (9)
 
 Haszno Score: **70**/100
@@ -293,6 +308,12 @@ Haszno Score: **70**/100
 - [Senior Social](https://haszno.com/hu/allasok/kulso/598555) – Colombia · **70**
 - [Programmatic](https://haszno.com/hu/allasok/kulso/598549) – Colombia · **70**
 - [Professional Booster E-commerce](https://haszno.com/hu/allasok/kulso/598547) – Colombia · **70**
+
+## Qualcomm (1)
+
+Haszno Score: **75**/100
+
+- [FY27 Intern - Business Development/Sales intern - Colombia Remote](https://haszno.com/hu/allasok/kulso/747637) – Colombia · **75** · 🆕
 
 ## RAB2B (1)
 
@@ -398,6 +419,6 @@ Haszno Score: **65**/100
 
 ## Vozy (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Enterprise Account Executive – Land](https://haszno.com/hu/allasok/kulso/647971) – Colombia · **70**
+- [Enterprise Account Executive – Land](https://haszno.com/hu/allasok/kulso/647971) – Colombia · **65**

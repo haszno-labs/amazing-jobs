@@ -1,11 +1,12 @@
 # Croatia – Horvátország
 
-10 open jobs · 9 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+11 open jobs · 10 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Spyrosoft Ltd – Croatia · **88** · 🆕
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/735211) – Canonical – Zagreb, Croatia · remote · **79** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738356) – Mindrift – Croatia · **77** · 🆕
 
@@ -51,6 +52,12 @@ Haszno Score: **70**/100
 Haszno Score: **62**/100
 
 - [Skladiščnik m/ž](https://haszno.com/hu/allasok/kulso/584380) – Zagreb, Hrvaška · **62**
+
+## Spyrosoft Ltd (1)
+
+Haszno Score: **88**/100
+
+- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Croatia · **88** · 🆕
 
 ## Welo Global (1)
 

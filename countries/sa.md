@@ -1,8 +1,18 @@
 # Saudi Arabia – Szaúd-Arábia
 
-6 open jobs · 4 companies · Haszno Score 74/100
+7 open jobs · 5 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Regional Sales Manager, Saudi Arabia](https://haszno.com/hu/allasok/kulso/747716) – Crowdstrike – Saudi Arabia · **77** · 🆕
+
+## Crowdstrike (1)
+
+Haszno Score: **77**/100
+
+- [Regional Sales Manager, Saudi Arabia](https://haszno.com/hu/allasok/kulso/747716) – Saudi Arabia · **77** · 🆕
 
 ## DA Hospitality (1)
 

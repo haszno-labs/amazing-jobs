@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-24 open jobs · 13 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+23 open jobs · 13 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,13 +19,12 @@ Haszno Score: **76**/100
 - [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Thailand · remote · **76**
 - [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/500910) – Thailand · **73**
 
-## Cartrack (3)
+## Cartrack (2)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Sales Executive (WFH - Ubon Ratchathani)](https://haszno.com/hu/allasok/kulso/593032) – Thailand · **70**
 - [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Thailand · **70**
-- [Sales Executive (WFH based in Nakhon Phanom)](https://haszno.com/hu/allasok/kulso/496584) – Thailand · **68**
 
 ## Cloudbeds (3)
 

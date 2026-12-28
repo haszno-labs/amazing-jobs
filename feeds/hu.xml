@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T01:11:39.195Z</updated>
+  <updated>2026-12-28T02:11:32.474Z</updated>
+  <entry>
+    <title>Staff Platform Engineer - EU – Ashby</title>
+    <id>https://haszno.com/hu/allasok/kulso/747378</id>
+    <link href="https://haszno.com/hu/allasok/kulso/747378"/>
+    <published>2026-12-28T01:23:35.188Z</published>
+    <updated>2026-12-28T01:23:35.188Z</updated>
+    <summary>Budapest · remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Szakmai vezető - Bérszámfejtési csoport – EY</title>
+    <id>https://haszno.com/hu/allasok/kulso/747377</id>
+    <link href="https://haszno.com/hu/allasok/kulso/747377"/>
+    <published>2026-12-28T01:23:35.187Z</published>
+    <updated>2026-12-28T01:23:35.187Z</updated>
+    <summary>Budapest · Haszno Score 82/100</summary>
+  </entry>
   <entry>
     <title>Ügyfélszolgálati operátor (m/w/d) - német nyelvű B2B ügyfélszolgálat (Sales) – Concentrix</title>
     <id>https://haszno.com/hu/allasok/kulso/745767</id>
@@ -45,6 +61,14 @@
     <published>2026-12-27T22:25:00.752Z</published>
     <updated>2026-12-27T22:25:00.752Z</updated>
     <summary>Budapest · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Head of Regulatory Affairs-Europe ( Digital Assets &amp; Fintech exposure) – Tether Operations Limited</title>
+    <id>https://haszno.com/hu/allasok/kulso/747666</id>
+    <link href="https://haszno.com/hu/allasok/kulso/747666"/>
+    <published>2026-12-27T21:49:14.000Z</published>
+    <updated>2026-12-27T21:49:14.000Z</updated>
+    <summary>Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · Haszno Score 88/100</summary>
   </entry>
   <entry>
     <title>Art Director (Brand Creative) – DEPT®</title>
@@ -381,29 +405,5 @@
     <published>2026-12-27T12:25:07.000Z</published>
     <updated>2026-12-27T12:25:07.000Z</updated>
     <summary>Szany · Haszno Score 83/100</summary>
-  </entry>
-  <entry>
-    <title>HR BUSINESS PARTNER (VESZPRÉM) – Euronics Vorosko Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/741137</id>
-    <link href="https://haszno.com/hu/allasok/kulso/741137"/>
-    <published>2026-12-27T12:15:04.000Z</published>
-    <updated>2026-12-27T12:15:04.000Z</updated>
-    <summary>Veszprém · Haszno Score 85/100</summary>
-  </entry>
-  <entry>
-    <title>Junior SAP Projekt Támogató – Termelés &amp; Logisztika – Magnum Icc Hungary Supply Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/741000</id>
-    <link href="https://haszno.com/hu/allasok/kulso/741000"/>
-    <published>2026-12-27T11:45:06.000Z</published>
-    <updated>2026-12-27T11:45:06.000Z</updated>
-    <summary>Veszprém · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Gyógyszeripari Analitikus – Xellia Gyogyszervegyeszeti Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/741100</id>
-    <link href="https://haszno.com/hu/allasok/kulso/741100"/>
-    <published>2026-12-27T11:35:04.000Z</published>
-    <updated>2026-12-27T11:35:04.000Z</updated>
-    <summary>Budapest · Haszno Score 78/100</summary>
   </entry>
 </feed>

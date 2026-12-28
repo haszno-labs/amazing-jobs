@@ -1,11 +1,13 @@
 # Australia – Ausztrália
 
-102 open jobs · 62 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+103 open jobs · 64 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Radiologist - Remote Reporting](https://haszno.com/hu/allasok/kulso/747628) – I-MED Radiology – Australia · **70** · 🆕
+- [Minecraft Blockbuster Animator](https://haszno.com/hu/allasok/kulso/747770) – Spawnpoint Media – Australia · **70** · 🆕
 - [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Halter – Australia · remote · **78** · 🆕
 - [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Halter – Australia · remote · **76** · 🆕
 - [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Jamf – Australia · remote · **78** · 🆕
@@ -59,9 +61,9 @@ Haszno Score: **74**/100
 
 ## AsiaLocalize (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **73**
+- [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **68**
 
 ## Australian Broadcasting Corporation (1)
 
@@ -137,12 +139,11 @@ Haszno Score: **72**/100
 - [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **71**
 - [Service Desk Agent - Modbury](https://haszno.com/hu/allasok/kulso/589027) – Golden Grove, South Australia, Australia · **75**
 
-## Deccan AI (2)
+## Deccan AI (1)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **72**
-- [Native Australian English Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/489122) – Australia · **70**
 
 ## Deloitte (1)
 
@@ -170,9 +171,9 @@ Haszno Score: **68**/100
 
 ## FICO (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – Australia · **75**
+- [Domain Pre Sales - Sr Consultant](https://haszno.com/hu/allasok/kulso/675654) – Australia · **77**
 
 ## Forwood Safety (1)
 
@@ -218,6 +219,12 @@ Haszno Score: **77**/100
 Haszno Score: **69**/100
 
 - [Senior Software Engineer - Automation &amp; AI](https://haszno.com/hu/allasok/kulso/640338) – Melbourne, Victoria, Australia · **69**
+
+## I-MED Radiology (1)
+
+Haszno Score: **70**/100
+
+- [Radiologist - Remote Reporting](https://haszno.com/hu/allasok/kulso/747628) – Australia · **70** · 🆕
 
 ## IAG (2)
 
@@ -334,6 +341,12 @@ Haszno Score: **65**/100
 Haszno Score: **71**/100
 
 - [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/520895) – Australia · remote · **71**
+
+## Spawnpoint Media (1)
+
+Haszno Score: **70**/100
+
+- [Minecraft Blockbuster Animator](https://haszno.com/hu/allasok/kulso/747770) – Australia · **70** · 🆕
 
 ## Spill (1)
 

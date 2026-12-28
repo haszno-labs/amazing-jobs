@@ -42,6 +42,6 @@ Haszno Score: **73**/100
 
 ## Welo Global (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Ads Quality Rater - Lithuanian (Lithuania)](https://haszno.com/hu/allasok/kulso/572731) – Lithuania · remote · **63**
+- [Ads Quality Rater - Lithuanian (Lithuania)](https://haszno.com/hu/allasok/kulso/572731) – Lithuania · remote · **61**

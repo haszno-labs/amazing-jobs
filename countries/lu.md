@@ -60,7 +60,7 @@ Haszno Score: **79**/100
 - [CDD - Client Operations Officer - CSO - Fund Distribution…](https://haszno.com/hu/allasok/kulso/621333) – Luxemburg · **79**
 - [STAGE - Chargé de développement IT H/F](https://haszno.com/hu/allasok/kulso/618086) – Luxemburg · **77**
 - [VIE - Collateral Management Officer H/F](https://haszno.com/hu/allasok/kulso/616157) – Luxemburg · **77**
-- [VIE - Business Coordinator - Custody &amp; Cash Clearing H/F](https://haszno.com/hu/allasok/kulso/557454) – Luxemburg · **80**
+- [VIE - Business Coordinator - Custody &amp; Cash Clearing H/F](https://haszno.com/hu/allasok/kulso/557454) – Luxemburg · **77**
 - [STAGE - Regulatory Reporting Officer M/F H/F](https://haszno.com/hu/allasok/kulso/556131) – Luxemburg · **80**
 - [VIE - Project Coordinator - Investment Fund Services H/F](https://haszno.com/hu/allasok/kulso/544014) – Luxemburg · **84**
 

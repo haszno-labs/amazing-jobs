@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,605 open jobs · 1,084 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+4,614 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -623,12 +623,11 @@ Haszno Score: **71**/100
 
 - [Operations Manager](https://haszno.com/hu/allasok/kulso/613087) – Aylesford · **71**
 
-## SailPoint (2)
+## SailPoint (1)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/582858) – United Kingdom · **70**
-- [RVP, Public Sector Sales](https://haszno.com/hu/allasok/kulso/496500) – United Kingdom · **68**
 
 ## SalesCaptain (1)
 
@@ -1021,10 +1020,10 @@ Haszno Score: **73**/100
 
 ## StackAdapt (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Senior Solutions Analyst - Performance](https://haszno.com/hu/allasok/kulso/670071) – United Kingdom · remote · **76**
-- [Director of Agency Development](https://haszno.com/hu/allasok/kulso/572732) – United Kingdom · remote · **84**
+- [Director of Agency Development](https://haszno.com/hu/allasok/kulso/572732) – United Kingdom · remote · **82**
 
 ## Staffline Recruitment Limited (2)
 
@@ -1739,13 +1738,12 @@ Haszno Score: **69**/100
 
 - [Maths English Employability Tutor](https://haszno.com/hu/allasok/kulso/565848) – Bury · **69**
 
-## Titan Wealth Holdings Limited (3)
+## Titan Wealth Holdings Limited (2)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
 - [Group Head of HR Operations &amp; Reward](https://haszno.com/hu/allasok/kulso/651007) – Bristol · **84**
 - [HR Operations Administrator](https://haszno.com/hu/allasok/kulso/651006) – Bristol · **84**
-- [Financial Planner](https://haszno.com/hu/allasok/kulso/496453) – United Kingdom · **76**
 
 ## TJX (4)
 
@@ -2060,9 +2058,9 @@ Haszno Score: **76**/100
 
 ## Vanden Recycling (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Development Manager — Post-Consumer Recyclable Plastics](https://haszno.com/hu/allasok/kulso/648015) – United Kingdom · **70**
+- [Business Development Manager — Post-Consumer Recyclable Plastics](https://haszno.com/hu/allasok/kulso/648015) – United Kingdom · **65**
 
 ## Vantage Point Global (1)
 
@@ -2513,9 +2511,9 @@ Haszno Score: **71**/100
 
 ## Wolters Kluwer (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/509114) – United Kingdom · **71**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/509114) – United Kingdom · **73**
 
 ## Womens Aid (1)
 
@@ -2528,6 +2526,12 @@ Haszno Score: **69**/100
 Haszno Score: **67**/100
 
 - [Enterprise Account Executive, EU](https://haszno.com/hu/allasok/kulso/459848) – United Kingdom · remote · **67**
+
+## Workiva (1)
+
+Haszno Score: **77**/100
+
+- [Solution Sales Executive, GRC](https://haszno.com/hu/allasok/kulso/747684) – United Kingdom · **77** · 🆕
 
 ## Workstreet (1)
 
@@ -2599,6 +2603,12 @@ Haszno Score: **69**/100
 Haszno Score: **78**/100
 
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/660438) – London, England, UK · **78**
+
+## Xpansiv (1)
+
+Haszno Score: **70**/100
+
+- [Qualtiy Assurance Engineer- AI Products](https://haszno.com/hu/allasok/kulso/747758) – United Kingdom · **70** · 🆕
 
 ## XPERT RECRUITMENT SOLUTIONS LIMITED (1)
 
