@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-576 open jobs · 358 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+575 open jobs · 357 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1789,12 +1789,6 @@ Haszno Score: **75**/100
 
 - [AI DELIVERY LEAD](https://haszno.com/hu/allasok/kulso/506056) – Hungary · **75**
 
-## Raiffeisen Bank Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [KÖVETELÉSKEZELÉSI SZAKÉRTŐ](https://haszno.com/hu/allasok/kulso/300266) – Budapest · **73**
-
 ## Randstad Hungary (1)
 
 Haszno Score: **65**/100
@@ -2373,9 +2367,9 @@ Haszno Score: **75**/100
 
 ## Zala Cerealia Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Telepvezető](https://haszno.com/hu/allasok/kulso/589057) – Hungary · **70**
+- [Telepvezető](https://haszno.com/hu/allasok/kulso/589057) – Hungary · **68**
 
 ## Zalaegerszeg Megyei Jogú Város Polgármesteri Hivatala (1)
 

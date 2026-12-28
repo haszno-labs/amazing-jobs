@@ -2229,10 +2229,10 @@ Haszno Score: **65**/100
 
 ## Národná banka Slovenska (2)
 
-Haszno Score: **74**/100
+Haszno Score: **78**/100
 
-- [koordinátor/koordinátorka implementácie stratégií](https://haszno.com/hu/allasok/kulso/543938) – Bratislava · **70**
-- [hlavný metodik/hlavná metodička stratégie platobných systémov](https://haszno.com/hu/allasok/kulso/542905) – Bratislava · **77**
+- [koordinátor/koordinátorka implementácie stratégií](https://haszno.com/hu/allasok/kulso/543938) – Bratislava · **74**
+- [hlavný metodik/hlavná metodička stratégie platobných systémov](https://haszno.com/hu/allasok/kulso/542905) – Bratislava · **81**
 
 ## Národné centrum zdravotníckych informácií (1)
 

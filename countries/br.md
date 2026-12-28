@@ -1,11 +1,12 @@
 # Brazil – Brazília
 
-301 open jobs · 190 companies · Haszno Score 70/100 · 🆕 4 new in 24 h
+300 open jobs · 190 companies · Haszno Score 70/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [General Manager, LATAM (Sales &amp; Partners)](https://haszno.com/hu/allasok/kulso/751222) – Amplitude – Brazil · remote · **80** · 🆕
 - [ServiceNow Developer](https://haszno.com/hu/allasok/kulso/747669) – Cloud People – Brazil · **70** · 🆕
 - [Front end Engineer \[Brazil\]](https://haszno.com/hu/allasok/kulso/747777) – Arena Analytics – Brazil · **70** · 🆕
 - [Auditor Líder Rainforest](https://haszno.com/hu/allasok/kulso/747786) – QIMA – Brazil · **70** · 🆕
@@ -37,13 +38,6 @@ Haszno Score: **77**/100
 
 - [Lead Machine Learning Engineer - Incubation](https://haszno.com/hu/allasok/kulso/693687) – California, Pará, Brazil · **78**
 - [Senior Engineer, Backend &amp; AI Systems](https://haszno.com/hu/allasok/kulso/659875) – California, Pará, Brazil · **76**
-
-## AE Studio (2)
-
-Haszno Score: **72**/100
-
-- [Applied AI Data Scientist (Brazil)](https://haszno.com/hu/allasok/kulso/485001) – Brazil · remote · **73**
-- [Product Engineer (AI Driven)](https://haszno.com/hu/allasok/kulso/485000) – Brazil · remote · **71**
 
 ## Afonso França Engenharia (1)
 
@@ -85,10 +79,10 @@ Haszno Score: **70**/100
 
 ## Alimentiv (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Sr. Clinical Research Associate (Brazil)](https://haszno.com/hu/allasok/kulso/688769) – Brazil · remote · **83**
-- [HR Business Partner (HRBP) (1 year limited term)](https://haszno.com/hu/allasok/kulso/630780) – Brazil · remote · **85**
+- [HR Business Partner (HRBP) (1 year limited term)](https://haszno.com/hu/allasok/kulso/630780) – Brazil · remote · **80**
 
 ## Alvarez &amp; Marsal (1)
 
@@ -107,6 +101,12 @@ Haszno Score: **63**/100
 Haszno Score: **70**/100
 
 - [Pessoa Desenvolvedora .NET e React Sênior com Inglês Fluente](https://haszno.com/hu/allasok/kulso/666368) – Brazil · **70**
+
+## Amplitude (1)
+
+Haszno Score: **80**/100
+
+- [General Manager, LATAM (Sales &amp; Partners)](https://haszno.com/hu/allasok/kulso/751222) – Brazil · remote · **80** · 🆕
 
 ## Arena Analytics (1)
 
@@ -606,9 +606,9 @@ Haszno Score: **70**/100
 
 ## Hudl (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Solutions Consultant II](https://haszno.com/hu/allasok/kulso/630831) – Brazil · remote · **76**
+- [Solutions Consultant II](https://haszno.com/hu/allasok/kulso/630831) – Brazil · remote · **71**
 
 ## Icaro Tech (1)
 
@@ -792,7 +792,7 @@ Haszno Score: **74**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707556) – Brazil · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Brazil · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573379) – Brazil · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573379) – Brazil · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551651) – Brazil · **70**
 
 ## MJV INNOVATION (2)
@@ -894,9 +894,9 @@ Haszno Score: **70**/100
 
 ## Oowlish Technology (1)
 
-Haszno Score: **82**/100
+Haszno Score: **78**/100
 
-- [Senior Forward Deployed Engineer — Data Engineering &amp; AI](https://haszno.com/hu/allasok/kulso/737422) – Brazil · remote · **82**
+- [Senior Forward Deployed Engineer — Data Engineering &amp; AI](https://haszno.com/hu/allasok/kulso/737422) – Brazil · remote · **78**
 
 ## Orbia (1)
 
@@ -1169,9 +1169,9 @@ Haszno Score: **73**/100
 
 ## Venon Solutions (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [\#1054 - Data Scientist (Real-World Data &amp; AI)](https://haszno.com/hu/allasok/kulso/573401) – Brazil · **65**
+- [\#1054 - Data Scientist (Real-World Data &amp; AI)](https://haszno.com/hu/allasok/kulso/573401) – Brazil · **63**
 
 ## Vetta Tecnologia (2)
 

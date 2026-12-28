@@ -1,11 +1,13 @@
 # Romania – Románia
 
-2,010 open jobs · 547 companies · Haszno Score 72/100 · 🆕 47 new in 24 h
+2,012 open jobs · 549 companies · Haszno Score 72/100 · 🆕 49 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (47)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (49)
 
+- [Agent Imobiliar](https://haszno.com/hu/allasok/kulso/750351) – NAPOCA IMOBILIARE – Cluj-Napoca · **61** · 🆕
+- [Electrician Montator Tablouri Electrice](https://haszno.com/hu/allasok/kulso/750352) – S.C. ENERGOM S.R.L. – Cluj-Napoca · **69** · 🆕
 - [C++ Software Engineer Cluj-Napoca](https://haszno.com/hu/allasok/kulso/745735) – TODAY SOFTWARE SOLUTIONS SRL – Cluj-Napoca · **84** · 🆕
 - [ML Solutions Engineer](https://haszno.com/hu/allasok/kulso/745736) – BYTEX ENGINEERING SRL – Romania · remote · **82** · 🆕
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/745737) – TODAY SOFTWARE SOLUTIONS SRL – Cluj-Napoca · **80** · 🆕
@@ -44,9 +46,7 @@
 - [Record to Report Analyst](https://haszno.com/hu/allasok/kulso/744366) – Alstom – Cluj-Napoca · **76** · 🆕
 - [Day Shift Truck Planner ( Transport Coordinator )](https://haszno.com/hu/allasok/kulso/744367) – JAN DE RIJK LOGISTICS ROMÂNIA SRL – București · **81** · 🆕
 - [Reprezentant vanzari echipamente HoReCa](https://haszno.com/hu/allasok/kulso/744368) – MAXIGEL Romania – București · **71** · 🆕
-- [Coding Expert, AI Trainer](https://haszno.com/hu/allasok/kulso/742931) – Wintermeyer Ventures – Romania · **55** · 🆕
-- [Trade Activator - Philip Morris - Targoviste](https://haszno.com/hu/allasok/kulso/738633) – Interbrands – Târgoviște (Dâmbovița) · **72** · 🆕
-- … 7 more, marked 🆕 in the company list (all parts)
+- … 9 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -905,9 +905,9 @@ Haszno Score: **70**/100
 
 ## Clinicile Dr Ardeleanu S.R.L. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Asistent medical stomatologie - Clinica Brăila](https://haszno.com/hu/allasok/kulso/574514) – Brăila · **69**
+- [Asistent medical stomatologie - Clinica Brăila](https://haszno.com/hu/allasok/kulso/574514) – Brăila · **67**
 
 ## Coca-Cola HBC Romania (1)
 
@@ -1164,10 +1164,10 @@ Haszno Score: **68**/100
 
 ## DEDEMAN (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Inginer constructor - Bacau](https://haszno.com/hu/allasok/kulso/574512) – Bacău · **72**
-- [Agent securitate incinte - Ramnicu Valcea](https://haszno.com/hu/allasok/kulso/574511) – Râmnicu Vâlcea · **74**
+- [Inginer constructor - Bacau](https://haszno.com/hu/allasok/kulso/574512) – Bacău · **70**
+- [Agent securitate incinte - Ramnicu Valcea](https://haszno.com/hu/allasok/kulso/574511) – Râmnicu Vâlcea · **72**
 
 ## DELACO DISTRIBUTION SA (1)
 
@@ -1225,9 +1225,9 @@ Haszno Score: **74**/100
 
 ## DERTOUR ROMANIA S.A. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Consultant de Turism Satu Mare](https://haszno.com/hu/allasok/kulso/613261) – Satu Mare (Satu Mare) · **70**
+- [Consultant de Turism Satu Mare](https://haszno.com/hu/allasok/kulso/613261) – Satu Mare (Satu Mare) · **67**
 - [Direct Marketing Specialist](https://haszno.com/hu/allasok/kulso/612654) – București · **74**
 
 ## DESIGN LUXURY SOLUTIONS S.R.L. (3)
@@ -1240,9 +1240,9 @@ Haszno Score: **69**/100
 
 ## DHL SUPPLY CHAIN ROMANIA S.R.L. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Stivuitorist](https://haszno.com/hu/allasok/kulso/613260) – Ploiești · **65**
+- [Stivuitorist](https://haszno.com/hu/allasok/kulso/613260) – Ploiești · **62**
 
 ## DIFERIT CONSULTING SRL (1)
 
@@ -2957,9 +2957,9 @@ Haszno Score: **74**/100
 
 ## Mindrift (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582899) – Romania · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582899) – Romania · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569150) – Romania · **70**
 
 ## MIRA INSURANCE BROKERAJ SRL (2)
@@ -3056,6 +3056,12 @@ Haszno Score: **61**/100
 Haszno Score: **73**/100
 
 - [Staff Engineer](https://haszno.com/hu/allasok/kulso/521242) – Romania · **73**
+
+## NAPOCA IMOBILIARE (1)
+
+Haszno Score: **61**/100
+
+- [Agent Imobiliar](https://haszno.com/hu/allasok/kulso/750351) – Cluj-Napoca · **61** · 🆕
 
 ## NARAVEL GROUP S.R.L. (1)
 
@@ -3752,6 +3758,12 @@ Haszno Score: **65**/100
 - [Car Checker – Recepție Service - Autoklass Pipera](https://haszno.com/hu/allasok/kulso/613991) – București · **66**
 - [Coordonator Vanzari Auto Second Hand – Autoklass Ploiesti](https://haszno.com/hu/allasok/kulso/613983) – Ploiești · **64**
 
+## S.C. ENERGOM S.R.L. (1)
+
+Haszno Score: **69**/100
+
+- [Electrician Montator Tablouri Electrice](https://haszno.com/hu/allasok/kulso/750352) – Cluj-Napoca · **69** · 🆕
+
 ## S.C. IKEA Romania S.A. (1)
 
 Haszno Score: **69**/100
@@ -4120,9 +4132,9 @@ Haszno Score: **70**/100
 
 ## Simigeria LUCA (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Social Media Coordinator - on-site](https://haszno.com/hu/allasok/kulso/574515) – București · **69**
+- [Social Media Coordinator - on-site](https://haszno.com/hu/allasok/kulso/574515) – București · **67**
 
 ## Skillbourg (20)
 
@@ -4588,9 +4600,9 @@ Haszno Score: **72**/100
 
 ## VEO (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Financial Officer (French Speaker)](https://haszno.com/hu/allasok/kulso/574513) – Iași (Iași) · **69**
+- [Financial Officer (French Speaker)](https://haszno.com/hu/allasok/kulso/574513) – Iași (Iași) · **67**
 
 ## VEO WORLDWIDE SERVICES SRL (2)
 

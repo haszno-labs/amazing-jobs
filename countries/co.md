@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-107 open jobs · 55 companies · Haszno Score 72/100 · 🆕 24 new in 24 h
+107 open jobs · 55 companies · Haszno Score 72/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [FY27 Intern - Business Development/Sales intern - Colombia Remote](https://haszno.com/hu/allasok/kulso/747637) – Qualcomm – Colombia · **75** · 🆕
 - [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – HIGHSCALE – Colombia · **70** · 🆕
@@ -27,9 +27,6 @@
 - [Asesor de Soporte / Servicio al Cliente](https://haszno.com/hu/allasok/kulso/738404) – EMTELCO S.A. – Colombia · **75** · 🆕
 - [Ingeniero de Desarrollo Senior](https://haszno.com/hu/allasok/kulso/738406) – PAR Servicios Integrales – Colombia · **73** · 🆕
 - [Asesores de Servicio al Cliente](https://haszno.com/hu/allasok/kulso/738411) – EMTELCO S.A. – Colombia · **75** · 🆕
-- [Asesor de Ventas // Teletrabajo](https://haszno.com/hu/allasok/kulso/738421) – EMTELCO S.A. – Colombia · **75** · 🆕
-- [Desarrollador Semi Senior Bizagi](https://haszno.com/hu/allasok/kulso/738435) – NTT DATA – Colombia · **77** · 🆕
-- [Manager - Proyectos de Hyperautomatización](https://haszno.com/hu/allasok/kulso/738440) – NTT DATA – Colombia · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -110,7 +107,7 @@ Haszno Score: **75**/100
 
 - [Buscamos Asesores de Servicio Canales Digitales Teletrabajo](https://haszno.com/hu/allasok/kulso/738509) – Colombia · **75**
 - [Buscamos Asesores Recuperación de Cartera / Trabajo desde casa - Domingo a domin](https://haszno.com/hu/allasok/kulso/738454) – Colombia · **75**
-- [Asesor de Ventas // Teletrabajo](https://haszno.com/hu/allasok/kulso/738421) – Colombia · **75** · 🆕
+- [Asesor de Ventas // Teletrabajo](https://haszno.com/hu/allasok/kulso/738421) – Colombia · **75**
 - [Asesores de Servicio al Cliente](https://haszno.com/hu/allasok/kulso/738411) – Colombia · **75** · 🆕
 - [Asesor de Soporte / Servicio al Cliente](https://haszno.com/hu/allasok/kulso/738404) – Colombia · **75** · 🆕
 - [Gestor Comercial // Teletrabajo](https://haszno.com/hu/allasok/kulso/738403) – Colombia · **75** · 🆕
@@ -252,8 +249,8 @@ Haszno Score: **77**/100
 - [Desarrollador Java Senior (Angular / React)](https://haszno.com/hu/allasok/kulso/738459) – Colombia · **77**
 - [QA Analista de calidad con experiencia en SAP FI - (Funcional)](https://haszno.com/hu/allasok/kulso/738451) – Colombia · **77**
 - [QA Automatizador de pruebas](https://haszno.com/hu/allasok/kulso/738443) – Colombia · **77**
-- [Manager - Proyectos de Hyperautomatización](https://haszno.com/hu/allasok/kulso/738440) – Colombia · **77** · 🆕
-- [Desarrollador Semi Senior Bizagi](https://haszno.com/hu/allasok/kulso/738435) – Colombia · **77** · 🆕
+- [Manager - Proyectos de Hyperautomatización](https://haszno.com/hu/allasok/kulso/738440) – Colombia · **77**
+- [Desarrollador Semi Senior Bizagi](https://haszno.com/hu/allasok/kulso/738435) – Colombia · **77**
 - [Analista QA - Banca AS 400](https://haszno.com/hu/allasok/kulso/738400) – Colombia · **77** · 🆕
 - [Hacker Senior](https://haszno.com/hu/allasok/kulso/738398) – Colombia · **77** · 🆕
 - [Desarrollador Cobol - Mainframe](https://haszno.com/hu/allasok/kulso/738348) – Colombia · **77** · 🆕

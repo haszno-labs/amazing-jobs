@@ -1,17 +1,16 @@
 # Spain – Spanyolország
 
-222 open jobs · 103 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+222 open jobs · 103 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/747702) – CTI – Spain · **70** · 🆕
 - [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Tusclasesparticulares – Spain · **75** · 🆕
 - [Senior Account Manager in SaaS/AI Startup DACH f/m/d](https://haszno.com/hu/allasok/kulso/747731) – Pult – Spain · **70** · 🆕
 - [Strategic Account Executive, Iberia](https://haszno.com/hu/allasok/kulso/741805) – Cresta – Spain · remote · **82** · 🆕
 - [Docente de Plan de Empresa y Emprendimiento-Online](https://haszno.com/hu/allasok/kulso/738355) – Grupo Euroformac – Spain · **73** · 🆕
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Mindrift – Spain · **77** · 🆕
 
 ## 1NCE (1)
 
@@ -394,11 +393,11 @@ Haszno Score: **70**/100
 
 ## Mindrift (6)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Spain · **77** · 🆕
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Spain · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Spain · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573403) – Spain · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569269) – Spain · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/569137) – Spain · **70**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551534) – Spain · **70**
@@ -557,9 +556,9 @@ Haszno Score: **76**/100
 
 ## Sika AG (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [OT System Engineering Lead](https://haszno.com/hu/allasok/kulso/582900) – Spain · **78**
+- [OT System Engineering Lead](https://haszno.com/hu/allasok/kulso/582900) – Spain · **76**
 
 ## Skillbourg (48)
 
@@ -716,9 +715,9 @@ Haszno Score: **73**/100
 
 ## Vitae Consultores (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Ingenierx IA](https://haszno.com/hu/allasok/kulso/639771) – Vigo, Galicia, Spain · **65**
+- [Ingenierx IA](https://haszno.com/hu/allasok/kulso/639771) – Vigo, Galicia, Spain · **60**
 
 ## Wellhub (2)
 

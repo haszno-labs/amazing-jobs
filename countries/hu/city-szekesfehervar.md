@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-83 open jobs · 56 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+80 open jobs · 55 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -151,9 +151,9 @@ Haszno Score: **78**/100
 
 ## Intrafashion Group SA (Pink Woman - Bodytalk - Mira Mira) (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Székesfehérvár · **81**
+- [Assistant Store Manager-Szekesfehervar Auchan](https://haszno.com/hu/allasok/kulso/652393) – Székesfehérvár · **76**
 
 ## K H Bank Zrt. (1)
 
@@ -184,12 +184,6 @@ Haszno Score: **68**/100
 Haszno Score: **82**/100
 
 - [Bolti dolgozó - Székesfehérvár, Farkasvermi köz 1. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644109) – Székesfehérvár · **82**
-
-## Magyar Kiraly Management Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/129049) – Székesfehérvár · **64**
 
 ## Magyar Posta Zrt. (1)
 
@@ -244,9 +238,9 @@ Haszno Score: **85**/100
 
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **85**
 
-## Pannonjob Kft. (9)
+## Pannonjob Kft. (8)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/672929) – Székesfehérvár · **95**
 - [Műszaki értékesítési vezető](https://haszno.com/hu/allasok/kulso/672927) – Székesfehérvár · **95**
@@ -255,7 +249,6 @@ Haszno Score: **83**/100
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **86**
 - [Junior vállalati jogi munkatárs – német nyelvtudással](https://haszno.com/hu/allasok/kulso/366629) – Székesfehérvár · **83**
 - [Vállalati jogász](https://haszno.com/hu/allasok/kulso/366627) – Székesfehérvár · **83**
-- [Senior stratégiai beszerző](https://haszno.com/hu/allasok/kulso/170973) – Székesfehérvár · **69**
 - [Rendszermérnök](https://haszno.com/hu/allasok/kulso/163989) – Székesfehérvár · **74**
 
 ## Patika Profi Kft. (1)
@@ -277,12 +270,11 @@ Haszno Score: **73**/100
 
 - [Szerviztanácsadó](https://haszno.com/hu/allasok/kulso/507638) – Székesfehérvár · **73**
 
-## Raiffeisen Bank Zrt. (2)
+## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **86**/100
 
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ-SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/546156) – Székesfehérvár · **86**
-- [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - SZÉKESFEHÉRVÁR](https://haszno.com/hu/allasok/kulso/129051) – Székesfehérvár · **69**
 
 ## Rapko Door Kft. (1)
 

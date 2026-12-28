@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T02:11:32.474Z</updated>
+  <updated>2026-12-28T07:11:43.770Z</updated>
+  <entry>
+    <title>Agent Imobiliar – NAPOCA IMOBILIARE</title>
+    <id>https://haszno.com/hu/allasok/kulso/750351</id>
+    <link href="https://haszno.com/hu/allasok/kulso/750351"/>
+    <published>2026-12-28T06:15:57.000Z</published>
+    <updated>2026-12-28T06:15:57.000Z</updated>
+    <summary>Cluj-Napoca · Haszno Score 61/100</summary>
+  </entry>
+  <entry>
+    <title>Electrician Montator Tablouri Electrice – S.C. ENERGOM S.R.L.</title>
+    <id>https://haszno.com/hu/allasok/kulso/750352</id>
+    <link href="https://haszno.com/hu/allasok/kulso/750352"/>
+    <published>2026-12-28T05:37:39.000Z</published>
+    <updated>2026-12-28T05:37:39.000Z</updated>
+    <summary>Cluj-Napoca · Haszno Score 69/100</summary>
+  </entry>
   <entry>
     <title>C++ Software Engineer Cluj-Napoca – TODAY SOFTWARE SOLUTIONS SRL</title>
     <id>https://haszno.com/hu/allasok/kulso/745735</id>
@@ -389,21 +405,5 @@
     <published>2026-12-27T05:09:39.000Z</published>
     <updated>2026-12-27T05:09:39.000Z</updated>
     <summary>Romania · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Lucrător comercial – CONREGALIZ S.R.L.</title>
-    <id>https://haszno.com/hu/allasok/kulso/710145</id>
-    <link href="https://haszno.com/hu/allasok/kulso/710145"/>
-    <published>2026-12-26T22:20:30.000Z</published>
-    <updated>2026-12-26T22:20:30.000Z</updated>
-    <summary>Constanța · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Șofer – CONREGALIZ S.R.L.</title>
-    <id>https://haszno.com/hu/allasok/kulso/710146</id>
-    <link href="https://haszno.com/hu/allasok/kulso/710146"/>
-    <published>2026-12-26T22:20:26.000Z</published>
-    <updated>2026-12-26T22:20:26.000Z</updated>
-    <summary>Constanța · Haszno Score 70/100</summary>
   </entry>
 </feed>

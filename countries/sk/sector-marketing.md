@@ -1,8 +1,13 @@
 # Marketing · Slovakia – Szlovákia
 
-847 open jobs · 499 companies · Haszno Score 72/100
+849 open jobs · 500 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [právny expert/právna expertka hospodárskych činností na dobu určitú](https://haszno.com/hu/allasok/kulso/750345) – Národná banka Slovenska – Bratislava · **84** · 🆕
+- [právny expert/právna expertka pre obstarávanie](https://haszno.com/hu/allasok/kulso/750344) – Národná banka Slovenska – Bratislava · **86** · 🆕
 
 ## 3H MOBIL s.r.o. (1)
 
@@ -1963,6 +1968,13 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [Hľadáme kuriéra z Prešova alebo Košíc pre doručovanie zásielok so zodpovedným prístupom k práci - Staňte sa súčasťou nášho kuriérskeho tímu!](https://haszno.com/hu/allasok/kulso/609233) – Prešov · **65**
+
+## Národná banka Slovenska (2)
+
+Haszno Score: **85**/100
+
+- [právny expert/právna expertka hospodárskych činností na dobu určitú](https://haszno.com/hu/allasok/kulso/750345) – Bratislava · **84** · 🆕
+- [právny expert/právna expertka pre obstarávanie](https://haszno.com/hu/allasok/kulso/750344) – Bratislava · **86** · 🆕
 
 ## Národná transfúzna služba SR (1)
 

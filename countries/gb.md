@@ -1,13 +1,18 @@
 # United Kingdom – Egyesült Királyság
 
-4,615 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
+4,619 open jobs · 1,091 companies · Haszno Score 77/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
+- [Senior Customer Success Manager - EMEA](https://haszno.com/hu/allasok/kulso/750997) – Chainguard – United Kingdom · remote · **80** · 🆕
+- [Principal Product Security Engineer](https://haszno.com/hu/allasok/kulso/750998) – Chainguard – United Kingdom · remote · **78** · 🆕
+- [Enterprise Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/750999) – Chainguard – United Kingdom · remote · **82** · 🆕
+- [Field Marketing and Events Manager](https://haszno.com/hu/allasok/kulso/751000) – Rithum – United Kingdom · remote · **76** · 🆕
+- [Sales Engineer (French) SMB](https://haszno.com/hu/allasok/kulso/751002) – 1Password – United Kingdom · remote · **80** · 🆕
 - [Online Portuguese Tutor - Set Your Own Class Prices, Part Time](https://haszno.com/hu/allasok/kulso/747615) – FindTutors – United Kingdom · **70** · 🆕
 - [Senior Applied Scientist (Researcher) – Pricing](https://haszno.com/hu/allasok/kulso/747639) – inDrive – United Kingdom · **75** · 🆕
 - [Solution Sales Executive, GRC](https://haszno.com/hu/allasok/kulso/747684) – Workiva – United Kingdom · **77** · 🆕
@@ -28,6 +33,12 @@
 - [Major Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/737157) – GitLab – United Kingdom · remote · **83** · 🆕
 - [Incident Escalations Manager](https://haszno.com/hu/allasok/kulso/737160) – Ping Identity – United Kingdom · remote · **78** · 🆕
 - [Community Field Strategist- UK](https://haszno.com/hu/allasok/kulso/737163) – Huntress – United Kingdom · remote · **80** · 🆕
+
+## 1Password (1)
+
+Haszno Score: **80**/100
+
+- [Sales Engineer (French) SMB](https://haszno.com/hu/allasok/kulso/751002) – United Kingdom · remote · **80** · 🆕
 
 ## 1st Central (1)
 
@@ -1700,10 +1711,13 @@ Haszno Score: **78**/100
 - [Support Worker - Ealing](https://haszno.com/hu/allasok/kulso/614059) – Southall · **78**
 - [Bank Support Worker - Brighton](https://haszno.com/hu/allasok/kulso/613420) – Brighton · **76**
 
-## Chainguard (4)
+## Chainguard (7)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Enterprise Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/750999) – United Kingdom · remote · **82** · 🆕
+- [Principal Product Security Engineer](https://haszno.com/hu/allasok/kulso/750998) – United Kingdom · remote · **78** · 🆕
+- [Senior Customer Success Manager - EMEA](https://haszno.com/hu/allasok/kulso/750997) – United Kingdom · remote · **80** · 🆕
 - [Senior Manager, Customer Success Management - EMEA/APJ](https://haszno.com/hu/allasok/kulso/642619) – United Kingdom · remote · **82**
 - [Senior Manager, Professional Services - EMEA](https://haszno.com/hu/allasok/kulso/642618) – United Kingdom · remote · **80**
 - [Enterprise Account Executive, UK](https://haszno.com/hu/allasok/kulso/637298) – United Kingdom · remote · **80**
@@ -1924,9 +1938,9 @@ Haszno Score: **77**/100
 
 ## Cobalt (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Channel Account Manager](https://haszno.com/hu/allasok/kulso/572734) – United Kingdom · remote · **72**
+- [Channel Account Manager](https://haszno.com/hu/allasok/kulso/572734) – United Kingdom · remote · **74**
 
 ## Cobalt Housing Limited (1)
 
@@ -2293,13 +2307,12 @@ Haszno Score: **72**/100
 
 - [Enterprise Account Executive - Public Sector](https://haszno.com/hu/allasok/kulso/537342) – United Kingdom · remote · **72**
 
-## Datadog (3)
+## Datadog (2)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Major Account Manager (UK)](https://haszno.com/hu/allasok/kulso/484780) – United Kingdom · remote · **77**
 - [Principal GSI Partner Manager - Accenture (EMEA)](https://haszno.com/hu/allasok/kulso/468241) – United Kingdom · remote · **77**
-- [Director, Enterprise Sales (Public Sector)](https://haszno.com/hu/allasok/kulso/438901) – United Kingdom · remote · **74**
 
 ## DataX Connect (1)
 

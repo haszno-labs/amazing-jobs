@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,615 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
+4,619 open jobs · 1,091 companies · Haszno Score 77/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -435,10 +435,11 @@ Haszno Score: **84**/100
 - [Specification Sales Manager](https://haszno.com/hu/allasok/kulso/554967) – London · **84**
 - [Trainee Recruitment Consultant - US Team - Fast Progression](https://haszno.com/hu/allasok/kulso/541690) – Bristol · **82**
 
-## Rithum (2)
+## Rithum (3)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
+- [Field Marketing and Events Manager](https://haszno.com/hu/allasok/kulso/751000) – United Kingdom · remote · **76** · 🆕
 - [Product Manager, Technical](https://haszno.com/hu/allasok/kulso/500083) – United Kingdom · remote · **71**
 - [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/491726) – United Kingdom · remote · **69**
 
@@ -729,9 +730,9 @@ Haszno Score: **80**/100
 
 ## Sectigo (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [MSP Sales Specialist](https://haszno.com/hu/allasok/kulso/573394) – United Kingdom · **68**
+- [MSP Sales Specialist](https://haszno.com/hu/allasok/kulso/573394) – United Kingdom · **66**
 
 ## Securys Limited (1)
 
@@ -2038,9 +2039,9 @@ Haszno Score: **75**/100
 
 ## UpGuard (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Sales Engineer (UK)](https://haszno.com/hu/allasok/kulso/476560) – United Kingdom · remote · **69**
+- [Sales Engineer (UK)](https://haszno.com/hu/allasok/kulso/476560) – United Kingdom · remote · **71**
 
 ## Uxbridge Employment Agency (1)
 

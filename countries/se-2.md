@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,265 open jobs · 2,667 companies · Haszno Score 74/100 · 🆕 395 new in 24 h
+12,283 open jobs · 2,669 companies · Haszno Score 74/100 · 🆕 410 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1515,15 +1515,15 @@ Haszno Score: **64**/100
 
 ## Haninge kommun (14)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Socialsekreterare till Ekonomiskt bistånd- Vikariat](https://haszno.com/hu/allasok/kulso/745693) – Haninge · **76** · 🆕
 - [Livsmedelsinspektör](https://haszno.com/hu/allasok/kulso/638977) – Haninge · **76**
 - [Landsbygds- och skärgårdssamordnare](https://haszno.com/hu/allasok/kulso/608552) – Haninge · **71**
 - [2 Biblioteksmedarbetare med engagemang för nya läsfrämjande metoder.](https://haszno.com/hu/allasok/kulso/607726) – Haninge · **71**
 - [Biträdande rektor till Ribbyskolan](https://haszno.com/hu/allasok/kulso/574429) – Haninge · **69**
-- [Trafikingenjör](https://haszno.com/hu/allasok/kulso/574229) – Haninge · **71**
-- [Trafikplanerare](https://haszno.com/hu/allasok/kulso/574228) – Haninge · **71**
+- [Trafikingenjör](https://haszno.com/hu/allasok/kulso/574229) – Haninge · **69**
+- [Trafikplanerare](https://haszno.com/hu/allasok/kulso/574228) – Haninge · **69**
 - [Fältassistent](https://haszno.com/hu/allasok/kulso/543119) – Haninge · **69**
 - [Verksamhetsutvecklare till hemtjänsten](https://haszno.com/hu/allasok/kulso/541511) – Haninge · **69**
 - [Områdeschef för Särskilda boenden och hälso- och sjukvård](https://haszno.com/hu/allasok/kulso/541510) – Haninge · **69**
@@ -1658,17 +1658,25 @@ Haszno Score: **69**/100
 - [Förskollärare](https://haszno.com/hu/allasok/kulso/610576) – Hedemora · **67**
 - [Vik. Förskollärare till Kristallens förskola](https://haszno.com/hu/allasok/kulso/610554) – Hedemora · **67**
 
-## Hedin Automotive Göteborg AB (7)
+## Hedin Automotive Göteborg AB (9)
+
+Haszno Score: **80**/100
+
+- [Product Genius BMW](https://haszno.com/hu/allasok/kulso/750358) – Solna · **84** · 🆕
+- [Teamleader Sales Zeekr Göteborg](https://haszno.com/hu/allasok/kulso/750357) – Mölndal · **84** · 🆕
+- [Servicesäljare](https://haszno.com/hu/allasok/kulso/636323) – Borås · **84**
+- [Transportbilssäljare](https://haszno.com/hu/allasok/kulso/580054) – Ängelholm · **79**
+- [Servicesäljare](https://haszno.com/hu/allasok/kulso/577523) – Lund · **79**
+- [Reservdelsspecialist BMW](https://haszno.com/hu/allasok/kulso/542736) – Uppsala · **77**
+- [Fordonstekniker](https://haszno.com/hu/allasok/kulso/541873) – Linköping · **77**
+- [Platschef](https://haszno.com/hu/allasok/kulso/541865) – Linköping · **77**
+- [Servicesäljare](https://haszno.com/hu/allasok/kulso/541837) – Linköping · **77**
+
+## Hedin Mobility Group AB (publ) (1)
 
 Haszno Score: **77**/100
 
-- [Servicesäljare](https://haszno.com/hu/allasok/kulso/636323) – Borås · **82**
-- [Transportbilssäljare](https://haszno.com/hu/allasok/kulso/580054) – Ängelholm · **77**
-- [Servicesäljare](https://haszno.com/hu/allasok/kulso/577523) – Lund · **77**
-- [Reservdelsspecialist BMW](https://haszno.com/hu/allasok/kulso/542736) – Uppsala · **75**
-- [Fordonstekniker](https://haszno.com/hu/allasok/kulso/541873) – Linköping · **75**
-- [Platschef](https://haszno.com/hu/allasok/kulso/541865) – Linköping · **75**
-- [Servicesäljare](https://haszno.com/hu/allasok/kulso/541837) – Linköping · **75**
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/750355) – Mölndal · **77** · 🆕
 
 ## Heex AB (1)
 
@@ -3130,8 +3138,8 @@ Haszno Score: **71**/100
 - [Skolkurator med känsla för ungas behov](https://haszno.com/hu/allasok/kulso/577509) – Järfälla · **69**
 - [Barnhandläggare till familjehemsenheten](https://haszno.com/hu/allasok/kulso/574287) – Järfälla · **67**
 - [Evenemangskoordinator](https://haszno.com/hu/allasok/kulso/574261) – Järfälla · **67**
-- [Stödassistenter Gruppbostad SOL](https://haszno.com/hu/allasok/kulso/574238) – Järfälla · **69**
-- [Förvaltningsledare till Socialförvaltningen](https://haszno.com/hu/allasok/kulso/574234) – Järfälla · **69**
+- [Stödassistenter Gruppbostad SOL](https://haszno.com/hu/allasok/kulso/574238) – Järfälla · **67**
+- [Förvaltningsledare till Socialförvaltningen](https://haszno.com/hu/allasok/kulso/574234) – Järfälla · **67**
 
 ## Järfällahus AB (1)
 
@@ -5709,9 +5717,9 @@ Haszno Score: **81**/100
 
 ## Lomayek aktiebolag (1)
 
-Haszno Score: **54**/100
+Haszno Score: **52**/100
 
-- [Pizzabagare](https://haszno.com/hu/allasok/kulso/574227) – Stockholm · **54**
+- [Pizzabagare](https://haszno.com/hu/allasok/kulso/574227) – Stockholm · **52**
 
 ## Lomma kommun (2)
 
@@ -6524,10 +6532,3 @@ Haszno Score: **80**/100
 Haszno Score: **72**/100
 
 - [Sushikock Heltid/Deltid](https://haszno.com/hu/allasok/kulso/580219) – Göteborg · **72**
-
-## Mejdej-Kooperativet (2)
-
-Haszno Score: **70**/100
-
-- [Personlig assistent sökes till kvinna i Älmhult! Refnr\: 255-2026](https://haszno.com/hu/allasok/kulso/610819) – Älmhult · **67**
-- [Vill du ha ett jobb med glädje, variation och mening? Refnr\: 228-2026](https://haszno.com/hu/allasok/kulso/607153) – Kristianstad · **72**

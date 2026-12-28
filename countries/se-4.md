@@ -1,10 +1,29 @@
 # Sweden – Svédország
 
-12,265 open jobs · 2,667 companies · Haszno Score 74/100 · 🆕 395 new in 24 h
+12,283 open jobs · 2,669 companies · Haszno Score 74/100 · 🆕 410 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
+
+## Scania CV Aktiebolag (8)
+
+Haszno Score: **72**/100
+
+- [Risk Manager](https://haszno.com/hu/allasok/kulso/640365) – Södertälje · **76**
+- [Embedded Software Developer](https://haszno.com/hu/allasok/kulso/608176) – Södertälje · **73**
+- [Product Manager, Adaptations &amp; Partnerships at People Transport Solutions](https://haszno.com/hu/allasok/kulso/608110) – Södertälje · **71**
+- [Servicetekniker/Lastbilsmekaniker Scania Sverige AB - Örebro](https://haszno.com/hu/allasok/kulso/607976) – Örebro · **69**
+- [Kyltekniker Scania Sverige AB - Kallhäll](https://haszno.com/hu/allasok/kulso/607903) – Järfälla · **69**
+- [Certification Engineer](https://haszno.com/hu/allasok/kulso/607746) – Södertälje · **73**
+- [Electrical Engineer](https://haszno.com/hu/allasok/kulso/607239) – Södertälje · **73**
+- [Senior Internal Auditor](https://haszno.com/hu/allasok/kulso/584066) – Södertälje · **71**
+
+## Scenkonst Öst AB (1)
+
+Haszno Score: **68**/100
+
+- [2\:e Konsertmästare till Norrköpings Symfoniorkester](https://haszno.com/hu/allasok/kulso/542654) – Norrköping · **68**
 
 ## Scenkonst Västernorrland Aktiebolag (1)
 
@@ -221,11 +240,21 @@ Haszno Score: **59**/100
 
 - [Restaurangpersonal](https://haszno.com/hu/allasok/kulso/595998) – Sweden · **59**
 
-## Sibe Construction AB (1)
+## Sibe Construction AB (11)
 
-Haszno Score: **72**/100
+Haszno Score: **82**/100
 
-- [Platschef till Göteborg Mark och Betong](https://haszno.com/hu/allasok/kulso/574121) – Göteborg · **72**
+- [Projektchef till Flodéns](https://haszno.com/hu/allasok/kulso/750371) – Göteborg · **82** · 🆕
+- [Platschef till Flodéns i Göteborg](https://haszno.com/hu/allasok/kulso/750370) – Göteborg · **82** · 🆕
+- [Ledande ventilationsmontör till Energi &amp; Miljöteknik](https://haszno.com/hu/allasok/kulso/750369) – Härryda · **82** · 🆕
+- [Driven kalkylingenjör till medelstort byggföretag](https://haszno.com/hu/allasok/kulso/750368) – Partille · **82** · 🆕
+- [Certifierad VVS montör Energi&amp;Miljöteknik](https://haszno.com/hu/allasok/kulso/750367) – Härryda · **82** · 🆕
+- [Erfaren Platschef till MVB Skaraborg](https://haszno.com/hu/allasok/kulso/750366) – Lidköping · **82** · 🆕
+- [Projektledare med kundansvar till Tångabergs Schakt](https://haszno.com/hu/allasok/kulso/750365) – Varberg · **82** · 🆕
+- [Platschef till Göteborg Mark och Betong](https://haszno.com/hu/allasok/kulso/750364) – Göteborg · **82** · 🆕
+- [VS-ansvarig till AG Rörteknik](https://haszno.com/hu/allasok/kulso/750363) – Gislaved · **82** · 🆕
+- [Rekryteringskonsult till Sibe Construction](https://haszno.com/hu/allasok/kulso/750361) – Partille · **82** · 🆕
+- [Projektledare till CA consultadministration](https://haszno.com/hu/allasok/kulso/750360) – Göteborg · **82** · 🆕
 
 ## Sida (7)
 
@@ -1273,9 +1302,9 @@ Haszno Score: **72**/100
 
 ## Städprofilen örebro AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Lokalvårdare](https://haszno.com/hu/allasok/kulso/574240) – Örebro · **70**
+- [Lokalvårdare](https://haszno.com/hu/allasok/kulso/574240) – Örebro · **68**
 
 ## Städpulsen AB (1)
 
@@ -2967,16 +2996,16 @@ Haszno Score: **77**/100
 
 ## Talenti Sverige AB (8)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Lärare i olika ämnen för distansutbildning](https://haszno.com/hu/allasok/kulso/633023) – Göteborg · **82**
 - [Lärare i olika ämnen för distansutbildning](https://haszno.com/hu/allasok/kulso/633017) – Göteborg · **82**
 - [Vi söker provvakt](https://haszno.com/hu/allasok/kulso/574244) – Lidköping · **80**
 - [Lärare i kemi och fysik för laborationer på plats i Vänersborg](https://haszno.com/hu/allasok/kulso/574241) – Vänersborg · **80**
-- [Lärare i Sve/sva och engelska](https://haszno.com/hu/allasok/kulso/574237) – Strömstad · **82**
-- [Lärare i Sve/sva och engelska](https://haszno.com/hu/allasok/kulso/574236) – Falköping · **82**
-- [Lärare i Sve/sva och engelska](https://haszno.com/hu/allasok/kulso/574235) – Uddevalla · **82**
-- [Lärare i Sve/sva och engelska](https://haszno.com/hu/allasok/kulso/574233) – Kristianstad · **82**
+- [Lärare i Sve/sva och engelska](https://haszno.com/hu/allasok/kulso/574237) – Strömstad · **80**
+- [Lärare i Sve/sva och engelska](https://haszno.com/hu/allasok/kulso/574236) – Falköping · **80**
+- [Lärare i Sve/sva och engelska](https://haszno.com/hu/allasok/kulso/574235) – Uddevalla · **80**
+- [Lärare i Sve/sva och engelska](https://haszno.com/hu/allasok/kulso/574233) – Kristianstad · **80**
 
 ## Tandea Servicebolag AB (2)
 
@@ -4537,7 +4566,7 @@ Haszno Score: **82**/100
 
 - [Servicetekniker sökes!](https://haszno.com/hu/allasok/kulso/733642) – Göteborg · **82**
 - [Montör - tunga fordon](https://haszno.com/hu/allasok/kulso/733640) – Göteborg · **82**
-- [Kategoriansvarig inköpare med upphandlingsvana](https://haszno.com/hu/allasok/kulso/733638) – Göteborg · **82** · 🆕
+- [Kategoriansvarig inköpare med upphandlingsvana](https://haszno.com/hu/allasok/kulso/733638) – Göteborg · **82**
 - [CE-chaufför sökes till lördagsjobb!](https://haszno.com/hu/allasok/kulso/640399) – Göteborg · **82**
 - [CE-chaufför sökes till heltidsuppdrag!](https://haszno.com/hu/allasok/kulso/640395) – Göteborg · **82**
 
@@ -4700,7 +4729,7 @@ Haszno Score: **69**/100
 - [Lärare i Sv åk 9 till Björkedalsskolan](https://haszno.com/hu/allasok/kulso/574258) – Varberg · **67**
 - [Lärare i So/Sv åk 4-9 till Bläshammar skola](https://haszno.com/hu/allasok/kulso/574257) – Varberg · **67**
 - [Barnskötare till vikariepoolen i team sydväst](https://haszno.com/hu/allasok/kulso/574256) – Varberg · **67**
-- [Barnskötare till vikariepool på Nedregårdens förskola](https://haszno.com/hu/allasok/kulso/574230) – Varberg · **69**
+- [Barnskötare till vikariepool på Nedregårdens förskola](https://haszno.com/hu/allasok/kulso/574230) – Varberg · **67**
 - [Skolkurator till Team Öst](https://haszno.com/hu/allasok/kulso/542264) – Varberg · **67**
 
 ## Vardaga AB (7)

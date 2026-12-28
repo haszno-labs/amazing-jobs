@@ -1059,10 +1059,10 @@ Haszno Score: **68**/100
 
 ## SAP (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Associate AI Development Engineer](https://haszno.com/hu/allasok/kulso/708720) – Brno, South Moravia, Czech Republic · **76**
-- [Junior Machine Learning Engineer – Enterprise Performance Management](https://haszno.com/hu/allasok/kulso/639772) – Brno, South Moravia, Czech Republic · **74**
+- [Junior Machine Learning Engineer – Enterprise Performance Management](https://haszno.com/hu/allasok/kulso/639772) – Brno, South Moravia, Czech Republic · **69**
 
 ## SAP Services s.r.o. (1)
 

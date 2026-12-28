@@ -1,11 +1,13 @@
 # Serbia – Szerbia
 
-1,870 open jobs · 1,133 companies · Haszno Score 59/100 · 🆕 1 new in 24 h
+1,872 open jobs · 1,134 companies · Haszno Score 59/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Finance Officer](https://haszno.com/hu/allasok/kulso/750342) – Ogranak Etihad Airways – Beograd · **59** · 🆕
+- [IQOS prodajni savetnik](https://haszno.com/hu/allasok/kulso/750341) – Adecco Outsourcing d.o.o. – Ada · **66** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738414) – Mindrift – Serbia · **77** · 🆕
 
 ## 3M STR (1)
@@ -112,14 +114,15 @@ Haszno Score: **70**/100
 - [Specijalista/kinja za marketing](https://haszno.com/hu/allasok/kulso/670585) – Beograd · **70**
 - [Samostalni/a specijalista/kinja za...](https://haszno.com/hu/allasok/kulso/670579) – Beograd · **70**
 
-## Adecco Outsourcing d.o.o. (4)
+## Adecco Outsourcing d.o.o. (5)
 
-Haszno Score: **60**/100
+Haszno Score: **64**/100
 
-- [Production Planner](https://haszno.com/hu/allasok/kulso/545434) – Stara Pazova · **60**
-- [B2B agent prodaje na poljskom jeziku](https://haszno.com/hu/allasok/kulso/544789) – Beograd · **60**
-- [Medical Sales Representative](https://haszno.com/hu/allasok/kulso/544569) – Beograd · **60**
-- [Rukovodilac kvaliteta i bezbednosti hrane](https://haszno.com/hu/allasok/kulso/544083) – Leskovac · **60**
+- [IQOS prodajni savetnik](https://haszno.com/hu/allasok/kulso/750341) – Ada · **66** · 🆕
+- [Production Planner](https://haszno.com/hu/allasok/kulso/545434) – Stara Pazova · **64**
+- [B2B agent prodaje na poljskom jeziku](https://haszno.com/hu/allasok/kulso/544789) – Beograd · **64**
+- [Medical Sales Representative](https://haszno.com/hu/allasok/kulso/544569) – Beograd · **64**
+- [Rukovodilac kvaliteta i bezbednosti hrane](https://haszno.com/hu/allasok/kulso/544083) – Leskovac · **64**
 
 ## Admira d.o.o. (1)
 
@@ -4609,6 +4612,12 @@ Haszno Score: **54**/100
 Haszno Score: **54**/100
 
 - [B2B konsultant prodaje FM rešenja na...](https://haszno.com/hu/allasok/kulso/552627) – Beograd · **54**
+
+## Ogranak Etihad Airways (1)
+
+Haszno Score: **59**/100
+
+- [Finance Officer](https://haszno.com/hu/allasok/kulso/750342) – Beograd · **59** · 🆕
 
 ## Okov International d.o.o. (7)
 

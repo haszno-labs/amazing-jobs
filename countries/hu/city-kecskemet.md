@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-52 open jobs · 33 companies · Haszno Score 78/100
+50 open jobs · 32 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -92,10 +92,10 @@ Haszno Score: **78**/100
 
 ## Fuyao Glass Eastern Europe Kft. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
 - [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/623729) – Kecskemét · **81**
-- [Gyártósori operátor (bővítés miatt)](https://haszno.com/hu/allasok/kulso/589217) – Kecskemét · **86**
+- [Gyártósori operátor (bővítés miatt)](https://haszno.com/hu/allasok/kulso/589217) – Kecskemét · **81**
 
 ## Hora Hungary Kft. (1)
 
@@ -172,12 +172,6 @@ Haszno Score: **74**/100
 
 - [PARTNER JELZÁLOGHITELEZÉSI SZAKÉRTŐ - KECSKEMÉT](https://haszno.com/hu/allasok/kulso/178423) – Kecskemét · **74**
 
-## Royal Traktor Zrt. (1)
-
-Haszno Score: **65**/100
-
-- [Marketing szakember](https://haszno.com/hu/allasok/kulso/300281) – Kecskemét · **65**
-
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
 Haszno Score: **78**/100
@@ -196,16 +190,15 @@ Haszno Score: **81**/100
 
 - [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **81**
 
-## Trenkwalder (6)
+## Trenkwalder (5)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Kecskemét · **77**
 - [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Kecskemét · **77**
 - [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Kecskemét · **77**
 - [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **72**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Kecskemét · **72**
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/499293) – Kecskemét · **65**
 
 ## VÖRÖSKŐ Kft. (3)
 

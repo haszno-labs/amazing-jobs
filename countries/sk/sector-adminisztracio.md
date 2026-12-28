@@ -1,8 +1,12 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-530 open jobs · 407 companies · Haszno Score 72/100
+531 open jobs · 408 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [referent/referentka registratúry na dobu určitú](https://haszno.com/hu/allasok/kulso/750343) – Národná banka Slovenska – Bratislava · **86** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -1524,6 +1528,12 @@ Haszno Score: **71**/100
 Haszno Score: **74**/100
 
 - [Back office špecialista/ka](https://haszno.com/hu/allasok/kulso/582383) – Michalská 9, Bratislava · **74**
+
+## Národná banka Slovenska (1)
+
+Haszno Score: **86**/100
+
+- [referent/referentka registratúry na dobu určitú](https://haszno.com/hu/allasok/kulso/750343) – Bratislava · **86** · 🆕
 
 ## Národné centrum zdravotníckych informácií (2)
 

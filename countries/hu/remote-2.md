@@ -1,49 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,551 open jobs · 1,272 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+3,540 open jobs · 1,270 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Tether Operations Limited (7)
-
-Haszno Score: **84**/100
-
-- [AI Researcher (100% remote - Worldwide)](https://haszno.com/hu/allasok/kulso/535059) – remote · **89**
-- [AI Filmmaker (100% Remote Worldwide)](https://haszno.com/hu/allasok/kulso/425796) – remote · **86**
-- [Regulatory Affairs and Licensing- Francophone Africa Lead](https://haszno.com/hu/allasok/kulso/334856) – remote · **86**
-- [Senior Devops Engineer (100% Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/161826) – remote · **82**
-- [Technical Content Creator - Pear/ Bare/ P2P (Remote / Europe)](https://haszno.com/hu/allasok/kulso/2447) – remote · **82**
-- [AI Research Engineer (Agentic Reinforcement Learning) - 100% Remote Worldwide](https://haszno.com/hu/allasok/kulso/2240) – remote · **82**
-- [Product Engineering Lead, Keet (100% Remote, Worldwide)](https://haszno.com/hu/allasok/kulso/1952) – Belgium, Brazil, Hungary · remote · **80**
-
-## tetrapy GmbH (1)
-
-Haszno Score: **75**/100
-
-- [EU Kooperations-Arzt/Ärztin für telemedizinische Behandlungen mit medizinischem](https://haszno.com/hu/allasok/kulso/183577) – remote · **75**
-
-## THE AD.GENCY GmbH (1)
-
-Haszno Score: **69**/100
-
-- [Creative Strategist (m/w/d)](https://haszno.com/hu/allasok/kulso/433339) – remote · **69**
-
-## The Agile Monkeys (1)
-
-Haszno Score: **72**/100
-
-- [Senior Fullstack Engineer with React &amp; Team Lead](https://haszno.com/hu/allasok/kulso/402708) – remote · **72**
-
-## The Church of Jesus Christ of Latter-day Saints (2)
-
-Haszno Score: **66**/100
-
-- [Family History Support Supervisor \| Remote - Europe Central Area \| Temporary, 12](https://haszno.com/hu/allasok/kulso/311905) – remote · **68**
-- [In-Field Mentor Trainer \| Remote (Europe Central) \| Temporary, 12 Months (Part-T](https://haszno.com/hu/allasok/kulso/1937) – remote · **64**
 
 ## The Emmes Company, LLC (4)
 
@@ -949,7 +912,7 @@ Haszno Score: **67**/100
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/2506) – remote · **67**
 
-## Welo Global (24)
+## Welo Global (23)
 
 Haszno Score: **77**/100
 
@@ -965,7 +928,6 @@ Haszno Score: **77**/100
 - [English to Latvian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/508303) – remote · **79**
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455437) – remote · **81**
 - [English to Bulgarian Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455435) – remote · **76**
-- [Freelance Patent Linguists \| English into Slovenian- Biology](https://haszno.com/hu/allasok/kulso/442789) – remote · **74**
 - [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **78**
 - [English to Ukrainian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/375019) – remote · **76**
 - [English to Maltese Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/368720) – remote · **76**
@@ -1075,11 +1037,10 @@ Haszno Score: **74**/100
 
 - [Integration Engineer](https://haszno.com/hu/allasok/kulso/272099) – remote · **74**
 
-## WISE INTEGRATION (2)
+## WISE INTEGRATION (1)
 
 Haszno Score: **67**/100
 
-- [Product Owner (Fintech experienced)\_cards aquiring CONTRACT (EU only)](https://haszno.com/hu/allasok/kulso/2655) – remote · **67**
 - [Freelance Mid/Senior Analytics Engineer (EU citizenship (preferably Lithuania))](https://haszno.com/hu/allasok/kulso/2620) – remote · **67**
 
 ## Wolcen Studio (3)

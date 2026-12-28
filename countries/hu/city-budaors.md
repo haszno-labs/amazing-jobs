@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-51 open jobs · 32 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
+50 open jobs · 32 companies · Haszno Score 79/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -176,14 +176,13 @@ Haszno Score: **78**/100
 
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/516027) – Budaörs · **78**
 
-## Tesco Global Zrt. (4)
+## Tesco Global Zrt. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
 - [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Budaörs · remote · **80**
 - [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **83**
 - [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **83**
-- [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/392382) – Budaörs · **70**
 
 ## Tesco Magyarország (2)
 

@@ -1,6 +1,6 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-24 open jobs · 16 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+22 open jobs · 15 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,13 +13,6 @@
 Haszno Score: **71**/100
 
 - [Adminisztrációs koordinátor](https://haszno.com/hu/allasok/kulso/571923) – Szigetszentmiklós · **71**
-
-## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (2)
-
-Haszno Score: **72**/100
-
-- [Önkiszolgáló kasszákhoz segítő Szigetszentmiklóson](https://haszno.com/hu/allasok/kulso/499401) – Szigetszentmiklós · **73**
-- [Jégpakolás](https://haszno.com/hu/allasok/kulso/349643) – Szigetszentmiklós · **70**
 
 ## Eco Tech Vision Kft. (1)
 

@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-65 open jobs · 56 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+63 open jobs · 54 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -187,12 +187,6 @@ Haszno Score: **73**/100
 - [Kamarai jogtanácsos (közbeszerzési jogi specializáció)](https://haszno.com/hu/allasok/kulso/375358) – Budapest · **73**
 - [Kamarai jogtanácsos (peres specializáció)](https://haszno.com/hu/allasok/kulso/375357) – Budapest · **73**
 
-## Magyar Nemzeti Vagyonkezelo Zrt. (1)
-
-Haszno Score: **71**/100
-
-- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/499340) – Budapest · **71**
-
 ## Magyar Posta Zrt. (1)
 
 Haszno Score: **78**/100
@@ -279,12 +273,6 @@ Haszno Score: **72**/100
 Haszno Score: **77**/100
 
 - [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/694399) – Budapest · remote · **77**
-
-## Swiss Automotive Group AG (1)
-
-Haszno Score: **60**/100
-
-- [Director Group Legal &amp; Compliance](https://haszno.com/hu/allasok/kulso/499335) – Hungary · **60**
 
 ## Tether Operations Limited (1)
 

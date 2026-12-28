@@ -54,7 +54,7 @@ Haszno Score: **81**/100
 
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ - KISKUNFÉLEGYHÁZA](https://haszno.com/hu/allasok/kulso/571932) – Kiskunfélegyháza · **81**
 
-## Rudi Transport Kft. (1)
+## Rudi Transport Kft (1)
 
 Haszno Score: **75**/100
 

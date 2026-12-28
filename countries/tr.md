@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-20 open jobs · 11 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+20 open jobs · 11 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,9 +17,9 @@ Haszno Score: **73**/100
 
 ## Concentrix (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Cloud Solution Architect (.Net)](https://haszno.com/hu/allasok/kulso/573404) – Turkey · **72**
+- [Cloud Solution Architect (.Net)](https://haszno.com/hu/allasok/kulso/573404) – Turkey · **70**
 
 ## Conduent (1)
 
@@ -60,12 +60,12 @@ Haszno Score: **74**/100
 
 ## Mindrift (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738447) – Turkey · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Turkey · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582852) – Turkey · **72**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573381) – Turkey · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569163) – Turkey · **70**
 
 ## Simplyright GmbH (4)

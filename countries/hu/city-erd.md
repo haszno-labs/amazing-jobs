@@ -1,6 +1,6 @@
 # Érd · Hungary – Magyarország
 
-20 open jobs · 14 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+18 open jobs · 13 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,12 +15,6 @@
 Haszno Score: **65**/100
 
 - [IT Helpdesk specialist](https://haszno.com/hu/allasok/kulso/532435) – Érd · **65**
-
-## Bps Tanulok Egyesulete (1)
-
-Haszno Score: **71**/100
-
-- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/499370) – Érd · **71**
 
 ## Erd és Tersege Vizikozmu Kft. (1)
 
@@ -60,14 +54,13 @@ Haszno Score: **70**/100
 
 - [Ápoló](https://haszno.com/hu/allasok/kulso/426122) – Érd · **70**
 
-## Medi Radiopharma Kft. (4)
+## Medi Radiopharma Kft. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
 - [HR generalista](https://haszno.com/hu/allasok/kulso/678607) – Érd · **85**
 - [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Érd · **85**
 - [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Érd · **85**
-- [Kereskedelmi igazgató](https://haszno.com/hu/allasok/kulso/499289) – Érd · **73**
 
 ## Microse Kft (1)
 

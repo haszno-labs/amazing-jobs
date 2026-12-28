@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-176 open jobs · 114 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+169 open jobs · 109 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -17,12 +17,6 @@
 Haszno Score: **88**/100
 
 - [Technical(Field)Marketing Manager](https://haszno.com/hu/allasok/kulso/633720) – Budapest · **88**
-
-## Aeroplex Kozep Europai Legijarmu Muszaki Központ Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Kommunikációs gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/499358) – Budapest · **71**
 
 ## Agroinform Media Kft. (1)
 
@@ -61,13 +55,6 @@ Haszno Score: **78**/100
 
 - [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **78**
 
-## Beck And Partners Kft. (2)
-
-Haszno Score: **73**/100
-
-- [Brand Manager](https://haszno.com/hu/allasok/kulso/490907) – Debrecen · **73**
-- [Piaci Elemző](https://haszno.com/hu/allasok/kulso/490906) – Debrecen · **73**
-
 ## Best Beauty Kft. (1)
 
 Haszno Score: **70**/100
@@ -100,12 +87,6 @@ Haszno Score: **76**/100
 Haszno Score: **72**/100
 
 - [Marketing Officer (part-time)](https://haszno.com/hu/allasok/kulso/157198) – Budapest · **72**
-
-## C A Mode Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Visual Merchandiser (Keszthely, teljes munkaidő)](https://haszno.com/hu/allasok/kulso/491048) – Keszthely · **68**
 
 ## Canonical (1)
 
@@ -260,12 +241,6 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Kommunikációs szakértő](https://haszno.com/hu/allasok/kulso/678550) – Budapest · **78**
-
-## Furge Diak Iskolaszövetkezet (1)
-
-Haszno Score: **73**/100
-
-- [Belső kommunikációs gyakornok](https://haszno.com/hu/allasok/kulso/499356) – Budapest · **73**
 
 ## GoTo (1)
 
@@ -648,12 +623,6 @@ Haszno Score: **78**/100
 
 - [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **78**
 
-## Royal Traktor Zrt. (1)
-
-Haszno Score: **65**/100
-
-- [Marketing szakember](https://haszno.com/hu/allasok/kulso/300281) – Kecskemét · **65**
-
 ## Ruby Labs (1)
 
 Haszno Score: **80**/100
@@ -691,12 +660,11 @@ Haszno Score: **73**/100
 
 - [Brand Manager – Prémium kávémárkák](https://haszno.com/hu/allasok/kulso/475821) – Budapest · **73**
 
-## Tesco Global Zrt. (2)
+## Tesco Global Zrt. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **83**/100
 
 - [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **83**
-- [Szakmai Gyakorlat - Marketing terület](https://haszno.com/hu/allasok/kulso/392382) – Budaörs · **70**
 
 ## Tessero (1)
 

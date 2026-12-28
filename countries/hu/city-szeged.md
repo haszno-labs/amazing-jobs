@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-49 open jobs · 43 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+48 open jobs · 42 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,12 +76,6 @@ Haszno Score: **77**/100
 Haszno Score: **76**/100
 
 - [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/572087) – Szeged · **76**
-
-## Furge Diak Iskolaszövetkezet (1)
-
-Haszno Score: **73**/100
-
-- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **73**
 
 ## Griffsoft Zrt. (1)
 

@@ -1,12 +1,13 @@
 # Singapore – Szingapúr
 
-77 open jobs · 52 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+78 open jobs · 53 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start](https://haszno.com/hu/allasok/kulso/750149) – ByteDance – Singapore · **68** · 🆕
+- [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://haszno.com/hu/allasok/kulso/751214) – Semgrep – Singapore · remote · **75** · 🆕
 - [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – KPMG Singapore – Singapore · **65** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/739207) – SHIELD – Singapore · **65** · 🆕
 - [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – BJAK – Singapore · remote · **80** · 🆕
@@ -69,12 +70,12 @@ Haszno Score: **65**/100
 
 ## Crowdstrike (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Senior Threat Emulation &amp; Exposure Consultant](https://haszno.com/hu/allasok/kulso/675641) – Singapore · **77**
 - [Strategic Advisory Services Senior Consultant (Remote, SGP)](https://haszno.com/hu/allasok/kulso/675574) – Singapore · **77**
 - [Incident Response Senior Consultant](https://haszno.com/hu/allasok/kulso/647861) – Singapore · **77**
-- [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Singapore · **72**
+- [Sr. Manager, Incident Response](https://haszno.com/hu/allasok/kulso/573393) – Singapore · **70**
 
 ## Deepgram (1)
 
@@ -282,6 +283,12 @@ Haszno Score: **68**/100
 - [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/659236) – Singapore · **68**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655974) – Singapore · **68**
 
+## Semgrep (1)
+
+Haszno Score: **75**/100
+
+- [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://haszno.com/hu/allasok/kulso/751214) – Singapore · remote · **75** · 🆕
+
 ## SHIELD (1)
 
 Haszno Score: **65**/100
@@ -345,6 +352,6 @@ Haszno Score: **65**/100
 
 ## Zscaler (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Renewals Account Manager](https://haszno.com/hu/allasok/kulso/630826) – Singapore · remote · **83**
+- [Renewals Account Manager](https://haszno.com/hu/allasok/kulso/630826) – Singapore · remote · **78**

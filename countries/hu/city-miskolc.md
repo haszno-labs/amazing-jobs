@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-71 open jobs · 29 companies · Haszno Score 81/100 · 🆕 4 new in 24 h
+70 open jobs · 28 companies · Haszno Score 82/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -74,9 +74,9 @@ Haszno Score: **75**/100
 
 ## Deichmann (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **74**
+- [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **69**
 
 ## DHL Supply Chain (1)
 
@@ -202,12 +202,6 @@ Haszno Score: **79**/100
 Haszno Score: **73**/100
 
 - [Elektronikai teszt mérnök](https://haszno.com/hu/allasok/kulso/589127) – Miskolc · **73**
-
-## Trenkwalder (1)
-
-Haszno Score: **65**/100
-
-- [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **65**
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 

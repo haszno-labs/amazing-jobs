@@ -1,10 +1,17 @@
 # Sweden – Svédország
 
-12,265 open jobs · 2,667 companies · Haszno Score 74/100 · 🆕 395 new in 24 h
+12,283 open jobs · 2,669 companies · Haszno Score 74/100 · 🆕 410 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · **3** · [4](se-4.md)
+
+## Mejdej-Kooperativet (2)
+
+Haszno Score: **70**/100
+
+- [Personlig assistent sökes till kvinna i Älmhult! Refnr\: 255-2026](https://haszno.com/hu/allasok/kulso/610819) – Älmhult · **67**
+- [Vill du ha ett jobb med glädje, variation och mening? Refnr\: 228-2026](https://haszno.com/hu/allasok/kulso/607153) – Kristianstad · **72**
 
 ## Melleruds kommun (2)
 
@@ -227,10 +234,10 @@ Haszno Score: **68**/100
 
 ## Mo LSS Aktiebolag (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Semestervikarier till Mo Gård i Enköping - ansök CV-löst redan idag!](https://haszno.com/hu/allasok/kulso/701310) – Enköping · **67**
-- [Semestervikarier till Mo Gård i Österötland - ansök CV-löst redan idag!](https://haszno.com/hu/allasok/kulso/701213) – Finspång · **70**
+- [Semestervikarier till Mo Gård i Österötland - ansök CV-löst redan idag!](https://haszno.com/hu/allasok/kulso/701213) – Finspång · **67**
 - [Mo Gård LSS i Enköping söker re-/habiliteringsassistent för nattjänst](https://haszno.com/hu/allasok/kulso/636317) – Enköping · **72**
 
 ## Mobilio AB (1)
@@ -294,12 +301,15 @@ Haszno Score: **76**/100
 - [CNC-operatör till vår kund i Alvesta](https://haszno.com/hu/allasok/kulso/575593) – Alvesta · **75**
 - [Svetsare till kundföretag i Kisa](https://haszno.com/hu/allasok/kulso/575529) – Kinda · **75**
 
-## Monument Assistans AB (2)
+## Monument Assistans AB (5)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Personlig assistent sökes till nytt uppdrag – var med från start!](https://haszno.com/hu/allasok/kulso/607490) – Kävlinge · **75**
-- [Är du en lyhörd och ansvarsfull assistent?](https://haszno.com/hu/allasok/kulso/574125) – Karlshamn · **75**
+- [Personligassistent sökes för aktiv kvinna i Lomma för att arbeta dagtid.](https://haszno.com/hu/allasok/kulso/750362) – Lomma · **82** · 🆕
+- [Nu söker vi vikaarier i flera av våra uppdrag runt om Simrishamn](https://haszno.com/hu/allasok/kulso/750354) – Simrishamn · **82** · 🆕
+- [Personlig assistent till ung kvinna i Stockholm](https://haszno.com/hu/allasok/kulso/750353) – Stockholm · **82** · 🆕
+- [Personlig assistent sökes till nytt uppdrag – var med från start!](https://haszno.com/hu/allasok/kulso/607490) – Kävlinge · **77**
+- [Är du en lyhörd och ansvarsfull assistent?](https://haszno.com/hu/allasok/kulso/574125) – Karlshamn · **77**
 
 ## Moovon Sweden AB (1)
 
@@ -3018,7 +3028,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **76**/100
 
-- [Expressarbetare till Pipers AB](https://haszno.com/hu/allasok/kulso/733637) – Stockholm · **76** · 🆕
+- [Expressarbetare till Pipers AB](https://haszno.com/hu/allasok/kulso/733637) – Stockholm · **76**
 
 ## Piteå kommun (10)
 
@@ -4604,7 +4614,7 @@ Haszno Score: **72**/100
 - [Psykiatrisjuksköterska till Akutmottagning vuxenpsykiatri i Lund](https://haszno.com/hu/allasok/kulso/575552) – Lund · **71**
 - [Teamledare till centrallager, Regionservice](https://haszno.com/hu/allasok/kulso/574295) – Burlöv · **69**
 - [Sjuksköterska till Laro-mottagning i Kristianstad](https://haszno.com/hu/allasok/kulso/574262) – Kristianstad · **69**
-- [Säkerhetsspecialister civilt försvar, civil beredskap, RSA, Skånetrafiken](https://haszno.com/hu/allasok/kulso/574232) – Hässleholm · **71**
+- [Säkerhetsspecialister civilt försvar, civil beredskap, RSA, Skånetrafiken](https://haszno.com/hu/allasok/kulso/574232) – Hässleholm · **69**
 - [Medicinsk sekreterare till Vårdcentralen Måsen i Lund](https://haszno.com/hu/allasok/kulso/543079) – Lund · **69**
 - [Medicinsk sekreterare till VO barn och ungdom i Kristianstad](https://haszno.com/hu/allasok/kulso/543063) – Kristianstad · **69**
 - [Överläkare inom hjärtsvikt i Malmö](https://haszno.com/hu/allasok/kulso/542797) – Malmö · **69**
@@ -4959,10 +4969,11 @@ Haszno Score: **69**/100
 - [Avdelningschef, Urologmottagning och Paramedicin, Umeå](https://haszno.com/hu/allasok/kulso/541557) – Umeå · **67**
 - [Fastighetstekniker, Fastighet, Umeå](https://haszno.com/hu/allasok/kulso/541396) – Umeå · **67**
 
-## REGION VÄSTERNORRLAND (59)
+## REGION VÄSTERNORRLAND (60)
 
 Haszno Score: **73**/100
 
+- [ST-läkare till Infektionskliniken, Sundsvall](https://haszno.com/hu/allasok/kulso/750356) – Sundsvall · **76** · 🆕
 - [Dietist till Primärvården Ådalen, Närsjukvårdsområde Väster](https://haszno.com/hu/allasok/kulso/747923) – Sollefteå · **76** · 🆕
 - [USK/Omvårdass. till Hematolog-/Njuravd, Örnsköldsvik Sommar 2027](https://haszno.com/hu/allasok/kulso/701750) – Örnsköldsvik · **71**
 - [Underläkare till Psykiatri/NHV Ätstörningar, Sundsvall Somm. 2027](https://haszno.com/hu/allasok/kulso/701688) – Sundsvall · **71**
@@ -6090,22 +6101,3 @@ Haszno Score: **66**/100
 Haszno Score: **72**/100
 
 - [Maskinoperatör](https://haszno.com/hu/allasok/kulso/577774) – Malmö · **72**
-
-## Scania CV Aktiebolag (8)
-
-Haszno Score: **72**/100
-
-- [Risk Manager](https://haszno.com/hu/allasok/kulso/640365) – Södertälje · **76**
-- [Embedded Software Developer](https://haszno.com/hu/allasok/kulso/608176) – Södertälje · **73**
-- [Product Manager, Adaptations &amp; Partnerships at People Transport Solutions](https://haszno.com/hu/allasok/kulso/608110) – Södertälje · **71**
-- [Servicetekniker/Lastbilsmekaniker Scania Sverige AB - Örebro](https://haszno.com/hu/allasok/kulso/607976) – Örebro · **69**
-- [Kyltekniker Scania Sverige AB - Kallhäll](https://haszno.com/hu/allasok/kulso/607903) – Järfälla · **69**
-- [Certification Engineer](https://haszno.com/hu/allasok/kulso/607746) – Södertälje · **73**
-- [Electrical Engineer](https://haszno.com/hu/allasok/kulso/607239) – Södertälje · **73**
-- [Senior Internal Auditor](https://haszno.com/hu/allasok/kulso/584066) – Södertälje · **71**
-
-## Scenkonst Öst AB (1)
-
-Haszno Score: **68**/100
-
-- [2\:e Konsertmästare till Norrköpings Symfoniorkester](https://haszno.com/hu/allasok/kulso/542654) – Norrköping · **68**

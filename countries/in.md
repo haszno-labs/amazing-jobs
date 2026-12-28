@@ -13,7 +13,7 @@
 - [SAP SF (CPI) - Senior Consultant](https://haszno.com/hu/allasok/kulso/747709) – Rolling Arrays – India · **70** · 🆕
 - [Consultant](https://haszno.com/hu/allasok/kulso/747720) – Veeva Systems – India · **80** · 🆕
 - [Customer Success Manager (CSM)](https://haszno.com/hu/allasok/kulso/747727) – Nestifytech Solutions Private Limited – India · **78** · 🆕
-- [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/747759) – Firework – India · **70** · 🆕
+- [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/747759) – Firework – India · **73** · 🆕
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/739735) – Hitachi Energy – Bengaluru, Karnataka, India · **74** · 🆕
 - [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – EXL – Noida, Uttar Pradesh, India · **78** · 🆕
 - [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – EXL – Noida, Uttar Pradesh, India · **76** · 🆕
@@ -447,9 +447,9 @@ Haszno Score: **73**/100
 
 ## Firework (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/747759) – India · **70** · 🆕
+- [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/747759) – India · **73** · 🆕
 
 ## First Advantage (2)
 
@@ -766,11 +766,11 @@ Haszno Score: **77**/100
 
 ## Miratech (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Amazon Connect Developer](https://haszno.com/hu/allasok/kulso/598437) – India · **70**
 - [Google Dialogflow Engineer](https://haszno.com/hu/allasok/kulso/593039) – India · **70**
-- [Junior DevOps Engineer](https://haszno.com/hu/allasok/kulso/573387) – India · **70**
+- [Junior DevOps Engineer](https://haszno.com/hu/allasok/kulso/573387) – India · **68**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/569227) – India · **68**
 
 ## MomentText (1)

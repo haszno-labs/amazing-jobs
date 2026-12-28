@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-165 open jobs · 102 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+155 open jobs · 99 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -134,13 +134,6 @@ Haszno Score: **78**/100
 Haszno Score: **61**/100
 
 - [Healthcare Assistant](https://haszno.com/hu/allasok/kulso/157122) – Hungary · **61**
-
-## Cegledi Toldy Ferenc Kórház és Rendelointezet (2)
-
-Haszno Score: **71**/100
-
-- [Sebész szakorvos](https://haszno.com/hu/allasok/kulso/499276) – Cegléd · **71**
-- [Oxyológus szakorvos](https://haszno.com/hu/allasok/kulso/499270) – Cegléd · **71**
 
 ## Ceva Santé Animale (3)
 
@@ -339,18 +332,9 @@ Haszno Score: **79**/100
 
 ## Johnson &amp; Johnson MedTech (1)
 
-Haszno Score: **76**/100
-
-- [Senior Territory Manager Orthopedics](https://haszno.com/hu/allasok/kulso/652390) – Budapest · **76**
-
-## Kazincbarcikai Kórház (4)
-
 Haszno Score: **71**/100
 
-- [Rehabilitációs Medicina szakorvos](https://haszno.com/hu/allasok/kulso/499277) – Kazincbarcika · **71**
-- [Belgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499275) – Kazincbarcika · **71**
-- [Szülész-nőgyógyász szakorvos / szakorvos jelölt / rezidens](https://haszno.com/hu/allasok/kulso/499273) – Kazincbarcika · **71**
-- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/499268) – Kazincbarcika · **71**
+- [Senior Territory Manager Orthopedics](https://haszno.com/hu/allasok/kulso/652390) – Budapest · **71**
 
 ## Kodano Kft. (1)
 
@@ -396,9 +380,9 @@ Haszno Score: **65**/100
 
 ## Mach Karriere als Mensch\_Faire une carrière empreinte d'humanité\_Fai una carriera piena di umanità (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Dipl. Pflegefachperson als Spitex Case ManagerIn Psychiatrie (Spitex Case Manager Psychiatrie)](https://haszno.com/hu/allasok/kulso/652388) – Aba · **69**
+- [Dipl. Pflegefachperson als Spitex Case ManagerIn Psychiatrie (Spitex Case Manager Psychiatrie)](https://haszno.com/hu/allasok/kulso/652388) – Aba · **64**
 
 ## Magyar Máltai Szeretetszolgálat – ÉAR (1)
 
@@ -585,15 +569,6 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Komlo · **73**
-
-## Szent Damjan Gorogkatolikus Kórház (4)
-
-Haszno Score: **71**/100
-
-- [Belgyógyász szakorvos endokrinológiai jártassággal](https://haszno.com/hu/allasok/kulso/499274) – Kisvarda · **71**
-- [Urológus szakorvos](https://haszno.com/hu/allasok/kulso/499271) – Kisvarda · **71**
-- [Rezidens](https://haszno.com/hu/allasok/kulso/450654) – Kisvarda · **71**
-- [Szakorvos jelölt, rezidens](https://haszno.com/hu/allasok/kulso/450646) – Kisvarda · **71**
 
 ## Szent Lorinc Patika Bt. (1)
 

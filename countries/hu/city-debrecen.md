@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-114 open jobs · 71 companies · Haszno Score 77/100
+108 open jobs · 68 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -47,13 +47,6 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Eladó - JD Sports (Debrecen Fórum)](https://haszno.com/hu/allasok/kulso/490899) – Debrecen · **78**
-
-## Beck And Partners Kft. (2)
-
-Haszno Score: **73**/100
-
-- [Brand Manager](https://haszno.com/hu/allasok/kulso/490907) – Debrecen · **73**
-- [Piaci Elemző](https://haszno.com/hu/allasok/kulso/490906) – Debrecen · **73**
 
 ## BlackBelt Technology (1)
 
@@ -241,12 +234,11 @@ Haszno Score: **73**/100
 
 - [Director General of the Institute for Nuclear Research (ATOMKI)](https://haszno.com/hu/allasok/kulso/601373) – Debrecen · **73**
 
-## K H Bank Zrt. (2)
+## K H Bank Zrt. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [privát banki tanácsadó - Dél-Kelet Magyarország (Debrecen)](https://haszno.com/hu/allasok/kulso/589157) – Debrecen · **80**
-- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/499252) – Debrecen · **73**
 
 ## Keri Pharma Hungary Kft. (1)
 
@@ -380,12 +372,6 @@ Haszno Score: **78**/100
 - [Kontrolling előadó](https://haszno.com/hu/allasok/kulso/226459) – Debrecen · **78**
 - [Számviteli előadó](https://haszno.com/hu/allasok/kulso/226458) – Debrecen · **78**
 
-## Raiffeisen Bank Zrt. (1)
-
-Haszno Score: **69**/100
-
-- [KIS- ÉS KÖZÉPVÁLLALATI ÜGYFÉLMENEDZSER - DEBRECEN](https://haszno.com/hu/allasok/kulso/129075) – Debrecen · **69**
-
 ## Schaeffler (4)
 
 Haszno Score: **82**/100
@@ -425,13 +411,6 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Service Engineer (m/f/d) \| Location\: Debrecen, Hungary](https://haszno.com/hu/allasok/kulso/663234) – Debrecen · remote · **75**
-
-## Szigno Team Kereskedelmi és Szolgáltató Kft. (2)
-
-Haszno Score: **71**/100
-
-- [Nemzetközi fuvarszervező](https://haszno.com/hu/allasok/kulso/499259) – Debrecen · **71**
-- [Nemzetközi tehergépjármű vezető](https://haszno.com/hu/allasok/kulso/499258) – Debrecen · **71**
 
 ## Szmore Burger Kft. (2)
 

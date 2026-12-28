@@ -1,11 +1,12 @@
 # Estonia – Észtország
 
-1,014 open jobs · 350 companies · Haszno Score 56/100 · 🆕 1 new in 24 h
+1,015 open jobs · 350 companies · Haszno Score 56/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [QRFi sõdur](https://haszno.com/hu/allasok/kulso/750340) – Kaitseressursside Amet – Estonia · **56** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738345) – Mindrift – Estonia · **77** · 🆕
 
 ## 1OFFICE OÜ (1)
@@ -895,10 +896,11 @@ Haszno Score: **52**/100
 - [Müüja - klienditeenindaja - Tähesaju JYSK](https://haszno.com/hu/allasok/kulso/591891) – Estonia · **52**
 - [Osakonna vastutav - Viljandi - (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/591733) – Estonia · **52**
 
-## Kaitseressursside Amet (59)
+## Kaitseressursside Amet (60)
 
 Haszno Score: **53**/100
 
+- [QRFi sõdur](https://haszno.com/hu/allasok/kulso/750340) – Estonia · **56** · 🆕
 - [Hambaarst](https://haszno.com/hu/allasok/kulso/651021) – Estonia · **56**
 - [Rahandus- ja eelarveosakonna juhataja](https://haszno.com/hu/allasok/kulso/636392) – Estonia · **56**
 - [Transpordisektsiooni sektsiooniveebel](https://haszno.com/hu/allasok/kulso/616048) – Estonia · **51**

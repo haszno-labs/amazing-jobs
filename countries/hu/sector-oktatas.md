@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-87 open jobs · 63 companies · Haszno Score 74/100
+84 open jobs · 62 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,12 +46,11 @@ Haszno Score: **75**/100
 
 - [Angol oktató](https://haszno.com/hu/allasok/kulso/366662) – Gyula · **75**
 
-## Bps Tanulok Egyesulete (2)
+## Bps Tanulok Egyesulete (1)
 
-Haszno Score: **77**/100
+Haszno Score: **83**/100
 
 - [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **83**
-- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/499370) – Érd · **71**
 
 ## Brit Magyar Oktatasert Alapítvány (2)
 
@@ -169,16 +168,15 @@ Haszno Score: **76**/100
 
 ## Fortes Education (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Early Years Arabic Teacher (UAE National)](https://haszno.com/hu/allasok/kulso/652387) – Dömös · **69**
+- [Early Years Arabic Teacher (UAE National)](https://haszno.com/hu/allasok/kulso/652387) – Dömös · **64**
 
-## Furge Diak Iskolaszövetkezet (2)
+## Furge Diak Iskolaszövetkezet (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Tesztlabor gyakornok](https://haszno.com/hu/allasok/kulso/650838) – Bicske · **80**
-- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **73**
 
 ## Gyori Szakkepzesi Centrum (1)
 
@@ -276,12 +274,6 @@ Haszno Score: **76**/100
 Haszno Score: **64**/100
 
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/506058) – Hungary · **64**
-
-## Mol Nyrt. (1)
-
-Haszno Score: **70**/100
-
-- [Gyakorlati oktató – gépész](https://haszno.com/hu/allasok/kulso/300300) – Százhalombatta · **70**
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Ko (1)
 

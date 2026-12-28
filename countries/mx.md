@@ -33,11 +33,11 @@ Haszno Score: **68**/100
 
 ## AlertMedia (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – Mexico · remote · **80**
-- [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – Mexico · remote · **75**
-- [Sr. AI/ML Engineer (MXC)](https://haszno.com/hu/allasok/kulso/520878) – Mexico · remote · **71**
+- [Security Engineer (MXC)](https://haszno.com/hu/allasok/kulso/647404) – Mexico · remote · **78**
+- [HR Operations &amp; Payroll Specialist (MXC)](https://haszno.com/hu/allasok/kulso/533471) – Mexico · remote · **73**
+- [Sr. AI/ML Engineer (MXC)](https://haszno.com/hu/allasok/kulso/520878) – Mexico · remote · **69**
 
 ## ALTEN (3)
 
@@ -317,12 +317,6 @@ Haszno Score: **68**/100
 
 - [Case Manager (Personal Injury) - Latin America](https://haszno.com/hu/allasok/kulso/529618) – Mexico · **68**
 
-## Kinsta (1)
-
-Haszno Score: **73**/100
-
-- [Support Engineer](https://haszno.com/hu/allasok/kulso/485006) – Mexico · remote · **73**
-
 ## Lideres en Ventas (1)
 
 Haszno Score: **70**/100
@@ -352,13 +346,13 @@ Haszno Score: **73**/100
 
 ## Mindrift (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707520) – Mexico · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593045) – Mexico · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mexico · **72**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573400) – Mexico · **72**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573383) – Mexico · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573400) – Mexico · **70**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573383) – Mexico · **70**
 
 ## Motive (3)
 
@@ -646,8 +640,14 @@ Haszno Score: **70**/100
 
 - [Marketplaces Assistant](https://haszno.com/hu/allasok/kulso/675651) – Mexico · **70**
 
+## Zurich Insurance (1)
+
+Haszno Score: **78**/100
+
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/751466) – Mexico City, Mexico · **78**
+
 ## Zscaler (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Sales Account Executive - Majors](https://haszno.com/hu/allasok/kulso/630821) – Mexico · remote · **83**
+- [Sales Account Executive - Majors](https://haszno.com/hu/allasok/kulso/630821) – Mexico · remote · **78**

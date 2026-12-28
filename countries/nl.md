@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-177 open jobs · 66 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+176 open jobs · 65 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -328,12 +328,6 @@ Haszno Score: **73**/100
 Haszno Score: **69**/100
 
 - [OpenEdge Software Developer](https://haszno.com/hu/allasok/kulso/654673) – Breda, North Brabant, Netherlands · **69**
-
-## OKX (1)
-
-Haszno Score: **71**/100
-
-- [Community Manager](https://haszno.com/hu/allasok/kulso/438903) – Netherlands · remote · **71**
 
 ## OTTO Work Force Slovakia s.r.o. (6)
 

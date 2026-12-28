@@ -1,10 +1,10 @@
 # China – Kína
 
-83 open jobs · 48 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+84 open jobs · 49 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – CAXA – Beijing, China · **72** · 🆕
 - [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – ABB – China · **77** · 🆕
@@ -12,7 +12,6 @@
 - [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – BJAK – China · remote · **80** · 🆕
 - [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – BJAK – China · remote · **80** · 🆕
 - [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – Danaher – China · **80** · 🆕
-- [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – Amgen – China · **77** · 🆕
 
 ## ABB (2)
 
@@ -65,7 +64,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – China · **77** · 🆕
+- [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – China · **77**
 - [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – China · **72**
 
 ## Bausch Health (1)
@@ -318,6 +317,12 @@ Haszno Score: **74**/100
 
 - [Machine Learning AI 工程师](https://haszno.com/hu/allasok/kulso/694241) – Qingdao, Shandong, China · **70**
 - [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – Qingdao, Shandong, China · **78**
+
+## 泰康养老保险股份有限公司 (1)
+
+Haszno Score: **59**/100
+
+- [AI 应用开发工程师-校招](https://haszno.com/hu/allasok/kulso/751461) – Beijing, China · **59**
 
 ## 立邦中国 (1)
 

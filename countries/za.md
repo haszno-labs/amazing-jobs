@@ -59,12 +59,12 @@ Haszno Score: **76**/100
 
 ## Mindrift (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738407) – South Africa · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738338) – South Africa · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593048) – South Africa · **72**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573378) – South Africa · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573378) – South Africa · **70**
 
 ## Motorola Solutions (1)
 

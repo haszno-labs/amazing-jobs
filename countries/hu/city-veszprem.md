@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-44 open jobs · 36 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+43 open jobs · 35 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -173,12 +173,6 @@ Haszno Score: **82**/100
 Haszno Score: **78**/100
 
 - [Nyílászáró beépítő](https://haszno.com/hu/allasok/kulso/532388) – Veszprém · **78**
-
-## Shell Hungary Kereskedelmi Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/499282) – Veszprém · **73**
 
 ## Szerencsejatek Zrt. (1)
 

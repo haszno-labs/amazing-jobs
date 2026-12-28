@@ -1,6 +1,6 @@
 # Tatabánya · Hungary – Magyarország
 
-22 open jobs · 21 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+21 open jobs · 20 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,12 +55,6 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/669276) – Tatabánya · **78**
-
-## Magyar Allamkincstar (1)
-
-Haszno Score: **73**/100
-
-- [RFP helyszíni ellenőrzési referens (Tatabánya)](https://haszno.com/hu/allasok/kulso/490945) – Tatabánya · **73**
 
 ## Medicare Zrt. (1)
 

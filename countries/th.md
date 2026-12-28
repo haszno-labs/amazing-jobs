@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-23 open jobs · 13 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+23 open jobs · 13 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,13 +10,13 @@
 
 ## BJAK (6)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/737479) – Thailand · remote · **76**
 - [Business Unit Head - AI Payments App](https://haszno.com/hu/allasok/kulso/737435) – Thailand · remote · **76**
 - [Product Manager - AI Neobank App](https://haszno.com/hu/allasok/kulso/688770) – Thailand · remote · **76**
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/688768) – Thailand · remote · **76**
-- [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Thailand · remote · **76**
+- [Lead, Strategy](https://haszno.com/hu/allasok/kulso/630781) – Thailand · remote · **71**
 - [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/500910) – Thailand · **73**
 
 ## Cartrack (2)
@@ -28,11 +28,11 @@ Haszno Score: **70**/100
 
 ## Cloudbeds (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Accounting Specialist - Thailand](https://haszno.com/hu/allasok/kulso/742027) – Thailand · remote · **76** · 🆕
 - [Advanced Support Coach - Thailand](https://haszno.com/hu/allasok/kulso/630855) – Thailand · remote · **71**
-- [Advanced Support Specialist - Payments, Thailand](https://haszno.com/hu/allasok/kulso/630832) – Thailand · remote · **78**
+- [Advanced Support Specialist - Payments, Thailand](https://haszno.com/hu/allasok/kulso/630832) – Thailand · remote · **73**
 
 ## Datadog (2)
 

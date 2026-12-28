@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,691 open jobs · 711 companies · Haszno Score 74/100 · 🆕 58 new in 24 h
+1,691 open jobs · 711 companies · Haszno Score 74/100 · 🆕 56 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (58)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (56)
 
 - [Principal AI Developer, Industry AI](https://haszno.com/hu/allasok/kulso/750148) – SAP – Palo Alto, CA · remote · **82** · 🆕
 - [Senior Lead Software Engineer - Python - AI/LLM](https://haszno.com/hu/allasok/kulso/749084) – JPMorganChase – Plano, TX · **78** · 🆕
@@ -46,7 +46,7 @@
 - [B2B Outbound Operator &amp; Client Lead](https://haszno.com/hu/allasok/kulso/742933) – Scalify – Moldova, Ukraine · **73** · 🆕
 - [B2B Meta Ads &amp; Creative Lead](https://haszno.com/hu/allasok/kulso/742935) – Scalify – Moldova, Ukraine · **73** · 🆕
 - [Business Development Representative - ANZ (AU)](https://haszno.com/hu/allasok/kulso/738320) – The Descartes – Australia, New Zealand · **70** · 🆕
-- … 18 more, marked 🆕 in the company list (all parts)
+- … 16 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -831,7 +831,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **86**/100
 
-- [Wallet and Custody Expert](https://haszno.com/hu/allasok/kulso/595363) – Abu Dhabi, UAE; APAC - Remote; Europe - Remote; Kuala Lumpur, Malaysia · **94**
+- [Wallet and Custody Expert](https://haszno.com/hu/allasok/kulso/595363) – Abu Dhabi, UAE; APAC - Remote; Europe - Remote; Kuala Lumpur, Malaysia · **91**
 - [VIP Relationship Manager, Italy](https://haszno.com/hu/allasok/kulso/595362) – Europe - Remote · **89**
 - [Senior Creative Specialist](https://haszno.com/hu/allasok/kulso/595361) – Europe - Remote · **87**
 - [Lifecycle CRM Lead EU](https://haszno.com/hu/allasok/kulso/595360) – Europe - Remote · **91**
@@ -1607,9 +1607,9 @@ Haszno Score: **87**/100
 
 ## ELITEBRAIN (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Corporate Finance &amp; Financial Modeling Expert - REMOTE](https://haszno.com/hu/allasok/kulso/573384) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domin · **68**
+- [Corporate Finance &amp; Financial Modeling Expert - REMOTE](https://haszno.com/hu/allasok/kulso/573384) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Domin · **66**
 
 ## Emerge Tech (1)
 
@@ -2221,9 +2221,9 @@ Haszno Score: **71**/100
 
 ## Ikivia (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Ingénieur.e en Intelligence Artificielle](https://haszno.com/hu/allasok/kulso/625008) – Greater Paris Metropolitan Region · **71**
+- [Ingénieur.e en Intelligence Artificielle](https://haszno.com/hu/allasok/kulso/625008) – Greater Paris Metropolitan Region · **66**
 
 ## Immo-Marketer (2)
 
@@ -2909,8 +2909,8 @@ Haszno Score: **74**/100
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738477) – Belize · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738464) – Panama · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738442) – El Salvador · **77**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738441) – Costa Rica · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738419) – Belize · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738441) – Costa Rica · **77**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738419) – Belize · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738415) – Belize · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738399) – Kiribati · **77** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738395) – Costa Rica · **77** · 🆕
@@ -2935,8 +2935,8 @@ Haszno Score: **74**/100
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582848) – Honduras · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/582828) – Nicaragua · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582795) – Costa Rica · **72**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573389) – Guatemala · **72**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573382) – Kazakhstan · **72**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573389) – Guatemala · **70**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573382) – Kazakhstan · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569289) – Costa Rica · **70**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/569207) – Jamaica · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/551663) – Guatemala · **70**
@@ -3760,9 +3760,9 @@ Haszno Score: **65**/100
 
 ## Quince (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Category Manager, Home EU](https://haszno.com/hu/allasok/kulso/496223) · **65**
+- [Senior Category Manager, Home EU](https://haszno.com/hu/allasok/kulso/496223) · **63**
 
 ## Rainforest Alliance (1)
 
@@ -4124,9 +4124,9 @@ Haszno Score: **71**/100
 
 ## Sectigo (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [MSP Sales Specialist](https://haszno.com/hu/allasok/kulso/573390) – Canada, United States · **68**
+- [MSP Sales Specialist](https://haszno.com/hu/allasok/kulso/573390) – Canada, United States · **66**
 
 ## secupay AG (2)
 
@@ -4159,10 +4159,10 @@ Haszno Score: **82**/100
 
 ## ShopFully (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Join our Talent Community](https://haszno.com/hu/allasok/kulso/677992) – Greater São Paulo Area · **76**
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/582656) · **61**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/582656) · **59**
 
 ## Signa (1)
 

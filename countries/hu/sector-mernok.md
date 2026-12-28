@@ -131,9 +131,9 @@ Haszno Score: **71**/100
 
 ## BYD Hungary (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Termékminőségi mérnök (Product Quality Engineer)](https://haszno.com/hu/allasok/kulso/500500) – Hungary · **61**
+- [Termékminőségi mérnök (Product Quality Engineer)](https://haszno.com/hu/allasok/kulso/500500) – Hungary · **56**
 
 ## Canonical (1)
 
@@ -286,9 +286,9 @@ Haszno Score: **76**/100
 
 ## Faurecia (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Serial Life Quality Engineer](https://haszno.com/hu/allasok/kulso/567065) – Pecs Metropolitan Area · **71**
+- [Serial Life Quality Engineer](https://haszno.com/hu/allasok/kulso/567065) – Pecs Metropolitan Area · **66**
 
 ## Flextronics International Kft. (3)
 
@@ -1087,7 +1087,7 @@ Haszno Score: **70**/100
 
 ## Yanfeng (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Advanced Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/635299) – Pápa · **72**
+- [Advanced Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/635299) – Pápa · **67**
 - [Senior Industrial Engineer](https://haszno.com/hu/allasok/kulso/635298) – Pápa · **69**

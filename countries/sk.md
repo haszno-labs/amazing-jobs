@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,321 open jobs · 3,571 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+10,324 open jobs · 3,571 companies · Haszno Score 72/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,330)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,323)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,445 | 5 |
+| [Bratislava](sk/city-bratislava.md) | 2,448 | 8 |
 | [Košice](sk/city-kosice.md) | 518 | 1 |
 | [Nitra](sk/city-nitra.md) | 354 |  |
 | [Trnava](sk/city-trnava.md) | 272 |  |
@@ -113,9 +113,9 @@
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 358 |  |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,542 | 1 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,065 | 3 |
-| [Marketing](sk/sector-marketing.md) | 847 |  |
+| [Marketing](sk/sector-marketing.md) | 849 | 2 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 715 |  |
-| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 530 |  |
+| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 531 | 1 |
 | [IT](sk/sector-it.md) | 527 | 2 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 475 | 2 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 463 |  |
@@ -133,11 +133,14 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
 - [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
 - [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **82** · 🆕
+- [právny expert/právna expertka hospodárskych činností na dobu určitú](https://haszno.com/hu/allasok/kulso/750345) – Národná banka Slovenska – Bratislava · **84** · 🆕
+- [právny expert/právna expertka pre obstarávanie](https://haszno.com/hu/allasok/kulso/750344) – Národná banka Slovenska – Bratislava · **86** · 🆕
+- [referent/referentka registratúry na dobu určitú](https://haszno.com/hu/allasok/kulso/750343) – Národná banka Slovenska – Bratislava · **86** · 🆕
 - [Business architekt pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/749092) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 - [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – AUTO EXTRA – Zlaté Moravce · **71** · 🆕

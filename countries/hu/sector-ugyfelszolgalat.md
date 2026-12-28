@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-170 open jobs · 115 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+163 open jobs · 112 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -108,14 +108,6 @@ Haszno Score: **70**/100
 - [Greek Speaking Service Desk Representative](https://haszno.com/hu/allasok/kulso/589083) – Budapest · **72**
 - [Dutch Speaking Service Desk Representative](https://haszno.com/hu/allasok/kulso/484037) – Budapest · **70**
 - [French speaking eSignature Customer Support Representative](https://haszno.com/hu/allasok/kulso/400966) – Budapest · **67**
-
-## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (3)
-
-Haszno Score: **69**/100
-
-- [Önkiszolgáló kasszákhoz segítő Szigetszentmiklóson](https://haszno.com/hu/allasok/kulso/499401) – Szigetszentmiklós · **73**
-- [Szórakozóhelyi jegykezelő](https://haszno.com/hu/allasok/kulso/499399) – Hungary · **65**
-- [Diszpécser diákmunka Újpesten](https://haszno.com/hu/allasok/kulso/349666) – Hungary · **70**
 
 ## Concentrix (7)
 
@@ -327,12 +319,11 @@ Haszno Score: **70**/100
 
 - [Ügyfélszolgálati munkatárs (angol és német nyelvtudással)](https://haszno.com/hu/allasok/kulso/660541) – Budapest · **70**
 
-## K H Bank Zrt. (2)
+## K H Bank Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **88**/100
 
 - [telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/644077) – Budapest · **88**
-- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/499252) – Debrecen · **73**
 
 ## Kdb Bank Europa Zrt. (1)
 
@@ -581,12 +572,6 @@ Haszno Score: **75**/100
 
 - [Customer Service Specialist (Logisztika)](https://haszno.com/hu/allasok/kulso/268367) – Jászberény · **75**
 
-## Rudi Transport Kft. (1)
-
-Haszno Score: **67**/100
-
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/136129) – Biatorbágy · **67**
-
 ## Sales Consulting (1)
 
 Haszno Score: **64**/100
@@ -676,13 +661,6 @@ Haszno Score: **81**/100
 Haszno Score: **76**/100
 
 - [Czech/Slovak and English speaking Customer Service Student Representative](https://haszno.com/hu/allasok/kulso/515971) – Budapest · **76**
-
-## Unique People (2)
-
-Haszno Score: **63**/100
-
-- [Customer Service Specialist (On-site / Office-based)](https://haszno.com/hu/allasok/kulso/499410) – Hungary · **63**
-- [Operations Manager (Budapest)](https://haszno.com/hu/allasok/kulso/499408) – Budapest · **63**
 
 ## Unisys (3)
 

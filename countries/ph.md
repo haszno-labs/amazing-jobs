@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-171 open jobs · 100 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
+171 open jobs · 100 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [E-commerce Digital Marketing Associate](https://haszno.com/hu/allasok/kulso/747588) – Boomering Inc – Philippines · **78** · 🆕
 - [HR Generalist (US experience required)](https://haszno.com/hu/allasok/kulso/747673) – Remote Raven – Philippines · **75** · 🆕
@@ -23,7 +23,6 @@
 - [B2B Meta Ads &amp; Creative Specialist](https://haszno.com/hu/allasok/kulso/742936) – Scalify – Philippines · **73** · 🆕
 - [Senior Automation &amp; Process Specialist (pooling)](https://haszno.com/hu/allasok/kulso/742038) – Thumbtack – Philippines · remote · **82** · 🆕
 - [Engagement Specialist (Philippines)](https://haszno.com/hu/allasok/kulso/738346) – Argos Multilingual – Philippines · **70** · 🆕
-- [Solution Delivery &amp; Services Executive](https://haszno.com/hu/allasok/kulso/738426) – SWAT Mobility – Philippines · **70** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -349,21 +348,21 @@ Haszno Score: **73**/100
 
 ## LevelUp (6)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Salesforce Order Processing Specialist](https://haszno.com/hu/allasok/kulso/688744) – Philippines · remote · **84**
-- [Data Analytics &amp; Revenue Reporting Specialist](https://haszno.com/hu/allasok/kulso/630784) – Philippines · remote · **82**
-- [Senior Salesforce (Sales Cloud) Administrator](https://haszno.com/hu/allasok/kulso/630779) – Philippines · remote · **84**
+- [Data Analytics &amp; Revenue Reporting Specialist](https://haszno.com/hu/allasok/kulso/630784) – Philippines · remote · **77**
+- [Senior Salesforce (Sales Cloud) Administrator](https://haszno.com/hu/allasok/kulso/630779) – Philippines · remote · **79**
 - [Senior Salesforce (Sales Cloud) Administrator \[2651-385317\]](https://haszno.com/hu/allasok/kulso/533877) – Philippines · **70**
 - [Video Editor](https://haszno.com/hu/allasok/kulso/533453) – Philippines · remote · **77**
 - [Google Ads Specialist](https://haszno.com/hu/allasok/kulso/533448) – Philippines · remote · **77**
 
 ## Lightspeed Commerce (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Customer Insights Data Analyst (Permanent work from home)](https://haszno.com/hu/allasok/kulso/630805) – Philippines · remote · **80**
-- [Account Manager (Permanent Work from home)](https://haszno.com/hu/allasok/kulso/630802) – Philippines · remote · **80**
+- [Customer Insights Data Analyst (Permanent work from home)](https://haszno.com/hu/allasok/kulso/630805) – Philippines · remote · **75**
+- [Account Manager (Permanent Work from home)](https://haszno.com/hu/allasok/kulso/630802) – Philippines · remote · **75**
 
 ## LiveAboard.com BV (1)
 
@@ -527,9 +526,9 @@ Haszno Score: **73**/100
 
 ## Sharesource Australia BPO Corporation (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Rostering Officer](https://haszno.com/hu/allasok/kulso/573380) – Philippines · **65**
+- [Rostering Officer](https://haszno.com/hu/allasok/kulso/573380) – Philippines · **63**
 
 ## Simplex Health (1)
 
@@ -606,7 +605,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Solution Delivery &amp; Services Executive](https://haszno.com/hu/allasok/kulso/738426) – Philippines · **70** · 🆕
+- [Solution Delivery &amp; Services Executive](https://haszno.com/hu/allasok/kulso/738426) – Philippines · **70**
 
 ## Tantalus Floors (1)
 

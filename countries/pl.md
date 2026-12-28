@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-671 open jobs · 93 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+670 open jobs · 92 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [INSURANCE - Project Manager/Business Analyst (Mid / Senior) – German Speaking](https://haszno.com/hu/allasok/kulso/747667) – Spyrosoft Ltd – Poland · **88** · 🆕
 - [Integration Support Engineer (Azure)](https://haszno.com/hu/allasok/kulso/747672) – Spyrosoft Ltd – Poland · **88** · 🆕
@@ -14,7 +14,6 @@
 - [Lead Engineer](https://haszno.com/hu/allasok/kulso/740946) – Euroclear – Cracow, Małopolskie, Poland · remote · **78** · 🆕
 - [Lead Engineer](https://haszno.com/hu/allasok/kulso/740944) – Euroclear – Cracow, Małopolskie, Poland · remote · **76** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738381) – Mindrift – Poland · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738425) – Mindrift – Poland · **77** · 🆕
 
 ## Addepto (1)
 
@@ -382,11 +381,11 @@ Haszno Score: **74**/100
 
 ## Knowit Group (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/622344) – Poland · **70**
 - [Senior Solution Architect ERP](https://haszno.com/hu/allasok/kulso/622343) – Poland · **70**
-- [Agentic AI Software Engineer](https://haszno.com/hu/allasok/kulso/573376) – Poland · **70**
+- [Agentic AI Software Engineer](https://haszno.com/hu/allasok/kulso/573376) – Poland · **68**
 - [Senior System Engineer w obszarze 5G L1](https://haszno.com/hu/allasok/kulso/414994) – Poland · **65**
 
 ## Kodland (1)
@@ -662,7 +661,7 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738489) – Poland · **77**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738425) – Poland · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738425) – Poland · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738381) – Poland · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551506) – Poland · **70**
 
@@ -1126,12 +1125,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Python Tooling Engineer](https://haszno.com/hu/allasok/kulso/684536) – Poland · **70**
-
-## Vonage (1)
-
-Haszno Score: **70**/100
-
-- [Instructional Designer, Learning &amp; Development](https://haszno.com/hu/allasok/kulso/476570) – Poland · remote · **70**
 
 ## Welo Global (2)
 

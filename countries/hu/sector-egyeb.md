@@ -567,7 +567,7 @@ Haszno Score: **73**/100
 
 - [Night Shift Host (m/f/d)](https://haszno.com/hu/allasok/kulso/674232) – Budapest · **73**
 
-## Rudi Transport Kft. (1)
+## Rudi Transport Kft (1)
 
 Haszno Score: **75**/100
 

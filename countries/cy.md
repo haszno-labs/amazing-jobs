@@ -1,6 +1,6 @@
 # Cyprus – Ciprus
 
-16 open jobs · 9 companies · Haszno Score 76/100
+15 open jobs · 9 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,14 +22,13 @@ Haszno Score: **78**/100
 
 - [Affiliate Manager (Remote - Cyprus)](https://haszno.com/hu/allasok/kulso/455578) – Cyprus · remote · **78**
 
-## HyperHug (4)
+## HyperHug (3)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **76**
 - [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – Cyprus · remote · **71**
 - [Senior VFX Artist](https://haszno.com/hu/allasok/kulso/476572) – Cyprus · remote · **71**
-- [Senior Community Сoordinator](https://haszno.com/hu/allasok/kulso/476563) – Cyprus · remote · **69**
 
 ## Mayflower (1)
 

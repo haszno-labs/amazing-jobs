@@ -29,9 +29,9 @@ Haszno Score: **75**/100
 
 ## AlertMedia (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – Ireland · remote · **80**
+- [Meteorologist (Wed-Sun 6am-2pm GMT) Remote](https://haszno.com/hu/allasok/kulso/647163) – Ireland · remote · **78**
 
 ## AlphaSense (1)
 

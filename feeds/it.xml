@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/it.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T03:11:34.528Z</updated>
+  <updated>2026-12-28T07:11:43.770Z</updated>
   <entry>
     <title>Insegnante di Francese - Part Time – LeTueLezioni</title>
     <id>https://haszno.com/hu/allasok/kulso/747612</id>
@@ -59,8 +59,8 @@
     <id>https://haszno.com/hu/allasok/kulso/686446</id>
     <link href="https://haszno.com/hu/allasok/kulso/686446"/>
     <published>2026-12-26T00:00:00.000Z</published>
-    <updated>2026-12-26T00:00:00.000Z</updated>
-    <summary>provincia di Milano · Haszno Score 74/100</summary>
+    <updated>2026-12-28T07:11:43.770Z</updated>
+    <summary>provincia di Milano · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>ADDETT* TINTURA – Gi Group SpA Filiale di Biella</title>
@@ -165,6 +165,14 @@
     <published>2026-12-24T13:10:54.000Z</published>
     <updated>2026-12-26T19:11:36.471Z</updated>
     <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>ADDETTO/A MENSA A CHIAMATA ROMA VARIE SEDI – Gi Group SpA Filiale di Roma Ho.Re.Ca.</title>
+    <id>https://haszno.com/hu/allasok/kulso/750346</id>
+    <link href="https://haszno.com/hu/allasok/kulso/750346"/>
+    <published>2026-12-24T00:00:00.000Z</published>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <summary>provincia di Roma · Haszno Score 64/100</summary>
   </entry>
   <entry>
     <title>CUOCO/A CAPO PARTITA HOTEL 4* ROMA - SERVIZI EXTRA – Gi Group SpA Filiale di Roma Ho.Re.Ca.</title>
@@ -397,13 +405,5 @@
     <published>2026-12-24T00:00:00.000Z</published>
     <updated>2026-12-24T00:00:00.000Z</updated>
     <summary>Portogruaro (VE) · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Operaio/a turnista tempo determinato - Castelgomberto (VI) – NHRG Agenzia per il lavoro - Filiale di Vicenza</title>
-    <id>https://haszno.com/hu/allasok/kulso/653564</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653564"/>
-    <published>2026-12-24T00:00:00.000Z</published>
-    <updated>2026-12-24T00:00:00.000Z</updated>
-    <summary>Castelgomberto (VI) · Haszno Score 72/100</summary>
   </entry>
 </feed>
