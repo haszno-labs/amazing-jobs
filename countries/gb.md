@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,615 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+4,615 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Online Portuguese Tutor - Set Your Own Class Prices, Part Time](https://haszno.com/hu/allasok/kulso/747615) – FindTutors – United Kingdom · **70** · 🆕
 - [Senior Applied Scientist (Researcher) – Pricing](https://haszno.com/hu/allasok/kulso/747639) – inDrive – United Kingdom · **75** · 🆕
@@ -28,8 +28,6 @@
 - [Major Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/737157) – GitLab – United Kingdom · remote · **83** · 🆕
 - [Incident Escalations Manager](https://haszno.com/hu/allasok/kulso/737160) – Ping Identity – United Kingdom · remote · **78** · 🆕
 - [Community Field Strategist- UK](https://haszno.com/hu/allasok/kulso/737163) – Huntress – United Kingdom · remote · **80** · 🆕
-- [Actuary, UK](https://haszno.com/hu/allasok/kulso/737165) – Lemonade – United Kingdom · remote · **78** · 🆕
-- [Actuarial Associate, UK](https://haszno.com/hu/allasok/kulso/737167) – Lemonade – United Kingdom · remote · **78** · 🆕
 
 ## 1st Central (1)
 
@@ -395,9 +393,9 @@ Haszno Score: **78**/100
 
 ## Akamai Technologies (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Architect - Remote](https://haszno.com/hu/allasok/kulso/573504) – United Kingdom · **72**
+- [Senior Architect - Remote](https://haszno.com/hu/allasok/kulso/573504) – United Kingdom · **70**
 
 ## Akari Care (3)
 
@@ -3203,10 +3201,10 @@ Haszno Score: **70**/100
 
 ## Fortive (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Channel Sales Manager SaaS](https://haszno.com/hu/allasok/kulso/573471) – United Kingdom · **75**
-- [Managing Director, Europe Middle East &amp; Africa](https://haszno.com/hu/allasok/kulso/573449) – United Kingdom · **75**
+- [Channel Sales Manager SaaS](https://haszno.com/hu/allasok/kulso/573471) – United Kingdom · **73**
+- [Managing Director, Europe Middle East &amp; Africa](https://haszno.com/hu/allasok/kulso/573449) – United Kingdom · **73**
 
 ## Fortune Brands Innovations Inc (1)
 
@@ -4826,9 +4824,9 @@ Haszno Score: **76**/100
 
 ## LegalAndGeneral (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [DC Client Projects Manager](https://haszno.com/hu/allasok/kulso/573465) – United Kingdom · **65**
+- [DC Client Projects Manager](https://haszno.com/hu/allasok/kulso/573465) – United Kingdom · **63**
 
 ## Lemonade (4)
 
@@ -4836,8 +4834,8 @@ Haszno Score: **77**/100
 
 - [Complaints Specialist, UK](https://haszno.com/hu/allasok/kulso/741801) – United Kingdom · remote · **76** · 🆕
 - [Senior Insurance Product Manager, UK Market](https://haszno.com/hu/allasok/kulso/741800) – United Kingdom · remote · **76** · 🆕
-- [Actuarial Associate, UK](https://haszno.com/hu/allasok/kulso/737167) – United Kingdom · remote · **78** · 🆕
-- [Actuary, UK](https://haszno.com/hu/allasok/kulso/737165) – United Kingdom · remote · **78** · 🆕
+- [Actuarial Associate, UK](https://haszno.com/hu/allasok/kulso/737167) – United Kingdom · remote · **78**
+- [Actuary, UK](https://haszno.com/hu/allasok/kulso/737165) – United Kingdom · remote · **78**
 
 ## Lenovo (1)
 

@@ -16,10 +16,10 @@ Haszno Score: **71**/100
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Önkiszolgáló kasszákhoz segítő Szigetszentmiklóson](https://haszno.com/hu/allasok/kulso/499401) – Szigetszentmiklós · **78**
-- [Jégpakolás](https://haszno.com/hu/allasok/kulso/349643) – Szigetszentmiklós · **75**
+- [Önkiszolgáló kasszákhoz segítő Szigetszentmiklóson](https://haszno.com/hu/allasok/kulso/499401) – Szigetszentmiklós · **73**
+- [Jégpakolás](https://haszno.com/hu/allasok/kulso/349643) – Szigetszentmiklós · **70**
 
 ## Eco Tech Vision Kft. (1)
 
@@ -42,10 +42,10 @@ Haszno Score: **62**/100
 
 ## Filtrona Filters Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
 - [Senior Production Planner](https://haszno.com/hu/allasok/kulso/741122) – Szigetszentmiklós · **83** · 🆕
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **76**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **81**
 
 ## Huniroyal Kft. (1)
 
@@ -67,12 +67,12 @@ Haszno Score: **76**/100
 
 ## MŰISZ Iskolaszövetkezet (6)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Digitalization Intern](https://haszno.com/hu/allasok/kulso/707617) – Szigetszentmiklós · **88**
 - [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/707615) – Szigetszentmiklós · **90**
 - [Project Management Intern](https://haszno.com/hu/allasok/kulso/707614) – Szigetszentmiklós · **90**
-- [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – Szigetszentmiklós · **85**
+- [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – Szigetszentmiklós · **80**
 - [Diákmunka - Project Management Intern](https://haszno.com/hu/allasok/kulso/507692) – Szigetszentmiklós · **78**
 - [Diákmunka - Supply Chain Intern](https://haszno.com/hu/allasok/kulso/507691) – Szigetszentmiklós · **78**
 

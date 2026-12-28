@@ -1,14 +1,15 @@
 # Miskolc · Hungary – Magyarország
 
-69 open jobs · 28 companies · Haszno Score 81/100 · 🆕 3 new in 24 h
+71 open jobs · 29 companies · Haszno Score 81/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Dauch – Miskolc · **76** · 🆕
 - [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Sanofi – Miskolc · **80** · 🆕
 - [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Sanofi – Miskolc · **80** · 🆕
+- [Üzletvezető gyakornok - Miskolc Nagyváthy](https://haszno.com/hu/allasok/kulso/750161) – JYSK – Miskolc · **83** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -89,20 +90,21 @@ Haszno Score: **83**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/644094) – Miskolc · **83**
 
-## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (4)
-
-Haszno Score: **81**/100
-
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **81**
-- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **81**
-- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **81**
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **81**
-
-## Hell Energy Magyarország Kft. (1)
+## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (5)
 
 Haszno Score: **83**/100
 
-- [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Miskolc · **83**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/750198) – Miskolc · **83**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **83**
+- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **83**
+- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **83**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **83**
+
+## Hell Energy Magyarország Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Miskolc · **78**
 
 ## Humán Centrum Kft. (2)
 
@@ -124,6 +126,12 @@ Haszno Score: **77**/100
 - [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Miskolc · **83**
 - [Mérnök, Problem Solving](https://haszno.com/hu/allasok/kulso/532538) – Miskolc · **76**
 - [Ügyintéző, Kiszállítás](https://haszno.com/hu/allasok/kulso/375276) – Miskolc · **73**
+
+## JYSK (1)
+
+Haszno Score: **83**/100
+
+- [Üzletvezető gyakornok - Miskolc Nagyváthy](https://haszno.com/hu/allasok/kulso/750161) – Miskolc · **83** · 🆕
 
 ## K H Bank Zrt. (2)
 
@@ -197,9 +205,9 @@ Haszno Score: **73**/100
 
 ## Trenkwalder (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **70**
+- [Senior Könyvelő](https://haszno.com/hu/allasok/kulso/499396) – Miskolc · **65**
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 

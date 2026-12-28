@@ -1,10 +1,16 @@
 # United States – Egyesült Államok
 
-9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 256 new in 24 h
+9,538 open jobs · 6,696 companies · Haszno Score 72/100 · 🆕 249 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
+
+## STASI BROS ASPHALT CORP (1)
+
+Haszno Score: **65**/100
+
+- [General laborer](https://haszno.com/hu/allasok/kulso/704501) – Westbury, NY · **65**
 
 ## State Street Investment Management (1)
 
@@ -282,9 +288,9 @@ Haszno Score: **74**/100
 
 ## Storyblocks (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/573448) – United States · **65**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/573448) – United States · **63**
 
 ## Storyblok (5)
 
@@ -3108,7 +3114,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Sr. Total Rewards Specialist](https://haszno.com/hu/allasok/kulso/738466) – United States · **75** · 🆕
+- [Sr. Total Rewards Specialist](https://haszno.com/hu/allasok/kulso/738466) – United States · **75**
 - [Director, Operations](https://haszno.com/hu/allasok/kulso/738413) – United States · **75** · 🆕
 - [Recruiter](https://haszno.com/hu/allasok/kulso/551634) – United States · **68**
 
@@ -3577,9 +3583,9 @@ Haszno Score: **69**/100
 
 ## UnitedLex (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Document Review Projects for JDs and Attorneys!](https://haszno.com/hu/allasok/kulso/573479) – United States · **70**
+- [Document Review Projects for JDs and Attorneys!](https://haszno.com/hu/allasok/kulso/573479) – United States · **68**
 - [Contracts Analyst - US Contracts Management](https://haszno.com/hu/allasok/kulso/500761) – United States · **68**
 
 ## Uniti (1)
@@ -5430,10 +5436,10 @@ Haszno Score: **72**/100
 
 ## Williams-Sonoma (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Account Executive - Brand Standards](https://haszno.com/hu/allasok/kulso/573503) – United States · **68**
-- [Associate Designer - B2B](https://haszno.com/hu/allasok/kulso/573410) – United States · **68**
+- [Account Executive - Brand Standards](https://haszno.com/hu/allasok/kulso/573503) – United States · **66**
+- [Associate Designer - B2B](https://haszno.com/hu/allasok/kulso/573410) – United States · **66**
 
 ## Williamson Cattle Company (1)
 
@@ -6259,10 +6265,10 @@ Haszno Score: **65**/100
 
 ## Zicasso (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [SEO &amp; AI Search Optimization Manager](https://haszno.com/hu/allasok/kulso/573498) – United States · **68**
-- [Senior Product Manager, Growth Experimentation](https://haszno.com/hu/allasok/kulso/573415) – United States · **68**
+- [SEO &amp; AI Search Optimization Manager](https://haszno.com/hu/allasok/kulso/573498) – United States · **66**
+- [Senior Product Manager, Growth Experimentation](https://haszno.com/hu/allasok/kulso/573415) – United States · **66**
 
 ## Zigabyte (3)
 
@@ -6376,9 +6382,9 @@ Haszno Score: **65**/100
 
 ## ZyVet Animal Health Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Marketing Manager](https://haszno.com/hu/allasok/kulso/573430) – United States · **73**
+- [Marketing Manager](https://haszno.com/hu/allasok/kulso/573430) – United States · **71**
 
 ## Zywicki Greenhouse Inc (1)
 

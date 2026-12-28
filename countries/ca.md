@@ -1,11 +1,12 @@
 # Canada – Kanada
 
-418 open jobs · 253 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+419 open jobs · 254 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Software Engineer, AI](https://haszno.com/hu/allasok/kulso/750145) – Asana – Vancouver, British Columbia, Canada · remote · **80** · 🆕
 - [Senior AI Developer](https://haszno.com/hu/allasok/kulso/749081) – Seequent – Vancouver, British Columbia, Canada · **77** · 🆕
 - [Front End Web Developer](https://haszno.com/hu/allasok/kulso/747679) – eCapital – Canada · **70** · 🆕
 - [Cybersecurity Vulnerability Engineer](https://haszno.com/hu/allasok/kulso/747719) – Thales – Canada · **73** · 🆕
@@ -18,9 +19,6 @@
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/742043) – Thinkific – Canada · remote · **74** · 🆕
 - [Account Executive](https://haszno.com/hu/allasok/kulso/742050) – Thinkific – Canada · remote · **74** · 🆕
 - [Home-Based Insurance Representative](https://haszno.com/hu/allasok/kulso/738436) – AO Central – Canada · **75** · 🆕
-- [Design Services Consultant](https://haszno.com/hu/allasok/kulso/738455) – Staples – Canada · **70** · 🆕
-- [Virtual Benefits Advisor](https://haszno.com/hu/allasok/kulso/738458) – AO Central – Canada · **75** · 🆕
-- [Remote Policyholder Services Representative](https://haszno.com/hu/allasok/kulso/738463) – AO Central – Canada · **75** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -57,10 +55,10 @@ Haszno Score: **65**/100
 
 ## Akamai Technologies (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Software Engineer II](https://haszno.com/hu/allasok/kulso/573543) – Canada · **72**
-- [Solutions Architect II](https://haszno.com/hu/allasok/kulso/573542) – Canada · **72**
+- [Software Engineer II](https://haszno.com/hu/allasok/kulso/573543) – Canada · **70**
+- [Solutions Architect II](https://haszno.com/hu/allasok/kulso/573542) – Canada · **70**
 
 ## ALFACONSEIL.CA (1)
 
@@ -130,8 +128,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Remote Policyholder Services Representative](https://haszno.com/hu/allasok/kulso/738463) – Canada · **75** · 🆕
-- [Virtual Benefits Advisor](https://haszno.com/hu/allasok/kulso/738458) – Canada · **75** · 🆕
+- [Remote Policyholder Services Representative](https://haszno.com/hu/allasok/kulso/738463) – Canada · **75**
+- [Virtual Benefits Advisor](https://haszno.com/hu/allasok/kulso/738458) – Canada · **75**
 - [Home-Based Insurance Representative](https://haszno.com/hu/allasok/kulso/738436) – Canada · **75** · 🆕
 - [Virtual Policyholder Support Representative](https://haszno.com/hu/allasok/kulso/707560) – Canada · **75**
 - [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – Canada · **75**
@@ -179,6 +177,12 @@ Haszno Score: **65**/100
 Haszno Score: **80**/100
 
 - [PCIe Senior/Lead Software Engineer](https://haszno.com/hu/allasok/kulso/684587) – Canada · **80**
+
+## Asana (1)
+
+Haszno Score: **80**/100
+
+- [Software Engineer, AI](https://haszno.com/hu/allasok/kulso/750145) – Vancouver, British Columbia, Canada · remote · **80** · 🆕
 
 ## Atomic HR (1)
 
@@ -600,9 +604,9 @@ Haszno Score: **78**/100
 
 ## Fortive (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Facilities Consultant - Architectural (Canada) Fully Bilingual in French/English](https://haszno.com/hu/allasok/kulso/573440) – Canada · **75**
+- [Facilities Consultant - Architectural (Canada) Fully Bilingual in French/English](https://haszno.com/hu/allasok/kulso/573440) – Canada · **73**
 
 ## Fortrea (1)
 
@@ -1389,16 +1393,16 @@ Haszno Score: **74**/100
 
 ## Stantec (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Oracle WebLogic/Fusion Middleware Administrator](https://haszno.com/hu/allasok/kulso/573556) – Canada · **70**
-- [Program Management Information Systems (PMIS) Coordinator](https://haszno.com/hu/allasok/kulso/573474) – Canada · **70**
+- [Senior Oracle WebLogic/Fusion Middleware Administrator](https://haszno.com/hu/allasok/kulso/573556) – Canada · **68**
+- [Program Management Information Systems (PMIS) Coordinator](https://haszno.com/hu/allasok/kulso/573474) – Canada · **68**
 
 ## Staples (1)
 
 Haszno Score: **70**/100
 
-- [Design Services Consultant](https://haszno.com/hu/allasok/kulso/738455) – Canada · **70** · 🆕
+- [Design Services Consultant](https://haszno.com/hu/allasok/kulso/738455) – Canada · **70**
 
 ## StoreForce (1)
 
@@ -1642,9 +1646,9 @@ Haszno Score: **73**/100
 
 ## Wilfrid Laurier University (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Dean, Faculty of Music (All locations, CA)](https://haszno.com/hu/allasok/kulso/573406) – Canada · **65**
+- [Dean, Faculty of Music (All locations, CA)](https://haszno.com/hu/allasok/kulso/573406) – Canada · **63**
 
 ## Workleap (4)
 

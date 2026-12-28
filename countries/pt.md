@@ -1,10 +1,10 @@
 # Portugal – Portugália
 
-74 open jobs · 45 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+74 open jobs · 45 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Canonical – Lisbon, Portugal · remote · **79** · 🆕
 - [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Inetum – Lisboa, Lisbon, Portugal · remote · **82** · 🆕
@@ -12,7 +12,6 @@
 - [Business Travel Consultant - English - Remote Portugal](https://haszno.com/hu/allasok/kulso/741799) – TripActions – Portugal · remote · **82** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738392) – Mindrift – Portugal · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738405) – Mindrift – Portugal · **77** · 🆕
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738468) – Mindrift – Portugal · **77** · 🆕
 
 ## Accenture (1)
 
@@ -230,7 +229,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738468) – Portugal · **77** · 🆕
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738468) – Portugal · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738405) – Portugal · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738392) – Portugal · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Portugal · **72**

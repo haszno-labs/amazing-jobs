@@ -6,9 +6,9 @@
 
 ## Civil Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **81**
+- [Fegyveres Biztonsági Őr (Komárom)](https://haszno.com/hu/allasok/kulso/532417) – Komárom · **83**
 
 ## Cloud Network Technology Kft. (7)
 

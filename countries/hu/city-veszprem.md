@@ -1,11 +1,12 @@
 # Veszprém · Hungary – Magyarország
 
-43 open jobs · 35 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+44 open jobs · 36 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Menton Jobs Kft. – Veszprém · **88** · 🆕
 - [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/741137) – Euronics Vorosko Kft. – Veszprém · **85** · 🆕
 - [Junior SAP Projekt Támogató – Termelés &amp; Logisztika](https://haszno.com/hu/allasok/kulso/741000) – Magnum Icc Hungary Supply Kft. – Veszprém · **78** · 🆕
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Valeo – Veszprém · **80** · 🆕
@@ -42,9 +43,9 @@ Haszno Score: **76**/100
 
 ## Commit Smart Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Angular &amp; React Developer](https://haszno.com/hu/allasok/kulso/650807) – Veszprém · **78**
+- [Angular &amp; React Developer](https://haszno.com/hu/allasok/kulso/650807) – Veszprém · **73**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (1)
 
@@ -78,9 +79,9 @@ Haszno Score: **78**/100
 
 ## Job Force Iskolaszövetkezet (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **83**
+- [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **78**
 
 ## Jost Hungaria Kft. (1)
 
@@ -136,6 +137,12 @@ Haszno Score: **83**/100
 
 - [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **83**
 
+## Menton Jobs Kft. (1)
+
+Haszno Score: **88**/100
+
+- [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Veszprém · **88** · 🆕
+
 ## OPSWAT (2)
 
 Haszno Score: **78**/100
@@ -169,9 +176,9 @@ Haszno Score: **78**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/499282) – Veszprém · **78**
+- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/499282) – Veszprém · **73**
 
 ## Szerencsejatek Zrt. (1)
 
@@ -181,9 +188,9 @@ Haszno Score: **72**/100
 
 ## Teva (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Orvoslátogató (Veszprém és Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641820) – Veszprém · **65**
+- [Orvoslátogató (Veszprém és Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641820) – Veszprém · **60**
 
 ## Trafimax Bt. (1)
 

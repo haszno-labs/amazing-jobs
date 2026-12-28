@@ -1,10 +1,16 @@
 # United States – Egyesült Államok
 
-9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 256 new in 24 h
+9,538 open jobs · 6,696 companies · Haszno Score 72/100 · 🆕 249 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · **3** · [4](us-4.md)
+
+## Maldonado Growers, Inc. (1)
+
+Haszno Score: **73**/100
+
+- [General Laborer](https://haszno.com/hu/allasok/kulso/700262) – New Braunfels, TX · **73**
 
 ## Maldonado Landscape Company LLC (1)
 
@@ -909,9 +915,9 @@ Haszno Score: **65**/100
 
 ## Meduit (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Cloud Network Engineer](https://haszno.com/hu/allasok/kulso/573437) – United States · **65**
+- [Cloud Network Engineer](https://haszno.com/hu/allasok/kulso/573437) – United States · **63**
 
 ## MEDvidi (1)
 
@@ -2065,9 +2071,9 @@ Haszno Score: **73**/100
 
 ## Mondelēz International (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [CAPEX Systems Manager](https://haszno.com/hu/allasok/kulso/573482) – United States · **72**
+- [CAPEX Systems Manager](https://haszno.com/hu/allasok/kulso/573482) – United States · **70**
 - [CDO Hosting Engineer](https://haszno.com/hu/allasok/kulso/513201) – United States · **70**
 
 ## Mondo Gardens (1)
@@ -2965,7 +2971,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Full Stack Developer - Intermediate - MARFORRES](https://haszno.com/hu/allasok/kulso/738460) – United States · **73** · 🆕
+- [Full Stack Developer - Intermediate - MARFORRES](https://haszno.com/hu/allasok/kulso/738460) – United States · **73**
 - [Software Developer (C) - CNIC](https://haszno.com/hu/allasok/kulso/666442) – United States · **73**
 - [Financial Analyst (C) - CNIC](https://haszno.com/hu/allasok/kulso/666430) – United States · **73**
 - [Junior Analyst (C) - CNIC](https://haszno.com/hu/allasok/kulso/657433) – United States · **73**
@@ -4224,9 +4230,9 @@ Haszno Score: **65**/100
 
 ## One Legal (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Legal Process Server (USA-Contractor)](https://haszno.com/hu/allasok/kulso/573497) – United States · **65**
+- [Legal Process Server (USA-Contractor)](https://haszno.com/hu/allasok/kulso/573497) – United States · **63**
 
 ## OneDigital (2)
 
@@ -4416,9 +4422,9 @@ Haszno Score: **68**/100
 
 ## OREADY LLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Learning Management System (LMS) Administrator](https://haszno.com/hu/allasok/kulso/573506) – United States · **73**
+- [Learning Management System (LMS) Administrator](https://haszno.com/hu/allasok/kulso/573506) – United States · **71**
 
 ## Oregon Trail Honey Farm (1)
 
@@ -4518,7 +4524,7 @@ Haszno Score: **72**/100
 Haszno Score: **69**/100
 
 - [Associate Director, PKU Marketing](https://haszno.com/hu/allasok/kulso/622403) – United States · **70**
-- [Associate Director, Enterprise Integration, Strategic Planning &amp; Operations](https://haszno.com/hu/allasok/kulso/573405) – United States · **70**
+- [Associate Director, Enterprise Integration, Strategic Planning &amp; Operations](https://haszno.com/hu/allasok/kulso/573405) – United States · **68**
 - [Senior Manager, Process Optimization](https://haszno.com/hu/allasok/kulso/569284) – United States · **68**
 - [Director, Global Regulatory Affairs](https://haszno.com/hu/allasok/kulso/500912) – United States · **68**
 
@@ -7130,10 +7136,10 @@ Haszno Score: **85**/100
 
 ## Questrade Financial Group (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Strategic Partnership Manager](https://haszno.com/hu/allasok/kulso/573428) – United States · **68**
-- [Front-end Developer](https://haszno.com/hu/allasok/kulso/573417) – United States · **68**
+- [Strategic Partnership Manager](https://haszno.com/hu/allasok/kulso/573428) – United States · **66**
+- [Front-end Developer](https://haszno.com/hu/allasok/kulso/573417) – United States · **66**
 
 ## Quicken Loans (3)
 
@@ -7977,9 +7983,9 @@ Haszno Score: **71**/100
 
 ## Revel Staffing (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [IT Supervisor](https://haszno.com/hu/allasok/kulso/573408) – United States · **65**
+- [IT Supervisor](https://haszno.com/hu/allasok/kulso/573408) – United States · **63**
 
 ## Revenova (1)
 
@@ -11008,9 +11014,9 @@ Haszno Score: **79**/100
 
 ## SJS Electric VDC Inc (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [VDC Project Lead](https://haszno.com/hu/allasok/kulso/573478) – United States · **73**
+- [VDC Project Lead](https://haszno.com/hu/allasok/kulso/573478) – United States · **71**
 
 ## Skadden, Arps, Slate, Meagher &amp; Flom LLP and Affiliates (1)
 
@@ -11762,7 +11768,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Senior Forward Deployed Solution Engineer](https://haszno.com/hu/allasok/kulso/738444) – United States · **70** · 🆕
+- [Senior Forward Deployed Solution Engineer](https://haszno.com/hu/allasok/kulso/738444) – United States · **70**
 
 ## Speechify (10)
 
@@ -12111,10 +12117,10 @@ Haszno Score: **75**/100
 
 ## StandardAero (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Regional Sales Manager - Helicopters (Remote within US)](https://haszno.com/hu/allasok/kulso/573548) – United States · **68**
-- [Senior Account Executive, Parts Sales CFM56](https://haszno.com/hu/allasok/kulso/573531) – United States · **68**
+- [Regional Sales Manager - Helicopters (Remote within US)](https://haszno.com/hu/allasok/kulso/573548) – United States · **66**
+- [Senior Account Executive, Parts Sales CFM56](https://haszno.com/hu/allasok/kulso/573531) – United States · **66**
 
 ## STANDING O RANCH LLC (1)
 
@@ -12162,15 +12168,15 @@ Haszno Score: **67**/100
 
 ## Stantec (7)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Subcontracts Administrator](https://haszno.com/hu/allasok/kulso/573550) – United States · **70**
-- [Rail Safety Program Specialist](https://haszno.com/hu/allasok/kulso/573514) – United States · **70**
-- [Civil Engineering Project Manager - Mission Critical](https://haszno.com/hu/allasok/kulso/573496) – United States · **70**
-- [Project Manager (Routing &amp; Siting)](https://haszno.com/hu/allasok/kulso/573487) – United States · **70**
-- [Civil Engineering Technician - Mission Critical](https://haszno.com/hu/allasok/kulso/573475) – United States · **70**
-- [Facility Assessor/Inspector (Remote/Temporary)](https://haszno.com/hu/allasok/kulso/573472) – United States · **70**
-- [Civil Engineer - Mission Critical](https://haszno.com/hu/allasok/kulso/573469) – United States · **70**
+- [Subcontracts Administrator](https://haszno.com/hu/allasok/kulso/573550) – United States · **68**
+- [Rail Safety Program Specialist](https://haszno.com/hu/allasok/kulso/573514) – United States · **68**
+- [Civil Engineering Project Manager - Mission Critical](https://haszno.com/hu/allasok/kulso/573496) – United States · **68**
+- [Project Manager (Routing &amp; Siting)](https://haszno.com/hu/allasok/kulso/573487) – United States · **68**
+- [Civil Engineering Technician - Mission Critical](https://haszno.com/hu/allasok/kulso/573475) – United States · **68**
+- [Facility Assessor/Inspector (Remote/Temporary)](https://haszno.com/hu/allasok/kulso/573472) – United States · **68**
+- [Civil Engineer - Mission Critical](https://haszno.com/hu/allasok/kulso/573469) – United States · **68**
 
 ## Starbucks (1)
 
@@ -12208,9 +12214,3 @@ Haszno Score: **68**/100
 
 - [Regulatory Operations Specialist](https://haszno.com/hu/allasok/kulso/602883) – United States · **68**
 - [Manager, TA Sourcing &amp; Compensation](https://haszno.com/hu/allasok/kulso/602881) – United States · **68**
-
-## STASI BROS ASPHALT CORP (1)
-
-Haszno Score: **65**/100
-
-- [General laborer](https://haszno.com/hu/allasok/kulso/704501) – Westbury, NY · **65**

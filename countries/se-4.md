@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,265 open jobs · 2,667 companies · Haszno Score 74/100 · 🆕 397 new in 24 h
+12,265 open jobs · 2,667 companies · Haszno Score 74/100 · 🆕 395 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2405,10 +2405,10 @@ Haszno Score: **72**/100
 
 ## Svensk Terrazzo-Teknik AB (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Medarbetare till betonggjuteri / stenindustri](https://haszno.com/hu/allasok/kulso/574243) – Flen · **71**
-- [Kalkylator / Affärsansvarig](https://haszno.com/hu/allasok/kulso/574242) – Flen · **73**
+- [Medarbetare till betonggjuteri / stenindustri](https://haszno.com/hu/allasok/kulso/574243) – Flen · **69**
+- [Kalkylator / Affärsansvarig](https://haszno.com/hu/allasok/kulso/574242) – Flen · **71**
 
 ## Svenska Behandlingsfamiljer AB (1)
 
@@ -2971,8 +2971,8 @@ Haszno Score: **82**/100
 
 - [Lärare i olika ämnen för distansutbildning](https://haszno.com/hu/allasok/kulso/633023) – Göteborg · **82**
 - [Lärare i olika ämnen för distansutbildning](https://haszno.com/hu/allasok/kulso/633017) – Göteborg · **82**
-- [Vi söker provvakt](https://haszno.com/hu/allasok/kulso/574244) – Lidköping · **82**
-- [Lärare i kemi och fysik för laborationer på plats i Vänersborg](https://haszno.com/hu/allasok/kulso/574241) – Vänersborg · **82**
+- [Vi söker provvakt](https://haszno.com/hu/allasok/kulso/574244) – Lidköping · **80**
+- [Lärare i kemi och fysik för laborationer på plats i Vänersborg](https://haszno.com/hu/allasok/kulso/574241) – Vänersborg · **80**
 - [Lärare i Sve/sva och engelska](https://haszno.com/hu/allasok/kulso/574237) – Strömstad · **82**
 - [Lärare i Sve/sva och engelska](https://haszno.com/hu/allasok/kulso/574236) – Falköping · **82**
 - [Lärare i Sve/sva och engelska](https://haszno.com/hu/allasok/kulso/574235) – Uddevalla · **82**
@@ -4535,8 +4535,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **82**/100
 
-- [Servicetekniker sökes!](https://haszno.com/hu/allasok/kulso/733642) – Göteborg · **82** · 🆕
-- [Montör - tunga fordon](https://haszno.com/hu/allasok/kulso/733640) – Göteborg · **82** · 🆕
+- [Servicetekniker sökes!](https://haszno.com/hu/allasok/kulso/733642) – Göteborg · **82**
+- [Montör - tunga fordon](https://haszno.com/hu/allasok/kulso/733640) – Göteborg · **82**
 - [Kategoriansvarig inköpare med upphandlingsvana](https://haszno.com/hu/allasok/kulso/733638) – Göteborg · **82** · 🆕
 - [CE-chaufför sökes till lördagsjobb!](https://haszno.com/hu/allasok/kulso/640399) – Göteborg · **82**
 - [CE-chaufför sökes till heltidsuppdrag!](https://haszno.com/hu/allasok/kulso/640395) – Göteborg · **82**

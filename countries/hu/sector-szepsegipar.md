@@ -1,14 +1,14 @@
 # Beauty – Szépségipar · Hungary – Magyarország
 
-6 open jobs · 5 companies · Haszno Score 69/100
+6 open jobs · 5 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Club Tihany Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Masszőr](https://haszno.com/hu/allasok/kulso/516029) – Tihany · **76**
+- [Masszőr](https://haszno.com/hu/allasok/kulso/516029) – Tihany · **81**
 
 ## Dorothea Hotel Zrt. (1)
 

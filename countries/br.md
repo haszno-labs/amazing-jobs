@@ -1,6 +1,6 @@
 # Brazil – Brazília
 
-301 open jobs · 190 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+301 open jobs · 190 companies · Haszno Score 70/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,10 +65,10 @@ Haszno Score: **72**/100
 
 ## Akamai Technologies (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Applications Programmer](https://haszno.com/hu/allasok/kulso/573539) – Brazil · **72**
-- [Associate Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573491) – Brazil · **72**
+- [Senior Applications Programmer](https://haszno.com/hu/allasok/kulso/573539) – Brazil · **70**
+- [Associate Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573491) – Brazil · **70**
 
 ## ALGAR (2)
 
@@ -473,10 +473,10 @@ Haszno Score: **74**/100
 
 ## Fortive (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Database Administration](https://haszno.com/hu/allasok/kulso/573541) – Brazil · **75**
-- [Accounting Analyst](https://haszno.com/hu/allasok/kulso/573477) – Brazil · **75**
+- [Database Administration](https://haszno.com/hu/allasok/kulso/573541) – Brazil · **73**
+- [Accounting Analyst](https://haszno.com/hu/allasok/kulso/573477) – Brazil · **73**
 - [Implementation Consultant](https://haszno.com/hu/allasok/kulso/551493) – Brazil · **73**
 
 ## Founder Institute (2)

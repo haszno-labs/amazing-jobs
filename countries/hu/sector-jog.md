@@ -36,22 +36,22 @@ Haszno Score: **84**/100
 
 ## Baker Mckenzie Switzerland AG (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [AML and Compliance Specialist](https://haszno.com/hu/allasok/kulso/650818) – Hungary · **70**
+- [AML and Compliance Specialist](https://haszno.com/hu/allasok/kulso/650818) – Hungary · **65**
 
 ## Baptista Tevekeny Szeretet Misszio (1)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
-- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **68**
+- [Jogász](https://haszno.com/hu/allasok/kulso/467410) – Debrecen · **73**
 
 ## Bkk Zrt. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/640322) – Budapest · **78**
-- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/601340) – Hungary · **72**
+- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/601340) – Hungary · **77**
 
 ## BlackRock (1)
 
@@ -122,9 +122,9 @@ Haszno Score: **75**/100
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **81**
+- [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **76**
 
 ## Gls General Logistics Systems Hungary Kft. (1)
 
@@ -146,9 +146,9 @@ Haszno Score: **78**/100
 
 ## Indotek Group (1)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
-- [Ügyvédjelölt - Bérbeadás](https://haszno.com/hu/allasok/kulso/268291) – Budapest · **68**
+- [Ügyvédjelölt - Bérbeadás](https://haszno.com/hu/allasok/kulso/268291) – Budapest · **73**
 
 ## Integritas Hatosag (1)
 
@@ -176,9 +176,9 @@ Haszno Score: **61**/100
 
 ## Magyar Allami Operahaz (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Kamarai jogtanácsos (munkajogász)](https://haszno.com/hu/allasok/kulso/375355) – Budapest · **67**
+- [Kamarai jogtanácsos (munkajogász)](https://haszno.com/hu/allasok/kulso/375355) – Budapest · **62**
 
 ## Magyar Kozut Nonprofit Zrt. (2)
 
@@ -189,9 +189,9 @@ Haszno Score: **73**/100
 
 ## Magyar Nemzeti Vagyonkezelo Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/499340) – Budapest · **76**
+- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/499340) – Budapest · **71**
 
 ## Magyar Posta Zrt. (1)
 
@@ -219,9 +219,9 @@ Haszno Score: **70**/100
 
 ## Metro Kereskedelmi Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **75**
+- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **70**
 
 ## MOL Group (2)
 
@@ -282,9 +282,9 @@ Haszno Score: **77**/100
 
 ## Swiss Automotive Group AG (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Director Group Legal &amp; Compliance](https://haszno.com/hu/allasok/kulso/499335) – Hungary · **65**
+- [Director Group Legal &amp; Compliance](https://haszno.com/hu/allasok/kulso/499335) – Hungary · **60**
 
 ## Tether Operations Limited (1)
 
@@ -296,8 +296,8 @@ Haszno Score: **88**/100
 
 Haszno Score: **77**/100
 
-- [Senior Legal and Entity Management Officer](https://haszno.com/hu/allasok/kulso/450714) – Budapest · **76**
-- [Legal and Entity Management Officer - GEM](https://haszno.com/hu/allasok/kulso/375354) – Budapest · **78**
+- [Senior Legal and Entity Management Officer](https://haszno.com/hu/allasok/kulso/450714) – Budapest · **81**
+- [Legal and Entity Management Officer - GEM](https://haszno.com/hu/allasok/kulso/375354) – Budapest · **73**
 
 ## Unicredit Bank Zrt. (1)
 
@@ -331,9 +331,9 @@ Haszno Score: **61**/100
 
 ## VOIS (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **67**
+- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **62**
 
 ## WHC Ltd (1)
 
@@ -349,6 +349,6 @@ Haszno Score: **84**/100
 
 ## Yettel Hungary (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **72**
+- [Legal Expert](https://haszno.com/hu/allasok/kulso/375353) – Törökbálint · **67**

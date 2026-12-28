@@ -1114,9 +1114,9 @@ Haszno Score: **79**/100
 
 ## Akamai Technologies (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Security Consultant II - Italy/Remote](https://haszno.com/hu/allasok/kulso/573492) – Italy · **72**
+- [Security Consultant II - Italy/Remote](https://haszno.com/hu/allasok/kulso/573492) – Italy · **70**
 
 ## Ali Spa - Filiale di Bologna (8)
 
@@ -2871,9 +2871,9 @@ Haszno Score: **76**/100
 
 ## Fortive (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Business Development Manager - Medical Devices](https://haszno.com/hu/allasok/kulso/573419) – Italy · **75**
+- [Business Development Manager - Medical Devices](https://haszno.com/hu/allasok/kulso/573419) – Italy · **73**
 
 ## Gi Group - Hirevo Mechanical Toscana (1)
 

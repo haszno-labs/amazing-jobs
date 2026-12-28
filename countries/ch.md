@@ -331,9 +331,9 @@ Haszno Score: **70**/100
 
 ## Sobi (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Switzerland · **73**
+- [Medical Science Liaison (Cardiometabolic)](https://haszno.com/hu/allasok/kulso/609617) – Switzerland · **75**
 
 ## Speechify (1)
 
@@ -399,9 +399,9 @@ Haszno Score: **72**/100
 
 ## Universit T (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Development Engineer Position](https://haszno.com/hu/allasok/kulso/650769) – Bern · **70**
+- [Development Engineer Position](https://haszno.com/hu/allasok/kulso/650769) – Bern · **65**
 
 ## Veeam Software (1)
 

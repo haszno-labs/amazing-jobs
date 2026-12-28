@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-107 open jobs · 55 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
+107 open jobs · 55 companies · Haszno Score 72/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [FY27 Intern - Business Development/Sales intern - Colombia Remote](https://haszno.com/hu/allasok/kulso/747637) – Qualcomm – Colombia · **75** · 🆕
 - [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – HIGHSCALE – Colombia · **70** · 🆕
@@ -30,13 +30,6 @@
 - [Asesor de Ventas // Teletrabajo](https://haszno.com/hu/allasok/kulso/738421) – EMTELCO S.A. – Colombia · **75** · 🆕
 - [Desarrollador Semi Senior Bizagi](https://haszno.com/hu/allasok/kulso/738435) – NTT DATA – Colombia · **77** · 🆕
 - [Manager - Proyectos de Hyperautomatización](https://haszno.com/hu/allasok/kulso/738440) – NTT DATA – Colombia · **77** · 🆕
-- [QA Automatizador de pruebas](https://haszno.com/hu/allasok/kulso/738443) – NTT DATA – Colombia · **77** · 🆕
-- [QA Analista de calidad con experiencia en SAP FI - (Funcional)](https://haszno.com/hu/allasok/kulso/738451) – NTT DATA – Colombia · **77** · 🆕
-- [Buscamos Asesores Recuperación de Cartera / Trabajo desde casa - Domingo a domin](https://haszno.com/hu/allasok/kulso/738454) – EMTELCO S.A. – Colombia · **75** · 🆕
-- [Product Coach (Part Time)](https://haszno.com/hu/allasok/kulso/738457) – Applaudo – Colombia · **77** · 🆕
-- [Desarrollador Java Senior (Angular / React)](https://haszno.com/hu/allasok/kulso/738459) – NTT DATA – Colombia · **77** · 🆕
-- [Desarrollador Fullstack (Java 11 + Angular)](https://haszno.com/hu/allasok/kulso/738467) – NTT DATA – Colombia · **77** · 🆕
-- [Ingeniero de Datos Junior](https://haszno.com/hu/allasok/kulso/738471) – NTT DATA – Colombia · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -66,7 +59,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Product Coach (Part Time)](https://haszno.com/hu/allasok/kulso/738457) – Colombia · **77** · 🆕
+- [Product Coach (Part Time)](https://haszno.com/hu/allasok/kulso/738457) – Colombia · **77**
 - [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **72**
 
 ## Aprende Institute (1)
@@ -116,7 +109,7 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Buscamos Asesores de Servicio Canales Digitales Teletrabajo](https://haszno.com/hu/allasok/kulso/738509) – Colombia · **75**
-- [Buscamos Asesores Recuperación de Cartera / Trabajo desde casa - Domingo a domin](https://haszno.com/hu/allasok/kulso/738454) – Colombia · **75** · 🆕
+- [Buscamos Asesores Recuperación de Cartera / Trabajo desde casa - Domingo a domin](https://haszno.com/hu/allasok/kulso/738454) – Colombia · **75**
 - [Asesor de Ventas // Teletrabajo](https://haszno.com/hu/allasok/kulso/738421) – Colombia · **75** · 🆕
 - [Asesores de Servicio al Cliente](https://haszno.com/hu/allasok/kulso/738411) – Colombia · **75** · 🆕
 - [Asesor de Soporte / Servicio al Cliente](https://haszno.com/hu/allasok/kulso/738404) – Colombia · **75** · 🆕
@@ -159,9 +152,9 @@ Haszno Score: **70**/100
 
 ## Fortive (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Regional Business Intelligence Analyst (Bogota, Colombia)](https://haszno.com/hu/allasok/kulso/573460) – Colombia · **75**
+- [Regional Business Intelligence Analyst (Bogota, Colombia)](https://haszno.com/hu/allasok/kulso/573460) – Colombia · **73**
 
 ## Foundever (1)
 
@@ -254,11 +247,11 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [Analista BackOffice horario españa - ciudades principales](https://haszno.com/hu/allasok/kulso/738510) – Colombia · **77**
-- [Ingeniero de Datos Junior](https://haszno.com/hu/allasok/kulso/738471) – Colombia · **77** · 🆕
-- [Desarrollador Fullstack (Java 11 + Angular)](https://haszno.com/hu/allasok/kulso/738467) – Colombia · **77** · 🆕
-- [Desarrollador Java Senior (Angular / React)](https://haszno.com/hu/allasok/kulso/738459) – Colombia · **77** · 🆕
-- [QA Analista de calidad con experiencia en SAP FI - (Funcional)](https://haszno.com/hu/allasok/kulso/738451) – Colombia · **77** · 🆕
-- [QA Automatizador de pruebas](https://haszno.com/hu/allasok/kulso/738443) – Colombia · **77** · 🆕
+- [Ingeniero de Datos Junior](https://haszno.com/hu/allasok/kulso/738471) – Colombia · **77**
+- [Desarrollador Fullstack (Java 11 + Angular)](https://haszno.com/hu/allasok/kulso/738467) – Colombia · **77**
+- [Desarrollador Java Senior (Angular / React)](https://haszno.com/hu/allasok/kulso/738459) – Colombia · **77**
+- [QA Analista de calidad con experiencia en SAP FI - (Funcional)](https://haszno.com/hu/allasok/kulso/738451) – Colombia · **77**
+- [QA Automatizador de pruebas](https://haszno.com/hu/allasok/kulso/738443) – Colombia · **77**
 - [Manager - Proyectos de Hyperautomatización](https://haszno.com/hu/allasok/kulso/738440) – Colombia · **77** · 🆕
 - [Desarrollador Semi Senior Bizagi](https://haszno.com/hu/allasok/kulso/738435) – Colombia · **77** · 🆕
 - [Analista QA - Banca AS 400](https://haszno.com/hu/allasok/kulso/738400) – Colombia · **77** · 🆕

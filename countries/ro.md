@@ -1,6 +1,6 @@
 # Romania – Románia
 
-2,009 open jobs · 546 companies · Haszno Score 72/100 · 🆕 47 new in 24 h
+2,010 open jobs · 547 companies · Haszno Score 72/100 · 🆕 47 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -643,10 +643,10 @@ Haszno Score: **75**/100
 
 ## BARDI AUTO SRL (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Manager punct lucru (Piese auto)](https://haszno.com/hu/allasok/kulso/613264) – Baia Mare · **68**
-- [Manager punct lucru (Piese auto)](https://haszno.com/hu/allasok/kulso/613263) – București · **71**
+- [Manager punct lucru (Piese auto)](https://haszno.com/hu/allasok/kulso/613263) – București · **68**
 
 ## BDS RO SPORT S.R.L. (1)
 
@@ -1704,9 +1704,9 @@ Haszno Score: **64**/100
 
 ## EUROCOM SA (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Operator copiator (m/f) – Eurocom Copy Center](https://haszno.com/hu/allasok/kulso/613266) – București · **77**
+- [Operator copiator (m/f) – Eurocom Copy Center](https://haszno.com/hu/allasok/kulso/613266) – București · **74**
 
 ## EUROFINS FOOD TESTING SRL (1)
 
@@ -2576,6 +2576,12 @@ Haszno Score: **59**/100
 Haszno Score: **77**/100
 
 - [Sef serviciu privat situatii de urgenta](https://haszno.com/hu/allasok/kulso/607184) – Ploiești · **77**
+
+## Lenovo (1)
+
+Haszno Score: **80**/100
+
+- [Senior AI Developer](https://haszno.com/hu/allasok/kulso/750141) – Bucharest, Romania · **80**
 
 ## LEONI (11)
 
@@ -3542,9 +3548,9 @@ Haszno Score: **69**/100
 
 ## RECON SI DOJE SRL (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [SEF SANTIER pentru lucrari de apa, canal](https://haszno.com/hu/allasok/kulso/574516) – București · **77**
+- [SEF SANTIER pentru lucrari de apa, canal](https://haszno.com/hu/allasok/kulso/574516) – București · **75**
 
 ## RECONS SA (1)
 
@@ -4511,9 +4517,9 @@ Haszno Score: **80**/100
 
 ## UNIX Auto (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Consilier vanzari (5000 – 11380 lei brut)](https://haszno.com/hu/allasok/kulso/574517) – București · **62**
+- [Consilier vanzari (5000 – 11380 lei brut)](https://haszno.com/hu/allasok/kulso/574517) – București · **60**
 
 ## UPGRADE BURGER S.R.L. (2)
 
@@ -4720,9 +4726,9 @@ Haszno Score: **75**/100
 
 ## WorkMotion (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/573434) – Romania · **70**
+- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/573434) – Romania · **68**
 
 ## WOWSTEP CONCEPT S.R.L. (1)
 
@@ -4752,13 +4758,13 @@ Haszno Score: **69**/100
 
 ## ZELAR RECRUITMENT SERVICES S.R.L. (6)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Manager Ofertare (12.000 RON NET)](https://haszno.com/hu/allasok/kulso/613039) – București · **74**
-- [Sales Consultant - Servicii medicale](https://haszno.com/hu/allasok/kulso/613038) – București · **74**
-- [Inginer Structurist / Structural Engineer - (12 000 RON NET)](https://haszno.com/hu/allasok/kulso/613037) – București · **74**
-- [Avocat Definitiv Contract Colaborare (2700 Euro BRUT)](https://haszno.com/hu/allasok/kulso/613036) – București · **74**
-- [Interior Designer (6000 RON NET)](https://haszno.com/hu/allasok/kulso/612931) – București · **74**
+- [Manager Ofertare (12.000 RON NET)](https://haszno.com/hu/allasok/kulso/613039) – București · **72**
+- [Sales Consultant - Servicii medicale](https://haszno.com/hu/allasok/kulso/613038) – București · **72**
+- [Inginer Structurist / Structural Engineer - (12 000 RON NET)](https://haszno.com/hu/allasok/kulso/613037) – București · **72**
+- [Avocat Definitiv Contract Colaborare (2700 Euro BRUT)](https://haszno.com/hu/allasok/kulso/613036) – București · **72**
+- [Interior Designer (6000 RON NET)](https://haszno.com/hu/allasok/kulso/612931) – București · **72**
 - [Call Center Representative (3500 RON NET + Comision)](https://haszno.com/hu/allasok/kulso/548070) – București · **72**
 
 ## Zentiva (21)

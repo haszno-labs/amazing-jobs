@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-149 open jobs · 98 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+149 open jobs · 98 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Welo Global – Mexico · **80** · 🆕
 - [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Pactiv Evergreen – Mexico · **70** · 🆕
@@ -12,7 +12,6 @@
 - [Remote Release Train Engineer (Mexico, MEX, MX)](https://haszno.com/hu/allasok/kulso/738397) – NTT DATA – Mexico · **77** · 🆕
 - [Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/737375) – Dropbox – Mexico · remote · **80** · 🆕
 - [Account Manager (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/737376) – Housecall Pro – Mexico · remote · **76** · 🆕
-- [VIP Customer Support Specialist - Spanish and English](https://haszno.com/hu/allasok/kulso/738445) – IT SCOUT – Mexico · **73** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -210,9 +209,9 @@ Haszno Score: **75**/100
 
 ## Fortive (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Analista de Licitaciones](https://haszno.com/hu/allasok/kulso/573438) – Mexico · **75**
+- [Analista de Licitaciones](https://haszno.com/hu/allasok/kulso/573438) – Mexico · **73**
 
 ## Grupak (1)
 
@@ -303,7 +302,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [VIP Customer Support Specialist - Spanish and English](https://haszno.com/hu/allasok/kulso/738445) – Mexico · **73** · 🆕
+- [VIP Customer Support Specialist - Spanish and English](https://haszno.com/hu/allasok/kulso/738445) – Mexico · **73**
 - [HR Manager](https://haszno.com/hu/allasok/kulso/707586) – Mexico · **73**
 
 ## Ituran (1)
@@ -568,10 +567,10 @@ Haszno Score: **65**/100
 
 ## Twilio (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Billing Operations Analyst 1](https://haszno.com/hu/allasok/kulso/688745) – Mexico · remote · **80**
-- [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/573561) – Mexico · **72**
+- [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/573561) – Mexico · **70**
 
 ## V4C.ai (1)
 

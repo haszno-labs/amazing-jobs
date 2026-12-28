@@ -24,28 +24,28 @@ Haszno Score: **70**/100
 
 ## Akamai Technologies (21)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Site Reliability Engineer II](https://haszno.com/hu/allasok/kulso/684436) – Poland · **77**
-- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/573568) – Costa Rica, Poland · **72**
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/573566) – Poland · **72**
-- [Principal Software Engineer - Linux Performance - Remote](https://haszno.com/hu/allasok/kulso/573565) – Poland · **72**
-- [Site Reliability Engineer Mid (SaltStack)](https://haszno.com/hu/allasok/kulso/573563) – Poland · **72**
-- [Site Reliability Engineer Senior (Cassandra)](https://haszno.com/hu/allasok/kulso/573562) – Poland · **72**
-- [Software Engineer II - Remote Poland](https://haszno.com/hu/allasok/kulso/573559) – Poland · **72**
-- [Senior Data Analytics Specialist](https://haszno.com/hu/allasok/kulso/573557) – Poland · **72**
-- [Security Architect II with Italian - Poland - Remote](https://haszno.com/hu/allasok/kulso/573555) – Poland · **72**
-- [Logistics Analyst](https://haszno.com/hu/allasok/kulso/573553) – Poland · **72**
-- [Senior Network Reliability Engineer](https://haszno.com/hu/allasok/kulso/573547) – Poland · **72**
-- [Senior Software Engineer (C++) - Remote - Poland](https://haszno.com/hu/allasok/kulso/573540) – Poland · **72**
-- [Site Reliability Engineer Senior](https://haszno.com/hu/allasok/kulso/573532) – Poland · **72**
-- [Software Engineer II (C++) - Remote - Poland](https://haszno.com/hu/allasok/kulso/573526) – Poland · **72**
-- [Senior DevOps Engineer - Poland - Remote](https://haszno.com/hu/allasok/kulso/573512) – Poland · **72**
-- [Test Architect - Remote - Poland](https://haszno.com/hu/allasok/kulso/573507) – Poland · **72**
-- [Senior DevOps Engineer - Remote in Poland](https://haszno.com/hu/allasok/kulso/573485) – Poland · **72**
-- [Senior Architect (Security) - Remote - Poland](https://haszno.com/hu/allasok/kulso/573480) – Poland · **72**
-- [Engineering Manager - Remote - Poland](https://haszno.com/hu/allasok/kulso/573466) – Poland · **72**
-- [Network Engineer II - Remote/Poland](https://haszno.com/hu/allasok/kulso/573429) – Poland · **72**
+- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/573568) – Costa Rica, Poland · **70**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/573566) – Poland · **70**
+- [Principal Software Engineer - Linux Performance - Remote](https://haszno.com/hu/allasok/kulso/573565) – Poland · **70**
+- [Site Reliability Engineer Mid (SaltStack)](https://haszno.com/hu/allasok/kulso/573563) – Poland · **70**
+- [Site Reliability Engineer Senior (Cassandra)](https://haszno.com/hu/allasok/kulso/573562) – Poland · **70**
+- [Software Engineer II - Remote Poland](https://haszno.com/hu/allasok/kulso/573559) – Poland · **70**
+- [Senior Data Analytics Specialist](https://haszno.com/hu/allasok/kulso/573557) – Poland · **70**
+- [Security Architect II with Italian - Poland - Remote](https://haszno.com/hu/allasok/kulso/573555) – Poland · **70**
+- [Logistics Analyst](https://haszno.com/hu/allasok/kulso/573553) – Poland · **70**
+- [Senior Network Reliability Engineer](https://haszno.com/hu/allasok/kulso/573547) – Poland · **70**
+- [Senior Software Engineer (C++) - Remote - Poland](https://haszno.com/hu/allasok/kulso/573540) – Poland · **70**
+- [Site Reliability Engineer Senior](https://haszno.com/hu/allasok/kulso/573532) – Poland · **70**
+- [Software Engineer II (C++) - Remote - Poland](https://haszno.com/hu/allasok/kulso/573526) – Poland · **70**
+- [Senior DevOps Engineer - Poland - Remote](https://haszno.com/hu/allasok/kulso/573512) – Poland · **70**
+- [Test Architect - Remote - Poland](https://haszno.com/hu/allasok/kulso/573507) – Poland · **70**
+- [Senior DevOps Engineer - Remote in Poland](https://haszno.com/hu/allasok/kulso/573485) – Poland · **70**
+- [Senior Architect (Security) - Remote - Poland](https://haszno.com/hu/allasok/kulso/573480) – Poland · **70**
+- [Engineering Manager - Remote - Poland](https://haszno.com/hu/allasok/kulso/573466) – Poland · **70**
+- [Network Engineer II - Remote/Poland](https://haszno.com/hu/allasok/kulso/573429) – Poland · **70**
 - [Technical Account Manager](https://haszno.com/hu/allasok/kulso/500805) – Poland · **70**
 
 ## Alimentiv (2)
@@ -652,10 +652,10 @@ Haszno Score: **71**/100
 
 ## Manara (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Strategic Partnerships Director](https://haszno.com/hu/allasok/kulso/573488) – Poland · **70**
-- [Sales/Account Executive](https://haszno.com/hu/allasok/kulso/573463) – Poland · **70**
+- [Strategic Partnerships Director](https://haszno.com/hu/allasok/kulso/573488) – Poland · **68**
+- [Sales/Account Executive](https://haszno.com/hu/allasok/kulso/573463) – Poland · **68**
 
 ## Mindrift (4)
 

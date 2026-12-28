@@ -149,9 +149,9 @@ Haszno Score: **78**/100
 
 ## Meta Hungary Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Kecskemét · **83**
+- [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Kecskemét · **78**
 - [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **73**
 
 ## Mobis Hungary Kft. (1)
@@ -174,9 +174,9 @@ Haszno Score: **74**/100
 
 ## Royal Traktor Zrt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Marketing szakember](https://haszno.com/hu/allasok/kulso/300281) – Kecskemét · **70**
+- [Marketing szakember](https://haszno.com/hu/allasok/kulso/300281) – Kecskemét · **65**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
@@ -198,14 +198,14 @@ Haszno Score: **81**/100
 
 ## Trenkwalder (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Kecskemét · **77**
 - [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Kecskemét · **77**
 - [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Kecskemét · **77**
 - [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **72**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/601380) – Kecskemét · **72**
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/499293) – Kecskemét · **70**
+- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/499293) – Kecskemét · **65**
 
 ## VÖRÖSKŐ Kft. (3)
 

@@ -1,13 +1,12 @@
 # Ireland – Írország
 
-53 open jobs · 40 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+53 open jobs · 40 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Agent Platform Engineer](https://haszno.com/hu/allasok/kulso/739734) – The Clorox Company – Dublin, County Dublin, Ireland · **69** · 🆕
-- [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – OpenText – Cork, County Cork, Ireland · **72** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -168,7 +167,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **67**/100
 
-- [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – Cork, County Cork, Ireland · **72** · 🆕
+- [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – Cork, County Cork, Ireland · **72**
 - [Lead AI Developer](https://haszno.com/hu/allasok/kulso/624274) – Cork, County Cork, Ireland · **65**
 - [Lead AI Developer](https://haszno.com/hu/allasok/kulso/583520) – Cork, County Cork, Ireland · **65**
 

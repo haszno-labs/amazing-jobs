@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-12,265 open jobs · 2,667 companies · Haszno Score 74/100 · 🆕 397 new in 24 h
+12,265 open jobs · 2,667 companies · Haszno Score 74/100 · 🆕 395 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (397)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (395)
 
 - [Helgbagare sökes - Robin Delselius Bageri](https://haszno.com/hu/allasok/kulso/749614) – Robin Delselius i Nacka AB – Nacka · **77** · 🆕
 - [Bårbilschaufför/biträde Heltid Stockholm](https://haszno.com/hu/allasok/kulso/747922) – Politivagn Stockholm AB – Stockholm · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Personlig assistent till kvinna i centrala Växjö](https://haszno.com/hu/allasok/kulso/747957) – VÄXJÖ KOMMUN – Växjö · **76** · 🆕
 - [Kontorskoordinator – med ansvar för lokalförsörjning och arbetsplatsservice](https://haszno.com/hu/allasok/kulso/747959) – Statistiska Centralbyrån – Örebro · **72** · 🆕
 - [Specialistundersköterska](https://haszno.com/hu/allasok/kulso/747960) – Eskilstuna kommun – Eskilstuna · **76** · 🆕
-- … 357 more, marked 🆕 in the company list (all parts)
+- … 355 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 

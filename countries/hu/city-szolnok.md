@@ -41,9 +41,9 @@ Haszno Score: **75**/100
 
 ## JYSK (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Üzletvezető gyakornok - Szigligeti, Szolnok](https://haszno.com/hu/allasok/kulso/490931) – Szolnok · **73**
+- [Üzletvezető gyakornok - Szigligeti, Szolnok](https://haszno.com/hu/allasok/kulso/490931) – Szolnok · **71**
 
 ## Kaiser Food Kft. (1)
 
@@ -77,12 +77,12 @@ Haszno Score: **75**/100
 
 ## Magyar Vagon Vasuti Kft. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Műszerész](https://haszno.com/hu/allasok/kulso/703575) – Szolnok · **83**
 - [Járműszerelő (klímaszerelő)](https://haszno.com/hu/allasok/kulso/703574) – Szolnok · **83**
 - [Járművillamossági szerelő](https://haszno.com/hu/allasok/kulso/703573) – Szolnok · **83**
-- [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **78**
+- [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **73**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 

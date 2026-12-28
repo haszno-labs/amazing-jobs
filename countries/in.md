@@ -76,11 +76,11 @@ Haszno Score: **68**/100
 
 ## Akamai Technologies (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Software Development Engineer in Test](https://haszno.com/hu/allasok/kulso/573569) – India · **72**
-- [Site Reliability Engineer II..](https://haszno.com/hu/allasok/kulso/573567) – India · **72**
-- [Software Engineer.Senior II](https://haszno.com/hu/allasok/kulso/573476) – India · **72**
+- [Software Development Engineer in Test](https://haszno.com/hu/allasok/kulso/573569) – India · **70**
+- [Site Reliability Engineer II..](https://haszno.com/hu/allasok/kulso/573567) – India · **70**
+- [Software Engineer.Senior II](https://haszno.com/hu/allasok/kulso/573476) – India · **70**
 
 ## Alimentiv (1)
 
@@ -487,11 +487,11 @@ Haszno Score: **69**/100
 
 ## Fortive (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior AI / ML Engineer](https://haszno.com/hu/allasok/kulso/631173) – India · **75**
-- [Financial Reporting](https://haszno.com/hu/allasok/kulso/573534) – India · **75**
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/573423) – India · **75**
+- [Financial Reporting](https://haszno.com/hu/allasok/kulso/573534) – India · **73**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/573423) – India · **73**
 
 ## Fortrea (1)
 
@@ -533,9 +533,9 @@ Haszno Score: **72**/100
 
 ## Ghost VFX (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Pipeline TD](https://haszno.com/hu/allasok/kulso/573432) – India · **65**
+- [Pipeline TD](https://haszno.com/hu/allasok/kulso/573432) – India · **63**
 
 ## GitLab (3)
 
@@ -644,11 +644,11 @@ Haszno Score: **65**/100
 
 ## InfraCloud (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Spark QA Engineer](https://haszno.com/hu/allasok/kulso/657482) – India · **73**
-- [SRE - Security Engineer](https://haszno.com/hu/allasok/kulso/573524) – India · **73**
-- [Spark Developer](https://haszno.com/hu/allasok/kulso/573523) – India · **73**
+- [SRE - Security Engineer](https://haszno.com/hu/allasok/kulso/573524) – India · **71**
+- [Spark Developer](https://haszno.com/hu/allasok/kulso/573523) – India · **71**
 
 ## intellect (1)
 
@@ -713,11 +713,11 @@ Haszno Score: **73**/100
 
 ## Lingaro (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Backend Developer](https://haszno.com/hu/allasok/kulso/666543) – India · **77**
 - [Data Architect/Data Product Owner](https://haszno.com/hu/allasok/kulso/638018) – India · **72**
-- [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/573519) – India · **72**
+- [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/573519) – India · **70**
 
 ## Litmus7 (3)
 

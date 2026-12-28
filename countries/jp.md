@@ -1,15 +1,13 @@
 # Japan – Japán
 
-42 open jobs · 27 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+42 open jobs · 27 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Solution Engineer, Japan (m/f/d)](https://haszno.com/hu/allasok/kulso/747661) – Chaos – Japan · **70** · 🆕
 - [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – GitLab – Japan · remote · **81** · 🆕
-- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738453) – Freightos – Japan · **73** · 🆕
-- [Business Unit Head, Japan](https://haszno.com/hu/allasok/kulso/737391) – BJAK – Japan · remote · **76** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -31,24 +29,24 @@ Haszno Score: **70**/100
 
 ## Akamai Technologies (10)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Senior Technical Account Manager, Microsegmentation](https://haszno.com/hu/allasok/kulso/684470) – Japan · **77**
-- [Account Executive](https://haszno.com/hu/allasok/kulso/573554) – Japan · **72**
-- [Solutions Architect - Remote](https://haszno.com/hu/allasok/kulso/573552) – Japan · **72**
-- [Technical Support Engineer - Micro-segmentation - Remote](https://haszno.com/hu/allasok/kulso/573551) – Japan · **72**
-- [Strategic Account Executive - Remote](https://haszno.com/hu/allasok/kulso/573537) – Japan · **72**
-- [Security Consultant - Remote](https://haszno.com/hu/allasok/kulso/573528) – Japan · **72**
-- [Senior Security Architect - Remote](https://haszno.com/hu/allasok/kulso/573527) – Japan · **72**
-- [Support Delivery Manager](https://haszno.com/hu/allasok/kulso/573508) – Japan · **72**
-- [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Japan · **72**
-- [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **72**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/573554) – Japan · **70**
+- [Solutions Architect - Remote](https://haszno.com/hu/allasok/kulso/573552) – Japan · **70**
+- [Technical Support Engineer - Micro-segmentation - Remote](https://haszno.com/hu/allasok/kulso/573551) – Japan · **70**
+- [Strategic Account Executive - Remote](https://haszno.com/hu/allasok/kulso/573537) – Japan · **70**
+- [Security Consultant - Remote](https://haszno.com/hu/allasok/kulso/573528) – Japan · **70**
+- [Senior Security Architect - Remote](https://haszno.com/hu/allasok/kulso/573527) – Japan · **70**
+- [Support Delivery Manager](https://haszno.com/hu/allasok/kulso/573508) – Japan · **70**
+- [Cloud Support Engineer](https://haszno.com/hu/allasok/kulso/573486) – Japan · **70**
+- [Technical Project Manager II..](https://haszno.com/hu/allasok/kulso/573441) – Japan · **70**
 
 ## BJAK (1)
 
 Haszno Score: **76**/100
 
-- [Business Unit Head, Japan](https://haszno.com/hu/allasok/kulso/737391) – Japan · remote · **76** · 🆕
+- [Business Unit Head, Japan](https://haszno.com/hu/allasok/kulso/737391) – Japan · remote · **76**
 
 ## Chaos (1)
 
@@ -78,14 +76,14 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738453) – Japan · **73** · 🆕
+- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/738453) – Japan · **73**
 
 ## FunkyCorp (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Localization Quality Controller - Korean - Project-based Freelance Position](https://haszno.com/hu/allasok/kulso/573522) – Japan · **73**
-- [Freelance English - Korean or Japanese - Korean Linguist](https://haszno.com/hu/allasok/kulso/573521) – Japan · **73**
+- [Localization Quality Controller - Korean - Project-based Freelance Position](https://haszno.com/hu/allasok/kulso/573522) – Japan · **71**
+- [Freelance English - Korean or Japanese - Korean Linguist](https://haszno.com/hu/allasok/kulso/573521) – Japan · **71**
 
 ## GitLab (4)
 
@@ -146,9 +144,9 @@ Haszno Score: **70**/100
 
 ## SAP (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [障害のある学生向け中長期有償インターン フルリモート勤務可 (Tokyo, Tokyo, JP, 100-0004)](https://haszno.com/hu/allasok/kulso/573407) – Japan · **72**
+- [障害のある学生向け中長期有償インターン フルリモート勤務可 (Tokyo, Tokyo, JP, 100-0004)](https://haszno.com/hu/allasok/kulso/573407) – Japan · **70**
 
 ## Sonatus (1)
 

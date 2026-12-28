@@ -1,13 +1,14 @@
 # United States – Egyesült Államok
 
-9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 256 new in 24 h
+9,538 open jobs · 6,696 companies · Haszno Score 72/100 · 🆕 249 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (256)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (249)
 
+- [Staff Software Engineer \| AI](https://haszno.com/hu/allasok/kulso/750147) – 8am – Austin, TX · **71** · 🆕
 - [Junior Game Developer](https://haszno.com/hu/allasok/kulso/747587) – RealityJam – United States · **70** · 🆕
 - [Remote Registered Dietitian (1099) \| Training Provided \| Evenings &amp; Weekends](https://haszno.com/hu/allasok/kulso/747590) – Allara Health – United States · **73** · 🆕
 - [Remote Registered Dietitian \| Full-Time W2 \| Training Provided](https://haszno.com/hu/allasok/kulso/747591) – Allara Health – United States · **73** · 🆕
@@ -47,8 +48,7 @@
 - [Frontend SDE II](https://haszno.com/hu/allasok/kulso/747634) – Slate – United States · **73** · 🆕
 - [Senior Director Regulatory Affairs, CMC](https://haszno.com/hu/allasok/kulso/747640) – BeiGene – United States · **77** · 🆕
 - [Principal Solutions Architect, AI](https://haszno.com/hu/allasok/kulso/747638) – Trend Micro – United States · **73** · 🆕
-- [Senior Financial Analyst - Strategic Finance](https://haszno.com/hu/allasok/kulso/747647) – Sphera – United States · **75** · 🆕
-- … 216 more, marked 🆕 in the company list (all parts)
+- … 209 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -288,6 +288,12 @@ Haszno Score: **64**/100
 Haszno Score: **70**/100
 
 - [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/703827) – Saragosa, TX · **70**
+
+## 8am (1)
+
+Haszno Score: **71**/100
+
+- [Staff Software Engineer \| AI](https://haszno.com/hu/allasok/kulso/750147) – Austin, TX · **71** · 🆕
 
 ## 8K Solutions (1)
 
@@ -1250,13 +1256,13 @@ Haszno Score: **73**/100
 
 ## Akamai Technologies (6)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Software Engineer II](https://haszno.com/hu/allasok/kulso/647902) – United States · **77**
-- [Senior Manager Network Engineering](https://haszno.com/hu/allasok/kulso/573558) – United States · **72**
-- [Senior Director Information Security -FedRAMP - Remote](https://haszno.com/hu/allasok/kulso/573549) – United States · **72**
-- [Senior Security Sales Specialist- Remote- Pacific Northwest](https://haszno.com/hu/allasok/kulso/573544) – United States · **72**
-- [Software Development Engineer in Test II (Python &amp; Networking) - Remote](https://haszno.com/hu/allasok/kulso/573533) – United States · **72**
+- [Senior Manager Network Engineering](https://haszno.com/hu/allasok/kulso/573558) – United States · **70**
+- [Senior Director Information Security -FedRAMP - Remote](https://haszno.com/hu/allasok/kulso/573549) – United States · **70**
+- [Senior Security Sales Specialist- Remote- Pacific Northwest](https://haszno.com/hu/allasok/kulso/573544) – United States · **70**
+- [Software Development Engineer in Test II (Python &amp; Networking) - Remote](https://haszno.com/hu/allasok/kulso/573533) – United States · **70**
 - [Senior II Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/529744) – United States · **70**
 
 ## Alan B. Wheeler (1)
@@ -2333,9 +2339,9 @@ Haszno Score: **78**/100
 
 ## Applied Engineering (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Electrical Product Development Engineer](https://haszno.com/hu/allasok/kulso/573515) – United States · **65**
+- [Electrical Product Development Engineer](https://haszno.com/hu/allasok/kulso/573515) – United States · **63**
 
 ## apree health (1)
 
@@ -2572,9 +2578,9 @@ Haszno Score: **77**/100
 
 ## Arora Media LLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Agentic AI Development - Client Facing](https://haszno.com/hu/allasok/kulso/573530) – United States · **73**
+- [Agentic AI Development - Client Facing](https://haszno.com/hu/allasok/kulso/573530) – United States · **71**
 
 ## Array Marketing (2)
 
@@ -2605,7 +2611,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Sr. Director - Surgeon Engagement - West Coast (US, Remote)](https://haszno.com/hu/allasok/kulso/738469) – United States · **70** · 🆕
+- [Sr. Director - Surgeon Engagement - West Coast (US, Remote)](https://haszno.com/hu/allasok/kulso/738469) – United States · **70**
 
 ## Articulate (1)
 
@@ -2651,9 +2657,9 @@ Haszno Score: **70**/100
 
 ## Asana (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Enterprise Account Executive, Vertical Markets](https://haszno.com/hu/allasok/kulso/622529) – United States · **68**
+- [Enterprise Account Executive, Vertical Markets](https://haszno.com/hu/allasok/kulso/622529) – United States · **70**
 
 ## ASCAPE LANDSCAPING &amp; CONSTRUCTION CORP (2)
 
@@ -3078,7 +3084,7 @@ Haszno Score: **75**/100
 
 - [Senior Manager of Project Development, WECC](https://haszno.com/hu/allasok/kulso/661493) – United States · remote · **80**
 - [Senior Manager, Operations Technology](https://haszno.com/hu/allasok/kulso/661488) – United States · remote · **78**
-- [Senior Manager of Project Development, WECC](https://haszno.com/hu/allasok/kulso/573545) – United States · **68**
+- [Senior Manager of Project Development, WECC](https://haszno.com/hu/allasok/kulso/573545) – United States · **66**
 
 ## Aztech Landscaping Ltd. (1)
 
@@ -3266,9 +3272,9 @@ Haszno Score: **75**/100
 
 ## Baker Tilly (3)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Director, Core Banking Transformation](https://haszno.com/hu/allasok/kulso/573510) – United States · **70**
+- [Director, Core Banking Transformation](https://haszno.com/hu/allasok/kulso/573510) – United States · **68**
 - [Tax Manager - Flow-Through](https://haszno.com/hu/allasok/kulso/551615) – United States · **68**
 - [Lead Counsel, Litigation and Risk Management](https://haszno.com/hu/allasok/kulso/509214) – United States · **68**
 
@@ -7183,7 +7189,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Executive Director, Global Supply Chain Quality &amp; Alliance Management](https://haszno.com/hu/allasok/kulso/738448) – United States · **73** · 🆕
+- [Executive Director, Global Supply Chain Quality &amp; Alliance Management](https://haszno.com/hu/allasok/kulso/738448) – United States · **73**
 - [Batch Record Specialist](https://haszno.com/hu/allasok/kulso/697417) – United States · **73**
 
 ## Celerity Consulting Group (1)
@@ -7194,9 +7200,9 @@ Haszno Score: **70**/100
 
 ## Celero Commerce (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [New Enterprise Business Development Director](https://haszno.com/hu/allasok/kulso/573525) – United States · **70**
+- [New Enterprise Business Development Director](https://haszno.com/hu/allasok/kulso/573525) – United States · **68**
 
 ## Centene Corporation (9)
 
@@ -11695,10 +11701,10 @@ Haszno Score: **73**/100
 
 ## Drivetrain (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Backend Engineer](https://haszno.com/hu/allasok/kulso/706489) – United States · remote · **78**
-- [Engineering Intern – Gen AI for FP&amp;A Platform](https://haszno.com/hu/allasok/kulso/706480) – United States · remote · **82**
+- [Backend Engineer](https://haszno.com/hu/allasok/kulso/706489) – United States · remote · **76**
+- [Engineering Intern – Gen AI for FP&amp;A Platform](https://haszno.com/hu/allasok/kulso/706480) – United States · remote · **80**
 
 ## DROOPY LOOP LIVESTOCK LLC (1)
 
@@ -12100,9 +12106,3 @@ Haszno Score: **70**/100
 Haszno Score: **72**/100
 
 - [Sr Thermal Systems Architect - Data Center Cooling Infrastructure](https://haszno.com/hu/allasok/kulso/631211) – United States · **72**
-
-## Eaton Management LLC (1)
-
-Haszno Score: **79**/100
-
-- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/699107) – Memphis, TN · **79**

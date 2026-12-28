@@ -38,9 +38,9 @@ Haszno Score: **81**/100
 
 ## Cheppers Szolgáltató Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Full Stack Developer - GenAI &amp; Innovation](https://haszno.com/hu/allasok/kulso/650798) – Budapest · **78**
+- [Full Stack Developer - GenAI &amp; Innovation](https://haszno.com/hu/allasok/kulso/650798) – Budapest · **76**
 
 ## Cloudbeds (1)
 

@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-85 open jobs · 63 companies · Haszno Score 74/100
+87 open jobs · 63 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,27 +30,28 @@ Haszno Score: **70**/100
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/710043) – Berettyóújfalu · **70**
 - [Gyógypedagógus (értelmileg akadályozottak pedagógiája szakirányon)](https://haszno.com/hu/allasok/kulso/686433) – Hajdúszoboszló · **70**
 
-## Bernath Kalman Reformatus Gimnazium (4)
+## Bernath Kalman Reformatus Gimnazium (5)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Iskolalelkészi](https://haszno.com/hu/allasok/kulso/750199) – Vác · **88**
 - [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Vác · **81**
 - [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **81**
-- [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **78**
+- [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **83**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **74**
 
 ## Bone Teaching Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Angol oktató](https://haszno.com/hu/allasok/kulso/366662) – Gyula · **70**
+- [Angol oktató](https://haszno.com/hu/allasok/kulso/366662) – Gyula · **75**
 
 ## Bps Tanulok Egyesulete (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **83**
-- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/499370) – Érd · **76**
+- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/499370) – Érd · **71**
 
 ## Brit Magyar Oktatasert Alapítvány (2)
 
@@ -162,9 +163,9 @@ Haszno Score: **70**/100
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **81**
+- [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **76**
 
 ## Fortes Education (1)
 
@@ -174,10 +175,10 @@ Haszno Score: **69**/100
 
 ## Furge Diak Iskolaszövetkezet (2)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Tesztlabor gyakornok](https://haszno.com/hu/allasok/kulso/650838) – Bicske · **85**
-- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **78**
+- [Tesztlabor gyakornok](https://haszno.com/hu/allasok/kulso/650838) – Bicske · **80**
+- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **73**
 
 ## Gyori Szakkepzesi Centrum (1)
 
@@ -191,21 +192,22 @@ Haszno Score: **74**/100
 
 - [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **74**
 
-## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (3)
+## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (4)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **81**
-- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **81**
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **81**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/750198) – Miskolc · **83**
+- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **83**
+- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **83**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **83**
 
 ## Harmonia Alapfoku Muveszeti Iskola (3)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Népzenetanár](https://haszno.com/hu/allasok/kulso/650845) – Győr · **81**
-- [Zongoratanár](https://haszno.com/hu/allasok/kulso/650844) – Győr · **81**
-- [Gitártanár](https://haszno.com/hu/allasok/kulso/650843) – Győr · **81**
+- [Népzenetanár](https://haszno.com/hu/allasok/kulso/650845) – Győr · **76**
+- [Zongoratanár](https://haszno.com/hu/allasok/kulso/650844) – Győr · **76**
+- [Gitártanár](https://haszno.com/hu/allasok/kulso/650843) – Győr · **76**
 
 ## Ii Janos Pal Katolikus Altalanos Iskola és Ovoda (1)
 
@@ -277,9 +279,9 @@ Haszno Score: **64**/100
 
 ## Mol Nyrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Gyakorlati oktató – gépész](https://haszno.com/hu/allasok/kulso/300300) – Százhalombatta · **75**
+- [Gyakorlati oktató – gépész](https://haszno.com/hu/allasok/kulso/300300) – Százhalombatta · **70**
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Ko (1)
 
@@ -289,9 +291,9 @@ Haszno Score: **78**/100
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Kollegium (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/499367) – Petfurdo · **78**
+- [Kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/499367) – Petfurdo · **73**
 
 ## Prohuman Zrt. (1)
 

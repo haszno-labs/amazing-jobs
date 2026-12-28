@@ -1,10 +1,10 @@
 # China – Kína
 
-83 open jobs · 48 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+83 open jobs · 48 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – CAXA – Beijing, China · **72** · 🆕
 - [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – ABB – China · **77** · 🆕
@@ -13,7 +13,6 @@
 - [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – BJAK – China · remote · **80** · 🆕
 - [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – Danaher – China · **80** · 🆕
 - [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – Amgen – China · **77** · 🆕
-- [Business Unit Head - China](https://haszno.com/hu/allasok/kulso/737388) – BJAK – China · remote · **76** · 🆕
 
 ## ABB (2)
 
@@ -85,7 +84,7 @@ Haszno Score: **78**/100
 - [CEO - AI Investing](https://haszno.com/hu/allasok/kulso/737451) – China · remote · **76**
 - [CEO - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737450) – China · remote · **76**
 - [Business Unit Head - Wealth Management App](https://haszno.com/hu/allasok/kulso/737438) – China · remote · **76**
-- [Business Unit Head - China](https://haszno.com/hu/allasok/kulso/737388) – China · remote · **76** · 🆕
+- [Business Unit Head - China](https://haszno.com/hu/allasok/kulso/737388) – China · remote · **76**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – China · remote · **78**
 - [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **78**
 - [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **80**

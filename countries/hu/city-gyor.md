@@ -1,11 +1,12 @@
 # Győr · Hungary – Magyarország
 
-69 open jobs · 50 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+70 open jobs · 50 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/750215) – Gyori Szakkepzesi Centrum – Győr · **83** · 🆕
 - [Supply chain team leader](https://haszno.com/hu/allasok/kulso/741084) – Tk Accelis Materials Hungary Zrt. – Győr · **78** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
@@ -36,9 +37,9 @@ Haszno Score: **80**/100
 
 ## Bardon Bardon Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **73**
+- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **78**
 
 ## Beck And Partners Kft. (2)
 
@@ -99,9 +100,9 @@ Haszno Score: **76**/100
 
 ## Eto Futball Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Vezetői Back Office és projektmenedzser](https://haszno.com/hu/allasok/kulso/392299) – Győr · **75**
+- [Vezetői Back Office és projektmenedzser](https://haszno.com/hu/allasok/kulso/392299) – Győr · **70**
 
 ## EUTALENTS (1)
 
@@ -128,10 +129,11 @@ Haszno Score: **73**/100
 
 - [Hulladékudvar felügyelő](https://haszno.com/hu/allasok/kulso/601448) – Győr · **73**
 
-## Gyori Szakkepzesi Centrum (3)
+## Gyori Szakkepzesi Centrum (4)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/750215) – Győr · **83** · 🆕
 - [Karbantartó szakmunkás](https://haszno.com/hu/allasok/kulso/516030) – Győr · **76**
 - [Udvari munkás](https://haszno.com/hu/allasok/kulso/515947) – Győr · **76**
 - [Műszaki oktató](https://haszno.com/hu/allasok/kulso/515933) – Győr · **76**
@@ -158,11 +160,11 @@ Haszno Score: **78**/100
 
 ## Harmonia Alapfoku Muveszeti Iskola (3)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Népzenetanár](https://haszno.com/hu/allasok/kulso/650845) – Győr · **81**
-- [Zongoratanár](https://haszno.com/hu/allasok/kulso/650844) – Győr · **81**
-- [Gitártanár](https://haszno.com/hu/allasok/kulso/650843) – Győr · **81**
+- [Népzenetanár](https://haszno.com/hu/allasok/kulso/650845) – Győr · **76**
+- [Zongoratanár](https://haszno.com/hu/allasok/kulso/650844) – Győr · **76**
+- [Gitártanár](https://haszno.com/hu/allasok/kulso/650843) – Győr · **76**
 
 ## Hilti Group (1)
 
@@ -197,9 +199,9 @@ Haszno Score: **78**/100
 
 ## Lear Corporation Hungary Kft. Gyor (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Raktáros / targoncavezető](https://haszno.com/hu/allasok/kulso/475857) – Győr · **78**
+- [Raktáros / targoncavezető](https://haszno.com/hu/allasok/kulso/475857) – Győr · **73**
 
 ## Lisi Automotive Hungary Kft. (1)
 
@@ -221,10 +223,10 @@ Haszno Score: **86**/100
 
 ## Matusz Vad Zrt. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
 - [Telefonos rendelésfelvevő - Győr](https://haszno.com/hu/allasok/kulso/644099) – Győr · **83**
-- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **83**
+- [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **88**
 - [Adatbázis fejlesztő](https://haszno.com/hu/allasok/kulso/324369) – Győr · **78**
 
 ## Medicare Zrt. (1)
@@ -268,9 +270,9 @@ Haszno Score: **70**/100
 
 ## Otp Ingatlanpont Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **86**
+- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **81**
 
 ## Pannon Viz Zrt. (1)
 

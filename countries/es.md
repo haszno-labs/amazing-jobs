@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-222 open jobs · 103 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+222 open jobs · 103 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/747702) – CTI – Spain · **70** · 🆕
 - [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Tusclasesparticulares – Spain · **75** · 🆕
@@ -12,8 +12,6 @@
 - [Strategic Account Executive, Iberia](https://haszno.com/hu/allasok/kulso/741805) – Cresta – Spain · remote · **82** · 🆕
 - [Docente de Plan de Empresa y Emprendimiento-Online](https://haszno.com/hu/allasok/kulso/738355) – Grupo Euroformac – Spain · **73** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Mindrift – Spain · **77** · 🆕
-- [GRC Engineer](https://haszno.com/hu/allasok/kulso/737166) – Fever – Spain · remote · **80** · 🆕
-- [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/737168) – Fever – Spain · remote · **78** · 🆕
 
 ## 1NCE (1)
 
@@ -54,9 +52,9 @@ Haszno Score: **65**/100
 
 ## Akamai Technologies (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Product Marketing Manager - Cloud Native (PLG)](https://haszno.com/hu/allasok/kulso/573535) – Spain · **72**
+- [Senior Product Marketing Manager - Cloud Native (PLG)](https://haszno.com/hu/allasok/kulso/573535) – Spain · **70**
 
 ## Alan (2)
 
@@ -229,8 +227,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/737168) – Spain · remote · **78** · 🆕
-- [GRC Engineer](https://haszno.com/hu/allasok/kulso/737166) – Spain · remote · **80** · 🆕
+- [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/737168) – Spain · remote · **78**
+- [GRC Engineer](https://haszno.com/hu/allasok/kulso/737166) – Spain · remote · **80**
 - [Customer Service Agent\: Korean (00\:00 am- 8\:00am)](https://haszno.com/hu/allasok/kulso/572739) – Spain · remote · **80**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/484789) – Spain · remote · **77**
 - [Staff Product Design Engineer — Data](https://haszno.com/hu/allasok/kulso/484788) – Spain · remote · **71**

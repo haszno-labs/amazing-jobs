@@ -19,9 +19,9 @@ Haszno Score: **83**/100
 
 ## Akamai Technologies (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Cybersecurity Consultant - Remote](https://haszno.com/hu/allasok/kulso/573445) – Netherlands · **72**
+- [Cybersecurity Consultant - Remote](https://haszno.com/hu/allasok/kulso/573445) – Netherlands · **70**
 
 ## Akodomus B.V. (4)
 

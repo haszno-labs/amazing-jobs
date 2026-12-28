@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-171 open jobs · 100 companies · Haszno Score 72/100 · 🆕 19 new in 24 h
+171 open jobs · 100 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [E-commerce Digital Marketing Associate](https://haszno.com/hu/allasok/kulso/747588) – Boomering Inc – Philippines · **78** · 🆕
 - [HR Generalist (US experience required)](https://haszno.com/hu/allasok/kulso/747673) – Remote Raven – Philippines · **75** · 🆕
@@ -24,7 +24,6 @@
 - [Senior Automation &amp; Process Specialist (pooling)](https://haszno.com/hu/allasok/kulso/742038) – Thumbtack – Philippines · remote · **82** · 🆕
 - [Engagement Specialist (Philippines)](https://haszno.com/hu/allasok/kulso/738346) – Argos Multilingual – Philippines · **70** · 🆕
 - [Solution Delivery &amp; Services Executive](https://haszno.com/hu/allasok/kulso/738426) – SWAT Mobility – Philippines · **70** · 🆕
-- [Marketing Director - Full Remote](https://haszno.com/hu/allasok/kulso/738470) – Cube Care – Philippines · **77** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -182,7 +181,7 @@ Haszno Score: **76**/100
 - [Field Maintenance Coordinator - Full Remote](https://haszno.com/hu/allasok/kulso/747713) – Philippines · **77** · 🆕
 - [B2B Sales Representative - Full Remote](https://haszno.com/hu/allasok/kulso/747711) – Philippines · **77** · 🆕
 - [Supply Chain and International Procurement Specialist - Full-Time Remote](https://haszno.com/hu/allasok/kulso/747708) – Philippines · **77** · 🆕
-- [Marketing Director - Full Remote](https://haszno.com/hu/allasok/kulso/738470) – Philippines · **77** · 🆕
+- [Marketing Director - Full Remote](https://haszno.com/hu/allasok/kulso/738470) – Philippines · **77**
 - [Property Manager - Full Remote](https://haszno.com/hu/allasok/kulso/707571) – Philippines · **77**
 - [Human Resources Generalist - Full Remote](https://haszno.com/hu/allasok/kulso/707489) – Philippines · **77**
 - [Project Assistant - Full Remote](https://haszno.com/hu/allasok/kulso/697355) – Philippines · **77**

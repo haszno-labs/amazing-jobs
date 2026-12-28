@@ -1,12 +1,15 @@
 # Szeged · Hungary – Magyarország
 
-46 open jobs · 41 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+49 open jobs · 43 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750293) – Tanci Szolgáltató és Kereskedelmi Kft. – Szeged · **81** · 🆕
+- [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Tanci Szolgáltató és Kereskedelmi Kft. – Szeged · **81** · 🆕
 - [Büfé eladó](https://haszno.com/hu/allasok/kulso/740987) – Helo Kft. – Szeged · **78** · 🆕
+- [Full-stack software fejlesztő](https://haszno.com/hu/allasok/kulso/750162) – Bonto Kft. – Szeged · **78** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -44,6 +47,12 @@ Haszno Score: **78**/100
 
 - [Senior OpEx mérnök](https://haszno.com/hu/allasok/kulso/532555) – Szeged · **78**
 
+## Bonto Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Full-stack software fejlesztő](https://haszno.com/hu/allasok/kulso/750162) – Szeged · **78** · 🆕
+
 ## Cégcsoport\: Bonafarm Csoport (1)
 
 Haszno Score: **78**/100
@@ -70,9 +79,9 @@ Haszno Score: **76**/100
 
 ## Furge Diak Iskolaszövetkezet (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **78**
+- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/499368) – Szeged · **73**
 
 ## Griffsoft Zrt. (1)
 
@@ -159,9 +168,9 @@ Haszno Score: **79**/100
 
 ## Molekularis Ujjlenyomat Kutato Központ Nonprofit Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Laboratórium asszisztens](https://haszno.com/hu/allasok/kulso/475834) – Szeged · **73**
+- [Laboratórium asszisztens](https://haszno.com/hu/allasok/kulso/475834) – Szeged · **78**
 
 ## MŰISZ Iskolaszövetkezet (1)
 
@@ -247,6 +256,13 @@ Haszno Score: **65**/100
 
 - [Igazgató](https://haszno.com/hu/allasok/kulso/484042) – Szeged · **65**
 
+## Tanci Szolgáltató és Kereskedelmi Kft. (2)
+
+Haszno Score: **81**/100
+
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750293) – Szeged · **81** · 🆕
+- [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Szeged · **81** · 🆕
+
 ## Xeronext Kft. (1)
 
 Haszno Score: **70**/100
@@ -255,6 +271,6 @@ Haszno Score: **70**/100
 
 ## Yettel Hungary (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Lakossági telefonos ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/650876) – Szeged · **77**
+- [Lakossági telefonos ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/650876) – Szeged · **72**

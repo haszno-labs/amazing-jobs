@@ -321,9 +321,9 @@ Haszno Score: **77**/100
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **81**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **83**
 
 ## Howmet Aerospace (2)
 

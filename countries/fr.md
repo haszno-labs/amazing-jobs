@@ -1,17 +1,16 @@
 # France – Franciaország
 
-708 open jobs · 88 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+708 open jobs · 88 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Stage - Assistant(e) Chargé de recrutement &amp; projets rh…](https://haszno.com/hu/allasok/kulso/745733) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage - Assistant(e) Amélioration Continue Transports &amp;…](https://haszno.com/hu/allasok/kulso/745734) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – Samsara – France · **77** · 🆕
 - [Technical Sales Specialist (Electrical Market)](https://haszno.com/hu/allasok/kulso/741795) – Ajax Systems – France · remote · **82** · 🆕
 - [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – Ping Identity – France · remote · **82** · 🆕
-- [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – SEIDOR – France · **77** · 🆕
 
 ## Accenture France (1)
 
@@ -923,9 +922,9 @@ Haszno Score: **73**/100
 
 ## Pentera (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **68**
+- [Regional Sales Manager France](https://haszno.com/hu/allasok/kulso/573418) – France · **66**
 
 ## Pigment (1)
 
@@ -1037,7 +1036,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – France · **77** · 🆕
+- [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – France · **77**
 - [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – France · **77**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – France · **77**
 - [Developer](https://haszno.com/hu/allasok/kulso/521346) – France · **70**

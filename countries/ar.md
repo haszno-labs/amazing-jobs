@@ -1,13 +1,12 @@
 # Argentina – Argentína
 
-67 open jobs · 48 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+67 open jobs · 48 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS](https://haszno.com/hu/allasok/kulso/742937) – Grupo Ceta – Argentina · **73** · 🆕
-- [Administrativa/o de Call Turnos y Reclamos](https://haszno.com/hu/allasok/kulso/738462) – Viasano Salud – Argentina · **70** · 🆕
 
 ## Acclaro (1)
 
@@ -294,7 +293,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Administrativa/o de Call Turnos y Reclamos](https://haszno.com/hu/allasok/kulso/738462) – Argentina · **70** · 🆕
+- [Administrativa/o de Call Turnos y Reclamos](https://haszno.com/hu/allasok/kulso/738462) – Argentina · **70**
 
 ## Welo Global (3)
 

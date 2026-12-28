@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-26 open jobs · 18 companies · Haszno Score 78/100
+26 open jobs · 18 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -96,9 +96,9 @@ Haszno Score: **78**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **83**
+- [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **78**
 
 ## Trenkwalder (3)
 

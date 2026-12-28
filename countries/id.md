@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-18 open jobs · 15 companies · Haszno Score 72/100
+18 open jobs · 15 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -56,9 +56,9 @@ Haszno Score: **75**/100
 
 ## PT.Bina Kompetisi Indonesia (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Front End Developer](https://haszno.com/hu/allasok/kulso/573464) – Indonesia · **65**
+- [Front End Developer](https://haszno.com/hu/allasok/kulso/573464) – Indonesia · **63**
 
 ## Rebootmonkey (1)
 

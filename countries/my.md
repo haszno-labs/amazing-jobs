@@ -10,10 +10,10 @@
 
 ## Akamai Technologies (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Cloud Support Engineer II](https://haszno.com/hu/allasok/kulso/598578) – Malaysia · **72**
-- [Network Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/573484) – Malaysia · **72**
+- [Network Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/573484) – Malaysia · **70**
 
 ## Berlitz (1)
 

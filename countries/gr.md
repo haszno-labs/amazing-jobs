@@ -69,9 +69,9 @@ Haszno Score: **73**/100
 
 ## Mindrift (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573500) – Greece · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573500) – Greece · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569260) – Greece · **70**
 
 ## Netcompany (2)

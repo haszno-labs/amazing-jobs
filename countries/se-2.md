@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,265 open jobs · 2,667 companies · Haszno Score 74/100 · 🆕 397 new in 24 h
+12,265 open jobs · 2,667 companies · Haszno Score 74/100 · 🆕 395 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1458,9 +1458,9 @@ Haszno Score: **69**/100
 
 ## HÄLSOLÄNKEN Aktiebolag (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Företagssköterska vikariat 50%](https://haszno.com/hu/allasok/kulso/574245) – Årjäng · **64**
+- [Företagssköterska vikariat 50%](https://haszno.com/hu/allasok/kulso/574245) – Årjäng · **62**
 
 ## Hälsomedicinskt center i Sverige AB (3)
 

@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,490 open jobs · 943 companies · Haszno Score 74/100 · 🆕 151 new in 24 h
+2,490 open jobs · 943 companies · Haszno Score 74/100 · 🆕 150 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (151)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (150)
 
 - [Sales Manager\:in Business Development (m/w/d)](https://haszno.com/hu/allasok/kulso/747382) – SalesPotentials – Berlin, Remote · **69** · 🆕
 - [Social Media Marketing](https://haszno.com/hu/allasok/kulso/747381) – Medienberatung Blome – Berlin, Remote · **71** · 🆕
@@ -46,7 +46,7 @@
 - [IT Operations Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/747415) – Stealthrocketrystartup – Germany · **72** · 🆕
 - [Engineering Fellowship](https://haszno.com/hu/allasok/kulso/747420) – Augustus – Berlin · **76** · 🆕
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/747419) – Augustus – Berlin · **74** · 🆕
-- … 111 more, marked 🆕 in the company list (all parts)
+- … 110 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -904,9 +904,9 @@ Haszno Score: **76**/100
 
 ## Blue Demonstration (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Praktikant/in für internationales Klimakunstprojekt](https://haszno.com/hu/allasok/kulso/573518) – Germany · **65**
+- [Praktikant/in für internationales Klimakunstprojekt](https://haszno.com/hu/allasok/kulso/573518) – Germany · **63**
 
 ## BlueVoyant (1)
 
@@ -1491,7 +1491,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **80**/100
 
-- [Senior Investor Reporting Fund Industry](https://haszno.com/hu/allasok/kulso/731930) – Munich · **82** · 🆕
+- [Senior Investor Reporting Fund Industry](https://haszno.com/hu/allasok/kulso/731930) – Munich · **82**
 - [Quantitative Finance Officer \| Risk, Performance Reporting](https://haszno.com/hu/allasok/kulso/521047) – Frankfurt am Main · **77**
 
 ## CONLAB GmbH (1)
@@ -1941,13 +1941,13 @@ Haszno Score: **77**/100
 
 ## ECOVIS (5)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Lohn- und Gehaltsbuchhalter / Payroll Specialist Remote (m/w/d)](https://haszno.com/hu/allasok/kulso/573501) – Germany · **70**
-- [Steuerberater / Tax Advisor (m/w/d) – Heilberufe](https://haszno.com/hu/allasok/kulso/573495) – Germany · **70**
-- [Steuerexperte (m/w/d) – French Desk](https://haszno.com/hu/allasok/kulso/573461) – Germany · **70**
-- [Steuerexperte (m/w/d) – Transfer Pricing / Verrechnungspreise](https://haszno.com/hu/allasok/kulso/573431) – Germany · **70**
-- [Steuerberater / Tax Advisor (m/w/d) – French Desk](https://haszno.com/hu/allasok/kulso/573424) – Germany · **70**
+- [Senior Lohn- und Gehaltsbuchhalter / Payroll Specialist Remote (m/w/d)](https://haszno.com/hu/allasok/kulso/573501) – Germany · **68**
+- [Steuerberater / Tax Advisor (m/w/d) – Heilberufe](https://haszno.com/hu/allasok/kulso/573495) – Germany · **68**
+- [Steuerexperte (m/w/d) – French Desk](https://haszno.com/hu/allasok/kulso/573461) – Germany · **68**
+- [Steuerexperte (m/w/d) – Transfer Pricing / Verrechnungspreise](https://haszno.com/hu/allasok/kulso/573431) – Germany · **68**
+- [Steuerberater / Tax Advisor (m/w/d) – French Desk](https://haszno.com/hu/allasok/kulso/573424) – Germany · **68**
 
 ## EER Poland (1)
 
@@ -3923,10 +3923,10 @@ Haszno Score: **74**/100
 
 ## Manara (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Career Coach](https://haszno.com/hu/allasok/kulso/573457) – Germany · **70**
-- [Sales/Account Executive](https://haszno.com/hu/allasok/kulso/573422) – Germany · **70**
+- [Career Coach](https://haszno.com/hu/allasok/kulso/573457) – Germany · **68**
+- [Sales/Account Executive](https://haszno.com/hu/allasok/kulso/573422) – Germany · **68**
 
 ## MANIKO Nails GmbH (1)
 
@@ -4572,11 +4572,11 @@ Haszno Score: **70**/100
 
 ## Nexi Group (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Regional Sales Manager E-Commerce (m/w/d)](https://haszno.com/hu/allasok/kulso/573513) – Germany · **68**
-- [Regional Sales Manager Hunter (m/w/d)](https://haszno.com/hu/allasok/kulso/573499) – Germany · **68**
-- [Regional Sales Manager Value Added Services (m/w/d)](https://haszno.com/hu/allasok/kulso/573420) – Germany · **68**
+- [Regional Sales Manager E-Commerce (m/w/d)](https://haszno.com/hu/allasok/kulso/573513) – Germany · **66**
+- [Regional Sales Manager Hunter (m/w/d)](https://haszno.com/hu/allasok/kulso/573499) – Germany · **66**
+- [Regional Sales Manager Value Added Services (m/w/d)](https://haszno.com/hu/allasok/kulso/573420) – Germany · **66**
 
 ## nexmart GmbH &amp; Co. KG (1)
 
