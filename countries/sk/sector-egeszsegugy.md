@@ -1,8 +1,12 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-242 open jobs · 163 companies · Haszno Score 70/100
+243 open jobs · 164 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Sestra ADOS Svetlo nádeje, n.o.](https://haszno.com/hu/allasok/kulso/752487) – SVETLO NÁDEJE n. o. – Bratislavský kraj · **69** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (2)
 
@@ -534,9 +538,9 @@ Haszno Score: **62**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Vedúci/a školského podporného tímu – špeciálny pedagóg / psychológ m/ž](https://haszno.com/hu/allasok/kulso/545058) – Trnava · **71**
+- [Vedúci/a školského podporného tímu – špeciálny pedagóg / psychológ m/ž](https://haszno.com/hu/allasok/kulso/545058) – Trnava · **73**
 
 ## Mazreku Medical s. r. o. (1)
 
@@ -929,6 +933,12 @@ Haszno Score: **70**/100
 Haszno Score: **59**/100
 
 - [Hľadáme dentálnu hygieničku, ktorá sa nebojí zubného kameňa viac ako pondelkového rána](https://haszno.com/hu/allasok/kulso/633299) – Malinovského 24, Nové Mesto nad Váhom · **59**
+
+## SVETLO NÁDEJE n. o. (1)
+
+Haszno Score: **69**/100
+
+- [Sestra ADOS Svetlo nádeje, n.o.](https://haszno.com/hu/allasok/kulso/752487) – Bratislavský kraj · **69** · 🆕
 
 ## SYNERGIE (1)
 

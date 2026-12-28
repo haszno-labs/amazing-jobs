@@ -1,15 +1,14 @@
 # Netherlands – Hollandia
 
-176 open jobs · 65 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+176 open jobs · 65 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [AI &amp; Automation Engineer - PLC Banen](https://haszno.com/hu/allasok/kulso/745506) – Jobster – Eindhoven, North Brabant, Netherlands · **74** · 🆕
 - [Automation Engineer RPA &amp; AI - PLC Banen](https://haszno.com/hu/allasok/kulso/745505) – Jobster – Utrecht, Netherlands · **74** · 🆕
 - [Junior Engineer next-generation Customer Solutions](https://haszno.com/hu/allasok/kulso/740345) – Deloitte – Amsterdam, North Holland, Netherlands · remote · **80** · 🆕
-- [Strategic Account Executive Netherlands](https://haszno.com/hu/allasok/kulso/737156) – GitLab – Netherlands · remote · **81** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -178,7 +177,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Strategic Account Executive Netherlands](https://haszno.com/hu/allasok/kulso/737156) – Netherlands · remote · **81** · 🆕
+- [Strategic Account Executive Netherlands](https://haszno.com/hu/allasok/kulso/737156) – Netherlands · remote · **81**
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **83**
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/598419) – Netherlands · **75**
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **79**
@@ -191,7 +190,7 @@ Haszno Score: **77**/100
 
 - [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Netherlands · remote · **80**
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **78**
-- [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Netherlands · **72**
+- [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/582857) – Netherlands · **70**
 - [Manager, Solutions Engineering \| NorBen \| Remote](https://haszno.com/hu/allasok/kulso/516721) – Netherlands · remote · **78**
 
 ## Heineken (1)

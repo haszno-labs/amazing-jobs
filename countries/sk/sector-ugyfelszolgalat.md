@@ -121,15 +121,15 @@ Haszno Score: **81**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Customer Support Specialist s nemeckým jazykom - Prešov (m/f)](https://haszno.com/hu/allasok/kulso/545611) – Prešov · **73**
+- [Customer Support Specialist s nemeckým jazykom - Prešov (m/f)](https://haszno.com/hu/allasok/kulso/545611) – Prešov · **75**
 
 ## NATEK SLOVAKIA, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **83**/100
 
-- [Team Manager – Customer Success Manager](https://haszno.com/hu/allasok/kulso/587963) – Košice · **79**
+- [Team Manager – Customer Success Manager](https://haszno.com/hu/allasok/kulso/587963) – Košice · **83**
 
 ## Netzon Slovakia s. r. o. (5)
 
@@ -143,9 +143,9 @@ Haszno Score: **76**/100
 
 ## O2 Slovakia, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Manažér/ka internej komunikácie, sponzoringu a CSR](https://haszno.com/hu/allasok/kulso/566453) – Bratislavský kraj · **70**
+- [Manažér/ka internej komunikácie, sponzoringu a CSR](https://haszno.com/hu/allasok/kulso/566453) – Bratislavský kraj · **72**
 
 ## Persona Grata HR s.r.o. (1)
 

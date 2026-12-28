@@ -49,9 +49,9 @@ Haszno Score: **64**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [zz\_Kuchár](https://haszno.com/hu/allasok/kulso/566005) – Lozorno - Malacky Slovensko, Lozorno · **75**
+- [zz\_Kuchár](https://haszno.com/hu/allasok/kulso/566005) – Lozorno - Malacky Slovensko, Lozorno · **77**
 
 ## Jobteq Solutions, s.r.o. (1)
 
@@ -61,10 +61,10 @@ Haszno Score: **68**/100
 
 ## Manuvia, a. s. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Facility &amp; Infrastructure Coordinator (m/ž)](https://haszno.com/hu/allasok/kulso/615956) – Lozorno · **76**
-- [Manufacturing Engineer m/ž](https://haszno.com/hu/allasok/kulso/545208) – Lozorno · **73**
+- [Facility &amp; Infrastructure Coordinator (m/ž)](https://haszno.com/hu/allasok/kulso/615956) – Lozorno · **78**
+- [Manufacturing Engineer m/ž](https://haszno.com/hu/allasok/kulso/545208) – Lozorno · **75**
 
 ## MUZIKER a.s. (1)
 

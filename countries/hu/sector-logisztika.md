@@ -1199,9 +1199,9 @@ Haszno Score: **67**/100
 
 ## Rohlik Group (6)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
-- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/577417) – Budapest HQ · remote · **87**
+- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/577417) – Budapest HQ · remote · **85**
 - [Automation Specialist](https://haszno.com/hu/allasok/kulso/577415) – Biatorbagy FC · **83**
 - [Műszakvezető Logisztika Jászberényi út](https://haszno.com/hu/allasok/kulso/577414) – Budapest FC · **90**
 - [Inbound Operations Manager](https://haszno.com/hu/allasok/kulso/577413) – Budapest FC · **82**

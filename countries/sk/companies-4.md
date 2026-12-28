@@ -6,6 +6,99 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4** · [5](companies-5.md)
 
+## SANLUX s. r. o. (1)
+
+Haszno Score: **60**/100
+
+- [Asistentka predaja s produktami pre zdravý životný štýl v OC Eurovea plný úväzok](https://haszno.com/hu/allasok/kulso/592064) – Pribinova 8, Bratislava · **60**
+
+## SANTE beauty and body s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Kozmetička / kozmetik pre tvárové a telové prístrojové ošetrenia \| SANTE beauty and body](https://haszno.com/hu/allasok/kulso/567148) – Ďumbierska 3, Bratislava · **74**
+
+## SAP (1)
+
+Haszno Score: **75**/100
+
+- [Senior Domain Advisor – Cloud Architecture for RISE with SAP and Business Data Cloud (Middle and Eastern Europe)](https://haszno.com/hu/allasok/kulso/586376) – Bratislava · **75**
+
+## SAPIENTIA, s.r.o. (2)
+
+Haszno Score: **79**/100
+
+- [Upratovačka zdravotníckeho zariadenia](https://haszno.com/hu/allasok/kulso/566167) – Bratislava · **80**
+- [Hľadáme Social Media &amp; Content Špecialistu](https://haszno.com/hu/allasok/kulso/566114) – Bratislava · **78**
+
+## SAPORI 2 s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Čašník/Čašníčka v najprestížnejšej talianskej reštaurácii DA ANDREA, Horský Park SAPORI 2 s.r.o.](https://haszno.com/hu/allasok/kulso/576362) – Majakovského 9, Bratislava · **72**
+
+## Saporis, s. r. o. (2)
+
+Haszno Score: **69**/100
+
+- [Čašník/Čašníčka/Barman/Barmanka v novootvorenej reštaurácii TULUM](https://haszno.com/hu/allasok/kulso/585718) – Mierové námestie 1, Galanta · **69**
+- [Kuchár/Kuchárka do novootvorenej reštaurácie TULUM](https://haszno.com/hu/allasok/kulso/585717) – Mierové námestie, Galanta · **69**
+
+## Sapphire Dental Clinic s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Zdravotná sestra/Zubný asistent](https://haszno.com/hu/allasok/kulso/595095) – Bratislava · **70**
+
+## SARA J. PIEŚCIŃSKI H. PIEŚCIŃSKA SPÓŁKA KOMANDYTOWA (1)
+
+Haszno Score: **65**/100
+
+- [Country Sales Manager](https://haszno.com/hu/allasok/kulso/557626) – Slovakia · **65**
+
+## SASI group, s. r. o. (1)
+
+Haszno Score: **62**/100
+
+- [Vodič Bolt – firemné auto, výplata každý týždeň, nonstop podpora](https://haszno.com/hu/allasok/kulso/592640) – Prievidza · **62**
+
+## Sassalbo SK, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Administratívny pracovník/čka](https://haszno.com/hu/allasok/kulso/579219) – Na Hlinách 1, Nová Dubnica · **72**
+
+## SATUR TRAVEL a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Produktový/á manažér/ka - pomôž našim zákazníkom zo zahraničia objaviť Slovensko!](https://haszno.com/hu/allasok/kulso/580658) – Bratislava · **79**
+
+## SAVYZA, s. r. o. (5)
+
+Haszno Score: **71**/100
+
+- [9,70€ – 10,50€hod. \| Hľadáme šikovných ľudí na dlhodobú spoluprácu! Nástup v Januári !](https://haszno.com/hu/allasok/kulso/574784) – Bánovce nad Bebravou · **65**
+- [Výroba káblových zväzkov 11€ - 11,50€ Len v ranných a poobedných hodinách !](https://haszno.com/hu/allasok/kulso/557059) – Nová Dubnica · **72**
+- [Projekt pre SZČO striekač želkotu 12,50€ - 13€ na hodinu](https://haszno.com/hu/allasok/kulso/557052) – Dubnica nad Váhom · **74**
+- [Projekt pre SZČO Odformovač / Dokončovač 12,50€ - 13€ na hodinu](https://haszno.com/hu/allasok/kulso/557047) – Dubnica nad Váhom · **74**
+- [Hľadáme šikovných SZČO na extrúziu plastových komponentov ! 12€ - 12,50€ na hodinu](https://haszno.com/hu/allasok/kulso/557044) – Okres Piešťany · **72**
+
+## SCANIA SLOVAKIA s.r.o. (4)
+
+Haszno Score: **80**/100
+
+- [Autolakovník / Autolakovníčka Scania](https://haszno.com/hu/allasok/kulso/609017) – Diaľničná cesta, Senec · **80**
+- [Správca / Správkyňa budov a vozového parku](https://haszno.com/hu/allasok/kulso/581753) – Diaľničná cesta, Senec · **77**
+- [Assistance Center Coordinator - Polish team (Scania Senec)](https://haszno.com/hu/allasok/kulso/565794) – Senec · **82**
+- [Automechanik / Automechanička Scania – Budča](https://haszno.com/hu/allasok/kulso/557286) – Budča · **80**
+
+## Scanpoint Slovakia s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Senior Software Engineer / Engineerin – Applied AI &amp; Intelligent Document Processing](https://haszno.com/hu/allasok/kulso/549332) – Tehelná, Nitra · **75**
+
 ## SCARIS s.r. o. (2)
 
 Haszno Score: **67**/100
@@ -1704,11 +1797,12 @@ Haszno Score: **70**/100
 - [IT Field Support Technician](https://haszno.com/hu/allasok/kulso/556042) – Karadžičova, Bratislava · **72**
 - [Credit &amp; Collections Specialist](https://haszno.com/hu/allasok/kulso/555723) – Karadžičova, Bratislava · **69**
 
-## SPINEA, s.r.o. (1)
+## SPINEA, s.r.o. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **75**/100
 
-- [Zmenový majster/ zmenová majsterka](https://haszno.com/hu/allasok/kulso/609211) – SPINEA by TIMKEN, Ku Magašu, Haniska · **65**
+- [Operátor/Zoraďovač / ka CNC strojov (sústruh, fréza, brúska )](https://haszno.com/hu/allasok/kulso/752488) – SPINEA by TIMKEN, Ku Magašu, Prešov · **82** · 🆕
+- [Zmenový majster/ zmenová majsterka](https://haszno.com/hu/allasok/kulso/609211) – SPINEA by TIMKEN, Ku Magašu, Haniska · **68**
 
 ## Spineo clin. s. r. o. (1)
 
@@ -2650,6 +2744,12 @@ Haszno Score: **68**/100
 Haszno Score: **66**/100
 
 - [Sociálny pracovník / Sociálna pracovníčka](https://haszno.com/hu/allasok/kulso/582426) – Košice · **66**
+
+## SVETLO NÁDEJE n. o. (1)
+
+Haszno Score: **69**/100
+
+- [Sestra ADOS Svetlo nádeje, n.o.](https://haszno.com/hu/allasok/kulso/752487) – Bratislavský kraj · **69** · 🆕
 
 ## ŠVPS SR (1)
 
@@ -3787,6 +3887,12 @@ Haszno Score: **73**/100
 - [Tesár, Pomocník, Betonár](https://haszno.com/hu/allasok/kulso/592597) – Banskobystrický kraj, Prešovský kraj · **71**
 - [Čašník /Čašníčka](https://haszno.com/hu/allasok/kulso/578927) – Giraltovce · **75**
 
+## TODATI s. r. o. (1)
+
+Haszno Score: **61**/100
+
+- [Realitný maklér \| Realitná maklérka - aj začiatočník](https://haszno.com/hu/allasok/kulso/752479) – Ševčenkova 34, Petržalka, Bratislava · **61** · 🆕
+
 ## TODEA, s. r. o. (1)
 
 Haszno Score: **66**/100
@@ -3968,73 +4074,74 @@ Haszno Score: **71**/100
 
 - [Legal Operations Associate, Summary Team (Remote)](https://haszno.com/hu/allasok/kulso/575114) – Remote work · **71**
 
-## TRANSFER \| Personálna agentúra (63)
+## TRANSFER \| Personálna agentúra (64)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Práca na január a február v okolí Trnavy \|1000 €, bonusy a doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/633285) – Trnava · **74**
-- [1 350 € + 13. plat + bonusy! Práca v automobilovej výrobe v Dolnom Kubíne – vhodná aj pre absolventov!](https://haszno.com/hu/allasok/kulso/633284) – Dolný Kubín · **72**
-- [Obsluha robotizovanej zváracej linky (m/ž) – spolupráca na živnosť](https://haszno.com/hu/allasok/kulso/608470) – Sabinov · **74**
-- [Práca na oddelení lakovne – spolupráca na živnosť. Dlhodobé zákazky.](https://haszno.com/hu/allasok/kulso/608465) – Poprad · **74**
-- [Presnosť, technológie a stabilita – operátor výroby vo Vrbovom\|1350 eur + iné benefity](https://haszno.com/hu/allasok/kulso/607502) – Piešťany · **74**
-- [Ponúkame prácu v Piešťanoch v čistej, modernej výrobe, doprava z okolia zabezpečená, zálohy ako bonus ! ! !](https://haszno.com/hu/allasok/kulso/595194) – Piešťany · **58**
-- [Naštartuj svoju kariéru v CNC výrobe! Práca pri Prešove – mzda až 1 650 € mesačne!](https://haszno.com/hu/allasok/kulso/595188) – Prešov · **62**
-- [Recruiter/Recruiterka - Košice.](https://haszno.com/hu/allasok/kulso/595042) – Košice · **62**
-- [Staňte sa súčasťou stabilnej spoločnosti pri Nitre! Hľadáme surovinára – doprava zdarma a práca na približne 6 mesiacov (zastupovanie počas PN).](https://haszno.com/hu/allasok/kulso/595023) – Topoľčany · **60**
-- [Práca v Dolnom Kubíne\: Operátor/ka výroby, mzda 1350 + dochádzkový bonus 100 € ...](https://haszno.com/hu/allasok/kulso/595019) – Dolný Kubín · **58**
-- [Срочно! Оператор на производство пластиковых деталей в Нитре с зарплатой до 1320 евро/месяц, жилье и развозка обеспечены!](https://haszno.com/hu/allasok/kulso/594972) – Nitra · **62**
-- [Operátor/ka vo výrobe plastových dielov v Nitre, mzda až 1320 € brutto a doprava zdarma! Zabezpečené ubytovanie!](https://haszno.com/hu/allasok/kulso/594956) – Nitra · **60**
-- [Hľadáme elektroúdržbára/ku \| Mzda až 1 645 € + atraktívne benefity \| Košice](https://haszno.com/hu/allasok/kulso/594902) – Košický kraj · **62**
-- [Montážne práce vo výrobe v blízkosti Prešova - práca na 2 zmeny. Dochádzkový bonus 100 € netto.](https://haszno.com/hu/allasok/kulso/594803) – Prešov · **60**
-- [Nastúp do výroby vo Vrbovom! Plat 1 350 €, bonusy a výhodné stravovanie !](https://haszno.com/hu/allasok/kulso/592784) – Piešťany · **65**
-- [Operátor / operátorka výroby \| Košice \| Mzda až 1 400€](https://haszno.com/hu/allasok/kulso/592751) – Košický kraj · **65**
-- [Práca na retraku v Senci na jednu zmenu – 1 500 €, týždenné zálohy + doprava z okolia!](https://haszno.com/hu/allasok/kulso/592634) – Senec · **65**
-- [Práca so sladkosťami na jednu/dve zmeny ! Doprava TT GA SA zabezpečená + \*\*pravidelné zálohy\*\*](https://haszno.com/hu/allasok/kulso/592396) – Sereď · **65**
-- [Nastúp na pomocné práce vo výrobe a balení – výkonnostné prémie až 14 %\| Trnava](https://haszno.com/hu/allasok/kulso/592287) – Trnava · **63**
-- [Strojárska výroba pri Prešove – CNC, sústruh, fréza, brúska \| 8/12-hodinové zmeny \| Vhodné aj pre absolventov](https://haszno.com/hu/allasok/kulso/590447) – Prešov · **71**
-- [Práca na 3 zmeny v Piešťanoch v elektro výrobe, doprava z okolia zabezpečená, možnosť záloh !](https://haszno.com/hu/allasok/kulso/588479) – Piešťany · **67**
-- [Hľadáme Retrakára do Senca! Mzda 1 500 € + Bonusy a týždenné zálohy](https://haszno.com/hu/allasok/kulso/588427) – Galanta · **69**
-- [Оператор/ка виробництва, співбесіди та наступи кожень тиждень. Проживання та довіз надаємо !](https://haszno.com/hu/allasok/kulso/588411) – Nitra · **71**
-- [Pracuj ako operátor/ka výroby na 3 zmeny v blízkosti Nitry! Zabezpečená firemná doprava alebo ubytovanie zabezpečené!](https://haszno.com/hu/allasok/kulso/588240) – Nitra · **71**
-- [Operátor/ka výroby – výroba a balenie koreninových zmesí v blízkosti Popradu.](https://haszno.com/hu/allasok/kulso/587855) – Kežmarok · **65**
-- [Hľadáme operátora/operátorku do výroby – zabezpečená doprava aj ubytovanie so mzdou až 1250 €](https://haszno.com/hu/allasok/kulso/587173) – Nitra · **71**
-- [Zváračské práce v strojárskej výrobe \| Od 02/2027 \| Ubytovanie zabezpečené](https://haszno.com/hu/allasok/kulso/585659) – Poprad · **69**
-- [Zámočníctvo – strojárska výroba \| atraktívna odmena a zabezpečené ubytovanie](https://haszno.com/hu/allasok/kulso/585624) – Prešov · **67**
-- [Pracuj vo Vrbovom a jedz za 0,50 €! Mzda 1 350 € + 13. a 14. plat!](https://haszno.com/hu/allasok/kulso/585619) – Piešťany · **69**
-- [Chceš stabilnú prácu a peniaze navyše? Operátor výroby – mzda 1 150 € + bonusy!](https://haszno.com/hu/allasok/kulso/585432) – Piešťany · **67**
-- [Rozširujeme tím operátorov výroby v stabilnej spoločnosti v Nitre so mzdou až 1550eur](https://haszno.com/hu/allasok/kulso/585280) – Nitra · **71**
-- [Rozširujeme tím skladníkov v stabilnej spoločnosti v Nitre](https://haszno.com/hu/allasok/kulso/585277) – Nitra · **71**
-- [Водій/ка NZV (категорія C) – зарплата від 1570 € брутто + житло надаємо та безкоштовний довіз \| Nitra](https://haszno.com/hu/allasok/kulso/585189) – Nitra · **71**
-- [CNC špecialista (m/ž) – Fanuc \| Kusová výroba \| Trnava \| Ubytovanie](https://haszno.com/hu/allasok/kulso/585101) – Trnava · **71**
-- [Hľadáme šikovných operátorov a operátorky do strojárskej výroby v Nitre! Mzda až 1 550 €!](https://haszno.com/hu/allasok/kulso/585094) – Nitra · **69**
-- [Výroba, ktorá sa oplatí! Operátor/ka výroby vo Vrbovom – plat 1 350 € + zabezpečená doprava z okolia a ďalšie výhody.](https://haszno.com/hu/allasok/kulso/582269) – Piešťany · **69**
-- [Zámočnícke práce \| Nemecko \| Atraktívna odmena \| Ubytovanie zadarmo \| Spolupráca ihneď](https://haszno.com/hu/allasok/kulso/582256) – Košický kraj · **69**
-- [Poď pracovať do skladu v PN na dve zmeny, VZV výhodou, doprava z okolia zabezpečená ! !](https://haszno.com/hu/allasok/kulso/581903) – Piešťany · **69**
-- [Zváračské práce v kovovýrobe\| Dlhodobá spolupráca \| Ubytovanie zabezpečené](https://haszno.com/hu/allasok/kulso/579272) – Košice · **58**
-- [Spolupráca na živnosť - zvárač 135 (m/ž) \|Východné Slovensko\| Možnosť ubytovania](https://haszno.com/hu/allasok/kulso/579152) – Prešov · **67**
-- [Inžinier procesnej kvality (m/ž) \| Kechnec \| Mzda od 1 800 €](https://haszno.com/hu/allasok/kulso/579026) – Košický kraj · **71**
-- [Nová práca v Dolnom Kubíne! 1 350 €, 13. plat a príspevok na dopravu](https://haszno.com/hu/allasok/kulso/576785) – Turany · **63**
-- [Výroba, ktorá sa oplatí! Mzda 1 350 € + dochádzkový bonus 100 € + 13. plat!](https://haszno.com/hu/allasok/kulso/576777) – Tvrdošín · **67**
-- [Tri zmeny, férová mzda a benefity navyše! Hľadáme operátora/ operátorku vo výrobe do Dolného Kubína.](https://haszno.com/hu/allasok/kulso/576752) – Ružomberok · **67**
-- [Práca, kde ťa odmenia v Piešťanoch! 1 350 € + bonusy + 13. a 14. plat!](https://haszno.com/hu/allasok/kulso/576677) – Piešťany · **69**
-- [Hľadáme šikovných pracovníkov do výroby v Cíferi – mzda 1 000 € + bonusy!](https://haszno.com/hu/allasok/kulso/576645) – Trnava · **67**
-- [Práca pre šikovných pracovníkov / pracovníčky do výroby. Obsluha miešacích a zásobovacích zariadení. Pravidelné zálohy.](https://haszno.com/hu/allasok/kulso/576544) – Poprad · **69**
-- [Nastavovač vstrekolisov v Prešove](https://haszno.com/hu/allasok/kulso/575084) – Prešov · **69**
-- [Nastúp na sezónne obdobie na pomocné práce vo výrobe a balení – výkonnostné prémie až 14 %\| Trnava](https://haszno.com/hu/allasok/kulso/567196) – Trnava · **67**
-- [Operátor/ka CNC strojov v Prešove – mzda až 1 650 € mesačne!](https://haszno.com/hu/allasok/kulso/557754) – Košice · **71**
-- [Production Operator in Film Manufacturing \| 3 Shifts \| €1,200–€1,600](https://haszno.com/hu/allasok/kulso/557638) – District Žilina · **77**
-- [Nový rok – nová práca! Strojárska výroba pri Prešove \| CNC, sústruh, fréza, brúska \| Aj pre absolventov](https://haszno.com/hu/allasok/kulso/557276) – Hanušovce nad Topľou · **74**
-- [Práca v automotive – zarob až 1 350 € a získaj extra bonusy!](https://haszno.com/hu/allasok/kulso/557051) – Dolný Kubín · **70**
-- [Hľadáme precíznych operátorov/operátorky! Bonusy, 13. a 14. plat a strava za 0,50 €](https://haszno.com/hu/allasok/kulso/556919) – Piešťany · **72**
-- [Rovnanie kovov \| Stabilná spolupráca \| Možnosť ubytovania\| Fakturácia od 2 600 €](https://haszno.com/hu/allasok/kulso/555335) – Spišská Nová Ves · **67**
-- [Práca v zásobovaní výroby v Nitre, mzda až 1570 €! Zabezpečené ubytovanie. Doprava zdarma!](https://haszno.com/hu/allasok/kulso/554640) – Nitra · **74**
-- [Оператор на производство пластиковых деталей в Нитре с зарплатой до 1320 евро/месяц, жилье и развозка обеспечены! Собеседование 5 января!](https://haszno.com/hu/allasok/kulso/547690) – Чаб, Nitra · **74**
-- [Operátor/ka vo výrobe plastových dielov v Nitre, mzda až 1320 € brutto a doprava zdarma! Zabezpečené ubytovanie! Pohovor 7 januára!](https://haszno.com/hu/allasok/kulso/547524) – Nitra · **72**
-- [Работник снабжения производственной линии в Нитре! Зарплата до 1570 €, довоз бесплатно, жилье предоставляется!](https://haszno.com/hu/allasok/kulso/547520) – Nitra · **74**
-- [Poď si na pár týždňov privyrobiť do skladu so sladkosťami v Seredi, doprava TT GA SA zabezpečená ! !](https://haszno.com/hu/allasok/kulso/547325) – Sereď · **72**
-- [Voľné pozície pre operátorov/operátorky výroby v Seredi na 3 zmeny, doprava TT GA SA ! !](https://haszno.com/hu/allasok/kulso/547319) – Trnava · **70**
-- [Hľadáme pomocného pracovníka na január a február do Cífera\|+ Benefity](https://haszno.com/hu/allasok/kulso/547314) – Trnava · **70**
-- [Práca v elektro výrobe v okolí Piešťan, zabezpečená doprava z okolia + iné benefity\|1350 eur](https://haszno.com/hu/allasok/kulso/545979) – Piešťany · **72**
+- [Hľádáme práve teba! Skladaj, bal – sezónna práca, na dve zmeny v Seredi\| Doprava zabezpečená!!](https://haszno.com/hu/allasok/kulso/752469) – Sereď · **66** · 🆕
+- [Práca na január a február v okolí Trnavy \|1000 €, bonusy a doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/633285) – Trnava · **76**
+- [1 350 € + 13. plat + bonusy! Práca v automobilovej výrobe v Dolnom Kubíne – vhodná aj pre absolventov!](https://haszno.com/hu/allasok/kulso/633284) – Dolný Kubín · **74**
+- [Obsluha robotizovanej zváracej linky (m/ž) – spolupráca na živnosť](https://haszno.com/hu/allasok/kulso/608470) – Sabinov · **76**
+- [Práca na oddelení lakovne – spolupráca na živnosť. Dlhodobé zákazky.](https://haszno.com/hu/allasok/kulso/608465) – Poprad · **76**
+- [Presnosť, technológie a stabilita – operátor výroby vo Vrbovom\|1350 eur + iné benefity](https://haszno.com/hu/allasok/kulso/607502) – Piešťany · **76**
+- [Ponúkame prácu v Piešťanoch v čistej, modernej výrobe, doprava z okolia zabezpečená, zálohy ako bonus ! ! !](https://haszno.com/hu/allasok/kulso/595194) – Piešťany · **60**
+- [Naštartuj svoju kariéru v CNC výrobe! Práca pri Prešove – mzda až 1 650 € mesačne!](https://haszno.com/hu/allasok/kulso/595188) – Prešov · **64**
+- [Recruiter/Recruiterka - Košice.](https://haszno.com/hu/allasok/kulso/595042) – Košice · **64**
+- [Staňte sa súčasťou stabilnej spoločnosti pri Nitre! Hľadáme surovinára – doprava zdarma a práca na približne 6 mesiacov (zastupovanie počas PN).](https://haszno.com/hu/allasok/kulso/595023) – Topoľčany · **62**
+- [Práca v Dolnom Kubíne\: Operátor/ka výroby, mzda 1350 + dochádzkový bonus 100 € ...](https://haszno.com/hu/allasok/kulso/595019) – Dolný Kubín · **60**
+- [Срочно! Оператор на производство пластиковых деталей в Нитре с зарплатой до 1320 евро/месяц, жилье и развозка обеспечены!](https://haszno.com/hu/allasok/kulso/594972) – Nitra · **64**
+- [Operátor/ka vo výrobe plastových dielov v Nitre, mzda až 1320 € brutto a doprava zdarma! Zabezpečené ubytovanie!](https://haszno.com/hu/allasok/kulso/594956) – Nitra · **62**
+- [Hľadáme elektroúdržbára/ku \| Mzda až 1 645 € + atraktívne benefity \| Košice](https://haszno.com/hu/allasok/kulso/594902) – Košický kraj · **64**
+- [Montážne práce vo výrobe v blízkosti Prešova - práca na 2 zmeny. Dochádzkový bonus 100 € netto.](https://haszno.com/hu/allasok/kulso/594803) – Prešov · **62**
+- [Nastúp do výroby vo Vrbovom! Plat 1 350 €, bonusy a výhodné stravovanie !](https://haszno.com/hu/allasok/kulso/592784) – Piešťany · **67**
+- [Operátor / operátorka výroby \| Košice \| Mzda až 1 400€](https://haszno.com/hu/allasok/kulso/592751) – Košický kraj · **67**
+- [Práca na retraku v Senci na jednu zmenu – 1 500 €, týždenné zálohy + doprava z okolia!](https://haszno.com/hu/allasok/kulso/592634) – Senec · **67**
+- [Práca so sladkosťami na jednu/dve zmeny ! Doprava TT GA SA zabezpečená + \*\*pravidelné zálohy\*\*](https://haszno.com/hu/allasok/kulso/592396) – Sereď · **67**
+- [Nastúp na pomocné práce vo výrobe a balení – výkonnostné prémie až 14 %\| Trnava](https://haszno.com/hu/allasok/kulso/592287) – Trnava · **65**
+- [Strojárska výroba pri Prešove – CNC, sústruh, fréza, brúska \| 8/12-hodinové zmeny \| Vhodné aj pre absolventov](https://haszno.com/hu/allasok/kulso/590447) – Prešov · **73**
+- [Práca na 3 zmeny v Piešťanoch v elektro výrobe, doprava z okolia zabezpečená, možnosť záloh !](https://haszno.com/hu/allasok/kulso/588479) – Piešťany · **69**
+- [Hľadáme Retrakára do Senca! Mzda 1 500 € + Bonusy a týždenné zálohy](https://haszno.com/hu/allasok/kulso/588427) – Galanta · **71**
+- [Оператор/ка виробництва, співбесіди та наступи кожень тиждень. Проживання та довіз надаємо !](https://haszno.com/hu/allasok/kulso/588411) – Nitra · **73**
+- [Pracuj ako operátor/ka výroby na 3 zmeny v blízkosti Nitry! Zabezpečená firemná doprava alebo ubytovanie zabezpečené!](https://haszno.com/hu/allasok/kulso/588240) – Nitra · **73**
+- [Operátor/ka výroby – výroba a balenie koreninových zmesí v blízkosti Popradu.](https://haszno.com/hu/allasok/kulso/587855) – Kežmarok · **67**
+- [Hľadáme operátora/operátorku do výroby – zabezpečená doprava aj ubytovanie so mzdou až 1250 €](https://haszno.com/hu/allasok/kulso/587173) – Nitra · **73**
+- [Zváračské práce v strojárskej výrobe \| Od 02/2027 \| Ubytovanie zabezpečené](https://haszno.com/hu/allasok/kulso/585659) – Poprad · **71**
+- [Zámočníctvo – strojárska výroba \| atraktívna odmena a zabezpečené ubytovanie](https://haszno.com/hu/allasok/kulso/585624) – Prešov · **69**
+- [Pracuj vo Vrbovom a jedz za 0,50 €! Mzda 1 350 € + 13. a 14. plat!](https://haszno.com/hu/allasok/kulso/585619) – Piešťany · **71**
+- [Chceš stabilnú prácu a peniaze navyše? Operátor výroby – mzda 1 150 € + bonusy!](https://haszno.com/hu/allasok/kulso/585432) – Piešťany · **69**
+- [Rozširujeme tím operátorov výroby v stabilnej spoločnosti v Nitre so mzdou až 1550eur](https://haszno.com/hu/allasok/kulso/585280) – Nitra · **73**
+- [Rozširujeme tím skladníkov v stabilnej spoločnosti v Nitre](https://haszno.com/hu/allasok/kulso/585277) – Nitra · **73**
+- [Водій/ка NZV (категорія C) – зарплата від 1570 € брутто + житло надаємо та безкоштовний довіз \| Nitra](https://haszno.com/hu/allasok/kulso/585189) – Nitra · **73**
+- [CNC špecialista (m/ž) – Fanuc \| Kusová výroba \| Trnava \| Ubytovanie](https://haszno.com/hu/allasok/kulso/585101) – Trnava · **73**
+- [Hľadáme šikovných operátorov a operátorky do strojárskej výroby v Nitre! Mzda až 1 550 €!](https://haszno.com/hu/allasok/kulso/585094) – Nitra · **71**
+- [Výroba, ktorá sa oplatí! Operátor/ka výroby vo Vrbovom – plat 1 350 € + zabezpečená doprava z okolia a ďalšie výhody.](https://haszno.com/hu/allasok/kulso/582269) – Piešťany · **71**
+- [Zámočnícke práce \| Nemecko \| Atraktívna odmena \| Ubytovanie zadarmo \| Spolupráca ihneď](https://haszno.com/hu/allasok/kulso/582256) – Košický kraj · **71**
+- [Poď pracovať do skladu v PN na dve zmeny, VZV výhodou, doprava z okolia zabezpečená ! !](https://haszno.com/hu/allasok/kulso/581903) – Piešťany · **71**
+- [Zváračské práce v kovovýrobe\| Dlhodobá spolupráca \| Ubytovanie zabezpečené](https://haszno.com/hu/allasok/kulso/579272) – Košice · **60**
+- [Spolupráca na živnosť - zvárač 135 (m/ž) \|Východné Slovensko\| Možnosť ubytovania](https://haszno.com/hu/allasok/kulso/579152) – Prešov · **69**
+- [Inžinier procesnej kvality (m/ž) \| Kechnec \| Mzda od 1 800 €](https://haszno.com/hu/allasok/kulso/579026) – Košický kraj · **73**
+- [Nová práca v Dolnom Kubíne! 1 350 €, 13. plat a príspevok na dopravu](https://haszno.com/hu/allasok/kulso/576785) – Turany · **65**
+- [Výroba, ktorá sa oplatí! Mzda 1 350 € + dochádzkový bonus 100 € + 13. plat!](https://haszno.com/hu/allasok/kulso/576777) – Tvrdošín · **69**
+- [Tri zmeny, férová mzda a benefity navyše! Hľadáme operátora/ operátorku vo výrobe do Dolného Kubína.](https://haszno.com/hu/allasok/kulso/576752) – Ružomberok · **69**
+- [Práca, kde ťa odmenia v Piešťanoch! 1 350 € + bonusy + 13. a 14. plat!](https://haszno.com/hu/allasok/kulso/576677) – Piešťany · **71**
+- [Hľadáme šikovných pracovníkov do výroby v Cíferi – mzda 1 000 € + bonusy!](https://haszno.com/hu/allasok/kulso/576645) – Trnava · **69**
+- [Práca pre šikovných pracovníkov / pracovníčky do výroby. Obsluha miešacích a zásobovacích zariadení. Pravidelné zálohy.](https://haszno.com/hu/allasok/kulso/576544) – Poprad · **71**
+- [Nastavovač vstrekolisov v Prešove](https://haszno.com/hu/allasok/kulso/575084) – Prešov · **71**
+- [Nastúp na sezónne obdobie na pomocné práce vo výrobe a balení – výkonnostné prémie až 14 %\| Trnava](https://haszno.com/hu/allasok/kulso/567196) – Trnava · **69**
+- [Operátor/ka CNC strojov v Prešove – mzda až 1 650 € mesačne!](https://haszno.com/hu/allasok/kulso/557754) – Košice · **73**
+- [Production Operator in Film Manufacturing \| 3 Shifts \| €1,200–€1,600](https://haszno.com/hu/allasok/kulso/557638) – District Žilina · **79**
+- [Nový rok – nová práca! Strojárska výroba pri Prešove \| CNC, sústruh, fréza, brúska \| Aj pre absolventov](https://haszno.com/hu/allasok/kulso/557276) – Hanušovce nad Topľou · **76**
+- [Práca v automotive – zarob až 1 350 € a získaj extra bonusy!](https://haszno.com/hu/allasok/kulso/557051) – Dolný Kubín · **72**
+- [Hľadáme precíznych operátorov/operátorky! Bonusy, 13. a 14. plat a strava za 0,50 €](https://haszno.com/hu/allasok/kulso/556919) – Piešťany · **74**
+- [Rovnanie kovov \| Stabilná spolupráca \| Možnosť ubytovania\| Fakturácia od 2 600 €](https://haszno.com/hu/allasok/kulso/555335) – Spišská Nová Ves · **69**
+- [Práca v zásobovaní výroby v Nitre, mzda až 1570 €! Zabezpečené ubytovanie. Doprava zdarma!](https://haszno.com/hu/allasok/kulso/554640) – Nitra · **76**
+- [Оператор на производство пластиковых деталей в Нитре с зарплатой до 1320 евро/месяц, жилье и развозка обеспечены! Собеседование 5 января!](https://haszno.com/hu/allasok/kulso/547690) – Чаб, Nitra · **76**
+- [Operátor/ka vo výrobe plastových dielov v Nitre, mzda až 1320 € brutto a doprava zdarma! Zabezpečené ubytovanie! Pohovor 7 januára!](https://haszno.com/hu/allasok/kulso/547524) – Nitra · **74**
+- [Работник снабжения производственной линии в Нитре! Зарплата до 1570 €, довоз бесплатно, жилье предоставляется!](https://haszno.com/hu/allasok/kulso/547520) – Nitra · **76**
+- [Poď si na pár týždňov privyrobiť do skladu so sladkosťami v Seredi, doprava TT GA SA zabezpečená ! !](https://haszno.com/hu/allasok/kulso/547325) – Sereď · **74**
+- [Voľné pozície pre operátorov/operátorky výroby v Seredi na 3 zmeny, doprava TT GA SA ! !](https://haszno.com/hu/allasok/kulso/547319) – Trnava · **72**
+- [Hľadáme pomocného pracovníka na január a február do Cífera\|+ Benefity](https://haszno.com/hu/allasok/kulso/547314) – Trnava · **72**
+- [Práca v elektro výrobe v okolí Piešťan, zabezpečená doprava z okolia + iné benefity\|1350 eur](https://haszno.com/hu/allasok/kulso/545979) – Piešťany · **74**
 
 ## Transparency International Slovensko (1)
 
@@ -6569,76 +6676,3 @@ Haszno Score: **79**/100
 - [Predajca / predajkyňa servisných služieb kľúčovým zákazníkom energetických systémov](https://haszno.com/hu/allasok/kulso/633283) – Slovakia · **74**
 - [Predajca / predajkyňa servisných služieb zn. Caterpillar - Banská Bystrica](https://haszno.com/hu/allasok/kulso/610859) – Bratislavský kraj, Banskobystrický kraj · **82**
 - [Technický komunikátor/-ka Caterpillar](https://haszno.com/hu/allasok/kulso/609018) – Zvolenská cesta 14605/50, Banská Bystrica · **80**
-
-## Zerrenpach s.r.o. (2)
-
-Haszno Score: **78**/100
-
-- [Kuchár,Kuchárka](https://haszno.com/hu/allasok/kulso/588316) – Látky · **75**
-- [Údržbár hotela /technik hotela](https://haszno.com/hu/allasok/kulso/548418) – Látky · **80**
-
-## ZF (13)
-
-Haszno Score: **67**/100
-
-- [Vedúci tímu logistiky (m/f/d)](https://haszno.com/hu/allasok/kulso/595343) – Levice · **64**
-- [Core Process Expert Assembly (m/f/d)](https://haszno.com/hu/allasok/kulso/595296) – Levice · **62**
-- [Technológ (m/f/d)](https://haszno.com/hu/allasok/kulso/594248) – Trnava · **67**
-- [Supervisor of Production (m/f/d)](https://haszno.com/hu/allasok/kulso/585748) – Levice · **71**
-- [ZF Lean Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/585747) – Levice · **73**
-- [Manipulant pre VO lisovňa (2-zmenná prevádzka) s nástupným bonusom 500 €](https://haszno.com/hu/allasok/kulso/585705) – Strojárenská 2, Trnava · **60**
-- [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/585621) – Levice · **75**
-- [Prevádzkový zámočník (m./ž.)](https://haszno.com/hu/allasok/kulso/579270) – Levice-Géňa · **67**
-- [Vedúci údržby (m./ž.)](https://haszno.com/hu/allasok/kulso/579260) – Levice-Géňa · **71**
-- [Obrábač kovov so skúsenosťami - s nástupným bonusom 1000 € (m.ž.](https://haszno.com/hu/allasok/kulso/566462) – Levice-Géňa · **60**
-- [Operátor logistiky - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566427) – Levice · **69**
-- [Obrábač kovov bez skúseností - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566421) – Levice · **69**
-- [Obrábač kovov bez skúseností - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566420) – Levice · **69**
-
-## ZF Active Safety Slovakia s.r.o. (6)
-
-Haszno Score: **82**/100
-
-- [Inžinier/ka kvality pre zákazníka](https://haszno.com/hu/allasok/kulso/582333) – Nové Mesto nad Váhom · **81**
-- [AME Engineer - Advanced Manufacturing engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/582329) – Nové Mesto nad Váhom · **79**
-- [Inžinier/ka automatizácie - PLC](https://haszno.com/hu/allasok/kulso/582313) – Nové Mesto nad Váhom · **81**
-- [Mechatronics AME Engineer - Software &amp; Automation Focused](https://haszno.com/hu/allasok/kulso/582217) – Nové Mesto nad Váhom · **81**
-- [Logistics Process Engineer specializing in SAP support for logistics processes](https://haszno.com/hu/allasok/kulso/574606) – Nové Mesto nad Váhom · **85**
-- [Supply Chain Engineer](https://haszno.com/hu/allasok/kulso/566245) – Nové Mesto nad Váhom · **82**
-
-## Zhong An Smart Technology s. r. o. (2)
-
-Haszno Score: **70**/100
-
-- [Senior inžinier montáže potrubných systémov](https://haszno.com/hu/allasok/kulso/587983) – Šurany · **73**
-- [Projektový manažér v stavebníctve](https://haszno.com/hu/allasok/kulso/550019) – Šurany · **67**
-
-## Zhongding Rubber-Plastic (Slovak) Co., s. r. o. (2)
-
-Haszno Score: **69**/100
-
-- [Administratívny/a asistent/ka na HR oddelení](https://haszno.com/hu/allasok/kulso/585085) – Sereď-Nový majer · **69**
-- [Laboratory Technician](https://haszno.com/hu/allasok/kulso/579019) – Nový majer 5116, Sereď-Nový majer · **69**
-
-## Zifix Group s. r. o. (1)
-
-Haszno Score: **58**/100
-
-- [Brigáda - čistenie vonkajších bazénov ( 8Eur/hod v čistom )](https://haszno.com/hu/allasok/kulso/594522) – Ráztocká 21, Liptovský Mikuláš · **58**
-
-## Žilinský samosprávny kraj (6)
-
-Haszno Score: **71**/100
-
-- [Riaditeľ/ka odboru informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/609054) – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **72**
-- [IT analytik/IT analytička pre ekonomické informačné systémy, odbor informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/609023) – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **72**
-- [IT analytik/ IT analytička pre digitálne riešenia, odbor informačných technológií, Úrad ŽSK](https://haszno.com/hu/allasok/kulso/584240) – Úrad Žilinského samosprávneho kraja, Komenského, Žilina · **72**
-- [Riaditeľ/riaditeľka Gymnázia Antona Bernoláka, Námestovo](https://haszno.com/hu/allasok/kulso/576767) – Ulica Mieru, Námestovo · **71**
-- [Riaditeľ/riaditeľka SOŠ polytechnickej, SOŠ obchodu a služieb, Obchodnej akadémie a Školy umeleckého priemyslu, Ružomberok](https://haszno.com/hu/allasok/kulso/576765) – Scota Viatora, Ružomberok · **71**
-- [Informátor/ - ka, zástup počas materskej a rodičovskej dovolenky, Úrad Žilinského samosprávneho kraja](https://haszno.com/hu/allasok/kulso/566458) – Komenského, Žilina · **69**
-
-## Zinc Euro, a.s. (1)
-
-Haszno Score: **74**/100
-
-- [Referent/referentka správy pohľadávok](https://haszno.com/hu/allasok/kulso/567315) – Karpatská 15, Poprad · **74**

@@ -1,6 +1,6 @@
 # Karlova Ves · Slovakia – Szlovákia
 
-35 open jobs · 25 companies · Haszno Score 69/100
+35 open jobs · 25 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,11 +32,11 @@ Haszno Score: **66**/100
 
 ## CVTI SR (3)
 
-Haszno Score: **70**/100
+Haszno Score: **74**/100
 
-- [Štatistik / Štatistička](https://haszno.com/hu/allasok/kulso/585526) – Staré Grunty, Karlova Ves · **67**
-- [Rezortný štatistik / rezortná štatistička](https://haszno.com/hu/allasok/kulso/585502) – Staré Grunty, Karlova Ves · **69**
-- [Zamestnanec / Zamestnankyňa registratúrneho strediska](https://haszno.com/hu/allasok/kulso/566317) – Staré Grunty, Karlova Ves · **74**
+- [Štatistik / Štatistička](https://haszno.com/hu/allasok/kulso/585526) – Staré Grunty, Karlova Ves · **71**
+- [Rezortný štatistik / rezortná štatistička](https://haszno.com/hu/allasok/kulso/585502) – Staré Grunty, Karlova Ves · **73**
+- [Zamestnanec / Zamestnankyňa registratúrneho strediska](https://haszno.com/hu/allasok/kulso/566317) – Staré Grunty, Karlova Ves · **78**
 
 ## DELTA med, spol. s r.o. (1)
 

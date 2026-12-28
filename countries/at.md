@@ -237,10 +237,10 @@ Haszno Score: **80**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Site Manager - Senior Project Manager / ka (strojársky priemysel)](https://haszno.com/hu/allasok/kulso/543542) – Rakúsko · **71**
-- [Stavbyvedúci-a / Construction Manager-ka (strojársky priemysel)](https://haszno.com/hu/allasok/kulso/543541) – Rakúsko · **71**
+- [Site Manager - Senior Project Manager / ka (strojársky priemysel)](https://haszno.com/hu/allasok/kulso/543542) – Rakúsko · **73**
+- [Stavbyvedúci-a / Construction Manager-ka (strojársky priemysel)](https://haszno.com/hu/allasok/kulso/543541) – Rakúsko · **73**
 
 ## MAPEI SK, s.r.o. (1)
 

@@ -103,9 +103,9 @@ Haszno Score: **73**/100
 
 ## Grow UP HR (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Software Engineer / Analytics Engineer](https://haszno.com/hu/allasok/kulso/582863) – Argentina · **65**
+- [Software Engineer / Analytics Engineer](https://haszno.com/hu/allasok/kulso/582863) – Argentina · **63**
 
 ## Grupo Ceta (2)
 

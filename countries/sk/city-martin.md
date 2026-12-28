@@ -163,9 +163,9 @@ Haszno Score: **65**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Strategický nákupca/Strategická nákupkyňa](https://haszno.com/hu/allasok/kulso/541448) – Martin · **74**
+- [Strategický nákupca/Strategická nákupkyňa](https://haszno.com/hu/allasok/kulso/541448) – Martin · **76**
 
 ## M-TEC, s.r.o. (1)
 

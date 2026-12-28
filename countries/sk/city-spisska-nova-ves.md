@@ -56,9 +56,9 @@ Haszno Score: **67**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Ovládaš vysokozdvižný vozík lepšie než svoje auto? Poď jazdiť do Popradu!](https://haszno.com/hu/allasok/kulso/548251) – Spišská Nová Ves · **78**
+- [Ovládaš vysokozdvižný vozík lepšie než svoje auto? Poď jazdiť do Popradu!](https://haszno.com/hu/allasok/kulso/548251) – Spišská Nová Ves · **80**
 
 ## KiK textil a Non-Food spol. s r. o. (1)
 
@@ -179,9 +179,9 @@ Haszno Score: **79**/100
 
 ## TRANSFER \| Personálna agentúra (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Rovnanie kovov \| Stabilná spolupráca \| Možnosť ubytovania\| Fakturácia od 2 600 €](https://haszno.com/hu/allasok/kulso/555335) – Spišská Nová Ves · **67**
+- [Rovnanie kovov \| Stabilná spolupráca \| Možnosť ubytovania\| Fakturácia od 2 600 €](https://haszno.com/hu/allasok/kulso/555335) – Spišská Nová Ves · **69**
 
 ## Unilabs Slovensko, s. r. o. (1)
 

@@ -60,9 +60,9 @@ Haszno Score: **77**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Ponúkame skvelú brigádu v Doľanoch. Týždenné vyplácanie.](https://haszno.com/hu/allasok/kulso/581863) – Pezinok · **65**
+- [Ponúkame skvelú brigádu v Doľanoch. Týždenné vyplácanie.](https://haszno.com/hu/allasok/kulso/581863) – Pezinok · **67**
 
 ## International Mobility Slovakia s. r. o. (1)
 
@@ -96,9 +96,9 @@ Haszno Score: **74**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Údržbár/ka strojov a zariadení](https://haszno.com/hu/allasok/kulso/544405) – Pezinok · **60**
+- [Údržbár/ka strojov a zariadení](https://haszno.com/hu/allasok/kulso/544405) – Pezinok · **62**
 
 ## Lyreco CE, SE (1)
 

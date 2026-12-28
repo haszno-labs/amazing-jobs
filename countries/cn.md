@@ -1,17 +1,16 @@
 # China – Kína
 
-84 open jobs · 49 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+86 open jobs · 49 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – CAXA – Beijing, China · **72** · 🆕
 - [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – ABB – China · **77** · 🆕
 - [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – AbbVie – China · **77** · 🆕
 - [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – BJAK – China · remote · **80** · 🆕
 - [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – BJAK – China · remote · **80** · 🆕
-- [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – Danaher – China · **80** · 🆕
 
 ## ABB (2)
 
@@ -152,15 +151,17 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – China · **80** · 🆕
+- [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – China · **80**
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **75**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **75**
 - [Field Service Engineer(Northeast, Shandong)](https://haszno.com/hu/allasok/kulso/525714) – China · **73**
 
-## Deloitte (1)
+## Deloitte (3)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
+- [Analyst -Business Tax- Chongqing GDC (107540)](https://haszno.com/hu/allasok/kulso/753163) – Chongqing, China · **80**
+- [Analyst （Payroll） - Business Process Solution-GDC -Guangzhou(107296)](https://haszno.com/hu/allasok/kulso/753161) – Guangzhou, Guangdong, China · **78**
 - [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **73**
 
 ## Ergomed (1)
@@ -326,9 +327,9 @@ Haszno Score: **59**/100
 
 ## 立邦中国 (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **64**
+- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **62**
 
 ## 纬创软件有限公司 (1)
 

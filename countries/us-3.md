@@ -1,10 +1,16 @@
 # United States – Egyesült Államok
 
-9,523 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 327 new in 24 h
+9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 320 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · **3** · [4](us-4.md)
+
+## Mania Farms (1)
+
+Haszno Score: **64**/100
+
+- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/705122) – Spiritwood, ND · **64**
 
 ## Manifest Cyber (5)
 
@@ -4493,7 +4499,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **79**/100
 
-- [Manager, GTM FP&amp;A](https://haszno.com/hu/allasok/kulso/738377) – United States · **83** · 🆕
+- [Manager, GTM FP&amp;A](https://haszno.com/hu/allasok/kulso/738377) – United States · **83**
 - [Retail Support Lead](https://haszno.com/hu/allasok/kulso/602941) – United States · **78**
 - [Business Operations Lead](https://haszno.com/hu/allasok/kulso/538081) – United States · **76**
 
@@ -7291,9 +7297,9 @@ Haszno Score: **68**/100
 
 ## RainFocus (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Enterprise Account Manager](https://haszno.com/hu/allasok/kulso/582859) – United States · **65**
+- [Enterprise Account Manager](https://haszno.com/hu/allasok/kulso/582859) – United States · **63**
 
 ## Rainmaker Irrigation, Inc (1)
 
@@ -8063,7 +8069,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **70**/100
 
-- [Robotics Industry Experts](https://haszno.com/hu/allasok/kulso/738384) – United States · **70** · 🆕
+- [Robotics Industry Experts](https://haszno.com/hu/allasok/kulso/738384) – United States · **70**
 
 ## Rhonda Wosje (1)
 
@@ -9550,10 +9556,10 @@ Haszno Score: **76**/100
 - [Associate Product Manager](https://haszno.com/hu/allasok/kulso/752359) – United States · **77** · 🆕
 - [Account Executive, Mid Market (Northeast)](https://haszno.com/hu/allasok/kulso/747701) – United States · **77** · 🆕
 - [Implementation Consultant](https://haszno.com/hu/allasok/kulso/747599) – United States · **77** · 🆕
-- [Specialist Seller - Enterprise Select AI Products](https://haszno.com/hu/allasok/kulso/738378) – United States · **77** · 🆕
-- [Mid-Market Account Executive - Public Sector (Northeast)](https://haszno.com/hu/allasok/kulso/738371) – United States · **77** · 🆕
-- [Specialist Seller - Tracking Label - Select Enterprise](https://haszno.com/hu/allasok/kulso/738369) – United States · **77** · 🆕
-- [Mid-Market Account Executive - Public Sector (Southeast)](https://haszno.com/hu/allasok/kulso/738368) – United States · **77** · 🆕
+- [Specialist Seller - Enterprise Select AI Products](https://haszno.com/hu/allasok/kulso/738378) – United States · **77**
+- [Mid-Market Account Executive - Public Sector (Northeast)](https://haszno.com/hu/allasok/kulso/738371) – United States · **77**
+- [Specialist Seller - Tracking Label - Select Enterprise](https://haszno.com/hu/allasok/kulso/738369) – United States · **77**
+- [Mid-Market Account Executive - Public Sector (Southeast)](https://haszno.com/hu/allasok/kulso/738368) – United States · **77**
 - [Sr. Manager, Core Operations](https://haszno.com/hu/allasok/kulso/652684) – United States · **72**
 - [Specialist Seller, Smart Trailers (Enterprise Core)](https://haszno.com/hu/allasok/kulso/622443) – United States · **72**
 - [Account Executive, Commercial ( West)](https://haszno.com/hu/allasok/kulso/491958) – United States · remote · **73**
@@ -11377,10 +11383,10 @@ Haszno Score: **70**/100
 
 ## Sonos (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Amazon Marketing Specialist - Americas](https://haszno.com/hu/allasok/kulso/582861) – United States · **68**
-- [Commercial Marketing Specialist - Americas AVS &amp; NBD](https://haszno.com/hu/allasok/kulso/582855) – United States · **68**
+- [Amazon Marketing Specialist - Americas](https://haszno.com/hu/allasok/kulso/582861) – United States · **66**
+- [Commercial Marketing Specialist - Americas AVS &amp; NBD](https://haszno.com/hu/allasok/kulso/582855) – United States · **66**
 - [Key Account Manager AVS - Audio Video Specialty](https://haszno.com/hu/allasok/kulso/551585) – United States · **66**
 
 ## SOONS ORCHARDS (1)

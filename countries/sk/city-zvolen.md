@@ -109,11 +109,11 @@ Haszno Score: **68**/100
 
 ## INDEX NOSLUŠ s.r.o. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Recruiter/recruiterka v personálnej agentúre](https://haszno.com/hu/allasok/kulso/585499) – Zvolen · **79**
-- [Super brigáda vo Zvolene! Sklad plný balíkov hľadá práve teba! Pridaj sa!](https://haszno.com/hu/allasok/kulso/581779) – Zvolen · **68**
-- [personálny konzultant - špecialista náboru M/Ž](https://haszno.com/hu/allasok/kulso/557370) – Zvolen · **75**
+- [Recruiter/recruiterka v personálnej agentúre](https://haszno.com/hu/allasok/kulso/585499) – Zvolen · **81**
+- [Super brigáda vo Zvolene! Sklad plný balíkov hľadá práve teba! Pridaj sa!](https://haszno.com/hu/allasok/kulso/581779) – Zvolen · **70**
+- [personálny konzultant - špecialista náboru M/Ž](https://haszno.com/hu/allasok/kulso/557370) – Zvolen · **77**
 
 ## INTEC PHARMA s.r.o. (1)
 
@@ -157,10 +157,10 @@ Haszno Score: **70**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Prípravár/prípravárka stavieb](https://haszno.com/hu/allasok/kulso/543944) – Zvolen · **69**
-- [Procesný/-á manažér/-ka v balíkovej logistike](https://haszno.com/hu/allasok/kulso/543318) – Zvolen · **71**
+- [Prípravár/prípravárka stavieb](https://haszno.com/hu/allasok/kulso/543944) – Zvolen · **71**
+- [Procesný/-á manažér/-ka v balíkovej logistike](https://haszno.com/hu/allasok/kulso/543318) – Zvolen · **73**
 
 ## Mäsokombinát NORD SVIT s.r.o. (1)
 

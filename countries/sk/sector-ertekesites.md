@@ -1,14 +1,15 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-476 open jobs · 247 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+477 open jobs · 248 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Dalux – Bratislava · **73** · 🆕
 - [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
 - [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **82** · 🆕
+- [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/752482) – NATEK SLOVAKIA, s.r.o. – Košice · **86** · 🆕
 
 ## 1.day s.r.o. (6)
 
@@ -200,11 +201,11 @@ Haszno Score: **74**/100
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (3)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Zástupca manažéra predajne (m/ž) - Férová odmena od 1800 EUR mesačne](https://haszno.com/hu/allasok/kulso/595044) – Žilina · **60**
-- [Manažér predajne (m/ž) - Férová odmena od 1950 EUR mesačne](https://haszno.com/hu/allasok/kulso/594747) – Nitrianska Blatnica · **65**
-- [Manažér predajne (m/ž) - Férová odmena od 1950 EUR mesačne](https://haszno.com/hu/allasok/kulso/560007) – Nitra · **72**
+- [Zástupca manažéra predajne (m/ž) - Férová odmena od 1800 EUR mesačne](https://haszno.com/hu/allasok/kulso/595044) – Žilina · **62**
+- [Manažér predajne (m/ž) - Férová odmena od 1950 EUR mesačne](https://haszno.com/hu/allasok/kulso/594747) – Nitrianska Blatnica · **67**
+- [Manažér predajne (m/ž) - Férová odmena od 1950 EUR mesačne](https://haszno.com/hu/allasok/kulso/560007) – Nitra · **74**
 
 ## BILLA s.r.o. (10)
 
@@ -928,9 +929,9 @@ Haszno Score: **82**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Sales Development Engineer](https://haszno.com/hu/allasok/kulso/694345) – Nitra · **76**
+- [Sales Development Engineer](https://haszno.com/hu/allasok/kulso/694345) – Nitra · **78**
 
 ## M+M s.r.o. (1)
 
@@ -974,12 +975,12 @@ Haszno Score: **80**/100
 
 ## Manuvia, a. s. (4)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior CATEGORY manager (m/ž) - segment FMCG - RETAIL](https://haszno.com/hu/allasok/kulso/739794) – Bratislavský kraj · **76**
-- [Zástupca PREDAJNE (m/ž)-MALOOBCHOD -Komárno/Kolárovo/Štúrovo](https://haszno.com/hu/allasok/kulso/739789) – Štúrova, Kolárovo · **76**
-- [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/636617) – Košický kraj · **78**
-- [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/545605) – Bratislavský kraj · **73**
+- [Senior CATEGORY manager (m/ž) - segment FMCG - RETAIL](https://haszno.com/hu/allasok/kulso/739794) – Bratislavský kraj · **78**
+- [Zástupca PREDAJNE (m/ž)-MALOOBCHOD -Komárno/Kolárovo/Štúrovo](https://haszno.com/hu/allasok/kulso/739789) – Štúrova, Kolárovo · **78**
+- [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/636617) – Košický kraj · **80**
+- [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/545605) – Bratislavský kraj · **75**
 
 ## MASAM, s.r.o. (1)
 
@@ -1064,6 +1065,12 @@ Haszno Score: **69**/100
 
 - [Vedúci/Vedúca predajne (m/ž) Banská Bystrica - Müller Drogérie Slovensko s.r.o](https://haszno.com/hu/allasok/kulso/591009) – Europa Shopping Center, Na Troskách, Banská Bystrica · **69**
 
+## NATEK SLOVAKIA, s.r.o. (1)
+
+Haszno Score: **86**/100
+
+- [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/752482) – Košice · **86** · 🆕
+
 ## NEBBIA, s. r. o. (1)
 
 Haszno Score: **66**/100
@@ -1121,9 +1128,9 @@ Haszno Score: **69**/100
 
 ## O2 Slovakia, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/552741) – Banskobystrický kraj · **70**
+- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/552741) – Banskobystrický kraj · **72**
 
 ## ODIMON s. r. o. (2)
 

@@ -74,9 +74,9 @@ Haszno Score: **61**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Technológ / Technologička v strojárskej výrobe](https://haszno.com/hu/allasok/kulso/544399) – Rožňava · **62**
+- [Technológ / Technologička v strojárskej výrobe](https://haszno.com/hu/allasok/kulso/544399) – Rožňava · **64**
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 

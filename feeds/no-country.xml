@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T08:11:37.331Z</updated>
+  <updated>2026-12-28T09:11:45.408Z</updated>
+  <entry>
+    <title>Cyber Manager: Full Stack – Deloitte</title>
+    <id>https://haszno.com/hu/allasok/kulso/753166</id>
+    <link href="https://haszno.com/hu/allasok/kulso/753166"/>
+    <published>2026-12-28T08:44:58.031Z</published>
+    <updated>2026-12-28T08:44:58.031Z</updated>
+    <summary>Costa Mesa, CA · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Cyber Manager: Full Stack – Deloitte</title>
+    <id>https://haszno.com/hu/allasok/kulso/753165</id>
+    <link href="https://haszno.com/hu/allasok/kulso/753165"/>
+    <published>2026-12-28T08:44:58.031Z</published>
+    <updated>2026-12-28T08:44:58.031Z</updated>
+    <summary>Atlanta, GA · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Sr. Process Engineering Technical Leader – Veolia</title>
     <id>https://haszno.com/hu/allasok/kulso/752226</id>
@@ -13,14 +29,6 @@
     <published>2026-12-28T06:59:53.000Z</published>
     <updated>2026-12-28T06:59:53.000Z</updated>
     <summary>Canada, United States · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
-    <title>Channel Sales Manager Europe – Equixly</title>
-    <id>https://haszno.com/hu/allasok/kulso/752238</id>
-    <link href="https://haszno.com/hu/allasok/kulso/752238"/>
-    <published>2026-12-28T05:49:57.000Z</published>
-    <updated>2026-12-28T05:49:57.000Z</updated>
-    <summary>Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Principal AI Developer, Industry AI – SAP</title>
@@ -111,14 +119,6 @@
     <summary>Argentina, Colombia, Mexico, Philippines · Haszno Score 75/100</summary>
   </entry>
   <entry>
-    <title>Principal Platform Engineer (Java / TypeScript Microservices, AI-Built) – High 5 Games</title>
-    <id>https://haszno.com/hu/allasok/kulso/752285</id>
-    <link href="https://haszno.com/hu/allasok/kulso/752285"/>
-    <published>2026-12-28T04:07:18.000Z</published>
-    <updated>2026-12-28T04:07:18.000Z</updated>
-    <summary>Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Bra · Haszno Score 77/100</summary>
-  </entry>
-  <entry>
     <title>Data Scientist (ML &amp; GenAI) - Near-shore Poland / EU - Contract – Billigence</title>
     <id>https://haszno.com/hu/allasok/kulso/752291</id>
     <link href="https://haszno.com/hu/allasok/kulso/752291"/>
@@ -205,22 +205,6 @@
     <published>2026-12-28T03:38:40.000Z</published>
     <updated>2026-12-28T03:38:40.000Z</updated>
     <summary>Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Drug Discovery Scientist - PhD - AI Trainer – Mercor</title>
-    <id>https://haszno.com/hu/allasok/kulso/752379</id>
-    <link href="https://haszno.com/hu/allasok/kulso/752379"/>
-    <published>2026-12-28T03:07:20.000Z</published>
-    <updated>2026-12-28T03:07:20.000Z</updated>
-    <summary>Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canad · Haszno Score 53/100</summary>
-  </entry>
-  <entry>
-    <title>Technical Customer Support Engineer, EMEA (Weekend Coverage) – Hercules</title>
-    <id>https://haszno.com/hu/allasok/kulso/752381</id>
-    <link href="https://haszno.com/hu/allasok/kulso/752381"/>
-    <published>2026-12-28T03:01:13.000Z</published>
-    <updated>2026-12-28T03:01:13.000Z</updated>
-    <summary>Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Bur · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Technical Customer Support Engineer, APAC (Weekend Coverage) – Hercules</title>
@@ -405,5 +389,21 @@
     <published>2026-12-27T21:24:49.000Z</published>
     <updated>2026-12-27T21:24:49.000Z</updated>
     <summary>Sri Lanka · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Senior AI/ML Engineer - Agentic AI – SAP</title>
+    <id>https://haszno.com/hu/allasok/kulso/743710</id>
+    <link href="https://haszno.com/hu/allasok/kulso/743710"/>
+    <published>2026-12-27T20:41:45.043Z</published>
+    <updated>2026-12-27T20:41:45.043Z</updated>
+    <summary>Newport Beach, CA · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Agentic AI Engineer — Healthcare AI – Deloitte</title>
+    <id>https://haszno.com/hu/allasok/kulso/743709</id>
+    <link href="https://haszno.com/hu/allasok/kulso/743709"/>
+    <published>2026-12-27T20:41:45.043Z</published>
+    <updated>2026-12-27T20:41:45.043Z</updated>
+    <summary>Denver, CO · Haszno Score 78/100</summary>
   </entry>
 </feed>

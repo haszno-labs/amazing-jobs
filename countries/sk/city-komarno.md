@@ -1,6 +1,6 @@
 # Komárno · Slovakia – Szlovákia
 
-41 open jobs · 30 companies · Haszno Score 73/100
+41 open jobs · 30 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -89,9 +89,9 @@ Haszno Score: **71**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Technický/-á manažér/-ka](https://haszno.com/hu/allasok/kulso/543536) – Komárno · **69**
+- [Technický/-á manažér/-ka](https://haszno.com/hu/allasok/kulso/543536) – Komárno · **71**
 
 ## McLLOYD´S s.r.o. (1)
 

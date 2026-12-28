@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,623 open jobs · 1,095 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
+4,623 open jobs · 1,095 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
 - [AI Data Science Intern (UK)](https://haszno.com/hu/allasok/kulso/752255) – ALTREN AI – United Kingdom · **70** · 🆕
 - [Service Technical Director (UK Wide, United Kingdom)](https://haszno.com/hu/allasok/kulso/752273) – BT Group – United Kingdom · **81** · 🆕
@@ -37,7 +37,6 @@
 - [Complaints Specialist, UK](https://haszno.com/hu/allasok/kulso/741801) – Lemonade – United Kingdom · remote · **76** · 🆕
 - [Analyst - FRENCH speaking](https://haszno.com/hu/allasok/kulso/741803) – Cision – United Kingdom · remote · **82** · 🆕
 - [Strategic Sales Director, EMEA](https://haszno.com/hu/allasok/kulso/741804) – Cresta – United Kingdom · remote · **84** · 🆕
-- [Major Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/737157) – GitLab – United Kingdom · remote · **83** · 🆕
 
 ## 1Password (1)
 
@@ -76,7 +75,7 @@ Haszno Score: **82**/100
 Haszno Score: **87**/100
 
 - [Leveraged Finance Reporter FTC](https://haszno.com/hu/allasok/kulso/648587) – London · **100**
-- [Strategic Client Engagement Manager](https://haszno.com/hu/allasok/kulso/583584) – London · **98**
+- [Strategic Client Engagement Manager](https://haszno.com/hu/allasok/kulso/583584) – London · **96**
 - [Product Design Manager](https://haszno.com/hu/allasok/kulso/478899) – London · remote · **94**
 - [Senior People Partner (Business Enablement &amp; Data Ops)](https://haszno.com/hu/allasok/kulso/395561) – London · **89**
 - [Director of Engineering - Customer Workflows](https://haszno.com/hu/allasok/kulso/339018) – London · **87**
@@ -3033,9 +3032,9 @@ Haszno Score: **75**/100
 
 ## Feedzai (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Engineering Manager - Performance &amp; Reliability](https://haszno.com/hu/allasok/kulso/576730) – UK Only · remote · **74**
+- [Engineering Manager - Performance &amp; Reliability](https://haszno.com/hu/allasok/kulso/576730) – UK Only · remote · **69**
 - [Engineering Manager - Performance &amp; Reliability](https://haszno.com/hu/allasok/kulso/504149) – United Kingdom · remote · **69**
 
 ## Fieldfisher (3)
@@ -3433,7 +3432,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **78**/100
 
-- [Major Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/737157) – United Kingdom · remote · **83** · 🆕
+- [Major Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/737157) – United Kingdom · remote · **83**
 - [Strategic Pursuits Account Executive, UKI](https://haszno.com/hu/allasok/kulso/706236) – United Kingdom · remote · **83**
 - [Engineering Manager, Trigger and Catalogue](https://haszno.com/hu/allasok/kulso/693698) – UK Only · remote · **81**
 - [Senior Staff SRE, Architecture Engineering\: Hosted Runners](https://haszno.com/hu/allasok/kulso/688518) – United Kingdom · remote · **83**
@@ -3447,8 +3446,8 @@ Haszno Score: **78**/100
 - [Associate Backend Engineer](https://haszno.com/hu/allasok/kulso/504136) – United Kingdom · remote · **74**
 - [Engineering Manager, Architecture Engineering](https://haszno.com/hu/allasok/kulso/504134) – United Kingdom · remote · **76**
 - [Senior Product Manager, Authentication](https://haszno.com/hu/allasok/kulso/504131) – United Kingdom · remote · **76**
-- [Staff Backend Engineer, SF Extensibility and Ecosystem](https://haszno.com/hu/allasok/kulso/453310) – UK Only · remote · **69**
-- [Senior Backend Engineer, GitLab Orbit](https://haszno.com/hu/allasok/kulso/436998) – UK Only · remote · **71**
+- [Staff Backend Engineer, SF Extensibility and Ecosystem](https://haszno.com/hu/allasok/kulso/453310) – UK Only · remote · **64**
+- [Senior Backend Engineer, GitLab Orbit](https://haszno.com/hu/allasok/kulso/436998) – UK Only · remote · **66**
 
 ## GKR International (2)
 
@@ -4544,9 +4543,9 @@ Haszno Score: **73**/100
 
 ## Janus Henderson Investors (1)
 
-Haszno Score: **59**/100
+Haszno Score: **63**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/536674) – United Kingdom · **59**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/536674) – United Kingdom · **63**
 
 ## JDS Recruitment (1)
 
@@ -4589,9 +4588,9 @@ Haszno Score: **77**/100
 
 ## JumpCloud (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Manager, Channel Sales - United Kingdom](https://haszno.com/hu/allasok/kulso/470067) – UK Only · remote · **69**
+- [Manager, Channel Sales - United Kingdom](https://haszno.com/hu/allasok/kulso/470067) – UK Only · remote · **64**
 
 ## Just IT (4)
 
@@ -6117,10 +6116,10 @@ Haszno Score: **72**/100
 
 ## NVIDIA (7)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior Quantum Algorithm Researcher](https://haszno.com/hu/allasok/kulso/747785) – United Kingdom · **77** · 🆕
-- [Senior Retail and CPG Account Manager](https://haszno.com/hu/allasok/kulso/576731) – UK Only · remote · **76**
+- [Senior Retail and CPG Account Manager](https://haszno.com/hu/allasok/kulso/576731) – UK Only · remote · **71**
 - [Senior Account Manager, Agentic AI Cyber Platform — UK&amp;I](https://haszno.com/hu/allasok/kulso/569212) – United Kingdom · **70**
 - [Senior Developer Relations Manager UK&amp;I](https://haszno.com/hu/allasok/kulso/569205) – United Kingdom · **70**
 - [Corporate Communications Specialist, EMEA](https://haszno.com/hu/allasok/kulso/569184) – United Kingdom · **70**

@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T08:11:37.331Z</updated>
+  <updated>2026-12-28T09:11:45.408Z</updated>
+  <entry>
+    <title>Customer Relations Agent (Hungarian/English Speaker) – Teya</title>
+    <id>https://haszno.com/hu/allasok/kulso/753154</id>
+    <link href="https://haszno.com/hu/allasok/kulso/753154"/>
+    <published>2026-12-28T08:25:03.701Z</published>
+    <updated>2026-12-28T08:25:03.701Z</updated>
+    <summary>Budapest · Haszno Score 79/100</summary>
+  </entry>
+  <entry>
+    <title>Minőségbiztosítási mérnök – Egis Pharmaceuticals PLC</title>
+    <id>https://haszno.com/hu/allasok/kulso/753153</id>
+    <link href="https://haszno.com/hu/allasok/kulso/753153"/>
+    <published>2026-12-28T08:25:03.701Z</published>
+    <updated>2026-12-28T08:25:03.701Z</updated>
+    <summary>Budapest · Haszno Score 90/100</summary>
+  </entry>
   <entry>
     <title>Senior Mainframe Support Engineer – DXC Technology</title>
     <id>https://haszno.com/hu/allasok/kulso/749103</id>
@@ -389,21 +405,5 @@
     <published>2026-12-28T00:40:57.000Z</published>
     <updated>2026-12-28T00:40:57.000Z</updated>
     <summary>Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Ügyfélszolgálati operátor (m/w/d) - német nyelvű B2B ügyfélszolgálat (Sales) – Concentrix</title>
-    <id>https://haszno.com/hu/allasok/kulso/745767</id>
-    <link href="https://haszno.com/hu/allasok/kulso/745767"/>
-    <published>2026-12-28T00:21:15.904Z</published>
-    <updated>2026-12-28T00:21:15.904Z</updated>
-    <summary>Pécs · Haszno Score 84/100</summary>
-  </entry>
-  <entry>
-    <title>Sorting and Incubation – Nestlé</title>
-    <id>https://haszno.com/hu/allasok/kulso/745766</id>
-    <link href="https://haszno.com/hu/allasok/kulso/745766"/>
-    <published>2026-12-28T00:21:15.899Z</published>
-    <updated>2026-12-28T00:21:15.899Z</updated>
-    <summary>Bük · Haszno Score 80/100</summary>
   </entry>
 </feed>

@@ -1,13 +1,12 @@
 # Bulgaria – Bulgária
 
-1,201 open jobs · 427 companies · Haszno Score 58/100 · 🆕 2 new in 24 h
+1,201 open jobs · 427 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Principal Engineer- Agentic Development](https://haszno.com/hu/allasok/kulso/747690) – FICO – Bulgaria · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Mindrift – Bulgaria · **77** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -287,7 +286,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Bulgaria · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Bulgaria · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Bulgaria · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Bulgaria · **77**
 

@@ -1,8 +1,12 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-42 open jobs · 23 companies · Haszno Score 76/100
+43 open jobs · 23 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Customer Relations Agent (Hungarian/English Speaker)](https://haszno.com/hu/allasok/kulso/753154) – Teya – Budapest · **79** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -121,10 +125,11 @@ Haszno Score: **77**/100
 
 - [Hungarian Language Expert](https://haszno.com/hu/allasok/kulso/264034) – Hungary · remote · **77**
 
-## Teya (1)
+## Teya (2)
 
-Haszno Score: **87**/100
+Haszno Score: **83**/100
 
+- [Customer Relations Agent (Hungarian/English Speaker)](https://haszno.com/hu/allasok/kulso/753154) – Budapest · **79** · 🆕
 - [Customer Relations Agent (Hungarian/English Speaker)](https://haszno.com/hu/allasok/kulso/44069) – Budapest · remote · **87**
 
 ## Thermo Fisher Scientific (2)

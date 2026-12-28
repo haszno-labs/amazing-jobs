@@ -684,9 +684,9 @@ Haszno Score: **65**/100
 
 ## Orszagos Onkologiai Intézet (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Posztdoktor-biológus](https://haszno.com/hu/allasok/kulso/450753) – Budapest · **65**
+- [Posztdoktor-biológus](https://haszno.com/hu/allasok/kulso/450753) – Budapest · **62**
 
 ## Ozon Kft. (1)
 

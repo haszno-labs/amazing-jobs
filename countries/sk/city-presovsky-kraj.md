@@ -91,11 +91,11 @@ Haszno Score: **76**/100
 
 ## Manuvia, a. s. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Zmenový majster (m/ž) - pozícia vhodná aj pre absolventov !](https://haszno.com/hu/allasok/kulso/619799) – Prešovský kraj · **74**
-- [Operátor výroby (m,ž) výroba turbodúchadiel – Prešov \| ukončená stredná škola + prax podmienkou!](https://haszno.com/hu/allasok/kulso/585498) – Prešovský kraj · **69**
-- [Nová ponuka\: Operátor/ka výroby - Prešov a okolie!](https://haszno.com/hu/allasok/kulso/585483) – Prešovský kraj · **69**
+- [Zmenový majster (m/ž) - pozícia vhodná aj pre absolventov !](https://haszno.com/hu/allasok/kulso/619799) – Prešovský kraj · **76**
+- [Operátor výroby (m,ž) výroba turbodúchadiel – Prešov \| ukončená stredná škola + prax podmienkou!](https://haszno.com/hu/allasok/kulso/585498) – Prešovský kraj · **71**
+- [Nová ponuka\: Operátor/ka výroby - Prešov a okolie!](https://haszno.com/hu/allasok/kulso/585483) – Prešovský kraj · **71**
 
 ## MG Zákaznícky servis, s. r. o. (1)
 

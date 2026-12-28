@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-284 open jobs · 175 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+284 open jobs · 174 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/753153) – Egis Pharmaceuticals PLC – Budapest · **90** · 🆕
 - [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Menton Jobs Kft. – Veszprém · **88** · 🆕
 - [Gépkezelő, utómunkás](https://haszno.com/hu/allasok/kulso/750213) – Beraman Hungary Ipari Szolgáltató Kft. – Mór · **81** · 🆕
 - [Operátor](https://haszno.com/hu/allasok/kulso/750217) – Beraman Hungary Ipari Szolgáltató Kft. – Mór · **81** · 🆕
@@ -143,12 +144,6 @@ Haszno Score: **90**/100
 - [Gyártástámogató mérnök I Production support engineer](https://haszno.com/hu/allasok/kulso/599183) – Miskolc · **90**
 - [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599168) – Miskolc · **93**
 - [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/599161) – Hatvan · **93**
-
-## Bosch Group (1)
-
-Haszno Score: **59**/100
-
-- [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/501433) – Hatvan, , Hungary · **59**
 
 ## Boss Hungaria Kft. (1)
 
@@ -307,10 +302,11 @@ Haszno Score: **79**/100
 - [Szenior GDP minőségbiztosító (RP)](https://haszno.com/hu/allasok/kulso/459151) – Fót · **83**
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/276556) – Budapest · **75**
 
-## Egis Pharmaceuticals PLC (3)
+## Egis Pharmaceuticals PLC (4)
 
 Haszno Score: **92**/100
 
+- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/753153) – Budapest · **90** · 🆕
 - [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Budapest · **92** · 🆕
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/745758) – Budapest · **92**
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/659356) – Budapest · **92**
@@ -645,9 +641,9 @@ Haszno Score: **73**/100
 
 ## Master Group Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/442415) – Siófok · **73**
+- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/442415) – Siófok · **70**
 
 ## Matusz Vad Zrt. (1)
 

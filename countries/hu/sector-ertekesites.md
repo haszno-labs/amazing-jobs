@@ -1279,10 +1279,10 @@ Haszno Score: **75**/100
 
 ## Primark (3)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/595957) – Budapest · **89**
-- [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/569884) – Budapest · **84**
+- [Store Director - Üzletvezető](https://haszno.com/hu/allasok/kulso/569884) – Budapest · **81**
 - [Deputy Store Director - Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/569882) – Budapest · **80**
 
 ## PRO Business Solutions s.r.o. (1)
@@ -1557,7 +1557,7 @@ Haszno Score: **82**/100
 
 ## Teya (10)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **81**
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/583566) – Budapest · remote · **98**
@@ -1568,7 +1568,7 @@ Haszno Score: **85**/100
 - [Független Értékesítő - Paks](https://haszno.com/hu/allasok/kulso/44074) – Paks · **81**
 - [Független Értékesítő - Jászberény](https://haszno.com/hu/allasok/kulso/44073) – Jászberény · **81**
 - [Független Értékesítő - Dombóvár](https://haszno.com/hu/allasok/kulso/44072) – Dombóvár · **81**
-- [Területi Értékesítő - Győr](https://haszno.com/hu/allasok/kulso/44070) – Győr · **89**
+- [Területi Értékesítő - Győr](https://haszno.com/hu/allasok/kulso/44070) – Győr · **86**
 
 ## Teya Hungary Zrt. (3)
 

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,523 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 327 new in 24 h
+9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 320 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3391,9 +3391,9 @@ Haszno Score: **68**/100
 
 ## UndauntedK12 (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Program Director](https://haszno.com/hu/allasok/kulso/582864) – United States · **65**
+- [Program Director](https://haszno.com/hu/allasok/kulso/582864) – United States · **63**
 
 ## Underground Irrigation LLC (1)
 

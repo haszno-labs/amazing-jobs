@@ -1,8 +1,12 @@
 # Košický kraj · Slovakia – Szlovákia
 
-123 open jobs · 85 companies · Haszno Score 74/100
+124 open jobs · 86 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Chladiar / Montážnik klimatizácií a tepelných čerpadiel s praxou](https://haszno.com/hu/allasok/kulso/752481) – CLEVERMONT s.r.o. – Prešovský kraj, Košický kraj · **79** · 🆕
 
 ## ABB Robotics Slovakia s. r. o. (2)
 
@@ -66,6 +70,12 @@ Haszno Score: **77**/100
 Haszno Score: **74**/100
 
 - [Obchodný zástupca / Sales manager - HORECA](https://haszno.com/hu/allasok/kulso/582233) – Banskobystrický kraj, Žilinský kraj, Košický kraj · **74**
+
+## CLEVERMONT s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Chladiar / Montážnik klimatizácií a tepelných čerpadiel s praxou](https://haszno.com/hu/allasok/kulso/752481) – Prešovský kraj, Košický kraj · **79** · 🆕
 
 ## CRIF - Slovak Credit Bureau, s. r. o. (1)
 
@@ -254,10 +264,10 @@ Haszno Score: **79**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Manažér/ka predaja](https://haszno.com/hu/allasok/kulso/543937) – Prešovský kraj, Košický kraj · **71**
-- [Obchodný/á zástupca/kyňa pre východné Slovensko](https://haszno.com/hu/allasok/kulso/543309) – Prešovský kraj, Košický kraj · **71**
+- [Manažér/ka predaja](https://haszno.com/hu/allasok/kulso/543937) – Prešovský kraj, Košický kraj · **73**
+- [Obchodný/á zástupca/kyňa pre východné Slovensko](https://haszno.com/hu/allasok/kulso/543309) – Prešovský kraj, Košický kraj · **73**
 
 ## LUKA - MON s.r.o. (1)
 
@@ -284,12 +294,12 @@ Haszno Score: **76**/100
 
 ## Manuvia, a. s. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/636617) – Košický kraj · **78**
-- [Inžinier pre starostlivosť o zákaznícku kvalitu (m/ž)](https://haszno.com/hu/allasok/kulso/545603) – Košický kraj · **71**
-- [Servisný inžinier laserových strojov (m/ž)](https://haszno.com/hu/allasok/kulso/545400) – Košický kraj · **71**
-- [Inžinier údržby (m/ž)](https://haszno.com/hu/allasok/kulso/545214) – Košický kraj · **71**
+- [Business Development Manager (m/ž)](https://haszno.com/hu/allasok/kulso/636617) – Košický kraj · **80**
+- [Inžinier pre starostlivosť o zákaznícku kvalitu (m/ž)](https://haszno.com/hu/allasok/kulso/545603) – Košický kraj · **73**
+- [Servisný inžinier laserových strojov (m/ž)](https://haszno.com/hu/allasok/kulso/545400) – Košický kraj · **73**
+- [Inžinier údržby (m/ž)](https://haszno.com/hu/allasok/kulso/545214) – Košický kraj · **73**
 
 ## MFP papier s. r. o. (1)
 
@@ -330,10 +340,10 @@ Haszno Score: **71**/100
 
 ## O2 Slovakia, s.r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [O2 Biznis špecialista/špecialistka pre firemných klientov – Košice a okolie](https://haszno.com/hu/allasok/kulso/609091) – Košický kraj · **70**
-- [O2 Biznis špecialista/špecialistka pre firemných klientov – Michalovce a okolie](https://haszno.com/hu/allasok/kulso/609090) – Košický kraj · **70**
+- [O2 Biznis špecialista/špecialistka pre firemných klientov – Košice a okolie](https://haszno.com/hu/allasok/kulso/609091) – Košický kraj · **72**
+- [O2 Biznis špecialista/špecialistka pre firemných klientov – Michalovce a okolie](https://haszno.com/hu/allasok/kulso/609090) – Košický kraj · **72**
 
 ## ONDO pekáreň (1)
 
@@ -503,12 +513,12 @@ Haszno Score: **67**/100
 
 ## TRANSFER \| Personálna agentúra (4)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Hľadáme elektroúdržbára/ku \| Mzda až 1 645 € + atraktívne benefity \| Košice](https://haszno.com/hu/allasok/kulso/594902) – Košický kraj · **62**
-- [Operátor / operátorka výroby \| Košice \| Mzda až 1 400€](https://haszno.com/hu/allasok/kulso/592751) – Košický kraj · **65**
-- [Zámočnícke práce \| Nemecko \| Atraktívna odmena \| Ubytovanie zadarmo \| Spolupráca ihneď](https://haszno.com/hu/allasok/kulso/582256) – Košický kraj · **69**
-- [Inžinier procesnej kvality (m/ž) \| Kechnec \| Mzda od 1 800 €](https://haszno.com/hu/allasok/kulso/579026) – Košický kraj · **71**
+- [Hľadáme elektroúdržbára/ku \| Mzda až 1 645 € + atraktívne benefity \| Košice](https://haszno.com/hu/allasok/kulso/594902) – Košický kraj · **64**
+- [Operátor / operátorka výroby \| Košice \| Mzda až 1 400€](https://haszno.com/hu/allasok/kulso/592751) – Košický kraj · **67**
+- [Zámočnícke práce \| Nemecko \| Atraktívna odmena \| Ubytovanie zadarmo \| Spolupráca ihneď](https://haszno.com/hu/allasok/kulso/582256) – Košický kraj · **71**
+- [Inžinier procesnej kvality (m/ž) \| Kechnec \| Mzda od 1 800 €](https://haszno.com/hu/allasok/kulso/579026) – Košický kraj · **73**
 
 ## Trenkwalder, a. s. (1)
 

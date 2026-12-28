@@ -1,10 +1,10 @@
 # Peru
 
-67 open jobs · 21 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+67 open jobs · 21 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Asesor de ventas rubro financiero para Alfin / capa corta / sáb hasta las 3pm -](https://haszno.com/hu/allasok/kulso/752225) – Partner Service SAC – Peru · **85** · 🆕
 - [Generative AI Engineer (Remote, Lima)](https://haszno.com/hu/allasok/kulso/749083) – Blacksmith Agency – Peru · remote · **74** · 🆕
@@ -15,7 +15,6 @@
 - [Asistente de Operaciones](https://haszno.com/hu/allasok/kulso/738331) – Gamma Cargo SAC – Peru · **78** · 🆕
 - [R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca](https://haszno.com/hu/allasok/kulso/738336) – MDY – Peru · **75** · 🆕
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738342) – Mindrift – Peru · **77** · 🆕
-- [Remoto!! Chiclayo/Atención al cliente/Turno mañana/S/1230 + variable - Chiclayo/](https://haszno.com/hu/allasok/kulso/738375) – Konecta Brasil – Peru · **67** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -91,7 +90,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **69**/100
 
-- [Remoto!! Chiclayo/Atención al cliente/Turno mañana/S/1230 + variable - Chiclayo/](https://haszno.com/hu/allasok/kulso/738375) – Peru · **67** · 🆕
+- [Remoto!! Chiclayo/Atención al cliente/Turno mañana/S/1230 + variable - Chiclayo/](https://haszno.com/hu/allasok/kulso/738375) – Peru · **67**
 - [Remoto!! Lima /Full time/Canales escritos/Trabaja desde casa/Turno Mañana/ Sueld](https://haszno.com/hu/allasok/kulso/662040) – Peru · **67**
 - [Asesores de ventas / turno mañana/ remoto Lima y Callao - Comisiones sin tope ha](https://haszno.com/hu/allasok/kulso/661978) – Peru · **77**
 - [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Peru · **72**

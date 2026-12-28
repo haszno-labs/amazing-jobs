@@ -423,10 +423,10 @@ Haszno Score: **76**/100
 
 ## CVTI SR (2)
 
-Haszno Score: **68**/100
+Haszno Score: **72**/100
 
-- [Štatistik / Štatistička](https://haszno.com/hu/allasok/kulso/585526) – Staré Grunty, Karlova Ves · **67**
-- [Rezortný štatistik / rezortná štatistička](https://haszno.com/hu/allasok/kulso/585502) – Staré Grunty, Karlova Ves · **69**
+- [Štatistik / Štatistička](https://haszno.com/hu/allasok/kulso/585526) – Staré Grunty, Karlova Ves · **71**
+- [Rezortný štatistik / rezortná štatistička](https://haszno.com/hu/allasok/kulso/585502) – Staré Grunty, Karlova Ves · **73**
 
 ## Danfoss (2)
 
@@ -1009,13 +1009,13 @@ Haszno Score: **82**/100
 
 ## INDEX NOSLUŠ s.r.o. (5)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Technik údržby strojov – iba ranná, voľné víkendy + bonusy](https://haszno.com/hu/allasok/kulso/594524) – Banská Bystrica · **75**
-- [Elektrotechnik údržby s vyhláškou - moderná automatizácia aj bez praxe (priamo do kmeňa)](https://haszno.com/hu/allasok/kulso/582317) – Košice · **79**
-- [Bavia ťa stroje a automatizácia? Naštartuj kariéru ako Junior mechanik/čka! Nástup priamo pod kmeň.](https://haszno.com/hu/allasok/kulso/576668) – Kechnec · **74**
-- [Technik údržby (m/ž) s nástupom ihneď](https://haszno.com/hu/allasok/kulso/549340) – Trnava · **71**
-- [Industrialisation Engineer \| Rozbeh veľkosériovej výroby](https://haszno.com/hu/allasok/kulso/549151) – Žilinský kraj · **77**
+- [Technik údržby strojov – iba ranná, voľné víkendy + bonusy](https://haszno.com/hu/allasok/kulso/594524) – Banská Bystrica · **77**
+- [Elektrotechnik údržby s vyhláškou - moderná automatizácia aj bez praxe (priamo do kmeňa)](https://haszno.com/hu/allasok/kulso/582317) – Košice · **81**
+- [Bavia ťa stroje a automatizácia? Naštartuj kariéru ako Junior mechanik/čka! Nástup priamo pod kmeň.](https://haszno.com/hu/allasok/kulso/576668) – Kechnec · **76**
+- [Technik údržby (m/ž) s nástupom ihneď](https://haszno.com/hu/allasok/kulso/549340) – Trnava · **73**
+- [Industrialisation Engineer \| Rozbeh veľkosériovej výroby](https://haszno.com/hu/allasok/kulso/549151) – Žilinský kraj · **79**
 
 ## Industrytech s. r. o. (1)
 
@@ -1189,48 +1189,48 @@ Haszno Score: **71**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (40)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [PLC Inžinier/-ka pre priemyselnú automatizáciu](https://haszno.com/hu/allasok/kulso/580600) – Nitra · **72**
-- [Stavbyvedúci/-ca - inžinierske stavby](https://haszno.com/hu/allasok/kulso/544596) – Bratislavský kraj · **69**
-- [Inžinier kvality / Inžinierka kvality](https://haszno.com/hu/allasok/kulso/544410) – Trenčiansky kraj · **60**
-- [Technik/čka údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/544403) – Nitriansky kraj · **60**
-- [Junior Tool Engineer/-ka](https://haszno.com/hu/allasok/kulso/544400) – Nitra · **62**
-- [Procesný inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544192) – Trenčiansky kraj · **65**
-- [Procesný inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/544189) – Hlohovec · **60**
-- [Inžinier/ Inžinierka kvality](https://haszno.com/hu/allasok/kulso/544185) – Trenčiansky kraj · **65**
-- [Lean inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544181) – Trenčiansky kraj · **65**
-- [Elektrotechnický/á Inžinier/ka](https://haszno.com/hu/allasok/kulso/544171) – Žilina · **69**
-- [3D Technik/čka kvality](https://haszno.com/hu/allasok/kulso/543943) – Bánovce nad Bebravou · **69**
-- [Junior automatizér/ka](https://haszno.com/hu/allasok/kulso/543932) – Nitriansky kraj · **69**
-- [Inžinier/Inžinierka dodávateľskej kvality](https://haszno.com/hu/allasok/kulso/543920) – Topolčany · **71**
-- [Technik/Technička pre výrobu](https://haszno.com/hu/allasok/kulso/543742) – Bratislava · **69**
-- [Procesný inžinier/ Procesná inžinierka](https://haszno.com/hu/allasok/kulso/543736) – Nitriansky kraj · **69**
-- [Servisný/-ná technik/technička – záložné zdroje energie](https://haszno.com/hu/allasok/kulso/543729) – Banská Bystrica · **71**
-- [Konštruktér / Konštruktérka](https://haszno.com/hu/allasok/kulso/543727) – Trnavský kraj · **67**
-- [Vývojový senior konštruktér / konštruktérka](https://haszno.com/hu/allasok/kulso/543726) – Trnava · **71**
-- [Technik/technička zváracích robotov](https://haszno.com/hu/allasok/kulso/543723) – Piešťany · **65**
-- [Technik/ Technička údržby - vhodné aj pre absolventov](https://haszno.com/hu/allasok/kulso/543722) – Žilina · **67**
-- [Technik/Technička údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/543721) – Nitriansky kraj · **69**
-- [Inžinier/Inžinierka plánovania kvality](https://haszno.com/hu/allasok/kulso/543544) – Topolčany · **71**
-- [Stavebný technik/Stavebná technička](https://haszno.com/hu/allasok/kulso/543539) – Poprad · **71**
-- [Technik/Technička údržby výrobných zariadení - víkendová zmena](https://haszno.com/hu/allasok/kulso/543534) – Nitriansky kraj · **69**
-- [Technik / Technička údržby](https://haszno.com/hu/allasok/kulso/543531) – Michalovce · **69**
-- [Inžinier/ka elektroniky ovládacích programov](https://haszno.com/hu/allasok/kulso/543522) – Topolčany · **69**
-- [Elektronik inžinier/ka](https://haszno.com/hu/allasok/kulso/543521) – Topolčany · **71**
-- [Inžinier/ka testovacích zariadení](https://haszno.com/hu/allasok/kulso/543311) – Trenčiansky kraj · **69**
-- [Inžinier/ka vývoja a dizajnu elektroniky](https://haszno.com/hu/allasok/kulso/543310) – Trenčiansky kraj · **69**
-- [Senior Project Quality Engineer/-ka](https://haszno.com/hu/allasok/kulso/543297) – Trnava · **71**
-- [Procesný/á inžinier/ka](https://haszno.com/hu/allasok/kulso/543296) – Trenčiansky kraj · **71**
-- [Inžinier/ Inžinierka kvality](https://haszno.com/hu/allasok/kulso/542903) – Hlohovec · **69**
-- [Design Engineer – Konštruktér/Konštruktérka](https://haszno.com/hu/allasok/kulso/542887) – Topolčany · **74**
-- [Senior systemový/á inžinier/ka](https://haszno.com/hu/allasok/kulso/542884) – Bratislava · **76**
-- [Junior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541458) – Topolčany · **74**
-- [Senior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541457) – Topolčany · **72**
-- [Elektrokonštruktér/ Elektrokonštruktérka](https://haszno.com/hu/allasok/kulso/541454) – Trenčiansky kraj · **72**
-- [Technik/technička kvality – lakovňa](https://haszno.com/hu/allasok/kulso/541452) – Dolný Kubín · **68**
-- [Lead design engineer](https://haszno.com/hu/allasok/kulso/541450) – Topolčany · **74**
-- [Patentový inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/541447) – Nitriansky kraj · **70**
+- [PLC Inžinier/-ka pre priemyselnú automatizáciu](https://haszno.com/hu/allasok/kulso/580600) – Nitra · **74**
+- [Stavbyvedúci/-ca - inžinierske stavby](https://haszno.com/hu/allasok/kulso/544596) – Bratislavský kraj · **71**
+- [Inžinier kvality / Inžinierka kvality](https://haszno.com/hu/allasok/kulso/544410) – Trenčiansky kraj · **62**
+- [Technik/čka údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/544403) – Nitriansky kraj · **62**
+- [Junior Tool Engineer/-ka](https://haszno.com/hu/allasok/kulso/544400) – Nitra · **64**
+- [Procesný inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544192) – Trenčiansky kraj · **67**
+- [Procesný inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/544189) – Hlohovec · **62**
+- [Inžinier/ Inžinierka kvality](https://haszno.com/hu/allasok/kulso/544185) – Trenčiansky kraj · **67**
+- [Lean inžinier/ inžinierka](https://haszno.com/hu/allasok/kulso/544181) – Trenčiansky kraj · **67**
+- [Elektrotechnický/á Inžinier/ka](https://haszno.com/hu/allasok/kulso/544171) – Žilina · **71**
+- [3D Technik/čka kvality](https://haszno.com/hu/allasok/kulso/543943) – Bánovce nad Bebravou · **71**
+- [Junior automatizér/ka](https://haszno.com/hu/allasok/kulso/543932) – Nitriansky kraj · **71**
+- [Inžinier/Inžinierka dodávateľskej kvality](https://haszno.com/hu/allasok/kulso/543920) – Topolčany · **73**
+- [Technik/Technička pre výrobu](https://haszno.com/hu/allasok/kulso/543742) – Bratislava · **71**
+- [Procesný inžinier/ Procesná inžinierka](https://haszno.com/hu/allasok/kulso/543736) – Nitriansky kraj · **71**
+- [Servisný/-ná technik/technička – záložné zdroje energie](https://haszno.com/hu/allasok/kulso/543729) – Banská Bystrica · **73**
+- [Konštruktér / Konštruktérka](https://haszno.com/hu/allasok/kulso/543727) – Trnavský kraj · **69**
+- [Vývojový senior konštruktér / konštruktérka](https://haszno.com/hu/allasok/kulso/543726) – Trnava · **73**
+- [Technik/technička zváracích robotov](https://haszno.com/hu/allasok/kulso/543723) – Piešťany · **67**
+- [Technik/ Technička údržby - vhodné aj pre absolventov](https://haszno.com/hu/allasok/kulso/543722) – Žilina · **69**
+- [Technik/Technička údržby výrobných zariadení](https://haszno.com/hu/allasok/kulso/543721) – Nitriansky kraj · **71**
+- [Inžinier/Inžinierka plánovania kvality](https://haszno.com/hu/allasok/kulso/543544) – Topolčany · **73**
+- [Stavebný technik/Stavebná technička](https://haszno.com/hu/allasok/kulso/543539) – Poprad · **73**
+- [Technik/Technička údržby výrobných zariadení - víkendová zmena](https://haszno.com/hu/allasok/kulso/543534) – Nitriansky kraj · **71**
+- [Technik / Technička údržby](https://haszno.com/hu/allasok/kulso/543531) – Michalovce · **71**
+- [Inžinier/ka elektroniky ovládacích programov](https://haszno.com/hu/allasok/kulso/543522) – Topolčany · **71**
+- [Elektronik inžinier/ka](https://haszno.com/hu/allasok/kulso/543521) – Topolčany · **73**
+- [Inžinier/ka testovacích zariadení](https://haszno.com/hu/allasok/kulso/543311) – Trenčiansky kraj · **71**
+- [Inžinier/ka vývoja a dizajnu elektroniky](https://haszno.com/hu/allasok/kulso/543310) – Trenčiansky kraj · **71**
+- [Senior Project Quality Engineer/-ka](https://haszno.com/hu/allasok/kulso/543297) – Trnava · **73**
+- [Procesný/á inžinier/ka](https://haszno.com/hu/allasok/kulso/543296) – Trenčiansky kraj · **73**
+- [Inžinier/ Inžinierka kvality](https://haszno.com/hu/allasok/kulso/542903) – Hlohovec · **71**
+- [Design Engineer – Konštruktér/Konštruktérka](https://haszno.com/hu/allasok/kulso/542887) – Topolčany · **76**
+- [Senior systemový/á inžinier/ka](https://haszno.com/hu/allasok/kulso/542884) – Bratislava · **78**
+- [Junior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541458) – Topolčany · **76**
+- [Senior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541457) – Topolčany · **74**
+- [Elektrokonštruktér/ Elektrokonštruktérka](https://haszno.com/hu/allasok/kulso/541454) – Trenčiansky kraj · **74**
+- [Technik/technička kvality – lakovňa](https://haszno.com/hu/allasok/kulso/541452) – Dolný Kubín · **70**
+- [Lead design engineer](https://haszno.com/hu/allasok/kulso/541450) – Topolčany · **76**
+- [Patentový inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/541447) – Nitriansky kraj · **72**
 
 ## LUTO Group SK, s.r.o. (3)
 
@@ -1314,24 +1314,24 @@ Haszno Score: **77**/100
 
 ## Manuvia, a. s. (16)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Technik bioplynovej stanice (m/ž)](https://haszno.com/hu/allasok/kulso/636614) – Sačurov · **76**
-- [Revízny technik zdvíhacích zariadení (m/ž), región Nitra](https://haszno.com/hu/allasok/kulso/545780) – Nitriansky kraj · **62**
-- [Procesný inžinier pre štíhlu výrobu (m/ž)](https://haszno.com/hu/allasok/kulso/545617) – Nové Mesto nad Váhom · **67**
-- [Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/545616) – Prešov · **67**
-- [Zmenový technik (elektrikár) (m/ž) -par.22/23 - TOP výrobca](https://haszno.com/hu/allasok/kulso/545615) – Trnavský kraj · **69**
-- [Učiteľ Biológie s aktívnou angličtinou pre súkromné gymnázium m/ž](https://haszno.com/hu/allasok/kulso/545614) – Trnava · **71**
-- [Process Quality Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/545604) – Košice · **71**
-- [Inžinier pre starostlivosť o zákaznícku kvalitu (m/ž)](https://haszno.com/hu/allasok/kulso/545603) – Košický kraj · **71**
-- [Inžinier kvality strojárskej výroby (m/ž)](https://haszno.com/hu/allasok/kulso/545402) – Prešov · **73**
-- [Servisný inžinier laserových strojov (m/ž)](https://haszno.com/hu/allasok/kulso/545400) – Košický kraj · **71**
-- [Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/545387) – Nitriansky kraj · **66**
-- [Technik(m,ž) kvality vo výrobe 12 hod zmeny](https://haszno.com/hu/allasok/kulso/545223) – Kechnec, okres Košice - okolie · **71**
-- [Inžinier údržby (m/ž)](https://haszno.com/hu/allasok/kulso/545215) – Košice · **71**
-- [Inžinier údržby (m/ž)](https://haszno.com/hu/allasok/kulso/545214) – Košický kraj · **71**
-- [Technik inteligentných elektroinštalácií (m/ž)](https://haszno.com/hu/allasok/kulso/545210) – Bratislava · **71**
-- [Manufacturing Engineer m/ž](https://haszno.com/hu/allasok/kulso/545208) – Lozorno · **73**
+- [Technik bioplynovej stanice (m/ž)](https://haszno.com/hu/allasok/kulso/636614) – Sačurov · **78**
+- [Revízny technik zdvíhacích zariadení (m/ž), región Nitra](https://haszno.com/hu/allasok/kulso/545780) – Nitriansky kraj · **64**
+- [Procesný inžinier pre štíhlu výrobu (m/ž)](https://haszno.com/hu/allasok/kulso/545617) – Nové Mesto nad Váhom · **69**
+- [Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/545616) – Prešov · **69**
+- [Zmenový technik (elektrikár) (m/ž) -par.22/23 - TOP výrobca](https://haszno.com/hu/allasok/kulso/545615) – Trnavský kraj · **71**
+- [Učiteľ Biológie s aktívnou angličtinou pre súkromné gymnázium m/ž](https://haszno.com/hu/allasok/kulso/545614) – Trnava · **73**
+- [Process Quality Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/545604) – Košice · **73**
+- [Inžinier pre starostlivosť o zákaznícku kvalitu (m/ž)](https://haszno.com/hu/allasok/kulso/545603) – Košický kraj · **73**
+- [Inžinier kvality strojárskej výroby (m/ž)](https://haszno.com/hu/allasok/kulso/545402) – Prešov · **75**
+- [Servisný inžinier laserových strojov (m/ž)](https://haszno.com/hu/allasok/kulso/545400) – Košický kraj · **73**
+- [Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/545387) – Nitriansky kraj · **68**
+- [Technik(m,ž) kvality vo výrobe 12 hod zmeny](https://haszno.com/hu/allasok/kulso/545223) – Kechnec, okres Košice - okolie · **73**
+- [Inžinier údržby (m/ž)](https://haszno.com/hu/allasok/kulso/545215) – Košice · **73**
+- [Inžinier údržby (m/ž)](https://haszno.com/hu/allasok/kulso/545214) – Košický kraj · **73**
+- [Technik inteligentných elektroinštalácií (m/ž)](https://haszno.com/hu/allasok/kulso/545210) – Bratislava · **73**
+- [Manufacturing Engineer m/ž](https://haszno.com/hu/allasok/kulso/545208) – Lozorno · **75**
 
 ## Maplan s. r. o. (1)
 
@@ -1575,9 +1575,9 @@ Haszno Score: **65**/100
 
 ## NATEK SLOVAKIA, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **83**/100
 
-- [PLC Commissioning Engineer](https://haszno.com/hu/allasok/kulso/581974) – Košice · **79**
+- [PLC Commissioning Engineer](https://haszno.com/hu/allasok/kulso/581974) – Košice · **83**
 
 ## NEEDLE RECRUITMENT s.r.o. (2)
 
@@ -1638,10 +1638,10 @@ Haszno Score: **72**/100
 
 ## O2 Slovakia, s.r.o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Senior SOC Engineer – L2/L3](https://haszno.com/hu/allasok/kulso/587897) – Bratislava · **67**
-- [Tím líder pre automatizáciu a AI zákazníckeho centra](https://haszno.com/hu/allasok/kulso/582218) – Banská Bystrica · **67**
+- [Senior SOC Engineer – L2/L3](https://haszno.com/hu/allasok/kulso/587897) – Bratislava · **69**
+- [Tím líder pre automatizáciu a AI zákazníckeho centra](https://haszno.com/hu/allasok/kulso/582218) – Banská Bystrica · **69**
 
 ## OB Partners s.r.o. (1)
 
@@ -2235,9 +2235,9 @@ Haszno Score: **68**/100
 
 ## TRANSFER \| Personálna agentúra (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Inžinier procesnej kvality (m/ž) \| Kechnec \| Mzda od 1 800 €](https://haszno.com/hu/allasok/kulso/579026) – Košický kraj · **71**
+- [Inžinier procesnej kvality (m/ž) \| Kechnec \| Mzda od 1 800 €](https://haszno.com/hu/allasok/kulso/579026) – Košický kraj · **73**
 
 ## Trenkwalder, a. s. (1)
 

@@ -67,9 +67,9 @@ Haszno Score: **76**/100
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Brigáda pre študentov - Predavač/Pokladník (m/ž)](https://haszno.com/hu/allasok/kulso/587969) – Levice · **67**
+- [Brigáda pre študentov - Predavač/Pokladník (m/ž)](https://haszno.com/hu/allasok/kulso/587969) – Levice · **69**
 
 ## Constellium Extrusions Levice s.r.o. (4)
 
@@ -130,12 +130,12 @@ Haszno Score: **60**/100
 
 ## INDEX NOSLUŠ s.r.o. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Si technický typ? Poď pracovať ako Zoraďovač/ka do závodu v Leviciach!](https://haszno.com/hu/allasok/kulso/673027) – Levice - priemyselný park, Levice · **82**
-- [Začni nový rok s novou prácou \: Poď pracovať ako Linkový operátor v Leviciach!](https://haszno.com/hu/allasok/kulso/673026) – Levice · **82**
-- [Poď pracovať ako Zoraďovač/ka do závodu v Leviciach - stabilná práca a mzda až do 1550€](https://haszno.com/hu/allasok/kulso/575041) – Levice - priemyselný park, Levice · **77**
-- [Hľadáme šikovných operátorov do závodu v Leviciach - nástup už od januára 2027!](https://haszno.com/hu/allasok/kulso/575040) – Levice · **77**
+- [Si technický typ? Poď pracovať ako Zoraďovač/ka do závodu v Leviciach!](https://haszno.com/hu/allasok/kulso/673027) – Levice - priemyselný park, Levice · **84**
+- [Začni nový rok s novou prácou \: Poď pracovať ako Linkový operátor v Leviciach!](https://haszno.com/hu/allasok/kulso/673026) – Levice · **84**
+- [Poď pracovať ako Zoraďovač/ka do závodu v Leviciach - stabilná práca a mzda až do 1550€](https://haszno.com/hu/allasok/kulso/575041) – Levice - priemyselný park, Levice · **79**
+- [Hľadáme šikovných operátorov do závodu v Leviciach - nástup už od januára 2027!](https://haszno.com/hu/allasok/kulso/575040) – Levice · **79**
 
 ## IT - svet mladých, o.z. (1)
 
@@ -194,9 +194,9 @@ Haszno Score: **79**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Pracuj ako operátor/ka výroby v Leviciach!](https://haszno.com/hu/allasok/kulso/585182) – Levice · **67**
+- [Pracuj ako operátor/ka výroby v Leviciach!](https://haszno.com/hu/allasok/kulso/585182) – Levice · **69**
 
 ## MERKURY SHOP s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Senec · Slovakia – Szlovákia
 
-84 open jobs · 58 companies · Haszno Score 72/100
+84 open jobs · 58 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -146,11 +146,11 @@ Haszno Score: **78**/100
 
 ## INDEX NOSLUŠ s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Nástup od januára 2027 - Pracuj na výrobe sedačiek do lietadiel – Senec, mzda až 1 349 €](https://haszno.com/hu/allasok/kulso/733887) – Senec · **82**
-- [TOP práca len na 1 zmenu v Senci? Len ranné + doprava z Pezinka zdarma, práca vhodnejšia pre mužov!](https://haszno.com/hu/allasok/kulso/733882) – Logistický park Senec, Senec · **84**
-- [Hľadáme operátorov registratúrneho strediska s VZV v Senci. Mzda 1400€.](https://haszno.com/hu/allasok/kulso/578254) – Senec · **78**
+- [Nástup od januára 2027 - Pracuj na výrobe sedačiek do lietadiel – Senec, mzda až 1 349 €](https://haszno.com/hu/allasok/kulso/733887) – Senec · **84**
+- [TOP práca len na 1 zmenu v Senci? Len ranné + doprava z Pezinka zdarma, práca vhodnejšia pre mužov!](https://haszno.com/hu/allasok/kulso/733882) – Logistický park Senec, Senec · **86**
+- [Hľadáme operátorov registratúrneho strediska s VZV v Senci. Mzda 1400€.](https://haszno.com/hu/allasok/kulso/578254) – Senec · **80**
 
 ## isklad (FREE Company s.r.o.) (1)
 
@@ -324,9 +324,9 @@ Haszno Score: **66**/100
 
 ## TRANSFER \| Personálna agentúra (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Práca na retraku v Senci na jednu zmenu – 1 500 €, týždenné zálohy + doprava z okolia!](https://haszno.com/hu/allasok/kulso/592634) – Senec · **65**
+- [Práca na retraku v Senci na jednu zmenu – 1 500 €, týždenné zálohy + doprava z okolia!](https://haszno.com/hu/allasok/kulso/592634) – Senec · **67**
 
 ## TRINITY HOTELS, s.r.o. (1)
 

@@ -1,11 +1,19 @@
 # Estonia – Észtország
 
-1,015 open jobs · 350 companies · Haszno Score 56/100 · 🆕 2 new in 24 h
+1,023 open jobs · 351 companies · Haszno Score 56/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Diviisi Kulujuht](https://haszno.com/hu/allasok/kulso/752453) – Kaitseressursside Amet – Estonia · **56** · 🆕
+- [Staabiallohvitser](https://haszno.com/hu/allasok/kulso/752452) – Kaitseressursside Amet – Estonia · **56** · 🆕
+- [Staabiohvitser](https://haszno.com/hu/allasok/kulso/752451) – Kaitseressursside Amet – Estonia · **56** · 🆕
+- [Hooldustehnik](https://haszno.com/hu/allasok/kulso/752450) – Ensto Estonia AS – Estonia · **67** · 🆕
+- [Kaupluse töötaja Stroomi Maximas (Tuulemaa 20)](https://haszno.com/hu/allasok/kulso/752449) – MAXIMA Eesti OÜ – Estonia · **56** · 🆕
+- [Õendusjuht hospiitsosakonda](https://haszno.com/hu/allasok/kulso/752448) – Põhja-Eesti Regionaalhaigla SA – Tallinn · **72** · 🆕
+- [Arst taastusravi keskusesse](https://haszno.com/hu/allasok/kulso/752447) – Põhja-Eesti Regionaalhaigla SA – Tallinn · **72** · 🆕
+- [Personalipartner - tule ja aita ehitada tugevat meeskonda Arensis!](https://haszno.com/hu/allasok/kulso/752446) – Brandem Baltic OÜ – Tartu vald · **62** · 🆕
 - [QRFi sõdur](https://haszno.com/hu/allasok/kulso/750340) – Kaitseressursside Amet – Estonia · **56** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738345) – Mindrift – Estonia · **77** · 🆕
 
@@ -243,10 +251,11 @@ Haszno Score: **55**/100
 - [Senior Product Financial Controller](https://haszno.com/hu/allasok/kulso/592257) – Estonia · remote · **59**
 - [Staff Product Analyst, Rides Matching (Team Lead)](https://haszno.com/hu/allasok/kulso/591840) – Estonia · remote · **62**
 
-## Brandem Baltic OÜ (2)
+## Brandem Baltic OÜ (3)
 
-Haszno Score: **59**/100
+Haszno Score: **60**/100
 
+- [Personalipartner - tule ja aita ehitada tugevat meeskonda Arensis!](https://haszno.com/hu/allasok/kulso/752446) – Tartu vald · **62** · 🆕
 - [B2B müügispetsialist - tule kasvata Kinnisvara24 reklaamimüüki!](https://haszno.com/hu/allasok/kulso/611141) – Estonia · remote · **57**
 - [Raamatupidaja - võta enda kanda kiiresti kasvava grupi igapäevane raamatupidamine!](https://haszno.com/hu/allasok/kulso/590478) – Estonia · remote · **60**
 
@@ -510,6 +519,12 @@ Haszno Score: **56**/100
 
 - [Keskkonna- ja heakorraspetsialist](https://haszno.com/hu/allasok/kulso/610938) – Estonia · **54**
 - [Palupera Põhikooli direktor](https://haszno.com/hu/allasok/kulso/592298) – Palupera küla · **57**
+
+## Ensto Estonia AS (1)
+
+Haszno Score: **67**/100
+
+- [Hooldustehnik](https://haszno.com/hu/allasok/kulso/752450) – Estonia · **67** · 🆕
 
 ## Ericsson Estonia AS (2)
 
@@ -896,10 +911,13 @@ Haszno Score: **52**/100
 - [Müüja - klienditeenindaja - Tähesaju JYSK](https://haszno.com/hu/allasok/kulso/591891) – Estonia · **52**
 - [Osakonna vastutav - Viljandi - (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/591733) – Estonia · **52**
 
-## Kaitseressursside Amet (60)
+## Kaitseressursside Amet (63)
 
 Haszno Score: **53**/100
 
+- [Diviisi Kulujuht](https://haszno.com/hu/allasok/kulso/752453) – Estonia · **56** · 🆕
+- [Staabiallohvitser](https://haszno.com/hu/allasok/kulso/752452) – Estonia · **56** · 🆕
+- [Staabiohvitser](https://haszno.com/hu/allasok/kulso/752451) – Estonia · **56** · 🆕
 - [QRFi sõdur](https://haszno.com/hu/allasok/kulso/750340) – Estonia · **56** · 🆕
 - [Hambaarst](https://haszno.com/hu/allasok/kulso/651021) – Estonia · **56**
 - [Rahandus- ja eelarveosakonna juhataja](https://haszno.com/hu/allasok/kulso/636392) – Estonia · **56**
@@ -1236,10 +1254,11 @@ Haszno Score: **46**/100
 
 - [Müügikonsultant](https://haszno.com/hu/allasok/kulso/591824) – Estonia · **46**
 
-## MAXIMA Eesti OÜ (30)
+## MAXIMA Eesti OÜ (31)
 
 Haszno Score: **52**/100
 
+- [Kaupluse töötaja Stroomi Maximas (Tuulemaa 20)](https://haszno.com/hu/allasok/kulso/752449) – Estonia · **56** · 🆕
 - [Vahetuse vanem Sindi Maximas](https://haszno.com/hu/allasok/kulso/613450) – Estonia · **51**
 - [Kaupluse töötaja Tartu Vahi küla Maximas](https://haszno.com/hu/allasok/kulso/613365) – Estonia · **51**
 - [Vahetuse juht Valga Maximas](https://haszno.com/hu/allasok/kulso/613359) – Estonia · **51**
@@ -1521,10 +1540,12 @@ Haszno Score: **58**/100
 - [Software Engineer (Data Delivery)](https://haszno.com/hu/allasok/kulso/591984) – Estonia · remote · **59**
 - [QA Engineer](https://haszno.com/hu/allasok/kulso/591672) – Estonia · **51**
 
-## Põhja-Eesti Regionaalhaigla SA (11)
+## Põhja-Eesti Regionaalhaigla SA (13)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
+- [Õendusjuht hospiitsosakonda](https://haszno.com/hu/allasok/kulso/752448) – Tallinn · **72** · 🆕
+- [Arst taastusravi keskusesse](https://haszno.com/hu/allasok/kulso/752447) – Tallinn · **72** · 🆕
 - [Õendusjuht taastusravi keskusesse](https://haszno.com/hu/allasok/kulso/612052) – Tallinn · **67**
 - [Õde õendusabi keskusesse](https://haszno.com/hu/allasok/kulso/611943) – Tallinn · **67**
 - [Õde mäluhäirete osakonda](https://haszno.com/hu/allasok/kulso/611140) – Tallinn · **67**

@@ -1,17 +1,16 @@
 # Singapore – Szingapúr
 
-78 open jobs · 53 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+78 open jobs · 53 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start](https://haszno.com/hu/allasok/kulso/750149) – ByteDance – Singapore · **68** · 🆕
 - [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://haszno.com/hu/allasok/kulso/751214) – Semgrep – Singapore · remote · **75** · 🆕
 - [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – KPMG Singapore – Singapore · **65** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/739207) – SHIELD – Singapore · **65** · 🆕
 - [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – BJAK – Singapore · remote · **80** · 🆕
-- [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – GitLab – Singapore · remote · **83** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -118,7 +117,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – Singapore · remote · **83** · 🆕
+- [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – Singapore · remote · **83**
 - [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **78**
 - [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – Singapore · remote · **78**
 - [Customer Success Engineer, Singapore](https://haszno.com/hu/allasok/kulso/533428) – Singapore · remote · **74**

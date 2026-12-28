@@ -1,8 +1,12 @@
 # Topoľčany · Slovakia – Szlovákia
 
-55 open jobs · 30 companies · Haszno Score 72/100
+55 open jobs · 30 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Analytik/-čka nákladov](https://haszno.com/hu/allasok/kulso/752473) – Lugera &amp; Maklér spol.s r.o. – Topolčany · **78** · 🆕
 
 ## AB-COM, s.r.o. (1)
 
@@ -92,27 +96,27 @@ Haszno Score: **71**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (12)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Analytik/-čka nákladov](https://haszno.com/hu/allasok/kulso/544183) – Topolčany · **67**
-- [Špecialista/-tka funkčnej bezpečnosti](https://haszno.com/hu/allasok/kulso/544182) – Topolčany · **65**
-- [Logistický inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/543941) – Topolčany · **69**
-- [Inžinier/Inžinierka dodávateľskej kvality](https://haszno.com/hu/allasok/kulso/543920) – Topolčany · **71**
-- [Inžinier/Inžinierka plánovania kvality](https://haszno.com/hu/allasok/kulso/543544) – Topolčany · **71**
-- [Inžinier/ka elektroniky ovládacích programov](https://haszno.com/hu/allasok/kulso/543522) – Topolčany · **69**
-- [Elektronik inžinier/ka](https://haszno.com/hu/allasok/kulso/543521) – Topolčany · **71**
-- [Expert/ka na architektúru elektronických systémov](https://haszno.com/hu/allasok/kulso/543520) – Topolčany · **71**
-- [Design Engineer – Konštruktér/Konštruktérka](https://haszno.com/hu/allasok/kulso/542887) – Topolčany · **74**
-- [Junior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541458) – Topolčany · **74**
-- [Senior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541457) – Topolčany · **72**
-- [Lead design engineer](https://haszno.com/hu/allasok/kulso/541450) – Topolčany · **74**
+- [Analytik/-čka nákladov](https://haszno.com/hu/allasok/kulso/752473) – Topolčany · **78** · 🆕
+- [Špecialista/-tka funkčnej bezpečnosti](https://haszno.com/hu/allasok/kulso/544182) – Topolčany · **67**
+- [Logistický inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/543941) – Topolčany · **71**
+- [Inžinier/Inžinierka dodávateľskej kvality](https://haszno.com/hu/allasok/kulso/543920) – Topolčany · **73**
+- [Inžinier/Inžinierka plánovania kvality](https://haszno.com/hu/allasok/kulso/543544) – Topolčany · **73**
+- [Inžinier/ka elektroniky ovládacích programov](https://haszno.com/hu/allasok/kulso/543522) – Topolčany · **71**
+- [Elektronik inžinier/ka](https://haszno.com/hu/allasok/kulso/543521) – Topolčany · **73**
+- [Expert/ka na architektúru elektronických systémov](https://haszno.com/hu/allasok/kulso/543520) – Topolčany · **73**
+- [Design Engineer – Konštruktér/Konštruktérka](https://haszno.com/hu/allasok/kulso/542887) – Topolčany · **76**
+- [Junior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541458) – Topolčany · **76**
+- [Senior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541457) – Topolčany · **74**
+- [Lead design engineer](https://haszno.com/hu/allasok/kulso/541450) – Topolčany · **76**
 
 ## Manuvia, a. s. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Monter/ka - práca na 1 zmenu Topoľčany](https://haszno.com/hu/allasok/kulso/641144) – Topoľčany · **69**
-- [Monter/ka - práca na 1 zmenu Topoľčany](https://haszno.com/hu/allasok/kulso/640349) – Topoľčany · **69**
+- [Monter/ka - práca na 1 zmenu Topoľčany](https://haszno.com/hu/allasok/kulso/641144) – Topoľčany · **71**
+- [Monter/ka - práca na 1 zmenu Topoľčany](https://haszno.com/hu/allasok/kulso/640349) – Topoľčany · **71**
 
 ## Pankl Automotive Slovakia s.r.o. (3)
 
@@ -160,9 +164,9 @@ Haszno Score: **69**/100
 
 ## TRANSFER \| Personálna agentúra (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Staňte sa súčasťou stabilnej spoločnosti pri Nitre! Hľadáme surovinára – doprava zdarma a práca na približne 6 mesiacov (zastupovanie počas PN).](https://haszno.com/hu/allasok/kulso/595023) – Topoľčany · **60**
+- [Staňte sa súčasťou stabilnej spoločnosti pri Nitre! Hľadáme surovinára – doprava zdarma a práca na približne 6 mesiacov (zastupovanie počas PN).](https://haszno.com/hu/allasok/kulso/595023) – Topoľčany · **62**
 
 ## TRIO LEKÁRNE družstvo (1)
 

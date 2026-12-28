@@ -1,13 +1,12 @@
 # Türkiye – Törökország
 
-19 open jobs · 10 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+19 open jobs · 10 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Remote Sachbearbeiter/in Forderungsmanagement (Inbound &amp; Outbound) (m/w/d)](https://haszno.com/hu/allasok/kulso/747732) – Simplyright GmbH – Turkey · **85** · 🆕
-- [Senior Marketing &amp; Launch Lead, German Speaking (D2C E-Commerce)](https://haszno.com/hu/allasok/kulso/738383) – DigiHyre – Turkey · **73** · 🆕
 
 ## Bentego (1)
 
@@ -31,7 +30,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Senior Marketing &amp; Launch Lead, German Speaking (D2C E-Commerce)](https://haszno.com/hu/allasok/kulso/738383) – Turkey · **73** · 🆕
+- [Senior Marketing &amp; Launch Lead, German Speaking (D2C E-Commerce)](https://haszno.com/hu/allasok/kulso/738383) – Turkey · **73**
 
 ## EverAI (2)
 

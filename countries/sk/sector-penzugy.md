@@ -367,9 +367,9 @@ Haszno Score: **71**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/548259) – Horná Streda · **78**
+- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/548259) – Horná Streda · **80**
 
 ## Ing. Milan Singhofer s.r.o. - Broker Consulting, a.s. (1)
 
@@ -434,10 +434,10 @@ Haszno Score: **74**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [HR &amp; Payroll špecialista/špecialistka](https://haszno.com/hu/allasok/kulso/544193) – Trenčiansky kraj · **65**
-- [Senior Audítor/Audítorka](https://haszno.com/hu/allasok/kulso/544170) – Banská Bystrica · **69**
+- [HR &amp; Payroll špecialista/špecialistka](https://haszno.com/hu/allasok/kulso/544193) – Trenčiansky kraj · **67**
+- [Senior Audítor/Audítorka](https://haszno.com/hu/allasok/kulso/544170) – Banská Bystrica · **71**
 
 ## MAHLE Thermal and Fluid Systems Senica s. r. o. (1)
 
@@ -454,17 +454,17 @@ Haszno Score: **85**/100
 
 ## Manuvia, a. s. (9)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [OSOBNÝ bankár (m/ž) - pre Stabilnú TOP banku na trhu](https://haszno.com/hu/allasok/kulso/739792) – Bratislava · **76**
-- [Privátny INVESTIČNÝ bankár (m/ž) - až 12 platov navyše na ODMENÁCH](https://haszno.com/hu/allasok/kulso/739791) – Bratislava · **76**
-- [PREMIUM bankár (m/ž) na pobočku banky (+ až 12 platov na ODMENÁCH)](https://haszno.com/hu/allasok/kulso/739790) – Bratislava · **76**
-- [Manažér IT bezpečnosti (m/ž) - FINANCE sektor - STABILITA](https://haszno.com/hu/allasok/kulso/739787) – Žilina · **76**
-- [KAPITÁLOVÉ a finančné trhy - Teamleader na CENTRALU banky (m/ž)](https://haszno.com/hu/allasok/kulso/739786) – Bratislava · **76**
-- [Privátny Investičný bankár - Poprad (m/ž)](https://haszno.com/hu/allasok/kulso/636616) – Poprad, okres Poprad · **76**
-- [Senior Financial Controller pre výrobnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/615957) – Veľký Meder · **76**
-- [Samostatný HR&amp;Payroll špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/545398) – Ružomberok · **71**
-- [Finance controller (m/f)](https://haszno.com/hu/allasok/kulso/545060) – Stará Turá · **71**
+- [OSOBNÝ bankár (m/ž) - pre Stabilnú TOP banku na trhu](https://haszno.com/hu/allasok/kulso/739792) – Bratislava · **78**
+- [Privátny INVESTIČNÝ bankár (m/ž) - až 12 platov navyše na ODMENÁCH](https://haszno.com/hu/allasok/kulso/739791) – Bratislava · **78**
+- [PREMIUM bankár (m/ž) na pobočku banky (+ až 12 platov na ODMENÁCH)](https://haszno.com/hu/allasok/kulso/739790) – Bratislava · **78**
+- [Manažér IT bezpečnosti (m/ž) - FINANCE sektor - STABILITA](https://haszno.com/hu/allasok/kulso/739787) – Žilina · **78**
+- [KAPITÁLOVÉ a finančné trhy - Teamleader na CENTRALU banky (m/ž)](https://haszno.com/hu/allasok/kulso/739786) – Bratislava · **78**
+- [Privátny Investičný bankár - Poprad (m/ž)](https://haszno.com/hu/allasok/kulso/636616) – Poprad, okres Poprad · **78**
+- [Senior Financial Controller pre výrobnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/615957) – Veľký Meder · **78**
+- [Samostatný HR&amp;Payroll špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/545398) – Ružomberok · **73**
+- [Finance controller (m/f)](https://haszno.com/hu/allasok/kulso/545060) – Stará Turá · **73**
 
 ## Marlink s.r.o. - Maritime &amp; Enterprise Satellite Communications (1)
 
@@ -575,9 +575,9 @@ Haszno Score: **81**/100
 
 ## O2 Slovakia, s.r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Group Procurement &amp; Finance Data Architecture and Automation Manager](https://haszno.com/hu/allasok/kulso/582259) – Bratislava · **67**
+- [Group Procurement &amp; Finance Data Architecture and Automation Manager](https://haszno.com/hu/allasok/kulso/582259) – Bratislava · **69**
 
 ## ON Semiconductor Slovakia, a.s. (3)
 

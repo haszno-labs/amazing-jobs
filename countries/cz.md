@@ -1,15 +1,14 @@
 # Czechia – Csehország
 
-7,620 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
+7,620 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Senior Full-stack Developer (TypeScript/Node.JS) - Webcams](https://haszno.com/hu/allasok/kulso/736487) – Windy.com – Praha · **69** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738385) – Mindrift – Czechia · **77** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -1613,7 +1612,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **66**/100
 
-- [Senior Backend Engineer, Actors](https://haszno.com/hu/allasok/kulso/545507) – Praha · **65**
+- [Senior Backend Engineer, Actors](https://haszno.com/hu/allasok/kulso/545507) – Praha · **62**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/545506) – Praha · **65**
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/544893) – Praha · **60**
 - [Senior Search and Recommendations Engineer, Store](https://haszno.com/hu/allasok/kulso/544884) – Praha · remote · **60**
@@ -10660,3 +10659,11 @@ Haszno Score: **63**/100
 Haszno Score: **55**/100
 
 - [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **55**
+
+## IF FACILITY a.s. (3)
+
+Haszno Score: **65**/100
+
+- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/563171) – Praha · **61**
+- [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/562141) – Bruntál · **65**
+- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/561093) – Praha · **68**

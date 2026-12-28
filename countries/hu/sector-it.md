@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-373 open jobs · 218 companies · Haszno Score 78/100 · 🆕 12 new in 24 h
+372 open jobs · 218 companies · Haszno Score 78/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -205,9 +205,9 @@ Haszno Score: **90**/100
 - [Senior / Medior Fullstack (Java) Developer](https://haszno.com/hu/allasok/kulso/599165) – Budapest · **91**
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/599163) – Hatvan · **93**
 
-## Bosch Group (11)
+## Bosch Group (10)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/678627) – Maklar · **77**
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/546201) – Hungary · **70**
@@ -215,7 +215,6 @@ Haszno Score: **68**/100
 - [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/546199) – Hungary · **70**
 - [Linux Szerver gyakornok](https://haszno.com/hu/allasok/kulso/517787) – Budapest, , Hungary · **64**
 - [Szoftverfejlesztő \| Software Developer](https://haszno.com/hu/allasok/kulso/507686) – Hungary · **75**
-- [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/501432) – Hatvan, , Hungary · **59**
 - [IT Portfolio Tracker &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/392328) – Hungary · **67**
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/392327) – Hungary · **67**
 - [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/392326) – Hungary · **67**
@@ -489,9 +488,9 @@ Haszno Score: **78**/100
 
 ## EY (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [IT Audit Manager](https://haszno.com/hu/allasok/kulso/654120) – Budapest · **84**
+- [IT Audit Manager](https://haszno.com/hu/allasok/kulso/654120) – Budapest · **79**
 
 ## Fachhochschule Nordwestschweiz (1)
 
@@ -1017,9 +1016,9 @@ Haszno Score: **73**/100
 
 ## OPSWAT (1)
 
-Haszno Score: **89**/100
+Haszno Score: **87**/100
 
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/599773) – Budapest, Hungary · **89**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/599773) – Budapest, Hungary · **87**
 
 ## Pannonjob Kft. (4)
 

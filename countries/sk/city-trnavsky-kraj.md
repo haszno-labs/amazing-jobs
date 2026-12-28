@@ -1,6 +1,6 @@
 # Trnavský kraj · Slovakia – Szlovákia
 
-72 open jobs · 59 companies · Haszno Score 73/100
+73 open jobs · 60 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -135,9 +135,9 @@ Haszno Score: **66**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Senior B2B Obchodný zástupca m/ž (odpadové hospodárstvo / služby) – auto aj na súkromné účely + možnosť kariérneho rastu](https://haszno.com/hu/allasok/kulso/581838) – Bratislavský kraj, Trnavský kraj · **79**
+- [Senior B2B Obchodný zástupca m/ž (odpadové hospodárstvo / služby) – auto aj na súkromné účely + možnosť kariérneho rastu](https://haszno.com/hu/allasok/kulso/581838) – Bratislavský kraj, Trnavský kraj · **81**
 
 ## KLIMATECH s. r. o. (1)
 
@@ -201,13 +201,13 @@ Haszno Score: **82**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (5)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Dispečer/dispečerka](https://haszno.com/hu/allasok/kulso/543925) – Trnavský kraj · **69**
-- [Projektový Manažér/ Manažérka](https://haszno.com/hu/allasok/kulso/543924) – Trnavský kraj · **69**
-- [Konštruktér / Konštruktérka](https://haszno.com/hu/allasok/kulso/543727) – Trnavský kraj · **67**
-- [Obrábač/ obrábačka kovov](https://haszno.com/hu/allasok/kulso/543303) – Trnavský kraj · **67**
-- [Špeditér/Špeditérka](https://haszno.com/hu/allasok/kulso/541441) – Trnavský kraj · **72**
+- [Dispečer/dispečerka](https://haszno.com/hu/allasok/kulso/543925) – Trnavský kraj · **71**
+- [Projektový Manažér/ Manažérka](https://haszno.com/hu/allasok/kulso/543924) – Trnavský kraj · **71**
+- [Konštruktér / Konštruktérka](https://haszno.com/hu/allasok/kulso/543727) – Trnavský kraj · **69**
+- [Obrábač/ obrábačka kovov](https://haszno.com/hu/allasok/kulso/543303) – Trnavský kraj · **69**
+- [Špeditér/Špeditérka](https://haszno.com/hu/allasok/kulso/541441) – Trnavský kraj · **74**
 
 ## LUMAR parts s. r. o. (1)
 
@@ -227,11 +227,11 @@ Haszno Score: **81**/100
 
 ## Manuvia, a. s. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Zarábaj až do 1500€ ako vodič/ka VZV v Trnave. Volaj 0911 828 207.](https://haszno.com/hu/allasok/kulso/585285) – Trnavský kraj · **69**
-- [Hlohovec - Hľadáme operátorov/ky výroby- Možná mzda až 2060 eur (1986\*1.004)](https://haszno.com/hu/allasok/kulso/574977) – Trnavský kraj · **71**
-- [Zmenový technik (elektrikár) (m/ž) -par.22/23 - TOP výrobca](https://haszno.com/hu/allasok/kulso/545615) – Trnavský kraj · **69**
+- [Zarábaj až do 1500€ ako vodič/ka VZV v Trnave. Volaj 0911 828 207.](https://haszno.com/hu/allasok/kulso/585285) – Trnavský kraj · **71**
+- [Hlohovec - Hľadáme operátorov/ky výroby- Možná mzda až 2060 eur (1986\*1.004)](https://haszno.com/hu/allasok/kulso/574977) – Trnavský kraj · **73**
+- [Zmenový technik (elektrikár) (m/ž) -par.22/23 - TOP výrobca](https://haszno.com/hu/allasok/kulso/545615) – Trnavský kraj · **71**
 
 ## MIDESTA s.r.o. (1)
 
@@ -370,3 +370,9 @@ Haszno Score: **67**/100
 Haszno Score: **65**/100
 
 - [Vodič/ka nákladnej prepravy 6 dní práca / 6 dní voľno](https://haszno.com/hu/allasok/kulso/576788) – Trnavský kraj · **65**
+
+## Z - TRADE SK s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Obchodní zástupce (m/ž) pro Nitranský, Banskobystrický, Trnavský kraj](https://haszno.com/hu/allasok/kulso/608938) – Banskobystrický kraj, Trnavský kraj, Nitranský kraj · **69**

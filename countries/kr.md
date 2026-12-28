@@ -1,13 +1,12 @@
 # South Korea – Dél-Korea
 
-30 open jobs · 16 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+30 open jobs · 16 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [ML Engineer (Product)](https://haszno.com/hu/allasok/kulso/744910) – Toss – Seoul, South Korea · **69** · 🆕
-- [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/737369) – GitLab – South Korea · remote · **83** · 🆕
 
 ## Aghanim (1)
 
@@ -49,7 +48,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/737369) – South Korea · remote · **83** · 🆕
+- [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/737369) – South Korea · remote · **83**
 - [Enterprise Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/688787) – South Korea · remote · **83**
 - [Senior Regional Marketing Manager](https://haszno.com/hu/allasok/kulso/688785) – South Korea · remote · **81**
 - [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – South Korea · remote · **78**

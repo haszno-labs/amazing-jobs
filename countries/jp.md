@@ -1,14 +1,13 @@
 # Japan – Japán
 
-43 open jobs · 28 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+43 open jobs · 28 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – UpGuard – Japan · remote · **76** · 🆕
 - [Solution Engineer, Japan (m/f/d)](https://haszno.com/hu/allasok/kulso/747661) – Chaos – Japan · **70** · 🆕
-- [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – GitLab – Japan · remote · **81** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -90,7 +89,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – Japan · remote · **81** · 🆕
+- [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – Japan · remote · **81**
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **76**
 - [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **76**
 - [Business Development Representative, Japan](https://haszno.com/hu/allasok/kulso/504377) – Japan · remote · **76**

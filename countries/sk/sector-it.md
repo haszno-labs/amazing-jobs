@@ -887,10 +887,10 @@ Haszno Score: **79**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Solution Architect](https://haszno.com/hu/allasok/kulso/544176) – Bratislava · **73**
-- [IT špecialista/špecialistka pre Power BI](https://haszno.com/hu/allasok/kulso/543940) – Trenčiansky kraj · **67**
+- [Solution Architect](https://haszno.com/hu/allasok/kulso/544176) – Bratislava · **75**
+- [IT špecialista/špecialistka pre Power BI](https://haszno.com/hu/allasok/kulso/543940) – Trenčiansky kraj · **69**
 
 ## LYNX s.r.o. (1)
 
@@ -929,17 +929,17 @@ Haszno Score: **77**/100
 
 ## Manuvia, a. s. (9)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [IT Infrastructure Team Lead (Linux) (m/ž)](https://haszno.com/hu/allasok/kulso/640572) – Slovakia · **70**
-- [IT Security Specialist / Junior-Mid Cybersecurity Analyst (m/ž)](https://haszno.com/hu/allasok/kulso/640571) – Žilina · **78**
-- [Microsoft Intune Administrator - iOS, iPadOS &amp; Android (m/ž)](https://haszno.com/hu/allasok/kulso/640569) – Slovakia · **68**
-- [Technical Lead (m/f) -JAVA 8-21, React, Azure/AWS -GLOBAL project](https://haszno.com/hu/allasok/kulso/545784) – Bratislava · **69**
-- [Senior Specialist Client Services (m/f) - SCCM, MS Intune, M365](https://haszno.com/hu/allasok/kulso/545205) – Bratislava · **73**
-- [IT technik pre monitoring (m/ž)](https://haszno.com/hu/allasok/kulso/545061) – Bratislava · **73**
-- [Samostatný IT administrátor / IT špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/545059) – Vysoká pri Morave · **69**
-- [Specialist CLIENT Services (m/f) - SCCM, Windows, MS Intune](https://haszno.com/hu/allasok/kulso/545051) – Bratislava · **71**
-- [Skladník (m,ž) s VZV, Sap](https://haszno.com/hu/allasok/kulso/545049) – Kechnec, okres Košice - okolie · **69**
+- [IT Infrastructure Team Lead (Linux) (m/ž)](https://haszno.com/hu/allasok/kulso/640572) – Slovakia · **72**
+- [IT Security Specialist / Junior-Mid Cybersecurity Analyst (m/ž)](https://haszno.com/hu/allasok/kulso/640571) – Žilina · **80**
+- [Microsoft Intune Administrator - iOS, iPadOS &amp; Android (m/ž)](https://haszno.com/hu/allasok/kulso/640569) – Slovakia · **70**
+- [Technical Lead (m/f) -JAVA 8-21, React, Azure/AWS -GLOBAL project](https://haszno.com/hu/allasok/kulso/545784) – Bratislava · **71**
+- [Senior Specialist Client Services (m/f) - SCCM, MS Intune, M365](https://haszno.com/hu/allasok/kulso/545205) – Bratislava · **75**
+- [IT technik pre monitoring (m/ž)](https://haszno.com/hu/allasok/kulso/545061) – Bratislava · **75**
+- [Samostatný IT administrátor / IT špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/545059) – Vysoká pri Morave · **71**
+- [Specialist CLIENT Services (m/f) - SCCM, Windows, MS Intune](https://haszno.com/hu/allasok/kulso/545051) – Bratislava · **73**
+- [Skladník (m,ž) s VZV, Sap](https://haszno.com/hu/allasok/kulso/545049) – Kechnec, okres Košice - okolie · **71**
 
 ## Martur Slovakia Automotive Seating and Interiors s. r. o. (1)
 
@@ -1062,9 +1062,9 @@ Haszno Score: **76**/100
 
 ## NATEK SLOVAKIA, s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **72**/100
 
-- [Medior System Engineer – SCCM / MECM](https://haszno.com/hu/allasok/kulso/585367) – Košice · **68**
+- [Medior System Engineer – SCCM / MECM](https://haszno.com/hu/allasok/kulso/585367) – Košice · **72**
 
 ## Natuvion Slovakia s.r.o. (9)
 
@@ -1114,12 +1114,12 @@ Haszno Score: **71**/100
 
 ## O2 Slovakia, s.r.o. (4)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Network Security Engineer](https://haszno.com/hu/allasok/kulso/594550) – Bratislava · **63**
-- [SOC Analyst – L1/L2](https://haszno.com/hu/allasok/kulso/587898) – Bratislava · **67**
-- [Solution Architect / IT Designer](https://haszno.com/hu/allasok/kulso/587138) – Bratislavský kraj · **67**
-- [Junior Penetration Tester](https://haszno.com/hu/allasok/kulso/585852) – Bratislavský kraj · **67**
+- [Network Security Engineer](https://haszno.com/hu/allasok/kulso/594550) – Bratislava · **65**
+- [SOC Analyst – L1/L2](https://haszno.com/hu/allasok/kulso/587898) – Bratislava · **69**
+- [Solution Architect / IT Designer](https://haszno.com/hu/allasok/kulso/587138) – Bratislavský kraj · **69**
+- [Junior Penetration Tester](https://haszno.com/hu/allasok/kulso/585852) – Bratislavský kraj · **69**
 
 ## Odvoz a likvidácia odpadu a.s. (1)
 

@@ -10,10 +10,10 @@
 
 ## Abacus Medicine Group (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Specialist, Regulatory Affairs Compliance](https://haszno.com/hu/allasok/kulso/664476) – Budapest · **78**
-- [Regulatory Affairs Product Owner](https://haszno.com/hu/allasok/kulso/654114) – Budapest · **76**
+- [Regulatory Affairs Product Owner](https://haszno.com/hu/allasok/kulso/654114) – Budapest · **71**
 
 ## ABBYY (2)
 

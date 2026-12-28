@@ -1,6 +1,6 @@
 # France – Franciaország
 
-707 open jobs · 87 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+708 open jobs · 88 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -176,6 +176,12 @@ Haszno Score: **70**/100
 
 - [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Grenoble, Auvergne-Rhône-Alpes, France · **78**
 - [Senior AI Software Engineer (F/H)](https://haszno.com/hu/allasok/kulso/523515) – France · **61**
+
+## Doctolib (1)
+
+Haszno Score: **82**/100
+
+- [Senior AI Engineer (x/f/m)](https://haszno.com/hu/allasok/kulso/753162) – Nantes, Pays de la Loire, France · remote · **82**
 
 ## Dougs (3)
 

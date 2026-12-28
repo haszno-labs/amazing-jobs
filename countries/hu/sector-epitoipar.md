@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-290 open jobs · 200 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+291 open jobs · 201 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -480,6 +480,12 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Épületkarbantartási (Facility) Csoportvezető](https://haszno.com/hu/allasok/kulso/248549) – S · **70**
+
+## GSK (1)
+
+Haszno Score: **84**/100
+
+- [Kalibrációs &amp; Karbantartó Manager](https://haszno.com/hu/allasok/kulso/753148) – Gödöllő · **84**
 
 ## Gyori Szakkepzesi Centrum (2)
 

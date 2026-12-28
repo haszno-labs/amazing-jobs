@@ -1,10 +1,10 @@
 # India
 
-317 open jobs · 216 companies · Haszno Score 72/100 · 🆕 19 new in 24 h
+317 open jobs · 216 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [AI-Native Product Engineer](https://haszno.com/hu/allasok/kulso/752260) – Canibuild Au Pty Ltd – India · **81** · 🆕
 - [Senior Sigma Consultant](https://haszno.com/hu/allasok/kulso/752314) – Billigence – India · **75** · 🆕
@@ -22,9 +22,6 @@
 - [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – EXL – Noida, Uttar Pradesh, India · **78** · 🆕
 - [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – EXL – Noida, Uttar Pradesh, India · **76** · 🆕
 - [Director Business Development Strategic Accounts](https://haszno.com/hu/allasok/kulso/738363) – Weekday – India · **70** · 🆕
-- [Machine Learning Engineer - Internship](https://haszno.com/hu/allasok/kulso/738370) – Clear Demand – India · **73** · 🆕
-- [AI Platform Architect (Teradyne, India) (Remote, India, IN)](https://haszno.com/hu/allasok/kulso/738382) – Teradyne – India · **73** · 🆕
-- [Valuation Analyst](https://haszno.com/hu/allasok/kulso/738388) – World Business Lenders – India · **73** · 🆕
 
 ## 30 Sundays (1)
 
@@ -239,7 +236,7 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Machine Learning Engineer I](https://haszno.com/hu/allasok/kulso/738478) – India · **73**
-- [Machine Learning Engineer - Internship](https://haszno.com/hu/allasok/kulso/738370) – India · **73** · 🆕
+- [Machine Learning Engineer - Internship](https://haszno.com/hu/allasok/kulso/738370) – India · **73**
 
 ## Clixxo Broadband Private Limited (1)
 
@@ -1262,7 +1259,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **73**/100
 
-- [AI Platform Architect (Teradyne, India) (Remote, India, IN)](https://haszno.com/hu/allasok/kulso/738382) – India · **73** · 🆕
+- [AI Platform Architect (Teradyne, India) (Remote, India, IN)](https://haszno.com/hu/allasok/kulso/738382) – India · **73**
 
 ## TJX (1)
 
@@ -1395,9 +1392,9 @@ Haszno Score: **70**/100
 
 ## Welo Global (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Talent Specialist](https://haszno.com/hu/allasok/kulso/582856) – India · **75**
+- [Talent Specialist](https://haszno.com/hu/allasok/kulso/582856) – India · **73**
 
 ## WomenLift Health (1)
 
@@ -1409,7 +1406,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Valuation Analyst](https://haszno.com/hu/allasok/kulso/738388) – India · **73** · 🆕
+- [Valuation Analyst](https://haszno.com/hu/allasok/kulso/738388) – India · **73**
 
 ## YCP (1)
 

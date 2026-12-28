@@ -1,10 +1,16 @@
 # United States – Egyesült Államok
 
-9,523 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 327 new in 24 h
+9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 320 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2** · [3](us-3.md) · [4](us-4.md)
+
+## eClerx (1)
+
+Haszno Score: **63**/100
+
+- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/569231) – United States · **63**
 
 ## Eclipse Co., LLC (1)
 
@@ -11982,7 +11988,7 @@ Haszno Score: **71**/100
 
 - [\[Contract\] Senior Fraud, Waste, and Abuse Operations Associate](https://haszno.com/hu/allasok/kulso/643370) – United States · **72**
 - [Director, Corporate Strategy](https://haszno.com/hu/allasok/kulso/643322) – United States · **72**
-- [Mental Health Therapist - Pediatric Experience - 1099 Contractor - Missouri](https://haszno.com/hu/allasok/kulso/582862) – United States · **72**
+- [Mental Health Therapist - Pediatric Experience - 1099 Contractor - Missouri](https://haszno.com/hu/allasok/kulso/582862) – United States · **70**
 - [Senior Actuary](https://haszno.com/hu/allasok/kulso/573399) – United States · **70**
 - [vIOP ASW Group Facilitator](https://haszno.com/hu/allasok/kulso/569122) – United States · **70**
 - [Data Integration Senior Associate](https://haszno.com/hu/allasok/kulso/504875) – United States · **70**
@@ -12341,9 +12347,3 @@ Haszno Score: **79**/100
 Haszno Score: **75**/100
 
 - [General Farm/Irrigation Worker](https://haszno.com/hu/allasok/kulso/739771) – Whitehall, MT · **75**
-
-## Mania Farms (1)
-
-Haszno Score: **64**/100
-
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/705122) – Spiritwood, ND · **64**

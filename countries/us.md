@@ -1,13 +1,14 @@
 # United States – Egyesült Államok
 
-9,523 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 327 new in 24 h
+9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 320 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (327)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (320)
 
+- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753167) – Deloitte – Austin, TX · **78** · 🆕
 - [Project Engineer](https://haszno.com/hu/allasok/kulso/752227) – Veolia – United States · **77** · 🆕
 - [Sr. Mechanical &amp; Electrical Installation Category Manager](https://haszno.com/hu/allasok/kulso/752228) – Veolia – United States · **77** · 🆕
 - [Global &amp; NORAM CSM Supply Chain Leader](https://haszno.com/hu/allasok/kulso/752229) – Veolia – United States · **77** · 🆕
@@ -47,8 +48,7 @@
 - [Solution Architect - Data &amp; AI Mapping - REMOTE (Philadelphia, PA, US)](https://haszno.com/hu/allasok/kulso/752332) – NTT DATA – United States · **77** · 🆕
 - [Senior Data Engineer, Embedded](https://haszno.com/hu/allasok/kulso/752335) – Shopify – United States · **73** · 🆕
 - [Lead DevOps Engineer](https://haszno.com/hu/allasok/kulso/752334) – ActionKit – United States · **70** · 🆕
-- [Head of Marketing](https://haszno.com/hu/allasok/kulso/752361) – Mapbox – United States · **70** · 🆕
-- … 287 more, marked 🆕 in the company list (all parts)
+- … 280 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -719,7 +719,7 @@ Haszno Score: **75**/100
 
 - [SAP Finance Specialist/Consultant - Industrial](https://haszno.com/hu/allasok/kulso/747733) – United States · **77** · 🆕
 - [Clinical Supply Chain Planning &amp; AI Transformation Consultant](https://haszno.com/hu/allasok/kulso/738438) – United States · **77**
-- [End-to-End Clinical Supply Chain Transformation Consultant](https://haszno.com/hu/allasok/kulso/738387) – United States · **77** · 🆕
+- [End-to-End Clinical Supply Chain Transformation Consultant](https://haszno.com/hu/allasok/kulso/738387) – United States · **77**
 - [Talent &amp; Workforce Industry &amp; Process Advisor Manager, Health Industry](https://haszno.com/hu/allasok/kulso/707400) – United States · **77**
 - [SAP S/4 Record-to-Report (R2R) Consultant - Utilities](https://haszno.com/hu/allasok/kulso/697370) – United States · **77**
 - [SAP Analytics Cloud (SAC) Planning &amp; Datasphere Consultant](https://haszno.com/hu/allasok/kulso/697369) – United States · **77**
@@ -1750,7 +1750,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Senior Manager-Risk Management](https://haszno.com/hu/allasok/kulso/738374) – United States · **70** · 🆕
+- [Senior Manager-Risk Management](https://haszno.com/hu/allasok/kulso/738374) – United States · **70**
 
 ## American Family Insurance (1)
 
@@ -10744,10 +10744,11 @@ Haszno Score: **72**/100
 - [Landscape Laborer](https://haszno.com/hu/allasok/kulso/704830) – Kinnelon, NJ · **71**
 - [Hardscape Laborer](https://haszno.com/hu/allasok/kulso/704540) – Kinnelon, NJ · **73**
 
-## Deloitte (9)
+## Deloitte (10)
 
 Haszno Score: **76**/100
 
+- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753167) – Austin, TX · **78** · 🆕
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/740340) – San Francisco, CA · **78**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/740337) – Seattle, WA · **78**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/734651) – Austin, TX · **78**
@@ -12104,9 +12105,3 @@ Haszno Score: **79**/100
 Haszno Score: **73**/100
 
 - [Farmworker, Laborer](https://haszno.com/hu/allasok/kulso/699850) – Fredericksburg, TX · **73**
-
-## eClerx (1)
-
-Haszno Score: **63**/100
-
-- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/569231) – United States · **63**

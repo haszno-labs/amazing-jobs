@@ -1,12 +1,8 @@
 # Chile
 
-23 open jobs · 14 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
+23 open jobs · 14 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Asistente Reclutamiento y Selección Reemplazo Remoto](https://haszno.com/hu/allasok/kulso/738389) – Pick Up Consultores SPA – Chile · **73** · 🆕
 
 ## BairesDev (1)
 
@@ -80,7 +76,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Asistente Reclutamiento y Selección Reemplazo Remoto](https://haszno.com/hu/allasok/kulso/738389) – Chile · **73** · 🆕
+- [Asistente Reclutamiento y Selección Reemplazo Remoto](https://haszno.com/hu/allasok/kulso/738389) – Chile · **73**
 - [Asistente Reclutamiento y Selección Reemplazo Vacaciones - Remoto Teletrabajo](https://haszno.com/hu/allasok/kulso/697390) – Chile · **73**
 
 ## Rebootmonkey (1)

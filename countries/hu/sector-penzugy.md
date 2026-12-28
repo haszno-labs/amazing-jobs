@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-386 open jobs · 230 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+387 open jobs · 231 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Szakmai vezető - Bérszámfejtési csoport](https://haszno.com/hu/allasok/kulso/747377) – EY – Budapest · **82** · 🆕
 - [International Tax Controller](https://haszno.com/hu/allasok/kulso/750223) – Msci Kft. – Hungary · **77** · 🆕
@@ -14,7 +14,6 @@
 - [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Unicredit Bank Zrt. – Pécs · **85** · 🆕
 - [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Unicredit Bank Zrt. – Tatabánya · **85** · 🆕
 - [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/735382) – Shapr3D – Budapest · **74** · 🆕
-- [Junior könyvelő](https://haszno.com/hu/allasok/kulso/741024) – Extor Holding Kft. – Budaörs · **78** · 🆕
 
 ## ABBYY (15)
 
@@ -153,7 +152,7 @@ Haszno Score: **79**/100
 - [Kontroller](https://haszno.com/hu/allasok/kulso/703674) – Ajka · **85**
 - [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Miskolc · **80**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/619764) – Kerekegyhaza · **80**
-- [FINANCE AND OPERATIONS DIRECTOR](https://haszno.com/hu/allasok/kulso/589112) – Hungary · **72**
+- [FINANCE AND OPERATIONS DIRECTOR](https://haszno.com/hu/allasok/kulso/589112) – Hungary · **70**
 
 ## Biggeorge Property Nyrt. (2)
 
@@ -220,10 +219,10 @@ Haszno Score: **76**/100
 
 ## Bunge Zrt. (5)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Junior Trader - Budapest (HU) or Novi Sad (SRB)](https://haszno.com/hu/allasok/kulso/685794) – Budapest · **76**
-- [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Budapest · **78**
+- [Junior Trader - Budapest](https://haszno.com/hu/allasok/kulso/654122) – Budapest · **73**
 - [Commodity Trader (Vegetable Oil)](https://haszno.com/hu/allasok/kulso/650766) – Budapest · **80**
 - [Protein Trader](https://haszno.com/hu/allasok/kulso/650764) – Budapest · **80**
 - [Junior trader](https://haszno.com/hu/allasok/kulso/332762) – Budapest · **80**
@@ -480,7 +479,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **78**/100
 
-- [Junior könyvelő](https://haszno.com/hu/allasok/kulso/741024) – Budaörs · **78** · 🆕
+- [Junior könyvelő](https://haszno.com/hu/allasok/kulso/741024) – Budaörs · **78**
 
 ## EY (3)
 
@@ -569,6 +568,12 @@ Haszno Score: **80**/100
 Haszno Score: **76**/100
 
 - [Lead Product Cost Controller](https://haszno.com/hu/allasok/kulso/515967) – Budapest · **76**
+
+## Gentherm (1)
+
+Haszno Score: **75**/100
+
+- [ACCOUNTANT](https://haszno.com/hu/allasok/kulso/753146) – Pilisszentiván · **75**
 
 ## Gr Ka Financial Kft. (2)
 
@@ -1509,9 +1514,9 @@ Haszno Score: **72**/100
 
 ## Wipro (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Treasury Operations Senior Analyst with Portuguese (Hybrid, Budapest)](https://haszno.com/hu/allasok/kulso/576393) – Budapest · **77**
+- [Treasury Operations Senior Analyst with Portuguese (Hybrid, Budapest)](https://haszno.com/hu/allasok/kulso/576393) – Budapest · **75**
 
 ## Wise Payments Limited Magyarországi Fióktelepe (1)
 

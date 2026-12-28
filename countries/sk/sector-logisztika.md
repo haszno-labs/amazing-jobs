@@ -363,11 +363,11 @@ Haszno Score: **71**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/544595) – Banskobystrický kraj · **71**
-- [Logistický inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/543941) – Topolčany · **69**
-- [Supply Chain Specialist](https://haszno.com/hu/allasok/kulso/543922) – Bratislavský kraj · **71**
+- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/544595) – Banskobystrický kraj · **73**
+- [Logistický inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/543941) – Topolčany · **71**
+- [Supply Chain Specialist](https://haszno.com/hu/allasok/kulso/543922) – Bratislavský kraj · **73**
 
 ## Lunys, s.r.o. (2)
 

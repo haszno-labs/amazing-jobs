@@ -1,11 +1,13 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-531 open jobs · 408 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+533 open jobs · 408 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Asistent/ka zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/752470) – O2 Slovakia, s.r.o. – Banská Bystrica · **74** · 🆕
+- [Asistent/ka zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/752464) – O2 Slovakia, s.r.o. – Bratislava · **74** · 🆕
 - [referent/referentka registratúry na dobu určitú](https://haszno.com/hu/allasok/kulso/750343) – Národná banka Slovenska – Bratislava · **86** · 🆕
 
 ## 1 Click, s. r. o. (1)
@@ -228,9 +230,9 @@ Haszno Score: **76**/100
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Administratívny pracovník v sklade (m/ž) - Férová odmena až 1676 EUR mesačne](https://haszno.com/hu/allasok/kulso/608888) – Voderady · **72**
+- [Administratívny pracovník v sklade (m/ž) - Férová odmena až 1676 EUR mesačne](https://haszno.com/hu/allasok/kulso/608888) – Voderady · **74**
 
 ## Boataround.com, a.s. (1)
 
@@ -979,15 +981,15 @@ Haszno Score: **77**/100
 
 ## INDEX NOSLUŠ s.r.o. (7)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Naštartuj kariéru v HR! Asistent/ka náboru a administratívy - mzda od 1600€ brutto](https://haszno.com/hu/allasok/kulso/608451) – Bratislava · **80**
-- [Recruiter/recruiterka v personálnej agentúre](https://haszno.com/hu/allasok/kulso/585500) – Nitra · **79**
-- [Recruiter/recruiterka v personálnej agentúre](https://haszno.com/hu/allasok/kulso/585499) – Zvolen · **79**
-- [HR Data &amp; Reporting Analyst - medzinárodné prostredie - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/576511) – Nové Mesto nad Váhom · **81**
-- [Pravá ruka obchodného riaditeľa - Senior asistent/ka s anglickým jazykom - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/575106) – Dunajská Streda · **77**
-- [Executive Assistant - podpora obchodu, reportingu a zahraničných aktivít - (m/ž)](https://haszno.com/hu/allasok/kulso/554210) – Dunajská Streda · **80**
-- [Analytik/čka HR reportingu pre medzinárodný tím (AJ + Excel)](https://haszno.com/hu/allasok/kulso/554206) – Piešťany · **84**
+- [Naštartuj kariéru v HR! Asistent/ka náboru a administratívy - mzda od 1600€ brutto](https://haszno.com/hu/allasok/kulso/608451) – Bratislava · **82**
+- [Recruiter/recruiterka v personálnej agentúre](https://haszno.com/hu/allasok/kulso/585500) – Nitra · **81**
+- [Recruiter/recruiterka v personálnej agentúre](https://haszno.com/hu/allasok/kulso/585499) – Zvolen · **81**
+- [HR Data &amp; Reporting Analyst - medzinárodné prostredie - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/576511) – Nové Mesto nad Váhom · **83**
+- [Pravá ruka obchodného riaditeľa - Senior asistent/ka s anglickým jazykom - zaujímavá ponuka](https://haszno.com/hu/allasok/kulso/575106) – Dunajská Streda · **79**
+- [Executive Assistant - podpora obchodu, reportingu a zahraničných aktivít - (m/ž)](https://haszno.com/hu/allasok/kulso/554210) – Dunajská Streda · **82**
+- [Analytik/čka HR reportingu pre medzinárodný tím (AJ + Excel)](https://haszno.com/hu/allasok/kulso/554206) – Piešťany · **86**
 
 ## Inditex Slovakia, s. r. o. (3)
 
@@ -1224,11 +1226,11 @@ Haszno Score: **79**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Recruiter / Recruiterka](https://haszno.com/hu/allasok/kulso/544402) – Trenčiansky kraj · **60**
-- [Recruiter / Špecialista výberu pre metropolu východu](https://haszno.com/hu/allasok/kulso/543936) – Košice · **71**
-- [HR manažér/ka](https://haszno.com/hu/allasok/kulso/543300) – Banskobystrický kraj · **69**
+- [Recruiter / Recruiterka](https://haszno.com/hu/allasok/kulso/544402) – Trenčiansky kraj · **62**
+- [Recruiter / Špecialista výberu pre metropolu východu](https://haszno.com/hu/allasok/kulso/543936) – Košice · **73**
+- [HR manažér/ka](https://haszno.com/hu/allasok/kulso/543300) – Banskobystrický kraj · **71**
 
 ## M Concept s. r. o. (1)
 
@@ -1282,10 +1284,10 @@ Haszno Score: **80**/100
 
 ## Manuvia, a. s. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Stáž platená (m,ž) oddelenie finančné - 3 dni počas týždňa, výpomoc administratíva na oddelení](https://haszno.com/hu/allasok/kulso/582254) – Košice · **71**
-- [Stáž platená (m,ž) oddelenie finančné - 3 dni počas týždňa, výpomoc administratíva na oddelení](https://haszno.com/hu/allasok/kulso/548027) – Košice · **71**
+- [Stáž platená (m,ž) oddelenie finančné - 3 dni počas týždňa, výpomoc administratíva na oddelení](https://haszno.com/hu/allasok/kulso/582254) – Košice · **73**
+- [Stáž platená (m,ž) oddelenie finančné - 3 dni počas týždňa, výpomoc administratíva na oddelení](https://haszno.com/hu/allasok/kulso/548027) – Košice · **73**
 
 ## Marina.fund Slovakia a.s. (1)
 
@@ -1544,9 +1546,9 @@ Haszno Score: **73**/100
 
 ## NATEK SLOVAKIA, s.r.o. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **90**/100
 
-- [IT Recruiter](https://haszno.com/hu/allasok/kulso/567136) – Bratislava · **86**
+- [IT Recruiter](https://haszno.com/hu/allasok/kulso/567136) – Bratislava · **90**
 
 ## NATURAL, s.r.o. (1)
 
@@ -1608,11 +1610,13 @@ Haszno Score: **72**/100
 
 - [Predajca/asistent predaja - Košice – mestská časť Šaca](https://haszno.com/hu/allasok/kulso/575069) – Šaca · **72**
 
-## O2 Slovakia, s.r.o. (1)
+## O2 Slovakia, s.r.o. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
-- [Asistent/Asistentka predaja – Radosť od O2 (TN, OC Laugaricio)](https://haszno.com/hu/allasok/kulso/581938) – Trenčín · **67**
+- [Asistent/ka zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/752470) – Banská Bystrica · **74** · 🆕
+- [Asistent/ka zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/752464) – Bratislava · **74** · 🆕
+- [Asistent/Asistentka predaja – Radosť od O2 (TN, OC Laugaricio)](https://haszno.com/hu/allasok/kulso/581938) – Trenčín · **69**
 
 ## Obec Dolná Súča (1)
 
@@ -2332,9 +2336,9 @@ Haszno Score: **66**/100
 
 ## TRANSFER \| Personálna agentúra (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Recruiter/Recruiterka - Košice.](https://haszno.com/hu/allasok/kulso/595042) – Košice · **62**
+- [Recruiter/Recruiterka - Košice.](https://haszno.com/hu/allasok/kulso/595042) – Košice · **64**
 
 ## TRIGO Slovakia, s.r.o. (1)
 

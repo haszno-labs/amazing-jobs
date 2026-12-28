@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,162 open jobs · 1,599 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+5,159 open jobs · 1,600 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -345,6 +345,12 @@ Haszno Score: **77**/100
 Haszno Score: **67**/100
 
 - [General Legal Counsel](https://haszno.com/hu/allasok/kulso/174766) – remote · **67**
+
+## Mission Inbox (1)
+
+Haszno Score: **69**/100
+
+- [Content Orchestrator](https://haszno.com/hu/allasok/kulso/753170) – remote · **69**
 
 ## Mitto (1)
 
@@ -939,12 +945,11 @@ Haszno Score: **70**/100
 
 - [HR Compliance Specialist](https://haszno.com/hu/allasok/kulso/243566) – remote · **70**
 
-## Oddin (2)
+## Oddin (1)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Senior Key Account Manager - iGaming B2B](https://haszno.com/hu/allasok/kulso/75316) – remote · **74**
-- [Business Development Manager (LATAM)](https://haszno.com/hu/allasok/kulso/2647) – remote · **72**
 
 ## OKAPI\:Orbits GmbH (1)
 
@@ -1566,7 +1571,7 @@ Haszno Score: **78**/100
 
 - [Head of SEO](https://haszno.com/hu/allasok/kulso/703292) – remote · **79**
 - [Tax Lawyer](https://haszno.com/hu/allasok/kulso/486449) – remote · **83**
-- [Head of Tax Planning &amp; Structuring](https://haszno.com/hu/allasok/kulso/195839) – remote · **78**
+- [Head of Tax Planning &amp; Structuring](https://haszno.com/hu/allasok/kulso/195839) – remote · **74**
 - [Security Operations Centre Analyst](https://haszno.com/hu/allasok/kulso/49334) – remote · **76**
 - [IT Security Engineer](https://haszno.com/hu/allasok/kulso/1820) – remote · **76**
 
@@ -2190,9 +2195,9 @@ Haszno Score: **79**/100
 
 ## Remote Raven (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Current Openings](https://haszno.com/hu/allasok/kulso/453308) – remote · **60**
+- [Current Openings](https://haszno.com/hu/allasok/kulso/453308) – remote · **55**
 
 ## Remote VA (1)
 
@@ -3503,8 +3508,8 @@ Haszno Score: **79**/100
 - [AI Platform Engineer](https://haszno.com/hu/allasok/kulso/468085) – remote · **71**
 - [Platform Engineer, Managed Postgres](https://haszno.com/hu/allasok/kulso/468084) – remote · **71**
 - [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/468083) – remote · **73**
-- [Head of New Media](https://haszno.com/hu/allasok/kulso/438725) – remote · **71**
-- [Software Engineer - Turso](https://haszno.com/hu/allasok/kulso/438724) – remote · **73**
+- [Head of New Media](https://haszno.com/hu/allasok/kulso/438725) – remote · **68**
+- [Software Engineer - Turso](https://haszno.com/hu/allasok/kulso/438724) – remote · **70**
 - [Head of Ecosystem](https://haszno.com/hu/allasok/kulso/422466) – remote · **68**
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/422463) – remote · **72**
 - [Product Manager - Auth](https://haszno.com/hu/allasok/kulso/422461) – remote · **70**
@@ -3570,10 +3575,10 @@ Haszno Score: **70**/100
 
 ## SwissBorg (2)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Affiliate Manager \| Propr.xyz](https://haszno.com/hu/allasok/kulso/444225) – remote · **73**
-- [Accounts Payable Intern](https://haszno.com/hu/allasok/kulso/192422) – remote · **62**
+- [Affiliate Manager \| Propr.xyz](https://haszno.com/hu/allasok/kulso/444225) – remote · **76**
+- [Accounts Payable Intern](https://haszno.com/hu/allasok/kulso/192422) – remote · **65**
 
 ## Sword Health (2)
 
@@ -4114,9 +4119,9 @@ Haszno Score: **72**/100
 
 ## Thomson Reuters (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Assistant General Counsel](https://haszno.com/hu/allasok/kulso/576729) – Europe · remote · **76**
+- [Assistant General Counsel](https://haszno.com/hu/allasok/kulso/576729) – Europe · remote · **71**
 
 ## ThreatDown (1)
 
@@ -5484,7 +5489,7 @@ Haszno Score: **72**/100
 - [AI Trainer (Life Sciences), Remote](https://haszno.com/hu/allasok/kulso/208901) – remote · **58**
 - [Life Sciences Research Scientist (PhD) - Wet Lab &amp; Computational Biology \| Remot](https://haszno.com/hu/allasok/kulso/206481) – remote · **78**
 - [Software Engineer - Backend \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/196699) – remote · **78**
-- [Hospitality Worker (Toast POS User) \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/195575) – remote · **68**
+- [Hospitality Worker (Toast POS User) \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/195575) – remote · **64**
 - [AI Trainer (Life Sciences), Remote - Contract](https://haszno.com/hu/allasok/kulso/192433) – remote · **54**
 - [Sr. Full-Stack Software Engineer \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/188956) – remote · **74**
 - [Venmo Specialist, Remote- Contract](https://haszno.com/hu/allasok/kulso/185873) – remote · **72**

@@ -25,10 +25,10 @@ Haszno Score: **77**/100
 
 ## Manuvia, a. s. (2)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Čeľustný ortopéd (m/ž)](https://haszno.com/hu/allasok/kulso/546512) – Čadca · **59**
-- [Čeľustný ortopéd (m/ž)](https://haszno.com/hu/allasok/kulso/545401) – Čadca · **59**
+- [Čeľustný ortopéd (m/ž)](https://haszno.com/hu/allasok/kulso/546512) – Čadca · **61**
+- [Čeľustný ortopéd (m/ž)](https://haszno.com/hu/allasok/kulso/545401) – Čadca · **61**
 
 ## MKP Trade, s.r.o. (1)
 

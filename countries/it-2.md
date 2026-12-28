@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,176 open jobs · 1,088 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
+4,184 open jobs · 1,091 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -670,6 +670,12 @@ Haszno Score: **69**/100
 Haszno Score: **69**/100
 
 - [Addetto al banco salumeria f/m/nb](https://haszno.com/hu/allasok/kulso/612873) – provincia di Teramo · **69**
+
+## Randstad Filiale di Novi Construction (1)
+
+Haszno Score: **67**/100
+
+- [STAGE UFFICIO TECNICO - DISEGNATORE CAD (f/m/nb) anche studenti alla prima esperienza](https://haszno.com/hu/allasok/kulso/752441) – provincia di Alessandria · **67**
 
 ## Randstad Filiale di Novi Ligure (AL) (1)
 
@@ -2203,6 +2209,14 @@ Haszno Score: **63**/100
 - [Impiegato/a HR - Gestione e Amministrazione del Personale](https://haszno.com/hu/allasok/kulso/565762) – Genova (GE) · **70**
 - [ADDETTO/A AL CENTRALINO INFOPOINT - CATEGORIE PROTETTE L.69/99](https://haszno.com/hu/allasok/kulso/556765) – Genova (GE) · **60**
 
+## Synergie Filiale di Imperia (3)
+
+Haszno Score: **59**/100
+
+- [CAMERIERE/A DI SALA – PART TIME STAGIONALE](https://haszno.com/hu/allasok/kulso/752440) – Imperia (IM) · **58**
+- [AIUTO CUOCO/A – PREPARAZIONE PIATTI FREDDI – STAGIONALE HOTEL 4 STELLE](https://haszno.com/hu/allasok/kulso/752439) – Imperia (IM) · **58**
+- [AIUTO CUOCO/A – SERVIZIO PRANZO E CENA- STAGIONALE HOTEL 4 STELLE](https://haszno.com/hu/allasok/kulso/752438) – Imperia (IM) · **60**
+
 ## Synergie Filiale di Latina (2)
 
 Haszno Score: **60**/100
@@ -2741,6 +2755,12 @@ Haszno Score: **57**/100
 Haszno Score: **67**/100
 
 - [Vice direttore/direttrice](https://haszno.com/hu/allasok/kulso/618803) – Piacenza · **67**
+
+## Valori SpA - Agenzia per il Lavoro Filiale di Torino (1)
+
+Haszno Score: **65**/100
+
+- [addetto/a pescheria per supermercato studenti solo weekend](https://haszno.com/hu/allasok/kulso/752442) – Rivoli · **65**
 
 ## Veeam Software (1)
 

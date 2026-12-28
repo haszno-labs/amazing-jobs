@@ -12,9 +12,9 @@ Haszno Score: **80**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/548259) – Horná Streda · **78**
+- [Sorter / Adjuster](https://haszno.com/hu/allasok/kulso/548259) – Horná Streda · **80**
 
 ## Porsche Werkzeugbau s. r. o. (18)
 

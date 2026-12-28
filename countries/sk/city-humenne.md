@@ -1,6 +1,6 @@
 # Humenné · Slovakia – Szlovákia
 
-22 open jobs · 17 companies · Haszno Score 73/100
+22 open jobs · 17 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -57,9 +57,9 @@ Haszno Score: **65**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/636612) – Humenné, okres Humenné · **76**
+- [Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/636612) – Humenné, okres Humenné · **78**
 
 ## MECOM GROUP s.r.o. (1)
 

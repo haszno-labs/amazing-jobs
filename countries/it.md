@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,176 open jobs · 1,088 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
+4,184 open jobs · 1,091 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3808,31 +3808,34 @@ Haszno Score: **57**/100
 
 - [IT SPECIALIST L.68/99](https://haszno.com/hu/allasok/kulso/580004) – Cernusco sul Naviglio (MI) · **57**
 
-## Hosco.com (21)
+## Hosco.com (24)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
-- [Food &amp; Beverage Supervisor - Sheraton Milan San Siro](https://haszno.com/hu/allasok/kulso/557668) – Milano (MI) · **76**
-- [Front Office Trainee - Sheraton Milan San Siro](https://haszno.com/hu/allasok/kulso/557667) – Milano (MI) · **74**
-- [Head of Maintenance - Sheraton Milan San Siro](https://haszno.com/hu/allasok/kulso/557666) – Milano (MI) · **74**
-- [Groups Coordinator - NH Collection Milano City Life](https://haszno.com/hu/allasok/kulso/557665) – Milano (MI) · **72**
-- [Front Desk Agent (6 Month FTC) - Sheraton Milan San Siro](https://haszno.com/hu/allasok/kulso/557664) – Milano (MI) · **76**
-- [Restaurant Manager - Sheraton Milan San Siro](https://haszno.com/hu/allasok/kulso/557663) – Milano (MI) · **76**
-- [Chef de Rang](https://haszno.com/hu/allasok/kulso/557662) – Pinzolo (TN) · **78**
-- [Commis de Bar-Anantara Convento di Amalfi Grand Hotel](https://haszno.com/hu/allasok/kulso/557661) – Amalfi (SA) · **72**
-- [Chef de rang](https://haszno.com/hu/allasok/kulso/557659) – Sciacca (AG) · **72**
-- [Guest Arrival Expert/Bellboy](https://haszno.com/hu/allasok/kulso/557657) – Ferno (VA) · **74**
-- [Chef de Partie STAGIONE 2027 - LAQUA COUNTRYSIDE](https://haszno.com/hu/allasok/kulso/557655) – Vico Equense (NA) · **65**
-- [Commis di pasticceria STAGIONE 2027 - LAQUA COUNTRYSIDE](https://haszno.com/hu/allasok/kulso/557653) – Vico Equense (NA) · **62**
-- [Head Chef / Sous Chef - Main Kitchen &amp; Banqueting](https://haszno.com/hu/allasok/kulso/557650) – Como (CO) · **72**
-- [Chef](https://haszno.com/hu/allasok/kulso/557646) – Venezia (VE) · **72**
-- [Chef Tournant](https://haszno.com/hu/allasok/kulso/557542) – Venezia (VE) · **70**
-- [Responsabile di sala breakfast](https://haszno.com/hu/allasok/kulso/557539) – Jesolo (VE) · **72**
-- [Hostess di sala - Stagione estiva 2027](https://haszno.com/hu/allasok/kulso/557536) – Jesolo (VE) · **72**
-- [Reservations Manager](https://haszno.com/hu/allasok/kulso/557534) – Bergamo (BG) · **72**
-- [Front Office Agent Turnante](https://haszno.com/hu/allasok/kulso/557532) – Jesolo (VE) · **72**
-- [Attendant-Shipping &amp; Receiving (Temporary)](https://haszno.com/hu/allasok/kulso/557530) – Roma (RM) · **74**
-- [Events Coordinator - The Excelsior Florence &amp; The St.Regis Florence](https://haszno.com/hu/allasok/kulso/557528) – Firenze (FI) · **76**
+- [Spa Therapist - Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/752445) – Firenze (FI) · **74**
+- [Housekeeping Supervisor-Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/752444) – Firenze (FI) · **74**
+- [Chef de Partie - Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/752443) – Firenze (FI) · **74**
+- [Food &amp; Beverage Supervisor - Sheraton Milan San Siro](https://haszno.com/hu/allasok/kulso/557668) – Milano (MI) · **78**
+- [Front Office Trainee - Sheraton Milan San Siro](https://haszno.com/hu/allasok/kulso/557667) – Milano (MI) · **76**
+- [Head of Maintenance - Sheraton Milan San Siro](https://haszno.com/hu/allasok/kulso/557666) – Milano (MI) · **76**
+- [Groups Coordinator - NH Collection Milano City Life](https://haszno.com/hu/allasok/kulso/557665) – Milano (MI) · **74**
+- [Front Desk Agent (6 Month FTC) - Sheraton Milan San Siro](https://haszno.com/hu/allasok/kulso/557664) – Milano (MI) · **78**
+- [Restaurant Manager - Sheraton Milan San Siro](https://haszno.com/hu/allasok/kulso/557663) – Milano (MI) · **78**
+- [Chef de Rang](https://haszno.com/hu/allasok/kulso/557662) – Pinzolo (TN) · **80**
+- [Commis de Bar-Anantara Convento di Amalfi Grand Hotel](https://haszno.com/hu/allasok/kulso/557661) – Amalfi (SA) · **74**
+- [Chef de rang](https://haszno.com/hu/allasok/kulso/557659) – Sciacca (AG) · **74**
+- [Guest Arrival Expert/Bellboy](https://haszno.com/hu/allasok/kulso/557657) – Ferno (VA) · **76**
+- [Chef de Partie STAGIONE 2027 - LAQUA COUNTRYSIDE](https://haszno.com/hu/allasok/kulso/557655) – Vico Equense (NA) · **67**
+- [Commis di pasticceria STAGIONE 2027 - LAQUA COUNTRYSIDE](https://haszno.com/hu/allasok/kulso/557653) – Vico Equense (NA) · **64**
+- [Head Chef / Sous Chef - Main Kitchen &amp; Banqueting](https://haszno.com/hu/allasok/kulso/557650) – Como (CO) · **74**
+- [Chef](https://haszno.com/hu/allasok/kulso/557646) – Venezia (VE) · **74**
+- [Chef Tournant](https://haszno.com/hu/allasok/kulso/557542) – Venezia (VE) · **72**
+- [Responsabile di sala breakfast](https://haszno.com/hu/allasok/kulso/557539) – Jesolo (VE) · **74**
+- [Hostess di sala - Stagione estiva 2027](https://haszno.com/hu/allasok/kulso/557536) – Jesolo (VE) · **74**
+- [Reservations Manager](https://haszno.com/hu/allasok/kulso/557534) – Bergamo (BG) · **74**
+- [Front Office Agent Turnante](https://haszno.com/hu/allasok/kulso/557532) – Jesolo (VE) · **74**
+- [Attendant-Shipping &amp; Receiving (Temporary)](https://haszno.com/hu/allasok/kulso/557530) – Roma (RM) · **76**
+- [Events Coordinator - The Excelsior Florence &amp; The St.Regis Florence](https://haszno.com/hu/allasok/kulso/557528) – Firenze (FI) · **78**
 
 ## Humangest SpA Filiale di Bari (1)
 

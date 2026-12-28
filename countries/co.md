@@ -1,10 +1,10 @@
 # Colombia – Kolumbia
 
-105 open jobs · 53 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
+105 open jobs · 53 companies · Haszno Score 72/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [FY27 Intern - Business Development/Sales intern - Colombia Remote](https://haszno.com/hu/allasok/kulso/747637) – Qualcomm – Colombia · **75** · 🆕
 - [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – HIGHSCALE – Colombia · **70** · 🆕
@@ -18,8 +18,6 @@
 - [Asesor Comercial // Medellín](https://haszno.com/hu/allasok/kulso/738357) – EMTELCO S.A. – Colombia · **75** · 🆕
 - [Ventas Call Center // Teletrabajo //Medellín](https://haszno.com/hu/allasok/kulso/738359) – EMTELCO S.A. – Colombia · **75** · 🆕
 - [Buscamos Bachilleres con experiencia en Soporte Técnico // Teletrabajo - Bachill](https://haszno.com/hu/allasok/kulso/738366) – EMTELCO S.A. – Colombia · **75** · 🆕
-- [Agente de Interpretación Bilingüe Inglés C1, Remoto, No Requiere Experiencia - b](https://haszno.com/hu/allasok/kulso/738372) – Gesthion Organizacional S.A.S. – Colombia · **78** · 🆕
-- [SDR Colombia](https://haszno.com/hu/allasok/kulso/738380) – TGP – Colombia · **70** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -150,7 +148,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Agente de Interpretación Bilingüe Inglés C1, Remoto, No Requiere Experiencia - b](https://haszno.com/hu/allasok/kulso/738372) – Colombia · **78** · 🆕
+- [Agente de Interpretación Bilingüe Inglés C1, Remoto, No Requiere Experiencia - b](https://haszno.com/hu/allasok/kulso/738372) – Colombia · **78**
 
 ## GoGlobal (1)
 
@@ -346,7 +344,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [SDR Colombia](https://haszno.com/hu/allasok/kulso/738380) – Colombia · **70** · 🆕
+- [SDR Colombia](https://haszno.com/hu/allasok/kulso/738380) – Colombia · **70**
 
 ## The Auctus Group (1)
 

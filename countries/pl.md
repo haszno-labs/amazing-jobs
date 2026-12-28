@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-669 open jobs · 92 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+669 open jobs · 92 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Senior BI Analyst](https://haszno.com/hu/allasok/kulso/752265) – Consilio LLC – Poland · **85** · 🆕
 - [Senior Python Developer](https://haszno.com/hu/allasok/kulso/752400) – CompatibL – Poland · **70** · 🆕
@@ -15,7 +15,6 @@
 - [Data Scientist / AI Engineer](https://haszno.com/hu/allasok/kulso/747773) – Addepto – Poland · **70** · 🆕
 - [Lead Engineer](https://haszno.com/hu/allasok/kulso/740946) – Euroclear – Cracow, Małopolskie, Poland · remote · **78** · 🆕
 - [Lead Engineer](https://haszno.com/hu/allasok/kulso/740944) – Euroclear – Cracow, Małopolskie, Poland · remote · **76** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738381) – Mindrift – Poland · **77** · 🆕
 
 ## Addepto (1)
 
@@ -663,7 +662,7 @@ Haszno Score: **75**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738489) – Poland · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738425) – Poland · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738381) – Poland · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738381) – Poland · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551506) – Poland · **70**
 
 ## Mirek s.r.o. (1)

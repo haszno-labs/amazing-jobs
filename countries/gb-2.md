@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,623 open jobs · 1,095 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
+4,623 open jobs · 1,095 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -626,9 +626,9 @@ Haszno Score: **71**/100
 
 ## SailPoint (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/582858) – United Kingdom · **70**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/582858) – United Kingdom · **68**
 
 ## SalesCaptain (1)
 

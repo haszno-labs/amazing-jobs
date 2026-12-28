@@ -35,9 +35,9 @@ Haszno Score: **74**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Pracuj v režime krátky/dlhý týždeň s platom 1 400 € – 2 200 € brutto - Vedúci výrobnej linky (m/ž)](https://haszno.com/hu/allasok/kulso/594889) – Veľký Meder · **70**
+- [Pracuj v režime krátky/dlhý týždeň s platom 1 400 € – 2 200 € brutto - Vedúci výrobnej linky (m/ž)](https://haszno.com/hu/allasok/kulso/594889) – Veľký Meder · **72**
 
 ## LPP Slovakia, s.r.o. (2)
 
@@ -48,9 +48,9 @@ Haszno Score: **70**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior Financial Controller pre výrobnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/615957) – Veľký Meder · **76**
+- [Senior Financial Controller pre výrobnú spoločnosť (m/ž)](https://haszno.com/hu/allasok/kulso/615957) – Veľký Meder · **78**
 
 ## Michal Varga - VILA LEXUS (1)
 

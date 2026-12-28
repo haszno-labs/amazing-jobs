@@ -86,10 +86,10 @@ Haszno Score: **72**/100
 
 ## Manuvia, a. s. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Legal Counsel - Košice (m/f)](https://haszno.com/hu/allasok/kulso/545222) – Košice · **71**
-- [Senior AML Compliance špecialista (m/ž) pre TOP banku na trhu](https://haszno.com/hu/allasok/kulso/545211) – Bratislava · **71**
+- [Legal Counsel - Košice (m/f)](https://haszno.com/hu/allasok/kulso/545222) – Košice · **73**
+- [Senior AML Compliance špecialista (m/ž) pre TOP banku na trhu](https://haszno.com/hu/allasok/kulso/545211) – Bratislava · **73**
 
 ## MATHISON legal s. r. o. (1)
 

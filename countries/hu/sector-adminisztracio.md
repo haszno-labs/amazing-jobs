@@ -1488,10 +1488,10 @@ Haszno Score: **66**/100
 
 ## World Health Organization (2)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [HR Specialist (Policy)](https://haszno.com/hu/allasok/kulso/654117) – Budapest · **76**
-- [HR Officer (Policy)](https://haszno.com/hu/allasok/kulso/654115) – Budapest · **76**
+- [HR Specialist (Policy)](https://haszno.com/hu/allasok/kulso/654117) – Budapest · **71**
+- [HR Officer (Policy)](https://haszno.com/hu/allasok/kulso/654115) – Budapest · **71**
 
 ## Yettel Hungary (1)
 

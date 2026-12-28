@@ -306,10 +306,10 @@ Haszno Score: **81**/100
 
 ## Teya (2)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
 - [Területi Értékesítő - Tatabánya](https://haszno.com/hu/allasok/kulso/183932) – Győr · **89**
-- [Területi Értékesítő - Győr](https://haszno.com/hu/allasok/kulso/44070) – Győr · **89**
+- [Területi Értékesítő - Győr](https://haszno.com/hu/allasok/kulso/44070) – Győr · **86**
 
 ## Teya Hungary Zrt. (1)
 

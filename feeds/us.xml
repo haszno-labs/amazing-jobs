@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/us.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T08:11:37.331Z</updated>
+  <updated>2026-12-28T09:11:45.408Z</updated>
+  <entry>
+    <title>Cyber Manager: Full Stack – Deloitte</title>
+    <id>https://haszno.com/hu/allasok/kulso/753167</id>
+    <link href="https://haszno.com/hu/allasok/kulso/753167"/>
+    <published>2026-12-28T08:44:58.032Z</published>
+    <updated>2026-12-28T08:44:58.032Z</updated>
+    <summary>Austin, TX · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Project Engineer – Veolia</title>
     <id>https://haszno.com/hu/allasok/kulso/752227</id>
@@ -397,13 +405,5 @@
     <published>2026-12-28T02:46:47.000Z</published>
     <updated>2026-12-28T02:46:47.000Z</updated>
     <summary>remote · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>AVP, UW Innovation – National Life Insurance Company</title>
-    <id>https://haszno.com/hu/allasok/kulso/751218</id>
-    <link href="https://haszno.com/hu/allasok/kulso/751218"/>
-    <published>2026-12-28T02:46:43.000Z</published>
-    <updated>2026-12-28T02:46:43.000Z</updated>
-    <summary>remote · Haszno Score 82/100</summary>
   </entry>
 </feed>

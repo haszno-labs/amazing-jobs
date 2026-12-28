@@ -1,23 +1,10 @@
 # Czechia – Csehország
 
-7,620 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
+7,620 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## RecoilMax s.r.o. (2)
-
-Haszno Score: **64**/100
-
-- [Brusiči CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/564655) – Jihlava · **61**
-- [Řidič - výrobní pracovník ( m/ž )](https://haszno.com/hu/allasok/kulso/563443) – Jihlava · **67**
-
-## RECOSATRESTAV s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/562018) – Praha · **62**
 
 ## Recoset Technology s.r.o. (2)
 
@@ -635,9 +622,9 @@ Haszno Score: **61**/100
 
 ## ROUVY (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Brand Manager](https://haszno.com/hu/allasok/kulso/577483) – Praha · **74**
+- [Brand Manager](https://haszno.com/hu/allasok/kulso/577483) – Praha · **72**
 - [⚡ROUVY Creative Director](https://haszno.com/hu/allasok/kulso/543798) – Praha · **66**
 - [🔐 Infrastructure Security Engineer 🚴](https://haszno.com/hu/allasok/kulso/543498) – Praha · **71**
 - [Social Media Specialist](https://haszno.com/hu/allasok/kulso/542151) – Praha · **72**

@@ -151,9 +151,9 @@ Haszno Score: **67**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/671807) – Dubnica nad Váhom, okres Ilava · **74**
+- [CNC FRÉZAR – 3- a 5-osé CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/671807) – Dubnica nad Váhom, okres Ilava · **76**
 
 ## Matador Group (2)
 

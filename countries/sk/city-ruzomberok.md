@@ -124,15 +124,15 @@ Haszno Score: **71**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Statik/Statička](https://haszno.com/hu/allasok/kulso/543725) – Ružomberok · **73**
+- [Statik/Statička](https://haszno.com/hu/allasok/kulso/543725) – Ružomberok · **75**
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Samostatný HR&amp;Payroll špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/545398) – Ružomberok · **71**
+- [Samostatný HR&amp;Payroll špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/545398) – Ružomberok · **73**
 
 ## Mondi SCP, a.s. (2)
 
@@ -227,9 +227,9 @@ Haszno Score: **65**/100
 
 ## TRANSFER \| Personálna agentúra (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Tri zmeny, férová mzda a benefity navyše! Hľadáme operátora/ operátorku vo výrobe do Dolného Kubína.](https://haszno.com/hu/allasok/kulso/576752) – Ružomberok · **67**
+- [Tri zmeny, férová mzda a benefity navyše! Hľadáme operátora/ operátorku vo výrobe do Dolného Kubína.](https://haszno.com/hu/allasok/kulso/576752) – Ružomberok · **69**
 
 ## YELL cuisine, s.r.o. (2)
 
