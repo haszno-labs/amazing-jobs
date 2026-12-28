@@ -1,23 +1,21 @@
 # China – Kína
 
-91 open jobs · 52 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+91 open jobs · 52 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – Amgen – China · **77** · 🆕
 - [JMP-Cost Control Business Partner (ME)](https://haszno.com/hu/allasok/kulso/757675) – Bosch Group – China · **77** · 🆕
 - [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – BJAK – China · remote · **76** · 🆕
 - [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – CAXA – Beijing, China · **72** · 🆕
-- [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – ABB – China · **77** · 🆕
-- [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – AbbVie – China · **77** · 🆕
 
 ## ABB (2)
 
 Haszno Score: **75**/100
 
-- [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – China · **77** · 🆕
+- [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – China · **77**
 - [AI Application Engineer](https://haszno.com/hu/allasok/kulso/588161) – Xiamen, Fujian, China · **73**
 
 ## Abbott (2)
@@ -31,7 +29,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – China · **77** · 🆕
+- [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – China · **77**
 - [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **72**
 
 ## adidas (1)

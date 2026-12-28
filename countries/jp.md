@@ -1,10 +1,10 @@
 # Japan – Japán
 
-47 open jobs · 29 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+47 open jobs · 29 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Game Server Developer](https://haszno.com/hu/allasok/kulso/763057) – Keywords Studios Plc – Japan · **85** · 🆕
 - [3D キャラクターアーティスト](https://haszno.com/hu/allasok/kulso/763101) – Keywords Studios Plc – Japan · **85** · 🆕
@@ -14,7 +14,6 @@
 - [Enterprise Account Executive, Acquisition \| Tokyo, Japan](https://haszno.com/hu/allasok/kulso/756658) – Grafana Labs – Japan · remote · **80** · 🆕
 - [Japan Marketing Manager](https://haszno.com/hu/allasok/kulso/756660) – Cresta – Japan · remote · **82** · 🆕
 - [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – UpGuard – Japan · remote · **76** · 🆕
-- [Solution Engineer, Japan (m/f/d)](https://haszno.com/hu/allasok/kulso/747661) – Chaos – Japan · **70** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -59,7 +58,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Solution Engineer, Japan (m/f/d)](https://haszno.com/hu/allasok/kulso/747661) – Japan · **70** · 🆕
+- [Solution Engineer, Japan (m/f/d)](https://haszno.com/hu/allasok/kulso/747661) – Japan · **70**
 
 ## Cohere (1)
 

@@ -1,11 +1,12 @@
 # Peru
 
-71 open jobs · 21 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+72 open jobs · 21 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Python Generative AI Engineer (Amazon Bedrock) - Remote Work](https://haszno.com/hu/allasok/kulso/764434) – BairesDev – Peru · remote · **80** · 🆕
 - [R E M O T O ! / Claro Crosseling / Turno Tarde /Gana S/1830 - Trabaja desde casa](https://haszno.com/hu/allasok/kulso/757660) – MDY – Peru · **75** · 🆕
 - [R.E.M.O.T.O / Atencion al cliente](https://haszno.com/hu/allasok/kulso/757670) – MDY – Peru · **75** · 🆕
 - [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar / Teletrabajo/ Todo La](https://haszno.com/hu/allasok/kulso/757711) – Atento – Peru · **77** · 🆕
@@ -44,10 +45,11 @@ Haszno Score: **73**/100
 - [Ventas call gestion remoto de lunes a sabado horario ful time/ planilla completa](https://haszno.com/hu/allasok/kulso/517198) – Peru · **70**
 - [Trabaja desde casa/ Portabilidad / Comisiones Ilimitadas / con o sin Experiencia](https://haszno.com/hu/allasok/kulso/513210) – Peru · **70**
 
-## BairesDev (2)
+## BairesDev (3)
 
 Haszno Score: **78**/100
 
+- [Python Generative AI Engineer (Amazon Bedrock) - Remote Work](https://haszno.com/hu/allasok/kulso/764434) – Peru · remote · **80** · 🆕
 - [AI Automation Engineer - Remote Work \| REF\#313076](https://haszno.com/hu/allasok/kulso/653392) – Lima, Peru · remote · **75**
 - [Machine Learning Engineer - Remote Work \| REF\#295167](https://haszno.com/hu/allasok/kulso/645999) – Cajamarca, Peru · remote · **80**
 

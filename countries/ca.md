@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-410 open jobs · 249 companies · Haszno Score 72/100 · 🆕 24 new in 24 h
+410 open jobs · 249 companies · Haszno Score 72/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/763894) – Softchoice – Greater Toronto Area, Canada · **73** · 🆕
 - [Software Engineer, AI Systems (Canada)](https://haszno.com/hu/allasok/kulso/763023) – AI Fund – Canada · **75** · 🆕
@@ -27,9 +27,6 @@
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752336) – Yelp, Inc – Canada · **78** · 🆕
 - [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/751213) – Yubico – Canada · remote · **78** · 🆕
 - [Medical Writing Fellow – Value-Based Care](https://haszno.com/hu/allasok/kulso/751233) – Eastwood &amp;\#038; Cleef – Canada · remote · **71** · 🆕
-- [Front End Web Developer](https://haszno.com/hu/allasok/kulso/747679) – eCapital – Canada · **70** · 🆕
-- [Cybersecurity Vulnerability Engineer](https://haszno.com/hu/allasok/kulso/747719) – Thales – Canada · **73** · 🆕
-- [Product Engagement Manager](https://haszno.com/hu/allasok/kulso/747755) – Mindtickle – Canada · **70** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -479,7 +476,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Front End Web Developer](https://haszno.com/hu/allasok/kulso/747679) – Canada · **70** · 🆕
+- [Front End Web Developer](https://haszno.com/hu/allasok/kulso/747679) – Canada · **70**
 
 ## Ecofor Consulting Ltd. BC (1)
 
@@ -937,9 +934,9 @@ Haszno Score: **78**/100
 
 ## Manulife (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/610162) – Toronto, Ontario, Canada · **74**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/610162) – Toronto, Ontario, Canada · **69**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605757) – Toronto, Ontario, Canada · **69**
 
 ## Masabi (1)
@@ -996,7 +993,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Product Engagement Manager](https://haszno.com/hu/allasok/kulso/747755) – Canada · **70** · 🆕
+- [Product Engagement Manager](https://haszno.com/hu/allasok/kulso/747755) – Canada · **70**
 
 ## Miratech (3)
 
@@ -1414,7 +1411,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Cybersecurity Vulnerability Engineer](https://haszno.com/hu/allasok/kulso/747719) – Canada · **73** · 🆕
+- [Cybersecurity Vulnerability Engineer](https://haszno.com/hu/allasok/kulso/747719) – Canada · **73**
 
 ## The Agency \| A Two Twelve Company (1)
 
@@ -1444,12 +1441,12 @@ Haszno Score: **74**/100
 
 ## Thomson Reuters (8)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Staff Software Engineer – AI Platform](https://haszno.com/hu/allasok/kulso/749078) – Toronto, Ontario, Canada · **78**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/674139) – Toronto, Ontario, Canada · **80**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Toronto, Ontario, Canada · **80**
-- [Staff Software Engineer - AI](https://haszno.com/hu/allasok/kulso/663826) – Toronto, Ontario, Canada · **80**
+- [Staff Software Engineer - AI](https://haszno.com/hu/allasok/kulso/663826) – Toronto, Ontario, Canada · **75**
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Toronto, Ontario, Canada · **77**
 - [Lead Software Engineer – Applied AI- (FDE)](https://haszno.com/hu/allasok/kulso/623047) – Toronto, Ontario, Canada · **77**
 - [Staff Software Engineer - AI I](https://haszno.com/hu/allasok/kulso/610167) – Toronto, Ontario, Canada · **75**

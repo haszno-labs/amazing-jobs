@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Slovakia – Szlovákia
 
-486 open jobs · 250 companies · Haszno Score 75/100 · 🆕 17 new in 24 h
+484 open jobs · 249 companies · Haszno Score 75/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,12 +83,11 @@ Haszno Score: **83**/100
 - [Retail network development manager](https://haszno.com/hu/allasok/kulso/554191) – Bratislava · **84**
 - [Business Development Manager(m/ž) – Eurofondové projekty](https://haszno.com/hu/allasok/kulso/549548) – Prešovský kraj, Košický kraj · **81**
 
-## Alfa Laval (2)
+## Alfa Laval (1)
 
-Haszno Score: **63**/100
+Haszno Score: **69**/100
 
 - [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **69**
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **56**
 
 ## AlfaPro spol. s r.o. (1)
 
@@ -542,12 +541,6 @@ Haszno Score: **71**/100
 Haszno Score: **73**/100
 
 - [Sales Assistant vo fitness klube FORM FACTORY (m/ž)](https://haszno.com/hu/allasok/kulso/592684) – Bratislava · **73**
-
-## Foxelli Group (1)
-
-Haszno Score: **68**/100
-
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **68**
 
 ## FREQUENTIS Solutions &amp; Services s. r. o. (2)
 

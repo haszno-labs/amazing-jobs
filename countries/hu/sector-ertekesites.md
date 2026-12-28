@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-428 open jobs · 246 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
+427 open jobs · 246 companies · Haszno Score 77/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1597,12 +1597,12 @@ Haszno Score: **78**/100
 
 ## Veeva Systems (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Technical Consultant - R&amp;D Cloud Solutions (Hungary - Remote)](https://haszno.com/hu/allasok/kulso/742706) – Hungary · remote · **80**
 - [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/686413) – Hungary · remote · **85**
 - [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/671708) – Hungary - Budapest · remote · **74**
-- [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/660639) – Hungary · remote · **85**
+- [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/660639) – Hungary · remote · **80**
 
 ## Velux Magyarország Lkr Kft. (1)
 
@@ -1653,13 +1653,12 @@ Haszno Score: **73**/100
 
 - [Eladó/ Ékszertanácsadó - Alba Plaza](https://haszno.com/hu/allasok/kulso/392293) – Székesfehérvár · **73**
 
-## Wolt (3)
+## Wolt (2)
 
 Haszno Score: **86**/100
 
 - [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/708706) – Budapest · **87**
 - [Sales Manager, DashOS](https://haszno.com/hu/allasok/kulso/191148) – Budapest, Hungary · **85**
-- [Bolti munkatárs - Wolt Market Budapest](https://haszno.com/hu/allasok/kulso/44017) – Budapest, Hungary · **86**
 
 ## World Express Freight Kft. (1)
 

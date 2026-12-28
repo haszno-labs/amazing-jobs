@@ -1,13 +1,14 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-170 open jobs · 115 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+171 open jobs · 116 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Client Success Manager](https://haszno.com/hu/allasok/kulso/761014) – Dhl Supply Chain Magyarország Kft. – Budapest · **88** · 🆕
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/754771) – Concentrix – Pécs · remote · **80** · 🆕
+- [Telefonos adatgyűjtés– Bruttó 3500 Ft/óra](https://haszno.com/hu/allasok/kulso/764421) – Jobb Kezek Iskolaszövetkezet – Budapest XI. kerület · **85** · 🆕
 - [Senior Customer Success Manager - French speaking (Remote)](https://haszno.com/hu/allasok/kulso/758022) – n8n – Hungary · remote · **80** · 🆕
 - [IT Service Desk Analyst (Dutch)](https://haszno.com/hu/allasok/kulso/754790) – Vasitum – Budapest XI. kerület · remote · **70** · 🆕
 - [Service Desk Agent (Czech)](https://haszno.com/hu/allasok/kulso/754785) – Vasitum – Budapest XI. kerület · remote · **74** · 🆕
@@ -263,9 +264,9 @@ Haszno Score: **73**/100
 
 ## Givaudan (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [CC Support Office Representative](https://haszno.com/hu/allasok/kulso/708145) – Budapest · remote · **80**
+- [CC Support Office Representative](https://haszno.com/hu/allasok/kulso/708145) – Budapest · remote · **82**
 
 ## Global Assistance Zrt. (1)
 
@@ -328,6 +329,12 @@ Haszno Score: **96**/100
 Haszno Score: **70**/100
 
 - [Ügyfélszolgálati munkatárs (angol és német nyelvtudással)](https://haszno.com/hu/allasok/kulso/660541) – Budapest · **70**
+
+## Jobb Kezek Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [Telefonos adatgyűjtés– Bruttó 3500 Ft/óra](https://haszno.com/hu/allasok/kulso/764421) – Budapest XI. kerület · **85** · 🆕
 
 ## K H Bank Zrt. (1)
 

@@ -1,6 +1,6 @@
 # Bolivia – Bolívia
 
-11 open jobs · 4 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+11 open jobs · 4 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,11 +10,11 @@
 
 ## BairesDev (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Generative AI Engineer (RAG) - Remote Work](https://haszno.com/hu/allasok/kulso/762288) – Bolivia · remote · **80** · 🆕
 - [Senior Full Stack AI Engineer - Remote Work \| REF\#312927](https://haszno.com/hu/allasok/kulso/677997) – Bolivia · remote · **80**
-- [Python Generative AI Engineer (Amazon Bedrock) - Remote Work \| REF\#313050](https://haszno.com/hu/allasok/kulso/663828) – La Paz, Bolivia · remote · **80**
+- [Python Generative AI Engineer (Amazon Bedrock) - Remote Work \| REF\#313050](https://haszno.com/hu/allasok/kulso/663828) – La Paz, Bolivia · remote · **75**
 - [Generative AI Engineer (RAG) - Remote work \| REF\#312931](https://haszno.com/hu/allasok/kulso/663274) – Bolivia · remote · **75**
 
 ## Mindrift (5)

@@ -1,15 +1,12 @@
 # Colombia – Kolumbia
 
-102 open jobs · 49 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+102 open jobs · 49 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [ESPECIALISTA DE SOPORTE CLINICO](https://haszno.com/hu/allasok/kulso/763108) – Abbott – Colombia · **67** · 🆕
-- [FY27 Intern - Business Development/Sales intern - Colombia Remote](https://haszno.com/hu/allasok/kulso/747637) – Qualcomm – Colombia · **75** · 🆕
-- [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – HIGHSCALE – Colombia · **70** · 🆕
-- [Project Manager, Digital Marketing](https://haszno.com/hu/allasok/kulso/747745) – Power Digital Marketing – Colombia · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -155,7 +152,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – Colombia · **70** · 🆕
+- [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – Colombia · **70**
 
 ## Localpayment (1)
 
@@ -234,7 +231,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Project Manager, Digital Marketing](https://haszno.com/hu/allasok/kulso/747745) – Colombia · **77** · 🆕
+- [Project Manager, Digital Marketing](https://haszno.com/hu/allasok/kulso/747745) – Colombia · **77**
 
 ## Publicis Groupe (9)
 
@@ -254,7 +251,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [FY27 Intern - Business Development/Sales intern - Colombia Remote](https://haszno.com/hu/allasok/kulso/747637) – Colombia · **75** · 🆕
+- [FY27 Intern - Business Development/Sales intern - Colombia Remote](https://haszno.com/hu/allasok/kulso/747637) – Colombia · **75**
 
 ## RAB2B (1)
 

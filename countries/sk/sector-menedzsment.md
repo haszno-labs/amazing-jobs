@@ -1,6 +1,6 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,080 open jobs · 542 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+1,079 open jobs · 541 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,7 +41,7 @@ Haszno Score: **70**/100
 
 - [Event manager/ka / koordinátor/ka podujatí](https://haszno.com/hu/allasok/kulso/592817) – Jarošova 1, Bratislava · **70**
 
-## AbbVie (1)
+## AbbVie s.r.o. (1)
 
 Haszno Score: **74**/100
 
@@ -120,12 +120,6 @@ Haszno Score: **68**/100
 Haszno Score: **80**/100
 
 - [Telefonický konzultant, špecialista na telemarketing v oblasti zdravotného turizmu pre Slovensko a Česko s dobrou znalosťou anglického jazyka.](https://haszno.com/hu/allasok/kulso/548429) – Slovakia · remote · **80**
-
-## Aleph (1)
-
-Haszno Score: **54**/100
-
-- [Client Solutions Manager - ChatGPT Ads by Aleph](https://haszno.com/hu/allasok/kulso/509798) – Slovakia · **54**
 
 ## ALEX PETERSON s.r.o. (1)
 

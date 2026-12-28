@@ -1,8 +1,12 @@
 # Legal – Jog · Hungary – Magyarország
 
-64 open jobs · 55 companies · Haszno Score 76/100
+66 open jobs · 56 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/764419) – Dynata – Debrecen · **83** · 🆕
 
 ## Abacus Medicine Group (2)
 
@@ -104,10 +108,11 @@ Haszno Score: **69**/100
 
 - [Compliance Officer](https://haszno.com/hu/allasok/kulso/185805) – Budapest · **69**
 
-## Dynata (1)
+## Dynata (2)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/764419) – Debrecen · **83** · 🆕
 - [InfoSec Management &amp; Compliance Lead](https://haszno.com/hu/allasok/kulso/530236) – Hungary · remote · **81**
 
 ## Egis Gyogyszergyar Zrt. (1)
@@ -133,6 +138,12 @@ Haszno Score: **76**/100
 Haszno Score: **82**/100
 
 - [Compliance Project Engineer](https://haszno.com/hu/allasok/kulso/762271) – Veresegyház · **82**
+
+## Givaudan (1)
+
+Haszno Score: **80**/100
+
+- [Senior Regulatory Science Manager Feed (m/f/d)](https://haszno.com/hu/allasok/kulso/764414) – Budapest · **80**
 
 ## Gls General Logistics Systems Hungary Kft. (1)
 

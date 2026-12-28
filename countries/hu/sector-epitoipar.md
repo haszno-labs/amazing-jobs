@@ -696,10 +696,10 @@ Haszno Score: **78**/100
 
 ## Mateco-Hungary Kft. (2)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
 - [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/640307) – Szigetszentmiklós · **86**
-- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **86**
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **81**
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
 

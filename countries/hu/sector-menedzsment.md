@@ -1,11 +1,12 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-593 open jobs · 373 companies · Haszno Score 77/100 · 🆕 26 new in 24 h
+594 open jobs · 374 companies · Haszno Score 77/100 · 🆕 26 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
+- [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/764417) – Coface – Budapest · **80** · 🆕
 - [License Owner, Budapest](https://haszno.com/hu/allasok/kulso/762277) – Stranger Soccer – Budapest · **80** · 🆕
 - [Global Category Manager (m/f/d)\*](https://haszno.com/hu/allasok/kulso/762273) – SCHOTT Pharma – Lukácsháza · **75** · 🆕
 - [Rendszerüzemeltetési csoportvezető](https://haszno.com/hu/allasok/kulso/760796) – mBit Technológiai Szolgáltató Zrt. – Budapest · **83** · 🆕
@@ -31,7 +32,6 @@
 - [GTM Strategy &amp; Operations Manager, EMEA](https://haszno.com/hu/allasok/kulso/758024) – n8n – Hungary · remote · **78** · 🆕
 - [License Owner, Budapest](https://haszno.com/hu/allasok/kulso/754793) – Stranger Soccer – Budapest · **80** · 🆕
 - [Learning Consultant](https://haszno.com/hu/allasok/kulso/754789) – NielsenIQ – Budapest · remote · **82** · 🆕
-- [ISO Dokumentációs Koordinátor](https://haszno.com/hu/allasok/kulso/744890) – Hoya Vision Care – Budapest · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -51,7 +51,7 @@ Haszno Score: **84**/100
 
 - [Manager, Billings](https://haszno.com/hu/allasok/kulso/708146) – Budapest · remote · **79**
 - [Director, Planning &amp; Forecasting](https://haszno.com/hu/allasok/kulso/682439) – Budapest · remote · **83**
-- [Manager, Business Systems](https://haszno.com/hu/allasok/kulso/664477) – Budapest · remote · **81**
+- [Manager, Business Systems](https://haszno.com/hu/allasok/kulso/664477) – Budapest · remote · **76**
 - [Manager, Pricing and Margin](https://haszno.com/hu/allasok/kulso/664474) – Budapest · remote · **81**
 - [Sr. Director, Lead-to-Cash](https://haszno.com/hu/allasok/kulso/664471) – Budapest · remote · **79**
 - [Sr. Manager, Corporate Analyst](https://haszno.com/hu/allasok/kulso/663239) – Budapest · remote · **83**
@@ -458,6 +458,12 @@ Haszno Score: **80**/100
 
 - [Early Talent Program - People &amp; Culture](https://haszno.com/hu/allasok/kulso/400876) – Dunaharaszti · **80**
 
+## Coface (1)
+
+Haszno Score: **80**/100
+
+- [Business Process &amp; Systems Specialist](https://haszno.com/hu/allasok/kulso/764417) – Budapest · **80** · 🆕
+
 ## Computacenter Services Kft. (4)
 
 Haszno Score: **78**/100
@@ -528,12 +534,12 @@ Haszno Score: **81**/100
 
 ## Delivery Hero (5)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
 - [Vendor Operations Coordinator - German speaking](https://haszno.com/hu/allasok/kulso/610260) – Budapest · **95**
 - [Strategy &amp; Project Management Intern](https://haszno.com/hu/allasok/kulso/563893) – Budapest · **84**
 - [Quality Assurance Analyst](https://haszno.com/hu/allasok/kulso/563883) – Budapest · **90**
-- [Senior Workforce Management Analyst](https://haszno.com/hu/allasok/kulso/563861) – Budapest · **81**
+- [Senior Workforce Management Analyst](https://haszno.com/hu/allasok/kulso/563861) – Budapest · **76**
 - [Senior POS Integration Specialist](https://haszno.com/hu/allasok/kulso/563859) – Budapest · **88**
 
 ## Deloitte AG (7)
@@ -981,7 +987,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **78**/100
 
-- [ISO Dokumentációs Koordinátor](https://haszno.com/hu/allasok/kulso/744890) – Budapest · **78** · 🆕
+- [ISO Dokumentációs Koordinátor](https://haszno.com/hu/allasok/kulso/744890) – Budapest · **78**
 
 ## Human Telex Advertising Kft. (1)
 
@@ -2211,9 +2217,9 @@ Haszno Score: **75**/100
 
 ## TR, part of the Trifast plc group (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [EDI (Electronic Data Interchange) Business Support Coordinator](https://haszno.com/hu/allasok/kulso/663802) – Szigetszentmiklós · **81**
+- [EDI (Electronic Data Interchange) Business Support Coordinator](https://haszno.com/hu/allasok/kulso/663802) – Szigetszentmiklós · **76**
 
 ## Trafimax Bt. (1)
 

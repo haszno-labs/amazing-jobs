@@ -1,11 +1,12 @@
 # Žilinský kraj · Slovakia – Szlovákia
 
-65 open jobs · 47 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+66 open jobs · 48 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Hľadáme skúseného obchodného zástupcu/zástupkyňu do nášho obchodného tímu pre regióny stredného Slovenska](https://haszno.com/hu/allasok/kulso/764522) – Bachfort s. r. o. – Žilinský kraj · **71** · 🆕
 - [Hľadáme skladníka/skladníčku s VZV \| Gbeľany \| Nástup Február (Ref. č.\: 491603)](https://haszno.com/hu/allasok/kulso/755466) – PROPLUSCO spol. s r. o. – Žilinský kraj · **78** · 🆕
 - [IT špecialista/ka \| Infraštruktúra &amp; firemné systémy](https://haszno.com/hu/allasok/kulso/755450) – Uti s.r.o. – Žilinský kraj · **80** · 🆕
 
@@ -45,6 +46,12 @@ Haszno Score: **72**/100
 Haszno Score: **71**/100
 
 - [Obchodný zástupca Tvrdošín, Dolný Kubín, Námestovo (senior)](https://haszno.com/hu/allasok/kulso/575082) – Žilinský kraj · **71**
+
+## Bachfort s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Hľadáme skúseného obchodného zástupcu/zástupkyňu do nášho obchodného tímu pre regióny stredného Slovenska](https://haszno.com/hu/allasok/kulso/764522) – Žilinský kraj · **71** · 🆕
 
 ## BILLA s.r.o. (1)
 

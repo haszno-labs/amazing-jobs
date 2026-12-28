@@ -14,9 +14,9 @@
 
 ## ABN AMRO Bank N.V. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/664505) – Amsterdam, North Holland, Netherlands · **83**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/664505) – Amsterdam, North Holland, Netherlands · **78**
 
 ## Akamai Technologies (1)
 

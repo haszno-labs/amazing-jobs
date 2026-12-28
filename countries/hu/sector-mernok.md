@@ -1,11 +1,12 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-245 open jobs · 172 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+246 open jobs · 173 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Senior Oracle Forms &amp; APEX Engineer](https://haszno.com/hu/allasok/kulso/764418) – Kodesage – Budapest · **73** · 🆕
 - [Megújuló és innováció-technológiai erősáramú tervezőmérnök](https://haszno.com/hu/allasok/kulso/760258) – MVM – Budapest · **82** · 🆕
 - [Application Engineer - Pulse Inverters (PWR) / HV Systems (m/f/d)](https://haszno.com/hu/allasok/kulso/760257) – SEGULA Technologies – Győr · **73** · 🆕
 - [Junior Telecommunication Engineer - Fresh Graduate](https://haszno.com/hu/allasok/kulso/760996) – Huawei Technologies Hungary Kft. – Budapest · **85** · 🆕
@@ -215,9 +216,9 @@ Haszno Score: **67**/100
 
 ## Deligo (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Integrations Engineer](https://haszno.com/hu/allasok/kulso/583587) – Budapest · remote · **77**
+- [Integrations Engineer](https://haszno.com/hu/allasok/kulso/583587) – Budapest · remote · **72**
 - [Hardware Assembly Technician](https://haszno.com/hu/allasok/kulso/583585) – Budapest · remote · **84**
 
 ## Delut Kft. (1)
@@ -537,6 +538,12 @@ Haszno Score: **64**/100
 Haszno Score: **81**/100
 
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703528) – Nagyszentjanos · **81**
+
+## Kodesage (1)
+
+Haszno Score: **73**/100
+
+- [Senior Oracle Forms &amp; APEX Engineer](https://haszno.com/hu/allasok/kulso/764418) – Budapest · **73** · 🆕
 
 ## Korber Group (1)
 
@@ -924,9 +931,9 @@ Haszno Score: **77**/100
 
 ## SOLARKIT (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – Budapest · **73**
+- [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – Budapest · **71**
 
 ## Spektrum (1)
 

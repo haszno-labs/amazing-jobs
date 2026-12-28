@@ -1,17 +1,14 @@
 # Egypt – Egyiptom
 
-25 open jobs · 21 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
+25 open jobs · 21 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/763206) – Cleopatra Hospitals Group – Cairo, Egypt · **73** · 🆕
 - [Marketing Specialist](https://haszno.com/hu/allasok/kulso/763016) – Lamdax – Egypt · **70** · 🆕
 - [Deloitte Innovation Hub I Senior Power Platform Developer, Intelligent Automation, Cairo, Egypt](https://haszno.com/hu/allasok/kulso/759468) – Deloitte – Cairo, Egypt · **80** · 🆕
-- [AI/ML Developer](https://haszno.com/hu/allasok/kulso/744908) – TP – Cairo, Egypt · **78** · 🆕
-- [Media Buyer (GCC Market) – Remote](https://haszno.com/hu/allasok/kulso/747648) – Borders &amp; Gates – Egypt · **70** · 🆕
-- [Procurement Officer (Remote - Egypt)](https://haszno.com/hu/allasok/kulso/747682) – Mozn – Egypt · **70** · 🆕
 
 ## Believe (1)
 
@@ -29,7 +26,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Media Buyer (GCC Market) – Remote](https://haszno.com/hu/allasok/kulso/747648) – Egypt · **70** · 🆕
+- [Media Buyer (GCC Market) – Remote](https://haszno.com/hu/allasok/kulso/747648) – Egypt · **70**
 
 ## Cleopatra Hospitals Group (1)
 
@@ -92,7 +89,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Procurement Officer (Remote - Egypt)](https://haszno.com/hu/allasok/kulso/747682) – Egypt · **70** · 🆕
+- [Procurement Officer (Remote - Egypt)](https://haszno.com/hu/allasok/kulso/747682) – Egypt · **70**
 
 ## Palo Alto Networks (1)
 
@@ -134,7 +131,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [AI/ML Developer](https://haszno.com/hu/allasok/kulso/744908) – Cairo, Egypt · **78** · 🆕
+- [AI/ML Developer](https://haszno.com/hu/allasok/kulso/744908) – Cairo, Egypt · **78**
 - [AI &amp; Automation Analyst](https://haszno.com/hu/allasok/kulso/739733) – Cairo, Egypt · **76**
 
 ## webook.com (1)

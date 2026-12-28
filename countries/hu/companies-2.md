@@ -6,6 +6,24 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## Nitrogenmuvek Zrt. (1)
+
+Haszno Score: **75**/100
+
+- [Műszaki beszerzési vezető](https://haszno.com/hu/allasok/kulso/341250) – Petfurdo · **75**
+
+## Nn Biztosito Zrt. (1)
+
+Haszno Score: **70**/100
+
+- [Contact center munkatárs](https://haszno.com/hu/allasok/kulso/316089) – Budapest · **70**
+
+## No Limit Logistics Kft. (1)
+
+Haszno Score: **73**/100
+
+- [Ügyfélszolgálati specialista/Diszpécser](https://haszno.com/hu/allasok/kulso/572090) – Biatorbágy · **73**
+
 ## Nobel Biocare (1)
 
 Haszno Score: **71**/100
@@ -214,12 +232,12 @@ Haszno Score: **73**/100
 
 ## Opella (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Business Intelligence Analyst](https://haszno.com/hu/allasok/kulso/723931) – Budapest · **80**
 - [Brand Communication &amp; Content Lead, CEE](https://haszno.com/hu/allasok/kulso/676897) – Budapest · **80**
 - [Customer Performance Manager - Hungary](https://haszno.com/hu/allasok/kulso/644154) – Budapest · **73**
-- [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Budapest · **80**
+- [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Budapest · **75**
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/539277) – Hungary · **51**
 
 ## OPSWAT (5)
@@ -2167,10 +2185,10 @@ Haszno Score: **77**/100
 
 ## SOLARKIT (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/611984) – Budapest · **73**
-- [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – Budapest · **73**
+- [Senior Cost Engineer](https://haszno.com/hu/allasok/kulso/595369) – Budapest · **71**
 
 ## Solid Bcn Kft. (1)
 
@@ -3088,9 +3106,9 @@ Haszno Score: **68**/100
 
 ## Third-Party Job Posts (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598214) – Hungary · **75**
+- [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598214) – Hungary · **72**
 
 ## thyssenkrupp (3)
 
@@ -3229,9 +3247,9 @@ Haszno Score: **73**/100
 
 ## TR, part of the Trifast plc group (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [EDI (Electronic Data Interchange) Business Support Coordinator](https://haszno.com/hu/allasok/kulso/663802) – Szigetszentmiklós · **81**
+- [EDI (Electronic Data Interchange) Business Support Coordinator](https://haszno.com/hu/allasok/kulso/663802) – Szigetszentmiklós · **76**
 
 ## Trafimax Bt. (1)
 
@@ -3344,9 +3362,9 @@ Haszno Score: **71**/100
 
 ## Trenkwalder Hungary (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Network &amp; Security Engineering Manager](https://haszno.com/hu/allasok/kulso/663800) – Budapest · **77**
+- [Network &amp; Security Engineering Manager](https://haszno.com/hu/allasok/kulso/663800) – Budapest · **72**
 
 ## TRIDELTA CAMPUS HERMSDORF (2)
 
@@ -3751,7 +3769,7 @@ Haszno Score: **80**/100
 - [Technical Consultant - R&amp;D Cloud Solutions (Hungary - Remote)](https://haszno.com/hu/allasok/kulso/742706) – Hungary · remote · **80**
 - [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/686413) – Hungary · remote · **85**
 - [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/671708) – Hungary - Budapest · remote · **74**
-- [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/660639) – Hungary · remote · **85**
+- [Analyst - Sales Support](https://haszno.com/hu/allasok/kulso/660639) – Hungary · remote · **80**
 - [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/566739) – Hungary · remote · **79**
 - [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/450317) – Hungary · remote · **80**
 - [Senior Migration Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/351671) – Hungary · remote · **80**
@@ -3783,10 +3801,11 @@ Haszno Score: **77**/100
 - [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **81**
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/641910) – Hungary · **68**
 
-## Veolia (21)
+## Veolia (22)
 
 Haszno Score: **91**/100
 
+- [Könyvelő](https://haszno.com/hu/allasok/kulso/764492) – Budaörs · **93** · 🆕
 - [Elektrikus](https://haszno.com/hu/allasok/kulso/686435) – Dorog · **82**
 - [Műszaki asszisztens](https://haszno.com/hu/allasok/kulso/644132) – Budaörs · **77**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/583620) – Budaörs · **93**
@@ -4237,18 +4256,16 @@ Haszno Score: **73**/100
 - [Ékszerüzlet-vezető - Alba Plaza](https://haszno.com/hu/allasok/kulso/392294) – Székesfehérvár · **73**
 - [Eladó/ Ékszertanácsadó - Alba Plaza](https://haszno.com/hu/allasok/kulso/392293) – Székesfehérvár · **73**
 
-## Wolt (8)
+## Wolt (6)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/708706) – Budapest · **87**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/550185) – Hungary · **64**
 - [Associate, DashOS](https://haszno.com/hu/allasok/kulso/456916) – Budapest, Hungary · **89**
 - [Sales Manager, DashOS](https://haszno.com/hu/allasok/kulso/191148) – Budapest, Hungary · **85**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/191146) – Bratislava, Slovakia; Budapest, Hungary · **82**
-- [Shift Lead - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/155314) – Budapest, Hungary · **86**
 - [Team lead, People Services](https://haszno.com/hu/allasok/kulso/44023) – Budapest, Hungary · **82**
-- [Bolti munkatárs - Wolt Market Budapest](https://haszno.com/hu/allasok/kulso/44017) – Budapest, Hungary · **86**
 
 ## Work Vox B V (2)
 

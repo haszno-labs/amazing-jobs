@@ -1,14 +1,18 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,623 open jobs · 2,129 companies · Haszno Score 73/100 · 🆕 88 new in 24 h
+4,627 open jobs · 2,131 companies · Haszno Score 73/100 · 🆕 92 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (88)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (92)
 
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/762807) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
+- [Vedúci zmeny (m/ž) - Férová odmena až 1550 EUR mesačne](https://haszno.com/hu/allasok/kulso/764524) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Nitra · **74** · 🆕
+- [Vedúci zmeny (m/ž) - Férová odmena až 1400 EUR mesačne](https://haszno.com/hu/allasok/kulso/764523) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Trstice · **74** · 🆕
+- [Hľadáme skúseného obchodného zástupcu/zástupkyňu do nášho obchodného tímu pre regióny stredného Slovenska](https://haszno.com/hu/allasok/kulso/764522) – Bachfort s. r. o. – Žilinský kraj · **71** · 🆕
+- [Vodič/Vodička skupiny C](https://haszno.com/hu/allasok/kulso/764521) – JESOTRANS s.r.o. – Diaľničná cesta, Senec · **73** · 🆕
 - [Krupiér/Krupiérka](https://haszno.com/hu/allasok/kulso/763300) – K-BET 7, s.r.o. – Kajot Intacto, Jána Hollého, Šaštín-Stráže-Šaštín · **84** · 🆕
 - [Čašník / čašníčka](https://haszno.com/hu/allasok/kulso/763299) – Hotel Bankov, a. s. – Dolný Bankov, Sever · **82** · 🆕
 - [Majster/majsterka výroby](https://haszno.com/hu/allasok/kulso/763298) – TESEC, s.r.o. – Ružomberok · **82** · 🆕
@@ -44,11 +48,7 @@
 - [Predavač Pokladník (M/Ž) TERNO Lehnice](https://haszno.com/hu/allasok/kulso/756886) – TERNO real estate s.r.o. – Lehnice · **86** · 🆕
 - [Kuchár/ka - domov dôchodcov Dúbravka](https://haszno.com/hu/allasok/kulso/756884) – CITY GASTRO a. s. – Dom, Pri kríži, Dúbravka · **78** · 🆕
 - [Stevard v reštauračnom vozni](https://haszno.com/hu/allasok/kulso/756882) – DZT Service s. r. o. – Košický kraj · **71** · 🆕
-- [Predavač Pokladník (M/Ž) Terno Bratislava - Zlaté Piesky](https://haszno.com/hu/allasok/kulso/756881) – TERNO real estate s.r.o. – Bratislava · **86** · 🆕
-- [Vedúci Zmeny (m/ž) \| Mohito \| CITY ARENA \| TPP](https://haszno.com/hu/allasok/kulso/756880) – LPP Slovakia, s.r.o. – Trnava · **86** · 🆕
-- [Vedúci zmeny - oddelenie suchých potravín (m/ž)](https://haszno.com/hu/allasok/kulso/756879) – METRO Cash &amp; Carry SR s. r. o. – Nitra · **66** · 🆕
-- [Kontrolór/ka kvality](https://haszno.com/hu/allasok/kulso/756877) – Manuvia, a. s. – Topoľčany, okres Topolčany · **76** · 🆕
-- … 48 more, marked 🆕 in the company list (all parts)
+- … 52 more, marked 🆕 in the company list (all parts)
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -1396,6 +1396,12 @@ Haszno Score: **72**/100
 
 - [Vedúci/vedúca úseku dopravy - technický manažér/manžérka](https://haszno.com/hu/allasok/kulso/579291) – Veľký Krtíš · **72**
 
+## Bachfort s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Hľadáme skúseného obchodného zástupcu/zástupkyňu do nášho obchodného tímu pre regióny stredného Slovenska](https://haszno.com/hu/allasok/kulso/764522) – Žilinský kraj · **71** · 🆕
+
 ## BACHLEDKA SKI &amp; SUN s. r. o. (1)
 
 Haszno Score: **62**/100
@@ -1729,10 +1735,12 @@ Haszno Score: **75**/100
 - [Skladník/ -čka - VZV, Mrazený sklad](https://haszno.com/hu/allasok/kulso/576574) – Piešťanská 71, Nové Mesto nad Váhom · **73**
 - [Dispečer/ka dopravy](https://haszno.com/hu/allasok/kulso/556711) – Nové Mesto nad Váhom · **76**
 
-## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (23)
+## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (25)
 
 Haszno Score: **71**/100
 
+- [Vedúci zmeny (m/ž) - Férová odmena až 1550 EUR mesačne](https://haszno.com/hu/allasok/kulso/764524) – Nitra · **74** · 🆕
+- [Vedúci zmeny (m/ž) - Férová odmena až 1400 EUR mesačne](https://haszno.com/hu/allasok/kulso/764523) – Trstice · **74** · 🆕
 - [Predavač/Pokladník (m/ž) - Férová odmena až 1150 EUR mesačne](https://haszno.com/hu/allasok/kulso/752486) – Močenok · **76** · 🆕
 - [Brigáda pre študentov - Predavač/Pokladník (m/ž)](https://haszno.com/hu/allasok/kulso/651033) – Nitra · **74**
 - [Vedúci zmeny (m/ž) - Férová odmena až 1550 EUR mesačne](https://haszno.com/hu/allasok/kulso/608894) – Žilina · **74**
@@ -6356,6 +6364,12 @@ Haszno Score: **64**/100
 
 - [Čašník/čašníčka piváreň BA - Rača](https://haszno.com/hu/allasok/kulso/579158) – Detvianska 20, Bratislava · **64**
 
+## JESOTRANS s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Vodič/Vodička skupiny C](https://haszno.com/hu/allasok/kulso/764521) – Diaľničná cesta, Senec · **73** · 🆕
+
 ## JetLux Care s. r. o. (1)
 
 Haszno Score: **64**/100
@@ -8259,23 +8273,3 @@ Haszno Score: **69**/100
 Haszno Score: **66**/100
 
 - [Predavač/ka](https://haszno.com/hu/allasok/kulso/592795) – Zvolen · **66**
-
-## Mäsokombinát Púchov, a.s. (1)
-
-Haszno Score: **76**/100
-
-- [Mzdový účtovník / mzdová účtovníčka](https://haszno.com/hu/allasok/kulso/576673) – Vsetínska cesta, Púchov · **76**
-
-## Mäspoma spol. s r.o. (2)
-
-Haszno Score: **69**/100
-
-- [Pomocný pracovník potlače/pomocná pracovníčka potlače](https://haszno.com/hu/allasok/kulso/565671) – Dobronivská cesta, Zvolen-Pod Dráhy · **70**
-- [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/565666) – Čingov, Močenok · **68**
-
-## Masterwork Corp s. r. o. (2)
-
-Haszno Score: **79**/100
-
-- [Skladník / Skladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/585675) – Rybárska 2165/3, Nové Mesto nad Váhom · **79**
-- [Baví ťa elektroúdržba strojov? Hľadáme posilu do tímu elektroúdržby na pozíciu Elektrikár/Elektrikárka - Údržbár/Údržbárka (m/ž)](https://haszno.com/hu/allasok/kulso/567263) – Rybárska 2165/3, Nové Mesto nad Váhom · **79**

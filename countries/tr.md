@@ -1,14 +1,13 @@
 # Türkiye – Törökország
 
-20 open jobs · 12 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+20 open jobs · 12 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Jr. Executive Assistant](https://haszno.com/hu/allasok/kulso/763102) – Manay CPA Inc. – Turkey · **83** · 🆕
 - [Manager, Sales](https://haszno.com/hu/allasok/kulso/757689) – SOTI – Turkey · **70** · 🆕
-- [Remote Sachbearbeiter/in Forderungsmanagement (Inbound &amp; Outbound) (m/w/d)](https://haszno.com/hu/allasok/kulso/747732) – Simplyright GmbH – Turkey · **85** · 🆕
 
 ## Bentego (1)
 
@@ -73,7 +72,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Remote Sachbearbeiter/in Forderungsmanagement (Inbound &amp; Outbound) (m/w/d)](https://haszno.com/hu/allasok/kulso/747732) – Turkey · **85** · 🆕
+- [Remote Sachbearbeiter/in Forderungsmanagement (Inbound &amp; Outbound) (m/w/d)](https://haszno.com/hu/allasok/kulso/747732) – Turkey · **85**
 - [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/647859) – Turkey · **80**
 - [100% Homeoffice\: Mitarbeiter/in Forderungsmanagement / Mahnwesen (m/w/d)](https://haszno.com/hu/allasok/kulso/551559) – Turkey · **78**
 

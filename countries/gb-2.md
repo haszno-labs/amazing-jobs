@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,640 open jobs · 1,094 companies · Haszno Score 77/100 · 🆕 36 new in 24 h
+4,640 open jobs · 1,094 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2543,7 +2543,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **77**/100
 
-- [Solution Sales Executive, GRC](https://haszno.com/hu/allasok/kulso/747684) – United Kingdom · **77** · 🆕
+- [Solution Sales Executive, GRC](https://haszno.com/hu/allasok/kulso/747684) – United Kingdom · **77**
 
 ## Workstreet (1)
 
@@ -2620,7 +2620,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Qualtiy Assurance Engineer- AI Products](https://haszno.com/hu/allasok/kulso/747758) – United Kingdom · **70** · 🆕
+- [Qualtiy Assurance Engineer- AI Products](https://haszno.com/hu/allasok/kulso/747758) – United Kingdom · **70**
 
 ## XPERT RECRUITMENT SOLUTIONS LIMITED (1)
 

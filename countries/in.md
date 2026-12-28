@@ -1,11 +1,12 @@
 # India
 
-318 open jobs · 213 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
+319 open jobs · 214 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
+- [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/764433) – BairesDev – Ludhiana, Punjab, India · remote · **80** · 🆕
 - [Artificial Intelligence Developer](https://haszno.com/hu/allasok/kulso/763896) – Kaufman Rossin – Bengaluru, Karnataka, India · **71** · 🆕
 - [Project Manager](https://haszno.com/hu/allasok/kulso/763045) – Civica – India · **70** · 🆕
 - [AI/ML Engineer (Python &amp; AI Automation) \| Indore, In-house \| 0–1.5 years](https://haszno.com/hu/allasok/kulso/759467) – ASHWARYA INFOTECH – Indore, Madhya Pradesh, India · **59** · 🆕
@@ -25,13 +26,6 @@
 - [Product Support Engineer](https://haszno.com/hu/allasok/kulso/752370) – Claroty – India · **75** · 🆕
 - [Lead DevOps Engineer](https://haszno.com/hu/allasok/kulso/752387) – Energy Exemplar – India · **80** · 🆕
 - [Oracle Programmer (1)](https://haszno.com/hu/allasok/kulso/747800) – Excelya – Bengaluru, Karnataka, India · **80** · 🆕
-- [ServiceNow Senior Technical Consultant - ITSM](https://haszno.com/hu/allasok/kulso/747616) – AHEAD – India · **73** · 🆕
-- [Senior Engineer – AWS (FinOps)](https://haszno.com/hu/allasok/kulso/747657) – AHEAD – India · **73** · 🆕
-- [Italian Language Interpreter](https://haszno.com/hu/allasok/kulso/747698) – Datamark, Inc. – India · **78** · 🆕
-- [SAP SF (CPI) - Senior Consultant](https://haszno.com/hu/allasok/kulso/747709) – Rolling Arrays – India · **70** · 🆕
-- [Consultant](https://haszno.com/hu/allasok/kulso/747720) – Veeva Systems – India · **80** · 🆕
-- [Customer Success Manager (CSM)](https://haszno.com/hu/allasok/kulso/747727) – Nestifytech Solutions Private Limited – India · **78** · 🆕
-- [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/747759) – Firework – India · **73** · 🆕
 
 ## 30 Sundays (1)
 
@@ -77,8 +71,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Senior Engineer – AWS (FinOps)](https://haszno.com/hu/allasok/kulso/747657) – India · **73** · 🆕
-- [ServiceNow Senior Technical Consultant - ITSM](https://haszno.com/hu/allasok/kulso/747616) – India · **73** · 🆕
+- [Senior Engineer – AWS (FinOps)](https://haszno.com/hu/allasok/kulso/747657) – India · **73**
+- [ServiceNow Senior Technical Consultant - ITSM](https://haszno.com/hu/allasok/kulso/747616) – India · **73**
 
 ## Akamai Technologies (3)
 
@@ -144,6 +138,12 @@ Haszno Score: **75**/100
 Haszno Score: **65**/100
 
 - [Area Sales Manager](https://haszno.com/hu/allasok/kulso/638090) – India · **65**
+
+## BairesDev (1)
+
+Haszno Score: **80**/100
+
+- [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/764433) – Ludhiana, Punjab, India · remote · **80** · 🆕
 
 ## Bayard Vacations (1)
 
@@ -354,7 +354,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Italian Language Interpreter](https://haszno.com/hu/allasok/kulso/747698) – India · **78** · 🆕
+- [Italian Language Interpreter](https://haszno.com/hu/allasok/kulso/747698) – India · **78**
 
 ## Datavail (2)
 
@@ -474,7 +474,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/747759) – India · **73** · 🆕
+- [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/747759) – India · **73**
 
 ## First Advantage (2)
 
@@ -743,11 +743,11 @@ Haszno Score: **73**/100
 
 ## Litmus7 (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior AIML Engineer](https://haszno.com/hu/allasok/kulso/708178) – Bengaluru, Karnataka, India · **76**
 - [Senior AIML Engineer](https://haszno.com/hu/allasok/kulso/686983) – Kochi, Kerala, India · **76**
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/664507) – Trivandrum, Kerala, India · **74**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/664507) – Trivandrum, Kerala, India · **69**
 
 ## LiveRamp (1)
 
@@ -853,7 +853,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Customer Success Manager (CSM)](https://haszno.com/hu/allasok/kulso/747727) – India · **78** · 🆕
+- [Customer Success Manager (CSM)](https://haszno.com/hu/allasok/kulso/747727) – India · **78**
 
 ## NextGen Healthcare (2)
 
@@ -1063,7 +1063,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [SAP SF (CPI) - Senior Consultant](https://haszno.com/hu/allasok/kulso/747709) – India · **70** · 🆕
+- [SAP SF (CPI) - Senior Consultant](https://haszno.com/hu/allasok/kulso/747709) – India · **70**
 
 ## Rubrik (1)
 
@@ -1165,9 +1165,9 @@ Haszno Score: **76**/100
 
 ## Solvative (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/664512) – Ahmedabad, Gujarat, India · remote · **73**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/664512) – Ahmedabad, Gujarat, India · remote · **68**
 
 ## Solytics Partners (1)
 
@@ -1317,7 +1317,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **80**/100
 
-- [Consultant](https://haszno.com/hu/allasok/kulso/747720) – India · **80** · 🆕
+- [Consultant](https://haszno.com/hu/allasok/kulso/747720) – India · **80**
 
 ## Verint (1)
 

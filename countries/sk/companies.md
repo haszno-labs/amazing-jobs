@@ -275,13 +275,11 @@ Haszno Score: **78**/100
 - [Sales Engineer – Robotika a automatizácia](https://haszno.com/hu/allasok/kulso/633639) – Prešovský kraj, Košický kraj · **78**
 - [Servisný technik - Košice!](https://haszno.com/hu/allasok/kulso/553909) – Bratislavský kraj, Košický kraj · **78**
 
-## AbbVie (3)
+## AbbVie s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **74**/100
 
 - [Customer Excellence Strategy Manager CZ/SK](https://haszno.com/hu/allasok/kulso/581902) – Karadžičova 7243/10, Bratislava · **74**
-- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **60**
-- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **60**
 
 ## ableneo Slovensko s.r.o. (1)
 
@@ -969,13 +967,6 @@ Haszno Score: **61**/100
 
 - [Optometrista/Optometristka](https://haszno.com/hu/allasok/kulso/595302) – Pribinova, Bratislava · **61**
 
-## Aleph (2)
-
-Haszno Score: **62**/100
-
-- [Client Solutions Manager - ChatGPT Ads by Aleph](https://haszno.com/hu/allasok/kulso/509798) – Slovakia · **54**
-- [Client Solutions Manager - Google Ads](https://haszno.com/hu/allasok/kulso/509797) – Slovakia · remote · **70**
-
 ## ALEX PETERSON s.r.o. (12)
 
 Haszno Score: **81**/100
@@ -1011,13 +1002,12 @@ Haszno Score: **68**/100
 
 - [Barman , barista, čašník, čašníčka](https://haszno.com/hu/allasok/kulso/575026) – Volgogradská, Prešov · **68**
 
-## Alfa Laval (3)
+## Alfa Laval (2)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
 - [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **75**
 - [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **69**
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **56**
 
 ## Alfacable Slovakia s. r. o. (1)
 
@@ -2473,6 +2463,12 @@ Haszno Score: **74**/100
 
 - [Čašník / Barista](https://haszno.com/hu/allasok/kulso/575107) – Divadelná 6, Trnava · **74**
 
+## Bachfort s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Hľadáme skúseného obchodného zástupcu/zástupkyňu do nášho obchodného tímu pre regióny stredného Slovenska](https://haszno.com/hu/allasok/kulso/764522) – Žilinský kraj · **71** · 🆕
+
 ## BACHLEDKA SKI &amp; SUN s. r. o. (1)
 
 Haszno Score: **62**/100
@@ -3044,10 +3040,12 @@ Haszno Score: **75**/100
 - [Dispečer/ka dopravy](https://haszno.com/hu/allasok/kulso/556711) – Nové Mesto nad Váhom · **76**
 - [Asistent/ka podpory predaja a e-commerce](https://haszno.com/hu/allasok/kulso/554071) – Piešťanská, Nové Mesto nad Váhom · **76**
 
-## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (28)
+## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (30)
 
 Haszno Score: **71**/100
 
+- [Vedúci zmeny (m/ž) - Férová odmena až 1550 EUR mesačne](https://haszno.com/hu/allasok/kulso/764524) – Nitra · **74** · 🆕
+- [Vedúci zmeny (m/ž) - Férová odmena až 1400 EUR mesačne](https://haszno.com/hu/allasok/kulso/764523) – Trstice · **74** · 🆕
 - [Predavač/Pokladník (m/ž) - Férová odmena až 1150 EUR mesačne](https://haszno.com/hu/allasok/kulso/752486) – Močenok · **76** · 🆕
 - [Brigáda pre študentov - Predavač/Pokladník (m/ž)](https://haszno.com/hu/allasok/kulso/651033) – Nitra · **74**
 - [Vedúci zmeny (m/ž) - Férová odmena až 1550 EUR mesačne](https://haszno.com/hu/allasok/kulso/608894) – Žilina · **74**
@@ -5766,9 +5764,9 @@ Haszno Score: **64**/100
 - [Senior Data &amp; AI Integration Engineer](https://haszno.com/hu/allasok/kulso/553415) – Bratislava · **64**
 - [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **63**
 
-## Deloitte (17)
+## Deloitte (16)
 
-Haszno Score: **65**/100
+Haszno Score: **66**/100
 
 - [(Junior) SAP HCM Payroll Consultant – Slovakia](https://haszno.com/hu/allasok/kulso/755356) – Košice · **80**
 - [(Junior) SAP HCM Payroll Consultant – Slovakia](https://haszno.com/hu/allasok/kulso/755355) – Bratislava · **80**
@@ -5786,7 +5784,6 @@ Haszno Score: **65**/100
 - [Order &amp; Billing Specialist with French (Senior Consultant)](https://haszno.com/hu/allasok/kulso/567078) – Bratislava · **61**
 - [Order &amp; Billing Consultant with French](https://haszno.com/hu/allasok/kulso/567074) – Bratislava · **61**
 - [Booking &amp; Billing Consultant with German (6-month contract)](https://haszno.com/hu/allasok/kulso/548421) – Bratislava · **64**
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **60**
 
 ## Delta Electronics (Slovakia), s.r.o. (5)
 

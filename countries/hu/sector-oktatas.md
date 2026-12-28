@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-90 open jobs · 64 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+90 open jobs · 64 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -94,9 +94,9 @@ Haszno Score: **73**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **87**/100
+Haszno Score: **84**/100
 
-- [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598212) – Croatia; Czech Republic; Hungary; Poland; Romania; Slovenia · **87**
+- [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598212) – Croatia; Czech Republic; Hungary; Poland; Romania; Slovenia · **84**
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (1)
 
@@ -401,9 +401,9 @@ Haszno Score: **65**/100
 
 ## Third-Party Job Posts (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598214) – Hungary · **75**
+- [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598214) – Hungary · **72**
 
 ## Uj Suli Alapitvanyi Altalanos (1)
 

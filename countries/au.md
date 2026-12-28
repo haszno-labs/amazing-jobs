@@ -1,18 +1,16 @@
 # Australia – Ausztrália
 
-104 open jobs · 65 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+104 open jobs · 65 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [ID 1149786 Language teacher - Online Estonian](https://haszno.com/hu/allasok/kulso/763055) – Language Trainers – Australia · **73** · 🆕
 - [Account Executive, Growth (APAC)](https://haszno.com/hu/allasok/kulso/762062) – FullStory – Australia · remote · **73** · 🆕
 - [Regional Sales Manager (North Queensland)](https://haszno.com/hu/allasok/kulso/756637) – Halter – Australia · remote · **76** · 🆕
 - [AI-Native Product Engineer](https://haszno.com/hu/allasok/kulso/752257) – Canibuild Au Pty Ltd – Australia · **81** · 🆕
 - [Implementation Specialist, Professional Services](https://haszno.com/hu/allasok/kulso/756657) – Commvault – Australia · remote · **78** · 🆕
-- [Radiologist - Remote Reporting](https://haszno.com/hu/allasok/kulso/747628) – I-MED Radiology – Australia · **70** · 🆕
-- [Minecraft Blockbuster Animator](https://haszno.com/hu/allasok/kulso/747770) – Spawnpoint Media – Australia · **70** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -230,7 +228,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Radiologist - Remote Reporting](https://haszno.com/hu/allasok/kulso/747628) – Australia · **70** · 🆕
+- [Radiologist - Remote Reporting](https://haszno.com/hu/allasok/kulso/747628) – Australia · **70**
 
 ## IAG (2)
 
@@ -351,7 +349,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Minecraft Blockbuster Animator](https://haszno.com/hu/allasok/kulso/747770) – Australia · **70** · 🆕
+- [Minecraft Blockbuster Animator](https://haszno.com/hu/allasok/kulso/747770) – Australia · **70**
 
 ## Spill (1)
 

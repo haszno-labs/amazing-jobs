@@ -1,12 +1,13 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-605 open jobs · 162 companies · Haszno Score 79/100 · 🆕 33 new in 24 h
+606 open jobs · 163 companies · Haszno Score 79/100 · 🆕 34 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [Hétvégi éttermi áruszállító - Diákmunka](https://haszno.com/hu/allasok/kulso/750290) – Tudatos Diak Iskolaszövetkezet – Hungary · **73** · 🆕
+- [Telefonos adatgyűjtés– Bruttó 3500 Ft/óra](https://haszno.com/hu/allasok/kulso/764421) – Jobb Kezek Iskolaszövetkezet – Budapest XI. kerület · **85** · 🆕
 - [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Raiffeisen Bank Polska S.A. – Nyíregyháza · **88** · 🆕
 - [Autóbuszvezető (tanfolyamos)](https://haszno.com/hu/allasok/kulso/761061) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Herceghalom · **90** · 🆕
 - [Szervizmester](https://haszno.com/hu/allasok/kulso/761060) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Monor · **92** · 🆕
@@ -539,6 +540,12 @@ Haszno Score: **77**/100
 - [Irodai host/hostess Veszprém](https://haszno.com/hu/allasok/kulso/641904) – Veszprém · **78**
 - [Kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/524230) – Hungary · **68**
 
+## Jobb Kezek Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [Telefonos adatgyűjtés– Bruttó 3500 Ft/óra](https://haszno.com/hu/allasok/kulso/764421) – Budapest XI. kerület · **85** · 🆕
+
 ## Joker Karrier Iskolaszövetkezet (1)
 
 Haszno Score: **78**/100
@@ -547,9 +554,9 @@ Haszno Score: **78**/100
 
 ## Józsefvárosi Szociális Szolgáltató és Gyermekjóléti Központ (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [könyvelő](https://haszno.com/hu/allasok/kulso/663952) – Budapest · **77**
+- [könyvelő](https://haszno.com/hu/allasok/kulso/663952) – Budapest · **72**
 
 ## Kaposvári Tankerületi Központ (2)
 

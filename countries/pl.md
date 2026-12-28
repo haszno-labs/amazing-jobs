@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-675 open jobs · 95 companies · Haszno Score 75/100 · 🆕 17 new in 24 h
+675 open jobs · 95 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Konsultant / Konsultantka Infolinii LUX MED](https://haszno.com/hu/allasok/kulso/763336) – Lux Med – Polonia · **76** · 🆕
 - [Junior Software Engineer \| Remote](https://haszno.com/hu/allasok/kulso/763100) – 360dialog – Poland · **75** · 🆕
@@ -18,11 +18,6 @@
 - [Senior Atlassian Cloud Engineer, Jira Service Management](https://haszno.com/hu/allasok/kulso/756410) – Dropbox – Poland · remote · **80** · 🆕
 - [Senior BI Analyst](https://haszno.com/hu/allasok/kulso/752265) – Consilio LLC – Poland · **85** · 🆕
 - [Senior Python Developer](https://haszno.com/hu/allasok/kulso/752400) – CompatibL – Poland · **70** · 🆕
-- [INSURANCE - Project Manager/Business Analyst (Mid / Senior) – German Speaking](https://haszno.com/hu/allasok/kulso/747667) – Spyrosoft Ltd – Poland · **85** · 🆕
-- [Integration Support Engineer (Azure)](https://haszno.com/hu/allasok/kulso/747672) – Spyrosoft Ltd – Poland · **85** · 🆕
-- [Senior Business Analyst with manufacturing/production experience](https://haszno.com/hu/allasok/kulso/747671) – Spyrosoft Ltd – Poland · **85** · 🆕
-- [Snowflake Architect](https://haszno.com/hu/allasok/kulso/747765) – Infotree Global Solutions – Poland · **70** · 🆕
-- [Data Scientist / AI Engineer](https://haszno.com/hu/allasok/kulso/747773) – Addepto – Poland · **70** · 🆕
 
 ## 360dialog (3)
 
@@ -36,7 +31,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Data Scientist / AI Engineer](https://haszno.com/hu/allasok/kulso/747773) – Poland · **70** · 🆕
+- [Data Scientist / AI Engineer](https://haszno.com/hu/allasok/kulso/747773) – Poland · **70**
 
 ## Akamai Technologies (20)
 
@@ -359,7 +354,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Snowflake Architect](https://haszno.com/hu/allasok/kulso/747765) – Poland · **70** · 🆕
+- [Snowflake Architect](https://haszno.com/hu/allasok/kulso/747765) – Poland · **70**
 
 ## InPost (7)
 
@@ -1022,9 +1017,9 @@ Haszno Score: **76**/100
 
 Haszno Score: **85**/100
 
-- [Integration Support Engineer (Azure)](https://haszno.com/hu/allasok/kulso/747672) – Poland · **85** · 🆕
-- [Senior Business Analyst with manufacturing/production experience](https://haszno.com/hu/allasok/kulso/747671) – Poland · **85** · 🆕
-- [INSURANCE - Project Manager/Business Analyst (Mid / Senior) – German Speaking](https://haszno.com/hu/allasok/kulso/747667) – Poland · **85** · 🆕
+- [Integration Support Engineer (Azure)](https://haszno.com/hu/allasok/kulso/747672) – Poland · **85**
+- [Senior Business Analyst with manufacturing/production experience](https://haszno.com/hu/allasok/kulso/747671) – Poland · **85**
+- [INSURANCE - Project Manager/Business Analyst (Mid / Senior) – German Speaking](https://haszno.com/hu/allasok/kulso/747667) – Poland · **85**
 
 ## Steel International Sp. z o.o. (1)
 

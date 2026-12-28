@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,208 open jobs · 1,093 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
+4,209 open jobs · 1,093 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,11 +8,11 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Software Developer – AI &amp; Cloud Specialist \| Digital Transformation Company](https://haszno.com/hu/allasok/kulso/764435) – Hays – Monza, Lombardy, Italy · **74** · 🆕
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/757781) – Equixly – Italy · **75** · 🆕
 - [STAGE UFFICIO TECNICO - DISEGNATORE CAD (f/m/nb) anche studenti alla prima esperienza](https://haszno.com/hu/allasok/kulso/759509) – Randstad Filiale di Novi Construction – provincia di Alessandria · **72** · 🆕
 - [CAMERIERI/E PER SERVIZI EXTRA - MILANO](https://haszno.com/hu/allasok/kulso/759508) – Adecco Talent Attraction – provincia di Milano · **66** · 🆕
 - [SHOWROOM SELLER STAGIONALE - MILANO/PARIGI](https://haszno.com/hu/allasok/kulso/759507) – Gi Group SpA Filiale di Milano Filzi – provincia di Milano · **62** · 🆕
-- [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – LeTueLezioni – Italy · **77** · 🆕
 
 ## AB Lavoro (12)
 
@@ -3827,10 +3827,11 @@ Haszno Score: **67**/100
 - [CONSULENTE COMMERCIALE - PERUGIA](https://haszno.com/hu/allasok/kulso/545625) – provincia di Perugia · **62**
 - [CONSULENTE COMMERCIALE - FOLIGNO](https://haszno.com/hu/allasok/kulso/545624) – Foligno (PG) · **62**
 
-## Hays (1)
+## Hays (2)
 
-Haszno Score: **67**/100
+Haszno Score: **71**/100
 
+- [Software Developer – AI &amp; Cloud Specialist \| Digital Transformation Company](https://haszno.com/hu/allasok/kulso/764435) – Monza, Lombardy, Italy · **74** · 🆕
 - [AI Engineer \| Leader Distribuzione Materie Prime (Cliente Finale)](https://haszno.com/hu/allasok/kulso/586389) – Milan, Lombardy, Italy · **67**
 
 ## Hofmann Services Bergamo (1)
@@ -4608,7 +4609,7 @@ Haszno Score: **52**/100
 
 Haszno Score: **74**/100
 
-- [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – Italy · **77** · 🆕
+- [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – Italy · **77**
 - [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **77**
 - [Copy of Traduttore per Lezioni di Inglese - Preparazione FCE](https://haszno.com/hu/allasok/kulso/671096) – Italy · **77**
 - [Insegnante Privato di Excel - Part Time](https://haszno.com/hu/allasok/kulso/671078) – Italy · **77**

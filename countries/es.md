@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-227 open jobs · 106 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+227 open jobs · 106 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Growth Manager](https://haszno.com/hu/allasok/kulso/763010) – Product Hackers – Spain · **75** · 🆕
 - [Growth Strategist](https://haszno.com/hu/allasok/kulso/763012) – Product Hackers – Spain · **75** · 🆕
@@ -18,9 +18,6 @@
 - [Staff Solutions Engineer](https://haszno.com/hu/allasok/kulso/756414) – Kong Inc. – Spain · remote · **90** · 🆕
 - [AppSec Engineer](https://haszno.com/hu/allasok/kulso/756416) – Fever – Spain · remote · **80** · 🆕
 - [Customer Success Manager (Spanish speaker)](https://haszno.com/hu/allasok/kulso/752324) – Claroty – Spain · **75** · 🆕
-- [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/747702) – CTI – Spain · **70** · 🆕
-- [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Tusclasesparticulares – Spain · **75** · 🆕
-- [Senior Account Manager in SaaS/AI Startup DACH f/m/d](https://haszno.com/hu/allasok/kulso/747731) – Pult – Spain · **70** · 🆕
 
 ## 1NCE (1)
 
@@ -173,7 +170,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/747702) – Spain · **70** · 🆕
+- [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/747702) – Spain · **70**
 
 ## dentsu (1)
 
@@ -267,9 +264,9 @@ Haszno Score: **77**/100
 
 ## Global Omnium (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/663824) – Valencia, Valencian Community, Spain · **69**
+- [AI Software Engineer](https://haszno.com/hu/allasok/kulso/663824) – Valencia, Valencian Community, Spain · **64**
 
 ## Gobik (1)
 
@@ -525,7 +522,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Senior Account Manager in SaaS/AI Startup DACH f/m/d](https://haszno.com/hu/allasok/kulso/747731) – Spain · **70** · 🆕
+- [Senior Account Manager in SaaS/AI Startup DACH f/m/d](https://haszno.com/hu/allasok/kulso/747731) – Spain · **70**
 
 ## RDT (2)
 
@@ -707,7 +704,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **71**/100
 
-- [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Spain · **75** · 🆕
+- [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Spain · **75**
 - [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **70**
 - [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **70**
 - [Docente Online para Clases de Refuerzo en Todas las Materias](https://haszno.com/hu/allasok/kulso/631171) – Spain · **70**
@@ -721,9 +718,9 @@ Haszno Score: **75**/100
 
 ## Valdera (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Chemical Procurement Specialist](https://haszno.com/hu/allasok/kulso/455595) – Spain · remote · **73**
+- [Chemical Procurement Specialist](https://haszno.com/hu/allasok/kulso/455595) – Spain · remote · **71**
 
 ## Veeam Software (1)
 

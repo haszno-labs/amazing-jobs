@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-170 open jobs · 109 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+169 open jobs · 109 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -101,9 +101,9 @@ Haszno Score: **79**/100
 
 ## Castrol (1)
 
-Haszno Score: **89**/100
+Haszno Score: **86**/100
 
-- [Labelling Operations Lead](https://haszno.com/hu/allasok/kulso/603523) – Hungary - Budapest; Poland - Warsaw; Romania - Bucharest; Spain - Madrid; United Kingdom - Pangbourne · **89**
+- [Labelling Operations Lead](https://haszno.com/hu/allasok/kulso/603523) – Hungary - Budapest; Poland - Warsaw; Romania - Bucharest; Spain - Madrid; United Kingdom - Pangbourne · **86**
 
 ## Central Médiacsoport Zrt. (1)
 
@@ -113,9 +113,9 @@ Haszno Score: **73**/100
 
 ## Chicago House Athletic Club (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Club Ambassador – Budapest, Hungary](https://haszno.com/hu/allasok/kulso/664475) – Budapest · **73**
+- [Club Ambassador – Budapest, Hungary](https://haszno.com/hu/allasok/kulso/664475) – Budapest · **68**
 
 ## Cib Bank Zrt. (1)
 
@@ -204,9 +204,9 @@ Haszno Score: **73**/100
 
 - [Marketing asszisztens](https://haszno.com/hu/allasok/kulso/650833) – Budapest · **73**
 
-## Formlabs (10)
+## Formlabs (9)
 
-Haszno Score: **88**/100
+Haszno Score: **90**/100
 
 - [Trade Show Specialist](https://haszno.com/hu/allasok/kulso/648567) – Budapest, Hungary · **94**
 - [Senior Event Marketing Specialist](https://haszno.com/hu/allasok/kulso/648555) – Budapest, Hungary · **92**
@@ -217,7 +217,6 @@ Haszno Score: **88**/100
 - [Senior Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/604612) – Budapest, Hungary · **98**
 - [Email Content Specialist](https://haszno.com/hu/allasok/kulso/373180) – Budapest, Hungary · **93**
 - [Senior Events Marketing Specialist (Maternity Cover)](https://haszno.com/hu/allasok/kulso/44034) – Budapest, Hungary · **78**
-- [Field Marketing Specialist (Events)](https://haszno.com/hu/allasok/kulso/44028) – Budapest, Hungary · **75**
 
 ## Four Seasons (4)
 
@@ -415,9 +414,9 @@ Haszno Score: **68**/100
 
 ## MarketFully (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Freelance SEO Editor (Hungarian)](https://haszno.com/hu/allasok/kulso/305323) – Hungary · remote · **71**
+- [Freelance SEO Editor (Hungarian)](https://haszno.com/hu/allasok/kulso/305323) – Hungary · remote · **68**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
@@ -523,10 +522,10 @@ Haszno Score: **82**/100
 
 ## Opella (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Brand Communication &amp; Content Lead, CEE](https://haszno.com/hu/allasok/kulso/676897) – Budapest · **80**
-- [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Budapest · **80**
+- [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Budapest · **75**
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/539277) – Hungary · **51**
 
 ## Orszagos Nepegeszsegugyi Intézet (1)

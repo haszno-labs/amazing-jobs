@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,325 open jobs · 1,228 companies · Haszno Score 73/100 · 🆕 20 new in 24 h
+3,310 open jobs · 1,223 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -8,7 +8,7 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 [1](remote.md) · **2**
 
-## Veeva Systems (40)
+## Veeva Systems (39)
 
 Haszno Score: **80**/100
 
@@ -49,7 +49,6 @@ Haszno Score: **80**/100
 - [Associate Consultant - Entry-Level Technology Consulting](https://haszno.com/hu/allasok/kulso/293839) – remote · **80**
 - [Master Class - Business Consultant - Life Sciences Consulting](https://haszno.com/hu/allasok/kulso/293832) – remote · **80**
 - [Product Expert - Vault Safety](https://haszno.com/hu/allasok/kulso/68303) – remote · **76**
-- [Customer Success Manager - Pharmacovigilance](https://haszno.com/hu/allasok/kulso/2610) – remote · **76**
 - [Customer Success Manager - Pharmacovigilance](https://haszno.com/hu/allasok/kulso/2479) – remote · **76**
 - [Account Partner - Veeva Basics (Existing Customers)](https://haszno.com/hu/allasok/kulso/2208) – remote · **76**
 
@@ -363,12 +362,11 @@ Haszno Score: **75**/100
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/243417) – remote · **75**
 - [Data Scientist - Full Time\_](https://haszno.com/hu/allasok/kulso/243370) – remote · **75**
 
-## WebPros (2)
+## WebPros (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Sales Executive, EMEA (MSP Market)](https://haszno.com/hu/allasok/kulso/227995) – remote · **75**
-- [Head of Group Reporting](https://haszno.com/hu/allasok/kulso/227972) – remote · **70**
 
 ## WeCookIT (1)
 
@@ -587,11 +585,12 @@ Haszno Score: **73**/100
 - [Junior Planisware Configuration](https://haszno.com/hu/allasok/kulso/167493) – remote · **74**
 - [AvantGard Quantum IT Analyst](https://haszno.com/hu/allasok/kulso/163437) – remote · **66**
 
-## Xenon7 (1)
+## Xenon7 (2)
 
-Haszno Score: **60**/100
+Haszno Score: **72**/100
 
-- [Agentforce AI Maestro](https://haszno.com/hu/allasok/kulso/442657) – remote · **60**
+- [Offensive Security Project Manager](https://haszno.com/hu/allasok/kulso/764557) – remote · **80** · 🆕
+- [Agentforce AI Maestro](https://haszno.com/hu/allasok/kulso/442657) – remote · **63**
 
 ## Xentral ERP Software (1)
 
@@ -632,19 +631,13 @@ Haszno Score: **75**/100
 - [Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/1685) – remote · **72**
 - [Senior Strategic Advisor - EMEA](https://haszno.com/hu/allasok/kulso/1679) – remote · **76**
 
-## XUND (1)
-
-Haszno Score: **68**/100
-
-- [Partnership Manager](https://haszno.com/hu/allasok/kulso/1684) – remote · **68**
-
 ## Yadimen Consulting Limited (5)
 
 Haszno Score: **84**/100
 
 - [Dynamics 365 CRM Functional Consultant, German speaking (remote, UK or Europe)](https://haszno.com/hu/allasok/kulso/677675) – remote · **89**
 - [Dynamics 365 CRM Functional Consultant, German speaking (Remote, UK or Europe)](https://haszno.com/hu/allasok/kulso/650671) – remote · **89**
-- [OT Compliance Engineer (GxP), Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/203387) – remote · **84**
+- [OT Compliance Engineer (GxP), Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/203387) – remote · **80**
 - [Redwood RunMyFinance Solution Designer, Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/168920) – remote · **82**
 - [Finance Close Automation Solution Designer, Global (UK and Europe)](https://haszno.com/hu/allasok/kulso/50951) – remote · **78**
 

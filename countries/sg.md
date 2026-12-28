@@ -1,17 +1,17 @@
 # Singapore – Szingapúr
 
-81 open jobs · 53 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+82 open jobs · 53 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [AI Full Stack Developer - SAP Labs East Asia Singapore](https://haszno.com/hu/allasok/kulso/764432) – SAP – Singapore · **68** · 🆕
 - [AI Engineer - All Levels](https://haszno.com/hu/allasok/kulso/757868) – capco – Singapore · **70** · 🆕
 - [Customer Platform Architect - Singapore](https://haszno.com/hu/allasok/kulso/762044) – Filigran – Singapore · remote · **80** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/754782) – Zurich Insurance – Singapore · **72** · 🆕
 - [ASEAN Partnerships Manager](https://haszno.com/hu/allasok/kulso/756636) – Temporal Technologies – Singapore · remote · **82** · 🆕
 - [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://haszno.com/hu/allasok/kulso/751214) – Semgrep – Singapore · remote · **75** · 🆕
-- [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – KPMG Singapore – Singapore · **65** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -165,7 +165,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **65**/100
 
-- [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – Singapore · **65** · 🆕
+- [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – Singapore · **65**
 
 ## Market Leaders (1)
 
@@ -271,10 +271,11 @@ Haszno Score: **65**/100
 
 - [Program Manager, Field Marketing](https://haszno.com/hu/allasok/kulso/598562) – Singapore · **65**
 
-## SAP (1)
+## SAP (2)
 
 Haszno Score: **68**/100
 
+- [AI Full Stack Developer - SAP Labs East Asia Singapore](https://haszno.com/hu/allasok/kulso/764432) – Singapore · **68** · 🆕
 - [Associate Platform Engineer – Skill Quality Engine](https://haszno.com/hu/allasok/kulso/677996) – Singapore · **68**
 
 ## Sea (3)

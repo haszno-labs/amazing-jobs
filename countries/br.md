@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-284 open jobs · 177 companies · Haszno Score 71/100 · 🆕 19 new in 24 h
+284 open jobs · 177 companies · Haszno Score 71/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [FBS Senior Copilot Studio Developer](https://haszno.com/hu/allasok/kulso/763034) – Capgemini Technology Services – Brazil · **73** · 🆕
 - [Internal AI Automation Specialist (Claude) \| Remote](https://haszno.com/hu/allasok/kulso/763105) – 360dialog – Brazil · **75** · 🆕
@@ -22,9 +22,6 @@
 - [Advogado (Área de defesa médica) - 100% home office](https://haszno.com/hu/allasok/kulso/752294) – CASA Gestão Legal – Brazil · **70** · 🆕
 - [Desenvolvedor(a) Java Back-End Senior](https://haszno.com/hu/allasok/kulso/752326) – Machine Learning Reply – Brazil · **75** · 🆕
 - [General Manager, LATAM (Sales &amp; Partners)](https://haszno.com/hu/allasok/kulso/751222) – Amplitude – Brazil · remote · **80** · 🆕
-- [ServiceNow Developer](https://haszno.com/hu/allasok/kulso/747669) – Cloud People – Brazil · **70** · 🆕
-- [Front end Engineer \[Brazil\]](https://haszno.com/hu/allasok/kulso/747777) – Arena Analytics – Brazil · **70** · 🆕
-- [Auditor Líder Rainforest](https://haszno.com/hu/allasok/kulso/747786) – QIMA – Brazil · **70** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -144,7 +141,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Front end Engineer \[Brazil\]](https://haszno.com/hu/allasok/kulso/747777) – Brazil · **70** · 🆕
+- [Front end Engineer \[Brazil\]](https://haszno.com/hu/allasok/kulso/747777) – Brazil · **70**
 
 ## Articul8 (1)
 
@@ -278,7 +275,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [ServiceNow Developer](https://haszno.com/hu/allasok/kulso/747669) – Brazil · **70** · 🆕
+- [ServiceNow Developer](https://haszno.com/hu/allasok/kulso/747669) – Brazil · **70**
 
 ## CloudPay (1)
 
@@ -618,9 +615,9 @@ Haszno Score: **65**/100
 
 ## iFood (2)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Staff Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/664503) – Brazil · **64**
+- [Staff Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/664503) – Brazil · **59**
 - [Senior Applied AI Engineer - Sales Agents](https://haszno.com/hu/allasok/kulso/639776) – Brazil · **64**
 
 ## INDT INNOVATION &amp; TECH SERVICES (1)
@@ -895,7 +892,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Auditor Líder Rainforest](https://haszno.com/hu/allasok/kulso/747786) – Brazil · **70** · 🆕
+- [Auditor Líder Rainforest](https://haszno.com/hu/allasok/kulso/747786) – Brazil · **70**
 
 ## Quality Digital (2)
 

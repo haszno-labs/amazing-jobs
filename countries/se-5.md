@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-13,562 open jobs · 2,880 companies · Haszno Score 75/100 · 🆕 1,574 new in 24 h
+13,579 open jobs · 2,885 companies · Haszno Score 75/100 · 🆕 1,569 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -587,11 +587,11 @@ Haszno Score: **71**/100
 
 ## Uppsala Montessori Aktiebolag (3)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Barnskötare](https://haszno.com/hu/allasok/kulso/596006) – Uppsala · **63**
-- [Barnskötare](https://haszno.com/hu/allasok/kulso/596005) – Uppsala · **63**
-- [Köksbiträde](https://haszno.com/hu/allasok/kulso/596003) – Uppsala · **60**
+- [Barnskötare](https://haszno.com/hu/allasok/kulso/596006) – Uppsala · **61**
+- [Barnskötare](https://haszno.com/hu/allasok/kulso/596005) – Uppsala · **61**
+- [Köksbiträde](https://haszno.com/hu/allasok/kulso/596003) – Uppsala · **58**
 
 ## Uppsala Stift (1)
 
@@ -734,12 +734,12 @@ Haszno Score: **79**/100
 - [Sjuksköterskor/läkarstudenter till VaccinDirekt Örebro - Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/700377) – Örebro · **82**
 - [Sjuksköterskor/läkarstudenter till VaccinDirekt Lund - Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/700376) – Lund · **82**
 - [Sjuksköterskor/läkarstudenter VaccinDirekt Stockholm-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/700375) – Stockholm · **82**
-- [Sjuksköterskor/läkarstudenter VaccinDirekt Jönköping-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595989) – Jönköping · **82**
-- [Sjuksköterskor/läkarstudenter till VaccinDirekt Karlstad-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595986) – Karlstad · **82**
-- [Sjuksköterskor/läkarstudenter VaccinDirekt Linköping-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595984) – Linköping · **82**
-- [Sjuksköterskor och läkarstudenter till VaccinDirekt Umeå-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595983) – Umeå · **82**
-- [Sjuksköterskor/läkarstudenter VaccinDirekt Uddevalla-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595980) – Uddevalla · **82**
-- [Sjuksköterskor/läkarstudenter VaccinDirekt Sundsvall-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595978) – Sundsvall · **82**
+- [Sjuksköterskor/läkarstudenter VaccinDirekt Jönköping-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595989) – Jönköping · **80**
+- [Sjuksköterskor/läkarstudenter till VaccinDirekt Karlstad-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595986) – Karlstad · **80**
+- [Sjuksköterskor/läkarstudenter VaccinDirekt Linköping-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595984) – Linköping · **80**
+- [Sjuksköterskor och läkarstudenter till VaccinDirekt Umeå-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595983) – Umeå · **80**
+- [Sjuksköterskor/läkarstudenter VaccinDirekt Uddevalla-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595980) – Uddevalla · **80**
+- [Sjuksköterskor/läkarstudenter VaccinDirekt Sundsvall-Fästingbussen 2027](https://haszno.com/hu/allasok/kulso/595978) – Sundsvall · **80**
 - [Sjuksköterska på 80-100% till VaccinDirekt Falkenberg](https://haszno.com/hu/allasok/kulso/593832) – Falkenberg · **75**
 - [Sjuksköterska på 80-100% till VaccinDirekt Stockholm - Huddinge](https://haszno.com/hu/allasok/kulso/593825) – Stockholm · **75**
 - [Sjuksköterska på 80-100% till VaccinDirekt Uppsala](https://haszno.com/hu/allasok/kulso/593819) – Uppsala · **75**
@@ -983,10 +983,11 @@ Haszno Score: **70**/100
 - [Barnskötare till vikariepool på Nedregårdens förskola](https://haszno.com/hu/allasok/kulso/574230) – Varberg · **69**
 - [Skolkurator till Team Öst](https://haszno.com/hu/allasok/kulso/542264) – Varberg · **69**
 
-## Vardaga AB (14)
+## Vardaga AB (15)
 
 Haszno Score: **82**/100
 
+- [Undersköterska till Villa Sisjödal/natt](https://haszno.com/hu/allasok/kulso/764530) – Göteborg · **84** · 🆕
 - [Sommarvikarier till Breared](https://haszno.com/hu/allasok/kulso/763303) – Varberg · **84** · 🆕
 - [Gruppchef till Guldbröllopshemmet](https://haszno.com/hu/allasok/kulso/758224) – Stockholm · **84** · 🆕
 - [Sjuksköterska till Polhemsgården](https://haszno.com/hu/allasok/kulso/758175) – Solna · **84** · 🆕
@@ -1053,10 +1054,12 @@ Haszno Score: **70**/100
 
 - [AI- och automationsansvarig](https://haszno.com/hu/allasok/kulso/590150) – Göteborg · **70**
 
-## Värnamo kommun (8)
+## Värnamo kommun (10)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Brandmästare med inriktning Kompetenssamordning](https://haszno.com/hu/allasok/kulso/764539) – Värnamo · **76** · 🆕
+- [Brandingenjör/Brandmästare](https://haszno.com/hu/allasok/kulso/764538) – Värnamo · **76** · 🆕
 - [Socialsekreterare vuxensektionen](https://haszno.com/hu/allasok/kulso/752582) – Värnamo · **76** · 🆕
 - [Undersköterska till hemsjukvården sommaren 2027](https://haszno.com/hu/allasok/kulso/701033) – Värnamo · **74**
 - [Sjuksköterskor till hemsjukvården sommaren 2027](https://haszno.com/hu/allasok/kulso/700939) – Värnamo · **74**
@@ -1668,9 +1671,9 @@ Haszno Score: **66**/100
 
 ## Vikbolands Taxi 160 000 Aktiebolag (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Löpande bokföring i 4 aktiebolag](https://haszno.com/hu/allasok/kulso/596000) – Linköping · **60**
+- [Löpande bokföring i 4 aktiebolag](https://haszno.com/hu/allasok/kulso/596000) – Linköping · **58**
 
 ## Vilhelmina kommun (1)
 
@@ -1767,10 +1770,12 @@ Haszno Score: **77**/100
 - [Uppdragsledare till Vinnergi](https://haszno.com/hu/allasok/kulso/580343) – Jönköping · **77**
 - [Markavtalshanterare till Vinnergi i Karlstad](https://haszno.com/hu/allasok/kulso/577532) – Karlstad · **77**
 
-## Viraliv AB (5)
+## Viraliv AB (7)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Legitimerad sjuksköterska Vilhelmina, 15 feb 9 maj 2027](https://haszno.com/hu/allasok/kulso/764540) – Vilhelmina · **78** · 🆕
+- [Legitimerad sjuksköterska Gävle kommun, 28 jan 31 mar 2027](https://haszno.com/hu/allasok/kulso/764529) – Gävle · **78** · 🆕
 - [Skolsköterska - Bemanningsuppdrag i Trollhättan, v. 4-9 (ej v. 8)](https://haszno.com/hu/allasok/kulso/608158) – Trollhättan · **75**
 - [Sjuksköterska vaccination - Lördagar i Östersund, jan-apr](https://haszno.com/hu/allasok/kulso/607779) – Östersund · **75**
 - [Sjuksköterska vaccination - 20 % i Kristinehamn, apr-aug](https://haszno.com/hu/allasok/kulso/607720) – Kristinehamn · **75**
@@ -1799,7 +1804,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Product Manager med fokus på AI och nyheter Stockholm](https://haszno.com/hu/allasok/kulso/744345) – Borås · **77** · 🆕
+- [Product Manager med fokus på AI och nyheter Stockholm](https://haszno.com/hu/allasok/kulso/744345) – Borås · **77**
 
 ## Visma Spiris AB (1)
 

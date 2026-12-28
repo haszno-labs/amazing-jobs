@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-349 open jobs · 228 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+348 open jobs · 227 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -288,9 +288,9 @@ Haszno Score: **65**/100
 
 ## Deligo (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Strategic Buyer](https://haszno.com/hu/allasok/kulso/583586) – Budapest · remote · **77**
+- [Strategic Buyer](https://haszno.com/hu/allasok/kulso/583586) – Budapest · remote · **72**
 
 ## Delivery Hero (1)
 
@@ -539,10 +539,10 @@ Haszno Score: **78**/100
 
 ## Givaudan (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Makó · **78**
-- [IM&amp;S R&amp;F Operational Buyer (German-Speaking)](https://haszno.com/hu/allasok/kulso/658072) – Budapest · **69**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Makó · **80**
+- [IM&amp;S R&amp;F Operational Buyer (German-Speaking)](https://haszno.com/hu/allasok/kulso/658072) – Budapest · **71**
 
 ## Global Meat Kft. (1)
 
@@ -1497,12 +1497,6 @@ Haszno Score: **72**/100
 Haszno Score: **77**/100
 
 - [Indirect Procurement Manager - Aircraft Maintenance](https://haszno.com/hu/allasok/kulso/620216) – Budapest · **77**
-
-## Wolt (1)
-
-Haszno Score: **86**/100
-
-- [Shift Lead - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/155314) – Budapest, Hungary · **86**
 
 ## Zf Chassis Modules Hungary Kft. (1)
 

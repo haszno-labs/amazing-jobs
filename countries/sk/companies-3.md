@@ -6,19 +6,6 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · **3** · [4](companies-4.md) · [5](companies-5.md)
 
-## MAČAJ, a.s. (1)
-
-Haszno Score: **76**/100
-
-- [Samostatný účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/575747) – Kostolná pri Dunaji · **76**
-
-## MACH HYDINA BUDMERICE, s.r.o. (2)
-
-Haszno Score: **66**/100
-
-- [Údržbár/ka - elektrikár/ka](https://haszno.com/hu/allasok/kulso/595317) – Častá · **66**
-- [Údržbár/ka](https://haszno.com/hu/allasok/kulso/595313) – Častá · **66**
-
 ## madarasdental s. r. o. (1)
 
 Haszno Score: **62**/100
@@ -6622,3 +6609,15 @@ Haszno Score: **74**/100
 
 - [HUNTER - prenájom pracovných plošín](https://haszno.com/hu/allasok/kulso/585554) – ROTHLEHNER pracovné plošiny s.r.o., Dolné Krškany, Nitra · **74**
 - [Servisný technik/servisná technička, elektrotechnik/elektrotechnička](https://haszno.com/hu/allasok/kulso/565167) – Slovakia · **74**
+
+## ROTOX s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Servisný technik / -čka](https://haszno.com/hu/allasok/kulso/549877) – Trnavský kraj · **76**
+
+## Rova - servis, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Servisný pracovník zdvíhacích zariadení (výťahy)](https://haszno.com/hu/allasok/kulso/585401) – Bratislava · **74**

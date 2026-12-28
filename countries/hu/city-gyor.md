@@ -224,9 +224,9 @@ Haszno Score: **83**/100
 
 ## Mateco-Hungary Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **86**
+- [Kijáró szervizes](https://haszno.com/hu/allasok/kulso/614851) – Győr · **81**
 
 ## Matusz Vad Zrt. (3)
 

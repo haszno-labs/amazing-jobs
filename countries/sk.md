@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,495 open jobs · 3,612 companies · Haszno Score 73/100 · 🆕 196 new in 24 h
+10,490 open jobs · 3,611 companies · Haszno Score 73/100 · 🆕 200 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,325)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,310)
 
 ## By city – Települések szerint
 
@@ -13,7 +13,7 @@
 |---|--:|--:|
 | [Bratislava](sk/city-bratislava.md) | 2,498 | 56 |
 | [Košice](sk/city-kosice.md) | 527 | 11 |
-| [Nitra](sk/city-nitra.md) | 366 | 13 |
+| [Nitra](sk/city-nitra.md) | 367 | 14 |
 | [Trnava](sk/city-trnava.md) | 276 | 4 |
 | [Žilina](sk/city-zilina.md) | 261 | 4 |
 | [Prešov](sk/city-presov.md) | 189 | 8 |
@@ -32,14 +32,14 @@
 | [Ružinov](sk/city-ruzinov.md) | 96 | 1 |
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 93 | 1 |
 | [Dunajská Streda](sk/city-dunajska-streda.md) | 89 |  |
-| [Senec](sk/city-senec.md) | 86 | 2 |
+| [Senec](sk/city-senec.md) | 87 | 3 |
 | [Dubnica nad Váhom](sk/city-dubnica-nad-vahom.md) | 78 |  |
 | [Banskobystrický kraj](sk/city-banskobystricky-kraj.md) | 77 | 1 |
 | [Liptovský Mikuláš](sk/city-liptovsky-mikulas.md) | 75 | 1 |
 | [Martin](sk/city-martin.md) | 73 | 4 |
 | [Trnavský kraj](sk/city-trnavsky-kraj.md) | 72 |  |
 | [Malacky](sk/city-malacky.md) | 67 | 2 |
-| [Žilinský kraj](sk/city-zilinsky-kraj.md) | 65 | 2 |
+| [Žilinský kraj](sk/city-zilinsky-kraj.md) | 66 | 3 |
 | [Nové Zámky](sk/city-nove-zamky.md) | 61 | 3 |
 | [Sereď](sk/city-sered.md) | 58 | 1 |
 | [Prievidza](sk/city-prievidza.md) | 57 | 1 |
@@ -104,24 +104,24 @@
 | [Čadca](sk/city-cadca.md) | 15 |  |
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,659 | 33 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 384 | 8 |
+| [Other places – Többi település](sk/city-other.md) | 1,660 | 34 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 375 | 8 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 367 | 10 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,623 | 88 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,080 | 15 |
-| [Marketing](sk/sector-marketing.md) | 863 | 19 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,627 | 92 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,079 | 15 |
+| [Marketing](sk/sector-marketing.md) | 858 | 19 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 725 | 10 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 547 | 16 |
 | [IT](sk/sector-it.md) | 534 | 10 |
-| [Sales – Értékesítés](sk/sector-ertekesites.md) | 486 | 17 |
+| [Sales – Értékesítés](sk/sector-ertekesites.md) | 484 | 17 |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 468 | 8 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 289 | 1 |
-| [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 243 | 2 |
+| [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 242 | 2 |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 144 | 2 |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 129 | 6 |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 112 |  |
@@ -134,7 +134,7 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (196)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (200)
 
 - [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/762808) – NATEK – Kosice · **78** · 🆕
 - [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/762807) – HORNBACH BAUMARKT CS – Ružinov · **64** · 🆕
@@ -150,6 +150,10 @@
 - [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
 - [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
 - [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **82** · 🆕
+- [Vedúci zmeny (m/ž) - Férová odmena až 1550 EUR mesačne](https://haszno.com/hu/allasok/kulso/764524) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Nitra · **74** · 🆕
+- [Vedúci zmeny (m/ž) - Férová odmena až 1400 EUR mesačne](https://haszno.com/hu/allasok/kulso/764523) – Biedronka (Jeronimo Martins Slovensko, s. r. o.) – Trstice · **74** · 🆕
+- [Hľadáme skúseného obchodného zástupcu/zástupkyňu do nášho obchodného tímu pre regióny stredného Slovenska](https://haszno.com/hu/allasok/kulso/764522) – Bachfort s. r. o. – Žilinský kraj · **71** · 🆕
+- [Vodič/Vodička skupiny C](https://haszno.com/hu/allasok/kulso/764521) – JESOTRANS s.r.o. – Diaľničná cesta, Senec · **73** · 🆕
 - [Krupiér/Krupiérka](https://haszno.com/hu/allasok/kulso/763300) – K-BET 7, s.r.o. – Kajot Intacto, Jána Hollého, Šaštín-Stráže-Šaštín · **84** · 🆕
 - [Čašník / čašníčka](https://haszno.com/hu/allasok/kulso/763299) – Hotel Bankov, a. s. – Dolný Bankov, Sever · **82** · 🆕
 - [Majster/majsterka výroby](https://haszno.com/hu/allasok/kulso/763298) – TESEC, s.r.o. – Ružomberok · **82** · 🆕
@@ -172,8 +176,4 @@
 - [Kurič - údržbár (muž/žena)](https://haszno.com/hu/allasok/kulso/759499) – Centrum účelových zariadení – Drotárska cesta 46, Bratislava · **78** · 🆕
 - [Skladanie nábytku vo výrobe](https://haszno.com/hu/allasok/kulso/759498) – DAMONAX, s.r.o. – Závod · **77** · 🆕
 - [Nové miesta. Pridaj sa k nášmu tímu ako IQOS Sales Expert/ka (Handlová, Trenčín)](https://haszno.com/hu/allasok/kulso/759497) – Greg Hamm, s. r. o. – Trenčiansky kraj · **76** · 🆕
-- [Automechanik/Automechanička – Divízia autobusov](https://haszno.com/hu/allasok/kulso/759496) – Dopravný podnik Bratislava, akciová spoločnosť – Bratislava · **66** · 🆕
-- [Technik/technička BOZP](https://haszno.com/hu/allasok/kulso/759495) – Dopravný podnik Bratislava, akciová spoločnosť – Bratislava · **66** · 🆕
-- [Autoelektrikár/ka – divízia autobusov](https://haszno.com/hu/allasok/kulso/759494) – Dopravný podnik Bratislava, akciová spoločnosť – Bratislava · **66** · 🆕
-- [Začnite nový rok v novej práci! Hľadáme Operátora / Operátorku montáže](https://haszno.com/hu/allasok/kulso/759493) – INDEX NOSLUŠ s.r.o. – Prešov · **84** · 🆕
-- … 156 more, marked 🆕 in [the company list](sk/companies.md)
+- … 160 more, marked 🆕 in [the company list](sk/companies.md)

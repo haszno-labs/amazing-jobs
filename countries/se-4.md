@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-13,562 open jobs · 2,880 companies · Haszno Score 75/100 · 🆕 1,574 new in 24 h
+13,579 open jobs · 2,885 companies · Haszno Score 75/100 · 🆕 1,569 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1432,10 +1432,10 @@ Haszno Score: **62**/100
 
 ## SallyQ AB (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [QA-konsult med erfarenhet av aseptisk fyllning](https://haszno.com/hu/allasok/kulso/636374) – Stockholm · **80**
-- [Sales &amp; Partnership Manager, SwedenBIO](https://haszno.com/hu/allasok/kulso/595997) – Stockholm · **77**
+- [Sales &amp; Partnership Manager, SwedenBIO](https://haszno.com/hu/allasok/kulso/595997) – Stockholm · **75**
 
 ## Sameskolstyrelsen (3)
 
@@ -1959,9 +1959,9 @@ Haszno Score: **60**/100
 
 ## Shiroi AB (1)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Restaurangpersonal](https://haszno.com/hu/allasok/kulso/595998) – Sweden · **59**
+- [Restaurangpersonal](https://haszno.com/hu/allasok/kulso/595998) – Sweden · **57**
 
 ## Sibe Construction AB (11)
 
@@ -2193,10 +2193,11 @@ Haszno Score: **77**/100
 - [Serviceelektriker till Fyrstads El i Göteborg](https://haszno.com/hu/allasok/kulso/577576) – Göteborg · **77**
 - [Projektledare med erfarenhet av kalkyl till Fyrstads Elpartner i Göteborg](https://haszno.com/hu/allasok/kulso/575484) – Göteborg · **77**
 
-## SJR in Sweden AB (17)
+## SJR in Sweden AB (18)
 
 Haszno Score: **83**/100
 
+- [Group Accountant to Polygon Group](https://haszno.com/hu/allasok/kulso/764541) – Stockholm · **86** · 🆕
 - [Risk Controller till Andra AP-fonden i Göteborg](https://haszno.com/hu/allasok/kulso/759633) – Göteborg · **84** · 🆕
 - [Controller \| Konsultuppdrag januari–augusti](https://haszno.com/hu/allasok/kulso/755684) – Göteborg · **84** · 🆕
 - [HR-chef till VA Gruppen](https://haszno.com/hu/allasok/kulso/755552) – Trelleborg · **84** · 🆕
@@ -2593,6 +2594,12 @@ Haszno Score: **80**/100
 - [Tandläkare till ÖKKCs specialisttandvårdsklinik](https://haszno.com/hu/allasok/kulso/638908) – Örebro · **80**
 - [Tandhygienist till ÖKKCs specialisttandvårdsklinik](https://haszno.com/hu/allasok/kulso/638905) – Örebro · **80**
 - [Erfaren miljökonsult i Stockholm](https://haszno.com/hu/allasok/kulso/638902) – Stockholm · **80**
+
+## SmartByggAI Nordic AB (1)
+
+Haszno Score: **71**/100
+
+- [AI Sales\: 5 nya säljare till säljteam 2, 100 % remote](https://haszno.com/hu/allasok/kulso/764536) – Sweden · **71** · 🆕
 
 ## Smedjebackens kommun (3)
 
@@ -4116,9 +4123,9 @@ Haszno Score: **68**/100
 
 ## Studio Abrovink AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Medarbetare sökes till snickeri och eventproduktion](https://haszno.com/hu/allasok/kulso/595995) – Haninge · **70**
+- [Medarbetare sökes till snickeri och eventproduktion](https://haszno.com/hu/allasok/kulso/595995) – Haninge · **68**
 
 ## Subcom Sweden AB (1)
 
@@ -5042,7 +5049,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **79**/100
 
-- [Platform Engineer](https://haszno.com/hu/allasok/kulso/744346) – Stockholm · **79** · 🆕
+- [Platform Engineer](https://haszno.com/hu/allasok/kulso/744346) – Stockholm · **79**
 
 ## Tarkett Aktiebolag (1)
 

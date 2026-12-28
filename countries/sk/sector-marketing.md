@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-863 open jobs · 505 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
+858 open jobs · 500 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -50,12 +50,6 @@ Haszno Score: **71**/100
 Haszno Score: **71**/100
 
 - [Zarábaj z pohodlia domova ako telefonista/ka\: Flexibilná spolupráca na živnosť (ideálne od 4 hodín denne, vhodné popri inej práci)](https://haszno.com/hu/allasok/kulso/574929) – Slovakia · remote · **71**
-
-## AbbVie (1)
-
-Haszno Score: **60**/100
-
-- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **60**
 
 ## Action Slovakia s.r.o. (1)
 
@@ -150,12 +144,6 @@ Haszno Score: **69**/100
 Haszno Score: **66**/100
 
 - [Advokátsky koncipient(ka) / študent(ka) práva / študent(ka) na vybiehanie na úrady (3 prac. pozície)](https://haszno.com/hu/allasok/kulso/566436) – Pluhová 17, Bratislava · **66**
-
-## Aleph (1)
-
-Haszno Score: **70**/100
-
-- [Client Solutions Manager - Google Ads](https://haszno.com/hu/allasok/kulso/509797) – Slovakia · remote · **70**
 
 ## Alexia Clinic s.r.o. (1)
 
@@ -608,12 +596,6 @@ Haszno Score: **73**/100
 - [Hľadáme pokladníka/čku – pomocnú silu do firemnej reštaurácie v Danucem, Rohožník. Získajte stabilnú prácu s voľnými víkendami!](https://haszno.com/hu/allasok/kulso/566385) – Rohožník · **73**
 - [Pridajte sa k nám ako kuchár/ka do firemnej reštaurácie v Danucem, Rohožník. Poskytneme Vám aj príspevok na dopravu a víkendy budete mať voľné!](https://haszno.com/hu/allasok/kulso/555066) – Rohožník · **73**
 - [Pracovná príležitosť pre pomocného kuchára / pomocnú kuchárku vo VOLVO, Valaliky – Stabilná práca v modernej gastroprevádzke!](https://haszno.com/hu/allasok/kulso/550023) – Valaliky · **76**
-
-## Deloitte (1)
-
-Haszno Score: **60**/100
-
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **60**
 
 ## Demeters s.r.o. (1)
 
@@ -1506,12 +1488,6 @@ Haszno Score: **71**/100
 
 - [Štátny radca/štátna radkyňa - probačný a mediačný úradník/probačná a mediačná úradníčka Krajského súdu v Žiline](https://haszno.com/hu/allasok/kulso/566182) – Okresný súd Žilina, Murgašova, Žilina · **71**
 
-## KRAUSE Holding a.s. (1)
-
-Haszno Score: **59**/100
-
-- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **59**
-
 ## KRAUSE s. r. o. (1)
 
 Haszno Score: **69**/100
@@ -1560,12 +1536,6 @@ Haszno Score: **72**/100
 Haszno Score: **78**/100
 
 - [Právnik / Právnička](https://haszno.com/hu/allasok/kulso/608955) – Bratislava · **78**
-
-## Lenovo (1)
-
-Haszno Score: **56**/100
-
-- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **56**
 
 ## LEONI Wiring Systems Slovakia, spol. s r.o. (2)
 

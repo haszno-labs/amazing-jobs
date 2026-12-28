@@ -576,9 +576,9 @@ Haszno Score: **80**/100
 
 ## Givaudan (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/658693) – Budapest · **73**
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/658693) – Budapest · **75**
 
 ## Grafton (1)
 

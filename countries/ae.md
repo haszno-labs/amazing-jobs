@@ -70,9 +70,9 @@ Haszno Score: **73**/100
 
 ## Dalil Information Technology \| UAE (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dubai, United Arab Emirates · **71**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dubai, United Arab Emirates · **66**
 
 ## databricks (1)
 

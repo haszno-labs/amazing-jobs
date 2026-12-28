@@ -1,10 +1,30 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,623 open jobs · 2,129 companies · Haszno Score 73/100 · 🆕 88 new in 24 h
+4,627 open jobs · 2,131 companies · Haszno Score 73/100 · 🆕 92 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
+
+## Mäsokombinát Púchov, a.s. (1)
+
+Haszno Score: **76**/100
+
+- [Mzdový účtovník / mzdová účtovníčka](https://haszno.com/hu/allasok/kulso/576673) – Vsetínska cesta, Púchov · **76**
+
+## Mäspoma spol. s r.o. (2)
+
+Haszno Score: **69**/100
+
+- [Pomocný pracovník potlače/pomocná pracovníčka potlače](https://haszno.com/hu/allasok/kulso/565671) – Dobronivská cesta, Zvolen-Pod Dráhy · **70**
+- [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/565666) – Čingov, Močenok · **68**
+
+## Masterwork Corp s. r. o. (2)
+
+Haszno Score: **79**/100
+
+- [Skladník / Skladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/585675) – Rybárska 2165/3, Nové Mesto nad Váhom · **79**
+- [Baví ťa elektroúdržba strojov? Hľadáme posilu do tímu elektroúdržby na pozíciu Elektrikár/Elektrikárka - Údržbár/Údržbárka (m/ž)](https://haszno.com/hu/allasok/kulso/567263) – Rybárska 2165/3, Nové Mesto nad Váhom · **79**
 
 ## MATADOR Automotive Vráble, a.s. (13)
 

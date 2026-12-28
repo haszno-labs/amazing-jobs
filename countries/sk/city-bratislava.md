@@ -125,7 +125,7 @@ Haszno Score: **74**/100
 
 - [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/579207) – Štefánikova, Bratislava · **74**
 
-## AbbVie (1)
+## AbbVie s.r.o. (1)
 
 Haszno Score: **74**/100
 

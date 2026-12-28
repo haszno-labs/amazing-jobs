@@ -1,11 +1,12 @@
 # Senec · Slovakia – Szlovákia
 
-86 open jobs · 60 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+87 open jobs · 61 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Vodič/Vodička skupiny C](https://haszno.com/hu/allasok/kulso/764521) – JESOTRANS s.r.o. – Diaľničná cesta, Senec · **73** · 🆕
 - [Študentská brigáda- Lektor/ka digitálnych zručností pre deti](https://haszno.com/hu/allasok/kulso/756916) – Logiscool Senec – Vajanského 57, Senec · **69** · 🆕
 - [Administratívna pracovníčka pre stomatologickú ambulanciu](https://haszno.com/hu/allasok/kulso/753869) – Stomatológia BL s. r. o. – Oravská 13, Senec · **74** · 🆕
 
@@ -162,6 +163,12 @@ Haszno Score: **83**/100
 Haszno Score: **72**/100
 
 - [Flexibilná spolupráca v modernom sklade \| až 9 €hod \| vyberáš si sám](https://haszno.com/hu/allasok/kulso/591946) – isklad, Diaľničná cesta, Senec · **72**
+
+## JESOTRANS s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Vodič/Vodička skupiny C](https://haszno.com/hu/allasok/kulso/764521) – Diaľničná cesta, Senec · **73** · 🆕
 
 ## JOHNNY SERVIS s.r.o. (1)
 

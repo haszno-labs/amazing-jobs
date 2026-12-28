@@ -1,12 +1,8 @@
 # Miskolc · Hungary – Magyarország
 
-71 open jobs · 28 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
+71 open jobs · 28 companies · Haszno Score 81/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Dauch – Miskolc · **76** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -67,7 +63,7 @@ Haszno Score: **78**/100
 Haszno Score: **76**/100
 
 - [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **80**
-- [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **76** · 🆕
+- [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **76**
 - [Mechanikus karbantartó technikus](https://haszno.com/hu/allasok/kulso/594494) – Miskolc · **73**
 
 ## Deichmann (1)

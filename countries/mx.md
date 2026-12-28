@@ -1,14 +1,13 @@
 # Mexico – Mexikó
 
-142 open jobs · 92 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+142 open jobs · 92 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Support Engineer - AMERS - FTC](https://haszno.com/hu/allasok/kulso/762061) – Kinsta – Mexico · remote · **80** · 🆕
 - [Senior Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/756635) – Dropbox – Mexico · remote · **80** · 🆕
-- [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Welo Global – Mexico · **80** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -563,7 +562,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Mexico · **80** · 🆕
+- [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Mexico · **80**
 - [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Mexico · remote · **83**
 - [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **76**
 - [AIS Operations Specialist](https://haszno.com/hu/allasok/kulso/508683) – Mexico · remote · **78**

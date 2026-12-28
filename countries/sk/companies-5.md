@@ -6,12 +6,6 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
-## Základná škola s materskou školou, Hlavná 293, Častá (1)
-
-Haszno Score: **66**/100
-
-- [učiteľ/učiteľka pre I. stupeň ZŠ](https://haszno.com/hu/allasok/kulso/582338) – Základná škola s materskou školou, Hlavná, Častá · **66**
-
 ## Základná škola s materskou školou, Na Hôrke 30, Nitra (1)
 
 Haszno Score: **58**/100

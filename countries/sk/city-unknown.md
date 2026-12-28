@@ -15,13 +15,6 @@ Haszno Score: **65**/100
 
 - [Hľadáme partnerskú firmu na odporúčanie zákaziek /zarábajte popri Vašom biznise](https://haszno.com/hu/allasok/kulso/592700) – Slovakia · remote · **65**
 
-## AbbVie (2)
-
-Haszno Score: **60**/100
-
-- [Senior Communications &amp; Patient Relations Specialist](https://haszno.com/hu/allasok/kulso/509794) – Slovakia · **60**
-- [Device and Brand Manager](https://haszno.com/hu/allasok/kulso/509792) – Slovakia · **60**
-
 ## Accenture, s.r.o. (8)
 
 Haszno Score: **81**/100
@@ -53,24 +46,11 @@ Haszno Score: **80**/100
 
 - [Telefonický konzultant, špecialista na telemarketing v oblasti zdravotného turizmu pre Slovensko a Česko s dobrou znalosťou anglického jazyka.](https://haszno.com/hu/allasok/kulso/548429) – Slovakia · remote · **80**
 
-## Aleph (2)
-
-Haszno Score: **62**/100
-
-- [Client Solutions Manager - ChatGPT Ads by Aleph](https://haszno.com/hu/allasok/kulso/509798) – Slovakia · **54**
-- [Client Solutions Manager - Google Ads](https://haszno.com/hu/allasok/kulso/509797) – Slovakia · remote · **70**
-
 ## ALEX PETERSON s.r.o. (1)
 
 Haszno Score: **73**/100
 
 - [Obchodný zástupca - zdravotnícke pomôcky (m/ž)](https://haszno.com/hu/allasok/kulso/549710) – Slovakia · **73**
-
-## Alfa Laval (1)
-
-Haszno Score: **56**/100
-
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **56**
 
 ## All Right (1)
 
@@ -342,12 +322,6 @@ Haszno Score: **63**/100
 
 - [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **63**
 
-## Deloitte (1)
-
-Haszno Score: **60**/100
-
-- [Salesforce Marketing Cloud (Senior) Technical Consultant \| Slovakia](https://haszno.com/hu/allasok/kulso/509795) – Slovakia · **60**
-
 ## Demeters s.r.o. (1)
 
 Haszno Score: **76**/100
@@ -526,12 +500,6 @@ Haszno Score: **72**/100
 Haszno Score: **67**/100
 
 - [Obchodno - technický reprezentant/ka](https://haszno.com/hu/allasok/kulso/587195) – Slovakia · **67**
-
-## Foxelli Group (1)
-
-Haszno Score: **68**/100
-
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **68**
 
 ## Fpt Slovakia s.r.o. (1)
 
@@ -758,12 +726,6 @@ Haszno Score: **63**/100
 
 - [Vodič dôchodca - nákladného motorového vozidla](https://haszno.com/hu/allasok/kulso/609168) – Slovakia · **63**
 
-## KRAUSE Holding a.s. (1)
-
-Haszno Score: **59**/100
-
-- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **59**
-
 ## KRONOSPAN, s.r.o. (1)
 
 Haszno Score: **63**/100
@@ -788,12 +750,11 @@ Haszno Score: **59**/100
 
 - [Manažér/manažérka](https://haszno.com/hu/allasok/kulso/592155) – Slovakia · **59**
 
-## Lenovo (2)
+## Lenovo (1)
 
-Haszno Score: **61**/100
+Haszno Score: **65**/100
 
 - [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **65**
-- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **56**
 
 ## Lepšia Práca (1)
 

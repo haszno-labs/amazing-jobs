@@ -1461,12 +1461,6 @@ Haszno Score: **62**/100
 - [Industrial Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/554928) – Nitra · **61**
 - [Elektrický inžinier – testovanie a uvádzanie zariadení do prevádzky (m/ž)](https://haszno.com/hu/allasok/kulso/554927) – Nitra · **61**
 
-## Foxelli Group (1)
-
-Haszno Score: **68**/100
-
-- [Content Creator (DYI, crafts)\| DTC E-commerce \| 100% Remote EU](https://haszno.com/hu/allasok/kulso/510311) – Slovakia · remote · **68**
-
 ## FOXXX GROUP, s. r. o. (1)
 
 Haszno Score: **66**/100
@@ -4677,6 +4671,12 @@ Haszno Score: **64**/100
 
 - [Čašník/čašníčka piváreň BA - Rača](https://haszno.com/hu/allasok/kulso/579158) – Detvianska 20, Bratislava · **64**
 
+## JESOTRANS s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Vodič/Vodička skupiny C](https://haszno.com/hu/allasok/kulso/764521) – Diaľničná cesta, Senec · **73** · 🆕
+
 ## JetLux Care s. r. o. (1)
 
 Haszno Score: **64**/100
@@ -5861,12 +5861,6 @@ Haszno Score: **68**/100
 
 - [Obchodní zástupce (m/ž)](https://haszno.com/hu/allasok/kulso/594553) – Trenčín · **68**
 
-## KRAUSE Holding a.s. (1)
-
-Haszno Score: **59**/100
-
-- [Performance marketing špecialista/ka pre e-shopy KRAUSE](https://haszno.com/hu/allasok/kulso/509791) – Slovakia · **59**
-
 ## KRAUSE s. r. o. (1)
 
 Haszno Score: **69**/100
@@ -6410,14 +6404,13 @@ Haszno Score: **66**/100
 - [Manažér/manažérka](https://haszno.com/hu/allasok/kulso/592155) – Slovakia · **59**
 - [LARA BAGS hľadá brigádnikov/brigádničky (BB/ZV) - Predavač/ka](https://haszno.com/hu/allasok/kulso/556942) – Banskobystrický kraj · **72**
 
-## Lenovo (4)
+## Lenovo (3)
 
-Haszno Score: **68**/100
+Haszno Score: **72**/100
 
 - [AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/662179) – Bratislava · **78**
 - [Customer Fulfillment Representative (maternity cover)](https://haszno.com/hu/allasok/kulso/644010) – Bratislava · **73**
 - [ISG OEM International Account Support Manager](https://haszno.com/hu/allasok/kulso/536660) – Slovakia · **65**
-- [SSG Marketing Launch Process &amp; Project Manager](https://haszno.com/hu/allasok/kulso/509793) – Slovakia · **56**
 
 ## Lenovo (Slovakia) s.r.o. (10)
 
@@ -7336,3 +7329,16 @@ Haszno Score: **72**/100
 Haszno Score: **68**/100
 
 - [Asistentka predaja/Maďarský trh](https://haszno.com/hu/allasok/kulso/592285) – Lučenec · **68**
+
+## MAČAJ, a.s. (1)
+
+Haszno Score: **76**/100
+
+- [Samostatný účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/575747) – Kostolná pri Dunaji · **76**
+
+## MACH HYDINA BUDMERICE, s.r.o. (2)
+
+Haszno Score: **66**/100
+
+- [Údržbár/ka - elektrikár/ka](https://haszno.com/hu/allasok/kulso/595317) – Častá · **66**
+- [Údržbár/ka](https://haszno.com/hu/allasok/kulso/595313) – Častá · **66**

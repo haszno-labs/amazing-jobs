@@ -1,12 +1,8 @@
 # Croatia – Horvátország
 
-11 open jobs · 10 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+11 open jobs · 10 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Spyrosoft Ltd – Croatia · **85** · 🆕
 
 ## Canonical (1)
 
@@ -55,7 +51,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **85**/100
 
-- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Croatia · **85** · 🆕
+- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Croatia · **85**
 
 ## Welo Global (1)
 

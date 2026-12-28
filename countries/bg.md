@@ -1,14 +1,13 @@
 # Bulgaria – Bulgária
 
-1,202 open jobs · 428 companies · Haszno Score 60/100 · 🆕 3 new in 24 h
+1,202 open jobs · 428 companies · Haszno Score 60/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/756405) – GoDaddy – Bulgaria · remote · **78** · 🆕
 - [Консултант по миграционни въпроси](https://haszno.com/hu/allasok/kulso/761102) – Алпин5 ЕООД – Бургас · **59** · 🆕
-- [Principal Engineer- Agentic Development](https://haszno.com/hu/allasok/kulso/747690) – FICO – Bulgaria · **77** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -205,7 +204,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **77**/100
 
-- [Principal Engineer- Agentic Development](https://haszno.com/hu/allasok/kulso/747690) – Bulgaria · **77** · 🆕
+- [Principal Engineer- Agentic Development](https://haszno.com/hu/allasok/kulso/747690) – Bulgaria · **77**
 
 ## Galera Plants S.R.L. (1)
 

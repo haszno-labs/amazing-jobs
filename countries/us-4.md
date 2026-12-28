@@ -1,44 +1,10 @@
 # United States – Egyesült Államok
 
-9,496 open jobs · 6,632 companies · Haszno Score 72/100 · 🆕 402 new in 24 h
+9,496 open jobs · 6,632 companies · Haszno Score 72/100 · 🆕 293 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
-
-## StoneWorks Masonry, LLC (1)
-
-Haszno Score: **70**/100
-
-- [Construction Laborer](https://haszno.com/hu/allasok/kulso/704821) – Ketchum, ID · **70**
-
-## STONEY BROOK GARDENS (1)
-
-Haszno Score: **63**/100
-
-- [Landscape laborer](https://haszno.com/hu/allasok/kulso/700656) – Cape Neddick, ME · **63**
-
-## STONEY BROOK LANDSCAPING LLC (2)
-
-Haszno Score: **71**/100
-
-- [Landscape laborer](https://haszno.com/hu/allasok/kulso/704905) – Cape Neddick, ME · **71**
-- [Construction laborers](https://haszno.com/hu/allasok/kulso/704093) – Cape Neddick, ME · **71**
-
-## Stony Hill Gardens, LLC (2)
-
-Haszno Score: **74**/100
-
-- [Field Worker](https://haszno.com/hu/allasok/kulso/701493) – Chester, NJ · **74**
-- [Field Worker](https://haszno.com/hu/allasok/kulso/701327) – Chester, NJ · **74**
-
-## StorMagic (3)
-
-Haszno Score: **75**/100
-
-- [Channel Development Manager](https://haszno.com/hu/allasok/kulso/752296) – United States · **75** · 🆕
-- [Channel Sales Manager](https://haszno.com/hu/allasok/kulso/752292) – United States · **75** · 🆕
-- [Global Head of Sales Engineering](https://haszno.com/hu/allasok/kulso/752290) – United States · **75** · 🆕
 
 ## Storyblocks (1)
 
@@ -117,7 +83,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **71**/100
 
-- [Senior Implementation Engineer](https://haszno.com/hu/allasok/kulso/747611) – United States · **73** · 🆕
+- [Senior Implementation Engineer](https://haszno.com/hu/allasok/kulso/747611) – United States · **73**
 - [Import/Export Analyst](https://haszno.com/hu/allasok/kulso/609507) – United States · **68**
 
 ## STS Landscaping LLC (1)
@@ -604,7 +570,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **88**/100
 
-- [Director, Business Development](https://haszno.com/hu/allasok/kulso/747742) – United States · **88** · 🆕
+- [Director, Business Development](https://haszno.com/hu/allasok/kulso/747742) – United States · **88**
 
 ## Synergy Ag LLC (1)
 
@@ -965,9 +931,9 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Product Manager, Scheduling](https://haszno.com/hu/allasok/kulso/751260) – United States · remote · **82** · 🆕
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/751257) – United States · remote · **76** · 🆕
-- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/751255) – United States · remote · **82** · 🆕
+- [Product Manager, Scheduling](https://haszno.com/hu/allasok/kulso/751260) – United States · remote · **82**
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/751257) – United States · remote · **76**
+- [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/751255) – United States · remote · **82**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/508693) – United States · remote · **73**
 - [Product Designer, Scheduling](https://haszno.com/hu/allasok/kulso/508687) – United States · remote · **75**
 
@@ -1533,7 +1499,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **73**/100
 
-- [Senior Analyst, eCommerce Business Analytics](https://haszno.com/hu/allasok/kulso/747744) – United States · **73** · 🆕
+- [Senior Analyst, eCommerce Business Analytics](https://haszno.com/hu/allasok/kulso/747744) – United States · **73**
 - [Customer Sales Manager- Ahold Delhaize- Giant Banners](https://haszno.com/hu/allasok/kulso/684532) – United States · **73**
 
 ## The Landco Group Inc. (1)
@@ -2564,7 +2530,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Principal Solutions Architect, AI](https://haszno.com/hu/allasok/kulso/747638) – United States · **73** · 🆕
+- [Principal Solutions Architect, AI](https://haszno.com/hu/allasok/kulso/747638) – United States · **73**
 - [Director, Sales-Southeast](https://haszno.com/hu/allasok/kulso/680079) – United States · **73**
 
 ## TrendyMinds (1)
@@ -3299,7 +3265,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **70**/100
 
-- [Sr Analyst, Programmer - OutSystems](https://haszno.com/hu/allasok/kulso/747775) – United States · **70** · 🆕
+- [Sr Analyst, Programmer - OutSystems](https://haszno.com/hu/allasok/kulso/747775) – United States · **70**
 
 ## United Therapeutics (1)
 
@@ -3476,7 +3442,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Senior or Lead BI Developer](https://haszno.com/hu/allasok/kulso/747710) – United States · **70** · 🆕
+- [Senior or Lead BI Developer](https://haszno.com/hu/allasok/kulso/747710) – United States · **70**
 
 ## UserTesting (1)
 
@@ -3540,9 +3506,9 @@ Haszno Score: **77**/100
 
 ## Valdera (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Chemical Data Scientist](https://haszno.com/hu/allasok/kulso/533420) – United States · remote · **73**
+- [Chemical Data Scientist](https://haszno.com/hu/allasok/kulso/533420) – United States · remote · **71**
 
 ## Valerie Health (1)
 
@@ -3691,7 +3657,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Account Executive, Venture Solutions](https://haszno.com/hu/allasok/kulso/747756) – United States · **73** · 🆕
+- [Account Executive, Venture Solutions](https://haszno.com/hu/allasok/kulso/747756) – United States · **73**
 - [Marketing Operations Specialist](https://haszno.com/hu/allasok/kulso/689691) – United States · **73**
 
 ## vCluster Labs (1)
@@ -3716,8 +3682,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **80**/100
 
-- [Account Partner - CRO](https://haszno.com/hu/allasok/kulso/747699) – United States · **80** · 🆕
-- [Account Manager - LearnGxP](https://haszno.com/hu/allasok/kulso/747614) – United States · **80** · 🆕
+- [Account Partner - CRO](https://haszno.com/hu/allasok/kulso/747699) – United States · **80**
+- [Account Manager - LearnGxP](https://haszno.com/hu/allasok/kulso/747614) – United States · **80**
 - [Technical Product Manager (AI) - PromoMats - Commercial Content](https://haszno.com/hu/allasok/kulso/666502) – United States · **80**
 
 ## Velasquez Farms LLC (1)
@@ -3880,7 +3846,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **70**/100
 
-- [Senior Applied AI Product Engineer (Remote Opportunity)](https://haszno.com/hu/allasok/kulso/747707) – United States · **70** · 🆕
+- [Senior Applied AI Product Engineer (Remote Opportunity)](https://haszno.com/hu/allasok/kulso/747707) – United States · **70**
 
 ## VG Systems LLC, A HUBZone Company (3)
 
@@ -3894,7 +3860,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **80**/100
 
-- [VDC Director](https://haszno.com/hu/allasok/kulso/747734) – United States · **83** · 🆕
+- [VDC Director](https://haszno.com/hu/allasok/kulso/747734) – United States · **83**
 - [Enterprise Account Executive, Owners Vertical](https://haszno.com/hu/allasok/kulso/666427) – United States · **83**
 - [Senior VDC Engineer, Electrical](https://haszno.com/hu/allasok/kulso/662111) – United States · **78**
 - [VDC Manager](https://haszno.com/hu/allasok/kulso/662000) – United States · **78**
@@ -4048,7 +4014,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Market Development Specialist](https://haszno.com/hu/allasok/kulso/747780) – United States · **70** · 🆕
+- [Market Development Specialist](https://haszno.com/hu/allasok/kulso/747780) – United States · **70**
 
 ## VITO LUONGO LANDSCAPING INC (1)
 
@@ -4406,8 +4372,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **72**/100
 
-- [(USA) Distinguished, Data Scientist](https://haszno.com/hu/allasok/kulso/747722) – United States · **77** · 🆕
-- [(USA) Principal, Data Scientist](https://haszno.com/hu/allasok/kulso/747712) – United States · **77** · 🆕
+- [(USA) Distinguished, Data Scientist](https://haszno.com/hu/allasok/kulso/747722) – United States · **77**
+- [(USA) Principal, Data Scientist](https://haszno.com/hu/allasok/kulso/747712) – United States · **77**
 - [(USA) Staff, Data Scientist](https://haszno.com/hu/allasok/kulso/707432) – United States · **77**
 - [(USA) Senior Partner, Advertising Sales, Walmart Connect](https://haszno.com/hu/allasok/kulso/684435) – United States · **77**
 - [(USA) Senior Manager, Program Management](https://haszno.com/hu/allasok/kulso/671092) – United States · **77**
@@ -4819,7 +4785,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **70**/100
 
-- [Senior Architect - Technical (WMS)](https://haszno.com/hu/allasok/kulso/747617) – United States · **70** · 🆕
+- [Senior Architect - Technical (WMS)](https://haszno.com/hu/allasok/kulso/747617) – United States · **70**
 
 ## Wesley Kalkman (1)
 
@@ -5406,7 +5372,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **80**/100
 
-- [Senior Field Sales Executive](https://haszno.com/hu/allasok/kulso/747607) – United States · **80** · 🆕
+- [Senior Field Sales Executive](https://haszno.com/hu/allasok/kulso/747607) – United States · **80**
 
 ## Womack Enterprises (1)
 
@@ -5911,7 +5877,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Senior Account Manager - SLED](https://haszno.com/hu/allasok/kulso/747723) – United States · **75** · 🆕
+- [Senior Account Manager - SLED](https://haszno.com/hu/allasok/kulso/747723) – United States · **75**
 - [Senior Account Manager](https://haszno.com/hu/allasok/kulso/675583) – United States · **75**
 - [Senior Solutions Engineer](https://haszno.com/hu/allasok/kulso/521259) – United States · **68**
 
