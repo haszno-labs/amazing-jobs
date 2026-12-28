@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cn.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T13:11:42.448Z</updated>
+  <updated>2026-12-28T14:11:57.265Z</updated>
+  <entry>
+    <title>JMP-Cost Control Business Partner (ME) – Bosch Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/757675</id>
+    <link href="https://haszno.com/hu/allasok/kulso/757675"/>
+    <published>2026-12-28T12:11:05.000Z</published>
+    <updated>2026-12-28T12:11:05.000Z</updated>
+    <summary>China · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>证券事务代表 – CAXA</title>
     <id>https://haszno.com/hu/allasok/kulso/747797</id>
@@ -77,6 +85,14 @@
     <published>2026-12-27T03:37:34.000Z</published>
     <updated>2026-12-27T03:37:34.000Z</updated>
     <summary>remote · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
+    <title>GenAI Software Engineer – Qualcomm</title>
+    <id>https://haszno.com/hu/allasok/kulso/757862</id>
+    <link href="https://haszno.com/hu/allasok/kulso/757862"/>
+    <published>2026-12-27T00:00:00.000Z</published>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>Beijing, China · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>AI 应用开发工程师-校招 – 泰康养老保险股份有限公司</title>
@@ -379,8 +395,8 @@
     <id>https://haszno.com/hu/allasok/kulso/657510</id>
     <link href="https://haszno.com/hu/allasok/kulso/657510"/>
     <published>2026-12-24T12:35:38.000Z</published>
-    <updated>2026-12-24T12:35:38.000Z</updated>
-    <summary>China · Haszno Score 88/100</summary>
+    <updated>2026-12-28T14:11:57.265Z</updated>
+    <summary>China · Haszno Score 83/100</summary>
   </entry>
   <entry>
     <title>智能体工程师 – 阿尔特</title>
@@ -389,21 +405,5 @@
     <published>2026-12-24T00:00:00.000Z</published>
     <updated>2026-12-24T00:00:00.000Z</updated>
     <summary>Beijing, China · Haszno Score 69/100</summary>
-  </entry>
-  <entry>
-    <title>AI初级开发工程师 – TCL.Online Services Incorporated</title>
-    <id>https://haszno.com/hu/allasok/kulso/681793</id>
-    <link href="https://haszno.com/hu/allasok/kulso/681793"/>
-    <published>2026-12-24T00:00:00.000Z</published>
-    <updated>2026-12-24T00:00:00.000Z</updated>
-    <summary>Wuhan, Hubei, China · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Machine Learning Engineer, Assistance Engineering – Airbnb</title>
-    <id>https://haszno.com/hu/allasok/kulso/675343</id>
-    <link href="https://haszno.com/hu/allasok/kulso/675343"/>
-    <published>2026-12-24T00:00:00.000Z</published>
-    <updated>2026-12-27T08:17:54.316Z</updated>
-    <summary>Beijing, China · Haszno Score 74/100</summary>
   </entry>
 </feed>

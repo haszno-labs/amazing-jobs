@@ -1,13 +1,14 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-49 open jobs · 36 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+50 open jobs · 37 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Fegyveres Biztonsági Őr (Százhalombatta)](https://haszno.com/hu/allasok/kulso/750288) – Civil Zrt. – Százhalombatta · **85** · 🆕
 - [Takarító](https://haszno.com/hu/allasok/kulso/750216) – Biatorbagyi Innovativ Technikum és Gimnazium – Biatorbágy · **78** · 🆕
+- [Takarítás](https://haszno.com/hu/allasok/kulso/758007) – Top Clean 87 Kft – Budapest XVIII. kerület · **75** · 🆕
 - [Facility manager](https://haszno.com/hu/allasok/kulso/740956) – Raben Trans European Hungary Kft. – Dunaharaszti · **81** · 🆕
 
 ## Accor (1)
@@ -226,6 +227,12 @@ Haszno Score: **68**/100
 
 - [Executive housekeeper](https://haszno.com/hu/allasok/kulso/434329) – Budapest · **70**
 - [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/276658) – Budapest · **65**
+
+## Top Clean 87 Kft (1)
+
+Haszno Score: **75**/100
+
+- [Takarítás](https://haszno.com/hu/allasok/kulso/758007) – Budapest XVIII. kerület · **75** · 🆕
 
 ## Tovabb Elni Egyesulet (1)
 

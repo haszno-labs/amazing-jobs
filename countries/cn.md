@@ -1,11 +1,12 @@
 # China – Kína
 
-87 open jobs · 50 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+88 open jobs · 51 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [JMP-Cost Control Business Partner (ME)](https://haszno.com/hu/allasok/kulso/757675) – Bosch Group – China · **77** · 🆕
 - [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – CAXA – Beijing, China · **72** · 🆕
 - [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – ABB – China · **77** · 🆕
 - [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – AbbVie – China · **77** · 🆕
@@ -24,13 +25,12 @@ Haszno Score: **72**/100
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **72**
 - [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **72**
 
-## AbbVie (3)
+## AbbVie (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – China · **77** · 🆕
 - [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **72**
-- [Sr. District Manager](https://haszno.com/hu/allasok/kulso/504891) – China · **70**
 
 ## adidas (1)
 
@@ -91,6 +91,12 @@ Haszno Score: **78**/100
 - [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/675127) – China · remote · **78**
 - [Recruiter (Global Hiring)](https://haszno.com/hu/allasok/kulso/675126) – China · remote · **78**
 - [Senior Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675125) – China · remote · **80**
+
+## Bosch Group (1)
+
+Haszno Score: **77**/100
+
+- [JMP-Cost Control Business Partner (ME)](https://haszno.com/hu/allasok/kulso/757675) – China · **77** · 🆕
 
 ## Canonical (1)
 
@@ -222,10 +228,11 @@ Haszno Score: **83**/100
 
 - [Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/737407) – China · remote · **83**
 
-## Qualcomm (1)
+## Qualcomm (2)
 
 Haszno Score: **78**/100
 
+- [GenAI Software Engineer](https://haszno.com/hu/allasok/kulso/757862) – Beijing, China · **78**
 - [GenAI Software Engineer](https://haszno.com/hu/allasok/kulso/738517) – Shanghai, China · **78**
 
 ## RMG Talent (1)
@@ -248,10 +255,10 @@ Haszno Score: **73**/100
 
 ## Syneos Health India Private Limited (2)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
 - [Project Data Manager](https://haszno.com/hu/allasok/kulso/684420) – China · **88**
-- [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – China · **88**
+- [Sr Biostatistician - Shanghai (Oncology)](https://haszno.com/hu/allasok/kulso/657510) – China · **83**
 
 ## TCL.Online Services Incorporated (1)
 

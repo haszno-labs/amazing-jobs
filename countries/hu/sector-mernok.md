@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-239 open jobs · 166 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+240 open jobs · 167 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/749103) – DXC Technology – Budapest · **82** · 🆕
 - [Quantitative Researcher](https://haszno.com/hu/allasok/kulso/750151) – Msci Kft. – Hungary · **77** · 🆕
@@ -13,8 +13,6 @@
 - [Linux Engineer](https://haszno.com/hu/allasok/kulso/750300) – Ipackchem Kft. – Hungary · **75** · 🆕
 - [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Sanofi – Miskolc · **80** · 🆕
 - [Alkalmazástechnikus](https://haszno.com/hu/allasok/kulso/741123) – Carsystem Hungaria Kft. – Hungary · **70** · 🆕
-- [Lebonyolító mérnök – árszakértés és költségelemzés](https://haszno.com/hu/allasok/kulso/740958) – Mav Palyamukodtetesi Zrt. – Budapest · **88** · 🆕
-- [Beruházási mérnök](https://haszno.com/hu/allasok/kulso/740959) – Mav Palyamukodtetesi Zrt. – Budapest · **88** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -175,9 +173,9 @@ Haszno Score: **78**/100
 
 ## Control X Medical Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Technikus – Orvostechnikai rendszerek](https://haszno.com/hu/allasok/kulso/589085) – Dunakeszi · **78**
+- [Technikus – Orvostechnikai rendszerek](https://haszno.com/hu/allasok/kulso/589085) – Dunakeszi · **76**
 
 ## Darusin Ipari Gyártó Szerelo és Szolgáltató Kft. (1)
 
@@ -520,6 +518,12 @@ Haszno Score: **65**/100
 
 - [Konstruktőr](https://haszno.com/hu/allasok/kulso/532519) – Pécs · **65**
 
+## Körber Campus Pécs (1)
+
+Haszno Score: **77**/100
+
+- [Konstruktőr](https://haszno.com/hu/allasok/kulso/757451) – Pécs · **77**
+
 ## Ksh Bt. (1)
 
 Haszno Score: **78**/100
@@ -566,17 +570,17 @@ Haszno Score: **83**/100
 
 Haszno Score: **87**/100
 
-- [Beruházási mérnök](https://haszno.com/hu/allasok/kulso/740959) – Budapest · **88** · 🆕
-- [Lebonyolító mérnök – árszakértés és költségelemzés](https://haszno.com/hu/allasok/kulso/740958) – Budapest · **88** · 🆕
+- [Beruházási mérnök](https://haszno.com/hu/allasok/kulso/740959) – Budapest · **88**
+- [Lebonyolító mérnök – árszakértés és költségelemzés](https://haszno.com/hu/allasok/kulso/740958) – Budapest · **88**
 - [Pályakezdő tájépítész mérnök](https://haszno.com/hu/allasok/kulso/660550) – Budapest · **88**
 - [Pályafenntartási technikus](https://haszno.com/hu/allasok/kulso/641856) – Fonyod · **83**
 
 ## Mav Szolgáltató Központ Zrt. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Környezetvédelmi szakértő](https://haszno.com/hu/allasok/kulso/629747) – Budapest · **80**
-- [Jegykiadó automata üzemeltető technikus](https://haszno.com/hu/allasok/kulso/589084) – Budapest · **85**
+- [Jegykiadó automata üzemeltető technikus](https://haszno.com/hu/allasok/kulso/589084) – Budapest · **83**
 
 ## Menton Jobs Kft. (1)
 

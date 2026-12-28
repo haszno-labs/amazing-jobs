@@ -18,9 +18,9 @@ Haszno Score: **75**/100
 
 ## Betsson (1)
 
-Haszno Score: **89**/100
+Haszno Score: **91**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/373177) – Budapest · **89**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/373177) – Budapest · **91**
 
 ## Bosch (3)
 
@@ -144,10 +144,10 @@ Haszno Score: **79**/100
 
 ## Poland and Central-Eastern Europe (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior Data Streaming Engineer](https://haszno.com/hu/allasok/kulso/583633) – Bulgaria; Czechia; Hungary; Moldavia; Other; Poland; Romania; Slovakia · **73**
-- [Mobile QA Manual (Budapest)](https://haszno.com/hu/allasok/kulso/583632) – Hungary · **73**
+- [Senior Data Streaming Engineer](https://haszno.com/hu/allasok/kulso/583633) – Bulgaria; Czechia; Hungary; Moldavia; Other; Poland; Romania; Slovakia · **75**
+- [Mobile QA Manual (Budapest)](https://haszno.com/hu/allasok/kulso/583632) – Hungary · **75**
 
 ## Raiffeisen Bank Polska S.A. (1)
 

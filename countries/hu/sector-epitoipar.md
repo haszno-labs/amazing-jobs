@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-293 open jobs · 201 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+295 open jobs · 202 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/750287) – Mercarius Kft. – Budaörs · **85** · 🆕
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750291) – Vitanika Karbantarto és Szolgáltató Zrt. – Érd · **81** · 🆕
@@ -15,6 +15,7 @@
 - [Lakatos](https://haszno.com/hu/allasok/kulso/750295) – Mrv Sthal Kereskedelmi és Szolgáltató Kft. – Barcs · **78** · 🆕
 - [Településtervező munkatárs — Budapest](https://haszno.com/hu/allasok/kulso/750260) – Mlr Studio Tervezo és Lebonyolito Kft. – Budapest · **81** · 🆕
 - [Épületgépészeti kivitelezésben több éves gyakorlattal rendelkező szakemberek](https://haszno.com/hu/allasok/kulso/750261) – Techno Construct Építőipari Fejleszto és Kivitelezo Kft. – Csongrad · **78** · 🆕
+- [Szerelő](https://haszno.com/hu/allasok/kulso/758008) – gumimax – Dunaújváros · **67** · 🆕
 - [Gyakornok (Épületelem-Árnyékolástechnika-Nyílászáró kivitelezési projektek)](https://haszno.com/hu/allasok/kulso/755393) – Mind-Diák Iskolaszövetkezet – Bonyhád · **82** · 🆕
 - [Asztalosüzemi kisegítő](https://haszno.com/hu/allasok/kulso/753831) – Mind-Diák Iskolaszövetkezet – Kecskemét · **84** · 🆕
 - [Épület karbantartó (gépész/villanyszerelő)](https://haszno.com/hu/allasok/kulso/750263) – Icon Real Estate Management Kft. – Budapest · **78** · 🆕
@@ -215,9 +216,9 @@ Haszno Score: **70**/100
 
 ## Ceva Santé Animale (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Karbantartási Mérnök Gyakornok](https://haszno.com/hu/allasok/kulso/658078) – Budapest · **80**
+- [Karbantartási Mérnök Gyakornok](https://haszno.com/hu/allasok/kulso/658078) – Budapest · **75**
 
 ## Cj Foods Hungary Kft. (1)
 
@@ -249,10 +250,11 @@ Haszno Score: **76**/100
 
 - [Segédmunkás](https://haszno.com/hu/allasok/kulso/572063) – Gyöngyös · **76**
 
-## Csongrád-Csanád Megyei Kormányhivatal (1)
+## Csongrád-Csanád Megyei Kormányhivatal (2)
 
 Haszno Score: **88**/100
 
+- [földhivatali (ingatlan-nyilvántartási) feladatok ellátására.](https://haszno.com/hu/allasok/kulso/758032) – Szeged · **88**
 - [földhivatali (ingatlan-nyilvántartási) feladatok ellátására](https://haszno.com/hu/allasok/kulso/754801) – Szeged · **88**
 
 ## Csömör Nagyközség Önkormányzata (1)
@@ -493,6 +495,12 @@ Haszno Score: **70**/100
 Haszno Score: **84**/100
 
 - [Kalibrációs &amp; Karbantartó Manager](https://haszno.com/hu/allasok/kulso/753148) – Gödöllő · **84**
+
+## gumimax (1)
+
+Haszno Score: **67**/100
+
+- [Szerelő](https://haszno.com/hu/allasok/kulso/758008) – Dunaújváros · **67** · 🆕
 
 ## Gyori Szakkepzesi Centrum (2)
 
@@ -1000,9 +1008,9 @@ Haszno Score: **88**/100
 
 ## Rossmann Magyarország Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Üllő · **85**
+- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Üllő · **83**
 
 ## Rozmaring Szalo Hutes és Klimatechnikai Kft. (1)
 

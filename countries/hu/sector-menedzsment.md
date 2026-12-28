@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-585 open jobs · 366 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+587 open jobs · 366 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,13 +15,13 @@
 - [Hybrid Infrastructure Program Manager](https://haszno.com/hu/allasok/kulso/750150) – Msci Kft. – Hungary · **77** · 🆕
 - [Product Governance and Controls Specialist](https://haszno.com/hu/allasok/kulso/750225) – Msci Kft. – Hungary · **77** · 🆕
 - [Vice President - Sustainability &amp; Climate Product Management](https://haszno.com/hu/allasok/kulso/750156) – Msci Kft. – Hungary · **77** · 🆕
+- [GTM Strategy &amp; Operations Manager, EMEA](https://haszno.com/hu/allasok/kulso/758024) – n8n – Hungary · remote · **78** · 🆕
 - [License Owner, Budapest](https://haszno.com/hu/allasok/kulso/754793) – Stranger Soccer – Budapest · **80** · 🆕
 - [Learning Consultant](https://haszno.com/hu/allasok/kulso/754789) – NielsenIQ – Budapest · remote · **82** · 🆕
 - [ISO Dokumentációs Koordinátor](https://haszno.com/hu/allasok/kulso/744890) – Hoya Vision Care – Budapest · **78** · 🆕
 - [Owner Information Coordinator](https://haszno.com/hu/allasok/kulso/740334) – Ford Magyarország – Szentendre · **78** · 🆕
 - [Gazdasági igazgató](https://haszno.com/hu/allasok/kulso/741019) – Leier Hungaria Kft. – Hajdúszoboszló · **83** · 🆕
 - [Műhelyirányító / Szervizkoordinátor](https://haszno.com/hu/allasok/kulso/740990) – Liberatus Hungary Kft. – Biatorbágy · **78** · 🆕
-- [Project manager](https://haszno.com/hu/allasok/kulso/741074) – Shiwaforce Com Zrt. – Budapest · **81** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -88,9 +88,9 @@ Haszno Score: **73**/100
 
 ## Aktiv Magyarország Nonprofit Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Kreatív vezető](https://haszno.com/hu/allasok/kulso/601356) – Budapest · **78**
+- [Kreatív vezető](https://haszno.com/hu/allasok/kulso/601356) – Budapest · **76**
 
 ## ALDI (1)
 
@@ -234,10 +234,10 @@ Haszno Score: **70**/100
 
 ## BioTech Usa Kft (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Apparel Production Manager](https://haszno.com/hu/allasok/kulso/644713) – Budapest · **84**
-- [Apparel Production Manager](https://haszno.com/hu/allasok/kulso/601355) – Hungary · **73**
+- [Apparel Production Manager](https://haszno.com/hu/allasok/kulso/601355) – Hungary · **71**
 
 ## Bkk Zrt. (7)
 
@@ -406,9 +406,9 @@ Haszno Score: **79**/100
 
 ## Cegled Varos Onkormanyzata (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Ügyvezető](https://haszno.com/hu/allasok/kulso/589104) – Cegléd · **78**
+- [Ügyvezető](https://haszno.com/hu/allasok/kulso/589104) – Cegléd · **76**
 
 ## Ceh Zrt. (2)
 
@@ -1534,10 +1534,11 @@ Haszno Score: **75**/100
 
 - [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/426161) – Budapest · **75**
 
-## n8n (1)
+## n8n (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
+- [GTM Strategy &amp; Operations Manager, EMEA](https://haszno.com/hu/allasok/kulso/758024) – Hungary · remote · **78** · 🆕
 - [Head of Product Design](https://haszno.com/hu/allasok/kulso/610152) – Hungary · remote · **73**
 
 ## Nemzeti Adatvédelmi és Információszabadság Hatóság (1)
@@ -1749,9 +1750,9 @@ Haszno Score: **76**/100
 
 ## Poland and Central-Eastern Europe (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Academy Business Manager - Spain](https://haszno.com/hu/allasok/kulso/583631) – Bulgaria; Czechia; Hungary; Moldavia; Other; Poland; Romania · **80**
+- [Academy Business Manager - Spain](https://haszno.com/hu/allasok/kulso/583631) – Bulgaria; Czechia; Hungary; Moldavia; Other; Poland; Romania · **82**
 
 ## PPA CONTROLL, a.s. (1)
 
@@ -1990,7 +1991,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **79**/100
 
-- [Project manager](https://haszno.com/hu/allasok/kulso/741074) – Budapest · **81** · 🆕
+- [Project manager](https://haszno.com/hu/allasok/kulso/741074) – Budapest · **81**
 - [Business analyst](https://haszno.com/hu/allasok/kulso/601333) – Budapest · **76**
 
 ## Siemens Healthineers (1)
@@ -2227,10 +2228,11 @@ Haszno Score: **64**/100
 
 - [Partner manager – alkusz támogató](https://haszno.com/hu/allasok/kulso/527312) – Hungary · **64**
 
-## UNIQA Biztosító (1)
+## UNIQA Biztosító (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [Senior Quantitative Risk Manager](https://haszno.com/hu/allasok/kulso/757446) – Budapest · **80**
 - [Biztonsági és reziliencia vezető](https://haszno.com/hu/allasok/kulso/755445) – Budapest · **76** · 🆕
 
 ## University of Debrecen (1)
@@ -2311,9 +2313,9 @@ Haszno Score: **68**/100
 
 ## Viatris (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/635302) – Komárom · **81**
+- [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/635302) – Komárom · **76**
 - [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/593745) – Komárom · **76**
 
 ## Viking (1)

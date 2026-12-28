@@ -128,9 +128,9 @@ Haszno Score: **76**/100
 
 ## Gls General Logistics Systems Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/601338) – Alsónémedi · **83**
+- [Vállalati jogász](https://haszno.com/hu/allasok/kulso/601338) – Alsónémedi · **81**
 
 ## Howmet Kofem Kft. Shared Services (1)
 
@@ -331,9 +331,9 @@ Haszno Score: **75**/100
 
 ## Yadimen Consulting Limited (1)
 
-Haszno Score: **84**/100
+Haszno Score: **80**/100
 
-- [OT Compliance Engineer (GxP), Hungary](https://haszno.com/hu/allasok/kulso/199334) – Hungary · remote · **84**
+- [OT Compliance Engineer (GxP), Hungary](https://haszno.com/hu/allasok/kulso/199334) – Hungary · remote · **80**
 
 ## Yettel Hungary (1)
 

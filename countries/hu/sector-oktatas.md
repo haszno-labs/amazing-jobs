@@ -1,8 +1,15 @@
 # Education – Oktatás · Hungary – Magyarország
 
-87 open jobs · 64 companies · Haszno Score 75/100
+91 open jobs · 65 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+
+- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **76** · 🆕
+- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/758018) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **76** · 🆕
+- [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **86** · 🆕
+- [Digitális kultúra - bármely szakos tanár](https://haszno.com/hu/allasok/kulso/758012) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **86** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -361,6 +368,15 @@ Haszno Score: **78**/100
 Haszno Score: **62**/100
 
 - [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **62**
+
+## Szent II. János Pál Katolikus Általános Iskola (4)
+
+Haszno Score: **81**/100
+
+- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Köröm · **76** · 🆕
+- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/758018) – Köröm · **76** · 🆕
+- [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Köröm · **86** · 🆕
+- [Digitális kultúra - bármely szakos tanár](https://haszno.com/hu/allasok/kulso/758012) – Köröm · **86** · 🆕
 
 ## Szent Marton Waldorf Altalanos Iskola (1)
 

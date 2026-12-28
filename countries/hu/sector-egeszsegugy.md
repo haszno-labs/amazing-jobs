@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-154 open jobs · 100 companies · Haszno Score 76/100
+153 open jobs · 100 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -502,11 +502,10 @@ Haszno Score: **77**/100
 
 - [Minőségbiztosító gyógyszerész (Felelős személy)](https://haszno.com/hu/allasok/kulso/741103) – Hungary · **77**
 
-## PSI CRO (2)
+## PSI CRO (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/2635) – Hungary · remote · **70**
 - [Medical Monitor (Oncology)](https://haszno.com/hu/allasok/kulso/1977) – Hungary · remote · **74**
 
 ## Ranolder Janos Romai Katolikus Altalanos Iskola és Ovoda (1)

@@ -404,13 +404,12 @@ Haszno Score: **68**/100
 
 - [Stavbyvedúci (Výstavby a rekonštrukcie budov) západné SR s možnosťou ubytovania](https://haszno.com/hu/allasok/kulso/587899) – Bratislavský kraj · **68**
 
-## Zurich Insurance (3)
+## Zurich Insurance (2)
 
-Haszno Score: **76**/100
+Haszno Score: **83**/100
 
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **84**
 - [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **82**
-- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **62**
 
 ## Zurich Insurance Company Ltd, organizačná zložka (13)
 

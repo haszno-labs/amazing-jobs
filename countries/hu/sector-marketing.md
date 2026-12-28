@@ -1,14 +1,13 @@
 # Marketing · Hungary – Magyarország
 
-169 open jobs · 108 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+169 open jobs · 108 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Kommunikációs specialista (f/m/div)](https://haszno.com/hu/allasok/kulso/750179) – Infineon Technologies Bipolaris Kft. – Cegléd · **78** · 🆕
 - [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – DEPT® – Budapest · **82** · 🆕
-- [Kommunikációs fókuszú projektmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/741039) – Nemzeti Media és Hirkozlesi Hatosag – Budapest · **83** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -49,9 +48,9 @@ Haszno Score: **79**/100
 
 ## Bardon Bardon Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **78**
+- [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **76**
 
 ## Best Beauty Kft. (1)
 
@@ -342,9 +341,9 @@ Haszno Score: **65**/100
 
 ## Larkin Lane Films Budapest Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Product Designer (Part-Time, Contract)](https://haszno.com/hu/allasok/kulso/583630) – Budapest, Hungary, remote · **78**
+- [Product Designer (Part-Time, Contract)](https://haszno.com/hu/allasok/kulso/583630) – Budapest, Hungary, remote · **80**
 
 ## LastPass (3)
 
@@ -513,7 +512,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **82**/100
 
-- [Kommunikációs fókuszú projektmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/741039) – Budapest · **83** · 🆕
+- [Kommunikációs fókuszú projektmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/741039) – Budapest · **83**
 - [Szövegíró munkatárs](https://haszno.com/hu/allasok/kulso/459055) – Budapest · **81**
 
 ## Opella (3)
@@ -679,9 +678,9 @@ Haszno Score: **72**/100
 
 ## Unione Hotel Management Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Social &amp; Content Marketing Manager](https://haszno.com/hu/allasok/kulso/601358) – Budapest · **78**
+- [Social &amp; Content Marketing Manager](https://haszno.com/hu/allasok/kulso/601358) – Budapest · **76**
 
 ## WHC Reloc (1)
 

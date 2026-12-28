@@ -1,11 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-28 open jobs · 25 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+28 open jobs · 25 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Principal Consultant - AI Infrastructure Services](https://haszno.com/hu/allasok/kulso/757775) – dell – United Arab Emirates · **75** · 🆕
 - [Senior Account Executive (Education) - ROMENA](https://haszno.com/hu/allasok/kulso/756659) – Instructure – United Arab Emirates · remote · **83** · 🆕
 
 ## AE Studio (1)
@@ -71,6 +72,12 @@ Haszno Score: **69**/100
 
 - [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **69**
 
+## dell (1)
+
+Haszno Score: **75**/100
+
+- [Principal Consultant - AI Infrastructure Services](https://haszno.com/hu/allasok/kulso/757775) – United Arab Emirates · **75** · 🆕
+
 ## Elite HR Consultancy (1)
 
 Haszno Score: **73**/100
@@ -130,12 +137,6 @@ Haszno Score: **88**/100
 Haszno Score: **58**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/593775) – United Arab Emirates · **58**
-
-## Mamo (1)
-
-Haszno Score: **65**/100
-
-- [Risk Operations Associate](https://haszno.com/hu/allasok/kulso/504950) – United Arab Emirates · **65**
 
 ## myAlfred (1)
 

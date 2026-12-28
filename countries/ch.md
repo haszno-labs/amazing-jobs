@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-244 open jobs · 35 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+243 open jobs · 34 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,12 +60,6 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Fractional Director of Finance/Head of Finance](https://haszno.com/hu/allasok/kulso/697401) – Switzerland · **70**
-
-## BucherInvest GmbH (1)
-
-Haszno Score: **73**/100
-
-- [Praktikant/In HR](https://haszno.com/hu/allasok/kulso/504907) – Switzerland · **73**
 
 ## Bundesamt für Bauten und Logistik BBL (2)
 

@@ -1,11 +1,12 @@
 # Veszprém · Hungary – Magyarország
 
-43 open jobs · 35 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+44 open jobs · 35 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – OPSWAT – Veszprém · **78** · 🆕
 - [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Menton Jobs Kft. – Veszprém · **88** · 🆕
 
 ## AmRest Holdings SE (1)
@@ -140,10 +141,11 @@ Haszno Score: **88**/100
 
 - [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Veszprém · **88** · 🆕
 
-## OPSWAT (2)
+## OPSWAT (3)
 
 Haszno Score: **78**/100
 
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – Veszprém · **78** · 🆕
 - [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/749100) – Veszprém · **74**
 - [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **82**
 

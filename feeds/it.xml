@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/it.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T11:11:43.265Z</updated>
+  <updated>2026-12-28T14:11:57.265Z</updated>
+  <entry>
+    <title>Customer Success Manager – Equixly</title>
+    <id>https://haszno.com/hu/allasok/kulso/757781</id>
+    <link href="https://haszno.com/hu/allasok/kulso/757781"/>
+    <published>2026-12-28T07:23:48.000Z</published>
+    <updated>2026-12-28T07:23:48.000Z</updated>
+    <summary>Italy · Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>Insegnante di Francese - Part Time – LeTueLezioni</title>
     <id>https://haszno.com/hu/allasok/kulso/747612</id>
@@ -219,8 +227,8 @@
     <id>https://haszno.com/hu/allasok/kulso/658169</id>
     <link href="https://haszno.com/hu/allasok/kulso/658169"/>
     <published>2026-12-24T00:00:00.000Z</published>
-    <updated>2026-12-28T11:11:43.265Z</updated>
-    <summary>provincia di Bologna · Haszno Score 64/100</summary>
+    <updated>2026-12-28T14:11:57.265Z</updated>
+    <summary>provincia di Bologna · Haszno Score 59/100</summary>
   </entry>
   <entry>
     <title>OPERAIO GENERICO – Gi Group SpA Filiale di Pesaro</title>
@@ -397,13 +405,5 @@
     <published>2026-12-24T00:00:00.000Z</published>
     <updated>2026-12-28T11:11:43.265Z</updated>
     <summary>Udine (UD) · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Operaio/a per montaggi elettrici – NHRG Agenzia per il lavoro - Filiale di Pordenone</title>
-    <id>https://haszno.com/hu/allasok/kulso/653565</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653565"/>
-    <published>2026-12-24T00:00:00.000Z</published>
-    <updated>2026-12-24T00:00:00.000Z</updated>
-    <summary>Portogruaro (VE) · Haszno Score 70/100</summary>
   </entry>
 </feed>

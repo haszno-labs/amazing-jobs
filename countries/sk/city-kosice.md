@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-524 open jobs · 251 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+523 open jobs · 250 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -264,9 +264,9 @@ Haszno Score: **81**/100
 
 ## capco (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **71**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **73**
 
 ## cargo-partner (1)
 
@@ -1250,12 +1250,6 @@ Haszno Score: **64**/100
 Haszno Score: **69**/100
 
 - [Predavač Minit - Optima](https://haszno.com/hu/allasok/kulso/594480) – Moldavská cesta 32, Košice · **69**
-
-## Otis Elevator Co. (1)
-
-Haszno Score: **53**/100
-
-- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **53**
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (2)
 

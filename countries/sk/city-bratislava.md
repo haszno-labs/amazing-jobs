@@ -1,6 +1,6 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,481 open jobs · 963 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
+2,480 open jobs · 962 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1129,9 +1129,9 @@ Haszno Score: **81**/100
 
 ## capco (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **69**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **71**
 
 ## CAPEXUS SK s.r.o. (1)
 
@@ -4597,12 +4597,6 @@ Haszno Score: **81**/100
 - [Design Engineer - Intern](https://haszno.com/hu/allasok/kulso/581949) – Bratislava · **79**
 - [Visual Designer](https://haszno.com/hu/allasok/kulso/579279) – Bratislava · **81**
 - [Staff Analyst, Compensation](https://haszno.com/hu/allasok/kulso/566425) – Bratislava · **84**
-
-## Oniverse (1)
-
-Haszno Score: **61**/100
-
-- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **61**
 
 ## Onkologický ústav sv. Alžbety, s.r.o. (1)
 

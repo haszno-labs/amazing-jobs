@@ -1,14 +1,14 @@
 # Georgia – Grúzia
 
-8 open jobs · 6 companies · Haszno Score 76/100
+8 open jobs · 6 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Crystalia Glass (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [HR Operations Specialist](https://haszno.com/hu/allasok/kulso/657473) – Georgia · **75**
+- [HR Operations Specialist](https://haszno.com/hu/allasok/kulso/657473) – Georgia · **70**
 
 ## EverAI (1)
 

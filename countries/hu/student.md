@@ -1,12 +1,16 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-593 open jobs · 159 companies · Haszno Score 79/100 · 🆕 8 new in 24 h
+598 open jobs · 160 companies · Haszno Score 79/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Hétvégi éttermi áruszállító - Diákmunka](https://haszno.com/hu/allasok/kulso/750290) – Tudatos Diak Iskolaszövetkezet – Hungary · **73** · 🆕
+- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **76** · 🆕
+- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/758018) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **76** · 🆕
+- [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **86** · 🆕
+- [Digitális kultúra - bármely szakos tanár](https://haszno.com/hu/allasok/kulso/758012) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **86** · 🆕
 - [Adminisztratív asszisztens](https://haszno.com/hu/allasok/kulso/755394) – Mind-Diák Iskolaszövetkezet – Budapest VI. · **79** · 🆕
 - [Gyakornok (Épületelem-Árnyékolástechnika-Nyílászáró kivitelezési projektek)](https://haszno.com/hu/allasok/kulso/755393) – Mind-Diák Iskolaszövetkezet – Bonyhád · **82** · 🆕
 - [Munkaügyi ügyintéző](https://haszno.com/hu/allasok/kulso/754786) – Bischitz Johanna – Budapest · **77** · 🆕
@@ -228,10 +232,11 @@ Haszno Score: **83**/100
 
 - [igazgatási ügyintéző](https://haszno.com/hu/allasok/kulso/644070) – Csobánka · **83**
 
-## Csongrád-Csanád Megyei Kormányhivatal (3)
+## Csongrád-Csanád Megyei Kormányhivatal (4)
 
-Haszno Score: **87**/100
+Haszno Score: **88**/100
 
+- [földhivatali (ingatlan-nyilvántartási) feladatok ellátására.](https://haszno.com/hu/allasok/kulso/758032) – Szeged · **88**
 - [földhivatali (ingatlan-nyilvántartási) feladatok ellátására](https://haszno.com/hu/allasok/kulso/754801) – Szeged · **88**
 - [laboratóriumi betanított dolgozói feladatok ellátására](https://haszno.com/hu/allasok/kulso/754798) – Szeged · **88**
 - [osztályvezető](https://haszno.com/hu/allasok/kulso/716622) – Makó · **86**
@@ -1251,6 +1256,15 @@ Haszno Score: **62**/100
 
 - [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **62**
 
+## Szent II. János Pál Katolikus Általános Iskola (4)
+
+Haszno Score: **81**/100
+
+- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Köröm · **76** · 🆕
+- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/758018) – Köröm · **76** · 🆕
+- [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Köröm · **86** · 🆕
+- [Digitális kultúra - bármely szakos tanár](https://haszno.com/hu/allasok/kulso/758012) – Köröm · **86** · 🆕
+
 ## Szentkirályi-Kékkúti Ásványvíz Kft. (2)
 
 Haszno Score: **79**/100
@@ -1383,10 +1397,10 @@ Haszno Score: **83**/100
 
 ## Volga Partners (2)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [AI Evaluator - Musicians, Singers &amp; Music Students (0-3 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/658080) – Hungary · remote · **78**
-- [Spanish (Spain) \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/658077) – Hungary · remote · **76**
+- [AI Evaluator - Musicians, Singers &amp; Music Students (0-3 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/658080) – Hungary · remote · **73**
+- [Spanish (Spain) \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/658077) – Hungary · remote · **71**
 
 ## WHC Diák Iskolaszövetkezet (4)
 

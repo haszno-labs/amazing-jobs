@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,994 open jobs · 2,779 companies · Haszno Score 75/100 · 🆕 1,069 new in 24 h
+12,993 open jobs · 2,778 companies · Haszno Score 75/100 · 🆕 1,062 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -101,7 +101,7 @@ Haszno Score: **72**/100
 - [Specialistsjuksköterska med erfarenhet inom urologi till mottagningsarbete](https://haszno.com/hu/allasok/kulso/586586) – Kungälv · **71**
 - [Sjuksköterska välkomnas till BUP Krokslätt](https://haszno.com/hu/allasok/kulso/586481) – Mölndal · **71**
 - [Sjuksköterska till avdelning 132 - KAVA och KIMA](https://haszno.com/hu/allasok/kulso/586455) – Göteborg · **71**
-- [Specialistundersköterska Palliativa enheten avdelning 14](https://haszno.com/hu/allasok/kulso/584320) – Uddevalla · **71**
+- [Specialistundersköterska Palliativa enheten avdelning 14](https://haszno.com/hu/allasok/kulso/584320) – Uddevalla · **69**
 - [Undersköterska till urologi- och kirurgiavdelning](https://haszno.com/hu/allasok/kulso/583925) – Skövde · **71**
 - [Sommarvikariat – biomedicinsk analytiker till Trollhättan](https://haszno.com/hu/allasok/kulso/583872) – Trollhättan · **71**
 - [Sommarvikariat – biomedicinsk analytiker till Borås](https://haszno.com/hu/allasok/kulso/583827) – Borås · **71**
@@ -229,14 +229,14 @@ Haszno Score: **77**/100
 
 ## Växa Sverige Ekonomisk förening (7)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Förare av Rillmaskin](https://haszno.com/hu/allasok/kulso/639100) – Söderköping · **78**
 - [Förare av Rillmaskin](https://haszno.com/hu/allasok/kulso/639099) – Linköping · **78**
 - [Förare av Rillmaskin](https://haszno.com/hu/allasok/kulso/639097) – Flen · **78**
 - [Yrkesutbildning till Husdjurstekniker med garanterad anställning!](https://haszno.com/hu/allasok/kulso/636209) – Örebro · **78**
-- [Yrkesutbildning till Husdjurstekniker med garanterad anställning!](https://haszno.com/hu/allasok/kulso/584278) – Vänersborg · **73**
-- [Yrkesutbildning till Husdjurstekniker med garanterad anställning!](https://haszno.com/hu/allasok/kulso/584218) – Vimmerby · **73**
+- [Yrkesutbildning till Husdjurstekniker med garanterad anställning!](https://haszno.com/hu/allasok/kulso/584278) – Vänersborg · **71**
+- [Yrkesutbildning till Husdjurstekniker med garanterad anställning!](https://haszno.com/hu/allasok/kulso/584218) – Vimmerby · **71**
 - [Växa Sverige is looking for a Geneticist with Technical Lead](https://haszno.com/hu/allasok/kulso/577711) – Uppsala · **71**
 
 ## Vaxholms kommun (4)
@@ -272,7 +272,7 @@ Haszno Score: **72**/100
 - [Biträdande avdelningschef inom Arbete och välfärd till Växjö kommun](https://haszno.com/hu/allasok/kulso/632973) – Växjö · **71**
 - [Nu söker vi lärare i fritidshem till våra grundskolor](https://haszno.com/hu/allasok/kulso/610663) – Växjö · **71**
 - [Lärare i spanska till Lammhults skola](https://haszno.com/hu/allasok/kulso/586795) – Växjö · **71**
-- [Samordnare till Centrum hemtjänst](https://haszno.com/hu/allasok/kulso/584271) – Växjö · **71**
+- [Samordnare till Centrum hemtjänst](https://haszno.com/hu/allasok/kulso/584271) – Växjö · **69**
 - [Studiehandledare i franska](https://haszno.com/hu/allasok/kulso/580069) – Växjö · **69**
 - [Planeringsingenjör till VA-avdelningen med ansvar för dagvattenanläggningar](https://haszno.com/hu/allasok/kulso/575724) – Växjö · **69**
 - [Planeringsingenjör till VA-avdelningen med inriktning ledningsnätsprojekt](https://haszno.com/hu/allasok/kulso/575723) – Växjö · **69**
@@ -445,7 +445,7 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Socialsekreterare – utredningsenheten](https://haszno.com/hu/allasok/kulso/607296) – Vetlanda · **71**
-- [Familjebehandlare till familjeresursenheten](https://haszno.com/hu/allasok/kulso/584129) – Vetlanda · **71**
+- [Familjebehandlare till familjeresursenheten](https://haszno.com/hu/allasok/kulso/584129) – Vetlanda · **69**
 - [Stödassistenter till Rubinen – med fokus på delaktighet och utveckling](https://haszno.com/hu/allasok/kulso/583737) – Vetlanda · **71**
 - [Grävmaskinist till VA- och anläggningsarbeten](https://haszno.com/hu/allasok/kulso/580578) – Vetlanda · **69**
 - [Biträdande rektor till Vetlanda Lärcentrum](https://haszno.com/hu/allasok/kulso/575554) – Vetlanda · **69**
@@ -815,10 +815,10 @@ Haszno Score: **71**/100
 
 ## VÖFAB, Växjö Fastighetsförvaltning Aktiebolag (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Vöfab söker en driven kommunikationsstrateg!](https://haszno.com/hu/allasok/kulso/584309) – Växjö · **69**
-- [Projektledare inom underhåll – var med och skapa värde för Växjö!](https://haszno.com/hu/allasok/kulso/584057) – Växjö · **69**
+- [Vöfab söker en driven kommunikationsstrateg!](https://haszno.com/hu/allasok/kulso/584309) – Växjö · **67**
+- [Projektledare inom underhåll – var med och skapa värde för Växjö!](https://haszno.com/hu/allasok/kulso/584057) – Växjö · **67**
 - [Fastighetsförvaltare till Vöfab](https://haszno.com/hu/allasok/kulso/574264) – Växjö · **67**
 
 ## VPK Packaging AB (1)
@@ -1117,7 +1117,7 @@ Haszno Score: **81**/100
 - [Butiksmedarbetare, Willys Hemma Kil Skogsvägen](https://haszno.com/hu/allasok/kulso/586817) – Kil · **79**
 - [Butiksmedarbetare (extrajobb), Willys Staffanstorp Rondellen](https://haszno.com/hu/allasok/kulso/586781) – Staffanstorp · **79**
 - [Butiksmedarbetare, team kolonial/e-handel, Willys Luleå Storheden](https://haszno.com/hu/allasok/kulso/586744) – Luleå · **79**
-- [Butiksmedarbetare (extrajobb), Willys Malmö Katrinelund](https://haszno.com/hu/allasok/kulso/584357) – Malmö · **84**
+- [Butiksmedarbetare (extrajobb), Willys Malmö Katrinelund](https://haszno.com/hu/allasok/kulso/584357) – Malmö · **82**
 - [Butiksmedarbetare, kassa/checkout, Willys Stockholm Vinsta](https://haszno.com/hu/allasok/kulso/577943) – Stockholm · **77**
 - [Arbetsledare 2\:a, Willys Hemma Göteborg Påvelund](https://haszno.com/hu/allasok/kulso/577852) – Göteborg · **77**
 - [Butiksmedarbetare, team kolonial/e-handel, Willys Kalmar Hansa City](https://haszno.com/hu/allasok/kulso/542444) – Kalmar · **77**
@@ -1184,10 +1184,10 @@ Haszno Score: **72**/100
 
 ## WORKNORDIC GROUP AB (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Lastbilsmekaniker till etablerad verkstad för tunga fordon i Helsingborg](https://haszno.com/hu/allasok/kulso/615442) – Helsingborg · **73**
-- [Läkare till digital vårdgivare sökes!](https://haszno.com/hu/allasok/kulso/584335) – Solna · **75**
+- [Läkare till digital vårdgivare sökes!](https://haszno.com/hu/allasok/kulso/584335) – Solna · **73**
 
 ## Workplaces For Industries WFI AB (1)
 
@@ -1201,7 +1201,7 @@ Haszno Score: **78**/100
 
 - [Redovisningsekonom med lönekompetens till vikariat på 50%](https://haszno.com/hu/allasok/kulso/639035) – Stockholm · **80**
 - [Tekniker till datacenter i Rosersberg](https://haszno.com/hu/allasok/kulso/606606) – Stockholm · **75**
-- [Administration inom bank](https://haszno.com/hu/allasok/kulso/584102) – Stockholm · **80**
+- [Administration inom bank](https://haszno.com/hu/allasok/kulso/584102) – Stockholm · **78**
 
 ## WrkNw AB (1)
 
@@ -1307,10 +1307,10 @@ Haszno Score: **83**/100
 
 ## YLAB Larssons Bygg AB (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [KALKYLINGENJÖR](https://haszno.com/hu/allasok/kulso/584363) – Linköping · **75**
-- [Projektingenjör till YLAB Lokal Marknad](https://haszno.com/hu/allasok/kulso/584108) – Jönköping · **75**
+- [KALKYLINGENJÖR](https://haszno.com/hu/allasok/kulso/584363) – Linköping · **73**
+- [Projektingenjör till YLAB Lokal Marknad](https://haszno.com/hu/allasok/kulso/584108) – Jönköping · **73**
 
 ## Your Talent AB (2)
 
@@ -1379,7 +1379,7 @@ Haszno Score: **62**/100
 
 ## Zeppelin Sverige AB (8)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Zeppelin söker Mekaniker till Boden](https://haszno.com/hu/allasok/kulso/754141) – Boden · **82** · 🆕
 - [Zeppelin Cat söker lagermedarbetare under sommaren!](https://haszno.com/hu/allasok/kulso/636233) – Boden · **82**
@@ -1387,7 +1387,7 @@ Haszno Score: **81**/100
 - [Technology Solution Specialist till Zeppelin Sverige!](https://haszno.com/hu/allasok/kulso/636231) – Karlstad · **82**
 - [Zeppelin Cat söker sommarvikarier till Aitik!](https://haszno.com/hu/allasok/kulso/632528) – Gällivare · **80**
 - [Vill du jobba i sommar? Zeppelin söker nu en lagermedarbetare till sitt te](https://haszno.com/hu/allasok/kulso/632526) – Gällivare · **82**
-- [Zeppelin CAT söker Mekaniker till Eslöv](https://haszno.com/hu/allasok/kulso/584138) – Eslöv · **77**
+- [Zeppelin CAT söker Mekaniker till Eslöv](https://haszno.com/hu/allasok/kulso/584138) – Eslöv · **75**
 - [Teknisk Instruktör till Zeppelin Boden](https://haszno.com/hu/allasok/kulso/583788) – Boden · **77**
 
 ## Zignify AB (1)

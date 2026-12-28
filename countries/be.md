@@ -1,11 +1,12 @@
 # Belgium
 
-248 open jobs · 39 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+249 open jobs · 40 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Account Manager Acquisition Small-Medium Accounts Limburg](https://haszno.com/hu/allasok/kulso/757789) – Veolia – Belgium · **77** · 🆕
 - [Environment, Health and Safety Senior Director](https://haszno.com/hu/allasok/kulso/749094) – Umicore – Belgia · **76** · 🆕
 - [O&amp;O Project Chemist Tech&amp;Techn MW Proces](https://haszno.com/hu/allasok/kulso/747921) – Umicore – Belgia · **76** · 🆕
 
@@ -144,9 +145,9 @@ Haszno Score: **76**/100
 
 ## EMW, Inc. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – Belgium · **78**
+- [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – Belgium · **73**
 
 ## Esko (1)
 
@@ -445,6 +446,12 @@ Haszno Score: **77**/100
 
 - [Senior Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/683781) – Belgium · remote · **80**
 - [Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/468242) – Belgium · remote · **73**
+
+## Veolia (1)
+
+Haszno Score: **77**/100
+
+- [Account Manager Acquisition Small-Medium Accounts Limburg](https://haszno.com/hu/allasok/kulso/757789) – Belgium · **77** · 🆕
 
 ## Welo Global (1)
 

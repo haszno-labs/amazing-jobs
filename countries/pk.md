@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-28 open jobs · 21 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+27 open jobs · 20 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,12 +33,6 @@ Haszno Score: **73**/100
 - [Maintenance Coordinator Intern](https://haszno.com/hu/allasok/kulso/697341) – Pakistan · **73**
 - [Customer Success Representative](https://haszno.com/hu/allasok/kulso/697340) – Pakistan · **73**
 - [CSR Intern](https://haszno.com/hu/allasok/kulso/697330) – Pakistan · **73**
-
-## Colab (1)
-
-Haszno Score: **68**/100
-
-- [Production Manager](https://haszno.com/hu/allasok/kulso/504839) – Pakistan · **68**
 
 ## Contour Software (3)
 
@@ -80,9 +74,9 @@ Haszno Score: **73**/100
 
 ## Mashreq (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Pakistan · **75**
+- [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Pakistan · **70**
 - [Relationship Officer.CoE Pakistan - DBC - General Insurance.Retail Banking Group](https://haszno.com/hu/allasok/kulso/538020) – Pakistan · **68**
 
 ## Mindrift (1)

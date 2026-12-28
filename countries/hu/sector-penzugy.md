@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-385 open jobs · 231 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+385 open jobs · 231 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Szakmai vezető - Bérszámfejtési csoport](https://haszno.com/hu/allasok/kulso/747377) – EY – Budapest · **82** · 🆕
 - [International Tax Controller](https://haszno.com/hu/allasok/kulso/750223) – Msci Kft. – Hungary · **77** · 🆕
@@ -12,7 +12,6 @@
 - [Plant Finance Leader](https://haszno.com/hu/allasok/kulso/754792) – Eaton – Győr · **80** · 🆕
 - [Könyvelő-adminisztrátor](https://haszno.com/hu/allasok/kulso/750227) – Lajos Husker Kft. – Hungary · **70** · 🆕
 - [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Dauch – Miskolc · **76** · 🆕
-- [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Unicredit Bank Zrt. – Pécs · **85** · 🆕
 
 ## ABBYY (15)
 
@@ -1415,7 +1414,7 @@ Haszno Score: **89**/100
 Haszno Score: **84**/100
 
 - [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Tatabánya · **85**
-- [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Pécs · **85** · 🆕
+- [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Pécs · **85**
 - [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/532533) – Békéscsaba · **83**
 
 ## UniCredit Group (1)
@@ -1484,9 +1483,9 @@ Haszno Score: **70**/100
 
 ## Volga Partners (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Spanish (Spain) \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/658077) – Hungary · remote · **76**
+- [Spanish (Spain) \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/658077) – Hungary · remote · **71**
 - [Spanish (Spain) \| Labor &amp; Payroll HR Compliance Specialist (SME) - AI Evalutor](https://haszno.com/hu/allasok/kulso/525809) – Hungary · remote · **80**
 
 ## Volta Energy Solutions Hungary Kft. (1)

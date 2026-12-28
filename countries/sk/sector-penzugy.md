@@ -1,18 +1,12 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-290 open jobs · 132 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+289 open jobs · 131 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Prime bankár/ka II - Bratislava](https://haszno.com/hu/allasok/kulso/753864) – UniCredit Bank Czech Republic and Slovakia, a. s. – Bratislava · **84** · 🆕
-
-## Adient (1)
-
-Haszno Score: **70**/100
-
-- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **70**
 
 ## Adient Slovakia s.r.o. (1)
 

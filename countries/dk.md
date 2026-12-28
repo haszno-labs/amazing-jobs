@@ -1,8 +1,12 @@
 # Denmark – Dánia
 
-13 open jobs · 12 companies · Haszno Score 71/100
+14 open jobs · 13 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Landbrugsassurandør til Jylland Nord](https://haszno.com/hu/allasok/kulso/757777) – If Insurance – Denmark · **70** · 🆕
 
 ## Columbus (1)
 
@@ -27,6 +31,12 @@ Haszno Score: **78**/100
 Haszno Score: **69**/100
 
 - [Udvikler til Deloittes Dataplatform](https://haszno.com/hu/allasok/kulso/576623) – Copenhagen Municipality, Capital Region of Denmark, Denmark · **69**
+
+## If Insurance (1)
+
+Haszno Score: **70**/100
+
+- [Landbrugsassurandør til Jylland Nord](https://haszno.com/hu/allasok/kulso/757777) – Denmark · **70** · 🆕
 
 ## MASCOT® WORKWEAR (1)
 

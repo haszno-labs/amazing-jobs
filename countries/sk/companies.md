@@ -402,12 +402,11 @@ Haszno Score: **71**/100
 
 - [Skladník](https://haszno.com/hu/allasok/kulso/578895) – Senec · **71**
 
-## Adient (2)
+## Adient (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **75**
-- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **70**
 
 ## Adient Slovakia s.r.o. (2)
 
@@ -3905,10 +3904,10 @@ Haszno Score: **81**/100
 
 ## capco (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **71**
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **69**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **73**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **71**
 
 ## CAPEXUS SK s.r.o. (2)
 
@@ -4825,12 +4824,6 @@ Haszno Score: **64**/100
 
 - [Stavbyvedoucí TZB - Slovensko](https://haszno.com/hu/allasok/kulso/574712) – Štěrboholská 1404, Praha 15-Hostivař · **64**
 
-## Continental (1)
-
-Haszno Score: **41**/100
-
-- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **41**
-
 ## Continental Tires Slovakia, s.r.o. (7)
 
 Haszno Score: **79**/100
@@ -4855,12 +4848,11 @@ Haszno Score: **77**/100
 
 - [Farmaceut/ka](https://haszno.com/hu/allasok/kulso/554935) – Gbelce · **77**
 
-## Convatec (2)
+## Convatec (1)
 
-Haszno Score: **66**/100
+Haszno Score: **76**/100
 
 - [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/735945) – Michalovce · **76**
-- [Technician I](https://haszno.com/hu/allasok/kulso/461706) – Slovakia · **56**
 
 ## CoolPeople s. r. o. (1)
 
@@ -7301,3 +7293,16 @@ Haszno Score: **75**/100
 - [Predajca (m/ž) - voda, kúrenie, plyn - Empiria Express Banská Bystrica - jedna zmena](https://haszno.com/hu/allasok/kulso/633606) – Banská Bystrica · **76**
 - [Predajca (m/ž) - voda, kúrenie, plyn - Empiria Express Žilina - jedna zmena](https://haszno.com/hu/allasok/kulso/557519) – M. R. Štefánika, Žilina · **74**
 - [Skladník s VZV, práca na zakladači - Piešťany - jedna zmena](https://haszno.com/hu/allasok/kulso/546920) – Priemyselná 12, Piešťany · **74**
+
+## EMRAMA s.r.o. (2)
+
+Haszno Score: **81**/100
+
+- [Pracovník e-shopu](https://haszno.com/hu/allasok/kulso/608792) – Zvolen-Pod Harajchom · **80**
+- [Farmaceut](https://haszno.com/hu/allasok/kulso/565549) – Hronská 2, Zvolen-Pod Harajchom · **82**
+
+## EMS Fitness s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Fitness trénerka/ tréner EMS štúdia](https://haszno.com/hu/allasok/kulso/596028) – Bratislava · **65**

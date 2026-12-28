@@ -1,34 +1,27 @@
 # Colombia – Kolumbia
 
-105 open jobs · 53 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+104 open jobs · 52 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [FY27 Intern - Business Development/Sales intern - Colombia Remote](https://haszno.com/hu/allasok/kulso/747637) – Qualcomm – Colombia · **75** · 🆕
 - [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – HIGHSCALE – Colombia · **70** · 🆕
 - [Project Manager, Digital Marketing](https://haszno.com/hu/allasok/kulso/747745) – Power Digital Marketing – Colombia · **77** · 🆕
 - [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Siigo – Colombia · **75** · 🆕
-- [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Siigo – Colombia · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – Colombia · **85**
+- [FSP Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/657567) – Colombia · **80**
 
 ## Abbott (1)
 
 Haszno Score: **77**/100
 
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Colombia · **77**
-
-## Agentify (1)
-
-Haszno Score: **68**/100
-
-- [💻Agente de Ventas en Español - Colombia - Virtual](https://haszno.com/hu/allasok/kulso/504894) – Colombia · **68**
 
 ## AppGate Cybersecurity, Inc. (1)
 
@@ -284,7 +277,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Colombia · **75** · 🆕
+- [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Colombia · **75**
 - [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Colombia · **75** · 🆕
 - [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **75**
 - [Aprendiz Onboarding ERP / Remoto](https://haszno.com/hu/allasok/kulso/529701) – Colombia · **68**
@@ -347,9 +340,9 @@ Haszno Score: **65**/100
 
 ## The Intern Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – Colombia · **70**
+- [Business Development Representative- Medellin](https://haszno.com/hu/allasok/kulso/657426) – Colombia · **65**
 
 ## The Ward Law Group (2)
 

@@ -1,12 +1,13 @@
 # Poland – Lengyelország
 
-671 open jobs · 94 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+670 open jobs · 94 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Senior AI Software Developer (Python &amp; Cloud) (All Genders)](https://haszno.com/hu/allasok/kulso/755383) – Schaeffler – Wrocław, Dolnośląskie, Poland · remote · **84** · 🆕
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757696) – Moniepoint – Poland · **77** · 🆕
 - [Senior Atlassian Cloud Engineer, Jira Service Management](https://haszno.com/hu/allasok/kulso/756410) – Dropbox – Poland · remote · **80** · 🆕
 - [Senior BI Analyst](https://haszno.com/hu/allasok/kulso/752265) – Consilio LLC – Poland · **85** · 🆕
 - [Senior Python Developer](https://haszno.com/hu/allasok/kulso/752400) – CompatibL – Poland · **70** · 🆕
@@ -226,9 +227,9 @@ Haszno Score: **74**/100
 
 ## Description Ciklum (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Poland · **77**
+- [Senior Agentic AI Reliability Engineer](https://haszno.com/hu/allasok/kulso/657436) – Poland · **72**
 
 ## Digital Forms (6)
 
@@ -679,11 +680,12 @@ Haszno Score: **77**/100
 
 - [Vodíč dodávky do 3.5 t - Nábytok Mirek](https://haszno.com/hu/allasok/kulso/565024) – Poľsko · **77**
 
-## Moniepoint (1)
+## Moniepoint (2)
 
-Haszno Score: **66**/100
+Haszno Score: **74**/100
 
-- [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582835) – Poland · **66**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757696) – Poland · **77** · 🆕
+- [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582835) – Poland · **70**
 
 ## myPOS (1)
 
@@ -916,9 +918,9 @@ Haszno Score: **70**/100
 
 ## RubyPlay (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – Poland · **70**
+- [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – Poland · **65**
 
 ## Samsara (1)
 
@@ -1001,15 +1003,13 @@ Haszno Score: **76**/100
 
 - [Senior Backend Software Engineer – Stripe POS Integration (m/f/d)](https://haszno.com/hu/allasok/kulso/521258) – Poland · **76**
 
-## Spyrosoft Ltd (5)
+## Spyrosoft Ltd (3)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
 - [Integration Support Engineer (Azure)](https://haszno.com/hu/allasok/kulso/747672) – Poland · **85** · 🆕
 - [Senior Business Analyst with manufacturing/production experience](https://haszno.com/hu/allasok/kulso/747671) – Poland · **85** · 🆕
 - [INSURANCE - Project Manager/Business Analyst (Mid / Senior) – German Speaking](https://haszno.com/hu/allasok/kulso/747667) – Poland · **85** · 🆕
-- [Senior BI Developer (Looker / GCP)](https://haszno.com/hu/allasok/kulso/504903) – Poland · **78**
-- [Senior Data Engineer (BigQuery/GCP)](https://haszno.com/hu/allasok/kulso/504847) – Poland · **78**
 
 ## Steel International Sp. z o.o. (1)
 

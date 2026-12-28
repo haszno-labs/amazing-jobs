@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-535 open jobs · 245 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+533 open jobs · 243 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -240,10 +240,10 @@ Haszno Score: **83**/100
 
 ## capco (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **71**
-- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **69**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579971) – Košice · remote · **73**
+- [Databricks Data Engineer](https://haszno.com/hu/allasok/kulso/579969) – Bratislava · remote · **71**
 
 ## Caterpillar Slovakia, s. r. o. (6)
 
@@ -315,12 +315,6 @@ Haszno Score: **74**/100
 
 - [QA Engineer - junior/medior m/f](https://haszno.com/hu/allasok/kulso/594482) – Kálov 356, Žilina · **71**
 - [QA Tester Brigádnik (študent/študentka / part-time)](https://haszno.com/hu/allasok/kulso/588116) – Kálov 356, Žilina · **77**
-
-## Continental (1)
-
-Haszno Score: **41**/100
-
-- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **41**
 
 ## Continental Tires Slovakia, s.r.o. (2)
 
@@ -805,12 +799,6 @@ Haszno Score: **69**/100
 - [Senior Java Developer for Underwritting](https://haszno.com/hu/allasok/kulso/581866) – Bratislava · **69**
 - [Junior Developer](https://haszno.com/hu/allasok/kulso/581855) – Bratislava · **69**
 - [Junior Security &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/581848) – Bratislava · **69**
-
-## iubenda (1)
-
-Haszno Score: **63**/100
-
-- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/504568) – Slovakia · remote · **63**
 
 ## Kanadevia Inova (1)
 

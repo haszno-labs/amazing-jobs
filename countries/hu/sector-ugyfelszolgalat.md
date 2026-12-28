@@ -1,18 +1,18 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-168 open jobs · 113 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+169 open jobs · 114 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/754771) – Concentrix – Pécs · remote · **80** · 🆕
+- [Senior Customer Success Manager - French speaking (Remote)](https://haszno.com/hu/allasok/kulso/758022) – n8n – Hungary · remote · **80** · 🆕
 - [IT Service Desk Analyst (Dutch)](https://haszno.com/hu/allasok/kulso/754790) – Vasitum – Budapest XI. kerület · remote · **70** · 🆕
 - [Service Desk Agent (Czech)](https://haszno.com/hu/allasok/kulso/754785) – Vasitum – Budapest XI. kerület · remote · **74** · 🆕
 - [Service Desk Associate (French)](https://haszno.com/hu/allasok/kulso/754784) – Vasitum – Budapest · remote · **74** · 🆕
 - [Vevői kapcsolattartó/technológus](https://haszno.com/hu/allasok/kulso/741107) – Innomechanika Kft. – Gyöngyös · **78** · 🆕
 - [Polish-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/740335) – Unisys – Budapest · **85** · 🆕
-- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/741038) – New Work Offices Zartkoruen Mukodo Reszvenytarsasag – Budaörs · **78** · 🆕
 
 ## Abm Trade Europe Kft. (1)
 
@@ -106,9 +106,9 @@ Haszno Score: **78**/100
 
 ## Cognizant (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Greek Speaking Service Desk Representative](https://haszno.com/hu/allasok/kulso/589083) – Budapest · **72**
+- [Greek Speaking Service Desk Representative](https://haszno.com/hu/allasok/kulso/589083) – Budapest · **70**
 - [Dutch Speaking Service Desk Representative](https://haszno.com/hu/allasok/kulso/484037) – Budapest · **70**
 - [French speaking eSignature Customer Support Representative](https://haszno.com/hu/allasok/kulso/400966) – Budapest · **67**
 
@@ -178,9 +178,9 @@ Haszno Score: **76**/100
 
 ## E On Kozep Dunantuli Gazhalozati Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **78**
+- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **76**
 
 ## Eaton (1)
 
@@ -421,9 +421,9 @@ Haszno Score: **78**/100
 
 ## Msk Hungary Bt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [IT helpdesk munkatárs](https://haszno.com/hu/allasok/kulso/589086) – Nyirbator · **73**
+- [IT helpdesk munkatárs](https://haszno.com/hu/allasok/kulso/589086) – Nyirbator · **71**
 
 ## MSX International (1)
 
@@ -457,6 +457,12 @@ Haszno Score: **78**/100
 
 - [Medior ügyfélkapcsolati munkatárs - Nyíregyháza ÜSZI](https://haszno.com/hu/allasok/kulso/442416) – Nyíregyháza · **78**
 
+## n8n (1)
+
+Haszno Score: **80**/100
+
+- [Senior Customer Success Manager - French speaking (Remote)](https://haszno.com/hu/allasok/kulso/758022) – Hungary · remote · **80** · 🆕
+
 ## Neu Zrt. (1)
 
 Haszno Score: **65**/100
@@ -467,7 +473,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/741038) – Budaörs · **78** · 🆕
+- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/741038) – Budaörs · **78**
 
 ## Nisz Nemzeti Infokommunikacios Szolgáltató Zartkoruen Mukodo Reszvenyta (1)
 
@@ -685,9 +691,9 @@ Haszno Score: **73**/100
 
 ## VELUX (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Dutch-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/658081) – Budapest · **82**
+- [Dutch-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/658081) – Budapest · **77**
 - [Vevőszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/624261) – Budapest · **75**
 - [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/591639) – Budapest · **73**
 - [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/540339) – Sopron · **73**

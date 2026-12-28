@@ -12,9 +12,9 @@ Haszno Score: **73**/100
 
 ## E On Kozep Dunantuli Gazhalozati Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **78**
+- [Gázhálózati ügyfélkapcsolati csoportvezető](https://haszno.com/hu/allasok/kulso/601420) – Kaposvár · **76**
 
 ## J Star Motion Hungary Kft. (2)
 

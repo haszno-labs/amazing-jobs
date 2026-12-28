@@ -2230,12 +2230,6 @@ Haszno Score: **74**/100
 
 - [Hľadáme skúseného strojníka na kolesový bager do stabilnej firmy](https://haszno.com/hu/allasok/kulso/585650) – Vrbové · **74**
 
-## Mubea (1)
-
-Haszno Score: **53**/100
-
-- [Elektroúdržbár](https://haszno.com/hu/allasok/kulso/504564) – Slovakia · **53**
-
 ## MUDYS, s. r. o. (1)
 
 Haszno Score: **69**/100
@@ -3540,12 +3534,6 @@ Haszno Score: **62**/100
 
 - [Čašník/pomocná sila](https://haszno.com/hu/allasok/kulso/636659) – Hrabovská dolina, Ružomberok · **62**
 
-## Oniverse (1)
-
-Haszno Score: **61**/100
-
-- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **61**
-
 ## Onkologický ústav sv. Alžbety, s.r.o. (1)
 
 Haszno Score: **76**/100
@@ -3737,12 +3725,6 @@ Haszno Score: **70**/100
 - [Terénny sociálny pracovník](https://haszno.com/hu/allasok/kulso/575059) – Bratislava · **71**
 - [Terénny sociálny pracovník](https://haszno.com/hu/allasok/kulso/575025) – Považská Bystrica · **71**
 - [Psychológ](https://haszno.com/hu/allasok/kulso/575024) – Ulica Svornosti, Bratislava · **69**
-
-## Otis Elevator Co. (1)
-
-Haszno Score: **53**/100
-
-- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **53**
 
 ## OTIS Výťahy s.r.o. (3)
 
@@ -6661,3 +6643,16 @@ Haszno Score: **79**/100
 Haszno Score: **72**/100
 
 - [Vodič/ka odťahovej služby](https://haszno.com/hu/allasok/kulso/585456) – Nitra · **72**
+
+## S.R.WELDINGSTEEL (2)
+
+Haszno Score: **72**/100
+
+- [Social Media &amp; Content Creator - Ovládaš sociálne siete, rozumieš marketingu a máš za sebou výsledky? Posilni náš tím! (Freelance)](https://haszno.com/hu/allasok/kulso/608795) – Nové Zámky · **72**
+- [Social Media &amp; Content Creator - Ovládaš sociálne siete, rozumieš marketingu a máš za sebou výsledky? Pridaj sa k nám! (Full time)](https://haszno.com/hu/allasok/kulso/608793) – Nové Zámky · **72**
+
+## Saba Parking SK s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Expansion Manager](https://haszno.com/hu/allasok/kulso/582271) – Bratislava · **74**

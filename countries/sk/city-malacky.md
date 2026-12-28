@@ -1,6 +1,6 @@
 # Malacky · Slovakia – Szlovákia
 
-66 open jobs · 41 companies · Haszno Score 72/100
+65 open jobs · 41 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -249,12 +249,11 @@ Haszno Score: **67**/100
 
 - [Predavačka v obchode s oblečením Malacky - 50% úväzok](https://haszno.com/hu/allasok/kulso/567149) – Malacky · **67**
 
-## TESCO STORES SR, a.s. (2)
+## TESCO STORES SR, a.s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
 - [Pekár/ka pre Tesco Malacky (Ref. č.\: 4025)](https://haszno.com/hu/allasok/kulso/557515) – Malacky · **72**
-- [PEKÁR/KA pre Tesco Malacky](https://haszno.com/hu/allasok/kulso/504570) – Malacky · **58**
 
 ## TOMECOLLECTION SK s.r.o. (1)
 

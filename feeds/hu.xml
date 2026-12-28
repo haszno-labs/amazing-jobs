@@ -5,7 +5,31 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T12:22:07.280Z</updated>
+  <updated>2026-12-28T14:11:57.265Z</updated>
+  <entry>
+    <title>Infrastructure Security Engineer – Elevenlabs</title>
+    <id>https://haszno.com/hu/allasok/kulso/757455</id>
+    <link href="https://haszno.com/hu/allasok/kulso/757455"/>
+    <published>2026-12-28T13:24:49.711Z</published>
+    <updated>2026-12-28T13:24:49.711Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Gépbeállító – Abacus Medicine Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/757454</id>
+    <link href="https://haszno.com/hu/allasok/kulso/757454"/>
+    <published>2026-12-28T13:24:49.710Z</published>
+    <updated>2026-12-28T13:24:49.710Z</updated>
+    <summary>Budapest · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>DevOps Engineer – OPSWAT</title>
+    <id>https://haszno.com/hu/allasok/kulso/757453</id>
+    <link href="https://haszno.com/hu/allasok/kulso/757453"/>
+    <published>2026-12-28T13:24:49.692Z</published>
+    <updated>2026-12-28T13:24:49.692Z</updated>
+    <summary>Veszprém · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Business Analyst – Empiric</title>
     <id>https://haszno.com/hu/allasok/kulso/755447</id>
@@ -37,6 +61,14 @@
     <published>2026-12-28T12:20:37.014Z</published>
     <updated>2026-12-28T12:20:37.014Z</updated>
     <summary>Debrecen Metropolitan Area · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Software Engineer (JavaScript, Node.js) – Trimble</title>
+    <id>https://haszno.com/hu/allasok/kulso/757677</id>
+    <link href="https://haszno.com/hu/allasok/kulso/757677"/>
+    <published>2026-12-28T11:47:10.000Z</published>
+    <updated>2026-12-28T11:47:10.000Z</updated>
+    <summary>Hungary, Portugal, Spain · Haszno Score 75/100</summary>
   </entry>
   <entry>
     <title>100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch – Concentrix</title>
@@ -373,37 +405,5 @@
     <published>2026-12-28T00:46:05.000Z</published>
     <updated>2026-12-28T00:46:05.000Z</updated>
     <summary>Szigethalom · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Településtervező munkatárs — Budapest – Mlr Studio Tervezo és Lebonyolito Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/750260</id>
-    <link href="https://haszno.com/hu/allasok/kulso/750260"/>
-    <published>2026-12-28T00:45:35.000Z</published>
-    <updated>2026-12-28T00:45:35.000Z</updated>
-    <summary>Budapest · Haszno Score 81/100</summary>
-  </entry>
-  <entry>
-    <title>Gépkezelő – Eszo Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/750218</id>
-    <link href="https://haszno.com/hu/allasok/kulso/750218"/>
-    <published>2026-12-28T00:45:26.000Z</published>
-    <updated>2026-12-28T00:45:26.000Z</updated>
-    <summary>Ercsi · Haszno Score 81/100</summary>
-  </entry>
-  <entry>
-    <title>Összeszerelő operátor – Beraman Hungary Ipari Szolgáltató Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/750219</id>
-    <link href="https://haszno.com/hu/allasok/kulso/750219"/>
-    <published>2026-12-28T00:45:16.000Z</published>
-    <updated>2026-12-28T00:45:16.000Z</updated>
-    <summary>Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Szobaasszony – Kenese Marina Port Zrt.</title>
-    <id>https://haszno.com/hu/allasok/kulso/750245</id>
-    <link href="https://haszno.com/hu/allasok/kulso/750245"/>
-    <published>2026-12-28T00:45:15.000Z</published>
-    <updated>2026-12-28T00:45:15.000Z</updated>
-    <summary>Balatonkenese · Haszno Score 78/100</summary>
   </entry>
 </feed>

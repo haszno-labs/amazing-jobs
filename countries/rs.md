@@ -4086,10 +4086,10 @@ Haszno Score: **59**/100
 
 ## Mindrift (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738414) – Serbia · **77**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/593049) – Serbia · **72**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/593049) – Serbia · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582833) – Serbia · **70**
 
 ## Minox d.o.o. (1)

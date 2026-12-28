@@ -1,6 +1,6 @@
 # France – Franciaország
 
-709 open jobs · 89 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+708 open jobs · 88 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -242,9 +242,9 @@ Haszno Score: **78**/100
 
 ## Excelya (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Market Access &amp; International Pricing Consultant](https://haszno.com/hu/allasok/kulso/477280) – France · **73**
+- [Market Access &amp; International Pricing Consultant](https://haszno.com/hu/allasok/kulso/477280) – France · **68**
 
 ## Filigran (4)
 
@@ -318,12 +318,6 @@ Haszno Score: **60**/100
 
 - [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – France · **60**
 
-## illi&amp;co (1)
-
-Haszno Score: **65**/100
-
-- [Commercial BtoB Solution SaaS H/F](https://haszno.com/hu/allasok/kulso/504979) – France · **65**
-
 ## Inato (2)
 
 Haszno Score: **72**/100
@@ -363,9 +357,9 @@ Haszno Score: **65**/100
 
 ## Les Bijoux de Paloma (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Liveuse TikTok Shop – Bijoux (freelance, télétravail)](https://haszno.com/hu/allasok/kulso/657422) – France · **70**
+- [Liveuse TikTok Shop – Bijoux (freelance, télétravail)](https://haszno.com/hu/allasok/kulso/657422) – France · **65**
 
 ## Liberkeys par Crédit Mutuel Arkéa (2)
 

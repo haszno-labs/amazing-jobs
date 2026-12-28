@@ -1,8 +1,12 @@
 # Ireland – Írország
 
-53 open jobs · 40 companies · Haszno Score 74/100
+54 open jobs · 41 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Sales Growth Leader - Water Technologies](https://haszno.com/hu/allasok/kulso/757792) – Veolia – Ireland · **77** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -238,6 +242,12 @@ Haszno Score: **80**/100
 Haszno Score: **73**/100
 
 - [Senior Tax Manager](https://haszno.com/hu/allasok/kulso/513199) – Ireland · **73**
+
+## Veolia (1)
+
+Haszno Score: **77**/100
+
+- [Sales Growth Leader - Water Technologies](https://haszno.com/hu/allasok/kulso/757792) – Ireland · **77** · 🆕
 
 ## Workday (1)
 

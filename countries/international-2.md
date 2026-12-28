@@ -1,15 +1,19 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,110 open jobs · 1,584 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+5,114 open jobs · 1,585 companies · Haszno Score 73/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](international.md) · **2**
 
-## micro1 (258)
+## micro1 (261)
 
 Haszno Score: **73**/100
 
+- [Senior Industrial Trades and Maintenance Expert](https://haszno.com/hu/allasok/kulso/757686) – Remote (worldwide) · **80** · 🆕
+- [Senior Advanced NDT and Imaging Specialist](https://haszno.com/hu/allasok/kulso/757685) – Remote (worldwide) · **80** · 🆕
+- [Senior Claims Investigation and Evidence Review Expert](https://haszno.com/hu/allasok/kulso/757684) – Remote (worldwide) · **80** · 🆕
+- [Senior Vehicle Damage and Condition Expert](https://haszno.com/hu/allasok/kulso/757683) – Remote (worldwide) · **80** · 🆕
 - [Fighter Pilot](https://haszno.com/hu/allasok/kulso/650377) – remote · **79**
 - [Special Forces Operator](https://haszno.com/hu/allasok/kulso/650372) – remote · **81**
 - [Humanitarian Aid Representative](https://haszno.com/hu/allasok/kulso/650371) – remote · **81**
@@ -207,7 +211,6 @@ Haszno Score: **73**/100
 - [Mathematics Expert (MSc./PhD)](https://haszno.com/hu/allasok/kulso/2956) – remote · **69**
 - [Finance &amp; Accounting Expert](https://haszno.com/hu/allasok/kulso/2829) – remote · **68**
 - [Defense Analyst](https://haszno.com/hu/allasok/kulso/2801) – remote · **72**
-- [Legal Specialist (Microsoft Office User)](https://haszno.com/hu/allasok/kulso/2634) – remote · **67**
 - [Senior Photographer](https://haszno.com/hu/allasok/kulso/2626) – remote · **67**
 - [Marine Geology SME - Core Logging &amp; Sedimentology](https://haszno.com/hu/allasok/kulso/2625) – remote · **72**
 - [Aviation Subject Matter Expert - Commercial Pilot / Flight Ops](https://haszno.com/hu/allasok/kulso/2624) – remote · **72**
@@ -585,7 +588,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **79**/100
 
-- [Senior Hypervisor Engineer](https://haszno.com/hu/allasok/kulso/741671) – remote · **79** · 🆕
+- [Senior Hypervisor Engineer](https://haszno.com/hu/allasok/kulso/741671) – remote · **79**
 - [Senior/Staff Site Reliability Engineer (Server Infrastructure)](https://haszno.com/hu/allasok/kulso/737185) – remote · **81**
 - [Senior System Engineer (Virtual Private Cloud Team)](https://haszno.com/hu/allasok/kulso/737048) – remote · **81**
 - [Senior Technical Project Manager (Base Infra)](https://haszno.com/hu/allasok/kulso/737047) – remote · **79**
@@ -748,7 +751,7 @@ Haszno Score: **73**/100
 - [Online Counseling Psychologist - KOREAN speaking - Freelancer - f/m/d](https://haszno.com/hu/allasok/kulso/442953) – remote · **73**
 - [Online Counseling Psychologist - ARMENIAN speaking - Freelancer - f/m/d](https://haszno.com/hu/allasok/kulso/362446) – remote · **73**
 
-## Ninjaone (1)
+## NinjaOne (1)
 
 Haszno Score: **68**/100
 
@@ -1837,9 +1840,9 @@ Haszno Score: **75**/100
 
 ## ProudZone (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Founding Business and Partnership Development Lead](https://haszno.com/hu/allasok/kulso/199336) – remote · **70**
+- [Founding Business and Partnership Development Lead](https://haszno.com/hu/allasok/kulso/199336) – remote · **66**
 
 ## Provectus (1)
 
@@ -2224,9 +2227,9 @@ Haszno Score: **76**/100
 
 ## Represent (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Senior Frontend Web Developer / Tech Lead / Project Manager](https://haszno.com/hu/allasok/kulso/518793) – remote · **71**
+- [Senior Frontend Web Developer / Tech Lead / Project Manager](https://haszno.com/hu/allasok/kulso/518793) – remote · **68**
 
 ## reQruitz (1)
 
@@ -2953,10 +2956,10 @@ Haszno Score: **76**/100
 
 ## Sky Spy (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Marketing &amp; Communications Director (Dual-use; Part-Time)](https://haszno.com/hu/allasok/kulso/601707) – remote · **82**
-- [Business Development Manager (Europe, Defense &amp; Government Markets)](https://haszno.com/hu/allasok/kulso/196698) – remote · **73**
+- [Marketing &amp; Communications Director (Dual-use; Part-Time)](https://haszno.com/hu/allasok/kulso/601707) – remote · **85**
+- [Business Development Manager (Europe, Defense &amp; Government Markets)](https://haszno.com/hu/allasok/kulso/196698) – remote · **76**
 
 ## SkyCell AG (1)
 
@@ -3155,9 +3158,9 @@ Haszno Score: **66**/100
 
 ## Sourceful Information Technology Services (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/445936) – remote · **73**
+- [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/445936) – remote · **70**
 
 ## Sowelo Consulting sp. z o.o. sp. k. (3)
 
@@ -3786,7 +3789,7 @@ Haszno Score: **78**/100
 - [AI and Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/678837) – remote · **78**
 - [Microsoft Security Commercial Lead Europe](https://haszno.com/hu/allasok/kulso/650378) – remote · **82**
 - [SAP BW / BDC Developer (Data Engineer – SAP Data &amp; BI) (m/f/d)](https://haszno.com/hu/allasok/kulso/444227) – remote · **75**
-- [Compliance Analyst - Europe](https://haszno.com/hu/allasok/kulso/444111) – remote · **76**
+- [Compliance Analyst - Europe](https://haszno.com/hu/allasok/kulso/444111) – remote · **73**
 
 ## TE Connectivity (5)
 
@@ -4575,12 +4578,12 @@ Haszno Score: **75**/100
 
 ## Valkental (4)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Video Editor (Cutter) - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/266744) – remote · **71**
-- [Junior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264924) – remote · **71**
-- [Senior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264409) – remote · **71**
-- [Performance Marketing Manager - Meta Ads / Senior Media Buyer (m/w/d)](https://haszno.com/hu/allasok/kulso/198036) – remote · **67**
+- [Video Editor (Cutter) - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/266744) – remote · **74**
+- [Junior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264924) – remote · **74**
+- [Senior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264409) – remote · **74**
+- [Performance Marketing Manager - Meta Ads / Senior Media Buyer (m/w/d)](https://haszno.com/hu/allasok/kulso/198036) – remote · **70**
 
 ## Valsoft Corporation (4)
 

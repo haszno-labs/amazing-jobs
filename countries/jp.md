@@ -1,11 +1,13 @@
 # Japan – Japán
 
-46 open jobs · 31 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+45 open jobs · 29 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [エフェクトアーティスト (VFX)](https://haszno.com/hu/allasok/kulso/757682) – Keywords Studios Plc – Japan · **85** · 🆕
+- [テクニカルアーティスト](https://haszno.com/hu/allasok/kulso/757695) – Keywords Studios Plc – Japan · **85** · 🆕
 - [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Colt Technology Services – Tokyo, Japan · remote · **76** · 🆕
 - [Enterprise Account Executive, Acquisition \| Tokyo, Japan](https://haszno.com/hu/allasok/kulso/756658) – Grafana Labs – Japan · remote · **80** · 🆕
 - [Japan Marketing Manager](https://haszno.com/hu/allasok/kulso/756660) – Cresta – Japan · remote · **82** · 🆕
@@ -127,11 +129,12 @@ Haszno Score: **68**/100
 
 - [Sr. Substrates Development and Ramp Engineer](https://haszno.com/hu/allasok/kulso/521267) – Japan · **68**
 
-## Medtronic (1)
+## Keywords Studios Plc (2)
 
-Haszno Score: **68**/100
+Haszno Score: **85**/100
 
-- [【Disabled Hiring】Compliance Specialist - Investigations &amp; Audit(Legal \@ Tokyo)](https://haszno.com/hu/allasok/kulso/504885) – Japan · **68**
+- [テクニカルアーティスト](https://haszno.com/hu/allasok/kulso/757695) – Japan · **85** · 🆕
+- [エフェクトアーティスト (VFX)](https://haszno.com/hu/allasok/kulso/757682) – Japan · **85** · 🆕
 
 ## NVIDIA (1)
 
@@ -156,12 +159,6 @@ Haszno Score: **76**/100
 Haszno Score: **71**/100
 
 - [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Tokyo, Japan · **71**
-
-## Salesforce (1)
-
-Haszno Score: **70**/100
-
-- [Operations Manager](https://haszno.com/hu/allasok/kulso/504920) – Japan · **70**
 
 ## SAP (1)
 
@@ -206,9 +203,3 @@ Haszno Score: **77**/100
 Haszno Score: **70**/100
 
 - [Sales Development Representative - Japan SaaS](https://haszno.com/hu/allasok/kulso/609634) – Japan · **70**
-
-## ZOLL Medical (1)
-
-Haszno Score: **65**/100
-
-- [Temporary Marketing Staff](https://haszno.com/hu/allasok/kulso/504940) – Japan · **65**

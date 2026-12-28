@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-285 open jobs · 175 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+287 open jobs · 177 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/757454) – Abacus Medicine Group – Budapest · **80** · 🆕
 - [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/753153) – Egis Pharmaceuticals PLC – Budapest · **90** · 🆕
 - [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Menton Jobs Kft. – Veszprém · **88** · 🆕
 - [Gépkezelő, utómunkás](https://haszno.com/hu/allasok/kulso/750213) – Beraman Hungary Ipari Szolgáltató Kft. – Mór · **81** · 🆕
@@ -23,6 +24,18 @@
 Haszno Score: **76**/100
 
 - [Beszállítói minőségügyi mérnök(SQE)](https://haszno.com/hu/allasok/kulso/589192) – Mór · **76**
+
+## ABACUS MEDICINE (1)
+
+Haszno Score: **62**/100
+
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/758067) – Budapest · **62**
+
+## Abacus Medicine Group (1)
+
+Haszno Score: **80**/100
+
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/757454) – Budapest · **80** · 🆕
 
 ## Adecco Kft. (5)
 
@@ -195,10 +208,10 @@ Haszno Score: **78**/100
 
 ## Ceva Santé Animale (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **75**
-- [Gyártási technikus (12 órás)](https://haszno.com/hu/allasok/kulso/635301) – Budapest · **82**
+- [Gyártási technikus (12 órás)](https://haszno.com/hu/allasok/kulso/635301) – Budapest · **77**
 - [Technikus – Vadonatúj vakcinagyártó és liofilizáló üzem](https://haszno.com/hu/allasok/kulso/576385) – Budapest · **77**
 
 ## Civis Mould Szerszamgyarto Kft. (2)
@@ -559,9 +572,9 @@ Haszno Score: **78**/100
 
 ## Kaposvari Villamossagi Gyar Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Minőségellenőr](https://haszno.com/hu/allasok/kulso/442404) – Kaposujlak · **78**
+- [Minőségellenőr](https://haszno.com/hu/allasok/kulso/442404) – Kaposujlak · **75**
 
 ## Kfc (2)
 
@@ -658,10 +671,10 @@ Haszno Score: **83**/100
 
 ## Medi Radiopharma Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Érd · **83**
-- [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Érd · **83**
+- [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Érd · **81**
+- [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Érd · **81**
 
 ## Mektec Manufacturing Corporation Europe Hu Kft. (1)
 
@@ -831,9 +844,9 @@ Haszno Score: **76**/100
 
 ## Payer Industries Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Szerszámkészítő](https://haszno.com/hu/allasok/kulso/442462) – Ajka · **81**
+- [Szerszámkészítő](https://haszno.com/hu/allasok/kulso/442462) – Ajka · **78**
 
 ## Pellerdi Kozuzemi és Vagyonkezelo Nonprofit Kft. (1)
 

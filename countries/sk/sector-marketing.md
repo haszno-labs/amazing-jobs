@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-856 open jobs · 504 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+855 open jobs · 503 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2118,12 +2118,6 @@ Haszno Score: **77**/100
 Haszno Score: **81**/100
 
 - [Visual Designer](https://haszno.com/hu/allasok/kulso/579279) – Bratislava · **81**
-
-## Oniverse (1)
-
-Haszno Score: **61**/100
-
-- [CALZEDONIA hľadá Asistenta/ku Store Managera (prípadne Store Managera) – Bratislava!](https://haszno.com/hu/allasok/kulso/504566) – Bratislava · **61**
 
 ## Opačitý &amp; Hurtoň s.r.o. (1)
 

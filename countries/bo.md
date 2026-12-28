@@ -15,10 +15,10 @@ Haszno Score: **78**/100
 
 ## Mindrift (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738352) – Bolivia · **77**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593046) – Bolivia · **72**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593046) – Bolivia · **70**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582854) – Bolivia · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573494) – Bolivia · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/551572) – Bolivia · **70**

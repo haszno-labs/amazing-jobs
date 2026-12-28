@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pt.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T11:11:43.265Z</updated>
+  <updated>2026-12-28T14:11:57.265Z</updated>
+  <entry>
+    <title>Talent Acquisition Specialist – Moniepoint</title>
+    <id>https://haszno.com/hu/allasok/kulso/757697</id>
+    <link href="https://haszno.com/hu/allasok/kulso/757697"/>
+    <published>2026-12-28T10:47:06.000Z</published>
+    <updated>2026-12-28T10:47:06.000Z</updated>
+    <summary>Portugal · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>Editorial Production Manager – Kairos Labs</title>
     <id>https://haszno.com/hu/allasok/kulso/752288</id>
@@ -21,14 +29,6 @@
     <published>2026-12-27T17:41:15.929Z</published>
     <updated>2026-12-27T17:41:15.929Z</updated>
     <summary>Lisbon, Portugal · remote · Haszno Score 79/100</summary>
-  </entry>
-  <entry>
-    <title>Generative AI Developer – Inetum</title>
-    <id>https://haszno.com/hu/allasok/kulso/738523</id>
-    <link href="https://haszno.com/hu/allasok/kulso/738523"/>
-    <published>2026-12-27T13:40:41.423Z</published>
-    <updated>2026-12-28T11:11:43.265Z</updated>
-    <summary>Lisboa, Lisbon, Portugal · remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Business Travel Consultant - Hebrew - Portugal – TripActions</title>
@@ -77,6 +77,14 @@
     <published>2026-12-27T03:55:40.000Z</published>
     <updated>2026-12-28T11:11:43.265Z</updated>
     <summary>Portugalia · Haszno Score 66/100</summary>
+  </entry>
+  <entry>
+    <title>Generative AI Developer – Inetum</title>
+    <id>https://haszno.com/hu/allasok/kulso/738523</id>
+    <link href="https://haszno.com/hu/allasok/kulso/738523"/>
+    <published>2026-12-27T00:00:00.000Z</published>
+    <updated>2026-12-28T14:11:57.265Z</updated>
+    <summary>Lisboa, Lisbon, Portugal · remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Senior Front-End Developer (Angular) – Imaginary Cloud</title>
@@ -315,8 +323,8 @@
     <id>https://haszno.com/hu/allasok/kulso/593041</id>
     <link href="https://haszno.com/hu/allasok/kulso/593041"/>
     <published>2026-12-21T14:07:44.000Z</published>
-    <updated>2026-12-25T20:11:31.329Z</updated>
-    <summary>Portugal · Haszno Score 65/100</summary>
+    <updated>2026-12-28T14:11:57.265Z</updated>
+    <summary>Portugal · Haszno Score 63/100</summary>
   </entry>
   <entry>
     <title>Record POV videos at home, flexible schedule – Mindrift</title>
@@ -397,13 +405,5 @@
     <published>2026-12-19T12:27:14.000Z</published>
     <updated>2026-12-28T11:11:43.265Z</updated>
     <summary>Portugal · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Applied Protocol Cryptographer (100% remote) – Tether Operations Limited</title>
-    <id>https://haszno.com/hu/allasok/kulso/517089</id>
-    <link href="https://haszno.com/hu/allasok/kulso/517089"/>
-    <published>2026-12-19T05:21:39.000Z</published>
-    <updated>2026-12-19T05:21:39.000Z</updated>
-    <summary>Portugal · Haszno Score 81/100</summary>
   </entry>
 </feed>

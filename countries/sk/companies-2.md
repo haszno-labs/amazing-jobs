@@ -6,19 +6,6 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
-## EMRAMA s.r.o. (2)
-
-Haszno Score: **81**/100
-
-- [Pracovník e-shopu](https://haszno.com/hu/allasok/kulso/608792) – Zvolen-Pod Harajchom · **80**
-- [Farmaceut](https://haszno.com/hu/allasok/kulso/565549) – Hronská 2, Zvolen-Pod Harajchom · **82**
-
-## EMS Fitness s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Fitness trénerka/ tréner EMS štúdia](https://haszno.com/hu/allasok/kulso/596028) – Bratislava · **65**
-
 ## ENDORFINE, s.r.o. (2)
 
 Haszno Score: **79**/100
@@ -4404,12 +4391,6 @@ Haszno Score: **79**/100
 Haszno Score: **71**/100
 
 - [Marketingový Špecialista / Špecialistka](https://haszno.com/hu/allasok/kulso/553572) – Svätoplukova, Bratislava · **71**
-
-## iubenda (1)
-
-Haszno Score: **63**/100
-
-- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/504568) – Slovakia · remote · **63**
 
 ## Ivan Pikulík (1)
 

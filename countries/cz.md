@@ -6993,7 +6993,7 @@ Haszno Score: **60**/100
 
 Haszno Score: **76**/100
 
-- [Senior IT Administrátor / Budoucí pravá ruka vedoucího IT (M/Ž)](https://haszno.com/hu/allasok/kulso/583638) – Praha · **84**
+- [Senior IT Administrátor / Budoucí pravá ruka vedoucího IT (M/Ž)](https://haszno.com/hu/allasok/kulso/583638) – Praha · **82**
 - [IT Administrátor (M/Ž)](https://haszno.com/hu/allasok/kulso/563610) – Praha · **75**
 - [Technický Product Owner (M/Ž)](https://haszno.com/hu/allasok/kulso/563609) – Praha · **75**
 - [Dělník na betonáže pro základy trakčního vedení (M/Ž)](https://haszno.com/hu/allasok/kulso/563608) – Praha · **77**
@@ -7657,9 +7657,9 @@ Haszno Score: **57**/100
 
 ## EVOMOTIV s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Software Developer se znalostí Go a C++ - part-time](https://haszno.com/hu/allasok/kulso/542148) – Praha · **77**
+- [Software Developer se znalostí Go a C++ - part-time](https://haszno.com/hu/allasok/kulso/542148) – Praha · **74**
 
 ## EVROVAG s.r.o. (1)
 

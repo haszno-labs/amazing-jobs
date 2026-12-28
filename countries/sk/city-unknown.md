@@ -41,12 +41,6 @@ Haszno Score: **60**/100
 
 - [Cestujúca vedúca / Cestujúci vedúci predajní ADAM](https://haszno.com/hu/allasok/kulso/592705) – Slovakia · **60**
 
-## Adient (1)
-
-Haszno Score: **70**/100
-
-- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **70**
-
 ## AGEL a.s. (1)
 
 Haszno Score: **70**/100
@@ -307,18 +301,6 @@ Haszno Score: **72**/100
 Haszno Score: **64**/100
 
 - [Stavbyvedoucí TZB - Slovensko](https://haszno.com/hu/allasok/kulso/574712) – Štěrboholská 1404, Praha 15-Hostivař · **64**
-
-## Continental (1)
-
-Haszno Score: **41**/100
-
-- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/504571) – Slovakia · **41**
-
-## Convatec (1)
-
-Haszno Score: **56**/100
-
-- [Technician I](https://haszno.com/hu/allasok/kulso/461706) – Slovakia · **56**
 
 ## Crystal Call, a.s. (2)
 
@@ -713,12 +695,6 @@ Haszno Score: **69**/100
 
 - [Koordinátor (dispečer) havarijných výjazdov](https://haszno.com/hu/allasok/kulso/651050) – Slovakia · remote · **69**
 
-## iubenda (1)
-
-Haszno Score: **63**/100
-
-- [Technical Support Specialist](https://haszno.com/hu/allasok/kulso/504568) – Slovakia · remote · **63**
-
 ## IVAR SK, spol. s r.o. (1)
 
 Haszno Score: **54**/100
@@ -978,12 +954,6 @@ Haszno Score: **75**/100
 Haszno Score: **60**/100
 
 - [Osobný Coach](https://haszno.com/hu/allasok/kulso/594251) – Slovakia · remote · **60**
-
-## Mubea (1)
-
-Haszno Score: **53**/100
-
-- [Elektroúdržbár](https://haszno.com/hu/allasok/kulso/504564) – Slovakia · **53**
 
 ## Národné športové centrum (1)
 
@@ -1530,12 +1500,6 @@ Haszno Score: **71**/100
 
 - [Obsluha stavebných strojov](https://haszno.com/hu/allasok/kulso/548245) – Slovakia · **71**
 
-## Unilabs Slovensko, s. r. o. (1)
-
-Haszno Score: **51**/100
-
-- [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/504572) – Slovakia · **51**
-
 ## UNIQA Group Services (10)
 
 Haszno Score: **62**/100
@@ -1673,9 +1637,3 @@ Haszno Score: **74**/100
 Haszno Score: **81**/100
 
 - [Hľadá sa Obchodník do Tímu](https://haszno.com/hu/allasok/kulso/579311) – Slovakia · remote · **81**
-
-## Zurich Insurance (1)
-
-Haszno Score: **62**/100
-
-- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **62**

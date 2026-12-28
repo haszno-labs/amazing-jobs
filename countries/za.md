@@ -1,11 +1,12 @@
 # South Africa – Dél-afrikai Köztársaság
 
-28 open jobs · 20 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+29 open jobs · 21 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Sales Team leader](https://haszno.com/hu/allasok/kulso/757788) – Veolia – South Africa · **77** · 🆕
 - [Product Support Specialist I](https://haszno.com/hu/allasok/kulso/752232) – 2U – South Africa · **73** · 🆕
 - [Appointment Setter (B2B)](https://haszno.com/hu/allasok/kulso/752262) – Mediboost – South Africa · **70** · 🆕
 - [Clinical Trial Operations Lead](https://haszno.com/hu/allasok/kulso/752263) – Exclusively Remote – South Africa · **73** · 🆕
@@ -57,9 +58,9 @@ Haszno Score: **70**/100
 
 ## Job Mobz (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – South Africa · **73**
+- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – South Africa · **68**
 
 ## JWC Distribution Inc. (1)
 
@@ -79,7 +80,7 @@ Haszno Score: **74**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738407) – South Africa · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738338) – South Africa · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593048) – South Africa · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593048) – South Africa · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573378) – South Africa · **70**
 
 ## Motorola Solutions (1)
@@ -132,6 +133,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Intermediate Intergration Developer](https://haszno.com/hu/allasok/kulso/533831) – South Africa · **65**
+
+## Veolia (1)
+
+Haszno Score: **77**/100
+
+- [Sales Team leader](https://haszno.com/hu/allasok/kulso/757788) – South Africa · **77** · 🆕
 
 ## World Fuel Services (1)
 

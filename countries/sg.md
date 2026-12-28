@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-81 open jobs · 54 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+82 open jobs · 55 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [AI Engineer - All Levels](https://haszno.com/hu/allasok/kulso/757868) – capco – Singapore · **70** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/754782) – Zurich Insurance – Singapore · **72** · 🆕
 - [ASEAN Partnerships Manager](https://haszno.com/hu/allasok/kulso/756636) – Temporal Technologies – Singapore · remote · **82** · 🆕
 - [Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start](https://haszno.com/hu/allasok/kulso/750149) – ByteDance – Singapore · **68** · 🆕
@@ -39,10 +40,16 @@ Haszno Score: **76**/100
 
 ## ByteDance (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start](https://haszno.com/hu/allasok/kulso/750149) – Singapore · **68** · 🆕
-- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/624280) – Singapore · **68**
+- [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/624280) – Singapore · **63**
+
+## capco (1)
+
+Haszno Score: **70**/100
+
+- [AI Engineer - All Levels](https://haszno.com/hu/allasok/kulso/757868) – Singapore · **70** · 🆕
 
 ## Chainguard (1)
 
@@ -236,9 +243,9 @@ Haszno Score: **80**/100
 
 ## PayPal (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/624281) – Singapore · **70**
+- [Staff Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/624281) – Singapore · **65**
 
 ## Ping Identity (1)
 

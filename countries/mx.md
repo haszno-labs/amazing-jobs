@@ -1,6 +1,6 @@
 # Mexico – Mexikó
 
-149 open jobs · 97 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+148 open jobs · 96 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -343,10 +343,10 @@ Haszno Score: **73**/100
 
 ## Mindrift (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707520) – Mexico · **77**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593045) – Mexico · **72**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593045) – Mexico · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582869) – Mexico · **70**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/573400) – Mexico · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/573383) – Mexico · **70**
@@ -401,12 +401,6 @@ Haszno Score: **76**/100
 Haszno Score: **68**/100
 
 - [Dev Sec Ops Engineer](https://haszno.com/hu/allasok/kulso/598416) – Mexico · **68**
-
-## Perle (1)
-
-Haszno Score: **70**/100
-
-- [Language Lead - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/504794) – Mexico · **70**
 
 ## Precision Medicine Group (2)
 
@@ -584,10 +578,10 @@ Haszno Score: **77**/100
 
 ## We Clone You (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Virtual Assistant - Group Product Manager (Consumer Fintech)](https://haszno.com/hu/allasok/kulso/657456) – Mexico · **73**
-- [Media Buyer (Lead Generation)](https://haszno.com/hu/allasok/kulso/657455) – Mexico · **73**
+- [Virtual Assistant - Group Product Manager (Consumer Fintech)](https://haszno.com/hu/allasok/kulso/657456) – Mexico · **68**
+- [Media Buyer (Lead Generation)](https://haszno.com/hu/allasok/kulso/657455) – Mexico · **68**
 
 ## Welo Global (7)
 

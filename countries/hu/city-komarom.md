@@ -56,7 +56,7 @@ Haszno Score: **88**/100
 
 ## Viatris (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/635302) – Komárom · **81**
+- [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/635302) – Komárom · **76**
 - [Quality Coordinator (Fixed Term)](https://haszno.com/hu/allasok/kulso/593745) – Komárom · **76**

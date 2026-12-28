@@ -1,11 +1,15 @@
 # Philippines – Fülöp-szigetek
 
-169 open jobs · 97 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
+172 open jobs · 97 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
+- [Dental Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/757698) – Vector Outsourcing Solutions Phils. Inc. – Philippines · **81** · 🆕
+- [Foods Philippines Regional Channel and Distributor Manager – Visayas](https://haszno.com/hu/allasok/kulso/757705) – Unilever – Philippines · **77** · 🆕
+- [Foods Philippines Regional Channel Distribution Manager -GMA](https://haszno.com/hu/allasok/kulso/757704) – Unilever – Philippines · **77** · 🆕
+- [Foods Philippines Area Major Accounts Manager - South Tagalog &amp; South Luzon](https://haszno.com/hu/allasok/kulso/757706) – Unilever – Philippines · **77** · 🆕
 - [Senior Commercial Estimator](https://haszno.com/hu/allasok/kulso/752236) – Boomering Inc – Philippines · **81** · 🆕
 - [Workforce Management Planning Analyst (pooling)](https://haszno.com/hu/allasok/kulso/756661) – Thumbtack – Philippines · remote · **84** · 🆕
 - [Support Analyst](https://haszno.com/hu/allasok/kulso/752320) – Voyager Internet – Philippines · **70** · 🆕
@@ -22,8 +26,6 @@
 - [Certified Public Accountant - Full Remote](https://haszno.com/hu/allasok/kulso/747735) – Cube Care – Philippines · **77** · 🆕
 - [Talent Attraction Specialist - Phillipines](https://haszno.com/hu/allasok/kulso/747764) – WilsonHCG EMEA Ltd – Philippines · **85** · 🆕
 - [Workday Financials Analyst Consultant (Global Delivery Center)](https://haszno.com/hu/allasok/kulso/747762) – Cognizant – Philippines · **77** · 🆕
-- [B2B Cold Email &amp; LinkedIn Specialist](https://haszno.com/hu/allasok/kulso/742934) – Scalify – Philippines · **73** · 🆕
-- [B2B Meta Ads &amp; Creative Specialist](https://haszno.com/hu/allasok/kulso/742936) – Scalify – Philippines · **73** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -226,9 +228,9 @@ Haszno Score: **70**/100
 
 ## Expedock (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Air Freight Documentation Specialist](https://haszno.com/hu/allasok/kulso/657530) – Philippines · **73**
+- [Air Freight Documentation Specialist](https://haszno.com/hu/allasok/kulso/657530) – Philippines · **68**
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/647967) – Philippines · **68**
 
 ## Forcepoint (1)
@@ -498,8 +500,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [B2B Meta Ads &amp; Creative Specialist](https://haszno.com/hu/allasok/kulso/742936) – Philippines · **73** · 🆕
-- [B2B Cold Email &amp; LinkedIn Specialist](https://haszno.com/hu/allasok/kulso/742934) – Philippines · **73** · 🆕
+- [B2B Meta Ads &amp; Creative Specialist](https://haszno.com/hu/allasok/kulso/742936) – Philippines · **73**
+- [B2B Cold Email &amp; LinkedIn Specialist](https://haszno.com/hu/allasok/kulso/742934) – Philippines · **73**
 
 ## Sharesource Australia BPO Corporation (1)
 
@@ -540,11 +542,11 @@ Haszno Score: **78**/100
 
 ## Staffing for Doctors (3)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [MedSpa Front Receptionist &amp; Social Media Support - Zenoti Experience required](https://haszno.com/hu/allasok/kulso/657540) – Philippines · **73**
-- [Patient Relations Coordinator - Orthodontics](https://haszno.com/hu/allasok/kulso/657526) – Philippines · **73**
-- [Virtual Medical Scribe - athenaOne Experience Required](https://haszno.com/hu/allasok/kulso/657423) – Philippines · **73**
+- [MedSpa Front Receptionist &amp; Social Media Support - Zenoti Experience required](https://haszno.com/hu/allasok/kulso/657540) – Philippines · **68**
+- [Patient Relations Coordinator - Orthodontics](https://haszno.com/hu/allasok/kulso/657526) – Philippines · **68**
+- [Virtual Medical Scribe - athenaOne Experience Required](https://haszno.com/hu/allasok/kulso/657423) – Philippines · **68**
 
 ## STAFFVIRTUAL (2)
 
@@ -621,17 +623,20 @@ Haszno Score: **80**/100
 - [Senior Automation &amp; Process Specialist (pooling)](https://haszno.com/hu/allasok/kulso/742038) – Philippines · remote · **82**
 - [Senior Global Tax Specialist](https://haszno.com/hu/allasok/kulso/533430) – Philippines · remote · **75**
 
-## Vector Outsourcing Solutions Phils. Inc. (1)
+## Unilever (3)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
-- [Medical Billing Manager \| Work from Home](https://haszno.com/hu/allasok/kulso/647845) – Philippines · **73**
+- [Foods Philippines Area Major Accounts Manager - South Tagalog &amp; South Luzon](https://haszno.com/hu/allasok/kulso/757706) – Philippines · **77** · 🆕
+- [Foods Philippines Regional Channel and Distributor Manager – Visayas](https://haszno.com/hu/allasok/kulso/757705) – Philippines · **77** · 🆕
+- [Foods Philippines Regional Channel Distribution Manager -GMA](https://haszno.com/hu/allasok/kulso/757704) – Philippines · **77** · 🆕
 
-## VENZA (1)
+## Vector Outsourcing Solutions Phils. Inc. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **79**/100
 
-- [Senior Global HR Consultant](https://haszno.com/hu/allasok/kulso/504840) – Philippines · **65**
+- [Dental Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/757698) – Philippines · **81** · 🆕
+- [Medical Billing Manager \| Work from Home](https://haszno.com/hu/allasok/kulso/647845) – Philippines · **76**
 
 ## Verified First (1)
 
@@ -662,9 +667,9 @@ Haszno Score: **85**/100
 
 ## Winning Assistants (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Dental Billing &amp; Patient Support Specialist](https://haszno.com/hu/allasok/kulso/657431) – Philippines · **70**
+- [Dental Billing &amp; Patient Support Specialist](https://haszno.com/hu/allasok/kulso/657431) – Philippines · **65**
 
 ## Worldclassly (2)
 
@@ -675,6 +680,6 @@ Haszno Score: **68**/100
 
 ## XTRM (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [HR Manager](https://haszno.com/hu/allasok/kulso/657402) – Philippines · **70**
+- [HR Manager](https://haszno.com/hu/allasok/kulso/657402) – Philippines · **65**

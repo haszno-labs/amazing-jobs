@@ -86,9 +86,9 @@ Haszno Score: **83**/100
 
 ## Travelodge Hotels - Asia (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **65**
+- [Personal Assistant](https://haszno.com/hu/allasok/kulso/593042) – Indonesia · **63**
 
 ## Wego Pte Ltd (1)
 

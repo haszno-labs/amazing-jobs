@@ -1,14 +1,14 @@
 # Portugal – Portugália
 
-70 open jobs · 43 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+69 open jobs · 42 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Moniepoint – Portugal · **77** · 🆕
 - [Editorial Production Manager](https://haszno.com/hu/allasok/kulso/752288) – Kairos Labs – Portugal · **70** · 🆕
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Canonical – Lisbon, Portugal · remote · **79** · 🆕
-- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Inetum – Lisboa, Lisbon, Portugal · remote · **78** · 🆕
 
 ## Accenture (1)
 
@@ -181,14 +181,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Lisboa, Lisbon, Portugal · remote · **78** · 🆕
+- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Lisboa, Lisbon, Portugal · remote · **78**
 - [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **68**
-
-## Job Traveler (1)
-
-Haszno Score: **71**/100
-
-- [Technischer Kundensupport 2nd Level (m/w/d) Remote in Portugal](https://haszno.com/hu/allasok/kulso/504841) – Portugal · **71**
 
 ## Kairos Labs (1)
 
@@ -202,12 +196,6 @@ Haszno Score: **68**/100
 
 - [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **68**
 
-## LUZA Group (1)
-
-Haszno Score: **71**/100
-
-- [Engenheiro Agrónomo (M/F)](https://haszno.com/hu/allasok/kulso/504925) – Portugal · **71**
-
 ## Mindrift (4)
 
 Haszno Score: **75**/100
@@ -216,6 +204,12 @@ Haszno Score: **75**/100
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738405) – Portugal · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738392) – Portugal · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Portugal · **70**
+
+## Moniepoint (1)
+
+Haszno Score: **77**/100
+
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Portugal · **77** · 🆕
 
 ## Movilges (1)
 
@@ -278,9 +272,9 @@ Haszno Score: **82**/100
 
 ## TLG Global (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Commission-Only Sales Agent — TLG Global (Worldwide / Remote)](https://haszno.com/hu/allasok/kulso/593041) – Portugal · **65**
+- [Commission-Only Sales Agent — TLG Global (Worldwide / Remote)](https://haszno.com/hu/allasok/kulso/593041) – Portugal · **63**
 
 ## TripActions (2)
 

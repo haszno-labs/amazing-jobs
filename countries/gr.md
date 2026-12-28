@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-24 open jobs · 16 companies · Haszno Score 74/100
+21 open jobs · 14 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -77,24 +77,11 @@ Haszno Score: **74**/100
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **76**
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **71**
 
-## Neurocom S.A. (2)
-
-Haszno Score: **68**/100
-
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/504880) – Greece · **68**
-- [Cloud Data Engineer](https://haszno.com/hu/allasok/kulso/504855) – Greece · **68**
-
 ## SGS (1)
 
 Haszno Score: **77**/100
 
 - [Global Strategic Sales Manager - SGS FoodNexus](https://haszno.com/hu/allasok/kulso/684473) – Greece · **77**
-
-## Syneos Health India Private Limited (1)
-
-Haszno Score: **81**/100
-
-- [Contracts Coordinator](https://haszno.com/hu/allasok/kulso/504985) – Greece · **81**
 
 ## TELEKOM HELLENIC BUSINESS SOLUTIONS SA (1)
 

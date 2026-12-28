@@ -306,10 +306,10 @@ Haszno Score: **70**/100
 
 ## BioTech Usa Kft (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Social Media Manager](https://haszno.com/hu/allasok/kulso/601361) – Hungary · **71**
-- [Apparel Production Manager](https://haszno.com/hu/allasok/kulso/601355) – Hungary · **73**
+- [Apparel Production Manager](https://haszno.com/hu/allasok/kulso/601355) – Hungary · **71**
 
 ## Bitmist Consulting Kft. (1)
 
@@ -539,6 +539,12 @@ Haszno Score: **71**/100
 Haszno Score: **69**/100
 
 - [Clinical Project Manager, Medical Imaging](https://haszno.com/hu/allasok/kulso/2131) – Hungary · remote · **69**
+
+## ClickUp (1)
+
+Haszno Score: **70**/100
+
+- [Staff Frontend Engineer](https://haszno.com/hu/allasok/kulso/757448) – Hungary · **70**
 
 ## Cloudbeds (1)
 
@@ -783,6 +789,12 @@ Haszno Score: **68**/100
 
 - [Présgép beállító](https://haszno.com/hu/allasok/kulso/629836) – Hungary · **68**
 
+## Elevenlabs (1)
+
+Haszno Score: **82**/100
+
+- [Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/757455) – Hungary · remote · **82** · 🆕
+
 ## Emerson (1)
 
 Haszno Score: **69**/100
@@ -844,7 +856,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **78**/100
 
-- [Éttermi kisegítő](https://haszno.com/hu/allasok/kulso/750249) – Hungary · **78** · 🆕
+- [Éttermi kisegítő](https://haszno.com/hu/allasok/kulso/750249) – Hungary · **78**
 
 ## Eurofins (3)
 
@@ -1942,10 +1954,13 @@ Haszno Score: **65**/100
 
 - [Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/619590) – Hungary · **65**
 
-## n8n (2)
+## n8n (5)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [GTM Strategy &amp; Operations Manager, EMEA](https://haszno.com/hu/allasok/kulso/758024) – Hungary · remote · **78** · 🆕
+- [GTM Strategy &amp; Operations Manager, Post-Sales](https://haszno.com/hu/allasok/kulso/758023) – Hungary · remote · **78** · 🆕
+- [Senior Customer Success Manager - French speaking (Remote)](https://haszno.com/hu/allasok/kulso/758022) – Hungary · remote · **80** · 🆕
 - [Head of Product Marketing (Remote Europe)](https://haszno.com/hu/allasok/kulso/703481) – Hungary · remote · **78**
 - [Head of Product Design](https://haszno.com/hu/allasok/kulso/610152) – Hungary · remote · **73**
 
@@ -2139,9 +2154,9 @@ Haszno Score: **70**/100
 
 ## Poland and Central-Eastern Europe (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Mobile QA Manual (Budapest)](https://haszno.com/hu/allasok/kulso/583632) – Hungary · **73**
+- [Mobile QA Manual (Budapest)](https://haszno.com/hu/allasok/kulso/583632) – Hungary · **75**
 
 ## Pont Systems Zrt. (2)
 
@@ -2254,11 +2269,10 @@ Haszno Score: **81**/100
 
 - [.NET Developer](https://haszno.com/hu/allasok/kulso/437030) – Hungary · remote · **81**
 
-## PSI CRO (2)
+## PSI CRO (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Central Monitoring Manager](https://haszno.com/hu/allasok/kulso/2635) – Hungary · remote · **70**
 - [Medical Monitor (Oncology)](https://haszno.com/hu/allasok/kulso/1977) – Hungary · remote · **74**
 
 ## Qualysoft (2)
@@ -2800,6 +2814,12 @@ Haszno Score: **67**/100
 
 - [Lakkozási Technológiai Mérnök](https://haszno.com/hu/allasok/kulso/524048) – Hungary · **67**
 
+## Trimble (1)
+
+Haszno Score: **75**/100
+
+- [Software Engineer (JavaScript, Node.js)](https://haszno.com/hu/allasok/kulso/757677) – Hungary, Portugal, Spain · **75** · 🆕
+
 ## TSMG (4)
 
 Haszno Score: **77**/100
@@ -2941,10 +2961,10 @@ Haszno Score: **68**/100
 
 ## Volga Partners (4)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [AI Evaluator - Musicians, Singers &amp; Music Students (0-3 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/658080) – Hungary · remote · **78**
-- [Spanish (Spain) \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/658077) – Hungary · remote · **76**
+- [AI Evaluator - Musicians, Singers &amp; Music Students (0-3 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/658080) – Hungary · remote · **73**
+- [Spanish (Spain) \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/658077) – Hungary · remote · **71**
 - [Spanish (Spain) \| Labor &amp; Payroll HR Compliance Specialist (SME) - AI Evalutor](https://haszno.com/hu/allasok/kulso/525809) – Hungary · remote · **80**
 - [Freelance Transcriptionist \| Hungarian Language (Task-Based)](https://haszno.com/hu/allasok/kulso/309313) – Hungary · remote · **79**
 
@@ -3048,7 +3068,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **80**/100
 
-- [OT Compliance Engineer (GxP), Hungary](https://haszno.com/hu/allasok/kulso/199334) – Hungary · remote · **84**
+- [OT Compliance Engineer (GxP), Hungary](https://haszno.com/hu/allasok/kulso/199334) – Hungary · remote · **80**
 - [Redwood RunMyFinance Solution Designer, Hungary](https://haszno.com/hu/allasok/kulso/173907) – Hungary · remote · **82**
 - [Redwood Automation Solution Designer (RunMyJobs / SAP BPA), SAP Finance Close, H](https://haszno.com/hu/allasok/kulso/26675) – Hungary · remote · **80**
 - [Redwood Automation Engineer (RunMyJobs / SAP BPA), SAP Finance, Hungary](https://haszno.com/hu/allasok/kulso/20665) – Hungary · remote · **80**

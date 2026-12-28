@@ -174,9 +174,9 @@ Haszno Score: **76**/100
 
 ## Darwin Recruitment (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [MES/Ignition (Polish) - Hungary](https://haszno.com/hu/allasok/kulso/658074) – Budapest · remote · **78**
+- [MES/Ignition (Polish) - Hungary](https://haszno.com/hu/allasok/kulso/658074) – Budapest · remote · **73**
 
 ## Debreceni Tankerületi Központ (1)
 

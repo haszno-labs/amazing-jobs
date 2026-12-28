@@ -1,13 +1,14 @@
 # Italy – Olaszország
 
-4,192 open jobs · 1,091 companies · Haszno Score 68/100 · 🆕 1 new in 24 h
+4,193 open jobs · 1,092 companies · Haszno Score 68/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/757781) – Equixly – Italy · **73** · 🆕
 - [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – LeTueLezioni – Italy · **77** · 🆕
 
 ## AB Lavoro (12)
@@ -2349,6 +2350,12 @@ Haszno Score: **67**/100
 - [CAPOTURNO PRESSE Settore ceramico](https://haszno.com/hu/allasok/kulso/566041) – Castellarano (RE) · **72**
 - [ADDETTOA REPARTO SMALTERIA](https://haszno.com/hu/allasok/kulso/565759) – Sassuolo (MO) · **62**
 
+## Equixly (1)
+
+Haszno Score: **73**/100
+
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/757781) – Italy · **73** · 🆕
+
 ## Etjca SpA Alessandria (2)
 
 Haszno Score: **62**/100
@@ -2942,9 +2949,9 @@ Haszno Score: **69**/100
 
 ## Gi Group SpA Filiale di Bologna Masini (4)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
-- [LAUREATO LAUREATA IN ECONOMIA OTTIMO EXCEL](https://haszno.com/hu/allasok/kulso/658169) – provincia di Bologna · **64**
+- [LAUREATO LAUREATA IN ECONOMIA OTTIMO EXCEL](https://haszno.com/hu/allasok/kulso/658169) – provincia di Bologna · **59**
 - [Posizione C - Modellistica Qualità dell'Aria](https://haszno.com/hu/allasok/kulso/565524) – provincia di Bologna · **67**
 - [MANUTENTORI ELETTROMECCANICI](https://haszno.com/hu/allasok/kulso/557262) – provincia di Bologna · **62**
 - [Addetti/e cassa, scaffali e reparti](https://haszno.com/hu/allasok/kulso/547252) – provincia di Bologna · **72**

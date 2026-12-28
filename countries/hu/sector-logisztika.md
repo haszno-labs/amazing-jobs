@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-353 open jobs · 227 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+353 open jobs · 227 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Logisztikai operátor I.](https://haszno.com/hu/allasok/kulso/750212) – Magyar Posta Zrt. – Ecser · **85** · 🆕
 - [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Tanci Szolgáltató és Kereskedelmi Kft. – Szeged · **81** · 🆕
@@ -15,7 +15,6 @@
 - [Senior Production Planner](https://haszno.com/hu/allasok/kulso/741122) – Filtrona Filters Kft. – Szigetszentmiklós · **83** · 🆕
 - [Targoncavezető-raktáros](https://haszno.com/hu/allasok/kulso/741085) – Prohuman Zrt. – Érd · **88** · 🆕
 - [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/741086) – Ibv Hungaria Kft. – Kiskunfélegyháza · **78** · 🆕
-- [Beszerzési szakértő](https://haszno.com/hu/allasok/kulso/741090) – Mvm Matra Energia Zrt. – Visonta · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -531,10 +530,10 @@ Haszno Score: **78**/100
 
 ## Givaudan (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Makó · **78**
-- [IM&amp;S R&amp;F Operational Buyer (German-Speaking)](https://haszno.com/hu/allasok/kulso/658072) – Budapest · **74**
+- [IM&amp;S R&amp;F Operational Buyer (German-Speaking)](https://haszno.com/hu/allasok/kulso/658072) – Budapest · **69**
 
 ## Global Meat Kft. (1)
 
@@ -734,9 +733,9 @@ Haszno Score: **70**/100
 
 ## JYSK (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [RAKTÁRI DOLGOZÓ 2026.12.22](https://haszno.com/hu/allasok/kulso/652384) – Ecser · **72**
+- [RAKTÁRI DOLGOZÓ 2026.12.22](https://haszno.com/hu/allasok/kulso/652384) – Ecser · **67**
 - [RAKTÁRI DOLGOZÓ 2026.12.22](https://haszno.com/hu/allasok/kulso/614849) – Ecser · **72**
 
 ## Keri Pharma Hungary Kft. (1)
@@ -1040,7 +1039,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **78**/100
 
-- [Beszerzési szakértő](https://haszno.com/hu/allasok/kulso/741090) – Visonta · **78** · 🆕
+- [Beszerzési szakértő](https://haszno.com/hu/allasok/kulso/741090) – Visonta · **78**
 
 ## Ni Hungary Kft. (1)
 

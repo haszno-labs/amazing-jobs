@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-103 open jobs · 64 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+102 open jobs · 63 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -44,9 +44,9 @@ Haszno Score: **76**/100
 
 ## Anton Paar USA (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Technical Sales Specialist](https://haszno.com/hu/allasok/kulso/657425) – Australia · **70**
+- [Technical Sales Specialist](https://haszno.com/hu/allasok/kulso/657425) – Australia · **65**
 
 ## Armada (3)
 
@@ -128,12 +128,6 @@ Haszno Score: **78**/100
 
 - [Implementation Specialist, Professional Services](https://haszno.com/hu/allasok/kulso/756657) – Australia · remote · **78** · 🆕
 
-## Crowdstrike (1)
-
-Haszno Score: **70**/100
-
-- [Associate Resource Coordinator, JAPAC (Remote, AUS)](https://haszno.com/hu/allasok/kulso/504916) – Australia · **70**
-
 ## Datacom (3)
 
 Haszno Score: **72**/100
@@ -194,9 +188,9 @@ Haszno Score: **78**/100
 
 ## Grondia (CampOne GmbH) (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Australia · **81**
+- [Sales Executive, Holiday Park Software (freelance, commission, remote)](https://haszno.com/hu/allasok/kulso/657382) – Australia · **76**
 
 ## Halter (8)
 

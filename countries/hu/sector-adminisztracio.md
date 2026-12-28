@@ -1,13 +1,14 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-341 open jobs · 240 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+342 open jobs · 241 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/750333) – Civil Rendszertechnika Kft. – Budapest · **83** · 🆕
 - [HR Operations Analyst](https://haszno.com/hu/allasok/kulso/750152) – Msci Kft. – Hungary · **77** · 🆕
+- [HR projekt koordinátor](https://haszno.com/hu/allasok/kulso/758015) – Budapesti Gazdasági Egyetem – Budapest · **85** · 🆕
 - [Adminisztratív asszisztens](https://haszno.com/hu/allasok/kulso/755394) – Mind-Diák Iskolaszövetkezet – Budapest VI. · **79** · 🆕
 - [Munkaügyi ügyintéző](https://haszno.com/hu/allasok/kulso/754786) – Bischitz Johanna – Budapest · **77** · 🆕
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/753832) – Mind-Diák Iskolaszövetkezet – Békéscsaba · **84** · 🆕
@@ -15,8 +16,6 @@
 - [Műemlékfelügyelő](https://haszno.com/hu/allasok/kulso/750308) – Budapest Fovaros Kormanyhivatala – Budapest · **85** · 🆕
 - [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Sanofi – Miskolc · **80** · 🆕
 - [Vámügyintéző](https://haszno.com/hu/allasok/kulso/741088) – Pepco Hungary Kft. – Gyál · **88** · 🆕
-- [Titkárságvezető](https://haszno.com/hu/allasok/kulso/741061) – Waberer S International Nyrt. – Budapest · **78** · 🆕
-- [Adminisztrátor](https://haszno.com/hu/allasok/kulso/741062) – Duna Aszfalt Zrt. – Tiszakecske · **83** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -236,6 +235,12 @@ Haszno Score: **85**/100
 
 - [adóügyi ügyintéző](https://haszno.com/hu/allasok/kulso/754804) – Budapest · **85**
 
+## Budapesti Gazdasági Egyetem (1)
+
+Haszno Score: **85**/100
+
+- [HR projekt koordinátor](https://haszno.com/hu/allasok/kulso/758015) – Budapest · **85** · 🆕
+
 ## Budapesti Peterfy Sandor Utcai Kórház Rendelointezet (1)
 
 Haszno Score: **78**/100
@@ -386,7 +391,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Adminisztrátor](https://haszno.com/hu/allasok/kulso/741062) – Tiszakecske · **83** · 🆕
+- [Adminisztrátor](https://haszno.com/hu/allasok/kulso/741062) – Tiszakecske · **83**
 
 ## Eaton (1)
 
@@ -1478,7 +1483,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Titkárságvezető](https://haszno.com/hu/allasok/kulso/741061) – Budapest · **78** · 🆕
+- [Titkárságvezető](https://haszno.com/hu/allasok/kulso/741061) – Budapest · **78**
 
 ## WHC Diák Iskolaszövetkezet (1)
 

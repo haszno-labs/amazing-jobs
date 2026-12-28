@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-32 open jobs · 22 companies · Haszno Score 72/100
+31 open jobs · 22 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -114,12 +114,11 @@ Haszno Score: **71**/100
 
 - [Senior AI Agent Engineer](https://haszno.com/hu/allasok/kulso/696518) – Lviv, Ukraine · **71**
 
-## Sigma Software (2)
+## Sigma Software (1)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **72**
-- [Forward Deployed Engineer (Data &amp; AI)](https://haszno.com/hu/allasok/kulso/504787) – Ukraine · **70**
 
 ## Tieto (2)
 

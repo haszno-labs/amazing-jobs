@@ -1182,10 +1182,10 @@ Haszno Score: **65**/100
 
 ## Jimmy Technologies (2)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Czechia · **75**
-- [Senior GenAI Engineer](https://haszno.com/hu/allasok/kulso/569211) – Czechia · **68**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/680125) – Czechia · **78**
+- [Senior GenAI Engineer](https://haszno.com/hu/allasok/kulso/569211) – Czechia · **71**
 
 ## Jindřich Rejthar velkoobchod s.r.o. (3)
 

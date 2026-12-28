@@ -1,18 +1,18 @@
 # Slovakia – Szlovákia
 
-10,457 open jobs · 3,604 companies · Haszno Score 73/100 · 🆕 147 new in 24 h
+10,447 open jobs · 3,599 companies · Haszno Score 73/100 · 🆕 147 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,297)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,298)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,481 | 39 |
-| [Košice](sk/city-kosice.md) | 524 | 7 |
+| [Bratislava](sk/city-bratislava.md) | 2,480 | 39 |
+| [Košice](sk/city-kosice.md) | 523 | 7 |
 | [Nitra](sk/city-nitra.md) | 364 | 11 |
 | [Trnava](sk/city-trnava.md) | 274 | 2 |
 | [Žilina](sk/city-zilina.md) | 260 | 3 |
@@ -38,7 +38,7 @@
 | [Liptovský Mikuláš](sk/city-liptovsky-mikulas.md) | 75 | 1 |
 | [Martin](sk/city-martin.md) | 73 | 4 |
 | [Trnavský kraj](sk/city-trnavsky-kraj.md) | 72 |  |
-| [Malacky](sk/city-malacky.md) | 66 |  |
+| [Malacky](sk/city-malacky.md) | 65 |  |
 | [Žilinský kraj](sk/city-zilinsky-kraj.md) | 65 | 2 |
 | [Nové Zámky](sk/city-nove-zamky.md) | 60 | 2 |
 | [Sereď](sk/city-sered.md) | 58 | 1 |
@@ -105,7 +105,7 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,653 | 25 |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 388 | 6 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 381 | 6 |
 
 ## By sector – Szakterület szerint
 
@@ -113,18 +113,18 @@
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 364 | 7 |
 | [Other – Egyéb](sk/sector-egyeb.md) | 4,604 | 66 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,080 | 14 |
-| [Marketing](sk/sector-marketing.md) | 856 | 11 |
-| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 724 | 8 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,079 | 14 |
+| [Marketing](sk/sector-marketing.md) | 855 | 11 |
+| [Engineering – Mérnöki munka](sk/sector-mernok.md) | 723 | 8 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 540 | 10 |
-| [IT](sk/sector-it.md) | 535 | 9 |
+| [IT](sk/sector-it.md) | 533 | 9 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 480 | 12 |
-| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 467 | 6 |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 290 | 1 |
-| [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 243 | 1 |
+| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 466 | 6 |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 289 | 1 |
+| [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 242 | 1 |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 144 | 2 |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 128 | 5 |
-| [Construction – Építőipar](sk/sector-epitoipar.md) | 114 |  |
+| [Construction – Építőipar](sk/sector-epitoipar.md) | 112 |  |
 | [AI – MI](sk/sector-ai.md) | 59 |  |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 46 |  |
 | [Translation – Fordítás](sk/sector-forditas.md) | 37 | 1 |

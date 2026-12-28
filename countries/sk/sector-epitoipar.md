@@ -1,6 +1,6 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-114 open jobs · 90 companies · Haszno Score 74/100
+112 open jobs · 88 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -332,12 +332,6 @@ Haszno Score: **67**/100
 
 - [Servisný technik, MOUNTFIELD - Košice; mzda1600 Eur (Ref. č.\: 2001566582)](https://haszno.com/hu/allasok/kulso/574637) – Košice · **67**
 
-## Mubea (1)
-
-Haszno Score: **53**/100
-
-- [Elektroúdržbár](https://haszno.com/hu/allasok/kulso/504564) – Slovakia · **53**
-
 ## Muehlbauer Technologies s.r.o. (1)
 
 Haszno Score: **72**/100
@@ -373,12 +367,6 @@ Haszno Score: **79**/100
 Haszno Score: **72**/100
 
 - [AI Business Architect (m/ž)](https://haszno.com/hu/allasok/kulso/545797) – Bratislava · **72**
-
-## Otis Elevator Co. (1)
-
-Haszno Score: **53**/100
-
-- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **53**
 
 ## Persona Grata HR s.r.o. (1)
 

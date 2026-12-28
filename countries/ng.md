@@ -1,6 +1,6 @@
 # Nigeria – Nigéria
 
-4 open jobs · 4 companies · Haszno Score 72/100
+4 open jobs · 4 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **77**/100
 
 ## Moniepoint (1)
 
-Haszno Score: **68**/100
+Haszno Score: **72**/100
 
-- [Finance Intern](https://haszno.com/hu/allasok/kulso/631220) – Nigeria · **68**
+- [Finance Intern](https://haszno.com/hu/allasok/kulso/631220) – Nigeria · **72**
 
 ## Oakheed (1)
 

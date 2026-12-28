@@ -1,14 +1,13 @@
 # Pécs · Hungary – Magyarország
 
-45 open jobs · 33 companies · Haszno Score 80/100 · 🆕 3 new in 24 h
+46 open jobs · 34 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/754771) – Concentrix – Pécs · remote · **80** · 🆕
 - [Ügyfélszolgálati operátor (m/w/d) - német nyelvű B2B ügyfélszolgálat (Sales)](https://haszno.com/hu/allasok/kulso/745767) – Concentrix – Pécs · **84** · 🆕
-- [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Unicredit Bank Zrt. – Pécs · **85** · 🆕
 
 ## Aprocikk Kft. (1)
 
@@ -96,6 +95,12 @@ Haszno Score: **78**/100
 Haszno Score: **65**/100
 
 - [Konstruktőr](https://haszno.com/hu/allasok/kulso/532519) – Pécs · **65**
+
+## Körber Campus Pécs (1)
+
+Haszno Score: **77**/100
+
+- [Konstruktőr](https://haszno.com/hu/allasok/kulso/757451) – Pécs · **77**
 
 ## Lpp Hungary Kft. (1)
 
@@ -212,7 +217,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Pécs · **85** · 🆕
+- [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Pécs · **85**
 
 ## Veolia (1)
 

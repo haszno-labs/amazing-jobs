@@ -1,26 +1,19 @@
 # Argentina – Argentína
 
-67 open jobs · 48 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+66 open jobs · 47 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Commercial Manager (EPP)](https://haszno.com/hu/allasok/kulso/752224) – Veolia – Argentina · **77** · 🆕
 - [Reserving &amp; Capital Analyst](https://haszno.com/hu/allasok/kulso/752268) – Relm Insurance – Argentina · **70** · 🆕
-- [Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS](https://haszno.com/hu/allasok/kulso/742937) – Grupo Ceta – Argentina · **73** · 🆕
 
 ## Acclaro (1)
 
 Haszno Score: **65**/100
 
 - [Senior Contract Manager](https://haszno.com/hu/allasok/kulso/513274) – Argentina · **65**
-
-## Agentify (1)
-
-Haszno Score: **68**/100
-
-- [Agente de Ventas en Español - Argentina - Virtual](https://haszno.com/hu/allasok/kulso/504924) – Argentina · **68**
 
 ## Allata (1)
 
@@ -111,7 +104,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **73**/100
 
-- [Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS](https://haszno.com/hu/allasok/kulso/742937) – Argentina · **73** · 🆕
+- [Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS](https://haszno.com/hu/allasok/kulso/742937) – Argentina · **73**
 - [Generalista RRHH guardia / Tucumán](https://haszno.com/hu/allasok/kulso/738488) – Argentina · **73**
 
 ## Grupo Pose (1)
@@ -154,7 +147,7 @@ Haszno Score: **73**/100
 
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Argentina · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Argentina · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/593051) – Argentina · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/551563) – Argentina · **70**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551521) – Argentina · **70**
 
@@ -255,11 +248,11 @@ Haszno Score: **81**/100
 
 ## Sweetcarolinatravels (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Remote Travel Consultant](https://haszno.com/hu/allasok/kulso/671037) – Argentina · **75**
 - [Escape Planner](https://haszno.com/hu/allasok/kulso/662003) – Argentina · **75**
-- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **75**
+- [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/657511) – Argentina · **70**
 
 ## Teleperformance (1)
 

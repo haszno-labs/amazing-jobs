@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-467 open jobs · 272 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+466 open jobs · 272 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1616,12 +1616,11 @@ Haszno Score: **75**/100
 
 - [Operátor/ka tlakovania a čistenia nádrží](https://haszno.com/hu/allasok/kulso/591022) – Kpt. Nálepku 2, Lipany · **75**
 
-## TESCO STORES SR, a.s. (2)
+## TESCO STORES SR, a.s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
 - [Pekár/ka pre Tesco Malacky (Ref. č.\: 4025)](https://haszno.com/hu/allasok/kulso/557515) – Malacky · **72**
-- [PEKÁR/KA pre Tesco Malacky](https://haszno.com/hu/allasok/kulso/504570) – Malacky · **58**
 
 ## TESEC, s.r.o. (1)
 
