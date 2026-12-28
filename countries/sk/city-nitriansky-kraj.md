@@ -1,11 +1,16 @@
 # Nitriansky kraj · Slovakia – Szlovákia
 
-140 open jobs · 93 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+144 open jobs · 93 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Koordinátor/ka výroby (m/ž)](https://haszno.com/hu/allasok/kulso/756878) – Manuvia, a. s. – Nitriansky kraj · **78** · 🆕
+- [Nastavovanie lisov (M/Ž)](https://haszno.com/hu/allasok/kulso/756876) – Manuvia, a. s. – Nitriansky kraj · **76** · 🆕
+- [Špecialista/tka pre ISO manažment a certifikácie NR](https://haszno.com/hu/allasok/kulso/756874) – Manuvia, a. s. – Nitriansky kraj · **76** · 🆕
+- [3D merací Technik/Technička, Topoľčany](https://haszno.com/hu/allasok/kulso/756868) – Manuvia, a. s. – Nitriansky kraj · **78** · 🆕
+- [Nastavovač/ka vstrekovacích lisov, Nitra](https://haszno.com/hu/allasok/kulso/756866) – Manuvia, a. s. – Nitriansky kraj · **74** · 🆕
 - [Obchodný zástupca, predajca služieb (m/ž) stavebná mechanizácia, zemné, búracie a výkopové práce, autodoprava a recyklácia stavebných odpadov](https://haszno.com/hu/allasok/kulso/752478) – BRV - búranie, recyklovanie, výkopy s. r. o. – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **71** · 🆕
 
 ## AGRO TEAM, s.r.o. (1)
@@ -371,16 +376,20 @@ Haszno Score: **79**/100
 - [Obchodný zástupca/kyňa s maďarským jazykom (Nitriansky kraj)](https://haszno.com/hu/allasok/kulso/547124) – Nitriansky kraj · **82**
 - [Inžinier/Inžinierka zavádzania výrobných technológií (FAT/SAT)](https://haszno.com/hu/allasok/kulso/546378) – Nitriansky kraj · **84**
 
-## Manuvia, a. s. (6)
+## Manuvia, a. s. (10)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [Koordinátor/ka výroby (m/ž)](https://haszno.com/hu/allasok/kulso/756878) – Nitriansky kraj · **78** · 🆕
+- [Nastavovanie lisov (M/Ž)](https://haszno.com/hu/allasok/kulso/756876) – Nitriansky kraj · **76** · 🆕
+- [Špecialista/tka pre ISO manažment a certifikácie NR](https://haszno.com/hu/allasok/kulso/756874) – Nitriansky kraj · **76** · 🆕
+- [3D merací Technik/Technička, Topoľčany](https://haszno.com/hu/allasok/kulso/756868) – Nitriansky kraj · **78** · 🆕
+- [Nastavovač/ka vstrekovacích lisov, Nitra](https://haszno.com/hu/allasok/kulso/756866) – Nitriansky kraj · **74** · 🆕
 - [Pracuj na 1 zmenu ako operátor/ka výroby v Topoľčanoch. Mzda až 1320€](https://haszno.com/hu/allasok/kulso/585493) – Nitriansky kraj · **71**
 - [Revízny technik zdvíhacích zariadení (m/ž), región Nitra](https://haszno.com/hu/allasok/kulso/545780) – Nitriansky kraj · **64**
 - [CNC obrábač/ka kovov, Vráble](https://haszno.com/hu/allasok/kulso/545388) – Nitriansky kraj · **71**
 - [Procesný inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/545387) – Nitriansky kraj · **73**
 - [Elektromechanik (m/ž), Zlaté Moravce](https://haszno.com/hu/allasok/kulso/545062) – Nitriansky kraj · **73**
-- [Nastavovanie lisov (M/Ž)](https://haszno.com/hu/allasok/kulso/544837) – Nitriansky kraj · **74**
 
 ## MAPEI SK, s.r.o. (1)
 

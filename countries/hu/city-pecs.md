@@ -36,15 +36,15 @@ Haszno Score: **73**/100
 
 ## Concentrix (7)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/754771) – Pécs · remote · **80** · 🆕
 - [Kundenberater (m/w/d) Pécs - DEUTSCH](https://haszno.com/hu/allasok/kulso/754766) – Pécs · **80**
 - [Ügyfélszolgálati operátor (m/w/d) - német nyelvű B2B ügyfélszolgálat (Sales)](https://haszno.com/hu/allasok/kulso/745767) – Pécs · **84** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/734137) – Pécs · **84**
 - [Német nyelvű ügyfélszolgálati munkatárs (m/w/d) - PÉCS](https://haszno.com/hu/allasok/kulso/734132) – Pécs · **84**
-- [Ügyféltanácsadó (m/w/d) app support területén német nyelvtudással - hibrid](https://haszno.com/hu/allasok/kulso/593759) – Pécs · **82**
-- [1st Level Helpdesk munkatárs (német) - E-Health szoftver](https://haszno.com/hu/allasok/kulso/593753) – Pécs · **82**
+- [Ügyféltanácsadó (m/w/d) app support területén német nyelvtudással - hibrid](https://haszno.com/hu/allasok/kulso/593759) – Pécs · **77**
+- [1st Level Helpdesk munkatárs (német) - E-Health szoftver](https://haszno.com/hu/allasok/kulso/593753) – Pécs · **77**
 
 ## Decathlon (3)
 

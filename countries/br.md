@@ -277,10 +277,10 @@ Haszno Score: **65**/100
 
 ## CI&amp;T (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [\[Job - 33125\] Software Architect, Brazil](https://haszno.com/hu/allasok/kulso/609472) – Brazil · **68**
-- [\[Job-32979\] Senior .NET Developer](https://haszno.com/hu/allasok/kulso/582803) – Brazil · **68**
+- [\[Job-32979\] Senior .NET Developer](https://haszno.com/hu/allasok/kulso/582803) – Brazil · **66**
 
 ## Cloud People (1)
 

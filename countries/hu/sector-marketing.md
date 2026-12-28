@@ -1,15 +1,14 @@
 # Marketing · Hungary – Magyarország
 
-169 open jobs · 108 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+169 open jobs · 108 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Kommunikációs specialista (f/m/div)](https://haszno.com/hu/allasok/kulso/750179) – Infineon Technologies Bipolaris Kft. – Cegléd · **78** · 🆕
 - [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – DEPT® – Budapest · **82** · 🆕
 - [Kommunikációs fókuszú projektmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/741039) – Nemzeti Media és Hirkozlesi Hatosag – Budapest · **83** · 🆕
-- [Rendezvény-értékesítő partner – Prémium privát és céges rendezvények](https://haszno.com/hu/allasok/kulso/750250) – Rich Mind Universe Kft. – Budapest · **78** · 🆕
 
 ## ADAMA Ltd. (1)
 
@@ -25,9 +24,9 @@ Haszno Score: **78**/100
 
 ## Alveola Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Marketing manager - Brand &amp; digital](https://haszno.com/hu/allasok/kulso/200326) – Budapest · **70**
+- [Marketing manager - Brand &amp; digital](https://haszno.com/hu/allasok/kulso/200326) – Budapest · **66**
 
 ## Arteus Invest Zrt. (1)
 
@@ -62,10 +61,10 @@ Haszno Score: **70**/100
 
 ## BioTech Usa Kft (2)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Social Media Manager](https://haszno.com/hu/allasok/kulso/601361) – Hungary · **73**
-- [Social Media Manager](https://haszno.com/hu/allasok/kulso/585204) – Budapest · **84**
+- [Social Media Manager](https://haszno.com/hu/allasok/kulso/601361) – Hungary · **71**
+- [Social Media Manager](https://haszno.com/hu/allasok/kulso/585204) – Budapest · **79**
 
 ## Bosch (3)
 
@@ -144,7 +143,7 @@ Haszno Score: **85**/100
 - [Social Content Creative](https://haszno.com/hu/allasok/kulso/747376) – Budapest · **80**
 - [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – Budapest · **82** · 🆕
 - [Senior PPC (Paid Search) Consultant](https://haszno.com/hu/allasok/kulso/688962) – Budapest · **88**
-- [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/657112) – Budapest · **80**
+- [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/657112) – Budapest · **75**
 - [UX Designer (mid-level)](https://haszno.com/hu/allasok/kulso/603000) – Zagreb, Budapest, Split · **86**
 - [UI Designer](https://haszno.com/hu/allasok/kulso/602999) – Budapest · **88**
 - [UI Designer](https://haszno.com/hu/allasok/kulso/602998) – Budapest · **95**
@@ -222,11 +221,11 @@ Haszno Score: **88**/100
 
 ## Four Seasons (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/644091) – Budapest · **76**
 - [Social Media Executive](https://haszno.com/hu/allasok/kulso/644081) – Budapest · **76**
-- [Social Media Executive](https://haszno.com/hu/allasok/kulso/633723) – Budapest · **76**
+- [Social Media Executive](https://haszno.com/hu/allasok/kulso/633723) – Budapest · **71**
 - [PR &amp; Marketing Coordinator](https://haszno.com/hu/allasok/kulso/633722) – Budapest · **71**
 
 ## Fundamenta Lakaskassza Zrt. (1)
@@ -557,9 +556,9 @@ Haszno Score: **63**/100
 
 ## Pharma Print Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Nyomógép mester](https://haszno.com/hu/allasok/kulso/601363) – Debrecen · **78**
+- [Nyomógép mester](https://haszno.com/hu/allasok/kulso/601363) – Debrecen · **76**
 
 ## Porsche Hungaria Kereskedelmi Kft. (1)
 
@@ -590,7 +589,7 @@ Haszno Score: **87**/100
 
 Haszno Score: **78**/100
 
-- [Rendezvény-értékesítő partner – Prémium privát és céges rendezvények](https://haszno.com/hu/allasok/kulso/750250) – Budapest · **78** · 🆕
+- [Rendezvény-értékesítő partner – Prémium privát és céges rendezvények](https://haszno.com/hu/allasok/kulso/750250) – Budapest · **78**
 
 ## Richter Gedeon Nyrt. (1)
 
@@ -698,9 +697,9 @@ Haszno Score: **70**/100
 
 ## WP Media (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Copywriter](https://haszno.com/hu/allasok/kulso/657113) – Budapest · remote · **75**
+- [Copywriter](https://haszno.com/hu/allasok/kulso/657113) – Budapest · remote · **70**
 
 ## Xeropan (1)
 

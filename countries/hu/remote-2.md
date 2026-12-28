@@ -1,51 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,524 open jobs · 1,263 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+3,511 open jobs · 1,260 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## The Global Talent Co. (2)
-
-Haszno Score: **72**/100
-
-- [German-Speaking Telesales Agent](https://haszno.com/hu/allasok/kulso/454871) – Hungary, Romania, Türkiye · remote · **76**
-- [German-Speaking Customer Service Agent](https://haszno.com/hu/allasok/kulso/399305) – remote · **68**
-
-## The Guestbook (1)
-
-Haszno Score: **71**/100
-
-- [Regional Development Manager, EMEA (Consultant)](https://haszno.com/hu/allasok/kulso/111701) – remote · **71**
-
-## The OE Agency (1)
-
-Haszno Score: **70**/100
-
-- [Marketing &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/442768) – remote · **70**
-
-## The Platform Group AG (1)
-
-Haszno Score: **76**/100
-
-- [Senior SEA Manager(in)](https://haszno.com/hu/allasok/kulso/403578) – remote · **76**
-
-## The Really Great Teacher Company (3)
-
-Haszno Score: **70**/100
-
-- [Online Swedish Teacher (Remote, Freelance)](https://haszno.com/hu/allasok/kulso/392024) – remote · **71**
-- [Online Finnish Teacher (Remote, Freelance)](https://haszno.com/hu/allasok/kulso/391982) – remote · **69**
-- [Online Dutch Teacher (Remote, Freelance)](https://haszno.com/hu/allasok/kulso/283344) – remote · **71**
-
-## The Shelf (1)
-
-Haszno Score: **71**/100
-
-- [Account Manager (EU)](https://haszno.com/hu/allasok/kulso/1956) – remote · **71**
 
 ## The Studio (4)
 
@@ -170,7 +131,7 @@ Haszno Score: **76**/100
 - [Linguist](https://haszno.com/hu/allasok/kulso/248843) – remote · **71**
 - [Digital Analytics Engineer](https://haszno.com/hu/allasok/kulso/243325) – remote · **76**
 - [TransPerfect \| Exciting Remote Game Linguist Opportunity \| ZHCN&gt;EN Game](https://haszno.com/hu/allasok/kulso/243183) – remote · **78**
-- [Freelance English into Mongolian - Technical Marketing](https://haszno.com/hu/allasok/kulso/198037) – remote · **78**
+- [Freelance English into Mongolian - Technical Marketing](https://haszno.com/hu/allasok/kulso/198037) – remote · **74**
 - [Search Marketing Specialist](https://haszno.com/hu/allasok/kulso/7195) – remote · **74**
 - [Freelance Traditional Chinese (Taiwan) into English Investment Banking Translato](https://haszno.com/hu/allasok/kulso/1991) – remote · **72**
 - [Freelance English into Traditional Chinese (Taiwan) Investment Banking Translato](https://haszno.com/hu/allasok/kulso/1981) – remote · **72**
@@ -254,15 +215,14 @@ Haszno Score: **74**/100
 
 - [Outbound Sales Development Representative USA](https://haszno.com/hu/allasok/kulso/696536) – remote · **74**
 
-## TRM Labs (5)
+## TRM Labs (4)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
 - [Solutions Architect, Onchain Compliance - EMEA](https://haszno.com/hu/allasok/kulso/695978) – remote · **84**
 - [Instructional Designer, OSINT Training – TRM Academy](https://haszno.com/hu/allasok/kulso/620783) – remote · **76**
 - [Business Development Executive, Financial Institutions (EMEA)](https://haszno.com/hu/allasok/kulso/422478) – remote · **70**
 - [Blockchain Intelligence Analyst, Transnational Crime Organizations](https://haszno.com/hu/allasok/kulso/405602) – remote · **66**
-- [Customer Success Manager, Public Sector (German Speaking)](https://haszno.com/hu/allasok/kulso/392964) – remote · **61**
 
 ## TrueCommerce (1)
 
@@ -455,12 +415,12 @@ Haszno Score: **75**/100
 
 ## Valkental (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Video Editor (Cutter) - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/266744) – remote · **71**
 - [Junior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264924) – remote · **71**
 - [Senior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264409) – remote · **71**
-- [Performance Marketing Manager - Meta Ads / Senior Media Buyer (m/w/d)](https://haszno.com/hu/allasok/kulso/198036) – remote · **71**
+- [Performance Marketing Manager - Meta Ads / Senior Media Buyer (m/w/d)](https://haszno.com/hu/allasok/kulso/198036) – remote · **67**
 
 ## Valsoft Corporation (4)
 
@@ -926,12 +886,6 @@ Haszno Score: **77**/100
 Haszno Score: **85**/100
 
 - [Swedish AI Data Rater](https://haszno.com/hu/allasok/kulso/511095) – remote · **85**
-
-## Welyk (1)
-
-Haszno Score: **57**/100
-
-- [AI Product Manager \| Stealth Startup (Health)](https://haszno.com/hu/allasok/kulso/171133) – remote · **57**
 
 ## WeRobot - Beyond digital (2)
 

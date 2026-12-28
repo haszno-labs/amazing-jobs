@@ -334,9 +334,9 @@ Haszno Score: **67**/100
 
 ## Mubea (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Elektroúdržbár](https://haszno.com/hu/allasok/kulso/504564) – Slovakia · **58**
+- [Elektroúdržbár](https://haszno.com/hu/allasok/kulso/504564) – Slovakia · **53**
 
 ## Muehlbauer Technologies s.r.o. (1)
 
@@ -376,9 +376,9 @@ Haszno Score: **72**/100
 
 ## Otis Elevator Co. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **58**
+- [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **53**
 
 ## Persona Grata HR s.r.o. (1)
 

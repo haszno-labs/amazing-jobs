@@ -1,11 +1,13 @@
 # Martin · Slovakia – Szlovákia
 
-71 open jobs · 56 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+73 open jobs · 58 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Staň sa súčasťou tímu herne ako stály dohľad](https://haszno.com/hu/allasok/kulso/756913) – EUROGOLD, s.r.o. – Eurogold, Obchodné centrum Turiec, Záturčie, Martin · **75** · 🆕
+- [Účtovník/ účtovníčka](https://haszno.com/hu/allasok/kulso/756894) – Ing. Carlos Díaz - EXPORT IMPORT – Martin · **62** · 🆕
 - [Elektrošpecialista/tka pre NAY (Martin, OC Turiec)](https://haszno.com/hu/allasok/kulso/755469) – NAY a.s. – Obchodné centrum Turiec 4, Martin · **86** · 🆕
 - [Hľadáme posily na triedenie odpadu vo výrobnej firme \| Martin](https://haszno.com/hu/allasok/kulso/753857) – PROPLUSCO spol. s r. o. – Martin · **78** · 🆕
 
@@ -84,6 +86,12 @@ Haszno Score: **81**/100
 
 - [Strojník/-čka betonárne](https://haszno.com/hu/allasok/kulso/590458) – Martin · **81**
 
+## EUROGOLD, s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Staň sa súčasťou tímu herne ako stály dohľad](https://haszno.com/hu/allasok/kulso/756913) – Eurogold, Obchodné centrum Turiec, Záturčie, Martin · **75** · 🆕
+
 ## FAMIS PRO, s.r.o. (3)
 
 Haszno Score: **73**/100
@@ -129,6 +137,12 @@ Haszno Score: **79**/100
 Haszno Score: **74**/100
 
 - [Zriaďovač/zriaďovačka vo farmaceutickej výrobe](https://haszno.com/hu/allasok/kulso/582010) – Sklabinská, Martin · **74**
+
+## Ing. Carlos Díaz - EXPORT IMPORT (1)
+
+Haszno Score: **62**/100
+
+- [Účtovník/ účtovníčka](https://haszno.com/hu/allasok/kulso/756894) – Martin · **62** · 🆕
 
 ## J.M.MARTIN, spol. s r.o. (1)
 

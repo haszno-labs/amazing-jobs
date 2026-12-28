@@ -288,7 +288,7 @@
 - [Social Media &amp; Digital Marketing Manager – Automotive New Brand Launch (Hungarian speaking)](https://haszno.com/hu/allasok/kulso/703484) – MOBILIZE Talent Acquisition – Budapest Metropolitan Area · **73**
 - [French Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658688) – Computacenter – Budapest Metropolitan Area · **80**
 - [German Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658687) – Computacenter – Budapest Metropolitan Area · **80**
-- [Senior Fixed Asset Accountant](https://haszno.com/hu/allasok/kulso/581801) – Fressnapf International Business Services – Budapest Metropolitan Area · **77**
+- [Senior Fixed Asset Accountant](https://haszno.com/hu/allasok/kulso/581801) – Fressnapf International Business Services – Budapest Metropolitan Area · **75**
 - [Sap Finance Control Consultant](https://haszno.com/hu/allasok/kulso/643068) – IcruitmenT – Budapest Metropolitan Area · **70**
 - [French Speaking AR Senior Financial Associate](https://haszno.com/hu/allasok/kulso/624265) – Computacenter – Budapest Metropolitan Area · **75**
 - [Engineering Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/595368) – Camunda – Budapest Metropolitan Area · remote · **69**
@@ -383,7 +383,7 @@
 
 ## Bulgaria; Czechia; Hungary; Moldavia; Other; Poland; Romania; Slovakia (1)
 
-- [Senior Data Streaming Engineer](https://haszno.com/hu/allasok/kulso/583633) – Poland and Central-Eastern Europe – Bulgaria; Czechia; Hungary; Moldavia; Other; Poland; Romania; Slovakia · **76**
+- [Senior Data Streaming Engineer](https://haszno.com/hu/allasok/kulso/583633) – Poland and Central-Eastern Europe – Bulgaria; Czechia; Hungary; Moldavia; Other; Poland; Romania; Slovakia · **73**
 
 ## Bük (2)
 
@@ -795,7 +795,7 @@
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629867) – Airbus Helicopters Magyarország Korlátolt Felelősségű Társaság – Gyula · **78**
 - [Bolti dolgozó-Gyula (6 órás munkarend)](https://haszno.com/hu/allasok/kulso/644072) – Lidl – Gyula · **84**
 - [Housekeeping vezető](https://haszno.com/hu/allasok/kulso/532527) – Hoforras Udulo és Lakasszovetkezet – Gyula · **81**
-- [Bérszámfejtő, tagi adminisztrátor](https://haszno.com/hu/allasok/kulso/450699) – Hoforras Udulo és Lakasszovetkezet – Gyula · **76**
+- [Bérszámfejtő, tagi adminisztrátor](https://haszno.com/hu/allasok/kulso/450699) – Hoforras Udulo és Lakasszovetkezet – Gyula · **73**
 - [Head Of Supply Chain and Flow](https://haszno.com/hu/allasok/kulso/383951) – Airbus Helicopters Magyarország Korlátolt Felelősségű Társaság – Gyula · **73**
 - [Angol oktató](https://haszno.com/hu/allasok/kulso/366662) – Bone Teaching Kft. – Gyula · **75**
 - [Business Unit Manager](https://haszno.com/hu/allasok/kulso/599244) – Eurofins – Gyula · **86**
@@ -1236,7 +1236,7 @@
 
 ## Mátészalka (4)
 
-- [Kiszállító](https://haszno.com/hu/allasok/kulso/585203) – Bardi Auto Zrt. – Mátészalka · **82**
+- [Kiszállító](https://haszno.com/hu/allasok/kulso/585203) – Bardi Auto Zrt. – Mátészalka · **77**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/575354) – FrieslandCampina – Mátészalka · **75**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – FrieslandCampina – Mátészalka · **75**
 - [univerzális tanácsadó - Mátészalka](https://haszno.com/hu/allasok/kulso/442426) – K H Bank Zrt. – Mateszalka · **80**
@@ -1727,7 +1727,7 @@
 
 ## Szany (2)
 
-- [IT rendszergazda](https://haszno.com/hu/allasok/kulso/740998) – Interfa Butoripari Kft. – Szany · **83** · 🆕
+- [IT rendszergazda](https://haszno.com/hu/allasok/kulso/740998) – Interfa Butoripari Kft. – Szany · **83**
 - [Fuvarszervező](https://haszno.com/hu/allasok/kulso/409291) – Interfa Butoripari Kft. – Szany · **73**
 
 ## Százhalombatta (10)

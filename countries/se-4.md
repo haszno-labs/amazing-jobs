@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,996 open jobs · 2,779 companies · Haszno Score 75/100 · 🆕 1,069 new in 24 h
+12,994 open jobs · 2,779 companies · Haszno Score 75/100 · 🆕 1,069 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3607,7 +3607,7 @@ Haszno Score: **67**/100
 
 - [CNC-Operatör (fräsning)](https://haszno.com/hu/allasok/kulso/632749) – Karlskrona · **67**
 
-## Svensk Autorekrytering AB (25)
+## Svensk Autorekrytering AB (24)
 
 Haszno Score: **78**/100
 
@@ -3615,7 +3615,6 @@ Haszno Score: **78**/100
 - [Begagnatansvarig till välkänd bilåterförsäljare](https://haszno.com/hu/allasok/kulso/634744) – Stockholm · **84**
 - [Verkstadschef till etablerad aktör](https://haszno.com/hu/allasok/kulso/634673) – Stockholm · **84**
 - [Butiksansvarig Harley-Davidson Fashion, Lifestyle &amp; Merch + MC-försäljning](https://haszno.com/hu/allasok/kulso/610533) – Helsingborg · **79**
-- [Erfaren Fordonstekniker sökes till Eslövs Bilcenter](https://haszno.com/hu/allasok/kulso/610472) – Malmö · **79**
 - [Arbetsledande Servicerådgivare till Sjöbo Autoplåt](https://haszno.com/hu/allasok/kulso/610469) – Malmö · **79**
 - [Fordonstekniker till Sjöbo Autoplåt](https://haszno.com/hu/allasok/kulso/610468) – Malmö · **79**
 - [Besiktningstekniker till Opus Bilprovning Kalmar](https://haszno.com/hu/allasok/kulso/541806) – Kalmar · **77**

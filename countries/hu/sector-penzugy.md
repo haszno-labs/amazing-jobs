@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-385 open jobs · 231 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+385 open jobs · 231 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Szakmai vezető - Bérszámfejtési csoport](https://haszno.com/hu/allasok/kulso/747377) – EY – Budapest · **82** · 🆕
 - [International Tax Controller](https://haszno.com/hu/allasok/kulso/750223) – Msci Kft. – Hungary · **77** · 🆕
@@ -13,7 +13,6 @@
 - [Könyvelő-adminisztrátor](https://haszno.com/hu/allasok/kulso/750227) – Lajos Husker Kft. – Hungary · **70** · 🆕
 - [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Dauch – Miskolc · **76** · 🆕
 - [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Unicredit Bank Zrt. – Pécs · **85** · 🆕
-- [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Unicredit Bank Zrt. – Tatabánya · **85** · 🆕
 
 ## ABBYY (15)
 
@@ -541,16 +540,16 @@ Haszno Score: **83**/100
 
 ## Fressnapf Deutschland (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Accounts Payable Data Insights &amp; Performance SME](https://haszno.com/hu/allasok/kulso/581806) – Budapest · **69**
-- [Accounting Team Leader](https://haszno.com/hu/allasok/kulso/581803) – Budapest · **71**
+- [Accounting Team Leader](https://haszno.com/hu/allasok/kulso/581803) – Budapest · **69**
 
 ## Fressnapf International Business Services (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior Fixed Asset Accountant](https://haszno.com/hu/allasok/kulso/581801) – Budapest Metropolitan Area · **77**
+- [Senior Fixed Asset Accountant](https://haszno.com/hu/allasok/kulso/581801) – Budapest Metropolitan Area · **75**
 
 ## FrieslandCampina (1)
 
@@ -641,9 +640,9 @@ Haszno Score: **81**/100
 
 ## Hoforras Udulo és Lakasszovetkezet (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Bérszámfejtő, tagi adminisztrátor](https://haszno.com/hu/allasok/kulso/450699) – Gyula · **76**
+- [Bérszámfejtő, tagi adminisztrátor](https://haszno.com/hu/allasok/kulso/450699) – Gyula · **73**
 
 ## Howmet Kofem Kft. Shared Services (1)
 
@@ -1180,9 +1179,9 @@ Haszno Score: **75**/100
 
 ## Prohuman Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Medior bérszámfejtő](https://haszno.com/hu/allasok/kulso/589214) – Hungary · **80**
+- [Medior bérszámfejtő](https://haszno.com/hu/allasok/kulso/589214) – Hungary · **78**
 - [Junior Könyvelő](https://haszno.com/hu/allasok/kulso/426228) – Hungary · **75**
 
 ## PwC Hungary (1)
@@ -1415,7 +1414,7 @@ Haszno Score: **89**/100
 
 Haszno Score: **84**/100
 
-- [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Tatabánya · **85** · 🆕
+- [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Tatabánya · **85**
 - [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Pécs · **85** · 🆕
 - [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/532533) – Békéscsaba · **83**
 

@@ -1,11 +1,12 @@
 # Trnava · Slovakia – Szlovákia
 
-273 open jobs · 148 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+274 open jobs · 148 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Vedúci Zmeny (m/ž) \| Mohito \| CITY ARENA \| TPP](https://haszno.com/hu/allasok/kulso/756880) – LPP Slovakia, s.r.o. – Trnava · **86** · 🆕
 - [Miluješ autá a chceš zarábať skvelé peniaze? Pridaj sa k nám - mzda až 1620€.](https://haszno.com/hu/allasok/kulso/752467) – INDEX NOSLUŠ s.r.o. – Trnava · **80** · 🆕
 
 ## 1.day s.r.o. (2)
@@ -508,10 +509,11 @@ Haszno Score: **81**/100
 - [Pre technikov údržby hľadáme anglicky hovoriaceho Team Leadra (M/Ž) s chuťou riešiť technické výzvy a viesť tím](https://haszno.com/hu/allasok/kulso/554772) – Trnava · **82**
 - [Pre pracovníkov rohožovej práčovne hľadáme anglicky hovoriaceho Team Leadra (M/Ž) s chuťou riešiť technické výzvy a viesť tím](https://haszno.com/hu/allasok/kulso/554770) – Trnava · **79**
 
-## LPP Slovakia, s.r.o. (3)
+## LPP Slovakia, s.r.o. (4)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
+- [Vedúci Zmeny (m/ž) \| Mohito \| CITY ARENA \| TPP](https://haszno.com/hu/allasok/kulso/756880) – Trnava · **86** · 🆕
 - [Asistent Predaja (m/ž) \| SINSAY \| MAX \| TPP na plný aj polovičný úväzok](https://haszno.com/hu/allasok/kulso/587824) – Trnava · **81**
 - [Manažér Prevádzky (m/ž) \| Mohito \| CITY ARENA \| TPP](https://haszno.com/hu/allasok/kulso/566119) – Trnava · **84**
 - [Asistent Predaja (m/ž) \| MOHITO \| CITY ARENA \| TPP na polovičný úväzok](https://haszno.com/hu/allasok/kulso/566018) – Trnava · **84**

@@ -9,7 +9,7 @@
 Haszno Score: **88**/100
 
 - [Projekt koordinátor \| Project Coordinator](https://haszno.com/hu/allasok/kulso/599242) – Hatvan · **93**
-- [Hibaelemző technikus](https://haszno.com/hu/allasok/kulso/599234) – Hatvan · **88**
+- [Hibaelemző technikus](https://haszno.com/hu/allasok/kulso/599234) – Hatvan · **85**
 - [Process Engineer](https://haszno.com/hu/allasok/kulso/599228) – Hatvan · **88**
 - [PLC- és robotprogramozó gyakornok](https://haszno.com/hu/allasok/kulso/599224) – Hatvan · **86**
 - [Line Planner for Power Module Area](https://haszno.com/hu/allasok/kulso/599223) – Hatvan · **88**
@@ -21,7 +21,7 @@ Haszno Score: **88**/100
 - [Logisztikai tervező gyakornok](https://haszno.com/hu/allasok/kulso/599203) – Hatvan · **79**
 - [Akvizíciós projektvezető I Acquisition Project Leader](https://haszno.com/hu/allasok/kulso/599202) – Hatvan · **92**
 - [Logisztikai gyakornok - ügyfélkapcsolati iroda](https://haszno.com/hu/allasok/kulso/599196) – Hatvan · **86**
-- [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/599169) – Hatvan · **93**
+- [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/599169) – Hatvan · **90**
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/599163) – Hatvan · **93**
 - [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/599161) – Hatvan · **93**
 

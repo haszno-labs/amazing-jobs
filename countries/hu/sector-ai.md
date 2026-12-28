@@ -144,9 +144,9 @@ Haszno Score: **79**/100
 
 ## Poland and Central-Eastern Europe (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Data Streaming Engineer](https://haszno.com/hu/allasok/kulso/583633) – Bulgaria; Czechia; Hungary; Moldavia; Other; Poland; Romania; Slovakia · **76**
+- [Senior Data Streaming Engineer](https://haszno.com/hu/allasok/kulso/583633) – Bulgaria; Czechia; Hungary; Moldavia; Other; Poland; Romania; Slovakia · **73**
 - [Mobile QA Manual (Budapest)](https://haszno.com/hu/allasok/kulso/583632) – Hungary · **73**
 
 ## Raiffeisen Bank Polska S.A. (1)

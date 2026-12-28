@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-353 open jobs · 227 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+353 open jobs · 227 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Logisztikai operátor I.](https://haszno.com/hu/allasok/kulso/750212) – Magyar Posta Zrt. – Ecser · **85** · 🆕
 - [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Tanci Szolgáltató és Kereskedelmi Kft. – Szeged · **81** · 🆕
@@ -16,7 +16,6 @@
 - [Targoncavezető-raktáros](https://haszno.com/hu/allasok/kulso/741085) – Prohuman Zrt. – Érd · **88** · 🆕
 - [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/741086) – Ibv Hungaria Kft. – Kiskunfélegyháza · **78** · 🆕
 - [Beszerzési szakértő](https://haszno.com/hu/allasok/kulso/741090) – Mvm Matra Energia Zrt. – Visonta · **78** · 🆕
-- [Konténerizációs szakmai irányító](https://haszno.com/hu/allasok/kulso/740997) – Mbh Bank Nyrt. – Hungary · **80** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -140,10 +139,10 @@ Haszno Score: **75**/100
 
 ## Bardi Auto Zrt. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/640304) – Győr · **84**
-- [Kiszállító](https://haszno.com/hu/allasok/kulso/585203) – Mátészalka · **82**
+- [Kiszállító](https://haszno.com/hu/allasok/kulso/585203) – Mátészalka · **77**
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/522993) – Hungary · **69**
 - [Kiszállító(Gödöllő)](https://haszno.com/hu/allasok/kulso/459133) – Gödöllő · **83**
 
@@ -189,7 +188,7 @@ Haszno Score: **86**/100
 - [Logisztikai tervező gyakornok](https://haszno.com/hu/allasok/kulso/599203) – Hatvan · **79**
 - [Tesztelést támogató gyakornok eBike területre / Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599193) – Miskolc · **92**
 - [Purchasing specialist /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599184) – Miskolc · **92**
-- [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/599169) – Hatvan · **93**
+- [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/599169) – Hatvan · **90**
 
 ## Bosch Group (2)
 
@@ -710,9 +709,9 @@ Haszno Score: **79**/100
 
 ## Is Battery Materials Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Irodai és logisztikai koordinátor – koreai nyelvtudással](https://haszno.com/hu/allasok/kulso/589052) – Budapest · **78**
+- [Irodai és logisztikai koordinátor – koreai nyelvtudással](https://haszno.com/hu/allasok/kulso/589052) – Budapest · **76**
 
 ## Itech Consult AG (1)
 
@@ -760,9 +759,9 @@ Haszno Score: **62**/100
 
 ## knuspr (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/614867) – Budapest · **71**
+- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/614867) – Budapest · **66**
 
 ## Kormanyzati Szolgáltató Központ Nonprofit Korlátolt Felelősségű Társaság (1)
 
@@ -932,7 +931,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Konténerizációs szakmai irányító](https://haszno.com/hu/allasok/kulso/740997) – Hungary · **80** · 🆕
+- [Konténerizációs szakmai irányító](https://haszno.com/hu/allasok/kulso/740997) – Hungary · **80**
 
 ## Meh Zrt. (2)
 
@@ -1184,9 +1183,9 @@ Haszno Score: **81**/100
 
 ## Publicis Groupe Hungary (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Media Communications Planner](https://haszno.com/hu/allasok/kulso/657115) – Budapest · **71**
+- [Media Communications Planner](https://haszno.com/hu/allasok/kulso/657115) – Budapest · **66**
 
 ## Rabocsiring Logisztika Zrt. (1)
 
@@ -1225,9 +1224,9 @@ Haszno Score: **79**/100
 
 ## Rossmann HU (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Karbantartási csoportvezető, Logisztikai iroda](https://haszno.com/hu/allasok/kulso/593755) – Üllő · **82**
+- [Karbantartási csoportvezető, Logisztikai iroda](https://haszno.com/hu/allasok/kulso/593755) – Üllő · **77**
 - [Karbantartó technikus, Logisztika](https://haszno.com/hu/allasok/kulso/500495) – Hungary · **69**
 
 ## Rudi Transport Kft (1)

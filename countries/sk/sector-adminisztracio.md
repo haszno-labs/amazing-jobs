@@ -1,11 +1,15 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-536 open jobs · 410 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+540 open jobs · 412 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Referent nákupu](https://haszno.com/hu/allasok/kulso/756917) – GIM - S s.r.o. – Prešov · **77** · 🆕
+- [Asistent/ka predaja - NEW YORKER - Bratislava - OC AUPARK](https://haszno.com/hu/allasok/kulso/756912) – NEW YORKER Slovakia, s.r.o. – Bratislava · **82** · 🆕
+- [Staň sa súčasťou nášho tímu ako referent/ka balenia a expedície e-shopových objednávok – brigáda aj cez víkend](https://haszno.com/hu/allasok/kulso/756890) – PATRÍCIA HECHT, s. r. o. – Magnetová 13, Bratislava · **69** · 🆕
+- [Asistent predaja - oddelenie koloniál (m/ž)](https://haszno.com/hu/allasok/kulso/756864) – METRO Cash &amp; Carry SR s. r. o. – Nitra · **66** · 🆕
 - [Asistent/ka predaja pre Tesco Expres Rajecká](https://haszno.com/hu/allasok/kulso/755460) – TESCO STORES SR, a.s. – Bratislava · **74** · 🆕
 - [Administratívna pracovníčka pre stomatologickú ambulanciu](https://haszno.com/hu/allasok/kulso/753869) – Stomatológia BL s. r. o. – Oravská 13, Senec · **74** · 🆕
 - [Pokladník / administratíva obchodu (Trenčín)](https://haszno.com/hu/allasok/kulso/753862) – ASKO - NÁBYTOK, spol. s r.o. – Trenčianska Turná, Nákupná zóna Tesco Belá 7046, Trenčianska Turná · **74** · 🆕
@@ -810,6 +814,12 @@ Haszno Score: **80**/100
 
 - [Administratívna asistentka na úseku nákupu a obchodu](https://haszno.com/hu/allasok/kulso/580598) – Kolónia 3232/46, Galanta · **80**
 
+## GIM - S s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Referent nákupu](https://haszno.com/hu/allasok/kulso/756917) – Prešov · **77** · 🆕
+
 ## goat s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -855,9 +865,9 @@ Haszno Score: **79**/100
 
 ## GreenChem SK, s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [Office Assistant AT, DE](https://haszno.com/hu/allasok/kulso/710082) – Nobelova 34, Bratislava · **84**
+- [Office Assistant AT, DE](https://haszno.com/hu/allasok/kulso/710082) – Nobelova 34, Bratislava · **86**
 
 ## GUESS (1)
 
@@ -1419,10 +1429,11 @@ Haszno Score: **67**/100
 
 - [Radca/Radkyňa, Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/590364) – Jarabinková 2a, Ružinov · **67**
 
-## METRO Cash &amp; Carry SR s. r. o. (2)
+## METRO Cash &amp; Carry SR s. r. o. (3)
 
-Haszno Score: **54**/100
+Haszno Score: **58**/100
 
+- [Asistent predaja - oddelenie koloniál (m/ž)](https://haszno.com/hu/allasok/kulso/756864) – Nitra · **66** · 🆕
 - [Asistent predaja - oddelenie koloniál (m/ž)](https://haszno.com/hu/allasok/kulso/594816) – Nitra · **52**
 - [Administrátor distribúcie (m/ž)](https://haszno.com/hu/allasok/kulso/585641) – Zvolen · **56**
 
@@ -1583,10 +1594,11 @@ Haszno Score: **67**/100
 
 - [Junior realitný maklér / Asistent realitnej kancelárie Nestor Capital](https://haszno.com/hu/allasok/kulso/581981) – Košická 58, Ružinov, Bratislava · **67**
 
-## NEW YORKER Slovakia, s.r.o. (7)
+## NEW YORKER Slovakia, s.r.o. (8)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Asistent/ka predaja - NEW YORKER - Bratislava - OC AUPARK](https://haszno.com/hu/allasok/kulso/756912) – Bratislava · **82** · 🆕
 - [Asistent/ka predaja - skladnik/ca NEW YORKER - OC Laugaricio Trenčín](https://haszno.com/hu/allasok/kulso/651039) – Trenčiansky kraj · **86**
 - [Asistent/ka predaja - NEW YORKER - Nitra (OC Mlyny)](https://haszno.com/hu/allasok/kulso/609122) – Nitra · **80**
 - [Asistent/ka predaja - NEW YORKER - Bratislava - Stanica NIVY](https://haszno.com/hu/allasok/kulso/578242) – Bratislava · **80**
@@ -1693,6 +1705,12 @@ Haszno Score: **69**/100
 Haszno Score: **77**/100
 
 - [Administratívna podpora obchodného oddelenia - Nové výťahy a výmeny výťahov](https://haszno.com/hu/allasok/kulso/578959) – Nové Mesto 10055, Bratislava · **77**
+
+## PATRÍCIA HECHT, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Staň sa súčasťou nášho tímu ako referent/ka balenia a expedície e-shopových objednávok – brigáda aj cez víkend](https://haszno.com/hu/allasok/kulso/756890) – Magnetová 13, Bratislava · **69** · 🆕
 
 ## PEMAZ Slovakia s. r. o. (1)
 

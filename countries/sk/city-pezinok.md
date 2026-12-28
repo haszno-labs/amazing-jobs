@@ -32,9 +32,9 @@ Haszno Score: **71**/100
 
 ## CITY GASTRO a. s. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **64**/100
 
-- [Pomocná sila do kuchyne – Domov seniorov Pezinok](https://haszno.com/hu/allasok/kulso/594963) – Hrnčiarska 37, Pezinok · **60**
+- [Pomocná sila do kuchyne – Domov seniorov Pezinok](https://haszno.com/hu/allasok/kulso/594963) – Hrnčiarska 37, Pezinok · **64**
 
 ## Copo Slovakia s.r.o. (3)
 

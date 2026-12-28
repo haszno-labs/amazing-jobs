@@ -1,17 +1,16 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-186 open jobs · 85 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+186 open jobs · 85 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Hétvégi éttermi áruszállító - Diákmunka](https://haszno.com/hu/allasok/kulso/750290) – Tudatos Diak Iskolaszövetkezet – Hungary · **73** · 🆕
 - [Szobaasszony](https://haszno.com/hu/allasok/kulso/750245) – Kenese Marina Port Zrt. – Balatonkenese · **78** · 🆕
 - [Szobalány](https://haszno.com/hu/allasok/kulso/754788) – Hunguest Hotels Zrt Hotel Freya – Zalakaros · **79** · 🆕
 - [Szállodai recepciós](https://haszno.com/hu/allasok/kulso/750248) – Mmg Hotels Kft. – Budapest · **78** · 🆕
 - [Éttermi kisegítő](https://haszno.com/hu/allasok/kulso/750249) – Eu Jobs Kft. – Hungary · **78** · 🆕
-- [Élelmezésvezető-helyettes](https://haszno.com/hu/allasok/kulso/750251) – Prizma Fm Services Kft. – Budapest · **81** · 🆕
 
 ## Accent Hotel Solutions Kft. (1)
 
@@ -508,7 +507,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **81**/100
 
-- [Élelmezésvezető-helyettes](https://haszno.com/hu/allasok/kulso/750251) – Budapest · **81** · 🆕
+- [Élelmezésvezető-helyettes](https://haszno.com/hu/allasok/kulso/750251) – Budapest · **81**
 
 ## Prodiák Iskolaszövetkezet (2)
 

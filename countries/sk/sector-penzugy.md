@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-288 open jobs · 132 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+290 open jobs · 132 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@
 
 ## Adient (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **75**
+- [Accountant - RTR Central Tooling](https://haszno.com/hu/allasok/kulso/504563) – Slovakia · remote · **70**
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -458,10 +458,12 @@ Haszno Score: **87**/100
 - [Business Controller](https://haszno.com/hu/allasok/kulso/615947) – Dunajská Streda · **88**
 - [GL Accountant](https://haszno.com/hu/allasok/kulso/615944) – Rimavská Sobota · **86**
 
-## Manuvia, a. s. (9)
+## Manuvia, a. s. (11)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
+- [Premium bankár/bankárka](https://haszno.com/hu/allasok/kulso/756911) – Prievidza · **73**
+- [Bankár/ka](https://haszno.com/hu/allasok/kulso/756908) – Banskobystrický kraj · **73**
 - [OSOBNÝ bankár (m/ž) - pre Stabilnú TOP banku na trhu](https://haszno.com/hu/allasok/kulso/739792) – Bratislava · **78**
 - [Privátny INVESTIČNÝ bankár (m/ž) - až 12 platov navyše na ODMENÁCH](https://haszno.com/hu/allasok/kulso/739791) – Bratislava · **78**
 - [PREMIUM bankár (m/ž) na pobočku banky (+ až 12 platov na ODMENÁCH)](https://haszno.com/hu/allasok/kulso/739790) – Bratislava · **78**

@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-376 open jobs · 220 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+376 open jobs · 220 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Idomsoft Zrt. – Nyíregyháza · **81** · 🆕
 - [Staff Platform Engineer - EU](https://haszno.com/hu/allasok/kulso/747378) – Ashby – Budapest · remote · **78** · 🆕
@@ -13,7 +13,6 @@
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/754794) – Fusion Consulting – Budapest · **80** · 🆕
 - [Full-stack software fejlesztő](https://haszno.com/hu/allasok/kulso/750162) – Bonto Kft. – Szeged · **78** · 🆕
 - [DevOps &amp; Cloud Engineer](https://haszno.com/hu/allasok/kulso/740995) – Shiwaforce Com Zrt. – Budapest · **81** · 🆕
-- [IT rendszergazda](https://haszno.com/hu/allasok/kulso/740998) – Interfa Butoripari Kft. – Szany · **83** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -514,7 +513,7 @@ Haszno Score: **68**/100
 
 ## Formlabs (15)
 
-Haszno Score: **90**/100
+Haszno Score: **89**/100
 
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/648554) – Budapest, Hungary · **96**
 - [Senior Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/604611) – Budapest · **96**
@@ -526,7 +525,7 @@ Haszno Score: **90**/100
 - [Technical Support Specialist Intern - German speaking](https://haszno.com/hu/allasok/kulso/191169) – Budapest, Hungary · **87**
 - [Technical Support Specialist Intern - French speaking](https://haszno.com/hu/allasok/kulso/191168) – Budapest, Hungary · **87**
 - [Software Engineer Intern (Full stack)](https://haszno.com/hu/allasok/kulso/155327) – Budapest, Hungary · **82**
-- [Technical Support Specialist - Italian speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44042) – Budapest, Hungary · **87**
+- [Technical Support Specialist - Italian speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44042) – Budapest, Hungary · **84**
 - [Technical Support Specialist - Italian speaking](https://haszno.com/hu/allasok/kulso/44041) – Budapest, Hungary · **89**
 - [Technical Support Specialist - German speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44040) – Budapest, Hungary · **87**
 - [Technical Support Specialist - French speaking (fresh STEM grads)](https://haszno.com/hu/allasok/kulso/44038) – Budapest, Hungary · **87**
@@ -673,7 +672,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **83**/100
 
-- [IT rendszergazda](https://haszno.com/hu/allasok/kulso/740998) – Szany · **83** · 🆕
+- [IT rendszergazda](https://haszno.com/hu/allasok/kulso/740998) – Szany · **83**
 
 ## Itware Kft. (1)
 

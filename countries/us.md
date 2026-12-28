@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,577 open jobs · 6,701 companies · Haszno Score 72/100 · 🆕 317 new in 24 h
+9,553 open jobs · 6,692 companies · Haszno Score 72/100 · 🆕 317 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -632,7 +632,7 @@ Haszno Score: **71**/100
 - [Product Specialist, Dermatology](https://haszno.com/hu/allasok/kulso/609591) – United States · **72**
 - [Clinical Data Systems Lead II (US-Remote)](https://haszno.com/hu/allasok/kulso/602951) – United States · **72**
 - [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/602795) – Puerto Rico, United States · **72**
-- [Sr. Territory Manager-Eyecare](https://haszno.com/hu/allasok/kulso/582805) – United States · **72**
+- [Sr. Territory Manager-Eyecare](https://haszno.com/hu/allasok/kulso/582805) – United States · **70**
 - [Clinical Training Lead II](https://haszno.com/hu/allasok/kulso/525738) – United States · **70**
 - [Clinical Training Lead I](https://haszno.com/hu/allasok/kulso/525711) – United States · **70**
 - [Study Project Manager II - Oncology](https://haszno.com/hu/allasok/kulso/525686) – United States · **70**
@@ -4303,12 +4303,6 @@ Haszno Score: **65**/100
 
 - [Electrical Project Manager](https://haszno.com/hu/allasok/kulso/622455) – United States · **65**
 
-## Binance (1)
-
-Haszno Score: **70**/100
-
-- [Lead of Monitorship Remediation ( 1 year contract)](https://haszno.com/hu/allasok/kulso/491988) – United States · remote · **70**
-
 ## Binder AgVenture (1)
 
 Haszno Score: **70**/100
@@ -4452,15 +4446,12 @@ Haszno Score: **73**/100
 
 - [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/701112) – Ninnekah, OK · **73**
 
-## BlackCloak (5)
+## BlackCloak (2)
 
-Haszno Score: **70**/100
+Haszno Score: **79**/100
 
 - [Client Account Manager](https://haszno.com/hu/allasok/kulso/746620) – United States · remote · **78** · 🆕
 - [Client Success Manager](https://haszno.com/hu/allasok/kulso/746615) – United States · remote · **80** · 🆕
-- [Senior Client Success Manager](https://haszno.com/hu/allasok/kulso/492009) – United States · remote · **66**
-- [Senior Enterprise Relationship Manager](https://haszno.com/hu/allasok/kulso/492002) – United States · remote · **64**
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/491999) – United States · remote · **64**
 
 ## Blackhawk Cattle Company (1)
 
@@ -10222,12 +10213,6 @@ Haszno Score: **65**/100
 
 - [Senior Counsel](https://haszno.com/hu/allasok/kulso/504981) – United States · **65**
 
-## Dandy (1)
-
-Haszno Score: **70**/100
-
-- [Large Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/488701) – United States · remote · **70**
-
 ## Danfoss (1)
 
 Haszno Score: **72**/100
@@ -12086,3 +12071,27 @@ Haszno Score: **76**/100
 Haszno Score: **74**/100
 
 - [Farmworkers and Laborers, Crop, Nursery, and Greenhouse](https://haszno.com/hu/allasok/kulso/705525) – Rock Island, TN · **74**
+
+## Easyway Concessions LLC (1)
+
+Haszno Score: **70**/100
+
+- [Amusement &amp; Recreation Attendants, itinerant carnival](https://haszno.com/hu/allasok/kulso/705270) – Lauderhill, FL · **70**
+
+## Eaton (1)
+
+Haszno Score: **72**/100
+
+- [Sr Thermal Systems Architect - Data Center Cooling Infrastructure](https://haszno.com/hu/allasok/kulso/631211) – United States · **72**
+
+## Eaton Management LLC (1)
+
+Haszno Score: **79**/100
+
+- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/699107) – Memphis, TN · **79**
+
+## Eaton Ranch (1)
+
+Haszno Score: **71**/100
+
+- [General Ranch Hand](https://haszno.com/hu/allasok/kulso/700466) – Lindsay, MT · **71**

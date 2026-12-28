@@ -1,8 +1,12 @@
 # Galanta · Slovakia – Szlovákia
 
-47 open jobs · 37 companies · Haszno Score 73/100
+48 open jobs · 38 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Sociálny pracovník](https://haszno.com/hu/allasok/kulso/756895) – PROVIDENTIA – Veterná, Kolónia, Galanta · **69** · 🆕
 
 ## ARMOVŇA Galanta s. r. o. (1)
 
@@ -161,6 +165,12 @@ Haszno Score: **71**/100
 Haszno Score: **66**/100
 
 - [Asistent Predaja](https://haszno.com/hu/allasok/kulso/574626) – Galanta · **66**
+
+## PROVIDENTIA (1)
+
+Haszno Score: **69**/100
+
+- [Sociálny pracovník](https://haszno.com/hu/allasok/kulso/756895) – Veterná, Kolónia, Galanta · **69** · 🆕
 
 ## PROXENTA a. s. (1)
 

@@ -1,6 +1,6 @@
 # Vráble · Slovakia – Szlovákia
 
-41 open jobs · 18 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+39 open jobs · 18 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,16 +60,14 @@ Haszno Score: **68**/100
 
 - [Hľadáme šikovného vodiča VZV (m/ž)](https://haszno.com/hu/allasok/kulso/594882) – Vráble · **68**
 
-## INDEX NOSLUŠ s.r.o. (6)
+## INDEX NOSLUŠ s.r.o. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
 - [Operátor výroby / Lisár (Vráble) – Stabilná práca bez praxe, zaškolíme vás!](https://haszno.com/hu/allasok/kulso/755455) – Vráble · **82** · 🆕
 - [Operátor VZV a zásobovania výroby vo Vrábľoch](https://haszno.com/hu/allasok/kulso/755454) – Vráble · **80** · 🆕
 - [Operátor/ka výroby s voľnými víkendmi \| Vráble](https://haszno.com/hu/allasok/kulso/733886) – Vráble · **84**
 - [Operátor/ka výroby s voľnými víkendmi - stabilná práca \| Vráble](https://haszno.com/hu/allasok/kulso/575392) – Vráble · **79**
-- [Operátor VZV a zásobovania výroby vo Vrábľoch](https://haszno.com/hu/allasok/kulso/575039) – Vráble · **75**
-- [Operátor výroby / Lisár (Vráble) – Stabilná práca bez praxe, zaškolíme vás!](https://haszno.com/hu/allasok/kulso/575038) – Vráble · **77**
 
 ## Lienka DD, n.o. (1)
 

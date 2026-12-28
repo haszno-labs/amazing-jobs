@@ -1,18 +1,14 @@
 # Tatabánya · Hungary – Magyarország
 
-21 open jobs · 20 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+21 open jobs · 20 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Unicredit Bank Zrt. – Tatabánya · **85** · 🆕
-
 ## Bardi Auto Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **80**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **75**
 
 ## Coloplast Hungary Kft. Tatabanya (1)
 
@@ -120,7 +116,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **85**/100
 
-- [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Tatabánya · **85** · 🆕
+- [Lakossági tanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/741076) – Tatabánya · **85**
 
 ## Vertes Ker Kft. (2)
 

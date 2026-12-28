@@ -48,10 +48,10 @@ Haszno Score: **73**/100
 
 ## Bkk Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Jogtanácsos](https://haszno.com/hu/allasok/kulso/640322) – Budapest · **78**
-- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/601340) – Hungary · **77**
+- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/601340) – Hungary · **75**
 
 ## BlackRock (1)
 
@@ -61,16 +61,16 @@ Haszno Score: **78**/100
 
 ## Bosch (2)
 
-Haszno Score: **89**/100
+Haszno Score: **85**/100
 
-- [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/599236) – Budapest · **95**
-- [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/585210) – Budapest · **82**
+- [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/599236) – Budapest · **93**
+- [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/585210) – Budapest · **77**
 
 ## Bosch Group (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/603512) – Budapest, , Hungary · **66**
+- [Jogi gyakornok](https://haszno.com/hu/allasok/kulso/603512) – Budapest, , Hungary · **64**
 
 ## Budapest Fovaros Kormanyhivatala (1)
 

@@ -1,85 +1,10 @@
 # United States – Egyesült Államok
 
-9,577 open jobs · 6,701 companies · Haszno Score 72/100 · 🆕 317 new in 24 h
+9,553 open jobs · 6,692 companies · Haszno Score 72/100 · 🆕 317 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
-
-## Stanford Health Care (2)
-
-Haszno Score: **72**/100
-
-- [Revenue Cycle Optimization Program Manager](https://haszno.com/hu/allasok/kulso/679980) – United States · **75**
-- [Talent Acquisition Sr. Consultant](https://haszno.com/hu/allasok/kulso/517107) – United States · **68**
-
-## Stanford University (1)
-
-Haszno Score: **65**/100
-
-- [Sr. Finance Manager](https://haszno.com/hu/allasok/kulso/569133) – United States · **65**
-
-## Stanley Black &amp; Decker (2)
-
-Haszno Score: **76**/100
-
-- [Sustainability Data &amp; Reporting Specialist](https://haszno.com/hu/allasok/kulso/666396) – United States · **78**
-- [Sales Operations &amp; Business Development Specialist](https://haszno.com/hu/allasok/kulso/609551) – United States · **73**
-
-## Stanley Cary Inc. (1)
-
-Haszno Score: **68**/100
-
-- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/704176) – Nashville, TN · **68**
-
-## Stanley Isaac (1)
-
-Haszno Score: **67**/100
-
-- [General Farm/Irrigation Worker](https://haszno.com/hu/allasok/kulso/739782) – Bruneau, ID · **67**
-
-## Stantec (7)
-
-Haszno Score: **70**/100
-
-- [Subcontracts Administrator](https://haszno.com/hu/allasok/kulso/573550) – United States · **70**
-- [Rail Safety Program Specialist](https://haszno.com/hu/allasok/kulso/573514) – United States · **70**
-- [Civil Engineering Project Manager - Mission Critical](https://haszno.com/hu/allasok/kulso/573496) – United States · **70**
-- [Project Manager (Routing &amp; Siting)](https://haszno.com/hu/allasok/kulso/573487) – United States · **70**
-- [Civil Engineering Technician - Mission Critical](https://haszno.com/hu/allasok/kulso/573475) – United States · **70**
-- [Facility Assessor/Inspector (Remote/Temporary)](https://haszno.com/hu/allasok/kulso/573472) – United States · **70**
-- [Civil Engineer - Mission Critical](https://haszno.com/hu/allasok/kulso/573469) – United States · **70**
-
-## Starbucks (1)
-
-Haszno Score: **70**/100
-
-- [cybersecurity threat detection and response engineer, senior (Remote, US)](https://haszno.com/hu/allasok/kulso/631174) – United States · **70**
-
-## Stardog (2)
-
-Haszno Score: **75**/100
-
-- [Solution Architect - US](https://haszno.com/hu/allasok/kulso/751231) – United States · remote · **76** · 🆕
-- [Solution Architect - US](https://haszno.com/hu/allasok/kulso/657476) – United States · **73**
-
-## Starfish Partners (1)
-
-Haszno Score: **65**/100
-
-- [Legal Recruiter](https://haszno.com/hu/allasok/kulso/469032) – United States · **65**
-
-## Starkville Country Club (1)
-
-Haszno Score: **65**/100
-
-- [Golf Course Maintenance](https://haszno.com/hu/allasok/kulso/700144) – Starkville, MS · **65**
-
-## Starlims Corporation (1)
-
-Haszno Score: **65**/100
-
-- [Senior Software Engineer - MODA](https://haszno.com/hu/allasok/kulso/551610) – United States · **65**
 
 ## START Center for Cancer Research (2)
 
@@ -513,9 +438,9 @@ Haszno Score: **77**/100
 
 ## SullivanCotter (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Solution Director](https://haszno.com/hu/allasok/kulso/582807) – United States · **65**
+- [Solution Director](https://haszno.com/hu/allasok/kulso/582807) – United States · **63**
 
 ## Sully's Produce LLC. (1)
 
@@ -1389,12 +1314,11 @@ Haszno Score: **76**/100
 - [Pricing Specialist](https://haszno.com/hu/allasok/kulso/630746) – United States · remote · **75**
 - [Sales Operations Manager-Generalist](https://haszno.com/hu/allasok/kulso/630743) – United States · remote · **75**
 
-## Tekmetric (2)
+## Tekmetric (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/500316) – United States · remote · **75**
-- [Director of Talent Development](https://haszno.com/hu/allasok/kulso/488702) – United States · remote · **68**
 
 ## Teladoc Health (2)
 
@@ -2550,12 +2474,6 @@ Haszno Score: **70**/100
 
 - [Claims Auditor-Aggregate](https://haszno.com/hu/allasok/kulso/675734) – United States · **70**
 
-## TokPortal (1)
-
-Haszno Score: **57**/100
-
-- [Freelance TikTok Account Setup Assistant](https://haszno.com/hu/allasok/kulso/484998) – United States · remote · **57**
-
 ## Toler Brothers Partnership (1)
 
 Haszno Score: **66**/100
@@ -3632,12 +3550,6 @@ Haszno Score: **71**/100
 - [Lead Generation Specialist - Customer Development](https://haszno.com/hu/allasok/kulso/609620) – United States · **72**
 - [Senior Customer Business Manager, AD USA](https://haszno.com/hu/allasok/kulso/538018) – United States · **70**
 
-## Unison (1)
-
-Haszno Score: **63**/100
-
-- [Salesforce Administrator](https://haszno.com/hu/allasok/kulso/488705) – United States · remote · **63**
-
 ## Unisys (2)
 
 Haszno Score: **77**/100
@@ -3914,12 +3826,11 @@ Haszno Score: **77**/100
 
 - [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/698705) – Blair, NE · **77**
 
-## Valdera (2)
+## Valdera (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
 - [Chemical Data Scientist](https://haszno.com/hu/allasok/kulso/533420) – United States · remote · **73**
-- [Customer Success Manager (North America)](https://haszno.com/hu/allasok/kulso/488704) – United States · remote · **68**
 
 ## Valerie Health (1)
 

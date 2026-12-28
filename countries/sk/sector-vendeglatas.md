@@ -1,11 +1,12 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-127 open jobs · 82 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+128 open jobs · 82 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Front Office Agent in 4\* Park Inn by Radisson Danube Hotel (Full-time employment contract)](https://haszno.com/hu/allasok/kulso/756914) – Danube Hotel Operations s. r. o. – Park Inn by Radisson Danube Bratislava, Rybné námestie, Bratislava · **80** · 🆕
 - [Barista I MONDIEU](https://haszno.com/hu/allasok/kulso/755470) – Tucana Group s. r. o. – Bratislava · **72** · 🆕
 - [Barman/ka hotel SOREA MORAVA](https://haszno.com/hu/allasok/kulso/755459) – SOREA, spol. s r.o. – Tatranská Lomnica, Vysoké Tatry · **78** · 🆕
 - [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755453) – LIBRE design &amp; interior, s.r.o. – Žilina · **82** · 🆕
@@ -104,10 +105,11 @@ Haszno Score: **86**/100
 
 - [Global Travel &amp; Expense Consultant (m/f/d)](https://haszno.com/hu/allasok/kulso/565876) – Považská Bystrica · **86**
 
-## Danube Hotel Operations s. r. o. (1)
+## Danube Hotel Operations s. r. o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **76**/100
 
+- [Front Office Agent in 4\* Park Inn by Radisson Danube Hotel (Full-time employment contract)](https://haszno.com/hu/allasok/kulso/756914) – Park Inn by Radisson Danube Bratislava, Rybné námestie, Bratislava · **80** · 🆕
 - [Čašník/Čašníčka &amp; Barista/Baristka v reštaurácii Bocca Buona v Starom Meste BA](https://haszno.com/hu/allasok/kulso/547321) – Bocca Buona Reštaurácia, Rybné námestie, Staré Mesto · **72**
 
 ## Detský Babylon (1)

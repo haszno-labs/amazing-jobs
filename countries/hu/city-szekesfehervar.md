@@ -88,9 +88,9 @@ Haszno Score: **65**/100
 
 ## Fejer Megyei Szent Gyorgy Egyetemi Oktato Kórház (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Székesfehérvár · **73**
+- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Székesfehérvár · **71**
 
 ## Garzon Butor Zrt. (1)
 

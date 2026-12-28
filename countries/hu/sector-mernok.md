@@ -101,9 +101,9 @@ Haszno Score: **78**/100
 
 ## Bosch (12)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
-- [Hibaelemző technikus](https://haszno.com/hu/allasok/kulso/599234) – Hatvan · **88**
+- [Hibaelemző technikus](https://haszno.com/hu/allasok/kulso/599234) – Hatvan · **85**
 - [Fejlesztőmérnök gyakornok](https://haszno.com/hu/allasok/kulso/599230) – Maklár · **88**
 - [Junior Automatizálási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599229) – Miskolc · **86**
 - [Process Engineer](https://haszno.com/hu/allasok/kulso/599228) – Hatvan · **88**
@@ -1042,9 +1042,9 @@ Haszno Score: **66**/100
 
 ## WHC Heads (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – Veresegyház · **78**
+- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – Veresegyház · **73**
 
 ## wherewework Jobs (2)
 

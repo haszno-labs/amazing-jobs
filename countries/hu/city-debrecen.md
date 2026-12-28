@@ -230,9 +230,9 @@ Haszno Score: **78**/100
 
 ## Hun Ren Magyar Kutatasi Halozat (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Director General of the Institute for Nuclear Research (ATOMKI)](https://haszno.com/hu/allasok/kulso/601373) – Debrecen · **73**
+- [Director General of the Institute for Nuclear Research (ATOMKI)](https://haszno.com/hu/allasok/kulso/601373) – Debrecen · **71**
 
 ## K H Bank Zrt. (1)
 
@@ -355,9 +355,9 @@ Haszno Score: **86**/100
 
 ## Pharma Print Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Nyomógép mester](https://haszno.com/hu/allasok/kulso/601363) – Debrecen · **78**
+- [Nyomógép mester](https://haszno.com/hu/allasok/kulso/601363) – Debrecen · **76**
 
 ## Pipelife Hungaria Kft. (1)
 

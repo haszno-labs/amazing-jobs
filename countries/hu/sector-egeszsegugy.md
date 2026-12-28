@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-155 open jobs · 100 companies · Haszno Score 76/100
+154 open jobs · 100 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -144,12 +144,11 @@ Haszno Score: **78**/100
 
 - [Szociális gondozó](https://haszno.com/hu/allasok/kulso/475751) – Üllő · **78**
 
-## Clario (2)
+## Clario (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
 - [Clinical Project Manager, Medical Imaging](https://haszno.com/hu/allasok/kulso/2131) – Hungary · remote · **69**
-- [Cardiac Specialist I](https://haszno.com/hu/allasok/kulso/1628) – Hungary · remote · **64**
 
 ## Cognizant (5)
 

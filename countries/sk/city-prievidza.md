@@ -1,6 +1,6 @@
 # Prievidza · Slovakia – Szlovákia
 
-55 open jobs · 46 companies · Haszno Score 73/100
+56 open jobs · 47 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -150,6 +150,12 @@ Haszno Score: **79**/100
 Haszno Score: **79**/100
 
 - [Manažér stavby/Manažérka stavby \| Priemyselný projekt \| Nástup ASAP](https://haszno.com/hu/allasok/kulso/576470) – Prievidza · **79**
+
+## Manuvia, a. s. (1)
+
+Haszno Score: **73**/100
+
+- [Premium bankár/bankárka](https://haszno.com/hu/allasok/kulso/756911) – Prievidza · **73**
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
 

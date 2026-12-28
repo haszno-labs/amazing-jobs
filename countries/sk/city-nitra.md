@@ -1,11 +1,16 @@
 # Nitra · Slovakia – Szlovákia
 
-362 open jobs · 186 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+364 open jobs · 187 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Vedúci zmeny - oddelenie suchých potravín (m/ž)](https://haszno.com/hu/allasok/kulso/756879) – METRO Cash &amp; Carry SR s. r. o. – Nitra · **66** · 🆕
+- [Zvárač s možnosťou ubytovania (m/ž)](https://haszno.com/hu/allasok/kulso/756875) – Manuvia, a. s. – Nitra · **78** · 🆕
+- [Rozpočtár / Kalkulant stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/756871) – Manuvia, a. s. – Nitra · **78** · 🆕
+- [Inžinier TZB do stavebnej spoločnosti (m/ž)](https://haszno.com/hu/allasok/kulso/756869) – Manuvia, a. s. – Nitra · **78** · 🆕
+- [Asistent predaja - oddelenie koloniál (m/ž)](https://haszno.com/hu/allasok/kulso/756864) – METRO Cash &amp; Carry SR s. r. o. – Nitra · **66** · 🆕
 - [Vodič/ka vo výrobe s W1 v Nitre na 2 zmeny s platom aj 1537 EUR. Nástup od januára 2027](https://haszno.com/hu/allasok/kulso/755465) – PROPLUSCO spol. s r. o. – Nitra · **78** · 🆕
 - [Operátor/ka do zvarovne v Nitre s nástupom od nového roka na tri zmeny. Mzda aj 1550 EUR.](https://haszno.com/hu/allasok/kulso/755463) – PROPLUSCO spol. s r. o. – Nitra · **78** · 🆕
 - [Nový rok 2027 v novej práci\: Operátor/ka výroby v Nitre (Zárobok až 1 430 €!)](https://haszno.com/hu/allasok/kulso/755457) – INDEX NOSLUŠ s.r.o. – Nitra · **84** · 🆕
@@ -490,7 +495,7 @@ Haszno Score: **79**/100
 
 - [Farmaceut/Farmaceutka - Nitra](https://haszno.com/hu/allasok/kulso/639172) – Nitra · **79**
 
-## INDEX NOSLUŠ s.r.o. (11)
+## INDEX NOSLUŠ s.r.o. (10)
 
 Haszno Score: **79**/100
 
@@ -503,7 +508,6 @@ Haszno Score: **79**/100
 - [Poď na brigádu - nočné triedenie balíkov v Nitre!](https://haszno.com/hu/allasok/kulso/580668) – Nitra · **70**
 - [Poď pracovať ako operátor/ka v automotive v Nitre\: Práca bez víkendov so stabilným príjmom!](https://haszno.com/hu/allasok/kulso/578306) – Nitra - Dolné Krškany, Nitra · **82**
 - [Picker e-shopových objednávok v Nitre na 1 zmenu](https://haszno.com/hu/allasok/kulso/575245) – Nitra · **70**
-- [Nový rok 2027 v novej práci\: Operátor/ka výroby v Nitre (Zárobok až 1 430 €!)](https://haszno.com/hu/allasok/kulso/574995) – Nitra · **79**
 - [SKLADNÍK s VZV (m/ž) – práca na 2 zmeny bez nočných - nástup do kmeňa](https://haszno.com/hu/allasok/kulso/554929) – Nitra · **79**
 
 ## Inditex Slovakia, s. r. o. (1)
@@ -694,6 +698,14 @@ Haszno Score: **76**/100
 - [Nástrojár / Nástrojárka \| až 2 370 € mesačne + atraktívne benefity \| Nitra](https://haszno.com/hu/allasok/kulso/581768) – Nitra · **79**
 - [Elektrotechnik/Elektrotechnička](https://haszno.com/hu/allasok/kulso/575217) – Nitra · **79**
 
+## Manuvia, a. s. (3)
+
+Haszno Score: **78**/100
+
+- [Zvárač s možnosťou ubytovania (m/ž)](https://haszno.com/hu/allasok/kulso/756875) – Nitra · **78** · 🆕
+- [Rozpočtár / Kalkulant stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/756871) – Nitra · **78** · 🆕
+- [Inžinier TZB do stavebnej spoločnosti (m/ž)](https://haszno.com/hu/allasok/kulso/756869) – Nitra · **78** · 🆕
+
 ## MATADOR Automotive Vráble, a.s. (10)
 
 Haszno Score: **81**/100
@@ -751,10 +763,12 @@ Haszno Score: **70**/100
 - [Vedúci Útvaru komunikácie a propagácie Mesto Nitra (m/ž)](https://haszno.com/hu/allasok/kulso/579386) – Štefánikova trieda, Nitra · **69**
 - [Riaditeľ/riaditeľka Kreatívneho centra Nitra, Mesto Nitra](https://haszno.com/hu/allasok/kulso/575174) – Nitra · **71**
 
-## METRO Cash &amp; Carry SR s. r. o. (3)
+## METRO Cash &amp; Carry SR s. r. o. (5)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
+- [Vedúci zmeny - oddelenie suchých potravín (m/ž)](https://haszno.com/hu/allasok/kulso/756879) – Nitra · **66** · 🆕
+- [Asistent predaja - oddelenie koloniál (m/ž)](https://haszno.com/hu/allasok/kulso/756864) – Nitra · **66** · 🆕
 - [Asistent predaja - oddelenie koloniál (m/ž)](https://haszno.com/hu/allasok/kulso/594816) – Nitra · **52**
 - [Vychystávač tovaru - suché oddelenie (m/ž)](https://haszno.com/hu/allasok/kulso/585560) – Nitra · **61**
 - [Vychystávač tovaru - práca v chlade (m/ž)](https://haszno.com/hu/allasok/kulso/585556) – Nitra · **61**
@@ -853,9 +867,9 @@ Haszno Score: **70**/100
 
 ## Nitriansky samosprávny kraj (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Právnik/čka, odborný referent/ka](https://haszno.com/hu/allasok/kulso/579062) – Rázusova, Nitra · **66**
+- [Právnik/čka, odborný referent/ka](https://haszno.com/hu/allasok/kulso/579062) – Rázusova, Nitra · **69**
 
 ## NonStop Consulting Ltd (1)
 
@@ -968,15 +982,13 @@ Haszno Score: **80**/100
 - [Hľadáme asistenta / asistentku do našej spoločnosti](https://haszno.com/hu/allasok/kulso/567190) – Nitra · **79**
 - [Skúšobný technik /Overovač tachografov](https://haszno.com/hu/allasok/kulso/566283) – Nitra · **80**
 
-## PROPLUSCO spol. s r. o. (6)
+## PROPLUSCO spol. s r. o. (4)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Vodič/ka vo výrobe s W1 v Nitre na 2 zmeny s platom aj 1537 EUR. Nástup od januára 2027](https://haszno.com/hu/allasok/kulso/755465) – Nitra · **78** · 🆕
 - [Operátor/ka do zvarovne v Nitre s nástupom od nového roka na tri zmeny. Mzda aj 1550 EUR.](https://haszno.com/hu/allasok/kulso/755463) – Nitra · **78** · 🆕
 - [Technická obsluha výrobných zariadení v Nitre. Mzda aj 2000 EUR a ďalšie benefity.](https://haszno.com/hu/allasok/kulso/636621) – Nitra · **78**
-- [Operátor/ka do zvarovne v Nitre s nástupom od nového roka na tri zmeny. Mzda aj 1550 EUR.](https://haszno.com/hu/allasok/kulso/587215) – Nitra · **73**
-- [Vodič/ka vo výrobe s W1 v Nitre na 2 zmeny s platom aj 1537 EUR. Nástup od januára 2027](https://haszno.com/hu/allasok/kulso/587207) – Nitra · **73**
 - [Technik vo výrobe plastových komponentov v Nitre.](https://haszno.com/hu/allasok/kulso/547525) – Nitra · **76**
 
 ## Prva ručna autoumyvaren s.r.o. (1)

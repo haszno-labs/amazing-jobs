@@ -39,7 +39,7 @@ Haszno Score: **83**/100
 
 ## WHC Heads (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Team Assistant](https://haszno.com/hu/allasok/kulso/644096) – Veresegyház · **76**
-- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – Veresegyház · **78**
+- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – Veresegyház · **73**

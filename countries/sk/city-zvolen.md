@@ -1,8 +1,12 @@
 # Zvolen · Slovakia – Szlovákia
 
-100 open jobs · 52 companies · Haszno Score 74/100
+103 open jobs · 54 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Pracovník/pracovníčka ručnej autoumývarky](https://haszno.com/hu/allasok/kulso/756919) – AMG Security s.r.o. – Zvolen · **73** · 🆕
 
 ## AGEL SK a.s. (19)
 
@@ -27,6 +31,12 @@ Haszno Score: **82**/100
 - [Ponúkame náborový príspevok 3000€ až 5000€ - Lekár na odd. ortopedicko-traumatologickom (m/ž) - absolvent, v špec. príprave resp. špecialista](https://haszno.com/hu/allasok/kulso/555717) – Kuzmányho nábrežie, Zvolen · **84**
 - [Sestra (m/ž) - Neonatologické oddelenie\_Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/549857) – Zvolen · **82**
 - [Sestra dennej zmeny Interná JIS (m/ž)Nemocnica AGEL Zvolen, a. s.](https://haszno.com/hu/allasok/kulso/549531) – Kuzmányho nábrežie, Zvolen · **82**
+
+## AMG Security s.r.o. (1)
+
+Haszno Score: **73**/100
+
+- [Pracovník/pracovníčka ručnej autoumývarky](https://haszno.com/hu/allasok/kulso/756919) – Zvolen · **73** · 🆕
 
 ## AMIGON s. r. o. (1)
 
@@ -161,6 +171,13 @@ Haszno Score: **72**/100
 
 - [Prípravár/prípravárka stavieb](https://haszno.com/hu/allasok/kulso/543944) – Zvolen · **71**
 - [Procesný/-á manažér/-ka v balíkovej logistike](https://haszno.com/hu/allasok/kulso/543318) – Zvolen · **73**
+
+## Manuvia, a. s. (2)
+
+Haszno Score: **73**/100
+
+- [Inžinier/ka pre elektrotechniku](https://haszno.com/hu/allasok/kulso/756910) – Zvolen, okres Zvolen · **73**
+- [Strojný mechanik / zámočník (M/Ž)](https://haszno.com/hu/allasok/kulso/756909) – Zvolen · **73**
 
 ## Mäsokombinát NORD SVIT s.r.o. (1)
 

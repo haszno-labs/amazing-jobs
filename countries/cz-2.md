@@ -6081,12 +6081,12 @@ Haszno Score: **67**/100
 
 ## Mindrift (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738401) – Czechia · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738385) – Czechia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697415) – Czechia · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593052) – Czechia · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/593052) – Czechia · **70**
 
 ## Mindwell (1)
 

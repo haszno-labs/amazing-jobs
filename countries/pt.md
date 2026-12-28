@@ -1,16 +1,14 @@
 # Portugal – Portugália
 
-72 open jobs · 44 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+70 open jobs · 43 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Editorial Production Manager](https://haszno.com/hu/allasok/kulso/752288) – Kairos Labs – Portugal · **70** · 🆕
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Canonical – Lisbon, Portugal · remote · **79** · 🆕
 - [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Inetum – Lisboa, Lisbon, Portugal · remote · **78** · 🆕
-- [Business Travel Consultant - Hebrew - Portugal](https://haszno.com/hu/allasok/kulso/741798) – TripActions – Portugal · remote · **82** · 🆕
-- [Business Travel Consultant - English - Remote Portugal](https://haszno.com/hu/allasok/kulso/741799) – TripActions – Portugal · remote · **82** · 🆕
 
 ## Accenture (1)
 
@@ -62,13 +60,6 @@ Haszno Score: **66**/100
 Haszno Score: **79**/100
 
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Lisbon, Portugal · remote · **79** · 🆕
-
-## Capital on Tap (2)
-
-Haszno Score: **67**/100
-
-- [Team Lead Software Engineer](https://haszno.com/hu/allasok/kulso/455607) – Portugal · remote · **66**
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/455606) – Portugal · remote · **68**
 
 ## Cloudbeds (1)
 
@@ -295,8 +286,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **82**/100
 
-- [Business Travel Consultant - English - Remote Portugal](https://haszno.com/hu/allasok/kulso/741799) – Portugal · remote · **82** · 🆕
-- [Business Travel Consultant - Hebrew - Portugal](https://haszno.com/hu/allasok/kulso/741798) – Portugal · remote · **82** · 🆕
+- [Business Travel Consultant - English - Remote Portugal](https://haszno.com/hu/allasok/kulso/741799) – Portugal · remote · **82**
+- [Business Travel Consultant - Hebrew - Portugal](https://haszno.com/hu/allasok/kulso/741798) – Portugal · remote · **82**
 
 ## Velocix Solutions USA Inc. (1)
 

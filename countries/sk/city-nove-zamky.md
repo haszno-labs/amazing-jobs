@@ -1,8 +1,13 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-58 open jobs · 47 companies · Haszno Score 73/100
+60 open jobs · 48 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/756873) – Manuvia, a. s. – Nové Zámky · **76** · 🆕
+- [Personalista/tka](https://haszno.com/hu/allasok/kulso/756872) – Manuvia, a. s. – Nové Zámky · **78** · 🆕
 
 ## A&amp;V design, s.r.o. (1)
 
@@ -139,6 +144,13 @@ Haszno Score: **79**/100
 Haszno Score: **79**/100
 
 - [Konštruktér/ka v strojárskej výrobe (Inventor user)](https://haszno.com/hu/allasok/kulso/588457) – Nové Zámky · **79**
+
+## Manuvia, a. s. (2)
+
+Haszno Score: **77**/100
+
+- [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/756873) – Nové Zámky · **76** · 🆕
+- [Personalista/tka](https://haszno.com/hu/allasok/kulso/756872) – Nové Zámky · **78** · 🆕
 
 ## MEMOLAK s.r.o. (1)
 

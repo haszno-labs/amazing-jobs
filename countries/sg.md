@@ -85,9 +85,9 @@ Haszno Score: **74**/100
 
 ## Elliott Moss Consulting (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/657152) – Singapore · **65**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/657152) – Singapore · **60**
 
 ## EY (1)
 

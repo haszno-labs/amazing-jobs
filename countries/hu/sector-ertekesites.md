@@ -138,9 +138,9 @@ Haszno Score: **60**/100
 
 ## Bardi Auto Zrt. (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **80**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **75**
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **75**
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/524253) – Hungary · **69**
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/522982) – Eger · **77**
@@ -217,9 +217,9 @@ Haszno Score: **60**/100
 
 ## Bomba Energy Drink Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Direkt értékesítő - slepptúrás](https://haszno.com/hu/allasok/kulso/442447) – Hungary · **65**
+- [Direkt értékesítő - slepptúrás](https://haszno.com/hu/allasok/kulso/442447) – Hungary · **62**
 
 ## Bosch (2)
 
@@ -1697,9 +1697,9 @@ Haszno Score: **78**/100
 
 ## Xerox (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [E-Commerce Retention Strategist](https://haszno.com/hu/allasok/kulso/657111) – Budapest · **75**
+- [E-Commerce Retention Strategist](https://haszno.com/hu/allasok/kulso/657111) – Budapest · **70**
 
 ## Yusen Logistics (2)
 

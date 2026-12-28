@@ -1,13 +1,18 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,075 open jobs · 539 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+1,080 open jobs · 541 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Legend – Bratislava · **76** · 🆕
 - [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Siemens – Žilina · remote · **80** · 🆕
+- [Data &amp; AI Analyst / BI Specialist (Žilina / Bratislava)](https://haszno.com/hu/allasok/kulso/756905) – Ringier Slovakia Media, s. r. o. – Poštová, Žilina-Vlčince · **72** · 🆕
+- [PLC programátor/programátorka](https://haszno.com/hu/allasok/kulso/756904) – VIPO a. s. – Partizánske · **74** · 🆕
+- [Projektový manážér/manažérka](https://haszno.com/hu/allasok/kulso/756903) – VIPO a. s. – Partizánske · **72** · 🆕
+- [Koordinátor/ka výroby (m/ž)](https://haszno.com/hu/allasok/kulso/756878) – Manuvia, a. s. – Nitriansky kraj · **78** · 🆕
+- [Špecialista/tka pre ISO manažment a certifikácie NR](https://haszno.com/hu/allasok/kulso/756874) – Manuvia, a. s. – Nitriansky kraj · **76** · 🆕
 - [Obchodný/á manažér/ka / Team Leader](https://haszno.com/hu/allasok/kulso/755451) – Barbora Birošová – Slovakia · remote · **71** · 🆕
 - [Projektový manažér \| Strategické projekty](https://haszno.com/hu/allasok/kulso/755449) – Unilabs Slovensko, s. r. o. – Digital Park II, Einsteinova 23, Petržalka, Bratislava · **76** · 🆕
 - [Špecialista/ka skladu a výdaja pre NAY (Skalica)](https://haszno.com/hu/allasok/kulso/753865) – NAY a.s. – Mallého 57, Skalica · **86** · 🆕
@@ -1997,10 +2002,12 @@ Haszno Score: **79**/100
 - [Špecialista/Špecialistka finančného controllingu](https://haszno.com/hu/allasok/kulso/574590) – Dolný Kubín · **83**
 - [Špecialista fakturácie / Billing Specialist](https://haszno.com/hu/allasok/kulso/554914) – Bratislava · **86**
 
-## Manuvia, a. s. (15)
+## Manuvia, a. s. (17)
 
 Haszno Score: **73**/100
 
+- [Koordinátor/ka výroby (m/ž)](https://haszno.com/hu/allasok/kulso/756878) – Nitriansky kraj · **78** · 🆕
+- [Špecialista/tka pre ISO manažment a certifikácie NR](https://haszno.com/hu/allasok/kulso/756874) – Nitriansky kraj · **76** · 🆕
 - [Špecialista pre ISO manažment a certifikácie m/ž ( BA/NR/ZA/KE)](https://haszno.com/hu/allasok/kulso/752477) – Slovakia · **68** · 🆕
 - [Projektant/Technický architekt (m/ž) - program REVIT (Ref. č.\: A4646)](https://haszno.com/hu/allasok/kulso/752476) – Bratislava · **78** · 🆕
 - [Network Security Specialista (m/ž) -zScaler, Zero Trust)](https://haszno.com/hu/allasok/kulso/739785) – Slovakia · **70**
@@ -2803,6 +2810,12 @@ Haszno Score: **81**/100
 
 - [Projektový manažér/ manažérka](https://haszno.com/hu/allasok/kulso/585293) – Trenčiansky kraj · **81**
 
+## Ringier Slovakia Media, s. r. o. (1)
+
+Haszno Score: **72**/100
+
+- [Data &amp; AI Analyst / BI Specialist (Žilina / Bratislava)](https://haszno.com/hu/allasok/kulso/756905) – Poštová, Žilina-Vlčince · **72** · 🆕
+
 ## Roland Cosmetics SLOVAKIA, s. r. o. (1)
 
 Haszno Score: **71**/100
@@ -3586,6 +3599,13 @@ Haszno Score: **79**/100
 
 - [Quality System &amp; Assurance Supervisor](https://haszno.com/hu/allasok/kulso/591697) – Veľké Kosihy · **79**
 
+## VIPO a. s. (2)
+
+Haszno Score: **73**/100
+
+- [PLC programátor/programátorka](https://haszno.com/hu/allasok/kulso/756904) – Partizánske · **74** · 🆕
+- [Projektový manážér/manažérka](https://haszno.com/hu/allasok/kulso/756903) – Partizánske · **72** · 🆕
+
 ## VM PROJEKT, s.r.o. (5)
 
 Haszno Score: **75**/100
@@ -3762,11 +3782,11 @@ Haszno Score: **82**/100
 
 ## Zurich Insurance (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Senior IFRS 17 Actuarial Analyst for group project](https://haszno.com/hu/allasok/kulso/735948) – Bratislava · **84**
 - [Junior Actuarial Analyst - suitable for fresh graduates](https://haszno.com/hu/allasok/kulso/735942) – Bratislava · **82**
-- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **67**
+- [Junior Actuarial Reporting Analyst](https://haszno.com/hu/allasok/kulso/504565) – Slovakia · **62**
 
 ## Zurich Insurance Company Ltd, organizačná zložka (7)
 

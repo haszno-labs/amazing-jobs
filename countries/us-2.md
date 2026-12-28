@@ -1,34 +1,10 @@
 # United States – Egyesült Államok
 
-9,577 open jobs · 6,701 companies · Haszno Score 72/100 · 🆕 317 new in 24 h
+9,553 open jobs · 6,692 companies · Haszno Score 72/100 · 🆕 317 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2** · [3](us-3.md) · [4](us-4.md)
-
-## Easyway Concessions LLC (1)
-
-Haszno Score: **70**/100
-
-- [Amusement &amp; Recreation Attendants, itinerant carnival](https://haszno.com/hu/allasok/kulso/705270) – Lauderhill, FL · **70**
-
-## Eaton (1)
-
-Haszno Score: **72**/100
-
-- [Sr Thermal Systems Architect - Data Center Cooling Infrastructure](https://haszno.com/hu/allasok/kulso/631211) – United States · **72**
-
-## Eaton Management LLC (1)
-
-Haszno Score: **79**/100
-
-- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/699107) – Memphis, TN · **79**
-
-## Eaton Ranch (1)
-
-Haszno Score: **71**/100
-
-- [General Ranch Hand](https://haszno.com/hu/allasok/kulso/700466) – Lindsay, MT · **71**
 
 ## EBQ (1)
 
@@ -3430,12 +3406,6 @@ Haszno Score: **68**/100
 
 - [Housekeeping](https://haszno.com/hu/allasok/kulso/704727) – West Yellowstone, MT · **68**
 
-## Generator Health (1)
-
-Haszno Score: **61**/100
-
-- [Clinical Operations Specialist](https://haszno.com/hu/allasok/kulso/488699) – United States · remote · **61**
-
 ## Genesis Consulting Partners, LLC (15)
 
 Haszno Score: **83**/100
@@ -6562,9 +6532,9 @@ Haszno Score: **73**/100
 
 ## Human Interest (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Advisor Sales Executive](https://haszno.com/hu/allasok/kulso/582811) – United States · **65**
+- [Advisor Sales Executive](https://haszno.com/hu/allasok/kulso/582811) – United States · **63**
 
 ## Humana (16)
 
@@ -7302,12 +7272,11 @@ Haszno Score: **68**/100
 
 - [Director, Government Affairs &amp; Community Engagement](https://haszno.com/hu/allasok/kulso/513322) – United States · **68**
 
-## Ironclad (2)
+## Ironclad (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
 - [RVP, Enterprise Sales Leader](https://haszno.com/hu/allasok/kulso/573036) – United States · remote · **69**
-- [Director, Enterprise Sales, Key Accounts](https://haszno.com/hu/allasok/kulso/488700) – United States · remote · **64**
 
 ## Irth (1)
 
@@ -9057,12 +9026,6 @@ Haszno Score: **63**/100
 Haszno Score: **66**/100
 
 - [General farmworker](https://haszno.com/hu/allasok/kulso/705152) – Ventress, LA · **66**
-
-## JumpCloud (1)
-
-Haszno Score: **62**/100
-
-- [Director, Product Marketing Management - United States](https://haszno.com/hu/allasok/kulso/488708) – United States · remote · **62**
 
 ## June Ivy LLC (1)
 
@@ -11296,9 +11259,9 @@ Haszno Score: **65**/100
 
 - [Senior Accounting Manager](https://haszno.com/hu/allasok/kulso/529596) – United States · **65**
 
-## Lemonade (8)
+## Lemonade (7)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Senior Insurance Product Manager, Property](https://haszno.com/hu/allasok/kulso/630767) – United States · remote · **73**
 - [Director of Multifamily Partnerships](https://haszno.com/hu/allasok/kulso/630763) – United States · remote · **77**
@@ -11307,7 +11270,6 @@ Haszno Score: **73**/100
 - [CLX Car Advocate, File Owner](https://haszno.com/hu/allasok/kulso/630752) – United States · remote · **73**
 - [Agency Partner Manager-Midwest Region](https://haszno.com/hu/allasok/kulso/630751) – United States · remote · **73**
 - [Actuarial Associate, Car](https://haszno.com/hu/allasok/kulso/630747) – United States · remote · **75**
-- [Associate Insurance Product Manager, Car](https://haszno.com/hu/allasok/kulso/504390) – United States · remote · **68**
 
 ## Lennard Ag (2)
 
@@ -12343,3 +12305,37 @@ Haszno Score: **62**/100
 Haszno Score: **60**/100
 
 - [Landscape laborer](https://haszno.com/hu/allasok/kulso/704859) – East Hampton, NY · **60**
+
+## Main Street Landscape Company (1)
+
+Haszno Score: **63**/100
+
+- [Landscape Technician](https://haszno.com/hu/allasok/kulso/700717) – Lebanon, TN · **63**
+
+## MainSpring (1)
+
+Haszno Score: **65**/100
+
+- [Senior Developer – FileMaker Platform](https://haszno.com/hu/allasok/kulso/647932) – United States · **65**
+
+## Mainstay Farming Partnership (1)
+
+Haszno Score: **66**/100
+
+- [Farm Operator](https://haszno.com/hu/allasok/kulso/705078) – Kewanna, IN · **66**
+
+## MaintainX (5)
+
+Haszno Score: **75**/100
+
+- [Senior Project and Program Manager, Marketing Brand Creative](https://haszno.com/hu/allasok/kulso/652052) – United States · remote · **76**
+- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/623727) – Austin, TX · **78**
+- [Inside Sales Representative - Enterprise](https://haszno.com/hu/allasok/kulso/602394) – United States · remote · **75**
+- [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/602393) – United States · remote · **75**
+- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/594836) – San Francisco, CA · **71**
+
+## Majestic Steakhouse, LLC (1)
+
+Haszno Score: **76**/100
+
+- [Food Preparation Workers](https://haszno.com/hu/allasok/kulso/704908) – Benton, KY · **76**

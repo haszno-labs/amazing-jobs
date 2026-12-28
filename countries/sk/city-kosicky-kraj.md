@@ -1,11 +1,12 @@
 # Košický kraj · Slovakia – Szlovákia
 
-124 open jobs · 86 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+125 open jobs · 87 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Stevard v reštauračnom vozni](https://haszno.com/hu/allasok/kulso/756882) – DZT Service s. r. o. – Košický kraj · **71** · 🆕
 - [Chladiar / Montážnik klimatizácií a tepelných čerpadiel s praxou](https://haszno.com/hu/allasok/kulso/752481) – CLEVERMONT s.r.o. – Prešovský kraj, Košický kraj · **79** · 🆕
 
 ## ABB Robotics Slovakia s. r. o. (2)
@@ -121,6 +122,12 @@ Haszno Score: **71**/100
 Haszno Score: **81**/100
 
 - [Stavbyvedúci \| Pozemné stavby v SR a ČR (m/ž)](https://haszno.com/hu/allasok/kulso/576763) – Bratislavský kraj, Košický kraj · **81**
+
+## DZT Service s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Stevard v reštauračnom vozni](https://haszno.com/hu/allasok/kulso/756882) – Košický kraj · **71** · 🆕
 
 ## EKOPLAST RA s.r.o. (1)
 

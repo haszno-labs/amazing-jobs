@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-293 open jobs · 201 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
+293 open jobs · 201 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/750287) – Mercarius Kft. – Budaörs · **85** · 🆕
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750291) – Vitanika Karbantarto és Szolgáltató Zrt. – Érd · **81** · 🆕
@@ -23,7 +23,6 @@
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/740986) – Kuka Hungaria Kft. – Fuzesgyarmat · **85** · 🆕
 - [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/740988) – Kvv Zrt. – Hungary · **78** · 🆕
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/739197) – Processhunt Kft. – Pest · **88** · 🆕
-- [Építőipari Projektmenedzser / Építésvezető](https://haszno.com/hu/allasok/kulso/740962) – Ekisz Kft. – Hungary · **70** · 🆕
 
 ## AFRY (1)
 
@@ -351,7 +350,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Építőipari Projektmenedzser / Építésvezető](https://haszno.com/hu/allasok/kulso/740962) – Hungary · **70** · 🆕
+- [Építőipari Projektmenedzser / Építésvezető](https://haszno.com/hu/allasok/kulso/740962) – Hungary · **70**
 
 ## Enloyd Kft. (1)
 
@@ -441,9 +440,9 @@ Haszno Score: **77**/100
 
 ## Fressnapf Deutschland (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [I2P Digital Process Architect](https://haszno.com/hu/allasok/kulso/581802) – Budapest · **75**
+- [I2P Digital Process Architect](https://haszno.com/hu/allasok/kulso/581802) – Budapest · **73**
 
 ## Fuyao Glass Eastern Europe Kft. (1)
 

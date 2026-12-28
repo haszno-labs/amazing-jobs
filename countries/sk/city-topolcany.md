@@ -1,11 +1,12 @@
 # Topoľčany · Slovakia – Szlovákia
 
-55 open jobs · 30 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+56 open jobs · 30 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Kontrolór/ka kvality](https://haszno.com/hu/allasok/kulso/756877) – Manuvia, a. s. – Topoľčany, okres Topolčany · **76** · 🆕
 - [Analytik/-čka nákladov](https://haszno.com/hu/allasok/kulso/752473) – Lugera &amp; Maklér spol.s r.o. – Topolčany · **78** · 🆕
 
 ## AB-COM, s.r.o. (1)
@@ -111,10 +112,11 @@ Haszno Score: **73**/100
 - [Senior Optical Engineer/-ka](https://haszno.com/hu/allasok/kulso/541457) – Topolčany · **74**
 - [Lead design engineer](https://haszno.com/hu/allasok/kulso/541450) – Topolčany · **76**
 
-## Manuvia, a. s. (2)
+## Manuvia, a. s. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [Kontrolór/ka kvality](https://haszno.com/hu/allasok/kulso/756877) – Topoľčany, okres Topolčany · **76** · 🆕
 - [Monter/ka - práca na 1 zmenu Topoľčany](https://haszno.com/hu/allasok/kulso/641144) – Topoľčany · **71**
 - [Monter/ka - práca na 1 zmenu Topoľčany](https://haszno.com/hu/allasok/kulso/640349) – Topoľčany · **71**
 

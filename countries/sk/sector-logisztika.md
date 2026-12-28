@@ -1,12 +1,13 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-143 open jobs · 104 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+144 open jobs · 105 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Supply Chain &amp; Packaging Engineer](https://haszno.com/hu/allasok/kulso/752015) – OPmobility – Lozorno · remote · **84** · 🆕
+- [Špeditér/ -ka / Disponent/ -ka kamiónovej prepravy](https://haszno.com/hu/allasok/kulso/756918) – SCHNELL Slovakia s.r.o. – Banská Bystrica · **75** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
@@ -248,9 +249,9 @@ Haszno Score: **81**/100
 
 ## GreenChem SK, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Supply chain administrator - Plánovač/ka cisternových závozov](https://haszno.com/hu/allasok/kulso/582546) – Nobelova 34, Bratislava · **79**
+- [Supply chain administrator - Plánovač/ka cisternových závozov](https://haszno.com/hu/allasok/kulso/582546) – Nobelova 34, Bratislava · **81**
 
 ## Hanon Systems Slovakia s.r.o. (1)
 
@@ -516,6 +517,12 @@ Haszno Score: **69**/100
 Haszno Score: **75**/100
 
 - [Project Logistic Coordinator](https://haszno.com/hu/allasok/kulso/576847) – Karadžičova 16, Ružinov · **75**
+
+## SCHNELL Slovakia s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Špeditér/ -ka / Disponent/ -ka kamiónovej prepravy](https://haszno.com/hu/allasok/kulso/756918) – Banská Bystrica · **75** · 🆕
 
 ## Segula Slovensko s.r.o. (3)
 

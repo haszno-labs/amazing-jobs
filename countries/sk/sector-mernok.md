@@ -1,12 +1,17 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-719 open jobs · 370 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+724 open jobs · 371 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75** · 🆕
+- [Strojný konštruktér/konštruktérka](https://haszno.com/hu/allasok/kulso/756902) – VIPO a. s. – Partizánske · **72** · 🆕
+- [Technik/Technička údržby - elektro](https://haszno.com/hu/allasok/kulso/756896) – MEGGLE Slovakia s. r. o. – Studená 35, Bratislava · **78** · 🆕
+- [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/756889) – ANDRITZ Slovakia s.r.o. – Humenné · **86** · 🆕
+- [Inžinier TZB do stavebnej spoločnosti (m/ž)](https://haszno.com/hu/allasok/kulso/756869) – Manuvia, a. s. – Nitra · **78** · 🆕
+- [3D merací Technik/Technička, Topoľčany](https://haszno.com/hu/allasok/kulso/756868) – Manuvia, a. s. – Nitriansky kraj · **78** · 🆕
 - [Project Engineer for Excitation Projects (m/f)](https://haszno.com/hu/allasok/kulso/755462) – ANDRITZ Slovakia s.r.o. – Spišská Nová Ves · **90** · 🆕
 - [Technik/čka BOZP a OPP pre výrobnú spoločnosť](https://haszno.com/hu/allasok/kulso/753870) – SLOVAK INDUSTRIAL GROUP VIHORLAT s.r.o. – Továrenská 6, Michalovce · **77** · 🆕
 
@@ -103,10 +108,11 @@ Haszno Score: **76**/100
 
 - [Zdravotnícky laborant/ka na Oddelenie klinickej mikrobiológie](https://haszno.com/hu/allasok/kulso/566363) – Andreja Žarnova 11, Trnava · **76**
 
-## ANDRITZ Slovakia s.r.o. (4)
+## ANDRITZ Slovakia s.r.o. (5)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/756889) – Humenné · **86** · 🆕
 - [Project Engineer for Excitation Projects (m/f)](https://haszno.com/hu/allasok/kulso/755462) – Spišská Nová Ves · **90** · 🆕
 - [Junior Site Technician](https://haszno.com/hu/allasok/kulso/592244) – Nitriansky kraj · **75**
 - [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/582449) – Humenné · **72**
@@ -411,9 +417,9 @@ Haszno Score: **80**/100
 
 ## Convatec (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Technician I](https://haszno.com/hu/allasok/kulso/461706) – Slovakia · **61**
+- [Technician I](https://haszno.com/hu/allasok/kulso/461706) – Slovakia · **56**
 
 ## Copo Slovakia s.r.o. (1)
 
@@ -1320,10 +1326,13 @@ Haszno Score: **79**/100
 - [Inžinier/Inžinierka zavádzania výrobných technológií (FAT/SAT)](https://haszno.com/hu/allasok/kulso/546378) – Nitriansky kraj · **84**
 - [Inžinier/inžinierka kvality \| Staňte sa súčasťou tímu kvality v medzinárodnej výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/546371) – Trnavský kraj · **86**
 
-## Manuvia, a. s. (16)
+## Manuvia, a. s. (19)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Inžinier/ka pre elektrotechniku](https://haszno.com/hu/allasok/kulso/756910) – Zvolen, okres Zvolen · **73**
+- [Inžinier TZB do stavebnej spoločnosti (m/ž)](https://haszno.com/hu/allasok/kulso/756869) – Nitra · **78** · 🆕
+- [3D merací Technik/Technička, Topoľčany](https://haszno.com/hu/allasok/kulso/756868) – Nitriansky kraj · **78** · 🆕
 - [Technik bioplynovej stanice (m/ž)](https://haszno.com/hu/allasok/kulso/636614) – Sačurov · **78**
 - [Revízny technik zdvíhacích zariadení (m/ž), región Nitra](https://haszno.com/hu/allasok/kulso/545780) – Nitriansky kraj · **64**
 - [Procesný inžinier pre štíhlu výrobu (m/ž)](https://haszno.com/hu/allasok/kulso/545617) – Nové Mesto nad Váhom · **69**
@@ -1408,10 +1417,10 @@ Haszno Score: **70**/100
 
 ## MEGGLE Slovakia s. r. o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Junior energetik/energetička](https://haszno.com/hu/allasok/kulso/554490) – Studená ulica 35, Bratislava · **74**
-- [Technik/Technička údržby - elektro](https://haszno.com/hu/allasok/kulso/554489) – Studená 35, Bratislava · **74**
+- [Technik/Technička údržby - elektro](https://haszno.com/hu/allasok/kulso/756896) – Studená 35, Bratislava · **78** · 🆕
+- [Junior energetik/energetička](https://haszno.com/hu/allasok/kulso/554490) – Studená ulica 35, Bratislava · **76**
 
 ## Mestská časť Bratislava-Petržalka (1)
 
@@ -2396,6 +2405,12 @@ Haszno Score: **75**/100
 - [Quality Engineer for new production](https://haszno.com/hu/allasok/kulso/564281) – Nové Mesto nad Váhom District · **80**
 - [Interný tréner elektrotechniky s § 22 (m/ž) - Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/553748) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **74**
 - [EHS Project Manager](https://haszno.com/hu/allasok/kulso/552240) – Nové Mesto nad Váhom District · **78**
+
+## VIPO a. s. (1)
+
+Haszno Score: **72**/100
+
+- [Strojný konštruktér/konštruktérka](https://haszno.com/hu/allasok/kulso/756902) – Partizánske · **72** · 🆕
 
 ## Virtual Reality Media, a.s. (1)
 

@@ -1,12 +1,8 @@
 # Kaposvár · Hungary – Magyarország
 
-16 open jobs · 14 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+16 open jobs · 14 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Fiókvezető - Kaposvár](https://haszno.com/hu/allasok/kulso/741077) – Unicredit Bank Zrt. – Kaposvár · **85** · 🆕
 
 ## Adokontroll Bt. (1)
 
@@ -92,4 +88,4 @@ Haszno Score: **77**/100
 
 Haszno Score: **85**/100
 
-- [Fiókvezető - Kaposvár](https://haszno.com/hu/allasok/kulso/741077) – Kaposvár · **85** · 🆕
+- [Fiókvezető - Kaposvár](https://haszno.com/hu/allasok/kulso/741077) – Kaposvár · **85**

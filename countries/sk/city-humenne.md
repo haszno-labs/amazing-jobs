@@ -1,13 +1,19 @@
 # Humenné · Slovakia – Szlovákia
 
-22 open jobs · 17 companies · Haszno Score 75/100
+24 open jobs · 18 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## ANDRITZ Slovakia s.r.o. (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
-Haszno Score: **80**/100
+- [Oftalmológ](https://haszno.com/hu/allasok/kulso/756900) – PATRIX Quality s. r. o. – Humenné · **65** · 🆕
+- [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/756889) – ANDRITZ Slovakia s.r.o. – Humenné · **86** · 🆕
 
+## ANDRITZ Slovakia s.r.o. (5)
+
+Haszno Score: **81**/100
+
+- [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/756889) – Humenné · **86** · 🆕
 - [Zvárač CO2/TIG (m/ž)](https://haszno.com/hu/allasok/kulso/697578) – Humenné · **86**
 - [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/582449) – Humenné · **72**
 - [Senior Method Engineer/Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/582238) – Humenné · **81**
@@ -72,6 +78,12 @@ Haszno Score: **82**/100
 Haszno Score: **79**/100
 
 - [Vedúci/Vedúca plánovania výroby a projektov](https://haszno.com/hu/allasok/kulso/585358) – Humenné · **79**
+
+## PATRIX Quality s. r. o. (1)
+
+Haszno Score: **65**/100
+
+- [Oftalmológ](https://haszno.com/hu/allasok/kulso/756900) – Humenné · **65** · 🆕
 
 ## PLASTOBAL SK s. r. o. (3)
 

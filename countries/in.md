@@ -1,10 +1,10 @@
 # India
 
-318 open jobs · 216 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
+318 open jobs · 216 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Application Engineer](https://haszno.com/hu/allasok/kulso/753717) – EXL – Bengaluru, Karnataka, India · **73** · 🆕
 - [AI-Native Product Engineer](https://haszno.com/hu/allasok/kulso/752260) – Canibuild Au Pty Ltd – India · **81** · 🆕
@@ -20,7 +20,6 @@
 - [Customer Success Manager (CSM)](https://haszno.com/hu/allasok/kulso/747727) – Nestifytech Solutions Private Limited – India · **78** · 🆕
 - [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/747759) – Firework – India · **73** · 🆕
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/739735) – Hitachi Energy – Bengaluru, Karnataka, India · **74** · 🆕
-- [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – EXL – Noida, Uttar Pradesh, India · **78** · 🆕
 
 ## 30 Sundays (1)
 
@@ -439,7 +438,7 @@ Haszno Score: **80**/100
 Haszno Score: **72**/100
 
 - [Application Engineer](https://haszno.com/hu/allasok/kulso/753717) – Bengaluru, Karnataka, India · **73** · 🆕
-- [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – Noida, Uttar Pradesh, India · **78** · 🆕
+- [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – Noida, Uttar Pradesh, India · **78**
 - [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – Noida, Uttar Pradesh, India · **76**
 - [3628804-Executives](https://haszno.com/hu/allasok/kulso/715328) – Kochi, Kerala, India · **76**
 - [1984776-Manager](https://haszno.com/hu/allasok/kulso/685109) – Gurugram, Haryana, India · **74**
@@ -1109,9 +1108,9 @@ Haszno Score: **76**/100
 
 ## Sapiens (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Senior Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605758) – Bengaluru, Karnataka, India · **71**
+- [Senior Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/605758) – Bengaluru, Karnataka, India · **66**
 
 ## SCIKIQ (1)
 

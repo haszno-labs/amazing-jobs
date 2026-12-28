@@ -183,10 +183,10 @@ Haszno Score: **77**/100
 
 ## Bkk Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Senior HR generalista](https://haszno.com/hu/allasok/kulso/660431) – Budapest · **82**
-- [Senior HR generalista](https://haszno.com/hu/allasok/kulso/589213) – Hungary · **77**
+- [Senior HR generalista](https://haszno.com/hu/allasok/kulso/589213) – Hungary · **75**
 
 ## Bonitas Befektetesi Alapkezelo Zrt. (1)
 
@@ -496,9 +496,9 @@ Haszno Score: **81**/100
 
 ## Fejer Megyei Szent Gyorgy Egyetemi Oktato Kórház (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Székesfehérvár · **73**
+- [Humánpolitikai referens](https://haszno.com/hu/allasok/kulso/589211) – Székesfehérvár · **71**
 
 ## Felegyhazi Pekseg Kft. (1)
 
@@ -1054,10 +1054,10 @@ Haszno Score: **86**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (3)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/589049) – Budapest · **85**
-- [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/585209) – Budapest · **84**
+- [Termésnövelő anyag engedélyezési referens](https://haszno.com/hu/allasok/kulso/585209) – Budapest · **79**
 - [Közbeszerzési referens](https://haszno.com/hu/allasok/kulso/459137) – Budapest · **83**
 
 ## Nemzeti Közszolgálati Egyetem (1)
@@ -1075,9 +1075,9 @@ Haszno Score: **74**/100
 
 ## Nof Nonprofit Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Jogász (jogi előadó/kamarai jogtanácsos)](https://haszno.com/hu/allasok/kulso/450717) – Budapest · **81**
+- [Jogász (jogi előadó/kamarai jogtanácsos)](https://haszno.com/hu/allasok/kulso/450717) – Budapest · **78**
 
 ## Nurse Kft. (1)
 
@@ -1238,9 +1238,9 @@ Haszno Score: **64**/100
 
 ## Rossmann Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [HR Business Partner](https://haszno.com/hu/allasok/kulso/450695) – Üllő · **78**
+- [HR Business Partner](https://haszno.com/hu/allasok/kulso/450695) – Üllő · **75**
 
 ## Rudi Transport Kft (1)
 

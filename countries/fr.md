@@ -1,15 +1,14 @@
 # France – Franciaország
 
-709 open jobs · 89 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+709 open jobs · 89 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Stage - Assistant(e) Chargé de recrutement &amp; projets rh…](https://haszno.com/hu/allasok/kulso/745733) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage - Assistant(e) Amélioration Continue Transports &amp;…](https://haszno.com/hu/allasok/kulso/745734) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – Samsara – France · **77** · 🆕
-- [Technical Sales Specialist (Electrical Market)](https://haszno.com/hu/allasok/kulso/741795) – Ajax Systems – France · remote · **82** · 🆕
 
 ## Accenture France (1)
 
@@ -78,7 +77,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **82**/100
 
-- [Technical Sales Specialist (Electrical Market)](https://haszno.com/hu/allasok/kulso/741795) – France · remote · **82** · 🆕
+- [Technical Sales Specialist (Electrical Market)](https://haszno.com/hu/allasok/kulso/741795) – France · remote · **82**
 
 ## Alan (4)
 

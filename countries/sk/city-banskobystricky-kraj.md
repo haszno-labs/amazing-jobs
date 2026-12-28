@@ -1,8 +1,12 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-74 open jobs · 44 companies · Haszno Score 74/100
+77 open jobs · 46 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Údržba elektro/ elektrikár (m/ž)](https://haszno.com/hu/allasok/kulso/756870) – Manuvia, a. s. – Banskobystrický kraj · **78** · 🆕
 
 ## ADOS MEDICUS, s.r.o. (1)
 
@@ -139,6 +143,13 @@ Haszno Score: **79**/100
 - [Vedúci údržby výrobných zariadení \| Banskobystrický kraj](https://haszno.com/hu/allasok/kulso/585553) – Banskobystrický kraj · **81**
 - [CNC zoraďovač/zoraďovačka - sústruhy a frézy](https://haszno.com/hu/allasok/kulso/585547) – Banskobystrický kraj · **79**
 - [Vedúci/Vedúca laboratória \| Príležitosť pre skúseného lídra/líderku v oblasti analytickej chémie](https://haszno.com/hu/allasok/kulso/549345) – Banskobystrický kraj · **77**
+
+## Manuvia, a. s. (2)
+
+Haszno Score: **76**/100
+
+- [Bankár/ka](https://haszno.com/hu/allasok/kulso/756908) – Banskobystrický kraj · **73**
+- [Údržba elektro/ elektrikár (m/ž)](https://haszno.com/hu/allasok/kulso/756870) – Banskobystrický kraj · **78** · 🆕
 
 ## MOVYS, a.s. (1)
 
@@ -285,6 +296,12 @@ Haszno Score: **78**/100
 Haszno Score: **71**/100
 
 - [Obchodný zástupca pre Rimavskú Sobotu a okolie](https://haszno.com/hu/allasok/kulso/554360) – Banskobystrický kraj · **71**
+
+## Z - TRADE SK s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Obchodní zástupce (m/ž) pro Nitranský, Banskobystrický, Trnavský kraj](https://haszno.com/hu/allasok/kulso/608938) – Banskobystrický kraj, Trnavský kraj, Nitranský kraj · **69**
 
 ## Záchranná zdravotná služba Bratislava (1)
 

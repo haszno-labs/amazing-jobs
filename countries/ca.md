@@ -1,6 +1,6 @@
 # Canada – Kanada
 
-426 open jobs · 256 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
+418 open jobs · 256 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -687,10 +687,10 @@ Haszno Score: **75**/100
 
 ## GoodLife Fitness Centres Inc. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Associate Relations Investigator - Remote in Canada](https://haszno.com/hu/allasok/kulso/582846) – Canada · **74**
-- [Security Analyst - Remote in Canada](https://haszno.com/hu/allasok/kulso/582794) – Canada · **76**
+- [Security Analyst - Remote in Canada](https://haszno.com/hu/allasok/kulso/582794) – Canada · **74**
 
 ## Grafana Labs (1)
 
@@ -900,22 +900,15 @@ Haszno Score: **64**/100
 
 - [Développeur·euse IA appliquée](https://haszno.com/hu/allasok/kulso/527320) – Montreal, Quebec, Canada · **64**
 
-## Lightspeed Commerce (12)
+## Lightspeed Commerce (5)
 
-Haszno Score: **70**/100
+Haszno Score: **74**/100
 
 - [Strategic Payments Partnerships Director](https://haszno.com/hu/allasok/kulso/630856) – Canada · remote · **71**
 - [Senior Director, Engineering – Retail Platform](https://haszno.com/hu/allasok/kulso/630815) – Canada · remote · **75**
 - [Sales Performance Manager (12 month contract)](https://haszno.com/hu/allasok/kulso/630810) – Canada · remote · **75**
 - [Inbound Sales Development Representative](https://haszno.com/hu/allasok/kulso/630800) – Canada · remote · **77**
 - [Outbound Sales Development Representative - Calgary](https://haszno.com/hu/allasok/kulso/573026) – Canada · remote · **73**
-- [Manager, Outbound Account Executive - Vancouver](https://haszno.com/hu/allasok/kulso/492011) – Canada · remote · **68**
-- [Staff Technical Program Manager - Incident Management and Risk](https://haszno.com/hu/allasok/kulso/492004) – Canada · remote · **66**
-- [Staff Technical Program Manager, Agentic Engineering](https://haszno.com/hu/allasok/kulso/492000) – Canada · remote · **64**
-- [Manager, Outbound Account Executive - Calgary](https://haszno.com/hu/allasok/kulso/491996) – Canada · remote · **68**
-- [Software Development Manager](https://haszno.com/hu/allasok/kulso/491994) – Canada · remote · **68**
-- [Outbound Account Executive - Calgary](https://haszno.com/hu/allasok/kulso/491992) – Canada · remote · **68**
-- [Senior Software Developer](https://haszno.com/hu/allasok/kulso/491990) – Canada · remote · **70**
 
 ## Limbic (1)
 
@@ -964,10 +957,10 @@ Haszno Score: **78**/100
 
 ## Manulife (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/610162) – Toronto, Ontario, Canada · **74**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605757) – Toronto, Ontario, Canada · **74**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/605757) – Toronto, Ontario, Canada · **69**
 
 ## Masabi (1)
 
@@ -1575,16 +1568,15 @@ Haszno Score: **73**/100
 
 - [Service Operations Lead](https://haszno.com/hu/allasok/kulso/517266) – Canada · **73**
 
-## Vantage (6)
+## Vantage (5)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/737490) – Canada · remote · **84**
 - [Sr People Partner](https://haszno.com/hu/allasok/kulso/737486) – Canada · remote · **82**
 - [Senior Engineer](https://haszno.com/hu/allasok/kulso/520849) – Canada · remote · **77**
 - [Staff Engineer](https://haszno.com/hu/allasok/kulso/520847) – Canada · remote · **73**
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/520841) – Canada · remote · **77**
-- [Senior Engineer, AI &amp; Data Platform](https://haszno.com/hu/allasok/kulso/488706) – Canada · remote · **68**
 
 ## Varicent (1)
 

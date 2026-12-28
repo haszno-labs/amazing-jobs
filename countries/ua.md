@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-33 open jobs · 22 companies · Haszno Score 72/100
+32 open jobs · 22 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,12 +19,11 @@ Haszno Score: **68**/100
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/513324) – Ukraine · **68**
 - [Junior 2D Motion Designer](https://haszno.com/hu/allasok/kulso/509177) – Ukraine · **68**
 
-## Binance (2)
+## Binance (1)
 
-Haszno Score: **71**/100
+Haszno Score: **77**/100
 
 - [Customer Service Representative ( Ukrainian &amp; English)](https://haszno.com/hu/allasok/kulso/491750) – Ukraine · remote · **77**
-- [General Manager, Ukraine](https://haszno.com/hu/allasok/kulso/443154) – Ukraine · remote · **65**
 
 ## Boosta (3)
 

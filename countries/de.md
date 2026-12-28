@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,436 open jobs · 916 companies · Haszno Score 75/100 · 🆕 150 new in 24 h
+2,435 open jobs · 916 companies · Haszno Score 75/100 · 🆕 86 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (150)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (86)
 
 - [Senior Customer Success Manager - French speaking (Remote)](https://haszno.com/hu/allasok/kulso/753764) – n8n – Germany · remote · **93** · 🆕
 - [Rechtsanwalt (m/w/d) auf selbständiger Basis u.a Versicherungsrecht / Arbeitsrec](https://haszno.com/hu/allasok/kulso/752230) – Kanzlei Dawood – Germany · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/747388) – Camunda – Remote, Remote · **78** · 🆕
 - [Enterprise Account Executive III - Nordic](https://haszno.com/hu/allasok/kulso/747387) – Camunda – Remote, Remote · **76** · 🆕
 - [Enterprise Account Executive II - UAE](https://haszno.com/hu/allasok/kulso/747386) – Camunda – Remote, Remote · **78** · 🆕
-- … 110 more, marked 🆕 in the company list (all parts)
+- … 46 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (7)
 
@@ -525,15 +525,14 @@ Haszno Score: **73**/100
 
 - [Manager, Forward Deployed Engineering](https://haszno.com/hu/allasok/kulso/684194) – Munich · **73**
 
-## Apaleo (5)
+## Apaleo (4)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Onboarding Manager, DACH (f/m/d)](https://haszno.com/hu/allasok/kulso/756409) – Germany · remote · **82** · 🆕
 - [Sales Solutions Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/756408) – Germany · remote · **82** · 🆕
 - [Senior Bilanzbuchhalter\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/512961) – Munich, Bavaria, Germany · **69**
 - [Senior Bilanzbuchhalter\*in - Teilzeit (m/w/d)](https://haszno.com/hu/allasok/kulso/512960) – Munich, Bavaria, Germany · **69**
-- [Sales Solutions Manager (f/m/d)](https://haszno.com/hu/allasok/kulso/484794) – Germany · remote · **75**
 
 ## appinio (1)
 
@@ -1134,69 +1133,69 @@ Haszno Score: **66**/100
 
 Haszno Score: **86**/100
 
-- [(Senior) SAP SmartRecruiters Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/742810) – Heidelberg, Baden-Württemberg, Deutschland · **88** · 🆕
-- [(Senior) AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/742809) – Bautzen, Sachsen, Deutschland · **86** · 🆕
-- [Werkstudent - AI Manager Support (m/w/d)](https://haszno.com/hu/allasok/kulso/742808) – Heidelberg, Baden-Württemberg, Deutschland · **84** · 🆕
-- [SAP Transformation Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/742807) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Solution Architect SAP SuccessFactors (m/w/d)](https://haszno.com/hu/allasok/kulso/742806) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) SAP SuccessFactors Consultant – Employee Central mit Schwerpunkt Integration (m/w/d)](https://haszno.com/hu/allasok/kulso/742805) – Heidelberg, Baden-Württemberg, Deutschland · **88** · 🆕
-- [HR Business Architect – SuccessFactors (m/w/d)](https://haszno.com/hu/allasok/kulso/742804) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) SAP SuccessFactors Consultant (all genders) - Employee Central (EC) Payroll (m/w/d)](https://haszno.com/hu/allasok/kulso/742803) – Heidelberg, Baden-Württemberg, Deutschland · **88** · 🆕
-- [(Senior) SAP SuccessFactors Consultant – Compensation / Performance &amp; Goals (m/w/d)](https://haszno.com/hu/allasok/kulso/742802) – Heidelberg, Baden-Württemberg, Deutschland · **88** · 🆕
-- [(Senior) SAP SuccessFactors Consultant – Learning (m/w/d)](https://haszno.com/hu/allasok/kulso/742801) – Heidelberg, Baden-Württemberg, Deutschland · **88** · 🆕
-- [(Senior) Cloud Integration Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/742800) – Heidelberg, Baden-Württemberg, Deutschland · **88** · 🆕
-- [(Senior) ABAP HCM Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/742799) – Heidelberg, Baden-Württemberg, Deutschland · **88** · 🆕
-- [(Senior) SAP HCM Allrounder (m/w/d)](https://haszno.com/hu/allasok/kulso/742798) – Heidelberg, Baden-Württemberg, Deutschland · **88** · 🆕
-- [(Senior) SAP SuccessFactors Consultant – Onboarding (m/w/d)](https://haszno.com/hu/allasok/kulso/742797) – Homeoffice, Remote · **88** · 🆕
-- [(Senior) SAP HCM Payroll Consultant (all genders)](https://haszno.com/hu/allasok/kulso/742796) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Senior Consultant Supply Chain Performance Improvement (m/w/d)](https://haszno.com/hu/allasok/kulso/742795) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) Expert Material Master Data &amp; End-to-End Product Data (m/w/d)](https://haszno.com/hu/allasok/kulso/742794) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) Consultant SAP System Performance Optimisation (m/w/d)](https://haszno.com/hu/allasok/kulso/742793) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Senior Consultant SAP S/4HANA Service (m/w/d)](https://haszno.com/hu/allasok/kulso/742792) – Homeoffice, Remote · **86** · 🆕
-- [(Senior) Consultant SAP LE/MM im Application Management Support (m/w/d)](https://haszno.com/hu/allasok/kulso/742791) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) Consultant SAP PP/PS/PM im Application Management Support (m/w/d)](https://haszno.com/hu/allasok/kulso/742790) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Solution Architect SAP DM (m/w/d)](https://haszno.com/hu/allasok/kulso/742789) – Homeoffice, Remote · **86** · 🆕
-- [Senior Consultant SAP QM (m/w/d)](https://haszno.com/hu/allasok/kulso/742788) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) Consultant SAP PLM (m/w/d)](https://haszno.com/hu/allasok/kulso/742787) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Senior Consultant SAP PPM/CPM/PS (m/w/d)](https://haszno.com/hu/allasok/kulso/742786) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Senior Consultant SAP PP - S/4HANA Manufacturing (m/w/d)](https://haszno.com/hu/allasok/kulso/742785) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Senior Consultant SAP MM - S/4HANA Sourcing and Procurement (m/w/d)](https://haszno.com/hu/allasok/kulso/742784) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Werkstudent - SAP Beratung (m/w/d)](https://haszno.com/hu/allasok/kulso/742783) – Heidelberg, Baden-Württemberg, Deutschland · **84** · 🆕
-- [Senior Consultant SAP DM (m/w/d) Digital Manufacturing](https://haszno.com/hu/allasok/kulso/742782) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) Consultant Business Process Management / Supply Chain Management (m/w/d)](https://haszno.com/hu/allasok/kulso/742781) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) Consultant SAP PP/DS (m/w/d) Supply Chain Planning](https://haszno.com/hu/allasok/kulso/742780) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Senior Business Consultant Supply Chain Planning (m/w/d)](https://haszno.com/hu/allasok/kulso/742779) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Senior / Principal Consultant SAP IBP (m/w/d) Supply Chain Planning](https://haszno.com/hu/allasok/kulso/742778) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) Consultant Global E-invoicing SAP FI (m/w/d)](https://haszno.com/hu/allasok/kulso/742777) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Senior Consultant SAP Security (m/w/d)](https://haszno.com/hu/allasok/kulso/742776) – Heidelberg, Baden-Württemberg, Deutschland · **88** · 🆕
-- [(Senior) Consultant SAP SuccessFactors – Employee Central (m/w/d)](https://haszno.com/hu/allasok/kulso/742775) – Homeoffice, Remote · **88** · 🆕
-- [SAP (Senior) Account Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/742774) – Heidelberg, Baden-Württemberg, Deutschland · **84** · 🆕
-- [(Senior) Consultant SAP BI (m/w/d) im Application Management Support](https://haszno.com/hu/allasok/kulso/742773) – Heidelberg, Baden-Württemberg, Deutschland · **88** · 🆕
-- [(Senior) Consultant SAP EWM für Application Management Support (m/w/d)](https://haszno.com/hu/allasok/kulso/742772) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Senior Learning Consultant – Strategie, Transformation &amp; Change (m/w/d)](https://haszno.com/hu/allasok/kulso/742771) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Salesforce CRM (Senior) Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/742770) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) ABAP Entwickler (m/w/d)](https://haszno.com/hu/allasok/kulso/742769) – Heidelberg, Baden-Württemberg, Deutschland · **88** · 🆕
-- [SAP Technical Consultant / Solution Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/742768) – Heidelberg, Baden-Württemberg, Deutschland · **88** · 🆕
-- [Digital Architect Cloud (m/w/d)](https://haszno.com/hu/allasok/kulso/742767) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Senior Consultant / Architect SAP Business Technology Platform (SAP BTP) (m/w/d)](https://haszno.com/hu/allasok/kulso/742766) – Heidelberg, Baden-Württemberg, Deutschland · **88** · 🆕
-- [Senior Consultant SAP Cloud und Process Integration (m/w/d)](https://haszno.com/hu/allasok/kulso/742765) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) Solution Architect (m/w/d) SAP Datasphere/ SAP Business Data Cloud](https://haszno.com/hu/allasok/kulso/742764) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) Manager – SAP S/4HANA Controlling (SAP CO) (m/w/d)](https://haszno.com/hu/allasok/kulso/742763) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) Consultant SAP S/4HANA Public Cloud Finance (w/m/d)](https://haszno.com/hu/allasok/kulso/742762) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) Consultant (m/w/d) SAP Treasury &amp; Risk Management](https://haszno.com/hu/allasok/kulso/742761) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) Consultant Change Management (m/w/d)](https://haszno.com/hu/allasok/kulso/742760) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Manager (m/w/d) Data &amp; Analytics Consulting](https://haszno.com/hu/allasok/kulso/742759) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Senior Consultant SAP Basis Technology (m/w/d)](https://haszno.com/hu/allasok/kulso/742758) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Entwickler SAP Global Trade Services (GTS) (m/w/d)](https://haszno.com/hu/allasok/kulso/742757) – Heidelberg, Baden-Württemberg, Deutschland · **88** · 🆕
-- [(Senior) Solution Architect SAP MDM (m/w/d)](https://haszno.com/hu/allasok/kulso/742756) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [(Senior) Consultant SAP Authorizations / Berechtigungen (m/w/d) in Voll- oder Teilzeit](https://haszno.com/hu/allasok/kulso/742755) – Freiburg im Breisgau, Baden-Württemberg, Deutschland · **88** · 🆕
-- [Senior Consultant SAP Analytics Cloud/ SAP Business Data Cloud (m/w/d) SAP BDC](https://haszno.com/hu/allasok/kulso/742754) – Heidelberg, Baden-Württemberg, Deutschland · **84** · 🆕
-- [(Senior Consultant) SAP GTS (m/w/d)](https://haszno.com/hu/allasok/kulso/742753) – Heidelberg, Baden-Württemberg, Deutschland · **84** · 🆕
-- [Senior Consultant SAP Data Transformation &amp; Migration (m/w/d)](https://haszno.com/hu/allasok/kulso/742752) – Heidelberg, Baden-Württemberg, Deutschland · **84** · 🆕
-- [(Senior) Manager SAP FI/CO (m/w/d) – S/4HANA Finance](https://haszno.com/hu/allasok/kulso/742751) – Heidelberg, Baden-Württemberg, Deutschland · **84** · 🆕
-- [Senior Consultant SAP FI/CO Application Management (m/w/d)](https://haszno.com/hu/allasok/kulso/742750) – Heidelberg, Baden-Württemberg, Deutschland · **86** · 🆕
-- [Senior Consultant SAP FI/CO (m/w/d) S/4HANA Finance](https://haszno.com/hu/allasok/kulso/742749) – Homeoffice, Remote · **86** · 🆕
-- [Senior Consultant SAP SD (m/w/d) S/4HANA Sales](https://haszno.com/hu/allasok/kulso/742748) – Homeoffice, Remote · **86** · 🆕
+- [(Senior) SAP SmartRecruiters Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/742810) – Heidelberg, Baden-Württemberg, Deutschland · **88**
+- [(Senior) AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/742809) – Bautzen, Sachsen, Deutschland · **86**
+- [Werkstudent - AI Manager Support (m/w/d)](https://haszno.com/hu/allasok/kulso/742808) – Heidelberg, Baden-Württemberg, Deutschland · **84**
+- [SAP Transformation Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/742807) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Solution Architect SAP SuccessFactors (m/w/d)](https://haszno.com/hu/allasok/kulso/742806) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) SAP SuccessFactors Consultant – Employee Central mit Schwerpunkt Integration (m/w/d)](https://haszno.com/hu/allasok/kulso/742805) – Heidelberg, Baden-Württemberg, Deutschland · **88**
+- [HR Business Architect – SuccessFactors (m/w/d)](https://haszno.com/hu/allasok/kulso/742804) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) SAP SuccessFactors Consultant (all genders) - Employee Central (EC) Payroll (m/w/d)](https://haszno.com/hu/allasok/kulso/742803) – Heidelberg, Baden-Württemberg, Deutschland · **88**
+- [(Senior) SAP SuccessFactors Consultant – Compensation / Performance &amp; Goals (m/w/d)](https://haszno.com/hu/allasok/kulso/742802) – Heidelberg, Baden-Württemberg, Deutschland · **88**
+- [(Senior) SAP SuccessFactors Consultant – Learning (m/w/d)](https://haszno.com/hu/allasok/kulso/742801) – Heidelberg, Baden-Württemberg, Deutschland · **88**
+- [(Senior) Cloud Integration Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/742800) – Heidelberg, Baden-Württemberg, Deutschland · **88**
+- [(Senior) ABAP HCM Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/742799) – Heidelberg, Baden-Württemberg, Deutschland · **88**
+- [(Senior) SAP HCM Allrounder (m/w/d)](https://haszno.com/hu/allasok/kulso/742798) – Heidelberg, Baden-Württemberg, Deutschland · **88**
+- [(Senior) SAP SuccessFactors Consultant – Onboarding (m/w/d)](https://haszno.com/hu/allasok/kulso/742797) – Homeoffice, Remote · **88**
+- [(Senior) SAP HCM Payroll Consultant (all genders)](https://haszno.com/hu/allasok/kulso/742796) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Senior Consultant Supply Chain Performance Improvement (m/w/d)](https://haszno.com/hu/allasok/kulso/742795) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) Expert Material Master Data &amp; End-to-End Product Data (m/w/d)](https://haszno.com/hu/allasok/kulso/742794) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) Consultant SAP System Performance Optimisation (m/w/d)](https://haszno.com/hu/allasok/kulso/742793) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Senior Consultant SAP S/4HANA Service (m/w/d)](https://haszno.com/hu/allasok/kulso/742792) – Homeoffice, Remote · **86**
+- [(Senior) Consultant SAP LE/MM im Application Management Support (m/w/d)](https://haszno.com/hu/allasok/kulso/742791) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) Consultant SAP PP/PS/PM im Application Management Support (m/w/d)](https://haszno.com/hu/allasok/kulso/742790) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Solution Architect SAP DM (m/w/d)](https://haszno.com/hu/allasok/kulso/742789) – Homeoffice, Remote · **86**
+- [Senior Consultant SAP QM (m/w/d)](https://haszno.com/hu/allasok/kulso/742788) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) Consultant SAP PLM (m/w/d)](https://haszno.com/hu/allasok/kulso/742787) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Senior Consultant SAP PPM/CPM/PS (m/w/d)](https://haszno.com/hu/allasok/kulso/742786) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Senior Consultant SAP PP - S/4HANA Manufacturing (m/w/d)](https://haszno.com/hu/allasok/kulso/742785) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Senior Consultant SAP MM - S/4HANA Sourcing and Procurement (m/w/d)](https://haszno.com/hu/allasok/kulso/742784) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Werkstudent - SAP Beratung (m/w/d)](https://haszno.com/hu/allasok/kulso/742783) – Heidelberg, Baden-Württemberg, Deutschland · **84**
+- [Senior Consultant SAP DM (m/w/d) Digital Manufacturing](https://haszno.com/hu/allasok/kulso/742782) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) Consultant Business Process Management / Supply Chain Management (m/w/d)](https://haszno.com/hu/allasok/kulso/742781) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) Consultant SAP PP/DS (m/w/d) Supply Chain Planning](https://haszno.com/hu/allasok/kulso/742780) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Senior Business Consultant Supply Chain Planning (m/w/d)](https://haszno.com/hu/allasok/kulso/742779) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Senior / Principal Consultant SAP IBP (m/w/d) Supply Chain Planning](https://haszno.com/hu/allasok/kulso/742778) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) Consultant Global E-invoicing SAP FI (m/w/d)](https://haszno.com/hu/allasok/kulso/742777) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Senior Consultant SAP Security (m/w/d)](https://haszno.com/hu/allasok/kulso/742776) – Heidelberg, Baden-Württemberg, Deutschland · **88**
+- [(Senior) Consultant SAP SuccessFactors – Employee Central (m/w/d)](https://haszno.com/hu/allasok/kulso/742775) – Homeoffice, Remote · **88**
+- [SAP (Senior) Account Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/742774) – Heidelberg, Baden-Württemberg, Deutschland · **84**
+- [(Senior) Consultant SAP BI (m/w/d) im Application Management Support](https://haszno.com/hu/allasok/kulso/742773) – Heidelberg, Baden-Württemberg, Deutschland · **88**
+- [(Senior) Consultant SAP EWM für Application Management Support (m/w/d)](https://haszno.com/hu/allasok/kulso/742772) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Senior Learning Consultant – Strategie, Transformation &amp; Change (m/w/d)](https://haszno.com/hu/allasok/kulso/742771) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Salesforce CRM (Senior) Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/742770) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) ABAP Entwickler (m/w/d)](https://haszno.com/hu/allasok/kulso/742769) – Heidelberg, Baden-Württemberg, Deutschland · **88**
+- [SAP Technical Consultant / Solution Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/742768) – Heidelberg, Baden-Württemberg, Deutschland · **88**
+- [Digital Architect Cloud (m/w/d)](https://haszno.com/hu/allasok/kulso/742767) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Senior Consultant / Architect SAP Business Technology Platform (SAP BTP) (m/w/d)](https://haszno.com/hu/allasok/kulso/742766) – Heidelberg, Baden-Württemberg, Deutschland · **88**
+- [Senior Consultant SAP Cloud und Process Integration (m/w/d)](https://haszno.com/hu/allasok/kulso/742765) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) Solution Architect (m/w/d) SAP Datasphere/ SAP Business Data Cloud](https://haszno.com/hu/allasok/kulso/742764) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) Manager – SAP S/4HANA Controlling (SAP CO) (m/w/d)](https://haszno.com/hu/allasok/kulso/742763) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) Consultant SAP S/4HANA Public Cloud Finance (w/m/d)](https://haszno.com/hu/allasok/kulso/742762) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) Consultant (m/w/d) SAP Treasury &amp; Risk Management](https://haszno.com/hu/allasok/kulso/742761) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) Consultant Change Management (m/w/d)](https://haszno.com/hu/allasok/kulso/742760) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Manager (m/w/d) Data &amp; Analytics Consulting](https://haszno.com/hu/allasok/kulso/742759) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Senior Consultant SAP Basis Technology (m/w/d)](https://haszno.com/hu/allasok/kulso/742758) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Entwickler SAP Global Trade Services (GTS) (m/w/d)](https://haszno.com/hu/allasok/kulso/742757) – Heidelberg, Baden-Württemberg, Deutschland · **88**
+- [(Senior) Solution Architect SAP MDM (m/w/d)](https://haszno.com/hu/allasok/kulso/742756) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [(Senior) Consultant SAP Authorizations / Berechtigungen (m/w/d) in Voll- oder Teilzeit](https://haszno.com/hu/allasok/kulso/742755) – Freiburg im Breisgau, Baden-Württemberg, Deutschland · **88**
+- [Senior Consultant SAP Analytics Cloud/ SAP Business Data Cloud (m/w/d) SAP BDC](https://haszno.com/hu/allasok/kulso/742754) – Heidelberg, Baden-Württemberg, Deutschland · **84**
+- [(Senior Consultant) SAP GTS (m/w/d)](https://haszno.com/hu/allasok/kulso/742753) – Heidelberg, Baden-Württemberg, Deutschland · **84**
+- [Senior Consultant SAP Data Transformation &amp; Migration (m/w/d)](https://haszno.com/hu/allasok/kulso/742752) – Heidelberg, Baden-Württemberg, Deutschland · **84**
+- [(Senior) Manager SAP FI/CO (m/w/d) – S/4HANA Finance](https://haszno.com/hu/allasok/kulso/742751) – Heidelberg, Baden-Württemberg, Deutschland · **84**
+- [Senior Consultant SAP FI/CO Application Management (m/w/d)](https://haszno.com/hu/allasok/kulso/742750) – Heidelberg, Baden-Württemberg, Deutschland · **86**
+- [Senior Consultant SAP FI/CO (m/w/d) S/4HANA Finance](https://haszno.com/hu/allasok/kulso/742749) – Homeoffice, Remote · **86**
+- [Senior Consultant SAP SD (m/w/d) S/4HANA Sales](https://haszno.com/hu/allasok/kulso/742748) – Homeoffice, Remote · **86**
 - [Manager/ Architect SAP Business Intelligence (m/w/d) im Application Management Support](https://haszno.com/hu/allasok/kulso/675367) – Raunheim, Hessen, Deutschland · **88**
 - [(Senior) Business Consultant (m/w/d) Management Accounting &amp; Global Steering](https://haszno.com/hu/allasok/kulso/675366) – Heidelberg, Baden-Württemberg, Deutschland · **86**
 - [Masterarbeit/Werkstudent – Agentic AI &amp; Multi-Agenten-Systeme (m/w/d)](https://haszno.com/hu/allasok/kulso/551321) – Heidelberg, Baden-Württemberg, Deutschland · **77**
@@ -1531,7 +1530,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Enterprise Account Executive (f/m/d)](https://haszno.com/hu/allasok/kulso/742811) – Berlin/Remote · **80** · 🆕
+- [Enterprise Account Executive (f/m/d)](https://haszno.com/hu/allasok/kulso/742811) – Berlin/Remote · **80**
 - [Account Manager / Key Account Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/684212) – Berlin/Remote · **76**
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/551319) – Berlin/Remote · **71**
 - [Head of CS - Nachunternehmer (m/w/d)](https://haszno.com/hu/allasok/kulso/513006) – Berlin/Remote · **69**
@@ -1968,9 +1967,9 @@ Haszno Score: **76**/100
 
 ## eigenblue GmbH (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Infrastructure &amp; Security Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/592916) – Munich · **78**
+- [Infrastructure &amp; Security Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/592916) – Munich · **76**
 
 ## Elbphilharmonie und Laeiszhalle Betriebsgesellschaft mbH (1)
 
@@ -3514,13 +3513,13 @@ Haszno Score: **73**/100
 
 ## Lemon Markets (6)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [AI &amp; Automation Lead (f/m/x)](https://haszno.com/hu/allasok/kulso/713438) – Berlin (Hybrid) · **76**
 - [AFC &amp; KYC Operations Specialist (f/m/x)](https://haszno.com/hu/allasok/kulso/670769) – Berlin (Hybrid) · **82**
 - [Senior People Operations Manager (f/m/x)](https://haszno.com/hu/allasok/kulso/637849) – Berlin (Hybrid) · **73**
-- [Senior Finance Manager Banking Domain (f/m/x)](https://haszno.com/hu/allasok/kulso/592914) – Germany (Hybrid) · **75**
-- [Senior Finance Manager FP&amp;A (f/m/x)](https://haszno.com/hu/allasok/kulso/592913) – Germany (Hybrid) · **75**
+- [Senior Finance Manager Banking Domain (f/m/x)](https://haszno.com/hu/allasok/kulso/592914) – Germany (Hybrid) · **73**
+- [Senior Finance Manager FP&amp;A (f/m/x)](https://haszno.com/hu/allasok/kulso/592913) – Germany (Hybrid) · **73**
 - [Senior Launch Manager (f/m/x)](https://haszno.com/hu/allasok/kulso/529394) – Germany (Hybrid) · **73**
 
 ## Levaris Capital (4)
@@ -3691,9 +3690,9 @@ Haszno Score: **73**/100
 
 ## Lucid Labs (2)
 
-Haszno Score: **66**/100
+Haszno Score: **65**/100
 
-- [Founding Go-to-Market Lead (m/w/d)](https://haszno.com/hu/allasok/kulso/592912) – Berlin · **67**
+- [Founding Go-to-Market Lead (m/w/d)](https://haszno.com/hu/allasok/kulso/592912) – Berlin · **65**
 - [AI Product Manager - Kundenprojekte](https://haszno.com/hu/allasok/kulso/582652) – Berlin · **65**
 
 ## Lumiform (1)
@@ -4238,9 +4237,9 @@ Haszno Score: **73**/100
 
 ## Myosotis GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Mitarbeiter\*in Sozialhilfe / Hilfe zur Pflege (m/w/d)](https://haszno.com/hu/allasok/kulso/592917) – Berlin · **72**
+- [Mitarbeiter\*in Sozialhilfe / Hilfe zur Pflege (m/w/d)](https://haszno.com/hu/allasok/kulso/592917) – Berlin · **70**
 
 ## MySpa Service GmbH (1)
 

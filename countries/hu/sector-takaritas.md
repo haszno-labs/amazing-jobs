@@ -37,9 +37,9 @@ Haszno Score: **77**/100
 
 ## B+N Referencia Zrt. (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Gondnok (XI.kerület)](https://haszno.com/hu/allasok/kulso/623731) – Budapest XI. kerület · **86**
+- [Gondnok (XI.kerület)](https://haszno.com/hu/allasok/kulso/623731) – Budapest XI. kerület · **81**
 - [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **81**
 
 ## Biatorbagyi Innovativ Technikum és Gimnazium (1)

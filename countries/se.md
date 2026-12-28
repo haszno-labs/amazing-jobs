@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,996 open jobs · 2,779 companies · Haszno Score 75/100 · 🆕 1,069 new in 24 h
+12,994 open jobs · 2,779 companies · Haszno Score 75/100 · 🆕 1,069 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6160,9 +6160,9 @@ Haszno Score: **77**/100
 
 ## Evidensia Sverige AB (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Lunds Djursjukhus söker TF DSS/djurvårdare nivå 3 sommaren 2027](https://haszno.com/hu/allasok/kulso/701192) – Lund · **78**
+- [Lunds Djursjukhus söker TF DSS/djurvårdare nivå 3 sommaren 2027](https://haszno.com/hu/allasok/kulso/701192) – Lund · **75**
 - [Lunds Djursjukhus söker veterinärstudent till sommaren 2027](https://haszno.com/hu/allasok/kulso/700990) – Lund · **78**
 - [Veterinär](https://haszno.com/hu/allasok/kulso/638886) – Hallstahammar · **80**
 

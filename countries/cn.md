@@ -52,10 +52,10 @@ Haszno Score: **72**/100
 
 ## Airbnb (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Beijing, China · **74**
-- [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Beijing, China · **74**
+- [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Beijing, China · **69**
 
 ## Amgen (2)
 

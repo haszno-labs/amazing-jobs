@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,683 open jobs · 700 companies · Haszno Score 74/100 · 🆕 65 new in 24 h
+1,683 open jobs · 700 companies · Haszno Score 74/100 · 🆕 63 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (65)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (63)
 
 - [Principal, AI Engineer](https://haszno.com/hu/allasok/kulso/755384) – Venture Global LNG – Arlington, VA · **73** · 🆕
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/754781) – Deloitte – Nashville, TN · **78** · 🆕
@@ -46,7 +46,7 @@
 - [Executive Assistant (Business Support)](https://haszno.com/hu/allasok/kulso/747653) – Assist World – Philippines, South Africa · **75** · 🆕
 - [Senior Engineer, Solutions Engineering - Post-Sales Focus - Remote role in UK or](https://haszno.com/hu/allasok/kulso/747649) – Qualcomm – Netherlands, United Kingdom · **75** · 🆕
 - [Email Coordinator](https://haszno.com/hu/allasok/kulso/747656) – Assist World – Philippines, South Africa · **75** · 🆕
-- … 25 more, marked 🆕 in the company list (all parts)
+- … 23 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -613,9 +613,9 @@ Haszno Score: **73**/100
 
 ## Bela Aqua GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Technischer Kundenberater / Technischer Support (m/w/d)](https://haszno.com/hu/allasok/kulso/592911) – Zusmarshausen · **72**
+- [Technischer Kundenberater / Technischer Support (m/w/d)](https://haszno.com/hu/allasok/kulso/592911) – Zusmarshausen · **70**
 
 ## Berry Virtual \| MedVirtual \| AI Virtual (1)
 
@@ -1031,9 +1031,9 @@ Haszno Score: **82**/100
 
 ## City National Bank of Florida (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Machine Learning Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/605756) – Coral Gables, FL · **81**
+- [Machine Learning Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/605756) – Coral Gables, FL · **76**
 
 ## Clay (1)
 
@@ -1385,7 +1385,7 @@ Haszno Score: **77**/100
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746851) – Detroit, MI · **78**
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/746850) – Gilbert, AZ · **78**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746849) – San Diego, CA · **78**
-- [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/743709) – Denver, CO · **78** · 🆕
+- [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/743709) – Denver, CO · **78**
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/743123) – Miami, FL · **78** · 🆕
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/742222) – Greater Sacramento · **78** · 🆕
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/740346) – Lake Mary, FL · **78** · 🆕
@@ -1587,11 +1587,11 @@ Haszno Score: **65**/100
 
 ## Elevenlabs (7)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Android Engineer - Creative App](https://haszno.com/hu/allasok/kulso/518873) – Remote · **78**
 - [Mobile Engineer - ElevenMusic](https://haszno.com/hu/allasok/kulso/518872) – Remote · **86**
-- [Full-Stack Engineer - ElevenCreative Enterprise](https://haszno.com/hu/allasok/kulso/518871) – Remote · **86**
+- [Full-Stack Engineer - ElevenCreative Enterprise](https://haszno.com/hu/allasok/kulso/518871) – Remote · **83**
 - [Full-Stack Engineer - Ads Engine](https://haszno.com/hu/allasok/kulso/518870) – Remote · **86**
 - [Direct Tax Lead](https://haszno.com/hu/allasok/kulso/518869) – Remote · **85**
 - [Full-Stack Engineer (Backend Leaning) - Payments Engineering](https://haszno.com/hu/allasok/kulso/518868) – Remote · **93**
@@ -1992,9 +1992,9 @@ Haszno Score: **65**/100
 
 ## GRÜNSPECHT Naturprodukte GmbH (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Produktmanager (m/w/d)](https://haszno.com/hu/allasok/kulso/592915) – Karlskron · **74**
+- [Produktmanager (m/w/d)](https://haszno.com/hu/allasok/kulso/592915) – Karlskron · **72**
 
 ## GuestReady (1)
 
@@ -2918,7 +2918,7 @@ Haszno Score: **73**/100
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/582853) – Panama · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582848) – Honduras · **70**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/582828) – Nicaragua · **70**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582795) – Costa Rica · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582795) – Costa Rica · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573389) – Guatemala · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573382) – Kazakhstan · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569289) – Costa Rica · **70**
@@ -3253,9 +3253,9 @@ Haszno Score: **70**/100
 
 ## Ojin (1)
 
-Haszno Score: **91**/100
+Haszno Score: **88**/100
 
-- [Staff Platform Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/589030) – Berlin OR Remote (Europe) · **91**
+- [Staff Platform Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/589030) – Berlin OR Remote (Europe) · **88**
 
 ## OKX (2)
 
@@ -4347,9 +4347,9 @@ Haszno Score: **83**/100
 
 ## SpaceX\_Global (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [X Global Government Affairs Manager (Latin America)](https://haszno.com/hu/allasok/kulso/582494) – Remote, International · **79**
+- [X Global Government Affairs Manager (Latin America)](https://haszno.com/hu/allasok/kulso/582494) – Remote, International · **81**
 
 ## Sparkasse im Landkreis Cham (1)
 
@@ -4693,7 +4693,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Representative - ANZ (AU)](https://haszno.com/hu/allasok/kulso/738320) – Australia, New Zealand · **70** · 🆕
+- [Business Development Representative - ANZ (AU)](https://haszno.com/hu/allasok/kulso/738320) – Australia, New Zealand · **70**
 
 ## The Exploration Company (1)
 
@@ -4939,9 +4939,9 @@ Haszno Score: **64**/100
 
 ## Venice.ai (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Token Engineer](https://haszno.com/hu/allasok/kulso/582495) – Remote- International · **81**
+- [Token Engineer](https://haszno.com/hu/allasok/kulso/582495) – Remote- International · **83**
 
 ## Venture Global LNG (1)
 
@@ -5209,9 +5209,9 @@ Haszno Score: **68**/100
 
 ## Zipline (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Zipline Africa Talent Community](https://haszno.com/hu/allasok/kulso/581858) – Abidjan, Côte d’Ivoire; Abuja, Nigeria; Accra, Ghana; Cape Town, South Africa; Kigali, Rwanda; Lagos, Nigeria; Nairobi, Kenya; Remote in Africa; Remote in Asia; Remote in Latin America; Remote, EMEA; · **76**
+- [Zipline Africa Talent Community](https://haszno.com/hu/allasok/kulso/581858) – Abidjan, Côte d’Ivoire; Abuja, Nigeria; Accra, Ghana; Cape Town, South Africa; Kigali, Rwanda; Lagos, Nigeria; Nairobi, Kenya; Remote in Africa; Remote in Asia; Remote in Latin America; Remote, EMEA; · **78**
 
 ## Zoi (1)
 

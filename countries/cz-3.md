@@ -676,7 +676,7 @@ Haszno Score: **72**/100
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/577483) – Praha · **74**
 - [⚡ROUVY Creative Director](https://haszno.com/hu/allasok/kulso/543798) – Praha · **68**
 - [🔐 Infrastructure Security Engineer 🚴](https://haszno.com/hu/allasok/kulso/543498) – Praha · **73**
-- [Social Media Specialist](https://haszno.com/hu/allasok/kulso/542151) – Praha · **74**
+- [Social Media Specialist](https://haszno.com/hu/allasok/kulso/542151) – Praha · **71**
 
 ## Rovera trans s.r.o. (1)
 

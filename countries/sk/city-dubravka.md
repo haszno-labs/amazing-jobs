@@ -1,8 +1,12 @@
 # Dúbravka · Slovakia – Szlovákia
 
-30 open jobs · 15 companies · Haszno Score 74/100
+31 open jobs · 15 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Kuchár/ka - domov dôchodcov Dúbravka](https://haszno.com/hu/allasok/kulso/756884) – CITY GASTRO a. s. – Dom, Pri kríži, Dúbravka · **78** · 🆕
 
 ## British International School Bratislava (5)
 
@@ -14,11 +18,12 @@ Haszno Score: **76**/100
 - [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **80**
 - [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **78**
 
-## CITY GASTRO a. s. (1)
+## CITY GASTRO a. s. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **76**/100
 
-- [Predavač/Predavačka v bufete - Domov seniorov](https://haszno.com/hu/allasok/kulso/588024) – Zariadenie pre seniorov Pri Kríži, Pri kríži, Dúbravka · **69**
+- [Kuchár/ka - domov dôchodcov Dúbravka](https://haszno.com/hu/allasok/kulso/756884) – Dom, Pri kríži, Dúbravka · **78** · 🆕
+- [Predavač/Predavačka v bufete - Domov seniorov](https://haszno.com/hu/allasok/kulso/588024) – Zariadenie pre seniorov Pri Kríži, Pri kríži, Dúbravka · **73**
 
 ## Cord Blood Center Laboratories, s.r.o. (1)
 
