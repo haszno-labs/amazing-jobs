@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-250 open jobs · 175 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+245 open jobs · 172 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -62,7 +62,7 @@ Haszno Score: **90**/100
 - [műszaki ellenőrzési feladatok](https://haszno.com/hu/allasok/kulso/710008) – Kecskemét · **90**
 - [jármű műszaki vizsgabiztosi feladat](https://haszno.com/hu/allasok/kulso/671717) – Kecskemét · **90**
 
-## Bardi Auto Zrt. (1)
+## Bardi Auto (1)
 
 Haszno Score: **78**/100
 
@@ -170,11 +170,10 @@ Haszno Score: **78**/100
 - [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/745763) – Budapest · **82**
 - [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/676281) – Budapest · **73**
 
-## Cloud Network Technology Kft. (3)
+## Cloud Network Technology Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Teszt mérnök](https://haszno.com/hu/allasok/kulso/409249) – Komárom · **73**
 - [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **78**
 - [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **83**
 
@@ -412,12 +411,6 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [vegyész technikus](https://haszno.com/hu/allasok/kulso/459019) – Teglas · **73**
-
-## Hanon Systems Hungary Kft. Szekesfehervar (1)
-
-Haszno Score: **64**/100
-
-- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/143136) – Székesfehérvár · **64**
 
 ## Harman Becker Kft. (1)
 
@@ -683,13 +676,12 @@ Haszno Score: **76**/100
 
 - [Vizsgálómérnök](https://haszno.com/hu/allasok/kulso/589125) – Budapest · **76**
 
-## MŰISZ Iskolaszövetkezet (6)
+## MŰISZ Iskolaszövetkezet (5)
 
-Haszno Score: **84**/100
+Haszno Score: **87**/100
 
 - [Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/707619) – Budapest 11. ker. · **90**
 - [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – Budapest · **85**
-- [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/507702) – Budaörs · **73**
 - [Energy Cost Forecasting Intern](https://haszno.com/hu/allasok/kulso/471667) – Budapest XIII. kerület · **90**
 - [Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/371030) – Budapest 9. ker. · **83**
 - [Műszaki munkatárs](https://haszno.com/hu/allasok/kulso/357059) – Dunakeszi · **85**
@@ -1076,12 +1068,6 @@ Haszno Score: **93**/100
 - [Vízkezelési mérnök Team leader](https://haszno.com/hu/allasok/kulso/583609) – Oroszlány · **95**
 - [Fejlesztő mérnök](https://haszno.com/hu/allasok/kulso/583606) – Dorog · **85**
 
-## Vertes Ker Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/392282) – Székesfehérvár · **68**
-
 ## Villmotorok Drive Kereskedelmi és Szolgáltató Kft. (2)
 
 Haszno Score: **76**/100
@@ -1126,12 +1112,6 @@ Haszno Score: **72**/100
 Haszno Score: **78**/100
 
 - [Talent Pool - Operations - Engineering in Aviation](https://haszno.com/hu/allasok/kulso/760253) – Budapest · **78**
-
-## Wuppermann Hungary Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Technischer Project Engineer](https://haszno.com/hu/allasok/kulso/218851) – Gonyu · **65**
 
 ## Xeronext Kft. (1)
 

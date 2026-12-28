@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-290 open jobs · 179 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+286 open jobs · 178 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -294,12 +294,11 @@ Haszno Score: **73**/100
 
 - [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **73**
 
-## Duvenbeck Immo Kft. (2)
+## Duvenbeck Immo Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
 - [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/218915) – Kecskemét · **73**
-- [Termelési műszakvezető](https://haszno.com/hu/allasok/kulso/200232) – Kecskemét · **64**
 
 ## Dynamit Nobel Defence Hungary Zrt. (1)
 
@@ -557,12 +556,6 @@ Haszno Score: **78**/100
 
 - [Gyártásvezető](https://haszno.com/hu/allasok/kulso/678596) – Budapest · **78**
 
-## Intersnack Magyarország Kft. (1)
-
-Haszno Score: **70**/100
-
-- [Minőségügyi vezető (Élelmiszeripar)](https://haszno.com/hu/allasok/kulso/434368) – Győr · **70**
-
 ## JYSK (2)
 
 Haszno Score: **59**/100
@@ -710,9 +703,9 @@ Haszno Score: **80**/100
 
 ## Mercedes-Benz Manufacturing Hungary Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/661738) – Greater Kecskemet Area · **86**
+- [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/661738) – Greater Kecskemet Area · **81**
 
 ## Mertcontrol Metric Kft. (1)
 
@@ -763,14 +756,12 @@ Haszno Score: **78**/100
 
 - [Alkalmazás üzemeltető](https://haszno.com/hu/allasok/kulso/629775) – Budapest · **78**
 
-## MŰISZ Iskolaszövetkezet (5)
+## MŰISZ Iskolaszövetkezet (3)
 
-Haszno Score: **83**/100
+Haszno Score: **89**/100
 
 - [Műszaki előkészítő gyakornok (energiamenedzsment, energiaminőség, e-mobilitás)](https://haszno.com/hu/allasok/kulso/707618) – Budapest XIII. kerület · **90**
 - [Műszaki előkészítő gyakornok (intelligens energiaelosztás, épületautomatizálás)](https://haszno.com/hu/allasok/kulso/707613) – Budapest XIII. kerület · **90**
-- [Diákmunka - Műszaki előkészítő gyakornok (energiamenedzsment, energiaminőség, e-mobilitás)](https://haszno.com/hu/allasok/kulso/507765) – Budapest · **73**
-- [Diákmunka - Műszaki előkészítő gyakornok (intelligens energiaelosztás, épületautomatizálás)](https://haszno.com/hu/allasok/kulso/507690) – Budapest · **73**
 - [QA Gyakornok, Aszeptikus Csoport](https://haszno.com/hu/allasok/kulso/353872) – Budapest X. kerület · **87**
 
 ## Mvm Demasz Aramhalozati Kft. (2)

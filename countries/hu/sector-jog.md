@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-63 open jobs · 54 companies · Haszno Score 76/100
+64 open jobs · 55 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -127,6 +127,12 @@ Haszno Score: **75**/100
 Haszno Score: **76**/100
 
 - [Megfelelési tanácsadó](https://haszno.com/hu/allasok/kulso/499338) – Budapest · **76**
+
+## GE Vernova (1)
+
+Haszno Score: **82**/100
+
+- [Compliance Project Engineer](https://haszno.com/hu/allasok/kulso/762271) – Veresegyház · **82**
 
 ## Gls General Logistics Systems Hungary Kft. (1)
 

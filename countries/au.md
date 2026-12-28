@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-102 open jobs · 63 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+103 open jobs · 64 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Account Executive, Growth (APAC)](https://haszno.com/hu/allasok/kulso/762062) – FullStory – Australia · remote · **73** · 🆕
 - [Regional Sales Manager (North Queensland)](https://haszno.com/hu/allasok/kulso/756637) – Halter – Australia · remote · **76** · 🆕
 - [AI-Native Product Engineer](https://haszno.com/hu/allasok/kulso/752257) – Canibuild Au Pty Ltd – Australia · **81** · 🆕
 - [Implementation Specialist, Professional Services](https://haszno.com/hu/allasok/kulso/756657) – Commvault – Australia · remote · **78** · 🆕
@@ -156,9 +157,9 @@ Haszno Score: **80**/100
 
 ## Elevenlabs (1)
 
-Haszno Score: **82**/100
+Haszno Score: **85**/100
 
-- [GTM Systems Architect - APAC](https://haszno.com/hu/allasok/kulso/737409) – Australia · remote · **82**
+- [GTM Systems Architect - APAC](https://haszno.com/hu/allasok/kulso/737409) – Australia · remote · **85**
 
 ## EXL (1)
 
@@ -177,6 +178,12 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [Junior DevOps Engineer](https://haszno.com/hu/allasok/kulso/517135) – Australia · **65**
+
+## FullStory (1)
+
+Haszno Score: **73**/100
+
+- [Account Executive, Growth (APAC)](https://haszno.com/hu/allasok/kulso/762062) – Australia · remote · **73** · 🆕
 
 ## GitLab (3)
 

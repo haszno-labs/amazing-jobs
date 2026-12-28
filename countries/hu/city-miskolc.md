@@ -209,9 +209,9 @@ Haszno Score: **76**/100
 
 ## wherewework Jobs (7)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Targoncavezető / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/661745) – Miskolc · **82**
+- [Targoncavezető / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/661745) – Miskolc · **77**
 - [Villamos karbantartó technikus / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660399) – Miskolc · **79**
 - [Villamos karbantartó technikus (eBike területre) / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660397) – Miskolc · **79**
 - [Junior Automatizálási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/660393) – Miskolc · **77**

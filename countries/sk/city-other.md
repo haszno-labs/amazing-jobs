@@ -2417,7 +2417,7 @@
 ## Rovinka (6)
 
 - [Gazdiná v domácnosti](https://haszno.com/hu/allasok/kulso/574897) – STARS REALITY s. r. o. – Rovinka · **68**
-- [Vnútorný a vonkajší predajca/predajkyňa na čerpaciu stanicu SHELL Rovinka . Mzda až do výšky 1500€](https://haszno.com/hu/allasok/kulso/588351) – SCARIS s.r. o. – Rovinka · **67**
+- [Vnútorný a vonkajší predajca/predajkyňa na čerpaciu stanicu SHELL Rovinka . Mzda až do výšky 1500€](https://haszno.com/hu/allasok/kulso/588351) – SCARIS s.r. o. – Rovinka · **69**
 - [Hľadáme zdravotnú sestru do ambulancie všeobecného lekára pre dospelých – Rovinka](https://haszno.com/hu/allasok/kulso/588426) – P-Med, s. r. o. – Hlavná 209, Rovinka · **69**
 - [Hľadáme lekára / lekárku do ambulancie všeobecného lekára pre dospelých v Rovinke](https://haszno.com/hu/allasok/kulso/588417) – P-Med, s. r. o. – Hlavná 209, Rovinka · **69**
 - [Zákaznícky servis a predaj v showroome – Rovinka](https://haszno.com/hu/allasok/kulso/592006) – AT Europe s. r. o. – Rovinka · **64**
@@ -2711,7 +2711,7 @@
 
 ## Štvrtok na Ostrove (4)
 
-- [Vonkajší a vnútorný predajca na čerpaciu stanicu SHELL Štvrtok na Ostrove Mzda 6,50€hod.príplatky + odmeny . Mzda do výšky až 1500€](https://haszno.com/hu/allasok/kulso/585359) – SCARIS s.r. o. – Štvrtok na Ostrove · **67**
+- [Vonkajší a vnútorný predajca na čerpaciu stanicu SHELL Štvrtok na Ostrove Mzda 6,50€hod.príplatky + odmeny . Mzda do výšky až 1500€](https://haszno.com/hu/allasok/kulso/585359) – SCARIS s.r. o. – Štvrtok na Ostrove · **69**
 - [Predavač obsluhovaného úseku (M/Ž) TERNO Štvrtok na Ostrove](https://haszno.com/hu/allasok/kulso/588186) – TERNO real estate s.r.o. – Štvrtok na Ostrove · **81**
 - [Zástupca vedúceho predajne (M/Ž) TERNO - Štvrtok na Ostrove a okolie](https://haszno.com/hu/allasok/kulso/555479) – TERNO real estate s.r.o. – Štvrtok na Ostrove · **81**
 - [Hľadáme skúseného vodiča kamiónu pre stabilnú prácu v našej firme](https://haszno.com/hu/allasok/kulso/588471) – Stav-Shop s. r. o. – Štvrtok na Ostrove · **66**

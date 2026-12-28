@@ -107,11 +107,11 @@ Haszno Score: **75**/100
 
 ## Perle (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Expert Audio Transcriber, Hungarian](https://haszno.com/hu/allasok/kulso/486448) – Hungary · remote · **76**
-- [Language Lead - Esperanto (Hungary)](https://haszno.com/hu/allasok/kulso/388193) – Hungary · remote · **73**
-- [Freelance Transcriptionist - Esperanto (Hungary)](https://haszno.com/hu/allasok/kulso/388192) – Hungary · remote · **75**
+- [Expert Audio Transcriber, Hungarian](https://haszno.com/hu/allasok/kulso/486448) – Hungary · remote · **74**
+- [Language Lead - Esperanto (Hungary)](https://haszno.com/hu/allasok/kulso/388193) – Hungary · remote · **71**
+- [Freelance Transcriptionist - Esperanto (Hungary)](https://haszno.com/hu/allasok/kulso/388192) – Hungary · remote · **73**
 
 ## Samsung Sdi Magyarország Zrt. (1)
 

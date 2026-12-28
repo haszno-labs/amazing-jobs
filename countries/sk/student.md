@@ -1,11 +1,12 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-365 open jobs · 224 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+366 open jobs · 225 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Zdravotná sestra - ortopedická ambulancia](https://haszno.com/hu/allasok/kulso/761107) – ORTIS, s. r. o. – Špitálska 10, Nitra · **69** · 🆕
 - [Recepcia hotela – Guest Relations Specialist \| Hotel Dália Košice](https://haszno.com/hu/allasok/kulso/759490) – Eco-friendly Hotel Dália – Košice · **71** · 🆕
 - [Študentská brigáda- Lektor/ka digitálnych zručností pre deti](https://haszno.com/hu/allasok/kulso/756916) – Logiscool Senec – Vajanského 57, Senec · **69** · 🆕
 - [Staň sa súčasťou nášho tímu ako referent/ka balenia a expedície e-shopových objednávok – brigáda aj cez víkend](https://haszno.com/hu/allasok/kulso/756890) – PATRÍCIA HECHT, s. r. o. – Magnetová 13, Bratislava · **69** · 🆕
@@ -979,6 +980,12 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [Predavač/ Brigádnik Minit - Europa](https://haszno.com/hu/allasok/kulso/556589) – Na Troskách 25, Banská Bystrica · **73**
+
+## ORTIS, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Zdravotná sestra - ortopedická ambulancia](https://haszno.com/hu/allasok/kulso/761107) – Špitálska 10, Nitra · **69** · 🆕
 
 ## Oxalis Slovakia, spol. s.r.o. (1)
 

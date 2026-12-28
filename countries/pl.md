@@ -1,11 +1,12 @@
 # Poland – Lengyelország
 
-670 open jobs · 94 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+671 open jobs · 95 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Outreach Marketing Specialist with German (Maternity Leave Cover)](https://haszno.com/hu/allasok/kulso/761801) – BOLD – Poland · remote · **78** · 🆕
 - [Senior AI Software Developer (Python &amp; Cloud) (All Genders)](https://haszno.com/hu/allasok/kulso/755383) – Schaeffler – Wrocław, Dolnośląskie, Poland · remote · **84** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757696) – Moniepoint – Poland · **77** · 🆕
 - [Senior Atlassian Cloud Engineer, Jira Service Management](https://haszno.com/hu/allasok/kulso/756410) – Dropbox – Poland · remote · **80** · 🆕
@@ -149,6 +150,12 @@ Haszno Score: **76**/100
 
 - [Backend Developer](https://haszno.com/hu/allasok/kulso/516714) – Poland · remote · **76**
 
+## BOLD (1)
+
+Haszno Score: **78**/100
+
+- [Outreach Marketing Specialist with German (Maternity Leave Cover)](https://haszno.com/hu/allasok/kulso/761801) – Poland · remote · **78** · 🆕
+
 ## Booksy (2)
 
 Haszno Score: **73**/100
@@ -274,11 +281,11 @@ Haszno Score: **73**/100
 
 ## Elevenlabs (3)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Full-Stack Engineer (Backend Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476546) – Poland · remote · **75**
-- [Full-Stack Engineer (Front-End Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476545) – Poland · remote · **75**
-- [Full-Stack Engineer - Poland](https://haszno.com/hu/allasok/kulso/476542) – Poland · remote · **75**
+- [Full-Stack Engineer (Backend Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476546) – Poland · remote · **78**
+- [Full-Stack Engineer (Front-End Leaning) - Poland](https://haszno.com/hu/allasok/kulso/476545) – Poland · remote · **78**
+- [Full-Stack Engineer - Poland](https://haszno.com/hu/allasok/kulso/476542) – Poland · remote · **78**
 
 ## Euroclear (2)
 

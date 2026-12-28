@@ -1,12 +1,13 @@
 # China – Kína
 
-89 open jobs · 52 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+90 open jobs · 52 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [JMP-Cost Control Business Partner (ME)](https://haszno.com/hu/allasok/kulso/757675) – Bosch Group – China · **77** · 🆕
+- [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – BJAK – China · remote · **76** · 🆕
 - [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – CAXA – Beijing, China · **72** · 🆕
 - [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – ABB – China · **77** · 🆕
 - [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – AbbVie – China · **77** · 🆕
@@ -70,10 +71,11 @@ Haszno Score: **75**/100
 
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **75**
 
-## BJAK (17)
+## BJAK (18)
 
 Haszno Score: **78**/100
 
+- [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – China · remote · **76** · 🆕
 - [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – China · remote · **80**
 - [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – China · remote · **80**
 - [Engineering Lead](https://haszno.com/hu/allasok/kulso/737464) – China · remote · **76**

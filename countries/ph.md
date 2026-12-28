@@ -1,11 +1,13 @@
 # Philippines – Fülöp-szigetek
 
-172 open jobs · 97 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
+174 open jobs · 99 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
+- [Tech Support Specialist I (Spanish Bilingual)](https://haszno.com/hu/allasok/kulso/762059) – Palmetto Clean Technology – Philippines · remote · **71** · 🆕
+- [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/762060) – Kinsta – Philippines · remote · **80** · 🆕
 - [Dental Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/757698) – Vector Outsourcing Solutions Phils. Inc. – Philippines · **81** · 🆕
 - [Foods Philippines Regional Channel and Distributor Manager – Visayas](https://haszno.com/hu/allasok/kulso/757705) – Unilever – Philippines · **77** · 🆕
 - [Foods Philippines Regional Channel Distribution Manager -GMA](https://haszno.com/hu/allasok/kulso/757704) – Unilever – Philippines · **77** · 🆕
@@ -331,6 +333,12 @@ Haszno Score: **70**/100
 
 - [Senior Bookkeeper](https://haszno.com/hu/allasok/kulso/666387) – Philippines · **70**
 
+## Kinsta (1)
+
+Haszno Score: **80**/100
+
+- [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/762060) – Philippines · remote · **80** · 🆕
+
 ## LEVEL (2)
 
 Haszno Score: **73**/100
@@ -403,6 +411,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/637976) – Philippines · **65**
+
+## Palmetto Clean Technology (1)
+
+Haszno Score: **71**/100
+
+- [Tech Support Specialist I (Spanish Bilingual)](https://haszno.com/hu/allasok/kulso/762059) – Philippines · remote · **71** · 🆕
 
 ## PLACE (3)
 

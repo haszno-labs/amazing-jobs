@@ -1,16 +1,15 @@
 # Education – Oktatás · Hungary – Magyarország
 
-93 open jobs · 65 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+90 open jobs · 64 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **84** · 🆕
 - [Lakásotthon vezető-nevelő](https://haszno.com/hu/allasok/kulso/760969) – Szent Istvan Gorogkatolikus Gyermekvedelmi Központ – Deg · **70** · 🆕
 - [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/761056) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **78** · 🆕
 - [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **78** · 🆕
-- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/758018) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **78** · 🆕
 - [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **88** · 🆕
 - [Digitális kultúra - bármely szakos tanár](https://haszno.com/hu/allasok/kulso/758012) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **88** · 🆕
 
@@ -99,12 +98,11 @@ Haszno Score: **87**/100
 
 - [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598212) – Croatia; Czech Republic; Hungary; Poland; Romania; Slovenia · **87**
 
-## Contemporary Amperex Technology Hungary Kft. Cath (2)
+## Contemporary Amperex Technology Hungary Kft. Cath (1)
 
-Haszno Score: **79**/100
+Haszno Score: **84**/100
 
 - [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Debrecen · **84** · 🆕
-- [Termelési oktató](https://haszno.com/hu/allasok/kulso/192970) – Debrecen · **74**
 
 ## DATAPAO (1)
 
@@ -120,9 +118,9 @@ Haszno Score: **75**/100
 
 ## Dél-Budai Tankerületi Központ (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/646010) – Budapest · **78**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/646010) – Budapest · **73**
 - [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/579449) – Budapest · **73**
 
 ## Diakszempont Altalanos Iskola és Gimnazium (1)
@@ -145,12 +143,6 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Iskolaigazgató-helyettes](https://haszno.com/hu/allasok/kulso/349634) – Pilisjaszfalu · **70**
-
-## Edupark Nonprofit Kft. (1)
-
-Haszno Score: **56**/100
-
-- [Villanyszerelő oktató (villamosmérnök/elektronikai technikus)](https://haszno.com/hu/allasok/kulso/143140) – Hungary · **56**
 
 ## Egri Tankerületi Központ (1)
 
@@ -367,13 +359,12 @@ Haszno Score: **62**/100
 
 - [fejlesztő pedagógus](https://haszno.com/hu/allasok/kulso/525348) – Bicske · **62**
 
-## Szent II. János Pál Katolikus Általános Iskola (5)
+## Szent II. János Pál Katolikus Általános Iskola (4)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
 - [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/761056) – Köröm · **78** · 🆕
 - [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Köröm · **78** · 🆕
-- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/758018) – Köröm · **78** · 🆕
 - [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Köröm · **88** · 🆕
 - [Digitális kultúra - bármely szakos tanár](https://haszno.com/hu/allasok/kulso/758012) – Köröm · **88** · 🆕
 

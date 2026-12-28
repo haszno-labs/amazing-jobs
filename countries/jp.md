@@ -16,9 +16,9 @@
 
 ## Acquia, Inc. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **84**
+- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **79**
 
 ## Aghanim (1)
 

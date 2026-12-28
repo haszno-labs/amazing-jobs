@@ -1,11 +1,12 @@
 # Nitra · Slovakia – Szlovákia
 
-365 open jobs · 188 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+366 open jobs · 189 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Zdravotná sestra - ortopedická ambulancia](https://haszno.com/hu/allasok/kulso/761107) – ORTIS, s. r. o. – Špitálska 10, Nitra · **69** · 🆕
 - [Asistent/asistentka predaja - novinový stánok SANDOKAN Nitra](https://haszno.com/hu/allasok/kulso/758087) – MEDIAPRESS Bratislava a.s. – Sandokan, Jurkovičova, Nitra · **77** · 🆕
 - [Vedúci zmeny - oddelenie suchých potravín (m/ž)](https://haszno.com/hu/allasok/kulso/756879) – METRO Cash &amp; Carry SR s. r. o. – Nitra · **66** · 🆕
 - [Zvárač s možnosťou ubytovania (m/ž)](https://haszno.com/hu/allasok/kulso/756875) – Manuvia, a. s. – Nitra · **78** · 🆕
@@ -908,6 +909,12 @@ Haszno Score: **69**/100
 
 - [ICT Presales Consultant B2B (ž/m)](https://haszno.com/hu/allasok/kulso/562262) – Nitra · **69**
 - [Technický konzultant / konzultantka pre ICT riešenia – medior](https://haszno.com/hu/allasok/kulso/557838) – Nitra · **69**
+
+## ORTIS, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Zdravotná sestra - ortopedická ambulancia](https://haszno.com/hu/allasok/kulso/761107) – Špitálska 10, Nitra · **69** · 🆕
 
 ## Panta Rhei, s.r.o. (1)
 

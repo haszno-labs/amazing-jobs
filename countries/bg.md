@@ -1,12 +1,13 @@
 # Bulgaria – Bulgária
 
-1,202 open jobs · 427 companies · Haszno Score 60/100 · 🆕 2 new in 24 h
+1,203 open jobs · 428 companies · Haszno Score 60/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/756405) – GoDaddy – Bulgaria · remote · **78** · 🆕
+- [Консултант по миграционни въпроси](https://haszno.com/hu/allasok/kulso/761102) – Алпин5 ЕООД – Бургас · **59** · 🆕
 - [Principal Engineer- Agentic Development](https://haszno.com/hu/allasok/kulso/747690) – FICO – Bulgaria · **77** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
@@ -375,11 +376,11 @@ Haszno Score: **67**/100
 
 ## Smartsheet (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/706235) – Bulgaria · remote · **78**
 - [Product Readiness Manager (Remote eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/674875) – Bulgaria · remote · **78**
-- [Manager, Engineering (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/516727) – Bulgaria · remote · **76**
+- [Manager, Engineering (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/516727) – Bulgaria · remote · **71**
 
 ## SoftwareOne (1)
 
@@ -651,6 +652,12 @@ Haszno Score: **56**/100
 Haszno Score: **59**/100
 
 - [Style &amp; Sales Assistant - ALL U RE](https://haszno.com/hu/allasok/kulso/544250) – София · **59**
+
+## Алпин5 ЕООД (1)
+
+Haszno Score: **59**/100
+
+- [Консултант по миграционни въпроси](https://haszno.com/hu/allasok/kulso/761102) – Бургас · **59** · 🆕
 
 ## АЛРА 22 ЕООД (1)
 

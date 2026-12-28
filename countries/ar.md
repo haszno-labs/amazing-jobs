@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-66 open jobs · 47 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+63 open jobs · 46 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -78,9 +78,9 @@ Haszno Score: **75**/100
 
 ## Elevenlabs (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **75**
+- [Forward Deployed Engineer - Software Engineer - Argentina](https://haszno.com/hu/allasok/kulso/533458) – Argentina · remote · **78**
 
 ## EMCD (1)
 
@@ -162,13 +162,6 @@ Haszno Score: **68**/100
 Haszno Score: **65**/100
 
 - [Customer Support Specialist](https://haszno.com/hu/allasok/kulso/602792) – Argentina · **65**
-
-## Newsweek (2)
-
-Haszno Score: **72**/100
-
-- [QA Engineer](https://haszno.com/hu/allasok/kulso/491975) – Argentina · remote · **73**
-- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/491970) – Argentina · remote · **71**
 
 ## On City (1)
 
@@ -290,13 +283,12 @@ Haszno Score: **70**/100
 
 - [Administrativa/o de Call Turnos y Reclamos](https://haszno.com/hu/allasok/kulso/738462) – Argentina · **70**
 
-## Welo Global (3)
+## Welo Global (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Life Sciences Project Manager](https://haszno.com/hu/allasok/kulso/508677) – Argentina · remote · **78**
 - [Hydrus - Voice Contributor - Spanish (Latin America) - Argentina](https://haszno.com/hu/allasok/kulso/500315) – Argentina · remote · **74**
-- [Bellatrix\: Korean &gt; Spanish (MX) Lyric Translation Reviewer](https://haszno.com/hu/allasok/kulso/491976) – Argentina · remote · **74**
 
 ## Welocalize (1)
 

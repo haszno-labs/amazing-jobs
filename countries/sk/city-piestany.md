@@ -1,11 +1,12 @@
 # Piešťany · Slovakia – Szlovákia
 
-99 open jobs · 44 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+100 open jobs · 44 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Práca v čistom prostredí vo Vrbovom \|Plat až 1350 € + doprava zabezpečená z okolia!](https://haszno.com/hu/allasok/kulso/761109) – TRANSFER \| Personálna agentúra – Piešťany · **76** · 🆕
 - [Zubný asistent / Zdravotnícky asistent - Piešťany](https://haszno.com/hu/allasok/kulso/759506) – Dr. Martin - Zubná klinika – Piešťany · **74** · 🆕
 
 ## A R A V E R a. s. (4)
@@ -305,10 +306,11 @@ Haszno Score: **77**/100
 
 - [Krupiér/krupiérka - čašník/čašníčka - CÉZAR Piešťany](https://haszno.com/hu/allasok/kulso/552262) – Piešťany · **77**
 
-## TRANSFER \| Personálna agentúra (11)
+## TRANSFER \| Personálna agentúra (12)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Práca v čistom prostredí vo Vrbovom \|Plat až 1350 € + doprava zabezpečená z okolia!](https://haszno.com/hu/allasok/kulso/761109) – Piešťany · **76** · 🆕
 - [Presnosť, technológie a stabilita – operátor výroby vo Vrbovom\|1350 eur + iné benefity](https://haszno.com/hu/allasok/kulso/607502) – Piešťany · **76**
 - [Ponúkame prácu v Piešťanoch v čistej, modernej výrobe, doprava z okolia zabezpečená, zálohy ako bonus ! ! !](https://haszno.com/hu/allasok/kulso/595194) – Piešťany · **60**
 - [Nastúp do výroby vo Vrbovom! Plat 1 350 €, bonusy a výhodné stravovanie !](https://haszno.com/hu/allasok/kulso/592784) – Piešťany · **67**

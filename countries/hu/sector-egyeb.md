@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-178 open jobs · 106 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+178 open jobs · 106 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -449,9 +449,9 @@ Haszno Score: **88**/100
 
 ## MAVIR Hungarian Transmission Operator Co. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Nagykereskedelmi piacfejlesztő](https://haszno.com/hu/allasok/kulso/661741) – Budapest · **77**
+- [Nagykereskedelmi piacfejlesztő](https://haszno.com/hu/allasok/kulso/661741) – Budapest · **72**
 
 ## Medical Egeszsegcentrum Kft. (3)
 
@@ -715,9 +715,9 @@ Haszno Score: **83**/100
 
 ## wherewework Jobs (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Demand planning intern](https://haszno.com/hu/allasok/kulso/661744) – Budapest · remote · **84**
+- [Demand planning intern](https://haszno.com/hu/allasok/kulso/661744) – Budapest · remote · **79**
 - [Álláslehetőségek a maklári Boschnál - Szellemi munkakörökben](https://haszno.com/hu/allasok/kulso/660395) – Maklár · **77**
 
 ## Wipro (1)

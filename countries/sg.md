@@ -1,12 +1,13 @@
 # Singapore – Szingapúr
 
-82 open jobs · 55 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+82 open jobs · 54 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [AI Engineer - All Levels](https://haszno.com/hu/allasok/kulso/757868) – capco – Singapore · **70** · 🆕
+- [Customer Platform Architect - Singapore](https://haszno.com/hu/allasok/kulso/762044) – Filigran – Singapore · remote · **80** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/754782) – Zurich Insurance – Singapore · **72** · 🆕
 - [ASEAN Partnerships Manager](https://haszno.com/hu/allasok/kulso/756636) – Temporal Technologies – Singapore · remote · **82** · 🆕
 - [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://haszno.com/hu/allasok/kulso/751214) – Semgrep – Singapore · remote · **75** · 🆕
@@ -84,9 +85,9 @@ Haszno Score: **74**/100
 
 ## Deepgram (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Field &amp; Event Marketing Manager, APAC (Singapore)](https://haszno.com/hu/allasok/kulso/737392) – Singapore · remote · **74**
+- [Field &amp; Event Marketing Manager, APAC (Singapore)](https://haszno.com/hu/allasok/kulso/737392) – Singapore · remote · **76**
 
 ## Elliott Moss Consulting (1)
 
@@ -100,10 +101,11 @@ Haszno Score: **67**/100
 
 - [Junior AI Engineers (Associates/Senior Associates) / Technology Consulting, AI &amp; Data](https://haszno.com/hu/allasok/kulso/539289) – Singapore · **67**
 
-## Filigran (1)
+## Filigran (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
+- [Customer Platform Architect - Singapore](https://haszno.com/hu/allasok/kulso/762044) – Singapore · remote · **80** · 🆕
 - [Senior Account Executive, ASEAN](https://haszno.com/hu/allasok/kulso/537568) – Singapore · remote · **73**
 
 ## Forcepoint (1)
@@ -135,12 +137,6 @@ Haszno Score: **67**/100
 - [Staff / Senior / Software Engineer, Ministry of Education](https://haszno.com/hu/allasok/kulso/677993) – Singapore · **66**
 - [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – Singapore · **68**
 
-## Grafana Labs (1)
-
-Haszno Score: **73**/100
-
-- [Strategic Channel Manager \| Asia Coverage \| Singapore Based](https://haszno.com/hu/allasok/kulso/491978) – Singapore · remote · **73**
-
 ## H2O.ai (1)
 
 Haszno Score: **69**/100
@@ -149,9 +145,9 @@ Haszno Score: **69**/100
 
 ## HubSpot (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Account Executive, Enterprise - North Asia](https://haszno.com/hu/allasok/kulso/525144) – Singapore · remote · **72**
+- [Account Executive, Enterprise - North Asia](https://haszno.com/hu/allasok/kulso/525144) – Singapore · remote · **75**
 
 ## Illumina (1)
 

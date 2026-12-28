@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,208 open jobs · 1,095 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
+4,210 open jobs · 1,095 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -277,10 +277,11 @@ Haszno Score: **70**/100
 - [Hse Assistant Marghera (VE)](https://haszno.com/hu/allasok/kulso/546809) – Spinea (VE) · **74**
 - [Magazziniere patente C Marghera (Ve)](https://haszno.com/hu/allasok/kulso/546024) – Spinea (VE) · **74**
 
-## Adecco Talent Attraction (458)
+## Adecco Talent Attraction (459)
 
 Haszno Score: **73**/100
 
+- [COMMESSO/A - TURNI EXTRA](https://haszno.com/hu/allasok/kulso/761103) – provincia di Messina · **59**
 - [COMMESSO/A - TURNI EXTRA](https://haszno.com/hu/allasok/kulso/759515) – provincia di Firenze · **59**
 - [COMMESSO/A - TURNI EXTRA](https://haszno.com/hu/allasok/kulso/759513) – provincia di Brescia · **59**
 - [COMMESSO/A - TURNI EXTRA - MILANO NORD E HINTERLAND](https://haszno.com/hu/allasok/kulso/759511) – provincia di Milano · **61**

@@ -6,6 +6,19 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · **3** · [4](companies-4.md) · [5](companies-5.md)
 
+## MADERNA s.r.o. (2)
+
+Haszno Score: **80**/100
+
+- [MADERNA / KOŠICE Hľadáme kolegu alebo kolegyňu do skladu](https://haszno.com/hu/allasok/kulso/579050) – Bardejovská 1, Košice - mestská časť Západ · **77**
+- [Odborná asistentka predaja v predajni s detským tovarom](https://haszno.com/hu/allasok/kulso/574560) – Bardejovská 1, Košice - mestská časť Západ · **82**
+
+## MADOM TRADE s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Hlavný/á recepčný/á Front Office Manager](https://haszno.com/hu/allasok/kulso/588394) – Štúrovo · **66**
+
 ## Madonan services, s.r.o. (1)
 
 Haszno Score: **75**/100
@@ -1950,9 +1963,9 @@ Haszno Score: **58**/100
 
 ## mobil online, s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **68**/100
 
-- [Začnite nový rok s kariérou na obchodnom oddelení](https://haszno.com/hu/allasok/kulso/594815) – Martina Rázusa 13, Lučenec · **63**
+- [Začnite nový rok s kariérou na obchodnom oddelení](https://haszno.com/hu/allasok/kulso/594815) – Martina Rázusa 13, Lučenec · **68**
 
 ## Mobis Slovakia s.r.o. (13)
 
@@ -3756,6 +3769,12 @@ Haszno Score: **68**/100
 Haszno Score: **57**/100
 
 - [Global Devices Operations Manager](https://haszno.com/hu/allasok/kulso/609210) – Ružinov · **57**
+
+## ORTIS, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Zdravotná sestra - ortopedická ambulancia](https://haszno.com/hu/allasok/kulso/761107) – Špitálska 10, Nitra · **69** · 🆕
 
 ## OSPRA-INVEST spol. s r.o. (3)
 
@@ -6608,17 +6627,3 @@ Haszno Score: **72**/100
 Haszno Score: **72**/100
 
 - [Marketing, Events &amp; Client Relations Specialist](https://haszno.com/hu/allasok/kulso/585112) – Royal Bays Golf Club &amp; Bar, Royal Bays, Stará Vajnorská 11, Bratislava · **72**
-
-## ROZVOJOVÁ AGENTÚRA Banskobystrického samosprávneho kraja, n. o. (3)
-
-Haszno Score: **73**/100
-
-- [Praktická sestra / sestra](https://haszno.com/hu/allasok/kulso/587112) – Rimavská Sobota · **71**
-- [Praktická sestra / sestra](https://haszno.com/hu/allasok/kulso/587105) – Krupina · **71**
-- [Projektová/ý manažér/ka pre samosprávy](https://haszno.com/hu/allasok/kulso/548087) – ROZVOJOVÁ AGENTÚRA Banskobystrického samosprávneho kraja, n.o., Námestie SNP, Banská Bystrica, Slove · **76**
-
-## Röchling Automotive Slovakia s. r. o. (1)
-
-Haszno Score: **68**/100
-
-- [Zmenový/á elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/567232) – Rakoľuby, Kočovce-Rakoľuby · **68**

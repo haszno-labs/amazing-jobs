@@ -4212,6 +4212,12 @@ Haszno Score: **57**/100
 
 - [Vychovávateľ/ka](https://haszno.com/hu/allasok/kulso/595310) – Dlhá 179, Nitra-Chrenová · **57**
 
+## Centrum pre deti a rodiny Piešťany (1)
+
+Haszno Score: **71**/100
+
+- [Profesionálne náhradné rodičovstvo – osoba vykonávajúca profesionálnu náhradnú starostlivosť](https://haszno.com/hu/allasok/kulso/761114) – Slovakia · remote · **71** · 🆕
+
 ## Centrum pre deti a rodiny Sereď (3)
 
 Haszno Score: **72**/100
@@ -4991,14 +4997,17 @@ Haszno Score: **73**/100
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **69**
 - [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **69**
 
-## Covestro (Slovakia) Services s. r. o. (4)
+## Covestro (Slovakia) Services s. r. o. (7)
 
-Haszno Score: **59**/100
+Haszno Score: **63**/100
 
-- [Finance Intern (excellent opportunity for University students)](https://haszno.com/hu/allasok/kulso/587869) – Bratislava · **59**
-- [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/581852) – Bratislava · **59**
-- [HR Data &amp; Reporting Expert](https://haszno.com/hu/allasok/kulso/574505) – Bratislava · **62**
-- [Asset Accounting Intern (excellent opportunity for University students)](https://haszno.com/hu/allasok/kulso/555083) – Bratislava · **54**
+- [Social Media Specialist &amp; Design Expert](https://haszno.com/hu/allasok/kulso/761113) – Bratislava · **66** · 🆕
+- [Marketing Automation &amp; Email Specialist](https://haszno.com/hu/allasok/kulso/761112) – Bratislava · **66** · 🆕
+- [Web Editor &amp; SEO/GEO Expert](https://haszno.com/hu/allasok/kulso/761111) – Bratislava · **66** · 🆕
+- [Finance Intern (excellent opportunity for University students)](https://haszno.com/hu/allasok/kulso/587869) – Bratislava · **61**
+- [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/581852) – Bratislava · **61**
+- [HR Data &amp; Reporting Expert](https://haszno.com/hu/allasok/kulso/574505) – Bratislava · **64**
+- [Asset Accounting Intern (excellent opportunity for University students)](https://haszno.com/hu/allasok/kulso/555083) – Bratislava · **56**
 
 ## CPI Hotels Slovakia, s. r. o. (1)
 
@@ -7289,15 +7298,3 @@ Haszno Score: **79**/100
 
 - [Senior daňový/á konzultant/konzultantka](https://haszno.com/hu/allasok/kulso/623069) – Hviezdoslavovo námestie, Bratislava · **80**
 - [Office manager](https://haszno.com/hu/allasok/kulso/588086) – Hviezdoslavovo námestie, Staré Mesto · **77**
-
-## EMIS s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Office Manager](https://haszno.com/hu/allasok/kulso/591957) – Trnava · **67**
-
-## EMM, spol. s r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Aplikačný a implementačný technik/technička FindEMM](https://haszno.com/hu/allasok/kulso/585715) – Bratislavský kraj · **64**

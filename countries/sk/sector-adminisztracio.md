@@ -1,11 +1,12 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-545 open jobs · 416 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+546 open jobs · 417 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
+- [Referent Kvality a udržateľnosti (m/ž)](https://haszno.com/hu/allasok/kulso/761106) – Lidl Slovenská republika, s.r.o. – Bratislava · **74** · 🆕
 - [Zubný asistent / Zdravotnícky asistent - Piešťany](https://haszno.com/hu/allasok/kulso/759506) – Dr. Martin - Zubná klinika – Piešťany · **74** · 🆕
 - [Zubný asistent / asistentka](https://haszno.com/hu/allasok/kulso/759505) – Malacky Dent s.r.o. – Zámocká 8, Malacky · **82** · 🆕
 - [Asistent/ka ekonomiky a prevádzky zdravotníckych zariadení](https://haszno.com/hu/allasok/kulso/758091) – Diamond Medical, s.r.o. – Nové Zámky · **79** · 🆕
@@ -385,9 +386,9 @@ Haszno Score: **78**/100
 
 ## Covestro (Slovakia) Services s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [HR Data &amp; Reporting Expert](https://haszno.com/hu/allasok/kulso/574505) – Bratislava · **62**
+- [HR Data &amp; Reporting Expert](https://haszno.com/hu/allasok/kulso/574505) – Bratislava · **64**
 
 ## CrossLog, s.r.o. (1)
 
@@ -1216,6 +1217,12 @@ Haszno Score: **73**/100
 Haszno Score: **81**/100
 
 - [Referent / Referentka letiskovej prevádzky](https://haszno.com/hu/allasok/kulso/574864) – Letisko M. R. Štefánika, Ivanská cesta, Bratislava · **81**
+
+## Lidl Slovenská republika, s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Referent Kvality a udržateľnosti (m/ž)](https://haszno.com/hu/allasok/kulso/761106) – Bratislava · **74** · 🆕
 
 ## Liečebné termálne kúpele, a.s. (1)
 

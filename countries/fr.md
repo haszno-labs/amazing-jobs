@@ -1,15 +1,15 @@
 # France – Franciaország
 
-710 open jobs · 89 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+711 open jobs · 90 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – ALTEN – Paris, Île-de-France, France · **74** · 🆕
 - [Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech](https://haszno.com/hu/allasok/kulso/760272) – Theodo – Paris, Île-de-France, France · **72** · 🆕
 - [Stage - Assistant(e) Chargé de recrutement &amp; projets rh…](https://haszno.com/hu/allasok/kulso/745733) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
 - [Stage - Assistant(e) Amélioration Continue Transports &amp;…](https://haszno.com/hu/allasok/kulso/745734) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **84** · 🆕
-- [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – Samsara – France · **77** · 🆕
 
 ## Accenture France (1)
 
@@ -94,6 +94,12 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Solutions Architect](https://haszno.com/hu/allasok/kulso/737189) – France · remote · **78**
+
+## ALTEN (1)
+
+Haszno Score: **74**/100
+
+- [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – Paris, Île-de-France, France · **74** · 🆕
 
 ## ASI ® (1)
 
@@ -226,9 +232,9 @@ Haszno Score: **70**/100
 
 ## Elevenlabs (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [B2B Marketing - France](https://haszno.com/hu/allasok/kulso/476553) – France · remote · **75**
+- [B2B Marketing - France](https://haszno.com/hu/allasok/kulso/476553) – France · remote · **78**
 
 ## Esker (1)
 
@@ -623,11 +629,11 @@ Haszno Score: **76**/100
 
 ## Mozilla (4)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – France · remote · **78**
 - [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **78**
-- [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **76**
+- [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **71**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/513304) – France · **70**
 
 ## Nabla (6)
@@ -1027,7 +1033,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **74**/100
 
-- [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – France · **77** · 🆕
+- [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/742915) – France · **77**
 - [Enterprise Core Sales Engineer - France](https://haszno.com/hu/allasok/kulso/679995) – France · **77**
 - [Senior Sales Engineer, France](https://haszno.com/hu/allasok/kulso/491714) – France · remote · **71**
 - [Customer Success Account Manager, Mid-Market](https://haszno.com/hu/allasok/kulso/455566) – France · remote · **71**

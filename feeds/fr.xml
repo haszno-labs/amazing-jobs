@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/fr.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T17:11:40.462Z</updated>
+  <updated>2026-12-28T19:11:43.716Z</updated>
+  <entry>
+    <title>AI Engineer – IA Générative &amp; Agents IA (H/F) – ALTEN</title>
+    <id>https://haszno.com/hu/allasok/kulso/762287</id>
+    <link href="https://haszno.com/hu/allasok/kulso/762287"/>
+    <published>2026-12-28T18:44:45.588Z</published>
+    <updated>2026-12-28T18:44:45.588Z</updated>
+    <summary>Paris, Île-de-France, France · Haszno Score 74/100</summary>
+  </entry>
   <entry>
     <title>Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech – Theodo</title>
     <id>https://haszno.com/hu/allasok/kulso/760272</id>
@@ -397,13 +405,5 @@
     <published>2026-12-25T21:31:24.000Z</published>
     <updated>2026-12-25T21:31:24.000Z</updated>
     <summary>France · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Enterprise Core Sales Engineer - France – Samsara</title>
-    <id>https://haszno.com/hu/allasok/kulso/679995</id>
-    <link href="https://haszno.com/hu/allasok/kulso/679995"/>
-    <published>2026-12-25T18:27:08.000Z</published>
-    <updated>2026-12-25T18:27:08.000Z</updated>
-    <summary>France · Haszno Score 77/100</summary>
   </entry>
 </feed>

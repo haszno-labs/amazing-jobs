@@ -1,11 +1,16 @@
 # Marketing · Slovakia – Szlovákia
 
-858 open jobs · 504 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+863 open jobs · 505 companies · Haszno Score 74/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
+- [Social Media Specialist &amp; Design Expert](https://haszno.com/hu/allasok/kulso/761113) – Covestro (Slovakia) Services s. r. o. – Bratislava · **66** · 🆕
+- [Marketing Automation &amp; Email Specialist](https://haszno.com/hu/allasok/kulso/761112) – Covestro (Slovakia) Services s. r. o. – Bratislava · **66** · 🆕
+- [Web Editor &amp; SEO/GEO Expert](https://haszno.com/hu/allasok/kulso/761111) – Covestro (Slovakia) Services s. r. o. – Bratislava · **66** · 🆕
+- [Práca v čistom prostredí vo Vrbovom \|Plat až 1350 € + doprava zabezpečená z okolia!](https://haszno.com/hu/allasok/kulso/761109) – TRANSFER \| Personálna agentúra – Piešťany · **76** · 🆕
+- [Hľadáme šikovné ruky na pomocné práce na január a február! Mzda 1000+bonusy\| Cífer](https://haszno.com/hu/allasok/kulso/761105) – TRANSFER \| Personálna agentúra – Trnava · **76** · 🆕
 - [Začnite nový rok v novej práci! Hľadáme Operátora / Operátorku montáže](https://haszno.com/hu/allasok/kulso/759493) – INDEX NOSLUŠ s.r.o. – Prešov · **84** · 🆕
 - [Vstúpte do nového roka so stabilnou prácou. Hľadáme Operátora / Operátorku CNC strojov](https://haszno.com/hu/allasok/kulso/759491) – INDEX NOSLUŠ s.r.o. – Prešov · **86** · 🆕
 - [Práca na doma cez sociálne siete aj pre mamičky na materskej, popri práci](https://haszno.com/hu/allasok/kulso/758097) – Júlia Mikolášová – Slovakia · remote · **62** · 🆕
@@ -531,6 +536,14 @@ Haszno Score: **70**/100
 Haszno Score: **79**/100
 
 - [Operátor/Operátorka výroby - – práca na prípravku a zváranie MIG](https://haszno.com/hu/allasok/kulso/567216) – CT Park, Prílohy, Zavar, Trnava Region · **79**
+
+## Covestro (Slovakia) Services s. r. o. (3)
+
+Haszno Score: **66**/100
+
+- [Social Media Specialist &amp; Design Expert](https://haszno.com/hu/allasok/kulso/761113) – Bratislava · **66** · 🆕
+- [Marketing Automation &amp; Email Specialist](https://haszno.com/hu/allasok/kulso/761112) – Bratislava · **66** · 🆕
+- [Web Editor &amp; SEO/GEO Expert](https://haszno.com/hu/allasok/kulso/761111) – Bratislava · **66** · 🆕
 
 ## ČSOB Finančná skupina (2)
 
@@ -2534,9 +2547,9 @@ Haszno Score: **80**/100
 
 ## SCARIS s.r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Vonkajší a vnútorný predajca na čerpaciu stanicu SHELL Štvrtok na Ostrove Mzda 6,50€hod.príplatky + odmeny . Mzda do výšky až 1500€](https://haszno.com/hu/allasok/kulso/585359) – Štvrtok na Ostrove · **67**
+- [Vonkajší a vnútorný predajca na čerpaciu stanicu SHELL Štvrtok na Ostrove Mzda 6,50€hod.príplatky + odmeny . Mzda do výšky až 1500€](https://haszno.com/hu/allasok/kulso/585359) – Štvrtok na Ostrove · **69**
 
 ## Schindler Dunajská Streda a. s. (1)
 
@@ -2989,10 +3002,12 @@ Haszno Score: **64**/100
 
 - [Projektant - Špecialista požiarnej ochrany\: Získaj jedinečnú príležitosť pracovať na veľkých projektoch s odborníkmi!](https://haszno.com/hu/allasok/kulso/585684) – Slovakia · remote · **64**
 
-## TRANSFER \| Personálna agentúra (25)
+## TRANSFER \| Personálna agentúra (27)
 
 Haszno Score: **69**/100
 
+- [Práca v čistom prostredí vo Vrbovom \|Plat až 1350 € + doprava zabezpečená z okolia!](https://haszno.com/hu/allasok/kulso/761109) – Piešťany · **76** · 🆕
+- [Hľadáme šikovné ruky na pomocné práce na január a február! Mzda 1000+bonusy\| Cífer](https://haszno.com/hu/allasok/kulso/761105) – Trnava · **76** · 🆕
 - [Hľádáme práve teba! Skladaj, bal – sezónna práca, na dve zmeny v Seredi\| Doprava zabezpečená!!](https://haszno.com/hu/allasok/kulso/752469) – Sereď · **66** · 🆕
 - [Práca na január a február v okolí Trnavy \|1000 €, bonusy a doprava zabezpečená!](https://haszno.com/hu/allasok/kulso/633285) – Trnava · **76**
 - [1 350 € + 13. plat + bonusy! Práca v automobilovej výrobe v Dolnom Kubíne – vhodná aj pre absolventov!](https://haszno.com/hu/allasok/kulso/633284) – Dolný Kubín · **74**

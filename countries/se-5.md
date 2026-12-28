@@ -1,10 +1,45 @@
 # Sweden – Svédország
 
-13,492 open jobs · 2,862 companies · Haszno Score 75/100 · 🆕 1,529 new in 24 h
+13,544 open jobs · 2,874 companies · Haszno Score 75/100 · 🆕 1,567 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · [4](se-4.md) · **5**
+
+## Umeå Universitet (16)
+
+Haszno Score: **70**/100
+
+- [Kommunikatör på International Office](https://haszno.com/hu/allasok/kulso/615816) – Umeå · **71**
+- [Doktorand](https://haszno.com/hu/allasok/kulso/610794) – Umeå · **71**
+- [Senior staff scientist inom NMR](https://haszno.com/hu/allasok/kulso/610591) – Umeå · **71**
+- [Senior staff scientist inom vibrationsspektroskopi](https://haszno.com/hu/allasok/kulso/610430) – Umeå · **71**
+- [Staff scientist inom medicinsk kemi](https://haszno.com/hu/allasok/kulso/608273) – Umeå · **71**
+- [Projektassistent i Logopedi](https://haszno.com/hu/allasok/kulso/607947) – Umeå · **71**
+- [Projektsamordnare (Project manager)](https://haszno.com/hu/allasok/kulso/607922) – Umeå · **71**
+- [Staff scientist, analys av RNA-splitsning och genreglering i neuroblastom](https://haszno.com/hu/allasok/kulso/606442) – Umeå · **71**
+- [Projektassistent inom medicinsk biokemi med inriktning infektionsbiologi](https://haszno.com/hu/allasok/kulso/606201) – Umeå · **71**
+- [Vikarierande studieadministratör till Institutionen för datavetenskap](https://haszno.com/hu/allasok/kulso/605792) – Umeå · **71**
+- [Intermittenta anställningar som timlärare i museologi](https://haszno.com/hu/allasok/kulso/586779) – Umeå · **69**
+- [Postdoktor (2 år) i geomorfologi med inriktning på svämplan](https://haszno.com/hu/allasok/kulso/584315) – Umeå · **69**
+- [ITS söker en IT-säkerhetsstrateg för Umeå universitet](https://haszno.com/hu/allasok/kulso/583721) – Umeå · **69**
+- [IT-säkerhetsexpert till ITS vid Umeå universitet](https://haszno.com/hu/allasok/kulso/583692) – Umeå · **69**
+- [Vikarierande universitetslektor i museologi, 3 månader](https://haszno.com/hu/allasok/kulso/542764) – Umeå · **69**
+- [Administratör vid Kansliet för humaniora](https://haszno.com/hu/allasok/kulso/542084) – Umeå · **69**
+
+## UMS Skeldar Sweden AB (3)
+
+Haszno Score: **75**/100
+
+- [System Test Engineer till UMS Skeldar i Linköping](https://haszno.com/hu/allasok/kulso/615544) – Linköping · **75**
+- [Configuration Manager till UMS Skeldar i Linköping](https://haszno.com/hu/allasok/kulso/608199) – Linköping · **75**
+- [Customer Support Engineer – Remote Pilot till UMS Skeldar i Linköping](https://haszno.com/hu/allasok/kulso/607399) – Linköping · **75**
+
+## Unident Aktiebolag (1)
+
+Haszno Score: **62**/100
+
+- [Teknikintresserad medarbetare till vår digitala produktion](https://haszno.com/hu/allasok/kulso/586637) – Västerås · **62**
 
 ## Uniflex AB (48)
 
@@ -285,6 +320,12 @@ Haszno Score: **80**/100
 
 - [Butikssäljare - Östersund](https://haszno.com/hu/allasok/kulso/636489) – Östersund · **80**
 - [Butikssäljare - Boden](https://haszno.com/hu/allasok/kulso/636474) – Boden · **80**
+
+## UroMedical Stockholm AB (1)
+
+Haszno Score: **77**/100
+
+- [Vårdenhetschef](https://haszno.com/hu/allasok/kulso/761159) – Stockholm · **77** · 🆕
 
 ## USM Uppsala Sales &amp; Marketing AB (2)
 
@@ -618,12 +659,12 @@ Haszno Score: **70**/100
 
 ## VårdIX AB (4)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Senior projektledare – upphandling och införande av lönesystem (konsult)](https://haszno.com/hu/allasok/kulso/610435) – Stockholm · **75**
-- [VårdIX söker sjuksköterska till ett uppdrag inom HSV i Västerås](https://haszno.com/hu/allasok/kulso/590145) – Västerås · **80**
-- [VårdIX söker sjuksköterska till slutenvårdsuppdrag i Hudiksvall](https://haszno.com/hu/allasok/kulso/590142) – Hudiksvall · **80**
-- [VårdIX söker sjuksköterska till slutenvårdsuppdrag i Sundsvall](https://haszno.com/hu/allasok/kulso/590138) – Sundsvall · **80**
+- [VårdIX söker sjuksköterska till ett uppdrag inom HSV i Västerås](https://haszno.com/hu/allasok/kulso/590145) – Västerås · **78**
+- [VårdIX söker sjuksköterska till slutenvårdsuppdrag i Hudiksvall](https://haszno.com/hu/allasok/kulso/590142) – Hudiksvall · **78**
+- [VårdIX söker sjuksköterska till slutenvårdsuppdrag i Sundsvall](https://haszno.com/hu/allasok/kulso/590138) – Sundsvall · **78**
 
 ## Vårdval Sigtuna AB (1)
 
@@ -657,9 +698,9 @@ Haszno Score: **70**/100
 
 ## Värmekoncept Sverige AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [AI- och automationsansvarig](https://haszno.com/hu/allasok/kulso/590150) – Göteborg · **72**
+- [AI- och automationsansvarig](https://haszno.com/hu/allasok/kulso/590150) – Göteborg · **70**
 
 ## Värnamo kommun (8)
 
@@ -1950,9 +1991,9 @@ Haszno Score: **69**/100
 
 ## WMK Entreprenad AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Fabriksmontör av byggelement](https://haszno.com/hu/allasok/kulso/590140) – Munkedal · **72**
+- [Fabriksmontör av byggelement](https://haszno.com/hu/allasok/kulso/590140) – Munkedal · **70**
 
 ## WMS Nordic AB (1)
 
@@ -1998,6 +2039,15 @@ Haszno Score: **72**/100
 Haszno Score: **77**/100
 
 - [Norsktalande kundservicemedarbetare till SEB Kort!](https://haszno.com/hu/allasok/kulso/759639) – Stockholm · **77** · 🆕
+
+## WP Welding AB (4)
+
+Haszno Score: **80**/100
+
+- [QC Steel - WPW Delivery AB](https://haszno.com/hu/allasok/kulso/761163) – Lysekil · **80** · 🆕
+- [QC Piping - WPW Delivery AB](https://haszno.com/hu/allasok/kulso/761162) – Lysekil · **80** · 🆕
+- [Steel Supervisor - WPW Delivery AB](https://haszno.com/hu/allasok/kulso/761161) – Lysekil · **80** · 🆕
+- [Arbetsledare Rör/ Piping Supervisor - WPW Delivery AB](https://haszno.com/hu/allasok/kulso/761160) – Lysekil · **80** · 🆕
 
 ## Wrknest AB (3)
 
@@ -2193,24 +2243,31 @@ Haszno Score: **72**/100
 
 - [Stockholm Urologicentrum söker en kontaktsjuksköterska](https://haszno.com/hu/allasok/kulso/541211) – Stockholm · **72**
 
+## Zee Ride AB (1)
+
+Haszno Score: **67**/100
+
+- [Taxiförare](https://haszno.com/hu/allasok/kulso/761151) – Sweden · **67** · 🆕
+
 ## Zeeshan Gohar (1)
 
 Haszno Score: **62**/100
 
 - [Taxi driver](https://haszno.com/hu/allasok/kulso/575518) – Göteborg · **62**
 
-## Zeppelin Sverige AB (8)
+## Zeppelin Sverige AB (9)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Zeppelin söker Mekaniker till Boden](https://haszno.com/hu/allasok/kulso/754141) – Boden · **82** · 🆕
-- [Zeppelin Cat söker lagermedarbetare under sommaren!](https://haszno.com/hu/allasok/kulso/636233) – Boden · **82**
-- [Zeppelin Cat söker sommarvikarier till Boden!](https://haszno.com/hu/allasok/kulso/636232) – Boden · **82**
-- [Technology Solution Specialist till Zeppelin Sverige!](https://haszno.com/hu/allasok/kulso/636231) – Karlstad · **82**
-- [Zeppelin Cat söker sommarvikarier till Aitik!](https://haszno.com/hu/allasok/kulso/632528) – Gällivare · **80**
-- [Vill du jobba i sommar? Zeppelin söker nu en lagermedarbetare till sitt te](https://haszno.com/hu/allasok/kulso/632526) – Gällivare · **82**
-- [Zeppelin CAT söker Mekaniker till Eslöv](https://haszno.com/hu/allasok/kulso/584138) – Eslöv · **75**
-- [Teknisk Instruktör till Zeppelin Boden](https://haszno.com/hu/allasok/kulso/583788) – Boden · **75**
+- [Produktionschef till Göteborg](https://haszno.com/hu/allasok/kulso/761152) – Härryda · **84** · 🆕
+- [Zeppelin söker Mekaniker till Boden](https://haszno.com/hu/allasok/kulso/754141) – Boden · **84** · 🆕
+- [Zeppelin Cat söker lagermedarbetare under sommaren!](https://haszno.com/hu/allasok/kulso/636233) – Boden · **84**
+- [Zeppelin Cat söker sommarvikarier till Boden!](https://haszno.com/hu/allasok/kulso/636232) – Boden · **84**
+- [Technology Solution Specialist till Zeppelin Sverige!](https://haszno.com/hu/allasok/kulso/636231) – Karlstad · **84**
+- [Zeppelin Cat söker sommarvikarier till Aitik!](https://haszno.com/hu/allasok/kulso/632528) – Gällivare · **82**
+- [Vill du jobba i sommar? Zeppelin söker nu en lagermedarbetare till sitt te](https://haszno.com/hu/allasok/kulso/632526) – Gällivare · **84**
+- [Zeppelin CAT söker Mekaniker till Eslöv](https://haszno.com/hu/allasok/kulso/584138) – Eslöv · **77**
+- [Teknisk Instruktör till Zeppelin Boden](https://haszno.com/hu/allasok/kulso/583788) – Boden · **77**
 
 ## Zignify AB (1)
 

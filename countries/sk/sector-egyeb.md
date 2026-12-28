@@ -1,13 +1,16 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,616 open jobs · 2,126 companies · Haszno Score 73/100 · 🆕 81 new in 24 h
+4,619 open jobs · 2,127 companies · Haszno Score 73/100 · 🆕 84 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (81)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (84)
 
+- [Vnútorná a vonkajšia obsluha čerpacej stanice SHELL -Bajkalská /Popradská /mzda až do výšky 1500€](https://haszno.com/hu/allasok/kulso/761115) – SCARIS s.r. o. – Bratislava · **76** · 🆕
+- [Profesionálne náhradné rodičovstvo – osoba vykonávajúca profesionálnu náhradnú starostlivosť](https://haszno.com/hu/allasok/kulso/761114) – Centrum pre deti a rodiny Piešťany – Slovakia · remote · **71** · 🆕
+- [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Poprade (Wolkera)](https://haszno.com/hu/allasok/kulso/761108) – Kaufland Slovenská republika v.o.s. – Poprad · **78** · 🆕
 - [Hľadáme usmievavú osobu na recepciu do tímu novej kliniky](https://haszno.com/hu/allasok/kulso/759503) – Malacky Dent s.r.o. – Zámocká 8, Malacky · **80** · 🆕
 - [Skladník s VZV – Devínska Nová Ves - ubytovanie a doprava zabezpečená (p001)](https://haszno.com/hu/allasok/kulso/759500) – MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku – Bratislava · **86** · 🆕
 - [Kurič - údržbár (muž/žena)](https://haszno.com/hu/allasok/kulso/759499) – Centrum účelových zariadení – Drotárska cesta 46, Bratislava · **78** · 🆕
@@ -45,10 +48,7 @@
 - [Zvárač s možnosťou ubytovania (m/ž)](https://haszno.com/hu/allasok/kulso/756875) – Manuvia, a. s. – Nitra · **78** · 🆕
 - [Personalista/tka](https://haszno.com/hu/allasok/kulso/756872) – Manuvia, a. s. – Nové Zámky · **78** · 🆕
 - [Rozpočtár / Kalkulant stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/756871) – Manuvia, a. s. – Nitra · **78** · 🆕
-- [Údržba elektro/ elektrikár (m/ž)](https://haszno.com/hu/allasok/kulso/756870) – Manuvia, a. s. – Banskobystrický kraj · **78** · 🆕
-- [Obchodno - technický zástupca pre Západné Slovensko(m/ž)](https://haszno.com/hu/allasok/kulso/756867) – Manuvia, a. s. – Bratislavský kraj · **78** · 🆕
-- [Nastavovač/ka vstrekovacích lisov, Nitra](https://haszno.com/hu/allasok/kulso/756866) – Manuvia, a. s. – Nitriansky kraj · **74** · 🆕
-- … 41 more, marked 🆕 in the company list (all parts)
+- … 44 more, marked 🆕 in the company list (all parts)
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -2341,6 +2341,12 @@ Haszno Score: **65**/100
 Haszno Score: **57**/100
 
 - [Vychovávateľ/ka](https://haszno.com/hu/allasok/kulso/595310) – Dlhá 179, Nitra-Chrenová · **57**
+
+## Centrum pre deti a rodiny Piešťany (1)
+
+Haszno Score: **71**/100
+
+- [Profesionálne náhradné rodičovstvo – osoba vykonávajúca profesionálnu náhradnú starostlivosť](https://haszno.com/hu/allasok/kulso/761114) – Slovakia · remote · **71** · 🆕
 
 ## Centrum pre deti a rodiny Sereď (3)
 
@@ -6596,10 +6602,11 @@ Haszno Score: **68**/100
 
 - [Pracovník/pracovníčka SBS Moldava nad Bodvou](https://haszno.com/hu/allasok/kulso/585259) – Moldava nad Bodvou · **68**
 
-## Kaufland Slovenská republika v.o.s. (30)
+## Kaufland Slovenská republika v.o.s. (31)
 
 Haszno Score: **74**/100
 
+- [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Poprade (Wolkera)](https://haszno.com/hu/allasok/kulso/761108) – Poprad · **78** · 🆕
 - [Vedúci skupiny tovaru (m/ž) - obchodný dom v Prievidzi (Píly)](https://haszno.com/hu/allasok/kulso/758090) – Prievidza · **78** · 🆕
 - [Pracovník prevádzky (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/758089) – Tvrdošín · **78** · 🆕
 - [Vedúci oddelenia (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/758088) – Tvrdošín · **78** · 🆕

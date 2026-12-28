@@ -1,11 +1,12 @@
 # IT · Hungary – Magyarország
 
-389 open jobs · 225 companies · Haszno Score 78/100 · 🆕 20 new in 24 h
+386 open jobs · 223 companies · Haszno Score 78/100 · 🆕 21 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
+- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/762275) – Fusion Consulting – Budapest · **80** · 🆕
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/760256) – IdomSoft Zrt. – 13th district of Budapest · **86** · 🆕
 - [Szenior rendszerszervező](https://haszno.com/hu/allasok/kulso/760924) – Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara – Budapest · **78** · 🆕
 - [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/760925) – Rossmann Magyarország Kft. – Üllő · **85** · 🆕
@@ -80,12 +81,6 @@ Haszno Score: **72**/100
 
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/650806) – Hungary · **72**
 
-## Arriva Hungary Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [IT &amp; Digital Lead](https://haszno.com/hu/allasok/kulso/507651) – Budapest · **68**
-
 ## Asahi Ce Europe Services S R O (1)
 
 Haszno Score: **62**/100
@@ -116,13 +111,12 @@ Haszno Score: **77**/100
 
 - [Informatikai referens](https://haszno.com/hu/allasok/kulso/686434) – Balatonfüred · **77**
 
-## Beck And Partners Kft. (3)
+## Beck And Partners Kft. (2)
 
 Haszno Score: **72**/100
 
 - [Cloud engineer (AWS or Azure)](https://haszno.com/hu/allasok/kulso/641778) – Hungary · **72**
 - [SAP IS-U Developer](https://haszno.com/hu/allasok/kulso/641777) – Hungary · **72**
-- [Senior CNC programozó](https://haszno.com/hu/allasok/kulso/507776) – Székesfehérvár · **73**
 
 ## Betsson (4)
 
@@ -575,10 +569,11 @@ Haszno Score: **78**/100
 
 - [CNC gépkezelő és programozó ( Balatonlelle )](https://haszno.com/hu/allasok/kulso/703626) – Balatonlelle · **78**
 
-## Fusion Consulting (4)
+## Fusion Consulting (5)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/762275) – Budapest · **80** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/754794) – Budapest · **80** · 🆕
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622536) – Hungary · remote · **82**
 - [Senior SAP Supply Chain Project Manager in Pharma (Lonza)](https://haszno.com/hu/allasok/kulso/527829) – Hungary · remote · **80**
@@ -610,24 +605,17 @@ Haszno Score: **72**/100
 - [Senior Fullstack Engineer](https://haszno.com/hu/allasok/kulso/669244) – Hungary · **75**
 - [Data Engineer — Data Platform](https://haszno.com/hu/allasok/kulso/532495) – Hungary · **68**
 
-## Griffsoft Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Forrás Konzulens](https://haszno.com/hu/allasok/kulso/409252) – Budapest · **68**
-
 ## Groupama (1)
 
 Haszno Score: **75**/100
 
 - [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/551268) – Budapest · **75**
 
-## Groupama Biztosito Zrt. (2)
+## Groupama Biztosito Zrt. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **85**/100
 
 - [Junior rendszerszervező](https://haszno.com/hu/allasok/kulso/760932) – Budapest · **85** · 🆕
-- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/507652) – Budapest · **73**
 
 ## Harman Becker Kft. (1)
 
@@ -1029,9 +1017,9 @@ Haszno Score: **75**/100
 
 ## Neuron Automation (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Embedded Software Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/661742) – Budapest · **75**
+- [Embedded Software Architect (m/f/d)](https://haszno.com/hu/allasok/kulso/661742) – Budapest · **70**
 
 ## Nhsz Tatabanya Zrt. (1)
 
@@ -1211,9 +1199,9 @@ Haszno Score: **75**/100
 
 ## Siemens (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Software Tester - ZSI127](https://haszno.com/hu/allasok/kulso/646008) – Budapest · **80**
+- [Software Tester - ZSI127](https://haszno.com/hu/allasok/kulso/646008) – Budapest · **75**
 
 ## Siemens Mobility Korlátolt Felelősségű Társaság (2)
 

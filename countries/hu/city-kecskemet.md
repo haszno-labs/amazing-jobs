@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-52 open jobs · 33 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+51 open jobs · 33 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,7 +29,7 @@ Haszno Score: **88**/100
 - [jármű műszaki vizsgabiztosi feladat](https://haszno.com/hu/allasok/kulso/671717) – Kecskemét · **90**
 - [osztályvezetői feladatok](https://haszno.com/hu/allasok/kulso/575295) – Kecskemét · **83**
 
-## Bardi Auto Zrt. (1)
+## Bardi Auto (1)
 
 Haszno Score: **75**/100
 
@@ -50,13 +50,12 @@ Haszno Score: **73**/100
 
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/601463) – Kecskemét · **73**
 
-## Duvenbeck Immo Kft. (3)
+## Duvenbeck Immo Kft. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/450611) – Kecskemét · **73**
 - [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/218915) – Kecskemét · **73**
-- [Termelési műszakvezető](https://haszno.com/hu/allasok/kulso/200232) – Kecskemét · **64**
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 

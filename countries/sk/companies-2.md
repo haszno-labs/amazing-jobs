@@ -6,6 +6,18 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
+## EMIS s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [Office Manager](https://haszno.com/hu/allasok/kulso/591957) – Trnava · **67**
+
+## EMM, spol. s r.o. (1)
+
+Haszno Score: **64**/100
+
+- [Aplikačný a implementačný technik/technička FindEMM](https://haszno.com/hu/allasok/kulso/585715) – Bratislavský kraj · **64**
+
 ## EMPARK s.r.o. (2)
 
 Haszno Score: **78**/100
@@ -5136,10 +5148,11 @@ Haszno Score: **60**/100
 
 - [Máš rád prácu s ľuďmi a telefonovanie ti nerobí problém? Pomôž nám starať sa o zákazníko Zákaznícka podpora /Telefonická komunikácia so zákazníkmi](https://haszno.com/hu/allasok/kulso/591600) – Kolta · **60**
 
-## Kaufland Slovenská republika v.o.s. (35)
+## Kaufland Slovenská republika v.o.s. (36)
 
 Haszno Score: **74**/100
 
+- [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Poprade (Wolkera)](https://haszno.com/hu/allasok/kulso/761108) – Poprad · **78** · 🆕
 - [Vedúci skupiny tovaru (m/ž) - obchodný dom v Prievidzi (Píly)](https://haszno.com/hu/allasok/kulso/758090) – Prievidza · **78** · 🆕
 - [Pracovník prevádzky (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/758089) – Tvrdošín · **78** · 🆕
 - [Vedúci oddelenia (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/758088) – Tvrdošín · **78** · 🆕
@@ -6580,10 +6593,11 @@ Haszno Score: **82**/100
 - [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755453) – Žilina · **82** · 🆕
 - [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755398) – Žilina · **82** · 🆕
 
-## Lidl Slovenská republika, s.r.o. (14)
+## Lidl Slovenská republika, s.r.o. (15)
 
 Haszno Score: **69**/100
 
+- [Referent Kvality a udržateľnosti (m/ž)](https://haszno.com/hu/allasok/kulso/761106) – Bratislava · **74** · 🆕
 - [Tímlíderka oddelenia IT Business Consulting (ž/m)](https://haszno.com/hu/allasok/kulso/543728) – Bratislava · **69**
 - [Asistent manažéra predajne (m/ž), Zvolen](https://haszno.com/hu/allasok/kulso/543533) – Zvolen · **72**
 - [Senior nákupca (m/ž)](https://haszno.com/hu/allasok/kulso/543528) – Bratislava · **72**
@@ -7332,16 +7346,3 @@ Haszno Score: **66**/100
 Haszno Score: **62**/100
 
 - [Zubný/Zdravotnícky asistent, Sestra v stomatologickej ambulancii, študent/ka zubného lekárstva, študent/ka SZŠ](https://haszno.com/hu/allasok/kulso/584481) – Tupého 38, Bratislava · **62**
-
-## MADERNA s.r.o. (2)
-
-Haszno Score: **80**/100
-
-- [MADERNA / KOŠICE Hľadáme kolegu alebo kolegyňu do skladu](https://haszno.com/hu/allasok/kulso/579050) – Bardejovská 1, Košice - mestská časť Západ · **77**
-- [Odborná asistentka predaja v predajni s detským tovarom](https://haszno.com/hu/allasok/kulso/574560) – Bardejovská 1, Košice - mestská časť Západ · **82**
-
-## MADOM TRADE s. r. o. (1)
-
-Haszno Score: **66**/100
-
-- [Hlavný/á recepčný/á Front Office Manager](https://haszno.com/hu/allasok/kulso/588394) – Štúrovo · **66**

@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,208 open jobs · 1,095 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
+4,210 open jobs · 1,095 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -228,10 +228,11 @@ Haszno Score: **59**/100
 
 - [OPERAIO DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/556888) – provincia di Roma · **59**
 
-## Randstad Filiale di Asti (2)
+## Randstad Filiale di Asti (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
+- [Cercasi n. 2 \: Tirocinante Amministrativo Extra-Curricolare](https://haszno.com/hu/allasok/kulso/761104) – provincia di Asti · **69**
 - [Impiegato/a Amministrativo/a](https://haszno.com/hu/allasok/kulso/616285) – provincia di Asti · **74**
 - [ADDETTO INVENTARIO (f/m/nb)](https://haszno.com/hu/allasok/kulso/547411) – provincia di Frosinone · **72**
 

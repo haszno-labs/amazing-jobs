@@ -1,6 +1,6 @@
 # India
 
-323 open jobs · 217 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
+321 open jobs · 215 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -838,12 +838,6 @@ Haszno Score: **71**/100
 - [Research &amp; Development Engineer - QA](https://haszno.com/hu/allasok/kulso/622390) – India · **72**
 - [Security Engineer (Product Security)](https://haszno.com/hu/allasok/kulso/569225) – India · **70**
 
-## Mphasis (1)
-
-Haszno Score: **53**/100
-
-- [Senior ML Engineer](https://haszno.com/hu/allasok/kulso/507585) – India · **53**
-
 ## MSD (4)
 
 Haszno Score: **68**/100
@@ -883,12 +877,6 @@ Haszno Score: **76**/100
 Haszno Score: **78**/100
 
 - [Senior Analyst, Platform Managed Services](https://haszno.com/hu/allasok/kulso/680054) – India · **78**
-
-## NTT DATA North America (1)
-
-Haszno Score: **61**/100
-
-- [AI engineer - Advisor](https://haszno.com/hu/allasok/kulso/507591) – India · remote · **61**
 
 ## Numerix (1)
 

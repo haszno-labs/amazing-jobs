@@ -236,9 +236,9 @@ Haszno Score: **65**/100
 
 ## Perle (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Freelance Transcriptionist - Spanish (Colombia)](https://haszno.com/hu/allasok/kulso/509090) – Colombia · **70**
+- [Freelance Transcriptionist - Spanish (Colombia)](https://haszno.com/hu/allasok/kulso/509090) – Colombia · **68**
 
 ## Power Digital Marketing (1)
 

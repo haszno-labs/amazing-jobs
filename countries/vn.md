@@ -1,8 +1,12 @@
 # Vietnam – Vietnám
 
-15 open jobs · 11 companies · Haszno Score 75/100
+16 open jobs · 11 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/762063) – BJAK – Vietnam · remote · **76** · 🆕
 
 ## Aghanim (1)
 
@@ -17,10 +21,11 @@ Haszno Score: **82**/100
 - [Modern Trade, Key Account Manager, All Genders](https://haszno.com/hu/allasok/kulso/753715) – Ho Chi Minh City, Vietnam · **82**
 - [ETC, Key Account Executive, All Genders](https://haszno.com/hu/allasok/kulso/715330) – Ho Chi Minh City, Vietnam · **82**
 
-## BJAK (4)
+## BJAK (5)
 
 Haszno Score: **77**/100
 
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/762063) – Vietnam · remote · **76** · 🆕
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/737448) – Vietnam · remote · **78**
 - [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737445) – Vietnam · remote · **78**
 - [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/737437) – Vietnam · remote · **76**

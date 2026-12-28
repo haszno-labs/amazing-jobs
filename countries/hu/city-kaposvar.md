@@ -1,6 +1,6 @@
 # Kaposvár · Hungary – Magyarország
 
-16 open jobs · 14 companies · Haszno Score 76/100
+15 open jobs · 13 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,12 +65,6 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Bolti dolgozó - Kaposvár., Füredi út 97. (6 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644105) – Kaposvár · **77**
-
-## Magyar Allamkincstar (1)
-
-Haszno Score: **73**/100
-
-- [Koordinációs referens (Kaposvár)](https://haszno.com/hu/allasok/kulso/475701) – Kaposvár · **73**
 
 ## Pannon Work Iskolaszövetkezet (1)
 

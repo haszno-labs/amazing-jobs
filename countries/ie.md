@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-54 open jobs · 41 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+53 open jobs · 41 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -53,10 +53,10 @@ Haszno Score: **76**/100
 
 ## BJAK (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737188) – Ireland · remote · **76**
-- [Mobile Engineer](https://haszno.com/hu/allasok/kulso/516718) – Ireland · remote · **74**
+- [Mobile Engineer](https://haszno.com/hu/allasok/kulso/516718) – Ireland · remote · **69**
 
 ## Blackline Systems Inc (1)
 
@@ -156,11 +156,10 @@ Haszno Score: **65**/100
 
 - [Compliance Manager](https://haszno.com/hu/allasok/kulso/509232) – Ireland · **65**
 
-## Nearform (2)
+## Nearform (1)
 
 Haszno Score: **69**/100
 
-- [Technical Director](https://haszno.com/hu/allasok/kulso/455602) – Ireland · remote · **69**
 - [Senior Technical Director](https://haszno.com/hu/allasok/kulso/455569) – Ireland · remote · **69**
 
 ## OpenText (3)

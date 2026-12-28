@@ -1,11 +1,12 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-242 open jobs · 164 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+243 open jobs · 165 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Zdravotná sestra - ortopedická ambulancia](https://haszno.com/hu/allasok/kulso/761107) – ORTIS, s. r. o. – Špitálska 10, Nitra · **69** · 🆕
 - [Sestra ADOS Svetlo nádeje, n.o.](https://haszno.com/hu/allasok/kulso/752487) – SVETLO NÁDEJE n. o. – Bratislavský kraj · **69** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (2)
@@ -686,6 +687,12 @@ Haszno Score: **68**/100
 Haszno Score: **68**/100
 
 - [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/576821) – Močenok · **68**
+
+## ORTIS, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Zdravotná sestra - ortopedická ambulancia](https://haszno.com/hu/allasok/kulso/761107) – Špitálska 10, Nitra · **69** · 🆕
 
 ## Ostrov pomoci (1)
 

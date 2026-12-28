@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-80 open jobs · 55 companies · Haszno Score 77/100
+74 open jobs · 51 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,12 +41,6 @@ Haszno Score: **81**/100
 
 - [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Székesfehérvár · **81**
 
-## Beck And Partners Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Senior CNC programozó](https://haszno.com/hu/allasok/kulso/507776) – Székesfehérvár · **73**
-
 ## Bericap Zarodastechnikai Cikkeket Gyártó Beteti Társaság (1)
 
 Haszno Score: **65**/100
@@ -59,13 +53,12 @@ Haszno Score: **73**/100
 
 - [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **73**
 
-## Emerson Process Management Mo Kft. (4)
+## Emerson Process Management Mo Kft. (3)
 
 Haszno Score: **77**/100
 
 - [Inside Sales Engineer](https://haszno.com/hu/allasok/kulso/660549) – Székesfehérvár · **81**
 - [Applications engineer](https://haszno.com/hu/allasok/kulso/507705) – Székesfehérvár · **79**
-- [Senior Project Scheduler](https://haszno.com/hu/allasok/kulso/507704) – Székesfehérvár · **74**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/170968) – Székesfehérvár · **72**
 
 ## EUTALENTS (1)
@@ -104,12 +97,6 @@ Haszno Score: **75**/100
 
 - [Senior PLM Content Engineer](https://haszno.com/hu/allasok/kulso/740351) – Székesfehérvár · **75**
 
-## Hanon Systems Hungary Kft. Szekesfehervar (1)
-
-Haszno Score: **64**/100
-
-- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/143136) – Székesfehérvár · **64**
-
 ## Harman Becker Kft. (2)
 
 Haszno Score: **78**/100
@@ -125,13 +112,12 @@ Haszno Score: **73**/100
 - [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **71**
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **69**
 
-## Howmet Kofem Kft. Shared Services (3)
+## Howmet Kofem Kft. Shared Services (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
 - [Analyst, Credit (afternoon shift)](https://haszno.com/hu/allasok/kulso/150110) – Székesfehérvár · **72**
 - [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/150102) – Székesfehérvár · **72**
-- [Manager, Payroll](https://haszno.com/hu/allasok/kulso/143219) – Székesfehérvár · **67**
 
 ## Hydro Extrusion Hungary Kft. (1)
 
@@ -260,12 +246,6 @@ Haszno Score: **71**/100
 - [Order handler](https://haszno.com/hu/allasok/kulso/524246) – Székesfehérvár · **70**
 - [Junior Project Proposal Engineer – German speaking](https://haszno.com/hu/allasok/kulso/442300) – Székesfehérvár · **72**
 
-## Rack Auto Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Szerviztanácsadó](https://haszno.com/hu/allasok/kulso/507638) – Székesfehérvár · **68**
-
 ## Raiffeisen Bank Zrt. (1)
 
 Haszno Score: **86**/100
@@ -327,12 +307,6 @@ Haszno Score: **73**/100
 
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/442307) – Székesfehérvár · **73**
 - [Fröccsöntőgép gépbeállító munkatárs](https://haszno.com/hu/allasok/kulso/442305) – Székesfehérvár · **73**
-
-## Vertes Ker Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/392282) – Székesfehérvár · **68**
 
 ## Videoton Eas Kft. (1)
 

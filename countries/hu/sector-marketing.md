@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-171 open jobs · 109 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+170 open jobs · 109 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -41,7 +41,7 @@ Haszno Score: **80**/100
 
 - [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/601691) – Hungary · remote · **80**
 
-## Bardi Auto Zrt. (2)
+## Bardi Auto (2)
 
 Haszno Score: **79**/100
 
@@ -322,11 +322,10 @@ Haszno Score: **84**/100
 - [Associate, Product Marketing Production](https://haszno.com/hu/allasok/kulso/703487) – Budapest · **84**
 - [Associate, Email Marketing Specialist](https://haszno.com/hu/allasok/kulso/703486) – Budapest · **84**
 
-## K H Bank Zrt. (2)
+## K H Bank Zrt. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [prémium banki tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/507727) – Kisvarda · **73**
 - [prémium banki tanácsadó - Tiszakécske](https://haszno.com/hu/allasok/kulso/254335) – Tiszakecske · **80**
 
 ## Keskeny és Tarsai Kft. (1)

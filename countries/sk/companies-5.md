@@ -6,6 +6,37 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
+## Základná škola, Gaštanová ulica, Žilina (1)
+
+Haszno Score: **55**/100
+
+- [kuchár/ka](https://haszno.com/hu/allasok/kulso/594912) – ZŠ s MŠ Gaštanová, Gaštanová 56, Žilina-Solinky · **55**
+
+## Základná škola, Kysucká 14, Senec (1)
+
+Haszno Score: **64**/100
+
+- [Učiteľ/ka Slovenský jazyk a literatúra, Anglický jazyk](https://haszno.com/hu/allasok/kulso/567204) – Kysucká 14, Senec · **64**
+
+## Základná škola, Medzilaborecká 11, Bratislava (2)
+
+Haszno Score: **68**/100
+
+- [Školník/školníčka](https://haszno.com/hu/allasok/kulso/576552) – Základná škola, Medzilaborecká, Ružinov · **69**
+- [Pomocný kuchár/kuchárka](https://haszno.com/hu/allasok/kulso/575156) – Ružinov · **67**
+
+## Základná škola, Pankúchova 4, Bratislava (1)
+
+Haszno Score: **62**/100
+
+- [Pomocná sila do kuchyne](https://haszno.com/hu/allasok/kulso/554203) – Základná škola Pankúchova 4, Pankúchova, Petržalka · **62**
+
+## Základná škola, Šarfická 301, Blatné (1)
+
+Haszno Score: **58**/100
+
+- [špeciálny pedagóg/špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/592776) – Základná škola, Šarfická, Blatné · **58**
+
 ## Základná škola, Ščasného 22, Nitra (2)
 
 Haszno Score: **69**/100

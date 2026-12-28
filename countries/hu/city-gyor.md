@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-73 open jobs · 51 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+70 open jobs · 51 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,7 +31,7 @@ Haszno Score: **75**/100
 
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/226423) – Győr · **75**
 
-## Bardi Auto Zrt. (2)
+## Bardi Auto (2)
 
 Haszno Score: **80**/100
 
@@ -44,11 +44,10 @@ Haszno Score: **76**/100
 
 - [Marketing projekt manager](https://haszno.com/hu/allasok/kulso/601357) – Győr · **76**
 
-## Beck And Partners Kft. (2)
+## Beck And Partners Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Vezetői asszisztens - HR feladatokkal](https://haszno.com/hu/allasok/kulso/507714) – Győr · **73**
 - [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/507599) – Győr · **78**
 
 ## Bennovum Kft. (1)
@@ -187,12 +186,11 @@ Haszno Score: **80**/100
 
 - [Iroda- és projektvezető (Győr)](https://haszno.com/hu/allasok/kulso/536694) – Győr · **80**
 
-## Intersnack Magyarország Kft. (2)
+## Intersnack Magyarország Kft. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **83**/100
 
 - [Szállítási ügyintéző](https://haszno.com/hu/allasok/kulso/475730) – Győr · **83**
-- [Minőségügyi vezető (Élelmiszeripar)](https://haszno.com/hu/allasok/kulso/434368) – Győr · **70**
 
 ## Kfc (1)
 
@@ -257,13 +255,12 @@ Haszno Score: **83**/100
 
 - [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **83**
 
-## Mind-Diák Iskolaszövetkezet (3)
+## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **80**/100
+Haszno Score: **84**/100
 
 - [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Győr · **88**
 - [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/564024) – Győr · **79**
-- [Műszaki ügyintéző - diákmunka](https://haszno.com/hu/allasok/kulso/507707) – Győr · **73**
 
 ## Off Highway Hungary Kft. (2)
 

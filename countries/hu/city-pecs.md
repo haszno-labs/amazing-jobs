@@ -1,6 +1,6 @@
 # Pécs · Hungary – Magyarország
 
-46 open jobs · 34 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+45 open jobs · 33 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -200,12 +200,6 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Pénzügyi ügyintéző](https://haszno.com/hu/allasok/kulso/332809) – Pécs · **75**
-
-## Szerencsejatek Zrt. (1)
-
-Haszno Score: **74**/100
-
-- [Back Office területen lottózói munkatárs (Pécs)](https://haszno.com/hu/allasok/kulso/507771) – Pécs · **74**
 
 ## Toyota Anyagmozgatas Magyarország Kft. (1)
 

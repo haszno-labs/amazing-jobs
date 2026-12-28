@@ -1,11 +1,12 @@
 # Spain – Spanyolország
 
-224 open jobs · 107 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+225 open jobs · 108 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Ingeniero/a de IA (LLM, RAG y agentes)](https://haszno.com/hu/allasok/kulso/762285) – Runmake Business – Alicante, Valencian Community, Spain · **69** · 🆕
 - [AI ENGINEER](https://haszno.com/hu/allasok/kulso/752432) – Gobik – Yecla, Región de Murcia, Spain · **69** · 🆕
 - [IT BUSINESS PARTNER OPERACIONES \#6560](https://haszno.com/hu/allasok/kulso/757787) – Growing Up – Spain · **60** · 🆕
 - [Staff Solutions Engineer](https://haszno.com/hu/allasok/kulso/756414) – Kong Inc. – Spain · remote · **90** · 🆕
@@ -91,9 +92,9 @@ Haszno Score: **73**/100
 
 ## BJAK (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/516715) – Spain · remote · **74**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/516715) – Spain · remote · **69**
 
 ## Boston Scientific (1)
 
@@ -158,9 +159,9 @@ Haszno Score: **82**/100
 
 ## Cross River (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/516719) – Spain · remote · **73**
+- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/516719) – Spain · remote · **68**
 
 ## Crowdstrike (1)
 
@@ -194,11 +195,11 @@ Haszno Score: **75**/100
 
 ## Docplanner (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Data Analyst (Customer Success Operations)](https://haszno.com/hu/allasok/kulso/737179) – Spain · remote · **80**
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/642612) – Spain · remote · **78**
-- [Global Senior Sales Operations Growth Specialist](https://haszno.com/hu/allasok/kulso/516720) – Spain · remote · **76**
+- [Global Senior Sales Operations Growth Specialist](https://haszno.com/hu/allasok/kulso/516720) – Spain · remote · **71**
 - [Senior Engineering Manager – Payments (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/459841) – Spain · remote · **73**
 
 ## Domingo Alonso Group (1)
@@ -555,6 +556,12 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [AI Automation Engineer (m/w) - Agentic AI &amp; Workflow &amp; Automation](https://haszno.com/hu/allasok/kulso/709955) – Madrid, Community of Madrid, Spain · remote · **71**
+
+## Runmake Business (1)
+
+Haszno Score: **69**/100
+
+- [Ingeniero/a de IA (LLM, RAG y agentes)](https://haszno.com/hu/allasok/kulso/762285) – Alicante, Valencian Community, Spain · **69** · 🆕
 
 ## Santander (1)
 

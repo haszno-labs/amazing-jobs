@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-52 open jobs · 33 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+49 open jobs · 32 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -56,12 +56,6 @@ Haszno Score: **78**/100
 Haszno Score: **81**/100
 
 - [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **81**
-
-## Geodis Hungary Logistics Kft. (1)
-
-Haszno Score: **67**/100
-
-- [Szállítási adminisztrátor](https://haszno.com/hu/allasok/kulso/171054) – Budaörs · **67**
 
 ## Kardex (1)
 
@@ -150,12 +144,11 @@ Haszno Score: **81**/100
 - [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **77**
 - [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **78**
 
-## MŰISZ Iskolaszövetkezet (2)
+## MŰISZ Iskolaszövetkezet (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **80**
-- [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/507702) – Budaörs · **73**
 
 ## New Work Offices Zartkoruen Mukodo Reszvenytarsasag (1)
 
@@ -202,12 +195,11 @@ Haszno Score: **73**/100
 
 - [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **73**
 
-## UPS (2)
+## UPS (1)
 
-Haszno Score: **67**/100
+Haszno Score: **73**/100
 
 - [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **73**
-- [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **60**
 
 ## Veolia (4)
 

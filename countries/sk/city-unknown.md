@@ -243,6 +243,12 @@ Haszno Score: **64**/100
 
 - [Senior Salesforce Consultant / Business Analyst](https://haszno.com/hu/allasok/kulso/595039) – Remote work · **64**
 
+## Centrum pre deti a rodiny Piešťany (1)
+
+Haszno Score: **71**/100
+
+- [Profesionálne náhradné rodičovstvo – osoba vykonávajúca profesionálnu náhradnú starostlivosť](https://haszno.com/hu/allasok/kulso/761114) – Slovakia · remote · **71** · 🆕
+
 ## Centrum pre deti a rodiny Sereď (1)
 
 Haszno Score: **74**/100

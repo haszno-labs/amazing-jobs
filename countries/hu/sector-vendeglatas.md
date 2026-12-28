@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-189 open jobs · 88 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+188 open jobs · 87 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -245,12 +245,6 @@ Haszno Score: **73**/100
 Haszno Score: **79**/100
 
 - [Szobalány](https://haszno.com/hu/allasok/kulso/754788) – Zalakaros · **79** · 🆕
-
-## Ihi Magyarország Zrt. (1)
-
-Haszno Score: **74**/100
-
-- [Szobaszerviz Felszolgáló](https://haszno.com/hu/allasok/kulso/507625) – Budapest · **74**
 
 ## Ik Hotels Kft. (1)
 

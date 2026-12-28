@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-158 open jobs · 104 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+155 open jobs · 101 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -97,12 +97,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Vérvételi asszisztens (Budapest Lurdy)](https://haszno.com/hu/allasok/kulso/571956) – Budapest · **73**
-
-## Bmw AG (1)
-
-Haszno Score: **64**/100
-
-- [Egészségmenedzsment vezető - Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/143189) – Debrecen · **64**
 
 ## Bosch (3)
 
@@ -273,12 +267,6 @@ Haszno Score: **81**/100
 - [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **81**
 - [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **81**
 
-## Glaxosmithkline Biologicals Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Operational Quality Expert](https://haszno.com/hu/allasok/kulso/307934) – Gödöllő · **65**
-
 ## Goodwill Pharma Nyrt. (1)
 
 Haszno Score: **67**/100
@@ -366,12 +354,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Vizsgáló orvos](https://haszno.com/hu/allasok/kulso/475745) – Békéscsaba · **73**
-
-## Krka Magyarország Kft. (1)
-
-Haszno Score: **63**/100
-
-- [Orvoslátogató (Békés/Csongrád vármegyék)](https://haszno.com/hu/allasok/kulso/507751) – Csongrad · **63**
 
 ## Lifelancer (1)
 

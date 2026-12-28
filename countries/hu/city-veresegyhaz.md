@@ -1,8 +1,14 @@
 # Veresegyház · Hungary – Magyarország
 
-15 open jobs · 5 companies · Haszno Score 79/100
+16 open jobs · 6 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## GE Vernova (1)
+
+Haszno Score: **82**/100
+
+- [Compliance Project Engineer](https://haszno.com/hu/allasok/kulso/762271) – Veresegyház · **82**
 
 ## Ge Vernova Hungary Kft. (3)
 

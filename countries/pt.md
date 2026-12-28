@@ -1,12 +1,13 @@
 # Portugal – Portugália
 
-70 open jobs · 43 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+71 open jobs · 44 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Moniepoint – Portugal · **77** · 🆕
+- [Customer Service Representative ( Polish &amp; English)](https://haszno.com/hu/allasok/kulso/761804) – Binance – Portugal · remote · **84** · 🆕
 - [Editorial Production Manager](https://haszno.com/hu/allasok/kulso/752288) – Kairos Labs – Portugal · **70** · 🆕
 
 ## Accenture (1)
@@ -36,6 +37,12 @@ Haszno Score: **78**/100
 
 - [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/674143) – Lisbon, Portugal · **78**
 
+## Binance (1)
+
+Haszno Score: **84**/100
+
+- [Customer Service Representative ( Polish &amp; English)](https://haszno.com/hu/allasok/kulso/761804) – Portugal · remote · **84** · 🆕
+
 ## Bitsight (1)
 
 Haszno Score: **68**/100
@@ -44,9 +51,9 @@ Haszno Score: **68**/100
 
 ## BJAK (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/516722) – Portugal · remote · **74**
+- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/516722) – Portugal · remote · **69**
 
 ## BNP Paribas CIB (1)
 
@@ -243,9 +250,9 @@ Haszno Score: **75**/100
 
 ## SingleStore (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/516725) – Portugal · remote · **73**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/516725) – Portugal · remote · **68**
 
 ## Speechify (1)
 

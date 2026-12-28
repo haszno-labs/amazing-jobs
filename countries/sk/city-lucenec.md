@@ -95,9 +95,9 @@ Haszno Score: **79**/100
 
 ## mobil online, s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **68**/100
 
-- [Začnite nový rok s kariérou na obchodnom oddelení](https://haszno.com/hu/allasok/kulso/594815) – Martina Rázusa 13, Lučenec · **63**
+- [Začnite nový rok s kariérou na obchodnom oddelení](https://haszno.com/hu/allasok/kulso/594815) – Martina Rázusa 13, Lučenec · **68**
 
 ## Modivo Slovakia, s. r. o. (2)
 

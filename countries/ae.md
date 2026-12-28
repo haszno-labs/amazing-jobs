@@ -98,9 +98,9 @@ Haszno Score: **66**/100
 
 ## ExtraHop (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/642859) – United Arab Emirates · remote · **78**
+- [Channel Sales Engineer - UAE](https://haszno.com/hu/allasok/kulso/642859) – United Arab Emirates · remote · **73**
 
 ## ExtraHop Networks (1)
 

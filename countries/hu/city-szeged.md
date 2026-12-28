@@ -1,11 +1,12 @@
 # Szeged · Hungary – Magyarország
 
-51 open jobs · 43 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+52 open jobs · 44 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [General specialist (with recruitment focus)](https://haszno.com/hu/allasok/kulso/762276) – BYD Hungary – Szeged · **80** · 🆕
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750293) – Tanci Szolgáltató és Kereskedelmi Kft. – Szeged · **81** · 🆕
 - [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Tanci Szolgáltató és Kereskedelmi Kft. – Szeged · **81** · 🆕
 
@@ -50,6 +51,12 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [Full-stack software fejlesztő](https://haszno.com/hu/allasok/kulso/750162) – Szeged · **78**
+
+## BYD Hungary (1)
+
+Haszno Score: **80**/100
+
+- [General specialist (with recruitment focus)](https://haszno.com/hu/allasok/kulso/762276) – Szeged · **80** · 🆕
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 

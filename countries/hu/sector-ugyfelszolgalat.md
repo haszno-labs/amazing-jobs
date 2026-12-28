@@ -67,9 +67,9 @@ Haszno Score: **78**/100
 
 ## Bio-Rad Laboratories (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Budapest · **71**
+- [Customer Service Representative - Hungarian &amp; English-speaking](https://haszno.com/hu/allasok/kulso/591642) – Budapest · **69**
 
 ## Borondy Zsuzsanna Erzsebet (1)
 

@@ -161,11 +161,11 @@ Haszno Score: **70**/100
 
 ## Appfire (3)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/642856) – Canada · remote · **76**
-- [Lead Sales Enablement Specialist](https://haszno.com/hu/allasok/kulso/642848) – Canada · remote · **78**
-- [Lead Sales Operations Specialist](https://haszno.com/hu/allasok/kulso/642842) – Canada · remote · **80**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/642856) – Canada · remote · **71**
+- [Lead Sales Enablement Specialist](https://haszno.com/hu/allasok/kulso/642848) – Canada · remote · **73**
+- [Lead Sales Operations Specialist](https://haszno.com/hu/allasok/kulso/642842) – Canada · remote · **75**
 
 ## Arcturus Consulting Services (1)
 
@@ -365,9 +365,9 @@ Haszno Score: **65**/100
 
 ## Commvault (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Cloud Resilience Architect](https://haszno.com/hu/allasok/kulso/642853) – Canada · remote · **78**
+- [Cloud Resilience Architect](https://haszno.com/hu/allasok/kulso/642853) – Canada · remote · **73**
 
 ## Copernicus Animation Studios (2)
 
@@ -834,9 +834,9 @@ Haszno Score: **80**/100
 
 ## Kake (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Senior AI/LLM Engineer (Python) - Remote](https://haszno.com/hu/allasok/kulso/655432) – Vancouver, British Columbia, Canada · remote · **74**
+- [Senior AI/LLM Engineer (Python) - Remote](https://haszno.com/hu/allasok/kulso/655432) – Vancouver, British Columbia, Canada · remote · **69**
 
 ## Kinessor (1)
 
@@ -872,9 +872,9 @@ Haszno Score: **77**/100
 
 ## Level Access (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Technical Product Marketing Manager](https://haszno.com/hu/allasok/kulso/642867) – Canada · remote · **75**
+- [Senior Technical Product Marketing Manager](https://haszno.com/hu/allasok/kulso/642867) – Canada · remote · **70**
 
 ## LG2 (1)
 
@@ -918,12 +918,12 @@ Haszno Score: **70**/100
 
 ## Long View Systems (4)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
 - [Technical Consultant, D365 Finance &amp; Operations](https://haszno.com/hu/allasok/kulso/737420) – Canada · remote · **74**
-- [Functional Consultant, D365 Customer Engagement](https://haszno.com/hu/allasok/kulso/642854) – Canada · remote · **74**
-- [Solution Architect, D365 Finance &amp; Operations](https://haszno.com/hu/allasok/kulso/642845) – Canada · remote · **74**
-- [Technical Architect, D365 Finance &amp; Operations](https://haszno.com/hu/allasok/kulso/642839) – Canada · remote · **76**
+- [Functional Consultant, D365 Customer Engagement](https://haszno.com/hu/allasok/kulso/642854) – Canada · remote · **69**
+- [Solution Architect, D365 Finance &amp; Operations](https://haszno.com/hu/allasok/kulso/642845) – Canada · remote · **69**
+- [Technical Architect, D365 Finance &amp; Operations](https://haszno.com/hu/allasok/kulso/642839) – Canada · remote · **71**
 
 ## M&amp;S Consulting (1)
 
@@ -1254,9 +1254,9 @@ Haszno Score: **59**/100
 
 ## Rush Street Interactive (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Data Platform Enablement Lead](https://haszno.com/hu/allasok/kulso/642850) – Canada · remote · **74**
+- [Data Platform Enablement Lead](https://haszno.com/hu/allasok/kulso/642850) – Canada · remote · **69**
 
 ## Sadie (1)
 
@@ -1335,17 +1335,17 @@ Haszno Score: **73**/100
 
 ## SOCi (3)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Manager, Customer Success - Property](https://haszno.com/hu/allasok/kulso/642858) – Canada · remote · **80**
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/642846) – Canada · remote · **78**
+- [Manager, Customer Success - Property](https://haszno.com/hu/allasok/kulso/642858) – Canada · remote · **75**
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/642846) – Canada · remote · **73**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602423) – Canada · remote · **71**
 
 ## Sonatype (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Payroll Manager - United States and Canada](https://haszno.com/hu/allasok/kulso/642852) – Canada · remote · **78**
+- [Payroll Manager - United States and Canada](https://haszno.com/hu/allasok/kulso/642852) – Canada · remote · **73**
 
 ## Sony Music Publishing (1)
 

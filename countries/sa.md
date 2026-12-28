@@ -1,12 +1,19 @@
 # Saudi Arabia – Szaúd-Arábia
 
-7 open jobs · 5 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+8 open jobs · 6 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Forward Deployed Engineer, Agentic Platform](https://haszno.com/hu/allasok/kulso/762286) – Cohere – Riyadh, Saudi Arabia · remote · **78** · 🆕
 - [Regional Sales Manager, Saudi Arabia](https://haszno.com/hu/allasok/kulso/747716) – Crowdstrike – Saudi Arabia · **77** · 🆕
+
+## Cohere (1)
+
+Haszno Score: **78**/100
+
+- [Forward Deployed Engineer, Agentic Platform](https://haszno.com/hu/allasok/kulso/762286) – Riyadh, Saudi Arabia · remote · **78** · 🆕
 
 ## Crowdstrike (1)
 

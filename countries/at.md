@@ -1,14 +1,15 @@
 # Austria – Ausztria
 
-348 open jobs · 50 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+349 open jobs · 51 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Pflichtpraktikant\:in Arbeitsfähigkeit &amp; Gesundheit](https://haszno.com/hu/allasok/kulso/747920) – ÖBB – Austria · **76** · 🆕
 - [Werkstudent\:in Central Support (19,25 Stunden/Woche)](https://haszno.com/hu/allasok/kulso/747917) – ÖBB – Austria · **76** · 🆕
 - [Studentische Aushilfe - Legal Servus Media](https://haszno.com/hu/allasok/kulso/747918) – Red Bull GmbH – Austria · **84** · 🆕
+- [Montážnik oceľových konštrukcií na stavbách vo Viedni odchod zo Senice .Týždňovky s dopravou a ubytovaním.](https://haszno.com/hu/allasok/kulso/761110) – TechFix s.r.o. – Trnavský kraj, Rakúsko · **77** · 🆕
 
 ## A1 Telekom Austria (11)
 
@@ -115,8 +116,8 @@ Haszno Score: **74**/100
 - [Summer Analyst 2027 Risk Management - Operational &amp;…](https://haszno.com/hu/allasok/kulso/614131) – Austria · **71**
 - [Summer Analyst 2027 - Communications &amp; Digital Marketing…](https://haszno.com/hu/allasok/kulso/614129) – Austria · **71**
 - [Spezialist\:in ICT Security Operations](https://haszno.com/hu/allasok/kulso/614128) – Austria · **71**
-- [Spezialist\:in Operatives Accounting &amp; Jahresabschluss](https://haszno.com/hu/allasok/kulso/612355) – Austria · **76**
-- [Digital Corporate Officer (all genders)](https://haszno.com/hu/allasok/kulso/612354) – Austria · **76**
+- [Spezialist\:in Operatives Accounting &amp; Jahresabschluss](https://haszno.com/hu/allasok/kulso/612355) – Austria · **74**
+- [Digital Corporate Officer (all genders)](https://haszno.com/hu/allasok/kulso/612354) – Austria · **74**
 - [KundenberaterIn Kommerz &amp; Freie Berufe](https://haszno.com/hu/allasok/kulso/611058) – Austria · **76**
 - [Vertriebsunterstützung Kommerz &amp; Freie Berufe](https://haszno.com/hu/allasok/kulso/611053) – Austria · **76**
 - [Expert\:in Conduct Compliance](https://haszno.com/hu/allasok/kulso/557070) – Austria · **74**
@@ -537,6 +538,12 @@ Haszno Score: **80**/100
 Haszno Score: **75**/100
 
 - [Field Application Engineer (m/w/d) - Energietechnik - Remote - Bayern &amp; Österre](https://haszno.com/hu/allasok/kulso/598489) – Austria · **75**
+
+## TechFix s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Montážnik oceľových konštrukcií na stavbách vo Viedni odchod zo Senice .Týždňovky s dopravou a ubytovaním.](https://haszno.com/hu/allasok/kulso/761110) – Trnavský kraj, Rakúsko · **77** · 🆕
 
 ## Trummer kadrovska agencija d.o.o. (1)
 

@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-243 open jobs · 34 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+242 open jobs · 33 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -92,12 +92,6 @@ Haszno Score: **77**/100
 Haszno Score: **83**/100
 
 - [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **83**
-
-## Expleo Technology (1)
-
-Haszno Score: **60**/100
-
-- [Industrial Project Coordinator – Special Machinery](https://haszno.com/hu/allasok/kulso/507695) – Switzerland · **60**
 
 ## FOXJOBS AG (1)
 

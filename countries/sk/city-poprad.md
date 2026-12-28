@@ -1,8 +1,12 @@
 # Poprad · Slovakia – Szlovákia
 
-99 open jobs · 71 companies · Haszno Score 73/100
+100 open jobs · 72 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Poprade (Wolkera)](https://haszno.com/hu/allasok/kulso/761108) – Kaufland Slovenská republika v.o.s. – Poprad · **78** · 🆕
 
 ## AmiNet s.r.o. (1)
 
@@ -158,6 +162,12 @@ Haszno Score: **80**/100
 Haszno Score: **69**/100
 
 - [Predajca remeselných potravín so zodpovednosťou za chod marketu Beňovský v Spišskej Sobote (objednávky, sklady, predaj, administratíva)](https://haszno.com/hu/allasok/kulso/591903) – Poprad · **69**
+
+## Kaufland Slovenská republika v.o.s. (1)
+
+Haszno Score: **78**/100
+
+- [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Poprade (Wolkera)](https://haszno.com/hu/allasok/kulso/761108) – Poprad · **78** · 🆕
 
 ## Kidsfun s.r.o. (1)
 
