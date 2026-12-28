@@ -409,9 +409,9 @@ Haszno Score: **82**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Riaditeľ závodu pre ekonomiku a obchod (m/ž)](https://haszno.com/hu/allasok/kulso/552576) – Košický kraj · **82**
+- [Riaditeľ závodu pre ekonomiku a obchod (m/ž)](https://haszno.com/hu/allasok/kulso/552576) – Košický kraj · **84**
 
 ## Reinter s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Púchov · Slovakia – Szlovákia
 
-20 open jobs · 12 companies · Haszno Score 73/100
+21 open jobs · 13 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,6 +27,12 @@ Haszno Score: **77**/100
 Haszno Score: **64**/100
 
 - [Senior účtovník](https://haszno.com/hu/allasok/kulso/585286) – Púchov · **64**
+
+## FAnn-parfumérie, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Predavač/ka - poradca/kyňa (Púchov - 1/2 úväzok)](https://haszno.com/hu/allasok/kulso/747900) – Púchov · **79**
 
 ## FUTURUM, s.r.o. (1)
 

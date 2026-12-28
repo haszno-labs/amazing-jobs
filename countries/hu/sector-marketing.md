@@ -279,9 +279,9 @@ Haszno Score: **74**/100
 
 ## HAMVAS BÉLA MŰVELŐDÉSI HÁZ ÉS KÖNYVTÁR (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [közművelődési munkatárs](https://haszno.com/hu/allasok/kulso/497715) – Hungary · **62**
+- [közművelődési munkatárs](https://haszno.com/hu/allasok/kulso/497715) – Hungary · **57**
 
 ## Hc Linear Kft. (1)
 

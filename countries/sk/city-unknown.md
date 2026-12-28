@@ -221,7 +221,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **72**/100
 
-- [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Slovakia · remote · **78** · 🆕
+- [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Slovakia · remote · **78**
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **65**
 
 ## BONISPOL, s.r.o. (1)
@@ -1081,14 +1081,15 @@ Haszno Score: **56**/100
 
 - [HR predajca a Biznis Konzultant pre majiteľov firiem (B2B)](https://haszno.com/hu/allasok/kulso/567020) – Slovakia · **56**
 
-## Persona Grata HR s.r.o. (4)
+## Persona Grata HR s.r.o. (5)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Obchodný manažér skladovacia technika (M/Ž)](https://haszno.com/hu/allasok/kulso/584244) – Slovakia · **74**
-- [Zubný lekár - Nymburk ( Praha, Česká republika) s ubytovaním (m/ž)](https://haszno.com/hu/allasok/kulso/584242) – Slovakia · **74**
-- [Obchodno-technický zástupca - skladovacia technika (M/Ž)](https://haszno.com/hu/allasok/kulso/582323) – Slovakia · **71**
-- [Zubný lekár - Nymburk ( Česká republika) s ubytovaním (m/ž)](https://haszno.com/hu/allasok/kulso/582321) – Slovakia · **71**
+- [Obchodný manažér skladovacia technika (M/Ž)](https://haszno.com/hu/allasok/kulso/747981) – Slovakia · **78**
+- [Zubný lekár - Nymburk ( Praha, Česká republika) s ubytovaním (m/ž)](https://haszno.com/hu/allasok/kulso/747909) – Slovakia · **78**
+- [Obchodný zástupca - región podľa dohody (M/Ž)](https://haszno.com/hu/allasok/kulso/747902) – Slovakia · **76**
+- [Obchodno-technický zástupca - skladovacia technika (M/Ž)](https://haszno.com/hu/allasok/kulso/582323) – Slovakia · **73**
+- [Zubný lekár - Nymburk ( Česká republika) s ubytovaním (m/ž)](https://haszno.com/hu/allasok/kulso/582321) – Slovakia · **73**
 
 ## Pharmonia s.r.o. (1)
 
@@ -1096,11 +1097,14 @@ Haszno Score: **74**/100
 
 - [Sales Manager/ka- pharma](https://haszno.com/hu/allasok/kulso/566003) – Slovakia · **74**
 
-## Power AS s. r. o. (1)
+## Power AS s. r. o. (4)
 
-Haszno Score: **64**/100
+Haszno Score: **79**/100
 
-- [Manažér/manažérka obchodnej siete](https://haszno.com/hu/allasok/kulso/576548) – Slovakia · **64**
+- [Manažér/manažérka obchodnej siete](https://haszno.com/hu/allasok/kulso/747898) – Slovakia · **74**
+- [Klientský online pracovník / Klientská online pracovníčka](https://haszno.com/hu/allasok/kulso/747897) – Slovakia · remote · **84**
+- [Obchodný zástupca / Obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/747896) – Slovakia · **74**
+- [Online konzultant / konzultantka](https://haszno.com/hu/allasok/kulso/747895) – Slovakia · remote · **82**
 
 ## PPA CONTROLL, a.s. (4)
 
@@ -1137,10 +1141,10 @@ Haszno Score: **64**/100
 
 ## PRO Business Solutions s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **86**/100
 
-- [Head of Global Enterprise Applications, Data &amp; Analytics (m,f)](https://haszno.com/hu/allasok/kulso/592720) – Remote work · **77**
-- [IT Workplace Engineer, SharePoint and AI (m/f)](https://haszno.com/hu/allasok/kulso/557641) – Remote work · **81**
+- [Head of Global Enterprise Applications, Data &amp; Analytics (m,f)](https://haszno.com/hu/allasok/kulso/747987) – Remote work · **88**
+- [IT Workplace Engineer, SharePoint and AI (m/f)](https://haszno.com/hu/allasok/kulso/557641) – Remote work · **83**
 
 ## Pro Futuro Consulting (1)
 
@@ -1494,9 +1498,9 @@ Haszno Score: **65**/100
 
 ## TSMG (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Slovak Voice Recording Participant (Native Slovak Speaker)](https://haszno.com/hu/allasok/kulso/571501) – Slovakia · remote · **74**
+- [Slovak Voice Recording Participant (Native Slovak Speaker)](https://haszno.com/hu/allasok/kulso/571501) – Slovakia · remote · **72**
 
 ## Tyco Electronics Czech s.r.o. (2)
 

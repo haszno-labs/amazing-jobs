@@ -168,9 +168,9 @@ Haszno Score: **70**/100
 
 ## Grand Hotel Permon, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
-- [Čašník/ Servírka Poetree's Restaurant](https://haszno.com/hu/allasok/kulso/576371) – Grand hotel Permon, Pribylina-Podbanské · **77**
+- [Čašník/ Servírka Poetree's Restaurant](https://haszno.com/hu/allasok/kulso/576371) – Grand hotel Permon, Pribylina-Podbanské · **81**
 
 ## H11 CENTER s. r. o. (1)
 

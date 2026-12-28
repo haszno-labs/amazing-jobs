@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Slovakia – Szlovákia
 
-45 open jobs · 34 companies · Haszno Score 72/100
+46 open jobs · 35 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -79,6 +79,12 @@ Haszno Score: **65**/100
 
 - [Életmód-tanácsadó és ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/609205) – Komárno · **65**
 
+## I.D.C. Holding, a.s. (1)
+
+Haszno Score: **84**/100
+
+- [Customer service specialist s poľským jazykom, Sedita Sereď](https://haszno.com/hu/allasok/kulso/747894) – Sereď · **84**
+
 ## iFix s. r. o. (1)
 
 Haszno Score: **64**/100
@@ -143,9 +149,9 @@ Haszno Score: **70**/100
 
 ## Persona Grata HR s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **88**/100
 
-- [Helpdesk operátor/ka (M/Ž)](https://haszno.com/hu/allasok/kulso/582319) – Bratislava III · **81**
+- [Helpdesk operátor/ka (M/Ž)](https://haszno.com/hu/allasok/kulso/747911) – Bratislava III · **88**
 
 ## PROPLUSCO spol. s r. o. (1)
 

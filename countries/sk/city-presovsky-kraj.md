@@ -111,10 +111,10 @@ Haszno Score: **77**/100
 
 ## Persona Grata HR s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/609047) – Prešovský kraj · **82**
-- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/592164) – Prešovský kraj · **75**
+- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/747985) – Prešovský kraj · **86**
+- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/592164) – Prešovský kraj · **77**
 
 ## Pharmonia s.r.o. (2)
 
@@ -125,9 +125,9 @@ Haszno Score: **82**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Účtovník/čka](https://haszno.com/hu/allasok/kulso/549129) – Prešovský kraj · **79**
+- [Účtovník/čka](https://haszno.com/hu/allasok/kulso/549129) – Prešovský kraj · **81**
 
 ## SLOVAK PROPERTY GROUP a.s. (1)
 

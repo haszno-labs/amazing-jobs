@@ -1,24 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,573 open jobs · 1,279 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+3,572 open jobs · 1,279 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Tensorlake (1)
-
-Haszno Score: **71**/100
-
-- [Senior Product Engineer](https://haszno.com/hu/allasok/kulso/733970) – remote · **71**
-
-## Tenstorrent (1)
-
-Haszno Score: **72**/100
-
-- [Director, Business Development - EMEA](https://haszno.com/hu/allasok/kulso/163438) – remote · **72**
 
 ## Terraformation (1)
 
@@ -946,9 +934,9 @@ Haszno Score: **65**/100
 
 ## We Love X (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Sales Account Manager Affiliate Marketing (m/f/d)](https://haszno.com/hu/allasok/kulso/192429) – remote · **68**
+- [Sales Account Manager Affiliate Marketing (m/f/d)](https://haszno.com/hu/allasok/kulso/192429) – remote · **64**
 
 ## Webio (2)
 
@@ -1196,7 +1184,7 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [TMF Operations Associate II -Fixed term (Europe)](https://haszno.com/hu/allasok/kulso/634787) – remote · **80**
-- [Director, CNS Therapeutic Lead (Europe)](https://haszno.com/hu/allasok/kulso/571407) – remote · **80**
+- [Director, CNS Therapeutic Lead (Europe)](https://haszno.com/hu/allasok/kulso/571407) – remote · **78**
 - [Project Manager - Metabolic/Liver Diseases or Digestive Diseases (Europe)](https://haszno.com/hu/allasok/kulso/505060) – remote · **73**
 - [Senior Clinical Trial Manager - Oncology (Europe)](https://haszno.com/hu/allasok/kulso/474907) – remote · **78**
 - [Senior Associate II, TMF Operations - EMEA- Fixed term- Remote](https://haszno.com/hu/allasok/kulso/377038) – remote · **66**

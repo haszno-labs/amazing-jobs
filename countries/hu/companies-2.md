@@ -6,6 +6,32 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## Nobel Biocare (1)
+
+Haszno Score: **71**/100
+
+- [Sales Manager ABT– CEE &amp; CIS distributors (Remote)](https://haszno.com/hu/allasok/kulso/702956) – Budapest · remote · **71**
+
+## Nof Nonprofit Kft. (3)
+
+Haszno Score: **82**/100
+
+- [Műszaki menedzser](https://haszno.com/hu/allasok/kulso/660460) – Budapest · **83**
+- [Projektmenedzser](https://haszno.com/hu/allasok/kulso/660459) – Budapest · **83**
+- [Jogász (jogi előadó/kamarai jogtanácsos)](https://haszno.com/hu/allasok/kulso/450717) – Budapest · **81**
+
+## Nordic Systems Kft. (1)
+
+Haszno Score: **73**/100
+
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/641842) – Salgótarján · **73**
+
+## Noritta Trade Kft. (1)
+
+Haszno Score: **73**/100
+
+- [Raktáros](https://haszno.com/hu/allasok/kulso/641793) – Debrecen · **73**
+
 ## Norsk Hydro (5)
 
 Haszno Score: **80**/100
@@ -747,10 +773,10 @@ Haszno Score: **73**/100
 
 ## POSTAAUTÓ DUNA ZRT. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/659259) – Esztergom · **86**
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/497711) – Hungary · **73**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/497711) – Hungary · **68**
 
 ## Postaflotta Kft. (2)
 
@@ -864,9 +890,9 @@ Haszno Score: **73**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Sales Manager / Business Development Manager – Maďarský trh (B2B) (m,f)](https://haszno.com/hu/allasok/kulso/574567) – Maďarsko · **80**
+- [Sales Manager / Business Development Manager – Maďarský trh (B2B) (m,f)](https://haszno.com/hu/allasok/kulso/574567) – Maďarsko · **82**
 
 ## Pro Coffee Gear (1)
 
@@ -1865,11 +1891,11 @@ Haszno Score: **79**/100
 
 ## Shell Pécs Zsolnay Vilmos utca 4. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/737580) – Pécs · **78**
 - [Eladói munkalehetőség benzinkúton](https://haszno.com/hu/allasok/kulso/567327) – Szigetvár · **71**
-- [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/471145) – Hungary · **63**
+- [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/471145) – Hungary · **58**
 
 ## Sherry Tavasz Kft. (1)
 
@@ -2667,9 +2693,9 @@ Haszno Score: **60**/100
 
 ## Tabak Team Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Dohánybolti eladó - Oroszlány](https://haszno.com/hu/allasok/kulso/497709) – Oroszlány · **78**
+- [Dohánybolti eladó - Oroszlány](https://haszno.com/hu/allasok/kulso/497709) – Oroszlány · **73**
 
 ## TAKKT Group (3)
 
@@ -3800,9 +3826,9 @@ Haszno Score: **75**/100
 
 ## Vis Verum Kft (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [HR koordinátor](https://haszno.com/hu/allasok/kulso/497702) – Hungary · **78**
+- [HR koordinátor](https://haszno.com/hu/allasok/kulso/497702) – Hungary · **73**
 
 ## Vision Recruitment Kft. (7)
 
@@ -4007,9 +4033,9 @@ Haszno Score: **75**/100
 
 ## WHC PERSONAL KFT. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Irodai adminisztrátor (WHC014242)](https://haszno.com/hu/allasok/kulso/494643) – Hungary · **62**
+- [Irodai adminisztrátor (WHC014242)](https://haszno.com/hu/allasok/kulso/494643) – Hungary · **57**
 
 ## WHC Reloc (1)
 
@@ -4121,14 +4147,13 @@ Haszno Score: **73**/100
 - [Ékszerüzlet-vezető - Alba Plaza](https://haszno.com/hu/allasok/kulso/392294) – Székesfehérvár · **73**
 - [Eladó/ Ékszertanácsadó - Alba Plaza](https://haszno.com/hu/allasok/kulso/392293) – Székesfehérvár · **73**
 
-## Wolt (9)
+## Wolt (8)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
 - [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/708706) – Budapest · **87**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/550185) – Hungary · **64**
 - [Associate, DashOS](https://haszno.com/hu/allasok/kulso/456916) – Budapest, Hungary · **89**
-- [Senior Ads &amp; Promotions Sales Manager](https://haszno.com/hu/allasok/kulso/263969) – Budapest, Hungary · **77**
 - [Sales Manager, DashOS](https://haszno.com/hu/allasok/kulso/191148) – Budapest, Hungary · **85**
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/191146) – Bratislava, Slovakia; Budapest, Hungary · **82**
 - [Shift Lead - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/155314) – Budapest, Hungary · **86**
@@ -4299,9 +4324,9 @@ Haszno Score: **70**/100
 
 ## ZEISS Group (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Rendelésfelvevő](https://haszno.com/hu/allasok/kulso/497714) – Hungary · **60**
+- [Rendelésfelvevő](https://haszno.com/hu/allasok/kulso/497714) – Hungary · **55**
 
 ## Zenit Altalanos Iskola (1)
 

@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-27T19:07:12.290Z</updated>
+  <updated>2026-12-28T03:11:34.528Z</updated>
   <entry>
     <title>Senior Full-stack Developer (TypeScript/Node.JS) - Webcams – Windy.com</title>
     <id>https://haszno.com/hu/allasok/kulso/736487</id>
@@ -29,6 +29,14 @@
     <published>2026-12-27T07:49:28.000Z</published>
     <updated>2026-12-27T07:49:28.000Z</updated>
     <summary>Czechia · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Gastroenterológ / Gastroenterologička - s ubytovaním – Persona Grata HR s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/747905</id>
+    <link href="https://haszno.com/hu/allasok/kulso/747905"/>
+    <published>2026-12-27T00:00:00.000Z</published>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>Praha · Haszno Score 86/100</summary>
   </entry>
   <entry>
     <title>PŘÍPRAVÁŘ STAVEB - až 80 000 Kč fix, skvělá firma – HOFMANN WIZARD s.r.o.</title>
@@ -397,13 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Šenov u Nového Jičína · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Prodavač/ka – Potraviny Mniší s.r.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/653508</id>
-    <link href="https://haszno.com/hu/allasok/kulso/653508"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-23T00:00:00.000Z</updated>
-    <summary>Kopřivnice · Haszno Score 67/100</summary>
   </entry>
 </feed>

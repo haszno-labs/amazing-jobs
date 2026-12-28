@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-529 open jobs · 407 companies · Haszno Score 72/100
+530 open jobs · 407 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1704,11 +1704,12 @@ Haszno Score: **65**/100
 
 - [Asistent / Asistentka v realitnej kancelárii](https://haszno.com/hu/allasok/kulso/609201) – Mliekárenská 7, Bratislava · **65**
 
-## Persona Grata HR s.r.o. (1)
+## Persona Grata HR s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Zubný asistent (vhodné aj pre zdravotné sestry - M/Ž) - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/609038) – Bratislava · **80**
+- [Zubný asistent (vhodné aj pre zdravotné sestry - M/Ž) - Bratislava](https://haszno.com/hu/allasok/kulso/747982) – Bratislava · **84**
+- [Zubný asistent (vhodné aj pre zdravotné sestry - M/Ž) - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/609038) – Bratislava · **82**
 
 ## Personal service, s.r.o. (1)
 
@@ -1778,9 +1779,9 @@ Haszno Score: **77**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **90**/100
+Haszno Score: **92**/100
 
-- [Senior HR Specialist – Global HR Processes, Digitalisation &amp; AI (m,f)](https://haszno.com/hu/allasok/kulso/650959) – Bratislava · **90**
+- [Senior HR Specialist – Global HR Processes, Digitalisation &amp; AI (m,f)](https://haszno.com/hu/allasok/kulso/650959) – Bratislava · **92**
 
 ## Pro Diagnostic Group, a.s. (1)
 
@@ -2442,10 +2443,10 @@ Haszno Score: **72**/100
 
 ## Vertiv Slovakia, a. s. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [HR Project Manager](https://haszno.com/hu/allasok/kulso/585114) – Nové Mesto nad Váhom · **71**
-- [Recruiter – White Collar Roles](https://haszno.com/hu/allasok/kulso/584424) – Nové Mesto nad Váhom · **78**
+- [HR Project Manager](https://haszno.com/hu/allasok/kulso/585114) – Nové Mesto nad Váhom · **73**
+- [Recruiter – White Collar Roles](https://haszno.com/hu/allasok/kulso/584424) – Nové Mesto nad Váhom · **80**
 
 ## Virtual Reality Media, a.s. (1)
 

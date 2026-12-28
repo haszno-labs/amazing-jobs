@@ -1333,9 +1333,9 @@ Haszno Score: **76**/100
 
 ## Proveon Slovakia s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **84**/100
 
-- [Operátor/ka zákaznickej linky Vodafone - predaj a starostlivosť](https://haszno.com/hu/allasok/kulso/547120) – Štúrova, Košice · **77**
+- [Operátor/ka zákaznickej linky Vodafone - predaj a starostlivosť](https://haszno.com/hu/allasok/kulso/747995) – Štúrova, Košice · **84**
 
 ## Prvá stavebná sporiteľňa a.s. (1)
 

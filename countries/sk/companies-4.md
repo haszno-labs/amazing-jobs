@@ -6,6 +6,67 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4** · [5](companies-5.md)
 
+## Schaeffler (9)
+
+Haszno Score: **72**/100
+
+- [Referent / referentka účtovania s anglickým jazykom pre oddelenie Intercompany](https://haszno.com/hu/allasok/kulso/607511) – Žilina · **78**
+- [Mechatronik - koordinátor pre servis špeciálnych strojov a zariadení](https://haszno.com/hu/allasok/kulso/549329) – Kysucké Nové Mesto · **69**
+- [Launch Manager](https://haszno.com/hu/allasok/kulso/549328) – Kysucké Nové Mesto · **69**
+- [Koordinátor PLC programátorov](https://haszno.com/hu/allasok/kulso/549327) – Kysucké Nové Mesto · **71**
+- [Špecialista odmeňovania a benefitov](https://haszno.com/hu/allasok/kulso/548958) – Kysucké Nové Mesto · **71**
+- [Pracovník/pracovníčka finančného oddelenia investičného majetku](https://haszno.com/hu/allasok/kulso/548604) – Žilina · **76**
+- [Inžinier automatizácie (m/ž)](https://haszno.com/hu/allasok/kulso/547516) – Kysucké Nové Mesto · **74**
+- [Digital Business Solution Professional (m/ž)](https://haszno.com/hu/allasok/kulso/547515) – Kysucké Nové Mesto · **72**
+- [Špecialista digitálnych riešení](https://haszno.com/hu/allasok/kulso/547514) – Kysucké Nové Mesto · **72**
+
+## Scheidt &amp; Bachmann Slovensko s.r.o. (7)
+
+Haszno Score: **68**/100
+
+- [Java EE Developer](https://haszno.com/hu/allasok/kulso/592231) – Žilina · **63**
+- [MuleSoft Architect](https://haszno.com/hu/allasok/kulso/591656) – Košice · **67**
+- [SAP Inhouse Consultant Logistics (EWM)](https://haszno.com/hu/allasok/kulso/581996) – Žilina · **67**
+- [SAP Inhouse Consultant Finance &amp; Controlling (FI/CO)](https://haszno.com/hu/allasok/kulso/581995) – Žilina · **67**
+- [Sieťový / Systémový špecialista](https://haszno.com/hu/allasok/kulso/553568) – Žilina · **70**
+- [MuleSoft Architect](https://haszno.com/hu/allasok/kulso/549725) – Žilina · **70**
+- [MuleSoft Architect](https://haszno.com/hu/allasok/kulso/549724) – Bratislava · **70**
+
+## Scheuch s.r.o. (3)
+
+Haszno Score: **77**/100
+
+- [Project Manager](https://haszno.com/hu/allasok/kulso/579177) – Prievidza · **72**
+- [Welder (Zvárač/ka -zámočník/čka)](https://haszno.com/hu/allasok/kulso/555894) – Prievidza · **78**
+- [Technical worker (CNC - Laser) - 3 zmenná prevádzka](https://haszno.com/hu/allasok/kulso/548760) – Prievidza · **80**
+
+## Schill Dental Clinic s.r.o. (3)
+
+Haszno Score: **78**/100
+
+- [Zubný lekár/lekárka](https://haszno.com/hu/allasok/kulso/592724) – Aupark Žilina, Veľká Okružná, Žilina · **73**
+- [Dentálny(a) hygienik(čka)](https://haszno.com/hu/allasok/kulso/547313) – Bratislava · **80**
+- [Zubný(á) lekár(ka)](https://haszno.com/hu/allasok/kulso/547312) – Bratislava · **80**
+
+## Schindler Dunajská Streda a. s. (4)
+
+Haszno Score: **68**/100
+
+- [Operátor/operátorka logistiky so skúsenosťami s VZV](https://haszno.com/hu/allasok/kulso/596046) – Kostolné Kračany · **60**
+- [Montážny pracovník/Montážna pracovníčka - aj pre absolventov!](https://haszno.com/hu/allasok/kulso/581841) – Kostolné Kračany · **69**
+- [Operátor/ka práškovej lakovne](https://haszno.com/hu/allasok/kulso/581831) – Kostolné Kračany · **69**
+- [Factory Manufacturing Engineer (f/m)](https://haszno.com/hu/allasok/kulso/566137) – Dunajská Streda · **74**
+
+## SCHINDLER ESKALÁTORY, s.r.o. (5)
+
+Haszno Score: **79**/100
+
+- [Production Teamleader f/m](https://haszno.com/hu/allasok/kulso/608727) – Viedenska Cesta 1, Dunajská Streda · **82**
+- [Software Engineer- Sales f/m](https://haszno.com/hu/allasok/kulso/585701) – Dunajská Streda · **75**
+- [Manufacturing engineer- Mechanical f/m](https://haszno.com/hu/allasok/kulso/582457) – Viedenska Cesta 1, Dunajská Streda · **79**
+- [Manufacturing Engineer- Electrical f/m](https://haszno.com/hu/allasok/kulso/581962) – Dunajská Streda · **79**
+- [Incoming Inspection Specialist F/M](https://haszno.com/hu/allasok/kulso/575749) – Dunajská Streda · **79**
+
 ## Schindler výťahy a eskalátory a.s. (1)
 
 Haszno Score: **72**/100
@@ -4198,9 +4259,9 @@ Haszno Score: **79**/100
 
 ## TSMG (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Slovak Voice Recording Participant (Native Slovak Speaker)](https://haszno.com/hu/allasok/kulso/571501) – Slovakia · remote · **74**
+- [Slovak Voice Recording Participant (Native Slovak Speaker)](https://haszno.com/hu/allasok/kulso/571501) – Slovakia · remote · **72**
 
 ## TSR Slovakia, s.r.o. (3)
 
@@ -4950,43 +5011,44 @@ Haszno Score: **77**/100
 - [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **71**
 - [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **71**
 
-## Vertiv Slovakia, a. s. (33)
+## Vertiv Slovakia, a. s. (34)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Koordinátor/ka logistiky](https://haszno.com/hu/allasok/kulso/596096) – Nové Mesto nad Váhom · **62**
-- [Procurement Program Manager](https://haszno.com/hu/allasok/kulso/596095) – Nové Mesto nad Váhom District · **62**
-- [Testovací inžinier/ka pre nové projekty §22](https://haszno.com/hu/allasok/kulso/592790) – Nové Mesto nad Váhom · **67**
-- [Procesný inžinier - elektrotechnik](https://haszno.com/hu/allasok/kulso/592712) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **67**
-- [Thermal Engineer for R&amp;D](https://haszno.com/hu/allasok/kulso/587967) – Nové Mesto nad Váhom · **73**
-- [Advanced Manufacturing Automation Leader](https://haszno.com/hu/allasok/kulso/587962) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **71**
-- [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/587932) – Piešťanská 1202/44, Nové Mesto nad Váhom · **75**
-- [Koordinátor/ka dát a vstupov](https://haszno.com/hu/allasok/kulso/587906) – Nové Mesto nad Váhom · **71**
-- [Cost Accountant](https://haszno.com/hu/allasok/kulso/585831) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **77**
-- [Materials &amp; Production Planner](https://haszno.com/hu/allasok/kulso/585817) – Piešťanská 1202/44, Nové Mesto nad Váhom · **75**
-- [Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/585776) – Piešťanská 1202/44, Nové Mesto nad Váhom · **71**
-- [HR Project Manager](https://haszno.com/hu/allasok/kulso/585114) – Nové Mesto nad Váhom · **71**
-- [Zvárač/spájkovač (m/ž)](https://haszno.com/hu/allasok/kulso/584449) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **71**
-- [Recruiter – White Collar Roles](https://haszno.com/hu/allasok/kulso/584424) – Nové Mesto nad Váhom · **78**
-- [Brigáda na oddelení údržby - Špecialista implementácie MaintainX](https://haszno.com/hu/allasok/kulso/582485) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **71**
-- [Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579342) – Nové Mesto nad Váhom · **73**
-- [Logistics Engineer](https://haszno.com/hu/allasok/kulso/576452) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **73**
-- [AME Technical Capacity Specialist](https://haszno.com/hu/allasok/kulso/576402) – Piešťanská 1202/44, Nové Mesto nad Váhom · **73**
-- [Senior Advanced Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/576359) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **71**
-- [Technický pracovník](https://haszno.com/hu/allasok/kulso/574657) – Piešťanská 1202, Nové Mesto nad Váhom · **69**
-- [Majster výroby (m/ž)](https://haszno.com/hu/allasok/kulso/566262) – Nové Mesto nad Váhom · **74**
-- [Testerista s elektro vyhláškou (m/ž) - Nástupný bonus 3 000 Eur](https://haszno.com/hu/allasok/kulso/566259) – Trenčiansky kraj · **74**
-- [Majster výroby s vyhláškou §23 (m/ž)](https://haszno.com/hu/allasok/kulso/566258) – Trenčiansky kraj · **74**
-- [Kontrolór kvality (m/ž)](https://haszno.com/hu/allasok/kulso/566256) – Nové Mesto nad Váhom · **72**
-- [Montážny zámočník (m/ž)](https://haszno.com/hu/allasok/kulso/566230) – Piešťanská 1202, Nové Mesto nad Váhom · **72**
-- [Kontrolór tesnosti (m/ž)](https://haszno.com/hu/allasok/kulso/566229) – Nové Mesto nad Váhom · **72**
-- [Elektromechanik špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/566188) – Piešťanská 1202, Nové Mesto nad Váhom · **72**
-- [Skladník - balič (m/ž)](https://haszno.com/hu/allasok/kulso/566183) – Nové Mesto nad Váhom · **72**
-- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/566180) – Nové Mesto nad Váhom · **72**
-- [Quality Engineer for new production](https://haszno.com/hu/allasok/kulso/564281) – Nové Mesto nad Váhom District · **78**
-- [EHS Špecialista/Špecialistka](https://haszno.com/hu/allasok/kulso/556322) – Nové Mesto nad Váhom · **74**
-- [Interný tréner elektrotechniky s § 22 (m/ž) - Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/553748) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **72**
-- [EHS Project Manager](https://haszno.com/hu/allasok/kulso/552240) – Nové Mesto nad Váhom District · **76**
+- [Material Management Analyst](https://haszno.com/hu/allasok/kulso/747901) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **80**
+- [Koordinátor/ka logistiky](https://haszno.com/hu/allasok/kulso/596096) – Nové Mesto nad Váhom · **64**
+- [Procurement Program Manager](https://haszno.com/hu/allasok/kulso/596095) – Nové Mesto nad Váhom District · **64**
+- [Testovací inžinier/ka pre nové projekty §22](https://haszno.com/hu/allasok/kulso/592790) – Nové Mesto nad Váhom · **69**
+- [Procesný inžinier - elektrotechnik](https://haszno.com/hu/allasok/kulso/592712) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **69**
+- [Thermal Engineer for R&amp;D](https://haszno.com/hu/allasok/kulso/587967) – Nové Mesto nad Váhom · **75**
+- [Advanced Manufacturing Automation Leader](https://haszno.com/hu/allasok/kulso/587962) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **73**
+- [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/587932) – Piešťanská 1202/44, Nové Mesto nad Váhom · **77**
+- [Koordinátor/ka dát a vstupov](https://haszno.com/hu/allasok/kulso/587906) – Nové Mesto nad Váhom · **73**
+- [Cost Accountant](https://haszno.com/hu/allasok/kulso/585831) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **79**
+- [Materials &amp; Production Planner](https://haszno.com/hu/allasok/kulso/585817) – Piešťanská 1202/44, Nové Mesto nad Váhom · **77**
+- [Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/585776) – Piešťanská 1202/44, Nové Mesto nad Váhom · **73**
+- [HR Project Manager](https://haszno.com/hu/allasok/kulso/585114) – Nové Mesto nad Váhom · **73**
+- [Zvárač/spájkovač (m/ž)](https://haszno.com/hu/allasok/kulso/584449) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **73**
+- [Recruiter – White Collar Roles](https://haszno.com/hu/allasok/kulso/584424) – Nové Mesto nad Váhom · **80**
+- [Brigáda na oddelení údržby - Špecialista implementácie MaintainX](https://haszno.com/hu/allasok/kulso/582485) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **73**
+- [Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579342) – Nové Mesto nad Váhom · **75**
+- [Logistics Engineer](https://haszno.com/hu/allasok/kulso/576452) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **75**
+- [AME Technical Capacity Specialist](https://haszno.com/hu/allasok/kulso/576402) – Piešťanská 1202/44, Nové Mesto nad Váhom · **75**
+- [Senior Advanced Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/576359) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **73**
+- [Technický pracovník](https://haszno.com/hu/allasok/kulso/574657) – Piešťanská 1202, Nové Mesto nad Váhom · **71**
+- [Majster výroby (m/ž)](https://haszno.com/hu/allasok/kulso/566262) – Nové Mesto nad Váhom · **76**
+- [Testerista s elektro vyhláškou (m/ž) - Nástupný bonus 3 000 Eur](https://haszno.com/hu/allasok/kulso/566259) – Trenčiansky kraj · **76**
+- [Majster výroby s vyhláškou §23 (m/ž)](https://haszno.com/hu/allasok/kulso/566258) – Trenčiansky kraj · **76**
+- [Kontrolór kvality (m/ž)](https://haszno.com/hu/allasok/kulso/566256) – Nové Mesto nad Váhom · **74**
+- [Montážny zámočník (m/ž)](https://haszno.com/hu/allasok/kulso/566230) – Piešťanská 1202, Nové Mesto nad Váhom · **74**
+- [Kontrolór tesnosti (m/ž)](https://haszno.com/hu/allasok/kulso/566229) – Nové Mesto nad Váhom · **74**
+- [Elektromechanik špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/566188) – Piešťanská 1202, Nové Mesto nad Váhom · **74**
+- [Skladník - balič (m/ž)](https://haszno.com/hu/allasok/kulso/566183) – Nové Mesto nad Váhom · **74**
+- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/566180) – Nové Mesto nad Váhom · **74**
+- [Quality Engineer for new production](https://haszno.com/hu/allasok/kulso/564281) – Nové Mesto nad Váhom District · **80**
+- [EHS Špecialista/Špecialistka](https://haszno.com/hu/allasok/kulso/556322) – Nové Mesto nad Váhom · **76**
+- [Interný tréner elektrotechniky s § 22 (m/ž) - Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/553748) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **74**
+- [EHS Project Manager](https://haszno.com/hu/allasok/kulso/552240) – Nové Mesto nad Váhom District · **78**
 
 ## Verve Facility Services, s.r.o. (1)
 
@@ -5772,6 +5834,12 @@ Haszno Score: **77**/100
 - [Шукаємо працівників/працівниць до пральні – робота в Трнаві, зарплата до 1 500 € + доплати!](https://haszno.com/hu/allasok/kulso/576699) – Trnava · **79**
 - [Asset manager -industriálne a logistické nehnuteľnosti](https://haszno.com/hu/allasok/kulso/566293) – Bratislava · **82**
 
+## White Dent s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Zubný asistent/ Zdravotná sestra](https://haszno.com/hu/allasok/kulso/747893) – Martin · **75**
+
 ## WhitePress s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -6099,6 +6167,12 @@ Haszno Score: **75**/100
 Haszno Score: **71**/100
 
 - [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/695463) – Sládkovičova 9, Banská Bystrica-Radvaň · **71**
+
+## Yucatan Transport s. r. o. (1)
+
+Haszno Score: **63**/100
+
+- [Obchodník/ Špeditér pre medzinárodnú dopravu](https://haszno.com/hu/allasok/kulso/747904) – Hurbanova 248/2, Trebišov · **63**
 
 ## YURA Corporation Slovakia, s. r. o. (3)
 
@@ -6583,54 +6657,3 @@ Haszno Score: **79**/100
 - [Inžinier/ka zákazníckej kvality (m/ž)](https://haszno.com/hu/allasok/kulso/578261) – Krušovce · **80**
 - [R&amp;D\: Design Engineer - Expert (m/ž)](https://haszno.com/hu/allasok/kulso/576516) – Krušovce · **79**
 - [Technik/ Technička elektrotechnických analýz](https://haszno.com/hu/allasok/kulso/567276) – Krušovce · **79**
-
-## ZOOM optika, s. r. o. (2)
-
-Haszno Score: **60**/100
-
-- [Optometristka/Optometrista](https://haszno.com/hu/allasok/kulso/595012) – ZOOM optika, s. r. o., Žitná, Bratislava · **60**
-- [Optometristka/Optometrista](https://haszno.com/hu/allasok/kulso/549370) – ZOOM optika, s. r. o., Žitná, Bratislava · **60**
-
-## Zora Family s. r. o. (1)
-
-Haszno Score: **64**/100
-
-- [Chyžná](https://haszno.com/hu/allasok/kulso/582302) – Tatranská Lomnica, Vysoké Tatry · **64**
-
-## ZOS Krajné, n.o. (4)
-
-Haszno Score: **64**/100
-
-- [Opatrovateľ/opatrovateľka](https://haszno.com/hu/allasok/kulso/609247) – ZOS Krajné, n.o., Krajné · **60**
-- [Účtovník/ účtovníčka - nezisková organizácia](https://haszno.com/hu/allasok/kulso/608866) – Krajné · **74**
-- [Zdravotná sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596101) – Krajné 292, Krajné · **60**
-- [Praktická sestra (ž/m)](https://haszno.com/hu/allasok/kulso/596091) – ZOS Krajné, n.o., Krajné · **60**
-
-## ŽOS Trnava, a.s. (11)
-
-Haszno Score: **77**/100
-
-- [Technológ zvárania - práca v stabilnej slovenskej spoločnosti M/Ž](https://haszno.com/hu/allasok/kulso/595006) – Trnava · **75**
-- [Revízny technik plynových zariadení - práca v stabilnej slovenskej spoločnosti - M/Ž](https://haszno.com/hu/allasok/kulso/592798) – Koniarekova 19, Trnava · **75**
-- [Zámočník koľajových vozidiel - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/592794) – Trnava · **75**
-- [Kontrolór - zámočník koľajových vozidiel - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/592793) – Žos Trnava, A.s., Koniarekova, Trnava · **75**
-- [Lakovník - práca v stabilnej slovenskej spoločnosti M/Ž](https://haszno.com/hu/allasok/kulso/592792) – Trnava · **75**
-- [CNC sústružník – sústruženie železničných náprav - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/588419) – Trnava · **79**
-- [Elektromechanik / elektromechanička - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/588217) – Koniarekova 19, Trnava · **79**
-- [Posunovač - práca v stabilnej slovenskej spoločnosti M/Ž](https://haszno.com/hu/allasok/kulso/588216) – ŽOS Trnava, Koniarekova, Trnava · **79**
-- [Mechanik údržby strojov a zariadení /prevádzkový zámočník/ - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/588060) – Trnava · **79**
-- [Stolár / zámočník koľajových vozidiel - práca v stabilnej slovenskej spoločnosti](https://haszno.com/hu/allasok/kulso/579424) – Trnava · **79**
-- [Výrobný majster – zástupca vedúceho prevádzky - práca v stabilnej slovenskej spoločnosti M/Ž](https://haszno.com/hu/allasok/kulso/554648) – ŽOS Trnava, Koniarekova, Trnava · **80**
-
-## ŽOS Vrútky a.s. (8)
-
-Haszno Score: **79**/100
-
-- [Hľadáme posilu na odbor kontrolingu. Staň sa súčasťou tímu, ktorý dáva číslam vo výrobe zmysel!](https://haszno.com/hu/allasok/kulso/592491) – Vrútky · **75**
-- [Pracovník bezpečnostnej služby](https://haszno.com/hu/allasok/kulso/588223) – Vrútky · **79**
-- [Zváranie kovov](https://haszno.com/hu/allasok/kulso/576830) – Vrútky · **77**
-- [Technológ / technologička zvárania](https://haszno.com/hu/allasok/kulso/555597) – ŽOS Vrútky a.s., Dielenská Kružná II, Vrútky · **75**
-- [Technik / technička vstupnej, medzioperačnej a výstupnej kontroly](https://haszno.com/hu/allasok/kulso/552569) – Vrútky · **82**
-- [Technológ / Technologička](https://haszno.com/hu/allasok/kulso/550025) – Vrútky · **82**
-- [Technológ / technologička zvárania](https://haszno.com/hu/allasok/kulso/549866) – ŽOS Vrútky a.s., Dielenská Kružná II, Vrútky · **82**
-- [Strojársky konštruktér / konštruktérka](https://haszno.com/hu/allasok/kulso/546756) – ŽOS Vrútky a.s., Dielenská Kružná II, Vrútky · **82**

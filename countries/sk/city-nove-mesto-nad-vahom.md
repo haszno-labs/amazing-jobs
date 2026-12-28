@@ -1,6 +1,6 @@
 # Nové Mesto nad Váhom · Slovakia – Szlovákia
 
-105 open jobs · 38 companies · Haszno Score 73/100
+106 open jobs · 38 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -242,38 +242,39 @@ Haszno Score: **77**/100
 - [Mechanical Design Engineer II](https://haszno.com/hu/allasok/kulso/586377) – Nové Mesto nad Váhom · **71**
 - [Junior Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579972) – Nové Mesto nad Váhom · **71**
 
-## Vertiv Slovakia, a. s. (28)
+## Vertiv Slovakia, a. s. (29)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Koordinátor/ka logistiky](https://haszno.com/hu/allasok/kulso/596096) – Nové Mesto nad Váhom · **62**
-- [Testovací inžinier/ka pre nové projekty §22](https://haszno.com/hu/allasok/kulso/592790) – Nové Mesto nad Váhom · **67**
-- [Procesný inžinier - elektrotechnik](https://haszno.com/hu/allasok/kulso/592712) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **67**
-- [Thermal Engineer for R&amp;D](https://haszno.com/hu/allasok/kulso/587967) – Nové Mesto nad Váhom · **73**
-- [Advanced Manufacturing Automation Leader](https://haszno.com/hu/allasok/kulso/587962) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **71**
-- [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/587932) – Piešťanská 1202/44, Nové Mesto nad Váhom · **75**
-- [Koordinátor/ka dát a vstupov](https://haszno.com/hu/allasok/kulso/587906) – Nové Mesto nad Váhom · **71**
-- [Cost Accountant](https://haszno.com/hu/allasok/kulso/585831) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **77**
-- [Materials &amp; Production Planner](https://haszno.com/hu/allasok/kulso/585817) – Piešťanská 1202/44, Nové Mesto nad Váhom · **75**
-- [Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/585776) – Piešťanská 1202/44, Nové Mesto nad Váhom · **71**
-- [HR Project Manager](https://haszno.com/hu/allasok/kulso/585114) – Nové Mesto nad Váhom · **71**
-- [Zvárač/spájkovač (m/ž)](https://haszno.com/hu/allasok/kulso/584449) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **71**
-- [Recruiter – White Collar Roles](https://haszno.com/hu/allasok/kulso/584424) – Nové Mesto nad Váhom · **78**
-- [Brigáda na oddelení údržby - Špecialista implementácie MaintainX](https://haszno.com/hu/allasok/kulso/582485) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **71**
-- [Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579342) – Nové Mesto nad Váhom · **73**
-- [Logistics Engineer](https://haszno.com/hu/allasok/kulso/576452) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **73**
-- [AME Technical Capacity Specialist](https://haszno.com/hu/allasok/kulso/576402) – Piešťanská 1202/44, Nové Mesto nad Váhom · **73**
-- [Senior Advanced Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/576359) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **71**
-- [Technický pracovník](https://haszno.com/hu/allasok/kulso/574657) – Piešťanská 1202, Nové Mesto nad Váhom · **69**
-- [Majster výroby (m/ž)](https://haszno.com/hu/allasok/kulso/566262) – Nové Mesto nad Váhom · **74**
-- [Kontrolór kvality (m/ž)](https://haszno.com/hu/allasok/kulso/566256) – Nové Mesto nad Váhom · **72**
-- [Montážny zámočník (m/ž)](https://haszno.com/hu/allasok/kulso/566230) – Piešťanská 1202, Nové Mesto nad Váhom · **72**
-- [Kontrolór tesnosti (m/ž)](https://haszno.com/hu/allasok/kulso/566229) – Nové Mesto nad Váhom · **72**
-- [Elektromechanik špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/566188) – Piešťanská 1202, Nové Mesto nad Váhom · **72**
-- [Skladník - balič (m/ž)](https://haszno.com/hu/allasok/kulso/566183) – Nové Mesto nad Váhom · **72**
-- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/566180) – Nové Mesto nad Váhom · **72**
-- [EHS Špecialista/Špecialistka](https://haszno.com/hu/allasok/kulso/556322) – Nové Mesto nad Váhom · **74**
-- [Interný tréner elektrotechniky s § 22 (m/ž) - Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/553748) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **72**
+- [Material Management Analyst](https://haszno.com/hu/allasok/kulso/747901) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **80**
+- [Koordinátor/ka logistiky](https://haszno.com/hu/allasok/kulso/596096) – Nové Mesto nad Váhom · **64**
+- [Testovací inžinier/ka pre nové projekty §22](https://haszno.com/hu/allasok/kulso/592790) – Nové Mesto nad Váhom · **69**
+- [Procesný inžinier - elektrotechnik](https://haszno.com/hu/allasok/kulso/592712) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **69**
+- [Thermal Engineer for R&amp;D](https://haszno.com/hu/allasok/kulso/587967) – Nové Mesto nad Váhom · **75**
+- [Advanced Manufacturing Automation Leader](https://haszno.com/hu/allasok/kulso/587962) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **73**
+- [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/587932) – Piešťanská 1202/44, Nové Mesto nad Váhom · **77**
+- [Koordinátor/ka dát a vstupov](https://haszno.com/hu/allasok/kulso/587906) – Nové Mesto nad Váhom · **73**
+- [Cost Accountant](https://haszno.com/hu/allasok/kulso/585831) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **79**
+- [Materials &amp; Production Planner](https://haszno.com/hu/allasok/kulso/585817) – Piešťanská 1202/44, Nové Mesto nad Váhom · **77**
+- [Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/585776) – Piešťanská 1202/44, Nové Mesto nad Váhom · **73**
+- [HR Project Manager](https://haszno.com/hu/allasok/kulso/585114) – Nové Mesto nad Váhom · **73**
+- [Zvárač/spájkovač (m/ž)](https://haszno.com/hu/allasok/kulso/584449) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **73**
+- [Recruiter – White Collar Roles](https://haszno.com/hu/allasok/kulso/584424) – Nové Mesto nad Váhom · **80**
+- [Brigáda na oddelení údržby - Špecialista implementácie MaintainX](https://haszno.com/hu/allasok/kulso/582485) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **73**
+- [Electrical Design Engineer](https://haszno.com/hu/allasok/kulso/579342) – Nové Mesto nad Váhom · **75**
+- [Logistics Engineer](https://haszno.com/hu/allasok/kulso/576452) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **75**
+- [AME Technical Capacity Specialist](https://haszno.com/hu/allasok/kulso/576402) – Piešťanská 1202/44, Nové Mesto nad Váhom · **75**
+- [Senior Advanced Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/576359) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **73**
+- [Technický pracovník](https://haszno.com/hu/allasok/kulso/574657) – Piešťanská 1202, Nové Mesto nad Váhom · **71**
+- [Majster výroby (m/ž)](https://haszno.com/hu/allasok/kulso/566262) – Nové Mesto nad Váhom · **76**
+- [Kontrolór kvality (m/ž)](https://haszno.com/hu/allasok/kulso/566256) – Nové Mesto nad Váhom · **74**
+- [Montážny zámočník (m/ž)](https://haszno.com/hu/allasok/kulso/566230) – Piešťanská 1202, Nové Mesto nad Váhom · **74**
+- [Kontrolór tesnosti (m/ž)](https://haszno.com/hu/allasok/kulso/566229) – Nové Mesto nad Váhom · **74**
+- [Elektromechanik špecialista (m/ž)](https://haszno.com/hu/allasok/kulso/566188) – Piešťanská 1202, Nové Mesto nad Váhom · **74**
+- [Skladník - balič (m/ž)](https://haszno.com/hu/allasok/kulso/566183) – Nové Mesto nad Váhom · **74**
+- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/566180) – Nové Mesto nad Váhom · **74**
+- [EHS Špecialista/Špecialistka](https://haszno.com/hu/allasok/kulso/556322) – Nové Mesto nad Váhom · **76**
+- [Interný tréner elektrotechniky s § 22 (m/ž) - Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/553748) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **74**
 
 ## VIDLIČKA, s.r.o. (1)
 

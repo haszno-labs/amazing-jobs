@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 275 new in 24 h
+9,537 open jobs · 6,695 companies · Haszno Score 72/100 · 🆕 274 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6122,7 +6122,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **71**/100
 
-- [Frontier AI Engineer](https://haszno.com/hu/allasok/kulso/719251) – Seattle, WA · **74** · 🆕
+- [Frontier AI Engineer](https://haszno.com/hu/allasok/kulso/719251) – Seattle, WA · **74**
 - [Frontier AI Engineer](https://haszno.com/hu/allasok/kulso/579185) – New York, NY · **67**
 
 ## Potts Nurseries LLC (1)

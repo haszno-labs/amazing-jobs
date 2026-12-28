@@ -59,6 +59,12 @@ Haszno Score: **74**/100
 - [Asistent/asistentka stavby/stavebný technik/stavebná technička](https://haszno.com/hu/allasok/kulso/592556) – Žilina · **73**
 - [Koordinátor/koordinátorka projektovej dokumentácie a inžinieringu (Design &amp; Engineering)](https://haszno.com/hu/allasok/kulso/585773) – Žilina · **77**
 
+## 3BROS Investments, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Junior finančný kontrolór / Junior finančná kontrolórka](https://haszno.com/hu/allasok/kulso/747899) – Bratislava · **77**
+
 ## 3H MOBIL s.r.o. (2)
 
 Haszno Score: **73**/100
@@ -308,6 +314,12 @@ Haszno Score: **72**/100
 
 - [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/581839) – Banská Bystrica · **72**
 
+## ACCONTI PLUS s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Junior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/747997) – Zlaté Moravce · **71**
+
 ## ACI-AUTO COMPONENTS INTERNATIONAL, s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -445,6 +457,12 @@ Haszno Score: **69**/100
 Haszno Score: **69**/100
 
 - [Automechanik/Automechanička – servis a opravy vozidiel](https://haszno.com/hu/allasok/kulso/566288) – Malacky · **69**
+
+## ADROSI, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Čašníčka - kaviareň ZMYSLY - Námestie Skalica](https://haszno.com/hu/allasok/kulso/747992) – Námestie slobody 14, Skalica · **69**
 
 ## Aduco, s. r. o. (14)
 
@@ -1365,10 +1383,12 @@ Haszno Score: **61**/100
 
 - [Lektor / Lektorka krúžkov v škôlkach](https://haszno.com/hu/allasok/kulso/574575) – Slovakia · **61**
 
-## ANJ Nutrition Group s. r. o. (9)
+## ANJ Nutrition Group s. r. o. (11)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Hľadáme zanieteného obchodného zástupcu/zástupkyňu pre FMCG odvetvie - Severné Slovensko](https://haszno.com/hu/allasok/kulso/747990) – Žilinský kraj · **76**
+- [Šaľa - Hľadáme šikovného údržbára/ku a elektrikára/ku potravinárskej výroby - Pracujte v dynamickej a modernizovanej fabrike!](https://haszno.com/hu/allasok/kulso/747989) – Šaľa · **76**
 - [Hľadáme strojníka/čku na obsluhu baliacich strojov a technológií v potravinárskej výrobe – Šaľa. Pozícia pre novo otváranú linku na proteinove tycinky](https://haszno.com/hu/allasok/kulso/633382) – Diakovská, Šaľa · **76**
 - [Pracovná príležitosť v Šali\: Staňte sa Majstrom/Majsterkou potravinárskej výroby v Šali - práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633381) – Šaľa · **74**
 - [Hľadáme skúseného manažéra / ku pre potravinársku výrobu](https://haszno.com/hu/allasok/kulso/633380) – Šaľa · **74**
@@ -3287,7 +3307,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **72**/100
 
-- [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Slovakia · remote · **78** · 🆕
+- [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Slovakia · remote · **78**
 - [Staff Product Manager](https://haszno.com/hu/allasok/kulso/579967) – Slovakia · **65**
 
 ## BMZ a.s. (1)
@@ -7311,18 +7331,3 @@ Haszno Score: **68**/100
 Haszno Score: **74**/100
 
 - [Projektant / Projektantka TZB (technické zariadenia budov)](https://haszno.com/hu/allasok/kulso/579103) – Račianska 96, Bratislava · **74**
-
-## ENVI-GEOS Nitra, s.r.o. (4)
-
-Haszno Score: **77**/100
-
-- [Vodič nákladného vozidla (hákového vozidla na prepravu odpadu) (m/ž)](https://haszno.com/hu/allasok/kulso/554351) – Lužianky · **76**
-- [Vodič nákladného vozidla (zber komunálneho odpadu v meste Šaľa) (m/ž)](https://haszno.com/hu/allasok/kulso/554211) – Šaľa · **76**
-- [Údržbár budov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/554209) – Lužianky · **76**
-- [Vodič nákladného vozidla (na zber komunálneho odpadu)](https://haszno.com/hu/allasok/kulso/554205) – Lužianky · **78**
-
-## ENVI-RECYCLING PLAST, s. r. o. (1)
-
-Haszno Score: **55**/100
-
-- [Hľadáme šikovného vodiča skupiny C+E\: Staňte sa súčasťou nášho tímu a získajte skvelé výhody!](https://haszno.com/hu/allasok/kulso/595210) – ŠM Veľký Dvor 9668/16, Trnava · **55**

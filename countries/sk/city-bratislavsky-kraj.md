@@ -405,11 +405,11 @@ Haszno Score: **79**/100
 
 ## PRO Business Solutions s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Finance manager m/ž](https://haszno.com/hu/allasok/kulso/594786) – Bratislavský kraj · **73**
-- [Key Account Manager FMCG (m/ž)](https://haszno.com/hu/allasok/kulso/590394) – Bratislavský kraj · **77**
-- [Obchodný zástupca pre segment HoReCa (m/ž)](https://haszno.com/hu/allasok/kulso/578985) – Bratislavský kraj · **79**
+- [Finance manager m/ž](https://haszno.com/hu/allasok/kulso/594786) – Bratislavský kraj · **75**
+- [Key Account Manager FMCG (m/ž)](https://haszno.com/hu/allasok/kulso/590394) – Bratislavský kraj · **79**
+- [Obchodný zástupca pre segment HoReCa (m/ž)](https://haszno.com/hu/allasok/kulso/578985) – Bratislavský kraj · **81**
 
 ## PROGREE s.r.o. (1)
 

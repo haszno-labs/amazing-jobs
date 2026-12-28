@@ -1,10 +1,40 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,525 open jobs · 2,093 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+4,542 open jobs · 2,101 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
+
+## MERKURY SHOP s.r.o. (25)
+
+Haszno Score: **79**/100
+
+- [Pokladník/Pokladníčka - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/581997) – Komárno · **79**
+- [Sklad nábytku - Merkury Market Nové Zámky](https://haszno.com/hu/allasok/kulso/579344) – Nové Zámky · **77**
+- [Pokladník/Pokladníčka - Merkury Market Trnava](https://haszno.com/hu/allasok/kulso/579318) – Trnava · **79**
+- [Pokladník/Pokladníčka - Merkury Market Košice](https://haszno.com/hu/allasok/kulso/579266) – Košice · **79**
+- [Predajca/Predajkyňa - Merkury Market Košice](https://haszno.com/hu/allasok/kulso/576883) – Košice · **77**
+- [Predajca/Predajkyňa - Merkury Market Nitra](https://haszno.com/hu/allasok/kulso/576846) – Nitra · **77**
+- [Predajca/Predajkyňa - Merkury Market Bratislava (Devínska Nová Ves)](https://haszno.com/hu/allasok/kulso/576422) – Bratislava · **77**
+- [Predajca/Predajkyňa - Merkury Market Banská Bystrica](https://haszno.com/hu/allasok/kulso/576419) – Banská Bystrica · **77**
+- [Predajca/Predajkyňa - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/576417) – Komárno · **77**
+- [Hlavný sklad - Merkury Market Bratislava (Rožňavská)](https://haszno.com/hu/allasok/kulso/576337) – Bratislava · **77**
+- [Predajca/Predajkyňa - Merkury Market Lučenec](https://haszno.com/hu/allasok/kulso/575770) – Lučenec · **77**
+- [Pokladník/Pokladníčka - Merkury Market Zvolen](https://haszno.com/hu/allasok/kulso/574903) – Zvolen · **79**
+- [Hlavný sklad - Merkury Market Nitra](https://haszno.com/hu/allasok/kulso/574896) – Nitra · **77**
+- [Pokladník/Pokladníčka - Merkury Market Bratislava (Devínska Nová Ves)](https://haszno.com/hu/allasok/kulso/574541) – Bratislava · **82**
+- [Hlavný sklad - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/567118) – Komárno · **80**
+- [Predajca/Predajkyňa - Merkury Market Bratislava (Rožňavská)](https://haszno.com/hu/allasok/kulso/567117) – Bratislava · **80**
+- [Predajca/predajkyňa - Merkury Market Zvolen](https://haszno.com/hu/allasok/kulso/567109) – Zvolen · **80**
+- [Hlavný sklad - Merkury Market Prešov](https://haszno.com/hu/allasok/kulso/567017) – Prešov · **80**
+- [Pokladník/Pokladníčka - Merkury Market Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/566489) – Liptovský Mikuláš · **82**
+- [Hlavný sklad - Merkury Market Dunajská Streda](https://haszno.com/hu/allasok/kulso/564301) – Dunajská Streda · **80**
+- [Predajca/Predajkyňa - Merkury Market Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/556341) – Liptovský Mikuláš · **80**
+- [Predajca/Predajkyňa - Merkury Market Trnava](https://haszno.com/hu/allasok/kulso/556340) – Trnava · **80**
+- [Predajca/Predajkyňa - Merkury Market Levice](https://haszno.com/hu/allasok/kulso/552263) – Levice · **80**
+- [Hlavný sklad - Merkury Market Trnava](https://haszno.com/hu/allasok/kulso/550092) – Trnava · **80**
+- [Predajca/Predajkyňa - Merkury Market Prešov](https://haszno.com/hu/allasok/kulso/549722) – Prešov · **80**
 
 ## Mesto Dolný Kubín – mestský úrad (2)
 
@@ -1099,6 +1129,12 @@ Haszno Score: **80**/100
 - [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/548776) – Karlova Ves · **80**
 - [Spoločník/Spoločnička &amp; Gazda/inka](https://haszno.com/hu/allasok/kulso/547295) – Karlova Ves · **80**
 
+## OfficeLand, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Hľadáme skladníka a vodiča pre sklad a rozvoz v Bratislave](https://haszno.com/hu/allasok/kulso/747892) – Stará Vajnorská, Bratislava · **79**
+
 ## OFTADENT s.r.o. (2)
 
 Haszno Score: **65**/100
@@ -1419,11 +1455,12 @@ Haszno Score: **67**/100
 
 - [Office Star\: Hľadá sa komunikatívny/a recepčný/á na plný úväzok](https://haszno.com/hu/allasok/kulso/548777) – Bratislava · **67**
 
-## PARADAJKOVO s.r.o. (1)
+## PARADAJKOVO s.r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **77**/100
 
-- [Pomocný/á pracovník/čka v skleníku - predák/čka výrobnej linky](https://haszno.com/hu/allasok/kulso/594900) – Mochovská, Levice · **68**
+- [Strojník / strojníčka baliacej linky](https://haszno.com/hu/allasok/kulso/747994) – Mochovská, Levice · **82**
+- [Pomocný/á pracovník/čka v skleníku - predák/čka výrobnej linky](https://haszno.com/hu/allasok/kulso/594900) – Mochovská, Levice · **71**
 
 ## PARADIGMA, s.r.o. (1)
 
@@ -1641,21 +1678,23 @@ Haszno Score: **76**/100
 - [Výkonný riaditeľ](https://haszno.com/hu/allasok/kulso/585188) – Bratislava · **75**
 - [Medicínsky reprezentant (východné SK)](https://haszno.com/hu/allasok/kulso/582335) – Prešovský kraj, Košický kraj · **77**
 
-## Persona Grata HR s.r.o. (11)
+## Persona Grata HR s.r.o. (13)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Vedúci/vedúca pobočky – montáž a servis klimatizácií (M/Ž)](https://haszno.com/hu/allasok/kulso/609045) – Nová Baňa · **82**
-- [Zubný lekár - Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/609037) – Bratislava · **80**
-- [Výčapník v pivovare (M/Ž)](https://haszno.com/hu/allasok/kulso/596065) – Bratislava · **68**
-- [Pizzér/pizzérka](https://haszno.com/hu/allasok/kulso/594874) – Prievidza · **73**
-- [Zvárač / Zámočník – kovovýroba na mieru (M/Ž)](https://haszno.com/hu/allasok/kulso/594873) – Pezinok · **70**
-- [Obchodný manažér skladovacia technika (M/Ž)](https://haszno.com/hu/allasok/kulso/584244) – Slovakia · **74**
-- [Zubný lekár - Nymburk ( Praha, Česká republika) s ubytovaním (m/ž)](https://haszno.com/hu/allasok/kulso/584242) – Slovakia · **74**
-- [Obchodno-technický zástupca - skladovacia technika (M/Ž)](https://haszno.com/hu/allasok/kulso/582323) – Slovakia · **71**
-- [Zubný lekár - Nymburk ( Česká republika) s ubytovaním (m/ž)](https://haszno.com/hu/allasok/kulso/582321) – Slovakia · **71**
-- [Strojný zámočník (m/ž)](https://haszno.com/hu/allasok/kulso/581913) – Bratislava · **79**
-- [Kuchár, Bratislava - centrum (M/Ž)](https://haszno.com/hu/allasok/kulso/553755) – Bratislava · **80**
+- [Obchodný manažér skladovacia technika (M/Ž)](https://haszno.com/hu/allasok/kulso/747981) – Slovakia · **78**
+- [Vedúci/vedúca pobočky – montáž a servis klimatizácií (M/Ž)](https://haszno.com/hu/allasok/kulso/747915) – Nová Baňa · **86**
+- [Strojný zámočník (m/ž)](https://haszno.com/hu/allasok/kulso/747914) – Bratislava · **86**
+- [Zubný lekár - Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/747913) – Bratislava · **84**
+- [Kuchár, Bratislava - centrum (M/Ž)](https://haszno.com/hu/allasok/kulso/747912) – Bratislava · **84**
+- [Zubný lekár - Nymburk ( Praha, Česká republika) s ubytovaním (m/ž)](https://haszno.com/hu/allasok/kulso/747909) – Slovakia · **78**
+- [Čašník - M/Ž](https://haszno.com/hu/allasok/kulso/747906) – Bratislava · **84**
+- [Obchodný zástupca - región podľa dohody (M/Ž)](https://haszno.com/hu/allasok/kulso/747902) – Slovakia · **76**
+- [Výčapník v pivovare (M/Ž)](https://haszno.com/hu/allasok/kulso/596065) – Bratislava · **70**
+- [Pizzér/pizzérka](https://haszno.com/hu/allasok/kulso/594874) – Prievidza · **75**
+- [Zvárač / Zámočník – kovovýroba na mieru (M/Ž)](https://haszno.com/hu/allasok/kulso/594873) – Pezinok · **72**
+- [Obchodno-technický zástupca - skladovacia technika (M/Ž)](https://haszno.com/hu/allasok/kulso/582323) – Slovakia · **73**
+- [Zubný lekár - Nymburk ( Česká republika) s ubytovaním (m/ž)](https://haszno.com/hu/allasok/kulso/582321) – Slovakia · **73**
 
 ## Personal service, s.r.o. (1)
 
@@ -1972,11 +2011,14 @@ Haszno Score: **60**/100
 
 - [Predavačka](https://haszno.com/hu/allasok/kulso/575010) – Lozorno · **60**
 
-## Power AS s. r. o. (1)
+## Power AS s. r. o. (4)
 
-Haszno Score: **64**/100
+Haszno Score: **79**/100
 
-- [Manažér/manažérka obchodnej siete](https://haszno.com/hu/allasok/kulso/576548) – Slovakia · **64**
+- [Manažér/manažérka obchodnej siete](https://haszno.com/hu/allasok/kulso/747898) – Slovakia · **74**
+- [Klientský online pracovník / Klientská online pracovníčka](https://haszno.com/hu/allasok/kulso/747897) – Slovakia · remote · **84**
+- [Obchodný zástupca / Obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/747896) – Slovakia · **74**
+- [Online konzultant / konzultantka](https://haszno.com/hu/allasok/kulso/747895) – Slovakia · remote · **82**
 
 ## POWER BATTERY, s.r.o. (1)
 
@@ -2194,17 +2236,17 @@ Haszno Score: **67**/100
 
 ## PRO Business Solutions s.r.o. (9)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Primár interného oddelenia – Bratislava (lekár/lekárka)](https://haszno.com/hu/allasok/kulso/592061) – Bratislava · **75**
-- [Lesník (m/ž)](https://haszno.com/hu/allasok/kulso/581807) – Považská Bystrica · **79**
-- [Vedúci farmy hovädzieho dobytka/Zootechnik (m/ž)](https://haszno.com/hu/allasok/kulso/581785) – Považská Bystrica · **79**
-- [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/579208) – Ivanka pri Dunaji · **79**
-- [Obchodný zástupca pre segment HoReCa (m/ž)](https://haszno.com/hu/allasok/kulso/578985) – Bratislavský kraj · **79**
-- [Manažér oddelenia nákupu (DIY &amp; Stavebniny) m/ž](https://haszno.com/hu/allasok/kulso/576298) – Bratislava · **70**
-- [Riaditeľ závodu pre ekonomiku a obchod (m/ž)](https://haszno.com/hu/allasok/kulso/552576) – Košický kraj · **82**
-- [Vedúci výrobného tímu (m/ž)](https://haszno.com/hu/allasok/kulso/549334) – Trenčiansky kraj · **79**
-- [Účtovník/čka](https://haszno.com/hu/allasok/kulso/549129) – Prešovský kraj · **79**
+- [Primár interného oddelenia – Bratislava (lekár/lekárka)](https://haszno.com/hu/allasok/kulso/592061) – Bratislava · **77**
+- [Lesník (m/ž)](https://haszno.com/hu/allasok/kulso/581807) – Považská Bystrica · **81**
+- [Vedúci farmy hovädzieho dobytka/Zootechnik (m/ž)](https://haszno.com/hu/allasok/kulso/581785) – Považská Bystrica · **81**
+- [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/579208) – Ivanka pri Dunaji · **81**
+- [Obchodný zástupca pre segment HoReCa (m/ž)](https://haszno.com/hu/allasok/kulso/578985) – Bratislavský kraj · **81**
+- [Manažér oddelenia nákupu (DIY &amp; Stavebniny) m/ž](https://haszno.com/hu/allasok/kulso/576298) – Bratislava · **72**
+- [Riaditeľ závodu pre ekonomiku a obchod (m/ž)](https://haszno.com/hu/allasok/kulso/552576) – Košický kraj · **84**
+- [Vedúci výrobného tímu (m/ž)](https://haszno.com/hu/allasok/kulso/549334) – Trenčiansky kraj · **81**
+- [Účtovník/čka](https://haszno.com/hu/allasok/kulso/549129) – Prešovský kraj · **81**
 
 ## Pro Diagnostic Group, a.s. (2)
 
@@ -2725,6 +2767,12 @@ Haszno Score: **81**/100
 
 - [Zvárač/ka kovov TIG](https://haszno.com/hu/allasok/kulso/609032) – Vlárska, Trnava · **82**
 - [Zvárač kovov - MAG 135 , M/Ž](https://haszno.com/hu/allasok/kulso/582100) – Mikovíniho, Trnava · **79**
+
+## REVYO Group, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Čašník/Čašníčka + Brigády pre študentov počas školského roka](https://haszno.com/hu/allasok/kulso/747998) – Sama Chalupku, Michalovce · **69**
 
 ## REWA-TECH, s.r.o. (2)
 
@@ -5660,19 +5708,19 @@ Haszno Score: **77**/100
 
 ## Vertiv Slovakia, a. s. (11)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Zvárač/spájkovač (m/ž)](https://haszno.com/hu/allasok/kulso/584449) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **71**
-- [AME Technical Capacity Specialist](https://haszno.com/hu/allasok/kulso/576402) – Piešťanská 1202/44, Nové Mesto nad Váhom · **73**
-- [Technický pracovník](https://haszno.com/hu/allasok/kulso/574657) – Piešťanská 1202, Nové Mesto nad Váhom · **69**
-- [Majster výroby (m/ž)](https://haszno.com/hu/allasok/kulso/566262) – Nové Mesto nad Váhom · **74**
-- [Testerista s elektro vyhláškou (m/ž) - Nástupný bonus 3 000 Eur](https://haszno.com/hu/allasok/kulso/566259) – Trenčiansky kraj · **74**
-- [Majster výroby s vyhláškou §23 (m/ž)](https://haszno.com/hu/allasok/kulso/566258) – Trenčiansky kraj · **74**
-- [Kontrolór kvality (m/ž)](https://haszno.com/hu/allasok/kulso/566256) – Nové Mesto nad Váhom · **72**
-- [Montážny zámočník (m/ž)](https://haszno.com/hu/allasok/kulso/566230) – Piešťanská 1202, Nové Mesto nad Váhom · **72**
-- [Kontrolór tesnosti (m/ž)](https://haszno.com/hu/allasok/kulso/566229) – Nové Mesto nad Váhom · **72**
-- [Skladník - balič (m/ž)](https://haszno.com/hu/allasok/kulso/566183) – Nové Mesto nad Váhom · **72**
-- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/566180) – Nové Mesto nad Váhom · **72**
+- [Zvárač/spájkovač (m/ž)](https://haszno.com/hu/allasok/kulso/584449) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **73**
+- [AME Technical Capacity Specialist](https://haszno.com/hu/allasok/kulso/576402) – Piešťanská 1202/44, Nové Mesto nad Váhom · **75**
+- [Technický pracovník](https://haszno.com/hu/allasok/kulso/574657) – Piešťanská 1202, Nové Mesto nad Váhom · **71**
+- [Majster výroby (m/ž)](https://haszno.com/hu/allasok/kulso/566262) – Nové Mesto nad Váhom · **76**
+- [Testerista s elektro vyhláškou (m/ž) - Nástupný bonus 3 000 Eur](https://haszno.com/hu/allasok/kulso/566259) – Trenčiansky kraj · **76**
+- [Majster výroby s vyhláškou §23 (m/ž)](https://haszno.com/hu/allasok/kulso/566258) – Trenčiansky kraj · **76**
+- [Kontrolór kvality (m/ž)](https://haszno.com/hu/allasok/kulso/566256) – Nové Mesto nad Váhom · **74**
+- [Montážny zámočník (m/ž)](https://haszno.com/hu/allasok/kulso/566230) – Piešťanská 1202, Nové Mesto nad Váhom · **74**
+- [Kontrolór tesnosti (m/ž)](https://haszno.com/hu/allasok/kulso/566229) – Nové Mesto nad Váhom · **74**
+- [Skladník - balič (m/ž)](https://haszno.com/hu/allasok/kulso/566183) – Nové Mesto nad Váhom · **74**
+- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/566180) – Nové Mesto nad Váhom · **74**
 
 ## Verve Facility Services, s.r.o. (1)
 
@@ -6271,6 +6319,12 @@ Haszno Score: **77**/100
 
 - [Stavbyvedúci (m/ž)](https://haszno.com/hu/allasok/kulso/566422) – Bratislava · **75**
 - [Senior Stavbyvedúci (m/ž)](https://haszno.com/hu/allasok/kulso/557623) – Bratislavský kraj · **78**
+
+## Yucatan Transport s. r. o. (1)
+
+Haszno Score: **63**/100
+
+- [Obchodník/ Špeditér pre medzinárodnú dopravu](https://haszno.com/hu/allasok/kulso/747904) – Hurbanova 248/2, Trebišov · **63**
 
 ## YURA Corporation Slovakia, s. r. o. (1)
 

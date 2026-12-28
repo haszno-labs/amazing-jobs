@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,525 open jobs · 2,093 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+4,542 open jobs · 2,101 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,6 +28,12 @@ Haszno Score: **79**/100
 
 - [Obchodný zástupca – logistika](https://haszno.com/hu/allasok/kulso/545791) – Košice · **79**
 - [Obchodný zástupca – logistika](https://haszno.com/hu/allasok/kulso/545057) – Liptovský Mikuláš · **79**
+
+## 3BROS Investments, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Junior finančný kontrolór / Junior finančná kontrolórka](https://haszno.com/hu/allasok/kulso/747899) – Bratislava · **77**
 
 ## 3H MOBIL s.r.o. (1)
 
@@ -147,6 +153,12 @@ Haszno Score: **72**/100
 
 - [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/581839) – Banská Bystrica · **72**
 
+## ACCONTI PLUS s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Junior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/747997) – Zlaté Moravce · **71**
+
 ## ACI-AUTO COMPONENTS INTERNATIONAL, s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -225,6 +237,12 @@ Haszno Score: **69**/100
 Haszno Score: **69**/100
 
 - [Automechanik/Automechanička – servis a opravy vozidiel](https://haszno.com/hu/allasok/kulso/566288) – Malacky · **69**
+
+## ADROSI, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Čašníčka - kaviareň ZMYSLY - Námestie Skalica](https://haszno.com/hu/allasok/kulso/747992) – Námestie slobody 14, Skalica · **69**
 
 ## Aduco, s. r. o. (3)
 
@@ -688,10 +706,12 @@ Haszno Score: **74**/100
 
 - [Robotník do výroby – stáčanie, manipulácia s čistiacimi prostriedkami(Trnava)](https://haszno.com/hu/allasok/kulso/576412) – Trnava · **74**
 
-## ANJ Nutrition Group s. r. o. (6)
+## ANJ Nutrition Group s. r. o. (8)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Hľadáme zanieteného obchodného zástupcu/zástupkyňu pre FMCG odvetvie - Severné Slovensko](https://haszno.com/hu/allasok/kulso/747990) – Žilinský kraj · **76**
+- [Šaľa - Hľadáme šikovného údržbára/ku a elektrikára/ku potravinárskej výroby - Pracujte v dynamickej a modernizovanej fabrike!](https://haszno.com/hu/allasok/kulso/747989) – Šaľa · **76**
 - [Hľadáme strojníka/čku na obsluhu baliacich strojov a technológií v potravinárskej výrobe – Šaľa. Pozícia pre novo otváranú linku na proteinove tycinky](https://haszno.com/hu/allasok/kulso/633382) – Diakovská, Šaľa · **76**
 - [Hľadáme skúseného manažéra / ku pre potravinársku výrobu](https://haszno.com/hu/allasok/kulso/633380) – Šaľa · **74**
 - [Šaľa - Pracovník/čka skladu s kariérnym rastom a skvelými benefitmi – pridajte sa k našej dynamickej spoločnosti ešte dnes!](https://haszno.com/hu/allasok/kulso/633379) – Šaľa · **76**
@@ -4305,6 +4325,12 @@ Haszno Score: **69**/100
 - [Lekár/ka - klinický imunológ a alergológ - Poliklinika Famivel Bezručova](https://haszno.com/hu/allasok/kulso/576414) – Bezručova, Bratislava · **69**
 - [Manažér medicínskeho centra - Klinika Famivel Bezručova](https://haszno.com/hu/allasok/kulso/555886) – Bezručova 5, Bratislava · **69**
 
+## FAnn-parfumérie, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Predavač/ka - poradca/kyňa (Púchov - 1/2 úväzok)](https://haszno.com/hu/allasok/kulso/747900) – Púchov · **79**
+
 ## FARGUELL Nitra s.r.o. (2)
 
 Haszno Score: **81**/100
@@ -5078,11 +5104,11 @@ Haszno Score: **67**/100
 
 ## Grand Hotel Permon, s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Čašník/ Servírka, vedúci smeny reštaurácia](https://haszno.com/hu/allasok/kulso/576370) – Grand hotel Permon, Pribylina-Podbanské · **77**
-- [Čašník / Čašníčka](https://haszno.com/hu/allasok/kulso/576367) – Hotel Pieris, Podbanské, Pribylina · **77**
-- [Samostatný kuchár/ kuchárka](https://haszno.com/hu/allasok/kulso/554650) – Hotel Pieris, Podbanské, Pribylina · **80**
+- [Samostatný kuchár/ kuchárka](https://haszno.com/hu/allasok/kulso/747993) – Hotel Pieris, Podbanské, Pribylina · **86**
+- [Čašník/ Servírka, vedúci smeny reštaurácia](https://haszno.com/hu/allasok/kulso/576370) – Grand hotel Permon, Pribylina-Podbanské · **81**
+- [Čašník / Čašníčka](https://haszno.com/hu/allasok/kulso/576367) – Hotel Pieris, Podbanské, Pribylina · **81**
 
 ## Grant Thornton Slovensko (1)
 
@@ -5543,11 +5569,12 @@ Haszno Score: **64**/100
 
 - [Čašník/Čašníčka s možnosťou ubytovania](https://haszno.com/hu/allasok/kulso/590361) – Karpatský dvor Hotel, Námestie sv. Kataríny, Lozorno · **64**
 
-## Hotel Bankov, a. s. (1)
+## Hotel Bankov, a. s. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **79**/100
 
-- [Raňajkový čašník](https://haszno.com/hu/allasok/kulso/588369) – Dolný Bankov, Sever · **74**
+- [Kuchár / Kuchárka](https://haszno.com/hu/allasok/kulso/747991) – Hotel Bankov Košice\*\*\*\*, Sever · **80**
+- [Raňajkový čašník](https://haszno.com/hu/allasok/kulso/588369) – Dolný Bankov, Sever · **77**
 
 ## HOTEL CROCUS ŠTRBSKÉ PLESO, a.s. (1)
 
@@ -7361,6 +7388,12 @@ Haszno Score: **66**/100
 
 - [Farmaceut/ka v modernej lekárni (Stará Ľubovňa)](https://haszno.com/hu/allasok/kulso/585759) – Letná 6, Stará Ľubovňa · **66**
 
+## Lilarium služby s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Čašník/čašníčka](https://haszno.com/hu/allasok/kulso/747988) – Predmier · **69**
+
 ## LIND MOBLER SLOVAKIA, s.r.o. (3)
 
 Haszno Score: **77**/100
@@ -8319,33 +8352,3 @@ Haszno Score: **76**/100
 - [Chceš pracovať vo finančnom svete? Si obchodník? Staň sa maklérom na kapitálovom trhu!](https://haszno.com/hu/allasok/kulso/710077) – Krasovského 13, Petržalka · **76**
 - [Telefonista - Call centrum !](https://haszno.com/hu/allasok/kulso/683036) – Krasovského 13, Petržalka · **76**
 - [Prijímame nových ambicióznych obchodníkov na obchodné oddelenie!](https://haszno.com/hu/allasok/kulso/651142) – Krasovského 13, Petržalka · **76**
-
-## MERKURY SHOP s.r.o. (25)
-
-Haszno Score: **79**/100
-
-- [Pokladník/Pokladníčka - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/581997) – Komárno · **79**
-- [Sklad nábytku - Merkury Market Nové Zámky](https://haszno.com/hu/allasok/kulso/579344) – Nové Zámky · **77**
-- [Pokladník/Pokladníčka - Merkury Market Trnava](https://haszno.com/hu/allasok/kulso/579318) – Trnava · **79**
-- [Pokladník/Pokladníčka - Merkury Market Košice](https://haszno.com/hu/allasok/kulso/579266) – Košice · **79**
-- [Predajca/Predajkyňa - Merkury Market Košice](https://haszno.com/hu/allasok/kulso/576883) – Košice · **77**
-- [Predajca/Predajkyňa - Merkury Market Nitra](https://haszno.com/hu/allasok/kulso/576846) – Nitra · **77**
-- [Predajca/Predajkyňa - Merkury Market Bratislava (Devínska Nová Ves)](https://haszno.com/hu/allasok/kulso/576422) – Bratislava · **77**
-- [Predajca/Predajkyňa - Merkury Market Banská Bystrica](https://haszno.com/hu/allasok/kulso/576419) – Banská Bystrica · **77**
-- [Predajca/Predajkyňa - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/576417) – Komárno · **77**
-- [Hlavný sklad - Merkury Market Bratislava (Rožňavská)](https://haszno.com/hu/allasok/kulso/576337) – Bratislava · **77**
-- [Predajca/Predajkyňa - Merkury Market Lučenec](https://haszno.com/hu/allasok/kulso/575770) – Lučenec · **77**
-- [Pokladník/Pokladníčka - Merkury Market Zvolen](https://haszno.com/hu/allasok/kulso/574903) – Zvolen · **79**
-- [Hlavný sklad - Merkury Market Nitra](https://haszno.com/hu/allasok/kulso/574896) – Nitra · **77**
-- [Pokladník/Pokladníčka - Merkury Market Bratislava (Devínska Nová Ves)](https://haszno.com/hu/allasok/kulso/574541) – Bratislava · **82**
-- [Hlavný sklad - Merkury Market Komárno](https://haszno.com/hu/allasok/kulso/567118) – Komárno · **80**
-- [Predajca/Predajkyňa - Merkury Market Bratislava (Rožňavská)](https://haszno.com/hu/allasok/kulso/567117) – Bratislava · **80**
-- [Predajca/predajkyňa - Merkury Market Zvolen](https://haszno.com/hu/allasok/kulso/567109) – Zvolen · **80**
-- [Hlavný sklad - Merkury Market Prešov](https://haszno.com/hu/allasok/kulso/567017) – Prešov · **80**
-- [Pokladník/Pokladníčka - Merkury Market Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/566489) – Liptovský Mikuláš · **82**
-- [Hlavný sklad - Merkury Market Dunajská Streda](https://haszno.com/hu/allasok/kulso/564301) – Dunajská Streda · **80**
-- [Predajca/Predajkyňa - Merkury Market Liptovský Mikuláš](https://haszno.com/hu/allasok/kulso/556341) – Liptovský Mikuláš · **80**
-- [Predajca/Predajkyňa - Merkury Market Trnava](https://haszno.com/hu/allasok/kulso/556340) – Trnava · **80**
-- [Predajca/Predajkyňa - Merkury Market Levice](https://haszno.com/hu/allasok/kulso/552263) – Levice · **80**
-- [Hlavný sklad - Merkury Market Trnava](https://haszno.com/hu/allasok/kulso/550092) – Trnava · **80**
-- [Predajca/Predajkyňa - Merkury Market Prešov](https://haszno.com/hu/allasok/kulso/549722) – Prešov · **80**

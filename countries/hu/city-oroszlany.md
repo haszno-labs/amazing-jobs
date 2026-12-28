@@ -1,6 +1,6 @@
 # Oroszlány · Hungary – Magyarország
 
-17 open jobs · 6 companies · Haszno Score 88/100
+17 open jobs · 6 companies · Haszno Score 87/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,9 +25,9 @@ Haszno Score: **82**/100
 
 ## Tabak Team Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Dohánybolti eladó - Oroszlány](https://haszno.com/hu/allasok/kulso/497709) – Oroszlány · **78**
+- [Dohánybolti eladó - Oroszlány](https://haszno.com/hu/allasok/kulso/497709) – Oroszlány · **73**
 
 ## Veolia (10)
 

@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-462 open jobs · 270 companies · Haszno Score 73/100
+463 open jobs · 271 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1208,14 +1208,14 @@ Haszno Score: **77**/100
 
 ## Persona Grata HR s.r.o. (6)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/609051) – Žilinský kraj · **82**
-- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/609048) – Banskobystrický kraj · **82**
-- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/609047) – Prešovský kraj · **82**
-- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/592169) – Banskobystrický kraj · **75**
-- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/592165) – Žilinský kraj · **75**
-- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/592164) – Prešovský kraj · **75**
+- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/747985) – Prešovský kraj · **86**
+- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/747984) – Banskobystrický kraj · **86**
+- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/747983) – Žilinský kraj · **86**
+- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/592169) – Banskobystrický kraj · **77**
+- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/592165) – Žilinský kraj · **77**
+- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/592164) – Prešovský kraj · **77**
 
 ## Phoenix Services Slovensko s.r.o. (1)
 
@@ -1290,9 +1290,9 @@ Haszno Score: **77**/100
 
 ## Proveon Slovakia s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **84**/100
 
-- [Operátor/ka zákaznickej linky Vodafone - predaj a starostlivosť](https://haszno.com/hu/allasok/kulso/547120) – Štúrova, Košice · **77**
+- [Operátor/ka zákaznickej linky Vodafone - predaj a starostlivosť](https://haszno.com/hu/allasok/kulso/747995) – Štúrova, Košice · **84**
 
 ## PSS SVIDNÍK, a.s. (1)
 
@@ -1376,6 +1376,12 @@ Haszno Score: **68**/100
 Haszno Score: **69**/100
 
 - [Hľadáme operátorov výroby a strojníkov](https://haszno.com/hu/allasok/kulso/588028) – Prešov · **69**
+
+## REQUIRO, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Continuous Improvement Specialist](https://haszno.com/hu/allasok/kulso/747986) – Okres Žiar nad Hronom · **69**
 
 ## Reštaurácia Očová s.r.o. (1)
 

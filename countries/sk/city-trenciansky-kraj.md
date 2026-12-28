@@ -1,6 +1,6 @@
 # Trenčiansky kraj · Slovakia – Szlovákia
 
-92 open jobs · 50 companies · Haszno Score 71/100
+92 open jobs · 50 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -225,9 +225,9 @@ Haszno Score: **77**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Vedúci výrobného tímu (m/ž)](https://haszno.com/hu/allasok/kulso/549334) – Trenčiansky kraj · **79**
+- [Vedúci výrobného tímu (m/ž)](https://haszno.com/hu/allasok/kulso/549334) – Trenčiansky kraj · **81**
 
 ## REAL - K, s.r.o. (1)
 
@@ -323,10 +323,10 @@ Haszno Score: **77**/100
 
 ## Vertiv Slovakia, a. s. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Testerista s elektro vyhláškou (m/ž) - Nástupný bonus 3 000 Eur](https://haszno.com/hu/allasok/kulso/566259) – Trenčiansky kraj · **74**
-- [Majster výroby s vyhláškou §23 (m/ž)](https://haszno.com/hu/allasok/kulso/566258) – Trenčiansky kraj · **74**
+- [Testerista s elektro vyhláškou (m/ž) - Nástupný bonus 3 000 Eur](https://haszno.com/hu/allasok/kulso/566259) – Trenčiansky kraj · **76**
+- [Majster výroby s vyhláškou §23 (m/ž)](https://haszno.com/hu/allasok/kulso/566258) – Trenčiansky kraj · **76**
 
 ## Výťahy H&amp;M lifts s. r. o. (1)
 

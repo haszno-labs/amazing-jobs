@@ -1,6 +1,6 @@
 # Michalovce · Slovakia – Szlovákia
 
-39 open jobs · 29 companies · Haszno Score 73/100
+40 open jobs · 30 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -103,6 +103,12 @@ Haszno Score: **70**/100
 
 - [Operations Manager (m/ž)](https://haszno.com/hu/allasok/kulso/582177) – Michalovce, Michalovce · **69**
 - [Planning Manager (m/ž) – medzinárodná špedícia, Michalovce](https://haszno.com/hu/allasok/kulso/579213) – Štefana Tučeka, Michalovce · **71**
+
+## REVYO Group, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Čašník/Čašníčka + Brigády pre študentov počas školského roka](https://haszno.com/hu/allasok/kulso/747998) – Sama Chalupku, Michalovce · **69**
 
 ## SLADOVŇA, a.s. Michalovce (1)
 

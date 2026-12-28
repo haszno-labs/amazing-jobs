@@ -313,9 +313,9 @@ Haszno Score: **75**/100
 
 ## Persona Grata HR s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Embedded Software Team Lead – vedúci/vedúca tímu vývoja softvéru](https://haszno.com/hu/allasok/kulso/609042) – Ružinov · **82**
+- [Embedded Software Team Lead – vedúci/vedúca tímu vývoja softvéru](https://haszno.com/hu/allasok/kulso/609042) – Ružinov · **84**
 
 ## PROFIMED s.r.o. (1)
 

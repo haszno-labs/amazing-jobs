@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,688 open jobs · 710 companies · Haszno Score 74/100 · 🆕 64 new in 24 h
+1,687 open jobs · 710 companies · Haszno Score 74/100 · 🆕 63 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (64)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (63)
 
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/746858) – Deloitte – Denver, CO · **78** · 🆕
 - [AI Reimagination Engineer](https://haszno.com/hu/allasok/kulso/745507) – Micron Technology – Boise, ID · **77** · 🆕
@@ -46,7 +46,7 @@
 - [Management Associate (m/w/d)](https://haszno.com/hu/allasok/kulso/738167) – Dr. Borsche GmbH – Hagen · **79** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738334) – Mindrift – Antigua and Barbuda · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738335) – Mindrift – Jamaica · **77** · 🆕
-- … 24 more, marked 🆕 in the company list (all parts)
+- … 23 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -848,7 +848,7 @@ Haszno Score: **88**/100
 
 - [Security Engineer, Penetration Testing (Europe)](https://haszno.com/hu/allasok/kulso/597154) – Remote, Europe · **88**
 
-## Canonical (5)
+## Canonical (4)
 
 Haszno Score: **82**/100
 
@@ -856,7 +856,6 @@ Haszno Score: **82**/100
 - [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://haszno.com/hu/allasok/kulso/510875) – Home based - Worldwide · remote · **92**
 - [Golang Engineering Manager, Commercial Systems](https://haszno.com/hu/allasok/kulso/509141) – Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Bur · **73**
 - [Senior Site Reliability Engineer - Public Cloud](https://haszno.com/hu/allasok/kulso/415612) – Home Based - Americas; Home based - EMEA · remote · **89**
-- [Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://haszno.com/hu/allasok/kulso/44053) – Home based - Worldwide · remote · **79**
 
 ## capco (9)
 
@@ -2416,7 +2415,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **74**/100
 
-- [Software Engineer III-Gen AI/RAG/Python](https://haszno.com/hu/allasok/kulso/719252) – Jersey City, NJ · **76** · 🆕
+- [Software Engineer III-Gen AI/RAG/Python](https://haszno.com/hu/allasok/kulso/719252) – Jersey City, NJ · **76**
 - [Lead Machine Learning Engineer - Generative AI and Agent Platforms](https://haszno.com/hu/allasok/kulso/605754) – Jersey City, NJ · **71**
 
 ## JustMarkets (9)

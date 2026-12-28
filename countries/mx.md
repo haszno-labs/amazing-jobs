@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-149 open jobs · 98 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+149 open jobs · 98 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Welo Global – Mexico · **80** · 🆕
 - [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Pactiv Evergreen – Mexico · **70** · 🆕
@@ -13,7 +13,6 @@
 - [Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/737375) – Dropbox – Mexico · remote · **80** · 🆕
 - [Account Manager (Remote - Mexico)](https://haszno.com/hu/allasok/kulso/737376) – Housecall Pro – Mexico · remote · **76** · 🆕
 - [VIP Customer Support Specialist - Spanish and English](https://haszno.com/hu/allasok/kulso/738445) – IT SCOUT – Mexico · **73** · 🆕
-- [Business Analyst (Mexico Based) - Global Services Company](https://haszno.com/hu/allasok/kulso/737410) – Truelogic – Mexico · remote · **80** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -557,7 +556,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **81**/100
 
-- [Business Analyst (Mexico Based) - Global Services Company](https://haszno.com/hu/allasok/kulso/737410) – Mexico · remote · **80** · 🆕
+- [Business Analyst (Mexico Based) - Global Services Company](https://haszno.com/hu/allasok/kulso/737410) – Mexico · remote · **80**
 - [Senior Design Systems Designer - Advertising](https://haszno.com/hu/allasok/kulso/684036) – Mexico · remote · **82**
 - [Senior Production Designer - Advertising](https://haszno.com/hu/allasok/kulso/684035) – Mexico · remote · **80**
 

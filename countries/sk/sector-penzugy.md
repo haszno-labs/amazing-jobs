@@ -643,9 +643,9 @@ Haszno Score: **80**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Finance manager m/ž](https://haszno.com/hu/allasok/kulso/594786) – Bratislavský kraj · **73**
+- [Finance manager m/ž](https://haszno.com/hu/allasok/kulso/594786) – Bratislavský kraj · **75**
 
 ## PwC (3)
 
@@ -884,10 +884,10 @@ Haszno Score: **71**/100
 
 ## Vertiv Slovakia, a. s. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/587932) – Piešťanská 1202/44, Nové Mesto nad Váhom · **75**
-- [Cost Accountant](https://haszno.com/hu/allasok/kulso/585831) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **77**
+- [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/587932) – Piešťanská 1202/44, Nové Mesto nad Váhom · **77**
+- [Cost Accountant](https://haszno.com/hu/allasok/kulso/585831) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **79**
 
 ## Volvo Car Slovakia s. r. o. (1)
 

@@ -1,6 +1,6 @@
 # Trnavský kraj · Slovakia – Szlovákia
 
-73 open jobs · 60 companies · Haszno Score 73/100
+72 open jobs · 59 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -277,9 +277,9 @@ Haszno Score: **77**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Head of Enterprise Applications CEE (IFS) (m/f)](https://haszno.com/hu/allasok/kulso/575219) – Trnavský kraj, Trnava region · **81**
+- [Head of Enterprise Applications CEE (IFS) (m/f)](https://haszno.com/hu/allasok/kulso/575219) – Trnavský kraj, Trnava region · **83**
 
 ## Railtrans International, a.s. (1)
 
@@ -370,9 +370,3 @@ Haszno Score: **67**/100
 Haszno Score: **65**/100
 
 - [Vodič/ka nákladnej prepravy 6 dní práca / 6 dní voľno](https://haszno.com/hu/allasok/kulso/576788) – Trnavský kraj · **65**
-
-## Z - TRADE SK s. r. o. (1)
-
-Haszno Score: **69**/100
-
-- [Obchodní zástupce (m/ž) pro Nitranský, Banskobystrický, Trnavský kraj](https://haszno.com/hu/allasok/kulso/608938) – Banskobystrický kraj, Trnavský kraj, Nitranský kraj · **69**

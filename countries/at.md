@@ -1,11 +1,14 @@
 # Austria – Ausztria
 
-345 open jobs · 50 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+348 open jobs · 50 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Pflichtpraktikant\:in Arbeitsfähigkeit &amp; Gesundheit](https://haszno.com/hu/allasok/kulso/747920) – ÖBB – Austria · **76** · 🆕
+- [Werkstudent\:in Central Support (19,25 Stunden/Woche)](https://haszno.com/hu/allasok/kulso/747917) – ÖBB – Austria · **76** · 🆕
+- [Studentische Aushilfe - Legal Servus Media](https://haszno.com/hu/allasok/kulso/747918) – Red Bull GmbH – Austria · **84** · 🆕
 - [Senior Solution Engineer – Simulation and 3D, Europe](https://haszno.com/hu/allasok/kulso/738494) – Blackshark.ai – Austria · **73** · 🆕
 
 ## A1 Telekom Austria (11)
@@ -277,46 +280,48 @@ Haszno Score: **71**/100
 
 - [AI Engineer (Agentic AI)](https://haszno.com/hu/allasok/kulso/658702) – Vienna, VA · **71**
 
-## ÖBB (36)
+## ÖBB (38)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Werkstudent\:in Customer Experience – mit Schwerpunkt…](https://haszno.com/hu/allasok/kulso/708869) – Austria · **69**
-- [Projektleiter\:in DSTW und BFS-Vorhaben](https://haszno.com/hu/allasok/kulso/687821) – Austria · **74**
-- [Senior Immobilienanalyst\:in für Datenmanagement &amp;…](https://haszno.com/hu/allasok/kulso/686454) – Austria · **74**
-- [HR-Business Partner\:innen Support (Teilzeit 30h)](https://haszno.com/hu/allasok/kulso/683097) – Austria · **74**
-- [Pflichtpraktikant\:in Engineering im IT-Bereich (3 Monate)](https://haszno.com/hu/allasok/kulso/683087) – Austria · **74**
-- [Praktikant\:innen Raummanagement und Office Guidelines](https://haszno.com/hu/allasok/kulso/683085) – Austria · **74**
-- [Bautechnische\:r Zeichner\:in (befristet bis 30.12.2028)](https://haszno.com/hu/allasok/kulso/683084) – Austria · **74**
-- [Service Owner\:in Fahrplansysteme](https://haszno.com/hu/allasok/kulso/683083) – Austria · **74**
-- [Pflichtpraktikant\:in Engineering im IT-Bereich (1 Monat)](https://haszno.com/hu/allasok/kulso/680713) – Austria · **74**
-- [Servicefacharbeiter\:innen Leit- und Sicherungstechnik…](https://haszno.com/hu/allasok/kulso/622124) – Austria · **69**
-- [Oberleitungsmonteur\:in](https://haszno.com/hu/allasok/kulso/622095) – Austria · **69**
-- [HTL Techniker\:in - Telematik](https://haszno.com/hu/allasok/kulso/622052) – Austria · **69**
-- [Zugvorbereiter\:in Quereinstieg, Oberösterreich (Voll- und…](https://haszno.com/hu/allasok/kulso/618933) – Austria · **69**
-- [Spezialist\:in Schienenfahrzeugtechnik mit Schwerpunkt ETCS](https://haszno.com/hu/allasok/kulso/617786) – Austria · **69**
-- [Buslenker\:in, Knittelfeld (Vollzeit)](https://haszno.com/hu/allasok/kulso/617534) – Austria · **69**
-- [Mitarbeiter\:in im Zugbegleitdienst Quereinstieg, Steiermark…](https://haszno.com/hu/allasok/kulso/617480) – Austria · **69**
-- [Mitarbeiter\:in Fahrradverladung](https://haszno.com/hu/allasok/kulso/617406) – Austria · **69**
-- [Montagemitarbeiter\:in für Leit- und Sicherungstechnik…](https://haszno.com/hu/allasok/kulso/617398) – Austria · **69**
-- [Product Owner BI &amp; Analytics (m/w/x)](https://haszno.com/hu/allasok/kulso/617391) – Austria · **71**
-- [Mitarbeiter\:in im Zugbegleitdienst Quereinstieg, Kärnten…](https://haszno.com/hu/allasok/kulso/617291) – Austria · **69**
-- [Techniker\:in mit Schwerpunkt Baustellenkoordination - MIKO](https://haszno.com/hu/allasok/kulso/611144) – Austria · **74**
-- [Regionale\:r Bauherrenvertreter\:in](https://haszno.com/hu/allasok/kulso/557591) – Austria · **69**
-- [Pflichtpraktikant\:innen im Bereich…](https://haszno.com/hu/allasok/kulso/557590) – Austria · **69**
-- [Praktikant\:innen im Bereich Energietechnik](https://haszno.com/hu/allasok/kulso/557581) – Austria · **69**
-- [Mitarbeiter\:in Projektleitung/Spezialist\:in- ÖBB Energie](https://haszno.com/hu/allasok/kulso/557342) – Austria · **69**
-- [Jurist\:in mit Schwerpunkt Immobilienrecht](https://haszno.com/hu/allasok/kulso/555521) – Austria · **72**
-- [Expert\:in Internationale Transportsteuerung](https://haszno.com/hu/allasok/kulso/554902) – Austria · **72**
-- [Fachliche\:r Lead Jobarchitektur &amp; Vergütung](https://haszno.com/hu/allasok/kulso/554893) – Austria · **72**
-- [Senior Spezialist\:in technisches Kund\:innenmanagement inkl.…](https://haszno.com/hu/allasok/kulso/552611) – Austria · **72**
-- [Erfahrene\:r Liegenschafts- und Objektmanager\:in](https://haszno.com/hu/allasok/kulso/545893) – Austria · **72**
-- [Ausbilder\:in für den Lehrberuf Beruf Elektrotechnik -…](https://haszno.com/hu/allasok/kulso/545892) – Austria · **72**
-- [Gebäude-, Liegenschafts- und Bahnhofsbetreuer\:in vor Ort](https://haszno.com/hu/allasok/kulso/543782) – Austria · **72**
-- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543775) – Austria · **72**
-- [Referent\:in für bahntechnische Steuerungsgremien](https://haszno.com/hu/allasok/kulso/543583) – Austria · **72**
-- [Servicetechniker\:in betriebliche Telefonie](https://haszno.com/hu/allasok/kulso/543024) – Austria · **72**
-- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543018) – Austria · **72**
+- [Pflichtpraktikant\:in Arbeitsfähigkeit &amp; Gesundheit](https://haszno.com/hu/allasok/kulso/747920) – Austria · **76** · 🆕
+- [Werkstudent\:in Central Support (19,25 Stunden/Woche)](https://haszno.com/hu/allasok/kulso/747917) – Austria · **76** · 🆕
+- [Werkstudent\:in Customer Experience – mit Schwerpunkt…](https://haszno.com/hu/allasok/kulso/708869) – Austria · **71**
+- [Projektleiter\:in DSTW und BFS-Vorhaben](https://haszno.com/hu/allasok/kulso/687821) – Austria · **76**
+- [Senior Immobilienanalyst\:in für Datenmanagement &amp;…](https://haszno.com/hu/allasok/kulso/686454) – Austria · **76**
+- [HR-Business Partner\:innen Support (Teilzeit 30h)](https://haszno.com/hu/allasok/kulso/683097) – Austria · **76**
+- [Pflichtpraktikant\:in Engineering im IT-Bereich (3 Monate)](https://haszno.com/hu/allasok/kulso/683087) – Austria · **76**
+- [Praktikant\:innen Raummanagement und Office Guidelines](https://haszno.com/hu/allasok/kulso/683085) – Austria · **76**
+- [Bautechnische\:r Zeichner\:in (befristet bis 30.12.2028)](https://haszno.com/hu/allasok/kulso/683084) – Austria · **76**
+- [Service Owner\:in Fahrplansysteme](https://haszno.com/hu/allasok/kulso/683083) – Austria · **76**
+- [Pflichtpraktikant\:in Engineering im IT-Bereich (1 Monat)](https://haszno.com/hu/allasok/kulso/680713) – Austria · **76**
+- [Servicefacharbeiter\:innen Leit- und Sicherungstechnik…](https://haszno.com/hu/allasok/kulso/622124) – Austria · **71**
+- [Oberleitungsmonteur\:in](https://haszno.com/hu/allasok/kulso/622095) – Austria · **71**
+- [HTL Techniker\:in - Telematik](https://haszno.com/hu/allasok/kulso/622052) – Austria · **71**
+- [Zugvorbereiter\:in Quereinstieg, Oberösterreich (Voll- und…](https://haszno.com/hu/allasok/kulso/618933) – Austria · **71**
+- [Spezialist\:in Schienenfahrzeugtechnik mit Schwerpunkt ETCS](https://haszno.com/hu/allasok/kulso/617786) – Austria · **71**
+- [Buslenker\:in, Knittelfeld (Vollzeit)](https://haszno.com/hu/allasok/kulso/617534) – Austria · **71**
+- [Mitarbeiter\:in im Zugbegleitdienst Quereinstieg, Steiermark…](https://haszno.com/hu/allasok/kulso/617480) – Austria · **71**
+- [Mitarbeiter\:in Fahrradverladung](https://haszno.com/hu/allasok/kulso/617406) – Austria · **71**
+- [Montagemitarbeiter\:in für Leit- und Sicherungstechnik…](https://haszno.com/hu/allasok/kulso/617398) – Austria · **71**
+- [Product Owner BI &amp; Analytics (m/w/x)](https://haszno.com/hu/allasok/kulso/617391) – Austria · **73**
+- [Mitarbeiter\:in im Zugbegleitdienst Quereinstieg, Kärnten…](https://haszno.com/hu/allasok/kulso/617291) – Austria · **71**
+- [Techniker\:in mit Schwerpunkt Baustellenkoordination - MIKO](https://haszno.com/hu/allasok/kulso/611144) – Austria · **76**
+- [Regionale\:r Bauherrenvertreter\:in](https://haszno.com/hu/allasok/kulso/557591) – Austria · **71**
+- [Pflichtpraktikant\:innen im Bereich…](https://haszno.com/hu/allasok/kulso/557590) – Austria · **71**
+- [Praktikant\:innen im Bereich Energietechnik](https://haszno.com/hu/allasok/kulso/557581) – Austria · **71**
+- [Mitarbeiter\:in Projektleitung/Spezialist\:in- ÖBB Energie](https://haszno.com/hu/allasok/kulso/557342) – Austria · **71**
+- [Jurist\:in mit Schwerpunkt Immobilienrecht](https://haszno.com/hu/allasok/kulso/555521) – Austria · **74**
+- [Expert\:in Internationale Transportsteuerung](https://haszno.com/hu/allasok/kulso/554902) – Austria · **74**
+- [Fachliche\:r Lead Jobarchitektur &amp; Vergütung](https://haszno.com/hu/allasok/kulso/554893) – Austria · **74**
+- [Senior Spezialist\:in technisches Kund\:innenmanagement inkl.…](https://haszno.com/hu/allasok/kulso/552611) – Austria · **74**
+- [Erfahrene\:r Liegenschafts- und Objektmanager\:in](https://haszno.com/hu/allasok/kulso/545893) – Austria · **74**
+- [Ausbilder\:in für den Lehrberuf Beruf Elektrotechnik -…](https://haszno.com/hu/allasok/kulso/545892) – Austria · **74**
+- [Gebäude-, Liegenschafts- und Bahnhofsbetreuer\:in vor Ort](https://haszno.com/hu/allasok/kulso/543782) – Austria · **74**
+- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543775) – Austria · **74**
+- [Referent\:in für bahntechnische Steuerungsgremien](https://haszno.com/hu/allasok/kulso/543583) – Austria · **74**
+- [Servicetechniker\:in betriebliche Telefonie](https://haszno.com/hu/allasok/kulso/543024) – Austria · **74**
+- [Senior Mitarbeiter\:in internationales…](https://haszno.com/hu/allasok/kulso/543018) – Austria · **74**
 
 ## pi-jobs GmbH (8)
 
@@ -345,35 +350,36 @@ Haszno Score: **75**/100
 - [Práce v zámeckém hotelu v Rakousku – recepční, pomocný kuchař/ka, samostatný kuchař/ka](https://haszno.com/hu/allasok/kulso/581907) – Baden, Rakúsko · **77**
 - [MICE Sales &amp; Operations Manager / Koordinator (m/w/d)](https://haszno.com/hu/allasok/kulso/576288) – Baden, Österreich · **71**
 
-## Red Bull GmbH (25)
+## Red Bull GmbH (26)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
-- [Working Student Knowledge Management](https://haszno.com/hu/allasok/kulso/710112) – Austria · **82**
-- [Working Student Manufacturing](https://haszno.com/hu/allasok/kulso/710111) – Austria · **84**
-- [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Austria · **84**
-- [(Junior) Marketing Controller](https://haszno.com/hu/allasok/kulso/683086) – Austria · **84**
-- [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/645458) – Austria · **84**
-- [IT Security Manager – Global Infrastructure](https://haszno.com/hu/allasok/kulso/645448) – Austria · **86**
-- [Legal Counsel M&amp;A](https://haszno.com/hu/allasok/kulso/622010) – Austria · **74**
-- [Internship International Category](https://haszno.com/hu/allasok/kulso/619001) – Austria · **79**
-- [HR Data &amp; Planning Specialist](https://haszno.com/hu/allasok/kulso/618089) – Austria · **77**
-- [Logistics Sustainability Specialist](https://haszno.com/hu/allasok/kulso/616159) – Austria · **79**
-- [Shop Assistant - 30 Stunden](https://haszno.com/hu/allasok/kulso/614091) – Austria · **77**
-- [Legal Counsel Brand Enforcement Europe](https://haszno.com/hu/allasok/kulso/614090) – Austria · **79**
-- [Praktikum Kommunikation Red Bull Österreich](https://haszno.com/hu/allasok/kulso/612334) – Austria · **80**
-- [Raw Material and Trims Specialist - AlphaTauri](https://haszno.com/hu/allasok/kulso/612333) – Austria · **86**
-- [International Key Account Manager - Discount](https://haszno.com/hu/allasok/kulso/612227) – Austria · **84**
-- [Senior Talent Acquisition Operations Specialist](https://haszno.com/hu/allasok/kulso/612224) – Austria · **84**
-- [Automation Specialist- Team Rottensteiner](https://haszno.com/hu/allasok/kulso/612223) – Austria · **84**
-- [Team Lead Olfactometry &amp; Sensory](https://haszno.com/hu/allasok/kulso/556949) – Austria · **80**
-- [Internship International Off Premise Field Sales](https://haszno.com/hu/allasok/kulso/556946) – Austria · **82**
-- [Internship Portfolio Management Finance](https://haszno.com/hu/allasok/kulso/556285) – Austria · **82**
-- [On Premise Marketing Specialist](https://haszno.com/hu/allasok/kulso/556281) – Austria · **80**
-- [Internship Global Music Marketing](https://haszno.com/hu/allasok/kulso/556277) – Austria · **80**
-- [Legal Counsel HQ](https://haszno.com/hu/allasok/kulso/548294) – Austria · **80**
-- [Automation Technologist - Team Rottensteiner](https://haszno.com/hu/allasok/kulso/548290) – Austria · **82**
-- [Team Assistant - Global Motorsports](https://haszno.com/hu/allasok/kulso/543582) – Austria · **84**
+- [Studentische Aushilfe - Legal Servus Media](https://haszno.com/hu/allasok/kulso/747918) – Austria · **84** · 🆕
+- [Working Student Knowledge Management](https://haszno.com/hu/allasok/kulso/710112) – Austria · **84**
+- [Working Student Manufacturing](https://haszno.com/hu/allasok/kulso/710111) – Austria · **86**
+- [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Austria · **86**
+- [(Junior) Marketing Controller](https://haszno.com/hu/allasok/kulso/683086) – Austria · **86**
+- [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/645458) – Austria · **86**
+- [IT Security Manager – Global Infrastructure](https://haszno.com/hu/allasok/kulso/645448) – Austria · **88**
+- [Legal Counsel M&amp;A](https://haszno.com/hu/allasok/kulso/622010) – Austria · **76**
+- [Internship International Category](https://haszno.com/hu/allasok/kulso/619001) – Austria · **81**
+- [HR Data &amp; Planning Specialist](https://haszno.com/hu/allasok/kulso/618089) – Austria · **79**
+- [Logistics Sustainability Specialist](https://haszno.com/hu/allasok/kulso/616159) – Austria · **81**
+- [Shop Assistant - 30 Stunden](https://haszno.com/hu/allasok/kulso/614091) – Austria · **79**
+- [Legal Counsel Brand Enforcement Europe](https://haszno.com/hu/allasok/kulso/614090) – Austria · **81**
+- [Praktikum Kommunikation Red Bull Österreich](https://haszno.com/hu/allasok/kulso/612334) – Austria · **82**
+- [Raw Material and Trims Specialist - AlphaTauri](https://haszno.com/hu/allasok/kulso/612333) – Austria · **88**
+- [International Key Account Manager - Discount](https://haszno.com/hu/allasok/kulso/612227) – Austria · **86**
+- [Senior Talent Acquisition Operations Specialist](https://haszno.com/hu/allasok/kulso/612224) – Austria · **86**
+- [Automation Specialist- Team Rottensteiner](https://haszno.com/hu/allasok/kulso/612223) – Austria · **86**
+- [Team Lead Olfactometry &amp; Sensory](https://haszno.com/hu/allasok/kulso/556949) – Austria · **82**
+- [Internship International Off Premise Field Sales](https://haszno.com/hu/allasok/kulso/556946) – Austria · **84**
+- [Internship Portfolio Management Finance](https://haszno.com/hu/allasok/kulso/556285) – Austria · **84**
+- [On Premise Marketing Specialist](https://haszno.com/hu/allasok/kulso/556281) – Austria · **82**
+- [Internship Global Music Marketing](https://haszno.com/hu/allasok/kulso/556277) – Austria · **82**
+- [Legal Counsel HQ](https://haszno.com/hu/allasok/kulso/548294) – Austria · **82**
+- [Automation Technologist - Team Rottensteiner](https://haszno.com/hu/allasok/kulso/548290) – Austria · **84**
+- [Team Assistant - Global Motorsports](https://haszno.com/hu/allasok/kulso/543582) – Austria · **86**
 
 ## SALESIANER MIETTEX s. r. o. (1)
 

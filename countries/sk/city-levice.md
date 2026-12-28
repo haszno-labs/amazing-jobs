@@ -1,6 +1,6 @@
 # Levice · Slovakia – Szlovákia
 
-95 open jobs · 36 companies · Haszno Score 74/100
+96 open jobs · 36 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -218,11 +218,12 @@ Haszno Score: **74**/100
 - [Skladník/Skladníčka](https://haszno.com/hu/allasok/kulso/576468) – Ku Bratke 5, Levice · **73**
 - [Manažér/-ka predaja](https://haszno.com/hu/allasok/kulso/576465) – Levice · **75**
 
-## PARADAJKOVO s.r.o. (1)
+## PARADAJKOVO s.r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **77**/100
 
-- [Pomocný/á pracovník/čka v skleníku - predák/čka výrobnej linky](https://haszno.com/hu/allasok/kulso/594900) – Mochovská, Levice · **68**
+- [Strojník / strojníčka baliacej linky](https://haszno.com/hu/allasok/kulso/747994) – Mochovská, Levice · **82**
+- [Pomocný/á pracovník/čka v skleníku - predák/čka výrobnej linky](https://haszno.com/hu/allasok/kulso/594900) – Mochovská, Levice · **71**
 
 ## SLOVAK FINANCE s.r.o. (1)
 

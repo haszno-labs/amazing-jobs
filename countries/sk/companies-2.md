@@ -6,6 +6,21 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
+## ENVI-GEOS Nitra, s.r.o. (4)
+
+Haszno Score: **77**/100
+
+- [Vodič nákladného vozidla (hákového vozidla na prepravu odpadu) (m/ž)](https://haszno.com/hu/allasok/kulso/554351) – Lužianky · **76**
+- [Vodič nákladného vozidla (zber komunálneho odpadu v meste Šaľa) (m/ž)](https://haszno.com/hu/allasok/kulso/554211) – Šaľa · **76**
+- [Údržbár budov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/554209) – Lužianky · **76**
+- [Vodič nákladného vozidla (na zber komunálneho odpadu)](https://haszno.com/hu/allasok/kulso/554205) – Lužianky · **78**
+
+## ENVI-RECYCLING PLAST, s. r. o. (1)
+
+Haszno Score: **55**/100
+
+- [Hľadáme šikovného vodiča skupiny C+E\: Staňte sa súčasťou nášho tímu a získajte skvelé výhody!](https://haszno.com/hu/allasok/kulso/595210) – ŠM Veľký Dvor 9668/16, Trnava · **55**
+
 ## ENVIRAL, a.s. (5)
 
 Haszno Score: **75**/100
@@ -743,6 +758,12 @@ Haszno Score: **69**/100
 - [Lekár – Urológ / Urologička - Klinika Famivel Bezručova](https://haszno.com/hu/allasok/kulso/576353) – Bezručova 5, Bratislava · **69**
 - [Zdravotná sestra / koordinátorka do centra Všeobecného lekárstva na Kliniku Famivel Bezručova](https://haszno.com/hu/allasok/kulso/575256) – Bratislava I, Bratislava-Staré Mesto · **69**
 - [Manažér medicínskeho centra - Klinika Famivel Bezručova](https://haszno.com/hu/allasok/kulso/555886) – Bezručova 5, Bratislava · **69**
+
+## FAnn-parfumérie, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Predavač/ka - poradca/kyňa (Púchov - 1/2 úväzok)](https://haszno.com/hu/allasok/kulso/747900) – Púchov · **79**
 
 ## Fareon-Z Nederland B.V. (1)
 
@@ -2278,12 +2299,12 @@ Haszno Score: **70**/100
 
 ## Grand Hotel Permon, s.r.o. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
-- [Čašník/ Servírka Poetree's Restaurant](https://haszno.com/hu/allasok/kulso/576371) – Grand hotel Permon, Pribylina-Podbanské · **77**
-- [Čašník/ Servírka, vedúci smeny reštaurácia](https://haszno.com/hu/allasok/kulso/576370) – Grand hotel Permon, Pribylina-Podbanské · **77**
-- [Čašník / Čašníčka](https://haszno.com/hu/allasok/kulso/576367) – Hotel Pieris, Podbanské, Pribylina · **77**
-- [Samostatný kuchár/ kuchárka](https://haszno.com/hu/allasok/kulso/554650) – Hotel Pieris, Podbanské, Pribylina · **80**
+- [Samostatný kuchár/ kuchárka](https://haszno.com/hu/allasok/kulso/747993) – Hotel Pieris, Podbanské, Pribylina · **86**
+- [Čašník/ Servírka Poetree's Restaurant](https://haszno.com/hu/allasok/kulso/576371) – Grand hotel Permon, Pribylina-Podbanské · **81**
+- [Čašník/ Servírka, vedúci smeny reštaurácia](https://haszno.com/hu/allasok/kulso/576370) – Grand hotel Permon, Pribylina-Podbanské · **81**
+- [Čašník / Čašníčka](https://haszno.com/hu/allasok/kulso/576367) – Hotel Pieris, Podbanské, Pribylina · **81**
 
 ## GRAND POWER, s.r.o. (1)
 
@@ -3196,11 +3217,12 @@ Haszno Score: **74**/100
 
 - [Recepčný/á v hoteli Aréna, TPP, Dohoda](https://haszno.com/hu/allasok/kulso/588152) – Nerudova 12, Košice · **74**
 
-## Hotel Bankov, a. s. (1)
+## Hotel Bankov, a. s. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **79**/100
 
-- [Raňajkový čašník](https://haszno.com/hu/allasok/kulso/588369) – Dolný Bankov, Sever · **74**
+- [Kuchár / Kuchárka](https://haszno.com/hu/allasok/kulso/747991) – Hotel Bankov Košice\*\*\*\*, Sever · **80**
+- [Raňajkový čašník](https://haszno.com/hu/allasok/kulso/588369) – Dolný Bankov, Sever · **77**
 
 ## HOTEL CROCUS ŠTRBSKÉ PLESO, a.s. (2)
 
@@ -3430,10 +3452,11 @@ Haszno Score: **76**/100
 - [Parts Development Specialist (m/w)](https://haszno.com/hu/allasok/kulso/557513) – Žilina · **78**
 - [Logistics Manager (m/w)](https://haszno.com/hu/allasok/kulso/557065) – Žilina · **74**
 
-## I.D.C. Holding, a.s. (10)
+## I.D.C. Holding, a.s. (11)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Customer service specialist s poľským jazykom, Sedita Sereď](https://haszno.com/hu/allasok/kulso/747894) – Sereď · **84**
 - [Samostatný operator, nastavovač strojov - Sedita, Sereď](https://haszno.com/hu/allasok/kulso/594776) – Sereď · **75**
 - [Výrobný pracovník/čka do kmeňa v Sedite, Sereď – Stabilná práca a skvelé benefity!](https://haszno.com/hu/allasok/kulso/594775) – Sereď · **75**
 - [Key Account Manager, SEDITA Sereď](https://haszno.com/hu/allasok/kulso/584235) – Sereď · **82**
@@ -6428,6 +6451,12 @@ Haszno Score: **66**/100
 
 - [Úseková sestra (M/Ž)](https://haszno.com/hu/allasok/kulso/574760) – Likavka · **66**
 
+## Lilarium služby s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Čašník/čašníčka](https://haszno.com/hu/allasok/kulso/747988) – Predmier · **69**
+
 ## LIND MOBLER SLOVAKIA, s.r.o. (5)
 
 Haszno Score: **77**/100
@@ -7269,37 +7298,3 @@ Haszno Score: **73**/100
 - [Elektrotechnika – elektroprojektant](https://haszno.com/hu/allasok/kulso/595054) – Košice · **73**
 - [Logista/Logistka, skladník/skladníčka](https://haszno.com/hu/allasok/kulso/594968) – Košice · **71**
 - [Technik realizácie/stavbyvedúci - Junior](https://haszno.com/hu/allasok/kulso/594966) – Košice · **73**
-
-## Maladinovo s.r.o. (3)
-
-Haszno Score: **75**/100
-
-- [Recepčná/Recepčný v apartmánovom rezorte Maladinovo](https://haszno.com/hu/allasok/kulso/590403) – Liptovský Mikuláš · **72**
-- [Kuchár/ka - vedúci/a zmeny v reštaurácii Bernard Pub](https://haszno.com/hu/allasok/kulso/582197) – Pri Zátoke 66/6, Liptovský Mikuláš · **75**
-- [Hlavný čašník/čašníčka - Vedúci/a zmeny v apartmánovom rezorte Maladinovo](https://haszno.com/hu/allasok/kulso/576640) – Pri Zátoke, Liptovský Mikuláš · **77**
-
-## MALKI s.r.o. (1)
-
-Haszno Score: **79**/100
-
-- [Obchodník](https://haszno.com/hu/allasok/kulso/553431) – Michalovce · **79**
-
-## Mallogistic s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Obchodník/disponent](https://haszno.com/hu/allasok/kulso/591905) – Trebišov · **64**
-
-## MAML trade s.r.o. (2)
-
-Haszno Score: **75**/100
-
-- [Obsluha čerpacej stanice ( brigáda) Slovnaft Vrbové](https://haszno.com/hu/allasok/kulso/582069) – Piešťanská 50, Vrbové · **73**
-- [Obsluha čerpacej stanice Slovnaft Senica](https://haszno.com/hu/allasok/kulso/582050) – Senica · **77**
-
-## MAN Components s.r.o. (2)
-
-Haszno Score: **74**/100
-
-- [Chemický/á technológ/ička lakovne](https://haszno.com/hu/allasok/kulso/592116) – MAN Components s.r.o., Partizánska, Bánovce nad Bebravou · **71**
-- [Koncepčný/á plánovač/ka vstupnej logistiky](https://haszno.com/hu/allasok/kulso/585859) – Martin · **77**

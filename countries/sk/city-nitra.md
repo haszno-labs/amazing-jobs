@@ -894,9 +894,9 @@ Haszno Score: **73**/100
 
 ## Persona Grata HR s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **84**/100
 
-- [Neurológ pre dospelých (M/Ž)](https://haszno.com/hu/allasok/kulso/609040) – Nitra · **80**
+- [Neurológ pre dospelých (M/Ž)](https://haszno.com/hu/allasok/kulso/747910) – Nitra · **84**
 
 ## PERSONALITY, s.r.o. (7)
 

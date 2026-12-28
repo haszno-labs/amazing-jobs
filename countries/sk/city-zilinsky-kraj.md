@@ -1,6 +1,6 @@
 # Žilinský kraj · Slovakia – Szlovákia
 
-61 open jobs · 44 companies · Haszno Score 73/100
+62 open jobs · 45 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,6 +16,12 @@ Haszno Score: **79**/100
 
 - [Regionálny obchodný zástupca (Klimatizačná technika)](https://haszno.com/hu/allasok/kulso/552394) – Žilinský kraj · **79**
 - [Regionálny obchodný zástupca (m/ž) - meracia a regulačná technika](https://haszno.com/hu/allasok/kulso/549872) – Žilinský kraj · **79**
+
+## ANJ Nutrition Group s. r. o. (1)
+
+Haszno Score: **76**/100
+
+- [Hľadáme zanieteného obchodného zástupcu/zástupkyňu pre FMCG odvetvie - Severné Slovensko](https://haszno.com/hu/allasok/kulso/747990) – Žilinský kraj · **76**
 
 ## Autorro Operations s. r. o. (1)
 
@@ -181,10 +187,10 @@ Haszno Score: **71**/100
 
 ## Persona Grata HR s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/609051) – Žilinský kraj · **82**
-- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/592165) – Žilinský kraj · **75**
+- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/747983) – Žilinský kraj · **86**
+- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/592165) – Žilinský kraj · **77**
 
 ## PETROSTAV SK s.r.o. (2)
 

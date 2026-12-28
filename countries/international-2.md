@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,203 open jobs · 1,611 companies · Haszno Score 73/100 · 🆕 31 new in 24 h
+5,202 open jobs · 1,611 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1935,7 +1935,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Director - Specialty Fibers](https://haszno.com/hu/allasok/kulso/737173) – Italy, United Kingdom · remote · **80** · 🆕
+- [Director - Specialty Fibers](https://haszno.com/hu/allasok/kulso/737173) – Italy, United Kingdom · remote · **80**
 
 ## Quistor (1)
 
@@ -3066,12 +3066,11 @@ Haszno Score: **73**/100
 
 - [Head of Growth](https://haszno.com/hu/allasok/kulso/596110) – remote · **73**
 
-## Sobi (2)
+## Sobi (1)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [AI Project Manager](https://haszno.com/hu/allasok/kulso/305333) – remote · **76**
-- [Senior Toxicologist, Non-Clinical Pharmacology Scientist](https://haszno.com/hu/allasok/kulso/2669) – remote · **74**
 
 ## SOCi (1)
 
@@ -3808,12 +3807,12 @@ Haszno Score: **73**/100
 
 ## Tangible (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Product Manager](https://haszno.com/hu/allasok/kulso/660083) – remote · **76**
 - [Senior Designer](https://haszno.com/hu/allasok/kulso/639693) – remote · **80**
 - [Senior Designer](https://haszno.com/hu/allasok/kulso/486367) – remote · **78**
-- [Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/192438) – remote · **71**
+- [Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/192438) – remote · **67**
 
 ## Tarini Consulting (1)
 
@@ -3859,7 +3858,7 @@ Haszno Score: **78**/100
 
 - [Risk Manager](https://haszno.com/hu/allasok/kulso/625028) – remote · **83**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/622539) – remote · **81**
-- [AI, R&amp;D and Emerging Technology Lead](https://haszno.com/hu/allasok/kulso/571404) – remote · **79**
+- [AI, R&amp;D and Emerging Technology Lead](https://haszno.com/hu/allasok/kulso/571404) – remote · **77**
 - [Head of Strategic Commercial Projects](https://haszno.com/hu/allasok/kulso/567843) – remote · **79**
 - [Talent Acquisition and HR Lead - Part time](https://haszno.com/hu/allasok/kulso/483599) – remote · **79**
 - [Influencer Partnerships Manager](https://haszno.com/hu/allasok/kulso/385765) – remote · **76**
@@ -5119,9 +5118,9 @@ Haszno Score: **65**/100
 
 ## We Love X (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Sales Account Manager Affiliate Marketing (m/f/d)](https://haszno.com/hu/allasok/kulso/192429) – remote · **68**
+- [Sales Account Manager Affiliate Marketing (m/f/d)](https://haszno.com/hu/allasok/kulso/192429) – remote · **64**
 
 ## Web Redefine (6)
 
@@ -5430,7 +5429,7 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [TMF Operations Associate II -Fixed term (Europe)](https://haszno.com/hu/allasok/kulso/634787) – remote · **80**
-- [Director, CNS Therapeutic Lead (Europe)](https://haszno.com/hu/allasok/kulso/571407) – remote · **80**
+- [Director, CNS Therapeutic Lead (Europe)](https://haszno.com/hu/allasok/kulso/571407) – remote · **78**
 - [Project Manager - Metabolic/Liver Diseases or Digestive Diseases (Europe)](https://haszno.com/hu/allasok/kulso/505060) – remote · **73**
 - [Senior Clinical Trial Manager - Oncology (Europe)](https://haszno.com/hu/allasok/kulso/474907) – remote · **78**
 - [Senior Associate II, TMF Operations - EMEA- Fixed term- Remote](https://haszno.com/hu/allasok/kulso/377038) – remote · **66**
@@ -5527,7 +5526,7 @@ Haszno Score: **72**/100
 - [Life Sciences Research Scientist (PhD) - Wet Lab &amp; Computational Biology \| Remot](https://haszno.com/hu/allasok/kulso/206481) – remote · **78**
 - [Software Engineer - Backend \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/196699) – remote · **78**
 - [Hospitality Worker (Toast POS User) \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/195575) – remote · **68**
-- [AI Trainer (Life Sciences), Remote - Contract](https://haszno.com/hu/allasok/kulso/192433) – remote · **58**
+- [AI Trainer (Life Sciences), Remote - Contract](https://haszno.com/hu/allasok/kulso/192433) – remote · **54**
 - [Sr. Full-Stack Software Engineer \| Global, Remote - Contract](https://haszno.com/hu/allasok/kulso/188956) – remote · **74**
 - [Venmo Specialist, Remote- Contract](https://haszno.com/hu/allasok/kulso/185873) – remote · **72**
 - [Mechanical Design Engineer — Semiconductor &amp; Vacuum Hardware, Remote - Contract](https://haszno.com/hu/allasok/kulso/183574) – remote · **72**

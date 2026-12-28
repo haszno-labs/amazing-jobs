@@ -372,9 +372,9 @@ Haszno Score: **83**/100
 
 ## E.ON Ügyfélszolgálati Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Adminisztratív munkatárs](https://haszno.com/hu/allasok/kulso/471157) – Hungary · **72**
+- [Adminisztratív munkatárs](https://haszno.com/hu/allasok/kulso/471157) – Hungary · **67**
 
 ## Eaton (1)
 
@@ -786,9 +786,9 @@ Haszno Score: **68**/100
 
 ## Közszolgállás (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Létesítményfejlesztési ügyintéző](https://haszno.com/hu/allasok/kulso/497698) – Hungary · **62**
+- [Létesítményfejlesztési ügyintéző](https://haszno.com/hu/allasok/kulso/497698) – Hungary · **57**
 
 ## Kuka Business Service Kft. (1)
 
@@ -1071,9 +1071,9 @@ Haszno Score: **74**/100
 
 ## Nestro Hungária Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Irodai ügyintéző munkatársat keresünk](https://haszno.com/hu/allasok/kulso/471146) – Hungary · **70**
+- [Irodai ügyintéző munkatársat keresünk](https://haszno.com/hu/allasok/kulso/471146) – Hungary · **65**
 
 ## Nexus Management Kft. (1)
 
@@ -1480,9 +1480,9 @@ Haszno Score: **87**/100
 
 ## Vis Verum Kft (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [HR koordinátor](https://haszno.com/hu/allasok/kulso/497702) – Hungary · **78**
+- [HR koordinátor](https://haszno.com/hu/allasok/kulso/497702) – Hungary · **73**
 
 ## VÖRÖSKŐ Kft. (1)
 
@@ -1516,9 +1516,9 @@ Haszno Score: **80**/100
 
 ## WHC PERSONAL KFT. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Irodai adminisztrátor (WHC014242)](https://haszno.com/hu/allasok/kulso/494643) – Hungary · **62**
+- [Irodai adminisztrátor (WHC014242)](https://haszno.com/hu/allasok/kulso/494643) – Hungary · **57**
 
 ## wherewework Jobs (1)
 

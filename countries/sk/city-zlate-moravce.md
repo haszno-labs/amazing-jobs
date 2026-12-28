@@ -1,12 +1,18 @@
 # Zlaté Moravce · Slovakia – Szlovákia
 
-26 open jobs · 19 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+27 open jobs · 20 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – AUTO EXTRA – Zlaté Moravce · **71** · 🆕
+
+## ACCONTI PLUS s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Junior účtovník/účtovníčka](https://haszno.com/hu/allasok/kulso/747997) – Zlaté Moravce · **71**
 
 ## agere, s. r. o. (1)
 

@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-290 open jobs · 180 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+292 open jobs · 180 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -186,9 +186,9 @@ Haszno Score: **84**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Betanított fizikai munkatárs](https://haszno.com/hu/allasok/kulso/497710) – Hungary · **65**
+- [Betanított fizikai munkatárs](https://haszno.com/hu/allasok/kulso/497710) – Hungary · **60**
 
 ## Ceres Zrt. (1)
 
@@ -526,10 +526,11 @@ Haszno Score: **83**/100
 
 - [Gumitermék gyártó / sorjázó](https://haszno.com/hu/allasok/kulso/703644) – Nyíregyháza · **83**
 
-## Humán Centrum Kft. (11)
+## Humán Centrum Kft. (12)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/747890) – Újhartyán · **86**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/703698) – Gyál · **90**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/683022) – Gyál · **84**
 - [Nyugdíjas betanított munkatárs](https://haszno.com/hu/allasok/kulso/560339) – Budapest IV. · **74**
@@ -638,9 +639,9 @@ Haszno Score: **70**/100
 
 ## Lidl (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Csomagolásfejlesztési munkatárs](https://haszno.com/hu/allasok/kulso/462746) – Hungary · **69**
+- [Csomagolásfejlesztési munkatárs](https://haszno.com/hu/allasok/kulso/462746) – Hungary · **64**
 
 ## Lingurar Ep Kft. (1)
 
@@ -742,10 +743,11 @@ Haszno Score: **72**/100
 
 - [Termelésvezető](https://haszno.com/hu/allasok/kulso/500494) – Hungary · **72**
 
-## MOL Group (1)
+## MOL Group (2)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
+- [Technológus tervező](https://haszno.com/hu/allasok/kulso/748515) – Budapest · **84**
 - [Üzemviteli Operátor](https://haszno.com/hu/allasok/kulso/638155) – Gomba · **77**
 
 ## Mossbau Építőipari Kft. (1)

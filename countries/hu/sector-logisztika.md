@@ -1179,10 +1179,10 @@ Haszno Score: **70**/100
 
 ## POSTAAUTÓ DUNA ZRT. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/659259) – Esztergom · **86**
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/497711) – Hungary · **73**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/497711) – Hungary · **68**
 
 ## Precipart SA (1)
 
@@ -1545,9 +1545,9 @@ Haszno Score: **86**/100
 
 ## ZEISS Group (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Rendelésfelvevő](https://haszno.com/hu/allasok/kulso/497714) – Hungary · **60**
+- [Rendelésfelvevő](https://haszno.com/hu/allasok/kulso/497714) – Hungary · **55**
 
 ## Zf Chassis Modules Hungary Kft. (1)
 

@@ -1,6 +1,6 @@
 # Banskobystrický kraj · Slovakia – Szlovákia
 
-73 open jobs · 44 companies · Haszno Score 72/100
+75 open jobs · 45 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -158,12 +158,13 @@ Haszno Score: **71**/100
 
 - [Osobný vodič / vodička pre konateľa firmy – Detva (privýrobok na dohodu / živnosť)](https://haszno.com/hu/allasok/kulso/633295) – Banskobystrický kraj · **71**
 
-## Persona Grata HR s.r.o. (2)
+## Persona Grata HR s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/609048) – Banskobystrický kraj · **82**
-- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/592169) – Banskobystrický kraj · **75**
+- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/747984) – Banskobystrický kraj · **86**
+- [Servisný technik (M/Ž)](https://haszno.com/hu/allasok/kulso/747903) – Banskobystrický kraj · **84**
+- [Operátor/ka call centra - Zvolen](https://haszno.com/hu/allasok/kulso/592169) – Banskobystrický kraj · **77**
 
 ## QUICKSEAL INTERNATIONAL (1)
 
@@ -284,6 +285,12 @@ Haszno Score: **76**/100
 Haszno Score: **69**/100
 
 - [Obchodný zástupca pre Rimavskú Sobotu a okolie](https://haszno.com/hu/allasok/kulso/554360) – Banskobystrický kraj · **69**
+
+## Z - TRADE SK s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Obchodní zástupce (m/ž) pro Nitranský, Banskobystrický, Trnavský kraj](https://haszno.com/hu/allasok/kulso/608938) – Banskobystrický kraj, Trnavský kraj, Nitranský kraj · **69**
 
 ## Záchranná zdravotná služba Bratislava (1)
 

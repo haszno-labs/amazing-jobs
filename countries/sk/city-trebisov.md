@@ -1,6 +1,6 @@
 # Trebišov · Slovakia – Szlovákia
 
-25 open jobs · 17 companies · Haszno Score 70/100
+26 open jobs · 18 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -107,6 +107,12 @@ Haszno Score: **69**/100
 Haszno Score: **78**/100
 
 - [Osobný poradca/poradkyňa klienta Trebišov](https://haszno.com/hu/allasok/kulso/567084) – Trebišov · **78**
+
+## Yucatan Transport s. r. o. (1)
+
+Haszno Score: **63**/100
+
+- [Obchodník/ Špeditér pre medzinárodnú dopravu](https://haszno.com/hu/allasok/kulso/747904) – Hurbanova 248/2, Trebišov · **63**
 
 ## Železnice Slovenskej republiky (1)
 

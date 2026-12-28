@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-103 open jobs · 64 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+103 open jobs · 64 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Radiologist - Remote Reporting](https://haszno.com/hu/allasok/kulso/747628) – I-MED Radiology – Australia · **70** · 🆕
 - [Minecraft Blockbuster Animator](https://haszno.com/hu/allasok/kulso/747770) – Spawnpoint Media – Australia · **70** · 🆕
@@ -13,7 +13,6 @@
 - [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Jamf – Australia · remote · **78** · 🆕
 - [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Halter – Australia · remote · **78** · 🆕
 - [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/737408) – Precision Medicine Group – Australia · remote · **83** · 🆕
-- [GTM Systems Architect - APAC](https://haszno.com/hu/allasok/kulso/737409) – Elevenlabs – Australia · remote · **82** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -161,7 +160,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **82**/100
 
-- [GTM Systems Architect - APAC](https://haszno.com/hu/allasok/kulso/737409) – Australia · remote · **82** · 🆕
+- [GTM Systems Architect - APAC](https://haszno.com/hu/allasok/kulso/737409) – Australia · remote · **82**
 
 ## EXL (1)
 

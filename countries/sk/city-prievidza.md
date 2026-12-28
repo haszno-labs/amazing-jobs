@@ -190,9 +190,9 @@ Haszno Score: **77**/100
 
 ## Persona Grata HR s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Pizzér/pizzérka](https://haszno.com/hu/allasok/kulso/594874) – Prievidza · **73**
+- [Pizzér/pizzérka](https://haszno.com/hu/allasok/kulso/594874) – Prievidza · **75**
 
 ## PIPE CONTROL s.r.o. (1)
 

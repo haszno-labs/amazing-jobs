@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-357 open jobs · 220 companies · Haszno Score 70/100
+358 open jobs · 221 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -570,9 +570,9 @@ Haszno Score: **66**/100
 
 ## Hotel Bankov, a. s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Raňajkový čašník](https://haszno.com/hu/allasok/kulso/588369) – Dolný Bankov, Sever · **74**
+- [Raňajkový čašník](https://haszno.com/hu/allasok/kulso/588369) – Dolný Bankov, Sever · **77**
 
 ## HOTEL CROCUS ŠTRBSKÉ PLESO, a.s. (1)
 
@@ -1088,6 +1088,12 @@ Haszno Score: **69**/100
 
 - [HR Support a HR Recruitment Asistent / Asistentka – vhodné aj pre študentov](https://haszno.com/hu/allasok/kulso/582518) – Prešov · **69**
 
+## REVYO Group, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Čašník/Čašníčka + Brigády pre študentov počas školského roka](https://haszno.com/hu/allasok/kulso/747998) – Sama Chalupku, Michalovce · **69**
+
 ## ROZVOJOVÁ AGENTÚRA Banskobystrického samosprávneho kraja, n. o. (2)
 
 Haszno Score: **69**/100
@@ -1379,9 +1385,9 @@ Haszno Score: **73**/100
 
 ## Vertiv Slovakia, a. s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Brigáda na oddelení údržby - Špecialista implementácie MaintainX](https://haszno.com/hu/allasok/kulso/582485) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **71**
+- [Brigáda na oddelení údržby - Špecialista implementácie MaintainX](https://haszno.com/hu/allasok/kulso/582485) – Vertiv Slovakia, Piešťanská, Nové Mesto nad Váhom · **73**
 
 ## Verve Facility Services, s.r.o. (1)
 

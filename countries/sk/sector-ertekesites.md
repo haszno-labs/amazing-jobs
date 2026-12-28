@@ -1201,9 +1201,9 @@ Haszno Score: **67**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Key Account Manager FMCG (m/ž)](https://haszno.com/hu/allasok/kulso/590394) – Bratislavský kraj · **77**
+- [Key Account Manager FMCG (m/ž)](https://haszno.com/hu/allasok/kulso/590394) – Bratislavský kraj · **79**
 
 ## Pro Futuro Consulting (1)
 

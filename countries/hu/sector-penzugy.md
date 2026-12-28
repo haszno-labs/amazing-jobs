@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-394 open jobs · 228 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+395 open jobs · 228 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -993,10 +993,11 @@ Haszno Score: **72**/100
 
 - [Bérszámfejtő és társadalombiztosítási ügyintéző](https://haszno.com/hu/allasok/kulso/157243) – Budapest · **72**
 
-## MOL Group (5)
+## MOL Group (6)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Finance Business Partner (Controlling expert)](https://haszno.com/hu/allasok/kulso/748522) – Budapest · **82**
 - [International Mobility Data and Finance Specialist](https://haszno.com/hu/allasok/kulso/744885) – Budapest · **84**
 - [Finance Business Partner](https://haszno.com/hu/allasok/kulso/735373) – Budapest · **80**
 - [Personal Assistant to Group DS Asset and Investment Management VP](https://haszno.com/hu/allasok/kulso/734134) – Budapest · **84**

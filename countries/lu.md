@@ -1,11 +1,12 @@
 # Luxembourg – Luxemburg
 
-164 open jobs · 16 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+165 open jobs · 16 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Growth Marketing &amp; Business Operations Associate](https://haszno.com/hu/allasok/kulso/747919) – Talent Quanta – Luxemburg · **78** · 🆕
 - [Process Safety Management Lead (413014)](https://haszno.com/hu/allasok/kulso/723828) – ArcelorMittal – Luxemburg · **74** · 🆕
 
 ## Amazon (22)
@@ -236,10 +237,11 @@ Haszno Score: **80**/100
 - [Customer Success Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547471) – Luxemburg · **80**
 - [Business Development Manager – Luxembourg](https://haszno.com/hu/allasok/kulso/547470) – Luxemburg · **80**
 
-## Talent Quanta (11)
+## Talent Quanta (12)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Growth Marketing &amp; Business Operations Associate](https://haszno.com/hu/allasok/kulso/747919) – Luxemburg · **78** · 🆕
 - [Audit &amp; Investment Fund Manager](https://haszno.com/hu/allasok/kulso/622138) – Luxemburg · **71**
 - [Lead Senior Backend Software Engineer](https://haszno.com/hu/allasok/kulso/622135) – Luxemburg · **71**
 - [Applied AI Engineer (Consulting Manager)](https://haszno.com/hu/allasok/kulso/622133) – Luxemburg · **73**

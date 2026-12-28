@@ -1,6 +1,6 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,434 open jobs · 953 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+2,439 open jobs · 955 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -20,6 +20,12 @@ Haszno Score: **57**/100
 Haszno Score: **84**/100
 
 - [Staň sa manažérom predajne 1day a vytvor si vlastný úspešný biznis!](https://haszno.com/hu/allasok/kulso/736492) – Bratislava · **84**
+
+## 3BROS Investments, s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Junior finančný kontrolór / Junior finančná kontrolórka](https://haszno.com/hu/allasok/kulso/747899) – Bratislava · **77**
 
 ## 4JUSTICE advokátska kancelária, s. r. o. (1)
 
@@ -4461,6 +4467,12 @@ Haszno Score: **74**/100
 - [Development Team Lead](https://haszno.com/hu/allasok/kulso/566129) – Bratislava · **76**
 - [IT konzultant/ka na vmware](https://haszno.com/hu/allasok/kulso/548783) – Bratislava · **76**
 
+## OfficeLand, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Hľadáme skladníka a vodiča pre sklad a rozvoz v Bratislave](https://haszno.com/hu/allasok/kulso/747892) – Stará Vajnorská, Bratislava · **79**
+
 ## OHPEN Technology Slovakia, s.r.o. (4)
 
 Haszno Score: **79**/100
@@ -4759,16 +4771,19 @@ Haszno Score: **75**/100
 
 - [Výkonný riaditeľ](https://haszno.com/hu/allasok/kulso/585188) – Bratislava · **75**
 
-## Persona Grata HR s.r.o. (6)
+## Persona Grata HR s.r.o. (9)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Vývojový inžinier / vývojová inžinierka elektroniky (PCB dizajn)](https://haszno.com/hu/allasok/kulso/609041) – Bratislava · **82**
-- [Zubný asistent (vhodné aj pre zdravotné sestry - M/Ž) - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/609038) – Bratislava · **80**
-- [Zubný lekár - Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/609037) – Bratislava · **80**
-- [Výčapník v pivovare (M/Ž)](https://haszno.com/hu/allasok/kulso/596065) – Bratislava · **68**
-- [Strojný zámočník (m/ž)](https://haszno.com/hu/allasok/kulso/581913) – Bratislava · **79**
-- [Kuchár, Bratislava - centrum (M/Ž)](https://haszno.com/hu/allasok/kulso/553755) – Bratislava · **80**
+- [Zubný asistent (vhodné aj pre zdravotné sestry - M/Ž) - Bratislava](https://haszno.com/hu/allasok/kulso/747982) – Bratislava · **84**
+- [Strojný zámočník (m/ž)](https://haszno.com/hu/allasok/kulso/747914) – Bratislava · **86**
+- [Zubný lekár - Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/747913) – Bratislava · **84**
+- [Kuchár, Bratislava - centrum (M/Ž)](https://haszno.com/hu/allasok/kulso/747912) – Bratislava · **84**
+- [Senior projektant/projektantka (M/Ž)](https://haszno.com/hu/allasok/kulso/747907) – Bratislava · **86**
+- [Čašník - M/Ž](https://haszno.com/hu/allasok/kulso/747906) – Bratislava · **84**
+- [Vývojový inžinier / vývojová inžinierka elektroniky (PCB dizajn)](https://haszno.com/hu/allasok/kulso/609041) – Bratislava · **84**
+- [Zubný asistent (vhodné aj pre zdravotné sestry - M/Ž) - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/609038) – Bratislava · **82**
+- [Výčapník v pivovare (M/Ž)](https://haszno.com/hu/allasok/kulso/596065) – Bratislava · **70**
 
 ## PERSONALITY, s.r.o. (3)
 
@@ -4952,12 +4967,12 @@ Haszno Score: **67**/100
 
 ## PRO Business Solutions s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Senior HR Specialist – Global HR Processes, Digitalisation &amp; AI (m,f)](https://haszno.com/hu/allasok/kulso/650959) – Bratislava · **90**
-- [Primár interného oddelenia – Bratislava (lekár/lekárka)](https://haszno.com/hu/allasok/kulso/592061) – Bratislava · **75**
-- [ZS -Gastroenterológia, prax výhodou, preplatenie stabilizačného príspevku (M,Ž)](https://haszno.com/hu/allasok/kulso/580641) – Bratislava · **79**
-- [Manažér oddelenia nákupu (DIY &amp; Stavebniny) m/ž](https://haszno.com/hu/allasok/kulso/576298) – Bratislava · **70**
+- [Senior HR Specialist – Global HR Processes, Digitalisation &amp; AI (m,f)](https://haszno.com/hu/allasok/kulso/650959) – Bratislava · **92**
+- [Primár interného oddelenia – Bratislava (lekár/lekárka)](https://haszno.com/hu/allasok/kulso/592061) – Bratislava · **77**
+- [ZS -Gastroenterológia, prax výhodou, preplatenie stabilizačného príspevku (M,Ž)](https://haszno.com/hu/allasok/kulso/580641) – Bratislava · **81**
+- [Manažér oddelenia nákupu (DIY &amp; Stavebniny) m/ž](https://haszno.com/hu/allasok/kulso/576298) – Bratislava · **72**
 
 ## Pro Diagnostic Group, a.s. (3)
 

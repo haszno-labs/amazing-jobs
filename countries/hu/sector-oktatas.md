@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-85 open jobs · 63 companies · Haszno Score 74/100
+86 open jobs · 64 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -146,6 +146,12 @@ Haszno Score: **61**/100
 
 - [Villanyszerelő oktató (villamosmérnök/elektronikai technikus)](https://haszno.com/hu/allasok/kulso/143140) – Hungary · **61**
 
+## Egri Tankerületi Központ (1)
+
+Haszno Score: **70**/100
+
+- [2 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/748546) – Eger · **70**
+
 ## Érdi Tankerületi Központ (3)
 
 Haszno Score: **70**/100
@@ -203,9 +209,9 @@ Haszno Score: **81**/100
 
 ## Idesüss Bölcsőde (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Kisgyermeknevelő](https://haszno.com/hu/allasok/kulso/497700) – Hungary · **66**
+- [Kisgyermeknevelő](https://haszno.com/hu/allasok/kulso/497700) – Hungary · **61**
 
 ## Ii Janos Pal Katolikus Altalanos Iskola és Ovoda (1)
 

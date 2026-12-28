@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-240 open jobs · 161 companies · Haszno Score 70/100
+241 open jobs · 162 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -701,9 +701,9 @@ Haszno Score: **69**/100
 
 ## Persona Grata HR s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **84**/100
 
-- [Neurológ pre dospelých (M/Ž)](https://haszno.com/hu/allasok/kulso/609040) – Nitra · **80**
+- [Neurológ pre dospelých (M/Ž)](https://haszno.com/hu/allasok/kulso/747910) – Nitra · **84**
 
 ## Pokoj a zdravie, n.o. (1)
 
@@ -1016,6 +1016,12 @@ Haszno Score: **77**/100
 Haszno Score: **67**/100
 
 - [Sestra pri lôžku, Sestra dennej zmeny pri lôžku](https://haszno.com/hu/allasok/kulso/576882) – Košice · **67**
+
+## White Dent s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Zubný asistent/ Zdravotná sestra](https://haszno.com/hu/allasok/kulso/747893) – Martin · **75**
 
 ## YS s. r. o. ÚsmevDent (1)
 

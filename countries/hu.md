@@ -1,17 +1,17 @@
 # Hungary – Magyarország
 
-4,495 open jobs · 1,798 companies · Haszno Score 77/100 · 🆕 76 new in 24 h
+4,502 open jobs · 1,798 companies · Haszno Score 77/100 · 🆕 76 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,573)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,572)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,628 | 27 |
+| [Budapest](hu/city-budapest.md) | 1,630 | 27 |
 | [Debrecen](hu/city-debrecen.md) | 114 |  |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 83 | 1 |
 | [Győr](hu/city-gyor.md) | 69 | 1 |
@@ -40,29 +40,29 @@
 | [Üllő](hu/city-ullo.md) | 17 |  |
 | [Budapest XIII.](hu/city-budapest-xiii.md) | 16 |  |
 | [Kiskunfélegyháza](hu/city-kiskunfelegyhaza.md) | 15 | 1 |
-| [Other places – Többi település](hu/city-other.md) | 997 | 18 |
+| [Other places – Többi település](hu/city-other.md) | 1,002 | 18 |
 | [Place not given – Hely nincs megadva](hu/city-unknown.md) | 881 | 9 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 604 |  |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 566 | 12 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 452 | 5 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 394 | 8 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 605 |  |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 567 | 12 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 451 | 5 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 395 | 8 |
 | [IT](hu/sector-it.md) | 382 | 9 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 370 | 8 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 349 | 5 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 290 | 4 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 281 | 6 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 232 | 5 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 292 | 4 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 282 | 6 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 234 | 5 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 186 |  |
 | [Marketing](hu/sector-marketing.md) | 174 | 2 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 170 | 4 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 165 | 2 |
 | [Other – Egyéb](hu/sector-egyeb.md) | 165 | 4 |
-| [Education – Oktatás](hu/sector-oktatas.md) | 85 |  |
+| [Education – Oktatás](hu/sector-oktatas.md) | 86 |  |
 | [Legal – Jog](hu/sector-jog.md) | 65 | 1 |
 | [AI – MI](hu/sector-ai.md) | 51 |  |
 | [Cleaning – Takarítás](hu/sector-takaritas.md) | 47 | 1 |

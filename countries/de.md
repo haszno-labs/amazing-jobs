@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,489 open jobs · 943 companies · Haszno Score 74/100 · 🆕 162 new in 24 h
+2,490 open jobs · 943 companies · Haszno Score 74/100 · 🆕 160 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (162)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (160)
 
 - [Sales Manager\:in Business Development (m/w/d)](https://haszno.com/hu/allasok/kulso/747382) – SalesPotentials – Berlin, Remote · **69** · 🆕
 - [Social Media Marketing](https://haszno.com/hu/allasok/kulso/747381) – Medienberatung Blome – Berlin, Remote · **71** · 🆕
@@ -46,7 +46,7 @@
 - [IT Operations Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/747415) – Stealthrocketrystartup – Germany · **72** · 🆕
 - [Engineering Fellowship](https://haszno.com/hu/allasok/kulso/747420) – Augustus – Berlin · **76** · 🆕
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/747419) – Augustus – Berlin · **74** · 🆕
-- … 122 more, marked 🆕 in the company list (all parts)
+- … 120 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (8)
 
@@ -2718,7 +2718,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Senior Business Value Engineer \| Germany \| Remote](https://haszno.com/hu/allasok/kulso/737176) – Germany · remote · **80** · 🆕
+- [Senior Business Value Engineer \| Germany \| Remote](https://haszno.com/hu/allasok/kulso/737176) – Germany · remote · **80**
 - [Senior Observability Architect \| Germany \| Remote](https://haszno.com/hu/allasok/kulso/591155) – Germany · remote · **78**
 - [Staff AI Engineer, Grafana AI/ML \| Germany \| Remote](https://haszno.com/hu/allasok/kulso/591145) – Germany · remote · **78**
 - [Commercial Account Executive, Growth \| Remote \| Germany](https://haszno.com/hu/allasok/kulso/516724) – Germany · remote · **73**
@@ -3436,7 +3436,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **86**/100
 
-- [Regional Sales Director, DACH](https://haszno.com/hu/allasok/kulso/737177) – Germany · remote · **86** · 🆕
+- [Regional Sales Director, DACH](https://haszno.com/hu/allasok/kulso/737177) – Germany · remote · **86**
 
 ## Keyfactorinc (1)
 
@@ -5224,11 +5224,12 @@ Haszno Score: **78**/100
 
 - [Director AI Transformation &amp; Adoption (gn)](https://haszno.com/hu/allasok/kulso/492217) – Düsseldorf · **78**
 
-## ProJob s. r. o. (1)
+## ProJob s. r. o. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **74**/100
 
-- [Koordinátor / Koordinátorka projektov s nemeckým jazykom – Stabilná práca, atraktívne benefity a medzinárodné prostredie](https://haszno.com/hu/allasok/kulso/566356) – Nemecko · **66**
+- [Výroba drevených foriem Nemecko - stabilná práca, atraktívne benefity](https://haszno.com/hu/allasok/kulso/747996) – Waldkraiburg, Nemecko · **76**
+- [Koordinátor / Koordinátorka projektov s nemeckým jazykom – Stabilná práca, atraktívne benefity a medzinárodné prostredie](https://haszno.com/hu/allasok/kulso/566356) – Nemecko · **71**
 
 ## Prokuras Beteiligungs GmbH (1)
 

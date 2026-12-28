@@ -1,6 +1,6 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-113 open jobs · 89 companies · Haszno Score 72/100
+114 open jobs · 90 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -379,6 +379,12 @@ Haszno Score: **70**/100
 Haszno Score: **58**/100
 
 - [Servisný technik/technička pre výťahy- Košice](https://haszno.com/hu/allasok/kulso/461704) – Košice · **58**
+
+## Persona Grata HR s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Servisný technik (M/Ž)](https://haszno.com/hu/allasok/kulso/747903) – Banskobystrický kraj · **84**
 
 ## POLYTEC Composites Slovakia s.r.o. (1)
 

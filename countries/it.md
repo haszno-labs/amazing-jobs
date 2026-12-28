@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,171 open jobs · 1,087 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+4,172 open jobs · 1,087 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3556,11 +3556,12 @@ Haszno Score: **68**/100
 - [Allievo capo reparto ortofrutta PRENESTINA](https://haszno.com/hu/allasok/kulso/547254) – provincia di Roma · **72**
 - [Allievo capo reparto salumi e latticini PRENESTINA](https://haszno.com/hu/allasok/kulso/547250) – provincia di Roma · **72**
 
-## Gi Group SpA Filiale di Roma Ho.Re.Ca. (1)
+## Gi Group SpA Filiale di Roma Ho.Re.Ca. (2)
 
-Haszno Score: **57**/100
+Haszno Score: **62**/100
 
-- [PORTIERE D'ALBERGO](https://haszno.com/hu/allasok/kulso/547244) – provincia di Roma · **57**
+- [CUOCO/A CAPO PARTITA HOTEL 4\* ROMA - SERVIZI EXTRA](https://haszno.com/hu/allasok/kulso/747891) – provincia di Roma · **62**
+- [PORTIERE D'ALBERGO](https://haszno.com/hu/allasok/kulso/547244) – provincia di Roma · **62**
 
 ## Gi Group SpA Filiale di Roma Nazionale (7)
 

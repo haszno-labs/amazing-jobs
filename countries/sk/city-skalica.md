@@ -1,8 +1,14 @@
 # Skalica · Slovakia – Szlovákia
 
-28 open jobs · 12 companies · Haszno Score 76/100
+29 open jobs · 13 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## ADROSI, s. r. o. (1)
+
+Haszno Score: **69**/100
+
+- [Čašníčka - kaviareň ZMYSLY - Námestie Skalica](https://haszno.com/hu/allasok/kulso/747992) – Námestie slobody 14, Skalica · **69**
 
 ## AGEL SK a.s. (15)
 

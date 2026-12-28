@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-281 open jobs · 194 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+282 open jobs · 194 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -325,9 +325,9 @@ Haszno Score: **78**/100
 
 ## Egri Tankerületi Központ (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **70**
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **73**
 
 ## Ekisz Kft. (1)
 
@@ -661,9 +661,9 @@ Haszno Score: **83**/100
 
 ## Libri (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Beruházási és karbantartási koordinátor](https://haszno.com/hu/allasok/kulso/497701) – Hungary · **73**
+- [Beruházási és karbantartási koordinátor](https://haszno.com/hu/allasok/kulso/497701) – Hungary · **68**
 
 ## Luna Park East Kft. (1)
 
@@ -771,10 +771,11 @@ Haszno Score: **78**/100
 
 - [Szervizmester](https://haszno.com/hu/allasok/kulso/459018) – Budapest · **78**
 
-## MOL Group (3)
+## MOL Group (4)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
+- [Karbantartás tervező mérnök (forgógépes terület)](https://haszno.com/hu/allasok/kulso/748516) – Tiszaújváros · **80**
 - [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – Budapest · **84**
 - [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – Százhalombatta · **84**
 - [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **84**

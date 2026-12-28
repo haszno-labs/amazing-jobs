@@ -473,9 +473,9 @@ Haszno Score: **65**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Betanított fizikai munkatárs](https://haszno.com/hu/allasok/kulso/497710) – Hungary · **65**
+- [Betanított fizikai munkatárs](https://haszno.com/hu/allasok/kulso/497710) – Hungary · **60**
 
 ## Ceglédi Tankerületi Központ (1)
 
@@ -544,9 +544,9 @@ Haszno Score: **69**/100
 
 ## Coca-Cola HBC (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Üzletfejlesztési képviselő - Dél-Dunántúli régió - HoReCa](https://haszno.com/hu/allasok/kulso/490354) – Hungary · **69**
+- [Üzletfejlesztési képviselő - Dél-Dunántúli régió - HoReCa](https://haszno.com/hu/allasok/kulso/490354) – Hungary · **64**
 
 ## Coface (1)
 
@@ -774,9 +774,9 @@ Haszno Score: **79**/100
 
 ## E.ON Ügyfélszolgálati Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Adminisztratív munkatárs](https://haszno.com/hu/allasok/kulso/471157) – Hungary · **72**
+- [Adminisztratív munkatárs](https://haszno.com/hu/allasok/kulso/471157) – Hungary · **67**
 
 ## Edupark Nonprofit Kft. (1)
 
@@ -867,9 +867,9 @@ Haszno Score: **64**/100
 
 ## Esense (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Bejövő hívást fogadó értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/497716) – Hungary · **64**
+- [Bejövő hívást fogadó értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/497716) – Hungary · **59**
 
 ## Eurofins (3)
 
@@ -1163,9 +1163,9 @@ Haszno Score: **71**/100
 
 ## HÁDA (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Ruházati eladó-pénztáros](https://haszno.com/hu/allasok/kulso/497708) – Hungary · **64**
+- [Ruházati eladó-pénztáros](https://haszno.com/hu/allasok/kulso/497708) – Hungary · **59**
 
 ## Haier Kereskedelmi Hutestechnika Kft. (1)
 
@@ -1175,9 +1175,9 @@ Haszno Score: **67**/100
 
 ## HAMVAS BÉLA MŰVELŐDÉSI HÁZ ÉS KÖNYVTÁR (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [közművelődési munkatárs](https://haszno.com/hu/allasok/kulso/497715) – Hungary · **62**
+- [közművelődési munkatárs](https://haszno.com/hu/allasok/kulso/497715) – Hungary · **57**
 
 ## Hano Plan Mernoki és Tanacsado Kft. (2)
 
@@ -1322,9 +1322,9 @@ Haszno Score: **70**/100
 
 ## Idesüss Bölcsőde (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Kisgyermeknevelő](https://haszno.com/hu/allasok/kulso/497700) – Hungary · **66**
+- [Kisgyermeknevelő](https://haszno.com/hu/allasok/kulso/497700) – Hungary · **61**
 
 ## IFF (1)
 
@@ -1552,9 +1552,9 @@ Haszno Score: **72**/100
 
 ## Közszolgállás (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Létesítményfejlesztési ügyintéző](https://haszno.com/hu/allasok/kulso/497698) – Hungary · **62**
+- [Létesítményfejlesztési ügyintéző](https://haszno.com/hu/allasok/kulso/497698) – Hungary · **57**
 
 ## Kpler (1)
 
@@ -1680,9 +1680,9 @@ Haszno Score: **70**/100
 
 ## Libri (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Beruházási és karbantartási koordinátor](https://haszno.com/hu/allasok/kulso/497701) – Hungary · **73**
+- [Beruházási és karbantartási koordinátor](https://haszno.com/hu/allasok/kulso/497701) – Hungary · **68**
 
 ## Lidea Hungary Kft. (1)
 
@@ -1692,10 +1692,10 @@ Haszno Score: **65**/100
 
 ## Lidl (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Raktári dolgozó - Göngyöleg terület (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/523529) – Hungary · **69**
-- [Csomagolásfejlesztési munkatárs](https://haszno.com/hu/allasok/kulso/462746) – Hungary · **69**
+- [Csomagolásfejlesztési munkatárs](https://haszno.com/hu/allasok/kulso/462746) – Hungary · **64**
 
 ## Lifelancer (6)
 
@@ -2067,9 +2067,9 @@ Haszno Score: **70**/100
 
 ## Nestro Hungária Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Irodai ügyintéző munkatársat keresünk](https://haszno.com/hu/allasok/kulso/471146) – Hungary · **70**
+- [Irodai ügyintéző munkatársat keresünk](https://haszno.com/hu/allasok/kulso/471146) – Hungary · **65**
 
 ## Neu Zrt. (1)
 
@@ -2225,9 +2225,9 @@ Haszno Score: **70**/100
 
 ## POSTAAUTÓ DUNA ZRT. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/497711) – Hungary · **73**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/497711) – Hungary · **68**
 
 ## Power Cool Kft. (1)
 
@@ -2546,9 +2546,9 @@ Haszno Score: **75**/100
 
 ## Shell Pécs Zsolnay Vilmos utca 4. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/471145) – Hungary · **63**
+- [Benzinkúton eladói munkalehetőség](https://haszno.com/hu/allasok/kulso/471145) – Hungary · **58**
 
 ## Shiwaforce (1)
 
@@ -3050,9 +3050,9 @@ Haszno Score: **62**/100
 
 ## Vis Verum Kft (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [HR koordinátor](https://haszno.com/hu/allasok/kulso/497702) – Hungary · **78**
+- [HR koordinátor](https://haszno.com/hu/allasok/kulso/497702) – Hungary · **73**
 
 ## Vision Recruitment Kft. (7)
 
@@ -3156,9 +3156,9 @@ Haszno Score: **75**/100
 
 ## WHC PERSONAL KFT. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Irodai adminisztrátor (WHC014242)](https://haszno.com/hu/allasok/kulso/494643) – Hungary · **62**
+- [Irodai adminisztrátor (WHC014242)](https://haszno.com/hu/allasok/kulso/494643) – Hungary · **57**
 
 ## wherewework Jobs (1)
 
@@ -3224,6 +3224,6 @@ Haszno Score: **70**/100
 
 ## ZEISS Group (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Rendelésfelvevő](https://haszno.com/hu/allasok/kulso/497714) – Hungary · **60**
+- [Rendelésfelvevő](https://haszno.com/hu/allasok/kulso/497714) – Hungary · **55**

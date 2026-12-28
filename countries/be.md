@@ -1,13 +1,12 @@
 # Belgium
 
-247 open jobs · 40 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+248 open jobs · 40 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/723829) – Elia Group – Belgia · **76** · 🆕
-- [Technical Product Owner](https://haszno.com/hu/allasok/kulso/729607) – Elia Group – Belgia · **76** · 🆕
+- [O&amp;O Project Chemist Tech&amp;Techn MW Proces](https://haszno.com/hu/allasok/kulso/747921) – Umicore – Belgia · **76** · 🆕
 
 ## AB InBev (12)
 
@@ -124,8 +123,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **74**/100
 
-- [Technical Product Owner](https://haszno.com/hu/allasok/kulso/729607) – Belgia · **76** · 🆕
-- [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/723829) – Belgia · **76** · 🆕
+- [Technical Product Owner](https://haszno.com/hu/allasok/kulso/729607) – Belgia · **76**
+- [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/723829) – Belgia · **76**
 - [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Belgia · **76**
 - [Demand &amp; Configuration Expert](https://haszno.com/hu/allasok/kulso/683095) – Belgia · **76**
 - [Product Manager Grid Connection Methodology](https://haszno.com/hu/allasok/kulso/683082) – Belgia · **76**
@@ -399,35 +398,36 @@ Haszno Score: **68**/100
 
 - [Warehouse](https://haszno.com/hu/allasok/kulso/560014) – Nazareth, 9810 Nazareth-De Pinte, Belgium · **68**
 
-## Umicore (25)
+## Umicore (26)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Belgia · **74**
-- [O&amp;O Project Chemist Technisch EOM](https://haszno.com/hu/allasok/kulso/622063) – Belgia · **69**
-- [Facilitair medewerker ploegen](https://haszno.com/hu/allasok/kulso/617940) – Belgia · **71**
-- [Werkmeester Utilities](https://haszno.com/hu/allasok/kulso/617939) – Belgia · **71**
-- [Werkvoorbereider onderhoud](https://haszno.com/hu/allasok/kulso/617937) – Belgia · **69**
-- [Procesoperator Cobaltgroep (nachtploeg ) 1](https://haszno.com/hu/allasok/kulso/617798) – Belgia · **69**
-- [Coach Onderhoud](https://haszno.com/hu/allasok/kulso/617625) – Belgia · **69**
-- [QESH Adviseur Leidinggevende](https://haszno.com/hu/allasok/kulso/614229) – Belgia · **69**
-- [Preventieadviseur-arbeidsveiligheid](https://haszno.com/hu/allasok/kulso/614228) – Belgia · **69**
-- [Electrical Engineer](https://haszno.com/hu/allasok/kulso/614226) – Belgia · **69**
-- [Mechanisch Onderhoudstechnicus - meerdere plaatsen](https://haszno.com/hu/allasok/kulso/614224) – Belgia · **69**
-- [Technisch Specialist E&amp;I](https://haszno.com/hu/allasok/kulso/614223) – Belgia · **69**
-- [R&amp;D Project Metallurgist](https://haszno.com/hu/allasok/kulso/608860) – Belgia · **74**
-- [Business Process Expert- Global OE](https://haszno.com/hu/allasok/kulso/555647) – Belgia · **74**
-- [Reliability Engineer](https://haszno.com/hu/allasok/kulso/548701) – Belgia · **72**
-- [Operational Maintenance Manager](https://haszno.com/hu/allasok/kulso/545896) – Belgia · **72**
-- [EHS security coordinator](https://haszno.com/hu/allasok/kulso/545889) – Belgia · **72**
-- [Mechanisch Ontwerper](https://haszno.com/hu/allasok/kulso/544971) – Belgia · **72**
-- [Beheerder automatisatie](https://haszno.com/hu/allasok/kulso/544970) – Belgia · **72**
-- [Technisch Medewerker Installaties](https://haszno.com/hu/allasok/kulso/544744) – Belgia · **72**
-- [Bewakingsagent Onthaal + IVP](https://haszno.com/hu/allasok/kulso/544743) – Belgia · **72**
-- [Coördinator Projectondersteuning](https://haszno.com/hu/allasok/kulso/544742) – Belgia · **72**
-- [Project chemist Pb-Cu](https://haszno.com/hu/allasok/kulso/544004) – Belgia · **72**
-- [Procesingenieur Recycling Technologies](https://haszno.com/hu/allasok/kulso/543347) – Belgia · **72**
-- [Werkvoorbereider Piping](https://haszno.com/hu/allasok/kulso/543032) – Belgia · **72**
+- [O&amp;O Project Chemist Tech&amp;Techn MW Proces](https://haszno.com/hu/allasok/kulso/747921) – Belgia · **76** · 🆕
+- [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Belgia · **76**
+- [O&amp;O Project Chemist Technisch EOM](https://haszno.com/hu/allasok/kulso/622063) – Belgia · **71**
+- [Facilitair medewerker ploegen](https://haszno.com/hu/allasok/kulso/617940) – Belgia · **73**
+- [Werkmeester Utilities](https://haszno.com/hu/allasok/kulso/617939) – Belgia · **73**
+- [Werkvoorbereider onderhoud](https://haszno.com/hu/allasok/kulso/617937) – Belgia · **71**
+- [Procesoperator Cobaltgroep (nachtploeg ) 1](https://haszno.com/hu/allasok/kulso/617798) – Belgia · **71**
+- [Coach Onderhoud](https://haszno.com/hu/allasok/kulso/617625) – Belgia · **71**
+- [QESH Adviseur Leidinggevende](https://haszno.com/hu/allasok/kulso/614229) – Belgia · **71**
+- [Preventieadviseur-arbeidsveiligheid](https://haszno.com/hu/allasok/kulso/614228) – Belgia · **71**
+- [Electrical Engineer](https://haszno.com/hu/allasok/kulso/614226) – Belgia · **71**
+- [Mechanisch Onderhoudstechnicus - meerdere plaatsen](https://haszno.com/hu/allasok/kulso/614224) – Belgia · **71**
+- [Technisch Specialist E&amp;I](https://haszno.com/hu/allasok/kulso/614223) – Belgia · **71**
+- [R&amp;D Project Metallurgist](https://haszno.com/hu/allasok/kulso/608860) – Belgia · **76**
+- [Business Process Expert- Global OE](https://haszno.com/hu/allasok/kulso/555647) – Belgia · **76**
+- [Reliability Engineer](https://haszno.com/hu/allasok/kulso/548701) – Belgia · **74**
+- [Operational Maintenance Manager](https://haszno.com/hu/allasok/kulso/545896) – Belgia · **74**
+- [EHS security coordinator](https://haszno.com/hu/allasok/kulso/545889) – Belgia · **74**
+- [Mechanisch Ontwerper](https://haszno.com/hu/allasok/kulso/544971) – Belgia · **74**
+- [Beheerder automatisatie](https://haszno.com/hu/allasok/kulso/544970) – Belgia · **74**
+- [Technisch Medewerker Installaties](https://haszno.com/hu/allasok/kulso/544744) – Belgia · **74**
+- [Bewakingsagent Onthaal + IVP](https://haszno.com/hu/allasok/kulso/544743) – Belgia · **74**
+- [Coördinator Projectondersteuning](https://haszno.com/hu/allasok/kulso/544742) – Belgia · **74**
+- [Project chemist Pb-Cu](https://haszno.com/hu/allasok/kulso/544004) – Belgia · **74**
+- [Procesingenieur Recycling Technologies](https://haszno.com/hu/allasok/kulso/543347) – Belgia · **74**
+- [Werkvoorbereider Piping](https://haszno.com/hu/allasok/kulso/543032) – Belgia · **74**
 
 ## UZ Leuven (9)
 
@@ -440,7 +440,7 @@ Haszno Score: **73**/100
 - [Adjunct-hoofdverpleegkundige voor de dagzalen oncologie](https://haszno.com/hu/allasok/kulso/670608) – Belgia · **74**
 - [IT-helpdeskmedewerker front end team - dienst IT](https://haszno.com/hu/allasok/kulso/670607) – Belgia · **74**
 - [Projectlead data platform delivery - dienst IT &amp; data](https://haszno.com/hu/allasok/kulso/670606) – Belgia · **74**
-- [Technieker industriële HVAC installaties met een affiniteit…](https://haszno.com/hu/allasok/kulso/574519) – Belgia · **74**
+- [Technieker industriële HVAC installaties met een affiniteit…](https://haszno.com/hu/allasok/kulso/574519) – Belgia · **72**
 - [Optometrist - Raadpleging oogziekten](https://haszno.com/hu/allasok/kulso/548931) – Belgia · **72**
 
 ## Veeam Software (2)

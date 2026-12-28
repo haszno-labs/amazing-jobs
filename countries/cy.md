@@ -1,12 +1,8 @@
 # Cyprus – Ciprus
 
-16 open jobs · 9 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+16 open jobs · 9 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Non-Executive Director (Cyprus)](https://haszno.com/hu/allasok/kulso/737175) – Ruby Labs – Cyprus · remote · **80** · 🆕
 
 ## Agentúra PRO-STAFF s.r.o. (1)
 
@@ -45,7 +41,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Non-Executive Director (Cyprus)](https://haszno.com/hu/allasok/kulso/737175) – Cyprus · remote · **80** · 🆕
+- [Non-Executive Director (Cyprus)](https://haszno.com/hu/allasok/kulso/737175) – Cyprus · remote · **80**
 
 ## SATUR TRAVEL a.s. (5)
 

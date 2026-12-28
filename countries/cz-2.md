@@ -8793,9 +8793,9 @@ Haszno Score: **57**/100
 
 ## Persona Grata HR s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [Gastroenterológ / Gastroenterologička - s ubytovaním](https://haszno.com/hu/allasok/kulso/608805) – Praha · **84**
+- [Gastroenterológ / Gastroenterologička - s ubytovaním](https://haszno.com/hu/allasok/kulso/747905) – Praha · **86**
 
 ## Personal work agency s.r.o. (6)
 

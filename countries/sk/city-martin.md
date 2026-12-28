@@ -1,6 +1,6 @@
 # Martin · Slovakia – Szlovákia
 
-68 open jobs · 54 companies · Haszno Score 71/100
+69 open jobs · 55 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -321,6 +321,12 @@ Haszno Score: **77**/100
 Haszno Score: **60**/100
 
 - ["Kuchár/ka"](https://haszno.com/hu/allasok/kulso/592486) – WASABI Sushi Bar, M. R. Štefánika, Martin · **60**
+
+## White Dent s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Zubný asistent/ Zdravotná sestra](https://haszno.com/hu/allasok/kulso/747893) – Martin · **75**
 
 ## Wia Slovakia s. r. o. (3)
 
