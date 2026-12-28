@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Spyrosoft Ltd – Croatia · **88** · 🆕
+- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Spyrosoft Ltd – Croatia · **85** · 🆕
 
 ## Canonical (1)
 
@@ -28,16 +28,16 @@ Haszno Score: **70**/100
 
 ## Mindrift (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738356) – Croatia · **77**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/582831) – Croatia · **72**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/582831) – Croatia · **70**
 
 ## Newfire Global Partners (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior AQA Engineer](https://haszno.com/hu/allasok/kulso/538053) – Croatia · **66**
+- [Senior AQA Engineer](https://haszno.com/hu/allasok/kulso/538053) – Croatia · **68**
 
 ## Productive Playhouse (1)
 
@@ -47,15 +47,15 @@ Haszno Score: **70**/100
 
 ## SALAX, D.O.O. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Skladiščnik m/ž](https://haszno.com/hu/allasok/kulso/584380) – Zagreb, Hrvaška · **62**
+- [Skladiščnik m/ž](https://haszno.com/hu/allasok/kulso/584380) – Zagreb, Hrvaška · **64**
 
 ## Spyrosoft Ltd (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Croatia · **88** · 🆕
+- [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Croatia · **85** · 🆕
 
 ## Welo Global (1)
 

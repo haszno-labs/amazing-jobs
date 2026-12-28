@@ -20,10 +20,10 @@ Haszno Score: **75**/100
 
 ## Cartrack (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Sales Executive (WFH - Ubon Ratchathani)](https://haszno.com/hu/allasok/kulso/593032) – Thailand · **70**
-- [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Thailand · **70**
+- [Sales Executive (WFH - Ubon Ratchathani)](https://haszno.com/hu/allasok/kulso/593032) – Thailand · **68**
+- [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Thailand · **68**
 
 ## Cloudbeds (3)
 
@@ -67,9 +67,9 @@ Haszno Score: **65**/100
 
 ## Rippling (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **66**
+- [Global Payroll Operations Specialist (Thailand)](https://haszno.com/hu/allasok/kulso/538090) – Thailand · **68**
 
 ## Strada Inc. (1)
 

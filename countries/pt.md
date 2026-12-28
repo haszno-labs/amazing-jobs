@@ -8,7 +8,7 @@
 
 - [Editorial Production Manager](https://haszno.com/hu/allasok/kulso/752288) – Kairos Labs – Portugal · **70** · 🆕
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Canonical – Lisbon, Portugal · remote · **79** · 🆕
-- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Inetum – Lisboa, Lisbon, Portugal · remote · **82** · 🆕
+- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Inetum – Lisboa, Lisbon, Portugal · remote · **78** · 🆕
 - [Business Travel Consultant - Hebrew - Portugal](https://haszno.com/hu/allasok/kulso/741798) – TripActions – Portugal · remote · **82** · 🆕
 - [Business Travel Consultant - English - Remote Portugal](https://haszno.com/hu/allasok/kulso/741799) – TripActions – Portugal · remote · **82** · 🆕
 
@@ -90,10 +90,10 @@ Haszno Score: **68**/100
 
 ## Critical Software (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Senior DevOps](https://haszno.com/hu/allasok/kulso/553957) – Portugalia · **74**
-- [Senior OT Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/552604) – Portugalia · **69**
+- [Senior DevOps](https://haszno.com/hu/allasok/kulso/553957) – Portugalia · **76**
+- [Senior OT Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/552604) – Portugalia · **71**
 
 ## Decskill (1)
 
@@ -116,17 +116,17 @@ Haszno Score: **68**/100
 
 ## EDP S.A. (9)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
-- [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **76**
-- [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **74**
-- [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **69**
-- [EDP Professional Internship\_Sistemas Digitais e…](https://haszno.com/hu/allasok/kulso/622126) – Portugalia · **69**
-- [EDP Professional Internship\_Subestações-Engenharia Norte](https://haszno.com/hu/allasok/kulso/622120) – Portugalia · **69**
-- [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**
-- [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **64**
-- [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **76**
-- [EDP Professional Internship\_Ventures](https://haszno.com/hu/allasok/kulso/548299) – Portugalia · **74**
+- [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **78**
+- [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **76**
+- [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **71**
+- [EDP Professional Internship\_Sistemas Digitais e…](https://haszno.com/hu/allasok/kulso/622126) – Portugalia · **66**
+- [EDP Professional Internship\_Subestações-Engenharia Norte](https://haszno.com/hu/allasok/kulso/622120) – Portugalia · **66**
+- [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **76**
+- [Land Management Specialist](https://haszno.com/hu/allasok/kulso/557720) – Portugalia · **66**
+- [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **78**
+- [EDP Professional Internship\_Ventures](https://haszno.com/hu/allasok/kulso/548299) – Portugalia · **76**
 
 ## EverAI (1)
 
@@ -136,9 +136,9 @@ Haszno Score: **78**/100
 
 ## FARFETCH (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/537337) – Portugal · remote · **69**
+- [Freelance Product Matching Technician](https://haszno.com/hu/allasok/kulso/537337) – Portugal · remote · **71**
 
 ## Flosum (1)
 
@@ -169,9 +169,9 @@ Haszno Score: **73**/100
 
 ## HAVI (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/538711) – Portugal · remote · **66**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/538711) – Portugal · remote · **68**
 
 ## ICON (1)
 
@@ -188,10 +188,10 @@ Haszno Score: **72**/100
 
 ## Inetum (2)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Lisboa, Lisbon, Portugal · remote · **82** · 🆕
-- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **72**
+- [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Lisboa, Lisbon, Portugal · remote · **78** · 🆕
+- [DLP Operator](https://haszno.com/hu/allasok/kulso/602796) – Portugal · **68**
 
 ## Job Traveler (1)
 
@@ -207,9 +207,9 @@ Haszno Score: **70**/100
 
 ## Körber (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **70**
+- [Senior Category Manager (m/f/d) (Remote, PT)](https://haszno.com/hu/allasok/kulso/609601) – Portugal · **68**
 
 ## LUZA Group (1)
 
@@ -219,12 +219,12 @@ Haszno Score: **71**/100
 
 ## Mindrift (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738468) – Portugal · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738405) – Portugal · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738392) – Portugal · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Portugal · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582841) – Portugal · **70**
 
 ## Movilges (1)
 
@@ -271,12 +271,12 @@ Haszno Score: **70**/100
 
 ## TAP Air Portugal (4)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/723827) – Portugalia · **64**
-- [TAP - Técnico de Manutenção de Aeronaves - Faro](https://haszno.com/hu/allasok/kulso/608856) – Portugalia · **74**
-- [TAP - Técnico de Manutenção Simuladores - LISBOA](https://haszno.com/hu/allasok/kulso/557330) – Portugalia · **72**
-- [TAP - Técnico de Manutenção Simuladores - TIRES](https://haszno.com/hu/allasok/kulso/557325) – Portugalia · **70**
+- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/723827) – Portugalia · **66**
+- [TAP - Técnico de Manutenção de Aeronaves - Faro](https://haszno.com/hu/allasok/kulso/608856) – Portugalia · **76**
+- [TAP - Técnico de Manutenção Simuladores - LISBOA](https://haszno.com/hu/allasok/kulso/557330) – Portugalia · **74**
+- [TAP - Técnico de Manutenção Simuladores - TIRES](https://haszno.com/hu/allasok/kulso/557325) – Portugalia · **72**
 
 ## Tether Operations Limited (2)
 
@@ -300,6 +300,6 @@ Haszno Score: **82**/100
 
 ## Velocix Solutions USA Inc. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/521302) – Portugal · **76**
+- [QA Automation Engineer](https://haszno.com/hu/allasok/kulso/521302) – Portugal · **73**

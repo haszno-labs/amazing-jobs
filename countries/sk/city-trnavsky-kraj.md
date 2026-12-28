@@ -1,6 +1,6 @@
 # Trnavský kraj · Slovakia – Szlovákia
 
-73 open jobs · 60 companies · Haszno Score 73/100
+73 open jobs · 60 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,22 +18,22 @@ Haszno Score: **66**/100
 
 ## Autorro Operations s. r. o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Obchodný partner (SZČO) – predaj vozidiel \| Priemerná mesačná odmena 3 000 eur \| AUTORRO Trnava](https://haszno.com/hu/allasok/kulso/591657) – Trnavský kraj · **59**
+- [Obchodný partner (SZČO) – predaj vozidiel \| Priemerná mesačná odmena 3 000 eur \| AUTORRO Trnava](https://haszno.com/hu/allasok/kulso/591657) – Trnavský kraj · **61**
 
 ## AZ-Lines s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Vodič / Vodička autobusu](https://haszno.com/hu/allasok/kulso/576522) – Trnavský kraj · **66**
+- [Vodič / Vodička autobusu](https://haszno.com/hu/allasok/kulso/576522) – Trnavský kraj · **68**
 
 ## BENU / PHOENIX (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Farmaceutický laborant/Farmaceutická laborantka - OD Kaufland Galanta](https://haszno.com/hu/allasok/kulso/587060) – Trnavský kraj · **74**
-- [Lietajúci Farmaceut/Lietajúca Farmaceutka - Bratislavský + Trnavský kraj/Trenčiansky kraj/Nitriansky kraj](https://haszno.com/hu/allasok/kulso/575136) – Trnavský kraj · **63**
+- [Farmaceutický laborant/Farmaceutická laborantka - OD Kaufland Galanta](https://haszno.com/hu/allasok/kulso/587060) – Trnavský kraj · **76**
+- [Lietajúci Farmaceut/Lietajúca Farmaceutka - Bratislavský + Trnavský kraj/Trenčiansky kraj/Nitriansky kraj](https://haszno.com/hu/allasok/kulso/575136) – Trnavský kraj · **65**
 
 ## ČSOB Finančná skupina (1)
 
@@ -49,45 +49,45 @@ Haszno Score: **72**/100
 
 ## DHL Group (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Field Sales Executive (M/F) - pre región západného Slovenska](https://haszno.com/hu/allasok/kulso/581827) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **71**
+- [Field Sales Executive (M/F) - pre región západného Slovenska](https://haszno.com/hu/allasok/kulso/581827) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **73**
 
 ## Dolphin Central Europe, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Distribútor s vodičským preukazom skupiny C](https://haszno.com/hu/allasok/kulso/579128) – Bratislavský kraj, Trnavský kraj · **74**
+- [Distribútor s vodičským preukazom skupiny C](https://haszno.com/hu/allasok/kulso/579128) – Bratislavský kraj, Trnavský kraj · **76**
 
 ## EKOPLAST RA s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Obhliadkár/Obchodný zástupca EKOPLAST RA s.r.o.](https://haszno.com/hu/allasok/kulso/582334) – Bratislavský kraj, Trnavský kraj · **79**
+- [Obhliadkár/Obchodný zástupca EKOPLAST RA s.r.o.](https://haszno.com/hu/allasok/kulso/582334) – Bratislavský kraj, Trnavský kraj · **81**
 
 ## ESPIK Group s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Obchodný zástupca/Obchodná zástupkyňa pre Trenčiansky kraj a okolie](https://haszno.com/hu/allasok/kulso/588248) – Žilinský kraj, Trenčiansky kraj, Trnavský kraj · **77**
+- [Obchodný zástupca/Obchodná zástupkyňa pre Trenčiansky kraj a okolie](https://haszno.com/hu/allasok/kulso/588248) – Žilinský kraj, Trenčiansky kraj, Trnavský kraj · **79**
 
 ## GEOTHERM Slovakia s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Technický konzultant/ka pre moderné vykurovanie](https://haszno.com/hu/allasok/kulso/594798) – Bratislavský kraj, Trnavský kraj · **73**
+- [Technický konzultant/ka pre moderné vykurovanie](https://haszno.com/hu/allasok/kulso/594798) – Bratislavský kraj, Trnavský kraj · **70**
 
 ## Greg Hamm, s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Poď pracovať k nám ako IQOS Sales Expert/ka (Piešťany, Hlohovec)](https://haszno.com/hu/allasok/kulso/548781) – Trnavský kraj · **74**
+- [Poď pracovať k nám ako IQOS Sales Expert/ka (Piešťany, Hlohovec)](https://haszno.com/hu/allasok/kulso/548781) – Trnavský kraj · **76**
 
 ## GTH catering s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Manažér/ka hygieny a kvality stravovacích prevádzok](https://haszno.com/hu/allasok/kulso/546534) – Bratislavský kraj, Banskobystrický kraj, Trnavský kraj · **78**
+- [Manažér/ka hygieny a kvality stravovacích prevádzok](https://haszno.com/hu/allasok/kulso/546534) – Bratislavský kraj, Banskobystrický kraj, Trnavský kraj · **80**
 
 ## GURLEX, s.r.o. - distribúcia liehovín (1)
 
@@ -110,28 +110,28 @@ Haszno Score: **79**/100
 
 ## Helpol Trans s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Hľadáme skúseného vodiča/ku kamiónu na pravidelné MKD trasy](https://haszno.com/hu/allasok/kulso/584522) – Bratislavský kraj, Banskobystrický kraj, Trnavský kraj · **77**
+- [Hľadáme skúseného vodiča/ku kamiónu na pravidelné MKD trasy](https://haszno.com/hu/allasok/kulso/584522) – Bratislavský kraj, Banskobystrický kraj, Trnavský kraj · **79**
 
 ## HOPI SK s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Vodič/Vodička sk. C](https://haszno.com/hu/allasok/kulso/567132) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **82**
-- [Vodič/Vodička sk. C+E](https://haszno.com/hu/allasok/kulso/567116) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **82**
+- [Vodič/Vodička sk. C](https://haszno.com/hu/allasok/kulso/567132) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **84**
+- [Vodič/Vodička sk. C+E](https://haszno.com/hu/allasok/kulso/567116) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **84**
 
 ## HR Innovations, s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [International Qualification and Lab Manager](https://haszno.com/hu/allasok/kulso/549331) – Trnavský kraj · **68**
+- [International Qualification and Lab Manager](https://haszno.com/hu/allasok/kulso/549331) – Trnavský kraj · **70**
 
 ## iklimatizacie.sk (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Montážny/Servisný technik, klimatizácia, tepelné čerpadlo](https://haszno.com/hu/allasok/kulso/567092) – Bratislavský kraj, Trnavský kraj · **66**
+- [Montážny/Servisný technik, klimatizácia, tepelné čerpadlo](https://haszno.com/hu/allasok/kulso/567092) – Bratislavský kraj, Trnavský kraj · **68**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
@@ -141,15 +141,15 @@ Haszno Score: **81**/100
 
 ## KLIMATECH s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Hľadáme kolegu/kolegyňu na pozíciu Manažér realizácie TZB a MaR](https://haszno.com/hu/allasok/kulso/585749) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **69**
+- [Hľadáme kolegu/kolegyňu na pozíciu Manažér realizácie TZB a MaR](https://haszno.com/hu/allasok/kulso/585749) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **71**
 
 ## KOMUNÁLNA poisťovňa, a.s. Vienna Insurance Group (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Oblastný riaditeľ životnej siete pre západné Slovensko](https://haszno.com/hu/allasok/kulso/562256) – Bratislavský kraj, Trnavský kraj · **80**
+- [Oblastný riaditeľ životnej siete pre západné Slovensko](https://haszno.com/hu/allasok/kulso/562256) – Bratislavský kraj, Trnavský kraj · **82**
 
 ## KON - RAD spol. s r.o. (1)
 
@@ -165,27 +165,27 @@ Haszno Score: **66**/100
 
 ## LACA-CLEVER HANDS, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Vodič](https://haszno.com/hu/allasok/kulso/576461) – Trnavský kraj · **74**
+- [Vodič](https://haszno.com/hu/allasok/kulso/576461) – Trnavský kraj · **76**
 
 ## LAMA SK a. s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Vedúci regionálnej oblasti (VRO) Trnavský kraj](https://haszno.com/hu/allasok/kulso/579253) – Trnavský kraj · **71**
+- [Vedúci regionálnej oblasti (VRO) Trnavský kraj](https://haszno.com/hu/allasok/kulso/579253) – Trnavský kraj · **73**
 
 ## Lear Corporation (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Skladník/čka / Vodič/ka retraku s praxou od 1644€ mesačne](https://haszno.com/hu/allasok/kulso/592533) – Trnavský kraj · **67**
+- [Skladník/čka / Vodič/ka retraku s praxou od 1644€ mesačne](https://haszno.com/hu/allasok/kulso/592533) – Trnavský kraj · **69**
 
 ## Lekárne Dr.Max (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Farmaceut/ka (Lietač/ka) - Trnavský kraj](https://haszno.com/hu/allasok/kulso/544603) – Trnavský kraj · **74**
+- [Farmaceut/ka (Lietač/ka) - Trnavský kraj](https://haszno.com/hu/allasok/kulso/544603) – Trnavský kraj · **76**
 
 ## LiftTechnik s.r.o. (1)
 
@@ -195,9 +195,9 @@ Haszno Score: **65**/100
 
 ## Linde Material Handling Slovenská republika s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Servisný technik/čka v teréne – samostatná práca s profi výbavou a vlastnou firemnou dodávkou, BA/TT kraj](https://haszno.com/hu/allasok/kulso/633693) – Bratislavský kraj, Trnavský kraj · **82**
+- [Servisný technik/čka v teréne – samostatná práca s profi výbavou a vlastnou firemnou dodávkou, BA/TT kraj](https://haszno.com/hu/allasok/kulso/633693) – Bratislavský kraj, Trnavský kraj · **84**
 
 ## Lugera &amp; Maklér spol.s r.o. (5)
 
@@ -217,13 +217,13 @@ Haszno Score: **51**/100
 
 ## ManpowerGroup Slovensko s.r.o. (5)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Korporátny/a inžinier/ka automatizácie](https://haszno.com/hu/allasok/kulso/588045) – Trnavský kraj · **79**
-- [Obchodný zástupca/zástupkyňa](https://haszno.com/hu/allasok/kulso/587077) – Trnavský kraj · **82**
-- [Inžinier / inžinierka pre kalkulácie (RFQ)](https://haszno.com/hu/allasok/kulso/585551) – Trnavský kraj · **79**
-- [Warehouse Manager](https://haszno.com/hu/allasok/kulso/546746) – Trnavský kraj · **80**
-- [Inžinier/inžinierka kvality \| Staňte sa súčasťou tímu kvality v medzinárodnej výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/546371) – Trnavský kraj · **84**
+- [Korporátny/a inžinier/ka automatizácie](https://haszno.com/hu/allasok/kulso/588045) – Trnavský kraj · **81**
+- [Obchodný zástupca/zástupkyňa](https://haszno.com/hu/allasok/kulso/587077) – Trnavský kraj · **84**
+- [Inžinier / inžinierka pre kalkulácie (RFQ)](https://haszno.com/hu/allasok/kulso/585551) – Trnavský kraj · **81**
+- [Warehouse Manager](https://haszno.com/hu/allasok/kulso/546746) – Trnavský kraj · **82**
+- [Inžinier/inžinierka kvality \| Staňte sa súčasťou tímu kvality v medzinárodnej výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/546371) – Trnavský kraj · **86**
 
 ## Manuvia, a. s. (3)
 
@@ -241,9 +241,9 @@ Haszno Score: **72**/100
 
 ## MS Express s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Vodič/ka na rozvoz zásielok pre Packetu – Trnava](https://haszno.com/hu/allasok/kulso/566250) – Trnavský kraj · **80**
+- [Vodič/ka na rozvoz zásielok pre Packetu – Trnava](https://haszno.com/hu/allasok/kulso/566250) – Trnavský kraj · **82**
 
 ## MST Trans s.r.o. (1)
 
@@ -253,27 +253,27 @@ Haszno Score: **72**/100
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Stavbyvedúci/Stavbyvedúca – pozemné stavby](https://haszno.com/hu/allasok/kulso/587781) – Trenčiansky kraj, Trnavský kraj · **79**
+- [Stavbyvedúci/Stavbyvedúca – pozemné stavby](https://haszno.com/hu/allasok/kulso/587781) – Trenčiansky kraj, Trnavský kraj · **81**
 
 ## PERSONALITY, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Obchodno-technický zástupca – západné Slovensko](https://haszno.com/hu/allasok/kulso/545989) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **82**
+- [Obchodno-technický zástupca – západné Slovensko](https://haszno.com/hu/allasok/kulso/545989) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **84**
 
 ## Philip Morris Slovakia s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Horeca Premium Segment Executive - BA, TT kraj](https://haszno.com/hu/allasok/kulso/574510) – Bratislavský kraj, Trnavský kraj · **80**
+- [Horeca Premium Segment Executive - BA, TT kraj](https://haszno.com/hu/allasok/kulso/574510) – Bratislavský kraj, Trnavský kraj · **82**
 
 ## PREVIO s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Samostatný Obchodník - cestovný ruch (fixný plat)](https://haszno.com/hu/allasok/kulso/585512) – Bratislavský kraj, Trnavský kraj · **77**
+- [Samostatný Obchodník - cestovný ruch (fixný plat)](https://haszno.com/hu/allasok/kulso/585512) – Bratislavský kraj, Trnavský kraj · **79**
 
 ## PRO Business Solutions s.r.o. (1)
 
@@ -283,15 +283,15 @@ Haszno Score: **83**/100
 
 ## Railtrans International, a.s. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Hľadáme rušňovodiča/ku s vášňou pre železnice! 1 900 - 2200 EUR + ďaľšie odmeny](https://haszno.com/hu/allasok/kulso/548759) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **82**
+- [Hľadáme rušňovodiča/ku s vášňou pre železnice! 1 900 - 2200 EUR + ďaľšie odmeny](https://haszno.com/hu/allasok/kulso/548759) – Bratislavský kraj, Trenčiansky kraj, Trnavský kraj · **84**
 
 ## REAL - K, s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [REAL-K - Manipulant/ka na čerpacej stanici - Záskokár/ka na Veľké Leváre, Gbely, Sološnica, Bratislava](https://haszno.com/hu/allasok/kulso/578336) – Bratislavský kraj, Trnavský kraj · **73**
+- [REAL-K - Manipulant/ka na čerpacej stanici - Záskokár/ka na Veľké Leváre, Gbely, Sološnica, Bratislava](https://haszno.com/hu/allasok/kulso/578336) – Bratislavský kraj, Trnavský kraj · **75**
 
 ## Realitná kancelária RIEŠIME BÝVANIE (1)
 
@@ -301,15 +301,15 @@ Haszno Score: **54**/100
 
 ## ROTOX s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Servisný technik / -čka](https://haszno.com/hu/allasok/kulso/549877) – Trnavský kraj · **74**
+- [Servisný technik / -čka](https://haszno.com/hu/allasok/kulso/549877) – Trnavský kraj · **76**
 
 ## Salusé, spol. s r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Zdravotná sestra pre PZS \| Piešťany \| 1 680 € brutto](https://haszno.com/hu/allasok/kulso/584412) – Trnavský kraj · **70**
+- [Zdravotná sestra pre PZS \| Piešťany \| 1 680 € brutto](https://haszno.com/hu/allasok/kulso/584412) – Trnavský kraj · **72**
 
 ## Sanita a technika, s.r.o. (1)
 
@@ -337,15 +337,15 @@ Haszno Score: **69**/100
 
 ## Smollan s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Merchandiser / ka Trnava a okolie Trnavy](https://haszno.com/hu/allasok/kulso/588440) – Trnavský kraj · **67**
+- [Merchandiser / ka Trnava a okolie Trnavy](https://haszno.com/hu/allasok/kulso/588440) – Trnavský kraj · **69**
 
 ## Sociálna poisťovňa, ústredie (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565404) – Trnavský kraj · **74**
+- [Posudkový lekár/ Posudková lekárka](https://haszno.com/hu/allasok/kulso/565404) – Trnavský kraj · **76**
 
 ## SOLIDWAY, s.r.o. (1)
 
@@ -355,21 +355,21 @@ Haszno Score: **75**/100
 
 ## Talent Solutions, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Export Area Manager – Manažér/manažérka medzinárodného obchodu](https://haszno.com/hu/allasok/kulso/641139) – Trnavský kraj · **82**
+- [Export Area Manager – Manažér/manažérka medzinárodného obchodu](https://haszno.com/hu/allasok/kulso/641139) – Trnavský kraj · **84**
 
 ## TSC Slovakia s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Regionálny manažér](https://haszno.com/hu/allasok/kulso/585862) – Bratislavský kraj, Trnavský kraj · **67**
+- [Regionálny manažér](https://haszno.com/hu/allasok/kulso/585862) – Bratislavský kraj, Trnavský kraj · **69**
 
 ## VVISS spol. s r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Vodič/ka nákladnej prepravy 6 dní práca / 6 dní voľno](https://haszno.com/hu/allasok/kulso/576788) – Trnavský kraj · **65**
+- [Vodič/ka nákladnej prepravy 6 dní práca / 6 dní voľno](https://haszno.com/hu/allasok/kulso/576788) – Trnavský kraj · **67**
 
 ## Z - TRADE SK s. r. o. (1)
 

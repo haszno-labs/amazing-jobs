@@ -66,9 +66,9 @@ Haszno Score: **68**/100
 
 ## CookUnity (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **75**
+- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **77**
 
 ## DHNN (1)
 
@@ -243,9 +243,9 @@ Haszno Score: **73**/100
 
 ## Spyrosoft Ltd (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Argentina · **88**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/666356) – Argentina · **85**
 
 ## Superside (1)
 

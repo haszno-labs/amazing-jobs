@@ -25,9 +25,9 @@ Haszno Score: **72**/100
 
 ## Neolytix (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Spanish Bilingual Medical Virtual Assistant](https://haszno.com/hu/allasok/kulso/609543) – Bolivia · **73**
+- [Spanish Bilingual Medical Virtual Assistant](https://haszno.com/hu/allasok/kulso/609543) – Bolivia · **75**
 
 ## Sweetcarolinatravels (1)
 

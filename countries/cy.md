@@ -1,6 +1,6 @@
 # Cyprus – Ciprus
 
-16 open jobs · 10 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+16 open jobs · 10 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@
 
 ## Agentúra PRO-STAFF s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Hotelový personál v 4 a 5-hviezdičkových hoteloch na Cypre - strava a ubytovanie zabezpečené, vhodné aj pre páry a študentov](https://haszno.com/hu/allasok/kulso/579235) – Cyprus · **79**
+- [Hotelový personál v 4 a 5-hviezdičkových hoteloch na Cypre - strava a ubytovanie zabezpečené, vhodné aj pre páry a študentov](https://haszno.com/hu/allasok/kulso/579235) – Cyprus · **81**
 
 ## Citrus Systems (1)
 
@@ -34,9 +34,9 @@ Haszno Score: **80**/100
 
 ## HyperHug (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **76**
+- [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **74**
 - [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – Cyprus · remote · **71**
 - [Senior VFX Artist](https://haszno.com/hu/allasok/kulso/476572) – Cyprus · remote · **71**
 
@@ -54,13 +54,13 @@ Haszno Score: **80**/100
 
 ## SATUR TRAVEL a.s. (5)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Speváčka / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/556325) – Cyprus, Grécko, Turecko · **82**
-- [Plavecký tréner / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/554346) – Cyprus, Grécko, Turecko · **82**
-- [Futbalový tréner / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/554344) – Cyprus, Grécko, Turecko · **82**
-- [Tréner / Animátor voľného času, leto 2027](https://haszno.com/hu/allasok/kulso/554342) – Cyprus, Grécko, Turecko · **82**
-- [Animátor voľného času pre dospelých, leto 2027](https://haszno.com/hu/allasok/kulso/554339) – Cyprus, Grécko, Turecko · **82**
+- [Speváčka / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/556325) – Cyprus, Grécko, Turecko · **84**
+- [Plavecký tréner / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/554346) – Cyprus, Grécko, Turecko · **84**
+- [Futbalový tréner / Animátor na leto 2027](https://haszno.com/hu/allasok/kulso/554344) – Cyprus, Grécko, Turecko · **84**
+- [Tréner / Animátor voľného času, leto 2027](https://haszno.com/hu/allasok/kulso/554342) – Cyprus, Grécko, Turecko · **84**
+- [Animátor voľného času pre dospelých, leto 2027](https://haszno.com/hu/allasok/kulso/554339) – Cyprus, Grécko, Turecko · **84**
 
 ## Sumsub (1)
 

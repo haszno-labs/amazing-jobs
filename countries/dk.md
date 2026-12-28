@@ -1,6 +1,6 @@
 # Denmark – Dánia
 
-13 open jobs · 12 companies · Haszno Score 70/100
+13 open jobs · 12 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,10 +60,10 @@ Haszno Score: **66**/100
 
 ## Skillbourg (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Cloud Engineer (Azure)](https://haszno.com/hu/allasok/kulso/621472) – Danemarca · remote · **73**
-- [Product Owner](https://haszno.com/hu/allasok/kulso/621470) – Danemarca · remote · **73**
+- [Cloud Engineer (Azure)](https://haszno.com/hu/allasok/kulso/621472) – Danemarca · remote · **75**
+- [Product Owner](https://haszno.com/hu/allasok/kulso/621470) – Danemarca · remote · **75**
 
 ## Tryg (1)
 

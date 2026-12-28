@@ -1,23 +1,23 @@
 # Trebišov · Slovakia – Szlovákia
 
-26 open jobs · 18 companies · Haszno Score 70/100
+26 open jobs · 18 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## adapa Slovakia Trebisov s.r.o. (4)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Pomocný/á operátor/ka hĺbkotlače na potlač obalového materiálu](https://haszno.com/hu/allasok/kulso/595104) – Cukrovarská 8/32, Trebišov · **73**
-- [Operátor/ka laminovacieho stroja](https://haszno.com/hu/allasok/kulso/595100) – Cukrovarská 8/32, Trebišov · **73**
-- [Elektrikár/ka](https://haszno.com/hu/allasok/kulso/582043) – Cukrovarská 8/32, Trebišov · **77**
-- [Production Planner (m/f)](https://haszno.com/hu/allasok/kulso/576408) – Cukrovarská 8/32, Trebišov · **72**
+- [Pomocný/á operátor/ka hĺbkotlače na potlač obalového materiálu](https://haszno.com/hu/allasok/kulso/595104) – Cukrovarská 8/32, Trebišov · **70**
+- [Operátor/ka laminovacieho stroja](https://haszno.com/hu/allasok/kulso/595100) – Cukrovarská 8/32, Trebišov · **70**
+- [Elektrikár/ka](https://haszno.com/hu/allasok/kulso/582043) – Cukrovarská 8/32, Trebišov · **79**
+- [Production Planner (m/f)](https://haszno.com/hu/allasok/kulso/576408) – Cukrovarská 8/32, Trebišov · **74**
 
 ## ATALIAN SK s. r. o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Upratovač - Trebišov](https://haszno.com/hu/allasok/kulso/556588) – M. R. Štefánika, Trebišov · **70**
+- [Upratovač - Trebišov](https://haszno.com/hu/allasok/kulso/556588) – M. R. Štefánika, Trebišov · **72**
 
 ## CHIRAMAX, s.r.o. (1)
 
@@ -39,15 +39,15 @@ Haszno Score: **68**/100
 
 ## EKOPLAST RA s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Anketár](https://haszno.com/hu/allasok/kulso/592345) – Trebišov · **71**
+- [Anketár](https://haszno.com/hu/allasok/kulso/592345) – Trebišov · **73**
 
 ## Grafton Slovakia s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Operátor/ka výroby v elektrovýrobe - 13.plat, bonusy, zvoz zo smeru Trebišov](https://haszno.com/hu/allasok/kulso/592623) – Trebišov · **73**
+- [Operátor/ka výroby v elektrovýrobe - 13.plat, bonusy, zvoz zo smeru Trebišov](https://haszno.com/hu/allasok/kulso/592623) – Trebišov · **75**
 
 ## LEXSTAR, s.r.o. (1)
 
@@ -57,10 +57,10 @@ Haszno Score: **70**/100
 
 ## M.G.M. Logistik GmbH (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Rozbehni nové obchody v M.G.M. Logistik. Hľadáme špeditéra s praxou a chuťou získavať zákazníkov.](https://haszno.com/hu/allasok/kulso/552759) – Trebišov · **70**
-- [Disponent nákladnej dopravy pre vlastný vozový park M.G.M.](https://haszno.com/hu/allasok/kulso/552757) – Trebišov · **78**
+- [Rozbehni nové obchody v M.G.M. Logistik. Hľadáme špeditéra s praxou a chuťou získavať zákazníkov.](https://haszno.com/hu/allasok/kulso/552759) – Trebišov · **72**
+- [Disponent nákladnej dopravy pre vlastný vozový park M.G.M.](https://haszno.com/hu/allasok/kulso/552757) – Trebišov · **80**
 
 ## Mallogistic s.r.o. (1)
 
@@ -70,43 +70,43 @@ Haszno Score: **64**/100
 
 ## Newport Group, a.s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Suplujúci Lektor pre kurz Operátor výroby - Trebišov, Košice, Nové Zámky, Topoľčany, Nitra, Čadca, Dunajská Streda, Komárno](https://haszno.com/hu/allasok/kulso/548939) – Trebišov · **69**
+- [Suplujúci Lektor pre kurz Operátor výroby - Trebišov, Košice, Nové Zámky, Topoľčany, Nitra, Čadca, Dunajská Streda, Komárno](https://haszno.com/hu/allasok/kulso/548939) – Trebišov · **71**
 
 ## Penta Hospitals SK, a. s. (5)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Lekár m/ž (absolvent) Nemocnica Trebišov](https://haszno.com/hu/allasok/kulso/576869) – Trebišov · **69**
-- [Sestra - oddelenie chirurgie + JZS (m/ž)](https://haszno.com/hu/allasok/kulso/576868) – Trebišov · **69**
-- [Lekár (absolvent) ( m/ ž) - Hematológ - Nemocnica Trebišov](https://haszno.com/hu/allasok/kulso/576864) – Trebišov · **69**
-- [Sestra na oddelenie neurológie (m/ž) Nemocnica Trebišov](https://haszno.com/hu/allasok/kulso/576541) – Trebišov · **69**
-- [Sestra na interné oddelenie (m/ž) Nemocnica Trebišov](https://haszno.com/hu/allasok/kulso/576535) – Trebišov · **69**
+- [Lekár m/ž (absolvent) Nemocnica Trebišov](https://haszno.com/hu/allasok/kulso/576869) – Trebišov · **71**
+- [Sestra - oddelenie chirurgie + JZS (m/ž)](https://haszno.com/hu/allasok/kulso/576868) – Trebišov · **71**
+- [Lekár (absolvent) ( m/ ž) - Hematológ - Nemocnica Trebišov](https://haszno.com/hu/allasok/kulso/576864) – Trebišov · **71**
+- [Sestra na oddelenie neurológie (m/ž) Nemocnica Trebišov](https://haszno.com/hu/allasok/kulso/576541) – Trebišov · **71**
+- [Sestra na interné oddelenie (m/ž) Nemocnica Trebišov](https://haszno.com/hu/allasok/kulso/576535) – Trebišov · **71**
 
 ## Sinid International Logistics s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Otvorená pozícia Disponent/ka v špedícii – Trebišov](https://haszno.com/hu/allasok/kulso/595083) – SNP 110, Trebišov · **62**
+- [Otvorená pozícia Disponent/ka v špedícii – Trebišov](https://haszno.com/hu/allasok/kulso/595083) – SNP 110, Trebišov · **57**
 
 ## Slovenská sporiteľňa, a.s. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Konzultant/ Konzultantka Trebišov](https://haszno.com/hu/allasok/kulso/579378) – Trebišov · **67**
+- [Konzultant/ Konzultantka Trebišov](https://haszno.com/hu/allasok/kulso/579378) – Trebišov · **69**
 
 ## Unilabs Slovensko, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Zdravotnícky laborant / ka - klinická biochémia Trebišov](https://haszno.com/hu/allasok/kulso/581752) – Trebišov · **69**
+- [Zdravotnícky laborant / ka - klinická biochémia Trebišov](https://haszno.com/hu/allasok/kulso/581752) – Trebišov · **71**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Osobný poradca/poradkyňa klienta Trebišov](https://haszno.com/hu/allasok/kulso/567084) – Trebišov · **78**
+- [Osobný poradca/poradkyňa klienta Trebišov](https://haszno.com/hu/allasok/kulso/567084) – Trebišov · **80**
 
 ## Yucatan Transport s. r. o. (1)
 
@@ -116,6 +116,6 @@ Haszno Score: **63**/100
 
 ## Železnice Slovenskej republiky (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Rušňovodič - elektromontér / Rušňovodička - elektromontérka pre obvod TV Trebišov](https://haszno.com/hu/allasok/kulso/585124) – Trebišov · **71**
+- [Rušňovodič - elektromontér / Rušňovodička - elektromontérka pre obvod TV Trebišov](https://haszno.com/hu/allasok/kulso/585124) – Trebišov · **73**

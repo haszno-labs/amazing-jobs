@@ -1,12 +1,8 @@
 # Nyíregyháza · Hungary – Magyarország
 
-33 open jobs · 21 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+33 open jobs · 21 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [AI koordinátor és IT adminisztrátor](https://haszno.com/hu/allasok/kulso/741002) – Hubner H Kft. – Nyíregyháza · **83** · 🆕
 
 ## Axpel Composite Hungary Kft. (2)
 
@@ -24,15 +20,15 @@ Haszno Score: **85**/100
 
 ## Caip Hungary Intelligent Cockpit System Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Senior Finance &amp; Tax Accountant](https://haszno.com/hu/allasok/kulso/248673) – Nyíregyháza · **78**
+- [Senior Finance &amp; Tax Accountant](https://haszno.com/hu/allasok/kulso/248673) – Nyíregyháza · **75**
 
 ## Hubner H Kft. (3)
 
 Haszno Score: **81**/100
 
-- [AI koordinátor és IT adminisztrátor](https://haszno.com/hu/allasok/kulso/741002) – Nyíregyháza · **83** · 🆕
+- [AI koordinátor és IT adminisztrátor](https://haszno.com/hu/allasok/kulso/741002) – Nyíregyháza · **83**
 - [Gumitermék gyártó / sorjázó](https://haszno.com/hu/allasok/kulso/703644) – Nyíregyháza · **83**
 - [Controller](https://haszno.com/hu/allasok/kulso/324426) – Nyíregyháza · **78**
 
@@ -69,9 +65,9 @@ Haszno Score: **69**/100
 
 ## Minczer Laszlo Ferenc (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Járműszerelő](https://haszno.com/hu/allasok/kulso/546280) – Nyíregyháza · **68**
+- [Járműszerelő](https://haszno.com/hu/allasok/kulso/546280) – Nyíregyháza · **70**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
@@ -141,7 +137,7 @@ Haszno Score: **72**/100
 
 ## Work Vox B V (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/546282) – Nyíregyháza · **66**
-- [Pénzügyi, gazdasági vezető / Főkönyvelő](https://haszno.com/hu/allasok/kulso/546281) – Nyíregyháza · **66**
+- [Irodai adminisztrátor](https://haszno.com/hu/allasok/kulso/546282) – Nyíregyháza · **68**
+- [Pénzügyi, gazdasági vezető / Főkönyvelő](https://haszno.com/hu/allasok/kulso/546281) – Nyíregyháza · **68**

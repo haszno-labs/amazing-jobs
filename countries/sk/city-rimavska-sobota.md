@@ -1,38 +1,38 @@
 # Rimavská Sobota · Slovakia – Szlovákia
 
-34 open jobs · 23 companies · Haszno Score 71/100
+34 open jobs · 23 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## ALS SK, s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Koordinátor/ka vzorkárov pre analytické laboratóriá](https://haszno.com/hu/allasok/kulso/557271) – Rimavská Sobota · **72**
+- [Koordinátor/ka vzorkárov pre analytické laboratóriá](https://haszno.com/hu/allasok/kulso/557271) – Rimavská Sobota · **74**
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Pomocný pracovník na predajni (Rimavská Sobota)](https://haszno.com/hu/allasok/kulso/582386) – Rimavská Sobota · **75**
+- [Pomocný pracovník na predajni (Rimavská Sobota)](https://haszno.com/hu/allasok/kulso/582386) – Rimavská Sobota · **77**
 
 ## GBS s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Account manažér/manažérka a koordinátor/koordinátorka tímu v marketingovej agentúre](https://haszno.com/hu/allasok/kulso/554780) – Petra Hostinského 2671, Rimavská Sobota · **77**
+- [Account manažér/manažérka a koordinátor/koordinátorka tímu v marketingovej agentúre](https://haszno.com/hu/allasok/kulso/554780) – Petra Hostinského 2671, Rimavská Sobota · **79**
 
 ## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Klientsky poradca/poradkyňa Rimavská Sobota, Lučenec, Poltár](https://haszno.com/hu/allasok/kulso/587999) – Rimavská Sobota · **59**
+- [Klientsky poradca/poradkyňa Rimavská Sobota, Lučenec, Poltár](https://haszno.com/hu/allasok/kulso/587999) – Rimavská Sobota · **61**
 
 ## Globactive s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Špecialista zákazníckeho servisu, pokladne a fakturácie](https://haszno.com/hu/allasok/kulso/565022) – Rimavská Sobota · **77**
+- [Špecialista zákazníckeho servisu, pokladne a fakturácie](https://haszno.com/hu/allasok/kulso/565022) – Rimavská Sobota · **79**
 
 ## GOLD CHOICE s.r.o (2)
 
@@ -43,22 +43,22 @@ Haszno Score: **77**/100
 
 ## Goldrein Plus s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Upratovačka s invalidným dôchodkom - Okresný súd Rimavská Sobota (zmluva na 3 hodiny)](https://haszno.com/hu/allasok/kulso/595208) – Okresný súd Rimavská Sobota, Námestie Mihálya Tompu, Rimavská Sobota · **64**
+- [Upratovačka s invalidným dôchodkom - Okresný súd Rimavská Sobota (zmluva na 3 hodiny)](https://haszno.com/hu/allasok/kulso/595208) – Okresný súd Rimavská Sobota, Námestie Mihálya Tompu, Rimavská Sobota · **66**
 
 ## Lekárne Dr.Max (2)
 
 Haszno Score: **69**/100
 
-- [Farmaceutický/á laborant/ka - Rimavská Sobota](https://haszno.com/hu/allasok/kulso/595136) – Rimavská Sobota · **67**
-- [Farmaceut/ka - Rimavská Sobota](https://haszno.com/hu/allasok/kulso/584483) – Rimavská Sobota · **71**
+- [Farmaceutický/á laborant/ka - Rimavská Sobota](https://haszno.com/hu/allasok/kulso/595136) – Rimavská Sobota · **64**
+- [Farmaceut/ka - Rimavská Sobota](https://haszno.com/hu/allasok/kulso/584483) – Rimavská Sobota · **73**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [GL Accountant](https://haszno.com/hu/allasok/kulso/615944) – Rimavská Sobota · **84**
+- [GL Accountant](https://haszno.com/hu/allasok/kulso/615944) – Rimavská Sobota · **86**
 
 ## MIMESIS NÁBYTOK, s.r.o. (1)
 
@@ -68,22 +68,22 @@ Haszno Score: **77**/100
 
 ## Modivo Slovakia, s. r. o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Predavač/ka na skrátený 20 hod. úväzok v predajni Worldbox Rimavská Sobota (m/ž)](https://haszno.com/hu/allasok/kulso/582117) – Rimavská Sobota · **66**
-- [Brigáda v predajni Worldbox Rimavská Sobota (m/ž)](https://haszno.com/hu/allasok/kulso/582115) – Rimavská Sobota · **67**
+- [Predavač/ka na skrátený 20 hod. úväzok v predajni Worldbox Rimavská Sobota (m/ž)](https://haszno.com/hu/allasok/kulso/582117) – Rimavská Sobota · **68**
+- [Brigáda v predajni Worldbox Rimavská Sobota (m/ž)](https://haszno.com/hu/allasok/kulso/582115) – Rimavská Sobota · **69**
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
 
-Haszno Score: **54**/100
+Haszno Score: **56**/100
 
-- [Špecialista/špecialistka starostlivosti o zákazníka - Partnerská Telekom centrum Rimavská Sobota](https://haszno.com/hu/allasok/kulso/585738) – Rimavská Sobota · **54**
+- [Špecialista/špecialistka starostlivosti o zákazníka - Partnerská Telekom centrum Rimavská Sobota](https://haszno.com/hu/allasok/kulso/585738) – Rimavská Sobota · **56**
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Osobný bankár - Rimavská Sobota (M/Ž)](https://haszno.com/hu/allasok/kulso/567102) – Rimavská Sobota · **77**
+- [Osobný bankár - Rimavská Sobota (M/Ž)](https://haszno.com/hu/allasok/kulso/567102) – Rimavská Sobota · **79**
 
 ## reflexGroup Rimavská Sobota k. s. (6)
 
@@ -98,41 +98,41 @@ Haszno Score: **67**/100
 
 ## ROZVOJOVÁ AGENTÚRA Banskobystrického samosprávneho kraja, n. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Praktická sestra / sestra](https://haszno.com/hu/allasok/kulso/587112) – Rimavská Sobota · **69**
+- [Praktická sestra / sestra](https://haszno.com/hu/allasok/kulso/587112) – Rimavská Sobota · **71**
 
 ## Stredoslovenská vodárenská prevádzková spoločnosť, a.s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Riadič pracovných strojov / riadička pracovných strojov](https://haszno.com/hu/allasok/kulso/576569) – Rimavská Sobota · **74**
+- [Riadič pracovných strojov / riadička pracovných strojov](https://haszno.com/hu/allasok/kulso/576569) – Rimavská Sobota · **76**
 
 ## Súkromné hudobné a dramatické konzervatórium, Školská 31, Rimavská Sobota (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Učiteľ/ka SŠ - Nemecký jazyk](https://haszno.com/hu/allasok/kulso/574981) – Súkromné hudobné a dramatické konzervatórium Rimavská Sobota, Školská, Rimavská Sobota · **64**
+- [Učiteľ/ka SŠ - Nemecký jazyk](https://haszno.com/hu/allasok/kulso/574981) – Súkromné hudobné a dramatické konzervatórium Rimavská Sobota, Školská, Rimavská Sobota · **66**
 
 ## Tatra banka, a.s. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Promotér/ka pre Raiffeisen banku v Rimavskej Sobote](https://haszno.com/hu/allasok/kulso/556028) – Rimavská Sobota · **78**
+- [Promotér/ka pre Raiffeisen banku v Rimavskej Sobote](https://haszno.com/hu/allasok/kulso/556028) – Rimavská Sobota · **80**
 
 ## TAURIS, a.s. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Junior personálny referent / referentka - zastupovanie počas MD a RD](https://haszno.com/hu/allasok/kulso/615965) – Potravinárska 6, Rimavská Sobota · **84**
-- [Pomocný kuchár /ka](https://haszno.com/hu/allasok/kulso/567187) – Potravinárska 6, Rimavská Sobota · **79**
+- [Junior personálny referent / referentka - zastupovanie počas MD a RD](https://haszno.com/hu/allasok/kulso/615965) – Potravinárska 6, Rimavská Sobota · **86**
+- [Pomocný kuchár /ka](https://haszno.com/hu/allasok/kulso/567187) – Potravinárska 6, Rimavská Sobota · **81**
 
 ## TE Connectivity Slovakia s.r.o (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Tactical Buyer](https://haszno.com/hu/allasok/kulso/588389) – Rimavská Sobota · **83**
-- [Koordinátor/ka dopravy](https://haszno.com/hu/allasok/kulso/576754) – Petra Hostinského, Rimavská Sobota · **77**
+- [Tactical Buyer](https://haszno.com/hu/allasok/kulso/588389) – Rimavská Sobota · **85**
+- [Koordinátor/ka dopravy](https://haszno.com/hu/allasok/kulso/576754) – Petra Hostinského, Rimavská Sobota · **79**
 
 ## TOPPRES D.A., spol. s r.o. (1)
 
@@ -142,13 +142,13 @@ Haszno Score: **64**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Poradca/Poradkyňa klienta Rimavská Sobota](https://haszno.com/hu/allasok/kulso/567199) – Rimavská Sobota · **73**
+- [Poradca/Poradkyňa klienta Rimavská Sobota](https://haszno.com/hu/allasok/kulso/567199) – Rimavská Sobota · **75**
 
 ## YURA ELTEC Corporation Slovakia, s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Administratívny pracovník / Administratívna pracovníčka oddelenia HR so znalosťou anglického jazyka](https://haszno.com/hu/allasok/kulso/595211) – Rimavská Sobota · **68**
-- [Údržbár/Údržbárka budov a zariadení](https://haszno.com/hu/allasok/kulso/579105) – Rimavská Sobota · **75**
+- [Administratívny pracovník / Administratívna pracovníčka oddelenia HR so znalosťou anglického jazyka](https://haszno.com/hu/allasok/kulso/595211) – Rimavská Sobota · **70**
+- [Údržbár/Údržbárka budov a zariadení](https://haszno.com/hu/allasok/kulso/579105) – Rimavská Sobota · **77**

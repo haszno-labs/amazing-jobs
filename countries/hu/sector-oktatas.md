@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-84 open jobs · 62 companies · Haszno Score 74/100
+87 open jobs · 64 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -48,9 +48,9 @@ Haszno Score: **75**/100
 
 ## Bps Tanulok Egyesulete (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **83**
+- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **78**
 
 ## Brit Magyar Oktatasert Alapítvány (2)
 
@@ -97,9 +97,9 @@ Haszno Score: **87**/100
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Termelési oktató](https://haszno.com/hu/allasok/kulso/192970) – Debrecen · **71**
+- [Termelési oktató](https://haszno.com/hu/allasok/kulso/192970) – Debrecen · **74**
 
 ## DATAPAO (1)
 
@@ -126,10 +126,11 @@ Haszno Score: **75**/100
 
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/234216) – Budapest · **75**
 
-## Dunaújvárosi Tankerületi Központ (3)
+## Dunaújvárosi Tankerületi Központ (4)
 
 Haszno Score: **78**/100
 
+- [tanító](https://haszno.com/hu/allasok/kulso/754816) – Sárkeresztúr · **78**
 - [Német nyelv-bármely szakos tanár](https://haszno.com/hu/allasok/kulso/716694) – Sárkeresztúr · **78**
 - [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/716693) – Sárkeresztúr · **78**
 - [Magyar nyelv és irodalom szakos tanár](https://haszno.com/hu/allasok/kulso/716692) – Sárkeresztúr · **78**
@@ -174,9 +175,9 @@ Haszno Score: **64**/100
 
 ## Furge Diak Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Tesztlabor gyakornok](https://haszno.com/hu/allasok/kulso/650838) – Bicske · **80**
+- [Tesztlabor gyakornok](https://haszno.com/hu/allasok/kulso/650838) – Bicske · **78**
 
 ## Gyori Szakkepzesi Centrum (1)
 
@@ -189,6 +190,12 @@ Haszno Score: **76**/100
 Haszno Score: **74**/100
 
 - [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **74**
+
+## Győrladaméri Kismanó Bölcsőde (1)
+
+Haszno Score: **83**/100
+
+- [Kisgyermeknevelő](https://haszno.com/hu/allasok/kulso/754796) – Győrladamér · **83**
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (4)
 
@@ -244,6 +251,12 @@ Haszno Score: **73**/100
 
 - [Óvodai dajka](https://haszno.com/hu/allasok/kulso/659256) – Keszthely · **73**
 
+## KŐBÁNYAI EGYESÍTETT ÓVODA (1)
+
+Haszno Score: **85**/100
+
+- [óvodapedagógus](https://haszno.com/hu/allasok/kulso/754808) – Budapest · **85**
+
 ## Krka Magyarország Kft. (1)
 
 Haszno Score: **68**/100
@@ -252,10 +265,10 @@ Haszno Score: **68**/100
 
 ## Kucko (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/601365) – Maganovoda · **68**
-- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/572046) – Maganovoda · **66**
+- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/601365) – Maganovoda · **70**
+- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/572046) – Maganovoda · **68**
 
 ## Laura Vicuna Romai Katolikus Ovoda (1)
 
@@ -307,10 +320,10 @@ Haszno Score: **78**/100
 
 ## Rgm Solution Kft. (2)
 
-Haszno Score: **63**/100
+Haszno Score: **66**/100
 
-- [Papíripari és csomagolástechnológiai szakoktató](https://haszno.com/hu/allasok/kulso/417711) – Hungary · **65**
-- [Villamosmérnök szakoktató](https://haszno.com/hu/allasok/kulso/192974) – Hungary · **61**
+- [Papíripari és csomagolástechnológiai szakoktató](https://haszno.com/hu/allasok/kulso/417711) – Hungary · **68**
+- [Villamosmérnök szakoktató](https://haszno.com/hu/allasok/kulso/192974) – Hungary · **64**
 
 ## Sárospataki Tankerületi Központ (2)
 
@@ -370,9 +383,9 @@ Haszno Score: **70**/100
 
 ## Teleki Blanka Kozgazdasagi Technikum (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Matematika-bármely szakos oktató](https://haszno.com/hu/allasok/kulso/572057) – Budapest · **63**
+- [Matematika-bármely szakos oktató](https://haszno.com/hu/allasok/kulso/572057) – Budapest · **65**
 
 ## Third-Party Job Posts (1)
 
@@ -382,15 +395,15 @@ Haszno Score: **75**/100
 
 ## Uj Suli Alapitvanyi Altalanos (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/572056) – Iskola · **71**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/572056) – Iskola · **73**
 
 ## Váci Tankerületi Központ (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **73**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/539293) – Vác · **75**
 
 ## wppmedia (1)
 

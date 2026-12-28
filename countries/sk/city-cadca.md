@@ -1,15 +1,15 @@
 # Čadca · Slovakia – Szlovákia
 
-15 open jobs · 13 companies · Haszno Score 72/100
+15 open jobs · 13 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## APIS Plastic Slovakia s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Supervízor skladu a logistiky (m/ž)](https://haszno.com/hu/allasok/kulso/575228) – Podzávoz, Čadca · **79**
-- [Referent pre oblasť životného prostredia (m/ž)](https://haszno.com/hu/allasok/kulso/546380) – Podzávoz 3240, Čadca · **82**
+- [Supervízor skladu a logistiky (m/ž)](https://haszno.com/hu/allasok/kulso/575228) – Podzávoz, Čadca · **81**
+- [Referent pre oblasť životného prostredia (m/ž)](https://haszno.com/hu/allasok/kulso/546380) – Podzávoz 3240, Čadca · **84**
 
 ## ČSOB Finančná skupina (1)
 
@@ -19,9 +19,9 @@ Haszno Score: **78**/100
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Operátor/operátorka výroby a balenia](https://haszno.com/hu/allasok/kulso/576509) – Čadca · **77**
+- [Operátor/operátorka výroby a balenia](https://haszno.com/hu/allasok/kulso/576509) – Čadca · **79**
 
 ## Manuvia, a. s. (2)
 
@@ -44,27 +44,27 @@ Haszno Score: **74**/100
 
 ## Predajno-servisná sieť a importér Škoda Auto (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Automechanik/autoelektrikár](https://haszno.com/hu/allasok/kulso/585255) – Čadca · **59**
+- [Automechanik/autoelektrikár](https://haszno.com/hu/allasok/kulso/585255) – Čadca · **61**
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Osobný bankár - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/576357) – Čadca · **79**
+- [Osobný bankár - Čadca (M/Ž)](https://haszno.com/hu/allasok/kulso/576357) – Čadca · **81**
 
 ## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Balič/ka vo výrobnej spoločnosti v Čadci. Práca na tri zmeny.](https://haszno.com/hu/allasok/kulso/554644) – Podzávoz, Čadca · **72**
+- [Balič/ka vo výrobnej spoločnosti v Čadci. Práca na tri zmeny.](https://haszno.com/hu/allasok/kulso/554644) – Podzávoz, Čadca · **74**
 
 ## Slovexperta, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Technik/ Technička pre obhliadky motorových vozidiel Čadca](https://haszno.com/hu/allasok/kulso/566471) – Čadca · **80**
+- [Technik/ Technička pre obhliadky motorových vozidiel Čadca](https://haszno.com/hu/allasok/kulso/566471) – Čadca · **82**
 
 ## SYSTEM - SK s.r.o. (1)
 
@@ -74,9 +74,9 @@ Haszno Score: **77**/100
 
 ## Tatra banka, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Poradca Raiffeisen banky pre Čadcu](https://haszno.com/hu/allasok/kulso/575422) – Čadca · **77**
+- [Poradca Raiffeisen banky pre Čadcu](https://haszno.com/hu/allasok/kulso/575422) – Čadca · **79**
 
 ## VMSGroup s.r.o. (1)
 

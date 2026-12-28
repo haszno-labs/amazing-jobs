@@ -1,6 +1,6 @@
 # Zavar · Slovakia – Szlovákia
 
-16 open jobs · 6 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+16 open jobs · 6 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,23 +10,23 @@
 
 ## COS s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Špecialista/špecialistka logistiky - zástup počas MD/RD](https://haszno.com/hu/allasok/kulso/587778) – CTPark Trnava, Prílohy, Zavar · **75**
-- [Operátor/Operátorka výroby - – práca na prípravku a zváranie MIG](https://haszno.com/hu/allasok/kulso/567216) – CT Park, Prílohy, Zavar, Trnava Region · **77**
+- [Špecialista/špecialistka logistiky - zástup počas MD/RD](https://haszno.com/hu/allasok/kulso/587778) – CTPark Trnava, Prílohy, Zavar · **77**
+- [Operátor/Operátorka výroby - – práca na prípravku a zváranie MIG](https://haszno.com/hu/allasok/kulso/567216) – CT Park, Prílohy, Zavar, Trnava Region · **79**
 
 ## DATALOGIC SLOVAKIA, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Global planner](https://haszno.com/hu/allasok/kulso/549854) – DATALOGIC SLOVAKIA, s.r.o., Zavar · **80**
+- [Global planner](https://haszno.com/hu/allasok/kulso/549854) – DATALOGIC SLOVAKIA, s.r.o., Zavar · **82**
 
 ## DRAFTCOM s.r.o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Automechanik 18€hod + príplatky](https://haszno.com/hu/allasok/kulso/594777) – Automobilová 1, Zavar · **69**
-- [Operátor](https://haszno.com/hu/allasok/kulso/547330) – Prílohy, Zavar · **76**
+- [Automechanik 18€hod + príplatky](https://haszno.com/hu/allasok/kulso/594777) – Automobilová 1, Zavar · **71**
+- [Operátor](https://haszno.com/hu/allasok/kulso/547330) – Prílohy, Zavar · **78**
 
 ## INDEX NOSLUŠ s.r.o. (6)
 
@@ -41,15 +41,15 @@ Haszno Score: **77**/100
 
 ## Martur Slovakia Automotive Seating and Interiors s. r. o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Shiftleader logistiky - víkendová zmena (m/ž)](https://haszno.com/hu/allasok/kulso/576517) – Martur Slovakia Automotive Seating and Interiors s. r. o., Prílohy, Zavar · **66**
-- [Skladník/čka s VZV](https://haszno.com/hu/allasok/kulso/575226) – Martur Slovakia Automotive Seating and Interiors s. r. o., Prílohy, Zavar · **69**
+- [Shiftleader logistiky - víkendová zmena (m/ž)](https://haszno.com/hu/allasok/kulso/576517) – Martur Slovakia Automotive Seating and Interiors s. r. o., Prílohy, Zavar · **68**
+- [Skladník/čka s VZV](https://haszno.com/hu/allasok/kulso/575226) – Martur Slovakia Automotive Seating and Interiors s. r. o., Prílohy, Zavar · **71**
 
 ## Stellantis (Trnavská automobilka) (3)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Pracuj cez víkend a týždeň budeš mať voľný. Hľadáme novú posilu do tímu na pozíciu\: Retušér zvarovne (m/ž)](https://haszno.com/hu/allasok/kulso/609100) – Automobilová, Zavar · **74**
-- [Hľadáme novú posilu do tímu na pozíciu retušér - analytik pre sektory deformácia, elektrika, mechanika, interiér/exteriér (m/ž)](https://haszno.com/hu/allasok/kulso/609094) – Automobilová, Zavar · **74**
-- [Hľadáme novú posilu do tímu na pozíciu retušér - analytik pre sektory deformácia, elektrika, mechanika, interiér/exteriér (m/ž)](https://haszno.com/hu/allasok/kulso/566469) – Automobilová, Zavar · **69**
+- [Pracuj cez víkend a týždeň budeš mať voľný. Hľadáme novú posilu do tímu na pozíciu\: Retušér zvarovne (m/ž)](https://haszno.com/hu/allasok/kulso/609100) – Automobilová, Zavar · **76**
+- [Hľadáme novú posilu do tímu na pozíciu retušér - analytik pre sektory deformácia, elektrika, mechanika, interiér/exteriér (m/ž)](https://haszno.com/hu/allasok/kulso/609094) – Automobilová, Zavar · **76**
+- [Hľadáme novú posilu do tímu na pozíciu retušér - analytik pre sektory deformácia, elektrika, mechanika, interiér/exteriér (m/ž)](https://haszno.com/hu/allasok/kulso/566469) – Automobilová, Zavar · **71**

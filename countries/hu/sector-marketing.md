@@ -127,9 +127,9 @@ Haszno Score: **76**/100
 
 ## Clario (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Imaging Research Associate I](https://haszno.com/hu/allasok/kulso/103598) – Hungary · remote · **71**
+- [Imaging Research Associate I](https://haszno.com/hu/allasok/kulso/103598) – Hungary · remote · **69**
 
 ## Coca Cola Hbc Magyarország Kft. (2)
 
@@ -250,10 +250,10 @@ Haszno Score: **66**/100
 
 ## Grafton Recruitment (2)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Be Part of Something New! Brand-New Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/654118) – Budapest · **69**
-- [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **73**
+- [Be Part of Something New! Brand-New Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/654118) – Budapest · **65**
+- [Be Part of Building a Brand-New Finance Shared Services Centre in Budapest!](https://haszno.com/hu/allasok/kulso/624263) – Budapest · **69**
 
 ## Hc Linear Kft. (1)
 
@@ -406,9 +406,9 @@ Haszno Score: **70**/100
 
 ## Malom Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/185679) – Budapest · **66**
+- [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/185679) – Budapest · **69**
 
 ## MANGO (1)
 
@@ -526,11 +526,11 @@ Haszno Score: **82**/100
 
 ## Opella (3)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Brand Communication &amp; Content Lead, CEE](https://haszno.com/hu/allasok/kulso/676897) – Budapest · **78**
-- [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Budapest · **78**
-- [Brand Manager](https://haszno.com/hu/allasok/kulso/539277) – Hungary · **49**
+- [Brand Communication &amp; Content Lead, CEE](https://haszno.com/hu/allasok/kulso/676897) – Budapest · **80**
+- [HCP Omnichannel Marketing Lead – CEE](https://haszno.com/hu/allasok/kulso/633719) – Budapest · **80**
+- [Brand Manager](https://haszno.com/hu/allasok/kulso/539277) – Hungary · **51**
 
 ## Orszagos Nepegeszsegugyi Intézet (1)
 
@@ -540,9 +540,9 @@ Haszno Score: **77**/100
 
 ## OTP Bank (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Prémium ügyfélkapcsolati tanácsadó-1075 Budapest, Károly krt. 25.](https://haszno.com/hu/allasok/kulso/653363) – Budapest · **86**
+- [Prémium ügyfélkapcsolati tanácsadó-1075 Budapest, Károly krt. 25.](https://haszno.com/hu/allasok/kulso/653363) – Budapest · **88**
 
 ## Pannon Work Iskolaszövetkezet (1)
 
@@ -663,9 +663,9 @@ Haszno Score: **73**/100
 
 ## Tesco Global Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **83**
+- [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **81**
 
 ## Tessero (1)
 

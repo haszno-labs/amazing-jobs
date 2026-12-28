@@ -9,7 +9,7 @@
 - [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Dauch – Miskolc · **76** · 🆕
 - [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Sanofi – Miskolc · **80** · 🆕
 - [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Sanofi – Miskolc · **80** · 🆕
-- [Üzletvezető gyakornok - Miskolc Nagyváthy](https://haszno.com/hu/allasok/kulso/750161) – JYSK – Miskolc · **83** · 🆕
+- [Üzletvezető gyakornok - Miskolc Nagyváthy](https://haszno.com/hu/allasok/kulso/750161) – JYSK – Miskolc · **78** · 🆕
 
 ## Aranyablak Kft. (1)
 
@@ -74,9 +74,9 @@ Haszno Score: **75**/100
 
 ## Deichmann (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **69**
+- [Eladó](https://haszno.com/hu/allasok/kulso/592754) – Miskolc · **71**
 
 ## DHL Supply Chain (1)
 
@@ -102,9 +102,9 @@ Haszno Score: **83**/100
 
 ## Hell Energy Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Miskolc · **78**
+- [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Miskolc · **73**
 
 ## Humán Centrum Kft. (2)
 
@@ -129,9 +129,9 @@ Haszno Score: **77**/100
 
 ## JYSK (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Üzletvezető gyakornok - Miskolc Nagyváthy](https://haszno.com/hu/allasok/kulso/750161) – Miskolc · **83** · 🆕
+- [Üzletvezető gyakornok - Miskolc Nagyváthy](https://haszno.com/hu/allasok/kulso/750161) – Miskolc · **78** · 🆕
 
 ## K H Bank Zrt. (2)
 
@@ -205,9 +205,9 @@ Haszno Score: **73**/100
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **80**
+- [Back Office &amp; Office Administration Intern – Miskolc - Diákmunka](https://haszno.com/hu/allasok/kulso/619692) – Miskolc · **76**
 
 ## wherewework Jobs (7)
 

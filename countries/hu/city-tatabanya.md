@@ -22,9 +22,9 @@ Haszno Score: **78**/100
 
 ## Delego Szemelyzeti Szolgáltató Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/572069) – Tatabánya · **71**
+- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/572069) – Tatabánya · **73**
 
 ## Grundfos Magyarország Kft. (1)
 
@@ -46,9 +46,9 @@ Haszno Score: **85**/100
 
 ## KEYENCE CORPORATION (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Sales Engineer - Tatabánya](https://haszno.com/hu/allasok/kulso/655425) – Tatabánya · **78**
+- [Sales Engineer - Tatabánya](https://haszno.com/hu/allasok/kulso/655425) – Tatabánya · **73**
 
 ## Lipoti Sutoipari Kft. (1)
 

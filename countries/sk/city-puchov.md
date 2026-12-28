@@ -1,26 +1,26 @@
 # Púchov · Slovakia – Szlovákia
 
-21 open jobs · 13 companies · Haszno Score 73/100
+21 open jobs · 13 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## AGROFARMA, spol. s r. o. Červený Kameň (okres Ilava) (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Zootechnik/Chovateľ oviec - Púchov, Ilava m/ž](https://haszno.com/hu/allasok/kulso/576678) – Horenická Hôrka, Lednické Rovne, Púchov · **69**
+- [Zootechnik/Chovateľ oviec - Púchov, Ilava m/ž](https://haszno.com/hu/allasok/kulso/576678) – Horenická Hôrka, Lednické Rovne, Púchov · **71**
 
 ## Continental Tires Slovakia, s.r.o. (7)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Elektronik/čka - Údržba. Nástupný bonus 1000 eur.](https://haszno.com/hu/allasok/kulso/591003) – Púchov · **75**
-- [Práca vo výrobe - transport materiálov manipulačnou technikou - školenie Ti zabezpečíme!](https://haszno.com/hu/allasok/kulso/567047) – Púchov · **76**
-- [Študuješ technický odbor? Získaj reálne skúsenosti s CAD, simuláciami a vývojom.](https://haszno.com/hu/allasok/kulso/566429) – Púchov · **78**
-- [IT Specialist for simulation software (m/f/d)](https://haszno.com/hu/allasok/kulso/557520) – Púchov · **76**
-- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/557377) – Púchov · **78**
-- [Pracujte u nás ako výrobný pracovník/čka - konfekcionár/konfekcionárka a získajte nástupný bonus 600€](https://haszno.com/hu/allasok/kulso/550094) – Púchov · **78**
-- [Výrobný pracovník/čka - gumárenský priemysel. Atraktívne benefity a zabezpečené ubytovanie.](https://haszno.com/hu/allasok/kulso/549143) – Púchov · **78**
+- [Elektronik/čka - Údržba. Nástupný bonus 1000 eur.](https://haszno.com/hu/allasok/kulso/591003) – Púchov · **77**
+- [Práca vo výrobe - transport materiálov manipulačnou technikou - školenie Ti zabezpečíme!](https://haszno.com/hu/allasok/kulso/567047) – Púchov · **78**
+- [Študuješ technický odbor? Získaj reálne skúsenosti s CAD, simuláciami a vývojom.](https://haszno.com/hu/allasok/kulso/566429) – Púchov · **80**
+- [IT Specialist for simulation software (m/f/d)](https://haszno.com/hu/allasok/kulso/557520) – Púchov · **78**
+- [IT Specialist - Software Engineering (Global Tire Testing) (m/f/d)](https://haszno.com/hu/allasok/kulso/557377) – Púchov · **80**
+- [Pracujte u nás ako výrobný pracovník/čka - konfekcionár/konfekcionárka a získajte nástupný bonus 600€](https://haszno.com/hu/allasok/kulso/550094) – Púchov · **80**
+- [Výrobný pracovník/čka - gumárenský priemysel. Atraktívne benefity a zabezpečené ubytovanie.](https://haszno.com/hu/allasok/kulso/549143) – Púchov · **80**
 
 ## EKS CONSULT, s. r. o. (1)
 
@@ -48,23 +48,23 @@ Haszno Score: **72**/100
 
 ## LAMA SK a. s. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Bezpečnostný pracovník na obchodné prevádzky Púchov](https://haszno.com/hu/allasok/kulso/595000) – Púchov · **65**
+- [Bezpečnostný pracovník na obchodné prevádzky Púchov](https://haszno.com/hu/allasok/kulso/595000) – Púchov · **62**
 
 ## Leadec s. r. o. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Čistič priemyselných technológií m/ž- Púchov](https://haszno.com/hu/allasok/kulso/574507) – Terézie Vansovej 1054/45, Horné Kočkovce, Púchov · **68**
-- [Čistič - upratovačka - Púchov](https://haszno.com/hu/allasok/kulso/574506) – Terézie Vansovej 1045/45, Horné Kočkovce, Púchov · **68**
-- [Čistič - upratovač m/ž - Študent/ka na dohodu - Púchov](https://haszno.com/hu/allasok/kulso/574500) – Terézie Vansovej 1045/54, Horné Kočkovce, Púchov · **68**
+- [Čistič priemyselných technológií m/ž- Púchov](https://haszno.com/hu/allasok/kulso/574507) – Terézie Vansovej 1054/45, Horné Kočkovce, Púchov · **70**
+- [Čistič - upratovačka - Púchov](https://haszno.com/hu/allasok/kulso/574506) – Terézie Vansovej 1045/45, Horné Kočkovce, Púchov · **70**
+- [Čistič - upratovač m/ž - Študent/ka na dohodu - Púchov](https://haszno.com/hu/allasok/kulso/574500) – Terézie Vansovej 1045/54, Horné Kočkovce, Púchov · **70**
 
 ## Mäsokombinát Púchov, a.s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Mzdový účtovník / mzdová účtovníčka](https://haszno.com/hu/allasok/kulso/576673) – Vsetínska cesta, Púchov · **74**
+- [Mzdový účtovník / mzdová účtovníčka](https://haszno.com/hu/allasok/kulso/576673) – Vsetínska cesta, Púchov · **76**
 
 ## PIMA, s.r.o. (1)
 
@@ -80,12 +80,12 @@ Haszno Score: **79**/100
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Osobný bankár - Púchov (M/Ž)](https://haszno.com/hu/allasok/kulso/576410) – Púchov · **79**
+- [Osobný bankár - Púchov (M/Ž)](https://haszno.com/hu/allasok/kulso/576410) – Púchov · **81**
 
 ## Veselá veda Slovensko o.z. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Lektor/ka krúžkov Veselá veda Púchov, ZŠ Mládežnícka, streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/609103) – Púchov · **74**
+- [Lektor/ka krúžkov Veselá veda Púchov, ZŠ Mládežnícka, streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/609103) – Púchov · **76**

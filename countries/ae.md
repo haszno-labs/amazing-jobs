@@ -36,9 +36,9 @@ Haszno Score: **75**/100
 
 ## Brain Co. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **67**
+- [Machine Learning Engineer, Applied AI](https://haszno.com/hu/allasok/kulso/585440) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **69**
 
 ## Core42 (1)
 
@@ -81,15 +81,15 @@ Haszno Score: **73**/100
 
 ## Emirates Airlines (1)
 
-Haszno Score: **57**/100
+Haszno Score: **59**/100
 
-- [Emirates Cabin Crew](https://haszno.com/hu/allasok/kulso/587219) – United Arab Emirates · **57**
+- [Emirates Cabin Crew](https://haszno.com/hu/allasok/kulso/587219) – United Arab Emirates · **59**
 
 ## Etihad (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Forward Deployed AI Engineer](https://haszno.com/hu/allasok/kulso/567320) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **64**
+- [Forward Deployed AI Engineer](https://haszno.com/hu/allasok/kulso/567320) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **66**
 
 ## ExtraHop (1)
 
@@ -135,9 +135,9 @@ Haszno Score: **65**/100
 
 ## myAlfred (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **71**
+- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **73**
 
 ## NVIDIA (1)
 
@@ -147,9 +147,9 @@ Haszno Score: **70**/100
 
 ## techcarrot (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/655430) – Dubai, United Arab Emirates · **76**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/655430) – Dubai, United Arab Emirates · **71**
 
 ## Tufin (1)
 

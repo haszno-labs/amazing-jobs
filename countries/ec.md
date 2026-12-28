@@ -1,6 +1,6 @@
 # Ecuador
 
-9 open jobs · 6 companies · Haszno Score 74/100
+9 open jobs · 6 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **76**/100
 
 ## Falcon Funded (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [UGC Creator - Ecuador](https://haszno.com/hu/allasok/kulso/684545) – Ecuador · **75**
+- [UGC Creator - Ecuador](https://haszno.com/hu/allasok/kulso/684545) – Ecuador · **73**
 
 ## Localpayment (1)
 
@@ -35,7 +35,7 @@ Haszno Score: **74**/100
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738449) – Ecuador · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697261) – Ecuador · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582891) – Ecuador · **70**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582838) – Ecuador · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582838) – Ecuador · **70**
 
 ## Rebootmonkey (1)
 

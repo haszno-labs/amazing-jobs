@@ -6,40 +6,40 @@
 
 ## ALEX PETERSON s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Senior corporate lawyer](https://haszno.com/hu/allasok/kulso/609194) – Bratislava · **70**
+- [Senior corporate lawyer](https://haszno.com/hu/allasok/kulso/609194) – Bratislava · **72**
 
 ## Alternex s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [AML &amp; Compliance Manager](https://haszno.com/hu/allasok/kulso/566459) – Remote work · **62**
+- [AML &amp; Compliance Manager](https://haszno.com/hu/allasok/kulso/566459) – Remote work · **59**
 
 ## Amazon Europe (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [Senior VAT Analyst , EMEA VAT compliance](https://haszno.com/hu/allasok/kulso/576707) – Bratislava · **59**
+- [Senior VAT Analyst , EMEA VAT compliance](https://haszno.com/hu/allasok/kulso/576707) – Bratislava · **61**
 
 ## ANDRITZ Slovakia s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Commercial Contract Manager](https://haszno.com/hu/allasok/kulso/585689) – Spišská Nová Ves · **75**
+- [Commercial Contract Manager](https://haszno.com/hu/allasok/kulso/585689) – Spišská Nová Ves · **77**
 
 ## ARVAL COMPETENCE CENTER (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Data Privacy and Protection Expert with English \[m/f\]](https://haszno.com/hu/allasok/kulso/552393) – Bratislava · **58**
+- [Data Privacy and Protection Expert with English \[m/f\]](https://haszno.com/hu/allasok/kulso/552393) – Bratislava · **60**
 
 ## BTCS Slovakia s. r. o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [(Senior) Regulatory Compliance Officer](https://haszno.com/hu/allasok/kulso/582391) – Pribinova 4, Bratislava · **68**
-- [(Senior) Legal Counsel](https://haszno.com/hu/allasok/kulso/574794) – Bottova, Bratislava · **71**
+- [(Senior) Regulatory Compliance Officer](https://haszno.com/hu/allasok/kulso/582391) – Pribinova 4, Bratislava · **70**
+- [(Senior) Legal Counsel](https://haszno.com/hu/allasok/kulso/574794) – Bottova, Bratislava · **73**
 
 ## Deloitte (2)
 
@@ -56,15 +56,15 @@ Haszno Score: **74**/100
 
 ## exe, a.s. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Junior Licensing Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/595244) – Bratislava · **66**
+- [Junior Licensing Specialist (m/ž)](https://haszno.com/hu/allasok/kulso/595244) – Bratislava · **68**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Jr Specialist Regulatory (m/f)](https://haszno.com/hu/allasok/kulso/565170) – Bratislava · **71**
+- [Jr Specialist Regulatory (m/f)](https://haszno.com/hu/allasok/kulso/565170) – Bratislava · **73**
 
 ## Johnson &amp; Johnson MedTech (1)
 
@@ -80,9 +80,9 @@ Haszno Score: **69**/100
 
 ## MagnaPharm SK s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Senior Regulatory Affairs Specialist/Manager (SK) &amp; LCPPV (CZ/SK)](https://haszno.com/hu/allasok/kulso/594947) – Digital Park II, Einsteinova, Petržalka, Bratislava · **72**
+- [Senior Regulatory Affairs Specialist/Manager (SK) &amp; LCPPV (CZ/SK)](https://haszno.com/hu/allasok/kulso/594947) – Digital Park II, Einsteinova, Petržalka, Bratislava · **67**
 
 ## Manuvia, a. s. (2)
 
@@ -99,9 +99,9 @@ Haszno Score: **67**/100
 
 ## MetLife Europe d.a.c., pobočka poisťovne z iného členského štátu (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Lawyer (He/She)](https://haszno.com/hu/allasok/kulso/582452) – Eurovea, Pribinova, Ružinov, Bratislava · **69**
+- [Lawyer (He/She)](https://haszno.com/hu/allasok/kulso/582452) – Eurovea, Pribinova, Ružinov, Bratislava · **71**
 
 ## NMG Pharma GmbH (2)
 
@@ -112,40 +112,40 @@ Haszno Score: **82**/100
 
 ## Siemens Healthcare s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Requirements Engineer / Business Analyst – Legal Tech (m/f/d), \| 12-month fixed-term position - Hybrid - Bratislava/Žilina/Košice](https://haszno.com/hu/allasok/kulso/548598) – Remote work · **66**
+- [Requirements Engineer / Business Analyst – Legal Tech (m/f/d), \| 12-month fixed-term position - Hybrid - Bratislava/Žilina/Košice](https://haszno.com/hu/allasok/kulso/548598) – Remote work · **68**
 
 ## Slovenská sporiteľňa, a.s. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Špecialista/ka Compliance pre oblasť AML/CFT](https://haszno.com/hu/allasok/kulso/595050) – Bratislava · **58**
+- [Špecialista/ka Compliance pre oblasť AML/CFT](https://haszno.com/hu/allasok/kulso/595050) – Bratislava · **60**
 
 ## SLOVNAFT, a.s. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
-- [Compliance Specialist (Competition law)](https://haszno.com/hu/allasok/kulso/555887) – Bratislava · **70**
+- [Compliance Specialist (Competition law)](https://haszno.com/hu/allasok/kulso/555887) – Bratislava · **72**
 - [Compliance Specialist (Competitions law)](https://haszno.com/hu/allasok/kulso/526267) – Slovakia · **65**
 
 ## TramaTM s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Legal Operations Associate, Summary Team (Remote)](https://haszno.com/hu/allasok/kulso/575114) – Remote work · **71**
+- [Legal Operations Associate, Summary Team (Remote)](https://haszno.com/hu/allasok/kulso/575114) – Remote work · **73**
 
 ## UNIQA (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Compliance špecialist(k)a](https://haszno.com/hu/allasok/kulso/576529) – Krasovského 3986/15, Petržalka, Bratislava · **69**
+- [Compliance špecialist(k)a](https://haszno.com/hu/allasok/kulso/576529) – Krasovského 3986/15, Petržalka, Bratislava · **71**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Vedúci/Vedúca oddelenia Compliance a riadenia rizík pre VÚB Generali](https://haszno.com/hu/allasok/kulso/567206) – Bratislava · **77**
+- [Vedúci/Vedúca oddelenia Compliance a riadenia rizík pre VÚB Generali](https://haszno.com/hu/allasok/kulso/567206) – Bratislava · **79**
 
 ## XTB S.A., organizačná zložka (1)
 

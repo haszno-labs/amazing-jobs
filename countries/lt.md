@@ -24,9 +24,9 @@ Haszno Score: **70**/100
 
 ## PHOENIX Business Services (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Automation &amp; AI Engineer](https://haszno.com/hu/allasok/kulso/574937) – Vilnius, Vilniaus, Lithuania · **68**
+- [Automation &amp; AI Engineer](https://haszno.com/hu/allasok/kulso/574937) – Vilnius, Vilniaus, Lithuania · **70**
 
 ## Saige Consulting - Europe (1)
 

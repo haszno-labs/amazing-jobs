@@ -69,6 +69,6 @@ Haszno Score: **78**/100
 
 ## WHC Diák Iskolaszövetkezet (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Sinsay árufeltöltő diákmunka Kiskunfélegyházán (WHC024168)](https://haszno.com/hu/allasok/kulso/573574) – Kiskunfélegyháza · **71**
+- [Sinsay árufeltöltő diákmunka Kiskunfélegyházán (WHC024168)](https://haszno.com/hu/allasok/kulso/573574) – Kiskunfélegyháza · **73**

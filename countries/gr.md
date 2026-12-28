@@ -41,9 +41,9 @@ Haszno Score: **81**/100
 
 ## EverAI (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – Greece · remote · **85**
+- [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – Greece · remote · **83**
 - [Affiliate Manager (Remote - Greece)](https://haszno.com/hu/allasok/kulso/455574) – Greece · remote · **78**
 
 ## iKnowHow S.A. (2)

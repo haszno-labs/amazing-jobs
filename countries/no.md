@@ -1,6 +1,6 @@
 # Norway – Norvégia
 
-17 open jobs · 10 companies · Haszno Score 73/100
+17 open jobs · 10 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **78**/100
 
 ## Atlas Taxi AS (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Driver](https://haszno.com/hu/allasok/kulso/579227) – Norway · **76**
+- [Driver](https://haszno.com/hu/allasok/kulso/579227) – Norway · **78**
 
 ## Genius Sports (1)
 
@@ -36,9 +36,9 @@ Haszno Score: **82**/100
 
 ## Posten Bring AS (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Senior AI-utvikler](https://haszno.com/hu/allasok/kulso/579187) – Oslo, Norway · **70**
+- [Senior AI-utvikler](https://haszno.com/hu/allasok/kulso/579187) – Oslo, Norway · **72**
 
 ## Sopra Steria (5)
 
@@ -52,12 +52,12 @@ Haszno Score: **77**/100
 
 ## Universal Consulting s.r.o. (4)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/594586) – Norway · **67**
-- [Práca v Nórsku \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/588167) – Norway · **71**
-- [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/549171) – Norway · **67**
-- [Práca v Nórsku \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/548576) – Norway · **71**
+- [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/594586) – Norway · **69**
+- [Práca v Nórsku \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/588167) – Norway · **73**
+- [Nórsko \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/549171) – Norway · **69**
+- [Práca v Nórsku \| Spracovanie lososov \| Ideálne pre ženy, mužov a páry \| Vlastné auto podmienkou \| UC](https://haszno.com/hu/allasok/kulso/548576) – Norway · **73**
 
 ## Welo Global (1)
 

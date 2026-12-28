@@ -1,6 +1,6 @@
 # Nové Mesto nad Váhom · Slovakia – Szlovákia
 
-107 open jobs · 38 companies · Haszno Score 74/100
+107 open jobs · 38 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,12 +21,12 @@ Haszno Score: **80**/100
 
 ## Bidfood Slovakia s. r. o. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Vodič/ka skupiny "C" - Náborový príspevok vo výške 1 000 €](https://haszno.com/hu/allasok/kulso/579431) – Nové Mesto nad Váhom · **71**
-- [Skladník/ -čka - VZV, Mrazený sklad](https://haszno.com/hu/allasok/kulso/576574) – Piešťanská 71, Nové Mesto nad Váhom · **71**
-- [Dispečer/ka dopravy](https://haszno.com/hu/allasok/kulso/556711) – Nové Mesto nad Váhom · **74**
-- [Asistent/ka podpory predaja a e-commerce](https://haszno.com/hu/allasok/kulso/554071) – Piešťanská, Nové Mesto nad Váhom · **74**
+- [Vodič/ka skupiny "C" - Náborový príspevok vo výške 1 000 €](https://haszno.com/hu/allasok/kulso/579431) – Nové Mesto nad Váhom · **73**
+- [Skladník/ -čka - VZV, Mrazený sklad](https://haszno.com/hu/allasok/kulso/576574) – Piešťanská 71, Nové Mesto nad Váhom · **73**
+- [Dispečer/ka dopravy](https://haszno.com/hu/allasok/kulso/556711) – Nové Mesto nad Váhom · **76**
+- [Asistent/ka podpory predaja a e-commerce](https://haszno.com/hu/allasok/kulso/554071) – Piešťanská, Nové Mesto nad Váhom · **76**
 
 ## Delikomat Slovensko, spol. s r.o. (1)
 
@@ -36,21 +36,21 @@ Haszno Score: **64**/100
 
 ## ELIMER, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Manažér/ka servisu v oblasti elektroinštalácií](https://haszno.com/hu/allasok/kulso/566410) – Nové Mesto nad Váhom · **77**
+- [Manažér/ka servisu v oblasti elektroinštalácií](https://haszno.com/hu/allasok/kulso/566410) – Nové Mesto nad Váhom · **79**
 
 ## EWL Slovakia s. r. o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Hľadáme zváračov](https://haszno.com/hu/allasok/kulso/594925) – Nové Mesto nad Váhom · **65**
+- [Hľadáme zváračov](https://haszno.com/hu/allasok/kulso/594925) – Nové Mesto nad Váhom · **60**
 
 ## Flamengo kvety s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Kvetinárka/kvetinár - Nové Mesto nad Váhom](https://haszno.com/hu/allasok/kulso/578937) – Nové Mesto nad Váhom · **77**
+- [Kvetinárka/kvetinár - Nové Mesto nad Váhom](https://haszno.com/hu/allasok/kulso/578937) – Nové Mesto nad Váhom · **74**
 
 ## Freudenberg Filtration Technologies (1)
 
@@ -60,10 +60,10 @@ Haszno Score: **75**/100
 
 ## Greatech Mechatronics (Slovakia) s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Projektový nákupca/nákupkyňa](https://haszno.com/hu/allasok/kulso/585775) – Greatech Mechatronics s.r.o., Rybárska, Nové Mesto nad Váhom · **75**
-- [Montážny mechanik/mechanička s praxou](https://haszno.com/hu/allasok/kulso/552253) – Rybárska 4, Nové Mesto nad Váhom · **80**
+- [Projektový nákupca/nákupkyňa](https://haszno.com/hu/allasok/kulso/585775) – Greatech Mechatronics s.r.o., Rybárska, Nové Mesto nad Váhom · **77**
+- [Montážny mechanik/mechanička s praxou](https://haszno.com/hu/allasok/kulso/552253) – Rybárska 4, Nové Mesto nad Váhom · **82**
 
 ## INDEX NOSLUŠ s.r.o. (3)
 
@@ -93,9 +93,9 @@ Haszno Score: **61**/100
 
 ## Lekárne Dr.Max (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Farmaceut/ka - Nové Mesto nad Váhom](https://haszno.com/hu/allasok/kulso/591963) – Nové Mesto nad Váhom · **71**
+- [Farmaceut/ka - Nové Mesto nad Váhom](https://haszno.com/hu/allasok/kulso/591963) – Nové Mesto nad Váhom · **73**
 
 ## Lugera &amp; Maklér spol.s r.o. (4)
 
@@ -108,20 +108,20 @@ Haszno Score: **71**/100
 
 ## Magna (6)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Špecialista údržby](https://haszno.com/hu/allasok/kulso/585256) – Nové Mesto nad Váhom · **71**
-- [Technik nastavovania lisov](https://haszno.com/hu/allasok/kulso/582547) – Nové Mesto nad Váhom · **71**
-- [Technik prípravy farieb](https://haszno.com/hu/allasok/kulso/582450) – Nové Mesto nad Váhom · **71**
-- [Operátor výroby / lisu / lakovne - ž/m](https://haszno.com/hu/allasok/kulso/576876) – Nové Mesto nad Váhom · **71**
-- [Manipulant](https://haszno.com/hu/allasok/kulso/576875) – Nové Mesto nad Váhom · **69**
-- [Skladník](https://haszno.com/hu/allasok/kulso/576874) – Nové Mesto nad Váhom · **69**
+- [Špecialista údržby](https://haszno.com/hu/allasok/kulso/585256) – Nové Mesto nad Váhom · **73**
+- [Technik nastavovania lisov](https://haszno.com/hu/allasok/kulso/582547) – Nové Mesto nad Váhom · **73**
+- [Technik prípravy farieb](https://haszno.com/hu/allasok/kulso/582450) – Nové Mesto nad Váhom · **73**
+- [Operátor výroby / lisu / lakovne - ž/m](https://haszno.com/hu/allasok/kulso/576876) – Nové Mesto nad Váhom · **73**
+- [Manipulant](https://haszno.com/hu/allasok/kulso/576875) – Nové Mesto nad Váhom · **71**
+- [Skladník](https://haszno.com/hu/allasok/kulso/576874) – Nové Mesto nad Váhom · **71**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [Samostatný účtovník/čka](https://haszno.com/hu/allasok/kulso/547121) – Nové Mesto nad Váhom · **84**
+- [Samostatný účtovník/čka](https://haszno.com/hu/allasok/kulso/547121) – Nové Mesto nad Váhom · **86**
 
 ## Manuvia, a. s. (2)
 
@@ -132,22 +132,22 @@ Haszno Score: **71**/100
 
 ## Masterwork Corp s. r. o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Skladník / Skladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/585675) – Rybárska 2165/3, Nové Mesto nad Váhom · **77**
-- [Baví ťa elektroúdržba strojov? Hľadáme posilu do tímu elektroúdržby na pozíciu Elektrikár/Elektrikárka - Údržbár/Údržbárka (m/ž)](https://haszno.com/hu/allasok/kulso/567263) – Rybárska 2165/3, Nové Mesto nad Váhom · **77**
+- [Skladník / Skladníčka (m/ž)](https://haszno.com/hu/allasok/kulso/585675) – Rybárska 2165/3, Nové Mesto nad Váhom · **79**
+- [Baví ťa elektroúdržba strojov? Hľadáme posilu do tímu elektroúdržby na pozíciu Elektrikár/Elektrikárka - Údržbár/Údržbárka (m/ž)](https://haszno.com/hu/allasok/kulso/567263) – Rybárska 2165/3, Nové Mesto nad Váhom · **79**
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Operátor/ka - Montáž jadier TPP - Nové Mesto nad Váhom (p1077)](https://haszno.com/hu/allasok/kulso/585099) – Nové Mesto nad Váhom · **77**
+- [Operátor/ka - Montáž jadier TPP - Nové Mesto nad Váhom (p1077)](https://haszno.com/hu/allasok/kulso/585099) – Nové Mesto nad Váhom · **79**
 
 ## ML Produktion s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Údržbár - elektrikár / m, ž /](https://haszno.com/hu/allasok/kulso/591714) – Nové Mesto nad Váhom · **77**
+- [Údržbár - elektrikár / m, ž /](https://haszno.com/hu/allasok/kulso/591714) – Nové Mesto nad Váhom · **79**
 
 ## Neumann Consulting s. r. o. (2)
 
@@ -158,17 +158,17 @@ Haszno Score: **65**/100
 
 ## NT Automation s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Konštruktér/-ka - oblasť automatizácie](https://haszno.com/hu/allasok/kulso/579028) – Nové Mesto nad Váhom · **72**
+- [Konštruktér/-ka - oblasť automatizácie](https://haszno.com/hu/allasok/kulso/579028) – Nové Mesto nad Váhom · **74**
 
 ## Regal Beloit Slovakia, s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Pracovník/čka zákazníckeho servisu \| Buď hlasom našich zákazníkov!](https://haszno.com/hu/allasok/kulso/582066) – Piešťanská, Nové Mesto nad Váhom · **77**
-- [Produktový inžinier v kusovej strojárskej výrobe](https://haszno.com/hu/allasok/kulso/578916) – Piešťanská 1202, Nové Mesto nad Váhom · **77**
-- [Máš skúsenosti ako CNC operátor/ka? Pridaj sa k nám, za nástup dostaneš množstvo benefitov už od prvého mesiaca.](https://haszno.com/hu/allasok/kulso/566475) – Nové Mesto nad Váhom · **80**
+- [Pracovník/čka zákazníckeho servisu \| Buď hlasom našich zákazníkov!](https://haszno.com/hu/allasok/kulso/582066) – Piešťanská, Nové Mesto nad Váhom · **79**
+- [Produktový inžinier v kusovej strojárskej výrobe](https://haszno.com/hu/allasok/kulso/578916) – Piešťanská 1202, Nové Mesto nad Váhom · **79**
+- [Máš skúsenosti ako CNC operátor/ka? Pridaj sa k nám, za nástup dostaneš množstvo benefitov už od prvého mesiaca.](https://haszno.com/hu/allasok/kulso/566475) – Nové Mesto nad Váhom · **82**
 
 ## REPROGAS s.r.o. (1)
 
@@ -178,10 +178,10 @@ Haszno Score: **77**/100
 
 ## RM Gastro - JAZ s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Chladiarenský a servisný technik Gastro zariadení, centrála NMnV](https://haszno.com/hu/allasok/kulso/576853) – Rybárska 1, Nové Mesto nad Váhom · **77**
-- [Servisný technik GASTRO zariadení, centrála NMnV](https://haszno.com/hu/allasok/kulso/576852) – Rybárska 1, Nové Mesto nad Váhom · **77**
+- [Chladiarenský a servisný technik Gastro zariadení, centrála NMnV](https://haszno.com/hu/allasok/kulso/576853) – Rybárska 1, Nové Mesto nad Váhom · **79**
+- [Servisný technik GASTRO zariadení, centrála NMnV](https://haszno.com/hu/allasok/kulso/576852) – Rybárska 1, Nové Mesto nad Váhom · **79**
 
 ## ROIVIS.sk (1)
 
@@ -191,9 +191,9 @@ Haszno Score: **59**/100
 
 ## Slovenské elektrárne, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Majster skupiny (m/ž) \| Nové Mesto nad Váhom](https://haszno.com/hu/allasok/kulso/580645) – Nové Mesto nad Váhom · **77**
+- [Majster skupiny (m/ž) \| Nové Mesto nad Váhom](https://haszno.com/hu/allasok/kulso/580645) – Nové Mesto nad Váhom · **79**
 
 ## SP Moulding Slovakia s.r.o. (1)
 
@@ -203,14 +203,14 @@ Haszno Score: **63**/100
 
 ## STAJAN Slovakia, s.r.o. (6)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Naberáme vo veľkom • vodič VZV-skladník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/743131) – Nové Mesto nad Váhom · **82**
-- [Elektrikári hláste sa • kontrolór-tester • mzda od 1.970€/mesiac + stravné 6,98€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/743130) – Nové Mesto nad Váhom · **82**
-- [Montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35/€deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/609249) – Nové Mesto nad Váhom · **73**
-- [Prijmeme elektrikárov aj bez vyhlášky • mzda od 1.520€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/609248) – Nové Mesto nad Váhom · **73**
-- [Naberáme aj bez pohovorov • montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/582059) – Nové Mesto nad Váhom · **77**
-- [Elektrikári hláste sa • kontrolór-tester • mzda od 1.970€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/582041) – Nové Mesto nad Váhom · **77**
+- [Naberáme vo veľkom • vodič VZV-skladník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/743131) – Nové Mesto nad Váhom · **84**
+- [Elektrikári hláste sa • kontrolór-tester • mzda od 1.970€/mesiac + stravné 6,98€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/743130) – Nové Mesto nad Váhom · **84**
+- [Montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35/€deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/609249) – Nové Mesto nad Váhom · **75**
+- [Prijmeme elektrikárov aj bez vyhlášky • mzda od 1.520€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/609248) – Nové Mesto nad Váhom · **75**
+- [Naberáme aj bez pohovorov • montážny pracovník • mzda od 1.420€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n. Váhom)](https://haszno.com/hu/allasok/kulso/582059) – Nové Mesto nad Váhom · **79**
+- [Elektrikári hláste sa • kontrolór-tester • mzda od 1.970€/mesiac + stravné 7,35€/deň + ubytovanie zdarma (miesto práce\: Nové Mesto n.Váhom)](https://haszno.com/hu/allasok/kulso/582041) – Nové Mesto nad Váhom · **79**
 
 ## Sunny Smile s. r. o. (1)
 
@@ -220,9 +220,9 @@ Haszno Score: **59**/100
 
 ## Tatra banka, a.s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Promotér/ka pre Raiffeisen banku Nové Mesto nad Váhom](https://haszno.com/hu/allasok/kulso/579263) – Nové Mesto nad Váhom · **71**
+- [Promotér/ka pre Raiffeisen banku Nové Mesto nad Váhom](https://haszno.com/hu/allasok/kulso/579263) – Nové Mesto nad Váhom · **73**
 
 ## TC CONTACT, s.r.o. (1)
 
@@ -285,18 +285,18 @@ Haszno Score: **68**/100
 
 ## WERCHEM, spol. s r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Samostatná účtovníčka / samostatný účtovník](https://haszno.com/hu/allasok/kulso/556710) – WERCHEM, spol. s r.o., Piešťanská, Nové Mesto nad Váhom · **72**
-- [Asistent nákupného oddelenia](https://haszno.com/hu/allasok/kulso/556180) – Nové Mesto nad Váhom · **72**
+- [Samostatná účtovníčka / samostatný účtovník](https://haszno.com/hu/allasok/kulso/556710) – WERCHEM, spol. s r.o., Piešťanská, Nové Mesto nad Váhom · **74**
+- [Asistent nákupného oddelenia](https://haszno.com/hu/allasok/kulso/556180) – Nové Mesto nad Váhom · **74**
 
 ## ZF Active Safety Slovakia s.r.o. (6)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Inžinier/ka kvality pre zákazníka](https://haszno.com/hu/allasok/kulso/582333) – Nové Mesto nad Váhom · **81**
-- [AME Engineer - Advanced Manufacturing engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/582329) – Nové Mesto nad Váhom · **79**
-- [Inžinier/ka automatizácie - PLC](https://haszno.com/hu/allasok/kulso/582313) – Nové Mesto nad Váhom · **81**
-- [Mechatronics AME Engineer - Software &amp; Automation Focused](https://haszno.com/hu/allasok/kulso/582217) – Nové Mesto nad Váhom · **81**
-- [Logistics Process Engineer specializing in SAP support for logistics processes](https://haszno.com/hu/allasok/kulso/574606) – Nové Mesto nad Váhom · **85**
-- [Supply Chain Engineer](https://haszno.com/hu/allasok/kulso/566245) – Nové Mesto nad Váhom · **82**
+- [Inžinier/ka kvality pre zákazníka](https://haszno.com/hu/allasok/kulso/582333) – Nové Mesto nad Váhom · **83**
+- [AME Engineer - Advanced Manufacturing engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/582329) – Nové Mesto nad Váhom · **81**
+- [Inžinier/ka automatizácie - PLC](https://haszno.com/hu/allasok/kulso/582313) – Nové Mesto nad Váhom · **83**
+- [Mechatronics AME Engineer - Software &amp; Automation Focused](https://haszno.com/hu/allasok/kulso/582217) – Nové Mesto nad Váhom · **83**
+- [Logistics Process Engineer specializing in SAP support for logistics processes](https://haszno.com/hu/allasok/kulso/574606) – Nové Mesto nad Váhom · **87**
+- [Supply Chain Engineer](https://haszno.com/hu/allasok/kulso/566245) – Nové Mesto nad Váhom · **84**

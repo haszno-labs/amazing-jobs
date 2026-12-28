@@ -1,10 +1,10 @@
 # Peru
 
-67 open jobs · 21 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+67 open jobs · 21 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Asesor de ventas rubro financiero para Alfin / capa corta / sáb hasta las 3pm -](https://haszno.com/hu/allasok/kulso/752225) – Partner Service SAC – Peru · **85** · 🆕
 - [Generative AI Engineer (Remote, Lima)](https://haszno.com/hu/allasok/kulso/749083) – Blacksmith Agency – Peru · remote · **74** · 🆕
@@ -12,9 +12,6 @@
 - [Asesor telefónico! Trabaja desde casa!!! Remoto!!Bonos y Comisiones ilimitadas!!](https://haszno.com/hu/allasok/kulso/747596) – Partner Service SAC – Peru · **75** · 🆕
 - [Asesor Financiero/ Alfin banco / Trabajo Remoto - Descansa Domingo y Feriados](https://haszno.com/hu/allasok/kulso/742926) – Partner Service SAC – Peru · **85** · 🆕
 - [Trabaja desde casa/Asesor Cross Selling /Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/742929) – MDY – Peru · **75** · 🆕
-- [Asistente de Operaciones](https://haszno.com/hu/allasok/kulso/738331) – Gamma Cargo SAC – Peru · **78** · 🆕
-- [R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca](https://haszno.com/hu/allasok/kulso/738336) – MDY – Peru · **75** · 🆕
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738342) – Mindrift – Peru · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -73,7 +70,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Asistente de Operaciones](https://haszno.com/hu/allasok/kulso/738331) – Peru · **78** · 🆕
+- [Asistente de Operaciones](https://haszno.com/hu/allasok/kulso/738331) – Peru · **78**
 
 ## GEA Internacional (6)
 
@@ -109,7 +106,7 @@ Haszno Score: **68**/100
 Haszno Score: **75**/100
 
 - [Trabaja desde casa/Asesor Cross Selling /Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/742929) – Peru · **75** · 🆕
-- [R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca](https://haszno.com/hu/allasok/kulso/738336) – Peru · **75** · 🆕
+- [R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca](https://haszno.com/hu/allasok/kulso/738336) – Peru · **75**
 - [Call Center Remoto/ Trabaja desde tu casa/ Solo Atencion al Cliente / Con o Sin](https://haszno.com/hu/allasok/kulso/707562) – Peru · **75**
 - [Call Center Home Office/ Trabaja desde tu CASA/ Solo Atencion al Cliente / Con o](https://haszno.com/hu/allasok/kulso/707561) – Peru · **75**
 - [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/684400) – Peru · **75**
@@ -120,7 +117,7 @@ Haszno Score: **74**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738498) – Peru · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738476) – Peru · **77**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738342) – Peru · **77** · 🆕
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738342) – Peru · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/551638) – Peru · **70**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/551597) – Peru · **70**
 
@@ -157,17 +154,17 @@ Haszno Score: **81**/100
 
 ## Perform (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/567326) – Lima, Peru · remote · **69**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/567326) – Lima, Peru · remote · **71**
 
 ## Publicis Groupe (3)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Buying Analyst - Media Camp](https://haszno.com/hu/allasok/kulso/598561) – Peru · **70**
-- [Invoice Reco Analyst](https://haszno.com/hu/allasok/kulso/598553) – Peru · **70**
-- [Social Analyst - Media Camp Peru](https://haszno.com/hu/allasok/kulso/598552) – Peru · **70**
+- [Buying Analyst - Media Camp](https://haszno.com/hu/allasok/kulso/598561) – Peru · **72**
+- [Invoice Reco Analyst](https://haszno.com/hu/allasok/kulso/598553) – Peru · **72**
+- [Social Analyst - Media Camp Peru](https://haszno.com/hu/allasok/kulso/598552) – Peru · **72**
 
 ## SGS (1)
 

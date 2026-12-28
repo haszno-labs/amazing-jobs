@@ -43,10 +43,10 @@ Haszno Score: **82**/100
 
 ## Furge Diak Iskolaszövetkezet (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Szombathely · **85**
-- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **80**
+- [Képzési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/678660) – Szombathely · **83**
+- [Mérnök gyakornok](https://haszno.com/hu/allasok/kulso/641893) – Szombathely · **78**
 
 ## Jabil Circuit Magyarország Kft. (1)
 
@@ -88,10 +88,10 @@ Haszno Score: **80**/100
 
 ## Schaeffler Savaria Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/546305) – Szombathely · **74**
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Szombathely · **79**
+- [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/546305) – Szombathely · **76**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/546302) – Szombathely · **81**
 
 ## Tdk Hungary Components Kft. (2)
 

@@ -12,9 +12,9 @@ Haszno Score: **70**/100
 
 ## ContactLink Solutions (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Armenian Interpreter](https://haszno.com/hu/allasok/kulso/551683) – Armenia · **66**
+- [Armenian Interpreter](https://haszno.com/hu/allasok/kulso/551683) – Armenia · **68**
 
 ## Mindrift (5)
 

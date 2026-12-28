@@ -19,6 +19,6 @@ Haszno Score: **66**/100
 
 ## Telenor Group (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior Cyber Security Analyst](https://haszno.com/hu/allasok/kulso/551557) – Finland · **63**
+- [Senior Cyber Security Analyst](https://haszno.com/hu/allasok/kulso/551557) – Finland · **65**

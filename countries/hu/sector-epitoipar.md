@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-292 open jobs · 201 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+293 open jobs · 202 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,9 +32,9 @@ Haszno Score: **71**/100
 
 ## Agc Glass Hungary Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Villamos karbantartó mérnök](https://haszno.com/hu/allasok/kulso/546226) – Kornye · **71**
+- [Villamos karbantartó mérnök](https://haszno.com/hu/allasok/kulso/546226) – Kornye · **73**
 
 ## Allampusztai Mezogazdasagi és Kereskedelmi Kft. (1)
 
@@ -44,9 +44,9 @@ Haszno Score: **70**/100
 
 ## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [szerelőipari szakmunkás (lakatos vagy kőműves)](https://haszno.com/hu/allasok/kulso/644714) – Csongrád · **71**
+- [szerelőipari szakmunkás (lakatos vagy kőműves)](https://haszno.com/hu/allasok/kulso/644714) – Csongrád · **73**
 
 ## Alteo Nyrt. (1)
 
@@ -160,9 +160,9 @@ Haszno Score: **73**/100
 
 ## Bodrogi Bau Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Építésvezető / Művezető](https://haszno.com/hu/allasok/kulso/185684) – Budapest · **66**
+- [Építésvezető / Művezető](https://haszno.com/hu/allasok/kulso/185684) – Budapest · **69**
 
 ## Bosch (7)
 
@@ -215,9 +215,9 @@ Haszno Score: **70**/100
 
 ## Ceva Santé Animale (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Karbantartási Mérnök Gyakornok](https://haszno.com/hu/allasok/kulso/658078) – Budapest · **78**
+- [Karbantartási Mérnök Gyakornok](https://haszno.com/hu/allasok/kulso/658078) – Budapest · **80**
 
 ## Cj Foods Hungary Kft. (1)
 
@@ -233,9 +233,9 @@ Haszno Score: **74**/100
 
 ## Cool Airconditional Nyrt. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Épületgépészeti projekt háttértámogató](https://haszno.com/hu/allasok/kulso/185683) – Békéscsaba · **66**
+- [Épületgépészeti projekt háttértámogató](https://haszno.com/hu/allasok/kulso/185683) – Békéscsaba · **69**
 
 ## Czencz és Tarsai Szolgáltató és Kereskedelmi Kft. (1)
 
@@ -245,9 +245,15 @@ Haszno Score: **78**/100
 
 ## Czinkoczi Team Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Segédmunkás](https://haszno.com/hu/allasok/kulso/572063) – Gyöngyös · **74**
+- [Segédmunkás](https://haszno.com/hu/allasok/kulso/572063) – Gyöngyös · **76**
+
+## Csongrád-Csanád Megyei Kormányhivatal (1)
+
+Haszno Score: **88**/100
+
+- [földhivatali (ingatlan-nyilvántartási) feladatok ellátására](https://haszno.com/hu/allasok/kulso/754801) – Szeged · **88**
 
 ## Csömör Nagyközség Önkormányzata (1)
 
@@ -269,9 +275,9 @@ Haszno Score: **73**/100
 
 ## Diamond Electric Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Karbantartó](https://haszno.com/hu/allasok/kulso/546225) – Esztergom · **76**
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/546225) – Esztergom · **78**
 
 ## Dolce Mia Casa Kft. (1)
 
@@ -299,9 +305,9 @@ Haszno Score: **78**/100
 
 ## Duna Aszfalt Zrt. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
-- [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/575358) – Paks · **73**
+- [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/575358) – Paks · **75**
 - [Főépítésvezető – Magasépítési munkák](https://haszno.com/hu/allasok/kulso/491017) – Paks · **76**
 
 ## E On Del Dunantuli Aramhalozati Zrt. (1)
@@ -373,15 +379,15 @@ Haszno Score: **73**/100
 
 ## Exact Systems (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **70**
+- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **72**
 
 ## Fabian Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/546154) – Székesfehérvár · **71**
+- [Autószerelő](https://haszno.com/hu/allasok/kulso/546154) – Székesfehérvár · **73**
 
 ## Faddikorr Tartalygyarto Femfelszoro és Gepgyarto Javito Kft. (1)
 
@@ -679,9 +685,9 @@ Haszno Score: **78**/100
 
 ## Leier (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/540337) – Hungary · **62**
+- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/540337) – Hungary · **64**
 
 ## Leier Hungaria Kft. (1)
 
@@ -780,9 +786,9 @@ Haszno Score: **78**/100
 
 ## Minczer Laszlo Ferenc (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Járműszerelő](https://haszno.com/hu/allasok/kulso/546280) – Nyíregyháza · **68**
+- [Járműszerelő](https://haszno.com/hu/allasok/kulso/546280) – Nyíregyháza · **70**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
@@ -826,9 +832,9 @@ Haszno Score: **78**/100
 
 ## Msb Met Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Villamos üzemmérnök](https://haszno.com/hu/allasok/kulso/546314) – Balatonfüred · **71**
+- [Villamos üzemmérnök](https://haszno.com/hu/allasok/kulso/546314) – Balatonfüred · **73**
 
 ## MŰISZ Iskolaszövetkezet (7)
 
@@ -863,9 +869,9 @@ Haszno Score: **73**/100
 
 ## Off Highway Hungary Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Festő operátor](https://haszno.com/hu/allasok/kulso/546178) – Győr · **74**
+- [Festő operátor](https://haszno.com/hu/allasok/kulso/546178) – Győr · **76**
 
 ## Opus Titasz Zrt. (2)
 
@@ -876,9 +882,9 @@ Haszno Score: **78**/100
 
 ## Otp Ingatlanpont Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **73**/100
 
-- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **81**
+- [Ingatlan tanácsadó](https://haszno.com/hu/allasok/kulso/650762) – Győr · **73**
 
 ## Ozon Kft. (1)
 
@@ -987,9 +993,9 @@ Haszno Score: **76**/100
 
 ## Rohlik Group (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Karbantartó](https://haszno.com/hu/allasok/kulso/577412) – Budapest FC · **86**
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/577412) – Budapest FC · **88**
 
 ## Rossmann Magyarország Kft. (1)
 
@@ -1023,9 +1029,9 @@ Haszno Score: **70**/100
 
 ## Scania Hungaria Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Autószerelő - Biatorbágy](https://haszno.com/hu/allasok/kulso/434381) – Biatorbágy · **78**
+- [Autószerelő - Biatorbágy](https://haszno.com/hu/allasok/kulso/434381) – Biatorbágy · **81**
 
 ## Schaeffler (1)
 
@@ -1053,9 +1059,9 @@ Haszno Score: **76**/100
 
 ## Semmelweis University (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [segédmunkás-Szent Rókus Klinikai Tömbigazgatóság](https://haszno.com/hu/allasok/kulso/644712) – Budapest · **75**
+- [segédmunkás-Szent Rókus Klinikai Tömbigazgatóság](https://haszno.com/hu/allasok/kulso/644712) – Budapest · **77**
 
 ## Sharp Invest Kft. (1)
 
@@ -1097,9 +1103,9 @@ Haszno Score: **73**/100
 
 ## STRABAG (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Junior villamosmérnök](https://haszno.com/hu/allasok/kulso/641741) – Budapest · **80**
+- [Junior villamosmérnök](https://haszno.com/hu/allasok/kulso/641741) – Budapest · **82**
 
 ## Szebb Otthon Kft. (1)
 
@@ -1109,9 +1115,9 @@ Haszno Score: **65**/100
 
 ## Szeged Megyei Jogu Varos Polgarmesteri Hivatala (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **71**
+- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **73**
 
 ## Szegedi Vizmu Zrt. (1)
 
@@ -1157,9 +1163,9 @@ Haszno Score: **81**/100
 
 ## Tech People Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Biztonságtechnikai és gyengeáramú rendszerszerelő technikus/kivitelező](https://haszno.com/hu/allasok/kulso/276577) – Budapest · **78**
+- [Biztonságtechnikai és gyengeáramú rendszerszerelő technikus/kivitelező](https://haszno.com/hu/allasok/kulso/276577) – Budapest · **75**
 
 ## Techno Construct Építőipari Fejleszto és Kivitelezo Kft. (1)
 
@@ -1220,9 +1226,9 @@ Haszno Score: **81**/100
 
 ## Váci Tankerületi Központ (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [karbantartó](https://haszno.com/hu/allasok/kulso/623734) – Pomáz · **69**
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623734) – Pomáz · **71**
 
 ## Vajda Real Estate Kft. (1)
 
@@ -1308,9 +1314,9 @@ Haszno Score: **70**/100
 
 ## Weinberg '93 Építő Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Épületgépész projektvezető](https://haszno.com/hu/allasok/kulso/502981) – Hungary · **72**
+- [Épületgépész projektvezető](https://haszno.com/hu/allasok/kulso/502981) – Hungary · **67**
 
 ## wherewework Jobs (4)
 

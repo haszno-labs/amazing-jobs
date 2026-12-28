@@ -60,9 +60,9 @@ Haszno Score: **70**/100
 
 ## EverAI (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **85**
+- [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **83**
 - [Affiliate Manager (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/476543) – Ukraine · remote · **78**
 
 ## Fluent Trade Technologies (1)
@@ -99,15 +99,15 @@ Haszno Score: **79**/100
 
 ## OSW Group (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – Ukraine · **68**
+- [Key Account Manager - Ukraine](https://haszno.com/hu/allasok/kulso/637954) – Ukraine · **70**
 
 ## Pearl (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Senior AI Prompt Engineer](https://haszno.com/hu/allasok/kulso/552208) – Ukraine · remote · **64**
+- [Senior AI Prompt Engineer](https://haszno.com/hu/allasok/kulso/552208) – Ukraine · remote · **66**
 
 ## PwC Ukraine (1)
 
@@ -137,9 +137,9 @@ Haszno Score: **65**/100
 
 ## Valtech (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Ukraine · **68**
+- [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Ukraine · **70**
 
 ## Vira Games (1)
 

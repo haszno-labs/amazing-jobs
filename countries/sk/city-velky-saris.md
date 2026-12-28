@@ -1,17 +1,17 @@
 # Veľký Šariš · Slovakia – Szlovákia
 
-15 open jobs · 9 companies · Haszno Score 70/100
+15 open jobs · 9 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## GOHR, s.r.o. (4)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Zámočník](https://haszno.com/hu/allasok/kulso/594648) – Železničná 9, Veľký Šariš · **73**
-- [CNC Sústružník](https://haszno.com/hu/allasok/kulso/594646) – Železničná 9, Veľký Šariš · **71**
-- [Zámočník](https://haszno.com/hu/allasok/kulso/549176) – Železničná 9, Veľký Šariš · **73**
-- [CNC Sústružník](https://haszno.com/hu/allasok/kulso/549175) – Železničná 9, Veľký Šariš · **71**
+- [Zámočník](https://haszno.com/hu/allasok/kulso/594648) – Železničná 9, Veľký Šariš · **75**
+- [CNC Sústružník](https://haszno.com/hu/allasok/kulso/594646) – Železničná 9, Veľký Šariš · **73**
+- [Zámočník](https://haszno.com/hu/allasok/kulso/549176) – Železničná 9, Veľký Šariš · **75**
+- [CNC Sústružník](https://haszno.com/hu/allasok/kulso/549175) – Železničná 9, Veľký Šariš · **73**
 
 ## KODA Slowakei, s.r.o. (1)
 
@@ -21,9 +21,9 @@ Haszno Score: **66**/100
 
 ## Mestský úrad Veľký Šariš (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Vedúci/Vedúca oddelenia výstavby, životného prostredia a dopravy](https://haszno.com/hu/allasok/kulso/548584) – Mestský úrad Veľký Šariš, Námestie svätého Jakuba, Veľký Šariš · **67**
+- [Vedúci/Vedúca oddelenia výstavby, životného prostredia a dopravy](https://haszno.com/hu/allasok/kulso/548584) – Mestský úrad Veľký Šariš, Námestie svätého Jakuba, Veľký Šariš · **69**
 
 ## Občianske združenie Barlička (2)
 
@@ -34,10 +34,10 @@ Haszno Score: **65**/100
 
 ## Plzeňský Prazdroj Slovensko, a.s. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Prevádzkový elektronik (M/Ž) \| nástupný bonus 2 500 € \| príjem až 2 100 € brutto](https://haszno.com/hu/allasok/kulso/574828) – Veľký Šariš · **67**
-- [Technik automatizácie v pivovare Šariš (M/Ž) \| Nástupný bonus 2 500 € Zarob až 2 100 € brutto](https://haszno.com/hu/allasok/kulso/574745) – Veľký Šariš · **67**
+- [Prevádzkový elektronik (M/Ž) \| nástupný bonus 2 500 € \| príjem až 2 100 € brutto](https://haszno.com/hu/allasok/kulso/574828) – Veľký Šariš · **69**
+- [Technik automatizácie v pivovare Šariš (M/Ž) \| Nástupný bonus 2 500 € Zarob až 2 100 € brutto](https://haszno.com/hu/allasok/kulso/574745) – Veľký Šariš · **69**
 
 ## Plzeňský Prazdroj, a.s. (1)
 
@@ -47,19 +47,19 @@ Haszno Score: **74**/100
 
 ## SERVIS s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Upratovač/ka](https://haszno.com/hu/allasok/kulso/588052) – Veľký Šariš · **70**
+- [Upratovač/ka](https://haszno.com/hu/allasok/kulso/588052) – Veľký Šariš · **72**
 
 ## SPI GLOBAL PLAY s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Back office – administratívny pracovník/čka](https://haszno.com/hu/allasok/kulso/567273) – Veľký Šariš · **74**
+- [Back office – administratívny pracovník/čka](https://haszno.com/hu/allasok/kulso/567273) – Veľký Šariš · **76**
 
 ## TAVEX s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Zásobovač - logistik dopravy](https://haszno.com/hu/allasok/kulso/576676) – Železničná 18, Veľký Šariš · **71**
-- [Zástupca vedúceho výroby, majster výroby, technický manažér, konštruktér](https://haszno.com/hu/allasok/kulso/576643) – Veľký Šariš, Železničná, Veľký Šariš · **73**
+- [Zásobovač - logistik dopravy](https://haszno.com/hu/allasok/kulso/576676) – Železničná 18, Veľký Šariš · **73**
+- [Zástupca vedúceho výroby, majster výroby, technický manažér, konštruktér](https://haszno.com/hu/allasok/kulso/576643) – Veľký Šariš, Železničná, Veľký Šariš · **75**

@@ -1,24 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,529 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+3,527 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## The OE Agency (1)
-
-Haszno Score: **70**/100
-
-- [Marketing &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/442768) – remote · **70**
-
-## The Platform Group AG (1)
-
-Haszno Score: **76**/100
-
-- [Senior SEA Manager(in)](https://haszno.com/hu/allasok/kulso/403578) – remote · **76**
 
 ## The Really Great Teacher Company (3)
 
@@ -651,9 +639,9 @@ Haszno Score: **76**/100
 
 ## vHive (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Operations AI Specialist](https://haszno.com/hu/allasok/kulso/538192) – remote · **69**
+- [Operations AI Specialist](https://haszno.com/hu/allasok/kulso/538192) – remote · **71**
 
 ## ViaBill (2)
 
@@ -840,9 +828,9 @@ Haszno Score: **65**/100
 
 ## We Love X (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Sales Account Manager Affiliate Marketing (m/f/d)](https://haszno.com/hu/allasok/kulso/192429) – remote · **64**
+- [Sales Account Manager Affiliate Marketing (m/f/d)](https://haszno.com/hu/allasok/kulso/192429) – remote · **67**
 
 ## Webio (2)
 
@@ -924,9 +912,9 @@ Haszno Score: **62**/100
 
 ## WeRobot - Beyond digital (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Projektmanager / Assistenz Geschäftsführung(m/w/d)](https://haszno.com/hu/allasok/kulso/441110) – remote · **74**
+- [Projektmanager / Assistenz Geschäftsführung(m/w/d)](https://haszno.com/hu/allasok/kulso/441110) – remote · **71**
 - [Microsoft Dynamics &amp; Power Platform Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/427755) – remote · **71**
 
 ## WeSki (1)
@@ -1009,9 +997,9 @@ Haszno Score: **74**/100
 
 ## WISE INTEGRATION (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Freelance Mid/Senior Analytics Engineer (EU citizenship (preferably Lithuania))](https://haszno.com/hu/allasok/kulso/2620) – remote · **67**
+- [Freelance Mid/Senior Analytics Engineer (EU citizenship (preferably Lithuania))](https://haszno.com/hu/allasok/kulso/2620) – remote · **64**
 
 ## Wolcen Studio (3)
 
@@ -1081,15 +1069,14 @@ Haszno Score: **73**/100
 
 - [Officer, Project Management and Membership Development (maternity cover)](https://haszno.com/hu/allasok/kulso/536256) – remote · **73**
 
-## Worldwide Clinical Trials (8)
+## Worldwide Clinical Trials (7)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [TMF Operations Associate II -Fixed term (Europe)](https://haszno.com/hu/allasok/kulso/634787) – remote · **80**
 - [Director, CNS Therapeutic Lead (Europe)](https://haszno.com/hu/allasok/kulso/571407) – remote · **78**
 - [Project Manager - Metabolic/Liver Diseases or Digestive Diseases (Europe)](https://haszno.com/hu/allasok/kulso/505060) – remote · **73**
 - [Senior Clinical Trial Manager - Oncology (Europe)](https://haszno.com/hu/allasok/kulso/474907) – remote · **78**
-- [Senior Associate II, TMF Operations - EMEA- Fixed term- Remote](https://haszno.com/hu/allasok/kulso/377038) – remote · **66**
 - [Senior Project Manager - CNS (Central/Eastern Europe)](https://haszno.com/hu/allasok/kulso/351667) – remote · **75**
 - [Category Vendor Manager (Europe/LATAM)](https://haszno.com/hu/allasok/kulso/300769) – remote · **75**
 - [Manager, Regulatory Affairs (Europe)](https://haszno.com/hu/allasok/kulso/266728) – remote · **75**
@@ -1124,9 +1111,9 @@ Haszno Score: **60**/100
 
 ## Xentral ERP Software (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Werkstudent (m/w/d) Customer Success Ops - Remote](https://haszno.com/hu/allasok/kulso/479978) – remote · **73**
+- [Werkstudent (m/w/d) Customer Success Ops - Remote](https://haszno.com/hu/allasok/kulso/479978) – remote · **70**
 
 ## XION (2)
 

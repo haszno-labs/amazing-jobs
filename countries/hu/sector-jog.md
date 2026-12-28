@@ -55,9 +55,9 @@ Haszno Score: **78**/100
 
 ## BlackRock (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Vice President, EMEA Employee Compliance Advisory](https://haszno.com/hu/allasok/kulso/696528) – Budapest · remote · **76**
+- [Vice President, EMEA Employee Compliance Advisory](https://haszno.com/hu/allasok/kulso/696528) – Budapest · remote · **78**
 
 ## Bosch (2)
 
@@ -86,9 +86,9 @@ Haszno Score: **70**/100
 
 ## Byborg Enterprises (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Fintech Lawyer](https://haszno.com/hu/allasok/kulso/569864) – Budapest · **72**
+- [Fintech Lawyer](https://haszno.com/hu/allasok/kulso/569864) – Budapest · **74**
 
 ## Chargeblast (1)
 
@@ -98,9 +98,9 @@ Haszno Score: **70**/100
 
 ## China Construction Bank Europe S A Magyarországi Fióktelepe (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Compliance Officer](https://haszno.com/hu/allasok/kulso/185805) – Budapest · **66**
+- [Compliance Officer](https://haszno.com/hu/allasok/kulso/185805) – Budapest · **69**
 
 ## Dynata (1)
 
@@ -140,9 +140,9 @@ Haszno Score: **72**/100
 
 ## HSP Group (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/588214) – Hungary - Remote · **78**
+- [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/588214) – Hungary - Remote · **81**
 
 ## Indotek Group (1)
 
@@ -170,9 +170,9 @@ Haszno Score: **81**/100
 
 ## Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara (1)
 
-Haszno Score: **61**/100
+Haszno Score: **64**/100
 
-- [Közbeszerzési jogi szakértő](https://haszno.com/hu/allasok/kulso/185741) – Budapest · **61**
+- [Közbeszerzési jogi szakértő](https://haszno.com/hu/allasok/kulso/185741) – Budapest · **64**
 
 ## Magyar Allami Operahaz (1)
 
@@ -189,9 +189,9 @@ Haszno Score: **73**/100
 
 ## Magyar Posta Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Jogtanácsos (Munkajogi terület)](https://haszno.com/hu/allasok/kulso/450720) – Budapest · **78**
+- [Jogtanácsos (Munkajogi terület)](https://haszno.com/hu/allasok/kulso/450720) – Budapest · **75**
 
 ## Magyar Turisztikai Ugynokseg Zrt. (1)
 
@@ -233,9 +233,9 @@ Haszno Score: **86**/100
 
 ## Nestlé USA (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Regulatory Affairs Specialist - Purina](https://haszno.com/hu/allasok/kulso/551276) – Hungary · **71**
+- [Regulatory Affairs Specialist - Purina](https://haszno.com/hu/allasok/kulso/551276) – Hungary · **73**
 
 ## Pannonjob Kft. (2)
 

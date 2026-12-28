@@ -1,8 +1,12 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-34 open jobs · 18 companies · Haszno Score 76/100
+34 open jobs · 18 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/754783) – POSTAAUTÓ DUNA ZRT. – Zalaegerszeg · **84** · 🆕
 
 ## Anton Paar (1)
 
@@ -30,9 +34,9 @@ Haszno Score: **78**/100
 
 ## Exact Systems (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **70**
+- [Villamos minőségellenőr](https://haszno.com/hu/allasok/kulso/575352) – Zalaegerszeg · **72**
 
 ## Flextronics International Kft. (3)
 
@@ -51,12 +55,12 @@ Haszno Score: **80**/100
 
 ## Integrity Maganklinika Kft. (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Zalaegerszeg · **74**
-- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Zalaegerszeg · **74**
-- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Zalaegerszeg · **74**
-- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **74**
+- [Ápoló, egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/546331) – Zalaegerszeg · **76**
+- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/546330) – Zalaegerszeg · **76**
+- [Radiográfus szakasszisztens](https://haszno.com/hu/allasok/kulso/546329) – Zalaegerszeg · **76**
+- [Betegkoordinátori, recepciós munkakör](https://haszno.com/hu/allasok/kulso/546328) – Zalaegerszeg · **76**
 
 ## Inter Cars Hungaria Kft. (1)
 
@@ -78,9 +82,15 @@ Haszno Score: **80**/100
 
 ## OTP Bank (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Zalaegerszegi Contact Center ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575299) – Zalaegerszeg · **81**
+- [Zalaegerszegi Contact Center ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575299) – Zalaegerszeg · **83**
+
+## POSTAAUTÓ DUNA ZRT. (1)
+
+Haszno Score: **84**/100
+
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/754783) – Zalaegerszeg · **84** · 🆕
 
 ## Praktiker (1)
 
@@ -102,12 +112,6 @@ Haszno Score: **73**/100
 - [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **67**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/292497) – Zalaegerszeg · **67**
 
-## Teya (1)
-
-Haszno Score: **76**/100
-
-- [Független Értékesítő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/44076) – Zalaegerszeg · **76**
-
 ## Trenkwalder (3)
 
 Haszno Score: **70**/100
@@ -124,6 +128,6 @@ Haszno Score: **75**/100
 
 ## Zalaegerszeg Megyei Jogú Város Polgármesteri Hivatala (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [IGAZGATÓ (MAGASABB VEZETŐ)](https://haszno.com/hu/allasok/kulso/575291) – Zalaegerszeg · **76**
+- [IGAZGATÓ (MAGASABB VEZETŐ)](https://haszno.com/hu/allasok/kulso/575291) – Zalaegerszeg · **78**

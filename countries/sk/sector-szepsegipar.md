@@ -1,15 +1,15 @@
 # Beauty – Szépségipar · Slovakia – Szlovákia
 
-8 open jobs · 7 companies · Haszno Score 69/100
+8 open jobs · 7 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Dobre a zdravo a.s. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Barman/barmanka vo Wellness Hoteli Jason\*\*\*\*](https://haszno.com/hu/allasok/kulso/566265) – Vršatské Podhradie · **80**
-- [Chyžná/chyžný vo Wellness Hoteli Jason \*\*\*\*](https://haszno.com/hu/allasok/kulso/566261) – Vršatské Podhradie · **80**
+- [Barman/barmanka vo Wellness Hoteli Jason\*\*\*\*](https://haszno.com/hu/allasok/kulso/566265) – Vršatské Podhradie · **82**
+- [Chyžná/chyžný vo Wellness Hoteli Jason \*\*\*\*](https://haszno.com/hu/allasok/kulso/566261) – Vršatské Podhradie · **82**
 
 ## Ferrata s. r. o. (1)
 
@@ -19,9 +19,9 @@ Haszno Score: **50**/100
 
 ## GOLDEN ROYAL Group, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Pracovník/Pracovníčka SPA](https://haszno.com/hu/allasok/kulso/639183) – Vodná 8, Košice · **80**
+- [Pracovník/Pracovníčka SPA](https://haszno.com/hu/allasok/kulso/639183) – Vodná 8, Košice · **82**
 
 ## L´ORÉAL Slovensko s. r. o. (1)
 
@@ -31,9 +31,9 @@ Haszno Score: **64**/100
 
 ## SKI&amp;WELLNESS RESIDENCE DRUŽBA \*\*\*\*, Demänovská Dolina - Jasná (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Zástupca / zástupkyňa manažéra vo wellness centre](https://haszno.com/hu/allasok/kulso/582082) – Demänovská Dolina · **67**
+- [Zástupca / zástupkyňa manažéra vo wellness centre](https://haszno.com/hu/allasok/kulso/582082) – Demänovská Dolina · **69**
 
 ## Slovenské liečebné kúpele Turčianske Teplice, a. s. (1)
 
@@ -43,6 +43,6 @@ Haszno Score: **60**/100
 
 ## TARGET Executive Search (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [SPA Manager](https://haszno.com/hu/allasok/kulso/553901) – Bratislava · **70**
+- [SPA Manager](https://haszno.com/hu/allasok/kulso/553901) – Bratislava · **72**

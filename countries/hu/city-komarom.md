@@ -50,9 +50,9 @@ Haszno Score: **65**/100
 
 ## Securitas (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Személy- és vagyonőr (Komárom)](https://haszno.com/hu/allasok/kulso/563901) – Komárom · **86**
+- [Személy- és vagyonőr (Komárom)](https://haszno.com/hu/allasok/kulso/563901) – Komárom · **88**
 
 ## Viatris (2)
 

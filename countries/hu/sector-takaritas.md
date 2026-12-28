@@ -12,15 +12,15 @@
 
 ## Accor (1)
 
-Haszno Score: **88**/100
+Haszno Score: **90**/100
 
-- [Deputy Housekeeping Manager](https://haszno.com/hu/allasok/kulso/577464) – Budapest · **88**
+- [Deputy Housekeeping Manager](https://haszno.com/hu/allasok/kulso/577464) – Budapest · **90**
 
 ## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **71**
+- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **73**
 
 ## Amerikai Egyesult Allamok Nagykovetsege (1)
 
@@ -37,10 +37,10 @@ Haszno Score: **77**/100
 
 ## B+N Referencia Zrt. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Gondnok (XI.kerület)](https://haszno.com/hu/allasok/kulso/623731) – Budapest XI. kerület · **84**
-- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **79**
+- [Gondnok (XI.kerület)](https://haszno.com/hu/allasok/kulso/623731) – Budapest XI. kerület · **86**
+- [Portás- Szolnok](https://haszno.com/hu/allasok/kulso/575268) – Szolnok · **81**
 
 ## Biatorbagyi Innovativ Technikum és Gimnazium (1)
 
@@ -56,9 +56,9 @@ Haszno Score: **83**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **78**
+- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **76**
 
 ## Civil Zrt. (4)
 
@@ -77,15 +77,15 @@ Haszno Score: **75**/100
 
 ## Debreceni Tankerületi Központ (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [kisegítő dolgozó (takarító)](https://haszno.com/hu/allasok/kulso/575277) – Debrecen · **70**
+- [kisegítő dolgozó (takarító)](https://haszno.com/hu/allasok/kulso/575277) – Debrecen · **72**
 
 ## Dél-Pesti Tankerületi Központ (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **70**
+- [gondnok](https://haszno.com/hu/allasok/kulso/575334) – Budapest · **72**
 
 ## Dome Facility Services Kft. (1)
 
@@ -119,9 +119,9 @@ Haszno Score: **81**/100
 
 ## Garazs Varazs Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Budapest · **71**
+- [Autómosó](https://haszno.com/hu/allasok/kulso/572067) – Budapest · **73**
 
 ## Hungarocontrol Zrt. (1)
 
@@ -200,13 +200,13 @@ Haszno Score: **78**/100
 
 ## Securitas (5)
 
-Haszno Score: **87**/100
+Haszno Score: **89**/100
 
-- [Személy- és vagyonőr (Rácalmás)](https://haszno.com/hu/allasok/kulso/563903) – Rácalmás · **86**
-- [Személy- és vagyonőr (Tata)](https://haszno.com/hu/allasok/kulso/563902) – Tata · **86**
-- [Személy- és vagyonőr (Komárom)](https://haszno.com/hu/allasok/kulso/563901) – Komárom · **86**
-- [Személy- és vagyonőr (Jászfényszaru)](https://haszno.com/hu/allasok/kulso/563900) – Jászfényszaru · **88**
-- [Személy- és vagyonőr (Újhartyán)](https://haszno.com/hu/allasok/kulso/563899) – Újhartyán · **88**
+- [Személy- és vagyonőr (Rácalmás)](https://haszno.com/hu/allasok/kulso/563903) – Rácalmás · **88**
+- [Személy- és vagyonőr (Tata)](https://haszno.com/hu/allasok/kulso/563902) – Tata · **88**
+- [Személy- és vagyonőr (Komárom)](https://haszno.com/hu/allasok/kulso/563901) – Komárom · **88**
+- [Személy- és vagyonőr (Jászfényszaru)](https://haszno.com/hu/allasok/kulso/563900) – Jászfényszaru · **90**
+- [Személy- és vagyonőr (Újhartyán)](https://haszno.com/hu/allasok/kulso/563899) – Újhartyán · **90**
 
 ## Sun Palace Fitness Kft. (1)
 

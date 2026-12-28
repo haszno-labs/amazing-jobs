@@ -1,16 +1,14 @@
 # China – Kína
 
-87 open jobs · 50 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+87 open jobs · 50 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – CAXA – Beijing, China · **72** · 🆕
 - [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – ABB – China · **77** · 🆕
 - [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – AbbVie – China · **77** · 🆕
-- [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – BJAK – China · remote · **80** · 🆕
-- [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – BJAK – China · remote · **80** · 🆕
 
 ## ABB (2)
 
@@ -76,8 +74,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – China · remote · **80** · 🆕
-- [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – China · remote · **80** · 🆕
+- [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – China · remote · **80**
+- [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – China · remote · **80**
 - [Engineering Lead](https://haszno.com/hu/allasok/kulso/737464) – China · remote · **76**
 - [CEO - AI Investing](https://haszno.com/hu/allasok/kulso/737451) – China · remote · **76**
 - [CEO - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737450) – China · remote · **76**
@@ -137,9 +135,9 @@ Haszno Score: **81**/100
 
 ## ContactLink Solutions (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Toishanese Interpreter](https://haszno.com/hu/allasok/kulso/637999) – China · **68**
+- [Toishanese Interpreter](https://haszno.com/hu/allasok/kulso/637999) – China · **70**
 
 ## Cummins (1)
 
@@ -327,9 +325,9 @@ Haszno Score: **59**/100
 
 ## 立邦中国 (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **62**
+- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/576628) – Shanghai, China · **64**
 
 ## 纬创软件有限公司 (1)
 

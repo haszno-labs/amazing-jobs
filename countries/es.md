@@ -1,23 +1,22 @@
 # Spain – Spanyolország
 
-223 open jobs · 105 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+223 open jobs · 105 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [AI ENGINEER](https://haszno.com/hu/allasok/kulso/752432) – Gobik – Yecla, Región de Murcia, Spain · **69** · 🆕
 - [Customer Success Manager (Spanish speaker)](https://haszno.com/hu/allasok/kulso/752324) – Claroty – Spain · **75** · 🆕
 - [Site Contract Specialist](https://haszno.com/hu/allasok/kulso/747702) – CTI – Spain · **70** · 🆕
 - [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Tusclasesparticulares – Spain · **75** · 🆕
 - [Senior Account Manager in SaaS/AI Startup DACH f/m/d](https://haszno.com/hu/allasok/kulso/747731) – Pult – Spain · **70** · 🆕
-- [Strategic Account Executive, Iberia](https://haszno.com/hu/allasok/kulso/741805) – Cresta – Spain · remote · **82** · 🆕
 
 ## 1NCE (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Sr. Account Executive - Spain (all)](https://haszno.com/hu/allasok/kulso/569250) – Spain · **63**
+- [Sr. Account Executive - Spain (all)](https://haszno.com/hu/allasok/kulso/569250) – Spain · **65**
 
 ## 011h (1)
 
@@ -33,10 +32,10 @@ Haszno Score: **70**/100
 
 ## Agentúra PRO-STAFF s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Animátor v hoteli - Španielsko - strava a ubytovanie zabezpečené - vhodné aj pre študentov](https://haszno.com/hu/allasok/kulso/582295) – Španielsko · **79**
-- [Čašníci, barmani v 4-hviezdičkovom kemping rezorte v Španielsku - strava a ubytovanie zabezpečené, vhodné pre páry a študentov](https://haszno.com/hu/allasok/kulso/576691) – Španielsko · **79**
+- [Animátor v hoteli - Španielsko - strava a ubytovanie zabezpečené - vhodné aj pre študentov](https://haszno.com/hu/allasok/kulso/582295) – Španielsko · **81**
+- [Čašníci, barmani v 4-hviezdičkovom kemping rezorte v Španielsku - strava a ubytovanie zabezpečené, vhodné pre páry a študentov](https://haszno.com/hu/allasok/kulso/576691) – Španielsko · **81**
 
 ## Airalo (1)
 
@@ -152,7 +151,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **82**/100
 
-- [Strategic Account Executive, Iberia](https://haszno.com/hu/allasok/kulso/741805) – Spain · remote · **82** · 🆕
+- [Strategic Account Executive, Iberia](https://haszno.com/hu/allasok/kulso/741805) – Spain · remote · **82**
 
 ## Cross River (1)
 
@@ -186,9 +185,9 @@ Haszno Score: **72**/100
 
 ## Dexcom (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Spain · **77**
+- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Spain · **75**
 
 ## Docplanner (4)
 
@@ -201,9 +200,9 @@ Haszno Score: **77**/100
 
 ## Domingo Alonso Group (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/576624) – Las Palmas de Gran Canaria, Canary Islands, Spain · **62**
+- [Business Intelligence Analyst (Junior)](https://haszno.com/hu/allasok/kulso/576624) – Las Palmas de Gran Canaria, Canary Islands, Spain · **64**
 
 ## Endalia (1)
 
@@ -225,15 +224,15 @@ Haszno Score: **65**/100
 
 ## Experience IT (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Ingeniero/a DevOps Junior. 100% Remoto. Inglés B2](https://haszno.com/hu/allasok/kulso/602855) – Spain · **70**
+- [Ingeniero/a DevOps Junior. 100% Remoto. Inglés B2](https://haszno.com/hu/allasok/kulso/602855) – Spain · **65**
 
 ## Falcon Funded (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Spain · **75**
+- [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Spain · **73**
 
 ## Fever (5)
 
@@ -247,9 +246,9 @@ Haszno Score: **77**/100
 
 ## Fistrek (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Spain · **63**
+- [Jefe/a de Proyecto IT – Proyectos Europeos](https://haszno.com/hu/allasok/kulso/569215) – Spain · **65**
 
 ## Foundever (1)
 
@@ -287,9 +286,9 @@ Haszno Score: **69**/100
 
 ## Grafana Labs (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Staff AI Engineer, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/591142) – Spain · remote · **78**
+- [Staff AI Engineer, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/591142) – Spain · remote · **76**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Spain \| Remote](https://haszno.com/hu/allasok/kulso/491732) – Spain · remote · **71**
 
 ## Grupo Euroformac (2)
@@ -320,9 +319,9 @@ Haszno Score: **78**/100
 
 ## IBER - CARGO, spol. s r.o. (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
-- [Vodič/vodička MKD](https://haszno.com/hu/allasok/kulso/575368) – Španielsko, Portugalsko · **60**
+- [Vodič/vodička MKD](https://haszno.com/hu/allasok/kulso/575368) – Španielsko, Portugalsko · **62**
 
 ## ICON (2)
 
@@ -333,9 +332,9 @@ Haszno Score: **71**/100
 
 ## Inetum (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Consultor/a Senior SAP EWM](https://haszno.com/hu/allasok/kulso/602926) – Spain · **72**
+- [Consultor/a Senior SAP EWM](https://haszno.com/hu/allasok/kulso/602926) – Spain · **68**
 
 ## Initium Software (2)
 
@@ -416,9 +415,9 @@ Haszno Score: **72**/100
 
 ## Moniepoint (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582836) – Spain · **68**
+- [Performance Marketing Specialist](https://haszno.com/hu/allasok/kulso/582836) – Spain · **66**
 
 ## Mozilla (2)
 
@@ -517,18 +516,18 @@ Haszno Score: **73**/100
 
 ## Remote Labs SRL (10)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Fractional Agile Coach – Spain](https://haszno.com/hu/allasok/kulso/618495) – Spania · remote · **81**
-- [Junior Full-Stack Developer – Spain](https://haszno.com/hu/allasok/kulso/618484) – Spania · remote · **81**
-- [Fractional QA Automation Engineer – Spain](https://haszno.com/hu/allasok/kulso/618473) – Spania · remote · **81**
-- [.NET Developer – Spain](https://haszno.com/hu/allasok/kulso/618471) – Spania · remote · **81**
-- [Senior Java Developer – Spain](https://haszno.com/hu/allasok/kulso/618405) – Spania · remote · **79**
-- [Angular Developer – Spain](https://haszno.com/hu/allasok/kulso/618401) – Spania · remote · **81**
-- [Azure Cloud Engineer – Spain](https://haszno.com/hu/allasok/kulso/618399) – Spania · remote · **79**
-- [Cybersecurity Engineer – Spain](https://haszno.com/hu/allasok/kulso/618396) – Spania · remote · **79**
-- [Fractional Technical Writer – Spain](https://haszno.com/hu/allasok/kulso/557470) – Spania · remote · **79**
-- [Business Development Manager (Spain &amp; Portugal) – Spain](https://haszno.com/hu/allasok/kulso/557452) – Spania · remote · **79**
+- [Fractional Agile Coach – Spain](https://haszno.com/hu/allasok/kulso/618495) – Spania · remote · **83**
+- [Junior Full-Stack Developer – Spain](https://haszno.com/hu/allasok/kulso/618484) – Spania · remote · **83**
+- [Fractional QA Automation Engineer – Spain](https://haszno.com/hu/allasok/kulso/618473) – Spania · remote · **83**
+- [.NET Developer – Spain](https://haszno.com/hu/allasok/kulso/618471) – Spania · remote · **83**
+- [Senior Java Developer – Spain](https://haszno.com/hu/allasok/kulso/618405) – Spania · remote · **81**
+- [Angular Developer – Spain](https://haszno.com/hu/allasok/kulso/618401) – Spania · remote · **83**
+- [Azure Cloud Engineer – Spain](https://haszno.com/hu/allasok/kulso/618399) – Spania · remote · **81**
+- [Cybersecurity Engineer – Spain](https://haszno.com/hu/allasok/kulso/618396) – Spania · remote · **81**
+- [Fractional Technical Writer – Spain](https://haszno.com/hu/allasok/kulso/557470) – Spania · remote · **81**
+- [Business Development Manager (Spain &amp; Portugal) – Spain](https://haszno.com/hu/allasok/kulso/557452) – Spania · remote · **81**
 
 ## Rentokil Initial (1)
 
@@ -574,56 +573,56 @@ Haszno Score: **76**/100
 
 ## Skillbourg (48)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Java Developer](https://haszno.com/hu/allasok/kulso/621468) – Spania · remote · **73**
-- [Marketing Manager](https://haszno.com/hu/allasok/kulso/621467) – Spania · remote · **73**
-- [Fractional SEO Specialist – Spain](https://haszno.com/hu/allasok/kulso/618329) – Spania · remote · **73**
-- [Junior Product Analyst – Spain](https://haszno.com/hu/allasok/kulso/618326) – Spania · remote · **73**
-- [Fractional Employment Law Advisor – Spain](https://haszno.com/hu/allasok/kulso/618324) – Spania · remote · **73**
-- [MLOps Engineer – Spain](https://haszno.com/hu/allasok/kulso/618322) – Spania · remote · **73**
-- [Fractional Product Marketing Manager – Spain](https://haszno.com/hu/allasok/kulso/618269) – Spania · remote · **73**
-- [Account Executive – Spain](https://haszno.com/hu/allasok/kulso/618267) – Spania · remote · **73**
-- [Customer Success Manager – Spain](https://haszno.com/hu/allasok/kulso/618251) – Spania · remote · **73**
-- [Senior Frontend Engineer (React / TypeScript) – Spain](https://haszno.com/hu/allasok/kulso/618177) – Spania · remote · **73**
-- [Sales Development Representative – Spain](https://haszno.com/hu/allasok/kulso/617195) – Spania · remote · **73**
-- [Fractional Content Writer (HR Tech) – Spain](https://haszno.com/hu/allasok/kulso/617193) – Spania · remote · **75**
-- [Product Designer (Recruiter Tools) – Spain](https://haszno.com/hu/allasok/kulso/617191) – Spania · remote · **73**
-- [Customer Support Specialist – Spain](https://haszno.com/hu/allasok/kulso/617131) – Spania · remote · **73**
-- [Fractional Data Protection Advisor (GDPR) – Spain](https://haszno.com/hu/allasok/kulso/617120) – Spania · remote · **75**
-- [Fractional Technical Recruiter – Spain](https://haszno.com/hu/allasok/kulso/617112) – Spania · remote · **75**
-- [Search Engineer (OpenSearch / Elasticsearch) – Spain](https://haszno.com/hu/allasok/kulso/617111) – Spania · remote · **73**
-- [Backend Developer (Python) – Spain](https://haszno.com/hu/allasok/kulso/617056) – Spania · remote · **73**
-- [Platform / DevOps Engineer – Spain](https://haszno.com/hu/allasok/kulso/617055) – Spania · remote · **73**
-- [Ingeniero QA / Tester Senior](https://haszno.com/hu/allasok/kulso/544013) – Spania · remote · **70**
-- [Controller financiero Senior](https://haszno.com/hu/allasok/kulso/544011) – Spania · remote · **70**
-- [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/544007) – Spania · remote · **70**
-- [Data Scientist Junior](https://haszno.com/hu/allasok/kulso/544006) – Spania · remote · **70**
-- [Data Engineer Senior](https://haszno.com/hu/allasok/kulso/543997) – Spania · remote · **70**
-- [Técnico de nóminas Senior](https://haszno.com/hu/allasok/kulso/543794) – Spania · remote · **70**
-- [Analista financiero Junior](https://haszno.com/hu/allasok/kulso/543791) – Spania · remote · **70**
-- [Desarrollador Full-Stack Junior](https://haszno.com/hu/allasok/kulso/543789) – Spania · **70**
-- [Especialista SEO/SEM Junior](https://haszno.com/hu/allasok/kulso/543779) – Spania · remote · **70**
-- [Técnico de cuentas a pagar y cobrar](https://haszno.com/hu/allasok/kulso/543778) – Spania · **70**
-- [Responsable financiero](https://haszno.com/hu/allasok/kulso/543590) – Spania · **70**
-- [Data Engineer Junior](https://haszno.com/hu/allasok/kulso/543589) – Spania · remote · **70**
-- [Contable](https://haszno.com/hu/allasok/kulso/543588) – Spania · **70**
-- [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/543579) – Spania · remote · **70**
-- [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/543575) – Spania · remote · **70**
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/543573) – Spania · remote · **70**
-- [Controller financiero](https://haszno.com/hu/allasok/kulso/543572) – Spania · **70**
-- [Técnico de nóminas](https://haszno.com/hu/allasok/kulso/543570) – Spania · remote · **70**
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/543368) – Spania · **70**
-- [Controller financiero](https://haszno.com/hu/allasok/kulso/543359) – Spania · remote · **70**
-- [Content Manager](https://haszno.com/hu/allasok/kulso/543357) – Spania · remote · **70**
-- [Content Manager](https://haszno.com/hu/allasok/kulso/543356) – Spania · remote · **70**
-- [Técnico de cuentas a pagar y cobrar](https://haszno.com/hu/allasok/kulso/543353) – Spania · remote · **70**
-- [Data Engineer Senior](https://haszno.com/hu/allasok/kulso/543350) – Spania · remote · **70**
-- [Técnico de cuentas a pagar y cobrar Junior](https://haszno.com/hu/allasok/kulso/543349) – Spania · **70**
-- [Contable Junior](https://haszno.com/hu/allasok/kulso/543348) – Spania · remote · **70**
-- [Técnico de cuentas a pagar y cobrar Junior](https://haszno.com/hu/allasok/kulso/543033) – Spania · remote · **70**
-- [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/543030) – Spania · remote · **70**
-- [Técnico de soporte informático Senior](https://haszno.com/hu/allasok/kulso/543016) – Spania · remote · **70**
+- [Java Developer](https://haszno.com/hu/allasok/kulso/621468) – Spania · remote · **75**
+- [Marketing Manager](https://haszno.com/hu/allasok/kulso/621467) – Spania · remote · **75**
+- [Fractional SEO Specialist – Spain](https://haszno.com/hu/allasok/kulso/618329) – Spania · remote · **75**
+- [Junior Product Analyst – Spain](https://haszno.com/hu/allasok/kulso/618326) – Spania · remote · **75**
+- [Fractional Employment Law Advisor – Spain](https://haszno.com/hu/allasok/kulso/618324) – Spania · remote · **75**
+- [MLOps Engineer – Spain](https://haszno.com/hu/allasok/kulso/618322) – Spania · remote · **75**
+- [Fractional Product Marketing Manager – Spain](https://haszno.com/hu/allasok/kulso/618269) – Spania · remote · **75**
+- [Account Executive – Spain](https://haszno.com/hu/allasok/kulso/618267) – Spania · remote · **75**
+- [Customer Success Manager – Spain](https://haszno.com/hu/allasok/kulso/618251) – Spania · remote · **75**
+- [Senior Frontend Engineer (React / TypeScript) – Spain](https://haszno.com/hu/allasok/kulso/618177) – Spania · remote · **75**
+- [Sales Development Representative – Spain](https://haszno.com/hu/allasok/kulso/617195) – Spania · remote · **75**
+- [Fractional Content Writer (HR Tech) – Spain](https://haszno.com/hu/allasok/kulso/617193) – Spania · remote · **77**
+- [Product Designer (Recruiter Tools) – Spain](https://haszno.com/hu/allasok/kulso/617191) – Spania · remote · **75**
+- [Customer Support Specialist – Spain](https://haszno.com/hu/allasok/kulso/617131) – Spania · remote · **75**
+- [Fractional Data Protection Advisor (GDPR) – Spain](https://haszno.com/hu/allasok/kulso/617120) – Spania · remote · **77**
+- [Fractional Technical Recruiter – Spain](https://haszno.com/hu/allasok/kulso/617112) – Spania · remote · **77**
+- [Search Engineer (OpenSearch / Elasticsearch) – Spain](https://haszno.com/hu/allasok/kulso/617111) – Spania · remote · **75**
+- [Backend Developer (Python) – Spain](https://haszno.com/hu/allasok/kulso/617056) – Spania · remote · **75**
+- [Platform / DevOps Engineer – Spain](https://haszno.com/hu/allasok/kulso/617055) – Spania · remote · **75**
+- [Ingeniero QA / Tester Senior](https://haszno.com/hu/allasok/kulso/544013) – Spania · remote · **72**
+- [Controller financiero Senior](https://haszno.com/hu/allasok/kulso/544011) – Spania · remote · **72**
+- [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/544007) – Spania · remote · **72**
+- [Data Scientist Junior](https://haszno.com/hu/allasok/kulso/544006) – Spania · remote · **72**
+- [Data Engineer Senior](https://haszno.com/hu/allasok/kulso/543997) – Spania · remote · **72**
+- [Técnico de nóminas Senior](https://haszno.com/hu/allasok/kulso/543794) – Spania · remote · **72**
+- [Analista financiero Junior](https://haszno.com/hu/allasok/kulso/543791) – Spania · remote · **72**
+- [Desarrollador Full-Stack Junior](https://haszno.com/hu/allasok/kulso/543789) – Spania · **72**
+- [Especialista SEO/SEM Junior](https://haszno.com/hu/allasok/kulso/543779) – Spania · remote · **72**
+- [Técnico de cuentas a pagar y cobrar](https://haszno.com/hu/allasok/kulso/543778) – Spania · **72**
+- [Responsable financiero](https://haszno.com/hu/allasok/kulso/543590) – Spania · **72**
+- [Data Engineer Junior](https://haszno.com/hu/allasok/kulso/543589) – Spania · remote · **72**
+- [Contable](https://haszno.com/hu/allasok/kulso/543588) – Spania · **72**
+- [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/543579) – Spania · remote · **72**
+- [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/543575) – Spania · remote · **72**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/543573) – Spania · remote · **72**
+- [Controller financiero](https://haszno.com/hu/allasok/kulso/543572) – Spania · **72**
+- [Técnico de nóminas](https://haszno.com/hu/allasok/kulso/543570) – Spania · remote · **72**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/543368) – Spania · **72**
+- [Controller financiero](https://haszno.com/hu/allasok/kulso/543359) – Spania · remote · **72**
+- [Content Manager](https://haszno.com/hu/allasok/kulso/543357) – Spania · remote · **72**
+- [Content Manager](https://haszno.com/hu/allasok/kulso/543356) – Spania · remote · **72**
+- [Técnico de cuentas a pagar y cobrar](https://haszno.com/hu/allasok/kulso/543353) – Spania · remote · **72**
+- [Data Engineer Senior](https://haszno.com/hu/allasok/kulso/543350) – Spania · remote · **72**
+- [Técnico de cuentas a pagar y cobrar Junior](https://haszno.com/hu/allasok/kulso/543349) – Spania · **72**
+- [Contable Junior](https://haszno.com/hu/allasok/kulso/543348) – Spania · remote · **72**
+- [Técnico de cuentas a pagar y cobrar Junior](https://haszno.com/hu/allasok/kulso/543033) – Spania · remote · **72**
+- [Analista de ciberseguridad Junior](https://haszno.com/hu/allasok/kulso/543030) – Spania · remote · **72**
+- [Técnico de soporte informático Senior](https://haszno.com/hu/allasok/kulso/543016) – Spania · remote · **72**
 
 ## Sopra Steria (14)
 

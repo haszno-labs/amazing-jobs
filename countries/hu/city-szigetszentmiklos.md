@@ -1,6 +1,6 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-22 open jobs · 15 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+22 open jobs · 15 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@
 
 ## Backaldrin Hungaria Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Adminisztrációs koordinátor](https://haszno.com/hu/allasok/kulso/571923) – Szigetszentmiklós · **71**
+- [Adminisztrációs koordinátor](https://haszno.com/hu/allasok/kulso/571923) – Szigetszentmiklós · **73**
 
 ## Eco Tech Vision Kft. (1)
 

@@ -222,6 +222,6 @@ Haszno Score: **82**/100
 
 ## x1F (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior Expert AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/688920) – Budapest · **76**
+- [Senior Expert AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/688920) – Budapest · **78**

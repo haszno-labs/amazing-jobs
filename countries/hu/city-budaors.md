@@ -78,9 +78,9 @@ Haszno Score: **75**/100
 
 ## Kontron Hungary (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Budaörs · **77**
+- [Information Security Consultant](https://haszno.com/hu/allasok/kulso/655424) – Budaörs · **72**
 
 ## Lagermax Autotranszport Kft. (1)
 
@@ -110,9 +110,9 @@ Haszno Score: **76**/100
 
 ## Medi Radiopharma Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Szenior analitikus](https://haszno.com/hu/allasok/kulso/459101) – Budaörs · **83**
+- [Szenior analitikus](https://haszno.com/hu/allasok/kulso/459101) – Budaörs · **81**
 
 ## Melon Hr Technology Kft. (3)
 
@@ -137,9 +137,9 @@ Haszno Score: **70**/100
 
 ## METRO Magyarország (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Digitális értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/644133) – Budaörs · **73**
+- [Digitális értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/644133) – Budaörs · **75**
 
 ## Mind-Diák Iskolaszövetkezet (4)
 
@@ -177,11 +177,11 @@ Haszno Score: **78**/100
 
 ## Tesco Global Zrt. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Budaörs · remote · **80**
-- [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **83**
-- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **83**
+- [Buying Manager - Fixed term](https://haszno.com/hu/allasok/kulso/650743) – Budaörs · remote · **78**
+- [Szakmai gyakorlat - Kommunikáció terület](https://haszno.com/hu/allasok/kulso/515930) – Budaörs · **81**
+- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **81**
 
 ## Tesco Magyarország (2)
 
@@ -198,9 +198,9 @@ Haszno Score: **73**/100
 
 ## UPS (2)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
-- [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **71**
+- [warehouse worker - picker](https://haszno.com/hu/allasok/kulso/576391) – Budaörs · **73**
 - [Revizor](https://haszno.com/hu/allasok/kulso/507736) – Budaörs · **65**
 
 ## Veolia (4)

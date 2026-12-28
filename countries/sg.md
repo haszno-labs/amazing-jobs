@@ -1,16 +1,16 @@
 # Singapore – Szingapúr
 
-79 open jobs · 53 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+80 open jobs · 54 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/754782) – Zurich Insurance – Singapore · **72** · 🆕
 - [Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start](https://haszno.com/hu/allasok/kulso/750149) – ByteDance – Singapore · **68** · 🆕
 - [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://haszno.com/hu/allasok/kulso/751214) – Semgrep – Singapore · remote · **75** · 🆕
 - [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – KPMG Singapore – Singapore · **65** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/739207) – SHIELD – Singapore · **65** · 🆕
-- [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – BJAK – Singapore · remote · **80** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -28,7 +28,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – Singapore · remote · **80** · 🆕
+- [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – Singapore · remote · **80**
 - [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – Singapore · remote · **76**
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **78**
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **76**
@@ -155,9 +155,9 @@ Haszno Score: **68**/100
 
 ## IO Tech Solutions Limited (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – Singapore · **71**
+- [Senior C++ Engineer – Front Office Trading Systems \| Singapore](https://haszno.com/hu/allasok/kulso/551608) – Singapore · **73**
 
 ## KPMG Singapore (1)
 
@@ -173,9 +173,9 @@ Haszno Score: **65**/100
 
 ## Michael Page (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [AI and Automation Engineer - Retail](https://haszno.com/hu/allasok/kulso/614884) – Singapore · **66**
+- [AI and Automation Engineer - Retail](https://haszno.com/hu/allasok/kulso/614884) – Singapore · **68**
 
 ## Microsoft (1)
 
@@ -204,9 +204,9 @@ Haszno Score: **85**/100
 
 ## Nethermind (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Singapore · remote · **66**
+- [Senior Institutional Business Development](https://haszno.com/hu/allasok/kulso/537549) – Singapore · remote · **68**
 
 ## NVIDIA (1)
 
@@ -349,6 +349,12 @@ Haszno Score: **68**/100
 Haszno Score: **65**/100
 
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Singapore · **65**
+
+## Zurich Insurance (1)
+
+Haszno Score: **72**/100
+
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/754782) – Singapore · **72** · 🆕
 
 ## Zscaler (1)
 

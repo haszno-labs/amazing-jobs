@@ -1,17 +1,16 @@
 # Colombia – Kolumbia
 
-105 open jobs · 53 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+105 open jobs · 53 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [FY27 Intern - Business Development/Sales intern - Colombia Remote](https://haszno.com/hu/allasok/kulso/747637) – Qualcomm – Colombia · **75** · 🆕
 - [Junior Video Editor](https://haszno.com/hu/allasok/kulso/747675) – HIGHSCALE – Colombia · **70** · 🆕
 - [Project Manager, Digital Marketing](https://haszno.com/hu/allasok/kulso/747745) – Power Digital Marketing – Colombia · **77** · 🆕
 - [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Siigo – Colombia · **75** · 🆕
 - [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Siigo – Colombia · **75** · 🆕
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Mindrift – Colombia · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -104,15 +103,15 @@ Haszno Score: **75**/100
 
 ## Equisoft (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Senior AEO/SEO Specialist](https://haszno.com/hu/allasok/kulso/569233) – Colombia · **63**
+- [Senior AEO/SEO Specialist](https://haszno.com/hu/allasok/kulso/569233) – Colombia · **65**
 
 ## ESM Prep (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [SAT Tutor – Math and Verbal](https://haszno.com/hu/allasok/kulso/538158) – Colombia · **63**
+- [SAT Tutor – Math and Verbal](https://haszno.com/hu/allasok/kulso/538158) – Colombia · **65**
 
 ## First Line Software (1)
 
@@ -146,9 +145,9 @@ Haszno Score: **78**/100
 
 ## GoGlobal (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Accounting Specialist - Colombia](https://haszno.com/hu/allasok/kulso/551606) – Colombia · **63**
+- [Accounting Specialist - Colombia](https://haszno.com/hu/allasok/kulso/551606) – Colombia · **65**
 
 ## Gorilla Logic (2)
 
@@ -199,7 +198,7 @@ Haszno Score: **70**/100
 Haszno Score: **74**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738495) – Colombia · **77**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Colombia · **77** · 🆕
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Colombia · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707477) – Colombia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Colombia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582820) – Colombia · **72**
@@ -257,17 +256,17 @@ Haszno Score: **77**/100
 
 ## Publicis Groupe (9)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Media Performance Buying Analyst](https://haszno.com/hu/allasok/kulso/598594) – Colombia · **70**
-- [Media Planning Analyst](https://haszno.com/hu/allasok/kulso/598589) – Colombia · **70**
-- [Invoice Reconciliation](https://haszno.com/hu/allasok/kulso/598569) – Colombia · **70**
-- [Client Ops Senior Analyst, L3](https://haszno.com/hu/allasok/kulso/598568) – Colombia · **70**
-- [Ecommerce Analyst](https://haszno.com/hu/allasok/kulso/598565) – Colombia · **70**
-- [Buying Analyst](https://haszno.com/hu/allasok/kulso/598556) – Colombia · **70**
-- [Senior Social](https://haszno.com/hu/allasok/kulso/598555) – Colombia · **70**
-- [Programmatic](https://haszno.com/hu/allasok/kulso/598549) – Colombia · **70**
-- [Professional Booster E-commerce](https://haszno.com/hu/allasok/kulso/598547) – Colombia · **70**
+- [Media Performance Buying Analyst](https://haszno.com/hu/allasok/kulso/598594) – Colombia · **72**
+- [Media Planning Analyst](https://haszno.com/hu/allasok/kulso/598589) – Colombia · **72**
+- [Invoice Reconciliation](https://haszno.com/hu/allasok/kulso/598569) – Colombia · **72**
+- [Client Ops Senior Analyst, L3](https://haszno.com/hu/allasok/kulso/598568) – Colombia · **72**
+- [Ecommerce Analyst](https://haszno.com/hu/allasok/kulso/598565) – Colombia · **72**
+- [Buying Analyst](https://haszno.com/hu/allasok/kulso/598556) – Colombia · **72**
+- [Senior Social](https://haszno.com/hu/allasok/kulso/598555) – Colombia · **72**
+- [Programmatic](https://haszno.com/hu/allasok/kulso/598549) – Colombia · **72**
+- [Professional Booster E-commerce](https://haszno.com/hu/allasok/kulso/598547) – Colombia · **72**
 
 ## Qualcomm (1)
 

@@ -1,6 +1,6 @@
 # Education – Oktatás · Slovakia – Szlovákia
 
-31 open jobs · 25 companies · Haszno Score 71/100
+31 open jobs · 25 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,19 +12,19 @@ Haszno Score: **77**/100
 
 ## Bowling Academy, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Pozícia Čašník/Barman v Bowling Academy s.r.o.](https://haszno.com/hu/allasok/kulso/579082) – Žilina · **72**
+- [Pozícia Čašník/Barman v Bowling Academy s.r.o.](https://haszno.com/hu/allasok/kulso/579082) – Žilina · **74**
 
 ## British International School Bratislava (5)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [English Language and Literature Teacher (August 2027)](https://haszno.com/hu/allasok/kulso/581843) – Pekníkova 6, Dúbravka · **68**
-- [PE Teacher August 2027 (70% part-time post)](https://haszno.com/hu/allasok/kulso/579403) – Pekníkova 6, Dúbravka · **73**
-- [Mathematics Teacher August 2027 (IBDP Experience Required)](https://haszno.com/hu/allasok/kulso/576701) – Pekníkova 6, Dúbravka · **75**
-- [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **78**
-- [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **76**
+- [English Language and Literature Teacher (August 2027)](https://haszno.com/hu/allasok/kulso/581843) – Pekníkova 6, Dúbravka · **70**
+- [PE Teacher August 2027 (70% part-time post)](https://haszno.com/hu/allasok/kulso/579403) – Pekníkova 6, Dúbravka · **75**
+- [Mathematics Teacher August 2027 (IBDP Experience Required)](https://haszno.com/hu/allasok/kulso/576701) – Pekníkova 6, Dúbravka · **77**
+- [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **80**
+- [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **78**
 
 ## Centrum pre deti a rodiny Lučenec (1)
 
@@ -34,39 +34,39 @@ Haszno Score: **65**/100
 
 ## DEUTSCHE SCHULE BRATISLAVA (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Pedagogický asistent/pedagogická asistentka](https://haszno.com/hu/allasok/kulso/567191) – Bárdošova 33, Bratislava · **69**
+- [Pedagogický asistent/pedagogická asistentka](https://haszno.com/hu/allasok/kulso/567191) – Bárdošova 33, Bratislava · **71**
 
 ## DÔVERA zdravotná poisťovňa, a. s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Learning&amp;Development Partner](https://haszno.com/hu/allasok/kulso/608909) – Bratislava · **72**
+- [Learning&amp;Development Partner](https://haszno.com/hu/allasok/kulso/608909) – Bratislava · **74**
 
 ## Erste Digital GmbH (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Senior Learning &amp; Development Expert (all humans)](https://haszno.com/hu/allasok/kulso/565898) – Bratislava, Bratislavský kraj · **70**
+- [Senior Learning &amp; Development Expert (all humans)](https://haszno.com/hu/allasok/kulso/565898) – Bratislava, Bratislavský kraj · **72**
 
 ## JEDEN RODIČ, n.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Mentor/ka asistentov pre podporu rodiny - rodičia detí v ranom veku](https://haszno.com/hu/allasok/kulso/609163) – Banskobystrický kraj, Žilinský kraj, Nitriansky kraj · **70**
+- [Mentor/ka asistentov pre podporu rodiny - rodičia detí v ranom veku](https://haszno.com/hu/allasok/kulso/609163) – Banskobystrický kraj, Žilinský kraj, Nitriansky kraj · **72**
 
 ## Komunita Kráľovnej pokoja (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Vychovávateľ/-ka pedagogický/-á a pomocný/-á v Centre pre deti a rodiny](https://haszno.com/hu/allasok/kulso/566022) – Nitra · **70**
+- [Vychovávateľ/-ka pedagogický/-á a pomocný/-á v Centre pre deti a rodiny](https://haszno.com/hu/allasok/kulso/566022) – Nitra · **72**
 
 ## Mestská časť Bratislava-Petržalka (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Pedagogický asistent pre Materskú školu Tupolevova 20](https://haszno.com/hu/allasok/kulso/585307) – Petržalka · **65**
+- [Pedagogický asistent pre Materskú školu Tupolevova 20](https://haszno.com/hu/allasok/kulso/585307) – Petržalka · **62**
 
 ## MIDESTA s.r.o. (1)
 
@@ -82,15 +82,15 @@ Haszno Score: **60**/100
 
 ## Mušla eu s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Obchodný zástupca pre stredné Slovensko (SZČO) - školský nábytok MUŠLA School](https://haszno.com/hu/allasok/kulso/566136) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **77**
+- [Obchodný zástupca pre stredné Slovensko (SZČO) - školský nábytok MUŠLA School](https://haszno.com/hu/allasok/kulso/566136) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **79**
 
 ## SPEAK International School of Slovakia s. r. o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [English teacher](https://haszno.com/hu/allasok/kulso/565526) – Banská Bystrica · **73**
+- [English teacher](https://haszno.com/hu/allasok/kulso/565526) – Banská Bystrica · **75**
 
 ## Súkromná materská škola Kids Paradise, Vyšehradská 12, Bratislava (1)
 
@@ -100,28 +100,28 @@ Haszno Score: **69**/100
 
 ## Súkromná základná škola BESST (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Primary and Secondary Teacher - Native English Speaker (Cambridge Curriculum)](https://haszno.com/hu/allasok/kulso/579141) – Trnava · **69**
+- [Primary and Secondary Teacher - Native English Speaker (Cambridge Curriculum)](https://haszno.com/hu/allasok/kulso/579141) – Trnava · **71**
 
 ## Súkromná základná škola FELIX (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Pedagogický asistent / asistentka (2. stupeň ZŠ)](https://haszno.com/hu/allasok/kulso/579036) – Petržalka · **64**
+- [Pedagogický asistent / asistentka (2. stupeň ZŠ)](https://haszno.com/hu/allasok/kulso/579036) – Petržalka · **66**
 
 ## Súkromná základná škola s materskou školou Marie Montessori (1)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Špeciálny pedagóg/špeciálna pedagogička v ZŠ](https://haszno.com/hu/allasok/kulso/547125) – Borinská 23, Lamač · **67**
+- [Špeciálny pedagóg/špeciálna pedagogička v ZŠ](https://haszno.com/hu/allasok/kulso/547125) – Borinská 23, Lamač · **69**
 
 ## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Trainer](https://haszno.com/hu/allasok/kulso/748561) – Bratislava · remote · **80**
-- [Trainer](https://haszno.com/hu/allasok/kulso/557163) – Bratislava · **70**
+- [Trainer](https://haszno.com/hu/allasok/kulso/557163) – Bratislava · **72**
 
 ## The British International School Bratislava (1)
 
@@ -131,15 +131,15 @@ Haszno Score: **69**/100
 
 ## Vaillant Industrial Slovakia s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [VPS Plant Coach](https://haszno.com/hu/allasok/kulso/543532) – Trenčín · **77**
+- [VPS Plant Coach](https://haszno.com/hu/allasok/kulso/543532) – Trenčín · **79**
 
 ## Základná škola s materskou školou, Riazanská 75, 831 03 Bratislava (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Školský špeciálny pedagóg/Školská špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/575744) – Základná škola s materskou školou, Riazanská, Bratislava · **69**
+- [Školský špeciálny pedagóg/Školská špeciálna pedagogička](https://haszno.com/hu/allasok/kulso/575744) – Základná škola s materskou školou, Riazanská, Bratislava · **71**
 
 ## Základná škola, Šarfická 301, Blatné (1)
 
@@ -149,13 +149,13 @@ Haszno Score: **58**/100
 
 ## Západoslovenská energetika, a.s. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Agile Coach (m/ž)](https://haszno.com/hu/allasok/kulso/588193) – Bratislava · **81**
-- [Agile Coach (m/ž) - Košice](https://haszno.com/hu/allasok/kulso/588114) – Košice · **81**
+- [Agile Coach (m/ž)](https://haszno.com/hu/allasok/kulso/588193) – Bratislava · **83**
+- [Agile Coach (m/ž) - Košice](https://haszno.com/hu/allasok/kulso/588114) – Košice · **83**
 
 ## Zbor väzenskej a justičnej stráže (1)
 
-Haszno Score: **53**/100
+Haszno Score: **55**/100
 
-- [Pedagóg/pedagogička oddelenia výkonu väzby a výkonu trestu v ÚVV a ÚVTOS Banská Bystrica](https://haszno.com/hu/allasok/kulso/595193) – Banská Bystrica · **53**
+- [Pedagóg/pedagogička oddelenia výkonu väzby a výkonu trestu v ÚVV a ÚVTOS Banská Bystrica](https://haszno.com/hu/allasok/kulso/595193) – Banská Bystrica · **55**

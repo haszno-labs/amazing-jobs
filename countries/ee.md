@@ -114,10 +114,10 @@ Haszno Score: **46**/100
 
 ## AS Äripäev (2)
 
-Haszno Score: **60**/100
+Haszno Score: **61**/100
 
 - [Ärikliendikonsultant](https://haszno.com/hu/allasok/kulso/753892) – Estonia · **62** · 🆕
-- [Ajakirjade müügispetsialist](https://haszno.com/hu/allasok/kulso/592025) – Estonia · **57**
+- [Ajakirjade müügispetsialist](https://haszno.com/hu/allasok/kulso/592025) – Estonia · **60**
 
 ## AS Mapon (4)
 
@@ -189,13 +189,13 @@ Haszno Score: **67**/100
 
 ## Bigbank AS (5)
 
-Haszno Score: **62**/100
+Haszno Score: **63**/100
 
 - [Senior Security Architect](https://haszno.com/hu/allasok/kulso/753880) – Estonia · **64** · 🆕
 - [Compliance Officer](https://haszno.com/hu/allasok/kulso/636394) – Estonia · **64**
-- [Senior Full-Stack Software Engineer (Internet Bank team)](https://haszno.com/hu/allasok/kulso/591777) – Estonia · **60**
-- [AI-spetsialist](https://haszno.com/hu/allasok/kulso/591775) – Estonia · **60**
-- [Notaritehingute spetsialist](https://haszno.com/hu/allasok/kulso/591693) – Estonia · **60**
+- [Senior Full-Stack Software Engineer (Internet Bank team)](https://haszno.com/hu/allasok/kulso/591777) – Estonia · **62**
+- [AI-spetsialist](https://haszno.com/hu/allasok/kulso/591775) – Estonia · **62**
+- [Notaritehingute spetsialist](https://haszno.com/hu/allasok/kulso/591693) – Estonia · **62**
 
 ## BLRT Grupp AS (7)
 
@@ -217,62 +217,62 @@ Haszno Score: **54**/100
 
 ## Bolt (54)
 
-Haszno Score: **55**/100
+Haszno Score: **57**/100
 
-- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/616042) – Estonia · **51**
-- [Senior Product Manager, Supply Incentives](https://haszno.com/hu/allasok/kulso/615991) – Estonia · **54**
-- [Commercial Excellence Manager](https://haszno.com/hu/allasok/kulso/613566) – Estonia · remote · **59**
-- [Applied AI Engineer, Operations Automation](https://haszno.com/hu/allasok/kulso/613565) – Estonia · **47**
-- [Tax Manager, Micromobility](https://haszno.com/hu/allasok/kulso/613562) – Estonia · remote · **59**
-- [Senior Manager, Employee Relations](https://haszno.com/hu/allasok/kulso/613560) – Estonia · remote · **59**
-- [Head of Customer Experience, Delivery](https://haszno.com/hu/allasok/kulso/613557) – Estonia · remote · **59**
-- [Tax Technology Manager](https://haszno.com/hu/allasok/kulso/613470) – Estonia · remote · **59**
-- [Quality and Evals Lead](https://haszno.com/hu/allasok/kulso/613467) – Estonia · **54**
-- [Global Strategy &amp; Operations Manager, Bolt Food](https://haszno.com/hu/allasok/kulso/613462) – Estonia · remote · **59**
-- [Product Operations Specialist, Bolt for Business](https://haszno.com/hu/allasok/kulso/613461) – Estonia · remote · **55**
-- [Product Operations Specialist, Rides](https://haszno.com/hu/allasok/kulso/613460) – Estonia · **47**
-- [Key Account Manager, Baltics](https://haszno.com/hu/allasok/kulso/613459) – Estonia · **47**
-- [Senior Business Analyst, Ads &amp; Monetization](https://haszno.com/hu/allasok/kulso/613458) – Estonia · remote · **59**
-- [Product Manager, Micromobility Growth and Pricing](https://haszno.com/hu/allasok/kulso/613457) – Estonia · **51**
-- [Global Maintenance Manager](https://haszno.com/hu/allasok/kulso/613456) – Estonia · **51**
-- [Senior Product Manager, Marketplace Balancing](https://haszno.com/hu/allasok/kulso/613455) – Estonia · **51**
-- [Senior Growth Analyst](https://haszno.com/hu/allasok/kulso/613454) – Estonia · remote · **59**
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/613453) – Estonia · remote · **59**
-- [Senior Global Operations Manager](https://haszno.com/hu/allasok/kulso/613452) – Estonia · **51**
-- [Commercial Category Manager](https://haszno.com/hu/allasok/kulso/613451) – Estonia · remote · **59**
-- [Staff Product Designer, Incentives](https://haszno.com/hu/allasok/kulso/613368) – Estonia · **51**
-- [Finance Systems &amp; Program Manager](https://haszno.com/hu/allasok/kulso/613367) – Estonia · **51**
-- [People Business Partner](https://haszno.com/hu/allasok/kulso/613366) – Estonia · remote · **59**
-- [Senior Data Analyst, Finance Technology](https://haszno.com/hu/allasok/kulso/613363) – Estonia · remote · **62**
-- [Product Operations Specialist, Billing](https://haszno.com/hu/allasok/kulso/613361) – Estonia · **51**
-- [Enterprise Partnerships Manager](https://haszno.com/hu/allasok/kulso/613360) – Estonia · remote · **59**
-- [Group Product Manager, Bolt Drive](https://haszno.com/hu/allasok/kulso/613358) – Estonia · **51**
-- [Senior Accountant (maternity cover)](https://haszno.com/hu/allasok/kulso/613356) – Estonia · **51**
-- [(Senior) Product Analyst, Rides Product (Parental Leave Cover)](https://haszno.com/hu/allasok/kulso/613355) – Estonia · remote · **59**
-- [Public Policy Manager, Baltics](https://haszno.com/hu/allasok/kulso/613354) – Estonia · remote · **59**
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/613351) – Estonia · **46**
-- [Product Operations Specialist, Payments](https://haszno.com/hu/allasok/kulso/613348) – Estonia · **51**
-- [Senior Product Analyst, Driver Experience](https://haszno.com/hu/allasok/kulso/613294) – Estonia · remote · **59**
-- [Copy Editor](https://haszno.com/hu/allasok/kulso/613291) – Estonia · **54**
-- [Senior Product Designer, Merchant](https://haszno.com/hu/allasok/kulso/613290) – Estonia · **51**
-- [Engineering Manager, Delivery Merchant Engagement](https://haszno.com/hu/allasok/kulso/613289) – Estonia · remote · **59**
-- [Staff Software Engineer, Fintech](https://haszno.com/hu/allasok/kulso/613278) – Estonia · remote · **59**
-- [Account Manager](https://haszno.com/hu/allasok/kulso/613111) – Estonia · **51**
-- [Head of CX Insights &amp; Analytics, Policy &amp; Prevention](https://haszno.com/hu/allasok/kulso/613021) – Estonia · remote · **59**
-- [Senior Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/613010) – Estonia · remote · **62**
-- [Engineering Manager, Wallet](https://haszno.com/hu/allasok/kulso/612727) – Estonia · **51**
-- [Senior Product Manager, Micromobility, Compliance And Expansion](https://haszno.com/hu/allasok/kulso/612414) – Estonia · **51**
-- [Senior Product Manager, Merchant Catalog](https://haszno.com/hu/allasok/kulso/612413) – Estonia · **54**
-- [Head of Global Procurement](https://haszno.com/hu/allasok/kulso/612241) – Estonia · **51**
-- [Head of Data Protection, Commerce](https://haszno.com/hu/allasok/kulso/612151) – Estonia · **51**
-- [Security Compliance Specialist](https://haszno.com/hu/allasok/kulso/612048) – Estonia · **51**
-- [Senior Cybersecurity Engineer, Vulnerability Management](https://haszno.com/hu/allasok/kulso/612041) – Estonia · remote · **59**
-- [Commercial Category Manager](https://haszno.com/hu/allasok/kulso/611864) – Local Office) · remote · **59**
-- [Senior Product Designer, FinTech](https://haszno.com/hu/allasok/kulso/611209) – Estonia · **51**
-- [Senior UX Researcher, UX Metrics &amp; Design Testing](https://haszno.com/hu/allasok/kulso/611201) – Estonia · **51**
-- [Senior Merchant Performance Specialist - Estonia](https://haszno.com/hu/allasok/kulso/592297) – Estonia · **51**
-- [Senior Product Financial Controller](https://haszno.com/hu/allasok/kulso/592257) – Estonia · remote · **59**
-- [Staff Product Analyst, Rides Matching (Team Lead)](https://haszno.com/hu/allasok/kulso/591840) – Estonia · remote · **62**
+- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/616042) – Estonia · **53**
+- [Senior Product Manager, Supply Incentives](https://haszno.com/hu/allasok/kulso/615991) – Estonia · **56**
+- [Commercial Excellence Manager](https://haszno.com/hu/allasok/kulso/613566) – Estonia · remote · **61**
+- [Applied AI Engineer, Operations Automation](https://haszno.com/hu/allasok/kulso/613565) – Estonia · **49**
+- [Tax Manager, Micromobility](https://haszno.com/hu/allasok/kulso/613562) – Estonia · remote · **61**
+- [Senior Manager, Employee Relations](https://haszno.com/hu/allasok/kulso/613560) – Estonia · remote · **61**
+- [Head of Customer Experience, Delivery](https://haszno.com/hu/allasok/kulso/613557) – Estonia · remote · **61**
+- [Tax Technology Manager](https://haszno.com/hu/allasok/kulso/613470) – Estonia · remote · **61**
+- [Quality and Evals Lead](https://haszno.com/hu/allasok/kulso/613467) – Estonia · **56**
+- [Global Strategy &amp; Operations Manager, Bolt Food](https://haszno.com/hu/allasok/kulso/613462) – Estonia · remote · **61**
+- [Product Operations Specialist, Bolt for Business](https://haszno.com/hu/allasok/kulso/613461) – Estonia · remote · **57**
+- [Product Operations Specialist, Rides](https://haszno.com/hu/allasok/kulso/613460) – Estonia · **49**
+- [Key Account Manager, Baltics](https://haszno.com/hu/allasok/kulso/613459) – Estonia · **49**
+- [Senior Business Analyst, Ads &amp; Monetization](https://haszno.com/hu/allasok/kulso/613458) – Estonia · remote · **61**
+- [Product Manager, Micromobility Growth and Pricing](https://haszno.com/hu/allasok/kulso/613457) – Estonia · **53**
+- [Global Maintenance Manager](https://haszno.com/hu/allasok/kulso/613456) – Estonia · **53**
+- [Senior Product Manager, Marketplace Balancing](https://haszno.com/hu/allasok/kulso/613455) – Estonia · **53**
+- [Senior Growth Analyst](https://haszno.com/hu/allasok/kulso/613454) – Estonia · remote · **61**
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/613453) – Estonia · remote · **61**
+- [Senior Global Operations Manager](https://haszno.com/hu/allasok/kulso/613452) – Estonia · **53**
+- [Commercial Category Manager](https://haszno.com/hu/allasok/kulso/613451) – Estonia · remote · **61**
+- [Staff Product Designer, Incentives](https://haszno.com/hu/allasok/kulso/613368) – Estonia · **53**
+- [Finance Systems &amp; Program Manager](https://haszno.com/hu/allasok/kulso/613367) – Estonia · **53**
+- [People Business Partner](https://haszno.com/hu/allasok/kulso/613366) – Estonia · remote · **61**
+- [Senior Data Analyst, Finance Technology](https://haszno.com/hu/allasok/kulso/613363) – Estonia · remote · **64**
+- [Product Operations Specialist, Billing](https://haszno.com/hu/allasok/kulso/613361) – Estonia · **53**
+- [Enterprise Partnerships Manager](https://haszno.com/hu/allasok/kulso/613360) – Estonia · remote · **61**
+- [Group Product Manager, Bolt Drive](https://haszno.com/hu/allasok/kulso/613358) – Estonia · **53**
+- [Senior Accountant (maternity cover)](https://haszno.com/hu/allasok/kulso/613356) – Estonia · **53**
+- [(Senior) Product Analyst, Rides Product (Parental Leave Cover)](https://haszno.com/hu/allasok/kulso/613355) – Estonia · remote · **61**
+- [Public Policy Manager, Baltics](https://haszno.com/hu/allasok/kulso/613354) – Estonia · remote · **61**
+- [Senior Accountant](https://haszno.com/hu/allasok/kulso/613351) – Estonia · **48**
+- [Product Operations Specialist, Payments](https://haszno.com/hu/allasok/kulso/613348) – Estonia · **53**
+- [Senior Product Analyst, Driver Experience](https://haszno.com/hu/allasok/kulso/613294) – Estonia · remote · **61**
+- [Copy Editor](https://haszno.com/hu/allasok/kulso/613291) – Estonia · **56**
+- [Senior Product Designer, Merchant](https://haszno.com/hu/allasok/kulso/613290) – Estonia · **53**
+- [Engineering Manager, Delivery Merchant Engagement](https://haszno.com/hu/allasok/kulso/613289) – Estonia · remote · **61**
+- [Staff Software Engineer, Fintech](https://haszno.com/hu/allasok/kulso/613278) – Estonia · remote · **61**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/613111) – Estonia · **53**
+- [Head of CX Insights &amp; Analytics, Policy &amp; Prevention](https://haszno.com/hu/allasok/kulso/613021) – Estonia · remote · **61**
+- [Senior Cloud Security Engineer](https://haszno.com/hu/allasok/kulso/613010) – Estonia · remote · **64**
+- [Engineering Manager, Wallet](https://haszno.com/hu/allasok/kulso/612727) – Estonia · **53**
+- [Senior Product Manager, Micromobility, Compliance And Expansion](https://haszno.com/hu/allasok/kulso/612414) – Estonia · **53**
+- [Senior Product Manager, Merchant Catalog](https://haszno.com/hu/allasok/kulso/612413) – Estonia · **56**
+- [Head of Global Procurement](https://haszno.com/hu/allasok/kulso/612241) – Estonia · **53**
+- [Head of Data Protection, Commerce](https://haszno.com/hu/allasok/kulso/612151) – Estonia · **53**
+- [Security Compliance Specialist](https://haszno.com/hu/allasok/kulso/612048) – Estonia · **53**
+- [Senior Cybersecurity Engineer, Vulnerability Management](https://haszno.com/hu/allasok/kulso/612041) – Estonia · remote · **61**
+- [Commercial Category Manager](https://haszno.com/hu/allasok/kulso/611864) – Local Office) · remote · **61**
+- [Senior Product Designer, FinTech](https://haszno.com/hu/allasok/kulso/611209) – Estonia · **53**
+- [Senior UX Researcher, UX Metrics &amp; Design Testing](https://haszno.com/hu/allasok/kulso/611201) – Estonia · **53**
+- [Senior Merchant Performance Specialist - Estonia](https://haszno.com/hu/allasok/kulso/592297) – Estonia · **53**
+- [Senior Product Financial Controller](https://haszno.com/hu/allasok/kulso/592257) – Estonia · remote · **61**
+- [Staff Product Analyst, Rides Matching (Team Lead)](https://haszno.com/hu/allasok/kulso/591840) – Estonia · remote · **64**
 
 ## Brandem Baltic OÜ (3)
 
@@ -1215,10 +1215,10 @@ Haszno Score: **63**/100
 
 ## Lidl Eesti OÜ (2)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
 - [Palgaarvestuse spetsialist](https://haszno.com/hu/allasok/kulso/753888) – Estonia · remote · **62** · 🆕
-- [Tele-, raadio- ja bännerreklaamide sisuhaldur](https://haszno.com/hu/allasok/kulso/592460) – Estonia · remote · **54**
+- [Tele-, raadio- ja bännerreklaamide sisuhaldur](https://haszno.com/hu/allasok/kulso/592460) – Estonia · remote · **57**
 
 ## LightCode Photonics OÜ (1)
 
@@ -1241,12 +1241,12 @@ Haszno Score: **54**/100
 
 ## Luminor (4)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [Retail Business Clients Area Lead](https://haszno.com/hu/allasok/kulso/591632) – Estonia · remote · **62**
-- [AI Platform Product Owner](https://haszno.com/hu/allasok/kulso/590481) – Estonia · remote · **62**
-- [Fixed Income Dealer](https://haszno.com/hu/allasok/kulso/590480) – Estonia · **62**
-- [ICT and Cyber Security Auditor](https://haszno.com/hu/allasok/kulso/590436) – Estonia · remote · **62**
+- [Retail Business Clients Area Lead](https://haszno.com/hu/allasok/kulso/591632) – Estonia · remote · **60**
+- [AI Platform Product Owner](https://haszno.com/hu/allasok/kulso/590481) – Estonia · remote · **60**
+- [Fixed Income Dealer](https://haszno.com/hu/allasok/kulso/590480) – Estonia · **60**
+- [ICT and Cyber Security Auditor](https://haszno.com/hu/allasok/kulso/590436) – Estonia · remote · **60**
 
 ## M-Partner (3)
 
@@ -1284,12 +1284,12 @@ Haszno Score: **51**/100
 
 ## Manpower (4)
 
-Haszno Score: **51**/100
+Haszno Score: **53**/100
 
-- [Montöör/ Монтажник](https://haszno.com/hu/allasok/kulso/633229) – Estonia · **56**
-- [Ehitusdokumentatsiooni insener](https://haszno.com/hu/allasok/kulso/592463) – Estonia · **51**
-- [SALES SOLUTIONS MANAGER](https://haszno.com/hu/allasok/kulso/591581) – Estonia · **44**
-- [Hoone tehnosüsteemide hooldustehnik/ mehaanik](https://haszno.com/hu/allasok/kulso/590286) – Estonia · **54**
+- [Montöör/ Монтажник](https://haszno.com/hu/allasok/kulso/633229) – Estonia · **58**
+- [Ehitusdokumentatsiooni insener](https://haszno.com/hu/allasok/kulso/592463) – Estonia · **53**
+- [SALES SOLUTIONS MANAGER](https://haszno.com/hu/allasok/kulso/591581) – Estonia · **46**
+- [Hoone tehnosüsteemide hooldustehnik/ mehaanik](https://haszno.com/hu/allasok/kulso/590286) – Estonia · **56**
 
 ## Matkasport OÜ (1)
 
@@ -1366,7 +1366,7 @@ Haszno Score: **73**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738474) – Estonia · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738345) – Estonia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582895) – Estonia · **70**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582830) – Estonia · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582830) – Estonia · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/569192) – Estonia · **70**
 
 ## Morek IT OÜ (1)
@@ -1491,10 +1491,10 @@ Haszno Score: **54**/100
 
 ## OIXIO Digital AS (2)
 
-Haszno Score: **60**/100
+Haszno Score: **61**/100
 
 - [ERP süsteemianalüütik-konsultant](https://haszno.com/hu/allasok/kulso/753894) – Estonia · **62** · 🆕
-- [ERP finantskonsultant-süsteemianalüütik](https://haszno.com/hu/allasok/kulso/613296) – Estonia · **57**
+- [ERP finantskonsultant-süsteemianalüütik](https://haszno.com/hu/allasok/kulso/613296) – Estonia · **60**
 
 ## Optiland Eesti Osaühing (2)
 
@@ -1535,9 +1535,9 @@ Haszno Score: **54**/100
 
 ## OÜ Loorent (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
-- [Structural Steel Fitter / Assembler – Work in Estonia \| Relocation Assistance &amp; Accommodation](https://haszno.com/hu/allasok/kulso/543619) – Estonia · **58**
+- [Structural Steel Fitter / Assembler – Work in Estonia \| Relocation Assistance &amp; Accommodation](https://haszno.com/hu/allasok/kulso/543619) – Estonia · **60**
 
 ## Paldiski Lasteaed (1)
 
@@ -2281,9 +2281,9 @@ Haszno Score: **51**/100
 
 ## Tallinna Kesklinna Vene Gümnaasium (1)
 
-Haszno Score: **54**/100
+Haszno Score: **51**/100
 
-- [Arendusjuht](https://haszno.com/hu/allasok/kulso/605767) – Estonia · **54**
+- [Arendusjuht](https://haszno.com/hu/allasok/kulso/605767) – Estonia · **51**
 
 ## Tallinna Kihnu Lasteaed (1)
 
@@ -2709,11 +2709,11 @@ Haszno Score: **51**/100
 
 ## Threod Systems AS (3)
 
-Haszno Score: **61**/100
+Haszno Score: **59**/100
 
-- [Bürooassistent](https://haszno.com/hu/allasok/kulso/591843) – Estonia · **62**
-- [IT Support Manager / IT kasutajatoe juht](https://haszno.com/hu/allasok/kulso/591677) – Estonia · **59**
-- [Kvaliteedispetsialist (EOS)](https://haszno.com/hu/allasok/kulso/590324) – Estonia · **62**
+- [Bürooassistent](https://haszno.com/hu/allasok/kulso/591843) – Estonia · **60**
+- [IT Support Manager / IT kasutajatoe juht](https://haszno.com/hu/allasok/kulso/591677) – Estonia · **57**
+- [Kvaliteedispetsialist (EOS)](https://haszno.com/hu/allasok/kulso/590324) – Estonia · **60**
 
 ## Tiskre Kool (1)
 
@@ -2786,9 +2786,9 @@ Haszno Score: **51**/100
 
 ## Valga Vallavalitsus (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Raamatupidaja](https://haszno.com/hu/allasok/kulso/741142) – Valga · **62**
+- [Raamatupidaja](https://haszno.com/hu/allasok/kulso/741142) – Valga · **59**
 
 ## Välisluureamet (4)
 

@@ -30,9 +30,9 @@ Haszno Score: **75**/100
 
 ## CONFIDENTIAL (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/674137) – Federal Territory of Kuala Lumpur, Malaysia · **66**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/674137) – Federal Territory of Kuala Lumpur, Malaysia · **68**
 
 ## Elfab Limited (1)
 
@@ -98,9 +98,9 @@ Haszno Score: **65**/100
 
 ## TP-Link USA Corporation (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Internship for Human Resources](https://haszno.com/hu/allasok/kulso/602921) – Malaysia · **68**
+- [Internship for Human Resources](https://haszno.com/hu/allasok/kulso/602921) – Malaysia · **70**
 
 ## U Mobile (1)
 

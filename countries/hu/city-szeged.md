@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-48 open jobs · 42 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+50 open jobs · 43 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,9 +19,9 @@ Haszno Score: **70**/100
 
 ## Alsó-Tisza-vidéki Vízügyi Igazgatóság (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **71**
+- [vízilétesítmény üzemeltető](https://haszno.com/hu/allasok/kulso/575281) – Szeged · **73**
 
 ## Antikvárium.hu Kft. (1)
 
@@ -55,15 +55,22 @@ Haszno Score: **78**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **78**
+- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **76**
 
 ## Cib Bank Zrt. (1)
 
 Haszno Score: **76**/100
 
 - [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **76**
+
+## Csongrád-Csanád Megyei Kormányhivatal (2)
+
+Haszno Score: **88**/100
+
+- [földhivatali (ingatlan-nyilvántartási) feladatok ellátására](https://haszno.com/hu/allasok/kulso/754801) – Szeged · **88**
+- [laboratóriumi betanított dolgozói feladatok ellátására](https://haszno.com/hu/allasok/kulso/754798) – Szeged · **88**
 
 ## DEKRA (1)
 
@@ -147,9 +154,9 @@ Haszno Score: **73**/100
 
 ## METRO Magyarország (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Területi Értékesítési Képviselő (HORECA)](https://haszno.com/hu/allasok/kulso/575335) – Szeged · **71**
+- [Területi Értékesítési Képviselő (HORECA)](https://haszno.com/hu/allasok/kulso/575335) – Szeged · **73**
 
 ## Mind-Diák Iskolaszövetkezet (4)
 
@@ -204,9 +211,9 @@ Haszno Score: **69**/100
 
 ## Securitas (1)
 
-Haszno Score: **90**/100
+Haszno Score: **92**/100
 
-- [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/563898) – Szeged · **90**
+- [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/563898) – Szeged · **92**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
@@ -222,9 +229,9 @@ Haszno Score: **70**/100
 
 ## Szeged Megyei Jogu Varos Polgarmesteri Hivatala (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **71**
+- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **73**
 
 ## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
 

@@ -93,9 +93,9 @@ Haszno Score: **77**/100
 
 ## Braze (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Account Manager, Scale](https://haszno.com/hu/allasok/kulso/572975) – Australia · remote · **66**
+- [Account Manager, Scale](https://haszno.com/hu/allasok/kulso/572975) – Australia · remote · **68**
 
 ## CAI (1)
 
@@ -277,9 +277,9 @@ Haszno Score: **78**/100
 
 ## One World Global Services (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – Australia · **72**
+- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – Australia · **70**
 
 ## Parexel (1)
 

@@ -1,26 +1,26 @@
 # Translation – Fordítás · Slovakia – Szlovákia
 
-36 open jobs · 23 companies · Haszno Score 72/100
+36 open jobs · 23 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## ALEX PETERSON s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Aplikačný technik/lektor so znalosťami v strojárstve (m/ž)](https://haszno.com/hu/allasok/kulso/548949) – Žilina · **81**
+- [Aplikačný technik/lektor so znalosťami v strojárstve (m/ž)](https://haszno.com/hu/allasok/kulso/548949) – Žilina · **83**
 
 ## Animateam Slovensko s. r. o. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Lektor / Lektorka krúžkov v škôlkach](https://haszno.com/hu/allasok/kulso/574575) – Slovakia · **61**
+- [Lektor / Lektorka krúžkov v škôlkach](https://haszno.com/hu/allasok/kulso/574575) – Slovakia · **63**
 
 ## Duálna akadémia,z.z.p.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Lektor/ka Elektrotechniky](https://haszno.com/hu/allasok/kulso/553432) – Jána Jonáša 5, Devínska Nová Ves, Bratislava · **69**
+- [Lektor/ka Elektrotechniky](https://haszno.com/hu/allasok/kulso/553432) – Jána Jonáša 5, Devínska Nová Ves, Bratislava · **71**
 
 ## EMPIRE SK s. r. o. (1)
 
@@ -36,37 +36,37 @@ Haszno Score: **66**/100
 
 ## Inštitút bankového vzdelávania NBS, n. o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Manažér/ka lektorských aktivít finančného vzdelávania programu 5PEŇAZÍ Národnej banky Slovenska](https://haszno.com/hu/allasok/kulso/547333) – Bratislava · **75**
+- [Manažér/ka lektorských aktivít finančného vzdelávania programu 5PEŇAZÍ Národnej banky Slovenska](https://haszno.com/hu/allasok/kulso/547333) – Bratislava · **77**
 
 ## International House Bratislava, s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Lektor/ka anglického jazyka pre deti, teens a dospelých](https://haszno.com/hu/allasok/kulso/554338) – Bratislava · **78**
+- [Lektor/ka anglického jazyka pre deti, teens a dospelých](https://haszno.com/hu/allasok/kulso/554338) – Bratislava · **80**
 
 ## IT - svet mladých, o.z. (5)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579148) – Piešťany · **71**
-- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579022) – Pezinok · **71**
-- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579018) – Levice · **71**
-- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579017) – Nitra · **71**
-- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/555609) – Bratislava · **74**
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579148) – Piešťany · **73**
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579022) – Pezinok · **73**
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579018) – Levice · **73**
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/579017) – Nitra · **73**
+- [Lektor programovania a informatiky](https://haszno.com/hu/allasok/kulso/555609) – Bratislava · **76**
 
 ## Jazyková škola LUKRA (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Lektor/ka jazykovej školy](https://haszno.com/hu/allasok/kulso/555191) – Vajnory, Bratislava · **66**
+- [Lektor/ka jazykovej školy](https://haszno.com/hu/allasok/kulso/555191) – Vajnory, Bratislava · **68**
 
 ## Krúžky v škole o.z. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Lektor/ka záujmových krúžkov pre deti](https://haszno.com/hu/allasok/kulso/562265) – Bratislavský kraj · **69**
+- [Lektor/ka záujmových krúžkov pre deti](https://haszno.com/hu/allasok/kulso/562265) – Bratislavský kraj · **71**
 
 ## Mindrift (4)
 
@@ -79,9 +79,9 @@ Haszno Score: **78**/100
 
 ## Newport Group, a.s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Suplujúci Lektor/ka vzdelávacieho programu Pracovník/íčka automatizácie - pre Ružomberok, Považská Bystrica, Prešov, Nitra, Košice, Rimavská Sobota](https://haszno.com/hu/allasok/kulso/567302) – Ružomberok · **69**
+- [Suplujúci Lektor/ka vzdelávacieho programu Pracovník/íčka automatizácie - pre Ružomberok, Považská Bystrica, Prešov, Nitra, Košice, Rimavská Sobota](https://haszno.com/hu/allasok/kulso/567302) – Ružomberok · **71**
 
 ## PIPE CONTROL s.r.o. (1)
 
@@ -98,9 +98,9 @@ Haszno Score: **74**/100
 
 ## radixal s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Legacy Code Migration Expert – AI Training (COBOL / Java / .NET, 100 % Remote)](https://haszno.com/hu/allasok/kulso/587764) – Slovakia · remote · **77**
+- [Legacy Code Migration Expert – AI Training (COBOL / Java / .NET, 100 % Remote)](https://haszno.com/hu/allasok/kulso/587764) – Slovakia · remote · **79**
 
 ## Slovenská poľnohospodárska univerzita (1)
 
@@ -128,13 +128,13 @@ Haszno Score: **72**/100
 
 ## Veselá veda Slovensko o.z. (5)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Lektor/ka krúžkov Veselá veda Púchov, ZŠ Mládežnícka, streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/609103) – Púchov · **74**
-- [Lektor/ka krúžkov Veselá veda Topoľčany](https://haszno.com/hu/allasok/kulso/592100) – Topoľčany · **65**
-- [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **71**
-- [Lektor/ka krúžkov Veselá veda Trenčín, ZŠ Na dolinách streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/585100) – Trenčín · **71**
-- [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **74**
+- [Lektor/ka krúžkov Veselá veda Púchov, ZŠ Mládežnícka, streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/609103) – Púchov · **76**
+- [Lektor/ka krúžkov Veselá veda Topoľčany](https://haszno.com/hu/allasok/kulso/592100) – Topoľčany · **67**
+- [Lektor/ka krúžkov Veselá veda Martin, ZŠ Nade Hejnej ut 14-15hod](https://haszno.com/hu/allasok/kulso/588446) – Martin · **73**
+- [Lektor/ka krúžkov Veselá veda Trenčín, ZŠ Na dolinách streda, štvrtok 14-15hod](https://haszno.com/hu/allasok/kulso/585100) – Trenčín · **73**
+- [Lektor/ka krúžkov Veselá Veda - Michalovce](https://haszno.com/hu/allasok/kulso/556022) – Michalovce · **76**
 
 ## Volga Partners (1)
 

@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-23 open jobs · 21 companies · Haszno Score 75/100
+25 open jobs · 22 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,15 +36,15 @@ Haszno Score: **78**/100
 
 ## Equi Sound Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Állatorvosi asszisztens](https://haszno.com/hu/allasok/kulso/571962) – Budapest · **71**
+- [Állatorvosi asszisztens](https://haszno.com/hu/allasok/kulso/571962) – Budapest · **73**
 
 ## Europe Tanacsado Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Pályázatíró(vidékfejlesztés,mezőgazdaság és élelmiszeripar)](https://haszno.com/hu/allasok/kulso/572072) – Hungary · **66**
+- [Pályázatíró(vidékfejlesztés,mezőgazdaság és élelmiszeripar)](https://haszno.com/hu/allasok/kulso/572072) – Hungary · **68**
 
 ## Faber Kft. (1)
 
@@ -92,15 +92,22 @@ Haszno Score: **80**/100
 
 ## Nova Human Resources Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Commodity Trader (Protein)](https://haszno.com/hu/allasok/kulso/261244) – Budapest · **75**
+- [Commodity Trader (Protein)](https://haszno.com/hu/allasok/kulso/261244) – Budapest · **73**
 
 ## Nyirsegviz Zrt. (1)
 
 Haszno Score: **81**/100
 
 - [Mintavevő](https://haszno.com/hu/allasok/kulso/669370) – Nyíregyháza · **81**
+
+## Pest Megyei Kormányhivatal (2)
+
+Haszno Score: **86**/100
+
+- [hatósági állatorvos](https://haszno.com/hu/allasok/kulso/754811) – Budapest · **86**
+- [határállomási hatósági állatorvos](https://haszno.com/hu/allasok/kulso/754810) – Budapest · **86**
 
 ## Staphyt Hungary Kft. (1)
 

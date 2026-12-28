@@ -1,13 +1,12 @@
 # Mexico – Mexikó
 
-148 open jobs · 97 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+148 open jobs · 97 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Welo Global – Mexico · **80** · 🆕
-- [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Pactiv Evergreen – Mexico · **70** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -37,11 +36,11 @@ Haszno Score: **73**/100
 
 ## ALTEN (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – Mexico · **75**
-- [1010 Mechanical Engineer - Chassis](https://haszno.com/hu/allasok/kulso/598585) – Mexico · **70**
-- [1007 Wire Harness Engineer LV (Mid-level)](https://haszno.com/hu/allasok/kulso/598544) – Mexico · **70**
+- [(4084) Model-Based Development Engineer Sr](https://haszno.com/hu/allasok/kulso/684597) – Mexico · **73**
+- [1010 Mechanical Engineer - Chassis](https://haszno.com/hu/allasok/kulso/598585) – Mexico · **68**
+- [1007 Wire Harness Engineer LV (Mid-level)](https://haszno.com/hu/allasok/kulso/598544) – Mexico · **68**
 
 ## Amgen (1)
 
@@ -321,10 +320,10 @@ Haszno Score: **70**/100
 
 ## Lingaro (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Scrum Master](https://haszno.com/hu/allasok/kulso/621159) – Mexico · remote · **73**
-- [Service Level Manager](https://haszno.com/hu/allasok/kulso/591387) – Mexico · remote · **77**
+- [Service Level Manager](https://haszno.com/hu/allasok/kulso/591387) – Mexico · remote · **75**
 
 ## MaxiSend (3)
 
@@ -378,22 +377,22 @@ Haszno Score: **65**/100
 
 ## Orb Group (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Weekend Platform Support Engineer](https://haszno.com/hu/allasok/kulso/569188) – Mexico · **63**
+- [Weekend Platform Support Engineer](https://haszno.com/hu/allasok/kulso/569188) – Mexico · **65**
 
 ## Pactiv Evergreen (1)
 
 Haszno Score: **70**/100
 
-- [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Mexico · **70** · 🆕
+- [Gerente de Finanzas Agricultura - Temporal](https://haszno.com/hu/allasok/kulso/738341) – Mexico · **70**
 
 ## Palmstreet (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Mexico · remote · **82**
-- [Contador Público Certificado (Senior Accountant), Mexico](https://haszno.com/hu/allasok/kulso/533482) – Mexico · remote · **73**
+- [Business Development Representative, Mexico](https://haszno.com/hu/allasok/kulso/665889) – Mexico · remote · **80**
+- [Contador Público Certificado (Senior Accountant), Mexico](https://haszno.com/hu/allasok/kulso/533482) – Mexico · remote · **71**
 
 ## Peek (1)
 
@@ -512,16 +511,16 @@ Haszno Score: **75**/100
 
 ## Tala (2)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [Lead Product Analyst](https://haszno.com/hu/allasok/kulso/679573) – Mexico · remote · **80**
-- [Senior SecOps Engineer](https://haszno.com/hu/allasok/kulso/679572) – Mexico · remote · **80**
+- [Lead Product Analyst](https://haszno.com/hu/allasok/kulso/679573) – Mexico · remote · **76**
+- [Senior SecOps Engineer](https://haszno.com/hu/allasok/kulso/679572) – Mexico · remote · **76**
 
 ## The Nielsen Company (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Cyber Operations Analyst II](https://haszno.com/hu/allasok/kulso/602958) – Mexico · **70**
+- [Cyber Operations Analyst II](https://haszno.com/hu/allasok/kulso/602958) – Mexico · **65**
 
 ## Tive (1)
 
@@ -632,9 +631,9 @@ Haszno Score: **70**/100
 
 ## Zurich Insurance (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/751466) – Mexico City, Mexico · **78**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/751466) – Mexico City, Mexico · **80**
 
 ## Zscaler (1)
 

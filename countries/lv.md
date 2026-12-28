@@ -1099,15 +1099,15 @@ Haszno Score: **62**/100
 
 ## Reģ. Nr. 90000052035 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [Jaunatnes lietu speciālists](https://haszno.com/hu/allasok/kulso/589496) – Ventspils · **59**
+- [Jaunatnes lietu speciālists](https://haszno.com/hu/allasok/kulso/589496) – Ventspils · **54**
 
 ## Reģ. Nr. 90000052533 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [Ekonomists](https://haszno.com/hu/allasok/kulso/589457) – Ventspils · **57**
+- [Ekonomists](https://haszno.com/hu/allasok/kulso/589457) – Ventspils · **54**
 
 ## Reģ. Nr. 90000054572 (8)
 
@@ -1257,12 +1257,12 @@ Haszno Score: **60**/100
 
 ## Reģ. Nr. 90000068680 (4)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/635924) – Saulkrasti · **64**
-- [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/635923) – Saulkrasti · **64**
-- [Sociālais pedagogs](https://haszno.com/hu/allasok/kulso/635922) – Saulkrasti · **64**
-- [Galvenais speciālists metodiķis](https://haszno.com/hu/allasok/kulso/589344) – Saulkrasti · **62**
+- [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/635924) – Saulkrasti · **62**
+- [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/635923) – Saulkrasti · **62**
+- [Sociālais pedagogs](https://haszno.com/hu/allasok/kulso/635922) – Saulkrasti · **62**
+- [Galvenais speciālists metodiķis](https://haszno.com/hu/allasok/kulso/589344) – Saulkrasti · **60**
 
 ## Reģ. Nr. 90000068801 (2)
 
@@ -1810,12 +1810,12 @@ Haszno Score: **61**/100
 
 ## Reģ. Nr. 90009114646 (4)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Bāriņtiesas priekšsēdētājs](https://haszno.com/hu/allasok/kulso/589767) – Saldus · **59**
-- [Jurists](https://haszno.com/hu/allasok/kulso/589766) – Saldus · **59**
-- [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/589638) – Saldus · **59**
-- [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/589491) – Saldus · **59**
+- [Bāriņtiesas priekšsēdētājs](https://haszno.com/hu/allasok/kulso/589767) – Saldus · **57**
+- [Jurists](https://haszno.com/hu/allasok/kulso/589766) – Saldus · **57**
+- [Izglītības un skolu PSIHOLOGS](https://haszno.com/hu/allasok/kulso/589638) – Saldus · **57**
+- [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/589491) – Saldus · **57**
 
 ## Reģ. Nr. 90009114839 (2)
 
@@ -2031,9 +2031,9 @@ Haszno Score: **54**/100
 
 ## Reģ. Nr. 90010937516 (1)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [Lietvedis](https://haszno.com/hu/allasok/kulso/589349) – Rīga · **60**
+- [Lietvedis](https://haszno.com/hu/allasok/kulso/589349) – Rīga · **57**
 
 ## Reģ. Nr. 90010944679 (1)
 

@@ -74,9 +74,9 @@ Haszno Score: **77**/100
 
 ## Codec (1)
 
-Haszno Score: **61**/100
+Haszno Score: **63**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/545075) – Ireland · **61**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/545075) – Ireland · **63**
 
 ## CoderPad (1)
 
@@ -117,9 +117,9 @@ Haszno Score: **88**/100
 
 ## EverAI (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [LLM Engineer — Post-Training (Remote - Ireland)](https://haszno.com/hu/allasok/kulso/591146) – Ireland · remote · **85**
+- [LLM Engineer — Post-Training (Remote - Ireland)](https://haszno.com/hu/allasok/kulso/591146) – Ireland · remote · **83**
 
 ## Fivetran (1)
 
@@ -129,9 +129,9 @@ Haszno Score: **91**/100
 
 ## Grafana Labs (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **78**
+- [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **76**
 - [People Technology Analyst \| Ireland\| Remote](https://haszno.com/hu/allasok/kulso/491742) – Ireland · remote · **75**
 - [Staff Machine Learning Engineer - AI Models, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/491733) – Ireland · remote · **71**
 
@@ -179,9 +179,9 @@ Haszno Score: **82**/100
 
 ## Rise Technical Recruitment Limited (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Business Development Manager (Automotive)](https://haszno.com/hu/allasok/kulso/612798) – Dublin · **86**
+- [Business Development Manager (Automotive)](https://haszno.com/hu/allasok/kulso/612798) – Dublin · **88**
 
 ## RNLI (1)
 
@@ -215,9 +215,9 @@ Haszno Score: **69**/100
 
 ## The Portfolio Group (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior Customer Service Agent](https://haszno.com/hu/allasok/kulso/611993) – Dublin · **76**
+- [Senior Customer Service Agent](https://haszno.com/hu/allasok/kulso/611993) – Dublin · **78**
 
 ## Tines (1)
 

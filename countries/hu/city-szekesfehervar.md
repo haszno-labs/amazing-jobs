@@ -55,9 +55,9 @@ Haszno Score: **65**/100
 
 ## Denso Gyártó Magyarország Korlátolt Felelősségű Társaság (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **71**
+- [Termelési operátor](https://haszno.com/hu/allasok/kulso/572068) – Székesfehérvár · **73**
 
 ## Emerson Process Management Mo Kft. (4)
 
@@ -76,9 +76,9 @@ Haszno Score: **76**/100
 
 ## Fabian Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Autószerelő](https://haszno.com/hu/allasok/kulso/546154) – Székesfehérvár · **71**
+- [Autószerelő](https://haszno.com/hu/allasok/kulso/546154) – Székesfehérvár · **73**
 
 ## Fejer Megyei Katasztrofavedelmi Igazgatosag (1)
 
@@ -135,9 +135,9 @@ Haszno Score: **72**/100
 
 ## Hydro Extrusion Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **81**
+- [MES Mérnök](https://haszno.com/hu/allasok/kulso/490877) – Székesfehérvár · **78**
 
 ## Inovance Technology Hungary Kft. (1)
 
@@ -208,9 +208,9 @@ Haszno Score: **82**/100
 
 ## METRO Magyarország (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Hús értékesítési munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/671794) – Székesfehérvár · **80**
+- [Hús értékesítési munkatárs (Debrecen)](https://haszno.com/hu/allasok/kulso/671794) – Székesfehérvár · **82**
 
 ## Norsk Hydro (4)
 
@@ -298,9 +298,9 @@ Haszno Score: **84**/100
 
 ## Stx Horseboxes Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/546162) – Székesfehérvár · **71**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/546162) – Székesfehérvár · **73**
 
 ## Supratec Membrane Kft. (1)
 
@@ -348,9 +348,9 @@ Haszno Score: **73**/100
 
 ## WHC Diák Iskolaszövetkezet (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **78**
+- [Pénztáros diákmunka (WHC023959)](https://haszno.com/hu/allasok/kulso/625013) – Székesfehérvár · **80**
 
 ## Wk Hu Kft. (2)
 

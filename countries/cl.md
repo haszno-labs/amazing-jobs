@@ -1,6 +1,6 @@
 # Chile
 
-23 open jobs · 14 companies · Haszno Score 70/100
+23 open jobs · 14 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **73**/100
 
 ## BCI (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Pproduct Manager Rentabilidad Crediticia - Machbank](https://haszno.com/hu/allasok/kulso/573511) – Chile · **63**
+- [Pproduct Manager Rentabilidad Crediticia - Machbank](https://haszno.com/hu/allasok/kulso/573511) – Chile · **65**
 
 ## Blacksmith Agency (3)
 
@@ -68,9 +68,9 @@ Haszno Score: **73**/100
 
 ## Perform (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/652410) – Santiago, Santiago Metropolitan Region, Chile · remote · **69**
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/652410) – Santiago, Santiago Metropolitan Region, Chile · remote · **71**
 
 ## Pick Up Consultores SPA (2)
 
@@ -87,9 +87,9 @@ Haszno Score: **75**/100
 
 ## Salfa Rent (1)
 
-Haszno Score: **54**/100
+Haszno Score: **56**/100
 
-- [Ingeniero IA](https://haszno.com/hu/allasok/kulso/539291) – Chile · **54**
+- [Ingeniero IA](https://haszno.com/hu/allasok/kulso/539291) – Chile · **56**
 
 ## Tenpo (1)
 

@@ -58,15 +58,15 @@ Haszno Score: **75**/100
 
 ## Sava Meta (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Middle AI Engineer (LLM, NLP, AI Agent)](https://haszno.com/hu/allasok/kulso/538710) – Hanoi, Vietnam · **62**
+- [Middle AI Engineer (LLM, NLP, AI Agent)](https://haszno.com/hu/allasok/kulso/538710) – Hanoi, Vietnam · **64**
 
 ## Wego Pte Ltd (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/551684) – Vietnam · **74**
+- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/551684) – Vietnam · **76**
 
 ## YCP (1)
 

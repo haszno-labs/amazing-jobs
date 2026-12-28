@@ -27,9 +27,9 @@ Haszno Score: **71**/100
 
 ## LightForce (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Data Scientist/ Data Engineer](https://haszno.com/hu/allasok/kulso/671074) – Israel · **75**
+- [Data Scientist/ Data Engineer](https://haszno.com/hu/allasok/kulso/671074) – Israel · **70**
 
 ## Nebius (1)
 

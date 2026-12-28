@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-17 open jobs · 15 companies · Haszno Score 72/100
+17 open jobs · 15 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,9 +37,9 @@ Haszno Score: **65**/100
 
 ## Game5Mobile (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Lead Game Developer](https://haszno.com/hu/allasok/kulso/569279) – Indonesia · **68**
+- [Lead Game Developer](https://haszno.com/hu/allasok/kulso/569279) – Indonesia · **65**
 
 ## Lifted (an Upwork Company) (1)
 
@@ -49,15 +49,15 @@ Haszno Score: **75**/100
 
 ## Maker Lab (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Designer](https://haszno.com/hu/allasok/kulso/666428) – Indonesia · **75**
+- [Designer](https://haszno.com/hu/allasok/kulso/666428) – Indonesia · **70**
 
 ## PT.Bina Kompetisi Indonesia (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Front End Developer](https://haszno.com/hu/allasok/kulso/573464) – Indonesia · **63**
+- [Front End Developer](https://haszno.com/hu/allasok/kulso/573464) – Indonesia · **65**
 
 ## Rebootmonkey (1)
 
@@ -92,6 +92,6 @@ Haszno Score: **65**/100
 
 ## Wego Pte Ltd (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/551688) – Indonesia · **74**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/551688) – Indonesia · **76**
