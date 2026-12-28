@@ -7881,9 +7881,9 @@ Haszno Score: **70**/100
 
 ## Oddin.gg (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Legal Counsel](https://haszno.com/hu/allasok/kulso/589590) – Czechia · remote · **74**
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/589590) – Czechia · remote · **72**
 - [Junior BI Analyst (Finance Data)](https://haszno.com/hu/allasok/kulso/543805) – Czechia · remote · **69**
 
 ## Odpadové centrum Lověšice s.r.o. (1)

@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/us.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T14:11:57.265Z</updated>
+  <updated>2026-12-28T18:11:32.716Z</updated>
+  <entry>
+    <title>Dot Net Developer – Connexions</title>
+    <id>https://haszno.com/hu/allasok/kulso/760809</id>
+    <link href="https://haszno.com/hu/allasok/kulso/760809"/>
+    <published>2026-12-28T17:45:29.856Z</published>
+    <updated>2026-12-28T17:45:29.856Z</updated>
+    <summary>Chicago, IL · Haszno Score 67/100</summary>
+  </entry>
   <entry>
     <title>Technical Sales Engineer – RFOptix</title>
     <id>https://haszno.com/hu/allasok/kulso/757658</id>
@@ -397,13 +405,5 @@
     <published>2026-12-28T09:09:23.000Z</published>
     <updated>2026-12-28T09:09:23.000Z</updated>
     <summary>United States · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>IS Area Director - Technology Partner API Enablement Workplace Solutions – Mutual Of Omaha</title>
-    <id>https://haszno.com/hu/allasok/kulso/757749</id>
-    <link href="https://haszno.com/hu/allasok/kulso/757749"/>
-    <published>2026-12-28T09:08:48.000Z</published>
-    <updated>2026-12-28T09:08:48.000Z</updated>
-    <summary>Puerto Rico, United States · Haszno Score 75/100</summary>
   </entry>
 </feed>

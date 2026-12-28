@@ -1,14 +1,13 @@
 # Portugal – Portugália
 
-69 open jobs · 42 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+70 open jobs · 43 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Moniepoint – Portugal · **77** · 🆕
 - [Editorial Production Manager](https://haszno.com/hu/allasok/kulso/752288) – Kairos Labs – Portugal · **70** · 🆕
-- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Canonical – Lisbon, Portugal · remote · **79** · 🆕
 
 ## Accenture (1)
 
@@ -59,7 +58,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **79**/100
 
-- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Lisbon, Portugal · remote · **79** · 🆕
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Lisbon, Portugal · remote · **79**
 
 ## Cloudbeds (1)
 
@@ -85,6 +84,12 @@ Haszno Score: **74**/100
 
 - [Senior DevOps](https://haszno.com/hu/allasok/kulso/553957) – Portugalia · **76**
 - [Senior OT Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/552604) – Portugalia · **71**
+
+## Crossjoin Solutions (1)
+
+Haszno Score: **71**/100
+
+- [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/760806) – Aveiro, Portugal · **71**
 
 ## Decskill (1)
 

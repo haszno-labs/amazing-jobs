@@ -1,12 +1,13 @@
 # Nyíregyháza · Hungary – Magyarország
 
-34 open jobs · 21 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+35 open jobs · 22 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – IdomSoft Zrt. – Nyíregyháza · **84** · 🆕
+- [Álláslehetőség nyíregyházi szállodában takarítónői pozícióban](https://haszno.com/hu/allasok/kulso/761049) – Újmajori Szabadidőpark Kft. – Nyíregyháza · **85** · 🆕
 
 ## Axpel Composite Hungary Kft. (2)
 
@@ -17,10 +18,10 @@ Haszno Score: **79**/100
 
 ## Beck And Partners Kft. (2)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
 - [Haszonjármű értékesítő – Volkswagen Haszonjárművek](https://haszno.com/hu/allasok/kulso/703647) – Nyíregyháza · **85**
-- [Szerviztechnikus / Gépszerelő](https://haszno.com/hu/allasok/kulso/660483) – Nyíregyháza · **85**
+- [Szerviztechnikus / Gépszerelő](https://haszno.com/hu/allasok/kulso/660483) – Nyíregyháza · **80**
 
 ## Caip Hungary Intelligent Cockpit System Kft. (1)
 
@@ -44,10 +45,10 @@ Haszno Score: **75**/100
 
 ## IdomSoft Zrt. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Nyíregyháza · **84** · 🆕
-- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/442427) – Nyíregyháza · **78**
+- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/442427) – Nyíregyháza · **73**
 - [Létesítmény- és flottaüzemeltető](https://haszno.com/hu/allasok/kulso/292455) – Nyíregyháza · **73**
 
 ## Magyar Allamkincstar (1)
@@ -133,6 +134,12 @@ Haszno Score: **75**/100
 Haszno Score: **78**/100
 
 - [Projektvezető](https://haszno.com/hu/allasok/kulso/491002) – Nyíregyháza · **78**
+
+## Újmajori Szabadidőpark Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Álláslehetőség nyíregyházi szállodában takarítónői pozícióban](https://haszno.com/hu/allasok/kulso/761049) – Nyíregyháza · **85** · 🆕
 
 ## Veolia Energia Magyarország Zrt. (1)
 

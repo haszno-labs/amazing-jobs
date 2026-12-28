@@ -1,10 +1,16 @@
 # United States – Egyesült Államok
 
-9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 353 new in 24 h
+9,514 open jobs · 6,658 companies · Haszno Score 72/100 · 🆕 347 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2** · [3](us-3.md) · [4](us-4.md)
+
+## EBR Systems, Inc. (1)
+
+Haszno Score: **73**/100
+
+- [Field Clinical Specialist - Chicago](https://haszno.com/hu/allasok/kulso/538006) – United States · **73**
 
 ## Echo Labs (1)
 
@@ -6825,8 +6831,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **72**/100
 
-- [Senior Manager of CX Enablement](https://haszno.com/hu/allasok/kulso/746651) – United States · remote · **74** · 🆕
-- [Sr. Marketing Designer](https://haszno.com/hu/allasok/kulso/746646) – United States · remote · **76** · 🆕
+- [Senior Manager of CX Enablement](https://haszno.com/hu/allasok/kulso/746651) – United States · remote · **74**
+- [Sr. Marketing Designer](https://haszno.com/hu/allasok/kulso/746646) – United States · remote · **76**
 - [Director, People Partner](https://haszno.com/hu/allasok/kulso/631309) – United States · **70**
 - [Senior Lifecycle Marketing Manager](https://haszno.com/hu/allasok/kulso/631292) – United States · **70**
 - [Senior Manager of CX Enablement](https://haszno.com/hu/allasok/kulso/631286) – United States · **70**
@@ -12338,9 +12344,3 @@ Haszno Score: **70**/100
 Haszno Score: **67**/100
 
 - [Farm/Irrigation/Livestock Worker](https://haszno.com/hu/allasok/kulso/698927) – Dillon, MT · **67**
-
-## Mallory Crow Farms (1)
-
-Haszno Score: **69**/100
-
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/700034) – Dexter, MO · **69**

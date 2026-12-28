@@ -1,10 +1,16 @@
 # United States – Egyesült Államok
 
-9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 353 new in 24 h
+9,514 open jobs · 6,658 companies · Haszno Score 72/100 · 🆕 347 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
+
+## STEVE'S LAWNS INC (1)
+
+Haszno Score: **68**/100
+
+- [Landscape laborer](https://haszno.com/hu/allasok/kulso/704682) – Chestnut Ridge, NY · **68**
 
 ## STEVEN BUCK LAWN MAINTENANCE, LLC (1)
 
@@ -5374,7 +5380,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Senior VP of Enterprise Sales](https://haszno.com/hu/allasok/kulso/742917) – United States · **75** · 🆕
+- [Senior VP of Enterprise Sales](https://haszno.com/hu/allasok/kulso/742917) – United States · **75**
 
 ## Wipfli (1)
 

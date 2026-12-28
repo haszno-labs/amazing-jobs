@@ -1,6 +1,6 @@
 # Serbia – Szerbia
 
-1,870 open jobs · 1,133 companies · Haszno Score 61/100 · 🆕 2 new in 24 h
+1,871 open jobs · 1,134 companies · Haszno Score 61/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1168,6 +1168,12 @@ Haszno Score: **61**/100
 Haszno Score: **59**/100
 
 - [Senior Accountant (International...](https://haszno.com/hu/allasok/kulso/545666) – Novi Sad · **59**
+
+## Canonical (1)
+
+Haszno Score: **79**/100
+
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/760808) – Belgrade, Serbia · remote · **79**
 
 ## Capital Care d.o.o. (1)
 

@@ -53,15 +53,15 @@ Haszno Score: **78**/100
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **76**
+- [Üzemtakarító munkatárs](https://haszno.com/hu/allasok/kulso/614864) – Szeged · **71**
 
 ## Cib Bank Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **76**
+- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **81**
 
 ## Csongrád-Csanád Megyei Kormányhivatal (3)
 
@@ -134,9 +134,9 @@ Haszno Score: **85**/100
 
 ## Melon Hr Technology Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Senior fuvarszervező](https://haszno.com/hu/allasok/kulso/660583) – Szeged · **88**
+- [Senior fuvarszervező](https://haszno.com/hu/allasok/kulso/660583) – Szeged · **83**
 
 ## Mercarius Kft. (2)
 
@@ -186,9 +186,9 @@ Haszno Score: **78**/100
 
 ## Mvm Egaz Degaz Foldgazhalozati Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **73**
+- [Gázhálózati diszpécser](https://haszno.com/hu/allasok/kulso/475884) – Szeged · **78**
 
 ## Pappas Auto Magyarország Kft. (1)
 

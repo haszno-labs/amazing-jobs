@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-13,492 open jobs · 2,862 companies · Haszno Score 75/100 · 🆕 1,534 new in 24 h
+13,492 open jobs · 2,862 companies · Haszno Score 75/100 · 🆕 1,529 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -452,7 +452,7 @@ Haszno Score: **72**/100
 - [Modersmålslärare i persiska, 15%, vikariat v 7-12, fjärrundervisning](https://haszno.com/hu/allasok/kulso/608118) – Vallentuna · **71**
 - [Vi söker två engagerade NO-lärare till långtidsvikariat](https://haszno.com/hu/allasok/kulso/607945) – Vallentuna · **71**
 - [Enhetschef för legitimerad personal inom särskilt boende för äldre](https://haszno.com/hu/allasok/kulso/607458) – Vallentuna · **71**
-- [Projektadministratör ESF-projekt](https://haszno.com/hu/allasok/kulso/590210) – Vallentuna · **71**
+- [Projektadministratör ESF-projekt](https://haszno.com/hu/allasok/kulso/590210) – Vallentuna · **69**
 - [Vikarierande löneadministratör](https://haszno.com/hu/allasok/kulso/586420) – Vallentuna · **74**
 - [Framtidens barnskötare till Karbyskolans fritidshem](https://haszno.com/hu/allasok/kulso/580199) – Vallentuna · **69**
 - [Specialistsocionom till Barnenheten](https://haszno.com/hu/allasok/kulso/542338) – Vallentuna · **69**
@@ -668,7 +668,7 @@ Haszno Score: **71**/100
 - [Socialsekreterare vuxensektionen](https://haszno.com/hu/allasok/kulso/752582) – Värnamo · **76** · 🆕
 - [Undersköterska till hemsjukvården sommaren 2027](https://haszno.com/hu/allasok/kulso/701033) – Värnamo · **74**
 - [Sjuksköterskor till hemsjukvården sommaren 2027](https://haszno.com/hu/allasok/kulso/700939) – Värnamo · **74**
-- [Hälsokoordinator](https://haszno.com/hu/allasok/kulso/590155) – Värnamo · **71**
+- [Hälsokoordinator](https://haszno.com/hu/allasok/kulso/590155) – Värnamo · **69**
 - [Vårdlärare till Vuxenutbildningen i Värnamo](https://haszno.com/hu/allasok/kulso/584312) – Värnamo · **69**
 - [Verksamhetschefer Äldreomsorg](https://haszno.com/hu/allasok/kulso/578088) – Värnamo · **69**
 - [Säkerhetssamordnare - informationssäkerhet och dataskydd](https://haszno.com/hu/allasok/kulso/577773) – Värnamo · **69**
@@ -869,7 +869,7 @@ Haszno Score: **72**/100
 - [Kock till Alingsås Lasarett - timvikariat](https://haszno.com/hu/allasok/kulso/606947) – Alingsås · **71**
 - [Anestesisjuksköterska till operation 2](https://haszno.com/hu/allasok/kulso/606319) – Borås · **71**
 - [Operationssjuksköterska till Dagkirurgiskt centrum Falköping](https://haszno.com/hu/allasok/kulso/605902) – Falköping · **71**
-- [Sjuksköterska till Reumatologmottagningen Sahlgrenska och Mölndal!](https://haszno.com/hu/allasok/kulso/590180) – Göteborg · **71**
+- [Sjuksköterska till Reumatologmottagningen Sahlgrenska och Mölndal!](https://haszno.com/hu/allasok/kulso/590180) – Göteborg · **69**
 - [Specialistläkare Allmänmedicin, Närhälsan Opaltorget vårdcentral](https://haszno.com/hu/allasok/kulso/587020) – Göteborg · **69**
 - [Ätstörningscentrums ungdomsavdelning med uppdrag NHV söker sjuksköterska!](https://haszno.com/hu/allasok/kulso/587003) – Göteborg · **69**
 - [Psykiatriskola sommarvikariat för sjuksköterskestudenter](https://haszno.com/hu/allasok/kulso/586599) – Skövde · **74**
@@ -1399,9 +1399,9 @@ Haszno Score: **62**/100
 
 ## Visit Dalarna AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Medarbetare till projektet Hållbar export och internationell försäljning](https://haszno.com/hu/allasok/kulso/590187) – Rättvik · **72**
+- [Medarbetare till projektet Hållbar export och internationell försäljning](https://haszno.com/hu/allasok/kulso/590187) – Rättvik · **70**
 
 ## Viskan Jobb och Studier AB (1)
 
@@ -1596,8 +1596,8 @@ Haszno Score: **71**/100
 - [Strategisk Verkstadschef till Volvo Bussar i Säffle](https://haszno.com/hu/allasok/kulso/607846) – Säffle · **71**
 - [Kvalitetstekniker - Bearbetning](https://haszno.com/hu/allasok/kulso/607375) – Vara · **71**
 - [Busslackerare till Volvo Bussar Säffle](https://haszno.com/hu/allasok/kulso/606037) – Säffle · **71**
-- [Senior Embedded Integration Engineer - HPC Testing](https://haszno.com/hu/allasok/kulso/590202) – Göteborg · **71**
-- [Senior Software Developer - Adaptive Cruise Control](https://haszno.com/hu/allasok/kulso/590197) – Göteborg · **71**
+- [Senior Embedded Integration Engineer - HPC Testing](https://haszno.com/hu/allasok/kulso/590202) – Göteborg · **69**
+- [Senior Software Developer - Adaptive Cruise Control](https://haszno.com/hu/allasok/kulso/590197) – Göteborg · **69**
 - [Head of Site Purchasing Eskilstuna](https://haszno.com/hu/allasok/kulso/542428) – Eskilstuna · **62**
 - [Digital Services &amp; Product Quality Lead](https://haszno.com/hu/allasok/kulso/542093) – Eskilstuna · **71**
 - [Financial Risk Analyst Volvo Group Treasury](https://haszno.com/hu/allasok/kulso/541221) – Göteborg · **71**

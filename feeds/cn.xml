@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cn.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T14:11:57.265Z</updated>
+  <updated>2026-12-28T18:11:32.716Z</updated>
   <entry>
     <title>JMP-Cost Control Business Partner (ME) – Bosch Group</title>
     <id>https://haszno.com/hu/allasok/kulso/757675</id>
@@ -85,6 +85,14 @@
     <published>2026-12-27T03:37:34.000Z</published>
     <updated>2026-12-27T03:37:34.000Z</updated>
     <summary>remote · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
+    <title>质量助理工程师 – 国创中心</title>
+    <id>https://haszno.com/hu/allasok/kulso/760804</id>
+    <link href="https://haszno.com/hu/allasok/kulso/760804"/>
+    <published>2026-12-27T00:00:00.000Z</published>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>Beijing, China · Haszno Score 67/100</summary>
   </entry>
   <entry>
     <title>GenAI Software Engineer – Qualcomm</title>
@@ -397,13 +405,5 @@
     <published>2026-12-24T12:35:38.000Z</published>
     <updated>2026-12-28T14:11:57.265Z</updated>
     <summary>China · Haszno Score 83/100</summary>
-  </entry>
-  <entry>
-    <title>智能体工程师 – 阿尔特</title>
-    <id>https://haszno.com/hu/allasok/kulso/687503</id>
-    <link href="https://haszno.com/hu/allasok/kulso/687503"/>
-    <published>2026-12-24T00:00:00.000Z</published>
-    <updated>2026-12-24T00:00:00.000Z</updated>
-    <summary>Beijing, China · Haszno Score 69/100</summary>
   </entry>
 </feed>

@@ -1,6 +1,6 @@
 # China – Kína
 
-88 open jobs · 51 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+89 open jobs · 52 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -127,9 +127,9 @@ Haszno Score: **70**/100
 
 ## ChinaNetCenter - The leading CDN &amp; IDC provider in China (3)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **60**
+- [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **55**
 - [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **53**
 - [网络安全算法工程师](https://haszno.com/hu/allasok/kulso/619575) – Xiamen, Fujian, China · **63**
 
@@ -316,6 +316,12 @@ Haszno Score: **69**/100
 Haszno Score: **68**/100
 
 - [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – Chengdu, Sichuan, China · **68**
+
+## 国创中心 (1)
+
+Haszno Score: **67**/100
+
+- [质量助理工程师](https://haszno.com/hu/allasok/kulso/760804) – Beijing, China · **67**
 
 ## 成都创信信息技术有限公司 (2)
 

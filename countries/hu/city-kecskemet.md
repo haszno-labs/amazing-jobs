@@ -17,9 +17,9 @@ Haszno Score: **75**/100
 
 ## Acps Automotive Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Indirekt beszerző, Kecskemét](https://haszno.com/hu/allasok/kulso/475732) – Kecskemét · **73**
+- [Indirekt beszerző, Kecskemét](https://haszno.com/hu/allasok/kulso/475732) – Kecskemét · **78**
 
 ## Bács-Kiskun Megyei Kormányhivatal (3)
 
@@ -52,11 +52,11 @@ Haszno Score: **73**/100
 
 ## Duvenbeck Immo Kft. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/450611) – Kecskemét · **73**
-- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/218915) – Kecskemét · **78**
-- [Termelési műszakvezető](https://haszno.com/hu/allasok/kulso/200232) – Kecskemét · **69**
+- [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/218915) – Kecskemét · **73**
+- [Termelési műszakvezető](https://haszno.com/hu/allasok/kulso/200232) – Kecskemét · **64**
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
@@ -72,10 +72,10 @@ Haszno Score: **81**/100
 
 ## Euronics Vorosko Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Kecskemét · **81**
-- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Kecskemét · **81**
+- [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660602) – Kecskemét · **76**
+- [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/660563) – Kecskemét · **76**
 
 ## FORNETTI GROUP (1)
 
@@ -154,10 +154,10 @@ Haszno Score: **78**/100
 
 ## Meta Hungary Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Kecskemét · **78**
-- [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **73**
+- [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **78**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 

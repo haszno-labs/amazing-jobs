@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-414 open jobs · 253 companies · Haszno Score 72/100 · 🆕 21 new in 24 h
+414 open jobs · 253 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Analyste principal(e) en cybersécurité \| Senior Cybersecurity Analyst](https://haszno.com/hu/allasok/kulso/757672) – Kinessor – Canada · **70** · 🆕
 - [Senior Manager, U.S. Tax](https://haszno.com/hu/allasok/kulso/757774) – Harris – Canada · **77** · 🆕
@@ -26,7 +26,6 @@
 - [Front End Web Developer](https://haszno.com/hu/allasok/kulso/747679) – eCapital – Canada · **70** · 🆕
 - [Cybersecurity Vulnerability Engineer](https://haszno.com/hu/allasok/kulso/747719) – Thales – Canada · **73** · 🆕
 - [Product Engagement Manager](https://haszno.com/hu/allasok/kulso/747755) – Mindtickle – Canada · **70** · 🆕
-- [Contract Staff Software Engineer – Bug Burndown, Firefox](https://haszno.com/hu/allasok/kulso/746648) – Mozilla – Canada · remote · **78** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -1037,7 +1036,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Contract Staff Software Engineer – Bug Burndown, Firefox](https://haszno.com/hu/allasok/kulso/746648) – Canada · remote · **78** · 🆕
+- [Contract Staff Software Engineer – Bug Burndown, Firefox](https://haszno.com/hu/allasok/kulso/746648) – Canada · remote · **78**
 - [Staff Quantitative User Researcher](https://haszno.com/hu/allasok/kulso/533945) – Canada · **70**
 - [Senior Software Engineer, OS Integration](https://haszno.com/hu/allasok/kulso/529775) – Canada · **70**
 

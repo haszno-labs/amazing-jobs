@@ -1,8 +1,12 @@
 # Greece – Görögország
 
-21 open jobs · 14 companies · Haszno Score 74/100
+22 open jobs · 15 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Software Engineer, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/760810) – Capture One – Athens, Attiki, Greece · **71** · 🆕
 
 ## 3Y Health (1)
 
@@ -27,6 +31,12 @@ Haszno Score: **82**/100
 Haszno Score: **73**/100
 
 - [Head of Sales (iGaming)](https://haszno.com/hu/allasok/kulso/680174) – Greece · **73**
+
+## Capture One (1)
+
+Haszno Score: **71**/100
+
+- [Software Engineer, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/760810) – Athens, Attiki, Greece · **71** · 🆕
 
 ## Deloitte (2)
 

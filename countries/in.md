@@ -1,6 +1,6 @@
 # India
 
-321 open jobs · 217 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
+323 open jobs · 217 companies · Haszno Score 72/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -445,10 +445,12 @@ Haszno Score: **80**/100
 
 - [Oracle Programmer (1)](https://haszno.com/hu/allasok/kulso/747800) – Bengaluru, Karnataka, India · **80** · 🆕
 
-## EXL (13)
+## EXL (15)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
+- [4400294-Executives](https://haszno.com/hu/allasok/kulso/760807) – Pune Division, Maharashtra, India · **72**
+- [Java Full Stack Developer](https://haszno.com/hu/allasok/kulso/760802) – Bengaluru, Karnataka, India · **69**
 - [Assistant Manager](https://haszno.com/hu/allasok/kulso/757694) – India · **77** · 🆕
 - [Application Engineer](https://haszno.com/hu/allasok/kulso/753717) – Bengaluru, Karnataka, India · **73** · 🆕
 - [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – Noida, Uttar Pradesh, India · **78**
@@ -838,9 +840,9 @@ Haszno Score: **71**/100
 
 ## Mphasis (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Senior ML Engineer](https://haszno.com/hu/allasok/kulso/507585) – India · **58**
+- [Senior ML Engineer](https://haszno.com/hu/allasok/kulso/507585) – India · **53**
 
 ## MSD (4)
 
@@ -884,9 +886,9 @@ Haszno Score: **78**/100
 
 ## NTT DATA North America (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [AI engineer - Advisor](https://haszno.com/hu/allasok/kulso/507591) – India · remote · **66**
+- [AI engineer - Advisor](https://haszno.com/hu/allasok/kulso/507591) – India · remote · **61**
 
 ## Numerix (1)
 

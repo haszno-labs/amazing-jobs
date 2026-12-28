@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,056 open jobs · 1,578 companies · Haszno Score 73/100 · 🆕 45 new in 24 h
+5,053 open jobs · 1,577 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
 
 - [Software Engineer (JavaScript, Node.js)](https://haszno.com/hu/allasok/kulso/759113) – Trimble – Hungary, Portugal, Spain · remote · **80** · 🆕
 - [Senior Industrial Trades and Maintenance Expert](https://haszno.com/hu/allasok/kulso/758880) – micro1 – remote · **83** · 🆕
@@ -48,7 +48,7 @@
 - [Database Product Architect](https://haszno.com/hu/allasok/kulso/758904) – Jabil – remote · **85** · 🆕
 - [Wintel and Linux Product Architect](https://haszno.com/hu/allasok/kulso/758905) – Jabil – remote · **85** · 🆕
 - [JR-217927 Data Business Analyst Lead](https://haszno.com/hu/allasok/kulso/758896) – Customertimes – remote · **81** · 🆕
-- … 5 more, marked 🆕 in the company list (all parts)
+- … 4 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (7)
 
@@ -1130,11 +1130,10 @@ Haszno Score: **68**/100
 
 - [Customer Care Specialist](https://haszno.com/hu/allasok/kulso/423470) – remote · **68**
 
-## Azul (2)
+## Azul (1)
 
 Haszno Score: **70**/100
 
-- [Principal Product Manager, Java Intelligence](https://haszno.com/hu/allasok/kulso/2619) – remote · **70**
 - [Senior Director, Product Management](https://haszno.com/hu/allasok/kulso/1654) – remote · **70**
 
 ## B Lab (1)
@@ -2964,9 +2963,9 @@ Haszno Score: **70**/100
 
 ## Dialpad (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Dialership Program](https://haszno.com/hu/allasok/kulso/442779) – remote · **71**
+- [Dialership Program](https://haszno.com/hu/allasok/kulso/442779) – remote · **68**
 
 ## Diffco (1)
 
@@ -4157,11 +4156,11 @@ Haszno Score: **82**/100
 
 ## FP Markets (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Application Support Engineer](https://haszno.com/hu/allasok/kulso/536628) – remote · **71**
 - [System Administrator / Helpdesk Engineer](https://haszno.com/hu/allasok/kulso/310890) – remote · **71**
-- [Database Reliability Engineer](https://haszno.com/hu/allasok/kulso/201735) – remote · **75**
+- [Database Reliability Engineer](https://haszno.com/hu/allasok/kulso/201735) – remote · **71**
 
 ## Fractional People People (1)
 
@@ -6436,7 +6435,7 @@ Haszno Score: **79**/100
 - [SAP Program Manager - Manufacturing Industry](https://haszno.com/hu/allasok/kulso/334880) – remote · **78**
 - [SAP PP Principal Consultant](https://haszno.com/hu/allasok/kulso/334825) – remote · **80**
 - [SAP Application/IT Architect](https://haszno.com/hu/allasok/kulso/308073) – remote · **82**
-- [SAP HR Architect (SuccessFactors)](https://haszno.com/hu/allasok/kulso/201734) – remote · **80**
+- [SAP HR Architect (SuccessFactors)](https://haszno.com/hu/allasok/kulso/201734) – remote · **76**
 - [SAP GRC and Security Architect](https://haszno.com/hu/allasok/kulso/194994) – remote · **76**
 - [Senior Databricks AI Engineer](https://haszno.com/hu/allasok/kulso/194990) – remote · **74**
 - [SAP EPPM Architect](https://haszno.com/hu/allasok/kulso/192436) – remote · **76**

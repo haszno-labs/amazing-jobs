@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-1,201 open jobs · 426 companies · Haszno Score 60/100 · 🆕 2 new in 24 h
+1,202 open jobs · 427 companies · Haszno Score 60/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -143,6 +143,12 @@ Haszno Score: **68**/100
 Haszno Score: **59**/100
 
 - [Продавач-консултант](https://haszno.com/hu/allasok/kulso/578191) – Пловдив · **59**
+
+## DXC Technology (1)
+
+Haszno Score: **78**/100
+
+- [Country Communications Associate Manager with English and French](https://haszno.com/hu/allasok/kulso/760801) – Sofia, Sofia City, Bulgaria · **78**
 
 ## Easttalents - Robert Geisthardt (3)
 

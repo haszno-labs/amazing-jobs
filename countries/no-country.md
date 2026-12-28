@@ -889,10 +889,10 @@ Haszno Score: **86**/100
 
 ## Carex Consulting Group (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Data Services Manager](https://haszno.com/hu/allasok/kulso/672946) – Appleton, WI · **76**
-- [Software &amp; Regulatory Lead (SaMD)](https://haszno.com/hu/allasok/kulso/660441) – Madison, WI · **78**
+- [Software &amp; Regulatory Lead (SaMD)](https://haszno.com/hu/allasok/kulso/660441) – Madison, WI · **73**
 
 ## CARIAN (1)
 
@@ -1111,9 +1111,9 @@ Haszno Score: **73**/100
 
 ## Comscore, Inc. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/654678) – Evansville, IN · **86**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/654678) – Evansville, IN · **81**
 
 ## Conagra Brands (1)
 
@@ -1459,10 +1459,10 @@ Haszno Score: **65**/100
 
 ## Digicel Group (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Head of Business Sales ABC](https://haszno.com/hu/allasok/kulso/694250) – Willemstad, Curacao · **78**
-- [Sales Manager ABC](https://haszno.com/hu/allasok/kulso/589028) – Willemstad, Curacao · **71**
+- [Sales Manager ABC](https://haszno.com/hu/allasok/kulso/589028) – Willemstad, Curacao · **69**
 
 ## Dijital Team Pty Ltd (1)
 
@@ -2765,11 +2765,11 @@ Haszno Score: **65**/100
 
 ## MetaMask (5)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Visual and Motion Designer](https://haszno.com/hu/allasok/kulso/604688) – UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote · **89**
 - [Staff Product Manager, Core UX](https://haszno.com/hu/allasok/kulso/604687) – United States - Remote, EMEA - Remote · **84**
-- [Senior Systems Administrator](https://haszno.com/hu/allasok/kulso/604686) – UNITED STATES - Remote, EMEA - Remote, LATAM - Remote, CANADA - Remote · **84**
+- [Senior Systems Administrator](https://haszno.com/hu/allasok/kulso/604686) – UNITED STATES - Remote, EMEA - Remote, LATAM - Remote, CANADA - Remote · **81**
 - [Product Designer, Money](https://haszno.com/hu/allasok/kulso/604685) – UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote · **88**
 - [Engineering Manager, Rewards](https://haszno.com/hu/allasok/kulso/604684) – EMEA - Remote, UNITED STATES - Remote · **88**
 
@@ -3453,9 +3453,9 @@ Haszno Score: **66**/100
 
 ## PostHog (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Data Scientist (Sales)](https://haszno.com/hu/allasok/kulso/599131) – Remote · **82**
+- [Data Scientist (Sales)](https://haszno.com/hu/allasok/kulso/599131) – Remote · **80**
 
 ## Postscript (1)
 

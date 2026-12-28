@@ -1,11 +1,12 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-34 open jobs · 18 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+35 open jobs · 19 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Eladó - raktáros - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/761036) – JYSK – Zalaegerszeg · **82** · 🆕
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/754783) – POSTAAUTÓ DUNA ZRT. – Zalaegerszeg · **84** · 🆕
 
 ## Anton Paar (1)
@@ -74,6 +75,12 @@ Haszno Score: **78**/100
 
 - [Projektkoordinátor](https://haszno.com/hu/allasok/kulso/641915) – Zalaegerszeg · **78**
 
+## JYSK (1)
+
+Haszno Score: **82**/100
+
+- [Eladó - raktáros - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/761036) – Zalaegerszeg · **82** · 🆕
+
 ## Lidl (1)
 
 Haszno Score: **75**/100
@@ -100,13 +107,13 @@ Haszno Score: **73**/100
 
 ## Rheinmetall (9)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Felületkezelő](https://haszno.com/hu/allasok/kulso/671751) – Zalaegerszeg · **84**
 - [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/671744) – Zalaegerszeg · **84**
 - [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Zalaegerszeg · **72**
 - [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **72**
-- [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **72**
+- [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **77**
 - [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **70**
 - [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **72**
 - [Material Manager and Disposition](https://haszno.com/hu/allasok/kulso/341258) – Zalaegerszeg · **67**

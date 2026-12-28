@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pt.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T14:11:57.265Z</updated>
+  <updated>2026-12-28T18:11:32.716Z</updated>
   <entry>
     <title>Talent Acquisition Specialist – Moniepoint</title>
     <id>https://haszno.com/hu/allasok/kulso/757697</id>
@@ -101,6 +101,14 @@
     <published>2026-12-26T11:56:04.000Z</published>
     <updated>2026-12-26T11:56:04.000Z</updated>
     <summary>Portugal · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Junior Software Engineer – Crossjoin Solutions</title>
+    <id>https://haszno.com/hu/allasok/kulso/760806</id>
+    <link href="https://haszno.com/hu/allasok/kulso/760806"/>
+    <published>2026-12-26T00:00:00.000Z</published>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>Aveiro, Portugal · Haszno Score 71/100</summary>
   </entry>
   <entry>
     <title>German-Speaking Customer Support Specialist - Remote in Portugal – Recruityard</title>
@@ -397,13 +405,5 @@
     <published>2026-12-19T12:46:19.000Z</published>
     <updated>2026-12-27T11:11:38.560Z</updated>
     <summary>Portugal · Haszno Score 68/100</summary>
-  </entry>
-  <entry>
-    <title>QA Automation Engineer – Velocix Solutions USA Inc.</title>
-    <id>https://haszno.com/hu/allasok/kulso/521302</id>
-    <link href="https://haszno.com/hu/allasok/kulso/521302"/>
-    <published>2026-12-19T12:27:14.000Z</published>
-    <updated>2026-12-28T11:11:43.265Z</updated>
-    <summary>Portugal · Haszno Score 73/100</summary>
   </entry>
 </feed>

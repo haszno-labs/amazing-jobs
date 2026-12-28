@@ -28,9 +28,9 @@ Haszno Score: **77**/100
 
 ## Cosmox (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Compliance Specialist](https://haszno.com/hu/allasok/kulso/660435) – Ho Chi Minh City, Vietnam · **75**
+- [Compliance Specialist](https://haszno.com/hu/allasok/kulso/660435) – Ho Chi Minh City, Vietnam · **70**
 
 ## Crossian (1)
 

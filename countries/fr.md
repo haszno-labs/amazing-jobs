@@ -153,9 +153,9 @@ Haszno Score: **67**/100
 
 ## CODiLOG (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – Cesson-Sévigné, Brittany, France · **64**
+- [Consultant technique SAP ABAP – Rennes (H/F)](https://haszno.com/hu/allasok/kulso/589029) – Cesson-Sévigné, Brittany, France · **62**
 
 ## Coexya (2)
 

@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-670 open jobs · 94 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
+670 open jobs · 94 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Senior AI Software Developer (Python &amp; Cloud) (All Genders)](https://haszno.com/hu/allasok/kulso/755383) – Schaeffler – Wrocław, Dolnośląskie, Poland · remote · **84** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757696) – Moniepoint – Poland · **77** · 🆕
@@ -16,8 +16,6 @@
 - [Senior Business Analyst with manufacturing/production experience](https://haszno.com/hu/allasok/kulso/747671) – Spyrosoft Ltd – Poland · **85** · 🆕
 - [Snowflake Architect](https://haszno.com/hu/allasok/kulso/747765) – Infotree Global Solutions – Poland · **70** · 🆕
 - [Data Scientist / AI Engineer](https://haszno.com/hu/allasok/kulso/747773) – Addepto – Poland · **70** · 🆕
-- [Lead Engineer](https://haszno.com/hu/allasok/kulso/740946) – Euroclear – Cracow, Małopolskie, Poland · remote · **78** · 🆕
-- [Lead Engineer](https://haszno.com/hu/allasok/kulso/740944) – Euroclear – Cracow, Małopolskie, Poland · remote · **76** · 🆕
 
 ## Addepto (1)
 
@@ -286,8 +284,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Lead Engineer](https://haszno.com/hu/allasok/kulso/740946) – Cracow, Małopolskie, Poland · remote · **78** · 🆕
-- [Lead Engineer](https://haszno.com/hu/allasok/kulso/740944) – Cracow, Małopolskie, Poland · remote · **76** · 🆕
+- [Lead Engineer](https://haszno.com/hu/allasok/kulso/740946) – Cracow, Małopolskie, Poland · remote · **78**
+- [Lead Engineer](https://haszno.com/hu/allasok/kulso/740944) – Cracow, Małopolskie, Poland · remote · **76**
 
 ## EverAI (2)
 

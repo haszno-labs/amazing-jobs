@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,265 open jobs · 1,220 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
+3,263 open jobs · 1,219 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -874,11 +874,10 @@ Haszno Score: **68**/100
 
 - [Customer Care Specialist](https://haszno.com/hu/allasok/kulso/423470) – remote · **68**
 
-## Azul (2)
+## Azul (1)
 
 Haszno Score: **70**/100
 
-- [Principal Product Manager, Java Intelligence](https://haszno.com/hu/allasok/kulso/2619) – remote · **70**
 - [Senior Director, Product Management](https://haszno.com/hu/allasok/kulso/1654) – remote · **70**
 
 ## B-works (5)
@@ -3102,11 +3101,11 @@ Haszno Score: **82**/100
 
 ## FP Markets (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Application Support Engineer](https://haszno.com/hu/allasok/kulso/536628) – remote · **71**
 - [System Administrator / Helpdesk Engineer](https://haszno.com/hu/allasok/kulso/310890) – remote · **71**
-- [Database Reliability Engineer](https://haszno.com/hu/allasok/kulso/201735) – remote · **75**
+- [Database Reliability Engineer](https://haszno.com/hu/allasok/kulso/201735) – remote · **71**
 
 ## Fractional People People (1)
 
@@ -4615,7 +4614,7 @@ Haszno Score: **79**/100
 - [SAP Program Manager - Manufacturing Industry](https://haszno.com/hu/allasok/kulso/334880) – remote · **78**
 - [SAP PP Principal Consultant](https://haszno.com/hu/allasok/kulso/334825) – remote · **80**
 - [SAP Application/IT Architect](https://haszno.com/hu/allasok/kulso/308073) – remote · **82**
-- [SAP HR Architect (SuccessFactors)](https://haszno.com/hu/allasok/kulso/201734) – remote · **80**
+- [SAP HR Architect (SuccessFactors)](https://haszno.com/hu/allasok/kulso/201734) – remote · **76**
 - [SAP GRC and Security Architect](https://haszno.com/hu/allasok/kulso/194994) – remote · **76**
 - [Senior Databricks AI Engineer](https://haszno.com/hu/allasok/kulso/194990) – remote · **74**
 - [SAP EPPM Architect](https://haszno.com/hu/allasok/kulso/192436) – remote · **76**
@@ -8168,11 +8167,11 @@ Haszno Score: **72**/100
 
 ## The Emmes Company, LLC (4)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Associate Project Delivery Manager (Ophthalmology) - OptymEdge](https://haszno.com/hu/allasok/kulso/462024) – remote · **84**
 - [Principal Statistical Programmer](https://haszno.com/hu/allasok/kulso/457657) – remote · **84**
-- [Associate Director Biostatistics](https://haszno.com/hu/allasok/kulso/450960) – remote · **84**
+- [Associate Director Biostatistics](https://haszno.com/hu/allasok/kulso/450960) – remote · **81**
 - [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/450313) – remote · **84**
 
 ## The Flex (2)
@@ -8528,9 +8527,9 @@ Haszno Score: **70**/100
 
 ## Unlimit (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Business Development Manager (EU)](https://haszno.com/hu/allasok/kulso/444400) – remote · **73**
+- [Business Development Manager (EU)](https://haszno.com/hu/allasok/kulso/444400) – remote · **70**
 
 ## UpCloud (1)
 

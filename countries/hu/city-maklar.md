@@ -39,7 +39,7 @@ Haszno Score: **76**/100
 
 ## wherewework Jobs (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Álláslehetőségek a maklári Boschnál - Szellemi munkakörökben](https://haszno.com/hu/allasok/kulso/660395) – Maklár · **82**
+- [Álláslehetőségek a maklári Boschnál - Szellemi munkakörökben](https://haszno.com/hu/allasok/kulso/660395) – Maklár · **77**
 - [CNC operátor - Servocom terület](https://haszno.com/hu/allasok/kulso/638158) – Maklár · **79**

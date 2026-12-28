@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/bg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T12:22:07.280Z</updated>
+  <updated>2026-12-28T18:11:32.716Z</updated>
   <entry>
     <title>Principal Site Reliability Engineer – GoDaddy</title>
     <id>https://haszno.com/hu/allasok/kulso/756405</id>
@@ -29,6 +29,14 @@
     <published>2026-12-27T08:16:24.000Z</published>
     <updated>2026-12-27T08:16:24.000Z</updated>
     <summary>Bulgaria · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Country Communications Associate Manager with English and French – DXC Technology</title>
+    <id>https://haszno.com/hu/allasok/kulso/760801</id>
+    <link href="https://haszno.com/hu/allasok/kulso/760801"/>
+    <published>2026-12-27T00:00:00.000Z</published>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>Sofia, Sofia City, Bulgaria · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Шофьор куриер – СТАНЕВ 99 ЕООД</title>
@@ -397,13 +405,5 @@
     <published>2026-12-23T00:00:00.000Z</published>
     <updated>2026-12-23T00:00:00.000Z</updated>
     <summary>Haszno Score 51/100</summary>
-  </entry>
-  <entry>
-    <title>Продавач- консултант 4 часово работно време – Таримекс ООД</title>
-    <id>https://haszno.com/hu/allasok/kulso/633394</id>
-    <link href="https://haszno.com/hu/allasok/kulso/633394"/>
-    <published>2026-12-23T00:00:00.000Z</published>
-    <updated>2026-12-28T11:11:43.265Z</updated>
-    <summary>Пазарджик · Haszno Score 64/100</summary>
   </entry>
 </feed>

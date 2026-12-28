@@ -1,18 +1,29 @@
 # IT · Hungary – Magyarország
 
-378 open jobs · 220 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+389 open jobs · 225 companies · Haszno Score 78/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/760256) – IdomSoft Zrt. – 13th district of Budapest · **86** · 🆕
+- [Szenior rendszerszervező](https://haszno.com/hu/allasok/kulso/760924) – Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara – Budapest · **78** · 🆕
+- [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/760925) – Rossmann Magyarország Kft. – Üllő · **85** · 🆕
+- [Senior IT üzemeltetési szakértő](https://haszno.com/hu/allasok/kulso/760926) – Rossmann Magyarország Kft. – Üllő · **85** · 🆕
+- [Infrastruktúra és IT-beszerzés vezető](https://haszno.com/hu/allasok/kulso/760927) – Rossmann Magyarország Kft. – Üllő · **85** · 🆕
+- [Full-stack fejlesztő (.NET / Angular) – medior/senior](https://haszno.com/hu/allasok/kulso/760928) – Unix Auto Kft. – Budapest · **88** · 🆕
 - [Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/757455) – Elevenlabs – Hungary · remote · **82** · 🆕
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – OPSWAT – Veszprém · **78** · 🆕
+- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/760826) – Thyssenkrupp Components Technology Hungary Kft. – Hungary · **77** · 🆕
+- [Junior rendszerszervező](https://haszno.com/hu/allasok/kulso/760932) – Groupama Biztosito Zrt. – Budapest · **85** · 🆕
 - [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – IdomSoft Zrt. – Nyíregyháza · **84** · 🆕
+- [Gazdasági Rendszerszervező](https://haszno.com/hu/allasok/kulso/760936) – Pannon Viz Zrt. – Győr · **83** · 🆕
 - [Staff Platform Engineer - EU](https://haszno.com/hu/allasok/kulso/747378) – Ashby – Budapest · remote · **78** · 🆕
 - [BIM/CAD Developer](https://haszno.com/hu/allasok/kulso/750153) – Innovative Software Solutions Kft. – Dunakeszi · **81** · 🆕
 - [Python fejlesztő (Python, Django)](https://haszno.com/hu/allasok/kulso/750154) – Innovative Software Solutions Kft. – Dunakeszi · **81** · 🆕
+- [IT stratégiai beszerző](https://haszno.com/hu/allasok/kulso/761063) – Mkb Bank Nyrt – Budapest XIII. kerület · **88** · 🆕
+- [Data Architect](https://haszno.com/hu/allasok/kulso/761062) – ESAB Corporation – Budapest · remote · **73** · 🆕
+- [Infrastruktúra és IT-beszerzés vezető, Informatika](https://haszno.com/hu/allasok/kulso/761059) – Rossmann HU – Üllő · **84** · 🆕
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/754794) – Fusion Consulting – Budapest · **80** · 🆕
 - [Sportsbook - AI Tech Lead](https://haszno.com/hu/allasok/kulso/757876) – Betsson – Budapest · **96** · 🆕
 
@@ -71,15 +82,15 @@ Haszno Score: **72**/100
 
 ## Arriva Hungary Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [IT &amp; Digital Lead](https://haszno.com/hu/allasok/kulso/507651) – Budapest · **73**
+- [IT &amp; Digital Lead](https://haszno.com/hu/allasok/kulso/507651) – Budapest · **68**
 
 ## Asahi Ce Europe Services S R O (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Elektrikus-Energiaellátási rendszergazda](https://haszno.com/hu/allasok/kulso/358245) – Budapest · **67**
+- [Elektrikus-Energiaellátási rendszergazda](https://haszno.com/hu/allasok/kulso/358245) – Budapest · **62**
 
 ## Ashby (1)
 
@@ -107,11 +118,11 @@ Haszno Score: **77**/100
 
 ## Beck And Partners Kft. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Cloud engineer (AWS or Azure)](https://haszno.com/hu/allasok/kulso/641778) – Hungary · **72**
 - [SAP IS-U Developer](https://haszno.com/hu/allasok/kulso/641777) – Hungary · **72**
-- [Senior CNC programozó](https://haszno.com/hu/allasok/kulso/507776) – Székesfehérvár · **78**
+- [Senior CNC programozó](https://haszno.com/hu/allasok/kulso/507776) – Székesfehérvár · **73**
 
 ## Betsson (4)
 
@@ -220,9 +231,9 @@ Haszno Score: **69**/100
 
 ## Budapest Fovaros Xviii Kerulet Pestszentlorinc Pestszentimrei Polgarmes (1)
 
-Haszno Score: **65**/100
+Haszno Score: **70**/100
 
-- [Szerver-üzemeltető](https://haszno.com/hu/allasok/kulso/475814) – Budapest · **65**
+- [Szerver-üzemeltető](https://haszno.com/hu/allasok/kulso/475814) – Budapest · **70**
 
 ## Camunda (1)
 
@@ -378,7 +389,7 @@ Haszno Score: **73**/100
 
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/663236) – Budapest · **73**
 
-## Dr. Oetker (1)
+## Dr Oetker Kft. (1)
 
 Haszno Score: **75**/100
 
@@ -418,9 +429,9 @@ Haszno Score: **85**/100
 
 ## Egis Gyogyszergyar Zrt. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
-- [SAP ABAP szakértő](https://haszno.com/hu/allasok/kulso/619706) – Hungary · **72**
+- [SAP ABAP szakértő](https://haszno.com/hu/allasok/kulso/619706) – Hungary · **77**
 
 ## Elevenlabs (1)
 
@@ -458,6 +469,12 @@ Haszno Score: **66**/100
 
 - [Hálózatüzemeltető rendszermérnök (Cisco)](https://haszno.com/hu/allasok/kulso/178509) – Hungary · **66**
 
+## ESAB Corporation (1)
+
+Haszno Score: **73**/100
+
+- [Data Architect](https://haszno.com/hu/allasok/kulso/761062) – Budapest · remote · **73** · 🆕
+
 ## Esko (1)
 
 Haszno Score: **78**/100
@@ -479,9 +496,9 @@ Haszno Score: **86**/100
 
 ## Euronics Vorosko Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [PHP fejlesztő](https://haszno.com/hu/allasok/kulso/619705) – Budapest · **76**
+- [PHP fejlesztő](https://haszno.com/hu/allasok/kulso/619705) – Budapest · **81**
 
 ## Evista Kft (2)
 
@@ -595,9 +612,9 @@ Haszno Score: **72**/100
 
 ## Griffsoft Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Forrás Konzulens](https://haszno.com/hu/allasok/kulso/409252) – Budapest · **73**
+- [Forrás Konzulens](https://haszno.com/hu/allasok/kulso/409252) – Budapest · **68**
 
 ## Groupama (1)
 
@@ -605,11 +622,12 @@ Haszno Score: **75**/100
 
 - [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/551268) – Budapest · **75**
 
-## Groupama Biztosito Zrt. (1)
+## Groupama Biztosito Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
-- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/507652) – Budapest · **78**
+- [Junior rendszerszervező](https://haszno.com/hu/allasok/kulso/760932) – Budapest · **85** · 🆕
+- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/507652) – Budapest · **73**
 
 ## Harman Becker Kft. (1)
 
@@ -640,11 +658,11 @@ Haszno Score: **80**/100
 
 ## IdomSoft Zrt. (3)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/760256) – 13th district of Budapest · **86** · 🆕
 - [Mobile Application Developer (Android/iOS)](https://haszno.com/hu/allasok/kulso/755446) – Nyíregyháza · **84** · 🆕
-- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/442427) – Nyíregyháza · **78**
+- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/442427) – Nyíregyháza · **73**
 
 ## IMI (1)
 
@@ -826,11 +844,17 @@ Haszno Score: **78**/100
 
 - [Junior SAP Projekt Támogató – Termelés &amp; Logisztika](https://haszno.com/hu/allasok/kulso/741000) – Veszprém · **78**
 
-## Magyar Testnevelesi és Sporttudomanyi Egyetem (1)
+## Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara (1)
 
 Haszno Score: **78**/100
 
-- [Neptun rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/660501) – Budapest · **78**
+- [Szenior rendszerszervező](https://haszno.com/hu/allasok/kulso/760924) – Budapest · **78** · 🆕
+
+## Magyar Testnevelesi és Sporttudomanyi Egyetem (1)
+
+Haszno Score: **73**/100
+
+- [Neptun rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/660501) – Budapest · **73**
 
 ## Magyar Vagon Business Solutions Kft. (1)
 
@@ -890,16 +914,16 @@ Haszno Score: **68**/100
 
 ## Medicare Zrt. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Product owner (Business Analyst / rendszerszervező fókusz)](https://haszno.com/hu/allasok/kulso/619701) – Budapest · **83**
+- [Product owner (Business Analyst / rendszerszervező fókusz)](https://haszno.com/hu/allasok/kulso/619701) – Budapest · **88**
 - [Backend fejlesztő (Debrecen, Szeged, Nyíregyháza, Budapest)](https://haszno.com/hu/allasok/kulso/171083) – Debrecen · **66**
 
 ## Melecs Ews GmbH Magyarországi Fióktelepe (1)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
-- [Funkcionális tesztmérnök](https://haszno.com/hu/allasok/kulso/276505) – Győr · **70**
+- [Funkcionális tesztmérnök](https://haszno.com/hu/allasok/kulso/276505) – Győr · **78**
 
 ## Menton Jobs Kft. (1)
 
@@ -920,6 +944,12 @@ Haszno Score: **84**/100
 Haszno Score: **71**/100
 
 - [Digital Analyst Freelancer](https://haszno.com/hu/allasok/kulso/551699) – Hungary · remote · **71**
+
+## Mkb Bank Nyrt (1)
+
+Haszno Score: **88**/100
+
+- [IT stratégiai beszerző](https://haszno.com/hu/allasok/kulso/761063) – Budapest XIII. kerület · **88** · 🆕
 
 ## MOL Group (3)
 
@@ -1034,6 +1064,12 @@ Haszno Score: **83**/100
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – Veszprém · **78** · 🆕
 - [Data Scientist](https://haszno.com/hu/allasok/kulso/599773) – Budapest, Hungary · **87**
 
+## Pannon Viz Zrt. (1)
+
+Haszno Score: **83**/100
+
+- [Gazdasági Rendszerszervező](https://haszno.com/hu/allasok/kulso/760936) – Győr · **83** · 🆕
+
 ## Pannonjob Kft. (4)
 
 Haszno Score: **73**/100
@@ -1100,9 +1136,9 @@ Haszno Score: **78**/100
 
 ## Richter Gedeon Nyrt. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Senior SAP BW Support Specialist](https://haszno.com/hu/allasok/kulso/660502) – Budapest · **88**
+- [Senior SAP BW Support Specialist](https://haszno.com/hu/allasok/kulso/660502) – Budapest · **83**
 
 ## Rosenberger Magyarország Kft. (2)
 
@@ -1111,10 +1147,19 @@ Haszno Score: **76**/100
 - [SAP folyamatfejlesztő](https://haszno.com/hu/allasok/kulso/484041) – Jaszarokszallas · **79**
 - [Termelési SAP koordinátor](https://haszno.com/hu/allasok/kulso/171026) – Jaszarokszallas · **72**
 
-## Rossmann Magyarország Kft. (2)
+## Rossmann HU (1)
+
+Haszno Score: **84**/100
+
+- [Infrastruktúra és IT-beszerzés vezető, Informatika](https://haszno.com/hu/allasok/kulso/761059) – Üllő · **84** · 🆕
+
+## Rossmann Magyarország Kft. (5)
 
 Haszno Score: **85**/100
 
+- [Infrastruktúra és IT-beszerzés vezető](https://haszno.com/hu/allasok/kulso/760927) – Üllő · **85** · 🆕
+- [Senior IT üzemeltetési szakértő](https://haszno.com/hu/allasok/kulso/760926) – Üllő · **85** · 🆕
+- [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/760925) – Üllő · **85** · 🆕
 - [IT - rendszergazda](https://haszno.com/hu/allasok/kulso/687580) – Üllő · **85**
 - [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/669240) – Üllő · **85**
 
@@ -1239,18 +1284,18 @@ Haszno Score: **75**/100
 
 ## Swiss Medical Services Kft. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
-- [IT Adatbázis-kezelő / Alkalmazásüzemeltető](https://haszno.com/hu/allasok/kulso/619699) – Budapest · **78**
-- [IT üzemeltető](https://haszno.com/hu/allasok/kulso/532430) – Budapest · **81**
-- [IT Projektmenedzser (junior - szoftverfejlesztési projektek)](https://haszno.com/hu/allasok/kulso/475717) – Budapest · **76**
+- [IT Adatbázis-kezelő / Alkalmazásüzemeltető](https://haszno.com/hu/allasok/kulso/619699) – Budapest · **85**
+- [IT üzemeltető](https://haszno.com/hu/allasok/kulso/532430) – Budapest · **83**
+- [IT Projektmenedzser (junior - szoftverfejlesztési projektek)](https://haszno.com/hu/allasok/kulso/475717) – Budapest · **78**
 
 ## Swisslinx AG (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Junior Data Analyst](https://haszno.com/hu/allasok/kulso/650862) – Hungary · **68**
-- [Senior DevOps Engineer – Kafka, Kubernetes &amp; Elasticsearch - English](https://haszno.com/hu/allasok/kulso/589074) – Hungary · **68**
+- [Senior DevOps Engineer – Kafka, Kubernetes &amp; Elasticsearch - English](https://haszno.com/hu/allasok/kulso/589074) – Hungary · **66**
 
 ## Swissquote Bank SA (1)
 
@@ -1322,19 +1367,20 @@ Haszno Score: **87**/100
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/551275) – Hungary · remote · **84**
 - [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/525779) – Hungary · remote · **89**
 
-## Thyssenkrupp Components Technology Hungary Kft. (1)
+## Thyssenkrupp Components Technology Hungary Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
+- [Enterprise Architect](https://haszno.com/hu/allasok/kulso/760826) – Hungary · **77** · 🆕
 - [SAP Application Support MM](https://haszno.com/hu/allasok/kulso/241766) – Jászfényszaru · **80**
 
 ## TopTalents (3)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Engineering Lead (Java / Backend)](https://haszno.com/hu/allasok/kulso/593758) – Budapest · **72**
-- [Senior Java Architect](https://haszno.com/hu/allasok/kulso/593756) – Budapest · **74**
-- [Java Tech Lead (Fintech – Hibrid - Contractor)](https://haszno.com/hu/allasok/kulso/593746) – Budapest · **76**
+- [Engineering Lead (Java / Backend)](https://haszno.com/hu/allasok/kulso/593758) – Budapest · **67**
+- [Senior Java Architect](https://haszno.com/hu/allasok/kulso/593756) – Budapest · **69**
+- [Java Tech Lead (Fintech – Hibrid - Contractor)](https://haszno.com/hu/allasok/kulso/593746) – Budapest · **71**
 
 ## Trenkwalder (1)
 
@@ -1387,10 +1433,11 @@ Haszno Score: **82**/100
 
 - [Infrastructure Security Architect](https://haszno.com/hu/allasok/kulso/369436) – Hungary · remote · **82**
 
-## Unix Auto Kft. (1)
+## Unix Auto Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
+- [Full-stack fejlesztő (.NET / Angular) – medior/senior](https://haszno.com/hu/allasok/kulso/760928) – Budapest · **88** · 🆕
 - [Szoftverfejlesztési Részlegvezető - ERP](https://haszno.com/hu/allasok/kulso/619696) – Budapest · **83**
 
 ## Valeo (1)
@@ -1475,10 +1522,10 @@ Haszno Score: **78**/100
 
 ## Yettel Hungary (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
 - [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/572012) – Törökbálint · **70**
-- [Data Scientist Expert](https://haszno.com/hu/allasok/kulso/475797) – Törökbálint · **70**
+- [Data Scientist Expert](https://haszno.com/hu/allasok/kulso/475797) – Törökbálint · **75**
 
 ## Yext (1)
 

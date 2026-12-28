@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,056 open jobs · 1,578 companies · Haszno Score 73/100 · 🆕 45 new in 24 h
+5,053 open jobs · 1,577 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](international.md) · **2**
 
-## micro1 (256)
+## micro1 (255)
 
 Haszno Score: **74**/100
 
@@ -205,7 +205,6 @@ Haszno Score: **74**/100
 - [Applied Scientists — Machine Learning](https://haszno.com/hu/allasok/kulso/28468) – remote · **69**
 - [E-commerce Data &amp; Catalog Specialist](https://haszno.com/hu/allasok/kulso/24704) – remote · **69**
 - [E-commerce Simulation Expert](https://haszno.com/hu/allasok/kulso/24703) – remote · **69**
-- [Simulation Expert — Real-to-Sim 3D Environments &amp; Assets](https://haszno.com/hu/allasok/kulso/6899) – remote · **69**
 - [Mathematics Expert (MSc./PhD)](https://haszno.com/hu/allasok/kulso/2956) – remote · **69**
 - [Finance &amp; Accounting Expert](https://haszno.com/hu/allasok/kulso/2829) – remote · **68**
 - [Defense Analyst](https://haszno.com/hu/allasok/kulso/2801) – remote · **72**
@@ -1823,9 +1822,9 @@ Haszno Score: **75**/100
 
 ## ProudZone (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Founding Business and Partnership Development Lead](https://haszno.com/hu/allasok/kulso/199336) – remote · **66**
+- [Founding Business and Partnership Development Lead](https://haszno.com/hu/allasok/kulso/199336) – remote · **69**
 
 ## Provectus (1)
 
@@ -2927,9 +2926,9 @@ Haszno Score: **69**/100
 
 ## Skin + Me (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Telemedicine Doctor (Hungary)](https://haszno.com/hu/allasok/kulso/603659) – Germany, Hungary · remote · **76**
+- [Telemedicine Doctor (Hungary)](https://haszno.com/hu/allasok/kulso/603659) – Germany, Hungary · remote · **78**
 
 ## Sky Spy (2)
 
@@ -3440,7 +3439,7 @@ Haszno Score: **79**/100
 - [Platform Engineer - Database](https://haszno.com/hu/allasok/kulso/756286) – remote · **82** · 🆕
 - [Support Engineer (APAC)](https://haszno.com/hu/allasok/kulso/665914) – remote · **82**
 - [Database Support Engineer (Japanese Speaking)](https://haszno.com/hu/allasok/kulso/602395) – remote · **73**
-- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/595919) – Remote, Global · **93**
+- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/595919) – Remote, Global · **91**
 - [Customer Solution Architect (AMER)](https://haszno.com/hu/allasok/kulso/573057) – remote · **73**
 - [Talent Operations Coordinator](https://haszno.com/hu/allasok/kulso/569862) – Remote, EMEA · **88**
 - [Detection &amp; Response Lead](https://haszno.com/hu/allasok/kulso/569861) – Remote, Global · **88**
@@ -3985,11 +3984,11 @@ Haszno Score: **64**/100
 
 ## The Emmes Company, LLC (4)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Associate Project Delivery Manager (Ophthalmology) - OptymEdge](https://haszno.com/hu/allasok/kulso/462024) – remote · **84**
 - [Principal Statistical Programmer](https://haszno.com/hu/allasok/kulso/457657) – remote · **84**
-- [Associate Director Biostatistics](https://haszno.com/hu/allasok/kulso/450960) – remote · **84**
+- [Associate Director Biostatistics](https://haszno.com/hu/allasok/kulso/450960) – remote · **81**
 - [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/450313) – remote · **84**
 
 ## The Flex (3)
@@ -4301,7 +4300,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Technical Recruiter - Engineering](https://haszno.com/hu/allasok/kulso/746653) – Brazil, United States · remote · **82** · 🆕
+- [Technical Recruiter - Engineering](https://haszno.com/hu/allasok/kulso/746653) – Brazil, United States · remote · **82**
 - [Software Engineer, Marketing AI &amp; Automation](https://haszno.com/hu/allasok/kulso/696324) – Brazil, United States · remote · **76**
 - [Solutions Architect, Onchain Compliance - EMEA](https://haszno.com/hu/allasok/kulso/695978) – remote · **84**
 - [Senior AI Engineer - Talent](https://haszno.com/hu/allasok/kulso/621166) – Brazil, United States · remote · **71**
@@ -4477,9 +4476,9 @@ Haszno Score: **70**/100
 
 ## Unlimit (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Business Development Manager (EU)](https://haszno.com/hu/allasok/kulso/444400) – remote · **73**
+- [Business Development Manager (EU)](https://haszno.com/hu/allasok/kulso/444400) – remote · **70**
 
 ## UpBound (1)
 
@@ -5235,12 +5234,6 @@ Haszno Score: **77**/100
 Haszno Score: **74**/100
 
 - [Integration Engineer](https://haszno.com/hu/allasok/kulso/272099) – remote · **74**
-
-## WISE INTEGRATION (1)
-
-Haszno Score: **64**/100
-
-- [Freelance Mid/Senior Analytics Engineer (EU citizenship (preferably Lithuania))](https://haszno.com/hu/allasok/kulso/2620) – remote · **64**
 
 ## Wolcen Studio (3)
 

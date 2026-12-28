@@ -35,9 +35,9 @@ Haszno Score: **78**/100
 
 ## Cib Bank Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Veszprém · **76**
+- [Lakossági banki tanácsadó, pénzkezelő (Veszprém)](https://haszno.com/hu/allasok/kulso/619619) – Veszprém · **81**
 
 ## Commit Smart Kft. (1)
 
@@ -65,9 +65,9 @@ Haszno Score: **78**/100
 
 ## Finance Sales Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Területi vezető](https://haszno.com/hu/allasok/kulso/660567) – Veszprém · **83**
+- [Területi vezető](https://haszno.com/hu/allasok/kulso/660567) – Veszprém · **78**
 
 ## Gast Kft. (1)
 
@@ -113,9 +113,9 @@ Haszno Score: **77**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Eladó Veszprém HOUSE (részmunkaidő)](https://haszno.com/hu/allasok/kulso/491035) – Veszprém · **86**
+- [Eladó Veszprém HOUSE (részmunkaidő)](https://haszno.com/hu/allasok/kulso/491035) – Veszprém · **81**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
@@ -212,9 +212,9 @@ Haszno Score: **78**/100
 
 ## Veszprem Megyei Buntetes Vegrehajtasi Intézet (1)
 
-Haszno Score: **62**/100
+Haszno Score: **67**/100
 
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/375293) – Veszprém · **62**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/375293) – Veszprém · **67**
 
 ## VESZPRÉM MEGYEI CSOLNOKY FERENC KÓRHÁZ (1)
 

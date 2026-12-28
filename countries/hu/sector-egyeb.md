@@ -1,17 +1,22 @@
 # Other – Egyéb · Hungary – Magyarország
 
-173 open jobs · 105 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+178 open jobs · 106 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Kiválasztási szakember](https://haszno.com/hu/allasok/kulso/755444) – Debreceni Tankerületi Központ – Debrecen Metropolitan Area · **76** · 🆕
 - [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – EPTA GROUP – Budapest · **78** · 🆕
 - [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/754767) – Everbridge – Hungary · remote · **87** · 🆕
 - [GEBÄUDEREINIGER/ HAUS-MEISTER (m/w/d)](https://haszno.com/hu/allasok/kulso/749102) – HRS Reinigungsservice GmbH – Und · **75** · 🆕
 - [Sorting and Incubation](https://haszno.com/hu/allasok/kulso/745766) – Nestlé – Bük · **80** · 🆕
-- [Anyuka vagy és visszatérnél a munka világába? Itt a helyed nálunk!!!](https://haszno.com/hu/allasok/kulso/760260) – Smart Ingatlan – Budapest XV. kerület · **63** · 🆕
+- [Új év, új lehetőségek, új célok!Nálunk kivételes bevételre tehetsz szert](https://haszno.com/hu/allasok/kulso/761052) – Smart Ingatlan – Budapest · **74** · 🆕
+- [Pályamunkás](https://haszno.com/hu/allasok/kulso/761045) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Debrecen · **92** · 🆕
+- [Vízmérő leolvasó](https://haszno.com/hu/allasok/kulso/761035) – Tiszamenti Regionális Vízművek – Püspökladány · **75** · 🆕
+- [HÉV forgalomirányító tanuló](https://haszno.com/hu/allasok/kulso/761034) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Budapest · **92** · 🆕
+- [Higiéniai munkatárs - Mezőkövesd, Dohány út 2/A. (4 órás munkarend)](https://haszno.com/hu/allasok/kulso/761027) – Lidl – Mezőkövesd · **82** · 🆕
+- [Anyuka vagy és visszatérnél a munka világába? Itt a helyed nálunk!!!](https://haszno.com/hu/allasok/kulso/760260) – Smart Ingatlan – Budapest XV. kerület · **66** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -409,10 +414,11 @@ Haszno Score: **62**/100
 
 - [Diensthoofd Milieu &amp; Klimaat](https://haszno.com/hu/allasok/kulso/594497) – Dömös · **62**
 
-## Lidl (2)
+## Lidl (3)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Higiéniai munkatárs - Mezőkövesd, Dohány út 2/A. (4 órás munkarend)](https://haszno.com/hu/allasok/kulso/761027) – Mezőkövesd · **82** · 🆕
 - [Higiéniai munkatárs - Körmend, Remetei Filep u. 2. (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644704) – Körmend · **82**
 - [Higiéniai munkatárs - Zalaegerszeg, Platán sor 6/A (4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644108) – Zalaegerszeg · **75**
 
@@ -422,10 +428,12 @@ Haszno Score: **70**/100
 
 - [Obchodný zástupca pre Maďarsko](https://haszno.com/hu/allasok/kulso/595231) – Maďarsko · **70**
 
-## MÁV Felépítménykarbantartó és Gépjavító Kft. (4)
+## MÁV Felépítménykarbantartó és Gépjavító Kft. (6)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
+- [Pályamunkás](https://haszno.com/hu/allasok/kulso/761045) – Debrecen · **92** · 🆕
+- [HÉV forgalomirányító tanuló](https://haszno.com/hu/allasok/kulso/761034) – Budapest · **92** · 🆕
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **85**
 - [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **87**
 - [Forgalomirányító munkatárs (Dél-Buda)](https://haszno.com/hu/allasok/kulso/593742) – Budapest · **85**
@@ -619,11 +627,12 @@ Haszno Score: **65**/100
 
 - [Werkstudent HW &amp; Electronics Development](https://haszno.com/hu/allasok/kulso/619589) – Hungary · **65**
 
-## Smart Ingatlan (1)
+## Smart Ingatlan (2)
 
-Haszno Score: **63**/100
+Haszno Score: **70**/100
 
-- [Anyuka vagy és visszatérnél a munka világába? Itt a helyed nálunk!!!](https://haszno.com/hu/allasok/kulso/760260) – Budapest XV. kerület · **63** · 🆕
+- [Új év, új lehetőségek, új célok!Nálunk kivételes bevételre tehetsz szert](https://haszno.com/hu/allasok/kulso/761052) – Budapest · **74** · 🆕
+- [Anyuka vagy és visszatérnél a munka világába? Itt a helyed nálunk!!!](https://haszno.com/hu/allasok/kulso/760260) – Budapest XV. kerület · **66** · 🆕
 
 ## Syneos Health Commercial Solutions (1)
 
@@ -660,6 +669,12 @@ Haszno Score: **73**/100
 Haszno Score: **72**/100
 
 - [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **72**
+
+## Tiszamenti Regionális Vízművek (1)
+
+Haszno Score: **75**/100
+
+- [Vízmérő leolvasó](https://haszno.com/hu/allasok/kulso/761035) – Püspökladány · **75** · 🆕
 
 ## Tiszasas Községi Önkormányzat (1)
 
@@ -700,10 +715,10 @@ Haszno Score: **83**/100
 
 ## wherewework Jobs (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Demand planning intern](https://haszno.com/hu/allasok/kulso/661744) – Budapest · remote · **84**
-- [Álláslehetőségek a maklári Boschnál - Szellemi munkakörökben](https://haszno.com/hu/allasok/kulso/660395) – Maklár · **82**
+- [Álláslehetőségek a maklári Boschnál - Szellemi munkakörökben](https://haszno.com/hu/allasok/kulso/660395) – Maklár · **77**
 
 ## Wipro (1)
 

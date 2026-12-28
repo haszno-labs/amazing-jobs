@@ -1,6 +1,6 @@
 # Israel – Izrael
 
-15 open jobs · 11 companies · Haszno Score 72/100
+16 open jobs · 12 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,6 +12,12 @@ Haszno Score: **70**/100
 - [Senior C++ Developer - Remote](https://haszno.com/hu/allasok/kulso/573546) – Israel · **70**
 - [Senior Product Manager – Cloud Segmentation - Israel Remote](https://haszno.com/hu/allasok/kulso/573453) – Israel · **70**
 - [Senior Product Manager – Micro-Segmentation - Israel Remote](https://haszno.com/hu/allasok/kulso/573447) – Israel · **70**
+
+## Copyleaks (1)
+
+Haszno Score: **71**/100
+
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/760805) – Ramat Gan, Tel Aviv District, Israel · **71**
 
 ## Helfy (1)
 

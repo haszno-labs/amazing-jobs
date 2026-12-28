@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-223 open jobs · 106 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+224 open jobs · 107 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -100,6 +100,12 @@ Haszno Score: **74**/100
 Haszno Score: **80**/100
 
 - [Forward Deployed Engineer, AI &amp; Automation - EMEA Urology](https://haszno.com/hu/allasok/kulso/653399) – Madrid, Community of Madrid, Spain · remote · **80**
+
+## Canonical (1)
+
+Haszno Score: **79**/100
+
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/760803) – Madrid, Community of Madrid, Spain · remote · **79**
 
 ## Checkmarx (1)
 

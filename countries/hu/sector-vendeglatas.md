@@ -1,11 +1,14 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-186 open jobs · 85 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+189 open jobs · 88 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Cook/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/760986) – Fmmd Kft. – Budapest · **81** · 🆕
+- [Konyhai kisegítő munkatárs](https://haszno.com/hu/allasok/kulso/760988) – Rebati Group Kft. – Pilisvörösvár · **78** · 🆕
+- [Senior recepciós munkatárs - recepció vezető](https://haszno.com/hu/allasok/kulso/760839) – Swiss Medical Services Kft. – Budapest · **85** · 🆕
 - [Hétvégi éttermi áruszállító - Diákmunka](https://haszno.com/hu/allasok/kulso/750290) – Tudatos Diak Iskolaszövetkezet – Hungary · **73** · 🆕
 - [Szobaasszony](https://haszno.com/hu/allasok/kulso/750245) – Kenese Marina Port Zrt. – Balatonkenese · **78** · 🆕
 - [Szobalány](https://haszno.com/hu/allasok/kulso/754788) – Hunguest Hotels Zrt Hotel Freya – Zalakaros · **79** · 🆕
@@ -94,9 +97,9 @@ Haszno Score: **73**/100
 
 ## Computacenter Services Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Global Travel Manager](https://haszno.com/hu/allasok/kulso/589162) – Budapest · **83**
+- [Global Travel Manager](https://haszno.com/hu/allasok/kulso/589162) – Budapest · **81**
 
 ## Csaszari Pekseg Kft. (1)
 
@@ -157,6 +160,12 @@ Haszno Score: **78**/100
 Haszno Score: **69**/100
 
 - [Recepciós - értékesítő (fitnessterem)](https://haszno.com/hu/allasok/kulso/185789) – Budapest · **69**
+
+## Fmmd Kft. (1)
+
+Haszno Score: **81**/100
+
+- [Cook/Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/760986) – Budapest · **81** · 🆕
 
 ## Forguest Oktogon Kft. (1)
 
@@ -239,9 +248,9 @@ Haszno Score: **79**/100
 
 ## Ihi Magyarország Zrt. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Szobaszerviz Felszolgáló](https://haszno.com/hu/allasok/kulso/507625) – Budapest · **79**
+- [Szobaszerviz Felszolgáló](https://haszno.com/hu/allasok/kulso/507625) – Budapest · **74**
 
 ## Ik Hotels Kft. (1)
 
@@ -406,9 +415,9 @@ Haszno Score: **71**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **78**
+- [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **83**
 
 ## Mind-Diák Iskolaszövetkezet (7)
 
@@ -436,9 +445,9 @@ Haszno Score: **80**/100
 
 ## Msc Magyarország Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Recepciós](https://haszno.com/hu/allasok/kulso/307898) – Budapest · **75**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/307898) – Budapest · **70**
 
 ## Multi Job Iskolaszövetkezet (1)
 
@@ -534,6 +543,12 @@ Haszno Score: **73**/100
 
 - [Hotel General Manager](https://haszno.com/hu/allasok/kulso/620217) – Budapest · **73**
 
+## Rebati Group Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Konyhai kisegítő munkatárs](https://haszno.com/hu/allasok/kulso/760988) – Pilisvörösvár · **78** · 🆕
+
 ## Remedios Magyarország Kft. (1)
 
 Haszno Score: **72**/100
@@ -587,6 +602,12 @@ Haszno Score: **69**/100
 Haszno Score: **68**/100
 
 - [Recepciós](https://haszno.com/hu/allasok/kulso/532494) – Hungary · **68**
+
+## Swiss Medical Services Kft. (1)
+
+Haszno Score: **85**/100
+
+- [Senior recepciós munkatárs - recepció vezető](https://haszno.com/hu/allasok/kulso/760839) – Budapest · **85** · 🆕
 
 ## Szmore Burger Kft. (2)
 

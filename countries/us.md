@@ -1,13 +1,14 @@
 # United States – Egyesült Államok
 
-9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 353 new in 24 h
+9,514 open jobs · 6,658 companies · Haszno Score 72/100 · 🆕 347 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (353)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (347)
 
+- [Dot Net Developer](https://haszno.com/hu/allasok/kulso/760809) – Connexions – Chicago, IL · **67** · 🆕
 - [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/757658) – RFOptix – United States · **70** · 🆕
 - [Digital Growth &amp; Advertising Consultant – Work From Home](https://haszno.com/hu/allasok/kulso/757661) – M I Enterprise – United States · **70** · 🆕
 - [Video Editor](https://haszno.com/hu/allasok/kulso/757674) – BOLD Magazine – United States · **75** · 🆕
@@ -47,8 +48,7 @@
 - [Bus Intelligence Architect](https://haszno.com/hu/allasok/kulso/757736) – Mutual Of Omaha – United States · **75** · 🆕
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/757737) – Mutual Of Omaha – United States · **75** · 🆕
 - [Director - Solution Train Engineer](https://haszno.com/hu/allasok/kulso/757738) – Mutual Of Omaha – United States · **75** · 🆕
-- [Manager FDS Development](https://haszno.com/hu/allasok/kulso/757739) – Mutual Of Omaha – United States · **75** · 🆕
-- … 313 more, marked 🆕 in the company list (all parts)
+- … 307 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -265,7 +265,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **76**/100
 
-- [Vice President, Storytelling &amp; Communications](https://haszno.com/hu/allasok/kulso/746649) – United States · remote · **76** · 🆕
+- [Vice President, Storytelling &amp; Communications](https://haszno.com/hu/allasok/kulso/746649) – United States · remote · **76**
 - [Staff Software Engineer - Data Platform &amp; Entity Resolution](https://haszno.com/hu/allasok/kulso/661495) – United States · remote · **80**
 - [Senior Director, Product Management - Data](https://haszno.com/hu/allasok/kulso/647394) – United States · remote · **78**
 - [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/647390) – United States · remote · **78**
@@ -7606,8 +7606,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Clinical Admissions Therapist (Arizona)](https://haszno.com/hu/allasok/kulso/746652) – United States · remote · **80** · 🆕
-- [Clinical Admissions Therapist (California)](https://haszno.com/hu/allasok/kulso/746647) – United States · remote · **80** · 🆕
+- [Clinical Admissions Therapist (Arizona)](https://haszno.com/hu/allasok/kulso/746652) – United States · remote · **80**
+- [Clinical Admissions Therapist (California)](https://haszno.com/hu/allasok/kulso/746647) – United States · remote · **80**
 - [Clinical Admissions Therapist (Colorado)](https://haszno.com/hu/allasok/kulso/746644) – United States · remote · **80** · 🆕
 - [Clinical Administrator (Part-Time)](https://haszno.com/hu/allasok/kulso/737483) – United States · remote · **78**
 
@@ -8887,6 +8887,12 @@ Haszno Score: **50**/100
 Haszno Score: **68**/100
 
 - [Landscape Laborer](https://haszno.com/hu/allasok/kulso/704851) – Whitmore Lake, MI · **68**
+
+## Connexions (1)
+
+Haszno Score: **67**/100
+
+- [Dot Net Developer](https://haszno.com/hu/allasok/kulso/760809) – Chicago, IL · **67** · 🆕
 
 ## Connexus Credit Union (1)
 
@@ -12060,9 +12066,3 @@ Haszno Score: **71**/100
 Haszno Score: **65**/100
 
 - [Content Marketing Specialist](https://haszno.com/hu/allasok/kulso/647936) – United States · **65**
-
-## EBR Systems, Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Field Clinical Specialist - Chicago](https://haszno.com/hu/allasok/kulso/538006) – United States · **73**
