@@ -1,12 +1,8 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-154 open jobs · 99 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+154 open jobs · 99 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Gyógyszeripari Analitikus](https://haszno.com/hu/allasok/kulso/741100) – Xellia Gyogyszervegyeszeti Kft. – Budapest · **78** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -655,4 +651,4 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Gyógyszeripari Analitikus](https://haszno.com/hu/allasok/kulso/741100) – Budapest · **78** · 🆕
+- [Gyógyszeripari Analitikus](https://haszno.com/hu/allasok/kulso/741100) – Budapest · **78**

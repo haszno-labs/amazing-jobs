@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-430 open jobs · 257 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+426 open jobs · 254 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -480,9 +480,9 @@ Haszno Score: **78**/100
 
 ## Emerson (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Software Sales Engineer](https://haszno.com/hu/allasok/kulso/196695) – Hungary · remote · **73**
+- [Software Sales Engineer](https://haszno.com/hu/allasok/kulso/196695) – Hungary · remote · **69**
 
 ## Emerson Process Management Mo Kft. (1)
 
@@ -522,9 +522,9 @@ Haszno Score: **86**/100
 
 ## Euroleasing Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Finanszírozási kapcsolattartó üzletkötő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/442474) – Zalaegerszeg · **78**
+- [Finanszírozási kapcsolattartó üzletkötő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/442474) – Zalaegerszeg · **75**
 
 ## Euronics Vorosko Kft. (1)
 
@@ -629,12 +629,6 @@ Haszno Score: **75**/100
 Haszno Score: **85**/100
 
 - [Telefonos értékesítő](https://haszno.com/hu/allasok/kulso/754787) – Makó · **85** · 🆕
-
-## Generali (1)
-
-Haszno Score: **60**/100
-
-- [Értékesítésirányítási koordinátor](https://haszno.com/hu/allasok/kulso/476959) – Hungary · **60**
 
 ## Golden Pallet Kft. (1)
 
@@ -1343,12 +1337,6 @@ Haszno Score: **74**/100
 
 - [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/150622) – Hungary · remote · **74**
 
-## Raiffeisen Bank Polska S.A. (1)
-
-Haszno Score: **76**/100
-
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **76**
-
 ## Raiffeisen Bank Zrt. (7)
 
 Haszno Score: **84**/100
@@ -1425,12 +1413,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Services Lead Remote Sales - German speaking](https://haszno.com/hu/allasok/kulso/21580) – Hungary · remote · **73**
-
-## Schwer Fittings GmbH (1)
-
-Haszno Score: **65**/100
-
-- [Műszaki értékesítő / területi képviselő Magyarországon (m/f/d)](https://haszno.com/hu/allasok/kulso/476958) – Hungary · **65**
 
 ## Sciengineer Kft. (2)
 
@@ -1668,13 +1650,12 @@ Haszno Score: **70**/100
 
 - [Boltvezető](https://haszno.com/hu/allasok/kulso/524133) – Hungary · **70**
 
-## VÖRÖSKŐ Kft. (3)
+## VÖRÖSKŐ Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
 - [ÁRUHÁZVEZETŐ-HELYETTES (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/585227) – Kecskemét · **83**
 - [ÁRUHÁZVEZETŐ-HELYETTES (MOSONMAGYARÓVÁR)](https://haszno.com/hu/allasok/kulso/575351) – Mosonmagyaróvár · **83**
-- [ÉRTÉKESÍTŐ (Szekszárd)](https://haszno.com/hu/allasok/kulso/502984) – Szekszárd · **75**
 
 ## Wast Bet Trans Kft. (1)
 

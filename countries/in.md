@@ -1293,10 +1293,10 @@ Haszno Score: **73**/100
 
 ## Unilever (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Key Account Executive](https://haszno.com/hu/allasok/kulso/582851) – India · **70**
-- [Territory Sales Officer - PRO](https://haszno.com/hu/allasok/kulso/582819) – India · **72**
+- [Territory Sales Officer - PRO](https://haszno.com/hu/allasok/kulso/582819) – India · **70**
 - [Territory Sales Officer\_PRO](https://haszno.com/hu/allasok/kulso/569156) – India · **70**
 
 ## Unravel Technologies (1)

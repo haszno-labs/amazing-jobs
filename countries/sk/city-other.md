@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,655 open jobs
+1,656 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1753,8 +1753,9 @@
 
 - [Skladník / skladníčka ( nočná smena )](https://haszno.com/hu/allasok/kulso/555875) – TOPTRANS EU, a.s. – Na Priehon 50, Nitra-Dolné Krškany · **75**
 
-## Nitra Region (6)
+## Nitra Region (7)
 
+- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75** · 🆕
 - [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – UNIQA Group Services – Nitra Region · **82** · 🆕
 - [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – UNIQA Group Services – Nitra Region · **82**
 - [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Plastics Academy – Nitra Region · **68**

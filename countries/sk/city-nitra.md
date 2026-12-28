@@ -1,6 +1,6 @@
 # Nitra · Slovakia – Szlovákia
 
-356 open jobs · 185 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+358 open jobs · 186 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -248,6 +248,13 @@ Haszno Score: **73**/100
 
 - [Charitatívno-sociálny pracovník / charitatívno-sociálna pracovníčka](https://haszno.com/hu/allasok/kulso/544605) – Štúrova 57, Nitra · **72**
 - [technický pracovník - správca budovy](https://haszno.com/hu/allasok/kulso/544604) – Štúrova 57, Nitra · **74**
+
+## DP World (2)
+
+Haszno Score: **82**/100
+
+- [WMS Super User - East (f/m)](https://haszno.com/hu/allasok/kulso/755360) – Nitra · **82**
+- [Launch Operations Lead - Sector / Customer Group (f/m)](https://haszno.com/hu/allasok/kulso/755359) – Nitra · **82**
 
 ## DP World Logistics Slovakia s. r. o. (2)
 

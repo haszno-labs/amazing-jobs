@@ -408,9 +408,9 @@ Haszno Score: **75**/100
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Növényvédőszer értékelési referens](https://haszno.com/hu/allasok/kulso/589053) – Budapest · **83**
+- [Növényvédőszer értékelési referens](https://haszno.com/hu/allasok/kulso/589053) – Budapest · **81**
 - [Laboratóriumi referens](https://haszno.com/hu/allasok/kulso/261325) – Kecskemét · **78**
 
 ## Enasco Cleantech Alliance Kft. (1)

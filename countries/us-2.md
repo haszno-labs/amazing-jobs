@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 303 new in 24 h
+9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 287 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · **2** · [3](us-3.md) · [4](us-4.md)
-
-## eClerx (1)
-
-Haszno Score: **65**/100
-
-- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/569231) – United States · **65**
 
 ## Eclipse Co., LLC (1)
 
@@ -257,7 +251,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Account Executive - US, Remote](https://haszno.com/hu/allasok/kulso/742037) – United States · remote · **74** · 🆕
+- [Account Executive - US, Remote](https://haszno.com/hu/allasok/kulso/742037) – United States · remote · **74**
 - [Customer Academy Manager (US-Remote)](https://haszno.com/hu/allasok/kulso/591417) – United States · remote · **69**
 - [Sales Development Representative (US-Remote)](https://haszno.com/hu/allasok/kulso/591409) – United States · remote · **71**
 - [Solution Engineer - US Remote](https://haszno.com/hu/allasok/kulso/591404) – United States · remote · **67**
@@ -3310,7 +3304,7 @@ Haszno Score: **71**/100
 
 - [Data Managment Software Engineer](https://haszno.com/hu/allasok/kulso/742928) – United States · **77** · 🆕
 - [Test Engineer Principal (Security)](https://haszno.com/hu/allasok/kulso/738456) – United States · **77**
-- [F-35 Senior Systems Analyst \| Active Secret clearance](https://haszno.com/hu/allasok/kulso/738321) – United States · **77** · 🆕
+- [F-35 Senior Systems Analyst \| Active Secret clearance](https://haszno.com/hu/allasok/kulso/738321) – United States · **77**
 - [Solutions Architect Sr Principal](https://haszno.com/hu/allasok/kulso/707578) – United States · **77**
 - [Functional Business Analyst / Product Owner (CMS)](https://haszno.com/hu/allasok/kulso/707554) – United States · **77**
 - [Trainer - SME](https://haszno.com/hu/allasok/kulso/675716) – United States · **77**
@@ -6743,8 +6737,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [National Real Estate Practice Leader](https://haszno.com/hu/allasok/kulso/742035) – United States · remote · **76** · 🆕
-- [Personal Lines Account Manager](https://haszno.com/hu/allasok/kulso/742032) – United States · remote · **76** · 🆕
+- [National Real Estate Practice Leader](https://haszno.com/hu/allasok/kulso/742035) – United States · remote · **76**
+- [Personal Lines Account Manager](https://haszno.com/hu/allasok/kulso/742032) – United States · remote · **76**
 - [Account Executive (Underwriter)](https://haszno.com/hu/allasok/kulso/679564) – United States · remote · **76**
 
 ## Imagine Pediatrics (1)
@@ -9698,7 +9692,7 @@ Haszno Score: **75**/100
 - [Work From Home Life Insurance Agent - Vancouver](https://haszno.com/hu/allasok/kulso/738487) – United States · **77**
 - [Work-From-Home Life Insurance Agent \| Providence](https://haszno.com/hu/allasok/kulso/738431) – United States · **77**
 - [Life Insurance Agent - Remote \| Montgomery](https://haszno.com/hu/allasok/kulso/738430) – United States · **77**
-- [Remote Life Insurance Agent \| Mobile](https://haszno.com/hu/allasok/kulso/738322) – United States · **77** · 🆕
+- [Remote Life Insurance Agent \| Mobile](https://haszno.com/hu/allasok/kulso/738322) – United States · **77**
 - [Remote Life Insurance Agent \| Little Rock](https://haszno.com/hu/allasok/kulso/675750) – United States · **77**
 - [Work-From-Home Life Insurance Agent \| Tallahassee](https://haszno.com/hu/allasok/kulso/666496) – United States · **77**
 - [Work-From-Home Life Insurance Agent \| Sioux Falls](https://haszno.com/hu/allasok/kulso/626855) – United States · **72**

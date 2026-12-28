@@ -1,19 +1,18 @@
 # Czechia – Csehország
 
-7,621 open jobs · 4,448 companies · Haszno Score 68/100 · 🆕 6 new in 24 h
+7,622 open jobs · 4,449 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Administrátor/ka obsahu na portálu pro dospělé](https://haszno.com/hu/allasok/kulso/753828) – Scrumworks, s.r.o. – Czechia · remote · **77** · 🆕
 - [Strojní montér/ka️ \| 1 směna \| nábor. příspěvek 40 000 Kč](https://haszno.com/hu/allasok/kulso/753836) – HOFMANN WIZARD s.r.o. – Hulín, Okres Kroměříž · **84** · 🆕
 - [️ Obsluha kotelny (M/Ž)️ - 13. mzda, až 45 000](https://haszno.com/hu/allasok/kulso/753835) – HOFMANN WIZARD s.r.o. – Brno · **86** · 🆕
 - [CNC operátor (M/Ž) - 2 směny, volné víkendy!!!](https://haszno.com/hu/allasok/kulso/753834) – HOFMANN WIZARD s.r.o. – Velké Meziříčí · **76** · 🆕
 - [Stavbyvedoucí – pozemní/liniový](https://haszno.com/hu/allasok/kulso/753833) – ManpowerGroup s.r.o. – Kraj Vysočina · **84** · 🆕
-- [Senior Full-stack Developer (TypeScript/Node.JS) - Webcams](https://haszno.com/hu/allasok/kulso/736487) – Windy.com – Praha · **69** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
 
@@ -357,7 +356,7 @@ Haszno Score: **67**/100
 Haszno Score: **80**/100
 
 - [PPC Specialist\: Milionové rozpočty, pestré značky a vlastní AI tools](https://haszno.com/hu/allasok/kulso/586407) – Praha · **82**
-- [🚀 Social Ads Specialist \| Spravuj kampaně pro velké hráče](https://haszno.com/hu/allasok/kulso/579994) – Praha · **82**
+- [🚀 Social Ads Specialist \| Spravuj kampaně pro velké hráče](https://haszno.com/hu/allasok/kulso/579994) – Praha · **80**
 - [Marketing Consultant \| Full-funnel strategie a rozvoj lídrů trhu](https://haszno.com/hu/allasok/kulso/543796) – Praha · **77**
 - [Konzultant pro CDP Bloomreach\: ovládni marketingovou „formuli 1“](https://haszno.com/hu/allasok/kulso/542146) – Praha · **80**
 
@@ -10645,3 +10644,10 @@ Haszno Score: **63**/100
 Haszno Score: **74**/100
 
 - [B2B obchodník pro Serviqo – software pro servisní firmy a vývoj na míru](https://haszno.com/hu/allasok/kulso/544139) – Praha · **74**
+
+## IDS - Inženýrské a dopravní stavby Olomouc a.s. (2)
+
+Haszno Score: **70**/100
+
+- [Svářeči](https://haszno.com/hu/allasok/kulso/561720) – Olomouc · **73**
+- [Tesaři](https://haszno.com/hu/allasok/kulso/561001) – Olomouc · **67**

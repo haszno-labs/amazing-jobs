@@ -264,9 +264,9 @@ Haszno Score: **60**/100
 
 ## ABB (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Servisný technik](https://haszno.com/hu/allasok/kulso/655952) – Košice · **84**
+- [Servisný technik](https://haszno.com/hu/allasok/kulso/655952) – Košice · **79**
 
 ## ABB Robotics Slovakia s. r. o. (2)
 
@@ -1014,9 +1014,9 @@ Haszno Score: **68**/100
 
 ## Alfa Laval (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **80**
+- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **75**
 - [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/653353) – Bratislava · **69**
 - [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/509799) – Slovakia · **61**
 
@@ -2049,7 +2049,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – Zlaté Moravce · **71** · 🆕
+- [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – Zlaté Moravce · **71**
 - [Prijímací technik v autorizovanom servise](https://haszno.com/hu/allasok/kulso/547328) – Továrenská, Zlaté Moravce · **71**
 
 ## Auto Gábriel, s r.o. Košice (1)
@@ -3873,11 +3873,12 @@ Haszno Score: **65**/100
 
 - [Obchodný zástupca/Obchodná zástupkyňa pre Maďarsko (západná časť)](https://haszno.com/hu/allasok/kulso/595158) – Pri Šajbách 1, Bratislava · **65**
 
-## Canonical (10)
+## Canonical (11)
 
 Haszno Score: **81**/100
 
-- [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Košice · remote · **81** · 🆕
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Bratislava · remote · **79** · 🆕
+- [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Košice · remote · **81**
 - [Senior Organisational Development Practitioner](https://haszno.com/hu/allasok/kulso/698636) – Bratislava · remote · **79**
 - [Silicon Alliances Ecosystem Development Manager](https://haszno.com/hu/allasok/kulso/682990) – Bratislava · remote · **81**
 - [Software Alliances Director, EMEA](https://haszno.com/hu/allasok/kulso/682989) – Bratislava · remote · **83**
@@ -4971,7 +4972,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **73**/100
 
-- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **76** · 🆕
+- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **76**
 - [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **78**
 - [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **69**
 - [Jr. Accountant Accounts Payable with German language](https://haszno.com/hu/allasok/kulso/574526) – Bratislava · **69**
@@ -5428,10 +5429,11 @@ Haszno Score: **72**/100
 
 - [Senior účtovník](https://haszno.com/hu/allasok/kulso/592610) – Tomášikova 64, Bratislava · **72**
 
-## Danfoss (6)
+## Danfoss (7)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **82**
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **80**
 - [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **77**
 - [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **73**
@@ -5721,10 +5723,12 @@ Haszno Score: **64**/100
 - [Senior Data &amp; AI Integration Engineer](https://haszno.com/hu/allasok/kulso/553415) – Bratislava · **64**
 - [Senior Demand Generation Media Manager](https://haszno.com/hu/allasok/kulso/539814) – Slovakia · **63**
 
-## Deloitte (15)
+## Deloitte (17)
 
-Haszno Score: **65**/100
+Haszno Score: **66**/100
 
+- [(Junior) SAP HCM Payroll Consultant – Slovakia](https://haszno.com/hu/allasok/kulso/755356) – Košice · **80**
+- [(Junior) SAP HCM Payroll Consultant – Slovakia](https://haszno.com/hu/allasok/kulso/755355) – Bratislava · **80**
 - [Senior Managing Legal Associate](https://haszno.com/hu/allasok/kulso/662174) – Bratislava · **78**
 - [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658723) – Žilina · **80**
 - [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **80**
@@ -6473,10 +6477,12 @@ Haszno Score: **57**/100
 
 - [Hľadáme šíkovných čašníkov a čašnícky](https://haszno.com/hu/allasok/kulso/595292) – Bratislava · **57**
 
-## DP World (1)
+## DP World (3)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
+- [WMS Super User - East (f/m)](https://haszno.com/hu/allasok/kulso/755360) – Nitra · **82**
+- [Launch Operations Lead - Sector / Customer Group (f/m)](https://haszno.com/hu/allasok/kulso/755359) – Nitra · **82**
 - [Quality Technician - Topoľčany](https://haszno.com/hu/allasok/kulso/539806) – Topoľčany · **75**
 
 ## DP World Logistics Slovakia s. r. o. (2)
@@ -7311,10 +7317,3 @@ Haszno Score: **66**/100
 Haszno Score: **64**/100
 
 - [Manager B2B](https://haszno.com/hu/allasok/kulso/587181) – Slovakia · **64**
-
-## EnergoInvest s.r.o. (2)
-
-Haszno Score: **81**/100
-
-- [Hľadáme skúseného kúrenára/kúrenárku na stabilnú prácu v tíme](https://haszno.com/hu/allasok/kulso/633698) – Prievidza · **80**
-- [Hľadáme rozpočtára/rozpočtárku, projektového manažéra/manažérku pre TZB (vykurovaciu techniku)](https://haszno.com/hu/allasok/kulso/633696) – K. Nováckeho 699/4b, Prievidza · **82**

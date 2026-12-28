@@ -201,7 +201,7 @@ Haszno Score: **74**/100
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Colombia · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707477) – Colombia · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Colombia · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582820) – Colombia · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/582820) – Colombia · **70**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/569138) – Colombia · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/551641) – Colombia · **70**
 

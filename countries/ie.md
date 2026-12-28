@@ -1,12 +1,8 @@
 # Ireland – Írország
 
-53 open jobs · 40 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+53 open jobs · 40 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Agent Platform Engineer](https://haszno.com/hu/allasok/kulso/739734) – The Clorox Company – Dublin, County Dublin, Ireland · **69** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -211,7 +207,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **69**/100
 
-- [Agent Platform Engineer](https://haszno.com/hu/allasok/kulso/739734) – Dublin, County Dublin, Ireland · **69** · 🆕
+- [Agent Platform Engineer](https://haszno.com/hu/allasok/kulso/739734) – Dublin, County Dublin, Ireland · **69**
 
 ## The Portfolio Group (1)
 

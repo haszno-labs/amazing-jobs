@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-354 open jobs · 228 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+353 open jobs · 227 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Logisztikai operátor I.](https://haszno.com/hu/allasok/kulso/750212) – Magyar Posta Zrt. – Ecser · **85** · 🆕
 - [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Tanci Szolgáltató és Kereskedelmi Kft. – Szeged · **81** · 🆕
@@ -17,7 +17,6 @@
 - [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/741086) – Ibv Hungaria Kft. – Kiskunfélegyháza · **78** · 🆕
 - [Beszerzési szakértő](https://haszno.com/hu/allasok/kulso/741090) – Mvm Matra Energia Zrt. – Visonta · **78** · 🆕
 - [Konténerizációs szakmai irányító](https://haszno.com/hu/allasok/kulso/740997) – Mbh Bank Nyrt. – Hungary · **80** · 🆕
-- [Futár - Gödöllő](https://haszno.com/hu/allasok/kulso/750255) – Kfc – Gödöllő · **77** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -751,7 +750,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Futár - Gödöllő](https://haszno.com/hu/allasok/kulso/750255) – Gödöllő · **77** · 🆕
+- [Futár - Gödöllő](https://haszno.com/hu/allasok/kulso/750255) – Gödöllő · **77**
 
 ## Kifli.hu (1)
 
@@ -793,9 +792,9 @@ Haszno Score: **80**/100
 
 ## Kpmg (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Senior Manager / Director - Procurement Transformation](https://haszno.com/hu/allasok/kulso/589107) – Hungary · **64**
+- [Senior Manager / Director - Procurement Transformation](https://haszno.com/hu/allasok/kulso/589107) – Hungary · **62**
 
 ## Lear Corporation Hungary Kft. Gyor (1)
 
@@ -1444,12 +1443,6 @@ Haszno Score: **70**/100
 Haszno Score: **81**/100
 
 - [Alkatrész értékesítő / Raktáros](https://haszno.com/hu/allasok/kulso/703541) – Polgar · **81**
-
-## VÖRÖSKŐ Kft. (1)
-
-Haszno Score: **67**/100
-
-- [ÁRUHÁZI RAKTÁROS (WORLD MALL)](https://haszno.com/hu/allasok/kulso/502985) – Hungary · **67**
 
 ## Wewalka Kft. (1)
 

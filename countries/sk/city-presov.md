@@ -317,9 +317,9 @@ Haszno Score: **68**/100
 
 ## KRONOSPAN, s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **82**
+- [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **77**
 
 ## Lepšia Práca (3)
 

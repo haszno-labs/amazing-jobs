@@ -1,6 +1,6 @@
 # Szekszárd · Hungary – Magyarország
 
-18 open jobs · 16 companies · Haszno Score 78/100
+17 open jobs · 15 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -95,9 +95,3 @@ Haszno Score: **75**/100
 Haszno Score: **80**/100
 
 - [oktatási szakügyintéző](https://haszno.com/hu/allasok/kulso/644085) – Szekszárd · **80**
-
-## VÖRÖSKŐ Kft. (1)
-
-Haszno Score: **75**/100
-
-- [ÉRTÉKESÍTŐ (Szekszárd)](https://haszno.com/hu/allasok/kulso/502984) – Szekszárd · **75**

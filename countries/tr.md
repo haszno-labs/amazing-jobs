@@ -47,9 +47,9 @@ Haszno Score: **77**/100
 
 ## Kake (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Senior AI/LLM Engineer (Python) - Remote](https://haszno.com/hu/allasok/kulso/655970) – Istanbul, Türkiye · remote · **74**
+- [Senior AI/LLM Engineer (Python) - Remote](https://haszno.com/hu/allasok/kulso/655970) – Istanbul, Türkiye · remote · **69**
 
 ## Mindrift (5)
 

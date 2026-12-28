@@ -1,12 +1,12 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,569 open jobs · 2,111 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
+4,569 open jobs · 2,111 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
 - [Čašník /Čašníčka](https://haszno.com/hu/allasok/kulso/753899) – U Septima 335, s.r.o. – Velické námestie, Poprad-Veľká · **73** · 🆕
 - [Očný lekár/lekárka - oftalmológ/oftalmologička](https://haszno.com/hu/allasok/kulso/753898) – iClinic plus s.r.o. – Bratislava · **82** · 🆕
@@ -37,7 +37,6 @@
 - [Tvoja kariéra za volantom krásnych a nových aut začína tu!](https://haszno.com/hu/allasok/kulso/752468) – INDEX NOSLUŠ s.r.o. – Zavar · **80** · 🆕
 - [Miluješ autá a chceš zarábať skvelé peniaze? Pridaj sa k nám - mzda až 1620€.](https://haszno.com/hu/allasok/kulso/752467) – INDEX NOSLUŠ s.r.o. – Trnava · **80** · 🆕
 - [Skladník – Chocholná-Velčice. Zárobok až 1 350 €, voľné víkendy a doprava zdarma z Bánoviec nad Bebravou](https://haszno.com/hu/allasok/kulso/752465) – INDEX NOSLUŠ s.r.o. – Chocholná-Velčice, okres Bánovce nad Bebravou · **84** · 🆕
-- [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – AUTO EXTRA – Zlaté Moravce · **71** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -1112,7 +1111,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – Zlaté Moravce · **71** · 🆕
+- [Predajca motorových vozidiel](https://haszno.com/hu/allasok/kulso/735950) – Zlaté Moravce · **71**
 
 ## Auto Gábriel, s r.o. Košice (1)
 
@@ -6986,9 +6985,9 @@ Haszno Score: **70**/100
 
 ## KRONOSPAN, s.r.o. (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **82**
+- [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **77**
 - [Preberač odpadov z dreva - recyklátu zberný dvor Zbehy](https://haszno.com/hu/allasok/kulso/587867) – Zbehy obec, Zbehy · **77**
 - [Strojný zámočník / údržbár (m, ž)](https://haszno.com/hu/allasok/kulso/587131) – Lučenecká cesta 1335/21, Zvolen-Bučina · **81**
 - [Pracovník / Pracovníčka požiarnej ochrany](https://haszno.com/hu/allasok/kulso/582514) – Zvolen · **81**
@@ -8290,3 +8289,10 @@ Haszno Score: **66**/100
 Haszno Score: **77**/100
 
 - [Zámočník/čka (dvojzmenná prevádzka)](https://haszno.com/hu/allasok/kulso/556574) – Medeko Cast s.r.o., Precision Castings, hall M6, Považské Podhradie, Považská Bystrica · **77**
+
+## Mediaprint - Kapa Pressegrosso, a.s. (2)
+
+Haszno Score: **72**/100
+
+- [Skladový robotník/robotníčka v remitende](https://haszno.com/hu/allasok/kulso/596068) – Stará Vajnorská 9, Bratislava · **66**
+- [Skladový robotník/robotníčka - Depo](https://haszno.com/hu/allasok/kulso/566187) – Bratislava · **78**

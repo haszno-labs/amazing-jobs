@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-972 open jobs
+971 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -721,7 +721,7 @@
 
 ## Gödöllő (12)
 
-- [Futár - Gödöllő](https://haszno.com/hu/allasok/kulso/750255) – Kfc – Gödöllő · **77** · 🆕
+- [Futár - Gödöllő](https://haszno.com/hu/allasok/kulso/750255) – Kfc – Gödöllő · **77**
 - [Kalibrációs &amp; Karbantartó Manager](https://haszno.com/hu/allasok/kulso/753148) – GSK – Gödöllő · **84**
 - [Univerzális tanácsadó - Gödöllő](https://haszno.com/hu/allasok/kulso/678549) – Mbh Bank Nyrt. – Gödöllő · **88**
 - [Tűzőlakatos](https://haszno.com/hu/allasok/kulso/601384) – Prohuman Zrt. – Gödöllő · **88**
@@ -899,7 +899,7 @@
 
 ## Inarcs (1)
 
-- [Junior Műszakvezető - Inárcs](https://haszno.com/hu/allasok/kulso/750254) – Kfc – Inarcs · **77** · 🆕
+- [Junior Műszakvezető - Inárcs](https://haszno.com/hu/allasok/kulso/750254) – Kfc – Inarcs · **77**
 
 ## Iregszemcse (1)
 
@@ -940,7 +940,7 @@
 - [Hr generalista (kontrolling fókusz)](https://haszno.com/hu/allasok/kulso/641818) – Trenkwalder – Jászfényszaru · **72**
 - [Gyártástámogató technikus - PD](https://haszno.com/hu/allasok/kulso/639784) – thyssenkrupp – Jászfényszaru · **75**
 - [Gyártástámogató technikus - PD](https://haszno.com/hu/allasok/kulso/622144) – thyssenkrupp – Jászfényszaru · **80**
-- [Helyszíni IT támogató mérnök](https://haszno.com/hu/allasok/kulso/442360) – Excis Compliance Hungary Kft. – Jászfényszaru · **78**
+- [Helyszíni IT támogató mérnök](https://haszno.com/hu/allasok/kulso/442360) – Excis Compliance Hungary Kft. – Jászfényszaru · **75**
 - [Maintenance Supervisor / Coordinator](https://haszno.com/hu/allasok/kulso/341149) – Thyssenkrupp Components Technology Hungary Kft. – Jászfényszaru · **80**
 - [Maintenance Coordinator](https://haszno.com/hu/allasok/kulso/341150) – Thyssenkrupp Components Technology Hungary Kft. – Jászfényszaru · **80**
 - [Személy- és vagyonőr (Jászfényszaru)](https://haszno.com/hu/allasok/kulso/563900) – Securitas – Jászfényszaru · **90**
@@ -1207,7 +1207,7 @@
 - [BOLTI ELADÓ – MARCALI](https://haszno.com/hu/allasok/kulso/592755) – Zalaco Zrt – Marcali · **78**
 - [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Cégcsoport\: Bonafarm Csoport – Marcali · **73**
 - [Művezető](https://haszno.com/hu/allasok/kulso/459022) – Drv Zrt. – Marcali · **78**
-- [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/442409) – Ziehl Abegg Kft. – Marcali · **78**
+- [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/442409) – Ziehl Abegg Kft. – Marcali · **75**
 - [Fémipari betanított munka](https://haszno.com/hu/allasok/kulso/560003) – Humán Centrum Kft. – Marcali · **72**
 
 ## Marcalto (1)
@@ -1494,7 +1494,7 @@
 - [Ápoló](https://haszno.com/hu/allasok/kulso/516026) – Tovabb Elni Egyesulet – Perbal · **76**
 - [Takarító](https://haszno.com/hu/allasok/kulso/515946) – Tovabb Elni Egyesulet – Perbal · **76**
 
-## Pest (11)
+## Pest (10)
 
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/739197) – Processhunt Kft. – Pest · **88** · 🆕
 - [CRM Menedzser](https://haszno.com/hu/allasok/kulso/703489) – Processhunt Kft. – Pest · **86**
@@ -1502,7 +1502,6 @@
 - [TERÜLETI KÉPVISELŐ (ISASZEG – PÉCEL – GYÖMRŐ – MONOR)](https://haszno.com/hu/allasok/kulso/635300) – SZENTKIRÁLYI MAGYARORSZÁG – Pest · **63**
 - [Éld meg másképp a munkát a Dunakeszi, Nádas utcai dm üzletben!](https://haszno.com/hu/allasok/kulso/639144) – Diákmunka \| euDiákok Iskolaszövetkezet – Pest · **70**
 - [LEGYÉL TE IS A SZENTENDREI SINSAY TAGJA BOLTI KISEGÍTŐ POZÍCIÓBAN!](https://haszno.com/hu/allasok/kulso/639138) – Diákmunka \| euDiákok Iskolaszövetkezet – Pest · **70**
-- [HITELÜGYINTÉZŐ-PÉNZTÁROS (PEST MEGYE)](https://haszno.com/hu/allasok/kulso/502986) – VÖRÖSKŐ Kft. – Pest · **67**
 - [Dolgozz, fejlődj, pizzázz - jelentkezz a Pizza Huthoz!](https://haszno.com/hu/allasok/kulso/639227) – Diákmunka \| euDiákok Iskolaszövetkezet – Pest · **67**
 - [Éld meg másképp a munkát az nagykőrösi dm üzletben](https://haszno.com/hu/allasok/kulso/639141) – Diákmunka \| euDiákok Iskolaszövetkezet – Pest · **67**
 - [Merchandiser (polcszervizes) - Dél Pest](https://haszno.com/hu/allasok/kulso/254450) – Orbico Hungary Kft. – Pest · **62**

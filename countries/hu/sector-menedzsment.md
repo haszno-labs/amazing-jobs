@@ -1331,9 +1331,9 @@ Haszno Score: **80**/100
 
 ## Mav Szolgáltató Központ Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/601345) – Budapest · **80**
+- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/601345) – Budapest · **78**
 
 ## Mav Zrt. (1)
 
@@ -1554,10 +1554,10 @@ Haszno Score: **70**/100
 
 ## Nemzeti Media és Hirkozlesi Hatosag (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Nemzetközi hírközlés szabályozási szakértő](https://haszno.com/hu/allasok/kulso/589089) – Budapest · **83**
-- [Nemzetközi médiaszabályozási szakértő](https://haszno.com/hu/allasok/kulso/589088) – Budapest · **83**
+- [Nemzetközi hírközlés szabályozási szakértő](https://haszno.com/hu/allasok/kulso/589089) – Budapest · **81**
+- [Nemzetközi médiaszabályozási szakértő](https://haszno.com/hu/allasok/kulso/589088) – Budapest · **81**
 
 ## Nemzeti Vizmuvek Zrt. (2)
 

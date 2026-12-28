@@ -1,6 +1,6 @@
 # Chile
 
-23 open jobs · 14 companies · Haszno Score 71/100
+24 open jobs · 14 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,10 +16,11 @@ Haszno Score: **65**/100
 
 - [Pproduct Manager Rentabilidad Crediticia - Machbank](https://haszno.com/hu/allasok/kulso/573511) – Chile · **65**
 
-## Blacksmith Agency (3)
+## Blacksmith Agency (4)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
+- [Generative AI Engineer (Remote, Temuco)](https://haszno.com/hu/allasok/kulso/755381) – Chile · remote · **74**
 - [Generative AI Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/644046) – Chile · remote · **69**
 - [Generative AI Engineer (Remote, Valparaiso)](https://haszno.com/hu/allasok/kulso/635893) – Chile · remote · **67**
 - [Generative AI Engineer (Remote, Concepcion)](https://haszno.com/hu/allasok/kulso/635891) – Chile · remote · **67**
@@ -62,7 +63,7 @@ Haszno Score: **73**/100
 
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738437) – Chile · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707398) – Chile · **77**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582817) – Chile · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573392) – Chile · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/569130) – Chile · **70**
 

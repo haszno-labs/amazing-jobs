@@ -1,11 +1,12 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-716 open jobs · 369 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+718 open jobs · 370 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75** · 🆕
 - [Technik/čka BOZP a OPP pre výrobnú spoločnosť](https://haszno.com/hu/allasok/kulso/753870) – SLOVAK INDUSTRIAL GROUP VIHORLAT s.r.o. – Továrenská 6, Michalovce · **77** · 🆕
 
 ## 3 Energy SK, s.r.o. (1)
@@ -72,9 +73,9 @@ Haszno Score: **72**/100
 
 ## Alfa Laval (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **80**
+- [Field Service Engineer](https://haszno.com/hu/allasok/kulso/655954) – Bratislava · **75**
 
 ## allcore Service &amp; Consulting s. r. o. (1)
 
@@ -432,10 +433,11 @@ Haszno Score: **72**/100
 - [Štatistik / Štatistička](https://haszno.com/hu/allasok/kulso/585526) – Staré Grunty, Karlova Ves · **71**
 - [Rezortný štatistik / rezortná štatistička](https://haszno.com/hu/allasok/kulso/585502) – Staré Grunty, Karlova Ves · **73**
 
-## Danfoss (2)
+## Danfoss (3)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **82**
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **80**
 - [Performance Analytics Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/586381) – Dubnica nad Váhom · **77**
 
@@ -1068,10 +1070,10 @@ Haszno Score: **73**/100
 
 ## Kanadevia Inova (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **80**
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **80**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655958) – Petržalka · **75**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **75**
 
 ## Kanadevia Inova Slovensko s.r.o. (3)
 
@@ -1564,6 +1566,12 @@ Haszno Score: **71**/100
 
 - [Elektrikár / Technik údržby (m/ž/iné)](https://haszno.com/hu/allasok/kulso/574813) – Devínska Nová Ves · **71**
 
+## Mühlbauer Group (1)
+
+Haszno Score: **75**/100
+
+- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Nitra Region · **75** · 🆕
+
 ## NAFTA a.s. (1)
 
 Haszno Score: **73**/100
@@ -1930,9 +1938,9 @@ Haszno Score: **77**/100
 
 ## Siemens (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Servisný technik/technička a programátor/ka PLC systémov v oblasti HVAC aplikácií](https://haszno.com/hu/allasok/kulso/655961) – Bratislava · **76**
+- [Servisný technik/technička a programátor/ka PLC systémov v oblasti HVAC aplikácií](https://haszno.com/hu/allasok/kulso/655961) – Bratislava · **71**
 
 ## Siemens Healthcare s. r. o. (1)
 
@@ -2041,9 +2049,9 @@ Haszno Score: **82**/100
 
 ## SLOVNAFT, a.s. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **78**
+- [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **73**
 - [Senior geológ/ Senior geologička](https://haszno.com/hu/allasok/kulso/616056) – Bratislava · **74**
 - [Technik/Technička automatizačnej techniky](https://haszno.com/hu/allasok/kulso/566314) – Bratislava · **72**
 

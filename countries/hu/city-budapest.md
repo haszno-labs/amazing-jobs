@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,641 open jobs · 708 companies · Haszno Score 79/100 · 🆕 38 new in 24 h
+1,641 open jobs · 708 companies · Haszno Score 79/100 · 🆕 34 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (38)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – EPTA GROUP – Budapest · **78** · 🆕
 - [Customer Relations Agent (Hungarian/English Speaker)](https://haszno.com/hu/allasok/kulso/753154) – Teya – Budapest · **79** · 🆕
@@ -40,10 +40,6 @@
 - [Élelmezésvezető-helyettes](https://haszno.com/hu/allasok/kulso/750251) – Prizma Fm Services Kft. – Budapest · **81** · 🆕
 - [Üzletvezető - Repülőtéri vendéglátás](https://haszno.com/hu/allasok/kulso/750252) – Ssp Hungary Kft. – Budapest · **78** · 🆕
 - [Társadalmi részvételi és közösségi tervezési munkatárs](https://haszno.com/hu/allasok/kulso/750191) – Mav Palyamukodtetesi Zrt. – Budapest · **88** · 🆕
-- [Gyógyszeripari Analitikus](https://haszno.com/hu/allasok/kulso/741100) – Xellia Gyogyszervegyeszeti Kft. – Budapest · **78** · 🆕
-- [IT technikus (üzemeltetés)](https://haszno.com/hu/allasok/kulso/741001) – Mav Szolgáltató Központ Zrt. – Budapest · **85** · 🆕
-- [Szállodai rendezvény értékesítő – Hotel Tiliana \*\*\*\* (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/750256) – Homoky Hotels Tiliana Hotel Kft. – Budapest · **78** · 🆕
-- [Receptionist - Night Shift (f/m/d)](https://haszno.com/hu/allasok/kulso/750257) – MEININGER Hotels – Budapest · **70** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -1195,7 +1191,7 @@ Haszno Score: **86**/100
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/657112) – Budapest · **80**
 - [UX Designer (mid-level)](https://haszno.com/hu/allasok/kulso/603000) – Zagreb, Budapest, Split · **86**
 - [UI Designer](https://haszno.com/hu/allasok/kulso/602999) – Budapest · **88**
-- [UI Designer](https://haszno.com/hu/allasok/kulso/602998) – Budapest · **97**
+- [UI Designer](https://haszno.com/hu/allasok/kulso/602998) – Budapest · **95**
 - [Senior Resource Manager / Traffic Manager](https://haszno.com/hu/allasok/kulso/602997) – Budapest, Skopje, Zagreb · **84**
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/602996) – Budapest · **86**
 - [Senior Media Planner](https://haszno.com/hu/allasok/kulso/602995) – Budapest · **88**
@@ -1484,9 +1480,9 @@ Haszno Score: **73**/100
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Növényvédőszer értékelési referens](https://haszno.com/hu/allasok/kulso/589053) – Budapest · **83**
+- [Növényvédőszer értékelési referens](https://haszno.com/hu/allasok/kulso/589053) – Budapest · **81**
 
 ## Elevenpark Kft. (2)
 
@@ -2274,7 +2270,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Szállodai rendezvény értékesítő – Hotel Tiliana \*\*\*\* (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/750256) – Budapest · **78** · 🆕
+- [Szállodai rendezvény értékesítő – Hotel Tiliana \*\*\*\* (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/750256) – Budapest · **78**
 
 ## Hotel Garam Kft. (1)
 
@@ -3141,11 +3137,11 @@ Haszno Score: **73**/100
 
 ## Mav Szolgáltató Központ Zrt. (8)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [IT technikus (üzemeltetés)](https://haszno.com/hu/allasok/kulso/741001) – Budapest · **85** · 🆕
+- [IT technikus (üzemeltetés)](https://haszno.com/hu/allasok/kulso/741001) – Budapest · **85**
 - [Környezetvédelmi szakértő](https://haszno.com/hu/allasok/kulso/629747) – Budapest · **80**
-- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/601345) – Budapest · **80**
+- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/601345) – Budapest · **78**
 - [Jegykiadó automata üzemeltető technikus](https://haszno.com/hu/allasok/kulso/589084) – Budapest · **85**
 - [IT HD technikus](https://haszno.com/hu/allasok/kulso/516037) – Budapest · **83**
 - [IT Szakértő](https://haszno.com/hu/allasok/kulso/366754) – Budapest · **80**
@@ -3218,7 +3214,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **71**/100
 
-- [Receptionist - Night Shift (f/m/d)](https://haszno.com/hu/allasok/kulso/750257) – Budapest · **70** · 🆕
+- [Receptionist - Night Shift (f/m/d)](https://haszno.com/hu/allasok/kulso/750257) – Budapest · **70**
 - [Receptionist - Night Shift (f/m/d)](https://haszno.com/hu/allasok/kulso/575355) – Budapest · remote · **72**
 
 ## Melinda Steel Kft. (1)
@@ -3567,11 +3563,11 @@ Haszno Score: **72**/100
 
 ## Nemzeti Media és Hirkozlesi Hatosag (4)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Kommunikációs fókuszú projektmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/741039) – Budapest · **83** · 🆕
-- [Nemzetközi hírközlés szabályozási szakértő](https://haszno.com/hu/allasok/kulso/589089) – Budapest · **83**
-- [Nemzetközi médiaszabályozási szakértő](https://haszno.com/hu/allasok/kulso/589088) – Budapest · **83**
+- [Nemzetközi hírközlés szabályozási szakértő](https://haszno.com/hu/allasok/kulso/589089) – Budapest · **81**
+- [Nemzetközi médiaszabályozási szakértő](https://haszno.com/hu/allasok/kulso/589088) – Budapest · **81**
 - [Szövegíró munkatárs](https://haszno.com/hu/allasok/kulso/459055) – Budapest · **81**
 
 ## Nemzeti Vizmuvek Zrt. (2)
@@ -4246,9 +4242,9 @@ Haszno Score: **73**/100
 
 ## Semmelweis Egyetem Biztonsagtechnikai Igazgatosag (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Környezetvédelmi szakértő](https://haszno.com/hu/allasok/kulso/589056) – Budapest · **73**
+- [Környezetvédelmi szakértő](https://haszno.com/hu/allasok/kulso/589056) – Budapest · **71**
 
 ## Semmelweis Egyetem Neurologiai Klinika (1)
 
@@ -5197,7 +5193,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Gyógyszeripari Analitikus](https://haszno.com/hu/allasok/kulso/741100) – Budapest · **78** · 🆕
+- [Gyógyszeripari Analitikus](https://haszno.com/hu/allasok/kulso/741100) – Budapest · **78**
 
 ## Xerox (1)
 

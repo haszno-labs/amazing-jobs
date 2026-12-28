@@ -42,9 +42,9 @@ Haszno Score: **68**/100
 
 ## Contour Software (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655969) – Islamabad, Islāmābād, Pakistan · **76**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655969) – Islamabad, Islāmābād, Pakistan · **71**
 - [Software Developer](https://haszno.com/hu/allasok/kulso/641751) – Lahore, Punjab, Pakistan · **67**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/634240) – Karāchi, Sindh, Pakistan · **78**
 

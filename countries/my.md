@@ -1,12 +1,8 @@
 # Malaysia – Malajzia
 
-20 open jobs · 16 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+20 open jobs · 16 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Export Account Manager (APAC)](https://haszno.com/hu/allasok/kulso/738323) – Elfab Limited – Malaysia · **78** · 🆕
 
 ## Akamai Technologies (2)
 
@@ -38,7 +34,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Export Account Manager (APAC)](https://haszno.com/hu/allasok/kulso/738323) – Malaysia · **78** · 🆕
+- [Export Account Manager (APAC)](https://haszno.com/hu/allasok/kulso/738323) – Malaysia · **78**
 
 ## Neat (1)
 

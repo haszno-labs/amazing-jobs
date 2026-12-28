@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-388 open jobs · 231 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+385 open jobs · 231 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1496,14 +1496,11 @@ Haszno Score: **78**/100
 
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/248627) – Kornye · **78**
 
-## VÖRÖSKŐ Kft. (4)
+## VÖRÖSKŐ Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **83**/100
 
 - [HITELÜGYINTÉZŐ-PÉNZTÁROS (KECSKEMÉT)](https://haszno.com/hu/allasok/kulso/524251) – Kecskemét · **83**
-- [Hitelügyintéző-pénztáros ( Soroksár)](https://haszno.com/hu/allasok/kulso/502988) – Hungary · **75**
-- [Hitelügyintéző-pénztáros ( World Mall)](https://haszno.com/hu/allasok/kulso/502987) – Hungary · **67**
-- [HITELÜGYINTÉZŐ-PÉNZTÁROS (PEST MEGYE)](https://haszno.com/hu/allasok/kulso/502986) – Pest · **67**
 
 ## wherewework Jobs (3)
 

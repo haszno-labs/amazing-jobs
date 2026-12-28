@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 303 new in 24 h
+9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 287 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1768,7 +1768,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Temporary Reporter-Researcher](https://haszno.com/hu/allasok/kulso/738324) – United States · **70** · 🆕
+- [Temporary Reporter-Researcher](https://haszno.com/hu/allasok/kulso/738324) – United States · **70**
 
 ## The Ohio State University (2)
 
@@ -2171,7 +2171,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **71**/100
 
-- [Live Chat Representative](https://haszno.com/hu/allasok/kulso/738326) – United States · **73** · 🆕
+- [Live Chat Representative](https://haszno.com/hu/allasok/kulso/738326) – United States · **73**
 - [Administrative Support Specialist](https://haszno.com/hu/allasok/kulso/602832) – United States · **68**
 
 ## Titans of Pool Plumbing LLC (1)
@@ -4596,7 +4596,7 @@ Haszno Score: **70**/100
 
 ## Walmart - Internal (20)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [(USA) Distinguished, Data Scientist](https://haszno.com/hu/allasok/kulso/747722) – United States · **77** · 🆕
 - [(USA) Principal, Data Scientist](https://haszno.com/hu/allasok/kulso/747712) – United States · **77** · 🆕
@@ -4610,8 +4610,8 @@ Haszno Score: **73**/100
 - [(USA) Principal, Product Manager - Trip Experience and DSP](https://haszno.com/hu/allasok/kulso/582890) – United States · **70**
 - [Manager, Data Analytics](https://haszno.com/hu/allasok/kulso/582886) – United States · **70**
 - [(USA) Principal, Data Architect](https://haszno.com/hu/allasok/kulso/582845) – United States · **70**
-- [(USA) Senior, Data Engineer](https://haszno.com/hu/allasok/kulso/582827) – United States · **72**
-- [Senior Director, Finance](https://haszno.com/hu/allasok/kulso/582823) – United States · **72**
+- [(USA) Senior, Data Engineer](https://haszno.com/hu/allasok/kulso/582827) – United States · **70**
+- [Senior Director, Finance](https://haszno.com/hu/allasok/kulso/582823) – United States · **70**
 - [(USA) Senior Manager, Business Strategy (Spark Earnings Excellence – Global Stra](https://haszno.com/hu/allasok/kulso/551516) – United States · **70**
 - [(USA) Senior Manager, Tax](https://haszno.com/hu/allasok/kulso/551495) – United States · **70**
 - [Manager, Advanced Analytics, Gaming &amp; Toys](https://haszno.com/hu/allasok/kulso/538005) – United States · **70**

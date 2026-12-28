@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-374 open jobs · 219 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
+374 open jobs · 219 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Staff Platform Engineer - EU](https://haszno.com/hu/allasok/kulso/747378) – Ashby – Budapest · remote · **78** · 🆕
 - [BIM/CAD Developer](https://haszno.com/hu/allasok/kulso/750153) – Innovative Software Solutions Kft. – Dunakeszi · **81** · 🆕
@@ -13,8 +13,6 @@
 - [Full-stack software fejlesztő](https://haszno.com/hu/allasok/kulso/750162) – Bonto Kft. – Szeged · **78** · 🆕
 - [DevOps &amp; Cloud Engineer](https://haszno.com/hu/allasok/kulso/740995) – Shiwaforce Com Zrt. – Budapest · **81** · 🆕
 - [IT rendszergazda](https://haszno.com/hu/allasok/kulso/740998) – Interfa Butoripari Kft. – Szany · **83** · 🆕
-- [Junior SAP Projekt Támogató – Termelés &amp; Logisztika](https://haszno.com/hu/allasok/kulso/741000) – Magnum Icc Hungary Supply Kft. – Veszprém · **78** · 🆕
-- [IT technikus (üzemeltetés)](https://haszno.com/hu/allasok/kulso/741001) – Mav Szolgáltató Központ Zrt. – Budapest · **85** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -479,9 +477,9 @@ Haszno Score: **93**/100
 
 ## Excis Compliance Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Helyszíni IT támogató mérnök](https://haszno.com/hu/allasok/kulso/442360) – Jászfényszaru · **78**
+- [Helyszíni IT támogató mérnök](https://haszno.com/hu/allasok/kulso/442360) – Jászfényszaru · **75**
 
 ## EY (1)
 
@@ -809,7 +807,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Junior SAP Projekt Támogató – Termelés &amp; Logisztika](https://haszno.com/hu/allasok/kulso/741000) – Veszprém · **78** · 🆕
+- [Junior SAP Projekt Támogató – Termelés &amp; Logisztika](https://haszno.com/hu/allasok/kulso/741000) – Veszprém · **78**
 
 ## Magyar Testnevelesi és Sporttudomanyi Egyetem (1)
 
@@ -847,7 +845,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **81**/100
 
-- [IT technikus (üzemeltetés)](https://haszno.com/hu/allasok/kulso/741001) – Budapest · **85** · 🆕
+- [IT technikus (üzemeltetés)](https://haszno.com/hu/allasok/kulso/741001) – Budapest · **85**
 - [IT HD technikus](https://haszno.com/hu/allasok/kulso/516037) – Budapest · **83**
 - [SAP fejlesztő](https://haszno.com/hu/allasok/kulso/515900) – Hungary · **75**
 - [IT Szakértő](https://haszno.com/hu/allasok/kulso/366754) – Budapest · **80**

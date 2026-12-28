@@ -6,6 +6,25 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4** · [5](companies-5.md)
 
+## Sanatórium Dr.Guhra n.o. Tatranská Polianka (2)
+
+Haszno Score: **68**/100
+
+- [Kuchár/ Kuchárka](https://haszno.com/hu/allasok/kulso/575116) – Tatranská Polianka, Vysoké Tatry · **67**
+- [Čašník / čašníčka](https://haszno.com/hu/allasok/kulso/575113) – Tatranská Polianka, Vysoké Tatry · **69**
+
+## Sanatórium Helios Košice, s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Zdravotná sestra v súkromnom zdravotníckom zariadení](https://haszno.com/hu/allasok/kulso/585625) – Krivá 23, Košice · **66**
+
+## SANDOZ d.d. - organizačná zložka (1)
+
+Haszno Score: **56**/100
+
+- [Medicínsky reprezentant / Medicínska reprezentantka](https://haszno.com/hu/allasok/kulso/585420) – Slovakia · **56**
+
 ## Saneca Pharmaceuticals a. s. (4)
 
 Haszno Score: **66**/100
@@ -468,12 +487,12 @@ Haszno Score: **65**/100
 
 ## Siemens (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Žilina · remote · **80** · 🆕
 - [Technický špecialista/tka - mechanik/čka](https://haszno.com/hu/allasok/kulso/752010) – Bratislava · **76**
 - [Pomocný pracovník v servise lokomotív (ž/m)](https://haszno.com/hu/allasok/kulso/752007) – Bratislava · **76**
-- [Servisný technik/technička a programátor/ka PLC systémov v oblasti HVAC aplikácií](https://haszno.com/hu/allasok/kulso/655961) – Bratislava · **76**
+- [Servisný technik/technička a programátor/ka PLC systémov v oblasti HVAC aplikácií](https://haszno.com/hu/allasok/kulso/655961) – Bratislava · **71**
 
 ## Siemens Healthcare s. r. o. (7)
 
@@ -1359,13 +1378,13 @@ Haszno Score: **79**/100
 
 ## SLOVNAFT, a.s. (20)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – Bratislava · **78**
-- [Mechanik strojov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/655960) – Bratislava · **78**
-- [Mechanik/-čka analyzačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655959) – Bratislava · **78**
-- [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **78**
-- [Mechanik/Mechanička elektrických zariadení](https://haszno.com/hu/allasok/kulso/655953) – Bratislava · **78**
+- [Mechanik strojov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/655960) – Bratislava · **73**
+- [Mechanik/-čka analyzačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655959) – Bratislava · **73**
+- [Mechanik/Mechanička automatizačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655955) – Bratislava · **73**
+- [Mechanik/Mechanička elektrických zariadení](https://haszno.com/hu/allasok/kulso/655953) – Bratislava · **73**
 - [Kontrolór/Kontrolórka výkonov údržbárskych prác](https://haszno.com/hu/allasok/kulso/633539) – Bratislava · **74**
 - [Projektový manažér / Projektová manažérka odstávok technologických zariadení pre spoločnosť SMaO](https://haszno.com/hu/allasok/kulso/616062) – Bratislava · **74**
 - [Senior geológ/ Senior geologička](https://haszno.com/hu/allasok/kulso/616056) – Bratislava · **74**

@@ -1,15 +1,14 @@
 # IT · Slovakia – Szlovákia
 
-528 open jobs · 240 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+529 open jobs · 241 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
 - [Senior Data Engineer (Python \| SQL \| Azure Databricks)](https://haszno.com/hu/allasok/kulso/753868) – UNIQA 4WARD, organizačná zložka – Bratislava · **71** · 🆕
 - [Medior System Engineer – SCCM / MECM](https://haszno.com/hu/allasok/kulso/753867) – NATEK SLOVAKIA, s.r.o. – Košice · **86** · 🆕
-- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **76** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -328,7 +327,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **76**/100
 
-- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **76** · 🆕
+- [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **76**
 
 ## ČSOB Finančná skupina (9)
 
@@ -426,6 +425,12 @@ Haszno Score: **73**/100
 - [React Front-end developer/ka - KE alebo BA](https://haszno.com/hu/allasok/kulso/575051) – Bratislava · **73**
 - [IT Service Management platform administrátor/ka - KE alebo BA](https://haszno.com/hu/allasok/kulso/556828) – Košice · **76**
 
+## DP World (1)
+
+Haszno Score: **82**/100
+
+- [WMS Super User - East (f/m)](https://haszno.com/hu/allasok/kulso/755360) – Nitra · **82**
+
 ## DRB Dongil Rubber Belt Slovakia, s.r.o. (1)
 
 Haszno Score: **81**/100
@@ -464,9 +469,9 @@ Haszno Score: **73**/100
 
 ## Energotel,a.s. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Bratislava · **76**
+- [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Bratislava · **74**
 - [IT Operations Manager / Manažér/ka prevádzky IT systémov (m/ž)](https://haszno.com/hu/allasok/kulso/565881) – Miletičova, Bratislava · **80**
 - [Project Manager – IT &amp; Telco / Projektový manažér/ka (m/ž)](https://haszno.com/hu/allasok/kulso/565791) – Miletičova 7, Bratislava · **84**
 

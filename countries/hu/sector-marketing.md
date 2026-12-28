@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-170 open jobs · 109 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+169 open jobs · 108 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -125,12 +125,6 @@ Haszno Score: **76**/100
 
 - [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **76**
 
-## Clario (1)
-
-Haszno Score: **69**/100
-
-- [Imaging Research Associate I](https://haszno.com/hu/allasok/kulso/103598) – Hungary · remote · **69**
-
 ## Coca Cola Hbc Magyarország Kft. (2)
 
 Haszno Score: **75**/100
@@ -154,7 +148,7 @@ Haszno Score: **85**/100
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/657112) – Budapest · **80**
 - [UX Designer (mid-level)](https://haszno.com/hu/allasok/kulso/603000) – Zagreb, Budapest, Split · **86**
 - [UI Designer](https://haszno.com/hu/allasok/kulso/602999) – Budapest · **88**
-- [UI Designer](https://haszno.com/hu/allasok/kulso/602998) – Budapest · **97**
+- [UI Designer](https://haszno.com/hu/allasok/kulso/602998) – Budapest · **95**
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/602996) – Budapest · **86**
 - [Senior CRM Consultant](https://haszno.com/hu/allasok/kulso/602993) – Budapest · **86**
 - [PPC (Paid Social) Specialist](https://haszno.com/hu/allasok/kulso/602989) – Budapest · **88**

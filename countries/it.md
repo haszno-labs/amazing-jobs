@@ -5770,12 +5770,12 @@ Haszno Score: **67**/100
 
 ## Mindrift (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738420) – Italy · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738351) – Italy · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707410) – Italy · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582822) – Italy · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582822) – Italy · **70**
 
 ## MisterTemp' Agenzia per il Lavoro HQ (12)
 

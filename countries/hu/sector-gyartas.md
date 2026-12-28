@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-285 open jobs · 175 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+285 open jobs · 175 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/753153) – Egis Pharmaceuticals PLC – Budapest · **90** · 🆕
 - [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Menton Jobs Kft. – Veszprém · **88** · 🆕
@@ -17,7 +17,6 @@
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/740930) – Schaeffler – Szombathely · **82** · 🆕
 - [LNG ship operator](https://haszno.com/hu/allasok/kulso/741114) – Mvm Onenergy Zrt. – Hungary · **70** · 🆕
 - [Elektromos operátor](https://haszno.com/hu/allasok/kulso/741121) – Kuka Hungaria Kft. – Fuzesgyarmat · **85** · 🆕
-- [Junior Műszakvezető - Inárcs](https://haszno.com/hu/allasok/kulso/750254) – Kfc – Inarcs · **77** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -568,7 +567,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **74**/100
 
-- [Junior Műszakvezető - Inárcs](https://haszno.com/hu/allasok/kulso/750254) – Inarcs · **77** · 🆕
+- [Junior Műszakvezető - Inárcs](https://haszno.com/hu/allasok/kulso/750254) – Inarcs · **77**
 - [Műszakvezető - Bag](https://haszno.com/hu/allasok/kulso/572105) – Bag · **70**
 
 ## Komandor Lux Kereskedelmi és Szolgáltató Kft. (2)
@@ -1175,6 +1174,6 @@ Haszno Score: **79**/100
 
 ## Ziehl Abegg Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/442409) – Marcali · **78**
+- [Folyamatmérnök](https://haszno.com/hu/allasok/kulso/442409) – Marcali · **75**

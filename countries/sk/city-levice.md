@@ -155,9 +155,9 @@ Haszno Score: **72**/100
 
 ## Kanadevia Inova (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **80**
+- [Commissioning Engineer](https://haszno.com/hu/allasok/kulso/655957) – Levice · **75**
 
 ## Kanadevia Inova Slovensko s.r.o. (14)
 

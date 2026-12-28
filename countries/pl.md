@@ -1,11 +1,12 @@
 # Poland – Lengyelország
 
-669 open jobs · 92 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
+670 open jobs · 93 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Senior AI Software Developer (Python &amp; Cloud) (All Genders)](https://haszno.com/hu/allasok/kulso/755383) – Schaeffler – Wrocław, Dolnośląskie, Poland · remote · **84** · 🆕
 - [Senior BI Analyst](https://haszno.com/hu/allasok/kulso/752265) – Consilio LLC – Poland · **85** · 🆕
 - [Senior Python Developer](https://haszno.com/hu/allasok/kulso/752400) – CompatibL – Poland · **70** · 🆕
 - [INSURANCE - Project Manager/Business Analyst (Mid / Senior) – German Speaking](https://haszno.com/hu/allasok/kulso/747667) – Spyrosoft Ltd – Poland · **85** · 🆕
@@ -188,9 +189,9 @@ Haszno Score: **77**/100
 
 ## Codest Ltd. Company No. 12590542, VAT number\: GB363431020 (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Java Developer](https://haszno.com/hu/allasok/kulso/582824) – Poland · **73**
+- [Senior Java Developer](https://haszno.com/hu/allasok/kulso/582824) – Poland · **71**
 
 ## CommIT (1)
 
@@ -301,10 +302,10 @@ Haszno Score: **77**/100
 
 ## Fusion Consulting (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631260) – Poland · **72**
-- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582818) – Poland · **72**
+- [Senior IT Project Manager - Commercial Transformation &amp; eCommerce (ERP Order-to-](https://haszno.com/hu/allasok/kulso/582818) – Poland · **70**
 
 ## GitLab (4)
 
@@ -917,6 +918,12 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)](https://haszno.com/hu/allasok/kulso/491712) – Poland · remote · **71**
+
+## Schaeffler (1)
+
+Haszno Score: **84**/100
+
+- [Senior AI Software Developer (Python &amp; Cloud) (All Genders)](https://haszno.com/hu/allasok/kulso/755383) – Wrocław, Dolnośląskie, Poland · remote · **84** · 🆕
 
 ## Seeking Alpha (1)
 

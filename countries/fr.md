@@ -1,6 +1,6 @@
 # France – Franciaország
 
-708 open jobs · 88 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+709 open jobs · 89 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -106,6 +106,12 @@ Haszno Score: **58**/100
 Haszno Score: **73**/100
 
 - [Prijmeme tesárov do Francúzska](https://haszno.com/hu/allasok/kulso/641140) – Francúzsko · **73**
+
+## Bain &amp; Company (1)
+
+Haszno Score: **78**/100
+
+- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/755377) – Paris, Île-de-France, France · **78**
 
 ## BioCatch (1)
 

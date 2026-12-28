@@ -1,6 +1,6 @@
 # Szombathely · Hungary – Magyarország
 
-25 open jobs · 17 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+25 open jobs · 17 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -114,6 +114,6 @@ Haszno Score: **70**/100
 
 ## X Metal Sheet Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Ügyfélkapcsolati és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/442451) – Szombathely · **78**
+- [Ügyfélkapcsolati és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/442451) – Szombathely · **75**

@@ -1,17 +1,16 @@
 # Košice · Slovakia – Szlovákia
 
-521 open jobs · 251 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+522 open jobs · 251 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Kuchár-ka](https://haszno.com/hu/allasok/kulso/753897) – Andiamo Taverna, s.r.o. – Námestie osloboditeľov, Košice · **78** · 🆕
 - [Čašník](https://haszno.com/hu/allasok/kulso/753872) – Andiamo Taverna, s.r.o. – Námestie osloboditeľov, Košice · **80** · 🆕
 - [Medior System Engineer – SCCM / MECM](https://haszno.com/hu/allasok/kulso/753867) – NATEK SLOVAKIA, s.r.o. – Košice · **86** · 🆕
 - [Brigáda pre študentov /tky VŠ s maďarským jazykom](https://haszno.com/hu/allasok/kulso/753859) – Deutsche Telekom Services Europe Slovakia s.r.o. – Košice · **77** · 🆕
 - [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/752482) – NATEK SLOVAKIA, s.r.o. – Košice · **86** · 🆕
-- [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Canonical – Košice · remote · **81** · 🆕
 
 ## + AN CARGO s.r.o. (1)
 
@@ -46,9 +45,9 @@ Haszno Score: **56**/100
 
 ## ABB (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Servisný technik](https://haszno.com/hu/allasok/kulso/655952) – Košice · **84**
+- [Servisný technik](https://haszno.com/hu/allasok/kulso/655952) – Košice · **79**
 
 ## AdNa, s.r.o. (1)
 
@@ -259,7 +258,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **81**/100
 
-- [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Košice · remote · **81** · 🆕
+- [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Košice · remote · **81**
 
 ## capco (1)
 
@@ -395,10 +394,11 @@ Haszno Score: **73**/100
 - [Zástupca/kyňa šéfkuchára vo firemnej reštaurácii v NIPPON STEEL, Košice – férové podmienky a voľné víkendy!](https://haszno.com/hu/allasok/kulso/576724) – Košice · **73**
 - [Pridajte sa k nám ako kuchár/kuchárka do firemnej reštaurácie NIPPON STEEL, Košice – stabilná práca a víkendy voľné!](https://haszno.com/hu/allasok/kulso/576722) – Košice · **73**
 
-## Deloitte (1)
+## Deloitte (2)
 
 Haszno Score: **80**/100
 
+- [(Junior) SAP HCM Payroll Consultant – Slovakia](https://haszno.com/hu/allasok/kulso/755356) – Košice · **80**
 - [Korean Business Development Manager (Korean Senior Coordinator)](https://haszno.com/hu/allasok/kulso/658722) – Košice · **80**
 
 ## DENTAL CLINIC GOLD s.r.o. (1)

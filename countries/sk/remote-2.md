@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,312 open jobs · 1,231 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+3,302 open jobs · 1,228 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -340,12 +340,6 @@ Haszno Score: **67**/100
 
 - [Private Credit Analyst](https://haszno.com/hu/allasok/kulso/1637) – remote · **67**
 
-## Wingtra (1)
-
-Haszno Score: **64**/100
-
-- [Regional Sales Manager Eastern Europe](https://haszno.com/hu/allasok/kulso/103605) – remote · **64**
-
 ## Wintermeyer Ventures (1)
 
 Haszno Score: **69**/100
@@ -565,11 +559,11 @@ Haszno Score: **63**/100
 
 ## Yopeso (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [SAP Finance Consultant – General Ledger &amp; Process Automation \| Germany](https://haszno.com/hu/allasok/kulso/671172) – remote · **78**
 - [SAP Finance Consultant – General Ledger &amp; Process Automation](https://haszno.com/hu/allasok/kulso/667708) – remote · **78**
-- [Senior SAP Finance Consultant](https://haszno.com/hu/allasok/kulso/295371) – remote · **73**
+- [Senior SAP Finance Consultant](https://haszno.com/hu/allasok/kulso/295371) – remote · **68**
 
 ## Your Personal AI (3)
 

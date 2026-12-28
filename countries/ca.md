@@ -1426,9 +1426,9 @@ Haszno Score: **75**/100
 
 ## Sunlife (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655972) – Toronto, Ontario, Canada · **69**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655972) – Toronto, Ontario, Canada · **64**
 
 ## Syneos Health India Private Limited (1)
 

@@ -6,6 +6,12 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · **3** · [4](companies-4.md) · [5](companies-5.md)
 
+## MAHLE Powertrain and Charging Slovakia s. r. o. (1)
+
+Haszno Score: **66**/100
+
+- [Strojárenský robotník/Strojárska robotníčka 3; Galvanizér/Galvanizérka 3](https://haszno.com/hu/allasok/kulso/585172) – MAHLE Engine Components Slovakia s.r.o., Nábrežie Oravy, Mokraď, Dolný Kubín · **66**
+
 ## MAHLE Thermal and Fluid Systems Senica s. r. o. (11)
 
 Haszno Score: **75**/100
@@ -2253,6 +2259,12 @@ Haszno Score: **79**/100
 - [Hľadáme retrakára/ku do Muziker skladu v Lozorne - priemerný zárobok až do 1 700 €](https://haszno.com/hu/allasok/kulso/582224) – Lozorno · **79**
 - [Stáž v marketingu\: produkcia (Media Room)](https://haszno.com/hu/allasok/kulso/567243) – Drieňová, Bratislava · **79**
 - [Senior Graphic Designer](https://haszno.com/hu/allasok/kulso/555605) – Drieňová, Bratislava · **79**
+
+## Mühlbauer Group (1)
+
+Haszno Score: **75**/100
+
+- [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Nitra Region · **75** · 🆕
 
 ## MWS Casting s.r.o. (1)
 
@@ -6705,22 +6717,3 @@ Haszno Score: **79**/100
 - [Area sales manažér/ka nábytku - západ, fix + provízia z predaja](https://haszno.com/hu/allasok/kulso/576572) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **79**
 - [Area sales manažér/ka nábytku - stred, fix + provízia z predaja](https://haszno.com/hu/allasok/kulso/576476) – Banskobystrický kraj, Žilinský kraj, Trenčiansky kraj · **79**
 - [Area sales manažér/ka nábytku - východ, fix + provízia z predaja](https://haszno.com/hu/allasok/kulso/576475) – Prešovský kraj, Košický kraj · **79**
-
-## Sanatórium Dr.Guhra n.o. Tatranská Polianka (2)
-
-Haszno Score: **68**/100
-
-- [Kuchár/ Kuchárka](https://haszno.com/hu/allasok/kulso/575116) – Tatranská Polianka, Vysoké Tatry · **67**
-- [Čašník / čašníčka](https://haszno.com/hu/allasok/kulso/575113) – Tatranská Polianka, Vysoké Tatry · **69**
-
-## Sanatórium Helios Košice, s. r. o. (1)
-
-Haszno Score: **66**/100
-
-- [Zdravotná sestra v súkromnom zdravotníckom zariadení](https://haszno.com/hu/allasok/kulso/585625) – Krivá 23, Košice · **66**
-
-## SANDOZ d.d. - organizačná zložka (1)
-
-Haszno Score: **56**/100
-
-- [Medicínsky reprezentant / Medicínska reprezentantka](https://haszno.com/hu/allasok/kulso/585420) – Slovakia · **56**

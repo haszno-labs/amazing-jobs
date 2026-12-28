@@ -13,9 +13,9 @@ Haszno Score: **81**/100
 
 ## ABB (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Servisný technik](https://haszno.com/hu/allasok/kulso/655952) – Košice · **84**
+- [Servisný technik](https://haszno.com/hu/allasok/kulso/655952) – Košice · **79**
 
 ## ABB Robotics Slovakia s. r. o. (1)
 

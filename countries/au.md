@@ -357,10 +357,10 @@ Haszno Score: **68**/100
 
 ## St Trinity \| Liviti (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Senior Partnerships Manager, Media &amp; Brand Partnerships \| Wonder Group](https://haszno.com/hu/allasok/kulso/602805) – Australia · **68**
-- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – Australia · **68**
+- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/582816) – Australia · **66**
 
 ## StackAdapt (2)
 

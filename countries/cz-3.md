@@ -1,16 +1,10 @@
 # Czechia – Csehország
 
-7,621 open jobs · 4,448 companies · Haszno Score 68/100 · 🆕 6 new in 24 h
+7,622 open jobs · 4,449 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## REAL EXPERT BAUSERVIS s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Stavební údržbář/údržbářka budov a inženýrských děl](https://haszno.com/hu/allasok/kulso/558528) – Ostrava · **67**
 
 ## Reas.cz (1)
 
@@ -7021,7 +7015,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **69**/100
 
-- [Senior Full-stack Developer (TypeScript/Node.JS) - Webcams](https://haszno.com/hu/allasok/kulso/736487) – Praha · **69** · 🆕
+- [Senior Full-stack Developer (TypeScript/Node.JS) - Webcams](https://haszno.com/hu/allasok/kulso/736487) – Praha · **69**
 
 ## Wine BENONE s.r.o. (9)
 

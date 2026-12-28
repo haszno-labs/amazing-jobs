@@ -1,8 +1,12 @@
 # Legal – Jog · Slovakia – Szlovákia
 
-29 open jobs · 24 companies · Haszno Score 70/100
+30 open jobs · 25 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Canonical – Bratislava · remote · **79** · 🆕
 
 ## ALEX PETERSON s.r.o. (1)
 
@@ -40,6 +44,12 @@ Haszno Score: **72**/100
 
 - [(Senior) Regulatory Compliance Officer](https://haszno.com/hu/allasok/kulso/582391) – Pribinova 4, Bratislava · **70**
 - [(Senior) Legal Counsel](https://haszno.com/hu/allasok/kulso/574794) – Bottova, Bratislava · **73**
+
+## Canonical (1)
+
+Haszno Score: **79**/100
+
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Bratislava · remote · **79** · 🆕
 
 ## Deloitte (2)
 

@@ -1,17 +1,10 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,569 open jobs · 2,111 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
+4,569 open jobs · 2,111 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
-
-## Mediaprint - Kapa Pressegrosso, a.s. (2)
-
-Haszno Score: **72**/100
-
-- [Skladový robotník/robotníčka v remitende](https://haszno.com/hu/allasok/kulso/596068) – Stará Vajnorská 9, Bratislava · **66**
-- [Skladový robotník/robotníčka - Depo](https://haszno.com/hu/allasok/kulso/566187) – Bratislava · **78**
 
 ## MEDICAL GLASS, a.s. (3)
 
@@ -3914,12 +3907,12 @@ Haszno Score: **81**/100
 
 ## SLOVNAFT, a.s. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
 - [Materiálový plánovač/ plánovačka – strojná špecializácia](https://haszno.com/hu/allasok/kulso/658724) – Bratislava · **78**
-- [Mechanik strojov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/655960) – Bratislava · **78**
-- [Mechanik/-čka analyzačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655959) – Bratislava · **78**
-- [Mechanik/Mechanička elektrických zariadení](https://haszno.com/hu/allasok/kulso/655953) – Bratislava · **78**
+- [Mechanik strojov a zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/655960) – Bratislava · **73**
+- [Mechanik/-čka analyzačných zariadení pre údržbu Rafinérie](https://haszno.com/hu/allasok/kulso/655959) – Bratislava · **73**
+- [Mechanik/Mechanička elektrických zariadení](https://haszno.com/hu/allasok/kulso/655953) – Bratislava · **73**
 
 ## SLOVNORMAL, s.r.o. (1)
 

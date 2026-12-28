@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 303 new in 24 h
+9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 287 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4356,7 +4356,7 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Account Director](https://haszno.com/hu/allasok/kulso/742045) – United States · remote · **76**
-- [Account Manager](https://haszno.com/hu/allasok/kulso/742034) – United States · remote · **78** · 🆕
+- [Account Manager](https://haszno.com/hu/allasok/kulso/742034) – United States · remote · **78**
 
 ## ORGANIC SOLUTIONS FARMS INC (1)
 
@@ -7462,7 +7462,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Account Coordinator (Digital Marketing)](https://haszno.com/hu/allasok/kulso/738329) – United States · **73** · 🆕
+- [Account Coordinator (Digital Marketing)](https://haszno.com/hu/allasok/kulso/738329) – United States · **73**
 - [Law Firm Digital Strategist](https://haszno.com/hu/allasok/kulso/707411) – United States · **73**
 
 ## Rapaport (1)

@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,431 open jobs · 915 companies · Haszno Score 75/100 · 🆕 146 new in 24 h
+2,431 open jobs · 915 companies · Haszno Score 75/100 · 🆕 145 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (146)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (145)
 
 - [Senior Customer Success Manager - French speaking (Remote)](https://haszno.com/hu/allasok/kulso/753764) – n8n – Germany · remote · **93** · 🆕
 - [Rechtsanwalt (m/w/d) auf selbständiger Basis u.a Versicherungsrecht / Arbeitsrec](https://haszno.com/hu/allasok/kulso/752230) – Kanzlei Dawood – Germany · **70** · 🆕
@@ -46,7 +46,7 @@
 - [Finanzbuchhalter (m/w/d) in Köln - 100% remote möglich](https://haszno.com/hu/allasok/kulso/747767) – PMPG – Germany · **73** · 🆕
 - [Lohnbuchhalter (m/w/d) in Köln - 100% remote möglich](https://haszno.com/hu/allasok/kulso/747766) – PMPG – Germany · **73** · 🆕
 - [Steuerberater (m/w/d) in Köln - 100% remote möglich](https://haszno.com/hu/allasok/kulso/747779) – PMPG – Germany · **73** · 🆕
-- … 106 more, marked 🆕 in the company list (all parts)
+- … 105 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (7)
 
@@ -2357,10 +2357,10 @@ Haszno Score: **73**/100
 
 ## finperks GmbH (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Founder's Associate Intern - Serial Founders ($100M+ Exit)](https://haszno.com/hu/allasok/kulso/592877) – Berlin · **81**
-- [Founder's Associate Intern - Serial founders ($100M+ exit)](https://haszno.com/hu/allasok/kulso/582597) – Berlin · **81**
+- [Founder's Associate Intern - Serial founders ($100M+ exit)](https://haszno.com/hu/allasok/kulso/582597) – Berlin · **79**
 
 ## Finto (2)
 
@@ -3967,9 +3967,9 @@ Haszno Score: **66**/100
 
 ## MICHAEL THIESS Management Consultants (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [Führungspersönlichkeit im Sozial- und Gesundheitswesen (m/w/d)](https://haszno.com/hu/allasok/kulso/582596) – Munich · **60**
+- [Führungspersönlichkeit im Sozial- und Gesundheitswesen (m/w/d)](https://haszno.com/hu/allasok/kulso/582596) – Munich · **58**
 
 ## Microagi (2)
 
@@ -4609,10 +4609,10 @@ Haszno Score: **74**/100
 
 ## OPUS ONE Recruitment GmbH (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Privatkundenbetreuer (m/w/d) mit Entwicklungsperspektive](https://haszno.com/hu/allasok/kulso/592925) – Munich · **75**
-- [Spezialist Wertpapier Backoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/592923) – Munich · **75**
+- [Privatkundenbetreuer (m/w/d) mit Entwicklungsperspektive](https://haszno.com/hu/allasok/kulso/592925) – Munich · **73**
+- [Spezialist Wertpapier Backoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/592923) – Munich · **73**
 
 ## Orbem (2)
 
@@ -4698,7 +4698,7 @@ Haszno Score: **68**/100
 Haszno Score: **80**/100
 
 - [Senior Director, Channel Sales DACH](https://haszno.com/hu/allasok/kulso/747683) – Germany · **80** · 🆕
-- [Regional Sales Manager, Engaged](https://haszno.com/hu/allasok/kulso/738327) – Germany · **80** · 🆕
+- [Regional Sales Manager, Engaged](https://haszno.com/hu/allasok/kulso/738327) – Germany · **80**
 
 ## PALU (1)
 
@@ -4849,9 +4849,9 @@ Haszno Score: **71**/100
 
 ## Pixida Group (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Process &amp; Solutions Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/582595) – Munich · **64**
+- [Process &amp; Solutions Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/582595) – Munich · **62**
 
 ## PL Services Slovakia, s. r. o. (3)
 
@@ -5149,9 +5149,9 @@ Haszno Score: **69**/100
 
 ## QMH Consulting GmbH (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Berater / Consultant (m/w/d) Managementsysteme &amp; IMS-Einführung (ISO)](https://haszno.com/hu/allasok/kulso/592920) – Berlin, Remote · **74**
+- [Berater / Consultant (m/w/d) Managementsysteme &amp; IMS-Einführung (ISO)](https://haszno.com/hu/allasok/kulso/592920) – Berlin, Remote · **72**
 
 ## Qonto (2)
 
@@ -5269,9 +5269,9 @@ Haszno Score: **78**/100
 
 ## REVO GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [ProjektmanagerIn Messe &amp; Eventpromotion REVO GmbH · Unit REVO/VIBE ·](https://haszno.com/hu/allasok/kulso/592921) – Cologne, Remote · **72**
+- [ProjektmanagerIn Messe &amp; Eventpromotion REVO GmbH · Unit REVO/VIBE ·](https://haszno.com/hu/allasok/kulso/592921) – Cologne, Remote · **70**
 
 ## RH Unternehmerwissen GmbH (1)
 
@@ -6494,11 +6494,11 @@ Haszno Score: **66**/100
 
 ## twomynds (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Werkstudent IT, Cloud &amp; Automatisierung (m/w/d)](https://haszno.com/hu/allasok/kulso/582628) – Cologne · **65**
 - [(Senior) People Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/582602) – Cologne · **67**
-- [(Senior) Business Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/582594) – Cologne · **69**
+- [(Senior) Business Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/582594) – Cologne · **67**
 
 ## TYTAN Technologies GmbH (3)
 

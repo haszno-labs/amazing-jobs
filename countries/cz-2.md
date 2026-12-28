@@ -1,17 +1,10 @@
 # Czechia – Csehország
 
-7,621 open jobs · 4,448 companies · Haszno Score 68/100 · 🆕 6 new in 24 h
+7,622 open jobs · 4,449 companies · Haszno Score 68/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## IDS - Inženýrské a dopravní stavby Olomouc a.s. (2)
-
-Haszno Score: **70**/100
-
-- [Svářeči](https://haszno.com/hu/allasok/kulso/561720) – Olomouc · **73**
-- [Tesaři](https://haszno.com/hu/allasok/kulso/561001) – Olomouc · **67**
 
 ## IDSC, spol. s r.o. (1)
 
@@ -9782,6 +9775,12 @@ Haszno Score: **64**/100
 
 - [OPERÁTOR/KA ODDĚLENÍ NA POBOČCE, PŘEBÍRÁNÍ A ZASÍLÁNÍ BALÍKŮ](https://haszno.com/hu/allasok/kulso/561000) – Liberec · **64**
 
+## Productboard (1)
+
+Haszno Score: **71**/100
+
+- [Staff AI Product Engineer](https://haszno.com/hu/allasok/kulso/755382) – Prague, Czech Republic · remote · **71**
+
 ## PROFI COLOR, s.r.o (1)
 
 Haszno Score: **75**/100
@@ -10390,3 +10389,9 @@ Haszno Score: **63**/100
 Haszno Score: **67**/100
 
 - [Účetní všeobecný m/ž](https://haszno.com/hu/allasok/kulso/558498) – Moravský Krumlov · **67**
+
+## REAL EXPERT BAUSERVIS s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [Stavební údržbář/údržbářka budov a inženýrských děl](https://haszno.com/hu/allasok/kulso/558528) – Ostrava · **67**

@@ -149,9 +149,9 @@ Haszno Score: **72**/100
 
 ## Illumina (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/655971) – Singapore · **68**
+- [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/655971) – Singapore · **63**
 
 ## IO Tech Solutions Limited (1)
 

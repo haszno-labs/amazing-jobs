@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-71 open jobs · 51 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+70 open jobs · 50 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -304,12 +304,6 @@ Haszno Score: **81**/100
 Haszno Score: **92**/100
 
 - [Gyakornok \| Karbantartás \| Műszaki terület](https://haszno.com/hu/allasok/kulso/635900) – Győr · **92**
-
-## Raiffeisen Bank Polska S.A. (1)
-
-Haszno Score: **76**/100
-
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - GYŐR](https://haszno.com/hu/allasok/kulso/471161) – Győr · **76**
 
 ## Teya (2)
 

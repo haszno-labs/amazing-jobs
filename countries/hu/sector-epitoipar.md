@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-293 open jobs · 202 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+292 open jobs · 201 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1311,12 +1311,6 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Karosszérialakatos](https://haszno.com/hu/allasok/kulso/740984) – Hungary · **70** · 🆕
-
-## Weinberg '93 Építő Kft. (1)
-
-Haszno Score: **67**/100
-
-- [Épületgépész projektvezető](https://haszno.com/hu/allasok/kulso/502981) – Hungary · **67**
 
 ## wherewework Jobs (4)
 

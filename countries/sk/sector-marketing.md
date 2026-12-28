@@ -1230,9 +1230,9 @@ Haszno Score: **74**/100
 
 ## INFUSE (1)
 
-Haszno Score: **36**/100
+Haszno Score: **31**/100
 
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **36**
+- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/605331) – Slovakia · remote · **31**
 
 ## Inšpektorát práce Banská Bystrica (1)
 

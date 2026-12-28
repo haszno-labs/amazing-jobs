@@ -182,10 +182,10 @@ Haszno Score: **76**/100
 
 ## Welo Global (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Japan · remote · **81**
-- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Japan · **75**
+- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/582815) – Japan · **73**
 
 ## Whistle (1)
 

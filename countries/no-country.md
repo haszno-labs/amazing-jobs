@@ -1,11 +1,12 @@
 # Country not given – Ország nincs megadva
 
-1,681 open jobs · 698 companies · Haszno Score 74/100 · 🆕 64 new in 24 h
+1,683 open jobs · 700 companies · Haszno Score 74/100 · 🆕 65 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (64)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (65)
 
+- [Principal, AI Engineer](https://haszno.com/hu/allasok/kulso/755384) – Venture Global LNG – Arlington, VA · **73** · 🆕
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/754781) – Deloitte – Nashville, TN · **78** · 🆕
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753166) – Deloitte – Costa Mesa, CA · **78** · 🆕
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753165) – Deloitte – Atlanta, GA · **78** · 🆕
@@ -45,8 +46,7 @@
 - [Executive Assistant (Business Support)](https://haszno.com/hu/allasok/kulso/747653) – Assist World – Philippines, South Africa · **75** · 🆕
 - [Senior Engineer, Solutions Engineering - Post-Sales Focus - Remote role in UK or](https://haszno.com/hu/allasok/kulso/747649) – Qualcomm – Netherlands, United Kingdom · **75** · 🆕
 - [Email Coordinator](https://haszno.com/hu/allasok/kulso/747656) – Assist World – Philippines, South Africa · **75** · 🆕
-- [Attorney - Independent Contractor - U.S Business Immigration - Remote from U.S o](https://haszno.com/hu/allasok/kulso/747659) – EY – Canada, United States · **77** · 🆕
-- … 24 more, marked 🆕 in the company list (all parts)
+- … 25 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -445,9 +445,9 @@ Haszno Score: **67**/100
 
 ## assemblean (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Finance Manager / Controller (m/w/d)](https://haszno.com/hu/allasok/kulso/592922) – Paderborn · **71**
+- [Finance Manager / Controller (m/w/d)](https://haszno.com/hu/allasok/kulso/592922) – Paderborn · **69**
 - [Head of Finance (m/w/d)](https://haszno.com/hu/allasok/kulso/582633) – Paderborn · **65**
 
 ## Assist World (3)
@@ -765,9 +765,9 @@ Haszno Score: **73**/100
 
 ## Boston Consulting Group (BCG) (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [BCG Platinion \| Senior AI Tech Architect - AI Platforms](https://haszno.com/hu/allasok/kulso/579984) – Nashville, TN · **71**
+- [BCG Platinion \| Senior AI Tech Architect - AI Platforms](https://haszno.com/hu/allasok/kulso/579984) – Nashville, TN · **69**
 
 ## BOTIMMO AG (1)
 
@@ -2917,7 +2917,7 @@ Haszno Score: **73**/100
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/582885) – Kiribati · **70**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/582853) – Panama · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582848) – Honduras · **70**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/582828) – Nicaragua · **72**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/582828) – Nicaragua · **70**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582795) – Costa Rica · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573389) – Guatemala · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/573382) – Kazakhstan · **70**
@@ -4017,9 +4017,9 @@ Haszno Score: **84**/100
 
 ## S&amp;L Connect GmbH (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Produktspezialist\: Kramer Radlader, Teleskoplader &amp; Forstwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/582598) – Sonnewalde · **77**
+- [Produktspezialist\: Kramer Radlader, Teleskoplader &amp; Forstwirtschaft (m/w/d)](https://haszno.com/hu/allasok/kulso/582598) – Sonnewalde · **75**
 - [Vorführfahrer (m/w/d)](https://haszno.com/hu/allasok/kulso/508950) – Ragow-Merz · **75**
 - [Vorführfahrer (m/w/d)](https://haszno.com/hu/allasok/kulso/508949) – Elstra · **75**
 
@@ -4248,6 +4248,12 @@ Haszno Score: **75**/100
 Haszno Score: **76**/100
 
 - [Full-Stack Software Engineer](https://haszno.com/hu/allasok/kulso/626845) – Poland, Romania, Spain · **76**
+
+## Slalom (1)
+
+Haszno Score: **75**/100
+
+- [Agentic AI Architect - Intelligence Engineering (East)](https://haszno.com/hu/allasok/kulso/755375) – Miami, FL · **75**
 
 ## Sleek (1)
 
@@ -4541,9 +4547,9 @@ Haszno Score: **79**/100
 
 ## TAUBER Unternehmensgruppe (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Projektleitung in der Kampfmittelräumung (m/w/d)](https://haszno.com/hu/allasok/kulso/582599) – Weiterstadt · **66**
+- [Projektleitung in der Kampfmittelräumung (m/w/d)](https://haszno.com/hu/allasok/kulso/582599) – Weiterstadt · **64**
 
 ## Tavily (1)
 
@@ -4936,6 +4942,12 @@ Haszno Score: **64**/100
 Haszno Score: **81**/100
 
 - [Token Engineer](https://haszno.com/hu/allasok/kulso/582495) – Remote- International · **81**
+
+## Venture Global LNG (1)
+
+Haszno Score: **73**/100
+
+- [Principal, AI Engineer](https://haszno.com/hu/allasok/kulso/755384) – Arlington, VA · **73** · 🆕
 
 ## Veolia (1)
 
