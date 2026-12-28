@@ -1,11 +1,12 @@
 # Country not given – Ország nincs megadva
 
-1,688 open jobs · 707 companies · Haszno Score 74/100 · 🆕 43 new in 24 h
+1,696 open jobs · 707 companies · Haszno Score 74/100 · 🆕 44 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (43)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
 
+- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/746858) – Deloitte – Denver, CO · **78** · 🆕
 - [AI Reimagination Engineer](https://haszno.com/hu/allasok/kulso/745507) – Micron Technology – Boise, ID · **77** · 🆕
 - [Jr AI Engineer](https://haszno.com/hu/allasok/kulso/744909) – Ancile Inc – Dallas, TX · **81** · 🆕
 - [Senior AI/ML Engineer - Agentic AI](https://haszno.com/hu/allasok/kulso/743710) – SAP – Newport Beach, CA · **80** · 🆕
@@ -45,8 +46,7 @@
 - [Bilingual Evaluator - Fully Remote \| Upto $50/hr](https://haszno.com/hu/allasok/kulso/738465) – Mercor – Singapore, United Kingdom, United States · **62** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738477) – Mindrift – Belize · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738484) – Mindrift – Dominican Republic · **77** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738497) – Mindrift – Costa Rica · **77** · 🆕
-- … 3 more, marked 🆕 in the company list (all parts)
+- … 4 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -1345,10 +1345,18 @@ Haszno Score: **72**/100
 - [Product and Solutions Specialist - AI Services Sales - Central &amp; Eastern Europe (CEE)](https://haszno.com/hu/allasok/kulso/711784) – Almaty, Kazakhstan · **78**
 - [Senior Principal Software Engineer - Agentic AI Development-IT](https://haszno.com/hu/allasok/kulso/506575) · **65**
 
-## Deloitte (74)
+## Deloitte (82)
 
 Haszno Score: **78**/100
 
+- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/746858) – Denver, CO · **78** · 🆕
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746857) – Midland, MI · **78**
+- [Cybersecurity Architecture Manager - AI Identity Lead](https://haszno.com/hu/allasok/kulso/746856) – Honolulu, HI · **76**
+- [AI Security Manager](https://haszno.com/hu/allasok/kulso/746854) – Las Vegas, NV · **78**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746852) – Grand Rapids, MI · **78**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746851) – Detroit, MI · **78**
+- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/746850) – Gilbert, AZ · **78**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746849) – San Diego, CA · **78**
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/743709) – Denver, CO · **78** · 🆕
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/743123) – Miami, FL · **78** · 🆕
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/742222) – Greater Sacramento · **78** · 🆕
@@ -3846,9 +3854,9 @@ Haszno Score: **80**/100
 - [Mobile Developer (React Native) – Argentina](https://haszno.com/hu/allasok/kulso/618402) – remote · **81**
 - [Fractional Salesforce Developer – Brazil](https://haszno.com/hu/allasok/kulso/618398) – remote · **79**
 - [QA Automation Engineer – Colombia](https://haszno.com/hu/allasok/kulso/618397) – remote · **81**
-- [Fractional Scrum Master – Colombia](https://haszno.com/hu/allasok/kulso/557574) – remote · **82**
-- [Fractional Data Engineer – Argentina](https://haszno.com/hu/allasok/kulso/557463) – remote · **82**
-- [Business Development Representative (LATAM) – Colombia](https://haszno.com/hu/allasok/kulso/557460) – remote · **82**
+- [Fractional Scrum Master – Colombia](https://haszno.com/hu/allasok/kulso/557574) – remote · **79**
+- [Fractional Data Engineer – Argentina](https://haszno.com/hu/allasok/kulso/557463) – remote · **79**
+- [Business Development Representative (LATAM) – Colombia](https://haszno.com/hu/allasok/kulso/557460) – remote · **79**
 - [Senior Java Developer – Colombia](https://haszno.com/hu/allasok/kulso/557456) – remote · **82**
 - [Fractional DevOps Engineer – Argentina](https://haszno.com/hu/allasok/kulso/557451) – remote · **82**
 - [Fractional Node.js Developer – Turkey](https://haszno.com/hu/allasok/kulso/557446) – remote · **82**

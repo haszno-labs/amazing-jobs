@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-605 open jobs · 148 companies · Haszno Score 78/100
+604 open jobs · 148 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -925,7 +925,7 @@ Haszno Score: **70**/100
 
 - [Gyorséttermi munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/641805) – Hungary · **70**
 
-## MŰISZ Iskolaszövetkezet (63)
+## MŰISZ Iskolaszövetkezet (62)
 
 Haszno Score: **84**/100
 
@@ -985,7 +985,6 @@ Haszno Score: **84**/100
 - [Recepciós](https://haszno.com/hu/allasok/kulso/357060) – Budapest X. kerület · **85**
 - [Műszaki munkatárs](https://haszno.com/hu/allasok/kulso/357059) – Dunakeszi · **85**
 - [Business Finance Analyst Intern](https://haszno.com/hu/allasok/kulso/357058) – Budapest XIII. kerület · **87**
-- [Quality Intern](https://haszno.com/hu/allasok/kulso/353874) – Budapest 13. ker. · **75**
 - [Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/353873) – Budapest 11. ker. · **83**
 - [QA Gyakornok, Aszeptikus Csoport](https://haszno.com/hu/allasok/kulso/353872) – Budapest X. kerület · **87**
 - [Office Leasing asszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/353871) – Budapest 5. ker. · **81**

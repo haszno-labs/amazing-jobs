@@ -2598,9 +2598,9 @@ Haszno Score: **59**/100
 
 ## GoDaddy (1)
 
-Haszno Score: **59**/100
+Haszno Score: **61**/100
 
-- [WordPress Advanced Support Guide](https://haszno.com/hu/allasok/kulso/560242) – Serbia · remote · **59**
+- [WordPress Advanced Support Guide](https://haszno.com/hu/allasok/kulso/560242) – Serbia · remote · **61**
 
 ## Gold drink d.o.o. (1)
 

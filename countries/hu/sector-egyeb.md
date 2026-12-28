@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-163 open jobs · 99 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+165 open jobs · 99 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Sorting and Incubation](https://haszno.com/hu/allasok/kulso/745766) – Nestlé – Bük · **80** · 🆕
 - [Spanish/Portuguese Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/738166) – EPTA GROUP – Budapest · **76** · 🆕
 - [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Agromilk Co. ltd. – Székesfehérvár · **85** · 🆕
 - [Internship Future Opportunities](https://haszno.com/hu/allasok/kulso/734135) – EPTA GROUP – Budapest · **76** · 🆕
@@ -324,10 +325,11 @@ Haszno Score: **81**/100
 
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **81**
 
-## Howmet Aerospace (1)
+## Howmet Aerospace (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **78**
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **74**
 
 ## Humán Centrum Kft. (3)
@@ -483,11 +485,12 @@ Haszno Score: **71**/100
 
 - [Originator (Renewables &amp; Flexibility Markets)](https://haszno.com/hu/allasok/kulso/610147) – Budapest · **71**
 
-## Nestlé (1)
+## Nestlé (2)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Trade Activity Specialist - NiM](https://haszno.com/hu/allasok/kulso/539275) – Hungary · **73**
+- [Sorting and Incubation](https://haszno.com/hu/allasok/kulso/745766) – Bük · **80** · 🆕
+- [Trade Activity Specialist - NiM](https://haszno.com/hu/allasok/kulso/539275) – Hungary · **75**
 
 ## Nestle Enterprises SA (1)
 

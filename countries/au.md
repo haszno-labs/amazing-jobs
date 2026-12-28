@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-104 open jobs · 63 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+102 open jobs · 62 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -13,17 +13,11 @@
 - [Clinical Research Associate](https://haszno.com/hu/allasok/kulso/737408) – Precision Medicine Group – Australia · remote · **83** · 🆕
 - [GTM Systems Architect - APAC](https://haszno.com/hu/allasok/kulso/737409) – Elevenlabs – Australia · remote · **82** · 🆕
 
-## Actian (1)
-
-Haszno Score: **69**/100
-
-- [Ontologist \[gn\] \| Actian Ontology Lab APAG](https://haszno.com/hu/allasok/kulso/476772) – Australia · remote · **69**
-
 ## ActiveCampaign (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Customer Success Manager, Fixed-Term — Parental Leave Coverage](https://haszno.com/hu/allasok/kulso/621128) – Australia · remote · **69**
+- [Customer Success Manager, Fixed-Term — Parental Leave Coverage](https://haszno.com/hu/allasok/kulso/621128) – Australia · remote · **64**
 
 ## Airlock Digital (1)
 
@@ -39,9 +33,9 @@ Haszno Score: **82**/100
 
 ## Alimentiv (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Sr. Clinical Research Associate (Australia)](https://haszno.com/hu/allasok/kulso/572974) – Australia · remote · **78**
+- [Sr. Clinical Research Associate (Australia)](https://haszno.com/hu/allasok/kulso/572974) – Australia · remote · **76**
 
 ## Anteris Technologies (1)
 
@@ -57,11 +51,11 @@ Haszno Score: **70**/100
 
 ## Armada (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Senior Customer Engineer, AI-Factory](https://haszno.com/hu/allasok/kulso/572982) – Australia · remote · **75**
-- [Strategic Account Executive, Mining](https://haszno.com/hu/allasok/kulso/572981) – Australia · remote · **75**
-- [Data Center Construction Manager](https://haszno.com/hu/allasok/kulso/572973) – Australia · remote · **77**
+- [Senior Customer Engineer, AI-Factory](https://haszno.com/hu/allasok/kulso/572982) – Australia · remote · **73**
+- [Strategic Account Executive, Mining](https://haszno.com/hu/allasok/kulso/572981) – Australia · remote · **73**
+- [Data Center Construction Manager](https://haszno.com/hu/allasok/kulso/572973) – Australia · remote · **75**
 
 ## AsiaLocalize (1)
 
@@ -101,15 +95,15 @@ Haszno Score: **77**/100
 
 ## Braze (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Account Manager, Scale](https://haszno.com/hu/allasok/kulso/572975) – Australia · remote · **68**
+- [Account Manager, Scale](https://haszno.com/hu/allasok/kulso/572975) – Australia · remote · **66**
 
 ## CAI (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – Australia · remote · **73**
+- [Director of Client Engagement](https://haszno.com/hu/allasok/kulso/670292) – Australia · remote · **76**
 
 ## Chrysos Corporation (1)
 
@@ -162,12 +156,11 @@ Haszno Score: **80**/100
 
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/665894) – Australia · remote · **80**
 
-## Elevenlabs (2)
+## Elevenlabs (1)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
 - [GTM Systems Architect - APAC](https://haszno.com/hu/allasok/kulso/737409) – Australia · remote · **82** · 🆕
-- [Public Sector Partnerships - Australia](https://haszno.com/hu/allasok/kulso/476768) – Australia · remote · **75**
 
 ## EXL (1)
 

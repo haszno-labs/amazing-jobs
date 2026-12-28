@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-27 open jobs · 25 companies · Haszno Score 71/100
+26 open jobs · 24 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,12 +83,6 @@ Haszno Score: **57**/100
 Haszno Score: **64**/100
 
 - [Forward Deployed AI Engineer](https://haszno.com/hu/allasok/kulso/567320) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **64**
-
-## EverAI (1)
-
-Haszno Score: **78**/100
-
-- [Affiliate Manager (Remote - UAE)](https://haszno.com/hu/allasok/kulso/476770) – United Arab Emirates · remote · **78**
 
 ## ExtraHop (1)
 

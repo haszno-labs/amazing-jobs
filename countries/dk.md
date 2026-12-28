@@ -1,6 +1,6 @@
 # Denmark – Dánia
 
-14 open jobs · 13 companies · Haszno Score 71/100
+13 open jobs · 12 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,9 +76,3 @@ Haszno Score: **74**/100
 Haszno Score: **75**/100
 
 - [Danish Voice Recording Participant (Native Danish Speaker)](https://haszno.com/hu/allasok/kulso/573386) – Denmark · **75**
-
-## Zip (1)
-
-Haszno Score: **75**/100
-
-- [Strategic Account Executive - Denmark](https://haszno.com/hu/allasok/kulso/438912) – Denmark · remote · **75**

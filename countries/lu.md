@@ -162,7 +162,7 @@ Haszno Score: **71**/100
 - [Stagiaire - Energy Monitoring et Performance énergétique…](https://haszno.com/hu/allasok/kulso/670662) – Luxemburg · **74**
 - [Coordinateur Maintenance Bâtiment](https://haszno.com/hu/allasok/kulso/622088) – Luxemburg · **69**
 - [Personal Data Protection Specialist](https://haszno.com/hu/allasok/kulso/610968) – Luxemburg · **74**
-- [DevOps - Network &amp; Voice](https://haszno.com/hu/allasok/kulso/557587) – Luxemburg · **67**
+- [DevOps - Network &amp; Voice](https://haszno.com/hu/allasok/kulso/557587) – Luxemburg · **64**
 - [DEEP - SOC Analyst L1](https://haszno.com/hu/allasok/kulso/545684) – Luxemburg · **72**
 - [DEEP - Consultant GRC](https://haszno.com/hu/allasok/kulso/545683) – Luxemburg · **72**
 

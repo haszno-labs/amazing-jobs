@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-281 open jobs · 194 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+281 open jobs · 194 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -204,9 +204,9 @@ Haszno Score: **70**/100
 
 ## Ceva Santé Animale (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Karbantartási Mérnök Gyakornok](https://haszno.com/hu/allasok/kulso/658078) – Budapest · **76**
+- [Karbantartási Mérnök Gyakornok](https://haszno.com/hu/allasok/kulso/658078) – Budapest · **78**
 
 ## Cj Foods Hungary Kft. (1)
 
@@ -234,9 +234,9 @@ Haszno Score: **78**/100
 
 ## Czinkoczi Team Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Segédmunkás](https://haszno.com/hu/allasok/kulso/572063) – Gyöngyös · **76**
+- [Segédmunkás](https://haszno.com/hu/allasok/kulso/572063) – Gyöngyös · **74**
 
 ## Csömör Nagyközség Önkormányzata (1)
 
@@ -1070,9 +1070,9 @@ Haszno Score: **65**/100
 
 ## Szeged Megyei Jogu Varos Polgarmesteri Hivatala (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **73**
+- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **71**
 
 ## Szegedi Vizmu Zrt. (1)
 

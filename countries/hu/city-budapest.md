@@ -1,11 +1,12 @@
 # Budapest · Hungary – Magyarország
 
-1,619 open jobs · 698 companies · Haszno Score 79/100 · 🆕 28 new in 24 h
+1,621 open jobs · 698 companies · Haszno Score 79/100 · 🆕 27 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
+- [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
 - [ISO Dokumentációs Koordinátor](https://haszno.com/hu/allasok/kulso/744890) – Hoya Vision Care – Budapest · **78** · 🆕
 - [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – DEPT® – Budapest · **82** · 🆕
 - [Polish-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/740335) – Unisys – Budapest · **85** · 🆕
@@ -32,8 +33,6 @@
 - [Controller (f/m/d)](https://haszno.com/hu/allasok/kulso/723941) – Axpo Group – Budapest · **71** · 🆕
 - [Kárrendezési koordinátor](https://haszno.com/hu/allasok/kulso/713969) – Scania Magyarország – Budapest · **80** · 🆕
 - [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – SAP – Budapest · **78** · 🆕
-- [Senior Analyst Internal Controls (F/M/X)](https://haszno.com/hu/allasok/kulso/710612) – Mondelēz International – Budapest · **84** · 🆕
-- [Felnőtt SZAKÁPOLÓ / ÁPOLÓ](https://haszno.com/hu/allasok/kulso/710611) – Mozgássérültek Budapesti Egyesülete / Budapest Association of People with Disabilities – Budapest · **85** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -867,18 +866,19 @@ Haszno Score: **75**/100
 - [Product Change Management Analyst](https://haszno.com/hu/allasok/kulso/645982) – Budapest · **78**
 - [Credit and Trade Loan Analyst](https://haszno.com/hu/allasok/kulso/641735) – Budapest · **71**
 
-## Ceva Santé Animale (8)
+## Ceva Santé Animale (9)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/745763) – Budapest · **80**
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/716751) – Budapest · **75**
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/676920) – Budapest · **75**
 - [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/676281) – Budapest · **73**
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/676280) – Budapest · **75**
-- [Karbantartási Mérnök Gyakornok](https://haszno.com/hu/allasok/kulso/658078) – Budapest · **76**
-- [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **71**
-- [Gyártási technikus (12 órás)](https://haszno.com/hu/allasok/kulso/635301) – Budapest · **78**
-- [Technikus – Vadonatúj vakcinagyártó és liofilizáló üzem](https://haszno.com/hu/allasok/kulso/576385) – Budapest · **73**
+- [Karbantartási Mérnök Gyakornok](https://haszno.com/hu/allasok/kulso/658078) – Budapest · **78**
+- [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **73**
+- [Gyártási technikus (12 órás)](https://haszno.com/hu/allasok/kulso/635301) – Budapest · **80**
+- [Technikus – Vadonatúj vakcinagyártó és liofilizáló üzem](https://haszno.com/hu/allasok/kulso/576385) – Budapest · **75**
 
 ## Cfaa Kft. (1)
 
@@ -1432,10 +1432,12 @@ Haszno Score: **77**/100
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/475776) – Budapest · **78**
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/276556) – Budapest · **75**
 
-## Egis Pharmaceuticals PLC (3)
+## Egis Pharmaceuticals PLC (5)
 
-Haszno Score: **91**/100
+Haszno Score: **92**/100
 
+- [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Budapest · **92** · 🆕
+- [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/745758) – Budapest · **92**
 - [Üzletfejlesztési gyakornok](https://haszno.com/hu/allasok/kulso/743661) – Budapest · **90**
 - [Junior törzskönyvező dokumentátor](https://haszno.com/hu/allasok/kulso/696502) – Budapest · **92**
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/659356) – Budapest · **92**
@@ -3347,7 +3349,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **84**/100
 
-- [Senior Analyst Internal Controls (F/M/X)](https://haszno.com/hu/allasok/kulso/710612) – Budapest · **84** · 🆕
+- [Senior Analyst Internal Controls (F/M/X)](https://haszno.com/hu/allasok/kulso/710612) – Budapest · **84**
 
 ## MONTANA Tudásmenedzsment Kft. (1)
 
@@ -3359,7 +3361,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **85**/100
 
-- [Felnőtt SZAKÁPOLÓ / ÁPOLÓ](https://haszno.com/hu/allasok/kulso/710611) – Budapest · **85** · 🆕
+- [Felnőtt SZAKÁPOLÓ / ÁPOLÓ](https://haszno.com/hu/allasok/kulso/710611) – Budapest · **85**
 
 ## Msc Magyarország Kft. (1)
 
@@ -3379,7 +3381,7 @@ Haszno Score: **78**/100
 
 - [Alkalmazás üzemeltető](https://haszno.com/hu/allasok/kulso/629775) – Budapest · **78**
 
-## MŰISZ Iskolaszövetkezet (42)
+## MŰISZ Iskolaszövetkezet (41)
 
 Haszno Score: **84**/100
 
@@ -3419,7 +3421,6 @@ Haszno Score: **84**/100
 - [HR adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/357061) – Budapest 13. ker. · **85**
 - [Recepciós](https://haszno.com/hu/allasok/kulso/357060) – Budapest X. kerület · **85**
 - [Business Finance Analyst Intern](https://haszno.com/hu/allasok/kulso/357058) – Budapest XIII. kerület · **87**
-- [Quality Intern](https://haszno.com/hu/allasok/kulso/353874) – Budapest 13. ker. · **75**
 - [Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/353873) – Budapest 11. ker. · **83**
 - [QA Gyakornok, Aszeptikus Csoport](https://haszno.com/hu/allasok/kulso/353872) – Budapest X. kerület · **87**
 - [Office Leasing asszisztens-gyakornok](https://haszno.com/hu/allasok/kulso/353871) – Budapest 5. ker. · **81**
@@ -3572,9 +3573,9 @@ Haszno Score: **82**/100
 
 ## Norsk Hydro (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **80**
+- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **82**
 
 ## Nova Human Resources Kft. (2)
 

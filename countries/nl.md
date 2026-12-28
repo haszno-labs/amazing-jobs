@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-178 open jobs · 66 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+177 open jobs · 66 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -47,9 +47,9 @@ Haszno Score: **73**/100
 
 ## Algolia (1)
 
-Haszno Score: **74**/100
+Haszno Score: **78**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/737190) – Netherlands · remote · **74**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/737190) – Netherlands · remote · **78**
 
 ## Arkipel (1)
 
@@ -174,9 +174,9 @@ Haszno Score: **70**/100
 
 - [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Netherlands · **70**
 
-## GitLab (7)
+## GitLab (6)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Strategic Account Executive Netherlands](https://haszno.com/hu/allasok/kulso/737156) – Netherlands · remote · **81** · 🆕
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **83**
@@ -184,7 +184,6 @@ Haszno Score: **77**/100
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **79**
 - [Account Executive, Netherlands Public Sector](https://haszno.com/hu/allasok/kulso/504138) – Netherlands · remote · **74**
 - [Counsel, Senior Compliance Specialist](https://haszno.com/hu/allasok/kulso/504135) – Netherlands · remote · **76**
-- [Solutions Architect - NL](https://haszno.com/hu/allasok/kulso/426948) – Netherlands · remote · **73**
 
 ## Grafana Labs (4)
 
@@ -499,9 +498,9 @@ Haszno Score: **74**/100
 
 ## Welo Global (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Netherlands · remote · **59**
+- [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Netherlands · remote · **57**
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch](https://haszno.com/hu/allasok/kulso/455594) – Netherlands · remote · **74**
 
 ## werken bij Careyn (1)

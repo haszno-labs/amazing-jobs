@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-289 open jobs · 180 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+290 open jobs · 180 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/740930) – Schaeffler – Szombathely · **82** · 🆕
 - [LNG ship operator](https://haszno.com/hu/allasok/kulso/741114) – Mvm Onenergy Zrt. – Hungary · **70** · 🆕
 - [Elektromos operátor](https://haszno.com/hu/allasok/kulso/741121) – Kuka Hungaria Kft. – Fuzesgyarmat · **85** · 🆕
@@ -198,11 +199,11 @@ Haszno Score: **78**/100
 
 ## Ceva Santé Animale (3)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **71**
-- [Gyártási technikus (12 órás)](https://haszno.com/hu/allasok/kulso/635301) – Budapest · **78**
-- [Technikus – Vadonatúj vakcinagyártó és liofilizáló üzem](https://haszno.com/hu/allasok/kulso/576385) – Budapest · **73**
+- [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **73**
+- [Gyártási technikus (12 órás)](https://haszno.com/hu/allasok/kulso/635301) – Budapest · **80**
+- [Technikus – Vadonatúj vakcinagyártó és liofilizáló üzem](https://haszno.com/hu/allasok/kulso/576385) – Budapest · **75**
 
 ## Civis Mould Szerszamgyarto Kft. (2)
 
@@ -255,9 +256,9 @@ Haszno Score: **76**/100
 
 ## Czinkoczi Team Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Hidegburkoló](https://haszno.com/hu/allasok/kulso/572065) – Gyöngyös · **76**
+- [Hidegburkoló](https://haszno.com/hu/allasok/kulso/572065) – Gyöngyös · **74**
 
 ## Csaszari Pekseg Kft. (1)
 
@@ -321,10 +322,12 @@ Haszno Score: **79**/100
 - [Szenior GDP minőségbiztosító (RP)](https://haszno.com/hu/allasok/kulso/459151) – Fót · **83**
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/276556) – Budapest · **75**
 
-## Egis Pharmaceuticals PLC (1)
+## Egis Pharmaceuticals PLC (3)
 
 Haszno Score: **92**/100
 
+- [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Budapest · **92** · 🆕
+- [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/745758) – Budapest · **92**
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/659356) – Budapest · **92**
 
 ## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
@@ -403,9 +406,9 @@ Haszno Score: **66**/100
 
 ## Flaar Mernoki Tervezo és Szolgáltató Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Kisszériás kompozit gyártás munkakör](https://haszno.com/hu/allasok/kulso/572066) – Etyek · **78**
+- [Kisszériás kompozit gyártás munkakör](https://haszno.com/hu/allasok/kulso/572066) – Etyek · **76**
 
 ## Flaga Hungaria Kft. (1)
 
@@ -758,15 +761,14 @@ Haszno Score: **78**/100
 
 - [Alkalmazás üzemeltető](https://haszno.com/hu/allasok/kulso/629775) – Budapest · **78**
 
-## MŰISZ Iskolaszövetkezet (6)
+## MŰISZ Iskolaszövetkezet (5)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
 - [Műszaki előkészítő gyakornok (energiamenedzsment, energiaminőség, e-mobilitás)](https://haszno.com/hu/allasok/kulso/707618) – Budapest XIII. kerület · **90**
 - [Műszaki előkészítő gyakornok (intelligens energiaelosztás, épületautomatizálás)](https://haszno.com/hu/allasok/kulso/707613) – Budapest XIII. kerület · **90**
 - [Diákmunka - Műszaki előkészítő gyakornok (energiamenedzsment, energiaminőség, e-mobilitás)](https://haszno.com/hu/allasok/kulso/507765) – Budapest · **78**
 - [Diákmunka - Műszaki előkészítő gyakornok (intelligens energiaelosztás, épületautomatizálás)](https://haszno.com/hu/allasok/kulso/507690) – Budapest · **78**
-- [Quality Intern](https://haszno.com/hu/allasok/kulso/353874) – Budapest 13. ker. · **75**
 - [QA Gyakornok, Aszeptikus Csoport](https://haszno.com/hu/allasok/kulso/353872) – Budapest X. kerület · **87**
 
 ## Mvm Demasz Aramhalozati Kft. (2)
@@ -796,10 +798,10 @@ Haszno Score: **86**/100
 
 ## Norsk Hydro (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **80**
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **80**
+- [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **82**
+- [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **82**
 
 ## Omterra (2)
 

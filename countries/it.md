@@ -1,16 +1,15 @@
 # Italy – Olaszország
 
-4,174 open jobs · 1,088 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+4,170 open jobs · 1,087 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738351) – Mindrift – Italy · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738420) – Mindrift – Italy · **77** · 🆕
-- [Account Director, Southern Europe - Public Sector](https://haszno.com/hu/allasok/kulso/737182) – TRM Labs – Italy · remote · **76** · 🆕
 
 ## AB Lavoro (12)
 
@@ -4564,17 +4563,14 @@ Haszno Score: **74**/100
 - [Insegnante per Ripetizioni di Latino - Liceo Classico/Scientifico](https://haszno.com/hu/allasok/kulso/529780) – Italy · **70**
 - [Mediatore Linguistico per Ripetizioni di Inglese](https://haszno.com/hu/allasok/kulso/529762) – Italy · **70**
 
-## Lexroom (7)
+## Lexroom (4)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
 - [Field Account Executive \| Italian Market (Genova)](https://haszno.com/hu/allasok/kulso/637301) – Italy · remote · **84**
 - [Field Account Executive \| Italian Market (Roma)](https://haszno.com/hu/allasok/kulso/637297) – Italy · remote · **84**
 - [Field Account Executive \| Italian Market (Treviso)](https://haszno.com/hu/allasok/kulso/508426) – Italy · remote · **77**
 - [Field Account Executive \| Italian Market (Verona/Padova)](https://haszno.com/hu/allasok/kulso/476540) – Italy · remote · **77**
-- [Field Account Executive \| Italian Market (Firenze)](https://haszno.com/hu/allasok/kulso/426945) – Italy · remote · **74**
-- [Field Account Executive \| Italian Market (Napoli)](https://haszno.com/hu/allasok/kulso/426944) – Italy · remote · **74**
-- [Field Account Executive \| Italian Market (Torino)](https://haszno.com/hu/allasok/kulso/426943) – Italy · remote · **74**
 
 ## Link HR (1)
 
@@ -6788,12 +6784,6 @@ Haszno Score: **59**/100
 Haszno Score: **68**/100
 
 - [Software / Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/510821) – Italy · remote · **68**
-
-## Quince (1)
-
-Haszno Score: **75**/100
-
-- [Cashmere Lab Testing &amp; Quality Leader](https://haszno.com/hu/allasok/kulso/435192) – Italy · remote · **75**
 
 ## Quojobis Divisione Permanent (1)
 

@@ -1,14 +1,13 @@
 # South Korea – Dél-Korea
 
-30 open jobs · 16 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+30 open jobs · 16 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [ML Engineer (Product)](https://haszno.com/hu/allasok/kulso/744910) – Toss – Seoul, South Korea · **69** · 🆕
 - [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/737369) – GitLab – South Korea · remote · **83** · 🆕
-- [Data Sales Director, South Korea](https://haszno.com/hu/allasok/kulso/737423) – ICEYE – South Korea · remote · **78** · 🆕
 
 ## Aghanim (1)
 
@@ -84,7 +83,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Data Sales Director, South Korea](https://haszno.com/hu/allasok/kulso/737423) – South Korea · remote · **78** · 🆕
+- [Data Sales Director, South Korea](https://haszno.com/hu/allasok/kulso/737423) – South Korea · remote · **78**
 
 ## Karrot (1)
 
@@ -94,10 +93,10 @@ Haszno Score: **56**/100
 
 ## Precision Medicine Group (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Regulatory and Site Start Up Specialist](https://haszno.com/hu/allasok/kulso/572976) – South Korea · remote · **78**
-- [Senior Contracts and Budget Associate/Assoc Contracts Manager](https://haszno.com/hu/allasok/kulso/572971) – South Korea · remote · **78**
+- [Regulatory and Site Start Up Specialist](https://haszno.com/hu/allasok/kulso/572976) – South Korea · remote · **76**
+- [Senior Contracts and Budget Associate/Assoc Contracts Manager](https://haszno.com/hu/allasok/kulso/572971) – South Korea · remote · **76**
 
 ## Prointegrate (1)
 

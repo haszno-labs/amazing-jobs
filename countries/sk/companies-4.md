@@ -4198,9 +4198,9 @@ Haszno Score: **79**/100
 
 ## TSMG (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Slovak Voice Recording Participant (Native Slovak Speaker)](https://haszno.com/hu/allasok/kulso/571501) – Slovakia · remote · **79**
+- [Slovak Voice Recording Participant (Native Slovak Speaker)](https://haszno.com/hu/allasok/kulso/571501) – Slovakia · remote · **74**
 
 ## TSR Slovakia, s.r.o. (3)
 
@@ -5697,11 +5697,11 @@ Haszno Score: **68**/100
 
 ## Welo Global (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Slovakia · remote · **83**
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83**
-- [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63**
+- [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **61**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **61**
 
 ## WERCHEM, spol. s r.o. (2)

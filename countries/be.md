@@ -134,7 +134,7 @@ Haszno Score: **74**/100
 - [Technician](https://haszno.com/hu/allasok/kulso/617393) – Belgia · **69**
 - [Strategic Buyer Electrical Equipment](https://haszno.com/hu/allasok/kulso/611150) – Belgia · **69**
 - [Real-Time Power System Engineer (shift 24/7)](https://haszno.com/hu/allasok/kulso/611044) – Belgia · **78**
-- [Asset Financial Management Employee](https://haszno.com/hu/allasok/kulso/557465) – Belgia · **74**
+- [Asset Financial Management Employee](https://haszno.com/hu/allasok/kulso/557465) – Belgia · **71**
 - [Stage - Business Intern, Standards &amp; Methods](https://haszno.com/hu/allasok/kulso/554906) – Belgia · **74**
 - [Product Owner Infra Project Portfolio](https://haszno.com/hu/allasok/kulso/549468) – Belgia · **72**
 - [Domain Architect Corporate IT &amp; AI](https://haszno.com/hu/allasok/kulso/549466) – Belgia · **76**
@@ -452,6 +452,6 @@ Haszno Score: **77**/100
 
 ## Welo Global (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Ads Quality Rater - Dutch (Belgium)](https://haszno.com/hu/allasok/kulso/572750) – Belgium · remote · **63**
+- [Ads Quality Rater - Dutch (Belgium)](https://haszno.com/hu/allasok/kulso/572750) – Belgium · remote · **61**

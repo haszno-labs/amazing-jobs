@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-564 open jobs · 351 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+565 open jobs · 351 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [ISO Dokumentációs Koordinátor](https://haszno.com/hu/allasok/kulso/744890) – Hoya Vision Care – Budapest · **78** · 🆕
 - [Owner Information Coordinator](https://haszno.com/hu/allasok/kulso/740334) – Ford Magyarország – Szentendre · **78** · 🆕
@@ -19,8 +19,6 @@
 - [SUPERVISOR](https://haszno.com/hu/allasok/kulso/723943) – AutoZone – Tab · **72** · 🆕
 - [Folyamatirányítási vezető/Process Automation Manager](https://haszno.com/hu/allasok/kulso/723942) – EUROAPI – Budapest · **80** · 🆕
 - [Kárrendezési koordinátor](https://haszno.com/hu/allasok/kulso/713969) – Scania Magyarország – Budapest · **80** · 🆕
-- [Brigádvezető](https://haszno.com/hu/allasok/kulso/741026) – Ingyen Energia Haz Kft. – Szeged · **78** · 🆕
-- [Senior Analyst Internal Controls (F/M/X)](https://haszno.com/hu/allasok/kulso/710612) – Mondelēz International – Budapest · **84** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -252,9 +250,9 @@ Haszno Score: **79**/100
 
 ## BlackBelt Technology (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/572005) – Debrecen · **73**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/572005) – Debrecen · **71**
 
 ## BlackRock (2)
 
@@ -1025,7 +1023,7 @@ Haszno Score: **37**/100
 
 Haszno Score: **78**/100
 
-- [Brigádvezető](https://haszno.com/hu/allasok/kulso/741026) – Szeged · **78** · 🆕
+- [Brigádvezető](https://haszno.com/hu/allasok/kulso/741026) – Szeged · **78**
 
 ## Instructure (2)
 
@@ -1036,9 +1034,9 @@ Haszno Score: **91**/100
 
 ## Ipackchem Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Manager – Controllership, Manufacturing](https://haszno.com/hu/allasok/kulso/571983) – Hungary · **68**
+- [Manager – Controllership, Manufacturing](https://haszno.com/hu/allasok/kulso/571983) – Hungary · **66**
 
 ## IQVIA (1)
 
@@ -1408,10 +1406,11 @@ Haszno Score: **81**/100
 - [Projektmenedzser](https://haszno.com/hu/allasok/kulso/660469) – Budapest · **83**
 - [Visszaváltó automata szakértő](https://haszno.com/hu/allasok/kulso/332697) – Budapest · **78**
 
-## MOL Group (5)
+## MOL Group (6)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Tolatásvezető](https://haszno.com/hu/allasok/kulso/745759) – Tiszaújváros · **84**
 - [Data Lake Product Owner](https://haszno.com/hu/allasok/kulso/681783) – Budapest · **82**
 - [Digital Product &amp; Omnichannel Intern](https://haszno.com/hu/allasok/kulso/676901) – Budapest · **78**
 - [Irányítási Rendszerek és Folyamatfejlesztési szakértő](https://haszno.com/hu/allasok/kulso/673592) – Budapest · **82**
@@ -1428,7 +1427,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **84**/100
 
-- [Senior Analyst Internal Controls (F/M/X)](https://haszno.com/hu/allasok/kulso/710612) – Budapest · **84** · 🆕
+- [Senior Analyst Internal Controls (F/M/X)](https://haszno.com/hu/allasok/kulso/710612) – Budapest · **84**
 
 ## Msd Pharma Hungary Kft. (1)
 
@@ -1670,9 +1669,9 @@ Haszno Score: **73**/100
 
 ## Plazs Nyar Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Beach Manager](https://haszno.com/hu/allasok/kulso/571941) – Siófok · **76**
+- [Beach Manager](https://haszno.com/hu/allasok/kulso/571941) – Siófok · **74**
 
 ## Poland and Central-Eastern Europe (1)
 

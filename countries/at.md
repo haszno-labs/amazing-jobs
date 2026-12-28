@@ -281,7 +281,7 @@ Haszno Score: **71**/100
 
 ## ÖBB (36)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Werkstudent\:in Customer Experience – mit Schwerpunkt…](https://haszno.com/hu/allasok/kulso/708869) – Austria · **69**
 - [Projektleiter\:in DSTW und BFS-Vorhaben](https://haszno.com/hu/allasok/kulso/687821) – Austria · **74**
@@ -304,9 +304,9 @@ Haszno Score: **72**/100
 - [Product Owner BI &amp; Analytics (m/w/x)](https://haszno.com/hu/allasok/kulso/617391) – Austria · **71**
 - [Mitarbeiter\:in im Zugbegleitdienst Quereinstieg, Kärnten…](https://haszno.com/hu/allasok/kulso/617291) – Austria · **69**
 - [Techniker\:in mit Schwerpunkt Baustellenkoordination - MIKO](https://haszno.com/hu/allasok/kulso/611144) – Austria · **74**
-- [Regionale\:r Bauherrenvertreter\:in](https://haszno.com/hu/allasok/kulso/557591) – Austria · **72**
-- [Pflichtpraktikant\:innen im Bereich…](https://haszno.com/hu/allasok/kulso/557590) – Austria · **72**
-- [Praktikant\:innen im Bereich Energietechnik](https://haszno.com/hu/allasok/kulso/557581) – Austria · **72**
+- [Regionale\:r Bauherrenvertreter\:in](https://haszno.com/hu/allasok/kulso/557591) – Austria · **69**
+- [Pflichtpraktikant\:innen im Bereich…](https://haszno.com/hu/allasok/kulso/557590) – Austria · **69**
+- [Praktikant\:innen im Bereich Energietechnik](https://haszno.com/hu/allasok/kulso/557581) – Austria · **69**
 - [Mitarbeiter\:in Projektleitung/Spezialist\:in- ÖBB Energie](https://haszno.com/hu/allasok/kulso/557342) – Austria · **72**
 - [Jurist\:in mit Schwerpunkt Immobilienrecht](https://haszno.com/hu/allasok/kulso/555521) – Austria · **72**
 - [Expert\:in Internationale Transportsteuerung](https://haszno.com/hu/allasok/kulso/554902) – Austria · **72**

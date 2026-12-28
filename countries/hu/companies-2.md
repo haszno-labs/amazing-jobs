@@ -6,6 +6,29 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [1](companies.md) · **2**
 
+## Nova Human Resources Kft. (6)
+
+Haszno Score: **76**/100
+
+- [Kereskedelmi Igazgató](https://haszno.com/hu/allasok/kulso/660531) – Budapest · **85**
+- [Junior Supply Planner](https://haszno.com/hu/allasok/kulso/500513) – Hungary · **72**
+- [Supply Planner](https://haszno.com/hu/allasok/kulso/500512) – Hungary · **72**
+- [Interim könyvelő](https://haszno.com/hu/allasok/kulso/450779) – Hungary · **70**
+- [Junior Supply Planner](https://haszno.com/hu/allasok/kulso/341151) – Tiszafüred · **80**
+- [Commodity Trader (Protein)](https://haszno.com/hu/allasok/kulso/261244) – Budapest · **75**
+
+## Novochem Agro Kft. (1)
+
+Haszno Score: **75**/100
+
+- [Raktáros (agrokémia, Pécs)](https://haszno.com/hu/allasok/kulso/218758) – Pécs · **75**
+
+## Novotransz Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **78**
+
 ## NTU International A/S (3)
 
 Haszno Score: **70**/100
@@ -72,9 +95,9 @@ Haszno Score: **81**/100
 
 ## Obudai Egyesitett (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Gazdasági előadó](https://haszno.com/hu/allasok/kulso/571912) – Bolcsodek · **65**
+- [Gazdasági előadó](https://haszno.com/hu/allasok/kulso/571912) – Bolcsodek · **63**
 
 ## OEC Clinical Research Sites (1)
 
@@ -654,11 +677,11 @@ Haszno Score: **70**/100
 
 ## Plazs Nyar Kft. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Beach staff](https://haszno.com/hu/allasok/kulso/572095) – Siófok · **76**
-- [Pultos](https://haszno.com/hu/allasok/kulso/572094) – Siófok · **76**
-- [Beach Manager](https://haszno.com/hu/allasok/kulso/571941) – Siófok · **76**
+- [Beach staff](https://haszno.com/hu/allasok/kulso/572095) – Siófok · **74**
+- [Pultos](https://haszno.com/hu/allasok/kulso/572094) – Siófok · **74**
+- [Beach Manager](https://haszno.com/hu/allasok/kulso/571941) – Siófok · **74**
 
 ## Pokorny industries s.r.o. (2)
 
@@ -2318,9 +2341,9 @@ Haszno Score: **68**/100
 
 ## Sunsitive Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Értékesítő](https://haszno.com/hu/allasok/kulso/571970) – Fót · **73**
+- [Értékesítő](https://haszno.com/hu/allasok/kulso/571970) – Fót · **71**
 
 ## SunTech (1)
 
@@ -2446,9 +2469,9 @@ Haszno Score: **73**/100
 
 ## Szeged Megyei Jogu Varos Polgarmesteri Hivatala (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **73**
+- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **71**
 
 ## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
 
@@ -3082,9 +3105,9 @@ Haszno Score: **73**/100
 
 ## Tovabb Elni Egyesulet (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Perbal · **78**
+- [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Perbal · **76**
 - [Ápoló](https://haszno.com/hu/allasok/kulso/516026) – Perbal · **76**
 - [Takarító](https://haszno.com/hu/allasok/kulso/515946) – Perbal · **76**
 
@@ -3747,10 +3770,10 @@ Haszno Score: **80**/100
 
 ## Villmotorok Drive Kereskedelmi és Szolgáltató Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Elektrotechnikus munkatárs](https://haszno.com/hu/allasok/kulso/571982) – Békéscsaba · **76**
-- [Műszaki rajzoló](https://haszno.com/hu/allasok/kulso/571981) – Békéscsaba · **76**
+- [Elektrotechnikus munkatárs](https://haszno.com/hu/allasok/kulso/571982) – Békéscsaba · **74**
+- [Műszaki rajzoló](https://haszno.com/hu/allasok/kulso/571981) – Békéscsaba · **74**
 
 ## Villtek Zrt. (1)
 
@@ -3929,9 +3952,9 @@ Haszno Score: **72**/100
 
 ## Welo Global (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Ads Quality Rater - Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/572623) – Hungary · remote · **63**
+- [Ads Quality Rater - Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/572623) – Hungary · remote · **61**
 - [Generative AI Analyst \| Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/444139) – Hungary · remote · **81**
 
 ## Wewalka Kft. (1)

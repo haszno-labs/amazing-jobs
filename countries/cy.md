@@ -31,7 +31,7 @@ Haszno Score: **78**/100
 Haszno Score: **72**/100
 
 - [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **76**
-- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – Cyprus · remote · **73**
+- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/572738) – Cyprus · remote · **71**
 - [Senior VFX Artist](https://haszno.com/hu/allasok/kulso/476572) – Cyprus · remote · **71**
 - [Senior Community Сoordinator](https://haszno.com/hu/allasok/kulso/476563) – Cyprus · remote · **69**
 

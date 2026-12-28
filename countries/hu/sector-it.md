@@ -152,10 +152,10 @@ Haszno Score: **72**/100
 
 ## Blackrock Hungary Kft. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Senior Data Engineer, Vice President](https://haszno.com/hu/allasok/kulso/629835) – Hungary · **72**
-- [Web Analytics Associate – Digital Product, Data &amp; AI (Fixed Term)](https://haszno.com/hu/allasok/kulso/571913) – Hungary · **72**
+- [Web Analytics Associate – Digital Product, Data &amp; AI (Fixed Term)](https://haszno.com/hu/allasok/kulso/571913) – Hungary · **70**
 
 ## Bluprintx (1)
 
@@ -1027,9 +1027,9 @@ Haszno Score: **68**/100
 
 ## Norsk Hydro (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **80**
+- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **82**
 
 ## Nufarm Hungaria Kft. (1)
 

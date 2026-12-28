@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-20 open jobs · 11 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+19 open jobs · 11 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,13 +33,12 @@ Haszno Score: **73**/100
 
 - [Senior Marketing &amp; Launch Lead, German Speaking (D2C E-Commerce)](https://haszno.com/hu/allasok/kulso/738383) – Turkey · **73** · 🆕
 
-## EverAI (3)
+## EverAI (2)
 
 Haszno Score: **77**/100
 
 - [LLM Engineer — Post-Training (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/591388) – Türkiye · remote · **80**
 - [LLM Engineer — Post-Training (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/517282) – Turkey · **73**
-- [Affiliate Manager (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/476763) – Türkiye · remote · **78**
 
 ## GE Vernova (1)
 

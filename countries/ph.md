@@ -1,6 +1,6 @@
 # Philippines – Fülöp-szigetek
 
-162 open jobs · 102 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
+161 open jobs · 101 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,9 +76,9 @@ Haszno Score: **65**/100
 
 ## Binance (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Growth &amp; Campaign Manager - SEA](https://haszno.com/hu/allasok/kulso/572979) – Philippines · remote · **77**
+- [Growth &amp; Campaign Manager - SEA](https://haszno.com/hu/allasok/kulso/572979) – Philippines · remote · **75**
 
 ## BJAK (5)
 
@@ -147,9 +147,9 @@ Haszno Score: **70**/100
 
 ## CrossCountry Consulting (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – Philippines · remote · **73**
+- [Coupa Post-Production Support (PPS) Manager](https://haszno.com/hu/allasok/kulso/621126) – Philippines · remote · **68**
 
 ## Cube Care (7)
 
@@ -367,12 +367,6 @@ Haszno Score: **65**/100
 Haszno Score: **78**/100
 
 - [Senior Full Stack Developer (React / Next.js)](https://haszno.com/hu/allasok/kulso/680021) – Philippines · **78**
-
-## Okta (1)
-
-Haszno Score: **68**/100
-
-- [Deal Operations Support](https://haszno.com/hu/allasok/kulso/476771) – Philippines · remote · **68**
 
 ## Olivia Professional Solutions (1)
 

@@ -96,10 +96,10 @@ Haszno Score: **74**/100
 
 ## Nextiva (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Technical Onboarding Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/670066) – Ukraine · remote · **82**
-- [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Ukraine · remote · **78**
+- [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Ukraine · remote · **76**
 
 ## OSW Group (1)
 

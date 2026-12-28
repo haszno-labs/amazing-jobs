@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-231 open jobs · 163 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+232 open jobs · 163 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -154,10 +154,11 @@ Haszno Score: **75**/100
 
 - [Műszaki vezető](https://haszno.com/hu/allasok/kulso/585225) – Marcali · **75**
 
-## Ceva Santé Animale (1)
+## Ceva Santé Animale (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
+- [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/745763) – Budapest · **80**
 - [GID TP és Kísérleti Üzem Technikus](https://haszno.com/hu/allasok/kulso/676281) – Budapest · **73**
 
 ## Cloud Network Technology Kft. (3)
@@ -449,9 +450,9 @@ Haszno Score: **83**/100
 
 ## Ipackchem Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Regional EHS Manager - Polymer, EMEA/SEA](https://haszno.com/hu/allasok/kulso/571984) – Hungary · **68**
+- [Regional EHS Manager - Polymer, EMEA/SEA](https://haszno.com/hu/allasok/kulso/571984) – Hungary · **66**
 
 ## Itech Consult AG (1)
 
@@ -1002,10 +1003,10 @@ Haszno Score: **73**/100
 
 ## Villmotorok Drive Kereskedelmi és Szolgáltató Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Elektrotechnikus munkatárs](https://haszno.com/hu/allasok/kulso/571982) – Békéscsaba · **76**
-- [Műszaki rajzoló](https://haszno.com/hu/allasok/kulso/571981) – Békéscsaba · **76**
+- [Elektrotechnikus munkatárs](https://haszno.com/hu/allasok/kulso/571982) – Békéscsaba · **74**
+- [Műszaki rajzoló](https://haszno.com/hu/allasok/kulso/571981) – Békéscsaba · **74**
 
 ## Vision Recruitment Kft. (1)
 

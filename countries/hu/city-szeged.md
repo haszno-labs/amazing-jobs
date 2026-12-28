@@ -1,13 +1,12 @@
 # Szeged · Hungary – Magyarország
 
-46 open jobs · 41 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+46 open jobs · 41 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Büfé eladó](https://haszno.com/hu/allasok/kulso/740987) – Helo Kft. – Szeged · **78** · 🆕
-- [Brigádvezető](https://haszno.com/hu/allasok/kulso/741026) – Ingyen Energia Haz Kft. – Szeged · **78** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -97,7 +96,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Brigádvezető](https://haszno.com/hu/allasok/kulso/741026) – Szeged · **78** · 🆕
+- [Brigádvezető](https://haszno.com/hu/allasok/kulso/741026) – Szeged · **78**
 
 ## Kovacs Autoalkatresz Kft. (1)
 
@@ -220,9 +219,9 @@ Haszno Score: **70**/100
 
 ## Szeged Megyei Jogu Varos Polgarmesteri Hivatala (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **73**
+- [Vízgépész](https://haszno.com/hu/allasok/kulso/571985) – Szeged · **71**
 
 ## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
 

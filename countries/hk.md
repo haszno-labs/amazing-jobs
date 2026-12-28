@@ -19,10 +19,10 @@ Haszno Score: **62**/100
 
 ## Binance (2)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Hong Kong SAR China · remote · **82**
-- [Binance Accelerator Program - VIP Sales operation](https://haszno.com/hu/allasok/kulso/572980) – Hong Kong SAR China · remote · **77**
+- [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Hong Kong SAR China · remote · **77**
+- [Binance Accelerator Program - VIP Sales operation](https://haszno.com/hu/allasok/kulso/572980) – Hong Kong SAR China · remote · **75**
 
 ## BJAK (10)
 

@@ -34,7 +34,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **79**/100
 
-- [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Vác · **83**
+- [Pályázat iskolalelkészi állásra](https://haszno.com/hu/allasok/kulso/572045) – Vác · **81**
 - [Iskolalelkész](https://haszno.com/hu/allasok/kulso/515932) – Vác · **81**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **78**
 - [Matematika tanár](https://haszno.com/hu/allasok/kulso/150069) – Vác · **74**
@@ -252,10 +252,10 @@ Haszno Score: **68**/100
 
 ## Kucko (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Óvópedagógus](https://haszno.com/hu/allasok/kulso/601365) – Maganovoda · **68**
-- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/572046) – Maganovoda · **68**
+- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/572046) – Maganovoda · **66**
 
 ## Laura Vicuna Romai Katolikus Ovoda (1)
 

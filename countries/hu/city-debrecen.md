@@ -57,9 +57,9 @@ Haszno Score: **78**/100
 
 ## BlackBelt Technology (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/572005) – Debrecen · **73**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/572005) – Debrecen · **71**
 
 ## Bmw AG (1)
 

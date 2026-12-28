@@ -1,21 +1,20 @@
 # Brazil – Brazília
 
-306 open jobs · 189 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+301 open jobs · 188 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [AI Developer – Legal Services](https://haszno.com/hu/allasok/kulso/739736) – Virtustant – Brazil · remote · **73** · 🆕
 - [Senior Full-Stack Software Engineer (React, Node.js, TypeScript)](https://haszno.com/hu/allasok/kulso/738486) – Exadel – Brazil · **77** · 🆕
 - [Regional Growth Manger (Brazil)](https://haszno.com/hu/allasok/kulso/738490) – Tangem AG – Brazil · **78** · 🆕
-- [Senior Forward Deployed Engineer — Data Engineering &amp; AI](https://haszno.com/hu/allasok/kulso/737422) – Oowlish Technology – Brazil · remote · **82** · 🆕
 
 ## 3Y Health (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/602378) – Brazil · remote · **75**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/602378) – Brazil · remote · **77**
 
 ## 5C Company LLC (2)
 
@@ -110,9 +109,9 @@ Haszno Score: **70**/100
 
 ## Articul8 (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Infrastructure Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/573061) – Brazil · remote · **68**
+- [Infrastructure Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/573061) – Brazil · remote · **66**
 
 ## ARVORE (1)
 
@@ -203,9 +202,9 @@ Haszno Score: **81**/100
 
 ## Brafton (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Paid Media Specialist (Brazil)](https://haszno.com/hu/allasok/kulso/621125) – Brazil · remote · **80**
+- [Paid Media Specialist (Brazil)](https://haszno.com/hu/allasok/kulso/621125) – Brazil · remote · **75**
 - [Full Stack Developer (Frontend-Focused) - Brazil](https://haszno.com/hu/allasok/kulso/520892) – Brazil · remote · **71**
 
 ## Brivia (1)
@@ -270,9 +269,9 @@ Haszno Score: **67**/100
 
 ## Cogstate (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Consulting Clinician - Pediatric Clinician (Portuguese Fluency)](https://haszno.com/hu/allasok/kulso/504961) – Brazil · **68**
+- [Consulting Clinician - Pediatric Clinician (Portuguese Fluency)](https://haszno.com/hu/allasok/kulso/504961) – Brazil · **70**
 
 ## Combine Global Recruitment (1)
 
@@ -668,11 +667,11 @@ Haszno Score: **65**/100
 
 ## KnowBe4, Inc. (3)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Senior Data Engineer (Remote in Brazil)](https://haszno.com/hu/allasok/kulso/573017) – Brazil · remote · **83**
-- [Snr. Site Reliability Engineer (Remote in Brazil)](https://haszno.com/hu/allasok/kulso/573015) – Brazil · remote · **85**
-- [Staff Site Reliability Engineer (Remote in Brazil)](https://haszno.com/hu/allasok/kulso/572965) – Brazil · remote · **85**
+- [Senior Data Engineer (Remote in Brazil)](https://haszno.com/hu/allasok/kulso/573017) – Brazil · remote · **81**
+- [Snr. Site Reliability Engineer (Remote in Brazil)](https://haszno.com/hu/allasok/kulso/573015) – Brazil · remote · **83**
+- [Staff Site Reliability Engineer (Remote in Brazil)](https://haszno.com/hu/allasok/kulso/572965) – Brazil · remote · **83**
 
 ## LBCA - Lee, Brock, Camargo Advogados (2)
 
@@ -887,14 +886,11 @@ Haszno Score: **70**/100
 
 - [Senior Analytics Engineer - Lending](https://haszno.com/hu/allasok/kulso/666461) – Brazil · **70**
 
-## Oowlish Technology (4)
+## Oowlish Technology (1)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
-- [Senior Forward Deployed Engineer — Data Engineering &amp; AI](https://haszno.com/hu/allasok/kulso/737422) – Brazil · remote · **82** · 🆕
-- [AWS Cloud Engineer](https://haszno.com/hu/allasok/kulso/476769) – Brazil · remote · **75**
-- [Azure Cloud Engineer](https://haszno.com/hu/allasok/kulso/476767) – Brazil · remote · **75**
-- [Senior Java Engineer (AWS &amp; Microservices)](https://haszno.com/hu/allasok/kulso/476765) – Brazil · remote · **75**
+- [Senior Forward Deployed Engineer — Data Engineering &amp; AI](https://haszno.com/hu/allasok/kulso/737422) – Brazil · remote · **82**
 
 ## Orbia (1)
 
@@ -1071,13 +1067,6 @@ Haszno Score: **63**/100
 
 - [Architect / BIM Specialist – CAD &amp; BIM Software Testing](https://haszno.com/hu/allasok/kulso/538118) – Brazil · **63**
 
-## Tenable (2)
-
-Haszno Score: **71**/100
-
-- [Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo](https://haszno.com/hu/allasok/kulso/476766) – Brazil · remote · **71**
-- [Territory Account Manager - Enterprise](https://haszno.com/hu/allasok/kulso/476764) – Brazil · remote · **71**
-
 ## The Faculty (1)
 
 Haszno Score: **70**/100
@@ -1107,9 +1096,9 @@ Haszno Score: **76**/100
 
 ## Truelogic (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Adobe Multi-Solution Architect (Firefly / GenStudio / Commerce) - Advertising](https://haszno.com/hu/allasok/kulso/573016) – Brazil · remote · **73**
+- [Adobe Multi-Solution Architect (Firefly / GenStudio / Commerce) - Advertising](https://haszno.com/hu/allasok/kulso/573016) – Brazil · remote · **71**
 
 ## Twilio (2)
 

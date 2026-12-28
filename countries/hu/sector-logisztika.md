@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-369 open jobs · 233 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+370 open jobs · 234 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1083,6 +1083,12 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/641793) – Debrecen · **73**
+
+## Norsk Hydro (1)
+
+Haszno Score: **82**/100
+
+- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **82**
 
 ## Nova Human Resources Kft. (3)
 

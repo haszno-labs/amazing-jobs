@@ -39,14 +39,14 @@ Haszno Score: **70**/100
 
 ## Halter (6)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Account Manager (Northland)](https://haszno.com/hu/allasok/kulso/742025) – New Zealand · remote · **76** · 🆕
 - [Strategic Sourcing Lead](https://haszno.com/hu/allasok/kulso/696344) – New Zealand · remote · **78**
 - [Enterprise Performance Manager (Canterbury)](https://haszno.com/hu/allasok/kulso/696343) – New Zealand · remote · **76**
 - [Enterprise Performance Manager (Beef)](https://haszno.com/hu/allasok/kulso/696342) – New Zealand · remote · **76**
 - [Territory Manager (Mid-Canterbury)](https://haszno.com/hu/allasok/kulso/696339) – New Zealand · remote · **76**
-- [Corporate Sales Manager (Enterprise, NZ)](https://haszno.com/hu/allasok/kulso/573041) – New Zealand · remote · **71**
+- [Corporate Sales Manager (Enterprise, NZ)](https://haszno.com/hu/allasok/kulso/573041) – New Zealand · remote · **69**
 
 ## HighlightTA (1)
 

@@ -1,16 +1,15 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-170 open jobs · 115 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+170 open jobs · 115 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Vevői kapcsolattartó/technológus](https://haszno.com/hu/allasok/kulso/741107) – Innomechanika Kft. – Gyöngyös · **78** · 🆕
 - [Polish-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/740335) – Unisys – Budapest · **85** · 🆕
 - [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/741038) – New Work Offices Zartkoruen Mukodo Reszvenytarsasag – Budaörs · **78** · 🆕
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/734137) – Concentrix – Pécs · **84** · 🆕
-- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/716902) – Everbridge – Hungary · remote · **83** · 🆕
 
 ## Abm Trade Europe Kft. (1)
 
@@ -208,7 +207,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/716902) – Hungary · remote · **83** · 🆕
+- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/716902) – Hungary · remote · **83**
 - [Global Assist Specialist](https://haszno.com/hu/allasok/kulso/361929) – Hungary · remote · **82**
 - [Implementation Specialist](https://haszno.com/hu/allasok/kulso/103600) – Hungary · remote · **78**
 

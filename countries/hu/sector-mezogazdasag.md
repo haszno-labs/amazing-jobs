@@ -42,9 +42,9 @@ Haszno Score: **71**/100
 
 ## Europe Tanacsado Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Pályázatíró(vidékfejlesztés,mezőgazdaság és élelmiszeripar)](https://haszno.com/hu/allasok/kulso/572072) – Hungary · **68**
+- [Pályázatíró(vidékfejlesztés,mezőgazdaság és élelmiszeripar)](https://haszno.com/hu/allasok/kulso/572072) – Hungary · **66**
 
 ## Faber Kft. (1)
 

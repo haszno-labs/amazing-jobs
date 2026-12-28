@@ -33,6 +33,12 @@ Haszno Score: **71**/100
 - [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **72**
 - [Sr. District Manager](https://haszno.com/hu/allasok/kulso/504891) – China · **70**
 
+## adidas (1)
+
+Haszno Score: **73**/100
+
+- [Specialist GBS AR Retail &amp; Wholesale](https://haszno.com/hu/allasok/kulso/746855) – Dalian, Hainan, China · **73**
+
 ## Aghanim (1)
 
 Haszno Score: **80**/100
@@ -201,12 +207,6 @@ Haszno Score: **71**/100
 Haszno Score: **56**/100
 
 - [Product Manager](https://haszno.com/hu/allasok/kulso/524056) – China · **56**
-
-## Palmstreet (1)
-
-Haszno Score: **73**/100
-
-- [Senior+ Backend Software Engineer - Asia](https://haszno.com/hu/allasok/kulso/485058) – China · remote · **73**
 
 ## PeopleScope (Asia) (1)
 

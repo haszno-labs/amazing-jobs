@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-24 open jobs · 13 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+24 open jobs · 13 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,10 +29,10 @@ Haszno Score: **69**/100
 
 ## Cloudbeds (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Accounting Specialist - Thailand](https://haszno.com/hu/allasok/kulso/742027) – Thailand · remote · **76** · 🆕
-- [Advanced Support Coach - Thailand](https://haszno.com/hu/allasok/kulso/630855) – Thailand · remote · **76**
+- [Advanced Support Coach - Thailand](https://haszno.com/hu/allasok/kulso/630855) – Thailand · remote · **71**
 - [Advanced Support Specialist - Payments, Thailand](https://haszno.com/hu/allasok/kulso/630832) – Thailand · remote · **78**
 
 ## Datadog (2)

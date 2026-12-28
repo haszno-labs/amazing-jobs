@@ -1,12 +1,8 @@
 # Switzerland – Svájc
 
-244 open jobs · 36 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+244 open jobs · 36 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Insurance Operations &amp; Clinical Trials Specialist (temp.…](https://haszno.com/hu/allasok/kulso/717445) – Roche – Elvetia · **76** · 🆕
 
 ## ABB (21)
 
@@ -129,44 +125,44 @@ Haszno Score: **73**/100
 
 ## Nestlé (36)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Group Leader Bioinformatics &amp; Data Analytics](https://haszno.com/hu/allasok/kulso/683089) – Elvetia · **74**
-- [Coffee Machine Innovation Intern](https://haszno.com/hu/allasok/kulso/670613) – Elvetia · **76**
-- [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Elvetia · **76**
-- [NBS Senior Project Manager](https://haszno.com/hu/allasok/kulso/622075) – Elvetia · **69**
-- [R&amp;D Innovation Partnerships Lead](https://haszno.com/hu/allasok/kulso/622074) – Elvetia · **69**
-- [Technicien-ne Facilities &amp; Maintenance Infrastructures](https://haszno.com/hu/allasok/kulso/622073) – Elvetia · **69**
-- [Digital &amp; Automation Manager](https://haszno.com/hu/allasok/kulso/622072) – Elvetia · **69**
-- [Talent Acquisition Partner - Randstad contract for Nestlé](https://haszno.com/hu/allasok/kulso/618011) – Elvetia · **71**
-- [Chef de Partie](https://haszno.com/hu/allasok/kulso/617465) – Elvetia · **69**
-- [Crew Leiter/-in Special Products](https://haszno.com/hu/allasok/kulso/617460) – Elvetia · **71**
-- [Z-EUR Real Estate Lead](https://haszno.com/hu/allasok/kulso/614321) – Elvetia · **69**
-- [Spatial Intelligence Intern](https://haszno.com/hu/allasok/kulso/614320) – Elvetia · **71**
-- [Digital Asset Coordinator (Librarian)](https://haszno.com/hu/allasok/kulso/614319) – Elvetia · **71**
-- [Building Information Modeler](https://haszno.com/hu/allasok/kulso/614318) – Elvetia · **69**
-- [Senior Key Account Manager](https://haszno.com/hu/allasok/kulso/614317) – Elvetia · **69**
-- [HR Generalist/-in 60%](https://haszno.com/hu/allasok/kulso/611162) – Elvetia · **73**
-- [Associate specialist - Advanced Cell Models](https://haszno.com/hu/allasok/kulso/608934) – Elvetia · **76**
-- [Stagiaire Ressources Humaines (Pré-HEG / MPC 3+1)](https://haszno.com/hu/allasok/kulso/608932) – Elvetia · **74**
-- [Global Business Planning Transformation Lead](https://haszno.com/hu/allasok/kulso/608929) – Elvetia · **76**
-- [NeStep Talent in Legal R&amp;D](https://haszno.com/hu/allasok/kulso/608927) – Elvetia · **74**
-- [Logistiker\:in EFZ](https://haszno.com/hu/allasok/kulso/608926) – Elvetia · **74**
-- [Senior Food Category Engineer](https://haszno.com/hu/allasok/kulso/556146) – Elvetia · **72**
-- [Sales Development Lead Premium Vending](https://haszno.com/hu/allasok/kulso/556126) – Elvetia · **72**
-- [Opérateur·trice de Production, 5x8](https://haszno.com/hu/allasok/kulso/555054) – Elvetia · **72**
-- [Applied AI Engineering Specialist](https://haszno.com/hu/allasok/kulso/555053) – Elvetia · **72**
-- [Senior R&amp;D Specialist, System Development - Nespresso R&amp;D](https://haszno.com/hu/allasok/kulso/555052) – Elvetia · **74**
-- [Horeca Account Manager](https://haszno.com/hu/allasok/kulso/549089) – Elvetia · **72**
-- [Global Procurement Manager - Vitamins](https://haszno.com/hu/allasok/kulso/549088) – Elvetia · **74**
-- [Spécialiste Automation](https://haszno.com/hu/allasok/kulso/549087) – Elvetia · **72**
-- [Analytical Chemistry Intern for Food Research](https://haszno.com/hu/allasok/kulso/549086) – Elvetia · **72**
-- [Regulatory and Scientific Affairs Senior Manager](https://haszno.com/hu/allasok/kulso/549085) – Elvetia · **72**
-- [Category Clinical Strategy Manager](https://haszno.com/hu/allasok/kulso/549083) – Elvetia · **76**
-- [Head of Connected Consumer Experience](https://haszno.com/hu/allasok/kulso/545885) – Elvetia · **72**
-- [Manufacturing Management Intern](https://haszno.com/hu/allasok/kulso/545285) – Elvetia · **74**
-- [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/545284) – Elvetia · **74**
-- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **67**
+- [Group Leader Bioinformatics &amp; Data Analytics](https://haszno.com/hu/allasok/kulso/683089) – Elvetia · **76**
+- [Coffee Machine Innovation Intern](https://haszno.com/hu/allasok/kulso/670613) – Elvetia · **78**
+- [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Elvetia · **78**
+- [NBS Senior Project Manager](https://haszno.com/hu/allasok/kulso/622075) – Elvetia · **71**
+- [R&amp;D Innovation Partnerships Lead](https://haszno.com/hu/allasok/kulso/622074) – Elvetia · **71**
+- [Technicien-ne Facilities &amp; Maintenance Infrastructures](https://haszno.com/hu/allasok/kulso/622073) – Elvetia · **71**
+- [Digital &amp; Automation Manager](https://haszno.com/hu/allasok/kulso/622072) – Elvetia · **71**
+- [Talent Acquisition Partner - Randstad contract for Nestlé](https://haszno.com/hu/allasok/kulso/618011) – Elvetia · **73**
+- [Chef de Partie](https://haszno.com/hu/allasok/kulso/617465) – Elvetia · **71**
+- [Crew Leiter/-in Special Products](https://haszno.com/hu/allasok/kulso/617460) – Elvetia · **73**
+- [Z-EUR Real Estate Lead](https://haszno.com/hu/allasok/kulso/614321) – Elvetia · **71**
+- [Spatial Intelligence Intern](https://haszno.com/hu/allasok/kulso/614320) – Elvetia · **73**
+- [Digital Asset Coordinator (Librarian)](https://haszno.com/hu/allasok/kulso/614319) – Elvetia · **73**
+- [Building Information Modeler](https://haszno.com/hu/allasok/kulso/614318) – Elvetia · **71**
+- [Senior Key Account Manager](https://haszno.com/hu/allasok/kulso/614317) – Elvetia · **71**
+- [HR Generalist/-in 60%](https://haszno.com/hu/allasok/kulso/611162) – Elvetia · **75**
+- [Associate specialist - Advanced Cell Models](https://haszno.com/hu/allasok/kulso/608934) – Elvetia · **78**
+- [Stagiaire Ressources Humaines (Pré-HEG / MPC 3+1)](https://haszno.com/hu/allasok/kulso/608932) – Elvetia · **76**
+- [Global Business Planning Transformation Lead](https://haszno.com/hu/allasok/kulso/608929) – Elvetia · **78**
+- [NeStep Talent in Legal R&amp;D](https://haszno.com/hu/allasok/kulso/608927) – Elvetia · **76**
+- [Logistiker\:in EFZ](https://haszno.com/hu/allasok/kulso/608926) – Elvetia · **76**
+- [Senior Food Category Engineer](https://haszno.com/hu/allasok/kulso/556146) – Elvetia · **74**
+- [Sales Development Lead Premium Vending](https://haszno.com/hu/allasok/kulso/556126) – Elvetia · **74**
+- [Opérateur·trice de Production, 5x8](https://haszno.com/hu/allasok/kulso/555054) – Elvetia · **74**
+- [Applied AI Engineering Specialist](https://haszno.com/hu/allasok/kulso/555053) – Elvetia · **74**
+- [Senior R&amp;D Specialist, System Development - Nespresso R&amp;D](https://haszno.com/hu/allasok/kulso/555052) – Elvetia · **76**
+- [Horeca Account Manager](https://haszno.com/hu/allasok/kulso/549089) – Elvetia · **74**
+- [Global Procurement Manager - Vitamins](https://haszno.com/hu/allasok/kulso/549088) – Elvetia · **76**
+- [Spécialiste Automation](https://haszno.com/hu/allasok/kulso/549087) – Elvetia · **74**
+- [Analytical Chemistry Intern for Food Research](https://haszno.com/hu/allasok/kulso/549086) – Elvetia · **74**
+- [Regulatory and Scientific Affairs Senior Manager](https://haszno.com/hu/allasok/kulso/549085) – Elvetia · **74**
+- [Category Clinical Strategy Manager](https://haszno.com/hu/allasok/kulso/549083) – Elvetia · **78**
+- [Head of Connected Consumer Experience](https://haszno.com/hu/allasok/kulso/545885) – Elvetia · **74**
+- [Manufacturing Management Intern](https://haszno.com/hu/allasok/kulso/545285) – Elvetia · **76**
+- [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/545284) – Elvetia · **76**
+- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/543012) – Elvetia · **69**
 
 ## Neural Concept (1)
 
@@ -190,7 +186,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Insurance Operations &amp; Clinical Trials Specialist (temp.…](https://haszno.com/hu/allasok/kulso/717445) – Elvetia · **76** · 🆕
+- [Insurance Operations &amp; Clinical Trials Specialist (temp.…](https://haszno.com/hu/allasok/kulso/717445) – Elvetia · **76**
 - [Administrative Business Partner (Temporary for 2 years)](https://haszno.com/hu/allasok/kulso/710117) – Elvetia · **74**
 - [Packaging &amp; Distribution Engineer (temporary, Digital…](https://haszno.com/hu/allasok/kulso/708873) – Elvetia · **78**
 - [Bioassay Laboratory Associate (2-Year Temporary Contract,…](https://haszno.com/hu/allasok/kulso/708871) – Elvetia · **78**

@@ -122,9 +122,9 @@ Haszno Score: **64**/100
 
 ## TSMG (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Slovak Voice Recording Participant (Native Slovak Speaker)](https://haszno.com/hu/allasok/kulso/571501) – Slovakia · remote · **79**
+- [Slovak Voice Recording Participant (Native Slovak Speaker)](https://haszno.com/hu/allasok/kulso/571501) – Slovakia · remote · **74**
 
 ## Veselá veda Slovensko o.z. (5)
 
@@ -150,7 +150,7 @@ Haszno Score: **79**/100
 
 ## Welo Global (2)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **63**
+- [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **61**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **61**

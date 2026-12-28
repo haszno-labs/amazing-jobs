@@ -1,10 +1,48 @@
 # United States – Egyesült Államok
 
-9,524 open jobs · 6,700 companies · Haszno Score 72/100 · 🆕 121 new in 24 h
+9,533 open jobs · 6,708 companies · Haszno Score 72/100 · 🆕 175 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · [3](us-3.md) · **4**
+
+## Steers and Ears, LLC (1)
+
+Haszno Score: **74**/100
+
+- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/705279) – Alma Center, WI · **74**
+
+## Stegemoller Land &amp; Cattle LLC (1)
+
+Haszno Score: **70**/100
+
+- [Ranch worker](https://haszno.com/hu/allasok/kulso/701731) – Priddy, TX · **70**
+
+## Stellus Rx (2)
+
+Haszno Score: **68**/100
+
+- [Population Health Pharmacist - Spanish Speaking](https://haszno.com/hu/allasok/kulso/517101) – United States · **68**
+- [Population Health Pharmacy Technician I - Spanish Speaking](https://haszno.com/hu/allasok/kulso/513231) – United States · **68**
+
+## STEPHEN CARR PROPERTY SERVICES LLC (2)
+
+Haszno Score: **70**/100
+
+- [Landscape laborer](https://haszno.com/hu/allasok/kulso/704711) – York, ME · **71**
+- [General laborer](https://haszno.com/hu/allasok/kulso/704497) – York, ME · **68**
+
+## Stephen Myers (1)
+
+Haszno Score: **69**/100
+
+- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/698796) – Elkton, KY · **69**
+
+## Stephens Partnership (1)
+
+Haszno Score: **69**/100
+
+- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/700948) – Helena, AR · **69**
 
 ## Sterling Construction Contractors, LLC (3)
 
@@ -2897,9 +2935,9 @@ Haszno Score: **70**/100
 
 ## TripActions (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Senior Manager, Resource Orchestration (WFM)](https://haszno.com/hu/allasok/kulso/573012) – United States · remote · **77**
+- [Senior Manager, Resource Orchestration (WFM)](https://haszno.com/hu/allasok/kulso/573012) – United States · remote · **75**
 - [Navan Premier, Team Lead](https://haszno.com/hu/allasok/kulso/533409) – United States · remote · **73**
 - [Event Travel Manager](https://haszno.com/hu/allasok/kulso/533403) – United States · remote · **75**
 
@@ -3493,6 +3531,13 @@ Haszno Score: **78**/100
 
 - [Associate Systems Admin](https://haszno.com/hu/allasok/kulso/680003) – United States · **80**
 - [Assoc Eng Syst Admin - Incident Response Support Team](https://haszno.com/hu/allasok/kulso/582884) – United States · **75**
+
+## Unite Us (2)
+
+Haszno Score: **77**/100
+
+- [Events Manager](https://haszno.com/hu/allasok/kulso/746623) – United States · remote · **76** · 🆕
+- [Operations Analyst](https://haszno.com/hu/allasok/kulso/746618) – United States · remote · **78** · 🆕
 
 ## United Concrete Company (1)
 
@@ -4326,9 +4371,9 @@ Haszno Score: **75**/100
 
 ## Voltera Power (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Design Manager (EV Infrastructure)](https://haszno.com/hu/allasok/kulso/504394) – United States · remote · **70**
+- [Design Manager (EV Infrastructure)](https://haszno.com/hu/allasok/kulso/504394) – United States · remote · **73**
 
 ## Von Christianson (1)
 
@@ -4587,6 +4632,12 @@ Haszno Score: **71**/100
 Haszno Score: **66**/100
 
 - [Dryland Farm/Livestock Worker](https://haszno.com/hu/allasok/kulso/701899) – Lavina, MT · **66**
+
+## WalkMe (1)
+
+Haszno Score: **71**/100
+
+- [Event Manager - Contract](https://haszno.com/hu/allasok/kulso/746639) – United States · remote · **71** · 🆕
 
 ## Wall Brothers Orchards INC (1)
 
@@ -5708,10 +5759,10 @@ Haszno Score: **78**/100
 
 ## WorkWave (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Account Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/652083) – United States · remote · **85**
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/573040) – United States · remote · **80**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/573040) – United States · remote · **78**
 - [Account Executive - SMB Sales](https://haszno.com/hu/allasok/kulso/520863) – United States · remote · **78**
 
 ## World Fuel Services (2)
@@ -5768,19 +5819,18 @@ Haszno Score: **74**/100
 
 - [Horticultural Worker I](https://haszno.com/hu/allasok/kulso/705368) – Greenville, NC · **74**
 
-## Wpromote (9)
+## Wpromote (8)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Manager, Technical Account Management](https://haszno.com/hu/allasok/kulso/662013) – United States · **77**
 - [Associate Director, B2B Strategy](https://haszno.com/hu/allasok/kulso/602421) – United States · remote · **77**
-- [Director, Paid Search](https://haszno.com/hu/allasok/kulso/573002) – United States · remote · **73**
-- [Senior Manager, Paid Search B2B](https://haszno.com/hu/allasok/kulso/572994) – United States · remote · **73**
-- [Senior Director, B2B Media Strategy](https://haszno.com/hu/allasok/kulso/572990) – United States · remote · **73**
-- [Senior Director, Client Services B2B](https://haszno.com/hu/allasok/kulso/572989) – United States · remote · **73**
-- [Senior Director, Client Strategy (Media Strategy)](https://haszno.com/hu/allasok/kulso/572988) – United States · remote · **75**
-- [Manager, Organic Social](https://haszno.com/hu/allasok/kulso/572984) – United States · remote · **77**
-- [Director, Strategic Partnerships &amp; Digital Media Investment](https://haszno.com/hu/allasok/kulso/485041) – United States · remote · **75**
+- [Director, Paid Search](https://haszno.com/hu/allasok/kulso/573002) – United States · remote · **71**
+- [Senior Manager, Paid Search B2B](https://haszno.com/hu/allasok/kulso/572994) – United States · remote · **71**
+- [Senior Director, B2B Media Strategy](https://haszno.com/hu/allasok/kulso/572990) – United States · remote · **71**
+- [Senior Director, Client Services B2B](https://haszno.com/hu/allasok/kulso/572989) – United States · remote · **71**
+- [Senior Director, Client Strategy (Media Strategy)](https://haszno.com/hu/allasok/kulso/572988) – United States · remote · **73**
+- [Manager, Organic Social](https://haszno.com/hu/allasok/kulso/572984) – United States · remote · **75**
 
 ## WPS Health Solutions (1)
 
@@ -5996,10 +6046,10 @@ Haszno Score: **60**/100
 
 ## YipitData (6)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Senior Sales Executive, Strategic Banking](https://haszno.com/hu/allasok/kulso/573000) – United States · remote · **75**
-- [Solutions Engineering Analyst](https://haszno.com/hu/allasok/kulso/572997) – United States · remote · **75**
+- [Senior Sales Executive, Strategic Banking](https://haszno.com/hu/allasok/kulso/573000) – United States · remote · **73**
+- [Solutions Engineering Analyst](https://haszno.com/hu/allasok/kulso/572997) – United States · remote · **73**
 - [Data Scientist, Corporate](https://haszno.com/hu/allasok/kulso/520825) – United States · remote · **71**
 - [IAM Engineer](https://haszno.com/hu/allasok/kulso/520822) – United States · remote · **71**
 - [Manager, Sales Development](https://haszno.com/hu/allasok/kulso/520820) – United States · remote · **71**

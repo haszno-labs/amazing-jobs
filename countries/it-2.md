@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,174 open jobs · 1,088 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+4,170 open jobs · 1,087 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2679,7 +2679,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **76**/100
 
-- [Account Director, Southern Europe - Public Sector](https://haszno.com/hu/allasok/kulso/737182) – Italy · remote · **76** · 🆕
+- [Account Director, Southern Europe - Public Sector](https://haszno.com/hu/allasok/kulso/737182) – Italy · remote · **76**
 
 ## Tufin (1)
 
@@ -2756,9 +2756,9 @@ Haszno Score: **75**/100
 
 ## Welo Global (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Ads Quality Rater - Italian (Italy)](https://haszno.com/hu/allasok/kulso/572755) – Italy · remote · **63**
+- [Ads Quality Rater - Italian (Italy)](https://haszno.com/hu/allasok/kulso/572755) – Italy · remote · **61**
 
 ## Work &amp; Work SA (2)
 

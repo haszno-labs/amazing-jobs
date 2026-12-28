@@ -1,14 +1,13 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-165 open jobs · 102 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+165 open jobs · 102 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Gyógyszeripari Analitikus](https://haszno.com/hu/allasok/kulso/741100) – Xellia Gyogyszervegyeszeti Kft. – Budapest · **78** · 🆕
 - [Minőségbiztosító gyógyszerész (Felelős személy)](https://haszno.com/hu/allasok/kulso/741103) – Profession Services – Hungary · **77** · 🆕
-- [Felnőtt SZAKÁPOLÓ / ÁPOLÓ](https://haszno.com/hu/allasok/kulso/710611) – Mozgássérültek Budapesti Egyesülete / Budapest Association of People with Disabilities – Budapest · **85** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -62,9 +61,9 @@ Haszno Score: **75**/100
 
 ## Bar And Barber Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Barber](https://haszno.com/hu/allasok/kulso/571951) – Hungary · **65**
+- [Barber](https://haszno.com/hu/allasok/kulso/571951) – Hungary · **63**
 
 ## Beck And Partners Kft. (1)
 
@@ -177,9 +176,9 @@ Haszno Score: **70**/100
 
 ## Cogstate (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **80**
+- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **82**
 
 ## Delirest Magyarország Kft. (1)
 
@@ -458,7 +457,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Felnőtt SZAKÁPOLÓ / ÁPOLÓ](https://haszno.com/hu/allasok/kulso/710611) – Budapest · **85** · 🆕
+- [Felnőtt SZAKÁPOLÓ / ÁPOLÓ](https://haszno.com/hu/allasok/kulso/710611) – Budapest · **85**
 
 ## Nagyatadi Kórház (2)
 
@@ -635,9 +634,9 @@ Haszno Score: **84**/100
 
 ## Tovabb Elni Egyesulet (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Perbal · **78**
+- [Gondozó](https://haszno.com/hu/allasok/kulso/571952) – Perbal · **76**
 - [Ápoló](https://haszno.com/hu/allasok/kulso/516026) – Perbal · **76**
 
 ## University of Debrecen (1)

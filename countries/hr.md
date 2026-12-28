@@ -54,9 +54,9 @@ Haszno Score: **62**/100
 
 ## Welo Global (1)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
-- [Ads Quality Rater - Croatian (Croatia)](https://haszno.com/hu/allasok/kulso/572752) – Croatia · remote · **63**
+- [Ads Quality Rater - Croatian (Croatia)](https://haszno.com/hu/allasok/kulso/572752) – Croatia · remote · **61**
 
 ## Zscaler (1)
 

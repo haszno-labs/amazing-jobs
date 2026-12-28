@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-450 open jobs · 265 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+451 open jobs · 266 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Ügyfélszolgálati operátor (m/w/d) - német nyelvű B2B ügyfélszolgálat (Sales)](https://haszno.com/hu/allasok/kulso/745767) – Concentrix – Pécs · **84** · 🆕
 - [Büfé eladó](https://haszno.com/hu/allasok/kulso/740987) – Helo Kft. – Szeged · **78** · 🆕
 - [Indoor sales](https://haszno.com/hu/allasok/kulso/741040) – World Express Freight Kft. – Szolnok · **78** · 🆕
 - [Sales Manager - Hungary and Bulgaria](https://haszno.com/hu/allasok/kulso/735199) – DNV – Budapest · **74** · 🆕
@@ -331,6 +332,12 @@ Haszno Score: **73**/100
 - [Backstage host / hostess belvárosi szórakozóhelyen](https://haszno.com/hu/allasok/kulso/499352) – Erzsebet · **78**
 - [Hostess / Host](https://haszno.com/hu/allasok/kulso/499349) – Hungary · **70**
 - [Host/hostess - Király utca](https://haszno.com/hu/allasok/kulso/349611) – Hungary · **67**
+
+## Concentrix (1)
+
+Haszno Score: **84**/100
+
+- [Ügyfélszolgálati operátor (m/w/d) - német nyelvű B2B ügyfélszolgálat (Sales)](https://haszno.com/hu/allasok/kulso/745767) – Pécs · **84** · 🆕
 
 ## CoolPeople s. r. o. (1)
 
@@ -742,9 +749,9 @@ Haszno Score: **71**/100
 
 ## Human Telex Advertising Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [Host, Hostess](https://haszno.com/hu/allasok/kulso/192950) – Hungary · **65**
+- [Host, Hostess](https://haszno.com/hu/allasok/kulso/192950) – Hungary · **61**
 
 ## Humanfield Kft. (2)
 
@@ -1553,9 +1560,9 @@ Haszno Score: **72**/100
 
 ## Sunsitive Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Értékesítő](https://haszno.com/hu/allasok/kulso/571970) – Fót · **73**
+- [Értékesítő](https://haszno.com/hu/allasok/kulso/571970) – Fót · **71**
 
 ## SZENTKIRÁLYI MAGYARORSZÁG (3)
 

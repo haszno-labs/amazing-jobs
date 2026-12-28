@@ -155,10 +155,10 @@ Haszno Score: **65**/100
 
 ## Dandy (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Mexico · remote · **84**
-- [Customer Onboarding Operations Manager](https://haszno.com/hu/allasok/kulso/630843) – Mexico · remote · **80**
+- [Customer Onboarding Operations Manager](https://haszno.com/hu/allasok/kulso/630843) – Mexico · remote · **75**
 - [Senior Manager, Customer Expansion](https://haszno.com/hu/allasok/kulso/491977) – Mexico · remote · **73**
 
 ## DIDI Global (1)
@@ -426,9 +426,9 @@ Haszno Score: **70**/100
 
 ## Precision Medicine Group (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [In-House CRA II (Mexico)](https://haszno.com/hu/allasok/kulso/630849) – Mexico · remote · **85**
+- [In-House CRA II (Mexico)](https://haszno.com/hu/allasok/kulso/630849) – Mexico · remote · **80**
 - [In-House CRA I (Mexico)](https://haszno.com/hu/allasok/kulso/512769) – Mexico · remote · **78**
 
 ## Prointegrate (1)

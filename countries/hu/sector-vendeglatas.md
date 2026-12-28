@@ -474,10 +474,10 @@ Haszno Score: **73**/100
 
 ## Plazs Nyar Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Beach staff](https://haszno.com/hu/allasok/kulso/572095) – Siófok · **76**
-- [Pultos](https://haszno.com/hu/allasok/kulso/572094) – Siófok · **76**
+- [Beach staff](https://haszno.com/hu/allasok/kulso/572095) – Siófok · **74**
+- [Pultos](https://haszno.com/hu/allasok/kulso/572094) – Siófok · **74**
 
 ## Predor Systems Kft. (1)
 

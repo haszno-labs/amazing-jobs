@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-349 open jobs · 244 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+349 open jobs · 244 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -445,10 +445,10 @@ Haszno Score: **85**/100
 
 ## Europe Tanacsado Kft. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Pályázati elszámoló (Monitoring projektmenedzser)](https://haszno.com/hu/allasok/kulso/571914) – Hungary · **68**
-- [Pályázatíró gyakornok](https://haszno.com/hu/allasok/kulso/571911) – Hungary · **73**
+- [Pályázati elszámoló (Monitoring projektmenedzser)](https://haszno.com/hu/allasok/kulso/571914) – Hungary · **66**
+- [Pályázatíró gyakornok](https://haszno.com/hu/allasok/kulso/571911) – Hungary · **71**
 
 ## EverAI (2)
 
@@ -943,9 +943,9 @@ Haszno Score: **75**/100
 
 ## MET Group (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Talent acquisition partner](https://haszno.com/hu/allasok/kulso/483563) – Hungary · remote · **74**
+- [Talent acquisition partner](https://haszno.com/hu/allasok/kulso/483563) – Hungary · remote · **71**
 
 ## Mind-Diák Iskolaszövetkezet (35)
 
@@ -1095,9 +1095,9 @@ Haszno Score: **75**/100
 
 ## Obudai Egyesitett (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Gazdasági előadó](https://haszno.com/hu/allasok/kulso/571912) – Bolcsodek · **65**
+- [Gazdasági előadó](https://haszno.com/hu/allasok/kulso/571912) – Bolcsodek · **63**
 
 ## Optesz Opus Zrt. (1)
 

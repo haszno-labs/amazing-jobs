@@ -315,9 +315,9 @@ Haszno Score: **78**/100
 
 ## Cushman Wakefield Kft. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Statutory Accountant](https://haszno.com/hu/allasok/kulso/572071) – Hungary · **72**
+- [Senior Statutory Accountant](https://haszno.com/hu/allasok/kulso/572071) – Hungary · **70**
 
 ## Darwin Recruitment (2)
 
@@ -690,9 +690,9 @@ Haszno Score: **83**/100
 
 ## Ipackchem Kft. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Collection Specialist (French language knowledge preferred)](https://haszno.com/hu/allasok/kulso/572073) – Hungary · **68**
+- [Collection Specialist (French language knowledge preferred)](https://haszno.com/hu/allasok/kulso/572073) – Hungary · **66**
 
 ## ITC WORLDWIDE (1)
 
@@ -1050,9 +1050,9 @@ Haszno Score: **85**/100
 
 ## Norsk Hydro (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **71**
+- [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **73**
 
 ## Nova Human Resources Kft. (1)
 
