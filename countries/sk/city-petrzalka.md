@@ -322,9 +322,9 @@ Haszno Score: **70**/100
 
 ## NAY a.s. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
-- [Elektrošpecialista/tka pre NAY (Bratislava Aupark)](https://haszno.com/hu/allasok/kulso/595235) – Petržalka · **70**
+- [Elektrošpecialista/tka pre NAY (Bratislava Aupark)](https://haszno.com/hu/allasok/kulso/595235) – Petržalka · **72**
 - [Elektrošpecialista/tka pre NAY (Bratislava, OC Danubia)](https://haszno.com/hu/allasok/kulso/567238) – Panónska cesta 38A, Petržalka · **79**
 
 ## Neovízia s. r. o. (1)

@@ -6,6 +6,21 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
+## Energotel,a.s. (4)
+
+Haszno Score: **80**/100
+
+- [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Bratislava · **76**
+- [IT Operations Manager / Manažér/ka prevádzky IT systémov (m/ž)](https://haszno.com/hu/allasok/kulso/565881) – Miletičova, Bratislava · **78**
+- [Project Manager – IT &amp; Telco / Projektový manažér/ka (m/ž)](https://haszno.com/hu/allasok/kulso/565791) – Miletičova 7, Bratislava · **82**
+- [NOC/SOC Team Leader / Vedúci/a tímu dohľadového centra (m/ž)](https://haszno.com/hu/allasok/kulso/565548) – Miletičova 7, Bratislava · **82**
+
+## Energy Edge ZC s. r. o. (1)
+
+Haszno Score: **65**/100
+
+- [Elektrikár/Silnoprúd](https://haszno.com/hu/allasok/kulso/566238) – Bystrická 1617, Žarnovica · **65**
+
 ## ENGO, s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -3563,10 +3578,11 @@ Haszno Score: **70**/100
 
 - [Sales manager - obchodný zástupca](https://haszno.com/hu/allasok/kulso/594582) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **70**
 
-## iClinic plus s.r.o. (1)
+## iClinic plus s.r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **75**/100
 
+- [Očný lekár/lekárka - oftalmológ/oftalmologička](https://haszno.com/hu/allasok/kulso/753898) – Bratislava · **82** · 🆕
 - [Zdravotná sestra/zdravotná sestra inštrumentárka](https://haszno.com/hu/allasok/kulso/595117) – Bratislava · **68**
 
 ## ICT industrial construction technologies s. r. o. (1)

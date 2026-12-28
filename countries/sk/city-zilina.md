@@ -86,10 +86,10 @@ Haszno Score: **71**/100
 
 ## Biedronka (Jeronimo Martins Slovensko, s. r. o.) (2)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
 - [Vedúci zmeny (m/ž) - Férová odmena až 1550 EUR mesačne](https://haszno.com/hu/allasok/kulso/608894) – Žilina · **74**
-- [Zástupca manažéra predajne (m/ž) - Férová odmena od 1800 EUR mesačne](https://haszno.com/hu/allasok/kulso/595044) – Žilina · **62**
+- [Zástupca manažéra predajne (m/ž) - Férová odmena od 1800 EUR mesačne](https://haszno.com/hu/allasok/kulso/595044) – Žilina · **67**
 
 ## BILLA s.r.o. (6)
 
@@ -571,9 +571,9 @@ Haszno Score: **67**/100
 
 ## NAY a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Elektrošpecialista/tka pre NAY (Žilina, OC Dubeň)](https://haszno.com/hu/allasok/kulso/585846) – Vysokoškolákov, Žilina · **79**
+- [Elektrošpecialista/tka pre NAY (Žilina, OC Dubeň)](https://haszno.com/hu/allasok/kulso/585846) – Vysokoškolákov, Žilina · **81**
 
 ## NEBBIA, s. r. o. (1)
 
@@ -708,10 +708,10 @@ Haszno Score: **74**/100
 
 ## PROPLUSCO spol. s r. o. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Hľadáme brigádnikov do pekárne \| Výpomoc medzi sviatkami \| Balenie pečiva](https://haszno.com/hu/allasok/kulso/610854) – Žilina · **76**
-- [Inventúry v predajniach s oblečením \| Doprava zo Žiliny zabezpečená!](https://haszno.com/hu/allasok/kulso/580629) – Žilina · **69**
+- [Hľadáme brigádnikov do pekárne \| Výpomoc medzi sviatkami \| Balenie pečiva](https://haszno.com/hu/allasok/kulso/610854) – Žilina · **78**
+- [Inventúry v predajniach s oblečením \| Doprava zo Žiliny zabezpečená!](https://haszno.com/hu/allasok/kulso/580629) – Žilina · **71**
 
 ## PSK elektro s.r.o. (1)
 

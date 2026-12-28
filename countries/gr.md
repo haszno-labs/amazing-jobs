@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-24 open jobs · 16 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+24 open jobs · 16 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -76,10 +76,10 @@ Haszno Score: **70**/100
 
 ## Netcompany (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **76**
-- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **76**
+- [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **71**
 
 ## Neurocom S.A. (2)
 

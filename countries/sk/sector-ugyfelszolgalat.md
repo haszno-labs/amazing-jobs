@@ -155,9 +155,9 @@ Haszno Score: **88**/100
 
 ## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/636620) – Prešov · **78**
+- [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/636620) – Prešov · **80**
 
 ## Roche (1)
 

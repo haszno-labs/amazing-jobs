@@ -1,12 +1,8 @@
 # Székesfehérvár · Hungary – Magyarország
 
-80 open jobs · 55 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+80 open jobs · 55 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Agromilk Co. ltd. – Székesfehérvár · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -18,7 +14,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **85**/100
 
-- [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Székesfehérvár · **85** · 🆕
+- [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Székesfehérvár · **85**
 
 ## Ananda Hungary Kft. (1)
 

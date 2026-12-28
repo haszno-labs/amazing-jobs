@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,623 open jobs · 1,095 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
+4,620 open jobs · 1,094 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1603,9 +1603,9 @@ Haszno Score: **73**/100
 
 ## Caralex Recruitment Limited (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Geotechnical Engineer](https://haszno.com/hu/allasok/kulso/654676) – Exeter, England, UK · **77**
+- [Geotechnical Engineer](https://haszno.com/hu/allasok/kulso/654676) – Exeter, England, UK · **72**
 
 ## Career Legal (1)
 
@@ -3428,9 +3428,9 @@ Haszno Score: **84**/100
 - [Part-Time Multi-Skilled Maintenance Operative / Handyperson](https://haszno.com/hu/allasok/kulso/613403) – Wokingham · **84**
 - [Transport Manager](https://haszno.com/hu/allasok/kulso/611925) – Rochdale · **84**
 
-## GitLab (16)
+## GitLab (14)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Major Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/737157) – United Kingdom · remote · **83**
 - [Strategic Pursuits Account Executive, UKI](https://haszno.com/hu/allasok/kulso/706236) – United Kingdom · remote · **83**
@@ -3446,8 +3446,6 @@ Haszno Score: **78**/100
 - [Associate Backend Engineer](https://haszno.com/hu/allasok/kulso/504136) – United Kingdom · remote · **74**
 - [Engineering Manager, Architecture Engineering](https://haszno.com/hu/allasok/kulso/504134) – United Kingdom · remote · **76**
 - [Senior Product Manager, Authentication](https://haszno.com/hu/allasok/kulso/504131) – United Kingdom · remote · **76**
-- [Staff Backend Engineer, SF Extensibility and Ecosystem](https://haszno.com/hu/allasok/kulso/453310) – UK Only · remote · **64**
-- [Senior Backend Engineer, GitLab Orbit](https://haszno.com/hu/allasok/kulso/436998) – UK Only · remote · **66**
 
 ## GKR International (2)
 
@@ -3718,10 +3716,10 @@ Haszno Score: **79**/100
 
 ## Hawk-Eye Innovations (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Treasury &amp; Accounts Receivable](https://haszno.com/hu/allasok/kulso/563817) – Basingstoke · remote · **84**
-- [Senior Software Architect](https://haszno.com/hu/allasok/kulso/563815) – United Kingdom · remote · **78**
+- [Treasury &amp; Accounts Receivable](https://haszno.com/hu/allasok/kulso/563817) – Basingstoke · remote · **86**
+- [Senior Software Architect](https://haszno.com/hu/allasok/kulso/563815) – United Kingdom · remote · **80**
 
 ## Hawksworth (2)
 
@@ -4585,12 +4583,6 @@ Haszno Score: **77**/100
 
 - [Cloud Engineers - Azure/AWS, Terraform, CI/CD](https://haszno.com/hu/allasok/kulso/617428) – London · **80**
 - [New Business Development - Sales, Customer Facing](https://haszno.com/hu/allasok/kulso/556522) – Tunbridge Wells · **74**
-
-## JumpCloud (1)
-
-Haszno Score: **64**/100
-
-- [Manager, Channel Sales - United Kingdom](https://haszno.com/hu/allasok/kulso/470067) – UK Only · remote · **64**
 
 ## Just IT (4)
 
@@ -6640,9 +6632,9 @@ Haszno Score: **73**/100
 
 ## Pigment (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Senior GenAI Engineer - AI Backbone Community (UK)](https://haszno.com/hu/allasok/kulso/686348) – London, England, UK · remote · **83**
+- [Senior GenAI Engineer - AI Backbone Community (UK)](https://haszno.com/hu/allasok/kulso/686348) – London, England, UK · remote · **81**
 
 ## Pine Services Group (1)
 

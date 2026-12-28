@@ -241,10 +241,10 @@ Haszno Score: **67**/100
 
 ## SLOVENSKÉ LIEČEBNÉ KÚPELE PIEŠŤANY, a.s. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Upratovačka](https://haszno.com/hu/allasok/kulso/594664) – Piešťany · **71**
-- [Chyžná](https://haszno.com/hu/allasok/kulso/560028) – Piešťany · **70**
+- [Chyžná](https://haszno.com/hu/allasok/kulso/560028) – Piešťany · **75**
 - [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/557643) – Piešťany · **77**
 - [Masér](https://haszno.com/hu/allasok/kulso/554639) – Piešťany · **80**
 

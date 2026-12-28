@@ -254,9 +254,9 @@ Haszno Score: **65**/100
 
 ## TERNO real estate s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Regionálny manažér (M/Ž) (oddelenie predaja) pre Stredné Slovensko](https://haszno.com/hu/allasok/kulso/585198) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **79**
+- [Regionálny manažér (M/Ž) (oddelenie predaja) pre Stredné Slovensko](https://haszno.com/hu/allasok/kulso/585198) – Trenčiansky kraj, Žilinský kraj, Banskobystrický kraj · **81**
 
 ## TESCO STORES SR, a.s. (1)
 

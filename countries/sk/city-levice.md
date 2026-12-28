@@ -1,8 +1,12 @@
 # Levice · Slovakia – Szlovákia
 
-96 open jobs · 36 companies · Haszno Score 74/100
+97 open jobs · 37 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Brigáda v novootvorenom McDonald´s Levice, ktorú si vieš prispôsobiť!](https://haszno.com/hu/allasok/kulso/753853) – McDonald's – Levice · **66** · 🆕
 
 ## „FÉNIX”, Zariadenie sociálnych služieb Levice (1)
 
@@ -197,6 +201,12 @@ Haszno Score: **79**/100
 Haszno Score: **69**/100
 
 - [Pracuj ako operátor/ka výroby v Leviciach!](https://haszno.com/hu/allasok/kulso/585182) – Levice · **69**
+
+## McDonald's (1)
+
+Haszno Score: **66**/100
+
+- [Brigáda v novootvorenom McDonald´s Levice, ktorú si vieš prispôsobiť!](https://haszno.com/hu/allasok/kulso/753853) – Levice · **66** · 🆕
 
 ## MERKURY SHOP s.r.o. (1)
 

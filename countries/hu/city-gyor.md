@@ -249,10 +249,10 @@ Haszno Score: **78**/100
 
 ## Mind-Diák Iskolaszövetkezet (3)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Győr · **88**
-- [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/564024) – Győr · **77**
+- [Műszaki ügyintéző](https://haszno.com/hu/allasok/kulso/564024) – Győr · **79**
 - [Műszaki ügyintéző - diákmunka](https://haszno.com/hu/allasok/kulso/507707) – Győr · **78**
 
 ## Off Highway Hungary Kft. (2)

@@ -1,6 +1,6 @@
 # Trenčín · Slovakia – Szlovákia
 
-148 open jobs · 99 companies · Haszno Score 71/100
+148 open jobs · 99 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -389,10 +389,10 @@ Haszno Score: **79**/100
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (2)
 
-Haszno Score: **54**/100
+Haszno Score: **59**/100
 
-- [Špecialista/ špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Trenčín (OC Laugaricio)](https://haszno.com/hu/allasok/kulso/579328) – Trenčín · **54**
-- [Špecialista/ špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Trenčín (OC MAX)](https://haszno.com/hu/allasok/kulso/579258) – Trenčín · **54**
+- [Špecialista/ špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Trenčín (OC Laugaricio)](https://haszno.com/hu/allasok/kulso/579328) – Trenčín · **59**
+- [Špecialista/ špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Trenčín (OC MAX)](https://haszno.com/hu/allasok/kulso/579258) – Trenčín · **59**
 
 ## Penta Bank, a. s. (1)
 
@@ -503,11 +503,11 @@ Haszno Score: **81**/100
 
 ## TERNO real estate s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Trenčín](https://haszno.com/hu/allasok/kulso/578975) – Trenčín · **79**
-- [Predavač Pokladník (M/Ž) Terno - Trenčín](https://haszno.com/hu/allasok/kulso/576681) – Trenčín · **79**
-- [KRAJ potravín Predavač Pokladník (M/Ž) Trenčín](https://haszno.com/hu/allasok/kulso/576679) – Trenčín · **79**
+- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Trenčín](https://haszno.com/hu/allasok/kulso/578975) – Trenčín · **81**
+- [Predavač Pokladník (M/Ž) Terno - Trenčín](https://haszno.com/hu/allasok/kulso/576681) – Trenčín · **81**
+- [KRAJ potravín Predavač Pokladník (M/Ž) Trenčín](https://haszno.com/hu/allasok/kulso/576679) – Trenčín · **81**
 - [Zástupca vedúceho predajne (M/Ž) TERNO - Trenčín](https://haszno.com/hu/allasok/kulso/555069) – Trenčín · **79**
 
 ## TESCO STORES SR, a.s. (1)

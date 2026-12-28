@@ -326,9 +326,9 @@ Haszno Score: **82**/100
 
 ## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Klientsky/a poradca/poradkyňa - Zvolen](https://haszno.com/hu/allasok/kulso/592765) – Zvolen · **73**
+- [Klientsky/a poradca/poradkyňa - Zvolen](https://haszno.com/hu/allasok/kulso/592765) – Zvolen · **75**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

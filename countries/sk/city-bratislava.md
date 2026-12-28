@@ -1,15 +1,21 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,457 open jobs · 960 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
+2,463 open jobs · 961 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Legend – Bratislava · **76** · 🆕
 - [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Dalux – Bratislava · **73** · 🆕
 - [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
 - [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
+- [Očný lekár/lekárka - oftalmológ/oftalmologička](https://haszno.com/hu/allasok/kulso/753898) – iClinic plus s.r.o. – Bratislava · **82** · 🆕
+- [Senior Data Engineer (Python \| SQL \| Azure Databricks)](https://haszno.com/hu/allasok/kulso/753868) – UNIQA 4WARD, organizačná zložka – Bratislava · **71** · 🆕
+- [Prime bankár/ka II - Bratislava](https://haszno.com/hu/allasok/kulso/753864) – UniCredit Bank Czech Republic and Slovakia, a. s. – Bratislava · **84** · 🆕
+- [Vodič retraku s platným VZV preukazom na jednu zmenu v Bratislave! (Ref. č.\: 496829)](https://haszno.com/hu/allasok/kulso/753860) – PROPLUSCO spol. s r. o. – Bratislava · **78** · 🆕
+- [Predavač obsluhovaného úseku (M/Ž) TERNO Bratislava - Petržalka- Staňte sa súčasťou novej predajne na Jasovskej ulici](https://haszno.com/hu/allasok/kulso/753858) – TERNO real estate s.r.o. – Bratislava · **86** · 🆕
+- [Predavač obsluhovaného úseku (M/Ž) Terno Bratislava - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/753856) – TERNO real estate s.r.o. – Bratislava · **86** · 🆕
 - [Realitný maklér \| Realitná maklérka - aj začiatočník](https://haszno.com/hu/allasok/kulso/752479) – TODATI s. r. o. – Ševčenkova 34, Petržalka, Bratislava · **61** · 🆕
 - [Projektant/Technický architekt (m/ž) - program REVIT (Ref. č.\: A4646)](https://haszno.com/hu/allasok/kulso/752476) – Manuvia, a. s. – Bratislava · **78** · 🆕
 - [Skladník / vodič – sklad a rozvoz tovaru (m/ž)](https://haszno.com/hu/allasok/kulso/752475) – Manuvia, a. s. – Bratislava · **78** · 🆕
@@ -1710,7 +1716,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **79**/100
 
-- [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587058) – Bratislava · **82**
+- [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587058) – Bratislava · **84**
 - [Process and Quality Manager with German](https://haszno.com/hu/allasok/kulso/545602) – Bratislava · **81**
 - [Principal Python Engineer](https://haszno.com/hu/allasok/kulso/545206) – Bratislava · **79**
 - [Senior AI Expert – Methodology &amp; Innovation](https://haszno.com/hu/allasok/kulso/545064) – Bratislava · **79**
@@ -2813,10 +2819,11 @@ Haszno Score: **67**/100
 
 - [Asistent(ka) generálneho riaditeľa](https://haszno.com/hu/allasok/kulso/608951) – Bratislava · **67**
 
-## iClinic plus s.r.o. (1)
+## iClinic plus s.r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **75**/100
 
+- [Očný lekár/lekárka - oftalmológ/oftalmologička](https://haszno.com/hu/allasok/kulso/753898) – Bratislava · **82** · 🆕
 - [Zdravotná sestra/zdravotná sestra inštrumentárka](https://haszno.com/hu/allasok/kulso/595117) – Bratislava · **68**
 
 ## iFix s. r. o. (1)
@@ -4304,9 +4311,9 @@ Haszno Score: **79**/100
 
 ## NAY a.s. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
-- [Elektrošpecialista/tka pre NAY (Bratislava Avion)](https://haszno.com/hu/allasok/kulso/595229) – Bratislava · **70**
+- [Elektrošpecialista/tka pre NAY (Bratislava Avion)](https://haszno.com/hu/allasok/kulso/595229) – Bratislava · **72**
 - [Špecialista/tka skladu a výdaja pre NAY (Bratislava, OC Avion)](https://haszno.com/hu/allasok/kulso/566004) – Bratislava · **82**
 
 ## Nedbalova 10 s.r.o. (1)
@@ -5092,21 +5099,22 @@ Haszno Score: **69**/100
 - [Hľadáme recepčnú/ho (ž/m) na rezidentský bytový dom v modernom centre BA.](https://haszno.com/hu/allasok/kulso/592633) – Bratislava · **65**
 - [Hľadáme pracovníka bezpečnosti m/ž na polyfunkčný objekt v lukratívnom centre BA !](https://haszno.com/hu/allasok/kulso/565164) – Bratislava · **72**
 
-## PROPLUSCO spol. s r. o. (18)
+## PROPLUSCO spol. s r. o. (19)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Senior účtovník/ účtovníčka](https://haszno.com/hu/allasok/kulso/636618) – Bratislava · **74**
-- [Chceš sa podieľať sa na tvorbe, ktorá poteší zberateľov po celom svete? Hľadáme rezača zberateľských kariet!](https://haszno.com/hu/allasok/kulso/608455) – Bratislava · **74**
-- [Dokladanie tovaru v známom potravinovom reťazci \| nástup ihneď!](https://haszno.com/hu/allasok/kulso/595213) – Bratislava · **58**
-- [Jednoduchá manuálna práca – čistenie stavebných dielov.](https://haszno.com/hu/allasok/kulso/590293) – Bratislava · **69**
-- [Obchodný zástupca pre akvizíciu](https://haszno.com/hu/allasok/kulso/587192) – Bratislava · **64**
-- [Hľadáš flexibilnú brigádu? \| Balenie objednávok \| Výplata každý týždeň](https://haszno.com/hu/allasok/kulso/587066) – Bratislava · **67**
-- [Brigáda v sklade kníh a publikácií \| Práca počas pracovných dní \| Nástup možný ihneď](https://haszno.com/hu/allasok/kulso/585578) – Bratislava · **67**
-- [Hľadáme brigádnikov na január \| Počítanie tovaru \| Bratislava a okolie](https://haszno.com/hu/allasok/kulso/584392) – Bratislava · **72**
-- [Jednoduchá práca pri Bratislave \| Hraničné priechody Jarovce a Čunovo \| Denné zmeny](https://haszno.com/hu/allasok/kulso/584253) – Bratislava · **74**
-- [Hľadáme šikovných ľudí na výpomoc na hraničných priechodoch \| Jarovce a Čunovo \| Pondelok až piatok](https://haszno.com/hu/allasok/kulso/576712) – Bratislava · **66**
-- [Koordinátor/ka projektov a tímu v logistickej spoločnosti](https://haszno.com/hu/allasok/kulso/576636) – Bratislava · **73**
+- [Vodič retraku s platným VZV preukazom na jednu zmenu v Bratislave! (Ref. č.\: 496829)](https://haszno.com/hu/allasok/kulso/753860) – Bratislava · **78** · 🆕
+- [Senior účtovník/ účtovníčka](https://haszno.com/hu/allasok/kulso/636618) – Bratislava · **76**
+- [Chceš sa podieľať sa na tvorbe, ktorá poteší zberateľov po celom svete? Hľadáme rezača zberateľských kariet!](https://haszno.com/hu/allasok/kulso/608455) – Bratislava · **76**
+- [Dokladanie tovaru v známom potravinovom reťazci \| nástup ihneď!](https://haszno.com/hu/allasok/kulso/595213) – Bratislava · **60**
+- [Jednoduchá manuálna práca – čistenie stavebných dielov.](https://haszno.com/hu/allasok/kulso/590293) – Bratislava · **71**
+- [Obchodný zástupca pre akvizíciu](https://haszno.com/hu/allasok/kulso/587192) – Bratislava · **66**
+- [Hľadáš flexibilnú brigádu? \| Balenie objednávok \| Výplata každý týždeň](https://haszno.com/hu/allasok/kulso/587066) – Bratislava · **69**
+- [Brigáda v sklade kníh a publikácií \| Práca počas pracovných dní \| Nástup možný ihneď](https://haszno.com/hu/allasok/kulso/585578) – Bratislava · **69**
+- [Hľadáme brigádnikov na január \| Počítanie tovaru \| Bratislava a okolie](https://haszno.com/hu/allasok/kulso/584392) – Bratislava · **74**
+- [Jednoduchá práca pri Bratislave \| Hraničné priechody Jarovce a Čunovo \| Denné zmeny](https://haszno.com/hu/allasok/kulso/584253) – Bratislava · **76**
+- [Hľadáme šikovných ľudí na výpomoc na hraničných priechodoch \| Jarovce a Čunovo \| Pondelok až piatok](https://haszno.com/hu/allasok/kulso/576712) – Bratislava · **68**
+- [Koordinátor/ka projektov a tímu v logistickej spoločnosti](https://haszno.com/hu/allasok/kulso/576636) – Bratislava · **75**
 - [Máš VZV preukaz? Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/575099) – Bratislava · **67**
 - [VIANOČNÁ BRIGÁDA – NOČNÉ DOKLADANIE TOVARU \| 20. a 22. 12. 2026](https://haszno.com/hu/allasok/kulso/566248) – Bratislava · **70**
 - [Balenie a príprava objednávok \| Flexibilné zmeny a týždenná výplata.](https://haszno.com/hu/allasok/kulso/557757) – Bratislava · **64**
@@ -6159,9 +6167,9 @@ Haszno Score: **66**/100
 
 ## Stomatológia BL s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Zubný asistent / zdravotná sestra v zabehnutej zubnej klinike v Bratislave](https://haszno.com/hu/allasok/kulso/587934) – Čajakova 25, Bratislava · **64**
+- [Zubný asistent / zdravotná sestra v zabehnutej zubnej klinike v Bratislave](https://haszno.com/hu/allasok/kulso/587934) – Čajakova 25, Bratislava · **67**
 
 ## STRABAG (3)
 
@@ -6472,34 +6480,36 @@ Haszno Score: **80**/100
 - [Predajca / predajkyňa osobných a úžitkových automobilov](https://haszno.com/hu/allasok/kulso/567018) – Bratislava · **82**
 - [Správca/správkyňa vozového parku osobných a užitkových vozidiel](https://haszno.com/hu/allasok/kulso/553419) – Bratislava · **82**
 
-## TERNO real estate s.r.o. (44)
+## TERNO real estate s.r.o. (46)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [Predavač Pokladník (M/Ž) Terno Bratislava - Zlaté Piesky](https://haszno.com/hu/allasok/kulso/593879) – Bratislava · **70**
-- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/593878) – Bratislava · **70**
-- [Predavač obsluhovaného úseku (M/Ž) TERNO Bratislava - Petržalka- Staňte sa súčasťou novej predajne na Jasovskej ulici](https://haszno.com/hu/allasok/kulso/592168) – Bratislava · **75**
-- [Predavač obsluhovaného úseku (M/Ž) Terno Bratislava - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/592163) – Bratislava · **75**
-- [Kraj potravín - Predavač obsluhovaného úseku (M/Ž) Bratislava - Petržalka](https://haszno.com/hu/allasok/kulso/588151) – Bratislava · **79**
-- [Predavač obsluhovaného úseku (M/Ž) TERNO - Bratislava - Ružinov](https://haszno.com/hu/allasok/kulso/588142) – Bratislava · **79**
-- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Staré mesto](https://haszno.com/hu/allasok/kulso/588136) – Bratislava · **79**
-- [Predavač Pokladník (M/Ž) TERNO Bratislava - Lamač](https://haszno.com/hu/allasok/kulso/587795) – Bratislava · **79**
-- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Ružinov](https://haszno.com/hu/allasok/kulso/585633) – Bratislava · **79**
-- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Nové mesto](https://haszno.com/hu/allasok/kulso/585632) – Bratislava · **79**
-- [Pokladník - Predavač (M/Ž) TERNO Bratislava - Devínska Nová Ves](https://haszno.com/hu/allasok/kulso/585631) – Bratislava · **79**
-- [Predavač Pokladník (M/Ž) TERNO Bratislava - Staré mesto](https://haszno.com/hu/allasok/kulso/585235) – Bratislava · **79**
-- [KRAJ potravín Predavač Pokladník (M/Ž) Bratislava - Ružinov](https://haszno.com/hu/allasok/kulso/585233) – Bratislava · **79**
-- [KRAJ potravín Predavač obsluhovaného úseku (M/Ž) Bratislava - Nové mesto](https://haszno.com/hu/allasok/kulso/585232) – Bratislava · **79**
-- [Predavač Pokladník (M/Ž) Terno Bratislava - Petržalka](https://haszno.com/hu/allasok/kulso/585202) – Bratislava · **79**
-- [KRAJ potravín Predavač Pokladník (M/Ž) Bratislava - Nové mesto](https://haszno.com/hu/allasok/kulso/585201) – Bratislava · **79**
-- [KRAJ potravín Predavač obsluhovaného úseku (M/Ž) Bratislava - Ružinov](https://haszno.com/hu/allasok/kulso/585200) – Bratislava · **79**
-- [KRAJ potravín Predavač Pokladník (M/Ž) Bratislava - Petržalka](https://haszno.com/hu/allasok/kulso/585199) – Bratislava · **79**
-- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Rusovce](https://haszno.com/hu/allasok/kulso/582345) – Bratislava · **79**
-- [KRAJ potravín Predavač Pokladník (M/Ž) Bratislava - Rusovce](https://haszno.com/hu/allasok/kulso/582344) – Bratislava · **79**
-- [Predavač obsluhovaného úseku (M/Ž) Terno Bratislava - Vrakuňa](https://haszno.com/hu/allasok/kulso/581836) – Bratislava · **79**
-- [KRAJ potravín Predavač obsluhovaného úseku (M/Ž) Bratislava - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/581835) – Bratislava · **79**
-- [Predavač obsluhovaného úseku (M/Ž) Terno Bratislava - Dlhé Diely](https://haszno.com/hu/allasok/kulso/576683) – Bratislava · **79**
-- [Predavač Pokladník (M/Ž) Terno Bratislava - Nové mesto](https://haszno.com/hu/allasok/kulso/576680) – Bratislava · **79**
+- [Predavač obsluhovaného úseku (M/Ž) TERNO Bratislava - Petržalka- Staňte sa súčasťou novej predajne na Jasovskej ulici](https://haszno.com/hu/allasok/kulso/753858) – Bratislava · **86** · 🆕
+- [Predavač obsluhovaného úseku (M/Ž) Terno Bratislava - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/753856) – Bratislava · **86** · 🆕
+- [Predavač Pokladník (M/Ž) Terno Bratislava - Zlaté Piesky](https://haszno.com/hu/allasok/kulso/593879) – Bratislava · **72**
+- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/593878) – Bratislava · **72**
+- [Predavač obsluhovaného úseku (M/Ž) TERNO Bratislava - Petržalka- Staňte sa súčasťou novej predajne na Jasovskej ulici](https://haszno.com/hu/allasok/kulso/592168) – Bratislava · **77**
+- [Predavač obsluhovaného úseku (M/Ž) Terno Bratislava - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/592163) – Bratislava · **77**
+- [Kraj potravín - Predavač obsluhovaného úseku (M/Ž) Bratislava - Petržalka](https://haszno.com/hu/allasok/kulso/588151) – Bratislava · **81**
+- [Predavač obsluhovaného úseku (M/Ž) TERNO - Bratislava - Ružinov](https://haszno.com/hu/allasok/kulso/588142) – Bratislava · **81**
+- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Staré mesto](https://haszno.com/hu/allasok/kulso/588136) – Bratislava · **81**
+- [Predavač Pokladník (M/Ž) TERNO Bratislava - Lamač](https://haszno.com/hu/allasok/kulso/587795) – Bratislava · **81**
+- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Ružinov](https://haszno.com/hu/allasok/kulso/585633) – Bratislava · **81**
+- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Nové mesto](https://haszno.com/hu/allasok/kulso/585632) – Bratislava · **81**
+- [Pokladník - Predavač (M/Ž) TERNO Bratislava - Devínska Nová Ves](https://haszno.com/hu/allasok/kulso/585631) – Bratislava · **81**
+- [Predavač Pokladník (M/Ž) TERNO Bratislava - Staré mesto](https://haszno.com/hu/allasok/kulso/585235) – Bratislava · **81**
+- [KRAJ potravín Predavač Pokladník (M/Ž) Bratislava - Ružinov](https://haszno.com/hu/allasok/kulso/585233) – Bratislava · **81**
+- [KRAJ potravín Predavač obsluhovaného úseku (M/Ž) Bratislava - Nové mesto](https://haszno.com/hu/allasok/kulso/585232) – Bratislava · **81**
+- [Predavač Pokladník (M/Ž) Terno Bratislava - Petržalka](https://haszno.com/hu/allasok/kulso/585202) – Bratislava · **81**
+- [KRAJ potravín Predavač Pokladník (M/Ž) Bratislava - Nové mesto](https://haszno.com/hu/allasok/kulso/585201) – Bratislava · **81**
+- [KRAJ potravín Predavač obsluhovaného úseku (M/Ž) Bratislava - Ružinov](https://haszno.com/hu/allasok/kulso/585200) – Bratislava · **81**
+- [KRAJ potravín Predavač Pokladník (M/Ž) Bratislava - Petržalka](https://haszno.com/hu/allasok/kulso/585199) – Bratislava · **81**
+- [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Rusovce](https://haszno.com/hu/allasok/kulso/582345) – Bratislava · **81**
+- [KRAJ potravín Predavač Pokladník (M/Ž) Bratislava - Rusovce](https://haszno.com/hu/allasok/kulso/582344) – Bratislava · **81**
+- [Predavač obsluhovaného úseku (M/Ž) Terno Bratislava - Vrakuňa](https://haszno.com/hu/allasok/kulso/581836) – Bratislava · **81**
+- [KRAJ potravín Predavač obsluhovaného úseku (M/Ž) Bratislava - Podunajské Biskupice](https://haszno.com/hu/allasok/kulso/581835) – Bratislava · **81**
+- [Predavač obsluhovaného úseku (M/Ž) Terno Bratislava - Dlhé Diely](https://haszno.com/hu/allasok/kulso/576683) – Bratislava · **81**
+- [Predavač Pokladník (M/Ž) Terno Bratislava - Nové mesto](https://haszno.com/hu/allasok/kulso/576680) – Bratislava · **81**
 - [Predavač Pokladník (M/Ž) Terno Bratislava - Ružinov](https://haszno.com/hu/allasok/kulso/575408) – Bratislava · **79**
 - [KRAJ potravín Predavač Pokladník (M/Ž) Bratislava - Jarovce](https://haszno.com/hu/allasok/kulso/575402) – Bratislava · **79**
 - [KRAJ potravín Zástupca vedúceho predajne (M/Ž) Bratislava - Petržalka](https://haszno.com/hu/allasok/kulso/575401) – Bratislava · **79**
@@ -6730,13 +6740,14 @@ Haszno Score: **61**/100
 - [IT Analyst – SAP (m/f)](https://haszno.com/hu/allasok/kulso/592656) – Bratislava · **61**
 - [Senior SAP Integration Architect (m/f)](https://haszno.com/hu/allasok/kulso/592649) – Bratislava · **61**
 
-## UniCredit Bank Czech Republic and Slovakia, a. s. (3)
+## UniCredit Bank Czech Republic and Slovakia, a. s. (4)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Prime bankár/ka II - Bratislava](https://haszno.com/hu/allasok/kulso/594978) – Bratislava · **73**
-- [Klientsky/a poradca/poradkyňa - Bratislava Aupark](https://haszno.com/hu/allasok/kulso/581790) – Bratislava · **77**
-- [Trainee Programme 2027\: Sales, Bratislava (Ref. č.\: 2001577789)](https://haszno.com/hu/allasok/kulso/580635) – Bratislava · **77**
+- [Prime bankár/ka II - Bratislava](https://haszno.com/hu/allasok/kulso/753864) – Bratislava · **84** · 🆕
+- [Prime bankár/ka II - Bratislava](https://haszno.com/hu/allasok/kulso/594978) – Bratislava · **75**
+- [Klientsky/a poradca/poradkyňa - Bratislava Aupark](https://haszno.com/hu/allasok/kulso/581790) – Bratislava · **79**
+- [Trainee Programme 2027\: Sales, Bratislava (Ref. č.\: 2001577789)](https://haszno.com/hu/allasok/kulso/580635) – Bratislava · **79**
 
 ## Unilabs Slovensko, s. r. o. (4)
 
@@ -6758,6 +6769,12 @@ Haszno Score: **70**/100
 - [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/575244) – Krasovského 3986/15, Petržalka, Bratislava · **69**
 - [Tréner predaja poistenia](https://haszno.com/hu/allasok/kulso/557848) – Krasovského 3986/15, Petržalka, Bratislava · **69**
 - [Manažér/ka korporátneho obchodu](https://haszno.com/hu/allasok/kulso/548769) – Krasovského 3986/15, Petržalka, Bratislava · **72**
+
+## UNIQA 4WARD, organizačná zložka (1)
+
+Haszno Score: **71**/100
+
+- [Senior Data Engineer (Python \| SQL \| Azure Databricks)](https://haszno.com/hu/allasok/kulso/753868) – Bratislava · **71** · 🆕
 
 ## UNIQA Group Services (1)
 

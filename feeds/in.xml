@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/in.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T08:11:37.331Z</updated>
+  <updated>2026-12-28T10:11:40.129Z</updated>
+  <entry>
+    <title>Application Engineer – EXL</title>
+    <id>https://haszno.com/hu/allasok/kulso/753717</id>
+    <link href="https://haszno.com/hu/allasok/kulso/753717"/>
+    <published>2026-12-28T09:44:58.528Z</published>
+    <updated>2026-12-28T09:44:58.528Z</updated>
+    <summary>Bengaluru, Karnataka, India · Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>AI-Native Product Engineer – Canibuild Au Pty Ltd</title>
     <id>https://haszno.com/hu/allasok/kulso/752260</id>
@@ -117,14 +125,6 @@
     <published>2026-12-27T12:44:13.394Z</published>
     <updated>2026-12-28T05:11:38.621Z</updated>
     <summary>Noida, Uttar Pradesh, India · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Associate - LCNC Engineer – EXL</title>
-    <id>https://haszno.com/hu/allasok/kulso/735212</id>
-    <link href="https://haszno.com/hu/allasok/kulso/735212"/>
-    <published>2026-12-27T09:41:38.857Z</published>
-    <updated>2026-12-28T05:11:38.621Z</updated>
-    <summary>Noida, Uttar Pradesh, India · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Director Business Development Strategic Accounts – Weekday</title>
@@ -253,6 +253,14 @@
     <published>2026-12-26T06:11:07.000Z</published>
     <updated>2026-12-26T06:11:07.000Z</updated>
     <summary>India · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Associate - LCNC Engineer – EXL</title>
+    <id>https://haszno.com/hu/allasok/kulso/735212</id>
+    <link href="https://haszno.com/hu/allasok/kulso/735212"/>
+    <published>2026-12-26T00:00:00.000Z</published>
+    <updated>2026-12-28T10:11:40.129Z</updated>
+    <summary>Noida, Uttar Pradesh, India · Haszno Score 76/100</summary>
   </entry>
   <entry>
     <title>Senior Manager - Data Privacy &amp; Protection – CoinDCX</title>
@@ -397,13 +405,5 @@
     <published>2026-12-25T12:07:46.000Z</published>
     <updated>2026-12-26T11:11:40.191Z</updated>
     <summary>India · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Quality Assurance and User Acceptance Testing Analyst – Citibank (Switzerland) AG</title>
-    <id>https://haszno.com/hu/allasok/kulso/675655</id>
-    <link href="https://haszno.com/hu/allasok/kulso/675655"/>
-    <published>2026-12-25T11:28:55.000Z</published>
-    <updated>2026-12-25T11:28:55.000Z</updated>
-    <summary>India · Haszno Score 78/100</summary>
   </entry>
 </feed>

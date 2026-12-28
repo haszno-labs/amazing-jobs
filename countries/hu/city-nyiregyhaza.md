@@ -44,9 +44,9 @@ Haszno Score: **75**/100
 
 ## Idomsoft Zrt. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/442427) – Nyíregyháza · **81**
+- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/442427) – Nyíregyháza · **78**
 - [Létesítmény- és flottaüzemeltető](https://haszno.com/hu/allasok/kulso/292455) – Nyíregyháza · **73**
 
 ## Magyar Allamkincstar (1)
@@ -75,10 +75,10 @@ Haszno Score: **68**/100
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **83**/100
+Haszno Score: **84**/100
 
 - [HR gyakornok – Nyíregyháza](https://haszno.com/hu/allasok/kulso/709961) – Nyíregyháza · **88**
-- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559956) – Nyíregyháza · **77**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559956) – Nyíregyháza · **79**
 
 ## Mvm Ugyfelkapcsolati Kft. (1)
 

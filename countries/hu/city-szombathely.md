@@ -80,11 +80,11 @@ Haszno Score: **78**/100
 
 ## Schaeffler (3)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/740930) – Szombathely · **82** · 🆕
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/713970) – Szombathely · **82**
-- [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **82**
+- [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **77**
 
 ## Schaeffler Savaria Kft. (2)
 

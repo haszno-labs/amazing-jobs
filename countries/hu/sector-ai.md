@@ -50,9 +50,9 @@ Haszno Score: **69**/100
 
 ## DATAPAO (1)
 
-Haszno Score: **84**/100
+Haszno Score: **86**/100
 
-- [(Senior) Data Scientist - GenAI](https://haszno.com/hu/allasok/kulso/563754) – Budapest · **84**
+- [(Senior) Data Scientist - GenAI](https://haszno.com/hu/allasok/kulso/563754) – Budapest · **86**
 
 ## Deloitte AG (2)
 
@@ -78,15 +78,15 @@ Haszno Score: **80**/100
 
 ## EWOR (1)
 
-Haszno Score: **91**/100
+Haszno Score: **86**/100
 
-- [Agentic AI Co-Founder / Head of Product (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/654731) – Budapest, Hungary · remote · **91**
+- [Agentic AI Co-Founder / Head of Product (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/654731) – Budapest, Hungary · remote · **86**
 
 ## Hawk-Eye Innovations (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Senior Full Stack Engineer - DemTech](https://haszno.com/hu/allasok/kulso/563814) – Hungary, Budapest · remote · **78**
+- [Senior Full Stack Engineer - DemTech](https://haszno.com/hu/allasok/kulso/563814) – Hungary, Budapest · remote · **80**
 
 ## Hiflylabs (4)
 
@@ -129,9 +129,9 @@ Haszno Score: **75**/100
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
-- [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/559954) – Budapest II. · **75**
+- [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/559954) – Budapest II. · **77**
 - [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/405085) – Budapest II. kerület · **85**
 
 ## OPSWAT (3)

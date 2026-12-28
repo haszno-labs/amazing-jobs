@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 320 new in 24 h
+9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 306 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (320)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (306)
 
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753167) – Deloitte – Austin, TX · **78** · 🆕
 - [Project Engineer](https://haszno.com/hu/allasok/kulso/752227) – Veolia – United States · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Solution Architect - Data &amp; AI Mapping - REMOTE (Philadelphia, PA, US)](https://haszno.com/hu/allasok/kulso/752332) – NTT DATA – United States · **77** · 🆕
 - [Senior Data Engineer, Embedded](https://haszno.com/hu/allasok/kulso/752335) – Shopify – United States · **73** · 🆕
 - [Lead DevOps Engineer](https://haszno.com/hu/allasok/kulso/752334) – ActionKit – United States · **70** · 🆕
-- … 280 more, marked 🆕 in the company list (all parts)
+- … 266 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -638,7 +638,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **69**/100
 
-- [Strategic Partnerships](https://haszno.com/hu/allasok/kulso/742051) – United States · remote · **69** · 🆕
+- [Strategic Partnerships](https://haszno.com/hu/allasok/kulso/742051) – United States · remote · **69**
 
 ## Abe Lewis Farm (1)
 
@@ -1523,7 +1523,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **82**/100
 
-- [Consultant - Absence &amp; Disability Management](https://haszno.com/hu/allasok/kulso/738353) – United States · **85** · 🆕
+- [Consultant - Absence &amp; Disability Management](https://haszno.com/hu/allasok/kulso/738353) – United States · **85**
 - [Human Resources Coordinator](https://haszno.com/hu/allasok/kulso/657564) – United States · **85**
 - [Alliant Summer Intern](https://haszno.com/hu/allasok/kulso/609520) – United States · **80**
 - [Senior IT Business Analyst](https://haszno.com/hu/allasok/kulso/569275) – United States · **78**
@@ -4385,7 +4385,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Lead Engineer (US)](https://haszno.com/hu/allasok/kulso/742048) – United States · remote · **76** · 🆕
+- [Lead Engineer (US)](https://haszno.com/hu/allasok/kulso/742048) – United States · remote · **76**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631303) – United States · **75**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631287) – United States · **75**
 - [Lead Engineer (US)](https://haszno.com/hu/allasok/kulso/631283) – United States · **75**
@@ -7992,7 +7992,7 @@ Haszno Score: **65**/100
 Haszno Score: **75**/100
 
 - [Sr Staff Applied AI Research Engineer](https://haszno.com/hu/allasok/kulso/742930) – United States · **77** · 🆕
-- [Accounting Manager](https://haszno.com/hu/allasok/kulso/738360) – United States · **77** · 🆕
+- [Accounting Manager](https://haszno.com/hu/allasok/kulso/738360) – United States · **77**
 - [Customer Success Engineer](https://haszno.com/hu/allasok/kulso/680091) – United States · **77**
 - [Virtual Sales Account Executive - Splunk Public Sector SLED East](https://haszno.com/hu/allasok/kulso/626963) – United States · **72**
 - [Senior Software Engineer, Security Solution Engineering Platform](https://haszno.com/hu/allasok/kulso/509113) – United States · **70**
@@ -9795,7 +9795,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [NetSuite Account Manager](https://haszno.com/hu/allasok/kulso/738362) – United States · **70** · 🆕
+- [NetSuite Account Manager](https://haszno.com/hu/allasok/kulso/738362) – United States · **70**
 
 ## Cundiff Family Farms (1)
 
@@ -11002,7 +11002,7 @@ Haszno Score: **65**/100
 Haszno Score: **81**/100
 
 - [Remote – MIP Accounting Software Project Manager (Fund Accounting, Government)](https://haszno.com/hu/allasok/kulso/738473) – United States · **81**
-- [Remote – Database Engineer (API Middle Tier / MIP Accounting Integration, Govern](https://haszno.com/hu/allasok/kulso/738365) – United States · **81** · 🆕
+- [Remote – Database Engineer (API Middle Tier / MIP Accounting Integration, Govern](https://haszno.com/hu/allasok/kulso/738365) – United States · **81**
 
 ## Diamond C Ranch (1)
 

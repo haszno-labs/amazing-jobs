@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-27 open jobs · 25 companies · Haszno Score 71/100
+28 open jobs · 25 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -46,13 +46,14 @@ Haszno Score: **68**/100
 
 - [AI Architect](https://haszno.com/hu/allasok/kulso/644049) – Abu Dhabi Emirate, United Arab Emirates · **68**
 
-## CPX (3)
+## CPX (4)
 
 Haszno Score: **73**/100
 
+- [Senior Analyst - SOC Monitoring (UAEN)](https://haszno.com/hu/allasok/kulso/753710) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **76**
 - [Principal Research Engineer (Applied AI)](https://haszno.com/hu/allasok/kulso/685108) – Abu Dhabi Emirate, United Arab Emirates · **72**
 - [Principal Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/685106) – Abu Dhabi Emirate, United Arab Emirates · **72**
-- [Executive Director - Pre-Sales](https://haszno.com/hu/allasok/kulso/654670) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **76**
+- [Executive Director - Pre-Sales](https://haszno.com/hu/allasok/kulso/654670) – Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates · **71**
 
 ## Dalil Information Technology \| UAE (1)
 

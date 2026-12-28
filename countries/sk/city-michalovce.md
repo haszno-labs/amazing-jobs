@@ -1,8 +1,12 @@
 # Michalovce · Slovakia – Szlovákia
 
-40 open jobs · 30 companies · Haszno Score 73/100
+41 open jobs · 31 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Technik/čka BOZP a OPP pre výrobnú spoločnosť](https://haszno.com/hu/allasok/kulso/753870) – SLOVAK INDUSTRIAL GROUP VIHORLAT s.r.o. – Továrenská 6, Michalovce · **77** · 🆕
 
 ## Arimex Bratislava spol. s r.o. (1)
 
@@ -115,6 +119,12 @@ Haszno Score: **69**/100
 Haszno Score: **77**/100
 
 - [Mzdový/á účtovník/čka - fakturant/ka](https://haszno.com/hu/allasok/kulso/607504) – Močarianska 14, Michalovce · **77**
+
+## SLOVAK INDUSTRIAL GROUP VIHORLAT s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Technik/čka BOZP a OPP pre výrobnú spoločnosť](https://haszno.com/hu/allasok/kulso/753870) – Továrenská 6, Michalovce · **77** · 🆕
 
 ## Slovenská sporiteľňa, a.s. (1)
 

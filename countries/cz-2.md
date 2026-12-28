@@ -1,10 +1,43 @@
 # Czechia – Csehország
 
-7,620 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
+7,625 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## IDOP + MIDOM s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [B2B obchodník pro Serviqo – software pro servisní firmy a vývoj na míru](https://haszno.com/hu/allasok/kulso/544139) – Praha · **72**
+
+## IDS - Inženýrské a dopravní stavby Olomouc a.s. (2)
+
+Haszno Score: **68**/100
+
+- [Svářeči](https://haszno.com/hu/allasok/kulso/561720) – Olomouc · **71**
+- [Tesaři](https://haszno.com/hu/allasok/kulso/561001) – Olomouc · **65**
+
+## IDSC, spol. s r.o. (1)
+
+Haszno Score: **63**/100
+
+- [Ruční montážník kosmetických komponentů (M/Ž) - domácí práce](https://haszno.com/hu/allasok/kulso/558805) – Mladá Vožice · **63**
+
+## IdStory (1)
+
+Haszno Score: **55**/100
+
+- [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **55**
+
+## IF FACILITY a.s. (3)
+
+Haszno Score: **65**/100
+
+- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/563171) – Praha · **61**
+- [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/562141) – Bruntál · **65**
+- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/561093) – Praha · **68**
 
 ## IFE-CR,a.s. (1)
 
@@ -4364,332 +4397,333 @@ Haszno Score: **58**/100
 
 - [kuchaři (m+ž)](https://haszno.com/hu/allasok/kulso/564039) – Dobřichovice · **58**
 
-## ManpowerGroup s.r.o. (322)
+## ManpowerGroup s.r.o. (323)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Provozní elektrikář \| Rakovník \| Výrobní firma](https://haszno.com/hu/allasok/kulso/739748) – Středočeský kraj · **86**
-- [Procesní inženýr pro automatizaci](https://haszno.com/hu/allasok/kulso/735338) – Kraj Vysočina · **84**
-- [HR Generalist/Mzdová účetní](https://haszno.com/hu/allasok/kulso/694352) – Pardubický kraj · **82**
-- [Technolog se zaměřením na programování \| Plzeň](https://haszno.com/hu/allasok/kulso/690011) – Plzeňský kraj · **86**
-- [EHS Specialista](https://haszno.com/hu/allasok/kulso/650897) – Kraj Vysočina · **84**
-- [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/650896) – Plzeňský kraj · **82**
-- [Specialista nákupu a skladu](https://haszno.com/hu/allasok/kulso/650895) – Jihočeský kraj · **82**
-- [Pracovník do výroby \| nástup možný ihned](https://haszno.com/hu/allasok/kulso/632461) – Olomoucký kraj · **82**
-- [Servisní technik elektro – budoucí Team Leader](https://haszno.com/hu/allasok/kulso/614962) – Královéhradecký kraj · **84**
-- [Stavbyvedoucí - pozemní stavby](https://haszno.com/hu/allasok/kulso/606102) – Královéhradecký kraj · **84**
-- [Rozpočtář pozemních staveb](https://haszno.com/hu/allasok/kulso/606101) – Královéhradecký kraj · **84**
-- [Site Manager - Stavbyvedoucí pozemních staveb s AJ](https://haszno.com/hu/allasok/kulso/606100) – Jihomoravský kraj · **84**
-- [Statik](https://haszno.com/hu/allasok/kulso/606099) – Moravskoslezský kraj · **84**
-- [Strojírenský technolog/kalkulant](https://haszno.com/hu/allasok/kulso/606098) – Pardubický kraj · **82**
-- [Projektant dopravních staveb](https://haszno.com/hu/allasok/kulso/606097) – Jihomoravský kraj · **86**
-- [Tiskař + náborový příspěvek 100 000 Kč](https://haszno.com/hu/allasok/kulso/606096) – Ústecký kraj · **82**
-- [Cost Engineer \| Vhodné i pro juniory!](https://haszno.com/hu/allasok/kulso/606095) – Jihomoravský kraj · **86**
-- [Servisní technik \| Brno](https://haszno.com/hu/allasok/kulso/606094) – Jihomoravský kraj · **84**
-- [Hlavní inženýr projektu (HIP) – pozemní stavby](https://haszno.com/hu/allasok/kulso/606093) – Jihomoravský kraj · **82**
-- [Technolog se znalostí NJ](https://haszno.com/hu/allasok/kulso/606092) – Plzeňský kraj · **84**
-- [Technik kvality, Zlín](https://haszno.com/hu/allasok/kulso/606091) – Zlínský kraj · **82**
-- [Vedoucí týmu kvality pro moderní závod!](https://haszno.com/hu/allasok/kulso/606090) – Jihomoravský kraj · **84**
-- [Procesní inženýr pro CNC obrábění](https://haszno.com/hu/allasok/kulso/606089) – Královéhradecký kraj · **84**
-- [Lakýrník \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/606088) – Jihomoravský kraj · **84**
-- [CNC Frézař \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/606087) – Jihomoravský kraj · **84**
-- [Stavbyvedoucí](https://haszno.com/hu/allasok/kulso/606084) – Stavby v rámci Královehradeckého, Pardubického a Libereckého kraje Organizace a řízení stavebních prací na pozemních stavbách Vedení týmu pracovníků a koordinace subdodavatelů Dohled nad kvalitou prac · **84**
-- [Obsluha CNC - i pro absolventy \| nástupní bonus 20 000 Kč](https://haszno.com/hu/allasok/kulso/583647) – Olomoucký kraj · **80**
-- [Obráběč strojů - volné víkendy](https://haszno.com/hu/allasok/kulso/583646) – Olomoucký kraj · **80**
-- [Balič \| nástup možný ihned](https://haszno.com/hu/allasok/kulso/583645) – Olomoucký kraj · **80**
-- [Operátor výroby \| praxe není nutná, zaučíme](https://haszno.com/hu/allasok/kulso/583644) – Olomoucký kraj · **80**
-- [Vedoucí výrobní linky - náborový příspěvek 20 000 Kč](https://haszno.com/hu/allasok/kulso/583643) – Olomoucký kraj · **82**
-- [Vedoucí/mistr potravinářské výroby - ranní směna](https://haszno.com/hu/allasok/kulso/583642) – Olomoucký kraj · **82**
-- [Strojní zámečník se znalostí svařování \| Vsetín](https://haszno.com/hu/allasok/kulso/583641) – Zlínský kraj · **82**
-- [Operátor výroby – tmelení, broušení \| nástup ihned](https://haszno.com/hu/allasok/kulso/577475) – Olomoucký kraj · **80**
-- [Montážní dělník \| bez nočních směn \| vhodné i bez zkušeností](https://haszno.com/hu/allasok/kulso/577474) – Olomoucký kraj · **82**
-- [Operátor ve strojírenské výrobě \| zaučíme - až 35 000 Kč](https://haszno.com/hu/allasok/kulso/577473) – Olomoucký kraj · **82**
-- [Elektroúdržbář - 1 směna](https://haszno.com/hu/allasok/kulso/574086) – Kraj Vysočina · **80**
-- [Obsluha CNC či NC soustruhu \| Pouze R/O směna!](https://haszno.com/hu/allasok/kulso/574085) – Jihomoravský kraj · **82**
-- [Konstruktér - strojní či elektro](https://haszno.com/hu/allasok/kulso/574084) – Pardubický kraj · **80**
-- [Operátor výroby (m/ž)](https://haszno.com/hu/allasok/kulso/563797) – Mošnov · **68**
-- [Obsluha strojů a technických zařízení - obsluha stacionárních strojů a zařízení jinde neuvedená](https://haszno.com/hu/allasok/kulso/558553) – Kladno · **73**
-- [Mistr výroby (montáže), Praha](https://haszno.com/hu/allasok/kulso/545358) – Praha · **68**
-- [Stavbyvedoucí – pozemní/liniový](https://haszno.com/hu/allasok/kulso/545357) – Kraj Vysočina · **68**
-- [Kontrolor kvality \| Práce na 2 směny (R/O)!](https://haszno.com/hu/allasok/kulso/545356) – Jihomoravský kraj · **79**
-- [Provozní elektrikář \| Vyškov](https://haszno.com/hu/allasok/kulso/545355) – Jihomoravský kraj · **80**
-- [Lékař/Lékařka se specializací v anesteziologii a intenzivní medicíně nebo algeziologii \| Ústí nad Labem \| až 205 000 Kč](https://haszno.com/hu/allasok/kulso/545151) – Ústecký kraj · **70**
-- [Obchodní zástupce / Obchodní manažer pro Severní Čechy](https://haszno.com/hu/allasok/kulso/545150) – Ústecký kraj · **70**
-- [Řidič autojeřábu - nadstandardní benefity!](https://haszno.com/hu/allasok/kulso/545149) – Olomoucký kraj · **70**
-- [Inženýr výroby a automatizace](https://haszno.com/hu/allasok/kulso/545148) – Plzeňský kraj · **70**
-- [Referent kvality](https://haszno.com/hu/allasok/kulso/545147) – Kraj Vysočina · **68**
-- [Technický dokumentarista](https://haszno.com/hu/allasok/kulso/545146) – Plzeňský kraj · **72**
-- [Senior Quality Engineer \| Greenfield projekt v automotive](https://haszno.com/hu/allasok/kulso/545145) – Ústecký kraj · **68**
-- [Facility Coordinator \| Rozjezd nového logisticko-výrobního centra \| Chomutov](https://haszno.com/hu/allasok/kulso/545144) – Ústecký kraj · **68**
-- [Specialista celních deklarací s angličtinou](https://haszno.com/hu/allasok/kulso/545143) – Jihomoravský kraj · **70**
-- [Project Launch Engineer \| Nové projekty v automotive \| Žatec](https://haszno.com/hu/allasok/kulso/545142) – Ústecký kraj · **68**
-- [Team Leader výroby vlaků \| Staňte se součástí nového mezinárodního projektu](https://haszno.com/hu/allasok/kulso/545141) – Moravskoslezský kraj · **68**
-- [Účetní](https://haszno.com/hu/allasok/kulso/545140) – Pardubický kraj · **70**
-- [Koordinátor dopravy](https://haszno.com/hu/allasok/kulso/545139) – Kraj Vysočina · **70**
-- [Lékař/Lékařka se specializací v anesteziologii a intenzivní medicíně nebo algeziologii \| až 205 000 Kč](https://haszno.com/hu/allasok/kulso/545138) – Plzeňský kraj · **70**
-- [Supervizor výroby pro mezinárodní projekt](https://haszno.com/hu/allasok/kulso/545137) – Moravskoslezský kraj · **68**
-- [Stavbyvedoucí](https://haszno.com/hu/allasok/kulso/545134) – Kraj Vysočina · **70**
-- [Mechanik/ servisní technik výrobních linek, Praha](https://haszno.com/hu/allasok/kulso/545037) – Praha · **70**
-- [Operátor výroby \| Seřizovač strojů](https://haszno.com/hu/allasok/kulso/545036) – Ústecký kraj · **70**
-- [Lakýrník \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/545034) – Blatnice pod Svatým Antonínkem · **70**
-- [CNC Frézař \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/545033) – Blatnice pod Svatým Antonínkem · **70**
-- [Stavbyvedoucí pozemních staveb \| Zlínsko](https://haszno.com/hu/allasok/kulso/545032) – Zlínský kraj · **70**
-- [Výpomoc ve skladu - 190 Kč/hod.](https://haszno.com/hu/allasok/kulso/545031) – Středočeský kraj · **66**
-- [SAP Technical Architect (S/4HANA &amp; BTP)](https://haszno.com/hu/allasok/kulso/545029) – Jihomoravský kraj · **68**
-- [Global IT Security Engineer \| HO \| European Scope](https://haszno.com/hu/allasok/kulso/545028) – Remote work · **70**
-- [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/545026) – Tachov - Kostelec · **68**
-- [Operátor výroby \| okres Benešov](https://haszno.com/hu/allasok/kulso/545025) – Středočeský kraj · **70**
-- [Projektant energetických staveb \| vhodné i pro absolventy](https://haszno.com/hu/allasok/kulso/545024) – Moravskoslezský kraj · **70**
-- [Soustružník / Obráběč kovů \| Ranní směna \| Volné víkendy](https://haszno.com/hu/allasok/kulso/545023) – Královéhradecký kraj · **70**
-- [Operátor výroby - víkendové směny](https://haszno.com/hu/allasok/kulso/545022) – Středočeský kraj · **68**
-- [Operátor výroby - přípravna letadel \| Mošnov \| Mzda až 37 000 Kč](https://haszno.com/hu/allasok/kulso/545021) – Moravskoslezský kraj · **70**
-- [Mistr dopravních staveb - Brno](https://haszno.com/hu/allasok/kulso/545020) – Jihomoravský kraj · **70**
-- [Statik - pozemní stavby](https://haszno.com/hu/allasok/kulso/544819) – Jihomoravský kraj · **68**
-- [Supervisor skladu](https://haszno.com/hu/allasok/kulso/544816) – Středočeský kraj · **73**
-- [Práce v potravinářské výrobě - Olomouc \| Nástup ihned \| Až 40 000 Kč](https://haszno.com/hu/allasok/kulso/544815) – Olomoucký kraj · **73**
-- [New projects leader](https://haszno.com/hu/allasok/kulso/544814) – Středočeský kraj · **73**
-- [Zámečník / obsluha strojů \| od 35 000 Kč](https://haszno.com/hu/allasok/kulso/544813) – Zlínský kraj · **75**
-- [Finanční specialista - flexibilní pracovní doba, 13. plat](https://haszno.com/hu/allasok/kulso/544812) – Moravskoslezský kraj · **73**
-- [Obchodní zástupce pro zahraniční trhy \| Technické B2B prostředí](https://haszno.com/hu/allasok/kulso/544811) – Moravskoslezský kraj · **75**
-- [Projektový manažer výstavby a investic](https://haszno.com/hu/allasok/kulso/544810) – Plzeňský kraj · **73**
-- [Manažer/ka gastronomických konceptů - síť rychlého občerstvení](https://haszno.com/hu/allasok/kulso/544809) – Praha · **73**
-- [Obchodní ředitel - hojení ran](https://haszno.com/hu/allasok/kulso/544808) – Czechia · **65**
-- [Spěchá! Pracovník expedice / skladník VZV - Uherské Hradiště](https://haszno.com/hu/allasok/kulso/544807) – Zlínský kraj · **73**
-- [Senior finanční účetní \| mezinárodní společnost](https://haszno.com/hu/allasok/kulso/544806) – Moravskoslezský kraj · **77**
-- [Mistr tisku](https://haszno.com/hu/allasok/kulso/544805) – Ústecký kraj · **73**
-- [Projektový Manager](https://haszno.com/hu/allasok/kulso/544804) – Ústecký kraj · **73**
-- [Obsluha velínu výroby](https://haszno.com/hu/allasok/kulso/544803) – Ústecký kraj · **75**
-- [Valeo auto - seřizovač ! Svozová doprava zdarma+nástupní bonus 20 000 Kč!](https://haszno.com/hu/allasok/kulso/544802) – Středočeský kraj · **75**
-- [Výrobní operátor \| Potravinářská výroba \| 32.000 Kč + příplatky](https://haszno.com/hu/allasok/kulso/544801) – Zlínský kraj · **73**
-- [Projektant silnoproudých zařízení \| Praha](https://haszno.com/hu/allasok/kulso/544800) – Praha · **73**
-- [Technický specialista stavebních reklamací - Olomouc](https://haszno.com/hu/allasok/kulso/544798) – Olomoucký kraj · **73**
-- [Průmyslový inženýr](https://haszno.com/hu/allasok/kulso/544797) – Plzeňský kraj · **77**
-- [Obráběč/ka kovů\| Až 50 000 \| Jednosměnný provoz](https://haszno.com/hu/allasok/kulso/544796) – Jihomoravský kraj · **73**
-- [Fyzioterapeut / Fyzioterapeutka \| Lázně Bělohrad \| Možnost práce v lázních i centru rehabilitace](https://haszno.com/hu/allasok/kulso/544594) – Královéhradecký kraj · **73**
-- [Polní pokusník](https://haszno.com/hu/allasok/kulso/544593) – Jihomoravský kraj · **73**
-- [Specialista technické dokumentace (Elektro) - absolventi vítáni](https://haszno.com/hu/allasok/kulso/544592) – Plzeňský kraj · **77**
-- [Mistr výroby](https://haszno.com/hu/allasok/kulso/544591) – Středočeský kraj · **73**
-- [Inženýr/ka zákaznické kvality](https://haszno.com/hu/allasok/kulso/544590) – Středočeský kraj · **73**
-- [Financial Controller \| Výrobní společnost \| AJ](https://haszno.com/hu/allasok/kulso/544589) – Plzeňský kraj · **75**
-- [Práce ve výrobě bez nočních směn \| Nový Bydžov](https://haszno.com/hu/allasok/kulso/544588) – Královéhradecký kraj · **75**
-- [Práce ve skladu bez nočních směn \| Skladník/Expedient](https://haszno.com/hu/allasok/kulso/544587) – Královéhradecký kraj · **75**
-- [Nákupčí, Vsetín](https://haszno.com/hu/allasok/kulso/544586) – Okres Vsetín · **73**
-- [Stavbyvedoucí - Pozemní stavby, Ostrava a okolí](https://haszno.com/hu/allasok/kulso/544585) – Moravskoslezský kraj · **75**
-- [IT Technik](https://haszno.com/hu/allasok/kulso/544584) – Liberecký kraj · **73**
-- [Valeo Auto - seřizovač ve výrobě ! Víkendové směny + Náborový bonus 20 000 Kč!](https://haszno.com/hu/allasok/kulso/544583) – Středočeský kraj · **75**
-- [Výrobní dělník/ce \| Krupka \| Až 15 000 Kč \| Pouze 7 směn měsíčně](https://haszno.com/hu/allasok/kulso/544582) – Krupka · **75**
-- [Operátor skladu - Letohrad - jen 2 směny a kariérní růst!](https://haszno.com/hu/allasok/kulso/544581) – Pardubický kraj · **75**
-- [Projektový manažer stavebních zakázek \| Ostrava](https://haszno.com/hu/allasok/kulso/544580) – Moravskoslezský kraj · **73**
-- [Data Analyst \| Credit Risk Department \| Banking \| SQL \| Hybrid \| Prague](https://haszno.com/hu/allasok/kulso/544579) – Prague · **72**
-- [Vydělej si na Vánoce v tiskárně na Chodově! 200 Kč/hod](https://haszno.com/hu/allasok/kulso/544578) – Praha · **66**
-- [Parťák - Nýřany - 3 směny](https://haszno.com/hu/allasok/kulso/544577) – Plzeňský kraj · **75**
-- [SAP FI/CO Functional Consultant \| S/4HANA Projects \| Prague (Hybrid)](https://haszno.com/hu/allasok/kulso/544576) – Prague · **72**
-- [Specialista zákaznické podpory pro logistiku a výrobu](https://haszno.com/hu/allasok/kulso/544575) – Jihomoravský kraj · **73**
-- [PLC &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/544574) – Zlínský kraj · **81**
-- [Technický dozor investora \| Ostrava \| pozemní stavby](https://haszno.com/hu/allasok/kulso/544573) – Moravskoslezský kraj · **79**
-- [Stavební přípravář \| pozemní stavby, Ostrava](https://haszno.com/hu/allasok/kulso/544572) – Moravskoslezský kraj · **79**
-- [Senior rozpočtář staveb \| Ostrava](https://haszno.com/hu/allasok/kulso/544571) – Moravskoslezský kraj · **77**
-- [Elektro konstruktér](https://haszno.com/hu/allasok/kulso/544570) – Jihočeský kraj · **79**
-- [Civil Engineer - elektro](https://haszno.com/hu/allasok/kulso/544369) – Jihomoravský kraj · **79**
-- [Projektant mostních konstrukcí](https://haszno.com/hu/allasok/kulso/544368) – Jihomoravský kraj · **79**
-- [Finanční manažer](https://haszno.com/hu/allasok/kulso/544367) – Kraj Vysočina · **79**
-- [Operátor/ka výroby \| 2 směny \| Brno](https://haszno.com/hu/allasok/kulso/544366) – Jihomoravský kraj · **79**
-- [Rozpočtář/ka staveb – hydroizolace a tepelné izolace.](https://haszno.com/hu/allasok/kulso/544365) – Pardubický kraj · **79**
-- [Stavbyvedoucí](https://haszno.com/hu/allasok/kulso/544364) – Pardubický kraj · **77**
-- [Stavební Přípravář](https://haszno.com/hu/allasok/kulso/544363) – Královéhradecký kraj · **77**
-- [Vedoucí montáže regálových systému - Německo, Španělsko](https://haszno.com/hu/allasok/kulso/544362) – Kraj Vysočina · **77**
-- [Projektový technolog CNC](https://haszno.com/hu/allasok/kulso/544361) – Středočeský kraj · **79**
-- [Hutník neželezných kovů](https://haszno.com/hu/allasok/kulso/544360) – Ústecký kraj · **75**
-- [Facility Manager \| rozvoj areálu, správa budov, investice](https://haszno.com/hu/allasok/kulso/544359) – Moravskoslezský kraj · **77**
-- [Projektant pozemních staveb \| hledáme i absolventy!](https://haszno.com/hu/allasok/kulso/544358) – Moravskoslezský kraj · **79**
-- [Vedoucí projektant pozemních staveb](https://haszno.com/hu/allasok/kulso/544357) – Moravskoslezský kraj · **79**
-- [Elektromontér \| Brno a okolí \| 1 směna](https://haszno.com/hu/allasok/kulso/544356) – Jihomoravský kraj · **79**
-- [Lakýrník - pouze ranní směna!](https://haszno.com/hu/allasok/kulso/544355) – Liberecký kraj · **79**
-- [Servisní Technik \| Produkční tiskové technologie \| Střední Čechy](https://haszno.com/hu/allasok/kulso/544354) – Praha · **77**
-- [Technicko-obchodní zástupce \| Junioři vítáni](https://haszno.com/hu/allasok/kulso/544353) – Plzeňský kraj · **81**
-- [Přípravář staveb \| Praha \| Bydlení zajištěné](https://haszno.com/hu/allasok/kulso/544352) – Plzeňský kraj · **77**
-- [Mistr / stavbyvedoucí \| Praha \| bydlení zajištěno](https://haszno.com/hu/allasok/kulso/544351) – Plzeňský kraj · **77**
-- [Store Manager \| Sport Retail](https://haszno.com/hu/allasok/kulso/544350) – Plzeňský kraj · **79**
-- [Projektant ve stavebnictví](https://haszno.com/hu/allasok/kulso/544349) – Plzeňský kraj · **79**
-- [Seřizovač výrobních linek \| 13. mzda](https://haszno.com/hu/allasok/kulso/544348) – Zlínský kraj · **79**
-- [Projektant elektro \| mzda až 75 000 Kč](https://haszno.com/hu/allasok/kulso/544347) – Plzeňský kraj · **81**
-- [Manažer obchodních zakázek](https://haszno.com/hu/allasok/kulso/544346) – Plzeňský kraj · **79**
-- [Inženýr kvality \| Mezinárodní výrobní společnost](https://haszno.com/hu/allasok/kulso/544345) – Jihomoravský kraj · **81**
-- [Mistr skladu / 51 500 Kč + bonusy](https://haszno.com/hu/allasok/kulso/544169) – Praha · **79**
-- [Projektový vedoucí Elektro](https://haszno.com/hu/allasok/kulso/544168) – Pardubický kraj · **79**
-- [Montér/ka převodovek \| Frýdek-Místek \| 5 týdnů dovolené](https://haszno.com/hu/allasok/kulso/544167) – Moravskoslezský kraj · **79**
-- [CNC soustružník/ce \| Frýdek-Místek \| 5 týdnů dovolené](https://haszno.com/hu/allasok/kulso/544166) – Moravskoslezský kraj · **79**
-- [Pracovník elektroúdržby \| Nástup do kmene](https://haszno.com/hu/allasok/kulso/544165) – Moravskoslezský kraj · **79**
-- [Technolog v potravinářském průmyslu](https://haszno.com/hu/allasok/kulso/544164) – Ústecký kraj · **77**
-- [Operátor kovacích linek \| Příspěvek 18 000 Kč](https://haszno.com/hu/allasok/kulso/544163) – Moravskoslezský kraj · **79**
-- [Obchodní zástupce - stavební technika (nástup možný ihned)](https://haszno.com/hu/allasok/kulso/544162) – Středočeský kraj · **81**
-- [Stavbyvedoucí - projekty od HK po Prahu východ](https://haszno.com/hu/allasok/kulso/544161) – Královéhradecký kraj · **79**
-- [Kalkulant/ka – mostní a dopravní stavby - Olomouc](https://haszno.com/hu/allasok/kulso/544160) – Olomoucký kraj · **79**
-- [Specialista technické přípravy výroby (TPV)](https://haszno.com/hu/allasok/kulso/544159) – Jihočeský kraj · **77**
-- [Specialista diagnostiky a servisu elektroniky](https://haszno.com/hu/allasok/kulso/544158) – Středočeský kraj · **77**
-- [Operations Manager \| Příležitost pro kariérní růst](https://haszno.com/hu/allasok/kulso/544157) – Moravskoslezský kraj · **77**
-- [Finanční controller \| senior i junior](https://haszno.com/hu/allasok/kulso/544156) – Moravskoslezský kraj · **79**
-- [Dispečer/ka dopravy](https://haszno.com/hu/allasok/kulso/544155) – Moravskoslezský kraj · **77**
-- [Strojní zámečník-svářeč, Praha 9](https://haszno.com/hu/allasok/kulso/544154) – Praha · **79**
-- [Montážní dělník – až 35 000 Kč](https://haszno.com/hu/allasok/kulso/544153) – Královéhradecký kraj · **75**
-- [Operátor skladu hosTomice](https://haszno.com/hu/allasok/kulso/544152) – Ústecký kraj · **77**
-- [Inženýr kvality \| Různorodé projekty a mezinárodní prostředí](https://haszno.com/hu/allasok/kulso/544151) – Jihomoravský kraj · **79**
-- [Specialista zaškolování a adaptace nových zaměstnanců s AJ](https://haszno.com/hu/allasok/kulso/544150) – Královéhradecký kraj · **79**
-- [Lakýrník / Lakýrnice - mokré lakování](https://haszno.com/hu/allasok/kulso/544149) – Královéhradecký kraj · **79**
-- [Vývojový konstruktér](https://haszno.com/hu/allasok/kulso/544148) – Plzeňský kraj · **81**
-- [Technik chladicích okruhů / páječ - vhodné pro absolventy](https://haszno.com/hu/allasok/kulso/544147) – Středočeský kraj · **77**
-- [Karosář motorových vozidel \| Volné víkendy](https://haszno.com/hu/allasok/kulso/544146) – Moravskoslezský kraj · **79**
-- [Lakýrník vozidel \| Volné víkendy](https://haszno.com/hu/allasok/kulso/544145) – Moravskoslezský kraj · **79**
-- [Finanční controller - cost controlling](https://haszno.com/hu/allasok/kulso/543969) – Jihomoravský kraj · **77**
-- [Specialista/ka celního řízení](https://haszno.com/hu/allasok/kulso/543968) – Karlovarský kraj · **79**
-- [Specialista BOZP – zkrácený úvazek](https://haszno.com/hu/allasok/kulso/543967) – Středočeský kraj · **79**
-- [Lakýrník \| 5 týdnů dovolené a atraktivní benefity](https://haszno.com/hu/allasok/kulso/543966) – Královéhradecký kraj · **79**
-- [Svářeč \| Stabilní zaměstnání, příspěvek na dojíždění a mzda až 45 000 Kč](https://haszno.com/hu/allasok/kulso/543965) – Královéhradecký kraj · **79**
-- [Pracovník/ce balení \| Ranní směny \| Praha - Horní Počernice](https://haszno.com/hu/allasok/kulso/543964) – Praha · **77**
-- [Automechanik pro kamiony](https://haszno.com/hu/allasok/kulso/543963) – Pardubický kraj · **77**
-- [Procesní inženýr pro vstřikování plastů - kariérní posun pro šikovného seřizovače](https://haszno.com/hu/allasok/kulso/543962) – Královéhradecký kraj · **79**
-- [Stavební manažer](https://haszno.com/hu/allasok/kulso/543961) – Kraj Vysočina · **79**
-- [Obchodně-technický přípravář - ocelové haly](https://haszno.com/hu/allasok/kulso/543960) – Jihomoravský kraj · **81**
-- [Product Manager \| Electrical Drives &amp; Motor Systems](https://haszno.com/hu/allasok/kulso/543959) – Moravskoslezský, Olomoucký, Jihomoravský kraj nebo Praha Odpovědnost za svěřené produktové portfolio a jeho obchodní výsledky Tvorba a realizace produktové strategie Identifikace nových obchodních a p · **77**
-- [Skladník \| Kadaň \| Mzda až 38 600 Kč \| Bez nočních směn](https://haszno.com/hu/allasok/kulso/543958) – Kadaň · **79**
-- [Technik/Specialista kvality \| Ostrov u Stříbra \| Jedna směna](https://haszno.com/hu/allasok/kulso/543957) – Tachov - Kostelec · **79**
-- [Obchodně-technický manažer \| Ústecký a Středočeský kraj \|](https://haszno.com/hu/allasok/kulso/543956) – Ústecký kraj, Středočeský kraj · **79**
-- [Montážní technik regálových systémů \| Evropa \| hrazené ubytování a doprava](https://haszno.com/hu/allasok/kulso/543955) – Zahraničí - ostatní · **79**
-- [Stavbyvedoucí energetických staveb \| EDU, horkovody, SMR](https://haszno.com/hu/allasok/kulso/543954) – Kraj Vysočina · **79**
-- [Projektový manažer pro realizace ocelových hal](https://haszno.com/hu/allasok/kulso/543953) – Jihomoravský kraj · **81**
-- [Skladník s VZV \| Ranní směna \| Až 38.000 Kč](https://haszno.com/hu/allasok/kulso/543952) – Jihomoravský kraj · **77**
-- [Projektant vodohospodářských staveb](https://haszno.com/hu/allasok/kulso/543951) – Moravskoslezský kraj · **77**
-- [Projektant pozemních staveb](https://haszno.com/hu/allasok/kulso/543950) – Moravskoslezský kraj · **77**
-- [Inspektor kvality \| Strojírenská výroba](https://haszno.com/hu/allasok/kulso/543949) – Středočeský kraj · **79**
-- [PLC Programátor \| Automatizace a zahraniční projekty](https://haszno.com/hu/allasok/kulso/543948) – Plzeňský kraj · **77**
-- [Asistent/ka vedení společnosti s ukrajinštinou a němčinou](https://haszno.com/hu/allasok/kulso/543947) – Plzeňský kraj · **77**
-- [Mistr / Stavbyvedoucí - montované haly](https://haszno.com/hu/allasok/kulso/543946) – Jihomoravský kraj · **81**
-- [Obráběč kovů / CNC operátor](https://haszno.com/hu/allasok/kulso/543945) – Jihočeský kraj · **77**
-- [Seřizovač strojů / 1 směna](https://haszno.com/hu/allasok/kulso/543769) – Jihočeský kraj · **79**
-- [Servisní technik /mechanik/ – zahraniční výjezdy](https://haszno.com/hu/allasok/kulso/543768) – Jihočeský kraj · **77**
-- [Stavbyvedoucí - pozemní stavby](https://haszno.com/hu/allasok/kulso/543767) – Jihomoravský kraj · **79**
-- [Specialista podpory dealerské sítě](https://haszno.com/hu/allasok/kulso/543766) – Praha · **76**
-- [Mistr skladu \| Praha - Kněževes \| 1 směna](https://haszno.com/hu/allasok/kulso/543765) – Středočeský kraj · **77**
-- [Obsluha a programování 5-ti osého CNC frézovacího centra - bez nočních!](https://haszno.com/hu/allasok/kulso/543764) – Středočeský kraj · **79**
-- [Testing engineer](https://haszno.com/hu/allasok/kulso/543763) – Moravskoslezský kraj · **77**
-- [Technolog a laborant čerstvého betonu](https://haszno.com/hu/allasok/kulso/543762) – Středočeský kraj · **77**
-- [Asistent/ka představenstva](https://haszno.com/hu/allasok/kulso/543761) – Praha · **77**
-- [Seřizovač/ka pro svařovací stroje a roboty](https://haszno.com/hu/allasok/kulso/543760) – Ústecký kraj · **79**
-- [Náborář \| Staňte se partnerem klientů i kandidátů](https://haszno.com/hu/allasok/kulso/543759) – Ústecký kraj · **77**
-- [Operátor výroby ve ŠKODA AUTO\: vydělejte si od 40 000 Kč!](https://haszno.com/hu/allasok/kulso/543758) – Středočeský kraj · **77**
-- [Technik správy budov a stavebních projektů](https://haszno.com/hu/allasok/kulso/543757) – Liberecký kraj · **77**
-- [Skladník/řidič VZV ve ŠKODA AUTO\: vydělejte si od 40 000 Kč! Ubytování zajištěno!](https://haszno.com/hu/allasok/kulso/543756) – Středočeský kraj · **77**
-- [Seřizovač \| absolventi vítáni](https://haszno.com/hu/allasok/kulso/543755) – Plzeňský kraj · **79**
-- [Vedoucí obchodního oddělení](https://haszno.com/hu/allasok/kulso/543754) – Plzeňský kraj · **77**
-- [Hlavní účetní](https://haszno.com/hu/allasok/kulso/543753) – Pardubický kraj · **74**
-- [Elektrikář nepřetržitý provoz 12ky](https://haszno.com/hu/allasok/kulso/543752) – Královéhradecký kraj · **79**
-- [Inženýr extruze plastů](https://haszno.com/hu/allasok/kulso/543751) – Královéhradecký kraj · **79**
-- [HR Specialista s možností růstu do HR Business Partner role](https://haszno.com/hu/allasok/kulso/543750) – Moravskoslezský kraj · **77**
-- [Stavební technolog](https://haszno.com/hu/allasok/kulso/543749) – Jihomoravský kraj · **79**
-- [Skladník \| Zaučíme i bez praxe - nástup ihned!](https://haszno.com/hu/allasok/kulso/543748) – Olomoucký kraj · **77**
-- [Technicko-výrobní ředitel](https://haszno.com/hu/allasok/kulso/543747) – Kraj Vysočina · **79**
-- [Operátor výroby \| Náborový příspěvek 50 000 Kč](https://haszno.com/hu/allasok/kulso/543746) – Olomoucký kraj · **79**
-- [Brigáda v Primarku na Václavském náměstí](https://haszno.com/hu/allasok/kulso/543745) – Praha · **75**
-- [Projektant mostních a inženýrských konstrukcí, Zlín](https://haszno.com/hu/allasok/kulso/543569) – Zlínský kraj · **75**
-- [Projektant dopravních staveb, Zlín](https://haszno.com/hu/allasok/kulso/543568) – Zlínský kraj · **77**
-- [Staňte se součástí železničního provozu! \| strojvedoucí / vlakvedoucí \| Tmaň](https://haszno.com/hu/allasok/kulso/543567) – Středočeský kraj · **77**
-- [Obchodně-technický zástupce](https://haszno.com/hu/allasok/kulso/543566) – Pardubický kraj · **79**
-- [Pracovník skladu \| mzda od 34 000 kč \| 2 směny \| ubytování zdarma](https://haszno.com/hu/allasok/kulso/543565) – Dobříš · **77**
-- [Operations Data Analyst (SQL &amp; AI Tools)](https://haszno.com/hu/allasok/kulso/543564) – Pardubický kraj · **77**
-- [Obsluha strojů - vrtačka/pila/laser](https://haszno.com/hu/allasok/kulso/543563) – Olomoucký kraj · **77**
-- [Obsluha ohraňovacího lisu \| bez noční - až 45 000 Kč](https://haszno.com/hu/allasok/kulso/543562) – Olomoucký kraj · **77**
-- [Stavbyvedoucí \| průmyslové haly](https://haszno.com/hu/allasok/kulso/543561) – Moravskoslezský kraj · **79**
-- [Přípravář zajímavých stavebních projektů](https://haszno.com/hu/allasok/kulso/543560) – Jihomoravský kraj · **79**
-- [Operátor výroby - nástup možný ihned](https://haszno.com/hu/allasok/kulso/543559) – Olomoucký kraj · **77**
-- [IT Specialista/Specialistka pro výrobní závod](https://haszno.com/hu/allasok/kulso/543558) – Jihomoravský kraj · **77**
-- [Projektový manažer](https://haszno.com/hu/allasok/kulso/543557) – Moravskoslezský kraj · **77**
-- [Projektový manažer pozemních staveb](https://haszno.com/hu/allasok/kulso/543556) – Moravskoslezský kraj · **77**
-- [Výrobní inženýr \| Plzeň - junior/senior](https://haszno.com/hu/allasok/kulso/543555) – Plzeňský kraj · **77**
-- [Business Development / Product Manager CZ/SK](https://haszno.com/hu/allasok/kulso/543554) – Středočeský kraj · **77**
-- [Konstruktér forem](https://haszno.com/hu/allasok/kulso/543553) – Plzeňský kraj · **77**
-- [Nákupčí - specialista dodavatelské kvality (SQA) \| až 65 000 Kč](https://haszno.com/hu/allasok/kulso/543552) – Středočeský kraj · **79**
-- [Inženýr procesů pro region EMEA](https://haszno.com/hu/allasok/kulso/543551) – Plzeňský kraj · **79**
-- [Provozní obsluha \| Posunovač \| Pouze ranní směna \| Až 40 000 Kč](https://haszno.com/hu/allasok/kulso/543550) – Jihomoravský kraj · **79**
-- [Obchodník junior](https://haszno.com/hu/allasok/kulso/543549) – Kraj Vysočina · **79**
-- [Přípravář / Rozpočtář staveb - pozemní stavby](https://haszno.com/hu/allasok/kulso/543548) – Olomoucký kraj · **79**
-- [Operátor výroby 40 000 Kč](https://haszno.com/hu/allasok/kulso/543547) – Praha · **79**
-- [Montér elektro zařízení \| Pouze ranní směna](https://haszno.com/hu/allasok/kulso/543546) – Moravskoslezský kraj · **79**
-- [Skladník až 38 000 Kč](https://haszno.com/hu/allasok/kulso/543545) – Praha · **79**
-- [Obsluha CNC Ohraňovacích lisů \| Náborový příspěvek 20 000 Kč \| Šance i pro absolventy](https://haszno.com/hu/allasok/kulso/543344) – Jihomoravský kraj · **79**
-- [Údržbář výrobního provozu \| Nástup do kmene](https://haszno.com/hu/allasok/kulso/543343) – Moravskoslezský kraj · **79**
-- [Cost Estimator pro výrobní závod!](https://haszno.com/hu/allasok/kulso/543342) – Jihomoravský kraj · **79**
-- [Lešenář / technik lešení - až 65 000 Kč](https://haszno.com/hu/allasok/kulso/543341) – Praha · **77**
-- [Pracovník/ce svařovny \| Pouze ranní a odpolední směna \| Náborový příspěvek 20 000 Kč](https://haszno.com/hu/allasok/kulso/543340) – Jihomoravský kraj · **79**
-- [Projektant technologických celků, procesních zařízení (Praha)](https://haszno.com/hu/allasok/kulso/543339) – Praha · **77**
-- [Elektroprojektant, Praha](https://haszno.com/hu/allasok/kulso/543338) – Praha · **77**
-- [Dělník v textilní výrobě \| Brno \| 13.–14. plat](https://haszno.com/hu/allasok/kulso/543337) – Jihomoravský kraj · **77**
-- [Operátor skladu \| Brno \| 13. - 14. plat](https://haszno.com/hu/allasok/kulso/543336) – Jihomoravský kraj · **79**
-- [Elektrotechnik - oživovač - 1 směna](https://haszno.com/hu/allasok/kulso/543335) – Pardubický kraj · **79**
-- [Plánovač výroby, Vsetín](https://haszno.com/hu/allasok/kulso/543334) – Zlínský kraj · **72**
-- [Konstruktér Junior i Senior](https://haszno.com/hu/allasok/kulso/543333) – Kraj Vysočina · **79**
-- [Operátor výroby - až 40 000,-](https://haszno.com/hu/allasok/kulso/543332) – Královéhradecký kraj · **79**
-- [Projektant elektro silnoproud](https://haszno.com/hu/allasok/kulso/543331) – Moravskoslezský kraj · **81**
-- [Projektant/ka pozemních staveb - obnova krajiny](https://haszno.com/hu/allasok/kulso/543330) – Moravskoslezský kraj · **77**
-- [Finanční analytik - i pro absolventy bez praxe](https://haszno.com/hu/allasok/kulso/543329) – Kraj Vysočina · **79**
-- [Sales manager (elektromechanická řešení)](https://haszno.com/hu/allasok/kulso/543328) – Středočeský kraj · **77**
-- [Administrativa s využitím NJ - příležitost i pro absolventy bez praxe!](https://haszno.com/hu/allasok/kulso/543327) – Kraj Vysočina · **79**
-- [Key Account Manager (investice do nemovitostí)](https://haszno.com/hu/allasok/kulso/543326) – Praha · **79**
-- [Mistr výroby - bez nočních směn](https://haszno.com/hu/allasok/kulso/543325) – Kraj Vysočina · **79**
-- [Key Account Manager / Export Manager (nástup možný ihned!)](https://haszno.com/hu/allasok/kulso/543324) – Středočeský kraj · **79**
-- [Mzdová účetní](https://haszno.com/hu/allasok/kulso/543323) – Plzeňský kraj · **79**
-- [Dispečer kamionové dopravy](https://haszno.com/hu/allasok/kulso/543322) – Pardubický kraj · **79**
-- [Revizní technik \|Technická podpora projektů a realizace](https://haszno.com/hu/allasok/kulso/543321) – Pardubický kraj · **80**
-- [Inženýr kvality](https://haszno.com/hu/allasok/kulso/543320) – Pardubický kraj · **82**
-- [Operátor výroby - nástupní mzda 42 000 Kč (přímo do kmene)](https://haszno.com/hu/allasok/kulso/542966) – Plzeňský kraj · **82**
-- [Procesní Inženýr s AJ](https://haszno.com/hu/allasok/kulso/542964) – Pardubický kraj · **82**
-- [Valeo auto - Operátor výroby ! Svozová doprava zdarma Žatec a Louny !](https://haszno.com/hu/allasok/kulso/542963) – Středočeský kraj · **82**
-- [Valeo auto - Manipulant/operátor logistiky! Svoz zdarma - Žatec a Louny!](https://haszno.com/hu/allasok/kulso/542958) – Středočeský kraj · **82**
-- [Metrolog - technik 3D měření](https://haszno.com/hu/allasok/kulso/542957) – Královéhradecký kraj · **82**
-- [Manažer stavební výroby (zaměření na pozemní stavby), Zlín](https://haszno.com/hu/allasok/kulso/542954) – Zlínský kraj · **80**
-- [Hlavní stavbyvedoucí, Zlín](https://haszno.com/hu/allasok/kulso/542953) – Zlínský kraj · **80**
-- [Plánovač/ka výroby Automotive, Zlín](https://haszno.com/hu/allasok/kulso/542951) – Zlínský kraj · **82**
-- [Stavební rozpočtář \| Zlín](https://haszno.com/hu/allasok/kulso/542950) – Zlínský kraj · **80**
-- [Provozní elektrikář \| Brno \| ubytování zajištěno](https://haszno.com/hu/allasok/kulso/542949) – Jihomoravský kraj · **82**
-- [Plánovač výroby](https://haszno.com/hu/allasok/kulso/542948) – Pardubický kraj · **82**
-- [Operátor výroby](https://haszno.com/hu/allasok/kulso/542947) – Moravskoslezský kraj · **80**
-- [Manažer kvality / Qualified Person (QP)](https://haszno.com/hu/allasok/kulso/542946) – Královéhradecký kraj · **80**
-- [Project manager \| automotive \| Vsetín](https://haszno.com/hu/allasok/kulso/542945) – Zlínský kraj · **80**
-- [Referent/ka logistiky\| materiálové plánování\| Vsetín](https://haszno.com/hu/allasok/kulso/542944) – Zlínský kraj · **80**
-- [Customer Service Specialist \| Automotive](https://haszno.com/hu/allasok/kulso/542943) – Moravskoslezský kraj · **80**
-- [Senior finanční controller](https://haszno.com/hu/allasok/kulso/542942) – Zlínský kraj · **80**
-- [Montér ocelových konstrukcí - Německo 60.000 Kč](https://haszno.com/hu/allasok/kulso/542941) – Jihomoravský kraj · **82**
-- [Finanční účetní \| Klášterec nad Ohří](https://haszno.com/hu/allasok/kulso/542940) – Ústecký kraj · **82**
-- [Specialista rozpočtů pro pozemní stavby](https://haszno.com/hu/allasok/kulso/542939) – Jihomoravský kraj · **82**
-- [Přípravář vodohospodářských staveb](https://haszno.com/hu/allasok/kulso/542938) – Kraj Vysočina · **82**
-- [Strojní zámečník - 1 směna](https://haszno.com/hu/allasok/kulso/542937) – Kraj Vysočina · **82**
-- [Koordinátor podpory cizinců](https://haszno.com/hu/allasok/kulso/542936) – Ústecký kraj · **82**
-- [Specialista logistiky a plánování výroby](https://haszno.com/hu/allasok/kulso/542935) – Karlovarský kraj · **82**
-- [Procesní inženýr](https://haszno.com/hu/allasok/kulso/542934) – Středočeský kraj · **80**
-- [Elektrikář / Elektrikářka - 10km od Náchoda](https://haszno.com/hu/allasok/kulso/541583) – Královéhradecký kraj · **80**
-- [Elektro vývojář DPS \| Ostrava](https://haszno.com/hu/allasok/kulso/541582) – Moravskoslezský kraj · **82**
-- [Projektový manažer \| stavebnictví \| Morava](https://haszno.com/hu/allasok/kulso/541581) – Zlínský kraj · **82**
-- [Hlavní inženýr projektu \| Bonusy ke mzdě](https://haszno.com/hu/allasok/kulso/541580) – Zlínský kraj · **82**
-- [Vývojový konstruktér](https://haszno.com/hu/allasok/kulso/541579) – Středočeský kraj · **82**
-- [Finanční controller](https://haszno.com/hu/allasok/kulso/541578) – Ústecký kraj · **82**
-- [Kalič \| Plzeň \| až 60 000 Kč/měs.](https://haszno.com/hu/allasok/kulso/541577) – Plzeňský kraj · **80**
-- [Manažer externí výroby](https://haszno.com/hu/allasok/kulso/541576) – Plzeňský kraj · **84**
-- [Produktový inženýr junior \| Zlín](https://haszno.com/hu/allasok/kulso/541575) – Zlínský kraj · **80**
-- [Projektový manažer pro technologické projekty](https://haszno.com/hu/allasok/kulso/541574) – Moravskoslezský kraj · **80**
-- [Seřizovač CNC \| Stabilní práce a skvělé benefity](https://haszno.com/hu/allasok/kulso/541573) – Královéhradecký kraj · **80**
-- [Mistr výroby \| Práce na 2 směny (R/O)!](https://haszno.com/hu/allasok/kulso/541572) – Jihomoravský kraj · **82**
-- [Plánovač výroby do stabilní mezinárodní společnosti!](https://haszno.com/hu/allasok/kulso/541571) – Jihomoravský kraj · **82**
-- [Elektromontér s cestováním (celý svět)](https://haszno.com/hu/allasok/kulso/541570) – Plzeňský kraj · **82**
-- [Stavbyvedoucí \| volné pátky \| auto k soukromým účelům](https://haszno.com/hu/allasok/kulso/541569) – Plzeňský kraj · **82**
-- [CNC obráběč \| mzda až 60 000 Kč](https://haszno.com/hu/allasok/kulso/541568) – Plzeňský kraj · **82**
-- [Senior nákupčí](https://haszno.com/hu/allasok/kulso/541567) – Plzeňský kraj · **84**
-- [Předák směny \| svařovna](https://haszno.com/hu/allasok/kulso/541566) – Plzeňský kraj · **82**
-- [Skladník/Expedient](https://haszno.com/hu/allasok/kulso/541565) – Olomoucký kraj · **80**
-- [Specialista prodeje bankovních služeb s certifikací ČNB](https://haszno.com/hu/allasok/kulso/541564) – Czechia · **76**
-- [Technik oživení PLC](https://haszno.com/hu/allasok/kulso/541563) – Pardubický kraj · **82**
-- [Technik kvality \| Tuchoměřice \| Menší výrobní firma](https://haszno.com/hu/allasok/kulso/541562) – Praha · **82**
-- [Elektromontér - i pro absolventy](https://haszno.com/hu/allasok/kulso/541561) – Pardubický kraj · **80**
-- [Strojník \| 13. mzda](https://haszno.com/hu/allasok/kulso/541560) – Plzeňský kraj · **82**
-- [Operátorka třídění \| 13. mzda](https://haszno.com/hu/allasok/kulso/541559) – Plzeňský kraj · **82**
+- [Stavbyvedoucí – pozemní/liniový](https://haszno.com/hu/allasok/kulso/753833) – Kraj Vysočina · **84** · 🆕
+- [Provozní elektrikář \| Rakovník \| Výrobní firma](https://haszno.com/hu/allasok/kulso/739748) – Středočeský kraj · **88**
+- [Procesní inženýr pro automatizaci](https://haszno.com/hu/allasok/kulso/735338) – Kraj Vysočina · **86**
+- [HR Generalist/Mzdová účetní](https://haszno.com/hu/allasok/kulso/694352) – Pardubický kraj · **84**
+- [Technolog se zaměřením na programování \| Plzeň](https://haszno.com/hu/allasok/kulso/690011) – Plzeňský kraj · **88**
+- [EHS Specialista](https://haszno.com/hu/allasok/kulso/650897) – Kraj Vysočina · **86**
+- [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/650896) – Plzeňský kraj · **84**
+- [Specialista nákupu a skladu](https://haszno.com/hu/allasok/kulso/650895) – Jihočeský kraj · **84**
+- [Pracovník do výroby \| nástup možný ihned](https://haszno.com/hu/allasok/kulso/632461) – Olomoucký kraj · **84**
+- [Servisní technik elektro – budoucí Team Leader](https://haszno.com/hu/allasok/kulso/614962) – Královéhradecký kraj · **86**
+- [Stavbyvedoucí - pozemní stavby](https://haszno.com/hu/allasok/kulso/606102) – Královéhradecký kraj · **86**
+- [Rozpočtář pozemních staveb](https://haszno.com/hu/allasok/kulso/606101) – Královéhradecký kraj · **86**
+- [Site Manager - Stavbyvedoucí pozemních staveb s AJ](https://haszno.com/hu/allasok/kulso/606100) – Jihomoravský kraj · **86**
+- [Statik](https://haszno.com/hu/allasok/kulso/606099) – Moravskoslezský kraj · **86**
+- [Strojírenský technolog/kalkulant](https://haszno.com/hu/allasok/kulso/606098) – Pardubický kraj · **84**
+- [Projektant dopravních staveb](https://haszno.com/hu/allasok/kulso/606097) – Jihomoravský kraj · **88**
+- [Tiskař + náborový příspěvek 100 000 Kč](https://haszno.com/hu/allasok/kulso/606096) – Ústecký kraj · **84**
+- [Cost Engineer \| Vhodné i pro juniory!](https://haszno.com/hu/allasok/kulso/606095) – Jihomoravský kraj · **88**
+- [Servisní technik \| Brno](https://haszno.com/hu/allasok/kulso/606094) – Jihomoravský kraj · **86**
+- [Hlavní inženýr projektu (HIP) – pozemní stavby](https://haszno.com/hu/allasok/kulso/606093) – Jihomoravský kraj · **84**
+- [Technolog se znalostí NJ](https://haszno.com/hu/allasok/kulso/606092) – Plzeňský kraj · **86**
+- [Technik kvality, Zlín](https://haszno.com/hu/allasok/kulso/606091) – Zlínský kraj · **84**
+- [Vedoucí týmu kvality pro moderní závod!](https://haszno.com/hu/allasok/kulso/606090) – Jihomoravský kraj · **86**
+- [Procesní inženýr pro CNC obrábění](https://haszno.com/hu/allasok/kulso/606089) – Královéhradecký kraj · **86**
+- [Lakýrník \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/606088) – Jihomoravský kraj · **86**
+- [CNC Frézař \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/606087) – Jihomoravský kraj · **86**
+- [Stavbyvedoucí](https://haszno.com/hu/allasok/kulso/606084) – Stavby v rámci Královehradeckého, Pardubického a Libereckého kraje Organizace a řízení stavebních prací na pozemních stavbách Vedení týmu pracovníků a koordinace subdodavatelů Dohled nad kvalitou prac · **86**
+- [Obsluha CNC - i pro absolventy \| nástupní bonus 20 000 Kč](https://haszno.com/hu/allasok/kulso/583647) – Olomoucký kraj · **82**
+- [Obráběč strojů - volné víkendy](https://haszno.com/hu/allasok/kulso/583646) – Olomoucký kraj · **82**
+- [Balič \| nástup možný ihned](https://haszno.com/hu/allasok/kulso/583645) – Olomoucký kraj · **82**
+- [Operátor výroby \| praxe není nutná, zaučíme](https://haszno.com/hu/allasok/kulso/583644) – Olomoucký kraj · **82**
+- [Vedoucí výrobní linky - náborový příspěvek 20 000 Kč](https://haszno.com/hu/allasok/kulso/583643) – Olomoucký kraj · **84**
+- [Vedoucí/mistr potravinářské výroby - ranní směna](https://haszno.com/hu/allasok/kulso/583642) – Olomoucký kraj · **84**
+- [Strojní zámečník se znalostí svařování \| Vsetín](https://haszno.com/hu/allasok/kulso/583641) – Zlínský kraj · **84**
+- [Operátor výroby – tmelení, broušení \| nástup ihned](https://haszno.com/hu/allasok/kulso/577475) – Olomoucký kraj · **82**
+- [Montážní dělník \| bez nočních směn \| vhodné i bez zkušeností](https://haszno.com/hu/allasok/kulso/577474) – Olomoucký kraj · **84**
+- [Operátor ve strojírenské výrobě \| zaučíme - až 35 000 Kč](https://haszno.com/hu/allasok/kulso/577473) – Olomoucký kraj · **84**
+- [Elektroúdržbář - 1 směna](https://haszno.com/hu/allasok/kulso/574086) – Kraj Vysočina · **82**
+- [Obsluha CNC či NC soustruhu \| Pouze R/O směna!](https://haszno.com/hu/allasok/kulso/574085) – Jihomoravský kraj · **84**
+- [Konstruktér - strojní či elektro](https://haszno.com/hu/allasok/kulso/574084) – Pardubický kraj · **82**
+- [Operátor výroby (m/ž)](https://haszno.com/hu/allasok/kulso/563797) – Mošnov · **70**
+- [Obsluha strojů a technických zařízení - obsluha stacionárních strojů a zařízení jinde neuvedená](https://haszno.com/hu/allasok/kulso/558553) – Kladno · **75**
+- [Mistr výroby (montáže), Praha](https://haszno.com/hu/allasok/kulso/545358) – Praha · **70**
+- [Stavbyvedoucí – pozemní/liniový](https://haszno.com/hu/allasok/kulso/545357) – Kraj Vysočina · **70**
+- [Kontrolor kvality \| Práce na 2 směny (R/O)!](https://haszno.com/hu/allasok/kulso/545356) – Jihomoravský kraj · **81**
+- [Provozní elektrikář \| Vyškov](https://haszno.com/hu/allasok/kulso/545355) – Jihomoravský kraj · **82**
+- [Lékař/Lékařka se specializací v anesteziologii a intenzivní medicíně nebo algeziologii \| Ústí nad Labem \| až 205 000 Kč](https://haszno.com/hu/allasok/kulso/545151) – Ústecký kraj · **72**
+- [Obchodní zástupce / Obchodní manažer pro Severní Čechy](https://haszno.com/hu/allasok/kulso/545150) – Ústecký kraj · **72**
+- [Řidič autojeřábu - nadstandardní benefity!](https://haszno.com/hu/allasok/kulso/545149) – Olomoucký kraj · **72**
+- [Inženýr výroby a automatizace](https://haszno.com/hu/allasok/kulso/545148) – Plzeňský kraj · **72**
+- [Referent kvality](https://haszno.com/hu/allasok/kulso/545147) – Kraj Vysočina · **70**
+- [Technický dokumentarista](https://haszno.com/hu/allasok/kulso/545146) – Plzeňský kraj · **74**
+- [Senior Quality Engineer \| Greenfield projekt v automotive](https://haszno.com/hu/allasok/kulso/545145) – Ústecký kraj · **70**
+- [Facility Coordinator \| Rozjezd nového logisticko-výrobního centra \| Chomutov](https://haszno.com/hu/allasok/kulso/545144) – Ústecký kraj · **70**
+- [Specialista celních deklarací s angličtinou](https://haszno.com/hu/allasok/kulso/545143) – Jihomoravský kraj · **72**
+- [Project Launch Engineer \| Nové projekty v automotive \| Žatec](https://haszno.com/hu/allasok/kulso/545142) – Ústecký kraj · **70**
+- [Team Leader výroby vlaků \| Staňte se součástí nového mezinárodního projektu](https://haszno.com/hu/allasok/kulso/545141) – Moravskoslezský kraj · **70**
+- [Účetní](https://haszno.com/hu/allasok/kulso/545140) – Pardubický kraj · **72**
+- [Koordinátor dopravy](https://haszno.com/hu/allasok/kulso/545139) – Kraj Vysočina · **72**
+- [Lékař/Lékařka se specializací v anesteziologii a intenzivní medicíně nebo algeziologii \| až 205 000 Kč](https://haszno.com/hu/allasok/kulso/545138) – Plzeňský kraj · **72**
+- [Supervizor výroby pro mezinárodní projekt](https://haszno.com/hu/allasok/kulso/545137) – Moravskoslezský kraj · **70**
+- [Stavbyvedoucí](https://haszno.com/hu/allasok/kulso/545134) – Kraj Vysočina · **72**
+- [Mechanik/ servisní technik výrobních linek, Praha](https://haszno.com/hu/allasok/kulso/545037) – Praha · **72**
+- [Operátor výroby \| Seřizovač strojů](https://haszno.com/hu/allasok/kulso/545036) – Ústecký kraj · **72**
+- [Lakýrník \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/545034) – Blatnice pod Svatým Antonínkem · **72**
+- [CNC Frézař \| Blatnice pod Svatým Antonínkem \| Vhodné i pro absolventy!](https://haszno.com/hu/allasok/kulso/545033) – Blatnice pod Svatým Antonínkem · **72**
+- [Stavbyvedoucí pozemních staveb \| Zlínsko](https://haszno.com/hu/allasok/kulso/545032) – Zlínský kraj · **72**
+- [Výpomoc ve skladu - 190 Kč/hod.](https://haszno.com/hu/allasok/kulso/545031) – Středočeský kraj · **68**
+- [SAP Technical Architect (S/4HANA &amp; BTP)](https://haszno.com/hu/allasok/kulso/545029) – Jihomoravský kraj · **70**
+- [Global IT Security Engineer \| HO \| European Scope](https://haszno.com/hu/allasok/kulso/545028) – Remote work · **72**
+- [Procesní technolog \| Junior \| Ostrov u Stříbra \| Menší firma](https://haszno.com/hu/allasok/kulso/545026) – Tachov - Kostelec · **70**
+- [Operátor výroby \| okres Benešov](https://haszno.com/hu/allasok/kulso/545025) – Středočeský kraj · **72**
+- [Projektant energetických staveb \| vhodné i pro absolventy](https://haszno.com/hu/allasok/kulso/545024) – Moravskoslezský kraj · **72**
+- [Soustružník / Obráběč kovů \| Ranní směna \| Volné víkendy](https://haszno.com/hu/allasok/kulso/545023) – Královéhradecký kraj · **72**
+- [Operátor výroby - víkendové směny](https://haszno.com/hu/allasok/kulso/545022) – Středočeský kraj · **70**
+- [Operátor výroby - přípravna letadel \| Mošnov \| Mzda až 37 000 Kč](https://haszno.com/hu/allasok/kulso/545021) – Moravskoslezský kraj · **72**
+- [Mistr dopravních staveb - Brno](https://haszno.com/hu/allasok/kulso/545020) – Jihomoravský kraj · **72**
+- [Statik - pozemní stavby](https://haszno.com/hu/allasok/kulso/544819) – Jihomoravský kraj · **70**
+- [Supervisor skladu](https://haszno.com/hu/allasok/kulso/544816) – Středočeský kraj · **75**
+- [Práce v potravinářské výrobě - Olomouc \| Nástup ihned \| Až 40 000 Kč](https://haszno.com/hu/allasok/kulso/544815) – Olomoucký kraj · **75**
+- [New projects leader](https://haszno.com/hu/allasok/kulso/544814) – Středočeský kraj · **75**
+- [Zámečník / obsluha strojů \| od 35 000 Kč](https://haszno.com/hu/allasok/kulso/544813) – Zlínský kraj · **77**
+- [Finanční specialista - flexibilní pracovní doba, 13. plat](https://haszno.com/hu/allasok/kulso/544812) – Moravskoslezský kraj · **75**
+- [Obchodní zástupce pro zahraniční trhy \| Technické B2B prostředí](https://haszno.com/hu/allasok/kulso/544811) – Moravskoslezský kraj · **77**
+- [Projektový manažer výstavby a investic](https://haszno.com/hu/allasok/kulso/544810) – Plzeňský kraj · **75**
+- [Manažer/ka gastronomických konceptů - síť rychlého občerstvení](https://haszno.com/hu/allasok/kulso/544809) – Praha · **75**
+- [Obchodní ředitel - hojení ran](https://haszno.com/hu/allasok/kulso/544808) – Czechia · **67**
+- [Spěchá! Pracovník expedice / skladník VZV - Uherské Hradiště](https://haszno.com/hu/allasok/kulso/544807) – Zlínský kraj · **75**
+- [Senior finanční účetní \| mezinárodní společnost](https://haszno.com/hu/allasok/kulso/544806) – Moravskoslezský kraj · **79**
+- [Mistr tisku](https://haszno.com/hu/allasok/kulso/544805) – Ústecký kraj · **75**
+- [Projektový Manager](https://haszno.com/hu/allasok/kulso/544804) – Ústecký kraj · **75**
+- [Obsluha velínu výroby](https://haszno.com/hu/allasok/kulso/544803) – Ústecký kraj · **77**
+- [Valeo auto - seřizovač ! Svozová doprava zdarma+nástupní bonus 20 000 Kč!](https://haszno.com/hu/allasok/kulso/544802) – Středočeský kraj · **77**
+- [Výrobní operátor \| Potravinářská výroba \| 32.000 Kč + příplatky](https://haszno.com/hu/allasok/kulso/544801) – Zlínský kraj · **75**
+- [Projektant silnoproudých zařízení \| Praha](https://haszno.com/hu/allasok/kulso/544800) – Praha · **75**
+- [Technický specialista stavebních reklamací - Olomouc](https://haszno.com/hu/allasok/kulso/544798) – Olomoucký kraj · **75**
+- [Průmyslový inženýr](https://haszno.com/hu/allasok/kulso/544797) – Plzeňský kraj · **79**
+- [Obráběč/ka kovů\| Až 50 000 \| Jednosměnný provoz](https://haszno.com/hu/allasok/kulso/544796) – Jihomoravský kraj · **75**
+- [Fyzioterapeut / Fyzioterapeutka \| Lázně Bělohrad \| Možnost práce v lázních i centru rehabilitace](https://haszno.com/hu/allasok/kulso/544594) – Královéhradecký kraj · **75**
+- [Polní pokusník](https://haszno.com/hu/allasok/kulso/544593) – Jihomoravský kraj · **75**
+- [Specialista technické dokumentace (Elektro) - absolventi vítáni](https://haszno.com/hu/allasok/kulso/544592) – Plzeňský kraj · **79**
+- [Mistr výroby](https://haszno.com/hu/allasok/kulso/544591) – Středočeský kraj · **75**
+- [Inženýr/ka zákaznické kvality](https://haszno.com/hu/allasok/kulso/544590) – Středočeský kraj · **75**
+- [Financial Controller \| Výrobní společnost \| AJ](https://haszno.com/hu/allasok/kulso/544589) – Plzeňský kraj · **77**
+- [Práce ve výrobě bez nočních směn \| Nový Bydžov](https://haszno.com/hu/allasok/kulso/544588) – Královéhradecký kraj · **77**
+- [Práce ve skladu bez nočních směn \| Skladník/Expedient](https://haszno.com/hu/allasok/kulso/544587) – Královéhradecký kraj · **77**
+- [Nákupčí, Vsetín](https://haszno.com/hu/allasok/kulso/544586) – Okres Vsetín · **75**
+- [Stavbyvedoucí - Pozemní stavby, Ostrava a okolí](https://haszno.com/hu/allasok/kulso/544585) – Moravskoslezský kraj · **77**
+- [IT Technik](https://haszno.com/hu/allasok/kulso/544584) – Liberecký kraj · **75**
+- [Valeo Auto - seřizovač ve výrobě ! Víkendové směny + Náborový bonus 20 000 Kč!](https://haszno.com/hu/allasok/kulso/544583) – Středočeský kraj · **77**
+- [Výrobní dělník/ce \| Krupka \| Až 15 000 Kč \| Pouze 7 směn měsíčně](https://haszno.com/hu/allasok/kulso/544582) – Krupka · **77**
+- [Operátor skladu - Letohrad - jen 2 směny a kariérní růst!](https://haszno.com/hu/allasok/kulso/544581) – Pardubický kraj · **77**
+- [Projektový manažer stavebních zakázek \| Ostrava](https://haszno.com/hu/allasok/kulso/544580) – Moravskoslezský kraj · **75**
+- [Data Analyst \| Credit Risk Department \| Banking \| SQL \| Hybrid \| Prague](https://haszno.com/hu/allasok/kulso/544579) – Prague · **74**
+- [Vydělej si na Vánoce v tiskárně na Chodově! 200 Kč/hod](https://haszno.com/hu/allasok/kulso/544578) – Praha · **68**
+- [Parťák - Nýřany - 3 směny](https://haszno.com/hu/allasok/kulso/544577) – Plzeňský kraj · **77**
+- [SAP FI/CO Functional Consultant \| S/4HANA Projects \| Prague (Hybrid)](https://haszno.com/hu/allasok/kulso/544576) – Prague · **74**
+- [Specialista zákaznické podpory pro logistiku a výrobu](https://haszno.com/hu/allasok/kulso/544575) – Jihomoravský kraj · **75**
+- [PLC &amp; Automation Specialist](https://haszno.com/hu/allasok/kulso/544574) – Zlínský kraj · **83**
+- [Technický dozor investora \| Ostrava \| pozemní stavby](https://haszno.com/hu/allasok/kulso/544573) – Moravskoslezský kraj · **81**
+- [Stavební přípravář \| pozemní stavby, Ostrava](https://haszno.com/hu/allasok/kulso/544572) – Moravskoslezský kraj · **81**
+- [Senior rozpočtář staveb \| Ostrava](https://haszno.com/hu/allasok/kulso/544571) – Moravskoslezský kraj · **79**
+- [Elektro konstruktér](https://haszno.com/hu/allasok/kulso/544570) – Jihočeský kraj · **81**
+- [Civil Engineer - elektro](https://haszno.com/hu/allasok/kulso/544369) – Jihomoravský kraj · **81**
+- [Projektant mostních konstrukcí](https://haszno.com/hu/allasok/kulso/544368) – Jihomoravský kraj · **81**
+- [Finanční manažer](https://haszno.com/hu/allasok/kulso/544367) – Kraj Vysočina · **81**
+- [Operátor/ka výroby \| 2 směny \| Brno](https://haszno.com/hu/allasok/kulso/544366) – Jihomoravský kraj · **81**
+- [Rozpočtář/ka staveb – hydroizolace a tepelné izolace.](https://haszno.com/hu/allasok/kulso/544365) – Pardubický kraj · **81**
+- [Stavbyvedoucí](https://haszno.com/hu/allasok/kulso/544364) – Pardubický kraj · **79**
+- [Stavební Přípravář](https://haszno.com/hu/allasok/kulso/544363) – Královéhradecký kraj · **79**
+- [Vedoucí montáže regálových systému - Německo, Španělsko](https://haszno.com/hu/allasok/kulso/544362) – Kraj Vysočina · **79**
+- [Projektový technolog CNC](https://haszno.com/hu/allasok/kulso/544361) – Středočeský kraj · **81**
+- [Hutník neželezných kovů](https://haszno.com/hu/allasok/kulso/544360) – Ústecký kraj · **77**
+- [Facility Manager \| rozvoj areálu, správa budov, investice](https://haszno.com/hu/allasok/kulso/544359) – Moravskoslezský kraj · **79**
+- [Projektant pozemních staveb \| hledáme i absolventy!](https://haszno.com/hu/allasok/kulso/544358) – Moravskoslezský kraj · **81**
+- [Vedoucí projektant pozemních staveb](https://haszno.com/hu/allasok/kulso/544357) – Moravskoslezský kraj · **81**
+- [Elektromontér \| Brno a okolí \| 1 směna](https://haszno.com/hu/allasok/kulso/544356) – Jihomoravský kraj · **81**
+- [Lakýrník - pouze ranní směna!](https://haszno.com/hu/allasok/kulso/544355) – Liberecký kraj · **81**
+- [Servisní Technik \| Produkční tiskové technologie \| Střední Čechy](https://haszno.com/hu/allasok/kulso/544354) – Praha · **79**
+- [Technicko-obchodní zástupce \| Junioři vítáni](https://haszno.com/hu/allasok/kulso/544353) – Plzeňský kraj · **83**
+- [Přípravář staveb \| Praha \| Bydlení zajištěné](https://haszno.com/hu/allasok/kulso/544352) – Plzeňský kraj · **79**
+- [Mistr / stavbyvedoucí \| Praha \| bydlení zajištěno](https://haszno.com/hu/allasok/kulso/544351) – Plzeňský kraj · **79**
+- [Store Manager \| Sport Retail](https://haszno.com/hu/allasok/kulso/544350) – Plzeňský kraj · **81**
+- [Projektant ve stavebnictví](https://haszno.com/hu/allasok/kulso/544349) – Plzeňský kraj · **81**
+- [Seřizovač výrobních linek \| 13. mzda](https://haszno.com/hu/allasok/kulso/544348) – Zlínský kraj · **81**
+- [Projektant elektro \| mzda až 75 000 Kč](https://haszno.com/hu/allasok/kulso/544347) – Plzeňský kraj · **83**
+- [Manažer obchodních zakázek](https://haszno.com/hu/allasok/kulso/544346) – Plzeňský kraj · **81**
+- [Inženýr kvality \| Mezinárodní výrobní společnost](https://haszno.com/hu/allasok/kulso/544345) – Jihomoravský kraj · **83**
+- [Mistr skladu / 51 500 Kč + bonusy](https://haszno.com/hu/allasok/kulso/544169) – Praha · **81**
+- [Projektový vedoucí Elektro](https://haszno.com/hu/allasok/kulso/544168) – Pardubický kraj · **81**
+- [Montér/ka převodovek \| Frýdek-Místek \| 5 týdnů dovolené](https://haszno.com/hu/allasok/kulso/544167) – Moravskoslezský kraj · **81**
+- [CNC soustružník/ce \| Frýdek-Místek \| 5 týdnů dovolené](https://haszno.com/hu/allasok/kulso/544166) – Moravskoslezský kraj · **81**
+- [Pracovník elektroúdržby \| Nástup do kmene](https://haszno.com/hu/allasok/kulso/544165) – Moravskoslezský kraj · **81**
+- [Technolog v potravinářském průmyslu](https://haszno.com/hu/allasok/kulso/544164) – Ústecký kraj · **79**
+- [Operátor kovacích linek \| Příspěvek 18 000 Kč](https://haszno.com/hu/allasok/kulso/544163) – Moravskoslezský kraj · **81**
+- [Obchodní zástupce - stavební technika (nástup možný ihned)](https://haszno.com/hu/allasok/kulso/544162) – Středočeský kraj · **83**
+- [Stavbyvedoucí - projekty od HK po Prahu východ](https://haszno.com/hu/allasok/kulso/544161) – Královéhradecký kraj · **81**
+- [Kalkulant/ka – mostní a dopravní stavby - Olomouc](https://haszno.com/hu/allasok/kulso/544160) – Olomoucký kraj · **81**
+- [Specialista technické přípravy výroby (TPV)](https://haszno.com/hu/allasok/kulso/544159) – Jihočeský kraj · **79**
+- [Specialista diagnostiky a servisu elektroniky](https://haszno.com/hu/allasok/kulso/544158) – Středočeský kraj · **79**
+- [Operations Manager \| Příležitost pro kariérní růst](https://haszno.com/hu/allasok/kulso/544157) – Moravskoslezský kraj · **79**
+- [Finanční controller \| senior i junior](https://haszno.com/hu/allasok/kulso/544156) – Moravskoslezský kraj · **81**
+- [Dispečer/ka dopravy](https://haszno.com/hu/allasok/kulso/544155) – Moravskoslezský kraj · **79**
+- [Strojní zámečník-svářeč, Praha 9](https://haszno.com/hu/allasok/kulso/544154) – Praha · **81**
+- [Montážní dělník – až 35 000 Kč](https://haszno.com/hu/allasok/kulso/544153) – Královéhradecký kraj · **77**
+- [Operátor skladu hosTomice](https://haszno.com/hu/allasok/kulso/544152) – Ústecký kraj · **79**
+- [Inženýr kvality \| Různorodé projekty a mezinárodní prostředí](https://haszno.com/hu/allasok/kulso/544151) – Jihomoravský kraj · **81**
+- [Specialista zaškolování a adaptace nových zaměstnanců s AJ](https://haszno.com/hu/allasok/kulso/544150) – Královéhradecký kraj · **81**
+- [Lakýrník / Lakýrnice - mokré lakování](https://haszno.com/hu/allasok/kulso/544149) – Královéhradecký kraj · **81**
+- [Vývojový konstruktér](https://haszno.com/hu/allasok/kulso/544148) – Plzeňský kraj · **83**
+- [Technik chladicích okruhů / páječ - vhodné pro absolventy](https://haszno.com/hu/allasok/kulso/544147) – Středočeský kraj · **79**
+- [Karosář motorových vozidel \| Volné víkendy](https://haszno.com/hu/allasok/kulso/544146) – Moravskoslezský kraj · **81**
+- [Lakýrník vozidel \| Volné víkendy](https://haszno.com/hu/allasok/kulso/544145) – Moravskoslezský kraj · **81**
+- [Finanční controller - cost controlling](https://haszno.com/hu/allasok/kulso/543969) – Jihomoravský kraj · **79**
+- [Specialista/ka celního řízení](https://haszno.com/hu/allasok/kulso/543968) – Karlovarský kraj · **81**
+- [Specialista BOZP – zkrácený úvazek](https://haszno.com/hu/allasok/kulso/543967) – Středočeský kraj · **81**
+- [Lakýrník \| 5 týdnů dovolené a atraktivní benefity](https://haszno.com/hu/allasok/kulso/543966) – Královéhradecký kraj · **81**
+- [Svářeč \| Stabilní zaměstnání, příspěvek na dojíždění a mzda až 45 000 Kč](https://haszno.com/hu/allasok/kulso/543965) – Královéhradecký kraj · **81**
+- [Pracovník/ce balení \| Ranní směny \| Praha - Horní Počernice](https://haszno.com/hu/allasok/kulso/543964) – Praha · **79**
+- [Automechanik pro kamiony](https://haszno.com/hu/allasok/kulso/543963) – Pardubický kraj · **79**
+- [Procesní inženýr pro vstřikování plastů - kariérní posun pro šikovného seřizovače](https://haszno.com/hu/allasok/kulso/543962) – Královéhradecký kraj · **81**
+- [Stavební manažer](https://haszno.com/hu/allasok/kulso/543961) – Kraj Vysočina · **81**
+- [Obchodně-technický přípravář - ocelové haly](https://haszno.com/hu/allasok/kulso/543960) – Jihomoravský kraj · **83**
+- [Product Manager \| Electrical Drives &amp; Motor Systems](https://haszno.com/hu/allasok/kulso/543959) – Moravskoslezský, Olomoucký, Jihomoravský kraj nebo Praha Odpovědnost za svěřené produktové portfolio a jeho obchodní výsledky Tvorba a realizace produktové strategie Identifikace nových obchodních a p · **79**
+- [Skladník \| Kadaň \| Mzda až 38 600 Kč \| Bez nočních směn](https://haszno.com/hu/allasok/kulso/543958) – Kadaň · **81**
+- [Technik/Specialista kvality \| Ostrov u Stříbra \| Jedna směna](https://haszno.com/hu/allasok/kulso/543957) – Tachov - Kostelec · **81**
+- [Obchodně-technický manažer \| Ústecký a Středočeský kraj \|](https://haszno.com/hu/allasok/kulso/543956) – Ústecký kraj, Středočeský kraj · **81**
+- [Montážní technik regálových systémů \| Evropa \| hrazené ubytování a doprava](https://haszno.com/hu/allasok/kulso/543955) – Zahraničí - ostatní · **81**
+- [Stavbyvedoucí energetických staveb \| EDU, horkovody, SMR](https://haszno.com/hu/allasok/kulso/543954) – Kraj Vysočina · **81**
+- [Projektový manažer pro realizace ocelových hal](https://haszno.com/hu/allasok/kulso/543953) – Jihomoravský kraj · **83**
+- [Skladník s VZV \| Ranní směna \| Až 38.000 Kč](https://haszno.com/hu/allasok/kulso/543952) – Jihomoravský kraj · **79**
+- [Projektant vodohospodářských staveb](https://haszno.com/hu/allasok/kulso/543951) – Moravskoslezský kraj · **79**
+- [Projektant pozemních staveb](https://haszno.com/hu/allasok/kulso/543950) – Moravskoslezský kraj · **79**
+- [Inspektor kvality \| Strojírenská výroba](https://haszno.com/hu/allasok/kulso/543949) – Středočeský kraj · **81**
+- [PLC Programátor \| Automatizace a zahraniční projekty](https://haszno.com/hu/allasok/kulso/543948) – Plzeňský kraj · **79**
+- [Asistent/ka vedení společnosti s ukrajinštinou a němčinou](https://haszno.com/hu/allasok/kulso/543947) – Plzeňský kraj · **79**
+- [Mistr / Stavbyvedoucí - montované haly](https://haszno.com/hu/allasok/kulso/543946) – Jihomoravský kraj · **83**
+- [Obráběč kovů / CNC operátor](https://haszno.com/hu/allasok/kulso/543945) – Jihočeský kraj · **79**
+- [Seřizovač strojů / 1 směna](https://haszno.com/hu/allasok/kulso/543769) – Jihočeský kraj · **81**
+- [Servisní technik /mechanik/ – zahraniční výjezdy](https://haszno.com/hu/allasok/kulso/543768) – Jihočeský kraj · **79**
+- [Stavbyvedoucí - pozemní stavby](https://haszno.com/hu/allasok/kulso/543767) – Jihomoravský kraj · **81**
+- [Specialista podpory dealerské sítě](https://haszno.com/hu/allasok/kulso/543766) – Praha · **78**
+- [Mistr skladu \| Praha - Kněževes \| 1 směna](https://haszno.com/hu/allasok/kulso/543765) – Středočeský kraj · **79**
+- [Obsluha a programování 5-ti osého CNC frézovacího centra - bez nočních!](https://haszno.com/hu/allasok/kulso/543764) – Středočeský kraj · **81**
+- [Testing engineer](https://haszno.com/hu/allasok/kulso/543763) – Moravskoslezský kraj · **79**
+- [Technolog a laborant čerstvého betonu](https://haszno.com/hu/allasok/kulso/543762) – Středočeský kraj · **79**
+- [Asistent/ka představenstva](https://haszno.com/hu/allasok/kulso/543761) – Praha · **79**
+- [Seřizovač/ka pro svařovací stroje a roboty](https://haszno.com/hu/allasok/kulso/543760) – Ústecký kraj · **81**
+- [Náborář \| Staňte se partnerem klientů i kandidátů](https://haszno.com/hu/allasok/kulso/543759) – Ústecký kraj · **79**
+- [Operátor výroby ve ŠKODA AUTO\: vydělejte si od 40 000 Kč!](https://haszno.com/hu/allasok/kulso/543758) – Středočeský kraj · **79**
+- [Technik správy budov a stavebních projektů](https://haszno.com/hu/allasok/kulso/543757) – Liberecký kraj · **79**
+- [Skladník/řidič VZV ve ŠKODA AUTO\: vydělejte si od 40 000 Kč! Ubytování zajištěno!](https://haszno.com/hu/allasok/kulso/543756) – Středočeský kraj · **79**
+- [Seřizovač \| absolventi vítáni](https://haszno.com/hu/allasok/kulso/543755) – Plzeňský kraj · **81**
+- [Vedoucí obchodního oddělení](https://haszno.com/hu/allasok/kulso/543754) – Plzeňský kraj · **79**
+- [Hlavní účetní](https://haszno.com/hu/allasok/kulso/543753) – Pardubický kraj · **76**
+- [Elektrikář nepřetržitý provoz 12ky](https://haszno.com/hu/allasok/kulso/543752) – Královéhradecký kraj · **81**
+- [Inženýr extruze plastů](https://haszno.com/hu/allasok/kulso/543751) – Královéhradecký kraj · **81**
+- [HR Specialista s možností růstu do HR Business Partner role](https://haszno.com/hu/allasok/kulso/543750) – Moravskoslezský kraj · **79**
+- [Stavební technolog](https://haszno.com/hu/allasok/kulso/543749) – Jihomoravský kraj · **81**
+- [Skladník \| Zaučíme i bez praxe - nástup ihned!](https://haszno.com/hu/allasok/kulso/543748) – Olomoucký kraj · **79**
+- [Technicko-výrobní ředitel](https://haszno.com/hu/allasok/kulso/543747) – Kraj Vysočina · **81**
+- [Operátor výroby \| Náborový příspěvek 50 000 Kč](https://haszno.com/hu/allasok/kulso/543746) – Olomoucký kraj · **81**
+- [Brigáda v Primarku na Václavském náměstí](https://haszno.com/hu/allasok/kulso/543745) – Praha · **77**
+- [Projektant mostních a inženýrských konstrukcí, Zlín](https://haszno.com/hu/allasok/kulso/543569) – Zlínský kraj · **77**
+- [Projektant dopravních staveb, Zlín](https://haszno.com/hu/allasok/kulso/543568) – Zlínský kraj · **79**
+- [Staňte se součástí železničního provozu! \| strojvedoucí / vlakvedoucí \| Tmaň](https://haszno.com/hu/allasok/kulso/543567) – Středočeský kraj · **79**
+- [Obchodně-technický zástupce](https://haszno.com/hu/allasok/kulso/543566) – Pardubický kraj · **81**
+- [Pracovník skladu \| mzda od 34 000 kč \| 2 směny \| ubytování zdarma](https://haszno.com/hu/allasok/kulso/543565) – Dobříš · **79**
+- [Operations Data Analyst (SQL &amp; AI Tools)](https://haszno.com/hu/allasok/kulso/543564) – Pardubický kraj · **79**
+- [Obsluha strojů - vrtačka/pila/laser](https://haszno.com/hu/allasok/kulso/543563) – Olomoucký kraj · **79**
+- [Obsluha ohraňovacího lisu \| bez noční - až 45 000 Kč](https://haszno.com/hu/allasok/kulso/543562) – Olomoucký kraj · **79**
+- [Stavbyvedoucí \| průmyslové haly](https://haszno.com/hu/allasok/kulso/543561) – Moravskoslezský kraj · **81**
+- [Přípravář zajímavých stavebních projektů](https://haszno.com/hu/allasok/kulso/543560) – Jihomoravský kraj · **81**
+- [Operátor výroby - nástup možný ihned](https://haszno.com/hu/allasok/kulso/543559) – Olomoucký kraj · **79**
+- [IT Specialista/Specialistka pro výrobní závod](https://haszno.com/hu/allasok/kulso/543558) – Jihomoravský kraj · **79**
+- [Projektový manažer](https://haszno.com/hu/allasok/kulso/543557) – Moravskoslezský kraj · **79**
+- [Projektový manažer pozemních staveb](https://haszno.com/hu/allasok/kulso/543556) – Moravskoslezský kraj · **79**
+- [Výrobní inženýr \| Plzeň - junior/senior](https://haszno.com/hu/allasok/kulso/543555) – Plzeňský kraj · **79**
+- [Business Development / Product Manager CZ/SK](https://haszno.com/hu/allasok/kulso/543554) – Středočeský kraj · **79**
+- [Konstruktér forem](https://haszno.com/hu/allasok/kulso/543553) – Plzeňský kraj · **79**
+- [Nákupčí - specialista dodavatelské kvality (SQA) \| až 65 000 Kč](https://haszno.com/hu/allasok/kulso/543552) – Středočeský kraj · **81**
+- [Inženýr procesů pro region EMEA](https://haszno.com/hu/allasok/kulso/543551) – Plzeňský kraj · **81**
+- [Provozní obsluha \| Posunovač \| Pouze ranní směna \| Až 40 000 Kč](https://haszno.com/hu/allasok/kulso/543550) – Jihomoravský kraj · **81**
+- [Obchodník junior](https://haszno.com/hu/allasok/kulso/543549) – Kraj Vysočina · **81**
+- [Přípravář / Rozpočtář staveb - pozemní stavby](https://haszno.com/hu/allasok/kulso/543548) – Olomoucký kraj · **81**
+- [Operátor výroby 40 000 Kč](https://haszno.com/hu/allasok/kulso/543547) – Praha · **81**
+- [Montér elektro zařízení \| Pouze ranní směna](https://haszno.com/hu/allasok/kulso/543546) – Moravskoslezský kraj · **81**
+- [Skladník až 38 000 Kč](https://haszno.com/hu/allasok/kulso/543545) – Praha · **81**
+- [Obsluha CNC Ohraňovacích lisů \| Náborový příspěvek 20 000 Kč \| Šance i pro absolventy](https://haszno.com/hu/allasok/kulso/543344) – Jihomoravský kraj · **81**
+- [Údržbář výrobního provozu \| Nástup do kmene](https://haszno.com/hu/allasok/kulso/543343) – Moravskoslezský kraj · **81**
+- [Cost Estimator pro výrobní závod!](https://haszno.com/hu/allasok/kulso/543342) – Jihomoravský kraj · **81**
+- [Lešenář / technik lešení - až 65 000 Kč](https://haszno.com/hu/allasok/kulso/543341) – Praha · **79**
+- [Pracovník/ce svařovny \| Pouze ranní a odpolední směna \| Náborový příspěvek 20 000 Kč](https://haszno.com/hu/allasok/kulso/543340) – Jihomoravský kraj · **81**
+- [Projektant technologických celků, procesních zařízení (Praha)](https://haszno.com/hu/allasok/kulso/543339) – Praha · **79**
+- [Elektroprojektant, Praha](https://haszno.com/hu/allasok/kulso/543338) – Praha · **79**
+- [Dělník v textilní výrobě \| Brno \| 13.–14. plat](https://haszno.com/hu/allasok/kulso/543337) – Jihomoravský kraj · **79**
+- [Operátor skladu \| Brno \| 13. - 14. plat](https://haszno.com/hu/allasok/kulso/543336) – Jihomoravský kraj · **81**
+- [Elektrotechnik - oživovač - 1 směna](https://haszno.com/hu/allasok/kulso/543335) – Pardubický kraj · **81**
+- [Plánovač výroby, Vsetín](https://haszno.com/hu/allasok/kulso/543334) – Zlínský kraj · **74**
+- [Konstruktér Junior i Senior](https://haszno.com/hu/allasok/kulso/543333) – Kraj Vysočina · **81**
+- [Operátor výroby - až 40 000,-](https://haszno.com/hu/allasok/kulso/543332) – Královéhradecký kraj · **81**
+- [Projektant elektro silnoproud](https://haszno.com/hu/allasok/kulso/543331) – Moravskoslezský kraj · **83**
+- [Projektant/ka pozemních staveb - obnova krajiny](https://haszno.com/hu/allasok/kulso/543330) – Moravskoslezský kraj · **79**
+- [Finanční analytik - i pro absolventy bez praxe](https://haszno.com/hu/allasok/kulso/543329) – Kraj Vysočina · **81**
+- [Sales manager (elektromechanická řešení)](https://haszno.com/hu/allasok/kulso/543328) – Středočeský kraj · **79**
+- [Administrativa s využitím NJ - příležitost i pro absolventy bez praxe!](https://haszno.com/hu/allasok/kulso/543327) – Kraj Vysočina · **81**
+- [Key Account Manager (investice do nemovitostí)](https://haszno.com/hu/allasok/kulso/543326) – Praha · **81**
+- [Mistr výroby - bez nočních směn](https://haszno.com/hu/allasok/kulso/543325) – Kraj Vysočina · **81**
+- [Key Account Manager / Export Manager (nástup možný ihned!)](https://haszno.com/hu/allasok/kulso/543324) – Středočeský kraj · **81**
+- [Mzdová účetní](https://haszno.com/hu/allasok/kulso/543323) – Plzeňský kraj · **81**
+- [Dispečer kamionové dopravy](https://haszno.com/hu/allasok/kulso/543322) – Pardubický kraj · **81**
+- [Revizní technik \|Technická podpora projektů a realizace](https://haszno.com/hu/allasok/kulso/543321) – Pardubický kraj · **82**
+- [Inženýr kvality](https://haszno.com/hu/allasok/kulso/543320) – Pardubický kraj · **84**
+- [Operátor výroby - nástupní mzda 42 000 Kč (přímo do kmene)](https://haszno.com/hu/allasok/kulso/542966) – Plzeňský kraj · **84**
+- [Procesní Inženýr s AJ](https://haszno.com/hu/allasok/kulso/542964) – Pardubický kraj · **84**
+- [Valeo auto - Operátor výroby ! Svozová doprava zdarma Žatec a Louny !](https://haszno.com/hu/allasok/kulso/542963) – Středočeský kraj · **84**
+- [Valeo auto - Manipulant/operátor logistiky! Svoz zdarma - Žatec a Louny!](https://haszno.com/hu/allasok/kulso/542958) – Středočeský kraj · **84**
+- [Metrolog - technik 3D měření](https://haszno.com/hu/allasok/kulso/542957) – Královéhradecký kraj · **84**
+- [Manažer stavební výroby (zaměření na pozemní stavby), Zlín](https://haszno.com/hu/allasok/kulso/542954) – Zlínský kraj · **82**
+- [Hlavní stavbyvedoucí, Zlín](https://haszno.com/hu/allasok/kulso/542953) – Zlínský kraj · **82**
+- [Plánovač/ka výroby Automotive, Zlín](https://haszno.com/hu/allasok/kulso/542951) – Zlínský kraj · **84**
+- [Stavební rozpočtář \| Zlín](https://haszno.com/hu/allasok/kulso/542950) – Zlínský kraj · **82**
+- [Provozní elektrikář \| Brno \| ubytování zajištěno](https://haszno.com/hu/allasok/kulso/542949) – Jihomoravský kraj · **84**
+- [Plánovač výroby](https://haszno.com/hu/allasok/kulso/542948) – Pardubický kraj · **84**
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/542947) – Moravskoslezský kraj · **82**
+- [Manažer kvality / Qualified Person (QP)](https://haszno.com/hu/allasok/kulso/542946) – Královéhradecký kraj · **82**
+- [Project manager \| automotive \| Vsetín](https://haszno.com/hu/allasok/kulso/542945) – Zlínský kraj · **82**
+- [Referent/ka logistiky\| materiálové plánování\| Vsetín](https://haszno.com/hu/allasok/kulso/542944) – Zlínský kraj · **82**
+- [Customer Service Specialist \| Automotive](https://haszno.com/hu/allasok/kulso/542943) – Moravskoslezský kraj · **82**
+- [Senior finanční controller](https://haszno.com/hu/allasok/kulso/542942) – Zlínský kraj · **82**
+- [Montér ocelových konstrukcí - Německo 60.000 Kč](https://haszno.com/hu/allasok/kulso/542941) – Jihomoravský kraj · **84**
+- [Finanční účetní \| Klášterec nad Ohří](https://haszno.com/hu/allasok/kulso/542940) – Ústecký kraj · **84**
+- [Specialista rozpočtů pro pozemní stavby](https://haszno.com/hu/allasok/kulso/542939) – Jihomoravský kraj · **84**
+- [Přípravář vodohospodářských staveb](https://haszno.com/hu/allasok/kulso/542938) – Kraj Vysočina · **84**
+- [Strojní zámečník - 1 směna](https://haszno.com/hu/allasok/kulso/542937) – Kraj Vysočina · **84**
+- [Koordinátor podpory cizinců](https://haszno.com/hu/allasok/kulso/542936) – Ústecký kraj · **84**
+- [Specialista logistiky a plánování výroby](https://haszno.com/hu/allasok/kulso/542935) – Karlovarský kraj · **84**
+- [Procesní inženýr](https://haszno.com/hu/allasok/kulso/542934) – Středočeský kraj · **82**
+- [Elektrikář / Elektrikářka - 10km od Náchoda](https://haszno.com/hu/allasok/kulso/541583) – Královéhradecký kraj · **82**
+- [Elektro vývojář DPS \| Ostrava](https://haszno.com/hu/allasok/kulso/541582) – Moravskoslezský kraj · **84**
+- [Projektový manažer \| stavebnictví \| Morava](https://haszno.com/hu/allasok/kulso/541581) – Zlínský kraj · **84**
+- [Hlavní inženýr projektu \| Bonusy ke mzdě](https://haszno.com/hu/allasok/kulso/541580) – Zlínský kraj · **84**
+- [Vývojový konstruktér](https://haszno.com/hu/allasok/kulso/541579) – Středočeský kraj · **84**
+- [Finanční controller](https://haszno.com/hu/allasok/kulso/541578) – Ústecký kraj · **84**
+- [Kalič \| Plzeň \| až 60 000 Kč/měs.](https://haszno.com/hu/allasok/kulso/541577) – Plzeňský kraj · **82**
+- [Manažer externí výroby](https://haszno.com/hu/allasok/kulso/541576) – Plzeňský kraj · **86**
+- [Produktový inženýr junior \| Zlín](https://haszno.com/hu/allasok/kulso/541575) – Zlínský kraj · **82**
+- [Projektový manažer pro technologické projekty](https://haszno.com/hu/allasok/kulso/541574) – Moravskoslezský kraj · **82**
+- [Seřizovač CNC \| Stabilní práce a skvělé benefity](https://haszno.com/hu/allasok/kulso/541573) – Královéhradecký kraj · **82**
+- [Mistr výroby \| Práce na 2 směny (R/O)!](https://haszno.com/hu/allasok/kulso/541572) – Jihomoravský kraj · **84**
+- [Plánovač výroby do stabilní mezinárodní společnosti!](https://haszno.com/hu/allasok/kulso/541571) – Jihomoravský kraj · **84**
+- [Elektromontér s cestováním (celý svět)](https://haszno.com/hu/allasok/kulso/541570) – Plzeňský kraj · **84**
+- [Stavbyvedoucí \| volné pátky \| auto k soukromým účelům](https://haszno.com/hu/allasok/kulso/541569) – Plzeňský kraj · **84**
+- [CNC obráběč \| mzda až 60 000 Kč](https://haszno.com/hu/allasok/kulso/541568) – Plzeňský kraj · **84**
+- [Senior nákupčí](https://haszno.com/hu/allasok/kulso/541567) – Plzeňský kraj · **86**
+- [Předák směny \| svařovna](https://haszno.com/hu/allasok/kulso/541566) – Plzeňský kraj · **84**
+- [Skladník/Expedient](https://haszno.com/hu/allasok/kulso/541565) – Olomoucký kraj · **82**
+- [Specialista prodeje bankovních služeb s certifikací ČNB](https://haszno.com/hu/allasok/kulso/541564) – Czechia · **78**
+- [Technik oživení PLC](https://haszno.com/hu/allasok/kulso/541563) – Pardubický kraj · **84**
+- [Technik kvality \| Tuchoměřice \| Menší výrobní firma](https://haszno.com/hu/allasok/kulso/541562) – Praha · **84**
+- [Elektromontér - i pro absolventy](https://haszno.com/hu/allasok/kulso/541561) – Pardubický kraj · **82**
+- [Strojník \| 13. mzda](https://haszno.com/hu/allasok/kulso/541560) – Plzeňský kraj · **84**
+- [Operátorka třídění \| 13. mzda](https://haszno.com/hu/allasok/kulso/541559) – Plzeňský kraj · **84**
 
 ## MANUS Prostějov, spol. s r.o. (1)
 
@@ -10351,52 +10385,3 @@ Haszno Score: **72**/100
 Haszno Score: **54**/100
 
 - [Zedník (m/ž)](https://haszno.com/hu/allasok/kulso/559529) – Czechia · **54**
-
-## REAGA s.r.o. (1)
-
-Haszno Score: **61**/100
-
-- [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/564691) – Benešov · **61**
-
-## Real Este CZ s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Účetní všeobecný m/ž](https://haszno.com/hu/allasok/kulso/558498) – Moravský Krumlov · **65**
-
-## REAL EXPERT BAUSERVIS s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Stavební údržbář/údržbářka budov a inženýrských děl](https://haszno.com/hu/allasok/kulso/558528) – Ostrava · **65**
-
-## Reas.cz (1)
-
-Haszno Score: **60**/100
-
-- [Account Manager pro Reas.cz](https://haszno.com/hu/allasok/kulso/544879) – Praha · **60**
-
-## Rebiere s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [svářeč](https://haszno.com/hu/allasok/kulso/560182) – Domažlice · **62**
-
-## ReCap Trade a.s. (1)
-
-Haszno Score: **67**/100
-
-- [obsluha čerpací stanice - práce na pokladně](https://haszno.com/hu/allasok/kulso/561030) – Bystřice pod Hostýnem · **67**
-
-## RecoilMax s.r.o. (2)
-
-Haszno Score: **64**/100
-
-- [Brusiči CNC ( m/ž )](https://haszno.com/hu/allasok/kulso/564655) – Jihlava · **61**
-- [Řidič - výrobní pracovník ( m/ž )](https://haszno.com/hu/allasok/kulso/563443) – Jihlava · **67**
-
-## RECOSATRESTAV s.r.o. (1)
-
-Haszno Score: **62**/100
-
-- [Dělníci v oblasti výstavby a údržby budov](https://haszno.com/hu/allasok/kulso/562018) – Praha · **62**

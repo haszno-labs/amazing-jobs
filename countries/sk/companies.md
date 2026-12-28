@@ -1346,6 +1346,13 @@ Haszno Score: **66**/100
 
 - [Predajca do vzorkovne a obsluha zákazníkov](https://haszno.com/hu/allasok/kulso/582392) – Horný dvor, Bernolákovo · **66**
 
+## Andiamo Taverna, s.r.o. (2)
+
+Haszno Score: **79**/100
+
+- [Kuchár-ka](https://haszno.com/hu/allasok/kulso/753897) – Námestie osloboditeľov, Košice · **78** · 🆕
+- [Čašník](https://haszno.com/hu/allasok/kulso/753872) – Námestie osloboditeľov, Košice · **80** · 🆕
+
 ## ANDRITZ Slovakia s.r.o. (14)
 
 Haszno Score: **79**/100
@@ -1783,12 +1790,13 @@ Haszno Score: **65**/100
 - [Krupiérka / Čašníčka](https://haszno.com/hu/allasok/kulso/594780) – Košice · **63**
 - [Krupiérka / Čašníčka](https://haszno.com/hu/allasok/kulso/582119) – Lučenec · **67**
 
-## ASKO - NÁBYTOK, spol. s r.o. (3)
+## ASKO - NÁBYTOK, spol. s r.o. (4)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Predajca nábytku - brigáda/ DBPŠ (Košice)](https://haszno.com/hu/allasok/kulso/594915) – Pri prachárni 1636/3, Košice - Juh · **63**
-- [Predajca nábytku (Prešov)](https://haszno.com/hu/allasok/kulso/588082) – Rusínska 15235/11, Prešov · **67**
+- [Pokladník / administratíva obchodu (Trenčín)](https://haszno.com/hu/allasok/kulso/753862) – Trenčianska Turná, Nákupná zóna Tesco Belá 7046, Trenčianska Turná · **74** · 🆕
+- [Predajca nábytku - brigáda/ DBPŠ (Košice)](https://haszno.com/hu/allasok/kulso/594915) – Pri prachárni 1636/3, Košice - Juh · **65**
+- [Predajca nábytku (Prešov)](https://haszno.com/hu/allasok/kulso/588082) – Rusínska 15235/11, Prešov · **69**
 - [Predajca plánovaných kuchýň (Prešov)](https://haszno.com/hu/allasok/kulso/575259) – Rusínska 15235/11, Prešov · **69**
 
 ## ASPEKT Finance s. r. o. (1)
@@ -3033,7 +3041,7 @@ Haszno Score: **71**/100
 - [Administratívny pracovník v sklade (m/ž) - Férová odmena až 1676 EUR mesačne](https://haszno.com/hu/allasok/kulso/608888) – Voderady · **74**
 - [Vedúci zmeny (m/ž) - Férová odmena až 1550 EUR mesačne](https://haszno.com/hu/allasok/kulso/608879) – Bytča · **74**
 - [Predavač/Pokladník (m/ž) - Férová odmena až 1250 EUR mesačne](https://haszno.com/hu/allasok/kulso/595281) – Bytča · **62**
-- [Zástupca manažéra predajne (m/ž) - Férová odmena od 1800 EUR mesačne](https://haszno.com/hu/allasok/kulso/595044) – Žilina · **62**
+- [Zástupca manažéra predajne (m/ž) - Férová odmena od 1800 EUR mesačne](https://haszno.com/hu/allasok/kulso/595044) – Žilina · **67**
 - [Technický projektový manažér (m/ž)](https://haszno.com/hu/allasok/kulso/594768) – Bratislava · **67**
 - [Manažér predajne (m/ž) - Férová odmena od 1950 EUR mesačne](https://haszno.com/hu/allasok/kulso/594747) – Nitrianska Blatnica · **67**
 - [Vedúci zmeny (m/ž) - Férová odmena až 1400 EUR mesačne](https://haszno.com/hu/allasok/kulso/594746) – Nitrianska Blatnica · **65**
@@ -5950,12 +5958,13 @@ Haszno Score: **71**/100
 
 - [People Development HR Product Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/590593) – Slovakia · remote · **71**
 
-## Deutsche Telekom Services Europe Slovakia s.r.o. (29)
+## Deutsche Telekom Services Europe Slovakia s.r.o. (30)
 
 Haszno Score: **78**/100
 
-- [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587058) – Bratislava · **82**
-- [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587057) – Košice · **82**
+- [Brigáda pre študentov /tky VŠ s maďarským jazykom](https://haszno.com/hu/allasok/kulso/753859) – Košice · **77** · 🆕
+- [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587058) – Bratislava · **84**
+- [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587057) – Košice · **84**
 - [Brigáda pre študentov /tky VŠ s maďarským jazykom](https://haszno.com/hu/allasok/kulso/545773) – Košice · **61**
 - [Referent/ka platieb s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/545613) – Košice · **73**
 - [Process and Quality Manager with German](https://haszno.com/hu/allasok/kulso/545602) – Bratislava · **81**
@@ -7310,18 +7319,3 @@ Haszno Score: **81**/100
 
 - [Hľadáme skúseného kúrenára/kúrenárku na stabilnú prácu v tíme](https://haszno.com/hu/allasok/kulso/633698) – Prievidza · **80**
 - [Hľadáme rozpočtára/rozpočtárku, projektového manažéra/manažérku pre TZB (vykurovaciu techniku)](https://haszno.com/hu/allasok/kulso/633696) – K. Nováckeho 699/4b, Prievidza · **82**
-
-## Energotel,a.s. (4)
-
-Haszno Score: **80**/100
-
-- [IT Operations Manager / Manažér/ka prevádzky IT systémov](https://haszno.com/hu/allasok/kulso/579976) – Bratislava · **76**
-- [IT Operations Manager / Manažér/ka prevádzky IT systémov (m/ž)](https://haszno.com/hu/allasok/kulso/565881) – Miletičova, Bratislava · **78**
-- [Project Manager – IT &amp; Telco / Projektový manažér/ka (m/ž)](https://haszno.com/hu/allasok/kulso/565791) – Miletičova 7, Bratislava · **82**
-- [NOC/SOC Team Leader / Vedúci/a tímu dohľadového centra (m/ž)](https://haszno.com/hu/allasok/kulso/565548) – Miletičova 7, Bratislava · **82**
-
-## Energy Edge ZC s. r. o. (1)
-
-Haszno Score: **65**/100
-
-- [Elektrikár/Silnoprúd](https://haszno.com/hu/allasok/kulso/566238) – Bystrická 1617, Žarnovica · **65**

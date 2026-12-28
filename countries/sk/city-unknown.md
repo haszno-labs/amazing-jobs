@@ -1169,9 +1169,9 @@ Haszno Score: **74**/100
 
 ## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Stavbyvedúci pre realizáciu priemyselných a pozemných stavieb.](https://haszno.com/hu/allasok/kulso/636622) – Slovakia · **68**
+- [Stavbyvedúci pre realizáciu priemyselných a pozemných stavieb.](https://haszno.com/hu/allasok/kulso/636622) – Slovakia · **70**
 
 ## PRP, s.r.o. (1)
 

@@ -1,8 +1,14 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-358 open jobs · 221 companies · Haszno Score 70/100
+361 open jobs · 221 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Brigáda pre študentov /tky VŠ s maďarským jazykom](https://haszno.com/hu/allasok/kulso/753859) – Deutsche Telekom Services Europe Slovakia s.r.o. – Košice · **77** · 🆕
+- [Hľadáme posily na triedenie odpadu vo výrobnej firme \| Martin](https://haszno.com/hu/allasok/kulso/753857) – PROPLUSCO spol. s r. o. – Martin · **78** · 🆕
+- [Brigáda v novootvorenom McDonald´s Levice, ktorú si vieš prispôsobiť!](https://haszno.com/hu/allasok/kulso/753853) – McDonald's – Levice · **66** · 🆕
 
 ## 101 Drogéria - (Emil Krajčík s.r.o.) (1)
 
@@ -103,9 +109,9 @@ Haszno Score: **69**/100
 
 ## ASKO - NÁBYTOK, spol. s r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Predajca nábytku - brigáda/ DBPŠ (Košice)](https://haszno.com/hu/allasok/kulso/594915) – Pri prachárni 1636/3, Košice - Juh · **63**
+- [Predajca nábytku - brigáda/ DBPŠ (Košice)](https://haszno.com/hu/allasok/kulso/594915) – Pri prachárni 1636/3, Košice - Juh · **65**
 
 ## ATALIAN SK s. r. o. (3)
 
@@ -356,10 +362,11 @@ Haszno Score: **77**/100
 
 - [Recepčný/á a sprievodca v galérii šliapacích autíčok PEDAL PLANET (vhodné aj pre študentov ako brigáda)](https://haszno.com/hu/allasok/kulso/585169) – Vysoké Tatry-Nová Polianka · **77**
 
-## Deutsche Telekom Services Europe Slovakia s.r.o. (3)
+## Deutsche Telekom Services Europe Slovakia s.r.o. (4)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
+- [Brigáda pre študentov /tky VŠ s maďarským jazykom](https://haszno.com/hu/allasok/kulso/753859) – Košice · **77** · 🆕
 - [Brigáda pre študentov /tky VŠ s maďarským jazykom](https://haszno.com/hu/allasok/kulso/545773) – Košice · **61**
 - [Brigáda pre študentov /tky VŠ - Účtovník/čka s maďarským jazykom](https://haszno.com/hu/allasok/kulso/545065) – Košice · **70**
 - [Customer Finance Trainee (Student Position)](https://haszno.com/hu/allasok/kulso/544828) – Bratislava · **73**
@@ -797,10 +804,11 @@ Haszno Score: **69**/100
 
 - [Predajca pyrotechniky v stánku - brigáda (p1084)](https://haszno.com/hu/allasok/kulso/588055) – Slovakia · **69**
 
-## McDonald's (4)
+## McDonald's (5)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
+- [Brigáda v novootvorenom McDonald´s Levice, ktorú si vieš prispôsobiť!](https://haszno.com/hu/allasok/kulso/753853) – Levice · **66** · 🆕
 - [Brigáda pre študentov v McDonald's D1 Triblavina od 6,75 €/hod.](https://haszno.com/hu/allasok/kulso/555593) – Bratislava · **55**
 - [Brigáda pre študentov/študentky v McDonald's Galanta](https://haszno.com/hu/allasok/kulso/555190) – Galanta · **59**
 - [Brigáda v McDonald´s diaľničnú prevádzku Nová Polhora/ priemerná mzda 577€](https://haszno.com/hu/allasok/kulso/554934) – Nová Polhora · **59**
@@ -892,10 +900,10 @@ Haszno Score: **69**/100
 
 ## NAY a.s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Brigádnik/čka na upratovanie pre NAY (Poprad, ul. Svitská cesta 2)](https://haszno.com/hu/allasok/kulso/595226) – Poprad-Veľká · **68**
-- [Brigádnik/čka na dokladanie tovaru pre NAY (Poprad, ul. Svitská 2/A)](https://haszno.com/hu/allasok/kulso/588422) – Poprad-Veľká · **77**
+- [Brigádnik/čka na upratovanie pre NAY (Poprad, ul. Svitská cesta 2)](https://haszno.com/hu/allasok/kulso/595226) – Poprad-Veľká · **70**
+- [Brigádnik/čka na dokladanie tovaru pre NAY (Poprad, ul. Svitská 2/A)](https://haszno.com/hu/allasok/kulso/588422) – Poprad-Veľká · **79**
 
 ## Nedbalova 10 s.r.o. (1)
 
@@ -1038,25 +1046,26 @@ Haszno Score: **73**/100
 
 - [Upratovač / upratovačka](https://haszno.com/hu/allasok/kulso/585412) – Trnavská cesta, Bratislava · **73**
 
-## PROPLUSCO spol. s r. o. (27)
+## PROPLUSCO spol. s r. o. (28)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
-- [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **76**
-- [Hľadáme brigádnikov do pekárne \| Výpomoc medzi sviatkami \| Balenie pečiva](https://haszno.com/hu/allasok/kulso/610854) – Žilina · **76**
-- [Chceš sa podieľať sa na tvorbe, ktorá poteší zberateľov po celom svete? Hľadáme rezača zberateľských kariet!](https://haszno.com/hu/allasok/kulso/608455) – Bratislava · **74**
-- [Dokladanie tovaru v známom potravinovom reťazci \| nástup ihneď!](https://haszno.com/hu/allasok/kulso/595213) – Bratislava · **58**
-- [Máš skúsenosti z predajne? Pridaj sa k nám! Most pri Bratislave\| 6,20 €/hod.](https://haszno.com/hu/allasok/kulso/594590) – Most pri Bratislave · **63**
-- [Jednoduchá manuálna práca – čistenie stavebných dielov.](https://haszno.com/hu/allasok/kulso/590293) – Bratislava · **69**
-- [Hľadáš flexibilnú brigádu? \| Balenie objednávok \| Výplata každý týždeň](https://haszno.com/hu/allasok/kulso/587066) – Bratislava · **67**
-- [Brigáda v sklade kníh a publikácií \| Práca počas pracovných dní \| Nástup možný ihneď](https://haszno.com/hu/allasok/kulso/585578) – Bratislava · **67**
-- [Hľadáme brigádnikov na január \| Počítanie tovaru \| Bratislava a okolie](https://haszno.com/hu/allasok/kulso/584392) – Bratislava · **72**
-- [Hľadáš prácu od pondelka do piatku? \| Výpomoc na hraničnom priechode Brodské](https://haszno.com/hu/allasok/kulso/584257) – Kúty · **74**
-- [Jednoduchá práca pri Bratislave \| Hraničné priechody Jarovce a Čunovo \| Denné zmeny](https://haszno.com/hu/allasok/kulso/584253) – Bratislava · **74**
-- [Balenie komponentov so zabezpečenou dopravou – práca na dve zmeny!](https://haszno.com/hu/allasok/kulso/582400) – Gbeľany · **69**
-- [Inventúry v predajniach s oblečením \| Doprava zo Žiliny zabezpečená!](https://haszno.com/hu/allasok/kulso/580629) – Žilina · **69**
-- [Hľadáme šikovných ľudí na výpomoc na hraničných priechodoch \| Jarovce a Čunovo \| Pondelok až piatok](https://haszno.com/hu/allasok/kulso/576712) – Bratislava · **66**
-- [Hľadáme šikovných ľudí na výpomoc na hraničnom priechode Břeclav-Brodské \| Pondelok až piatok](https://haszno.com/hu/allasok/kulso/576708) – Kúty · **66**
+- [Hľadáme posily na triedenie odpadu vo výrobnej firme \| Martin](https://haszno.com/hu/allasok/kulso/753857) – Martin · **78** · 🆕
+- [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **78**
+- [Hľadáme brigádnikov do pekárne \| Výpomoc medzi sviatkami \| Balenie pečiva](https://haszno.com/hu/allasok/kulso/610854) – Žilina · **78**
+- [Chceš sa podieľať sa na tvorbe, ktorá poteší zberateľov po celom svete? Hľadáme rezača zberateľských kariet!](https://haszno.com/hu/allasok/kulso/608455) – Bratislava · **76**
+- [Dokladanie tovaru v známom potravinovom reťazci \| nástup ihneď!](https://haszno.com/hu/allasok/kulso/595213) – Bratislava · **60**
+- [Máš skúsenosti z predajne? Pridaj sa k nám! Most pri Bratislave\| 6,20 €/hod.](https://haszno.com/hu/allasok/kulso/594590) – Most pri Bratislave · **65**
+- [Jednoduchá manuálna práca – čistenie stavebných dielov.](https://haszno.com/hu/allasok/kulso/590293) – Bratislava · **71**
+- [Hľadáš flexibilnú brigádu? \| Balenie objednávok \| Výplata každý týždeň](https://haszno.com/hu/allasok/kulso/587066) – Bratislava · **69**
+- [Brigáda v sklade kníh a publikácií \| Práca počas pracovných dní \| Nástup možný ihneď](https://haszno.com/hu/allasok/kulso/585578) – Bratislava · **69**
+- [Hľadáme brigádnikov na január \| Počítanie tovaru \| Bratislava a okolie](https://haszno.com/hu/allasok/kulso/584392) – Bratislava · **74**
+- [Hľadáš prácu od pondelka do piatku? \| Výpomoc na hraničnom priechode Brodské](https://haszno.com/hu/allasok/kulso/584257) – Kúty · **76**
+- [Jednoduchá práca pri Bratislave \| Hraničné priechody Jarovce a Čunovo \| Denné zmeny](https://haszno.com/hu/allasok/kulso/584253) – Bratislava · **76**
+- [Balenie komponentov so zabezpečenou dopravou – práca na dve zmeny!](https://haszno.com/hu/allasok/kulso/582400) – Gbeľany · **71**
+- [Inventúry v predajniach s oblečením \| Doprava zo Žiliny zabezpečená!](https://haszno.com/hu/allasok/kulso/580629) – Žilina · **71**
+- [Hľadáme šikovných ľudí na výpomoc na hraničných priechodoch \| Jarovce a Čunovo \| Pondelok až piatok](https://haszno.com/hu/allasok/kulso/576712) – Bratislava · **68**
+- [Hľadáme šikovných ľudí na výpomoc na hraničnom priechode Břeclav-Brodské \| Pondelok až piatok](https://haszno.com/hu/allasok/kulso/576708) – Kúty · **68**
 - [Inventúry v predajniach oblečenia v Prievidzi \| Január 2027 \| Povinné školenie v Žiline](https://haszno.com/hu/allasok/kulso/575170) – Prievidza · **69**
 - [Inventúry v predajniach oblečenia v Liptovskom Mikuláši a okolí \| Január 2027 \| Povinné školenie v Žiline](https://haszno.com/hu/allasok/kulso/575164) – Liptovský Mikuláš · **69**
 - [Inventúry v predajniach oblečenia v Trenčíne a okolí \| Január 2027 \| Povinné školenie v Žiline](https://haszno.com/hu/allasok/kulso/575163) – Trenčín · **69**
@@ -1367,9 +1376,9 @@ Haszno Score: **65**/100
 
 ## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Trainee Programme 2027\: Sales, Bratislava (Ref. č.\: 2001577789)](https://haszno.com/hu/allasok/kulso/580635) – Bratislava · **77**
+- [Trainee Programme 2027\: Sales, Bratislava (Ref. č.\: 2001577789)](https://haszno.com/hu/allasok/kulso/580635) – Bratislava · **79**
 
 ## URPINER GASTRO, s. r. o. (1)
 

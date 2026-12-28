@@ -651,10 +651,10 @@ Haszno Score: **71**/100
 
 ## Manara (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Strategic Partnerships Director](https://haszno.com/hu/allasok/kulso/573488) – Poland · **68**
-- [Sales/Account Executive](https://haszno.com/hu/allasok/kulso/573463) – Poland · **68**
+- [Strategic Partnerships Director](https://haszno.com/hu/allasok/kulso/573488) – Poland · **70**
+- [Sales/Account Executive](https://haszno.com/hu/allasok/kulso/573463) – Poland · **70**
 
 ## Mindrift (4)
 

@@ -538,9 +538,9 @@ Haszno Score: **72**/100
 
 ## TERNO real estate s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Regionálny manažér (M/Ž) (oddelenie predaja) pre Južné Slovensko](https://haszno.com/hu/allasok/kulso/585197) – Trnavský kraj, Nitriansky kraj · **79**
+- [Regionálny manažér (M/Ž) (oddelenie predaja) pre Južné Slovensko](https://haszno.com/hu/allasok/kulso/585197) – Trnavský kraj, Nitriansky kraj · **81**
 
 ## TK Company s. r. o. (1)
 

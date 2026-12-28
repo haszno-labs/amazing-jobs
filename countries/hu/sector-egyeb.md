@@ -1,15 +1,14 @@
 # Other – Egyéb · Hungary – Magyarország
 
-166 open jobs · 100 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+166 open jobs · 100 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [GEBÄUDEREINIGER/ HAUS-MEISTER (m/w/d)](https://haszno.com/hu/allasok/kulso/749102) – HRS Reinigungsservice GmbH – Und · **75** · 🆕
 - [Sorting and Incubation](https://haszno.com/hu/allasok/kulso/745766) – Nestlé – Bük · **80** · 🆕
 - [Spanish/Portuguese Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/738166) – EPTA GROUP – Budapest · **76** · 🆕
-- [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Agromilk Co. ltd. – Székesfehérvár · **85** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -41,7 +40,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Székesfehérvár · **85** · 🆕
+- [Telepirányítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/735197) – Székesfehérvár · **85**
 
 ## BABY DIREKT s.r.o. (2)
 
@@ -451,16 +450,16 @@ Haszno Score: **84**/100
 
 ## Mind-Diák Iskolaszövetkezet (9)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Admisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/638762) – Budapest XIII. · **82**
-- [Délutános küldeményrendszerező](https://haszno.com/hu/allasok/kulso/564987) – Budapest XVIII. · **72**
-- [Délelőtti csomagrendezés](https://haszno.com/hu/allasok/kulso/564982) – Budapest XVIII. · **74**
-- [Éjszakai csomagrendezés](https://haszno.com/hu/allasok/kulso/564028) – Budapest XVIII. · **68**
-- [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/562063) – Nyolcésfél kiállítótér · **79**
-- [QA gyakornok - Termékellenőrzés](https://haszno.com/hu/allasok/kulso/559951) – Veresegyház · **76**
-- [Check-in jegykezelő koncerten - 12.31.](https://haszno.com/hu/allasok/kulso/559948) – Budapest · **78**
-- [Kutatási labor gyakornok](https://haszno.com/hu/allasok/kulso/559946) – Budapest IV. · **80**
+- [Admisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/638762) – Budapest XIII. · **84**
+- [Délutános küldeményrendszerező](https://haszno.com/hu/allasok/kulso/564987) – Budapest XVIII. · **74**
+- [Délelőtti csomagrendezés](https://haszno.com/hu/allasok/kulso/564982) – Budapest XVIII. · **76**
+- [Éjszakai csomagrendezés](https://haszno.com/hu/allasok/kulso/564028) – Budapest XVIII. · **70**
+- [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/562063) – Nyolcésfél kiállítótér · **81**
+- [QA gyakornok - Termékellenőrzés](https://haszno.com/hu/allasok/kulso/559951) – Veresegyház · **78**
+- [Check-in jegykezelő koncerten - 12.31.](https://haszno.com/hu/allasok/kulso/559948) – Budapest · **80**
+- [Kutatási labor gyakornok](https://haszno.com/hu/allasok/kulso/559946) – Budapest IV. · **82**
 - [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/405082) – Budapest · **85**
 
 ## MOL Group (3)

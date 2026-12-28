@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-426 open jobs · 256 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
+426 open jobs · 256 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [Gestionnaire de compte/Account Manager - Traitement des eaux industrielles/Indus](https://haszno.com/hu/allasok/kulso/752222) – Veolia – Canada · **77** · 🆕
 - [Account Manager - Chemical Water Treatment Solutions](https://haszno.com/hu/allasok/kulso/752223) – Veolia – Canada · **77** · 🆕
@@ -31,8 +31,6 @@
 - [Senior Manager/Director, Utility Relations](https://haszno.com/hu/allasok/kulso/746670) – Voltera Power – Canada · remote · **78** · 🆕
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/746672) – 3Y Health – Canada · remote · **82** · 🆕
 - [Business Development Manager, Field Service](https://haszno.com/hu/allasok/kulso/742021) – Geotab – Canada · remote · **80** · 🆕
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/742043) – Thinkific – Canada · remote · **74** · 🆕
-- [Account Executive](https://haszno.com/hu/allasok/kulso/742050) – Thinkific – Canada · remote · **74** · 🆕
 
 ## 3M Consultancy (1)
 
@@ -689,9 +687,9 @@ Haszno Score: **75**/100
 
 ## GoodLife Fitness Centres Inc. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Associate Relations Investigator - Remote in Canada](https://haszno.com/hu/allasok/kulso/582846) – Canada · **76**
+- [Associate Relations Investigator - Remote in Canada](https://haszno.com/hu/allasok/kulso/582846) – Canada · **74**
 - [Security Analyst - Remote in Canada](https://haszno.com/hu/allasok/kulso/582794) – Canada · **76**
 
 ## Grafana Labs (1)
@@ -1492,8 +1490,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **74**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/742050) – Canada · remote · **74** · 🆕
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/742043) – Canada · remote · **74** · 🆕
+- [Account Executive](https://haszno.com/hu/allasok/kulso/742050) – Canada · remote · **74**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/742043) – Canada · remote · **74**
 
 ## Thomson Reuters (8)
 

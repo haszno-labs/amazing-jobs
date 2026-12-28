@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ro.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-28T07:11:43.770Z</updated>
+  <updated>2026-12-28T10:11:40.129Z</updated>
+  <entry>
+    <title>Asistent de Farmacie Timisoara – Dona</title>
+    <id>https://haszno.com/hu/allasok/kulso/753874</id>
+    <link href="https://haszno.com/hu/allasok/kulso/753874"/>
+    <published>2026-12-28T10:08:52.000Z</published>
+    <updated>2026-12-28T10:08:52.000Z</updated>
+    <summary>Timișoara · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Seasonal Category Manager – Aurora Multimarket</title>
+    <id>https://haszno.com/hu/allasok/kulso/753873</id>
+    <link href="https://haszno.com/hu/allasok/kulso/753873"/>
+    <published>2026-12-28T08:57:37.000Z</published>
+    <updated>2026-12-28T08:57:37.000Z</updated>
+    <summary>București · Haszno Score 74/100</summary>
+  </entry>
   <entry>
     <title>Agent Imobiliar – NAPOCA IMOBILIARE</title>
     <id>https://haszno.com/hu/allasok/kulso/750351</id>
@@ -389,21 +405,5 @@
     <published>2026-12-27T10:05:46.000Z</published>
     <updated>2026-12-27T10:05:46.000Z</updated>
     <summary>Cluj-Napoca · Haszno Score 69/100</summary>
-  </entry>
-  <entry>
-    <title>Consultant imobiliar – VIRTUAL IMOBILIARE S.R.L.</title>
-    <id>https://haszno.com/hu/allasok/kulso/745751</id>
-    <link href="https://haszno.com/hu/allasok/kulso/745751"/>
-    <published>2026-12-27T10:04:05.000Z</published>
-    <updated>2026-12-27T10:04:05.000Z</updated>
-    <summary>Sibiu · Haszno Score 59/100</summary>
-  </entry>
-  <entry>
-    <title>AWS Connect Engineer – AllCloud</title>
-    <id>https://haszno.com/hu/allasok/kulso/738472</id>
-    <link href="https://haszno.com/hu/allasok/kulso/738472"/>
-    <published>2026-12-27T05:09:39.000Z</published>
-    <updated>2026-12-27T05:09:39.000Z</updated>
-    <summary>Romania · Haszno Score 70/100</summary>
   </entry>
 </feed>

@@ -1,13 +1,18 @@
 # Czechia – Csehország
 
-7,620 open jobs · 4,447 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
+7,625 open jobs · 4,448 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Administrátor/ka obsahu na portálu pro dospělé](https://haszno.com/hu/allasok/kulso/753828) – Scrumworks, s.r.o. – Czechia · remote · **77** · 🆕
+- [Strojní montér/ka️ \| 1 směna \| nábor. příspěvek 40 000 Kč](https://haszno.com/hu/allasok/kulso/753836) – HOFMANN WIZARD s.r.o. – Hulín, Okres Kroměříž · **84** · 🆕
+- [️ Obsluha kotelny (M/Ž)️ - 13. mzda, až 45 000](https://haszno.com/hu/allasok/kulso/753835) – HOFMANN WIZARD s.r.o. – Brno · **86** · 🆕
+- [CNC operátor (M/Ž) - 2 směny, volné víkendy!!!](https://haszno.com/hu/allasok/kulso/753834) – HOFMANN WIZARD s.r.o. – Velké Meziříčí · **76** · 🆕
+- [Stavbyvedoucí – pozemní/liniový](https://haszno.com/hu/allasok/kulso/753833) – ManpowerGroup s.r.o. – Kraj Vysočina · **84** · 🆕
 - [Senior Full-stack Developer (TypeScript/Node.JS) - Webcams](https://haszno.com/hu/allasok/kulso/736487) – Windy.com – Praha · **69** · 🆕
 
 ## " A L L E G R O " s.r.o. (2)
@@ -9858,10 +9863,13 @@ Haszno Score: **65**/100
 
 - [Obsluha lakovací linky - lakýrník](https://haszno.com/hu/allasok/kulso/558491) – Horní Benešov · **65**
 
-## HOFMANN WIZARD s.r.o. (239)
+## HOFMANN WIZARD s.r.o. (242)
 
 Haszno Score: **80**/100
 
+- [Strojní montér/ka️ \| 1 směna \| nábor. příspěvek 40 000 Kč](https://haszno.com/hu/allasok/kulso/753836) – Hulín, Okres Kroměříž · **84** · 🆕
+- [️ Obsluha kotelny (M/Ž)️ - 13. mzda, až 45 000](https://haszno.com/hu/allasok/kulso/753835) – Brno · **86** · 🆕
+- [CNC operátor (M/Ž) - 2 směny, volné víkendy!!!](https://haszno.com/hu/allasok/kulso/753834) – Velké Meziříčí · **76** · 🆕
 - [PŘÍPRAVÁŘ STAVEB - až 80 000 Kč fix, skvělá firma](https://haszno.com/hu/allasok/kulso/741141) – Středočeský kraj · **86**
 - [Stavbyvedoucí fix až 80 000 Kč + stabilní firma](https://haszno.com/hu/allasok/kulso/741140) – Český Brod, Praha · **86**
 - [Seřizovač/ka \| mzda 43 800 - 52 500 Kč \| náb. příspěvek 60 000 Kč](https://haszno.com/hu/allasok/kulso/735337) – Jihlava · **86**
@@ -10634,36 +10642,3 @@ Haszno Score: **48**/100
 Haszno Score: **61**/100
 
 - [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563352) – Praha · **61**
-
-## IDOP + MIDOM s.r.o. (1)
-
-Haszno Score: **72**/100
-
-- [B2B obchodník pro Serviqo – software pro servisní firmy a vývoj na míru](https://haszno.com/hu/allasok/kulso/544139) – Praha · **72**
-
-## IDS - Inženýrské a dopravní stavby Olomouc a.s. (2)
-
-Haszno Score: **68**/100
-
-- [Svářeči](https://haszno.com/hu/allasok/kulso/561720) – Olomouc · **71**
-- [Tesaři](https://haszno.com/hu/allasok/kulso/561001) – Olomouc · **65**
-
-## IDSC, spol. s r.o. (1)
-
-Haszno Score: **63**/100
-
-- [Ruční montážník kosmetických komponentů (M/Ž) - domácí práce](https://haszno.com/hu/allasok/kulso/558805) – Mladá Vožice · **63**
-
-## IdStory (1)
-
-Haszno Score: **55**/100
-
-- [IT konzultant / IT konzultantka pro vlastní IAM platformu](https://haszno.com/hu/allasok/kulso/544625) – Praha · **55**
-
-## IF FACILITY a.s. (3)
-
-Haszno Score: **65**/100
-
-- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/563171) – Praha · **61**
-- [Úklidový/á pracovník/ce](https://haszno.com/hu/allasok/kulso/562141) – Bruntál · **65**
-- [Vedoucí úklidového úseku](https://haszno.com/hu/allasok/kulso/561093) – Praha · **68**

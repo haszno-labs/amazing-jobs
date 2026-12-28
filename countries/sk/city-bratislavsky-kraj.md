@@ -1,11 +1,12 @@
 # Bratislavský kraj · Slovakia – Szlovákia
 
-143 open jobs · 88 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+144 open jobs · 89 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Objektový vedúci/objektová vedúca pre upratovací servis](https://haszno.com/hu/allasok/kulso/753871) – OKIN FACILITY SK, s.r.o. – Bratislavský kraj · **84** · 🆕
 - [Sestra ADOS Svetlo nádeje, n.o.](https://haszno.com/hu/allasok/kulso/752487) – SVETLO NÁDEJE n. o. – Bratislavský kraj · **69** · 🆕
 
 ## AGEL SK a.s. (1)
@@ -383,6 +384,12 @@ Haszno Score: **68**/100
 - [Špecialista kybernetických rizík](https://haszno.com/hu/allasok/kulso/585848) – Bratislavský kraj · **69**
 - [Manažér/ka internej komunikácie, sponzoringu a CSR](https://haszno.com/hu/allasok/kulso/566453) – Bratislavský kraj · **72**
 
+## OKIN FACILITY SK, s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Objektový vedúci/objektová vedúca pre upratovací servis](https://haszno.com/hu/allasok/kulso/753871) – Bratislavský kraj · **84** · 🆕
+
 ## OMEGA Lekáreň (1)
 
 Haszno Score: **74**/100
@@ -504,9 +511,9 @@ Haszno Score: **82**/100
 
 ## TERNO real estate s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [Regionálny manažér (M/Ž) (oddelenie predaja) pre Bratislavský kraj](https://haszno.com/hu/allasok/kulso/585196) – Bratislavský kraj · **79**
+- [Regionálny manažér (M/Ž) (oddelenie predaja) pre Bratislavský kraj](https://haszno.com/hu/allasok/kulso/585196) – Bratislavský kraj · **81**
 - [Vedúci predajne (M/Ž) Terno Bratislava - Staré mesto](https://haszno.com/hu/allasok/kulso/555468) – Bratislavský kraj · **79**
 - [Vedúci predajne (M/Ž) Terno (Bratislava - Nové mesto](https://haszno.com/hu/allasok/kulso/555331) – Bratislavský kraj · **79**
 

@@ -54,9 +54,9 @@ Haszno Score: **86**/100
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Termék-összekészítés](https://haszno.com/hu/allasok/kulso/559941) – Szigetszentmiklós · **76**
+- [Termék-összekészítés](https://haszno.com/hu/allasok/kulso/559941) – Szigetszentmiklós · **78**
 
 ## MŰISZ Iskolaszövetkezet (6)
 

@@ -922,9 +922,9 @@ Haszno Score: **58**/100
 
 ## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Klientsky/a poradca/poradkyňa - Trnava](https://haszno.com/hu/allasok/kulso/585165) – Trnava · **77**
+- [Klientsky/a poradca/poradkyňa - Trnava](https://haszno.com/hu/allasok/kulso/585165) – Trnava · **79**
 
 ## Univerzita sv. Cyrila a Metoda v Trnave (1)
 

@@ -1,11 +1,15 @@
 # Košice · Slovakia – Szlovákia
 
-519 open jobs · 250 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+523 open jobs · 251 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Kuchár-ka](https://haszno.com/hu/allasok/kulso/753897) – Andiamo Taverna, s.r.o. – Námestie osloboditeľov, Košice · **78** · 🆕
+- [Čašník](https://haszno.com/hu/allasok/kulso/753872) – Andiamo Taverna, s.r.o. – Námestie osloboditeľov, Košice · **80** · 🆕
+- [Medior System Engineer – SCCM / MECM](https://haszno.com/hu/allasok/kulso/753867) – NATEK SLOVAKIA, s.r.o. – Košice · **86** · 🆕
+- [Brigáda pre študentov /tky VŠ s maďarským jazykom](https://haszno.com/hu/allasok/kulso/753859) – Deutsche Telekom Services Europe Slovakia s.r.o. – Košice · **77** · 🆕
 - [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/752482) – NATEK SLOVAKIA, s.r.o. – Košice · **86** · 🆕
 - [Graduate Recruitment Analyst](https://haszno.com/hu/allasok/kulso/735949) – Canonical – Košice · remote · **81** · 🆕
 
@@ -83,6 +87,13 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Pracovník v bare](https://haszno.com/hu/allasok/kulso/588016) – Kaviareň od srdca, Hlavná, Košice · **70**
+
+## Andiamo Taverna, s.r.o. (2)
+
+Haszno Score: **79**/100
+
+- [Kuchár-ka](https://haszno.com/hu/allasok/kulso/753897) – Námestie osloboditeľov, Košice · **78** · 🆕
+- [Čašník](https://haszno.com/hu/allasok/kulso/753872) – Námestie osloboditeľov, Košice · **80** · 🆕
 
 ## ANTIK Telecom s.r.o. (2)
 
@@ -396,11 +407,12 @@ Haszno Score: **68**/100
 
 - [Zubná asistentka/sestra](https://haszno.com/hu/allasok/kulso/588317) – Košice · **68**
 
-## Deutsche Telekom Services Europe Slovakia s.r.o. (13)
+## Deutsche Telekom Services Europe Slovakia s.r.o. (14)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
-- [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587057) – Košice · **82**
+- [Brigáda pre študentov /tky VŠ s maďarským jazykom](https://haszno.com/hu/allasok/kulso/753859) – Košice · **77** · 🆕
+- [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587057) – Košice · **84**
 - [Brigáda pre študentov /tky VŠ s maďarským jazykom](https://haszno.com/hu/allasok/kulso/545773) – Košice · **61**
 - [Referent/ka platieb s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/545613) – Košice · **73**
 - [Process and Quality Manager with German](https://haszno.com/hu/allasok/kulso/545601) – Košice · **81**
@@ -1074,9 +1086,9 @@ Haszno Score: **75**/100
 
 ## McDonald's (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Vedúci úseku](https://haszno.com/hu/allasok/kulso/736489) – Košice · **64**
+- [Vedúci úseku](https://haszno.com/hu/allasok/kulso/736489) – Košice · **66**
 
 ## Medirex Group (2)
 
@@ -1194,10 +1206,11 @@ Haszno Score: **72**/100
 - [Odborný zástupca/kyňa zodpovedný za prípravu transfúznych liekov v Košiciach](https://haszno.com/hu/allasok/kulso/578262) – Košice · **72**
 - [Lekár/ka v Spracovateľskom a Odbernom centre Košice](https://haszno.com/hu/allasok/kulso/566280) – Košice · **72**
 
-## NATEK SLOVAKIA, s.r.o. (4)
+## NATEK SLOVAKIA, s.r.o. (5)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Medior System Engineer – SCCM / MECM](https://haszno.com/hu/allasok/kulso/753867) – Košice · **86** · 🆕
 - [Junior Regional Shared Account Executive](https://haszno.com/hu/allasok/kulso/752482) – Košice · **86** · 🆕
 - [Team Manager – Customer Success Manager](https://haszno.com/hu/allasok/kulso/587963) – Košice · **83**
 - [Medior System Engineer – SCCM / MECM](https://haszno.com/hu/allasok/kulso/585367) – Košice · **72**

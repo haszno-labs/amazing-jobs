@@ -1,20 +1,18 @@
 # Croatia – Horvátország
 
-11 open jobs · 10 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+11 open jobs · 10 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Model Based Software Engineer/Integrator](https://haszno.com/hu/allasok/kulso/747674) – Spyrosoft Ltd – Croatia · **88** · 🆕
-- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/735211) – Canonical – Zagreb, Croatia · remote · **79** · 🆕
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738356) – Mindrift – Croatia · **77** · 🆕
 
 ## Canonical (1)
 
 Haszno Score: **79**/100
 
-- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/735211) – Zagreb, Croatia · remote · **79** · 🆕
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/735211) – Zagreb, Croatia · remote · **79**
 
 ## EverAI (1)
 
@@ -32,7 +30,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738356) – Croatia · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738356) – Croatia · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/582831) – Croatia · **72**
 
 ## Newfire Global Partners (1)

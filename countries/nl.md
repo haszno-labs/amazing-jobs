@@ -324,9 +324,9 @@ Haszno Score: **73**/100
 
 ## NewCold (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [OpenEdge Software Developer](https://haszno.com/hu/allasok/kulso/654673) – Breda, North Brabant, Netherlands · **69**
+- [OpenEdge Software Developer](https://haszno.com/hu/allasok/kulso/654673) – Breda, North Brabant, Netherlands · **64**
 
 ## OTTO Work Force Slovakia s.r.o. (6)
 

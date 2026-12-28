@@ -419,9 +419,9 @@ Haszno Score: **72**/100
 
 ## McDonald's (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Staň sa súčasťou Mcdonald´s Banská Bystrica - Práca na plný úväzok](https://haszno.com/hu/allasok/kulso/587072) – Banská Bystrica · **62**
+- [Staň sa súčasťou Mcdonald´s Banská Bystrica - Práca na plný úväzok](https://haszno.com/hu/allasok/kulso/587072) – Banská Bystrica · **64**
 
 ## Media Creative Production, spol. s r.o. (1)
 

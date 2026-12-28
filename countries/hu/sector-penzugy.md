@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-387 open jobs · 231 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+387 open jobs · 231 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -333,9 +333,9 @@ Haszno Score: **76**/100
 
 ## Delivery Hero (3)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
-- [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/610258) – Budapest · **97**
+- [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/610258) – Budapest · **95**
 - [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/563864) – Budapest · **90**
 - [Business Controlling Manager](https://haszno.com/hu/allasok/kulso/517791) – Budapest, , Hungary · **64**
 
@@ -534,9 +534,9 @@ Haszno Score: **80**/100
 
 ## FOXPOST SRO. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Pénzügyi és Számviteli koordinátor](https://haszno.com/hu/allasok/kulso/654659) – Budapest · **86**
+- [Pénzügyi és Számviteli koordinátor](https://haszno.com/hu/allasok/kulso/654659) – Budapest · **81**
 
 ## Fressnapf Deutschland (2)
 
@@ -610,9 +610,9 @@ Haszno Score: **75**/100
 
 ## Hawk-Eye Innovations (1)
 
-Haszno Score: **86**/100
+Haszno Score: **88**/100
 
-- [Senior Commercial Finance Analyst](https://haszno.com/hu/allasok/kulso/563816) – Hungary, Budapest · remote · **86**
+- [Senior Commercial Finance Analyst](https://haszno.com/hu/allasok/kulso/563816) – Hungary, Budapest · remote · **88**
 
 ## HEINEKEN Hungária (1)
 
@@ -963,23 +963,23 @@ Haszno Score: **69**/100
 
 ## Mind-Diák Iskolaszövetkezet (17)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [Könyvelő gyakornok – Budapest](https://haszno.com/hu/allasok/kulso/709970) – Budapest · **88**
 - [Sustainable Investing Research and Analytics Intern – Budapest XIII.](https://haszno.com/hu/allasok/kulso/709963) – Budapest XIII. kerület · **90**
 - [Üzleti kontrolling gyakornok – Budapest I.](https://haszno.com/hu/allasok/kulso/709958) – Budapest I. kerület · **88**
 - [Transzferár gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/678691) – Hungary · **77**
 - [Pénzügyi adminisztátor - diákmunka](https://haszno.com/hu/allasok/kulso/678524) – Kisber · **85**
-- [Könyvelő gyakornok](https://haszno.com/hu/allasok/kulso/670536) – Budapest · **80**
-- [Pénzügyi gyakornok német nyelvtudással (OTC)](https://haszno.com/hu/allasok/kulso/605823) – Budapest XI. · **82**
-- [Könyvelő gyakornok](https://haszno.com/hu/allasok/kulso/577477) – Budapest XI. · **80**
-- [Értékesítés-kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/565146) – Budapest XIII. · **75**
-- [German Speaking Payment Transactions Accountant Trainee](https://haszno.com/hu/allasok/kulso/565136) – Budapest XIV. · **80**
-- [Sustainable Investing Research and Analytics Intern](https://haszno.com/hu/allasok/kulso/564986) – Budapest XIII. · **79**
-- [Üzleti kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/564979) – Budapest I. · **80**
-- [Transzferár gyakornok](https://haszno.com/hu/allasok/kulso/562061) – Budapest II. · **77**
-- [Pénzügyi adminisztátor](https://haszno.com/hu/allasok/kulso/562059) – Kisbér · **75**
-- [German Speaking Real Estate &amp; Finance Intern](https://haszno.com/hu/allasok/kulso/559936) – Budapest · **78**
+- [Könyvelő gyakornok](https://haszno.com/hu/allasok/kulso/670536) – Budapest · **82**
+- [Pénzügyi gyakornok német nyelvtudással (OTC)](https://haszno.com/hu/allasok/kulso/605823) – Budapest XI. · **84**
+- [Könyvelő gyakornok](https://haszno.com/hu/allasok/kulso/577477) – Budapest XI. · **82**
+- [Értékesítés-kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/565146) – Budapest XIII. · **77**
+- [German Speaking Payment Transactions Accountant Trainee](https://haszno.com/hu/allasok/kulso/565136) – Budapest XIV. · **82**
+- [Sustainable Investing Research and Analytics Intern](https://haszno.com/hu/allasok/kulso/564986) – Budapest XIII. · **81**
+- [Üzleti kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/564979) – Budapest I. · **82**
+- [Transzferár gyakornok](https://haszno.com/hu/allasok/kulso/562061) – Budapest II. · **79**
+- [Pénzügyi adminisztátor](https://haszno.com/hu/allasok/kulso/562059) – Kisbér · **77**
+- [German Speaking Real Estate &amp; Finance Intern](https://haszno.com/hu/allasok/kulso/559936) – Budapest · **80**
 - [Pénzügyi adminisztrátor](https://haszno.com/hu/allasok/kulso/405086) – Kisbér · **83**
 - [Transzferár gyakornok](https://haszno.com/hu/allasok/kulso/405081) – Budapest II. kerület · **83**
 
@@ -1258,9 +1258,9 @@ Haszno Score: **71**/100
 
 ## Schaeffler (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **82**
+- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **77**
 
 ## SGS (2)
 

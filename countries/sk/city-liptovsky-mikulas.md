@@ -1,8 +1,12 @@
 # Liptovský Mikuláš · Slovakia – Szlovákia
 
-75 open jobs · 46 companies · Haszno Score 73/100
+76 open jobs · 46 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Špecialista/ka zákazníckeho centra - Liptovský Mikuláš - zmenová prevádzka](https://haszno.com/hu/allasok/kulso/753861) – UniCredit Bank Czech Republic and Slovakia, a. s. – Liptovský Mikuláš · **84** · 🆕
 
 ## + AN CARGO s.r.o. (1)
 
@@ -297,11 +301,12 @@ Haszno Score: **72**/100
 
 - [Asistentka/Asistent predaja do pripravovanej predajne ázijských potravín Viet Market](https://haszno.com/hu/allasok/kulso/591912) – RGB Liptov, Kamenné pole, Liptovský Mikuláš · **72**
 
-## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
+## UniCredit Bank Czech Republic and Slovakia, a. s. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
-- [Špecialista/ka zákazníckeho centra - Liptovský Mikuláš - zmenová prevádzka](https://haszno.com/hu/allasok/kulso/590451) – Liptovský Mikuláš · **77**
+- [Špecialista/ka zákazníckeho centra - Liptovský Mikuláš - zmenová prevádzka](https://haszno.com/hu/allasok/kulso/753861) – Liptovský Mikuláš · **84** · 🆕
+- [Špecialista/ka zákazníckeho centra - Liptovský Mikuláš - zmenová prevádzka](https://haszno.com/hu/allasok/kulso/590451) – Liptovský Mikuláš · **79**
 
 ## Zifix Group s. r. o. (1)
 

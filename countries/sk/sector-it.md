@@ -1,12 +1,14 @@
 # IT · Slovakia – Szlovákia
 
-527 open jobs · 239 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+529 open jobs · 240 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
+- [Senior Data Engineer (Python \| SQL \| Azure Databricks)](https://haszno.com/hu/allasok/kulso/753868) – UNIQA 4WARD, organizačná zložka – Bratislava · **71** · 🆕
+- [Medior System Engineer – SCCM / MECM](https://haszno.com/hu/allasok/kulso/753867) – NATEK SLOVAKIA, s.r.o. – Košice · **86** · 🆕
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Covestro – Bratislava · **74** · 🆕
 
 ## 91 s.r.o. (1)
@@ -382,10 +384,10 @@ Haszno Score: **75**/100
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (6)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
-- [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587058) – Bratislava · **82**
-- [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587057) – Košice · **82**
+- [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587058) – Bratislava · **84**
+- [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587057) – Košice · **84**
 - [Principal Python Engineer](https://haszno.com/hu/allasok/kulso/545206) – Bratislava · **79**
 - [AI SERVICES - Senior DevOps Engineer in Košice](https://haszno.com/hu/allasok/kulso/545053) – Košice · **77**
 - [AI SERVICES - Senior DevOps Engineer in Bratislava](https://haszno.com/hu/allasok/kulso/545052) – Bratislava · **77**
@@ -1060,10 +1062,11 @@ Haszno Score: **76**/100
 
 - [Bezpečnostný špecialista/bezpečnostná špecialistka - DevSecOps](https://haszno.com/hu/allasok/kulso/552400) – Bratislava · **76**
 
-## NATEK SLOVAKIA, s.r.o. (1)
+## NATEK SLOVAKIA, s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **79**/100
 
+- [Medior System Engineer – SCCM / MECM](https://haszno.com/hu/allasok/kulso/753867) – Košice · **86** · 🆕
 - [Medior System Engineer – SCCM / MECM](https://haszno.com/hu/allasok/kulso/585367) – Košice · **72**
 
 ## Natuvion Slovakia s.r.o. (9)
@@ -1597,6 +1600,12 @@ Haszno Score: **72**/100
 
 - [IT Administrátor/ka – Senior](https://haszno.com/hu/allasok/kulso/575739) – Krasovského 3986/15, Petržalka, Bratislava · **69**
 - [AI Cloud DevOps Specialist(k)a – UNIQA CZ/SK](https://haszno.com/hu/allasok/kulso/553885) – Krasovského 15, Petržalka · **74**
+
+## UNIQA 4WARD, organizačná zložka (1)
+
+Haszno Score: **71**/100
+
+- [Senior Data Engineer (Python \| SQL \| Azure Databricks)](https://haszno.com/hu/allasok/kulso/753868) – Bratislava · **71** · 🆕
 
 ## UNIQA CZ (1)
 

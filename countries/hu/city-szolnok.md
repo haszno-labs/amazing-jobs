@@ -1,11 +1,12 @@
 # Szolnok · Hungary – Magyarország
 
-26 open jobs · 19 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+27 open jobs · 20 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Ügyviteli és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/753827) – Humán Centrum Kft. – Szolnok · **86** · 🆕
 - [Indoor sales](https://haszno.com/hu/allasok/kulso/741040) – World Express Freight Kft. – Szolnok · **78** · 🆕
 
 ## Aranyablak Kft. (1)
@@ -38,6 +39,12 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/341154) – Szolnok · **75**
+
+## Humán Centrum Kft. (1)
+
+Haszno Score: **86**/100
+
+- [Ügyviteli és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/753827) – Szolnok · **86** · 🆕
 
 ## Kaiser Food Kft. (1)
 

@@ -1,11 +1,12 @@
 # India
 
-317 open jobs · 216 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
+318 open jobs · 216 companies · Haszno Score 72/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Application Engineer](https://haszno.com/hu/allasok/kulso/753717) – EXL – Bengaluru, Karnataka, India · **73** · 🆕
 - [AI-Native Product Engineer](https://haszno.com/hu/allasok/kulso/752260) – Canibuild Au Pty Ltd – India · **81** · 🆕
 - [Senior Sigma Consultant](https://haszno.com/hu/allasok/kulso/752314) – Billigence – India · **75** · 🆕
 - [Product Support Engineer](https://haszno.com/hu/allasok/kulso/752370) – Claroty – India · **75** · 🆕
@@ -20,8 +21,6 @@
 - [Sr. Customer Success Manager](https://haszno.com/hu/allasok/kulso/747759) – Firework – India · **73** · 🆕
 - [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/739735) – Hitachi Energy – Bengaluru, Karnataka, India · **74** · 🆕
 - [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – EXL – Noida, Uttar Pradesh, India · **78** · 🆕
-- [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – EXL – Noida, Uttar Pradesh, India · **76** · 🆕
-- [Director Business Development Strategic Accounts](https://haszno.com/hu/allasok/kulso/738363) – Weekday – India · **70** · 🆕
 
 ## 30 Sundays (1)
 
@@ -240,9 +239,9 @@ Haszno Score: **73**/100
 
 ## Clixxo Broadband Private Limited (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Software Developer – VoIP &amp; Asterisk Focus (Backend)](https://haszno.com/hu/allasok/kulso/654669) – Noida, Uttar Pradesh, India · **83**
+- [Software Developer – VoIP &amp; Asterisk Focus (Backend)](https://haszno.com/hu/allasok/kulso/654669) – Noida, Uttar Pradesh, India · **78**
 
 ## Codal (1)
 
@@ -435,12 +434,13 @@ Haszno Score: **80**/100
 
 - [Oracle Programmer (1)](https://haszno.com/hu/allasok/kulso/747800) – Bengaluru, Karnataka, India · **80** · 🆕
 
-## EXL (11)
+## EXL (12)
 
 Haszno Score: **72**/100
 
+- [Application Engineer](https://haszno.com/hu/allasok/kulso/753717) – Bengaluru, Karnataka, India · **73** · 🆕
 - [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – Noida, Uttar Pradesh, India · **78** · 🆕
-- [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – Noida, Uttar Pradesh, India · **76** · 🆕
+- [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – Noida, Uttar Pradesh, India · **76**
 - [3628804-Executives](https://haszno.com/hu/allasok/kulso/715328) – Kochi, Kerala, India · **76**
 - [1984776-Manager](https://haszno.com/hu/allasok/kulso/685109) – Gurugram, Haryana, India · **74**
 - [Manager - Account Management](https://haszno.com/hu/allasok/kulso/538187) – India · **70**
@@ -1295,7 +1295,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **71**/100
 
-- [Key Account Executive](https://haszno.com/hu/allasok/kulso/582851) – India · **72**
+- [Key Account Executive](https://haszno.com/hu/allasok/kulso/582851) – India · **70**
 - [Territory Sales Officer - PRO](https://haszno.com/hu/allasok/kulso/582819) – India · **72**
 - [Territory Sales Officer\_PRO](https://haszno.com/hu/allasok/kulso/569156) – India · **70**
 
@@ -1380,15 +1380,15 @@ Haszno Score: **75**/100
 
 ## Webgility (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Sr. Ecommerce Accounting Expert](https://haszno.com/hu/allasok/kulso/582850) – India · **65**
+- [Sr. Ecommerce Accounting Expert](https://haszno.com/hu/allasok/kulso/582850) – India · **63**
 
 ## Weekday (1)
 
 Haszno Score: **70**/100
 
-- [Director Business Development Strategic Accounts](https://haszno.com/hu/allasok/kulso/738363) – India · **70** · 🆕
+- [Director Business Development Strategic Accounts](https://haszno.com/hu/allasok/kulso/738363) – India · **70**
 
 ## Welo Global (1)
 

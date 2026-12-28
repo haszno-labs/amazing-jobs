@@ -1,6 +1,6 @@
 # Hong Kong SAR China – Hongkong KKT
 
-28 open jobs · 12 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+29 open jobs · 12 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -70,10 +70,11 @@ Haszno Score: **65**/100
 
 - [Distribution Corporate Account Manager](https://haszno.com/hu/allasok/kulso/643380) – Hong Kong · **65**
 
-## OKX (6)
+## OKX (7)
 
 Haszno Score: **80**/100
 
+- [Principal / Staff Engineer - Compliance](https://haszno.com/hu/allasok/kulso/753714) – Hong Kong, Hong Kong SAR · **81**
 - [Principal/Senior Software Engineer, Mobile, CEX](https://haszno.com/hu/allasok/kulso/747799) – Hong Kong, Hong Kong SAR · **81** · 🆕
 - [Product Manager / Director, Structured Products](https://haszno.com/hu/allasok/kulso/747798) – Hong Kong, Hong Kong SAR · **79** · 🆕
 - [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – Hong Kong, Hong Kong SAR · **83**

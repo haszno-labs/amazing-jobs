@@ -1,6 +1,6 @@
 # China – Kína
 
-86 open jobs · 49 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+87 open jobs · 50 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -336,6 +336,12 @@ Haszno Score: **62**/100
 Haszno Score: **60**/100
 
 - [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – Dalian, Liaoning, China · **60**
+
+## 联创科技集团 (1)
+
+Haszno Score: **67**/100
+
+- [嵌入式软件开发工程师](https://haszno.com/hu/allasok/kulso/753712) – Shanghai, China · **67**
 
 ## 阿尔特 (1)
 

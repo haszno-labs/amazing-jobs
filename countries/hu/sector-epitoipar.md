@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-291 open jobs · 201 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+292 open jobs · 201 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/750287) – Mercarius Kft. – Budaörs · **85** · 🆕
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750291) – Vitanika Karbantarto és Szolgáltató Zrt. – Érd · **81** · 🆕
@@ -15,6 +15,7 @@
 - [Lakatos](https://haszno.com/hu/allasok/kulso/750295) – Mrv Sthal Kereskedelmi és Szolgáltató Kft. – Barcs · **78** · 🆕
 - [Településtervező munkatárs — Budapest](https://haszno.com/hu/allasok/kulso/750260) – Mlr Studio Tervezo és Lebonyolito Kft. – Budapest · **81** · 🆕
 - [Épületgépészeti kivitelezésben több éves gyakorlattal rendelkező szakemberek](https://haszno.com/hu/allasok/kulso/750261) – Techno Construct Építőipari Fejleszto és Kivitelezo Kft. – Csongrad · **78** · 🆕
+- [Asztalosüzemi kisegítő](https://haszno.com/hu/allasok/kulso/753831) – Mind-Diák Iskolaszövetkezet – Kecskemét · **84** · 🆕
 - [Épület karbantartó (gépész/villanyszerelő)](https://haszno.com/hu/allasok/kulso/750263) – Icon Real Estate Management Kft. – Budapest · **78** · 🆕
 - [Karosszérialakatos](https://haszno.com/hu/allasok/kulso/740984) – Wallis Motor Pest Kft. – Hungary · **70** · 🆕
 - [Épületgépészet - szerelő](https://haszno.com/hu/allasok/kulso/740985) – Haz Gep Kft. – Budapest · **78** · 🆕
@@ -783,11 +784,12 @@ Haszno Score: **68**/100
 
 - [Járműszerelő](https://haszno.com/hu/allasok/kulso/546280) – Nyíregyháza · **68**
 
-## Mind-Diák Iskolaszövetkezet (1)
+## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **79**/100
+Haszno Score: **83**/100
 
-- [Építésvezető gyakornok](https://haszno.com/hu/allasok/kulso/562065) – Budapest és vonzáskörzete · **79**
+- [Asztalosüzemi kisegítő](https://haszno.com/hu/allasok/kulso/753831) – Kecskemét · **84** · 🆕
+- [Építésvezető gyakornok](https://haszno.com/hu/allasok/kulso/562065) – Budapest és vonzáskörzete · **81**
 
 ## Mlr Studio Tervezo és Lebonyolito Kft. (1)
 

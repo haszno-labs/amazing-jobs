@@ -1,11 +1,12 @@
 # Japan – Japán
 
-43 open jobs · 28 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+44 open jobs · 29 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Colt Technology Services – Tokyo, Japan · remote · **76** · 🆕
 - [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – UpGuard – Japan · remote · **76** · 🆕
 - [Solution Engineer, Japan (m/f/d)](https://haszno.com/hu/allasok/kulso/747661) – Chaos – Japan · **70** · 🆕
 
@@ -59,6 +60,12 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Tokyo, Japan · remote · **73**
+
+## Colt Technology Services (1)
+
+Haszno Score: **76**/100
+
+- [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Tokyo, Japan · remote · **76** · 🆕
 
 ## Executive Language Training (1)
 

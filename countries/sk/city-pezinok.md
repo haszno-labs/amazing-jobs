@@ -1,8 +1,12 @@
 # Pezinok · Slovakia – Szlovákia
 
-47 open jobs · 35 companies · Haszno Score 71/100
+48 open jobs · 35 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Predavač Pokladník (M/Ž) Terno Pezinok](https://haszno.com/hu/allasok/kulso/753848) – TERNO real estate s.r.o. – Pezinok · **86** · 🆕
 
 ## ALEGO - Záhrady a závlahy, s.r.o. (1)
 
@@ -207,12 +211,13 @@ Haszno Score: **79**/100
 - [Staňte sa osobným bankárom (M/Ž) pre bonitných klientov v Pezinku](https://haszno.com/hu/allasok/kulso/579193) – Pezinok · **79**
 - [Promotér/ka pre Raiffeisen banku v Pezinku](https://haszno.com/hu/allasok/kulso/564302) – Pezinok · **78**
 
-## TERNO real estate s.r.o. (2)
+## TERNO real estate s.r.o. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [Predavač Pokladník (M/Ž) Terno- Pezinok](https://haszno.com/hu/allasok/kulso/593874) – Pezinok · **70**
-- [KRAJ potravín Zástupca vedúceho predajne Pezinok](https://haszno.com/hu/allasok/kulso/588221) – Pezinok · **79**
+- [Predavač Pokladník (M/Ž) Terno Pezinok](https://haszno.com/hu/allasok/kulso/753848) – Pezinok · **86** · 🆕
+- [Predavač Pokladník (M/Ž) Terno- Pezinok](https://haszno.com/hu/allasok/kulso/593874) – Pezinok · **72**
+- [KRAJ potravín Zástupca vedúceho predajne Pezinok](https://haszno.com/hu/allasok/kulso/588221) – Pezinok · **81**
 
 ## TESCO STORES SR, a.s. (1)
 

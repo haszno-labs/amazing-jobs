@@ -104,9 +104,9 @@ Haszno Score: **73**/100
 
 ## Teya (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Független Értékesítő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/44076) – Zalaegerszeg · **81**
+- [Független Értékesítő - Zalaegerszeg](https://haszno.com/hu/allasok/kulso/44076) – Zalaegerszeg · **76**
 
 ## Trenkwalder (3)
 

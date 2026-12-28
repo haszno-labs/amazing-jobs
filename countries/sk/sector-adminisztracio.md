@@ -1,11 +1,13 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-533 open jobs · 408 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+535 open jobs · 410 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Administratívna pracovníčka pre stomatologickú ambulanciu](https://haszno.com/hu/allasok/kulso/753869) – Stomatológia BL s. r. o. – Oravská 13, Senec · **74** · 🆕
+- [Pokladník / administratíva obchodu (Trenčín)](https://haszno.com/hu/allasok/kulso/753862) – ASKO - NÁBYTOK, spol. s r.o. – Trenčianska Turná, Nákupná zóna Tesco Belá 7046, Trenčianska Turná · **74** · 🆕
 - [Asistent/ka zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/752470) – O2 Slovakia, s.r.o. – Banská Bystrica · **74** · 🆕
 - [Asistent/ka zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/752464) – O2 Slovakia, s.r.o. – Bratislava · **74** · 🆕
 - [referent/referentka registratúry na dobu určitú](https://haszno.com/hu/allasok/kulso/750343) – Národná banka Slovenska – Bratislava · **86** · 🆕
@@ -141,6 +143,12 @@ Haszno Score: **81**/100
 Haszno Score: **69**/100
 
 - [Recepčná - asistentka](https://haszno.com/hu/allasok/kulso/580657) – Záhradnícka, Bratislava · **69**
+
+## ASKO - NÁBYTOK, spol. s r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Pokladník / administratíva obchodu (Trenčín)](https://haszno.com/hu/allasok/kulso/753862) – Trenčianska Turná, Nákupná zóna Tesco Belá 7046, Trenčianska Turná · **74** · 🆕
 
 ## ATENA (2)
 
@@ -2178,6 +2186,12 @@ Haszno Score: **72**/100
 Haszno Score: **66**/100
 
 - [Top ponuka 2000€ pre Administratívneho pracovníka v plánovaní](https://haszno.com/hu/allasok/kulso/585849) – Bratislava · **66**
+
+## Stomatológia BL s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Administratívna pracovníčka pre stomatologickú ambulanciu](https://haszno.com/hu/allasok/kulso/753869) – Oravská 13, Senec · **74** · 🆕
 
 ## StoneR s.r.o. (1)
 

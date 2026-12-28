@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,159 open jobs · 1,600 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
+5,154 open jobs · 1,597 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -576,7 +576,7 @@ Haszno Score: **76**/100
 - [(Senior) Consultant SAP HCM](https://haszno.com/hu/allasok/kulso/444364) – remote · **76**
 - [(Senior) SAP ABAP Developer/Architect – Product Development (m/w/d)](https://haszno.com/hu/allasok/kulso/248873) – remote · **78**
 - [SAP ABAP Lead Developer – Product Development (m/w/d)](https://haszno.com/hu/allasok/kulso/243359) – remote · **78**
-- [Senior Consultant SAP Customer Engagement / CRM Utilities (m/w/d)](https://haszno.com/hu/allasok/kulso/196321) – remote · **76**
+- [Senior Consultant SAP Customer Engagement / CRM Utilities (m/w/d)](https://haszno.com/hu/allasok/kulso/196321) – remote · **72**
 - [SAP Basis Performance Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/172957) – remote · **74**
 - [SAP Consultant ERP/EWM/Utilities – Data Migration (m/w/d)](https://haszno.com/hu/allasok/kulso/165348) – remote · **74**
 - [SAP S/4HANA Utilities / IS-U Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/163433) – remote · **74**
@@ -1480,10 +1480,10 @@ Haszno Score: **74**/100
 
 ## Pigment (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Solution Consultant - Switzerland](https://haszno.com/hu/allasok/kulso/405596) – remote · **69**
-- [ML Engineer](https://haszno.com/hu/allasok/kulso/67247) – remote · **76**
+- [Solution Consultant - Switzerland](https://haszno.com/hu/allasok/kulso/405596) – remote · **67**
+- [ML Engineer](https://haszno.com/hu/allasok/kulso/67247) – remote · **74**
 
 ## Pillar Labs (1)
 
@@ -2193,12 +2193,6 @@ Haszno Score: **79**/100
 - [Customer Success Manager EMEA](https://haszno.com/hu/allasok/kulso/489337) – remote · **78**
 - [Employee Support Specialist (HR, Payroll &amp; Global Employment) – EMEA](https://haszno.com/hu/allasok/kulso/243443) – remote · **80**
 
-## Remote Raven (1)
-
-Haszno Score: **55**/100
-
-- [Current Openings](https://haszno.com/hu/allasok/kulso/453308) – remote · **55**
-
 ## Remote VA (1)
 
 Haszno Score: **70**/100
@@ -2843,7 +2837,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [Sr. Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/742047) – Canada, United States · remote · **75** · 🆕
+- [Sr. Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/742047) – Canada, United States · remote · **75**
 
 ## Settled Love (1)
 
@@ -3116,9 +3110,9 @@ Haszno Score: **78**/100
 
 ## Softworld (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Life science Recruiter EMEA](https://haszno.com/hu/allasok/kulso/53248) – remote · **74**
+- [Life science Recruiter EMEA](https://haszno.com/hu/allasok/kulso/53248) – remote · **71**
 
 ## Sofueled (1)
 
@@ -3549,9 +3543,9 @@ Haszno Score: **81**/100
 
 ## SupportYourApp (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [(fluent Ukrainian) DevOps Engineer (EU, remote)](https://haszno.com/hu/allasok/kulso/385545) – remote · **71**
+- [(fluent Ukrainian) DevOps Engineer (EU, remote)](https://haszno.com/hu/allasok/kulso/385545) – remote · **69**
 
 ## Surfe (2)
 
@@ -4473,13 +4467,12 @@ Haszno Score: **80**/100
 - [Presales Engineer (German speaker)](https://haszno.com/hu/allasok/kulso/706237) – Ireland, Spain, United Kingdom · remote · **80**
 - [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/537318) – Ireland, Spain, United Kingdom · remote · **80**
 
-## Twtspain (6)
+## Twtspain (5)
 
 Haszno Score: **72**/100
 
 - [EU - WORK TO NCIA- DIFFERENT ROLES - SECURITY CLEARANCE REQUIRED\: NATO COSMIC TO](https://haszno.com/hu/allasok/kulso/742697) – remote · **64**
 - [Senior Data Expert position (remote, EU-based) – International client](https://haszno.com/hu/allasok/kulso/507805) – remote · **81**
-- [Horizontal activities, tooling, documentation and support Architect, remote (EU)](https://haszno.com/hu/allasok/kulso/2646) – remote · **74**
 - [Senior BI Developer/Architect - Europe- International client](https://haszno.com/hu/allasok/kulso/2629) – remote · **67**
 - [EU - Architect / Analyst (AA) - Ayesa - 1896](https://haszno.com/hu/allasok/kulso/2628) – remote · **72**
 - [Cybersecurity IT Specialist, EU (100% remote) - International client](https://haszno.com/hu/allasok/kulso/2504) – remote · **74**

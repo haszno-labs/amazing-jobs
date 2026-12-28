@@ -110,10 +110,10 @@ Haszno Score: **92**/100
 
 ## Budapest Fovaros Kormanyhivatala (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Rehabilitációs orvosszakértő](https://haszno.com/hu/allasok/kulso/571955) – Budapest · **78**
-- [Családvédelmi védőnő](https://haszno.com/hu/allasok/kulso/459062) – Budapest · **83**
+- [Családvédelmi védőnő](https://haszno.com/hu/allasok/kulso/459062) – Budapest · **80**
 
 ## Budapesti Módszertani Szociális Központ és Intézményei (1)
 
@@ -598,7 +598,7 @@ Haszno Score: **77**/100
 Haszno Score: **60**/100
 
 - [Orvoslátogató (Veszprém és Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641820) – Veszprém · **60**
-- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/619638) – Hungary · **60**
+- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/619638) – Hajdú-Bihar · **60**
 
 ## Thermo Fisher Scientific (1)
 

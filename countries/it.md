@@ -1,15 +1,14 @@
 # Italy – Olaszország
 
-4,184 open jobs · 1,091 companies · Haszno Score 66/100 · 🆕 2 new in 24 h
+4,189 open jobs · 1,091 companies · Haszno Score 66/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–R** · [R–Z](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – LeTueLezioni – Italy · **77** · 🆕
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738351) – Mindrift – Italy · **77** · 🆕
 
 ## AB Lavoro (12)
 
@@ -274,10 +273,11 @@ Haszno Score: **68**/100
 - [Hse Assistant Marghera (VE)](https://haszno.com/hu/allasok/kulso/546809) – Spinea (VE) · **72**
 - [Magazziniere patente C Marghera (Ve)](https://haszno.com/hu/allasok/kulso/546024) – Spinea (VE) · **72**
 
-## Adecco Talent Attraction (445)
+## Adecco Talent Attraction (446)
 
 Haszno Score: **74**/100
 
+- [Operaio di produzione stagionale - lavanderia](https://haszno.com/hu/allasok/kulso/753841) – provincia di Valle d'Aosta · **74**
 - [Commesso/a Negozio di Abbigliamento a chiamata - MARCIANISE](https://haszno.com/hu/allasok/kulso/750350) – provincia di Caserta · **74**
 - [Autisti NCC – Milano](https://haszno.com/hu/allasok/kulso/686446) – provincia di Milano · **76**
 - [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/641921) – provincia di Lucca · **64**
@@ -3808,10 +3808,14 @@ Haszno Score: **57**/100
 
 - [IT SPECIALIST L.68/99](https://haszno.com/hu/allasok/kulso/580004) – Cernusco sul Naviglio (MI) · **57**
 
-## Hosco.com (24)
+## Hosco.com (28)
 
 Haszno Score: **74**/100
 
+- [Concierge - Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/753840) – Firenze (FI) · **74**
+- [Guest Relations Agent - Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/753839) – Firenze (FI) · **74**
+- [Guest Services Agent - Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/753838) – Firenze (FI) · **74**
+- [Bell Attendant - Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/753837) – Firenze (FI) · **74**
 - [Spa Therapist - Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/752445) – Firenze (FI) · **74**
 - [Housekeeping Supervisor-Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/752444) – Firenze (FI) · **74**
 - [Chef de Partie - Seasonal \| Talent Day January 12](https://haszno.com/hu/allasok/kulso/752443) – Firenze (FI) · **74**
@@ -5769,7 +5773,7 @@ Haszno Score: **67**/100
 Haszno Score: **76**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738420) – Italy · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738351) – Italy · **77** · 🆕
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738351) – Italy · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707410) – Italy · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582822) – Italy · **72**
 

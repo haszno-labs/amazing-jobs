@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 320 new in 24 h
+9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 306 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2919,7 +2919,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Solutions Engineer](https://haszno.com/hu/allasok/kulso/742046) – United States · remote · **78** · 🆕
+- [Solutions Engineer](https://haszno.com/hu/allasok/kulso/742046) – United States · remote · **78**
 - [Senior Enterprise Account Executive, Financial Services](https://haszno.com/hu/allasok/kulso/642873) – United States · remote · **78**
 - [Senior Partner Architect, AWS](https://haszno.com/hu/allasok/kulso/642862) – United States · remote · **76**
 
@@ -4361,7 +4361,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Account Director](https://haszno.com/hu/allasok/kulso/742045) – United States · remote · **76** · 🆕
+- [Account Director](https://haszno.com/hu/allasok/kulso/742045) – United States · remote · **76**
 - [Account Manager](https://haszno.com/hu/allasok/kulso/742034) – United States · remote · **78** · 🆕
 
 ## ORGANIC SOLUTIONS FARMS INC (1)
@@ -6341,8 +6341,8 @@ Haszno Score: **80**/100
 
 - [Head of Product](https://haszno.com/hu/allasok/kulso/751251) – United States · remote · **80** · 🆕
 - [Member of Technical Staff - Product Engineering](https://haszno.com/hu/allasok/kulso/751245) – United States · remote · **80** · 🆕
-- [Research Engineer - RL Infrastructure](https://haszno.com/hu/allasok/kulso/742052) – United States · remote · **78** · 🆕
-- [Member of Technical Staff - Security Eng.](https://haszno.com/hu/allasok/kulso/742044) – United States · remote · **80** · 🆕
+- [Research Engineer - RL Infrastructure](https://haszno.com/hu/allasok/kulso/742052) – United States · remote · **78**
+- [Member of Technical Staff - Security Eng.](https://haszno.com/hu/allasok/kulso/742044) – United States · remote · **80**
 - [Research Engineer / Scientist - Reinforcement Learning](https://haszno.com/hu/allasok/kulso/647427) – United States · remote · **80**
 - [Research Engineer - Data and Evaluation](https://haszno.com/hu/allasok/kulso/647410) – United States · remote · **80**
 - [Research Engineer - Inference](https://haszno.com/hu/allasok/kulso/647407) – United States · remote · **80**
@@ -9097,10 +9097,10 @@ Haszno Score: **75**/100
 
 ## RTX (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Manager Internal Data Management Inspection Auditor](https://haszno.com/hu/allasok/kulso/675733) – United States · **77**
-- [Senior Manager, Requirements and Capabilities/Business Development – Strategic D](https://haszno.com/hu/allasok/kulso/582849) – United States · **72**
+- [Senior Manager, Requirements and Capabilities/Business Development – Strategic D](https://haszno.com/hu/allasok/kulso/582849) – United States · **70**
 - [Supplier Risk &amp; Cybersecurity Leader](https://haszno.com/hu/allasok/kulso/569153) – United States · **70**
 - [Senior Manager, Change Management Program Engagement Lead](https://haszno.com/hu/allasok/kulso/509197) – United States · **70**
 - [Supply Chain Data Analyst](https://haszno.com/hu/allasok/kulso/504910) – United States · **70**

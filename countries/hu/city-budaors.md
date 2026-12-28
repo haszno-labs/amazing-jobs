@@ -143,11 +143,11 @@ Haszno Score: **73**/100
 
 ## Mind-Diák Iskolaszövetkezet (4)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
 - [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **88**
-- [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632458) – Budaörs · **78**
-- [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **75**
+- [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632458) – Budaörs · **80**
+- [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **77**
 - [Online magazin szerkesztő gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/524197) – Budaörs · **78**
 
 ## MŰISZ Iskolaszövetkezet (2)

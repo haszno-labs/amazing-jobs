@@ -30,10 +30,10 @@ Haszno Score: **73**/100
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Marketing adminisztrátor - diákmunka](https://haszno.com/hu/allasok/kulso/572031) – Törökbálint · **78**
-- [Marketing adminisztrátor](https://haszno.com/hu/allasok/kulso/565140) – Törökbálint · **78**
+- [Marketing adminisztrátor](https://haszno.com/hu/allasok/kulso/565140) – Törökbálint · **80**
 
 ## Pest Varmegyei és Erdi Kereskedelmi és Iparkamara (1)
 

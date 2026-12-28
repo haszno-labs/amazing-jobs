@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,680 open jobs · 698 companies · Haszno Score 74/100 · 🆕 70 new in 24 h
+1,680 open jobs · 698 companies · Haszno Score 74/100 · 🆕 68 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (70)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (68)
 
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753166) – Deloitte – Costa Mesa, CA · **78** · 🆕
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753165) – Deloitte – Atlanta, GA · **78** · 🆕
@@ -46,7 +46,7 @@
 - [Email Coordinator](https://haszno.com/hu/allasok/kulso/747656) – Assist World – Philippines, South Africa · **73** · 🆕
 - [Attorney - Independent Contractor - U.S Business Immigration - Remote from U.S o](https://haszno.com/hu/allasok/kulso/747659) – EY – Canada, United States · **77** · 🆕
 - [Enterprise Account Executive – Parks &amp; Recreation](https://haszno.com/hu/allasok/kulso/747676) – Amilia – Canada, United States · **70** · 🆕
-- … 30 more, marked 🆕 in the company list (all parts)
+- … 28 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -76,9 +76,9 @@ Haszno Score: **80**/100
 
 ## A-LEVEL (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [(Senior) Product Manager (m/w/d) – Kundenprojekte &amp; Lieferantensteuerung Asien](https://haszno.com/hu/allasok/kulso/582620) – Ellerau · **69**
+- [(Senior) Product Manager (m/w/d) – Kundenprojekte &amp; Lieferantensteuerung Asien](https://haszno.com/hu/allasok/kulso/582620) – Ellerau · **67**
 
 ## ABC Legal Services (1)
 
@@ -739,9 +739,9 @@ Haszno Score: **90**/100
 - [User Acquisition Manager](https://haszno.com/hu/allasok/kulso/604714) – Remote, Europe; Remote, Global; Remote, Ukraine · **91**
 - [SEO Co-Partnership \| YEEP](https://haszno.com/hu/allasok/kulso/604713) – Kyiv, Ukraine; Remote, Global; Remote, Ukraine · **84**
 - [Senior SEO Specialist (Trustpilot iGaming) \| Yeep](https://haszno.com/hu/allasok/kulso/604712) – Remote, Global · **94**
-- [Senior Sales Manager \| Valgro](https://haszno.com/hu/allasok/kulso/604711) – Remote, Europe; Remote, Ukraine · **87**
+- [Senior Sales Manager \| Valgro](https://haszno.com/hu/allasok/kulso/604711) – Remote, Europe; Remote, Ukraine · **84**
 - [Senior Creative Marketing Manager \| Brainer](https://haszno.com/hu/allasok/kulso/604710) – Remote, Global; Remote, Ukraine · **91**
-- [Sales Manager \| Valgro](https://haszno.com/hu/allasok/kulso/604709) – Remote, Europe; Remote, Ukraine · **87**
+- [Sales Manager \| Valgro](https://haszno.com/hu/allasok/kulso/604709) – Remote, Europe; Remote, Ukraine · **84**
 - [Product Designer \| Logos](https://haszno.com/hu/allasok/kulso/604708) – Remote, Europe; Remote, Ukraine · **89**
 - [Motion Designer \| Embody](https://haszno.com/hu/allasok/kulso/604707) – Remote, Europe; Remote, Ukraine · **91**
 - [Middle UI/UX Designer (iOS/Android) \| Traffic7](https://haszno.com/hu/allasok/kulso/604706) – Remote, Global; Remote, Ukraine · **96**
@@ -1346,7 +1346,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Applikationsspezialist\:in (m/w/d) in ORBIS für Anästhesie &amp; OP-Management](https://haszno.com/hu/allasok/kulso/738349) – Austria, Germany · **77** · 🆕
+- [Applikationsspezialist\:in (m/w/d) in ORBIS für Anästhesie &amp; OP-Management](https://haszno.com/hu/allasok/kulso/738349) – Austria, Germany · **77**
 
 ## DeepHealth (1)
 
@@ -1588,7 +1588,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **87**/100
 
-- [Android Engineer - Creative App](https://haszno.com/hu/allasok/kulso/518873) – Remote · **83**
+- [Android Engineer - Creative App](https://haszno.com/hu/allasok/kulso/518873) – Remote · **78**
 - [Mobile Engineer - ElevenMusic](https://haszno.com/hu/allasok/kulso/518872) – Remote · **86**
 - [Full-Stack Engineer - ElevenCreative Enterprise](https://haszno.com/hu/allasok/kulso/518871) – Remote · **86**
 - [Full-Stack Engineer - Ads Engine](https://haszno.com/hu/allasok/kulso/518870) – Remote · **86**
@@ -1887,10 +1887,10 @@ Haszno Score: **75**/100
 
 ## GDMcom Planung GmbH (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Junior Netzplaner Strom (m/w/d)](https://haszno.com/hu/allasok/kulso/592903) – Zeulenroda-Triebes · **75**
-- [Senior Netzplaner Strom (m/w/d)](https://haszno.com/hu/allasok/kulso/582626) – Zeulenroda-Triebes · **75**
+- [Senior Netzplaner Strom (m/w/d)](https://haszno.com/hu/allasok/kulso/582626) – Zeulenroda-Triebes · **73**
 
 ## GE HealthCare (1)
 
@@ -2900,7 +2900,7 @@ Haszno Score: **73**/100
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738394) – Antigua and Barbuda · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738393) – Kazakhstan · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738390) – Honduras · **77**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738361) – Jamaica · **77** · 🆕
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738361) – Jamaica · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738337) – Guatemala · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738335) – Jamaica · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738334) – Antigua and Barbuda · **77** · 🆕
@@ -2914,8 +2914,8 @@ Haszno Score: **73**/100
 - [Get Paid to Record Everyday Activities \| English or Spanish](https://haszno.com/hu/allasok/kulso/657566) – Ethiopia · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/593047) – Costa Rica · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/582885) – Kiribati · **70**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/582853) – Panama · **72**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582848) – Honduras · **72**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/582853) – Panama · **70**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/582848) – Honduras · **70**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/582828) – Nicaragua · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/582795) – Costa Rica · **72**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/573389) – Guatemala · **70**
@@ -3099,11 +3099,11 @@ Haszno Score: **76**/100
 - [Senior Fullstack Engineer](https://haszno.com/hu/allasok/kulso/594716) – Amsterdam, Netherlands; Germany; Israel; Prague, Czech Republic; Remote - Europe; United Kingdom · **73**
 - [Senior Backend Software Engineer (Build Ecosystem team)](https://haszno.com/hu/allasok/kulso/594715) – Amsterdam, Netherlands; Remote - Europe · **77**
 - [Senior AI Infrastructure Systems Engineer (R&amp;D / GPU / AI)](https://haszno.com/hu/allasok/kulso/594714) – Remote - Europe · **69**
-- [Regional Operational Excellence Manager EMEA](https://haszno.com/hu/allasok/kulso/594713) – Remote - Europe · **80**
+- [Regional Operational Excellence Manager EMEA](https://haszno.com/hu/allasok/kulso/594713) – Remote - Europe · **77**
 - [Process Automation Specialist](https://haszno.com/hu/allasok/kulso/594712) – Amsterdam, Netherlands; Remote - Europe · **80**
 - [Head of Mechanical Engineering EMEA](https://haszno.com/hu/allasok/kulso/594711) – Remote - Europe · **80**
-- [Head of Electrical Engineering EMEA](https://haszno.com/hu/allasok/kulso/594710) – Remote - Europe · **80**
-- [Head of DC Facility Operations North Europe](https://haszno.com/hu/allasok/kulso/594709) – Remote - Europe · **80**
+- [Head of Electrical Engineering EMEA](https://haszno.com/hu/allasok/kulso/594710) – Remote - Europe · **77**
+- [Head of DC Facility Operations North Europe](https://haszno.com/hu/allasok/kulso/594709) – Remote - Europe · **77**
 - [Enterprise Applications Engineer](https://haszno.com/hu/allasok/kulso/594708) – Amsterdam, Netherlands; Remote - Europe · **77**
 - [Director, Power Procurement](https://haszno.com/hu/allasok/kulso/594707) – Remote - Europe · **64**
 - [Development Lead](https://haszno.com/hu/allasok/kulso/594706) – Amsterdam, Netherlands; Remote - Europe · **77**

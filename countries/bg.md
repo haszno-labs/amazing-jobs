@@ -399,9 +399,9 @@ Haszno Score: **54**/100
 
 ## SupportYourApp (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [(C1 English) Cloud Support Engineer (remotely)](https://haszno.com/hu/allasok/kulso/551678) – Bulgaria · **70**
+- [(C1 English) Cloud Support Engineer (remotely)](https://haszno.com/hu/allasok/kulso/551678) – Bulgaria · **68**
 
 ## T AND S TRADING BULGARIA EOOD (1)
 

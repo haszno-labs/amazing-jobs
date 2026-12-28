@@ -495,9 +495,9 @@ Haszno Score: **66**/100
 
 ## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Koordinátor/ka projektov a tímu v logistickej spoločnosti](https://haszno.com/hu/allasok/kulso/576636) – Bratislava · **73**
+- [Koordinátor/ka projektov a tímu v logistickej spoločnosti](https://haszno.com/hu/allasok/kulso/576636) – Bratislava · **75**
 
 ## Raiffeisen Informatik SK s.r.o. (1)
 

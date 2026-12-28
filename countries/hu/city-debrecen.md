@@ -306,10 +306,10 @@ Haszno Score: **82**/100
 
 ## Mind-Diák Iskolaszövetkezet (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Autómosó diákmunkatárs](https://haszno.com/hu/allasok/kulso/564017) – Debrecen · **73**
-- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564004) – Debrecen · **75**
+- [Autómosó diákmunkatárs](https://haszno.com/hu/allasok/kulso/564017) – Debrecen · **75**
+- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564004) – Debrecen · **77**
 - [Éjszakai árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/507634) – Debrecen · **78**
 
 ## MŰISZ Iskolaszövetkezet (6)
@@ -374,12 +374,12 @@ Haszno Score: **78**/100
 
 ## Schaeffler (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Debrecen · **84**
 - [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **80**
 - [Villamos karbantartó - Karbantartás területen](https://haszno.com/hu/allasok/kulso/696504) – Debrecen · **82**
-- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **82**
+- [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **77**
 
 ## Schaeffler Debrecen Kft. (2)
 

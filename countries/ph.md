@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-168 open jobs · 97 companies · Haszno Score 72/100 · 🆕 19 new in 24 h
+168 open jobs · 97 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Senior Commercial Estimator](https://haszno.com/hu/allasok/kulso/752236) – Boomering Inc – Philippines · **81** · 🆕
 - [Support Analyst](https://haszno.com/hu/allasok/kulso/752320) – Voyager Internet – Philippines · **70** · 🆕
@@ -24,7 +24,6 @@
 - [B2B Cold Email &amp; LinkedIn Specialist](https://haszno.com/hu/allasok/kulso/742934) – Scalify – Philippines · **73** · 🆕
 - [B2B Meta Ads &amp; Creative Specialist](https://haszno.com/hu/allasok/kulso/742936) – Scalify – Philippines · **73** · 🆕
 - [Senior Automation &amp; Process Specialist (pooling)](https://haszno.com/hu/allasok/kulso/742038) – Thumbtack – Philippines · remote · **82** · 🆕
-- [Engagement Specialist (Philippines)](https://haszno.com/hu/allasok/kulso/738346) – Argos Multilingual – Philippines · **70** · 🆕
 
 ## 5C Company LLC (1)
 
@@ -61,7 +60,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Engagement Specialist (Philippines)](https://haszno.com/hu/allasok/kulso/738346) – Philippines · **70** · 🆕
+- [Engagement Specialist (Philippines)](https://haszno.com/hu/allasok/kulso/738346) – Philippines · **70**
 
 ## ASG Company (1)
 
@@ -112,9 +111,9 @@ Haszno Score: **81**/100
 
 ## C9 Staff (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Lead Lifecycle Email Developer (Klaviyo &amp; Customer.io Email Implementer)](https://haszno.com/hu/allasok/kulso/582844) – Philippines · **65**
+- [Lead Lifecycle Email Developer (Klaviyo &amp; Customer.io Email Implementer)](https://haszno.com/hu/allasok/kulso/582844) – Philippines · **63**
 
 ## CatalyzeX (1)
 

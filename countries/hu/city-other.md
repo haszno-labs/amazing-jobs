@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-974 open jobs
+977 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -235,7 +235,7 @@
 
 ## Budapest és vonzáskörzete (1)
 
-- [Építésvezető gyakornok](https://haszno.com/hu/allasok/kulso/562065) – Mind-Diák Iskolaszövetkezet – Budapest és vonzáskörzete · **79**
+- [Építésvezető gyakornok](https://haszno.com/hu/allasok/kulso/562065) – Mind-Diák Iskolaszövetkezet – Budapest és vonzáskörzete · **81**
 
 ## Budapest FC (4)
 
@@ -252,31 +252,31 @@
 
 ## Budapest I. (2)
 
-- [Üzleti kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/564979) – Mind-Diák Iskolaszövetkezet – Budapest I. · **80**
-- [Logisztikai adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/564027) – Mind-Diák Iskolaszövetkezet – Budapest I. · **77**
+- [Üzleti kontrolling gyakornok](https://haszno.com/hu/allasok/kulso/564979) – Mind-Diák Iskolaszövetkezet – Budapest I. · **82**
+- [Logisztikai adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/564027) – Mind-Diák Iskolaszövetkezet – Budapest I. · **79**
 
 ## Budapest II. (3)
 
-- [Vevőtámogatási gyakornok (Customer Support Intern)](https://haszno.com/hu/allasok/kulso/605826) – Mind-Diák Iskolaszövetkezet – Budapest II. · **78**
-- [Transzferár gyakornok](https://haszno.com/hu/allasok/kulso/562061) – Mind-Diák Iskolaszövetkezet – Budapest II. · **77**
-- [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/559954) – Mind-Diák Iskolaszövetkezet – Budapest II. · **75**
+- [Vevőtámogatási gyakornok (Customer Support Intern)](https://haszno.com/hu/allasok/kulso/605826) – Mind-Diák Iskolaszövetkezet – Budapest II. · **80**
+- [Transzferár gyakornok](https://haszno.com/hu/allasok/kulso/562061) – Mind-Diák Iskolaszövetkezet – Budapest II. · **79**
+- [AI és digitális transzformációs gyakornok](https://haszno.com/hu/allasok/kulso/559954) – Mind-Diák Iskolaszövetkezet – Budapest II. · **77**
 
 ## Budapest III. (3)
 
-- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575465) – Mind-Diák Iskolaszövetkezet – Budapest III. · **75**
+- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575465) – Mind-Diák Iskolaszövetkezet – Budapest III. · **77**
 - [Számlakezelési munkatárs](https://haszno.com/hu/allasok/kulso/559964) – Humán Centrum Kft. – Budapest III. · **79**
 - [Számviteli munkatárs](https://haszno.com/hu/allasok/kulso/559963) – Humán Centrum Kft. – Budapest III. · **77**
 
 ## Budapest IV. (2)
 
-- [Kutatási labor gyakornok](https://haszno.com/hu/allasok/kulso/559946) – Mind-Diák Iskolaszövetkezet – Budapest IV. · **80**
+- [Kutatási labor gyakornok](https://haszno.com/hu/allasok/kulso/559946) – Mind-Diák Iskolaszövetkezet – Budapest IV. · **82**
 - [Nyugdíjas betanított munkatárs](https://haszno.com/hu/allasok/kulso/560339) – Humán Centrum Kft. – Budapest IV. · **74**
 
 ## Budapest IX. (3)
 
-- [Procurement gyakornok](https://haszno.com/hu/allasok/kulso/577479) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **80**
-- [Recepciós](https://haszno.com/hu/allasok/kulso/562053) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **80**
-- [Pénztáros](https://haszno.com/hu/allasok/kulso/564005) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **75**
+- [Procurement gyakornok](https://haszno.com/hu/allasok/kulso/577479) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **82**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/562053) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **82**
+- [Pénztáros](https://haszno.com/hu/allasok/kulso/564005) – Mind-Diák Iskolaszövetkezet – Budapest IX. · **77**
 
 ## Budapest Metropolitan Area (8)
 
@@ -291,72 +291,72 @@
 
 ## Budapest V. (2)
 
-- [Titkársági asszisztens](https://haszno.com/hu/allasok/kulso/579992) – Mind-Diák Iskolaszövetkezet – Budapest V. · **78**
-- [Piackutatási és ügyfélélmény gyakornok](https://haszno.com/hu/allasok/kulso/559938) – Mind-Diák Iskolaszövetkezet – Budapest V. · **73**
+- [Titkársági asszisztens](https://haszno.com/hu/allasok/kulso/579992) – Mind-Diák Iskolaszövetkezet – Budapest V. · **80**
+- [Piackutatási és ügyfélélmény gyakornok](https://haszno.com/hu/allasok/kulso/559938) – Mind-Diák Iskolaszövetkezet – Budapest V. · **75**
 
 ## Budapest VI. (3)
 
-- [Recepciós](https://haszno.com/hu/allasok/kulso/559940) – Mind-Diák Iskolaszövetkezet – Budapest VI. · **78**
-- [Alkalmi pakoló kisegítő](https://haszno.com/hu/allasok/kulso/562051) – Mind-Diák Iskolaszövetkezet – Budapest VI. · **65**
-- [Vezetői és projektasszisztens](https://haszno.com/hu/allasok/kulso/564018) – Mind-Diák Iskolaszövetkezet – Budapest VI. · **77**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/559940) – Mind-Diák Iskolaszövetkezet – Budapest VI. · **80**
+- [Alkalmi pakoló kisegítő](https://haszno.com/hu/allasok/kulso/562051) – Mind-Diák Iskolaszövetkezet – Budapest VI. · **67**
+- [Vezetői és projektasszisztens](https://haszno.com/hu/allasok/kulso/564018) – Mind-Diák Iskolaszövetkezet – Budapest VI. · **79**
 
 ## Budapest VII. (2)
 
-- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575468) – Mind-Diák Iskolaszövetkezet – Budapest VII. · **76**
-- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559960) – Mind-Diák Iskolaszövetkezet – Budapest VII. · **82**
+- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575468) – Mind-Diák Iskolaszövetkezet – Budapest VII. · **78**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559960) – Mind-Diák Iskolaszövetkezet – Budapest VII. · **84**
 
 ## Budapest X. (4)
 
 - [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/707622) – Mind-Diák Iskolaszövetkezet – Budapest X. · **92**
-- [Összeszerelő](https://haszno.com/hu/allasok/kulso/577478) – Mind-Diák Iskolaszövetkezet – Budapest X. · **78**
-- [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/559949) – Mind-Diák Iskolaszövetkezet – Budapest X. · **76**
-- [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/565141) – Mind-Diák Iskolaszövetkezet – Budapest X. · **76**
+- [Összeszerelő](https://haszno.com/hu/allasok/kulso/577478) – Mind-Diák Iskolaszövetkezet – Budapest X. · **80**
+- [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/559949) – Mind-Diák Iskolaszövetkezet – Budapest X. · **78**
+- [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/565141) – Mind-Diák Iskolaszövetkezet – Budapest X. · **78**
 
 ## Budapest XI. (8)
 
-- [Ügyfélszolgálati gyakornok német nyelvtudással](https://haszno.com/hu/allasok/kulso/605824) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **82**
-- [Pénzügyi gyakornok német nyelvtudással (OTC)](https://haszno.com/hu/allasok/kulso/605823) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **82**
+- [Ügyfélszolgálati gyakornok német nyelvtudással](https://haszno.com/hu/allasok/kulso/605824) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **84**
+- [Pénzügyi gyakornok német nyelvtudással (OTC)](https://haszno.com/hu/allasok/kulso/605823) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **84**
 - [Könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/579991) – Humán Centrum Kft. – Budapest XI. · **82**
-- [Könyvelő gyakornok](https://haszno.com/hu/allasok/kulso/577477) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **80**
-- [Business Support gyakornok](https://haszno.com/hu/allasok/kulso/559942) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **80**
-- [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559952) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **80**
-- [Árufeltöltő](https://haszno.com/hu/allasok/kulso/565147) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **70**
-- [Recruitment Intern](https://haszno.com/hu/allasok/kulso/562052) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **81**
+- [Könyvelő gyakornok](https://haszno.com/hu/allasok/kulso/577477) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **82**
+- [Business Support gyakornok](https://haszno.com/hu/allasok/kulso/559942) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **82**
+- [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559952) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **82**
+- [Árufeltöltő](https://haszno.com/hu/allasok/kulso/565147) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **72**
+- [Recruitment Intern](https://haszno.com/hu/allasok/kulso/562052) – Mind-Diák Iskolaszövetkezet – Budapest XI. · **83**
 
 ## Budapest XII. (2)
 
-- [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559945) – Mind-Diák Iskolaszövetkezet – Budapest XII. · **73**
-- [Értékesítési gyakornok](https://haszno.com/hu/allasok/kulso/559944) – Mind-Diák Iskolaszövetkezet – Budapest XII. · **76**
+- [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559945) – Mind-Diák Iskolaszövetkezet – Budapest XII. · **75**
+- [Értékesítési gyakornok](https://haszno.com/hu/allasok/kulso/559944) – Mind-Diák Iskolaszövetkezet – Budapest XII. · **78**
 
 ## Budapest XIV. (5)
 
-- [French speaking HR Trainee](https://haszno.com/hu/allasok/kulso/565137) – Mind-Diák Iskolaszövetkezet – Budapest XIV. · **80**
-- [German Speaking Payment Transactions Accountant Trainee](https://haszno.com/hu/allasok/kulso/565136) – Mind-Diák Iskolaszövetkezet – Budapest XIV. · **80**
-- [French Speaking HR Learning Solutions Trainee](https://haszno.com/hu/allasok/kulso/565135) – Mind-Diák Iskolaszövetkezet – Budapest XIV. · **80**
-- [Komissiózó](https://haszno.com/hu/allasok/kulso/564022) – Mind-Diák Iskolaszövetkezet – Budapest XIV. · **75**
-- [Logisztikai gyakornok](https://haszno.com/hu/allasok/kulso/564980) – Mind-Diák Iskolaszövetkezet – Budapest XIV. · **75**
+- [French speaking HR Trainee](https://haszno.com/hu/allasok/kulso/565137) – Mind-Diák Iskolaszövetkezet – Budapest XIV. · **82**
+- [German Speaking Payment Transactions Accountant Trainee](https://haszno.com/hu/allasok/kulso/565136) – Mind-Diák Iskolaszövetkezet – Budapest XIV. · **82**
+- [French Speaking HR Learning Solutions Trainee](https://haszno.com/hu/allasok/kulso/565135) – Mind-Diák Iskolaszövetkezet – Budapest XIV. · **82**
+- [Komissiózó](https://haszno.com/hu/allasok/kulso/564022) – Mind-Diák Iskolaszövetkezet – Budapest XIV. · **77**
+- [Logisztikai gyakornok](https://haszno.com/hu/allasok/kulso/564980) – Mind-Diák Iskolaszövetkezet – Budapest XIV. · **77**
 
 ## Budapest XVII. (1)
 
-- [Árufeltöltő](https://haszno.com/hu/allasok/kulso/632460) – Mind-Diák Iskolaszövetkezet – Budapest XVII. · **80**
+- [Árufeltöltő](https://haszno.com/hu/allasok/kulso/632460) – Mind-Diák Iskolaszövetkezet – Budapest XVII. · **82**
 
 ## Budapest XVIII. (5)
 
-- [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632459) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **78**
-- [Host/ Hostess](https://haszno.com/hu/allasok/kulso/564008) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **70**
-- [Éjszakai csomagrendezés](https://haszno.com/hu/allasok/kulso/564028) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **68**
-- [Délutános küldeményrendszerező](https://haszno.com/hu/allasok/kulso/564987) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **72**
-- [Délelőtti csomagrendezés](https://haszno.com/hu/allasok/kulso/564982) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **74**
+- [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632459) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **80**
+- [Host/ Hostess](https://haszno.com/hu/allasok/kulso/564008) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **72**
+- [Éjszakai csomagrendezés](https://haszno.com/hu/allasok/kulso/564028) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **70**
+- [Délutános küldeményrendszerező](https://haszno.com/hu/allasok/kulso/564987) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **74**
+- [Délelőtti csomagrendezés](https://haszno.com/hu/allasok/kulso/564982) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **76**
 
 ## Budapest XXII. (3)
 
-- [Ügyfélszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/564016) – Mind-Diák Iskolaszövetkezet – Budapest XXII. · **77**
-- [Projektadminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/564015) – Mind-Diák Iskolaszövetkezet – Budapest XXII. · **77**
-- [Gyártásfejlesztő mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564013) – Mind-Diák Iskolaszövetkezet – Budapest XXII. · **79**
+- [Ügyfélszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/564016) – Mind-Diák Iskolaszövetkezet – Budapest XXII. · **79**
+- [Projektadminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/564015) – Mind-Diák Iskolaszövetkezet – Budapest XXII. · **79**
+- [Gyártásfejlesztő mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564013) – Mind-Diák Iskolaszövetkezet – Budapest XXII. · **81**
 
 ## Budapest XXIII. (3)
 
-- [Termék-összekészítés](https://haszno.com/hu/allasok/kulso/559955) – Mind-Diák Iskolaszövetkezet – Budapest XXIII. · **72**
+- [Termék-összekészítés](https://haszno.com/hu/allasok/kulso/559955) – Mind-Diák Iskolaszövetkezet – Budapest XXIII. · **74**
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/559966) – Humán Centrum Kft. – Budapest XXIII. · **77**
 - [Kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/559962) – Humán Centrum Kft. – Budapest XXIII. · **79**
 
@@ -490,7 +490,7 @@
 - [Terápiás / szociális munkatárs (Dombóvár)](https://haszno.com/hu/allasok/kulso/678571) – Baptista Tevekeny Szeretet Misszio – Dombovar · **75**
 - [Szülésznő](https://haszno.com/hu/allasok/kulso/669390) – Dombovari Szent Lukacs Kórház – Dombovar · **78**
 - [Iránytű program gyakornok](https://haszno.com/hu/allasok/kulso/589113) – Dalmand Zrt. – Dombovar · **71**
-- [Független Értékesítő - Dombóvár](https://haszno.com/hu/allasok/kulso/44072) – Teya – Dombóvár · **81**
+- [Független Értékesítő - Dombóvár](https://haszno.com/hu/allasok/kulso/44072) – Teya – Dombóvár · **76**
 
 ## Dorog (6)
 
@@ -531,7 +531,7 @@
 - [Targoncavezető raktári munkatárs / Dunaharaszti](https://haszno.com/hu/allasok/kulso/400945) – Gebruder Weiss Kft. – Dunaharaszti · **70**
 - [Early Talent Program - People &amp; Culture](https://haszno.com/hu/allasok/kulso/400876) – Coca Cola Hbc Magyarország Kft. – Dunaharaszti · **80**
 - [Financial Controlling Manager](https://haszno.com/hu/allasok/kulso/375412) – Coca Cola Hbc Magyarország Kft. – Dunaharaszti · **75**
-- [Pénztáros és árufeltöltő](https://haszno.com/hu/allasok/kulso/565149) – Mind-Diák Iskolaszövetkezet – Dunaharaszti · **70**
+- [Pénztáros és árufeltöltő](https://haszno.com/hu/allasok/kulso/565149) – Mind-Diák Iskolaszövetkezet – Dunaharaszti · **72**
 - [PÉNZÜGYI TÁMOGATÓ](https://haszno.com/hu/allasok/kulso/353870) – MŰISZ Iskolaszövetkezet – Dunaharaszti · **81**
 
 ## Dunakeszi (9)
@@ -580,8 +580,8 @@
 - [Production Planner](https://haszno.com/hu/allasok/kulso/546196) – Emerson Automation Fcp Kft. – Eger · **76**
 - [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Egri Tankerületi Központ – Eger · **73**
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/522982) – Bardi Auto Zrt. – Eger · **77**
-- [Pénztáros](https://haszno.com/hu/allasok/kulso/562050) – Mind-Diák Iskolaszövetkezet – Eger · **78**
-- [Árufeltöltő](https://haszno.com/hu/allasok/kulso/562049) – Mind-Diák Iskolaszövetkezet – Eger · **78**
+- [Pénztáros](https://haszno.com/hu/allasok/kulso/562050) – Mind-Diák Iskolaszövetkezet – Eger · **80**
+- [Árufeltöltő](https://haszno.com/hu/allasok/kulso/562049) – Mind-Diák Iskolaszövetkezet – Eger · **80**
 - [HR Gyakornok (Eger)](https://haszno.com/hu/allasok/kulso/405078) – Humán Centrum Kft. – Eger · **87**
 - [HR Gyakornok](https://haszno.com/hu/allasok/kulso/559973) – Humán Centrum Kft. – Eger · **79**
 - [Senior műszaki munkatárs](https://haszno.com/hu/allasok/kulso/234099) – Mvm Emasz Aramhalozati Kft. – Eger · **78**
@@ -691,12 +691,12 @@
 - [Elektromos operátor](https://haszno.com/hu/allasok/kulso/741121) – Kuka Hungaria Kft. – Fuzesgyarmat · **85** · 🆕
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/740986) – Kuka Hungaria Kft. – Fuzesgyarmat · **85** · 🆕
 - [Mechanikus szerelő](https://haszno.com/hu/allasok/kulso/650777) – Kuka Hungaria Kft. – Fuzesgyarmat · **80**
-- [Gyártásfejlesztési mérnök gyakornok](https://haszno.com/hu/allasok/kulso/638761) – Mind-Diák Iskolaszövetkezet – Füzesgyarmat · **82**
+- [Gyártásfejlesztési mérnök gyakornok](https://haszno.com/hu/allasok/kulso/638761) – Mind-Diák Iskolaszövetkezet – Füzesgyarmat · **84**
 - [Villanyszerelő (Electrical operator 4)](https://haszno.com/hu/allasok/kulso/655419) – Kuka Systems GMBH Branch Office Paris – Füzesgyarmat · **84**
 - [Elektromos operátor (Electrical operator)](https://haszno.com/hu/allasok/kulso/638152) – Kuka Systems GMBH Branch Office Paris – Füzesgyarmat · **81**
 - [HR Generalist](https://haszno.com/hu/allasok/kulso/572001) – Kuka Business Service Kft. – Fuzesgyarmat · **71**
 - [Épület-és gépkarbantartó](https://haszno.com/hu/allasok/kulso/484137) – Kuka Hungaria Kft. – Fuzesgyarmat · **83**
-- [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565143) – Mind-Diák Iskolaszövetkezet – Füzesgyarmat · **77**
+- [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565143) – Mind-Diák Iskolaszövetkezet – Füzesgyarmat · **79**
 - [Power Electrical Engineer (Erősáramú villamosmérnök)](https://haszno.com/hu/allasok/kulso/241856) – Kuka Hungaria Kft. – Fuzesgyarmat · **80**
 
 ## Gardony (1)
@@ -746,7 +746,7 @@
 ## Gyál (10)
 
 - [Vámügyintéző](https://haszno.com/hu/allasok/kulso/741088) – Pepco Hungary Kft. – Gyál · **88** · 🆕
-- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/703698) – Humán Centrum Kft. – Gyál · **90**
+- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/703698) – Humán Centrum Kft. – Gyál · **85**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/683022) – Humán Centrum Kft. – Gyál · **84**
 - [Diákmunka - Légi szállítmányozási gyakornok](https://haszno.com/hu/allasok/kulso/669337) – MŰISZ Iskolaszövetkezet – Gyál · **85**
 - [Irattáros](https://haszno.com/hu/allasok/kulso/659326) – Clutter – Gyál · **67**
@@ -790,9 +790,12 @@
 - [Angol oktató](https://haszno.com/hu/allasok/kulso/366662) – Bone Teaching Kft. – Gyula · **75**
 - [Business Unit Manager](https://haszno.com/hu/allasok/kulso/599244) – Eurofins – Gyula · **86**
 
-## Hajdú-Bihar (2)
+## Hajdú-Bihar (5)
 
+- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/619638) – Teva – Hajdú-Bihar · **60**
 - [Raktári diákmunka Debrecenben – januári kezdéssel](https://haszno.com/hu/allasok/kulso/639139) – Diákmunka \| euDiákok Iskolaszövetkezet – Hajdú-Bihar · **72**
+- [Telepvezető helyettes - Hajdú-Bihar megye](https://haszno.com/hu/allasok/kulso/143056) – Tranzit Ker Zrt. – Hajdú-Bihar · **64**
+- [INDÍTSD AZ ÚJ ÉVET EGY PÖRGŐS RAKTÁRI DIÁKMUNKÁVAL!](https://haszno.com/hu/allasok/kulso/753826) – Diákmunka \| euDiákok Iskolaszövetkezet – Hajdú-Bihar · **63**
 - [HR GYAKORNOKOT KERESÜNK EGY DEBRECENI IRODÁBA, JANUÁRI KEZDÉSSEL!](https://haszno.com/hu/allasok/kulso/639135) – Diákmunka \| euDiákok Iskolaszövetkezet – Hajdú-Bihar · **63**
 
 ## Hajdúböszörmény (4)
@@ -926,7 +929,7 @@
 - [Üzletvezető (Jászberény)](https://haszno.com/hu/allasok/kulso/358237) – Pepco Hungary Kft. – Jászberény · **83**
 - [Eladó-pénztáros (Jászberény)](https://haszno.com/hu/allasok/kulso/341159) – Pepco Hungary Kft. – Jászberény · **83**
 - [Customer Service Specialist (Logisztika)](https://haszno.com/hu/allasok/kulso/268367) – Rosenberger Automotive Cabling Kft. – Jászberény · **75**
-- [Független Értékesítő - Jászberény](https://haszno.com/hu/allasok/kulso/44073) – Teya – Jászberény · **81**
+- [Független Értékesítő - Jászberény](https://haszno.com/hu/allasok/kulso/44073) – Teya – Jászberény · **76**
 
 ## Jászfényszaru (9)
 
@@ -1022,7 +1025,7 @@
 - [Univerzális tanácsadó - Kisbér](https://haszno.com/hu/allasok/kulso/546222) – Mbh Bank Nyrt. – Kisber · **81**
 - [Termelési operátor](https://haszno.com/hu/allasok/kulso/507775) – Melon Hr Technology Kft. – Kisber · **86**
 - [Pénzügyi adminisztrátor](https://haszno.com/hu/allasok/kulso/405086) – Mind-Diák Iskolaszövetkezet – Kisbér · **83**
-- [Pénzügyi adminisztátor](https://haszno.com/hu/allasok/kulso/562059) – Mind-Diák Iskolaszövetkezet – Kisbér · **75**
+- [Pénzügyi adminisztátor](https://haszno.com/hu/allasok/kulso/562059) – Mind-Diák Iskolaszövetkezet – Kisbér · **77**
 
 ## Kiskoros (1)
 
@@ -1359,7 +1362,7 @@
 
 ## Nyolcésfél kiállítótér (1)
 
-- [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/562063) – Mind-Diák Iskolaszövetkezet – Nyolcésfél kiállítótér · **79**
+- [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/562063) – Mind-Diák Iskolaszövetkezet – Nyolcésfél kiállítótér · **81**
 
 ## Nyul (1)
 
@@ -1389,9 +1392,9 @@
 ## Országos (4)
 
 - [Telefonos operátor román nyelvtudással – Országos](https://haszno.com/hu/allasok/kulso/709964) – Mind-Diák Iskolaszövetkezet – Országos · **83**
-- [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/565002) – Mind-Diák Iskolaszövetkezet – Országos · **73**
+- [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/565002) – Mind-Diák Iskolaszövetkezet – Országos · **75**
 - [Sales Representative](https://haszno.com/hu/allasok/kulso/559976) – Humán Centrum Kft. – Országos · **72**
-- [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/564014) – Mind-Diák Iskolaszövetkezet – Országos · **70**
+- [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/564014) – Mind-Diák Iskolaszövetkezet – Országos · **72**
 
 ## Ostoros (1)
 
@@ -1427,7 +1430,7 @@
 - [Junior desktop szakértő](https://haszno.com/hu/allasok/kulso/341227) – Mvm Informatika Zrt. – Paks · **78**
 - [Fizioterápiás szakasszisztens (Paks\])](https://haszno.com/hu/allasok/kulso/171091) – Medicare Zrt. – Paks · **74**
 - [Egészségügyi asszisztens (Paks)](https://haszno.com/hu/allasok/kulso/171092) – Medicare Zrt. – Paks · **74**
-- [Független Értékesítő - Paks](https://haszno.com/hu/allasok/kulso/44074) – Teya – Paks · **81**
+- [Független Értékesítő - Paks](https://haszno.com/hu/allasok/kulso/44074) – Teya – Paks · **76**
 
 ## Pap (1)
 
@@ -1532,7 +1535,7 @@
 
 ## Püspökladány (2)
 
-- [Étkeztetési koordinátor (Püspökladány)](https://haszno.com/hu/allasok/kulso/741102) – Baptista Tevekeny Szeretet Misszio – Puspokladany · **75** · 🆕
+- [Étkeztetési koordinátor (Püspökladány)](https://haszno.com/hu/allasok/kulso/741102) – Baptista Tevekeny Szeretet Misszio – Puspokladany · **75**
 - [Business System Leader /CI Manager](https://haszno.com/hu/allasok/kulso/567058) – Johnson Controls – Püspökladány · **71**
 
 ## Rabahidveg (5)
@@ -1677,7 +1680,7 @@
 - [Kútkezelő-Shop eladó](https://haszno.com/hu/allasok/kulso/641772) – Eventus Sopron Kft. – Sopron · **73**
 - [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Győri Tankerületi Központ – Sopron · **84**
 - [Vevőszolgálati menedzser](https://haszno.com/hu/allasok/kulso/620218) – The HEINEKEN Company – Sopron · **70**
-- [Director General of the Institute for Earth Physics and Space Science](https://haszno.com/hu/allasok/kulso/601378) – Hun Ren Magyar Kutatasi Halozat – Sopron · **73**
+- [Director General of the Institute for Earth Physics and Space Science](https://haszno.com/hu/allasok/kulso/601378) – Hun Ren Magyar Kutatasi Halozat – Sopron · **71**
 - [Éttermi munkatárs - Sopron Tesco](https://haszno.com/hu/allasok/kulso/546174) – Kfc – Sopron · **75**
 - [Customer Service Representative - German-Speaking](https://haszno.com/hu/allasok/kulso/540339) – VELUX – Sopron · **71**
 - [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/484085) – Aqua Filt Viz és Uszodatechnikai Kft. – Sopron · **78**
@@ -1687,7 +1690,7 @@
 
 ## Soroksár (1)
 
-- [Pénztáros](https://haszno.com/hu/allasok/kulso/565148) – Mind-Diák Iskolaszövetkezet – Soroksár · **78**
+- [Pénztáros](https://haszno.com/hu/allasok/kulso/565148) – Mind-Diák Iskolaszövetkezet – Soroksár · **80**
 
 ## Sümeg (2)
 
@@ -1794,8 +1797,8 @@
 - [EHS gyakornok – Taksony](https://haszno.com/hu/allasok/kulso/707621) – Mind-Diák Iskolaszövetkezet – Taksony · **90**
 - [Üzleti folyamatokat támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/641843) – Mind-Diák Iskolaszövetkezet – Taksony · **80**
 - [Üzleti folyamatokat támogató gyakornok](https://haszno.com/hu/allasok/kulso/405089) – Mind-Diák Iskolaszövetkezet – Taksony · **85**
-- [Üzleti folyamatokat támogató gyakornok](https://haszno.com/hu/allasok/kulso/564009) – Mind-Diák Iskolaszövetkezet – Taksony · **77**
-- [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565138) – Mind-Diák Iskolaszövetkezet – Taksony · **77**
+- [Üzleti folyamatokat támogató gyakornok](https://haszno.com/hu/allasok/kulso/564009) – Mind-Diák Iskolaszövetkezet – Taksony · **79**
+- [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565138) – Mind-Diák Iskolaszövetkezet – Taksony · **79**
 
 ## Tápiógyörgye (1)
 
@@ -1978,14 +1981,14 @@
 - [Termeléstámogató mérnök (villamosmérnök)](https://haszno.com/hu/allasok/kulso/641848) – Ge Vernova Hungary Kft. – Veresegyhaz · **78**
 - [Team Assistant](https://haszno.com/hu/allasok/kulso/644096) – WHC Heads – Veresegyház · **80**
 - [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/623730) – WHC Heads – Veresegyház · **82**
-- [QA gyakornok - Termékellenőrzés](https://haszno.com/hu/allasok/kulso/559951) – Mind-Diák Iskolaszövetkezet – Veresegyház · **76**
-- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/559947) – Mind-Diák Iskolaszövetkezet – Veresegyház · **80**
-- [Környezetvédelmi gyakornok](https://haszno.com/hu/allasok/kulso/559953) – Mind-Diák Iskolaszövetkezet – Veresegyház · **73**
+- [QA gyakornok - Termékellenőrzés](https://haszno.com/hu/allasok/kulso/559951) – Mind-Diák Iskolaszövetkezet – Veresegyház · **78**
+- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/559947) – Mind-Diák Iskolaszövetkezet – Veresegyház · **82**
+- [Környezetvédelmi gyakornok](https://haszno.com/hu/allasok/kulso/559953) – Mind-Diák Iskolaszövetkezet – Veresegyház · **75**
 - [hegesztő-lakatos](https://haszno.com/hu/allasok/kulso/383845) – Ge Vernova Hungary Kft. – Veresegyhaz · **78**
 - [Plazmaszóró gépkezelő](https://haszno.com/hu/allasok/kulso/559971) – Humán Centrum Kft. – Veresegyház · **77**
 - [Roncsolásmentes anyagvizsgáló](https://haszno.com/hu/allasok/kulso/559969) – Humán Centrum Kft. – Veresegyház · **75**
-- [Shroud termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564981) – Mind-Diák Iskolaszövetkezet – Veresegyház · **75**
-- [Termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564990) – Mind-Diák Iskolaszövetkezet – Veresegyház · **75**
+- [Shroud termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564981) – Mind-Diák Iskolaszövetkezet – Veresegyház · **77**
+- [Termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564990) – Mind-Diák Iskolaszövetkezet – Veresegyház · **77**
 
 ## Veroce (1)
 

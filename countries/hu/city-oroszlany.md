@@ -18,9 +18,9 @@ Haszno Score: **68**/100
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
-- [K+F gyakornok](https://haszno.com/hu/allasok/kulso/564006) – Oroszlány · **79**
+- [K+F gyakornok](https://haszno.com/hu/allasok/kulso/564006) – Oroszlány · **81**
 - [K+F gyakornok](https://haszno.com/hu/allasok/kulso/405088) – Oroszlány · **85**
 
 ## Veolia (10)

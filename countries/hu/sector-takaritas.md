@@ -163,9 +163,9 @@ Haszno Score: **83**/100
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Autómosó diákmunkatárs](https://haszno.com/hu/allasok/kulso/564017) – Debrecen · **73**
+- [Autómosó diákmunkatárs](https://haszno.com/hu/allasok/kulso/564017) – Debrecen · **75**
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-12,417 open jobs · 2,683 companies · Haszno Score 74/100 · 🆕 546 new in 24 h
+12,417 open jobs · 2,683 companies · Haszno Score 74/100 · 🆕 539 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -135,9 +135,9 @@ Haszno Score: **70**/100
 
 ## Zimmermans Rekrytering &amp; HR Konsult AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Group CFO till Bambusa](https://haszno.com/hu/allasok/kulso/577994) – Karlskrona · **72**
+- [Group CFO till Bambusa](https://haszno.com/hu/allasok/kulso/577994) – Karlskrona · **70**
 
 ## ZK Aktiv AB (1)
 

@@ -312,9 +312,9 @@ Haszno Score: **80**/100
 
 ## Formlabs (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Product Engineer, Early Career (Budapest, HU)](https://haszno.com/hu/allasok/kulso/639762) – Budapest · **83**
+- [Product Engineer, Early Career (Budapest, HU)](https://haszno.com/hu/allasok/kulso/639762) – Budapest · **78**
 
 ## Fovarosi Vizmuvek Zrt. (3)
 
@@ -430,10 +430,10 @@ Haszno Score: **73**/100
 
 ## Hun Ren Magyar Kutatasi Halozat (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Director General of the Wigner Research Centre for Physics (Wigner RCP)](https://haszno.com/hu/allasok/kulso/750204) – Budapest · **73**
-- [Director General of the Institute for Earth Physics and Space Science](https://haszno.com/hu/allasok/kulso/601378) – Sopron · **73**
+- [Director General of the Institute for Earth Physics and Space Science](https://haszno.com/hu/allasok/kulso/601378) – Sopron · **71**
 
 ## Hungarocontrol Zrt. (2)
 
@@ -587,14 +587,14 @@ Haszno Score: **88**/100
 
 ## Mind-Diák Iskolaszövetkezet (7)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
 - [EHS gyakornok – Taksony](https://haszno.com/hu/allasok/kulso/707621) – Taksony · **90**
-- [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565143) – Füzesgyarmat · **77**
-- [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565138) – Taksony · **77**
-- [K+F gyakornok](https://haszno.com/hu/allasok/kulso/564006) – Oroszlány · **79**
-- [Környezetvédelmi gyakornok](https://haszno.com/hu/allasok/kulso/559953) – Veresegyház · **73**
-- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/559947) – Veresegyház · **80**
+- [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565143) – Füzesgyarmat · **79**
+- [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565138) – Taksony · **79**
+- [K+F gyakornok](https://haszno.com/hu/allasok/kulso/564006) – Oroszlány · **81**
+- [Környezetvédelmi gyakornok](https://haszno.com/hu/allasok/kulso/559953) – Veresegyház · **75**
+- [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/559947) – Veresegyház · **82**
 - [K+F gyakornok](https://haszno.com/hu/allasok/kulso/405088) – Oroszlány · **85**
 
 ## Mlr Studio Tervezo és Lebonyolito Kft. (1)

@@ -154,15 +154,15 @@ Haszno Score: **77**/100
 
 ## Mind-Diák Iskolaszövetkezet (7)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Árufeltöltő](https://haszno.com/hu/allasok/kulso/562048) – Miskolc · **76**
-- [Pénztáros](https://haszno.com/hu/allasok/kulso/562047) – Miskolc · **80**
-- [Áruházi kisegítés halaspultban](https://haszno.com/hu/allasok/kulso/562046) – Miskolc · **73**
-- [Beszerzési gyakornok](https://haszno.com/hu/allasok/kulso/562044) – Miskolc · **80**
-- [HR gyakornok toborzási területen](https://haszno.com/hu/allasok/kulso/562043) – Miskolc · **80**
-- [HR gyakornok](https://haszno.com/hu/allasok/kulso/562042) – Miskolc · **80**
-- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559950) – Miskolc · **80**
+- [Árufeltöltő](https://haszno.com/hu/allasok/kulso/562048) – Miskolc · **78**
+- [Pénztáros](https://haszno.com/hu/allasok/kulso/562047) – Miskolc · **82**
+- [Áruházi kisegítés halaspultban](https://haszno.com/hu/allasok/kulso/562046) – Miskolc · **75**
+- [Beszerzési gyakornok](https://haszno.com/hu/allasok/kulso/562044) – Miskolc · **82**
+- [HR gyakornok toborzási területen](https://haszno.com/hu/allasok/kulso/562043) – Miskolc · **82**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/562042) – Miskolc · **82**
+- [HR gyakornok](https://haszno.com/hu/allasok/kulso/559950) – Miskolc · **82**
 
 ## Miskolc Megyei Jogú Város Polgármesteri Hivatala (1)
 

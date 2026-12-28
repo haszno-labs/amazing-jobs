@@ -103,9 +103,9 @@ Haszno Score: **71**/100
 
 ## DATAPAO (1)
 
-Haszno Score: **89**/100
+Haszno Score: **91**/100
 
-- [(Senior) Technical Instructor (Databricks)](https://haszno.com/hu/allasok/kulso/563755) – Budapest · **89**
+- [(Senior) Technical Instructor (Databricks)](https://haszno.com/hu/allasok/kulso/563755) – Budapest · **91**
 
 ## Debreceni Nemzetkozi Iskola (1)
 

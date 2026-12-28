@@ -1,8 +1,12 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-286 open jobs · 132 companies · Haszno Score 73/100
+287 open jobs · 132 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Prime bankár/ka II - Bratislava](https://haszno.com/hu/allasok/kulso/753864) – UniCredit Bank Czech Republic and Slovakia, a. s. – Bratislava · **84** · 🆕
 
 ## Adient (1)
 
@@ -869,11 +873,12 @@ Haszno Score: **71**/100
 
 - [Junior Accountant](https://haszno.com/hu/allasok/kulso/633491) – Dvořákovo nábrežie 4, Staré Mesto, Bratislava · **71**
 
-## UniCredit Bank Czech Republic and Slovakia, a. s. (1)
+## UniCredit Bank Czech Republic and Slovakia, a. s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **80**/100
 
-- [Prime bankár/ka II - Bratislava](https://haszno.com/hu/allasok/kulso/594978) – Bratislava · **73**
+- [Prime bankár/ka II - Bratislava](https://haszno.com/hu/allasok/kulso/753864) – Bratislava · **84** · 🆕
+- [Prime bankár/ka II - Bratislava](https://haszno.com/hu/allasok/kulso/594978) – Bratislava · **75**
 
 ## UNIQA Group Services (2)
 

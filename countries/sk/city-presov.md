@@ -1,11 +1,12 @@
 # Prešov · Slovakia – Szlovákia
 
-184 open jobs · 110 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+185 open jobs · 111 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Obchodný zástupca / obchodná zástupkyňa pre Maďarsko](https://haszno.com/hu/allasok/kulso/753849) – NEST s.r.o. – Jilemnického 3, Prešov · **77** · 🆕
 - [Operátor/Zoraďovač / ka CNC strojov (sústruh, fréza, brúska )](https://haszno.com/hu/allasok/kulso/752488) – SPINEA, s.r.o. – SPINEA by TIMKEN, Ku Magašu, Prešov · **82** · 🆕
 - [Recepčná v čeľustnoortopedickej ambulancii Prešov](https://haszno.com/hu/allasok/kulso/752480) – ILDENT, s.r.o. – Bayerova 5, Prešov · **77** · 🆕
 
@@ -49,9 +50,9 @@ Haszno Score: **75**/100
 
 ## ASKO - NÁBYTOK, spol. s r.o. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
-- [Predajca nábytku (Prešov)](https://haszno.com/hu/allasok/kulso/588082) – Rusínska 15235/11, Prešov · **67**
+- [Predajca nábytku (Prešov)](https://haszno.com/hu/allasok/kulso/588082) – Rusínska 15235/11, Prešov · **69**
 - [Predajca plánovaných kuchýň (Prešov)](https://haszno.com/hu/allasok/kulso/575259) – Rusínska 15235/11, Prešov · **69**
 
 ## ATALIAN SK s. r. o. (1)
@@ -463,6 +464,12 @@ Haszno Score: **78**/100
 
 - [PLC programátor/programátorka](https://haszno.com/hu/allasok/kulso/609099) – Prešov · **78**
 
+## NEST s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Obchodný zástupca / obchodná zástupkyňa pre Maďarsko](https://haszno.com/hu/allasok/kulso/753849) – Jilemnického 3, Prešov · **77** · 🆕
+
 ## O2 Slovakia, s.r.o. (1)
 
 Haszno Score: **64**/100
@@ -528,9 +535,9 @@ Haszno Score: **77**/100
 
 ## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/636620) – Prešov · **78**
+- [Support Specialist v Prešove.](https://haszno.com/hu/allasok/kulso/636620) – Prešov · **80**
 
 ## Prvá stavebná sporiteľňa a.s. (1)
 

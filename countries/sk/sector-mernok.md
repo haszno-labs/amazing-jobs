@@ -1,8 +1,12 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-715 open jobs · 368 companies · Haszno Score 73/100
+716 open jobs · 369 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Technik/čka BOZP a OPP pre výrobnú spoločnosť](https://haszno.com/hu/allasok/kulso/753870) – SLOVAK INDUSTRIAL GROUP VIHORLAT s.r.o. – Továrenská 6, Michalovce · **77** · 🆕
 
 ## 3 Energy SK, s.r.o. (1)
 
@@ -1968,6 +1972,12 @@ Haszno Score: **77**/100
 Haszno Score: **72**/100
 
 - [Stavebný technik/ Stavebná technička](https://haszno.com/hu/allasok/kulso/584395) – Bratislavský kraj, Trnavský kraj · **72**
+
+## SLOVAK INDUSTRIAL GROUP VIHORLAT s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Technik/čka BOZP a OPP pre výrobnú spoločnosť](https://haszno.com/hu/allasok/kulso/753870) – Továrenská 6, Michalovce · **77** · 🆕
 
 ## Slovenská autobusová doprava Žilina , akciová spoločnosť (1)
 

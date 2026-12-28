@@ -1,8 +1,12 @@
 # Skalica · Slovakia – Szlovákia
 
-29 open jobs · 13 companies · Haszno Score 76/100
+30 open jobs · 13 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Špecialista/ka skladu a výdaja pre NAY (Skalica)](https://haszno.com/hu/allasok/kulso/753865) – NAY a.s. – Mallého 57, Skalica · **86** · 🆕
 
 ## ADROSI, s. r. o. (1)
 
@@ -60,11 +64,12 @@ Haszno Score: **79**/100
 
 - [Študentská Brigáda \| SINSAY \| POINT](https://haszno.com/hu/allasok/kulso/585175) – Skalica · **79**
 
-## NAY a.s. (1)
+## NAY a.s. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **84**/100
 
-- [Elektrošpecialista/tka pre NAY (Skalica)](https://haszno.com/hu/allasok/kulso/579435) – Mallého 57, Skalica · **79**
+- [Špecialista/ka skladu a výdaja pre NAY (Skalica)](https://haszno.com/hu/allasok/kulso/753865) – Mallého 57, Skalica · **86** · 🆕
+- [Elektrošpecialista/tka pre NAY (Skalica)](https://haszno.com/hu/allasok/kulso/579435) – Mallého 57, Skalica · **81**
 
 ## Predajno-servisná sieť a importér Škoda Auto (2)
 

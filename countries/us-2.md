@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 320 new in 24 h
+9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 306 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6583,7 +6583,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **73**/100
 
-- [Freelance Motion Designer](https://haszno.com/hu/allasok/kulso/742049) – United States · remote · **78** · 🆕
+- [Freelance Motion Designer](https://haszno.com/hu/allasok/kulso/742049) – United States · remote · **78**
 - [Freelance Architectural Designer](https://haszno.com/hu/allasok/kulso/491964) – United States · remote · **71**
 - [Freelance Art Director](https://haszno.com/hu/allasok/kulso/491959) – United States · remote · **71**
 
@@ -11124,8 +11124,8 @@ Haszno Score: **74**/100
 - [Database Administrator (Senior)](https://haszno.com/hu/allasok/kulso/738423) – United States · **77**
 - [Cloud Database Specialist / Data Architect](https://haszno.com/hu/allasok/kulso/738416) – United States · **77**
 - [Cloud Solutions Subject Matter Expert (Senior)](https://haszno.com/hu/allasok/kulso/738408) – United States · **77**
-- [MBSE Engineer](https://haszno.com/hu/allasok/kulso/738364) – United States · **77** · 🆕
-- [Senior Space Solutions Architect](https://haszno.com/hu/allasok/kulso/738350) – United States · **77** · 🆕
+- [MBSE Engineer](https://haszno.com/hu/allasok/kulso/738364) – United States · **77**
+- [Senior Space Solutions Architect](https://haszno.com/hu/allasok/kulso/738350) – United States · **77**
 - [Systems Administrator (Senior)](https://haszno.com/hu/allasok/kulso/707573) – United States · **77**
 - [Cloud Network Engineer](https://haszno.com/hu/allasok/kulso/707564) – United States · **77**
 - [Backup &amp; Storage Administrator](https://haszno.com/hu/allasok/kulso/707539) – United States · **77**

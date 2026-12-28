@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 320 new in 24 h
+9,524 open jobs · 6,677 companies · Haszno Score 72/100 · 🆕 306 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -134,7 +134,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Legal Engineer](https://haszno.com/hu/allasok/kulso/738367) – United States · **70** · 🆕
+- [Legal Engineer](https://haszno.com/hu/allasok/kulso/738367) – United States · **70**
 
 ## Stolen Days LLC (1)
 
@@ -4609,7 +4609,7 @@ Haszno Score: **73**/100
 - [(USA) Distinguished, Technical Program Manager](https://haszno.com/hu/allasok/kulso/582897) – United States · **70**
 - [(USA) Principal, Product Manager - Trip Experience and DSP](https://haszno.com/hu/allasok/kulso/582890) – United States · **70**
 - [Manager, Data Analytics](https://haszno.com/hu/allasok/kulso/582886) – United States · **70**
-- [(USA) Principal, Data Architect](https://haszno.com/hu/allasok/kulso/582845) – United States · **72**
+- [(USA) Principal, Data Architect](https://haszno.com/hu/allasok/kulso/582845) – United States · **70**
 - [(USA) Senior, Data Engineer](https://haszno.com/hu/allasok/kulso/582827) – United States · **72**
 - [Senior Director, Finance](https://haszno.com/hu/allasok/kulso/582823) – United States · **72**
 - [(USA) Senior Manager, Business Strategy (Spark Earnings Excellence – Global Stra](https://haszno.com/hu/allasok/kulso/551516) – United States · **70**
