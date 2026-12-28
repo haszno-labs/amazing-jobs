@@ -1,12 +1,13 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-723 open jobs · 370 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+724 open jobs · 370 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Simulation Engineer](https://haszno.com/hu/allasok/kulso/755364) – Mühlbauer Group – Nitra Region · **75** · 🆕
+- [Zdravotnícky laborant/ka - Centrálne laboratórium BA (hemat.,biochémia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/758083) – Unilabs Slovensko, s. r. o. – Bratislava-Dúbravka 1187/, Bratislava · **78** · 🆕
 - [Strojný konštruktér/konštruktérka](https://haszno.com/hu/allasok/kulso/756902) – VIPO a. s. – Partizánske · **72** · 🆕
 - [Technik/Technička údržby - elektro](https://haszno.com/hu/allasok/kulso/756896) – MEGGLE Slovakia s. r. o. – Studená 35, Bratislava · **78** · 🆕
 - [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/756889) – ANDRITZ Slovakia s.r.o. – Humenné · **86** · 🆕
@@ -1668,9 +1669,9 @@ Haszno Score: **61**/100
 
 ## OHPEN Technology Slovakia, s.r.o. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
-- [Test Automation Engineer](https://haszno.com/hu/allasok/kulso/581991) – Bratislava · **72**
+- [Test Automation Engineer](https://haszno.com/hu/allasok/kulso/581991) – Bratislava · **77**
 - [Test Automation Engineer](https://haszno.com/hu/allasok/kulso/579439) – Žilina · **81**
 - [Configuration Engineer](https://haszno.com/hu/allasok/kulso/548934) – Bratislava · **83**
 - [Configuration Engineer](https://haszno.com/hu/allasok/kulso/545981) – Žilina · **86**
@@ -2298,10 +2299,11 @@ Haszno Score: **73**/100
 - [Technik / Technička kvality v novej automotive výrobe pri letisku v Košiciach](https://haszno.com/hu/allasok/kulso/578920) – Bahýľova, Barca · **71**
 - [Inžinier/ka systémov kvality](https://haszno.com/hu/allasok/kulso/567101) – Bahýľova 1658, Barca · **74**
 
-## Unilabs Slovensko, s. r. o. (2)
+## Unilabs Slovensko, s. r. o. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
+- [Zdravotnícky laborant/ka - Centrálne laboratórium BA (hemat.,biochémia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/758083) – Bratislava-Dúbravka 1187/, Bratislava · **78** · 🆕
 - [Zdravotnícky laborant/ka - CL Stropkov mikrobiológia, hematológia, serológia](https://haszno.com/hu/allasok/kulso/587873) – Stropkov · **71**
 - [Zdravotnícky laborant/ka - Centrálne laboratórium BA (biochémia,hematológia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/587861) – Bratislava-Dúbravka 1187/, Bratislava · **64**
 

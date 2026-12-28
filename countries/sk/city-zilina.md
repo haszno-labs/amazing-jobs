@@ -1,12 +1,13 @@
 # Žilina · Slovakia – Szlovákia
 
-260 open jobs · 156 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+261 open jobs · 157 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Siemens – Žilina · remote · **80** · 🆕
+- [Kaderník/Kaderníčka](https://haszno.com/hu/allasok/kulso/758093) – EL PATRON, s. r. o. – Žilina · **71** · 🆕
 - [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755453) – LIBRE design &amp; interior, s.r.o. – Žilina · **82** · 🆕
 - [Vedúci/vedúca realizácie hotelových interiérov – projektový manažér/manažérka (Žilina alebo Bratislava)](https://haszno.com/hu/allasok/kulso/755398) – LIBRE design &amp; interior, s.r.o. – Žilina · **82** · 🆕
 
@@ -227,6 +228,12 @@ Haszno Score: **66**/100
 Haszno Score: **81**/100
 
 - [Hľadáme sekvencéra na zásobovanie výrobnej linky podľa sekvenčných hárkov](https://haszno.com/hu/allasok/kulso/581999) – Bratislavská, Žilina · **81**
+
+## EL PATRON, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Kaderník/Kaderníčka](https://haszno.com/hu/allasok/kulso/758093) – Žilina · **71** · 🆕
 
 ## Elektrovod Slovakia, s.r.o. (1)
 

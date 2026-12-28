@@ -275,9 +275,9 @@ Haszno Score: **77**/100
 
 ## ST. NICOLAUS Group a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
-- [Obchodný zástupca - HORECA - M/Ž (Trenčiansky kraj)](https://haszno.com/hu/allasok/kulso/549526) – Trenčiansky kraj · **72**
+- [Obchodný zástupca - HORECA - M/Ž (Trenčiansky kraj)](https://haszno.com/hu/allasok/kulso/549526) – Trenčiansky kraj · **77**
 
 ## STES spol.s r.o. (1)
 

@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-428 open jobs · 256 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+428 open jobs · 256 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Telesales munkatárs](https://haszno.com/hu/allasok/kulso/750231) – Culligan Hungary Kft. – Hungary · **75** · 🆕
 - [Senior Python Engineer – AI Agents for B2B Sales](https://haszno.com/hu/allasok/kulso/752319) – enmit – Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, · **73** · 🆕
@@ -15,8 +15,6 @@
 - [GTM Strategy &amp; Operations Manager, Post-Sales](https://haszno.com/hu/allasok/kulso/758023) – n8n – Hungary · remote · **78** · 🆕
 - [Telefonos értékesítő](https://haszno.com/hu/allasok/kulso/754787) – Galla és Társa Kereskedőház Zrt. – Makó · **85** · 🆕
 - [Ügyviteli és értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/753827) – Humán Centrum Kft. – Szolnok · **86** · 🆕
-- [Büfé eladó](https://haszno.com/hu/allasok/kulso/740987) – Helo Kft. – Szeged · **78** · 🆕
-- [Üzletvezető gyakornok - Miskolc Nagyváthy](https://haszno.com/hu/allasok/kulso/750161) – JYSK – Miskolc · **78** · 🆕
 
 ## ABB (1)
 
@@ -181,9 +179,9 @@ Haszno Score: **83**/100
 
 ## Bellis Egeszsegtar Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Kereskedelmi koordinátor](https://haszno.com/hu/allasok/kulso/589144) – Budapest · **78**
+- [Kereskedelmi koordinátor](https://haszno.com/hu/allasok/kulso/589144) – Budapest · **76**
 
 ## Bennovum Kft. (1)
 
@@ -311,10 +309,10 @@ Haszno Score: **65**/100
 
 ## Computacenter (2)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [French Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658688) – Budapest Metropolitan Area · **80**
-- [German Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658687) – Budapest Metropolitan Area · **80**
+- [French Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658688) – Budapest Metropolitan Area · **75**
+- [German Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658687) – Budapest Metropolitan Area · **75**
 
 ## Concentrix (1)
 
@@ -672,7 +670,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Büfé eladó](https://haszno.com/hu/allasok/kulso/740987) – Szeged · **78** · 🆕
+- [Büfé eladó](https://haszno.com/hu/allasok/kulso/740987) – Szeged · **78**
 
 ## Hilti Group (1)
 
@@ -814,7 +812,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Üzletvezető gyakornok - Miskolc Nagyváthy](https://haszno.com/hu/allasok/kulso/750161) – Miskolc · **78** · 🆕
+- [Üzletvezető gyakornok - Miskolc Nagyváthy](https://haszno.com/hu/allasok/kulso/750161) – Miskolc · **78**
 
 ## K H Bank Zrt. (2)
 

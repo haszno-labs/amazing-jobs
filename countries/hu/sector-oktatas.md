@@ -92,9 +92,9 @@ Haszno Score: **73**/100
 
 ## Ceglédi Tankerületi Központ (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Gyógypedagógus/ autizmus spektrum szakirányú végzettség](https://haszno.com/hu/allasok/kulso/479455) – Hungary · **64**
+- [Gyógypedagógus/ autizmus spektrum szakirányú végzettség](https://haszno.com/hu/allasok/kulso/479455) – Hungary · **59**
 
 ## Cloudbeds (1)
 

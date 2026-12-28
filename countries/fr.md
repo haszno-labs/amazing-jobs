@@ -263,9 +263,9 @@ Haszno Score: **72**/100
 
 ## Galadrim (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/658701) – Paris, Île-de-France, France · **67**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/658701) – Paris, Île-de-France, France · **62**
 
 ## Genesys (1)
 
@@ -615,9 +615,9 @@ Haszno Score: **68**/100
 
 ## Morgan McKinley (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/613887) – Hauts-de-France · **78**
+- [Mechanical Design Engineer](https://haszno.com/hu/allasok/kulso/613887) – Hauts-de-France · **76**
 
 ## Mozilla (4)
 

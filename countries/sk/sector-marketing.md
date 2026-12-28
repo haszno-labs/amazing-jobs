@@ -1,11 +1,12 @@
 # Marketing · Slovakia – Szlovákia
 
-855 open jobs · 503 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+856 open jobs · 504 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Práca na doma cez sociálne siete aj pre mamičky na materskej, popri práci](https://haszno.com/hu/allasok/kulso/758097) – Júlia Mikolášová – Slovakia · remote · **62** · 🆕
 - [Obchodný manažér – rozvoj nových obchodných príležitostí (m/ž)](https://haszno.com/hu/allasok/kulso/755461) – W&amp;K Industrietechnik s.r.o. – Slovakia · **84** · 🆕
 - [Pracovná príležitosť pre zootechnika na farme nosníc v Bernolákove](https://haszno.com/hu/allasok/kulso/755458) – Polnovakia Agrar, s.r.o. – Trnavská 1, Bernolákovo · **80** · 🆕
 - [Nový rok 2027 v novej práci\: Operátor/ka výroby v Nitre (Zárobok až 1 430 €!)](https://haszno.com/hu/allasok/kulso/755457) – INDEX NOSLUŠ s.r.o. – Nitra · **84** · 🆕
@@ -1311,6 +1312,12 @@ Haszno Score: **64**/100
 Haszno Score: **66**/100
 
 - [Asistent/ka príp. Notársky koncipient/ka na Notárskom úrade](https://haszno.com/hu/allasok/kulso/587132) – Medená 18, Bratislava · **66**
+
+## Júlia Mikolášová (1)
+
+Haszno Score: **62**/100
+
+- [Práca na doma cez sociálne siete aj pre mamičky na materskej, popri práci](https://haszno.com/hu/allasok/kulso/758097) – Slovakia · remote · **62** · 🆕
 
 ## JZPVK - Company s.r.o. (1)
 

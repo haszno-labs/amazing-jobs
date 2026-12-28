@@ -1,11 +1,12 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-60 open jobs · 48 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+61 open jobs · 49 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Asistent/ka ekonomiky a prevádzky zdravotníckych zariadení](https://haszno.com/hu/allasok/kulso/758091) – Diamond Medical, s.r.o. – Nové Zámky · **79** · 🆕
 - [Operátor/ka výroby](https://haszno.com/hu/allasok/kulso/756873) – Manuvia, a. s. – Nové Zámky · **76** · 🆕
 - [Personalista/tka](https://haszno.com/hu/allasok/kulso/756872) – Manuvia, a. s. – Nové Zámky · **78** · 🆕
 
@@ -81,6 +82,12 @@ Haszno Score: **67**/100
 Haszno Score: **72**/100
 
 - [Zástupca/Zástupkyňa vedúcej v nocľahárni a útulku v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/566431) – Považská 24, Pri Bani, Nové Zámky · **72**
+
+## Diamond Medical, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Asistent/ka ekonomiky a prevádzky zdravotníckych zariadení](https://haszno.com/hu/allasok/kulso/758091) – Nové Zámky · **79** · 🆕
 
 ## Eurofins (2)
 

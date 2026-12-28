@@ -66,9 +66,9 @@ Haszno Score: **82**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Csoportvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/442430) – Szekszárd · **86**
+- [Csoportvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/442430) – Szekszárd · **83**
 
 ## Raiffeisen Bank Zrt. (2)
 

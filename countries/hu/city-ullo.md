@@ -43,7 +43,7 @@ Haszno Score: **82**/100
 - [IT - rendszergazda](https://haszno.com/hu/allasok/kulso/687580) – Üllő · **85**
 - [Local Information Security Officer](https://haszno.com/hu/allasok/kulso/669240) – Üllő · **85**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/601400) – Üllő · **85**
-- [CRM vezető](https://haszno.com/hu/allasok/kulso/601354) – Üllő · **85**
+- [CRM vezető](https://haszno.com/hu/allasok/kulso/601354) – Üllő · **83**
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/589044) – Üllő · **83**
 - [Digitális grafikus / Motion designer](https://haszno.com/hu/allasok/kulso/572033) – Üllő · **78**
 - [Árazási koordinátor](https://haszno.com/hu/allasok/kulso/459130) – Üllő · **83**

@@ -1,14 +1,13 @@
 # Győr · Hungary – Magyarország
 
-70 open jobs · 50 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+70 open jobs · 50 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Karbantartó](https://haszno.com/hu/allasok/kulso/750215) – Gyori Szakkepzesi Centrum – Győr · **83** · 🆕
 - [Plant Finance Leader](https://haszno.com/hu/allasok/kulso/754792) – Eaton – Győr · **80** · 🆕
-- [Supply chain team leader](https://haszno.com/hu/allasok/kulso/741084) – Tk Accelis Materials Hungary Zrt. – Győr · **78** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (2)
 
@@ -322,7 +321,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Supply chain team leader](https://haszno.com/hu/allasok/kulso/741084) – Győr · **78** · 🆕
+- [Supply chain team leader](https://haszno.com/hu/allasok/kulso/741084) – Győr · **78**
 
 ## Unix Auto Kft. (1)
 

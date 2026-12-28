@@ -1,11 +1,12 @@
 # Nitra · Slovakia – Szlovákia
 
-364 open jobs · 187 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+365 open jobs · 188 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Asistent/asistentka predaja - novinový stánok SANDOKAN Nitra](https://haszno.com/hu/allasok/kulso/758087) – MEDIAPRESS Bratislava a.s. – Sandokan, Jurkovičova, Nitra · **77** · 🆕
 - [Vedúci zmeny - oddelenie suchých potravín (m/ž)](https://haszno.com/hu/allasok/kulso/756879) – METRO Cash &amp; Carry SR s. r. o. – Nitra · **66** · 🆕
 - [Zvárač s možnosťou ubytovania (m/ž)](https://haszno.com/hu/allasok/kulso/756875) – Manuvia, a. s. – Nitra · **78** · 🆕
 - [Rozpočtár / Kalkulant stavieb (m/ž)](https://haszno.com/hu/allasok/kulso/756871) – Manuvia, a. s. – Nitra · **78** · 🆕
@@ -733,6 +734,12 @@ Haszno Score: **79**/100
 Haszno Score: **68**/100
 
 - [Pridajte sa k nášmu street food tímu na pozíciu asistent/ka predaja](https://haszno.com/hu/allasok/kulso/575061) – Chrenovská, MAX, Chrenová, Nitra · **68**
+
+## MEDIAPRESS Bratislava a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Asistent/asistentka predaja - novinový stánok SANDOKAN Nitra](https://haszno.com/hu/allasok/kulso/758087) – Sandokan, Jurkovičova, Nitra · **77** · 🆕
 
 ## Medirex Group (2)
 

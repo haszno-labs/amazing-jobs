@@ -1,16 +1,21 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,480 open jobs · 962 companies · Haszno Score 73/100 · 🆕 39 new in 24 h
+2,484 open jobs · 963 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (39)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
 
 - [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/755363) – Canonical – Bratislava · remote · **79** · 🆕
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Legend – Bratislava · **76** · 🆕
 - [Sales Executive, Bratislava](https://haszno.com/hu/allasok/kulso/752013) – Dalux – Bratislava · **73** · 🆕
 - [System Engineer – Voice &amp; Linux Systems](https://haszno.com/hu/allasok/kulso/748566) – Frequentis – Bratislava · **76** · 🆕
 - [Sales Engineer HVAC Slovakia](https://haszno.com/hu/allasok/kulso/748565) – Victaulic – Bratislava · **75** · 🆕
+- [Pomôžte nám udržiavať SND čisté. Staňte sa súčasťou upratovacieho tímu Slovenského národného divadla.](https://haszno.com/hu/allasok/kulso/758096) – Slovenské národné divadlo – Pribinova 17, Bratislava · **76** · 🆕
+- [Projektant – pozemné alebo vodohospodárske stavby](https://haszno.com/hu/allasok/kulso/758095) – ČOVDESIGN, s.r.o. – Strojnícka, Bratislava · **79** · 🆕
+- [Zdravotnícky laborant/ka - laboratórium patologickej anatómie BA](https://haszno.com/hu/allasok/kulso/758086) – Unilabs Slovensko, s. r. o. – Bratislava · **76** · 🆕
+- [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/758085) – Unilabs Slovensko, s. r. o. – Bratislava · **78** · 🆕
+- [Zdravotnícky laborant/ka - Centrálne laboratórium BA (hemat.,biochémia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/758083) – Unilabs Slovensko, s. r. o. – Bratislava-Dúbravka 1187/, Bratislava · **78** · 🆕
 - [Prevádzkarka fitness centra Golem club Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/756915) – PREMIUM FIT, s.r.o. – Bratislava · **84** · 🆕
 - [Front Office Agent in 4\* Park Inn by Radisson Danube Hotel (Full-time employment contract)](https://haszno.com/hu/allasok/kulso/756914) – Danube Hotel Operations s. r. o. – Park Inn by Radisson Danube Bratislava, Rybné námestie, Bratislava · **80** · 🆕
 - [Asistent/ka predaja - NEW YORKER - Bratislava - OC AUPARK](https://haszno.com/hu/allasok/kulso/756912) – NEW YORKER Slovakia, s.r.o. – Bratislava · **82** · 🆕
@@ -41,10 +46,7 @@
 - [Riaditeľ/riaditeľka Zážitkového centra vedy AURELIUM](https://haszno.com/hu/allasok/kulso/752472) – CVTI SR – Bojnická, Bratislava · **80** · 🆕
 - [Skús niečo nové\: hľadáme kolegyne na oddelenie kontroly kvality výrobkov. Priemerná mzda 1330€/mesiac.](https://haszno.com/hu/allasok/kulso/752471) – INDEX NOSLUŠ s.r.o. – Agátová, Bratislava · **82** · 🆕
 - [Asistent/ka zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/752464) – O2 Slovakia, s.r.o. – Bratislava · **74** · 🆕
-- [právny expert/právna expertka hospodárskych činností na dobu určitú](https://haszno.com/hu/allasok/kulso/750345) – Národná banka Slovenska – Bratislava · **84** · 🆕
-- [právny expert/právna expertka pre obstarávanie](https://haszno.com/hu/allasok/kulso/750344) – Národná banka Slovenska – Bratislava · **86** · 🆕
-- [referent/referentka registratúry na dobu určitú](https://haszno.com/hu/allasok/kulso/750343) – Národná banka Slovenska – Bratislava · **86** · 🆕
-- [Business architekt pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/749092) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
+- … 4 more, marked 🆕 in the company list (all parts)
 
 ## 1 Click, s. r. o. (1)
 
@@ -1395,6 +1397,12 @@ Haszno Score: **68**/100
 - [Accountant](https://haszno.com/hu/allasok/kulso/651052) – Bratislava · **72**
 - [Finance Controller](https://haszno.com/hu/allasok/kulso/594526) – Bratislava · **63**
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/566242) – Bratislava · **70**
+
+## ČOVDESIGN, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Projektant – pozemné alebo vodohospodárske stavby](https://haszno.com/hu/allasok/kulso/758095) – Strojnícka, Bratislava · **79** · 🆕
 
 ## Covestro (4)
 
@@ -4555,9 +4563,9 @@ Haszno Score: **79**/100
 
 ## OHPEN Technology Slovakia, s.r.o. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
-- [Test Automation Engineer](https://haszno.com/hu/allasok/kulso/581991) – Bratislava · **72**
+- [Test Automation Engineer](https://haszno.com/hu/allasok/kulso/581991) – Bratislava · **77**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/581812) – Bratislava · **81**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/579301) – Bratislava · **83**
 - [Configuration Engineer](https://haszno.com/hu/allasok/kulso/548934) – Bratislava · **83**
@@ -5773,11 +5781,11 @@ Haszno Score: **77**/100
 
 ## Slovenská Grafia a. s. (4)
 
-Haszno Score: **60**/100
+Haszno Score: **64**/100
 
-- [Knihár/ka - skladanie](https://haszno.com/hu/allasok/kulso/595091) – Pekná cesta 6, Bratislava · **60**
-- [Knihár/ka- rezač/ka](https://haszno.com/hu/allasok/kulso/595090) – Pekná cesta 6, Bratislava · **60**
-- [Knihár/ka-zoraďovač/ka V1](https://haszno.com/hu/allasok/kulso/595089) – Pekná cesta 6, Bratislava · **60**
+- [Knihár/ka - skladanie](https://haszno.com/hu/allasok/kulso/595091) – Pekná cesta 6, Bratislava · **65**
+- [Knihár/ka- rezač/ka](https://haszno.com/hu/allasok/kulso/595090) – Pekná cesta 6, Bratislava · **65**
+- [Knihár/ka-zoraďovač/ka V1](https://haszno.com/hu/allasok/kulso/595089) – Pekná cesta 6, Bratislava · **65**
 - [Nastavovač/ka orezových liniek](https://haszno.com/hu/allasok/kulso/595088) – Pekná cesta 6, Bratislava · **60**
 
 ## Slovenská Humanitná Rada (5)
@@ -5889,10 +5897,11 @@ Haszno Score: **79**/100
 - [Manažér pre bezpečnosť prevádzkových technológií (m/ž) \| Bratislava](https://haszno.com/hu/allasok/kulso/575223) – Bratislava · **81**
 - [Senior ICT analytik (m/ž)](https://haszno.com/hu/allasok/kulso/541442) – Bratislava · **82**
 
-## Slovenské národné divadlo (3)
+## Slovenské národné divadlo (4)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
+- [Pomôžte nám udržiavať SND čisté. Staňte sa súčasťou upratovacieho tímu Slovenského národného divadla.](https://haszno.com/hu/allasok/kulso/758096) – Pribinova 17, Bratislava · **76** · 🆕
 - [Staňte sa súčasťou ekonomického tímu SND ako finančná účtovníčka/účtovník](https://haszno.com/hu/allasok/kulso/591809) – Pribinova 17, Bratislava · **71**
 - [Hľadáme nových kolegov/kolegyne na pozíciu Referent/ka nákupu a verejného obstarávania!](https://haszno.com/hu/allasok/kulso/587974) – Pribinova 17, Bratislava · **71**
 - [Hľadáme posilu do HR tímu SND – staňte sa súčasťou Slovenského národného divadla](https://haszno.com/hu/allasok/kulso/556343) – Pribinova, Bratislava · **69**
@@ -6787,13 +6796,15 @@ Haszno Score: **81**/100
 - [Klientsky/a poradca/poradkyňa - Bratislava Aupark](https://haszno.com/hu/allasok/kulso/581790) – Bratislava · **79**
 - [Trainee Programme 2027\: Sales, Bratislava (Ref. č.\: 2001577789)](https://haszno.com/hu/allasok/kulso/580635) – Bratislava · **79**
 
-## Unilabs Slovensko, s. r. o. (5)
+## Unilabs Slovensko, s. r. o. (7)
 
-Haszno Score: **70**/100
+Haszno Score: **74**/100
 
+- [Zdravotnícky laborant/ka - laboratórium patologickej anatómie BA](https://haszno.com/hu/allasok/kulso/758086) – Bratislava · **76** · 🆕
+- [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/758085) – Bratislava · **78** · 🆕
+- [Zdravotnícky laborant/ka - Centrálne laboratórium BA (hemat.,biochémia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/758083) – Bratislava-Dúbravka 1187/, Bratislava · **78** · 🆕
 - [Projektový manažér \| Strategické projekty](https://haszno.com/hu/allasok/kulso/755449) – Digital Park II, Einsteinova 23, Petržalka, Bratislava · **76** · 🆕
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/592742) – Bratislava · **69**
-- [Zdravotnícky laborant/ka - laboratórium patologickej anatómie BA](https://haszno.com/hu/allasok/kulso/592647) – Bratislava · **67**
 - [Zdravotnícky laborant/ka - Centrálne laboratórium BA (biochémia,hematológia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/587861) – Bratislava-Dúbravka 1187/, Bratislava · **64**
 - [Sestra (m/ž) do Odberového centra N!DO](https://haszno.com/hu/allasok/kulso/556573) – Bratislava · **74**
 

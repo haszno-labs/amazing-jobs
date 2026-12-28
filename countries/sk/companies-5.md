@@ -6,6 +6,37 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
+## Záložňa Breva (8)
+
+Haszno Score: **75**/100
+
+- [Pomocná pracovná sila na predajni v Poprade, nástupný plat v čistom od 930 €](https://haszno.com/hu/allasok/kulso/651031) – Poprad · **76**
+- [Pomocná pracovná sila na predajni v Spišskej Novej Vsi, nástupný plat v čistom od 809 €](https://haszno.com/hu/allasok/kulso/636667) – Spišská Nová Ves · **76**
+- [Analytička/Analytik v Prešove. Ponúkaný nástupný plat v čistom 1.080 €](https://haszno.com/hu/allasok/kulso/609097) – Prešov · **76**
+- [Predavač/ Predavačka/ Odborný pracovník záložne vo Svidníku, nástupný plat v čistom 1.390 €](https://haszno.com/hu/allasok/kulso/584416) – Svidník · **74**
+- [Pomocná pracovná sila na predajni v Banskej Bystrici, nástupný plat v čistom od 980 €](https://haszno.com/hu/allasok/kulso/578338) – Banská Bystrica · **74**
+- [Pomocná pracovná sila na predajni v Košiciach, nástupný plat v čistom od 980 €](https://haszno.com/hu/allasok/kulso/549541) – Košice · **74**
+- [Predavač/ Predavačka/ Odborný pracovník záložne v Prievidzi, nástupný plat v čistom 1.370 €](https://haszno.com/hu/allasok/kulso/548089) – Prievidza · **74**
+- [Predavač/ Predavačka/ Odborný pracovník záložne v Rožňave, nástupný plat v čistom 1.430 €](https://haszno.com/hu/allasok/kulso/548083) – Rožňava · **74**
+
+## ZaMED, s.r.o. (1)
+
+Haszno Score: **72**/100
+
+- [Vedúci/vedúca ekonomicko-personálneho oddelenia](https://haszno.com/hu/allasok/kulso/585769) – Komárno · **72**
+
+## Zanex s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Šofér/ka limuzíny / Preprava osôb / Výlety v rámci EU](https://haszno.com/hu/allasok/kulso/579056) – Bratislava · **74**
+
+## ZAPA beton a.s. (1)
+
+Haszno Score: **65**/100
+
+- [Dispečer/ka betonárne, strojník/strojníčka - Sereď](https://haszno.com/hu/allasok/kulso/549525) – Vonkajší rad 789/14, Sereď · **65**
+
 ## Západoslovenská energetika, a.s. (24)
 
 Haszno Score: **80**/100

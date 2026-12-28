@@ -6,6 +6,19 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
+## EMRAMA s.r.o. (2)
+
+Haszno Score: **81**/100
+
+- [Pracovník e-shopu](https://haszno.com/hu/allasok/kulso/608792) – Zvolen-Pod Harajchom · **80**
+- [Farmaceut](https://haszno.com/hu/allasok/kulso/565549) – Hronská 2, Zvolen-Pod Harajchom · **82**
+
+## EMS Fitness s.r.o. (1)
+
+Haszno Score: **65**/100
+
+- [Fitness trénerka/ tréner EMS štúdia](https://haszno.com/hu/allasok/kulso/596028) – Bratislava · **65**
+
 ## ENDORFINE, s.r.o. (2)
 
 Haszno Score: **79**/100
@@ -4792,6 +4805,12 @@ Haszno Score: **57**/100
 
 - [Hľadáme nového kolegu do kolektívu](https://haszno.com/hu/allasok/kulso/585703) – Cukrovarská 4326/1A, Sereď · **57**
 
+## Júlia Mikolášová (1)
+
+Haszno Score: **62**/100
+
+- [Práca na doma cez sociálne siete aj pre mamičky na materskej, popri práci](https://haszno.com/hu/allasok/kulso/758097) – Slovakia · remote · **62** · 🆕
+
 ## Junior Achievement Slovensko (1)
 
 Haszno Score: **71**/100
@@ -5086,10 +5105,13 @@ Haszno Score: **60**/100
 
 - [Máš rád prácu s ľuďmi a telefonovanie ti nerobí problém? Pomôž nám starať sa o zákazníko Zákaznícka podpora /Telefonická komunikácia so zákazníkmi](https://haszno.com/hu/allasok/kulso/591600) – Kolta · **60**
 
-## Kaufland Slovenská republika v.o.s. (34)
+## Kaufland Slovenská republika v.o.s. (35)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Vedúci skupiny tovaru (m/ž) - obchodný dom v Prievidzi (Píly)](https://haszno.com/hu/allasok/kulso/758090) – Prievidza · **78** · 🆕
+- [Pracovník prevádzky (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/758089) – Tvrdošín · **78** · 🆕
+- [Vedúci oddelenia (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/758088) – Tvrdošín · **78** · 🆕
 - [Recruitment asistent na polovičný úväzok - doba určitá (m/ž)](https://haszno.com/hu/allasok/kulso/636608) – Bratislava · **80**
 - [Online media špecialista - zástup počas MD/RD (m/ž)](https://haszno.com/hu/allasok/kulso/636607) – Bratislava · **80**
 - [Pracovník prevádzky (m/ž) - obchodný dom v Novej Dubnici](https://haszno.com/hu/allasok/kulso/607516) – Nová Dubnica · **78**
@@ -5097,8 +5119,6 @@ Haszno Score: **73**/100
 - [Brigádnik - študent (m/ž) - obchodný dom v Bratislave (Patrónka)](https://haszno.com/hu/allasok/kulso/580597) – Bratislava · **72**
 - [Vedúci oddelenia (m/ž) - obchodný dom v Bratislave (Záhorská Bystrica)](https://haszno.com/hu/allasok/kulso/580596) – Bratislava · **76**
 - [Vedúci oddelenia (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/580595) – Prievidza · **76**
-- [Pracovník prevádzky (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/545620) – Tvrdošín · **69**
-- [Vedúci oddelenia (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/545619) – Tvrdošín · **69**
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/545610) – Prievidza · **73**
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Bratislave (OC Nivy)](https://haszno.com/hu/allasok/kulso/545609) – Bratislava · **73**
 - [Vedúci oddelenia (m/ž) - obchodný dom v Námestove](https://haszno.com/hu/allasok/kulso/545608) – Námestovo · **73**
@@ -6016,10 +6036,11 @@ Haszno Score: **64**/100
 
 - [Beauty &amp; Fragrance Expert](https://haszno.com/hu/allasok/kulso/585472) – Bratislava · **64**
 
-## LABAŠ s.r.o. (19)
+## LABAŠ s.r.o. (20)
 
 Haszno Score: **82**/100
 
+- [Predavač/ka na úseku mäsa a mäsových výrobkov, Železiarenská 80, Košice - Šaca](https://haszno.com/hu/allasok/kulso/758094) – Košice · **86** · 🆕
 - [Predavač/ka na úseku mäsa a mäsových výrobkov, Košice](https://haszno.com/hu/allasok/kulso/756862) – Košice · **86** · 🆕
 - [Predavač/ka na úseku mäsa a mäsových výrobkov, OC Justičná, Prešov](https://haszno.com/hu/allasok/kulso/755467) – Prešov · **86** · 🆕
 - [Predavač/ka na úseku mäsa a mäsových výrobkov, Náborový bonus 300 €, Košice](https://haszno.com/hu/allasok/kulso/594555) – Košice · **77**
@@ -7316,18 +7337,3 @@ Haszno Score: **57**/100
 Haszno Score: **76**/100
 
 - [Servisný technik/technička tlačiarní a kopírok](https://haszno.com/hu/allasok/kulso/579254) – Bratislavský kraj · **76**
-
-## Magistrát hlavného mesta SR Bratislavy (10)
-
-Haszno Score: **74**/100
-
-- [Právnik/čka pre nájomné vzťahy](https://haszno.com/hu/allasok/kulso/636626) – Primaciálne námestie 1, Bratislava · **78**
-- [Senior Právnik/čka pre správu pohľadávok z nájomných vzťahov](https://haszno.com/hu/allasok/kulso/636625) – Primaciálne námestie 1, Bratislava · **78**
-- [Riaditeľ/ riaditeľka Základnej umeleckej školy Radlinského 53 - výtvarný odbor](https://haszno.com/hu/allasok/kulso/588171) – Radlinského 53, Bratislava, Bratislavský kraj · **71**
-- [Dátový/-á anayltik/-čka](https://haszno.com/hu/allasok/kulso/588010) – Bratislava · **71**
-- [Projektový vedúci/ca v projektovej kancelárii magistrátu](https://haszno.com/hu/allasok/kulso/581829) – Laurinská 20, Bratislava-Staré Mesto-Bratislava · **66**
-- [Projektant/tka organizácie dopravy](https://haszno.com/hu/allasok/kulso/578257) – Laurinská 7, Bratislava · **74**
-- [Vedúci/vedúca oddelenia dopravného značenia](https://haszno.com/hu/allasok/kulso/565673) – Záporožská 5, Petržalka, Bratislava · **74**
-- [Administratívno-ekonomická podpora](https://haszno.com/hu/allasok/kulso/557165) – Magistrát hlavného mesta Slovenskej republiky Bratislavy, Primaciálne námestie, Staré Mesto · **76**
-- [Projektový manažér/ka pre dopravné značenie a cestnú infraštruktúru](https://haszno.com/hu/allasok/kulso/553896) – Záporožská 5, Petržalka, Bratislava · **76**
-- [Špecialista/-tka bezbariérovosti](https://haszno.com/hu/allasok/kulso/547703) – Bratislavský kraj · **74**

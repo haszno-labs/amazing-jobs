@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-287 open jobs · 177 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+287 open jobs · 177 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/757454) – Abacus Medicine Group – Budapest · **80** · 🆕
 - [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/753153) – Egis Pharmaceuticals PLC – Budapest · **90** · 🆕
@@ -17,7 +17,6 @@
 - [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/740930) – Schaeffler – Szombathely · **82** · 🆕
 - [LNG ship operator](https://haszno.com/hu/allasok/kulso/741114) – Mvm Onenergy Zrt. – Hungary · **70** · 🆕
-- [Elektromos operátor](https://haszno.com/hu/allasok/kulso/741121) – Kuka Hungaria Kft. – Fuzesgyarmat · **85** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -594,7 +593,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **85**/100
 
-- [Elektromos operátor](https://haszno.com/hu/allasok/kulso/741121) – Fuzesgyarmat · **85** · 🆕
+- [Elektromos operátor](https://haszno.com/hu/allasok/kulso/741121) – Fuzesgyarmat · **85**
 
 ## Kuka Systems GMBH Branch Office Paris (1)
 
@@ -1082,9 +1081,9 @@ Haszno Score: **71**/100
 
 ## Trimetrik Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Fröccsöntőgép gépbeállító munkatárs](https://haszno.com/hu/allasok/kulso/442305) – Székesfehérvár · **76**
+- [Fröccsöntőgép gépbeállító munkatárs](https://haszno.com/hu/allasok/kulso/442305) – Székesfehérvár · **73**
 
 ## TSMG (1)
 

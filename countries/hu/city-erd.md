@@ -1,14 +1,13 @@
 # Érd · Hungary – Magyarország
 
-18 open jobs · 13 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+18 open jobs · 13 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750291) – Vitanika Karbantarto és Szolgáltató Zrt. – Érd · **81** · 🆕
 - [Lakatos](https://haszno.com/hu/allasok/kulso/750292) – Vitanika Karbantarto és Szolgáltató Zrt. – Érd · **81** · 🆕
-- [Targoncavezető-raktáros](https://haszno.com/hu/allasok/kulso/741085) – Prohuman Zrt. – Érd · **88** · 🆕
 
 ## Avl (1)
 
@@ -78,7 +77,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **88**/100
 
-- [Targoncavezető-raktáros](https://haszno.com/hu/allasok/kulso/741085) – Érd · **88** · 🆕
+- [Targoncavezető-raktáros](https://haszno.com/hu/allasok/kulso/741085) – Érd · **88**
 
 ## SZOCIÁLIS GONDOZÓ KÖZPONT (1)
 

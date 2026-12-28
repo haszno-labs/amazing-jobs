@@ -621,9 +621,9 @@ Haszno Score: **71**/100
 
 ## Swiss Medical Services Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Recepciós és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/450612) – Budapest · **76**
+- [Recepciós és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/450612) – Budapest · **73**
 
 ## The HEINEKEN Company (1)
 

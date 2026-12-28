@@ -1,12 +1,37 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,298 open jobs · 1,226 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+3,301 open jobs · 1,230 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Versus Trade (1)
+
+Haszno Score: **69**/100
+
+- [SMM &amp; Community Specialist](https://haszno.com/hu/allasok/kulso/327564) – remote · **69**
+
+## Vertex Inc. (1)
+
+Haszno Score: **81**/100
+
+- [Senior Manager - Market Intelligence](https://haszno.com/hu/allasok/kulso/399304) – remote · **81**
+
+## Vertiv (1)
+
+Haszno Score: **80**/100
+
+- [Technical Service Sales Manager – Thermal](https://haszno.com/hu/allasok/kulso/673624) – remote · **80**
+
+## Vesta Software Group (2)
+
+Haszno Score: **75**/100
+
+- [Legal Counsel](https://haszno.com/hu/allasok/kulso/411940) – remote · **78**
+- [Head of M&amp;A (Pallas)](https://haszno.com/hu/allasok/kulso/70) – remote · **72**
 
 ## Veta Virtual (19)
 

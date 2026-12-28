@@ -1,11 +1,14 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-540 open jobs · 412 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+543 open jobs · 414 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Asistent/ka ekonomiky a prevádzky zdravotníckych zariadení](https://haszno.com/hu/allasok/kulso/758091) – Diamond Medical, s.r.o. – Nové Zámky · **79** · 🆕
+- [Asistent/asistentka predaja - novinový stánok SANDOKAN Nitra](https://haszno.com/hu/allasok/kulso/758087) – MEDIAPRESS Bratislava a.s. – Sandokan, Jurkovičova, Nitra · **77** · 🆕
+- [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/758085) – Unilabs Slovensko, s. r. o. – Bratislava · **78** · 🆕
 - [Referent nákupu](https://haszno.com/hu/allasok/kulso/756917) – GIM - S s.r.o. – Prešov · **77** · 🆕
 - [Asistent/ka predaja - NEW YORKER - Bratislava - OC AUPARK](https://haszno.com/hu/allasok/kulso/756912) – NEW YORKER Slovakia, s.r.o. – Bratislava · **82** · 🆕
 - [Staň sa súčasťou nášho tímu ako referent/ka balenia a expedície e-shopových objednávok – brigáda aj cez víkend](https://haszno.com/hu/allasok/kulso/756890) – PATRÍCIA HECHT, s. r. o. – Magnetová 13, Bratislava · **69** · 🆕
@@ -516,6 +519,12 @@ Haszno Score: **79**/100
 Haszno Score: **78**/100
 
 - [Junior Back office analyst/ka](https://haszno.com/hu/allasok/kulso/608460) – Senec · **78**
+
+## Diamond Medical, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Asistent/ka ekonomiky a prevádzky zdravotníckych zariadení](https://haszno.com/hu/allasok/kulso/758091) – Nové Zámky · **79** · 🆕
 
 ## Digital Systems a.s. (1)
 
@@ -1361,6 +1370,12 @@ Haszno Score: **72**/100
 Haszno Score: **66**/100
 
 - [Asistent predaja - Ardielo papiernictvo v OC Stanica Košice](https://haszno.com/hu/allasok/kulso/574599) – Železničná stanica Košice, Staničné námestie, Staré Mesto · **66**
+
+## MEDIAPRESS Bratislava a.s. (1)
+
+Haszno Score: **77**/100
+
+- [Asistent/asistentka predaja - novinový stánok SANDOKAN Nitra](https://haszno.com/hu/allasok/kulso/758087) – Sandokan, Jurkovičova, Nitra · **77** · 🆕
 
 ## medipsyche s. r. o. (1)
 
@@ -2417,10 +2432,11 @@ Haszno Score: **74**/100
 
 - [Asistentka konateľa](https://haszno.com/hu/allasok/kulso/579061) – Senica · **74**
 
-## Unilabs Slovensko, s. r. o. (1)
+## Unilabs Slovensko, s. r. o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **74**/100
 
+- [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/758085) – Bratislava · **78** · 🆕
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/592742) – Bratislava · **69**
 
 ## UNIQA Group Services (5)

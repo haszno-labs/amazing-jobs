@@ -1,10 +1,48 @@
 # Czechia – Csehország
 
-7,624 open jobs · 4,451 companies · Haszno Score 68/100 · 🆕 7 new in 24 h
+7,628 open jobs · 4,454 companies · Haszno Score 68/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## RAPO BRNO, s.r.o. (2)
+
+Haszno Score: **74**/100
+
+- [Řidič/ka nákladních automobilů sk. "C"](https://haszno.com/hu/allasok/kulso/564700) – Tišnov · **73**
+- [Skladník / skladnice](https://haszno.com/hu/allasok/kulso/560370) – Tišnov · **75**
+
+## Raurica-Dent zubní keramika, s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [Pomocný technik v zubní laboratoři ( m/ž )](https://haszno.com/hu/allasok/kulso/561370) – Jihlava · **67**
+
+## RAVEN a. s. (2)
+
+Haszno Score: **70**/100
+
+- [Koordinátor oddelenia predaja, nákupu a logistiky (m/ž) - ČR](https://haszno.com/hu/allasok/kulso/634372) – Czechia · **70**
+- [Výkonný manažér pre rôzne oblasti riadenia - ČR (m/ž)](https://haszno.com/hu/allasok/kulso/634371) – Czechia · **70**
+
+## Raylyst Solar s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Sytem IT Admin (Junior / Medior)](https://haszno.com/hu/allasok/kulso/543275) – Praha · **74**
+
+## RCK s.r.o. (1)
+
+Haszno Score: **56**/100
+
+- [Zedník (m/ž)](https://haszno.com/hu/allasok/kulso/559529) – Czechia · **56**
+
+## REAGA s.r.o. (1)
+
+Haszno Score: **63**/100
+
+- [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/564691) – Benešov · **63**
 
 ## Real Este CZ s.r.o. (1)
 
@@ -6163,9 +6201,9 @@ Haszno Score: **71**/100
 
 ## Veslo Česko s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Telesales Agent](https://haszno.com/hu/allasok/kulso/542150) – Praha · **69**
+- [Telesales Agent](https://haszno.com/hu/allasok/kulso/542150) – Praha · **66**
 
 ## Vesna inc s.r.o. (1)
 

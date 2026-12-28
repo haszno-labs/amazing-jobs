@@ -1,13 +1,22 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,604 open jobs · 2,123 companies · Haszno Score 73/100 · 🆕 66 new in 24 h
+4,610 open jobs · 2,124 companies · Haszno Score 73/100 · 🆕 75 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (66)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (75)
 
+- [Pomôžte nám udržiavať SND čisté. Staňte sa súčasťou upratovacieho tímu Slovenského národného divadla.](https://haszno.com/hu/allasok/kulso/758096) – Slovenské národné divadlo – Pribinova 17, Bratislava · **76** · 🆕
+- [Predavač/ka na úseku mäsa a mäsových výrobkov, Železiarenská 80, Košice - Šaca](https://haszno.com/hu/allasok/kulso/758094) – LABAŠ s.r.o. – Košice · **86** · 🆕
+- [Kaderník/Kaderníčka](https://haszno.com/hu/allasok/kulso/758093) – EL PATRON, s. r. o. – Žilina · **71** · 🆕
+- [Hľadáme posilu do tímu Terno v Svätom Jure! Expedient veľkoobchodného predaja (M/Ž)–skrátený úväzok](https://haszno.com/hu/allasok/kulso/758092) – TERNO real estate s.r.o. – Svätý Jur · **86** · 🆕
+- [Vedúci skupiny tovaru (m/ž) - obchodný dom v Prievidzi (Píly)](https://haszno.com/hu/allasok/kulso/758090) – Kaufland Slovenská republika v.o.s. – Prievidza · **78** · 🆕
+- [Pracovník prevádzky (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/758089) – Kaufland Slovenská republika v.o.s. – Tvrdošín · **78** · 🆕
+- [Vedúci oddelenia (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/758088) – Kaufland Slovenská republika v.o.s. – Tvrdošín · **78** · 🆕
+- [Zdravotnícky laborant/ka - laboratórium patologickej anatómie BA](https://haszno.com/hu/allasok/kulso/758086) – Unilabs Slovensko, s. r. o. – Bratislava · **76** · 🆕
+- [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/758084) – Unilabs Slovensko, s. r. o. – Partizánske · **78** · 🆕
 - [Robotník/čka pri vývoji a výrobe foriem - pracuj iba na rannej zmene](https://haszno.com/hu/allasok/kulso/756920) – Novoplast, výrobné družstvo Sereď – Dolná Streda · **76** · 🆕
 - [Pracovník/pracovníčka ručnej autoumývarky](https://haszno.com/hu/allasok/kulso/756919) – AMG Security s.r.o. – Zvolen · **73** · 🆕
 - [Prevádzkarka fitness centra Golem club Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/756915) – PREMIUM FIT, s.r.o. – Bratislava · **84** · 🆕
@@ -39,16 +48,7 @@
 - [Manipulant v sklade – Bratislava \| doprava a ubytovanie zabezpečené (p002)](https://haszno.com/hu/allasok/kulso/755471) – MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku – Bratislava · **86** · 🆕
 - [Elektrošpecialista/tka pre NAY (Martin, OC Turiec)](https://haszno.com/hu/allasok/kulso/755469) – NAY a.s. – Obchodné centrum Turiec 4, Martin · **86** · 🆕
 - [Kuchár \| MONDIEU](https://haszno.com/hu/allasok/kulso/755468) – Tucana Group s. r. o. – Bratislava · **74** · 🆕
-- [Predavač/ka na úseku mäsa a mäsových výrobkov, OC Justičná, Prešov](https://haszno.com/hu/allasok/kulso/755467) – LABAŠ s.r.o. – Prešov · **86** · 🆕
-- [Hľadáme skladníka/skladníčku s VZV \| Gbeľany \| Nástup Február (Ref. č.\: 491603)](https://haszno.com/hu/allasok/kulso/755466) – PROPLUSCO spol. s r. o. – Žilinský kraj · **78** · 🆕
-- [Vodič/ka vo výrobe s W1 v Nitre na 2 zmeny s platom aj 1537 EUR. Nástup od januára 2027](https://haszno.com/hu/allasok/kulso/755465) – PROPLUSCO spol. s r. o. – Nitra · **78** · 🆕
-- [Montážnik/montážnička – montáže, rozvoz a sklad (zamestnanec alebo externá firma)](https://haszno.com/hu/allasok/kulso/755464) – LIBRE design &amp; interior, s.r.o. – Bardejov · **82** · 🆕
-- [Brigádnik vo výrobe v Nitre](https://haszno.com/hu/allasok/kulso/755456) – INDEX NOSLUŠ s.r.o. – Nitra · **80** · 🆕
-- [Januárové inventúry \| Bratislava a okolie \| Školenie už zajtra 29.12.!](https://haszno.com/hu/allasok/kulso/755452) – PROPLUSCO spol. s r. o. – Bratislava · **76** · 🆕
-- [Čašník /Čašníčka](https://haszno.com/hu/allasok/kulso/753899) – U Septima 335, s.r.o. – Velické námestie, Poprad-Veľká · **73** · 🆕
-- [Očný lekár/lekárka - oftalmológ/oftalmologička](https://haszno.com/hu/allasok/kulso/753898) – iClinic plus s.r.o. – Bratislava · **82** · 🆕
-- [Kuchár-ka](https://haszno.com/hu/allasok/kulso/753897) – Andiamo Taverna, s.r.o. – Námestie osloboditeľov, Košice · **78** · 🆕
-- … 26 more, marked 🆕 in the company list (all parts)
+- … 35 more, marked 🆕 in the company list (all parts)
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -3895,6 +3895,12 @@ Haszno Score: **64**/100
 
 - [Senior účtovník](https://haszno.com/hu/allasok/kulso/585286) – Púchov · **64**
 
+## EL PATRON, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Kaderník/Kaderníčka](https://haszno.com/hu/allasok/kulso/758093) – Žilina · **71** · 🆕
+
 ## EL-STRA s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -6581,17 +6587,18 @@ Haszno Score: **68**/100
 
 - [Pracovník/pracovníčka SBS Moldava nad Bodvou](https://haszno.com/hu/allasok/kulso/585259) – Moldava nad Bodvou · **68**
 
-## Kaufland Slovenská republika v.o.s. (29)
+## Kaufland Slovenská republika v.o.s. (30)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Vedúci skupiny tovaru (m/ž) - obchodný dom v Prievidzi (Píly)](https://haszno.com/hu/allasok/kulso/758090) – Prievidza · **78** · 🆕
+- [Pracovník prevádzky (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/758089) – Tvrdošín · **78** · 🆕
+- [Vedúci oddelenia (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/758088) – Tvrdošín · **78** · 🆕
 - [Pracovník prevádzky (m/ž) - obchodný dom v Novej Dubnici](https://haszno.com/hu/allasok/kulso/607516) – Nová Dubnica · **78**
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Novej Dubnici](https://haszno.com/hu/allasok/kulso/607515) – Nová Dubnica · **78**
 - [Brigádnik - študent (m/ž) - obchodný dom v Bratislave (Patrónka)](https://haszno.com/hu/allasok/kulso/580597) – Bratislava · **72**
 - [Vedúci oddelenia (m/ž) - obchodný dom v Bratislave (Záhorská Bystrica)](https://haszno.com/hu/allasok/kulso/580596) – Bratislava · **76**
 - [Vedúci oddelenia (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/580595) – Prievidza · **76**
-- [Pracovník prevádzky (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/545620) – Tvrdošín · **69**
-- [Vedúci oddelenia (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/545619) – Tvrdošín · **69**
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Prievidzi (Necpaly)](https://haszno.com/hu/allasok/kulso/545610) – Prievidza · **73**
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Bratislave (OC Nivy)](https://haszno.com/hu/allasok/kulso/545609) – Bratislava · **73**
 - [Vedúci oddelenia (m/ž) - obchodný dom v Námestove](https://haszno.com/hu/allasok/kulso/545608) – Námestovo · **73**
@@ -7130,10 +7137,11 @@ Haszno Score: **69**/100
 - [Vodič - šofér v strešnom centre LAD plus Trnava, nad 3,5 t a obsluha auta s hydraulickou rukou.](https://haszno.com/hu/allasok/kulso/582048) – Trnava · **69**
 - [Obchodný zástupca v strešnom centre L.A.D. plus, s.r.o. Trnava](https://haszno.com/hu/allasok/kulso/582019) – Zlievarenská 8, Trnava · **69**
 
-## LABAŠ s.r.o. (17)
+## LABAŠ s.r.o. (18)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Predavač/ka na úseku mäsa a mäsových výrobkov, Železiarenská 80, Košice - Šaca](https://haszno.com/hu/allasok/kulso/758094) – Košice · **86** · 🆕
 - [Predavač/ka na úseku mäsa a mäsových výrobkov, Košice](https://haszno.com/hu/allasok/kulso/756862) – Košice · **86** · 🆕
 - [Predavač/ka na úseku mäsa a mäsových výrobkov, OC Justičná, Prešov](https://haszno.com/hu/allasok/kulso/755467) – Prešov · **86** · 🆕
 - [Predavač/ka na úseku mäsa a mäsových výrobkov, Náborový bonus 300 €, Košice](https://haszno.com/hu/allasok/kulso/594555) – Košice · **77**
@@ -8271,9 +8279,3 @@ Haszno Score: **65**/100
 Haszno Score: **79**/100
 
 - [Hlavná účtovníčka / hlavný účtovník](https://haszno.com/hu/allasok/kulso/582348) – Oravské Veselé · **79**
-
-## Materiálovotechnologická fakulta STU so sídlom v Trnave (1)
-
-Haszno Score: **57**/100
-
-- [Odborný pracovník/pracovníčka pre verejné obstarávanie](https://haszno.com/hu/allasok/kulso/595087) – MTF STU, Jána Bottu, Trnava · **57**

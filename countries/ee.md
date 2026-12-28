@@ -1,11 +1,24 @@
 # Estonia – Észtország
 
-1,054 open jobs · 356 companies · Haszno Score 56/100 · 🆕 40 new in 24 h
+1,067 open jobs · 358 companies · Haszno Score 56/100 · 🆕 53 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (53)
 
+- [E-teenuste ja infosüsteemide spetsialist](https://haszno.com/hu/allasok/kulso/758110) – Saaremaa Vallavalitsus – Estonia · **56** · 🆕
+- [IT-tehnik](https://haszno.com/hu/allasok/kulso/758109) – Saaremaa Vallavalitsus – Estonia · **56** · 🆕
+- [Tegevusterapeut](https://haszno.com/hu/allasok/kulso/758108) – Narva Haigla SA\* – Narva · **72** · 🆕
+- [Kardioloog](https://haszno.com/hu/allasok/kulso/758107) – Narva Haigla SA\* – Narva · **72** · 🆕
+- [Sisehaiguste arst](https://haszno.com/hu/allasok/kulso/758106) – Narva Haigla SA\* – Narva · **72** · 🆕
+- [EMO arst](https://haszno.com/hu/allasok/kulso/758105) – Narva Haigla SA\* – Narva · **72** · 🆕
+- [Günekoloog](https://haszno.com/hu/allasok/kulso/758104) – Narva Haigla SA\* – Narva · **72** · 🆕
+- [Arst sisekliinikusse](https://haszno.com/hu/allasok/kulso/758103) – Narva Haigla SA\* – Narva · **72** · 🆕
+- [Tallinna Tõnismäe Reaalkooli füüsikaõpetaja 0,3 ametikohta](https://haszno.com/hu/allasok/kulso/758102) – Tallinna Tõnismäe Reaalkool – Estonia · **54** · 🆕
+- [Tallinna Tõnismäe Reaalkooli ajalooõpetaja 0,2 ametikohta](https://haszno.com/hu/allasok/kulso/758101) – Tallinna Tõnismäe Reaalkool – Estonia · **54** · 🆕
+- [Head of Product Marketing &amp; Digital Growth](https://haszno.com/hu/allasok/kulso/758100) – Inbank – Estonia · remote · **70** · 🆕
+- [Abiõpetaja](https://haszno.com/hu/allasok/kulso/758099) – Tallinna Kadaka Lasteaed – Estonia · **51** · 🆕
+- [Tartu müügitiimi juht](https://haszno.com/hu/allasok/kulso/758098) – CV-Online värbamisteenused – Vahi alevik · remote · **64** · 🆕
 - [Platvormiinsener](https://haszno.com/hu/allasok/kulso/755437) – Kaitseressursside Amet – Estonia · **56** · 🆕
 - [Busside ja väikebusside valdkonnajuht](https://haszno.com/hu/allasok/kulso/755436) – KB AUTO EESTI OÜ – Estonia · **51** · 🆕
 - [Dokumendihaldur](https://haszno.com/hu/allasok/kulso/755435) – Kaitseressursside Amet – Estonia · **56** · 🆕
@@ -33,19 +46,7 @@
 - [Group Head of Compliance](https://haszno.com/hu/allasok/kulso/753881) – ESTO AS – Estonia · remote · **70** · 🆕
 - [Senior Security Architect](https://haszno.com/hu/allasok/kulso/753880) – Bigbank AS – Estonia · **64** · 🆕
 - [Group CFO (Askend)](https://haszno.com/hu/allasok/kulso/753879) – Fontes PMP – Estonia · **56** · 🆕
-- [Elektriehituse ärijuht (Viru Energo)](https://haszno.com/hu/allasok/kulso/753878) – Fontes PMP – Estonia · **56** · 🆕
-- [Chief Information Security Officer](https://haszno.com/hu/allasok/kulso/753877) – ESTO AS – Estonia · remote · **70** · 🆕
-- [Kriisivalmiduse osakonna nõunik](https://haszno.com/hu/allasok/kulso/753876) – Siseturvalisuse karjäärikeskus – Estonia · **56** · 🆕
-- [Kriisivalmiduse ekspert](https://haszno.com/hu/allasok/kulso/753875) – Eesti Pank – Estonia · **62** · 🆕
-- [Diviisi Kulujuht](https://haszno.com/hu/allasok/kulso/752453) – Kaitseressursside Amet – Estonia · **56** · 🆕
-- [Staabiallohvitser](https://haszno.com/hu/allasok/kulso/752452) – Kaitseressursside Amet – Estonia · **56** · 🆕
-- [Staabiohvitser](https://haszno.com/hu/allasok/kulso/752451) – Kaitseressursside Amet – Estonia · **56** · 🆕
-- [Hooldustehnik](https://haszno.com/hu/allasok/kulso/752450) – Ensto Estonia AS – Estonia · **67** · 🆕
-- [Kaupluse töötaja Stroomi Maximas (Tuulemaa 20)](https://haszno.com/hu/allasok/kulso/752449) – MAXIMA Eesti OÜ – Estonia · **56** · 🆕
-- [Õendusjuht hospiitsosakonda](https://haszno.com/hu/allasok/kulso/752448) – Põhja-Eesti Regionaalhaigla SA – Tallinn · **72** · 🆕
-- [Arst taastusravi keskusesse](https://haszno.com/hu/allasok/kulso/752447) – Põhja-Eesti Regionaalhaigla SA – Tallinn · **72** · 🆕
-- [Personalipartner - tule ja aita ehitada tugevat meeskonda Arensis!](https://haszno.com/hu/allasok/kulso/752446) – Brandem Baltic OÜ – Tartu vald · **62** · 🆕
-- [QRFi sõdur](https://haszno.com/hu/allasok/kulso/750340) – Kaitseressursside Amet – Estonia · **56** · 🆕
+- … 13 more, marked 🆕 in the company list (all parts)
 
 ## 1OFFICE OÜ (1)
 
@@ -385,10 +386,11 @@ Haszno Score: **46**/100
 
 - [Travel Consultant](https://haszno.com/hu/allasok/kulso/611242) – Estonia · **46**
 
-## CV-Online värbamisteenused (11)
+## CV-Online värbamisteenused (12)
 
-Haszno Score: **57**/100
+Haszno Score: **58**/100
 
+- [Tartu müügitiimi juht](https://haszno.com/hu/allasok/kulso/758098) – Vahi alevik · remote · **64** · 🆕
 - [Master Data Specialist &amp; Business Insights Analyst (Yourzip Estonia)](https://haszno.com/hu/allasok/kulso/753891) – Lubja küla · **64** · 🆕
 - [Büroojuht](https://haszno.com/hu/allasok/kulso/753883) – Estonia · **56** · 🆕
 - [Müügiesindaja](https://haszno.com/hu/allasok/kulso/613468) – Estonia · remote · **62**
@@ -845,10 +847,11 @@ Haszno Score: **46**/100
 
 - [Töödejuhataja elektrikilpide tootmine](https://haszno.com/hu/allasok/kulso/591975) – Estonia · **46**
 
-## Inbank (2)
+## Inbank (3)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
+- [Head of Product Marketing &amp; Digital Growth](https://haszno.com/hu/allasok/kulso/758100) – Estonia · remote · **70** · 🆕
 - [Product &amp; Tech Operations Manager](https://haszno.com/hu/allasok/kulso/590368) – Estonia · remote · **68**
 - [Senior Product Manager - Payments](https://haszno.com/hu/allasok/kulso/590341) – Estonia · remote · **68**
 
@@ -1437,12 +1440,18 @@ Haszno Score: **46**/100
 
 - [Matemaatikaõpetaja](https://haszno.com/hu/allasok/kulso/591977) – Estonia · **46**
 
-## Narva Haigla SA\* (2)
+## Narva Haigla SA\* (8)
 
-Haszno Score: **68**/100
+Haszno Score: **72**/100
 
-- [Tervisejuht](https://haszno.com/hu/allasok/kulso/591671) – Narva · **68**
-- [Anestesioloog](https://haszno.com/hu/allasok/kulso/590320) – Narva · **68**
+- [Tegevusterapeut](https://haszno.com/hu/allasok/kulso/758108) – Narva · **72** · 🆕
+- [Kardioloog](https://haszno.com/hu/allasok/kulso/758107) – Narva · **72** · 🆕
+- [Sisehaiguste arst](https://haszno.com/hu/allasok/kulso/758106) – Narva · **72** · 🆕
+- [EMO arst](https://haszno.com/hu/allasok/kulso/758105) – Narva · **72** · 🆕
+- [Günekoloog](https://haszno.com/hu/allasok/kulso/758104) – Narva · **72** · 🆕
+- [Arst sisekliinikusse](https://haszno.com/hu/allasok/kulso/758103) – Narva · **72** · 🆕
+- [Tervisejuht](https://haszno.com/hu/allasok/kulso/591671) – Narva · **70**
+- [Anestesioloog](https://haszno.com/hu/allasok/kulso/590320) – Narva · **70**
 
 ## NATO Küberkaitsekoostöö Keskus (1)
 
@@ -1884,13 +1893,15 @@ Haszno Score: **65**/100
 - [Puhastusteenindaja (0,5)](https://haszno.com/hu/allasok/kulso/592132) – Viljandimaa · **65**
 - [Sotsiaaltöötaja (HRK)](https://haszno.com/hu/allasok/kulso/592131) – Viljandimaa · **70**
 
-## Saaremaa Vallavalitsus (3)
+## Saaremaa Vallavalitsus (5)
 
-Haszno Score: **52**/100
+Haszno Score: **55**/100
 
-- [Vallaarhitekt](https://haszno.com/hu/allasok/kulso/743132) – Estonia · **54**
-- [Planeeringuspetsialist](https://haszno.com/hu/allasok/kulso/592371) – Estonia · **49**
-- [Piirkonnahaldur (Kihelkonna ja Lümanda piirkond)](https://haszno.com/hu/allasok/kulso/590437) – Estonia · **52**
+- [E-teenuste ja infosüsteemide spetsialist](https://haszno.com/hu/allasok/kulso/758110) – Estonia · **56** · 🆕
+- [IT-tehnik](https://haszno.com/hu/allasok/kulso/758109) – Estonia · **56** · 🆕
+- [Vallaarhitekt](https://haszno.com/hu/allasok/kulso/743132) – Estonia · **56**
+- [Planeeringuspetsialist](https://haszno.com/hu/allasok/kulso/592371) – Estonia · **51**
+- [Piirkonnahaldur (Kihelkonna ja Lümanda piirkond)](https://haszno.com/hu/allasok/kulso/590437) – Estonia · **54**
 
 ## Saku Gümnaasium (1)
 
@@ -2295,6 +2306,12 @@ Haszno Score: **46**/100
 
 - [Tallinna Järveotsa Lasteaia asendusabiõpetaja](https://haszno.com/hu/allasok/kulso/611264) – Estonia · **46**
 
+## Tallinna Kadaka Lasteaed (1)
+
+Haszno Score: **51**/100
+
+- [Abiõpetaja](https://haszno.com/hu/allasok/kulso/758099) – Estonia · **51** · 🆕
+
 ## Tallinna Kelmiküla Lasteaed (1)
 
 Haszno Score: **51**/100
@@ -2651,6 +2668,13 @@ Haszno Score: **49**/100
 - [Kutseõpetaja (sõidukitehnoloogia, keretööd)](https://haszno.com/hu/allasok/kulso/612046) – Estonia · **49**
 - [Kutseõpetaja (CNC-metallitöötlus)](https://haszno.com/hu/allasok/kulso/612043) – Estonia · **49**
 - [Eesti keele (teise keelena) õpetaja](https://haszno.com/hu/allasok/kulso/592525) – Estonia · **49**
+
+## Tallinna Tõnismäe Reaalkool (2)
+
+Haszno Score: **54**/100
+
+- [Tallinna Tõnismäe Reaalkooli füüsikaõpetaja 0,3 ametikohta](https://haszno.com/hu/allasok/kulso/758102) – Estonia · **54** · 🆕
+- [Tallinna Tõnismäe Reaalkooli ajalooõpetaja 0,2 ametikohta](https://haszno.com/hu/allasok/kulso/758101) – Estonia · **54** · 🆕
 
 ## Tallinna Tõnismäe Riigigümnaasium (1)
 

@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,653 open jobs
+1,655 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2074,8 +2074,9 @@
 
 - [Pokladník-pokladníčka 081 Papradno 1096](https://haszno.com/hu/allasok/kulso/566445) – COOP Jednota – Papradno · **64**
 
-## Partizánske (13)
+## Partizánske (14)
 
+- [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/758084) – Unilabs Slovensko, s. r. o. – Partizánske · **78** · 🆕
 - [PLC programátor/programátorka](https://haszno.com/hu/allasok/kulso/756904) – VIPO a. s. – Partizánske · **74** · 🆕
 - [Projektový manážér/manažérka](https://haszno.com/hu/allasok/kulso/756903) – VIPO a. s. – Partizánske · **72** · 🆕
 - [Strojný konštruktér/konštruktérka](https://haszno.com/hu/allasok/kulso/756902) – VIPO a. s. – Partizánske · **72** · 🆕
@@ -2749,8 +2750,9 @@
 
 - [Strojný zámočník](https://haszno.com/hu/allasok/kulso/582072) – Strojárne Švábovce s.r.o. – Švábovce · **74**
 
-## Svätý Jur (8)
+## Svätý Jur (9)
 
+- [Hľadáme posilu do tímu Terno v Svätom Jure! Expedient veľkoobchodného predaja (M/Ž)–skrátený úväzok](https://haszno.com/hu/allasok/kulso/758092) – TERNO real estate s.r.o. – Svätý Jur · **86** · 🆕
 - [PLC Programátor/Programátorka](https://haszno.com/hu/allasok/kulso/548778) – Martinrea Slovakia Fluid Systems s.r.o. – Priemyselná 1, Svätý Jur · **80**
 - [Контролер / Інспектор відділу технічного контролю якості](https://haszno.com/hu/allasok/kulso/567110) – OZZYLOGIK, s.r.o. – Svätý Jur · **84**
 - [Someliér/predajca](https://haszno.com/hu/allasok/kulso/566255) – ZAR, a.s. – Svätý Jur · **84**
@@ -3002,12 +3004,12 @@
 
 ## Tvrdošín (6)
 
+- [Pracovník prevádzky (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/758089) – Kaufland Slovenská republika v.o.s. – Tvrdošín · **78** · 🆕
+- [Vedúci oddelenia (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/758088) – Kaufland Slovenská republika v.o.s. – Tvrdošín · **78** · 🆕
 - [Kurier](https://haszno.com/hu/allasok/kulso/683030) – P.O.SERVICE,s.r.o. – Tvrdošín · **73**
 - [Konštruktér / ka](https://haszno.com/hu/allasok/kulso/554504) – HYDAC Electronic, s.r.o. – Krásna Hôrka 290, Tvrdošín · **79**
 - [Vedúci skupiny tovaru (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/544844) – Kaufland Slovenská republika v.o.s. – Tvrdošín · **76**
 - [Výroba, ktorá sa oplatí! Mzda 1 350 € + dochádzkový bonus 100 € + 13. plat!](https://haszno.com/hu/allasok/kulso/576777) – TRANSFER \| Personálna agentúra – Tvrdošín · **69**
-- [Pracovník prevádzky (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/545620) – Kaufland Slovenská republika v.o.s. – Tvrdošín · **69**
-- [Vedúci oddelenia (m/ž) - obchodný dom v Tvrdošíne](https://haszno.com/hu/allasok/kulso/545619) – Kaufland Slovenská republika v.o.s. – Tvrdošín · **69**
 
 ## Tvrdošovce (2)
 

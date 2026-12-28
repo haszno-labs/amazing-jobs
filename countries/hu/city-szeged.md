@@ -1,14 +1,13 @@
 # Szeged · Hungary – Magyarország
 
-51 open jobs · 43 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+51 open jobs · 43 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/750293) – Tanci Szolgáltató és Kereskedelmi Kft. – Szeged · **81** · 🆕
 - [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Tanci Szolgáltató és Kereskedelmi Kft. – Szeged · **81** · 🆕
-- [Büfé eladó](https://haszno.com/hu/allasok/kulso/740987) – Helo Kft. – Szeged · **78** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -94,7 +93,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Büfé eladó](https://haszno.com/hu/allasok/kulso/740987) – Szeged · **78** · 🆕
+- [Büfé eladó](https://haszno.com/hu/allasok/kulso/740987) – Szeged · **78**
 
 ## Home And People Kft. (1)
 

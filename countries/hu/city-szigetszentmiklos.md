@@ -1,12 +1,8 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-22 open jobs · 15 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+22 open jobs · 15 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Senior Production Planner](https://haszno.com/hu/allasok/kulso/741122) – Filtrona Filters Kft. – Szigetszentmiklós · **83** · 🆕
 
 ## Backaldrin Hungaria Kft. (1)
 
@@ -37,7 +33,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **82**/100
 
-- [Senior Production Planner](https://haszno.com/hu/allasok/kulso/741122) – Szigetszentmiklós · **83** · 🆕
+- [Senior Production Planner](https://haszno.com/hu/allasok/kulso/741122) – Szigetszentmiklós · **83**
 - [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **81**
 
 ## Huniroyal Kft. (1)

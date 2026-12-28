@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-240 open jobs · 167 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+240 open jobs · 167 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/749103) – DXC Technology – Budapest · **82** · 🆕
 - [Quantitative Researcher](https://haszno.com/hu/allasok/kulso/750151) – Msci Kft. – Hungary · **77** · 🆕
@@ -12,7 +12,6 @@
 - [Műszaki rajzoló — Békéscsaba](https://haszno.com/hu/allasok/kulso/750259) – Mlr Studio Tervezo és Lebonyolito Kft. – Békéscsaba · **81** · 🆕
 - [Linux Engineer](https://haszno.com/hu/allasok/kulso/750300) – Ipackchem Kft. – Hungary · **75** · 🆕
 - [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Sanofi – Miskolc · **80** · 🆕
-- [Alkalmazástechnikus](https://haszno.com/hu/allasok/kulso/741123) – Carsystem Hungaria Kft. – Hungary · **70** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -136,7 +135,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **70**/100
 
-- [Alkalmazástechnikus](https://haszno.com/hu/allasok/kulso/741123) – Hungary · **70** · 🆕
+- [Alkalmazástechnikus](https://haszno.com/hu/allasok/kulso/741123) – Hungary · **70**
 
 ## CATL Debrecen (1)
 
@@ -259,9 +258,9 @@ Haszno Score: **73**/100
 
 ## Eve Power Hungary Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Létesítményüzemeltetési technikus](https://haszno.com/hu/allasok/kulso/442333) – Debrecen · **81**
+- [Létesítményüzemeltetési technikus](https://haszno.com/hu/allasok/kulso/442333) – Debrecen · **78**
 
 ## Everbridge (1)
 
@@ -936,9 +935,9 @@ Haszno Score: **73**/100
 
 ## thyssenkrupp (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Szenzorfejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479456) – Hungary · **67**
+- [Szenzorfejlesztő mérnök](https://haszno.com/hu/allasok/kulso/479456) – Hungary · **62**
 
 ## Tipographic Kft. (1)
 
@@ -974,9 +973,9 @@ Haszno Score: **67**/100
 
 ## Trimetrik Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Projektmérnök](https://haszno.com/hu/allasok/kulso/442307) – Székesfehérvár · **81**
+- [Projektmérnök](https://haszno.com/hu/allasok/kulso/442307) – Székesfehérvár · **78**
 
 ## Turbine (1)
 

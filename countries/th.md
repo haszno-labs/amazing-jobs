@@ -16,9 +16,9 @@ Haszno Score: **75**/100
 
 ## Cartrack (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Sales Executive (WFH - Ubon Ratchathani)](https://haszno.com/hu/allasok/kulso/593032) – Thailand · **68**
+- [Sales Executive (WFH - Ubon Ratchathani)](https://haszno.com/hu/allasok/kulso/593032) – Thailand · **66**
 - [Sales Team Leader (WFH - Northern Region)](https://haszno.com/hu/allasok/kulso/582806) – Thailand · **66**
 
 ## Cloudbeds (3)

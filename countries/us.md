@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 383 new in 24 h
+9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 371 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](us-2.md) · [3](us-3.md) · [4](us-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (383)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (371)
 
 - [Technical Sales Engineer](https://haszno.com/hu/allasok/kulso/757658) – RFOptix – United States · **70** · 🆕
 - [Digital Growth &amp; Advertising Consultant – Work From Home](https://haszno.com/hu/allasok/kulso/757661) – M I Enterprise – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/757737) – Mutual Of Omaha – United States · **75** · 🆕
 - [Director - Solution Train Engineer](https://haszno.com/hu/allasok/kulso/757738) – Mutual Of Omaha – United States · **75** · 🆕
 - [Manager FDS Development](https://haszno.com/hu/allasok/kulso/757739) – Mutual Of Omaha – United States · **75** · 🆕
-- … 343 more, marked 🆕 in the company list (all parts)
+- … 331 more, marked 🆕 in the company list (all parts)
 
 ## \#twiceasnice Recruiting (1)
 
@@ -2123,8 +2123,8 @@ Haszno Score: **66**/100
 
 Haszno Score: **77**/100
 
-- [Autonomous Systems Security Engineer](https://haszno.com/hu/allasok/kulso/742015) – United States · remote · **76** · 🆕
-- [Capacity Deployment Lead - Data Center Operations](https://haszno.com/hu/allasok/kulso/742010) – United States · remote · **78** · 🆕
+- [Autonomous Systems Security Engineer](https://haszno.com/hu/allasok/kulso/742015) – United States · remote · **76**
+- [Capacity Deployment Lead - Data Center Operations](https://haszno.com/hu/allasok/kulso/742010) – United States · remote · **78**
 
 ## Anton COOP Association (1)
 
@@ -8409,7 +8409,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Customer Solutions Director](https://haszno.com/hu/allasok/kulso/742013) – United States · remote · **76** · 🆕
+- [Customer Solutions Director](https://haszno.com/hu/allasok/kulso/742013) – United States · remote · **76**
 
 ## CloudBolt Software (1)
 

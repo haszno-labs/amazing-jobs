@@ -4975,6 +4975,12 @@ Haszno Score: **63**/100
 
 - [Skladník/ skladníčka - Expedient/Expedientka](https://haszno.com/hu/allasok/kulso/582501) – Dubnica nad Váhom · **63**
 
+## ČOVDESIGN, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Projektant – pozemné alebo vodohospodárske stavby](https://haszno.com/hu/allasok/kulso/758095) – Strojnícka, Bratislava · **79** · 🆕
+
 ## Covestro (4)
 
 Haszno Score: **73**/100
@@ -6093,6 +6099,12 @@ Haszno Score: **72**/100
 
 - [Pizzér(ka) a kuchár(ka)burgrista](https://haszno.com/hu/allasok/kulso/574715) – Puškinova 2569/1, Topoľčany · **72**
 
+## Diamond Medical, s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Asistent/ka ekonomiky a prevádzky zdravotníckych zariadení](https://haszno.com/hu/allasok/kulso/758091) – Nové Zámky · **79** · 🆕
+
 ## Diebold Nixdorf (1)
 
 Haszno Score: **66**/100
@@ -7038,6 +7050,12 @@ Haszno Score: **75**/100
 - [IT administrátor/ka (siete, servery, M365, automatizácia s AI)](https://haszno.com/hu/allasok/kulso/592652) – Nitra · **73**
 - [E-shop administrátor/ka](https://haszno.com/hu/allasok/kulso/575151) – Priemyselná 11, Nitra · **77**
 
+## EL PATRON, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Kaderník/Kaderníčka](https://haszno.com/hu/allasok/kulso/758093) – Žilina · **71** · 🆕
+
 ## EL-STRA s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -7293,16 +7311,3 @@ Haszno Score: **75**/100
 - [Predajca (m/ž) - voda, kúrenie, plyn - Empiria Express Banská Bystrica - jedna zmena](https://haszno.com/hu/allasok/kulso/633606) – Banská Bystrica · **76**
 - [Predajca (m/ž) - voda, kúrenie, plyn - Empiria Express Žilina - jedna zmena](https://haszno.com/hu/allasok/kulso/557519) – M. R. Štefánika, Žilina · **74**
 - [Skladník s VZV, práca na zakladači - Piešťany - jedna zmena](https://haszno.com/hu/allasok/kulso/546920) – Priemyselná 12, Piešťany · **74**
-
-## EMRAMA s.r.o. (2)
-
-Haszno Score: **81**/100
-
-- [Pracovník e-shopu](https://haszno.com/hu/allasok/kulso/608792) – Zvolen-Pod Harajchom · **80**
-- [Farmaceut](https://haszno.com/hu/allasok/kulso/565549) – Hronská 2, Zvolen-Pod Harajchom · **82**
-
-## EMS Fitness s.r.o. (1)
-
-Haszno Score: **65**/100
-
-- [Fitness trénerka/ tréner EMS štúdia](https://haszno.com/hu/allasok/kulso/596028) – Bratislava · **65**

@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 383 new in 24 h
+9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 371 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](us.md) · [2](us-2.md) · **3** · [4](us-4.md)
-
-## Mallory Crow Farms (1)
-
-Haszno Score: **69**/100
-
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/700034) – Dexter, MO · **69**
 
 ## Malta Land and Livestock, LLC (1)
 
@@ -3362,7 +3356,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Commercial Insurance Product Specialist- Remote](https://haszno.com/hu/allasok/kulso/742923) – United States · **70** · 🆕
+- [Commercial Insurance Product Specialist- Remote](https://haszno.com/hu/allasok/kulso/742923) – United States · **70**
 
 ## Niki Datri Enterprises, Inc. (1)
 
@@ -4837,11 +4831,11 @@ Haszno Score: **74**/100
 
 ## Panopto (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior Integrated Campaign Manager, Corporate](https://haszno.com/hu/allasok/kulso/647399) – United States · remote · **81**
-- [Event Marketing Manager, Americas](https://haszno.com/hu/allasok/kulso/637530) – United States · remote · **76**
-- [Senior Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/637527) – United States · remote · **74**
+- [Senior Integrated Campaign Manager, Corporate](https://haszno.com/hu/allasok/kulso/647399) – United States · remote · **79**
+- [Event Marketing Manager, Americas](https://haszno.com/hu/allasok/kulso/637530) – United States · remote · **74**
+- [Senior Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/637527) – United States · remote · **72**
 
 ## PANTALEONS FARM INC (1)
 
@@ -6348,10 +6342,10 @@ Haszno Score: **65**/100
 
 ## Prima Chefs Inc (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Front-End Software Engineer &amp; UI/UX Designer (Mobile &amp; Web)](https://haszno.com/hu/allasok/kulso/602819) – United States · **76**
-- [Back-End Software and Database Engineer](https://haszno.com/hu/allasok/kulso/593040) – United States · **76**
+- [Back-End Software and Database Engineer](https://haszno.com/hu/allasok/kulso/593040) – United States · **74**
 
 ## Prime Harvesting, LLC (2)
 
@@ -12232,3 +12226,9 @@ Haszno Score: **67**/100
 Haszno Score: **69**/100
 
 - [Farmworkers and Laborers, Crop, Nursery, and Greenhouse](https://haszno.com/hu/allasok/kulso/701123) – Orlinda, TN · **69**
+
+## Steve Hess Farm Partnership (1)
+
+Haszno Score: **66**/100
+
+- [Farm Worker](https://haszno.com/hu/allasok/kulso/704288) – Wynne, AR · **66**

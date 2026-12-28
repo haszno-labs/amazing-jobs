@@ -1,18 +1,16 @@
 # Singapore – Szingapúr
 
-82 open jobs · 55 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+82 open jobs · 55 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [AI Engineer - All Levels](https://haszno.com/hu/allasok/kulso/757868) – capco – Singapore · **70** · 🆕
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/754782) – Zurich Insurance – Singapore · **72** · 🆕
 - [ASEAN Partnerships Manager](https://haszno.com/hu/allasok/kulso/756636) – Temporal Technologies – Singapore · remote · **82** · 🆕
-- [Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start](https://haszno.com/hu/allasok/kulso/750149) – ByteDance – Singapore · **68** · 🆕
 - [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://haszno.com/hu/allasok/kulso/751214) – Semgrep – Singapore · remote · **75** · 🆕
 - [AI Centre of Excellence, Full-Stack Engineer (Generative AI)](https://haszno.com/hu/allasok/kulso/744251) – KPMG Singapore – Singapore · **65** · 🆕
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/739207) – SHIELD – Singapore · **65** · 🆕
 
 ## ABeam Consulting (1)
 
@@ -42,7 +40,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **66**/100
 
-- [Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start](https://haszno.com/hu/allasok/kulso/750149) – Singapore · **68** · 🆕
+- [Machine Learning Engineer Graduate (Global E-Commerce, Risk Control) - 2027 Start](https://haszno.com/hu/allasok/kulso/750149) – Singapore · **68**
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/624280) – Singapore · **63**
 
 ## capco (1)
@@ -301,7 +299,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **65**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/739207) – Singapore · **65** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/739207) – Singapore · **65**
 
 ## StackAdapt (1)
 

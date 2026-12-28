@@ -701,6 +701,12 @@ Haszno Score: **54**/100
 
 - [Servisný technik](https://haszno.com/hu/allasok/kulso/592682) – Slovakia · **54**
 
+## Júlia Mikolášová (1)
+
+Haszno Score: **62**/100
+
+- [Práca na doma cez sociálne siete aj pre mamičky na materskej, popri práci](https://haszno.com/hu/allasok/kulso/758097) – Slovakia · remote · **62** · 🆕
+
 ## Kinstellar (2)
 
 Haszno Score: **66**/100

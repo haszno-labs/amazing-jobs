@@ -1,16 +1,20 @@
 # Czechia – Csehország
 
-7,624 open jobs · 4,451 companies · Haszno Score 68/100 · 🆕 7 new in 24 h
+7,628 open jobs · 4,454 companies · Haszno Score 68/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Office Account Manager](https://haszno.com/hu/allasok/kulso/758072) – Futuro Invest – Praha · **59** · 🆕
+- [💬 Head of Security \| Hands-on Security Lead - Dotykačka](https://haszno.com/hu/allasok/kulso/758073) – Dotykačka ČR s.r.o. – Praha · **77** · 🆕
 - [Technical Support Engineer \| Pomoz nám měnit budoucnost zemědělství!](https://haszno.com/hu/allasok/kulso/755397) – ULLMANNA – Brno · **69** · 🆕
 - [Senior Fullstack Developer PHP Symfony &amp; Vue 3 (Full-Remote, Hradec Králové výhodou)](https://haszno.com/hu/allasok/kulso/755396) – recruitis.io s.r.o. – Hradec Králové · **77** · 🆕
 - [Administrátor/ka obsahu na portálu pro dospělé](https://haszno.com/hu/allasok/kulso/753828) – Scrumworks, s.r.o. – Czechia · remote · **77** · 🆕
+- [Práca na doma cez sociálne siete aj pre mamičky na materskej, popri práci](https://haszno.com/hu/allasok/kulso/758076) – Júlia Mikolášová – Czechia · remote · **62** · 🆕
+- [HR Specialist](https://haszno.com/hu/allasok/kulso/758075) – PŘEDVÝBĚR.CZ a.s. – Praha · **84** · 🆕
 - [Strojní montér/ka️ \| 1 směna \| nábor. příspěvek 40 000 Kč](https://haszno.com/hu/allasok/kulso/753836) – HOFMANN WIZARD s.r.o. – Hulín, Okres Kroměříž · **84** · 🆕
 - [️ Obsluha kotelny (M/Ž)️ - 13. mzda, až 45 000](https://haszno.com/hu/allasok/kulso/753835) – HOFMANN WIZARD s.r.o. – Brno · **86** · 🆕
 - [CNC operátor (M/Ž) - 2 směny, volné víkendy!!!](https://haszno.com/hu/allasok/kulso/753834) – HOFMANN WIZARD s.r.o. – Velké Meziříčí · **76** · 🆕
@@ -355,9 +359,9 @@ Haszno Score: **67**/100
 
 ## ACOMWARE s.r.o. (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [PPC Specialist\: Milionové rozpočty, pestré značky a vlastní AI tools](https://haszno.com/hu/allasok/kulso/586407) – Praha · **82**
+- [PPC Specialist\: Milionové rozpočty, pestré značky a vlastní AI tools](https://haszno.com/hu/allasok/kulso/586407) – Praha · **80**
 - [🚀 Social Ads Specialist \| Spravuj kampaně pro velké hráče](https://haszno.com/hu/allasok/kulso/579994) – Praha · **80**
 - [Marketing Consultant \| Full-funnel strategie a rozvoj lídrů trhu](https://haszno.com/hu/allasok/kulso/543796) – Praha · **77**
 - [Konzultant pro CDP Bloomreach\: ovládni marketingovou „formuli 1“](https://haszno.com/hu/allasok/kulso/542146) – Praha · **80**
@@ -6328,6 +6332,12 @@ Haszno Score: **67**/100
 
 - [Karosář/ka](https://haszno.com/hu/allasok/kulso/562236) – Pardubice · **67**
 
+## Dotykačka ČR s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [💬 Head of Security \| Hands-on Security Lead - Dotykačka](https://haszno.com/hu/allasok/kulso/758073) – Praha · **77** · 🆕
+
 ## DP Polívka s.r.o. (1)
 
 Haszno Score: **70**/100
@@ -8623,6 +8633,12 @@ Haszno Score: **80**/100
 - [Dělník v polymerové výrobě](https://haszno.com/hu/allasok/kulso/559133) – Plzeň · **82**
 - [Technik vstupní / výstupní kontroly](https://haszno.com/hu/allasok/kulso/559132) – Plzeň · **82**
 
+## Futuro Invest (1)
+
+Haszno Score: **59**/100
+
+- [Office Account Manager](https://haszno.com/hu/allasok/kulso/758072) – Praha · **59** · 🆕
+
 ## G-HELP z.ú. (1)
 
 Haszno Score: **55**/100
@@ -10619,30 +10635,3 @@ Haszno Score: **64**/100
 Haszno Score: **66**/100
 
 - [Řidič kamionu MKD (M/Ž)](https://haszno.com/hu/allasok/kulso/561850) – Czechia · **66**
-
-## IDC CEMA s.r.o. (1)
-
-Haszno Score: **60**/100
-
-- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563448) – Praha · **60**
-
-## IDEAL UK, družstvo (4)
-
-Haszno Score: **50**/100
-
-- [úklidové a pomocné práce](https://haszno.com/hu/allasok/kulso/615306) – Czechia · **51**
-- [úklidové pomocnice](https://haszno.com/hu/allasok/kulso/562711) – Czechia · **51**
-- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/562079) – Czechia · **46**
-- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/560499) – Czechia · **51**
-
-## IDIGO s.r.o. (1)
-
-Haszno Score: **63**/100
-
-- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563352) – Praha · **63**
-
-## IDOP + MIDOM s.r.o. (1)
-
-Haszno Score: **74**/100
-
-- [B2B obchodník pro Serviqo – software pro servisní firmy a vývoj na míru](https://haszno.com/hu/allasok/kulso/544139) – Praha · **74**

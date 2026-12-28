@@ -1,12 +1,8 @@
 # Kiskunfélegyháza · Hungary – Magyarország
 
-15 open jobs · 10 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+15 open jobs · 10 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/741086) – Ibv Hungaria Kft. – Kiskunfélegyháza · **78** · 🆕
 
 ## Felegyhazi Pekseg Kft. (1)
 
@@ -24,7 +20,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/741086) – Kiskunfélegyháza · **78** · 🆕
+- [Stratégiai beszerző](https://haszno.com/hu/allasok/kulso/741086) – Kiskunfélegyháza · **78**
 
 ## Lidl (5)
 

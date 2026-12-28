@@ -786,7 +786,7 @@ Haszno Score: **77**/100
 Haszno Score: **71**/100
 
 - [Amazon Connect Developer](https://haszno.com/hu/allasok/kulso/598437) – India · **72**
-- [Google Dialogflow Engineer](https://haszno.com/hu/allasok/kulso/593039) – India · **72**
+- [Google Dialogflow Engineer](https://haszno.com/hu/allasok/kulso/593039) – India · **70**
 - [Junior DevOps Engineer](https://haszno.com/hu/allasok/kulso/573387) – India · **70**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/569227) – India · **70**
 

@@ -1,11 +1,12 @@
 # Brazil – Brazília
 
-296 open jobs · 184 companies · Haszno Score 71/100 · 🆕 17 new in 24 h
+297 open jobs · 184 companies · Haszno Score 71/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Engenheiro de IA (Senior)](https://haszno.com/hu/allasok/kulso/758941) – EY – Blumenau, Santa Catarina, Brazil · **76** · 🆕
 - [Vistoriador de Prévia - Acompanhada](https://haszno.com/hu/allasok/kulso/757676) – PLANETUN TECNOLOGIA DA INFORMACAO – Brazil · **70** · 🆕
 - [Strategic Finance Manager (LATAM)](https://haszno.com/hu/allasok/kulso/757708) – Worldwide Clinical Trials – Brazil · **77** · 🆕
 - [Analista Blue Team](https://haszno.com/hu/allasok/kulso/752280) – \#VEMPRAIT4US – Brazil · **75** · 🆕
@@ -454,10 +455,11 @@ Haszno Score: **75**/100
 - [Lead DevOps Software Engineer](https://haszno.com/hu/allasok/kulso/675664) – Brazil · **77**
 - [Product DevOps Engineer (Azure, Terraform, AKS)](https://haszno.com/hu/allasok/kulso/657427) – Brazil · **72**
 
-## EY (1)
+## EY (2)
 
-Haszno Score: **69**/100
+Haszno Score: **73**/100
 
+- [Engenheiro de IA (Senior)](https://haszno.com/hu/allasok/kulso/758941) – Blumenau, Santa Catarina, Brazil · **76** · 🆕
 - [Pipeline - Engenheiro de IA](https://haszno.com/hu/allasok/kulso/567319) – Blumenau, Santa Catarina, Brazil · **69**
 
 ## Fatorial Investimentos AAI (1)

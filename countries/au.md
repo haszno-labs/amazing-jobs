@@ -226,10 +226,10 @@ Haszno Score: **70**/100
 
 ## IAG (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/688936) – Sydney, New South Wales, Australia · remote · **78**
-- [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – Brisbane, Queensland, Australia · remote · **78**
+- [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – Brisbane, Queensland, Australia · remote · **73**
 
 ## infisical (1)
 

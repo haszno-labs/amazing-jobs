@@ -1,11 +1,11 @@
 # Hungary – Magyarország
 
-4,477 open jobs · 1,814 companies · Haszno Score 77/100 · 🆕 126 new in 24 h
+4,478 open jobs · 1,815 companies · Haszno Score 77/100 · 🆕 111 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([1](hu/companies.md) · [2](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,512)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,515)
 
 ## By city – Települések szerint
 
@@ -14,10 +14,10 @@
 | [Budapest](hu/city-budapest.md) | 1,654 | 29 |
 | [Debrecen](hu/city-debrecen.md) | 109 |  |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 80 |  |
-| [Győr](hu/city-gyor.md) | 70 | 3 |
-| [Miskolc](hu/city-miskolc.md) | 70 | 4 |
+| [Győr](hu/city-gyor.md) | 70 | 2 |
+| [Miskolc](hu/city-miskolc.md) | 70 | 3 |
 | [Kecskemét](hu/city-kecskemet.md) | 52 | 2 |
-| [Szeged](hu/city-szeged.md) | 51 | 3 |
+| [Szeged](hu/city-szeged.md) | 51 | 2 |
 | [Budaörs](hu/city-budaors.md) | 50 | 1 |
 | [Pécs](hu/city-pecs.md) | 46 | 2 |
 | [Veszprém](hu/city-veszprem.md) | 44 | 2 |
@@ -28,51 +28,51 @@
 | [Vecsés](hu/city-vecses.md) | 26 |  |
 | [Szombathely](hu/city-szombathely.md) | 25 | 1 |
 | [Törökbálint](hu/city-torokbalint.md) | 23 |  |
-| [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 22 | 1 |
+| [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 22 |  |
 | [Tatabánya](hu/city-tatabanya.md) | 21 |  |
 | [Maklár](hu/city-maklar.md) | 20 |  |
 | [Békéscsaba](hu/city-bekescsaba.md) | 19 | 2 |
-| [Érd](hu/city-erd.md) | 18 | 3 |
+| [Érd](hu/city-erd.md) | 18 | 2 |
 | [Komárom](hu/city-komarom.md) | 17 |  |
 | [Szekszárd](hu/city-szekszard.md) | 17 |  |
 | [Üllő](hu/city-ullo.md) | 17 |  |
 | [Budapest XIII.](hu/city-budapest-xiii.md) | 16 |  |
 | [Kaposvár](hu/city-kaposvar.md) | 16 |  |
 | [Oroszlány](hu/city-oroszlany.md) | 16 |  |
-| [Kiskunfélegyháza](hu/city-kiskunfelegyhaza.md) | 15 | 1 |
+| [Kiskunfélegyháza](hu/city-kiskunfelegyhaza.md) | 15 |  |
 | [Vác](hu/city-vac.md) | 15 |  |
 | [Veresegyház](hu/city-veresegyhaz.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 979 | 36 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 829 | 33 |
+| [Other places – Többi település](hu/city-other.md) | 979 | 29 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 830 | 31 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 598 | 12 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 587 | 16 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 428 | 11 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 599 | 13 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 587 | 14 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 428 | 9 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 385 | 6 |
-| [IT](hu/sector-it.md) | 381 | 9 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 353 | 9 |
-| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 342 | 10 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 295 | 18 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 287 | 12 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 240 | 7 |
+| [IT](hu/sector-it.md) | 380 | 9 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 353 | 5 |
+| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 343 | 10 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 295 | 13 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 287 | 11 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 240 | 6 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 186 | 3 |
 | [Other – Egyéb](hu/sector-egyeb.md) | 171 | 5 |
 | [Marketing](hu/sector-marketing.md) | 169 | 2 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 169 | 7 |
-| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 153 |  |
+| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 154 | 1 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 91 | 4 |
 | [Legal – Jog](hu/sector-jog.md) | 63 | 1 |
 | [AI – MI](hu/sector-ai.md) | 52 |  |
-| [Cleaning – Takarítás](hu/sector-takaritas.md) | 50 | 4 |
+| [Cleaning – Takarítás](hu/sector-takaritas.md) | 50 | 3 |
 | [Translation – Fordítás](hu/sector-forditas.md) | 43 | 1 |
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 25 |  |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 7 | 1 |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (126)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (111)
 
 - [Infrastructure Security Engineer](https://haszno.com/hu/allasok/kulso/757455) – Elevenlabs – Hungary · remote · **82** · 🆕
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/757454) – Abacus Medicine Group – Budapest · **80** · 🆕
@@ -114,4 +114,4 @@
 - [Építéshelyi raktáros](https://haszno.com/hu/allasok/kulso/750214) – Tanci Szolgáltató és Kereskedelmi Kft. – Szeged · **81** · 🆕
 - [Szerelő](https://haszno.com/hu/allasok/kulso/750294) – Hydromax Hungaria Korlátolt Felelősségű Társaság – Makó · **78** · 🆕
 - [BIM/CAD Developer](https://haszno.com/hu/allasok/kulso/750153) – Innovative Software Solutions Kft. – Dunakeszi · **81** · 🆕
-- … 86 more, marked 🆕 in [the company list](hu/companies.md)
+- … 71 more, marked 🆕 in [the company list](hu/companies.md)

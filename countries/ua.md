@@ -78,9 +78,9 @@ Haszno Score: **76**/100
 
 ## Kyivstar (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Developer-Configurator (Ivanti)](https://haszno.com/hu/allasok/kulso/593034) – Ukraine · **65**
+- [Developer-Configurator (Ivanti)](https://haszno.com/hu/allasok/kulso/593034) – Ukraine · **63**
 
 ## Mindrift (2)
 

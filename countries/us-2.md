@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 383 new in 24 h
+9,513 open jobs · 6,657 companies · Haszno Score 72/100 · 🆕 371 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6492,7 +6492,7 @@ Haszno Score: **72**/100
 
 - [Senior Product Owner](https://haszno.com/hu/allasok/kulso/757693) – United States · **75** · 🆕
 - [Associate Director, Network Support](https://haszno.com/hu/allasok/kulso/742927) – United States · **75**
-- [UM Compliance Coordinator](https://haszno.com/hu/allasok/kulso/742921) – United States · **75** · 🆕
+- [UM Compliance Coordinator](https://haszno.com/hu/allasok/kulso/742921) – United States · **75**
 - [Lead AI Automation Engineer](https://haszno.com/hu/allasok/kulso/675756) – United States · **75**
 - [Pharmacy Contracting Professional 2](https://haszno.com/hu/allasok/kulso/675712) – United States · **75**
 - [Associate Director, Network Engineering](https://haszno.com/hu/allasok/kulso/675625) – United States · **75**
@@ -9712,7 +9712,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **76**/100
 
-- [Work-From-Home Life Insurance Agent \| Overland Park](https://haszno.com/hu/allasok/kulso/742925) – United States · **77** · 🆕
+- [Work-From-Home Life Insurance Agent \| Overland Park](https://haszno.com/hu/allasok/kulso/742925) – United States · **77**
 - [Work From Home Life Insurance Agent - Vancouver](https://haszno.com/hu/allasok/kulso/738487) – United States · **77**
 - [Work-From-Home Life Insurance Agent \| Providence](https://haszno.com/hu/allasok/kulso/738431) – United States · **77**
 - [Life Insurance Agent - Remote \| Montgomery](https://haszno.com/hu/allasok/kulso/738430) – United States · **77**
@@ -11682,7 +11682,7 @@ Haszno Score: **67**/100
 Haszno Score: **73**/100
 
 - [Regulatory Compliance Analyst Sr - E3](https://haszno.com/hu/allasok/kulso/747728) – United States · **75** · 🆕
-- [A/AI Machine Learning Engineering Sr](https://haszno.com/hu/allasok/kulso/742920) – United States · **75** · 🆕
+- [A/AI Machine Learning Engineering Sr](https://haszno.com/hu/allasok/kulso/742920) – United States · **75**
 - [Consultant Analyst Staff](https://haszno.com/hu/allasok/kulso/551640) – United States · **68**
 
 ## Lockley Brothers Farm (1)
@@ -12297,8 +12297,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/742014) – United States · remote · **76** · 🆕
-- [Senior Azure Platform / DevOps Engineer](https://haszno.com/hu/allasok/kulso/742009) – United States · remote · **74** · 🆕
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/742014) – United States · remote · **76**
+- [Senior Azure Platform / DevOps Engineer](https://haszno.com/hu/allasok/kulso/742009) – United States · remote · **74**
 
 ## Making Life Easier, LLC (1)
 
@@ -12338,3 +12338,9 @@ Haszno Score: **70**/100
 Haszno Score: **67**/100
 
 - [Farm/Irrigation/Livestock Worker](https://haszno.com/hu/allasok/kulso/698927) – Dillon, MT · **67**
+
+## Mallory Crow Farms (1)
+
+Haszno Score: **69**/100
+
+- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/700034) – Dexter, MO · **69**

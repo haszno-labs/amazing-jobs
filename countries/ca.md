@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-416 open jobs · 254 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
+416 open jobs · 254 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [Analyste principal(e) en cybersécurité \| Senior Cybersecurity Analyst](https://haszno.com/hu/allasok/kulso/757672) – Kinessor – Canada · **70** · 🆕
 - [Senior Manager, U.S. Tax](https://haszno.com/hu/allasok/kulso/757774) – Harris – Canada · **77** · 🆕
@@ -18,7 +18,6 @@
 - [Senior Security Engineer (Application Security)](https://haszno.com/hu/allasok/kulso/752269) – Guusto – Canada · **73** · 🆕
 - [Customer Support Representative (Pacific Time)](https://haszno.com/hu/allasok/kulso/752270) – Guusto – Canada · **73** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/752271) – Guusto – Canada · **73** · 🆕
-- [Senior AI Developer](https://haszno.com/hu/allasok/kulso/749081) – Seequent – Vancouver, British Columbia, Canada · **77** · 🆕
 - [Learning Designer](https://haszno.com/hu/allasok/kulso/752325) – Onlea – Canada · **70** · 🆕
 - [Global Head of Sales Engineering](https://haszno.com/hu/allasok/kulso/752327) – StorMagic – Canada · **75** · 🆕
 - [Senior Data Engineer, Embedded](https://haszno.com/hu/allasok/kulso/752333) – Shopify – Canada · **73** · 🆕
@@ -1319,7 +1318,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Senior AI Developer](https://haszno.com/hu/allasok/kulso/749081) – Vancouver, British Columbia, Canada · **77** · 🆕
+- [Senior AI Developer](https://haszno.com/hu/allasok/kulso/749081) – Vancouver, British Columbia, Canada · **77**
 
 ## Shopify (1)
 

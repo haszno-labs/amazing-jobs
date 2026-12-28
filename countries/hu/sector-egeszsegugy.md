@@ -1,8 +1,12 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-153 open jobs · 100 companies · Haszno Score 76/100
+154 open jobs · 101 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Clinical Trial Manager l or ll, Home based Hungary](https://haszno.com/hu/allasok/kulso/758897) – Syneos Health India Private Limited – Hungary · remote · **89** · 🆕
 
 ## "Napsugár" Család- és Gyermekjóléti Központ és Szolgálat Lenti (1)
 
@@ -561,6 +565,12 @@ Haszno Score: **72**/100
 Haszno Score: **75**/100
 
 - [Contractor- Global Study Coordinator (Hungarian&amp;French)](https://haszno.com/hu/allasok/kulso/442241) – Hungary · remote · **75**
+
+## Syneos Health India Private Limited (1)
+
+Haszno Score: **89**/100
+
+- [Clinical Trial Manager l or ll, Home based Hungary](https://haszno.com/hu/allasok/kulso/758897) – Hungary · remote · **89** · 🆕
 
 ## Szent Borbala Otthon Nonprofit Kozhasznu Kft. (1)
 

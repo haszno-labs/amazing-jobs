@@ -1,10 +1,37 @@
 # Czechia – Csehország
 
-7,624 open jobs · 4,451 companies · Haszno Score 68/100 · 🆕 7 new in 24 h
+7,628 open jobs · 4,454 companies · Haszno Score 68/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## IDC CEMA s.r.o. (1)
+
+Haszno Score: **60**/100
+
+- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563448) – Praha · **60**
+
+## IDEAL UK, družstvo (4)
+
+Haszno Score: **50**/100
+
+- [úklidové a pomocné práce](https://haszno.com/hu/allasok/kulso/615306) – Czechia · **51**
+- [úklidové pomocnice](https://haszno.com/hu/allasok/kulso/562711) – Czechia · **51**
+- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/562079) – Czechia · **46**
+- [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/560499) – Czechia · **51**
+
+## IDIGO s.r.o. (1)
+
+Haszno Score: **63**/100
+
+- [Vývojáři softwaru](https://haszno.com/hu/allasok/kulso/563352) – Praha · **63**
+
+## IDOP + MIDOM s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [B2B obchodník pro Serviqo – software pro servisní firmy a vývoj na míru](https://haszno.com/hu/allasok/kulso/544139) – Praha · **74**
 
 ## IDS - Inženýrské a dopravní stavby Olomouc a.s. (2)
 
@@ -1588,6 +1615,12 @@ Haszno Score: **73**/100
 Haszno Score: **64**/100
 
 - [Skladník](https://haszno.com/hu/allasok/kulso/561538) – Praha · **64**
+
+## Júlia Mikolášová (1)
+
+Haszno Score: **62**/100
+
+- [Práca na doma cez sociálne siete aj pre mamičky na materskej, popri práci](https://haszno.com/hu/allasok/kulso/758076) – Czechia · remote · **62** · 🆕
 
 ## Juniperus, s.r.o. (1)
 
@@ -9552,10 +9585,11 @@ Haszno Score: **67**/100
 
 - [Obsluha strojů na výrobu výrobků z cementu, kamene a ost. nerostů (m+ž)](https://haszno.com/hu/allasok/kulso/559079) – Sluštice · **67**
 
-## PŘEDVÝBĚR.CZ a.s. (107)
+## PŘEDVÝBĚR.CZ a.s. (108)
 
 Haszno Score: **77**/100
 
+- [HR Specialist](https://haszno.com/hu/allasok/kulso/758075) – Praha · **84** · 🆕
 - [Technický konzultant PLM](https://haszno.com/hu/allasok/kulso/549567) – Okres Liberec · **70**
 - [IT Specialista – správce systémů a sítí](https://haszno.com/hu/allasok/kulso/549566) – Liberecký kraj · **70**
 - [Event &amp; Wedding Coordinator](https://haszno.com/hu/allasok/kulso/549562) – Okres Nymburk · **74**
@@ -10352,41 +10386,3 @@ Haszno Score: **76**/100
 
 - [Warehouse operator (m/ž)](https://haszno.com/hu/allasok/kulso/562228) – Rajhrad · **73**
 - [montážní dělník - operátor výroby (m/ž)](https://haszno.com/hu/allasok/kulso/558817) – Velemyšleves · **78**
-
-## RAPO BRNO, s.r.o. (2)
-
-Haszno Score: **74**/100
-
-- [Řidič/ka nákladních automobilů sk. "C"](https://haszno.com/hu/allasok/kulso/564700) – Tišnov · **73**
-- [Skladník / skladnice](https://haszno.com/hu/allasok/kulso/560370) – Tišnov · **75**
-
-## Raurica-Dent zubní keramika, s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Pomocný technik v zubní laboratoři ( m/ž )](https://haszno.com/hu/allasok/kulso/561370) – Jihlava · **67**
-
-## RAVEN a. s. (2)
-
-Haszno Score: **70**/100
-
-- [Koordinátor oddelenia predaja, nákupu a logistiky (m/ž) - ČR](https://haszno.com/hu/allasok/kulso/634372) – Czechia · **70**
-- [Výkonný manažér pre rôzne oblasti riadenia - ČR (m/ž)](https://haszno.com/hu/allasok/kulso/634371) – Czechia · **70**
-
-## Raylyst Solar s.r.o. (1)
-
-Haszno Score: **74**/100
-
-- [Sytem IT Admin (Junior / Medior)](https://haszno.com/hu/allasok/kulso/543275) – Praha · **74**
-
-## RCK s.r.o. (1)
-
-Haszno Score: **56**/100
-
-- [Zedník (m/ž)](https://haszno.com/hu/allasok/kulso/559529) – Czechia · **56**
-
-## REAGA s.r.o. (1)
-
-Haszno Score: **63**/100
-
-- [Uklízeč/ka](https://haszno.com/hu/allasok/kulso/564691) – Benešov · **63**

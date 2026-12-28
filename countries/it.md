@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,193 open jobs · 1,092 companies · Haszno Score 68/100 · 🆕 2 new in 24 h
+4,199 open jobs · 1,093 companies · Haszno Score 68/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -274,10 +274,13 @@ Haszno Score: **70**/100
 - [Hse Assistant Marghera (VE)](https://haszno.com/hu/allasok/kulso/546809) – Spinea (VE) · **74**
 - [Magazziniere patente C Marghera (Ve)](https://haszno.com/hu/allasok/kulso/546024) – Spinea (VE) · **74**
 
-## Adecco Talent Attraction (450)
+## Adecco Talent Attraction (453)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
+- [COMMESSO/A - TURNI EXTRA - MILANO EST E HINTERLAND](https://haszno.com/hu/allasok/kulso/758082) – provincia di Milano · **61**
+- [Commesso/a turni extra Bolzano](https://haszno.com/hu/allasok/kulso/758081) – provincia di Bolzano - Bozen · **71**
+- [ADDETTI/E ALL'INVENTARIO - A CHIAMATA](https://haszno.com/hu/allasok/kulso/758080) – provincia di Rieti · **59**
 - [Operaia confezionamento (stagionale + sgravio)](https://haszno.com/hu/allasok/kulso/755428) – provincia di Varese · **74**
 - [Operaia confezionamento (stagionale + sgravio)](https://haszno.com/hu/allasok/kulso/755427) – provincia di Varese · **74**
 - [Impiegato/a front office a chiamata](https://haszno.com/hu/allasok/kulso/755425) – provincia di Ferrara · **74**
@@ -3384,10 +3387,11 @@ Haszno Score: **72**/100
 - [Field Service Engineer](https://haszno.com/hu/allasok/kulso/546409) – provincia di Milano · **72**
 - [Costruttore di induttori](https://haszno.com/hu/allasok/kulso/546047) – provincia di Milano · **72**
 
-## Gi Group SpA Filiale di Napoli (3)
+## Gi Group SpA Filiale di Napoli (4)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
+- [SALES ASSISTANT STAGIONALE \_ LUXURY BOUTIQUE \_ CAPRI](https://haszno.com/hu/allasok/kulso/758078) – provincia di Napoli · **59**
 - [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/617521) – provincia di Napoli · **74**
 - [TRADE MARKETING REPRESENTATIVE](https://haszno.com/hu/allasok/kulso/616187) – provincia di Napoli · **64**
 - [ADDETTO/ADDETTA PAGHE E CONTRIBUTI](https://haszno.com/hu/allasok/kulso/548035) – provincia di Napoli · **62**
@@ -3579,10 +3583,11 @@ Haszno Score: **63**/100
 - [CUOCO/A CAPO PARTITA HOTEL 4\* ROMA - SERVIZI EXTRA](https://haszno.com/hu/allasok/kulso/747891) – provincia di Roma · **62**
 - [PORTIERE D'ALBERGO](https://haszno.com/hu/allasok/kulso/547244) – provincia di Roma · **62**
 
-## Gi Group SpA Filiale di Roma Nazionale (7)
+## Gi Group SpA Filiale di Roma Nazionale (8)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
+- [STOCK KEEPER STAGIONALE \_ LUXURY BOUTIQUE \_ CAPRI](https://haszno.com/hu/allasok/kulso/758077) – provincia di Napoli · **61**
 - [Moodle Architect](https://haszno.com/hu/allasok/kulso/565758) – provincia di Roma · **76**
 - [Platform Integrator](https://haszno.com/hu/allasok/kulso/565755) – provincia di Roma · **74**
 - [SISTEMISTA](https://haszno.com/hu/allasok/kulso/565752) – provincia di Roma · **74**
@@ -3631,6 +3636,12 @@ Haszno Score: **62**/100
 
 - [MONTATORI MECCANICI/ELETTRICI](https://haszno.com/hu/allasok/kulso/623081) – provincia di Verona · **62**
 - [ASSEMBLATORI MECCANICI](https://haszno.com/hu/allasok/kulso/623079) – provincia di Verona · **62**
+
+## Gi Group SpA Filiale di Sassari (1)
+
+Haszno Score: **54**/100
+
+- [SEASONAL SALES ASSISTANT\_LUXURY BRAND\_PORTO CERVO](https://haszno.com/hu/allasok/kulso/758079) – provincia di Sassari · **54**
 
 ## Gi Group SpA Filiale di Sassuolo (2)
 
